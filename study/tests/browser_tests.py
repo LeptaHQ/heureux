@@ -15445,11 +15445,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             has_text="Écrite",
         ).click()
         self.page.locator("h1", has_text="Expression écrite").wait_for()
-        self.assertEqual(self.page.locator(".deck--soon").count(), 0)
-        self.assertEqual(
-            self.page.locator(".deck:not(.deck--soon)").count(),
-            3,
-        )
+        expect(self.page.locator(".home-destination--soon")).to_have_count(0)
+        expect(self.page.locator("a[data-expression-task]")).to_have_count(3)
         self.assert_no_horizontal_overflow()
 
         Annotation.objects.create(user=self.user, task=self.task, kind=AnnotationKind.NOTE,

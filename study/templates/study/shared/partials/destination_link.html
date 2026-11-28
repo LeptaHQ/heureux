@@ -1,0 +1,18 @@
+{% if url %}
+  <a class="home-destination home-destination--{{ tone }}{% if available is False %} home-destination--soon{% endif %}"{% if task_slug %} data-expression-task="{{ task_slug }}"{% endif %} href="{{ url }}"{% if title_id %} aria-labelledby="{{ title_id }}"{% endif %}>
+{% else %}
+  <article class="home-destination home-destination--{{ tone }}" aria-disabled="true">
+{% endif %}
+  <span class="home-destination__icon" aria-hidden="true">
+    {% if skill %}{% include "study/shared/partials/skill_icon.html" with skill_code=skill only %}{% else %}{% include "study/shared/partials/ui_icon.html" with name=icon only %}{% endif %}
+  </span>
+  <span class="home-destination__copy">
+    <strong{% if title_id %} id="{{ title_id }}"{% endif %}>{{ title }}{% if format_label %} <small>· {{ format_label }}</small>{% endif %}</strong>
+    <span>{{ description }}</span>
+  </span>
+  {% if url and available is not False %}
+    <span class="home-destination__arrow" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</span>
+  {% else %}
+    <span class="badge-soon">À venir</span>
+  {% endif %}
+{% if url %}</a>{% else %}</article>{% endif %}

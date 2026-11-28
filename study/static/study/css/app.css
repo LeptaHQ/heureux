@@ -11768,7 +11768,8 @@ button.ce-choice:focus-visible .ce-choice__radio {
   --home-destination-accent: var(--tone-learning);
   --home-destination-soft: var(--tone-learning-soft);
 }
-.home-destination--comprehension {
+.home-destination--comprehension,
+.home-destination--tache-1 {
   --home-destination-accent: var(--tone-comprehension);
   --home-destination-soft: var(--tone-comprehension-soft);
 }
@@ -11782,10 +11783,16 @@ button.ce-choice:focus-visible .ce-choice__radio {
   --home-destination-soft: var(--tone-notes-soft);
 }
 .home-destination--simulation,
-.home-destination--eo {
+.home-destination--eo,
+.home-destination--tache-2 {
   --home-destination-accent: var(--tone-oral);
   --home-destination-soft: var(--tone-oral-soft);
 }
+.home-destination--tache-3 {
+  --home-destination-accent: var(--tone-stats);
+  --home-destination-soft: var(--tone-stats-soft);
+}
+.home-destination--soon,
 .home-destination[aria-disabled="true"] {
   --home-destination-accent: var(--text-soft);
   color: var(--text-soft);
@@ -11799,7 +11806,6 @@ button.ce-choice:focus-visible .ce-choice__radio {
   transform: translateX(1px);
 }
 a.home-destination:hover .home-destination__icon {
-  --icon-color: currentColor;
   border-color: var(--home-destination-accent);
   background: var(--home-destination-accent);
   color: var(--surface);
@@ -11812,6 +11818,7 @@ a.home-destination:hover .home-destination__icon {
   outline-offset: 4px;
 }
 .home-destination__icon {
+  --icon-color: currentColor;
   display: grid;
   width: 2.6rem;
   height: 2.6rem;
@@ -11849,6 +11856,11 @@ a.home-destination:hover .home-destination__icon {
   font-family: var(--font-serif);
   font-size: clamp(1.25rem, 2vw, 1.45rem);
   line-height: 1.15;
+}
+.home-destination__copy small {
+  color: var(--text-soft);
+  font-size: 0.8rem;
+  font-weight: 400;
 }
 .home-destination__copy span {
   color: var(--text-soft);
@@ -14724,7 +14736,6 @@ html[data-collection-view-mode="table"]
   background: var(--surface-2);
 }
 
-/* Expression entry links stay compact regardless of the saved collection view. */
 .deck--task {
   --task-tone: var(--deck-color, var(--primary));
   --icon-color: var(--task-tone);
@@ -14743,65 +14754,6 @@ html[data-collection-view-mode="table"]
 .deck__subtitle,
 .deck__go {
   display: none;
-}
-.grid--tasks {
-  --deck-color: var(--tone-oral);
-  --task-wash: var(--tone-oral-soft);
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
-  gap: 0.25rem 0.5rem;
-  padding-block: 0.25rem;
-  border-block: 1px solid var(--border);
-}
-.grid--tasks [data-expression-task="tache-1"] {
-  --deck-color: var(--tone-comprehension);
-  --task-wash: var(--tone-comprehension-soft);
-}
-.grid--tasks [data-expression-task="tache-3"] {
-  --deck-color: var(--tone-stats);
-  --task-wash: var(--tone-stats-soft);
-}
-.grid--tasks .deck { background: transparent; border-radius: var(--radius-field); }
-.grid--tasks .deck:is(:hover, :focus-visible) { background: var(--task-wash); }
-.grid--tasks .deck__body {
-  grid-template-areas:
-    "icon name action"
-    "icon subtitle action";
-  grid-template-columns: auto minmax(0, 1fr) auto;
-  gap: 0.15rem 0.7rem;
-  padding: 0.65rem 0.75rem;
-}
-.grid--tasks .deck__title { display: contents; }
-.grid--tasks .deck__icon {
-  grid-area: icon;
-  color: var(--task-tone);
-}
-.grid--tasks .deck__name {
-  grid-area: name;
-  color: var(--text);
-  font: 650 1.13rem/1.2 var(--font-serif);
-}
-.grid--tasks .deck__name small {
-  color: var(--text-soft);
-  font-size: 0.8rem;
-  font-weight: 400;
-}
-.grid--tasks .deck__subtitle {
-  grid-area: subtitle;
-  display: block;
-  color: var(--text-soft);
-  font-size: 0.86rem;
-  font-weight: 400;
-  line-height: 1.4;
-}
-.grid--tasks :is(.deck__go, .deck__status-cell) {
-  grid-area: action;
-  justify-self: end;
-}
-.grid--tasks .deck__go { --icon-color: currentColor; display: flex; color: var(--text-faint); }
-.grid--tasks .deck:is(:hover, :focus-visible) .deck__go { color: var(--task-tone); }
-@media (hover: hover) {
-  .grid--tasks .deck__go { opacity: 0; }
-  .grid--tasks .deck:is(:hover, :focus-visible) .deck__go { opacity: 1; }
 }
 .batch-card {
   background: var(--surface);

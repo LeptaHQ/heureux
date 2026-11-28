@@ -65,7 +65,7 @@ class ExpressionNavigationBrowserTests(StaticLiveServerTestCase):
                     batches = []
                     page.on("request", lambda request: batches.append(request.url) if "?stats=1" in request.url else None)
                     page.goto(self.live_server_url + path)
-                    links = page.locator("a.home-destination, .deck--task")
+                    links = page.locator("a.home-destination")
                     expect(links.first).to_be_visible()
                     links.first.focus()
                     self.assertEqual(page.locator(":focus").get_attribute("href"), links.first.get_attribute("href"))
@@ -74,39 +74,49 @@ class ExpressionNavigationBrowserTests(StaticLiveServerTestCase):
                     self.assertEqual(batches, [])
                     page.close()
 
-    def test_compact_task_cards_keep_their_layout_with_a_saved_table_preference(self):
+    def test_task_cards_match_the_hub_layout_with_a_saved_table_preference(self):
         context = self.context()
         context.add_init_script("localStorage.setItem('collectionViewMode', 'table')")
         page = context.new_page()
         for width in (320, 390, 1280):
             page.set_viewport_size({"width": width, "height": 900})
+            page.goto(self.live_server_url + reverse("study:expression"))
+            hub_spacing = page.locator("a.home-destination").first.evaluate(
+                "el => [getComputedStyle(el).padding, getComputedStyle(el).minHeight]"
+            )
             for part in ("orale", "ecrite"):
                 with self.subTest(width=width, part=part):
                     page.goto(f"{self.live_server_url}/expression/{part}/")
-                    cards = page.locator(".deck--task")
+                    cards = page.locator("a[data-expression-task]")
                     expect(cards).to_have_count(3)
-                    icon_colors = cards.locator(".deck__icon .ui-icon").evaluate_all(
+                    icon_colors = cards.locator(".home-destination__icon .ui-icon").evaluate_all(
                         "icons => icons.map(icon => getComputedStyle(icon).color)"
                     )
                     self.assertEqual(len(set(icon_colors)), 3)
                     bounds = []
-                    for index, card in enumerate(cards.all()):
-                        expect(card).to_have_css("border-top-width", "0px")
-                        expect(card.locator(".deck__subtitle")).to_be_visible()
-                        arrow = card.locator(".deck__go")
-                        expect(arrow).to_be_visible()
-                        self.assertEqual(arrow.evaluate("el => getComputedStyle(el).borderTopWidth"), "0px")
+                    for card in cards.all():
+                        self.assertEqual(card.evaluate(
+                            "el => [getComputedStyle(el).padding, getComputedStyle(el).minHeight]"
+                        ), hub_spacing)
+                        expect(card.locator(".home-destination__copy > span")).to_be_visible()
+                        expect(card.locator(".home-destination__arrow")).to_be_visible()
                         bounds.append(card.bounding_box())
-                        self.assertLessEqual(bounds[-1]["height"], 112 if width == 320 and index == 2 else 96)
                     if width == 1280:
-                        self.assertAlmostEqual(bounds[0]["y"], bounds[2]["y"], delta=1)
+                        self.assertAlmostEqual(bounds[0]["y"], bounds[1]["y"], delta=1)
+                        self.assertGreater(bounds[2]["y"], bounds[1]["y"])
+                        cards.first.hover()
+                        expect(cards.first.locator(".home-destination__icon")).not_to_have_css(
+                            "background-color", "rgba(0, 0, 0, 0)",
+                        )
+                    else:
+                        self.assertGreater(bounds[1]["y"], bounds[0]["y"])
                     self.assertLessEqual(
                         page.evaluate("document.documentElement.scrollWidth"), width,
                     )
                     self.assertEqual(page.evaluate("localStorage.getItem('collectionViewMode')"), "table")
                     expect(page.locator(".progress, .deck__meta")).to_have_count(0)
 
-    def test_simulation_uses_the_compact_task_links_with_its_own_formats_and_destinations(self):
+    def test_simulation_uses_the_shared_task_links_with_its_own_formats_and_destinations(self):
         page = self.context().new_page()
         tracks = (
             ("ee", ("60–120 mots", "120–150 mots", "120–180 mots"), "ee1_subject_picker"),
@@ -117,20 +127,20 @@ class ExpressionNavigationBrowserTests(StaticLiveServerTestCase):
             for part, formats, picker in tracks:
                 with self.subTest(width=width, part=part):
                     page.goto(self.live_server_url + reverse("study:simulation_track", args=[part]))
-                    links = page.locator(".grid--tasks").get_by_role("link")
+                    links = page.locator(".home-destinations").get_by_role("link")
                     expect(links).to_have_count(len(formats))
                     for link, format_label in zip(links.all(), formats):
                         expect(link).to_contain_text(format_label)
-                        expect(link).to_have_css("border-top-width", "0px")
-                    first, last = links.first.bounding_box(), links.last.bounding_box()
+                    first, second = links.first.bounding_box(), links.nth(1).bounding_box()
                     if width == 1280:
-                        self.assertAlmostEqual(first["y"], last["y"], delta=1)
-                        self.assertLessEqual(last["height"], 72)
+                        self.assertAlmostEqual(first["y"], second["y"], delta=1)
+                        if len(formats) == 3:
+                            self.assertGreater(links.last.bounding_box()["y"], second["y"])
                     else:
-                        self.assertGreater(last["y"], first["y"])
+                        self.assertGreater(second["y"], first["y"])
                     self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"), width)
                     links.first.focus()
-                    expect(links.first.locator(".deck__go")).to_have_css("opacity", "1")
+                    expect(links.first.locator(".home-destination__arrow")).to_be_visible()
                     page.keyboard.press("Enter")
                     expect(page).to_have_url(self.live_server_url + reverse(f"study:{picker}"))
 

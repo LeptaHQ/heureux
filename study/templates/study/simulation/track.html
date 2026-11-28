@@ -10,7 +10,7 @@
     <h1 id="sim-title">{{ track.title }}</h1>
   </header>
   {% if rows %}
-    <div class="grid grid--decks grid--tasks">
+    <div class="home-destinations">
       {% for row in rows %}
         {% include "study/shared/partials/task_link.html" with task=row.task subtitle=row.title format_label=row.format url=row.url only %}
       {% endfor %}

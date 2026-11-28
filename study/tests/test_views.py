@@ -807,28 +807,16 @@ class SmokeTests(TestCase):
         self.assertIsNone(response.context["content_task"])
 
     def test_written_expression_opens_three_task_section_cards(self):
-        from study.expression.ee.formulations.catalogue import get_ee_formulations
-
         task_map = Command()._import_sections(load_sections())
 
-        hub = self.client.get(reverse("study:expression"), {"stats": "1"})
-        written = self.client.get(
-            reverse("study:part_detail", args=["ee"]), {"stats": "1"},
-        )
+        hub = self.client.get(reverse("study:expression"))
+        written = self.client.get(reverse("study:part_detail", args=["ee"]))
 
         self.assertEqual(task_map["eo/tache-3"].part.slug, "eo")
         self.assertEqual(task_map["ee/tache-3"].part.slug, "ee")
         self.assertContains(
             hub,
             reverse("study:part_detail", args=["ee"]),
-        )
-        self.assertContains(
-            hub,
-            (
-                "3 tâches · 0 sujets · 0/"
-                f"{len(get_ee_formulations(1).entries) + len(get_ee_formulations(3).entries)} "
-                "contenus commencés"
-            ),
         )
         self.assertEqual(written.status_code, 200)
         self.assertContains(written, "Tâche 1")
@@ -841,14 +829,12 @@ class SmokeTests(TestCase):
         ):
             self.assertContains(
                 written,
-                f'<span class="deck__subtitle">{subtitle}</span>',
+                f"<span>{subtitle}</span>",
                 html=True,
             )
-        self.assertContains(written, "0 sujets · 0 réponses")
         self.assertNotContains(written, "À venir")
         self.assertNotContains(written, "Contenu en préparation")
-        self.assertContains(written, "deck__go", count=3)
-        self.assertContains(written, "<dd>Actif</dd>", html=True)
+        self.assertContains(written, "home-destination__arrow", count=3)
 
     def test_part_page_marks_unavailable_tasks_as_in_preparation(self):
         part = factories.make_part("ee")
@@ -861,14 +847,14 @@ class SmokeTests(TestCase):
             reverse("study:part_detail", args=[part.slug])
         )
 
-        self.assertContains(response, "deck--task deck--soon", count=1)
+        self.assertContains(response, "home-destination--soon", count=1)
         self.assertContains(
             response,
-            '<span class="deck__subtitle">Exprimer un avis</span>',
+            "<span>Exprimer un avis</span>",
             html=True,
         )
         self.assertContains(response, '<span class="badge-soon">À venir</span>', count=1, html=True)
-        self.assertContains(response, "deck__go", count=1)
+        self.assertContains(response, "home-destination__arrow", count=1)
 
     def test_review_deck_uses_the_shared_flashcard_standard(self):
         response = self.client.get(reverse("study:review"))

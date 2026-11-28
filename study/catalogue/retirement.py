@@ -1,28 +1,20 @@
-"""Read-time retirement of removed EO3 and replaced EE1/EE3 vocabulary.
-
-Historical phrases, cards, schedules, logs, and review sessions stay untouched.
-"""
+"""Eligibility for the remaining oral and comprehension review decks."""
 
 from django.db.models import Exists, OuterRef, Q
 
 from study.models import CardType, ComprehensionQuestion, Phrase, Prompt, Response, Theme
 
 
-RETIRED_EE_TASKS = ("tache-1", "tache-3")
-RETIRED_VOCABULARY_TASKS = {
-    ("ee", task) for task in RETIRED_EE_TASKS
-} | {("eo", "tache-3")}
+def written_response_ids():
+    return Response.objects.filter(theme__task__part__slug="ee").order_by().values("pk")
 
 
 def is_retired_vocabulary_task(part, task):
-    return (part, task) in RETIRED_VOCABULARY_TASKS
+    return part == "ee" or (part, task) == ("eo", "tache-3")
 
 
 def retired_task_filter(prefix):
-    return Q(**{
-        f"{prefix}part__slug": "ee",
-        f"{prefix}slug__in": RETIRED_EE_TASKS,
-    }) | Q(**{
+    return Q(**{f"{prefix}part__slug": "ee"}) | Q(**{
         f"{prefix}part__slug": "eo",
         f"{prefix}slug": "tache-3",
     })
@@ -100,7 +92,7 @@ def exclude_retired_vocabulary_in_scope(cards, scope):
     """Shared phrases stay active elsewhere, but not in a retired task scope."""
     if is_retired_vocabulary_task(scope.get("part"), scope.get("task")):
         return cards.filter(card_type=CardType.SPINE)
-    if scope.get("part") in {"ee", "eo"} and not scope.get("task"):
+    if scope.get("part") == "eo" and not scope.get("task"):
         active_sources = Prompt.objects.filter(
             phrases=OuterRef("phrase_id"),
             is_active=True,
@@ -152,3 +144,26 @@ def is_retired_vocabulary_scope(scope):
     if not vocabulary or scope.get("test"):
         return False
     return _scope_has_retired_vocabulary(scope)
+
+
+def is_written_review_scope(scope):
+    """Identify old written decks, including links without a part in the URL."""
+    if scope.get("part"):
+        return scope["part"] == "ee"
+    if scope.get("test"):
+        return False
+    if scope.get("response") and written_response_ids().filter(pk=scope["response"]).exists():
+        return True
+    if scope.get("prompt") and Prompt.objects.filter(
+        pk=scope["prompt"], theme__task__part__slug="ee",
+    ).exists():
+        return True
+    if scope.get("theme"):
+        owners = Theme.objects.filter(slug=scope["theme"])
+    elif scope.get("family"):
+        owners = Theme.objects.filter(prompts__family__slug=scope["family"])
+    else:
+        return False
+    if scope.get("task"):
+        owners = owners.filter(task__slug=scope["task"])
+    return set(owners.values_list("task__part__slug", flat=True).order_by().distinct()) == {"ee"}

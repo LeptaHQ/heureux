@@ -226,7 +226,7 @@ class EO3DetailPerformanceTests(TestCase):
         self.client.force_login(self.other)
         self.assertEqual(self.client.get(path).context["subject_summary"]["completed"], 1)
 
-    def test_oral_content_omits_practice_urls_without_removing_written_practice(self):
+    def test_live_and_written_subject_details_omit_old_practice_urls(self):
         eo2_prompt = Prompt.objects.select_related("theme__task__part").filter(
             theme__task__part__slug="eo", theme__task__slug="tache-2", is_active=True,
         ).first()
@@ -234,7 +234,7 @@ class EO3DetailPerformanceTests(TestCase):
             theme__task__part__slug="ee", theme__task__slug="tache-3", is_active=True,
         ).first()
         with patch("study.views.library.review_url", wraps=review_url) as build_review_url:
-            for prompt in (eo2_prompt, self.prompt):
+            for prompt in (eo2_prompt, self.prompt, written_prompt):
                 with self.subTest(task=prompt.theme.task.slug):
                     page = self.client.get(prompt_detail_url(prompt))
                     self.assertEqual(page.status_code, 200)
@@ -243,10 +243,6 @@ class EO3DetailPerformanceTests(TestCase):
                     self.assertIsNotNone(page.context["subject_progress"])
                     self.assertIsNotNone(page.context["subject_hints"])
             build_review_url.assert_not_called()
-            written = self.client.get(prompt_detail_url(written_prompt))
-        self.assertEqual(written.status_code, 200)
-        self.assertIn("kind=spine", written.context["response_review_url"])
-        build_review_url.assert_called_once()
 
     def test_forced_task_scope_labels_reuse_joined_metadata(self):
         request = RequestFactory().get("/")

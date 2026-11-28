@@ -14,7 +14,7 @@
       <span class="title-with-icon__glyph">{% include "study/shared/partials/ui_icon.html" with name=theme.icon only %}</span>
       <span>{{ theme.display_name }}</span>
     </h1>
-    <a class="btn btn--primary" href="{{ review_url }}">Réviser ce thème</a>
+    {% if review_url %}<a class="btn btn--primary" href="{{ review_url }}">Réviser ce thème</a>{% endif %}
   </div>
   <p>{{ rows|length }} sujets · {{ stats.total }} réponses uniques · <span data-subject-group-completed>{{ stats.completed }} terminé{{ stats.completed|pluralize }}</span>.</p>
   <div class="progress" data-subject-group-bar data-unique="{{ subject_deduplication_available|yesno:'true,false' }}" style="height:12px; max-width:520px;">

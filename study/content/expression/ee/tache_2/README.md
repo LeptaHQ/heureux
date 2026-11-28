@@ -18,8 +18,6 @@ les classe par thème et relie les republications à 70 exercices canoniques :
   réponse personnelle et la progression sont partagées avec son sujet canonique.
 - `ai_examiner_prompt.md` — prompt d’évaluation propre à la Tâche 2, disponible
   depuis la vue d’ensemble avant de copier un sujet.
-- `theme_vocabulary/<theme>.json` — **220 fiches** réutilisables, soit 20 par
-  thème en quatre parcours : repères, verbes du récit, impressions et commentaires.
 
 ### Méthodologie appliquée
 

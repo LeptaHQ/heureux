@@ -14,12 +14,12 @@ from pathlib import Path
 
 from django.core.management.base import BaseCommand, CommandError
 from django.db import transaction
-from django.db.models import Max, Q
+from django.db.models import Max, Min, Q
 from django.urls import reverse
 from django.utils import timezone
 
 from study.catalogue import loader as content
-from study.catalogue.retirement import active_phrases
+from study.catalogue.retirement import active_phrases, written_response_ids
 from study.expression.eo.tache_2.dialogues import load_tache_two_dialogues
 from study.accounts.services import (
     acquire_study_data_lock,
@@ -53,6 +53,7 @@ from study.models import (
     ThemeVocabularyProgress,
     WritingSujet,
     WritingSujetCompletion,
+    WrittenResponseCompletion,
 )
 
 PHRASE_ID_MERGES = {
@@ -107,7 +108,6 @@ class Command(BaseCommand):
             *content.load_themes(),
             *content.tache_two_themes(subject_months),
             *content.ee_writing_themes(1),
-            *content.ee_writing_themes(2),
             *content.ee_tache_three_themes(ee_tache_three_months),
         ]
         sections = content.load_sections()
@@ -152,9 +152,6 @@ class Command(BaseCommand):
                 tache_two_responses
             )
         )
-        ee_tache_two_theme_vocabulary = (
-            content.parse_ee_tache_two_theme_vocabulary()
-        )
         comprehension_tests = content.load_comprehension_tests()
         comprehension_vocabulary = content.parse_comprehension_vocabulary(
             comprehension_tests
@@ -164,7 +161,6 @@ class Command(BaseCommand):
             *subject_vocabulary,
             *tache_two_vocabulary,
             *tache_two_theme_vocabulary,
-            *ee_tache_two_theme_vocabulary,
             *(item.phrase for item in comprehension_vocabulary),
         ]
         phrase_id_locations = {}
@@ -202,9 +198,9 @@ class Command(BaseCommand):
         )
         self._reconcile_personal_responses(response_by_key)
         self._reconcile_response_annotations(response_by_key)
-        self._import_phrases(phrases, prompt_index, theme_by_name)
+        retained = self._import_phrases(phrases, prompt_index, theme_by_name)
         self._import_comprehension_tests(comprehension_tests)
-        self._link_comprehension_vocabulary(comprehension_vocabulary)
+        self._link_comprehension_vocabulary(comprehension_vocabulary, retained=retained)
         # Publish the new revision before provisioning so existing learners do
         # not short-circuit against the revision they already own. The whole
         # command is atomic, so a failed deck sync rolls this marker back too.
@@ -225,6 +221,7 @@ class Command(BaseCommand):
             self._sync_cards(response_by_key)
             Settings.load()
         self._reconcile_response_cards(response_by_key)
+        self._reconcile_written_response_completions(response_by_key)
         self._reconcile_oral_review_sessions()
         self._reconcile_phrase_cards()
         self._reconcile_local_phrase_directions()
@@ -864,9 +861,9 @@ class Command(BaseCommand):
         )
 
     @staticmethod
-    def _link_comprehension_vocabulary(vocabulary):
+    def _link_comprehension_vocabulary(vocabulary, *, retained=()):
         through_model = Phrase.source_questions.through
-        through_model.objects.all().delete()
+        through_model.objects.exclude(phrase_id__in=retained).delete()
         if not vocabulary:
             return
 
@@ -930,6 +927,7 @@ class Command(BaseCommand):
         existing_by_pk = Response.objects.in_bulk(
             set(prompt_response_ids.values())
         )
+        previously_active = {pk for pk, response in existing_by_pk.items() if response.is_active}
         oral_members = {
             prompt.content_key
             for data in responses if data.semantic_group
@@ -1094,6 +1092,11 @@ class Command(BaseCommand):
 
         Response.objects.exclude(pk__in=seen).update(is_active=False)
         self._response_sources = response_sources
+        self._written_completion_sources = {
+            key: (ids & previously_active) - {mapping[key].pk}
+            for key, ids in response_sources.items()
+            if key.startswith(content.EE_TACHE_THREE_CONTENT_PREFIX)
+        }
         return mapping
 
     def _import_prompts(
@@ -1295,7 +1298,20 @@ class Command(BaseCommand):
             field_name="phrase_id",
         )
         seen_phrases = {phrase.pk for phrase in phrase_by_id.values()}
-        Phrase.objects.exclude(pk__in=seen_phrases).filter(
+        prompt_sources = Prompt.objects.filter(phrases__isnull=False).order_by()
+        written = Q(vocabulary_theme__task__part__slug="ee")
+        # A retired written asset can still be the only definition for an
+        # existing oral or comprehension card. Keep its non-written links.
+        retained = dict(
+            Phrase.objects.filter(
+                written | Q(pk__in=prompt_sources.filter(theme__task__part__slug="ee").values("phrases")),
+            ).filter(
+                Q(pk__in=prompt_sources.exclude(theme__task__part__slug="ee").values("phrases"))
+                | Q(source_questions__isnull=False)
+                | (Q(vocabulary_theme__isnull=False) & ~written),
+            ).exclude(pk__in=seen_phrases).order_by().values_list("pk", "category_id")
+        )
+        Phrase.objects.exclude(pk__in=seen_phrases | retained.keys()).filter(
             is_active=True
         ).update(is_active=False)
         through_model = Phrase.source_prompts.through
@@ -1341,8 +1357,9 @@ class Command(BaseCommand):
         )
 
         PhraseCategory.objects.exclude(
-            pk__in=[c.pk for c in seen_categories.values()]
+            pk__in={c.pk for c in seen_categories.values()} | set(retained.values()),
         ).update(is_active=False)
+        return retained.keys()
 
     @staticmethod
     def _card_progress_rank(card):
@@ -1944,6 +1961,26 @@ class Command(BaseCommand):
         if changed:
             Card.objects.bulk_update(changed, schedule_fields)
 
+    def _reconcile_written_response_completions(self, response_by_key):
+        for key, source_ids in self._written_completion_sources.items():
+            if source_ids:
+                # Only previous live owners can contribute; archived markers
+                # must not turn a subject back to Terminé after it was unchecked.
+                source_markers = WrittenResponseCompletion.objects.filter(
+                    response_id__in=source_ids,
+                ).order_by().values("user_id").annotate(first_completed=Min("completed_at"))
+                WrittenResponseCompletion.objects.bulk_create(
+                    [
+                        WrittenResponseCompletion(
+                            user_id=row["user_id"], response_id=response_by_key[key].pk,
+                            completed_at=row["first_completed"],
+                        )
+                        for row in source_markers
+                    ],
+                    ignore_conflicts=True,
+                    batch_size=IMPORT_BATCH_SIZE,
+                )
+
     def _sync_cards(self, response_by_key, user=None):
         """Create one card per studyable item; never reset existing state."""
         responses = list(response_by_key.values())
@@ -1953,6 +1990,7 @@ class Command(BaseCommand):
                 card_type=CardType.SPINE,
             ).values_list("response_id", flat=True)
         )
+        existing_response_ids.update(written_response_ids().values_list("pk", flat=True))
         Card.objects.bulk_create(
             [
                 Card(

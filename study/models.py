@@ -172,6 +172,32 @@ class Response(models.Model):
         return self.prompts.filter(is_active=True).count() > 1
 
 
+class WrittenResponseCompletion(models.Model):
+    """Explicit completion of a written sujet backed by a Response."""
+
+    user = models.ForeignKey(
+        django_settings.AUTH_USER_MODEL,
+        on_delete=models.CASCADE,
+        related_name="written_response_completions",
+        null=True,
+    )
+    response = models.ForeignKey(
+        Response, on_delete=models.CASCADE, related_name="written_completions",
+    )
+    completed_at = models.DateTimeField(default=timezone.now)
+
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(
+                fields=["user", "response"], name="unique_written_response_completion",
+            ),
+            models.UniqueConstraint(
+                fields=["response"], condition=Q(user__isnull=True),
+                name="unique_unclaimed_written_completion",
+            ),
+        ]
+
+
 class EO3Narration(models.Model):
     """A generated public-model recording, pinned to its text and voice."""
 
@@ -1490,10 +1516,12 @@ class Rating(models.IntegerChoices):
 
 class CardQuerySet(models.QuerySet):
     def current_content(self):
-        from study.catalogue.retirement import retired_vocabulary
+        from study.catalogue.retirement import retired_vocabulary, written_response_ids
 
         return self.filter(
             Q(response__is_active=True) | Q(phrase__is_active=True)
+        ).exclude(
+            response_id__in=written_response_ids(),
         ).filter(~models.Exists(
             retired_vocabulary().filter(pk=models.OuterRef("phrase_id")),
         ))

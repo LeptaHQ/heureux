@@ -611,7 +611,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
     def _import_ee_writing_content(self):
         command = Command()
         task_by_slug = command._import_sections(load_sections())
-        theme_by_name = command._import_themes(
+        command._import_themes(
             [
                 *content.ee_writing_themes(1),
                 *content.ee_writing_themes(2),
@@ -624,11 +624,6 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 task_by_slug,
                 task_key=f"ee/tache-{tache}",
             )
-        command._import_phrases(
-            content.parse_ee_tache_two_theme_vocabulary(),
-            {},
-            theme_by_name,
-        )
         provision_user_study_data(self.user)
         return {
             tache: task_by_slug[f"ee/tache-{tache}"]
@@ -2366,7 +2361,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.set_viewport_size({"width": 1183, "height": 844})
         self.page.goto(self.live_server_url + overview_url)
         overview_entries = self.page.locator(
-            "[data-ee-tache-three-overview-entry]"
+            "[data-task-choice]"
         )
         self.assertEqual(overview_entries.count(), 2)
         overview_entries.first.hover()
@@ -2860,6 +2855,10 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                         self.assertNotIn("reussir-tcf", self.page.content())
                         trigger = self.page.get_by_role("button", name="Méthodologie", exact=True)
                         dialog = self.page.locator("#writing-methodology-dialog")
+                        if route == "study:task_detail" and tache != 1:
+                            expect(trigger).to_have_count(0)
+                            expect(dialog).to_have_count(0)
+                            continue
                         expect(dialog).to_be_hidden()
                         trigger.focus()
                         trigger.press("Enter")
@@ -3265,7 +3264,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
 
         self.assertEqual(
             self.page.locator(
-                "[data-ee-tache-three-overview-entry]"
+                "[data-task-choice]"
             ).count(),
             2,
         )
@@ -3424,29 +3423,6 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.set_viewport_size({"width": 320, "height": 844})
         expect(controls).to_be_visible()
         self.assert_no_horizontal_overflow()
-
-    def test_tache_two_writing_vocabulary_lots_use_shared_tables(self):
-        self._import_ee_writing_content()
-        self.page.goto(self.live_server_url + reverse(
-            "study:task_phrases", args=["ee", "tache-2"],
-        ))
-        self.page.locator("[data-theme-vocabulary-directory-item]").first.click()
-        self.page.get_by_role("button", name="Cartes", exact=True).click()
-        self.open_vocabulary_lots(4).last.click()
-        expect(self.page.locator("html")).to_have_attribute("data-collection-view-mode", "table")
-        expect(self.page.get_by_role("heading", name="Lot 04", exact=True)).to_be_visible()
-        rows = self.page.locator("[data-theme-vocabulary-phrase]")
-        expect(rows).to_have_count(5)
-        expect(rows.filter(visible=True)).to_have_count(5)
-        expect(self.page.locator('[data-theme-vocabulary-filter-count="all"]')).to_have_text("5")
-        for width in (1292, 390, 320):
-            self.page.set_viewport_size({"width": width, "height": 844})
-            self.assert_no_horizontal_overflow()
-        practice = self.page.get_by_role("link", name="Pratiquer ce lot", exact=True)
-        self.assertIn("kind=theme_vocab", practice.get_attribute("href"))
-        self.assertIn("batch=4", practice.get_attribute("href"))
-        practice.click()
-        self.page.locator("#card-front .cue-text").wait_for()
 
     def assert_ee3_subject_directory(self, subjects_url, themes):
         self.page.goto(self.live_server_url + subjects_url)

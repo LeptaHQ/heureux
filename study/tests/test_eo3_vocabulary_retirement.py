@@ -160,21 +160,21 @@ class Eo3VocabularyRetirementTests(TestCase):
         })
 
     def test_shared_phrases_stay_available_only_in_other_active_tasks(self):
-        task = factories.make_task(factories.make_part("ee"), "tache-2")
-        theme = factories.make_theme("active-writing-vocabulary", task=task)
+        task = factories.make_task(self.task.part, "tache-2")
+        theme = factories.make_theme("active-oral-vocabulary", task=task)
         response = factories.make_response(theme=theme)
         self.phrase.source_prompts.add(response.prompts.get())
         self.assertIn(self.phrase, active_phrases())
         self.assertNotIn(self.direct, active_phrases())
         self.assertEqual(list(scoped_cards({
-            "part": "ee", "task": "tache-2", "kind": "vocab",
+            "part": "eo", "task": "tache-2", "kind": "vocab",
         }, user=self.user).values_list("phrase_id", flat=True)), [self.phrase.pk])
         self.assertFalse(scoped_cards({
             **self.scope, "kind": "vocab",
         }, user=self.user).exists())
-        self.assertFalse(scoped_cards({
+        self.assertEqual(list(scoped_cards({
             "part": "eo", "kind": "vocab",
-        }, user=self.user).exists())
+        }, user=self.user).values_list("phrase_id", flat=True)), [self.phrase.pk])
         for summary_only in (True, False):
             progress = subject_progress_by_response(
                 self.user, [self.response.pk, response.pk], summary_only=summary_only,
@@ -198,7 +198,7 @@ class Eo3VocabularyRetirementTests(TestCase):
         ).exists())
 
     def test_shared_revisit_links_do_not_point_to_removed_vocabulary(self):
-        task = factories.make_task(factories.make_part("ee"), "tache-2")
+        task = factories.make_task(self.task.part, "tache-1")
         theme = factories.make_theme("shared-vocabulary-links", task=task)
         response = factories.make_response(theme=theme)
         prompt = response.prompts.get()

@@ -23,8 +23,9 @@ from study.models import (
     ReviewLog,
     ReviewSession,
     Settings,
+    WrittenResponseCompletion,
 )
-from study.catalogue.retirement import active_phrases
+from study.catalogue.retirement import active_phrases, written_response_ids
 
 LOGIN_WINDOW = timedelta(minutes=15)
 LOGIN_LOCK = timedelta(minutes=15)
@@ -73,6 +74,11 @@ def provision_user_study_data(user, *, force=False) -> None:
 
         is_first_user = not get_user_model().objects.exclude(pk=user.pk).exists()
         has_owned_cards = Card.objects.filter(user__isnull=False).exists()
+        if is_first_user:
+            written = WrittenResponseCompletion.objects.filter(user=user)
+            unclaimed = WrittenResponseCompletion.objects.filter(user__isnull=True)
+            unclaimed.filter(response_id__in=written.values("response_id")).delete()
+            unclaimed.update(user=user)
         if is_first_user or not has_owned_cards:
             Card.objects.filter(user__isnull=True).update(user=user)
             ReviewLog.objects.filter(
@@ -165,6 +171,7 @@ def provision_user_study_data(user, *, force=False) -> None:
                 for response_id in (
                     Response.objects.filter(is_active=True)
                     .exclude(pk__in=existing_responses)
+                    .exclude(pk__in=written_response_ids())
                     .values_list("pk", flat=True)
                     .iterator(chunk_size=STUDY_DATA_BATCH_SIZE)
                 )

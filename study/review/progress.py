@@ -14,6 +14,7 @@ from django.db.models import (
     BigIntegerField,
     Case,
     Count,
+    DateTimeField,
     Exists,
     F,
     Max,
@@ -48,8 +49,9 @@ from study.models import (
     Prompt,
     Response,
     WritingSujetCompletion,
+    WrittenResponseCompletion,
 )
-from study.catalogue.retirement import retired_task_filter, retired_vocabulary
+from study.catalogue.retirement import retired_task_filter, retired_vocabulary, written_response_ids
 
 
 SUBJECT_PATH_RE = re.compile(
@@ -805,6 +807,10 @@ def subject_progress_by_response(
         }
         for response_id in response_ids
     }
+    activity_fields = (
+        "response_id", "response_practice_started_at", "subject_completed_at",
+        "subject_status_reset_at", "subject_started_at", "state",
+    )
     response_cards = Card.objects.filter(
         Q(response_practice_started_at__isnull=False)
         | Q(subject_completed_at__isnull=False)
@@ -815,15 +821,17 @@ def subject_progress_by_response(
         card_type=CardType.SPINE,
         response_id__in=response_ids,
         response__is_active=True,
-    ).values(
-        "response_id",
-        "response_practice_started_at",
-        "subject_completed_at",
-        "subject_status_reset_at",
-        "subject_started_at",
-        "state",
-    )
-    for card in response_cards:
+    ).exclude(response_id__in=written_response_ids()).order_by().values(*activity_fields)
+    written = WrittenResponseCompletion.objects.filter(
+        user=user, response_id__in=response_ids, response__is_active=True,
+    ).order_by().annotate(
+        response_practice_started_at=Value(None, output_field=DateTimeField()),
+        subject_completed_at=F("completed_at"),
+        subject_status_reset_at=Value(None, output_field=DateTimeField()),
+        subject_started_at=Value(None, output_field=DateTimeField()),
+        state=Value(CardState.NEW),
+    ).values(*activity_fields)
+    for card in response_cards.union(written, all=True):
         values = progress[card["response_id"]]
         values["status_reset_at"] = card["subject_status_reset_at"]
         values["_practice_started_at"] = card["response_practice_started_at"]

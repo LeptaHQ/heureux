@@ -29,7 +29,6 @@ from study.catalogue.retirement import exclude_retired_vocabulary_in_scope
 RESPONSE_BATCH_SIZE = 15
 PHRASE_BATCH_SIZE = 10
 THEME_VOCABULARY_BATCH_SIZE = 15
-EE_WRITING_THEME_VOCABULARY_BATCH_SIZE = 5
 THEME_VOCABULARY_CONTENT = "theme_vocabulary"
 WEAK_LOOKBACK_DAYS = 30
 
@@ -68,11 +67,6 @@ def batch_size(scope: Optional[dict] = None) -> int:
         scope.get("kind") == "theme_vocab"
         or scope.get("content") == THEME_VOCABULARY_CONTENT
     ):
-        if (
-            scope.get("part") == "ee"
-            and scope.get("task") in {"tache-1", "tache-2"}
-        ):
-            return EE_WRITING_THEME_VOCABULARY_BATCH_SIZE
         return THEME_VOCABULARY_BATCH_SIZE
     if _uses_phrase_batches(scope):
         return PHRASE_BATCH_SIZE

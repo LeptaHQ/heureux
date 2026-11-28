@@ -21,7 +21,7 @@ from study.review.progress import (
     EXPRESSION_PART_BY_PATH, PHRASE_SOURCE_RE, SUBJECT_PATH_RE,
     progress_summary, subject_highlight_times, writing_sujet_id_from_source_key,
 )
-from study.catalogue.retirement import retired_task_filter
+from study.catalogue.retirement import retired_task_filter, written_response_ids
 
 
 def _values(rows, types):
@@ -101,6 +101,7 @@ def _subject_source(user, task_ids, weights, highlights):
         ).distinct().query.sql_with_params()
     else:
         vocabulary_sql, vocabulary_params = _values([], ("bigint",))
+    written_sql, written_params = written_response_ids().query.sql_with_params()
     return f"""
         WITH units(task_id,response_id,weight) AS ({units}),
              marks(response_id,at) AS ({marks}),
@@ -109,23 +110,25 @@ def _subject_source(user, task_ids, weights, highlights):
         SELECT t.task_id, 0,
                COALESCE(SUM(u.weight),0),
                COALESCE(SUM(CASE
-                   WHEN c.subject_completed_at IS NOT NULL THEN u.weight
+                   WHEN COALESCE(w.completed_at,c.subject_completed_at) IS NOT NULL THEN u.weight
                    WHEN c.subject_status_reset_at IS NOT NULL
                        THEN CASE WHEN h.at > c.subject_status_reset_at THEN u.weight ELSE 0 END
                    WHEN h.response_id IS NOT NULL
                         OR c.response_practice_started_at IS NOT NULL
                         OR c.state <> %s OR v.response_id IS NOT NULL THEN u.weight
                    ELSE 0 END),0),
-               COALESCE(SUM(CASE WHEN c.subject_completed_at IS NOT NULL THEN u.weight ELSE 0 END),0),
+               COALESCE(SUM(CASE WHEN COALESCE(w.completed_at,c.subject_completed_at) IS NOT NULL THEN u.weight ELSE 0 END),0),
                0
         FROM tasks t LEFT JOIN units u ON u.task_id=t.task_id
         LEFT JOIN study_card c ON c.response_id=u.response_id AND c.user_id=%s AND c.card_type=%s
+            AND c.response_id NOT IN ({written_sql})
+        LEFT JOIN study_writtenresponsecompletion w ON w.response_id=u.response_id AND w.user_id=%s
         LEFT JOIN marks h ON h.response_id=u.response_id
         LEFT JOIN vocabulary v ON v.response_id=u.response_id
         GROUP BY t.task_id
     """, (
         *unit_params, *mark_params, *vocabulary_params, *task_params,
-        str(CardState.NEW), user.pk, str(CardType.SPINE),
+        str(CardState.NEW), user.pk, str(CardType.SPINE), *written_params, user.pk,
     )
 
 

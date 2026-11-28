@@ -282,22 +282,6 @@ class EeWritingContentTests(SimpleTestCase):
                 for sujet in canonical:
                     self.assertEqual(len(sujet.versions), 1, sujet.source_key)
 
-    def test_theme_vocabulary_covers_every_tache_two_theme(self):
-        phrases = content.parse_ee_tache_two_theme_vocabulary()
-        themes, _ = content.load_ee_subject_themes(2)
-        theme_names = {
-            content.ee_subject_theme_name(2, theme)
-            for theme in themes
-        }
-
-        self.assertEqual(len(phrases), 220)
-        self.assertEqual(
-            {phrase.vocabulary_theme for phrase in phrases},
-            theme_names,
-        )
-        self.assertTrue(all(phrase.tier == "theme" for phrase in phrases))
-        self.assertEqual(len({phrase.phrase_id for phrase in phrases}), 220)
-
     def test_every_equivalent_occurrence_points_to_one_canonical_slug(self):
         for tache in (1, 2):
             with self.subTest(tache=tache):
@@ -969,7 +953,7 @@ class EeWritingPageTests(TestCase):
     def setUpTestData(cls):
         command = Command()
         task_by_slug = command._import_sections(content.load_sections())
-        theme_by_name = command._import_themes(
+        command._import_themes(
             [
                 *content.ee_writing_themes(1),
                 *content.ee_writing_themes(2),
@@ -982,11 +966,6 @@ class EeWritingPageTests(TestCase):
                 task_by_slug,
                 task_key=f"ee/tache-{tache}",
             )
-        command._import_phrases(
-            content.parse_ee_tache_two_theme_vocabulary(),
-            {},
-            theme_by_name,
-        )
         cls.tasks = {
             tache: task_by_slug[f"ee/tache-{tache}"]
             for tache in (1, 2)
@@ -1027,21 +1006,12 @@ class EeWritingPageTests(TestCase):
                         "theme_vocabulary",
                         response.context,
                     )
+                    self.assertContains(response, "data-task-choice", count=2)
+                    self.assertContains(response, "AI Practice Prompt")
                 else:
-                    self.assertEqual(
-                        response.context["theme_vocabulary"]["phrase_count"],
-                        220,
-                    )
-                self.assertContains(response, "data-task-choice", count=2)
-                self.assertContains(response, "AI Practice Prompt")
-                self.assertContains(
-                    response,
-                    'data-prompt-copy-source="ee-ai-practice-prompt-content"',
-                )
-                self.assertEqual(
-                    response.context["ai_practice_prompt"],
-                    content.load_ee_ai_examiner_prompt(tache),
-                )
+                    self.assertNotContains(response, 'data-task-choice="vocabulary"')
+                    self.assertNotContains(response, "AI Practice Prompt")
+                    self.assertNotContains(response, "memory-overview-hero__metrics")
 
                 subjects = self.client.get(
                     reverse(
@@ -1180,10 +1150,12 @@ class EeWritingPageTests(TestCase):
                     self.assertContains(response, "https://translate.google.com/")
                     if route.startswith("study:writing_sujet_"):
                         self.assertContains(response, "Publication")
-                    else:
+                    elif tache == 1 or route == "study:task_browse":
                         self.assertContains(
                             response, f'data-writing-methodology="{tache}"', count=1
                         )
+                    else:
+                        self.assertNotContains(response, f'data-writing-methodology="{tache}"')
 
     def test_deduplicated_directories_keep_first_subject_and_shared_progress(self):
         for tache, distinct in ((1, 63), (2, 70)):
@@ -1568,99 +1540,6 @@ class EeWritingPageTests(TestCase):
                     'Ma version <span class="chip chip--accent">Personnelle</span></div>',
                     html=True,
                 )
-
-    def test_theme_vocabulary_reuses_shared_directory_and_progress(self):
-        for tache in (2,):
-            task = self.tasks[tache]
-            with self.subTest(tache=tache):
-                directory = self.client.get(
-                    reverse(
-                        "study:task_phrases",
-                        args=[task.part.slug, task.slug],
-                    )
-                )
-                self.assertTemplateUsed(directory, "study/vocabulary/task_vocabulary.html")
-                self.assertEqual(directory.context["theme_count"], 11)
-                self.assertEqual(directory.context["phrase_count"], 220)
-                self.assertEqual(directory.context["batch_count"], 44)
-                self.assertContains(
-                    directory,
-                    "data-theme-vocabulary-directory-item",
-                    count=11,
-                )
-
-                first = directory.context["themes"][0]
-                assert_vocabulary_lot_tables(
-                    self, first["url"],
-                    {
-                        "part": task.part.slug, "task": task.slug,
-                        "kind": "theme_vocab", "theme": first["theme"].slug,
-                    },
-                    "phrase_sections",
-                )
-                detail = self.client.get(first["url"])
-                self.assertTemplateUsed(
-                    detail,
-                    "study/vocabulary/theme_vocabulary_detail.html",
-                )
-                self.assertEqual(detail.context["phrase_count"], 20)
-                self.assertEqual(len(detail.context["phrase_sections"]), 4)
-                self.assertEqual(
-                    [
-                        len(section["phrases"])
-                        for section in detail.context["phrase_sections"]
-                    ],
-                    [5, 5, 5, 5],
-                )
-                self.assertEqual(len(detail.context["review_batches"]), 4)
-
-                phrase = detail.context["phrase_sections"][0]["phrases"][0]
-                marked = self.client.post(
-                    phrase.progress_url,
-                    {"completed": "1"},
-                    HTTP_X_REQUESTED_WITH="fetch",
-                )
-                self.assertEqual(marked.status_code, 200)
-                self.assertEqual(marked.json()["learned"], 1)
-
-    def test_direct_theme_vocabulary_revisit_links_back_to_its_theme(self):
-        task = self.tasks[2]
-        phrase = Phrase.objects.filter(
-            vocabulary_theme__task=task,
-            is_active=True,
-        ).select_related("vocabulary_theme").first()
-        card = self.user.study_cards.get(
-            phrase=phrase,
-            card_type=CardType.PHRASE_PRODUCTION,
-        )
-        card.needs_revisit = True
-        card.revisit_added_at = timezone.now()
-        card.save(update_fields=["needs_revisit", "revisit_added_at"])
-
-        response = self.client.get(
-            reverse(
-                "study:task_revisit_list",
-                args=[task.part.slug, task.slug],
-            )
-        )
-        item = next(
-            item
-            for group in response.context["revisit_groups"]
-            for item in group["items"]
-            if item["card"].pk == card.pk
-        )
-        expected = reverse(
-            "study:task_vocabulary_theme",
-            args=[
-                task.part.slug,
-                task.slug,
-                phrase.vocabulary_theme.slug,
-            ],
-        )
-        self.assertEqual(
-            item["url"],
-            expected + f"#phrase-{phrase.phrase_id}",
-        )
 
     def test_multiline_subject_keeps_its_visible_structure(self):
         task = self.tasks[1]

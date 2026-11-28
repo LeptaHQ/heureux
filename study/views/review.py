@@ -35,7 +35,9 @@ from ..models import (
 )
 from study.review.progress import mark_card_started, subject_progress_by_response
 from study.db.querysets import lean_prompt_rows
-from study.catalogue.retirement import is_retired_vocabulary_scope, is_retired_vocabulary_task
+from study.catalogue.retirement import (
+    is_retired_vocabulary_scope, is_retired_vocabulary_task, is_written_review_scope,
+)
 from study.navigation.routing import (
     comprehension_vocabulary_url,
     prompt_detail_url,
@@ -73,6 +75,8 @@ FOCUSED_REVIEW_KINDS = {"revisit", "weak"}
 
 
 def _retired_review_response(scope):
+    if is_written_review_scope(scope):
+        return JsonResponse({"error": "Cette révision n’existe plus."}, status=404)
     if is_retired_vocabulary_scope(scope):
         return JsonResponse(
             {"error": "Ce vocabulaire n’existe plus."},
@@ -97,16 +101,7 @@ def _review_card_payload(card, user, scope=None):
     scope = scope or {}
     prompt = None
     response = card.response if card.response_id else None
-    task = response.theme.task if response is not None else None
-    uses_prompt_variant = response is not None and (
-        response.semantic_group
-        or (
-            task is not None
-            and task.part.slug == "ee"
-            and task.slug == "tache-3"
-        )
-    )
-    if uses_prompt_variant:
+    if response is not None and response.semantic_group:
         if scope.get("prompt"):
             prompt = get_object_or_404(
                 Prompt.objects.select_related("theme__task__part"),
@@ -237,6 +232,8 @@ def _resolved_review_scope(
     saved = session.scope
     if isinstance(saved, dict) and (saved or session.current_card_id):
         current = {key: value for key, value in saved.items() if key not in {"model", "personal"}}
+        if is_written_review_scope(current):
+            return {"kind": "spine"}, True
         return current, current != saved
     return {"kind": "spine"}, True
 
@@ -292,6 +289,8 @@ def review(
     comprehension_mode=None,
     test_slug=None,
 ):
+    if part_slug == "ee":
+        raise Http404
     route_scope = {}
     if task_slug is not None:
         task = _route_task(part_slug, task_slug)
@@ -320,7 +319,7 @@ def review(
             session,
             route_scope=route_scope,
         )
-        if is_retired_vocabulary_scope(scope):
+        if is_written_review_scope(scope) or is_retired_vocabulary_scope(scope):
             raise Http404
         if explicit and (
             session.scope != scope or request.GET.get("reset") == "1"
@@ -489,6 +488,8 @@ def _card_state_locked(
 
 @require_GET
 def review_hub(request, part_slug, task_slug):
+    if part_slug == "ee":
+        raise Http404
     task = _route_task(part_slug, task_slug)
     part = task.part
     now = timezone.now()
@@ -580,16 +581,6 @@ def review_hub(request, part_slug, task_slug):
                 "review_url": review_url(theme_scope),
             }
         )
-    ee_tache_three = (
-        (part.slug, task.slug) == content_module.EE_TACHE_THREE_TASK
-        and Response.objects.filter(
-            content_key__startswith=(
-                content_module.EE_TACHE_THREE_CONTENT_PREFIX
-            ),
-            theme__task=task,
-            is_active=True,
-        ).exists()
-    )
     return render(
         request,
         "study/review/review_hub.html",
@@ -616,7 +607,6 @@ def review_hub(request, part_slug, task_slug):
                 {**scope, "kind": "weak", "content": "spine"}
             ),
             "themes": themes,
-            "ee_tache_three": ee_tache_three,
         },
     )
 
@@ -845,6 +835,8 @@ def _canonical_prompts_by_response(response_ids) -> dict:
 
 def revisit_list(request, part_slug=None, task_slug=None):
     """Persistent list of cards marked with the Revisit review action."""
+    if part_slug == "ee":
+        raise Http404
     if bool(task_slug) and not part_slug:
         raise Http404
     task = _route_task(part_slug, task_slug) if task_slug else None

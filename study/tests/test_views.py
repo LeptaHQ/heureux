@@ -54,6 +54,7 @@ from study.models import (
     ReviewLog,
     ReviewSession,
     Settings,
+    WrittenResponseCompletion,
 )
 from study.expression.personalization import effective_response
 from study.navigation.routing import (
@@ -1371,14 +1372,7 @@ class EeTacheThreePageTests(TestCase):
             personalized,
             "data-annotation-legacy-source-keys",
         )
-        review = self.client.get(
-            reverse("study:review_next"),
-            {"kind": "spine", "response": prompt.response_id},
-        ).json()
-        self.assertEqual(
-            review["annotation_source_key"],
-            personal_annotation_key,
-        )
+        self.assertNotIn("response_review_url", personalized.context)
         alias = prompt.response.prompts.filter(is_canonical=False).first()
         self.assertIsNotNone(alias)
         alias_detail = self.client.get(prompt_detail_url(alias))
@@ -1391,22 +1385,7 @@ class EeTacheThreePageTests(TestCase):
             f'data-annotation-source-key="{alias_annotation_key}"',
             count=1,
         )
-        self.assertIn(
-            f"prompt={alias.pk}",
-            alias_detail.context["response_review_url"],
-        )
-        alias_review = self.client.get(
-            reverse("study:review_next"),
-            {
-                "kind": "spine",
-                "response": prompt.response_id,
-                "prompt": alias.pk,
-            },
-        ).json()
-        self.assertEqual(
-            alias_review["annotation_source_key"],
-            alias_annotation_key,
-        )
+        self.assertNotIn("response_review_url", alias_detail.context)
         from .test_ee_tache_three_memory_translations import AnnotationRootText
 
         parser = AnnotationRootText()
@@ -1790,9 +1769,7 @@ class EeTacheThreePageTests(TestCase):
                 ).select_related("response", "theme__task__part")
             }
             canonical = prompts[group["canonical"]].response
-            card = Card.objects.get(user=self.user, response=canonical)
-            card.subject_completed_at = timezone.now()
-            card.save(update_fields=["subject_completed_at"])
+            WrittenResponseCompletion.objects.create(user=self.user, response=canonical)
             for member in group["members"]:
                 with self.subTest(member=member):
                     prompt = prompts[member]
@@ -1814,18 +1791,13 @@ class EeTacheThreePageTests(TestCase):
         response = self.client.get(self._task_url("study:task_detail"))
 
         self.assertEqual(response.status_code, 200)
-        self.assertTemplateUsed(response, "study/expression/ee/tache_3/ee_tache_three_overview.html")
+        self.assertTemplateUsed(response, "study/expression/ee/ee_writing_overview.html")
         self.assertEqual(response.context["theme_count"], 11)
         self.assertEqual(response.context["month_count"], 11)
         self.assertEqual(response.context["subject_count"], 138)
         self.assertEqual(response.context["distinct_count"], 78)
         from study.expression.ee.formulations.catalogue import get_ee_formulations
         self.assertEqual(response.context["formulation_count"], len(get_ee_formulations().entries))
-        self.assertContains(
-            response,
-            "data-ee-tache-three-overview-entry",
-            count=2,
-        )
         self.assertContains(response, "data-task-choice", count=2)
         self.assertNotContains(response, "data-collection-view-toggle")
         self.assertContains(
@@ -1840,15 +1812,10 @@ class EeTacheThreePageTests(TestCase):
             response,
             self._task_url("study:task_phrases"),
         )
-        self.assertContains(response, "AI Practice Prompt")
-        self.assertEqual(
-            response.context["ai_practice_prompt"],
-            content_module.load_ee_ai_examiner_prompt(3),
-        )
+        self.assertNotContains(response, "AI Practice Prompt")
+        self.assertNotContains(response, "memory-overview-hero__metrics")
         self.assertContains(response, "formulations apprises")
-        self.assertContains(response, "Gérer les trois tâches")
-        self.assertContains(response, "<strong>60 minutes</strong>", html=True)
-        self.assertContains(response, 'data-writing-methodology="3"', count=1)
+        self.assertNotContains(response, 'data-writing-methodology="3"')
         self.assertNotContains(response, "formation-tcfcanada")
         self.assertNotContains(
             response,
@@ -2011,7 +1978,6 @@ class EeTacheThreePageTests(TestCase):
     def test_theme_page_is_a_focused_subject_directory(self):
         prompt = self._first_prompt()
         response = self.client.get(theme_detail_url(prompt.theme))
-        review = self.client.get(response.context["review_url"])
         expected_count = Prompt.objects.filter(theme=prompt.theme).values("response_id").distinct().count()
 
         self.assertEqual(response.status_code, 200)
@@ -2029,13 +1995,9 @@ class EeTacheThreePageTests(TestCase):
             "data-ee-tache-three-subject-row",
             count=expected_count,
         )
-        self.assertContains(response, "Pratiquer ce thème")
+        self.assertNotContains(response, "Pratiquer ce thème")
         self.assertNotContains(response, "publications liées")
         self.assertContains(response, "data-collection-view-toggle")
-        self.assertContains(
-            review,
-            f"Thème · {prompt.theme.display_name}".replace("&", "&amp;"),
-        )
 
     def test_response_breadcrumb_uses_theme_and_month(self):
         prompt = self._first_prompt()
@@ -2061,7 +2023,7 @@ class EeTacheThreePageTests(TestCase):
         self.assertContains(response, "Version de l’auteur")
         self.assertNotContains(response, "Pratiquer ce thème")
         self.assertNotIn("theme_review_url", response.context)
-        self.assertContains(response, 'aria-label="Pratiquer cette réponse"', count=1)
+        self.assertNotContains(response, 'aria-label="Pratiquer cette réponse"')
         self.assertContains(response, "tache-two-consigne")
         self.assertContains(response, "Copier le sujet")
         self.assertContains(
@@ -2235,7 +2197,7 @@ class EeTacheThreePageTests(TestCase):
             response.context["ee_subject_copy_text"],
         )
 
-    def test_practice_and_memory_pages_use_ee_task_language(self):
+    def test_removed_practice_and_legacy_memory_routes(self):
         overview = self.client.get(
             self._task_url("study:task_detail")
         )
@@ -2250,9 +2212,7 @@ class EeTacheThreePageTests(TestCase):
         self.assertContains(overview, "Formulations")
         self.assertNotContains(overview, "4</b> collections")
         self.assertNotContains(overview, ">Mémoires<", html=False)
-        self.assertEqual(practice.status_code, 200)
-        self.assertContains(practice, "Choisir un thème")
-        self.assertNotContains(practice, "Choisir un mois")
+        self.assertEqual(practice.status_code, 404)
         self.assertRedirects(memories, reverse("study:ee_formulations"), fetch_redirect_response=False)
         for number in range(1, 5):
             response = self.client.get(reverse(
@@ -3223,15 +3183,14 @@ class TaskOrganizationTests(TestCase):
                 args=[written_task.part.slug, written_task.slug],
             )
         )
-        self.assertContains(practice, "Choisir un thème")
-        self.assertNotContains(practice, "Choisir un mois")
+        self.assertEqual(practice.status_code, 404)
 
 
 class CategoryBatchViewsTests(TestCase):
     def setUp(self):
         self.user = factories.make_user("batcher")
         self.client.force_login(self.user)
-        task = factories.make_task(factories.make_part("ee"), "tache-2")
+        task = factories.make_task(factories.make_part("eo"), "tache-4")
         self.response = factories.make_response(
             theme=factories.make_theme("batch-vocabulary", task=task),
         )
@@ -4197,7 +4156,7 @@ class ReviewFlowTests(TestCase):
         )
 
     def test_suspended_subject_vocabulary_does_not_block_vocabulary_completion(self):
-        active_task = factories.make_task(factories.make_part("ee"), "tache-2")
+        active_task = factories.make_task(factories.make_part("eo"), "tache-4")
         theme = self.card.response.theme
         theme.task = active_task
         theme.save(update_fields=["task"])

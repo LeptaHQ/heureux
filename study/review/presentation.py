@@ -350,14 +350,7 @@ def _spine_payload(card: Card, *, prompt=None, model_only=False, personal=None) 
     arguments = annotation_arguments(canonical, content)
     task = response.theme.task
     annotation_key = f"response:{response.content_key}"
-    if canonical is not None and (
-        response.semantic_group
-        or (
-            task is not None
-            and task.part.slug == "ee"
-            and task.slug == "tache-3"
-        )
-    ):
+    if canonical is not None and response.semantic_group:
         from study.expression.eo.history import variant_annotation_key
         annotation_key = variant_annotation_key(canonical, content)
     tache_two_subject = (

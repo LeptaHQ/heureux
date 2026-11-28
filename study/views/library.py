@@ -64,6 +64,7 @@ from ..models import (
     WritingSujet,
     WritingSujetCompletion,
     WritingResponseOverride,
+    WrittenResponseCompletion,
 )
 from study.navigation import routing
 from study.notes.anchors import (
@@ -131,7 +132,6 @@ from .helpers import (
     _tache_two_subject_month,
     _tache_two_subject_batch,
     _tache_two_theme_progress,
-    _theme_vocabulary_batch_summary as _aggregate_vocabulary_batches,
     batch_rows,
     deck_stats,
     deck_stats_from_rows,
@@ -672,14 +672,6 @@ def _ee_tache_three_subject_context(user, task, *, deduplicate=False):
                 "theme": theme,
                 "subjects": subjects,
                 "subject_count": len(subjects),
-                "review_url": review_url(
-                    {
-                        "kind": "spine",
-                        "part": task.part.slug,
-                        "task": task.slug,
-                        "theme": theme.slug,
-                    }
-                ),
                 **summary,
             }
         )
@@ -1063,6 +1055,7 @@ def task_detail(request, part_slug, task_slug):
             "part": task.part,
             "task": task,
             **subject_context,
+            "theme_count": subject_context["category_count"],
             "subject_summary": {
                 "progress": subject_context["subject_progress"],
                 "completed": subject_context[
@@ -1075,9 +1068,6 @@ def task_detail(request, part_slug, task_slug):
                     0,
                 ),
             },
-            "ai_practice_prompt": (
-                content_module.load_ee_ai_examiner_prompt(writing_tache)
-            ),
         }
         if writing_tache == 1:
             catalog = get_ee_formulations(1)
@@ -1085,6 +1075,8 @@ def task_detail(request, part_slug, task_slug):
                 request.user, catalog,
             )
             context.update({
+                "ai_practice_prompt": content_module.load_ee_ai_examiner_prompt(1),
+                "formulations_url": reverse("study:ee_tache_one_formulations"),
                 "formulation_count": len(catalog.entries),
                 "formulation_category_count": len(catalog.categories),
                 "formulation_summary": {
@@ -1093,12 +1085,6 @@ def task_detail(request, part_slug, task_slug):
                     "total": formulations_progress.total,
                 },
             })
-        else:
-            context["theme_vocabulary"] = (
-                _ee_tache_two_theme_vocabulary_overview_context(
-                    request.user, task,
-                )
-            )
         return render(
             request,
             "study/expression/ee/ee_writing_overview.html",
@@ -1113,19 +1099,19 @@ def task_detail(request, part_slug, task_slug):
         formulations_progress = subject_context.pop("_formulation_progress")
         return render(
             request,
-            "study/expression/ee/tache_3/ee_tache_three_overview.html",
+            "study/expression/ee/ee_writing_overview.html",
             {
                 "part": task.part,
                 "task": task,
                 **subject_context,
+                "writing_tache": 3,
+                "sujet_count": subject_context["subject_count"],
+                "formulations_url": reverse("study:ee_formulations"),
                 "formulation_count": len(catalog.entries),
-                "category_count": len(catalog.categories),
+                "formulation_category_count": len(catalog.categories),
                 "formulation_summary": {"progress": formulations_progress,
                                         "completed": formulations_progress.completed,
                                         "total": formulations_progress.total},
-                "ai_practice_prompt": (
-                    content_module.load_ee_ai_examiner_prompt(3)
-                ),
             },
         )
 
@@ -1245,7 +1231,9 @@ def _scope_filters(request, forced_task=None, forced_part_slug=None):
                 "study:part_stats",
                 args=[forced_task.part.slug],
             ),
-            "scope_review_url": review_url({**scope, "kind": "spine"}),
+            "scope_review_url": (
+                review_url({**scope, "kind": "spine"}) if forced_task.part.slug != "ee" else ""
+            ),
             "scope_label": f"{forced_task.part.short_name} · {forced_task.name}",
             "scope": scope,
             "task": forced_task,
@@ -1345,7 +1333,7 @@ def _scope_filters(request, forced_task=None, forced_part_slug=None):
             else ""
         ),
         "scope_review_url": (
-            review_url({**scope, "kind": "spine"}) if scope else ""
+            review_url({**scope, "kind": "spine"}) if scope and part_slug != "ee" else ""
         ),
         "scope_label": scope_label(scope),
         "scope": scope,
@@ -1993,7 +1981,6 @@ def theme_detail(request, part_slug, task_slug, slug):
                     "distinct_count": len(subject_progress),
                     **stats,
                 },
-                "review_url": review_url(review_scope),
             },
         )
     oral_directory = task.part.slug == "eo" and task.slug in {"tache-2", "tache-3"}
@@ -2015,8 +2002,8 @@ def theme_detail(request, part_slug, task_slug, slug):
             "part": task.part,
             "rows": rows,
             "stats": stats,
-            "review_batches": _review_batches(review_scope, request.user),
-            "review_url": review_url(review_scope),
+            "review_batches": _review_batches(review_scope, request.user) if part_slug != "ee" else [],
+            "review_url": review_url(review_scope) if part_slug != "ee" else "",
             "publication_count": publication_count,
             "subject_deduplication_available": oral_directory,
             "deduplicate_subjects": deduplicate,
@@ -2121,64 +2108,9 @@ TACHE_TWO_THEME_VOCABULARY_SECTIONS = (
     },
 )
 
-EE_TACHE_TWO_THEME_VOCABULARY_SECTIONS = (
-    {
-        "category": "EE Tâche 2 · Repères temporels",
-        "title": "Repères temporels",
-        "short_title": "repères",
-        "description": (
-            "Des transitions pour situer les événements et faire avancer "
-            "le récit avec clarté."
-        ),
-        "icon": "arrow-right",
-    },
-    {
-        "category": "EE Tâche 2 · Verbes du récit",
-        "title": "Verbes du récit",
-        "short_title": "verbes",
-        "description": (
-            "Des verbes et collocations pour raconter des actions avec "
-            "des temps du passé bien maîtrisés."
-        ),
-        "icon": "pen-line",
-    },
-    {
-        "category": "EE Tâche 2 · Détails et impressions",
-        "title": "Détails et impressions",
-        "short_title": "impressions",
-        "description": (
-            "Des formulations concrètes pour décrire une ambiance, une "
-            "réaction et ce qui vous a marqué."
-        ),
-        "icon": "target",
-    },
-    {
-        "category": "EE Tâche 2 · Commentaires et recommandations",
-        "title": "Commentaires et recommandations",
-        "short_title": "commentaires",
-        "description": (
-            "Des constructions pour expliquer une leçon, donner un avis "
-            "ou formuler un conseil pertinent."
-        ),
-        "icon": "messages",
-    },
-)
 
 
 def _theme_vocabulary_phrases(task, theme=None):
-    if (task.part.slug, task.slug) == content_module.EE_TACHE_TWO_TASK:
-        phrases = lean_phrase_rows(
-            Phrase.objects.filter(
-                tier=PhraseTier.THEME,
-                is_active=True,
-                vocabulary_theme__is_active=True,
-                vocabulary_theme__task=task,
-            )
-        )
-        if theme is not None:
-            phrases = phrases.filter(vocabulary_theme=theme)
-        return phrases
-
     phrases = lean_phrase_rows(
         Phrase.objects.filter(
             tier=PhraseTier.THEME,
@@ -2629,156 +2561,6 @@ def theme_vocabulary_progress(
         ),
     )
 
-
-def _ee_tache_two_theme_vocabulary_context(user, task):
-    tache = 2
-    taxonomy, _subject_mapping = _ee_subject_theme_data(tache)
-    model_slug_by_source = {
-        item.slug: f"ee-tache-{tache}-{item.slug}" for item in taxonomy
-    }
-    theme_models = Theme.objects.filter(
-        task=task,
-        is_active=True,
-        slug__in=model_slug_by_source.values(),
-    ).in_bulk(field_name="slug")
-    phrase_counts = {
-        (row["vocabulary_theme__slug"], row["category__name"]): row["total"]
-        for row in _theme_vocabulary_phrases(task)
-        .filter(vocabulary_theme__isnull=False)
-        .order_by()
-        .values("vocabulary_theme__slug", "category__name")
-        .annotate(total=Count("pk", distinct=True))
-    }
-    ordered_themes = [
-        (theme_data, theme_models[model_slug_by_source[theme_data.slug]])
-        for theme_data in taxonomy
-        if model_slug_by_source[theme_data.slug] in theme_models
-    ]
-    task_batches, batches_by_theme = _theme_vocabulary_directory_batches(
-        task,
-        user,
-        [theme for _theme_data, theme in ordered_themes],
-    )
-    themes = []
-    for theme_data, theme in ordered_themes:
-        section_counts = [
-            {
-                **section_data,
-                "count": phrase_counts.get(
-                    (theme.slug, section_data["category"]),
-                    0,
-                ),
-            }
-            for section_data in EE_TACHE_TWO_THEME_VOCABULARY_SECTIONS
-        ]
-        batches = batches_by_theme[theme.slug]
-        next_batch = next(
-            (batch for batch in batches if batch["is_next"]),
-            None,
-        )
-        themes.append(
-            {
-                "data": theme_data,
-                "theme": theme,
-                "phrase_count": sum(
-                    section_data["count"]
-                    for section_data in section_counts
-                ),
-                "section_counts": section_counts,
-                "batch_count": len(batches),
-                "summary": _theme_vocabulary_batch_summary(batches),
-                "url": reverse(
-                    "study:task_vocabulary_theme",
-                    args=[task.part.slug, task.slug, theme.slug],
-                ),
-                "review_url": (
-                    next_batch["review_url"] if next_batch else ""
-                ),
-            }
-        )
-
-    next_batch = next(
-        (batch for batch in task_batches if batch["is_next"]),
-        None,
-    )
-    return {
-        "themes": themes,
-        "theme_count": len(themes),
-        "phrase_count": sum(item["phrase_count"] for item in themes),
-        "batch_count": len(task_batches),
-        "summary": _theme_vocabulary_batch_summary(task_batches),
-        "theme_status_counts": _theme_vocabulary_status_counts(themes),
-        "review_url": next_batch["review_url"] if next_batch else "",
-        "mixed_review_url": review_url(_theme_vocabulary_scope(task)),
-        "vocabulary_description": (
-            "Repères et formulations pour raconter une expérience."
-        ),
-    }
-
-
-def _ee_tache_two_theme_vocabulary_overview_context(user, task):
-    batch_count, progress = _aggregate_vocabulary_batches(_theme_vocabulary_scope(task), user)
-    return {
-        "theme_count": len(_ee_subject_theme_data(2)[0]),
-        "phrase_count": _theme_vocabulary_phrases(task).count(),
-        "batch_count": batch_count,
-        "summary": {
-            "progress": progress, "completed": progress.completed, "total": progress.total,
-            "started_new": max(progress.started - progress.completed, 0),
-        },
-    }
-
-
-def _ee_tache_two_theme_vocabulary_directory(request, task):
-    return render(
-        request,
-        "study/vocabulary/task_vocabulary.html",
-        {
-            "part": task.part,
-            "task": task,
-            "section": "vocabulary",
-            **_ee_tache_two_theme_vocabulary_context(request.user, task),
-        },
-    )
-
-
-def _ee_tache_two_theme_vocabulary_detail(request, task, theme):
-    theme_data = next(
-        (
-            item
-            for item in _ee_subject_theme_data(2)[0]
-            if f"ee-tache-2-{item.slug}" == theme.slug
-        ),
-        None,
-    )
-    if theme_data is None:
-        raise Http404
-    return render(
-        request,
-        "study/vocabulary/theme_vocabulary_detail.html",
-        _theme_vocabulary_detail_context(
-            request,
-            task=task,
-            theme=theme,
-            theme_data=theme_data,
-            sections=EE_TACHE_TWO_THEME_VOCABULARY_SECTIONS,
-            section="vocabulary",
-            directory_url=reverse(
-                "study:task_phrases",
-                args=[task.part.slug, task.slug],
-            ),
-            back_label="Tous les thèmes",
-            vocabulary_label="Vocabulaire",
-            hero_description=(
-                "Mémorisez des formulations pour structurer un récit, "
-                "préciser vos impressions et commenter votre expérience."
-            ),
-            pathways_description=(
-                "Progressez des repères temporels vers les verbes du "
-                "récit, les impressions et les recommandations."
-            ),
-        ),
-    )
 
 def _subject_navigation_items(items, *, key, deduplicate):
     if deduplicate:
@@ -3538,23 +3320,31 @@ def subject_completion(request, part_slug, task_slug, response_id):
             )
         return HttpResponseBadRequest("État de progression invalide.")
 
-    card, _created = Card.objects.get_or_create(
-        user=request.user,
-        card_type=CardType.SPINE,
-        response_id=route_prompt.response_id,
-    )
     completed_at = timezone.now() if completed == "1" else None
-    changes = {"subject_completed_at": completed_at}
     hidden_highlight_ids = []
-    if reset_status:
-        changes["subject_status_reset_at"] = timezone.now()
-        changes["subject_started_at"] = None
-        hidden_highlight_ids = hide_subject_highlights(request.user, route_prompt.response_id)
-    elif completed == "1":
-        changes["subject_status_reset_at"] = None
-        if card.subject_status_reset_at is not None:
-            changes["subject_started_at"] = completed_at
-    Card.objects.filter(pk=card.pk).update(**changes)
+    if part_slug == "ee":
+        target = {"user": request.user, "response_id": route_prompt.response_id}
+        if completed_at is not None:
+            WrittenResponseCompletion.objects.get_or_create(
+                **target, defaults={"completed_at": completed_at},
+            )
+        else:
+            WrittenResponseCompletion.objects.filter(**target).delete()
+    else:
+        card, _created = Card.objects.get_or_create(
+            user=request.user, card_type=CardType.SPINE,
+            response_id=route_prompt.response_id,
+        )
+        changes = {"subject_completed_at": completed_at}
+        if reset_status:
+            changes["subject_status_reset_at"] = timezone.now()
+            changes["subject_started_at"] = None
+            hidden_highlight_ids = hide_subject_highlights(request.user, route_prompt.response_id)
+        elif completed == "1":
+            changes["subject_status_reset_at"] = None
+            if card.subject_status_reset_at is not None:
+                changes["subject_started_at"] = completed_at
+        Card.objects.filter(pk=card.pk).update(**changes)
     progress = subject_progress_by_response(
         request.user,
         {route_prompt.response_id},
@@ -3673,7 +3463,7 @@ def family_detail(request, part_slug, task_slug, slug):
                     "task": task.slug,
                     "family": family.slug,
                 }
-            ),
+            ) if part_slug != "ee" else "",
         },
     )
 
@@ -4028,7 +3818,7 @@ def response_detail(request, part_slug, task_slug, prompt_id):
                     **task_scope, "kind": "spine",
                     "response": str(response.pk), "prompt": str(selected_prompt.pk),
                 })}
-                if (task.part.slug, task.slug) not in {
+                if part_slug != "ee" and (task.part.slug, task.slug) not in {
                     content_module.QUESTION_BANK_TASK,
                     content_module.EO_TACHE_THREE_TASK,
                 }
@@ -4910,17 +4700,6 @@ def phrases(
         if vocabulary_theme_slug
         else None
     )
-    if (
-        task
-        and (task.part.slug, task.slug) == content_module.EE_TACHE_TWO_TASK
-        and category_slug is None
-        and test_slug is None
-    ):
-        if vocabulary_theme is not None:
-            return _ee_tache_two_theme_vocabulary_detail(
-                request, task, vocabulary_theme,
-            )
-        return _ee_tache_two_theme_vocabulary_directory(request, task)
     functional_names = FUNCTIONAL_PHRASE_CATEGORY_NAMES
     category_descriptions = {
         "Structurer et prendre position": (
@@ -5688,6 +5467,10 @@ def _learning_activity(scope, user, scoped_cards, logs_base, now):
                 "updated_at",
             ),
         ])
+        written = WrittenResponseCompletion.objects.filter(user=user, response__is_active=True)
+        if task:
+            written = written.filter(response__theme__task__slug=task)
+        sources.append(("subjects", "Sujets terminés", written, "completed_at"))
     if not scope:
         sources.append(
             (
@@ -5908,7 +5691,7 @@ def stats(request, part_slug=None, task_slug=None):
         )
     elif scope.get("part"):
         theme_qs = theme_qs.filter(task__part__slug=scope["part"])
-    theme_rows = list(theme_qs)
+    theme_rows = list(theme_qs.exclude(task__part__slug="ee"))
     # One grouped aggregate for every theme on the page: a response card always
     # targets one response, so grouping the learner's response cards by that
     # response's theme selects exactly the cards the per-theme filter did.

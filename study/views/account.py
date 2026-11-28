@@ -11,7 +11,7 @@ from django.contrib.auth import (
 )
 from django.db import transaction
 from django.db.utils import IntegrityError
-from django.db.models import Prefetch
+from django.db.models import F, Prefetch
 from django.http import HttpResponseBadRequest, JsonResponse
 from django.shortcuts import redirect, render
 from django.urls import reverse
@@ -66,6 +66,7 @@ from ..models import (
     WritingResponseOverride,
     WritingSimulationAttempt,
     WritingSujetCompletion,
+    WrittenResponseCompletion,
 )
 
 from .review import (
@@ -75,7 +76,7 @@ from .review import (
 from study.learning.practice import lock_course_user, public_snapshot
 from study.simulation.oral_jobs import lock_simulations
 
-ACCOUNT_EXPORT_VERSION = 14
+ACCOUNT_EXPORT_VERSION = 15
 
 
 def _auth_redirect(request):
@@ -368,6 +369,7 @@ def reset_progress(request):
         ComprehensionTestCompletion.objects.filter(user=request.user).delete()
         ComprehensionQuestionStudy.objects.filter(user=request.user).delete()
         WritingSujetCompletion.objects.filter(user=request.user).delete()
+        WrittenResponseCompletion.objects.filter(user=request.user).delete()
         LearningLessonProgress.objects.filter(user=request.user).delete()
         CourseAttempt.objects.filter(user=request.user).delete()
         CourseProduction.objects.filter(user=request.user).delete()
@@ -786,6 +788,11 @@ def export_account(request):
             .select_related("sujet__task__part")
             .order_by("completed_at", "pk")
         ],
+        "written_response_completions": list(
+            WrittenResponseCompletion.objects.filter(user=request.user)
+            .order_by("completed_at", "pk")
+            .values("completed_at", response_key=F("response__content_key"))
+        ),
         "subject_bookmarks": [
             {
                 "response_key": row["response__content_key"],

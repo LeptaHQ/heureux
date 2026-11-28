@@ -252,16 +252,11 @@ class EePageBudgetTests(QueryBudgetTestCase):
             theme_by_name,
             family_by_name,
         )
-        prompt_index = command._import_prompts(
+        command._import_prompts(
             responses,
             response_by_key,
             theme_by_name,
             family_by_name,
-        )
-        command._import_phrases(
-            content_module.parse_ee_tache_two_theme_vocabulary(),
-            prompt_index,
-            theme_by_name,
         )
         cls.user = factories.make_user("ee-page-budgets")
         provision_user_study_data(cls.user)
@@ -303,19 +298,6 @@ class EePageBudgetTests(QueryBudgetTestCase):
                     f"study:{prefix}_formulation_theme",
                     args=[first_theme.slug],
                 )
-                continue
-            pages[f"t{tache}-vocabulary"] = reverse(
-                "study:task_phrases",
-                args=args,
-            )
-            first_theme = Theme.objects.filter(
-                task=task,
-                is_active=True,
-            ).order_by("order", "pk").first()
-            pages[f"t{tache}-vocabulary-theme"] = reverse(
-                "study:task_vocabulary_theme",
-                args=[task.part.slug, task.slug, first_theme.slug],
-            )
         return pages
 
     def test_full_corpus_pages_stay_within_query_budgets(self):
@@ -327,8 +309,6 @@ class EePageBudgetTests(QueryBudgetTestCase):
             "t1-formulations-theme": 6,
             "t2-overview": 9,
             "t2-subjects": 9,
-            "t2-vocabulary": 8,
-            "t2-vocabulary-theme": 8,
             "t3-overview": 11,
             "t3-subjects": 10,
             "t3-formulations": 6,
@@ -338,8 +318,6 @@ class EePageBudgetTests(QueryBudgetTestCase):
         for name, url in self._pages().items():
             with self.subTest(page=name):
                 self.assertLessEqual(self._query_count(url), budgets[name])
-                if name.endswith("-vocabulary-theme"):
-                    self.assertLessEqual(self._query_count(url + "?batch=1"), budgets[name])
 
     def test_large_subject_directory_is_compressed_for_transfer(self):
         url = reverse(
@@ -446,8 +424,8 @@ class ReviewHubEqualityTests(TestCase):
     def setUp(self):
         self.user = factories.make_user("review-hub")
         self.client.force_login(self.user)
-        self.part = factories.make_part("ee")
-        self.task = factories.make_task(self.part, "tache-3")
+        self.part = factories.make_part("eo")
+        self.task = factories.make_task(self.part, "tache-2")
         self.now = timezone.now()
         self.themes = []
         for index in range(3):

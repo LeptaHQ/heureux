@@ -25,6 +25,7 @@ from study.models import (
     Theme,
     WritingSujet,
     WritingSujetCompletion,
+    WrittenResponseCompletion,
 )
 from study.views.helpers import (
     FUNCTIONAL_PHRASE_CATEGORY_NAMES,
@@ -634,8 +635,9 @@ class ExpressionPathSummaryTests(TestCase):
             keys[1],
             theme=canonical.theme,
         )
-        self.ee_tache_three_card.subject_completed_at = self.now
-        self.ee_tache_three_card.save(update_fields=["subject_completed_at"])
+        WrittenResponseCompletion.objects.create(
+            user=self.user, response=self.ee_tache_three_card.response, completed_at=self.now,
+        )
 
         summaries = expression_task_summaries(
             self.now,
@@ -663,8 +665,9 @@ class ExpressionPathSummaryTests(TestCase):
             keys[1],
             theme=canonical.theme,
         )
-        self.ee_tache_three_card.subject_completed_at = self.now
-        self.ee_tache_three_card.save(update_fields=["subject_completed_at"])
+        WrittenResponseCompletion.objects.create(
+            user=self.user, response=self.ee_tache_three_card.response, completed_at=self.now,
+        )
 
         card = _task_card(
             self.ee_tache_three,

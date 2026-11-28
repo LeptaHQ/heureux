@@ -1,4 +1,20 @@
 {% for path in paths %}
-  {% url 'study:part_detail' path.part.slug as path_url %}
-  {% include "study/shared/partials/path_card.html" with code=path.part.short_name|lower title=path.title available=path.available url=path_url description=path.description action_label="Voir les tâches" only %}
+  {% with code=path.part.short_name|lower %}
+    {% if path.available %}
+      <a class="home-destination home-destination--{{ code }}" href="{% url 'study:part_detail' path.part.slug %}">
+    {% else %}
+      <article class="home-destination home-destination--{{ code }}" aria-disabled="true">
+    {% endif %}
+      <span class="home-destination__icon" aria-hidden="true">{% include "study/shared/partials/skill_icon.html" with skill_code=code only %}</span>
+      <span class="home-destination__copy">
+        <strong>{{ path.title }}</strong>
+        <span>{% if path.available %}{{ path.description }}{% else %}Parcours en préparation{% endif %}</span>
+      </span>
+      {% if path.available %}
+        <span class="home-destination__arrow" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</span>
+      {% else %}
+        <span class="badge-soon">À venir</span>
+      {% endif %}
+    {% if path.available %}</a>{% else %}</article>{% endif %}
+  {% endwith %}
 {% endfor %}

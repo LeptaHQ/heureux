@@ -65,7 +65,7 @@ class ExpressionNavigationBrowserTests(StaticLiveServerTestCase):
                     batches = []
                     page.on("request", lambda request: batches.append(request.url) if "?stats=1" in request.url else None)
                     page.goto(self.live_server_url + path)
-                    links = page.locator(".expression-path--available, .deck--task")
+                    links = page.locator("a.home-destination, .deck--task")
                     expect(links.first).to_be_visible()
                     links.first.focus()
                     self.assertEqual(page.locator(":focus").get_attribute("href"), links.first.get_attribute("href"))

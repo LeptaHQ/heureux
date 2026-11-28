@@ -14435,13 +14435,14 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             ("comprehension", reverse("study:comprehension_hub")),
             ("expression", reverse("study:expression")),
             ("notes", reverse("study:notes_overview")),
+            ("simulation", reverse("study:simulation")),
         ]
 
         self.page.set_viewport_size({"width": 1110, "height": 700})
         self.page.emulate_media(reduced_motion="reduce")
         self.page.goto(dashboard_url)
         cards = self.page.locator("[data-home-destination]")
-        expect(cards).to_have_count(4)
+        expect(cards).to_have_count(5)
         self.assertEqual(
             cards.evaluate_all(
                 """
@@ -15431,7 +15432,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
 
         self.page.goto(self.live_server_url + reverse("study:expression"))
         self.page.locator(
-            ".expression-path--ee",
+            ".home-destination--ee",
             has_text="Écrite",
         ).click()
         self.page.locator("h1", has_text="Expression écrite").wait_for()

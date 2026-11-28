@@ -11,7 +11,7 @@
             {% include "study/shared/partials/ui_icon.html" with name="pen-line" only %}
           </a>
         {% endif %}
-        {% include "study/shared/partials/prompt_copy_button.html" with button_class="btn btn--sm prompt-copy-button tache-two-consigne__copy" source_id=subject_source_id label="Copier le sujet" success_label="Copié !" aria_label="Copier le sujet" only %}
+        {% include "study/shared/partials/prompt_copy_button.html" with button_class="icon-button prompt-copy-button" source_id=subject_source_id label="Copier le sujet" label_hidden=True success_label="Copié !" aria_label="Copier le sujet" only %}
       </div>
     </div>
     {% if summary_text %}

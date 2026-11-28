@@ -6,15 +6,15 @@
     <p class="sim-kicker">TCF Canada · Entraînement</p>
     <h1 id="sim-title">Simulation</h1>
   </header>
-  <div class="sim-paths">
+  <div class="home-destinations">
     {% for slug, track in tracks.items %}
-      <a class="sim-path sim-tone--{{ slug }}" href="{% url 'study:simulation_track' slug %}" aria-labelledby="sim-title-{{ slug }}">
-        <div class="sim-path__mark" aria-hidden="true">
-          {% include "study/shared/partials/ui_icon.html" with name=track.icon only %}
-          <span>{{ track.code }}</span>
-        </div>
-        <h2 id="sim-title-{{ slug }}">{{ track.title }}</h2>
-        <span class="sim-path__action">{% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</span>
+      <a class="home-destination home-destination--{{ slug }}" href="{% url 'study:simulation_track' slug %}" aria-labelledby="sim-title-{{ slug }}">
+        <span class="home-destination__icon" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name=track.icon only %}</span>
+        <span class="home-destination__copy">
+          <strong id="sim-title-{{ slug }}">{{ track.title }}</strong>
+          <span>{{ track.description }}</span>
+        </span>
+        <span class="home-destination__arrow" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</span>
       </a>
     {% endfor %}
   </div>

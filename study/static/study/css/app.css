@@ -2332,6 +2332,7 @@ h2 { font-size: 1.3rem; letter-spacing: -0.01em; }
 .ee-subject-consigne .tache-two-consigne__heading {
   margin-bottom: 0.15rem;
 }
+.ee-subject-consigne .tache-two-consigne__actions .icon-button { width: 36px; height: 36px; }
 .ee-subject-consigne .ee-subject-consigne__subject {
   margin-top: 0.22rem;
   color: var(--text);
@@ -11646,13 +11647,23 @@ button.ce-choice:focus-visible .ce-choice__radio {
   --home-destination-accent: var(--tone-comprehension);
   --home-destination-soft: var(--tone-comprehension-soft);
 }
-.home-destination--expression {
+.home-destination--expression,
+.home-destination--ee {
   --home-destination-accent: var(--tone-expression);
   --home-destination-soft: var(--tone-expression-soft);
 }
 .home-destination--notes {
   --home-destination-accent: var(--tone-notes);
   --home-destination-soft: var(--tone-notes-soft);
+}
+.home-destination--simulation,
+.home-destination--eo {
+  --home-destination-accent: var(--tone-oral);
+  --home-destination-soft: var(--tone-oral-soft);
+}
+.home-destination[aria-disabled="true"] {
+  --home-destination-accent: var(--text-soft);
+  color: var(--text-soft);
 }
 .home-destination:hover {
   color: var(--home-destination-accent);
@@ -11662,16 +11673,18 @@ button.ce-choice:focus-visible .ce-choice__radio {
   color: var(--home-destination-accent);
   transform: translateX(1px);
 }
+a.home-destination:hover .home-destination__icon {
+  --icon-color: currentColor;
+  border-color: var(--home-destination-accent);
+  background: var(--home-destination-accent);
+  color: var(--surface);
+}
 .home-destination:active {
   box-shadow: none;
 }
 .home-destination:focus-visible {
-  outline: 3px solid color-mix(
-    in srgb,
-    var(--home-destination-accent) 22%,
-    transparent
-  );
-  outline-offset: -3px;
+  outline: 2px solid var(--home-destination-accent);
+  outline-offset: 4px;
 }
 .home-destination__icon {
   display: grid;
@@ -11686,10 +11699,21 @@ button.ce-choice:focus-visible .ce-choice__radio {
   border-radius: 50%;
   background: transparent;
   color: var(--home-destination-accent);
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
 }
 .home-destination__icon svg {
   width: 1.25rem;
   height: 1.25rem;
+}
+.home-destination__icon svg:not(.ui-icon) {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 .home-destination__copy {
   display: grid;
@@ -11758,7 +11782,7 @@ button.ce-choice:focus-visible .ce-choice__radio {
 /* Simulation destinations and task selector. */
 .sim-page { max-width: 58rem; margin-inline: auto; }
 .sim-head { margin: .5rem 0 1.25rem; }
-.sim-kicker, .sim-path__mark {
+.sim-kicker {
   display: flex;
   align-items: center;
   gap: .5rem;
@@ -11777,39 +11801,6 @@ button.ce-choice:focus-visible .ce-choice__radio {
 }
 .sim-tone--eo { --sim-ink: var(--tone-oral); --sim-wash: var(--tone-oral-soft); }
 .sim-tone--ee { --sim-ink: var(--tone-expression); --sim-wash: var(--tone-expression-soft); }
-.sim-paths { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
-.sim-path {
-  --icon-color: var(--sim-ink);
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  min-width: 0;
-  padding: clamp(1rem, 2.3vw, 1.45rem);
-  border: 1px solid var(--border);
-  border-top: 3px solid var(--sim-ink);
-  background: linear-gradient(145deg, var(--sim-wash), var(--surface) 64%);
-  color: var(--text);
-}
-.sim-path:hover, .sim-path:focus-visible { border-color: var(--sim-ink); }
-.sim-path:focus-visible { outline: 2px solid var(--sim-ink); outline-offset: 3px; }
-.sim-path__mark { width: 100%; justify-content: space-between; }
-.sim-path__mark .ui-icon {
-  box-sizing: content-box;
-  width: 1.38rem;
-  height: 1.38rem;
-  padding: .57rem;
-  border-radius: 50%;
-  background: var(--sim-wash);
-  border: 1px solid color-mix(in srgb, var(--sim-ink) 28%, var(--sim-wash));
-}
-.sim-path__mark span { font-size: .78rem; letter-spacing: .14em; }
-.sim-path h2 { margin: .75rem 0 .6rem; font-size: 1.45rem; line-height: 1.22; letter-spacing: -.025em; }
-.sim-path__action {
-  display: inline-flex;
-  align-items: center;
-  margin: auto 0 0 auto;
-  color: var(--sim-ink);
-}
 .sim-back a { display: inline-flex; align-items: center; gap: .35rem; min-height: 44px; font-size: .87rem; }
 .ee1-simulation {
   --ee1-ink: var(--tone-expression);
@@ -12053,7 +12044,6 @@ button.ce-choice:focus-visible .ce-choice__radio {
 .eo2-history-list li + li { border-top: 1px solid var(--border); }
 .eo2-history-list time { font-weight: 650; }
 @media (max-width: 600px) {
-  .sim-paths { grid-template-columns: minmax(0, 1fr); gap: .7rem; }
   .eo2-topic-table.t1-table :is(th, td) { padding-inline: .35rem; }
   .eo2-topic-table .t1-table__subject-copy { gap: .25rem; }
   .eo2-topic-table .t1-table__subject { overflow-wrap: anywhere; }
@@ -14298,8 +14288,12 @@ body[data-active-area="stats"] {
   --nav-tone-soft: var(--tone-stats-soft);
 }
 .nav__primary-link:hover {
-  background: color-mix(in srgb, var(--nav-tone-soft, var(--primary-soft)) 72%, var(--surface));
+  background: transparent;
   color: var(--nav-tone, var(--text));
+}
+.nav__primary-link:not(.is-active):hover .nav__item-label {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
 }
 .nav__primary-link.is-active {
   border-color: transparent;

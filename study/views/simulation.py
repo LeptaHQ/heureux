@@ -16,9 +16,11 @@ from study.navigation.routing import subject_representatives, subject_selection_
 TRACKS = {
     "ee": {
         "title": "Expression écrite", "icon": "pen-line", "code": "EE",
+        "description": "Message, récit et comparaison de points de vue.",
     },
     "eo": {
         "title": "Expression orale", "icon": "microphone", "code": "EO",
+        "description": "Interaction et expression d’un point de vue.",
     },
 }
 TASK_FORMATS = {

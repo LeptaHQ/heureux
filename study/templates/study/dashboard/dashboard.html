@@ -62,6 +62,14 @@
       </span>
       <span class="home-destination__arrow" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</span>
     </a>
+    <a class="home-destination home-destination--simulation" data-home-destination="simulation" href="{% url 'study:simulation' %}">
+      <span class="home-destination__icon" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="play" only %}</span>
+      <span class="home-destination__copy">
+        <strong>Simulation</strong>
+        <span>Entraînement oral et écrit par tâche.</span>
+      </span>
+      <span class="home-destination__arrow" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</span>
+    </a>
   </nav>
   <div class="home-landscape" aria-hidden="true" data-home-landscape>
     <svg viewBox="0 0 980 100" preserveAspectRatio="none">

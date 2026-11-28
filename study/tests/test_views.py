@@ -887,16 +887,17 @@ class SmokeTests(TestCase):
         self.assertContains(response, 'class="review__top flashcard-deck__toolbar"')
         self.assertContains(response, ">Session<")
 
-    def test_dashboard_presents_four_direct_area_cards(self):
+    def test_dashboard_presents_five_direct_area_cards(self):
         response = self.client.get(reverse("study:dashboard"))
 
         self.assertContains(response, '<h1>Que veux', count=1)
-        self.assertContains(response, 'class="home-destination ', count=4)
+        self.assertContains(response, 'class="home-destination ', count=5)
         destinations = (
             ("learn", "Apprendre", "study:learn"),
             ("comprehension", "Compr\u00e9hension", "study:comprehension_hub"),
             ("expression", "Expression", "study:expression"),
             ("notes", "Notes", "study:notes_overview"),
+            ("simulation", "Simulation", "study:simulation"),
         )
         for key, label, route in destinations:
             with self.subTest(destination=key):

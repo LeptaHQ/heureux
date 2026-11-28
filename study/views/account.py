@@ -232,46 +232,48 @@ def logout_view(request):
     return redirect("study:login")
 
 
-def _settings_context(request, **overrides):
-    copilot_link = github_copilot.link_status(request)
+_SETTINGS_SECTIONS = {
+    "compte": ("Compte", "users"),
+    "donnees": ("Données", "file-text"),
+    "actions": ("Actions irréversibles", "alert-triangle"),
+}
+
+
+def _render_settings(request, *, section="compte", status=200, **forms):
+    settings_url = reverse("study:settings")
     context = {
-        "copilot_linked": copilot_link is not None,
-        "copilot_expired": copilot_link is not None and copilot_link[1] <= timezone.now(),
+        "section": section,
+        "settings_nav": [
+            {
+                "key": key, "label": label, "icon": icon,
+                "url": settings_url if key == "compte" else f"{settings_url}?section={key}",
+            }
+            for key, (label, icon) in _SETTINGS_SECTIONS.items()
+        ],
         "was_reset": request.GET.get("reset") == "1",
         "was_unsuspended": request.GET.get("unsuspended") == "1",
         "pin_changed": request.GET.get("pin_changed") == "1",
-        "suspended_count": Card.objects.filter(
+    }
+    if section == "compte":
+        copilot_link = github_copilot.link_status(request)
+        context.update(
+            copilot_linked=copilot_link is not None,
+            copilot_expired=copilot_link is not None and copilot_link[1] <= timezone.now(),
+            change_pin_form=ChangePinForm(request.user, auto_id="id_change_pin_%s"),
+            recovery_codes_form=CurrentPinForm(request.user, auto_id="id_recovery_codes_%s"),
+        )
+    elif section == "donnees":
+        context["suspended_count"] = Card.objects.filter(
             user=request.user,
             suspended=True,
-        ).count(),
-        "change_pin_form": ChangePinForm(
-            request.user,
-            auto_id="id_change_pin_%s",
-        ),
-        "recovery_codes_form": CurrentPinForm(
-            request.user,
-            auto_id="id_recovery_codes_%s",
-        ),
-        "reset_form": ResetProgressForm(
-            request.user,
-            auto_id="id_reset_progress_%s",
-        ),
-        "delete_account_form": DeleteAccountForm(
-            request.user,
-            auto_id="id_delete_account_%s",
-        ),
-    }
-    context.update(overrides)
-    return context
-
-
-def _render_settings(request, *, status=200, **overrides):
-    return render(
-        request,
-        "study/account/settings.html",
-        _settings_context(request, **overrides),
-        status=status,
-    )
+        ).count()
+    else:
+        context.update(
+            reset_form=ResetProgressForm(request.user, auto_id="id_reset_progress_%s"),
+            delete_account_form=DeleteAccountForm(request.user, auto_id="id_delete_account_%s"),
+        )
+    context.update(forms)
+    return render(request, "study/account/settings.html", context, status=status)
 
 
 def settings_view(request):
@@ -282,9 +284,10 @@ def settings_view(request):
                 user=request.user,
                 suspended=True,
             ).update(suspended=False)
-            return redirect(reverse("study:settings") + "?unsuspended=1")
+            return redirect(reverse("study:settings", query={"section": "donnees", "unsuspended": 1}))
         return HttpResponseBadRequest("Invalid settings action.")
-    return _render_settings(request)
+    section = request.GET.get("section")
+    return _render_settings(request, section=section if section in _SETTINGS_SECTIONS else "compte")
 
 
 @require_POST
@@ -339,6 +342,7 @@ def reset_progress(request):
     if not form.is_valid():
         return _render_settings(
             request,
+            section="actions",
             status=400,
             reset_form=form,
         )
@@ -382,7 +386,7 @@ def reset_progress(request):
         MemoryQuestionProgress.objects.filter(user=request.user).delete()
         ThemeVocabularyProgress.objects.filter(user=request.user).delete()
         _save_review_session(session, {}, clear_pass=True)
-    return redirect(reverse("study:settings") + "?reset=1")
+    return redirect(reverse("study:settings", query={"section": "actions", "reset": 1}))
 
 
 @require_GET
@@ -859,6 +863,7 @@ def delete_account(request):
     if not form.is_valid():
         return _render_settings(
             request,
+            section="actions",
             status=400,
             delete_account_form=form,
         )

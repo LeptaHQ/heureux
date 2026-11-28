@@ -5,15 +5,25 @@
 <div class="settings-page">
   <header class="page-head">
     <h1>Réglages</h1>
-    <p><strong>Aucun plafond quotidien.</strong> Toutes les cartes arrivées à échéance restent disponibles.</p>
   </header>
 
-  {% if was_reset %}<div class="notice">Progression réinitialisée. Toutes les cartes sont de nouveau « nouvelles » et actives.</div>{% endif %}
-  {% if was_unsuspended %}<div class="notice">Cartes réactivées. Elles reviennent dans la file de révision.</div>{% endif %}
-  {% if pin_changed %}<div class="notice">Code PIN modifié. Vos autres sessions ont été déconnectées.</div>{% endif %}
+  <div class="settings-layout">
+    <nav class="settings-nav" aria-label="Rubriques des réglages">
+      {% for item in settings_nav %}
+        <a href="{{ item.url }}"{% if item.key == section %} aria-current="page"{% endif %}>
+          {% include "study/shared/partials/ui_icon.html" with name=item.icon only %}
+          {{ item.label }}
+        </a>
+      {% endfor %}
+    </nav>
+    <div class="settings-content">
+      {% if was_reset %}<div class="notice" role="status">Progression réinitialisée. Toutes les cartes sont de nouveau « nouvelles » et actives.</div>{% endif %}
+      {% if was_unsuspended %}<div class="notice" role="status">Cartes réactivées. Elles reviennent dans la file de révision.</div>{% endif %}
+      {% if pin_changed %}<div class="notice" role="status">Code PIN modifié. Vos autres sessions ont été déconnectées.</div>{% endif %}
 
+  {% if section == "compte" %}
   <section class="settings-group" aria-labelledby="settings-account">
-    <h2 class="eyebrow" id="settings-account">Compte</h2>
+    <h2 id="settings-account">Compte</h2>
     <details class="settings-row" id="settings-pin"{% if change_pin_form.errors %} open{% endif %}>
       <summary class="settings-row__head" aria-labelledby="settings-pin-title" aria-describedby="settings-pin-description">
         <span class="settings-row__copy">
@@ -37,7 +47,7 @@
     {% if copilot_linked %}
       <div class="settings-row settings-row__head">
         <div class="settings-row__copy">
-          <h3>GitHub Copilot</h3>
+          <h3 class="settings-title">{% include "study/shared/partials/ui_icon.html" with name="github" only %} GitHub Copilot</h3>
           <p>{% if copilot_expired %}Autorisation expirée.{% else %}Compte GitHub connecté.{% endif %}</p>
         </div>
         <form method="post" action="{% url 'study:github_copilot_disconnect' %}">
@@ -48,14 +58,18 @@
     {% endif %}
   </section>
 
+  {% elif section == "donnees" %}
   <section class="settings-group" aria-labelledby="settings-data">
-    <h2 class="eyebrow" id="settings-data">Données</h2>
+    <h2 id="settings-data">Données</h2>
     <div class="settings-row settings-row__head">
       <div class="settings-row__copy">
         <h3>Exporter le profil</h3>
         <p>Téléchargez vos cartes, révisions, tests, lectures, pratiques Apprendre, productions personnelles, notes et surlignages au format JSON, sans données d'authentification. Les corrigés des sessions en cours restent masqués.</p>
       </div>
-      <a class="settings-action" href="{% url 'study:export_account' %}">Télécharger mes données</a>
+      <a class="settings-action" href="{% url 'study:export_account' %}">
+        {% include "study/shared/partials/ui_icon.html" with name="download" only %}
+        Télécharger mes données
+      </a>
     </div>
     <div class="settings-row settings-row__head">
       <div class="settings-row__copy">
@@ -69,14 +83,19 @@
       {% if suspended_count %}
         <form method="post" action="{% url 'study:settings' %}">
           {% csrf_token %}
-          <button class="settings-action" type="submit" name="action" value="unsuspend_all">Réactiver toutes les cartes</button>
+          <button class="settings-action" type="submit" name="action" value="unsuspend_all">
+            {% include "study/shared/partials/ui_icon.html" with name="reset" only %}
+            Réactiver toutes les cartes
+          </button>
         </form>
       {% endif %}
     </div>
+    <p class="settings-help"><strong>Aucun plafond quotidien.</strong> Toutes les cartes arrivées à échéance restent disponibles.</p>
   </section>
 
+  {% else %}
   <section class="settings-group settings-group--danger" aria-labelledby="settings-danger">
-    <h2 class="eyebrow" id="settings-danger">Actions irréversibles</h2>
+    <h2 id="settings-danger">Actions irréversibles</h2>
     <details class="settings-row" id="settings-reset"{% if reset_form.errors %} open{% endif %}>
       <summary class="settings-row__head" aria-labelledby="settings-reset-title" aria-describedby="settings-reset-description">
         <span class="settings-row__copy">
@@ -99,5 +118,8 @@
       {% include "study/account/partials/settings_form.html" with form=delete_account_form action=delete_url button_label="Supprimer définitivement mon profil" button_class="btn--danger" %}
     </details>
   </section>
+  {% endif %}
+    </div>
+  </div>
 </div>
 {% endblock %}

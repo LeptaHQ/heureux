@@ -4923,14 +4923,31 @@ class SettingsActionTests(TestCase):
     def test_unsuspend_all(self):
         card = factories.make_spine_card(suspended=True)
         url = reverse("study:settings")
-        self.assertContains(self.client.get(url), 'name="action" value="unsuspend_all"')
+        data_url = reverse("study:settings", query={"section": "donnees"})
+        self.assertContains(self.client.get(data_url), 'name="action" value="unsuspend_all"')
         r = self.client.post(url, {"action": "unsuspend_all"})
-        self.assertEqual(r.status_code, 302)
+        self.assertRedirects(r, f"{data_url}&unsuspended=1")
         card.refresh_from_db()
         self.assertFalse(card.suspended)
 
+    def test_sidebar_switches_between_separate_settings_sections(self):
+        url = reverse("study:settings")
+        for key, form_id, icon in (
+            ("compte", "settings-pin", "users"),
+            ("donnees", "settings-data", "file-text"),
+            ("actions", "settings-reset", "alert-triangle"),
+        ):
+            with self.subTest(section=key):
+                section_url = url if key == "compte" else f"{url}?section={key}"
+                response = self.client.get(section_url)
+                self.assertContains(response, f'href="{section_url}" aria-current="page"')
+                self.assertContains(response, f'data-icon="{icon}"')
+                self.assertContains(response, f'id="{form_id}"')
+                for other in {"settings-pin", "settings-data", "settings-reset"} - {form_id}:
+                    self.assertNotContains(response, f'id="{other}"')
+
     def test_settings_explain_unlimited_practice(self):
-        response = self.client.get(reverse("study:settings"))
+        response = self.client.get(reverse("study:settings", query={"section": "donnees"}))
 
         self.assertContains(response, "Aucun plafond quotidien")
         self.assertNotContains(response, "new_cards_per_day")
@@ -4969,7 +4986,7 @@ class SettingsActionTests(TestCase):
                 "confirmation": "REINITIALISER",
             },
         )
-        self.assertEqual(r.status_code, 302)
+        self.assertRedirects(r, reverse("study:settings", query={"section": "actions", "reset": 1}))
         card.refresh_from_db()
         self.assertEqual(card.state, CardState.NEW)
         self.assertEqual(ReviewLog.objects.count(), 0)

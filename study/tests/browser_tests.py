@@ -676,8 +676,20 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         return task_by_slug["eo/tache-2"]
 
     def test_settings_disclosure_keeps_an_invalid_confirmation_visible(self):
-        self.page.set_viewport_size({"width": 320, "height": 844})
+        self.page.set_viewport_size({"width": 1183, "height": 844})
         self.page.goto(self.live_server_url + reverse("study:settings"))
+        navigation = self.page.get_by_role("navigation", name="Rubriques des réglages")
+        expect(navigation.get_by_role("link", name="Compte")).to_have_attribute("aria-current", "page")
+        self.assertLess(navigation.bounding_box()["x"], self.page.locator("#settings-account").bounding_box()["x"])
+        navigation.get_by_role("link", name="Données").click()
+        expect(self.page.get_by_role("link", name="Télécharger mes données")).to_be_visible()
+        expect(self.page.locator("#settings-pin")).to_have_count(0)
+
+        self.page.set_viewport_size({"width": 320, "height": 844})
+        danger_link = navigation.get_by_role("link", name="Actions irréversibles")
+        danger_link.focus()
+        danger_link.press("Enter")
+        expect(danger_link).to_have_attribute("aria-current", "page")
         row = self.page.locator("#settings-reset")
         summary = row.locator("summary")
         confirmation = row.get_by_label("Tapez « REINITIALISER »")
@@ -686,6 +698,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         summary.focus()
         summary.press("Space")
         expect(confirmation).to_be_visible()
+        expect(danger_link).to_have_attribute("aria-current", "page")
         row.get_by_label("Code PIN actuel").fill("482731")
         confirmation.fill("non")
         row.get_by_role("button", name="Réinitialiser définitivement").click()

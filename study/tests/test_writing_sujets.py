@@ -16,7 +16,7 @@ from study.models import (
     Annotation,
     AnnotationKind,
     PersonalWritingResponse,
-    SubjectBookmark,
+    SubjectRetry,
     WritingSujet,
     WritingSujetCompletion,
     WritingResponseOverride,
@@ -241,8 +241,8 @@ class WritingSujetViewTests(TestCase):
         url = reverse("study:task_browse", args=["ee", "tache-1"])
         PersonalWritingResponse.objects.create(user=self.owner, sujet=self.empty, body="Mon texte.")
         WritingSujetCompletion.objects.create(user=self.owner, sujet=self.multi)
-        SubjectBookmark.objects.create(user=self.owner, sujet=self.single)
-        SubjectBookmark.objects.create(user=self.other, sujet=self.empty)
+        SubjectRetry.objects.create(user=self.owner, sujet=self.single)
+        SubjectRetry.objects.create(user=self.other, sujet=self.empty)
 
         for params, expected in (
             ({"tri": "reprendre"}, [self.empty, self.single, self.multi]),
@@ -250,7 +250,7 @@ class WritingSujetViewTests(TestCase):
             ({"theme": "sorties", "tri": "za"}, [self.empty, self.single]),
             ({"theme": "sorties", "etat": "active"}, [self.empty]),
             ({"etat": "done"}, [self.multi]),
-            ({"etat": "bookmarked"}, [self.single]),
+            ({"etat": "retry"}, [self.single]),
         ):
             with self.subTest(params=params):
                 page = self.client.get(url, params)

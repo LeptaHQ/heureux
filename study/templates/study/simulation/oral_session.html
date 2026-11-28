@@ -1,5 +1,5 @@
 {% extends "study/simulation/session.html" %}
-{% load static %}
+{% load static study_retries %}
 {% block title %}Simulation · {{ task.short_label }} · {{ subject.title|truncatechars:80 }}{% if saved_simulation %} · Séance enregistrée{% endif %} · Heureux{% endblock %}
 {% block studio_attributes %}id="live-studio" data-state="{% if gemini_live_available %}setup{% else %}unavailable{% endif %}"
     data-voice-available="{{ gemini_live_available|yesno:'1,0' }}" data-evaluation-enabled="{{ evaluation_enabled|yesno:'1,0' }}"
@@ -102,6 +102,7 @@
   {% with label=gemini_live_available|yesno:"Nouvel essai,Retour à l’historique" %}
   <button type="button" class="icon-button" id="lv-retry" aria-label="{{ label }}" title="{{ label }}" hidden>{% include "study/shared/partials/ui_icon.html" with name="reset" only %}</button>
   {% endwith %}
+  {% subject_retry response_id=subject.response_id training=session_training_subject label=subject.title %}
 {% endblock %}
 {% block session_footer %}
     <noscript><p>Activez JavaScript pour commencer la séance.</p></noscript>
@@ -110,6 +111,7 @@
 {% block scripts %}
 {{ block.super }}
 {% if gemini_live_available or saved_simulation %}
+{% include "study/expression/partials/subject_progress_script.html" %}
 <script defer src="{% static 'study/js/expression/eo/tache_2/live-evaluation.js' %}?v=27"></script>
 <script defer src="{% static 'study/js/expression/eo/tache_2/live-review.js' %}?v=12"></script>
 <script defer src="{% static 'study/js/expression/eo/tache_2/live.js' %}?v=27"></script>

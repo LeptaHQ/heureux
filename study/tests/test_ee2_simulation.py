@@ -52,12 +52,12 @@ class EE2SimulationTests(TestCase):
         self.assertNotContains(response, ">Choisir</button>")
         self.assertNotContains(response, ">Action<")
 
-        endpoint = reverse("study:ee2_subject_retry", args=[self.sujet.pk], query={"etat": "retry", "deduplicate": "0"})
-        return_url = f"{picker}?etat=retry&deduplicate=0#sujet-{self.sujet.pk}"
+        endpoint = reverse("study:subject_retry", args=["ee", "tache-2", "writing-sujet", self.sujet.pk])
+        return_url = f"{picker}?etat=retry&deduplicate=0"
         self.assertEqual(self.client.post(endpoint, {"field": "done", "value": "1"}).status_code, 400)
-        self.assertRedirects(self.client.post(endpoint, {"field": "retry", "value": "1"}), return_url)
+        self.assertRedirects(self.client.post(endpoint, {"retry": "1", "next": return_url}), return_url)
         marked = self.client.get(return_url)
-        self.assertContains(marked, 'class="subject-bookmark is-bookmarked"', count=1)
+        self.assertContains(marked, 'name="retry" value="0"', count=1)
         self.assertEqual(marked.context["practiced_total"], 0)
 
     def test_unpublished_subject_cannot_start_again_but_preserves_the_saved_attempt(self):

@@ -41,7 +41,6 @@ def _writing_simulation_routes():
         for suffix, view, action in (
             ("", writing_simulation.setup, "setup"),
             ("sujets/", writing_simulation.subject_picker, "picker"),
-            ("sujets/<int:subject_id>/statut/", writing_simulation.set_subject_retry, "retry"),
             ("commencer/", writing_simulation.start, "start"),
             ("supprimer/", writing_simulation.delete, "delete"),
             ("<uuid:attempt_id>/temps/", writing_simulation.update_timer, "timer"),
@@ -188,7 +187,7 @@ urlpatterns = [
     *_writing_simulation_routes(),
     path("simulation/orale/tache-2/sujets/", eo2_practice.picker, name="eo2_topic_picker"),
     path("simulation/orale/tache-3/sujets/", eo2_live.opinion_picker, name="eo3_topic_picker"),
-    path("simulation/orale/tache-2/sujets/<slug:token>/statut/", eo2_practice.set_status, name="eo2_topic_status"),
+    path("simulation/orale/tache-2/sujets/<slug:token>/statut/", eo2_practice.set_completion, name="eo2_topic_status"),
     path("simulation/orale/tache-2/sujets/<slug:token>/historique/", eo2_practice.history, name="eo2_topic_history"),
     path("simulation/orale/tache-2/sujets/<int:prompt_id>/repeter/", eo2_practice.legacy_rehearsal, name="eo2_rehearsal"),
     # Compréhension écrite (CE)
@@ -551,9 +550,9 @@ urlpatterns = [
     ),
     path(
         "expression/<expression_part:part_slug>/<slug:task_slug>/"
-        "sujets/favoris/<slug:target_type>/<int:target_id>/",
-        views.subject_bookmark,
-        name="subject_bookmark",
+        "sujets/a-refaire/<slug:target_type>/<int:target_id>/",
+        views.subject_retry,
+        name="subject_retry",
     ),
     path(
         "expression/<expression_part:part_slug>/<slug:task_slug>/"

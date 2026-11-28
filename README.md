@@ -304,10 +304,11 @@ are grouped by the display subthemes, in the same order as the subject directory
 Each picker keeps matching numbering, previous/next links, and the
 publication-deduplication setting.
 
-Subject bookmarks are private to each learner and independent of progress.
-Use the bookmark beside the subject's progress controls or in its directory row;
-saved bookmarks are filled red and persist across visits. In EO2, EO3 and all
-three EE subject directories, bookmarking and marking complete save in place.
+**À refaire** is a private subject bookmark shared by Sujets and Simulation,
+independent of completion. Mark it in the directory, on the subject page, or
+in the simulation picker or bilan. Marked bookmarks are filled red and persist
+across visits. In EO2, EO3 and all three EE subject directories, bookmarking and
+marking complete save in place.
 Counts and filtered rows update without closing an open theme or resetting your
 sort. Copying the consigne on the subject page is unchanged.
 
@@ -1273,9 +1274,9 @@ so workers using the pre-upgrade ORM can finish inserts during replacement.
   Opening an equivalent publication keeps its own text and selected response,
   while its navigation position refers to the shared group when deduplicated.
   The EO2, EO3, and EE1–3 Sujets directories let you filter by theme and study
-  progress. Choose **Statut → Favoris** to see your bookmarked subjects from
-  any progress state; bookmarking a subject does not change its progress.
-  Bookmarks and completion checkboxes save without reloading. You can mark
+  progress. Choose **Statut → À refaire** to see bookmarked subjects regardless
+  of progress, including those marked in Simulation. Bookmarks and completion
+  checkboxes save without reloading. You can mark
   several subjects in succession; equivalent publications, progress counts,
   and filtered results update in place. A failed save restores that marker.
   Sort alphabetically or put in-progress subjects first.

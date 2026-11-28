@@ -53,11 +53,11 @@ def _fold(value):
     return "".join(c for c in unicodedata.normalize("NFKD", value.casefold()) if not unicodedata.combining(c))
 
 
-def subject_picker_context(request, subjects, attempts, *, markers=None, retry_groups=None):
+def subject_picker_context(request, subjects, attempts, *, done_groups=None, retry_groups=None):
     query = request.GET.get("q", "").strip()[:120]
     theme = request.GET.get("theme", "")
-    status = request.GET.get("etat", request.GET.get("status", "") if markers is not None else "")
-    statuses = MARKER_STATUSES if markers is not None else PICKER_STATUSES
+    status = request.GET.get("etat", request.GET.get("status", "") if done_groups is not None else "")
+    statuses = MARKER_STATUSES if done_groups is not None else PICKER_STATUSES
     if retry_groups is not None:
         statuses = {**statuses, "retry": MARKER_STATUSES["retry"]}
     if status not in statuses:
@@ -74,16 +74,15 @@ def subject_picker_context(request, subjects, attempts, *, markers=None, retry_g
         themes[subject.theme] = subject.theme_label
         total.add(key)
         practiced = subject.key in attempts
-        mark = markers.get(subject.group, ()) if markers is not None else ()
-        done = "done" in mark
-        retry = "retry" in mark or (retry_groups is not None and subject.group in retry_groups)
+        done = done_groups is not None and subject.group in done_groups
+        retry = retry_groups is not None and subject.group in retry_groups
         if practiced:
             practiced_total.add(key)
         if done:
             done_total.add(key)
         if retry:
             retry_total.add(key)
-        complete = done if markers is not None else practiced
+        complete = done if done_groups is not None else practiced
         if ((theme and subject.theme != theme)
                 or (status == "new" and practiced)
                 or (status == "done" and not complete)

@@ -78,13 +78,15 @@ def subject_selection_url(url: str, request) -> str:
     return urlunsplit(parts._replace(query=urlencode(query)))
 
 
-def subject_directory_filters(params, *, retry=False):
+def subject_directory_filters(params):
     filters = {}
     theme = params.get("theme", "")
     if re.fullmatch(r"[-a-z0-9_]{1,120}", theme):
         filters["theme"] = theme
     status = params.get("etat")
-    if status in {"new", "active", "done", "bookmarked"} or (retry and status == "retry"):
+    if status == "bookmarked":
+        status = "retry"
+    if status in {"new", "active", "done", "retry"}:
         filters["etat"] = status
     if params.get("tri") in {"az", "za", "reprendre"}:
         filters["tri"] = params["tri"]

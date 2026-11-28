@@ -30,16 +30,16 @@ from study.catalogue import loader as content_module
 from study.catalogue import registry as catalogue
 from study.catalogue.loader import _ee_word_count
 from study.db.querysets import published_writing_sujets
+from study.expression.subject_retries import subject_retry_ids
 from study.models import (
     Prompt,
     Task,
     WritingSimulationAttempt,
     WritingSimulationAttemptStatus,
     WritingSimulationEvaluationStatus,
-    WritingSimulationRetry,
     WritingSujetCompletion,
 )
-from study.navigation.routing import subject_directory_filters, subject_selection_url
+from study.navigation.routing import subject_selection_url
 from study.review.progress import writing_sujet_progress_by_id
 from study.simulation import copilot_runtime, writing_evaluation
 from study.simulation.evaluation import (
@@ -109,7 +109,6 @@ class WritingSimulationSpec:
         prefix = self.route_prefix
         return {
             "picker": f"study:ee{self.number}_subject_picker",
-            "retry": f"study:ee{self.number}_subject_retry",
             "setup": f"study:{prefix}",
             "start": f"study:{prefix}_start",
             "delete": f"study:{prefix}_delete",
@@ -193,14 +192,6 @@ def _subjects(task, spec):
 
 def _subject_id(value):
     return int(value) if 0 < len(value) <= 18 and value.isascii() and value.isdecimal() else None
-
-
-def _subject_retry_group(task, spec, subject_id):
-    group_field = "response__content_key" if spec.number == 3 else "slug"
-    key = _subjects(task, spec).filter(pk=subject_id).values_list(group_field, flat=True).first()
-    if key is None or spec.number == 3:
-        return key
-    return content_module.ee_writing_canonical_slug_by_slug(spec.number).get(key, key)
 
 
 def _attempt_url(request, spec, attempt_id, *, saved=False):
@@ -304,7 +295,7 @@ def subject_picker(request, spec):
     if comparison:
         sources = catalogue.ee_tache_three_sources_by_key()
         publications = subjects.order_by("theme__name", "number", "pk").values_list(
-            "pk", "text", "theme__slug", "theme__display_name", "content_key", "response__content_key",
+            "pk", "text", "theme__slug", "theme__display_name", "content_key", "response_id",
         )
 
         def comparison_subjects():
@@ -315,34 +306,27 @@ def subject_picker(request, spec):
         entries = comparison_subjects()
     else:
         canonical_slugs = content_module.ee_writing_canonical_slug_by_slug(spec.number)
-        publications = subjects.order_by("category_label", "order", "pk").values_list(
+        publications = list(subjects.order_by("category_label", "order", "pk").values_list(
             "pk", "prompt", "category", "category_label", "slug",
-        )
+        ))
+        ids_by_slug = {slug: pk for pk, _, _, _, slug in publications}
         entries = (
-            PickerSubject(pk, title, theme, label, label, canonical_slugs.get(slug, slug))
-            for pk, title, theme, label, slug in publications.iterator()
+            PickerSubject(pk, title, theme, label, label, ids_by_slug.get(canonical_slugs.get(slug, slug), pk))
+            for pk, title, theme, label, slug in publications
         )
     setup_url = reverse(spec.route_names["setup"])
-    retries = set(
-        WritingSimulationRetry.objects.filter(user=request.user, task=task).values_list("subject_key", flat=True)
-    )
+    retries = subject_retry_ids(request, task, "response" if comparison else "writing-sujet")
     context = subject_picker_context(request, entries, attempts, retry_groups=retries)
     picker_rows(context, attempts, lambda entry: {
         "row_id": f"sujet-{entry.key}", "url": f"{setup_url}?sujet_id={entry.key}", "subject_id": entry.key,
-        "status_url": reverse(spec.route_names["retry"], args=[entry.key]), "retry": entry.group in retries,
+        "response_id" if comparison else "progress_sujet_id": entry.group,
     })
     page_rows = context["page"].object_list
     if not comparison and page_rows:
         visible = subjects.only("prompt", "slug").in_bulk([row["subject_id"] for row in page_rows])
-        ids_by_slug = dict(subjects.filter(
-            slug__in={canonical_slugs.get(sujet.slug) for sujet in visible.values()},
-        ).values_list("slug", "pk"))
         for row in page_rows:
-            sujet = visible.get(row["subject_id"])
-            if sujet is None:
-                continue
-            row["sujet"] = sujet
-            row["progress_sujet_id"] = ids_by_slug.get(canonical_slugs.get(sujet.slug), sujet.pk)
+            if row["subject_id"] in visible:
+                row["sujet"] = visible[row["subject_id"]]
         progress = writing_sujet_progress_by_id(
             request.user, {row["progress_sujet_id"] for row in page_rows if "sujet" in row}, task_id=task.pk,
         )
@@ -366,35 +350,6 @@ def subject_picker(request, spec):
         "history_url": _saved_sessions_url(request, spec) if spec.number == 2 and attempts else "",
     }
     return render_subject_picker(request, context)
-
-
-@require_POST
-@csrf_protect
-def set_subject_retry(request, spec, subject_id):
-    task = task_for(spec)
-    background = request.headers.get("X-Requested-With") == "fetch"
-    values = request.POST.getlist("value")
-    if request.POST.getlist("field") != ["retry"] or values not in (["0"], ["1"]):
-        message = "Statut non reconnu."
-        return JsonResponse({"error": message}, status=400) if background else HttpResponseBadRequest(message)
-
-    key = _subject_retry_group(task, spec, subject_id)
-    if key is None:
-        raise Http404
-    marker = {"user": request.user, "task": task, "subject_key": key}
-    retry = values == ["1"]
-    if retry:
-        WritingSimulationRetry.objects.get_or_create(**marker)
-    else:
-        WritingSimulationRetry.objects.filter(**marker).delete()
-    if background:
-        return JsonResponse({"field": "retry", "value": retry})
-    if spec.number in (2, 3) and request.GET.get("retour") == "sujets":
-        return redirect(reverse(
-            "study:task_browse", args=["ee", spec.task_slug],
-            query=subject_directory_filters(request.GET, retry=True), fragment=f"sujet-{subject_id}",
-        ))
-    return redirect(reverse(spec.route_names["picker"], query=request.GET, fragment=f"sujet-{subject_id}"))
 
 
 def _setup_context(request, spec, task):
@@ -685,20 +640,19 @@ def _result_subject_markers(request, attempt, spec):
     subject_id = attempt.prompt_id if spec.number == 3 else attempt.sujet_id
     if not subject_id:
         return None
-    key = _subject_retry_group(attempt.task, spec, subject_id)
+    subjects = _subjects(attempt.task, spec)
+    key = subjects.filter(pk=subject_id).values_list(
+        "response_id" if spec.number == 3 else "slug", flat=True,
+    ).first()
     if key is None:
         return None
-    markers = {
-        "retry_url": reverse(spec.route_names["retry"], args=[subject_id]),
-        "retry": WritingSimulationRetry.objects.filter(
-            user=request.user, task=attempt.task, subject_key=key,
-        ).exists(),
-    }
-    if spec.number != 3:
-        markers["completion_sujet"] = _subjects(attempt.task, spec).filter(slug=key).only("id").annotate(
-            explicitly_completed=Exists(WritingSujetCompletion.objects.filter(user=request.user, sujet_id=OuterRef("pk"))),
-        ).first()
-    return markers
+    if spec.number == 3:
+        return {"response_id": key}
+    slug = content_module.ee_writing_canonical_slug_by_slug(spec.number).get(key, key)
+    canonical = subjects.filter(slug=slug).only("id").annotate(
+        explicitly_completed=Exists(WritingSujetCompletion.objects.filter(user=request.user, sujet_id=OuterRef("pk"))),
+    ).first()
+    return {"sujet_id": canonical.pk, "completion_sujet": canonical} if canonical else None
 
 
 def _result_context(request, attempt, spec):

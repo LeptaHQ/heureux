@@ -1,0 +1,14 @@
+{% if key %}<form
+  class="subject-retry"
+  method="post"
+  action="{% url 'study:subject_retry' part.slug task.slug target_type target_id %}"
+  data-subject-retry-key="{{ key }}"
+  data-annotation-exclude>
+  {% csrf_token %}
+  <input type="hidden" name="next" value="{{ next }}">
+  <input type="hidden" name="retry" value="{{ marked|yesno:'0,1' }}">
+  <button type="submit" class="icon-button" aria-pressed="{{ marked|yesno:'true,false' }}"
+    aria-label="À refaire : {{ subject_label }}" title="{% if marked %}Retirer des sujets à refaire{% else %}Garder dans les sujets à refaire{% endif %}">
+    {% include "study/shared/partials/ui_icon.html" with name="bookmark" only %}
+  </button>
+</form>{% endif %}

@@ -54,7 +54,7 @@ from study.models import (
     ReviewLog,
     ReviewSession,
     Settings,
-    WritingSimulationRetry,
+    SubjectRetry,
     WrittenResponseCompletion,
 )
 from study.expression.personalization import effective_response
@@ -182,6 +182,7 @@ class PWATests(TestCase):
             "study/js/notes/selection-toolbar.js",
             "study/js/notes/annotations.js",
             "study/js/expression/subject-progress.js",
+            "study/js/expression/subject-retry.js",
             "study/js/comprehension/comprehension-progress.js",
             "study/icons/ui-icons.svg",
         ):
@@ -1882,7 +1883,7 @@ class EeTacheThreePageTests(TestCase):
         self.assertContains(response, "data-subject-collection-row", count=138)
         self.assertContains(response, "data-subject-progress-row=", count=138)
         self.assertContains(response, "data-subject-completion-form", count=138)
-        self.assertContains(response, "data-subject-retry-key=", count=134)
+        self.assertContains(response, "data-subject-retry-key=", count=138)
         self.assertNotContains(response, "data-collection-view-panel")
         self.assertContains(response, "data-collection-view-toggle")
         theme_groups = re.findall(
@@ -1985,16 +1986,15 @@ class EeTacheThreePageTests(TestCase):
         self.assertNotContains(response, "publications liées")
         self.assertContains(response, "data-collection-view-toggle")
 
-    def test_ee3_retry_uses_the_canonical_response_and_excludes_unusable_publications(self):
+    def test_ee3_retry_uses_the_canonical_response_and_simulation_keeps_its_eligibility_filter(self):
         prompt = self._first_prompt()
         publications = Prompt.objects.filter(response_id=prompt.response_id)
         alias = publications.get(is_canonical=False)
         directory = self._task_url("study:task_browse")
-        endpoint = reverse("study:ee3_subject_retry", args=[alias.pk])
-        result = self.client.post(endpoint, {"field": "retry", "value": "1"}, HTTP_X_REQUESTED_WITH="fetch")
-        self.assertEqual(result.json(), {"field": "retry", "value": True})
-        mark = WritingSimulationRetry.objects.get(user=self.user, task=self.task)
-        self.assertEqual(mark.subject_key, prompt.response.content_key)
+        endpoint = reverse("study:subject_retry", args=["ee", "tache-3", "response", alias.response_id])
+        result = self.client.post(endpoint, {"retry": "1"}, HTTP_X_REQUESTED_WITH="fetch")
+        self.assertEqual(result.json(), {"key": f"response:{prompt.response_id}", "retry": True})
+        self.assertEqual(SubjectRetry.objects.get(user=self.user).response_id, prompt.response_id)
         page = self.client.get(directory, {"etat": "retry", "deduplicate": "0"})
         rows = page.context["directory_selection"]["rows"]
         self.assertEqual({row["prompt"].pk for row in rows}, set(publications.values_list("pk", flat=True)))
@@ -2004,12 +2004,20 @@ class EeTacheThreePageTests(TestCase):
             source for month in self.months for source in month.combinaisons
             if not source.has_usable_documents
         )
-        unusable_id = Prompt.objects.get(content_key=unusable.content_key).pk
+        unusable_prompt = Prompt.objects.get(content_key=unusable.content_key)
         result = self.client.post(
-            reverse("study:ee3_subject_retry", args=[unusable_id]),
-            {"field": "retry", "value": "1"}, HTTP_X_REQUESTED_WITH="fetch",
+            reverse("study:subject_retry", args=["ee", "tache-3", "response", unusable_prompt.response_id]),
+            {"retry": "1"}, HTTP_X_REQUESTED_WITH="fetch",
         )
-        self.assertEqual(result.status_code, 404)
+        self.assertEqual(result.status_code, 200)
+        self.assertContains(
+            self.client.get(directory, {"etat": "retry"}),
+            f'data-subject-retry-key="response:{unusable_prompt.response_id}"',
+        )
+        self.assertNotContains(
+            self.client.get(reverse("study:ee3_subject_picker"), {"etat": "retry"}),
+            f'data-subject-retry-key="response:{unusable_prompt.response_id}"',
+        )
 
     def test_response_breadcrumb_uses_theme_and_month(self):
         prompt = self._first_prompt()

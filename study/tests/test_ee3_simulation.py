@@ -45,8 +45,7 @@ class EE3SimulationTests(TestCase):
         self.assertTemplateUsed(picker, "study/simulation/subject_picker_table.html")
         self.assertContains(picker, reverse("study:ee3_simulation", query={"sujet_id": self.prompt.pk}))
         self.assertNotContains(picker, reverse("study:ee3_simulation", query={"sujet_id": self.invalid_prompt.pk}))
-        invalid_retry = reverse("study:ee3_subject_retry", args=[self.invalid_prompt.pk])
-        self.assertEqual(self.client.post(invalid_retry, {"field": "retry", "value": "1"}).status_code, 404)
+        self.assertNotContains(picker, f'data-subject-retry-key="response:{self.invalid_prompt.response_id}"')
         self.assertEqual(self.client.post(self.start_url, {"sujet_id": self.invalid_prompt.pk}).status_code, 404)
         setup = self.client.get(reverse("study:ee3_simulation", query={"sujet_id": self.prompt.pk}))
         self.assertContains(setup, self.valid.sujet)
@@ -162,22 +161,22 @@ class EE3SimulationTests(TestCase):
         other.response = self.prompt.response
         other.is_canonical = False
         other.save(update_fields=["response", "is_canonical"])
-        retry = reverse("study:ee3_subject_retry", args=[other.pk])
-        self.assertEqual(self.client.post(retry, {"field": "retry", "value": "1"}).status_code, 302)
+        retry = reverse("study:subject_retry", args=["ee", "tache-3", "response", other.response_id])
+        self.assertEqual(self.client.post(retry, {"retry": "1"}).status_code, 302)
         picker_url = reverse("study:ee3_subject_picker")
         rows = self.client.get(picker_url, {"etat": "retry", "deduplicate": "0"}).context["page"]
         self.assertEqual({row["subject_id"]: row["count"] for row in rows}, {self.prompt.pk: 1, other.pk: 0})
 
         WritingSimulationAttempt.objects.filter(pk=attempt.pk).update(status=WritingSimulationAttemptStatus.SUBMITTED)
         bilan = self.client.get(attempt_url)
-        self.assertContains(bilan, 'class="subject-bookmark is-bookmarked"', count=1)
-        self.assertContains(bilan, reverse("study:ee3_subject_retry", args=[self.prompt.pk]))
+        self.assertContains(bilan, 'name="retry" value="0"', count=1)
+        self.assertContains(bilan, retry)
         self.assertNotContains(bilan, 'data-writing-sujet-completion-form')
 
         self.client.post(self.start_url, {"sujet_id": other.pk})
         picker = self.client.get(picker_url, {"etat": "retry"})
         self.assertEqual((picker.context["total"], picker.context["practiced_total"]), (1, 1))
-        self.assertContains(picker, 'class="subject-bookmark is-bookmarked"', count=1)
+        self.assertContains(picker, 'name="retry" value="0"', count=1)
         page = self.client.get(reverse("study:ee3_simulation"), {"sujet_id": self.prompt.pk})
         self.assertEqual([item["id"] for item in page.context["saved_sessions"]], [attempt.pk])
         for _ in range(8):

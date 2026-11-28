@@ -1,6 +1,6 @@
 import json
 import uuid
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from itertools import chain
 
 from django.core import signing
@@ -21,13 +21,14 @@ from django.views.decorators.vary import vary_on_headers
 from study.audio.pins import AudioPinError
 from study.catalogue import registry as catalogue
 from study.catalogue.loader import tache_two_subject_content_key
+from study.expression.subject_retries import subject_retry_ids
 from study.models import EO2PracticeAttempt, LiveSimulation, Prompt
 from study.navigation.routing import subject_selection_url
 from study.simulation import copilot_runtime, live_conversation, oral_evaluation, oral_jobs
 from study.simulation.evaluation import EvaluationError, is_older_report
 from study.simulation.oral_evaluation import PROVIDER_LABELS
 from study.simulation.oral_jobs import EO3_KEY_PREFIX
-from .eo2_practice import practice_topics, topic_prompts, write_topic_status
+from .eo2_practice import practice_topics, topic_prompts, write_topic_completion
 from .helpers import _route_task, tache_two_publication
 from .simulation import (
     PickerSubject,
@@ -56,6 +57,7 @@ class LiveSubject:
     prompt: str
     detail_url: str = ""
     role: object = None
+    response_id: int | None = None
 
 
 def _opinion_prompts(task):
@@ -83,13 +85,18 @@ def opinion_picker(request):
         PickerSubject(f"{EO3_KEY_PREFIX}{pk}", title, theme, label, label, group)
         for pk, title, theme, label, group in prompts.iterator()
     ))
-    context = subject_picker_context(request, subjects, counts)
+    retries = subject_retry_ids(request, task, "response")
+    if task.pk in subject_retry_ids(request, task, "training"):
+        retries = retries | {training.group}
+    context = subject_picker_context(request, subjects, counts, retry_groups=retries)
 
     def row_for(subject):
         token = subject.key.removeprefix(EO3_KEY_PREFIX)
         return {
             "row_id": f"topic-{token}",
             "url": reverse("study:eo_tache_three_live", args=() if token == "default" else (token,)),
+            "response_id": subject.group if token != "default" else None,
+            "training": token == "default",
         }
 
     picker_rows(context, counts, row_for)
@@ -100,6 +107,7 @@ def opinion_picker(request):
         "title": "Choisir un sujet", "heading_id": "eo3-title",
         "format": "4 min 30 · sans préparation",
         "tone": "sim-tone--eo", "icon": "microphone", "results_id": "eo3-topic-results",
+        "retry_markers": True,
         "show_practice_summary": True,
     }
     return render_subject_picker(request, context)
@@ -110,20 +118,22 @@ def _live_subject(task, publication):
         if not publication:
             return LiveSubject(EO3_KEY_PREFIX + "default", "Découvrir une ville", OPINION_CONSIGNE)
         prompt = get_object_or_404(
-            _opinion_prompts(task).only("text"), pk=publication["prompt_id"],
+            _opinion_prompts(task).only("text", "response_id"), pk=publication["prompt_id"],
         )
         return LiveSubject(f"{EO3_KEY_PREFIX}{prompt.pk}", " ".join(prompt.text.split()), prompt.text,
-                           reverse("study:response_detail", args=["eo", task.slug, prompt.pk]))
+                           reverse("study:response_detail", args=["eo", task.slug, prompt.pk]),
+                           response_id=prompt.response_id)
     if not publication:
         return LiveSubject("", "Choisir un atelier photo", DEFAULT_CONSIGNE)
     month_slug, batch_number, subject_number = (publication[k] for k in ("month_slug", "batch_number", "subject_number"))
     _, _, subject = tache_two_publication(month_slug, batch_number, subject_number)
     key = tache_two_subject_content_key(month_slug, batch_number, subject_number)
-    if not topic_prompts(task).filter(content_key=key).exists():
+    response_id = topic_prompts(task).filter(content_key=key).values_list("response_id", flat=True).first()
+    if response_id is None:
         raise Http404
     return LiveSubject(key, subject.title, subject.prompt, reverse("study:task_subject_detail", kwargs={
         "part_slug": "eo", "task_slug": task.slug, **publication,
-    }), subject)
+    }), subject, response_id)
 
 
 def _route_name(task):
@@ -234,8 +244,7 @@ def oral_live(request, task_slug, **publication):
         if selected_provider in cached and selected_provider != "groq":
             reopened["report"] = selected.values_list(_oral_report_field(selected_provider), flat=True).first()
         saved_prompt = reopened["snapshot"].get("prompt") or "Consigne d’origine non enregistrée."
-        subject = LiveSubject(key, reopened["snapshot"].get("title", subject.title),
-                              saved_prompt, subject.detail_url)
+        subject = replace(subject, title=reopened["snapshot"].get("title", subject.title), prompt=saved_prompt)
 
     def saved_row(item):
         if item["status"] == "scored":
@@ -295,6 +304,7 @@ def oral_live(request, task_slug, **publication):
         "scenario_prompt": subject.prompt,
         "subject": subject,
         "subject_url": subject_url,
+        "session_training_subject": not publication,
         "debrief_back_url": navigation["session_task_url"],
         "debrief_back_label": "Choisir un autre sujet",
         "session_brand_icon": "headphones",
@@ -496,7 +506,7 @@ def oral_live_save(request, task_slug, **publication):
     if not monologue:
         attempt.live_simulation = simulation
         attempt.save(update_fields=["live_simulation"])
-        write_topic_status(request.user, task, key, field="done", value=True)
+        write_topic_completion(request.user, task, key, done=True)
     history = LiveSimulation.objects.filter(user=request.user)
     scope = {"subject_key__startswith": EO3_KEY_PREFIX}
     history = history.filter(**scope) if monologue else history.exclude(**scope)

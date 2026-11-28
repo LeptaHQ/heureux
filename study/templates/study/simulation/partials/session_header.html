@@ -1,4 +1,4 @@
-<div class="lv-track">
+{% load study_retries %}<div class="lv-track">
   <ol class="lv-steps" aria-label="Déroulé de la séance">
     {% for step in session_steps %}
       <li class="lv-step" data-step="{{ step.key }}"{% if step.key == session_step %} aria-current="step"{% endif %}>
@@ -32,8 +32,8 @@
           <a class="icon-button" href="{{ subject_url }}" aria-label="Étudier ce sujet" title="Étudier ce sujet">{% include "study/shared/partials/ui_icon.html" with name="book-open" only %}</a>
         {% endif %}
         {% if session_markers %}
-          <div class="lv-heading-markers" role="group" aria-label="Progression du sujet" data-simulation-topic-markers>
-            {% include "study/simulation/partials/subject_retry_form.html" with status_url=session_markers.retry_url retry=session_markers.retry subject_label=session_debrief_prompt %}
+          <div class="lv-heading-markers" role="group" aria-label="Progression du sujet">
+            {% subject_retry response_id=session_markers.response_id sujet_id=session_markers.sujet_id label=session_debrief_prompt %}
             {% if session_markers.completion_sujet %}
               {% include "study/expression/ee/partials/writing_sujet_completion_form.html" with sujet=session_markers.completion_sujet completed=session_markers.completion_sujet.explicitly_completed subject_label=session_debrief_prompt part=task.part %}
             {% endif %}

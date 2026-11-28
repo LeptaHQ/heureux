@@ -1,9 +1,8 @@
-{% load study_links study_bookmarks %}
+{% load study_links study_retries %}
 <tr
   class="t1-table__row subject-collection-row subject-progress-row subject-table-row is-status-{{ subject.progress.status }}{% if kind == 'writing' %} writing-sujet-progress-row writing-sujet-progress-row--{{ subject.progress.status }}{% else %} subject-progress-row--{{ subject.progress.status }}{% endif %}{% if subject.is_personalized %} is-personalized{% endif %}"
   role="row"
   data-subject-collection-row
-  {% if subject.retry_key %}id="sujet-{{ retry_id }}"{% endif %}
   {% if kind == "writing" or kind == "ee3" %}data-progress-weight="{% if deduplicate_subjects or not subject.equivalent_count %}1{% else %}{{ subject.equivalent_count|add:1 }}{% endif %}"{% endif %}
   {% if directory_selection.order == "reprendre" %}data-catalogue-order="{{ subject.catalogue_order }}"{% endif %}
   data-nested-sort-row
@@ -12,11 +11,7 @@
   <td class="t1-table__subject" role="cell">
     <div class="t1-table__subject-copy">
       <a class="subject-table-row-link" href="{% subject_link href %}" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir le sujet : {{ title|truncatechars:120 }}">{{ title }}</a>
-      {% if kind == "writing" %}{% subject_bookmark sujet_id=progress_sujet.pk label=title %}{% else %}{% subject_bookmark response_id=response_id label=title %}{% endif %}
-      {% if subject.retry_key %}
-        {% if kind == "ee3" %}{% url 'study:ee3_subject_retry' retry_id as retry_url %}{% else %}{% url 'study:ee2_subject_retry' retry_id as retry_url %}{% endif %}
-        {% include "study/simulation/partials/subject_retry_form.html" with status_url=retry_url retry=subject.retry retry_key=subject.retry_key directory_retry_query=directory_selection.retry_query subject_label=title %}
-      {% endif %}
+      {% subject_retry response_id=response_id sujet_id=progress_sujet.pk label=title %}
     </div>
     <span class="t1-table__subject-date">
       {% if subject.directory_theme %}{{ subject.directory_theme }} · {% endif %}

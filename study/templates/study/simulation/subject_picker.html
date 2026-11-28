@@ -1,5 +1,4 @@
 {% extends "base.html" %}
-{% load static %}
 {% block title %}{{ picker.kicker }} · {{ picker.title }} · Heureux{% endblock %}
 {% block content %}
 <section class="sim-page {{ picker.tone }}" aria-labelledby="{{ picker.heading_id }}">
@@ -22,5 +21,4 @@
 {% endblock %}
 {% block scripts %}
 {% include "study/expression/partials/subject_progress_script.html" %}
-{% if picker.retry_markers %}<script defer src="{% static 'study/js/expression/eo/tache_2/topic-markers.js' %}?v=4"></script>{% endif %}
 {% endblock %}

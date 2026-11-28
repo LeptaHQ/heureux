@@ -80,7 +80,7 @@
       var id = String(data[config.idField]);
       var progress = data[config.progressField];
       var rows = Array.from(matchingProgress("row", id));
-      // An overlapping bookmark save can already have removed this row from Favorites.
+      // An overlapping retry save can already have removed this row from the filter.
       if (!rows.length && sourceRow) rows.push(sourceRow);
       var old = rows.length ? directory.statusOf(rows[0]) : null;
       updateChecks(id, data.completed);
@@ -128,6 +128,10 @@
       var csrf = form.querySelector("input[name='csrfmiddlewaretoken']");
       var focus = directory.saveFocus(form);
       var row = form.closest("[" + prefix + "-progress-row]");
+      var picker = form.closest("[data-simulation-picker-results]");
+      function pickerSave(saving) {
+        picker?.dispatchEvent(new CustomEvent("heureux:picker-save", {detail: {saving}}));
+      }
       var body = new FormData(form);
       var checked = Array.from(matchingForms(id)).some(function (item) {
         return item.querySelector('[aria-checked="true"]') !== null;
@@ -135,6 +139,7 @@
       showError("");
       setPending(id, true);
       updateChecks(id, body.get("completed") === "1");
+      pickerSave(true);
       fetch(form.getAttribute("action"), {
         method: "POST",
         body: body, keepalive: true,
@@ -168,6 +173,7 @@
         .finally(function () {
           setPending(id, false);
           focus.restore();
+          pickerSave(false);
         });
     });
   }

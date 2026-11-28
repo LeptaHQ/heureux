@@ -1,24 +1,24 @@
 {% load static %}/* Heureux service worker — offline app shell. */
-var CACHE = "heureux-v309";
+var CACHE = "heureux-v310";
 var SHELL = [
   "{% url 'offline' %}",
-  "{% static 'study/css/app.css' %}?v=311",
+  "{% static 'study/css/app.css' %}?v=326",
   "{% static 'study/js/theme-init.js' %}?v=4",
   "{% static 'study/js/audio/speech.js' %}?v=6",
-  "{% static 'study/js/audio/audio-pin.js' %}?v=4",
+  "{% static 'study/js/audio/audio-pin.js' %}?v=5",
   "{% static 'study/js/audio/narration.js' %}?v=4",
   "{% static 'study/js/expression/eo/tache_3/audio-preparation.js' %}?v=7",
   "{% static 'study/js/expression/eo/tache_3/eo3-audio.js' %}?v=12",
   "{% static 'study/js/expression/eo/tache_3/eo3-cached-reader.js' %}?v=3",
   "{% static 'study/js/review/flashcards.js' %}?v=5",
-  "{% static 'study/js/app.js' %}?v=78",
+  "{% static 'study/js/app.js' %}?v=80",
   "{% static 'study/js/notes/selection-toolbar.js' %}?v=21",
   "{% static 'study/js/notes/annotations.js' %}?v=45",
   "{% static 'study/js/expression/eo/tache_2/eo2-question-languages.js' %}?v=2",
   "{% static 'study/js/expression/eo/tache_3/eo3-response-languages.js' %}?v=1",
-  "{% static 'study/js/expression/subject-directory.js' %}?v=1",
-  "{% static 'study/js/expression/subject-progress.js' %}?v=6",
-  "{% static 'study/js/expression/subject-bookmarks.js' %}?v=3",
+  "{% static 'study/js/expression/subject-directory.js' %}?v=3",
+  "{% static 'study/js/expression/subject-progress.js' %}?v=7",
+  "{% static 'study/js/expression/subject-retry.js' %}?v=1",
   "{% static 'study/js/expression/ee/writing-word-count.js' %}?v=2",
   "{% static 'study/js/comprehension/comprehension-progress.js' %}?v=4",
   "{% static 'study/js/expression/memory-progress.js' %}?v=4",
@@ -28,7 +28,7 @@ var SHELL = [
   "{% static 'study/icons/icon-192.png' %}?v=2",
   "{% static 'study/icons/icon-512.png' %}?v=2",
   "{% static 'study/icons/logo.svg' %}?v=2",
-  "{% static 'study/icons/ui-icons.svg' %}?v=7"
+  "{% static 'study/icons/ui-icons.svg' %}?v=12"
 ];
 
 self.addEventListener("install", function (event) {

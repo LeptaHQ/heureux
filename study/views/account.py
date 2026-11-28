@@ -12,6 +12,7 @@ from django.contrib.auth import (
 from django.db import transaction
 from django.db.utils import IntegrityError
 from django.db.models import F, Prefetch
+from django.db.models.functions import Coalesce
 from django.http import HttpResponseBadRequest, JsonResponse
 from django.shortcuts import redirect, render
 from django.urls import reverse
@@ -76,7 +77,7 @@ from .review import (
 from study.learning.practice import lock_course_user, public_snapshot
 from study.simulation.oral_jobs import lock_simulations
 
-ACCOUNT_EXPORT_VERSION = 15
+ACCOUNT_EXPORT_VERSION = 16
 
 
 def _auth_redirect(request):
@@ -382,7 +383,7 @@ def reset_progress(request):
         lock_simulations(simulations)
         simulations.delete()
         EO2PracticeAttempt.objects.filter(user=request.user).delete()
-        EO2TopicStatus.objects.filter(user=request.user).update(done=False)
+        EO2TopicStatus.objects.filter(user=request.user).delete()
         MemoryQuestionProgress.objects.filter(user=request.user).delete()
         ThemeVocabularyProgress.objects.filter(user=request.user).delete()
         _save_review_session(session, {}, clear_pass=True)
@@ -731,16 +732,10 @@ def export_account(request):
             for item in CourseProduction.objects.filter(user=request.user).order_by("created_at", "pk")
         ],
         "eo2_simulation_status": list(EO2TopicStatus.objects.filter(user=request.user).values(
-            "subject_key", "done", "retry")),
+            "subject_key", "done")),
         "eo2_simulation_history": list(EO2PracticeAttempt.objects.filter(user=request.user).order_by("created_at").values(
             "subject_key", "attempt", "vocal", "created_at", "live_simulation_id")),
         "writing_simulation_attempts": writing_simulation_attempts,
-        "writing_simulation_retries": [
-            {"task": row["task__slug"], "subject_key": row["subject_key"]}
-            for row in request.user.writing_simulation_retries.order_by("task__slug", "subject_key").values(
-                "task__slug", "subject_key",
-            )
-        ],
         "ee1_simulation_attempts": [
             item for item in writing_simulation_attempts if item["task"] == "tache-1"
         ],
@@ -797,17 +792,15 @@ def export_account(request):
             .order_by("completed_at", "pk")
             .values("completed_at", response_key=F("response__content_key"))
         ),
-        "subject_bookmarks": [
-            {
-                "response_key": row["response__content_key"],
-                "sujet": row["sujet__slug"],
-                "part": row["sujet__task__part__slug"],
-                "task": row["sujet__task__slug"],
-                "created_at": row["created_at"],
-            }
-            for row in request.user.subject_bookmarks.order_by("created_at", "pk").values(
-                "response__content_key", "sujet__slug",
-                "sujet__task__part__slug", "sujet__task__slug", "created_at",
+        "subject_retries": [
+            {"response_key": response_key, "sujet": sujet, "part": part, "task": task, "created_at": created_at}
+            for created_at, response_key, sujet, part, task in request.user.subject_retries
+            .order_by("created_at", "pk").values_list(
+                "created_at",
+                "response__content_key",
+                "sujet__slug",
+                Coalesce("response__theme__task__part__slug", "sujet__task__part__slug", "training_task__part__slug"),
+                Coalesce("response__theme__task__slug", "sujet__task__slug", "training_task__slug"),
             )
         ],
         "learning_lesson_progress": [

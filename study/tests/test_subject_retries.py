@@ -1,4 +1,4 @@
-"""Subject bookmarks are private saved targets, not study activity."""
+"""À refaire marks a private subject without changing study activity."""
 
 from io import StringIO
 from unittest.mock import patch
@@ -15,25 +15,25 @@ from study.models import (
     Card,
     Prompt,
     Response,
-    SubjectBookmark,
+    SubjectRetry,
     Task,
     WritingSujet,
     WritingSujetCompletion,
 )
 from study.navigation.routing import prompt_detail_url, response_detail_url, theme_detail_url
 from study.review.progress import subject_progress_by_response
-from study.templatetags.study_bookmarks import subject_bookmark
+from study.templatetags.study_retries import subject_retry
 
 from . import factories
 
 
-class SubjectBookmarkTests(TestCase):
+class SubjectRetryTests(TestCase):
     def setUp(self):
-        self.user = factories.make_user("bookmark-owner")
-        self.other = factories.make_user("other-bookmark-owner")
+        self.user = factories.make_user("retry-owner")
+        self.other = factories.make_user("other-retry-owner")
         self.task = factories.make_task(factories.make_part("eo"), "tache-3")
         self.response = factories.make_response(
-            theme=factories.make_theme("bookmark-theme", task=self.task),
+            theme=factories.make_theme("retry-theme", task=self.task),
         )
         self.writing_task = factories.make_task(factories.make_part("ee"), "tache-1")
         self.sujet = factories.make_writing_sujet(task=self.writing_task)
@@ -41,18 +41,18 @@ class SubjectBookmarkTests(TestCase):
 
     def url(self, *, task=None, target_type="response", target_id=None):
         task = task or self.task
-        return reverse("study:subject_bookmark", args=[
+        return reverse("study:subject_retry", args=[
             task.part.slug, task.slug, target_type,
             self.response.pk if target_id is None else target_id,
         ])
 
     def save(self, value, **kwargs):
         return self.client.post(
-            self.url(**kwargs), {"bookmarked": value},
+            self.url(**kwargs), {"retry": value},
             HTTP_X_REQUESTED_WITH="fetch",
         )
 
-    def test_bookmark_is_persistent_idempotent_private_and_independent_of_progress(self):
+    def test_retry_is_persistent_idempotent_private_and_independent_of_progress(self):
         initial = subject_progress_by_response(self.user, {self.response.pk})
         cards = list(Card.objects.values())
         for value in ("1", "1", "0", "0"):
@@ -60,10 +60,10 @@ class SubjectBookmarkTests(TestCase):
                 result = self.save(value)
                 self.assertEqual(result.status_code, 200)
                 self.assertEqual(result.json(), {
-                    "key": f"response:{self.response.pk}", "bookmarked": value == "1",
+                    "key": f"response:{self.response.pk}", "retry": value == "1",
                 })
                 self.assertEqual(
-                    SubjectBookmark.objects.filter(user=self.user).count(),
+                    SubjectRetry.objects.filter(user=self.user).count(),
                     int(value),
                 )
                 self.assertEqual(list(Card.objects.values()), cards)
@@ -73,31 +73,33 @@ class SubjectBookmarkTests(TestCase):
         self.save("1")
         self.client.force_login(self.other)
         self.save("0")
-        self.assertTrue(SubjectBookmark.objects.filter(user=self.user).exists())
-        self.assertFalse(SubjectBookmark.objects.filter(user=self.other).exists())
+        self.assertTrue(SubjectRetry.objects.filter(user=self.user).exists())
+        self.assertFalse(SubjectRetry.objects.filter(user=self.other).exists())
         self.save("1")
-        self.assertEqual(SubjectBookmark.objects.count(), 2)
+        self.assertEqual(SubjectRetry.objects.count(), 2)
 
     def test_database_enforces_exactly_one_target_and_unique_user_target(self):
         invalid_targets = (
             {},
             {"response": self.response, "sujet": self.sujet},
+            {"response": self.response, "training_task": self.task},
         )
         for target in invalid_targets:
             with self.subTest(target=target), self.assertRaises(IntegrityError):
                 with transaction.atomic():
-                    SubjectBookmark.objects.create(user=self.user, **target)
-        for target in ({"response": self.response}, {"sujet": self.sujet}):
-            SubjectBookmark.objects.create(user=self.user, **target)
+                    SubjectRetry.objects.create(user=self.user, **target)
+        for target in ({"response": self.response}, {"sujet": self.sujet}, {"training_task": self.task}):
+            SubjectRetry.objects.create(user=self.user, **target)
             with self.subTest(target=target), self.assertRaises(IntegrityError):
                 with transaction.atomic():
-                    SubjectBookmark.objects.create(user=self.user, **target)
-            SubjectBookmark.objects.create(user=self.other, **target)
+                    SubjectRetry.objects.create(user=self.user, **target)
+            SubjectRetry.objects.create(user=self.other, **target)
 
     def test_rejects_bad_state_task_target_method_and_anonymous_requests(self):
         for value in ("yes", "", "2"):
             self.assertEqual(self.save(value).status_code, 400)
         self.assertEqual(self.client.post(self.url()).status_code, 400)
+        self.assertEqual(self.client.post(self.url(), {"retry": ["0", "1"]}).status_code, 400)
         self.assertEqual(self.client.get(self.url()).status_code, 405)
         wrong_task = factories.make_task(self.task.part, "tache-2")
         for kwargs in (
@@ -108,7 +110,7 @@ class SubjectBookmarkTests(TestCase):
         ):
             with self.subTest(kwargs=kwargs):
                 self.assertEqual(self.save("1", **kwargs).status_code, 404)
-        self.assertFalse(SubjectBookmark.objects.exists())
+        self.assertFalse(SubjectRetry.objects.exists())
         self.client.logout()
         self.assertEqual(self.save("1").status_code, 302)
 
@@ -127,25 +129,26 @@ class SubjectBookmarkTests(TestCase):
             "1", task=self.writing_task, target_type="writing-sujet",
             target_id=self.sujet.pk,
         ).status_code, 404)
-        self.assertFalse(SubjectBookmark.objects.exists())
+        self.assertFalse(SubjectRetry.objects.exists())
 
     def test_non_javascript_submission_redirects_and_csrf_is_required(self):
-        response = self.client.post(self.url(), {"bookmarked": "1"})
-        self.assertRedirects(
-            response, prompt_detail_url(self.response.prompts.get(is_canonical=True)),
-            fetch_redirect_response=False,
-        )
+        fallback = prompt_detail_url(self.response.prompts.get(is_canonical=True))
+        for next_url in ("", "//example.com", "https://example.com/"):
+            self.assertRedirects(
+                self.client.post(self.url(), {"retry": "1", "next": next_url}),
+                fallback, fetch_redirect_response=False,
+            )
         protected = Client(enforce_csrf_checks=True)
         protected.force_login(self.user)
         self.assertEqual(protected.post(
-            self.url(), {"bookmarked": "0"},
+            self.url(), {"retry": "0"},
             HTTP_X_REQUESTED_WITH="fetch",
         ).status_code, 403)
-        self.assertTrue(SubjectBookmark.objects.filter(user=self.user).exists())
+        self.assertTrue(SubjectRetry.objects.filter(user=self.user).exists())
 
-    def test_equivalent_prompts_share_detail_and_directory_bookmarks(self):
+    def test_equivalent_prompts_share_detail_and_directory_retry_state(self):
         alias = Prompt.objects.create(
-            content_key="test:bookmark-alias", response=self.response,
+            content_key="test:retry-alias", response=self.response,
             theme=self.response.theme, family=self.response.family,
             number=999, text="Une autre formulation du même sujet.",
         )
@@ -157,12 +160,12 @@ class SubjectBookmarkTests(TestCase):
         ):
             with self.subTest(url=url):
                 page = self.client.get(url)
-                self.assertContains(page, f'data-subject-bookmark-key="response:{self.response.pk}"')
+                self.assertContains(page, f'data-subject-retry-key="response:{self.response.pk}"')
                 self.assertContains(page, 'aria-pressed="true"')
-                self.assertContains(page, "subject-bookmark is-bookmarked")
+                self.assertContains(page, 'name="retry" value="0"')
         self.client.force_login(self.other)
         page = self.client.get(response_detail_url(self.response))
-        self.assertNotContains(page, "subject-bookmark is-bookmarked")
+        self.assertNotContains(page, 'name="retry" value="0"')
 
     def test_writing_alias_setter_uses_canonical_target_without_completion(self):
         alias = factories.make_writing_sujet(task=self.writing_task)
@@ -178,36 +181,36 @@ class SubjectBookmarkTests(TestCase):
                 self.assertEqual(result.status_code, 200)
                 self.assertEqual(result.json(), {
                     "key": f"writing-sujet:{self.sujet.pk}",
-                    "bookmarked": value == "1",
+                    "retry": value == "1",
                 })
-                self.assertFalse(SubjectBookmark.objects.filter(sujet=alias).exists())
+                self.assertFalse(SubjectRetry.objects.filter(sujet=alias).exists())
                 self.assertEqual(
-                    SubjectBookmark.objects.filter(sujet=self.sujet).count(), int(value),
+                    SubjectRetry.objects.filter(sujet=self.sujet).count(), int(value),
                 )
         self.assertFalse(WritingSujetCompletion.objects.exists())
         self.assertFalse(Card.objects.exists())
 
-    def test_oral_directory_favorites_filter_uses_private_shared_response_ids(self):
+    def test_oral_directory_retry_filter_uses_private_shared_response_ids(self):
         theme = self.response.theme
         canonical = self.response.prompts.get(is_canonical=True)
         alias = Prompt.objects.create(
-            content_key="test:favorite-filter-alias", response=self.response,
+            content_key="test:retry-filter-alias", response=self.response,
             theme=theme, family=canonical.family, number=999, text="Autre formulation.",
         )
         other = factories.make_response(theme=theme)
         fresh = factories.make_response(theme=theme)
-        SubjectBookmark.objects.create(user=self.user, response=self.response)
-        SubjectBookmark.objects.create(user=self.user, response=fresh)
-        SubjectBookmark.objects.create(user=self.other, response=other)
+        SubjectRetry.objects.create(user=self.user, response=self.response)
+        SubjectRetry.objects.create(user=self.user, response=fresh)
+        SubjectRetry.objects.create(user=self.other, response=other)
         self.client.post(
             reverse("study:subject_completion", args=["eo", "tache-3", self.response.pk]),
             {"completed": "1"},
         )
         url = reverse("study:task_browse", args=["eo", "tache-3"])
-        filters = {"theme": theme.slug, "etat": "bookmarked"}
+        filters = {"theme": theme.slug, "etat": "retry"}
         with CaptureQueriesContext(connection) as queries:
             page = self.client.get(url, {**filters, "tri": "reprendre"})
-        self.assertEqual(sum('FROM "study_subjectbookmark"' in q["sql"] for q in queries), 1)
+        self.assertEqual(sum('FROM "study_subjectretry"' in q["sql"] for q in queries), 1)
         self.assertEqual(
             [(r["prompt"].response_id, r["progress"].status) for r in page.context["directory_selection"]["rows"]],
             [(fresh.pk, "new"), (self.response.pk, "done")],
@@ -220,42 +223,50 @@ class SubjectBookmarkTests(TestCase):
         own = self.client.get(url, filters)
         self.assertEqual([r["prompt"].response_id for r in own.context["directory_selection"]["rows"]], [other.pk])
 
-    def test_bookmark_ids_are_batched_per_request_user_task_and_target_type(self):
-        SubjectBookmark.objects.create(user=self.user, response=self.response)
-        SubjectBookmark.objects.create(user=self.other, sujet=self.sujet)
+    def test_retry_ids_are_batched_per_request_user_task_and_target_type(self):
+        SubjectRetry.objects.create(user=self.user, response=self.response)
+        SubjectRetry.objects.create(user=self.other, sujet=self.sujet)
         request = RequestFactory().get("/")
         request.user = self.user
         context = Context({"request": request, "task": self.task})
         with self.assertNumQueries(1):
             for _ in range(25):
-                self.assertTrue(subject_bookmark(context, response_id=self.response.pk)["bookmarked"])
+                self.assertTrue(subject_retry(context, response_id=self.response.pk)["marked"])
         context["task"] = self.writing_task
         with self.assertNumQueries(1):
-            self.assertFalse(subject_bookmark(context, sujet_id=self.sujet.pk)["bookmarked"])
+            self.assertFalse(subject_retry(context, sujet_id=self.sujet.pk)["marked"])
         request.user = self.other
         with self.assertNumQueries(1):
-            self.assertTrue(subject_bookmark(context, sujet_id=self.sujet.pk)["bookmarked"])
+            self.assertTrue(subject_retry(context, sujet_id=self.sujet.pk)["marked"])
         with CaptureQueriesContext(connection) as queries:
             subject_progress_by_response(self.user, {self.response.pk}, summary_only=True)
-        self.assertFalse(any("study_subjectbookmark" in row["sql"] for row in queries))
+        self.assertFalse(any("study_subjectretry" in row["sql"] for row in queries))
 
-    def test_account_export_includes_only_owned_bookmarks(self):
-        SubjectBookmark.objects.create(user=self.user, response=self.response)
-        SubjectBookmark.objects.create(user=self.user, sujet=self.sujet)
-        SubjectBookmark.objects.create(user=self.other, response=self.response)
-        exported = self.client.get(reverse("study:export_account")).json()["subject_bookmarks"]
-        self.assertEqual(len(exported), 2)
+    def test_account_export_includes_all_owned_retry_targets_once(self):
+        SubjectRetry.objects.create(user=self.user, response=self.response)
+        SubjectRetry.objects.create(user=self.user, sujet=self.sujet)
+        SubjectRetry.objects.create(user=self.user, training_task=self.task)
+        SubjectRetry.objects.create(user=self.other, response=self.response)
+        payload = self.client.get(reverse("study:export_account")).json()
+        self.assertNotIn("subject_bookmarks", payload)
+        self.assertNotIn("writing_simulation_retries", payload)
+        exported = payload["subject_retries"]
+        self.assertEqual(len(exported), 3)
         self.assertEqual(exported[0]["response_key"], self.response.content_key)
         self.assertIsNone(exported[0]["sujet"])
         self.assertEqual(exported[1]["sujet"], self.sujet.slug)
         self.assertEqual((exported[1]["part"], exported[1]["task"]), ("ee", "tache-1"))
+        self.assertEqual(
+            (exported[2]["part"], exported[2]["task"], exported[2]["response_key"], exported[2]["sujet"]),
+            ("eo", "tache-3", None, None),
+        )
 
 
-class SubjectBookmarkCatalogueTests(TestCase):
+class SubjectRetryCatalogueTests(TestCase):
     @classmethod
     def setUpTestData(cls):
         call_command("import_content", stdout=StringIO())
-        cls.user = factories.make_user("catalogue-bookmark-owner")
+        cls.user = factories.make_user("catalogue-retry-owner")
 
     def setUp(self):
         self.client.force_login(self.user)
@@ -269,19 +280,19 @@ class SubjectBookmarkCatalogueTests(TestCase):
                 response = Response.objects.filter(
                     theme__task=task, is_active=True,
                 ).order_by("pk").first()
-                SubjectBookmark.objects.create(user=self.user, response=response)
-                key = f'data-subject-bookmark-key="response:{response.pk}"'
+                SubjectRetry.objects.create(user=self.user, response=response)
+                key = f'data-subject-retry-key="response:{response.pk}"'
                 directory_url = reverse("study:task_browse", args=[part, task.slug])
                 self.client.get(directory_url)
                 with CaptureQueriesContext(connection) as queries:
                     directory = self.client.get(directory_url)
                 self.assertContains(directory, key)
-                self.assertContains(directory, "subject-bookmark is-bookmarked")
+                self.assertContains(directory, 'name="retry" value="0"')
                 self.assertNotContains(directory, 'class="icon-button prompt-copy-button"')
                 self.assertEqual(
-                    sum('FROM "study_subjectbookmark"' in row["sql"] for row in queries), 1,
+                    sum('FROM "study_subjectretry"' in row["sql"] for row in queries), 1,
                 )
-                saved = self.client.get(directory_url, {"etat": "bookmarked", "tri": "az"})
+                saved = self.client.get(directory_url, {"etat": "retry", "tri": "az"})
                 selected = saved.context["directory_selection"]["rows"]
                 self.assertEqual([r["prompt"].response_id for r in selected], [response.pk])
                 if part == "ee":
@@ -289,10 +300,10 @@ class SubjectBookmarkCatalogueTests(TestCase):
                     self.assertContains(saved, f'{selected[0]["document_count"]} documents')
                 detail = self.client.get(response_detail_url(response))
                 self.assertContains(detail, key)
-                self.assertContains(detail, "subject-bookmark is-bookmarked")
+                self.assertContains(detail, 'name="retry" value="0"')
                 self.assertContains(detail, 'data-icon="copy"')
 
-    def test_published_writing_aliases_display_and_save_canonical_bookmarks(self):
+    def test_published_writing_aliases_display_and_save_canonical_retry_state(self):
         for tache in (1, 2):
             with self.subTest(tache=tache):
                 task = Task.objects.select_related("part").get(
@@ -307,51 +318,51 @@ class SubjectBookmarkCatalogueTests(TestCase):
                         next(member for member in group.members if member != group.canonical)
                     ),
                 )
-                result = self.client.post(reverse("study:subject_bookmark", args=[
+                result = self.client.post(reverse("study:subject_retry", args=[
                     "ee", task.slug, "writing-sujet", alias.pk,
-                ]), {"bookmarked": "1"}, HTTP_X_REQUESTED_WITH="fetch")
+                ]), {"retry": "1"}, HTTP_X_REQUESTED_WITH="fetch")
                 self.assertEqual(result.status_code, 200)
                 self.assertEqual(result.json()["key"], f"writing-sujet:{canonical.pk}")
                 detail = self.client.get(reverse("study:writing_sujet_detail", args=[
                     "ee", task.slug, alias.pk,
                 ]))
-                self.assertContains(detail, "subject-bookmark is-bookmarked")
-                self.assertContains(detail, f'data-subject-bookmark-key="writing-sujet:{canonical.pk}"')
+                self.assertContains(detail, 'name="retry" value="0"')
+                self.assertContains(detail, f'data-subject-retry-key="writing-sujet:{canonical.pk}"')
                 directory_url = reverse("study:task_browse", args=["ee", task.slug])
                 with CaptureQueriesContext(connection) as queries:
                     directory = self.client.get(directory_url)
-                self.assertContains(directory, f'data-subject-bookmark-key="writing-sujet:{canonical.pk}"')
-                self.assertNotContains(directory, f'data-subject-bookmark-key="writing-sujet:{alias.pk}"')
+                self.assertContains(directory, f'data-subject-retry-key="writing-sujet:{canonical.pk}"')
+                self.assertNotContains(directory, f'data-subject-retry-key="writing-sujet:{alias.pk}"')
                 self.assertEqual(
-                    sum('FROM "study_subjectbookmark"' in row["sql"] for row in queries), 1,
+                    sum('FROM "study_subjectretry"' in row["sql"] for row in queries), 1,
                 )
                 with CaptureQueriesContext(connection) as queries:
-                    saved = self.client.get(directory_url, {"etat": "bookmarked", "tri": "az"})
-                self.assertEqual(sum('FROM "study_subjectbookmark"' in q["sql"] for q in queries), 1)
+                    saved = self.client.get(directory_url, {"etat": "retry", "tri": "az"})
+                self.assertEqual(sum('FROM "study_subjectretry"' in q["sql"] for q in queries), 1)
                 rows = saved.context["directory_selection"]["rows"]
                 self.assertEqual([r["progress_sujet"].pk for r in rows], [canonical.pk])
                 self.assertContains(saved, '<th scope="col">Versions</th>')
-                publications = self.client.get(directory_url, {"etat": "bookmarked", "deduplicate": "0"})
+                publications = self.client.get(directory_url, {"etat": "retry", "deduplicate": "0"})
                 self.assertEqual(len(publications.context["directory_selection"]["rows"]), len(group.members))
                 alias_url = reverse("study:writing_sujet_detail", args=["ee", task.slug, alias.pk])
                 self.assertContains(publications, f'href="{alias_url}?deduplicate=0"')
                 self.assertContains(publications, f'href="{directory_url}?deduplicate=0" aria-label="Réinitialiser')
         self.assertFalse(WritingSujetCompletion.objects.exists())
 
-    def test_alternate_oral_batch_and_written_month_directories_show_bookmarks(self):
+    def test_alternate_oral_batch_and_written_month_directories_show_retry_state(self):
         batch_url = reverse("study:task_subject_batch", args=["eo", "tache-2", "janvier", 1])
         batch = self.client.get(batch_url)
         response_id = batch.context["subject_batch"]["subjects"][0]["response_id"]
-        SubjectBookmark.objects.create(user=self.user, response_id=response_id)
+        SubjectRetry.objects.create(user=self.user, response_id=response_id)
         batch = self.client.get(batch_url)
-        self.assertContains(batch, f'data-subject-bookmark-key="response:{response_id}"')
-        self.assertContains(batch, "subject-bookmark is-bookmarked")
+        self.assertContains(batch, f'data-subject-retry-key="response:{response_id}"')
+        self.assertContains(batch, 'name="retry" value="0"')
         self.assertNotContains(batch, "data-prompt-copy-source")
         prompt = Prompt.objects.select_related("theme__task__part").filter(
             theme__task__part__slug="ee", theme__task__slug="tache-3",
             is_active=True, response__is_active=True,
         ).first()
-        SubjectBookmark.objects.create(user=self.user, response_id=prompt.response_id)
+        SubjectRetry.objects.create(user=self.user, response_id=prompt.response_id)
         month = self.client.get(theme_detail_url(prompt.theme))
-        self.assertContains(month, f'data-subject-bookmark-key="response:{prompt.response_id}"')
-        self.assertContains(month, "subject-bookmark is-bookmarked")
+        self.assertContains(month, f'data-subject-retry-key="response:{prompt.response_id}"')
+        self.assertContains(month, 'name="retry" value="0"')

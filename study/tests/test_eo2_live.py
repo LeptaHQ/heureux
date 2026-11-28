@@ -15,7 +15,7 @@ from django.utils import timezone
 from study.catalogue import registry as catalogue
 from study.catalogue.loader import tache_two_subject_content_key
 from study.simulation import evaluation, live_conversation, oral_evaluation, oral_jobs
-from study.models import EO2PracticeAttempt, EO2TopicStatus, LiveSimulation, LoginThrottle, OralEvaluationJob, Prompt
+from study.models import EO2PracticeAttempt, EO2TopicStatus, LiveSimulation, LoginThrottle, OralEvaluationJob, Prompt, SubjectRetry
 from study.views import eo2_live
 from . import factories
 
@@ -868,11 +868,12 @@ class GeminiLiveTests(TestCase):
         self.assertEqual(len(export["eo2_simulation_history"]), 3)
         self.assertEqual(EO2PracticeAttempt.objects.filter(user=self.reviewer, live_simulation=None).count(), 1)
         self.assertEqual(self.post(**save_options).status_code, 410)
-        EO2TopicStatus.objects.filter(user=self.reviewer).update(retry=True)
+        retry = SubjectRetry.objects.create(user=self.reviewer, training_task=self.task)
         account.post(reverse("study:reset_progress"), {"current_pin": "123456", "confirmation": "REINITIALISER"})
         self.assertFalse(LiveSimulation.objects.filter(user=self.reviewer).exists())
         self.assertFalse(EO2PracticeAttempt.objects.filter(user=self.reviewer).exists())
-        self.assertTrue(EO2TopicStatus.objects.filter(user=self.reviewer, retry=True, done=False).exists())
+        self.assertFalse(EO2TopicStatus.objects.filter(user=self.reviewer).exists())
+        retry.refresh_from_db()
         self.assertTrue(LiveSimulation.objects.filter(pk=other.pk).exists())
 
     @override_settings(CLOUDFLARE_WORKERS_API_KEY="fixture-workers", CLOUDFLARE_ACCOUNT_ID="0123456789abcdef" * 2)

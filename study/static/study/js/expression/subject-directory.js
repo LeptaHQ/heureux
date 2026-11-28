@@ -70,16 +70,14 @@
     }
   }
 
-  function updateRows(rows, {status, bookmarked, retry, focus}) {
+  function updateRows(rows, {status, retry, focus}) {
     const collection = rows[0]?.closest("[data-subject-collection]");
     if (!collection) return;
     const filter = collection.dataset.statusFilter;
-    const remove = filter === "bookmarked" ? bookmarked === false :
-      filter === "retry" ? retry === false :
+    const remove = filter === "retry" ? retry === false :
       filter && status && status !== filter;
     const families = new Set(), themes = new Set(), tables = new Set();
-    const selector = focus?.hasAttribute("aria-checked") ? '[role="checkbox"]' :
-      focus?.closest("[data-subject-retry-key]") ? "[data-subject-retry-key] button" : "button[aria-pressed]";
+    const selector = focus?.hasAttribute("aria-checked") ? '[role="checkbox"]' : "[data-subject-retry-key] button";
     let nextFocus;
     if (remove && focus && rows.some(row => row.contains(focus))) {
       const all = rowsIn(collection), index = all.indexOf(focus.closest("tr"));
@@ -109,10 +107,10 @@
     }
     if (remove) {
       const n = rowsIn(collection).length;
-      const empty = {bookmarked: "Aucun favori ne correspond à ces filtres.",
-        retry: "Aucun sujet à refaire ne correspond à ces filtres."};
+      const empty = filter === "retry" ? "Aucun sujet à refaire ne correspond à ces filtres." :
+        "Aucun sujet ne correspond à ces filtres.";
       document.querySelector("[data-subject-result-count]").textContent =
-        n ? sizeLabel(n) : empty[filter] || "Aucun sujet ne correspond à ces filtres.";
+        n ? sizeLabel(n) : empty;
       if (!n) collection.remove();
     }
     if (status && collection.dataset.directoryOrder === "reprendre") {
@@ -143,11 +141,6 @@
       updateTotal(weight * (Number(status === "done") - Number(old === "done")));
       updateRows(rows.filter(row => row.isConnected), {status, focus});
       updateDetailSummary();
-    },
-    bookmark(rows, bookmarked, focus) {
-      if (!bookmarked && rows[0]?.closest('[data-status-filter="bookmarked"]')) {
-        updateRows(rows, {bookmarked, focus});
-      }
     },
     retry(rows, retry, focus) {
       if (!retry && rows[0]?.closest('[data-status-filter="retry"]')) {

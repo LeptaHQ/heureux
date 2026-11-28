@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import json
 import unicodedata
-from urllib.parse import urlencode
 
 from django.db import transaction
 from django.db.models import Count, Exists, F, OuterRef, Prefetch, Q, Value, Window
@@ -13,6 +12,7 @@ from django.http import Http404, HttpResponseBadRequest, JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
 from django.utils import timezone
+from django.utils.http import url_has_allowed_host_and_scheme
 from django.views.decorators.http import require_http_methods, require_POST
 
 from study.catalogue import registry as catalogue
@@ -58,11 +58,10 @@ from ..models import (
     Rating,
     Response,
     ReviewLog,
-    SubjectBookmark,
+    SubjectRetry,
     Task,
     Theme,
     ThemeVocabularyProgress,
-    WritingSimulationRetry,
     WritingSujet,
     WritingSujetCompletion,
     WritingResponseOverride,
@@ -74,7 +73,7 @@ from study.notes.anchors import (
     preserve_ee_tache_three_highlights,
     preserve_tache_two_highlights,
 )
-from study.expression.bookmarks import subject_bookmark_ids
+from study.expression.subject_retries import TARGET_FIELDS, subject_retry_ids, subject_retry_key
 from study.expression.personalization import effective_response
 from study.simulation import live_conversation
 from study.expression.eo.tache_2.dialogues import (
@@ -562,13 +561,6 @@ def _has_ee_tache_three_content(task):
     ).exists()
 
 
-def _with_writing_retry(queryset, user, task, key_field):
-    retry = WritingSimulationRetry.objects.filter(
-        user=user, task=task, subject_key=OuterRef(key_field),
-    )
-    return queryset.annotate(retry_key=F(key_field), retry_marked=Exists(retry))
-
-
 def _ee_tache_three_subject_context(user, task, *, deduplicate=False):
     source_months = _ee_tache_three_source_months()
     source_rows = [
@@ -592,10 +584,7 @@ def _ee_tache_three_subject_context(user, task, *, deduplicate=False):
     prompts = _lean_prompt_rows(Prompt.objects.filter(
         content_key__in=source_keys, theme__task=task, is_active=True, response__is_active=True,
     )).order_by()
-    prompts_by_key = {
-        prompt.content_key: prompt
-        for prompt in _with_writing_retry(prompts, user, task, "response__content_key")
-    }
+    prompts_by_key = {prompt.content_key: prompt for prompt in prompts}
     if (
         set(source_keys) - prompts_by_key.keys()
         or theme_names - themes_by_name.keys()
@@ -659,8 +648,6 @@ def _ee_tache_three_subject_context(user, task, *, deduplicate=False):
                         response_occurrence_counts[prompt.response_id] - 1
                     ),
                     "has_source_issue": combinaison.has_source_issue,
-                    "retry_key": prompt.retry_key if combinaison.has_usable_documents else "",
-                    "retry": combinaison.has_usable_documents and prompt.retry_marked,
                     "document_count": sum(
                         bool(document.strip())
                         for document in (
@@ -857,8 +844,6 @@ def _ee_writing_subject_context(
     sujets = WritingSujet.objects.filter(
         task=task, is_active=True, slug__in=source_by_slug,
     ).only("pk", "slug").order_by("order", "pk")
-    if tache == 2:
-        sujets = _with_writing_retry(sujets, user, task, "slug")
     sujets_by_slug = {sujet.slug: sujet for sujet in sujets}
     if set(source_by_slug) != set(sujets_by_slug):
         if allow_unsynchronized:
@@ -927,8 +912,6 @@ def _ee_writing_subject_context(
                     "is_personalized": progress.is_personalized,
                     "explicitly_completed": progress.explicitly_completed,
                     "progress": progress,
-                    "retry_key": canonical.retry_key if tache == 2 else "",
-                    "retry": tache == 2 and canonical.retry_marked,
                     "is_alias": sujet.pk != canonical.pk,
                     "equivalent_count": (
                         equivalent_count_by_id[canonical.pk] - 1
@@ -1501,14 +1484,11 @@ def _subject_directory_selection(request, task, groups, *, writing_sujets=False)
             {"slug": group["slug"], "name": group["label"], "subjects": group["sujets"]}
             for group in groups
         ]
-    with_retry = task.part.slug == "ee" and task.slug in ("tache-2", "tache-3")
-    params = routing.subject_directory_filters(request.GET, retry=with_retry)
+    params = routing.subject_directory_filters(request.GET)
     theme = params.get("theme", "")
     status = params.get("etat", "")
     order = params.get("tri", "")
-    statuses = (("new", "À commencer"), ("active", "En cours"), ("done", "Terminés"), ("bookmarked", "Favoris"))
-    if with_retry:
-        statuses += (("retry", "À refaire"),)
+    statuses = (("new", "À commencer"), ("active", "En cours"), ("done", "Terminés"), ("retry", "À refaire"))
     selection = {
         "themes": [(group["slug"], group["name"]) for group in groups],
         "status_choices": statuses,
@@ -1519,22 +1499,18 @@ def _subject_directory_selection(request, task, groups, *, writing_sujets=False)
         "order": order,
         "active": bool(theme or status or order),
     }
-    if with_retry:
-        selection["retry_query"] = urlencode({"retour": "sujets", **params})
     if selection["active"]:
-        bookmark_ids = (
-            subject_bookmark_ids(request, task, "writing-sujet" if writing_sujets else "response")
-            if status == "bookmarked" else None
+        retry_ids = (
+            subject_retry_ids(request, task, "writing-sujet" if writing_sujets else "response")
+            if status == "retry" else None
         )
 
         def matches_status(row):
-            if status == "retry":
-                return row.get("retry", False)
-            if bookmark_ids is not None:
+            if retry_ids is not None:
                 if writing_sujets:
-                    return row.get("progress_sujet", row["sujet"]).pk in bookmark_ids
+                    return row.get("progress_sujet", row["sujet"]).pk in retry_ids
                 response_id = row["response_id"] if "response_id" in row else row["prompt"].response_id
-                return response_id in bookmark_ids
+                return response_id in retry_ids
             return not status or row["progress"].status == status
 
         rows, sections = [], []
@@ -1897,7 +1873,7 @@ def theme_detail(request, part_slug, task_slug, slug):
     )
     if (task.part.slug, task.slug) == content_module.EE_TACHE_THREE_TASK:
         source_slug = slug.removeprefix("ee-tache-3-")
-        query = routing.subject_directory_filters(request.GET, retry=True)
+        query = routing.subject_directory_filters(request.GET)
         if theme is not None:
             query["theme"] = source_slug
         elif source_slug not in content_module.EE_MONTH_ORDER:
@@ -3213,44 +3189,46 @@ def _subject_route_prompt(task, response_id):
 
 
 @require_POST
-@transaction.atomic
-def subject_bookmark(request, part_slug, task_slug, target_type, target_id):
+def subject_retry(request, part_slug, task_slug, target_type, target_id):
+    task = _route_task(part_slug, task_slug, request=request)
+    if not (task.available and task.part.available):
+        raise Http404
     if target_type == "response":
-        task = _route_task(part_slug, task_slug, request=request)
         prompt = _subject_route_prompt(task, target_id)
-        target = {"response_id": prompt.response_id}
         canonical_id = prompt.response_id
-        detail_url = prompt_detail_url(prompt)
+        fallback_url = prompt_detail_url(prompt)
     elif target_type == "writing-sujet":
-        task, sujet, tache = _route_writing_sujet(
-            request, part_slug, task_slug, target_id,
-        )
-        canonical = _canonical_writing_sujet(task, sujet, tache)
-        target = {"sujet_id": canonical.pk}
-        canonical_id = canonical.pk
-        detail_url = reverse(
+        _, sujet, tache = _route_writing_sujet(request, part_slug, task_slug, target_id)
+        canonical_id = _canonical_writing_sujet(task, sujet, tache).pk
+        fallback_url = reverse(
             "study:writing_sujet_detail", args=[part_slug, task_slug, sujet.pk],
         )
+    elif (
+        target_type == "training" and target_id == task.pk
+        and part_slug == "eo" and task_slug in ("tache-2", "tache-3")
+    ):
+        canonical_id = task.pk
+        fallback_url = reverse(f"study:eo{task_slug[-1]}_topic_picker")
     else:
         raise Http404
 
-    bookmarked = request.POST.get("bookmarked")
-    if bookmarked not in {"0", "1"}:
-        message = "État du favori invalide."
-        if request.headers.get("X-Requested-With") == "fetch":
-            return JsonResponse({"error": message}, status=400)
-        return HttpResponseBadRequest(message)
-
-    if bookmarked == "1":
-        SubjectBookmark.objects.get_or_create(user=request.user, **target)
+    background = request.headers.get("X-Requested-With") == "fetch"
+    values = request.POST.getlist("retry")
+    if values not in (["0"], ["1"]):
+        message = "Statut non reconnu."
+        return JsonResponse({"error": message}, status=400) if background else HttpResponseBadRequest(message)
+    marked = values == ["1"]
+    target = {"user": request.user, TARGET_FIELDS[target_type]: canonical_id}
+    if marked:
+        SubjectRetry.objects.get_or_create(**target)
     else:
-        SubjectBookmark.objects.filter(user=request.user, **target).delete()
-    if request.headers.get("X-Requested-With") == "fetch":
-        return JsonResponse({
-            "key": f"{target_type}:{canonical_id}",
-            "bookmarked": bookmarked == "1",
-        })
-    return redirect(detail_url)
+        SubjectRetry.objects.filter(**target).delete()
+    if background:
+        return JsonResponse({"key": subject_retry_key(target_type, canonical_id), "retry": marked})
+    next_url = request.POST.get("next", "")
+    if next_url.startswith("/") and url_has_allowed_host_and_scheme(next_url, allowed_hosts=set()):
+        return redirect(next_url)
+    return redirect(fallback_url)
 
 
 @require_POST
@@ -3332,7 +3310,7 @@ def family_detail(request, part_slug, task_slug, slug):
     ):
         return redirect(reverse(
             "study:task_browse", args=[part_slug, task_slug],
-            query=routing.subject_directory_filters(request.GET, retry=True),
+            query=routing.subject_directory_filters(request.GET),
         ))
     family = get_object_or_404(
         Family.objects.filter(
@@ -3371,7 +3349,7 @@ def family_detail(request, part_slug, task_slug, slug):
             for prompt in prompts
         )
     ):
-        query = routing.subject_directory_filters(request.GET, retry=True)
+        query = routing.subject_directory_filters(request.GET)
         query["theme"] = prompts[0].theme.slug.removeprefix("ee-tache-3-")
         return redirect(reverse("study:task_browse", args=[part_slug, task_slug], query=query))
     response_ids = [prompt.response_id for prompt in prompts]

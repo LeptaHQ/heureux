@@ -8,7 +8,7 @@ from study.accounts.services import provision_user_study_data
 from study.management.commands.import_content import Command
 from study.models import (
     Annotation, Card, CardState, CardType, Phrase, PhraseCategory, PhraseTier,
-    PersonalResponse, Rating, ReviewLog, ReviewSession, SubjectBookmark, Theme,
+    PersonalResponse, Rating, ReviewLog, ReviewSession, Theme,
     ThemeVocabularyProgress, WritingSimulationAttempt, WrittenResponseCompletion,
 )
 from study.review.progress import subject_progress_by_response
@@ -109,7 +109,9 @@ class WrittenReviewMigrationTests(TransactionTestCase):
         executor = MigrationExecutor(connection)
         latest = executor.loader.graph.leaf_nodes()
         self.addCleanup(lambda: MigrationExecutor(connection).migrate(latest))
-        executor.migrate([("study", "0082_oral_bilan_refresh_version")])
+        before = [("study", "0082_oral_bilan_refresh_version")]
+        executor.migrate(before)
+        self.legacy_apps = executor.loader.project_state(before).apps
 
     def test_only_exclusive_practice_data_is_deleted_and_completion_stays_exact(self):
         user, other = factories.make_user(), factories.make_user()
@@ -173,7 +175,9 @@ class WrittenReviewMigrationTests(TransactionTestCase):
             source_key=f"response:{finished.response.content_key}:back", start_offset=0, end_offset=8,
         )
         personal = PersonalResponse.objects.create(user=user, response=finished.response, position="Mon avis")
-        bookmark = SubjectBookmark.objects.create(user=user, response=finished.response)
+        bookmark = self.legacy_apps.get_model("study", "SubjectBookmark").objects.create(
+            user_id=user.pk, response_id=finished.response_id,
+        )
         attempt = WritingSimulationAttempt.objects.create(
             user=user, task=task, prompt=ee_prompt, body="Mon texte", deadline_at=now,
         )

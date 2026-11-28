@@ -91,8 +91,7 @@
 {% block debrief_actions %}{% endblock %}
 {% block scripts %}
   {{ block.super }}
-  {% if session_markers.completion_sujet %}{% include "study/expression/partials/subject_progress_script.html" %}{% endif %}
-  {% if session_markers %}<script defer src="{% static 'study/js/expression/eo/tache_2/topic-markers.js' %}?v=4"></script>{% endif %}
+  {% if session_markers %}{% include "study/expression/partials/subject_progress_script.html" %}{% endif %}
   <script defer src="{% static 'study/js/shared/prompt-copy.js' %}?v=4"></script>
   <script defer src="{% static 'study/js/expression/ee/writing-simulation-evaluation.js' %}?v=26"></script>
 {% endblock %}

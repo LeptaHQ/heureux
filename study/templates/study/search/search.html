@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% load study_links study_speech study_bookmarks %}
+{% load study_links study_speech study_retries %}
 {% block title %}Recherche{% if task %} · {{ task.short_label }}{% elif part %} · {{ part.name }}{% endif %} · Heureux{% endblock %}
 
 {% block content %}
@@ -45,7 +45,7 @@
           <span class="qrow__num qrow__num--tag"><span class="chip">{{ sujet.category_label }}</span></span>
           <span class="qrow__text">{{ sujet.prompt }}</span>
           <div class="qrow__meta">
-            {% with task=sujet.task %}{% subject_bookmark sujet_id=sujet.progress_sujet.pk label=sujet.prompt %}{% endwith %}
+            {% with task=sujet.task %}{% subject_retry sujet_id=sujet.progress_sujet.pk label=sujet.prompt %}{% endwith %}
             <span class="muted">{{ sujet.task.part.short_name }} · {{ sujet.task.name }}</span>
             <span
               class="progress-status progress-status--{{ sujet.subject_progress.status }}"

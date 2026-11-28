@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% load study_bookmarks %}
+{% load study_retries %}
 {% block title %}Batch {{ subject_batch.number }} · {{ subject_month.name }} · {{ task.short_label }} · Heureux{% endblock %}
 
 {% block content %}
@@ -38,7 +38,7 @@
         </span>
         <span class="tache-two-subject-card__prompt">
           <span class="tache-two-subject-card__prompt-text">{{ subject.prompt }}</span>
-          {% subject_bookmark response_id=subject.response_id label=subject.title %}
+          {% subject_retry response_id=subject.response_id label=subject.title %}
         </span>
         <div class="tache-two-subject-card__count">
           <div class="subject-card-progress-line">

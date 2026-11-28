@@ -23,7 +23,7 @@ from study.models import (
     Phrase,
     Task,
     ThemeVocabularyProgress,
-    WritingSimulationRetry,
+    SubjectRetry,
     WritingSujet,
     WritingSujetCompletion,
     WritingResponseOverride,
@@ -1046,7 +1046,7 @@ class EeWritingPageTests(TestCase):
                 self.assertContains(subjects, "data-subject-collection-row", count=publications)
                 self.assertContains(subjects, "data-writing-sujet-progress-row=", count=publications)
                 self.assertContains(subjects, "data-writing-sujet-completion-form", count=publications)
-                self.assertContains(subjects, "data-subject-bookmark-form", count=publications)
+                self.assertContains(subjects, "data-subject-retry-key=", count=publications)
                 self.assertNotContains(subjects, 'data-prompt-copy-source="ee-writing-prompts"')
                 self.assertNotContains(subjects, "data-collection-view-panel")
                 self.assertContains(subjects, "data-subject-directory-search")
@@ -1094,24 +1094,21 @@ class EeWritingPageTests(TestCase):
         ]
         browse = reverse("study:task_browse", args=["ee", task.slug])
         filters = {"theme": alias.category, "etat": "retry", "tri": "za", "deduplicate": "0"}
-        endpoint = reverse(
-            "study:ee2_subject_retry", args=[alias.pk],
-            query={"retour": "sujets", **filters, "next": "https://example.com"},
-        )
-        expected = reverse("study:task_browse", args=["ee", task.slug], query=filters, fragment=f"sujet-{alias.pk}")
-        self.assertRedirects(self.client.post(endpoint, {"field": "retry", "value": "1"}), expected)
-        self.assertEqual(WritingSimulationRetry.objects.get(user=self.user, task=task).subject_key, canonical.slug)
+        endpoint = reverse("study:subject_retry", args=["ee", task.slug, "writing-sujet", alias.pk])
+        expected = reverse("study:task_browse", args=["ee", task.slug], query=filters)
+        self.assertRedirects(self.client.post(endpoint, {"retry": "1", "next": expected}), expected)
+        self.assertEqual(SubjectRetry.objects.get(user=self.user).sujet_id, canonical.pk)
         rows = self.client.get(browse, filters).context["directory_selection"]["rows"]
         self.assertEqual(len(rows), len(group.members))
-        self.assertEqual({row["retry_key"] for row in rows}, {canonical.slug})
+        self.assertEqual({row["progress_sujet"].pk for row in rows}, {canonical.pk})
         self.assertEqual({row["progress"].status for row in rows}, {"new"})
         self.assertEqual(
-            self.client.get(browse, {"etat": "bookmarked"}).context["directory_selection"]["rows"], [],
+            self.client.get(browse, {**filters, "etat": "bookmarked"}).context["directory_selection"]["rows"], rows,
         )
         picker = self.client.get(reverse("study:ee2_subject_picker"), {"etat": "retry"})
         self.assertContains(picker, canonical.prompt)
         self.client.post(
-            reverse("study:ee2_subject_retry", args=[canonical.pk]), {"field": "retry", "value": "0"},
+            reverse("study:subject_retry", args=["ee", task.slug, "writing-sujet", canonical.pk]), {"retry": "0"},
             HTTP_X_REQUESTED_WITH="fetch",
         )
         self.assertEqual(self.client.get(browse, filters).context["directory_selection"]["rows"], [])

@@ -3254,12 +3254,12 @@ class QuestionBankViewTests(TestCase):
         self.assertContains(index, "data-subject-directory-search")
         self.assertContains(
             index,
-            "data-subject-bookmark-form",
+            "data-subject-retry-key=",
             count=348,
         )
         self.assertContains(
             index,
-            f'data-subject-bookmark-key="response:{Prompt.objects.get(content_key=first_subject_key).response_id}"',
+            f'data-subject-retry-key="response:{Prompt.objects.get(content_key=first_subject_key).response_id}"',
         )
         self.assertNotContains(index, "Réflexe Mémoire")
         self.assertContains(index, "Sujets par thème")
@@ -3384,7 +3384,7 @@ class QuestionBankViewTests(TestCase):
         self.assertContains(batch, "tache-two-subject-card--new", count=5)
         self.assertContains(
             batch,
-            "data-subject-bookmark-form",
+            "data-subject-retry-key=",
             count=5,
         )
         self.assertNotContains(batch, "data-prompt-copy-source")

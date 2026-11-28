@@ -568,55 +568,46 @@ class WritingSimulationAttempt(models.Model):
         return f"{self.user_id} · EE · {self.status}"
 
 
-class WritingSimulationRetry(models.Model):
-    """A private simulation bookmark shared by equivalent writing subjects."""
+class SubjectRetry(models.Model):
+    """A private À refaire marker shared by study and simulation."""
 
     user = models.ForeignKey(
         django_settings.AUTH_USER_MODEL,
         on_delete=models.CASCADE,
-        related_name="writing_simulation_retries",
-    )
-    task = models.ForeignKey(Task, on_delete=models.CASCADE)
-    subject_key = models.CharField(max_length=120)
-
-    class Meta:
-        constraints = [
-            models.UniqueConstraint(fields=["user", "task", "subject_key"], name="writing_sim_one_retry"),
-        ]
-
-
-class SubjectBookmark(models.Model):
-    """A learner's saved subject, independent of study progress."""
-
-    user = models.ForeignKey(
-        django_settings.AUTH_USER_MODEL,
-        on_delete=models.CASCADE,
-        related_name="subject_bookmarks",
+        related_name="subject_retries",
     )
     response = models.ForeignKey(
         Response, on_delete=models.CASCADE, null=True, blank=True,
-        related_name="bookmarks",
+        related_name="retry_markers",
     )
     sujet = models.ForeignKey(
         WritingSujet, on_delete=models.CASCADE, null=True, blank=True,
-        related_name="bookmarks",
+        related_name="retry_markers",
+    )
+    training_task = models.ForeignKey(
+        Task, on_delete=models.CASCADE, null=True, blank=True,
+        related_name="training_retry_markers",
     )
     created_at = models.DateTimeField(default=timezone.now)
 
     class Meta:
         constraints = [
             models.CheckConstraint(
-                name="subject_bookmark_has_one_target",
-                check=(
-                    Q(response__isnull=False, sujet__isnull=True)
-                    | Q(response__isnull=True, sujet__isnull=False)
+                name="subject_retry_has_one_target",
+                condition=(
+                    Q(response__isnull=False, sujet__isnull=True, training_task__isnull=True)
+                    | Q(response__isnull=True, sujet__isnull=False, training_task__isnull=True)
+                    | Q(response__isnull=True, sujet__isnull=True, training_task__isnull=False)
                 ),
             ),
             models.UniqueConstraint(
-                fields=["user", "response"], name="unique_user_response_bookmark",
+                fields=["user", "response"], name="unique_user_response_retry",
             ),
             models.UniqueConstraint(
-                fields=["user", "sujet"], name="unique_user_writing_bookmark",
+                fields=["user", "sujet"], name="unique_user_writing_retry",
+            ),
+            models.UniqueConstraint(
+                fields=["user", "training_task"], name="unique_user_training_retry",
             ),
         ]
 
@@ -1092,12 +1083,11 @@ class OralEvaluationJob(models.Model):
 
 
 class EO2TopicStatus(models.Model):
-    """Simulation checklist, independent of ordinary subject study progress."""
+    """Simulation completion, independent of ordinary subject study progress."""
 
     user = models.ForeignKey(django_settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
     subject_key = models.CharField(max_length=120, blank=True)
     done = models.BooleanField(default=False)
-    retry = models.BooleanField(default=False)
 
     class Meta:
         constraints = [

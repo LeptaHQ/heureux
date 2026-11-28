@@ -11,7 +11,7 @@
         {% endif %}
       </div>
     {% else %}
-      <p class="oral-sujet-result-count">{% if directory_selection.status == 'bookmarked' %}Aucun favori ne correspond à ces filtres.{% elif directory_selection.status == 'retry' %}Aucun sujet à refaire ne correspond à ces filtres.{% else %}Aucun sujet ne correspond à ces filtres.{% endif %}</p>
+      <p class="oral-sujet-result-count">{% if directory_selection.status == 'retry' %}Aucun sujet à refaire ne correspond à ces filtres.{% else %}Aucun sujet ne correspond à ces filtres.{% endif %}</p>
     {% endif %}
   {% else %}
     {% include "study/expression/partials/subject_collection.html" %}

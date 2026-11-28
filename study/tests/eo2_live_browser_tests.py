@@ -74,6 +74,13 @@ class LiveConversationBrowserMixin:
             "consent": True, "provider": "gemini", "pin": PILOT_PIN, "simulation": str(saved.pk), "rows": rows,
         }])
 
+        retry = self.page.get_by_role("button", name="À refaire : Choisir un atelier photo")
+        expect(retry.locator('[data-icon="bookmark"]')).to_be_visible()
+        self.click_subject_marker(retry)
+        expect(retry).to_have_attribute("aria-pressed", "true")
+        self.page.goto(self.live_server_url + reverse("study:eo2_topic_picker", query={"etat": "retry"}))
+        expect(retry).to_have_attribute("aria-pressed", "true")
+
     def open_live_pilot(self, *, subject_args=(), opinion=False, workers=False):
         """Real Web Audio and worklet; synthetic input and a local stand-in for Gemini."""
         self.enterContext(override_settings(

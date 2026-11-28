@@ -48,7 +48,7 @@ from study.models import (
     Rating,
     ReviewLog,
     ReviewSession,
-    SubjectBookmark,
+    SubjectRetry,
     Task,
     WritingSimulationAttempt,
     WritingSimulationAttemptStatus,
@@ -177,7 +177,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         """An in-place save keeps this document, not just the same URL."""
         self.page.evaluate("window.sameSubjectDocument = true")
         button.click()
-        expect(self.page.locator("form[data-pending=true]")).to_have_count(0)
+        expect(self.page.locator("form[data-pending=true], form button[aria-busy=true]")).to_have_count(0)
         self.assertTrue(self.page.evaluate("window.sameSubjectDocument === true"))
 
     def assert_no_horizontal_overflow(self):
@@ -248,7 +248,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         done, retry = photo.get_by_role("checkbox"), photo.get_by_role("button")
         expect(retry.locator('[data-icon="bookmark"]')).to_be_visible()
         waiting = []
-        pattern = re.compile(r"/statut/(?:\?.*)?$")
+        pattern = re.compile(r"/(?:statut|a-refaire/training/\d+)/(?:\?.*)?$")
         self.page.route(pattern, lambda route: waiting.append(route))
         self.page.evaluate("window.pickerDocument = true")
         done.click()
@@ -290,12 +290,23 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         done = row.get_by_role("checkbox")
         retry = row.get_by_role("button", name=f"À refaire : {sujet.prompt}")
         expect(retry.locator('[data-icon="bookmark"]')).to_be_visible()
-        self.click_subject_marker(done)
+        completion = urlsplit(done.evaluate("button => button.form.action")).path
+        waiting = []
+        pattern = "**" + completion
+        self.page.route(pattern, lambda route: waiting.append(route))
+        self.page.evaluate("window.sameSubjectDocument = true")
+        with self.page.expect_request(lambda request: urlsplit(request.url).path == completion):
+            done.click()
         expect(done).to_be_checked()
         expect(retry).to_have_attribute("aria-pressed", "false")
 
         retry.click()
+        expect(retry).not_to_have_attribute("aria-busy", "true")
+        expect(done).to_have_attribute("aria-busy", "true")
+        expect(self.page.locator(".oral-sujet-result-count")).to_contain_text("0 à refaire")
+        waiting.pop().continue_()
         expect(self.page.locator(".oral-sujet-result-count")).to_contain_text("1 à refaire")
+        self.page.unroute(pattern)
         expect(done).to_be_checked()
         self.assertTrue(self.page.evaluate("window.sameSubjectDocument"))
 
@@ -330,7 +341,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         )
         url = self.live_server_url + reverse("study:ee1_simulation_attempt", args=[attempt.pk])
         evaluation = reverse("study:ee1_simulation_evaluate", args=[attempt.pk])
-        retry_url = reverse("study:ee1_subject_retry", args=[sujet.pk])
+        retry_url = reverse("study:subject_retry", args=["ee", "tache-1", "writing-sujet", sujet.pk])
         reads = []
         self.page.on("request", lambda request: reads.append(request.method) if urlsplit(request.url).path == evaluation else None)
         with mock.patch("study.accounts.github_copilot.active_link_id", return_value=42):
@@ -367,7 +378,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
 
             with self.page.expect_response(lambda response: urlsplit(response.url).path == retry_url) as saved:
                 retry.click()
-            self.assertEqual(saved.value.json(), {"field": "retry", "value": True})
+            self.assertEqual(saved.value.json(), {"key": f"writing-sujet:{sujet.pk}", "retry": True})
             expect(retry).not_to_have_attribute("aria-busy", "true")
             expect(retry).to_be_focused()
             expect(done).not_to_be_checked()
@@ -2437,11 +2448,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                         self.page.set_viewport_size({"width": width, "height": 844})
                         self.assert_compact_collection_toolbar()
                 self.assertEqual(rows.locator("a").count(), count)
-                self.assertEqual(rows.locator("[data-subject-bookmark-form]").count(), count)
-                self.assertEqual(
-                    rows.locator("[data-subject-retry-key]").count(),
-                    {("ee", 2): 39, ("ee", 3): 134}.get((part, tache), 0),
-                )
+                self.assertEqual(rows.locator("[data-subject-retry-key]").count(), count)
                 self.assertEqual(rows.get_by_role("checkbox").count(), count)
                 self.assertEqual(
                     rows.locator("[data-prompt-copy]").count(),
@@ -2725,7 +2732,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(row.locator(".progress-status")).to_have_text("Terminé")
         self.assert_no_horizontal_overflow()
 
-    def test_eo2_subject_filter_can_be_combined_reset_and_bookmarked(self):
+    def test_eo2_subject_filter_can_be_combined_reset_and_marked_to_retry(self):
         self._import_eo_tache_two_content()
         url = self.live_server_url + reverse("study:task_browse", args=["eo", "tache-2"])
         self.page.goto(url)
@@ -2740,13 +2747,19 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         form.get_by_role("listbox", name="Thème").get_by_role(
             "option", name=re.compile("^Logement"),
         ).click()
-        expect(self.page).to_have_url(re.compile(rf"{re.escape(url)}\?theme=logement"))
+        expect(self.page).to_have_url(re.compile(rf"{re.escape(url)}\?.*\btheme=logement\b"))
         sort = form.get_by_role("button", name="Tri Ordre du catalogue")
         sort.press("ArrowDown")
+        options = form.get_by_role("listbox", name="Tri")
+        expect(options).to_be_focused()
         self.page.keyboard.press("ArrowDown")
+        expect(options).to_have_attribute(
+            "aria-activedescendant",
+            options.get_by_role("option", name="Sujet : A → Z").get_attribute("id"),
+        )
         self.page.keyboard.press("Enter")
-        expect(form.get_by_role("button", name="Tri Sujet : A → Z")).to_be_focused()
         expect(self.page).to_have_url(re.compile(rf"{re.escape(url)}\?.*theme=logement.*tri=az"))
+        expect(form.get_by_role("button", name="Tri Sujet : A → Z")).to_be_visible()
         selected_url = self.page.url
         count = rows.count()
         self.assertGreater(count, 1)
@@ -2767,22 +2780,22 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(form.locator('[name="theme"]')).to_have_value("logement")
         expect(form.locator('[name="tri"]')).to_have_value("az")
 
-        bookmark = rows.first.locator("[data-subject-bookmark-form] button")
+        retry = rows.first.locator("[data-subject-retry-key] button")
         subject = rows.first.locator(".subject-table-row-link").inner_text()
-        bookmark.click()
-        expect(bookmark).to_have_attribute("aria-pressed", "true")
+        self.click_subject_marker(retry)
+        expect(retry).to_have_attribute("aria-pressed", "true")
         form.get_by_text("Statut", exact=True).click()
-        form.get_by_role("listbox", name="Statut").get_by_role("option", name="Favoris").click()
-        expect(self.page).to_have_url(re.compile(rf"{re.escape(url)}\?.*etat=bookmarked"))
+        form.get_by_role("listbox", name="Statut").get_by_role("option", name="À refaire").click()
+        expect(self.page).to_have_url(re.compile(rf"{re.escape(url)}\?.*etat=retry"))
         expect(rows).to_have_count(1)
         expect(rows.locator(".subject-table-row-link")).to_have_text(subject)
-        expect(form.get_by_role("button", name="Statut Favoris")).to_be_visible()
-        favorite_url = self.page.url
-        self.assertEqual(parse_qs(urlsplit(favorite_url).query)["etat"], ["bookmarked"])
-        self.click_subject_marker(rows.get_by_role("button", name=re.compile("^Favori :")))
-        expect(self.page.get_by_text("Aucun favori ne correspond à ces filtres.")).to_be_visible()
+        expect(form.get_by_role("button", name="Statut À refaire")).to_be_visible()
+        retry_url = self.page.url
+        self.assertEqual(parse_qs(urlsplit(retry_url).query)["etat"], ["retry"])
+        self.click_subject_marker(rows.get_by_role("button", name=re.compile("^À refaire :")))
+        expect(self.page.get_by_text("Aucun sujet à refaire ne correspond à ces filtres.")).to_be_visible()
         expect(rows).to_have_count(0)
-        expect(self.page).to_have_url(favorite_url)
+        expect(self.page).to_have_url(retry_url)
 
     def test_writing_directory_filters_and_shared_control_shapes(self):
         self._import_ee_writing_content()
@@ -2809,9 +2822,9 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             self.assert_no_horizontal_overflow()
 
         status.click()
-        form.get_by_role("option", name="Favoris").click()
+        form.get_by_role("option", name="À refaire").click()
         apply.click()
-        expect(self.page.get_by_text("Aucun favori ne correspond à ces filtres.")).to_be_visible()
+        expect(self.page.get_by_text("Aucun sujet à refaire ne correspond à ces filtres.")).to_be_visible()
         reset = form.get_by_role("link", name="Réinitialiser les filtres")
         assert_square(reset)
         for width in (390, 1183):
@@ -2852,10 +2865,10 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                     expect(retry.first).to_be_visible()
                     self.assert_no_horizontal_overflow()
                 expect(retry.first.locator('[data-icon="bookmark"]')).to_be_visible()
-                expect(cohort.first.locator('[data-subject-bookmark-form] [data-icon="heart"]')).to_be_visible()
+                expect(cohort.first.locator("button[aria-pressed]")).to_have_count(1)
                 self.click_subject_marker(retry.first)
                 expect(cohort.locator('[data-subject-retry-key] button[aria-pressed="true"]')).to_have_count(keys.count(key))
-                expect(cohort.locator('[data-subject-bookmark-form] button[aria-pressed="true"], [aria-checked="true"]')).to_have_count(0)
+                expect(cohort.locator('[aria-checked="true"]')).to_have_count(0)
 
                 form = self.page.get_by_role("form", name="Filtrer et trier les sujets")
                 form.get_by_role("button", name="Statut Tous les statuts").click()
@@ -3039,7 +3052,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             )
             self.assert_no_horizontal_overflow()
 
-    def test_subject_bookmarks_are_red_persistent_and_shared_by_directory_and_detail(self):
+    def test_subject_retry_is_red_and_shared_by_directory_detail_and_simulation(self):
         self.theme.delete()
         call_command("import_content", stdout=StringIO())
         provision_user_study_data(self.user)
@@ -3049,10 +3062,15 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 directory_url = self.live_server_url + reverse(
                     "study:task_browse", args=[part, f"tache-{tache}"],
                 )
+                picker_url = self.live_server_url + reverse(
+                    f"study:ee{tache}_subject_picker" if part == "ee" else f"study:eo{tache}_topic_picker",
+                )
+                self.page.goto(picker_url)
+                publications = self.page.locator("[data-subject-retry-key]:not([data-subject-retry-key^='training:'])")
+                key = publications.first.get_attribute("data-subject-retry-key")
                 self.page.goto(directory_url)
-                form = self.page.locator("[data-subject-bookmark-form]").first
-                key = form.get_attribute("data-subject-bookmark-key")
-                forms = self.page.locator(f'[data-subject-bookmark-key="{key}"]')
+                forms = self.page.locator(f'[data-subject-retry-key="{key}"]')
+                form = forms.first
                 form.evaluate("""form => {
                     for (let parent = form.parentElement; parent; parent = parent.parentElement) {
                         if (parent.tagName === "DETAILS") parent.open = true;
@@ -3062,7 +3080,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 detail_path = row.locator("a.subject-table-row-link").get_attribute("href")
                 expect(row.locator(".prompt-copy-button")).to_have_count(0)
                 status = row.locator(".progress-status").text_content()
-                form.locator("svg").click()
+                self.click_subject_marker(form.get_by_role("button"))
                 expect(form.locator("button")).to_have_attribute("aria-pressed", "true")
                 self.assertEqual(forms.locator('[aria-pressed="true"]').count(), forms.count())
                 self.assertEqual(row.locator(".progress-status").text_content(), status)
@@ -3075,39 +3093,41 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                     ),
                     "currentColor",
                 )
-                self.page.reload()
-                expect(self.page.locator(
-                    f'[data-subject-bookmark-key="{key}"] button'
-                ).first).to_have_attribute("aria-pressed", "true")
+                self.page.goto(picker_url + "?etat=retry")
+                expect(forms.get_by_role("button")).to_have_attribute("aria-pressed", "true")
+                expect(forms.locator('[data-icon="bookmark"]')).to_be_visible()
+                self.click_subject_marker(forms.get_by_role("button"))
+                expect(forms).to_have_count(0)
+                self.page.goto(directory_url + "?etat=retry")
+                expect(forms).to_have_count(0)
                 self.page.goto(self.live_server_url + detail_path)
-                button = self.page.locator(f'[data-subject-bookmark-key="{key}"] button')
+                button = forms.get_by_role("button")
                 expect(button).to_have_count(1)
-                expect(button).to_have_attribute("aria-pressed", "true")
+                expect(button).to_have_attribute("aria-pressed", "false")
+                target_type, target_id = key.split(":")
+                self.assertFalse(SubjectRetry.objects.filter(
+                    user=self.user, **{
+                        "response_id" if target_type == "response" else "sujet_id": target_id,
+                    },
+                ).exists())
                 for width in (320, 390, 1183):
                     self.page.set_viewport_size({"width": width, "height": 844})
                     self.assert_no_horizontal_overflow()
                 self.page.set_viewport_size({"width": 390, "height": 844})
                 button.focus()
                 button.press("Space")
-                expect(button).to_have_attribute("aria-pressed", "false")
+                expect(button).to_have_attribute("aria-pressed", "true")
+                expect(button).to_be_enabled()
                 expect(button).to_be_focused()
-                target_type, target_id = key.split(":")
-                self.assertFalse(SubjectBookmark.objects.filter(
-                    user=self.user, **{
-                        "response_id" if target_type == "response" else "sujet_id": target_id,
-                    },
-                ).exists())
-                self.page.goto(directory_url)
-                expect(self.page.locator(
-                    f'[data-subject-bookmark-key="{key}"] button'
-                ).first).to_have_attribute("aria-pressed", "false")
+                self.page.goto(directory_url + "?etat=retry")
+                expect(forms.get_by_role("button")).to_have_attribute("aria-pressed", "true")
 
-    def test_subject_bookmarks_share_pending_and_recover_from_server_errors(self):
+    def test_equivalent_retry_buttons_share_pending_and_recover_from_server_errors(self):
         prompt = self.first.response.prompts.get(is_canonical=True)
         Prompt.objects.create(
-            content_key="test:duplicate-bookmark", response=prompt.response,
+            content_key="test:duplicate-retry", response=prompt.response,
             theme=self.theme, family=prompt.family, number=999,
-            text="Autre formulation pour le même favori.",
+            text="Autre formulation du même sujet.",
         )
         self.page.evaluate("localStorage.setItem('collectionViewMode', 'table')")
         url = self.live_server_url + reverse(
@@ -3115,7 +3135,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         ) + "?deduplicate=0"
         self.page.goto(url)
         forms = self.page.locator(
-            f'[data-subject-bookmark-key="response:{prompt.response_id}"]'
+            f'[data-subject-retry-key="response:{prompt.response_id}"]'
         )
         expect(forms).to_have_count(2)
         forms.first.evaluate("""form => {
@@ -3131,9 +3151,9 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(forms.locator("button:disabled")).to_have_count(2)
         forms.last.evaluate("form => form.requestSubmit()")
         self.assertEqual(len(requests), 1)
-        requests.pop().fulfill(status=403, json={"error": "Favori refusé."})
+        requests.pop().fulfill(status=403, json={"error": "Modification refusée."})
         toast = self.page.locator("[data-subject-progress-toast]")
-        expect(toast).to_have_text("Favori refusé.")
+        expect(toast).to_have_text("Modification refusée.")
         expect(forms.locator("button:disabled")).to_have_count(0)
         expect(button).to_be_focused()
         for payload in ("not-json", "{}"):
@@ -3144,10 +3164,10 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             expect(forms.locator("[aria-busy]")).to_have_count(0)
         button.click()
         requests.pop().fulfill(status=200, json={
-            "key": f"response:{prompt.response_id}", "bookmarked": True,
+            "key": f"response:{prompt.response_id}", "retry": True,
         })
         expect(forms.locator('[aria-pressed="true"]')).to_have_count(2)
-        expect(forms.locator('input[name="bookmarked"][value="0"]')).to_have_count(2)
+        expect(forms.locator('input[name="retry"][value="0"]')).to_have_count(2)
         expect(toast).to_be_hidden()
         self.assertEqual(self.page.url, url)
         self.assertEqual(len(self.context.pages), 1)
@@ -3248,33 +3268,33 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 selection = url + "?deduplicate=0&tri=reprendre"
                 self.page.goto(selection)
                 rows = self.page.locator("[data-subject-collection-row]")
-                keys = rows.locator("[data-subject-bookmark-key]").evaluate_all(
-                    "forms => forms.map(form => form.dataset.subjectBookmarkKey)"
+                keys = rows.locator("[data-subject-retry-key]").evaluate_all(
+                    "forms => forms.map(form => form.dataset.subjectRetryKey)"
                 )
                 shared = next(key for key in keys if keys.count(key) > 1)
                 other = next(key for key in keys if key != shared)
-                shared_rows = rows.filter(has=self.page.locator(f'[data-subject-bookmark-key="{shared}"]'))
-                other_rows = rows.filter(has=self.page.locator(f'[data-subject-bookmark-key="{other}"]'))
+                shared_rows = rows.filter(has=self.page.locator(f'[data-subject-retry-key="{shared}"]'))
+                other_rows = rows.filter(has=self.page.locator(f'[data-subject-retry-key="{other}"]'))
                 check = shared_rows.first.get_by_role("checkbox")
-                bookmark = shared_rows.first.locator("[data-subject-bookmark-form] button")
+                retry = shared_rows.first.locator("[data-subject-retry-key] button")
                 second = other_rows.first.get_by_role("checkbox")
                 total = self.page.locator("[data-collection-progress-value]")
                 denominator = total.inner_text().split("/")[1]
                 requests = []
-                paths = [button.evaluate("button => button.form.action") for button in (check, bookmark, second)]
+                paths = [button.evaluate("button => button.form.action") for button in (check, retry, second)]
                 pattern = re.compile("^(?:" + "|".join(map(re.escape, paths)) + ")$")
                 self.page.route(pattern, lambda route: requests.append(route))
                 self.page.evaluate("window.sameSubjectDocument = true")
                 check.click()
-                bookmark.click()
+                retry.click()
                 second.click()
                 expect(check).to_be_checked()
-                expect(bookmark).to_have_attribute("aria-pressed", "true")
+                expect(retry).to_have_attribute("aria-pressed", "true")
                 expect(second).to_be_checked()
                 self.assertEqual(len(requests), 3)
                 requests[1].continue_()
-                expect(bookmark).to_be_enabled()
-                expect(bookmark).not_to_be_focused()
+                expect(retry).to_be_enabled()
+                expect(retry).not_to_be_focused()
                 requests[2].fulfill(status=503, json={"error": "Réessayez."})
                 expect(second).not_to_be_checked()
                 expect(second).to_be_focused()
@@ -3285,25 +3305,25 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 completed = 1 if part == "eo" else keys.count(shared)
                 expect(total).to_have_text(f"{completed}/{denominator}")
                 expect(shared_rows.locator('[aria-checked="true"]')).to_have_count(keys.count(shared))
-                expect(shared_rows.locator('[data-subject-bookmark-form] button[aria-pressed="true"]')).to_have_count(keys.count(shared))
+                expect(shared_rows.locator('[data-subject-retry-key] button[aria-pressed="true"]')).to_have_count(keys.count(shared))
                 # En cours d’abord puts the completed publications after the unstarted ones.
-                expect(rows.last.locator("[data-subject-bookmark-key]")).to_have_attribute("data-subject-bookmark-key", shared)
+                expect(rows.last.locator("[data-subject-retry-key]")).to_have_attribute("data-subject-retry-key", shared)
                 self.assertTrue(self.page.evaluate("window.sameSubjectDocument === true"))
                 self.assertEqual(self.page.url, selection)
                 self.page.reload()
                 expect(total).to_have_text(f"{completed}/{denominator}")
                 expect(second).not_to_be_checked()
-                # The two filters are independent; unchecking completion leaves the favorites intact.
+                # Unchecking completion leaves the retry markers intact.
                 self.page.goto(url + "?deduplicate=0&etat=done")
                 expect(rows).to_have_count(keys.count(shared))
                 self.click_subject_marker(check)
                 expect(rows).to_have_count(0)
                 expect(total).to_have_text(f"0/{denominator}")
-                self.page.goto(url + "?deduplicate=0&etat=bookmarked")
+                self.page.goto(url + "?deduplicate=0&etat=retry")
                 expect(rows).to_have_count(keys.count(shared))
-                self.click_subject_marker(bookmark)
+                self.click_subject_marker(retry)
                 expect(rows).to_have_count(0)
-                expect(self.page.locator("[data-subject-result-count]")).to_have_text("Aucun favori ne correspond à ces filtres.")
+                expect(self.page.locator("[data-subject-result-count]")).to_have_text("Aucun sujet à refaire ne correspond à ces filtres.")
                 self.page.reload()
                 expect(rows).to_have_count(0)
         self.assertEqual(errors, [])
@@ -9378,9 +9398,9 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
 
         panel.get_by_text("Texte collé.", exact=True).wait_for()
         self.assertEqual(note_body.input_value(), "Avant texte collé après")
-        self.assertIn(
-            "ui-icons.svg?v=4#icon-clipboard-paste",
-            paste_button.locator("use").get_attribute("href"),
+        self.assertEqual(
+            urlsplit(paste_button.locator("use").get_attribute("href")).fragment,
+            "icon-clipboard-paste",
         )
         paste_box = paste_button.bounding_box()
         self.assertGreaterEqual(paste_box["width"], 44)
@@ -12085,7 +12105,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(equivalents.locator(".progress-status").first).to_have_text("Terminé")
         expect(equivalents.locator(".progress-status").last).to_have_text("Terminé")
         expect(equivalents.locator("[aria-checked='true']")).to_have_count(2)
-        self.click_subject_marker(equivalents.locator("[data-subject-bookmark-form] button").first)
+        self.click_subject_marker(equivalents.locator("[data-subject-retry-key] button").first)
         expect(equivalents.locator("[aria-pressed='true']")).to_have_count(2)
         self.page.reload()
         expect(equivalents.locator("[aria-pressed='true']")).to_have_count(2)

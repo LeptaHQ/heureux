@@ -13,6 +13,7 @@ from django.views.decorators.vary import vary_on_headers
 
 from study.catalogue import registry as catalogue
 from study.catalogue.loader import tache_two_subject_content_key
+from study.expression.subject_retries import subject_retry_ids
 from study.models import EO2PracticeAttempt, EO2TopicStatus, Prompt
 from study.navigation.routing import subject_selection_url
 
@@ -67,7 +68,7 @@ def topic_prompts(task):
                                  is_active=True, response__is_active=True)
 
 
-def write_topic_status(user, task, subject_key, *, field, value):
+def write_topic_completion(user, task, subject_key, *, done):
     keys = [subject_key]
     if subject_key:
         prompts = Prompt.objects.filter(theme__task=task, content_key__startswith="tache2:")
@@ -76,8 +77,8 @@ def write_topic_status(user, task, subject_key, *, field, value):
         equivalents = prompts.filter(response_id__in=group).order_by("content_key").values_list("content_key", flat=True)
         keys = list(equivalents) or keys
     EO2TopicStatus.objects.bulk_create(
-        [EO2TopicStatus(user=user, subject_key=key, **{field: value}) for key in keys],
-        update_conflicts=True, unique_fields=["user", "subject_key"], update_fields=[field],
+        [EO2TopicStatus(user=user, subject_key=key, done=done) for key in keys],
+        update_conflicts=True, unique_fields=["user", "subject_key"], update_fields=["done"],
     )
 
 
@@ -103,14 +104,14 @@ def picker(request):
         for key, pk, response_id in topic_prompts(task).order_by().values_list("content_key", "pk", "response_id")
     }
     publications[""] = (PHOTO_TOKEN, PHOTO_TOKEN)
-    markers = {}
-    for key, done, retry in EO2TopicStatus.objects.filter(user=request.user).values_list("subject_key", "done", "retry"):
-        if key in publications:
-            mark = markers.setdefault(publications[key][1], set())
-            if done:
-                mark.add("done")
-            if retry:
-                mark.add("retry")
+    done_groups = {
+        publications[key][1]
+        for key in EO2TopicStatus.objects.filter(user=request.user, done=True).values_list("subject_key", flat=True)
+        if key in publications
+    }
+    retries = subject_retry_ids(request, task, "response")
+    if task.pk in subject_retry_ids(request, task, "training"):
+        retries = retries | {PHOTO_TOKEN}
     attempts = {
         row["subject_key"]: row for row in EO2PracticeAttempt.objects.filter(user=request.user)
         .values("subject_key").annotate(count=Count("pk"), latest=Max("created_at"))
@@ -121,16 +122,16 @@ def picker(request):
                       publications[topic.key][1])
         for topic in (PHOTO, *topics.values()) if topic.key in publications
     )
-    context = subject_picker_context(request, subjects, attempts, markers=markers)
+    context = subject_picker_context(request, subjects, attempts, done_groups=done_groups, retry_groups=retries)
 
     def row_for(subject):
         key = subject.key
         topic, token = (topics[key] if key else PHOTO), publications[key][0]
-        mark = markers.get(subject.group, ())
         return {
             "topic": topic, "token": token, "row_id": f"topic-{token}", "url": topic.simulation_url,
             "status_url": reverse("study:eo2_topic_status", args=[token]),
-            "done": "done" in mark, "retry": "retry" in mark,
+            "response_id": subject.group if key else None, "training": not key,
+            "completion_key": subject.group, "done": subject.group in done_groups,
         }
 
     picker_rows(context, attempts, row_for)
@@ -152,18 +153,18 @@ def picker(request):
 
 
 @require_POST
-def set_status(request, token):
+def set_completion(request, token):
     task, topic = resolve_topic(request, token)
-    field = request.POST.get("field")
     background = request.headers.get("X-Requested-With") == "fetch"
-    if field not in ("done", "retry") or request.POST.get("value") not in ("0", "1"):
+    values = request.POST.getlist("value")
+    if request.POST.getlist("field") != ["done"] or values not in (["0"], ["1"]):
         if background:
             return JsonResponse({"error": "Statut non reconnu."}, status=400)
         return HttpResponseBadRequest("Statut non reconnu.")
-    value = request.POST["value"] == "1"
-    write_topic_status(request.user, task, topic.key, field=field, value=value)
+    done = values == ["1"]
+    write_topic_completion(request.user, task, topic.key, done=done)
     if background:
-        return JsonResponse({"field": field, "value": value})
+        return JsonResponse({"field": "done", "value": done})
     # Keep only picker filters rather than accepting an arbitrary return URL.
     url = reverse("study:eo2_topic_picker")
     params = request.GET.copy()

@@ -1,5 +1,5 @@
 {% extends "study/shared/partials/table.html" %}
-{% load study_links %}
+{% load study_links study_retries %}
 {% block native_table_classes %} eo2-topic-table{% endblock %}
 {% block native_table_caption %}Sujets de simulation · {{ picker.kicker }}{% endblock %}
 {% block native_table_head %}
@@ -20,7 +20,7 @@
               <span class="t1-table__subject-date">{{ row.caption }}</span>
             </div>
             {% if picker.retry_markers %}
-              {% include "study/simulation/partials/subject_retry_form.html" with status_url=row.status_url retry=row.retry subject_label=row.title picker_filters=True %}
+              {% subject_retry response_id=row.response_id sujet_id=row.progress_sujet_id training=row.training label=row.title %}
             {% endif %}
           </div>
         </td>
@@ -38,7 +38,7 @@
           {% if picker.writing_progress %}
             {% include "study/expression/ee/partials/writing_sujet_completion_form.html" with sujet=row.sujet completed=row.progress.explicitly_completed progress_sujet_id=row.progress_sujet_id subject_label=row.sujet.prompt part=task.part task=task %}
           {% else %}
-            <form class="subject-completion-check{% if row.done %} is-complete{% endif %}" method="post" action="{{ row.status_url }}{% querystring %}">
+            <form class="subject-completion-check{% if row.done %} is-complete{% endif %}" method="post" action="{{ row.status_url }}{% querystring %}" data-topic-completion-key="{{ row.completion_key }}">
               {% csrf_token %}<input type="hidden" name="field" value="done"><input type="hidden" name="value" value="{{ row.done|yesno:'0,1' }}">
               {% include "study/shared/partials/subject_completion_button.html" with completed=row.done label=row.topic.title only %}
             </form>

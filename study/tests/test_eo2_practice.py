@@ -4,7 +4,7 @@ from django.test import TestCase, override_settings
 from django.urls import reverse
 
 from study.catalogue.loader import tache_two_subject_content_key
-from study.models import EO2PracticeAttempt, EO2TopicStatus, LiveSimulation, Prompt
+from study.models import EO2PracticeAttempt, EO2TopicStatus, LiveSimulation, Prompt, SubjectRetry
 from . import factories
 
 
@@ -24,6 +24,7 @@ class TopicPracticeTests(TestCase):
         self.client.force_login(self.user)
         self.picker = reverse("study:eo2_topic_picker")
         self.status = reverse("study:eo2_topic_status", args=[self.prompt.pk])
+        self.retry = reverse("study:subject_retry", args=["eo", "tache-2", "response", self.prompt.response_id])
         self.history = reverse("study:eo2_topic_history", args=[self.prompt.pk])
         self.live = reverse("study:eo_tache_two_live", args=["mai", 2, 8])
         self.rehearsal = reverse("study:eo2_rehearsal", args=[self.prompt.pk])
@@ -54,13 +55,15 @@ class TopicPracticeTests(TestCase):
             number=self.prompt.number + 1, content_key=tache_two_subject_content_key("octobre", 5, 21),
             text="Autre publication",
         )
-        EO2TopicStatus.objects.create(user=self.user, subject_key=alias.content_key, done=True, retry=True)
+        EO2TopicStatus.objects.create(user=self.user, subject_key=alias.content_key, done=True)
+        SubjectRetry.objects.create(user=self.user, response=self.prompt.response)
         EO2PracticeAttempt.objects.create(user=self.user, subject_key=alias.content_key, attempt=uuid.uuid4())
         grouped = self.client.get(self.picker)
         self.assertEqual((grouped.context["total"], grouped.context["done_total"], grouped.context["retry_total"]), (2, 1, 1))
         published = self.client.get(self.picker, {"deduplicate": "0"})
         rows = {row["token"]: row for row in published.context["page"]}
-        self.assertTrue(all(rows[pk]["done"] and rows[pk]["retry"] for pk in (self.prompt.pk, alias.pk)))
+        self.assertTrue(all(rows[pk]["done"] for pk in (self.prompt.pk, alias.pk)))
+        self.assertContains(published, 'name="retry" value="0"', count=2)
         self.assertEqual((rows[self.prompt.pk]["count"], rows[alias.pk]["count"]), (0, 1))
         self.client.post(self.status, {"field": "done", "value": "0"})
         self.assertFalse(EO2TopicStatus.objects.filter(user=self.user, done=True).exists())
@@ -68,7 +71,7 @@ class TopicPracticeTests(TestCase):
 
     def test_markers_are_independent_of_each_other_and_actual_sessions(self):
         self.assertEqual(self.client.post(self.status, {"field": "done", "value": "1"}).status_code, 302)
-        self.client.post(self.status, {"field": "retry", "value": "1"})
+        self.client.post(self.retry, {"retry": "1"})
         for mark in ("done", "retry", "new"):
             self.assertContains(self.client.get(self.picker, {"etat": mark}), self.live)
         self.client.post(self.status, {"field": "done", "value": "0"})
@@ -77,7 +80,7 @@ class TopicPracticeTests(TestCase):
         self.assertFalse(EO2PracticeAttempt.objects.exists())
         current = EO2TopicStatus.objects.get(user=self.user, subject_key=self.prompt.content_key)
         self.assertFalse(current.done)
-        self.assertTrue(current.retry)
+        self.assertTrue(SubjectRetry.objects.filter(user=self.user, response_id=self.prompt.response_id).exists())
         self.client.force_login(self.other)
         self.assertNotContains(self.client.get(self.picker, {"etat": "retry"}), self.live)
 
@@ -104,7 +107,7 @@ class TopicPracticeTests(TestCase):
 
     def test_table_combines_theme_search_and_status_and_sorts_all_results(self):
         EO2PracticeAttempt.objects.create(user=self.user, subject_key=self.prompt.content_key, attempt=uuid.uuid4())
-        self.client.post(self.status, {"field": "retry", "value": "1"})
+        self.client.post(self.retry, {"retry": "1"})
         page = self.client.get(self.picker)
         topic = next(row["topic"] for row in page.context["page"] if row["token"] == self.prompt.pk)
         filters = {"q": topic.title, "theme": topic.theme_slug, "etat": "retry", "tri": "az"}
@@ -121,21 +124,22 @@ class TopicPracticeTests(TestCase):
 
     def test_status_post_supports_background_save_and_plain_form_redirect(self):
         headers = {"x-requested-with": "fetch"}
-        change = {"field": "retry", "value": "1"}
+        change = {"field": "done", "value": "1"}
         for _ in range(2):
             response = self.client.post(self.status, change, headers=headers)
-            self.assertEqual(response.json(), {"field": "retry", "value": True})
+            self.assertEqual(response.json(), {"field": "done", "value": True})
         self.assertEqual(self.client.post(self.status, {**change, "value": "x"}, headers=headers).status_code, 400)
+        self.assertEqual(self.client.post(self.status, {**change, "field": "retry"}, headers=headers).status_code, 400)
         response = self.client.post(self.status + "?etat=retry&page=2", {"field": "done", "value": "1"})
         self.assertRedirects(response, f"{self.picker}?etat=retry&page=2#topic-{self.prompt.pk}")
-        self.assertTrue(EO2TopicStatus.objects.get(user=self.user, subject_key=self.prompt.content_key).retry)
+        self.assertTrue(EO2TopicStatus.objects.get(user=self.user, subject_key=self.prompt.content_key).done)
         self.assertFalse(EO2PracticeAttempt.objects.exists())
 
     def test_unpublished_and_unavailable_topics_cannot_be_practiced_or_marked(self):
         self.prompt.is_active = False
         self.prompt.save(update_fields=["is_active"])
         self.assertNotContains(self.client.get(self.picker), self.live)
-        self.assertEqual(self.client.post(self.status, {"field": "retry", "value": "1"}).status_code, 404)
+        self.assertEqual(self.client.post(self.retry, {"retry": "1"}).status_code, 404)
         self.assertEqual(self.client.get(self.history).status_code, 404)
         self.assertEqual(self.client.get(self.rehearsal).status_code, 404)
         self.task.available = False

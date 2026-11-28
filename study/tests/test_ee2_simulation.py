@@ -60,6 +60,41 @@ class EE2SimulationTests(TestCase):
         self.assertContains(marked, 'class="subject-bookmark is-bookmarked"', count=1)
         self.assertEqual(marked.context["practiced_total"], 0)
 
+    def test_unpublished_subject_cannot_start_again_but_preserves_the_saved_attempt(self):
+        start = reverse("study:ee2_simulation_start")
+        self.client.post(start, {"sujet_id": self.sujet.pk})
+        attempt = WritingSimulationAttempt.objects.get(user=self.user)
+        self.sujet.category = "etudes-langues"
+        self.sujet.save(update_fields=["category"])
+
+        history = reverse("study:ee2_simulation", fragment="lv-saved-title")
+        previous = reverse("study:ee2_simulation", query={"sujet_id": self.sujet.pk})
+        self.assertRedirects(
+            self.client.get(previous), history,
+        )
+        self.assertEqual(self.client.post(start, {"sujet_id": self.sujet.pk}).status_code, 404)
+        picker = self.client.get(reverse("study:ee2_subject_picker"))
+        self.assertNotContains(picker, self.sujet.prompt)
+        self.assertContains(picker, f'href="{history}"')
+
+        attempt_url = reverse("study:ee2_simulation_attempt", args=[attempt.pk])
+        self.assertContains(self.client.get(attempt_url), attempt.snapshot["prompt"])
+        revision = self.client.get(attempt_url).context["draft_revision"]
+        self.client.post(attempt_url, {
+            "action": "submit", "body": " ".join(["Bonjour"] * 120), "draft_revision": revision,
+        })
+        bilan = self.client.get(attempt_url)
+        self.assertContains(bilan, attempt.snapshot["prompt"])
+        self.assertNotContains(
+            bilan, reverse("study:writing_sujet_detail", args=["ee", self.task.slug, self.sujet.pk]),
+        )
+        attempt.refresh_from_db()
+        self.assertEqual(attempt.status, WritingSimulationAttemptStatus.SUBMITTED)
+        self.assertContains(self.client.get(history), attempt_url)
+        self.client.force_login(factories.make_user("ee2-other-owner"))
+        self.assertEqual(self.client.get(previous).status_code, 404)
+        self.assertNotContains(self.client.get(history), attempt_url)
+
     @override_settings(EE2_SIMULATION_MINUTES=9)
     def test_start_freezes_ee2_prompt_and_configured_duration(self):
         response = self.client.post(

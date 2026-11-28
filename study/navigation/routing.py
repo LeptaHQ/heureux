@@ -57,6 +57,21 @@ def subject_selection_url(url: str, request) -> str:
     return urlunsplit(parts._replace(query=urlencode(query)))
 
 
+def subject_directory_filters(params, *, retry=False):
+    filters = {}
+    theme = params.get("theme", "")
+    if re.fullmatch(r"[-a-z0-9_]{1,120}", theme):
+        filters["theme"] = theme
+    status = params.get("etat")
+    if status in {"new", "active", "done", "bookmarked"} or (retry and status == "retry"):
+        filters["etat"] = status
+    if params.get("tri") in {"az", "za", "reprendre"}:
+        filters["tri"] = params["tri"]
+    if params.get("deduplicate") == "0":
+        filters["deduplicate"] = "0"
+    return filters
+
+
 def subject_representatives(items, *, key):
     """Keep the first eligible publication for each equivalent subject."""
     representatives = {}
@@ -114,6 +129,11 @@ def subject_group_url(
         if family_slug:
             anchor += f"-family-{family_slug}"
         return f"{directory}#{anchor}"
+    if (part_slug, task_slug) == ("ee", "tache-3") and not family_slug:
+        return reverse(
+            "study:task_browse", args=[part_slug, task_slug],
+            query={"theme": theme_slug.removeprefix("ee-tache-3-")},
+        )
     return reverse(
         "study:task_family_detail" if family_slug else "study:theme_detail",
         args=[part_slug, task_slug, family_slug or theme_slug],

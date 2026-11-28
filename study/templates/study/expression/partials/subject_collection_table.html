@@ -23,13 +23,13 @@
       {% for subject in subjects %}
         {% if kind == "writing" %}
           {% url 'study:writing_sujet_detail' part.slug task.slug subject.sujet.pk as subject_url %}
-          {% include "study/expression/partials/subject_collection_row.html" with href=subject_url title=subject.prompt|truncatechars:220 prompt_key=subject.source.source_key progress_sujet=subject.progress_sujet|default:subject.sujet %}
+          {% include "study/expression/partials/subject_collection_row.html" with href=subject_url title=subject.prompt|truncatechars:220 prompt_key=subject.source.source_key progress_sujet=subject.progress_sujet|default:subject.sujet retry_id=subject.sujet.pk %}
         {% elif kind == "eo2" %}
           {% url 'study:task_subject_detail' part.slug task.slug subject.month_slug subject.batch_number subject.number as subject_url %}
           {% include "study/expression/partials/subject_collection_row.html" with href=subject_url title=subject.title response_id=subject.response_id prompt_key=subject.content_key %}
         {% else %}
           {% url 'study:response_detail' part.slug task.slug subject.prompt.pk as subject_url %}
-          {% include "study/expression/partials/subject_collection_row.html" with href=subject_url title=subject.prompt.text response_id=subject.prompt.response_id prompt_key=subject.prompt.pk %}
+          {% include "study/expression/partials/subject_collection_row.html" with href=subject_url title=subject.prompt.text response_id=subject.prompt.response_id prompt_key=subject.prompt.pk retry_id=subject.prompt.pk %}
         {% endif %}
       {% endfor %}
     </tbody>

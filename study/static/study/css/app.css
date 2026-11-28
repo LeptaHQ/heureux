@@ -11938,6 +11938,7 @@ a.home-destination:hover .home-destination__icon {
 }
 .sim-tone--eo { --sim-ink: var(--tone-oral); --sim-wash: var(--tone-oral-soft); }
 .sim-tone--ee { --sim-ink: var(--tone-expression); --sim-wash: var(--tone-expression-soft); }
+.sim-back { display: flex; flex-wrap: wrap; column-gap: 1rem; }
 .sim-back a { display: inline-flex; align-items: center; gap: .35rem; min-height: 44px; font-size: .87rem; }
 .ee1-simulation {
   --ee1-ink: var(--tone-expression);
@@ -15961,220 +15962,11 @@ html[data-collection-view-mode="table"]
 .ee-t3-section .collection-view-toolbar {
   margin: 0;
 }
-.collection-table--ee-subjects {
-  --collection-table-columns:
-    7rem
-    minmax(0, 1fr)
-    12rem
-    5.25rem;
-}
-.ee-t3-subject-list {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.75rem;
-  background: transparent;
-}
-.ee-t3-subject-list__columns {
-  color: var(--text-soft);
-  font-size: 0.7rem;
-  font-weight: 750;
-  letter-spacing: 0.03em;
-}
-.ee-t3-subject-list__columns span:nth-child(3),
-.ee-t3-subject-list__columns span:last-child {
-  text-align: right;
-}
-.ee-t3-subject-row {
-  min-width: 0;
-  min-height: 7.5rem;
-  display: grid;
-  grid-template-areas:
-    "number copy action"
-    ". progress progress";
-  grid-template-columns: 6rem minmax(0, 1fr) auto;
-  align-items: start;
-  gap: 0.65rem;
-  padding: 0.85rem;
-  border: 1px solid var(--border);
-  border-radius: 11px;
-  background: var(--surface);
-}
-.ee-t3-subject-row:hover {
-  border-color: var(--border-strong);
-  background: var(--surface-2);
-}
-.ee-t3-subject-row__number {
-  display: grid;
-  grid-area: number;
-  gap: 0.08rem;
-  color: var(--text-soft);
-}
-.ee-t3-subject-row__number span {
-  color: var(--text);
-  font-size: 1rem;
-  font-weight: 800;
-  font-variant-numeric: tabular-nums;
-}
-.ee-t3-subject-row__number small {
-  font-size: 0.67rem;
-}
-.ee-t3-subject-row__copy {
-  min-width: 0;
-  grid-area: copy;
-}
-.ee-t3-subject-row__copy > strong {
-  display: -webkit-box;
-  overflow: hidden;
-  color: var(--text);
-  font-size: 0.93rem;
-  font-weight: 700;
-  line-height: 1.35;
-  text-decoration: none;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
-}
-.ee-t3-subject-row__copy p {
-  margin: 0.25rem 0 0;
-  color: var(--text-soft);
-  font-size: 0.75rem;
-}
-.ee-t3-subject-row__progress {
-  display: flex;
-  grid-area: progress;
-  align-items: center;
-  justify-content: flex-start;
-  gap: 0.5rem;
-}
-.ee-t3-subject-row__action {
-  display: inline-flex;
-  grid-area: action;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 0.3rem;
-  color: var(--ee-t3-accent);
-  font-size: 0.78rem;
-  font-weight: 750;
-  text-decoration: none;
-}
-.ee-t3-subject-row__action:hover {
-  opacity: 0.82;
-}
-.ee-t3-subject-row__action .ui-icon {
-  width: 1rem;
-  height: 1rem;
-}
 .ee-source-doc {
   padding: 0.85rem 0.95rem;
   border: 1px solid var(--border);
   border-radius: 10px;
   background: var(--surface-2);
-}
-
-html[data-collection-view-mode="table"]
-  .collection-table-header--ee-subjects
-  > span:nth-child(n + 3) {
-  justify-content: flex-end;
-}
-html[data-collection-view-mode="table"]
-  .collection-table--ee-subjects
-  > .ee-t3-subject-row {
-  min-height: 72px;
-  display: grid;
-  grid-template-areas: none;
-  grid-template-columns: var(--collection-table-columns);
-  align-items: stretch;
-  gap: 0;
-  padding: 0;
-}
-html[data-collection-view-mode="table"]
-  .collection-table--ee-subjects
-  > .ee-t3-subject-row
-  > * {
-  min-width: 0;
-  display: flex;
-  grid-area: auto;
-  align-items: center;
-  padding: 0.7rem 0.9rem;
-}
-html[data-collection-view-mode="table"]
-  .collection-table--ee-subjects
-  > .ee-t3-subject-row
-  > * + * {
-  border-left: 1px solid var(--border);
-}
-html[data-collection-view-mode="table"]
-  .collection-table--ee-subjects
-  > .ee-t3-subject-row
-  > .ee-t3-subject-row__number,
-html[data-collection-view-mode="table"]
-  .collection-table--ee-subjects
-  > .ee-t3-subject-row
-  > .ee-t3-subject-row__copy {
-  align-items: flex-start;
-  justify-content: center;
-  flex-direction: column;
-}
-html[data-collection-view-mode="table"]
-  .collection-table--ee-subjects
-  > .ee-t3-subject-row
-  > .ee-t3-subject-row__progress,
-html[data-collection-view-mode="table"]
-  .collection-table--ee-subjects
-  > .ee-t3-subject-row
-  > .ee-t3-subject-row__action {
-  justify-content: flex-end;
-}
-
-@media (max-width: 860px) {
-  .ee-t3-subject-list {
-    grid-template-columns: 1fr;
-  }
-  html[data-collection-view-mode="table"]
-    .collection-table--ee-subjects
-    > .collection-table-header--ee-subjects {
-    display: none;
-  }
-  html[data-collection-view-mode="table"]
-    .collection-table--ee-subjects
-    > .ee-t3-subject-row {
-    grid-template-areas:
-      "number copy action"
-      ". progress progress";
-    grid-template-columns: 6rem minmax(0, 1fr) auto;
-  }
-  html[data-collection-view-mode="table"]
-    .collection-table--ee-subjects
-    > .ee-t3-subject-row
-    > * {
-    grid-area: auto;
-    border-left: 0;
-  }
-  html[data-collection-view-mode="table"]
-    .collection-table--ee-subjects
-    > .ee-t3-subject-row
-    > .ee-t3-subject-row__number {
-    grid-area: number;
-  }
-  html[data-collection-view-mode="table"]
-    .collection-table--ee-subjects
-    > .ee-t3-subject-row
-    > .ee-t3-subject-row__copy {
-    grid-area: copy;
-  }
-  html[data-collection-view-mode="table"]
-    .collection-table--ee-subjects
-    > .ee-t3-subject-row
-    > .ee-t3-subject-row__progress {
-    grid-area: progress;
-    justify-content: flex-start;
-    border-top: 1px solid var(--border);
-  }
-  html[data-collection-view-mode="table"]
-    .collection-table--ee-subjects
-    > .ee-t3-subject-row
-    > .ee-t3-subject-row__action {
-    grid-area: action;
-  }
 }
 
 @media (max-width: 620px) {
@@ -16185,21 +15977,6 @@ html[data-collection-view-mode="table"]
   .task-nav--ee-t3 {
     grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 0.35rem;
-  }
-  .ee-t3-subject-list__columns {
-    display: none;
-  }
-  .ee-t3-subject-row {
-    grid-template-columns: 5.5rem minmax(0, 1fr) 1.5rem;
-    gap: 0.55rem;
-    min-height: 0;
-    padding: 0.75rem;
-  }
-  .ee-t3-subject-row__number small {
-    display: none;
-  }
-  .ee-t3-subject-row__action span {
-    display: none;
   }
 }
 

@@ -10,6 +10,7 @@ from django.shortcuts import get_object_or_404
 from django.utils import timezone
 
 from study.catalogue import registry as catalogue
+from study.db.querysets import published_writing_sujets
 from study.catalogue import loader as content_module
 from study.review import queue as queue_module
 from study.expression.ee.formulations.catalogue import get_ee_formulations
@@ -28,7 +29,6 @@ from ..models import (
     Rating,
     Task,
     Theme,
-    WritingSujet,
 )
 from study.review.progress import (
     MATURE_INTERVAL_DAYS,
@@ -1066,9 +1066,8 @@ def _add_writing_sujet_counts(counts, task_ids):
     for task_id in task_ids:
         counts[task_id]["writing_sujet_response_count"] = 0
     projected_rows = list(
-        WritingSujet.objects.filter(
+        published_writing_sujets().filter(
             task_id__in=task_ids,
-            is_active=True,
         ).annotate(has_response=~Q(versions=[])).values_list(
             "task_id",
             "pk",
@@ -1544,7 +1543,7 @@ def _writing_task_summaries(
             )
     else:
         rows = list(
-            WritingSujet.objects.filter(task_id__in=task_ids, is_active=True)
+            published_writing_sujets().filter(task_id__in=task_ids)
             .order_by()
             .values_list(
                 "task_id",

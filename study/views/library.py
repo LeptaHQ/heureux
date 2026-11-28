@@ -4,9 +4,10 @@ from __future__ import annotations
 
 import json
 import unicodedata
+from urllib.parse import urlencode
 
 from django.db import transaction
-from django.db.models import Count, F, Prefetch, Q, Value, Window
+from django.db.models import Count, Exists, F, OuterRef, Prefetch, Q, Value, Window
 from django.db.models.functions import RowNumber, TruncDate
 from django.http import Http404, HttpResponseBadRequest, JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
@@ -61,6 +62,7 @@ from ..models import (
     Task,
     Theme,
     ThemeVocabularyProgress,
+    WritingSimulationRetry,
     WritingSujet,
     WritingSujetCompletion,
     WritingResponseOverride,
@@ -99,6 +101,7 @@ from study.review.progress import (
 from study.db.querysets import (
     lean_phrase_rows,
     lean_prompt_rows as _lean_prompt_rows,
+    published_writing_sujets,
 )
 from study.navigation.routing import (
     comprehension_skill,
@@ -557,6 +560,13 @@ def _has_ee_tache_three_content(task):
     ).exists()
 
 
+def _with_writing_retry(queryset, user, task, key_field):
+    retry = WritingSimulationRetry.objects.filter(
+        user=user, task=task, subject_key=OuterRef(key_field),
+    )
+    return queryset.annotate(retry_key=F(key_field), retry_marked=Exists(retry))
+
+
 def _ee_tache_three_subject_context(user, task, *, deduplicate=False):
     source_months = _ee_tache_three_source_months()
     source_rows = [
@@ -577,16 +587,12 @@ def _ee_tache_three_subject_context(user, task, *, deduplicate=False):
             name__in=theme_names,
         )
     }
+    prompts = _lean_prompt_rows(Prompt.objects.filter(
+        content_key__in=source_keys, theme__task=task, is_active=True, response__is_active=True,
+    )).order_by()
     prompts_by_key = {
         prompt.content_key: prompt
-        for prompt in _lean_prompt_rows(
-            Prompt.objects.filter(
-                content_key__in=source_keys,
-                theme__task=task,
-                is_active=True,
-                response__is_active=True,
-            )
-        ).order_by()
+        for prompt in _with_writing_retry(prompts, user, task, "response__content_key")
     }
     if (
         set(source_keys) - prompts_by_key.keys()
@@ -651,6 +657,8 @@ def _ee_tache_three_subject_context(user, task, *, deduplicate=False):
                         response_occurrence_counts[prompt.response_id] - 1
                     ),
                     "has_source_issue": combinaison.has_source_issue,
+                    "retry_key": prompt.retry_key if combinaison.has_usable_documents else "",
+                    "retry": combinaison.has_usable_documents and prompt.retry_marked,
                     "document_count": sum(
                         bool(document.strip())
                         for document in (
@@ -844,14 +852,12 @@ def _ee_writing_subject_context(
         for category in source_categories
         for source in category.sujets
     }
-    sujets_by_slug = {
-        sujet.slug: sujet
-        for sujet in WritingSujet.objects.filter(
-            task=task,
-            is_active=True,
-            slug__in=source_by_slug,
-        ).only("pk", "slug").order_by("order", "pk")
-    }
+    sujets = WritingSujet.objects.filter(
+        task=task, is_active=True, slug__in=source_by_slug,
+    ).only("pk", "slug").order_by("order", "pk")
+    if tache == 2:
+        sujets = _with_writing_retry(sujets, user, task, "slug")
+    sujets_by_slug = {sujet.slug: sujet for sujet in sujets}
     if set(source_by_slug) != set(sujets_by_slug):
         if allow_unsynchronized:
             return None
@@ -863,7 +869,7 @@ def _ee_writing_subject_context(
     }
     source_models_by_canonical_slug = {
         slug: _source_writing_models(source_by_slug[slug])
-        for slug in set(canonical_slug_by_slug.values())
+        for slug in {sujet.slug for sujet in canonical_by_slug.values()}
     }
     canonical_ids = {
         sujet.pk for sujet in canonical_by_slug.values()
@@ -919,6 +925,8 @@ def _ee_writing_subject_context(
                     "is_personalized": progress.is_personalized,
                     "explicitly_completed": progress.explicitly_completed,
                     "progress": progress,
+                    "retry_key": canonical.retry_key if tache == 2 else "",
+                    "retry": tache == 2 and canonical.retry_marked,
                     "is_alias": sujet.pk != canonical.pk,
                     "equivalent_count": (
                         equivalent_count_by_id[canonical.pk] - 1
@@ -1494,15 +1502,17 @@ def _subject_directory_selection(request, task, groups, *, writing_sujets=False)
             {"slug": group["slug"], "name": group["label"], "subjects": group["sujets"]}
             for group in groups
         ]
-    params = request.GET
+    with_retry = task.part.slug == "ee" and task.slug in ("tache-2", "tache-3")
+    params = routing.subject_directory_filters(request.GET, retry=with_retry)
     theme = params.get("theme", "")
-    status = params.get("etat")
-    order = params.get("tri")
-    status = status if status in ("new", "active", "done", "bookmarked") else ""
-    order = order if order in ("az", "za", "reprendre") else ""
+    status = params.get("etat", "")
+    order = params.get("tri", "")
+    statuses = (("new", "À commencer"), ("active", "En cours"), ("done", "Terminés"), ("bookmarked", "Favoris"))
+    if with_retry:
+        statuses += (("retry", "À refaire"),)
     selection = {
         "themes": [(group["slug"], group["name"]) for group in groups],
-        "status_choices": (("new", "À commencer"), ("active", "En cours"), ("done", "Terminés"), ("bookmarked", "Favoris")),
+        "status_choices": statuses,
         "extra_orders": (("reprendre", "En cours d’abord"),),
         "theme": theme,
         "unavailable_theme": theme and not any(group["slug"] == theme for group in groups),
@@ -1510,6 +1520,8 @@ def _subject_directory_selection(request, task, groups, *, writing_sujets=False)
         "order": order,
         "active": bool(theme or status or order),
     }
+    if with_retry:
+        selection["retry_query"] = urlencode({"retour": "sujets", **params})
     if selection["active"]:
         bookmark_ids = (
             subject_bookmark_ids(request, task, "writing-sujet" if writing_sujets else "response")
@@ -1517,6 +1529,8 @@ def _subject_directory_selection(request, task, groups, *, writing_sujets=False)
         )
 
         def matches_status(row):
+            if status == "retry":
+                return row.get("retry", False)
             if bookmark_ids is not None:
                 if writing_sujets:
                     return row.get("progress_sujet", row["sujet"]).pk in bookmark_ids
@@ -1621,6 +1635,9 @@ def browse(request, part_slug=None, task_slug=None):
                 "task": forced_task,
                 **deduplication_context,
                 **writing_context,
+                "directory_kind": "writing",
+                "secondary_label": "Versions",
+                "subject_groups": writing_context["categories"],
                 "directory_selection": _subject_directory_selection(
                     request, forced_task, writing_context["categories"], writing_sujets=True,
                 ),
@@ -1638,17 +1655,26 @@ def browse(request, part_slug=None, task_slug=None):
         subject_context = _ee_tache_three_subject_context(
             request.user, forced_task, deduplicate=deduplicate,
         )
+        groups = subject_context["subject_themes"]
+        minimum, maximum = content_module.EE_TACHE_THREE_WORD_LIMIT
         return render(
             request,
-            "study/expression/ee/tache_3/ee_tache_three_subjects.html",
+            "study/expression/ee/ee_writing_subjects.html",
             {
                 "part": forced_task.part,
                 "task": forced_task,
                 **deduplication_context,
                 **subject_context,
-                "directory_selection": _subject_directory_selection(
-                    request, forced_task, subject_context["subject_themes"],
-                ),
+                "writing_tache": 3,
+                "word_limit_min": minimum,
+                "word_limit_max": maximum,
+                "directory_kind": "ee3",
+                "secondary_label": "Contenu",
+                "subject_groups": groups,
+                "category_count": subject_context["theme_count"],
+                "sujet_count": subject_context["subject_count"],
+                "subject_progress": subject_context["subject_summary"]["progress"],
+                "directory_selection": _subject_directory_selection(request, forced_task, groups),
             },
         )
     if (
@@ -1870,15 +1896,14 @@ def theme_detail(request, part_slug, task_slug, slug):
         )
         .first()
     )
-    if theme is None and (
-        (task.part.slug, task.slug) == content_module.EE_TACHE_THREE_TASK
-        and slug.removeprefix("ee-tache-3-") in content_module.EE_MONTH_ORDER
-    ):
-        return redirect(
-            "study:task_browse",
-            task.part.slug,
-            task.slug,
-        )
+    if (task.part.slug, task.slug) == content_module.EE_TACHE_THREE_TASK:
+        source_slug = slug.removeprefix("ee-tache-3-")
+        query = routing.subject_directory_filters(request.GET, retry=True)
+        if theme is not None:
+            query["theme"] = source_slug
+        elif source_slug not in content_module.EE_MONTH_ORDER:
+            raise Http404
+        return redirect(reverse("study:task_browse", args=[part_slug, task_slug], query=query))
     if theme is None:
         raise Http404
     prompts = list(
@@ -1916,73 +1941,6 @@ def theme_detail(request, part_slug, task_slug, slug):
         "task": task.slug,
         "theme": theme.slug,
     }
-    if (task.part.slug, task.slug) == content_module.EE_TACHE_THREE_TASK:
-        deduplicate = request.GET.get("deduplicate", "1") == "1"
-        source_by_key = _ee_tache_three_sources_by_key()
-        occurrence_count_by_response = {}
-        for row in rows:
-            response_id = row["prompt"].response_id
-            occurrence_count_by_response[response_id] = (
-                occurrence_count_by_response.get(response_id, 0) + 1
-            )
-        for row in rows:
-            source_row = source_by_key.get(row["prompt"].content_key)
-            if source_row is None:
-                raise RuntimeError("EE Tâche 3 content is not synchronized")
-            source_month, source = source_row
-            row.update(
-                {
-                    "position": source.position,
-                    "combination_label": source.combinaison,
-                    "combination_number": (
-                        source.combinaison.removeprefix(
-                            "Combinaison "
-                        ).strip()
-                    ),
-                    "month_slug": source_month.slug,
-                    "month_name": source_month.name,
-                    "month_number": source_month.number,
-                    "year": 2025,
-                    "document_count": sum(
-                        bool(document.strip())
-                        for document in (
-                            source.document1,
-                            source.document2,
-                        )
-                    ),
-                    "equivalent_count": (
-                        occurrence_count_by_response[row["prompt"].response_id]
-                        - 1
-                    ),
-                    "has_source_issue": source.has_source_issue,
-                }
-            )
-        if deduplicate:
-            representatives = {}
-            for row in rows:
-                representatives.setdefault(row["prompt"].response_id, row)
-            rows = list(representatives.values())
-            stats = summarize_subject_progress(row["progress"] for row in rows)
-        return render(
-            request,
-            "study/expression/ee/tache_3/ee_tache_three_month.html",
-            {
-                "theme": theme,
-                "task": task,
-                "part": task.part,
-                "subject_deduplication_available": True,
-                "deduplicate_subjects": deduplicate,
-                "subjects": rows,
-                "subject_theme": {
-                    "slug": theme.slug,
-                    "name": theme.display_name,
-                    "icon": theme.icon,
-                    "subject_count": len(rows),
-                    "distinct_count": len(subject_progress),
-                    **stats,
-                },
-            },
-        )
     oral_directory = task.part.slug == "eo" and task.slug in {"tache-2", "tache-3"}
     publication_count = len(rows)
     deduplicate = oral_directory and request.GET.get("deduplicate", "1") == "1"
@@ -3373,11 +3331,10 @@ def family_detail(request, part_slug, task_slug, slug):
         (task.part.slug, task.slug) == content_module.EE_TACHE_THREE_TASK
         and slug.removeprefix("ee-tache-3-") in content_module.EE_MONTH_ORDER
     ):
-        return redirect(
-            "study:task_browse",
-            task.part.slug,
-            task.slug,
-        )
+        return redirect(reverse(
+            "study:task_browse", args=[part_slug, task_slug],
+            query=routing.subject_directory_filters(request.GET, retry=True),
+        ))
     family = get_object_or_404(
         Family.objects.filter(
             prompts__is_active=True,
@@ -3415,12 +3372,9 @@ def family_detail(request, part_slug, task_slug, slug):
             for prompt in prompts
         )
     ):
-        return redirect(
-            "study:theme_detail",
-            task.part.slug,
-            task.slug,
-            prompts[0].theme.slug,
-        )
+        query = routing.subject_directory_filters(request.GET, retry=True)
+        query["theme"] = prompts[0].theme.slug.removeprefix("ee-tache-3-")
+        return redirect(reverse("study:task_browse", args=[part_slug, task_slug], query=query))
     response_ids = [prompt.response_id for prompt in prompts]
     canonical_numbers = _canonical_numbers_by_response(response_ids)
     subject_progress = subject_progress_by_response(
@@ -4082,9 +4036,8 @@ def _route_writing_sujet(request, part_slug, task_slug, sujet_id):
     if tache is None:
         raise Http404
     sujet = get_object_or_404(
-        WritingSujet.objects.select_related("task__part"),
+        published_writing_sujets().select_related("task__part"),
         pk=sujet_id,
-        is_active=True,
         task=task,
     )
     return task, sujet, tache
@@ -5168,8 +5121,8 @@ def search(request, part_slug=None, task_slug=None):
         theme__task__is_active=True,
         theme__task__part__is_active=True,
     )
-    writing_sujet_scope = WritingSujet.objects.filter(
-        is_active=True, task__is_active=True, task__part__is_active=True,
+    writing_sujet_scope = published_writing_sujets().filter(
+        task__is_active=True, task__part__is_active=True,
     )
     phrase_scope = lean_phrase_rows(
         active_phrases().filter(

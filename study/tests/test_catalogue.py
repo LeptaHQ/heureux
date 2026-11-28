@@ -57,6 +57,11 @@ class CatalogueTests(SimpleTestCase):
             with self.subTest(loader=name, args=args):
                 loader = getattr(content, name)
                 expected = loader(*args)
+                if (name, args) == ("load_ee_writing_categories", (2,)):
+                    expected = tuple(
+                        category for category in expected
+                        if category.slug in {"voyages", "vie-quartier", "travail"}
+                    )
                 with patch.object(content, name, wraps=loader) as load:
                     actual = cached(*args)
                     self.assertEqual(actual, expected)

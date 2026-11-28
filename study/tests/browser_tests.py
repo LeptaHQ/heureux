@@ -2413,8 +2413,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         for part, tache, count, source in (
             ("eo", 3, 167, "oral-subject-prompts"),
             ("eo", 2, 348, "tache-two-theme-prompts"),
-            ("ee", 1, 138, "ee-writing-prompts"),
-            ("ee", 2, 138, "ee-writing-prompts"),
+            ("ee", 1, 138, None),
+            ("ee", 2, 39, None),
             ("ee", 3, 138, None),
         ):
             with self.subTest(part=part, tache=tache):
@@ -2433,7 +2433,11 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                         self.page.set_viewport_size({"width": width, "height": 844})
                         self.assert_compact_collection_toolbar()
                 self.assertEqual(rows.locator("a").count(), count)
-                self.assertEqual(rows.locator("form").count(), count)
+                self.assertEqual(rows.locator("[data-subject-bookmark-form]").count(), count)
+                self.assertEqual(
+                    rows.locator("[data-subject-retry-key]").count(),
+                    {("ee", 2): 39, ("ee", 3): 134}.get((part, tache), 0),
+                )
                 self.assertEqual(rows.get_by_role("checkbox").count(), count)
                 self.assertEqual(
                     rows.locator("[data-prompt-copy]").count(),
@@ -2574,7 +2578,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 self.page.get_by_role("button", name="Cartes", exact=True).click()
                 self.assertEqual(
                     self.page.locator("[data-t1-table-theme][open]").count(),
-                    7 if part == "eo" and tache == 3 else 11,
+                    {("eo", 3): 7, ("ee", 2): 3}.get((part, tache), 11),
                 )
                 row = rows.first
                 id_attribute = (
@@ -2824,6 +2828,43 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.goto(self.live_server_url + reverse("study:login"))
         expect(self.page.locator("#id_pin")).to_have_css("border-radius", "6px")
         expect(self.page.get_by_role("button", name="Continuer")).to_have_css("border-radius", "999px")
+
+    def test_written_retry_filters_update_all_equivalent_rows_in_place(self):
+        self._import_ee_writing_content()
+        self._import_ee_tache_three_content()
+        for tache in (2, 3):
+            with self.subTest(tache=tache):
+                url = self.live_server_url + reverse("study:task_browse", args=["ee", f"tache-{tache}"])
+                self.page.set_viewport_size({"width": 320, "height": 700})
+                self.page.goto(url + "?deduplicate=0&tri=za")
+                rows = self.page.locator("[data-subject-collection-row]")
+                markers = rows.locator("[data-subject-retry-key]")
+                keys = markers.evaluate_all("forms => forms.map(form => form.dataset.subjectRetryKey)")
+                key = next(key for key in keys if keys.count(key) > 1)
+                cohort = rows.filter(has=self.page.locator(f'[data-subject-retry-key="{key}"]'))
+                retry = cohort.locator("[data-subject-retry-key] button")
+                for mode in ("Tableau", "Cartes"):
+                    self.page.get_by_role("button", name=mode, exact=True).click()
+                    expect(retry.first).to_be_visible()
+                    self.assert_no_horizontal_overflow()
+                expect(retry.first.locator('[data-icon="reset"]')).to_be_visible()
+                self.click_subject_marker(retry.first)
+                expect(cohort.locator('[data-subject-retry-key] button[aria-pressed="true"]')).to_have_count(keys.count(key))
+                expect(cohort.locator('[data-subject-bookmark-form] button[aria-pressed="true"], [aria-checked="true"]')).to_have_count(0)
+
+                form = self.page.get_by_role("form", name="Filtrer et trier les sujets")
+                form.get_by_role("button", name="Statut Tous les statuts").click()
+                form.get_by_role("option", name="À refaire", exact=True).click()
+                expect(rows).to_have_count(keys.count(key))
+                query = parse_qs(urlsplit(self.page.url).query)
+                self.assertEqual((query["etat"], query["tri"]), (["retry"], ["za"]))
+                self.click_subject_marker(retry.first)
+                expect(rows).to_have_count(0)
+                expect(self.page.locator("[data-subject-result-count]")).to_have_text(
+                    "Aucun sujet à refaire ne correspond à ces filtres.",
+                )
+                self.page.reload()
+                expect(rows).to_have_count(0)
 
     def assert_scrollable_dialog_layout(self, dialog, close):
         body = dialog.locator(".methodology-dialog__body")
@@ -3210,7 +3251,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 shared_rows = rows.filter(has=self.page.locator(f'[data-subject-bookmark-key="{shared}"]'))
                 other_rows = rows.filter(has=self.page.locator(f'[data-subject-bookmark-key="{other}"]'))
                 check = shared_rows.first.get_by_role("checkbox")
-                bookmark = shared_rows.first.locator("button[aria-pressed]")
+                bookmark = shared_rows.first.locator("[data-subject-bookmark-form] button")
                 second = other_rows.first.get_by_role("checkbox")
                 total = self.page.locator("[data-collection-progress-value]")
                 denominator = total.inner_text().split("/")[1]
@@ -3239,7 +3280,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 completed = 1 if part == "eo" else keys.count(shared)
                 expect(total).to_have_text(f"{completed}/{denominator}")
                 expect(shared_rows.locator('[aria-checked="true"]')).to_have_count(keys.count(shared))
-                expect(shared_rows.locator('[aria-pressed="true"]')).to_have_count(keys.count(shared))
+                expect(shared_rows.locator('[data-subject-bookmark-form] button[aria-pressed="true"]')).to_have_count(keys.count(shared))
                 # En cours d’abord puts the completed publications after the unstarted ones.
                 expect(rows.last.locator("[data-subject-bookmark-key]")).to_have_attribute("data-subject-bookmark-key", shared)
                 self.assertTrue(self.page.evaluate("window.sameSubjectDocument === true"))
@@ -3617,28 +3658,18 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                     "study:task_browse",
                     args=[task.part.slug, task.slug],
                 )
-                vocabulary_url = (
-                    reverse("study:ee_tache_one_formulations")
-                    if tache == 1
-                    else reverse(
-                        "study:task_phrases",
-                        args=[task.part.slug, task.slug],
-                    )
-                )
                 self.page.set_viewport_size(
                     {"width": 1183, "height": 844}
                 )
                 self.page.goto(self.live_server_url + overview_url)
-                self.page.get_by_role(
-                    "button",
-                    name="Copy AI Practice Prompt",
-                ).click()
-                self.page.wait_for_function(
-                    "expected => window.__eePracticePromptCopied === expected",
-                    arg=content.load_ee_ai_examiner_prompt(tache),
-                )
-                self.page.goto(self.live_server_url + vocabulary_url)
+                prompt = self.page.get_by_role("button", name="Copy AI Practice Prompt")
                 if tache == 1:
+                    prompt.click()
+                    self.page.wait_for_function(
+                        "expected => window.__eePracticePromptCopied === expected",
+                        arg=content.load_ee_ai_examiner_prompt(tache),
+                    )
+                    self.page.goto(self.live_server_url + reverse("study:ee_tache_one_formulations"))
                     expect(
                         self.page.locator(
                             '[data-formulation-table="themes"] '
@@ -3646,11 +3677,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                         )
                     ).to_have_count(11)
                 else:
-                    expect(
-                        self.page.locator(
-                            "[data-theme-vocabulary-directory-item]"
-                        )
-                    ).to_have_count(11)
+                    expect(prompt).to_have_count(0)
                 self.assert_no_horizontal_overflow()
                 self.page.goto(self.live_server_url + subjects_url)
                 if (
@@ -3662,7 +3689,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                     self.page.get_by_role("button", name="Tableau").click()
 
                 groups = self.page.locator("[data-t1-table-theme]")
-                self.assertEqual(groups.count(), 11)
+                self.assertEqual(groups.count(), 11 if tache == 1 else 3)
                 first_group = groups.first
                 second_group = groups.nth(1)
                 first_group.locator("summary").click()
@@ -3806,17 +3833,6 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
 
     def test_writing_deduplication_preserves_first_publication_and_shared_progress(self):
         tasks = self._import_ee_writing_content()
-        self.context.add_init_script(
-            """
-            Object.defineProperty(navigator, "clipboard", {
-              configurable: true,
-              value: { writeText: text => {
-                window.__deduplicatedPromptCopy = text;
-                return Promise.resolve();
-              }},
-            });
-            """
-        )
         for tache, task in tasks.items():
             with self.subTest(tache=tache):
                 mapping = content.ee_writing_canonical_slug_by_slug(tache)
@@ -3859,13 +3875,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 ).get_attribute("href")
                 self.assertEqual(parse_qs(urlsplit(first_href).query), {"deduplicate": ["0"]})
                 first_href = urlsplit(first_href).path
-                copy_key = rows.first.locator(
-                    "[data-prompt-copy]"
-                ).get_attribute("data-prompt-copy-key")
-                prompt_map = json.loads(
-                    self.page.locator("#ee-writing-prompts").text_content()
-                )
-                distinct = len(set(mapping.values()))
+                distinct = 63 if tache == 1 else 21
                 for width in (390, 1183):
                     self.page.set_viewport_size({"width": width, "height": 844})
                     for mode in ("Cartes", "Tableau"):
@@ -3903,11 +3913,6 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                             expect(rows.locator(".subject-table-row-link")).to_have_attribute(
                                 "href", first_href,
                             )
-                        rows.locator("[data-prompt-copy]").click()
-                        self.page.wait_for_function(
-                            "text => window.__deduplicatedPromptCopy === text",
-                            arg=prompt_map[copy_key],
-                        )
                         self.assert_no_horizontal_overflow()
                         with self.page.expect_navigation():
                             toggle.click()
@@ -3915,7 +3920,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                         expect(rows).to_have_count(publication_count)
                         expect(
                             self.page.locator("[data-subject-collection-row]")
-                        ).to_have_count(138)
+                        ).to_have_count(138 if tache == 1 else 39)
 
                 with self.page.expect_navigation():
                     toggle.click()

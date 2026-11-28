@@ -24,6 +24,9 @@ if TYPE_CHECKING:
     from study.expression.eo.tache_3.prompt_notes import TacheThreePromptNote
 
 
+EE2_PUBLISHED_THEME_SLUGS = frozenset({"voyages", "vie-quartier", "travail"})
+
+
 @dataclass(frozen=True)
 class _PromptSignature:
     content_key: str
@@ -172,7 +175,10 @@ def ee_subject_themes(tache: int) -> tuple[
 
 @lru_cache(maxsize=2)
 def ee_writing_categories(tache: int) -> tuple[content.WritingCategoryData, ...]:
-    return content.load_ee_writing_categories(tache)
+    categories = content.load_ee_writing_categories(tache)
+    if tache == 2:
+        return tuple(category for category in categories if category.slug in EE2_PUBLISHED_THEME_SLUGS)
+    return categories
 
 
 @lru_cache(maxsize=1)

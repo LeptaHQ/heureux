@@ -4,7 +4,10 @@
 {% block content %}
 <section class="sim-page {{ picker.tone }}" aria-labelledby="{{ picker.heading_id }}">
   {% include "study/expression/partials/task_breadcrumb.html" with task=task part=task.part simulation=True only %}
-  <nav class="sim-back" aria-label="Retour"><a href="{{ picker.back_url }}">{% include "study/shared/partials/ui_icon.html" with name="arrow-left" only %} {{ picker.back_label }}</a></nav>
+  <nav class="sim-back" aria-label="{% if picker.history_url %}Navigation de la simulation{% else %}Retour{% endif %}">
+    <a href="{{ picker.back_url }}">{% include "study/shared/partials/ui_icon.html" with name="arrow-left" only %} {{ picker.back_label }}</a>
+    {% if picker.history_url %}<a href="{{ picker.history_url }}">{% include "study/shared/partials/ui_icon.html" with name="clock" only %} Séances enregistrées</a>{% endif %}
+  </nav>
   <header class="sim-head">
     <p class="sim-kicker">{% if picker.icon %}{% include "study/shared/partials/ui_icon.html" with name=picker.icon only %}{% endif %}{{ picker.kicker }}{% if picker.format %} · {{ picker.format }}{% endif %}</p>
     <h1 id="{{ picker.heading_id }}">{{ picker.title }}</h1>

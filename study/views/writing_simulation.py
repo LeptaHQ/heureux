@@ -29,6 +29,7 @@ from study.accounts import github_copilot
 from study.catalogue import loader as content_module
 from study.catalogue import registry as catalogue
 from study.catalogue.loader import _ee_word_count
+from study.db.querysets import published_writing_sujets
 from study.models import (
     Prompt,
     Task,
@@ -36,10 +37,9 @@ from study.models import (
     WritingSimulationAttemptStatus,
     WritingSimulationEvaluationStatus,
     WritingSimulationRetry,
-    WritingSujet,
     WritingSujetCompletion,
 )
-from study.navigation.routing import subject_selection_url
+from study.navigation.routing import subject_directory_filters, subject_selection_url
 from study.review.progress import writing_sujet_progress_by_id
 from study.simulation import copilot_runtime, writing_evaluation
 from study.simulation.evaluation import (
@@ -181,7 +181,7 @@ def _single_post_value(request, key):
 
 def _subjects(task, spec):
     if spec.number != 3:
-        return WritingSujet.objects.filter(task=task, is_active=True)
+        return published_writing_sujets().filter(task=task)
     return Prompt.objects.filter(
         theme__task=task, theme__is_active=True, is_active=True, response__is_active=True,
         content_key__in=[
@@ -208,6 +208,10 @@ def _attempt_url(request, spec, attempt_id, *, saved=False):
         reverse(spec.route_names["attempt"], args=[attempt_id], query={"saved": 1} if saved else None),
         request,
     )
+
+
+def _saved_sessions_url(request, spec):
+    return subject_selection_url(reverse(spec.route_names["setup"], fragment="lv-saved-title"), request)
 
 
 def _writing_navigation(request, spec, task, subject_id, *, theme="", label="", frozen_title=""):
@@ -293,9 +297,7 @@ def subject_picker(request, spec):
     subject_field = "prompt_id" if comparison else "sujet_id"
     attempts = {
         row[subject_field]: row
-        for row in WritingSimulationAttempt.objects.filter(
-            user=request.user, task=task, **{f"{subject_field}__isnull": False},
-        )
+        for row in WritingSimulationAttempt.objects.filter(user=request.user, task=task)
         .values(subject_field)
         .annotate(count=Count("pk"), latest=Max("started_at"))
     }
@@ -361,6 +363,7 @@ def subject_picker(request, spec):
         "writing_progress": not comparison,
         "retry_markers": True,
         "show_practice_summary": True,
+        "history_url": _saved_sessions_url(request, spec) if spec.number == 2 and attempts else "",
     }
     return render_subject_picker(request, context)
 
@@ -386,6 +389,11 @@ def set_subject_retry(request, spec, subject_id):
         WritingSimulationRetry.objects.filter(**marker).delete()
     if background:
         return JsonResponse({"field": "retry", "value": retry})
+    if spec.number in (2, 3) and request.GET.get("retour") == "sujets":
+        return redirect(reverse(
+            "study:task_browse", args=["ee", spec.task_slug],
+            query=subject_directory_filters(request.GET, retry=True), fragment=f"sujet-{subject_id}",
+        ))
     return redirect(reverse(spec.route_names["picker"], query=request.GET, fragment=f"sujet-{subject_id}"))
 
 
@@ -394,14 +402,18 @@ def _setup_context(request, spec, task):
     selected_sujet = None
     category = {}
     prompt, documents = "", ()
+    attempts = WritingSimulationAttempt.objects.filter(user=request.user, task=task)
     if selected_sujet_id:
+        selected_id = _subject_id(selected_sujet_id)
         subjects = _subjects(task, spec)
         if spec.number == 3:
             subjects = subjects.select_related("theme").only("text", "content_key", "theme__slug", "theme__display_name")
         else:
             subjects = subjects.only("prompt", "category", "category_label")
-        selected_sujet = subjects.filter(pk=_subject_id(selected_sujet_id)).first()
-        if spec.number == 3 and selected_sujet is None:
+        selected_sujet = subjects.filter(pk=selected_id).first()
+        if spec.number in (2, 3) and selected_sujet is None:
+            if spec.number == 2 and selected_id and attempts.filter(sujet_id=selected_id).exists():
+                return None
             raise Http404
         if selected_sujet:
             category = (
@@ -413,7 +425,6 @@ def _setup_context(request, spec, task):
                 prompt, documents = selected_sujet.text, (source.document1, source.document2)
             else:
                 prompt = selected_sujet.prompt
-    attempts = WritingSimulationAttempt.objects.filter(user=request.user, task=task)
     if selected_sujet:
         field = "prompt_id" if spec.number == 3 else "sujet_id"
         attempts = attempts.filter(**{field: selected_sujet.pk})
@@ -455,11 +466,10 @@ def _setup_context(request, spec, task):
 @require_safe
 def setup(request, spec):
     task = task_for(spec)
-    return render(
-        request,
-        "study/simulation/writing_simulation_setup.html",
-        _setup_context(request, spec, task),
-    )
+    context = _setup_context(request, spec, task)
+    if context is None:
+        return redirect(_saved_sessions_url(request, spec))
+    return render(request, "study/simulation/writing_simulation_setup.html", context)
 
 
 @never_cache
@@ -698,8 +708,9 @@ def _result_context(request, attempt, spec):
     providers, provider = _evaluation_options(attempt, spec, configured=configured)
     providers = tuple(copilot_runtime.MODELS) if copilot_connected else tuple(key for key in providers if key != "gemini")
     force_model_picker = len(providers) == 1 and provider not in providers
+    markers = _result_subject_markers(request, attempt, spec)
     subject_url = ""
-    if attempt.sujet_id:
+    if attempt.sujet_id and (spec.number != 2 or markers):
         subject_url = reverse("study:writing_sujet_detail", args=["ee", attempt.task.slug, attempt.sujet_id])
     elif attempt.prompt_id:
         subject_url = reverse("study:response_detail", args=["ee", attempt.task.slug, attempt.prompt_id])
@@ -723,7 +734,7 @@ def _result_context(request, attempt, spec):
         "attempt": attempt,
         "task": attempt.task,
         "session_is_debrief": True,
-        "session_markers": _result_subject_markers(request, attempt, spec),
+        "session_markers": markers,
         "session_subject_label": attempt.snapshot.get("category_label", ""),
         "session_saved": submitted,
         "session_notice": "Cette session a été abandonnée et reste privée dans votre historique."

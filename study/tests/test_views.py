@@ -54,6 +54,7 @@ from study.models import (
     ReviewLog,
     ReviewSession,
     Settings,
+    WritingSimulationRetry,
     WrittenResponseCompletion,
 )
 from study.expression.personalization import effective_response
@@ -220,8 +221,6 @@ class PWATests(TestCase):
         subject_pages = (
             "expression/browse.html",
             "expression/ee/tache_1/ee_tache_one_subjects.html",
-            "expression/ee/tache_3/ee_tache_three_month.html",
-            "expression/ee/tache_3/ee_tache_three_subjects.html",
             "expression/ee/ee_writing_subjects.html",
             "expression/family_detail.html",
             "expression/response_detail.html",
@@ -1852,7 +1851,7 @@ class EeTacheThreePageTests(TestCase):
         ]
 
         self.assertEqual(response.status_code, 200)
-        self.assertTemplateUsed(response, "study/expression/ee/tache_3/ee_tache_three_subjects.html")
+        self.assertTemplateUsed(response, "study/expression/ee/ee_writing_subjects.html")
         self.assertEqual(
             [theme["name"] for theme in response.context["subject_themes"]],
             expected_themes,
@@ -1883,6 +1882,7 @@ class EeTacheThreePageTests(TestCase):
         self.assertContains(response, "data-subject-collection-row", count=138)
         self.assertContains(response, "data-subject-progress-row=", count=138)
         self.assertContains(response, "data-subject-completion-form", count=138)
+        self.assertContains(response, "data-subject-retry-key=", count=134)
         self.assertNotContains(response, "data-collection-view-panel")
         self.assertContains(response, "data-collection-view-toggle")
         theme_groups = re.findall(
@@ -1927,19 +1927,18 @@ class EeTacheThreePageTests(TestCase):
             self.assertEqual(theme["total"], len(theme["subjects"]))
 
         theme_url = theme_detail_url(rows[0]["prompt"].theme)
-        all_theme = self.client.get(theme_url, {"deduplicate": "0"})
+        all_theme = self.client.get(f"{theme_url}&deduplicate=0")
         expected_theme = {}
-        for row in all_theme.context["subjects"]:
+        for row in all_theme.context["directory_selection"]["rows"]:
             expected_theme.setdefault(row["prompt"].response_id, row["prompt"].pk)
         focused = self.client.get(theme_url)
         self.assertTrue(focused.context["deduplicate_subjects"])
         self.assertEqual(
-            [row["prompt"].pk for row in focused.context["subjects"]],
+            [row["prompt"].pk for row in focused.context["directory_selection"]["rows"]],
             list(expected_theme.values()),
         )
-        self.assertEqual(focused.context["subject_theme"]["total"], len(expected_theme))
         self.assertContains(focused, "data-subject-deduplication-toggle")
-        self.assertContains(focused, f'href="{url}?deduplicate=1"')
+        self.assertContains(focused, f'name="theme" value="{rows[0]["prompt"].theme.slug.removeprefix("ee-tache-3-")}"')
         self.assertContains(all_theme, f'href="{url}?deduplicate=0"')
 
     def test_deduplicated_subject_search_counts_groups_before_limiting(self):
@@ -1961,29 +1960,56 @@ class EeTacheThreePageTests(TestCase):
         )
         self.assertTrue(page.context["results_truncated"])
 
-    def test_theme_page_is_a_focused_subject_directory(self):
+    def test_legacy_theme_redirect_reuses_the_filtered_subject_directory(self):
         prompt = self._first_prompt()
-        response = self.client.get(theme_detail_url(prompt.theme))
-        expected_count = Prompt.objects.filter(theme=prompt.theme).values("response_id").distinct().count()
+        legacy = reverse("study:theme_detail", args=["ee", self.task.slug, prompt.theme.slug])
+        response = self.client.get(legacy, {"tri": "az", "deduplicate": "0"}, follow=True)
+        expected = Prompt.objects.filter(theme=prompt.theme)
 
-        self.assertEqual(response.status_code, 200)
-        self.assertTemplateUsed(response, "study/expression/ee/tache_3/ee_tache_three_month.html")
-        self.assertEqual(
-            response.context["subject_theme"]["name"],
-            prompt.theme.display_name,
+        self.assertRedirects(
+            response, f"{theme_detail_url(prompt.theme)}&tri=az&deduplicate=0",
         )
+        self.assertTemplateUsed(response, "study/expression/ee/ee_writing_subjects.html")
+        selection = response.context["directory_selection"]
+        self.assertEqual(selection["order"], "az")
         self.assertEqual(
-            response.context["subject_theme"]["subject_count"],
-            expected_count,
+            {row["prompt"].pk for row in selection["rows"]},
+            set(expected.values_list("pk", flat=True)),
         )
         self.assertContains(
             response,
             "data-ee-tache-three-subject-row",
-            count=expected_count,
+            count=expected.count(),
         )
         self.assertNotContains(response, "Pratiquer ce thème")
         self.assertNotContains(response, "publications liées")
         self.assertContains(response, "data-collection-view-toggle")
+
+    def test_ee3_retry_uses_the_canonical_response_and_excludes_unusable_publications(self):
+        prompt = self._first_prompt()
+        publications = Prompt.objects.filter(response_id=prompt.response_id)
+        alias = publications.get(is_canonical=False)
+        directory = self._task_url("study:task_browse")
+        endpoint = reverse("study:ee3_subject_retry", args=[alias.pk])
+        result = self.client.post(endpoint, {"field": "retry", "value": "1"}, HTTP_X_REQUESTED_WITH="fetch")
+        self.assertEqual(result.json(), {"field": "retry", "value": True})
+        mark = WritingSimulationRetry.objects.get(user=self.user, task=self.task)
+        self.assertEqual(mark.subject_key, prompt.response.content_key)
+        page = self.client.get(directory, {"etat": "retry", "deduplicate": "0"})
+        rows = page.context["directory_selection"]["rows"]
+        self.assertEqual({row["prompt"].pk for row in rows}, set(publications.values_list("pk", flat=True)))
+        self.assertEqual({row["progress"].status for row in rows}, {"new"})
+
+        unusable = next(
+            source for month in self.months for source in month.combinaisons
+            if not source.has_usable_documents
+        )
+        unusable_id = Prompt.objects.get(content_key=unusable.content_key).pk
+        result = self.client.post(
+            reverse("study:ee3_subject_retry", args=[unusable_id]),
+            {"field": "retry", "value": "1"}, HTTP_X_REQUESTED_WITH="fetch",
+        )
+        self.assertEqual(result.status_code, 404)
 
     def test_response_breadcrumb_uses_theme_and_month(self):
         prompt = self._first_prompt()
@@ -2042,11 +2068,11 @@ class EeTacheThreePageTests(TestCase):
         prompt = Prompt.objects.select_related("theme").get(
             content_key=source.content_key
         )
-        month_page = self.client.get(theme_detail_url(prompt.theme), {"deduplicate": "0"})
+        month_page = self.client.get(f"{theme_detail_url(prompt.theme)}&deduplicate=0")
         detail = self.client.get(prompt_detail_url(prompt))
         source_row = next(
             row
-            for row in month_page.context["subjects"]
+            for row in month_page.context["directory_selection"]["rows"]
             if row["prompt"].content_key == source.content_key
         )
 

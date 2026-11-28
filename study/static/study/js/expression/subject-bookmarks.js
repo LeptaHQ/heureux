@@ -1,18 +1,29 @@
 (function () {
   "use strict";
 
-  var selector = "[data-subject-bookmark-form]";
+  var bookmarks = {
+    attribute: "data-subject-bookmark-key", field: "bookmarked", property: "bookmarked",
+    add: "Ajouter aux favoris", remove: "Retirer des favoris", error: "Impossible d’enregistrer ce favori.",
+    matches: (data, key) => data.key === key, update: "bookmark"
+  };
+  var retries = {
+    attribute: "data-subject-retry-key", field: "value", property: "value",
+    add: "Garder dans les sujets à refaire", remove: "Retirer des sujets à refaire",
+    error: "Impossible d’enregistrer ce sujet à refaire.",
+    matches: data => data.field === "retry", update: "retry"
+  };
+  var selector = "[data-subject-bookmark-form], [data-subject-retry-key]";
   var toast = document.querySelector("[data-subject-progress-toast]");
   if (!toast || !document.querySelector(selector)) return;
 
-  function matchingForms(key) {
+  function matchingForms(marker, key) {
     return document.querySelectorAll(
-      selector + '[data-subject-bookmark-key="' + key + '"]'
+      '[' + marker.attribute + '="' + CSS.escape(key) + '"]'
     );
   }
 
-  function setPending(key, pending) {
-    matchingForms(key).forEach(function (form) {
+  function setPending(marker, key, pending) {
+    matchingForms(marker, key).forEach(function (form) {
       var button = form.querySelector("button");
       form.dataset.pending = pending ? "true" : "false";
       button.disabled = pending;
@@ -29,13 +40,13 @@
     toast.classList.toggle("hidden", !message);
   }
 
-  function setBookmarked(key, bookmarked) {
-    matchingForms(key).forEach(function (matching) {
+  function setMarked(marker, key, marked) {
+    matchingForms(marker, key).forEach(function (matching) {
       var button = matching.querySelector("button");
-      matching.classList.toggle("is-bookmarked", bookmarked);
-      matching.querySelector("input[name='bookmarked']").value = bookmarked ? "0" : "1";
-      button.setAttribute("aria-pressed", String(bookmarked));
-      button.title = bookmarked ? "Retirer des favoris" : "Ajouter aux favoris";
+      matching.classList.toggle("is-bookmarked", marked);
+      matching.elements[marker.field].value = marked ? "0" : "1";
+      button.setAttribute("aria-pressed", String(marked));
+      button.title = marked ? marker.remove : marker.add;
     });
   }
 
@@ -45,15 +56,16 @@
     event.preventDefault();
     if (form.dataset.pending === "true") return;
 
-    var key = form.dataset.subjectBookmarkKey;
+    var marker = form.hasAttribute(retries.attribute) ? retries : bookmarks;
+    var key = form.getAttribute(marker.attribute);
     var directory = window.HeureuxSubjectDirectory;
     var focus = directory.saveFocus(form);
     var body = new FormData(form);
-    var bookmarked = body.get("bookmarked") === "1";
+    var marked = body.get(marker.field) === "1";
     var csrf = form.querySelector("input[name='csrfmiddlewaretoken']");
     showError("");
-    setPending(key, true);
-    setBookmarked(key, bookmarked);
+    setPending(marker, key, true);
+    setMarked(marker, key, marked);
 
     fetch(form.action, {
       method: "POST",
@@ -69,24 +81,23 @@
         throw new Error("La réponse du serveur est inattendue.");
       }).then(function (data) {
         if (!response.ok) {
-          throw new Error(
-            data && data.error || "Impossible d’enregistrer ce favori."
-          );
+          throw new Error(data && data.error || marker.error);
         }
-        if (!data || data.key !== key || typeof data.bookmarked !== "boolean") {
+        if (!data || !marker.matches(data, key) || typeof data[marker.property] !== "boolean") {
           throw new Error("La réponse du serveur est inattendue.");
         }
         return data;
       });
     }).then(function (data) {
-      setBookmarked(key, data.bookmarked);
-      var rows = Array.from(matchingForms(key), item => item.closest("[data-subject-collection-row]")).filter(Boolean);
-      directory.bookmark(rows, data.bookmarked, focus.current());
+      var saved = data[marker.property];
+      setMarked(marker, key, saved);
+      var rows = Array.from(matchingForms(marker, key), item => item.closest("[data-subject-collection-row]")).filter(Boolean);
+      directory[marker.update](rows, saved, focus.current());
     }).catch(function (error) {
-      setBookmarked(key, !bookmarked);
-      showError(error.message || "Impossible d’enregistrer ce favori.");
+      setMarked(marker, key, !marked);
+      showError(error.message || marker.error);
     }).finally(function () {
-      setPending(key, false);
+      setPending(marker, key, false);
       focus.restore();
     });
   });

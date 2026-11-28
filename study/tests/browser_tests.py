@@ -3375,9 +3375,11 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.goto(self.live_server_url + reverse(
             "study:ee_formulation_function", args=["titres"],
         ))
-        self.page.get_by_role("link", name="Pratiquer cette subdivision", exact=True).click()
-        self.page.locator("[data-flashcard-flip]").click()
-        expect(self.page.locator("[data-flashcard-back]")).to_be_visible()
+        expect(self.page.get_by_role("link", name="Pratiquer cette subdivision")).to_have_count(0)
+        first_lesson = self.page.locator(".formulation-list > li").first
+        first_lesson.locator("summary").click()
+        expect(first_lesson.locator("blockquote").first).to_be_visible()
+        expect(self.page.locator("[data-flashcard-controls]")).to_have_count(0)
         self.assertEqual(ReviewSession.objects.filter(user=self.user).count(), sessions_before)
         self.assertEqual(ReviewLog.objects.filter(user=self.user).count(), reviews_before)
 
@@ -3631,6 +3633,41 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             subject_link.click,
             detail_path,
         )
+
+    def test_ee2_formulations_put_useful_vocabulary_first_on_mobile(self):
+        task = self._import_ee_writing_content()[2]
+        overview = reverse("study:task_detail", args=[task.part.slug, task.slug])
+        self.page.set_viewport_size({"width": 1280, "height": 844})
+        self.page.goto(self.live_server_url + overview)
+        self.page.locator('[data-task-choice="formulations"]').click()
+        expect(self.page.get_by_role("heading", name="Fonctions d’écriture")).to_be_visible()
+        topics = self.page.locator('[data-formulation-category="objet-titre"]')
+        topics.locator("summary").click()
+        self.assertIn("Objet :", topics.inner_text())
+        self.assertIn("Blog ou article", topics.inner_text())
+        self.assert_no_horizontal_overflow()
+
+        self.page.set_viewport_size({"width": 320, "height": 844})
+        themes = self.page.locator('[data-formulation-table="themes"] [data-formulation-subdivision]')
+        expect(themes).to_have_count(3)
+        for theme in themes.all():
+            theme.locator("summary").click()
+            expect(theme.locator("tbody tr").first.get_by_role("link")).to_have_text("Vocabulaire utile")
+        self.assert_no_horizontal_overflow()
+
+        vocabulary = themes.last.get_by_role("link", name="Vocabulaire utile")
+        self.page = self.open_new_tab(vocabulary.click)
+        expect(self.page.get_by_role("heading", name="Vocabulaire utile : Travail & vie professionnelle")).to_be_visible()
+        self.assert_no_horizontal_overflow()
+        row = self.page.locator("[data-formulation-language-row]").first
+        completed = row.get_by_role("checkbox")
+        completed.click()
+        expect(completed).to_have_attribute("aria-checked", "true")
+        self.page.reload()
+        expect(completed).to_have_attribute("aria-checked", "true")
+        row.get_by_role("link", name="Réponse").first.click()
+        self.assertIn("/expression/ecrite/tache-2/", self.page.url)
+        expect(self.page.get_by_role("button", name="Copier le sujet")).to_be_visible()
 
     def test_ee_writing_tables_reuse_scoped_sorting_on_mobile(self):
         tasks = self._import_ee_writing_content()

@@ -43,6 +43,7 @@ from study.models import (
     Task,
     Theme,
 )
+from study.navigation.routing import FORMULATION_ROUTE_NAMES
 from study.review.progress import (
     card_unit_progress_from_rows,
     subject_progress_by_response,
@@ -280,24 +281,17 @@ class EePageBudgetTests(QueryBudgetTestCase):
                 "study:task_browse",
                 args=args,
             )
-            if tache in {1, 3}:
-                prefix = "ee_tache_one" if tache == 1 else "ee"
-                pages[f"t{tache}-formulations"] = reverse(
-                    f"study:{prefix}_formulations"
-                )
-                pages[f"t{tache}-formulations-practice"] = (
-                    reverse(f"study:{prefix}_formulation_essentials")
-                    + "?mode=practice"
-                )
-                first_theme = next(
-                    category
-                    for category in get_ee_formulations(tache).categories
-                    if category.kind == "theme"
-                )
-                pages[f"t{tache}-formulations-theme"] = reverse(
-                    f"study:{prefix}_formulation_theme",
-                    args=[first_theme.slug],
-                )
+            names = FORMULATION_ROUTE_NAMES[tache]
+            pages[f"t{tache}-formulations"] = reverse(names["directory"])
+            pages[f"t{tache}-formulations-essentials"] = reverse(names["essentials"])
+            first_theme = next(
+                category
+                for category in get_ee_formulations(tache).categories
+                if category.kind == "theme"
+            )
+            pages[f"t{tache}-formulations-theme"] = reverse(
+                names["theme"], args=[first_theme.slug],
+            )
         return pages
 
     def test_full_corpus_pages_stay_within_query_budgets(self):
@@ -305,14 +299,17 @@ class EePageBudgetTests(QueryBudgetTestCase):
             "t1-overview": 9,
             "t1-subjects": 9,  # Includes one request-batched bookmark lookup.
             "t1-formulations": 6,
-            "t1-formulations-practice": 6,
+            "t1-formulations-essentials": 6,
             "t1-formulations-theme": 6,
             "t2-overview": 9,
             "t2-subjects": 9,
+            "t2-formulations": 6,
+            "t2-formulations-essentials": 6,
+            "t2-formulations-theme": 6,
             "t3-overview": 11,
             "t3-subjects": 10,
             "t3-formulations": 6,
-            "t3-formulations-practice": 6,
+            "t3-formulations-essentials": 6,
             "t3-formulations-theme": 6,
         }
         for name, url in self._pages().items():

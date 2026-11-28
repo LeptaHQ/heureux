@@ -83,8 +83,10 @@ from study.expression.eo.tache_2.dialogues import (
     published_dialogue,
     question_presentation,
 )
-from study.expression.ee.formulations.catalogue import get_ee_formulations
-from study.expression.ee.formulations.progress import formulation_progress
+from study.expression.ee.formulations.catalogue import CONTENT_KEY_PREFIXES, get_ee_formulations
+from study.expression.ee.formulations.progress import (
+    LANGUAGE_CONTENT_KEY_PREFIXES, formulation_progress,
+)
 from study.expression.overview import (
     expression_overview_summaries, writing_occurrence_progress,
 )
@@ -1017,6 +1019,19 @@ def _ee_writing_overview_context(user, task, tache, sujet_ids_by_slug):
     }
 
 
+def _formulations_overview_context(task, catalog, progress):
+    return {
+        "formulations_url": routing.formulation_directory_url(task.part.slug, task.slug),
+        "formulation_count": len(catalog.entries),
+        "formulation_category_count": len(catalog.categories),
+        "formulation_summary": {
+            "progress": progress,
+            "completed": progress.completed,
+            "total": progress.total,
+        },
+    }
+
+
 def task_detail(request, part_slug, task_slug):
     task = _route_task(part_slug, task_slug, request=request)
     now = timezone.now()
@@ -1059,10 +1074,13 @@ def task_detail(request, part_slug, task_slug):
             writing_tache,
             writing_sujet_ids,
         )
+        catalog = get_ee_formulations(writing_tache)
+        _, formulations_progress = formulation_progress(request.user, catalog)
         context = {
             "part": task.part,
             "task": task,
             **subject_context,
+            **_formulations_overview_context(task, catalog, formulations_progress),
             "theme_count": subject_context["category_count"],
             "subject_summary": {
                 "progress": subject_context["subject_progress"],
@@ -1078,21 +1096,7 @@ def task_detail(request, part_slug, task_slug):
             },
         }
         if writing_tache == 1:
-            catalog = get_ee_formulations(1)
-            _, formulations_progress = formulation_progress(
-                request.user, catalog,
-            )
-            context.update({
-                "ai_practice_prompt": content_module.load_ee_ai_examiner_prompt(1),
-                "formulations_url": reverse("study:ee_tache_one_formulations"),
-                "formulation_count": len(catalog.entries),
-                "formulation_category_count": len(catalog.categories),
-                "formulation_summary": {
-                    "progress": formulations_progress,
-                    "completed": formulations_progress.completed,
-                    "total": formulations_progress.total,
-                },
-            })
+            context["ai_practice_prompt"] = content_module.load_ee_ai_examiner_prompt(1)
         return render(
             request,
             "study/expression/ee/ee_writing_overview.html",
@@ -1112,14 +1116,9 @@ def task_detail(request, part_slug, task_slug):
                 "part": task.part,
                 "task": task,
                 **subject_context,
+                **_formulations_overview_context(task, catalog, formulations_progress),
                 "writing_tache": 3,
                 "sujet_count": subject_context["subject_count"],
-                "formulations_url": reverse("study:ee_formulations"),
-                "formulation_count": len(catalog.entries),
-                "formulation_category_count": len(catalog.categories),
-                "formulation_summary": {"progress": formulations_progress,
-                                        "completed": formulations_progress.completed,
-                                        "total": formulations_progress.total},
             },
         )
 
@@ -5373,6 +5372,16 @@ def _learning_activity(scope, user, scoped_cards, logs_base, now):
     part = scope.get("part")
     task = scope.get("task")
     since_year = now - timezone.timedelta(days=365)
+    all_formulations = Q()
+    scoped_formulations = Q()
+    for tache, prefix in CONTENT_KEY_PREFIXES.items():
+        task_formulations = (
+            Q(question_key__startswith=prefix)
+            | Q(question_key__startswith=LANGUAGE_CONTENT_KEY_PREFIXES[tache])
+        )
+        all_formulations |= task_formulations
+        if not part or (part == "ee" and task in (None, f"tache-{tache}")):
+            scoped_formulations |= task_formulations
 
     responses = PersonalResponse.objects.filter(user=user)
     notes = Annotation.objects.filter(user=user)
@@ -5439,20 +5448,7 @@ def _learning_activity(scope, user, scoped_cards, logs_base, now):
             (
                 "memories",
                 "Mémoires apprises",
-                MemoryQuestionProgress.objects.filter(user=user).exclude(
-                    Q(question_key__startswith="formulation:ee1:v1:")
-                    | Q(
-                        question_key__startswith=(
-                            "formulation-language:ee1:v1:"
-                        )
-                    )
-                    | Q(question_key__startswith="formulation:ee3:v1:")
-                    | Q(
-                        question_key__startswith=(
-                            "formulation-language:ee3:v1:"
-                        )
-                    ),
-                ),
+                MemoryQuestionProgress.objects.filter(user=user).exclude(all_formulations),
                 "completed_at",
             )
         )
@@ -5468,29 +5464,12 @@ def _learning_activity(scope, user, scoped_cards, logs_base, now):
             )
         )
 
-    formulation_prefixes = ()
-    if not scope or part == "ee" and task is None:
-        formulation_prefixes = (
-            "formulation:ee1:v1:",
-            "formulation-language:ee1:v1:",
-            "formulation:ee3:v1:",
-            "formulation-language:ee3:v1:",
-        )
-    elif part == "ee" and task in {"tache-1", "tache-3"}:
-        tache_number = task.removeprefix("tache-")
-        formulation_prefixes = (
-            f"formulation:ee{tache_number}:v1:",
-            f"formulation-language:ee{tache_number}:v1:",
-        )
-    if formulation_prefixes:
-        formulation_scope = Q()
-        for prefix in formulation_prefixes:
-            formulation_scope |= Q(question_key__startswith=prefix)
+    if scoped_formulations:
         sources.append((
             "formulations", "Formulations apprises",
             MemoryQuestionProgress.objects.filter(
                 user=user, memory_number=1,
-            ).filter(formulation_scope),
+            ).filter(scoped_formulations),
             "completed_at",
         ))
 

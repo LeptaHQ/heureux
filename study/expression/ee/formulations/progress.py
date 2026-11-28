@@ -7,26 +7,24 @@ import unicodedata
 
 from django.db.models import Q
 
-from study.expression.ee.formulations.catalogue import get_ee_formulations
+from study.expression.ee.formulations.catalogue import CONTENT_KEY_PREFIXES, get_ee_formulations
 from study.models import Annotation, MemoryQuestionProgress
 from study.review.progress import progress_summary
 
 
-LANGUAGE_CONTENT_KEY_PREFIX = "formulation-language:ee3:v1:"
 LANGUAGE_CONTENT_KEY_PREFIXES = {
-    1: "formulation-language:ee1:v1:",
-    3: LANGUAGE_CONTENT_KEY_PREFIX,
+    tache: f"formulation-language:ee{tache}:v1:" for tache in CONTENT_KEY_PREFIXES
 }
 FORMULATION_SOURCE_KEY_RE = re.compile(
-    r"^formulation:ee(?P<tache>[13]):v1:(?P<slug>[a-z0-9-]+)$"
+    r"^formulation:ee(?P<tache>[1-3]):v1:(?P<slug>[a-z0-9-]+)$"
 )
 FORMULATION_ENTRY_PATH_RE = re.compile(
-    r"^/expression/ecrite/tache-(?P<tache>[13])/"
+    r"^/expression/ecrite/tache-(?P<tache>[1-3])/"
     r"formulations/fiches/(?P<slug>[a-z0-9-]+)/$"
 )
 FORMULATION_ENTRY_PATHS = {
-    1: "/expression/ecrite/tache-1/formulations/fiches/{slug}/",
-    3: "/expression/ecrite/tache-3/formulations/fiches/{slug}/",
+    tache: f"/expression/ecrite/tache-{tache}/formulations/fiches/{{slug}}/"
+    for tache in CONTENT_KEY_PREFIXES
 }
 
 

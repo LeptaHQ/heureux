@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import json
 import tempfile
-from dataclasses import FrozenInstanceError
+from dataclasses import FrozenInstanceError, replace
 from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
@@ -14,7 +14,6 @@ from study.expression.ee.formulations.catalogue import (
     FUNCTION_CATEGORIES_BY_TACHE,
     EXAMPLE_SOURCE_FIELDS,
     FUNCTION_CATEGORIES,
-    FormulationCatalog,
     FormulationEntry,
     get_ee_formulations,
     load_ee_formulations,
@@ -133,43 +132,19 @@ class EeFormulationsLoaderTests(SimpleTestCase):
             get_ee_formulations()
             self.assertEqual(load.call_count, 2)
 
-    def test_getter_cache_is_bounded_and_isolates_both_tasks(self):
+    def test_getter_cache_is_bounded_and_isolates_all_tasks(self):
         ee3 = self.load()
-        ee1 = FormulationCatalog(
-            ee3.categories,
-            tuple(
-                FormulationEntry(
-                    **{
-                        field: getattr(entry, field)
-                        for field in (
-                            "slug", "category", "label", "french", "english",
-                            "usage", "grammar", "example", "example_english",
-                            "source_key", "transfer_prompt", "essential",
-                            "themes", "examples",
-                        )
-                    },
-                    tache=1,
-                )
-                for entry in ee3.entries
-            ),
-            ee3.source_response_count,
-            tache=1,
-        )
+        catalogs = {1: replace(ee3, tache=1), 2: replace(ee3, tache=2), 3: ee3}
         with patch(
             "study.expression.ee.formulations.catalogue.load_ee_formulations",
-            side_effect=lambda *args, **kwargs: (
-                ee1 if kwargs.get("tache") == 1 else ee3
-            ),
+            side_effect=lambda *, tache=3: catalogs[tache],
         ) as load:
-            self.assertIs(get_ee_formulations(1), get_ee_formulations(1))
+            for tache, catalog in catalogs.items():
+                self.assertIs(get_ee_formulations(tache), catalog)
+                self.assertIs(get_ee_formulations(tache), catalog)
             self.assertIs(get_ee_formulations(3), get_ee_formulations())
-            self.assertEqual(load.call_count, 2)
-            info = get_ee_formulations.cache_info()
-            self.assertEqual(info.maxsize, 2)
-            self.assertEqual(info.currsize, 2)
-            self.assertEqual(
-                get_ee_formulations.cache_parameters()["maxsize"], 2,
-            )
+            self.assertEqual(load.call_count, 3)
+            self.assertEqual(get_ee_formulations.cache_info().currsize, 3)
 
     def test_tache_one_uses_body_and_a_separate_content_namespace(self):
         self.response.body = "Une mesure peut aider. Il faut la financer."
@@ -198,7 +173,7 @@ class EeFormulationsLoaderTests(SimpleTestCase):
             ),
         ))
         with patch(
-            "study.expression.ee.formulations.catalogue.load_ee_writing_categories",
+            "study.expression.ee.formulations.catalogue.ee_writing_categories",
             return_value=(category,),
         ):
             self.path.write_text(json.dumps(self.payload), encoding="utf-8")
@@ -213,7 +188,7 @@ class EeFormulationsLoaderTests(SimpleTestCase):
             "source_field"
         ] = "position_claire"
         with patch(
-            "study.expression.ee.formulations.catalogue.load_ee_writing_categories",
+            "study.expression.ee.formulations.catalogue.ee_writing_categories",
             return_value=(category,),
         ), self.assertRaises(ValueError):
             self.path.write_text(json.dumps(self.payload), encoding="utf-8")

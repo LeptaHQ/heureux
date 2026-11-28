@@ -310,7 +310,7 @@ class FormulationExperienceTests(TestCase):
     def test_filter_ids_duplicates_and_open_redirects(self):
         for query in (
             "theme=invalid", "category=invalid", "status=invalid", "essential=2",
-            "mode=flashcards", "entry=missing", "theme=education&theme=education",
+            "theme=education&theme=education",
             "q=a&q=b", "q=" + "x" * 201,
         ):
             self.assertEqual(self.client.get(self.url + "?" + query).status_code, 404)
@@ -330,7 +330,7 @@ class FormulationExperienceTests(TestCase):
         self.assertEqual(formulation_progress(self.user)[1].completed, 0)
         params = {
             "completed": "1", "q": "prévention", "status": "new",
-            "mode": "practice", "entry": "cadre-0", "next": self.function_url,
+            "next": self.function_url,
         }
         url = reverse("study:ee_formulation_progress", args=["cadre-0"])
         self.assertEqual(self.client.get(url).status_code, 405)
@@ -496,18 +496,13 @@ class FormulationExperienceTests(TestCase):
         self.assertTrue(response.json()["completed"])
         self.assertEqual(response.json()["progress"]["completed"], 1)
 
-    def test_explicit_practice_reveals_and_preserves_selection(self):
+    def test_old_practice_url_opens_the_reference_without_flashcards(self):
         response = self.client.get(self.essentials_url, {"mode": "practice"})
-        self.assertContains(response, "data-formulation-practice")
-        self.assertContains(response, "Révéler la formulation et l’exemple")
-        self.assertContains(response, "data-flashcard-controls")
-        self.assertContains(response, "data-prompt-copy")
-        self.assertContains(response, "Formulation 1 sur 2")
-        self.assertEqual(response.context["rows"][0]["entry"].slug, "cadre-0")
-        next_url = response.context["next_url"]
-        response = self.client.get(next_url)
-        self.assertEqual(response.context["position"], 2)
-        self.assertEqual(response.context["next_url"], "")
+        self.assertContains(response, "formulation-lesson-content")
+        self.assertContains(response, 'data-prompt-copy-source="formulation-copy-', count=2)
+        self.assertNotContains(response, "data-formulation-practice")
+        self.assertNotContains(response, "data-flashcard-controls")
+        self.assertNotContains(response, "Pratiquer cette subdivision")
 
     def test_sources_are_batched_and_never_link_to_other_task(self):
         with CaptureQueriesContext(connection) as queries:
@@ -854,7 +849,7 @@ class VocabularyRetirementTests(TestCase):
                       {"part": "ee", "task": "tache-3"}):
             self.assertNotIn(self.card, queue.scoped_cards(scope, user=self.user))
         self.assertIn(self.active_card, queue.scoped_cards(user=self.user))
-        self.assertIn(self.spine, queue.scoped_cards(user=self.user))
+        self.assertNotIn(self.spine, queue.scoped_cards(user=self.user))
         self.assertEqual(before, Card.objects.filter(pk=self.card.pk).values().get())
         self.assertTrue(Phrase.objects.filter(pk=self.phrase.pk).exists())
         self.assertTrue(ThemeVocabularyProgress.objects.filter(phrase=self.phrase).exists())
@@ -869,7 +864,7 @@ class VocabularyRetirementTests(TestCase):
         self.assertIn(self.phrase, active_phrases())
         self.assertIn(self.card, queue.scoped_cards({"kind": "vocab"}, user=self.user))
 
-    def test_part_wide_ee_scope_requires_active_ee_ownership(self):
+    def test_shared_phrase_with_written_owners_remains_available_only_in_oral_scope(self):
         self.phrase.tier = PhraseTier.SHARED
         self.phrase.save()
         self.phrase.source_prompts.add(
@@ -888,17 +883,20 @@ class VocabularyRetirementTests(TestCase):
         ee2_theme = factories.make_theme("active-ee2", task=ee2_task)
         ee2_response = factories.make_response(theme=ee2_theme)
         self.phrase.source_prompts.add(ee2_response.prompts.first())
-        self.assertIn(
+        self.assertNotIn(
             self.card,
             queue.scoped_cards({"part": "ee"}, user=self.user),
         )
 
-    def test_direct_theme_and_unrelated_ee_tasks(self):
+    def test_direct_theme_ownership_retires_ee2_and_ee3_but_not_oral(self):
         direct = factories.make_phrase(tier=PhraseTier.THEME, vocabulary_theme=self.theme)
         self.assertNotIn(direct, active_phrases())
         other = factories.make_task(self.task.part, "tache-2")
         active_theme = factories.make_theme("ee2-theme", task=other)
         direct.vocabulary_theme = active_theme
+        direct.save()
+        self.assertNotIn(direct, active_phrases())
+        direct.vocabulary_theme = self.other_theme
         direct.save()
         self.assertIn(direct, active_phrases())
 
@@ -976,11 +974,13 @@ class VocabularyRetirementTests(TestCase):
             before_log = ReviewLog.objects.filter(pk=log.pk).values().get()
             with self.subTest(scope=scope):
                 self.assertEqual(self.client.get(reverse("study:review_previous")).status_code, 404)
-                self.assertEqual(self.client.post(reverse("study:review_answer"), {
+                answer = self.client.post(reverse("study:review_answer"), {
                     "card_id": self.card.pk, "presentation_token": "old-shared-token",
                     "action": "correct",
-                }).status_code, 404)
-                self.assertEqual(self.client.post(reverse("study:review_undo")).status_code, 404)
+                })
+                self.assertEqual(answer.status_code, 409)
+                self.assertEqual(answer.json()["code"], "stale_presentation")
+                self.assertEqual(self.client.post(reverse("study:review_undo")).status_code, 409)
                 self.assertEqual(Card.objects.filter(pk=self.card.pk).values().get(), before_card)
                 self.assertEqual(ReviewSession.objects.filter(pk=session.pk).values().get(), before_session)
                 self.assertEqual(ReviewLog.objects.filter(pk=log.pk).values().get(), before_log)
@@ -1014,7 +1014,7 @@ class VocabularyRetirementTests(TestCase):
                 self.active_card.refresh_from_db()
                 self.assertTrue(self.active_card.needs_revisit)
 
-    def test_removed_bookmarks_and_saved_scopes_return_404(self):
+    def test_removed_bookmarks_return_404_and_global_review_discards_old_scope(self):
         for kind in ("phrase", "vocab", "theme_vocab"):
             url = reverse("study:task_review", args=["ee", "tache-3"])
             self.assertEqual(
@@ -1033,17 +1033,11 @@ class VocabularyRetirementTests(TestCase):
                 "scope": scope, "current_card": self.card, "presentation_token": "old-token",
             },
         )
-        self.assertEqual(
-            self.client.get(reverse("study:review")).status_code,
-            404,
-        )
-        self.assertEqual(
-            self.client.get(reverse("study:review_next")).status_code,
-            404,
-        )
+        self.assertEqual(self.client.get(reverse("study:review")).status_code, 200)
         session.refresh_from_db()
-        self.assertEqual(session.scope, scope)
-        self.assertEqual(session.current_card_id, self.card.pk)
+        self.assertEqual(session.scope, {"kind": "spine"})
+        self.assertIsNone(session.current_card_id)
+        self.assertEqual(session.presentation_token, "")
 
     def test_stale_mixed_review_post_cannot_grade_retired_card(self):
         ReviewSession.objects.create(

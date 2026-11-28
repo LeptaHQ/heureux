@@ -1,4 +1,4 @@
-"""Nested directory and optional, ungraded recall of reusable EE frames."""
+"""Nested directory and lessons for reusable EE writing frames."""
 
 import unicodedata
 from dataclasses import asdict
@@ -9,7 +9,8 @@ from django.shortcuts import redirect, render
 from django.urls import Resolver404, resolve, reverse
 from django.views.decorators.http import require_GET, require_POST
 
-from study.catalogue.loader import ee_writing_sujet_slug
+from study.catalogue.loader import EE_WRITING_TASKS, ee_writing_sujet_slug
+from study.db.querysets import published_writing_sujets
 from study.expression.ee.formulations.languages import formulation_language_for
 from study.expression.ee.formulations.vocabulary import formulation_vocabulary_for
 from study.expression.ee.formulations.catalogue import get_ee_formulations
@@ -20,47 +21,14 @@ from study.expression.ee.formulations.progress import (
     formulation_language_progress,
     formulation_progress_state,
 )
-from ..models import MemoryQuestionProgress, Prompt, WritingSujet
+from study.navigation.routing import FORMULATION_ROUTE_NAMES as ROUTES
+from ..models import MemoryQuestionProgress, Prompt
 from study.review.progress import progress_summary
 from .helpers import _route_task
 
 
-FILTER_KEYS = ("q", "status", "mode", "entry")
+FILTER_KEYS = ("q", "status")
 LEGACY_FILTER_KEYS = (*FILTER_KEYS, "category", "theme", "essential")
-ROUTES = {
-    1: {
-        "directory": "study:ee_tache_one_formulations",
-        "essentials": "study:ee_tache_one_formulation_essentials",
-        "function": "study:ee_tache_one_formulation_function",
-        "theme": "study:ee_tache_one_formulation_theme",
-        "search": "study:ee_tache_one_formulation_search",
-        "language": "study:ee_tache_one_formulation_language",
-        "language_progress": "study:ee_tache_one_formulation_language_progress",
-        "entry": "study:ee_tache_one_formulation_entry",
-        "progress": "study:ee_tache_one_formulation_progress",
-    },
-    3: {
-        "directory": "study:ee_formulations",
-        "essentials": "study:ee_formulation_essentials",
-        "function": "study:ee_formulation_function",
-        "theme": "study:ee_formulation_theme",
-        "search": "study:ee_formulation_search",
-        "language": "study:ee_formulation_language",
-        "language_progress": "study:ee_formulation_language_progress",
-        "entry": "study:ee_formulation_entry",
-        "progress": "study:ee_formulation_progress",
-    },
-}
-
-
-def _language_bank_for(category, *, tache):
-    if category is None:
-        return ()
-    if tache == 1 and category.kind == "theme":
-        return formulation_vocabulary_for(category.slug)
-    if tache == 3:
-        return formulation_language_for(category)
-    return ()
 LANGUAGE_ROLE_LABELS = {
     "vocabulary": "Vocabulaire courant",
     "reporting": "Présenter les documents",
@@ -72,6 +40,16 @@ LANGUAGE_ROLE_LABELS = {
     "solution": "Solutions",
     "mechanism": "Mécanismes d’argumentation",
 }
+
+
+def _language_bank_for(category, *, tache):
+    if category is None:
+        return ()
+    if tache in EE_WRITING_TASKS and category.kind == "theme":
+        return formulation_vocabulary_for(category.slug, tache=tache)
+    if tache == 3:
+        return formulation_language_for(category)
+    return ()
 
 
 def _fold(text):
@@ -87,8 +65,6 @@ def _filters(data, catalog, *, keys=FILTER_KEYS):
     values = {key: data.get(key, "").strip() for key in keys}
     choices = {
         "status": {"new", "active", "learned"},
-        "mode": {"table", "practice"},
-        "entry": {item.slug for item in catalog.entries},
         "category": {item.slug for item in catalog.categories},
         "theme": {item.slug for item in catalog.categories if item.kind == "theme"},
         "essential": {"1"},
@@ -153,20 +129,19 @@ def _selection(entries, categories, filters, learned, started):
 
 
 def _response_urls(task, source_keys, *, tache):
-    if tache == 1:
+    if tache in EE_WRITING_TASKS:
         slug_by_key = {
             source_key: ee_writing_sujet_slug(source_key)
             for source_key in source_keys
         }
         sources = {}
-        for sujet_id, slug in WritingSujet.objects.filter(
+        for sujet_id, slug in published_writing_sujets().filter(
             task=task,
             slug__in=slug_by_key.values(),
-            is_active=True,
         ).values_list("pk", "slug"):
             sources[slug] = reverse(
                 "study:writing_sujet_detail",
-                args=["ee", "tache-1", sujet_id],
+                args=["ee", task.slug, sujet_id],
             )
         return {
             source_key: sources.get(slug, "")
@@ -200,6 +175,14 @@ def _source_urls(task, entries, *, tache):
     }, tache=tache)
 
 
+SOURCE_LABELS = {
+    "body": "Réponse",
+    "reformulation": "Titre",
+    "position": "Partie 1",
+    "position_claire": "Partie 2",
+}
+
+
 def _entry_row(entry, categories, learned, started, sources, *, tache):
     return {
         "entry": entry,
@@ -211,19 +194,7 @@ def _entry_row(entry, categories, learned, started, sources, *, tache):
             {
                 "content": example,
                 "source_url": sources.get(example.source_key, ""),
-                "source_label": (
-                    "Réponse"
-                    if tache == 1
-                    else (
-                        "Titre"
-                        if example.source_field == "reformulation"
-                        else (
-                            "Partie 1"
-                            if example.source_field == "position"
-                            else "Partie 2"
-                        )
-                    )
-                ),
+                "source_label": SOURCE_LABELS[example.source_field],
             }
             for example in entry.examples
         ),
@@ -259,19 +230,7 @@ def _language_sections(
                     "text": example.text,
                     "sources": tuple(
                         {
-                            "label": (
-                                "Réponse"
-                                if tache == 1
-                                else (
-                                    "Titre"
-                                    if field == "reformulation"
-                                    else (
-                                        "Partie 1"
-                                        if field == "position"
-                                        else "Partie 2"
-                                    )
-                                )
-                            ),
+                            "label": SOURCE_LABELS[field],
                             "url": source_urls.get(source_key, ""),
                         }
                         for source_key, field in example.provenance
@@ -405,7 +364,8 @@ def formulations(request, tache=3):
                 "slug": "functions",
                 "title": "Fonctions d’écriture",
                 "description": (
-                    "Les formulations classées par étape de la réponse."
+                    "De l’objet du courriel ou du titre jusqu’au bilan et à la formule de fin."
+                    if tache == 2 else "Les formulations classées par étape de la réponse."
                 ),
                 "items": function_items,
                 "progress": _progress(
@@ -423,16 +383,20 @@ def formulations(request, tache=3):
             {
                 "slug": "themes",
                 "title": "Thèmes",
-                "description": (
-                    (
+                "description": {
+                    1: (
                         "Des formulations concrètes pour décrire, informer, "
                         "inviter, demander et conseiller selon chaque situation."
-                    )
-                    if tache == 1 else (
+                    ),
+                    2: (
+                        "Du vocabulaire et des formulations pour raconter une expérience, "
+                        "en faire le bilan et donner des conseils."
+                    ),
+                    3: (
                         "Des arguments, bénéfices, limites et solutions prêts "
                         "à adapter aux sujets fréquents."
                     )
-                ),
+                }[tache],
                 "items": theme_items,
                 "progress": _progress(
                     [
@@ -457,17 +421,21 @@ def _collection_definition(catalog, kind, slug):
         return {
             "title": "Les essentiels",
             "eyebrow": "Parcours recommandé",
-            "description": (
-                (
+            "description": {
+                1: (
                     "Les formulations indispensables pour ouvrir un message, "
                     "annoncer son objectif, donner des informations précises, "
                     "formuler une demande et conclure."
-                )
-                if catalog.tache == 1 else (
+                ),
+                2: (
+                    "Des formulations pour choisir un objet ou un titre, mettre les faits "
+                    "dans l’ordre, expliquer votre avis et terminer selon le destinataire."
+                ),
+                3: (
                     "Les formulations indispensables pour synthétiser, prendre "
                     "position, développer deux raisons et conclure."
-                )
-            ),
+                ),
+            }[catalog.tache],
             "entries": [entry for entry in catalog.entries if entry.essential],
             "category": None,
         }
@@ -491,11 +459,11 @@ def _collection_definition(catalog, kind, slug):
         "eyebrow": (
             "Essentiels · Fonction d’écriture"
             if kind == "function"
-            else (
-                "Thèmes · Messages à adapter"
-                if catalog.tache == 1
-                else "Thèmes · Arguments à adapter"
-            )
+            else {
+                1: "Thèmes · Messages à adapter",
+                2: "Thèmes · Récits et expériences",
+                3: "Thèmes · Arguments à adapter",
+            }[catalog.tache]
         ),
         "description": category.description,
         "entries": [
@@ -521,27 +489,13 @@ def formulation_collection(request, kind, slug="", tache=3):
     selected = _selection(
         definition["entries"], categories, filters, learned, started,
     )
-    practice = filters.get("mode") == "practice"
-    index = next(
-        (
-            i for i, entry in enumerate(selected)
-            if entry.slug == filters.get("entry")
-        ),
-        0,
-    )
-    visible = selected[index:index + 1] if practice else selected
-    sources = _source_urls(task, visible, tache=tache)
+    sources = _source_urls(task, selected, tache=tache)
     rows = [
         _entry_row(
             entry, categories, learned, started, sources, tache=tache,
         )
-        for entry in visible
+        for entry in selected
     ]
-    browse_filters = {
-        key: value for key, value in filters.items()
-        if key not in {"mode", "entry"}
-    }
-    base_url = collection_url(kind, slug, tache=tache)
     language_bank = _language_bank_for(
         definition["category"], tache=tache,
     )
@@ -563,35 +517,14 @@ def formulation_collection(request, kind, slug="", tache=3):
             else ("essentials" if kind == "essentials" else "overall")
         ),
         "result_count": len(selected),
-        "practice": practice,
-        "position": index + 1,
         "language_bank": language_bank,
-        "language_bank_label": (
-            "Verbes utiles" if definition["category"]
-            and definition["category"].slug == "synthese"
-            else "Vocabulaire utile"
-        ),
         "language_bank_title": (
             "Verbes utiles pour présenter les documents"
             if definition["category"]
             and definition["category"].slug == "synthese"
             else f"Vocabulaire utile : {definition['title']}"
         ),
-        "return_url": base_url,
-        "browse_url": collection_url(
-            kind, slug, browse_filters, tache=tache,
-        ),
-        "practice_url": collection_url(
-            kind, slug, {**browse_filters, "mode": "practice"}, tache=tache,
-        ),
-        "previous_url": collection_url(
-            kind, slug, {**filters, "entry": selected[index - 1].slug},
-            tache=tache,
-        ) if practice and index else "",
-        "next_url": collection_url(
-            kind, slug, {**filters, "entry": selected[index + 1].slug},
-            tache=tache,
-        ) if practice and index + 1 < len(selected) else "",
+        "return_url": collection_url(kind, slug, tache=tache),
     })
 
 
@@ -685,6 +618,7 @@ def formulation_language_reference(request, slug, tache=3):
         "tache": tache,
         "directory_url": reverse(ROUTES[tache]["directory"]),
         "category": category,
+        "with_usage": tache in EE_WRITING_TASKS,
         "language_bank": language_bank,
         "language_sections": _language_sections(
             language_bank,

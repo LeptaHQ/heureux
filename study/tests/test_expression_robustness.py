@@ -69,7 +69,16 @@ class ExpressionSearchVisibilityTests(TestCase):
         )
         phrase.english_cue = "Searchable vocabulary"
         phrase.save(update_fields=["english_cue"])
-        url = reverse("study:task_search", args=["ee", "tache-2"])
+        written = self.client.get(
+            reverse("study:task_search", args=["ee", "tache-2"]),
+            {"q": "Searchable vocabulary"},
+        )
+        self.assertEqual(written.context["phrase_result_count"], 0)
+        oral_task = factories.make_task(self.task.part, "tache-2")
+        oral_theme = factories.make_theme("oral-search", task=oral_task)
+        phrase.vocabulary_theme = oral_theme
+        phrase.save(update_fields=["vocabulary_theme"])
+        url = reverse("study:task_search", args=["eo", oral_task.slug])
         page = self.client.get(url, {"q": "Searchable vocabulary"})
         self.assertEqual(page.context["phrase_results"], [phrase])
         self.assertEqual(page.context["phrase_result_count"], 1)
@@ -79,8 +88,8 @@ class ExpressionSearchVisibilityTests(TestCase):
             {"q": "Searchable vocabulary"},
         )
         self.assertEqual(oral_page.context["phrase_result_count"], 0)
-        writing_theme.is_active = False
-        writing_theme.save(update_fields=["is_active"])
+        oral_theme.is_active = False
+        oral_theme.save(update_fields=["is_active"])
         archived_page = self.client.get(url, {"q": "Searchable vocabulary"})
         self.assertEqual(archived_page.context["phrase_result_count"], 0)
         self.assertEqual(archived_page.context["phrase_total"], 0)
@@ -288,7 +297,7 @@ class WritingLearningActivityTests(TestCase):
                         ["formulations"]
                         if not scope
                         or scope.get("part") == "ee"
-                        and scope.get("task") in {None, "tache-1", "tache-3"}
+                        and scope.get("task") in {None, "tache-1", "tache-2"}
                         else []
                     ),
                 )
@@ -298,6 +307,8 @@ class WritingLearningActivityTests(TestCase):
         for question_key in (
             "formulation:ee1:v1:opening",
             "formulation-language:ee1:v1:greetings:hello",
+            "formulation:ee2:v1:opening",
+            "formulation-language:ee2:v1:travail:training",
             "formulation:ee3:v1:stance",
             "formulation-language:ee3:v1:education:access",
             "legacy-memory",
@@ -320,24 +331,21 @@ class WritingLearningActivityTests(TestCase):
             for row in activity["breakdown"]
         }
         self.assertEqual(counts["memories"], 1)
-        self.assertEqual(counts["formulations"], 4)
+        self.assertEqual(counts["formulations"], 6)
 
-        activity = _learning_activity(
-            {"part": "ee", "task": "tache-1"},
-            self.user,
-            _stats_scope_cards(
-                {"part": "ee", "task": "tache-1"},
-                self.user,
-            ),
-            ReviewLog.objects.filter(user=self.user),
-            now,
-        )
-        counts = {
-            row["key"]: row["count"]
-            for row in activity["breakdown"]
-        }
-        self.assertEqual(counts["formulations"], 2)
-        self.assertNotIn("memories", counts)
+        for task in ("tache-1", "tache-2", "tache-3"):
+            with self.subTest(task=task):
+                scope = {"part": "ee", "task": task}
+                activity = _learning_activity(
+                    scope,
+                    self.user,
+                    _stats_scope_cards(scope, self.user),
+                    ReviewLog.objects.filter(user=self.user),
+                    now,
+                )
+                counts = {row["key"]: row["count"] for row in activity["breakdown"]}
+                self.assertEqual(counts["formulations"], 2)
+                self.assertNotIn("memories", counts)
 
     def test_batched_activity_keeps_local_days_and_exact_history_cutoff(self):
         now = datetime(2026, 3, 12, 0, 30, tzinfo=datetime_timezone.utc)

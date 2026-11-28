@@ -10,21 +10,19 @@ from pathlib import Path
 
 from study.catalogue.loader import (
     EE_TACHE_DIRS,
-    EE_TACHE_THREE_DIR,
-    load_ee_writing_categories,
+    EE_WRITING_TASKS,
     load_ee_subject_themes,
     parse_ee_tache_three_responses,
 )
+from study.catalogue.registry import EE2_PUBLISHED_THEME_SLUGS, ee_writing_categories
 
-FORMULATIONS_PATH = EE_TACHE_THREE_DIR / "formulations.json"
 FORMULATIONS_PATHS = {
-    1: EE_TACHE_DIRS[1] / "formulations.json",
-    3: FORMULATIONS_PATH,
+    tache: directory / "formulations.json"
+    for tache, directory in EE_TACHE_DIRS.items()
 }
 CONTENT_KEY_PREFIX = "formulation:ee3:v1:"
 CONTENT_KEY_PREFIXES = {
-    1: "formulation:ee1:v1:",
-    3: CONTENT_KEY_PREFIX,
+    tache: f"formulation:ee{tache}:v1:" for tache in FORMULATIONS_PATHS
 }
 FUNCTION_CATEGORIES = (
     "titres",
@@ -49,6 +47,17 @@ FUNCTION_CATEGORIES_BY_TACHE = {
         "demandes",
         "impressions",
         "problemes-reclamations",
+        "conclusions",
+    ),
+    2: (
+        "objet-titre",
+        "ouvertures",
+        "mise-en-contexte",
+        "recit",
+        "descriptions-impressions",
+        "bilan-justification",
+        "conseils",
+        "reclamations",
         "conclusions",
     ),
     3: FUNCTION_CATEGORIES,
@@ -103,7 +112,7 @@ class FormulationEntry:
                         english=self.example_english,
                         source_key=self.source_key,
                         source_field=(
-                            "body" if self.tache == 1 else "position_claire"
+                            "body" if self.tache in EE_WRITING_TASKS else "position_claire"
                         ),
                     ),
                 ),
@@ -172,20 +181,27 @@ def _unique_json_object(pairs: list[tuple[str, object]]) -> dict:
     return result
 
 
-def _source_responses(tache: int):
+def source_themes(tache: int):
+    themes, mapping = load_ee_subject_themes(tache)
+    if tache == 2:
+        themes = tuple(theme for theme in themes if theme.slug in EE2_PUBLISHED_THEME_SLUGS)
+    return themes, mapping
+
+
+def source_responses(tache: int):
     if tache == 3:
         return {
             response.content_key: response
             for response in parse_ee_tache_three_responses()
         }
-    if tache == 1:
+    if tache in EE_WRITING_TASKS:
         return {
             sujet.source_key: sujet.versions[0]
-            for category in load_ee_writing_categories(1)
+            for category in ee_writing_categories(tache)
             for sujet in category.sujets
             if sujet.versions
         }
-    raise ValueError("Formulations only support EE Tâches 1 and 3")
+    raise ValueError(f"Unknown EE formulation task: {tache}")
 
 
 def load_ee_formulations(
@@ -200,7 +216,7 @@ def load_ee_formulations(
     normalization alone.
     """
     if tache not in FORMULATIONS_PATHS:
-        raise ValueError("Formulations only support EE Tâches 1 and 3")
+        raise ValueError(f"Unknown EE formulation task: {tache}")
     path = FORMULATIONS_PATHS[tache] if path is None else path
     payload = json.loads(
         path.read_text(encoding="utf-8"), object_pairs_hook=_unique_json_object
@@ -216,9 +232,9 @@ def load_ee_formulations(
         if not isinstance(payload[name], list) or not payload[name]:
             raise ValueError(f"{name}: expected a non-empty list")
 
-    themes, theme_by_key = load_ee_subject_themes(tache)
+    themes, theme_by_key = source_themes(tache)
     theme_slugs = {theme.slug for theme in themes}
-    responses = _source_responses(tache)
+    responses = source_responses(tache)
     count = payload["source_response_count"]
     if type(count) is not int or count != len(responses):
         raise ValueError("source_response_count must match the effective corpus")
@@ -317,7 +333,7 @@ def load_ee_formulations(
                 )
             source_field = example_row["source_field"]
             allowed_source_fields = (
-                ("body",) if tache == 1 else EXAMPLE_SOURCE_FIELDS
+                ("body",) if tache in EE_WRITING_TASKS else EXAMPLE_SOURCE_FIELDS
             )
             if source_field not in allowed_source_fields:
                 raise ValueError(
@@ -377,7 +393,7 @@ def load_ee_formulations(
     )
 
 
-@lru_cache(maxsize=2)
+@lru_cache(maxsize=len(FORMULATIONS_PATHS))
 def _get_ee_formulations(tache: int) -> FormulationCatalog:
     if tache == 3:
         # Keep the historical no-argument loader call observable to callers

@@ -27,7 +27,7 @@ class QueueCountsTests(TestCase):
         self.now = timezone.now()
 
     def _active_vocabulary_response(self):
-        task = make_task(part=make_part("ee"), slug="tache-2")
+        task = make_task(part=make_part("eo"), slug="tache-2")
         return make_spine_card(theme=make_theme(task=task)).response
 
     def test_all_new_cards_are_available(self):
@@ -87,17 +87,18 @@ class QueueCountsTests(TestCase):
         self.assertEqual(counts["new_total"], 1)
 
     def test_task_scope_includes_responses_and_linked_phrases(self):
-        task = make_task(part=make_part("ee"), slug="tache-2")
+        part = make_part("eo")
+        task = make_task(part=part, slug="tache-2")
         theme = make_theme(slug="culture", task=task)
         response_card = make_spine_card(theme=theme)
         phrase = make_phrase()
         phrase.source_prompts.add(response_card.response.prompts.first())
         phrase_card = make_phrase_card(phrase=phrase)
 
-        other_task = make_task(part=make_part("ee"), slug="tache-1")
+        other_task = make_task(part=part, slug="tache-1")
         make_spine_card(theme=make_theme(slug="economie", task=other_task))
 
-        scope = {"part": "ee", "task": "tache-2"}
+        scope = {"part": "eo", "task": "tache-2"}
         ids = set(q.scoped_cards(scope).values_list("id", flat=True))
         self.assertEqual(ids, {response_card.id, phrase_card.id})
 
@@ -315,58 +316,25 @@ class QueueCountsTests(TestCase):
             .exists()
         )
 
-    def test_active_written_theme_vocabulary_uses_direct_theme_in_lots_of_five(self):
+    def test_retired_written_theme_vocabulary_stays_out_of_all_queues(self):
         task = make_task(part=make_part("ee"), slug="tache-2")
         theme = make_theme(slug="ee-tache-2-sorties", task=task)
-        cards = [
-            make_phrase_card(
-                phrase=make_phrase(
-                    tier=PhraseTier.THEME,
-                    lot_order=lot_order,
-                    vocabulary_theme=theme,
-                )
-            )
-            for lot_order in range(1, 7)
-        ]
-        scope = {
-            "kind": "theme_vocab",
-            "part": "ee",
-            "task": "tache-2",
-            "theme": theme.slug,
-            "batch": "1",
-        }
-
-        self.assertEqual(q.batch_size(scope), 5)
-        self.assertEqual(
-            set(q.scoped_cards(scope).values_list("pk", flat=True)),
-            {card.pk for card in cards[:5]},
+        card = make_phrase_card(
+            phrase=make_phrase(tier=PhraseTier.THEME, vocabulary_theme=theme),
+            needs_revisit=True,
+            revisit_added_at=timezone.now(),
+            state=CardState.REVIEW,
+            last_rating=Rating.AGAIN,
         )
-        cards[0].needs_revisit = True
-        cards[0].revisit_added_at = timezone.now()
-        cards[0].state = CardState.REVIEW
-        cards[0].last_rating = Rating.AGAIN
-        cards[0].save(
-            update_fields=[
-                "needs_revisit",
-                "revisit_added_at",
-                "state",
-                "last_rating",
-            ]
-        )
-        base_scope = {
-            "part": "ee",
-            "task": "tache-2",
-        }
-        self.assertTrue(
-            q.scoped_cards(
-                {**base_scope, "kind": "revisit"}
-            ).filter(pk=cards[0].pk).exists()
-        )
-        self.assertTrue(
-            q.scoped_cards(
-                {**base_scope, "kind": "weak"}
-            ).filter(pk=cards[0].pk).exists()
-        )
+        written = {"part": "ee", "task": "tache-2"}
+        for scope in (
+            {},
+            {**written, "kind": "theme_vocab", "theme": theme.slug, "batch": "1"},
+            {**written, "kind": "revisit"},
+            {**written, "kind": "weak"},
+        ):
+            with self.subTest(scope=scope):
+                self.assertFalse(q.scoped_cards(scope, user=card.user).filter(pk=card.pk).exists())
 
     def test_comprehension_vocabulary_only_enters_its_test_deck(self):
         first_test = make_comprehension_test(number=1, question_count=1)

@@ -10,12 +10,14 @@ from django.utils import timezone
 from study.catalogue import loader as content
 from study.accounts.services import provision_user_study_data
 from study.expression.ee.formulations.catalogue import get_ee_formulations
+from study.expression.ee.formulations.progress import formulation_language_content_key
 from study.management.commands.import_content import Command
 from study.models import (
     Annotation,
     AnnotationKind,
     CardState,
     CardType,
+    MemoryQuestionProgress,
     PersonalResponse,
     PersonalWritingResponse,
     Phrase,
@@ -999,19 +1001,19 @@ class EeWritingPageTests(TestCase):
                 self.assertEqual(response.context["category_count"], themes)
                 self.assertEqual(response.context["sujet_count"], publications)
                 self.assertEqual(response.context["distinct_count"], distinct)
+                self.assertEqual(
+                    response.context["formulation_count"],
+                    len(get_ee_formulations(tache).entries),
+                )
+                self.assertContains(response, "data-task-choice", count=2)
+                self.assertNotContains(response, 'data-task-choice="vocabulary"')
                 if tache == 1:
-                    self.assertEqual(
-                        response.context["formulation_count"],
-                        len(get_ee_formulations(1).entries),
-                    )
                     self.assertNotIn(
                         "theme_vocabulary",
                         response.context,
                     )
-                    self.assertContains(response, "data-task-choice", count=2)
                     self.assertContains(response, "AI Practice Prompt")
                 else:
-                    self.assertNotContains(response, 'data-task-choice="vocabulary"')
                     self.assertNotContains(response, "AI Practice Prompt")
                     self.assertNotContains(response, "memory-overview-hero__metrics")
 
@@ -1113,6 +1115,102 @@ class EeWritingPageTests(TestCase):
             HTTP_X_REQUESTED_WITH="fetch",
         )
         self.assertEqual(self.client.get(browse, filters).context["directory_selection"]["rows"], [])
+
+    def test_tache_two_formulations_use_only_published_models(self):
+        task = self.tasks[2]
+        directory = self.client.get(reverse("study:ee_tache_two_formulations"))
+        self.assertContains(directory, "Fonctions d’écriture")
+        self.assertContains(directory, "Thèmes")
+        self.assertContains(directory, "Vocabulaire utile", count=3)
+        self.assertNotContains(directory, ">Vocabulaire</a>")
+        functions, themes = directory.context["tables"]
+        self.assertEqual(functions["items"][0]["category"].slug, "objet-titre")
+        self.assertEqual(
+            [theme["category"].slug for theme in themes["items"]],
+            list(_PUBLISHED_EE2_THEMES),
+        )
+        source_urls = set()
+        for theme in themes["items"]:
+            with self.subTest(theme=theme["category"].slug):
+                page = self.client.get(theme["reference_url"])
+                self.assertContains(page, "Emploi utile")
+                self.assertContains(page, "data-formulation-language-row", count=6)
+                source_urls.update(
+                    source["url"]
+                    for row in page.context["language_sections"][0]["items"]
+                    for example in row["examples"]
+                    for source in example["sources"]
+                )
+        titles = self.client.get(functions["items"][0]["url"])
+        self.assertContains(titles, "Objet : Retour sur notre journée de formation")
+        self.assertContains(titles, "Objet : Ma première semaine dans mon nouveau poste")
+        self.assertContains(titles, "Mes vacances au Ghana")
+        lessons = self.client.get(reverse("study:ee_tache_two_formulation_search"))
+        source_urls.update(
+            example["source_url"]
+            for row in lessons.context["rows"]
+            for example in row["examples"]
+        )
+        self.assertEqual(len(source_urls), 21)
+        for url in sorted(source_urls):
+            with self.subTest(url=url):
+                self.assertTrue(url)
+                source = self.client.get(url)
+                self.assertEqual(source.status_code, 200)
+                self.assertEqual(source.context["task"], task)
+                self.assertIn(source.context["sujet"].category, _PUBLISHED_EE2_THEMES)
+        hidden_theme = task.writing_sujets.get(slug="janvier-combinaison-2").category
+        self.assertEqual(self.client.get(reverse(
+            "study:ee_tache_two_formulation_language", args=[hidden_theme],
+        )).status_code, 404)
+
+    def test_tache_two_annotations_and_learning_keep_private_task_progress(self):
+        entry = get_ee_formulations(2).entries[0]
+        url = reverse("study:ee_tache_two_formulation_entry", args=[entry.slug])
+        note = self.client.post(
+            reverse("study:annotation_create"),
+            {
+                "kind": AnnotationKind.NOTE,
+                "quote": entry.french,
+                "body": "À réutiliser.",
+                "source_path": url,
+                "source_key": entry.content_key,
+                "source_title": entry.label,
+                "task_id": self.tasks[2].pk,
+                "start_offset": 0,
+                "end_offset": len(entry.french),
+            },
+            HTTP_X_REQUESTED_WITH="fetch",
+        )
+        self.assertEqual(note.status_code, 201)
+        self.assertEqual(note.json()["formulation_progress"]["status"], "active")
+        detail = self.client.get(url)
+        self.assertEqual(detail.context["row"]["status"], "active")
+        self.assertRedirects(
+            self.client.post(detail.context["row"]["progress_url"], {"completed": "1", "next": url}),
+            url + f"#formulation-{entry.slug}",
+        )
+
+        vocabulary_url = reverse("study:ee_tache_two_formulation_language", args=["travail"])
+        language = self.client.get(vocabulary_url).context["language_sections"][0]["items"][0]
+        learned = self.client.post(
+            language["progress_url"], {"completed": "1"}, HTTP_X_REQUESTED_WITH="fetch",
+        )
+        self.assertEqual(learned.json()["progress"]["completed"], 1)
+        self.assertCountEqual(
+            MemoryQuestionProgress.objects.filter(user=self.user).values_list("question_key", flat=True),
+            [entry.content_key, formulation_language_content_key("travail", language["item"].french, tache=2)],
+        )
+        stats = self.client.get(reverse("study:task_stats", args=["ee", "tache-2"]))
+        self.assertContains(stats, reverse("study:ee_tache_two_formulations") + "?status=new")
+        self.assertEqual(
+            {row["key"]: row["count"] for row in stats.context["breakdown"]}["formulations"],
+            2,
+        )
+
+        self.client.force_login(factories.make_user("ee2-formulations-other"))
+        self.assertEqual(self.client.get(url).context["row"]["status"], "new")
+        self.assertEqual(self.client.get(vocabulary_url).context["language_progress"].completed, 0)
 
     def test_tache_one_themes_include_response_grounded_vocabulary(self):
         directory = self.client.get(
@@ -2116,4 +2214,4 @@ class EeWritingPageTests(TestCase):
         second = summaries[self.tasks[2].pk]["stats"]["progress"]
         self.assertEqual(first.completed, 1)
         self.assertEqual(first.total, 63 + len(get_ee_formulations(1).entries))
-        self.assertEqual(second.total, 39)
+        self.assertEqual(second.total, 39 + len(get_ee_formulations(2).entries))

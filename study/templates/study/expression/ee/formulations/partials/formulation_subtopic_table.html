@@ -21,7 +21,7 @@
       <tr class="t1-table__row subject-table-row formulation-subtopic-row formulation-subtopic-row--reference" data-formulation-reference-row>
         <td class="t1-table__subject">
           <a class="subject-table-row-link" href="{{ item.reference_url }}" target="_blank" rel="noopener noreferrer">{{ item.reference_label }}</a>
-          <span class="t1-table__subject-date">{% if tache == 1 %}{{ item.reference_count }} entrées de vocabulaire{% else %}{{ item.reference_count }} expression{{ item.reference_count|pluralize }} à réutiliser{% endif %}</span>
+          <span class="t1-table__subject-date">{% if tache == 1 or tache == 2 %}{{ item.reference_count }} entrées de vocabulaire{% else %}{{ item.reference_count }} expression{{ item.reference_count|pluralize }} à réutiliser{% endif %}</span>
         </td>
         <td class="t1-table__versions">Référence</td>
         <td class="t1-table__progress-cell">

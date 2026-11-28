@@ -14,6 +14,9 @@ def subject_display_category(prompt):
     return catalogue.eo_tache_three_taxonomy().by_source.get(prompt.content_key)
 
 
+register.simple_tag(routing.formulation_directory_url)
+
+
 @register.simple_tag(takes_context=True)
 def subject_link(context, url):
     return routing.subject_selection_url(url, context.get("request"))

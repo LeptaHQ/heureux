@@ -331,9 +331,7 @@
 .formulation-teaching blockquote { margin: .25rem 0; padding-left: 1rem; border-left: 3px solid var(--border); }
 .formulation-learned { margin-top: 1rem; }
 .formulation-learned .btn { white-space: normal; text-align: left; }
-.formulation-native-navigation { display: flex; justify-content: space-between; gap: .5rem; margin-top: 1rem; }
 .formulations-page [hidden] { display: none !important; }
-.formulations-page [data-flashcard-card] { touch-action: pan-y; }
 @media (max-width: 600px) {
   .formulation-row { padding: 1rem; }
   .formulation-directory-section__head {

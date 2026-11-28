@@ -15,6 +15,21 @@ TACHE_TWO_PROMPT_KEY = re.compile(
     r"^tache2:(?P<month>[a-z0-9-]+):batch-(?P<batch>\d+):"
     r"subject-(?P<subject>\d+)$"
 )
+FORMULATION_ROUTE_NAMES = {
+    tache: {
+        "directory": f"study:{prefix}_formulations",
+        **{
+            kind: f"study:{prefix}_formulation_{kind}"
+            for kind in (
+                "essentials", "function", "theme", "search", "language",
+                "language_progress", "entry", "progress",
+            )
+        },
+    }
+    for tache, prefix in (
+        (1, "ee_tache_one"), (2, "ee_tache_two"), (3, "ee"),
+    )
+}
 
 # Slug -> mode is static reference data, but review_url is called once per
 # rendered deck link, which turned a single page into dozens of identical
@@ -40,6 +55,12 @@ def _test_mode(slug: str) -> str:
 
 def _expression_task_args(task) -> list[str]:
     return [task.part.slug, task.slug]
+
+
+def formulation_directory_url(part_slug, task_slug):
+    if part_slug == "ee" and task_slug in ("tache-1", "tache-2", "tache-3"):
+        return reverse(FORMULATION_ROUTE_NAMES[int(task_slug[-1])]["directory"])
+    return ""
 
 
 def subject_selection_url(url: str, request) -> str:

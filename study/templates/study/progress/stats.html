@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% load study_links %}
 {% block title %}Progression{% if task %} · {{ task.short_label }}{% elif part %} · {{ part.name }}{% endif %} · Heureux{% endblock %}
 
 {% block content %}
@@ -66,7 +67,8 @@
     </article>
   </section>
 
-  {% if part.slug != "ee" or task.slug == "tache-1" or task.slug == "tache-3" %}
+  {% formulation_directory_url part.slug task.slug as formulation_url %}
+  {% if part.slug != "ee" or formulation_url %}
   <section class="stats-section" aria-labelledby="stats-priority-title">
     <header class="stats-section__head">
       <div>
@@ -85,10 +87,8 @@
         </span>
         <span class="stats-action__arrow" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</span>
       </a>{% endif %}
-      {% if part.slug == "ee" and task.slug == "tache-3" %}
-      <a class="stats-action" href="{% url 'study:ee_formulations' %}?status=new"><span class="stats-action__copy"><small>Formulations</small><strong>Reproduire et adapter</strong><span>Voir les constructions à apprendre</span></span></a>
-      {% elif part.slug == "ee" and task.slug == "tache-1" %}
-      <a class="stats-action" href="{% url 'study:ee_tache_one_formulations' %}?status=new"><span class="stats-action__copy"><small>Formulations</small><strong>Reproduire et adapter</strong><span>Voir les constructions à apprendre</span></span></a>
+      {% if formulation_url %}
+      <a class="stats-action" href="{{ formulation_url }}?status=new"><span class="stats-action__copy"><small>Formulations</small><strong>Reproduire et adapter</strong><span>Voir les constructions à apprendre</span></span></a>
       {% elif part.slug != "ee" %}
       <a class="stats-action" href="{{ vocabulary_weak_url }}">
         <span class="stats-action__icon stats-action__icon--vocabulary" aria-hidden="true">

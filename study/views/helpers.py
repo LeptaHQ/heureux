@@ -1096,6 +1096,37 @@ def _counts_for_task(task, content_counts=None):
     return _task_content_counts([task])[task.pk]
 
 
+def _with_formulation_stats(subject_stats, formulation_state):
+    progress = combine_progress([subject_stats["progress"], formulation_state])
+    return {
+        **subject_stats,
+        "progress": progress,
+        "total": progress.total,
+        "completed": progress.completed,
+        "started_new": max(progress.started - progress.completed, 0),
+        "seen": progress.started,
+    }
+
+
+def _formulation_task_card_state(user, tache, subject_stats, summary):
+    catalog = get_ee_formulations(tache)
+    formulation_state = (summary or {}).get("formulation_progress")
+    if formulation_state is None:
+        _, formulation_state = formulation_progress(user, catalog)
+    stats = _with_formulation_stats(subject_stats, formulation_state)
+    return stats, {
+        "title": "Formulations",
+        "formulations": True,
+        "category_count": len(catalog.categories),
+        "question_count": len(catalog.entries),
+        "subject_count": subject_stats["total"],
+        "progress": stats["progress"],
+        "memory_progress": formulation_state,
+        "subject_progress": subject_stats["progress"],
+        "active_count": stats["started_new"],
+    }
+
+
 def _ee_writing_task_card(task, user, content_counts=None, summary=None):
     """Deck card for an EE writing task with shared explicit completion."""
     counts = _counts_for_task(task, content_counts)
@@ -1139,42 +1170,9 @@ def _ee_writing_task_card(task, user, content_counts=None, summary=None):
             "seen": started,
             "due": 0,
         }
-    response_stats = stats
-    question_bank = None
-    if is_tache_one:
-        catalog = get_ee_formulations(1)
-        formulation_state = (summary or {}).get("formulation_progress")
-        if formulation_state is None:
-            _, formulation_state = formulation_progress(
-                user, catalog, tache=1,
-            )
-        combined = combine_progress([
-            response_stats["progress"],
-            formulation_state,
-        ])
-        stats = {
-            **response_stats,
-            "progress": combined,
-            "total": combined.total,
-            "completed": combined.completed,
-            "started_new": max(
-                combined.started - combined.completed, 0,
-            ),
-            "seen": combined.started,
-        }
-        question_bank = {
-            "title": "Formulations",
-            "formulations": True,
-            "category_count": len(catalog.categories),
-            "question_count": len(catalog.entries),
-            "subject_count": response_stats["total"],
-            "progress": combined,
-            "memory_progress": formulation_state,
-            "subject_progress": response_stats["progress"],
-            "active_count": max(
-                combined.started - combined.completed, 0,
-            ),
-        }
+    stats, question_bank = _formulation_task_card_state(
+        user, 1 if is_tache_one else 2, stats, summary,
+    )
     return {
         "task": task,
         "stats": stats,
@@ -1423,32 +1421,8 @@ def _task_card(
         subject_vocabulary_count = 0
         subject_vocabulary_prompt_count = 0
     if task.available and with_stats and task_key == content_module.EE_TACHE_THREE_TASK:
-        catalog = get_ee_formulations()
-        formulation_state = (summary or {}).get("formulation_progress")
-        if formulation_state is None:
-            _, formulation_state = formulation_progress(user, catalog)
-        subject_summary = (summary or {}).get("subject_stats", response_stats)
-        total_progress = combine_progress([subject_summary["progress"], formulation_state])
-        response_stats = subject_summary
-        stats = {
-            **subject_summary,
-            "progress": total_progress,
-            "total": total_progress.total,
-            "completed": total_progress.completed,
-            "seen": total_progress.started,
-            "started_new": max(total_progress.started - total_progress.completed, 0),
-        }
-        question_bank = {
-            "title": "Formulations",
-            "formulations": True,
-            "category_count": len(catalog.categories),
-            "question_count": len(catalog.entries),
-            "subject_count": subject_summary["total"],
-            "progress": total_progress,
-            "memory_progress": formulation_state,
-            "subject_progress": subject_summary["progress"],
-            "active_count": max(total_progress.started - total_progress.completed, 0),
-        }
+        response_stats = (summary or {}).get("subject_stats", response_stats)
+        stats, question_bank = _formulation_task_card_state(user, 3, response_stats, summary)
         phrase_count = functional_phrase_count = subject_vocabulary_count = 0
         subject_vocabulary_prompt_count = 0
     return {
@@ -1615,7 +1589,7 @@ def expression_task_summaries(now, user, tasks, content_counts=None):
 
     ``tasks`` should come from a part prefetch so ``task.part`` is already
     loaded. ``content_counts`` is an optional :func:`_task_content_counts`
-    mapping; when the caller already has one, the EE Tâche 1 sujet ids come
+    mapping; when the caller already has one, the EE Tâche 1/2 sujet ids come
     from it instead of a second lookup. Returns
     ``{task_id: {"prompt_count": int, "stats": dict | None}}`` with an entry
     for every task, unavailable ones reading as an empty card.
@@ -1632,8 +1606,7 @@ def expression_task_summaries(now, user, tasks, content_counts=None):
     subject_task_ids = []
     question_bank_task_id = None
     direct_question_bank_tasks = []
-    ee_tache_one_task_id = None
-    ee_tache_three_task_id = None
+    ee_task_ids_by_tache = {}
     for task in available:
         task_key = (task.part.slug, task.slug)
         if task_key in {
@@ -1641,8 +1614,8 @@ def expression_task_summaries(now, user, tasks, content_counts=None):
             content_module.EE_TACHE_TWO_TASK,
         }:
             writing_task_ids.append(task.pk)
-            if task_key == content_module.EE_TACHE_ONE_TASK:
-                ee_tache_one_task_id = task.pk
+            tache = 1 if task_key == content_module.EE_TACHE_ONE_TASK else 2
+            ee_task_ids_by_tache[tache] = task.pk
             continue
         if task_key == content_module.EO_TACHE_ONE_TASK:
             direct_question_bank_tasks.append(task)
@@ -1651,7 +1624,9 @@ def expression_task_summaries(now, user, tasks, content_counts=None):
         if task_key == content_module.QUESTION_BANK_TASK:
             question_bank_task_id = task.pk
         elif task_key == content_module.EE_TACHE_THREE_TASK:
-            ee_tache_three_task_id = task.pk
+            ee_task_ids_by_tache[3] = task.pk
+    ee_tache_one_task_id = ee_task_ids_by_tache.get(1)
+    ee_tache_three_task_id = ee_task_ids_by_tache.get(3)
 
     response_ids_by_task = {task_id: set() for task_id in subject_task_ids}
     response_id_by_content_key = {}
@@ -1735,11 +1710,7 @@ def expression_task_summaries(now, user, tasks, content_counts=None):
         stats["due"] = due_by_task.get(task_id, 0)
         summaries[task_id]["stats"] = stats
 
-    formulation_catalogs = {}
-    if ee_tache_three_task_id is not None:
-        formulation_catalogs[3] = get_ee_formulations()
-    if ee_tache_one_task_id is not None:
-        formulation_catalogs[1] = get_ee_formulations(1)
+    formulation_catalogs = [get_ee_formulations(tache) for tache in ee_task_ids_by_tache]
     memories_by_task = {
         task.pk: catalogue.task_memoires(task.part.slug, task.slug)
         for task in direct_question_bank_tasks
@@ -1749,7 +1720,7 @@ def expression_task_summaries(now, user, tasks, content_counts=None):
         for memory in memories for key in memory.question_keys
     }
     formulation_keys = {
-        entry.content_key for catalog in formulation_catalogs.values()
+        entry.content_key for catalog in formulation_catalogs
         for entry in catalog.entries
     }
     learned_rows = list(MemoryQuestionProgress.objects.filter(
@@ -1759,24 +1730,9 @@ def expression_task_summaries(now, user, tasks, content_counts=None):
     ).values_list("question_key", "memory_number"))
     learned_keys = {key for key, _memory_number in learned_rows}
     formulation_states = formulation_progress_states(
-        user, formulation_catalogs.values(),
+        user, formulation_catalogs,
         learned_keys={key for key, memory_number in learned_rows if memory_number == 1},
     )
-
-    if ee_tache_three_task_id is not None:
-        formulation_state = formulation_states[3][2]
-        summary = summaries[ee_tache_three_task_id]
-        summary["subject_stats"] = summary["stats"]
-        summary["formulation_progress"] = formulation_state
-        combined = combine_progress([summary["stats"]["progress"], formulation_state])
-        summary["stats"] = {
-            **summary["stats"],
-            "progress": combined,
-            "total": combined.total,
-            "completed": combined.completed,
-            "started_new": max(combined.started - combined.completed, 0),
-            "seen": combined.started,
-        }
 
     _writing_task_summaries(
         summaries,
@@ -1788,25 +1744,12 @@ def expression_task_summaries(now, user, tasks, content_counts=None):
             if ee_tache_one_task_id is not None else ()
         ),
     )
-    if ee_tache_one_task_id is not None:
-        formulation_state = formulation_states[1][2]
-        summary = summaries[ee_tache_one_task_id]
+    for tache, task_id in ee_task_ids_by_tache.items():
+        formulation_state = formulation_states[tache][2]
+        summary = summaries[task_id]
         summary["subject_stats"] = summary["stats"]
         summary["formulation_progress"] = formulation_state
-        combined = combine_progress([
-            summary["subject_stats"]["progress"],
-            formulation_state,
-        ])
-        summary["stats"] = {
-            **summary["subject_stats"],
-            "progress": combined,
-            "total": combined.total,
-            "completed": combined.completed,
-            "started_new": max(
-                combined.started - combined.completed, 0,
-            ),
-            "seen": combined.started,
-        }
+        summary["stats"] = _with_formulation_stats(summary["subject_stats"], formulation_state)
     for task in direct_question_bank_tasks:
         memories = memories_by_task[task.pk]
         memory_states = _memory_progress(user, memories, learned_keys=learned_keys)

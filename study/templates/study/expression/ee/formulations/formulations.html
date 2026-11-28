@@ -48,41 +48,9 @@
   <section id="formulation-results" aria-labelledby="formulation-results-title">
     <div class="section-heading">
       <h2 id="formulation-results-title">{{ result_count }} formulation{{ result_count|pluralize }}</h2>
-      {% if rows %}
-        {% if practice %}<a class="btn" href="{{ browse_url }}#formulation-results">Retour à la liste</a>{% else %}<a class="btn" href="{{ practice_url }}#formulation-results">Pratiquer cette subdivision</a>{% endif %}
-      {% endif %}
     </div>
     <p class="muted">« Apprise » signifie : je peux reproduire cette construction et l’adapter. Ce n’est ni une note automatique ni une réponse complète à mémoriser.</p>
-    {% if practice and rows %}
-      <div data-formulation-practice data-previous-url="{{ previous_url }}#formulation-results" data-next-url="{{ next_url }}#formulation-results">
-        <p aria-live="polite">Formulation {{ position }} sur {{ result_count }}</p>
-        {% for row in rows %}
-          <article class="card formulation-row flashcard-deck__card is-status-{{ row.status }}" id="formulation-{{ row.entry.slug }}" data-flashcard-card data-formulation-row="{{ row.entry.slug }}" data-annotation-root data-annotation-source-key="{{ row.entry.content_key }}" tabindex="0">
-            <div data-flashcard-front>
-              <p class="eyebrow">{{ row.category.title }}</p>
-              <h3>{{ row.entry.label }}</h3>
-              <p>{{ row.entry.usage }}</p>
-              <p class="muted">Retrouvez la construction en français, puis adaptez-la : {{ row.entry.transfer_prompt }}</p>
-            </div>
-            <details data-formulation-answer>
-              <summary>Révéler la formulation et l’exemple</summary>
-              <div data-flashcard-back>
-                {% include "study/expression/ee/formulations/partials/formulation_content.html" %}
-              </div>
-            </details>
-          </article>
-          {% include "study/expression/ee/formulations/partials/formulation_learned.html" %}
-        {% endfor %}
-        <div data-formulation-controls hidden>
-          {% include "study/review/partials/flashcard_controls.html" %}
-          {% include "study/review/partials/flashcard_keyboard_hint.html" %}
-        </div>
-        <nav class="formulation-native-navigation" aria-label="Navigation des formulations" data-formulation-native-navigation>
-          {% if previous_url %}<a class="btn" href="{{ previous_url }}#formulation-results">Précédente</a>{% endif %}
-          {% if next_url %}<a class="btn" href="{{ next_url }}#formulation-results">Suivante</a>{% endif %}
-        </nav>
-      </div>
-    {% elif rows %}
+    {% if rows %}
       <div class="formulation-lesson-column">
           {% if language_bank %}
             <section class="card learn-content-section formulation-language-bank" id="formulation-language-bank" aria-labelledby="formulation-language-bank-title">
@@ -141,5 +109,4 @@
 {{ block.super }}
 <script src="{% static 'study/js/shared/prompt-copy.js' %}?v=3"></script>
 <script src="{% static 'study/js/expression/ee/formulations/formulation-progress.js' %}?v=2"></script>
-{% if practice %}<script src="{% static 'study/js/expression/ee/formulations/formulations.js' %}?v=1"></script>{% endif %}
 {% endblock %}

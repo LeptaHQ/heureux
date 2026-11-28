@@ -119,27 +119,28 @@ class FormulationBrowserTests(StaticLiveServerTestCase):
         page.goto(self.live_server_url + reverse(
             "study:ee_formulation_function", args=["affirmation"],
         ))
-        page.get_by_role("link", name="Pratiquer cette subdivision").click()
-        expect(page.locator("[data-flashcard-front]")).to_be_visible()
-        expect(page.locator("[data-flashcard-back]")).to_be_hidden()
-        page.locator("[data-flashcard-card]").focus()
-        page.keyboard.press("Space")
-        expect(page.locator("[data-flashcard-back]")).to_be_visible()
-        expect(page.locator("[data-flashcard-front]")).to_be_hidden()
+        expect(page.get_by_role("link", name="Pratiquer cette subdivision")).to_have_count(0)
+        lessons = page.locator(".formulation-list > li")
+        expect(lessons).to_have_count(2)
+        lesson = lessons.nth(1)
+        example = lesson.locator("blockquote")
+        expect(example).to_be_hidden()
+        lesson.locator("summary").press("Enter")
+        expect(example).to_have_text(self.catalog.entries[1].example)
+        french = lesson.locator('button[data-recall-column="french"]')
+        french.press("Space")
+        expect(french).to_have_attribute("aria-pressed", "true")
         self.assertTrue(page.evaluate(
             "document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1"
         ))
-        page.keyboard.press("ArrowRight")
-        expect(page.locator("[data-formulation-practice]")).to_contain_text("Formulation 2 sur 2")
-        expect(page.locator("[data-flashcard-front]")).to_be_visible()
-        page.get_by_role("button", name="Je sais reproduire et adapter", exact=False).click()
-        expect(page.get_by_role("button", name="Remettre à apprendre", exact=False)).to_be_visible()
+        lesson.get_by_role("button", name="Je sais reproduire et adapter", exact=False).click()
+        expect(lesson.get_by_role("button", name="Remettre à apprendre", exact=False)).to_be_visible()
         self.assertTrue(MemoryQuestionProgress.objects.filter(
             user=self.user, question_key=self.catalog.entries[1].content_key,
         ).exists())
         self.assertEqual(errors, [])
 
-    def test_no_javascript_filters_disclosure_progress_and_next(self):
+    def test_no_javascript_filters_disclosure_and_progress(self):
         page = self.context(javascript=False).new_page()
         page.goto(
             self.live_server_url
@@ -148,15 +149,15 @@ class FormulationBrowserTests(StaticLiveServerTestCase):
         page.get_by_role("searchbox", name="Rechercher").fill("PREVENTION")
         page.get_by_role("button", name="Rechercher", exact=True).click()
         expect(page.locator("#formulation-results-title")).to_have_text("2 formulations")
-        page.get_by_role("link", name="Pratiquer cette subdivision").click()
-        expect(page.locator("[data-flashcard-back]")).to_be_hidden()
-        page.get_by_text("Révéler la formulation et l’exemple", exact=True).click()
-        expect(page.locator("[data-flashcard-back]")).to_be_visible()
-        page.get_by_role("button", name="Je sais reproduire et adapter", exact=False).click()
+        lessons = page.locator(".formulation-list > li")
+        first = lessons.first
+        expect(first.locator("blockquote")).to_be_hidden()
+        first.locator("summary").click()
+        expect(first.locator("blockquote")).to_be_visible()
+        first.get_by_role("button", name="Je sais reproduire et adapter", exact=False).click()
         self.assertIn("q=PREVENTION", page.url)
-        expect(page.get_by_role("button", name="Remettre à apprendre", exact=False)).to_be_visible()
-        page.get_by_role("link", name="Suivante", exact=True).click()
-        expect(page.locator("[data-formulation-practice]")).to_contain_text("Formulation 2 sur 2")
+        expect(first.get_by_role("button", name="Remettre à apprendre", exact=False)).to_be_visible()
+        expect(lessons.nth(1).get_by_role("button", name="Je sais reproduire et adapter", exact=False)).to_be_visible()
 
     def test_language_checkmark_updates_without_navigation_and_persists(self):
         page = self.context().new_page()

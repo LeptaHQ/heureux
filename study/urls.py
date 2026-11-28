@@ -1,6 +1,7 @@
 from django.urls import path, register_converter
 
 from . import views
+from .navigation.routing import FORMULATION_ROUTE_NAMES
 from .views import audio, course, eo2_live, eo2_practice, formulations, github_copilot, simulation, writing_simulation
 
 
@@ -52,6 +53,26 @@ def _writing_simulation_routes():
 register_converter(OverviewPartConverter, "overview_part")
 
 app_name = "study"
+
+
+def _formulation_routes():
+    for tache, names in FORMULATION_ROUTE_NAMES.items():
+        base = f"expression/ecrite/tache-{tache}/formulations/"
+        for suffix, view, kind in (
+            ("", formulations.formulations, "directory"),
+            ("recherche/", formulations.formulation_collection, "search"),
+            ("essentiels/", formulations.formulation_collection, "essentials"),
+            ("essentiels/<slug:slug>/", formulations.formulation_collection, "function"),
+            ("themes/<slug:slug>/", formulations.formulation_collection, "theme"),
+            ("langue/<slug:slug>/", formulations.formulation_language_reference, "language"),
+            ("langue/<slug:slug>/<slug:item_id>/progression/", formulations.formulation_language_learned, "language_progress"),
+            ("fiches/<slug:slug>/", formulations.formulation_entry, "entry"),
+            ("progression/<slug:slug>/", formulations.formulation_learned, "progress"),
+        ):
+            kwargs = {"tache": tache}
+            if view is formulations.formulation_collection:
+                kwargs["kind"] = kind
+            yield path(base + suffix, view, kwargs, name=names[kind].removeprefix("study:"))
 
 
 def _studio_routes(base, publication, task_slug, name):
@@ -409,109 +430,7 @@ urlpatterns = [
     path("revision/annuler/", views.review_undo, name="review_undo"),
     path("revision/a-revoir/", views.revisit_list, name="revisit_list"),
     # Expression écrite (EE) and expression orale (EO)
-    path(
-        "expression/ecrite/tache-1/formulations/",
-        formulations.formulations,
-        {"tache": 1},
-        name="ee_tache_one_formulations",
-    ),
-    path(
-        "expression/ecrite/tache-1/formulations/recherche/",
-        formulations.formulation_collection,
-        {"kind": "search", "tache": 1},
-        name="ee_tache_one_formulation_search",
-    ),
-    path(
-        "expression/ecrite/tache-1/formulations/essentiels/",
-        formulations.formulation_collection,
-        {"kind": "essentials", "tache": 1},
-        name="ee_tache_one_formulation_essentials",
-    ),
-    path(
-        "expression/ecrite/tache-1/formulations/essentiels/<slug:slug>/",
-        formulations.formulation_collection,
-        {"kind": "function", "tache": 1},
-        name="ee_tache_one_formulation_function",
-    ),
-    path(
-        "expression/ecrite/tache-1/formulations/themes/<slug:slug>/",
-        formulations.formulation_collection,
-        {"kind": "theme", "tache": 1},
-        name="ee_tache_one_formulation_theme",
-    ),
-    path(
-        "expression/ecrite/tache-1/formulations/langue/<slug:slug>/",
-        formulations.formulation_language_reference,
-        {"tache": 1},
-        name="ee_tache_one_formulation_language",
-    ),
-    path(
-        "expression/ecrite/tache-1/formulations/langue/<slug:slug>/<slug:item_id>/progression/",
-        formulations.formulation_language_learned,
-        {"tache": 1},
-        name="ee_tache_one_formulation_language_progress",
-    ),
-    path(
-        "expression/ecrite/tache-1/formulations/fiches/<slug:slug>/",
-        formulations.formulation_entry,
-        {"tache": 1},
-        name="ee_tache_one_formulation_entry",
-    ),
-    path(
-        "expression/ecrite/tache-1/formulations/progression/<slug:slug>/",
-        formulations.formulation_learned,
-        {"tache": 1},
-        name="ee_tache_one_formulation_progress",
-    ),
-    path(
-        "expression/ecrite/tache-3/formulations/",
-        formulations.formulations,
-        name="ee_formulations",
-    ),
-    path(
-        "expression/ecrite/tache-3/formulations/recherche/",
-        formulations.formulation_collection,
-        {"kind": "search"},
-        name="ee_formulation_search",
-    ),
-    path(
-        "expression/ecrite/tache-3/formulations/essentiels/",
-        formulations.formulation_collection,
-        {"kind": "essentials"},
-        name="ee_formulation_essentials",
-    ),
-    path(
-        "expression/ecrite/tache-3/formulations/essentiels/<slug:slug>/",
-        formulations.formulation_collection,
-        {"kind": "function"},
-        name="ee_formulation_function",
-    ),
-    path(
-        "expression/ecrite/tache-3/formulations/themes/<slug:slug>/",
-        formulations.formulation_collection,
-        {"kind": "theme"},
-        name="ee_formulation_theme",
-    ),
-    path(
-        "expression/ecrite/tache-3/formulations/langue/<slug:slug>/",
-        formulations.formulation_language_reference,
-        name="ee_formulation_language",
-    ),
-    path(
-        "expression/ecrite/tache-3/formulations/langue/<slug:slug>/<slug:item_id>/progression/",
-        formulations.formulation_language_learned,
-        name="ee_formulation_language_progress",
-    ),
-    path(
-        "expression/ecrite/tache-3/formulations/fiches/<slug:slug>/",
-        formulations.formulation_entry,
-        name="ee_formulation_entry",
-    ),
-    path(
-        "expression/ecrite/tache-3/formulations/progression/<slug:slug>/",
-        formulations.formulation_learned,
-        name="ee_formulation_progress",
-    ),
+    *_formulation_routes(),
     path(
         "expression/<expression_part:part_slug>/",
         views.part_detail,

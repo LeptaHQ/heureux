@@ -7,7 +7,7 @@ from django.test import SimpleTestCase
 
 from study.catalogue.loader import load_ee_subject_themes
 from study.expression.ee.formulations.vocabulary import (
-    VOCABULARY_PATH,
+    VOCABULARY_PATHS,
     get_ee_formulation_vocabulary,
     load_ee_formulation_vocabulary,
 )
@@ -17,7 +17,7 @@ class EeOneFormulationVocabularyTests(SimpleTestCase):
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
-        cls.payload = json.loads(VOCABULARY_PATH.read_text(encoding="utf-8"))
+        cls.payload = json.loads(VOCABULARY_PATHS[1].read_text(encoding="utf-8"))
 
     def _load(self, payload):
         with tempfile.TemporaryDirectory() as directory:
@@ -29,7 +29,7 @@ class EeOneFormulationVocabularyTests(SimpleTestCase):
             return load_ee_formulation_vocabulary(path)
 
     def test_catalog_covers_every_theme_with_usable_grounded_entries(self):
-        vocabulary = get_ee_formulation_vocabulary()
+        vocabulary = get_ee_formulation_vocabulary(1)
         expected = [
             theme.slug for theme in load_ee_subject_themes(1)[0]
         ]

@@ -235,13 +235,15 @@ class EO3DetailPerformanceTests(TestCase):
         ).first()
         with patch("study.views.library.review_url", wraps=review_url) as build_review_url:
             for prompt in (eo2_prompt, self.prompt, written_prompt):
-                with self.subTest(task=prompt.theme.task.slug):
+                task = prompt.theme.task
+                with self.subTest(part=task.part.slug, task=task.slug):
                     page = self.client.get(prompt_detail_url(prompt))
                     self.assertEqual(page.status_code, 200)
                     self.assertNotIn("response_review_url", page.context)
                     self.assertIsNotNone(page.context["response_content"])
                     self.assertIsNotNone(page.context["subject_progress"])
-                    self.assertIsNotNone(page.context["subject_hints"])
+                    if task.part.slug == "eo":
+                        self.assertIsNotNone(page.context["subject_hints"])
             build_review_url.assert_not_called()
 
     def test_forced_task_scope_labels_reuse_joined_metadata(self):

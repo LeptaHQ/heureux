@@ -571,6 +571,7 @@ class EeFormulationsContentTests(SimpleTestCase):
         icons = set(re.findall(r'id="icon-([a-z0-9-]+)"', sprite))
         for tache, catalog in (
             (1, load_ee_formulations(tache=1)),
+            (2, load_ee_formulations(tache=2)),
             (3, self.catalog),
         ):
             for category in catalog.categories:

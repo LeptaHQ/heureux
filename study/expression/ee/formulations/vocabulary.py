@@ -1,4 +1,4 @@
-"""Strict, response-grounded vocabulary references for EE Tâche 1 themes."""
+"""Strict, response-grounded vocabulary references for EE writing themes."""
 
 from __future__ import annotations
 
@@ -7,21 +7,28 @@ from functools import lru_cache
 from pathlib import Path
 from types import MappingProxyType
 
-from study.catalogue.loader import EE_TACHE_DIRS, load_ee_subject_themes, load_ee_writing_categories
+from study.catalogue.loader import EE_TACHE_DIRS, EE_WRITING_TASKS
 from study.expression.ee.formulations.languages import (
     FormulationLanguageExample,
     FormulationLanguageItem,
 )
-from study.expression.ee.formulations.catalogue import _slug, _text, _unique_json_object, _whitespace
+from study.expression.ee.formulations.catalogue import (
+    _slug, _text, _unique_json_object, _whitespace, source_responses, source_themes,
+)
 
 
-VOCABULARY_PATH = EE_TACHE_DIRS[1] / "formulation_vocabulary.json"
+VOCABULARY_PATHS = {
+    tache: EE_TACHE_DIRS[tache] / "formulation_vocabulary.json"
+    for tache in EE_WRITING_TASKS
+}
 
 
 def load_ee_formulation_vocabulary(
     path: Path | None = None,
+    *,
+    tache: int = 1,
 ) -> MappingProxyType:
-    path = VOCABULARY_PATH if path is None else path
+    path = VOCABULARY_PATHS[tache] if path is None else path
     payload = json.loads(
         path.read_text(encoding="utf-8"),
         object_pairs_hook=_unique_json_object,
@@ -29,18 +36,13 @@ def load_ee_formulation_vocabulary(
     if set(payload) != {"version", "themes"}:
         raise ValueError(f"{path}: expected version and themes")
     if type(payload["version"]) is not int or payload["version"] != 1:
-        raise ValueError("EE1 formulation vocabulary requires version 1")
+        raise ValueError(f"EE{tache} formulation vocabulary requires version 1")
     if not isinstance(payload["themes"], list) or not payload["themes"]:
         raise ValueError("themes: expected a non-empty list")
 
-    themes, source_theme_by_key = load_ee_subject_themes(1)
+    themes, source_theme_by_key = source_themes(tache)
     expected_theme_slugs = [theme.slug for theme in themes]
-    responses = {
-        sujet.source_key: sujet.versions[0]
-        for category in load_ee_writing_categories(1)
-        for sujet in category.sujets
-        if sujet.versions
-    }
+    responses = source_responses(tache)
     result = {}
     entry_slugs = set()
     terms = set()
@@ -54,7 +56,7 @@ def load_ee_formulation_vocabulary(
         if theme_index >= len(expected_theme_slugs) or (
             theme_slug != expected_theme_slugs[theme_index]
         ):
-            raise ValueError("Vocabulary themes must match the EE1 theme order")
+            raise ValueError(f"Vocabulary themes must match the EE{tache} theme order")
         raw_entries = raw_theme["entries"]
         if not isinstance(raw_entries, list) or not raw_entries:
             raise ValueError(f"{location}.entries: expected a non-empty list")
@@ -143,14 +145,14 @@ def load_ee_formulation_vocabulary(
             )
         result[theme_slug] = tuple(items)
     if list(result) != expected_theme_slugs:
-        raise ValueError("Vocabulary must cover every EE1 theme exactly once")
+        raise ValueError(f"Vocabulary must cover every EE{tache} theme exactly once")
     return MappingProxyType(result)
 
 
-@lru_cache(maxsize=1)
-def get_ee_formulation_vocabulary() -> MappingProxyType:
-    return load_ee_formulation_vocabulary()
+@lru_cache(maxsize=len(VOCABULARY_PATHS))
+def get_ee_formulation_vocabulary(tache: int) -> MappingProxyType:
+    return load_ee_formulation_vocabulary(tache=tache)
 
 
-def formulation_vocabulary_for(theme_slug: str):
-    return get_ee_formulation_vocabulary().get(theme_slug, ())
+def formulation_vocabulary_for(theme_slug: str, *, tache: int):
+    return get_ee_formulation_vocabulary(tache).get(theme_slug, ())

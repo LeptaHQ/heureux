@@ -127,7 +127,8 @@ one, and switching back opens the saved report without grading again.
 On reopening, the studio opens the last saved Copilot model or prefers the saved Groq
 report when available. Disconnecting GitHub leaves existing reports intact.
 Status checks back off to once every four seconds while a report is in progress.
-A stalled status read times out after eight seconds and can retry without
+A stalled status read times out after eight seconds, and failed reads keep retrying
+for about two minutes, long enough to ride out a server restart, without
 starting another evaluation. Reopening a ready report skips the status request.
 Reading an existing writing job or saved report via the status endpoint does not
 recheck GitHub connectivity. All writing providers use the same evidence checks.
@@ -135,8 +136,9 @@ The three criteria’s verified citations can also support the grade rationale.
 Non-Copilot transports can retry a temporary failure once within the
 three-minute deadline. Groq can also
 use its one retry to recover from a writing schema rejection in JSON mode.
-If the writing worker stops during a restart, the unfinished report becomes
-retryable once its 45-second lease expires. Heureux does not resend it automatically.
+When a writing worker shuts down cleanly during a restart, it hands the unfinished
+report back so it can be retried right away. If the worker is killed outright, the
+report becomes retryable once its 45-second lease expires. Heureux does not resend it automatically.
 The writing and oral grading prompts ask the model to interpret the exact
 consigne first: purpose, role, register, required content, and time cues.
 They ask it to judge tense and mood in context before grading the original.
@@ -362,7 +364,10 @@ can also use the one retry in JSON mode. The server queues oral grading in the
 database and immediately returns a status for the browser to check instead of
 holding a web request open. Reopening a session checks its pending job without
 resending the transcript. Queued work survives a restart and resumes when the
-service is awake. An expired non-Copilot job can be sent once more; a late result
+service is awake. A worker that shuts down cleanly hands its running job back
+straight away instead of holding it until the claim expires, and the browser keeps
+checking through gateway errors and stalled reads until its five-minute deadline.
+An expired non-Copilot job can be sent once more; a late result
 from the first worker cannot overwrite the recovered result. A Copilot job
 cannot switch GitHub accounts after queueing or run again after an expired
 claim without a new request.

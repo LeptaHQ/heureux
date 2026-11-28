@@ -8222,15 +8222,6 @@ a.qrow:focus-visible {
   font-size: 0.92rem;
 }
 @media (max-width: 640px) {
-  .prompt-nav { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-  .prompt-nav__position,
-  .prompt-nav__picker {
-    grid-column: 1 / -1;
-    grid-row: 1;
-    justify-self: center;
-  }
-  .prompt-nav__item { grid-row: 2; }
-  .prompt-nav__link { width: 100%; }
   .prompt-nav--subject {
     gap: 0.65rem;
   }

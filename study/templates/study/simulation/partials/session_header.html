@@ -25,11 +25,19 @@
         <button class="icon-button" type="button" title="Actualiser le bilan"{% if evaluation_refresh_inputs %} aria-describedby="lv-refresh-disclosure"{% endif %}>{% include "study/shared/partials/ui_icon.html" with name="reset" only %}</button>
       </div>
     {% endif %}
-    {% if session_markers %}
-      <div class="lv-heading-markers" role="group" aria-label="Progression du sujet" data-simulation-topic-markers>
-        {% include "study/simulation/partials/subject_retry_form.html" with status_url=session_markers.retry_url retry=session_markers.retry subject_label=session_debrief_prompt %}
-        {% if session_markers.completion_sujet %}
-          {% include "study/expression/ee/partials/writing_sujet_completion_form.html" with sujet=session_markers.completion_sujet completed=session_markers.completion_sujet.explicitly_completed subject_label=session_debrief_prompt part=task.part %}
+    {% if session_is_debrief %}
+      <div class="lv-heading-actions">
+        <a class="icon-button" href="{{ session_task_url }}" aria-label="Nouvelle simulation" title="Nouvelle simulation">{% include "study/shared/partials/ui_icon.html" with name="reset" only %}</a>
+        {% if subject_url %}
+          <a class="icon-button" href="{{ subject_url }}" aria-label="Étudier ce sujet" title="Étudier ce sujet">{% include "study/shared/partials/ui_icon.html" with name="book-open" only %}</a>
+        {% endif %}
+        {% if session_markers %}
+          <div class="lv-heading-markers" role="group" aria-label="Progression du sujet" data-simulation-topic-markers>
+            {% include "study/simulation/partials/subject_retry_form.html" with status_url=session_markers.retry_url retry=session_markers.retry subject_label=session_debrief_prompt %}
+            {% if session_markers.completion_sujet %}
+              {% include "study/expression/ee/partials/writing_sujet_completion_form.html" with sujet=session_markers.completion_sujet completed=session_markers.completion_sujet.explicitly_completed subject_label=session_debrief_prompt part=task.part %}
+            {% endif %}
+          </div>
         {% endif %}
       </div>
     {% endif %}

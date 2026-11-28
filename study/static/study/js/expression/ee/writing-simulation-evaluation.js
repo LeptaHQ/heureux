@@ -96,10 +96,10 @@
     text(copySource, proposal.length ? JSON.stringify(proposalParts.join("\n\n")) : "");
     const partial = report.proposalFromCorrections && (report.omittedSections?.includes("taskCompliance") ||
       report.taskCompliance.some((entry) => entry.status !== "Met"));
-    text(by("proposal-rewrite-title"), edit ? "Version personnalisée" :
+    text(by("proposal-rewrite-title"), edit ? "Version personnalisée (modifiée)" :
       partial ? "Version partielle" : report.proposalFromCorrections ? "Version corrigée" : "Version révisée");
     const rewriteNote = find("rewrite-note");
-    text(rewriteNote, edit ? "Vous avez modifié cette version. L’estimation porte toujours sur votre réponse originale." :
+    text(rewriteNote, edit ? "" :
       partial ? "Seules les corrections et reformulations vérifiées sont appliquées. Vérifiez les points signalés dans « Conformité à la tâche »." :
       report.proposalFromSuggestions ? "Corrections et reformulations appliquées. La réponse à la consigne peut rester incomplète." :
       report.proposalFromCorrections ? "Corrections appliquées. La réponse à la consigne peut rester incomplète." :
@@ -270,7 +270,8 @@
   };
 
   const statusReadError = "Impossible de lire l’état du bilan. Vous pouvez réessayer.";
-  const fetchStatus = async (provider, failures = 0) => {
+  const checkingStatus = "Vérification de l’état du bilan…";
+  const fetchStatus = async (provider, failures = 0, retryUntil = Date.now() + 120000) => {
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 8000);
     try {
@@ -291,9 +292,15 @@
       }
       apply(await response.json(), provider);
     } catch {
-      if (failures < 3) {
-        setStatus("Vérification de l’état du bilan…", true);
-        poll = setTimeout(() => fetchStatus(provider, failures + 1), 1500 * 2 ** failures);
+      if (!navigator.onLine) {
+        setStatus("Connexion interrompue. Vérification du bilan à la reconnexion…", true);
+        window.HeureuxWaitForConnection().then(() => fetchStatus(provider, failures));
+        return;
+      }
+      // Keep checking long enough for the server to come back from a restart.
+      if (Date.now() < retryUntil) {
+        setStatus(checkingStatus, true);
+        poll = setTimeout(() => fetchStatus(provider, failures + 1, retryUntil), Math.min(8000, 1500 * 2 ** failures));
         return;
       }
       setStatus(statusReadError);
@@ -309,8 +316,9 @@
     pollDelay = 1500;
     by("assessment").open = true;
     setStatus(updating ? "Actualisation du bilan…" : "Bilan en préparation…", true);
+    let response;
     try {
-      const response = await fetch(url, {
+      response = await fetch(url, {
         method: "POST",
         credentials: "same-origin",
         headers: { "X-CSRFToken": csrfToken(), "Content-Type": "application/json" },
@@ -323,6 +331,12 @@
       if (!response.ok) throw new Error();
       apply(await response.json(), provider);
     } catch {
+      // The server may have queued the evaluation even if its reply was lost.
+      if (!response || response.ok) {
+        setStatus(checkingStatus, true);
+        fetchStatus(provider);
+        return;
+      }
       setStatus("Le bilan est temporairement indisponible. Votre réponse reste disponible.");
       setButtonLabel("Réessayer");
     }

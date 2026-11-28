@@ -10,7 +10,9 @@ from __future__ import annotations
 import json
 import os
 import re
+import runpy
 from pathlib import Path
+from types import SimpleNamespace
 from unittest.mock import call, patch
 
 from django.conf import settings
@@ -155,6 +157,20 @@ class DeploymentCommandTests(SimpleTestCase):
 
     def test_render_health_check_path(self):
         self.assertEqual(self.service["healthCheckPath"], "/healthz")
+
+    def test_gunicorn_hands_back_bilans_only_from_a_booted_worker(self):
+        worker_exit = runpy.run_path(str(REPO_ROOT / "gunicorn.conf.py"))["worker_exit"]
+        with (
+            patch("study.simulation.oral_jobs.release") as oral,
+            patch("study.views.writing_simulation.release_evaluations") as writing,
+        ):
+            # The arbiter also runs this hook, for workers that never loaded Django.
+            worker_exit(None, SimpleNamespace(booted=False))
+            oral.assert_not_called()
+            writing.assert_not_called()
+            worker_exit(None, SimpleNamespace(booted=True))
+        oral.assert_called_once_with()
+        writing.assert_called_once_with()
 
     def test_render_pins_the_database_connection_lifetime(self):
         body = RENDER_YAML.read_text()

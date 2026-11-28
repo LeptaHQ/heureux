@@ -60,6 +60,8 @@ MAX_BODY_LENGTH = 20_000
 EVALUATION_STALE_AFTER = timedelta(minutes=5)
 EVALUATION_LEASE = timedelta(seconds=45)
 _EVALUATION_HEARTBEAT_SECONDS = 15
+_active_claims = {}
+_claims_lock = threading.Lock()
 _FINISHED_FIELDS = ("status", "submitted_at", "word_count")
 _DRAFT_CONFLICT = (
     "Un autre onglet a enregistré un brouillon plus récent. Votre texte est affiché ci-dessous, "
@@ -744,8 +746,6 @@ def _result_context(request, attempt, spec):
         "response_copy": "\n\n".join(part["text"] for part in response_parts if part["text"].strip()),
         "max_body_length": MAX_BODY_LENGTH,
         "documents": attempt.snapshot.get("documents", ()),
-        "debrief_back_url": reverse("study:simulation_track", args=["ee"]),
-        "debrief_back_label": "Retour à EE",
     })
     if can_assess and provider in _evaluation_reports(attempt):
         context["saved_evaluation"] = _evaluation_payload(attempt, spec, provider)
@@ -1034,6 +1034,8 @@ def run_evaluation(attempt_id, started_at, spec, provider=None, *, copilot_link_
     if provider:
         claim["evaluation__provider"] = provider
     finished = threading.Event()
+    with _claims_lock:
+        _active_claims[finished] = claim
     timings = {}
     log_context = None
     persisted_status = "not_saved"
@@ -1137,6 +1139,8 @@ def run_evaluation(attempt_id, started_at, spec, provider=None, *, copilot_link_
         persisted_status = status
     finally:
         finished.set()
+        with _claims_lock:
+            _active_claims.pop(finished, None)
         close_old_connections()
         if log_context:
             logger.info(
@@ -1144,6 +1148,26 @@ def run_evaluation(attempt_id, started_at, spec, provider=None, *, copilot_link_
                 persisted_status, log_context, (time.perf_counter() - worker_started) * 1000,
                 queue_ms, timings,
             )
+
+
+def release_evaluations():
+    # A stopping worker hands its reports back at once instead of after the lease.
+    with _claims_lock:
+        claims = list(_active_claims.items())
+    if not claims:
+        return
+    close_old_connections()
+    try:
+        for finished, claim in claims:
+            finished.set()
+            # Expiring at the start time keeps a heartbeat that already read the clock from renewing it.
+            WritingSimulationAttempt.objects.filter(**claim).update(
+                evaluation_lease_until=claim["evaluation_started_at"],
+            )
+    except DatabaseError as exc:
+        logger.warning("Writing evaluation release failed error_type=%s", type(exc).__name__)
+    finally:
+        connections.close_all()
 
 
 def _valid_evaluation_provider(spec, provider):

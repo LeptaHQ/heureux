@@ -12,11 +12,11 @@
   const refreshControls = window.HeureuxAssessmentRefresh((provider, label) => assess(provider, label, {refresh: true}));
   const reports = new Map();
   let rows, onResult, pending, grant, snapshotGrant, simulation, elapsed, attemptId, displayedProvider;
-  const status = (text, busy = false, refreshing = false) => {
+  const status = (text, busy = false, showBusyMessage = false) => {
     button.setAttribute("aria-busy", String(busy));
     refreshControls?.setBusy(busy);
     const message = by("assessment-status");
-    message.classList.toggle("sr-only", busy && !opinion && !refreshing);
+    message.classList.toggle("sr-only", busy && !opinion && !showBusyMessage);
     message.textContent = text;
   };
   let copied;
@@ -181,8 +181,9 @@
     button.disabled = true;
     if (opinion && by("assessment-result").hidden) by("level").textContent = "Bilan en préparation…";
     if (refreshing) by("assessment").open = true;
-    status(refreshing ? "Actualisation du bilan…" : opinion ? "Vous pouvez déjà relire votre transcription ci-dessous." :
-      "Préparation de votre bilan…", true, refreshing);
+    const preparing = refreshing ? "Actualisation du bilan…" : opinion ? "Vous pouvez déjà relire votre transcription ci-dessous." :
+      "Préparation de votre bilan…";
+    status(preparing, true, refreshing);
     // Keep an existing report visible until the chosen model returns a result.
     const done = text => {
       if (refreshing || !opinion || by("assessment-result").hidden || !simulation) by("assessment").open = true;
@@ -214,10 +215,45 @@
       const url = new URL(root.dataset.evaluationUrl, location.href);
       url.searchParams.set("simulation", simulation);
       url.searchParams.set("provider", provider);
-      const readStatus = () => fetch(url, {credentials: "same-origin", cache: "no-store", signal: call.signal});
+      const readStatus = (signal = call.signal) => fetch(url, {credentials: "same-origin", cache: "no-store", signal});
+      let pollUntil = Date.now() + 300000;
+      // Gateway errors and stalled reads are retried until the deadline, so a server restart is ridden out.
+      const readQueuedStatus = async () => {
+        for (let failures = 0; ; failures++) {
+          const controller = new AbortController();
+          const abort = () => controller.abort();
+          const timeout = setTimeout(abort, 8000);
+          call.signal.addEventListener("abort", abort);
+          if (call.signal.aborted) abort();
+          try {
+            const response = await readStatus(controller.signal);
+            if (response.status < 500 || response.headers.get("content-type")?.includes("application/json") ||
+              Date.now() >= pollUntil) {
+              // Buffer the body while the timeout and cancellation still apply to it.
+              await response.clone().arrayBuffer();
+              return response;
+            }
+          } catch (error) {
+            if (call.signal.aborted) throw error;
+            if (!navigator.onLine) {
+              status("Connexion interrompue. Vérification du bilan à la reconnexion…", true, true);
+              await window.HeureuxWaitForConnection(call.signal);
+              if (call.signal.aborted) throw error;
+              status(preparing, true, refreshing);
+              continue;
+            }
+            // A timed-out read must not be reported as a cancelled bilan.
+            if (Date.now() >= pollUntil) throw new Error();
+          } finally {
+            clearTimeout(timeout);
+            call.signal.removeEventListener("abort", abort);
+          }
+          await new Promise(resolve => setTimeout(resolve, Math.min(8000, 1000 * 2 ** failures)));
+        }
+      };
       let response;
       if (resume || (!automatic && !refresh && provider !== displayedProvider)) {
-        const cached = await readStatus();
+        const cached = await (resume ? readQueuedStatus() : readStatus());
         if (pending !== call) return;
         if (cached.ok || resume) response = cached;
         else if (cached.status !== 404) {
@@ -238,11 +274,11 @@
           }));
       }
       let delay = 1000;
-      const pollUntil = Date.now() + 300000;
+      pollUntil = Date.now() + 300000;
       while (pending === call && response.status === 202 && Date.now() < pollUntil) {
         await new Promise(resolve => setTimeout(resolve, delay));
         if (pending !== call) return;
-        response = await readStatus();
+        response = await readQueuedStatus();
         delay = Math.min(8000, delay * 2);
       }
       if (pending !== call) return;

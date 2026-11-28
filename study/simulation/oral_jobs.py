@@ -5,7 +5,7 @@ import uuid
 from datetime import timedelta
 
 from django.conf import settings
-from django.db import DatabaseError, connections, transaction
+from django.db import DatabaseError, close_old_connections, connections, transaction
 from django.db.models import Min, Q
 from django.utils import timezone
 from django.views.decorators.debug import sensitive_variables
@@ -25,16 +25,37 @@ logger = logging.getLogger(__name__)
 _lock = threading.Lock()
 _changed = threading.Event()
 _runner = None
+_current = None
+_stopping = False
 
 
 def wake():
     global _runner
     with _lock:
+        if _stopping:
+            return
         _changed.set()
         if _runner is None:
             runner = threading.Thread(target=_drain, daemon=True, name="oral-evaluation")
             runner.start()
             _runner = runner
+
+
+def release():
+    # A stopping worker hands its running job back at once instead of after the lease.
+    global _stopping
+    with _lock:
+        _stopping = True
+        job = _current
+    if job is None:
+        return
+    close_old_connections()
+    try:
+        pending_jobs().filter(pk=job.pk, lease_id=job.lease_id).update(lease_until=timezone.now())
+    except DatabaseError as exc:
+        logger.warning("Oral job release failed job=%s error=%s", job.pk, type(exc).__name__)
+    finally:
+        connections.close_all()
 
 
 def pending_jobs():
@@ -172,14 +193,20 @@ def _run(job):
 
 
 def _drain():
-    global _runner
+    global _runner, _current
     owner = threading.current_thread()
     try:
         while True:
             _changed.clear()
+            if _stopping:
+                return
             job, next_lease = _claim()
             if job:
-                _run(job)
+                _current = job
+                try:
+                    _run(job)
+                finally:
+                    _current = None
                 continue
             connections.close_all()
             if next_lease:

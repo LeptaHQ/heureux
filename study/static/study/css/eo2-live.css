@@ -237,9 +237,10 @@
 .lv-assessment__body { display: grid; gap: 0.35rem; min-width: 0; }
 .lv-assessment__controls { display: flex; flex-wrap: wrap; align-items: center; gap: 0.55rem 1rem; }
 .lv-assessment__action { display: inline-flex; align-items: center; gap: 0.4rem; }
-.lv-title-row:has(:where(.lv-assessment__action:not([hidden]), .lv-heading-markers)) { display: flex; align-items: center; gap: 0.65rem; }
-.lv-title-row:has(.lv-heading-markers) { flex-wrap: wrap; }
-.lv-heading-markers { display: flex; flex: none; align-items: center; gap: 0.25rem; margin-inline-start: auto; }
+.lv-title-row:has(:where(.lv-assessment__action:not([hidden]), .lv-heading-actions)) { display: flex; align-items: center; gap: 0.65rem; }
+.lv-title-row:has(.lv-heading-actions) { flex-wrap: wrap; }
+.lv-heading-actions, .lv-heading-markers { display: flex; flex: none; align-items: center; gap: 0.25rem; }
+.lv-heading-actions { margin-inline-start: auto; }
 .lv-heading-markers .subject-completion-check { margin: 0; }
 .lv-title-row .lv-assessment__action { position: relative; flex: none; }
 .lv-assessment__models { width: max-content; }
@@ -435,8 +436,8 @@ button.lv-mark[aria-expanded="true"] { box-shadow: 0 0 0 2px var(--lv-rule); }
 }
 @media (max-width: 26.25rem) {
   .lv-brand { font-size: 0.66rem; letter-spacing: 0.06em; }
-  .lv-title-row:has(.lv-heading-markers) { column-gap: 0.25rem; }
-  .lv-title-row:has(.lv-heading-markers) > .lv-assessment__action .icon-button { width: 2.25rem; height: 2.25rem; }
+  .lv-title-row:has(.lv-heading-actions) { column-gap: 0.25rem; }
+  .lv-title-row:has(.lv-heading-actions) > .lv-assessment__action .icon-button { width: 2.25rem; height: 2.25rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   .lv-studio *, .lv-studio *::before, .lv-studio *::after { animation: none !important; transition: none !important; }

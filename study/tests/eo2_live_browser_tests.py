@@ -968,6 +968,8 @@ class LiveConversationBrowserMixin:
             requests.append((route.request.method, parse_qs(urlsplit(route.request.url).query)))
             if len(requests) == 1:
                 route.fulfill(status=202, json={"status": "processing"})
+            elif len(requests) == 2:
+                route.abort()
             else:
                 route.fulfill(json=report)
 
@@ -975,7 +977,98 @@ class LiveConversationBrowserMixin:
         self.page.route(re.compile(re.escape(endpoint) + r"(?:\?[^#]*)?$"), fake_status)
         self.page.goto(self.live_server_url + reverse("study:eo_tache_two_live", query={"simulation": saved.pk}))
         expect(self.page.locator("#lv-level")).to_have_text("12/20 · NCLC 8 · B2")
-        self.assertEqual(requests, [("GET", {"provider": ["groq"], "simulation": [str(saved.pk)]})] * 2)
+        self.assertEqual(requests, [("GET", {"provider": ["groq"], "simulation": [str(saved.pk)]})] * 3)
+        expect(self.page.locator("[data-audio-pin-dialog]")).to_be_hidden()
+
+    @override_settings(GROQ_API_KEY="fixture-groq", AI_PIN=PILOT_PIN)
+    def test_oral_bilan_recovers_after_reconnecting_without_resending_the_transcript(self):
+        factories.make_task(self.part, "tache-2")
+        saved = LiveSimulation.objects.create(
+            user=self.user, rows=[{"speaker": "user", "text": "Combien coûte le prêt ?"}],
+            snapshot={"prompt": "Demandez des renseignements sur les ateliers."},
+        )
+        OralEvaluationJob.objects.create(simulation=saved, provider="groq")
+        report = {"score": 12, "scoreStatus": "scored", "nclc": "8", "cefr": "B2", "reason": "Bilan terminé.",
+                  "criteria": [], "evidence": [], "annotations": [], "next": "", "proposal": []}
+        endpoint = reverse("study:eo_tache_two_live_evaluation")
+        url = reverse("study:eo_tache_two_live", query={"simulation": saved.pk})
+        requests = []
+
+        def is_evaluation(request):
+            return urlsplit(request.url).path == endpoint
+
+        self.page.on("request", lambda request: requests.append(request.method) if is_evaluation(request) else None)
+        self.page.clock.install()
+        self.page.clock.pause_at(self.page.evaluate("Date.now() + 10000"))
+        with patch.object(oral_jobs, "wake"):
+            with self.page.expect_response(lambda response: is_evaluation(response.request)) as initial:
+                self.page.goto(self.live_server_url + url)
+            self.assertEqual(initial.value.status, 202)
+            self.context.set_offline(True)
+            with self.page.expect_event("requestfailed", predicate=is_evaluation):
+                self.page.clock.run_for(1000)
+            expect(self.page.locator("#lv-assessment-status")).to_contain_text("Vérification du bilan à la reconnexion")
+            self.page.clock.fast_forward(5 * 60 * 1000)
+            job, _ = oral_jobs._claim()
+            oral_jobs._finish(job, report, 200)
+            self.context.set_offline(False)
+            expect(self.page.locator("#lv-level")).to_have_text("12/20 · NCLC 8 · B2")
+        self.assertEqual(requests, ["GET", "GET", "GET"])
+        expect(self.page.locator("[data-audio-pin-dialog]")).to_be_hidden()
+
+    @override_settings(GROQ_API_KEY="fixture-groq", AI_PIN=PILOT_PIN)
+    def test_oral_bilan_rides_out_a_server_restart_without_resending_the_transcript(self):
+        factories.make_task(self.part, "tache-2")
+        saved = LiveSimulation.objects.create(
+            user=self.user, rows=[{"speaker": "user", "text": "Combien coûte le prêt ?"}],
+            snapshot={"prompt": "Demandez des renseignements sur les ateliers."},
+        )
+        OralEvaluationJob.objects.create(simulation=saved, provider="groq")
+        report = {"score": 12, "scoreStatus": "scored", "nclc": "8", "cefr": "B2", "reason": "Bilan terminé.",
+                  "criteria": [], "evidence": [], "annotations": [], "next": "", "proposal": []}
+        endpoint = reverse("study:eo_tache_two_live_evaluation")
+        url = reverse("study:eo_tache_two_live", query={"simulation": saved.pk})
+        pattern = re.compile(re.escape(endpoint) + r"(?:\?[^#]*)?$")
+        requests = []
+
+        def is_evaluation(request):
+            return urlsplit(request.url).path == endpoint
+
+        self.page.on("request", lambda request: requests.append(request.method) if is_evaluation(request) else None)
+        self.page.clock.install()
+        self.page.clock.pause_at(self.page.evaluate("Date.now() + 10000"))
+        with patch.object(oral_jobs, "wake"):
+            with self.page.expect_response(lambda response: is_evaluation(response.request)) as initial:
+                self.page.goto(self.live_server_url + url)
+            self.assertEqual(initial.value.status, 202)
+            self.page.route(pattern, lambda route: route.fulfill(status=502, content_type="text/html", body="Bad Gateway"))
+            with self.page.expect_response(lambda response: is_evaluation(response.request)) as gateway:
+                self.page.clock.run_for(1000)
+            self.assertEqual(gateway.value.status, 502)
+            self.page.unroute(pattern)
+            self.page.evaluate(
+                """endpoint => {
+                  const originalFetch = window.fetch;
+                  window.fetch = (url, options) => {
+                    if (new URL(url, location.href).pathname !== endpoint) return originalFetch(url, options);
+                    window.fetch = originalFetch;
+                    const body = new ReadableStream({start(stream) {
+                      options.signal.addEventListener("abort", () => stream.error(options.signal.reason), {once: true});
+                    }});
+                    return Promise.resolve(new Response(body, {headers: {"Content-Type": "application/json"}}));
+                  };
+                }""",
+                endpoint,
+            )
+            self.page.clock.run_for(1000)
+            job, _ = oral_jobs._claim()
+            oral_jobs._finish(job, report, 200)
+            self.page.clock.run_for(8000)
+            with self.page.expect_response(lambda response: is_evaluation(response.request)) as recovered:
+                self.page.clock.run_for(2000)
+            self.assertEqual(recovered.value.status, 200)
+            expect(self.page.locator("#lv-level")).to_have_text("12/20 · NCLC 8 · B2")
+        self.assertEqual(requests, ["GET"] * 3)
         expect(self.page.locator("[data-audio-pin-dialog]")).to_be_hidden()
 
     @override_settings(GROQ_API_KEY="fixture-groq", GEMINI_API_KEY="", CLOUDFLARE_WORKERS_API_KEY="", AI_PIN=PILOT_PIN)

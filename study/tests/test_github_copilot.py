@@ -1,5 +1,6 @@
 import base64
 import hashlib
+import threading
 from datetime import timedelta
 from urllib.parse import parse_qs, urlsplit
 from unittest.mock import ANY, Mock, patch
@@ -334,6 +335,37 @@ class GitHubCopilotTests(TestCase):
         attempt.refresh_from_db()
         self.assertEqual(attempt.evaluation_lease_until, now)
 
+    def test_stopping_worker_hands_back_its_claim_without_touching_others(self):
+        attempt, other = self._attempt(), self._attempt()
+        now = timezone.now()
+        started = now - timedelta(seconds=20)
+        WritingSimulationAttempt.objects.filter(pk__in=[attempt.pk, other.pk]).update(
+            evaluation={"provider": "copilot-mai", "reports": {}}, evaluation_status="processing",
+            evaluation_started_at=started, evaluation_lease_until=now + timedelta(seconds=25),
+        )
+        claim = {"pk": attempt.pk, "evaluation_status": "processing", "evaluation_started_at": started,
+                 "evaluation__provider": "copilot-mai"}
+        with patch.dict(writing_simulation._active_claims, clear=True), self.assertNumQueries(0):
+            writing_simulation.release_evaluations()
+        finished = threading.Event()
+        with (
+            patch.dict(writing_simulation._active_claims, {finished: claim}, clear=True),
+            patch.object(writing_simulation, "close_old_connections"),
+            patch.object(writing_simulation.connections, "close_all"),
+        ):
+            writing_simulation.release_evaluations()
+            # A heartbeat that read the clock just before the release cannot renew the claim.
+            heartbeat = Mock()
+            heartbeat.wait.side_effect = [False, True]
+            with patch.object(writing_simulation.timezone, "now", return_value=now - timedelta(seconds=1)):
+                writing_simulation._renew_evaluation_lease(claim, heartbeat)
+        self.assertTrue(finished.is_set())
+        query = {"provider": "copilot-mai"}
+        released = self.client.get(reverse("study:ee1_simulation_evaluate", args=[attempt.pk]), query).json()
+        self.assertEqual((released["status"], released["retryable"]), ("unavailable", True))
+        untouched = self.client.get(reverse("study:ee1_simulation_evaluate", args=[other.pk]), query).json()
+        self.assertEqual(untouched["status"], "processing")
+
     def test_queued_work_cannot_switch_to_a_different_link(self):
         previous = self._link()
         old_link_id = previous.pk
@@ -589,6 +621,35 @@ class GitHubCopilotTests(TestCase):
         })
         self.assertEqual(failed.status_code, 504, failed.content)
         self.assertEqual(failed.json()["status"], "unavailable")
+
+    def test_stopping_oral_worker_hands_back_its_job_and_claims_no_more(self):
+        link = self._link()
+        factories.make_task(factories.make_part("eo"), "tache-2")
+        rows = [{"speaker": "user", "text": "Combien coûte le cours ?"}]
+        snapshot = {"prompt": "Renseignez-vous sur un cours."}
+        session = LiveSimulation.objects.create(user=self.user, rows=rows, snapshot=snapshot)
+        session.evaluation_jobs.create(provider="copilot-mai", copilot_link_id=link.pk)
+        queued = LiveSimulation.objects.create(user=self.user, rows=rows, snapshot=snapshot).evaluation_jobs.create(
+            provider="groq",
+        )
+        with (
+            patch.object(oral_jobs, "_stopping", False),
+            patch.object(oral_jobs, "_current", None),
+            patch.object(oral_jobs, "_run", side_effect=lambda job: oral_jobs.release()) as run,
+            patch.object(oral_jobs, "close_old_connections"),
+            patch.object(oral_jobs.connections, "close_all"),
+            patch.object(oral_jobs.threading, "Thread") as thread,
+        ):
+            oral_jobs._drain()
+            oral_jobs.wake()
+        run.assert_called_once()
+        thread.assert_not_called()
+        resumed, _ = oral_jobs._claim()
+        self.assertEqual((resumed.pk, resumed.executions), (queued.pk, 1))
+        late = self.client.get(reverse("study:eo_tache_two_live_evaluation"), {
+            "simulation": str(session.pk), "provider": "copilot-mai",
+        })
+        self.assertEqual(late.status_code, 504, late.content)
 
     def test_revoked_link_does_not_hide_the_failed_bilan_status(self):
         link = self._link()

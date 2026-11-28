@@ -337,11 +337,13 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             heading = title.get_by_role("heading", name="Simulation")
             model_picker = title.get_by_role("button", name="Choisir le modèle d’évaluation")
             refresh = title.get_by_role("button", name="Actualiser le bilan")
+            new_simulation = title.get_by_role("link", name="Nouvelle simulation")
+            study = title.get_by_role("link", name="Étudier ce sujet")
             retry = title.get_by_role("button", name=f"À refaire : {sujet.prompt}")
             done = title.get_by_role("checkbox")
-            for width in (1100, 320):
+            for width in (1100, 390):
                 self.page.set_viewport_size({"width": width, "height": 900})
-                boxes = [button.bounding_box() for button in (heading, model_picker, refresh, retry, done)]
+                boxes = [button.bounding_box() for button in (heading, model_picker, refresh, new_simulation, study, retry, done)]
                 centers = [box["y"] + box["height"] / 2 for box in boxes]
                 self.assertLessEqual(max(centers) - min(centers), 1, f"Title wraps at {width}px: {boxes}")
                 for left, right in zip(boxes, boxes[1:]):
@@ -349,6 +351,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 done_box, row_box = boxes[-1], title.bounding_box()
                 self.assertAlmostEqual(done_box["x"] + done_box["width"], row_box["x"] + row_box["width"], delta=1)
                 self.assert_no_horizontal_overflow()
+            self.page.set_viewport_size({"width": 320, "height": 900})
+            self.assert_no_horizontal_overflow()
 
             retry_pattern = "**" + retry_url
             self.page.route(retry_pattern, lambda route: route.fulfill(status=503, body=""))
@@ -1088,14 +1092,12 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             self.assertAlmostEqual(heading["y"] + heading["height"] / 2, sparkle["y"] + sparkle["height"] / 2, delta=1)
             self.assertLessEqual(heading["x"] + heading["width"], sparkle["x"])
             self.assert_no_horizontal_overflow()
-        expect(self.page.get_by_role("link", name="Étudier ce sujet").locator('[data-icon="book-open"]')).to_be_visible()
-        expect(self.page.get_by_role("link", name="Retour à EE").locator('[data-icon="arrow-left"]')).to_be_visible()
+        actions = self.page.locator(".lv-title-row .lv-heading-actions")
+        expect(actions.get_by_role("link", name="Étudier ce sujet").locator('[data-icon="book-open"]')).to_be_visible()
+        expect(self.page.get_by_role("navigation", name="Actions de fin de session")).to_have_count(0)
         self.page.set_viewport_size({"width": 390, "height": 900})
-        actions = self.page.get_by_role("navigation", name="Actions de fin de session")
         retry = actions.get_by_role("link", name="Nouvelle simulation")
         retry_box = retry.bounding_box()
-        self.assertLess(retry_box["width"], actions.bounding_box()["width"])
-        self.assertGreaterEqual(retry_box["height"], 44)
         self.assertAlmostEqual(retry_box["width"], retry_box["height"], delta=1)
         expect(retry).to_have_text("")
         expect(retry.locator('[data-icon="reset"]')).to_be_visible()
@@ -1189,7 +1191,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.unroute("**" + endpoint)
         save.click()
         expect(proposal.get_by_role("status")).to_have_text("Votre version a été enregistrée.")
-        expect(proposal.get_by_role("heading", name="Version personnalisée")).to_be_visible()
+        expect(proposal.get_by_role("heading", name="Version personnalisée (modifiée)")).to_be_visible()
+        expect(proposal.locator("[data-writing-rewrite-note]")).to_be_hidden()
         expect(self.page.locator("#lv-level")).to_have_text("12/20")
         copy.click()
         self.assertEqual(self.page.evaluate("window.__copiedResponse"), "\n\n".join(revised))
@@ -1202,7 +1205,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
 
         self.page.route(lambda url: urlsplit(url).path == endpoint, block_status)
         self.page.reload()
-        expect(proposal.get_by_role("heading", name="Version personnalisée")).to_be_visible()
+        expect(proposal.get_by_role("heading", name="Version personnalisée (modifiée)")).to_be_visible()
         self.assertEqual(status_reads, [])
         self.assertEqual(proposal.locator("#lv-proposal-lines p").all_text_contents(), list(revised))
         attempt.refresh_from_db()
@@ -1282,7 +1285,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             expect(self.page.locator("#lv-assessment-status")).to_have_text("Bilan actualisé.")
             expect(refresh).to_be_hidden()
             proposal = self.page.locator("#lv-proposal")
-            expect(proposal.get_by_role("heading", name="Version personnalisée")).to_be_visible()
+            expect(proposal.get_by_role("heading", name="Version personnalisée (modifiée)")).to_be_visible()
             expect(proposal.locator("#lv-proposal-lines p")).to_have_text(edits)
             proposal.get_by_role("button", name="Modifier la proposition").click()
             expect(proposal.get_by_role("textbox", name="Synthèse neutre")).to_have_value(edits[0])
@@ -1298,6 +1301,83 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             expect(proposal.locator("#lv-proposal-lines p")).to_have_text([edits[0], updated_opinion])
         self.assertEqual(worker.call_count, 2)
         self.assertEqual(reads, ["POST", "GET", "POST", "GET", "PATCH"])
+
+    @override_settings(GROQ_API_KEY="fixture-groq", COPILOT_GITHUB_CLIENT_ID="")
+    def test_written_bilan_recovers_a_lost_queue_response_without_resending(self):
+        task = factories.make_task(factories.make_part("ee"), "tache-2")
+        attempt = WritingSimulationAttempt.objects.create(
+            user=self.user, task=task, deadline_at=timezone.now(), status=WritingSimulationAttemptStatus.SUBMITTED,
+            snapshot={"prompt": "Racontez votre visite."}, body="J’ai visité le musée samedi.",
+        )
+        report = {
+            "score": 12, "taskCompliance": [], "criteria": [], "strengths": [],
+            "corrections": [], "relevance": [], "upgrades": [], "priorities": [],
+        }
+        endpoint = reverse("study:ee2_simulation_evaluate", args=[attempt.pk])
+        requests = []
+        self.page.on("request", lambda request: requests.append(request.method) if urlsplit(request.url).path == endpoint else None)
+
+        def lose_queue_response(route):
+            self.assertEqual(route.fetch().status, 202)
+            WritingSimulationAttempt.objects.filter(pk=attempt.pk).update(
+                evaluation_status=WritingSimulationEvaluationStatus.READY,
+                evaluation={"provider": "groq", "reports": {"groq": report}},
+            )
+            self.context.set_offline(True)
+            route.abort()
+
+        self.page.route(f"**{endpoint}", lose_queue_response)
+        with mock.patch("study.views.writing_simulation.run_evaluation") as worker:
+            page = reverse("study:ee2_simulation_attempt", args=[attempt.pk])
+            self.page.goto(self.live_server_url + page)
+            self.page.get_by_role("button", name="Évaluer ma réponse").tap()
+            expect(self.page.locator("#lv-assessment-status")).to_contain_text("Vérification du bilan à la reconnexion")
+            self.context.set_offline(False)
+            expect(self.page.locator("#lv-level")).to_have_text("12/20")
+            expect(self.page.locator("#lv-assess")).to_be_hidden()
+        worker.assert_called_once()
+        self.assertEqual(requests, ["POST", "GET", "GET"])
+
+    @override_settings(GROQ_API_KEY="fixture-groq", COPILOT_GITHUB_CLIENT_ID="")
+    def test_written_bilan_status_rides_out_a_server_restart(self):
+        task = factories.make_task(factories.make_part("ee"), "tache-2")
+        started = timezone.now()
+        attempt = WritingSimulationAttempt.objects.create(
+            user=self.user, task=task, deadline_at=started, status=WritingSimulationAttemptStatus.SUBMITTED,
+            snapshot={"prompt": "Racontez votre visite."}, body="J’ai visité le musée samedi.",
+            evaluation={"provider": "groq", "reports": {}},
+            evaluation_status=WritingSimulationEvaluationStatus.PROCESSING, evaluation_started_at=started,
+        )
+        page = reverse("study:ee2_simulation_attempt", args=[attempt.pk])
+        endpoint = reverse("study:ee2_simulation_evaluate", args=[attempt.pk])
+        pattern = re.compile(re.escape(endpoint) + r"(?:\?[^#]*)?$")
+        requests = []
+
+        def bilan_response(response):
+            return urlsplit(response.url).path == endpoint
+
+        self.page.on("request", lambda request: requests.append(request.method) if urlsplit(request.url).path == endpoint else None)
+        self.page.clock.install()
+        self.page.clock.pause_at(self.page.evaluate("Date.now() + 10000"))
+        with self.page.expect_response(bilan_response) as polling:
+            self.page.goto(self.live_server_url + page)
+        self.assertEqual(polling.value.json()["status"], "processing")
+        status = self.page.locator("#lv-assessment-status")
+        self.page.route(pattern, lambda route: route.fulfill(status=502, content_type="text/html", body="Bad Gateway"))
+        for delay in (1500, 1500, 3000, 6000):
+            with self.page.expect_response(bilan_response) as restarting:
+                self.page.clock.run_for(delay)
+            self.assertEqual(restarting.value.status, 502)
+            expect(status).to_have_text("Vérification de l’état du bilan…")
+        # The stopping worker handed its claim back before the server came up again.
+        WritingSimulationAttempt.objects.filter(pk=attempt.pk).update(evaluation_lease_until=started)
+        self.page.unroute(pattern)
+        with self.page.expect_response(bilan_response) as recovered:
+            self.page.clock.run_for(8000)
+        self.assertEqual(recovered.value.status, 200)
+        expect(status).to_have_text("Le bilan précédent n’a pas abouti. Vous pouvez relancer l’évaluation.")
+        expect(self.page.get_by_role("button", name="Réessayer")).to_be_enabled()
+        self.assertEqual(requests, ["GET"] * 6)
 
     def test_linked_ee1_submit_starts_polling_mai_without_a_second_action(self):
         self._assert_linked_writing_submit_starts_mai(1, 60)
@@ -6478,6 +6558,13 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                     button = navigation.get_by_role(
                         "button", name="Choisir un sujet dans ce thème",
                     )
+                    boxes = [control.bounding_box() for control in (
+                        navigation.locator('a[rel="prev"]'), button, navigation.locator('a[rel="next"]'),
+                    )]
+                    centers = [box["y"] + box["height"] / 2 for box in boxes]
+                    self.assertLessEqual(max(centers) - min(centers), 1, f"Navigation wraps at {width}px: {boxes}")
+                    for left, right in zip(boxes, boxes[1:]):
+                        self.assertLessEqual(left["x"] + left["width"], right["x"])
                     button.click()
                     menu = navigation.get_by_role("listbox")
                     expect(menu).to_be_visible()

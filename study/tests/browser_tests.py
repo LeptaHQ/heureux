@@ -246,6 +246,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         rows = self.page.locator("#eo2-topic-results tbody tr")
         photo, topic = rows.first, rows.last
         done, retry = photo.get_by_role("checkbox"), photo.get_by_role("button")
+        expect(retry.locator('[data-icon="bookmark"]')).to_be_visible()
         waiting = []
         pattern = re.compile(r"/statut/(?:\?.*)?$")
         self.page.route(pattern, lambda route: waiting.append(route))
@@ -288,6 +289,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         row = self.page.locator(f"#sujet-{sujet.pk}")
         done = row.get_by_role("checkbox")
         retry = row.get_by_role("button", name=f"À refaire : {sujet.prompt}")
+        expect(retry.locator('[data-icon="bookmark"]')).to_be_visible()
         self.click_subject_marker(done)
         expect(done).to_be_checked()
         expect(retry).to_have_attribute("aria-pressed", "false")
@@ -341,6 +343,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             study = title.get_by_role("link", name="Étudier ce sujet")
             retry = title.get_by_role("button", name=f"À refaire : {sujet.prompt}")
             done = title.get_by_role("checkbox")
+            expect(new_simulation.locator('[data-icon="reset"]')).to_be_visible()
+            expect(retry.locator('[data-icon="bookmark"]')).to_be_visible()
             for width in (1100, 390):
                 self.page.set_viewport_size({"width": width, "height": 900})
                 boxes = [button.bounding_box() for button in (heading, model_picker, refresh, new_simulation, study, retry, done)]
@@ -2847,7 +2851,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                     self.page.get_by_role("button", name=mode, exact=True).click()
                     expect(retry.first).to_be_visible()
                     self.assert_no_horizontal_overflow()
-                expect(retry.first.locator('[data-icon="reset"]')).to_be_visible()
+                expect(retry.first.locator('[data-icon="bookmark"]')).to_be_visible()
+                expect(cohort.first.locator('[data-subject-bookmark-form] [data-icon="heart"]')).to_be_visible()
                 self.click_subject_marker(retry.first)
                 expect(cohort.locator('[data-subject-retry-key] button[aria-pressed="true"]')).to_have_count(keys.count(key))
                 expect(cohort.locator('[data-subject-bookmark-form] button[aria-pressed="true"], [aria-checked="true"]')).to_have_count(0)

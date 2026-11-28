@@ -7,5 +7,5 @@
   data-annotation-exclude>
   {% csrf_token %}
   <input type="hidden" name="bookmarked" value="{% if bookmarked %}0{% else %}1{% endif %}">
-  {% include "study/shared/partials/subject_bookmark_button.html" with pressed=bookmarked label=subject_label prefix="Favori" remove="Retirer des favoris" add="Ajouter aux favoris" only %}
+  {% include "study/shared/partials/subject_bookmark_button.html" with pressed=bookmarked label=subject_label prefix="Favori" remove="Retirer des favoris" add="Ajouter aux favoris" glyph="heart" only %}
 </form>{% endif %}

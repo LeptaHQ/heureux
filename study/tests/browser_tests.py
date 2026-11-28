@@ -680,6 +680,26 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         command._sync_cards(response_by_key, user=self.user)
         return task_by_slug["eo/tache-2"]
 
+    def test_settings_disclosure_keeps_an_invalid_confirmation_visible(self):
+        self.page.set_viewport_size({"width": 320, "height": 844})
+        self.page.goto(self.live_server_url + reverse("study:settings"))
+        row = self.page.locator("#settings-reset")
+        summary = row.locator("summary")
+        confirmation = row.get_by_label("Tapez « REINITIALISER »")
+
+        expect(confirmation).to_be_hidden()
+        summary.focus()
+        summary.press("Space")
+        expect(confirmation).to_be_visible()
+        row.get_by_label("Code PIN actuel").fill("482731")
+        confirmation.fill("non")
+        row.get_by_role("button", name="Réinitialiser définitivement").click()
+
+        expect(confirmation).to_be_visible()
+        expect(row.get_by_text("Tapez exactement « REINITIALISER ».")).to_be_visible()
+        expect(self.page.locator("#settings-delete")).not_to_have_attribute("open", "")
+        self.assert_no_horizontal_overflow()
+
     def test_account_menu_continues_to_github_under_the_same_origin_form_policy(self):
         self.page.set_viewport_size({"width": 1183, "height": 844})
         requests = []

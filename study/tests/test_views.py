@@ -4963,9 +4963,9 @@ class SettingsActionTests(TestCase):
 
     def test_unsuspend_all(self):
         card = factories.make_spine_card(suspended=True)
-        r = self.client.post(
-            reverse("study:settings"), {"action": "unsuspend_all"}
-        )
+        url = reverse("study:settings")
+        self.assertContains(self.client.get(url), 'name="action" value="unsuspend_all"')
+        r = self.client.post(url, {"action": "unsuspend_all"})
         self.assertEqual(r.status_code, 302)
         card.refresh_from_db()
         self.assertFalse(card.suspended)
@@ -4976,6 +4976,18 @@ class SettingsActionTests(TestCase):
         self.assertContains(response, "Aucun plafond quotidien")
         self.assertNotContains(response, "new_cards_per_day")
         self.assertNotContains(response, "max_reviews_per_day")
+
+    def test_only_the_submitted_settings_form_opens_on_error(self):
+        for route, row in (
+            ("change_pin", "pin"),
+            ("regenerate_recovery_codes", "recovery"),
+            ("reset_progress", "reset"),
+            ("delete_account", "delete"),
+        ):
+            with self.subTest(route=route):
+                response = self.client.post(reverse(f"study:{route}"))
+                self.assertContains(response, f'id="settings-{row}" open>', status_code=400)
+                self.assertContains(response, ' open>', count=1, status_code=400)
 
     def test_reset_clears_progress(self):
         from study.review import scheduling as srs

@@ -1,0 +1,13 @@
+<form method="post" action="{{ action }}" class="settings-form" novalidate>
+  {% csrf_token %}
+  {% if form.non_field_errors %}<div class="auth-error">{{ form.non_field_errors|striptags }}</div>{% endif %}
+  {% for field in form %}
+    <div class="auth-field">
+      <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+      {{ field }}
+      {% if field.help_text %}<small id="{{ field.auto_id }}_helptext">{{ field.help_text }}</small>{% endif %}
+      {% if field.errors %}<small class="auth-field__error" id="{{ field.auto_id }}_error">{{ field.errors|join:" " }}</small>{% endif %}
+    </div>
+  {% endfor %}
+  <button class="btn btn--sm {{ button_class }}" type="submit">{{ button_label }}</button>
+</form>

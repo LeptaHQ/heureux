@@ -2,117 +2,102 @@
 {% block title %}Réglages · Heureux{% endblock %}
 
 {% block content %}
-<div class="page-head">
-  <h1>Réglages</h1>
-</div>
+<div class="settings-page">
+  <header class="page-head">
+    <h1>Réglages</h1>
+    <p><strong>Aucun plafond quotidien.</strong> Toutes les cartes arrivées à échéance restent disponibles.</p>
+  </header>
 
-{% if was_reset %}<div class="notice">Progression réinitialisée. Toutes les cartes sont de nouveau « nouvelles » et actives.</div>{% endif %}
-{% if was_unsuspended %}<div class="notice">Cartes réactivées. Elles reviennent dans la file de révision.</div>{% endif %}
-{% if pin_changed %}<div class="notice">Code PIN modifié. Vos autres sessions ont été déconnectées.</div>{% endif %}
+  {% if was_reset %}<div class="notice">Progression réinitialisée. Toutes les cartes sont de nouveau « nouvelles » et actives.</div>{% endif %}
+  {% if was_unsuspended %}<div class="notice">Cartes réactivées. Elles reviennent dans la file de révision.</div>{% endif %}
+  {% if pin_changed %}<div class="notice">Code PIN modifié. Vos autres sessions ont été déconnectées.</div>{% endif %}
 
-<p class="muted settings-note"><strong>Aucun plafond quotidien.</strong> Toutes les cartes arrivées à échéance restent disponibles.</p>
-
-<section class="card card--pad settings-section">
-    <h2 class="mt-0">Modifier le code PIN</h2>
-    <p class="muted">Le changement conserve cette session et déconnecte les autres appareils.</p>
-    <form method="post" action="{% url 'study:change_pin' %}" class="settings-form" novalidate>
-      {% csrf_token %}
-      {% if change_pin_form.non_field_errors %}<div class="auth-error">{{ change_pin_form.non_field_errors|striptags }}</div>{% endif %}
-      {% for field in change_pin_form %}
-        <div class="auth-field">
-          <label for="{{ field.id_for_label }}">{{ field.label }}</label>
-          {{ field }}
-          {% if field.help_text %}<small>{{ field.help_text }}</small>{% endif %}
-          {% for error in field.errors %}<small class="auth-field__error">{{ error }}</small>{% endfor %}
+  <section class="settings-group" aria-labelledby="settings-account">
+    <h2 class="eyebrow" id="settings-account">Compte</h2>
+    <details class="settings-row" id="settings-pin"{% if change_pin_form.errors %} open{% endif %}>
+      <summary class="settings-row__head" aria-labelledby="settings-pin-title" aria-describedby="settings-pin-description">
+        <span class="settings-row__copy">
+          <strong id="settings-pin-title">Modifier le code PIN</strong>
+          <span id="settings-pin-description">Le changement conserve cette session et déconnecte les autres appareils.</span>
+        </span>
+      </summary>
+      {% url 'study:change_pin' as pin_url %}
+      {% include "study/account/partials/settings_form.html" with form=change_pin_form action=pin_url button_label="Modifier mon PIN" button_class="btn--primary" %}
+    </details>
+    <details class="settings-row" id="settings-recovery"{% if recovery_codes_form.errors %} open{% endif %}>
+      <summary class="settings-row__head" aria-labelledby="settings-recovery-title" aria-describedby="settings-recovery-description">
+        <span class="settings-row__copy">
+          <strong id="settings-recovery-title">Codes de récupération</strong>
+          <span id="settings-recovery-description">Créez huit nouveaux codes à usage unique. Les anciens seront immédiatement invalidés.</span>
+        </span>
+      </summary>
+      {% url 'study:regenerate_recovery_codes' as recovery_url %}
+      {% include "study/account/partials/settings_form.html" with form=recovery_codes_form action=recovery_url button_label="Créer de nouveaux codes" button_class="btn--primary" %}
+    </details>
+    {% if copilot_linked %}
+      <div class="settings-row settings-row__head">
+        <div class="settings-row__copy">
+          <h3>GitHub Copilot</h3>
+          <p>{% if copilot_expired %}Autorisation expirée.{% else %}Compte GitHub connecté.{% endif %}</p>
         </div>
-      {% endfor %}
-      <button class="btn btn--primary" type="submit">Modifier mon PIN</button>
-    </form>
-</section>
-
-{% if copilot_linked %}
-<section class="card card--pad settings-section">
-  <h2 class="mt-0">GitHub Copilot</h2>
-  <p class="muted">{% if copilot_expired %}Autorisation expirée.{% else %}Compte GitHub connecté.{% endif %}</p>
-  <form method="post" action="{% url 'study:github_copilot_disconnect' %}">
-    {% csrf_token %}
-    <button class="btn" type="submit">Déconnecter GitHub</button>
-  </form>
-</section>
-{% endif %}
-
-<div class="grid grid--2 settings-grid">
-  <section class="card card--pad">
-    <h2 class="mt-0">Codes de récupération</h2>
-    <p class="muted">Créez huit nouveaux codes à usage unique. Les anciens seront immédiatement invalidés.</p>
-    <form method="post" action="{% url 'study:regenerate_recovery_codes' %}" class="settings-form" novalidate>
-      {% csrf_token %}
-      {% for field in recovery_codes_form %}
-        <div class="auth-field">
-          <label for="{{ field.id_for_label }}">{{ field.label }}</label>
-          {{ field }}
-          {% if field.help_text %}<small>{{ field.help_text }}</small>{% endif %}
-          {% for error in field.errors %}<small class="auth-field__error">{{ error }}</small>{% endfor %}
-        </div>
-      {% endfor %}
-      <button class="btn" type="submit">Créer de nouveaux codes</button>
-    </form>
+        <form method="post" action="{% url 'study:github_copilot_disconnect' %}">
+          {% csrf_token %}
+          <button class="settings-action" type="submit">Déconnecter GitHub</button>
+        </form>
+      </div>
+    {% endif %}
   </section>
 
-  <section class="card card--pad">
-    <h2 class="mt-0">Exporter le profil</h2>
-    <p class="muted">Téléchargez vos cartes, révisions, tests, lectures, pratiques Apprendre, productions personnelles, notes et surlignages au format JSON, sans données d'authentification. Les corrigés des sessions en cours restent masqués.</p>
-    <a class="btn" href="{% url 'study:export_account' %}">Télécharger mes données</a>
+  <section class="settings-group" aria-labelledby="settings-data">
+    <h2 class="eyebrow" id="settings-data">Données</h2>
+    <div class="settings-row settings-row__head">
+      <div class="settings-row__copy">
+        <h3>Exporter le profil</h3>
+        <p>Téléchargez vos cartes, révisions, tests, lectures, pratiques Apprendre, productions personnelles, notes et surlignages au format JSON, sans données d'authentification. Les corrigés des sessions en cours restent masqués.</p>
+      </div>
+      <a class="settings-action" href="{% url 'study:export_account' %}">Télécharger mes données</a>
+    </div>
+    <div class="settings-row settings-row__head">
+      <div class="settings-row__copy">
+        <h3>Cartes suspendues</h3>
+        {% if suspended_count %}
+          <p>{{ suspended_count }} carte{{ suspended_count|pluralize }} suspendue{{ suspended_count|pluralize }} — retirée{{ suspended_count|pluralize }} de la file de révision.</p>
+        {% else %}
+          <p>Aucune carte suspendue.</p>
+        {% endif %}
+      </div>
+      {% if suspended_count %}
+        <form method="post" action="{% url 'study:settings' %}">
+          {% csrf_token %}
+          <button class="settings-action" type="submit" name="action" value="unsuspend_all">Réactiver toutes les cartes</button>
+        </form>
+      {% endif %}
+    </div>
+  </section>
+
+  <section class="settings-group settings-group--danger" aria-labelledby="settings-danger">
+    <h2 class="eyebrow" id="settings-danger">Actions irréversibles</h2>
+    <details class="settings-row" id="settings-reset"{% if reset_form.errors %} open{% endif %}>
+      <summary class="settings-row__head" aria-labelledby="settings-reset-title" aria-describedby="settings-reset-description">
+        <span class="settings-row__copy">
+          <strong id="settings-reset-title">Réinitialiser la progression</strong>
+          <span id="settings-reset-description">Remet les cartes à zéro et efface l’historique de révision.</span>
+        </span>
+      </summary>
+      <p class="settings-warning">Remet toutes les cartes à zéro, réactive les cartes suspendues et efface l'historique de révision ainsi que les tentatives, réponses et scores des tests de compréhension. Efface aussi les lectures terminées, sessions de pratique et productions de cours Apprendre. Exportez-les avant de confirmer. Les fiches de réponses, notes et highlights restent intacts.</p>
+      {% url 'study:reset_progress' as reset_url %}
+      {% include "study/account/partials/settings_form.html" with form=reset_form action=reset_url button_label="Réinitialiser définitivement" button_class="btn--danger" %}
+    </details>
+    <details class="settings-row" id="settings-delete"{% if delete_account_form.errors %} open{% endif %}>
+      <summary class="settings-row__head" aria-labelledby="settings-delete-title" aria-describedby="settings-delete-description">
+        <span class="settings-row__copy">
+          <strong id="settings-delete-title">Supprimer le profil</strong>
+          <span id="settings-delete-description">Supprime définitivement le profil, les cartes, l'historique, les notes et les highlights. Exportez vos données avant de continuer.</span>
+        </span>
+      </summary>
+      {% url 'study:delete_account' as delete_url %}
+      {% include "study/account/partials/settings_form.html" with form=delete_account_form action=delete_url button_label="Supprimer définitivement mon profil" button_class="btn--danger" %}
+    </details>
   </section>
 </div>
-
-<section class="card card--pad settings-section">
-  <h2 class="mt-0">Cartes suspendues</h2>
-  {% if suspended_count %}
-    <p class="muted">{{ suspended_count }} carte{{ suspended_count|pluralize }} suspendue{{ suspended_count|pluralize }} — retirée{{ suspended_count|pluralize }} de la file de révision.</p>
-    <form method="post" action="{% url 'study:settings' %}">
-      {% csrf_token %}
-      <button class="btn" type="submit" name="action" value="unsuspend_all">Réactiver toutes les cartes</button>
-    </form>
-  {% else %}
-    <p class="muted">Aucune carte suspendue.</p>
-  {% endif %}
-</section>
-
-<section class="card card--pad danger-zone settings-section">
-  <h2 class="mt-0">Réinitialiser la progression</h2>
-  <p class="muted">Remet toutes les cartes à zéro, réactive les cartes suspendues et efface l'historique de révision ainsi que les tentatives, réponses et scores des tests de compréhension. Efface aussi les lectures terminées, sessions de pratique et productions de cours Apprendre. Exportez-les avant de confirmer. Les fiches de réponses, notes et highlights restent intacts.</p>
-  <form method="post" action="{% url 'study:reset_progress' %}" class="settings-form settings-form--compact" novalidate>
-    {% csrf_token %}
-    {% if reset_form.non_field_errors %}<div class="auth-error">{{ reset_form.non_field_errors|striptags }}</div>{% endif %}
-    {% for field in reset_form %}
-      <div class="auth-field">
-        <label for="{{ field.id_for_label }}">{{ field.label }}</label>
-        {{ field }}
-        {% if field.help_text %}<small>{{ field.help_text }}</small>{% endif %}
-        {% for error in field.errors %}<small class="auth-field__error">{{ error }}</small>{% endfor %}
-      </div>
-    {% endfor %}
-    <button class="btn btn--danger" type="submit">Réinitialiser définitivement</button>
-  </form>
-</section>
-
-<section class="card card--pad danger-zone danger-zone--account settings-section">
-  <h2 class="mt-0">Supprimer le profil</h2>
-  <p class="muted">Supprime définitivement le profil, les cartes, l'historique, les notes et les highlights. Exportez vos données avant de continuer.</p>
-  <form method="post" action="{% url 'study:delete_account' %}" class="settings-form settings-form--compact" novalidate>
-    {% csrf_token %}
-    {% if delete_account_form.non_field_errors %}<div class="auth-error">{{ delete_account_form.non_field_errors|striptags }}</div>{% endif %}
-    {% for field in delete_account_form %}
-      <div class="auth-field">
-        <label for="{{ field.id_for_label }}">{{ field.label }}</label>
-        {{ field }}
-        {% if field.help_text %}<small>{{ field.help_text }}</small>{% endif %}
-        {% for error in field.errors %}<small class="auth-field__error">{{ error }}</small>{% endfor %}
-      </div>
-    {% endfor %}
-    <button class="btn btn--danger" type="submit">Supprimer définitivement mon profil</button>
-  </form>
-</section>
-
 {% endblock %}

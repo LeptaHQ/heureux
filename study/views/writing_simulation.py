@@ -45,6 +45,7 @@ from study.simulation import copilot_runtime, writing_evaluation
 from study.simulation.evaluation import (
     PROVIDER_LABELS, REFRESH_FAILED, EvaluationError, available_providers, is_older_report, timed_phase,
 )
+from study.templatetags.study_markdown import render_markdown_prose
 from .simulation import (
     PickerSubject,
     picker_rows,
@@ -924,16 +925,8 @@ def _evaluation_in_progress(attempt, now):
     )
 
 
-def _evaluation_payload(attempt, spec, provider):
-    status = attempt.evaluation_status
+def _report_with_proposal(attempt, spec, provider):
     report = _evaluation_reports(attempt).get(provider)
-    if provider != _evaluation_job_provider(attempt):
-        status = (WritingSimulationEvaluationStatus.READY if report is not None
-                  else WritingSimulationEvaluationStatus.NOT_REQUESTED)
-    stale = (
-        status == WritingSimulationEvaluationStatus.PROCESSING
-        and not _evaluation_in_progress(attempt, timezone.now())
-    )
     if (
         report and report.get("corrections") and "proposalFromCorrections" not in report
         and not (report.get("improvedResponse") or report.get("improvedParts"))
@@ -950,6 +943,23 @@ def _evaluation_payload(attempt, spec, provider):
             position=attempt.position_body if spec.number == 3 else None,
         )
         report = {**report, **proposal}
+    return report
+
+
+def _proposal_edit_payload(edit):
+    return {**edit, "renderedParts": [render_markdown_prose(part) for part in edit["parts"]]}
+
+
+def _evaluation_payload(attempt, spec, provider):
+    status = attempt.evaluation_status
+    report = _report_with_proposal(attempt, spec, provider)
+    if provider != _evaluation_job_provider(attempt):
+        status = (WritingSimulationEvaluationStatus.READY if report is not None
+                  else WritingSimulationEvaluationStatus.NOT_REQUESTED)
+    stale = (
+        status == WritingSimulationEvaluationStatus.PROCESSING
+        and not _evaluation_in_progress(attempt, timezone.now())
+    )
     payload = {
         "status": (
             WritingSimulationEvaluationStatus.UNAVAILABLE
@@ -968,7 +978,7 @@ def _evaluation_payload(attempt, spec, provider):
         or status == WritingSimulationEvaluationStatus.UNAVAILABLE,
     }
     if report and (edit := attempt.proposal_edits.get(provider)):
-        payload["proposalEdit"] = edit
+        payload["proposalEdit"] = _proposal_edit_payload(edit)
     return payload
 
 
@@ -1166,7 +1176,7 @@ def _save_proposal_edit(request, spec, attempts, attempt_id):
     with transaction.atomic():
         attempt = get_object_or_404(attempts.select_for_update(of=("self",)), pk=attempt_id)
         report = (
-            _evaluation_payload(attempt, spec, provider)["report"]
+            _report_with_proposal(attempt, spec, provider)
             if attempt.status == WritingSimulationAttemptStatus.SUBMITTED else None
         )
         proposal_field = "improvedParts" if spec.number == 3 else "improvedResponse"
@@ -1175,7 +1185,7 @@ def _save_proposal_edit(request, spec, attempts, attempt_id):
         edit = {"parts": parts, "wordCount": sum(map(_ee_word_count, parts))}
         attempt.proposal_edits[provider] = edit
         attempts.filter(pk=attempt.pk).update(proposal_edits=attempt.proposal_edits)
-    return JsonResponse({"proposalEdit": edit})
+    return JsonResponse({"proposalEdit": _proposal_edit_payload(edit)})
 
 
 @never_cache

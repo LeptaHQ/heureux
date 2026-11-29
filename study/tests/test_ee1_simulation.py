@@ -989,26 +989,38 @@ class EE1SimulationTests(TestCase):
             evaluation_started_at=timezone.now(), evaluation=evaluation_data,
         )
         edits = {
-            "groq": ["  Bienvenue !\n\nOn se retrouve chez moi.  "],
+            "groq": ["### Bienvenue !\n\nOn se retrouve **chez moi**. <small>À bientôt</small>."],
             "copilot-mai": ["On se retrouve samedi pour dîner."],
+        }
+        rendered = {
+            "groq": ["<h3>Bienvenue !</h3>\n<p>On se retrouve <strong>chez moi</strong>. "
+                     "&lt;small&gt;À bientôt&lt;/small&gt;.</p>\n"],
+            "copilot-mai": ["<p>On se retrouve samedi pour dîner.</p>\n"],
         }
         with patch("study.views.writing_simulation.threading.Thread") as thread, self.captureOnCommitCallbacks(execute=True):
             for provider, parts in edits.items():
                 saved = self.client.patch(endpoint, {"provider": provider, "parts": parts}, content_type="application/json")
                 self.assertEqual(saved.status_code, 200)
-                self.assertEqual(saved.json()["proposalEdit"], {"parts": parts, "wordCount": _ee_word_count(parts[0])})
+                self.assertEqual(saved.json()["proposalEdit"], {
+                    "parts": parts, "wordCount": _ee_word_count(parts[0]), "renderedParts": rendered[provider],
+                })
         thread.assert_not_called()
         for provider, parts in edits.items():
             with self.assertNumQueries(3):
                 result = self.client.get(endpoint, {"provider": provider}).json()
             self.assertEqual(result["status"], "ready")
             self.assertEqual(result["proposalEdit"]["parts"], parts)
+            self.assertEqual(result["proposalEdit"]["renderedParts"], rendered[provider])
             self.assertEqual(result["report"], reports[provider])
         pending = self.client.get(endpoint, {"provider": "copilot-astra"}).json()
         self.assertEqual(pending["status"], "processing")
         self.assertNotIn("proposalEdit", pending)
         attempt.refresh_from_db()
         self.assertEqual((attempt.body, attempt.evaluation), (body, evaluation_data))
+        self.assertEqual(attempt.proposal_edits, {
+            provider: {"parts": parts, "wordCount": _ee_word_count(parts[0])}
+            for provider, parts in edits.items()
+        })
         account = self.client.get(reverse("study:export_account")).json()
         self.assertEqual(account["writing_simulation_attempts"][0]["proposal_edits"], attempt.proposal_edits)
 
@@ -1067,7 +1079,8 @@ class EE1SimulationTests(TestCase):
                     self.assertEqual(response.json()["status"], "processing")
                     self.assertEqual(response.json()["report"], previous)
                 reopened = self.client.get(self._attempt_url(attempt)).context["saved_evaluation"]
-                self.assertEqual((reopened["status"], reopened["proposalEdit"]), ("processing", edits["groq"]))
+                self.assertEqual(reopened["status"], "processing")
+                self.assertEqual(reopened["proposalEdit"]["parts"], edits["groq"]["parts"])
             thread.assert_called_once()
             claim = thread.call_args.kwargs
             error = evaluation.EvaluationError(504, "Bilan hors délai.") if outcome == "timeout" else None

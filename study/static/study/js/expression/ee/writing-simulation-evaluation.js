@@ -81,15 +81,25 @@
   };
 
   const renderProposal = (report, edit) => {
-    const paragraphs = (value) => value.split(/\r?\n[ \t]*\r?\n/).map((part) => text(document.createElement("p"), part));
+    const renderPart = (value, html) => {
+      if (typeof html !== "string") {
+        return value.split(/\r?\n[ \t]*\r?\n/).map((part) => text(document.createElement("p"), part));
+      }
+      const prose = document.createElement("div");
+      prose.className = "markdown-prose";
+      // Only the server's Markdown renderer supplies HTML; the editor keeps the source.
+      prose.innerHTML = html;
+      return [prose];
+    };
     proposalParts = edit?.parts || (report.improvedParts?.length
       ? report.improvedParts : report.improvedResponse ? [report.improvedResponse] : []);
-    const proposal = proposalParts.length === 2
-      ? proposalParts.flatMap((part, index) => [
-        text(document.createElement("h3"), index ? "Point de vue argumenté" : "Synthèse neutre"),
-        ...paragraphs(part),
-      ])
-      : proposalParts.flatMap(paragraphs);
+    const proposal = proposalParts.flatMap((part, index) => {
+      const nodes = renderPart(part, edit?.renderedParts?.[index]);
+      if (proposalParts.length === 2) {
+        nodes.unshift(text(document.createElement("h3"), index ? "Point de vue argumenté" : "Synthèse neutre"));
+      }
+      return nodes;
+    });
     by("proposal-lines").replaceChildren(...proposal);
     by("proposal-rewrite").hidden = !proposal.length;
     editButton.hidden = proposalParts.length !== editFields.length;
@@ -146,8 +156,8 @@
         return;
       }
       renderProposal(report, payload.proposalEdit);
+      text(editStatus, "");
       toggleEditor(false);
-      text(editStatus, "Votre version a été enregistrée.");
     } catch {
       text(editStatus, saveError);
     } finally {

@@ -12,7 +12,7 @@
       </a>
       <span>{{ category.title }} · {{ position }} sur {{ total }}{% if row.entry.essential %} · Essentiel{% endif %}</span>
     </div>
-    <h1>{{ row.entry.label }}</h1>
+    <h1 lang="{{ teaching_lang }}">{{ row.entry.label }}</h1>
   </header>
 
   {% include "study/expression/ee/formulations/partials/formulation_navigation.html" %}
@@ -25,7 +25,7 @@
         </span>
         <div>
           <div class="tache-two-consigne__heading">
-            <h2 id="formulation-focus-title">Formulation à retenir</h2>
+            <h2 id="formulation-focus-title" lang="{{ teaching_lang }}">{% if teaching_lang == "en" %}French phrase{% else %}Formulation à retenir{% endif %}</h2>
             {% include "study/shared/partials/prompt_copy_button.html" with button_class="btn btn--sm prompt-copy-button tache-two-consigne__copy" source_id=row.copy_id label="Copier" success_label="Copiée !" toast_message="Formulation copiée." only %}
           </div>
           <p class="formulation-entry-focus__text" lang="fr">{{ row.entry.french }}</p>
@@ -34,7 +34,7 @@
       {{ row.entry.french|json_script:row.copy_id }}
 
       <section class="card section-card formulation-entry-guidance" aria-labelledby="formulation-guidance-title">
-        <div class="spine-label" id="formulation-guidance-title">Comprendre et appliquer</div>
+        <div class="spine-label" id="formulation-guidance-title" lang="{{ teaching_lang }}">{% if teaching_lang == "en" %}Lesson guide{% else %}Comprendre et appliquer{% endif %}</div>
         {% include "study/expression/ee/formulations/partials/formulation_teaching.html" %}
       </section>
     </div>

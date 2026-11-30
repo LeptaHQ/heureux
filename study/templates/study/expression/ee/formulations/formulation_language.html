@@ -23,7 +23,7 @@
   >
     <header class="section-heading">
       <div>
-        <h2 id="formulation-language-title">{% if with_usage %}Mots, expressions et exemples en contexte{% else %}Expressions et exemples en contexte{% endif %}</h2>
+        <h2 id="formulation-language-title" lang="{{ teaching_lang }}">{% if tache == 2 %}Words, phrases, and examples in context{% elif tache == 3 %}Phrases and examples in context{% else %}Mots, expressions et exemples en contexte{% endif %}</h2>
       </div>
       <div
         class="recall-controls formulation-language-recall"
@@ -50,11 +50,19 @@
     </header>
     <div class="t1-table-shell">
       <table class="t1-table formulation-language-table{% if with_usage %} formulation-language-table--usage{% endif %}">
-        <thead><tr><th scope="col">{% if with_usage %}Mot ou expression{% else %}Expression{% endif %}</th><th scope="col">Sens</th>{% if with_usage %}<th scope="col">Emploi utile</th>{% endif %}<th scope="col">Exemples en contexte</th><th scope="col">Progression</th></tr></thead>
+        <thead>
+          <tr>
+            <th scope="col" lang="{{ teaching_lang }}">{% if tache == 2 %}French word or phrase{% elif tache == 3 %}French phrase{% else %}Mot ou expression{% endif %}</th>
+            <th scope="col" lang="{{ teaching_lang }}">{% if teaching_lang == "en" %}Meaning{% else %}Sens{% endif %}</th>
+            {% if with_usage %}<th scope="col" lang="{{ teaching_lang }}">{% if teaching_lang == "en" %}Usage{% else %}Emploi utile{% endif %}</th>{% endif %}
+            <th scope="col" lang="{{ teaching_lang }}">{% if teaching_lang == "en" %}Examples in context{% else %}Exemples en contexte{% endif %}</th>
+            <th scope="col">Progression</th>
+          </tr>
+        </thead>
         {% for section in language_sections %}
           <tbody aria-labelledby="language-role-{{ section.role }}">
             <tr class="formulation-language-role-row">
-              <th id="language-role-{{ section.role }}" colspan="{% if with_usage %}5{% else %}4{% endif %}" scope="rowgroup">{{ section.title }} <span>{% if with_usage %}{{ section.items|length }} mots et expressions{% else %}{{ section.items|length }} expression{{ section.items|length|pluralize }}{% endif %}</span></th>
+              <th id="language-role-{{ section.role }}" colspan="{% if with_usage %}5{% else %}4{% endif %}" scope="rowgroup" lang="{{ teaching_lang }}">{{ section.title }} <span lang="fr">{% if with_usage %}{{ section.items|length }} mots et expressions{% else %}{{ section.items|length }} expression{{ section.items|length|pluralize }}{% endif %}</span></th>
             </tr>
             {% for row in section.items %}
               <tr id="vocabulaire-{{ row.item_id }}" data-formulation-language-row="{{ row.item_id }}"{% if row.learned %} class="is-status-done"{% endif %}>
@@ -72,9 +80,10 @@
                   ><span data-recall-content>{{ row.item.english }}</span></span>
                 </td>
                 {% if with_usage %}
-                  <td lang="fr">
+                  <td lang="{{ teaching_lang }}">
+                    {# English usage notes include French clues, so hide them in either recall mode. #}
                     <span
-                      data-recall-cell="french"
+                      data-recall-cell="{% if teaching_lang == 'en' %}french english{% else %}french{% endif %}"
                       data-recall-entry="{{ row.item_id }}"
                     ><span data-recall-content>{{ row.item.usage }}</span></span>
                   </td>

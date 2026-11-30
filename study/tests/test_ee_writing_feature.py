@@ -1130,7 +1130,7 @@ class EeWritingPageTests(TestCase):
         for theme in themes["items"]:
             with self.subTest(theme=theme["category"].slug):
                 page = self.client.get(theme["reference_url"])
-                self.assertContains(page, "Emploi utile")
+                self.assertContains(page, '<th scope="col" lang="en">Usage</th>', html=True)
                 self.assertContains(page, "data-formulation-language-row", count=6)
                 source_urls.update(
                     source["url"]
@@ -1138,6 +1138,8 @@ class EeWritingPageTests(TestCase):
                     for example in row["examples"]
                     for source in example["sources"]
                 )
+        travel = self.client.get(themes["items"][0]["url"])
+        self.assertContains(travel, '<td lang="en">Say where you stayed:')
         titles = self.client.get(functions["items"][0]["url"])
         self.assertContains(titles, "Objet : Retour sur notre journée de formation")
         self.assertContains(titles, "Objet : Ma première semaine dans mon nouveau poste")
@@ -1160,6 +1162,24 @@ class EeWritingPageTests(TestCase):
         self.assertEqual(self.client.get(reverse(
             "study:ee_tache_two_formulation_language", args=[hidden_theme],
         )).status_code, 404)
+
+    def test_tache_two_english_guidance_is_visible_and_searchable(self):
+        slug = "objet-nouvelle-personnelle"
+        detail = self.client.get(reverse(
+            "study:ee_tache_two_formulation_entry", args=[slug],
+        ))
+        search = self.client.get(
+            reverse("study:ee_tache_two_formulation_search"),
+            {"q": "employer's name"},
+        )
+        self.assertEqual([row["entry"].slug for row in search.context["rows"]], [slug])
+        for page in (detail, search):
+            self.assertContains(page, '<dt lang="en">When to use it</dt>', html=True)
+            self.assertContains(page, '<dd lang="en">A subject line can sound friendly.')
+            self.assertContains(page, '<dt lang="en">Structure and grammar</dt>', html=True)
+            self.assertContains(page, '<dd lang="en">Choose the preposition that fits')
+            self.assertContains(page, '<dd lang="en">Write the subject line for an email to a friend')
+            self.assertContains(page, "Objet : Ma première semaine dans mon nouveau poste")
 
     def test_tache_two_annotations_and_learning_keep_private_task_progress(self):
         entry = get_ee_formulations(2).entries[0]

@@ -1,8 +1,8 @@
 <dl class="formulation-teaching">
-  <dt>Sens en anglais</dt><dd lang="en">{{ row.entry.english }}</dd>
-  <dt>Quand l’utiliser</dt><dd>{{ row.entry.usage }}</dd>
-  <dt>Construction et grammaire</dt><dd>{{ row.entry.grammar }}</dd>
-  <dt>Exemple{{ row.examples|length|pluralize }} du modèle de référence</dt>
+  <dt lang="{{ teaching_lang }}">{% if teaching_lang == "en" %}Meaning{% else %}Sens en anglais{% endif %}</dt><dd lang="en">{{ row.entry.english }}</dd>
+  <dt lang="{{ teaching_lang }}">{% if teaching_lang == "en" %}When to use it{% else %}Quand l’utiliser{% endif %}</dt><dd lang="{{ teaching_lang }}">{{ row.entry.usage }}</dd>
+  <dt lang="{{ teaching_lang }}">{% if teaching_lang == "en" %}Structure and grammar{% else %}Construction et grammaire{% endif %}</dt><dd lang="{{ teaching_lang }}">{{ row.entry.grammar }}</dd>
+  <dt lang="{{ teaching_lang }}">{% if teaching_lang == "en" %}Model example{{ row.examples|length|pluralize }}{% else %}Exemple{{ row.examples|length|pluralize }} du modèle de référence{% endif %}</dt>
   <dd
     id="formulation-reference-examples-{{ row.entry.slug }}"
     data-recall-catalog
@@ -49,5 +49,6 @@
       {% endfor %}
     </ol>
   </dd>
-  <dt>À vous d’adapter</dt><dd>{{ row.entry.transfer_prompt }}<p class="muted">Dites ou écrivez votre phrase sur votre propre support. Cet exercice n’est ni enregistré ni corrigé automatiquement.</p></dd>
+  <dt lang="{{ teaching_lang }}">{% if teaching_lang == "en" %}Try it yourself{% else %}À vous d’adapter{% endif %}</dt>
+  <dd lang="{{ teaching_lang }}">{{ row.entry.transfer_prompt }}<p class="muted">{% if teaching_lang == "en" %}Write your own sentence. This exercise isn't saved or graded.{% else %}Dites ou écrivez votre phrase sur votre propre support. Cet exercice n’est ni enregistré ni corrigé automatiquement.{% endif %}</p></dd>
 </dl>

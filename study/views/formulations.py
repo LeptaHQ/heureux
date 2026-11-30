@@ -30,15 +30,15 @@ from .helpers import _route_task
 FILTER_KEYS = ("q", "status")
 LEGACY_FILTER_KEYS = (*FILTER_KEYS, "category", "theme", "essential")
 LANGUAGE_ROLE_LABELS = {
-    "vocabulary": "Vocabulaire courant",
-    "reporting": "Présenter les documents",
-    "notion": "Notions clés",
-    "collocation": "Associations utiles",
-    "benefit": "Bienfaits et avantages",
-    "risk": "Limites et risques",
-    "condition": "Conditions de réussite",
+    "vocabulary": "Everyday vocabulary",
+    "reporting": "Introduce the source documents",
+    "notion": "Key concepts",
+    "collocation": "Useful word combinations",
+    "benefit": "Benefits",
+    "risk": "Limitations and risks",
+    "condition": "Conditions for success",
     "solution": "Solutions",
-    "mechanism": "Mécanismes d’argumentation",
+    "mechanism": "How it works",
 }
 
 
@@ -100,6 +100,16 @@ def collection_url(kind, slug="", filters=None, *, tache=3):
     args = [slug] if slug else []
     url = reverse(route, args=args)
     return url + ("?" + urlencode(filters) if filters else "")
+
+
+def _page_context(task, *, tache):
+    return {
+        "part": task.part,
+        "task": task,
+        "tache": tache,
+        "directory_url": collection_url("directory", tache=tache),
+        "teaching_lang": "fr" if tache == 1 else "en",
+    }
 
 
 def _selection(entries, categories, filters, learned, started):
@@ -208,7 +218,11 @@ def _entry_row(entry, categories, learned, started, sources, *, tache):
 def _language_sections(
     language_bank, source_urls, category_slug, learned, *, tache,
 ):
-    grouped = {role: [] for role in LANGUAGE_ROLE_LABELS}
+    labels = (
+        {"vocabulary": "Vocabulaire courant"} if tache == 1
+        else LANGUAGE_ROLE_LABELS
+    )
+    grouped = {role: [] for role in labels}
     for item in language_bank:
         role = item.role or "reporting"
         item_id = formulation_language_item_id(
@@ -245,7 +259,7 @@ def _language_sections(
             "title": title,
             "items": grouped[role],
         }
-        for role, title in LANGUAGE_ROLE_LABELS.items()
+        for role, title in labels.items()
         if grouped[role]
     )
 
@@ -353,20 +367,24 @@ def formulations(request, tache=3):
                     )
                 )
     return render(request, "study/expression/ee/formulations/formulation_directory.html", {
-        "part": task.part,
-        "task": task,
+        **_page_context(task, tache=tache),
         "progress": progress,
         "return_url": reverse(ROUTES[tache]["directory"]),
-        "directory_url": reverse(ROUTES[tache]["directory"]),
-        "tache": tache,
         "tables": (
             {
                 "slug": "functions",
                 "title": "Fonctions d’écriture",
-                "description": (
-                    "De l’objet du courriel ou du titre jusqu’au bilan et à la formule de fin."
-                    if tache == 2 else "Les formulations classées par étape de la réponse."
-                ),
+                "description": {
+                    1: "Les formulations classées par étape de la réponse.",
+                    2: (
+                        "Find phrases for each step, from the subject line or title "
+                        "to your takeaway and sign-off."
+                    ),
+                    3: (
+                        "Find phrases for each step, from the title and summary "
+                        "to your argument and conclusion."
+                    ),
+                }[tache],
                 "items": function_items,
                 "progress": _progress(
                     [
@@ -389,12 +407,12 @@ def formulations(request, tache=3):
                         "inviter, demander et conseiller selon chaque situation."
                     ),
                     2: (
-                        "Du vocabulaire et des formulations pour raconter une expérience, "
-                        "en faire le bilan et donner des conseils."
+                        "Explore vocabulary and phrases for telling a story, reflecting on "
+                        "what happened, and giving advice."
                     ),
                     3: (
-                        "Des arguments, bénéfices, limites et solutions prêts "
-                        "à adapter aux sujets fréquents."
+                        "Explore ways to explain benefits, weigh drawbacks, and suggest "
+                        "solutions for common topics."
                     )
                 }[tache],
                 "items": theme_items,
@@ -428,12 +446,12 @@ def _collection_definition(catalog, kind, slug):
                     "formuler une demande et conclure."
                 ),
                 2: (
-                    "Des formulations pour choisir un objet ou un titre, mettre les faits "
-                    "dans l’ordre, expliquer votre avis et terminer selon le destinataire."
+                    "Choose a subject line or title, tell what happened in order, explain "
+                    "what you thought, and close in a way that suits your reader."
                 ),
                 3: (
-                    "Les formulations indispensables pour synthétiser, prendre "
-                    "position, développer deux raisons et conclure."
+                    "Summarize what the documents say, take a position, develop two reasons "
+                    "for it, and draw a conclusion."
                 ),
             }[catalog.tache],
             "entries": [entry for entry in catalog.entries if entry.essential],
@@ -446,6 +464,8 @@ def _collection_definition(catalog, kind, slug):
             "description": (
                 "Rechercher une construction, un argument ou une situation "
                 "dans tout le catalogue."
+                if catalog.tache == 1
+                else "Search the full collection for a structure, an argument, or a situation."
             ),
             "entries": list(catalog.entries),
             "category": None,
@@ -500,11 +520,8 @@ def formulation_collection(request, kind, slug="", tache=3):
         definition["category"], tache=tache,
     )
     return render(request, "study/expression/ee/formulations/formulations.html", {
-        "part": task.part,
-        "task": task,
+        **_page_context(task, tache=tache),
         "annotation_task": task,
-        "tache": tache,
-        "directory_url": reverse(ROUTES[tache]["directory"]),
         "definition": definition,
         "filters": filters,
         "filter_fields": filters.items(),
@@ -560,11 +577,8 @@ def formulation_entry(request, slug, tache=3):
     )
     kind = "function" if category.kind == "function" else "theme"
     return render(request, "study/expression/ee/formulations/formulation_entry.html", {
-        "part": task.part,
-        "task": task,
+        **_page_context(task, tache=tache),
         "annotation_task": task,
-        "tache": tache,
-        "directory_url": reverse(ROUTES[tache]["directory"]),
         "row": row,
         "category": category,
         "overall_progress": overall_progress,
@@ -613,10 +627,7 @@ def formulation_language_reference(request, slug, tache=3):
         for source_key, _field in example.provenance
     }, tache=tache)
     return render(request, "study/expression/ee/formulations/formulation_language.html", {
-        "part": task.part,
-        "task": task,
-        "tache": tache,
-        "directory_url": reverse(ROUTES[tache]["directory"]),
+        **_page_context(task, tache=tache),
         "category": category,
         "with_usage": tache in EE_WRITING_TASKS,
         "language_bank": language_bank,

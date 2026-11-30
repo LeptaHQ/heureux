@@ -235,8 +235,12 @@
       return Array.from(catalog.querySelectorAll("[data-recall-cell]"));
     }
 
-    function cellColumn(cell) {
-      return cell.dataset.recallCell || "";
+    function cellColumns(cell) {
+      return (cell.dataset.recallCell || "").match(/\S+/g) || [];
+    }
+
+    function isActiveCell(cell) {
+      return cellColumns(cell).includes(activeColumn);
     }
 
     function buttonForColumn(column) {
@@ -283,8 +287,7 @@
     }
 
     function syncCell(cell) {
-      var column = cellColumn(cell);
-      var interactive = column === activeColumn;
+      var interactive = isActiveCell(cell);
       var revealed =
         interactive &&
         entryCells(cell).some(function (candidate) {
@@ -309,8 +312,8 @@
       cell.setAttribute(
         "aria-label",
         revealed
-          ? "Masquer " + columnLabel(column) + " : " + entryText(cell)
-          : "Révéler " + columnLabel(column) + " de cette fiche"
+          ? "Masquer " + columnLabel(activeColumn) + " : " + entryText(cell)
+          : "Révéler " + columnLabel(activeColumn) + " de cette fiche"
       );
       cell.setAttribute(
         "title",
@@ -321,11 +324,7 @@
 
     function syncRecallMode() {
       var cells = currentCells();
-      var availableColumns = new Set(
-        cells.map(function (cell) {
-          return cellColumn(cell);
-        })
-      );
+      var availableColumns = new Set(cells.flatMap(cellColumns));
 
       if (activeColumn && !availableColumns.has(activeColumn) &&
           !catalog.matches("[data-annotation-list]")) {
@@ -374,7 +373,7 @@
     }
 
     function toggleCell(cell) {
-      if (cellColumn(cell) !== activeColumn) return;
+      if (!isActiveCell(cell)) return;
       var reveal = !cell.classList.contains("is-revealed");
       entryCells(cell).forEach(function (candidate) {
         candidate.classList.toggle("is-revealed", reveal);

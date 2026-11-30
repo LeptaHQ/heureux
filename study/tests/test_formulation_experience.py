@@ -76,9 +76,11 @@ class FormulationExperienceTests(TestCase):
         )
         self.assertNotContains(response, "data-formulation-practice")
         self.assertContains(response, "Essentiels · Fonction d’écriture")
-        self.assertContains(response, "Sens en anglais")
-        self.assertContains(response, "Construction et grammaire")
-        self.assertContains(response, "Exemple du modèle de référence")
+        for label in (
+            "Meaning", "When to use it", "Structure and grammar",
+            "Model example", "Try it yourself",
+        ):
+            self.assertContains(response, f'<dt lang="en">{label}</dt>', html=True)
         self.assertContains(
             response,
             'data-recall-controls="formulation-reference-examples-cadre-0"',
@@ -102,7 +104,10 @@ class FormulationExperienceTests(TestCase):
             "study:ee_formulation_entry", args=["cadre-0"],
         ))
         self.assertContains(response, "formulation-entry-lesson")
-        self.assertContains(response, "Comprendre et appliquer")
+        self.assertContains(response, "Lesson guide")
+        self.assertContains(
+            response, '<dt lang="en">Structure and grammar</dt>', html=True,
+        )
         self.assertContains(response, "formulation-entry-focus__text")
         self.assertContains(
             response,
@@ -635,6 +640,10 @@ class EeTacheOneFormulationExperienceTests(TestCase):
             ),
         )
         self.assertContains(response, ">Réponse</span>")
+        self.assertContains(
+            response, '<dt lang="fr">Quand l’utiliser</dt>', html=True,
+        )
+        self.assertNotContains(response, "Structure and grammar")
         self.assertNotContains(
             response,
             reverse(

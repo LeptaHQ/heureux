@@ -34,8 +34,8 @@
     {% for topic in item.topics %}
       <tr id="formulation-{{ topic.slug }}" class="t1-table__row subject-table-row formulation-subtopic-row is-status-{{ topic.status }}" data-formulation-topic-row data-formulation-row="{{ topic.slug }}">
         <td class="t1-table__subject">
-          <a class="subject-table-row-link" href="{{ topic.url }}" target="_blank" rel="noopener noreferrer">{{ topic.label }}</a>
-          <span class="t1-table__subject-date">{{ topic.french }}</span>
+          <a class="subject-table-row-link" href="{{ topic.url }}" target="_blank" rel="noopener noreferrer" lang="{{ teaching_lang }}">{{ topic.label }}</a>
+          <span class="t1-table__subject-date" lang="fr">{{ topic.french }}</span>
         </td>
         <td class="t1-table__versions">{% if topic.essential %}Essentiel{% else %}Leçon{% endif %}</td>
         <td class="t1-table__progress-cell">

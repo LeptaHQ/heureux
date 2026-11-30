@@ -1245,7 +1245,11 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(preview.locator("p br")).to_have_count(1)
         expect(preview).to_contain_text("<Résumé>")
         expect(preview.get_by_role("listitem")).to_have_text(["Dans le train", "À l’hôtel"])
-        self.assert_no_horizontal_overflow()
+        tools = proposal.locator(".lv-writing-proposal-tools")
+        for width in (1280, 320):
+            self.page.set_viewport_size({"width": width, "height": 900})
+            self.assertAlmostEqual(preview.bounding_box()["width"], tools.bounding_box()["width"], delta=1)
+            self.assert_no_horizontal_overflow()
         expect(proposal.locator("[data-writing-rewrite-note]")).to_be_hidden()
         expect(self.page.locator("#lv-level")).to_have_text("12/20")
         copy.click()

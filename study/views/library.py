@@ -3209,6 +3209,21 @@ def subject_retry(request, part_slug, task_slug, target_type, target_id):
     ):
         canonical_id = task.pk
         fallback_url = reverse(f"study:eo{task_slug[-1]}_topic_picker")
+    elif (
+        target_type == "formulation" and part_slug == "ee"
+        and task_slug in ("tache-1", "tache-2", "tache-3")
+    ):
+        tache = int(task_slug[-1])
+        entry = next(
+            (entry for entry in get_ee_formulations(tache).entries if entry.slug == target_id),
+            None,
+        )
+        if entry is None:
+            raise Http404
+        canonical_id = entry.content_key
+        fallback_url = reverse(
+            routing.FORMULATION_ROUTE_NAMES[tache]["entry"], args=[entry.slug],
+        )
     else:
         raise Http404
 

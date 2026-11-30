@@ -793,12 +793,14 @@ def export_account(request):
             .values("completed_at", response_key=F("response__content_key"))
         ),
         "subject_retries": [
-            {"response_key": response_key, "sujet": sujet, "part": part, "task": task, "created_at": created_at}
-            for created_at, response_key, sujet, part, task in request.user.subject_retries
+            {"response_key": response_key, "sujet": sujet, "formulation_key": formulation_key,
+             "part": part, "task": task, "created_at": created_at}
+            for created_at, response_key, sujet, formulation_key, part, task in request.user.subject_retries
             .order_by("created_at", "pk").values_list(
                 "created_at",
                 "response__content_key",
                 "sujet__slug",
+                "formulation_key",
                 Coalesce("response__theme__task__part__slug", "sujet__task__part__slug", "training_task__part__slug"),
                 Coalesce("response__theme__task__slug", "sujet__task__slug", "training_task__slug"),
             )

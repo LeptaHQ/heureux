@@ -1800,7 +1800,9 @@ class EeTacheThreePageTests(TestCase):
         )
         self.assertNotContains(response, "AI Practice Prompt")
         self.assertNotContains(response, "memory-overview-hero__metrics")
-        self.assertContains(response, "formulations apprises")
+        self.assertTemplateUsed(response, "study/shared/partials/destination_link.html")
+        self.assertNotContains(response, "task-choice-card")
+        self.assertNotContains(response, "progress-summary")
         self.assertNotContains(response, 'data-writing-methodology="3"')
         self.assertNotContains(response, "formation-tcfcanada")
         self.assertNotContains(

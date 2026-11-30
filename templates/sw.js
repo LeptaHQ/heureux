@@ -1,5 +1,5 @@
 {% load static %}/* Heureux service worker — offline app shell. */
-var CACHE = "heureux-v311";
+var CACHE = "heureux-v312";
 var SHELL = [
   "{% url 'offline' %}",
   "{% static 'study/css/app.css' %}?v=326",
@@ -18,7 +18,7 @@ var SHELL = [
   "{% static 'study/js/expression/eo/tache_3/eo3-response-languages.js' %}?v=1",
   "{% static 'study/js/expression/subject-directory.js' %}?v=3",
   "{% static 'study/js/expression/subject-progress.js' %}?v=7",
-  "{% static 'study/js/expression/subject-retry.js' %}?v=1",
+  "{% static 'study/js/expression/subject-retry.js' %}?v=2",
   "{% static 'study/js/expression/ee/writing-word-count.js' %}?v=2",
   "{% static 'study/js/comprehension/comprehension-progress.js' %}?v=4",
   "{% static 'study/js/expression/memory-progress.js' %}?v=4",

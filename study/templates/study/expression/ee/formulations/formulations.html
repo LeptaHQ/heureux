@@ -113,6 +113,7 @@
 {% endblock %}
 {% block scripts %}
 {{ block.super }}
+{% include "study/expression/partials/subject_progress_script.html" %}
 <script src="{% static 'study/js/shared/prompt-copy.js' %}?v=3"></script>
 <script src="{% static 'study/js/expression/ee/formulations/formulation-progress.js' %}?v=2"></script>
 {% endblock %}

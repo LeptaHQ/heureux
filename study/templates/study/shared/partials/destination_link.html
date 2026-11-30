@@ -1,5 +1,5 @@
 {% if url %}
-  <a class="home-destination home-destination--{{ tone }}{% if available is False %} home-destination--soon{% endif %}"{% if task_slug %} data-expression-task="{{ task_slug }}"{% endif %} href="{{ url }}"{% if title_id %} aria-labelledby="{{ title_id }}"{% endif %}>
+  <a class="home-destination home-destination--{{ tone }}{% if available is False %} home-destination--soon{% endif %}"{% if task_slug %} data-expression-task="{{ task_slug }}"{% endif %}{% if choice %} data-task-choice="{{ choice }}"{% endif %} href="{{ url }}"{% if title_id %} aria-labelledby="{{ title_id }}"{% endif %}>
 {% else %}
   <article class="home-destination home-destination--{{ tone }}" aria-disabled="true">
 {% endif %}

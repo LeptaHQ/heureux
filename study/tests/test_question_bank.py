@@ -2667,19 +2667,19 @@ class QuestionBankViewTests(TestCase):
         self.assertNotContains(response, "prompt-copy.js")
         self.assertContains(
             response,
-            "data-tache-two-overview-panel",
+            "data-task-choice",
             count=2,
         )
         self.assertContains(
             response,
             (
                 'id="theme-vocabulary-overview-panel-title">'
-                "Vocabulaire par thème</h2>"
+                "Vocabulaire par thème</strong>"
             ),
         )
         self.assertContains(
             response,
-            'id="subject-overview-panel-title">Sujets</h2>',
+            'id="subject-overview-panel-title">Sujets</strong>',
         )
         self.assertNotContains(response, "lots terminés")
         self.assertNotContains(response, "sujets terminés")

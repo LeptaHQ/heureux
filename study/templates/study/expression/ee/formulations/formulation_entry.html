@@ -42,11 +42,11 @@
     <aside class="detail-side">
       <section class="card section-card response-sidebar-card response-sidebar-card--status formulation-entry-progress">
         <div class="spine-label">Progression</div>
-        <div class="formulation-entry-progress__status">
+        <div class="subject-progress-control">
           <span class="progress-status progress-status--{{ row.status }}" data-formulation-status="{{ row.entry.slug }}">{% if row.status == "done" %}Apprise{% elif row.status == "active" %}En cours{% else %}À apprendre{% endif %}</span>
-          <span><span data-formulation-progress-summary="{{ category.slug }}">{{ progress.completed }}/{{ progress.total }}</span> dans {{ category.title }}</span>
+          {% include "study/expression/ee/formulations/partials/formulation_learned.html" %}
         </div>
-        {% include "study/expression/ee/formulations/partials/formulation_learned.html" %}
+        <p class="formulation-entry-progress__status"><span><span data-formulation-progress-summary="{{ category.slug }}">{{ progress.completed }}/{{ progress.total }}</span> dans {{ category.title }}</span></p>
       </section>
     </aside>
   </div>
@@ -56,6 +56,7 @@
 {% endblock %}
 {% block scripts %}
 {{ block.super }}
+{% include "study/expression/partials/subject_progress_script.html" %}
 <script src="{% static 'study/js/shared/prompt-copy.js' %}?v=3"></script>
 <script src="{% static 'study/js/expression/ee/formulations/formulation-progress.js' %}?v=2"></script>
 {% endblock %}

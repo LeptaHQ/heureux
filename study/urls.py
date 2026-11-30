@@ -549,6 +549,13 @@ urlpatterns = [
         name="writing_sujet_completion",
     ),
     path(
+        "expression/ecrite/<slug:task_slug>/"
+        "formulations/fiches/<slug:target_id>/a-refaire/",
+        views.subject_retry,
+        {"part_slug": "ee", "target_type": "formulation"},
+        name="formulation_retry",
+    ),
+    path(
         "expression/<expression_part:part_slug>/<slug:task_slug>/"
         "sujets/a-refaire/<slug:target_type>/<int:target_id>/",
         views.subject_retry,

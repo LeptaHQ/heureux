@@ -1,6 +1,11 @@
-<button type="submit" role="checkbox" data-subject-label="{{ label }}"
+<button type="submit" role="checkbox"{% if formulation %}
+  data-formulation-progress-button
+  data-formulation-complete-aria="Remettre à apprendre : {{ label }}"
+  data-formulation-incomplete-aria="Marquer comme apprise : {{ label }}"
+  data-formulation-complete-title="Apprise"
+  data-formulation-incomplete-title="Marquer comme apprise"{% else %} data-subject-label="{{ label }}"{% endif %}
   aria-checked="{{ completed|yesno:'true,false' }}"
-  aria-label="{% if completed %}Marquer ce sujet comme non terminé : {% else %}Marquer ce sujet comme terminé : {% endif %}{{ label }}"
-  title="{% if completed %}Sujet terminé{% else %}Marquer comme terminé{% endif %}">
+  aria-label="{% if formulation %}{% if completed %}Remettre à apprendre : {% else %}Marquer comme apprise : {% endif %}{% elif completed %}Marquer ce sujet comme non terminé : {% else %}Marquer ce sujet comme terminé : {% endif %}{{ label }}"
+  title="{% if formulation %}{% if completed %}Apprise{% else %}Marquer comme apprise{% endif %}{% elif completed %}Sujet terminé{% else %}Marquer comme terminé{% endif %}">
   {% include "study/shared/partials/ui_icon.html" with name="check" only %}
 </button>

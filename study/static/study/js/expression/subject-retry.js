@@ -23,7 +23,9 @@
         "Marquer ce sujet comme terminé : ") + button.dataset.subjectLabel);
       button.title = checked ? "Sujet terminé" : "Marquer comme terminé";
     } else {
-      button.title = checked ? "Retirer des sujets à refaire" : "Garder dans les sujets à refaire";
+      button.title = checked ?
+        button.dataset.retryMarkedTitle || "Retirer des sujets à refaire" :
+        button.dataset.retryUnmarkedTitle || "Garder dans les sujets à refaire";
     }
   }
 

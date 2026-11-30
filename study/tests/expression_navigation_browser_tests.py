@@ -1,8 +1,10 @@
 """Opt-in browser coverage for metadata-only Expression navigation."""
 
 import os
+from io import StringIO
 
 from django.contrib.staticfiles.testing import StaticLiveServerTestCase
+from django.core.management import call_command
 from django.urls import reverse
 from playwright.sync_api import expect, sync_playwright
 
@@ -19,7 +21,9 @@ class ExpressionNavigationBrowserTests(StaticLiveServerTestCase):
         os.environ["DJANGO_ALLOW_ASYNC_UNSAFE"] = "true"
         super().setUpClass()
         cls.playwright = sync_playwright().start()
-        cls.browser = cls.playwright.chromium.launch()
+        cls.browser = getattr(
+            cls.playwright, os.environ.get("PLAYWRIGHT_BROWSER", "chromium"),
+        ).launch()
 
     @classmethod
     def tearDownClass(cls):
@@ -144,18 +148,59 @@ class ExpressionNavigationBrowserTests(StaticLiveServerTestCase):
                     page.keyboard.press("Enter")
                     expect(page).to_have_url(self.live_server_url + reverse(f"study:{picker}"))
 
-    def test_oral_task_two_keeps_cards_without_statistics_or_retired_practice(self):
-        page = self.context().new_page()
-        for width in (390, 1280):
-            with self.subTest(width=width):
+    def test_task_overview_shortcuts_reuse_hub_links_with_or_without_javascript(self):
+        call_command("import_content", stdout=StringIO())
+        destinations = (
+            ("eo", "tache-2", (
+                ("Vocabulaire par thème", reverse("study:tache_two_theme_vocabulary")),
+                ("Sujets", reverse("study:task_browse", args=["eo", "tache-2"])),
+            )),
+            ("eo", "tache-3", (
+                ("Sujets", reverse("study:task_browse", args=["eo", "tache-3"])),
+            )),
+            *(
+                ("ee", f"tache-{number}", (
+                    ("Sujets", reverse("study:task_browse", args=["ee", f"tache-{number}"])),
+                    ("Formulations", reverse(f"study:{prefix}_formulations")),
+                ))
+                for number, prefix in ((1, "ee_tache_one"), (2, "ee_tache_two"), (3, "ee"))
+            ),
+        )
+        for javascript in (False, True):
+            context = self.context(javascript=javascript)
+            context.add_init_script("localStorage.setItem('collectionViewMode', 'table')")
+            page = context.new_page()
+            for width in (320, 390, 1280):
                 page.set_viewport_size({"width": width, "height": 900})
-                page.goto(f"{self.live_server_url}/expression/orale/tache-2/")
-                panels = page.locator("[data-tache-two-overview-panel]")
-                expect(panels).to_have_count(2)
-                for panel in panels.all():
-                    bounds = panel.bounding_box()
-                    action = panel.locator(".tache-two-overview-panel__action").bounding_box()
-                    self.assertGreaterEqual(bounds["height"], 200)
-                    self.assertLess(bounds["x"] + bounds["width"] - action["x"] - action["width"], 24)
-                expect(page.locator("[data-prompt-copy], .eo2-guidelines")).to_have_count(0)
-                expect(page.locator(".tache-two-overview-panel__facts, .progress-summary")).to_have_count(0)
+                page.goto(self.live_server_url + reverse("study:expression"))
+                hub_spacing = page.locator("a.home-destination").first.evaluate(
+                    "el => [getComputedStyle(el).padding, getComputedStyle(el).minHeight]"
+                )
+                for part, task, choices in destinations:
+                    with self.subTest(javascript=javascript, width=width, part=part, task=task):
+                        page.goto(self.live_server_url + reverse("study:task_detail", args=[part, task]))
+                        links = page.locator(".home-destinations > a[data-task-choice]")
+                        expect(links).to_have_count(len(choices))
+                        for link, (title, url) in zip(links.all(), choices):
+                            expect(link).to_have_accessible_name(title)
+                            expect(link).to_have_attribute("href", url)
+                            expect(link.locator(".home-destination__icon")).to_be_visible()
+                            expect(link.locator(".home-destination__copy > span")).to_be_visible()
+                            expect(link.locator(".home-destination__arrow")).to_be_visible()
+                            self.assertEqual(link.evaluate(
+                                "el => [getComputedStyle(el).padding, getComputedStyle(el).minHeight]"
+                            ), hub_spacing)
+                        if len(choices) > 1:
+                            first, second = links.first.bounding_box(), links.last.bounding_box()
+                            if width == 1280:
+                                self.assertAlmostEqual(first["y"], second["y"], delta=1)
+                            else:
+                                self.assertGreater(second["y"], first["y"])
+                        expect(page.locator(
+                            ".task-choice-card, .tache-two-overview-panel, .progress-summary"
+                        )).to_have_count(0)
+                        self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"), width)
+                        links.first.focus()
+                        expect(links.first).to_be_focused()
+                        page.keyboard.press("Enter")
+                        expect(page).to_have_url(self.live_server_url + choices[0][1])

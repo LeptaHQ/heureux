@@ -89,7 +89,10 @@ class FormulationExperienceTests(TestCase):
         self.assertContains(response, 'data-recall-column="english"', count=2)
         self.assertContains(response, 'data-recall-cell="french"', count=2)
         self.assertContains(response, 'data-recall-cell="english"', count=2)
-        self.assertContains(response, "Je sais reproduire et adapter")
+        self.assertNotContains(response, "Je sais reproduire et adapter")
+        self.assertContains(response, "data-formulation-progress-button", count=2)
+        self.assertContains(response, 'role="checkbox"', count=2)
+        self.assertContains(response, "data-subject-retry-key", count=2)
         self.assertContains(response, reverse("study:response_detail", args=[
             "ee", "tache-3", self.response.prompts.first().pk,
         ]))
@@ -109,6 +112,12 @@ class FormulationExperienceTests(TestCase):
             response, '<dt lang="en">Structure and grammar</dt>', html=True,
         )
         self.assertContains(response, "formulation-entry-focus__text")
+        self.assertTemplateUsed(response, "study/expression/partials/subject_retry_form.html")
+        self.assertTemplateUsed(response, "study/shared/partials/subject_completion_button.html")
+        self.assertTemplateUsed(response, "study/expression/partials/subject_progress_script.html")
+        self.assertContains(response, "subject-directory.js")
+        self.assertContains(response, "subject-retry.js")
+        self.assertNotContains(response, "Je sais reproduire et adapter")
         self.assertContains(
             response,
             'data-annotation-source-key="formulation:ee3:v1:cadre-0"',

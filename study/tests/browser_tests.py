@@ -2421,7 +2421,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         )
         self.assertEqual(
             len(
-                self.page.locator(".task-choice-grid").evaluate(
+                self.page.locator(".home-destinations").evaluate(
                     "element => getComputedStyle(element)"
                     ".gridTemplateColumns.split(' ')"
                 )
@@ -3453,9 +3453,9 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             expect(teaching.get_by_text("Structure and grammar", exact=True)).to_be_visible()
             expect(teaching.locator('dd[lang="en"]', has_text="the verb's base form")).to_be_visible()
             expect(teaching.locator('blockquote[lang="fr"]').first).to_be_visible()
-            learned = page.locator(".formulation-learned button")
+            learned = page.locator("[data-formulation-progress-button]")
             learned.click()
-            expect(learned).to_contain_text("Apprise")
+            expect(learned).to_have_attribute("aria-checked", "true")
             self.assertIn("#formulation-", page.url)
             self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"), 390)
         finally:
@@ -5618,7 +5618,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.set_viewport_size({"width": 1280, "height": 850})
         self.page.goto(self.live_server_url + part_path)
         task_card = self.page.locator(
-            f'.deck[href="{overview_path}"]'
+            f'.home-destination[href="{overview_path}"]'
         ).first
         task_card.wait_for()
         self.assertEqual(task_card.locator(".deck__progress-copy").count(), 0)
@@ -5630,12 +5630,12 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         ).wait_for()
         self.assertEqual(self.page.locator("[data-prompt-copy], .eo2-guidelines").count(), 0)
         overview_panels = self.page.locator(
-            "[data-tache-two-overview-panel]"
+            "[data-task-choice]"
         )
         self.assertEqual(overview_panels.count(), 2)
         self.assertEqual(
             len(
-                self.page.locator(".tache-two-overview-grid").evaluate(
+                self.page.locator(".home-destinations").evaluate(
                     "element => getComputedStyle(element)"
                     ".gridTemplateColumns.split(' ')"
                 )
@@ -5643,18 +5643,14 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             2,
         )
         self.assertEqual(
-            overview_panels.nth(0).get_by_role(
-                "heading",
-                name="Vocabulaire par thème",
-                exact=True,
+            overview_panels.nth(0).locator(".home-destination__copy > strong").filter(
+                has_text="Vocabulaire par thème",
             ).count(),
             1,
         )
         self.assertEqual(
-            overview_panels.nth(1).get_by_role(
-                "heading",
-                name="Sujets",
-                exact=True,
+            overview_panels.nth(1).locator(".home-destination__copy > strong").filter(
+                has_text="Sujets",
             ).count(),
             1,
         )
@@ -5680,7 +5676,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.set_viewport_size({"width": 320, "height": 700})
         self.assertEqual(
             len(
-                self.page.locator(".tache-two-overview-grid").evaluate(
+                self.page.locator(".home-destinations").evaluate(
                     "element => getComputedStyle(element)"
                     ".gridTemplateColumns.split(' ')"
                 )
@@ -7871,12 +7867,12 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.set_viewport_size({"width": 1280, "height": 850})
         self.page.goto(self.live_server_url + overview_path)
         theme_vocabulary_heading = self.page.get_by_role(
-            "heading",
+            "link",
             name="Vocabulaire par thème",
             exact=True,
         )
         subject_heading = self.page.get_by_role(
-            "heading",
+            "link",
             name="Sujets",
             exact=True,
         )
@@ -7895,10 +7891,10 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         )
         self.assertEqual(
             self.page.locator(
-                ".tache-two-overview-panel "
+                ".home-destinations "
                 ".progress-summary"
             ).count(),
-            2,
+            0,
         )
 
         self.page.goto(self.live_server_url + index_path)

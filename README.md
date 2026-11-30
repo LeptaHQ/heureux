@@ -60,10 +60,11 @@ they do not cache progress or change the page's private/no-store policy.
 
 The Expression hub and oral/written landing pages are metadata-only navigation:
 titles, descriptions, icons and links, without catalogue/progress/due counts or
-statistics requests. Oral and written task links use the same flat, compact layout
-regardless of the saved collection view. EO/EE task overviews aggregate only
-the study progress they display without constructing full subject directories
-or review links.
+statistics requests. Oral and written task links and their overview shortcuts
+reuse `destination_link.html`: a circular icon, title, description and arrow in
+the same flat, compact layout regardless of the saved collection view. Overview
+shortcuts no longer repeat card counts or progress bars; learning pages retain
+their progress controls.
 **Simulation** sits between **Notes** and search in the main navigation and opens
 `/simulation/`. Its written and oral tracks reuse the compact Expression task
 links and show the word limits or timings. **Stats** is in the profile dropdown,
@@ -839,7 +840,8 @@ stays full-width, and the lot links work with keyboard controls or without JavaS
 
 ## EE writing formulations
 
-`/expression/ecrite/tache-1/formulations/` and
+`/expression/ecrite/tache-1/formulations/`,
+`/expression/ecrite/tache-2/formulations/` and
 `/expression/ecrite/tache-3/formulations/` are the EE writing toolkits. Each
 catalogue organizes formulations into writing functions and subject themes. EE1
 covers practical messages: opening and closing, setting context, invitations,
@@ -868,6 +870,10 @@ examples supported by the effective Partie 1 and Partie 2 responses. Each expres
 has a private completion checkmark, and the page header reports learned entries
 against the category total. Learned status is the learner's own assessment of being
 able to reproduce and adapt the formulation or expression, not an exam score.
+Formulation lessons and subdivision pages reuse the subject pages' circular
+bookmark and completion controls. **À refaire** is a private, persistent bookmark
+stored separately from **Apprise**; both work in place and without JavaScript.
+The lesson sidebar keeps its category progress count below those controls.
 
 The file-backed curricula live in
 `study/content/expression/ee/tache_1/formulations.json` and

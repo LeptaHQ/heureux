@@ -13,6 +13,7 @@ from django.urls import reverse
 from study.catalogue import loader as content
 from study.models import (
     Card,
+    MemoryQuestionProgress,
     Prompt,
     Response,
     SubjectRetry,
@@ -21,10 +22,12 @@ from study.models import (
     WritingSujetCompletion,
 )
 from study.navigation.routing import prompt_detail_url, response_detail_url, theme_detail_url
+from study.navigation.routing import FORMULATION_ROUTE_NAMES
 from study.review.progress import subject_progress_by_response
 from study.templatetags.study_retries import subject_retry
 
 from . import factories
+from .formulation_fixtures import formulation_catalog, mock_catalog
 
 
 class SubjectRetryTests(TestCase):
@@ -81,19 +84,94 @@ class SubjectRetryTests(TestCase):
     def test_database_enforces_exactly_one_target_and_unique_user_target(self):
         invalid_targets = (
             {},
+            {"formulation_key": ""},
             {"response": self.response, "sujet": self.sujet},
             {"response": self.response, "training_task": self.task},
+            {"response": self.response, "formulation_key": "formulation:ee1:v1:cadre-0"},
         )
         for target in invalid_targets:
             with self.subTest(target=target), self.assertRaises(IntegrityError):
                 with transaction.atomic():
                     SubjectRetry.objects.create(user=self.user, **target)
-        for target in ({"response": self.response}, {"sujet": self.sujet}, {"training_task": self.task}):
+        for target in (
+            {"response": self.response}, {"sujet": self.sujet}, {"training_task": self.task},
+            {"formulation_key": "formulation:ee1:v1:cadre-0"},
+        ):
             SubjectRetry.objects.create(user=self.user, **target)
             with self.subTest(target=target), self.assertRaises(IntegrityError):
                 with transaction.atomic():
                     SubjectRetry.objects.create(user=self.user, **target)
             SubjectRetry.objects.create(user=self.other, **target)
+
+    def test_formulation_bookmarks_are_private_task_scoped_and_independent_of_learning(self):
+        keys = set()
+        for tache in (1, 2, 3):
+            task = factories.make_task(self.writing_task.part, f"tache-{tache}")
+            catalog = formulation_catalog(tache=tache)
+            entry = catalog.entries[0]
+            keys.add(entry.content_key)
+            url = reverse("study:formulation_retry", args=[task.slug, entry.slug])
+            with self.subTest(tache=tache), mock_catalog(catalog):
+                for value in ("1", "1", "0", "0", "1"):
+                    result = self.client.post(url, {"retry": value}, HTTP_X_REQUESTED_WITH="fetch")
+                    self.assertEqual(result.status_code, 200)
+                    self.assertEqual(result.json(), {
+                        "key": f"formulation:{entry.content_key}", "retry": value == "1",
+                    })
+                    self.assertEqual(SubjectRetry.objects.filter(
+                        user=self.user, formulation_key=entry.content_key,
+                    ).count(), int(value))
+                    self.assertFalse(MemoryQuestionProgress.objects.filter(
+                        user=self.user, question_key=entry.content_key,
+                    ).exists())
+                progress = reverse(FORMULATION_ROUTE_NAMES[tache]["progress"], args=[entry.slug])
+                self.assertEqual(self.client.post(progress, {"completed": "1"}).status_code, 302)
+                self.client.post(url, {"retry": "0"})
+                self.assertTrue(MemoryQuestionProgress.objects.filter(
+                    user=self.user, question_key=entry.content_key,
+                ).exists())
+                self.client.post(url, {"retry": "1"})
+                self.client.force_login(self.other)
+                self.client.post(url, {"retry": "0"})
+                self.assertTrue(SubjectRetry.objects.filter(
+                    user=self.user, formulation_key=entry.content_key,
+                ).exists())
+                self.assertFalse(SubjectRetry.objects.filter(
+                    user=self.other, formulation_key=entry.content_key,
+                ).exists())
+                self.client.force_login(self.user)
+        self.assertEqual(set(SubjectRetry.objects.filter(
+            user=self.user,
+        ).values_list("formulation_key", flat=True)), keys)
+
+    def test_formulation_retry_validates_targets_states_and_return_urls(self):
+        catalog = formulation_catalog(tache=1)
+        entry = catalog.entries[0]
+        url = reverse("study:formulation_retry", args=[self.writing_task.slug, entry.slug])
+        detail = reverse(FORMULATION_ROUTE_NAMES[1]["entry"], args=[entry.slug])
+        with mock_catalog(catalog):
+            self.assertEqual(self.client.get(url).status_code, 405)
+            for payload in ({}, {"retry": ""}, {"retry": ["0", "1"]}):
+                with self.subTest(payload=payload):
+                    self.assertEqual(self.client.post(
+                        url, payload, HTTP_X_REQUESTED_WITH="fetch",
+                    ).status_code, 400)
+            self.assertRedirects(
+                self.client.post(url, {"retry": "1", "next": "https://example.com/"}),
+                detail, fetch_redirect_response=False,
+            )
+            next_url = reverse(FORMULATION_ROUTE_NAMES[1]["function"], args=[entry.category]) + "?q=PREVENTION"
+            self.assertRedirects(
+                self.client.post(url, {"retry": "0", "next": next_url}),
+                next_url, fetch_redirect_response=False,
+            )
+            missing = reverse("study:formulation_retry", args=[self.writing_task.slug, "missing"])
+            self.assertEqual(self.client.post(missing, {"retry": "1"}).status_code, 404)
+            self.writing_task.available = False
+            self.writing_task.save(update_fields=["available"])
+            self.assertEqual(self.client.post(url, {"retry": "1"}).status_code, 404)
+            self.client.logout()
+            self.assertEqual(self.client.post(url, {"retry": "1"}).status_code, 302)
 
     def test_rejects_bad_state_task_target_method_and_anonymous_requests(self):
         for value in ("yes", "", "2"):
@@ -238,6 +316,12 @@ class SubjectRetryTests(TestCase):
         request.user = self.other
         with self.assertNumQueries(1):
             self.assertTrue(subject_retry(context, sujet_id=self.sujet.pk)["marked"])
+        entry = formulation_catalog(tache=1).entries[0]
+        SubjectRetry.objects.create(user=self.user, formulation_key=entry.content_key)
+        request.user = self.user
+        with self.assertNumQueries(1):
+            for _ in range(25):
+                self.assertTrue(subject_retry(context, formulation=entry)["marked"])
         with CaptureQueriesContext(connection) as queries:
             subject_progress_by_response(self.user, {self.response.pk}, summary_only=True)
         self.assertFalse(any("study_subjectretry" in row["sql"] for row in queries))
@@ -246,12 +330,13 @@ class SubjectRetryTests(TestCase):
         SubjectRetry.objects.create(user=self.user, response=self.response)
         SubjectRetry.objects.create(user=self.user, sujet=self.sujet)
         SubjectRetry.objects.create(user=self.user, training_task=self.task)
+        SubjectRetry.objects.create(user=self.user, formulation_key="formulation:ee1:v1:cadre-0")
         SubjectRetry.objects.create(user=self.other, response=self.response)
         payload = self.client.get(reverse("study:export_account")).json()
         self.assertNotIn("subject_bookmarks", payload)
         self.assertNotIn("writing_simulation_retries", payload)
         exported = payload["subject_retries"]
-        self.assertEqual(len(exported), 3)
+        self.assertEqual(len(exported), 4)
         self.assertEqual(exported[0]["response_key"], self.response.content_key)
         self.assertIsNone(exported[0]["sujet"])
         self.assertEqual(exported[1]["sujet"], self.sujet.slug)
@@ -260,6 +345,7 @@ class SubjectRetryTests(TestCase):
             (exported[2]["part"], exported[2]["task"], exported[2]["response_key"], exported[2]["sujet"]),
             ("eo", "tache-3", None, None),
         )
+        self.assertEqual(exported[3]["formulation_key"], "formulation:ee1:v1:cadre-0")
 
 
 class SubjectRetryCatalogueTests(TestCase):

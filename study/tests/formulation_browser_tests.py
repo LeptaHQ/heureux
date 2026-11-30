@@ -7,7 +7,7 @@ from django.test import override_settings
 from django.urls import reverse
 from playwright.sync_api import expect, sync_playwright
 
-from study.models import Annotation, MemoryQuestionProgress
+from study.models import Annotation, MemoryQuestionProgress, SubjectRetry
 from . import factories
 from .formulation_fixtures import formulation_catalog, mock_catalog
 
@@ -20,7 +20,9 @@ class FormulationBrowserTests(StaticLiveServerTestCase):
         os.environ["DJANGO_ALLOW_ASYNC_UNSAFE"] = "true"
         super().setUpClass()
         cls.playwright = sync_playwright().start()
-        cls.browser = cls.playwright.chromium.launch()
+        cls.browser = getattr(
+            cls.playwright, os.environ.get("PLAYWRIGHT_BROWSER", "chromium"),
+        ).launch()
 
     @classmethod
     def tearDownClass(cls):
@@ -88,10 +90,10 @@ class FormulationBrowserTests(StaticLiveServerTestCase):
         self.assertEqual(page.evaluate("window.copiedFormulation"), self.catalog.entries[0].french)
         original_url = page.url
         page.get_by_role(
-            "button", name="Je sais reproduire et adapter", exact=False,
+            "checkbox", name="Marquer comme apprise", exact=False,
         ).click()
         expect(page.get_by_role(
-            "button", name="Remettre à apprendre", exact=False,
+            "checkbox", name="Remettre à apprendre", exact=False,
         )).to_be_visible()
         self.assertEqual(page.url, original_url)
         for width in (320, 390, 1280):
@@ -133,8 +135,8 @@ class FormulationBrowserTests(StaticLiveServerTestCase):
         self.assertTrue(page.evaluate(
             "document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1"
         ))
-        lesson.get_by_role("button", name="Je sais reproduire et adapter", exact=False).click()
-        expect(lesson.get_by_role("button", name="Remettre à apprendre", exact=False)).to_be_visible()
+        lesson.get_by_role("checkbox", name="Marquer comme apprise", exact=False).click()
+        expect(lesson.get_by_role("checkbox", name="Remettre à apprendre", exact=False)).to_be_visible()
         self.assertTrue(MemoryQuestionProgress.objects.filter(
             user=self.user, question_key=self.catalog.entries[1].content_key,
         ).exists())
@@ -154,10 +156,90 @@ class FormulationBrowserTests(StaticLiveServerTestCase):
         expect(first.locator("blockquote")).to_be_hidden()
         first.locator("summary").click()
         expect(first.locator("blockquote")).to_be_visible()
-        first.get_by_role("button", name="Je sais reproduire et adapter", exact=False).click()
+        first.get_by_role("checkbox", name="Marquer comme apprise", exact=False).click()
         self.assertIn("q=PREVENTION", page.url)
-        expect(first.get_by_role("button", name="Remettre à apprendre", exact=False)).to_be_visible()
-        expect(lessons.nth(1).get_by_role("button", name="Je sais reproduire et adapter", exact=False)).to_be_visible()
+        expect(first.get_by_role("checkbox", name="Remettre à apprendre", exact=False)).to_be_visible()
+        expect(lessons.nth(1).get_by_role("checkbox", name="Marquer comme apprise", exact=False)).to_be_visible()
+        bookmark = first.get_by_role("button", name="À refaire", exact=False)
+        bookmark.click()
+        self.assertIn("q=PREVENTION", page.url)
+        expect(bookmark).to_have_attribute("aria-pressed", "true")
+        expect(first.get_by_role("checkbox")).to_have_attribute("aria-checked", "true")
+
+    def test_lesson_actions_are_compact_persistent_and_bookmarks_do_not_mark_learned(self):
+        page = self.context().new_page()
+        errors = []
+        page.on("pageerror", lambda error: errors.append(str(error)))
+        entry = self.catalog.entries[0]
+        page.goto(self.live_server_url + reverse("study:ee_formulation_entry", args=[entry.slug]))
+        original_url = page.url
+        control = page.locator(".formulation-entry-progress .subject-progress-control")
+        bookmark = control.get_by_role("button", name="À refaire", exact=False)
+        completed = control.get_by_role("checkbox")
+        expect(bookmark).to_have_attribute("aria-pressed", "false")
+        expect(completed).to_have_attribute("aria-checked", "false")
+        expect(page.get_by_text("Je sais reproduire et adapter", exact=False)).to_have_count(0)
+        for width in (320, 390, 1280):
+            page.set_viewport_size({"width": width, "height": 844})
+            button_limit = page.evaluate("2.4 * parseFloat(getComputedStyle(document.documentElement).fontSize)")
+            for button in (bookmark, completed):
+                bounds = button.bounding_box()
+                self.assertAlmostEqual(bounds["width"], bounds["height"], delta=1)
+                self.assertLessEqual(bounds["width"], button_limit + 1)
+                self.assertEqual(button.inner_text().strip(), "")
+                expect(button.locator(".ui-icon")).to_be_visible()
+            self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"), width)
+        bookmark.focus()
+        bookmark.press("Enter")
+        expect(bookmark).to_have_attribute("aria-pressed", "true")
+        expect(bookmark).not_to_have_attribute("aria-busy", "true")
+        expect(bookmark).to_have_attribute("title", "Retirer des formulations à refaire")
+        self.assertTrue(SubjectRetry.objects.filter(
+            user=self.user, formulation_key=entry.content_key,
+        ).exists())
+        self.assertFalse(MemoryQuestionProgress.objects.filter(
+            user=self.user, question_key=entry.content_key,
+        ).exists())
+        expect(completed).to_have_attribute("aria-checked", "false")
+        expect(page.locator("[data-formulation-status]")).to_have_text("À apprendre")
+        completed.press("Space")
+        expect(completed).to_have_attribute("aria-checked", "true")
+        expect(page.locator("[data-formulation-status]")).to_have_text("Apprise")
+        expect(completed.locator(".ui-icon")).to_be_visible()
+        self.assertEqual(page.url, original_url)
+        page.reload()
+        expect(bookmark).to_have_attribute("aria-pressed", "true")
+        expect(completed).to_have_attribute("aria-checked", "true")
+        bookmark.click()
+        expect(bookmark).to_have_attribute("aria-pressed", "false")
+        expect(bookmark).not_to_have_attribute("aria-busy", "true")
+        expect(completed).to_have_attribute("aria-checked", "true")
+        self.assertEqual(errors, [])
+
+    def test_failed_lesson_actions_show_errors_without_losing_saved_state(self):
+        page = self.context().new_page()
+        page.goto(self.live_server_url + reverse(
+            "study:ee_formulation_entry", args=[self.catalog.entries[0].slug],
+        ))
+        bookmark = page.locator(".formulation-entry-progress .subject-retry button")
+        completed = page.locator("[data-formulation-progress-button]")
+        toast = page.locator("[data-formulation-progress-toast]")
+        page.route("**/a-refaire/", lambda route: route.fulfill(
+            status=503, content_type="application/json", body='{"error":"Réessayez plus tard."}',
+        ))
+        bookmark.click()
+        expect(toast).to_have_text("Réessayez plus tard.")
+        expect(bookmark).to_have_attribute("aria-pressed", "false")
+        expect(bookmark).to_be_enabled()
+        expect(bookmark.locator(".ui-icon")).to_be_visible()
+        page.route("**/progression/**", lambda route: route.fulfill(
+            status=503, content_type="application/json", body='{"error":"Progression indisponible."}',
+        ))
+        completed.click()
+        expect(toast).to_have_text("Progression indisponible.")
+        expect(completed).to_have_attribute("aria-checked", "false")
+        expect(completed).to_be_enabled()
+        expect(completed.locator(".ui-icon")).to_be_visible()
 
     def test_language_checkmark_updates_without_navigation_and_persists(self):
         page = self.context().new_page()

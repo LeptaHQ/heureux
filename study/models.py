@@ -569,7 +569,7 @@ class WritingSimulationAttempt(models.Model):
 
 
 class SubjectRetry(models.Model):
-    """A private À refaire marker shared by study and simulation."""
+    """A private À refaire marker for subjects, formulations and simulation."""
 
     user = models.ForeignKey(
         django_settings.AUTH_USER_MODEL,
@@ -588,6 +588,7 @@ class SubjectRetry(models.Model):
         Task, on_delete=models.CASCADE, null=True, blank=True,
         related_name="training_retry_markers",
     )
+    formulation_key = models.CharField(max_length=120, null=True, blank=True)
     created_at = models.DateTimeField(default=timezone.now)
 
     class Meta:
@@ -595,9 +596,13 @@ class SubjectRetry(models.Model):
             models.CheckConstraint(
                 name="subject_retry_has_one_target",
                 condition=(
-                    Q(response__isnull=False, sujet__isnull=True, training_task__isnull=True)
-                    | Q(response__isnull=True, sujet__isnull=False, training_task__isnull=True)
-                    | Q(response__isnull=True, sujet__isnull=True, training_task__isnull=False)
+                    Q(response__isnull=False, sujet__isnull=True, training_task__isnull=True, formulation_key__isnull=True)
+                    | Q(response__isnull=True, sujet__isnull=False, training_task__isnull=True, formulation_key__isnull=True)
+                    | Q(response__isnull=True, sujet__isnull=True, training_task__isnull=False, formulation_key__isnull=True)
+                    | (
+                        Q(response__isnull=True, sujet__isnull=True, training_task__isnull=True, formulation_key__isnull=False)
+                        & ~Q(formulation_key="")
+                    )
                 ),
             ),
             models.UniqueConstraint(
@@ -608,6 +613,9 @@ class SubjectRetry(models.Model):
             ),
             models.UniqueConstraint(
                 fields=["user", "training_task"], name="unique_user_training_retry",
+            ),
+            models.UniqueConstraint(
+                fields=["user", "formulation_key"], name="unique_user_formulation_retry",
             ),
         ]
 

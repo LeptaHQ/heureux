@@ -54,22 +54,7 @@
         hidden
       >
         <span class="recall-controls__label">Flouter</span>
-        <div class="recall-controls__options" role="group" aria-label="Contenu à flouter">
-          <button
-            type="button"
-            data-theme-vocabulary-recall-column="french"
-            data-recall-column="french"
-            data-recall-label="le français"
-            aria-pressed="false"
-          >Français</button>
-          <button
-            type="button"
-            data-theme-vocabulary-recall-column="meaning"
-            data-recall-column="meaning"
-            data-recall-label="le sens"
-            aria-pressed="false"
-          >Sens</button>
-        </div>
+        {% include "study/shared/partials/recall_options.html" with group_label="Contenu à flouter" english_column="meaning" theme_vocabulary=True only %}
       </div>
       {% include "study/shared/partials/collection_view_toggle.html" %}
     </div>

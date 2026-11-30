@@ -1054,16 +1054,8 @@ class EeWritingPageTests(TestCase):
                 self.assertNotContains(subjects, "publications liées")
                 self.assertNotContains(subjects, "Personnalisé")
                 self.assertNotContains(subjects, "Combinaison")
-                self.assertContains(
-                    subjects,
-                    (
-                        "60–120 mots"
-                        if tache == 1
-                        else "120–150 mots"
-                    ),
-                )
-                self.assertContains(subjects, 'data-dialog-open="writing-methodology-dialog"', count=1)
-                self.assertContains(subjects, f'data-writing-methodology="{tache}"', count=1)
+                self.assertNotContains(subjects, 'data-dialog-open="writing-methodology-dialog"')
+                self.assertNotContains(subjects, "data-writing-methodology=")
                 self.assertNotContains(subjects, "formation-tcfcanada")
                 self.assertContains(subjects, "data-collection-toolbar", count=1)
                 self.assertContains(

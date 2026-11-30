@@ -2866,6 +2866,53 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(self.page.locator("#id_pin")).to_have_css("border-radius", "6px")
         expect(self.page.get_by_role("button", name="Continuer")).to_have_css("border-radius", "999px")
 
+    def test_ee2_formulations_match_the_subject_directory_layout(self):
+        self._import_ee_writing_content()
+        subjects_url = reverse("study:task_browse", args=["ee", "tache-2"])
+        formulations_url = reverse("study:ee_tache_two_formulations")
+        for width in (1280, 320):
+            self.page.set_viewport_size({"width": width, "height": 844})
+            for url in (subjects_url, formulations_url):
+                with self.subTest(width=width, url=url):
+                    self.page.goto(self.live_server_url + url)
+                    if url == subjects_url:
+                        self.page.get_by_role("button", name="Tableau", exact=True).click()
+                    header = self.page.locator(".directory-header")
+                    nav = self.page.locator(".task-nav")
+                    self.assertAlmostEqual(
+                        header.bounding_box()["width"], nav.bounding_box()["width"], delta=1,
+                    )
+                    title = header.get_by_role("heading", level=1).bounding_box()
+                    metrics = header.locator("dl").bounding_box()
+                    columns = self.page.locator(".collection-table-header").first
+                    search = self.page.get_by_role("search").get_by_role("button", name="Rechercher")
+                    button = search.bounding_box()
+                    self.assertLessEqual(button["height"], 34)
+                    if width == 1280:
+                        self.assertAlmostEqual(
+                            title["y"] + title["height"] / 2,
+                            metrics["y"] + metrics["height"] / 2,
+                            delta=1,
+                        )
+                        expect(columns).to_be_visible()
+                        expect(search.get_by_text("Rechercher")).to_be_visible()
+                        if url == subjects_url:
+                            self.page.get_by_role("button", name="Cartes", exact=True).click()
+                    else:
+                        expect(columns).to_be_hidden()
+                        self.assertAlmostEqual(button["width"], button["height"], delta=0.5)
+                    self.assert_no_horizontal_overflow()
+
+        group = self.page.locator('[data-formulation-table="functions"] [data-formulation-subdivision]').first
+        group.locator("summary").click()
+        group.get_by_role("checkbox").first.click()
+        expect(self.page.locator('[data-formulation-progress-completed="overall"]')).to_have_text("1")
+        self.page.get_by_role("searchbox").fill("titre")
+        self.page.get_by_role("search").get_by_role("button", name="Rechercher").click()
+        expect(self.page).to_have_url(self.live_server_url + reverse(
+            "study:ee_tache_two_formulation_search", query={"q": "titre"},
+        ))
+
     def test_written_retry_filters_update_all_equivalent_rows_in_place(self):
         self._import_ee_writing_content()
         self._import_ee_tache_three_content()
@@ -2947,7 +2994,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                         self.assertNotIn("reussir-tcf", self.page.content())
                         trigger = self.page.get_by_role("button", name="Méthodologie", exact=True)
                         dialog = self.page.locator("#writing-methodology-dialog")
-                        if route == "study:task_detail" and tache != 1:
+                        if route != "study:task_detail" or tache != 1:
                             expect(trigger).to_have_count(0)
                             expect(dialog).to_have_count(0)
                             continue
@@ -3469,19 +3516,42 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         row = self.page.locator(".formulation-row").first
         row.locator("details > summary").click()
         controls = row.locator(".formulation-reference-recall")
-        french_button = controls.locator('[data-recall-column="french"]')
-        english_button = controls.locator('[data-recall-column="english"]')
+        french_button = controls.get_by_role("button", name="Flouter le français", exact=True)
+        english_button = controls.get_by_role("button", name="Flouter l’anglais", exact=True)
         french_cell = row.locator('[data-recall-cell="french"]').first
         english_cell = row.locator('[data-recall-cell="english"]').first
         french_content = french_cell.locator("[data-recall-content]")
         english_content = english_cell.locator("[data-recall-content]")
 
         expect(controls).to_be_visible()
+        expect(controls.get_by_role("button")).to_have_text(["AN", "FR"])
         expect(french_button).to_have_attribute("aria-pressed", "false")
         expect(english_button).to_have_attribute("aria-pressed", "false")
 
-        french_button.click()
+        for width in (320, 1280):
+            self.page.set_viewport_size({"width": width, "height": 844})
+            self.assert_no_horizontal_overflow()
+            for button in (english_button, french_button):
+                box = button.bounding_box()
+                self.assertGreaterEqual(box["height"], 24)
+                self.assertLessEqual(box["height"], 30)
+                self.assertGreaterEqual(box["width"], 24)
+                self.assertLessEqual(box["width"], 34)
+
+        for theme in ("light", "dark"):
+            self.page.locator("html").evaluate(
+                "(element, theme) => { element.dataset.theme = theme; }",
+                theme,
+            )
+            for button, channel in ((english_button, 0), (french_button, 2)):
+                color = button.evaluate("button => getComputedStyle(button).color")
+                channels = [int(value) for value in re.findall(r"\d+", color)[:3]]
+                self.assertEqual(channels[channel], max(channels))
+                self.assertGreater(channels[channel] - min(channels), 35)
+
+        french_button.press("Space")
         expect(french_button).to_have_attribute("aria-pressed", "true")
+        expect(french_button).to_have_css("outline-style", "solid")
         self.assertNotEqual(
             french_content.evaluate(
                 "element => getComputedStyle(element).filter"
@@ -6188,6 +6258,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         root = self.page.locator("[data-eo2-language]")
         controls = root.locator("[data-eo2-language-controls]")
         numbers = root.locator("[data-eo2-question-toggle]")
+        expect(controls.get_by_role("button")).to_have_text(["AN", "FR"])
         expect(root.locator("[data-eo2-french]:visible")).to_have_count(8)
         expect(root.locator("[data-eo2-english]:visible")).to_have_count(0)
         expect(root.locator("[data-eo2-language-status]")).to_be_hidden()
@@ -7003,6 +7074,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
     def test_eo3_global_argument_and_subsection_language_choices_have_the_right_scope_and_persistence(self):
         self.open_eo3_language_response()
         root = self.page.locator("[data-eo3-language]")
+        expect(root.locator("[data-eo3-language-option]")).to_have_text(["AN", "FR"])
         requests = []
         self.page.on("request", lambda request: requests.append(request.url) if (
             "deepl" in request.url or "/translate/" in request.url

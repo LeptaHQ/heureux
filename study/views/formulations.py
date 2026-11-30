@@ -374,6 +374,7 @@ def formulations(request, tache=3):
             {
                 "slug": "functions",
                 "title": "Fonctions d’écriture",
+                "column_title": "Fonction",
                 "description": {
                     1: "Les formulations classées par étape de la réponse.",
                     2: (
@@ -401,6 +402,7 @@ def formulations(request, tache=3):
             {
                 "slug": "themes",
                 "title": "Thèmes",
+                "column_title": "Thème",
                 "description": {
                     1: (
                         "Des formulations concrètes pour décrire, informer, "

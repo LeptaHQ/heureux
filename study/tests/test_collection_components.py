@@ -95,7 +95,10 @@ class CollectionComponentTests(SimpleTestCase):
             "formulation-table",
             "study/expression/ee/formulations/formulation_directory.html",
             {**context, "tache": 1, "progress": progress,
-             "tables": [SimpleNamespace(slug="themes", title="Thèmes", items=[subdivision])]},
+             "tables": [SimpleNamespace(
+                 slug="themes", title="Thèmes", column_title="Thème",
+                 items=[subdivision],
+             )]},
         )
 
     def test_collection_variants_keep_native_structure_and_completion_tokens(self):

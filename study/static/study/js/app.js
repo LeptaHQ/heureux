@@ -340,14 +340,11 @@
         var column = button.dataset.recallColumn;
         var available = availableColumns.has(column);
         var active = available && column === activeColumn;
+        var label = button.dataset.recallLabel;
         button.hidden = !available;
         button.setAttribute("aria-pressed", active ? "true" : "false");
-        button.setAttribute(
-          "aria-label",
-          active
-            ? "Afficher tous les éléments " + button.textContent.trim()
-            : "Flouter tous les éléments " + button.textContent.trim()
-        );
+        button.setAttribute("aria-label", "Flouter " + label);
+        button.title = (active ? "Afficher " : "Flouter ") + label;
       });
       controls.hidden = !buttons.some(function (button) {
         return !button.hidden;

@@ -11,7 +11,6 @@
         <span class="title-with-icon__glyph">{% include "study/shared/partials/ui_icon.html" with name=task.icon only %}</span>
         <span>{% if writing_tache == 1 %}Messages &amp; courriels{% elif writing_tache == 2 %}Récits &amp; expériences{% else %}Sujets par thème{% endif %}</span>
       </h1>
-      <p>{{ word_limit_min }}–{{ word_limit_max }} mots · {% include "study/expression/ee/partials/writing_methodology_trigger.html" %}</p>
     </div>
     <dl class="memory-overview-hero__metrics" aria-label="Corpus de sujets">
       <div><dt>Thèmes</dt><dd>{{ category_count }}</dd></div>
@@ -25,7 +24,6 @@
 
   {% include "study/expression/partials/subject_directory.html" with groups=subject_groups kind=directory_kind %}
 </div>
-{% include "study/expression/ee/partials/writing_methodology_dialog.html" with tache=writing_tache only %}
 {% endblock %}
 
 {% block scripts %}

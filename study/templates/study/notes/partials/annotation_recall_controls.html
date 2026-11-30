@@ -5,18 +5,5 @@
   hidden
 >
   <span class="recall-controls__label">Flouter</span>
-  <div class="recall-controls__options" role="group" aria-label="Langue à flouter">
-    <button
-      type="button"
-      data-recall-column="french"
-      data-recall-label="le français"
-      aria-pressed="false"
-    >Français</button>
-    <button
-      type="button"
-      data-recall-column="english"
-      data-recall-label="l’anglais"
-      aria-pressed="false"
-    >Anglais</button>
-  </div>
+  {% include "study/shared/partials/recall_options.html" with group_label="Langue à flouter" only %}
 </div>

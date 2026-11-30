@@ -1,0 +1,18 @@
+<div class="recall-controls__options" role="group" aria-label="{{ group_label }}">
+  <button
+    type="button"
+    class="recall-controls__option--english"
+    data-recall-column="{{ english_column|default:'english' }}"
+    {% if theme_vocabulary %}data-theme-vocabulary-recall-column="meaning"{% endif %}
+    data-recall-label="l’anglais"
+    aria-pressed="false"
+  >AN</button>
+  <button
+    type="button"
+    class="recall-controls__option--french"
+    data-recall-column="french"
+    {% if theme_vocabulary %}data-theme-vocabulary-recall-column="french"{% endif %}
+    data-recall-label="le français"
+    aria-pressed="false"
+  >FR</button>
+</div>

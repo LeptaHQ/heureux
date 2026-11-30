@@ -944,7 +944,6 @@ def _ee_writing_subject_context(
         )
 
     distinct_progress = list(progress_by_canonical.values())
-    minimum, maximum = content_module.EE_WRITING_WORD_LIMITS[tache]
     return {
         "categories": categories,
         "category_count": len(categories),
@@ -971,8 +970,6 @@ def _ee_writing_subject_context(
             completed=sum(item.completed for item in distinct_progress),
         ),
         "writing_tache": tache,
-        "word_limit_min": minimum,
-        "word_limit_max": maximum,
     }
 
 
@@ -1631,7 +1628,6 @@ def browse(request, part_slug=None, task_slug=None):
             request.user, forced_task, deduplicate=deduplicate,
         )
         groups = subject_context["subject_themes"]
-        minimum, maximum = content_module.EE_TACHE_THREE_WORD_LIMIT
         return render(
             request,
             "study/expression/ee/ee_writing_subjects.html",
@@ -1641,8 +1637,6 @@ def browse(request, part_slug=None, task_slug=None):
                 **deduplication_context,
                 **subject_context,
                 "writing_tache": 3,
-                "word_limit_min": minimum,
-                "word_limit_max": maximum,
                 "directory_kind": "ee3",
                 "secondary_label": "Contenu",
                 "subject_groups": groups,

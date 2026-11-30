@@ -1,5 +1,7 @@
 <div class="collection-toolbar" data-collection-toolbar>
-  {% if with_search %}
+  {% if search_template %}
+    {% include search_template %}
+  {% elif with_search %}
     {% include "study/shared/partials/subject_directory_search.html" %}
   {% endif %}
   {% if primary_action_url %}

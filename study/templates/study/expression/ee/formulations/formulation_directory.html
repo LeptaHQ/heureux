@@ -3,24 +3,21 @@
 {% block title %}Formulations · {{ task.short_label }} · Heureux{% endblock %}
 {% block content %}
 {% include "study/expression/partials/task_nav.html" %}
-<div class="formulations-page">
-  <header class="area-hero formulation-collection-hero">
-    <div class="area-hero__copy">
-      <h1>Formulations</h1>
+<div class="formulation-directory">
+  <header class="memory-overview-hero directory-header">
+    <div class="memory-overview-hero__copy">
+      <h1 class="title-with-icon" style="--icon-accent: {{ task.color }};">
+        <span class="title-with-icon__glyph">{% include "study/shared/partials/ui_icon.html" with name="sparkles" only %}</span>
+        <span>Formulations</span>
+      </h1>
     </div>
-    <div class="task-hero__numbers" aria-label="Progression des formulations">
-      <span><b data-formulation-progress-completed="overall">{{ progress.completed }}</b> <span data-formulation-progress-word="overall">apprise{{ progress.completed|pluralize }}</span></span>
-      <span><b>{{ progress.total }}</b> au total</span>
-    </div>
+    <dl class="memory-overview-hero__metrics" aria-label="Progression des formulations">
+      <div><dt data-formulation-progress-word="overall">apprise{{ progress.completed|pluralize }}</dt><dd data-formulation-progress-completed="overall">{{ progress.completed }}</dd></div>
+      <div><dt>au total</dt><dd>{{ progress.total }}</dd></div>
+    </dl>
   </header>
 
-  <form class="search-form formulation-directory-search" method="get" action="{{ search_url }}" role="search" aria-label="Rechercher dans les formulations">
-    <label class="sr-only" for="formulation-directory-query">Rechercher dans les {{ progress.total }} formulations</label>
-    <input id="formulation-directory-query" class="search-form__input" type="search" name="q" maxlength="200" placeholder="Rechercher dans les formulations…">
-    <button class="btn btn--icon" type="submit" aria-label="Rechercher" title="Rechercher">
-      <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
-    </button>
-  </form>
+  {% include "study/shared/partials/collection_toolbar.html" with search_template="study/expression/ee/formulations/partials/formulation_directory_search.html" %}
 
   <div class="formulation-directory-tables">
     {% for table in tables %}
@@ -32,11 +29,7 @@
           </div>
         </header>
         <div class="t1-table-groups formulation-directory-table">
-          <div class="t1-table-groups__head" aria-hidden="true">
-            <span>{% if table.slug == "themes" %}Thème{% else %}Fonction{% endif %}</span>
-            <span>Formulations</span>
-            <span>Progression</span>
-          </div>
+          {% include "study/shared/partials/collection_table_header.html" with variant="formulations" column_1=table.column_title column_2="Formulations" column_3="Progression" only %}
           {% for item in table.items %}
             <details id="formulation-group-{{ item.category.slug }}" class="t1-theme t1-table-group formulation-subdivision-disclosure is-status-{{ item.progress.status }}" data-formulation-subdivision data-formulation-category="{{ item.category.slug }}">
               {% include "study/shared/partials/theme_group_summary.html" with title=item.category.title icon=item.category.icon count=item.count count_label="formulation" status=item.progress.status completed=item.completed total=item.count only %}

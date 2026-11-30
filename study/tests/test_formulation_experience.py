@@ -586,9 +586,9 @@ class FormulationExperienceTests(TestCase):
         self.assertContains(response, "1/2")
         self.assertContains(
             response,
-            'data-formulation-progress-completed="overall">1</b>',
+            'data-formulation-progress-completed="overall">1</dd>',
         )
-        self.assertContains(response, "<span><b>11</b> au total</span>", html=True)
+        self.assertContains(response, "<div><dt>au total</dt><dd>11</dd></div>", html=True)
 
 
 class EeTacheOneFormulationExperienceTests(TestCase):

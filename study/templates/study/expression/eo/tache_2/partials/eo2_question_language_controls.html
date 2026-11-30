@@ -2,8 +2,8 @@
   <div class="recall-controls">
     <span class="recall-controls__label">Questions</span>
     <div class="recall-controls__options" role="group" aria-label="Langue des questions">
-      <button type="button" data-eo2-language-option="fr" data-flashcard-control aria-pressed="true">Français</button>
-      <button type="button" data-eo2-language-option="en" data-flashcard-control aria-pressed="false"{% if not question_language.ready %} disabled{% endif %}>Anglais</button>
+      <button type="button" class="recall-controls__option--english" data-eo2-language-option="en" data-flashcard-control aria-label="Anglais" title="Anglais" aria-pressed="false"{% if not question_language.ready %} disabled{% endif %}>AN</button>
+      <button type="button" class="recall-controls__option--french" data-eo2-language-option="fr" data-flashcard-control aria-label="Français" title="Français" aria-pressed="true">FR</button>
     </div>
   </div>
   <p class="muted" data-eo2-language-status role="status" aria-live="polite" hidden></p>

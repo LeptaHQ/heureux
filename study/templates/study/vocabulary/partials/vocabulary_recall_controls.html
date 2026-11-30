@@ -5,18 +5,5 @@
   hidden
 >
   <span class="recall-controls__label">Flouter</span>
-  <div class="recall-controls__options" role="group" aria-label="Contenu du vocabulaire à flouter">
-    <button
-      type="button"
-      data-recall-column="french"
-      data-recall-label="le français"
-      aria-pressed="false"
-    >Français</button>
-    <button
-      type="button"
-      data-recall-column="meaning"
-      data-recall-label="le sens"
-      aria-pressed="false"
-    >Sens</button>
-  </div>
+  {% include "study/shared/partials/recall_options.html" with group_label="Contenu du vocabulaire à flouter" english_column="meaning" only %}
 </div>

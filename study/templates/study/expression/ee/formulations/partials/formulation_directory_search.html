@@ -1,0 +1,5 @@
+<form class="search-form" method="get" action="{{ search_url }}" role="search" aria-label="Rechercher dans les formulations">
+  <label class="sr-only" for="formulation-directory-query">Rechercher dans les {{ progress.total }} formulations</label>
+  <input id="formulation-directory-query" class="search-form__input" type="search" name="q" maxlength="200" placeholder="Rechercher dans les formulations…">
+  {% include "study/shared/partials/collection_search_submit.html" only %}
+</form>

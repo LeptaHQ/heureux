@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block title %}Sujets · {{ task.short_label }} · Heureux{% endblock %}
+
+{% block content %}
+<div class="sortable-subject-directory{% if directory.legacy %} ee-t1-page{% endif %}"{% if not directory.legacy %} style="--subject-accent: {{ task.color }};"{% endif %}>
+  {% if directory.legacy %}
+    {% include "study/expression/partials/task_breadcrumb.html" with part=part task=task only %}
+  {% else %}
+    {% include "study/expression/partials/task_nav.html" %}
+  {% endif %}
+
+  <header class="memory-overview-hero directory-header">
+    <div class="memory-overview-hero__copy">
+      <h1{% if directory.icon %} class="title-with-icon" style="--icon-accent: {{ task.color }};"{% endif %}>
+        {% if directory.icon %}
+          <span class="title-with-icon__glyph">{% include "study/shared/partials/ui_icon.html" with name=directory.icon only %}</span>
+        {% endif %}
+        <span>{{ directory.heading }}</span>
+      </h1>
+      {% if directory.legacy %}<p>60–120 mots par message.</p>{% endif %}
+    </div>
+    <dl class="memory-overview-hero__metrics" aria-label="{% if directory.legacy %}Contenu des sujets{% else %}Corpus de sujets{% endif %}">
+      {% for label, count in directory.metrics %}
+        <div><dt>{{ label }}</dt><dd>{{ count }}</dd></div>
+      {% endfor %}
+      {% if directory.legacy %}<div><dt>Terminés</dt><dd data-subject-completed-count>{{ directory.progress.completed }}</dd></div>{% endif %}
+    </dl>
+  </header>
+
+  {% include "study/shared/partials/collection_toolbar.html" with with_search=True progress_completed=directory.progress.completed progress_total=directory.progress.total progress_unit="sujets terminés" show_views=directory.show_views %}
+
+  {% include "study/expression/partials/subject_directory.html" with groups=directory.groups kind=directory.kind secondary_label=directory.secondary_label legacy=directory.legacy %}
+</div>
+{% endblock %}
+
+{% block scripts %}
+  {{ block.super }}
+  {% include "study/expression/partials/subject_progress_script.html" %}
+{% endblock %}

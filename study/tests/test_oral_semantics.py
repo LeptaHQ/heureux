@@ -530,7 +530,10 @@ class OralImportPreservationTests(TestCase):
         self.assertEqual(all_page.context["display_count"], 2)
         self.assertEqual(page.context["display_count"], 1)
         self.assertEqual(page.context["publication_count"], 2)
-        self.assertContains(page, "2 publications")
+        for directory, displayed in ((all_page, 2), (page, 1)):
+            self.assertTemplateUsed(directory, "study/expression/task_subjects.html")
+            for label, count in (("Sujets affichés", displayed), ("Publications", 2), ("Groupes équivalents", 1)):
+                self.assertContains(directory, f"<div><dt>{label}</dt><dd>{count}</dd></div>", html=True)
         self.assertContains(page, "data-subject-deduplication-toggle", count=1)
         self.assertEqual(page.context["subject_themes"][0]["subjects"][0]["prompt"].pk, first_prompt.pk)
         detail = self.client.get(prompt_detail_url(first_prompt))

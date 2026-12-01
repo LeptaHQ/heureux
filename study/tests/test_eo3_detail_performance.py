@@ -214,7 +214,8 @@ class EO3DetailPerformanceTests(TestCase):
             with CaptureQueriesContext(connection) as queries:
                 page = self.client.get(path)
         self.assertEqual(page.status_code, 200)
-        self.assertEqual(sum(query["sql"].startswith("SELECT") for query in queries), 10)
+        self.assertEqual(sum(query["sql"].startswith("SELECT") for query in queries), 11)
+        self.assertEqual(sum('FROM "study_subjectretry"' in query["sql"] for query in queries), 1)
         owners.assert_called_once()
         self.assertEqual(len(owners.call_args.args[0]), 1)
         self.assertEqual(page.context["subject_summary"]["completed"], 1)
@@ -340,9 +341,9 @@ class EO3DetailPerformanceTests(TestCase):
                  patch.object(TimestampSigner, "timestamp", return_value="1"):
                 with patch.object(library, "_scope_filters", legacy_filters), \
                      patch.object(library, "_subject_stats_for_themes", legacy_stats), \
-                     self.assertNumQueries(13):
+                     self.assertNumQueries(14):
                     previous = self.client.get(path)
-                with self.assertNumQueries(11):
+                with self.assertNumQueries(12):
                     current = self.client.get(path)
                 self.assertEqual(previous.status_code, 200)
                 self.assertEqual(current.status_code, 200)

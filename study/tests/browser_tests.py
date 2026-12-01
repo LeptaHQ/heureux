@@ -863,6 +863,52 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(saved).to_have_count(0)
         self.assertEqual(self.page.url, setup)
 
+    @override_settings(GROQ_API_KEY="")
+    def test_writing_simulation_text_uses_the_available_card_width(self):
+        task = factories.make_task(factories.make_part("ee"), "tache-2")
+        sujet = factories.make_writing_sujet(
+            task, category="voyages", category_label="Voyages",
+            prompt=(
+                "Racontez une excursion dans un lieu que vous ne connaissiez pas. "
+                "Décrivez ce que vous y avez découvert et expliquez ce qui vous a marqué."
+            ),
+        )
+        self.page.goto(self.live_server_url + reverse("study:ee2_simulation", query={"sujet_id": sujet.pk}))
+        self.page.get_by_role("button", name="Démarrer", exact=True).click()
+        consigne = self.page.locator(".lv-subject__consigne")
+        read_aloud = consigne.get_by_role("button", name="Lire la consigne en français")
+        for width in (320, 1280):
+            with self.subTest(stage="live", width=width):
+                self.page.set_viewport_size({"width": width, "height": 900})
+                prompt = consigne.locator("#writing-prompt-text").bounding_box()
+                gap = consigne.evaluate("node => parseFloat(getComputedStyle(node).columnGap)")
+                self.assertAlmostEqual(
+                    prompt["x"] + prompt["width"] + gap, read_aloud.bounding_box()["x"], delta=1,
+                )
+                self.assert_no_horizontal_overflow()
+
+        body = (
+            f"Référence de l’excursion : {'A' * 90}\n\n"
+            + " ".join(["Voici un souvenir de cette excursion."] * 20)
+        )
+        self.page.locator("#writing-body").fill(body)
+        self.page.get_by_role("button", name="Remettre la réponse").click()
+        original = self.page.locator("#lv-transcript .lv-written-response")
+        self.assertEqual(original.text_content(), body)
+        for width in (320, 1280):
+            self.page.set_viewport_size({"width": width, "height": 900})
+            for content, reference in (
+                ("#lv-subject-prompt", ".lv-subject__body"),
+                ("#lv-transcript .lv-written-response", ".lv-writing-tools--original"),
+            ):
+                with self.subTest(width=width, content=content):
+                    self.assertAlmostEqual(
+                        self.page.locator(content).bounding_box()["width"],
+                        self.page.locator(reference).bounding_box()["width"],
+                        delta=1,
+                    )
+            self.assert_no_horizontal_overflow()
+
     def test_writing_timer_counts_negative_without_posting_or_leaving_the_editor(self):
         task = factories.make_task(factories.make_part("ee"), "tache-1")
         sujet = factories.make_writing_sujet(task)
@@ -3109,6 +3155,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             ["Vue d'ensemble", "Sujets", "Simulation"],
         )
         expect(self.page.locator(f'a[href="{former_url}"]')).to_have_count(0)
+        header = self.page.locator(".directory-header")
         for width in (320, 390, 1183):
             self.page.set_viewport_size({"width": width, "height": 844})
             self.assertEqual(
@@ -3117,6 +3164,13 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 ),
                 1,
             )
+            if width == 1183:
+                title = header.get_by_role("heading", level=1).bounding_box()
+                metrics = header.locator("dl").bounding_box()
+                self.assertAlmostEqual(
+                    title["y"] + title["height"] / 2, metrics["y"] + metrics["height"] / 2,
+                    delta=1,
+                )
             self.assert_no_horizontal_overflow()
 
     def test_subject_retry_is_red_and_shared_by_directory_detail_and_simulation(self):
@@ -5318,6 +5372,12 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         )
         self.page.set_viewport_size({"width": 1183, "height": 844})
         self.page.goto(self.live_server_url + subjects_path)
+        completed_count = self.page.locator("[data-subject-completed-count]")
+        self.page.get_by_role("button", name="Cartes", exact=True).click()
+        card_group = self.page.locator(
+            f'[data-t1-table-theme]:has(a[href="{detail_path}"])'
+        )
+        card_group.locator("summary").click()
         card_row = self.page.locator(
             f'[data-subject-collection-row]:has(a[href="{detail_path}"])'
         ).first
@@ -5329,6 +5389,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         ) as completion_response:
             completion.click()
         self.assertTrue(completion_response.value.ok)
+        expect(completed_count).to_have_text("1")
         self.page.wait_for_function(
             """
             () => document.querySelectorAll(
@@ -5376,6 +5437,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         ) as completion_response:
             completion.click()
         self.assertTrue(completion_response.value.ok)
+        expect(completed_count).to_have_text("0")
         self.page.wait_for_function(
             """
             () => document.querySelectorAll(

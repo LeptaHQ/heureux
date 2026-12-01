@@ -274,16 +274,18 @@ class SubjectNavigationTemplateTests(SimpleTestCase):
                     }
                     for number in (1, 2)
                 ]
-                rendered = render_to_string("study/expression/ee/ee_writing_subjects.html", {
+                rendered = render_to_string("study/expression/task_subjects.html", {
                     "part": {"slug": "ee", "short_name": "Expression écrite"},
                     "task": {"slug": f"tache-{tache}", "name": f"Tâche {tache}", "icon": "pen"},
-                    "writing_tache": tache,
-                    "categories": [{
-                        "slug": "invitations", "label": "Invitations",
-                        "sujets": subjects, "count": len(subjects), "progress": progress,
-                    }],
-                    "subject_progress": progress,
-                    "subject_prompt_map": {},
+                    "directory": {
+                        "kind": "writing",
+                        "groups": [{
+                            "slug": "invitations", "label": "Invitations",
+                            "sujets": subjects, "count": len(subjects), "progress": progress,
+                        }],
+                        "progress": progress,
+                        "secondary_label": "Versions",
+                    },
                     "csrf_token": "test-token",
                 })
                 self.assert_subject_links(

@@ -1106,15 +1106,7 @@ def task_detail(request, part_slug, task_slug):
         (task.part.slug, task.slug) == content_module.EE_TACHE_ONE_TASK
         and _has_ee_tache_one_content(task)
     ):
-        return render(
-            request,
-            "study/expression/ee/tache_1/ee_tache_one_subjects.html",
-            {
-                "part": task.part,
-                "task": task,
-                **_ee_tache_one_subject_context(request.user, task),
-            },
-        )
+        return _render_legacy_ee_tache_one_subjects(request, task, include_selection=False)
 
     is_eo_tache_three = (
         task.part.slug, task.slug,
@@ -1548,127 +1540,153 @@ def _subject_directory_selection(request, task, groups, *, writing_sujets=False)
     return selection
 
 
+def _render_task_subjects(
+    request, task, context, *, kind, groups, heading, metrics, progress,
+    secondary_label="", icon=None, legacy=False, show_views=None,
+):
+    return render(
+        request, "study/expression/task_subjects.html",
+        {
+            **context,
+            "part": task.part,
+            "task": task,
+            "directory": {
+                "kind": kind,
+                "groups": groups,
+                "heading": heading,
+                "metrics": metrics,
+                "progress": progress,
+                "secondary_label": secondary_label,
+                "icon": task.icon if icon is None else icon,
+                "legacy": legacy,
+                "show_views": bool(groups) if show_views is None else show_views,
+            },
+        },
+    )
+
+
+def _render_legacy_ee_tache_one_subjects(request, task, *, include_selection=True):
+    context = _ee_tache_one_subject_context(request.user, task)
+    groups = context["categories"]
+    if include_selection:
+        context["directory_selection"] = _subject_directory_selection(
+            request, task, groups, writing_sujets=True,
+        )
+    return _render_task_subjects(
+        request, task, context,
+        kind="writing", groups=groups, heading="Messages & courriels",
+        metrics=(
+            ("Sujets", context["sujet_count"]),
+            ("Thèmes", context["category_count"]),
+            ("Personnalisés", context["personalized_count"]),
+        ),
+        progress=context["subject_progress"], secondary_label="Versions",
+        icon="", legacy=True,
+    )
+
+
 def browse(request, part_slug=None, task_slug=None):
-    forced_task = _route_task(part_slug, task_slug, request=request)
+    task = _route_task(part_slug, task_slug, request=request)
+    task_key = (task.part.slug, task.slug)
     deduplicate = request.GET.get("deduplicate", "1") == "1"
     deduplication_context = {
         "subject_deduplication_available": True,
         "deduplicate_subjects": deduplicate,
     }
-    if forced_task and not forced_task.available:
+    if not task.available:
         return render(
             request,
             "study/shared/coming_soon.html",
-            {"part": forced_task.part, "task": forced_task},
+            {"part": task.part, "task": task},
         )
-    if forced_task and (
-        forced_task.part.slug,
-        forced_task.slug,
-    ) == content_module.QUESTION_BANK_TASK:
+    if task_key == content_module.QUESTION_BANK_TASK:
         subject_state = _tache_two_theme_progress(
             request.user, deduplicate=deduplicate, summary_only=True,
         )
         themes = subject_state["themes"]
-        return render(
-            request,
-            "study/expression/eo/tache_2/tache_two_subjects.html",
+        subject_count = sum(theme["subject_count"] for theme in themes)
+        question_count = sum(theme["question_count"] for theme in themes)
+        return _render_task_subjects(
+            request, task,
             {
-                "part": forced_task.part,
-                "task": forced_task,
                 **deduplication_context,
                 "subject_themes": themes,
-                "directory_selection": _subject_directory_selection(request, forced_task, themes),
+                "directory_selection": _subject_directory_selection(request, task, themes),
                 "subject_summary": subject_state,
                 "theme_count": subject_state["theme_count"],
-                "subject_count": sum(theme["subject_count"] for theme in themes),
-                "question_count": sum(
-                    theme["question_count"] for theme in themes
-                ),
+                "subject_count": subject_count,
+                "question_count": question_count,
             },
+            kind="eo2", groups=themes, heading="Sujets par thème",
+            metrics=(
+                ("Thèmes", subject_state["theme_count"]),
+                ("Sujets", subject_count),
+                ("Questions", question_count),
+            ),
+            progress=subject_state["progress"], secondary_label="Questions", icon="file-text",
         )
-    writing_tache = _ee_writing_tache(forced_task) if forced_task else None
+    writing_tache = _ee_writing_tache(task)
     writing_context = (
         _ee_writing_subject_context(
             request.user,
-            forced_task,
+            task,
             writing_tache,
             allow_unsynchronized=True,
             deduplicate=deduplicate,
         )
-        if forced_task and writing_tache is not None
+        if writing_tache is not None
         else None
     )
     if writing_context is not None:
-        return render(
-            request,
-            "study/expression/ee/ee_writing_subjects.html",
+        groups = writing_context["categories"]
+        return _render_task_subjects(
+            request, task,
             {
-                "part": forced_task.part,
-                "task": forced_task,
                 **deduplication_context,
                 **writing_context,
-                "directory_kind": "writing",
-                "secondary_label": "Versions",
-                "subject_groups": writing_context["categories"],
                 "directory_selection": _subject_directory_selection(
-                    request, forced_task, writing_context["categories"], writing_sujets=True,
+                    request, task, groups, writing_sujets=True,
                 ),
             },
+            kind="writing", groups=groups,
+            heading="Messages & courriels" if writing_tache == 1 else "Récits & expériences",
+            metrics=(
+                ("Thèmes", writing_context["category_count"]),
+                ("Sujets publiés", writing_context["sujet_count"]),
+                ("Exercices distincts", writing_context["distinct_count"]),
+                ("Réponses", writing_context["response_count"]),
+            ),
+            progress=writing_context["subject_progress"], secondary_label="Versions",
         )
-    if (
-        forced_task
-        and (
-            forced_task.part.slug,
-            forced_task.slug,
-        )
-        == content_module.EE_TACHE_THREE_TASK
-        and _has_ee_tache_three_content(forced_task)
-    ):
+    if task_key == content_module.EE_TACHE_THREE_TASK and _has_ee_tache_three_content(task):
         subject_context = _ee_tache_three_subject_context(
-            request.user, forced_task, deduplicate=deduplicate,
+            request.user, task, deduplicate=deduplicate,
         )
         groups = subject_context["subject_themes"]
-        return render(
-            request,
-            "study/expression/ee/ee_writing_subjects.html",
+        progress = subject_context["subject_summary"]["progress"]
+        return _render_task_subjects(
+            request, task,
             {
-                "part": forced_task.part,
-                "task": forced_task,
                 **deduplication_context,
                 **subject_context,
                 "writing_tache": 3,
-                "directory_kind": "ee3",
-                "secondary_label": "Contenu",
-                "subject_groups": groups,
                 "category_count": subject_context["theme_count"],
                 "sujet_count": subject_context["subject_count"],
-                "subject_progress": subject_context["subject_summary"]["progress"],
-                "directory_selection": _subject_directory_selection(request, forced_task, groups),
+                "subject_progress": progress,
+                "directory_selection": _subject_directory_selection(request, task, groups),
             },
+            kind="ee3", groups=groups, heading="Sujets par thème",
+            metrics=(
+                ("Thèmes", subject_context["theme_count"]),
+                ("Sujets publiés", subject_context["subject_count"]),
+                ("Réponses distinctes", subject_context["distinct_count"]),
+            ),
+            progress=progress, secondary_label="Contenu",
         )
-    if (
-        forced_task
-        and (
-            forced_task.part.slug,
-            forced_task.slug,
-        )
-        == content_module.EE_TACHE_ONE_TASK
-        and _has_ee_tache_one_content(forced_task)
-    ):
-        subject_context = _ee_tache_one_subject_context(request.user, forced_task)
-        return render(
-            request,
-            "study/expression/ee/tache_1/ee_tache_one_subjects.html",
-            {
-                "part": forced_task.part,
-                "task": forced_task,
-                **subject_context,
-                "directory_selection": _subject_directory_selection(
-                    request, forced_task, subject_context["categories"], writing_sujets=True,
-                ),
-            },
-        )
-    filters = _scope_filters(request, forced_task)
+    if task_key == content_module.EE_TACHE_ONE_TASK and _has_ee_tache_one_content(task):
+        return _render_legacy_ee_tache_one_subjects(request, task)
+
+    filters = _scope_filters(request, task)
     scope = filters["scope"]
 
     theme_qs = Theme.objects.select_related("task__part").filter(is_active=True)
@@ -1681,14 +1699,7 @@ def browse(request, part_slug=None, task_slug=None):
         theme_qs = theme_qs.filter(task__part__slug=scope["part"])
 
     theme_rows = list(theme_qs)
-    oral_directory = bool(
-        forced_task
-        and (
-            forced_task.part.slug,
-            forced_task.slug,
-        )
-        == content_module.EO_TACHE_THREE_TASK
-    )
+    oral_directory = task_key == content_module.EO_TACHE_THREE_TASK
     oral_prompts = None
     if oral_directory:
         oral_prompts = list(
@@ -1725,116 +1736,110 @@ def browse(request, part_slug=None, task_slug=None):
         }
         for theme in theme_rows
     ]
-    families = []
-    response_ids_by_family = {}
-    if not oral_directory:
-        family_qs = Family.objects.filter(is_active=True)
-        if scope.get("task"):
-            family_qs = family_qs.filter(
-                prompts__is_active=True,
-                prompts__theme__task__slug=scope["task"],
-                prompts__theme__task__part__slug=scope["part"],
-            )
-        elif scope.get("part"):
-            family_qs = family_qs.filter(
-                prompts__is_active=True,
-                prompts__theme__task__part__slug=scope["part"]
-            )
-        families = list(
-            family_qs.annotate(
-                n=Count(
-                    "prompts",
-                    filter=Q(prompts__is_active=True),
-                    distinct=True,
-                )
-            ).order_by("order")
-        )
-        response_ids_by_family = {family.pk: set() for family in families}
-        family_prompts = Prompt.objects.filter(
-            family_id__in=response_ids_by_family,
-            is_active=True,
-            response__is_active=True,
-            theme__is_active=True,
-        )
-        if scope.get("task"):
-            family_prompts = family_prompts.filter(
-                theme__task__slug=scope["task"],
-                theme__task__part__slug=scope["part"],
-            )
-        elif scope.get("part"):
-            family_prompts = family_prompts.filter(
-                theme__task__part__slug=scope["part"],
-            )
-        for family_id, response_id in family_prompts.values_list(
-            "family_id",
-            "response_id",
-        ):
-            response_ids_by_family[family_id].add(response_id)
-        for family in families:
-            family.progress = summarize_subject_progress(
-                response_progress[response_id]
-                for response_id in response_ids_by_family[family.pk]
-            )["progress"]
-
     publication_count = sum(prompt_counts.values())
-    response_count = len(response_progress)
-    phrase_count = 0
-    if not oral_directory:
-        phrase_qs = active_phrases().filter(is_active=True)
-        if scope.get("task"):
-            phrase_qs = phrase_qs.filter(
-                source_prompts__theme__task__slug=scope["task"],
-                source_prompts__theme__task__part__slug=scope["part"],
-            ).distinct()
-        elif scope.get("part"):
-            phrase_qs = phrase_qs.filter(
-                source_prompts__theme__task__part__slug=scope["part"]
-            ).distinct()
-        phrase_count = _distinct_count(phrase_qs)
-
-    subject_themes = (
-        _oral_subject_themes(
-            themes,
-            response_progress,
-            deduplicate=deduplicate,
-            prompts=oral_prompts,
-        )
-        if oral_directory else []
-    )
-    deduplicated_count = (
-        sum(group["subject_count"] for group in subject_themes)
-        if oral_directory and deduplicate
-        else None
-    )
-    context = {
-        "themes": themes,
-        "subject_themes": subject_themes,
-        "display_count": sum(group["subject_count"] for group in subject_themes),
-        "publication_count": publication_count,
-        "oral_directory": oral_directory,
-        "subject_summary": (
-            summarize_subject_progress(response_progress.values())
-            if oral_directory else None
-        ),
-        "families": families,
-        "theme_count": (
-            len(subject_themes) if oral_directory else len(themes)
-        ),
-        "prompt_count": (
-            deduplicated_count if deduplicated_count is not None else publication_count
-        ),
-        "response_count": (
-            deduplicated_count
-            if deduplicated_count is not None
-            else response_count
-        ),
-        "phrase_count": phrase_count,
-        **filters,
-    }
     if oral_directory:
-        context.update(deduplication_context)
-        context["directory_selection"] = _subject_directory_selection(request, forced_task, subject_themes)
-    return render(request, "study/expression/browse.html", context)
+        groups = _oral_subject_themes(
+            themes, response_progress, deduplicate=deduplicate, prompts=oral_prompts,
+        )
+        display_count = sum(group["subject_count"] for group in groups)
+        response_count = display_count if deduplicate else len(response_progress)
+        summary = summarize_subject_progress(response_progress.values())
+        return _render_task_subjects(
+            request, task,
+            {
+                **filters,
+                **deduplication_context,
+                "themes": themes,
+                "subject_themes": groups,
+                "display_count": display_count,
+                "publication_count": publication_count,
+                "subject_summary": summary,
+                "theme_count": len(groups),
+                "prompt_count": display_count if deduplicate else publication_count,
+                "response_count": response_count,
+                "directory_selection": _subject_directory_selection(request, task, groups),
+            },
+            kind="eo3", groups=groups, heading="Sujets & réponses",
+            metrics=(
+                ("Sujets affichés", display_count),
+                ("Publications", publication_count),
+                ("Groupes équivalents", response_count),
+                ("Thèmes", len(groups)),
+            ),
+            progress=summary["progress"], show_views=bool(themes),
+        )
+
+    family_qs = Family.objects.filter(is_active=True)
+    if scope.get("task"):
+        family_qs = family_qs.filter(
+            prompts__is_active=True,
+            prompts__theme__task__slug=scope["task"],
+            prompts__theme__task__part__slug=scope["part"],
+        )
+    elif scope.get("part"):
+        family_qs = family_qs.filter(
+            prompts__is_active=True,
+            prompts__theme__task__part__slug=scope["part"],
+        )
+    families = list(
+        family_qs.annotate(
+            n=Count(
+                "prompts",
+                filter=Q(prompts__is_active=True),
+                distinct=True,
+            )
+        ).order_by("order")
+    )
+    response_ids_by_family = {family.pk: set() for family in families}
+    family_prompts = Prompt.objects.filter(
+        family_id__in=response_ids_by_family,
+        is_active=True,
+        response__is_active=True,
+        theme__is_active=True,
+    )
+    if scope.get("task"):
+        family_prompts = family_prompts.filter(
+            theme__task__slug=scope["task"],
+            theme__task__part__slug=scope["part"],
+        )
+    elif scope.get("part"):
+        family_prompts = family_prompts.filter(
+            theme__task__part__slug=scope["part"],
+        )
+    for family_id, response_id in family_prompts.values_list(
+        "family_id",
+        "response_id",
+    ):
+        response_ids_by_family[family_id].add(response_id)
+    for family in families:
+        family.progress = summarize_subject_progress(
+            response_progress[response_id]
+            for response_id in response_ids_by_family[family.pk]
+        )["progress"]
+
+    phrase_qs = active_phrases().filter(is_active=True)
+    if scope.get("task"):
+        phrase_qs = phrase_qs.filter(
+            source_prompts__theme__task__slug=scope["task"],
+            source_prompts__theme__task__part__slug=scope["part"],
+        ).distinct()
+    elif scope.get("part"):
+        phrase_qs = phrase_qs.filter(
+            source_prompts__theme__task__part__slug=scope["part"],
+        ).distinct()
+
+    return render(
+        request, "study/expression/browse.html",
+        {
+            **filters,
+            "themes": themes,
+            "families": families,
+            "theme_count": len(themes),
+            "prompt_count": publication_count,
+            "response_count": len(response_progress),
+            "phrase_count": _distinct_count(phrase_qs),
+        },
+    )
 
 
 def _canonical_numbers_by_response(response_ids) -> dict:

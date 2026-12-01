@@ -221,14 +221,12 @@ class PWATests(TestCase):
 
         subject_pages = (
             "expression/browse.html",
-            "expression/ee/tache_1/ee_tache_one_subjects.html",
-            "expression/ee/ee_writing_subjects.html",
+            "expression/task_subjects.html",
             "expression/family_detail.html",
             "expression/response_detail.html",
             "search/search.html",
             "expression/eo/tache_2/tache_two_subject_batch.html",
             "expression/eo/tache_2/tache_two_subject_detail.html",
-            "expression/eo/tache_2/tache_two_subjects.html",
             "expression/theme_detail.html",
             "expression/ee/writing_sujet_detail.html",
         )
@@ -1854,7 +1852,7 @@ class EeTacheThreePageTests(TestCase):
         ]
 
         self.assertEqual(response.status_code, 200)
-        self.assertTemplateUsed(response, "study/expression/ee/ee_writing_subjects.html")
+        self.assertTemplateUsed(response, "study/expression/task_subjects.html")
         self.assertEqual(
             [theme["name"] for theme in response.context["subject_themes"]],
             expected_themes,
@@ -1972,7 +1970,7 @@ class EeTacheThreePageTests(TestCase):
         self.assertRedirects(
             response, f"{theme_detail_url(prompt.theme)}&tri=az&deduplicate=0",
         )
-        self.assertTemplateUsed(response, "study/expression/ee/ee_writing_subjects.html")
+        self.assertTemplateUsed(response, "study/expression/task_subjects.html")
         selection = response.context["directory_selection"]
         self.assertEqual(selection["order"], "az")
         self.assertEqual(

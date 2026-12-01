@@ -2853,11 +2853,11 @@ class QuestionBankViewTests(TestCase):
         self.assertLess(len(rows), original.context["subject_count"])
         self.assertEqual(page.context["subject_count"], len(rows))
         self.assertEqual(page.context["subject_summary"]["total"], len(rows))
-        self.assertEqual(
-            page.context["question_count"],
-            sum(subject["question_count"] for subject in rows),
+        question_count = sum(subject["question_count"] for subject in rows)
+        self.assertEqual(page.context["question_count"], question_count)
+        self.assertContains(
+            page, f"<div><dt>Questions</dt><dd>{question_count}</dd></div>", html=True,
         )
-        self.assertEqual(len(page.context["subject_prompt_map"]), len(rows))
         self.assertContains(page, "data-subject-collection-row", count=len(rows))
         for theme in page.context["subject_themes"]:
             self.assertGreater(theme["subject_count"], 0)
@@ -3247,7 +3247,7 @@ class QuestionBankViewTests(TestCase):
         index = self.client.get(index_url, {"deduplicate": "0"})
         first_subject_key = tache_two_subject_content_key("janvier", 1, 1)
         self.assertEqual(index.status_code, 200)
-        self.assertTemplateUsed(index, "study/expression/eo/tache_2/tache_two_subjects.html")
+        self.assertTemplateUsed(index, "study/expression/task_subjects.html")
         self.assertEqual(index.context["theme_count"], 18)
         self.assertEqual(index.context["subject_count"], 348)
         self.assertEqual(index.context["question_count"], 2784)

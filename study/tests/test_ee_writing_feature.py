@@ -1026,7 +1026,7 @@ class EeWritingPageTests(TestCase):
                 )
                 self.assertTemplateUsed(
                     subjects,
-                    "study/expression/ee/ee_writing_subjects.html",
+                    "study/expression/task_subjects.html",
                 )
                 self.assertEqual(subjects.context["response_count"], distinct)
                 if tache == 2:

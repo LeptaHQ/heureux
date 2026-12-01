@@ -206,9 +206,11 @@
 }
 .lv-subject { --lv-card-tint: var(--tone-notes-soft); --lv-card-ink: var(--tone-notes); }
 .lv-subject__body { display: grid; gap: 0.55rem; }
-.lv-subject__consigne { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.6rem; }
+.lv-subject__consigne { display: flex; align-items: flex-start; gap: 0.6rem; }
+.lv-subject__consigne > p { flex: 1; min-width: 0; }
 .lv-subject__consigne .icon-button { flex: none; }
-:is(#lv-subject-prompt, #writing-prompt-text) { max-width: 72ch; line-height: 1.55; overflow-wrap: anywhere; }
+:is(#lv-subject-prompt, #writing-prompt-text) { line-height: 1.55; overflow-wrap: anywhere; }
+.lv-studio:not([data-mode="writing"]) #lv-subject-prompt { max-width: 72ch; }
 #lv-subject-status:empty { display: none; }
 .lv-assessment { --lv-card-tint: var(--tone-stats-soft); --lv-card-ink: var(--tone-stats); }
 .lv-transcript { --lv-card-tint: var(--tone-oral-soft); --lv-card-ink: var(--lv-action); }
@@ -347,7 +349,7 @@ button.lv-mark[aria-expanded="true"] { box-shadow: 0 0 0 2px var(--lv-rule); }
 .lv-proposal__lines { display: grid; gap: 0.4rem; margin: 0; padding-left: 1.35rem; color: var(--text); font-size: 1.02rem; line-height: 1.6; overflow-wrap: anywhere; }
 .lv-proposal__lines li::marker { color: var(--tone-comprehension); font-size: 0.86rem; font-weight: 600; font-variant-numeric: tabular-nums; }
 .lv-proposal__prose, .lv-written-response { max-width: 68ch; font-size: 1.08rem; line-height: 1.65; overflow-wrap: anywhere; }
-.lv-studio[data-mode="writing"] .lv-proposal__prose { min-width: 0; max-width: none; }
+.lv-studio[data-mode="writing"] :is(.lv-proposal__prose, .lv-written-response) { min-width: 0; max-width: none; }
 .lv-studio[data-mode="writing"] :is(.lv-proposal__prose, .lv-written-response, .lv-mark del, .lv-mark ins) {
   white-space: pre-wrap; overflow-wrap: anywhere;
 }

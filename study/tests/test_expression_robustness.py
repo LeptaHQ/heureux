@@ -116,6 +116,10 @@ class ExpressionSearchVisibilityTests(TestCase):
                 self.assertEqual(page.context["publication_count"], 0)
                 self.assertEqual(page.context["prompt_count"], 0)
                 self.assertEqual(page.context["display_count"], 0)
+                self.assertContains(page, "data-collection-progress-value>0/0</span>")
+                self.assertContains(page, "data-collection-view-toggle")
+                if deduplicate == "1":
+                    self.assertContains(page, "Aucun contenu pour cette sélection")
         overview = self.client.get(reverse("study:task_detail", args=["eo", "tache-3"]))
         self.assertEqual(overview.context["prompt_count"], 0)
 
@@ -126,6 +130,10 @@ class ExpressionSearchVisibilityTests(TestCase):
         archived = factories.make_response(theme=theme)
         archived.is_active = False
         archived.save(update_fields=["is_active"])
+        directory = self.client.get(reverse("study:task_browse", args=["ee", "tache-2"]))
+        self.assertTemplateUsed(directory, "study/expression/browse.html")
+        self.assertContains(directory, "<h2>Par thème</h2>", html=True)
+        self.assertContains(directory, "Par famille de sujets")
         for name, slug in (
             ("study:theme_detail", theme.slug),
             ("study:task_family_detail", active.family.slug),

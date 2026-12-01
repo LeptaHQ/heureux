@@ -50,18 +50,22 @@ def rendered_body(body):
 @tag("database-locking")
 class WritingModelEditTests(TestCase):
     def setUp(self):
-        self.task = factories.make_task(factories.make_part("ee"), "tache-1")
+        self.part = factories.make_part("ee")
+        self._use_subject("tache-1")
         self.user = factories.make_user("ee1-model-edit")
         self.other = factories.make_user("ee1-model-other")
+        self.client.force_login(self.user)
+
+    def _use_subject(self, task_slug):
+        self.task = factories.make_task(self.part, task_slug)
         self.sujet = factories.make_writing_sujet(self.task, versions=(ORIGINAL,))
         self.detail = reverse(
-            "study:writing_sujet_detail", args=["ee", "tache-1", self.sujet.pk],
+            "study:writing_sujet_detail", args=["ee", task_slug, self.sujet.pk],
         )
         self.editor = reverse(
-            "study:writing_sujet_edit", args=["ee", "tache-1", self.sujet.pk],
+            "study:writing_sujet_edit", args=["ee", task_slug, self.sujet.pk],
         )
         self.key = f"writing-sujet:{self.sujet.pk}:model-1"
-        self.client.force_login(self.user)
 
     def annotation(self, quote, *, body=ORIGINAL, key=None, **kwargs):
         rendered = rendered_body(body)
@@ -163,6 +167,26 @@ class WritingModelEditTests(TestCase):
         self.assertEqual(PersonalWritingResponse.objects.count(), 1)
         self.assertFalse(WritingResponseOverride.objects.exists())
         self.assertContains(self.client.get(self.detail), "data-annotation-root", count=1)
+
+    def test_existing_ee2_copy_can_be_edited_and_reset_without_losing_its_highlight(self):
+        self._use_subject("tache-2")
+        mark = self.annotation(QUOTES[1])
+        personal = PersonalWritingResponse.objects.create(user=self.user, sujet=self.sujet, body=EDITED)
+        key = f"writing-sujet:{self.sujet.pk}:personal"
+        self.assertEqual(self.highlights()[mark.pk]["source_key"], key)
+
+        updated = EDITED + "\n\nÀ très vite."
+        self.assertRedirects(self.client.post(self.editor, {"body": updated}), self.detail + "?saved=1")
+        personal.refresh_from_db()
+        self.assertEqual(personal.body, updated)
+        self.assertEqual(self.client.get(self.detail).context["response_copy_texts"], {"personal": updated})
+        self.assertEqual(self.highlights()[mark.pk]["source_key"], key)
+
+        self.assertRedirects(self.client.post(self.editor, {"action": "reset"}), self.detail + "?reset=1")
+        self.assertEqual(self.client.get(self.detail).context["response_copy_texts"], {"model-1": ORIGINAL})
+        highlight = self.highlights()[mark.pk]
+        self.assertEqual(highlight["source_key"], self.key)
+        self.assertEqual(rendered_body(ORIGINAL).slice(highlight["start_offset"], highlight["end_offset"]), mark.quote)
 
     def test_unchanged_short_quotes_and_utf16_offsets_survive_a_known_edit(self):
         before = "Bonjour 👋,\n\nTexte initial.\n\nOK.\n\nUn dernier paragraphe."

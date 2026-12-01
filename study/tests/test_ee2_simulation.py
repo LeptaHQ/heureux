@@ -31,7 +31,7 @@ class EE2SimulationTests(TestCase):
 
         self.assertEqual(response.status_code, 200)
         self.assertContains(response, "Studio écrit · EE Tâche 2")
-        self.assertContains(response, "120–150 mots")
+        self.assertContains(response, "120–180 mots")
         self.assertContains(response, "18 min")
         self.assertContains(response, 'name="sujet_id"')
 
@@ -108,7 +108,7 @@ class EE2SimulationTests(TestCase):
             reverse("study:ee2_simulation_attempt", args=[attempt.pk]),
         )
         self.assertEqual(attempt.snapshot["word_min"], 120)
-        self.assertEqual(attempt.snapshot["word_max"], 150)
+        self.assertEqual(attempt.snapshot["word_max"], 180)
         self.assertEqual(attempt.snapshot["simulation_minutes"], 9)
         self.assertEqual(
             attempt.deadline_at - attempt.started_at,
@@ -126,20 +126,20 @@ class EE2SimulationTests(TestCase):
         attempt = WritingSimulationAttempt.objects.get(user=self.user)
         url = reverse("study:ee2_simulation_attempt", args=[attempt.pk])
         revision = self.client.get(url).context["draft_revision"]
-        response = self.client.post(
-            url,
-            {"action": "submit", "body": " ".join(["Bonjour"] * 119), "draft_revision": revision},
-        )
-
-        self.assertEqual(response.status_code, 400)
-        attempt.refresh_from_db()
-        self.assertEqual(attempt.status, WritingSimulationAttemptStatus.ACTIVE)
-        self.assertContains(response, "entre 120 et 150 mots", status_code=400)
+        for count in (119, 181):
+            with self.subTest(count=count):
+                response = self.client.post(
+                    url,
+                    {"action": "submit", "body": " ".join(["Bonjour"] * count), "draft_revision": revision},
+                )
+                self.assertContains(response, "entre 120 et 180 mots", status_code=400)
+                attempt.refresh_from_db()
+                self.assertEqual(attempt.status, WritingSimulationAttemptStatus.ACTIVE)
 
         with patch("study.views.writing_simulation.threading.Thread") as thread, self.captureOnCommitCallbacks(execute=True):
             response = self.client.post(
                 url,
-                {"action": "submit", "body": " ".join(["Bonjour"] * 120), "evaluation_consent": "groq", "draft_revision": revision},
+                {"action": "submit", "body": " ".join(["Bonjour"] * 180), "evaluation_consent": "groq", "draft_revision": revision},
             )
         self.assertRedirects(
             response,
@@ -147,9 +147,39 @@ class EE2SimulationTests(TestCase):
         )
         attempt.refresh_from_db()
         self.assertEqual(attempt.status, WritingSimulationAttemptStatus.SUBMITTED)
-        self.assertEqual(attempt.word_count, 120)
+        self.assertEqual(attempt.word_count, 180)
         self.assertEqual(attempt.evaluation_status, "processing")
         self.assertEqual(thread.call_args.kwargs["args"], (attempt.pk, attempt.evaluation_started_at, writing_simulation.SPECS[2], "groq"))
+
+    def test_existing_draft_uses_new_range_without_changing_finished_attempts(self):
+        start = reverse("study:ee2_simulation_start")
+        self.client.post(start, {"sujet_id": self.sujet.pk})
+        draft = WritingSimulationAttempt.objects.get(user=self.user)
+        old_snapshot = {**draft.snapshot, "word_max": 150}
+        WritingSimulationAttempt.objects.filter(pk=draft.pk).update(snapshot=old_snapshot)
+        finished = WritingSimulationAttempt.objects.create(
+            user=self.user, task=self.task, sujet=self.sujet, snapshot=old_snapshot,
+            status=WritingSimulationAttemptStatus.SUBMITTED, body=" ".join(["Bonjour"] * 150),
+            word_count=150, started_at=draft.started_at, deadline_at=draft.deadline_at,
+            submitted_at=draft.started_at,
+        )
+
+        url = reverse("study:ee2_simulation_attempt", args=[draft.pk])
+        editor = self.client.get(url)
+        self.assertContains(editor, 'data-word-max="180"')
+        body = " ".join(["Bonjour"] * 153)
+        self.assertRedirects(self.client.post(url, {
+            "action": "submit", "body": body, "draft_revision": editor.context["draft_revision"],
+        }), url)
+        self.assertContains(self.client.get(url), "153 / 120–180")
+        draft.refresh_from_db()
+        self.assertEqual(draft.snapshot, {**old_snapshot, "word_max": 180})
+        self.assertEqual(draft.body, body)
+
+        history = self.client.get(reverse("study:ee2_simulation_attempt", args=[finished.pk]))
+        self.assertContains(history, "150 / 120–150")
+        finished.refresh_from_db()
+        self.assertEqual(finished.snapshot, old_snapshot)
 
     def test_timer_can_be_updated_from_the_active_attempt(self):
         self.client.post(
@@ -285,7 +315,7 @@ class EE2SimulationTests(TestCase):
             response=attempt.body,
             word_count=120,
             word_min=120,
-            word_max=150,
+            word_max=180,
             timings=ANY,
         )
         attempt.refresh_from_db()

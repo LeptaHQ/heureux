@@ -9,6 +9,7 @@ from django.shortcuts import render
 from django.urls import reverse
 from django.views.decorators.http import require_safe
 
+from study.catalogue.loader import EE_WRITING_PRACTICE_WORD_LIMITS
 from study.models import Task
 from study.navigation.routing import subject_representatives, subject_selection_url
 
@@ -28,10 +29,13 @@ TASK_FORMATS = {
         (2, "Interaction", "2 min + 3 min 30"),
         (3, "Expression d’un point de vue", "4 min 30 · sans préparation"),
     ),
-    "ee": (
-        (1, "Écrire un message", "60–120 mots"),
-        (2, "Raconter une expérience", "120–150 mots"),
-        (3, "Comparer deux points de vue", "120–180 mots"),
+    "ee": tuple(
+        (number, title, "{}–{} mots".format(*EE_WRITING_PRACTICE_WORD_LIMITS[number]))
+        for number, title in (
+            (1, "Écrire un message"),
+            (2, "Raconter une expérience"),
+            (3, "Comparer deux points de vue"),
+        )
     ),
 }
 PICKER_STATUSES = {"new": "Sans séance", "done": "Déjà pratiqués"}

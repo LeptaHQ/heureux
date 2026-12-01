@@ -123,7 +123,7 @@ class ExpressionNavigationBrowserTests(StaticLiveServerTestCase):
     def test_simulation_uses_the_shared_task_links_with_its_own_formats_and_destinations(self):
         page = self.context().new_page()
         tracks = (
-            ("ee", ("60–120 mots", "120–150 mots", "120–180 mots"), "ee1_subject_picker"),
+            ("ee", ("60–120 mots", "120–180 mots", "120–180 mots"), "ee1_subject_picker"),
             ("eo", ("2 min + 3 min 30", "4 min 30 · sans préparation"), "eo2_topic_picker"),
         )
         for width in (320, 1280):

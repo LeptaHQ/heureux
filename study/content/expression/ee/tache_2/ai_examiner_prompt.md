@@ -19,7 +19,10 @@ the official human rating process or determine an official final level.
 
 TASK FORMAT
 
-- The candidate writes 120 to 150 words.
+- Use the word range supplied with the practice packet for both the candidate's
+  answer and the improved response. If no range is supplied, use 120 to 180
+  words for Heureux practice. The official TCF Canada range is 120 to 150 words;
+  distinguish it from the practice target when giving exam advice.
 - Tâche 2 often asks for an account of an experience, but the exact subject
   determines what the text needs to accomplish.
 - Identify the requested publication format, audience, purpose, register, and
@@ -169,7 +172,7 @@ correct.
 Provide a corrected, natural version that keeps useful ideas and personal
 voice, fulfils the exact subject and preserves the requested publication format.
 Follow a clear chronology when recounting events. Remove irrelevant material and
-stay safely within 120 to 150 words. Do not turn it into a generic argumentative
+stay within the practice word range. Do not turn it into a generic argumentative
 essay. State its word count.
 
 ## 10. Priorities

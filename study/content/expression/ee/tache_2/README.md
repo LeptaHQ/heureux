@@ -38,6 +38,9 @@ propre. Le titre, la salutation et la signature sont compris dans notre contrôl
 prudent des 120–150 mots, selon le compteur de l’application et le découpage par
 espaces. Un titre n’est pas présenté comme une obligation universelle de la tâche.
 
+Sur Heureux, l’éditeur et la simulation acceptent un objectif d’entraînement
+de 120 à 180 mots. Les modèles publiés respectent la limite officielle de 150 mots.
+
 Le courriel de juin, combinaison 2, est distinct des articles de formation
 d’avril 14 et mai 7. `response_key_updates.json` décrit les changements exacts
 d’identifiants des modèles afin de conserver les modifications personnelles et

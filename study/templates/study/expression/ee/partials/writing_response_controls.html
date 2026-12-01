@@ -1,7 +1,7 @@
 {% load study_links %}
 <div class="writing-response-controls">
   {% include "study/audio/partials/read_aloud_button.html" with label="Lire cette réponse en français" compact=True only %}
-  {% if not main or writing_tache == 1 and version_card %}
+  {% if version_card %}
     {% subject_link version_card.edit_url as edit_url %}
   {% else %}
     {% subject_url 'study:writing_sujet_edit' part.slug task.slug sujet.pk as edit_url %}

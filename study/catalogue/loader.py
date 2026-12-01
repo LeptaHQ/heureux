@@ -95,12 +95,17 @@ EE_AI_EXAMINER_PROMPT_PATHS = {
     2: EE_TACHE_TWO_DIR / "ai_examiner_prompt.md",
     3: EE_TACHE_THREE_DIR / "ai_examiner_prompt.md",
 }
-EE_WRITING_WORD_LIMITS = {
+EE_WRITING_MODEL_WORD_LIMITS = {
     1: (60, 120),
     2: (120, 150),
 }
 EE_TACHE_THREE_WORD_LIMIT = (120, 180)
 EE_TACHE_THREE_SECTION_LIMITS = ((40, 60), (80, 120))
+EE_WRITING_PRACTICE_WORD_LIMITS = {
+    1: EE_WRITING_MODEL_WORD_LIMITS[1],
+    2: (120, 180),
+    3: EE_TACHE_THREE_WORD_LIMIT,
+}
 
 # The 2025 corpus is published month by month; février 2025 was never
 # published by the source, so it is legitimately absent everywhere.
@@ -1140,8 +1145,8 @@ def ee_exam_subject_packet(
     if not subject:
         raise ValueError("An EE subject is required")
 
-    if tache in EE_WRITING_WORD_LIMITS:
-        minimum, maximum = EE_WRITING_WORD_LIMITS[tache]
+    if tache != 3:
+        minimum, maximum = EE_WRITING_PRACTICE_WORD_LIMITS[tache]
         sections = [
             f"Expression écrite — Tâche {tache}",
             f"Required length: {minimum}-{maximum} words",
@@ -3583,7 +3588,7 @@ def load_ee_writing_categories(
             + "; ".join(details)
         )
 
-    minimum, maximum = EE_WRITING_WORD_LIMITS[tache]
+    minimum, maximum = EE_WRITING_MODEL_WORD_LIMITS[tache]
     versions_by_key: Dict[str, Tuple[WritingVersionData, ...]] = {}
     for path in paths:
         payload = json.loads(path.read_text(encoding="utf-8"))

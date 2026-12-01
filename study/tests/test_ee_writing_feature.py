@@ -1759,18 +1759,10 @@ class EeWritingPageTests(TestCase):
                     {"action": "save", "body": "Ma réponse personnelle partagée."},
                 )
                 self.assertEqual(saved.status_code, 302)
-                self.assertTrue(
-                    (WritingResponseOverride if tache == 1 else PersonalWritingResponse).objects.filter(
-                        user=self.user,
-                        sujet=canonical,
-                    ).exists()
-                )
-                self.assertFalse(
-                    PersonalWritingResponse.objects.filter(
-                        user=self.user,
-                        sujet=alias,
-                    ).exists()
-                )
+                edit = WritingResponseOverride.objects.get(user=self.user, sujet__task=task)
+                self.assertEqual(edit.sujet_id, canonical.pk)
+                self.assertEqual(edit.body, "Ma réponse personnelle partagée.")
+                self.assertFalse(PersonalWritingResponse.objects.filter(user=self.user, sujet__task=task).exists())
 
                 detail = self.client.get(
                     reverse(
@@ -1839,8 +1831,7 @@ class EeWritingPageTests(TestCase):
                             user=self.user, sujet=sujet, body=body
                         )
                         expected["personal"] = body
-                        if tache == 1:
-                            expected.pop("model-1")
+                        expected.pop("model-1")
                     page = self.client.get(
                         reverse(
                             "study:writing_sujet_detail",

@@ -1,4 +1,4 @@
-"""Keep EE1 selections on the same, current writing response."""
+"""Keep EE1 and EE2 selections on the same, current writing response."""
 
 import re
 
@@ -41,9 +41,10 @@ def _anchor_values(key, rendered, offsets):
 
 
 @transaction.atomic
-def preserve_edited_writing_annotations(user, sujet, key, before_body, after_body):
+def preserve_edited_writing_annotations(user, sujet, key, before_body, after_body, *, target_key=None):
     """Project selections through a known edit, without storing response history."""
-    if before_body == after_body:
+    target_key = target_key or key
+    if before_body == after_body and key == target_key:
         return
     before, after = rendered_writing_body(before_body), rendered_writing_body(after_body)
     annotations = Annotation.objects.select_for_update(of=("self",)).filter(
@@ -52,6 +53,8 @@ def preserve_edited_writing_annotations(user, sujet, key, before_body, after_bod
     ).order_by("pk")
     for annotation in annotations:
         if not annotation.quote:
+            if target_key != key and annotation.kind == AnnotationKind.NOTE:
+                _save_anchor(annotation, {"source_key": target_key})
             continue
         offsets = _project_unchanged_annotation(
             annotation, before, after, validate_context=True,
@@ -63,11 +66,11 @@ def preserve_edited_writing_annotations(user, sujet, key, before_body, after_bod
         ):
             continue
         if offsets is not None:
-            _save_anchor(annotation, _anchor_values(key, after, offsets))
+            _save_anchor(annotation, _anchor_values(target_key, after, offsets))
 
 
 @transaction.atomic
-def preserve_ee1_response_annotations(user, source_filter):
+def preserve_writing_response_annotations(user, source_filter):
     """Recover unchanged selections from a former copy; retain all other Notes."""
     annotations = list(
         Annotation.objects.select_for_update(of=("self",)).filter(
@@ -82,7 +85,7 @@ def preserve_ee1_response_annotations(user, source_filter):
     if not grouped:
         return set()
     sujets = list(WritingSujet.objects.filter(
-        pk__in=grouped, is_active=True, task__part__slug="ee", task__slug="tache-1",
+        pk__in=grouped, is_active=True, task__part__slug="ee", task__slug__in=("tache-1", "tache-2"),
     ))
     personal = {
         item.sujet_id: item

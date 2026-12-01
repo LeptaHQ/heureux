@@ -79,8 +79,6 @@ _EVALUATION_SEND_LABELS = {**_WRITING_LABELS, "groq": "Groq (Qwen 3.8 27B)"}
 @dataclass(frozen=True)
 class WritingSimulationSpec:
     number: int
-    word_min: int
-    word_max: int
     minutes_setting: str
     response_label: str
     response_placeholder: str
@@ -92,6 +90,14 @@ class WritingSimulationSpec:
     @property
     def task_label(self):
         return f"EE Tâche {self.number}"
+
+    @property
+    def word_min(self):
+        return content_module.EE_WRITING_PRACTICE_WORD_LIMITS[self.number][0]
+
+    @property
+    def word_max(self):
+        return content_module.EE_WRITING_PRACTICE_WORD_LIMITS[self.number][1]
 
     @property
     def word_range(self):
@@ -135,24 +141,18 @@ class WritingSimulationSpec:
 SPECS = {
     1: WritingSimulationSpec(
         number=1,
-        word_min=60,
-        word_max=120,
         minutes_setting="EE1_SIMULATION_MINUTES",
         response_label="Votre message",
         response_placeholder="Rédigez votre message ici…",
     ),
     2: WritingSimulationSpec(
         number=2,
-        word_min=120,
-        word_max=150,
         minutes_setting="EE2_SIMULATION_MINUTES",
         response_label="Votre production",
         response_placeholder="Rédigez votre production ici…",
     ),
     3: WritingSimulationSpec(
         number=3,
-        word_min=content_module.EE_TACHE_THREE_WORD_LIMIT[0],
-        word_max=content_module.EE_TACHE_THREE_WORD_LIMIT[1],
         minutes_setting="EE3_SIMULATION_MINUTES",
         response_label="Votre production",
         response_placeholder="Reformulez les deux points de vue sans donner votre avis…",
@@ -718,7 +718,26 @@ def _result_context(request, attempt, spec):
     return context
 
 
+def _has_legacy_ee2_limits(attempt, spec):
+    return (
+        spec.number == 2
+        and attempt.status == WritingSimulationAttemptStatus.ACTIVE
+        and attempt.snapshot.get("word_min") == 120
+        and attempt.snapshot.get("word_max") == 150
+    )
+
+
+def _freeze_legacy_ee2_limits(attempt, spec):
+    if _has_legacy_ee2_limits(attempt, spec):
+        # The attempt is locked; update only the obsolete bounds before finalizing it.
+        snapshot = {**attempt.snapshot, "word_min": spec.word_min, "word_max": spec.word_max}
+        WritingSimulationAttempt.objects.filter(pk=attempt.pk).update(snapshot=snapshot)
+        attempt.snapshot = snapshot
+
+
 def _attempt_limits(attempt, spec):
+    if _has_legacy_ee2_limits(attempt, spec):
+        return spec.word_min, spec.word_max
     snapshot = attempt.snapshot or {}
     minimum = snapshot.get("word_min", spec.word_min)
     maximum = snapshot.get("word_max", spec.word_max)
@@ -819,6 +838,7 @@ def attempt(request, spec, attempt_id):
             return redirect(_attempt_url(request, spec, attempt.pk, saved=True))
 
         if action == "abandon":
+            _freeze_legacy_ee2_limits(attempt, spec)
             attempt.status = WritingSimulationAttemptStatus.ABANDONED
             attempt.submitted_at = now
             attempt.word_count = _word_count(attempt)
@@ -834,6 +854,7 @@ def attempt(request, spec, attempt_id):
                     error = f"{part['label']} doit compter entre {part['min']} et {part['max']} mots."
                     break
         if not error:
+            _freeze_legacy_ee2_limits(attempt, spec)
             attempt.status = WritingSimulationAttemptStatus.SUBMITTED
             attempt.submitted_at = now
             attempt.word_count = _word_count(attempt)

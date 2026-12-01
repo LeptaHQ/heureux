@@ -120,7 +120,7 @@ from study.expression.ee.responses import (
 )
 from study.expression.ee.annotations import (
     preserve_edited_writing_annotations,
-    preserve_ee1_response_annotations,
+    preserve_writing_response_annotations,
 )
 from ..templatetags.study_markdown import render_markdown_prose
 
@@ -888,12 +888,9 @@ def _ee_writing_subject_context(
             progress = progress_by_canonical[canonical.pk]
             category_progress.append(progress)
             all_progress.append(progress)
-            model_version_count = active_model_version_count(
-                source_models_by_canonical_slug[
-                    canonical_slug_by_slug[source.slug]
-                ],
-                overrides.get(canonical.pk, {}),
-            )
+            models = source_models_by_canonical_slug[canonical.slug]
+            model_overrides = overrides.get(canonical.pk, {})
+            model_version_count = active_model_version_count(models, model_overrides)
             rows.append(
                 {
                     "sujet": sujet,
@@ -902,9 +899,8 @@ def _ee_writing_subject_context(
                     "source": source,
                     "version_count": (
                         model_version_count + int(progress.is_personalized)
-                        - int(tache == 1 and replaced_model_key(
-                            source_models_by_canonical_slug[canonical_slug_by_slug[source.slug]],
-                            overrides.get(canonical.pk, {}),
+                        - int(replaced_model_key(
+                            models, model_overrides,
                             has_personal=progress.is_personalized,
                         ) is not None)
                     ),
@@ -4070,11 +4066,10 @@ def writing_sujet_detail(request, part_slug, task_slug, sujet_id):
     writing_started_at = writing_progress.started_at
     overrides = overrides_by_sujet(request.user, [canonical.pk]).get(canonical.pk, {})
     version_cards = writing_model_versions(canonical, overrides)
-    if tache == 1:
-        replaced = replaced_model_key(
-            canonical.model_versions, overrides, has_personal=personal is not None,
-        )
-        version_cards = [item for item in version_cards if item["key"] != replaced]
+    replaced = replaced_model_key(
+        canonical.model_versions, overrides, has_personal=personal is not None,
+    )
+    version_cards = [item for item in version_cards if item["key"] != replaced]
     for version in version_cards:
         version["edit_url"] = writing_version_edit_url(part_slug, task_slug, sujet.pk, version["key"])
     model_versions = [version["content"] for version in version_cards]
@@ -4141,7 +4136,7 @@ def writing_sujet_detail(request, part_slug, task_slug, sujet_id):
         ).defer("versions").order_by("order", "pk")
         if candidate.pk != sujet.pk
     ]
-    minimum, maximum = content_module.EE_WRITING_WORD_LIMITS[tache]
+    minimum, maximum = content_module.EE_WRITING_PRACTICE_WORD_LIMITS[tache]
     subject_hints = ()
     if tache == 1 and source is not None and source.category in content_module.EE_TACHE_ONE_HINT_THEMES:
         subject_hints = catalogue.ee_tache_one_subject_hints()[canonical.slug]
@@ -4163,7 +4158,7 @@ def writing_sujet_detail(request, part_slug, task_slug, sujet_id):
             "word_limit_max": maximum,
             "personal": personal,
             "has_personal": personal is not None,
-            "has_response_edits": personal is not None or tache == 1 and any(
+            "has_response_edits": personal is not None or any(
                 item["content"].get("origin") == "personal" for item in version_cards
             ),
             "writing_progress": writing_progress,
@@ -4269,18 +4264,20 @@ def writing_sujet_edit(request, part_slug, task_slug, sujet_id):
         "study:writing_sujet_detail",
         args=[part_slug, task_slug, sujet.pk],
     )
-    version_cards = writing_model_versions(
-        canonical, overrides_by_sujet(request.user, [canonical.pk]).get(canonical.pk, {}),
-    )
+    overrides = overrides_by_sujet(request.user, [canonical.pk]).get(canonical.pk, {})
+    version_cards = writing_model_versions(canonical, overrides)
     version_key = request.GET.get("version")
     editing_version = None
     if version_key is not None:
         editing_version = next((item for item in version_cards if item["key"] == version_key), None)
         if editing_version is None:
             raise Http404
-    elif tache == 1 and personal is None and version_cards:
+    elif personal is None and version_cards:
         editing_version = version_cards[0]
         version_key = editing_version["key"]
+    replaced = replaced_model_key(
+        canonical.model_versions, overrides, has_personal=personal is not None,
+    )
     if request.method == "POST" and request.POST.get("action", "save") not in {"save", "reset"}:
         return HttpResponseBadRequest("Action invalide.")
     if request.method == "POST" and request.POST.get("action") == "reset":
@@ -4289,13 +4286,18 @@ def writing_sujet_edit(request, part_slug, task_slug, sujet_id):
         if personal is not None:
             if not version_cards:
                 return HttpResponseBadRequest("La réponse principale ne peut pas être supprimée.")
+            if replaced:
+                preserve_edited_writing_annotations(
+                    request.user, canonical, f"writing-sujet:{canonical.pk}:personal",
+                    personal.body, version_cards[0]["content"]["body"],
+                    target_key=f"writing-sujet:{canonical.pk}:model-1",
+                )
             personal.delete()
         return redirect(routing.subject_selection_url(f"{detail_url}?reset=1", request))
 
     body_value = (
         editing_version["content"]["body"] if editing_version is not None
         else personal.body if personal is not None
-        else version_cards[0]["content"]["body"] if version_cards
         else ""
     )
     error = ""
@@ -4313,10 +4315,9 @@ def writing_sujet_edit(request, part_slug, task_slug, sujet_id):
                 f"writing-sujet:{canonical.pk}:model-{editing_version['number']}"
                 if editing_version is not None else f"writing-sujet:{canonical.pk}:personal"
             )
-            if tache == 1:
-                preserve_ee1_response_annotations(
-                    request.user, Q(source_key__startswith=f"writing-sujet:{canonical.pk}:"),
-                )
+            preserve_writing_response_annotations(
+                request.user, Q(source_key__startswith=f"writing-sujet:{canonical.pk}:"),
+            )
             if editing_version is not None:
                 WritingResponseOverride.objects.update_or_create(
                     user=request.user,
@@ -4330,23 +4331,17 @@ def writing_sujet_edit(request, part_slug, task_slug, sujet_id):
                     sujet=canonical,
                     defaults={"body": cleaned},
                 )
-            if tache == 1:
-                preserve_edited_writing_annotations(
-                    request.user, canonical, source_key, previous_body, cleaned,
-                )
+            preserve_edited_writing_annotations(
+                request.user, canonical, source_key, previous_body, cleaned,
+            )
             return redirect(routing.subject_selection_url(f"{detail_url}?saved=1", request))
 
     source = _ee_writing_sources_by_slug(tache).get(sujet.slug)
-    if tache == 1:
-        replaced = replaced_model_key(
-            canonical.model_versions,
-            overrides_by_sujet(request.user, [canonical.pk]).get(canonical.pk, {}),
-            has_personal=personal is not None,
-        )
-        hidden_keys = {replaced}
-        if editing_version is not None:
-            hidden_keys.add(editing_version["key"])
-        version_cards = [item for item in version_cards if item["key"] not in hidden_keys]
+    hidden_keys = {replaced}
+    if editing_version is not None:
+        hidden_keys.add(editing_version["key"])
+    version_cards = [item for item in version_cards if item["key"] not in hidden_keys]
+    minimum, maximum = content_module.EE_WRITING_PRACTICE_WORD_LIMITS[tache]
     return render(
         request,
         "study/expression/ee/writing_sujet_edit.html",
@@ -4359,8 +4354,8 @@ def writing_sujet_edit(request, part_slug, task_slug, sujet_id):
             "category_label": sujet.category_label,
             "source": source,
             "writing_tache": tache,
-            "word_limit_min": content_module.EE_WRITING_WORD_LIMITS[tache][0],
-            "word_limit_max": content_module.EE_WRITING_WORD_LIMITS[tache][1],
+            "word_limit_min": minimum,
+            "word_limit_max": maximum,
             "body_value": body_value,
             "error": error,
             "has_personal": personal is not None,

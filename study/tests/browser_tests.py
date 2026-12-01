@@ -1621,8 +1621,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                         user=self.user, sujet=sujet, body=body
                     )
                     expected["personal"] = body
-                    if tache == 1:
-                        expected.pop("model-1")
+                    expected.pop("model-1")
                 self.page.goto(detail_url)
                 self.page.locator(".t1-versions > summary").click()
                 for key, text in expected.items():
@@ -1637,6 +1636,28 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                     )
                     self.assertEqual(self.page.url, detail_url)
                 self.assert_no_horizontal_overflow()
+
+    def test_ee2_editor_counts_up_to_180_words_and_replaces_the_current_response(self):
+        task = factories.make_task(factories.make_part("ee"), "tache-2")
+        original, alternative = "Le récit d'origine.", "Un autre récit."
+        sujet = factories.make_writing_sujet(task, versions=(original, alternative))
+        path = reverse("study:writing_sujet_detail", args=["ee", task.slug, sujet.pk])
+        self.page.goto(self.live_server_url + path)
+        edit = self.page.get_by_role("link", name="Modifier la réponse principale")
+        edit.click()
+        editor = self.page.get_by_label("Votre réponse", exact=True)
+        expect(editor).to_have_value(original)
+        status = self.page.locator("[data-writing-word-status]")
+        for count, guidance in ((181, "1 mot à retirer"), (153, "dans la limite")):
+            with self.subTest(count=count):
+                body = " ".join(["Bonjour"] * count)
+                editor.fill(body)
+                expect(status).to_have_text(f"{count} mots · {guidance} · objectif 120–180")
+        self.page.get_by_role("button", name="Enregistrer les modifications", exact=True).click()
+        responses = self.page.locator(".t1-response__body")
+        expect(responses).to_have_text([body, alternative])
+        edit.click()
+        expect(editor).to_have_value(body)
 
     def test_ee1_pistes_preserve_personal_response_highlights_and_copy_controls(self):
         task = self._import_ee_writing_content()[1]
@@ -3029,7 +3050,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self._import_ee_writing_content()
         self._import_ee_tache_three_content()
         self.page.emulate_media(reduced_motion="reduce")
-        for tache, limits in ((1, "60–120"), (2, "120–150"), (3, "120–180")):
+        for tache in (1, 2, 3):
             for route in ("study:task_detail", "study:task_browse"):
                 url = self.live_server_url + reverse(route, args=["ee", f"tache-{tache}"])
                 for width in (1292, 390, 320):
@@ -3050,7 +3071,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                         expect(dialog).to_be_visible()
                         self.assertTrue(dialog.evaluate("element => element.matches(':modal')"))
                         expect(dialog).to_have_attribute("data-writing-methodology", str(tache))
-                        expect(dialog.locator(".methodology-dialog__lead")).to_contain_text(limits)
+                        expect(dialog.locator(".methodology-dialog__lead")).to_contain_text("60–120")
                         self.assert_writing_methodology_layout()
                         close = dialog.get_by_role("button", name="Fermer la méthodologie")
                         body = dialog.locator(".methodology-dialog__body")

@@ -16,7 +16,7 @@
 
   <div class="page-head response-edit__head">
     <div>
-      <p class="eyebrow">{% if writing_tache == 1 %}Modifier la réponse{% else %}Version personnelle{% endif %} · {{ part.name }} · {{ task.name }}{% if source %} · {{ source.month_name }} {{ source.year }}{% endif %}</p>
+      <p class="eyebrow">Modifier la réponse · {{ part.name }} · {{ task.name }}{% if source %} · {{ source.month_name }} {{ source.year }}{% endif %}</p>
       <h1>{% if editing_model_version %}Modifier cette réponse{% elif writing_tache == 1 %}Ma réponse au message{% else %}Mon récit argumenté{% endif %}</h1>
       <p>Seule cette réponse change dans votre espace. La consigne et les autres réponses restent intactes.</p>
     </div>
@@ -64,12 +64,12 @@
           aria-describedby="t1-body-hint"
           placeholder="{% if writing_tache == 1 %}Rédigez ici votre courriel ou message…{% else %}Rédigez ici votre expérience et votre avis…{% endif %}">{{ body_value }}</textarea>
         <small class="muted" id="t1-body-hint">Markdown pris en charge : **gras**, *italique*, listes.</small>
-        <p class="muted" data-writing-word-status aria-live="polite">Limite officielle : {{ word_limit_min }} à {{ word_limit_max }} mots.</p>
+        <p class="muted" data-writing-word-status aria-live="polite">Objectif : {{ word_limit_min }} à {{ word_limit_max }} mots.</p>
       </div>
     </section>
     <div class="response-edit__actions">
       <a class="btn" href="{{ detail_url }}">Annuler</a>
-      <button class="btn btn--primary" type="submit" name="action" value="save">{% if writing_tache == 1 %}Enregistrer les modifications{% else %}Enregistrer ma version{% endif %}</button>
+      <button class="btn btn--primary" type="submit" name="action" value="save">Enregistrer les modifications</button>
     </div>
   </form>
 

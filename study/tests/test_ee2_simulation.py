@@ -60,12 +60,12 @@ class EE2SimulationTests(TestCase):
         self.assertContains(marked, 'name="retry" value="0"', count=1)
         self.assertEqual(marked.context["practiced_total"], 0)
 
-    def test_unpublished_subject_cannot_start_again_but_preserves_the_saved_attempt(self):
+    def test_inactive_subject_cannot_start_again_but_preserves_the_saved_attempt(self):
         start = reverse("study:ee2_simulation_start")
         self.client.post(start, {"sujet_id": self.sujet.pk})
         attempt = WritingSimulationAttempt.objects.get(user=self.user)
-        self.sujet.category = "etudes-langues"
-        self.sujet.save(update_fields=["category"])
+        self.sujet.is_active = False
+        self.sujet.save(update_fields=["is_active"])
 
         history = reverse("study:ee2_simulation", fragment="lv-saved-title")
         previous = reverse("study:ee2_simulation", query={"sujet_id": self.sujet.pk})

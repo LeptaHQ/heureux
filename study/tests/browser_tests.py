@@ -2449,7 +2449,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             ("eo", 3, 167, "oral-subject-prompts"),
             ("eo", 2, 348, "tache-two-theme-prompts"),
             ("ee", 1, 138, None),
-            ("ee", 2, 39, None),
+            ("ee", 2, 138, None),
             ("ee", 3, 138, None),
         ):
             with self.subTest(part=part, tache=tache):
@@ -4056,7 +4056,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 ).get_attribute("href")
                 self.assertEqual(parse_qs(urlsplit(first_href).query), {"deduplicate": ["0"]})
                 first_href = urlsplit(first_href).path
-                distinct = 63 if tache == 1 else 21
+                distinct = 63 if tache == 1 else 70
                 for width in (390, 1183):
                     self.page.set_viewport_size({"width": width, "height": 844})
                     for mode in ("Cartes", "Tableau"):
@@ -4101,7 +4101,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                         expect(rows).to_have_count(publication_count)
                         expect(
                             self.page.locator("[data-subject-collection-row]")
-                        ).to_have_count(138 if tache == 1 else 39)
+                        ).to_have_count(138)
 
                 with self.page.expect_navigation():
                     toggle.click()

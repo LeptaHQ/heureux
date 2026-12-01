@@ -14,12 +14,14 @@ from study.catalogue.loader import (
     load_ee_subject_themes,
     parse_ee_tache_three_responses,
 )
-from study.catalogue.registry import EE2_PUBLISHED_THEME_SLUGS, ee_writing_categories
+from study.catalogue.registry import ee_writing_categories
 
 FORMULATIONS_PATHS = {
     tache: directory / "formulations.json"
     for tache, directory in EE_TACHE_DIRS.items()
 }
+# The EE2 toolkit covers only these themes; Sujets includes the full corpus.
+_EE2_FORMULATION_THEMES = frozenset({"voyages", "vie-quartier", "travail"})
 CONTENT_KEY_PREFIX = "formulation:ee3:v1:"
 CONTENT_KEY_PREFIXES = {
     tache: f"formulation:ee{tache}:v1:" for tache in FORMULATIONS_PATHS
@@ -184,7 +186,7 @@ def _unique_json_object(pairs: list[tuple[str, object]]) -> dict:
 def source_themes(tache: int):
     themes, mapping = load_ee_subject_themes(tache)
     if tache == 2:
-        themes = tuple(theme for theme in themes if theme.slug in EE2_PUBLISHED_THEME_SLUGS)
+        themes = tuple(theme for theme in themes if theme.slug in _EE2_FORMULATION_THEMES)
     return themes, mapping
 
 
@@ -198,6 +200,7 @@ def source_responses(tache: int):
         return {
             sujet.source_key: sujet.versions[0]
             for category in ee_writing_categories(tache)
+            if tache != 2 or category.slug in _EE2_FORMULATION_THEMES
             for sujet in category.sujets
             if sujet.versions
         }

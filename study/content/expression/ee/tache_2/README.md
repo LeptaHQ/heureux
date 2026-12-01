@@ -19,6 +19,11 @@ les classe par thème et relie les republications à 70 exercices canoniques :
 - `ai_examiner_prompt.md` — prompt d’évaluation propre à la Tâche 2, disponible
   depuis la vue d’ensemble avant de copier un sujet.
 
+Les 11 thèmes sont accessibles dans **Sujets** et **Simulation**. Le référentiel
+**Formulations** et son vocabulaire couvrent les trois thèmes déjà accompagnés
+de fiches : Voyages & découvertes, Vie de quartier & entraide et Travail & vie
+professionnelle.
+
 ### Méthodologie appliquée
 
 Conformément à la description officielle, la Tâche 2 est un **compte rendu

@@ -37,7 +37,7 @@ from .vocabulary_assertions import assert_vocabulary_lot_tables
 
 
 _QUE = r"qu(?:e\b|['’])"
-_PUBLISHED_EE2_THEMES = ("voyages", "vie-quartier", "travail")
+_EE2_FORMULATION_THEMES = ("voyages", "vie-quartier", "travail")
 _SUBJUNCTIVE_TRIGGER_RE = re.compile(
     "|".join(
         (
@@ -982,7 +982,7 @@ class EeWritingPageTests(TestCase):
         self.client.force_login(self.user)
 
     def test_both_tasks_have_overviews_and_group_published_subjects_by_theme(self):
-        for tache, themes, publications, distinct in ((1, 11, 138, 63), (2, 3, 39, 21)):
+        for tache, themes, publications, distinct in ((1, 11, 138, 63), (2, 11, 138, 70)):
             task = self.tasks[tache]
             with self.subTest(tache=tache):
                 self.assertTrue(task.available)
@@ -1032,7 +1032,10 @@ class EeWritingPageTests(TestCase):
                 if tache == 2:
                     self.assertEqual(
                         [(group["slug"], group["count"]) for group in subjects.context["categories"]],
-                        [("voyages", 22), ("vie-quartier", 5), ("travail", 12)],
+                        [
+                            (category.slug, len(category.sujets))
+                            for category in content.load_ee_writing_categories(2)
+                        ],
                     )
                 self.assertContains(subjects, "data-t1-table-theme", count=themes)
                 self.assertContains(subjects, "data-t1-table-subject", count=publications)
@@ -1063,19 +1066,26 @@ class EeWritingPageTests(TestCase):
                 )
                 self.assertNotContains(subjects, "progress-summary")
 
-    def test_unpublished_ee2_subject_is_retained_but_not_searchable_or_openable(self):
+    def test_ee2_studies_theme_is_openable_searchable_and_available_in_simulation(self):
         sujet = self.tasks[2].writing_sujets.get(slug="janvier-combinaison-2")
-        self.assertTrue(sujet.is_active)
-        self.assertTrue(sujet.model_versions)
+        self.assertEqual(sujet.category, "etudes-langues")
+        detail = self.client.get(reverse(
+            "study:writing_sujet_detail", args=["ee", "tache-2", sujet.pk],
+        ))
+        self.assertEqual(detail.status_code, 200)
+        self.assertEqual(detail.context["source"].slug, sujet.slug)
         self.assertEqual(
-            self.client.get(reverse("study:writing_sujet_detail", args=["ee", "tache-2", sujet.pk])).status_code,
-            404,
+            detail.context["primary_version"]["body"], sujet.model_versions[0]["body"],
         )
         for route, args in (("study:search", []), ("study:task_search", ["ee", "tache-2"])):
             with self.subTest(route=route):
                 result = self.client.get(reverse(route, args=args), {"q": sujet.prompt, "scope": "subjects"})
                 self.assertEqual(result.status_code, 200)
-                self.assertEqual(list(result.context["writing_sujet_results"]), [])
+                self.assertIn(sujet, result.context["writing_sujet_results"])
+        picker = self.client.get(reverse("study:ee2_subject_picker"), {"theme": sujet.category})
+        self.assertContains(picker, sujet.prompt)
+        self.assertEqual(picker.context["total"], 70)
+        self.assertEqual(len(picker.context["directory_selection"]["themes"]), 11)
 
     def test_ee2_retry_shares_the_simulation_marker_across_publications(self):
         task = self.tasks[2]
@@ -1105,7 +1115,7 @@ class EeWritingPageTests(TestCase):
         )
         self.assertEqual(self.client.get(browse, filters).context["directory_selection"]["rows"], [])
 
-    def test_tache_two_formulations_use_only_published_models(self):
+    def test_tache_two_formulations_keep_the_curated_scope(self):
         task = self.tasks[2]
         directory = self.client.get(reverse("study:ee_tache_two_formulations"))
         self.assertContains(directory, "Fonctions d’écriture")
@@ -1116,7 +1126,7 @@ class EeWritingPageTests(TestCase):
         self.assertEqual(functions["items"][0]["category"].slug, "objet-titre")
         self.assertEqual(
             [theme["category"].slug for theme in themes["items"]],
-            list(_PUBLISHED_EE2_THEMES),
+            list(_EE2_FORMULATION_THEMES),
         )
         source_urls = set()
         for theme in themes["items"]:
@@ -1149,10 +1159,9 @@ class EeWritingPageTests(TestCase):
                 source = self.client.get(url)
                 self.assertEqual(source.status_code, 200)
                 self.assertEqual(source.context["task"], task)
-                self.assertIn(source.context["sujet"].category, _PUBLISHED_EE2_THEMES)
-        hidden_theme = task.writing_sujets.get(slug="janvier-combinaison-2").category
+                self.assertIn(source.context["sujet"].category, _EE2_FORMULATION_THEMES)
         self.assertEqual(self.client.get(reverse(
-            "study:ee_tache_two_formulation_language", args=[hidden_theme],
+            "study:ee_tache_two_formulation_language", args=["etudes-langues"],
         )).status_code, 404)
 
     def test_tache_two_english_guidance_is_visible_and_searchable(self):
@@ -1318,7 +1327,7 @@ class EeWritingPageTests(TestCase):
                         self.assertNotContains(response, f'data-writing-methodology="{tache}"')
 
     def test_deduplicated_directories_keep_first_subject_and_shared_progress(self):
-        for tache, distinct, publications in ((1, 63, 138), (2, 21, 39)):
+        for tache, distinct, publications in ((1, 63, 138), (2, 70, 138)):
             with self.subTest(tache=tache):
                 task = self.tasks[tache]
                 url = reverse("study:task_browse", args=["ee", task.slug])
@@ -1522,8 +1531,6 @@ class EeWritingPageTests(TestCase):
                 url = reverse("study:task_search", args=["ee", task.slug])
                 canonical_slugs = content.ee_writing_canonical_slug_by_slug(tache)
                 eligible = task.writing_sujets.all()
-                if tache == 2:
-                    eligible = eligible.filter(category__in=_PUBLISHED_EE2_THEMES)
                 sujets = {
                     sujet.slug: sujet
                     for sujet in eligible
@@ -1946,16 +1953,13 @@ class EeWritingPageTests(TestCase):
                 )
 
     def test_all_equivalent_directory_rows_share_versions_and_progress(self):
-        for tache, publications in ((1, 138), (2, 39)):
+        for tache in (1, 2):
             task = self.tasks[tache]
             sujets = {
                 sujet.slug: sujet
                 for sujet in WritingSujet.objects.filter(task=task)
             }
-            groups = [
-                group for group in content.load_ee_equivalent_groups(tache)
-                if tache == 1 or sujets[content.ee_writing_sujet_slug(group.canonical)].category in _PUBLISHED_EE2_THEMES
-            ]
+            groups = content.load_ee_equivalent_groups(tache)
             for index, group in enumerate(groups):
                 canonical = sujets[content.ee_writing_sujet_slug(group.canonical)]
                 if index % 3 == 1:
@@ -1976,7 +1980,7 @@ class EeWritingPageTests(TestCase):
                 for category in page.context["categories"]
                 for row in category["sujets"]
             }
-            self.assertEqual(len(rows), publications)
+            self.assertEqual(len(rows), 138)
             for index, group in enumerate(groups):
                 canonical = sujets[content.ee_writing_sujet_slug(group.canonical)]
                 for member in group.members:
@@ -2223,4 +2227,4 @@ class EeWritingPageTests(TestCase):
         second = summaries[self.tasks[2].pk]["stats"]["progress"]
         self.assertEqual(first.completed, 1)
         self.assertEqual(first.total, 63 + len(get_ee_formulations(1).entries))
-        self.assertEqual(second.total, 39 + len(get_ee_formulations(2).entries))
+        self.assertEqual(second.total, 138 + len(get_ee_formulations(2).entries))

@@ -9,6 +9,7 @@ from django.utils import timezone
 
 from study.catalogue import loader as content
 from study.accounts.services import provision_user_study_data
+from study.expression.ee.annotations import rendered_writing_body
 from study.expression.ee.formulations.catalogue import get_ee_formulations
 from study.expression.ee.formulations.progress import formulation_language_content_key
 from study.management.commands.import_content import Command
@@ -154,7 +155,7 @@ class EeWritingContentTests(SimpleTestCase):
                 tache: sum(item[0] == tache for item in responses)
                 for tache in (2, 3)
             },
-            {2: 16, 3: 10},
+            {2: 8, 3: 10},
         )
         for tache, content_key, body in responses:
             with self.subTest(tache=tache, content_key=content_key):
@@ -188,12 +189,14 @@ class EeWritingContentTests(SimpleTestCase):
             for category in content.load_ee_writing_categories(2)
             for sujet in category.sujets
         }
-        self.assertTrue(sources["ee-tache2:janvier:combinaison-6"].versions[0].body.startswith(
-            "Mes vacances au Ghana\n\n"
-        ))
-        self.assertTrue(sources["ee-tache2:janvier:combinaison-12"].versions[0].body.startswith(
-            "Coucou Aaron et Perla,\n\n"
-        ))
+        self.assertEqual(
+            sources["ee-tache2:janvier:combinaison-6"].versions[0].body.splitlines()[0],
+            "Mon expérience aux États-Unis",
+        )
+        self.assertEqual(
+            sources["ee-tache2:janvier:combinaison-12"].versions[0].body.splitlines()[0],
+            "Coucou Aaron et Perla,",
+        )
         self.assertTrue(sources["ee-tache2:janvier:combinaison-2"].versions[0].body.startswith(
             "Mon parcours en français\n\n"
         ))
@@ -202,7 +205,9 @@ class EeWritingContentTests(SimpleTestCase):
         self.assertEqual(len(article.versions), 2)
         self.assertEqual(len(email.versions), 1)
         self.assertTrue(all(not version.body.startswith("Objet :") for version in article.versions))
-        self.assertTrue(email.versions[0].body.startswith("Objet : Retour sur notre journée de formation\n\n"))
+        self.assertEqual(
+            email.versions[0].body.splitlines()[0], "Objet : Retour sur notre journée de formation",
+        )
         mapping = content.ee_canonical_by_content_key(2)
         self.assertEqual(mapping.get(email.source_key, email.source_key), email.source_key)
         self.assertEqual(mapping["ee-tache2:mai:combinaison-7"], article.source_key)
@@ -241,15 +246,19 @@ class EeWritingContentTests(SimpleTestCase):
                 self.assertEqual(len(sujets), 138)
                 self.assertEqual(len(canonical), canonical_count)
                 self.assertTrue(versions)
-                self.assertTrue(
-                    all(
-                        minimum <= content._ee_word_count(version.body) <= maximum
-                        for version in versions
+                for version in versions:
+                    ceiling = 180 if version.origin == "practice" else maximum
+                    self.assertLessEqual(
+                        minimum, content._ee_word_count(version.body), version.origin,
                     )
-                )
+                    self.assertLessEqual(
+                        content._ee_word_count(version.body), ceiling, version.origin,
+                    )
+                    if tache == 2 and version.origin != "practice":
+                        self.assertTrue(minimum <= len(version.body.split()) <= maximum)
                 if tache == 2:
                     self.assertEqual(len(versions), 92)
-                    self.assertTrue(all(120 <= len(version.body.split()) <= 150 for version in versions))
+                    self.assertEqual(sum(v.origin == "practice" for v in versions), 31)
                 else:
                     self.assertEqual(len(versions), 63)
                     self.assertTrue(all(
@@ -258,7 +267,7 @@ class EeWritingContentTests(SimpleTestCase):
                     ))
                 self.assertEqual(
                     {version.origin for version in versions},
-                    {"author"} if tache == 1 else {"author", "original"},
+                    {"author"} if tache == 1 else {"author", "original", "practice"},
                 )
                 for sujet in canonical:
                     origins = [version.origin for version in sujet.versions]
@@ -501,11 +510,26 @@ class EeWritingImportPreservationTests(TestCase):
         }
         article_source = sources["ee-tache2:avril:combinaison-14"]
         email_source = sources["ee-tache2:juin:combinaison-2"]
-        email_body = email_source.versions[0].body
+        # This is the email stored as the third model before the subject split.
+        old_email = (
+            "Objet : Retour sur notre journée de formation\n\n"
+            "Bonjour à toutes et à tous,\n\n"
+            "Je souhaite partager quelques impressions sur la formation à la cybersécurité suivie "
+            "hier au siège. Le matin, nous avons appris à reconnaître les courriels frauduleux et "
+            "à créer des mots de passe solides. Le formateur nous a ensuite placés face à de faux "
+            "messages : par équipes, nous devions repérer les liens suspects et justifier nos "
+            "réponses. Après le déjeuner, une simulation de fuite de données nous a montré "
+            "précisément qui prévenir et quelles mesures prendre.\n\n"
+            "J’ai apprécié le ton accessible du formateur ainsi que les exemples tirés de "
+            "situations professionnelles récentes. Surtout, je comprends maintenant que la "
+            "sécurité dépend de petits réflexes quotidiens, pas seulement du service informatique. "
+            "Je vous enverrai mes notes et la liste de vérification distribuée pendant la séance.\n\n"
+            "Bien cordialement,"
+        )
         old_models = [
-            {"body": version.body.split("\n\n", 1)[1], "origin": version.origin}
+            {"body": version.body, "origin": version.origin}
             for version in article_source.versions
-        ] + [{"body": email_body, "origin": email_source.versions[0].origin}]
+        ] + [{"body": old_email, "origin": "original"}]
         article = WritingSujet.objects.create(
             task=task, slug=article_source.slug, prompt=article_source.prompt, versions=old_models,
         )
@@ -527,14 +551,14 @@ class EeWritingImportPreservationTests(TestCase):
         original_personal = PersonalWritingResponse.objects.values().get(pk=personal.pk)
         old_path = reverse("study:writing_sujet_detail", args=["ee", "tache-2", article.pk])
         new_path = reverse("study:writing_sujet_detail", args=["ee", "tache-2", email.pk])
-        quote = "mots de passe solides"
-        start = email_body.index(quote)
+        quote = "reconnaître les courriels frauduleux"
+        start = rendered_writing_body(old_email).text.index(quote.encode("utf-16-le")) // 2
         for source_key, source_path, body in (
             (f"writing-sujet:{article.pk}:model-3", old_path, "Premier commentaire"),
             (f"writing-sujet:{email.pk}:model-1", new_path, "Second commentaire"),
         ):
             Annotation.objects.create(
-                user=self.user, task=task, kind=AnnotationKind.HIGHLIGHT,
+                user=other, task=task, kind=AnnotationKind.HIGHLIGHT,
                 source_key=source_key, source_path=source_path, quote=quote, body=body,
                 start_offset=start, end_offset=start + len(quote), study_later=True,
             )
@@ -548,6 +572,7 @@ class EeWritingImportPreservationTests(TestCase):
             email.refresh_from_db()
             self.assertEqual((len(article.model_versions), len(email.model_versions)), (2, 1))
             self.assertEqual(private.sujet_id, email.pk)
+            self.assertEqual(private.version_key, model_version_keys(email.model_versions)[0])
             self.assertEqual(private.body, "Mon courriel personnel.")
             self.assertEqual(deleted.sujet_id, article.pk)
             self.assertEqual(len(writing_model_versions(email, {})), 1)
@@ -561,13 +586,18 @@ class EeWritingImportPreservationTests(TestCase):
             )
             self.assertIn("Premier commentaire", mark.body)
             self.assertIn("Second commentaire", mark.body)
-            self.assertEqual(email_body[mark.start_offset:mark.end_offset], quote)
             self.assertFalse(Annotation.objects.filter(source_key__startswith="writing-import:").exists())
-        self.client.force_login(self.user)
+        self.client.force_login(other)
         marks = self.client.get(
             reverse("study:annotations_for_source"), {"source_path": new_path}
         ).json()["highlights"]
         self.assertEqual([item["id"] for item in marks], [mark.pk])
+        self.assertEqual(
+            rendered_writing_body(email_source.versions[0].body).slice(
+                marks[0]["start_offset"], marks[0]["end_offset"],
+            ),
+            quote,
+        )
 
     def test_promoting_primary_and_trimming_alternatives_preserves_private_work(self):
         source = next(
@@ -1087,6 +1117,30 @@ class EeWritingPageTests(TestCase):
         self.assertEqual(picker.context["total"], 70)
         self.assertEqual(len(picker.context["directory_selection"]["themes"]), 11)
 
+    def test_ee2_venue_proposal_appears_under_work_with_shared_progress(self):
+        task = self.tasks[2]
+        canonical = task.writing_sujets.get(slug="mars-combinaison-7")
+        publications = {canonical.slug, "juillet-combinaison-12", "decembre-combinaison-12"}
+        WritingSujetCompletion.objects.create(user=self.user, sujet=canonical)
+
+        page = self.client.get(
+            reverse("study:task_browse", args=["ee", task.slug]), {"deduplicate": "0"},
+        )
+        self.assertEqual(
+            {
+                (category["slug"], row["sujet"].slug, row["progress_sujet"].pk, row["progress"].status)
+                for category in page.context["categories"]
+                for row in category["sujets"]
+                if row["sujet"].slug in publications
+            },
+            {("travail", slug, canonical.pk, "done") for slug in publications},
+        )
+        picker_url = reverse("study:ee2_subject_picker")
+        self.assertContains(self.client.get(picker_url, {"theme": "travail"}), canonical.prompt)
+        self.assertNotContains(
+            self.client.get(picker_url, {"theme": "fetes-traditions"}), canonical.prompt,
+        )
+
     def test_ee2_retry_shares_the_simulation_marker_across_publications(self):
         task = self.tasks[2]
         group = content.load_ee_equivalent_groups(2)[0]
@@ -1145,14 +1199,14 @@ class EeWritingPageTests(TestCase):
         titles = self.client.get(functions["items"][0]["url"])
         self.assertContains(titles, "Objet : Retour sur notre journée de formation")
         self.assertContains(titles, "Objet : Ma première semaine dans mon nouveau poste")
-        self.assertContains(titles, "Mes vacances au Ghana")
+        self.assertContains(titles, "Mon expérience aux États-Unis")
         lessons = self.client.get(reverse("study:ee_tache_two_formulation_search"))
         source_urls.update(
             example["source_url"]
             for row in lessons.context["rows"]
             for example in row["examples"]
         )
-        self.assertEqual(len(source_urls), 21)
+        self.assertEqual(len(source_urls), 22)
         for url in sorted(source_urls):
             with self.subTest(url=url):
                 self.assertTrue(url)
@@ -1319,7 +1373,7 @@ class EeWritingPageTests(TestCase):
                     self.assertContains(response, "https://translate.google.com/")
                     if route.startswith("study:writing_sujet_"):
                         self.assertContains(response, "Publication")
-                    elif tache == 1 or route == "study:task_browse":
+                    elif tache == 1 and route == "study:task_detail":
                         self.assertContains(
                             response, f'data-writing-methodology="{tache}"', count=1
                         )
@@ -1376,7 +1430,7 @@ class EeWritingPageTests(TestCase):
                 self.assertEqual(representative["progress"].status, "active")
                 self.assertEqual(
                     representative["version_count"],
-                    selected["version_count"] + int(tache == 2 or not selected["version_count"]),
+                    selected["version_count"] or 1,
                 )
                 self.assertEqual(representative["source"], selected["source"])
                 self.assertNotContains(page, "publications liées")
@@ -1979,9 +2033,8 @@ class EeWritingPageTests(TestCase):
                         row = rows[member]
                         self.assertEqual(row["progress_sujet"], canonical)
                         self.assertEqual(
-                            row["version_count"], len(canonical.model_versions) + int(
-                                index % 3 == 1 and (tache == 2 or not canonical.model_versions)
-                            ),
+                            row["version_count"],
+                            len(canonical.model_versions) or int(index % 3 == 1),
                         )
                         self.assertEqual(row["equivalent_count"], len(group.members) - 1)
                         self.assertEqual(

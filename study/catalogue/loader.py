@@ -3588,7 +3588,7 @@ def load_ee_writing_categories(
             + "; ".join(details)
         )
 
-    minimum, maximum = EE_WRITING_MODEL_WORD_LIMITS[tache]
+    model_limits = EE_WRITING_MODEL_WORD_LIMITS[tache]
     versions_by_key: Dict[str, Tuple[WritingVersionData, ...]] = {}
     for path in paths:
         payload = json.loads(path.read_text(encoding="utf-8"))
@@ -3631,8 +3631,12 @@ def load_ee_writing_categories(
                     raise ValueError(f"{version_location} has invalid fields")
                 body = str(version["body"]).strip()
                 origin = str(version["origin"]).strip()
-                if not body or origin not in {"author", "original"}:
+                practice_model = tache == 2 and origin == "practice"
+                if not body or (origin not in {"author", "original"} and not practice_model):
                     raise ValueError(f"{version_location} has invalid content")
+                minimum, maximum = (
+                    EE_WRITING_PRACTICE_WORD_LIMITS[tache] if practice_model else model_limits
+                )
                 count = _ee_word_count(body)
                 if not minimum <= count <= maximum:
                     raise ValueError(

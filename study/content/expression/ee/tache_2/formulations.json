@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "source_response_count": 21,
+  "source_response_count": 22,
   "categories": [
     {"slug": "objet-titre", "kind": "function", "title": "Choisir un objet ou un titre", "description": "An email subject line tells the reader what the message is about. A title gives them a reason to keep reading. In a short message or forum reply, you can get straight to the point.", "icon": "file-text"},
     {"slug": "ouvertures", "kind": "function", "title": "Ouvrir au bon registre", "description": "Match your greeting to your reader. In an article or a post without a named recipient, a specific opening sentence may be all you need.", "icon": "messages"},
@@ -47,45 +47,45 @@
       "french": "[Durée ou moment] à [lieu] / [événement] entre [participants]",
       "english": "[Time or occasion] in [place] / [event] with [people involved]",
       "usage": "Pick one of these two patterns so readers know what the post is about before the story begins. Save « Objet : » for emails, not articles.",
-      "grammar": "A title can be a short phrase without a verb. A time, place, or named event makes it more specific. Match the place name with the right preposition: « à Montréal », but « au Ghana ».",
-      "example": "Mes vacances au Ghana",
-      "example_english": "My holiday in Ghana",
+      "grammar": "A title can be a short phrase without a verb. A time, place, or named event makes it more specific. Match the place name with the right preposition: « à Montréal », « au Canada » or « aux États-Unis ».",
+      "example": "Mon expérience aux États-Unis",
+      "example_english": "My experience in the United States",
       "source_key": "ee-tache2:janvier:combinaison-6",
       "transfer_prompt": "Write a title for an article about an outing with your team.",
       "essential": true, "themes": ["voyages", "travail"],
       "examples": [
-        {"french": "Mes vacances au Ghana", "english": "My holiday in Ghana", "source_key": "ee-tache2:janvier:combinaison-6", "source_field": "body"},
+        {"french": "Mon expérience aux États-Unis", "english": "My experience in the United States", "source_key": "ee-tache2:janvier:combinaison-6", "source_field": "body"},
         {"french": "Un pique-nique entre collègues", "english": "A picnic with colleagues", "source_key": "ee-tache2:avril:combinaison-15", "source_field": "body"}
       ]
     },
     {
       "slug": "saluer-un-groupe", "category": "ouvertures", "label": "Greet a group you know",
-      "french": "Bonjour à toutes et à tous, / Salut tout le monde,",
-      "english": "Hello, everyone, / Hi, everyone,",
-      "usage": "« Bonjour » suits colleagues; « Salut » is more casual and works with friends. If you're writing a formal email and don't know who's receiving it, use « Madame, Monsieur, ».",
+      "french": "Bonjour à tous, / Coucou les amis,",
+      "english": "Hello, everyone, / Hi, friends,",
+      "usage": "« Bonjour » suits colleagues; « Coucou » is informal and works with friends. If you're writing a formal email and don't know who's receiving it, use « Madame, Monsieur, ».",
       "grammar": "Put the greeting on its own line, end it with a comma, and start the message in a new paragraph.",
-      "example": "Bonjour à toutes et à tous,",
+      "example": "Bonjour à tous,",
       "example_english": "Hello, everyone,",
       "source_key": "ee-tache2:juin:combinaison-2",
       "transfer_prompt": "Write a greeting for your colleagues, then rewrite it for a group of friends.",
       "essential": true, "themes": ["travail", "voyages"],
       "examples": [
-        {"french": "Bonjour à toutes et à tous,", "english": "Hello, everyone,", "source_key": "ee-tache2:juin:combinaison-2", "source_field": "body"},
-        {"french": "Salut tout le monde,", "english": "Hi, everyone,", "source_key": "ee-tache2:decembre:combinaison-14", "source_field": "body"}
+        {"french": "Bonjour à tous,", "english": "Hello, everyone,", "source_key": "ee-tache2:juin:combinaison-2", "source_field": "body"},
+        {"french": "Coucou les amis,", "english": "Hi, friends,", "source_key": "ee-tache2:decembre:combinaison-14", "source_field": "body"}
       ]
     },
     {
       "slug": "entrer-directement-dans-le-recit", "category": "ouvertures", "label": "Post: open with what happened",
-      "french": "[Moment précis], nous avons [action] pour [but].",
-      "english": "[Specific time], we [did something] to [purpose].",
+      "french": "[Moment précis], j’ai [action] pour [but].",
+      "english": "[Specific time], I [did something] to [purpose].",
       "usage": "On a forum where you're not writing to anyone in particular, start with what happened. You can skip the greeting and « je vais vous raconter ».",
-      "grammar": "Start with a time phrase, then use « nous avons » plus a past participle for the action in this pattern. Put an infinitive after « pour » to explain why you did it.",
-      "example": "Dimanche dernier, nous avons quitté la ville pour passer une journée à la campagne.",
-      "example_english": "Last Sunday, we left the city to spend a day in the countryside.",
+      "grammar": "Start with a time phrase, then use the passé composé for the action. Put an infinitive after « pour » to explain why you did it.",
+      "example": "Le mois dernier, j’ai quitté la ville avec des amis pour passer une journée à Westlake, à la campagne.",
+      "example_english": "Last month, I left the city with friends to spend a day in the countryside at Westlake.",
       "source_key": "ee-tache2:mars:combinaison-10",
       "transfer_prompt": "Write the first sentence of a post about a neighbourhood activity, without a title or a greeting.",
       "essential": false, "themes": ["voyages", "vie-quartier"],
-      "examples": [{"french": "Dimanche dernier, nous avons quitté la ville pour passer une journée à la campagne.", "english": "Last Sunday, we left the city to spend a day in the countryside.", "source_key": "ee-tache2:mars:combinaison-10", "source_field": "body"}]
+      "examples": [{"french": "Le mois dernier, j’ai quitté la ville avec des amis pour passer une journée à Westlake, à la campagne.", "english": "Last month, I left the city with friends to spend a day in the countryside at Westlake.", "source_key": "ee-tache2:mars:combinaison-10", "source_field": "body"}]
     },
     {
       "slug": "depuis-un-engagement", "category": "mise-en-contexte", "label": "Say how long you've been involved",
@@ -93,25 +93,25 @@
       "english": "I’ve been [role] at [organization] for [period].",
       "usage": "Introduce your role before telling the story. That way, readers know how you were involved and why the experience mattered to you.",
       "grammar": "If you're still in the role, use « depuis » plus a length of time and a present-tense verb: « je suis bénévole ». English uses 'I've been' here. For a finished activity, use « pendant » with a past tense.",
-      "example": "Depuis deux ans, je suis bénévole à Children Care, l’association de quartier qui propose de l’aide aux devoirs, des sorties et des jeux aux enfants.",
-      "example_english": "I’ve been a volunteer for two years at Children Care, a neighbourhood association that offers homework help, outings and games for children.",
+      "example": "Depuis un an, je suis bénévole à Child Care, une association qui propose des activités aux enfants âgés de 4 à 12 ans.",
+      "example_english": "I’ve been volunteering for a year at Child Care, an association that offers activities for children aged 4 to 12.",
       "source_key": "ee-tache2:janvier:combinaison-5",
       "transfer_prompt": "Introduce your role in a community group, then bring up a moment that shows how the group helps people.",
       "essential": true, "themes": ["vie-quartier", "travail"],
-      "examples": [{"french": "Depuis deux ans, je suis bénévole à Children Care, l’association de quartier qui propose de l’aide aux devoirs, des sorties et des jeux aux enfants.", "english": "I’ve been a volunteer for two years at Children Care, a neighbourhood association that offers homework help, outings and games for children.", "source_key": "ee-tache2:janvier:combinaison-5", "source_field": "body"}]
+      "examples": [{"french": "Depuis un an, je suis bénévole à Child Care, une association qui propose des activités aux enfants âgés de 4 à 12 ans.", "english": "I’ve been volunteering for a year at Child Care, an association that offers activities for children aged 4 to 12.", "source_key": "ee-tache2:janvier:combinaison-5", "source_field": "body"}]
     },
     {
       "slug": "mettre-en-place-un-poste", "category": "mise-en-contexte", "label": "Introduce a new job",
-      "french": "Voilà [durée] que je travaille à [lieu] comme [poste].",
-      "english": "I’ve been working in [place] as [role] for [period] now.",
+      "french": "Cela fait [durée] que je suis arrivé à [lieu] pour travailler en tant que [poste].",
+      "english": "It’s been [period] since I arrived in [place] to work as [role].",
       "usage": "When writing to friends or family, say what your new job is, where you work, and how long you've been there. Then you can get into what you do or how you settled in.",
-      "grammar": "Use « Voilà » plus a length of time, then « que » and the present tense if you're still working there. Job titles after « comme » often take no article, as in « comme chargée de communication ».",
-      "example": "Voilà déjà deux mois que je travaille à Bruxelles comme chargée de communication dans une petite entreprise sociale.",
-      "example_english": "I’ve been working in Brussels for two months now as a communications officer at a small social enterprise.",
+      "grammar": "Use « Cela fait [durée] que » with the passé composé for a completed event such as your arrival, and the present for an ongoing situation: « Cela fait un mois que je travaille ici. »",
+      "example": "Cela fait maintenant un mois que je suis arrivé au Canada pour travailler chez Microsoft en tant qu’ingénieur logiciel.",
+      "example_english": "It’s been a month since I arrived in Canada to work at Microsoft as a software engineer.",
       "source_key": "ee-tache2:avril:combinaison-11",
       "transfer_prompt": "Write the first sentence of a message to friends about a new job.",
       "essential": false, "themes": ["travail"],
-      "examples": [{"french": "Voilà déjà deux mois que je travaille à Bruxelles comme chargée de communication dans une petite entreprise sociale.", "english": "I’ve been working in Brussels for two months now as a communications officer at a small social enterprise.", "source_key": "ee-tache2:avril:combinaison-11", "source_field": "body"}]
+      "examples": [{"french": "Cela fait maintenant un mois que je suis arrivé au Canada pour travailler chez Microsoft en tant qu’ingénieur logiciel.", "english": "It’s been a month since I arrived in Canada to work at Microsoft as a software engineer.", "source_key": "ee-tache2:avril:combinaison-11", "source_field": "body"}]
     },
     {
       "slug": "etapes-vecues", "category": "recit", "label": "Tell two key moments in order",
@@ -119,12 +119,12 @@
       "english": "In the morning, [first action]. Then, [second action].",
       "usage": "Choose two moments that explain what you took away from the experience. You don't need an hour-by-hour account.",
       "grammar": "Use the passé composé for the completed events that move the story forward. In this pattern, add a comma after « Le matin » and « Ensuite ».",
-      "example": "Ensuite, nous avons analysé plusieurs courriels réels en petits groupes.",
-      "example_english": "Then we analysed several real emails in small groups.",
+      "example": "Ensuite, des spécialistes nous ont présenté les bonnes pratiques pour protéger les informations confidentielles.",
+      "example_english": "Next, specialists showed us how to protect confidential information.",
       "source_key": "ee-tache2:avril:combinaison-14",
       "transfer_prompt": "Describe two moments from a training session: first the demonstration, then how you tried it yourself.",
       "essential": true, "themes": ["travail"],
-      "examples": [{"french": "Ensuite, nous avons analysé plusieurs courriels réels en petits groupes.", "english": "Then we analysed several real emails in small groups.", "source_key": "ee-tache2:avril:combinaison-14", "source_field": "body"}]
+      "examples": [{"french": "Ensuite, des spécialistes nous ont présenté les bonnes pratiques pour protéger les informations confidentielles.", "english": "Next, specialists showed us how to protect confidential information.", "source_key": "ee-tache2:avril:combinaison-14", "source_field": "body"}]
     },
     {
       "slug": "habituel-puis-evenement", "category": "recit", "label": "Contrast a routine with a specific event",
@@ -132,30 +132,30 @@
       "english": "Usually, I [habitual action]. One morning, [event].",
       "usage": "Briefly describe what normally happened, then zoom in on the day something was different.",
       "grammar": "Use the imparfait for what you used to do regularly. Switch to the passé composé for the particular event you want to tell the reader about.",
-      "example": "Un matin d’août, un groupe est arrivé en retard et nous avons réorganisé ensemble le programme.",
-      "example_english": "One morning in August, a group arrived late and we rearranged the schedule together.",
+      "example": "Mes journées étaient assez chargées : je devais accueillir les clients, prendre leurs commandes et veiller à ce qu'ils soient satisfaits.",
+      "example_english": "My days were fairly busy: I had to welcome customers, take their orders and make sure they were happy.",
       "source_key": "ee-tache2:juillet:combinaison-8",
       "transfer_prompt": "Describe your usual routine at a summer job, then say what happened unexpectedly one morning.",
       "essential": true, "themes": ["travail"],
       "examples": [
-        {"french": "Un matin d’août, un groupe est arrivé en retard et nous avons réorganisé ensemble le programme.", "english": "One morning in August, a group arrived late and we rearranged the schedule together.", "source_key": "ee-tache2:juillet:combinaison-8", "source_field": "body"},
-        {"french": "Ma journée commençait à neuf heures : je vérifiais le matériel, accueillais les visiteurs, puis animais des visites en français et en anglais.", "english": "My day began at nine: I checked the equipment, welcomed visitors and then led tours in French and English.", "source_key": "ee-tache2:juillet:combinaison-8", "source_field": "body"}
+        {"french": "Mes journées étaient assez chargées : je devais accueillir les clients, prendre leurs commandes et veiller à ce qu'ils soient satisfaits.", "english": "My days were fairly busy: I had to welcome customers, take their orders and make sure they were happy.", "source_key": "ee-tache2:juillet:combinaison-8", "source_field": "body"},
+        {"french": "Après le repas, nous avons joué au football et au volley-ball dans une ambiance très amicale.", "english": "After the meal, we played football and volleyball in a very friendly atmosphere.", "source_key": "ee-tache2:avril:combinaison-15", "source_field": "body"}
       ]
     },
     {
       "slug": "revenir-sur-un-preparatif", "category": "recit", "label": "Explain what you did to prepare",
-      "french": "J’ai [événement passé]. J’avais déjà [préparation ou décision].",
-      "english": "I [past event]. I had already [done or decided something].",
-      "usage": "Go back briefly in the story if an earlier decision or preparation helps explain what happened later.",
-      "grammar": "For 'had already done', use the plus-que-parfait: « avoir » or « être » in the imparfait plus a past participle, as in « j’avais déjà réservé ». It puts one event before another event in the past.",
-      "example": "J’avais décidé de consacrer une année entière au voyage.",
-      "example_english": "I had decided to spend a whole year travelling.",
+      "french": "Je voulais [objectif]. Il faut prévoir [préparatifs concrets].",
+      "english": "I wanted to [goal]. You need to plan for [specific preparations].",
+      "usage": "Explain what motivated you to leave. If you're recommending a similar trip, tell your reader what to plan before leaving.",
+      "grammar": "« Je voulais » sets out a past intention. For something you had already done before leaving, use the plus-que-parfait: « J’avais déjà réservé. »",
+      "example": "Je voulais sortir de ma routine et vivre une aventure unique.",
+      "example_english": "I wanted to break out of my routine and have a unique adventure.",
       "source_key": "ee-tache2:avril:combinaison-5",
       "transfer_prompt": "Explain what you had planned before leaving on a trip or changing jobs.",
       "essential": false, "themes": ["voyages"],
       "examples": [
-        {"french": "J’avais décidé de consacrer une année entière au voyage.", "english": "I had decided to spend a whole year travelling.", "source_key": "ee-tache2:avril:combinaison-5", "source_field": "body"},
-        {"french": "j’avais économisé chaque mois, souscrit une assurance et négocié mon retour au bureau.", "english": "I had saved every month, taken out insurance and negotiated my return to work.", "source_key": "ee-tache2:mai:combinaison-3", "source_field": "body"}
+        {"french": "Je voulais sortir de ma routine et vivre une aventure unique.", "english": "I wanted to break out of my routine and have a unique adventure.", "source_key": "ee-tache2:avril:combinaison-5", "source_field": "body"},
+        {"french": "Il faut prévoir un budget pour les billets, l’hébergement, les transports et les repas.", "english": "You need to budget for tickets, accommodation, transport and meals.", "source_key": "ee-tache2:mai:combinaison-3", "source_field": "body"}
       ]
     },
     {
@@ -164,64 +164,64 @@
       "english": "What struck me most was [specific detail].",
       "usage": "Pick one thing that stayed with you and give an example. Show readers what made an impression rather than just saying you liked everything.",
       "grammar": "After « c’est », name the detail or use « que » followed by a clause. A woman writing about herself uses « marquée »: the past participle agrees with « m’ », the direct object that comes before it.",
-      "example": "Ce qui m’a le plus marqué, c’est la politesse des habitants.",
-      "example_english": "What struck me most was how polite the people were.",
+      "example": "Ce qui m’a le plus marqué, c’est l’accueil chaleureux des habitants.",
+      "example_english": "What struck me most was the warm welcome from the locals.",
       "source_key": "ee-tache2:janvier:combinaison-7",
       "transfer_prompt": "Say what struck you most when you arrived in a city, then describe one thing someone did that left you with that impression.",
       "essential": true, "themes": ["voyages"],
-      "examples": [{"french": "Ce qui m’a le plus marqué, c’est la politesse des habitants.", "english": "What struck me most was how polite the people were.", "source_key": "ee-tache2:janvier:combinaison-7", "source_field": "body"}]
+      "examples": [{"french": "Ce qui m’a le plus marqué, c’est l’accueil chaleureux des habitants.", "english": "What struck me most was the warm welcome from the locals.", "source_key": "ee-tache2:janvier:combinaison-7", "source_field": "body"}]
     },
     {
       "slug": "detail-qui-fait-voir", "category": "descriptions-impressions", "label": "Bring a place to life with sensory details",
-      "french": "Les [éléments du décor] étaient [adjectif] et l’air sentait [odeur].",
-      "english": "The [details of the setting] were [adjective], and the air smelled of [scent].",
-      "usage": "Pair something you could see with something you could smell. Choose details that capture the mood or help readers understand your reaction.",
-      "grammar": "Use the imparfait to set the scene. When you describe a smell this way, put the noun straight after « sentir »: « l’air sentait la pluie » means 'the air smelled of rain'.",
-      "example": "les vues étaient imprenables et l’air sentait la pluie.",
-      "example_english": "The views were unobstructed, and the air smelled of rain.",
+      "french": "J’ai goûté [plat] tout en écoutant [son].",
+      "english": "I tried [dish] while listening to [sound].",
+      "usage": "Pair two sensory details from the same moment. Choose details that help the reader picture what it was like to be there.",
+      "grammar": "Use « tout en » plus the present participle for two things the same person did at the same time: « tout en écoutant » or « tout en profitant de… ».",
+      "example": "Côté cuisine, j’ai goûté des fruits de mer au marché de Pike Place tout en profitant des musiques de rue.",
+      "example_english": "As for the food, I tried seafood at Pike Place Market while enjoying the street music.",
       "source_key": "ee-tache2:mars:combinaison-5",
       "transfer_prompt": "Use two details your reader could see, hear, or smell to describe a neighbourhood party.",
       "essential": false, "themes": ["voyages", "vie-quartier"],
-      "examples": [{"french": "les vues étaient imprenables et l’air sentait la pluie.", "english": "The views were unobstructed, and the air smelled of rain.", "source_key": "ee-tache2:mars:combinaison-5", "source_field": "body"}]
+      "examples": [{"french": "Côté cuisine, j’ai goûté des fruits de mer au marché de Pike Place tout en profitant des musiques de rue.", "english": "As for the food, I tried seafood at Pike Place Market while enjoying the street music.", "source_key": "ee-tache2:mars:combinaison-5", "source_field": "body"}]
     },
     {
       "slug": "dire-ce-que-l-experience-a-change", "category": "bilan-justification", "label": "Show what the experience taught you",
-      "french": "J’ai compris [à quel moment] que [leçon tirée de l’expérience].",
-      "english": "I realized [when] that [lesson learned from the experience].",
+      "french": "Je garderai [souvenir], car cette expérience m’a permis de [ce que j’en ai tiré].",
+      "english": "I’ll remember [moment], because the experience gave me a chance to [what I got out of it].",
       "usage": "After the key moment, say what you learned or what changed because of it. Tie that lesson to the prompt and show how it affected the way you think or act.",
-      "grammar": "Use the indicative, not the subjunctive, after « j’ai compris que » when stating what you realized. The present tense works for a lesson that still holds true.",
-      "example": "J’ai compris ce soir-là qu’un voyage réussi ne dépend pas d’un programme parfait, mais de notre disponibilité à accueillir l’inattendu.",
-      "example_english": "That evening, I realized a successful trip doesn’t depend on a perfect itinerary, but on being open to the unexpected.",
+      "grammar": "Use « car » to explain why the moment mattered. After « m’a permis de », use an infinitive to name what it let you do or discover.",
+      "example": "Je garderai un souvenir inoubliable de cette randonnée, car elle m’a permis de découvrir la beauté naturelle de la région.",
+      "example_english": "I’ll never forget this hike because it gave me a chance to discover the area’s natural beauty.",
       "source_key": "ee-tache2:decembre:combinaison-15",
       "transfer_prompt": "End a story by explaining how a change of plans taught you to be more independent.",
       "essential": true, "themes": ["voyages"],
-      "examples": [{"french": "J’ai compris ce soir-là qu’un voyage réussi ne dépend pas d’un programme parfait, mais de notre disponibilité à accueillir l’inattendu.", "english": "That evening, I realized a successful trip doesn’t depend on a perfect itinerary, but on being open to the unexpected.", "source_key": "ee-tache2:decembre:combinaison-15", "source_field": "body"}]
+      "examples": [{"french": "Je garderai un souvenir inoubliable de cette randonnée, car elle m’a permis de découvrir la beauté naturelle de la région.", "english": "I’ll never forget this hike because it gave me a chance to discover the area’s natural beauty.", "source_key": "ee-tache2:decembre:combinaison-15", "source_field": "body"}]
     },
     {
       "slug": "exprimer-une-reserve", "category": "bilan-justification", "label": "Say what you didn't enjoy as much",
-      "french": "J’ai apprécié [point positif]. En revanche, j’ai moins apprécié [réserve précise].",
-      "english": "I enjoyed [positive point]. On the other hand, I didn’t enjoy [specific downside] as much.",
+      "french": "J’ai apprécié [point positif]. Cependant, j’ai trouvé [point négatif] peu [adjectif].",
+      "english": "I enjoyed [positive point]. However, I didn’t find [downside] very [adjective].",
       "usage": "If the prompt asks for both sides, mention one thing you enjoyed and one genuine drawback. Explain why the drawback mattered or what your reader should know about it.",
-      "grammar": "« En revanche » means 'on the other hand'. It's enough on its own to signal the contrast; you don't need « mais » as well.",
-      "example": "En revanche, j’ai moins apprécié la circulation des vélos dans certaines rues étroites : un visiteur distrait peut vite se faire surprendre.",
-      "example_english": "On the other hand, I was less keen on the bicycle traffic in some narrow streets: it can easily catch an unwary visitor off guard.",
+      "grammar": "Use « cependant » to introduce a contrast. In « j’ai trouvé les transports peu pratiques », the adjective agrees with « les transports ».",
+      "example": "Cependant, j’ai trouvé les transports en commun peu pratiques. J’ai donc dû prendre des taxis assez souvent, ce qui a augmenté mes dépenses.",
+      "example_english": "However, I found public transport inconvenient. I had to take taxis quite often, which made the trip more expensive.",
       "source_key": "ee-tache2:decembre:combinaison-6",
       "transfer_prompt": "Give a balanced opinion of a place you visited by describing one thing you liked and one real difficulty.",
       "essential": false, "themes": ["voyages", "travail"],
-      "examples": [{"french": "En revanche, j’ai moins apprécié la circulation des vélos dans certaines rues étroites : un visiteur distrait peut vite se faire surprendre.", "english": "On the other hand, I was less keen on the bicycle traffic in some narrow streets: it can easily catch an unwary visitor off guard.", "source_key": "ee-tache2:decembre:combinaison-6", "source_field": "body"}]
+      "examples": [{"french": "Cependant, j’ai trouvé les transports en commun peu pratiques. J’ai donc dû prendre des taxis assez souvent, ce qui a augmenté mes dépenses.", "english": "However, I found public transport inconvenient. I had to take taxis quite often, which made the trip more expensive.", "source_key": "ee-tache2:decembre:combinaison-6", "source_field": "body"}]
     },
     {
       "slug": "justifier-un-conseil-par-un-souvenir", "category": "conseils", "label": "Back up a recommendation with a personal experience",
-      "french": "Je vous conseille [lieu ou activité] : j’y ai [souvenir concret].",
-      "english": "I recommend [place or activity]: I [did something specific] there.",
+      "french": "Je vous recommande [lieu ou activité]. Lors de [séjour], j’ai apprécié [détail concret].",
+      "english": "I recommend [place or activity]. During [visit], I enjoyed [specific detail].",
       "usage": "Recommend something that answers your reader's question, then explain what you did or discovered there. One good reason is more helpful than a list of places.",
-      "grammar": "Use « conseiller » with a noun or « conseiller de » with an infinitive. In « j’y ai », « y » means 'there' and goes before « ai ». If there's no place to refer back to, leave out « y » and give the detail directly.",
-      "example": "Tout d’abord, je vous conseille le château d’Osu : j’y ai passé un après-midi inoubliable l’an dernier, à écouter un guide raconter l’histoire de la traite négrière.",
-      "example_english": "First, I recommend Osu Castle: I spent an unforgettable afternoon there last year listening to a guide explain the history of the slave trade.",
+      "grammar": "Use « recommander » with a noun or « recommander de » with an infinitive. In « je l’ai visité », « l’ » stands for « le musée ».",
+      "example": "Pour les sites historiques, je vous recommande le musée de l’Histoire et de l’Industrie, à Seattle. Lors de mes dernières vacances, je l’ai visité et j’ai beaucoup apprécié ses expositions, qui m’ont permis de mieux comprendre l’histoire locale.",
+      "example_english": "For historical sites, I recommend Seattle’s Museum of History and Industry. I visited it on my last holiday and really enjoyed the exhibitions, which helped me better understand the local history.",
       "source_key": "ee-tache2:janvier:combinaison-12",
       "transfer_prompt": "Recommend a place to your friends and give one detail from your visit that explains why they should go.",
       "essential": true, "themes": ["voyages"],
-      "examples": [{"french": "Tout d’abord, je vous conseille le château d’Osu : j’y ai passé un après-midi inoubliable l’an dernier, à écouter un guide raconter l’histoire de la traite négrière.", "english": "First, I recommend Osu Castle: I spent an unforgettable afternoon there last year listening to a guide explain the history of the slave trade.", "source_key": "ee-tache2:janvier:combinaison-12", "source_field": "body"}]
+      "examples": [{"french": "Pour les sites historiques, je vous recommande le musée de l’Histoire et de l’Industrie, à Seattle. Lors de mes dernières vacances, je l’ai visité et j’ai beaucoup apprécié ses expositions, qui m’ont permis de mieux comprendre l’histoire locale.", "english": "For historical sites, I recommend Seattle’s Museum of History and Industry. I visited it on my last holiday and really enjoyed the exhibitions, which helped me better understand the local history.", "source_key": "ee-tache2:janvier:combinaison-12", "source_field": "body"}]
     },
     {
       "slug": "a-votre-place", "category": "conseils", "label": "Say what you would do in their place",
@@ -229,57 +229,58 @@
       "english": "If I were you, I would [first action], then I would [second action].",
       "usage": "When someone asks for advice on a forum, speak directly to them and suggest a first step they can actually take.",
       "grammar": "Use the present conditional for what you would do. If you start with « Si j’étais à votre place », put the imparfait after « si » and the conditional in the result (for example, « je commencerais par… »).",
-      "example": "À votre place, je procéderais donc par étapes",
-      "example_english": "If I were you, I’d take it one step at a time.",
+      "example": "À votre place, je prendrais également le temps de réfléchir à ce changement avant de me lancer.",
+      "example_english": "If I were you, I’d also take time to think through the change before diving in.",
       "source_key": "ee-tache2:juillet:combinaison-6",
       "transfer_prompt": "Give someone thinking about a career change two pieces of advice, in the order you'd follow them.",
       "essential": false, "themes": ["travail"],
-      "examples": [{"french": "À votre place, je procéderais donc par étapes", "english": "If I were you, I’d take it one step at a time.", "source_key": "ee-tache2:juillet:combinaison-6", "source_field": "body"}]
+      "examples": [{"french": "À votre place, je prendrais également le temps de réfléchir à ce changement avant de me lancer.", "english": "If I were you, I’d also take time to think through the change before diving in.", "source_key": "ee-tache2:juillet:combinaison-6", "source_field": "body"}]
     },
     {
       "slug": "ecart-et-demande", "category": "reclamations", "label": "State the problem and ask for a specific fix",
-      "french": "Votre annonce prévoyait [prestation]. Or, [fait constaté]. Je vous demande donc [solution précise].",
-      "english": "Your listing promised [service]. However, [what happened]. I am therefore requesting [specific solution].",
+      "french": "Vous m’aviez garanti [prestation], mais [fait constaté]. Compte tenu de [problème], je demande [solution précise].",
+      "english": "You had promised me [service], but [what happened]. Given [problem], I am requesting [specific solution].",
       "usage": "Once you've named the service and the date, explain what was promised and what actually happened. Ask for a fix that matches the problem, in a firm but polite tone.",
-      "grammar": "After « je vous demande », use a noun phrase such as « le remboursement de… » or « de » plus an infinitive as in « de me rembourser… ». « Donc » shows that the request follows from the facts.",
-      "example": "Je vous demande donc le remboursement du taxi et des excursions annulées, ainsi qu’un geste commercial pour le changement d’hôtel.",
-      "example_english": "I am therefore requesting reimbursement for the taxi and the cancelled excursions, as well as a goodwill gesture for the change of hotel.",
+      "grammar": "Use « vous m’aviez garanti » for what was promised before the stay. Follow « compte tenu de » with the problem and « je demande » with the specific remedy.",
+      "example": "Compte tenu de ces désagréments, je demande un remboursement de 40 % du montant payé.",
+      "example_english": "Given these problems, I am requesting a refund of 40% of the amount I paid.",
       "source_key": "ee-tache2:avril:combinaison-13",
       "transfer_prompt": "Ask for a refund for a cancelled service. Explain what happened without accusing anyone.",
       "essential": true, "themes": ["voyages"],
       "examples": [
-        {"french": "Je vous demande donc le remboursement du taxi et des excursions annulées, ainsi qu’un geste commercial pour le changement d’hôtel.", "english": "I am therefore requesting reimbursement for the taxi and the cancelled excursions, as well as a goodwill gesture for the change of hotel.", "source_key": "ee-tache2:avril:combinaison-13", "source_field": "body"},
-        {"french": "Les prestations fournies ne correspondaient pas au programme annoncé.", "english": "The services provided did not match the advertised itinerary.", "source_key": "ee-tache2:avril:combinaison-13", "source_field": "body"}
+        {"french": "Compte tenu de ces désagréments, je demande un remboursement de 40 % du montant payé.", "english": "Given these problems, I am requesting a refund of 40% of the amount I paid.", "source_key": "ee-tache2:avril:combinaison-13", "source_field": "body"},
+        {"french": "De plus, ma chambre donnait sur un parking, alors que vous m’aviez garanti une vue sur la ville.", "english": "My room also looked out over a car park, even though you had guaranteed me a city view.", "source_key": "ee-tache2:avril:combinaison-13", "source_field": "body"}
       ]
     },
     {
-      "slug": "terminer-par-une-suite", "category": "conclusions", "label": "Close an email with a next step",
-      "french": "Je vous enverrai [élément utile] [moment].\n\nBien cordialement,",
-      "english": "I’ll send you [useful material] [time].\n\nKind regards,",
-      "usage": "Mention a next step only if it helps the reader. With friends or family, you can invite a reply or say « À très vite ». In an article, you can end with your takeaway instead.",
-      "grammar": "« Enverrai » is the future form of « envoyer » with « je »; spell it with two r's. Put the sign-off on its own line after your closing sentence.",
-      "example": "Je vous enverrai mes notes et la liste de vérification distribuée pendant la séance.\n\nBien cordialement,",
-      "example_english": "I’ll send you my notes and the checklist handed out during the session.\n\nKind regards,",
+      "slug": "terminer-par-une-suite", "category": "conclusions", "label": "Close with a takeaway or next step",
+      "french": "En somme, [bilan].\n\nÀ bientôt,",
+      "english": "All in all, [takeaway].\n\nSee you soon,",
+      "usage": "Give the reader one clear takeaway. If you need a decision, suggest a concrete next step. In a message to friends, you can say what you'd like to do next.",
+      "grammar": "Put the sign-off on its own line after your closing sentence. Use « avoir hâte de » with an infinitive to say what you're looking forward to.",
+      "example": "En somme, cette journée a été très instructive et enrichissante !\n\nÀ bientôt,",
+      "example_english": "All in all, the day was informative and rewarding!\n\nSee you soon,",
       "source_key": "ee-tache2:juin:combinaison-2",
-      "transfer_prompt": "Close an email to colleagues by offering a next step that helps them put what you shared into practice.",
+      "transfer_prompt": "Close an email to colleagues with one thing you took away from a training day.",
       "essential": true, "themes": ["travail", "voyages"],
       "examples": [
-        {"french": "Je vous enverrai mes notes et la liste de vérification distribuée pendant la séance.\n\nBien cordialement,", "english": "I’ll send you my notes and the checklist handed out during the session.\n\nKind regards,", "source_key": "ee-tache2:juin:combinaison-2", "source_field": "body"},
-        {"french": "Faites-moi signe si vous voulez y aller ensemble !", "english": "Let me know if you’d like to go there together!", "source_key": "ee-tache2:mars:combinaison-5", "source_field": "body"}
+        {"french": "En somme, cette journée a été très instructive et enrichissante !\n\nÀ bientôt,", "english": "All in all, the day was informative and rewarding!\n\nSee you soon,", "source_key": "ee-tache2:juin:combinaison-2", "source_field": "body"},
+        {"french": "J’ai hâte d’y retourner !", "english": "I can’t wait to go back!", "source_key": "ee-tache2:mars:combinaison-5", "source_field": "body"},
+        {"french": "La date du 18 décembre est encore disponible et une visite collective serait possible mercredi à 15 heures.", "english": "December 18 is still available, and we could visit together on Wednesday at 3 p.m.", "source_key": "ee-tache2:mars:combinaison-7", "source_field": "body"}
       ]
     },
     {
       "slug": "raconter-les-premiers-pas", "category": "voyages", "label": "Describe what helped you settle in",
-      "french": "À mon arrivée à [lieu], [personne] m’a aidé à [première démarche].",
-      "english": "When I arrived in [place], [person] helped me [do something to get settled].",
-      "usage": "Pick one practical task, like finding your accommodation or figuring out public transport. Then say how the help you received made you feel.",
-      "grammar": "Use « aider quelqu’un à » plus an infinitive to say what someone helped you do. A woman writing about herself uses « m’a aidée » because « m’ » is the direct object and comes before the verb.",
-      "example": "À Auckland, une employée de l’aéroport m’a expliqué le trajet jusqu’à mon logement et aidé à acheter la carte de transport.",
-      "example_english": "In Auckland, an airport employee explained how to get to my accommodation and helped me buy a transit card.",
+      "french": "[Détail observé à l’arrivée], ce qui a facilité [première démarche].",
+      "english": "[Detail noticed on arrival], which made [first step] easier.",
+      "usage": "Pick one detail from your arrival and explain how it helped you find your way, get to your accommodation, or work out public transport.",
+      "grammar": "« Ce qui » refers back to the whole idea before the comma. Follow it with the result: « ce qui a facilité mon orientation ».",
+      "example": "Les lieux étaient propres et les indications très claires, ce qui a facilité mon orientation.",
+      "example_english": "The place was clean and the signs were very clear, which helped me find my way.",
       "source_key": "ee-tache2:decembre:combinaison-14",
       "transfer_prompt": "In two sentences, describe what helped you find your feet when you arrived somewhere new.",
       "essential": false, "themes": ["voyages"],
-      "examples": [{"french": "À Auckland, une employée de l’aéroport m’a expliqué le trajet jusqu’à mon logement et aidé à acheter la carte de transport.", "english": "In Auckland, an airport employee explained how to get to my accommodation and helped me buy a transit card.", "source_key": "ee-tache2:decembre:combinaison-14", "source_field": "body"}]
+      "examples": [{"french": "Les lieux étaient propres et les indications très claires, ce qui a facilité mon orientation.", "english": "The place was clean and the signs were very clear, which helped me find my way.", "source_key": "ee-tache2:decembre:combinaison-14", "source_field": "body"}]
     },
     {
       "slug": "montrer-l-effet-d-une-rencontre", "category": "vie-quartier", "label": "Say what you got out of a get-together",
@@ -287,38 +288,38 @@
       "english": "This gathering gave me a chance to [infinitive].",
       "usage": "After telling the story, say what you got out of meeting up. Maybe you had a chance to unwind, get to know a neighbour, or learn about a local project.",
       "grammar": "Use « permettre à quelqu’un de » plus an infinitive. In « m’a permis de », « m’ » stands for « à moi » (to me). It's an indirect object, so it doesn't change « permis ».",
-      "example": "Personnellement, cette fête m’a vraiment permis de me détendre.",
-      "example_english": "Personally, the party really helped me unwind.",
+      "example": "Cela m’a permis de mieux connaître les habitants et de renforcer les liens dans le quartier.",
+      "example_english": "It helped me get to know the people better and build stronger ties in the neighbourhood.",
       "source_key": "ee-tache2:janvier:combinaison-1",
       "transfer_prompt": "In one sentence, say what a meal with your neighbours gave you a chance to do.",
       "essential": false, "themes": ["vie-quartier"],
-      "examples": [{"french": "Personnellement, cette fête m’a vraiment permis de me détendre.", "english": "Personally, the party really helped me unwind.", "source_key": "ee-tache2:janvier:combinaison-1", "source_field": "body"}]
+      "examples": [{"french": "Cela m’a permis de mieux connaître les habitants et de renforcer les liens dans le quartier.", "english": "It helped me get to know the people better and build stronger ties in the neighbourhood.", "source_key": "ee-tache2:janvier:combinaison-1", "source_field": "body"}]
     },
     {
       "slug": "invitation-a-aider", "category": "vie-quartier", "label": "Give readers a reason and a way to get involved",
-      "french": "Pour [but concret], rejoignez-nous. Nous avons besoin de bénévoles pour [mission].",
-      "english": "To [concrete goal], join us. We need volunteers for [specific task].",
+      "french": "L’association propose [façon de participer]. Rejoignez-nous : [motif concret].",
+      "english": "The association offers [way to take part]. Join us: [concrete reason].",
       "usage": "End an article about a local group by inviting readers to help. Name a task or a time slot so they know where to start.",
-      "grammar": "In the command « Rejoignez-nous », link the verb and « nous » with a hyphen. After « Nous avons besoin de bénévoles pour », use a noun phrase or an infinitive to specify the task.",
-      "example": "Pour agir localement et découvrir des personnes remarquables, rejoignez-nous. Nous avons notamment besoin de bénévoles pour les promenades du samedi.",
-      "example_english": "Join us to make a local difference and meet some remarkable people. In particular, we need volunteers for the Saturday walks.",
+      "grammar": "In the command « Rejoignez-nous », link the verb and « nous » with a hyphen. A colon can introduce the reason to join.",
+      "example": "L'association propose aussi des stages d'été.\n\nRejoignez-nous : chaque geste compte !",
+      "example_english": "The association also offers summer internships.\n\nJoin us: every little bit helps!",
       "source_key": "ee-tache2:mars:combinaison-2",
       "transfer_prompt": "Invite readers to help with a neighbourhood project and suggest one specific task.",
       "essential": false, "themes": ["vie-quartier"],
-      "examples": [{"french": "Pour agir localement et découvrir des personnes remarquables, rejoignez-nous. Nous avons notamment besoin de bénévoles pour les promenades du samedi.", "english": "Join us to make a local difference and meet some remarkable people. In particular, we need volunteers for the Saturday walks.", "source_key": "ee-tache2:mars:combinaison-2", "source_field": "body"}]
+      "examples": [{"french": "L'association propose aussi des stages d'été.\n\nRejoignez-nous : chaque geste compte !", "english": "The association also offers summer internships.\n\nJoin us: every little bit helps!", "source_key": "ee-tache2:mars:combinaison-2", "source_field": "body"}]
     },
     {
       "slug": "decrire-ses-missions", "category": "travail", "label": "Describe your duties with specific verbs",
-      "french": "Mes principales tâches consistent à [verbe], [verbe] et [verbe].",
-      "english": "My main responsibilities are to [verb], [verb] and [verb].",
+      "french": "Je suis notamment chargé de [tâche] et de [tâche].",
+      "english": "I’m responsible for [task] and [task], among other things.",
       "usage": "Name two or three tasks that show what you do. Give an example from your own experience for at least one of them so it doesn't sound like a job description.",
-      "grammar": "After « consistent à », use an infinitive for each item in the list. Keep the forms parallel rather than switching between verbs and nouns.",
-      "example": "Mes principales tâches consistent à mettre à jour le calendrier, contacter les fournisseurs et préparer les comptes rendus de réunion.",
-      "example_english": "My main responsibilities are to update the schedule, contact suppliers and prepare the meeting minutes.",
+      "grammar": "Use « chargé de » or « chargée de » followed by an infinitive. Repeat « de » before each new task to keep the list parallel.",
+      "example": "Je suis notamment chargé de concevoir et d’optimiser des bases de données à grande échelle.",
+      "example_english": "One of my responsibilities is designing and optimizing large-scale databases.",
       "source_key": "ee-tache2:septembre:combinaison-7",
       "transfer_prompt": "Introduce three duties at a new job, then tell the reader about the first time you did one of them.",
       "essential": false, "themes": ["travail"],
-      "examples": [{"french": "Mes principales tâches consistent à mettre à jour le calendrier, contacter les fournisseurs et préparer les comptes rendus de réunion.", "english": "My main responsibilities are to update the schedule, contact suppliers and prepare the meeting minutes.", "source_key": "ee-tache2:septembre:combinaison-7", "source_field": "body"}]
+      "examples": [{"french": "Je suis notamment chargé de concevoir et d’optimiser des bases de données à grande échelle.", "english": "One of my responsibilities is designing and optimizing large-scale databases.", "source_key": "ee-tache2:septembre:combinaison-7", "source_field": "body"}]
     }
   ]
 }

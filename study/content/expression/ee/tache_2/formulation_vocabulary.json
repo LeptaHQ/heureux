@@ -5,34 +5,34 @@
       "slug": "voyages",
       "entries": [
         {
-          "slug": "court-sejour", "term": "un court séjour", "meaning": "a short stay",
-          "usage": "Say where you stayed: « un court séjour à Kumasi » names the city, and « un court séjour dans la région d’Ashanti » names the region.",
-          "examples": [{"french": "Je rentre d’un court séjour à Kumasi, une belle ville perchée sur les collines de la région d’Ashanti.", "english": "I’m back from a short stay in Kumasi, a beautiful city perched on the hills of the Ashanti region.", "source_key": "ee-tache2:mars:combinaison-5", "source_field": "body"}]
+          "slug": "court-sejour", "term": "séjour", "meaning": "stay or visit",
+          "usage": "Say where you stayed: « un court séjour à Seattle » names the city, and « un séjour dans l’État de Washington » names the region.",
+          "examples": [{"french": "En résumé, j’ai aimé ce séjour pour la beauté des paysages, l’accueil des habitants et la diversité des activités.", "english": "Overall, I enjoyed my stay for the beautiful scenery, the warm welcome and the variety of things to do.", "source_key": "ee-tache2:mars:combinaison-5", "source_field": "body"}]
         },
         {
-          "slug": "trajet", "term": "le trajet", "meaning": "the journey; the route",
-          "usage": "Use « trajet » for getting from one place to another: « le trajet jusqu’à l’hôtel » or « le trajet en train ». « Voyage » can refer to the whole trip.",
-          "examples": [{"french": "À Auckland, une employée de l’aéroport m’a expliqué le trajet jusqu’à mon logement et aidé à acheter la carte de transport.", "english": "In Auckland, an airport employee explained how to get to my accommodation and helped me buy a transit card.", "source_key": "ee-tache2:decembre:combinaison-14", "source_field": "body"}]
+          "slug": "trajet", "term": "m’orienter", "meaning": "to find my way",
+          "usage": "Use « s’orienter » for finding your way in a new place. Say what helped, such as signs, a map or directions from someone.",
+          "examples": [{"french": "Les indications étaient claires, ce qui m’a permis de m’orienter, même si tout était nouveau pour moi.", "english": "The signs were clear, so I could find my way even though everything was new to me.", "source_key": "ee-tache2:janvier:combinaison-7", "source_field": "body"}]
         },
         {
-          "slug": "itineraire", "term": "itinéraire", "meaning": "route; itinerary",
-          "usage": "Say « prévoir un itinéraire » when planning a route and « changer d’itinéraire » if you take a different route along the way.",
-          "examples": [{"french": "Tout n’a pourtant pas été facile : j’ai dû surveiller chaque euro, changer trois fois d’itinéraire et supporter des soirées de solitude.", "english": "Not everything was easy, though: I had to watch every euro, change my route three times and get through lonely evenings.", "source_key": "ee-tache2:avril:combinaison-5", "source_field": "body"}]
+          "slug": "itineraire", "term": "le programme", "meaning": "the schedule or itinerary",
+          "usage": "Use « le programme prévoyait » for what was supposed to happen. Name the visits, stops or activities promised.",
+          "examples": [{"french": "Enfin, le programme prévoyait des visites au musée de l’Histoire et de l’Industrie, au parc national du mont Rainier et au lac Washington.", "english": "Finally, the itinerary included visits to the Museum of History and Industry, Mount Rainier National Park and Lake Washington.", "source_key": "ee-tache2:avril:combinaison-13", "source_field": "body"}]
         },
         {
           "slug": "specialites-locales", "term": "spécialités locales", "meaning": "local specialities",
           "usage": "Say « goûter des spécialités locales » or use « découvrir » instead. Name one dish so readers know what you tried.",
-          "examples": [{"french": "J’ai aussi découvert plusieurs spécialités locales qui m’ont beaucoup plu, en particulier le jollof, qui est incontournable.", "english": "I also discovered several local specialities I really enjoyed, especially jollof, which is a must-try.", "source_key": "ee-tache2:janvier:combinaison-6", "source_field": "body"}]
+          "examples": [{"french": "À New York, j’ai goûté de délicieuses spécialités locales, notamment du poulet rôti et des sandwichs.", "english": "In New York, I tried some delicious local specialities, including roast chicken and sandwiches.", "source_key": "ee-tache2:janvier:combinaison-6", "source_field": "body"}]
         },
         {
           "slug": "a-couper-le-souffle", "term": "à couper le souffle", "meaning": "breathtaking",
           "usage": "Use it for a view that really impressed you. Give a detail that lets the reader picture it, such as the light at sunrise.",
-          "examples": [{"french": "Enfin, pour la randonnée, le mont Afadja, dans la Volta, est incontournable : j’y ai grimpé au lever du soleil et les vues étaient à couper le souffle.", "english": "Finally, for hiking, Mount Afadja in the Volta region is a must: I climbed it at sunrise, and the views were breathtaking.", "source_key": "ee-tache2:janvier:combinaison-12", "source_field": "body"}]
+          "examples": [{"french": "Ensuite, je suis parti au Kenya et en Tanzanie, où j’ai admiré des paysages à couper le souffle.", "english": "Then I went to Kenya and Tanzania, where I took in some breathtaking scenery.", "source_key": "ee-tache2:avril:combinaison-5", "source_field": "body"}]
         },
         {
-          "slug": "vaut-le-detour", "term": "vaut vraiment le détour", "meaning": "is well worth the trip",
-          "usage": "Recommend a place once you've said why it's worth visiting. For more than one place, use « valent »: « ces villages valent le détour ».",
-          "examples": [{"french": "C’est une destination que je recommande vivement et qui vaut vraiment le détour.", "english": "It’s a destination I highly recommend and one that’s well worth the trip.", "source_key": "ee-tache2:janvier:combinaison-6", "source_field": "body"}]
+          "slug": "vaut-le-detour", "term": "incontournable", "meaning": "not to be missed",
+          "usage": "Use it to recommend a place or dish you think is a must. Give a reason so your reader knows why it's worth trying.",
+          "examples": [{"french": "Le marché est incontournable !", "english": "The market is not to be missed!", "source_key": "ee-tache2:mars:combinaison-5", "source_field": "body"}]
         }
       ]
     },
@@ -40,34 +40,34 @@
       "slug": "vie-quartier",
       "entries": [
         {
-          "slug": "fete-de-voisins", "term": "une fête de voisins", "meaning": "a neighbourhood get-together",
-          "usage": "Say « assister à une fête » if you went to the event and « organiser une fête » if you planned it.",
-          "examples": [{"french": "Il y a exactement une semaine, j’ai assisté à une fête de voisins et c’était incroyable.", "english": "Exactly a week ago, I went to a neighbourhood get-together, and it was amazing.", "source_key": "ee-tache2:janvier:combinaison-1", "source_field": "body"}]
+          "slug": "fete-de-voisins", "term": "participer à une fête", "meaning": "to take part in a get-together",
+          "usage": "Use « participer à » when you took part. Add who organized the get-together or where it took place.",
+          "examples": [{"french": "Le week-end dernier, j’ai eu la chance de participer à une fête organisée par les habitants de mon quartier, dans le parc Denny.", "english": "Last weekend, I got to take part in a get-together my neighbours organized in Denny Park.", "source_key": "ee-tache2:janvier:combinaison-1", "source_field": "body"}]
         },
         {
-          "slug": "creer-des-liens", "term": "créer des liens", "meaning": "to build connections",
-          "usage": "Show who connected and how: « créer des liens avec les voisins en organisant… ».",
-          "examples": [{"french": "Je trouve qu’il est essentiel que les voisins puissent se retrouver régulièrement pour créer des liens.", "english": "I think it’s essential for neighbours to be able to get together regularly to build connections.", "source_key": "ee-tache2:janvier:combinaison-1", "source_field": "body"}]
+          "slug": "creer-des-liens", "term": "renforcer les liens", "meaning": "to strengthen ties",
+          "usage": "Use « renforcer les liens » to explain how people grew closer. Use « créer des liens » if the connections were new.",
+          "examples": [{"french": "Cela m’a permis de mieux connaître les habitants et de renforcer les liens dans le quartier.", "english": "It helped me get to know the people better and build stronger ties in the neighbourhood.", "source_key": "ee-tache2:janvier:combinaison-1", "source_field": "body"}]
         },
         {
-          "slug": "aide-aux-devoirs", "term": "aide aux devoirs", "meaning": "homework help",
-          "usage": "Use « proposer de l’aide aux devoirs » to describe the service. To say what you did, try « animer des séances d’aide aux devoirs » if you led sessions or « aider un enfant à faire ses devoirs » if you helped one child.",
-          "examples": [{"french": "Depuis deux ans, je suis bénévole à Children Care, l’association de quartier qui propose de l’aide aux devoirs, des sorties et des jeux aux enfants.", "english": "I’ve been a volunteer for two years at Children Care, a neighbourhood association that offers homework help, outings and games for children.", "source_key": "ee-tache2:janvier:combinaison-5", "source_field": "body"}]
+          "slug": "aide-aux-devoirs", "term": "aident aux devoirs", "meaning": "help with homework",
+          "usage": "Use « aider aux devoirs » for what volunteers or teachers do. To describe the service itself, say « proposer de l’aide aux devoirs ».",
+          "examples": [{"french": "des enseignants qui aident aux devoirs", "english": "teachers who help with homework", "source_key": "ee-tache2:janvier:combinaison-5", "source_field": "body"}]
         },
         {
-          "slug": "cadre-convivial", "term": "le cadre convivial", "meaning": "the welcoming atmosphere",
-          "usage": "Don't stop at « convivial ». Explain what made the place feel welcoming, such as the patience of the people running the activities.",
-          "examples": [{"french": "entouré d’animateurs patients qui rendent le cadre convivial", "english": "alongside patient activity leaders who make it a welcoming place", "source_key": "ee-tache2:janvier:combinaison-5", "source_field": "body"}]
+          "slug": "cadre-convivial", "term": "un cadre sûr", "meaning": "a safe environment",
+          "usage": "Explain what a safe environment lets people do. Use « pour » plus an infinitive, as in « un cadre sûr pour apprendre ».",
+          "examples": [{"french": "il offre aux enfants un cadre sûr pour apprendre et grandir pleinement", "english": "it gives children a safe place to learn and thrive", "source_key": "ee-tache2:janvier:combinaison-5", "source_field": "body"}]
         },
         {
-          "slug": "selon-les-disponibilites", "term": "selon nos disponibilités", "meaning": "to fit our schedules",
-          "usage": "Use « nos » for a schedule that fits your group. Use « selon vos disponibilités » to reassure someone they can choose a time that works for them.",
-          "examples": [{"french": "L’association nous forme, organise les visites selon nos disponibilités et reste joignable en cas de difficulté.", "english": "The association trains us, arranges visits to fit our schedules and is easy to reach if we have a problem.", "source_key": "ee-tache2:mars:combinaison-2", "source_field": "body"}]
+          "slug": "selon-les-disponibilites", "term": "lutter contre leur isolement", "meaning": "to help them feel less isolated",
+          "usage": "Use « lutter contre » to name a problem a group is tackling. Follow it with one specific way the group helps.",
+          "examples": [{"french": "Elle propose des services pour améliorer leur quotidien et lutter contre leur isolement.", "english": "It provides services to make their daily lives better and help them feel less isolated.", "source_key": "ee-tache2:mars:combinaison-2", "source_field": "body"}]
         },
         {
-          "slug": "besoin-de-benevoles", "term": "besoin de bénévoles", "meaning": "a need for volunteers",
-          "usage": "Follow « nous avons besoin de bénévoles pour » with a specific task. Include the day or place if it helps readers decide whether they can join.",
-          "examples": [{"french": "Nous avons notamment besoin de bénévoles pour les promenades du samedi.", "english": "In particular, we need volunteers for the Saturday walks.", "source_key": "ee-tache2:mars:combinaison-2", "source_field": "body"}]
+          "slug": "besoin-de-benevoles", "term": "je suis bénévole", "meaning": "I volunteer",
+          "usage": "Name the group you volunteer with, then tell the reader who it helps or what you do there.",
+          "examples": [{"french": "Depuis un an, je suis bénévole à Elder Care, une association qui aide les personnes âgées.", "english": "I’ve been volunteering for a year at Elder Care, an association that helps older people.", "source_key": "ee-tache2:mars:combinaison-2", "source_field": "body"}]
         }
       ]
     },
@@ -75,34 +75,34 @@
       "slug": "travail",
       "entries": [
         {
-          "slug": "poste-stable", "term": "un poste stable", "meaning": "a secure job",
-          "usage": "Use « un poste stable » to contrast job security with the uncertainty of a change. Here « poste » means your job or role, not your desk.",
-          "examples": [{"french": "Il y a trois ans, j’ai quitté Lyon et un poste stable pour une petite ville de montagne.", "english": "Three years ago, I left Lyon and a secure job for a small mountain town.", "source_key": "ee-tache2:juillet:combinaison-6", "source_field": "body"}]
+          "slug": "poste-stable", "term": "une situation professionnelle stable", "meaning": "a secure work situation",
+          "usage": "Use it to contrast job security with the uncertainty of a career change. « Un poste stable » refers more specifically to a secure job.",
+          "examples": [{"french": "Quitter une situation professionnelle stable pour réaliser un projet qui vous passionne demande beaucoup de détermination.", "english": "Leaving a secure work situation to pursue a project you care about takes a lot of determination.", "source_key": "ee-tache2:juillet:combinaison-6", "source_field": "body"}]
         },
         {
-          "slug": "confier-le-suivi", "term": "le suivi d’un chantier", "meaning": "monitoring progress on a construction project",
-          "usage": "Use « confier le suivi de » to say someone was put in charge of keeping track of something, such as « un chantier », « un dossier » or « une livraison ».",
-          "examples": [{"french": "Dès lundi, ma responsable m’a présenté les projets en cours et m’a confié le suivi d’un chantier scolaire.", "english": "On Monday, my manager introduced me to the current projects and put me in charge of monitoring progress on a school construction project.", "source_key": "ee-tache2:septembre:combinaison-7", "source_field": "body"}]
+          "slug": "confier-le-suivi", "term": "chargé de", "meaning": "responsible for",
+          "usage": "Follow « chargé de » or « chargée de » with an infinitive or a noun phrase to name a responsibility.",
+          "examples": [{"french": "Je suis notamment chargé de concevoir et d’optimiser des bases de données à grande échelle.", "english": "One of my responsibilities is designing and optimizing large-scale databases.", "source_key": "ee-tache2:septembre:combinaison-7", "source_field": "body"}]
         },
         {
-          "slug": "comptes-rendus", "term": "comptes rendus de réunion", "meaning": "meeting minutes",
-          "usage": "Say « rédiger le compte rendu » if you wrote the minutes or « envoyer le compte rendu » if you sent them. In the plural, both words take an s: « comptes rendus ».",
-          "examples": [{"french": "Mes principales tâches consistent à mettre à jour le calendrier, contacter les fournisseurs et préparer les comptes rendus de réunion.", "english": "My main responsibilities are to update the schedule, contact suppliers and prepare the meeting minutes.", "source_key": "ee-tache2:septembre:combinaison-7", "source_field": "body"}]
+          "slug": "comptes-rendus", "term": "participé à des réunions", "meaning": "took part in meetings",
+          "usage": "Use « participer à » for activities you took part in: « participer à une réunion » or « participer à un atelier ».",
+          "examples": [{"french": "J’ai découvert les locaux, rencontré mes collègues et participé à des réunions.", "english": "I got to know the workplace, met my colleagues and took part in meetings.", "source_key": "ee-tache2:septembre:combinaison-7", "source_field": "body"}]
         },
         {
-          "slug": "mises-en-situation", "term": "mises en situation", "meaning": "scenario-based exercises",
-          "usage": "In a recap of a training session, use « mise en situation » for an exercise based on a realistic scenario. Say what it helped you notice or try.",
-          "examples": [{"french": "Les mises en situation m’ont permis d’identifier une mauvaise habitude : je cherche parfois une solution avant d’avoir pleinement écouté le client.", "english": "The scenario-based exercises helped me identify a bad habit: sometimes I look for a solution before I’ve fully listened to the customer.", "source_key": "ee-tache2:avril:combinaison-14", "source_field": "body"}]
+          "slug": "mises-en-situation", "term": "des exercices pratiques", "meaning": "hands-on exercises",
+          "usage": "Use this for the part of a course where you practised a skill. Say what the exercise helped you do.",
+          "examples": [{"french": "Nous avons également participé à des exercices pratiques pour identifier les cyberattaques.", "english": "We also did hands-on exercises to learn how to spot cyberattacks.", "source_key": "ee-tache2:avril:combinaison-14", "source_field": "body"}]
         },
         {
-          "slug": "horaires-flexibles", "term": "les horaires flexibles", "meaning": "flexible hours",
-          "usage": "Show how flexible hours changed your day. Try « les horaires flexibles me permettent de » plus an infinitive to say what they let you do.",
-          "examples": [{"french": "les horaires flexibles m’ont aussi permis de garder du temps pour moi.", "english": "The flexible hours also let me keep some time for myself.", "source_key": "ee-tache2:avril:combinaison-11", "source_field": "body"}]
+          "slug": "horaires-flexibles", "term": "méthodes de travail", "meaning": "ways of working",
+          "usage": "Say what you do differently in a new job. If you mention new ways of working, give an example of a tool or process you learned.",
+          "examples": [{"french": "De plus, je découvre de nouvelles méthodes de travail et j’apprends à utiliser des outils plus performants.", "english": "I’m also discovering new ways of working and learning to use more effective tools.", "source_key": "ee-tache2:avril:combinaison-11", "source_field": "body"}]
         },
         {
-          "slug": "equipe-comptable", "term": "l’équipe comptable", "meaning": "the accounting team",
-          "usage": "When telling a story about work, name the team that took part instead of repeating « les collègues ». Use « l’équipe comptable » for the accounting team.",
-          "examples": [{"french": "Cerise sur le gâteau : la victoire inattendue de l’équipe comptable, célébrée comme un véritable championnat !", "english": "The icing on the cake was the accounting team’s surprise win, celebrated as if they’d won a championship!", "source_key": "ee-tache2:avril:combinaison-15", "source_field": "body"}]
+          "slug": "equipe-comptable", "term": "esprit d'équipe", "meaning": "team spirit",
+          "usage": "Use « renforcer l’esprit d’équipe » to explain why an activity with colleagues mattered. Name what helped the group work better together or get to know one another.",
+          "examples": [{"french": "Cet événement nous a permis de renforcer notre esprit d'équipe, de nous vider l'esprit et d'apprendre à mieux nous connaître.", "english": "The event helped us build team spirit, clear our heads and get to know one another better.", "source_key": "ee-tache2:avril:combinaison-15", "source_field": "body"}]
         }
       ]
     }

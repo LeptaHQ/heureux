@@ -7,7 +7,6 @@
   {% subject_url 'study:task_browse' part.slug task.slug as directory_url %}
   {% include "study/expression/partials/task_breadcrumb.html" with task=task part=part task_url=directory_url current=category_label only %}
 
-  {% if personal_saved %}<div class="notice">Votre version personnelle a été enregistrée.</div>{% endif %}
   {% if personal_reset %}<div class="notice">La réponse modèle est de nouveau affichée.</div>{% endif %}
   {% if response_deleted %}<div class="notice">Cette autre réponse a été supprimée de votre espace.</div>{% endif %}
 

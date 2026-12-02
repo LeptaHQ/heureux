@@ -4181,7 +4181,6 @@ def writing_sujet_detail(request, part_slug, task_slug, sujet_id):
             "position": position,
             "total": total,
             "sujet_choices": sujet_choices,
-            "personal_saved": request.GET.get("saved") == "1",
             "personal_reset": request.GET.get("reset") == "1",
             "response_deleted": request.GET.get("deleted") == "1",
         },

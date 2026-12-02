@@ -876,6 +876,12 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.goto(self.live_server_url + reverse("study:ee2_simulation", query={"sujet_id": sujet.pk}))
         self.page.get_by_role("button", name="Démarrer", exact=True).click()
         consigne = self.page.locator(".lv-subject__consigne")
+        subject_card = self.page.locator(".lv-subject", has=consigne)
+        expect(subject_card).to_have_css("border-radius", "8px")
+        expect(subject_card.locator(":scope > summary")).to_have_css(
+            "border-top-left-radius", "7px",
+        )
+        expect(self.page.locator("#writing-form")).to_have_css("border-radius", "8px")
         read_aloud = consigne.get_by_role("button", name="Lire la consigne en français")
         for width in (320, 1280):
             with self.subTest(stage="live", width=width):
@@ -895,6 +901,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.get_by_role("button", name="Remettre la réponse").click()
         original = self.page.locator("#lv-transcript .lv-written-response")
         self.assertEqual(original.text_content(), body)
+        expect(self.page.locator("#lv-transcript")).to_have_css("border-radius", "8px")
         for width in (320, 1280):
             self.page.set_viewport_size({"width": width, "height": 900})
             for content, reference in (
@@ -2930,6 +2937,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
 
         self.context.clear_cookies()
         self.page.goto(self.live_server_url + reverse("study:login"))
+        expect(self.page.locator(".auth-panel")).to_have_css("border-radius", "8px")
         expect(self.page.locator("#id_pin")).to_have_css("border-radius", "6px")
         expect(self.page.get_by_role("button", name="Continuer")).to_have_css("border-radius", "999px")
 
@@ -11988,6 +11996,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         )
         group = collection.locator("[data-t1-table-theme]").first
         group.wait_for()
+        expect(group).to_have_css("border-radius", "8px")
         self.assertEqual(
             collection.evaluate(
                 "element => getComputedStyle(element).display"
@@ -12004,6 +12013,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.get_by_role("button", name="Tableau").click()
         header = collection.locator("[data-collection-table-header]")
         self.assertTrue(header.is_visible())
+        expect(collection.locator(".t1-table-groups")).to_have_css("border-radius", "8px")
         self.assertEqual(
             header.locator("span").all_text_contents(),
             ["Thème", "Sujets", "Progression"],
@@ -12045,6 +12055,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         )
         self.page.set_viewport_size({"width": 390, "height": 844})
         self.assertFalse(header.is_visible())
+        self.page.evaluate("document.documentElement.dataset.theme = 'dark'")
+        expect(collection.locator(".t1-table-groups")).to_have_css("border-radius", "8px")
         self.assert_no_horizontal_overflow()
 
         self.page.set_viewport_size({"width": 1200, "height": 800})

@@ -562,9 +562,9 @@
     0 2px 8px -2px rgba(15, 23, 42, 0.07);
   --shadow-lg: 0 18px 40px -12px rgba(15, 23, 42, 0.28);
 
-  --radius: 0px;
-  --radius-sm: 0px;
-  --radius-lg: 0px;
+  --radius: 8px;
+  --radius-sm: 4px;
+  --radius-lg: 10px;
   --radius-field: 6px;
   --radius-dialog: 18px;
   --radius-action: 999px;
@@ -573,7 +573,7 @@
   --card-bg-soft: #fbfcff;
   --card-border: color-mix(in srgb, var(--border) 84%, var(--primary) 16%);
   --card-border-hover: color-mix(in srgb, var(--border-strong) 62%, var(--primary) 38%);
-  --card-radius: 0px;
+  --card-radius: var(--radius);
   --card-shadow: none;
   --card-shadow-hover: none;
   --card-focus-ring: 0 0 0 4px var(--primary-soft);
@@ -1053,7 +1053,7 @@ h2 { font-size: 1.3rem; letter-spacing: -0.01em; }
   gap: 0.2rem;
   padding: 0.5rem;
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: var(--radius);
   background: var(--surface);
   box-shadow: none;
 }
@@ -1499,7 +1499,7 @@ h2 { font-size: 1.3rem; letter-spacing: -0.01em; }
   font-size: 0.76rem;
   font-weight: 600;
   padding: 0.15rem 0.6rem;
-  border-radius: 999px;
+  border-radius: var(--radius-sm);
   background: var(--surface);
   color: var(--text-soft);
   border: 1px solid var(--border);
@@ -2434,6 +2434,7 @@ h2 { font-size: 1.3rem; letter-spacing: -0.01em; }
   margin: 0.5rem 0 0.8rem;
   border: 1px solid var(--border);
   border-left: 3px solid var(--subject-accent, var(--primary));
+  border-radius: var(--card-radius);
   background: var(--surface-2);
 }
 .eo2-prompt-note__heading {
@@ -2478,6 +2479,7 @@ h2 { font-size: 1.3rem; letter-spacing: -0.01em; }
 .eo2-dialogue__boundary {
   padding: 0.8rem 1rem;
   border: 1px solid var(--border);
+  border-radius: var(--card-radius);
   background: var(--surface);
 }
 .eo2-dialogue__boundary > span {
@@ -2496,7 +2498,9 @@ h2 { font-size: 1.3rem; letter-spacing: -0.01em; }
 .eo2-dialogue__questions {
   margin: 0.85rem 0;
   padding: 0;
+  overflow: hidden;
   border: 1px solid var(--border);
+  border-radius: var(--card-radius);
   background: var(--surface);
   list-style: none;
 }
@@ -2966,6 +2970,7 @@ button.eo2-dialogue__number:disabled { color: var(--text-soft); cursor: default;
   margin-top: 0.55rem;
   padding: 0.6rem 0.7rem;
   border-left: 3px solid color-mix(in srgb, var(--bank-accent) 58%, var(--border));
+  border-radius: 0 var(--radius) var(--radius) 0;
   background: color-mix(in srgb, var(--bank-accent) 6%, var(--surface-2));
 }
 .question-bank-response > span {
@@ -3658,7 +3663,7 @@ html[data-collection-view-mode="table"] [data-collection-view="adaptive"] {
   flex-direction: column;
   gap: 0 !important;
   border: 1px solid color-mix(in srgb, var(--border-strong) 86%, var(--primary) 14%);
-  border-radius: 10px;
+  border-radius: var(--card-radius);
   background: var(--surface);
   box-shadow: none;
 }
@@ -4641,7 +4646,7 @@ html[data-collection-view-mode="table"] .review-batches {
     > [data-collection-item]:last-child {
     overflow: hidden;
     border: 1px solid var(--border);
-    border-radius: 14px;
+    border-radius: var(--card-radius);
     background: var(--surface);
     box-shadow: none;
   }
@@ -5348,6 +5353,7 @@ html:not([data-collection-view-mode="table"])
   padding: 0.7em;
   overflow-x: auto;
   border: 1px solid var(--border);
+  border-radius: var(--radius);
   background: var(--surface-2);
   text-align: left;
 }
@@ -7452,7 +7458,7 @@ kbd {
   padding: 0.75rem 1rem;
   background: var(--surface);
   border: 1px solid var(--card-border);
-  border-radius: 14px;
+  border-radius: var(--card-radius);
   box-shadow: none;
   transition:
     border-color 0.18s ease,
@@ -8334,7 +8340,7 @@ a.qrow:focus-visible {
   padding: 0.3rem;
   list-style: none;
   border: 1px solid var(--border-strong);
-  border-radius: 12px;
+  border-radius: var(--radius);
   background: var(--surface);
   box-shadow: var(--shadow-md);
   max-height: 280px;
@@ -8533,7 +8539,7 @@ a.qrow:focus-visible {
 }
 .notice {
   padding: 0.7rem 1rem;
-  border-radius: 10px;
+  border-radius: var(--radius);
   background: var(--primary-soft);
   color: var(--text);
   border: 1px solid color-mix(in srgb, var(--primary) 30%, transparent);
@@ -9565,7 +9571,7 @@ html[data-input-mode="pen"] .selection-translate__shortcut { display: none; }
 .auth-panel {
   padding: 1.8rem;
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: var(--card-radius);
   background: var(--surface);
   box-shadow: none;
 }
@@ -9602,7 +9608,7 @@ html[data-input-mode="pen"] .selection-translate__shortcut { display: none; }
 .auth-error {
   padding: 0.65rem 0.8rem;
   border: 1px solid color-mix(in srgb, var(--again) 30%, var(--border));
-  border-radius: 9px;
+  border-radius: var(--radius);
   background: color-mix(in srgb, var(--again) 8%, var(--surface));
   color: var(--again);
   font-size: 0.82rem;
@@ -12012,6 +12018,7 @@ a.home-destination:hover .home-destination__icon {
   min-width: 8.5rem;
   padding: .65rem .8rem;
   border: 1px solid var(--border);
+  border-radius: var(--card-radius);
   background: var(--surface-2);
   color: var(--text-soft);
   text-align: center;
@@ -12036,6 +12043,7 @@ a.home-destination:hover .home-destination__icon {
 .ee1-writing-form {
   padding: clamp(1rem, 2.3vw, 1.35rem);
   border: 1px solid var(--border);
+  border-radius: var(--card-radius);
   background: var(--surface);
 }
 .ee1-writing-field textarea {
@@ -12098,6 +12106,7 @@ a.home-destination:hover .home-destination__icon {
   gap: .75rem;
   padding: .9rem;
   border: 1px solid var(--border);
+  border-radius: var(--card-radius);
   background: var(--surface-2);
 }
 .ee1-writing-tools__count {
@@ -12172,7 +12181,14 @@ a.home-destination:hover .home-destination__icon {
 .eo2-topic-table :is(.subject-retry, .subject-completion-check) { display: grid; place-items: center; }
 .eo2-topic-table :is(th, td):not(:first-child) { width: 1%; text-align: center; white-space: nowrap; }
 .eo2-topic-table td:nth-child(2) > a { display: grid; min-width: 2rem; min-height: 2rem; place-items: center; }
-.eo2-history-list { padding: 0; margin: .8rem 0 0; list-style: none; border: 1px solid var(--border); }
+.eo2-history-list {
+  padding: 0;
+  margin: .8rem 0 0;
+  list-style: none;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--card-radius);
+}
 .eo2-history-list li {
   display: flex; flex-wrap: wrap; align-items: center; gap: .3rem 1rem;
   padding: .7rem .9rem; background: var(--surface);
@@ -14570,7 +14586,7 @@ body[data-active-area="stats"] {
   --progress-status-soft: var(--bg-soft);
   min-height: 25px;
   padding: 0.2rem 0.5rem;
-  border-radius: 999px;
+  border-radius: var(--radius-sm);
   background: var(--progress-status-soft);
 }
 .progress-status--new { --progress-status-soft: var(--primary-soft); }
@@ -14756,24 +14772,6 @@ html[data-collection-view-mode="table"]
 }
 .batch-card {
   background: var(--surface);
-}
-
-/* Square edges keep study content visually structured without flattening controls or icons. */
-:is(
-  .card,
-  .tile,
-  .deck,
-  .batch-card,
-  .qrow,
-  .collection-table,
-  .table-wrap,
-  .table-scroll,
-  .t1-table,
-  .formulation-directory-table,
-  [data-collection-view],
-  [data-collection-view-panel]
-) {
-  border-radius: 0 !important;
 }
 
 .batch-card--unavailable {
@@ -16420,7 +16418,7 @@ html[data-collection-view-mode="table"]
 .t1-themes { display: flex; flex-direction: column; gap: 0.7rem; }
 .t1-theme {
   border: 1px solid var(--border);
-  border-radius: 14px;
+  border-radius: var(--card-radius);
   background: var(--surface);
   overflow: hidden;
 }
@@ -16507,7 +16505,7 @@ html[data-collection-view-mode="table"]
 .t1-table-groups {
   overflow: hidden;
   border: 1px solid var(--border);
-  border-radius: 14px;
+  border-radius: var(--card-radius);
   background: var(--surface);
 }
 .t1-table-groups > .t1-table-group {
@@ -16547,7 +16545,7 @@ html[data-collection-view-mode="table"]
 .t1-table-shell {
   overflow-x: auto;
   border: 1px solid var(--border);
-  border-radius: 14px;
+  border-radius: var(--card-radius);
   background: var(--surface);
 }
 .t1-table {
@@ -17023,7 +17021,7 @@ html:not([data-collection-view-mode="table"]) .subject-collection .t1-table-grou
 }
 html:not([data-collection-view-mode="table"]) .subject-collection .t1-theme {
   border: 1px solid var(--border);
-  border-radius: 14px;
+  border-radius: var(--card-radius);
 }
 html:not([data-collection-view-mode="table"]) .subject-collection .t1-theme__head {
   background: transparent;
@@ -18049,6 +18047,7 @@ html[data-collection-view-mode="table"]
 .course-feedback {
   padding: 0.2rem 0.8rem;
   border-left: 3px solid var(--learn-accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
   background: var(--surface-2);
 }
 .course-version {
@@ -18069,7 +18068,7 @@ html[data-collection-view-mode="table"]
   min-width: 0;
   padding: 0.75rem 0.85rem;
   border: 1px solid var(--border);
-  border-radius: 11px;
+  border-radius: var(--card-radius);
   background: var(--surface);
   color: var(--text);
 }
@@ -18094,40 +18093,6 @@ html[data-collection-view-mode="table"]
   font-size: 0.82rem;
   text-overflow: ellipsis;
   white-space: nowrap;
-}
-
-/* Keep surface resets less specific than the shared rounded-control rule. */
-:where(
-  [class*="card"],
-  [class*="table"],
-  [class*="deck"],
-  .tile,
-  .t1-theme,
-  .learn-module,
-  .learn-lesson-nav__link,
-  table
-) {
-  border-radius: 0 !important;
-}
-
-/* Layout surfaces stay square; fields and dialog surfaces are exceptions. */
-:where(
-  [class*="dialog"],
-  [class*="panel"],
-  [class*="menu"],
-  [class*="popover"],
-  [class*="tooltip"],
-  [class*="status"],
-  [class*="badge"],
-  [class*="chip"],
-  [class*="pill"],
-  [class*="form"],
-  [class*="toolbar"],
-  [class*="filter"],
-  .notice,
-  .auth-error
-) {
-  border-radius: 0 !important;
 }
 
 /* Shared control shapes, independent of the containing page, toolbar or card. */

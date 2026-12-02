@@ -176,10 +176,12 @@ class WritingModelEditTests(TestCase):
         self.assertEqual(self.highlights()[mark.pk]["source_key"], key)
 
         updated = EDITED + "\n\nÀ très vite."
-        self.assertRedirects(self.client.post(self.editor, {"body": updated}), self.detail + "?saved=1")
+        saved = self.client.post(self.editor, {"body": updated}, follow=True)
+        self.assertRedirects(saved, self.detail + "?saved=1")
+        self.assertNotContains(saved, "Votre version personnelle a été enregistrée.")
         personal.refresh_from_db()
         self.assertEqual(personal.body, updated)
-        self.assertEqual(self.client.get(self.detail).context["response_copy_texts"], {"personal": updated})
+        self.assertEqual(saved.context["response_copy_texts"], {"personal": updated})
         self.assertEqual(self.highlights()[mark.pk]["source_key"], key)
 
         self.assertRedirects(self.client.post(self.editor, {"action": "reset"}), self.detail + "?reset=1")

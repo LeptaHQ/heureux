@@ -2980,13 +2980,57 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(results.locator("th[scope='rowgroup']")).to_have_count(0)
         self.assert_no_horizontal_overflow()
 
+    def assert_written_subject_actions(self, row):
+        sizes = row.locator("button").evaluate_all(
+            """buttons => buttons.map(button => {
+              const hit = button.getBoundingClientRect();
+              const circle = getComputedStyle(button, "::before");
+              const glyph = button.querySelector("svg").getBoundingClientRect();
+              const border = circle.boxSizing === "border-box" ? 0 : 2 * parseFloat(circle.borderWidth);
+              return [
+                hit.width, hit.height,
+                (parseFloat(circle.width) + border) || hit.width,
+                (parseFloat(circle.height) + border) || hit.height,
+                glyph.width, glyph.height,
+              ];
+            })"""
+        )
+        self.assertEqual(len(sizes), 3)
+        self.assertEqual(sizes, [sizes[0]] * 3)
+        self.assertGreaterEqual(sizes[0][0], 24)
+        self.assertEqual(sizes[0][:4], [sizes[0][0]] * 4)
+
+        cells = row.locator(":scope > td")
+        actions = cells.nth(-2)
+        buttons = actions.locator("button")
+        expect(buttons).to_have_count(3)
+        expect(buttons.nth(0)).to_have_accessible_name(re.compile("^À refaire :"))
+        expect(buttons.nth(1)).to_have_accessible_name(re.compile("^Remettre ce sujet à commencer :"))
+        expect(buttons.nth(2)).to_have_role("checkbox")
+        status = cells.last.locator(".progress-status")
+        expect(status).to_be_visible()
+        self.assertTrue(actions.evaluate(
+            """cell => {
+              const bounds = cell.getBoundingClientRect();
+              const shell = cell.closest(".t1-table-shell").getBoundingClientRect();
+              const statusCell = cell.nextElementSibling;
+              const status = statusCell.querySelector(".progress-status").getBoundingClientRect();
+              if (status.right > Math.min(statusCell.getBoundingClientRect().right, shell.right) + 1) return false;
+              return [...cell.querySelectorAll("button")].every(button => {
+                const box = button.getBoundingClientRect();
+                return box.left >= Math.max(bounds.left, shell.left) - 1
+                    && box.right <= Math.min(bounds.right, shell.right, status.left) + 1;
+              });
+            }"""
+        ))
+
     def test_ee2_directory_reset_updates_cards_table_and_shared_progress(self):
         task = self._import_ee_writing_content()[2]
         sujet = task.writing_sujets.get(slug="avril-combinaison-4")
         PersonalWritingResponse.objects.create(user=self.user, sujet=sujet, body="Mon texte à garder.")
         SubjectRetry.objects.create(user=self.user, sujet=sujet)
         browse_url = self.live_server_url + reverse("study:task_browse", args=["ee", task.slug])
-        filters = {"theme": sujet.category, "deduplicate": "0"}
+        filters = {"theme": sujet.category, "deduplicate": "0", "tri": "az"}
         self.page.goto(browse_url + "?" + urlencode(filters))
         rows = self.page.locator(f'[data-writing-sujet-progress-row="{sujet.pk}"]')
         reset = rows.last.get_by_role("button", name=re.compile("^Remettre ce sujet à commencer :"))
@@ -2998,18 +3042,11 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             for mode in ("Cartes", "Tableau"):
                 with self.subTest(width=width, mode=mode):
                     self.page.get_by_role("button", name=mode, exact=True).click()
-                    expect(self.page.get_by_role("columnheader", name="Versions")).to_have_count(0)
                     expect(rows.locator(".t1-table__versions")).to_have_count(0)
-                    expect(reset).to_be_visible()
-                    self.assertTrue(rows.last.locator(".t1-table__progress-cell").evaluate(
-                        """cell => {
-                          const bounds = cell.getBoundingClientRect();
-                          return [...cell.querySelectorAll("button")].every(button => {
-                            const box = button.getBoundingClientRect();
-                            return box.left >= bounds.left - 1 && box.right <= bounds.right + 1;
-                          });
-                        }"""
-                    ))
+                    self.assert_written_subject_actions(rows.last)
+                    if mode == "Tableau":
+                        table = rows.last.locator("xpath=ancestor::table[1]")
+                        expect(table.get_by_role("columnheader")).to_have_text(["Sujet", "Actions", "État"])
                     self.assert_no_horizontal_overflow()
 
         self.page.get_by_role("button", name="Cartes", exact=True).click()
@@ -3019,6 +3056,9 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(rows.locator('[data-subject-retry-key] button[aria-pressed="true"]')).to_have_count(rows.count())
 
         self.page.get_by_role("button", name="Tableau", exact=True).click()
+        retry = rows.first.get_by_role("button", name=re.compile("^À refaire :"))
+        self.click_subject_marker(retry)
+        expect(rows.locator('[data-subject-retry-key] button[aria-pressed="false"]')).to_have_count(rows.count())
         self.click_subject_marker(rows.first.get_by_role("checkbox"))
         completed_count = rows.count()
         fraction = self.page.locator("[data-collection-progress-value]")
@@ -3839,11 +3879,12 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         )
         self.assert_no_horizontal_overflow()
 
-        for width in (390, 1024):
+        for width in (320, 390, 1024):
             with self.subTest(width=width):
                 self.page.set_viewport_size(
                     {"width": width, "height": 844}
                 )
+                self.assert_written_subject_actions(first_rows.first)
                 self.assert_no_horizontal_overflow()
                 if width == 390:
                     nav_rows = self.page.locator(
@@ -3863,6 +3904,9 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             ),
             "cards",
         )
+        if first_theme.get_attribute("open") is None:
+            first_theme.locator("summary").click()
+        self.assert_written_subject_actions(first_rows.first)
         self.assert_no_horizontal_overflow()
 
         self.page.set_viewport_size({"width": 1024, "height": 844})
@@ -4167,7 +4211,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 "xpath=ancestor::details[@data-t1-table-theme][1]"
             )
             expect(row).to_have_count(1)
-            for width in (390, 1183):
+            widths = (320, 640, 641, 1183) if tache == 1 else (390, 1183)
+            for width in widths:
                 self.page.set_viewport_size({"width": width, "height": 844})
                 for mode in ("Cartes", "Tableau"):
                     self.page.get_by_role("button", name=mode, exact=True).click()
@@ -4182,8 +4227,15 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                     self.assertRegex(row.locator(".t1-table__subject-date").inner_text(), r"\b\d{4}\b")
                     if tache == 1:
                         self.assertRegex(row.locator(".t1-table__versions").inner_text(), r"\d+")
+                        if mode == "Tableau":
+                            headings = group.locator("thead th")
+                            expect(headings.nth(1)).to_have_text("Versions")
+                            expect(headings.nth(-2)).to_have_text("Actions")
+                            expect(headings.nth(-2)).not_to_have_css("font-size", "0px")
+                            expect(headings.last.locator('[data-nested-table-sort="progress"]')).to_be_visible()
                     else:
                         expect(row.locator(".t1-table__versions")).to_have_count(0)
+                    self.assert_written_subject_actions(row)
                     expect(row.locator(".progress-status")).to_have_text("En cours")
                     expect(row).to_have_css("border-left-width", "0px")
                     expect(row).to_have_css("box-shadow", "none")

@@ -57,7 +57,7 @@ class CollectionComponentTests(SimpleTestCase):
             vocabulary_count=4, vocabulary_batch_count=1,
             vocabulary_progress=progress, review_url="/revision/?lot=1&mode=fr",
         )
-        for kind in ("eo3", "eo2", "writing"):
+        for kind, secondary_label in (("eo3", ""), ("eo2", "Questions"), ("writing", "Versions")):
             subject = SimpleNamespace(
                 prompt=prompt if kind == "eo3" else prompt.text,
                 progress=progress, response_id=8, content_key="test:p1",
@@ -70,7 +70,7 @@ class CollectionComponentTests(SimpleTestCase):
                 f"subject-table-{kind}",
                 "study/expression/partials/subject_collection_table.html",
                 {**context, "kind": kind, "subjects": [subject], "title": theme.display_name,
-                 "secondary_label": "Questions"},
+                 "secondary_label": secondary_label},
             )
         yield (
             "vocabulary-table", "study/vocabulary/partials/vocabulary_subject_table.html",
@@ -147,7 +147,7 @@ class CollectionComponentTests(SimpleTestCase):
             name: (template, context)
             for name, template, context in self.render_cases()
         }
-        for name in ("subject-table-eo3", "subject-table-eo2", "vocabulary-table"):
+        for name in ("subject-table-eo3", "subject-table-eo2", "subject-table-writing", "vocabulary-table"):
             template, context = cases[name]
             with self.subTest(component=name):
                 markup = render_to_string(template, context)
@@ -158,6 +158,10 @@ class CollectionComponentTests(SimpleTestCase):
                     self.assertIn('role="rowgroup"', markup)
                 else:
                     self.assertNotIn('role="rowgroup"', markup)
+                if name == "subject-table-writing":
+                    self.assertRegex(markup, r'(?s)>Actions</th>.*data-nested-table-sort="progress"')
+                elif name == "vocabulary-table":
+                    self.assertRegex(markup, r'(?s)data-nested-table-sort="progress".*>Accès</th>')
         template, context = cases["subject-table-eo3"]
         self.assertNotIn("t1-table__questions-column", render_to_string(template, context))
         template, context = cases["subject-table-eo2"]

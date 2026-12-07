@@ -16542,7 +16542,8 @@ html[data-collection-view-mode="table"]
 }
 .t1-table__questions-column { width: 7.5rem; }
 .t1-table__status-column { width: 11.5rem; }
-.subject-collection__table--with-reset .t1-table__status-column { width: 14rem; }
+.t1-table__actions-column { width: 8rem; }
+.subject-collection__table--with-actions .t1-table__status-column { width: 8.5rem; }
 .t1-table-shell {
   overflow-x: auto;
   border: 1px solid var(--border);
@@ -16632,6 +16633,25 @@ html[data-collection-view-mode="table"]
   display: block;
   margin-top: 0.25rem;
 }
+.t1-table.subject-collection__table--with-actions :is(th.t1-table__actions-col, td.t1-table__actions-cell) {
+  padding-inline: 0.4rem;
+  text-align: center;
+}
+.t1-table__actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  vertical-align: middle;
+}
+.t1-table__actions .subject-completion-check button::before {
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+}
+.t1-table__actions .ui-icon {
+  width: 0.9rem;
+  height: 0.9rem;
+}
 .t1-table__progress {
   display: inline-flex;
   align-items: center;
@@ -16652,32 +16672,34 @@ html[data-collection-view-mode="table"]
   .sortable-subject-directory .t1-table td {
     padding-inline: 0.65rem;
   }
-  .sortable-subject-directory .t1-table:not(.subject-collection__table--response-only) th:nth-child(2),
-  .sortable-subject-directory .t1-table:not(.subject-collection__table--response-only) td:nth-child(2),
+  .sortable-subject-directory .t1-table:not(.subject-collection__table--response-only, .subject-collection__table--with-actions) :is(th, td):nth-child(2),
+  .sortable-subject-directory .subject-collection__table--with-actions :is(.t1-table__versions-col, .t1-table__questions),
   .sortable-subject-directory .t1-table__questions-column {
     display: none;
   }
-  .sortable-subject-directory .t1-table th:nth-child(3),
-  .sortable-subject-directory .t1-table td:nth-child(3) {
+  .sortable-subject-directory .t1-table:not(.subject-collection__table--with-actions) :is(th, td):nth-child(3) {
     width: 5rem;
   }
   .sortable-subject-directory .t1-table__status-column {
     width: 5rem;
   }
-  .sortable-subject-directory .subject-collection__table--with-reset .t1-table__status-column {
+  .sortable-subject-directory .subject-collection__table--with-actions .t1-table__status-column {
+    width: 3.75rem;
+  }
+  .sortable-subject-directory .t1-table__actions-column {
     width: 7.5rem;
   }
-  .sortable-subject-directory .t1-table th:nth-child(3) {
+  .sortable-subject-directory .t1-table:not(.subject-collection__table--with-actions) th:nth-child(3) {
     font-size: 0;
   }
-  .sortable-subject-directory .t1-table th:nth-child(3)::after {
+  .sortable-subject-directory .t1-table:not(.subject-collection__table--with-actions) th:nth-child(3)::after {
     content: none;
   }
   .sortable-subject-directory .t1-table__sort-button {
     min-height: 44px;
   }
   .sortable-subject-directory
-    .t1-table
+    .t1-table:not(.subject-collection__table--with-actions)
     th:nth-child(3)
     .t1-table__sort-button {
     font-size: 0.72rem;
@@ -16694,6 +16716,9 @@ html[data-collection-view-mode="table"]
     width: 100%;
     justify-content: flex-end;
     gap: 0.15rem;
+  }
+  html[data-collection-view-mode="table"] .subject-collection__table--with-actions .t1-table__progress {
+    justify-content: flex-start;
   }
   .t1-table:not(.subject-collection__table) [data-subject-progress-status],
   .t1-table:not(.subject-collection__table) [data-writing-sujet-progress-status],
@@ -17041,14 +17066,14 @@ html:not([data-collection-view-mode="table"]) .subject-collection thead {
 }
 html:not([data-collection-view-mode="table"]) .subject-collection-row {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto auto;
+  grid-template-columns: var(--subject-card-columns, minmax(0, 1fr) auto auto);
   align-items: center;
   gap: 0.65rem 1rem;
   padding: 0.85rem 1rem;
   border-bottom: 1px solid var(--border);
 }
-html:not([data-collection-view-mode="table"]) .subject-collection__table--response-only.subject-collection__table--with-reset .subject-collection-row {
-  grid-template-columns: minmax(0, 1fr) auto;
+.subject-collection__table--with-actions:not(.subject-collection__table--response-only) {
+  --subject-card-columns: minmax(0, 1fr) repeat(3, auto);
 }
 html:not([data-collection-view-mode="table"]) .subject-collection-row:last-child {
   border-bottom: 0;
@@ -17087,8 +17112,11 @@ html:not([data-collection-view-mode="table"]) .subject-subheading th {
   html:not([data-collection-view-mode="table"]) .subject-collection .t1-table__subject {
     grid-column: 1 / -1;
   }
-  html:not([data-collection-view-mode="table"]) .subject-collection__table--response-only.subject-collection__table--with-reset .t1-table__progress-cell {
+  html:not([data-collection-view-mode="table"]) .subject-collection__table--with-actions .t1-table__questions {
     grid-column: 1 / -1;
+  }
+  html:not([data-collection-view-mode="table"]) .subject-collection__table--with-actions td.t1-table__actions-cell {
+    text-align: left;
   }
   html:not([data-collection-view-mode="table"]) .subject-collection .t1-table__questions {
     text-align: left;

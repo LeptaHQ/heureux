@@ -1,10 +1,11 @@
 {% extends "study/shared/partials/table.html" %}
-{% block native_table_classes %} t1-table--grouped subject-collection__table{% if not secondary_label %} subject-collection__table--response-only{% endif %}{% if kind == 'writing' or kind == 'ee3' %} subject-collection__table--with-reset{% endif %}{% endblock %}
+{% block native_table_classes %} t1-table--grouped subject-collection__table{% if not secondary_label %} subject-collection__table--response-only{% endif %}{% if kind == 'writing' or kind == 'ee3' %} subject-collection__table--with-actions{% endif %}{% endblock %}
 {% block native_table_attributes %} data-nested-sort-table role="table"{% endblock %}
 {% block native_table_caption %}{% if directory_selection.active %}Sujets de la sélection{% elif family %}Sujets du sous-thème {{ family.name }} · {{ title }}{% else %}Sujets du thème {{ title }}{% endif %}{% endblock %}
 {% block native_table_columns %}
       <col class="t1-table__subject-column">
       {% if secondary_label %}<col class="t1-table__questions-column">{% endif %}
+      {% if kind == 'writing' or kind == 'ee3' %}<col class="t1-table__actions-column">{% endif %}
       <col class="t1-table__status-column">
 {% endblock %}
 {% block native_table_head %}
@@ -12,10 +13,13 @@
       <thead>
         <tr>
           <th scope="col"{% if directory_selection.order == 'az' %} aria-sort="ascending"{% elif directory_selection.order == 'za' %} aria-sort="descending"{% endif %}>Sujet</th>
-          {% if secondary_label %}<th scope="col">{{ secondary_label }}</th>{% endif %}
+          {% if secondary_label %}<th scope="col" class="t1-table__versions-col">{{ secondary_label }}</th>{% endif %}
+          {% if kind == 'writing' or kind == 'ee3' %}<th scope="col" class="t1-table__actions-col">Actions</th>{% endif %}
           <th scope="col"{% if directory_selection.order == 'reprendre' %} aria-sort="other"{% endif %}><span class="oral-sujet-state-label">État</span></th>
         </tr>
       </thead>
+    {% elif kind == 'writing' or kind == 'ee3' %}
+      {% include "study/shared/partials/sortable_subject_table_head.html" with secondary_label=secondary_label leading_action_label="Actions" only %}
     {% else %}
       {% include "study/shared/partials/sortable_subject_table_head.html" with secondary_label=secondary_label only %}
     {% endif %}

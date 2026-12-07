@@ -20,6 +20,7 @@ from study.models import (
     WritingSujet,
     WritingSujetCompletion,
     WritingResponseOverride,
+    WrittenSubjectReset,
 )
 
 from study.views.account import ACCOUNT_EXPORT_VERSION
@@ -676,6 +677,12 @@ class WritingSujetViewTests(TestCase):
                 sujet=self.multi,
             ).exists()
         )
+        reset = self.client.post(
+            self._completion_url(self.multi), {"completed": "0", "action": "reset"},
+            HTTP_X_REQUESTED_WITH="fetch",
+        )
+        self.assertEqual(reset.json()["sujet"]["status"], "new")
+        self.assertContains(self.client.get(self._detail_url(self.multi)), "Ma réponse personnalisée.")
 
     def test_completion_is_private_and_rejects_invalid_state(self):
         WritingSujetCompletion.objects.create(
@@ -707,6 +714,7 @@ class WritingSujetViewTests(TestCase):
         self.assertContains(page, "data-subject-collection-row", count=3)
         self.assertContains(page, "subject-table-row-link", count=3)
         self.assertContains(page, "data-writing-sujet-completion-form", count=3)
+        self.assertContains(page, "data-writing-sujet-reset-form", count=3)
         self.assertNotContains(page, "data-collection-view-panel")
 
     def test_account_export_and_reset_include_owned_writing_progress(self):
@@ -728,11 +736,16 @@ class WritingSujetViewTests(TestCase):
             user=self.other,
             sujet=self.single,
         )
+        WrittenSubjectReset.objects.create(user=self.owner, sujet=self.single)
+        WrittenSubjectReset.objects.create(user=self.other, sujet=self.multi)
 
         payload = json.loads(
             self.client.get(reverse("study:export_account")).content
         )
         self.assertEqual(payload["version"], ACCOUNT_EXPORT_VERSION)
+        reset, = payload["written_subject_resets"]
+        self.assertEqual(reset["sujet_slug"], self.single.slug)
+        self.assertEqual(reset["task"], "tache-1")
         self.assertEqual(
             payload["personal_writing_responses"],
             [
@@ -778,6 +791,8 @@ class WritingSujetViewTests(TestCase):
         self.assertFalse(
             WritingSujetCompletion.objects.filter(user=self.owner).exists()
         )
+        self.assertFalse(WrittenSubjectReset.objects.filter(user=self.owner).exists())
+        self.assertTrue(WrittenSubjectReset.objects.filter(user=self.other).exists())
         self.assertTrue(
             PersonalWritingResponse.objects.filter(user=self.other).exists()
         )

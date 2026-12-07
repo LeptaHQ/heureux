@@ -1809,6 +1809,45 @@ class EeTacheThreePageTests(TestCase):
         )
         self.assertContains(response, "par fonction et par thème")
 
+    def test_ee3_subject_reset_keeps_highlights_and_only_counts_new_activity(self):
+        prompt = Prompt.objects.filter(theme__task=self.task, is_canonical=True).select_related(
+            "response", "theme__task__part",
+        ).first()
+        subject = prompt.response
+        url = reverse("study:subject_completion", args=["ee", self.task.slug, subject.pk])
+        detail_url = prompt_detail_url(prompt)
+        overview_url = self._task_url("study:task_detail")
+        WrittenResponseCompletion.objects.create(user=self.user, response=subject)
+        key = f"response:{subject.content_key}"
+        old = Annotation.objects.create(
+            user=self.user, task=self.task, kind=AnnotationKind.HIGHLIGHT,
+            source_key=key, source_path=detail_url, quote="Mon premier passage.",
+            created_at=timezone.now() - timedelta(days=1),
+        )
+        self.assertGreater(self.client.get(overview_url).context["subject_summary"]["progress"].started, 0)
+        reset = self.client.post(url, {"completed": "0", "action": "reset"}, HTTP_X_REQUESTED_WITH="fetch")
+        self.assertEqual(reset.json()["subject"], {"status": "new", "label": "À commencer"})
+        self.assertFalse(reset.json()["highlights_reset"])
+        self.assertFalse(WrittenResponseCompletion.objects.filter(user=self.user, response=subject).exists())
+        old.refresh_from_db()
+        self.assertFalse(old.hidden_on_source)
+        self.assertIsNone(self.client.get(detail_url).context["subject_progress"].started_at)
+        self.assertEqual(self.client.get(overview_url).context["subject_summary"]["progress"].started, 0)
+        directory = self.client.get(self._task_url("study:task_browse"))
+        self.assertContains(directory, f'action="{url}"')
+        self.assertContains(directory, "Remettre à commencer")
+
+        at = timezone.now()
+        for quote, when in (("Un nouveau passage.", at), ("Un autre passage.", at + timedelta(seconds=1))):
+            Annotation.objects.create(
+                user=self.user, task=self.task, kind=AnnotationKind.HIGHLIGHT,
+                source_key=key, source_path=detail_url, quote=quote, created_at=when,
+            )
+        progress = self.client.get(detail_url).context["subject_progress"]
+        self.assertEqual(progress.status, "active")
+        self.assertEqual(progress.started_at, at)
+        self.assertGreater(self.client.get(overview_url).context["subject_summary"]["progress"].started, 0)
+
     def test_removed_vocabulary_directory_and_theme_urls_return_404(self):
         from study.models import Phrase, Theme
 

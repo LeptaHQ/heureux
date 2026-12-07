@@ -7,7 +7,7 @@ from dataclasses import asdict, replace
 from io import StringIO
 from threading import Event
 from unittest import mock
-from urllib.parse import parse_qs, quote, unquote, urlsplit
+from urllib.parse import parse_qs, quote, unquote, urlencode, urlsplit
 
 from django.conf import settings
 from django.contrib.sessions.models import Session
@@ -2638,7 +2638,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                             self.assertTrue(first_row.get_by_role("checkbox").is_visible())
                             self.assertEqual(
                                 first_row.locator(".t1-table__questions").is_visible(),
-                                mode == "cards" or width > 640,
+                                (part, tache) != ("ee", 2) and (mode == "cards" or width > 640),
                             )
                             self.assertTrue(rows.evaluate_all(
                                 """
@@ -2660,7 +2660,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                                     """labels => new Set(labels.map(element =>
                                       Math.round(element.getBoundingClientRect().top))).size"""
                                 ), 1)
-                            self.assertTrue(first_row.locator(
+                            self.assertTrue(first_row.get_by_role("checkbox").locator("..").locator(
                                 "input[name='csrfmiddlewaretoken']"
                             ).input_value())
                             if source:
@@ -2979,6 +2979,58 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(results.locator("tbody tr")).to_have_count(3)
         expect(results.locator("th[scope='rowgroup']")).to_have_count(0)
         self.assert_no_horizontal_overflow()
+
+    def test_ee2_directory_reset_updates_cards_table_and_shared_progress(self):
+        task = self._import_ee_writing_content()[2]
+        sujet = task.writing_sujets.get(slug="avril-combinaison-4")
+        PersonalWritingResponse.objects.create(user=self.user, sujet=sujet, body="Mon texte à garder.")
+        SubjectRetry.objects.create(user=self.user, sujet=sujet)
+        browse_url = self.live_server_url + reverse("study:task_browse", args=["ee", task.slug])
+        filters = {"theme": sujet.category, "deduplicate": "0"}
+        self.page.goto(browse_url + "?" + urlencode(filters))
+        rows = self.page.locator(f'[data-writing-sujet-progress-row="{sujet.pk}"]')
+        reset = rows.last.get_by_role("button", name=re.compile("^Remettre ce sujet à commencer :"))
+        status = rows.locator(".progress-status")
+        self.assertGreater(rows.count(), 1)
+
+        for width in (320, 1183):
+            self.page.set_viewport_size({"width": width, "height": 844})
+            for mode in ("Cartes", "Tableau"):
+                with self.subTest(width=width, mode=mode):
+                    self.page.get_by_role("button", name=mode, exact=True).click()
+                    expect(self.page.get_by_role("columnheader", name="Versions")).to_have_count(0)
+                    expect(rows.locator(".t1-table__versions")).to_have_count(0)
+                    expect(reset).to_be_visible()
+                    self.assertTrue(rows.last.locator(".t1-table__progress-cell").evaluate(
+                        """cell => {
+                          const bounds = cell.getBoundingClientRect();
+                          return [...cell.querySelectorAll("button")].every(button => {
+                            const box = button.getBoundingClientRect();
+                            return box.left >= bounds.left - 1 && box.right <= bounds.right + 1;
+                          });
+                        }"""
+                    ))
+                    self.assert_no_horizontal_overflow()
+
+        self.page.get_by_role("button", name="Cartes", exact=True).click()
+        expect(status.first).to_have_text("En cours")
+        self.click_subject_marker(reset)
+        expect(status).to_have_text(["À commencer"] * rows.count())
+        expect(rows.locator('[data-subject-retry-key] button[aria-pressed="true"]')).to_have_count(rows.count())
+
+        self.page.get_by_role("button", name="Tableau", exact=True).click()
+        self.click_subject_marker(rows.first.get_by_role("checkbox"))
+        completed_count = rows.count()
+        fraction = self.page.locator("[data-collection-progress-value]")
+        expect(fraction).to_have_text(f"{completed_count}/138")
+        self.page.goto(browse_url + "?" + urlencode({**filters, "etat": "done"}))
+        expect(rows).to_have_count(completed_count)
+        reset.press("Enter")
+        expect(rows).to_have_count(0)
+        expect(fraction).to_have_text("0/138")
+        expect(self.page.locator("[data-subject-directory-search] input[type=search]")).to_be_focused()
+        self.page.reload()
+        expect(self.page.get_by_text("Aucun sujet ne correspond à ces filtres.")).to_be_visible()
 
     def test_ee2_formulations_match_the_subject_directory_layout(self):
         self._import_ee_writing_content()
@@ -4128,7 +4180,10 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                         .get_by_text("publications liées")
                     ).to_have_count(0)
                     self.assertRegex(row.locator(".t1-table__subject-date").inner_text(), r"\b\d{4}\b")
-                    self.assertRegex(row.locator(".t1-table__versions").inner_text(), r"\d+")
+                    if tache == 1:
+                        self.assertRegex(row.locator(".t1-table__versions").inner_text(), r"\d+")
+                    else:
+                        expect(row.locator(".t1-table__versions")).to_have_count(0)
                     expect(row.locator(".progress-status")).to_have_text("En cours")
                     expect(row).to_have_css("border-left-width", "0px")
                     expect(row).to_have_css("box-shadow", "none")

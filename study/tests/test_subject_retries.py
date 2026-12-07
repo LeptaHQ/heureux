@@ -427,7 +427,7 @@ class SubjectRetryCatalogueTests(TestCase):
                 self.assertEqual(sum('FROM "study_subjectretry"' in q["sql"] for q in queries), 1)
                 rows = saved.context["directory_selection"]["rows"]
                 self.assertEqual([r["progress_sujet"].pk for r in rows], [canonical.pk])
-                self.assertContains(saved, '<th scope="col">Versions</th>')
+                self.assertContains(saved, '<th scope="col">Versions</th>', count=int(tache == 1))
                 publications = self.client.get(directory_url, {"etat": "retry", "deduplicate": "0"})
                 self.assertEqual(len(publications.context["directory_selection"]["rows"]), len(group.members))
                 alias_url = reverse("study:writing_sujet_detail", args=["ee", task.slug, alias.pk])

@@ -1081,7 +1081,10 @@ class EeWritingPageTests(TestCase):
                 self.assertContains(subjects, "data-subject-collection-row", count=publications)
                 self.assertContains(subjects, "data-writing-sujet-progress-row=", count=publications)
                 self.assertContains(subjects, "data-writing-sujet-completion-form", count=publications)
+                self.assertContains(subjects, "data-writing-sujet-reset-form", count=publications)
                 self.assertContains(subjects, "data-subject-retry-key=", count=publications)
+                self.assertContains(subjects, 'class="t1-table__versions-col">Versions', count=themes if tache == 1 else 0)
+                self.assertContains(subjects, 'class="t1-table__versions t1-table__questions"', count=publications if tache == 1 else 0)
                 self.assertNotContains(subjects, 'data-prompt-copy-source="ee-writing-prompts"')
                 self.assertNotContains(subjects, "data-collection-view-panel")
                 self.assertContains(subjects, "data-subject-directory-search")
@@ -1124,6 +1127,8 @@ class EeWritingPageTests(TestCase):
                     page = self.client.get(browse_url, filters)
                     rows = page.context["directory_selection"]["rows"]
                     self.assertContains(page, "data-t1-table-subject", count=count)
+                    self.assertContains(page, "data-writing-sujet-reset-form", count=count)
+                    self.assertNotContains(page, "t1-table__questions")
                     self.assertNotContains(page, 'scope="rowgroup"')
                     filtered_picker = self.client.get(picker_url, filters, HTTP_X_REQUESTED_WITH="fetch")
                     self.assertNotContains(filtered_picker, 'scope="rowgroup"')
@@ -1192,6 +1197,69 @@ class EeWritingPageTests(TestCase):
         self.assertEqual(attempt.snapshot, snapshot)
         self.assertEqual(attempt.sujet_id, alias.pk)
         self.assertEqual(attempt.body, draft)
+
+    def test_ee2_reset_from_an_alias_keeps_saved_work_and_resets_canonical_progress(self):
+        task = self.tasks[2]
+        canonical = task.writing_sujets.get(slug="avril-combinaison-4")
+        alias = task.writing_sujets.get(slug="aout-combinaison-13")
+        other = factories.make_user("ee2-reset-other")
+        WritingSujetCompletion.objects.create(user=other, sujet=canonical)
+        WritingSujetCompletion.objects.create(user=self.user, sujet=canonical)
+        personal = PersonalWritingResponse.objects.create(
+            user=self.user, sujet=canonical, body="Ma réponse à conserver.",
+        )
+        edit = WritingResponseOverride.objects.create(
+            user=self.user, sujet=canonical, version_key=model_version_keys(canonical.model_versions)[0],
+            body="Mon autre version.",
+        )
+        highlight = Annotation.objects.create(
+            user=self.user, task=task, kind=AnnotationKind.HIGHLIGHT,
+            source_key=f"writing-sujet:{canonical.pk}:personal", quote="Ma réponse",
+        )
+        retry = SubjectRetry.objects.create(user=self.user, sujet=canonical)
+        self.client.post(reverse("study:ee2_simulation_start"), {"sujet_id": alias.pk})
+        draft = "Mon brouillon de simulation."
+        WritingSimulationAttempt.objects.filter(user=self.user, sujet=alias).update(body=draft)
+
+        url = reverse("study:writing_sujet_completion", args=["ee", task.slug, alias.pk])
+        for invalid in ({"completed": "1", "action": "reset"}, {"completed": "0", "action": "unknown"}):
+            self.assertEqual(self.client.post(url, invalid, HTTP_X_REQUESTED_WITH="fetch").status_code, 400)
+        reset = self.client.post(url, {"completed": "0", "action": "reset"}, HTTP_X_REQUESTED_WITH="fetch")
+        self.assertEqual(reset.json(), {
+            "sujet_id": canonical.pk, "completed": False,
+            "sujet": {"status": "new", "label": "À commencer"},
+        })
+        self.assertFalse(WritingSujetCompletion.objects.filter(user=self.user, sujet=canonical).exists())
+        self.assertTrue(WritingSujetCompletion.objects.filter(user=other, sujet=canonical).exists())
+        self.assertTrue(WritingResponseOverride.objects.filter(pk=edit.pk, body=edit.body).exists())
+        self.assertTrue(Annotation.objects.filter(pk=highlight.pk, hidden_on_source=False).exists())
+        self.assertTrue(SubjectRetry.objects.filter(pk=retry.pk).exists())
+        self.assertEqual(WritingSimulationAttempt.objects.get(user=self.user, sujet=alias).body, draft)
+
+        directory = reverse("study:task_browse", args=["ee", task.slug])
+        page = self.client.get(directory, {"etat": "new", "deduplicate": "0", "tri": "az"})
+        self.assertNotContains(page, "t1-table__questions")
+        self.assertNotContains(page, "<th scope=\"col\">Versions</th>")
+        rows = [row for row in page.context["directory_selection"]["rows"] if row["progress_sujet"] == canonical]
+        self.assertTrue({canonical.pk, alias.pk} <= {row["sujet"].pk for row in rows})
+        overview = self.client.get(reverse("study:task_detail", args=["ee", task.slug]))
+        self.assertEqual(overview.context["subject_progress"].started, 0)
+        detail_url = reverse("study:writing_sujet_detail", args=["ee", task.slug, alias.pk])
+        detail = self.client.get(detail_url)
+        self.assertEqual(detail.context["writing_progress"].status, "new")
+        self.assertIsNone(detail.context["writing_started_at"])
+        self.assertContains(detail, personal.body)
+
+        personal.body = "Ma reprise du sujet."
+        personal.save()
+        detail = self.client.get(detail_url)
+        self.assertEqual(detail.context["writing_progress"].status, "active")
+        self.assertEqual(detail.context["writing_started_at"], personal.updated_at)
+        overview = self.client.get(reverse("study:task_detail", args=["ee", task.slug]))
+        self.assertEqual(overview.context["subject_progress"].started, len(rows))
+        fallback_url = reverse("study:task_browse", args=["ee", task.slug], query={"theme": canonical.category})
+        reset = self.client.post(url, {"completed": "0", "action": "reset", "next": fallback_url})
+        self.assertRedirects(reset, fallback_url, fetch_redirect_response=False)
 
     def test_ee2_studies_theme_is_openable_searchable_and_available_in_simulation(self):
         sujet = self.tasks[2].writing_sujets.get(slug="janvier-combinaison-2")
@@ -1525,10 +1593,11 @@ class EeWritingPageTests(TestCase):
                     row for row in rows if row["progress_sujet"].pk == canonical.pk
                 )
                 self.assertEqual(representative["progress"].status, "active")
-                self.assertEqual(
-                    representative["version_count"],
-                    selected["version_count"] or 1,
-                )
+                if tache == 1:
+                    self.assertEqual(
+                        representative["version_count"],
+                        selected["version_count"] or 1,
+                    )
                 self.assertEqual(representative["source"], selected["source"])
                 self.assertNotContains(page, "publications liées")
                 self.assertNotContains(page, "Personnalisé")
@@ -2129,10 +2198,11 @@ class EeWritingPageTests(TestCase):
                     with self.subTest(tache=tache, member=member):
                         row = rows[member]
                         self.assertEqual(row["progress_sujet"], canonical)
-                        self.assertEqual(
-                            row["version_count"],
-                            len(canonical.model_versions) or int(index % 3 == 1),
-                        )
+                        if tache == 1:
+                            self.assertEqual(
+                                row["version_count"],
+                                len(canonical.model_versions) or int(index % 3 == 1),
+                            )
                         self.assertEqual(row["equivalent_count"], len(group.members) - 1)
                         self.assertEqual(
                             row["progress"].status,

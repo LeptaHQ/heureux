@@ -77,7 +77,9 @@
     const remove = filter === "retry" ? retry === false :
       filter && status && status !== filter;
     const families = new Set(), themes = new Set(), tables = new Set();
-    const selector = focus?.hasAttribute("aria-checked") ? '[role="checkbox"]' : "[data-subject-retry-key] button";
+    const resetForm = "[data-subject-reset-form], [data-writing-sujet-reset-form]";
+    const selector = focus?.closest(resetForm) ? `:is(${resetForm}) button` :
+      focus?.hasAttribute("aria-checked") ? '[role="checkbox"]' : "[data-subject-retry-key] button";
     let nextFocus;
     if (remove && focus && rows.some(row => row.contains(focus))) {
       const all = rowsIn(collection), index = all.indexOf(focus.closest("tr"));

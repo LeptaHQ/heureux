@@ -16542,6 +16542,7 @@ html[data-collection-view-mode="table"]
 }
 .t1-table__questions-column { width: 7.5rem; }
 .t1-table__status-column { width: 11.5rem; }
+.subject-collection__table--with-reset .t1-table__status-column { width: 14rem; }
 .t1-table-shell {
   overflow-x: auto;
   border: 1px solid var(--border);
@@ -16662,6 +16663,9 @@ html[data-collection-view-mode="table"]
   }
   .sortable-subject-directory .t1-table__status-column {
     width: 5rem;
+  }
+  .sortable-subject-directory .subject-collection__table--with-reset .t1-table__status-column {
+    width: 7.5rem;
   }
   .sortable-subject-directory .t1-table th:nth-child(3) {
     font-size: 0;
@@ -17043,6 +17047,9 @@ html:not([data-collection-view-mode="table"]) .subject-collection-row {
   padding: 0.85rem 1rem;
   border-bottom: 1px solid var(--border);
 }
+html:not([data-collection-view-mode="table"]) .subject-collection__table--response-only.subject-collection__table--with-reset .subject-collection-row {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
 html:not([data-collection-view-mode="table"]) .subject-collection-row:last-child {
   border-bottom: 0;
 }
@@ -17078,6 +17085,9 @@ html:not([data-collection-view-mode="table"]) .subject-subheading th {
     padding: 0.8rem;
   }
   html:not([data-collection-view-mode="table"]) .subject-collection .t1-table__subject {
+    grid-column: 1 / -1;
+  }
+  html:not([data-collection-view-mode="table"]) .subject-collection__table--response-only.subject-collection__table--with-reset .t1-table__progress-cell {
     grid-column: 1 / -1;
   }
   html:not([data-collection-view-mode="table"]) .subject-collection .t1-table__questions {

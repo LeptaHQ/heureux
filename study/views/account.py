@@ -68,6 +68,7 @@ from ..models import (
     WritingSimulationAttempt,
     WritingSujetCompletion,
     WrittenResponseCompletion,
+    WrittenSubjectReset,
 )
 
 from .review import (
@@ -77,7 +78,7 @@ from .review import (
 from study.learning.practice import lock_course_user, public_snapshot
 from study.simulation.oral_jobs import lock_simulations
 
-ACCOUNT_EXPORT_VERSION = 16
+ACCOUNT_EXPORT_VERSION = 17
 
 
 def _auth_redirect(request):
@@ -375,6 +376,7 @@ def reset_progress(request):
         ComprehensionQuestionStudy.objects.filter(user=request.user).delete()
         WritingSujetCompletion.objects.filter(user=request.user).delete()
         WrittenResponseCompletion.objects.filter(user=request.user).delete()
+        WrittenSubjectReset.objects.filter(user=request.user).delete()
         LearningLessonProgress.objects.filter(user=request.user).delete()
         CourseAttempt.objects.filter(user=request.user).delete()
         CourseProduction.objects.filter(user=request.user).delete()
@@ -791,6 +793,12 @@ def export_account(request):
             WrittenResponseCompletion.objects.filter(user=request.user)
             .order_by("completed_at", "pk")
             .values("completed_at", response_key=F("response__content_key"))
+        ),
+        "written_subject_resets": list(
+            request.user.written_subject_resets.order_by("reset_at", "pk").values(
+                "reset_at", response_key=F("response__content_key"), sujet_slug=F("sujet__slug"),
+                task=Coalesce("sujet__task__slug", "response__theme__task__slug"),
+            )
         ),
         "subject_retries": [
             {"response_key": response_key, "sujet": sujet, "formulation_key": formulation_key,

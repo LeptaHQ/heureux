@@ -26,7 +26,7 @@
 
   function setupCompletion(config) {
     var prefix = "data-" + config.prefix;
-    var formSelector = "[" + prefix + "-completion-form]";
+    var formSelector = ":is([" + prefix + "-completion-form], [" + prefix + "-reset-form])";
     if (!document.querySelector(formSelector)) return;
 
     function matchingForms(id) {

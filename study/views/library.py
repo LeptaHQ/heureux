@@ -66,6 +66,7 @@ from ..models import (
     WritingSujetCompletion,
     WritingResponseOverride,
     WrittenResponseCompletion,
+    WrittenSubjectReset,
 )
 from study.navigation import routing
 from study.notes.anchors import (
@@ -861,7 +862,7 @@ def _ee_writing_subject_context(
     canonical_ids = {
         sujet.pk for sujet in canonical_by_slug.values()
     }
-    overrides = overrides_by_sujet(user, canonical_ids, metadata_only=True)
+    overrides = overrides_by_sujet(user, canonical_ids, metadata_only=True) if tache == 1 else {}
     progress_by_canonical = writing_sujet_progress_by_id(
         user,
         canonical_ids,
@@ -888,32 +889,32 @@ def _ee_writing_subject_context(
             progress = progress_by_canonical[canonical.pk]
             category_progress.append(progress)
             all_progress.append(progress)
-            models = source_models_by_canonical_slug[canonical.slug]
-            model_overrides = overrides.get(canonical.pk, {})
-            model_version_count = active_model_version_count(models, model_overrides)
-            rows.append(
-                {
-                    "sujet": sujet,
-                    "progress_sujet": canonical,
-                    "prompt": source.prompt,
-                    "source": source,
-                    "version_count": (
+            row = {
+                "sujet": sujet,
+                "progress_sujet": canonical,
+                "prompt": source.prompt,
+                "source": source,
+                "is_personalized": progress.is_personalized,
+                "explicitly_completed": progress.explicitly_completed,
+                "progress": progress,
+                "is_alias": sujet.pk != canonical.pk,
+                "equivalent_count": equivalent_count_by_id[canonical.pk] - 1,
+            }
+            if tache == 1:
+                models = source_models_by_canonical_slug[canonical.slug]
+                model_overrides = overrides.get(canonical.pk, {})
+                model_version_count = active_model_version_count(models, model_overrides)
+                row.update(
+                    version_count=(
                         model_version_count + int(progress.is_personalized)
                         - int(replaced_model_key(
                             models, model_overrides,
                             has_personal=progress.is_personalized,
                         ) is not None)
                     ),
-                    "has_model_response": bool(model_version_count),
-                    "is_personalized": progress.is_personalized,
-                    "explicitly_completed": progress.explicitly_completed,
-                    "progress": progress,
-                    "is_alias": sujet.pk != canonical.pk,
-                    "equivalent_count": (
-                        equivalent_count_by_id[canonical.pk] - 1
-                    ),
-                }
-            )
+                    has_model_response=bool(model_version_count),
+                )
+            rows.append(row)
         if deduplicate and not rows:
             continue
         category_summary = progress_summary(
@@ -1652,7 +1653,8 @@ def browse(request, part_slug=None, task_slug=None):
                 ("Exercices distincts", writing_context["distinct_count"]),
                 ("Réponses", writing_context["response_count"]),
             ),
-            progress=writing_context["subject_progress"], secondary_label="Versions",
+            progress=writing_context["subject_progress"],
+            secondary_label="Versions" if writing_tache == 1 else "",
         )
     if task_key == content_module.EE_TACHE_THREE_TASK and _has_ee_tache_three_content(task):
         subject_context = _ee_tache_three_subject_context(
@@ -3241,6 +3243,20 @@ def subject_retry(request, part_slug, task_slug, target_type, target_id):
     return redirect(fallback_url)
 
 
+def _invalid_subject_progress(request):
+    message = "État de progression invalide."
+    if request.headers.get("X-Requested-With") == "fetch":
+        return JsonResponse({"error": message}, status=400)
+    return HttpResponseBadRequest(message)
+
+
+def _subject_reset_redirect(request, task):
+    next_url = request.POST.get("next", "")
+    if next_url.startswith("/") and url_has_allowed_host_and_scheme(next_url, allowed_hosts=set()):
+        return redirect(next_url)
+    return redirect("study:task_browse", part_slug=task.part.slug, task_slug=task.slug)
+
+
 @require_POST
 @transaction.atomic
 def subject_completion(request, part_slug, task_slug, response_id):
@@ -3254,16 +3270,13 @@ def subject_completion(request, part_slug, task_slug, response_id):
         or action not in {"", "reset"}
         or (reset_status and (
             completed != "0" or (task.part.slug, task.slug) not in {
-                ("eo", "tache-2"), ("eo", "tache-3"),
+                content_module.QUESTION_BANK_TASK,
+                content_module.EO_TACHE_THREE_TASK,
+                content_module.EE_TACHE_THREE_TASK,
             }
         ))
     ):
-        if request.headers.get("X-Requested-With") == "fetch":
-            return JsonResponse(
-                {"error": "État de progression invalide."},
-                status=400,
-            )
-        return HttpResponseBadRequest("État de progression invalide.")
+        return _invalid_subject_progress(request)
 
     completed_at = timezone.now() if completed == "1" else None
     hidden_highlight_ids = []
@@ -3274,6 +3287,10 @@ def subject_completion(request, part_slug, task_slug, response_id):
                 **target, defaults={"completed_at": completed_at},
             )
         else:
+            if reset_status:
+                WrittenSubjectReset.objects.update_or_create(
+                    **target, defaults={"reset_at": timezone.now()},
+                )
             WrittenResponseCompletion.objects.filter(**target).delete()
     else:
         card, _created = Card.objects.get_or_create(
@@ -3299,7 +3316,7 @@ def subject_completion(request, part_slug, task_slug, response_id):
         return JsonResponse(
             {
                 "response_id": route_prompt.response_id,
-                "highlights_reset": reset_status,
+                "highlights_reset": reset_status and part_slug == "eo",
                 "hidden_highlight_ids": hidden_highlight_ids,
                 "completed": progress.explicitly_completed,
                 "subject": {
@@ -3309,6 +3326,8 @@ def subject_completion(request, part_slug, task_slug, response_id):
             }
         )
 
+    if reset_status and part_slug == "ee":
+        return _subject_reset_redirect(request, task)
     return redirect(prompt_detail_url(route_prompt))
 
 
@@ -4188,6 +4207,7 @@ def writing_sujet_detail(request, part_slug, task_slug, sujet_id):
 
 
 @require_POST
+@transaction.atomic
 def writing_sujet_completion(request, part_slug, task_slug, sujet_id):
     task, sujet, tache = _route_writing_sujet(
         request,
@@ -4197,13 +4217,12 @@ def writing_sujet_completion(request, part_slug, task_slug, sujet_id):
     )
     canonical = _canonical_writing_sujet(task, sujet, tache)
     completed = request.POST.get("completed")
-    if completed not in {"0", "1"}:
-        if request.headers.get("X-Requested-With") == "fetch":
-            return JsonResponse(
-                {"error": "État de progression invalide."},
-                status=400,
-            )
-        return HttpResponseBadRequest("État de progression invalide.")
+    action = request.POST.get("action", "")
+    if (
+        completed not in {"0", "1"} or action not in {"", "reset"}
+        or (action == "reset" and completed != "0")
+    ):
+        return _invalid_subject_progress(request)
 
     completion = WritingSujetCompletion.objects.filter(
         user=request.user,
@@ -4216,6 +4235,11 @@ def writing_sujet_completion(request, part_slug, task_slug, sujet_id):
         )
         explicitly_completed = True
     else:
+        if action == "reset":
+            WrittenSubjectReset.objects.update_or_create(
+                user=request.user, sujet=canonical,
+                defaults={"reset_at": timezone.now()},
+            )
         completion.delete()
         explicitly_completed = False
 
@@ -4236,6 +4260,8 @@ def writing_sujet_completion(request, part_slug, task_slug, sujet_id):
             }
         )
 
+    if action == "reset":
+        return _subject_reset_redirect(request, task)
     return redirect(
         reverse(
             "study:writing_sujet_detail",

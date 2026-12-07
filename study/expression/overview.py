@@ -111,8 +111,8 @@ def _subject_source(user, task_ids, weights, highlights):
                COALESCE(SUM(u.weight),0),
                COALESCE(SUM(CASE
                    WHEN COALESCE(w.completed_at,c.subject_completed_at) IS NOT NULL THEN u.weight
-                   WHEN c.subject_status_reset_at IS NOT NULL
-                       THEN CASE WHEN h.at > c.subject_status_reset_at THEN u.weight ELSE 0 END
+                   WHEN COALESCE(r.reset_at,c.subject_status_reset_at) IS NOT NULL
+                       THEN CASE WHEN h.at > COALESCE(r.reset_at,c.subject_status_reset_at) THEN u.weight ELSE 0 END
                    WHEN h.response_id IS NOT NULL
                         OR c.response_practice_started_at IS NOT NULL
                         OR c.state <> %s OR v.response_id IS NOT NULL THEN u.weight
@@ -123,29 +123,33 @@ def _subject_source(user, task_ids, weights, highlights):
         LEFT JOIN study_card c ON c.response_id=u.response_id AND c.user_id=%s AND c.card_type=%s
             AND c.response_id NOT IN ({written_sql})
         LEFT JOIN study_writtenresponsecompletion w ON w.response_id=u.response_id AND w.user_id=%s
+        LEFT JOIN study_writtensubjectreset r ON r.response_id=u.response_id AND r.user_id=%s
         LEFT JOIN marks h ON h.response_id=u.response_id
         LEFT JOIN vocabulary v ON v.response_id=u.response_id
         GROUP BY t.task_id
     """, (
         *unit_params, *mark_params, *vocabulary_params, *task_params,
-        str(CardState.NEW), user.pk, str(CardType.SPINE), *written_params, user.pk,
+        str(CardState.NEW), user.pk, str(CardType.SPINE), *written_params, user.pk, user.pk,
     )
 
 
 def _writing_source(user, task, highlighted, occurrence_weights):
     activity = PersonalWritingResponse.objects.filter(
         user=user, sujet__task=task,
-    ).order_by().annotate(_started=Value(1), _done=Value(0)).values_list("sujet_id", "_started", "_done")
+    ).order_by().annotate(_done=Value(0)).values_list("sujet_id", "updated_at", "_done")
     edits = WritingResponseOverride.objects.filter(
         user=user, sujet__task=task,
     ).exclude(body="").order_by().annotate(
-        _started=Value(1), _done=Value(0),
-    ).values_list("sujet_id", "_started", "_done")
+        _done=Value(0),
+    ).values_list("sujet_id", "updated_at", "_done")
     completions = WritingSujetCompletion.objects.filter(
         user=user, sujet__task=task,
-    ).order_by().annotate(_started=Value(1), _done=Value(1)).values_list("sujet_id", "_started", "_done")
+    ).order_by().annotate(_done=Value(1)).values_list("sujet_id", "completed_at", "_done")
     activity_sql, activity_params = activity.union(edits, completions, all=True).query.sql_with_params()
-    marks, mark_params = _values(((pk, 1, 0) for pk in highlighted), ("bigint", "integer", "integer"))
+    marks, mark_params = _values(
+        ((pk, connection.ops.adapt_datetimefield_value(at), 0) for pk, at in highlighted.items()),
+        ("bigint", "timestamp", "integer"),
+    )
     units, catalogue_params = _values(
         ((task.pk, sujet, weight) for sujet, weight in occurrence_weights.items()),
         ("bigint", "bigint", "bigint"),
@@ -153,17 +157,21 @@ def _writing_source(user, task, highlighted, occurrence_weights):
     catalogue_sql = f"""units(task_id,sujet_id,weight) AS ({units}),
         counts AS (SELECT task_id,SUM(weight) AS total FROM units GROUP BY task_id)"""
     return f"""
-        WITH {catalogue_sql}, flags(sujet_id,started,completed) AS (
+        WITH {catalogue_sql}, flags(sujet_id,at,completed) AS (
             {activity_sql} UNION ALL SELECT * FROM ({marks}) highlighted
         ), activity AS (
-            SELECT sujet_id,MAX(started) AS started,MAX(completed) AS completed
-            FROM flags GROUP BY sujet_id
+            SELECT f.sujet_id,
+                   MAX(CASE WHEN f.completed=1 OR r.reset_at IS NULL OR f.at>r.reset_at THEN 1 ELSE 0 END) AS started,
+                   MAX(f.completed) AS completed
+            FROM flags f
+            LEFT JOIN study_writtensubjectreset r ON r.sujet_id=f.sujet_id AND r.user_id=%s
+            GROUP BY f.sujet_id
         )
         SELECT u.task_id,MAX(n.total),SUM(u.weight),
                SUM(u.weight*COALESCE(a.started,0)),SUM(u.weight*COALESCE(a.completed,0)),0
         FROM units u LEFT JOIN activity a ON a.sujet_id=u.sujet_id
         JOIN counts n ON n.task_id=u.task_id GROUP BY u.task_id
-    """, (*catalogue_params, *activity_params, *mark_params)
+    """, (*catalogue_params, *activity_params, *mark_params, user.pk)
 
 
 def writing_occurrence_progress(user, task, weights):
@@ -174,11 +182,11 @@ def writing_occurrence_progress(user, task, weights):
         Q(task=task) | Q(task__isnull=True),
         user=user, kind=AnnotationKind.HIGHLIGHT,
         source_key__startswith="writing-sujet:",
-    ).order_by().values_list("source_key", flat=True).distinct()
-    highlighted = {
-        pk for key in marks
-        if (pk := writing_sujet_id_from_source_key(key)) in weights
-    }
+    ).order_by().values("source_key").annotate(latest=Max("created_at")).values_list("source_key", "latest")
+    highlighted = {}
+    for key, at in marks:
+        if (pk := writing_sujet_id_from_source_key(key)) in weights:
+            highlighted[pk] = max(highlighted.get(pk, at), at)
     sql, params = _writing_source(user, task, highlighted, weights)
     with connection.cursor() as cursor:
         cursor.execute(sql, params)

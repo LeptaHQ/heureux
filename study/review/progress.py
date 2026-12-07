@@ -50,6 +50,7 @@ from study.models import (
     Response,
     WritingSujetCompletion,
     WrittenResponseCompletion,
+    WrittenSubjectReset,
 )
 from study.catalogue.retirement import retired_task_filter, retired_vocabulary, written_response_ids
 
@@ -157,34 +158,56 @@ def writing_sujet_progress_by_id(
     if not ids:
         return {}
 
+    completion = WritingSujetCompletion.objects.filter(
+        user=user, sujet_id__in=ids,
+    ).order_by().annotate(is_completion=Value(True)).values_list(
+        "sujet_id", "is_completion", "completed_at",
+    )
+    resets = WrittenSubjectReset.objects.filter(
+        user=user, sujet_id__in=ids,
+    ).order_by().annotate(is_completion=Value(False)).values_list(
+        "sujet_id", "is_completion", "reset_at",
+    )
+    completed_ids, reset_by_id = set(), {}
+    for sujet_id, is_completion, at in completion.union(resets, all=True):
+        if is_completion:
+            completed_ids.add(sujet_id)
+        else:
+            reset_by_id[sujet_id] = at
+
+    active_ids, started_at = set(), {}
+
+    def record_activity(sujet_id, first_at, latest_at):
+        reset_at = reset_by_id.get(sujet_id)
+        if reset_at is not None:
+            if latest_at <= reset_at:
+                return
+            if first_at <= reset_at:
+                first_at = latest_at
+        active_ids.add(sujet_id)
+        if with_started_at:
+            started_at[sujet_id] = min(started_at.get(sujet_id, first_at), first_at)
+
     personal = PersonalWritingResponse.objects.filter(
         user=user, sujet_id__in=ids,
-    ).order_by().annotate(is_main=Value(True))
+    ).order_by().annotate(
+        is_main=Value(True), first_at=F("created_at"), latest_at=F("updated_at"),
+    )
     edits = WritingResponseOverride.objects.filter(
         user=user, sujet_id__in=ids,
-    ).exclude(body="").order_by().annotate(is_main=Value(False))
-    activity_fields = ["sujet_id", "is_main"]
-    if with_started_at:
-        personal = personal.annotate(activity_at=F("created_at"))
-        edits = edits.annotate(activity_at=F("updated_at"))
-        activity_fields.append("activity_at")
-    activity = list(
-        personal.values_list(*activity_fields).union(
-            edits.values_list(*activity_fields),
-        ),
+    ).exclude(body="").order_by().annotate(
+        is_main=Value(False), first_at=F("updated_at"), latest_at=F("updated_at"),
     )
-    personalized_ids = {row[0] for row in activity if row[1]}
-    edited_ids = {row[0] for row in activity if not row[1]}
-    started_at = {}
-    if with_started_at:
-        for sujet_id, _is_main, at in activity:
-            started_at[sujet_id] = min(started_at.get(sujet_id, at), at)
-    completed_ids = set(
-        WritingSujetCompletion.objects.filter(
-            user=user,
-            sujet_id__in=ids,
-        ).values_list("sujet_id", flat=True)
+    activity_fields = ("sujet_id", "is_main", "first_at", "latest_at")
+    activity = personal.values_list(*activity_fields).union(
+        edits.values_list(*activity_fields), all=True,
     )
+    personalized_ids = set()
+    for sujet_id, is_main, first_at, latest_at in activity:
+        if is_main:
+            personalized_ids.add(sujet_id)
+        record_activity(sujet_id, first_at, latest_at)
+
     highlighted_ids = set()
     highlights = Annotation.objects.filter(
         user=user,
@@ -195,15 +218,11 @@ def writing_sujet_progress_by_id(
         highlights = highlights.filter(
             Q(task_id=task_id) | Q(task_id__isnull=True)
         )
-    highlight_fields = ["source_key", "created_at"] if with_started_at else ["source_key"]
-    for row in highlights.values_list(*highlight_fields):
-        source_key = row[0]
+    for source_key, at in highlights.values_list("source_key", "created_at"):
         sujet_id = writing_sujet_id_from_source_key(source_key)
         if sujet_id in ids:
             highlighted_ids.add(sujet_id)
-            if with_started_at:
-                at = row[1]
-                started_at[sujet_id] = min(started_at.get(sujet_id, at), at)
+            record_activity(sujet_id, at, at)
 
     results = {}
     for sujet_id in ids:
@@ -213,7 +232,7 @@ def writing_sujet_progress_by_id(
         if explicitly_completed:
             status = "done"
             label = "Terminé"
-        elif is_personalized or has_highlight or sujet_id in edited_ids:
+        elif sujet_id in active_ids:
             status = "active"
             label = "En cours"
         else:
@@ -232,28 +251,10 @@ def writing_sujet_progress_by_id(
 
 def writing_sujet_started_at(user, sujet_id, *, task_id=None):
     """When an EE Tâche 1/2 sujet first moved to "En cours"."""
-    candidates = [
-        PersonalWritingResponse.objects.filter(
-            user=user, sujet_id=sujet_id,
-        ).aggregate(first=Min("created_at"))["first"],
-        WritingResponseOverride.objects.filter(
-            user=user, sujet_id=sujet_id,
-        ).exclude(body="").aggregate(first=Min("updated_at"))["first"],
-    ]
-    highlights = Annotation.objects.filter(
-        user=user,
-        kind=AnnotationKind.HIGHLIGHT,
-        source_key__startswith=WRITING_SUJET_SOURCE_PREFIX,
-    )
-    if task_id is not None:
-        highlights = highlights.filter(Q(task_id=task_id) | Q(task_id__isnull=True))
-    candidates.extend(
-        created_at
-        for source_key, created_at in highlights.values_list("source_key", "created_at")
-        if writing_sujet_id_from_source_key(source_key) == sujet_id
-    )
-    candidates = [value for value in candidates if value]
-    return min(candidates) if candidates else None
+    progress = writing_sujet_progress_by_id(
+        user, [sujet_id], task_id=task_id, with_started_at=True,
+    ).get(sujet_id)
+    return progress.started_at if progress else None
 
 
 def combine_progress(
@@ -822,24 +823,35 @@ def subject_progress_by_response(
         response_id__in=response_ids,
         response__is_active=True,
     ).exclude(response_id__in=written_response_ids()).order_by().values(*activity_fields)
+    empty_date = Value(None, output_field=DateTimeField())
     written = WrittenResponseCompletion.objects.filter(
         user=user, response_id__in=response_ids, response__is_active=True,
     ).order_by().annotate(
-        response_practice_started_at=Value(None, output_field=DateTimeField()),
+        response_practice_started_at=empty_date,
         subject_completed_at=F("completed_at"),
-        subject_status_reset_at=Value(None, output_field=DateTimeField()),
-        subject_started_at=Value(None, output_field=DateTimeField()),
+        subject_status_reset_at=empty_date,
+        subject_started_at=empty_date,
         state=Value(CardState.NEW),
     ).values(*activity_fields)
-    for card in response_cards.union(written, all=True):
+    written_resets = WrittenSubjectReset.objects.filter(
+        user=user, response_id__in=response_ids,
+    ).order_by().annotate(
+        response_practice_started_at=empty_date,
+        subject_completed_at=empty_date,
+        subject_status_reset_at=F("reset_at"),
+        subject_started_at=empty_date,
+        state=Value(CardState.NEW),
+    ).values(*activity_fields)
+    for card in response_cards.union(written, written_resets, all=True):
         values = progress[card["response_id"]]
-        values["status_reset_at"] = card["subject_status_reset_at"]
-        values["_practice_started_at"] = card["response_practice_started_at"]
-        values["_restarted_at"] = card["subject_started_at"]
-        values["explicitly_completed"] = (
-            card["subject_completed_at"] is not None
-        )
-        values["response_practice_started"] = (
+        if card["subject_status_reset_at"] is not None:
+            values["status_reset_at"] = card["subject_status_reset_at"]
+        if card["response_practice_started_at"] is not None:
+            values["_practice_started_at"] = card["response_practice_started_at"]
+        if card["subject_started_at"] is not None:
+            values["_restarted_at"] = card["subject_started_at"]
+        values["explicitly_completed"] |= card["subject_completed_at"] is not None
+        values["response_practice_started"] |= (
             card["response_practice_started_at"] is not None
             or card["state"] != CardState.NEW
         )
@@ -939,8 +951,13 @@ def subject_progress_by_response(
             values["vocabulary_due"] = row["due"]
             values["_first_vocabulary_at"] = row["first_started"]
 
+    reset_times = {
+        response_id: values["status_reset_at"]
+        for response_id, values in progress.items()
+        if values["status_reset_at"] is not None
+    }
     for response_id, (latest, earliest) in subject_highlight_times(
-        user, response_ids,
+        user, response_ids, after=reset_times,
     ).items():
         progress[response_id]["has_highlight"] = True
         progress[response_id]["_latest_highlight_at"] = latest
@@ -948,7 +965,7 @@ def subject_progress_by_response(
     return _finish_subject_progress(progress)
 
 
-def subject_highlight_times(user, response_ids, *, grouped=False):
+def subject_highlight_times(user, response_ids, *, grouped=False, after=None):
     """Resolved highlight activity, without calculating card/vocabulary state."""
     highlight_rows, response_by_content_key, prompt_rows = _subject_highlight_rows(
         user, response_ids, **({"_grouped": True} if grouped else {}),
@@ -996,6 +1013,7 @@ def subject_highlight_times(user, response_ids, *, grouped=False):
                 response_id
             )
     times = {}
+    after = after or {}
     for row, path_match in path_matches:
         matched_response_ids = set()
         if path_match and not row["source_key"]:
@@ -1032,9 +1050,15 @@ def subject_highlight_times(user, response_ids, *, grouped=False):
         for response_id in matched_response_ids:
             latest, earliest = times.get(response_id, (None, None))
             created_at = row.get("created_at", row.get("created_at_latest"))
+            first_at = row.get("created_at_earliest") or created_at
+            cutoff = after.get(response_id)
+            if cutoff is not None:
+                if created_at is None or created_at <= cutoff:
+                    continue
+                if first_at <= cutoff:
+                    first_at = created_at
             if created_at is not None:
                 latest = max(latest or created_at, created_at)
-            first_at = row.get("created_at_earliest") or created_at
             if first_at is not None:
                 earliest = min(earliest or first_at, first_at)
             times[response_id] = latest, earliest
@@ -1074,7 +1098,7 @@ def _finish_subject_progress(progress) -> dict[int, SubjectProgress]:
         if status == "new":
             started_candidates = ()
         elif reset_at is not None:
-            # Still reset: only a highlight made after the reset reactivated it.
+            # Only a highlight made after the reset can reactivate it.
             started_candidates = (first_highlight_at,)
         elif restarted_at is not None:
             # A reset hides older highlights, so visible ones are all post-reset.

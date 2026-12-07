@@ -29,15 +29,19 @@
       {% if subject.has_source_issue %} · <span class="chip">Source signalée</span>{% endif %}
     </span>
   </td>
-  {% if kind != "eo3" %}<td class="t1-table__versions t1-table__questions" role="cell">
+  {% if secondary_label %}<td class="t1-table__versions t1-table__questions" role="cell">
     {% if legacy and not subject.has_model_response %}—{% elif kind == "eo2" %}{{ subject.question_count }}<span class="subject-collection__count-label"> question{{ subject.question_count|pluralize }}</span>{% elif kind == "writing" %}{{ subject.version_count }}<span class="subject-collection__count-label"> version{{ subject.version_count|pluralize }}</span>{% else %}{{ subject.document_count }} documents{% endif %}
   </td>{% endif %}
   <td class="t1-table__progress-cell" role="cell">
     <div class="t1-table__progress">
       <span class="progress-status progress-status--{{ subject.progress.status }}" {% if kind == "writing" %}data-writing-sujet-progress-status="{{ progress_sujet.pk }}"{% else %}data-subject-progress-status="{{ response_id }}"{% endif %}>{{ subject.progress.label }}</span>
       {% if kind == "writing" %}
+        {% include "study/expression/partials/subject_status_reset_form.html" with sujet_id=progress_sujet.pk subject_label=title return_to=request.get_full_path %}
         {% include "study/expression/ee/partials/writing_sujet_completion_form.html" with sujet=progress_sujet completed=subject.explicitly_completed subject_label=subject.prompt part=part task=task %}
       {% else %}
+        {% if kind == "ee3" %}
+          {% include "study/expression/partials/subject_status_reset_form.html" with subject_label=title return_to=request.get_full_path %}
+        {% endif %}
         {% include "study/expression/partials/subject_completion_form.html" with response_id=response_id progress=subject.progress subject_label=title part=part task=task %}
       {% endif %}
       <span class="subject-collection__arrow" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</span>

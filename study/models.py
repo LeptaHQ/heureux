@@ -445,6 +445,40 @@ class WritingSujetCompletion(models.Model):
         return f"{self.user} · {self.sujet} · completed"
 
 
+class WrittenSubjectReset(models.Model):
+    """A learner's progress cutoff, independent of their saved work."""
+
+    user = models.ForeignKey(
+        django_settings.AUTH_USER_MODEL,
+        on_delete=models.CASCADE,
+        related_name="written_subject_resets",
+    )
+    sujet = models.ForeignKey(
+        WritingSujet, on_delete=models.CASCADE, null=True, blank=True,
+    )
+    response = models.ForeignKey(
+        Response, on_delete=models.CASCADE, null=True, blank=True,
+    )
+    reset_at = models.DateTimeField(default=timezone.now)
+
+    class Meta:
+        constraints = [
+            models.CheckConstraint(
+                name="written_subject_reset_has_one_target",
+                condition=(
+                    Q(sujet__isnull=False, response__isnull=True)
+                    | Q(sujet__isnull=True, response__isnull=False)
+                ),
+            ),
+            models.UniqueConstraint(
+                fields=["user", "sujet"], name="unique_user_writing_sujet_reset",
+            ),
+            models.UniqueConstraint(
+                fields=["user", "response"], name="unique_user_written_response_reset",
+            ),
+        ]
+
+
 class GitHubCopilotConnection(models.Model):
     user = models.OneToOneField(
         django_settings.AUTH_USER_MODEL,

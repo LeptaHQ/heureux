@@ -78,6 +78,32 @@ class ProseMarkdownTests(SimpleTestCase):
         self.assertNotIn("<a ", rendered)
         self.assertIn("&lt;script&gt;", rendered)
 
+    def test_pasted_pipe_table_opt_in_keeps_escaped_pipes_and_html_safe(self):
+        text = (
+            "| Ton texte | Correction | Explication |\r\n"
+            "| A \\| B | **A ou B** | <small>Littéral</small> |\r\n"
+            "| Je viendrai | Identique | Le futur convient. |"
+        )
+        self.assertNotIn("<table>", render_markdown_prose(text))
+        rendered = render_markdown_prose(text, pasted_pipe_tables=True)
+        self.assertIn("<th>Explication</th>", rendered)
+        self.assertIn("<td>A | B</td>", rendered)
+        self.assertIn("<td><strong>A ou B</strong></td>", rendered)
+        self.assertIn("<td>&lt;small&gt;Littéral&lt;/small&gt;</td>", rendered)
+
+    def test_pasted_pipe_tables_do_not_change_standard_tables_or_literal_text(self):
+        text = (
+            "A | B | C\n:--- | --- | ---:\n1 | 2 | 3\n\n"
+            "```\nA | B | C\n1 | 2 | 3\n4 | 5 | 6\n```\n\n"
+            "Note | une précision | un rappel\n"
+            "Choix | une autre précision | un détail\n"
+            "Sans séparateur."
+        )
+        self.assertEqual(
+            render_markdown_prose(text, pasted_pipe_tables=True),
+            render_markdown_prose(text),
+        )
+
     def test_empty_prose_renders_nothing(self):
         self.assertEqual(render_markdown_prose(""), "")
         self.assertEqual(render_markdown_prose(None), "")

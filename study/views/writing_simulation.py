@@ -968,7 +968,12 @@ def _report_with_proposal(attempt, spec, provider):
 
 
 def _proposal_edit_payload(edit):
-    return {**edit, "renderedParts": [render_markdown_prose(part) for part in edit["parts"]]}
+    return {
+        **edit,
+        "renderedParts": [
+            render_markdown_prose(part, pasted_pipe_tables=True) for part in edit["parts"]
+        ],
+    }
 
 
 def _evaluation_payload(attempt, spec, provider):

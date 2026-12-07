@@ -1276,7 +1276,10 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         edit.click()
         expect(synthesis).to_have_value(corrected[0])
         revised = (
-            "### Deux façons de lire\n\nLes textes opposent **deux pratiques**.\n<Résumé>",
+            "### Deux façons de lire\n\nLes textes opposent **deux pratiques**.\n<Résumé>\n\n"
+            "Ton texte | Correction | Explication\n"
+            "« la lectur » | « la **lecture** » | Mot incomplet.\n"
+            "« un livr » | « un livre » | Il manque un e.",
             "Pour ma part, je lis en voyage.\n\n- Dans le train\n- À l’hôtel",
         )
         synthesis.fill(revised[0])
@@ -1294,7 +1297,12 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(proposal.get_by_role("heading", name="Version personnalisée (modifiée)")).to_be_visible()
         preview = proposal.locator("#lv-proposal-lines")
         expect(preview.get_by_role("heading", name="Deux façons de lire", level=3)).to_be_visible()
-        expect(preview.locator("strong")).to_have_text("deux pratiques")
+        table = preview.get_by_role("table")
+        expect(table).to_be_visible()
+        expect(table.get_by_role("columnheader")).to_have_text(["Ton texte", "Correction", "Explication"])
+        expect(table.locator("tbody tr")).to_have_count(2)
+        expect(table.locator("strong")).to_have_text("lecture")
+        expect(preview.locator("p strong")).to_have_text("deux pratiques")
         expect(preview.locator("p br")).to_have_count(1)
         expect(preview).to_contain_text("<Résumé>")
         expect(preview.get_by_role("listitem")).to_have_text(["Dans le train", "À l’hôtel"])
@@ -1320,6 +1328,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.assertEqual(status_reads, [])
         expect(preview.get_by_role("heading", name="Deux façons de lire", level=3)).to_be_visible()
         expect(preview.get_by_role("listitem")).to_have_text(["Dans le train", "À l’hôtel"])
+        expect(table.get_by_role("cell", name="Il manque un e.")).to_be_visible()
         edit.click()
         expect(synthesis).to_have_value(revised[0])
         expect(opinion).to_have_value(revised[1])

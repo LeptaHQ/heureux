@@ -1,7 +1,9 @@
 import json
+import sys
 import time
 from importlib.util import find_spec
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from types import SimpleNamespace
 from unittest import skipUnless
 from unittest.mock import AsyncMock, Mock, patch
@@ -14,7 +16,7 @@ from study.simulation import copilot_runtime, evaluation
 @skipUnless(find_spec("copilot") is not None, "Install the optional Copilot pilot SDK.")
 class CopilotCalibrationTests(SimpleTestCase):
     def setUp(self):
-        self.client_factory = self.enterContext(patch("copilot.CopilotClient", autospec=True))
+        self.client_factory = self.enterContext(patch("study.simulation.copilot_stdio.StdioCopilotClient", autospec=True))
         self.client = self.client_factory.return_value
         self.session = self.client.create_session.return_value
         self.session.on = Mock()
@@ -132,3 +134,40 @@ class CopilotCalibrationTests(SimpleTestCase):
         with self.assertRaisesMessage(evaluation.EvaluationError, "Le bilan Copilot n’est pas arrivé à temps."):
             self._request(time.monotonic() - 1)
         self.client_factory.assert_not_called()
+
+
+@skipUnless(find_spec("copilot") is not None, "Install the optional Copilot pilot SDK.")
+class CopilotStdioCleanupTests(SimpleTestCase):
+    async def test_output_pipes_close_after_stop_and_failed_startup(self):
+        from copilot import RuntimeConnection
+
+        from study.simulation.copilot_stdio import StdioCopilotClient
+
+        for startup_timeout in (False, True):
+            with self.subTest(startup_timeout=startup_timeout), TemporaryDirectory() as directory:
+                runtime = RuntimeConnection.for_spawned_stdio(
+                    path=sys.executable, args=["-c", "import sys; sys.stdin.buffer.read()"],
+                    base_directory=directory, working_directory=directory, env={},
+                )
+                client = StdioCopilotClient(mode="empty", runtime=runtime, github={"use_logged_in_user": False})
+                process = None
+
+                async def handshake(_):
+                    nonlocal process
+                    process = client._cli_process
+                    if startup_timeout:
+                        raise TimeoutError
+
+                try:
+                    with patch.object(client, "_initialize_connection", side_effect=handshake):
+                        if startup_timeout:
+                            with self.assertRaises(TimeoutError):
+                                await client.start()
+                        else:
+                            await client.start()
+                            await client.force_stop()
+                    self.assertIsNotNone(process.poll())
+                    self.assertTrue(process.stdout.closed)
+                    self.assertTrue(process.stderr.closed)
+                finally:
+                    await client.force_stop()

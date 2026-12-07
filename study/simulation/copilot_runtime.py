@@ -76,9 +76,11 @@ def _trace_reply(session, timings, started):
 @sensitive_variables()
 async def _request_report(token, model, instruction, packet, schema, deadline, *, measure, timings):
     started = time.perf_counter()
-    from copilot import CopilotClient, JsonRpcError, RuntimeConnection
+    from copilot import JsonRpcError, RuntimeConnection
     from copilot.rpc import PermissionDecisionReject
     from copilot.session_events import AssistantMessageData
+
+    from .copilot_stdio import StdioCopilotClient
 
     remaining = deadline - time.monotonic()
     if remaining <= 0:
@@ -90,7 +92,7 @@ async def _request_report(token, model, instruction, packet, schema, deadline, *
             working_directory=directory,
             env={"PATH": os.defpath, "HOME": directory, "COPILOT_TELEMETRY_DISABLED": "true"},
         )
-        client = CopilotClient(
+        client = StdioCopilotClient(
             mode="empty", runtime=runtime, github={"token": token, "use_logged_in_user": False},
         )
         try:

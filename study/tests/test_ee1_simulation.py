@@ -4,7 +4,7 @@ from unittest.mock import patch
 
 from django.conf import settings
 from django.db import connection
-from django.test import Client, TestCase, override_settings
+from django.test import Client, TestCase, TransactionTestCase, override_settings, skipUnlessDBFeature
 from django.test.utils import CaptureQueriesContext
 from django.urls import reverse
 from django.utils import timezone
@@ -529,7 +529,10 @@ class EE1SimulationTests(TestCase):
 
         report = {**self._provider_report(), "gradeEvidenceIds": [], "improvedResponse": data["body"]}
         reply = json.dumps(self._workers_reply(json.dumps(report))).encode()
-        with patch.object(evaluation, "_post", return_value=(reply, 86)) as call:
+        with (
+            patch.object(evaluation, "_post", return_value=(reply, 86)) as call,
+            patch.object(writing_simulation.connections, "close_all"),
+        ):
             writing_simulation.run_evaluation(*thread.call_args.kwargs["args"])
         call.assert_called_once()
         request = json.loads(call.call_args.args[0])
@@ -631,7 +634,10 @@ class EE1SimulationTests(TestCase):
         self.assertEqual(thread.call_args.kwargs["args"][-1], "gemini")
         self.assertEqual(self.client.get(url, {"provider": "groq"}).json()["report"], {"score": 9})
 
-        with patch.object(writing_evaluation, "score", return_value={"score": 11}) as score:
+        with (
+            patch.object(writing_evaluation, "score", return_value={"score": 11}) as score,
+            patch.object(writing_simulation.connections, "close_all"),
+        ):
             writing_simulation.run_evaluation(attempt.pk, attempt.evaluation_started_at, self.spec, "groq")
             score.assert_not_called()
             writing_simulation.run_evaluation(attempt.pk, attempt.evaluation_started_at, self.spec, "gemini")
@@ -678,6 +684,7 @@ class EE1SimulationTests(TestCase):
 
         with (
             patch.object(writing_evaluation, "score", return_value={"cefr": "B2", "score": 12}),
+            patch.object(writing_simulation.connections, "close_all"),
             self.assertLogs(writing_simulation.logger, "INFO") as logs,
         ):
             writing_simulation.run_evaluation(attempt.pk, started_at, self.spec)
@@ -698,9 +705,9 @@ class EE1SimulationTests(TestCase):
         attempt.evaluation_started_at = newer_started_at
         attempt.evaluation = {"new": True}
         attempt.save(update_fields=["evaluation_status", "evaluation_started_at", "evaluation"])
-        with patch(
-            "study.simulation.writing_evaluation.score",
-            return_value={"old": True},
+        with (
+            patch.object(writing_evaluation, "score", return_value={"old": True}),
+            patch.object(writing_simulation.connections, "close_all"),
         ):
             writing_simulation.run_evaluation(attempt.pk, started_at, self.spec)
         attempt.refresh_from_db()
@@ -725,6 +732,7 @@ class EE1SimulationTests(TestCase):
         reply = json.dumps(self._workers_reply(json.dumps(report))).encode()
         with (
             patch.object(evaluation, "_post", return_value=(reply, 1)),
+            patch.object(writing_simulation.connections, "close_all"),
             self.assertLogs(writing_simulation.logger, "INFO") as logs,
         ):
             writing_simulation.run_evaluation(attempt.pk, attempt.evaluation_started_at, self.spec, "cloudflare")
@@ -1085,7 +1093,7 @@ class EE1SimulationTests(TestCase):
             claim = thread.call_args.kwargs
             error = evaluation.EvaluationError(504, "Bilan hors délai.") if outcome == "timeout" else None
             with (
-                patch.object(writing_simulation, "close_old_connections"),
+                patch.object(writing_simulation.connections, "close_all"),
                 patch.object(writing_evaluation, "GRADER_VERSION", None if outcome == "unversioned" else current_version),
                 patch.object(evaluation, "request_provider_report", return_value=provider_report, side_effect=error) as request,
             ):
@@ -1873,3 +1881,31 @@ class EE1SimulationTests(TestCase):
                 evaluation.request_workers_report("Rubric", {}, {})
             self.assertNotIn("private upstream detail", "\n".join(logs.output))
             post.assert_called_once()
+
+
+@skipUnlessDBFeature("has_select_for_update")
+class WritingEvaluationConnectionTests(TransactionTestCase):
+    def test_worker_closes_persistent_connections_before_grading_and_after_saving(self):
+        started = timezone.now()
+        attempt = WritingSimulationAttempt.objects.create(
+            user=factories.make_user("writing-worker-learner"),
+            task=factories.make_task(factories.make_part("ee"), "tache-1"),
+            deadline_at=started, status="submitted", snapshot={"prompt": "Invitez un ami."},
+            body="Bonjour !", word_count=1, evaluation_status="processing", evaluation_started_at=started,
+        )
+        report = {"score": 12}
+        open_at_grading = []
+
+        def score(**kwargs):
+            open_at_grading.append(connection.connection is not None)
+            return report
+
+        with (
+            patch.dict(connection.settings_dict, {"CONN_MAX_AGE": 60}),
+            patch.object(writing_evaluation, "score", side_effect=score),
+        ):
+            writing_simulation.run_evaluation(attempt.pk, started, writing_simulation.SPECS[1])
+            self.assertIsNone(connection.connection)
+        self.assertEqual(open_at_grading, [False])
+        attempt.refresh_from_db()
+        self.assertEqual((attempt.evaluation_status, attempt.evaluation), ("ready", report))

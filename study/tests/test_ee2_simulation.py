@@ -303,10 +303,10 @@ class EE2SimulationTests(TestCase):
             ]
         )
 
-        with patch(
-            "study.simulation.writing_evaluation.score",
-            return_value={"cefr": "B1", "score": 6},
-        ) as score:
+        with (
+            patch("study.simulation.writing_evaluation.score", return_value={"cefr": "B1", "score": 6}) as score,
+            patch.object(writing_simulation.connections, "close_all"),
+        ):
             writing_simulation.run_evaluation(attempt.pk, started_at, writing_simulation.SPECS[2])
 
         score.assert_called_once_with(

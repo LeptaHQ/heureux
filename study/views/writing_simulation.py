@@ -1042,7 +1042,6 @@ def run_evaluation(attempt_id, started_at, spec, provider=None, *, copilot_link_
     persisted_status = "not_saved"
     try:
         with timed_phase(timings, "load"):
-            close_old_connections()
             attempt = (
                 WritingSimulationAttempt.objects.filter(**claim)
                 .only(
@@ -1069,6 +1068,8 @@ def run_evaluation(attempt_id, started_at, spec, provider=None, *, copilot_link_
                     options["request_report"] = copilot_runtime.linked_report_transport(
                         attempt.user_id, provider, copilot_link_id, timings=timings,
                     )
+                # Grading uses the loaded snapshot and can wait minutes on the provider.
+                connections.close_all()
                 report = writing_evaluation.score(
                     task_number=spec.number,
                     subject=attempt.snapshot.get("prompt", ""),
@@ -1142,7 +1143,7 @@ def run_evaluation(attempt_id, started_at, spec, provider=None, *, copilot_link_
         finished.set()
         with _claims_lock:
             _active_claims.pop(finished, None)
-        close_old_connections()
+        connections.close_all()
         if log_context:
             logger.info(
                 "writing evaluation %s %s elapsed_ms=%d queue_ms=%d phases_ms=%s",

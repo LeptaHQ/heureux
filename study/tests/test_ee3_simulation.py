@@ -85,7 +85,10 @@ class EE3SimulationTests(TestCase):
         attempt.refresh_from_db()
         self.assertEqual((attempt.body, attempt.position_body, attempt.word_count), (synthesis, position, 120))
         self.assertEqual(attempt.evaluation_status, WritingSimulationEvaluationStatus.PROCESSING)
-        with patch.object(writing_evaluation, "score", return_value={"score": 12}) as score:
+        with (
+            patch.object(writing_evaluation, "score", return_value={"score": 12}) as score,
+            patch("study.views.writing_simulation.connections.close_all"),
+        ):
             worker = thread.call_args.kwargs
             worker["target"](*worker["args"])
         score.assert_called_once_with(

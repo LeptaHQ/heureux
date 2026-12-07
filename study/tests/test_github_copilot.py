@@ -260,7 +260,7 @@ class GitHubCopilotTests(TestCase):
         with (
             patch.object(copilot_runtime, "report_transport") as transport,
             patch.object(writing_simulation.writing_evaluation, "score", return_value=report) as score,
-            patch.object(writing_simulation, "close_old_connections"),
+            patch.object(writing_simulation.connections, "close_all"),
         ):
             writing_simulation.run_evaluation(*selected["args"], **selected["kwargs"])
             timings = score.call_args.kwargs["timings"]
@@ -298,7 +298,7 @@ class GitHubCopilotTests(TestCase):
         WritingSimulationAttempt.objects.filter(pk=attempt.pk).update(evaluation_lease_until=timezone.now())
         with (
             patch.object(copilot_runtime, "linked_report_transport") as transport,
-            patch.object(writing_simulation, "close_old_connections"),
+            patch.object(writing_simulation.connections, "close_all"),
         ):
             claim = thread.call_args.kwargs
             writing_simulation.run_evaluation(*claim["args"], **claim["kwargs"])
@@ -416,7 +416,7 @@ class GitHubCopilotTests(TestCase):
                 }
                 with (
                     patch.object(copilot_runtime, "report_transport", return_value=Mock(return_value=report)) as runtime,
-                    patch.object(writing_simulation, "close_old_connections"),
+                    patch.object(writing_simulation.connections, "close_all"),
                 ):
                     worker = thread.call_args.kwargs
                     worker["target"](*worker["args"], **worker["kwargs"])
@@ -667,7 +667,7 @@ class GitHubCopilotTests(TestCase):
         with (
             patch.object(github_copilot.httpx, "post", return_value=revoked),
             patch.object(copilot_runtime, "report_transport") as transport,
-            patch.object(writing_simulation, "close_old_connections"),
+            patch.object(writing_simulation.connections, "close_all"),
             self.assertLogs(writing_simulation.logger, "INFO") as logs,
         ):
             writing_simulation.run_evaluation(*queued["args"], **queued["kwargs"])

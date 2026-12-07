@@ -36,7 +36,7 @@
     },
     {
       "id": "loi-exprimez-admiration-personnalite-celebre",
-      "theme": "loisirs-culture",
+      "theme": "artistes-personnalites",
       "canonical": "ee-tache2:janvier:combinaison-3",
       "members": [
         "ee-tache2:janvier:combinaison-3",
@@ -220,7 +220,7 @@
     },
     {
       "id": "loi-avez-visite-exposition-artiste",
-      "theme": "loisirs-culture",
+      "theme": "sorties-evenements",
       "canonical": "ee-tache2:mars:combinaison-6",
       "members": [
         "ee-tache2:mars:combinaison-6",
@@ -248,7 +248,7 @@
     },
     {
       "id": "loi-avez-participe-concours-gagner",
-      "theme": "loisirs-culture",
+      "theme": "artistes-personnalites",
       "canonical": "ee-tache2:avril:combinaison-4",
       "members": [
         "ee-tache2:avril:combinaison-4",
@@ -279,7 +279,7 @@
     },
     {
       "id": "loi-experience-personnelle-participation-emission",
-      "theme": "loisirs-culture",
+      "theme": "activites-participation",
       "canonical": "ee-tache2:avril:combinaison-7",
       "members": [
         "ee-tache2:avril:combinaison-7",
@@ -421,7 +421,7 @@
     },
     {
       "id": "loi-etes-alles-voir-spectacle",
-      "theme": "loisirs-culture",
+      "theme": "sorties-evenements",
       "canonical": "ee-tache2:juillet:combinaison-44",
       "members": [
         "ee-tache2:juillet:combinaison-44",
@@ -430,7 +430,7 @@
     },
     {
       "id": "loi-festival-cinema-film-amis",
-      "theme": "loisirs-culture",
+      "theme": "sorties-evenements",
       "canonical": "ee-tache2:aout:combinaison-1",
       "members": [
         "ee-tache2:aout:combinaison-1",
@@ -464,7 +464,7 @@
     },
     {
       "id": "loi-avez-assiste-festival-cinema",
-      "theme": "loisirs-culture",
+      "theme": "sorties-evenements",
       "canonical": "ee-tache2:octobre:combinaison-4",
       "members": [
         "ee-tache2:octobre:combinaison-4",

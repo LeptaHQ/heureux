@@ -531,11 +531,19 @@ def _word_count(attempt):
 
 
 def _attempt_navigation(request, attempt, spec):
-    return _writing_navigation(
-        request, spec, attempt.task, attempt.prompt_id if spec.number == 3 else attempt.sujet_id,
-        theme=attempt.snapshot.get("category", ""), label=attempt.snapshot.get("category_label", ""),
-        frozen_title=attempt.snapshot.get("prompt", ""),
-    )
+    theme = attempt.snapshot.get("category", "")
+    label = attempt.snapshot.get("category_label", "")
+    if spec.number == 2:
+        source = catalogue.ee_writing_sources_by_slug(2).get(attempt.snapshot.get("sujet_slug"))
+        if source is not None:
+            theme, label = source.category, source.category_label
+    return {
+        **_writing_navigation(
+            request, spec, attempt.task, attempt.prompt_id if spec.number == 3 else attempt.sujet_id,
+            theme=theme, label=label, frozen_title=attempt.snapshot.get("prompt", ""),
+        ),
+        "session_subject_label": label,
+    }
 
 
 def _attempt_context(request, attempt, spec, *, error="", now=None, revision=None, draft_conflict=False):
@@ -555,7 +563,6 @@ def _attempt_context(request, attempt, spec, *, error="", now=None, revision=Non
             **_attempt_navigation(request, attempt, spec),
             "attempt": attempt,
             "task": attempt.task,
-            "session_subject_label": attempt.snapshot.get("category_label", ""),
             "remaining_seconds": remaining,
             "remaining_minutes": minutes,
             "remaining_second_remainder": seconds,
@@ -690,7 +697,6 @@ def _result_context(request, attempt, spec):
         "task": attempt.task,
         "session_is_debrief": True,
         "session_markers": markers,
-        "session_subject_label": attempt.snapshot.get("category_label", ""),
         "session_saved": submitted,
         "session_notice": "Cette session a été abandonnée et reste privée dans votre historique."
         if attempt.status == WritingSimulationAttemptStatus.ABANDONED else "",

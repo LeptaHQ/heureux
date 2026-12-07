@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "theme": "artistes-personnalites",
+  "responses": [
+    {
+      "content_key": "ee-tache2:janvier:combinaison-3",
+      "versions": [
+        {
+          "body": "Une source d’inspiration : le professeur Lorenzo Alvisi\n\nJ’ai suivi son cours de systèmes distribués à l’université Cornell et je n’oublierai jamais mon premier devoir. J’étais resté bloqué trois jours sur un algorithme de consensus. Un vendredi soir, découragé, je lui ai écrit ; il m’a répondu en vingt minutes et m’a proposé de venir le lendemain matin.\n\nCe samedi-là, il a effacé le tableau et a reformulé le problème par de simples dessins, pour que je comprenne par moi-même, sans jamais me donner la réponse. Au bout d’une heure, j’ai enfin compris et il a souri comme si la réussite était la sienne.\n\nDepuis, j’ai vu ses étudiants rejoindre de grandes entreprises, des laboratoires de recherche ou créer des startups prometteuses. Je l’admire pour cette patience-là : un enseignant dévoué transforme réellement ses étudiants.",
+          "origin": "author"
+        }
+      ]
+    },
+    {
+      "content_key": "ee-tache2:avril:combinaison-4",
+      "versions": [
+        {
+          "body": "Stromae, mon artiste préféré\n\nPour ce concours, j’ai choisi Stromae. J’avais quinze ans lorsque « Papaoutai » est passé à la radio, dans la voiture de mon père : nous tapions du pied, puis un silence gêné est tombé quand j’ai compris que la chanson parlait de l’absence d’un père.\n\nL’été dernier, je l’ai enfin vu sur scène. Il compose sa musique, imagine des chorégraphies précises et dessine des vêtements qui prolongent l’univers de ses albums ; ce soir-là, ses gestes, les lumières et les vidéos racontaient une véritable histoire. J’ai eu la gorge serrée pendant tout le rappel.\n\nEn rentrant, j’ai repensé à son retrait, lorsque sa santé l’exigeait : une décision courageuse. Sa sincérité me touche désormais bien davantage que sa célébrité. Gagner ce séjour serait merveilleux, mais ce concours m’a surtout donné envie de réécouter ses chansons avec une attention nouvelle.",
+          "origin": "original"
+        },
+        {
+          "body": "Angèle, une artiste sincère\n\nL’artiste que j’ai choisi pour ce concours est Angèle. Je l’ai découverte un soir de déménagement : je vidais des cartons quand une de ses chansons est passée, et j’ai fini par danser seul entre les meubles.\n\nEn mars, je l’ai enfin vue en concert. Ses mélodies entraînantes m’ont fait chanter, mais ce sont surtout la franchise et l’intelligence de ses textes qui m’ont retenu : elle y observe les relations amoureuses, la pression des réseaux sociaux et les inégalités avec un humour discret. À la fin, j’ai été frappé par sa générosité lorsqu’elle a remercié ses musiciens un par un.\n\nPartie de petites vidéos enregistrées chez elle, elle n’a jamais caché les doutes qui accompagnent le succès. Si je gagne ce séjour, j’emporterai ses albums.",
+          "origin": "original"
+        },
+        {
+          "body": "JR, des portraits qui rassemblent\n\nJ’ai découvert JR il y a deux ans, dans un train de banlieue. En passant devant un quartier menacé de démolition, j’ai vu d’immenses visages d’habitants collés en noir et blanc sur les façades ; autour de moi, des voyageurs se sont levés pour mieux regarder. Ce matin-là, j’ai compris qu’une photographie pouvait arrêter des inconnus.\n\nJ’ai ensuite lu comment ce photographe travaille : il n’arrive jamais avec une œuvre terminée, il écoute les habitants, les photographie et les invite à coller eux-mêmes les portraits sur des immeubles, des ponts ou des monuments.\n\nJR est mon artiste préféré parce qu’il associe une idée visuelle simple à un engagement collectif. Ses œuvres sont temporaires, mais les rencontres qu’elles provoquent durent. Si ce texte me conduit vers ma ville favorite, j’y chercherai ses créations.",
+          "origin": "original"
+        }
+      ]
+    },
+    {
+      "content_key": "ee-tache2:novembre:combinaison-12",
+      "versions": [
+        {
+          "body": "Joséphine Baker, artiste et résistante\n\nJ’ai choisi Joséphine Baker après avoir visité, le mois dernier, l’exposition qui lui était consacrée : j’en suis sorti bouleversé, car sa vie dépasse largement sa carrière d’artiste. Née en 1906 aux États-Unis, elle commence très jeune à danser. Dans les années 1920, elle s’installe à Paris, où son talent, son énergie et son humour la rendent célèbre. Elle devient française en 1937.\n\nPendant la Seconde Guerre mondiale, Joséphine Baker transmet des informations à la Résistance, parfois dissimulées dans ses partitions. Après le conflit, elle lutte publiquement contre le racisme et participe, en 1963, à la Marche sur Washington.\n\nPersonnellement, je l’admire autant pour son courage que pour ses spectacles. Elle aurait pu se contenter de son succès, mais elle a choisi de risquer sa sécurité et sa fortune pour ses convictions. Son parcours prouve qu’une artiste peut aussi transformer la société.",
+          "origin": "original"
+        }
+      ]
+    }
+  ]
+}

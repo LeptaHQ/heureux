@@ -25,6 +25,8 @@ from study.models import (
     Task,
     ThemeVocabularyProgress,
     SubjectRetry,
+    WritingSimulationAttempt,
+    WritingSimulationAttemptStatus,
     WritingSujet,
     WritingSujetCompletion,
     WritingResponseOverride,
@@ -226,8 +228,8 @@ class EeWritingContentTests(SimpleTestCase):
             )
 
     def test_every_distinct_tache_one_and_two_subject_has_a_valid_response(self):
-        expected = {1: (63, 60, 120), 2: (70, 120, 150)}
-        for tache, (canonical_count, minimum, maximum) in expected.items():
+        expected = {1: (11, 63, 60, 120), 2: (13, 70, 120, 150)}
+        for tache, (theme_count, canonical_count, minimum, maximum) in expected.items():
             with self.subTest(tache=tache):
                 categories = content.load_ee_writing_categories(tache)
                 sujets = [
@@ -242,7 +244,7 @@ class EeWritingContentTests(SimpleTestCase):
                     for version in sujet.versions
                 ]
 
-                self.assertEqual(len(categories), 11)
+                self.assertEqual(len(categories), theme_count)
                 self.assertEqual(len(sujets), 138)
                 self.assertEqual(len(canonical), canonical_count)
                 self.assertTrue(versions)
@@ -1012,7 +1014,7 @@ class EeWritingPageTests(TestCase):
         self.client.force_login(self.user)
 
     def test_both_tasks_have_overviews_and_group_published_subjects_by_theme(self):
-        for tache, themes, publications, distinct in ((1, 11, 138, 63), (2, 11, 138, 70)):
+        for tache, themes, publications, distinct in ((1, 11, 138, 63), (2, 13, 138, 70)):
             task = self.tasks[tache]
             with self.subTest(tache=tache):
                 self.assertTrue(task.available)
@@ -1096,6 +1098,101 @@ class EeWritingPageTests(TestCase):
                 )
                 self.assertNotContains(subjects, "progress-summary")
 
+    def test_ee2_replacement_themes_are_flat_in_sujets_and_simulation(self):
+        browse_url = reverse("study:task_browse", args=["ee", "tache-2"])
+        picker_url = reverse("study:ee2_subject_picker")
+        themes = (
+            ("sorties-evenements", "Sorties & événements culturels", 14, 10),
+            ("artistes-personnalites", "Artistes & personnalités", 10, 3),
+            ("activites-participation", "Activités & participation", 4, 3),
+        )
+        directory = self.client.get(browse_url, {"deduplicate": "0"})
+        categories = {group["slug"]: group["count"] for group in directory.context["categories"]}
+        self.assertNotContains(directory, "Loisirs &amp; culture")
+        self.assertNotContains(directory, "data-subject-family-group")
+        picker = self.client.get(picker_url)
+        choices = dict(picker.context["directory_selection"]["themes"])
+        self.assertEqual(set(choices), set(categories))
+        self.assertNotIn("loisirs-culture", choices)
+        for slug, label, publications, distinct in themes:
+            with self.subTest(theme=slug):
+                self.assertContains(directory, f'id="theme-{slug}"')
+                self.assertEqual(categories[slug], publications)
+                self.assertEqual(choices[slug], label)
+                for deduplicate, count in (("1", distinct), ("0", publications)):
+                    filters = {"theme": slug, "deduplicate": deduplicate}
+                    page = self.client.get(browse_url, filters)
+                    rows = page.context["directory_selection"]["rows"]
+                    self.assertContains(page, "data-t1-table-subject", count=count)
+                    self.assertNotContains(page, 'scope="rowgroup"')
+                    filtered_picker = self.client.get(picker_url, filters, HTTP_X_REQUESTED_WITH="fetch")
+                    self.assertNotContains(filtered_picker, 'scope="rowgroup"')
+                    self.assertCountEqual(
+                        [row["subject_id"] for row in filtered_picker.context["page"]],
+                        [row["sujet"].pk for row in rows],
+                    )
+
+    def test_ee2_theme_reimport_preserves_alias_progress_and_saved_simulation(self):
+        task = self.tasks[2]
+        canonical = task.writing_sujets.get(slug="avril-combinaison-4")
+        alias = task.writing_sujets.get(slug="aout-combinaison-13")
+        original_models = canonical.model_versions
+        task.writing_sujets.filter(category__in=(
+            "sorties-evenements", "artistes-personnalites", "activites-participation",
+        )).update(category="loisirs-culture", category_label="Loisirs & culture")
+        completion = WritingSujetCompletion.objects.create(user=self.user, sujet=canonical)
+        retry = SubjectRetry.objects.create(user=self.user, sujet=canonical)
+        edit = WritingResponseOverride.objects.create(
+            user=self.user, sujet=canonical, version_key=model_version_keys(original_models)[0],
+            body="Ma version de cet article.",
+        )
+        start = self.client.post(reverse("study:ee2_simulation_start"), {"sujet_id": alias.pk})
+        attempt = WritingSimulationAttempt.objects.get(user=self.user, sujet=alias)
+        snapshot = attempt.snapshot.copy()
+        self.assertEqual(snapshot["category"], "loisirs-culture")
+        attempt_url = reverse("study:ee2_simulation_attempt", args=[attempt.pk])
+        self.assertRedirects(start, attempt_url, fetch_redirect_response=False)
+        draft = "Mon brouillon est toujours là."
+        attempt.body = draft
+        attempt.save(update_fields=["body"])
+
+        Command()._import_writing_sujets(
+            content.load_ee_writing_categories(2), {"ee/tache-2": task}, task_key="ee/tache-2",
+        )
+        canonical.refresh_from_db()
+        self.assertEqual(canonical.model_versions, original_models)
+        alias_url = reverse("study:writing_sujet_detail", args=["ee", task.slug, alias.pk])
+        detail = self.client.get(alias_url)
+        self.assertEqual(detail.context["progress_sujet"].pk, canonical.pk)
+        self.assertEqual(detail.context["category_label"], "Artistes & personnalités")
+        self.assertTrue(detail.context["explicitly_completed"])
+        self.assertIn(edit.body, detail.context["response_copy_texts"].values())
+        self.assertTrue(WritingSujetCompletion.objects.filter(pk=completion.pk, sujet=canonical).exists())
+        self.assertTrue(SubjectRetry.objects.filter(pk=retry.pk, sujet=canonical).exists())
+
+        for stage in (WritingSimulationAttemptStatus.ACTIVE, WritingSimulationAttemptStatus.SUBMITTED):
+            attempt.status = stage
+            attempt.save(update_fields=["status"])
+            for deduplicate, total in (("1", 3), ("0", 10)):
+                with self.subTest(stage=stage, deduplicate=deduplicate):
+                    page = self.client.get(attempt_url, {"deduplicate": deduplicate})
+                    picker_query = {"theme": "artistes-personnalites"}
+                    setup_query = {"sujet_id": alias.pk}
+                    if deduplicate == "0":
+                        picker_query["deduplicate"] = setup_query["deduplicate"] = "0"
+                    self.assertEqual(page.status_code, 200)
+                    self.assertEqual(page.context["session_debrief_prompt"], snapshot["prompt"])
+                    self.assertEqual(page.context["session_subject_label"], "Artistes & personnalités")
+                    self.assertEqual(page.context["session_back_url"], reverse("study:ee2_subject_picker", query=picker_query))
+                    nav = page.context["session_subject_nav"]
+                    self.assertEqual(nav["total"], total)
+                    selected, = (choice for choice in nav["choices"] if choice["selected"])
+                    self.assertEqual(selected["url"], reverse("study:ee2_simulation", query=setup_query))
+        attempt.refresh_from_db()
+        self.assertEqual(attempt.snapshot, snapshot)
+        self.assertEqual(attempt.sujet_id, alias.pk)
+        self.assertEqual(attempt.body, draft)
+
     def test_ee2_studies_theme_is_openable_searchable_and_available_in_simulation(self):
         sujet = self.tasks[2].writing_sujets.get(slug="janvier-combinaison-2")
         self.assertEqual(sujet.category, "etudes-langues")
@@ -1115,7 +1212,7 @@ class EeWritingPageTests(TestCase):
         picker = self.client.get(reverse("study:ee2_subject_picker"), {"theme": sujet.category})
         self.assertContains(picker, sujet.prompt)
         self.assertEqual(picker.context["total"], 70)
-        self.assertEqual(len(picker.context["directory_selection"]["themes"]), 11)
+        self.assertEqual(len(picker.context["directory_selection"]["themes"]), 13)
 
     def test_ee2_venue_proposal_appears_under_work_with_shared_progress(self):
         task = self.tasks[2]

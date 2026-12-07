@@ -2950,6 +2950,36 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(self.page.locator("#id_pin")).to_have_css("border-radius", "6px")
         expect(self.page.get_by_role("button", name="Continuer")).to_have_css("border-radius", "999px")
 
+    def test_ee2_replacement_themes_are_top_level_and_selectable_in_simulation(self):
+        self._import_ee_writing_content()
+        self.page.goto(self.live_server_url + reverse(
+            "study:task_browse", args=["ee", "tache-2"],
+        ))
+        groups = self.page.locator(".t1-table-groups > details[data-t1-table-theme]")
+        expect(groups).to_have_count(13)
+        expect(groups.locator("summary").filter(has_text="Loisirs & culture")).to_have_count(0)
+        for slug, count in (("sorties-evenements", 10), ("artistes-personnalites", 3), ("activites-participation", 3)):
+            group = groups.and_(self.page.locator(f"#theme-{slug}"))
+            group.locator("summary").click()
+            expect(group.locator("[data-writing-sujet-progress-row]")).to_have_count(count)
+            expect(group.locator("[data-subject-family-group]")).to_have_count(0)
+            group.locator("summary").click()
+        self.assert_no_horizontal_overflow()
+
+        self.page.goto(self.live_server_url + reverse("study:ee2_subject_picker"))
+        filters = self.page.get_by_role("form", name="Filtrer et trier les sujets")
+        filters.get_by_role("button", name="Thème Tous les thèmes").click()
+        options = filters.get_by_role("listbox", name="Thème")
+        expect(options.get_by_role("option", name="Loisirs & culture")).to_have_count(0)
+        expect(options.get_by_role("option", name="Sorties & événements culturels")).to_be_visible()
+        expect(options.get_by_role("option", name="Artistes & personnalités")).to_be_visible()
+        options.get_by_role("option", name="Activités & participation").click()
+        expect(self.page).to_have_url(re.compile(r"[?&]theme=activites-participation(?:&|$)"))
+        results = self.page.locator("[data-simulation-picker-results]")
+        expect(results.locator("tbody tr")).to_have_count(3)
+        expect(results.locator("th[scope='rowgroup']")).to_have_count(0)
+        self.assert_no_horizontal_overflow()
+
     def test_ee2_formulations_match_the_subject_directory_layout(self):
         self._import_ee_writing_content()
         subjects_url = reverse("study:task_browse", args=["ee", "tache-2"])
@@ -3962,7 +3992,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                     self.page.get_by_role("button", name="Tableau").click()
 
                 groups = self.page.locator("[data-t1-table-theme]")
-                self.assertEqual(groups.count(), 11 if tache == 1 else 3)
+                self.assertEqual(groups.count(), 11 if tache == 1 else 13)
                 first_group = groups.first
                 second_group = groups.nth(1)
                 first_group.locator("summary").click()

@@ -23,7 +23,7 @@ les classe par thème et relie les republications à 70 exercices canoniques :
 - `ai_examiner_prompt.md` — prompt d’évaluation propre à la Tâche 2, disponible
   depuis la vue d’ensemble avant de copier un sujet.
 
-Les 11 thèmes sont accessibles dans **Sujets** et **Simulation**. Le référentiel
+Les 13 thèmes sont accessibles dans **Sujets** et **Simulation**. Le référentiel
 **Formulations** et son vocabulaire couvrent les trois thèmes déjà accompagnés
 de fiches : Voyages & découvertes, Vie de quartier & entraide et Travail & vie
 professionnelle.
@@ -89,7 +89,7 @@ et les Tâches 1, 2 et 3 d'une même combinaison portent donc la même clé au p
 
 ## Thèmes et sujets équivalents
 
-- `subject_themes.json` — 11 thèmes (`slug`, `name`, `icon`, `order`) et la table
+- `subject_themes.json` — 13 thèmes (`slug`, `name`, `icon`, `order`) et la table
   `content_key → thème` couvrant **les 138 sujets**.
 - `equivalent_groups.json` — **36 groupes** (104 sujets) publiés sous des
   consignes équivalentes. Outre les artefacts source (préfixe « Analysez le sujet… »,
@@ -99,7 +99,7 @@ et les Tâches 1, 2 et 3 d'une même combinaison portent donc la même clé au p
   seul groupe et tous les membres partagent son thème.
   **70 sujets distincts** subsistent une fois les doublons regroupés.
 
-L'audit de septembre 2026 couvre les 138 publications, les 11 thèmes et les
+L'audit de septembre 2026 couvre les 138 publications, les 11 thèmes d'alors et les
 92 versions de réponse. Treize groupes sont ajoutés ou étendus, notamment pour
 les séjours à l'étranger, les cours de sport, l'apprentissage en ligne, les
 réclamations aux agences de voyages et les journées de formation entre collègues.
@@ -121,13 +121,19 @@ La proposition de salle à la direction (mars C7, juillet C12 et décembre C12)
 relève du thème Travail : le but est de faire une recommandation professionnelle,
 pas de raconter une fête. Les trois publications gardent le même sujet canonique.
 
+L'ancien thème Loisirs & culture est remplacé par trois thèmes à part entière :
+Sorties & événements culturels (10 exercices distincts), Artistes & personnalités
+(3) et Activités & participation (3). Les consignes, modèles et équivalences ne changent pas.
+
 | Thème | Slug | Sujets |
 |---|---|---|
 | Voyages & découvertes | `voyages` | 22 |
 | Vie de quartier & entraide | `vie-quartier` | 5 |
 | Travail & vie professionnelle | `travail` | 15 |
 | Études & langues | `etudes-langues` | 26 |
-| Loisirs & culture | `loisirs-culture` | 28 |
+| Sorties & événements culturels | `sorties-evenements` | 14 |
+| Artistes & personnalités | `artistes-personnalites` | 10 |
+| Activités & participation | `activites-participation` | 4 |
 | Sport & santé | `sport-sante` | 8 |
 | Numérique & réseaux | `numerique` | 3 |
 | Environnement & consommation | `environnement` | 12 |

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "theme": "activites-participation",
+  "responses": [
+    {
+      "content_key": "ee-tache2:avril:combinaison-7",
+      "versions": [
+        {
+          "body": "L’année dernière, une émission culinaire recherchait des amateurs capables de préparer une recette familiale. Ma sœur m’a inscrit et, après un entretien, j’ai été sélectionné pour présenter le tajine aux abricots de notre grand-mère.\n\nLe tournage a eu lieu dans un studio plus petit qu’il ne paraissait. Mon rôle consistait à cuisiner le plat en quarante minutes, tout en expliquant son origine à la présentatrice. Dès mon arrivée, les caméras et les consignes du réalisateur me déstabilisaient. J’ai même oublié d’ajouter les amandes ! Heureusement, j’ai corrigé mon erreur avant la dégustation. Le jury a apprécié l’équilibre entre les épices et les fruits, sans me classer premier.\n\nCette expérience m’a appris que la télévision exige énormément de préparation et de patience. J’étais épuisé après six heures de tournage, mais fier d’avoir rendu hommage à ma grand-mère. Depuis, je cuisine avec assurance.",
+          "origin": "original"
+        }
+      ]
+    },
+    {
+      "content_key": "ee-tache2:aout:combinaison-14",
+      "versions": [
+        {
+          "body": "Mes débuts en poterie\n\nDepuis un mois, mes mercredis soir sont consacrés à la poterie. Je cherchais une activité manuelle pour oublier les écrans après le travail, et un petit atelier venait d’ouvrir près de chez moi. Lors du premier cours, façonner un bol m’a paru impossible : l’argile glissait entre mes doigts et mon tour tournait trop vite.\n\nPeu à peu, j’ai appris à centrer la terre, à ralentir mes gestes et surtout à accepter les imperfections. La semaine dernière, j’ai fabriqué une tasse aux parois régulières. J’ai choisi un émail vert profond qui révélera sa couleur après la cuisson.\n\nEn résumé, cette activité m’apporte une concentration très différente de celle du bureau. Elle demande de la patience, mais le contact avec la matière est incroyablement apaisant. Je recommande la poterie à tous ceux qui souhaitent créer sans rechercher immédiatement la perfection.",
+          "origin": "original"
+        }
+      ]
+    },
+    {
+      "content_key": "ee-tache2:novembre:combinaison-11",
+      "versions": [
+        {
+          "body": "Salut tout le monde,\n\nJ’ai commencé l’aquarelle dans l’atelier associatif de mon quartier. Lors du premier cours, la professeure nous a demandé de peindre une pomme avec seulement trois couleurs. Je pensais l’exercice facile, mais l’eau entraînait les pigments là où je ne voulais pas ! Mon fruit ressemblait davantage à une tomate écrasée, ce qui nous a fait rire.\n\nDepuis, j’apprends à préparer le papier, à laisser des zones blanches et à superposer des couches légères. Même si mon dernier dessin, qui représente un marchand de fleurs, n’est pas parfait, il restitue bien l’agitation du marché.\n\nÀ mon avis, l’aquarelle est une activité exigeante mais très relaxante. Elle oblige à observer et à accepter une part d’imprévu. Je vous montrerai mes essais. Si cela vous tente, l’atelier propose une séance découverte le mois prochain !\n\nBises,",
+          "origin": "original"
+        }
+      ]
+    }
+  ]
+}

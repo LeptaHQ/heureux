@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "theme": "loisirs-culture",
+  "theme": "sorties-evenements",
   "responses": [
-    {
-      "content_key": "ee-tache2:janvier:combinaison-3",
-      "versions": [
-        {
-          "body": "Une source d’inspiration : le professeur Lorenzo Alvisi\n\nJ’ai suivi son cours de systèmes distribués à l’université Cornell et je n’oublierai jamais mon premier devoir. J’étais resté bloqué trois jours sur un algorithme de consensus. Un vendredi soir, découragé, je lui ai écrit ; il m’a répondu en vingt minutes et m’a proposé de venir le lendemain matin.\n\nCe samedi-là, il a effacé le tableau et a reformulé le problème par de simples dessins, pour que je comprenne par moi-même, sans jamais me donner la réponse. Au bout d’une heure, j’ai enfin compris et il a souri comme si la réussite était la sienne.\n\nDepuis, j’ai vu ses étudiants rejoindre de grandes entreprises, des laboratoires de recherche ou créer des startups prometteuses. Je l’admire pour cette patience-là : un enseignant dévoué transforme réellement ses étudiants.",
-          "origin": "author"
-        }
-      ]
-    },
     {
       "content_key": "ee-tache2:mars:combinaison-6",
       "versions": [
@@ -25,32 +16,6 @@
       "versions": [
         {
           "body": "Salut les amis,\n\nVendredi, j’ai participé à la journée culturelle organisée au centre municipal. Je suis arrivé dès neuf heures pour suivre un cours gratuit de photographie. L’animatrice nous a appris à jouer avec la lumière, puis nous sommes sortis réaliser des portraits. À midi, j’ai rejoint une partie de jeu de piste. Notre équipe a trouvé toutes les énigmes et gagné des places de cinéma !\n\nL’après-midi s’est terminé par deux concerts. J’ai particulièrement aimé le groupe de jazz local, dont le saxophoniste improvisait avec une énergie incroyable. À mon avis, cette journée était une excellente initiative : les activités étaient variées, les intervenants disponibles et l’ambiance très conviviale. Seul regret, les stands de restauration étaient insuffisants et l’attente longue.\n\nEn résumé, si l’évènement revient l’année prochaine, venez avec moi. Il y en avait pour tous les goûts !\n\nÀ bientôt,",
-          "origin": "original"
-        }
-      ]
-    },
-    {
-      "content_key": "ee-tache2:avril:combinaison-4",
-      "versions": [
-        {
-          "body": "Stromae, mon artiste préféré\n\nPour ce concours, j’ai choisi Stromae. J’avais quinze ans lorsque « Papaoutai » est passé à la radio, dans la voiture de mon père : nous tapions du pied, puis un silence gêné est tombé quand j’ai compris que la chanson parlait de l’absence d’un père.\n\nL’été dernier, je l’ai enfin vu sur scène. Il compose sa musique, imagine des chorégraphies précises et dessine des vêtements qui prolongent l’univers de ses albums ; ce soir-là, ses gestes, les lumières et les vidéos racontaient une véritable histoire. J’ai eu la gorge serrée pendant tout le rappel.\n\nEn rentrant, j’ai repensé à son retrait, lorsque sa santé l’exigeait : une décision courageuse. Sa sincérité me touche désormais bien davantage que sa célébrité. Gagner ce séjour serait merveilleux, mais ce concours m’a surtout donné envie de réécouter ses chansons avec une attention nouvelle.",
-          "origin": "original"
-        },
-        {
-          "body": "Angèle, une artiste sincère\n\nL’artiste que j’ai choisi pour ce concours est Angèle. Je l’ai découverte un soir de déménagement : je vidais des cartons quand une de ses chansons est passée, et j’ai fini par danser seul entre les meubles.\n\nEn mars, je l’ai enfin vue en concert. Ses mélodies entraînantes m’ont fait chanter, mais ce sont surtout la franchise et l’intelligence de ses textes qui m’ont retenu : elle y observe les relations amoureuses, la pression des réseaux sociaux et les inégalités avec un humour discret. À la fin, j’ai été frappé par sa générosité lorsqu’elle a remercié ses musiciens un par un.\n\nPartie de petites vidéos enregistrées chez elle, elle n’a jamais caché les doutes qui accompagnent le succès. Si je gagne ce séjour, j’emporterai ses albums.",
-          "origin": "original"
-        },
-        {
-          "body": "JR, des portraits qui rassemblent\n\nJ’ai découvert JR il y a deux ans, dans un train de banlieue. En passant devant un quartier menacé de démolition, j’ai vu d’immenses visages d’habitants collés en noir et blanc sur les façades ; autour de moi, des voyageurs se sont levés pour mieux regarder. Ce matin-là, j’ai compris qu’une photographie pouvait arrêter des inconnus.\n\nJ’ai ensuite lu comment ce photographe travaille : il n’arrive jamais avec une œuvre terminée, il écoute les habitants, les photographie et les invite à coller eux-mêmes les portraits sur des immeubles, des ponts ou des monuments.\n\nJR est mon artiste préféré parce qu’il associe une idée visuelle simple à un engagement collectif. Ses œuvres sont temporaires, mais les rencontres qu’elles provoquent durent. Si ce texte me conduit vers ma ville favorite, j’y chercherai ses créations.",
-          "origin": "original"
-        }
-      ]
-    },
-    {
-      "content_key": "ee-tache2:avril:combinaison-7",
-      "versions": [
-        {
-          "body": "L’année dernière, une émission culinaire recherchait des amateurs capables de préparer une recette familiale. Ma sœur m’a inscrit et, après un entretien, j’ai été sélectionné pour présenter le tajine aux abricots de notre grand-mère.\n\nLe tournage a eu lieu dans un studio plus petit qu’il ne paraissait. Mon rôle consistait à cuisiner le plat en quarante minutes, tout en expliquant son origine à la présentatrice. Dès mon arrivée, les caméras et les consignes du réalisateur me déstabilisaient. J’ai même oublié d’ajouter les amandes ! Heureusement, j’ai corrigé mon erreur avant la dégustation. Le jury a apprécié l’équilibre entre les épices et les fruits, sans me classer premier.\n\nCette expérience m’a appris que la télévision exige énormément de préparation et de patience. J’étais épuisé après six heures de tournage, mais fier d’avoir rendu hommage à ma grand-mère. Depuis, je cuisine avec assurance.",
           "origin": "original"
         }
       ]
@@ -96,15 +61,6 @@
       ]
     },
     {
-      "content_key": "ee-tache2:aout:combinaison-14",
-      "versions": [
-        {
-          "body": "Mes débuts en poterie\n\nDepuis un mois, mes mercredis soir sont consacrés à la poterie. Je cherchais une activité manuelle pour oublier les écrans après le travail, et un petit atelier venait d’ouvrir près de chez moi. Lors du premier cours, façonner un bol m’a paru impossible : l’argile glissait entre mes doigts et mon tour tournait trop vite.\n\nPeu à peu, j’ai appris à centrer la terre, à ralentir mes gestes et surtout à accepter les imperfections. La semaine dernière, j’ai fabriqué une tasse aux parois régulières. J’ai choisi un émail vert profond qui révélera sa couleur après la cuisson.\n\nEn résumé, cette activité m’apporte une concentration très différente de celle du bureau. Elle demande de la patience, mais le contact avec la matière est incroyablement apaisant. Je recommande la poterie à tous ceux qui souhaitent créer sans rechercher immédiatement la perfection.",
-          "origin": "original"
-        }
-      ]
-    },
-    {
       "content_key": "ee-tache2:aout:combinaison-16",
       "versions": [
         {
@@ -140,24 +96,6 @@
       "versions": [
         {
           "body": "Salut les amis,\n\nJe reviens du salon du livre installé dans la gare, et vous auriez adoré l’ambiance ! Dès mon arrivée, j’ai commencé par une exposition de carnets de voyage. On pouvait observer les brouillons, les cartes et les aquarelles avant de feuilleter les ouvrages terminés.\n\nEnsuite, j’ai assisté à une conférence sur les bibliothèques de demain. Les intervenants ont défendu des lieux ouverts où l’on pourrait lire, réparer des objets et suivre des ateliers. Le meilleur moment a toutefois été ma rencontre avec Lina Morel, l’autrice invitée. Elle m’a expliqué que son personnage principal était inspiré de sa voisine, puis elle a signé mon livre avec beaucoup d’humour.\n\nJ’ai apprécié la diversité du programme et la disponibilité des auteurs. L’entrée est encore gratuite demain. Si vous êtes libres, retrouvons-nous à onze heures devant la grande horloge !\n\nÀ demain, j’espère.",
-          "origin": "original"
-        }
-      ]
-    },
-    {
-      "content_key": "ee-tache2:novembre:combinaison-11",
-      "versions": [
-        {
-          "body": "Salut tout le monde,\n\nJ’ai commencé l’aquarelle dans l’atelier associatif de mon quartier. Lors du premier cours, la professeure nous a demandé de peindre une pomme avec seulement trois couleurs. Je pensais l’exercice facile, mais l’eau entraînait les pigments là où je ne voulais pas ! Mon fruit ressemblait davantage à une tomate écrasée, ce qui nous a fait rire.\n\nDepuis, j’apprends à préparer le papier, à laisser des zones blanches et à superposer des couches légères. Même si mon dernier dessin, qui représente un marchand de fleurs, n’est pas parfait, il restitue bien l’agitation du marché.\n\nÀ mon avis, l’aquarelle est une activité exigeante mais très relaxante. Elle oblige à observer et à accepter une part d’imprévu. Je vous montrerai mes essais. Si cela vous tente, l’atelier propose une séance découverte le mois prochain !\n\nBises,",
-          "origin": "original"
-        }
-      ]
-    },
-    {
-      "content_key": "ee-tache2:novembre:combinaison-12",
-      "versions": [
-        {
-          "body": "Joséphine Baker, artiste et résistante\n\nJ’ai choisi Joséphine Baker après avoir visité, le mois dernier, l’exposition qui lui était consacrée : j’en suis sorti bouleversé, car sa vie dépasse largement sa carrière d’artiste. Née en 1906 aux États-Unis, elle commence très jeune à danser. Dans les années 1920, elle s’installe à Paris, où son talent, son énergie et son humour la rendent célèbre. Elle devient française en 1937.\n\nPendant la Seconde Guerre mondiale, Joséphine Baker transmet des informations à la Résistance, parfois dissimulées dans ses partitions. Après le conflit, elle lutte publiquement contre le racisme et participe, en 1963, à la Marche sur Washington.\n\nPersonnellement, je l’admire autant pour son courage que pour ses spectacles. Elle aurait pu se contenter de son succès, mais elle a choisi de risquer sa sécurité et sa fortune pour ses convictions. Son parcours prouve qu’une artiste peut aussi transformer la société.",
           "origin": "original"
         }
       ]

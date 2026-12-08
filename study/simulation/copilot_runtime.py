@@ -1,12 +1,14 @@
 """Isolated GitHub Copilot inference for simulation bilans."""
 
 import asyncio
+import fcntl
 import json
 import logging
 import os
 import time
 from contextlib import contextmanager
-from tempfile import TemporaryDirectory
+from pathlib import Path
+from tempfile import TemporaryDirectory, gettempdir
 
 from django.views.decorators.debug import sensitive_variables
 
@@ -24,6 +26,10 @@ MODELS = {
 LABELS = {key: label for key, (label, _) in MODELS.items()}
 DEFAULT = "copilot-mai"
 RECONNECT = "Reconnectez votre compte GitHub pour utiliser Copilot."
+
+# Each spawned runtime needs ~100 MB, so gunicorn workers share one slot per instance.
+_SLOT_PATH = Path(gettempdir()) / "heureux-copilot-runtime.lock"
+_SLOT_POLL_SECONDS = 0.25
 
 _REPLY_MILESTONES = {
     "user.message": "sdk_message_at",
@@ -50,6 +56,25 @@ def linked_report_transport(user_id, provider, link_id, *, timings=None):
     except github_copilot.ConnectionError:
         raise evaluation.EvaluationError(502, "La connexion à GitHub est temporairement indisponible.") from None
     return report_transport(token, MODELS[provider][1], timings=timings)
+
+
+@contextmanager
+def _runtime_slot(deadline, timings):
+    # The kernel drops the lock when the file closes, including when a worker is killed.
+    with open(_SLOT_PATH, "a") as slot:
+        waiting = None
+        while True:
+            try:
+                fcntl.flock(slot, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                break
+            except BlockingIOError:
+                waiting = waiting or time.monotonic()
+                if time.monotonic() + _SLOT_POLL_SECONDS >= deadline:
+                    raise TimeoutError from None
+                time.sleep(_SLOT_POLL_SECONDS)
+        if timings is not None and waiting is not None:
+            timings["runtime_wait"] = int((time.monotonic() - waiting) * 1000)
+        yield
 
 
 @contextmanager
@@ -166,9 +191,12 @@ def report_transport(token, model, *, measure=False, timings=None):
     def request_report(provider, instruction, packet, schema, *, name, deadline, **_):
         started = time.monotonic()
         try:
-            report, nano_credits = asyncio.run(
-                _request_report(token, model, instruction, packet, schema, deadline, measure=measure, timings=timings),
-            )
+            with _runtime_slot(deadline, timings):
+                report, nano_credits = asyncio.run(
+                    _request_report(
+                        token, model, instruction, packet, schema, deadline, measure=measure, timings=timings,
+                    ),
+                )
         except TimeoutError:
             raise evaluation.EvaluationError(504, "Le bilan Copilot n’est pas arrivé à temps.") from None
         except (ValueError, RecursionError):

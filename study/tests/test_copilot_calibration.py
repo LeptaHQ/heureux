@@ -1,3 +1,4 @@
+import fcntl
 import json
 import sys
 import time
@@ -134,6 +135,25 @@ class CopilotCalibrationTests(SimpleTestCase):
         with self.assertRaisesMessage(evaluation.EvaluationError, "Le bilan Copilot n’est pas arrivé à temps."):
             self._request(time.monotonic() - 1)
         self.client_factory.assert_not_called()
+
+    def test_runtimes_wait_for_the_instance_slot(self):
+        self._reply('{"score":12}')
+        directory = self.enterContext(TemporaryDirectory())
+        slot = Path(directory) / "copilot.lock"
+        self.enterContext(patch.object(copilot_runtime, "_SLOT_PATH", slot))
+        self.enterContext(patch.object(copilot_runtime, "_SLOT_POLL_SECONDS", 0.05))
+        with open(slot, "a") as held:
+            fcntl.flock(held, fcntl.LOCK_EX)
+            with self.assertRaisesMessage(evaluation.EvaluationError, "Le bilan Copilot n’est pas arrivé à temps."):
+                self._request(time.monotonic() + 0.3)
+            self.client_factory.assert_not_called()
+
+            timings = {}
+            with patch.object(copilot_runtime.time, "sleep", side_effect=lambda _: held.close()) as poll:
+                self.assertEqual(self._request(time.monotonic() + 10, timings=timings), {"score": 12})
+        poll.assert_called_once_with(0.05)
+        self.assertIn("runtime_wait", timings)
+        self.client.force_stop.assert_awaited_once()
 
 
 @skipUnless(find_spec("copilot") is not None, "Install the optional Copilot pilot SDK.")

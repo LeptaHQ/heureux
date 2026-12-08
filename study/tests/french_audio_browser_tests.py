@@ -255,6 +255,63 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
             self.assertTrue(self.page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
             # A new page starts at the requested slow default, not synthesis slowdown.
 
+    def test_narrator_stays_in_view_during_reflow_and_pinch_zoom(self):
+        self.page.set_viewport_size({"width": 1180, "height": 720})
+        self.writing("tache-2")
+        read_aloud = self.page.locator(".writing-response-controls [data-read-aloud]").first
+        read_aloud.click()
+        self.finish_native_reading()
+        narrator = self.page.locator("[data-narrator]")
+        close = narrator.get_by_role("button", name="Fermer et arrêter la lecture")
+        expect(narrator.get_by_role("status")).to_have_text("Lecture terminée.")
+
+        def assert_fits_viewport():
+            geometry = narrator.evaluate("""async panel => {
+              await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+              const {offsetLeft, offsetTop, width, height} = visualViewport;
+              const box = panel.getBoundingClientRect();
+              return {
+                margins: [box.left - offsetLeft, box.top - offsetTop,
+                          offsetLeft + width - box.right, offsetTop + height - box.bottom],
+                horizontalOverflow: panel.scrollWidth - panel.clientWidth
+              };
+            }""")
+            self.assertGreaterEqual(min(geometry["margins"]), -1, geometry)
+            self.assertLessEqual(geometry["horizontalOverflow"], 1, geometry)
+            return geometry["margins"]
+
+        for width, height in ((1180, 720), (320, 280), (390, 844)):
+            with self.subTest(width=width, height=height):
+                self.page.set_viewport_size({"width": width, "height": height})
+                self.page.evaluate("scrollTo(0, document.documentElement.scrollHeight)")
+                assert_fits_viewport()
+
+        if self.browser.browser_type.name == "chromium":
+            unzoomed_margins = assert_fits_viewport()
+            client = self.context.new_cdp_session(self.page)
+            client.send("Emulation.setPageScaleFactor", {"pageScaleFactor": 2})
+            self.page.wait_for_function("visualViewport.scale === 2")
+            assert_fits_viewport()
+            client.send("Input.synthesizeScrollGesture", {
+                "x": 150, "y": 120, "xDistance": -120, "yDistance": -80,
+                "preventFling": True, "gestureSourceType": "touch",
+            })
+            self.page.wait_for_function("visualViewport.offsetLeft > 20")
+            assert_fits_viewport()
+            client.send("Emulation.setPageScaleFactor", {"pageScaleFactor": 4})
+            self.page.wait_for_function("visualViewport.scale === 4")
+            assert_fits_viewport()
+            close.click()
+            expect(narrator).to_be_hidden()
+            client.send("Emulation.setPageScaleFactor", {"pageScaleFactor": 1})
+            self.page.wait_for_function("visualViewport.scale === 1")
+            read_aloud.click()
+            self.finish_native_reading()
+            self.assertEqual(assert_fits_viewport(), unzoomed_margins)
+
+        close.click()
+        expect(narrator).to_be_hidden()
+
     def test_public_eo_two_reads_only_visible_questions_not_aides_or_answers(self):
         call_command("import_content", stdout=StringIO())
         prompt = Prompt.objects.select_related("theme__task__part").filter(

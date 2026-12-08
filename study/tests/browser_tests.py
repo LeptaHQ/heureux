@@ -2835,6 +2835,31 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(row.locator(".progress-status")).to_have_text("Terminé")
         self.assert_no_horizontal_overflow()
 
+    def test_eo2_compact_subject_cards_keep_questions_and_status_inside_rows(self):
+        self._import_eo_tache_two_content()
+        self.page.set_viewport_size({"width": 320, "height": 844})
+        self.page.goto(self.live_server_url + reverse("study:task_browse", args=["eo", "tache-2"]))
+        self.page.get_by_role("button", name="Cartes", exact=True).click()
+        group = self.page.locator("[data-t1-table-theme]").first
+        group.locator(":scope > summary").click()
+        row = group.locator("[data-subject-collection-row]").first
+        status = row.locator(".progress-status")
+        questions = row.locator(".t1-table__questions")
+        expect(status).to_have_text("À commencer")
+        bounds = row.bounding_box()
+        badge = status.bounding_box()
+        self.assertGreaterEqual(badge["x"], bounds["x"] - 1)
+        self.assertLessEqual(badge["x"] + badge["width"], bounds["x"] + bounds["width"] + 1)
+        expect(questions).to_be_visible()
+        expect(questions).to_have_text(re.compile(r"\d+ questions?"))
+
+        self.page.get_by_role("button", name="Tableau", exact=True).click()
+        if not group.evaluate("element => element.open"):
+            group.locator(":scope > summary").click()
+        expect(row.get_by_role("checkbox")).to_be_visible()
+        expect(questions).to_be_hidden()
+        self.assert_no_horizontal_overflow()
+
     def test_eo2_subject_filter_can_be_combined_reset_and_marked_to_retry(self):
         self._import_eo_tache_two_content()
         url = self.live_server_url + reverse("study:task_browse", args=["eo", "tache-2"])

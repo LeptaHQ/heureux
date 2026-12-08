@@ -8,9 +8,28 @@
   var toggle = panel.querySelector("[data-narrator-toggle]");
   var speed = panel.querySelector("[data-narrator-speed]");
   var privacy = panel.querySelector("[data-narrator-privacy]");
+  var viewport = window.visualViewport;
+  var viewportFrame = 0;
   var current = null;
   var rate = 0.85;
   var rates = [0.75, 0.85, 1, 1.25, 1.5, 1.75, 2];
+
+  function fitViewport() {
+    // Pinch zoom changes the visible bounds without resizing the layout viewport.
+    var zoomed = viewport.scale > 1;
+    panel.style.setProperty("--narrator-viewport-right", zoomed ? (viewport.offsetLeft + viewport.width) + "px" : "");
+    panel.style.setProperty("--narrator-viewport-bottom", zoomed ? (viewport.offsetTop + viewport.height) + "px" : "");
+    panel.style.setProperty("--narrator-viewport-width", zoomed ? viewport.width + "px" : "");
+    panel.style.setProperty("--narrator-viewport-height", zoomed ? viewport.height + "px" : "");
+  }
+
+  function queueViewportFit() {
+    if (panel.hidden || viewportFrame) return;
+    viewportFrame = window.requestAnimationFrame(function () {
+      viewportFrame = 0;
+      if (!panel.hidden) fitViewport();
+    });
+  }
 
   function normalize(text) {
     return String(text || "").replace(/\s+/g, " ").trim();
@@ -199,6 +218,7 @@
     };
     var item = current;
     panel.hidden = false;
+    if (viewport) fitViewport();
     privacy.hidden = !item.private;
     setRate(options.rate || rate);
     if (!item.parts.length) failed("Aucun texte français à lire.");
@@ -219,6 +239,10 @@
   panel.querySelector("[data-narrator-restart]").addEventListener("click", device);
   panel.querySelector("[data-narrator-close]").addEventListener("click", function () { stop(true); });
   speed.addEventListener("change", function () { setRate(speed.value); });
+  if (viewport) {
+    viewport.addEventListener("resize", queueViewportFit);
+    viewport.addEventListener("scroll", queueViewportFit, { passive: true });
+  }
   panel.addEventListener("click", function () {
     if (!current || !current.options.range) return;
     var selection = window.getSelection();

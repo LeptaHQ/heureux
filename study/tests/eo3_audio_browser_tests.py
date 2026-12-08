@@ -21,6 +21,7 @@ from study.expression.eo.tache_3.responses import response_text
 
 from . import factories
 from .browser_server import BrowserLiveServerThread
+from .test_eo3_audio import TIMING
 
 
 @override_settings(
@@ -195,6 +196,32 @@ class EO3AudioBrowserTests(StaticLiveServerTestCase):
         ))""")
         self.assertTrue(audio.evaluate("audio => audio.paused"))
         expect(toggle).to_have_attribute("aria-pressed", "false")
+        self.assertFalse(self.errors, self.errors)
+
+    def test_timed_inline_player_and_speed_menu_fit_on_narrow_subject_pages(self):
+        EO3Narration.objects.filter(pk=self.spec.fingerprint).update(timing=TIMING)
+        self.page.set_viewport_size({"width": 320, "height": 740})
+        self.page.goto(self.live_server_url + prompt_detail_url(self.prompt))
+        player = self.page.locator("[data-eo3-player]")
+        expect(player.locator("[data-eo3-read-along-toggle]")).to_be_visible()
+        expect(player.locator("[data-eo3-nav]")).to_have_count(2)
+        row = player.locator(".eo3-audio__row")
+        self.assertTrue(row.evaluate("""row => {
+          const bounds = row.getBoundingClientRect();
+          return [...row.querySelectorAll("a, button, input")].every(control => {
+            const box = control.getBoundingClientRect();
+            return !box.width || (box.left >= bounds.left - 1 && box.right <= bounds.right + 1);
+          });
+        }"""))
+
+        speed = player.locator("[data-eo3-speed-toggle]")
+        speed.scroll_into_view_if_needed()
+        speed.click()
+        menu = player.get_by_role("menu")
+        expect(menu).to_be_in_viewport(ratio=0.99)
+        menu.get_by_role("menuitemradio", name="1,25×", exact=True).click()
+        expect(menu).to_be_hidden()
+        self.assertEqual(player.locator("[data-eo3-audio]").evaluate("audio => audio.playbackRate"), 1.25)
         self.assertFalse(self.errors, self.errors)
 
     def test_read_along_highlights_the_spoken_word_without_changing_the_text(self):

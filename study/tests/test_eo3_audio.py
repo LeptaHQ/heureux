@@ -649,18 +649,21 @@ class EO3OnDemandNarrationTests(TestCase):
 
         with patch("study.audio.french.synthesize", return_value=(AUDIO, TIMING)) as provider:
             prepared = self.client.post(
-                presentation["prepare_url"], data=json.dumps({"confirm_cost": True, "pin": AUDIO_PIN}),
+                presentation["prepare_url"], data=json.dumps({
+                    "confirm_cost": True, "pin": AUDIO_PIN, "voice_id": "PrivateVoice",
+                }),
                 content_type="application/json",
             )
         self.assertEqual(prepared.status_code, 200, prepared.content)
         self.assertIn("data-eo3-audio", prepared.json()["html"])
         spec = provider.call_args.args[0]
-        self.assertEqual(spec.fingerprint, fingerprint)
+        self.assertEqual(spec.voice_id, "PrivateVoice")
+        self.assertNotEqual(spec.fingerprint, fingerprint)
         self.assertEqual(spec.text, "\n\n".join((
             self.model.source_prompts[0][1], "Mon introduction privée.",
             "Mon idée privée. Ma raison. Ma conséquence.", "Ma nuance.", "Ma conclusion.",
         )))
-        self.assertEqual(FrenchNarration.objects.get(pk=fingerprint).owner, self.user)
+        self.assertEqual(FrenchNarration.objects.get(pk=spec.fingerprint).owner, self.user)
         self.assertFalse(EO3Narration.objects.filter(pk=self.spec.fingerprint).exists())
 
         ready = self.edit(self.user, "Mon introduction privée.")[1]

@@ -734,6 +734,7 @@ class LiveConversationBrowserMixin:
     def test_native_voice_cancel_shared_pin_leaves_microphone_closed(self):
         self.open_live_pilot()
         self.start.click()
+        expect(self.pin_dialog.locator("[data-audio-voice-input]")).to_be_hidden()
         buttons = self.pin_dialog.get_by_role("button")
         expect(buttons).to_have_count(2)
         for width in (320, 1183):

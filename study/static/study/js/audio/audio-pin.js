@@ -10,7 +10,7 @@
     return error;
   }
 
-  function requestPin(message, signal, prompt) {
+  function requestPin(message, signal, prompt, voiceId) {
     if (signal && signal.aborted) return Promise.reject(cancelled());
     if (!dialog || typeof dialog.showModal !== "function") {
       return Promise.reject(new Error("Le formulaire PIN est indisponible. Rechargez la page."));
@@ -20,6 +20,10 @@
     return new Promise(function (resolve, reject) {
       var form = dialog.querySelector("[data-audio-pin-form]");
       var input = dialog.querySelector("[data-audio-pin-input]");
+      var voiceField = dialog.querySelector("[data-audio-voice-field]");
+      var voiceInput = dialog.querySelector("[data-audio-voice-input]");
+      var chooseVoice = Boolean(prompt && prompt.chooseVoice && voiceInput);
+      var customPrompt = prompt && prompt.title;
       var status = dialog.querySelector("[data-audio-pin-error]");
       var cancelButtons = dialog.querySelectorAll("[data-audio-pin-cancel]");
       var previousFocus = document.activeElement;
@@ -32,13 +36,18 @@
         submitButton.title = label;
         submitButton.setAttribute("aria-label", label);
       }
-      if (prompt) {
+      if (customPrompt) {
         title.textContent = prompt.title;
         description.textContent = prompt.description;
         setAction(prompt.action);
       }
       var settled = false;
       input.value = "";
+      if (voiceField && voiceInput) {
+        voiceField.hidden = !chooseVoice;
+        voiceInput.disabled = !chooseVoice;
+        voiceInput.value = chooseVoice ? voiceId || "" : "";
+      }
       input.setAttribute("aria-invalid", message ? "true" : "false");
       status.textContent = message || "";
 
@@ -46,6 +55,11 @@
         if (settled) return;
         settled = true;
         input.value = "";
+        if (voiceField && voiceInput) {
+          voiceInput.value = "";
+          voiceInput.disabled = true;
+          voiceField.hidden = true;
+        }
         form.removeEventListener("submit", submit);
         dialog.removeEventListener("cancel", close);
         dialog.removeEventListener("close", close);
@@ -53,7 +67,7 @@
         if (signal) signal.removeEventListener("abort", close);
         pending = false;
         if (dialog.open) dialog.close();
-        if (prompt) {
+        if (customPrompt) {
           title.textContent = originalTitle;
           description.textContent = originalDescription;
           setAction(originalAction);
@@ -68,7 +82,10 @@
       function close() { finish(null); }
       function submit(event) {
         event.preventDefault();
-        if (form.reportValidity()) finish(input.value);
+        if (!form.reportValidity()) return;
+        var credentials = {pin: input.value};
+        if (chooseVoice) credentials.voice_id = voiceInput.value;
+        finish(credentials);
       }
       form.addEventListener("submit", submit);
       dialog.addEventListener("cancel", close);
@@ -85,16 +102,15 @@
       return Promise.reject(new Error("La demande audio doit rester sur ce site."));
     }
     var original = JSON.parse(options.body);
-    function askThenSend(message) {
+    function askThenSend(message, voiceId) {
       if (prompt && prompt.onPrompt && !(options.signal && options.signal.aborted)) prompt.onPrompt();
-      return requestPin(message, options.signal, prompt).then(function (value) {
+      return requestPin(message, options.signal, prompt, voiceId).then(function (value) {
         if (value === null || (options.signal && options.signal.aborted)) throw cancelled();
         return send(value);
       });
     }
-    function send(pin) {
-      var payload = Object.assign({}, original);
-      if (pin !== undefined) payload.pin = pin;
+    function send(credentials) {
+      var payload = Object.assign({}, original, credentials);
       var request = Object.assign({}, options, {
         body: JSON.stringify(payload), redirect: "error"
       });
@@ -102,7 +118,7 @@
         if (response.status !== 403) return response;
         return response.clone().json().then(function (data) {
           if (data.error !== "pin_required" && data.error !== "pin_invalid") return response;
-          return askThenSend(data.error === "pin_invalid" ? data.message : "");
+          return askThenSend(data.error === "pin_invalid" ? data.message : "", payload.voice_id);
         });
       });
     }

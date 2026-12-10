@@ -63,10 +63,10 @@ def recording_url(source, fingerprint):
     return reverse("study:ee2_audio", args=_audio_args(source, fingerprint))
 
 
-def response_players(sources):
+def response_players(sources, *, voice_id=None):
     if not settings.FRENCH_AUDIO_ENABLED or not sources:
         return {}
-    saved = saved_narrations(sources.values(), require_journal=True, with_timing=True)
+    saved = saved_narrations(sources.values(), require_journal=True, with_timing=True, voice_id=voice_id)
     can_prepare = on_demand_enabled()
     players = {}
     for key, source in sources.items():
@@ -78,8 +78,7 @@ def response_players(sources):
             except NarrationError:
                 pass
             else:
-                if existing is None or spec.fingerprint != existing.recording.pk:
-                    prepare_url = reverse("study:ee2_audio_prepare", args=_audio_args(source, spec.fingerprint))
+                prepare_url = reverse("study:ee2_audio_prepare", args=_audio_args(source, spec.fingerprint))
         if existing is None and not prepare_url:
             continue
         player = {

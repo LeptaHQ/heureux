@@ -21,7 +21,7 @@ from study.db.querysets import published_writing_sujets
 from study.expression.ee import audio as writing_audio
 from study.expression.ee.responses import overrides_by_sujet, visible_writing_models, writing_subject_navigation
 from study.expression.eo.tache_3.audio import (
-    NarrationError, NarrationSource, SAMPLE_GROUP, matching_public_narration, narration_presentation,
+    ELEVENLABS_ID, NarrationError, NarrationSource, SAMPLE_GROUP, matching_public_narration, narration_presentation,
     narration_source, on_demand_enabled, personal_narrations, public_narration_sources, saved_narration,
     saved_narrations, saved_recordings, source_matches_recording, text_narration_spec,
 )
@@ -31,7 +31,7 @@ from study.expression.personalization import effective_response
 from study.navigation.routing import prompt_detail_url, subject_selection_url
 from study.expression.eo.tache_3.responses import reviewed_model
 from study.audio.french import (
-    SpeechError, accessible_recordings, enqueue, generate_prepared, media_url,
+    SpeechError, accessible_recordings, enqueue, generate_prepared, has_saved_recording, media_url,
     resolve_sources, saved_speech, speech_spec,
 )
 
@@ -213,7 +213,7 @@ def _requested_narration(model, fingerprint, user):
 
 
 @sensitive_variables("pin")
-def _prepare_on_demand(spec, group, user, owner=None, *, pin=None, refresh=False):
+def _prepare_on_demand(spec, user, owner=None, *, pin=None, refresh=False, voice_id=None):
     now = timezone.now()
     with transaction.atomic():
         # A crashed worker must not block every later request forever.
@@ -229,16 +229,22 @@ def _prepare_on_demand(spec, group, user, owner=None, *, pin=None, refresh=False
             fingerprint=spec.fingerprint,
             defaults={
                 "text": spec.text, "voice_id": spec.voice_id, "model_id": spec.model_id,
-                "target_group": group, "requested_by": user, "owner": owner,
+                "target_group": spec.group, "requested_by": user, "owner": owner,
             },
         )
         if recording.status == "working":
             raise NarrationError("La préparation est déjà en cours. Réessayez dans un instant.")
-        if not created and recording.status != "ready":
+        # A superseded take can still have saved media that depends on this journal.
+        if recording.status == "ready" or (
+            recording.status == "superseded"
+            and has_saved_recording(recording, current_only=True, voice_id=voice_id)
+        ):
+            return False
+        if not created:
             FrenchNarration.objects.filter(pk=recording.pk).update(
                 status="pending", created_at=now, requested_by=user,
             )
-    generate_prepared(spec.fingerprint, pin=pin, refresh=refresh)
+    return generate_prepared(spec.fingerprint, pin=pin, refresh=refresh, voice_id=voice_id)
 
 
 @sensitive_variables("data")
@@ -249,6 +255,14 @@ def _confirmed_preparation(request):
     if not isinstance(data, dict) or data.get("confirm_cost") is not True:
         raise ValueError
     return data
+
+
+def _preparation_voice_id(requested):
+    if isinstance(requested, str):
+        voice_id = requested.strip()
+        if not voice_id or ELEVENLABS_ID.fullmatch(voice_id):
+            return voice_id or None
+    raise SpeechError("voice_id", "Indiquez un ID de voix ElevenLabs valide.")
 
 
 @login_required
@@ -271,7 +285,9 @@ def ee2_audio_prepare(request, sujet_id, track, fingerprint):
         spec = text_narration_spec(group, source.text, source.owner_id)
         if spec.fingerprint != fingerprint:
             return _audio_json({"message": "La voix ou le texte a changé. Rechargez la page."}, 409)
-        saved = saved_narration(source, current_only=refresh, require_journal=True)
+        voice_id = _preparation_voice_id(data.get("voice_id", ""))
+        playback_voice = voice_id if refresh else None
+        saved = saved_narration(source, current_only=refresh, require_journal=True, voice_id=playback_voice)
         if saved is None:
             if not on_demand_enabled():
                 return _audio_json({"message": "La préparation audio n’est pas disponible."}, 503)
@@ -279,17 +295,21 @@ def ee2_audio_prepare(request, sujet_id, track, fingerprint):
                 return _audio_json({
                     "message": "Autorisez l’envoi de cette réponse personnelle à ElevenLabs.",
                 }, 403)
-            if EO3Narration.objects.filter(pk=fingerprint).exists():
+            if voice_id is not None:
+                spec = text_narration_spec(group, source.text, source.owner_id, voice_id=voice_id)
+            if EO3Narration.objects.filter(pk=spec.fingerprint).exists():
                 raise NarrationError("L’enregistrement est vide ou incohérent. Faites-le vérifier avant de le recréer.")
             authorize_audio_generation(request, data.get("pin"))
-            _prepare_on_demand(
-                spec, group, request.user, owner=request.user if source.owner_id is not None else None,
-                pin=data.get("pin"), refresh=refresh,
+            generated = _prepare_on_demand(
+                spec, request.user, owner=request.user if source.owner_id is not None else None,
+                pin=data.get("pin"), refresh=refresh, voice_id=voice_id,
             )
-        player = writing_audio.response_players({"response": source}).get("response")
+            if generated:
+                playback_voice = voice_id
+        player = writing_audio.response_players({"response": source}, voice_id=playback_voice).get("response")
         if not player or not player["ready"]:
             raise NarrationError("L’enregistrement n’est pas disponible. Rechargez la page.")
-    except AudioPinError as exc:
+    except (AudioPinError, SpeechError) as exc:
         return _audio_json({"error": exc.code, "message": str(exc)}, exc.status)
     except NarrationError as exc:
         return _audio_json({
@@ -325,19 +345,25 @@ def eo3_audio_prepare(request, group, fingerprint):
         if spec is None:
             return _audio_json({"message": "La voix ou le texte a changé. Rechargez la page."}, 409)
         refresh = data.get("refresh") is True
+        voice_id = _preparation_voice_id(data.get("voice_id", "")) if on_demand else None
+        playback_voice = voice_id if refresh else None
         source = NarrationSource(spec.group, spec.text, request.user.pk if personal is not None else None)
         saved = saved_narration(
-            source, public_sources=public_narration_sources(model), current_only=refresh,
+            source, public_sources=public_narration_sources(model), current_only=refresh, voice_id=playback_voice,
         )
-        if saved is None and EO3Narration.objects.filter(pk=fingerprint).exists():
+        if saved is None and voice_id is not None:
+            spec = text_narration_spec(source.group, source.text, source.owner_id, voice_id=voice_id)
+        if saved is None and EO3Narration.objects.filter(pk=spec.fingerprint).exists():
             raise NarrationError("L’enregistrement est vide ou incohérent. Faites-le vérifier avant de le recréer.")
         if saved is None and on_demand:
             authorize_audio_generation(request, data.get("pin"))
-            _prepare_on_demand(
-                spec, model.group, request.user,
+            generated = _prepare_on_demand(
+                spec, request.user,
                 owner=request.user if personal is not None else None,
-                pin=data.get("pin"), refresh=refresh,
+                pin=data.get("pin"), refresh=refresh, voice_id=voice_id,
             )
+            if generated:
+                playback_voice = voice_id
         elif saved is None:
             if not settings.EO3_AUDIO_SAMPLE_ENABLED:
                 return _audio_json({"message": "La préparation du premier extrait est désactivée."}, 403)
@@ -350,7 +376,7 @@ def eo3_audio_prepare(request, group, fingerprint):
                 },
             )
             generate_prepared(fingerprint, pin=data.get("pin"), refresh=refresh)
-    except AudioPinError as exc:
+    except (AudioPinError, SpeechError) as exc:
         return _audio_json({"error": exc.code, "message": str(exc)}, exc.status)
     except NarrationError as exc:
         return _audio_json({
@@ -362,6 +388,7 @@ def eo3_audio_prepare(request, group, fingerprint):
             TIMED_PLAYER, {
                 "audio": narration_presentation(
                     model, personal, request.user.pk if personal is not None else None,
+                    voice_id=playback_voice,
                 ),
                 "player_id": "eo3-response-player" if data.get("player_id") == "eo3-response-player" else "",
             }, request,

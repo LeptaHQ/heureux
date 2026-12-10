@@ -18,8 +18,8 @@
     var writing = player.hasAttribute("data-timed-response");
     var privateResponse = player.hasAttribute("data-timed-private");
     (onDemand && !refreshing ? Promise.resolve(true) : window.HeureuxConfirm(refreshing ? {
-      message: "L’enregistrement conservé reste disponible. Créer un nouvel audio avec le texte " +
-        "et la voix actuels ? Cette action consomme des crédits ElevenLabs et nécessite votre code PIN.",
+      message: "L’enregistrement conservé reste disponible. Préparer le texte actuel avec la voix par défaut " +
+        "ou une autre voix ? Seul un nouvel enregistrement consomme des crédits ElevenLabs.",
       label: "Continuer avec le code PIN", tone: "safe", icon: "download", title: "Créer un nouvel audio"
     } : {
       message: "Préparer uniquement le premier extrait Culture, sujet 1 (" +
@@ -48,13 +48,14 @@
         })
       }, writing ? {
         confirmBeforeSend: true,
+        chooseVoice: onDemand,
         title: "Nouvel audio ElevenLabs",
         description: (privateResponse
           ? "La consigne et votre réponse personnelle seront envoyées à ElevenLabs pour créer un enregistrement privé. "
           : "La consigne et cette réponse seront enregistrées et réutilisées lors des prochaines écoutes. ") +
           "Cette préparation consomme des crédits ElevenLabs.",
         action: "Autoriser et générer l'audio"
-      } : undefined).then(function (response) {
+      } : onDemand ? { confirmBeforeSend: refreshing, chooseVoice: true } : undefined).then(function (response) {
         return response.json().then(function (data) {
           if (!response.ok) throw new Error(data.message || "Préparation indisponible.");
           return data;

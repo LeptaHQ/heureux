@@ -129,11 +129,11 @@ def saved_speech(text, user_id, owner_id):
     ).first()
 
 
-def has_saved_recording(recording, *, current_only=False):
+def has_saved_recording(recording, *, current_only=False, voice_id=None):
     if recording.target_group:
         return saved_narration(NarrationSource(
             recording.target_group, recording.text, recording.owner_id,
-        ), current_only=current_only,
+        ), current_only=current_only, voice_id=voice_id,
             require_journal=recording.target_group.startswith(EE2_NARRATION_PREFIX),
         ) is not None
     return saved_speech(
@@ -166,24 +166,29 @@ def enqueue(spec, user_id, owner_id):
 
 
 @sensitive_variables("pin")
-def generate_prepared(fingerprint, *, pin=None, refresh=False):
+def generate_prepared(fingerprint, *, pin=None, refresh=False, voice_id=None):
     with transaction.atomic():
         budget, _ = FrenchNarrationBudget.objects.get_or_create(pk=1)
         budget = FrenchNarrationBudget.objects.select_for_update().get(pk=budget.pk)
         recording = FrenchNarration.objects.select_for_update().get(pk=fingerprint)
         if recording.status == "ready":
             return False
-        if recording.status == "pending" and has_saved_recording(recording, current_only=refresh):
-            recording.status = "superseded"
-            recording.save(update_fields=["status"])
+        on_demand = bool(recording.target_group) and on_demand_enabled()
+        if not on_demand:
+            voice_id = None
+        if recording.status in ("pending", "superseded") and has_saved_recording(
+            recording, current_only=refresh, voice_id=voice_id if refresh else None,
+        ):
+            if recording.status == "pending":
+                recording.status = "superseded"
+                recording.save(update_fields=["status"])
             return False
         require_generation_pin(pin)
-        on_demand = bool(recording.target_group) and on_demand_enabled()
         if recording.target_group.startswith(EE2_NARRATION_PREFIX):
             if not settings.FRENCH_AUDIO_ENABLED or not on_demand:
                 raise NarrationError("La préparation audio pour la tâche 2 est désactivée.")
             # The preparation view has authorized this exact saved text and owner.
-            spec = text_narration_spec(recording.target_group, recording.text, recording.owner_id)
+            spec = text_narration_spec(recording.target_group, recording.text, recording.owner_id, voice_id=voice_id)
         elif on_demand:
             if not settings.EO3_AUDIO_ENABLED:
                 raise NarrationError("EO3 narration is disabled.")
@@ -192,9 +197,9 @@ def generate_prepared(fingerprint, *, pin=None, refresh=False):
             if model is None:
                 raise NarrationError("This response is no longer available.")
             if recording.owner_id is not None:
-                spec = text_narration_spec(model.group, recording.text, recording.owner_id)
+                spec = text_narration_spec(model.group, recording.text, recording.owner_id, voice_id=voice_id)
             else:
-                _, spec = matching_public_narration(model, fingerprint)
+                _, spec = matching_public_narration(model, fingerprint, voice_id=voice_id)
                 if spec is None:
                     raise NarrationError("The response or synthesis settings changed. Request a new recording.")
         elif recording.target_group:

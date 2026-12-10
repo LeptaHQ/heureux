@@ -23,6 +23,7 @@ from study.models import EO3Narration, FrenchNarration, FrenchNarrationBudget
 
 
 OUTPUT_FORMAT = "mp3_44100_64"
+ELEVENLABS_ID = re.compile(r"[A-Za-z0-9_-]{1,128}")
 MAX_AUDIO_BYTES = 8 * 1024 * 1024
 # Base64 audio plus per-character alignment for at most 10,000 characters.
 MAX_TIMED_RESPONSE_BYTES = 16 * 1024 * 1024
@@ -169,15 +170,15 @@ def public_narration_sources(model):
     return sources
 
 
-def narration_spec(model, personal=None, owner_id=None):
+def narration_spec(model, personal=None, owner_id=None, *, voice_id=None):
     """Spec for the reviewed model, or for ``owner_id``'s edited copy of it."""
     source = narration_source(model, personal, owner_id)
-    return text_narration_spec(source.group, source.text, source.owner_id)
+    return text_narration_spec(source.group, source.text, source.owner_id, voice_id=voice_id)
 
 
-def matching_public_narration(model, fingerprint):
+def matching_public_narration(model, fingerprint, *, voice_id=None):
     for edition in model.editions():
-        spec = narration_spec(edition)
+        spec = narration_spec(edition, voice_id=voice_id)
         if spec.fingerprint == fingerprint:
             return edition, spec
     return model, None
@@ -202,12 +203,12 @@ def narration_text(model, personal=None):
     return "\n\n".join(paragraphs)
 
 
-def text_narration_spec(group, text, owner_id=None):
-    voice = settings.ELEVENLABS_VOICE_ID
+def text_narration_spec(group, text, owner_id=None, *, voice_id=None):
+    voice = settings.ELEVENLABS_VOICE_ID if voice_id is None else voice_id
     model_id = settings.ELEVENLABS_MODEL_ID
-    if not re.fullmatch(r"[A-Za-z0-9_-]{1,128}", voice):
+    if not ELEVENLABS_ID.fullmatch(voice):
         raise NarrationError("Set ELEVENLABS_VOICE_ID to the selected French voice ID.")
-    if not re.fullmatch(r"[A-Za-z0-9_-]{1,128}", model_id):
+    if not ELEVENLABS_ID.fullmatch(model_id):
         raise NarrationError("Set ELEVENLABS_MODEL_ID to a supported text-to-speech model ID.")
     if not text.strip() or len(text) > 10000:
         raise NarrationError("The response exceeds the 10,000-character narration limit.")
@@ -250,7 +251,7 @@ def source_matches_recording(source, recording):
 
 
 def saved_narrations(
-    sources, *, public_sources=None, current_only=False, require_journal=False, with_timing=False,
+    sources, *, public_sources=None, current_only=False, require_journal=False, with_timing=False, voice_id=None,
 ):
     """Use subject/owner-bound saved takes; unverifiable legacy takes require an exact text match."""
     sources = list(dict.fromkeys(sources))
@@ -269,7 +270,7 @@ def saved_narrations(
     for source in sources:
         current = narration_fingerprint(
             source.group, source.text, source.owner_id,
-            settings.ELEVENLABS_VOICE_ID, settings.ELEVENLABS_MODEL_ID,
+            settings.ELEVENLABS_VOICE_ID if voice_id is None else voice_id, settings.ELEVENLABS_MODEL_ID,
         )
         best_rank = None
         for recording in rows.get(source.group, ()):
@@ -299,10 +300,10 @@ def saved_narrations(
     return result
 
 
-def saved_narration(source, *, public_sources=(), current_only=False, require_journal=False):
+def saved_narration(source, *, public_sources=(), current_only=False, require_journal=False, voice_id=None):
     return saved_narrations(
         [source], public_sources={source.group: public_sources},
-        current_only=current_only, require_journal=require_journal,
+        current_only=current_only, require_journal=require_journal, voice_id=voice_id,
     ).get(source)
 
 
@@ -332,11 +333,11 @@ def on_demand_enabled():
     )
 
 
-def narration_presentation(model, personal=None, owner_id=None):
+def narration_presentation(model, personal=None, owner_id=None, *, voice_id=None):
     if not settings.EO3_AUDIO_ENABLED or model is None:
         return None
     source = narration_source(model, personal, owner_id)
-    saved = saved_narration(source, public_sources=public_narration_sources(model))
+    saved = saved_narration(source, public_sources=public_narration_sources(model), voice_id=voice_id)
     if saved is not None:
         recording = saved.recording
         try:
@@ -353,10 +354,7 @@ def narration_presentation(model, personal=None, owner_id=None):
             ]),
             "refresh_url": reverse("study:eo3_audio_prepare", args=[
                 model.group.removeprefix("eo/tache-3/"), current.fingerprint,
-            ]) if (
-                current is not None and current.fingerprint != recording.fingerprint
-                and on_demand_enabled()
-            ) else "",
+            ]) if current is not None and on_demand_enabled() else "",
             "sample_issue": "", "sample_attempted": False, "sample_status": "",
             "characters": len(source.text), "sample_voice": "",
         }

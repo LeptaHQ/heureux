@@ -75,12 +75,12 @@ class SavedSubjectAudioTests(TestCase):
             )
         return spec
 
-    def prepare(self, *, refresh=False, pin=None):
+    def prepare(self, *, refresh=False, pin=None, **data):
         spec = narration_spec(self.model)
         return self.client.post(reverse("study:eo3_audio_prepare", args=[
             self.model.group.removeprefix("eo/tache-3/"), spec.fingerprint,
         ]), {
-            "confirm_cost": True, "refresh": refresh, "pin": pin,
+            "confirm_cost": True, "refresh": refresh, "pin": pin, **data,
         }, content_type="application/json")
 
     def edit(self, introduction):
@@ -158,9 +158,52 @@ class SavedSubjectAudioTests(TestCase):
     def test_a_genuinely_missing_recording_uses_new_voice_and_requires_pin(self, provider):
         with self.settings(ELEVENLABS_VOICE_ID="NewVoice"):
             self.assertEqual(self.prepare().json()["error"], "pin_required")
-            self.assertEqual(self.prepare(pin=AUDIO_PIN).status_code, 200)
+            self.assertEqual(self.prepare(pin=AUDIO_PIN, voice_id="  ").status_code, 200)
         self.assertEqual(provider.call_args.args[0].voice_id, "NewVoice")
         provider.assert_called_once()
+
+    @patch("study.audio.french.synthesize", return_value=(AUDIO, TIMING))
+    def test_explicit_voice_change_keeps_the_default_take_and_reuses_the_selected_voice(self, provider):
+        old = self.take()
+        group = self.model.group.removeprefix("eo/tache-3/")
+        old_url = reverse("study:eo3_audio", args=[group, old.fingerprint])
+        voice = "  Chosen_voice-1  "
+        cached = self.prepare(voice_id=voice)
+        self.assertEqual(cached.status_code, 200, cached.content)
+        self.assertIn(f'src="{old_url}"', cached.json()["html"])
+        self.assertFalse(FrenchNarrationBudget.objects.exists())
+        self.assertEqual(self.prepare(refresh=True, voice_id=voice).json()["error"], "pin_required")
+        provider.assert_not_called()
+
+        ready = self.prepare(refresh=True, voice_id=voice, pin=AUDIO_PIN)
+        self.assertEqual(ready.status_code, 200, ready.content)
+        spec = provider.call_args.args[0]
+        self.assertEqual(spec.voice_id, voice.strip())
+        self.assertEqual(spec.text, old.text)
+        new_url = reverse("study:eo3_audio", args=[group, spec.fingerprint])
+        self.assertIn(f'src="{new_url}"', ready.json()["html"])
+        reused = self.prepare(refresh=True, voice_id=voice)
+        self.assertEqual(reused.status_code, 200, reused.content)
+        self.assertIn(f'src="{new_url}"', reused.json()["html"])
+        default = self.prepare(refresh=True, voice_id="")
+        self.assertEqual(default.status_code, 200, default.content)
+        self.assertIn(f'src="{old_url}"', default.json()["html"])
+        self.assertEqual(narration_presentation(self.model)["url"], old_url)
+        for url in (old_url, new_url):
+            self.assertEqual(self.client.get(url).content, AUDIO)
+        self.assertEqual(FrenchNarrationBudget.objects.get().reserved_characters, len(old.text))
+        provider.assert_called_once_with(spec, timing=True)
+
+    @patch("study.audio.french.synthesize")
+    def test_invalid_voice_ids_do_not_queue_or_reserve_audio(self, provider):
+        for voice in (None, 42, "not/a/voice", "a" * 129):
+            with self.subTest(voice=voice):
+                reply = self.prepare(voice_id=voice, pin=AUDIO_PIN)
+                self.assertEqual(reply.status_code, 400, reply.content)
+                self.assertEqual(reply.json()["error"], "voice_id")
+        self.assertFalse(FrenchNarration.objects.exists())
+        self.assertFalse(FrenchNarrationBudget.objects.exists())
+        provider.assert_not_called()
 
     def test_earlier_private_take_remains_owner_only_after_edit_and_voice_change(self):
         first = self.edit("Ma première introduction.")
@@ -266,13 +309,19 @@ class SavedWritingAudioTests(TestCase):
         self.assertEqual(self.prepare(player, confirm_cost=True).json()["error"], "pin_required")
         self.assertFalse(FrenchNarration.objects.exists())
 
-        payload = {"confirm_cost": True, "pin": AUDIO_PIN, "text": "Ne pas envoyer ce texte."}
+        payload = {
+            "confirm_cost": True, "pin": AUDIO_PIN, "voice_id": "  WritingVoice  ",
+            "text": "Ne pas envoyer ce texte.",
+        }
         ready = self.prepare(player, **payload)
         self.assertEqual(ready.status_code, 200, ready.content)
         self.assertIn("data-timed-download", ready.json()["html"])
-        self.assertEqual(self.prepare(player, **payload).status_code, 200)
         spec = provider.call_args.args[0]
+        self.assertEqual(spec.voice_id, "WritingVoice")
         self.assertEqual(spec.text, f"{self.sujet.prompt}\n\nBonjour, l’équipe !\n\nVoici mon article.")
+        cached = self.prepare(player, confirm_cost=True, voice_id="AnotherVoice")
+        self.assertEqual(cached.status_code, 200, cached.content)
+        self.assertEqual(cached.json()["html"], ready.json()["html"])
         provider.assert_called_once_with(spec, timing=True)
         self.assertEqual(FrenchNarrationBudget.objects.get().reserved_characters, len(spec.text))
 
@@ -306,14 +355,16 @@ class SavedWritingAudioTests(TestCase):
                     )
                     player = self.detail(sujet).context["primary_version_card"]["audio"]
                 provider.reset_mock()
-                denied = self.prepare(player, confirm_cost=True, pin=AUDIO_PIN)
+                payload = {"confirm_cost": True, "pin": AUDIO_PIN, "voice_id": "PrivateVoice"}
+                denied = self.prepare(player, **payload)
                 self.assertEqual(denied.status_code, 403)
                 self.assertIn("ElevenLabs", denied.json()["message"])
                 provider.assert_not_called()
-                ready = self.prepare(player, confirm_cost=True, consent=True, pin=AUDIO_PIN)
+                ready = self.prepare(player, consent=True, **payload)
                 self.assertEqual(ready.status_code, 200, ready.content)
                 spec = provider.call_args.args[0]
                 self.assertEqual(spec.text, f"{sujet.prompt}\n\n{body}")
+                self.assertEqual(spec.voice_id, "PrivateVoice")
                 provider.assert_called_once_with(spec, timing=True)
                 self.assertEqual(FrenchNarration.objects.get(pk=spec.fingerprint).owner, self.user)
 
@@ -329,9 +380,38 @@ class SavedWritingAudioTests(TestCase):
                 self.assertEqual(self.client.get(stale["url"]).status_code, 404)
                 self.assertEqual(self.playlist(sujet)["tracks"], [])
                 self.assertEqual(self.prepare(
-                    player, confirm_cost=True, consent=True, pin=AUDIO_PIN,
+                    player, consent=True, **payload,
                 ).status_code, 404)
                 self.client.force_login(self.user)
+
+    @patch("study.audio.french.synthesize")
+    def test_refresh_reuses_superseded_voice_saved_during_preparation(self, provider):
+        personal = PersonalWritingResponse.objects.create(user=self.user, sujet=self.sujet, body="Ma réponse.")
+        player = self.detail(self.sujet).context["personal_audio"]
+        source = response_sources(self.sujet, self.sujet, [], personal, self.user.pk)["personal"]
+        spec = text_narration_spec(source.group, source.text, source.owner_id, voice_id="EarlierVoice")
+
+        def finish_other_preparation(request, pin):
+            EO3Narration.objects.create(
+                pk=spec.fingerprint, group=spec.group, voice_id=spec.voice_id,
+                model_id=spec.model_id, audio=AUDIO, timing=TIMING,
+            )
+            FrenchNarration.objects.create(
+                pk=spec.fingerprint, target_group=spec.group, text=spec.text, owner=self.user,
+                voice_id=spec.voice_id, model_id=spec.model_id, status="superseded",
+            )
+
+        with patch("study.views.audio.authorize_audio_generation", side_effect=finish_other_preparation):
+            ready = self.prepare(
+                player, confirm_cost=True, refresh=True, consent=True, pin=AUDIO_PIN, voice_id=spec.voice_id,
+            )
+        self.assertEqual(ready.status_code, 200, ready.content)
+        url = reverse("study:ee2_audio", args=[self.sujet.pk, source.group.rsplit("/", 1)[-1], spec.fingerprint])
+        self.assertIn(f'src="{url}"', ready.json()["html"])
+        self.assertEqual(self.client.get(url).content, AUDIO)
+        self.assertEqual(FrenchNarration.objects.get(pk=spec.fingerprint).status, "superseded")
+        self.assertFalse(FrenchNarrationBudget.objects.exists())
+        provider.assert_not_called()
 
     @patch("study.audio.french.synthesize")
     def test_saved_series_matches_subject_order_skips_orphans_and_reuses_equivalents(self, provider):

@@ -360,7 +360,7 @@ class InAppSampleTests(TestCase):
     @patch("study.audio.french.synthesize", return_value=(AUDIO, TIMING))
     def test_one_authorized_public_sample_writes_current_eo3_cache_and_reuses(self, provider):
         self.assertEqual(narration_presentation(self.model)["prepare_url"], self.url)
-        response = self.prepare()
+        response = self.prepare(voice_id="NotTheAuditionVoice")
         self.assertEqual(response.status_code, 200)
         self.assertIn("data-eo3-audio", response.json()["html"])
         self.assertEqual(bytes(EO3Narration.objects.get().audio), AUDIO)

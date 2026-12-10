@@ -18,7 +18,7 @@
       <p class="ee-subject-consigne__summary">{{ summary_text }}</p>
       <p class="ee-subject-consigne__subject"><strong>Sujet :</strong> {{ subject_text }}</p>
     {% else %}
-      <p>{{ subject_text|linebreaksbr }}</p>
+      <p{% if timed %} data-eo3-read-prompt{% endif %}>{{ subject_text|linebreaksbr }}</p>
     {% endif %}
   </div>
 </section>

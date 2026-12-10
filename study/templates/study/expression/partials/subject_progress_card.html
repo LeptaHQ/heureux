@@ -1,0 +1,7 @@
+    <div class="card section-card response-sidebar-card response-sidebar-card--status">
+      <div class="spine-label">Progression du sujet</div>
+      {% include "study/expression/partials/subject_progress_control.html" with hide_help=True %}
+      {% if subject_progress.started_at %}
+        <dl class="kv" {% if writing_sujet %}data-writing-sujet-progress-started="{{ writing_sujet.pk }}"{% else %}data-subject-progress-started="{{ response.pk }}"{% endif %}><div><dt>Commencée</dt><dd>{{ subject_progress.started_at|date:"j M Y" }}</dd></div></dl>
+      {% endif %}
+    </div>

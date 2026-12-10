@@ -4094,7 +4094,7 @@ def writing_sujet_detail(request, part_slug, task_slug, sujet_id):
     personal_audio = None
     cached_playlist_url = ""
     if tache == 2 and settings.FRENCH_AUDIO_ENABLED:
-        players = response_players(response_sources(canonical.pk, version_cards, personal, request.user.pk))
+        players = response_players(response_sources(sujet, canonical, version_cards, personal, request.user.pk))
         personal_audio = players.get("personal")
         for version in version_cards:
             version["audio"] = players.get(version["copy_key"])

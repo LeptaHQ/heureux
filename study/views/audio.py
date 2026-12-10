@@ -55,20 +55,32 @@ def _ee2_subjects():
     )
 
 
-def _ee2_audio_sources(sujets, user, *, primary_only=False):
-    overrides = overrides_by_sujet(user, [sujet.pk for sujet in sujets])
+def _ee2_audio_sources(sujets, canonical_slugs, user, *, primary_only=False):
+    def canonical_slug(sujet):
+        return canonical_slugs.get(sujet.slug, sujet.slug)
+
+    canonicals = {
+        row.slug: row for row in _ee2_subjects().filter(
+            task_id=sujets[0].task_id, slug__in={canonical_slug(sujet) for sujet in sujets},
+        )
+    }
+    ids = [row.pk for row in canonicals.values()]
+    overrides = overrides_by_sujet(user, ids)
     personals = {
         personal.sujet_id: personal for personal in PersonalWritingResponse.objects.filter(
-            user=user, sujet_id__in=[sujet.pk for sujet in sujets],
+            user=user, sujet_id__in=ids,
         ).only("sujet_id", "body")
     }
     result = {}
     for sujet in sujets:
-        personal = personals.get(sujet.pk)
-        cards = visible_writing_models(sujet, overrides.get(sujet.pk, {}), has_personal=personal is not None)
+        canonical = canonicals.get(canonical_slug(sujet))
+        if canonical is None:
+            continue
+        personal = personals.get(canonical.pk)
+        cards = visible_writing_models(canonical, overrides.get(canonical.pk, {}), has_personal=personal is not None)
         if primary_only:
             cards = () if personal is not None else cards[:1]
-        result[sujet.slug] = writing_audio.response_sources(sujet.pk, cards, personal, user.pk)
+        result[sujet.pk] = writing_audio.response_sources(sujet, canonical, cards, personal, user.pk)
     return result
 
 
@@ -83,13 +95,10 @@ def ee2_audio_playlist(request, sujet_id):
         selected, canonical, deduplicate=request.GET.get("deduplicate", "1") == "1",
     )
     remaining = items[start - 1:]
-    slugs = [canonical.get(item.slug, item.slug) for item in remaining]
-    sources = _ee2_audio_sources(
-        list(sujets.filter(task_id=selected.task_id, slug__in=slugs)), request.user, primary_only=True,
-    )
+    sources = _ee2_audio_sources(remaining, canonical, request.user, primary_only=True)
     candidates = [
-        (position, item, next(iter(sources.get(slug, {}).values()), None))
-        for position, (item, slug) in enumerate(zip(remaining, slugs), start)
+        (position, item, next(iter(sources.get(item.pk, {}).values()), None))
+        for position, item in enumerate(remaining, start)
     ]
     ready = saved_narrations(
         [source for _, _, source in candidates if source is not None], require_journal=True,
@@ -247,15 +256,13 @@ def _confirmed_preparation(request):
 @sensitive_post_parameters("pin")
 @sensitive_variables("data")
 def ee2_audio_prepare(request, sujet_id, track, fingerprint):
-    sujet = get_object_or_404(_ee2_subjects(), pk=sujet_id)
-    if ee_writing_canonical_slug_by_slug(2).get(sujet.slug, sujet.slug) != sujet.slug:
-        raise Http404
+    sujet = get_object_or_404(_ee2_subjects().defer("versions"), pk=sujet_id)
     try:
         data = _confirmed_preparation(request)
     except (ValueError, UnicodeDecodeError):
         return _audio_json({"message": "Confirmez explicitement le coût de préparation de cet unique extrait."}, 400)
     group = writing_audio.narration_group(sujet_id, track)
-    sources = _ee2_audio_sources([sujet], request.user)[sujet.slug]
+    sources = _ee2_audio_sources([sujet], ee_writing_canonical_slug_by_slug(2), request.user).get(sujet.pk, {})
     source = next((source for source in sources.values() if source.group == group), None)
     if source is None:
         raise Http404

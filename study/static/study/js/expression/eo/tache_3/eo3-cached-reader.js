@@ -27,6 +27,8 @@
   var rate = 0.85;
   var repeatTwice = false;
   var playNumber = 1;
+  var lastTime = 0;
+  var priorSessionType;
   // A 10 ms local silent WAV preserves Safari's per-element user-gesture grant.
   var unlock = "data:audio/wav;base64,UklGRsQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YaAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA";
 
@@ -54,6 +56,22 @@
     audio.preservesPitch = true;
     if ("webkitPreservesPitch" in audio) audio.webkitPreservesPitch = true;
     renderTime();
+  }
+  function syncBackgroundLoop() {
+    // Let the browser loop before the track can end and close its locked-screen media session.
+    audio.loop = active && index >= 0 && document.hidden;
+  }
+  function setPlaybackSession(enabled) {
+    if (!navigator.audioSession) return;
+    try {
+      if (enabled) {
+        priorSessionType = navigator.audioSession.type;
+        navigator.audioSession.type = "playback";
+      } else if (priorSessionType !== undefined) {
+        if (navigator.audioSession.type === "playback") navigator.audioSession.type = priorSessionType;
+        priorSessionType = undefined;
+      }
+    } catch (error) { /* The browser may not allow setting the audio session. */ }
   }
   function render() {
     toggle.setAttribute("aria-pressed", String(active));
@@ -86,9 +104,12 @@
     phase = "idle";
     index = -1;
     tracks = [];
+    lastTime = 0;
+    audio.loop = false;
     audio.pause();
     audio.removeAttribute("src");
     audio.load();
+    setPlaybackSession(false);
     render();
     message(text);
   }
@@ -126,8 +147,10 @@
   }
   function loadTrack(number) {
     if (!active) return;
+    audio.pause();
     index = number;
     playNumber = 1;
+    lastTime = 0;
     var track = tracks[index];
     phase = "track-loading";
     title.textContent = "Sujet " + track.position + " · " + track.title;
@@ -139,9 +162,8 @@
       ? "Enregistrement précédent · le texte a été modifié." : "";
     panel.querySelector("[data-eo3-series-counter]").textContent =
       (index + 1) + " / " + tracks.length + " audios";
-    audio.loop = false;
+    syncBackgroundLoop();
     audio.src = track.audio_url;
-    audio.load();
     applyRate();
     play();
   }
@@ -191,6 +213,7 @@
     render();
     message("");
     document.dispatchEvent(new CustomEvent("heureux:speech-start", {detail: {source: source}}));
+    setPlaybackSession(true);
     audio.src = unlock;
     audio.play().catch(function () {
       if (active && token === epoch && index < 0) {
@@ -268,14 +291,36 @@
       render();
     }
   });
-  audio.addEventListener("ended", function () {
-    if (!active || index < 0 || !audio.ended) return;
+  function finishTrack(wrapped) {
+    lastTime = 0;
     if (repeatTwice && playNumber === 1) {
       playNumber = 2;
-      audio.currentTime = 0;
-      play();
+      if (wrapped) render();
+      else {
+        audio.currentTime = 0;
+        play();
+      }
     } else advance(false);
+  }
+  audio.addEventListener("ended", function () {
+    if (active && index >= 0 && audio.ended) finishTrack(false);
   });
+  function watchLoopBoundary() {
+    var previous = lastTime;
+    lastTime = audio.currentTime;
+    var duration = audio.duration;
+    if (!audio.loop || !active || phase !== "playing" || audio.paused ||
+        audio.currentSrc !== tracks[index].audio_url ||
+        !isFinite(duration) || duration <= 0) return;
+    // A native loop seeks to the beginning, not to an arbitrary point near it.
+    if (audio.seeking && lastTime > 0.05) return;
+    var startWindow = Math.min(duration / 4, 1);
+    if (previous >= Math.max(duration / 2, duration - 3) && lastTime < startWindow) finishTrack(true);
+  }
+  ["seeking", "timeupdate"].forEach(function (name) {
+    audio.addEventListener(name, watchLoopBoundary);
+  });
+  document.addEventListener("visibilitychange", syncBackgroundLoop);
   audio.addEventListener("error", function () { if (active && index >= 0 && audio.error) advance(true); });
   document.addEventListener("heureux:speech-start", function (event) {
     if (active && (!event.detail || event.detail.source !== source)) stop();

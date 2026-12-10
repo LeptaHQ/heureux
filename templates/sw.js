@@ -1,15 +1,15 @@
 {% load static %}/* Heureux service worker — offline app shell. */
-var CACHE = "heureux-v319";
+var CACHE = "heureux-v320";
 var SHELL = [
   "{% url 'offline' %}",
-  "{% static 'study/css/app.css' %}?v=331",
+  "{% static 'study/css/app.css' %}?v=332",
   "{% static 'study/js/theme-init.js' %}?v=4",
   "{% static 'study/js/audio/speech.js' %}?v=6",
   "{% static 'study/js/audio/audio-pin.js' %}?v=5",
   "{% static 'study/js/audio/narration.js' %}?v=5",
-  "{% static 'study/js/expression/eo/tache_3/audio-preparation.js' %}?v=8",
-  "{% static 'study/js/expression/eo/tache_3/eo3-audio.js' %}?v=13",
-  "{% static 'study/js/expression/eo/tache_3/eo3-cached-reader.js' %}?v=4",
+  "{% static 'study/js/expression/eo/tache_3/audio-preparation.js' %}?v=9",
+  "{% static 'study/js/expression/eo/tache_3/eo3-audio.js' %}?v=14",
+  "{% static 'study/js/expression/eo/tache_3/eo3-cached-reader.js' %}?v=5",
   "{% static 'study/js/review/flashcards.js' %}?v=5",
   "{% static 'study/js/app.js' %}?v=82",
   "{% static 'study/js/notes/selection-toolbar.js' %}?v=21",
@@ -17,7 +17,7 @@ var SHELL = [
   "{% static 'study/js/expression/eo/tache_2/eo2-question-languages.js' %}?v=2",
   "{% static 'study/js/expression/eo/tache_3/eo3-response-languages.js' %}?v=1",
   "{% static 'study/js/expression/subject-directory.js' %}?v=4",
-  "{% static 'study/js/expression/subject-progress.js' %}?v=8",
+  "{% static 'study/js/expression/subject-progress.js' %}?v=9",
   "{% static 'study/js/expression/subject-retry.js' %}?v=2",
   "{% static 'study/js/expression/ee/writing-word-count.js' %}?v=2",
   "{% static 'study/js/comprehension/comprehension-progress.js' %}?v=4",

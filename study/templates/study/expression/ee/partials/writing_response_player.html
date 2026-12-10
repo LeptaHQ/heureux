@@ -1,0 +1,10 @@
+{% load study_links %}
+{% if audio %}
+  {% if main %}
+    {% if previous_sujet %}{% subject_url 'study:writing_sujet_detail' part.slug task.slug previous_sujet.pk as previous_url %}{% endif %}
+    {% if next_sujet %}{% subject_url 'study:writing_sujet_detail' part.slug task.slug next_sujet.pk as next_url %}{% endif %}
+    {% include "study/audio/partials/timed_player.html" with audio=audio player_id="ee2-response-player" previous_url=previous_url next_url=next_url only %}
+  {% else %}
+    {% include "study/audio/partials/timed_player.html" with audio=audio player_id="ee2-response-"|add:copy_key lazy=True only %}
+  {% endif %}
+{% endif %}

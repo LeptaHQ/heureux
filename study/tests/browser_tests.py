@@ -3097,6 +3097,27 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.reload()
         expect(self.page.get_by_text("Aucun sujet ne correspond à ces filtres.")).to_be_visible()
 
+    def test_writing_detail_progress_card_resets_status_without_removing_saved_response(self):
+        part = factories.make_part("ee")
+        for slug in ("tache-1", "tache-2"):
+            with self.subTest(task=slug):
+                task = factories.make_task(part, slug)
+                sujet = factories.make_writing_sujet(task)
+                personal = PersonalWritingResponse.objects.create(user=self.user, sujet=sujet, body="Mon texte à garder.")
+                self.page.goto(self.live_server_url + reverse("study:writing_sujet_detail", args=["ee", slug, sujet.pk]))
+                card = self.page.locator(".response-sidebar-card--status")
+                expect(card.get_by_text("Progression du sujet")).to_be_visible()
+                expect(card.locator(".progress-status")).to_have_text("En cours")
+                expect(card.get_by_text("Commencée")).to_be_visible()
+                expect(card.locator("[data-subject-retry-key] button")).to_be_visible()
+                self.click_subject_marker(card.get_by_role("button", name=re.compile("^Remettre ce sujet à commencer :")))
+                expect(card.locator(".progress-status")).to_have_text("À commencer")
+                expect(card.get_by_text("Commencée")).to_have_count(0)
+                expect(self.page.locator(".t1-response__body")).to_contain_text(personal.body)
+                self.click_subject_marker(card.get_by_role("checkbox"))
+                expect(card.locator(".progress-status")).to_have_text("Terminé")
+                self.assertTrue(PersonalWritingResponse.objects.filter(pk=personal.pk, body=personal.body).exists())
+
     def test_ee2_formulations_match_the_subject_directory_layout(self):
         self._import_ee_writing_content()
         subjects_url = reverse("study:task_browse", args=["ee", "tache-2"])

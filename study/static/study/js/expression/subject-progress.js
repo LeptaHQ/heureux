@@ -94,6 +94,9 @@
       matchingProgress("control", id).forEach(function (control) {
         control.classList.toggle("is-complete", data.completed);
       });
+      if (progress.status === "new") {
+        matchingProgress("started", id).forEach(function (started) { started.remove(); });
+      }
       directory.progress(rows, old, progress.status, focus);
       matchingProgress("row", id).forEach(function (row) {
         var rowClass = config.prefix + "-progress-row";

@@ -1824,6 +1824,9 @@ class EeTacheThreePageTests(TestCase):
             source_key=key, source_path=detail_url, quote="Mon premier passage.",
             created_at=timezone.now() - timedelta(days=1),
         )
+        self.assertContains(
+            self.client.get(detail_url), f'data-subject-reset-form data-subject-response-id="{subject.pk}"',
+        )
         self.assertGreater(self.client.get(overview_url).context["subject_summary"]["progress"].started, 0)
         reset = self.client.post(url, {"completed": "0", "action": "reset"}, HTTP_X_REQUESTED_WITH="fetch")
         self.assertEqual(reset.json()["subject"], {"status": "new", "label": "À commencer"})

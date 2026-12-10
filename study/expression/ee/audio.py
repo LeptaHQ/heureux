@@ -1,5 +1,6 @@
 """Timed narration of EE2's displayed response versions."""
 
+import hashlib
 import json
 import re
 from html import unescape
@@ -20,6 +21,8 @@ def narration_group(sujet_id, track):
 
 
 def private_track(track):
+    if track.startswith("prompt-"):
+        track = track.split("-", 2)[-1]
     return track == "personal" or track.startswith("copy-")
 
 
@@ -31,18 +34,23 @@ def narration_text(body):
     return "\n\n".join(filter(None, (normalize_text(block) for block in text.split("\n\n"))))
 
 
-def response_sources(sujet_id, cards, personal, user_id):
+def response_sources(sujet, canonical, cards, personal, user_id):
+    prompt = normalize_text(sujet.prompt)
+    sujet_id = canonical.pk if prompt == normalize_text(canonical.prompt) else sujet.pk
+    prompt_key = hashlib.sha256(prompt.encode("utf-8")).hexdigest()[:16]
+
+    def source(track, body, owner=None):
+        return NarrationSource(narration_group(sujet_id, f"prompt-{prompt_key}-{track}"), f"{prompt}\n\n{body}", owner)
+
     sources = {}
     if personal is not None and (text := narration_text(personal.body)):
-        sources["personal"] = NarrationSource(narration_group(sujet_id, "personal"), text, user_id)
+        sources["personal"] = source("personal", text, user_id)
     for card in cards:
         if not (text := narration_text(card["content"]["body"])):
             continue
         private = card["content"].get("origin") == "personal"
         track = f"copy-{card['key']}" if private else card["key"]
-        sources[card["copy_key"]] = NarrationSource(
-            narration_group(sujet_id, track), text, user_id if private else None,
-        )
+        sources[card["copy_key"]] = source(track, text, user_id if private else None)
     return sources
 
 
@@ -75,7 +83,7 @@ def response_players(sources):
         if existing is None and not prepare_url:
             continue
         player = {
-            "response_only": True,
+            "writing": True,
             "private": source.owner_id is not None,
             "ready": existing is not None,
             "characters": len(source.text),

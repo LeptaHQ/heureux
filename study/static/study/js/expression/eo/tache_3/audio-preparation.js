@@ -15,7 +15,7 @@
     };
     var refreshing = button.hasAttribute("data-eo3-refresh");
     var onDemand = refreshing || button.hasAttribute("data-eo3-on-demand");
-    var responseOnly = player.hasAttribute("data-timed-response");
+    var writing = player.hasAttribute("data-timed-response");
     var privateResponse = player.hasAttribute("data-timed-private");
     (onDemand && !refreshing ? Promise.resolve(true) : window.HeureuxConfirm(refreshing ? {
       message: "L’enregistrement conservé reste disponible. Créer un nouvel audio avec le texte " +
@@ -36,7 +36,7 @@
         toggle.title = "Préparation de l’audio en cours…";
         toggle.setAttribute("aria-label", "Préparation de l’audio en cours");
       }
-      status.textContent = responseOnly ? "Préparation de l’enregistrement…" : onDemand ? "" :
+      status.textContent = writing ? "Préparation de l’enregistrement…" : onDemand ? "" :
         "Préparation en cours… Cela peut prendre jusqu’à deux minutes. " +
         "Ne relancez pas l’action : un délai dépassé peut tout de même être facturé.";
       var csrf = document.querySelector("[name=csrfmiddlewaretoken]");
@@ -46,12 +46,12 @@
         body: JSON.stringify({
           confirm_cost: true, player_id: player.id || "", refresh: refreshing, consent: privateResponse
         })
-      }, responseOnly ? {
+      }, writing ? {
         confirmBeforeSend: true,
         title: "Nouvel audio ElevenLabs",
         description: (privateResponse
-          ? "Votre réponse personnelle sera envoyée à ElevenLabs pour créer un enregistrement privé. "
-          : "Cette réponse sera enregistrée et réutilisée lors des prochaines écoutes. ") +
+          ? "La consigne et votre réponse personnelle seront envoyées à ElevenLabs pour créer un enregistrement privé. "
+          : "La consigne et cette réponse seront enregistrées et réutilisées lors des prochaines écoutes. ") +
           "Cette préparation consomme des crédits ElevenLabs.",
         action: "Autoriser et générer l'audio"
       } : undefined).then(function (response) {

@@ -141,17 +141,15 @@
     var paragraphs;
     try { paragraphs = JSON.parse(audio.dataset.eo3Timing || "[]"); } catch (error) { paragraphs = []; }
     var player = audio.closest("[data-eo3-player]");
-    var responseOnly = player.hasAttribute("data-timed-response");
-    var card = responseOnly && player.closest("[data-read-aloud-scope]");
-    var scope = responseOnly ? card && card.querySelector("[data-timed-response-text]") : readingScope(player);
+    var writing = player.hasAttribute("data-timed-response");
+    var scope = writing ? document.getElementById(player.id + "-text") : readingScope(player);
+    var subject = writing ? player.closest("[data-ee2-audio-scope]") : scope;
+    var prompt = subject && subject.querySelector("[data-eo3-read-prompt]");
     var entries = [];
-    if (scope && Array.isArray(paragraphs) && responseOnly) {
-      align([].concat.apply([], paragraphs), textTokens(scope, true), entries);
-    } else if (scope && Array.isArray(paragraphs) && paragraphs.length > 1) {
-      var prompt = scope.querySelector("[data-eo3-read-prompt]");
-      if (prompt) align(paragraphs[0], textTokens(prompt), entries);
-      var tokens = [];
-      scope.querySelectorAll("[data-response-field]").forEach(function (field) {
+    if (scope && Array.isArray(paragraphs) && paragraphs.length > 1) {
+      if (prompt) align(paragraphs[0], textTokens(prompt, writing), entries);
+      var tokens = writing ? textTokens(scope, true) : [];
+      if (!writing) scope.querySelectorAll("[data-response-field]").forEach(function (field) {
         tokens = tokens.concat(textTokens(field));
       });
       align([].concat.apply([], paragraphs.slice(1)), tokens, entries);
@@ -161,6 +159,7 @@
     if (scope && !state.observer) {
       state.observer = new MutationObserver(function () { state.dirty = true; });
       state.observer.observe(scope, { childList: true, subtree: true, characterData: true });
+      if (writing && prompt) state.observer.observe(prompt, { childList: true, subtree: true, characterData: true });
     }
     var previous = readAlong.get(audio);
     if (previous && previous.observer) previous.observer.disconnect();

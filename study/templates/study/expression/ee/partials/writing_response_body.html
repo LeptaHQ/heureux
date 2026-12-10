@@ -1,17 +1,8 @@
-{% load study_markdown study_speech study_links %}
-{% if audio %}
-  {% if main %}
-    {% if previous_sujet %}{% subject_url 'study:writing_sujet_detail' part.slug task.slug previous_sujet.pk as previous_url %}{% endif %}
-    {% if next_sujet %}{% subject_url 'study:writing_sujet_detail' part.slug task.slug next_sujet.pk as next_url %}{% endif %}
-    {% include "study/audio/partials/timed_player.html" with audio=audio player_id="ee2-response-player" previous_url=previous_url next_url=next_url only %}
-  {% else %}
-    {% include "study/audio/partials/timed_player.html" with audio=audio player_id="ee2-response-"|add:copy_key lazy=True only %}
-  {% endif %}
-{% endif %}
+{% load study_markdown study_speech %}
 {% with prose=body|markdown_prose %}
   <div class="t1-response__body markdown-prose"
     data-read-aloud-text lang="fr" {% if private or origin == "personal" %}{% speech_attrs prose %}{% else %}{% speech_attrs prose private=False %}{% endif %}
-    {% if audio %}data-timed-response-text{% endif %}
+    {% if audio %}id="{% if main %}ee2-response-player{% else %}ee2-response-{{ copy_key }}{% endif %}-text" data-timed-response-text{% endif %}
     data-annotation-root
     data-annotation-source-key="writing-sujet:{{ progress_sujet.pk }}:{{ copy_key }}">{{ prose }}</div>
 {% endwith %}

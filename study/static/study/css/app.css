@@ -7585,6 +7585,7 @@ a.qrow:focus-visible {
 
 /* ---------- Detail (response) ---------- */
 .eo3-audio { margin-bottom: 1rem; }
+.answer-columns > [data-timed-response] { margin-bottom: 0; }
 .eo3-audio__row { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; }
 .eo3-audio__row { padding: .25rem .5rem .25rem .25rem; background: var(--surface); border: 1px solid var(--border); border-radius: 1.5rem; }
 .eo3-audio__row audio { display: none; }

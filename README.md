@@ -622,10 +622,11 @@ Operator generation commands also request it through a masked interactive termin
 `--dry-run` and already-cached recordings need no PIN. Do not put the PIN in command
 arguments or reuse an account login PIN.
 
-**EE2 uses the same player on each saved response version.** It reads the response
-body, not the consigne, and offers an MP3 download once the recording is saved.
-Equivalent publications share model recordings. The PIN dialog discloses and
-requires approval before sending a personal response or edited copy to ElevenLabs.
+**EE2 uses the same player on each saved response version.** It reads the consigne
+first, then the response, and offers an MP3 download once the recording is saved.
+An equivalent publication shares the canonical recording only if its consigne
+matches. Older response-only recordings are not used for full readings. The PIN
+dialog requires approval before sending a personal response or edited copy to ElevenLabs.
 
 The EO3 and EE2 progress rows also offer **cached-only continuous reading** (`≫`).
 It starts at the current sujet, stays within the current theme and follows the

@@ -706,20 +706,35 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
     def test_ee2_timed_player_controls_and_read_along_follow_the_active_card(self):
         task = factories.make_task(factories.make_part("ee"), "tache-2")
         factories.make_writing_sujet(task, order=1)
-        sujet = factories.make_writing_sujet(task, order=2, versions=(
-            "Bonjour, voici mon article.", "**Écoutez** mon autre réponse.",
-        ))
+        sujet = factories.make_writing_sujet(
+            task, order=2, prompt="Lisez ceci.\nConsigne à suivre.", versions=(
+                "Bonjour, voici mon article.", "**Écoutez** mon autre réponse.",
+            ),
+        )
         following = factories.make_writing_sujet(task, order=3)
         self.cached_audio(saved_writing_take(sujet), 20)
-        self.cached_audio(saved_writing_take(sujet, index=1, timing=[[["Écoutez", 0, 1000]]]), 20)
+        self.cached_audio(saved_writing_take(sujet, index=1, timing=[
+            [["Consigne", 0, 600]], [["Écoutez", 700, 5000]],
+        ]), 20)
         self.cached_audio(saved_writing_take(following), 20)
         path = reverse("study:writing_sujet_detail", args=["ee", task.slug, sujet.pk], query={"deduplicate": "0"})
-        self.page.set_viewport_size({"width": 320, "height": 740})
+        self.page.set_viewport_size({"width": 1280, "height": 900})
         self.page.goto(self.live_server_url + path)
         main = self.page.locator("#ee2-response-player")
         audio = main.locator("[data-eo3-audio]")
         expect(main.locator("[data-timed-download]")).to_have_attribute("download", re.compile(r"^heureux-ee2-.+\.mp3$"))
         expect(main.locator("[data-eo3-nav]")).to_have_count(2)
+        expect(self.page.locator(".section-card [data-timed-response]")).to_have_count(0)
+        self.assertTrue(main.evaluate("""player => {
+            const card = player.nextElementSibling;
+            const progress = player.closest('.detail-grid').querySelector('.response-sidebar-card--status');
+            const bar = player.getBoundingClientRect();
+            const response = card.getBoundingClientRect();
+            const sidebar = progress.getBoundingClientRect();
+            return card.matches('.section-card') && bar.left === response.left &&
+                bar.right === response.right && sidebar.left >= bar.right && sidebar.top <= bar.top;
+        }"""))
+        self.page.set_viewport_size({"width": 320, "height": 740})
         self.assertTrue(main.locator(".eo3-audio__row").evaluate("""row => {
             const bounds = row.getBoundingClientRect();
             return document.documentElement.scrollWidth <= innerWidth &&
@@ -752,6 +767,12 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         prose = body.inner_html()
         alternate.locator("[data-eo3-toggle]").click()
         expect(playback).to_have_attribute("aria-pressed", "false")
+        self.page.wait_for_function("""() => {
+            const ranges = CSS.highlights.get('eo3-reading');
+            const range = ranges && [...ranges][0];
+            return range && range.toString() === 'Consigne' &&
+                range.startContainer.parentElement.closest('[data-eo3-read-prompt]');
+        }""")
         self.page.wait_for_function("""() => {
             const ranges = CSS.highlights.get('eo3-reading');
             const range = ranges && [...ranges][0];
@@ -800,7 +821,7 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         expect(alternate.locator("[data-timed-download]")).to_have_count(1)
         self.assertTrue(alternate.locator("audio").evaluate("audio => audio.paused"))
         generated = provider.call_args.args[0]
-        self.assertEqual(generated.text, "Voici un autre récit.")
+        self.assertEqual(generated.text, f"{sujet.prompt}\n\nVoici un autre récit.")
         provider.assert_called_once_with(generated, timing=True)
         self.cached_audio(generated, 20)
         summary.click()
@@ -814,8 +835,8 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         first = factories.make_writing_sujet(task, order=1)
         factories.make_writing_sujet(task, order=2)
         last = factories.make_writing_sujet(task, order=3)
-        for sujet in (first, last):
-            self.cached_audio(saved_writing_take(sujet), 20)
+        self.cached_audio(saved_writing_take(first), 3)
+        self.cached_audio(saved_writing_take(last), 2)
         path = reverse("study:writing_sujet_detail", args=["ee", task.slug, first.pk])
         self.page.goto(self.live_server_url + path)
         self.page.locator("[data-eo3-series-toggle]").click()
@@ -823,13 +844,69 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.page.wait_for_function("() => document.querySelector('[data-eo3-series-audio]').currentTime > 0")
         title = self.page.locator("[data-eo3-series-title]")
         expect(title).to_have_text(f"Sujet 1 · {first.prompt}")
-        audio.evaluate("audio => { audio.currentTime = audio.duration - 0.1; }")
+        self.page.evaluate("""() => {
+            Object.defineProperty(document, 'hidden', { value: true });
+            document.dispatchEvent(new Event('visibilitychange'));
+        }""")
+        self.assertTrue(audio.evaluate("audio => audio.loop"))
         expect(title).to_have_text(f"Sujet 3 · {last.prompt}")
         expect(title).to_have_attribute("href", self.live_server_url + reverse(
             "study:writing_sujet_detail", args=["ee", task.slug, last.pk],
         ))
         expect(self.page.locator("[data-eo3-series-skips]")).to_contain_text("1 sujet sans audio ignoré")
+        expect(self.page.locator("[data-eo3-series-status]")).to_contain_text("Fin des enregistrements")
+        self.assertFalse(audio.evaluate("audio => audio.loop"))
+        self.assertIsNone(audio.get_attribute("src"))
         self.assertEqual(self.page.url, self.live_server_url + path)
+        self.assertFalse(any("/preparer/" in url or self.resolve_path in url for url in self.requests))
+        provider.assert_not_called()
+
+    @patch("study.audio.french.synthesize")
+    def test_hidden_eo3_series_repeats_each_track_twice_and_skips_a_failed_recording(self, provider):
+        prompts, specs = self.cached_theme(ready=(0, 1, 2))
+        self.cached_audio(specs[0], 2)
+        self.cached_audio(specs[2], 1)
+        self.page.route(
+            re.compile(r".*/" + specs[1].fingerprint + r"/$"),
+            lambda route: route.fulfill(status=404, body="Unavailable"),
+        )
+        self.page.add_init_script("""
+            Object.defineProperty(document, 'hidden', { value: true });
+            // Model a locked browser that cannot reopen the session after a natural end.
+            let sessionClosed = false;
+            document.addEventListener('ended', ({target: audio}) => {
+                if (audio.matches?.('[data-eo3-series-audio]') && audio.currentSrc.startsWith(location.origin)) {
+                    sessionClosed = true;
+                }
+            }, true);
+            const play = HTMLMediaElement.prototype.play;
+            HTMLMediaElement.prototype.play = function () {
+                if (sessionClosed && this.matches('[data-eo3-series-audio]')) {
+                    return Promise.reject(new DOMException('Session closed', 'NotAllowedError'));
+                }
+                return play.call(this);
+            };
+        """)
+        self.page.goto(self.live_server_url + prompt_detail_url(prompts[0]))
+        toggle = self.page.locator("[data-eo3-series-toggle]")
+        self.page.locator("[data-eo3-series-panel]").evaluate("""panel => {
+            const state = panel.querySelector('[data-eo3-series-state]');
+            const title = panel.querySelector('[data-eo3-series-title]');
+            const skips = panel.querySelector('[data-eo3-series-skips]');
+            window.seriesRepeats = new Map();
+            new MutationObserver(() => {
+                if (state.textContent === 'En lecture · écoute 2/2') {
+                    window.seriesRepeats.set(title.title, skips.textContent);
+                }
+            }).observe(state, {childList: true, subtree: true, characterData: true});
+        }""")
+        toggle.click()
+        self.page.locator("[data-eo3-series-repeat]").click()
+        expect(toggle).to_have_attribute("aria-pressed", "false", timeout=15000)
+        self.assertEqual(self.page.evaluate("Array.from(window.seriesRepeats)"), [
+            [prompts[0].text, ""], [prompts[2].text, "1 sujet sans audio ignoré."],
+        ])
+        expect(self.page.locator("[data-eo3-series-status]")).to_contain_text("Fin des enregistrements")
         self.assertFalse(any("/preparer/" in url or self.resolve_path in url for url in self.requests))
         provider.assert_not_called()
 

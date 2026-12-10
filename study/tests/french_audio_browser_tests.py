@@ -768,7 +768,24 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
             input.value = 500;
             input.dispatchEvent(new Event('input', {bubbles: true}));
         }""")
-        self.assertGreaterEqual(audio.evaluate("audio => audio.currentTime"), 9.9)
+        self.page.wait_for_function("""() => {
+            const audio = document.querySelector('#ee2-response-player audio');
+            return !audio.seeking && audio.currentTime >= 9.9;
+        }""")
+        playback.click()
+        expect(playback).to_have_attribute("aria-pressed", "false")
+        restart = main.get_by_role("button", name="Revenir au début")
+        # Start a seek in the same click so it is still pending when restart runs.
+        restart.evaluate("""button => {
+            const audio = button.closest('[data-eo3-player]').querySelector('audio');
+            button.addEventListener('click', () => { audio.currentTime = 15; }, {once: true});
+        }""")
+        restart.click()
+        expect(playback).to_have_attribute("aria-pressed", "true")
+        self.page.wait_for_function("""() => {
+            const audio = document.querySelector('#ee2-response-player audio');
+            return !audio.seeking && audio.currentTime > 0 && audio.currentTime < 2;
+        }""")
 
         alternate = self.page.locator("#ee2-response-model-2")
         summary = self.page.locator(".t1-versions__summary")

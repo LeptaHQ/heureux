@@ -264,6 +264,16 @@
     });
   }
 
+  function playNarration(audio) {
+    var player = audio.closest("[data-eo3-player]");
+    audio.play().catch(function (error) {
+      if (error.name === "AbortError" && audio.paused) return;
+      announce(player, error.name === "NotAllowedError"
+        ? "Touchez lecture pour écouter." : "Lecture impossible. Réessayez.", true);
+      syncToggles(audio);
+    });
+  }
+
   function stop() {
     if (active) {
       active.pause();
@@ -295,10 +305,18 @@
     if (active && event.target.matches("details:not([open])") && event.target.contains(active)) stop();
   }, true);
 
+  function rewindAfterSeek(event) {
+    var audio = event.currentTarget;
+    if (audio.seeking) return;
+    audio.removeEventListener("seeked", rewindAfterSeek);
+    audio.currentTime = 0;
+  }
+
   document.addEventListener("input", function (event) {
     if (!event.target.matches("[data-eo3-seek]")) return;
     var audio = event.target.closest("[data-eo3-player]").querySelector(selector);
     if (!isFinite(audio.duration) || audio.duration <= 0) return;
+    audio.removeEventListener("seeked", rewindAfterSeek);
     audio.currentTime = Number(event.target.value) / 1000 * audio.duration;
   });
 
@@ -373,12 +391,7 @@
       if (!narration.paused) {
         narration.pause();
       } else {
-        narration.play().catch(function (error) {
-          if (error.name === "AbortError" && narration.paused) return;
-          announce(player, error.name === "NotAllowedError"
-            ? "Touchez lecture pour écouter." : "Lecture impossible. Réessayez.", true);
-          syncToggles(narration);
-        });
+        playNarration(narration);
       }
       return;
     }
@@ -424,7 +437,14 @@
     var button = event.target.closest("[data-eo3-restart]");
     if (!button) return;
     var audio = button.closest("[data-eo3-player]").querySelector(selector);
-    audio.currentTime = 0;
+    if (audio.seeking) {
+      // Interrupting an in-flight seek can stall Chromium.
+      audio.addEventListener("seeked", rewindAfterSeek);
+    } else {
+      audio.removeEventListener("seeked", rewindAfterSeek);
+      audio.currentTime = 0;
+    }
+    playNarration(audio);
   });
 
   document.addEventListener("heureux:speech-start", function (event) {

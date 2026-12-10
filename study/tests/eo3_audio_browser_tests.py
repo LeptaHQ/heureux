@@ -189,8 +189,19 @@ class EO3AudioBrowserTests(StaticLiveServerTestCase):
         loop.click()
         expect(loop).to_have_attribute("aria-pressed", "false")
         self.assertFalse(audio.evaluate("audio => audio.loop"))
-        self.page.get_by_role("button", name="Revenir au début").click()
-        self.assertLess(audio.evaluate("audio => audio.currentTime"), 1)
+        restart = self.page.get_by_role("button", name="Revenir au début")
+        restarted = """() => {
+            const audio = document.querySelector('[data-eo3-audio]');
+            return !audio.seeking && !audio.paused && audio.currentTime > 0 && audio.currentTime < 2;
+        }"""
+        audio.evaluate("audio => { audio.currentTime = audio.duration / 2; }")
+        restart.click()
+        self.page.wait_for_function(restarted)
+        audio.evaluate("audio => { audio.currentTime = audio.duration - 0.1; }")
+        self.page.wait_for_function("() => document.querySelector('[data-eo3-audio]').ended")
+        restart.click()
+        expect(toggle).to_have_attribute("aria-pressed", "true")
+        self.page.wait_for_function(restarted)
         self.page.evaluate("""() => document.dispatchEvent(new CustomEvent(
             "heureux:speech-start", {detail: {source: "read-aloud"}}
         ))""")
@@ -407,7 +418,7 @@ class EO3AudioBrowserTests(StaticLiveServerTestCase):
         expect(self.page.locator("#card-back")).to_be_visible()
         self.page.get_by_role("button", name="Revenir au début").click()
         expect(self.page.locator("#card-back")).to_be_visible()
-        self.play()
+        expect(self.page.locator("[data-eo3-toggle]")).to_have_attribute("aria-pressed", "true")
         self.page.locator("#reveal").click()
         self.assertTrue(audio.evaluate("audio => audio.paused"))
         expect(audio).not_to_be_visible()

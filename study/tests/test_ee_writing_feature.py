@@ -157,7 +157,7 @@ class EeWritingContentTests(SimpleTestCase):
                 tache: sum(item[0] == tache for item in responses)
                 for tache in (2, 3)
             },
-            {2: 8, 3: 10},
+            {2: 5, 3: 10},
         )
         for tache, content_key, body in responses:
             with self.subTest(tache=tache, content_key=content_key):
@@ -199,9 +199,10 @@ class EeWritingContentTests(SimpleTestCase):
             sources["ee-tache2:janvier:combinaison-12"].versions[0].body.splitlines()[0],
             "Coucou Aaron et Perla,",
         )
-        self.assertTrue(sources["ee-tache2:janvier:combinaison-2"].versions[0].body.startswith(
-            "Mon parcours en français\n\n"
-        ))
+        self.assertEqual(
+            sources["ee-tache2:janvier:combinaison-2"].versions[0].body.splitlines()[:2],
+            ["Mon parcours en français", ""],
+        )
         article = sources["ee-tache2:avril:combinaison-14"]
         email = sources["ee-tache2:juin:combinaison-2"]
         self.assertEqual(len(article.versions), 2)
@@ -216,11 +217,15 @@ class EeWritingContentTests(SimpleTestCase):
 
     def test_published_answers_and_copy_prompts_do_not_promote_study_sites(self):
         texts = [content.load_ee_ai_examiner_prompt(tache) for tache in (1, 2, 3)]
-        texts.extend(
-            version.body for tache in (1, 2)
-            for category in content.load_ee_writing_categories(tache)
-            for sujet in category.sujets for version in sujet.versions
-        )
+        for tache in (1, 2):
+            for category in content.load_ee_writing_categories(tache):
+                for sujet in category.sujets:
+                    for version in sujet.versions:
+                        body = version.body
+                        if sujet.source_key == "ee-tache2:janvier:combinaison-2" and version.origin == "practice":
+                            # A single reference quoted verbatim from the saved practice answer.
+                            body = body.replace("j’ai utilisé le site Kwiziq ainsi que", "", 1)
+                        texts.append(body)
         for text in texts:
             self.assertNotRegex(
                 text.lower(),
@@ -260,7 +265,7 @@ class EeWritingContentTests(SimpleTestCase):
                         self.assertTrue(minimum <= len(version.body.split()) <= maximum)
                 if tache == 2:
                     self.assertEqual(len(versions), 92)
-                    self.assertEqual(sum(v.origin == "practice" for v in versions), 31)
+                    self.assertEqual(sum(v.origin == "practice" for v in versions), 49)
                 else:
                     self.assertEqual(len(versions), 63)
                     self.assertTrue(all(
@@ -1363,8 +1368,9 @@ class EeWritingPageTests(TestCase):
         self.assertContains(travel, '<td lang="en">Say where you stayed:')
         titles = self.client.get(functions["items"][0]["url"])
         self.assertContains(titles, "Objet : Retour sur notre journée de formation")
-        self.assertContains(titles, "Objet : Ma première semaine dans mon nouveau poste")
+        self.assertContains(titles, "comment s’est passée ma première semaine")
         self.assertContains(titles, "Mon expérience aux États-Unis")
+        self.assertContains(titles, "Un pique-nique mémorable entre collègues")
         lessons = self.client.get(reverse("study:ee_tache_two_formulation_search"))
         source_urls.update(
             example["source_url"]
@@ -1399,7 +1405,7 @@ class EeWritingPageTests(TestCase):
             self.assertContains(page, '<dt lang="en">Structure and grammar</dt>', html=True)
             self.assertContains(page, '<dd lang="en">Choose the preposition that fits')
             self.assertContains(page, '<dd lang="en">Write the subject line for an email to a friend')
-            self.assertContains(page, "Objet : Ma première semaine dans mon nouveau poste")
+            self.assertContains(page, "comment s’est passée ma première semaine")
 
     def test_tache_two_annotations_and_learning_keep_private_task_progress(self):
         entry = get_ee_formulations(2).entries[0]

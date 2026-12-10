@@ -7,10 +7,9 @@ la décrire et l'expliquer).
 La tâche est active dans `sections.json`. Son parcours conserve les 138 publications,
 les classe par thème et relie les republications à 70 exercices canoniques :
 
-- `responses/<theme>.json` contient **92 versions modèles**. Les 31 versions
-  `origin: practice` reprennent les réponses principales enregistrées dans
-  Heureux pour Voyages, Vie de quartier, Travail et Études. Seul le modèle du
-  pique-nique a été complété par le détail sur la météo demandé en mai (C6).
+- `responses/<theme>.json` contient **92 versions modèles**. Les 49 versions
+  `origin: practice` reprennent mot pour mot des réponses principales
+  enregistrées dans Heureux, sans déplacer ni supprimer leurs variantes.
   Les autres modèles restent à **120 à 150 mots**. Les versions
   `origin: author` viennent de la
   [banque personnelle de l'auteur](https://dot-ear-743.notion.site/2d82e3acbb10809eb5d2c44ed17bccbf?v=3d02e3acbb1080e5878b000c3c0edec0) ;
@@ -49,8 +48,8 @@ limite reste de 150 mots : il faut adapter les modèles qui la dépassent.
 Le courriel de juin, combinaison 2, est distinct des articles de formation
 d’avril 14 et mai 7. `response_key_updates.json` décrit les changements exacts
 d’identifiants des modèles afin de conserver les modifications personnelles et
-de rattacher les annotations du courriel au bon sujet. Il relie aussi les
-anciens identifiants des 31 réponses principales à leurs modèles `practice`.
+de rattacher les annotations du courriel au bon sujet. Il conserve aussi les
+chaînes d'identifiants des réponses principales remplacées par des modèles `practice`.
 La progression partagée reste sur l’ancien sujet canonique ; elle n’est pas
 dupliquée sur le courriel.
 

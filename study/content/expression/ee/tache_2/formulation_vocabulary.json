@@ -7,12 +7,12 @@
         {
           "slug": "court-sejour", "term": "séjour", "meaning": "stay or visit",
           "usage": "Say where you stayed: « un court séjour à Seattle » names the city, and « un séjour dans l’État de Washington » names the region.",
-          "examples": [{"french": "En résumé, j’ai aimé ce séjour pour la beauté des paysages, l’accueil des habitants et la diversité des activités.", "english": "Overall, I enjoyed my stay for the beautiful scenery, the warm welcome and the variety of things to do.", "source_key": "ee-tache2:mars:combinaison-5", "source_field": "body"}]
+          "examples": [{"french": "Pendant mon séjour, j’ai visité plusieurs endroits intéressants.", "english": "During my stay, I visited several interesting places.", "source_key": "ee-tache2:mars:combinaison-5", "source_field": "body"}]
         },
         {
-          "slug": "trajet", "term": "m’orienter", "meaning": "to find my way",
-          "usage": "Use « s’orienter » for finding your way in a new place. Say what helped, such as signs, a map or directions from someone.",
-          "examples": [{"french": "Les indications étaient claires, ce qui m’a permis de m’orienter, même si tout était nouveau pour moi.", "english": "The signs were clear, so I could find my way even though everything was new to me.", "source_key": "ee-tache2:janvier:combinaison-7", "source_field": "body"}]
+          "slug": "trajet", "term": "prendre mes marques", "meaning": "to find my feet",
+          "usage": "Use « prendre ses marques » for getting used to an unfamiliar place or situation. Say what you had to figure out at first.",
+          "examples": [{"french": "Je devais m’habituer aux transports en commun, trouver un logement et prendre mes marques dans mon nouvel environnement.", "english": "I had to get used to public transport, find somewhere to live and find my feet in my new surroundings.", "source_key": "ee-tache2:janvier:combinaison-7", "source_field": "body"}]
         },
         {
           "slug": "itineraire", "term": "le programme", "meaning": "the schedule or itinerary",
@@ -32,7 +32,7 @@
         {
           "slug": "vaut-le-detour", "term": "incontournable", "meaning": "not to be missed",
           "usage": "Use it to recommend a place or dish you think is a must. Give a reason so your reader knows why it's worth trying.",
-          "examples": [{"french": "Le marché est incontournable !", "english": "The market is not to be missed!", "source_key": "ee-tache2:mars:combinaison-5", "source_field": "body"}]
+          "examples": [{"french": "J’ai notamment goûté aux crab cakes, un plat incontournable de la région.", "english": "I tried crab cakes, a regional dish you shouldn’t miss.", "source_key": "ee-tache2:decembre:combinaison-6", "source_field": "body"}]
         }
       ]
     },
@@ -42,7 +42,7 @@
         {
           "slug": "fete-de-voisins", "term": "participer à une fête", "meaning": "to take part in a get-together",
           "usage": "Use « participer à » when you took part. Add who organized the get-together or where it took place.",
-          "examples": [{"french": "Le week-end dernier, j’ai eu la chance de participer à une fête organisée par les habitants de mon quartier, dans le parc Denny.", "english": "Last weekend, I got to take part in a get-together my neighbours organized in Denny Park.", "source_key": "ee-tache2:janvier:combinaison-1", "source_field": "body"}]
+          "examples": [{"french": "Le week-end dernier, j’ai eu le plaisir de participer à une fête organisée par les habitants de mon quartier, dans le parc Denny.", "english": "Last weekend, I had the pleasure of taking part in a get-together my neighbours organised in Denny Park.", "source_key": "ee-tache2:janvier:combinaison-1", "source_field": "body"}]
         },
         {
           "slug": "creer-des-liens", "term": "renforcer les liens", "meaning": "to strengthen ties",
@@ -50,9 +50,9 @@
           "examples": [{"french": "Cela m’a permis de mieux connaître les habitants et de renforcer les liens dans le quartier.", "english": "It helped me get to know the people better and build stronger ties in the neighbourhood.", "source_key": "ee-tache2:janvier:combinaison-1", "source_field": "body"}]
         },
         {
-          "slug": "aide-aux-devoirs", "term": "aident aux devoirs", "meaning": "help with homework",
-          "usage": "Use « aider aux devoirs » for what volunteers or teachers do. To describe the service itself, say « proposer de l’aide aux devoirs ».",
-          "examples": [{"french": "des enseignants qui aident aux devoirs", "english": "teachers who help with homework", "source_key": "ee-tache2:janvier:combinaison-5", "source_field": "body"}]
+          "slug": "aide-aux-devoirs", "term": "aident à faire les devoirs", "meaning": "help with homework",
+          "usage": "Use « aider à » plus an infinitive to say what someone helps with. To name the service, say « proposer de l’aide aux devoirs ».",
+          "examples": [{"french": "d'enseignants qui aident à faire les devoirs", "english": "teachers who help with homework", "source_key": "ee-tache2:janvier:combinaison-5", "source_field": "body"}]
         },
         {
           "slug": "cadre-convivial", "term": "un cadre sûr", "meaning": "a safe environment",
@@ -80,19 +80,19 @@
           "examples": [{"french": "Quitter une situation professionnelle stable pour réaliser un projet qui vous passionne demande beaucoup de détermination.", "english": "Leaving a secure work situation to pursue a project you care about takes a lot of determination.", "source_key": "ee-tache2:juillet:combinaison-6", "source_field": "body"}]
         },
         {
-          "slug": "confier-le-suivi", "term": "chargé de", "meaning": "responsible for",
-          "usage": "Follow « chargé de » or « chargée de » with an infinitive or a noun phrase to name a responsibility.",
-          "examples": [{"french": "Je suis notamment chargé de concevoir et d’optimiser des bases de données à grande échelle.", "english": "One of my responsibilities is designing and optimizing large-scale databases.", "source_key": "ee-tache2:septembre:combinaison-7", "source_field": "body"}]
+          "slug": "confier-le-suivi", "term": "responsabilités consistent à", "meaning": "responsibilities are",
+          "usage": "Use « les responsabilités consistent à » followed by an infinitive to name a duty. Repeat « à » if you list several duties.",
+          "examples": [{"french": "Mes principales responsabilités consistent à concevoir des applications", "english": "One of my main responsibilities is designing applications", "source_key": "ee-tache2:septembre:combinaison-7", "source_field": "body"}]
         },
         {
-          "slug": "comptes-rendus", "term": "participé à des réunions", "meaning": "took part in meetings",
-          "usage": "Use « participer à » for activities you took part in: « participer à une réunion » or « participer à un atelier ».",
-          "examples": [{"french": "J’ai découvert les locaux, rencontré mes collègues et participé à des réunions.", "english": "I got to know the workplace, met my colleagues and took part in meetings.", "source_key": "ee-tache2:septembre:combinaison-7", "source_field": "body"}]
+          "slug": "comptes-rendus", "term": "suivi plusieurs séances de formation", "meaning": "attended several training sessions",
+          "usage": "Use « suivre une formation » or « suivre une séance de formation » to say that you attended. Use « animer » if you led the session.",
+          "examples": [{"french": "Durant cette première semaine, j’ai surtout découvert les projets en cours, suivi plusieurs séances de formation et appris à utiliser les outils de l’équipe.", "english": "In that first week, I mainly got to know the projects underway, attended several training sessions and learned how to use the team's tools.", "source_key": "ee-tache2:septembre:combinaison-7", "source_field": "body"}]
         },
         {
           "slug": "mises-en-situation", "term": "des exercices pratiques", "meaning": "hands-on exercises",
           "usage": "Use this for the part of a course where you practised a skill. Say what the exercise helped you do.",
-          "examples": [{"french": "Nous avons également participé à des exercices pratiques pour identifier les cyberattaques.", "english": "We also did hands-on exercises to learn how to spot cyberattacks.", "source_key": "ee-tache2:avril:combinaison-14", "source_field": "body"}]
+          "examples": [{"french": "Nous avons également réalisé des exercices pratiques afin de mieux repérer les cyberattaques.", "english": "We also did hands-on exercises to get better at spotting cyberattacks.", "source_key": "ee-tache2:juin:combinaison-2", "source_field": "body"}]
         },
         {
           "slug": "horaires-flexibles", "term": "méthodes de travail", "meaning": "ways of working",
@@ -100,9 +100,9 @@
           "examples": [{"french": "De plus, je découvre de nouvelles méthodes de travail et j’apprends à utiliser des outils plus performants.", "english": "I’m also discovering new ways of working and learning to use more effective tools.", "source_key": "ee-tache2:avril:combinaison-11", "source_field": "body"}]
         },
         {
-          "slug": "equipe-comptable", "term": "esprit d'équipe", "meaning": "team spirit",
+          "slug": "equipe-comptable", "term": "esprit d’équipe", "meaning": "team spirit",
           "usage": "Use « renforcer l’esprit d’équipe » to explain why an activity with colleagues mattered. Name what helped the group work better together or get to know one another.",
-          "examples": [{"french": "Cet événement nous a permis de renforcer notre esprit d'équipe, de nous vider l'esprit et d'apprendre à mieux nous connaître.", "english": "The event helped us build team spirit, clear our heads and get to know one another better.", "source_key": "ee-tache2:avril:combinaison-15", "source_field": "body"}]
+          "examples": [{"french": "Mon meilleur souvenir reste la partie de football, qui a provoqué beaucoup de rires et renforcé notre esprit d’équipe.", "english": "My favourite memory is the football match, which gave us plenty of laughs and strengthened our team spirit.", "source_key": "ee-tache2:avril:combinaison-15", "source_field": "body"}]
         }
       ]
     }

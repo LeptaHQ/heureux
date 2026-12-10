@@ -445,6 +445,15 @@ class WritingSujetCompletion(models.Model):
         return f"{self.user} · {self.sujet} · completed"
 
 
+class WritingSujetAdoptedActivity(models.Model):
+    """Activity dates retained from one writing response adopted as a shared model."""
+
+    user = models.ForeignKey(django_settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
+    sujet = models.ForeignKey(WritingSujet, on_delete=models.CASCADE)
+    started_at = models.DateTimeField()
+    latest_at = models.DateTimeField()
+
+
 class WrittenSubjectReset(models.Model):
     """A learner's progress cutoff, independent of their saved work."""
 

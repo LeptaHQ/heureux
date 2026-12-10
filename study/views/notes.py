@@ -33,6 +33,7 @@ from ..forms import (
     NewNoteForm,
     NoteForm,
 )
+from study.expression.ee.annotations import WritingSourceChanged, lock_ee2_personal_annotation_source
 from study.expression.ee.formulations.progress import formulation_annotation_progress_payload
 from ..models import (
     Annotation,
@@ -1475,16 +1476,19 @@ def annotations_for_source(request):
         source_path = _safe_source_path(request.GET.get("source_path"))
     except ValueError:
         return HttpResponseBadRequest("Invalid source path.")
-    _, source_filter = _annotation_source_scope(source_path)
+    canonical_path, source_filter = _annotation_source_scope(source_path)
     from study.notes.anchors import recover_published_tache_two_highlights
     from study.expression.eo.annotations import preserve_public_response_annotations
     from study.expression.ee.annotations import preserve_writing_response_annotations
 
     recover_published_tache_two_highlights(request.user, source_filter)
     unresolved = preserve_public_response_annotations(request.user, source_filter)
-    writing_match = WRITING_SUJET_PATH_RE.fullmatch(source_path.split("?", 1)[0])
+    writing_match = WRITING_SUJET_PATH_RE.fullmatch(canonical_path.split("?", 1)[0])
     if writing_match and writing_match["part"] == "ecrite" and writing_match["task"] in {"tache-1", "tache-2"}:
-        unresolved.update(preserve_writing_response_annotations(request.user, source_filter))
+        ee2_sujet_id = int(writing_match["sujet_id"]) if writing_match["task"] == "tache-2" else None
+        unresolved.update(preserve_writing_response_annotations(
+            request.user, source_filter, ee2_sujet_id=ee2_sujet_id,
+        ))
     highlights = list(
         Annotation.objects.filter(
             source_filter,
@@ -1521,7 +1525,7 @@ def _save_highlights(
 ):
     from study.expression.eo.annotations import capture_public_response_anchor
 
-    with transaction.atomic():
+    with transaction.atomic(), lock_ee2_personal_annotation_source(proposed):
         source_candidates = Annotation.objects.select_for_update().filter(
             source_filter,
             user=proposed.user,
@@ -1874,24 +1878,25 @@ def annotation_create(request):
                             {"error": "Votre session a expiré. Reconnectez-vous."},
                             status=401,
                         )
-                    existing = Annotation.objects.filter(
-                        user=request.user,
-                        kind=kind,
-                        task=task,
-                        source_path=source_path,
-                        source_key=source_key,
-                        start_offset=start_offset,
-                        end_offset=end_offset,
-                        quote=quote,
-                        prefix=annotation.prefix,
-                        suffix=annotation.suffix,
-                        body=annotation.body,
-                    ).first()
-                    created = existing is None
-                    if created:
-                        annotation.save()
-                    else:
-                        annotation = existing
+                    with lock_ee2_personal_annotation_source(annotation):
+                        existing = Annotation.objects.filter(
+                            user=request.user,
+                            kind=kind,
+                            task=task,
+                            source_path=source_path,
+                            source_key=source_key,
+                            start_offset=start_offset,
+                            end_offset=end_offset,
+                            quote=quote,
+                            prefix=annotation.prefix,
+                            suffix=annotation.suffix,
+                            body=annotation.body,
+                        ).first()
+                        created = existing is None
+                        if created:
+                            annotation.save()
+                        else:
+                            annotation = existing
                 if requested_highlight is not None:
                     try:
                         saved_highlights, _, highlight_removed_ids = _save_highlights(
@@ -1899,14 +1904,15 @@ def annotation_create(request):
                             overlap_ids, overlap_revisions,
                             ensure=True, covered=highlight_covered,
                         )
-                    except HighlightConflictError as error:
+                    except (HighlightConflictError, WritingSourceChanged) as error:
                         highlight_error = str(error)
                     except ValidationError as error:
                         highlight_error = " ".join(error.messages)
             else:
-                annotation.save()
+                with lock_ee2_personal_annotation_source(annotation):
+                    annotation.save()
                 created = True
-    except HighlightConflictError as error:
+    except (HighlightConflictError, WritingSourceChanged) as error:
         return JsonResponse({"error": str(error)}, status=409)
     except ValidationError as error:
         return JsonResponse(

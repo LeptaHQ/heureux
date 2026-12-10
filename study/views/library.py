@@ -4297,6 +4297,15 @@ def writing_sujet_edit(request, part_slug, task_slug, sujet_id):
     elif personal is None and version_cards:
         editing_version = version_cards[0]
         version_key = editing_version["key"]
+    private_source = ""
+    if tache == 2:
+        if editing_version is None and personal is not None:
+            private_source = "personal"
+        elif editing_version is not None and editing_version["content"].get("origin") == "personal":
+            private_source = "override"
+        if request.method == "POST" and request.POST.get("private_source") in {"personal", "override"}:
+            if request.POST["private_source"] != private_source:
+                return JsonResponse({"error": "Cette réponse a changé. Actualisez la page avant de réessayer."}, status=409)
     replaced = replaced_model_key(
         canonical.model_versions, overrides, has_personal=personal is not None,
     )
@@ -4333,6 +4342,8 @@ def writing_sujet_edit(request, part_slug, task_slug, sujet_id):
                 editing_version["content"]["body"] if editing_version is not None
                 else personal.body if personal is not None else ""
             )
+            if tache == 2 and editing_version and not private_source and cleaned == previous_body:
+                return redirect(routing.subject_selection_url(detail_url, request))
             source_key = (
                 f"writing-sujet:{canonical.pk}:model-{editing_version['number']}"
                 if editing_version is not None else f"writing-sujet:{canonical.pk}:personal"
@@ -4381,6 +4392,7 @@ def writing_sujet_edit(request, part_slug, task_slug, sujet_id):
             "body_value": body_value,
             "error": error,
             "has_personal": personal is not None,
+            "private_source": private_source,
             "model_versions": [item["content"] for item in version_cards],
             "model_version_cards": version_cards,
             "editing_model_version": editing_version is not None,

@@ -18,6 +18,7 @@ from study.models import (
     PersonalWritingResponse,
     SubjectRetry,
     WritingSujet,
+    WritingSujetAdoptedActivity,
     WritingSujetCompletion,
     WritingResponseOverride,
     WrittenSubjectReset,
@@ -738,6 +739,14 @@ class WritingSujetViewTests(TestCase):
         )
         WrittenSubjectReset.objects.create(user=self.owner, sujet=self.single)
         WrittenSubjectReset.objects.create(user=self.other, sujet=self.multi)
+        adopted = WritingSujetAdoptedActivity.objects.create(
+            user=self.owner, sujet=self.single,
+            started_at=personal.created_at, latest_at=personal.updated_at,
+        )
+        other_adopted = WritingSujetAdoptedActivity.objects.create(
+            user=self.other, sujet=self.multi,
+            started_at=personal.created_at, latest_at=personal.updated_at,
+        )
 
         payload = json.loads(
             self.client.get(reverse("study:export_account")).content
@@ -746,6 +755,11 @@ class WritingSujetViewTests(TestCase):
         reset, = payload["written_subject_resets"]
         self.assertEqual(reset["sujet_slug"], self.single.slug)
         self.assertEqual(reset["task"], "tache-1")
+        self.assertEqual(payload["writing_sujet_adopted_activity"], [{
+            "part": "ee", "task": "tache-1", "sujet_slug": self.single.slug,
+            "started_at": adopted.started_at.isoformat(timespec="milliseconds").replace("+00:00", "Z"),
+            "latest_at": adopted.latest_at.isoformat(timespec="milliseconds").replace("+00:00", "Z"),
+        }])
         self.assertEqual(
             payload["personal_writing_responses"],
             [
@@ -793,6 +807,8 @@ class WritingSujetViewTests(TestCase):
         )
         self.assertFalse(WrittenSubjectReset.objects.filter(user=self.owner).exists())
         self.assertTrue(WrittenSubjectReset.objects.filter(user=self.other).exists())
+        self.assertFalse(WritingSujetAdoptedActivity.objects.filter(pk=adopted.pk).exists())
+        self.assertTrue(WritingSujetAdoptedActivity.objects.filter(pk=other_adopted.pk).exists())
         self.assertTrue(
             PersonalWritingResponse.objects.filter(user=self.other).exists()
         )

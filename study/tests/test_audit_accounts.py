@@ -11,6 +11,7 @@ from django.utils import timezone
 
 from study.accounts.services import _recovery_code_digest, generate_recovery_codes
 from study.models import AccountRecoveryCode, Annotation, AnnotationKind, WritingResponseOverride
+from study.views.account import ACCOUNT_EXPORT_VERSION
 
 from . import factories
 
@@ -48,7 +49,7 @@ class AccountReliabilityTests(TestCase):
 
         self.assertEqual(response.status_code, 200)
         payload = response.json()
-        self.assertEqual(payload["version"], 16)
+        self.assertEqual(payload["version"], ACCOUNT_EXPORT_VERSION)
         self.assertEqual(payload["writing_response_overrides"], [
             {
                 "part": sujet.task.part.slug,

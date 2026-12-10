@@ -14,7 +14,7 @@ from pathlib import Path
 
 from django.core.management.base import BaseCommand, CommandError
 from django.db import transaction
-from django.db.models import Max, Min, Q
+from django.db.models import Max, Min, OuterRef, Q, Subquery
 from django.urls import reverse
 from django.utils import timezone
 
@@ -52,8 +52,10 @@ from study.models import (
     Theme,
     ThemeVocabularyProgress,
     WritingSujet,
+    WritingSujetAdoptedActivity,
     WritingSujetCompletion,
     WrittenResponseCompletion,
+    WrittenSubjectReset,
 )
 
 PHRASE_ID_MERGES = {
@@ -591,6 +593,7 @@ class Command(BaseCommand):
                 temporary_key, target_key, target_path=target_path
             )
 
+        adopted_targets = {}
         for alias_slug, canonical_slug in canonical_slug_by_slug.items():
             if alias_slug == canonical_slug:
                 continue
@@ -635,6 +638,7 @@ class Command(BaseCommand):
                         completed_at=completion.completed_at
                     )
                 completion.delete()
+            adopted_targets[alias.pk] = canonical.pk
             Command._move_annotation_source_prefix(
                 f"writing-sujet:{alias.pk}:",
                 f"writing-sujet:{canonical.pk}:",
@@ -643,6 +647,27 @@ class Command(BaseCommand):
                     f"writing-sujet:{alias.pk}:archived-model-",
                     f"writing-sujet:{alias.pk}:personal",
                 ),
+            )
+        if adopted_targets:
+            resets = WrittenSubjectReset.objects.filter(
+                user_id=OuterRef("user_id"), sujet_id=OuterRef("sujet_id"),
+            ).values("reset_at")
+            activities = WritingSujetAdoptedActivity.objects.filter(
+                sujet_id__in=adopted_targets,
+            ).annotate(source_reset_at=Subquery(resets))
+            moved = []
+            for activity in activities:
+                # Apply the source cutoff without hiding unrelated destination activity.
+                cutoff = activity.source_reset_at
+                if cutoff is not None:
+                    if activity.latest_at <= cutoff:
+                        continue
+                    if activity.started_at <= cutoff:
+                        activity.started_at = activity.latest_at
+                activity.sujet_id = adopted_targets[activity.sujet_id]
+                moved.append(activity)
+            WritingSujetAdoptedActivity.objects.bulk_update(
+                moved, ["sujet", "started_at"], batch_size=IMPORT_BATCH_SIZE,
             )
         return conflicts
 

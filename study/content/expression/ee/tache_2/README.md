@@ -7,16 +7,16 @@ la décrire et l'expliquer).
 La tâche est active dans `sections.json`. Son parcours conserve les 138 publications,
 les classe par thème et relie les republications à 70 exercices canoniques :
 
-- `responses/<theme>.json` contient **92 versions modèles**. Les 49 versions
+- `responses/<theme>.json` contient **70 réponses modèles**, une par sujet
+  canonique. Les 49 versions
   `origin: practice` reprennent mot pour mot des réponses principales
-  enregistrées dans Heureux, sans déplacer ni supprimer leurs variantes.
+  enregistrées dans Heureux.
   Les autres modèles restent à **120 à 150 mots**. Les versions
   `origin: author` viennent de la
   [banque personnelle de l'auteur](https://dot-ear-743.notion.site/2d82e3acbb10809eb5d2c44ed17bccbf?v=3d02e3acbb1080e5878b000c3c0edec0) ;
   les réponses manquantes ont été rédigées dans le même registre et contrôlées
   contre leur consigne.
-- `load_ee_writing_categories(2)` valide la couverture, l'ordre, les limites et
-  place les versions de l'auteur en premier.
+- `load_ee_writing_categories(2)` valide la couverture, l'ordre et les limites.
 - Chaque occurrence garde son mois et son numéro de combinaison, tandis que la
   réponse personnelle et la progression sont partagées avec son sujet canonique.
 - `ai_examiner_prompt.md` — prompt d’évaluation propre à la Tâche 2, disponible
@@ -49,7 +49,8 @@ Le courriel de juin, combinaison 2, est distinct des articles de formation
 d’avril 14 et mai 7. `response_key_updates.json` décrit les changements exacts
 d’identifiants des modèles afin de conserver les modifications personnelles et
 de rattacher les annotations du courriel au bon sujet. Il conserve aussi les
-chaînes d'identifiants des réponses principales remplacées par des modèles `practice`.
+chaînes d'identifiants des réponses principales remplacées par des modèles
+`practice`, pas celles des variantes retirées.
 La progression partagée reste sur l’ancien sujet canonique ; elle n’est pas
 dupliquée sur le courriel.
 

@@ -48,6 +48,7 @@ from study.models import (
     PhraseTier,
     Prompt,
     Response,
+    WritingSujetAdoptedActivity,
     WritingSujetCompletion,
     WrittenResponseCompletion,
     WrittenSubjectReset,
@@ -198,9 +199,12 @@ def writing_sujet_progress_by_id(
     ).exclude(body="").order_by().annotate(
         is_main=Value(False), first_at=F("updated_at"), latest_at=F("updated_at"),
     )
+    adopted = WritingSujetAdoptedActivity.objects.filter(
+        user=user, sujet_id__in=ids,
+    ).order_by().annotate(is_main=Value(False), first_at=F("started_at"))
     activity_fields = ("sujet_id", "is_main", "first_at", "latest_at")
     activity = personal.values_list(*activity_fields).union(
-        edits.values_list(*activity_fields), all=True,
+        edits.values_list(*activity_fields), adopted.values_list(*activity_fields), all=True,
     )
     personalized_ids = set()
     for sujet_id, is_main, first_at, latest_at in activity:

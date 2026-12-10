@@ -1,6 +1,7 @@
 import json
 import re
 from dataclasses import replace
+from datetime import timedelta
 from unittest.mock import patch
 
 from django.test import SimpleTestCase, TestCase
@@ -28,8 +29,10 @@ from study.models import (
     WritingSimulationAttempt,
     WritingSimulationAttemptStatus,
     WritingSujet,
+    WritingSujetAdoptedActivity,
     WritingSujetCompletion,
     WritingResponseOverride,
+    WrittenSubjectReset,
 )
 from study.templatetags.study_markdown import french_wordcount
 from study.expression.ee.responses import model_version_keys, writing_model_versions
@@ -205,7 +208,7 @@ class EeWritingContentTests(SimpleTestCase):
         )
         article = sources["ee-tache2:avril:combinaison-14"]
         email = sources["ee-tache2:juin:combinaison-2"]
-        self.assertEqual(len(article.versions), 2)
+        self.assertEqual(len(article.versions), 1)
         self.assertEqual(len(email.versions), 1)
         self.assertTrue(all(not version.body.startswith("Objet :") for version in article.versions))
         self.assertEqual(
@@ -264,7 +267,7 @@ class EeWritingContentTests(SimpleTestCase):
                     if tache == 2 and version.origin != "practice":
                         self.assertTrue(minimum <= len(version.body.split()) <= maximum)
                 if tache == 2:
-                    self.assertEqual(len(versions), 92)
+                    self.assertEqual(len(versions), canonical_count)
                     self.assertEqual(sum(v.origin == "practice" for v in versions), 49)
                 else:
                     self.assertEqual(len(versions), 63)
@@ -431,7 +434,7 @@ class EeWritingImportPreservationTests(TestCase):
         self.categories = content.load_ee_writing_categories(1)
         self.user = factories.make_user("ee-writing-import")
 
-    def test_task_two_title_update_preserves_private_edits_and_hidden_models(self):
+    def test_retiring_an_ee2_alternate_preserves_other_saved_work_without_publishing_it(self):
         task = factories.make_task(self.part, "tache-2")
         categories = content.load_ee_writing_categories(2)
         source = next(
@@ -439,8 +442,7 @@ class EeWritingImportPreservationTests(TestCase):
             if sujet.source_key == "ee-tache2:janvier:combinaison-6"
         )
         models = [{"body": v.body, "origin": v.origin} for v in source.versions]
-        old_models = [dict(model) for model in models]
-        old_models[1]["body"] = old_models[1]["body"].split("\n\n", 1)[1]
+        old_models = [*models, {"body": "Ancienne variante de ce récit.", "origin": "original"}]
         sujet = WritingSujet.objects.create(
             task=task, slug=source.slug, prompt=source.prompt, versions=old_models,
         )
@@ -452,6 +454,13 @@ class EeWritingImportPreservationTests(TestCase):
         hidden = WritingResponseOverride.objects.create(
             user=other, sujet=sujet, version_key=old_key, is_deleted=True,
         )
+        highlight = Annotation.objects.create(
+            user=other, task=task, kind=AnnotationKind.HIGHLIGHT,
+            source_key=f"writing-sujet:{sujet.pk}:model-2", quote="Ancienne variante",
+            start_offset=0, end_offset=len("Ancienne variante"),
+        )
+        expected_mark = Annotation.objects.values().get(pk=highlight.pk)
+        expected_mark["source_key"] = f"writing-sujet:{sujet.pk}:archived-model-{old_key}"
         updated_at = private.updated_at
         for _ in range(2):
             self.command._import_writing_sujets(
@@ -460,18 +469,18 @@ class EeWritingImportPreservationTests(TestCase):
             sujet.refresh_from_db()
             private.refresh_from_db()
             hidden.refresh_from_db()
-            new_key = model_version_keys(sujet.model_versions)[1]
-            self.assertNotEqual(new_key, old_key)
-            self.assertEqual(private.version_key, new_key)
+            self.assertEqual(sujet.model_versions, models)
+            self.assertEqual(private.version_key, old_key)
             self.assertEqual(private.body, "Mon texte privé.")
             self.assertEqual(private.updated_at, updated_at)
-            self.assertEqual(hidden.version_key, new_key)
+            self.assertEqual(hidden.version_key, old_key)
             self.assertTrue(hidden.is_deleted)
             self.assertEqual(
-                writing_model_versions(sujet, {new_key: private})[1]["content"]["body"],
-                "Mon texte privé.",
+                [card["content"] for card in writing_model_versions(sujet, {old_key: private})],
+                models,
             )
-            self.assertEqual(len(writing_model_versions(sujet, {new_key: hidden})), 1)
+            self.assertEqual(len(writing_model_versions(sujet, {old_key: hidden})), 1)
+            self.assertEqual(Annotation.objects.values().get(pk=highlight.pk), expected_mark)
 
     def test_study_site_cleanup_keeps_private_model_edits(self):
         task = factories.make_task(self.part, "tache-2")
@@ -536,7 +545,10 @@ class EeWritingImportPreservationTests(TestCase):
         old_models = [
             {"body": version.body, "origin": version.origin}
             for version in article_source.versions
-        ] + [{"body": old_email, "origin": "original"}]
+        ] + [
+            {"body": "Ancienne variante de l’article.", "origin": "original"},
+            {"body": old_email, "origin": "original"},
+        ]
         article = WritingSujet.objects.create(
             task=task, slug=article_source.slug, prompt=article_source.prompt, versions=old_models,
         )
@@ -577,7 +589,7 @@ class EeWritingImportPreservationTests(TestCase):
             deleted.refresh_from_db()
             article.refresh_from_db()
             email.refresh_from_db()
-            self.assertEqual((len(article.model_versions), len(email.model_versions)), (2, 1))
+            self.assertEqual((len(article.model_versions), len(email.model_versions)), (1, 1))
             self.assertEqual(private.sujet_id, email.pk)
             self.assertEqual(private.version_key, model_version_keys(email.model_versions)[0])
             self.assertEqual(private.body, "Mon courriel personnel.")
@@ -1151,6 +1163,17 @@ class EeWritingPageTests(TestCase):
             "sorties-evenements", "artistes-personnalites", "activites-participation",
         )).update(category="loisirs-culture", category_label="Loisirs & culture")
         completion = WritingSujetCompletion.objects.create(user=self.user, sujet=canonical)
+        before_reset = completion.completed_at - timedelta(days=2)
+        WrittenSubjectReset.objects.create(
+            user=self.user, sujet=alias, reset_at=completion.completed_at - timedelta(days=1),
+        )
+        earlier_adopted = WritingSujetAdoptedActivity.objects.create(
+            user=self.user, sujet=alias, started_at=before_reset, latest_at=before_reset,
+        )
+        adopted = WritingSujetAdoptedActivity.objects.create(
+            user=self.user, sujet=alias,
+            started_at=before_reset, latest_at=completion.completed_at,
+        )
         retry = SubjectRetry.objects.create(user=self.user, sujet=canonical)
         edit = WritingResponseOverride.objects.create(
             user=self.user, sujet=canonical, version_key=model_version_keys(original_models)[0],
@@ -1178,6 +1201,10 @@ class EeWritingPageTests(TestCase):
         self.assertTrue(detail.context["explicitly_completed"])
         self.assertIn(edit.body, detail.context["response_copy_texts"].values())
         self.assertTrue(WritingSujetCompletion.objects.filter(pk=completion.pk, sujet=canonical).exists())
+        adopted.refresh_from_db()
+        earlier_adopted.refresh_from_db()
+        self.assertEqual((adopted.sujet_id, adopted.started_at), (canonical.pk, completion.completed_at))
+        self.assertEqual((earlier_adopted.sujet_id, earlier_adopted.started_at), (alias.pk, before_reset))
         self.assertTrue(SubjectRetry.objects.filter(pk=retry.pk, sujet=canonical).exists())
 
         for stage in (WritingSimulationAttemptStatus.ACTIVE, WritingSimulationAttemptStatus.SUBMITTED):

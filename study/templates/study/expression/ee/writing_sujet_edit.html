@@ -49,6 +49,7 @@
 
   <form method="post" class="response-edit t1-edit-form" novalidate>
     {% csrf_token %}
+    {% if private_source %}<input type="hidden" name="private_source" value="{{ private_source }}">{% endif %}
     {% if error %}<div class="auth-error">{{ error }}</div>{% endif %}
     <section class="card card--pad response-edit__section">
       <div class="response-edit-field">

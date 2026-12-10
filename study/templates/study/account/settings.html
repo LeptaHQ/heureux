@@ -20,6 +20,7 @@
       {% if was_reset %}<div class="notice" role="status">Progression réinitialisée. Toutes les cartes sont de nouveau « nouvelles » et actives.</div>{% endif %}
       {% if was_unsuspended %}<div class="notice" role="status">Cartes réactivées. Elles reviennent dans la file de révision.</div>{% endif %}
       {% if pin_changed %}<div class="notice" role="status">Code PIN modifié. Vos autres sessions ont été déconnectées.</div>{% endif %}
+      {% if ee2_defaults_adopted %}<div class="notice" role="status">Les modèles partagés d’EE Tâche 2 sont rétablis. Vos notes et surlignages sont conservés.</div>{% endif %}
 
   {% if section == "compte" %}
   <section class="settings-group" aria-labelledby="settings-account">
@@ -70,6 +71,28 @@
         {% include "study/shared/partials/ui_icon.html" with name="download" only %}
         Télécharger mes données
       </a>
+    </div>
+    <div class="settings-row" id="settings-ee2-defaults">
+      <div class="settings-row__head">
+        <div class="settings-row__copy">
+          <h3>Utiliser les modèles partagés d’EE Tâche 2</h3>
+          <p>Retirez uniquement les copies identiques aux modèles et réaffichez les versions masquées. Vos notes, surlignages et votre progression sont conservés.</p>
+        </div>
+        <a class="settings-action" href="{% url 'study:settings' %}?section=donnees&amp;ee2_defaults=preview#settings-ee2-defaults">
+          Vérifier mes copies
+        </a>
+      </div>
+      {% if ee2_defaults_error %}<p class="settings-warning" role="status">{{ ee2_defaults_error }}</p>{% endif %}
+      {% if ee2_defaults_preview %}
+        <p>{{ ee2_defaults_preview.answers }} réponse{{ ee2_defaults_preview.answers|pluralize }} identique{{ ee2_defaults_preview.answers|pluralize }} et {{ ee2_defaults_preview.hidden }} version{{ ee2_defaults_preview.hidden|pluralize }} masquée{{ ee2_defaults_preview.hidden|pluralize }}.</p>
+        <form method="post" action="{% url 'study:settings' %}" class="settings-form">
+          {% csrf_token %}
+          <input type="hidden" name="action" value="adopt_ee2_defaults">
+          <input type="hidden" name="snapshot" value="{{ ee2_defaults_preview.snapshot }}">
+          {{ ee2_defaults_form.as_div }}
+          <button class="btn btn--sm btn--primary" type="submit">Confirmer et utiliser les modèles</button>
+        </form>
+      {% endif %}
     </div>
     <div class="settings-row settings-row__head">
       <div class="settings-row__copy">

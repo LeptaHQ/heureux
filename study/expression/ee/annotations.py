@@ -1,6 +1,7 @@
 """Keep EE1 and EE2 selections on the same, current writing response."""
 
 import re
+from contextlib import contextmanager
 
 from django.db import transaction
 from django.db.models import Q
@@ -14,6 +15,27 @@ from study.expression.ee.responses import overrides_by_sujet, replaced_model_key
 
 
 WRITING_KEY = re.compile(r"writing-sujet:(?P<sujet>\d+):(?P<version>personal|model-[1-9]\d*)")
+
+
+class WritingSourceChanged(Exception):
+    pass
+
+
+@contextmanager
+def lock_ee2_personal_annotation_source(annotation):
+    match = WRITING_KEY.fullmatch(annotation.source_key)
+    if match is None or match["version"] != "personal":
+        yield
+        return
+    with transaction.atomic():
+        sujet = WritingSujet.objects.select_for_update(of=("self",), no_key=True).filter(
+            pk=int(match["sujet"]), task__part__slug="ee", task__slug="tache-2",
+        ).only("pk").first()
+        if sujet is not None and not PersonalWritingResponse.objects.filter(
+            user_id=annotation.user_id, sujet=sujet,
+        ).exists():
+            raise WritingSourceChanged("Cette réponse a changé. Actualisez la page avant de réessayer.")
+        yield
 
 
 def rendered_writing_body(body):
@@ -70,8 +92,12 @@ def preserve_edited_writing_annotations(user, sujet, key, before_body, after_bod
 
 
 @transaction.atomic
-def preserve_writing_response_annotations(user, source_filter):
+def preserve_writing_response_annotations(user, source_filter, *, ee2_sujet_id=None):
     """Recover unchanged selections from a former copy; retain all other Notes."""
+    if ee2_sujet_id is not None:
+        # Match the order of response edits and adoption: subject, then annotations.
+        WritingSujet.objects.select_for_update(no_key=True).only("pk").filter(pk=ee2_sujet_id).first()
+        source_filter &= Q(source_key__startswith=f"writing-sujet:{ee2_sujet_id}:")
     annotations = list(
         Annotation.objects.select_for_update(of=("self",)).filter(
             source_filter, user=user, source_key__startswith="writing-sujet:",

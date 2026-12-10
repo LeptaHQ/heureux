@@ -31,6 +31,7 @@ from study.accounts.services import (
     reset_pin_with_recovery,
     reserve_throttled_action,
 )
+from study.expression.ee.adoption import AdoptionUnavailable, adopt_ee2_defaults, preview_ee2_adoption
 from ..forms import (
     ChangePinForm,
     CurrentPinForm,
@@ -66,6 +67,7 @@ from ..models import (
     ThemeVocabularyProgress,
     WritingResponseOverride,
     WritingSimulationAttempt,
+    WritingSujetAdoptedActivity,
     WritingSujetCompletion,
     WrittenResponseCompletion,
     WrittenSubjectReset,
@@ -78,7 +80,7 @@ from .review import (
 from study.learning.practice import lock_course_user, public_snapshot
 from study.simulation.oral_jobs import lock_simulations
 
-ACCOUNT_EXPORT_VERSION = 17
+ACCOUNT_EXPORT_VERSION = 18
 
 
 def _auth_redirect(request):
@@ -269,6 +271,7 @@ def _render_settings(request, *, section="compte", status=200, **forms):
             user=request.user,
             suspended=True,
         ).count()
+        context["ee2_defaults_adopted"] = request.GET.get("ee2_defaults") == "adopted"
     else:
         context.update(
             reset_form=ResetProgressForm(request.user, auto_id="id_reset_progress_%s"),
@@ -278,6 +281,8 @@ def _render_settings(request, *, section="compte", status=200, **forms):
     return render(request, "study/account/settings.html", context, status=status)
 
 
+@never_cache
+@sensitive_post_parameters("current_pin")
 def settings_view(request):
     if request.method == "POST":
         action = request.POST.get("action", "")
@@ -287,9 +292,38 @@ def settings_view(request):
                 suspended=True,
             ).update(suspended=False)
             return redirect(reverse("study:settings", query={"section": "donnees", "unsuspended": 1}))
+        if action == "adopt_ee2_defaults":
+            form = CurrentPinForm(request.user, request.POST)
+            if not form.is_valid():
+                return _ee2_defaults_preview(request, form=form, status=400)
+            try:
+                adopt_ee2_defaults(request.user, request.POST.get("snapshot", ""))
+            except AdoptionUnavailable:
+                return _ee2_defaults_preview(request, status=409)
+            return redirect(reverse("study:settings", query={"section": "donnees", "ee2_defaults": "adopted"}))
         return HttpResponseBadRequest("Invalid settings action.")
     section = request.GET.get("section")
+    if section == "donnees" and request.GET.get("ee2_defaults") == "preview":
+        return _ee2_defaults_preview(request)
     return _render_settings(request, section=section if section in _SETTINGS_SECTIONS else "compte")
+
+
+def _ee2_defaults_preview(request, *, form=None, status=200):
+    error = ""
+    try:
+        preview = preview_ee2_adoption(request.user)
+    except AdoptionUnavailable:
+        preview = None
+        error = "Certaines copies ne correspondent pas aux modèles actuels. Aucune n’a été supprimée."
+    else:
+        if status == 409:
+            error = "La confirmation n’est plus valide ou un surlignage est en conflit. Rien n’a été supprimé."
+        elif preview is None:
+            error = "Vous n’avez aucune copie personnelle ou version masquée pour cette tâche."
+    return _render_settings(
+        request, section="donnees", status=status, ee2_defaults_preview=preview,
+        ee2_defaults_error=error, ee2_defaults_form=form or CurrentPinForm(request.user),
+    )
 
 
 @require_POST
@@ -375,6 +409,7 @@ def reset_progress(request):
         ComprehensionTestCompletion.objects.filter(user=request.user).delete()
         ComprehensionQuestionStudy.objects.filter(user=request.user).delete()
         WritingSujetCompletion.objects.filter(user=request.user).delete()
+        WritingSujetAdoptedActivity.objects.filter(user=request.user).delete()
         WrittenResponseCompletion.objects.filter(user=request.user).delete()
         WrittenSubjectReset.objects.filter(user=request.user).delete()
         LearningLessonProgress.objects.filter(user=request.user).delete()
@@ -789,6 +824,13 @@ def export_account(request):
             .select_related("sujet__task__part")
             .order_by("completed_at", "pk")
         ],
+        "writing_sujet_adopted_activity": list(
+            WritingSujetAdoptedActivity.objects.filter(user=request.user)
+            .order_by("started_at", "pk").values(
+                "started_at", "latest_at", part=F("sujet__task__part__slug"),
+                task=F("sujet__task__slug"), sujet_slug=F("sujet__slug"),
+            )
+        ),
         "written_response_completions": list(
             WrittenResponseCompletion.objects.filter(user=request.user)
             .order_by("completed_at", "pk")

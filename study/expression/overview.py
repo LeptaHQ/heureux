@@ -14,7 +14,7 @@ from study.expression.ee.formulations.progress import FORMULATION_ENTRY_PATHS
 from study.models import (
     Annotation, AnnotationKind, Card, CardState, CardType, MemoryQuestionProgress,
     PersonalWritingResponse, PhraseTier, Prompt, Response, WritingResponseOverride,
-    WritingSujetCompletion,
+    WritingSujetAdoptedActivity, WritingSujetCompletion,
 )
 from study.expression.eo.history import AnnotationPromptOwner, _annotation_prompt_key, annotation_owners
 from study.review.progress import (
@@ -142,10 +142,13 @@ def _writing_source(user, task, highlighted, occurrence_weights):
     ).exclude(body="").order_by().annotate(
         _done=Value(0),
     ).values_list("sujet_id", "updated_at", "_done")
+    adopted = WritingSujetAdoptedActivity.objects.filter(
+        user=user, sujet__task=task,
+    ).order_by().annotate(_done=Value(0)).values_list("sujet_id", "latest_at", "_done")
     completions = WritingSujetCompletion.objects.filter(
         user=user, sujet__task=task,
     ).order_by().annotate(_done=Value(1)).values_list("sujet_id", "completed_at", "_done")
-    activity_sql, activity_params = activity.union(edits, completions, all=True).query.sql_with_params()
+    activity_sql, activity_params = activity.union(edits, adopted, completions, all=True).query.sql_with_params()
     marks, mark_params = _values(
         ((pk, connection.ops.adapt_datetimefield_value(at), 0) for pk, at in highlighted.items()),
         ("bigint", "timestamp", "integer"),

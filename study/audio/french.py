@@ -26,6 +26,7 @@ MAX_TEXT = 10000
 MAX_SOURCES = 32
 GRANT_AGE = 3600
 SALT = "study.french-audio.source.v1"
+EE2_NARRATION_PREFIX = "ee/tache-2/"
 
 
 class SpeechError(Exception):
@@ -132,7 +133,9 @@ def has_saved_recording(recording, *, current_only=False):
     if recording.target_group:
         return saved_narration(NarrationSource(
             recording.target_group, recording.text, recording.owner_id,
-        ), current_only=current_only) is not None
+        ), current_only=current_only,
+            require_journal=recording.target_group.startswith(EE2_NARRATION_PREFIX),
+        ) is not None
     return saved_speech(
         recording.text, recording.owner_id or recording.requested_by_id, recording.owner_id,
     ) is not None
@@ -176,7 +179,12 @@ def generate_prepared(fingerprint, *, pin=None, refresh=False):
             return False
         require_generation_pin(pin)
         on_demand = bool(recording.target_group) and on_demand_enabled()
-        if on_demand:
+        if recording.target_group.startswith(EE2_NARRATION_PREFIX):
+            if not settings.FRENCH_AUDIO_ENABLED or not on_demand:
+                raise NarrationError("La préparation audio pour la tâche 2 est désactivée.")
+            # The preparation view has authorized this exact saved text and owner.
+            spec = text_narration_spec(recording.target_group, recording.text, recording.owner_id)
+        elif on_demand:
             if not settings.EO3_AUDIO_ENABLED:
                 raise NarrationError("EO3 narration is disabled.")
             from study.catalogue import registry as catalogue

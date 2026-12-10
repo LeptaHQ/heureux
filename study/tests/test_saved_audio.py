@@ -7,17 +7,38 @@ from django.test import TestCase, override_settings
 from django.urls import reverse
 
 from study.catalogue import registry as catalogue
+from study.expression.ee.audio import narration_group, narration_text
+from study.expression.ee.responses import model_version_keys
 from study.expression.eo.tache_3.audio import (
     generate_narration, narration_presentation, narration_source, narration_spec,
     text_narration_spec,
 )
 from study.audio.french import enqueue, generate_prepared, source_grant, speech_spec
-from study.models import EO3Narration, FrenchNarration, FrenchNarrationBudget, PersonalResponse, Prompt
+from study.models import (
+    EO3Narration, FrenchNarration, FrenchNarrationBudget, PersonalResponse, PersonalWritingResponse,
+    Prompt, WritingResponseOverride,
+)
 from study.expression.personalization import effective_response
 from study.navigation.routing import prompt_detail_url
 
 from . import factories
 from .test_eo3_audio import AUDIO, AUDIO_PIN, ON_DEMAND_SETTINGS, TIMING
+
+
+def saved_writing_take(sujet, index=0, *, timing=TIMING, tracked=True):
+    models = sujet.model_versions
+    track = model_version_keys(models)[index]
+    spec = text_narration_spec(narration_group(sujet.pk, track), narration_text(models[index]["body"]))
+    EO3Narration.objects.create(
+        fingerprint=spec.fingerprint, group=spec.group, voice_id=spec.voice_id,
+        model_id=spec.model_id, audio=AUDIO, timing=timing,
+    )
+    if tracked:
+        FrenchNarration.objects.create(
+            pk=spec.fingerprint, target_group=spec.group, text=spec.text,
+            voice_id=spec.voice_id, model_id=spec.model_id, status="ready",
+        )
+    return spec
 
 
 @override_settings(**ON_DEMAND_SETTINGS)
@@ -207,6 +228,141 @@ class SavedSubjectAudioTests(TestCase):
         old = self.take("Une ancienne intervention.")
         FrenchNarration.objects.filter(pk=old.fingerprint).update(target_group="eo/tache-3/other")
         self.assertFalse(narration_presentation(self.model)["ready"])
+
+
+@override_settings(**{**ON_DEMAND_SETTINGS, "FRENCH_AUDIO_ENABLED": True, "EO3_AUDIO_ENABLED": False})
+class SavedWritingAudioTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        cls.user = factories.make_user("ee2-audio-reader")
+        cls.other = factories.make_user("other-ee2-audio-reader")
+        cls.task = factories.make_task(factories.make_part("ee"), "tache-2")
+        cls.sujet = factories.make_writing_sujet(
+            cls.task, versions=("Bonjour, **l’équipe** !\n\nVoici mon article.",),
+        )
+
+    def setUp(self):
+        self.client.force_login(self.user)
+
+    def detail(self, sujet, **query):
+        return self.client.get(reverse("study:writing_sujet_detail", args=["ee", "tache-2", sujet.pk]), query)
+
+    def playlist(self, sujet, **query):
+        return self.client.get(reverse("study:ee2_audio_playlist", args=[sujet.pk]), query).json()
+
+    def prepare(self, player, **data):
+        return self.client.post(player["prepare_url"], data, content_type="application/json")
+
+    @patch("study.audio.french.synthesize", return_value=(AUDIO, TIMING))
+    def test_confirmed_generation_reads_saved_response_and_reuses_the_download(self, provider):
+        page = self.detail(self.sujet)
+        player = page.context["primary_version_card"]["audio"]
+        self.assertContains(page, "data-timed-response")
+        self.assertEqual(self.prepare(player, pin=AUDIO_PIN).status_code, 400)
+        self.assertEqual(self.prepare(player, confirm_cost=True).json()["error"], "pin_required")
+        self.assertFalse(FrenchNarration.objects.exists())
+
+        payload = {"confirm_cost": True, "pin": AUDIO_PIN, "text": "Ne pas envoyer ce texte."}
+        ready = self.prepare(player, **payload)
+        self.assertEqual(ready.status_code, 200, ready.content)
+        self.assertIn("data-timed-download", ready.json()["html"])
+        self.assertEqual(self.prepare(player, **payload).status_code, 200)
+        spec = provider.call_args.args[0]
+        self.assertEqual(spec.text, "Bonjour, l’équipe !\n\nVoici mon article.")
+        provider.assert_called_once_with(spec, timing=True)
+        self.assertEqual(FrenchNarrationBudget.objects.get().reserved_characters, len(spec.text))
+
+        self.client.force_login(self.other)
+        with self.settings(
+            ELEVENLABS_VOICE_ID="OtherVoice", ELEVENLABS_API_KEY="", AI_PIN="",
+            FRENCH_AUDIO_GENERATION_ENABLED=False, FRENCH_AUDIO_CHARACTER_BUDGET=0,
+        ):
+            player = self.detail(self.sujet).context["primary_version_card"]["audio"]
+            self.assertTrue(player["ready"])
+            self.assertFalse(player["stale"])
+            self.assertEqual(self.client.get(player["url"]).content, AUDIO)
+            self.assertEqual(self.client.head(player["url"])["Content-Type"], "audio/mpeg")
+            partial = self.client.get(player["url"], HTTP_RANGE="bytes=0-9")
+            self.assertEqual(partial.status_code, 206)
+            self.assertEqual(partial.content, AUDIO[:10])
+
+    @patch("study.audio.french.synthesize", return_value=(AUDIO, TIMING))
+    def test_private_answer_and_edited_model_require_consent_and_stay_owner_only(self, provider):
+        for kind in ("personal", "edited"):
+            with self.subTest(kind=kind):
+                sujet = factories.make_writing_sujet(self.task)
+                body = "Voici ma réponse privée."
+                if kind == "personal":
+                    answer = PersonalWritingResponse.objects.create(user=self.user, sujet=sujet, body=body)
+                    player = self.detail(sujet).context["personal_audio"]
+                else:
+                    answer = WritingResponseOverride.objects.create(
+                        user=self.user, sujet=sujet, body=body,
+                        version_key=model_version_keys(sujet.model_versions)[0],
+                    )
+                    player = self.detail(sujet).context["primary_version_card"]["audio"]
+                provider.reset_mock()
+                denied = self.prepare(player, confirm_cost=True, pin=AUDIO_PIN)
+                self.assertEqual(denied.status_code, 403)
+                self.assertIn("ElevenLabs", denied.json()["message"])
+                provider.assert_not_called()
+                ready = self.prepare(player, confirm_cost=True, consent=True, pin=AUDIO_PIN)
+                self.assertEqual(ready.status_code, 200, ready.content)
+                spec = provider.call_args.args[0]
+                self.assertEqual(spec.text, body)
+                provider.assert_called_once_with(spec, timing=True)
+                self.assertEqual(FrenchNarration.objects.get(pk=spec.fingerprint).owner, self.user)
+
+                answer.body = "Une nouvelle version personnelle."
+                answer.save()
+                page = self.detail(sujet)
+                stale = page.context["personal_audio"] if kind == "personal" else page.context["primary_version_card"]["audio"]
+                self.assertTrue(stale["stale"])
+                self.assertFalse(stale["timing"])
+                self.assertEqual(self.playlist(sujet)["tracks"][0]["audio_url"], stale["url"])
+                self.assertEqual(self.client.get(stale["url"])["Cache-Control"], "private, no-store")
+                self.client.force_login(self.other)
+                self.assertEqual(self.client.get(stale["url"]).status_code, 404)
+                self.assertEqual(self.playlist(sujet)["tracks"], [])
+                self.assertEqual(self.prepare(
+                    player, confirm_cost=True, consent=True, pin=AUDIO_PIN,
+                ).status_code, 404)
+                self.client.force_login(self.user)
+
+    @patch("study.audio.french.synthesize")
+    def test_saved_series_matches_subject_order_skips_orphans_and_reuses_equivalents(self, provider):
+        theme = {"category": "artistes-personnalites", "category_label": "Artistes & personnalités"}
+        canonical = factories.make_writing_sujet(self.task, slug="avril-combinaison-4", order=1, **theme)
+        alias = factories.make_writing_sujet(self.task, slug="aout-combinaison-13", order=2, versions=(), **theme)
+        skipped = factories.make_writing_sujet(self.task, order=3, **theme)
+        last = factories.make_writing_sujet(self.task, order=4, **theme)
+        shared = saved_writing_take(canonical)
+        saved_writing_take(last)
+        orphan = saved_writing_take(skipped, tracked=False)
+        orphan_url = reverse("study:ee2_audio", args=[skipped.pk, orphan.group.rsplit("/", 1)[-1], orphan.fingerprint])
+        self.assertEqual(self.client.get(orphan_url).status_code, 404)
+        # A private journal cannot grant access to a public response slot.
+        FrenchNarration.objects.create(
+            pk=orphan.fingerprint, target_group=orphan.group, text=orphan.text, owner=self.user,
+            voice_id=orphan.voice_id, model_id=orphan.model_id, status="ready",
+        )
+        self.assertEqual(self.client.get(orphan_url).status_code, 404)
+        self.assertFalse(self.detail(skipped).context["primary_version_card"]["audio"]["ready"])
+        self.assertIn(shared.fingerprint, self.detail(alias).context["primary_version_card"]["audio"]["url"])
+        for deduplicate, positions in (("1", [1, 3]), ("0", [1, 2, 4])):
+            with self.subTest(deduplicate=deduplicate):
+                detail = self.detail(canonical, deduplicate=deduplicate)
+                series = self.playlist(canonical, deduplicate=deduplicate)
+                self.assertEqual(series["total_subjects"], detail.context["total"])
+                self.assertEqual([track["position"] for track in series["tracks"]], positions)
+                self.assertEqual(
+                    [track["source_url"] for track in series["tracks"]],
+                    [detail.context["sujet_choices"][position - 1]["url"] for position in positions],
+                )
+                if deduplicate == "0":
+                    self.assertEqual(series["tracks"][0]["audio_url"], series["tracks"][1]["audio_url"])
+        self.assertFalse(FrenchNarrationBudget.objects.exists())
+        provider.assert_not_called()
 
 
 @override_settings(**ON_DEMAND_SETTINGS, FRENCH_AUDIO_ENABLED=True)

@@ -229,14 +229,15 @@ def narration_fingerprint(group, text, owner_id, voice_id, model_id):
     ).hexdigest()
 
 
-def saved_recordings(groups, owner_ids=()):
+def saved_recordings(groups, owner_ids=(), *, with_timing=False):
     journal = FrenchNarration.objects.filter(
         fingerprint=OuterRef("fingerprint"), target_group=OuterRef("group"),
         status__in=("ready", "superseded"),
     ).filter(Q(owner__isnull=True) | Q(owner_id__in=owner_ids))
-    return EO3Narration.objects.filter(group__in=groups).exclude(audio=b"").only(
-        "fingerprint", "group", "voice_id", "model_id",
-    ).annotate(
+    fields = ("fingerprint", "group", "voice_id", "model_id")
+    if with_timing:
+        fields += ("timing",)
+    return EO3Narration.objects.filter(group__in=groups).exclude(audio=b"").only(*fields).annotate(
         saved_text=Subquery(journal.values("text")[:1]),
         saved_owner_id=Subquery(journal.values("owner_id")[:1]),
     ).order_by("-created_at", "fingerprint")
@@ -248,15 +249,21 @@ def source_matches_recording(source, recording):
     ) == recording.fingerprint
 
 
-def saved_narrations(sources, *, public_sources=None, current_only=False):
+def saved_narrations(
+    sources, *, public_sources=None, current_only=False, require_journal=False, with_timing=False,
+):
     """Use subject/owner-bound saved takes; unverifiable legacy takes require an exact text match."""
     sources = list(dict.fromkeys(sources))
     public_sources = public_sources or {}
     rows = {}
-    for recording in saved_recordings(
+    recordings = saved_recordings(
         {source.group for source in sources},
         {source.owner_id for source in sources if source.owner_id is not None},
-    ):
+        with_timing=with_timing,
+    )
+    if require_journal:
+        recordings = recordings.filter(saved_text__isnull=False)
+    for recording in recordings:
         rows.setdefault(recording.group, []).append(recording)
     result = {}
     for source in sources:
@@ -267,6 +274,8 @@ def saved_narrations(sources, *, public_sources=None, current_only=False):
         best_rank = None
         for recording in rows.get(source.group, ()):
             if current_only and recording.fingerprint != current:
+                continue
+            if require_journal and recording.saved_owner_id != source.owner_id:
                 continue
             if recording.saved_text is not None:
                 owner = recording.saved_owner_id
@@ -290,10 +299,10 @@ def saved_narrations(sources, *, public_sources=None, current_only=False):
     return result
 
 
-def saved_narration(source, *, public_sources=(), current_only=False):
+def saved_narration(source, *, public_sources=(), current_only=False, require_journal=False):
     return saved_narrations(
         [source], public_sources={source.group: public_sources},
-        current_only=current_only,
+        current_only=current_only, require_journal=require_journal,
     ).get(source)
 
 

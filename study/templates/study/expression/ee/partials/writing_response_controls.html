@@ -1,6 +1,10 @@
 {% load study_links %}
 <div class="writing-response-controls">
-  {% include "study/audio/partials/read_aloud_button.html" with label="Lire cette réponse en français" compact=True only %}
+  {% if audio %}
+    {% include "study/audio/partials/read_aloud_button.html" with label="Lire avec la voix de l’appareil" compact=True only %}
+  {% else %}
+    {% include "study/audio/partials/read_aloud_button.html" with label="Lire cette réponse en français" compact=True only %}
+  {% endif %}
   {% if version_card %}
     {% subject_link version_card.edit_url as edit_url %}
   {% else %}

@@ -503,7 +503,7 @@ navigation or another reader. French sources exclude English aids and UI labels.
 The voice is AI-generated, not a human recording or pronunciation assessment.
 Unavailable EO3 recordings show only a faint play icon, without an empty
 narration card. Prepared recordings use a play/pause icon alongside completion.
-New EO3 recordings include word timestamps for read-along highlighting in browsers
+New EO3 and EE2 recordings include word timestamps for read-along highlighting in browsers
 with the CSS Custom Highlight API. Highlighting follows playback and seeking
 without altering the response text or annotations. Existing recordings are reused
 unchanged; those without timestamps still play normally. On narrow screens the
@@ -622,12 +622,17 @@ Operator generation commands also request it through a masked interactive termin
 `--dry-run` and already-cached recordings need no PIN. Do not put the PIN in command
 arguments or reuse an account login PIN.
 
-The EO3 progress row also offers **cached-only continuous reading** (`≫`).
+**EE2 uses the same player on each saved response version.** It reads the response
+body, not the consigne, and offers an MP3 download once the recording is saved.
+Equivalent publications share model recordings. The PIN dialog discloses and
+requires approval before sending a personal response or edited copy to ElevenLabs.
+
+The EO3 and EE2 progress rows also offer **cached-only continuous reading** (`≫`).
 It starts at the current sujet, stays within the current theme and follows the
 same publication order/deduplication as the sujet navigation. Missing, empty
 or unavailable recordings are skipped. Saved sujet recordings remain playable
 after voice changes and response edits. Earlier-text versions are labelled;
-private takes remain accessible only to their owner. A saved public model can
+private takes remain accessible only to their owner. A saved public EO3 model can
 also be played when an edited response has not been recorded yet.
 One reusable audio element advances without reloading the page, with a now-playing
 source link, pause, next and stop controls. Playback speed is adjustable from
@@ -643,7 +648,7 @@ generation PIN. Playback does not mark subjects complete.
 notes, selected text and comprehension reading use `SpeechSynthesis`, with French
 voice selection, pause/resume, restart and speed controls. They do not look up or
 prepare ElevenLabs recordings, even when saved audio or provider credentials exist.
-Only the dedicated EO3 audio players use ElevenLabs recordings. Starting another
+Only the dedicated EO3 and EE2 audio players use ElevenLabs recordings. Starting another
 reader, changing a flashcard or leaving the page stops the previous reading.
 
 The retained server-side audio service accepts only user-bound, signed, server-rendered French source

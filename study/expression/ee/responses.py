@@ -9,7 +9,9 @@ from urllib.parse import urlencode
 from django.urls import reverse
 from django.db.models import Q
 
+from study.db.querysets import published_writing_sujets
 from study.models import WritingResponseOverride
+from study.navigation.routing import subject_representatives
 
 
 def overrides_by_sujet(user, sujet_ids, *, metadata_only=False):
@@ -78,6 +80,26 @@ def writing_model_versions(sujet, overrides):
             "content": content,
         })
     return versions
+
+
+def visible_writing_models(sujet, overrides, *, has_personal):
+    replaced = replaced_model_key(sujet.model_versions, overrides, has_personal=has_personal)
+    return [card for card in writing_model_versions(sujet, overrides) if card["key"] != replaced]
+
+
+def writing_subject_navigation(sujet, canonical_slugs, *, deduplicate):
+    items = list(published_writing_sujets().filter(
+        task_id=sujet.task_id, category=sujet.category,
+    ).defer("versions").order_by("order", "pk"))
+
+    def key(item):
+        return canonical_slugs.get(item.slug, item.slug) if deduplicate else item.pk
+
+    if deduplicate:
+        items = list(subject_representatives(items, key=key).values())
+    selected = key(sujet)
+    position = next(index for index, item in enumerate(items, 1) if key(item) == selected)
+    return items, position
 
 
 def model_update_targets(sujets_by_slug, migrations):

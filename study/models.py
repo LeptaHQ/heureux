@@ -199,7 +199,7 @@ class WrittenResponseCompletion(models.Model):
 
 
 class EO3Narration(models.Model):
-    """A generated public-model recording, pinned to its text and voice."""
+    """A timed subject recording, pinned to its text, voice, and any owner."""
 
     fingerprint = models.CharField(max_length=64, primary_key=True)
     group = models.CharField(max_length=160)

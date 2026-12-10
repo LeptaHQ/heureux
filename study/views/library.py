@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import unicodedata
 
+from django.conf import settings
 from django.db import transaction
 from django.db.models import Count, Exists, F, OuterRef, Prefetch, Q, Value, Window
 from django.db.models.functions import RowNumber, TruncDate
@@ -87,6 +88,7 @@ from study.expression.ee.formulations.catalogue import CONTENT_KEY_PREFIXES, get
 from study.expression.ee.formulations.progress import (
     LANGUAGE_CONTENT_KEY_PREFIXES, formulation_progress,
 )
+from study.expression.ee.audio import response_players, response_sources
 from study.expression.overview import (
     expression_overview_summaries, writing_occurrence_progress,
 )
@@ -116,7 +118,9 @@ from study.expression.ee.responses import (
     active_model_version_count,
     overrides_by_sujet,
     replaced_model_key,
+    visible_writing_models,
     writing_model_versions,
+    writing_subject_navigation,
     writing_version_edit_url,
 )
 from study.expression.ee.annotations import (
@@ -4084,13 +4088,19 @@ def writing_sujet_detail(request, part_slug, task_slug, sujet_id):
     explicitly_completed = writing_progress.explicitly_completed
     writing_started_at = writing_progress.started_at
     overrides = overrides_by_sujet(request.user, [canonical.pk]).get(canonical.pk, {})
-    version_cards = writing_model_versions(canonical, overrides)
-    replaced = replaced_model_key(
-        canonical.model_versions, overrides, has_personal=personal is not None,
-    )
-    version_cards = [item for item in version_cards if item["key"] != replaced]
+    version_cards = visible_writing_models(canonical, overrides, has_personal=personal is not None)
     for version in version_cards:
         version["edit_url"] = writing_version_edit_url(part_slug, task_slug, sujet.pk, version["key"])
+    personal_audio = None
+    cached_playlist_url = ""
+    if tache == 2 and settings.FRENCH_AUDIO_ENABLED:
+        players = response_players(response_sources(canonical.pk, version_cards, personal, request.user.pk))
+        personal_audio = players.get("personal")
+        for version in version_cards:
+            version["audio"] = players.get(version["copy_key"])
+        cached_playlist_url = routing.subject_selection_url(
+            reverse("study:ee2_audio_playlist", args=[sujet.pk]), request,
+        )
     model_versions = [version["content"] for version in version_cards]
     response_copy_texts = {
         version["copy_key"]: version["content"]["body"]
@@ -4098,32 +4108,17 @@ def writing_sujet_detail(request, part_slug, task_slug, sujet_id):
     }
     if personal is not None:
         response_copy_texts["personal"] = personal.body
-    siblings = list(
-        WritingSujet.objects.filter(
-            task=task,
-            is_active=True,
-            category=sujet.category,
-        ).defer("versions").order_by("order", "id")
-    )
     sources_by_slug = _ee_writing_sources_by_slug(tache)
     source = sources_by_slug.get(sujet.slug)
     canonical_slug_by_slug = (
         content_module.ee_writing_canonical_slug_by_slug(tache)
     )
-    deduplicate = request.GET.get("deduplicate", "1") == "1"
-
-    def navigation_key(item):
-        return canonical_slug_by_slug.get(item.slug, item.slug) if deduplicate else item.pk
-
-    navigation_items = _subject_navigation_items(
-        siblings, key=navigation_key, deduplicate=deduplicate,
+    navigation_items, position = writing_subject_navigation(
+        sujet, canonical_slug_by_slug, deduplicate=request.GET.get("deduplicate", "1") == "1",
     )
-    position, total, previous_sujet, next_sujet = _subject_neighbors(
-        navigation_items,
-        sujet,
-        key=navigation_key,
-        deduplicate=False,
-    )
+    total = len(navigation_items)
+    previous_sujet = navigation_items[position - 2] if position > 1 else None
+    next_sujet = navigation_items[position] if position < total else None
     sujet_choices = [
         {
             "label": item.prompt,
@@ -4176,6 +4171,8 @@ def writing_sujet_detail(request, part_slug, task_slug, sujet_id):
             "word_limit_min": minimum,
             "word_limit_max": maximum,
             "personal": personal,
+            "personal_audio": personal_audio,
+            "cached_playlist_url": cached_playlist_url,
             "has_personal": personal is not None,
             "has_response_edits": personal is not None or any(
                 item["content"].get("origin") == "personal" for item in version_cards

@@ -5,6 +5,12 @@
   var selector = "audio[data-eo3-audio]";
   var continueKey = "heureux:eo3-continue";
 
+  function announce(player, text, visible) {
+    var status = player.querySelector("[data-eo3-audio-status]");
+    status.textContent = text;
+    if (player.hasAttribute("data-timed-response")) status.classList.toggle("sr-only", !visible);
+  }
+
   function syncToggles(audio) {
     var player = audio.closest("[data-eo3-player]");
     document.querySelectorAll("[data-eo3-toggle]").forEach(function (button) {
@@ -62,18 +68,27 @@
     return word.normalize("NFC").toLowerCase().replace(/’/g, "'");
   }
 
-  function textTokens(element) {
+  function textTokens(element, separateBlocks) {
     var nodes = [];
     var text = "";
-    var walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT, {
+    var flags = NodeFilter.SHOW_TEXT | (separateBlocks ? NodeFilter.SHOW_ELEMENT : 0);
+    var walker = document.createTreeWalker(element, flags, {
       acceptNode: function (node) {
-        return node.parentElement.closest("[data-annotation-exclude], .sr-only, [aria-hidden='true'], script, style")
-          ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+        var host = node.nodeType === 1 ? node : node.parentElement;
+        if (host.closest("[data-annotation-exclude], .sr-only, [aria-hidden='true'], script, style"))
+          return NodeFilter.FILTER_REJECT;
+        if (node.nodeType === 1 && !node.matches("br, p, li, th, td, h1, h2, h3, h4, h5, h6, blockquote"))
+          return NodeFilter.FILTER_SKIP;
+        return NodeFilter.FILTER_ACCEPT;
       }
     });
     while (walker.nextNode()) {
-      nodes.push({ node: walker.currentNode, start: text.length });
-      text += walker.currentNode.data;
+      var node = walker.currentNode;
+      if (node.nodeType === 1) text += " ";
+      else {
+        nodes.push({ node: node, start: text.length });
+        text += node.data;
+      }
     }
     function locate(offset, end) {
       for (var index = nodes.length - 1; index >= 0; index--) {
@@ -126,9 +141,13 @@
     var paragraphs;
     try { paragraphs = JSON.parse(audio.dataset.eo3Timing || "[]"); } catch (error) { paragraphs = []; }
     var player = audio.closest("[data-eo3-player]");
-    var scope = readingScope(player);
+    var responseOnly = player.hasAttribute("data-timed-response");
+    var card = responseOnly && player.closest("[data-read-aloud-scope]");
+    var scope = responseOnly ? card && card.querySelector("[data-timed-response-text]") : readingScope(player);
     var entries = [];
-    if (scope && Array.isArray(paragraphs) && paragraphs.length > 1) {
+    if (scope && Array.isArray(paragraphs) && responseOnly) {
+      align([].concat.apply([], paragraphs), textTokens(scope, true), entries);
+    } else if (scope && Array.isArray(paragraphs) && paragraphs.length > 1) {
       var prompt = scope.querySelector("[data-eo3-read-prompt]");
       if (prompt) align(paragraphs[0], textTokens(prompt), entries);
       var tokens = [];
@@ -152,7 +171,7 @@
   function clearReading(audio) {
     var state = readAlong.get(audio);
     if (state) state.current = -1;
-    if (paint) paint.clear();
+    if (paint && (!active || active === audio)) paint.clear();
   }
 
   var readAlongKey = "heureux:eo3-read-along";
@@ -167,7 +186,7 @@
   }
 
   function updateReading(audio) {
-    if (!paint || !audio.dataset.eo3Timing) return;
+    if (!paint || !audio.dataset.eo3Timing || active !== audio) return;
     if (!readAlongOn()) { clearReading(audio); return; }
     var state = buildReadAlong(audio);
     var entries = state.entries;
@@ -230,20 +249,17 @@
       audio.addEventListener("ended", function () { clearReading(audio); });
       audio.addEventListener("error", function () {
         syncToggles(audio);
-        audio.closest("[data-eo3-player]")
-          .querySelector("[data-eo3-audio-status]").textContent =
-          "Lecture indisponible. Rechargez la page pour vérifier la version de la réponse, puis réessayez.";
+        announce(audio.closest("[data-eo3-player]"),
+          "Lecture indisponible. Rechargez la page pour vérifier la version de la réponse, puis réessayez.", true);
       });
       audio.addEventListener("pause", function () {
         syncToggles(audio);
         if (audio.error || audio.ended) return;
-        audio.closest("[data-eo3-player]")
-          .querySelector("[data-eo3-audio-status]").textContent = "Lecture en pause.";
+        announce(audio.closest("[data-eo3-player]"), "Lecture en pause.");
       });
       audio.addEventListener("ended", function () {
         syncToggles(audio);
-        audio.closest("[data-eo3-player]")
-          .querySelector("[data-eo3-audio-status]").textContent = "Lecture terminée.";
+        announce(audio.closest("[data-eo3-player]"), "Lecture terminée.");
       });
       syncToggles(audio);
     });
@@ -260,7 +276,7 @@
   document.addEventListener("play", function (event) {
     var audio = event.target;
     if (!audio.matches || !audio.matches(selector)) return;
-    if (audio.closest(".hidden, [hidden], [aria-hidden='true'], [inert]")) {
+    if (audio.closest(".hidden, [hidden], [aria-hidden='true'], [inert], details:not([open])")) {
       audio.pause();
       return;
     }
@@ -273,9 +289,11 @@
     document.dispatchEvent(new CustomEvent("heureux:speech-start", {
       detail: { source: "eo3-narration" }
     }));
-    audio.closest("[data-eo3-player]")
-      .querySelector("[data-eo3-audio-status]").textContent =
-      "Lecture de la réponse française.";
+    announce(audio.closest("[data-eo3-player]"), "Lecture de la réponse française.");
+  }, true);
+
+  document.addEventListener("toggle", function (event) {
+    if (active && event.target.matches("details:not([open])") && event.target.contains(active)) stop();
   }, true);
 
   document.addEventListener("input", function (event) {
@@ -333,8 +351,7 @@
     list.hidden = true;
     trigger.setAttribute("aria-expanded", "false");
     trigger.focus();
-    player.querySelector("[data-eo3-audio-status]").textContent =
-      "Vitesse de lecture : " + option.textContent + ".";
+    announce(player, "Vitesse de lecture : " + option.textContent + ".");
   });
 
   document.addEventListener("click", function (event) {
@@ -359,8 +376,8 @@
       } else {
         narration.play().catch(function (error) {
           if (error.name === "AbortError" && narration.paused) return;
-          player.querySelector("[data-eo3-audio-status]").textContent =
-            error.name === "NotAllowedError" ? "Touchez lecture pour écouter." : "Lecture impossible. Réessayez.";
+          announce(player, error.name === "NotAllowedError"
+            ? "Touchez lecture pour écouter." : "Lecture impossible. Réessayez.", true);
           syncToggles(narration);
         });
       }
@@ -371,30 +388,34 @@
       var turnOn = !readAlongOn();
       try { localStorage.setItem(readAlongKey, turnOn ? "on" : "off"); } catch (error) {}
       syncReadAlongToggles();
-      var reading = readToggle.closest("[data-eo3-player]").querySelector(selector);
+      var readPlayer = readToggle.closest("[data-eo3-player]");
+      var reading = active || readPlayer.querySelector(selector);
       if (reading) {
         var readState = readAlong.get(reading);
         if (readState) readState.current = -1;
         updateReading(reading);
       }
-      readToggle.closest("[data-eo3-player]").querySelector("[data-eo3-audio-status]").textContent =
-        turnOn ? "Surlignage du mot lu activé." : "Surlignage du mot lu désactivé.";
+      announce(readPlayer, turnOn ? "Surlignage du mot lu activé." : "Surlignage du mot lu désactivé.");
       return;
     }
     var loop = event.target.closest("[data-eo3-loop]");
     if (loop) {
-      var looped = loop.closest("[data-eo3-player]").querySelector(selector);
+      var loopPlayer = loop.closest("[data-eo3-player]");
+      var looped = loopPlayer.querySelector(selector);
       looped.loop = !looped.loop;
       loop.setAttribute("aria-pressed", String(looped.loop));
-      loop.closest("[data-eo3-player]").querySelector("[data-eo3-audio-status]").textContent =
-        looped.loop ? "Lecture en boucle activée." : "Lecture en boucle désactivée.";
+      announce(loopPlayer, looped.loop ? "Lecture en boucle activée." : "Lecture en boucle désactivée.");
       return;
     }
     var nav = event.target.closest("[data-eo3-nav]");
     if (nav) {
-      var current = nav.closest("[data-eo3-player]").querySelector(selector);
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      var navPlayer = nav.closest("[data-eo3-player]");
+      var current = navPlayer.querySelector(selector);
       try {
         sessionStorage.setItem(continueKey, JSON.stringify({
+          playerId: navPlayer.id,
+          destination: navPlayer.hasAttribute("data-timed-response") ? nav.href : "",
           rate: current ? current.playbackRate : 0.85,
           loop: Boolean(current && current.loop)
         }));
@@ -446,10 +467,10 @@
       saved = JSON.parse(sessionStorage.getItem(continueKey) || "null");
       sessionStorage.removeItem(continueKey);
     } catch (error) { return; }
-    if (!saved) return;
-    var toggle = document.querySelector("#eo3-response-player [data-eo3-toggle]");
+    if (!saved || (saved.destination && saved.destination !== location.href)) return;
+    var player = document.getElementById(saved.playerId || "eo3-response-player");
+    var toggle = player && player.querySelector("[data-eo3-toggle]");
     if (!toggle || toggle.disabled) return;
-    var player = toggle.closest("[data-eo3-player]");
     if (!applySettings(player, saved)) pendingSettings = saved;
     if (!player.querySelector("[data-eo3-on-demand]")) {
       toggle.click();
@@ -466,11 +487,11 @@
     });
   }
   document.addEventListener("heureux:audio-prepared", function (event) {
-    if (event.detail && event.detail.player && event.detail.playback) {
-      applySettings(event.detail.player, event.detail.playback);
-    }
-    var player = document.getElementById("eo3-response-player");
-    if (pendingSettings && player && applySettings(player, pendingSettings)) pendingSettings = null;
+    var player = event.detail && event.detail.player;
+    if (!player) return;
+    if (event.detail.playback) applySettings(player, event.detail.playback);
+    if (pendingSettings && player.id === (pendingSettings.playerId || "eo3-response-player") &&
+        applySettings(player, pendingSettings)) pendingSettings = null;
   });
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", resume);
   else resume();

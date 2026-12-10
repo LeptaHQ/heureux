@@ -15,6 +15,8 @@
     };
     var refreshing = button.hasAttribute("data-eo3-refresh");
     var onDemand = refreshing || button.hasAttribute("data-eo3-on-demand");
+    var responseOnly = player.hasAttribute("data-timed-response");
+    var privateResponse = player.hasAttribute("data-timed-private");
     (onDemand && !refreshing ? Promise.resolve(true) : window.HeureuxConfirm(refreshing ? {
       message: "L’enregistrement conservé reste disponible. Créer un nouvel audio avec le texte " +
         "et la voix actuels ? Cette action consomme des crédits ElevenLabs et nécessite votre code PIN.",
@@ -34,15 +36,25 @@
         toggle.title = "Préparation de l’audio en cours…";
         toggle.setAttribute("aria-label", "Préparation de l’audio en cours");
       }
-      status.textContent = onDemand ? "" :
+      status.textContent = responseOnly ? "Préparation de l’enregistrement…" : onDemand ? "" :
         "Préparation en cours… Cela peut prendre jusqu’à deux minutes. " +
         "Ne relancez pas l’action : un délai dépassé peut tout de même être facturé.";
       var csrf = document.querySelector("[name=csrfmiddlewaretoken]");
       return window.HeureuxAudioRequest(button.dataset.eo3Prepare, {
         method: "POST", credentials: "same-origin",
         headers: { "Content-Type": "application/json", "X-CSRFToken": csrf ? csrf.value : "" },
-        body: JSON.stringify({confirm_cost: true, player_id: player.id || "", refresh: refreshing})
-      }).then(function (response) {
+        body: JSON.stringify({
+          confirm_cost: true, player_id: player.id || "", refresh: refreshing, consent: privateResponse
+        })
+      }, responseOnly ? {
+        confirmBeforeSend: true,
+        title: "Nouvel audio ElevenLabs",
+        description: (privateResponse
+          ? "Votre réponse personnelle sera envoyée à ElevenLabs pour créer un enregistrement privé. "
+          : "Cette réponse sera enregistrée et réutilisée lors des prochaines écoutes. ") +
+          "Cette préparation consomme des crédits ElevenLabs.",
+        action: "Autoriser et générer l'audio"
+      } : undefined).then(function (response) {
         return response.json().then(function (data) {
           if (!response.ok) throw new Error(data.message || "Préparation indisponible.");
           return data;
@@ -61,11 +73,14 @@
             row.querySelector("[data-eo3-toggle]").insertAdjacentElement("afterend", copy);
           } else row.insertBefore(copy, row.firstChild);
         });
+        var id = player.id;
         player.remove();
+        if (fresh && id) fresh.id = id;
         document.dispatchEvent(new CustomEvent("heureux:audio-prepared", {
           detail: {player: fresh, playback: playback}
         }));
-        if (onDemand && fresh && (!refreshing || wasPlaying)) {
+        if (onDemand && fresh && (!refreshing || wasPlaying) &&
+            !fresh.closest(".hidden, [hidden], [aria-hidden='true'], [inert], details:not([open])")) {
           var freshToggle = fresh.querySelector("[data-eo3-toggle]") || toggle;
           if (freshToggle && fresh.querySelector("[data-eo3-audio]")) freshToggle.click();
         }

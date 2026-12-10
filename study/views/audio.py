@@ -14,14 +14,18 @@ from django.views.decorators.http import require_GET, require_POST, require_safe
 from django.views.decorators.debug import sensitive_post_parameters, sensitive_variables
 
 from study.catalogue import registry as catalogue
+from study.catalogue.loader import ee_writing_canonical_slug_by_slug
 from study.accounts.services import authorize_audio_generation
 from study.audio.pins import AudioPinError
+from study.db.querysets import published_writing_sujets
+from study.expression.ee import audio as writing_audio
+from study.expression.ee.responses import overrides_by_sujet, visible_writing_models, writing_subject_navigation
 from study.expression.eo.tache_3.audio import (
     NarrationError, NarrationSource, SAMPLE_GROUP, matching_public_narration, narration_presentation,
     narration_source, on_demand_enabled, personal_narrations, public_narration_sources, saved_narration,
-    saved_narrations, saved_recordings, source_matches_recording,
+    saved_narrations, saved_recordings, source_matches_recording, text_narration_spec,
 )
-from ..models import EO3Narration, FrenchNarration, Prompt
+from ..models import EO3Narration, FrenchNarration, PersonalWritingResponse, Prompt
 from study.expression.eo.history import preferred_personals
 from study.expression.personalization import effective_response
 from study.navigation.routing import prompt_detail_url, subject_selection_url
@@ -39,6 +43,73 @@ def _audio_json(data, status=200):
 
 
 ON_DEMAND_DAILY_LIMIT = 100
+TIMED_PLAYER = "study/audio/partials/timed_player.html"
+
+
+def _ee2_subjects():
+    if not settings.FRENCH_AUDIO_ENABLED:
+        raise Http404
+    return published_writing_sujets().filter(
+        task__slug="tache-2", task__is_active=True,
+        task__part__slug="ee", task__part__is_active=True,
+    )
+
+
+def _ee2_audio_sources(sujets, user, *, primary_only=False):
+    overrides = overrides_by_sujet(user, [sujet.pk for sujet in sujets])
+    personals = {
+        personal.sujet_id: personal for personal in PersonalWritingResponse.objects.filter(
+            user=user, sujet_id__in=[sujet.pk for sujet in sujets],
+        ).only("sujet_id", "body")
+    }
+    result = {}
+    for sujet in sujets:
+        personal = personals.get(sujet.pk)
+        cards = visible_writing_models(sujet, overrides.get(sujet.pk, {}), has_personal=personal is not None)
+        if primary_only:
+            cards = () if personal is not None else cards[:1]
+        result[sujet.slug] = writing_audio.response_sources(sujet.pk, cards, personal, user.pk)
+    return result
+
+
+@login_required
+@require_GET
+def ee2_audio_playlist(request, sujet_id):
+    """Use the same order and publication mode as the EE2 detail navigation."""
+    sujets = _ee2_subjects()
+    selected = get_object_or_404(sujets.defer("versions"), pk=sujet_id)
+    canonical = ee_writing_canonical_slug_by_slug(2)
+    items, start = writing_subject_navigation(
+        selected, canonical, deduplicate=request.GET.get("deduplicate", "1") == "1",
+    )
+    remaining = items[start - 1:]
+    slugs = [canonical.get(item.slug, item.slug) for item in remaining]
+    sources = _ee2_audio_sources(
+        list(sujets.filter(task_id=selected.task_id, slug__in=slugs)), request.user, primary_only=True,
+    )
+    candidates = [
+        (position, item, next(iter(sources.get(slug, {}).values()), None))
+        for position, (item, slug) in enumerate(zip(remaining, slugs), start)
+    ]
+    ready = saved_narrations(
+        [source for _, _, source in candidates if source is not None], require_journal=True,
+    )
+    return _audio_json({
+        "theme": selected.category_label,
+        "start_position": start,
+        "total_subjects": len(items),
+        "tracks": [
+            {
+                "position": position, "title": item.prompt,
+                "source_url": subject_selection_url(
+                    reverse("study:writing_sujet_detail", args=["ee", "tache-2", item.pk]), request,
+                ),
+                "audio_url": writing_audio.recording_url(source, ready[source].recording.pk),
+                "previous_version": not ready[source].matches_text,
+            }
+            for position, item, source in candidates if source in ready
+        ],
+    })
 
 
 @login_required
@@ -161,6 +232,67 @@ def _prepare_on_demand(spec, group, user, owner=None, *, pin=None, refresh=False
     generate_prepared(spec.fingerprint, pin=pin, refresh=refresh)
 
 
+@sensitive_variables("data")
+def _confirmed_preparation(request):
+    if len(request.body) > 1000:
+        raise ValueError
+    data = json.loads(request.body)
+    if not isinstance(data, dict) or data.get("confirm_cost") is not True:
+        raise ValueError
+    return data
+
+
+@login_required
+@require_POST
+@sensitive_post_parameters("pin")
+@sensitive_variables("data")
+def ee2_audio_prepare(request, sujet_id, track, fingerprint):
+    sujet = get_object_or_404(_ee2_subjects(), pk=sujet_id)
+    if ee_writing_canonical_slug_by_slug(2).get(sujet.slug, sujet.slug) != sujet.slug:
+        raise Http404
+    try:
+        data = _confirmed_preparation(request)
+    except (ValueError, UnicodeDecodeError):
+        return _audio_json({"message": "Confirmez explicitement le coût de préparation de cet unique extrait."}, 400)
+    group = writing_audio.narration_group(sujet_id, track)
+    sources = _ee2_audio_sources([sujet], request.user)[sujet.slug]
+    source = next((source for source in sources.values() if source.group == group), None)
+    if source is None:
+        raise Http404
+    refresh = data.get("refresh") is True
+    try:
+        spec = text_narration_spec(group, source.text, source.owner_id)
+        if spec.fingerprint != fingerprint:
+            return _audio_json({"message": "La voix ou le texte a changé. Rechargez la page."}, 409)
+        saved = saved_narration(source, current_only=refresh, require_journal=True)
+        if saved is None:
+            if not on_demand_enabled():
+                return _audio_json({"message": "La préparation audio n’est pas disponible."}, 503)
+            if source.owner_id is not None and data.get("consent") is not True:
+                return _audio_json({
+                    "message": "Autorisez l’envoi de cette réponse personnelle à ElevenLabs.",
+                }, 403)
+            if EO3Narration.objects.filter(pk=fingerprint).exists():
+                raise NarrationError("L’enregistrement est vide ou incohérent. Faites-le vérifier avant de le recréer.")
+            authorize_audio_generation(request, data.get("pin"))
+            _prepare_on_demand(
+                spec, group, request.user, owner=request.user if source.owner_id is not None else None,
+                pin=data.get("pin"), refresh=refresh,
+            )
+        player = writing_audio.response_players({"response": source}).get("response")
+        if not player or not player["ready"]:
+            raise NarrationError("L’enregistrement n’est pas disponible. Rechargez la page.")
+    except AudioPinError as exc:
+        return _audio_json({"error": exc.code, "message": str(exc)}, exc.status)
+    except NarrationError as exc:
+        return _audio_json({
+            "message": f"Préparation non terminée : {exc} Aucune nouvelle tentative automatique.",
+        }, 409)
+    return _audio_json({
+        "state": "ready", "html": render_to_string(TIMED_PLAYER, {"audio": player, "lazy": True}, request),
+    })
+
+
 @login_required
 @require_POST
 @sensitive_post_parameters("pin")
@@ -175,11 +307,7 @@ def eo3_audio_prepare(request, group, fingerprint):
     if settings.ON_VERCEL:
         return _audio_json({"message": "La préparation est disponible sur le déploiement Render."}, 503)
     try:
-        if len(request.body) > 1000:
-            raise ValueError
-        data = json.loads(request.body)
-        if not isinstance(data, dict) or data.get("confirm_cost") is not True:
-            raise ValueError
+        data = _confirmed_preparation(request)
     except (ValueError, UnicodeDecodeError):
         return _audio_json({"message": "Confirmez explicitement le coût de préparation de cet unique extrait."}, 400)
     personal = None
@@ -224,7 +352,7 @@ def eo3_audio_prepare(request, group, fingerprint):
     return _audio_json({
         "state": "ready",
         "html": render_to_string(
-            "study/expression/eo/tache_3/partials/eo3_audio.html", {
+            TIMED_PLAYER, {
                 "audio": narration_presentation(
                     model, personal, request.user.pk if personal is not None else None,
                 ),
@@ -320,6 +448,22 @@ def french_audio(request, fingerprint):
     )
     response = audio_response(request, bytes(recording.audio), fingerprint)
     response["Cache-Control"] = "private, no-store"
+    return response
+
+
+@login_required
+@require_safe
+def ee2_audio(request, sujet_id, track, fingerprint):
+    get_object_or_404(_ee2_subjects().only("pk"), pk=sujet_id)
+    group = writing_audio.narration_group(sujet_id, track)
+    recording = get_object_or_404(
+        saved_recordings([group], [request.user.pk]).filter(
+            saved_text__isnull=False, saved_owner_id__isnull=not writing_audio.private_track(track),
+        ), pk=fingerprint,
+    )
+    response = audio_response(request, bytes(recording.audio), fingerprint)
+    if recording.saved_owner_id is not None:
+        response["Cache-Control"] = "private, no-store"
     return response
 
 

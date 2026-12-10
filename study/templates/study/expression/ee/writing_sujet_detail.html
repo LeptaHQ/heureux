@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% load static study_markdown study_links study_speech study_retries %}
+{% load static study_markdown study_links study_retries %}
 {% block title %}Sujet {{ position }} · {{ category_label }} · {{ task.short_label }} · Heureux{% endblock %}
 
 {% block content %}
@@ -40,13 +40,9 @@
         <section class="card section-card section-card--personal" data-read-aloud-scope aria-labelledby="t1-personal-label">
           <div class="response-batches__head">
             <div class="spine-label" id="t1-personal-label">{% if plain_response_heading %}Réponse{% else %}Ma version <span class="chip chip--accent">Personnelle</span>{% endif %}</div>
-            {% include "study/expression/ee/partials/writing_response_controls.html" with main=True copy_key="personal" copy_label="Copier ma réponse" %}
+            {% include "study/expression/ee/partials/writing_response_controls.html" with main=True audio=personal_audio copy_key="personal" copy_label="Copier ma réponse" %}
           </div>
-          <div
-            class="t1-response__body markdown-prose"
-            data-read-aloud-text lang="fr" {% speech_attrs personal.body|markdown_prose %}
-            data-annotation-root
-            data-annotation-source-key="writing-sujet:{{ progress_sujet.pk }}:personal">{{ personal.body|markdown_prose }}</div>
+          {% include "study/expression/ee/partials/writing_response_body.html" with main=True body=personal.body private=True audio=personal_audio copy_key="personal" %}
           <p class="muted">{{ personal.body|french_wordcount }} mots · limite recommandée : {{ word_limit_min }}–{{ word_limit_max }}</p>
         </section>
         {% if model_versions %}
@@ -57,13 +53,9 @@
                 <section class="card section-card section-card--model" data-read-aloud-scope>
                   <div class="response-batches__head">
                     <div class="spine-label">{% if plain_response_heading %}Réponse{% elif model_versions|length > 1 %}Version {{ card.number }}{% else %}Réponse modèle{% endif %}</div>
-                    {% include "study/expression/ee/partials/writing_response_controls.html" with main=False version_card=card copy_key=card.copy_key copy_label="Copier cette réponse" %}
+                    {% include "study/expression/ee/partials/writing_response_controls.html" with main=False version_card=card audio=card.audio copy_key=card.copy_key copy_label="Copier cette réponse" %}
                   </div>
-                  <div
-                    class="t1-response__body markdown-prose"
-                    data-read-aloud-text lang="fr" {% if card.content.origin == "personal" %}{% speech_attrs card.content.body|markdown_prose %}{% else %}{% speech_attrs card.content.body|markdown_prose private=False %}{% endif %}
-                    data-annotation-root
-                   data-annotation-source-key="writing-sujet:{{ progress_sujet.pk }}:model-{{ card.number }}">{{ card.content.body|markdown_prose }}</div>
+                  {% include "study/expression/ee/partials/writing_response_body.html" with body=card.content.body origin=card.content.origin audio=card.audio copy_key=card.copy_key %}
                   <p class="muted">{{ card.content.body|french_wordcount }} mots{% if card.content.origin == "author" %} · version de l’auteur{% endif %}</p>
                 </section>
               {% endfor %}
@@ -74,13 +66,9 @@
         <section class="card section-card section-card--model" data-read-aloud-scope aria-labelledby="t1-model-label">
           <div class="response-batches__head">
             <div class="spine-label" id="t1-model-label">{% if plain_response_heading %}Réponse{% else %}Réponse modèle{% endif %}</div>
-            {% include "study/expression/ee/partials/writing_response_controls.html" with main=True version_card=primary_version_card copy_key=primary_version_card.copy_key copy_label="Copier la réponse modèle" %}
+            {% include "study/expression/ee/partials/writing_response_controls.html" with main=True version_card=primary_version_card audio=primary_version_card.audio copy_key=primary_version_card.copy_key copy_label="Copier la réponse modèle" %}
           </div>
-          <div
-            class="t1-response__body markdown-prose"
-            data-read-aloud-text lang="fr" {% if primary_version.origin == "personal" %}{% speech_attrs primary_version.body|markdown_prose %}{% else %}{% speech_attrs primary_version.body|markdown_prose private=False %}{% endif %}
-            data-annotation-root
-            data-annotation-source-key="writing-sujet:{{ progress_sujet.pk }}:model-{{ primary_version_card.number }}">{{ primary_version.body|markdown_prose }}</div>
+          {% include "study/expression/ee/partials/writing_response_body.html" with main=True body=primary_version.body origin=primary_version.origin audio=primary_version_card.audio copy_key=primary_version_card.copy_key %}
           <p class="muted">{{ primary_version.body|french_wordcount }} mots{% if primary_version.origin == "author" %} · version de l’auteur{% endif %}</p>
         </section>
         {% if other_version_count %}
@@ -91,13 +79,9 @@
                 <section class="card section-card section-card--model" data-read-aloud-scope>
                   <div class="response-batches__head">
                     <div class="spine-label">Version {{ card.number }}</div>
-                    {% include "study/expression/ee/partials/writing_response_controls.html" with main=False version_card=card copy_key=card.copy_key copy_label="Copier cette réponse" %}
+                    {% include "study/expression/ee/partials/writing_response_controls.html" with main=False version_card=card audio=card.audio copy_key=card.copy_key copy_label="Copier cette réponse" %}
                   </div>
-                  <div
-                    class="t1-response__body markdown-prose"
-                    data-read-aloud-text lang="fr" {% if card.content.origin == "personal" %}{% speech_attrs card.content.body|markdown_prose %}{% else %}{% speech_attrs card.content.body|markdown_prose private=False %}{% endif %}
-                    data-annotation-root
-                    data-annotation-source-key="writing-sujet:{{ progress_sujet.pk }}:model-{{ card.number }}">{{ card.content.body|markdown_prose }}</div>
+                  {% include "study/expression/ee/partials/writing_response_body.html" with body=card.content.body origin=card.content.origin audio=card.audio copy_key=card.copy_key %}
                   <p class="muted">{{ card.content.body|french_wordcount }} mots{% if card.content.origin == "author" %} · version de l’auteur{% endif %}</p>
                 </section>
               {% endfor %}
@@ -117,7 +101,7 @@
       <div class="card section-card response-sidebar-card response-sidebar-card--status">
         <div class="spine-label">Progression du sujet</div>
         <div
-          class="subject-progress-control{% if explicitly_completed %} is-complete{% endif %}"
+          class="subject-progress-control{% if explicitly_completed %} is-complete{% endif %}{% if cached_playlist_url %} subject-progress-control--cached{% endif %}"
           data-writing-sujet-progress-control="{{ progress_sujet.pk }}">
           <span
             class="progress-status progress-status--{{ writing_progress.status }}"
@@ -125,8 +109,10 @@
           <div class="subject-progress-control__action">
             {% spaceless %}{% subject_retry sujet_id=progress_sujet.pk label=prompt %}{% endspaceless %}<span class="sr-only">J’ai terminé ce sujet</span>
             {% include "study/expression/ee/partials/writing_sujet_completion_form.html" with sujet=progress_sujet completed=explicitly_completed subject_label=prompt part=part task=task %}
+            {% if cached_playlist_url %}{% include "study/audio/partials/saved_series_button.html" with cached_playlist_url=cached_playlist_url only %}{% endif %}
           </div>
         </div>
+        {% if cached_playlist_url %}{% include "study/audio/partials/saved_series.html" only %}{% endif %}
         <dl class="kv">
           {% if writing_started_at %}<div><dt>Commencée</dt><dd>{{ writing_started_at|date:"j M Y" }}</dd></div>{% endif %}
           <div><dt>Thème</dt><dd>{{ category_label }}</dd></div>

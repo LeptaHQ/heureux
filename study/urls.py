@@ -90,6 +90,18 @@ def _studio_routes(base, publication, task_slug, name):
 
 urlpatterns = [
     path(
+        "expression/ecrite/tache-2/sujets/<int:sujet_id>/audios-enregistres/",
+        audio.ee2_audio_playlist, name="ee2_audio_playlist",
+    ),
+    path(
+        "expression/ecrite/tache-2/audio/<int:sujet_id>/<slug:track>/<str:fingerprint>/preparer/",
+        audio.ee2_audio_prepare, name="ee2_audio_prepare",
+    ),
+    path(
+        "expression/ecrite/tache-2/audio/<int:sujet_id>/<slug:track>/<str:fingerprint>/",
+        audio.ee2_audio, name="ee2_audio",
+    ),
+    path(
         "expression/orale/tache-3/sujets/<int:prompt_id>/audios-enregistres/",
         audio.eo3_audio_playlist, name="eo3_audio_playlist",
     ),

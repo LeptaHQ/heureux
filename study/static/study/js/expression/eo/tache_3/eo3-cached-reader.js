@@ -152,6 +152,13 @@
       throw new Error("La liste des enregistrements est invalide.");
     }
     var previous = data.start_position - 1;
+    var writing = toggle.dataset.eo3SeriesUrl.startsWith("/expression/ecrite/tache-2/");
+    var mediaPath = writing
+      ? /^\/expression\/ecrite\/tache-2\/audio\/\d+\/[a-z0-9_-]+\/[a-f0-9]{64}\/$/
+      : /^\/expression\/orale\/tache-3\/audio\/[a-z0-9_-]+\/[a-f0-9]{64}\/$/i;
+    var subjectPath = writing
+      ? /^\/expression\/ecrite\/tache-2\/sujets\/messages\/\d+\/$/
+      : /^\/expression\/orale\/tache-3\/sujets\/\d+\/$/;
     return data.tracks.map(function (track) {
       if (!Number.isInteger(track.position) || track.position <= previous ||
           track.position > data.total_subjects || typeof track.title !== "string" ||
@@ -163,9 +170,7 @@
       var media = new URL(track.audio_url, location.href);
       var link = new URL(track.source_url, location.href);
       if (media.origin !== location.origin || media.search || media.hash ||
-          !/^\/expression\/orale\/tache-3\/audio\/[a-z0-9_-]+\/[a-f0-9]{64}\/$/i.test(media.pathname) ||
-          link.origin !== location.origin ||
-          !/^\/expression\/orale\/tache-3\/sujets\/\d+\/$/.test(link.pathname)) {
+          !mediaPath.test(media.pathname) || link.origin !== location.origin || !subjectPath.test(link.pathname)) {
         throw new Error("La lecture continue accepte uniquement les audios enregistrés de ce site.");
       }
       return Object.assign({}, track, {audio_url: media.href, source_url: link.href});

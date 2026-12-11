@@ -50,10 +50,9 @@
         confirmBeforeSend: true,
         chooseVoice: onDemand,
         title: "Nouvel audio ElevenLabs",
-        description: (privateResponse
-          ? "La consigne et votre réponse personnelle seront envoyées à ElevenLabs pour créer un enregistrement privé. "
-          : "La consigne et cette réponse seront enregistrées et réutilisées lors des prochaines écoutes. ") +
-          "Cette préparation consomme des crédits ElevenLabs.",
+        description: privateResponse
+          ? "La consigne et votre réponse personnelle seront envoyées à ElevenLabs pour créer un enregistrement privé."
+          : "",
         action: "Autoriser et générer l'audio"
       } : onDemand ? { confirmBeforeSend: refreshing, chooseVoice: true } : undefined).then(function (response) {
         return response.json().then(function (data) {

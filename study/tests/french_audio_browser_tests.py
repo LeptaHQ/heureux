@@ -617,6 +617,7 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         expect(chooser).to_have_text("Voix configurée par défaut")
         expect(chooser).to_be_focused()
         expect(pin_dialog.get_by_role("button", name="Voix au hasard")).to_be_disabled()
+        expect(pin_dialog.locator("[data-audio-voice-status]")).to_have_text("")
         chooser.press("Space")
         expect(chooser).to_have_attribute("aria-expanded", "true")
         chooser.press("Escape")
@@ -627,6 +628,10 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         manual.click()
         voice = pin_dialog.get_by_label("ID de voix (facultatif)")
         expect(voice).to_be_visible()
+        self.assertTrue(voice.evaluate("""input => {
+            const radius = parseFloat(getComputedStyle(input).borderTopLeftRadius);
+            return radius > 0 && radius < input.offsetHeight / 2;
+        }"""))
         voice.fill("CancelledVoice")
         self.assertFalse(any("voice_id=CancelledVoice" in url for url in self.requests))
         voice.press("Enter")
@@ -894,12 +899,11 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
     def test_ee2_preparation_keeps_the_closed_alternate_quiet_and_the_main_player_intact(self, provider):
         default_clip = f"{PUBLIC_CLIPS}DefaultVoice/preview.mp3"
         listed_clip = f"{PUBLIC_CLIPS}WritingVoice/french.mp3"
-        other_clip = f"{PUBLIC_CLIPS}NarratingVoice/preview.mp3"
         self.voice_catalogue = {
             "default": {"id": "DefaultVoice", "name": "Voix de lecture", "preview_url": default_clip},
             "voices": [
                 {"id": "WritingVoice", "name": "Camille", "preview_url": listed_clip, "preview_in_french": True},
-                {"id": "NarratingVoice", "name": "Sacha", "preview_url": other_clip},
+                {"id": "NarratingVoice", "name": "Sacha", "preview_url": None},
             ],
         }
         task = factories.make_task(factories.make_part("ee"), "tache-2")
@@ -911,16 +915,30 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         summary.click()
         alternate.locator("[data-eo3-toggle]").click()
         pin_dialog = self.page.locator("[data-audio-pin-dialog]")
-        expect(pin_dialog).to_contain_text("consomme des crédits ElevenLabs")
+        expect(pin_dialog.locator("[data-audio-pin-description]")).to_be_hidden()
+        expect(pin_dialog).not_to_contain_text("Écoutez les extraits sans dépenser de crédits")
         chooser = pin_dialog.locator("[data-audio-voice-choice]")
         expect(chooser).to_contain_text("Voix de lecture")
         default_play = pin_dialog.get_by_role("button", name="Extrait : Voix de lecture")
         preview = self.play_voice_preview(pin_dialog, default_play, default_clip)
         self.page.set_viewport_size({"width": 320, "height": 640})
+        shuffle = pin_dialog.get_by_role("button", name="Voix au hasard")
+        expect(shuffle).to_have_text("")
+        shuffle_box, chooser_box = shuffle.bounding_box(), chooser.bounding_box()
+        self.assertAlmostEqual(shuffle_box["y"], chooser_box["y"], delta=1)
+        self.assertGreaterEqual(shuffle_box["x"], chooser_box["x"] + chooser_box["width"])
+        self.assertGreaterEqual(min(shuffle_box["width"], shuffle_box["height"]), 44)
+        for control in (chooser, pin_dialog.locator("[data-audio-pin-input]")):
+            self.assertTrue(control.evaluate("""element => {
+                const radius = parseFloat(getComputedStyle(element).borderTopLeftRadius);
+                return radius > 0 && radius < element.offsetHeight / 2;
+            }"""))
         chooser.click()
         options = pin_dialog.get_by_role("group", name="Voix disponibles")
         camille = options.get_by_role("button", name="Camille", exact=True)
         camille_play = options.get_by_role("button", name="Extrait en français : Camille")
+        expect(options.get_by_role("button", name="Sacha", exact=True)).to_be_visible()
+        expect(options.get_by_role("button", name="Extrait : Sacha")).to_have_count(0)
         self.assertGreaterEqual(camille_play.bounding_box()["width"], 44)
         self.play_voice_preview(pin_dialog, camille_play, listed_clip)
         expect(chooser).to_contain_text("Voix de lecture")
@@ -930,13 +948,12 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         expect(chooser).to_have_text("Camille")
         expect(chooser).to_have_attribute("aria-expanded", "false")
         self.assertTrue(preview.evaluate("audio => audio.paused && !audio.hasAttribute('src')"))
-        shuffle = pin_dialog.get_by_role("button", name="Voix au hasard")
         shuffle.click()
         expect(chooser).to_have_text("Sacha")
         expect(pin_dialog.locator("[data-audio-voice-status]")).to_have_text("Voix choisie : Sacha")
         shuffle.click()
         expect(chooser).to_have_text("Camille")
-        self.assertNotIn(other_clip, self.requests)
+        self.assertTrue(preview.evaluate("audio => audio.paused && !audio.hasAttribute('src')"))
         self.assertTrue(pin_dialog.evaluate("dialog => dialog.scrollWidth <= dialog.clientWidth"))
         self.page.set_viewport_size({"width": 390, "height": 844})
         prepare_url = alternate.locator("[data-eo3-prepare]").get_attribute("data-eo3-prepare")
@@ -1237,6 +1254,8 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
             self.assertTrue(EO3Narration.objects.filter(pk=specs[0].fingerprint).exists())
             player.locator("[data-eo3-refresh]").click()
             confirm.locator("[data-confirm-accept]").click()
+            pin.locator("[data-audio-voice-choice]").click()
+            pin.get_by_role("button", name="Autre voix (saisir un ID)", exact=True).click()
             expect(pin.get_by_label("ID de voix (facultatif)")).to_be_visible()
             pin.locator("[data-audio-pin-cancel]").first.click()
             provider.assert_called_once()

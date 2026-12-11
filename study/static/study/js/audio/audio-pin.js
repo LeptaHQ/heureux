@@ -80,10 +80,11 @@
     }
 
     function setPlayButton(button, voice) {
-      button.hidden = !voice;
-      button.dataset.voiceId = voice ? voice.id : "";
-      button.onclick = voice ? function () { togglePreview(voice); } : null;
-      if (voice) {
+      var hasPreview = voice && voice.preview_url;
+      button.hidden = !hasPreview;
+      button.dataset.voiceId = hasPreview ? voice.id : "";
+      button.onclick = hasPreview ? function () { togglePreview(voice); } : null;
+      if (hasPreview) {
         var title = (voice.preview_in_french ? "Extrait en français : " : "Extrait : ") + voice.name;
         button.title = title;
         button.setAttribute("aria-label", title);
@@ -163,7 +164,7 @@
     function selectedVoiceId() { return selected === manual ? input.value.trim() : selected; }
 
     function shuffleVoice() {
-      var id = selectedVoiceId();
+      var id = selected === "" && catalogue.default ? catalogue.default.id : selectedVoiceId();
       var candidates = catalogue.voices.filter(function (voice) { return voice.id !== id; });
       if (!candidates.length) return;
       var voice = candidates[Math.floor(Math.random() * candidates.length)];
@@ -224,8 +225,7 @@
     fetchVoices(url, loading.signal).then(function (data) {
       if (loading.signal.aborted) return;
       catalogue = data;
-      availability = data.voices.length ? missing :
-        "Aucune voix ajoutée avec un extrait public. Vous pouvez toujours saisir un ID.";
+      availability = "";
       if (data.default) {
         defaultRow.firstElementChild.textContent = defaultText + " — " + data.default.name;
         setPlayButton(defaultRow.lastElementChild, data.default);

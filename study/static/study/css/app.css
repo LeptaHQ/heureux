@@ -8468,7 +8468,7 @@ a.qrow:focus-visible {
 .audio-pin-dialog .form-dialog__body > p {
   margin: 0;
 }
-.audio-pin-dialog [data-audio-pin-error]:empty {
+.audio-pin-dialog :is([data-audio-pin-error], [data-audio-pin-description]):empty {
   display: none;
 }
 .audio-pin-dialog__field {
@@ -8522,6 +8522,10 @@ a.qrow:focus-visible {
 .audio-pin-dialog__voice-choice {
   justify-content: space-between;
 }
+.audio-pin-dialog__voice-choice,
+.audio-pin-dialog__voice-option {
+  --radius-action: var(--radius-field);
+}
 .audio-pin-dialog__voice-choice span,
 .audio-pin-dialog__voice-option {
   overflow: hidden;
@@ -8555,7 +8559,8 @@ a.qrow:focus-visible {
   border-color: var(--primary);
   color: var(--primary);
 }
-.audio-pin-dialog__voice-play {
+.audio-pin-dialog__voice-play,
+.audio-pin-dialog__shuffle {
   width: 44px;
   height: 44px;
   flex: 0 0 44px;
@@ -8565,7 +8570,6 @@ a.qrow:focus-visible {
 .audio-pin-dialog__voice-play[aria-pressed="false"] [data-icon="stop"] {
   display: none;
 }
-.audio-pin-dialog__shuffle,
 .audio-pin-dialog__custom-voice .btn {
   justify-self: start;
   min-height: 44px;

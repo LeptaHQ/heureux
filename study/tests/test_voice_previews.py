@@ -1,3 +1,4 @@
+import hashlib
 import json
 from unittest.mock import patch
 
@@ -55,7 +56,8 @@ class VoicePreviewTests(TestCase):
         self.addCleanup(transport.stop)
         return requests
 
-    def test_catalogue_only_returns_public_previews_and_prefers_the_french_clip(self):
+    @override_settings(ELEVENLABS_VOICE_COLLECTION_ID="ReadingVoices")
+    def test_configured_collection_only_returns_public_previews_and_prefers_the_french_clip(self):
         default = voice(PIN_SETTINGS["ELEVENLABS_VOICE_ID"])
         french_clip = f"{PUBLIC_CLIPS}ListedVoice/french.mp3"
         listed = voice(
@@ -67,7 +69,6 @@ class VoicePreviewTests(TestCase):
         voices = [
             default, listed, listed,
             voice("UncollectedStockVoice", collection_ids=[]),
-            voice("RecentlyUsedVoice", category="professional", sharing=listed["sharing"], is_bookmarked=False),
             voice("PrivateVoice", category="cloned", labels={"language": "fr"}),
             voice(
                 "RestrictedVoice", category="professional", labels={"language": "fr"},
@@ -95,11 +96,30 @@ class VoicePreviewTests(TestCase):
         self.assertEqual(self.client.get(self.url).json(), response.json())
         self.assertEqual(len(requests), 1)
         self.assertEqual(requests[0].url.path, "/v2/voices")
-        self.assertEqual(requests[0].url.params["voice_type"], "saved")
+        self.assertEqual(requests[0].url.params["collection_id"], "ReadingVoices")
         self.assertFalse(FrenchNarration.objects.exists())
         self.assertFalse(FrenchNarrationBudget.objects.exists())
 
-    def test_empty_saved_list_keeps_the_default_without_fetching_stock_voices(self):
+    @override_settings(ELEVENLABS_VOICE_ID="kENkNtk0xyzG09WW40xE")
+    @patch("study.audio.voice_previews.httpx.HTTPTransport")
+    def test_shared_heureux_collection_includes_voices_without_previews(self, transport):
+        digest = hashlib.sha256(b"SharedCollection").hexdigest()
+        with patch("study.audio.voice_previews.HEUREUX_COLLECTION_ID_SHA256", digest):
+            for collection_id in ("", "SharedCollection"):
+                with self.subTest(collection_id=collection_id), self.settings(ELEVENLABS_VOICE_COLLECTION_ID=collection_id):
+                    response = self.client.get(self.url)
+                    self.assertEqual(response.status_code, 200)
+                    data = response.json()
+                    voices = {item["name"]: item for item in data["voices"]}
+                    self.assertTrue(voices["Alex - Native French"]["preview_in_french"])
+                    self.assertIsNone(voices["Justine - Serene French Woman"]["preview_url"])
+                    self.assertEqual(data["default"], voices["Marcel - Warm and Conversational"])
+        transport.assert_not_called()
+        self.assertFalse(FrenchNarration.objects.exists())
+        self.assertFalse(FrenchNarrationBudget.objects.exists())
+
+    @override_settings(ELEVENLABS_VOICE_COLLECTION_ID="ReadingVoices")
+    def test_empty_collection_keeps_the_default_without_fetching_stock_voices(self):
         default = voice(PIN_SETTINGS["ELEVENLABS_VOICE_ID"])
 
         def respond(request):
@@ -112,8 +132,8 @@ class VoicePreviewTests(TestCase):
         data = response.json()
         self.assertEqual(data["voices"], [])
         self.assertEqual(data["default"]["id"], default["voice_id"])
-        self.assertEqual([(request.url.path, request.url.params.get("voice_type")) for request in requests], [
-            ("/v2/voices", "saved"), (f"/v1/voices/{default['voice_id']}", None),
+        self.assertEqual([(request.url.path, request.url.params.get("collection_id")) for request in requests], [
+            ("/v2/voices", "ReadingVoices"), (f"/v1/voices/{default['voice_id']}", None),
         ])
 
     @override_settings(ELEVENLABS_VOICE_COLLECTION_ID="ReadingVoices")
@@ -185,6 +205,7 @@ class VoicePreviewTests(TestCase):
         self.assertEqual(self.client.get(self.url).status_code, 302)
         transport.assert_not_called()
 
+    @override_settings(ELEVENLABS_VOICE_COLLECTION_ID="ReadingVoices")
     def test_provider_permission_errors_and_redirects_stay_private_and_are_not_retried(self):
         def respond(request):
             if request.url.path.endswith("/RedirectedVoice"):

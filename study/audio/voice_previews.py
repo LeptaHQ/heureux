@@ -14,6 +14,8 @@ from django.views.decorators.debug import sensitive_variables
 
 from study.expression.eo.tache_3.audio import ELEVENLABS_ID
 
+from .heureux_voices import HEUREUX_COLLECTION_ID_SHA256, HEUREUX_VOICES
+
 
 MAX_METADATA_BYTES = 1024 * 1024
 MAX_CATALOGUE_PAGES = 3
@@ -77,16 +79,19 @@ def _get_voice(client, voice_id):
     return voice if voice.voice_id == voice_id else None
 
 
-def _listed_voice(voice, collection_id):
-    if collection_id:
-        return voice.collection_ids is None or collection_id in voice.collection_ids
-    if voice.category == "premade" and voice.collection_ids == []:
-        return False
-    return not (voice.sharing and voice.sharing.status == "copied" and voice.is_bookmarked is False)
+def _heureux_catalogue(default_id):
+    default, voices = None, []
+    for voice_id, name, path in HEUREUX_VOICES:
+        clip = _clip_url(settings.ELEVENLABS_PREVIEW_BASE_URL + path) if path else None
+        item = {"id": voice_id, "name": name, "preview_url": clip, "preview_in_french": bool(clip)}
+        voices.append(item)
+        if voice_id == default_id:
+            default = item
+    return {"default": default, "voices": voices}
 
 
 def _catalogue(client, default_id, collection_id):
-    filters = {"collection_id": collection_id} if collection_id else {"voice_type": "saved"}
+    filters = {"collection_id": collection_id}
     default, options = None, {}
     for _ in range(MAX_CATALOGUE_PAGES):
         data = _read_metadata(
@@ -100,7 +105,9 @@ def _catalogue(client, default_id, collection_id):
             voice = Voice.model_validate(entry)
             if voice.voice_id == default_id:
                 default = voice
-            elif _listed_voice(voice, collection_id) and (item := _public_preview(voice)):
+            elif (voice.collection_ids is None or collection_id in voice.collection_ids) and (
+                item := _public_preview(voice)
+            ):
                 options.setdefault(item["id"], item)
         token = data.get("next_page_token")
         if not data.get("has_more") or not isinstance(token, str) or not token or token == filters.get("next_page_token"):
@@ -129,8 +136,11 @@ def _reserve_request(lookup):
 def voice_preview_metadata(voice_id=None):
     default_id = settings.ELEVENLABS_VOICE_ID
     collection_id = settings.ELEVENLABS_VOICE_COLLECTION_ID
-    if voice_id is None and collection_id and not ELEVENLABS_ID.fullmatch(collection_id):
-        return None
+    if voice_id is None:
+        if collection_id and not ELEVENLABS_ID.fullmatch(collection_id):
+            return None
+        if not collection_id or hashlib.sha256(collection_id.encode()).hexdigest() == HEUREUX_COLLECTION_ID_SHA256:
+            return _heureux_catalogue(default_id)
     scope = hashlib.sha256(f"{settings.ELEVENLABS_API_KEY}\n{default_id}\n{collection_id}".encode()).hexdigest()
     key = f"elevenlabs:voice-previews:{scope}:{voice_id or ''}"
     cached = cache.get(key)

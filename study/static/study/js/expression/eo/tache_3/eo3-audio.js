@@ -279,12 +279,17 @@
       active.pause();
       clearReading(active);
     }
+    document.querySelectorAll(selector).forEach(function (audio) {
+      if (audio !== active) audio.pause();
+      audio.removeEventListener("seeked", rewindAfterSeek);
+    });
     active = null;
   }
 
   document.addEventListener("play", function (event) {
     var audio = event.target;
     if (!audio.matches || !audio.matches(selector)) return;
+    if (audio.paused || audio.ended) return;
     if (audio.closest(".hidden, [hidden], [aria-hidden='true'], [inert], details:not([open])")) {
       audio.pause();
       return;
@@ -459,13 +464,18 @@
   });
   function stopForNavigation() {
     document.dispatchEvent(new CustomEvent("heureux:speech-start", {
-      detail: { source: "subject-navigation" }
+      detail: { source: "page-navigation" }
     }));
   }
   document.addEventListener("click", function (event) {
-    var link = event.target.closest("[data-eo3-nav], .prompt-nav__link");
-    if (!link || event.button !== 0 || event.metaKey || event.ctrlKey ||
-        event.shiftKey || event.altKey || (link.target && link.target !== "_self")) return;
+    var link = event.target.closest("a[href]");
+    if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey ||
+        event.shiftKey || event.altKey || link.hasAttribute("download") ||
+        (link.target && link.target !== "_self")) return;
+    var destination = new URL(link.href, location.href);
+    if (!/^https?:$/.test(destination.protocol) ||
+        (destination.origin === location.origin && destination.pathname === location.pathname &&
+         destination.search === location.search)) return;
     stopForNavigation();
   });
   document.addEventListener("change", function (event) {
@@ -479,6 +489,7 @@
     initialize(event.target);
   });
   window.addEventListener("pagehide", stop);
+  window.addEventListener("beforeunload", stopForNavigation);
   new MutationObserver(function (mutations) {
     if (active && !active.isConnected) stop();
     mutations.forEach(function (mutation) {

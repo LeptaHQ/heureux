@@ -321,6 +321,95 @@ class EO3AudioBrowserTests(StaticLiveServerTestCase):
                 ), "true")
         self.assertFalse(self.errors, self.errors)
 
+    def test_other_page_navigation_stops_audio_before_leaving(self):
+        start = self.live_server_url + prompt_detail_url(self.prompt)
+        destination = self.live_server_url + reverse("study:settings")
+        for navigation in ("link", "programmatic"):
+            with self.subTest(navigation=navigation):
+                self.page.goto(start)
+                self.page.locator("[data-eo3-toggle]").click()
+                self.page.wait_for_function(
+                    "() => document.querySelector('[data-eo3-audio]').currentTime > 0"
+                )
+                self.page.locator("[data-eo3-audio]").evaluate("""(audio, href) => {
+                    window.addEventListener("beforeunload", () => {
+                        sessionStorage.setItem("test:departing-audio-paused", String(audio.paused));
+                    }, {once: true});
+                    const link = document.createElement("a");
+                    link.id = "test-page-navigation";
+                    link.href = href;
+                    link.textContent = "Paramètres";
+                    document.body.append(link);
+                    window.addEventListener("click", () => {
+                        sessionStorage.setItem("test:navigation-click-paused", String(audio.paused));
+                    }, {once: true});
+                }""", destination)
+                if navigation == "link":
+                    self.page.locator("#test-page-navigation").click()
+                else:
+                    self.page.goto(destination)
+                self.page.wait_for_url(destination)
+                self.assertEqual(self.page.evaluate(
+                    "sessionStorage.getItem('test:departing-audio-paused')"
+                ), "true")
+                if navigation == "link":
+                    self.assertEqual(self.page.evaluate(
+                        "sessionStorage.getItem('test:navigation-click-paused')"
+                    ), "true")
+        self.assertFalse(self.errors, self.errors)
+
+    def test_replacing_pending_playback_cancels_it_without_stealing_audio_back(self):
+        self.page.goto(self.live_server_url + prompt_detail_url(self.prompt))
+        cancelled = self.page.evaluate("""() => {
+            const audio = document.querySelector('[data-eo3-audio]');
+            window.__speechStarts = [];
+            document.addEventListener("heureux:speech-start", event => {
+                window.__speechStarts.push(event.detail.source);
+            });
+            document.querySelector('[data-eo3-toggle]').click();
+            const requested = !audio.paused;
+            document.dispatchEvent(new CustomEvent("heureux:speech-start", {
+                detail: {source: "read-aloud"}
+            }));
+            return {requested, paused: audio.paused};
+        }""")
+        self.assertTrue(cancelled["requested"])
+        self.assertTrue(cancelled["paused"])
+        self.page.evaluate("() => new Promise(requestAnimationFrame)")
+        self.assertEqual(self.page.evaluate("window.__speechStarts"), ["read-aloud"])
+        self.assertTrue(self.page.locator("[data-eo3-audio]").evaluate("audio => audio.paused"))
+        self.assertFalse(self.errors, self.errors)
+
+    def test_hash_download_and_new_tab_links_do_not_interrupt_audio(self):
+        self.page.goto(self.live_server_url + prompt_detail_url(self.prompt))
+        self.page.locator("[data-eo3-toggle]").click()
+        self.page.wait_for_function(
+            "() => document.querySelector('[data-eo3-audio]').currentTime > 0"
+        )
+        states = self.page.evaluate("""destination => {
+            const audio = document.querySelector('[data-eo3-audio]');
+            window.addEventListener("click", event => event.preventDefault());
+            return [
+                {href: "#main"}, {href: destination, download: "audio.mp3"},
+                {href: destination, target: "_blank"}, {href: destination, ctrlKey: true},
+                {href: destination, metaKey: true}
+            ].map(options => {
+                const link = document.createElement("a");
+                link.href = options.href;
+                if (options.download) link.download = options.download;
+                if (options.target) link.target = options.target;
+                document.body.append(link);
+                link.dispatchEvent(new MouseEvent("click", {
+                    bubbles: true, cancelable: true, button: 0,
+                    ctrlKey: Boolean(options.ctrlKey), metaKey: Boolean(options.metaKey)
+                }));
+                link.remove();
+                return audio.paused;
+            });
+        }""", self.live_server_url + reverse("study:settings"))
+        self.assertEqual(states, [False] * 5)
+        self.assertFalse(self.errors, self.errors)
+
     def test_next_and_previous_navigate_and_continue_reading_with_same_settings(self):
         for model in catalogue.tache_three_models().values():
             spec = narration_spec(model)

@@ -65,10 +65,17 @@
       if (audio.ended) stopPreview();
     }
 
+    function replacePreview(event) {
+      if (!event.detail || event.detail.source !== "voice-preview") stopPreview();
+    }
+
     function togglePreview(voice) {
       var alreadyPlaying = playing && playing.id === voice.id;
       stopPreview();
       if (alreadyPlaying) return;
+      document.dispatchEvent(new CustomEvent("heureux:speech-start", {
+        detail: { source: "voice-preview" }
+      }));
       playing = voice;
       status.textContent = "";
       syncPlayButtons();
@@ -221,6 +228,7 @@
     lookupButton.addEventListener("click", findPreview);
     audio.addEventListener("error", playbackFailed);
     audio.addEventListener("ended", playbackEnded);
+    document.addEventListener("heureux:speech-start", replacePreview);
     renderChoice();
     fetchVoices(url, loading.signal).then(function (data) {
       if (loading.signal.aborted) return;
@@ -261,6 +269,7 @@
         lookupButton.removeEventListener("click", findPreview);
         audio.removeEventListener("error", playbackFailed);
         audio.removeEventListener("ended", playbackEnded);
+        document.removeEventListener("heureux:speech-start", replacePreview);
         stopPreview();
         setExpanded(false);
         currentPlay.remove();

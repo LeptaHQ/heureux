@@ -910,6 +910,9 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         sujet = factories.make_writing_sujet(task, versions=("Bonjour, voici mon récit.", "Voici un autre récit."))
         self.cached_audio(saved_writing_take(sujet), 20)
         self.page.goto(self.live_server_url + reverse("study:writing_sujet_detail", args=["ee", task.slug, sujet.pk]))
+        main = self.page.locator("#ee2-response-player")
+        main.locator("[data-eo3-toggle]").click()
+        self.page.wait_for_function("() => document.querySelector('#ee2-response-player audio').currentTime > 0")
         alternate = self.page.locator("#ee2-response-model-2")
         summary = self.page.locator(".t1-versions__summary")
         summary.click()
@@ -921,6 +924,13 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         expect(chooser).to_contain_text("Voix de lecture")
         default_play = pin_dialog.get_by_role("button", name="Extrait : Voix de lecture")
         preview = self.play_voice_preview(pin_dialog, default_play, default_clip)
+        self.assertTrue(main.locator("audio").evaluate("audio => audio.paused"))
+        self.page.evaluate("""() => document.dispatchEvent(new CustomEvent(
+            "heureux:speech-start", {detail: {source: "read-aloud"}}
+        ))""")
+        self.assertTrue(preview.evaluate("audio => audio.paused && !audio.hasAttribute('src')"))
+        expect(default_play).to_have_attribute("aria-pressed", "false")
+        self.play_voice_preview(pin_dialog, default_play, default_clip)
         self.page.set_viewport_size({"width": 320, "height": 640})
         shuffle = pin_dialog.get_by_role("button", name="Voix au hasard")
         expect(shuffle).to_have_text("")

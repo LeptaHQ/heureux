@@ -3,6 +3,7 @@ from dataclasses import asdict
 import json
 import os
 import re
+from urllib.parse import parse_qs, urlsplit
 import wave
 from unittest.mock import patch
 
@@ -26,6 +27,7 @@ from .browser_server import BrowserLiveServerThread
 from .test_french_audio import SETTINGS
 from .test_eo3_audio import AUDIO, AUDIO_PIN, TIMING, timed_upstream, upstream
 from .test_saved_audio import saved_writing_take
+from .test_voice_previews import PUBLIC_CLIPS
 
 
 LOCAL_SPEECH = """
@@ -95,6 +97,15 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.requests = []
         self.page.on("request", lambda request: self.requests.append(request.url))
         self.resolve_path = reverse("study:french_audio_resolve")
+        self.voices_path = reverse("study:french_audio_voices")
+        self.voice_catalogue = {"default": None, "voices": []}
+        self.voice_lookups = {}
+
+        def serve_voices(route):
+            ids = parse_qs(urlsplit(route.request.url).query).get("voice_id")
+            route.fulfill(json={"voice": self.voice_lookups.get(ids[0])} if ids else self.voice_catalogue)
+
+        self.page.route(self.live_server_url + self.voices_path + "**", serve_voices)
         buffer = BytesIO()
         with wave.open(buffer, "wb") as recording:
             recording.setnchannels(1)
@@ -109,6 +120,20 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
             re.compile(r".*/expression/orale/tache-3/audio/[^/]+/[0-9a-f]{64}/$"),
             lambda route: route.fulfill(body=buffer.getvalue(), content_type="audio/wav"),
         )
+        audio = buffer.getvalue()
+
+        def serve_preview(route):
+            wanted = re.fullmatch(r"bytes=(\d+)-(\d*)", route.request.headers.get("range", ""))
+            headers = {"Accept-Ranges": "bytes"}
+            if wanted:
+                start = int(wanted[1])
+                stop = min(int(wanted[2]) + 1, len(audio)) if wanted[2] else len(audio)
+                headers["Content-Range"] = f"bytes {start}-{stop - 1}/{len(audio)}"
+                route.fulfill(status=206, headers=headers, body=audio[start:stop], content_type="audio/wav")
+            else:
+                route.fulfill(headers=headers, body=audio, content_type="audio/wav")
+
+        self.page.route(PUBLIC_CLIPS + "**", serve_preview)
 
     def tearDown(self):
         self.assertFalse(self.errors, self.errors)
@@ -120,6 +145,24 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         expect(dialog.locator("[data-audio-pin-input]")).to_have_attribute("type", "password")
         dialog.locator("[data-audio-pin-input]").fill(value)
         dialog.get_by_role("button", name="Autoriser et générer l'audio", exact=True).click()
+
+    def play_voice_preview(self, dialog):
+        preview = dialog.locator("[data-audio-voice-preview]")
+        expect(preview).to_be_visible()
+        expect(preview).to_have_attribute("controls", "")
+        preview.evaluate("""audio => {
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.textContent = 'Play test preview';
+            button.onclick = () => {
+                button.remove();
+                audio.play().catch(() => {});
+            };
+            audio.after(button);
+        }""")
+        dialog.get_by_role("button", name="Play test preview").click()
+        self.page.wait_for_function("() => document.querySelector('[data-audio-voice-preview]').currentTime > 0")
+        return preview
 
     def cached_theme(self, ready=(), journal=False):
         call_command("import_content", stdout=StringIO())
@@ -468,7 +511,8 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.page.get_by_role("button", name="Confirmer et préparer cet extrait").click()
         pin_dialog = self.page.locator("[data-audio-pin-dialog]")
         expect(pin_dialog).to_be_visible()
-        expect(pin_dialog.locator("[data-audio-voice-input]")).to_be_hidden()
+        expect(pin_dialog.locator("[data-audio-voice-field]")).to_be_hidden()
+        self.assertNotIn(self.live_server_url + self.voices_path, self.requests)
         provider.assert_not_called()
         self.enter_audio_pin()
         audio = self.page.locator("[data-eo3-audio]")
@@ -563,6 +607,11 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
             return timed_upstream(json.loads(request.content)["text"])
 
         factory.return_value = httpx.MockTransport(handle)
+        preview_url = f"{PUBLIC_CLIPS}CancelledVoice/preview.mp3"
+        self.voice_lookups["CancelledVoice"] = {
+            "id": "CancelledVoice", "name": "Preview voice", "preview_url": preview_url,
+            "preview_in_french": False,
+        }
         call_command("import_content", stdout=StringIO())
         prompt = Prompt.objects.select_related("theme__task__part").exclude(
             content_key="culture:p1",
@@ -574,23 +623,40 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         expect(self.page.locator("[data-confirm-dialog]")).to_be_hidden()
         pin_dialog = self.page.locator("[data-audio-pin-dialog]")
         expect(pin_dialog).to_be_visible()
+        chooser = pin_dialog.get_by_label("Voix du nouvel audio")
+        expect(chooser).to_have_value("")
+        expect(chooser).to_be_focused()
+        chooser.select_option("manual:")
         voice = pin_dialog.get_by_label("ID de voix (facultatif)")
         expect(voice).to_be_visible()
         voice.fill("CancelledVoice")
+        self.assertFalse(any("voice_id=CancelledVoice" in url for url in self.requests))
+        voice.press("Enter")
+        expect(pin_dialog.locator("[data-audio-voice-preview]")).to_have_attribute("src", preview_url)
+        preview = self.play_voice_preview(pin_dialog)
         self.assertEqual(len(requests), 0)
-        self.page.set_viewport_size({"width": 390, "height": 360})
+        self.page.set_viewport_size({"width": 320, "height": 360})
         submit_box = pin_dialog.locator("[type=submit]").bounding_box()
         self.assertGreaterEqual(submit_box["y"], 0)
         self.assertLessEqual(submit_box["y"] + submit_box["height"], 361)
+        self.assertTrue(pin_dialog.evaluate("dialog => dialog.scrollWidth <= dialog.clientWidth"))
         self.page.set_viewport_size({"width": 390, "height": 844})
         pin_dialog.locator("[data-audio-pin-cancel]").first.click()
+        expect(preview).to_be_hidden()
+        self.assertTrue(preview.evaluate("audio => audio.paused && !audio.hasAttribute('src')"))
         expect(toggle).to_be_enabled()
         expect(self.page.locator("[data-eo3-audio]")).to_have_count(0)
         toggle.click()
+        expect(chooser).to_have_value("")
+        expect(voice).to_be_hidden()
+        chooser.select_option("manual:")
         expect(voice).to_have_value("")
         voice.fill("BrowserVoice")
+        pin_dialog.get_by_role("button", name="Rechercher un extrait").click()
+        expect(pin_dialog.locator("[data-audio-voice-status]")).to_contain_text("Aucun extrait public")
         self.enter_audio_pin("incorrect")
         expect(pin_dialog.locator("[data-audio-pin-error]")).to_contain_text("incorrect")
+        expect(chooser).to_have_value("manual:")
         expect(voice).to_have_value("BrowserVoice")
         self.assertEqual(len(requests), 0)
         self.enter_audio_pin()
@@ -827,6 +893,14 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
     @override_settings(FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=1_000_000, ON_VERCEL=False)
     @patch("study.audio.french.synthesize", return_value=(AUDIO, TIMING))
     def test_ee2_preparation_keeps_the_closed_alternate_quiet_and_the_main_player_intact(self, provider):
+        default_clip = f"{PUBLIC_CLIPS}DefaultVoice/preview.mp3"
+        listed_clip = f"{PUBLIC_CLIPS}WritingVoice/french.mp3"
+        self.voice_catalogue = {
+            "default": {"id": "DefaultVoice", "name": "Voix de lecture", "preview_url": default_clip},
+            "voices": [{
+                "id": "WritingVoice", "name": "Camille", "preview_url": listed_clip, "preview_in_french": True,
+            }],
+        }
         task = factories.make_task(factories.make_part("ee"), "tache-2")
         sujet = factories.make_writing_sujet(task, versions=("Bonjour, voici mon récit.", "Voici un autre récit."))
         self.cached_audio(saved_writing_take(sujet), 20)
@@ -837,9 +911,18 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         alternate.locator("[data-eo3-toggle]").click()
         pin_dialog = self.page.locator("[data-audio-pin-dialog]")
         expect(pin_dialog).to_contain_text("consomme des crédits ElevenLabs")
-        pin_dialog.get_by_label("ID de voix (facultatif)").fill("WritingVoice")
-        provider.assert_not_called()
+        chooser = pin_dialog.get_by_label("Voix du nouvel audio")
+        expect(chooser.locator("option").first).to_contain_text("Voix de lecture")
+        preview = pin_dialog.locator("[data-audio-voice-preview]")
+        expect(preview).to_have_attribute("src", default_clip)
+        self.play_voice_preview(pin_dialog)
+        chooser.select_option(label="Camille")
+        expect(preview).to_have_attribute("src", listed_clip)
+        expect(pin_dialog.locator("[data-audio-voice-status]")).to_have_text("Écouter l’extrait en français")
+        self.assertTrue(preview.evaluate("audio => audio.paused"))
         prepare_url = alternate.locator("[data-eo3-prepare]").get_attribute("data-eo3-prepare")
+        self.assertNotIn(self.live_server_url + prepare_url, self.requests)
+        provider.assert_not_called()
         held = []
         self.page.route(self.live_server_url + prepare_url, lambda route: held.append(route))
         with self.page.expect_request(self.live_server_url + prepare_url):

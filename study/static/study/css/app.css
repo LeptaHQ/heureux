@@ -8477,8 +8477,9 @@ a.qrow:focus-visible {
   margin: 0;
   font-weight: 650;
 }
-.audio-pin-dialog__field input {
+.audio-pin-dialog__field :is(input, select) {
   width: 100%;
+  min-width: 0;
   min-height: 44px;
   padding: 0.6rem 0.75rem;
   border: 1px solid var(--border-strong);
@@ -8486,6 +8487,37 @@ a.qrow:focus-visible {
   color: var(--text);
   font: inherit;
   font-size: max(1rem, 16px);
+}
+.audio-pin-dialog__voices:not([hidden]),
+.audio-pin-dialog__custom-voice:not([hidden]) {
+  display: grid;
+  gap: 0.45rem;
+  min-width: 0;
+}
+.audio-pin-dialog__voices {
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-2);
+}
+.audio-pin-dialog__voices p {
+  margin: 0;
+  font-size: 0.8rem;
+}
+.audio-pin-dialog__custom-voice .btn {
+  justify-self: start;
+  min-height: 44px;
+}
+.audio-pin-dialog__preview-status {
+  color: var(--text-soft);
+  font-weight: 650;
+}
+.audio-pin-dialog__preview-status:empty {
+  display: none;
+}
+.audio-pin-dialog__voices audio {
+  width: 100%;
+  min-height: 44px;
 }
 .audio-pin-dialog .audio-pin-dialog__submit,
 .audio-pin-dialog .audio-pin-dialog__submit:hover {

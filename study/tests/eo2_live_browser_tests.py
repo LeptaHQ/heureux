@@ -732,9 +732,12 @@ class LiveConversationBrowserMixin:
         self.assertEqual(len(self.token_requests), 4)
 
     def test_native_voice_cancel_shared_pin_leaves_microphone_closed(self):
+        metadata_requests = []
+        self.page.on("request", lambda request: metadata_requests.append(request.url)
+                     if "/audio/francais/voix/" in request.url else None)
         self.open_live_pilot()
         self.start.click()
-        expect(self.pin_dialog.locator("[data-audio-voice-input]")).to_be_hidden()
+        expect(self.pin_dialog.locator("[data-audio-voice-field]")).to_be_hidden()
         buttons = self.pin_dialog.get_by_role("button")
         expect(buttons).to_have_count(2)
         for width in (320, 1183):
@@ -753,6 +756,7 @@ class LiveConversationBrowserMixin:
         expect(self.pin_dialog.get_by_label("Code", exact=True)).to_have_value("")
         expect(self.pin_dialog.get_by_role("heading", include_hidden=True)).to_have_text("Nouvel audio ElevenLabs")
         self.assertEqual(self.page.evaluate("[probe.calls,probe.readers.length,probe.sockets.length]"), [0, 0, 0])
+        self.assertEqual(metadata_requests, [])
         self.assertEqual(self.token_requests, [])
 
     def test_native_voice_pin_retry_survives_a_slow_entry_and_tab_switch(self):

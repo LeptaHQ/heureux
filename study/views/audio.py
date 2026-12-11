@@ -17,6 +17,7 @@ from study.catalogue import registry as catalogue
 from study.catalogue.loader import ee_writing_canonical_slug_by_slug
 from study.accounts.services import authorize_audio_generation
 from study.audio.pins import AudioPinError
+from study.audio.voice_previews import voice_preview_metadata
 from study.db.querysets import published_writing_sujets
 from study.expression.ee import audio as writing_audio
 from study.expression.ee.responses import overrides_by_sujet, visible_writing_models, writing_subject_navigation
@@ -263,6 +264,20 @@ def _preparation_voice_id(requested):
         if not voice_id or ELEVENLABS_ID.fullmatch(voice_id):
             return voice_id or None
     raise SpeechError("voice_id", "Indiquez un ID de voix ElevenLabs valide.")
+
+
+@login_required
+@require_GET
+def french_audio_voices(request):
+    try:
+        voice_id = _preparation_voice_id(request.GET.get("voice_id", ""))
+    except SpeechError as error:
+        return _audio_json({"message": str(error)}, 400)
+    if on_demand_enabled() and (settings.FRENCH_AUDIO_ENABLED or settings.EO3_AUDIO_ENABLED):
+        data = voice_preview_metadata(voice_id)
+        if data is not None:
+            return _audio_json(data)
+    return _audio_json({"message": "Les extraits ElevenLabs sont indisponibles pour le moment."}, 503)
 
 
 @login_required

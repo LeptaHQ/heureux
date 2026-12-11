@@ -336,6 +336,10 @@ class EO3AudioBrowserTests(StaticLiveServerTestCase):
     )
     @patch("study.audio.french.synthesize", return_value=(b"ID3-test", []))
     def test_next_asks_before_generating_missing_audio(self, provider):
+        self.page.route(
+            self.live_server_url + reverse("study:french_audio_voices"),
+            lambda route: route.fulfill(status=503, json={"message": "Unavailable"}),
+        )
         start = self.live_server_url + prompt_detail_url(self.prompt)
         self.page.goto(start)
         self.page.get_by_role("link", name="Sujet suivant et lecture").click()
@@ -357,11 +361,14 @@ class EO3AudioBrowserTests(StaticLiveServerTestCase):
         dialog.locator("[data-confirm-accept]").click()
         pin_dialog = self.page.locator("[data-audio-pin-dialog]")
         expect(pin_dialog).to_be_visible()
+        expect(pin_dialog.locator("[data-audio-voice-status]")).to_contain_text("Impossible de charger")
+        expect(pin_dialog.get_by_label("Voix du nouvel audio")).to_have_value("")
         provider.assert_not_called()
         pin_dialog.locator("[data-audio-pin-input]").fill("test-audio-pin")
         pin_dialog.get_by_role("button", name="Autoriser et générer l'audio", exact=True).click()
         expect(self.page.locator("[data-eo3-seek]")).to_be_visible()
         provider.assert_called_once()
+        self.assertEqual(provider.call_args.args[0].voice_id, settings.ELEVENLABS_VOICE_ID)
         self.assertFalse(self.errors, self.errors)
 
     @override_settings(EO3_AUDIO_SAMPLE_ENABLED=False, FRENCH_AUDIO_GENERATION_ENABLED=False)

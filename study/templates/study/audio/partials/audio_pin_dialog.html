@@ -10,19 +10,33 @@
     </header>
     <div class="form-dialog__body">
       <p data-audio-pin-description>Ce nouvel enregistrement consomme des crédits ElevenLabs. Les audios déjà préparés restent accessibles sans code.</p>
+      <div class="audio-pin-dialog__voices" hidden data-audio-voice-field data-audio-voice-url="{% url 'study:french_audio_voices' %}">
+        <label class="audio-pin-dialog__field" for="elevenlabs-voice-choice">
+          <span>Voix du nouvel audio</span>
+          <select id="elevenlabs-voice-choice" aria-describedby="elevenlabs-voice-help" data-audio-voice-choice>
+            <option value="">Voix configurée par défaut</option>
+            <optgroup label="Voix ElevenLabs" hidden data-audio-voice-options></optgroup>
+            <option value="manual:">Autre voix (saisir un ID)</option>
+          </select>
+        </label>
+        <div class="audio-pin-dialog__custom-voice" hidden data-audio-voice-custom>
+          <label class="audio-pin-dialog__field" for="elevenlabs-voice-id">
+            <span>ID de voix (facultatif)</span>
+            <input id="elevenlabs-voice-id" type="text" autocomplete="off" autocapitalize="off" spellcheck="false"
+              placeholder="Collez l’ID ElevenLabs" maxlength="128" disabled data-audio-voice-input>
+          </label>
+          <button class="btn btn--ghost btn--sm" type="button" disabled data-audio-voice-lookup>Rechercher un extrait</button>
+        </div>
+        <p class="muted" id="elevenlabs-voice-help">Écoutez les extraits sans dépenser de crédits. Vos audios enregistrés ne changent pas.</p>
+        <p class="audio-pin-dialog__preview-status" id="elevenlabs-voice-status" role="status" data-audio-voice-status></p>
+        <audio controls preload="none" hidden aria-labelledby="elevenlabs-voice-status" data-audio-voice-preview></audio>
+      </div>
       <label class="audio-pin-dialog__field" for="elevenlabs-generation-pin">
         <span>Code</span>
         <input id="elevenlabs-generation-pin" type="password" autocomplete="off" maxlength="128" required
           aria-describedby="audio-pin-help audio-pin-error" data-audio-pin-input>
       </label>
       <p class="muted" id="audio-pin-help">Code défini par l'administrateur, distinct de votre code de connexion. Il n'est pas mémorisé.</p>
-      <div hidden data-audio-voice-field>
-        <label class="audio-pin-dialog__field" for="elevenlabs-voice-id">
-          <span>ID de voix (facultatif)</span>
-          <input id="elevenlabs-voice-id" type="text" autocomplete="off" autocapitalize="off" spellcheck="false"
-            placeholder="Voix configurée par défaut" maxlength="128" disabled data-audio-voice-input>
-        </label>
-      </div>
       <p class="form-dialog__paste-status is-error" id="audio-pin-error" role="alert" data-audio-pin-error></p>
     </div>
     <footer class="form-dialog__actions">

@@ -4,10 +4,14 @@ around a "Sujet N sur M" pill. Callers pass resolved URLs and titles;
 optional choices turn the pill into a subject picker. Label, noun and the
 action names default to the subject wording.
 {% endcomment %}
+{% firstof previous_url theme_navigation.previous.url as previous_destination %}
+{% firstof next_url theme_navigation.next.url as next_destination %}
+{% firstof previous_title theme_navigation.previous.title as previous_label %}
+{% firstof next_title theme_navigation.next.title as next_label %}
 <nav class="prompt-nav prompt-nav--subject{% if bottom %} prompt-nav--bottom{% endif %}" aria-label="{{ label|default:'Navigation entre les sujets' }}">
   <div class="prompt-nav__item">
-    {% if previous_url %}
-      <a class="prompt-nav__link prompt-nav__link--previous" href="{{ previous_url }}" rel="prev" aria-label="{{ previous_action|default:'Sujet précédent' }} : {{ previous_title }}" title="{{ previous_title }}">
+    {% if previous_destination %}
+      <a class="prompt-nav__link prompt-nav__link--previous{% if theme_navigation.previous %} prompt-nav__link--theme{% endif %}" href="{{ previous_destination }}" rel="prev" aria-label="{% if theme_navigation.previous %}{{ previous_label }}{% else %}{{ previous_action|default:'Sujet précédent' }} : {{ previous_label }}{% endif %}" title="{{ previous_label }}">
         <span class="prompt-nav__icon">{% include "study/shared/partials/ui_icon.html" with name="arrow-left" only %}</span>
       </a>
     {% endif %}
@@ -40,8 +44,8 @@ action names default to the subject wording.
   {% endif %}
 
   <div class="prompt-nav__item prompt-nav__item--next">
-    {% if next_url %}
-      <a class="prompt-nav__link prompt-nav__link--next" href="{{ next_url }}" rel="next" aria-label="{{ next_action|default:'Sujet suivant' }} : {{ next_title }}" title="{{ next_title }}">
+    {% if next_destination %}
+      <a class="prompt-nav__link prompt-nav__link--next{% if theme_navigation.next %} prompt-nav__link--theme{% endif %}" href="{{ next_destination }}" rel="next" aria-label="{% if theme_navigation.next %}{{ next_label }}{% else %}{{ next_action|default:'Sujet suivant' }} : {{ next_label }}{% endif %}" title="{{ next_label }}">
         <span class="prompt-nav__icon">{% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</span>
       </a>
     {% endif %}

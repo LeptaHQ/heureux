@@ -87,16 +87,25 @@ def visible_writing_models(sujet, overrides, *, has_personal):
     return [card for card in writing_model_versions(sujet, overrides) if card["key"] != replaced]
 
 
-def writing_subject_navigation(sujet, canonical_slugs, *, deduplicate):
+def writing_theme_subjects(task_id, category, canonical_slugs, *, deduplicate):
     items = list(published_writing_sujets().filter(
-        task_id=sujet.task_id, category=sujet.category,
+        task_id=task_id, category=category,
     ).defer("versions").order_by("order", "pk"))
+    if deduplicate:
+        items = list(subject_representatives(
+            items, key=lambda item: canonical_slugs.get(item.slug, item.slug),
+        ).values())
+    return items
+
+
+def writing_subject_navigation(sujet, canonical_slugs, *, deduplicate):
+    items = writing_theme_subjects(
+        sujet.task_id, sujet.category, canonical_slugs, deduplicate=deduplicate,
+    )
 
     def key(item):
         return canonical_slugs.get(item.slug, item.slug) if deduplicate else item.pk
 
-    if deduplicate:
-        items = list(subject_representatives(items, key=key).values())
     selected = key(sujet)
     position = next(index for index, item in enumerate(items, 1) if key(item) == selected)
     return items, position

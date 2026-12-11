@@ -121,6 +121,7 @@ from study.expression.ee.responses import (
     visible_writing_models,
     writing_model_versions,
     writing_subject_navigation,
+    writing_theme_subjects,
     writing_version_edit_url,
 )
 from study.expression.ee.annotations import (
@@ -2514,23 +2515,33 @@ def _subject_neighbors(items, selected, *, key, deduplicate):
     )
 
 
-def _tache_two_theme_neighbors(
-    month_slug, batch_number, subject_number, *, deduplicate=False,
+def _theme_boundary_navigation(
+    request, themes, current_slug, *, position, total, subjects, subject_url,
 ):
-    """Locate a subject inside its theme.
+    themes = list(themes)
+    index = next((i for i, (slug, _) in enumerate(themes) if slug == current_slug), None)
+    if index is None:
+        return {}
+    links = {}
+    for direction, at_boundary, candidates, edge, action in (
+        ("previous", position == 1, reversed(themes[:index]), -1, "Thème précédent"),
+        ("next", position == total, themes[index + 1:], 0, "Thème suivant"),
+    ):
+        if not at_boundary:
+            continue
+        for slug, name in candidates:
+            items = subjects(slug)
+            if not items:
+                continue
+            links[direction] = {
+                "url": routing.subject_selection_url(subject_url(items[edge]), request),
+                "title": f"{action} : {name} · " + ("dernier sujet" if edge == -1 else "premier sujet"),
+            }
+            break
+    return links
 
-    Returns ``(theme, position, total, previous, next, items)`` where the
-    neighbours and ordered items carry the subject-detail routing fields.
-    """
-    themes, mapping = catalogue.tache_two_subject_themes()
-    theme_by_slug = {theme.slug: theme for theme in themes}
-    target_key = content_module.tache_two_subject_content_key(
-        month_slug,
-        batch_number,
-        subject_number,
-    )
-    theme_slug = mapping.get(target_key)
-    theme = theme_by_slug.get(theme_slug)
+
+def _tache_two_theme_items(theme_slug, mapping, *, deduplicate):
     ordered = [
         {
             "content_key": content_module.tache_two_subject_content_key(
@@ -2553,22 +2564,42 @@ def _tache_two_theme_neighbors(
         )
         == theme_slug
     ]
-    response_ids = {}
-    if deduplicate:
-        response_ids = dict(
-            Prompt.objects.filter(
-                content_key__in=[item["content_key"] for item in ordered],
-                is_active=True,
-                response__is_active=True,
-            ).values_list("content_key", "response_id")
-        )
+    response_ids = dict(
+        Prompt.objects.filter(
+            content_key__in=[item["content_key"] for item in ordered],
+            is_active=True, response__is_active=True, theme__is_active=True,
+        ).values_list("content_key", "response_id")
+    )
+    navigation_items = _subject_navigation_items(
+        [item for item in ordered if item["content_key"] in response_ids],
+        key=lambda item: response_ids[item["content_key"]],
+        deduplicate=deduplicate,
+    )
+    return navigation_items, response_ids
+
+
+def _tache_two_theme_neighbors(
+    month_slug, batch_number, subject_number, *, deduplicate=False,
+):
+    """Locate a subject inside its theme.
+
+    Returns ``(theme, position, total, previous, next, items)`` where the
+    neighbours and ordered items carry the subject-detail routing fields.
+    """
+    themes, mapping = catalogue.tache_two_subject_themes()
+    theme_by_slug = {theme.slug: theme for theme in themes}
+    target_key = content_module.tache_two_subject_content_key(
+        month_slug, batch_number, subject_number,
+    )
+    theme_slug = mapping.get(target_key)
+    theme = theme_by_slug.get(theme_slug)
+    navigation_items, response_ids = _tache_two_theme_items(
+        theme_slug, mapping, deduplicate=deduplicate,
+    )
 
     def navigation_key(item):
-        return response_ids.get(item["content_key"], item["content_key"])
+        return response_ids[item["content_key"]] if deduplicate else item["content_key"]
 
-    navigation_items = _subject_navigation_items(
-        ordered, key=navigation_key, deduplicate=deduplicate,
-    )
     return (
         theme,
         *_subject_neighbors(
@@ -2690,6 +2721,7 @@ def task_subject_detail(
         ),
         is_active=True,
         theme__task=task,
+        theme__is_active=True,
         response__is_active=True,
     )
     response = selected_prompt.response
@@ -2722,6 +2754,19 @@ def task_subject_detail(
         subject.number,
         deduplicate=request.GET.get("deduplicate", "1") == "1",
     )
+    theme_navigation = {}
+    if subject_theme and subject_position in (1, subject_total):
+        themes, mapping = catalogue.tache_two_subject_themes()
+        theme_navigation = _theme_boundary_navigation(
+            request, [(theme.slug, theme.name) for theme in themes], subject_theme.slug,
+            position=subject_position, total=subject_total,
+            subjects=lambda slug: _tache_two_theme_items(
+                slug, mapping, deduplicate=request.GET.get("deduplicate", "1") == "1",
+            )[0],
+            subject_url=lambda item: reverse("study:task_subject_detail", args=[
+                part_slug, task_slug, item["month_slug"], item["batch_number"], item["number"],
+            ]),
+        )
     subject_choices = [
         {
             "label": item["title"],
@@ -2774,6 +2819,7 @@ def task_subject_detail(
             "subject_position": subject_position,
             "subject_total": subject_total,
             "subject_choices": subject_choices,
+            "theme_navigation": theme_navigation,
             "selected_prompt": selected_prompt,
             "equivalent_subjects": equivalent_subjects,
             "subject_annotation_key": subject_annotation_key,
@@ -3542,38 +3588,63 @@ def response_detail(request, part_slug, task_slug, prompt_id):
                 if category.theme.slug == display_category.theme.slug
             ],
         }
-    navigation_prompts = _lean_prompt_rows(
-        Prompt.objects.filter(
-            is_active=True,
-            theme__is_active=True,
-            response__is_active=True,
-            theme__task=task,
-            **navigation_scope,
-        ).select_related("theme__task__part", "family")
-    )
-    order = (
-        ("family__order", "family__name", "number", "pk")
-        if is_eo3 and not display_category
-        else ("number", "pk")
-    )
     deduplicate = request.GET.get("deduplicate", "1") == "1"
 
     def navigation_key(prompt):
         return prompt.response_id if deduplicate else prompt.pk
 
-    navigation_items = _subject_navigation_items(
-        list(navigation_prompts.order_by(*order)),
-        key=navigation_key,
-        deduplicate=deduplicate,
-    )
-    if display_category:
-        navigation_items.sort(key=lambda prompt: taxonomy.by_source[prompt.content_key].order)
+    def navigation_for_scope(scope, *, classified=False):
+        prompts = _lean_prompt_rows(
+            Prompt.objects.filter(
+                is_active=True, theme__is_active=True, response__is_active=True,
+                theme__task=task, **scope,
+            ).select_related("theme__task__part", "family")
+        )
+        order = (
+            ("family__order", "family__name", "number", "pk")
+            if is_eo3 and not classified else ("number", "pk")
+        )
+        items = _subject_navigation_items(
+            list(prompts.order_by(*order)), key=navigation_key, deduplicate=deduplicate,
+        )
+        if classified:
+            items.sort(key=lambda prompt: taxonomy.by_source[prompt.content_key].order)
+        return items
+
+    navigation_items = navigation_for_scope(navigation_scope, classified=bool(display_category))
     prompt_position, prompt_total, previous_prompt, next_prompt = _subject_neighbors(
         navigation_items,
         selected_prompt,
         key=navigation_key,
         deduplicate=False,
     )
+    theme_navigation = {}
+    if prompt_position in (1, prompt_total):
+        if display_category:
+            themes = [(theme.slug, theme.label) for theme in taxonomy.themes]
+            current_theme_slug = display_category.theme.slug
+
+            def theme_subjects(slug):
+                return navigation_for_scope({
+                    "content_key__in": [
+                        key for key, category in taxonomy.by_source.items()
+                        if category.theme.slug == slug
+                    ],
+                }, classified=True)
+        else:
+            themes = [
+                (theme.slug, theme.display_name)
+                for theme in Theme.objects.filter(task=task, is_active=True)
+            ]
+            current_theme_slug = selected_prompt.theme.slug
+
+            def theme_subjects(slug):
+                return navigation_for_scope({"theme__slug": slug})
+
+        theme_navigation = _theme_boundary_navigation(
+            request, themes, current_theme_slug, position=prompt_position, total=prompt_total,
+            subjects=theme_subjects, subject_url=prompt_detail_url,
+        )
     prompt_choices = [
         {
             "prompt": prompt,
@@ -3741,6 +3812,7 @@ def response_detail(request, part_slug, task_slug, prompt_id):
             "selected_prompt": selected_prompt,
             "previous_prompt": previous_prompt,
             "next_prompt": next_prompt,
+            "theme_navigation": theme_navigation,
             "prompt_position": prompt_position,
             "prompt_total": prompt_total,
             "prompt_choices": prompt_choices,
@@ -4119,6 +4191,20 @@ def writing_sujet_detail(request, part_slug, task_slug, sujet_id):
     total = len(navigation_items)
     previous_sujet = navigation_items[position - 2] if position > 1 else None
     next_sujet = navigation_items[position] if position < total else None
+    theme_navigation = {}
+    if position in (1, total):
+        theme_navigation = _theme_boundary_navigation(
+            request,
+            [(category.slug, category.label) for category in _ee_writing_source_categories(tache)],
+            sujet.category, position=position, total=total,
+            subjects=lambda slug: writing_theme_subjects(
+                task.pk, slug, canonical_slug_by_slug,
+                deduplicate=request.GET.get("deduplicate", "1") == "1",
+            ),
+            subject_url=lambda item: reverse(
+                "study:writing_sujet_detail", args=[part_slug, task_slug, item.pk],
+            ),
+        )
     sujet_choices = [
         {
             "label": item.prompt,
@@ -4197,6 +4283,7 @@ def writing_sujet_detail(request, part_slug, task_slug, sujet_id):
             "position": position,
             "total": total,
             "sujet_choices": sujet_choices,
+            "theme_navigation": theme_navigation,
             "personal_reset": request.GET.get("reset") == "1",
             "response_deleted": request.GET.get("deleted") == "1",
         },

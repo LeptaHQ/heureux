@@ -233,6 +233,24 @@ class EO3TaxonomyViewTests(TestCase):
                     self.assertIsNone(detail.context["previous_prompt"])
                     self.assertEqual(detail.context["next_prompt"].pk, rows[1]["prompt"].pk)
 
+    def test_theme_boundary_links_follow_display_taxonomy_in_both_selection_modes(self):
+        for mode in ("1", "0"):
+            directory = self.client.get(self.directory, {"deduplicate": mode})
+            themes = directory.context["subject_themes"]
+            suffix = "?deduplicate=0" if mode == "0" else ""
+            for current, following in zip(themes, themes[1:]):
+                with self.subTest(mode=mode, theme=current["slug"]):
+                    last = [row for family in current["families"] for row in family["subjects"]][-1]["prompt"]
+                    first = [row for family in following["families"] for row in family["subjects"]][0]["prompt"]
+                    end = self.client.get(prompt_detail_url(last), {"deduplicate": mode})
+                    start = self.client.get(prompt_detail_url(first), {"deduplicate": mode})
+                    self.assertEqual(end.context["theme_navigation"]["next"]["url"], prompt_detail_url(first) + suffix)
+                    self.assertEqual(start.context["theme_navigation"]["previous"]["url"], prompt_detail_url(last) + suffix)
+                    self.assertIsNone(end.context["next_prompt"])
+                    self.assertIsNone(start.context["previous_prompt"])
+                    self.assertEqual(start.context["prompt_position"], 1)
+                    self.assertContains(end, "prompt-nav__link--theme", count=2)
+
     def test_breadcrumbs_search_and_annotation_root_preserve_source_content(self):
         taxonomy = catalogue.eo_tache_three_taxonomy()
         before = list(Response.objects.filter(semantic_group__startswith="eo/tache-3/")

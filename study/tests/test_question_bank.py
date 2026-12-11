@@ -2864,6 +2864,85 @@ class QuestionBankViewTests(TestCase):
             self.assertEqual(theme["subject_count"], len(theme["subjects"]))
             self.assertEqual(theme["total"], len(theme["subjects"]))
 
+    def test_theme_boundaries_link_to_adjacent_themes_in_directory_order(self):
+        def subject_url(row):
+            return reverse("study:task_subject_detail", args=[
+                "eo", self.task.slug, row["month_slug"], row["batch_number"], row["number"],
+            ])
+
+        for mode in ("1", "0"):
+            directory = self.client.get(
+                reverse("study:task_browse", args=["eo", self.task.slug]),
+                {"deduplicate": mode},
+            )
+            themes = directory.context["subject_themes"]
+            suffix = "?deduplicate=0" if mode == "0" else ""
+            for current, following in zip(themes, themes[1:]):
+                with self.subTest(mode=mode, theme=current["slug"]):
+                    last, first = current["subjects"][-1], following["subjects"][0]
+                    end = self.client.get(subject_url(last), {"deduplicate": mode})
+                    start = self.client.get(subject_url(first), {"deduplicate": mode})
+                    self.assertEqual(end.context["theme_navigation"]["next"]["url"], subject_url(first) + suffix)
+                    self.assertEqual(start.context["theme_navigation"]["previous"]["url"], subject_url(last) + suffix)
+                    self.assertIsNone(end.context["next_subject"])
+                    self.assertIsNone(start.context["previous_subject"])
+                    self.assertEqual(start.context["subject_position"], 1)
+                    self.assertContains(end, "prompt-nav__link--theme", count=2)
+        current, skipped, following = themes[:3]
+        Prompt.objects.filter(
+            content_key__in=[row["content_key"] for row in skipped["subjects"]],
+        ).update(is_active=False)
+        end = self.client.get(subject_url(current["subjects"][-1]), {"deduplicate": "0"})
+        self.assertEqual(
+            end.context["theme_navigation"]["next"]["url"],
+            subject_url(following["subjects"][0]) + "?deduplicate=0",
+        )
+
+    def test_theme_boundary_round_trips_skip_inactive_edge_subjects(self):
+        browse_url = reverse("study:task_browse", args=["eo", self.task.slug])
+        directory = self.client.get(browse_url, {"deduplicate": "0"})
+        themes = directory.context["subject_themes"]
+        index = next(
+            index for index, theme in enumerate(themes[1:-1], 1)
+            if len({row["response_id"] for row in theme["subjects"]}) > 3
+        )
+        previous, current, following = themes[index - 1:index + 2]
+        Prompt.objects.filter(
+            content_key=current["subjects"][0]["content_key"],
+        ).update(is_active=False)
+        Response.objects.filter(pk=current["subjects"][-1]["response_id"]).update(is_active=False)
+
+        def subject_url(row):
+            return reverse("study:task_subject_detail", args=[
+                "eo", self.task.slug, row["month_slug"], row["batch_number"], row["number"],
+            ])
+
+        for mode in ("1", "0"):
+            with self.subTest(mode=mode):
+                directory = self.client.get(browse_url, {"deduplicate": mode})
+                groups = {theme["slug"]: theme for theme in directory.context["subject_themes"]}
+                last_previous = subject_url(groups[previous["slug"]]["subjects"][-1])
+                first_following = subject_url(groups[following["slug"]]["subjects"][0])
+                suffix = "?deduplicate=0" if mode == "0" else ""
+                forward = self.client.get(last_previous, {"deduplicate": mode})
+                first = self.client.get(forward.context["theme_navigation"]["next"]["url"])
+                self.assertEqual(first.status_code, 200)
+                self.assertEqual(first.context["subject_position"], 1)
+                self.assertEqual(first.context["theme_navigation"]["previous"]["url"], last_previous + suffix)
+                backward = self.client.get(first_following, {"deduplicate": mode})
+                last = self.client.get(backward.context["theme_navigation"]["previous"]["url"])
+                self.assertEqual(last.status_code, 200)
+                self.assertEqual(last.context["subject_position"], last.context["subject_total"])
+                self.assertEqual(last.context["theme_navigation"]["next"]["url"], first_following + suffix)
+        selected = first.context["selected_prompt"]
+        selected.theme.is_active = False
+        selected.theme.save(update_fields=["is_active"])
+        for mode in ("1", "0"):
+            self.assertEqual(
+                self.client.get(prompt_detail_url(selected), {"deduplicate": mode}).status_code,
+                404,
+            )
+
     def test_subject_navigation_follows_group_selection_and_preserves_opt_out(self):
         def subject_url(row):
             return reverse(

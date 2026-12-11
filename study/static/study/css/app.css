@@ -8193,6 +8193,9 @@ a.qrow:focus-visible {
 .prompt-nav--subject .prompt-nav__link--next {
   text-align: center;
 }
+.prompt-nav--subject .prompt-nav__link--theme {
+  --primary: var(--success);
+}
 .prompt-nav--subject .prompt-nav__link:hover {
   border-color: color-mix(in srgb, var(--primary) 72%, var(--card-border));
   box-shadow: 0 12px 28px color-mix(in srgb, var(--primary) 13%, transparent);

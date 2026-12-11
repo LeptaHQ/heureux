@@ -78,6 +78,40 @@ class ExpressionNavigationBrowserTests(StaticLiveServerTestCase):
                     self.assertEqual(batches, [])
                     page.close()
 
+    def test_green_theme_arrows_connect_boundary_subjects_at_mobile_and_desktop_widths(self):
+        call_command("import_content", stdout=StringIO())
+        directory = self.client.get(reverse("study:task_browse", args=["ee", "tache-2"]))
+        current, following = directory.context["categories"][:2]
+        last, first = current["sujets"][-1]["sujet"], following["sujets"][0]["sujet"]
+        end_url = reverse("study:writing_sujet_detail", args=["ee", "tache-2", last.pk])
+        start_url = reverse("study:writing_sujet_detail", args=["ee", "tache-2", first.pk])
+        for javascript in (False, True):
+            page = self.context(javascript=javascript).new_page()
+            page.emulate_media(color_scheme="light")
+            for width in (320, 1280):
+                with self.subTest(javascript=javascript, width=width):
+                    page.set_viewport_size({"width": width, "height": 900})
+                    page.goto(self.live_server_url + end_url)
+                    nav = page.locator(".prompt-nav").first
+                    forward = nav.locator(".prompt-nav__link--next")
+                    expect(forward).to_have_attribute("href", start_url)
+                    expect(forward).to_have_class("prompt-nav__link prompt-nav__link--next prompt-nav__link--theme")
+                    expect(forward.locator(".prompt-nav__icon")).to_have_css("color", "rgb(35, 122, 75)")
+                    expect(forward).to_have_accessible_name(f"Thème suivant : {following['label']} · premier sujet")
+                    expect(nav.locator(".prompt-nav__link--previous")).not_to_have_class(
+                        "prompt-nav__link prompt-nav__link--previous prompt-nav__link--theme",
+                    )
+                    forward.click()
+                    expect(page).to_have_url(self.live_server_url + start_url)
+                    backward = nav.locator(".prompt-nav__link--previous")
+                    expect(backward).to_have_attribute("href", end_url)
+                    expect(backward.locator(".prompt-nav__icon")).to_have_css("color", "rgb(35, 122, 75)")
+                    expect(backward).to_have_accessible_name(f"Thème précédent : {current['label']} · dernier sujet")
+                    backward.click()
+                    expect(page).to_have_url(self.live_server_url + end_url)
+                    self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"), width)
+            page.close()
+
     def test_task_cards_match_the_hub_layout_with_a_saved_table_preference(self):
         context = self.context()
         context.add_init_script("localStorage.setItem('collectionViewMode', 'table')")

@@ -3974,6 +3974,25 @@ class ResponsePromptNavigationTests(TestCase):
         )
         self.assertIsNone(last_page.context["next_prompt"])
 
+    def test_theme_boundary_navigation_skips_empty_and_inactive_themes(self):
+        self.second_theme.order = 4
+        self.second_theme.save(update_fields=["order"])
+        factories.make_theme("navigation-empty", order=2, task=self.task)
+        inactive = factories.make_theme("navigation-inactive", order=3, task=self.task)
+        inactive.is_active = False
+        inactive.save(update_fields=["is_active"])
+        factories.make_response(theme=inactive, family=self.family)
+        following = factories.make_response(theme=self.second_theme, family=self.family)
+        first = following.prompts.get(is_canonical=True)
+        end = self.client.get(self._detail_url(self.last_prompt))
+        start = self.client.get(self._detail_url(first))
+        self.assertEqual(end.context["theme_navigation"]["next"]["url"], self._detail_url(first))
+        self.assertEqual(start.context["theme_navigation"]["previous"]["url"], self._detail_url(self.last_prompt))
+        self.assertContains(end, "prompt-nav__link--theme", count=2)
+        self.assertNotIn("next", start.context["theme_navigation"])
+        middle = self.client.get(self._detail_url(self.middle_prompt))
+        self.assertNotContains(middle, "prompt-nav__link--theme")
+
     def test_alias_navigation_uses_group_position_and_keeps_publication_opt_out(self):
         alias = Prompt.objects.create(
             content_key="test-prompt:navigation-same-theme-alias",

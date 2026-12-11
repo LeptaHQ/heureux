@@ -7,6 +7,7 @@ from unittest.mock import patch
 from django.test import SimpleTestCase, TestCase
 from django.urls import reverse
 from django.utils import timezone
+from django.utils.html import escape
 
 from study.catalogue import loader as content
 from study.accounts.services import provision_user_study_data
@@ -1762,6 +1763,41 @@ class EeWritingPageTests(TestCase):
                             args=["ee", task.slug, rows[raw_index + 1]["sujet"].pk],
                         )
                         self.assertContains(all_page, f'href="{next_url}?deduplicate=0"')
+
+    def test_theme_boundary_arrows_follow_directory_order_and_preserve_selection_mode(self):
+        for tache, task in self.tasks.items():
+            for mode in ("1", "0"):
+                with self.subTest(tache=tache, mode=mode):
+                    directory = self.client.get(
+                        reverse("study:task_browse", args=["ee", task.slug]),
+                        {"deduplicate": mode},
+                    )
+                    categories = directory.context["categories"]
+                    suffix = "?deduplicate=0" if mode == "0" else ""
+
+                    def url(sujet):
+                        return reverse(
+                            "study:writing_sujet_detail", args=["ee", task.slug, sujet.pk],
+                        )
+
+                    for current, following in zip(categories, categories[1:]):
+                        last = current["sujets"][-1]["sujet"]
+                        first = following["sujets"][0]["sujet"]
+                        last_page = self.client.get(url(last), {"deduplicate": mode})
+                        first_page = self.client.get(url(first), {"deduplicate": mode})
+                        self.assertEqual(last_page.context["theme_navigation"]["next"]["url"], url(first) + suffix)
+                        self.assertEqual(first_page.context["theme_navigation"]["previous"]["url"], url(last) + suffix)
+                        self.assertIsNone(last_page.context["next_sujet"])
+                        self.assertIsNone(first_page.context["previous_sujet"])
+                        self.assertEqual(last_page.context["position"], last_page.context["total"])
+                        self.assertEqual(first_page.context["position"], 1)
+                        self.assertContains(last_page, "prompt-nav__link--theme", count=2)
+                        self.assertContains(last_page, escape(f"Thème suivant : {following['label']} · premier sujet"), count=4)
+                        self.assertContains(first_page, escape(f"Thème précédent : {current['label']} · dernier sujet"), count=4)
+                    start = self.client.get(url(categories[0]["sujets"][0]["sujet"]), {"deduplicate": mode})
+                    end = self.client.get(url(categories[-1]["sujets"][-1]["sujet"]), {"deduplicate": mode})
+                    self.assertNotIn("previous", start.context["theme_navigation"])
+                    self.assertNotIn("next", end.context["theme_navigation"])
 
     def test_publication_mode_survives_edit_save_and_reset(self):
         sujet = self.tasks[1].writing_sujets.filter(category="invitations").first()

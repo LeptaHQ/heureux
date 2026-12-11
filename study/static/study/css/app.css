@@ -8495,10 +8495,7 @@ a.qrow:focus-visible {
   min-width: 0;
 }
 .audio-pin-dialog__voices {
-  padding: 0.75rem;
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  background: var(--surface-2);
+  --radius-action: var(--radius-field);
 }
 .audio-pin-dialog__voices p {
   margin: 0;
@@ -8521,13 +8518,13 @@ a.qrow:focus-visible {
 }
 .audio-pin-dialog__voice-choice {
   justify-content: space-between;
+  padding: 0.6rem 0.75rem;
+  font-weight: 500;
 }
-.audio-pin-dialog__voice-choice,
-.audio-pin-dialog__voice-option {
-  --radius-action: var(--radius-field);
+.audio-pin-dialog__voice-choice[aria-expanded="true"] {
+  border-color: var(--primary);
 }
-.audio-pin-dialog__voice-choice span,
-.audio-pin-dialog__voice-option {
+.audio-pin-dialog__voice-choice span {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -8536,34 +8533,86 @@ a.qrow:focus-visible {
   width: 16px;
   height: 16px;
   flex: none;
+  color: var(--text-soft);
 }
 .audio-pin-dialog__voice-choice[aria-expanded="true"] svg {
   transform: rotate(180deg);
 }
 .audio-pin-dialog__voice-options {
-  max-height: min(14rem, 42dvh);
+  max-height: min(16rem, 35dvh);
   overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-strong) transparent;
   padding: 0.25rem;
   overscroll-behavior: contain;
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: var(--radius-lg);
   background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+.audio-pin-dialog__voice-options:not([hidden]) {
+  display: grid;
+  gap: 2px;
+}
+.audio-pin-dialog__voice-options .audio-pin-dialog__voice-row {
+  gap: 0;
+  border-radius: var(--radius-field);
+}
+@media (hover: hover) {
+  .audio-pin-dialog__voice-options .audio-pin-dialog__voice-row:hover {
+    background: var(--surface-2);
+  }
+}
+.audio-pin-dialog__voice-row:has(> .audio-pin-dialog__voice-option[aria-pressed="true"]) {
+  background: var(--primary-soft);
+  color: var(--primary);
 }
 .audio-pin-dialog__voice-option {
-  display: block;
-  border-color: transparent;
-  box-shadow: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.45rem 0.65rem;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: 500 0.95rem/1.35 var(--font-sans);
+  overflow-wrap: anywhere;
+  cursor: pointer;
 }
-.audio-pin-dialog__voice-option[aria-pressed="true"],
-.audio-pin-dialog__voice-play[aria-pressed="true"] {
-  border-color: var(--primary);
-  color: var(--primary);
+.audio-pin-dialog__voice-option[aria-pressed="true"] {
+  font-weight: 650;
+}
+.audio-pin-dialog__voice-option[aria-pressed="true"]::after {
+  content: "✓" / "";
+  flex: none;
 }
 .audio-pin-dialog__voice-play,
 .audio-pin-dialog__shuffle {
+  --icon-color: currentColor;
+  display: inline-grid;
+  place-items: center;
   width: 44px;
   height: 44px;
   flex: 0 0 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text-soft);
+  cursor: pointer;
+}
+.audio-pin-dialog__voice-play:hover,
+.audio-pin-dialog__voice-play[aria-pressed="true"],
+.audio-pin-dialog__shuffle:enabled:hover {
+  color: var(--primary);
+}
+.audio-pin-dialog__shuffle:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.audio-pin-dialog__voices :is(.audio-pin-dialog__voice-option, .audio-pin-dialog__voice-play, .audio-pin-dialog__shuffle):focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: -2px;
 }
 .audio-pin-dialog__voice-play[hidden],
 .audio-pin-dialog__voice-play[aria-pressed="true"] [data-icon="play"],

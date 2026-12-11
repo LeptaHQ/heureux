@@ -16,10 +16,10 @@
           <button class="btn audio-pin-dialog__voice-choice" type="button" aria-expanded="false"
             aria-labelledby="elevenlabs-voice-heading elevenlabs-voice-label"
             aria-controls="elevenlabs-voice-options" data-audio-voice-choice>
-            <span id="elevenlabs-voice-label" data-audio-voice-label>Voix configurée par défaut</span>
+            <span id="elevenlabs-voice-label" data-audio-voice-label>Voix par défaut</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
           </button>
-          <button class="btn btn--ghost btn--icon audio-pin-dialog__shuffle" type="button"
+          <button class="audio-pin-dialog__shuffle" type="button"
             aria-label="Voix au hasard" title="Voix au hasard" disabled data-audio-voice-shuffle>
             <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 7h3c4 0 7 10 11 10h4m-3-3 3 3-3 3M3 17h3c4 0 7-10 11-10h4m-3-3 3 3-3 3"/></svg>
           </button>
@@ -37,7 +37,7 @@
         <p class="audio-pin-dialog__preview-status" role="status" data-audio-voice-status></p>
         <audio preload="none" hidden data-audio-voice-preview></audio>
         <template data-audio-voice-play-template>
-          <button class="btn btn--ghost btn--icon audio-pin-dialog__voice-play" type="button" aria-pressed="false" hidden data-audio-voice-play>
+          <button class="audio-pin-dialog__voice-play" type="button" aria-pressed="false" hidden data-audio-voice-play>
             {% include "study/shared/partials/ui_icon.html" with name="play" icon_class="btn__icon" only %}
             {% include "study/shared/partials/ui_icon.html" with name="stop" icon_class="btn__icon" only %}
           </button>

@@ -362,7 +362,7 @@ class EO3AudioBrowserTests(StaticLiveServerTestCase):
         pin_dialog = self.page.locator("[data-audio-pin-dialog]")
         expect(pin_dialog).to_be_visible()
         expect(pin_dialog.locator("[data-audio-voice-status]")).to_contain_text("Impossible de charger")
-        expect(pin_dialog.locator("[data-audio-voice-choice]")).to_have_text("Voix configurée par défaut")
+        expect(pin_dialog.locator("[data-audio-voice-choice]")).to_have_text("Voix par défaut")
         expect(pin_dialog.get_by_role("button", name="Voix au hasard")).to_be_disabled()
         provider.assert_not_called()
         pin_dialog.locator("[data-audio-pin-input]").fill("test-audio-pin")

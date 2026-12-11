@@ -102,7 +102,7 @@
       row.className = "audio-pin-dialog__voice-row";
       var option = document.createElement("button");
       option.type = "button";
-      option.className = "btn btn--ghost audio-pin-dialog__voice-option";
+      option.className = "audio-pin-dialog__voice-option";
       option.dataset.audioVoiceOption = id;
       option.textContent = name;
       var play = playTemplate.content.firstElementChild.cloneNode(true);

@@ -1,11 +1,11 @@
 {% load static %}/* Heureux service worker — offline app shell. */
-var CACHE = "heureux-v325";
+var CACHE = "heureux-v326";
 var SHELL = [
   "{% url 'offline' %}",
-  "{% static 'study/css/app.css' %}?v=335",
+  "{% static 'study/css/app.css' %}?v=336",
   "{% static 'study/js/theme-init.js' %}?v=4",
   "{% static 'study/js/audio/speech.js' %}?v=6",
-  "{% static 'study/js/audio/audio-pin.js' %}?v=9",
+  "{% static 'study/js/audio/audio-pin.js' %}?v=10",
   "{% static 'study/js/audio/narration.js' %}?v=5",
   "{% static 'study/js/expression/eo/tache_3/audio-preparation.js' %}?v=11",
   "{% static 'study/js/expression/eo/tache_3/eo3-audio.js' %}?v=15",

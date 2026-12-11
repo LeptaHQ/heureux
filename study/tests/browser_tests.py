@@ -2835,6 +2835,33 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(row.locator(".progress-status")).to_have_text("Terminé")
         self.assert_no_horizontal_overflow()
 
+    def test_oral_subject_actions_stay_compact_in_cards_and_table(self):
+        self.theme.delete()
+        call_command("import_content", stdout=StringIO())
+        self.page.set_viewport_size({"width": 320, "height": 844})
+        for task in ("tache-2", "tache-3"):
+            self.page.goto(self.live_server_url + reverse("study:task_browse", args=["eo", task]))
+            group = self.page.locator("[data-t1-table-theme]").first
+            row = group.locator("[data-subject-collection-row]").first
+            for mode in ("Cartes", "Tableau"):
+                with self.subTest(task=task, mode=mode):
+                    self.page.get_by_role("button", name=mode, exact=True).click()
+                    if not group.evaluate("element => element.open"):
+                        group.locator(":scope > summary").click()
+                    shell = group.locator(".t1-table-shell").first.bounding_box()
+                    for action in (
+                        row.get_by_role("button", name=re.compile("^À refaire :")),
+                        row.get_by_role("checkbox"),
+                    ):
+                        expect(action).to_be_visible()
+                        box = action.bounding_box()
+                        self.assertGreaterEqual(box["width"], 24)
+                        self.assertLess(box["width"], 32)
+                        self.assertAlmostEqual(box["height"], box["width"], delta=0.5)
+                        self.assertGreaterEqual(box["x"], shell["x"] - 1)
+                        self.assertLessEqual(box["x"] + box["width"], shell["x"] + shell["width"] + 1)
+                    expect(row.locator(".subject-collection__arrow")).to_have_count(0)
+
     def test_eo2_compact_subject_cards_keep_questions_and_status_inside_rows(self):
         self._import_eo_tache_two_content()
         self.page.set_viewport_size({"width": 320, "height": 844})
@@ -3006,6 +3033,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.assert_no_horizontal_overflow()
 
     def assert_written_subject_actions(self, row):
+        expect(row.locator(".subject-collection__arrow")).to_have_count(0)
         sizes = row.locator("button").evaluate_all(
             """buttons => buttons.map(button => {
               const hit = button.getBoundingClientRect();
@@ -3023,6 +3051,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.assertEqual(len(sizes), 3)
         self.assertEqual(sizes, [sizes[0]] * 3)
         self.assertGreaterEqual(sizes[0][0], 24)
+        self.assertLess(sizes[0][0], 32)
         self.assertEqual(sizes[0][:4], [sizes[0][0]] * 4)
 
         cells = row.locator(":scope > td")

@@ -16704,7 +16704,7 @@ html[data-collection-view-mode="table"]
 }
 .t1-table__questions-column { width: 7.5rem; }
 .t1-table__status-column { width: 11.5rem; }
-.t1-table__actions-column { width: 8rem; }
+.t1-table__actions-column { width: 7.25rem; }
 .subject-collection__table--with-actions .t1-table__status-column { width: 8.5rem; }
 .t1-table-shell {
   overflow-x: auto;
@@ -16805,14 +16805,22 @@ html[data-collection-view-mode="table"]
   gap: 0.3rem;
   vertical-align: middle;
 }
+.subject-collection-row .subject-completion-check,
+.subject-collection-row .subject-retry .icon-button {
+  flex: 0 0 1.75rem;
+  width: 1.75rem;
+  min-width: 1.75rem;
+  height: 1.75rem;
+}
 .t1-table__actions .subject-completion-check button::before {
   box-sizing: border-box;
   width: 100%;
   height: 100%;
 }
-.t1-table__actions .ui-icon {
-  width: 0.9rem;
-  height: 0.9rem;
+.t1-table__actions .ui-icon,
+.subject-collection-row .subject-retry .ui-icon {
+  width: 0.8rem;
+  height: 0.8rem;
 }
 .t1-table__progress {
   display: inline-flex;
@@ -16849,7 +16857,7 @@ html[data-collection-view-mode="table"]
     width: 3.75rem;
   }
   .sortable-subject-directory .t1-table__actions-column {
-    width: 7.5rem;
+    width: 6.75rem;
   }
   .sortable-subject-directory .t1-table:not(.subject-collection__table--with-actions) th:nth-child(3) {
     font-size: 0;

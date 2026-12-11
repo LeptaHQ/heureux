@@ -11,9 +11,7 @@
   <td class="t1-table__subject" role="cell">
     <div class="t1-table__subject-copy">
       <a class="subject-table-row-link" href="{% subject_link href %}" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir le sujet : {{ title|truncatechars:120 }}">{{ title }}</a>
-      {% if kind == "writing" or kind == "ee3" %}
-        <span class="subject-collection__arrow" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</span>
-      {% else %}
+      {% if kind != "writing" and kind != "ee3" %}
         {% subject_retry response_id=response_id sujet_id=progress_sujet.pk label=title %}
       {% endif %}
     </div>
@@ -55,7 +53,6 @@
       <span class="progress-status progress-status--{{ subject.progress.status }}" {% if kind == "writing" %}data-writing-sujet-progress-status="{{ progress_sujet.pk }}"{% else %}data-subject-progress-status="{{ response_id }}"{% endif %}>{{ subject.progress.label }}</span>
       {% if kind != "writing" and kind != "ee3" %}
         {% include "study/expression/partials/subject_completion_form.html" with response_id=response_id progress=subject.progress subject_label=title part=part task=task %}
-        <span class="subject-collection__arrow" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</span>
       {% endif %}
     </div>
   </td>

@@ -318,6 +318,7 @@ ELEVENLABS_API_KEY = os.environ.get("ELEVENLABS_API_KEY", "").strip()
 AI_PIN = os.environ.get("AI_PIN", "").strip()
 DEFAULT_EXCEPTION_REPORTER_FILTER = "study.audio.pins.PinExceptionReporterFilter"
 ELEVENLABS_VOICE_ID = os.environ.get("ELEVENLABS_VOICE_ID", "").strip()
+ELEVENLABS_VOICE_COLLECTION_ID = os.environ.get("ELEVENLABS_VOICE_COLLECTION_ID", "").strip()
 ELEVENLABS_PREVIEW_BASE_URL = "https://storage.googleapis.com/eleven-public-prod/"
 ELEVENLABS_MODEL_ID = os.environ.get(
     "ELEVENLABS_MODEL_ID", "eleven_multilingual_v2",

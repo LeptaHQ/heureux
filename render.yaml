@@ -105,8 +105,11 @@ services:
       # still plays. Keep this server secret out of browser code.
       - key: AI_PIN
         sync: false
-      # Required. The ElevenLabs voice used for every recording.
+      # Required. The default ElevenLabs voice for new recordings.
       - key: ELEVENLABS_VOICE_ID
+        sync: false
+      # Optional. Limit the voice picker to this ElevenLabs collection.
+      - key: ELEVENLABS_VOICE_COLLECTION_ID
         sync: false
       # Optional. Defaults to eleven_multilingual_v2.
       - key: ELEVENLABS_MODEL_ID

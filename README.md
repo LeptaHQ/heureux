@@ -528,9 +528,13 @@ EE2_SIMULATION_MINUTES=18
 EE3_SIMULATION_MINUTES=30
 ```
 
-The selected voice ID is shown above, but code always uses the configured voice;
-voice IDs are not secrets. Never put the API key in Git, chat, HTML or browser
-code. Already prepared audio plays without a provider key. The narration UI and
+The configured voice is the default for new recordings. Optionally set
+`ELEVENLABS_VOICE_COLLECTION_ID` to the last segment of a collection's share link
+in the account used by the API key. The EE2 and EO3 picker lists voices with
+public previews from that collection, or from the account's saved voices when no
+collection is configured. Previewing or shuffling voices doesn't change saved
+recordings. Never put the API key in Git, chat, HTML or browser code. Already
+prepared audio plays without a provider key. The narration UI and
 sample switch default on; an explicit `False` disables them. No additional flag
 activation is required when the server already has the voice and key configured.
 `EE1_SIMULATION_MINUTES`, `EE2_SIMULATION_MINUTES` and `EE3_SIMULATION_MINUTES`

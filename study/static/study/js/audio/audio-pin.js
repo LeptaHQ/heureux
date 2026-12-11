@@ -19,30 +19,95 @@
 
   function voicePicker(field, previousVoiceId) {
     var choice = field.querySelector("[data-audio-voice-choice]");
+    var label = field.querySelector("[data-audio-voice-label]");
     var options = field.querySelector("[data-audio-voice-options]");
+    var shuffle = field.querySelector("[data-audio-voice-shuffle]");
     var custom = field.querySelector("[data-audio-voice-custom]");
     var input = field.querySelector("[data-audio-voice-input]");
     var lookupButton = field.querySelector("[data-audio-voice-lookup]");
     var status = field.querySelector("[data-audio-voice-status]");
     var audio = field.querySelector("[data-audio-voice-preview]");
-    var defaultOption = choice.options[0], defaultText = defaultOption.textContent;
+    var playTemplate = field.querySelector("[data-audio-voice-play-template]");
+    var defaultText = label.textContent, manualText = "Autre voix (saisir un ID)";
     var manual = "manual:", catalogue = {voices: []}, pristine = true;
+    var selected = previousVoiceId ? manual : "";
+    var currentVoice = null, playing = null, playToken = 0;
     var missing = "Aucun extrait public n’est disponible pour cette voix.";
     var availability = "Chargement des voix…";
     var unavailable = "Impossible de charger les extraits. Vous pouvez toujours choisir la voix par défaut ou saisir un ID.";
     var url = new URL(field.dataset.audioVoiceUrl, location.href);
     var loading = new AbortController(), lookup = null;
 
-    function showPreview(voice, fallback) {
+    function syncPlayButtons() {
+      field.querySelectorAll("[data-audio-voice-play]").forEach(function (button) {
+        button.setAttribute("aria-pressed", String(Boolean(playing && button.dataset.voiceId === playing.id)));
+      });
+    }
+
+    function stopPreview() {
+      playToken += 1;
+      playing = null;
       if (audio.hasAttribute("src")) {
         audio.pause();
         audio.removeAttribute("src");
         audio.load();
       }
-      audio.hidden = !(voice && voice.preview_url);
-      if (!audio.hidden) audio.src = voice.preview_url;
-      status.textContent = audio.hidden ? fallback : voice.preview_in_french
-        ? "Écouter l’extrait en français" : "Écouter l’extrait";
+      syncPlayButtons();
+    }
+
+    function playbackFailed(event) {
+      if (!playing || (event && !audio.error)) return;
+      stopPreview();
+      status.textContent = "Impossible de lire cet extrait.";
+    }
+
+    function playbackEnded() {
+      if (audio.ended) stopPreview();
+    }
+
+    function togglePreview(voice) {
+      var alreadyPlaying = playing && playing.id === voice.id;
+      stopPreview();
+      if (alreadyPlaying) return;
+      playing = voice;
+      status.textContent = "";
+      syncPlayButtons();
+      audio.src = voice.preview_url;
+      var token = playToken;
+      audio.play().catch(function () {
+        if (token === playToken) playbackFailed();
+      });
+    }
+
+    function setPlayButton(button, voice) {
+      button.hidden = !voice;
+      button.dataset.voiceId = voice ? voice.id : "";
+      button.onclick = voice ? function () { togglePreview(voice); } : null;
+      if (voice) {
+        var title = (voice.preview_in_french ? "Extrait en français : " : "Extrait : ") + voice.name;
+        button.title = title;
+        button.setAttribute("aria-label", title);
+      }
+    }
+
+    function showPreview(voice, fallback) {
+      currentVoice = voice || null;
+      setPlayButton(currentPlay, currentVoice);
+      status.textContent = voice ? "" : fallback;
+    }
+
+    function makeOption(id, name, voice) {
+      var row = document.createElement("div");
+      row.className = "audio-pin-dialog__voice-row";
+      var option = document.createElement("button");
+      option.type = "button";
+      option.className = "btn btn--ghost audio-pin-dialog__voice-option";
+      option.dataset.audioVoiceOption = id;
+      option.textContent = name;
+      var play = playTemplate.content.firstElementChild.cloneNode(true);
+      setPlayButton(play, voice);
+      row.append(option, play);
+      return row;
     }
 
     function cancelLookup() {
@@ -50,18 +115,63 @@
       lookup = null;
     }
 
+    function setExpanded(expanded) {
+      choice.setAttribute("aria-expanded", String(expanded));
+      options.hidden = !expanded;
+      if (!expanded && playing && (!currentVoice || playing.id !== currentVoice.id)) stopPreview();
+    }
+
+    function toggleOptions() { setExpanded(options.hidden); }
+
+    function escapeOptions(event) {
+      if (event.key !== "Escape" || options.hidden) return;
+      event.preventDefault();
+      setExpanded(false);
+      choice.focus();
+    }
+
     function renderChoice() {
       cancelLookup();
-      var isManual = choice.value === manual;
+      stopPreview();
+      var isManual = selected === manual;
       custom.hidden = input.disabled = !isManual;
       lookupButton.disabled = !isManual || !/^[A-Za-z0-9_-]{1,128}$/.test(input.value.trim());
-      var voice = choice.value ? catalogue.voices.find(function (item) {
-        return item.id === choice.value;
+      var voice = selected ? catalogue.voices.find(function (item) {
+        return item.id === selected;
       }) : catalogue.default;
+      label.textContent = isManual ? manualText : selected ? voice.name : defaultRow.firstElementChild.textContent;
+      options.querySelectorAll("[data-audio-voice-option]").forEach(function (option) {
+        option.setAttribute("aria-pressed", String(option.dataset.audioVoiceOption === selected));
+      });
       showPreview(voice, isManual ? "" : availability);
     }
 
-    function changeChoice() {
+    function selectVoice(id) {
+      selected = id;
+      pristine = false;
+      renderChoice();
+      setExpanded(false);
+    }
+
+    function chooseOption(event) {
+      var option = event.target.closest("[data-audio-voice-option]");
+      if (!option) return;
+      selectVoice(option.dataset.audioVoiceOption);
+      (selected === manual ? input : choice).focus();
+    }
+
+    function selectedVoiceId() { return selected === manual ? input.value.trim() : selected; }
+
+    function shuffleVoice() {
+      var id = selectedVoiceId();
+      var candidates = catalogue.voices.filter(function (voice) { return voice.id !== id; });
+      if (!candidates.length) return;
+      var voice = candidates[Math.floor(Math.random() * candidates.length)];
+      selectVoice(voice.id);
+      status.textContent = "Voix choisie : " + voice.name;
+    }
+
+    function changeInput() {
       pristine = false;
       renderChoice();
     }
@@ -74,6 +184,7 @@
       var requestUrl = new URL(url);
       requestUrl.searchParams.set("voice_id", input.value.trim());
       lookupButton.disabled = true;
+      stopPreview();
       showPreview(null, "Recherche de l’extrait…");
       fetchVoices(requestUrl, signal).then(function (data) {
         if (!signal.aborted) showPreview(data.voice, missing);
@@ -87,10 +198,6 @@
       });
     }
 
-    function playbackFailed() {
-      if (!audio.hidden && audio.error) showPreview(null, "Impossible de lire cet extrait.");
-    }
-
     function lookupOnEnter(event) {
       if (event.key !== "Enter" || event.isComposing) return;
       event.preventDefault();
@@ -99,47 +206,68 @@
 
     field.hidden = false;
     input.value = previousVoiceId || "";
-    choice.value = previousVoiceId ? manual : "";
-    choice.addEventListener("change", changeChoice);
-    input.addEventListener("input", changeChoice);
+    var currentPlay = playTemplate.content.firstElementChild.cloneNode(true);
+    choice.after(currentPlay);
+    var defaultRow = makeOption("", defaultText);
+    var manualRow = makeOption(manual, manualText);
+    options.replaceChildren(defaultRow, manualRow);
+    choice.addEventListener("click", toggleOptions);
+    field.addEventListener("keydown", escapeOptions);
+    options.addEventListener("click", chooseOption);
+    shuffle.addEventListener("click", shuffleVoice);
+    input.addEventListener("input", changeInput);
     input.addEventListener("keydown", lookupOnEnter);
     lookupButton.addEventListener("click", findPreview);
     audio.addEventListener("error", playbackFailed);
+    audio.addEventListener("ended", playbackEnded);
     renderChoice();
     fetchVoices(url, loading.signal).then(function (data) {
       if (loading.signal.aborted) return;
       catalogue = data;
-      availability = missing;
-      if (data.default) defaultOption.textContent = defaultText + " — " + data.default.name;
-      data.voices.forEach(function (voice) { options.append(new Option(voice.name, voice.id)); });
-      options.hidden = !data.voices.length;
+      availability = data.voices.length ? missing :
+        "Aucune voix ajoutée avec un extrait public. Vous pouvez toujours saisir un ID.";
+      if (data.default) {
+        defaultRow.firstElementChild.textContent = defaultText + " — " + data.default.name;
+        setPlayButton(defaultRow.lastElementChild, data.default);
+      }
+      data.voices.forEach(function (voice) {
+        var row = makeOption(voice.id, voice.name, voice);
+        row.firstElementChild.setAttribute("aria-pressed", "false");
+        options.insertBefore(row, manualRow);
+      });
+      shuffle.disabled = !data.voices.length;
       if (pristine && previousVoiceId && data.voices.some(function (voice) {
         return voice.id === previousVoiceId;
-      })) choice.value = previousVoiceId;
-      if (choice.value !== manual) renderChoice();
+      })) selected = previousVoiceId;
+      if (selected !== manual) renderChoice();
     }).catch(function () {
       if (loading.signal.aborted) return;
       availability = unavailable;
-      if (choice.value !== manual) renderChoice();
+      if (selected !== manual) renderChoice();
     });
 
     return {
       choice: choice,
-      value: function () { return choice.value === manual ? input.value.trim() : choice.value; },
+      value: selectedVoiceId,
       close: function () {
         loading.abort();
         cancelLookup();
-        choice.removeEventListener("change", changeChoice);
-        input.removeEventListener("input", changeChoice);
+        choice.removeEventListener("click", toggleOptions);
+        field.removeEventListener("keydown", escapeOptions);
+        options.removeEventListener("click", chooseOption);
+        shuffle.removeEventListener("click", shuffleVoice);
+        input.removeEventListener("input", changeInput);
         input.removeEventListener("keydown", lookupOnEnter);
         lookupButton.removeEventListener("click", findPreview);
         audio.removeEventListener("error", playbackFailed);
-        showPreview(null, "");
+        audio.removeEventListener("ended", playbackEnded);
+        stopPreview();
+        setExpanded(false);
+        currentPlay.remove();
         options.replaceChildren();
-        options.hidden = true;
-        defaultOption.textContent = defaultText;
-        choice.value = input.value = "";
-        custom.hidden = input.disabled = lookupButton.disabled = field.hidden = true;
+        label.textContent = defaultText;
+        status.textContent = input.value = "";
+        custom.hidden = input.disabled = lookupButton.disabled = shuffle.disabled = field.hidden = true;
       }
     };
   }

@@ -24,7 +24,7 @@ def voice(voice_id, **fields):
     }
 
 
-@override_settings(**PIN_SETTINGS)
+@override_settings(**PIN_SETTINGS, ELEVENLABS_VOICE_COLLECTION_ID="")
 class VoicePreviewTests(TestCase):
     @classmethod
     def setUpTestData(cls):
@@ -66,6 +66,8 @@ class VoicePreviewTests(TestCase):
         )
         voices = [
             default, listed, listed,
+            voice("UncollectedStockVoice", collection_ids=[]),
+            voice("RecentlyUsedVoice", category="professional", sharing=listed["sharing"], is_bookmarked=False),
             voice("PrivateVoice", category="cloned", labels={"language": "fr"}),
             voice(
                 "RestrictedVoice", category="professional", labels={"language": "fr"},
@@ -93,23 +95,60 @@ class VoicePreviewTests(TestCase):
         self.assertEqual(self.client.get(self.url).json(), response.json())
         self.assertEqual(len(requests), 1)
         self.assertEqual(requests[0].url.path, "/v2/voices")
-        self.assertEqual(requests[0].url.params["language"], "fr")
+        self.assertEqual(requests[0].url.params["voice_type"], "saved")
         self.assertFalse(FrenchNarration.objects.exists())
         self.assertFalse(FrenchNarrationBudget.objects.exists())
 
-    def test_lists_public_premade_voices_when_no_french_preview_is_available(self):
+    def test_empty_saved_list_keeps_the_default_without_fetching_stock_voices(self):
         default = voice(PIN_SETTINGS["ELEVENLABS_VOICE_ID"])
-        fallback = voice("PremadeVoice")
 
         def respond(request):
-            voices = [default] if "language" in request.url.params else [default, fallback]
-            return upstream(json.dumps({"voices": voices}).encode(), "application/json")
+            data = default if request.url.path == f"/v1/voices/{default['voice_id']}" else {"voices": []}
+            return upstream(json.dumps(data).encode(), "application/json")
+
+        requests = self.provider(respond)
+        response = self.client.get(self.url)
+        self.assertEqual(response.status_code, 200)
+        data = response.json()
+        self.assertEqual(data["voices"], [])
+        self.assertEqual(data["default"]["id"], default["voice_id"])
+        self.assertEqual([(request.url.path, request.url.params.get("voice_type")) for request in requests], [
+            ("/v2/voices", "saved"), (f"/v1/voices/{default['voice_id']}", None),
+        ])
+
+    @override_settings(ELEVENLABS_VOICE_COLLECTION_ID="ReadingVoices")
+    def test_collection_lists_only_voices_from_its_pages_without_an_account_wide_fallback(self):
+        default = voice(PIN_SETTINGS["ELEVENLABS_VOICE_ID"])
+        first = voice("FirstVoice", collection_ids=["ReadingVoices"])
+        second = voice(
+            "SecondVoice", collection_ids=["ReadingVoices"], category="professional", is_bookmarked=False,
+            sharing={"status": "copied", "enabled_in_library": True},
+        )
+
+        def respond(request):
+            if request.url.params.get("collection_id") == "MissingCollection":
+                return upstream(b"{}", "application/json", 404)
+            if "next_page_token" in request.url.params:
+                data = {"voices": [second, default]}
+            else:
+                data = {
+                    "voices": [first, voice("OutsideCollection", collection_ids=["AnotherCollection"])],
+                    "has_more": True, "next_page_token": "second-page",
+                }
+            return upstream(json.dumps(data).encode(), "application/json")
 
         requests = self.provider(respond)
         data = self.client.get(self.url).json()
-        self.assertEqual([item["id"] for item in data["voices"]], ["PremadeVoice"])
+        self.assertEqual([item["id"] for item in data["voices"]], ["FirstVoice", "SecondVoice"])
         self.assertEqual(data["default"]["id"], default["voice_id"])
-        self.assertEqual([request.url.params.get("voice_type") for request in requests], [None, "default"])
+        with self.settings(ELEVENLABS_VOICE_COLLECTION_ID="MissingCollection"):
+            self.assertEqual(self.client.get(self.url).status_code, 503)
+        self.assertEqual([
+            (request.url.params.get("collection_id"), request.url.params.get("next_page_token"))
+            for request in requests
+        ], [("ReadingVoices", None), ("ReadingVoices", "second-page"), ("MissingCollection", None)])
+        self.assertTrue(all(request.url.path == "/v2/voices" and "voice_type" not in request.url.params
+                            for request in requests))
 
     def test_manual_lookup_does_not_expose_private_signed_or_unknown_clips(self):
         tested = {

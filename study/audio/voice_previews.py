@@ -16,19 +16,13 @@ from study.expression.eo.tache_3.audio import ELEVENLABS_ID
 
 
 MAX_METADATA_BYTES = 1024 * 1024
+MAX_CATALOGUE_PAGES = 3
 PREVIEW_PATH = re.compile(r"(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_.-]+\.mp3")
 PROVIDER_ERRORS = (httpx.HTTPError, OSError, HTTPException, ValueError)
 
 
 def _is_french(language):
     return language.lower().split("-", 1)[0] in ("fr", "french")
-
-
-def _is_french_voice(voice):
-    labels = voice.labels or {}
-    return _is_french(labels.get("language", "")) or any(
-        _is_french(item.language) for item in voice.verified_languages or []
-    )
 
 
 def _clip_url(value):
@@ -83,41 +77,41 @@ def _get_voice(client, voice_id):
     return voice if voice.voice_id == voice_id else None
 
 
-def _catalogue(client, default_id):
-    def search(**filters):
+def _listed_voice(voice, collection_id):
+    if collection_id:
+        return voice.collection_ids is None or collection_id in voice.collection_ids
+    if voice.category == "premade" and voice.collection_ids == []:
+        return False
+    return not (voice.sharing and voice.sharing.status == "copied" and voice.is_bookmarked is False)
+
+
+def _catalogue(client, default_id, collection_id):
+    filters = {"collection_id": collection_id} if collection_id else {"voice_type": "saved"}
+    default, options = None, {}
+    for _ in range(MAX_CATALOGUE_PAGES):
         data = _read_metadata(
-            client, "/v2/voices",
-            **filters, page_size=50, sort="name", sort_direction="asc",
+            client, "/v2/voices", **filters, page_size=100, sort="name", sort_direction="asc",
             include_total_count="false",
         )
         entries = data.get("voices") if isinstance(data, dict) else None
         if not isinstance(entries, list):
             raise ValueError
-        return [Voice.model_validate(entry) for entry in entries[:100]]
-
-    def previews(voices):
-        items = {}
-        for voice in voices:
-            if voice.voice_id != default_id and (item := _public_preview(voice)):
-                items.setdefault(item["id"], item)
-        return list(items.values())[:24]
-
-    voices = search(language="fr")
-    default = next((voice for voice in voices if voice.voice_id == default_id), None)
-    options = previews(voice for voice in voices if _is_french_voice(voice))
-    if not options:
-        try:
-            premade = search(voice_type="default")
-        except PROVIDER_ERRORS:
-            premade = []
-        options = previews(voice for voice in premade if voice.category == "premade")
-        default = default or next((voice for voice in premade if voice.voice_id == default_id), None)
+        for entry in entries[:100]:
+            voice = Voice.model_validate(entry)
+            if voice.voice_id == default_id:
+                default = voice
+            elif _listed_voice(voice, collection_id) and (item := _public_preview(voice)):
+                options.setdefault(item["id"], item)
+        token = data.get("next_page_token")
+        if not data.get("has_more") or not isinstance(token, str) or not token or token == filters.get("next_page_token"):
+            break
+        filters["next_page_token"] = token
     if default is None and ELEVENLABS_ID.fullmatch(default_id):
         try:
             default = _get_voice(client, default_id)
         except PROVIDER_ERRORS:
             pass
-    return {"default": _public_preview(default), "voices": options}
+    return {"default": _public_preview(default), "voices": list(options.values())}
 
 
 def _reserve_request(lookup):
@@ -134,7 +128,10 @@ def _reserve_request(lookup):
 @sensitive_variables()
 def voice_preview_metadata(voice_id=None):
     default_id = settings.ELEVENLABS_VOICE_ID
-    scope = hashlib.sha256(f"{settings.ELEVENLABS_API_KEY}\n{default_id}".encode()).hexdigest()
+    collection_id = settings.ELEVENLABS_VOICE_COLLECTION_ID
+    if voice_id is None and collection_id and not ELEVENLABS_ID.fullmatch(collection_id):
+        return None
+    scope = hashlib.sha256(f"{settings.ELEVENLABS_API_KEY}\n{default_id}\n{collection_id}".encode()).hexdigest()
     key = f"elevenlabs:voice-previews:{scope}:{voice_id or ''}"
     cached = cache.get(key)
     if cached is not None:
@@ -150,7 +147,7 @@ def voice_preview_metadata(voice_id=None):
                 "Accept-Encoding": "identity",
             },
         ) as client:
-            data = _catalogue(client, default_id) if voice_id is None else {
+            data = _catalogue(client, default_id, collection_id) if voice_id is None else {
                 "voice": _public_preview(_get_voice(client, voice_id)),
             }
     except PROVIDER_ERRORS:

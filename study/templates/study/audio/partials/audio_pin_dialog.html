@@ -11,14 +11,18 @@
     <div class="form-dialog__body">
       <p data-audio-pin-description>Ce nouvel enregistrement consomme des crédits ElevenLabs. Les audios déjà préparés restent accessibles sans code.</p>
       <div class="audio-pin-dialog__voices" hidden data-audio-voice-field data-audio-voice-url="{% url 'study:french_audio_voices' %}">
-        <label class="audio-pin-dialog__field" for="elevenlabs-voice-choice">
-          <span>Voix du nouvel audio</span>
-          <select id="elevenlabs-voice-choice" aria-describedby="elevenlabs-voice-help" data-audio-voice-choice>
-            <option value="">Voix configurée par défaut</option>
-            <optgroup label="Voix ElevenLabs" hidden data-audio-voice-options></optgroup>
-            <option value="manual:">Autre voix (saisir un ID)</option>
-          </select>
-        </label>
+        <span class="audio-pin-dialog__voice-heading" id="elevenlabs-voice-heading">Voix du nouvel audio</span>
+        <div class="audio-pin-dialog__voice-row">
+          <button class="btn audio-pin-dialog__voice-choice" type="button" aria-expanded="false"
+            aria-labelledby="elevenlabs-voice-heading elevenlabs-voice-label" aria-describedby="elevenlabs-voice-help"
+            aria-controls="elevenlabs-voice-options" data-audio-voice-choice>
+            <span id="elevenlabs-voice-label" data-audio-voice-label>Voix configurée par défaut</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+        </div>
+        <div class="audio-pin-dialog__voice-options" id="elevenlabs-voice-options"
+          role="group" aria-label="Voix disponibles" hidden data-audio-voice-options></div>
+        <button class="btn btn--ghost btn--sm audio-pin-dialog__shuffle" type="button" disabled data-audio-voice-shuffle>Voix au hasard</button>
         <div class="audio-pin-dialog__custom-voice" hidden data-audio-voice-custom>
           <label class="audio-pin-dialog__field" for="elevenlabs-voice-id">
             <span>ID de voix (facultatif)</span>
@@ -28,8 +32,14 @@
           <button class="btn btn--ghost btn--sm" type="button" disabled data-audio-voice-lookup>Rechercher un extrait</button>
         </div>
         <p class="muted" id="elevenlabs-voice-help">Écoutez les extraits sans dépenser de crédits. Vos audios enregistrés ne changent pas.</p>
-        <p class="audio-pin-dialog__preview-status" id="elevenlabs-voice-status" role="status" data-audio-voice-status></p>
-        <audio controls preload="none" hidden aria-labelledby="elevenlabs-voice-status" data-audio-voice-preview></audio>
+        <p class="audio-pin-dialog__preview-status" role="status" data-audio-voice-status></p>
+        <audio preload="none" hidden data-audio-voice-preview></audio>
+        <template data-audio-voice-play-template>
+          <button class="btn btn--ghost btn--icon audio-pin-dialog__voice-play" type="button" aria-pressed="false" hidden data-audio-voice-play>
+            {% include "study/shared/partials/ui_icon.html" with name="play" icon_class="btn__icon" only %}
+            {% include "study/shared/partials/ui_icon.html" with name="stop" icon_class="btn__icon" only %}
+          </button>
+        </template>
       </div>
       <label class="audio-pin-dialog__field" for="elevenlabs-generation-pin">
         <span>Code</span>

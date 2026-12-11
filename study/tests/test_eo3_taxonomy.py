@@ -241,11 +241,12 @@ class EO3TaxonomyViewTests(TestCase):
             for current, following in zip(themes, themes[1:]):
                 with self.subTest(mode=mode, theme=current["slug"]):
                     last = [row for family in current["families"] for row in family["subjects"]][-1]["prompt"]
+                    previous_first = current["families"][0]["subjects"][0]["prompt"]
                     first = [row for family in following["families"] for row in family["subjects"]][0]["prompt"]
                     end = self.client.get(prompt_detail_url(last), {"deduplicate": mode})
                     start = self.client.get(prompt_detail_url(first), {"deduplicate": mode})
                     self.assertEqual(end.context["theme_navigation"]["next"]["url"], prompt_detail_url(first) + suffix)
-                    self.assertEqual(start.context["theme_navigation"]["previous"]["url"], prompt_detail_url(last) + suffix)
+                    self.assertEqual(start.context["theme_navigation"]["previous"]["url"], prompt_detail_url(previous_first) + suffix)
                     self.assertIsNone(end.context["next_prompt"])
                     self.assertIsNone(start.context["previous_prompt"])
                     self.assertEqual(start.context["prompt_position"], 1)

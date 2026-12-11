@@ -2883,7 +2883,7 @@ class QuestionBankViewTests(TestCase):
                     end = self.client.get(subject_url(last), {"deduplicate": mode})
                     start = self.client.get(subject_url(first), {"deduplicate": mode})
                     self.assertEqual(end.context["theme_navigation"]["next"]["url"], subject_url(first) + suffix)
-                    self.assertEqual(start.context["theme_navigation"]["previous"]["url"], subject_url(last) + suffix)
+                    self.assertEqual(start.context["theme_navigation"]["previous"]["url"], subject_url(current["subjects"][0]) + suffix)
                     self.assertIsNone(end.context["next_subject"])
                     self.assertIsNone(start.context["previous_subject"])
                     self.assertEqual(start.context["subject_position"], 1)
@@ -2898,7 +2898,7 @@ class QuestionBankViewTests(TestCase):
             subject_url(following["subjects"][0]) + "?deduplicate=0",
         )
 
-    def test_theme_boundary_round_trips_skip_inactive_edge_subjects(self):
+    def test_theme_boundary_links_skip_inactive_edge_subjects(self):
         browse_url = reverse("study:task_browse", args=["eo", self.task.slug])
         directory = self.client.get(browse_url, {"deduplicate": "0"})
         themes = directory.context["subject_themes"]
@@ -2922,15 +2922,19 @@ class QuestionBankViewTests(TestCase):
                 directory = self.client.get(browse_url, {"deduplicate": mode})
                 groups = {theme["slug"]: theme for theme in directory.context["subject_themes"]}
                 last_previous = subject_url(groups[previous["slug"]]["subjects"][-1])
+                first_previous = subject_url(groups[previous["slug"]]["subjects"][0])
                 first_following = subject_url(groups[following["slug"]]["subjects"][0])
                 suffix = "?deduplicate=0" if mode == "0" else ""
                 forward = self.client.get(last_previous, {"deduplicate": mode})
                 first = self.client.get(forward.context["theme_navigation"]["next"]["url"])
                 self.assertEqual(first.status_code, 200)
                 self.assertEqual(first.context["subject_position"], 1)
-                self.assertEqual(first.context["theme_navigation"]["previous"]["url"], last_previous + suffix)
+                self.assertEqual(first.context["theme_navigation"]["previous"]["url"], first_previous + suffix)
                 backward = self.client.get(first_following, {"deduplicate": mode})
-                last = self.client.get(backward.context["theme_navigation"]["previous"]["url"])
+                previous_first = self.client.get(backward.context["theme_navigation"]["previous"]["url"])
+                self.assertEqual(previous_first.context["subject_position"], 1)
+                self.assertEqual(previous_first.context["selected_prompt"], first.context["selected_prompt"])
+                last = self.client.get(first.context["subject_choices"][-1]["url"])
                 self.assertEqual(last.status_code, 200)
                 self.assertEqual(last.context["subject_position"], last.context["subject_total"])
                 self.assertEqual(last.context["theme_navigation"]["next"]["url"], first_following + suffix)

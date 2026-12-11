@@ -36,7 +36,7 @@
         {% if picker.writing_progress or picker.topic_markers %}
         <td>
           {% if picker.writing_progress %}
-            {% include "study/expression/ee/partials/writing_sujet_completion_form.html" with sujet=row.sujet completed=row.progress.explicitly_completed progress_sujet_id=row.progress_sujet_id subject_label=row.sujet.prompt part=task.part task=task %}
+            {% include "study/expression/ee/partials/writing_sujet_completion_form.html" with sujet=row.sujet completed=row.progress.explicitly_completed progress_sujet_id=row.progress_sujet_id subject_label=row.title part=task.part task=task %}
           {% else %}
             <form class="subject-completion-check{% if row.done %} is-complete{% endif %}" method="post" action="{{ row.status_url }}{% querystring %}" data-topic-completion-key="{{ row.completion_key }}">
               {% csrf_token %}<input type="hidden" name="field" value="done"><input type="hidden" name="value" value="{{ row.done|yesno:'0,1' }}">

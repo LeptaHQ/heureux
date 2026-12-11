@@ -14,6 +14,7 @@ from study.accounts.services import provision_user_study_data
 from study.expression.ee.annotations import rendered_writing_body
 from study.expression.ee.formulations.catalogue import get_ee_formulations
 from study.expression.ee.formulations.progress import formulation_language_content_key
+from study.expression.ee.prompts import display_writing_prompt
 from study.management.commands.import_content import Command
 from study.models import (
     Annotation,
@@ -72,6 +73,19 @@ _SUBJUNCTIVE_TRIGGER_RE = re.compile(
 
 
 class EeWritingContentTests(SimpleTestCase):
+    def test_prompt_display_removes_only_leading_extraction_labels(self):
+        question = "Vivre avec une personne âgée : comment faire ?"
+        for prefix in (
+            "Analysez le sujet d'examen suivant : ",
+            "INFOS FAMILLES ",
+            "\nCopier le sujet\n\nAnalysez le sujet d’examen suivant : INFOS FAMILLES\n",
+        ):
+            with self.subTest(prefix=prefix):
+                self.assertEqual(display_writing_prompt(prefix + question), question)
+        for text in ("", question, "Vous lisez « INFOS FAMILLES ». Racontez votre expérience."):
+            with self.subTest(text=text):
+                self.assertEqual(display_writing_prompt(text), text)
+
     def test_default_examiner_prompts_are_loaded_once_per_process(self):
         content._load_default_ee_ai_examiner_prompt.cache_clear()
 
@@ -1031,6 +1045,38 @@ class EeWritingPageTests(TestCase):
     def setUp(self):
         self.client.force_login(self.user)
 
+    def test_known_prompt_prefixes_are_removed_from_display_and_copy_only(self):
+        for tache, task in self.tasks.items():
+            directory = self.client.get(
+                reverse("study:task_browse", args=["ee", task.slug]), {"deduplicate": "0"},
+            )
+            displayed = {
+                row["sujet"].pk: row["prompt"]
+                for category in directory.context["categories"]
+                for row in category["sujets"]
+            }
+            for sujet in WritingSujet.objects.filter(task=task):
+                expected = sujet.prompt.removeprefix(
+                    "Analysez le sujet d'examen suivant : ",
+                ).removeprefix("INFOS FAMILLES ")
+                if expected == sujet.prompt:
+                    continue
+                with self.subTest(tache=tache, sujet=sujet.slug):
+                    page = self.client.get(
+                        reverse("study:writing_sujet_detail", args=["ee", task.slug, sujet.pk]),
+                        {"deduplicate": "0"},
+                    )
+                    self.assertEqual(page.context["prompt"], expected)
+                    copied = re.search(
+                        r'<script id="ee-writing-subject-content" type="application/json">(.*?)</script>',
+                        page.content.decode(), re.DOTALL,
+                    )
+                    self.assertIsNotNone(copied)
+                    self.assertEqual(json.loads(copied[1]), expected)
+                    self.assertEqual(displayed[sujet.pk], expected)
+                    self.assertContains(page, 'aria-label="Copier le sujet"')
+                    self.assertEqual(WritingSujet.objects.get(pk=sujet.pk).prompt, sujet.prompt)
+
     def test_both_tasks_have_overviews_and_group_published_subjects_by_theme(self):
         for tache, themes, publications, distinct in ((1, 11, 138, 63), (2, 13, 138, 70)):
             task = self.tasks[tache]
@@ -1786,14 +1832,14 @@ class EeWritingPageTests(TestCase):
                         last_page = self.client.get(url(last), {"deduplicate": mode})
                         first_page = self.client.get(url(first), {"deduplicate": mode})
                         self.assertEqual(last_page.context["theme_navigation"]["next"]["url"], url(first) + suffix)
-                        self.assertEqual(first_page.context["theme_navigation"]["previous"]["url"], url(last) + suffix)
+                        self.assertEqual(first_page.context["theme_navigation"]["previous"]["url"], url(current["sujets"][0]["sujet"]) + suffix)
                         self.assertIsNone(last_page.context["next_sujet"])
                         self.assertIsNone(first_page.context["previous_sujet"])
                         self.assertEqual(last_page.context["position"], last_page.context["total"])
                         self.assertEqual(first_page.context["position"], 1)
                         self.assertContains(last_page, "prompt-nav__link--theme", count=2)
                         self.assertContains(last_page, escape(f"Thème suivant : {following['label']} · premier sujet"), count=4)
-                        self.assertContains(first_page, escape(f"Thème précédent : {current['label']} · dernier sujet"), count=4)
+                        self.assertContains(first_page, escape(f"Thème précédent : {current['label']} · premier sujet"), count=4)
                     start = self.client.get(url(categories[0]["sujets"][0]["sujet"]), {"deduplicate": mode})
                     end = self.client.get(url(categories[-1]["sujets"][-1]["sujet"]), {"deduplicate": mode})
                     self.assertNotIn("previous", start.context["theme_navigation"])

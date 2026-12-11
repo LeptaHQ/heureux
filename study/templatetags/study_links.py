@@ -2,9 +2,11 @@ from django import template
 from django.urls import reverse
 
 from study.catalogue import registry as catalogue
+from study.expression.ee.prompts import display_writing_prompt
 from study.navigation import routing
 
 register = template.Library()
+register.filter("writing_prompt", display_writing_prompt)
 
 
 @register.simple_tag

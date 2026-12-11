@@ -89,6 +89,7 @@ from study.expression.ee.formulations.progress import (
     LANGUAGE_CONTENT_KEY_PREFIXES, formulation_progress,
 )
 from study.expression.ee.audio import response_players, response_sources
+from study.expression.ee.prompts import display_writing_prompt
 from study.expression.overview import (
     expression_overview_summaries, writing_occurrence_progress,
 )
@@ -743,7 +744,7 @@ def _ee_tache_one_subject_context(user, task):
         explicitly_completed = progress.explicitly_completed
         row = {
             "sujet": sujet,
-            "prompt": sujet.prompt,
+            "prompt": display_writing_prompt(sujet.prompt),
             "version_count": len(model_versions) + int(is_personalized) - int(
                 replaced_model_key(
                     sujet.model_versions, overrides.get(sujet.pk, {}),
@@ -897,7 +898,7 @@ def _ee_writing_subject_context(
             row = {
                 "sujet": sujet,
                 "progress_sujet": canonical,
-                "prompt": source.prompt,
+                "prompt": display_writing_prompt(source.prompt),
                 "source": source,
                 "is_personalized": progress.is_personalized,
                 "explicitly_completed": progress.explicitly_completed,
@@ -2523,9 +2524,9 @@ def _theme_boundary_navigation(
     if index is None:
         return {}
     links = {}
-    for direction, at_boundary, candidates, edge, action in (
-        ("previous", position == 1, reversed(themes[:index]), -1, "Thème précédent"),
-        ("next", position == total, themes[index + 1:], 0, "Thème suivant"),
+    for direction, at_boundary, candidates, action in (
+        ("previous", position == 1, reversed(themes[:index]), "Thème précédent"),
+        ("next", position == total, themes[index + 1:], "Thème suivant"),
     ):
         if not at_boundary:
             continue
@@ -2534,8 +2535,8 @@ def _theme_boundary_navigation(
             if not items:
                 continue
             links[direction] = {
-                "url": routing.subject_selection_url(subject_url(items[edge]), request),
-                "title": f"{action} : {name} · " + ("dernier sujet" if edge == -1 else "premier sujet"),
+                "url": routing.subject_selection_url(subject_url(items[0]), request),
+                "title": f"{action} : {name} · premier sujet",
             }
             break
     return links
@@ -4207,7 +4208,7 @@ def writing_sujet_detail(request, part_slug, task_slug, sujet_id):
         )
     sujet_choices = [
         {
-            "label": item.prompt,
+            "label": display_writing_prompt(item.prompt),
             "position": index,
             "selected": index == position,
             "url": routing.subject_selection_url(
@@ -4248,7 +4249,7 @@ def writing_sujet_detail(request, part_slug, task_slug, sujet_id):
             "task": task,
             "sujet": sujet,
             "progress_sujet": canonical,
-            "prompt": sujet.prompt,
+            "prompt": display_writing_prompt(sujet.prompt),
             "category_label": sujet.category_label,
             "source": source,
             "subject_hints": subject_hints,
@@ -4470,7 +4471,7 @@ def writing_sujet_edit(request, part_slug, task_slug, sujet_id):
             "task": task,
             "sujet": sujet,
             "progress_sujet": canonical,
-            "prompt": sujet.prompt,
+            "prompt": display_writing_prompt(sujet.prompt),
             "category_label": sujet.category_label,
             "source": source,
             "writing_tache": tache,

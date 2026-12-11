@@ -84,6 +84,9 @@ class ExpressionNavigationBrowserTests(StaticLiveServerTestCase):
         current, following = directory.context["categories"][:2]
         last, first = current["sujets"][-1]["sujet"], following["sujets"][0]["sujet"]
         end_url = reverse("study:writing_sujet_detail", args=["ee", "tache-2", last.pk])
+        previous_start_url = reverse(
+            "study:writing_sujet_detail", args=["ee", "tache-2", current["sujets"][0]["sujet"].pk],
+        )
         start_url = reverse("study:writing_sujet_detail", args=["ee", "tache-2", first.pk])
         for javascript in (False, True):
             page = self.context(javascript=javascript).new_page()
@@ -104,11 +107,11 @@ class ExpressionNavigationBrowserTests(StaticLiveServerTestCase):
                     forward.click()
                     expect(page).to_have_url(self.live_server_url + start_url)
                     backward = nav.locator(".prompt-nav__link--previous")
-                    expect(backward).to_have_attribute("href", end_url)
+                    expect(backward).to_have_attribute("href", previous_start_url)
                     expect(backward.locator(".prompt-nav__icon")).to_have_css("color", "rgb(35, 122, 75)")
-                    expect(backward).to_have_accessible_name(f"Thème précédent : {current['label']} · dernier sujet")
+                    expect(backward).to_have_accessible_name(f"Thème précédent : {current['label']} · premier sujet")
                     backward.click()
-                    expect(page).to_have_url(self.live_server_url + end_url)
+                    expect(page).to_have_url(self.live_server_url + previous_start_url)
                     self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"), width)
             page.close()
 

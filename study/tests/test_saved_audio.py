@@ -16,7 +16,7 @@ from study.expression.eo.tache_3.audio import (
 )
 from study.audio.french import enqueue, generate_prepared, source_grant, speech_spec
 from study.models import (
-    EO3Narration, FrenchNarration, FrenchNarrationBudget, PersonalResponse, PersonalWritingResponse,
+    Annotation, AnnotationKind, EO3Narration, FrenchNarration, FrenchNarrationBudget, PersonalResponse, PersonalWritingResponse,
     Prompt, WritingResponseOverride,
 )
 from study.expression.personalization import effective_response
@@ -299,6 +299,34 @@ class SavedWritingAudioTests(TestCase):
 
     def prepare(self, player, **data):
         return self.client.post(player["prepare_url"], data, content_type="application/json")
+
+    @patch("study.audio.french.synthesize")
+    def test_prompt_display_cleanup_keeps_recording_and_annotations_exact(self, provider):
+        question = self.sujet.prompt
+        self.sujet.prompt = "Analysez le sujet d'examen suivant : INFOS FAMILLES " + question
+        self.sujet.save(update_fields=["prompt"])
+        spec = saved_writing_take(self.sujet)
+        for kind in (AnnotationKind.HIGHLIGHT, AnnotationKind.NOTE):
+            Annotation.objects.create(
+                user=self.user, task=self.task, kind=kind,
+                source_key=f"writing-sujet:{self.sujet.pk}:model-1",
+                quote="Bonjour", start_offset=0, end_offset=7, body="Ma note.",
+            )
+        annotations = list(Annotation.objects.order_by("pk").values())
+        recording = EO3Narration.objects.values().get(pk=spec.fingerprint)
+        journal = FrenchNarration.objects.values().get(pk=spec.fingerprint)
+        page = self.detail(self.sujet)
+        self.assertEqual(page.context["prompt"], question)
+        player = page.context["primary_version_card"]["audio"]
+        self.assertTrue(player["ready"])
+        self.assertFalse(player["stale"])
+        self.assertIn(spec.fingerprint, player["url"])
+        self.assertEqual(self.client.get(player["url"]).content, AUDIO)
+        self.assertIn(spec.fingerprint, self.playlist(self.sujet)["tracks"][0]["audio_url"])
+        self.assertEqual(EO3Narration.objects.values().get(pk=spec.fingerprint), recording)
+        self.assertEqual(FrenchNarration.objects.values().get(pk=spec.fingerprint), journal)
+        self.assertEqual(list(Annotation.objects.order_by("pk").values()), annotations)
+        provider.assert_not_called()
 
     @patch("study.audio.french.synthesize", return_value=(AUDIO, TIMING))
     def test_confirmed_generation_reads_prompt_then_saved_response_and_reuses_the_download(self, provider):

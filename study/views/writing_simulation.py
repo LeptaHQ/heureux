@@ -30,6 +30,7 @@ from study.catalogue import loader as content_module
 from study.catalogue import registry as catalogue
 from study.catalogue.loader import _ee_word_count
 from study.db.querysets import published_writing_sujets
+from study.expression.ee.prompts import display_writing_prompt
 from study.expression.subject_retries import subject_retry_ids
 from study.models import (
     Prompt,
@@ -227,7 +228,7 @@ def _writing_navigation(request, spec, task, subject_id, *, theme="", label="", 
     return studio_navigation(
         request, picker, theme=theme, label=label, selected=subject_id,
         subjects=(
-            (pk, canonical.get(group, group), frozen_title if pk == subject_id and frozen_title else text,
+            (pk, canonical.get(group, group), display_writing_prompt(frozen_title if pk == subject_id and frozen_title else text),
              f"{setup_url}?sujet_id={pk}")
             for pk, text, group in siblings
         ),
@@ -271,7 +272,7 @@ def _session_context(
         "session_brand": f"Studio écrit · {spec.task_label}",
         "session_kicker": next(item["name"] for item in steps if item["key"] == step),
         "session_step": step,
-        "session_debrief_prompt": content_module.ee_tache_three_instruction(prompt) if spec.number == 3 and prompt else prompt,
+        "session_debrief_prompt": content_module.ee_tache_three_instruction(prompt) if spec.number == 3 and prompt else display_writing_prompt(prompt),
         "session_steps": steps,
         "session_section_limits": " · ".join(
             f"{minimum}–{maximum} mots" for minimum, maximum in content_module.EE_TACHE_THREE_SECTION_LIMITS
@@ -312,7 +313,7 @@ def subject_picker(request, spec):
         ))
         ids_by_slug = {slug: pk for pk, _, _, _, slug in publications}
         entries = (
-            PickerSubject(pk, title, theme, label, label, ids_by_slug.get(canonical_slugs.get(slug, slug), pk))
+            PickerSubject(pk, display_writing_prompt(title), theme, label, label, ids_by_slug.get(canonical_slugs.get(slug, slug), pk))
             for pk, title, theme, label, slug in publications
         )
     setup_url = reverse(spec.route_names["setup"])

@@ -787,19 +787,23 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         task = factories.make_task(factories.make_part("ee"), "tache-2")
         factories.make_writing_sujet(task, order=1)
         sujet = factories.make_writing_sujet(
-            task, order=2, prompt="Lisez ceci.\nConsigne à suivre.", versions=(
+            task, order=2, prompt="Analysez le sujet d'examen suivant : INFOS FAMILLES Lisez ceci.\nConsigne à suivre.", versions=(
                 "Bonjour, voici mon article.", "**Écoutez** mon autre réponse.",
             ),
         )
         following = factories.make_writing_sujet(task, order=3)
         self.cached_audio(saved_writing_take(sujet), 20)
         self.cached_audio(saved_writing_take(sujet, index=1, timing=[
-            [["Consigne", 0, 600]], [["Écoutez", 700, 5000]],
+            [["Analysez", 0, 100], ["le", 100, 200], ["Consigne", 300, 1000]],
+            [["Écoutez", 1400, 5000]],
         ]), 20)
         self.cached_audio(saved_writing_take(following), 20)
         path = reverse("study:writing_sujet_detail", args=["ee", task.slug, sujet.pk], query={"deduplicate": "0"})
         self.page.set_viewport_size({"width": 1280, "height": 900})
         self.page.goto(self.live_server_url + path)
+        expect(self.page.locator("[data-eo3-read-prompt]")).to_have_text(
+            "Lisez ceci.\nConsigne à suivre.", use_inner_text=True,
+        )
         main = self.page.locator("#ee2-response-player")
         audio = main.locator("[data-eo3-audio]")
         expect(main.locator("[data-timed-download]")).to_have_attribute("download", re.compile(r"^heureux-ee2-.+\.mp3$"))
@@ -893,6 +897,63 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
             const status = document.querySelector('#ee2-response-player [data-eo3-audio-status]');
             return audio.currentTime > 0 || status.textContent === 'Touchez lecture pour écouter.';
         }""")
+
+    @override_settings(FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=1_000_000, ON_VERCEL=False)
+    @patch("study.audio.french.synthesize")
+    def test_voice_preview_is_silenced_before_dismissal_and_can_play_again(self, provider):
+        clip = f"{PUBLIC_CLIPS}DefaultVoice/preview.mp3"
+        self.voice_catalogue = {
+            "default": {"id": "DefaultVoice", "name": "Voix de lecture", "preview_url": clip},
+            "voices": [],
+        }
+        self.writing("tache-2")
+        for dismissal in ("collapse", "backdrop", "escape", "cancel", "programmatic"):
+            with self.subTest(dismissal=dismissal):
+                toggle = self.page.locator("#ee2-response-player [data-eo3-toggle]")
+                expect(toggle).to_be_enabled()
+                toggle.click()
+                dialog = self.page.locator("[data-audio-pin-dialog]")
+                button = dialog.get_by_role("button", name="Extrait : Voix de lecture")
+                preview = self.play_voice_preview(dialog, button, clip)
+                self.assertFalse(preview.evaluate("audio => audio.muted"))
+                preview.evaluate("""audio => {
+                    window.__previewStops = [];
+                    const pause = audio.pause.bind(audio);
+                    audio.pause = () => {
+                        window.__previewStops.push({
+                            muted: audio.muted,
+                            open: audio.closest("dialog").open,
+                            expanded: !document.querySelector("[data-audio-voice-options]").hidden
+                        });
+                        return pause();
+                    };
+                }""")
+                if dismissal == "collapse":
+                    choice = dialog.locator("[data-audio-voice-choice]")
+                    choice.click()
+                    choice.click()
+                elif dismissal == "backdrop":
+                    self.page.mouse.click(1, 1)
+                elif dismissal == "escape":
+                    self.page.keyboard.press("Escape")
+                elif dismissal == "cancel":
+                    dialog.get_by_role("button", name="Annuler", exact=True).click()
+                else:
+                    dialog.evaluate("node => node.close()")
+                silenced = preview.evaluate("audio => audio.paused && audio.muted && !audio.hasAttribute('src')")
+                stops = self.page.evaluate("window.__previewStops")
+                if dismissal == "collapse":
+                    expect(dialog).to_be_visible()
+                    dialog.get_by_role("button", name="Annuler", exact=True).click()
+                expect(dialog).to_be_hidden()
+                preview.evaluate("audio => { delete audio.pause; }")
+                self.assertTrue(silenced)
+                self.assertTrue(stops)
+                self.assertTrue(all(stop["muted"] for stop in stops), stops)
+                self.assertTrue(stops[0]["open"], stops)
+                if dismissal == "collapse":
+                    self.assertTrue(stops[0]["expanded"], stops)
+        provider.assert_not_called()
 
     @override_settings(FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=1_000_000, ON_VERCEL=False)
     @patch("study.audio.french.synthesize", return_value=(AUDIO, TIMING))

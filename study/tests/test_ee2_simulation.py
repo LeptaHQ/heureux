@@ -60,6 +60,28 @@ class EE2SimulationTests(TestCase):
         self.assertContains(marked, 'name="retry" value="0"', count=1)
         self.assertEqual(marked.context["practiced_total"], 0)
 
+    def test_prompt_cleanup_preserves_the_saved_simulation_snapshot(self):
+        question = self.sujet.prompt
+        self.sujet.prompt = "Analysez le sujet d'examen suivant : INFOS FAMILLES " + question
+        self.sujet.save(update_fields=["prompt"])
+        for url in (
+            reverse("study:ee2_subject_picker"),
+            reverse("study:ee2_simulation", query={"sujet_id": self.sujet.pk}),
+        ):
+            page = self.client.get(url)
+            self.assertContains(page, question)
+            self.assertNotContains(page, "Analysez le sujet")
+            self.assertNotContains(page, "INFOS FAMILLES")
+        self.client.post(reverse("study:ee2_simulation_start"), {"sujet_id": self.sujet.pk})
+        attempt = WritingSimulationAttempt.objects.get(user=self.user)
+        snapshot = attempt.snapshot
+        page = self.client.get(reverse("study:ee2_simulation_attempt", args=[attempt.pk]))
+        self.assertEqual(page.context["session_debrief_prompt"], question)
+        self.assertNotContains(page, "INFOS FAMILLES")
+        attempt.refresh_from_db()
+        self.assertEqual(attempt.snapshot, snapshot)
+        self.assertEqual(attempt.snapshot["prompt"], self.sujet.prompt)
+
     def test_inactive_subject_cannot_start_again_but_preserves_the_saved_attempt(self):
         start = reverse("study:ee2_simulation_start")
         self.client.post(start, {"sujet_id": self.sujet.pk})

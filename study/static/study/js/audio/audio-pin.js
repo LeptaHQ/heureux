@@ -48,6 +48,7 @@
       playToken += 1;
       playing = null;
       if (audio.hasAttribute("src")) {
+        audio.muted = true;
         audio.pause();
         audio.removeAttribute("src");
         audio.load();
@@ -69,6 +70,11 @@
       if (!event.detail || event.detail.source !== "voice-preview") stopPreview();
     }
 
+    function stopForDismissal(event) {
+      if ((event.type === "click" && event.target === dialog) ||
+          (event.type === "beforetoggle" && event.newState === "closed")) stopPreview();
+    }
+
     function togglePreview(voice) {
       var alreadyPlaying = playing && playing.id === voice.id;
       stopPreview();
@@ -80,6 +86,7 @@
       status.textContent = "";
       syncPlayButtons();
       audio.src = voice.preview_url;
+      audio.muted = false;
       var token = playToken;
       audio.play().catch(function () {
         if (token === playToken) playbackFailed();
@@ -124,9 +131,9 @@
     }
 
     function setExpanded(expanded) {
+      if (!expanded && playing) stopPreview();
       choice.setAttribute("aria-expanded", String(expanded));
       options.hidden = !expanded;
-      if (!expanded && playing && (!currentVoice || playing.id !== currentVoice.id)) stopPreview();
     }
 
     function toggleOptions() { setExpanded(options.hidden); }
@@ -229,6 +236,8 @@
     audio.addEventListener("error", playbackFailed);
     audio.addEventListener("ended", playbackEnded);
     document.addEventListener("heureux:speech-start", replacePreview);
+    dialog.addEventListener("click", stopForDismissal, true);
+    dialog.addEventListener("beforetoggle", stopForDismissal);
     renderChoice();
     fetchVoices(url, loading.signal).then(function (data) {
       if (loading.signal.aborted) return;
@@ -270,6 +279,8 @@
         audio.removeEventListener("error", playbackFailed);
         audio.removeEventListener("ended", playbackEnded);
         document.removeEventListener("heureux:speech-start", replacePreview);
+        dialog.removeEventListener("click", stopForDismissal, true);
+        dialog.removeEventListener("beforetoggle", stopForDismissal);
         stopPreview();
         setExpanded(false);
         currentPlay.remove();

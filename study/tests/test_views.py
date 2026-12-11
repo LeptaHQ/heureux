@@ -3987,7 +3987,7 @@ class ResponsePromptNavigationTests(TestCase):
         end = self.client.get(self._detail_url(self.last_prompt))
         start = self.client.get(self._detail_url(first))
         self.assertEqual(end.context["theme_navigation"]["next"]["url"], self._detail_url(first))
-        self.assertEqual(start.context["theme_navigation"]["previous"]["url"], self._detail_url(self.last_prompt))
+        self.assertEqual(start.context["theme_navigation"]["previous"]["url"], self._detail_url(self.first_prompt))
         self.assertContains(end, "prompt-nav__link--theme", count=2)
         self.assertNotIn("next", start.context["theme_navigation"])
         middle = self.client.get(self._detail_url(self.middle_prompt))

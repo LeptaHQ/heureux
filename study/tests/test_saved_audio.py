@@ -8,6 +8,7 @@ from django.urls import reverse
 
 from study.catalogue import registry as catalogue
 from study.expression.ee.audio import narration_group, narration_text, response_sources
+from study.expression.ee.adoption import adopt_ee2_defaults, preview_ee2_adoption
 from study.expression.ee.responses import model_version_keys, writing_model_versions
 from study.expression.eo.tache_3.audio import (
     generate_narration, narration_presentation, narration_source, narration_spec,
@@ -484,6 +485,92 @@ class SavedWritingAudioTests(TestCase):
         for take in (old, full):
             url = reverse("study:ee2_audio", args=[self.sujet.pk, take.group.rsplit("/", 1)[-1], take.fingerprint])
             self.assertEqual(self.client.get(url).content, AUDIO)
+        provider.assert_not_called()
+
+    @patch("study.audio.french.synthesize")
+    def test_adopting_a_model_reuses_private_takes_without_changing_original_downloads(self, provider):
+        for kind in ("personal", "edited"):
+            with self.subTest(kind=kind):
+                sujet = factories.make_writing_sujet(self.task)
+                body = "Voici la réponse désormais publiée."
+                original_models = sujet.model_versions
+                if kind == "personal":
+                    answer = PersonalWritingResponse.objects.create(user=self.user, sujet=sujet, body=body)
+                    source = response_sources(sujet, sujet, [], answer, self.user.pk)["personal"]
+                else:
+                    old_key = model_version_keys(original_models)[0]
+                    answer = WritingResponseOverride.objects.create(
+                        user=self.user, sujet=sujet, body=body, version_key=old_key,
+                    )
+                    cards = writing_model_versions(sujet, {old_key: answer})
+                    source = response_sources(sujet, sujet, cards, None, self.user.pk)["model-1"]
+                spec = text_narration_spec(source.group, source.text, self.user.pk, voice_id="SavedVoice")
+                EO3Narration.objects.create(
+                    pk=spec.fingerprint, group=spec.group, voice_id=spec.voice_id,
+                    model_id=spec.model_id, audio=AUDIO, timing=TIMING,
+                )
+                FrenchNarration.objects.create(
+                    pk=spec.fingerprint, target_group=spec.group, text=spec.text, owner=self.user,
+                    voice_id=spec.voice_id, model_id=spec.model_id, status="ready",
+                )
+                old_url = reverse("study:ee2_audio", args=[
+                    sujet.pk, source.group.rsplit("/", 1)[-1], spec.fingerprint,
+                ])
+                original_recording = EO3Narration.objects.values().get(pk=spec.fingerprint)
+                original_journal = FrenchNarration.objects.values().get(pk=spec.fingerprint)
+                sujet.versions = [{"body": body, "origin": "practice"}]
+                sujet.save(update_fields=["versions"])
+                if kind == "edited":
+                    answer.version_key = model_version_keys(sujet.model_versions)[0]
+                    answer.save(update_fields=["version_key"])
+
+                preview = preview_ee2_adoption(self.user)
+                self.assertEqual(preview["recordings"], 1)
+                adopt_ee2_defaults(self.user, preview["snapshot"])
+                self.assertEqual(EO3Narration.objects.values().get(pk=spec.fingerprint), original_recording)
+                self.assertEqual(FrenchNarration.objects.values().get(pk=spec.fingerprint), original_journal)
+                self.assertEqual(self.client.get(old_url).content, AUDIO)
+                self.assertNotContains(self.detail(sujet), "Version personnelle")
+
+                self.client.force_login(self.other)
+                page = self.detail(sujet)
+                player = page.context["primary_version_card"]["audio"]
+                self.assertTrue(player["ready"])
+                self.assertFalse(player["private"])
+                self.assertFalse(player["stale"])
+                self.assertEqual(self.client.get(player["url"]).content, AUDIO)
+                self.assertEqual(EO3Narration.objects.get(
+                    pk=player["url"].rstrip("/").rsplit("/", 1)[-1],
+                ).timing, TIMING)
+                self.assertEqual(self.playlist(sujet)["tracks"][0]["audio_url"], player["url"])
+                self.assertEqual(self.client.get(old_url).status_code, 404)
+                self.client.force_login(self.user)
+        self.assertFalse(FrenchNarrationBudget.objects.exists())
+        provider.assert_not_called()
+
+    @patch("study.audio.french.synthesize")
+    def test_adoption_does_not_publish_another_users_or_an_earlier_answers_recording(self, provider):
+        body = self.sujet.model_versions[0]["body"]
+        PersonalWritingResponse.objects.create(user=self.user, sujet=self.sujet, body=body)
+        for owner, text in ((self.other, body), (self.user, "Une ancienne réponse privée.")):
+            personal = PersonalWritingResponse(user=owner, sujet=self.sujet, body=text)
+            source = response_sources(self.sujet, self.sujet, [], personal, owner.pk)["personal"]
+            spec = text_narration_spec(source.group, source.text, owner.pk)
+            EO3Narration.objects.create(
+                pk=spec.fingerprint, group=spec.group, voice_id=spec.voice_id,
+                model_id=spec.model_id, audio=AUDIO, timing=TIMING,
+            )
+            FrenchNarration.objects.create(
+                pk=spec.fingerprint, target_group=spec.group, text=spec.text, owner=owner,
+                voice_id=spec.voice_id, model_id=spec.model_id, status="ready",
+            )
+        before = list(EO3Narration.objects.order_by("pk").values())
+        preview = preview_ee2_adoption(self.user)
+        self.assertEqual(preview["recordings"], 0)
+        adopt_ee2_defaults(self.user, preview["snapshot"])
+        self.assertEqual(list(EO3Narration.objects.order_by("pk").values()), before)
+        self.assertFalse(FrenchNarration.objects.filter(owner__isnull=True).exists())
+        self.assertFalse(self.detail(self.sujet).context["primary_version_card"]["audio"]["ready"])
         provider.assert_not_called()
 
 

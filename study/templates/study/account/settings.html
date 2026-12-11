@@ -85,6 +85,7 @@
       {% if ee2_defaults_error %}<p class="settings-warning" role="status">{{ ee2_defaults_error }}</p>{% endif %}
       {% if ee2_defaults_preview %}
         <p>{{ ee2_defaults_preview.answers }} réponse{{ ee2_defaults_preview.answers|pluralize }} identique{{ ee2_defaults_preview.answers|pluralize }} et {{ ee2_defaults_preview.hidden }} version{{ ee2_defaults_preview.hidden|pluralize }} masquée{{ ee2_defaults_preview.hidden|pluralize }}.</p>
+        {% if ee2_defaults_preview.recordings %}<p>{{ ee2_defaults_preview.recordings }} enregistrement{{ ee2_defaults_preview.recordings|pluralize }} identique{{ ee2_defaults_preview.recordings|pluralize }} au modèle sera partagé avec les autres utilisateurs, sans nouvelle génération. Vos téléchargements existants restent disponibles.</p>{% endif %}
         <form method="post" action="{% url 'study:settings' %}" class="settings-form">
           {% csrf_token %}
           <input type="hidden" name="action" value="adopt_ee2_defaults">

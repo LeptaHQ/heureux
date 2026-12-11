@@ -6,13 +6,16 @@ import re
 from html import unescape
 
 from django.conf import settings
+from django.db.models import Q
 from django.urls import reverse
 from django.utils.html import strip_tags
 
 from study.audio.french import EE2_NARRATION_PREFIX, normalize_text
 from study.expression.eo.tache_3.audio import (
-    NarrationError, NarrationSource, on_demand_enabled, saved_narrations, text_narration_spec,
+    NarrationError, NarrationSource, narration_fingerprint, on_demand_enabled,
+    saved_narrations, text_narration_spec,
 )
+from study.models import EO3Narration, FrenchNarration
 from study.templatetags.study_markdown import render_markdown_prose
 
 
@@ -61,6 +64,83 @@ def _audio_args(source, fingerprint):
 
 def recording_url(source, fingerprint):
     return reverse("study:ee2_audio", args=_audio_args(source, fingerprint))
+
+
+def model_audio_publications(user, sujets, adopted_ids, *, lock=False):
+    """Find only this learner's exact takes of the models being adopted."""
+    from study.catalogue.loader import ee_writing_canonical_slug_by_slug
+    from study.expression.ee.responses import writing_model_versions
+
+    canonical_slugs = ee_writing_canonical_slug_by_slug(2)
+    by_slug = {sujet.slug: sujet for sujet in sujets}
+    sources = {}
+    for sujet in sujets:
+        canonical = by_slug.get(canonical_slugs.get(sujet.slug, sujet.slug))
+        if canonical is None or canonical.pk not in adopted_ids or not sujet.is_active:
+            continue
+        cards = writing_model_versions(canonical, {})[:1]
+        for source in response_sources(sujet, canonical, cards, None, None).values():
+            sujet_id = _audio_args(source, "")[0]
+            sources[(sujet_id, source.text)] = source
+    if not sources:
+        return []
+    groups = Q()
+    for sujet_id in {sujet_id for sujet_id, _ in sources}:
+        groups |= Q(target_group__startswith=f"{EE2_NARRATION_PREFIX}{sujet_id}/")
+    journals = FrenchNarration.objects.filter(
+        groups, owner=user, status__in=("ready", "superseded"),
+    ).defer("audio").order_by("pk")
+    if lock:
+        journals = journals.select_for_update(of=("self",))
+    publications = []
+    for journal in journals:
+        sujet_id, track = journal.target_group.removeprefix(EE2_NARRATION_PREFIX).split("/", 1)
+        source = sources.get((sujet_id, journal.text))
+        if source is None or not private_track(track):
+            continue
+        expected = narration_fingerprint(
+            journal.target_group, journal.text, user.pk, journal.voice_id, journal.model_id,
+        )
+        if journal.pk == expected and EO3Narration.objects.filter(
+            pk=journal.pk, group=journal.target_group,
+            voice_id=journal.voice_id, model_id=journal.model_id,
+        ).exclude(audio=b"").exists():
+            publications.append((journal.pk, source))
+    return publications
+
+
+def publish_model_audio(user, publications):
+    """Copy verified takes to shared identities; preserve original download URLs."""
+    for fingerprint, source in publications:
+        journal = FrenchNarration.objects.get(pk=fingerprint, owner=user)
+        recording = EO3Narration.objects.get(pk=fingerprint)
+        shared_key = narration_fingerprint(
+            source.group, source.text, None, recording.voice_id, recording.model_id,
+        )
+        shared, _ = EO3Narration.objects.get_or_create(
+            pk=shared_key,
+            defaults={
+                "group": source.group, "voice_id": recording.voice_id,
+                "model_id": recording.model_id, "audio": recording.audio,
+                "timing": recording.timing, "created_at": recording.created_at,
+            },
+        )
+        public, _ = FrenchNarration.objects.get_or_create(
+            pk=shared_key,
+            defaults={
+                "target_group": source.group, "text": source.text,
+                "voice_id": recording.voice_id, "model_id": recording.model_id,
+                "owner": None, "requested_by": user, "status": "ready",
+                "created_at": journal.created_at,
+            },
+        )
+        if (
+            shared.group != source.group or not shared.audio
+            or public.owner_id is not None or public.text != source.text
+            or public.target_group != source.group or public.status not in ("ready", "superseded")
+            or (public.voice_id, public.model_id) != (shared.voice_id, shared.model_id)
+        ):
+            raise NarrationError("The shared recording conflicts with an existing take.")
 
 
 def response_players(sources, *, voice_id=None):

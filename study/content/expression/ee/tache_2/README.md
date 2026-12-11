@@ -8,7 +8,7 @@ La tâche est active dans `sections.json`. Son parcours conserve les 138 publica
 les classe par thème et relie les republications à 70 exercices canoniques :
 
 - `responses/<theme>.json` contient **70 réponses modèles**, une par sujet
-  canonique. Les 49 versions
+  canonique. Les 55 versions
   `origin: practice` reprennent mot pour mot des réponses principales
   enregistrées dans Heureux.
   Les autres modèles restent à **120 à 150 mots**. Les versions

@@ -13,8 +13,10 @@ from django.views.decorators.debug import sensitive_variables
 
 from study.accounts.services import acquire_study_data_lock
 from study.expression.ee.annotations import _anchor_values, rendered_writing_body
+from study.expression.ee.audio import model_audio_publications, publish_model_audio
 from study.expression.ee.responses import model_version_keys
 from study.expression.eo.annotations import current_anchor
+from study.expression.eo.tache_3.audio import NarrationError
 from study.learning.practice import lock_course_user
 from study.models import (
     Annotation, AnnotationKind, PersonalWritingResponse, WritingResponseOverride,
@@ -39,6 +41,7 @@ class _Plan:
     personal: list
     overrides: list
     moves: list
+    recordings: list
     inventory: str
     revision: str
 
@@ -49,7 +52,7 @@ class _Plan:
 @sensitive_variables()
 def _plan(user, *, lock=False):
     sujets = WritingSujet.objects.filter(task__part__slug="ee", task__slug="tache-2").only(
-        "pk", "task_id", "slug", "is_active", "versions",
+        "pk", "task_id", "slug", "prompt", "is_active", "versions",
     ).order_by("pk")
     if lock:
         sujets = sujets.select_for_update(of=("self",), no_key=True)
@@ -127,10 +130,14 @@ def _plan(user, *, lock=False):
             key=lambda row: (row["sujet"], row["version_key"]),
         ),
     })
+    recordings = model_audio_publications(
+        user, sujets.values(), {row.sujet_id for row in personal + overrides}, lock=lock,
+    )
     revision = _fingerprint([
         keys, [row.pk for row in personal], [row.pk for row in overrides], markers,
+        [(fingerprint, source.group, source.text) for fingerprint, source in recordings],
     ])
-    return _Plan(personal, overrides, moves, inventory, revision)
+    return _Plan(personal, overrides, moves, recordings, inventory, revision)
 
 
 def preview_ee2_adoption(user):
@@ -141,6 +148,7 @@ def preview_ee2_adoption(user):
     return {
         "answers": len(plan.personal) + len(plan.overrides) - hidden,
         "hidden": hidden,
+        "recordings": len(plan.recordings),
         "snapshot": signing.dumps(plan.approval(user), salt=_SIGNING_SALT),
     }
 
@@ -168,6 +176,7 @@ def adopt_ee2_defaults(user, snapshot):
             )
             if moved != len(plan.moves):
                 raise AdoptionUnavailable
+            publish_model_audio(user, plan.recordings)
             WritingSujetAdoptedActivity.objects.bulk_create([
                 WritingSujetAdoptedActivity(
                     user=user, sujet_id=row.sujet_id,
@@ -183,6 +192,6 @@ def adopt_ee2_defaults(user, snapshot):
             ])
             PersonalWritingResponse.objects.filter(user=user, pk__in=[row.pk for row in plan.personal]).delete()
             WritingResponseOverride.objects.filter(user=user, pk__in=[row.pk for row in plan.overrides]).delete()
-    except (signing.BadSignature, IntegrityError) as error:
+    except (signing.BadSignature, IntegrityError, NarrationError) as error:
         # A conflicting highlight must never be merged or discarded.
         raise AdoptionUnavailable from error

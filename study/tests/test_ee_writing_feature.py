@@ -160,7 +160,7 @@ class EeWritingContentTests(SimpleTestCase):
                 tache: sum(item[0] == tache for item in responses)
                 for tache in (2, 3)
             },
-            {2: 5, 3: 10},
+            {2: 3, 3: 10},
         )
         for tache, content_key, body in responses:
             with self.subTest(tache=tache, content_key=content_key):
@@ -268,7 +268,7 @@ class EeWritingContentTests(SimpleTestCase):
                         self.assertTrue(minimum <= len(version.body.split()) <= maximum)
                 if tache == 2:
                     self.assertEqual(len(versions), canonical_count)
-                    self.assertEqual(sum(v.origin == "practice" for v in versions), 49)
+                    self.assertEqual(sum(v.origin == "practice" for v in versions), 55)
                 else:
                     self.assertEqual(len(versions), 63)
                     self.assertTrue(all(

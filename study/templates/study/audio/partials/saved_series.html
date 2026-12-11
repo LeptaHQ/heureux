@@ -9,17 +9,8 @@
   <div class="eo3-cached-reader__controls">
     <div>
       <span class="eo3-cached-reader__time" data-eo3-series-time>0:00 / –:––</span>
-      <select class="eo3-cached-reader__speed" data-eo3-series-speed aria-label="Vitesse de lecture continue" title="Vitesse de lecture">
-        <option value="0.5">0,5×</option>
-        <option value="0.6">0,6×</option>
-        <option value="0.75">0,75×</option>
-        <option value="0.85" selected>0,85×</option>
-        <option value="1">1×</option>
-        <option value="1.25">1,25×</option>
-        <option value="1.5">1,5×</option>
-        <option value="1.75">1,75×</option>
-        <option value="2">2×</option>
-      </select>
+      <input type="hidden" data-eo3-series-speed value="0.85">
+      {% include "study/audio/partials/speed_menu.html" %}
     </div>
     <div>
       <button class="icon-button eo3-cached-reader__repeat" type="button" data-eo3-series-repeat aria-pressed="false" aria-label="Lire chaque audio deux fois" title="Lire chaque audio deux fois">

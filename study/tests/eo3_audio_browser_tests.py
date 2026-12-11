@@ -107,9 +107,10 @@ class EO3AudioBrowserTests(StaticLiveServerTestCase):
         self.context.close()
 
     def set_speed(self, value):
-        self.page.locator("[data-eo3-speed-toggle]").click()
-        self.page.locator(f'[data-eo3-speed="{value}"]').click()
-        expect(self.page.locator("[data-eo3-speed-toggle]")).to_have_attribute("aria-expanded", "false")
+        player = self.page.locator("[data-eo3-player]")
+        player.locator("[data-eo3-speed-toggle]").click()
+        player.locator(f'[data-eo3-speed="{value}"]').click()
+        expect(player.locator("[data-eo3-speed-toggle]")).to_have_attribute("aria-expanded", "false")
 
     def play(self):
         self.page.evaluate("""() => {
@@ -298,6 +299,28 @@ class EO3AudioBrowserTests(StaticLiveServerTestCase):
         self.page.set_viewport_size({"width": 390, "height": 844})
         self.assertFalse(self.errors, self.errors)
 
+    def test_subject_navigation_pauses_old_audio_before_leaving_the_page(self):
+        start = self.live_server_url + prompt_detail_url(self.prompt)
+        for selector in ("[data-eo3-nav]", ".prompt-nav__link--next"):
+            with self.subTest(navigation=selector):
+                self.page.goto(start)
+                self.page.locator("[data-eo3-toggle]").first.click()
+                audio = self.page.locator("[data-eo3-audio]")
+                self.page.wait_for_function("() => document.querySelector('[data-eo3-audio]').currentTime > 0")
+                audio.evaluate("""audio => window.addEventListener("beforeunload", () => {
+                    sessionStorage.setItem("test:departing-audio-paused", String(audio.paused));
+                }, {once: true})""")
+                nav = self.page.locator(selector).first
+                destination = nav.get_attribute("href")
+                if destination.startswith("/"):
+                    destination = self.live_server_url + destination
+                nav.click()
+                self.page.wait_for_url(destination)
+                self.assertEqual(self.page.evaluate(
+                    "sessionStorage.getItem('test:departing-audio-paused')"
+                ), "true")
+        self.assertFalse(self.errors, self.errors)
+
     def test_next_and_previous_navigate_and_continue_reading_with_same_settings(self):
         for model in catalogue.tache_three_models().values():
             spec = narration_spec(model)
@@ -307,13 +330,17 @@ class EO3AudioBrowserTests(StaticLiveServerTestCase):
             })
         start = self.live_server_url + prompt_detail_url(self.prompt)
         self.page.goto(start)
+        first_subject = self.page.locator("[data-subject-select] option").first.get_attribute("value")
+        start = self.live_server_url + first_subject
+        self.page.goto(start)
         expect(self.page.get_by_role("link", name="Sujet précédent et lecture")).to_have_count(0)
+        speed = self.page.locator("[data-eo3-player] [data-eo3-speed-toggle]")
         self.set_speed("1.25")
         self.page.get_by_role("button", name="Répéter en boucle").click()
         self.page.get_by_role("link", name="Sujet suivant et lecture").click()
         self.page.wait_for_url(lambda url: url != start)
         audio = self.page.locator("[data-eo3-audio]")
-        expect(self.page.locator("[data-eo3-speed-toggle]")).to_have_text("1,25×")
+        expect(speed).to_have_text("1,25×")
         expect(self.page.get_by_role("button", name="Répéter en boucle")).to_have_attribute("aria-pressed", "true")
         self.assertEqual(audio.evaluate("audio => audio.playbackRate"), 1.25)
         self.page.wait_for_function("""() => {
@@ -323,9 +350,9 @@ class EO3AudioBrowserTests(StaticLiveServerTestCase):
         }""")
         self.page.get_by_role("link", name="Sujet précédent et lecture").click()
         self.page.wait_for_url(start)
-        expect(self.page.locator("[data-eo3-speed-toggle]")).to_have_text("1,25×")
+        expect(speed).to_have_text("1,25×")
         self.page.reload()
-        expect(self.page.locator("[data-eo3-speed-toggle]")).to_have_text("0,85×")
+        expect(speed).to_have_text("0,85×")
         self.assertTrue(self.page.locator("[data-eo3-audio]").evaluate("audio => audio.paused"))
         self.assertFalse(self.errors, self.errors)
 

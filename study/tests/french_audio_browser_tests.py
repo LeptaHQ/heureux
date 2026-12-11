@@ -1131,7 +1131,9 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.page.on("request", lambda r: requests.append((r.method, r.url)))
         toggle = self.page.locator("[data-eo3-series-toggle]")
         toggle.click()
-        self.page.locator("[data-eo3-series-speed]").select_option("2")
+        series = self.page.locator("[data-eo3-series-panel]")
+        series.locator("[data-eo3-speed-toggle]").click()
+        series.locator('[data-eo3-speed="2"]').click()
         repeat = self.page.locator("[data-eo3-series-repeat]")
         repeat.click()
         expect(repeat).to_have_attribute("aria-pressed", "true")
@@ -1162,6 +1164,47 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.assertFalse(FrenchNarrationBudget.objects.exists())
         provider.assert_not_called()
 
+    def test_cached_series_speed_grid_fits_a_narrow_page_and_preserves_paused_audio(self):
+        prompts, specs = self.cached_theme(ready=(0,))
+        self.cached_audio(specs[0], 10)
+        self.page.set_viewport_size({"width": 320, "height": 740})
+        self.page.goto(self.live_server_url + prompt_detail_url(prompts[0]))
+        self.page.locator("[data-eo3-series-toggle]").click()
+        series = self.page.locator("[data-eo3-series-panel]")
+        self.page.wait_for_function("""() => {
+            const audio = document.querySelector('[data-eo3-series-audio]');
+            return audio.currentSrc.includes('/audio/') && audio.currentTime > 0.2;
+        }""")
+        series.locator("[data-eo3-series-pause]").click()
+        audio = series.locator("[data-eo3-series-audio]")
+        position = audio.evaluate("a => a.currentTime")
+        toggle = series.locator("[data-eo3-speed-toggle]")
+        toggle.click()
+        menu = series.get_by_role("menu")
+        expect(menu).to_be_in_viewport(ratio=0.99)
+        self.assertEqual(menu.evaluate(
+            "m => getComputedStyle(m).gridTemplateColumns.split(' ').length"
+        ), 3)
+        expect(menu.get_by_role("menuitemradio")).to_have_count(9)
+        self.assertTrue(menu.evaluate("""menu => {
+            const bounds = menu.getBoundingClientRect();
+            return [...menu.querySelectorAll("button")].every(button => {
+                const box = button.getBoundingClientRect();
+                return box.left >= bounds.left && box.right <= bounds.right &&
+                    box.top >= bounds.top && box.bottom <= bounds.bottom;
+            });
+        }"""))
+        menu.get_by_role("menuitemradio", name="1×", exact=True).click()
+        expect(toggle).to_have_text("1×")
+        toggle.click()
+        expect(menu.get_by_role("menuitemradio", name="1×", exact=True)).to_have_attribute("aria-checked", "true")
+        self.page.keyboard.press("Escape")
+        expect(menu).to_be_hidden()
+        expect(toggle).to_be_focused()
+        self.assertEqual(audio.evaluate("a => a.playbackRate"), 1)
+        self.assertTrue(audio.evaluate("a => a.paused"))
+        self.assertAlmostEqual(audio.evaluate("a => a.currentTime"), position, delta=0.05)
+
     def test_cached_series_speed_while_paused_repeat_toggle_next_and_restart(self):
         prompts, specs = self.cached_theme(ready=(0, 1, 2))
         self.cached_audio(specs[0], 3)
@@ -1169,7 +1212,14 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         toggle = self.page.locator("[data-eo3-series-toggle]")
         toggle.click()
         speed = self.page.locator("[data-eo3-series-speed]")
-        speed.select_option("2")
+        series = self.page.locator("[data-eo3-series-panel]")
+        rate_menu = series.locator("[role=menu]")
+        rate_toggle = series.locator("[data-eo3-speed-toggle]")
+        rate_toggle.click()
+        expect(rate_menu.get_by_role("menuitemradio")).to_have_count(9)
+        series.locator('[data-eo3-speed="2"]').click()
+        expect(rate_toggle).to_have_text("2×")
+        expect(rate_menu).to_be_hidden()
         repeat = self.page.locator("[data-eo3-series-repeat]")
         repeat.click()
         state = self.page.locator("[data-eo3-series-state]")
@@ -1178,7 +1228,12 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         pause.click()
         audio = self.page.locator("[data-eo3-series-audio]")
         position = audio.evaluate("a => a.currentTime")
-        speed.select_option("1.25")
+        rate_toggle.click()
+        expect(series.locator('[data-eo3-speed="2"]')).to_have_attribute("aria-checked", "true")
+        self.page.keyboard.press("Escape")
+        expect(rate_toggle).to_be_focused()
+        rate_toggle.click()
+        series.locator('[data-eo3-speed="1.25"]').click()
         self.assertEqual(audio.evaluate("a => a.playbackRate"), 1.25)
         self.assertTrue(audio.evaluate("a => a.paused"))
         self.assertAlmostEqual(audio.evaluate("a => a.currentTime"), position, delta=0.05)

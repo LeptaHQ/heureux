@@ -7940,18 +7940,9 @@ a.qrow:focus-visible {
 .eo3-cached-reader__controls button { width: 32px; height: 32px; }
 .eo3-cached-reader__controls svg { width: 14px; height: 14px; }
 .eo3-cached-reader__time { font-size: 0.74rem; font-variant-numeric: tabular-nums; color: var(--text-soft); white-space: nowrap; }
-.eo3-cached-reader__speed {
-  width: auto;
-  height: 32px;
-  padding: 0 0.3rem;
-  border: 1px solid var(--border);
-  border-radius: 1rem;
-  background: var(--surface);
-  color: var(--primary);
-  font: inherit;
-  font-size: 0.74rem;
-  cursor: pointer;
-}
+.eo3-cached-reader .eo3-speed { position: relative; }
+.eo3-cached-reader .eo3-speed__menu { left: 0; right: auto; max-width: calc(100vw - 2rem); }
+.eo3-cached-reader__controls .eo3-speed button { width: auto; }
 .eo3-cached-reader__repeat { position: relative; }
 .eo3-cached-reader__repeat[aria-pressed="true"] {
   background: var(--primary);

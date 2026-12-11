@@ -357,9 +357,16 @@
     var rate = Number(option.dataset.eo3Speed);
     if ([0.5, 0.6, 0.75, 0.85, 1, 1.25, 1.5, 1.75, 2].indexOf(rate) === -1) return;
     var player = option.closest("[data-eo3-player]");
-    var audio = player.querySelector(selector);
-    audio.defaultPlaybackRate = rate;
-    audio.playbackRate = rate;
+    var series = option.closest("[data-eo3-series-panel]");
+    if (series) {
+      var speed = series.querySelector("[data-eo3-series-speed]");
+      speed.value = String(rate);
+      speed.dispatchEvent(new Event("change", { bubbles: true }));
+    } else if (player) {
+      var audio = player.querySelector(selector);
+      audio.defaultPlaybackRate = rate;
+      audio.playbackRate = rate;
+    } else return;
     list.querySelectorAll("[data-eo3-speed]").forEach(function (item) {
       item.setAttribute("aria-checked", String(item === option));
     });
@@ -368,7 +375,7 @@
     list.hidden = true;
     trigger.setAttribute("aria-expanded", "false");
     trigger.focus();
-    announce(player, "Vitesse de lecture : " + option.textContent + ".");
+    if (player) announce(player, "Vitesse de lecture : " + option.textContent + ".");
   });
 
   document.addEventListener("click", function (event) {
@@ -449,6 +456,20 @@
 
   document.addEventListener("heureux:speech-start", function (event) {
     if (!event.detail || event.detail.source !== "eo3-narration") stop();
+  });
+  function stopForNavigation() {
+    document.dispatchEvent(new CustomEvent("heureux:speech-start", {
+      detail: { source: "subject-navigation" }
+    }));
+  }
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest("[data-eo3-nav], .prompt-nav__link");
+    if (!link || event.button !== 0 || event.metaKey || event.ctrlKey ||
+        event.shiftKey || event.altKey || (link.target && link.target !== "_self")) return;
+    stopForNavigation();
+  });
+  document.addEventListener("change", function (event) {
+    if (event.target.matches("[data-subject-select]")) stopForNavigation();
   });
   document.addEventListener("heureux:audio-prepared", function () {
     initialize(document);

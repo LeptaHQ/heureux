@@ -6,13 +6,14 @@
   if (!panel || !speech) return;
   var status = panel.querySelector("[data-narrator-status]");
   var toggle = panel.querySelector("[data-narrator-toggle]");
-  var speed = panel.querySelector("[data-narrator-speed]");
+  var speed = panel.querySelector("[data-eo3-speed-toggle]");
+  var speedMenu = panel.querySelector("[role=menu]");
   var privacy = panel.querySelector("[data-narrator-privacy]");
   var viewport = window.visualViewport;
   var viewportFrame = 0;
   var current = null;
   var rate = 0.85;
-  var rates = [0.75, 0.85, 1, 1.25, 1.5, 1.75, 2];
+  var rates = [0.5, 0.6, 0.75, 0.85, 1, 1.25, 1.5, 1.75, 2];
 
   function fitViewport() {
     // Pinch zoom changes the visible bounds without resizing the layout viewport.
@@ -61,8 +62,11 @@
   function state(value) {
     if (!current) return;
     current.state = value;
-    toggle.textContent = value === "playing" ? "Pause" :
+    var label = value === "playing" ? "Pause" :
       (value === "error" ? "Réessayer" : "Lecture");
+    toggle.setAttribute("aria-label", label);
+    toggle.title = label;
+    toggle.setAttribute("aria-pressed", String(value === "playing"));
     toggle.disabled = value === "loading";
     if (current.options.onstate) current.options.onstate(value);
   }
@@ -83,7 +87,11 @@
       speech.synthesis.resume();
     }
     if (previous && previous.options.onstop) previous.options.onstop();
-    if (hide) panel.hidden = true;
+    if (hide) {
+      speedMenu.hidden = true;
+      speed.setAttribute("aria-expanded", "false");
+      panel.hidden = true;
+    }
   }
 
   function failed(text) {
@@ -135,8 +143,7 @@
       return;
     }
     state("playing");
-    message("Voix du navigateur ou de l’appareil" + (item.voice ? " · " + item.voice.name : "") +
-      (item.private ? " · texte privé non transmis pour la lecture." : ""));
+    message("Voix du navigateur ou de l’appareil" + (item.voice ? " · " + item.voice.name : ""));
     speakNext();
   }
 
@@ -175,7 +182,12 @@
     value = Number(value);
     if (rates.indexOf(value) === -1) return;
     rate = value;
-    speed.value = String(value);
+    var label = String(value).replace(".", ",") + "×";
+    speed.textContent = label;
+    speed.setAttribute("aria-label", "Vitesse de lecture : " + label);
+    speedMenu.querySelectorAll("[data-eo3-speed]").forEach(function (option) {
+      option.setAttribute("aria-checked", String(Number(option.dataset.eo3Speed) === value));
+    });
     document.dispatchEvent(new CustomEvent("heureux:narration-rate", { detail: { rate: value } }));
     if (current && current.state === "playing") {
       current.utteranceId += 1;
@@ -238,7 +250,6 @@
   });
   panel.querySelector("[data-narrator-restart]").addEventListener("click", device);
   panel.querySelector("[data-narrator-close]").addEventListener("click", function () { stop(true); });
-  speed.addEventListener("change", function () { setRate(speed.value); });
   if (viewport) {
     viewport.addEventListener("resize", queueViewportFit);
     viewport.addEventListener("scroll", queueViewportFit, { passive: true });

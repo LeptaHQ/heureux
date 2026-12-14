@@ -260,6 +260,11 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
             "[data-narrator-natural], [data-narrator-request], [data-narrator-consent]",
         ).count(), 0)
 
+    def set_narrator_speed(self, value):
+        narrator = self.page.locator("[data-narrator]")
+        narrator.locator("[data-eo3-speed-toggle]").click()
+        narrator.locator(f'[data-eo3-speed="{value}"]').click()
+
     def select(self, selector, text):
         self.page.locator(selector).evaluate("""(node, text) => {
           const walker = document.createTreeWalker(node, NodeFilter.SHOW_TEXT);
@@ -286,7 +291,7 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
             before = self.page.evaluate("__spoken.length")
             self.page.locator("[data-narrator-toggle]").click()
             expect(self.page.locator("[data-narrator-status]")).to_have_text("Lecture en pause.")
-            self.page.locator("[data-narrator-speed]").select_option("2")
+            self.set_narrator_speed("2")
             self.page.locator("[data-narrator-toggle]").click()
             self.assertEqual(self.page.evaluate("__spoken.at(-1).rate"), 2)
             self.assertEqual(self.page.evaluate("__spoken.length"), before + 1)
@@ -297,6 +302,64 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
             self.assertTrue(self.page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
             # A new page starts at the requested slow default, not synthesis slowdown.
 
+    def test_narrator_uses_compact_icon_controls_and_the_shared_speed_grid(self):
+        self.private_presentation()
+        self.page.get_by_role("button", name="Lire ma présentation en français").click()
+        narrator = self.page.locator("[data-narrator]")
+        toggle = narrator.locator("[data-narrator-toggle]")
+        speed = narrator.locator("[data-eo3-speed-toggle]")
+        menu = narrator.get_by_role("menu")
+        expect(narrator.locator("select")).to_have_count(0)
+        expect(toggle).to_have_accessible_name("Pause")
+        expect(toggle).to_have_attribute("aria-pressed", "true")
+        expect(narrator.locator("[data-narrator-pause-icon]")).to_be_visible()
+        toggle.click()
+        expect(toggle).to_have_accessible_name("Lecture")
+        expect(narrator.locator("[data-narrator-play-icon]")).to_be_visible()
+        for value in ("0.5", "0.6", "0.75", "0.85", "1", "1.25", "1.5", "1.75", "2"):
+            self.set_narrator_speed(value)
+            expect(narrator.locator(f'[data-eo3-speed="{value}"]')).to_have_attribute("aria-checked", "true")
+            expect(speed).to_be_focused()
+            expect(menu).to_be_hidden()
+        toggle.click()
+        self.assertEqual(self.page.evaluate("__spoken.at(-1).rate"), 2)
+
+        for theme in ("light", "dark"):
+            self.page.evaluate("theme => document.documentElement.dataset.theme = theme", theme)
+            for width in (320, 390, 1280):
+                with self.subTest(theme=theme, width=width):
+                    self.page.set_viewport_size({"width": width, "height": 844})
+                    speed.focus()
+                    speed.press("Enter")
+                    expect(menu).to_be_visible()
+                    expect(menu.get_by_role("menuitemradio")).to_have_count(9)
+                    expect(narrator.locator('[data-eo3-speed="2"]')).to_be_focused()
+                    self.assertTrue(narrator.evaluate("""panel => {
+                      const box = panel.getBoundingClientRect();
+                      const menu = panel.querySelector('[role=menu]');
+                      const list = menu.getBoundingClientRect();
+                      const buttons = [...panel.querySelectorAll('button')];
+                      return box.width <= 384 && box.height < 440 &&
+                        box.left >= 0 && box.right <= innerWidth &&
+                        panel.scrollWidth <= panel.clientWidth &&
+                        list.left >= box.left && list.right <= box.right &&
+                        getComputedStyle(menu).gridTemplateColumns.split(' ').length === 3 &&
+                        buttons.every(button => {
+                          const bounds = button.getBoundingClientRect();
+                          return bounds.width >= 44 && bounds.height >= 44;
+                        });
+                    }"""))
+                    self.page.keyboard.press("Escape")
+                    expect(menu).to_be_hidden()
+                    expect(speed).to_be_focused()
+                    speed.click()
+                    self.page.locator("h1").first.click()
+                    expect(menu).to_be_hidden()
+        self.assert_no_general_audio_requests()
+        narrator.locator("[data-narrator-close]").click()
+        expect(narrator).to_be_hidden()
+        self.assertGreater(self.page.evaluate("__speechCancels"), 0)
+
     def test_narrator_stays_in_view_during_reflow_and_pinch_zoom(self):
         self.page.set_viewport_size({"width": 1180, "height": 720})
         self.writing("tache-2")
@@ -305,6 +368,8 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.finish_native_reading()
         narrator = self.page.locator("[data-narrator]")
         close = narrator.get_by_role("button", name="Fermer et arrêter la lecture")
+        speed = narrator.locator("[data-eo3-speed-toggle]")
+        menu = narrator.get_by_role("menu")
         expect(narrator.get_by_role("status")).to_have_text("Lecture terminée.")
 
         def assert_fits_viewport():
@@ -322,11 +387,27 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
             self.assertLessEqual(geometry["horizontalOverflow"], 1, geometry)
             return geometry["margins"]
 
+        def assert_speed_grid_fits():
+            speed.focus()
+            speed.press("Enter")
+            expect(menu).to_be_visible()
+            assert_fits_viewport()
+            self.assertTrue(menu.evaluate("""menu => {
+              const panel = menu.closest('[data-narrator]').getBoundingClientRect();
+              return [...menu.querySelectorAll('button')].every(button => {
+                const box = button.getBoundingClientRect();
+                return box.left >= panel.left && box.right <= panel.right;
+              });
+            }"""))
+            self.page.keyboard.press("Escape")
+            expect(speed).to_be_focused()
+
         for width, height in ((1180, 720), (320, 280), (390, 844)):
             with self.subTest(width=width, height=height):
                 self.page.set_viewport_size({"width": width, "height": height})
                 self.page.evaluate("scrollTo(0, document.documentElement.scrollHeight)")
                 assert_fits_viewport()
+                assert_speed_grid_fits()
 
         if self.browser.browser_type.name == "chromium":
             unzoomed_margins = assert_fits_viewport()
@@ -334,6 +415,7 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
             client.send("Emulation.setPageScaleFactor", {"pageScaleFactor": 2})
             self.page.wait_for_function("visualViewport.scale === 2")
             assert_fits_viewport()
+            assert_speed_grid_fits()
             client.send("Input.synthesizeScrollGesture", {
                 "x": 150, "y": 120, "xDistance": -120, "yDistance": -80,
                 "preventFling": True, "gestureSourceType": "touch",
@@ -343,6 +425,8 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
             client.send("Emulation.setPageScaleFactor", {"pageScaleFactor": 4})
             self.page.wait_for_function("visualViewport.scale === 4")
             assert_fits_viewport()
+            assert_speed_grid_fits()
+            narrator.evaluate("panel => { panel.scrollTop = 0; }")
             close.click()
             expect(narrator).to_be_hidden()
             client.send("Emulation.setPageScaleFactor", {"pageScaleFactor": 1})
@@ -421,7 +505,7 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.assertEqual(self.page.evaluate("__spoken[0].text"), "présentation privée")
         self.assertFalse(any(self.resolve_path in url for url in self.requests))
         self.page.locator("[data-narrator-toggle]").click()
-        self.page.locator("[data-narrator-speed]").select_option("2")
+        self.set_narrator_speed("2")
         self.page.locator("[data-narrator-toggle]").click()
         self.assertEqual(self.page.evaluate("__spoken.at(-1).rate"), 2)
         self.assertEqual(self.page.evaluate("getSelection().toString()"), "présentation privée")
@@ -442,7 +526,12 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         dialogue.click()
         expect(self.page.locator("[data-narrator-status]")).to_have_text("Lecture en pause.")
         self.page.locator("[data-co-audio-rate]").select_option("2")
-        self.assertEqual(self.page.locator("[data-narrator-speed]").input_value(), "2")
+        expect(self.page.locator("[data-narrator] [data-eo3-speed-toggle]")).to_have_text("2×")
+        self.set_narrator_speed("0.5")
+        self.assertEqual(self.page.locator("[data-co-audio-rate]").input_value(), "0.5")
+        self.set_narrator_speed("0.6")
+        self.assertEqual(self.page.locator("[data-co-audio-rate]").input_value(), "0.6")
+        self.page.locator("[data-co-audio-rate]").select_option("2")
         dialogue.click()
         self.page.locator('[data-co-audio-target="question"]').click()
         self.assertEqual(self.page.evaluate("__spoken.at(-1).rate"), 2)

@@ -371,6 +371,8 @@
       var audio = player.querySelector(selector);
       audio.defaultPlaybackRate = rate;
       audio.playbackRate = rate;
+    } else if (option.closest("[data-narrator]") && window.HeureuxNarrator) {
+      window.HeureuxNarrator.setRate(rate);
     } else return;
     list.querySelectorAll("[data-eo3-speed]").forEach(function (item) {
       item.setAttribute("aria-checked", String(item === option));

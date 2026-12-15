@@ -89,7 +89,7 @@ from study.expression.ee.formulations.progress import (
     LANGUAGE_CONTENT_KEY_PREFIXES, formulation_progress,
 )
 from study.expression.ee.audio import response_players, response_sources
-from study.expression.ee.prompts import CORRECTED_EE2_AUDIO_PROMPTS, display_writing_prompt
+from study.expression.ee.prompts import display_writing_prompt
 from study.expression.overview import (
     expression_overview_summaries, writing_occurrence_progress,
 )
@@ -4175,9 +4175,6 @@ def writing_sujet_detail(request, part_slug, task_slug, sujet_id):
             reverse("study:ee2_audio_playlist", args=[sujet.pk]), request,
         )
     model_versions = [version["content"] for version in version_cards]
-    primary_audio = personal_audio if personal is not None else (
-        version_cards[0].get("audio") if version_cards else None
-    )
     response_copy_texts = {
         version["copy_key"]: version["content"]["body"]
         for version in version_cards
@@ -4263,10 +4260,6 @@ def writing_sujet_detail(request, part_slug, task_slug, sujet_id):
             "personal": personal,
             "personal_audio": personal_audio,
             "cached_playlist_url": cached_playlist_url,
-            "corrected_prompt_audio_missing": (
-                tache == 2 and sujet.slug in CORRECTED_EE2_AUDIO_PROMPTS
-                and not (primary_audio and primary_audio.get("ready"))
-            ),
             "has_personal": personal is not None,
             "has_response_edits": personal is not None or any(
                 item["content"].get("origin") == "personal" for item in version_cards

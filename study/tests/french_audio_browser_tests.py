@@ -987,6 +987,45 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
             return audio.currentTime > 0 || status.textContent === 'Touchez lecture pour écouter.';
         }""")
 
+    @patch("study.audio.french.synthesize")
+    def test_restored_writing_audio_plays_without_preparation_and_keeps_read_along(self, provider):
+        task = factories.make_task(factories.make_part("ee"), "tache-2")
+        sujet = factories.make_writing_sujet(
+            task, prompt="Analysez le sujet d'examen suivant : Racontez votre expérience.",
+            versions=("Mon récit.",),
+        )
+        timing = [
+            [
+                ["Analysez", 0, 80], ["le", 100, 180], ["sujet", 200, 280],
+                ["d'examen", 300, 380], ["suivant", 400, 480],
+                ["Racontez", 1000, 2200], ["votre", 2300, 2600], ["expérience", 2700, 3200],
+            ],
+            [["Mon", 3500, 3900], ["récit", 4000, 4800]],
+        ]
+        with patch("study.expression.ee.audio.display_writing_prompt", side_effect=lambda text: text):
+            original = saved_writing_take(sujet, timing=timing)
+        sujet.prompt = "Racontez votre expérience."
+        sujet.save(update_fields=["prompt"])
+        with patch("study.expression.ee.audio_cleanup.trim_recording", return_value=b"restored-audio"):
+            call_command("restore_writing_audio", stdout=StringIO())
+        restored = EO3Narration.objects.exclude(pk=original.fingerprint).get()
+        self.cached_audio(restored, 5)
+        self.page.goto(self.live_server_url + reverse(
+            "study:writing_sujet_detail", args=["ee", task.slug, sujet.pk],
+        ))
+        player = self.page.locator("#ee2-response-player")
+        expect(player.locator("audio")).to_have_attribute("src", re.compile(restored.pk))
+        expect(player.locator("[data-timed-download]")).to_have_attribute("href", re.compile(restored.pk))
+        player.locator("[data-eo3-toggle]").click()
+        expect(player.locator("[data-eo3-toggle]")).to_have_attribute("aria-pressed", "true")
+        self.page.wait_for_function("""() => {
+          const ranges = CSS.highlights.get('eo3-reading');
+          const range = ranges && [...ranges][0];
+          return range && range.toString() === 'Racontez';
+        }""")
+        expect(self.page.locator("[data-audio-pin-dialog]")).to_be_hidden()
+        provider.assert_not_called()
+
     @override_settings(FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=1_000_000, ON_VERCEL=False)
     @patch("study.audio.french.synthesize")
     def test_voice_preview_is_silenced_before_dismissal_and_can_play_again(self, provider):

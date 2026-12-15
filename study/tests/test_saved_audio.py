@@ -335,9 +335,6 @@ class SavedWritingAudioTests(TestCase):
         player = page.context["primary_version_card"]["audio"]
         self.assertFalse(player["ready"])
         self.assertNotContains(page, spec.fingerprint)
-        self.assertContains(page, "Consigne corrigée")
-        with self.settings(FRENCH_AUDIO_GENERATION_ENABLED=False):
-            self.assertContains(self.detail(self.sujet), "Consigne corrigée")
         self.assertEqual(self.playlist(self.sujet)["tracks"], [])
         original_url = reverse("study:ee2_audio", args=[
             self.sujet.pk, spec.group.rsplit("/", 1)[-1], spec.fingerprint,
@@ -355,7 +352,6 @@ class SavedWritingAudioTests(TestCase):
         self.assertEqual(prepared.text, f"{question}\n\n{narration_text(card['content']['body'])}")
         self.assertNotEqual(prepared.fingerprint, spec.fingerprint)
         self.assertIn(prepared.fingerprint, self.playlist(self.sujet)["tracks"][0]["audio_url"])
-        self.assertNotContains(self.detail(self.sujet), "Consigne corrigée")
         self.assertEqual(self.client.get(original_url).content, AUDIO)
         self.assertEqual(list(Annotation.objects.order_by("pk").values()), annotations)
         provider.assert_called_once_with(prepared, timing=True)

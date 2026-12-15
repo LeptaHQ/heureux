@@ -36,10 +36,6 @@
       {% endif %}
       {% include "study/expression/ee/partials/ee_subject_consigne.html" with title_id="ee-writing-subject-title" subject_text=prompt subject_source_id="ee-writing-subject-content" simulation_url=ee_simulation_url simulation_subject_id=sujet.pk timed=cached_playlist_url only %}
 
-      {% if corrected_prompt_audio_missing %}
-        <p class="muted" data-annotation-exclude>Consigne corrigée : les anciens fichiers audio sont conservés, mais ne sont plus lus ici. Préparer l’audio corrigé nécessite une confirmation du coût.</p>
-      {% endif %}
-
       {% if has_personal %}
         {% include "study/expression/ee/partials/writing_response_player.html" with main=True audio=personal_audio %}
       {% else %}

@@ -124,8 +124,7 @@ class SubjectNavigationTemplateTests(SimpleTestCase):
         self.assertEqual(len(parser.links), len(expected_urls))
         self.assertEqual({link["href"] for link in parser.links}, set(expected_urls))
         for link in parser.links:
-            self.assertEqual(link.get("target"), "_blank")
-            self.assertEqual(set(link.get("rel", "").split()), {"noopener", "noreferrer"})
+            self.assertNotIn("target", link)
 
     def test_detail_navigation_stays_in_the_current_tab(self):
         rendered = render_to_string(
@@ -256,7 +255,7 @@ class SubjectNavigationTemplateTests(SimpleTestCase):
             'aria-label="Formulation suivante : Deuxième formulation"', first,
         )
 
-    def test_subject_directories_keep_opening_items_in_new_tabs(self):
+    def test_writing_subject_directories_open_items_in_the_current_tab(self):
         progress = {"status": "new", "label": "À commencer", "completed": 0, "total": 2}
         for tache in (1, 2):
             with self.subTest(tache=tache):
@@ -296,7 +295,7 @@ class SubjectNavigationTemplateTests(SimpleTestCase):
                     },
                 )
 
-    def test_shared_subject_directories_render_new_tab_links_for_every_kind(self):
+    def test_shared_subject_directories_use_the_current_tab_for_every_kind(self):
         progress = {"status": "new", "label": "À commencer", "completed": 0, "total": 1}
         subject = {
             "title": "Sujet oral", "month_slug": "janvier", "batch_number": 1,

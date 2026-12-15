@@ -152,26 +152,16 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         opened.wait_for_load_state()
         return opened
 
-    def follow_new_tab_link(self, name, **kwargs):
-        """Click an exercise link and continue in the tab it opens.
+    def assert_opens_in_current_tab(self, activate, path):
+        activate()
+        expect(self.page).to_have_url(self.live_server_url + path)
+        self.assertEqual(len(self.context.pages), 1)
 
-        Exercise rows use ``target="_blank"``, so the assertions that follow
-        belong to the popup rather than the page that was clicked.
-        """
-        self.page = self.open_new_tab(
-            lambda: self.page.get_by_role("link", name=name, **kwargs).click()
-        )
-        return self.page
-
-    def assert_opens_new_tab(self, click, path, follow=False):
+    def assert_opens_new_tab(self, click, path):
         """Assert a row hit area opens ``path`` in its own tab."""
         opened = self.open_new_tab(click)
         self.assertEqual(opened.url, self.live_server_url + path)
-        if follow:
-            self.page = opened
-            return opened
         opened.close()
-        return None
 
     def click_subject_marker(self, button):
         """An in-place save keeps this document, not just the same URL."""
@@ -2513,6 +2503,25 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         )
         self.assert_no_horizontal_overflow()
 
+    def test_subject_directory_links_keep_the_current_tab_and_history(self):
+        self.theme.delete()
+        call_command("import_content", stdout=StringIO())
+        provision_user_study_data(self.user)
+        for part, tache in (("ee", 1), ("ee", 2), ("ee", 3), ("eo", 2), ("eo", 3)):
+            path = reverse("study:task_browse", args=[part, f"tache-{tache}"])
+            directory = self.live_server_url + path + "?deduplicate=0"
+            self.page.goto(directory)
+            group = self.page.locator("[data-t1-table-theme]").first
+            link = group.locator(".subject-table-row-link").first
+            for mode, activate in (("Cartes", link.click), ("Tableau", lambda: link.press("Enter"))):
+                with self.subTest(part=part, tache=tache, mode=mode):
+                    self.page.get_by_role("button", name=mode, exact=True).click()
+                    if not group.evaluate("element => element.open"):
+                        group.locator(":scope > summary").click()
+                    self.assert_opens_in_current_tab(activate, link.get_attribute("href"))
+                    self.page.go_back()
+                    expect(self.page).to_have_url(directory)
+
     def test_subject_collections_reuse_rows_and_controls_in_both_views(self):
         self.theme.delete()
         call_command("import_content", stdout=StringIO())
@@ -2674,13 +2683,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                                 )
                                 self.assertEqual(self.page.url, url)
                                 self.assertEqual(len(self.context.pages), 1)
-                            link = first_row.locator("a")
-                            self.assertEqual(link.get_attribute("target"), "_blank")
-                            link.focus()
-                            self.assert_opens_new_tab(
-                                lambda: self.page.keyboard.press("Enter"),
-                                link.get_attribute("href"),
-                            )
+                            self.assertIsNone(first_row.locator("a").get_attribute("target"))
                             self.assert_no_horizontal_overflow()
 
                 self.page.reload()
@@ -4041,10 +4044,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         ).first
         subject_link = first_row.locator(".subject-table-row-link")
         detail_path = subject_link.get_attribute("href")
-        self.assert_opens_new_tab(
-            subject_link.click,
-            detail_path,
-        )
+        self.assert_opens_in_current_tab(subject_link.click, detail_path)
 
     def test_ee2_formulations_put_useful_vocabulary_first_on_mobile(self):
         task = self._import_ee_writing_content()[2]
@@ -4460,10 +4460,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 links = group.locator(".subject-table-row-link")
                 expect(links).to_have_count(total)
                 expected_links = links.evaluate_all("links => links.map(link => link.getAttribute('href'))")
-                with self.page.expect_popup() as opened:
-                    links.nth(5).click()
-                detail = opened.value
-                detail.wait_for_load_state()
+                self.assert_opens_in_current_tab(links.nth(5).click, expected_links[5])
+                detail = self.page
                 position = detail.locator(".prompt-nav__picker .custom-select__value").first
                 previous_link = detail.locator('a[rel="prev"]').first
                 next_link = detail.locator('a[rel="next"]').first
@@ -4496,7 +4494,6 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                     "aria-pressed", "true" if deduplicate else "false",
                 )
                 expect(detail.locator("#theme-invitations .subject-table-row-link")).to_have_count(total)
-                detail.close()
 
     def test_response_subject_directories_deduplicate_in_both_views(self):
         def directories():
@@ -5661,7 +5658,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             f'[data-subject-collection-row]:has(a[href="{detail_path}"])'
         ).first
         status = card_row.locator(".progress-status").bounding_box()
-        self.assert_opens_new_tab(
+        self.assert_opens_in_current_tab(
             lambda: self.page.mouse.click(
                 status["x"] + status["width"] / 2,
                 status["y"] + status["height"] / 2,
@@ -5714,13 +5711,12 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             f'[data-t1-table-subject]:has(a.subject-table-row-link[href="{detail_path}"])'
         )
         content_cell = table_row.locator("td").nth(1).bounding_box()
-        self.assert_opens_new_tab(
+        self.assert_opens_in_current_tab(
             lambda: self.page.mouse.click(
                 content_cell["x"] + content_cell["width"] / 2,
                 content_cell["y"] + content_cell["height"] / 2,
             ),
             detail_path,
-            follow=True,
         )
 
         subject_payload = json.loads(
@@ -8389,13 +8385,12 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         questions_cell = first_row.locator(
             ".t1-table__questions"
         ).bounding_box()
-        self.assert_opens_new_tab(
+        self.assert_opens_in_current_tab(
             lambda: self.page.mouse.click(
                 questions_cell["x"] + questions_cell["width"] / 2,
                 questions_cell["y"] + questions_cell["height"] / 2,
             ),
             subject_path,
-            follow=True,
         )
         self.page.get_by_role(
             "heading",
@@ -9133,7 +9128,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(family.locator("th[scope='rowgroup']")).to_be_visible()
         self.assert_no_horizontal_overflow()
 
-        self.assert_opens_new_tab(
+        self.assert_opens_in_current_tab(
             lambda: row.locator(".subject-table-row-link").click(),
             response_detail_url(self.first.response),
         )
@@ -16337,7 +16332,10 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.assertEqual(row_checkbox.get_attribute("aria-checked"), "true")
         self.assert_no_horizontal_overflow()
 
-        self.follow_new_tab_link("Découvrir le test")
+        self.assert_opens_in_current_tab(
+            self.page.get_by_role("link", name="Découvrir le test").click,
+            reverse("study:comprehension_test", args=[test.slug]),
+        )
         self.disable_service_worker()
         self.page.get_by_role("heading", name=test.title).wait_for()
         detail_checkbox = self.page.locator(
@@ -16607,7 +16605,10 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.assertEqual(checkbox.get_attribute("aria-checked"), "true")
         self.assert_no_horizontal_overflow()
 
-        self.follow_new_tab_link("Découvrir le test")
+        self.assert_opens_in_current_tab(
+            self.page.get_by_role("link", name="Découvrir le test").click,
+            reverse("study:comprehension_oral_test", args=[test.slug]),
+        )
         self.disable_service_worker()
         self.page.get_by_role("heading", name=test.title).wait_for()
         self.assertEqual(

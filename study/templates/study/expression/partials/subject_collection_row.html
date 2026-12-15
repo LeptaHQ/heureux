@@ -10,7 +10,7 @@
   {% if kind == "writing" %}data-writing-sujet-progress-row="{{ progress_sujet.pk }}"{% else %}data-subject-progress-row="{{ response_id }}"{% endif %}>
   <td class="t1-table__subject" role="cell">
     <div class="t1-table__subject-copy">
-      <a class="subject-table-row-link" href="{% subject_link href %}" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir le sujet : {{ title|truncatechars:120 }}">{{ title }}</a>
+      <a class="subject-table-row-link" href="{% subject_link href %}" aria-label="Ouvrir le sujet : {{ title|truncatechars:120 }}">{{ title }}</a>
       {% if kind != "writing" and kind != "ee3" %}
         {% subject_retry response_id=response_id sujet_id=progress_sujet.pk label=title %}
       {% endif %}

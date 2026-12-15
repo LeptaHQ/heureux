@@ -923,6 +923,30 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.assertGreater(progress.bounding_box()["y"], answer.bounding_box()["y"])
         self.assertGreater(text.evaluate(font_size), original_size)
 
+    def test_ee2_read_along_scrolls_the_turned_page_on_a_locked_screen(self):
+        task = factories.make_task(factories.make_part("ee"), "tache-2")
+        sujet = factories.make_writing_sujet(
+            task, prompt="Racontez votre voyage.", versions=("Bonjour.\n\n" * 16 + "Enfin, nous sommes arrivés.",),
+        )
+        self.cached_audio(saved_writing_take(sujet, timing=[
+            [["Racontez", 0, 150]], [["Enfin", 200, 5000]],
+        ]), 20)
+        self.page.add_init_script("""
+            Object.defineProperty(screen, "orientation", {value: undefined});
+            localStorage.setItem("orientation", "landscape");
+            localStorage.setItem("theme", "reader");
+        """)
+        self.page.goto(self.live_server_url + reverse(
+            "study:writing_sujet_detail", args=["ee", task.slug, sujet.pk],
+        ))
+        self.page.locator("#ee2-response-player [data-eo3-toggle]").click()
+        self.page.wait_for_function("""() => {
+            const word = [...CSS.highlights.get("eo3-reading")][0];
+            if (!word || word.toString() !== "Enfin") return false;
+            const box = word.getBoundingClientRect();
+            return box.left > 0 && box.right < innerWidth - 70;
+        }""")
+
     def test_ee2_timed_player_controls_and_read_along_follow_the_active_card(self):
         task = factories.make_task(factories.make_part("ee"), "tache-2")
         factories.make_writing_sujet(task, order=1)

@@ -92,6 +92,7 @@
   var penActionSize = null;
   var toolbarSelectionPinned = false;
   var root = document.documentElement;
+  var viewport = window.HeureuxViewport;
 
   function setSpriteIcon(icon, name) {
     if (!icon) return;
@@ -138,8 +139,9 @@
 
   function showPenCursor(event) {
     if (!penCursor || event.pointerType !== "pen") return;
-    penCursorX = event.clientX;
-    penCursorY = event.clientY;
+    var point = viewport.pointer(event);
+    penCursorX = point.x;
+    penCursorY = point.y;
     window.clearTimeout(penCursorHideTimer);
     var becomingVisible = !penCursor.classList.contains("is-visible");
     if (becomingVisible) {
@@ -249,20 +251,6 @@
     action.classList.add("hidden");
   }
 
-  function viewportBounds() {
-    var viewport = window.visualViewport;
-    var left = viewport ? viewport.offsetLeft : 0;
-    var top = viewport ? viewport.offsetTop : 0;
-    var width = viewport ? viewport.width : window.innerWidth;
-    var height = viewport ? viewport.height : window.innerHeight;
-    return {
-      left: left,
-      top: top,
-      right: left + width,
-      bottom: top + height
-    };
-  }
-
   function currentSelectionRect() {
     if (selectedRange) {
       var rect = selectedRange.getBoundingClientRect();
@@ -282,10 +270,11 @@
       return;
     }
 
+    rect = viewport.rect(rect);
     var penMode = penInputActive();
     var actionRect = penMode && penActionSize
       ? penActionSize
-      : action.getBoundingClientRect();
+      : viewport.rect(action.getBoundingClientRect());
     if (penMode && !penActionSize) {
       penActionSize = {
         width: actionRect.width,
@@ -293,7 +282,7 @@
       };
       actionRect = penActionSize;
     }
-    var bounds = viewportBounds();
+    var bounds = viewport.bounds();
     var inset = 8;
     var left = rect.left + (rect.width - actionRect.width) / 2;
     var maxLeft = Math.max(
@@ -555,8 +544,9 @@
 
     panel.style.left = "0";
     panel.style.top = "0";
-    var panelRect = panel.getBoundingClientRect();
-    var bounds = viewportBounds();
+    rect = viewport.rect(rect);
+    var panelRect = viewport.rect(panel.getBoundingClientRect());
+    var bounds = viewport.bounds();
     var inset = 12;
     var left = rect.left + (rect.width - panelRect.width) / 2;
     var maxLeft = Math.max(
@@ -1125,6 +1115,7 @@
     repositionOpenUi();
   });
   window.addEventListener("scroll", repositionOpenUi, { passive: true });
+  document.body.addEventListener("scroll", repositionOpenUi, { passive: true });
   if (window.visualViewport) {
     window.visualViewport.addEventListener("resize", repositionOpenUi);
     window.visualViewport.addEventListener("scroll", repositionOpenUi, {

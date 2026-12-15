@@ -2,6 +2,7 @@
 (function () {
   "use strict";
   var root = document.documentElement;
+  var viewport = window.HeureuxViewport;
 
   function legacyCopy(text) {
     return new Promise(function (resolve, reject) {
@@ -407,8 +408,8 @@
       var activeScope = scopeNav.querySelector(".is-active");
       if (activeScope) {
         window.requestAnimationFrame(function () {
-          var navBox = scopeNav.getBoundingClientRect();
-          var activeBox = activeScope.getBoundingClientRect();
+          var navBox = viewport.rect(scopeNav.getBoundingClientRect());
+          var activeBox = viewport.rect(activeScope.getBoundingClientRect());
           if (
             activeBox.left >= navBox.left &&
             activeBox.right <= navBox.right
@@ -954,14 +955,13 @@
   var toggle = document.querySelector("[data-nav-toggle]");
   var links = document.querySelector("[data-nav-links]");
   var utilityMenu = document.querySelector("[data-nav-more]");
-  var mobileNavQuery = window.matchMedia("(max-width: 760px)");
 
   function setNavOpen(open, returnFocus) {
     if (!toggle || !links) return;
     links.classList.toggle("is-open", open);
     toggle.setAttribute("aria-expanded", open ? "true" : "false");
     toggle.setAttribute("aria-label", open ? "Fermer le menu" : "Ouvrir le menu");
-    root.classList.toggle("nav-open", open && mobileNavQuery.matches);
+    root.classList.toggle("nav-open", open && toggle.offsetWidth > 0);
     if (!open && utilityMenu) utilityMenu.removeAttribute("open");
     if (!open && returnFocus) toggle.focus();
   }
@@ -975,11 +975,16 @@
         setNavOpen(false, false);
       });
     });
+    if (window.ResizeObserver) {
+      new ResizeObserver(function () {
+        if (!toggle.offsetWidth && links.classList.contains("is-open")) setNavOpen(false, false);
+      }).observe(toggle);
+    }
   }
 
   if (utilityMenu) {
     utilityMenu.addEventListener("toggle", function () {
-      if (utilityMenu.open && mobileNavQuery.matches) {
+      if (utilityMenu.open && toggle && toggle.offsetWidth) {
         window.setTimeout(function () {
           utilityMenu.scrollIntoView({ block: "nearest" });
         }, 0);
@@ -1017,16 +1022,6 @@
       utilityMenu.querySelector("summary").focus();
     }
   });
-
-  function closeNavAboveMobile() {
-    if (!mobileNavQuery.matches) setNavOpen(false, false);
-  }
-
-  if (mobileNavQuery.addEventListener) {
-    mobileNavQuery.addEventListener("change", closeNavAboveMobile);
-  } else {
-    mobileNavQuery.addListener(closeNavAboveMobile);
-  }
 
   /* ---------- Subject vocabulary search ---------- */
   (function () {
@@ -1668,8 +1663,9 @@
     function applyPage(result) {
       var page = result.page, fresh = result.fresh, section = result.section;
       var freshSection = result.freshSection, pager = result.pager, freshPager = result.freshPager;
-      var scrollX = window.scrollX;
-      var scrollY = window.scrollY;
+      var scroller = viewport.scroller();
+      var scrollX = scroller.scrollLeft;
+      var scrollY = scroller.scrollTop;
       var focused = document.activeElement;
       var focusedItem = focused.closest("[data-annotation-item]");
       var focusedAction = focused.closest("[data-annotation-action]");
@@ -1677,10 +1673,10 @@
       var anchor = Array.from(list.querySelectorAll("[data-annotation-item]"))
         .find(function (node) {
           return !replacedItems.has(node.dataset.annotationItem) &&
-            node.getBoundingClientRect().bottom > 0 &&
+            viewport.rect(node.getBoundingClientRect()).bottom > 0 &&
             freshSection.querySelector('[data-annotation-item="' + node.dataset.annotationItem + '"]');
         });
-      var anchorTop = anchor ? anchor.getBoundingClientRect().top : null;
+      var anchorTop = anchor ? viewport.rect(anchor.getBoundingClientRect()).top : null;
       // Reuse surviving cards: individual reveals and focused controls
       // belong to the learner, not to the refreshed server slice.
       freshSection.querySelectorAll("[data-annotation-item]").forEach(function (node) {
@@ -1747,11 +1743,11 @@
         input.value = target.pathname + target.search;
       });
       if (anchor && anchor.isConnected) {
-        scrollY += anchor.getBoundingClientRect().top - anchorTop;
+        scrollY += viewport.rect(anchor.getBoundingClientRect()).top - anchorTop;
       }
       if (focused !== document.body && focused.isConnected) focused.focus({ preventScroll: true });
       else if (replacementFocus) replacementFocus.focus({ preventScroll: true });
-      window.scrollTo(scrollX, scrollY);
+      scroller.scrollTo(scrollX, scrollY);
     }
 
     function itemNodeCount() {

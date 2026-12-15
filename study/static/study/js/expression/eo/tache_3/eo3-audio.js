@@ -205,11 +205,12 @@
     var range = entries[found].range;
     paint.add(range);
     if (audio.paused || Date.now() - userScrolledAt < 4000) return;
-    var rect = range.getBoundingClientRect();
+    var rect = window.HeureuxViewport.rect(range.getBoundingClientRect());
     if (!rect.height) return;
-    if (rect.top < 80 || rect.bottom > window.innerHeight - 80) {
-      window.scrollBy({
-        top: rect.top - window.innerHeight * 0.35,
+    var scroller = window.HeureuxViewport.scroller();
+    if (rect.top < 80 || rect.bottom > scroller.clientHeight - 80) {
+      scroller.scrollBy({
+        top: rect.top - scroller.clientHeight * 0.35,
         behavior: document.documentElement.dataset.theme === "reader" ? "auto" : "smooth"
       });
     }

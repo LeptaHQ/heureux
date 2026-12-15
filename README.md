@@ -741,6 +741,11 @@ usual responsive layout. **Mobile** keeps reading pages in a narrow column.
 controls. Subject progress and any hints follow the response. Rotating to
 landscape restores the usual layout without changing either preference.
 
+Under **Mise en page**, **Orientation** lets you choose **Auto** (follow the
+device), **Portrait** or **Paysage** independently of the reading layout.
+Heureux asks the device to rotate. If the screen stays locked, it turns the
+page instead, without requiring fullscreen. **Auto** releases the lock.
+
 ## Notes and highlights
 
 On desktop, **Notes / Surlignages** stays centered between **Flouter** and the

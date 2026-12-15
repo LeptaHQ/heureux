@@ -465,7 +465,7 @@
   window.addEventListener("pagehide",() => { if (active) finish(active,"Séance fermée."); setup(); });
   // Keep the session timeline below the site's sticky navigation.
   const nav = document.querySelector(".nav");
-  const pin = () => root.style.setProperty("--lv-top",`${nav ? Math.round(nav.getBoundingClientRect().height) : 0}px`);
+  const pin = () => root.style.setProperty("--lv-top",`${nav ? nav.offsetHeight : 0}px`);
   window.addEventListener("resize",pin); pin();
   setup();
   if (saved) reopen(JSON.parse(saved.textContent));

@@ -5930,6 +5930,72 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.assertGreater(overview.bounding_box()["x"], normal["x"] + normal["width"])
         expect(other.locator("html")).to_have_attribute("data-layout", "auto")
 
+    def test_orientation_turns_a_locked_tablet_until_the_screen_catches_up(self):
+        self.page.set_viewport_size({"width": 930, "height": 1240})
+        self.page.add_init_script("""
+            window.rotationRequests = [];
+            Object.defineProperty(screen, "orientation", {value: {
+              lock: async value => rotationRequests.push(value),
+              unlock: () => rotationRequests.push("unlock")
+            }});
+        """)
+        self.page.reload()
+        account = self.page.locator("[data-nav-more] summary")
+        account.click()
+        self.page.get_by_role("button", name="Liseuse", exact=True).click()
+        self.page.get_by_role("button", name="Tablette", exact=True).click()
+        choices = self.page.get_by_role("group", name="Orientation")
+        selected = choices.get_by_role("button", pressed=True)
+        expect(selected).to_have_text("Auto")
+        choices.get_by_role("button", name="Paysage").press("Enter")
+        expect(selected).to_have_text("Paysage")
+        self.assertEqual(self.page.evaluate("rotationRequests"), ["landscape"])
+        nav = self.page.locator("header.nav")
+        self.assertAlmostEqual(nav.bounding_box()["height"], 1240, delta=1)
+        self.assertEqual(self.page.evaluate("document.body.clientWidth"), 1240)
+
+        self.page.goto(self.live_server_url + reverse("study:notes_overview"))
+        account.click()
+        expect(selected).to_have_text("Paysage")
+        expect(self.page.locator("html")).to_have_attribute("data-theme", "reader")
+        expect(self.page.locator("html")).to_have_attribute("data-layout", "tablet")
+        self.assertEqual(self.page.evaluate("rotationRequests"), ["landscape"])
+        self.page.set_viewport_size({"width": 1240, "height": 930})
+        expect(self.page.locator("html")).to_have_css("transform", "none")
+        self.assertAlmostEqual(nav.bounding_box()["width"], 1240, delta=1)
+        choices.get_by_role("button", name="Portrait").click()
+        self.assertAlmostEqual(nav.bounding_box()["height"], 930, delta=1)
+        choices.get_by_role("button", name="Auto").click()
+        expect(selected).to_have_text("Auto")
+        expect(self.page.locator("html")).to_have_css("transform", "none")
+        self.assertEqual(self.page.evaluate("rotationRequests"), ["landscape", "portrait", "unlock"])
+
+    def test_phone_can_return_to_auto_when_the_browser_refuses_rotation(self):
+        self.page.set_viewport_size({"width": 320, "height": 568})
+        self.page.evaluate("""() => {
+          Object.defineProperty(screen, "orientation", {value: {
+            lock: () => Promise.reject(new DOMException("Fullscreen required", "SecurityError")),
+            unlock: () => {}
+          }});
+        }""")
+        toggle = self.page.locator("[data-nav-toggle]")
+        account = self.page.locator("[data-nav-more] summary")
+        toggle.click()
+        account.click()
+        self.page.get_by_role("button", name="Mobile", exact=True).click()
+        choices = self.page.get_by_role("group", name="Orientation")
+        choices.get_by_role("button", name="Paysage").tap()
+        toggle.tap()
+        self.assertEqual(self.page.evaluate("document.body.clientWidth"), 568)
+        self.assertEqual(self.page.evaluate("document.body.clientHeight"), 320)
+        toggle.tap()
+        account.tap()
+        expect(choices.get_by_role("button", pressed=True)).to_have_text("Paysage")
+        choices.get_by_role("button", name="Auto").tap()
+        expect(self.page.locator("html")).to_have_css("transform", "none")
+        expect(self.page.locator("html")).to_have_attribute("data-layout", "mobile")
+        self.assert_no_horizontal_overflow()
+
     def test_account_avatar_stays_circular_across_themes_and_responsive_layouts(self):
         for width in (320, 390, 760, 761, 1183):
             self.page.set_viewport_size({"width": width, "height": 844})
@@ -11329,6 +11395,28 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.assertLessEqual(metrics["widthDelta"], 1)
         self.assertTrue(metrics["dotVisible"])
         self.assertEqual(metrics["dotBackground"], "rgb(227, 38, 59)")
+
+    def test_landscape_without_a_rotation_api_keeps_the_pen_and_toolbar_on_target(self):
+        self.page.set_viewport_size({"width": 930, "height": 1240})
+        self.page.add_init_script("""
+            Object.defineProperty(screen, "orientation", {value: undefined});
+            localStorage.setItem("orientation", "landscape");
+        """)
+        self.page.goto(self.live_server_url + reverse("study:review") + "?kind=spine&reset=1")
+        prompt = self.page.locator("#card-front .prompt-text")
+        prompt.dispatch_event("pointermove", {
+            "pointerType": "pen", "isPrimary": True, "clientX": 240, "clientY": 520,
+        })
+        dot = self.page.locator("[data-pen-cursor]").bounding_box()
+        self.assertAlmostEqual(dot["x"] + dot["width"] / 2, 240, delta=1)
+        self.assertAlmostEqual(dot["y"] + dot["height"] / 2, 520, delta=1)
+        self.select_prompt(start=0, end=6)
+        toolbar = self.page.locator("[data-selection-translate]")
+        expect(toolbar).to_be_in_viewport(ratio=0.99)
+        box = toolbar.bounding_box()
+        word = self.page.evaluate("getSelection().getRangeAt(0).getBoundingClientRect().toJSON()")
+        self.assertLess(box["y"], word["bottom"])
+        self.assertGreater(box["y"] + box["height"], word["top"])
 
     def test_pen_pointer_is_red_stable_and_recovers_after_cancel(self):
         self.page.set_viewport_size({"width": 390, "height": 844})

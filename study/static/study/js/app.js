@@ -1,6 +1,7 @@
-/* Heureux — front-end behaviour: theme, nav, and the review session. */
+/* Heureux — front-end behaviour: navigation, collections, and the review session. */
 (function () {
   "use strict";
+  var root = document.documentElement;
 
   function legacyCopy(text) {
     return new Promise(function (resolve, reject) {
@@ -102,19 +103,6 @@
       githubReturn.value = location.pathname + location.search + location.hash;
     }
   }, true);
-
-  /* ---------- Theme toggle ---------- */
-  var root = document.documentElement;
-  function setTheme(name) {
-    root.setAttribute("data-theme", name);
-    try { localStorage.setItem("theme", name); } catch (e) {}
-  }
-  document.querySelectorAll("[data-theme-toggle]").forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      var current = root.getAttribute("data-theme") === "dark" ? "dark" : "light";
-      setTheme(current === "dark" ? "light" : "dark");
-    });
-  });
 
   /* ---------- Collection view toggle ---------- */
   (function () {

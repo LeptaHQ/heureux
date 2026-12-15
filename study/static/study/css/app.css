@@ -687,6 +687,72 @@
   --card-shadow-hover: none;
 }
 
+/* Liseuse: keep the paper white and use ink, not hue, for contrast. */
+[data-theme="reader"] {
+  color-scheme: only light;
+  accent-color: var(--text);
+  --bg: #fff;
+  --bg-soft: #eee;
+  --surface: #fff;
+  --surface-2: #f6f6f6;
+  --subject-divider-bg: var(--bg-soft);
+  --border: #888;
+  --border-strong: #444;
+  --text: #000;
+  --text-soft: #222;
+  --text-faint: #444;
+
+  --primary: var(--text);
+  --primary-soft: #ddd;
+  --primary-ink: var(--surface);
+  --accent: var(--text);
+  --accent-soft: var(--bg-soft);
+  --accent-ink: var(--text);
+  --pen-accent: var(--text);
+  --pen-accent-soft: var(--primary-soft);
+  --success: var(--text);
+  --success-soft: var(--bg-soft);
+  --warning: var(--text-soft);
+  --warning-soft: var(--primary-soft);
+  --danger: var(--text);
+
+  --tone-home: var(--text);
+  --tone-home-soft: var(--bg-soft);
+  --tone-learning: var(--text);
+  --tone-learning-soft: var(--bg-soft);
+  --learn-content-accent: var(--text);
+  --learn-content-soft: var(--bg-soft);
+  --tone-comprehension: var(--text);
+  --tone-comprehension-soft: var(--bg-soft);
+  --tone-oral: var(--text);
+  --tone-oral-soft: var(--bg-soft);
+  --tone-expression: var(--text);
+  --tone-expression-soft: var(--bg-soft);
+  --tone-vocabulary: var(--text);
+  --tone-vocabulary-soft: var(--bg-soft);
+  --tone-notes: var(--text);
+  --tone-notes-soft: var(--bg-soft);
+  --tone-stats: var(--text);
+  --tone-stats-soft: var(--bg-soft);
+
+  --again: var(--text-soft);
+  --hard: var(--text-soft);
+  --good: var(--text);
+  --easy: var(--text);
+  --new: var(--text-faint);
+  --learn: var(--text-soft);
+  --review: var(--text);
+  --mature: var(--text);
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-lg: none;
+  --card-bg: var(--surface);
+  --card-bg-soft: var(--surface-2);
+  --card-border: var(--border);
+  --card-border-hover: var(--text);
+  --card-focus-ring: 0 0 0 2px var(--text);
+}
+
 * { box-sizing: border-box; }
 
 html { -webkit-text-size-adjust: 100%; }
@@ -1089,7 +1155,7 @@ h2 { font-size: 1.3rem; letter-spacing: -0.01em; }
   position: absolute;
   top: calc(100% + 0.55rem);
   right: 0;
-  width: 250px;
+  width: 18rem;
   display: grid;
   gap: 0.2rem;
   padding: 0.5rem;
@@ -1097,6 +1163,13 @@ h2 { font-size: 1.3rem; letter-spacing: -0.01em; }
   border-radius: var(--radius);
   background: var(--surface);
   box-shadow: none;
+}
+@media (min-width: 761px) {
+  .nav__menu {
+    max-height: calc(100dvh - 5rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
 }
 .nav__menu a,
 .nav__menu button {
@@ -1123,7 +1196,8 @@ h2 { font-size: 1.3rem; letter-spacing: -0.01em; }
   gap: 0.05rem;
   padding: 0.45rem 0.65rem 0.35rem;
 }
-.nav__account small {
+.nav__account small,
+.nav__appearance > span {
   color: var(--text-faint);
   font-size: 0.78rem;
   font-weight: 700;
@@ -1141,21 +1215,38 @@ h2 { font-size: 1.3rem; letter-spacing: -0.01em; }
   margin: 0.2rem 0.35rem;
   background: var(--border);
 }
-.nav__theme-glyph {
-  position: relative;
-  width: 1.1rem;
-  height: 1.1rem;
-  flex: none;
+.nav__appearance {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  padding: 0.45rem 0.15rem;
 }
-.nav__theme-glyph .theme-icon {
-  inset: 0;
-  display: grid;
-  place-items: center;
+.nav__appearance > span {
+  flex-basis: 100%;
+  padding-left: 0.5rem;
 }
-.nav__theme-glyph .ui-icon { width: 1.05rem; height: 1.05rem; }
-.theme-icon { position: absolute; transition: opacity 0.2s, transform 0.3s; }
-[data-theme="light"] .theme-icon--moon { opacity: 0; transform: rotate(-90deg); }
-[data-theme="dark"] .theme-icon--sun { opacity: 0; transform: rotate(90deg); }
+.nav__appearance button {
+  --icon-color: currentColor;
+  --icon-check-color: currentColor;
+  flex: 1 0 auto;
+  width: auto;
+  justify-content: center;
+  gap: 0.3rem;
+  padding-inline: 0.4rem;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 600;
+}
+.nav__appearance .ui-icon { width: 1rem; height: 1rem; }
+.nav__appearance [aria-pressed="false"] [data-icon="check"],
+.nav__appearance [aria-pressed="true"] .ui-icon:not([data-icon="check"]) { display: none; }
+.nav__menu .nav__appearance button[aria-pressed="true"] {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: var(--primary-ink);
+  text-decoration: none;
+}
 
 .nav__install {
   color: var(--primary) !important;
@@ -18494,4 +18585,194 @@ button.custom-select__button {
   .learn-lesson-nav__link--next {
     text-align: left;
   }
+}
+
+/* ---------- Liseuse: component palettes and non-colour cues ---------- */
+html[data-theme="reader"],
+html[data-theme="reader"] *,
+html[data-theme="reader"] *::before,
+html[data-theme="reader"] *::after {
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+}
+[data-theme="reader"] body { -webkit-font-smoothing: auto; }
+[data-theme="reader"] :is(.area-atmosphere, .home-landscape, .home-destinations__butterfly) {
+  display: none;
+}
+[data-theme="reader"] .home-hero { position: relative; }
+[data-theme="reader"] .home-study-scene {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: min(22vw, 220px);
+  opacity: 1;
+}
+@media (max-width: 640px) {
+  [data-theme="reader"] .home-study-scene { display: none; }
+}
+[data-theme="reader"] .home-study-scene__sun {
+  fill: var(--surface);
+  stroke: var(--text);
+  stroke-width: 2;
+}
+[data-theme="reader"] .home-study-scene__elephant { fill: var(--primary-soft); }
+[data-theme="reader"] .site-footer__love { color: var(--text); filter: none; }
+[data-theme="reader"] .site-footer__heart-shine { stroke: var(--surface); }
+[data-theme="reader"] :is(.brand__mark img, .auth-brand img, .panel-action__google-logo, .panel-action__brand-logo) {
+  filter: grayscale(1) contrast(1.5);
+}
+[data-theme="reader"] .nav__primary-link[data-nav-tone] { --nav-icon-color: currentColor; }
+[data-theme="reader"] .nav__menu a.is-active,
+[data-theme="reader"] :is(.markdown-prose, .annotation-markdown, .auth-panel) p a:not(.btn) {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+html[data-theme="reader"] :is(a, button, input, select, textarea, summary):focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 2px;
+}
+[data-theme="reader"] :is(.notes-tab, .notes-status-filter, .learn-filters button, .learn-module-filters button).is-active {
+  box-shadow: inset 0 0 0 2px var(--text);
+}
+[data-theme="reader"] .prompt-nav :is(.prompt-nav__link, .prompt-nav__position, .prompt-nav__select, .custom-select__button) {
+  box-shadow: none;
+}
+[data-theme="reader"] .progress-status::before {
+  width: auto;
+  height: auto;
+  background: transparent;
+  content: var(--progress-status-symbol) / "";
+  line-height: 1;
+}
+
+/* Catalogue colours are inline properties; leave dimensions and progress intact. */
+[data-theme="reader"] [style*="--icon-accent:"] { --icon-accent: var(--text) !important; }
+[data-theme="reader"] [style*="--page-accent:"] { --page-accent: var(--text) !important; }
+[data-theme="reader"] [style*="--task-accent:"] { --task-accent: var(--text) !important; }
+[data-theme="reader"] [style*="--theme-accent:"] { --theme-accent: var(--text) !important; }
+[data-theme="reader"] [style*="--subject-accent:"] { --subject-accent: var(--text) !important; }
+[data-theme="reader"] [style*="--memory-accent:"] { --memory-accent: var(--text) !important; }
+[data-theme="reader"] [style*="--question-bank-accent:"] { --question-bank-accent: var(--text) !important; }
+[data-theme="reader"] [style*="--theme-vocabulary-accent:"] { --theme-vocabulary-accent: var(--text) !important; }
+[data-theme="reader"] [style*="--deck-color:"] { --deck-color: var(--text) !important; }
+[data-theme="reader"] [style*="--chip:"] { --chip: var(--text) !important; }
+[data-theme="reader"] [style*="--ce-row-accent:"] { --ce-row-accent: var(--text) !important; }
+[data-theme="reader"] [style*="--accent:"] { --accent: var(--text) !important; }
+[data-theme="reader"] .expression-path { --path-accent: var(--text); }
+[data-theme="reader"] :is(.chip--theme, .chip--active, .panel-action, .btn--primary) {
+  --icon-color: currentColor;
+  --icon-check-color: currentColor;
+  --icon-x-color: currentColor;
+}
+[data-theme="reader"] .ce-shell {
+  --ce-ink: var(--text);
+  --ce-blue: var(--text);
+  --ce-blue-soft: var(--bg-soft);
+  --ce-coral: var(--text-soft);
+  --ce-coral-soft: var(--bg-soft);
+  --co-teal: var(--text);
+  --co-teal-soft: var(--bg-soft);
+}
+[data-theme="reader"] .lv-studio {
+  --lv-action: var(--primary);
+  --lv-action-ink: var(--primary-ink);
+}
+[data-theme="reader"] :is(.bg-started, .lv-share__bar) {
+  background: repeating-linear-gradient(135deg, #444 0 2px, #fff 2px 4px);
+}
+[data-theme="reader"] .bg-review { background: #555; }
+[data-theme="reader"] .bg-learning { background: #999; }
+[data-theme="reader"] .ee1-timer.is-warning,
+[data-theme="reader"] :is(.ce-results-map__legend, .ce-results-map__grid) .is-correct {
+  border-color: var(--text);
+  background: var(--text);
+  color: var(--surface);
+}
+[data-theme="reader"] :is(.ce-results-map__legend, .ce-results-map__grid) .is-wrong,
+[data-theme="reader"] .ce-choice.is-wrong {
+  border: 2px dashed var(--text);
+  background: var(--surface);
+  color: var(--text);
+}
+[data-theme="reader"] :is(.ce-question-map__grid, .ce-results-map__grid) .is-to-study {
+  box-shadow: 0 0 0 2px var(--surface), 0 0 0 4px var(--text);
+}
+
+/* An underline survives a washed-out screen; only the spoken word is reversed. */
+html[data-theme="reader"] mark {
+  background: var(--primary-soft);
+  color: var(--text);
+}
+[data-theme="reader"] :is(.user-highlight, .annotation-card--highlight mark, .annotation-study__highlight) {
+  text-decoration: underline solid var(--text) 2px;
+  text-underline-offset: 0.15em;
+  text-decoration-skip-ink: none;
+}
+html[data-theme="reader"] ::selection,
+html[data-theme="reader"] #main ::selection {
+  background-color: #aaa;
+  color: #000;
+  text-decoration: underline double #000;
+  text-shadow: none;
+}
+html[data-theme="reader"] ::highlight(eo3-reading) {
+  background-color: #000;
+  color: #fff;
+}
+[data-theme="reader"],
+[data-theme="reader"] .subject-audio-toggle {
+  --audio-gold: var(--text);
+  --audio-gold-soft: var(--primary-soft);
+  --audio-gold-ink: var(--text);
+  --audio-gold-on: var(--surface);
+}
+[data-theme="reader"] .subject-audio-toggle[aria-busy="true"]::before {
+  border: 2px dashed var(--text);
+  background: var(--surface);
+}
+
+html[data-theme="reader"] .selection-translate {
+  border: 2px solid var(--text);
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+html[data-theme="reader"] .selection-translate__button {
+  --tone: currentColor;
+  background: transparent;
+  color: var(--text);
+  box-shadow: none;
+  filter: none;
+}
+html[data-theme="reader"] .selection-translate__button svg,
+html[data-theme="reader"] .selection-translate__button .selection-translate__shortcut {
+  border-color: currentColor;
+  background: transparent;
+  color: inherit;
+  box-shadow: none;
+}
+html[data-theme="reader"] .selection-translate .selection-translate__label,
+html[data-theme="reader"] .selection-translate__button:is(.selection-translate__button--translate, .is-highlighted, .is-reading, .is-saved) {
+  border-color: var(--text);
+  background: var(--text);
+  color: var(--surface);
+  box-shadow: none;
+}
+[data-theme="reader"] .form-dialog::backdrop { background: rgb(0 0 0 / 0.3); }
+[data-theme="reader"] :is(.translation-panel, .selection-note-panel, .eo3-speed__menu, .nav__menu) {
+  border-color: var(--text);
+  box-shadow: none;
+}
+html[data-theme="reader"] .panel-action {
+  --panel-action-tint: var(--text);
+  box-shadow: none;
+}
+html[data-theme="reader"] .form-dialog__paste-close,
+[data-theme="reader"] .panel-action--copy.is-done {
+  border-color: var(--text);
+  background: var(--primary-soft);
+  color: var(--text);
 }

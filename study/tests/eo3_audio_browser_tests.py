@@ -281,6 +281,7 @@ class EO3AudioBrowserTests(StaticLiveServerTestCase):
         switch.click()
         expect(switch).to_have_attribute("aria-pressed", "false")
         self.assertIsNone(self.page.evaluate(highlighted))
+        self.page.evaluate("localStorage.setItem('theme', 'reader')")
         self.page.reload()
         expect(switch).to_have_attribute("aria-pressed", "false")
         self.page.locator("[data-eo3-toggle]").click()
@@ -291,6 +292,11 @@ class EO3AudioBrowserTests(StaticLiveServerTestCase):
         switch.click()
         expect(switch).to_have_attribute("aria-pressed", "true")
         self.page.wait_for_function(f"() => ({highlighted})() !== null")
+        self.assertEqual(self.page.evaluate("""() => {
+            const [range] = CSS.highlights.get("eo3-reading");
+            const style = getComputedStyle(range.startContainer.parentElement, "::highlight(eo3-reading)");
+            return [style.color, style.backgroundColor];
+        }"""), ["rgb(255, 255, 255)", "rgb(0, 0, 0)"])
         self.page.locator("[data-eo3-toggle]").click()
         self.page.set_viewport_size({"width": 320, "height": 740})
         self.assertEqual(self.page.locator("[data-eo3-player]").evaluate(

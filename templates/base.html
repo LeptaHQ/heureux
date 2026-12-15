@@ -6,11 +6,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% block title %}Heureux{% endblock %}</title>
   <meta name="description" content="Révisions pour l'expression et la compréhension du français.">
-  <script src="{% static 'study/js/theme-init.js' %}?v=4"></script>
   {% include "study/shared/partials/app_stylesheet.html" %}
   {% block page_styles %}{% endblock %}
   <link rel="manifest" href="/manifest.webmanifest">
-  <meta name="theme-color" content="#173f90">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Heureux">
   <link rel="apple-touch-icon" href="{% static 'study/icons/icon-192.png' %}?v=2">
@@ -171,13 +169,24 @@
                 </button>
               </form>
             {% endif %}
-            <button type="button" data-theme-toggle>
-              <span>Apparence</span>
-              <span class="nav__theme-glyph" aria-hidden="true">
-                <span class="theme-icon theme-icon--sun">{% include "study/shared/partials/ui_icon.html" with name="sun" only %}</span>
-                <span class="theme-icon theme-icon--moon">{% include "study/shared/partials/ui_icon.html" with name="moon" only %}</span>
-              </span>
-            </button>
+            <div class="nav__appearance" role="group" aria-labelledby="appearance-label">
+              <span id="appearance-label">Apparence</span>
+              <button type="button" data-theme-option="light" aria-pressed="true">
+                {% include "study/shared/partials/ui_icon.html" with name="sun" only %}
+                {% include "study/shared/partials/ui_icon.html" with name="check" only %}
+                Clair
+              </button>
+              <button type="button" data-theme-option="dark" aria-pressed="false">
+                {% include "study/shared/partials/ui_icon.html" with name="moon" only %}
+                {% include "study/shared/partials/ui_icon.html" with name="check" only %}
+                Sombre
+              </button>
+              <button type="button" data-theme-option="reader" aria-pressed="false">
+                {% include "study/shared/partials/ui_icon.html" with name="book-open" only %}
+                {% include "study/shared/partials/ui_icon.html" with name="check" only %}
+                Liseuse
+              </button>
+            </div>
             <button class="nav__install" type="button" data-install-app hidden>
               <span>Installer l'application</span>
               <span aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="download" only %}</span>
@@ -436,10 +445,10 @@
   <script src="{% static 'study/js/audio/audio-pin.js' %}?v=12"></script>
   <script src="{% static 'study/js/audio/narration.js' %}?v=6"></script>
   <script src="{% static 'study/js/expression/eo/tache_3/audio-preparation.js' %}?v=11"></script>
-  <script src="{% static 'study/js/expression/eo/tache_3/eo3-audio.js' %}?v=18"></script>
+  <script src="{% static 'study/js/expression/eo/tache_3/eo3-audio.js' %}?v=19"></script>
   <script src="{% static 'study/js/expression/eo/tache_3/eo3-cached-reader.js' %}?v=5"></script>
   <script src="{% static 'study/js/review/flashcards.js' %}?v=5"></script>
-  <script src="{% static 'study/js/app.js' %}?v=82"></script>
+  <script src="{% static 'study/js/app.js' %}?v=83"></script>
   <script src="{% static 'study/js/notes/selection-toolbar.js' %}?v=21"></script>
   <script src="{% static 'study/js/notes/annotations.js' %}?v=45"></script>
   <script src="{% static 'study/js/expression/eo/tache_2/eo2-question-languages.js' %}?v=2"></script>

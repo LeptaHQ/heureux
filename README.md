@@ -728,8 +728,12 @@ They are case-sensitive and do not allow spaces or punctuation. Registration,
 login, PIN changes, recovery, and account confirmations use the same validation.
 Existing six-digit PINs remain valid; no account migration or PIN reset is needed.
 
-The account-menu initial avatar stays circular on mobile and desktop, in both
-light and dark themes.
+The circular account avatar opens **Apparence** with three choices: **Clair**,
+**Sombre**, and **Liseuse**. The choice is saved per browser and applies across
+the app, including sign-in and the offline page. On E Ink, **Liseuse** underlines
+saved highlights, shades the current selection, and shows the spoken word in
+white on black. It removes animations and smooth scrolling without changing
+the read-along setting.
 
 ## Notes and highlights
 

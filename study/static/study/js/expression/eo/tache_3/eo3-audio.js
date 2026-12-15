@@ -208,7 +208,10 @@
     var rect = range.getBoundingClientRect();
     if (!rect.height) return;
     if (rect.top < 80 || rect.bottom > window.innerHeight - 80) {
-      window.scrollBy({ top: rect.top - window.innerHeight * 0.35, behavior: "smooth" });
+      window.scrollBy({
+        top: rect.top - window.innerHeight * 0.35,
+        behavior: document.documentElement.dataset.theme === "reader" ? "auto" : "smooth"
+      });
     }
   }
 

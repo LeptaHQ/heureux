@@ -1,7 +1,7 @@
 {% load study_speech %}{% if kind == "spine" %}
   <div class="flashcard__head">
     <span class="flashcard__type">{{ kind_label }}</span>
-    <span class="chip chip--theme" style="background: {{ theme.color }};">{% include "study/shared/partials/ui_icon.html" with name=theme.icon only %} {{ theme.display_name }}</span>
+    <span class="chip chip--theme" style="--chip: {{ theme.color }};">{% include "study/shared/partials/ui_icon.html" with name=theme.icon only %} {{ theme.display_name }}</span>
     <span class="chip">{{ family_label|truncatechars:34 }}</span>
     <span class="progress-status progress-status--{{ subject_progress.status }}">{{ subject_progress.label }}</span>
   </div>

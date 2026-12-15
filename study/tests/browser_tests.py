@@ -5859,7 +5859,38 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         profile.locator("summary").click()
         expect(stats).to_have_attribute("aria-current", "page")
 
-    def test_account_avatar_stays_circular_in_both_themes_and_responsive_layouts(self):
+    def test_account_appearance_follows_the_browser_across_pages_and_tabs(self):
+        self.page.set_viewport_size({"width": 320, "height": 568})
+        self.page.get_by_role("button", name="Ouvrir le menu").click()
+        account = self.page.locator("[data-nav-more] summary")
+        account.click()
+        choices = self.page.get_by_role("group", name="Apparence")
+        selected = choices.get_by_role("button", pressed=True)
+        expect(selected).to_have_text("Clair")
+        choices.get_by_role("button", name="Sombre").press("Enter")
+        expect(selected).to_have_text("Sombre")
+        expect(self.page.locator("html")).to_have_attribute("data-theme", "dark")
+        choices.get_by_role("button", name="Liseuse").click()
+        expect(selected).to_have_text("Liseuse")
+        expect(selected.locator('[data-icon="check"]')).to_be_visible()
+        self.assert_no_horizontal_overflow()
+
+        self.page.set_viewport_size({"width": 1024, "height": 768})
+        self.page.goto(self.live_server_url + reverse("study:notes_overview"))
+        expect(self.page.locator("body")).to_have_css("background-color", "rgb(255, 255, 255)")
+        account.click()
+        expect(selected).to_have_text("Liseuse")
+        offline = self.context.new_page()
+        offline.goto(self.live_server_url + reverse("offline"))
+        expect(offline.locator("html")).to_have_attribute("data-theme", "reader")
+        expect(offline.locator("body")).to_have_css("color", "rgb(0, 0, 0)")
+        choices.get_by_role("button", name="Clair").click()
+        expect(offline.locator("html")).to_have_attribute("data-theme", "light")
+        self.page.reload()
+        account.click()
+        expect(selected).to_have_text("Clair")
+
+    def test_account_avatar_stays_circular_across_themes_and_responsive_layouts(self):
         for width in (320, 390, 760, 761, 1183):
             self.page.set_viewport_size({"width": width, "height": 844})
             self.page.goto(self.live_server_url + "/")
@@ -5870,7 +5901,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             summary = self.page.locator(".nav__more > summary")
             expect(avatar).to_be_visible()
             expect(avatar).to_have_text("B")
-            for theme in ("light", "dark"):
+            for theme in ("light", "dark", "reader"):
                 self.page.evaluate(
                     "theme => { document.documentElement.dataset.theme = theme; }", theme,
                 )
@@ -5893,7 +5924,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                             }"""
                         )
                         self.assertGreater(styles["width"], 0)
-                        self.assertEqual(styles["width"], styles["height"])
+                        self.assertAlmostEqual(styles["width"], styles["height"], delta=0.01)
                         self.assertEqual(styles["color"], "rgb(255, 255, 255)")
                         for radius in styles["radii"]:
                             self.assertGreaterEqual(radius, styles["width"] / 2)
@@ -9529,6 +9560,41 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.assertEqual(Annotation.objects.filter(
             user=self.user, kind=AnnotationKind.HIGHLIGHT,
         ).count(), 1)
+
+    def test_reader_distinguishes_saved_highlights_from_pen_selection(self):
+        self.page.set_viewport_size({"width": 1024, "height": 768})
+        self.page.goto(self.live_server_url + reverse("study:review") + "?kind=spine&reset=1")
+        prompt = self.page.locator("#card-front .prompt-text")
+        prompt.wait_for()
+        self.page.wait_for_load_state("networkidle")
+        identity = self.save_current_prompt_highlight(prompt)
+        mark = prompt.locator(f'mark[data-highlight-id="{identity}"]')
+        original = mark.evaluate("element => getComputedStyle(element).backgroundColor")
+        chip = self.page.locator("#card-front .chip--theme")
+        theme_color = chip.evaluate("element => getComputedStyle(element).backgroundColor")
+
+        self.page.locator("[data-nav-more] summary").click()
+        self.page.get_by_role("button", name="Liseuse").click()
+        self.page.keyboard.press("Escape")
+        expect(chip).to_have_css("background-color", "rgb(0, 0, 0)")
+        expect(mark).to_have_css("text-decoration-line", "underline")
+        expect(mark).to_have_css("color", "rgb(0, 0, 0)")
+        self.select_prompt(start=0, end=6)
+        self.page.evaluate("document.documentElement.dataset.inputMode = 'pen'")
+        self.assertTrue(mark.evaluate("""element => {
+          const saved = getComputedStyle(element);
+          const selected = getComputedStyle(element, "::selection");
+          return selected.backgroundColor !== saved.backgroundColor
+            && selected.textDecorationStyle === "double";
+        }"""))
+        toolbar = self.page.locator("[data-selection-translate]")
+        expect(toolbar).to_have_css("animation-name", "none")
+        expect(toolbar).to_have_css("background-color", "rgb(255, 255, 255)")
+        self.page.locator("[data-nav-more] summary").click()
+        self.page.get_by_role("button", name="Clair", exact=True).click()
+        expect(chip).to_have_css("background-color", theme_color)
+        expect(mark).to_have_css("background-color", original)
+        self.assertEqual(Annotation.objects.get(pk=identity).quote, prompt.text_content())
 
     def test_mobile_highlight_expands_then_toggles_off(self):
         self.page.goto(

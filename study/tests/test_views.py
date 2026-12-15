@@ -195,13 +195,16 @@ class PWATests(TestCase):
         """The offline shell must never pin stale ?v= numbers."""
 
         def versions(path):
-            source = (settings.BASE_DIR / "templates" / path).read_text()
             return dict(
-                re.findall(r"static '([^']+)' %\}\?v=(\d+)", source)
+                re.findall(r"static '([^']+)' %\}\?v=(\d+)", path.read_text())
             )
 
-        page = versions("base.html")
-        shell = versions("sw.js")
+        templates = settings.BASE_DIR / "templates"
+        study_templates = settings.BASE_DIR / "study" / "templates" / "study"
+        page = versions(templates / "base.html")
+        page.update(versions(study_templates / "shared/partials/app_stylesheet.html"))
+        page.update(versions(study_templates / "expression/question_bank.html"))
+        shell = versions(templates / "sw.js")
         mismatched = {
             asset: (version, page[asset])
             for asset, version in shell.items()
@@ -209,9 +212,13 @@ class PWATests(TestCase):
         }
         self.assertEqual(mismatched, {})
         stylesheet = "study/css/app.css?v=" + shell["study/css/app.css"]
-        self.assertContains(self.client.get(reverse("study:login")), stylesheet)
+        theme_init = "study/js/theme-init.js?v=" + shell["study/js/theme-init.js"]
+        pages = [self.client.get(reverse("study:login")), self.client.get(reverse("offline"))]
         self.client.force_login(factories.make_user("shell-assets"))
-        self.assertContains(self.client.get(reverse("study:dashboard")), stylesheet)
+        pages.append(self.client.get(reverse("study:dashboard")))
+        for response in pages:
+            html = response.content.decode()
+            self.assertLess(html.index(theme_init), html.index(stylesheet))
 
     def test_progress_scripts_are_loaded_only_by_relevant_pages(self):
         template_root = settings.BASE_DIR / "study" / "templates" / "study"

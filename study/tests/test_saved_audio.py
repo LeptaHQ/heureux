@@ -1,4 +1,5 @@
 from dataclasses import asdict
+import hashlib
 from io import StringIO
 from unittest.mock import patch
 
@@ -300,12 +301,26 @@ class SavedWritingAudioTests(TestCase):
     def prepare(self, player, **data):
         return self.client.post(player["prepare_url"], data, content_type="application/json")
 
-    @patch("study.audio.french.synthesize")
-    def test_prompt_display_cleanup_keeps_recording_and_annotations_exact(self, provider):
+    @patch("study.audio.french.synthesize", return_value=(AUDIO, TIMING))
+    def test_prompt_cleanup_excludes_old_audio_and_preserves_original_downloads_and_notes(self, provider):
         question = self.sujet.prompt
+        self.sujet.slug = "janvier-combinaison-9"
         self.sujet.prompt = "Analysez le sujet d'examen suivant : INFOS FAMILLES " + question
-        self.sujet.save(update_fields=["prompt"])
-        spec = saved_writing_take(self.sujet)
+        self.sujet.save(update_fields=["slug", "prompt"])
+        card = writing_model_versions(self.sujet, {})[0]
+        prompt_key = hashlib.sha256(self.sujet.prompt.encode()).hexdigest()[:16]
+        spec = text_narration_spec(
+            narration_group(self.sujet.pk, f"prompt-{prompt_key}-{card['key']}"),
+            f"{self.sujet.prompt}\n\n{narration_text(card['content']['body'])}",
+        )
+        EO3Narration.objects.create(
+            pk=spec.fingerprint, group=spec.group, voice_id=spec.voice_id,
+            model_id=spec.model_id, audio=AUDIO, timing=TIMING,
+        )
+        FrenchNarration.objects.create(
+            pk=spec.fingerprint, target_group=spec.group, text=spec.text,
+            voice_id=spec.voice_id, model_id=spec.model_id, status="ready",
+        )
         for kind in (AnnotationKind.HIGHLIGHT, AnnotationKind.NOTE):
             Annotation.objects.create(
                 user=self.user, task=self.task, kind=kind,
@@ -318,15 +333,48 @@ class SavedWritingAudioTests(TestCase):
         page = self.detail(self.sujet)
         self.assertEqual(page.context["prompt"], question)
         player = page.context["primary_version_card"]["audio"]
-        self.assertTrue(player["ready"])
-        self.assertFalse(player["stale"])
-        self.assertIn(spec.fingerprint, player["url"])
-        self.assertEqual(self.client.get(player["url"]).content, AUDIO)
-        self.assertIn(spec.fingerprint, self.playlist(self.sujet)["tracks"][0]["audio_url"])
+        self.assertFalse(player["ready"])
+        self.assertNotContains(page, spec.fingerprint)
+        self.assertContains(page, "Consigne corrigée")
+        with self.settings(FRENCH_AUDIO_GENERATION_ENABLED=False):
+            self.assertContains(self.detail(self.sujet), "Consigne corrigée")
+        self.assertEqual(self.playlist(self.sujet)["tracks"], [])
+        original_url = reverse("study:ee2_audio", args=[
+            self.sujet.pk, spec.group.rsplit("/", 1)[-1], spec.fingerprint,
+        ])
+        self.assertEqual(self.client.get(original_url).content, AUDIO)
         self.assertEqual(EO3Narration.objects.values().get(pk=spec.fingerprint), recording)
         self.assertEqual(FrenchNarration.objects.values().get(pk=spec.fingerprint), journal)
         self.assertEqual(list(Annotation.objects.order_by("pk").values()), annotations)
         provider.assert_not_called()
+        self.assertEqual(self.prepare(player, confirm_cost=True).json()["error"], "pin_required")
+        provider.assert_not_called()
+        reply = self.prepare(player, confirm_cost=True, pin=AUDIO_PIN)
+        self.assertEqual(reply.status_code, 200, reply.content)
+        prepared = provider.call_args.args[0]
+        self.assertEqual(prepared.text, f"{question}\n\n{narration_text(card['content']['body'])}")
+        self.assertNotEqual(prepared.fingerprint, spec.fingerprint)
+        self.assertIn(prepared.fingerprint, self.playlist(self.sujet)["tracks"][0]["audio_url"])
+        self.assertNotContains(self.detail(self.sujet), "Consigne corrigée")
+        self.assertEqual(self.client.get(original_url).content, AUDIO)
+        self.assertEqual(list(Annotation.objects.order_by("pk").values()), annotations)
+        provider.assert_called_once_with(prepared, timing=True)
+
+    def test_prefix_only_alias_uses_the_same_clean_source_as_its_canonical(self):
+        canonical = factories.make_writing_sujet(self.task, prompt="Racontez votre expérience.")
+        alias = factories.make_writing_sujet(
+            self.task, prompt="Analysez le sujet d'examen suivant : INFOS FAMILLES Racontez votre expérience.",
+        )
+        cards = writing_model_versions(canonical, {})
+        clean = response_sources(canonical, canonical, cards, None, self.user.pk)
+        self.assertEqual(response_sources(alias, canonical, cards, None, self.user.pk), clean)
+        private = PersonalWritingResponse.objects.create(
+            user=self.user, sujet=canonical, body="Mon expérience privée.",
+        )
+        sources = response_sources(alias, canonical, cards, private, self.user.pk)
+        self.assertEqual(sources["personal"].owner_id, self.user.pk)
+        self.assertEqual(sources["personal"].text, "Racontez votre expérience.\n\nMon expérience privée.")
+        self.assertIsNone(sources["model-1"].owner_id)
 
     @patch("study.audio.french.synthesize", return_value=(AUDIO, TIMING))
     def test_confirmed_generation_reads_prompt_then_saved_response_and_reuses_the_download(self, provider):

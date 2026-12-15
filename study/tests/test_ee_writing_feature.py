@@ -86,6 +86,18 @@ class EeWritingContentTests(SimpleTestCase):
             with self.subTest(text=text):
                 self.assertEqual(display_writing_prompt(text), text)
 
+    def test_monthly_and_aggregate_sources_contain_no_extraction_prefixes(self):
+        for tache in (1, 2):
+            directory = content.EE_TACHE_DIRS[tache]
+            paths = [*sorted((directory / "subjects").glob("*.json"))]
+            paths.extend(directory / f"sujets-2025.{extension}" for extension in ("json", "md"))
+            for path in paths:
+                with self.subTest(path=path):
+                    source = path.read_text(encoding="utf-8")
+                    self.assertNotIn("Analysez le sujet d'examen suivant", source)
+                    self.assertNotIn("INFOS FAMILLES", source)
+                    self.assertNotIn("Copier le sujet", source)
+
     def test_default_examiner_prompts_are_loaded_once_per_process(self):
         content._load_default_ee_ai_examiner_prompt.cache_clear()
 
@@ -448,6 +460,38 @@ class EeWritingImportPreservationTests(TestCase):
         self.task_by_slug = {"ee/tache-1": self.task}
         self.categories = content.load_ee_writing_categories(1)
         self.user = factories.make_user("ee-writing-import")
+
+    def test_prompt_cleanup_updates_existing_subject_without_changing_saved_work(self):
+        source = next(
+            sujet for category in self.categories for sujet in category.sujets
+            if sujet.slug == "decembre-combinaison-11"
+        )
+        self.command._import_writing_sujets(self.categories, self.task_by_slug)
+        sujet = WritingSujet.objects.get(task=self.task, slug=source.slug)
+        sujet.prompt = "Analysez le sujet d'examen suivant : " + source.prompt
+        sujet.save(update_fields=["prompt"])
+        canonical = WritingSujet.objects.get(
+            task=self.task, slug=content.ee_writing_canonical_slug_by_slug(1)[source.slug],
+        )
+        PersonalWritingResponse.objects.create(user=self.user, sujet=canonical, body="Mon texte.")
+        WritingSujetCompletion.objects.create(user=self.user, sujet=canonical)
+        for kind in (AnnotationKind.HIGHLIGHT, AnnotationKind.NOTE):
+            Annotation.objects.create(
+                user=self.user, task=self.task, kind=kind,
+                source_key=f"writing-sujet:{canonical.pk}:personal", quote="Mon texte",
+                start_offset=0, end_offset=9, body="Ma note.",
+            )
+        before = {
+            model: list(model.objects.order_by("pk").values())
+            for model in (PersonalWritingResponse, WritingSujetCompletion, Annotation)
+        }
+        for _ in range(2):
+            self.command._import_writing_sujets(self.categories, self.task_by_slug)
+            sujet.refresh_from_db()
+            self.assertEqual(sujet.prompt, source.prompt)
+            self.assertEqual(WritingSujet.objects.get(task=self.task, slug=source.slug).pk, sujet.pk)
+            for model, rows in before.items():
+                self.assertEqual(list(model.objects.order_by("pk").values()), rows)
 
     def test_retiring_an_ee2_alternate_preserves_other_saved_work_without_publishing_it(self):
         task = factories.make_task(self.part, "tache-2")
@@ -1045,8 +1089,23 @@ class EeWritingPageTests(TestCase):
     def setUp(self):
         self.client.force_login(self.user)
 
-    def test_known_prompt_prefixes_are_removed_from_display_and_copy_only(self):
+    def test_known_prompt_prefixes_are_removed_from_sources_database_display_and_copy(self):
+        affected = {
+            1: {"decembre-combinaison-11"},
+            2: {
+                "janvier-combinaison-9", "mars-combinaison-4", "mai-combinaison-3-bis",
+                "octobre-combinaison-3", "decembre-combinaison-2",
+            },
+        }
         for tache, task in self.tasks.items():
+            sources = {
+                content.ee_writing_sujet_slug(source.content_key): source.prompt
+                for month in content.load_ee_writing_months(tache)
+                for source in month.sujets
+            }
+            self.assertTrue(affected[tache] <= sources.keys())
+            for prompt in sources.values():
+                self.assertEqual(display_writing_prompt(prompt), prompt)
             directory = self.client.get(
                 reverse("study:task_browse", args=["ee", task.slug]), {"deduplicate": "0"},
             )
@@ -1056,11 +1115,10 @@ class EeWritingPageTests(TestCase):
                 for row in category["sujets"]
             }
             for sujet in WritingSujet.objects.filter(task=task):
-                expected = sujet.prompt.removeprefix(
-                    "Analysez le sujet d'examen suivant : ",
-                ).removeprefix("INFOS FAMILLES ")
-                if expected == sujet.prompt:
+                if sujet.slug not in affected[tache]:
                     continue
+                expected = sources[sujet.slug]
+                self.assertEqual(sujet.prompt, expected)
                 with self.subTest(tache=tache, sujet=sujet.slug):
                     page = self.client.get(
                         reverse("study:writing_sujet_detail", args=["ee", task.slug, sujet.pk]),

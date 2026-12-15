@@ -92,8 +92,8 @@ et les Tâches 1, 2 et 3 d'une même combinaison portent donc la même clé au p
 - `subject_themes.json` — 13 thèmes (`slug`, `name`, `icon`, `order`) et la table
   `content_key → thème` couvrant **les 138 sujets**.
 - `equivalent_groups.json` — **36 groupes** (104 sujets) publiés sous des
-  consignes équivalentes. Outre les artefacts source (préfixe « Analysez le sujet… »,
-  ponctuation ou bloc accidentellement dupliqué), des paraphrases sont
+  consignes équivalentes. Outre les artefacts source (ponctuation ou bloc
+  accidentellement dupliqué), des paraphrases sont
   explicitement auditées. Le membre
   `canonical` est toujours le plus ancien du groupe ; un sujet n'appartient qu'à un
   seul groupe et tous les membres partagent son thème.

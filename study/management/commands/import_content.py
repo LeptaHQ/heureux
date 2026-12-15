@@ -20,6 +20,7 @@ from django.utils import timezone
 
 from study.catalogue import loader as content
 from study.catalogue.retirement import active_phrases, written_response_ids
+from study.expression.ee.prompts import display_writing_prompt
 from study.expression.eo.tache_2.dialogues import load_tache_two_dialogues
 from study.accounts.services import (
     acquire_study_data_lock,
@@ -403,7 +404,7 @@ class Command(BaseCommand):
                     "category": category.slug,
                     "category_label": category.label,
                     "order": order,
-                    "prompt": sujet.prompt,
+                    "prompt": display_writing_prompt(sujet.prompt),
                     "versions": [
                         (
                             {

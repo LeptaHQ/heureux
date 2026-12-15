@@ -824,7 +824,7 @@ Vous souhaitez proposer à un(e) ami(e) de faire du sport avec vous. Vous lui é
 
 `ee-tache1:decembre:combinaison-11`
 
-Analysez le sujet d'examen suivant : Vous souhaitez fêter votre anniversaire dans un restaurant. Vous invitez vos amis. Vous leur écrivez un courriel pour leur donner toutes les informations nécessaires (lieu, date, horaires, menus, prix) et vous leur demandez une réponse.
+Vous souhaitez fêter votre anniversaire dans un restaurant. Vous invitez vos amis. Vous leur écrivez un courriel pour leur donner toutes les informations nécessaires (lieu, date, horaires, menus, prix) et vous leur demandez une réponse.
 
 ### Combinaison 12
 

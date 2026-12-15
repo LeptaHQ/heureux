@@ -1,6 +1,12 @@
-"""Presentation cleanup without changing saved prompt or recording identities."""
+"""Remove extraction boilerplate from writing prompts and narration inputs."""
 
 import re
+
+
+CORRECTED_EE2_AUDIO_PROMPTS = frozenset({
+    "janvier-combinaison-9", "mars-combinaison-4", "mai-combinaison-3-bis",
+    "octobre-combinaison-3", "decembre-combinaison-2",
+})
 
 
 _PREFIX = re.compile(

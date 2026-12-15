@@ -200,7 +200,7 @@
         "ee-tache2:juillet:combinaison-11"
       ],
       "audit": {
-        "rationale": "Same forum debate on online training, personal course account and both liked/disliked aspects. March has an extraction prefix Analysez le sujet d'examen suivant. July 11 omits en from ce que vous n'en avez pas aimé. July 2 truncates the final phrase to ce que vous n'avez pas; context and authored response unambiguously retain the negative half of liked/disliked, not a different task.",
+        "rationale": "Same forum debate on online training, personal course account and both liked/disliked aspects. July 11 omits en from ce que vous n'en avez pas aimé. July 2 truncates the final phrase to ce que vous n'avez pas; context and authored response unambiguously retain the negative half of liked/disliked, not a different task.",
         "signature_sha256": {
           "ee-tache2:mars:combinaison-4": "97c3b7dba39ddc31ff9296abea1e5ed980c59b4dfdef28665d1ea188395a7090",
           "ee-tache2:avril:combinaison-3": "97c3b7dba39ddc31ff9296abea1e5ed980c59b4dfdef28665d1ea188395a7090",

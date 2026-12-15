@@ -11,6 +11,7 @@ from django.urls import reverse
 from django.utils.html import strip_tags
 
 from study.audio.french import EE2_NARRATION_PREFIX, normalize_text
+from study.expression.ee.prompts import display_writing_prompt
 from study.expression.eo.tache_3.audio import (
     NarrationError, NarrationSource, narration_fingerprint, on_demand_enabled,
     saved_narrations, text_narration_spec,
@@ -38,8 +39,8 @@ def narration_text(body):
 
 
 def response_sources(sujet, canonical, cards, personal, user_id):
-    prompt = normalize_text(sujet.prompt)
-    sujet_id = canonical.pk if prompt == normalize_text(canonical.prompt) else sujet.pk
+    prompt = normalize_text(display_writing_prompt(sujet.prompt))
+    sujet_id = canonical.pk if prompt == normalize_text(display_writing_prompt(canonical.prompt)) else sujet.pk
     prompt_key = hashlib.sha256(prompt.encode("utf-8")).hexdigest()[:16]
 
     def source(track, body, owner=None):

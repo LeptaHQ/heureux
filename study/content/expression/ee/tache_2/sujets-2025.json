@@ -62,7 +62,7 @@
           "id": 289,
           "combinaison": "Combinaison 9",
           "key": "ee-tache2:janvier:combinaison-9",
-          "prompt": "Analysez le sujet d'examen suivant : INFOS FAMILLES Vivre avec une personne âgée : comment faire ? Notre site cherche des témoignages. Vous avez vécu avec une personne âgée. Vous racontez votre expérience."
+          "prompt": "Vivre avec une personne âgée : comment faire ? Notre site cherche des témoignages. Vous avez vécu avec une personne âgée. Vous racontez votre expérience."
         },
         {
           "id": 290,
@@ -129,7 +129,7 @@
           "id": 330,
           "combinaison": "Combinaison 4",
           "key": "ee-tache2:mars:combinaison-4",
-          "prompt": "Analysez le sujet d'examen suivant : Vous avez lu sur un forum un débat concernant les formations en ligne. Écrivez un message en décrivant votre expérience (cours de langue, formation professionnelle, etc.). Donnez votre avis sur ce que vous avez aimé et ce que vous n’en avez pas aimé."
+          "prompt": "Vous avez lu sur un forum un débat concernant les formations en ligne. Écrivez un message en décrivant votre expérience (cours de langue, formation professionnelle, etc.). Donnez votre avis sur ce que vous avez aimé et ce que vous n’en avez pas aimé."
         },
         {
           "id": 331,
@@ -347,7 +347,7 @@
           "id": 326,
           "combinaison": "Combinaison 3",
           "key": "ee-tache2:mai:combinaison-3-bis",
-          "prompt": "Analysez le sujet d'examen suivant : www.manger-international.com Ce mois-ci, nous nous intéressons aux habitudes alimentaires dans le monde. Racontez-nous comment mangent les habitants de votre pays ! Les 10 premiers témoignages seront publiés sur notre site ! Vous avez lu cette annonce. Vous écrivez un article pour les lecteurs du site www.manger-international.com. Vous expliquez comment mangent les habitants de votre pays et vous indiquez quelles habitudes vous plaisent ou vous déplaisent, et pourquoi ?"
+          "prompt": "www.manger-international.com Ce mois-ci, nous nous intéressons aux habitudes alimentaires dans le monde. Racontez-nous comment mangent les habitants de votre pays ! Les 10 premiers témoignages seront publiés sur notre site ! Vous avez lu cette annonce. Vous écrivez un article pour les lecteurs du site www.manger-international.com. Vous expliquez comment mangent les habitants de votre pays et vous indiquez quelles habitudes vous plaisent ou vous déplaisent, et pourquoi ?"
         },
         {
           "id": 667,
@@ -700,7 +700,7 @@
           "id": 355,
           "combinaison": "Combinaison 3",
           "key": "ee-tache2:octobre:combinaison-3",
-          "prompt": "INFOS FAMILLES Vivre avec une personne âgée : comment faire ? Notre site cherche des témoignages. Vous avez vécu avec une personne âgée. Vous racontez votre expérience."
+          "prompt": "Vivre avec une personne âgée : comment faire ? Notre site cherche des témoignages. Vous avez vécu avec une personne âgée. Vous racontez votre expérience."
         },
         {
           "id": 356,
@@ -804,7 +804,7 @@
           "id": 278,
           "combinaison": "Combinaison 2",
           "key": "ee-tache2:decembre:combinaison-2",
-          "prompt": "INFOS FAMILLES Vivre avec une personne âgée : comment faire ? Notre site cherche des témoignages. Vous avez vécu avec une personne âgée. Vous racontez votre expérience."
+          "prompt": "Vivre avec une personne âgée : comment faire ? Notre site cherche des témoignages. Vous avez vécu avec une personne âgée. Vous racontez votre expérience."
         },
         {
           "id": 279,

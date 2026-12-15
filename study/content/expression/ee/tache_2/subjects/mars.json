@@ -34,7 +34,7 @@
       "id": 330,
       "combinaison": "Combinaison 4",
       "key": "ee-tache2:mars:combinaison-4",
-      "prompt": "Analysez le sujet d'examen suivant : Vous avez lu sur un forum un débat concernant les formations en ligne. Écrivez un message en décrivant votre expérience (cours de langue, formation professionnelle, etc.). Donnez votre avis sur ce que vous avez aimé et ce que vous n’en avez pas aimé."
+      "prompt": "Vous avez lu sur un forum un débat concernant les formations en ligne. Écrivez un message en décrivant votre expérience (cours de langue, formation professionnelle, etc.). Donnez votre avis sur ce que vous avez aimé et ce que vous n’en avez pas aimé."
     },
     {
       "id": 331,

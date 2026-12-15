@@ -58,7 +58,7 @@ Bonjour, Vous avez pris des cours dans notre salle de sport. Donnez-nous votre a
 
 `ee-tache2:janvier:combinaison-9`
 
-Analysez le sujet d'examen suivant : INFOS FAMILLES Vivre avec une personne âgée : comment faire ? Notre site cherche des témoignages. Vous avez vécu avec une personne âgée. Vous racontez votre expérience.
+Vivre avec une personne âgée : comment faire ? Notre site cherche des témoignages. Vous avez vécu avec une personne âgée. Vous racontez votre expérience.
 
 ### Combinaison 10
 
@@ -122,7 +122,7 @@ Vous avez participé à un événement qui vous a marqué (anniversaire, mariage
 
 `ee-tache2:mars:combinaison-4`
 
-Analysez le sujet d'examen suivant : Vous avez lu sur un forum un débat concernant les formations en ligne. Écrivez un message en décrivant votre expérience (cours de langue, formation professionnelle, etc.). Donnez votre avis sur ce que vous avez aimé et ce que vous n’en avez pas aimé.
+Vous avez lu sur un forum un débat concernant les formations en ligne. Écrivez un message en décrivant votre expérience (cours de langue, formation professionnelle, etc.). Donnez votre avis sur ce que vous avez aimé et ce que vous n’en avez pas aimé.
 
 ### Combinaison 5
 
@@ -334,7 +334,7 @@ COURRIER DES LECTEURS Tout quitter pour partir en voyage pendant un an: bonne ou
 
 `ee-tache2:mai:combinaison-3-bis`
 
-Analysez le sujet d'examen suivant : www.manger-international.com Ce mois-ci, nous nous intéressons aux habitudes alimentaires dans le monde. Racontez-nous comment mangent les habitants de votre pays ! Les 10 premiers témoignages seront publiés sur notre site ! Vous avez lu cette annonce. Vous écrivez un article pour les lecteurs du site www.manger-international.com. Vous expliquez comment mangent les habitants de votre pays et vous indiquez quelles habitudes vous plaisent ou vous déplaisent, et pourquoi ?
+www.manger-international.com Ce mois-ci, nous nous intéressons aux habitudes alimentaires dans le monde. Racontez-nous comment mangent les habitants de votre pays ! Les 10 premiers témoignages seront publiés sur notre site ! Vous avez lu cette annonce. Vous écrivez un article pour les lecteurs du site www.manger-international.com. Vous expliquez comment mangent les habitants de votre pays et vous indiquez quelles habitudes vous plaisent ou vous déplaisent, et pourquoi ?
 
 ### Combinaison 4
 
@@ -672,7 +672,7 @@ Vous avez participé à une brocante (achat / vente de produits d’occasion) da
 
 `ee-tache2:octobre:combinaison-3`
 
-INFOS FAMILLES Vivre avec une personne âgée : comment faire ? Notre site cherche des témoignages. Vous avez vécu avec une personne âgée. Vous racontez votre expérience.
+Vivre avec une personne âgée : comment faire ? Notre site cherche des témoignages. Vous avez vécu avec une personne âgée. Vous racontez votre expérience.
 
 ### Combinaison 4
 
@@ -770,7 +770,7 @@ Vous avez assisté à un festival de cinéma. Vous avez vu plusieurs films. Sur 
 
 `ee-tache2:decembre:combinaison-2`
 
-INFOS FAMILLES Vivre avec une personne âgée : comment faire ? Notre site cherche des témoignages. Vous avez vécu avec une personne âgée. Vous racontez votre expérience.
+Vivre avec une personne âgée : comment faire ? Notre site cherche des témoignages. Vous avez vécu avec une personne âgée. Vous racontez votre expérience.
 
 ### Combinaison 3
 

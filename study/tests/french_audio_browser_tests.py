@@ -872,6 +872,57 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
                 dialog.get_by_role("button", name="Annuler", exact=True).click()
                 expect(dialog).to_be_hidden()
 
+    def test_ee2_tablet_portrait_gives_the_prompt_player_and_answer_the_full_width(self):
+        task = factories.make_task(factories.make_part("ee"), "tache-2")
+        factories.make_writing_sujet(task, order=1)
+        sujet = factories.make_writing_sujet(task, order=2)
+        factories.make_writing_sujet(task, order=3)
+        self.cached_audio(saved_writing_take(sujet), 20)
+        self.page.set_viewport_size({"width": 930, "height": 1240})
+        self.page.goto(self.live_server_url + reverse(
+            "study:writing_sujet_detail", args=["ee", task.slug, sujet.pk],
+        ))
+        grid = self.page.locator(".detail-grid")
+        prompt = grid.locator(".ee-subject-consigne")
+        player = grid.locator("#ee2-response-player .eo3-audio__row")
+        answer = grid.locator(".section-card--model")
+        progress = grid.locator(".response-sidebar-card--status")
+        text = answer.locator(".t1-response__body")
+        font_size = "el => parseFloat(getComputedStyle(el).fontSize)"
+        original_size = text.evaluate(font_size)
+        normal = answer.bounding_box()
+        self.assertGreater(progress.bounding_box()["x"], normal["x"] + normal["width"])
+
+        self.page.locator("[data-nav-more] summary").click()
+        self.page.get_by_role("button", name="Tablette", exact=True).click()
+        self.page.keyboard.press("Escape")
+        for width, height in ((930, 1240), (1024, 1366), (1404, 1872)):
+            with self.subTest(width=width):
+                self.page.set_viewport_size({"width": width, "height": height})
+                bounds = grid.bounding_box()
+                self.assertGreater(bounds["width"], width * 0.9)
+                bottom = bounds["y"]
+                for block in (prompt, player, answer, progress):
+                    box = block.bounding_box()
+                    self.assertAlmostEqual(box["x"], bounds["x"], delta=1)
+                    self.assertAlmostEqual(box["width"], bounds["width"], delta=1)
+                    self.assertGreaterEqual(box["y"], bottom)
+                    bottom = box["y"] + box["height"]
+                self.assertGreater(text.evaluate(font_size), original_size)
+                self.assertGreater(prompt.locator("p").evaluate(font_size), original_size)
+                self.assertGreaterEqual(player.locator("[data-eo3-toggle]").bounding_box()["height"], 44)
+                self.assertTrue(self.page.evaluate(
+                    "document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1"
+                ))
+
+        self.page.set_viewport_size({"width": 1240, "height": 930})
+        landscape = answer.bounding_box()
+        self.assertGreater(progress.bounding_box()["x"], landscape["x"] + landscape["width"])
+        self.assertEqual(text.evaluate(font_size), original_size)
+        self.page.set_viewport_size({"width": 930, "height": 1240})
+        self.assertGreater(progress.bounding_box()["y"], answer.bounding_box()["y"])
+        self.assertGreater(text.evaluate(font_size), original_size)
+
     def test_ee2_timed_player_controls_and_read_along_follow_the_active_card(self):
         task = factories.make_task(factories.make_part("ee"), "tache-2")
         factories.make_writing_sujet(task, order=1)

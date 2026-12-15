@@ -735,6 +735,12 @@ saved highlights, shades the current selection, and shows the spoken word in
 white on black. It removes animations and smooth scrolling without changing
 the read-along setting.
 
+**Mise en page** is saved separately in the same browser. **Auto** keeps the
+usual responsive layout. **Mobile** keeps reading pages in a narrow column.
+**Tablette** uses the full width in portrait, with larger text and audio
+controls. Subject progress and any hints follow the response. Rotating to
+landscape restores the usual layout without changing either preference.
+
 ## Notes and highlights
 
 On desktop, **Notes / Surlignages** stays centered between **Flouter** and the

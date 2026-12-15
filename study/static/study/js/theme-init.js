@@ -4,37 +4,50 @@
   var themeColor = document.querySelector('meta[name="theme-color"]');
   var brandColor = themeColor.content;
 
-  function syncOption(button) {
-    button.setAttribute("aria-pressed", String(button.dataset.themeOption === root.dataset.theme));
-  }
+  function initPreference(key, values, onChange) {
+    var option = key + "Option";
+    var buttons = [];
 
-  function applyTheme(name) {
-    root.dataset.theme = name === "dark" || name === "reader" ? name : "light";
-    themeColor.content = name === "reader" ? "#ffffff" : brandColor;
-    document.querySelectorAll("[data-theme-option]").forEach(syncOption);
-  }
+    function syncOption(button) {
+      button.setAttribute("aria-pressed", String(button.dataset[option] === root.dataset[key]));
+    }
 
-  function restoreTheme() {
-    try { applyTheme(localStorage.getItem("theme")); } catch (error) {}
-  }
+    function apply(value) {
+      root.dataset[key] = values.includes(value) ? value : values[0];
+      if (onChange) onChange(root.dataset[key]);
+      buttons.forEach(syncOption);
+    }
 
-  // Paint the right palette before loading CSS, including on the offline page.
-  restoreTheme();
-  window.addEventListener("pageshow", function (event) {
-    if (event.persisted) restoreTheme();
-  });
-  window.addEventListener("storage", function (event) {
-    if (event.key === "theme" || event.key === null) restoreTheme();
-  });
-  document.addEventListener("DOMContentLoaded", function () {
-    document.querySelectorAll("[data-theme-option]").forEach(function (button) {
-      syncOption(button);
-      button.addEventListener("click", function () {
-        applyTheme(button.dataset.themeOption);
-        try { localStorage.setItem("theme", root.dataset.theme); } catch (error) {}
+    function restore() {
+      var saved = root.dataset[key];
+      try { saved = localStorage.getItem(key); } catch (error) {}
+      apply(saved);
+    }
+
+    restore();
+    window.addEventListener("pageshow", function (event) {
+      if (event.persisted) restore();
+    });
+    window.addEventListener("storage", function (event) {
+      if (event.key === key || event.key === null) restore();
+    });
+    document.addEventListener("DOMContentLoaded", function () {
+      buttons = document.querySelectorAll("[data-" + key + "-option]");
+      buttons.forEach(function (button) {
+        syncOption(button);
+        button.addEventListener("click", function () {
+          apply(button.dataset[option]);
+          try { localStorage.setItem(key, root.dataset[key]); } catch (error) {}
+        });
       });
     });
+  }
+
+  // Restore both choices before CSS loads, including on the offline page.
+  initPreference("theme", ["light", "dark", "reader"], function (name) {
+    themeColor.content = name === "reader" ? "#ffffff" : brandColor;
   });
+  initPreference("layout", ["auto", "mobile", "tablet"]);
 
   try {
     var preference = root.getAttribute("data-collection-view-preference")

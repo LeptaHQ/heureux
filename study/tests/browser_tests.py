@@ -5890,6 +5890,46 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         account.click()
         expect(selected).to_have_text("Clair")
 
+    def test_reading_layout_is_saved_and_synced_separately_from_appearance(self):
+        self.page.set_viewport_size({"width": 320, "height": 568})
+        self.page.get_by_role("button", name="Ouvrir le menu").click()
+        account = self.page.locator("[data-nav-more] summary")
+        account.click()
+        layout = self.page.get_by_role("group", name="Mise en page")
+        selected = layout.get_by_role("button", pressed=True)
+        expect(selected).to_have_text("Auto")
+        self.page.get_by_role("button", name="Liseuse", exact=True).click()
+        layout.get_by_role("button", name="Mobile").press("Enter")
+        expect(selected).to_have_text("Mobile")
+        expect(selected.locator('[data-icon="check"]')).to_be_visible()
+        self.assert_no_horizontal_overflow()
+
+        self.page.set_viewport_size({"width": 1024, "height": 1366})
+        lesson = load_course_catalog().lessons[0]
+        self.page.goto(self.live_server_url + reverse("study:course_lesson", args=[lesson.slug]))
+        account.click()
+        expect(selected).to_have_text("Mobile")
+        article = self.page.locator(".learn-lesson-content")
+        overview = self.page.locator(".course-reading-intro")
+        compact, intro = article.bounding_box(), overview.bounding_box()
+        self.assertGreaterEqual(compact["y"], intro["y"] + intro["height"])
+
+        other = self.context.new_page()
+        other.set_viewport_size(self.page.viewport_size)
+        other.goto(self.live_server_url + reverse("study:dashboard"))
+        other.locator("[data-nav-more] summary").click()
+        other.get_by_role("button", name="Tablette", exact=True).click()
+        expect(selected).to_have_text("Tablette")
+        expect(self.page.locator("html")).to_have_attribute("data-theme", "reader")
+        wide, intro = article.bounding_box(), overview.bounding_box()
+        self.assertGreater(wide["width"], compact["width"])
+        self.assertGreaterEqual(wide["y"], intro["y"] + intro["height"])
+        self.assert_no_horizontal_overflow()
+        layout.get_by_role("button", name="Auto").click()
+        normal = article.bounding_box()
+        self.assertGreater(overview.bounding_box()["x"], normal["x"] + normal["width"])
+        expect(other.locator("html")).to_have_attribute("data-layout", "auto")
+
     def test_account_avatar_stays_circular_across_themes_and_responsive_layouts(self):
         for width in (320, 390, 760, 761, 1183):
             self.page.set_viewport_size({"width": width, "height": 844})

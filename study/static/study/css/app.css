@@ -1197,7 +1197,7 @@ h2 { font-size: 1.3rem; letter-spacing: -0.01em; }
   padding: 0.45rem 0.65rem 0.35rem;
 }
 .nav__account small,
-.nav__appearance > span {
+.nav__preference > span {
   color: var(--text-faint);
   font-size: 0.78rem;
   font-weight: 700;
@@ -1215,33 +1215,32 @@ h2 { font-size: 1.3rem; letter-spacing: -0.01em; }
   margin: 0.2rem 0.35rem;
   background: var(--border);
 }
-.nav__appearance {
-  display: flex;
-  flex-wrap: wrap;
+.nav__preference {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0.35rem;
   padding: 0.45rem 0.15rem;
 }
-.nav__appearance > span {
-  flex-basis: 100%;
+.nav__preference > span {
+  grid-column: 1 / -1;
   padding-left: 0.5rem;
 }
-.nav__appearance button {
+.nav__preference button {
   --icon-color: currentColor;
   --icon-check-color: currentColor;
-  flex: 1 0 auto;
-  width: auto;
+  min-height: 44px;
   justify-content: center;
-  gap: 0.3rem;
-  padding-inline: 0.4rem;
+  gap: 0.25rem;
+  padding-inline: 0.2rem;
   border: 1px solid var(--border);
   background: var(--surface);
   color: var(--text);
   font-weight: 600;
 }
-.nav__appearance .ui-icon { width: 1rem; height: 1rem; }
-.nav__appearance [aria-pressed="false"] [data-icon="check"],
-.nav__appearance [aria-pressed="true"] .ui-icon:not([data-icon="check"]) { display: none; }
-.nav__menu .nav__appearance button[aria-pressed="true"] {
+.nav__preference .ui-icon { width: 1rem; height: 1rem; }
+.nav__preference [aria-pressed="false"] [data-icon="check"],
+.nav__preference [aria-pressed="true"] .ui-icon:not([data-icon="check"]) { display: none; }
+.nav__menu .nav__preference button[aria-pressed="true"] {
   border-color: var(--primary);
   background: var(--primary);
   color: var(--primary-ink);
@@ -18585,6 +18584,114 @@ button.custom-select__button {
   .learn-lesson-nav__link--next {
     text-align: left;
   }
+}
+
+/* ---------- Reading layouts, independent of the colour theme ---------- */
+[data-layout="mobile"] .container:has(
+  .detail-grid, .ce-question-layout, .learn-lesson-content, .ee1-writing-editor, .eo1-response
+) {
+  max-width: 42rem;
+}
+[data-layout="mobile"] :is(.detail-grid, .ce-question-layout, .course-reading-layout, .ee1-writing-editor) {
+  grid-template-columns: minmax(0, 1fr);
+}
+[data-layout="mobile"] .course-reading-layout > * {
+  grid-area: auto;
+  position: static;
+  max-height: none;
+  overflow: visible;
+}
+
+@media (min-width: 600px) and (orientation: portrait) {
+  html[data-layout="tablet"] {
+    --maxw: 90rem;
+    font-size: clamp(100%, 1.7vw, 137.5%);
+  }
+  [data-layout="tablet"] body { font-size: max(17px, 1rem); }
+  [data-layout="tablet"] :is(
+    .detail-grid, .answer-columns, .detail-side, .ce-question-layout, .course-reading-layout, .ee1-writing-editor
+  ) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+  [data-layout="tablet"] .course-reading-layout > * {
+    grid-area: auto;
+    position: static;
+    max-width: none;
+    max-height: none;
+    overflow: visible;
+  }
+  [data-layout="tablet"] .answer-columns > .tache-two-consigne {
+    align-items: center;
+    row-gap: 0.35rem;
+    padding: 1rem 1.4rem;
+  }
+  [data-layout="tablet"] .answer-columns > .tache-two-consigne > div { display: contents; }
+  [data-layout="tablet"] .answer-columns > .tache-two-consigne p { grid-column: 1 / -1; }
+  [data-layout="tablet"] :is(.tache-two-consigne p, .eo1-response__body, .learn-lesson-content) {
+    max-width: none;
+  }
+  [data-layout="tablet"] :is(
+    .tache-two-consigne p, .t1-response__body, .ee-source-doc p, .answer-columns .spine-text,
+    .arg--full .arg__idea, .arg--full .arg__part, .eo1-response__body,
+    .eo2-dialogue__question, .eo2-dialogue__boundary p,
+    .ce-study-choice__answer strong, .ce-study-correct-answer strong,
+    .ce-passage-card__text, .ce-answer-card__head h2, .ce-choice__text,
+    .learn-content-section, .learn-content-section__head h2, .learn-example blockquote,
+    .ee1-writing-field textarea, .t1-edit-form__textarea, .response-edit-field textarea
+  ) {
+    font-size: clamp(1.25rem, 2.35vw, 2rem);
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+  }
+  [data-layout="tablet"] :is(
+    .subject-hints__english, .subject-hints__french, .course-reading-intro, .learn-example figcaption
+  ) {
+    font-size: clamp(1rem, 1.85vw, 1.5rem);
+    line-height: 1.55;
+  }
+  [data-layout="tablet"] :is(
+    .detail-grid .spine-label, .subject-progress-control .progress-status, .eo3-audio__time, .eo3-speed__button
+  ) {
+    font-size: clamp(0.92rem, 1.6vw, 1.25rem);
+  }
+  [data-layout="tablet"] :is(.response-batches__head, .response-sidebar-card--status) {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+  }
+  [data-layout="tablet"] .response-sidebar-card--status > .subject-progress-control {
+    flex: auto;
+    margin: 0;
+  }
+  [data-layout="tablet"] .response-sidebar-card--status > :not(.spine-label, .subject-progress-control) {
+    flex-basis: 100%;
+  }
+  [data-layout="tablet"] .eo3-audio__row :is(.subject-audio-toggle, .eo3-audio__nav, .eo3-audio__restart),
+  [data-layout="tablet"] .writing-response-controls :is(.icon-button, .read-aloud-action),
+  [data-layout="tablet"] .subject-progress-control__action :is(.subject-completion-check, .subject-practice-link, .icon-button),
+  [data-layout="tablet"] .tache-two-consigne__actions .icon-button {
+    flex: none;
+    width: 2.75rem;
+    height: 2.75rem;
+  }
+  [data-layout="tablet"] .writing-response-controls .read-aloud-action { padding: 0; }
+  [data-layout="tablet"] .writing-response-controls .read-aloud-action__icon {
+    width: 100%;
+    height: 100%;
+  }
+  [data-layout="tablet"] .eo3-audio__row .subject-audio-toggle::before,
+  [data-layout="tablet"] .subject-progress-control__action :is(.subject-completion-check button, .subject-practice-link)::before {
+    width: 2.1rem;
+    height: 2.1rem;
+  }
+  [data-layout="tablet"] .subject-progress-control__action .ui-icon,
+  [data-layout="tablet"] :is(.writing-response-controls, .tache-two-consigne__actions, .eo3-audio__row) svg {
+    width: 1.2rem;
+    height: 1.2rem;
+  }
+  [data-layout="tablet"] .eo3-speed__button { min-height: 2.5rem; }
 }
 
 /* ---------- Liseuse: component palettes and non-colour cues ---------- */

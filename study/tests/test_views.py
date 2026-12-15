@@ -165,9 +165,11 @@ class PWATests(TestCase):
     def test_manifest(self):
         r = self.client.get("/manifest.webmanifest")
         self.assertEqual(r.status_code, 200)
-        body = r.content.decode()
-        self.assertIn("Heureux", body)
-        self.assertIn('"start_url": "/"', body)
+        manifest = r.json()
+        self.assertEqual(manifest["name"], "Heureux")
+        self.assertEqual(manifest["start_url"], "/")
+        self.assertEqual(manifest["display"], "standalone")
+        self.assertEqual(manifest["orientation"], "any")
 
     def test_service_worker(self):
         r = self.client.get("/sw.js")

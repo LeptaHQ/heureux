@@ -98,6 +98,14 @@
     <rect x="4" y="4" width="16" height="12" rx="1.5"/>
     <path d="M2.5 19h19M8.5 19l.8-3h5.4l.8 3"/>
   </symbol>
+  <symbol id="icon-smartphone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="6" y="2" width="12" height="20" rx="2.5"/>
+    <path d="M11 18.5h2"/>
+  </symbol>
+  <symbol id="icon-tablet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3.5" y="2" width="17" height="20" rx="2"/>
+    <path d="M7.5 7h9M7.5 11h9M7.5 15h5"/>
+  </symbol>
   <symbol id="icon-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="12" cy="12" r="9"/>
     <path d="M3 12h18M12 3c2.3 2.5 3.5 5.5 3.5 9S14.3 18.5 12 21M12 3C9.7 5.5 8.5 8.5 8.5 12S9.7 18.5 12 21"/>

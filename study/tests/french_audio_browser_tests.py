@@ -923,29 +923,53 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.assertGreater(progress.bounding_box()["y"], answer.bounding_box()["y"])
         self.assertGreater(text.evaluate(font_size), original_size)
 
-    def test_ee2_read_along_scrolls_the_turned_page_on_a_locked_screen(self):
+    def test_ee2_reader_follows_whole_sentences_across_formatting_and_seeks(self):
         task = factories.make_task(factories.make_part("ee"), "tache-2")
         sujet = factories.make_writing_sujet(
-            task, prompt="Racontez votre voyage.", versions=("Bonjour.\n\n" * 16 + "Enfin, nous sommes arrivés.",),
+            task, prompt="Racontez votre voyage.",
+            versions=("Bonjour.\n\n" * 16 + "Enfin, nous **sommes** arrivés. Le soleil brille.",),
         )
         self.cached_audio(saved_writing_take(sujet, timing=[
-            [["Racontez", 0, 150]], [["Enfin", 200, 5000]],
+            [["Racontez", 0, 150]],
+            [["Enfin", 200, 2000], ["nous", 2000, 3000], ["sommes", 3000, 4000],
+             ["arrivés", 4000, 5000], ["Le", 5000, 6000], ["soleil", 6000, 7000], ["brille", 7000, 8000]],
         ]), 20)
         self.page.add_init_script("""
-            Object.defineProperty(screen, "orientation", {value: undefined});
-            localStorage.setItem("orientation", "landscape");
             localStorage.setItem("theme", "reader");
+            localStorage.setItem("readerAudio", "sentence");
         """)
         self.page.goto(self.live_server_url + reverse(
             "study:writing_sujet_detail", args=["ee", task.slug, sujet.pk],
         ))
-        self.page.locator("#ee2-response-player [data-eo3-toggle]").click()
+        player = self.page.locator("#ee2-response-player")
+        answer = self.page.locator("#ee2-response-player-text")
+        before = answer.inner_html()
+        expect(player.get_by_role("button", name="Surligner la phrase lue")).to_be_visible()
+        player.locator("[data-eo3-toggle]").click()
         self.page.wait_for_function("""() => {
-            const word = [...CSS.highlights.get("eo3-reading")][0];
-            if (!word || word.toString() !== "Enfin") return false;
-            const box = word.getBoundingClientRect();
-            return box.left > 0 && box.right < innerWidth - 70;
+            const [phrase] = CSS.highlights.get("eo3-reading");
+            if (!phrase || phrase.toString() !== "Enfin, nous sommes arrivés.") return false;
+            const box = phrase.getBoundingClientRect();
+            return box.top > 60 && box.bottom < innerHeight;
         }""")
+        audio = player.locator("audio")
+        audio.evaluate("""audio => {
+            audio.pause();
+            window.firstPhrase = [...CSS.highlights.get("eo3-reading")][0];
+            audio.currentTime = 3.5;
+        }""")
+        self.page.wait_for_function("() => !document.querySelector('[data-eo3-audio]').seeking")
+        self.assertTrue(self.page.evaluate("CSS.highlights.get('eo3-reading').has(firstPhrase)"))
+        audio.evaluate("audio => { audio.currentTime = 6.5; }")
+        self.page.wait_for_function("""() => [...CSS.highlights.get("eo3-reading")][0]?.toString() === "Le soleil brille." """)
+        self.page.locator("[data-nav-toggle]").click()
+        self.page.locator("[data-nav-more] summary").click()
+        self.page.get_by_role("button", name="Réglages de lecture", exact=True).click()
+        self.page.get_by_role("button", name="Mot par mot").click()
+        self.page.keyboard.press("Escape")
+        expect(player.get_by_role("button", name="Surligner le mot lu")).to_be_visible()
+        self.assertEqual(self.page.evaluate("[...CSS.highlights.get('eo3-reading')][0].toString()"), "soleil")
+        self.assertEqual(answer.inner_html(), before)
 
     def test_ee2_timed_player_controls_and_read_along_follow_the_active_card(self):
         task = factories.make_task(factories.make_part("ee"), "tache-2")

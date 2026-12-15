@@ -101,6 +101,19 @@
     return parts;
   }
 
+  function sentenceSegments(text) {
+    if (typeof Intl !== "undefined" && Intl.Segmenter) {
+      return Array.from(new Intl.Segmenter("fr", { granularity: "sentence" }).segment(text));
+    }
+    var parts = [];
+    var pattern = /[^.!?…\r\n]+[.!?…]*[»”"]*/g;
+    var match;
+    while ((match = pattern.exec(text))) {
+      parts.push({ index: match.index, segment: match[0] });
+    }
+    return parts.length ? parts : [{ index: 0, segment: text }];
+  }
+
   function chunks(text) {
     var normalized = String(text || "")
       .replace(/\u00a0/g, " ")
@@ -110,18 +123,8 @@
       .trim();
     if (!normalized) return [];
 
-    var sentences;
-    if (typeof Intl !== "undefined" && Intl.Segmenter) {
-      var segmenter = new Intl.Segmenter("fr", { granularity: "sentence" });
-      sentences = Array.from(segmenter.segment(normalized)).map(
-        function (part) { return part.segment.trim(); }
-      );
-    } else {
-      sentences = normalized.match(/[^.!?…]+(?:[.!?…]+|$)/g) || [normalized];
-    }
-
-    return sentences.reduce(function (parts, sentence) {
-      return parts.concat(splitLongSegment(sentence));
+    return sentenceSegments(normalized).reduce(function (parts, sentence) {
+      return parts.concat(splitLongSegment(sentence.segment));
     }, []).filter(Boolean);
   }
 
@@ -142,6 +145,7 @@
     refreshVoices: refreshVoices,
     preferredVoice: preferredVoice,
     isFeminineVoice: isFeminineVoice,
+    sentenceSegments: sentenceSegments,
     chunks: chunks
   };
   window.HeureuxFrenchSpeech = frenchSpeech;

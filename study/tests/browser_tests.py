@@ -5930,8 +5930,12 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.assertGreater(overview.bounding_box()["x"], normal["x"] + normal["width"])
         expect(other.locator("html")).to_have_attribute("data-layout", "auto")
 
-    def test_orientation_turns_a_locked_tablet_until_the_screen_catches_up(self):
-        self.page.set_viewport_size({"width": 930, "height": 1240})
+    def test_saved_rotation_override_no_longer_turns_or_crops_the_page(self):
+        self.page.evaluate("""() => {
+          localStorage.setItem("orientation", "landscape");
+          localStorage.setItem("layout", "tablet");
+          localStorage.setItem("theme", "reader");
+        }""")
         self.page.add_init_script("""
             window.rotationRequests = [];
             Object.defineProperty(screen, "orientation", {value: {
@@ -5939,62 +5943,101 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
               unlock: () => rotationRequests.push("unlock")
             }});
         """)
-        self.page.reload()
-        account = self.page.locator("[data-nav-more] summary")
-        account.click()
-        self.page.get_by_role("button", name="Liseuse", exact=True).click()
-        self.page.get_by_role("button", name="Tablette", exact=True).click()
-        choices = self.page.get_by_role("group", name="Orientation")
-        selected = choices.get_by_role("button", pressed=True)
-        expect(selected).to_have_text("Auto")
-        choices.get_by_role("button", name="Paysage").press("Enter")
-        expect(selected).to_have_text("Paysage")
-        self.assertEqual(self.page.evaluate("rotationRequests"), ["landscape"])
-        nav = self.page.locator("header.nav")
-        self.assertAlmostEqual(nav.bounding_box()["height"], 1240, delta=1)
-        self.assertEqual(self.page.evaluate("document.body.clientWidth"), 1240)
+        self.page.set_viewport_size({"width": 930, "height": 1240})
+        lesson = load_course_catalog().lessons[0]
+        self.page.goto(self.live_server_url + reverse("study:course_lesson", args=[lesson.slug]))
+        self.page.locator("[data-nav-more] summary").click()
+        expect(self.page.get_by_role("group", name="Orientation")).to_have_count(0)
+        expect(self.page.get_by_role("button", name="Tablette", pressed=True)).to_be_visible()
+        self.page.keyboard.press("Escape")
+        self.assertIsNone(self.page.evaluate("localStorage.getItem('orientation')"))
+        for width, height in ((930, 1240), (1240, 930), (390, 844)):
+            self.page.set_viewport_size({"width": width, "height": height})
+            expect(self.page.locator("html")).to_have_css("transform", "none")
+            self.assertAlmostEqual(self.page.locator("header.nav").bounding_box()["width"], width, delta=1)
+            self.assert_no_horizontal_overflow()
+        self.assertEqual(self.page.evaluate("rotationRequests"), [])
 
-        self.page.goto(self.live_server_url + reverse("study:notes_overview"))
-        account.click()
-        expect(selected).to_have_text("Paysage")
-        expect(self.page.locator("html")).to_have_attribute("data-theme", "reader")
-        expect(self.page.locator("html")).to_have_attribute("data-layout", "tablet")
-        self.assertEqual(self.page.evaluate("rotationRequests"), ["landscape"])
-        self.page.set_viewport_size({"width": 1240, "height": 930})
-        expect(self.page.locator("html")).to_have_css("transform", "none")
-        self.assertAlmostEqual(nav.bounding_box()["width"], 1240, delta=1)
-        choices.get_by_role("button", name="Portrait").click()
-        self.assertAlmostEqual(nav.bounding_box()["height"], 930, delta=1)
-        choices.get_by_role("button", name="Auto").click()
-        expect(selected).to_have_text("Auto")
-        expect(self.page.locator("html")).to_have_css("transform", "none")
-        self.assertEqual(self.page.evaluate("rotationRequests"), ["landscape", "portrait", "unlock"])
-
-    def test_phone_can_return_to_auto_when_the_browser_refuses_rotation(self):
+    def test_reader_settings_resize_text_not_controls_and_remember_the_choice(self):
         self.page.set_viewport_size({"width": 320, "height": 568})
-        self.page.evaluate("""() => {
-          Object.defineProperty(screen, "orientation", {value: {
-            lock: () => Promise.reject(new DOMException("Fullscreen required", "SecurityError")),
-            unlock: () => {}
-          }});
-        }""")
+        sujet = factories.make_writing_sujet()
+        self.page.goto(self.live_server_url + reverse(
+            "study:writing_sujet_detail", args=["ee", "tache-1", sujet.pk],
+        ))
         toggle = self.page.locator("[data-nav-toggle]")
         account = self.page.locator("[data-nav-more] summary")
         toggle.click()
         account.click()
-        self.page.get_by_role("button", name="Mobile", exact=True).click()
-        choices = self.page.get_by_role("group", name="Orientation")
-        choices.get_by_role("button", name="Paysage").tap()
-        toggle.tap()
-        self.assertEqual(self.page.evaluate("document.body.clientWidth"), 568)
-        self.assertEqual(self.page.evaluate("document.body.clientHeight"), 320)
-        toggle.tap()
-        account.tap()
-        expect(choices.get_by_role("button", pressed=True)).to_have_text("Paysage")
-        choices.get_by_role("button", name="Auto").tap()
-        expect(self.page.locator("html")).to_have_css("transform", "none")
-        expect(self.page.locator("html")).to_have_attribute("data-layout", "mobile")
+        settings = self.page.get_by_role("button", name="Réglages de lecture", exact=True)
+        expect(settings).to_be_hidden()
+        self.page.get_by_role("button", name="Liseuse", exact=True).click()
+        text = self.page.locator(".t1-response__body p").first
+        typography = """el => {
+          const style = getComputedStyle(el), size = parseFloat(style.fontSize);
+          return [size, parseFloat(style.lineHeight) / size];
+        }"""
+        normal, spacing = text.evaluate(typography)
+        height = toggle.bounding_box()["height"]
+        settings.tap()
+        dialog = self.page.get_by_role("dialog", name="Réglages de lecture")
+        expect(dialog).to_be_in_viewport(ratio=0.99)
+        dialog.get_by_role("button", name="Très grand").tap()
+        dialog.get_by_role("button", name="Aéré").tap()
+        dialog.get_by_role("button", name="Désactivé").tap()
+        dialog.get_by_role("button", name="Fermer les réglages de lecture").tap()
+        expect(toggle).to_be_focused()
+        enlarged, leading = text.evaluate(typography)
+        self.assertGreater(enlarged, normal)
+        self.assertGreater(leading, spacing)
+        self.assertEqual(toggle.bounding_box()["height"], height)
         self.assert_no_horizontal_overflow()
+        self.page.reload()
+        self.assertEqual(text.evaluate(typography), [enlarged, leading])
+        self.page.touchscreen.tap(314, 340)
+        self.assertEqual(self.page.evaluate("scrollY"), 0)
+
+    def test_reader_edge_taps_and_paragraph_resume_preserve_selection_and_deep_links(self):
+        task = factories.make_task(factories.make_part("ee"), "tache-2")
+        response = "\n\n".join(f"Étape {i} : on reprend notre balade au bord de la mer." for i in range(32))
+        sujet = factories.make_writing_sujet(task, order=1, versions=(response,))
+        other = factories.make_writing_sujet(task, order=2, versions=(response,))
+        urls = [self.live_server_url + reverse(
+            "study:writing_sujet_detail", args=["ee", task.slug, item.pk],
+        ) for item in (sujet, other)]
+        self.page.goto(urls[0])
+        self.page.touchscreen.tap(382, 420)
+        self.assertEqual(self.page.evaluate("scrollY"), 0)
+        self.page.evaluate("localStorage.setItem('theme', 'reader')")
+        self.page.reload()
+        self.page.touchscreen.tap(382, 420)
+        step = self.page.evaluate("scrollY")
+        self.assertGreater(step, 600)
+        self.assertLess(step, 844 - self.page.locator("header.nav").bounding_box()["height"])
+        self.page.touchscreen.tap(195, 420)
+        self.assertEqual(self.page.evaluate("scrollY"), step)
+        self.page.touchscreen.tap(8, 420)
+        self.assertEqual(self.page.evaluate("scrollY"), 0)
+
+        paragraph = self.page.locator(".t1-response__body p").nth(14)
+        paragraph.evaluate("""p => new Promise(resolve => {
+          window.addEventListener("scroll", () => resolve(), {once: true});
+          scrollBy(0, p.getBoundingClientRect().top - document.querySelector("header.nav").offsetHeight - 12);
+        })""")
+        before = self.page.evaluate("scrollY")
+        paragraph.evaluate("p => getSelection().selectAllChildren(p)")
+        self.page.touchscreen.tap(382, 420)
+        self.assertEqual(self.page.evaluate("scrollY"), before)
+        self.page.goto(urls[1])
+        self.assertEqual(self.page.evaluate("scrollY"), 0)
+        self.page.set_viewport_size({"width": 540, "height": 720})
+        self.page.goto(urls[0] + "#ee-writing-subject-title")
+        expect(self.page.locator("#ee-writing-subject-title")).to_be_in_viewport()
+        self.page.goto(urls[1])
+        self.page.goto(urls[0])
+        expect(paragraph).to_be_in_viewport()
+        top = self.page.locator("header.nav").bounding_box()["height"]
+        self.assertGreaterEqual(paragraph.bounding_box()["y"], top)
+        self.assertLess(paragraph.bounding_box()["y"], top + 40)
 
     def test_account_avatar_stays_circular_across_themes_and_responsive_layouts(self):
         for width in (320, 390, 760, 761, 1183):
@@ -11395,28 +11438,6 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.assertLessEqual(metrics["widthDelta"], 1)
         self.assertTrue(metrics["dotVisible"])
         self.assertEqual(metrics["dotBackground"], "rgb(227, 38, 59)")
-
-    def test_landscape_without_a_rotation_api_keeps_the_pen_and_toolbar_on_target(self):
-        self.page.set_viewport_size({"width": 930, "height": 1240})
-        self.page.add_init_script("""
-            Object.defineProperty(screen, "orientation", {value: undefined});
-            localStorage.setItem("orientation", "landscape");
-        """)
-        self.page.goto(self.live_server_url + reverse("study:review") + "?kind=spine&reset=1")
-        prompt = self.page.locator("#card-front .prompt-text")
-        prompt.dispatch_event("pointermove", {
-            "pointerType": "pen", "isPrimary": True, "clientX": 240, "clientY": 520,
-        })
-        dot = self.page.locator("[data-pen-cursor]").bounding_box()
-        self.assertAlmostEqual(dot["x"] + dot["width"] / 2, 240, delta=1)
-        self.assertAlmostEqual(dot["y"] + dot["height"] / 2, 520, delta=1)
-        self.select_prompt(start=0, end=6)
-        toolbar = self.page.locator("[data-selection-translate]")
-        expect(toolbar).to_be_in_viewport(ratio=0.99)
-        box = toolbar.bounding_box()
-        word = self.page.evaluate("getSelection().getRangeAt(0).getBoundingClientRect().toJSON()")
-        self.assertLess(box["y"], word["bottom"])
-        self.assertGreater(box["y"] + box["height"], word["top"])
 
     def test_pen_pointer_is_red_stable_and_recovers_after_cancel(self):
         self.page.set_viewport_size({"width": 390, "height": 844})

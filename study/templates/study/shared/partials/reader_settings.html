@@ -1,0 +1,42 @@
+<dialog class="form-dialog reader-settings" id="reader-settings" aria-labelledby="reader-settings-title">
+  <header class="form-dialog__header">
+    <div class="form-dialog__heading">
+      <h2 id="reader-settings-title">Réglages de lecture</h2>
+    </div>
+    <button class="icon-button form-dialog__close" type="button" aria-label="Fermer les réglages de lecture" title="Fermer" data-dialog-close autofocus>
+      {% include "study/shared/partials/ui_icon.html" with name="x" only %}
+    </button>
+  </header>
+  <div class="reader-settings__body">
+    <p class="reader-settings__sample">Un peu de lecture<br>chaque matin.</p>
+    <div class="nav__preference reader-settings__sizes" role="group" aria-labelledby="reader-size-label">
+      <span id="reader-size-label">Taille du texte</span>
+      <button class="btn" type="button" data-reader-size-option="small" aria-pressed="false" aria-label="Petit" title="Petit">A</button>
+      <button class="btn" type="button" data-reader-size-option="normal" aria-pressed="true" aria-label="Normal" title="Normal">A</button>
+      <button class="btn" type="button" data-reader-size-option="large" aria-pressed="false" aria-label="Grand" title="Grand">A</button>
+      <button class="btn" type="button" data-reader-size-option="xl" aria-pressed="false" aria-label="Très grand" title="Très grand">A</button>
+    </div>
+    <div class="nav__preference" role="group" aria-labelledby="reader-spacing-label">
+      <span id="reader-spacing-label">Interligne</span>
+      <button class="btn" type="button" data-reader-spacing-option="compact" aria-pressed="false">Serré</button>
+      <button class="btn" type="button" data-reader-spacing-option="normal" aria-pressed="true">Normal</button>
+      <button class="btn" type="button" data-reader-spacing-option="wide" aria-pressed="false">Aéré</button>
+    </div>
+    <div class="nav__preference reader-settings__pair" role="group" aria-labelledby="reader-audio-label">
+      <span id="reader-audio-label">Surlignage audio</span>
+      <button class="btn" type="button" data-reader-audio-option="word" aria-pressed="true">Mot par mot</button>
+      <button class="btn" type="button" data-reader-audio-option="sentence" aria-pressed="false">Par phrase</button>
+    </div>
+    <div class="nav__preference reader-settings__pair" role="group" aria-labelledby="reader-edges-label" aria-describedby="reader-edges-hint">
+      <span id="reader-edges-label">Tourner les pages au toucher</span>
+      <button class="btn" type="button" data-reader-edges-option="on" aria-pressed="true">Activé</button>
+      <button class="btn" type="button" data-reader-edges-option="off" aria-pressed="false">Désactivé</button>
+    </div>
+    <p id="reader-edges-hint">Touchez le bord droit pour avancer, le gauche pour revenir.</p>
+    <div class="nav__preference reader-settings__pair" role="group" aria-labelledby="reader-resume-label">
+      <span id="reader-resume-label">Reprendre la lecture</span>
+      <button class="btn" type="button" data-reader-resume-option="last" aria-pressed="true">Où j’en étais</button>
+      <button class="btn" type="button" data-reader-resume-option="start" aria-pressed="false">Au début</button>
+    </div>
+  </div>
+</dialog>

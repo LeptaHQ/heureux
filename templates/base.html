@@ -205,24 +205,10 @@
                 Tablette
               </button>
             </div>
-            <div class="nav__preference" role="group" aria-labelledby="orientation-label">
-              <span id="orientation-label">Orientation</span>
-              <button type="button" data-orientation-option="auto" aria-pressed="true" title="Suivre la rotation de l’appareil">
-                {% include "study/shared/partials/ui_icon.html" with name="reset" only %}
-                {% include "study/shared/partials/ui_icon.html" with name="check" only %}
-                Auto
-              </button>
-              <button type="button" data-orientation-option="portrait" aria-pressed="false" title="Lire à la verticale">
-                {% include "study/shared/partials/ui_icon.html" with name="smartphone" only %}
-                {% include "study/shared/partials/ui_icon.html" with name="check" only %}
-                Portrait
-              </button>
-              <button type="button" data-orientation-option="landscape" aria-pressed="false" title="Lire à l’horizontale">
-                {% include "study/shared/partials/ui_icon.html" with name="smartphone" only %}
-                {% include "study/shared/partials/ui_icon.html" with name="check" only %}
-                Paysage
-              </button>
-            </div>
+            <button class="nav__reader-settings" type="button" aria-haspopup="dialog" aria-controls="reader-settings" data-dialog-open="reader-settings">
+              <span aria-hidden="true">Aa</span> Réglages de lecture
+              {% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}
+            </button>
             <button class="nav__install" type="button" data-install-app hidden>
               <span>Installer l'application</span>
               <span aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="download" only %}</span>
@@ -255,7 +241,7 @@
       </svg>
     </div>
   {% endif %}
-  <main id="main" class="container">
+  <main id="main" class="container" data-reader-account="{{ request.user.pk }}">
     {% if copilot_notice %}<p class="notice" role="status">{{ copilot_notice }}</p>{% endif %}
     {% block content %}{% endblock %}
   </main>
@@ -441,6 +427,7 @@
   <div class="annotation-toast hidden" role="alert" aria-live="assertive" data-subject-progress-toast data-comprehension-progress-toast data-formulation-progress-toast></div>
   <div class="annotation-toast prompt-copy-toast hidden" role="status" aria-live="polite" data-prompt-copy-toast></div>
 
+  {% include "study/shared/partials/reader_settings.html" %}
   <dialog class="form-dialog confirm-dialog" id="app-confirm-dialog" aria-labelledby="app-confirm-title" data-confirm-dialog>
     <header class="form-dialog__header">
       <div class="form-dialog__heading">
@@ -477,15 +464,16 @@
   </div>
 
   {% if request.user.is_authenticated %}{% include "study/audio/partials/narrator.html" %}{% include "study/audio/partials/audio_pin_dialog.html" %}{% endif %}
-  <script src="{% static 'study/js/audio/speech.js' %}?v=6"></script>
+  <script src="{% static 'study/js/audio/speech.js' %}?v=7"></script>
   <script src="{% static 'study/js/audio/audio-pin.js' %}?v=12"></script>
-  <script src="{% static 'study/js/audio/narration.js' %}?v=7"></script>
+  <script src="{% static 'study/js/audio/narration.js' %}?v=8"></script>
   <script src="{% static 'study/js/expression/eo/tache_3/audio-preparation.js' %}?v=11"></script>
-  <script src="{% static 'study/js/expression/eo/tache_3/eo3-audio.js' %}?v=20"></script>
+  <script src="{% static 'study/js/expression/eo/tache_3/eo3-audio.js' %}?v=21"></script>
   <script src="{% static 'study/js/expression/eo/tache_3/eo3-cached-reader.js' %}?v=5"></script>
-  <script src="{% static 'study/js/review/flashcards.js' %}?v=6"></script>
-  <script src="{% static 'study/js/app.js' %}?v=84"></script>
-  <script src="{% static 'study/js/notes/selection-toolbar.js' %}?v=22"></script>
+  <script src="{% static 'study/js/review/flashcards.js' %}?v=7"></script>
+  <script src="{% static 'study/js/app.js' %}?v=85"></script>
+  <script src="{% static 'study/js/reader.js' %}?v=1"></script>
+  <script src="{% static 'study/js/notes/selection-toolbar.js' %}?v=23"></script>
   <script src="{% static 'study/js/notes/annotations.js' %}?v=45"></script>
   <script src="{% static 'study/js/expression/eo/tache_2/eo2-question-languages.js' %}?v=2"></script>
   <script src="{% static 'study/js/expression/eo/tache_3/eo3-response-languages.js' %}?v=1"></script>

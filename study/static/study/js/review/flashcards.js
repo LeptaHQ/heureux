@@ -151,7 +151,7 @@
     function finishSwipe(event) {
       if (!swipe || event.pointerId !== swipe.id) return;
       var target = swipe.card;
-      var dx = window.HeureuxViewport.pointer(event).x - swipe.x;
+      var dx = event.clientX - swipe.x;
       var axis = swipe.axis;
       swipe = null;
       settle(target);
@@ -219,11 +219,10 @@
       ) {
         return;
       }
-      var point = window.HeureuxViewport.pointer(event);
       swipe = {
         id: event.pointerId,
-        x: point.x,
-        y: point.y,
+        x: event.clientX,
+        y: event.clientY,
         card: targetCard,
         axis: null
       };
@@ -234,9 +233,8 @@
 
     root.addEventListener("pointermove", function (event) {
       if (!swipe || event.pointerId !== swipe.id || !swipe.card) return;
-      var point = window.HeureuxViewport.pointer(event);
-      var dx = point.x - swipe.x;
-      var dy = point.y - swipe.y;
+      var dx = event.clientX - swipe.x;
+      var dy = event.clientY - swipe.y;
       if (!swipe.axis) {
         if (Math.abs(dx) < 10 && Math.abs(dy) < 10) return;
         swipe.axis = Math.abs(dx) > Math.abs(dy) ? "x" : "y";

@@ -1,18 +1,19 @@
 {% load static %}/* Heureux service worker — offline app shell. */
-var CACHE = "heureux-v336";
+var CACHE = "heureux-v337";
 var SHELL = [
   "{% url 'offline' %}",
-  "{% static 'study/css/app.css' %}?v=343",
-  "{% static 'study/js/theme-init.js' %}?v=7",
-  "{% static 'study/js/audio/speech.js' %}?v=6",
+  "{% static 'study/css/app.css' %}?v=344",
+  "{% static 'study/js/theme-init.js' %}?v=8",
+  "{% static 'study/js/audio/speech.js' %}?v=7",
   "{% static 'study/js/audio/audio-pin.js' %}?v=12",
-  "{% static 'study/js/audio/narration.js' %}?v=7",
+  "{% static 'study/js/audio/narration.js' %}?v=8",
   "{% static 'study/js/expression/eo/tache_3/audio-preparation.js' %}?v=11",
-  "{% static 'study/js/expression/eo/tache_3/eo3-audio.js' %}?v=20",
+  "{% static 'study/js/expression/eo/tache_3/eo3-audio.js' %}?v=21",
   "{% static 'study/js/expression/eo/tache_3/eo3-cached-reader.js' %}?v=5",
-  "{% static 'study/js/review/flashcards.js' %}?v=6",
-  "{% static 'study/js/app.js' %}?v=84",
-  "{% static 'study/js/notes/selection-toolbar.js' %}?v=22",
+  "{% static 'study/js/review/flashcards.js' %}?v=7",
+  "{% static 'study/js/app.js' %}?v=85",
+  "{% static 'study/js/reader.js' %}?v=1",
+  "{% static 'study/js/notes/selection-toolbar.js' %}?v=23",
   "{% static 'study/js/notes/annotations.js' %}?v=45",
   "{% static 'study/js/expression/eo/tache_2/eo2-question-languages.js' %}?v=2",
   "{% static 'study/js/expression/eo/tache_3/eo3-response-languages.js' %}?v=1",

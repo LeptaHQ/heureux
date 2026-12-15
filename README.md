@@ -731,20 +731,24 @@ Existing six-digit PINs remain valid; no account migration or PIN reset is neede
 The circular account avatar opens **Apparence** with three choices: **Clair**,
 **Sombre**, and **Liseuse**. The choice is saved per browser and applies across
 the app, including sign-in and the offline page. On E Ink, **Liseuse** underlines
-saved highlights, shades the current selection, and shows the spoken word in
+saved highlights, shades the current selection, and shows the spoken text in
 white on black. It removes animations and smooth scrolling without changing
-the read-along setting.
+whether read-along is enabled.
 
 **Mise en page** is saved separately in the same browser. **Auto** keeps the
 usual responsive layout. **Mobile** keeps reading pages in a narrow column.
 **Tablette** uses the full width in portrait, with larger text and audio
-controls. Subject progress and any hints follow the response. Rotating to
-landscape restores the usual layout without changing either preference.
+controls. Subject progress and any hints follow the response. The page follows
+the device’s actual viewport; Heureux does not request or simulate rotation.
 
-Under **Mise en page**, **Orientation** lets you choose **Auto** (follow the
-device), **Portrait** or **Paysage** independently of the reading layout.
-Heureux asks the device to rotate. If the screen stays locked, it turns the
-page instead, without requiring fullscreen. **Auto** releases the lock.
+With **Liseuse** selected, open **Aa · Réglages de lecture** in the account
+menu to adjust text size and line spacing. Timed EE2 and EO3 recordings can
+highlight a word or a whole sentence at a time, using the existing recording.
+On subject and lesson pages, tap the right or left edge to move one screen
+forward or back, or use Page Down and Page Up. Scrolling and pen selection
+still work. Reopening a page returns to the last paragraph; explicit links to
+a section take priority. Positions are local to this browser and account, not
+part of study progress. Edge taps and resume can each be turned off.
 
 ## Notes and highlights
 

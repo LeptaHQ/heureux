@@ -38,10 +38,11 @@
     if (!player) return;
     var rate = audio.playbackRate || 1;
     var time = player.querySelector("[data-eo3-time]");
-    if (time) {
-      var total = clock(audio.duration / rate);
+    var elapsed = clock(audio.currentTime / rate);
+    var total = clock(audio.duration / rate);
+    if (time && time.textContent !== elapsed + " / " + total) {
       time.innerHTML = "";
-      time.appendChild(document.createTextNode(clock(audio.currentTime / rate)));
+      time.appendChild(document.createTextNode(elapsed));
       var rest = document.createElement("span");
       rest.className = "eo3-audio__total";
       rest.textContent = " / " + total;
@@ -53,22 +54,27 @@
     }
   }
 
-  // Read-along: paint the word being spoken without touching the annotated DOM.
+  // Read-along: paint the spoken text without touching the annotated DOM.
   var WORD = /[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*/gu;
   var supportsHighlight = Boolean(window.CSS && CSS.highlights && window.Highlight);
   var paint = supportsHighlight ? new Highlight() : null;
   if (paint) CSS.highlights.set("eo3-reading", paint);
   var readAlong = new WeakMap();
   var userScrolledAt = 0;
-  ["wheel", "touchmove"].forEach(function (name) {
+  ["wheel", "touchmove", "heureux:page-turn"].forEach(function (name) {
     window.addEventListener(name, function () { userScrolledAt = Date.now(); }, { passive: true });
   });
+
+  function sentenceMode() {
+    var settings = document.documentElement.dataset;
+    return settings.theme === "reader" && settings.readerAudio === "sentence";
+  }
 
   function normalize(word) {
     return word.normalize("NFC").toLowerCase().replace(/’/g, "'");
   }
 
-  function textTokens(element, separateBlocks) {
+  function textTokens(element, separateBlocks, bySentence) {
     var nodes = [];
     var text = "";
     var flags = NodeFilter.SHOW_TEXT | (separateBlocks ? NodeFilter.SHOW_ELEMENT : 0);
@@ -84,7 +90,7 @@
     });
     while (walker.nextNode()) {
       var node = walker.currentNode;
-      if (node.nodeType === 1) text += " ";
+      if (node.nodeType === 1) text += node.localName === "br" ? " " : "\n";
       else {
         nodes.push({ node: node, start: text.length });
         text += node.data;
@@ -98,17 +104,30 @@
       }
       return { node: nodes[0].node, offset: 0 };
     }
-    var tokens = [];
-    var match;
-    WORD.lastIndex = 0;
-    while ((match = WORD.exec(text))) {
-      var first = locate(match.index, false);
-      var last = locate(match.index + match[0].length, true);
+    function textRange(start, end) {
+      var first = locate(start, false);
+      var last = locate(end, true);
       var range = document.createRange();
       range.setStart(first.node, first.offset);
       range.setEnd(last.node, last.offset);
-      tokens.push({ word: normalize(match[0]), range: range });
+      return range;
     }
+    var tokens = [];
+    var segments = bySentence ? window.HeureuxFrenchSpeech.sentenceSegments(text) : [{ index: 0, segment: text }];
+    segments.forEach(function (part) {
+      var phrase = part.segment.trim();
+      if (!phrase) return;
+      var start = part.index + part.segment.indexOf(phrase);
+      var sentence = bySentence ? textRange(start, start + phrase.length) : null;
+      var match;
+      WORD.lastIndex = 0;
+      while ((match = WORD.exec(phrase))) {
+        var offset = start + match.index;
+        tokens.push({
+          word: normalize(match[0]), range: textRange(offset, offset + match[0].length), sentence: sentence
+        });
+      }
+    });
     return tokens;
   }
 
@@ -122,7 +141,7 @@
         if (look !== cursor && next && tokens[look + 1] && tokens[look + 1].word !== normalize(String(next[0]))) {
           continue;
         }
-        entries.push({ start: item[1], end: item[2], range: tokens[look].range });
+        entries.push({ start: item[1], range: tokens[look].range, sentence: tokens[look].sentence });
         cursor = look + 1;
         return;
       }
@@ -137,7 +156,8 @@
 
   function buildReadAlong(audio) {
     var state = readAlong.get(audio);
-    if (state && !state.dirty) return state;
+    var bySentence = sentenceMode();
+    if (state && !state.dirty && state.bySentence === bySentence) return state;
     var paragraphs;
     try { paragraphs = JSON.parse(audio.dataset.eo3Timing || "[]"); } catch (error) { paragraphs = []; }
     var player = audio.closest("[data-eo3-player]");
@@ -145,24 +165,31 @@
     var scope = writing ? document.getElementById(player.id + "-text") : readingScope(player);
     var subject = writing ? player.closest("[data-ee2-audio-scope]") : scope;
     var prompt = subject && subject.querySelector("[data-eo3-read-prompt]");
+    var fields = !scope ? [] : writing ? [scope] : Array.from(scope.querySelectorAll("[data-response-field]"));
     var entries = [];
     if (scope && Array.isArray(paragraphs) && paragraphs.length > 1) {
-      if (prompt) align(paragraphs[0], textTokens(prompt, writing), entries);
-      var tokens = writing ? textTokens(scope, true) : [];
-      if (!writing) scope.querySelectorAll("[data-response-field]").forEach(function (field) {
-        tokens = tokens.concat(textTokens(field));
+      if (prompt) align(paragraphs[0], textTokens(prompt, writing, bySentence), entries);
+      var tokens = [];
+      fields.forEach(function (field) {
+        tokens = tokens.concat(textTokens(field, writing, bySentence));
       });
       align([].concat.apply([], paragraphs.slice(1)), tokens, entries);
     }
     entries.sort(function (a, b) { return a.start - b.start; });
-    state = { entries: entries, current: -1, dirty: false, frame: 0 };
-    if (scope && !state.observer) {
+    state = state || { frame: 0 };
+    state.entries = entries;
+    state.current = -1;
+    state.bySentence = bySentence;
+    state.dirty = false;
+    // The player clock changes continually. Only changes to the text invalidate ranges.
+    if (state.observer) state.observer.disconnect();
+    if (scope) {
       state.observer = new MutationObserver(function () { state.dirty = true; });
-      state.observer.observe(scope, { childList: true, subtree: true, characterData: true });
-      if (writing && prompt) state.observer.observe(prompt, { childList: true, subtree: true, characterData: true });
+      if (prompt) fields.push(prompt);
+      fields.forEach(function (field) {
+        state.observer.observe(field, { childList: true, subtree: true, characterData: true });
+      });
     }
-    var previous = readAlong.get(audio);
-    if (previous && previous.observer) previous.observer.disconnect();
     readAlong.set(audio, state);
     return state;
   }
@@ -179,17 +206,20 @@
   }
   function syncReadAlongToggles() {
     var on = readAlongOn();
+    var label = sentenceMode() ? "Surligner la phrase lue" : "Surligner le mot lu";
     document.querySelectorAll("[data-eo3-read-along-toggle]").forEach(function (button) {
       button.setAttribute("aria-pressed", String(on));
+      button.setAttribute("aria-label", label);
+      button.title = label;
     });
   }
 
   function updateReading(audio) {
-    if (!paint || !audio.dataset.eo3Timing || active !== audio) return;
+    if (!paint || !audio.dataset.eo3Timing || active !== audio || audio.ended) return;
     if (!readAlongOn()) { clearReading(audio); return; }
     var state = buildReadAlong(audio);
     var entries = state.entries;
-    if (!entries.length) return;
+    if (!entries.length) { paint.clear(); return; }
     var now = audio.currentTime * 1000;
     var low = 0;
     var high = entries.length - 1;
@@ -200,17 +230,22 @@
     }
     if (found === state.current) return;
     state.current = found;
-    paint.clear();
-    if (found < 0) return;
-    var range = entries[found].range;
-    paint.add(range);
+    if (found < 0) { paint.clear(); return; }
+    var entry = entries[found];
+    var range = entry.sentence || entry.range;
+    if (!paint.has(range)) {
+      paint.clear();
+      paint.add(range);
+    }
     if (audio.paused || Date.now() - userScrolledAt < 4000) return;
-    var rect = window.HeureuxViewport.rect(range.getBoundingClientRect());
+    var rect = range.getBoundingClientRect();
+    if (entry.sentence && rect.height > window.innerHeight * 0.65 - 80) {
+      rect = entry.range.getBoundingClientRect();
+    }
     if (!rect.height) return;
-    var scroller = window.HeureuxViewport.scroller();
-    if (rect.top < 80 || rect.bottom > scroller.clientHeight - 80) {
-      scroller.scrollBy({
-        top: rect.top - scroller.clientHeight * 0.35,
+    if (rect.top < 80 || rect.bottom > window.innerHeight - 80) {
+      window.scrollBy({
+        top: rect.top - window.innerHeight * 0.35,
         behavior: document.documentElement.dataset.theme === "reader" ? "auto" : "smooth"
       });
     }
@@ -221,9 +256,14 @@
     cancelAnimationFrame(state.frame);
     (function tick() {
       updateReading(audio);
-      if (!audio.paused && !audio.ended) state.frame = requestAnimationFrame(tick);
+      if (!audio.paused && !audio.ended && !sentenceMode()) state.frame = requestAnimationFrame(tick);
     })();
   }
+
+  new MutationObserver(function () {
+    syncReadAlongToggles();
+    if (active) trackReading(active);
+  }).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme", "data-reader-audio"] });
 
   function initialize(root) {
     var players = [];
@@ -248,6 +288,9 @@
         });
       renderPlayer(audio);
       audio.addEventListener("play", function () { trackReading(audio); });
+      audio.addEventListener("timeupdate", function () {
+        if (sentenceMode()) updateReading(audio);
+      });
       audio.addEventListener("seeked", function () { updateReading(audio); });
       audio.addEventListener("ended", function () { clearReading(audio); });
       audio.addEventListener("error", function () {
@@ -425,7 +468,8 @@
         if (readState) readState.current = -1;
         updateReading(reading);
       }
-      announce(readPlayer, turnOn ? "Surlignage du mot lu activé." : "Surlignage du mot lu désactivé.");
+      var unit = sentenceMode() ? "de la phrase lue" : "du mot lu";
+      announce(readPlayer, "Surlignage " + unit + (turnOn ? " activé." : " désactivé."));
       return;
     }
     var loop = event.target.closest("[data-eo3-loop]");

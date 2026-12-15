@@ -32,7 +32,8 @@
       if (event.key === key || event.key === null) restore();
     });
     document.addEventListener("DOMContentLoaded", function () {
-      buttons = document.querySelectorAll("[data-" + key + "-option]");
+      var attribute = key.replace(/[A-Z]/g, "-$&").toLowerCase();
+      buttons = document.querySelectorAll("[data-" + attribute + "-option]");
       buttons.forEach(function (button) {
         syncOption(button);
         button.addEventListener("click", function () {
@@ -43,80 +44,20 @@
     });
   }
 
-  var portraitScreen = window.matchMedia("(orientation: portrait)");
-  var lockRequested = false;
-
-  function pageScroller() {
-    return root.classList.contains("is-rotated") ? document.body : root;
-  }
-
-  // Client coordinates stay in screen space even when the page has turned.
-  function pageRect(rect) {
-    if (!root.classList.contains("is-rotated")) return rect;
-    if (root.classList.contains("is-portrait")) {
-      return new DOMRect(window.innerHeight - rect.bottom, rect.left, rect.height, rect.width);
-    }
-    return new DOMRect(rect.top, window.innerWidth - rect.right, rect.height, rect.width);
-  }
-
-  window.HeureuxViewport = {
-    scroller: pageScroller,
-    rect: pageRect,
-    pointer: function (event) {
-      return pageRect(new DOMRect(event.clientX, event.clientY));
-    },
-    bounds: function () {
-      var view = window.visualViewport;
-      return pageRect(view
-        ? new DOMRect(view.offsetLeft, view.offsetTop, view.width, view.height)
-        : new DOMRect(0, 0, window.innerWidth, window.innerHeight));
-    }
-  };
-
-  function fitPage() {
-    var choice = root.dataset.orientation;
-    var portrait = choice === "auto" ? portraitScreen.matches : choice === "portrait";
-    var rotate = portrait !== portraitScreen.matches;
-    var wasRotated = root.classList.contains("is-rotated");
-    var offset = document.body && rotate !== wasRotated ? pageScroller().scrollTop : 0;
-
-    // Some readers accept a lock without resizing. Turn only the page until
-    // the viewport matches, so a later device rotation never turns it twice.
-    root.classList.toggle("is-portrait", portrait);
-    root.classList.toggle("is-rotated", rotate);
-    if (offset) pageScroller().scrollTop = offset;
-  }
-
-  function setOrientation(choice) {
-    fitPage();
-    var orientation = window.screen.orientation;
-    if (!orientation || document.hidden) return;
-    try {
-      if (choice === "auto" && lockRequested) {
-        orientation.unlock();
-        lockRequested = false;
-      } else if (choice !== "auto" && orientation.lock) {
-        lockRequested = true;
-        orientation.lock(choice).catch(function () {});
-      }
-    } catch (error) {
-      // Keep the page rotation without forcing the browser into fullscreen.
-    }
-  }
-
   // Restore preferences before CSS loads, including on the offline page.
   initPreference("theme", ["light", "dark", "reader"], function (name) {
     themeColor.content = name === "reader" ? "#ffffff" : brandColor;
   });
   initPreference("layout", ["auto", "mobile", "tablet"]);
-  initPreference("orientation", ["auto", "portrait", "landscape"], setOrientation);
-  if (portraitScreen.addEventListener) portraitScreen.addEventListener("change", fitPage);
-  else portraitScreen.addListener(fitPage);
-  document.addEventListener("visibilitychange", function () {
-    if (!document.hidden) setOrientation(root.dataset.orientation);
-  });
+  initPreference("readerSize", ["normal", "small", "large", "xl"]);
+  initPreference("readerSpacing", ["normal", "compact", "wide"]);
+  initPreference("readerAudio", ["word", "sentence"]);
+  initPreference("readerEdges", ["on", "off"]);
+  initPreference("readerResume", ["last", "start"]);
 
   try {
+    // Also release the retired override in tabs running the previous version.
+    localStorage.removeItem("orientation");
     var preference = root.getAttribute("data-collection-view-preference")
       || "collectionViewMode";
     var collectionView = root.getAttribute("data-initial-collection-view")

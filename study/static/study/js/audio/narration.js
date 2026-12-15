@@ -18,11 +18,10 @@
   function fitViewport() {
     // Pinch zoom changes the visible bounds without resizing the layout viewport.
     var zoomed = viewport.scale > 1;
-    var bounds = window.HeureuxViewport.bounds();
-    panel.style.setProperty("--narrator-viewport-right", zoomed ? bounds.right + "px" : "");
-    panel.style.setProperty("--narrator-viewport-bottom", zoomed ? bounds.bottom + "px" : "");
-    panel.style.setProperty("--narrator-viewport-width", zoomed ? bounds.width + "px" : "");
-    panel.style.setProperty("--narrator-viewport-height", zoomed ? bounds.height + "px" : "");
+    panel.style.setProperty("--narrator-viewport-right", zoomed ? (viewport.offsetLeft + viewport.width) + "px" : "");
+    panel.style.setProperty("--narrator-viewport-bottom", zoomed ? (viewport.offsetTop + viewport.height) + "px" : "");
+    panel.style.setProperty("--narrator-viewport-width", zoomed ? viewport.width + "px" : "");
+    panel.style.setProperty("--narrator-viewport-height", zoomed ? viewport.height + "px" : "");
   }
 
   function queueViewportFit() {

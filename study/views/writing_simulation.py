@@ -9,11 +9,11 @@ import math
 import threading
 import time
 from dataclasses import dataclass
-from datetime import timedelta
+from datetime import datetime, timedelta
 from uuid import UUID
 
 from django.conf import settings
-from django.db import DatabaseError, close_old_connections, connections, transaction
+from django.db import DatabaseError, InterfaceError, connections, transaction
 from django.db.models import Count, Exists, Max, OuterRef, Q
 from django.http import Http404, HttpResponseBadRequest, JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
@@ -46,6 +46,7 @@ from study.simulation import copilot_runtime, writing_evaluation
 from study.simulation.evaluation import (
     PROVIDER_LABELS, REFRESH_FAILED, EvaluationError, available_providers, is_older_report, timed_phase,
 )
+from study.simulation.job_queue import JobQueue, save_result
 from study.templatetags.study_markdown import render_markdown_prose
 from .simulation import (
     PickerSubject,
@@ -62,8 +63,6 @@ MAX_BODY_LENGTH = 20_000
 EVALUATION_STALE_AFTER = timedelta(minutes=5)
 EVALUATION_LEASE = timedelta(seconds=45)
 _EVALUATION_HEARTBEAT_SECONDS = 15
-_active_claims = {}
-_claims_lock = threading.Lock()
 _FINISHED_FIELDS = ("status", "submitted_at", "word_count")
 _DRAFT_CONFLICT = (
     "Un autre onglet a enregistré un brouillon plus récent. Votre texte est affiché ci-dessous, "
@@ -71,7 +70,7 @@ _DRAFT_CONFLICT = (
 )
 _EVALUATION_FIELDS = (
     "status", "evaluation_status", "evaluation", "evaluation_started_at", "evaluation_lease_until", "evaluation_error",
-    "proposal_edits",
+    "evaluation_queued_at", "proposal_edits",
 )
 _WRITING_LABELS = {**PROVIDER_LABELS, **copilot_runtime.LABELS}
 _EVALUATION_SEND_LABELS = {**_WRITING_LABELS, "groq": "Groq (Qwen 3.8 27B)"}
@@ -872,7 +871,7 @@ def attempt(request, spec, attempt_id):
                 and request.POST.getlist("evaluation_link") == ([str(link_id)] if link_id is not None else [])
             ):
                 _queue_evaluation(
-                    attempt, spec, provider, now, update_fields=fields, copilot_link_id=link_id,
+                    attempt, provider, now, update_fields=fields, copilot_link_id=link_id,
                 )
             else:
                 attempt.save(update_fields=fields)
@@ -945,10 +944,11 @@ def _automatic_evaluation_for(request, spec):
 
 
 def _evaluation_in_progress(attempt, now):
+    if attempt.evaluation_status != WritingSimulationEvaluationStatus.PROCESSING:
+        return False
+    started = attempt.evaluation_started_at or attempt.evaluation_queued_at
     return (
-        attempt.evaluation_status == WritingSimulationEvaluationStatus.PROCESSING
-        and attempt.evaluation_started_at is not None
-        and now - attempt.evaluation_started_at < EVALUATION_STALE_AFTER
+        started is not None and now - started < EVALUATION_STALE_AFTER
         and (attempt.evaluation_lease_until is None or attempt.evaluation_lease_until > now)
     )
 
@@ -1012,7 +1012,76 @@ def _evaluation_payload(attempt, spec, provider):
     }
     if report and (edit := attempt.proposal_edits.get(provider)):
         payload["proposalEdit"] = _proposal_edit_payload(edit)
+    if payload["status"] == WritingSimulationEvaluationStatus.PROCESSING and attempt.evaluation_queued_at:
+        payload["queued"] = True
     return payload
+
+
+@dataclass(frozen=True)
+class WritingClaim:
+    attempt_id: UUID
+    started_at: datetime
+    spec: WritingSimulationSpec
+    provider: str
+    copilot_link_id: int | None
+    queued_at: datetime
+
+    def run(self):
+        run_evaluation(
+            self.attempt_id, self.started_at, self.spec, self.provider,
+            copilot_link_id=self.copilot_link_id, queued_at=self.queued_at,
+        )
+
+    def expire(self):
+        # Even a heartbeat that read the clock just before shutdown cannot revive this claim.
+        WritingSimulationAttempt.objects.filter(
+            pk=self.attempt_id, evaluation_started_at=self.started_at, evaluation__provider=self.provider,
+            evaluation_status=WritingSimulationEvaluationStatus.PROCESSING,
+        ).update(evaluation_lease_until=self.started_at)
+
+
+def _claim_evaluation(*, copilot):
+    linked = Q(evaluation__provider__in=copilot_runtime.MODELS)
+    queued = WritingSimulationAttempt.objects.filter(
+        linked if copilot else ~linked,
+        evaluation_status=WritingSimulationEvaluationStatus.PROCESSING, evaluation_queued_at__isnull=False,
+        evaluation_started_at__isnull=True,
+    )
+    while True:
+        with transaction.atomic():
+            job = queued.select_for_update(of=("self",)).order_by("evaluation_queued_at", "pk").values(
+                "pk", "status", "task__slug", "task__available", "task__part__slug", "task__part__available",
+                "user__is_active", "evaluation__provider",
+                "evaluation_queued_at", "evaluation_copilot_link_id",
+            ).first()
+            if job is None:
+                return None, None
+            now = timezone.now()
+            provider, link_id = job["evaluation__provider"], job["evaluation_copilot_link_id"]
+            spec = next((item for item in SPECS.values() if item.task_slug == job["task__slug"]), None)
+            # Only a never-started request can be recovered. Expiring a running
+            # lease must never cause another automatic charge.
+            claim = queued.filter(pk=job["pk"], evaluation_queued_at=job["evaluation_queued_at"])
+            if (
+                now - job["evaluation_queued_at"] >= EVALUATION_STALE_AFTER
+                or not job["user__is_active"] or job["status"] != WritingSimulationAttemptStatus.SUBMITTED
+                or job["task__part__slug"] != "ee" or not job["task__available"] or not job["task__part__available"]
+                or spec is None or provider not in _writing_providers(spec, copilot_connected=link_id is not None)
+            ):
+                claim.update(
+                    evaluation_queued_at=None, evaluation_copilot_link_id=None,
+                    evaluation_status=WritingSimulationEvaluationStatus.UNAVAILABLE,
+                    evaluation_error="Le bilan n’a pas pu démarrer. Votre réponse reste disponible.",
+                )
+                continue
+            if claim.update(
+                evaluation_queued_at=None, evaluation_copilot_link_id=None,
+                evaluation_started_at=now, evaluation_lease_until=now + EVALUATION_LEASE,
+            ):
+                return WritingClaim(job["pk"], now, spec, provider, link_id, job["evaluation_queued_at"]), None
+
+
+evaluations = JobQueue("writing", _claim_evaluation, WritingClaim.run, WritingClaim.expire)
 
 
 def _renew_evaluation_lease(claim, finished):
@@ -1021,19 +1090,48 @@ def _renew_evaluation_lease(claim, finished):
             now = timezone.now()
             if now - claim["evaluation_started_at"] >= EVALUATION_STALE_AFTER:
                 break
-            if not WritingSimulationAttempt.objects.filter(**claim, evaluation_lease_until__gt=now).update(
-                evaluation_lease_until=now + EVALUATION_LEASE,
-            ):
-                break
-    except DatabaseError as exc:
-        logger.warning("Writing evaluation heartbeat stopped attempt=%s error_type=%s", claim["pk"], type(exc).__name__)
+            try:
+                if not WritingSimulationAttempt.objects.filter(**claim, evaluation_lease_until__gt=now).update(
+                    evaluation_lease_until=now + EVALUATION_LEASE,
+                ):
+                    break
+            except (DatabaseError, InterfaceError) as exc:
+                logger.warning("Writing evaluation heartbeat failed attempt=%s error_type=%s", claim["pk"], type(exc).__name__)
+                connections.close_all()
     finally:
         connections.close_all()
 
 
-def run_evaluation(attempt_id, started_at, spec, provider=None, *, copilot_link_id=None):
+@transaction.atomic
+def _save_evaluation(claim, status, error, report):
+    attempts = WritingSimulationAttempt.objects.filter(**claim)
+    fields = {}
+    provider = claim.get("evaluation__provider")
+    if not provider:
+        fields["evaluation"] = report
+    elif status == WritingSimulationEvaluationStatus.READY:
+        current = attempts.select_for_update().values_list("evaluation", flat=True).first()
+        if current is None:
+            return "not_saved"
+        previous = current["reports"].get(provider)
+        if previous is not None and not is_older_report(previous, report.get("graderVersion")):
+            status, error = WritingSimulationEvaluationStatus.UNAVAILABLE, REFRESH_FAILED
+        else:
+            current["reports"][provider] = report
+            fields["evaluation"] = current
+    # Updating only grading metadata avoids reloading every deferred immutable
+    # answer field in WritingSimulationAttempt.save().
+    saved = attempts.update(
+        evaluation_status=status, evaluation_lease_until=None, evaluation_error=error,
+        evaluated_at=timezone.now(), **fields,
+    )
+    return status if saved else "not_saved"
+
+
+@sensitive_variables()
+def run_evaluation(attempt_id, started_at, spec, provider=None, *, copilot_link_id=None, queued_at=None):
     worker_started = time.perf_counter()
-    queue_ms = max(0, int((timezone.now() - started_at).total_seconds() * 1000))
+    queue_ms = max(0, int((timezone.now() - (queued_at or started_at)).total_seconds() * 1000))
     claim = {
         "pk": attempt_id,
         "evaluation_status": WritingSimulationEvaluationStatus.PROCESSING,
@@ -1042,8 +1140,6 @@ def run_evaluation(attempt_id, started_at, spec, provider=None, *, copilot_link_
     if provider:
         claim["evaluation__provider"] = provider
     finished = threading.Event()
-    with _claims_lock:
-        _active_claims[finished] = claim
     timings = {}
     log_context = None
     persisted_status = "not_saved"
@@ -1059,9 +1155,6 @@ def run_evaluation(attempt_id, started_at, spec, provider=None, *, copilot_link_
             )
         if attempt is None or not _evaluation_in_progress(attempt, timezone.now()):
             return
-        if attempt.evaluation_lease_until is not None:
-            threading.Thread(target=_renew_evaluation_lease, args=(claim, finished), daemon=True).start()
-        word_min, word_max = _attempt_limits(attempt, spec)
         provider_name = provider or writing_evaluation.provider_for(spec.number)
         if provider_name not in _WRITING_LABELS:
             provider_name = "unknown"
@@ -1069,6 +1162,9 @@ def run_evaluation(attempt_id, started_at, spec, provider=None, *, copilot_link_
         logger.info("writing evaluation started %s", log_context)
         started = time.monotonic()
         try:
+            if attempt.evaluation_lease_until is not None:
+                threading.Thread(target=_renew_evaluation_lease, args=(claim, finished), daemon=True).start()
+            word_min, word_max = _attempt_limits(attempt, spec)
             with timed_phase(timings, "grading"):
                 options = {}
                 if provider in copilot_runtime.MODELS:
@@ -1118,38 +1214,10 @@ def run_evaluation(attempt_id, started_at, spec, provider=None, *, copilot_link_
         else:
             status = WritingSimulationEvaluationStatus.READY
             error = ""
-        with timed_phase(timings, "save"), transaction.atomic():
-            current = WritingSimulationAttempt.objects.select_for_update().filter(**claim).only("evaluation").first()
-            if current is None:
-                return
-            if provider:
-                if status == WritingSimulationEvaluationStatus.READY:
-                    reports = current.evaluation["reports"]
-                    previous = reports.get(provider)
-                    if previous is not None and not is_older_report(previous, report.get("graderVersion")):
-                        status, error = WritingSimulationEvaluationStatus.UNAVAILABLE, REFRESH_FAILED
-                    else:
-                        reports[provider] = report
-            else:
-                current.evaluation = report
-            current.evaluation_status = status
-            current.evaluation_lease_until = None
-            current.evaluation_error = error
-            current.evaluated_at = timezone.now()
-            current.save(
-                update_fields=[
-                    "evaluation_status",
-                    "evaluation_lease_until",
-                    "evaluation",
-                    "evaluation_error",
-                    "evaluated_at",
-                ]
-            )
-        persisted_status = status
+        with timed_phase(timings, "save"):
+            persisted_status = save_result(_save_evaluation, claim, status, error, report)
     finally:
         finished.set()
-        with _claims_lock:
-            _active_claims.pop(finished, None)
         connections.close_all()
         if log_context:
             logger.info(
@@ -1157,26 +1225,6 @@ def run_evaluation(attempt_id, started_at, spec, provider=None, *, copilot_link_
                 persisted_status, log_context, (time.perf_counter() - worker_started) * 1000,
                 queue_ms, timings,
             )
-
-
-def release_evaluations():
-    # A stopping worker hands its reports back at once instead of after the lease.
-    with _claims_lock:
-        claims = list(_active_claims.items())
-    if not claims:
-        return
-    close_old_connections()
-    try:
-        for finished, claim in claims:
-            finished.set()
-            # Expiring at the start time keeps a heartbeat that already read the clock from renewing it.
-            WritingSimulationAttempt.objects.filter(**claim).update(
-                evaluation_lease_until=claim["evaluation_started_at"],
-            )
-    except DatabaseError as exc:
-        logger.warning("Writing evaluation release failed error_type=%s", type(exc).__name__)
-    finally:
-        connections.close_all()
 
 
 def _valid_evaluation_provider(spec, provider):
@@ -1245,6 +1293,8 @@ def evaluate(request, spec, attempt_id):
                 provider = default
             elif provider != default and provider not in providers:
                 return JsonResponse({"error": "Modèle d’évaluation invalide."}, status=400)
+        if attempt.evaluation_queued_at and provider == _evaluation_job_provider(attempt):
+            transaction.on_commit(lambda: evaluations.wake(provider), robust=True)
         return evaluation_json(attempt, spec, provider=provider)
 
     if request.content_type != "application/json":
@@ -1294,29 +1344,24 @@ def evaluate(request, spec, attempt_id):
             return evaluation_json(attempt, spec, status=202, provider=provider)
         if refresh and not attempt.snapshot.get("prompt"):
             return JsonResponse({"error": "La consigne d’origine n’a pas été conservée."}, status=409)
-        _queue_evaluation(attempt, spec, provider, now, copilot_link_id=link_id)
+        _queue_evaluation(attempt, provider, now, copilot_link_id=link_id)
         return evaluation_json(attempt, spec, status=202, provider=provider)
 
 
-def _queue_evaluation(attempt, spec, provider, now, *, update_fields=(), copilot_link_id=None):
-    attempt.evaluation = {"provider": provider, "reports": _evaluation_reports(attempt)}
-    attempt.evaluation_status = WritingSimulationEvaluationStatus.PROCESSING
-    attempt.evaluation_error = ""
-    attempt.evaluation_started_at = now
-    attempt.evaluation_lease_until = now + EVALUATION_LEASE
-    attempt.evaluated_at = None
-    attempt.save(update_fields=[
-        *update_fields, "evaluation_status", "evaluation", "evaluation_error",
-        "evaluation_started_at", "evaluation_lease_until", "evaluated_at",
-    ])
-    transaction.on_commit(
-        lambda attempt_id=attempt.pk: threading.Thread(
-            target=run_evaluation,
-            args=(attempt_id, now, spec, provider),
-            **({"kwargs": {"copilot_link_id": copilot_link_id}} if copilot_link_id is not None else {}),
-            daemon=True,
-        ).start()
-    )
+def _queue_evaluation(attempt, provider, now, *, update_fields=(), copilot_link_id=None):
+    fields = {
+        "evaluation": {"provider": provider, "reports": _evaluation_reports(attempt)},
+        "evaluation_status": WritingSimulationEvaluationStatus.PROCESSING,
+        "evaluation_error": "", "evaluation_queued_at": now, "evaluation_copilot_link_id": copilot_link_id,
+        "evaluation_started_at": None, "evaluation_lease_until": None, "evaluated_at": None,
+    }
+    for key, value in fields.items():
+        setattr(attempt, key, value)
+    if update_fields:
+        attempt.save(update_fields=[*update_fields, *fields])
+    else:
+        WritingSimulationAttempt.objects.filter(pk=attempt.pk).update(**fields)
+    transaction.on_commit(lambda: evaluations.wake(provider), robust=True)
 
 
 def evaluation_json(attempt, spec, *, provider, status=200):

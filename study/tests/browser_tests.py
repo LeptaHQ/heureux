@@ -56,7 +56,8 @@ from study.models import (
     WritingSujet,
 )
 from study.navigation.routing import prompt_detail_url, response_detail_url, review_url, theme_detail_url
-from study.simulation import writing_evaluation
+from study.simulation import evaluation, writing_evaluation
+from study.views import writing_simulation
 
 from . import factories
 from .browser_server import BrowserLiveServerThread
@@ -1215,11 +1216,10 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 route.fulfill(status=status, json=payload)
 
         self.page.route(re.compile(re.escape(evaluation_url) + r"(?:\?[^#]*)?$"), evaluation_reply)
-        with mock.patch("study.views.writing_simulation.run_evaluation") as worker:
+        with mock.patch.object(writing_simulation.evaluations, "wake") as wake:
             submit.click()
             expect(self.page.locator("#lv-level")).to_have_text("10–12/20")
-        worker.assert_called_once()
-        self.assertEqual(worker.call_args.args[-1], "groq")
+        wake.assert_called_once_with("groq")
         proposal = self.page.locator("#lv-proposal")
         original = self.page.locator("#lv-transcript .lv-written-response")
         self.assertEqual(original.text_content(), body)
@@ -1502,7 +1502,11 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.clock.pause_at(self.page.evaluate("Date.now() + 10000"))
         with (
             mock.patch("study.accounts.github_copilot.active_link_id", return_value=42),
-            mock.patch("study.views.writing_simulation.run_evaluation") as worker,
+            mock.patch.object(writing_simulation.evaluations, "wake"),
+            mock.patch("study.simulation.copilot_runtime.linked_report_transport"),
+            mock.patch.object(writing_evaluation, "score", side_effect=[
+                evaluation.EvaluationError(504, "Le bilan n’est pas arrivé à temps."), current,
+            ]) as score,
         ):
             self.page.goto(self.live_server_url + page)
             title = self.page.locator(".lv-title-row")
@@ -1529,13 +1533,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 expect(self.page.locator("#lv-assessment-status")).to_have_text("Actualisation du bilan…")
                 expect(self.page.locator("#lv-level")).to_have_text("10/20")
                 expect(self.page.locator("#lv-proposal-lines p")).to_have_text(edits)
-                if report is None:
-                    fields = {"evaluation_status": WritingSimulationEvaluationStatus.UNAVAILABLE,
-                              "evaluation_error": "Le bilan n’est pas arrivé à temps."}
-                else:
-                    fields = {"evaluation_status": WritingSimulationEvaluationStatus.READY,
-                              "evaluation": {"provider": provider, "reports": {provider: report}}}
-                WritingSimulationAttempt.objects.filter(pk=attempt.pk).update(**fields)
+                job, _ = writing_simulation._claim_evaluation(copilot=True)
+                job.run()
                 with self.page.expect_response(lambda response: urlsplit(response.url).path == endpoint):
                     self.page.clock.run_for(1500)
                 if report is None:
@@ -1561,7 +1560,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             expect(proposal.locator("[data-writing-proposal-status]")).to_be_empty()
             self.page.reload()
             expect(proposal.locator("#lv-proposal-lines p")).to_have_text([edits[0], updated_opinion])
-        self.assertEqual(worker.call_count, 2)
+        self.assertEqual(score.call_count, 2)
         self.assertEqual(reads, ["POST", "GET", "POST", "GET", "PATCH"])
 
     @override_settings(GROQ_API_KEY="fixture-groq", COPILOT_GITHUB_CLIENT_ID="")
@@ -1579,25 +1578,37 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         requests = []
         self.page.on("request", lambda request: requests.append(request.method) if urlsplit(request.url).path == endpoint else None)
 
-        def lose_queue_response(route):
-            self.assertEqual(route.fetch().status, 202)
-            WritingSimulationAttempt.objects.filter(pk=attempt.pk).update(
-                evaluation_status=WritingSimulationEvaluationStatus.READY,
-                evaluation={"provider": "groq", "reports": {"groq": report}},
-            )
-            self.context.set_offline(True)
-            route.abort()
-
-        self.page.route(f"**{endpoint}", lose_queue_response)
-        with mock.patch("study.views.writing_simulation.run_evaluation") as worker:
+        self.page.clock.install()
+        self.page.clock.pause_at(self.page.evaluate("Date.now() + 10000"))
+        with (
+            mock.patch.object(writing_simulation.evaluations, "wake") as wake,
+            mock.patch.object(writing_evaluation, "score", return_value=report) as score,
+        ):
             page = reverse("study:ee2_simulation_attempt", args=[attempt.pk])
             self.page.goto(self.live_server_url + page)
+            self.page.evaluate("""endpoint => {
+              const original = window.fetch;
+              window.fetch = async (url, options) => {
+                const response = await original(url, options);
+                if (new URL(url, location.href).pathname !== endpoint || options.method !== "POST") return response;
+                document.documentElement.dataset.queued = response.status;
+                return new Promise((resolve, reject) => {
+                  options.signal.addEventListener("abort", () => reject(options.signal.reason), {once: true});
+                });
+              };
+            }""", endpoint)
             self.page.get_by_role("button", name="Évaluer ma réponse").tap()
+            expect(self.page.locator("html")).to_have_attribute("data-queued", "202")
+            self.context.set_offline(True)
+            self.page.clock.run_for(15000)
             expect(self.page.locator("#lv-assessment-status")).to_contain_text("Vérification du bilan à la reconnexion")
+            job, _ = writing_simulation._claim_evaluation(copilot=False)
+            job.run()
             self.context.set_offline(False)
             expect(self.page.locator("#lv-level")).to_have_text("12/20")
             expect(self.page.locator("#lv-assess")).to_be_hidden()
-        worker.assert_called_once()
+        wake.assert_called_once_with("groq")
+        score.assert_called_once()
         self.assertEqual(requests, ["POST", "GET", "GET"])
 
     @override_settings(GROQ_API_KEY="fixture-groq", COPILOT_GITHUB_CLIENT_ID="")
@@ -1664,7 +1675,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
 
         with (
             mock.patch("study.accounts.github_copilot.active_link_id", return_value=42),
-            mock.patch("study.views.writing_simulation.run_evaluation") as worker,
+            mock.patch.object(writing_simulation.evaluations, "wake"),
         ):
             self.page.goto(self.live_server_url + page)
             self.page.locator("#writing-body").fill(body)
@@ -1676,16 +1687,18 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             self.assertEqual(polling.value.request.method, "GET")
             self.assertEqual(parse_qs(urlsplit(polling.value.url).query), {"provider": ["copilot-mai"]})
             self.assertEqual(polling.value.json()["status"], "processing")
-            expect(self.page.locator("#lv-assessment-status")).to_have_text("Bilan en préparation…")
+            self.assertTrue(polling.value.json()["queued"])
+            expect(self.page.locator("#lv-assessment-status")).to_have_text("Bilan en attente…")
+            job, _ = writing_simulation._claim_evaluation(copilot=True)
+            self.assertEqual((job.attempt_id, job.provider, job.copilot_link_id), (attempt.pk, "copilot-mai", 42))
             expect(self.page.locator("#lv-transcript .lv-written-response")).to_have_text(body)
             expect(self.page.locator("#lv-assess")).to_have_attribute("aria-busy", "true")
             for delay in (1500, 3000, 4000):
                 with self.page.expect_response(bilan_response, timeout=5000) as next_status:
                     self.page.clock.run_for(delay)
                 self.assertEqual(next_status.value.json()["status"], "processing")
-        worker.assert_called_once()
-        self.assertEqual(worker.call_args.args[-1], "copilot-mai")
-        self.assertEqual(worker.call_args.kwargs, {"copilot_link_id": 42})
+                expect(self.page.locator("#lv-assessment-status")).to_have_text("Bilan en préparation…")
+        self.assertIsNone(writing_simulation._claim_evaluation(copilot=True)[0])
 
     @override_settings(
         GROQ_API_KEY="", GEMINI_API_KEY="", CLOUDFLARE_WORKERS_API_KEY="", COPILOT_GITHUB_CLIENT_ID="",
@@ -6013,20 +6026,23 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         account.click()
         choices = self.page.get_by_role("group", name="Apparence")
         selected = choices.get_by_role("button", pressed=True)
-        expect(selected).to_have_text("Clair")
+        expect(selected).to_have_accessible_name("Clair")
         choices.get_by_role("button", name="Sombre", exact=True).press("Enter")
-        expect(selected).to_have_text("Sombre")
+        expect(selected).to_have_accessible_name("Sombre")
         expect(self.page.locator("html")).to_have_attribute("data-theme", "dark")
         choices.get_by_role("button", name="Liseuse", exact=True).click()
-        expect(selected).to_have_text("Liseuse")
-        expect(selected.locator('[data-icon="check"]')).to_be_visible()
+        expect(selected).to_have_accessible_name("Liseuse")
         choices.get_by_role("button", name="Liseuse sombre").tap()
-        expect(selected).to_have_text("Liseuse sombre")
+        expect(selected).to_have_accessible_name("Liseuse sombre")
         expect(selected.locator('[data-icon="book-open"]')).to_be_visible()
-        expect(selected.locator('[data-icon="check"]')).to_be_visible()
+        expect(selected).not_to_have_css("box-shadow", "none")
         expect(self.page.get_by_role("button", name="Réglages de lecture")).to_be_visible()
-        self.assertTrue(self.page.locator(".display-controls button").evaluate_all("""buttons =>
-          buttons.every(button => button.getBoundingClientRect().height >= 44 && button.scrollWidth <= button.clientWidth)
+        self.assertTrue(self.page.locator(".display-controls [aria-pressed]").evaluate_all("""buttons =>
+          buttons.every(button => {
+            const {width, height} = button.getBoundingClientRect();
+            return width === height && width >= 44 && getComputedStyle(button).borderRadius === "50%"
+              && !button.innerText.trim() && button.querySelectorAll("svg").length === 1 && button.title;
+          })
         """))
         self.assert_no_horizontal_overflow()
 
@@ -6036,7 +6052,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(self.page.locator("body")).to_have_css("color", "rgb(255, 255, 255)")
         expect(self.page.locator('meta[name="theme-color"]')).to_have_attribute("content", "#000000")
         account.click()
-        expect(selected).to_have_text("Liseuse sombre")
+        expect(selected).to_have_accessible_name("Liseuse sombre")
         offline = self.context.new_page()
         offline.goto(self.live_server_url + reverse("offline"))
         expect(offline.locator("html")).to_have_attribute("data-theme", "reader-dark")
@@ -6048,7 +6064,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(offline.locator("html")).to_have_attribute("data-theme", "light")
         self.page.reload()
         account.click()
-        expect(selected).to_have_text("Clair")
+        expect(selected).to_have_accessible_name("Clair")
 
     def test_reading_layout_is_saved_and_synced_separately_from_appearance(self):
         self.page.set_viewport_size({"width": 320, "height": 568})
@@ -6057,18 +6073,18 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         account.click()
         layout = self.page.get_by_role("group", name="Mise en page")
         selected = layout.get_by_role("button", pressed=True)
-        expect(selected).to_have_text("Auto")
+        expect(selected).to_have_accessible_name("Auto")
         self.page.get_by_role("button", name="Liseuse", exact=True).click()
         layout.get_by_role("button", name="Mobile").press("Enter")
-        expect(selected).to_have_text("Mobile")
-        expect(selected.locator('[data-icon="check"]')).to_be_visible()
+        expect(selected).to_have_accessible_name("Mobile")
+        expect(selected.locator('[data-icon="smartphone"]')).to_be_visible()
         self.assert_no_horizontal_overflow()
 
         self.page.set_viewport_size({"width": 1024, "height": 1366})
         lesson = load_course_catalog().lessons[0]
         self.page.goto(self.live_server_url + reverse("study:course_lesson", args=[lesson.slug]))
         account.click()
-        expect(selected).to_have_text("Mobile")
+        expect(selected).to_have_accessible_name("Mobile")
         article = self.page.locator(".learn-lesson-content")
         overview = self.page.locator(".course-reading-intro")
         compact, intro = article.bounding_box(), overview.bounding_box()
@@ -6079,7 +6095,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         other.goto(self.live_server_url + reverse("study:dashboard"))
         other.locator("[data-nav-more] summary").click()
         other.get_by_role("button", name="Tablette", exact=True).click()
-        expect(selected).to_have_text("Tablette")
+        expect(selected).to_have_accessible_name("Tablette")
         expect(self.page.locator("html")).to_have_attribute("data-theme", "reader")
         wide, intro = article.bounding_box(), overview.bounding_box()
         self.assertGreater(wide["width"], compact["width"])

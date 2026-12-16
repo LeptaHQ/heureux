@@ -40,7 +40,8 @@ class CopilotCalibrationTests(SimpleTestCase):
 
     def test_sends_only_the_grading_packet_and_removes_temporary_state(self):
         self._reply('{"score":12}')
-        self.assertEqual(self._request(time.monotonic() + 10), {"score": 12})
+        with copilot_runtime.runtime_slot():
+            self.assertEqual(self._request(time.monotonic() + 10), {"score": 12})
 
         options = self.client_factory.call_args.kwargs
         runtime = options["runtime"]
@@ -51,6 +52,10 @@ class CopilotCalibrationTests(SimpleTestCase):
         self.assertEqual(options["mode"], "empty")
         self.assertFalse(options["github"]["use_logged_in_user"])
         self.assertFalse(session_options["enable_config_discovery"])
+        self.assertFalse(session_options["state"]["infinite_sessions"]["enabled"])
+        self.assertFalse(session_options["state"]["memory"]["enabled"])
+        self.assertFalse(session_options["state"]["enable_cross_session_store"])
+        self.assertTrue(session_options["state"]["skip_embedding_retrieval"])
         self.assertEqual(session_options["tools"]["available_tools"], [])
         self.assertEqual(session_options["permissions"]["on_request"](None, None).kind, "reject")
         self.assertFalse(Path(runtime.working_directory).exists())

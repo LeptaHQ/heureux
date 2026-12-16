@@ -7,6 +7,7 @@ import logging
 import os
 import time
 from contextlib import contextmanager
+from contextvars import ContextVar
 from pathlib import Path
 from tempfile import TemporaryDirectory, gettempdir
 
@@ -30,6 +31,7 @@ RECONNECT = "Reconnectez votre compte GitHub pour utiliser Copilot."
 # Each spawned runtime needs ~100 MB, so gunicorn workers share one slot per instance.
 _SLOT_PATH = Path(gettempdir()) / "heureux-copilot-runtime.lock"
 _SLOT_POLL_SECONDS = 0.25
+_SLOT_HELD = ContextVar("copilot_runtime_slot", default=False)
 
 _REPLY_MILESTONES = {
     "user.message": "sdk_message_at",
@@ -59,11 +61,18 @@ def linked_report_transport(user_id, provider, link_id, *, timings=None):
 
 
 @contextmanager
-def _runtime_slot(deadline, timings):
+def runtime_slot(deadline=None, timings=None):
+    # Queue consumers reserve capacity before claiming. Standalone grading (e.g.
+    # calibration) still takes the same lock, within its caller's deadline.
+    if _SLOT_HELD.get():
+        yield
+        return
     # The kernel drops the lock when the file closes, including when a worker is killed.
     with open(_SLOT_PATH, "a") as slot:
         waiting = None
-        while True:
+        if deadline is None:
+            fcntl.flock(slot, fcntl.LOCK_EX)
+        while deadline is not None:
             try:
                 fcntl.flock(slot, fcntl.LOCK_EX | fcntl.LOCK_NB)
                 break
@@ -74,7 +83,11 @@ def _runtime_slot(deadline, timings):
                 time.sleep(_SLOT_POLL_SECONDS)
         if timings is not None and waiting is not None:
             timings["runtime_wait"] = int((time.monotonic() - waiting) * 1000)
-        yield
+        held = _SLOT_HELD.set(True)
+        try:
+            yield
+        finally:
+            _SLOT_HELD.reset(held)
 
 
 @contextmanager
@@ -132,6 +145,12 @@ async def _request_report(token, model, instruction, packet, schema, deadline, *
                         enable_config_discovery=False,
                         instructions={"skip_custom_instructions": True},
                         git={"enable_host_git_operations": False},
+                        state={
+                            "infinite_sessions": {"enabled": False},
+                            "memory": {"enabled": False},
+                            "enable_cross_session_store": False,
+                            "skip_embedding_retrieval": True,
+                        },
                         tools={"available_tools": []},
                         permissions={"on_request": lambda *_: PermissionDecisionReject()},
                         github={"telemetry_enabled": False},
@@ -184,24 +203,28 @@ async def _request_report(token, model, instruction, packet, schema, deadline, *
 
 @sensitive_variables()
 def report_transport(token, model, *, measure=False, timings=None):
-    with evaluation.timed_phase(timings, "sdk_import"):
-        from copilot import JsonRpcError
-
     @sensitive_variables()
     def request_report(provider, instruction, packet, schema, *, name, deadline, **_):
         started = time.monotonic()
         try:
-            with _runtime_slot(deadline, timings):
-                report, nano_credits = asyncio.run(
-                    _request_report(
-                        token, model, instruction, packet, schema, deadline, measure=measure, timings=timings,
-                    ),
-                )
+            with runtime_slot(deadline, timings):
+                if time.monotonic() >= deadline:
+                    raise TimeoutError
+                with evaluation.timed_phase(timings, "sdk_import"):
+                    from copilot import JsonRpcError
+                try:
+                    report, nano_credits = asyncio.run(
+                        _request_report(
+                            token, model, instruction, packet, schema, deadline, measure=measure, timings=timings,
+                        ),
+                    )
+                except JsonRpcError:
+                    raise RuntimeError from None
         except TimeoutError:
             raise evaluation.EvaluationError(504, "Le bilan Copilot n’est pas arrivé à temps.") from None
         except (ValueError, RecursionError):
             raise evaluation.EvaluationError(502, "Le bilan Copilot est illisible.") from None
-        except (JsonRpcError, OSError, RuntimeError):
+        except (ImportError, OSError, RuntimeError):
             raise evaluation.EvaluationError(
                 502, "Ce modèle Copilot n’a pas répondu. Vérifiez la connexion GitHub et l’accès au modèle.",
             ) from None

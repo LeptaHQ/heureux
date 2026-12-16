@@ -565,7 +565,7 @@ def oral_live_evaluation(request, task_slug, **publication):
             report, error_status, error, lease_until, refresh_version = saved
             if error_status == 0:
                 if lease_until is None or lease_until <= timezone.now():
-                    oral_jobs.wake()
+                    oral_jobs.wake(provider)
                 return JsonResponse({"status": "processing"}, status=202)
             if error_status:
                 if refresh_version is None or not report:
@@ -603,7 +603,7 @@ def oral_live_evaluation(request, task_slug, **publication):
         job = session.evaluation_jobs.filter(provider=provider).first()
         if job and not job.error_status:
             if job.lease_until is None or job.lease_until <= timezone.now():
-                transaction.on_commit(oral_jobs.wake, robust=True)
+                transaction.on_commit(lambda: oral_jobs.wake(provider), robust=True)
             return JsonResponse({"status": "processing"}, status=202)
         if not session.snapshot.get("prompt"):
             return JsonResponse({"error": "La consigne d’origine n’a pas été conservée."}, status=409)
@@ -619,7 +619,7 @@ def oral_live_evaluation(request, task_slug, **publication):
         if job:
             job.delete()
         session.evaluation_jobs.create(provider=provider, copilot_link_id=link_id, refresh_version=refresh_version)
-        transaction.on_commit(oral_jobs.wake, robust=True)
+        transaction.on_commit(lambda: oral_jobs.wake(provider), robust=True)
     return JsonResponse({"status": "processing"}, status=202)
 
 

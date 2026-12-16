@@ -1,6 +1,5 @@
 import base64
 import hashlib
-import threading
 from datetime import timedelta
 from urllib.parse import parse_qs, urlsplit
 from unittest.mock import ANY, Mock, patch
@@ -16,6 +15,7 @@ from study.models import (
     WritingSimulationAttempt, WritingSimulationEvaluationStatus,
 )
 from study.simulation import copilot_runtime, evaluation, live_conversation, oral_jobs
+from study.simulation.job_queue import JobQueue
 from study.views import writing_simulation
 
 from . import factories
@@ -182,7 +182,7 @@ class GitHubCopilotTests(TestCase):
             "evaluation_consent": editor.context["auto_evaluation"],
             "evaluation_link": editor.context["auto_evaluation_link_id"],
         }
-        with patch.object(writing_simulation.threading, "Thread") as thread:
+        with patch.object(writing_simulation.evaluations, "wake") as wake:
             with self.captureOnCommitCallbacks(execute=True):
                 for action in ("save", "expire"):
                     self.assertRedirects(
@@ -191,23 +191,24 @@ class GitHubCopilotTests(TestCase):
                     )
                 invalid = self.client.post(page, {**data, "action": "submit", "body": "Bonjour."})
                 self.assertEqual(invalid.status_code, 400)
-            thread.assert_not_called()
+            wake.assert_not_called()
             with self.captureOnCommitCallbacks(execute=True):
                 for _ in range(2):
                     self.assertRedirects(
                         self.client.post(page, {**data, "action": "submit"}), page, fetch_redirect_response=False,
                     )
         attempt.refresh_from_db()
-        thread.assert_called_once_with(
-            target=writing_simulation.run_evaluation,
-            args=(attempt.pk, attempt.evaluation_started_at, writing_simulation.SPECS[1], "copilot-mai"),
-            kwargs={"copilot_link_id": link.pk}, daemon=True,
-        )
-        thread.return_value.start.assert_called_once()
+        wake.assert_called_once_with("copilot-mai")
+        self.assertEqual(attempt.evaluation_copilot_link_id, link.pk)
+        self.assertIsNotNone(attempt.evaluation_queued_at)
+        self.assertIsNone(attempt.evaluation_started_at)
+        self.assertIsNone(attempt.evaluation_lease_until)
         self.assertEqual(attempt.body, data["body"])
         with self.assertNumQueries(3):
             polling = self.client.get(endpoint, {"provider": "copilot-mai"})
         self.assertEqual(polling.json()["status"], "processing")
+        self.assertTrue(polling.json()["queued"])
+        self.assertNotIn("evaluation_copilot_link_id", polling.json())
         self.assertEqual(self.client.get(endpoint).json()["status"], "processing")
         self.assertContains(self.client.get(page), 'data-evaluation-provider="copilot-mai"')
 
@@ -221,13 +222,13 @@ class GitHubCopilotTests(TestCase):
                 self.client.post(self.disconnect)
                 if reconnect:
                     self._link(github_user_id=456)
-                with patch.object(writing_simulation.threading, "Thread") as thread, self.captureOnCommitCallbacks(execute=True):
+                with patch.object(writing_simulation.evaluations, "wake") as wake, self.captureOnCommitCallbacks(execute=True):
                     self.assertRedirects(self.client.post(page, {
                         "action": "submit", "body": attempt.body, "draft_revision": editor.context["draft_revision"],
                         "evaluation_consent": editor.context["auto_evaluation"],
                         "evaluation_link": editor.context["auto_evaluation_link_id"],
                     }), page, fetch_redirect_response=False)
-                thread.assert_not_called()
+                wake.assert_not_called()
                 attempt.refresh_from_db()
                 self.assertEqual(attempt.status, "submitted")
                 self.assertEqual(attempt.evaluation_status, WritingSimulationEvaluationStatus.NOT_REQUESTED)
@@ -238,12 +239,12 @@ class GitHubCopilotTests(TestCase):
         page = reverse("study:ee1_simulation_attempt", args=[attempt.pk])
         endpoint = reverse("study:ee1_simulation_evaluate", args=[attempt.pk])
         editor = self.client.get(page)
-        with patch.object(writing_simulation.threading, "Thread") as thread, self.captureOnCommitCallbacks(execute=True):
+        with patch.object(writing_simulation.evaluations, "wake") as wake, self.captureOnCommitCallbacks(execute=True):
             self.assertRedirects(self.client.post(page, {
                 "body": attempt.body, "action": "submit", "draft_revision": editor.context["draft_revision"],
                 "evaluation_consent": "groq",
             }), page, fetch_redirect_response=False)
-            thread.assert_not_called()
+            wake.assert_not_called()
             result = self.client.get(page)
             self.assertEqual(result.context["evaluation_providers"], list(copilot_runtime.LABELS.items()))
             self.assertEqual(result.context["evaluation_provider"], "copilot-mai")
@@ -253,16 +254,16 @@ class GitHubCopilotTests(TestCase):
             payload = {"consent": True, "provider": "copilot-astra"}
             self.assertEqual(self.client.post(endpoint, payload, content_type="application/json").status_code, 202)
 
-        thread.assert_called_once()
-        selected = thread.call_args.kwargs
-        self.assertEqual(selected["kwargs"], {"copilot_link_id": link.pk})
+        wake.assert_called_once_with("copilot-astra")
+        selected, _ = writing_simulation._claim_evaluation(copilot=True)
+        self.assertEqual(selected.copilot_link_id, link.pk)
         report = {"score": 9, "scoreRange": {"min": 8, "max": 10}}
         with (
             patch.object(copilot_runtime, "report_transport") as transport,
             patch.object(writing_simulation.writing_evaluation, "score", return_value=report) as score,
             patch.object(writing_simulation.connections, "close_all"),
         ):
-            writing_simulation.run_evaluation(*selected["args"], **selected["kwargs"])
+            selected.run()
             timings = score.call_args.kwargs["timings"]
             transport.assert_called_once_with("ghu_fixture", "gpt-6.2-astra", timings=timings)
             self.assertIn("copilot_auth", timings)
@@ -273,6 +274,7 @@ class GitHubCopilotTests(TestCase):
         attempt.refresh_from_db()
         self.assertEqual(attempt.evaluation_status, WritingSimulationEvaluationStatus.READY)
         self.assertIsNone(attempt.evaluation_lease_until)
+        self.assertIsNone(attempt.evaluation_copilot_link_id)
         self.client.post(self.disconnect)
         self.assertFalse(GitHubCopilotConnection.objects.exists())
         self.assertEqual(self.client.get(endpoint, {"provider": "copilot-astra"}).json()["report"], report)
@@ -289,27 +291,29 @@ class GitHubCopilotTests(TestCase):
         endpoint = reverse("study:ee1_simulation_evaluate", args=[attempt.pk])
         astra = {"consent": True, "provider": "copilot-astra"}
         mai = {"consent": True, "provider": "copilot-mai"}
-        with patch.object(writing_simulation.threading, "Thread") as thread, self.captureOnCommitCallbacks(execute=True):
+        with patch.object(writing_simulation.evaluations, "wake") as wake, self.captureOnCommitCallbacks(execute=True):
             self.assertEqual(self.client.post(endpoint, astra, content_type="application/json").status_code, 202)
             self.assertEqual(self.client.post(endpoint, mai, content_type="application/json").status_code, 409)
-            self.assertEqual(self.client.get(endpoint, {"provider": "copilot-astra"}).json()["status"], "processing")
-        thread.assert_called_once()
+        wake.assert_called_once_with("copilot-astra")
+        claim, _ = writing_simulation._claim_evaluation(copilot=True)
+        self.assertEqual(self.client.get(endpoint, {"provider": "copilot-astra"}).json()["status"], "processing")
 
         WritingSimulationAttempt.objects.filter(pk=attempt.pk).update(evaluation_lease_until=timezone.now())
         with (
             patch.object(copilot_runtime, "linked_report_transport") as transport,
             patch.object(writing_simulation.connections, "close_all"),
         ):
-            claim = thread.call_args.kwargs
-            writing_simulation.run_evaluation(*claim["args"], **claim["kwargs"])
+            claim.run()
+            self.assertIsNone(writing_simulation._claim_evaluation(copilot=True)[0])
         transport.assert_not_called()
-        with patch.object(writing_simulation.threading, "Thread") as thread, self.captureOnCommitCallbacks(execute=True):
+        with patch.object(writing_simulation.evaluations, "wake") as wake, self.captureOnCommitCallbacks(execute=True):
             status = self.client.get(endpoint, {"provider": "copilot-astra"}).json()
             self.assertEqual(status["status"], "unavailable")
             self.assertTrue(status["retryable"])
-            thread.assert_not_called()
+            wake.assert_not_called()
             self.assertEqual(self.client.post(endpoint, mai, content_type="application/json").status_code, 202)
-        thread.assert_called_once()
+        wake.assert_called_once_with("copilot-mai")
+        writing_simulation._claim_evaluation(copilot=True)
         attempt.refresh_from_db()
         self.assertEqual(attempt.evaluation["provider"], "copilot-mai")
         self.assertGreater(attempt.evaluation_lease_until, timezone.now())
@@ -345,21 +349,19 @@ class GitHubCopilotTests(TestCase):
         )
         claim = {"pk": attempt.pk, "evaluation_status": "processing", "evaluation_started_at": started,
                  "evaluation__provider": "copilot-mai"}
-        with patch.dict(writing_simulation._active_claims, clear=True), self.assertNumQueries(0):
-            writing_simulation.release_evaluations()
-        finished = threading.Event()
+        job = writing_simulation.WritingClaim(attempt.pk, started, writing_simulation.SPECS[1], "copilot-mai", 1, started)
+        queue = JobQueue("writing", Mock(), Mock(), writing_simulation.WritingClaim.expire)
+        queue._current[True] = job
         with (
-            patch.dict(writing_simulation._active_claims, {finished: claim}, clear=True),
-            patch.object(writing_simulation, "close_old_connections"),
+            patch("study.simulation.job_queue.close_old_connections"),
             patch.object(writing_simulation.connections, "close_all"),
         ):
-            writing_simulation.release_evaluations()
+            queue.stop()
             # A heartbeat that read the clock just before the release cannot renew the claim.
             heartbeat = Mock()
             heartbeat.wait.side_effect = [False, True]
             with patch.object(writing_simulation.timezone, "now", return_value=now - timedelta(seconds=1)):
                 writing_simulation._renew_evaluation_lease(claim, heartbeat)
-        self.assertTrue(finished.is_set())
         query = {"provider": "copilot-mai"}
         released = self.client.get(reverse("study:ee1_simulation_evaluate", args=[attempt.pk]), query).json()
         self.assertEqual((released["status"], released["retryable"]), ("unavailable", True))
@@ -369,12 +371,33 @@ class GitHubCopilotTests(TestCase):
     def test_queued_work_cannot_switch_to_a_different_link(self):
         previous = self._link()
         old_link_id = previous.pk
+        attempt = self._attempt()
+        endpoint = reverse("study:ee1_simulation_evaluate", args=[attempt.pk])
+        data = {"provider": "copilot-mai", "consent": True}
+        self.assertEqual(self.client.post(endpoint, data, content_type="application/json").status_code, 202)
         previous.delete()
         self._link()
-        with patch.object(copilot_runtime, "report_transport") as transport:
-            with self.assertRaisesMessage(evaluation.EvaluationError, "Reconnectez votre compte GitHub"):
-                copilot_runtime.linked_report_transport(self.user.pk, "copilot-mai", old_link_id)
+        job, _ = writing_simulation._claim_evaluation(copilot=True)
+        self.assertEqual(job.copilot_link_id, old_link_id)
+        with patch.object(copilot_runtime, "report_transport") as transport, patch.object(writing_simulation.connections, "close_all"):
+            job.run()
         transport.assert_not_called()
+        self.assertIn("Reconnectez votre compte GitHub", self.client.get(endpoint).json()["error"])
+
+    def test_stale_queued_consent_expires_without_blocking_the_next_bilan(self):
+        link = self._link()
+        stale, fresh = self._attempt(), self._attempt()
+        writing_simulation._queue_evaluation(
+            stale, "copilot-mai", timezone.now() - writing_simulation.EVALUATION_STALE_AFTER, copilot_link_id=link.pk,
+        )
+        writing_simulation._queue_evaluation(fresh, "copilot-astra", timezone.now(), copilot_link_id=link.pk)
+        job, _ = writing_simulation._claim_evaluation(copilot=True)
+        self.assertEqual(job.attempt_id, fresh.pk)
+        stale.refresh_from_db()
+        self.assertIsNone(stale.evaluation_started_at)
+        self.assertIsNone(stale.evaluation_copilot_link_id)
+        status = self.client.get(reverse("study:ee1_simulation_evaluate", args=[stale.pk])).json()
+        self.assertEqual((status["status"], status["retryable"]), ("unavailable", True))
 
     def test_copilot_submission_scores_ee2_and_ee3_and_saves_proposals_per_model(self):
         link = self._link()
@@ -393,15 +416,16 @@ class GitHubCopilotTests(TestCase):
                 endpoint = reverse(f"study:ee{number}_simulation_evaluate", args=[attempt.pk])
                 editor = self.client.get(page)
                 self.assertEqual(editor.context["auto_evaluation"], "copilot-mai")
-                with patch.object(writing_simulation.threading, "Thread") as thread, self.captureOnCommitCallbacks(execute=True):
+                with patch.object(writing_simulation.evaluations, "wake") as wake, self.captureOnCommitCallbacks(execute=True):
                     submitted = self.client.post(page, {
                         "action": "submit", "body": body, "position_body": position,
                         "draft_revision": editor.context["draft_revision"],
                         "evaluation_consent": "copilot-mai", "evaluation_link": str(link.pk),
                     })
                 self.assertRedirects(submitted, page, fetch_redirect_response=False)
-                thread.assert_called_once()
-                self.assertEqual(thread.call_args.kwargs["kwargs"], {"copilot_link_id": link.pk})
+                wake.assert_called_once_with("copilot-mai")
+                job, _ = writing_simulation._claim_evaluation(copilot=True)
+                self.assertEqual(job.copilot_link_id, link.pk)
                 options = self.client.get(page).context
                 self.assertEqual(options["evaluation_providers"], list(copilot_runtime.LABELS.items()))
                 self.assertEqual(options["evaluation_provider"], "copilot-mai")
@@ -418,8 +442,7 @@ class GitHubCopilotTests(TestCase):
                     patch.object(copilot_runtime, "report_transport", return_value=Mock(return_value=report)) as runtime,
                     patch.object(writing_simulation.connections, "close_all"),
                 ):
-                    worker = thread.call_args.kwargs
-                    worker["target"](*worker["args"], **worker["kwargs"])
+                    job.run()
                 runtime.assert_called_once_with("ghu_fixture", "mai-code-2-flash", timings=ANY)
                 runtime.return_value.assert_called_once()
                 provider, _, packet, schema = runtime.return_value.call_args.args
@@ -455,9 +478,9 @@ class GitHubCopilotTests(TestCase):
         )
         endpoint = reverse("study:ee2_simulation_evaluate", args=[attempt.pk])
         consent = {"consent": True, "provider": "copilot-opus"}
-        with patch.object(writing_simulation.threading, "Thread") as thread, self.captureOnCommitCallbacks(execute=True):
+        with patch.object(writing_simulation.evaluations, "wake") as wake, self.captureOnCommitCallbacks(execute=True):
             self.assertEqual(self.client.post(endpoint, consent, content_type="application/json").status_code, 202)
-        thread.assert_called_once()
+        wake.assert_called_once_with("copilot-opus")
         self.client.post(self.disconnect)
         self.assertEqual(self.client.get(endpoint, {"provider": "groq"}).json()["report"], previous)
         self.assertEqual(self.client.get(endpoint, {"provider": "copilot-opus"}).json()["status"], "processing")
@@ -632,18 +655,18 @@ class GitHubCopilotTests(TestCase):
         queued = LiveSimulation.objects.create(user=self.user, rows=rows, snapshot=snapshot).evaluation_jobs.create(
             provider="groq",
         )
+        run = Mock(side_effect=lambda job: queue.stop())
+        queue = JobQueue("oral", oral_jobs._claim, run, oral_jobs._expire)
         with (
-            patch.object(oral_jobs, "_stopping", False),
-            patch.object(oral_jobs, "_current", None),
-            patch.object(oral_jobs, "_run", side_effect=lambda job: oral_jobs.release()) as run,
-            patch.object(oral_jobs, "close_old_connections"),
+            patch("study.simulation.job_queue.close_old_connections"),
             patch.object(oral_jobs.connections, "close_all"),
-            patch.object(oral_jobs.threading, "Thread") as thread,
+            patch("study.simulation.job_queue.threading.Thread") as thread,
         ):
-            oral_jobs._drain()
-            oral_jobs.wake()
+            queue.wake("copilot-mai")
+            queue._drain(True)
+            queue.wake()
         run.assert_called_once()
-        thread.assert_not_called()
+        thread.assert_called_once()
         resumed, _ = oral_jobs._claim()
         self.assertEqual((resumed.pk, resumed.executions), (queued.pk, 1))
         late = self.client.get(reverse("study:eo_tache_two_live_evaluation"), {
@@ -657,12 +680,13 @@ class GitHubCopilotTests(TestCase):
         endpoint = reverse("study:ee1_simulation_evaluate", args=[attempt.pk])
         query = {"provider": "copilot-mai"}
         consent = {"consent": True, **query}
-        with patch.object(writing_simulation.threading, "Thread") as thread, self.captureOnCommitCallbacks(execute=True):
+        with patch.object(writing_simulation.evaluations, "wake") as wake, self.captureOnCommitCallbacks(execute=True):
             self.assertEqual(self.client.post(endpoint, consent, content_type="application/json").status_code, 202)
         self.assertEqual(self.client.get(endpoint, query).json()["status"], "processing")
 
         GitHubCopilotConnection.objects.filter(pk=link.pk).update(access_expires_at=timezone.now() - timedelta(seconds=1))
-        queued = thread.call_args.kwargs
+        wake.assert_called_once_with("copilot-mai")
+        queued, _ = writing_simulation._claim_evaluation(copilot=True)
         revoked = httpx.Response(200, json={"error": "bad_refresh_token"})
         with (
             patch.object(github_copilot.httpx, "post", return_value=revoked),
@@ -670,7 +694,7 @@ class GitHubCopilotTests(TestCase):
             patch.object(writing_simulation.connections, "close_all"),
             self.assertLogs(writing_simulation.logger, "INFO") as logs,
         ):
-            writing_simulation.run_evaluation(*queued["args"], **queued["kwargs"])
+            queued.run()
         transport.assert_not_called()
         self.assertRegex(
             logs.output[-1],

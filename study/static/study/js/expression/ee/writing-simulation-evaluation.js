@@ -265,7 +265,8 @@
       return;
     }
     if (payload.status === "processing") {
-      setStatus(payload.report ? "Actualisation du bilan…" : "Bilan en préparation…", true);
+      const message = payload.queued ? "Bilan en attente…" : "Bilan en préparation…";
+      setStatus(payload.report ? "Actualisation du bilan…" : message, true);
       poll = setTimeout(() => fetchStatus(provider), pollDelay);
       pollDelay = Math.min(4000, pollDelay * 2);
       return;
@@ -328,17 +329,17 @@
     setStatus(updating ? "Actualisation du bilan…" : "Bilan en préparation…", true);
     let response;
     try {
-      response = await fetch(url, {
+      response = await window.HeureuxSubmitAssessment(url, {
         method: "POST",
         credentials: "same-origin",
         headers: { "X-CSRFToken": csrfToken(), "Content-Type": "application/json" },
         body: JSON.stringify({ consent: true, provider, ...(updating && { refresh: true }) }),
       });
-      if (response.status === 409) {
+      if (response?.status === 409) {
         setStatus((await response.json()).error);
         return;
       }
-      if (!response.ok) throw new Error();
+      if (!response?.ok) throw new Error();
       apply(await response.json(), provider);
     } catch {
       // The server may have queued the evaluation even if its reply was lost.

@@ -1,43 +1,30 @@
 <div class="display-controls">
-  <div class="nav__preference display-controls__themes" role="group" aria-labelledby="appearance-label">
-    <span id="appearance-label">Apparence</span>
-    <button type="button" data-theme-option="light" aria-pressed="true">
+  <div class="nav__preference display-controls__themes" role="group" aria-label="Apparence">
+    <button class="icon-button" type="button" data-theme-option="light" aria-pressed="true" aria-label="Clair" title="Clair">
       {% include "study/shared/partials/ui_icon.html" with name="sun" icon_class="display-controls__swatch" only %}
-      Clair
-      {% include "study/shared/partials/ui_icon.html" with name="check" only %}
     </button>
-    <button type="button" data-theme-option="dark" aria-pressed="false">
+    <button class="icon-button" type="button" data-theme-option="dark" aria-pressed="false" aria-label="Sombre" title="Sombre">
       {% include "study/shared/partials/ui_icon.html" with name="moon" icon_class="display-controls__swatch" only %}
-      Sombre
-      {% include "study/shared/partials/ui_icon.html" with name="check" only %}
     </button>
-    <button type="button" data-theme-option="reader" aria-pressed="false">
+    <button class="icon-button" type="button" data-theme-option="reader" aria-pressed="false" aria-label="Liseuse" title="Liseuse">
       {% include "study/shared/partials/ui_icon.html" with name="book-open" icon_class="display-controls__swatch" only %}
-      Liseuse
-      {% include "study/shared/partials/ui_icon.html" with name="check" only %}
     </button>
-    <button type="button" data-theme-option="reader-dark" aria-pressed="false">
+    <button class="icon-button" type="button" data-theme-option="reader-dark" aria-pressed="false" aria-label="Liseuse sombre" title="Liseuse sombre">
       {% include "study/shared/partials/ui_icon.html" with name="book-open" icon_class="display-controls__swatch" only %}
-      Liseuse sombre
-      {% include "study/shared/partials/ui_icon.html" with name="check" only %}
     </button>
   </div>
-  <div class="nav__preference display-controls__layouts" role="group" aria-labelledby="layout-label">
-    <span id="layout-label">Mise en page</span>
-    <button type="button" data-layout-option="auto" aria-pressed="true" title="Adapter la page à l’écran">
+  <div class="nav__preference display-controls__layouts" role="group" aria-label="Mise en page">
+    <button class="icon-button" type="button" data-layout-option="auto" aria-pressed="true"
+      aria-label="Auto" title="Auto · Adapter la page à l’écran">
       {% include "study/shared/partials/ui_icon.html" with name="arrow-left-right" only %}
-      Auto
-      {% include "study/shared/partials/ui_icon.html" with name="check" only %}
     </button>
-    <button type="button" data-layout-option="mobile" aria-pressed="false" title="Lire sur une colonne étroite">
+    <button class="icon-button" type="button" data-layout-option="mobile" aria-pressed="false"
+      aria-label="Mobile" title="Mobile · Lire sur une colonne étroite">
       {% include "study/shared/partials/ui_icon.html" with name="smartphone" only %}
-      Mobile
-      {% include "study/shared/partials/ui_icon.html" with name="check" only %}
     </button>
-    <button type="button" data-layout-option="tablet" aria-pressed="false" title="En portrait, lire en pleine largeur avec un texte agrandi">
+    <button class="icon-button" type="button" data-layout-option="tablet" aria-pressed="false"
+      aria-label="Tablette" title="Tablette · En portrait, lire en pleine largeur avec un texte agrandi">
       {% include "study/shared/partials/ui_icon.html" with name="tablet" only %}
-      Tablette
-      {% include "study/shared/partials/ui_icon.html" with name="check" only %}
     </button>
   </div>
   {% if show_reader_settings %}

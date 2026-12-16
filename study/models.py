@@ -562,6 +562,8 @@ class WritingSimulationAttempt(models.Model):
     evaluation = models.JSONField(default=dict)
     proposal_edits = models.JSONField(default=dict, db_default={})
     evaluation_error = models.TextField(blank=True)
+    evaluation_queued_at = models.DateTimeField(null=True, blank=True)
+    evaluation_copilot_link_id = models.PositiveBigIntegerField(null=True)
     evaluation_started_at = models.DateTimeField(null=True, blank=True)
     evaluation_lease_until = models.DateTimeField(null=True, blank=True)
     evaluated_at = models.DateTimeField(null=True, blank=True)
@@ -576,6 +578,11 @@ class WritingSimulationAttempt(models.Model):
             models.Index(
                 fields=["user", "status", "-started_at"],
                 name="writing_sim_status_started",
+            ),
+            models.Index(
+                fields=["evaluation_queued_at"],
+                condition=Q(evaluation_queued_at__isnull=False),
+                name="writing_eval_pending_jobs",
             ),
         ]
 

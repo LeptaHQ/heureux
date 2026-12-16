@@ -41,11 +41,12 @@ DEPLOY_COMMAND = "python manage.py deploy_database"
 def render_service_fields() -> dict[str, str]:
     """Scalar fields of the single web service in render.yaml.
 
-    PyYAML is not a project dependency, and the fields under test are plain
-    ``key: value`` scalars, so read them directly instead.
+    PyYAML is not a project dependency. The SDK build and start commands
+    use literal and folded blocks, respectively.
     """
     fields = {}
     in_service = False
+    block = None
     for line in RENDER_YAML.read_text().splitlines():
         if line.startswith("  - type:"):
             in_service = True
@@ -53,11 +54,20 @@ def render_service_fields() -> dict[str, str]:
             continue
         if not in_service or not line.strip() or line.lstrip().startswith("#"):
             continue
+        if block and line.startswith("      "):
+            fields[block] += separator + line[6:]
+            continue
+        block = None
         match = re.fullmatch(r"    ([A-Za-z]+): (.*)", line)
         if not match:
             continue
         key, value = match.groups()
-        fields[key] = value.strip().strip('"')
+        if value in ("|", ">-"):
+            block = key
+            separator = "\n" if value == "|" else " "
+            fields[key] = ""
+        else:
+            fields[key] = value.strip().strip('"')
     return fields
 
 
@@ -132,7 +142,8 @@ class DeploymentCommandTests(SimpleTestCase):
     def test_render_start_command_only_launches_the_server(self):
         start = self.service["startCommand"]
 
-        self.assertTrue(start.startswith("gunicorn config.wsgi:application"))
+        self.assertRegex(start.strip(), r"^env COPILOT_CLI_EXTRACT_DIR=\S+ COPILOT_SKIP_CLI_DOWNLOAD=1 "
+                                        r"gunicorn config\.wsgi:application ")
         # A cold start or restart re-runs startCommand; deploy-time database
         # work there wakes Neon on every restart.
         self.assertNotIn("manage.py", start)
@@ -158,11 +169,24 @@ class DeploymentCommandTests(SimpleTestCase):
     def test_render_health_check_path(self):
         self.assertEqual(self.service["healthCheckPath"], "/healthz")
 
+    def test_render_shares_one_application_and_recovers_both_queues_at_boot(self):
+        with patch.dict(os.environ, {"RENDER": "true", "WEB_CONCURRENCY": "2"}):
+            config = runpy.run_path(str(REPO_ROOT / "gunicorn.conf.py"))
+        self.assertEqual(config["workers"], 1)
+        self.assertGreater(config["threads"], 1)
+        with (
+            patch("study.simulation.oral_jobs.wake") as oral,
+            patch("study.views.writing_simulation.evaluations.wake") as writing,
+        ):
+            config["post_worker_init"](None)
+        oral.assert_called_once_with()
+        writing.assert_called_once_with()
+
     def test_gunicorn_hands_back_bilans_only_from_a_booted_worker(self):
         worker_exit = runpy.run_path(str(REPO_ROOT / "gunicorn.conf.py"))["worker_exit"]
         with (
             patch("study.simulation.oral_jobs.release") as oral,
-            patch("study.views.writing_simulation.release_evaluations") as writing,
+            patch("study.views.writing_simulation.evaluations.stop") as writing,
         ):
             # The arbiter also runs this hook, for workers that never loaded Django.
             worker_exit(None, SimpleNamespace(booted=False))

@@ -106,7 +106,9 @@ its models. To configure **Workers** ([Gemma 4 26B on Cloudflare Workers AI](htt
 Heureux calls Workers AI directly; see [Cloudflare’s data-use terms](https://developers.cloudflare.com/workers-ai/platform/data-usage/).
 Gemma uses the [Workers AI daily free allocation](https://developers.cloudflare.com/workers-ai/platform/pricing/).
 The model applies to new Workers reports; saved Workers bilans stay as they are.
-Submitting a written answer starts its bilan with the configured provider.
+Submitting a written answer records the bilan request in the same database
+transaction as the answer. **Bilan en attente** means the request is queued;
+**Bilan en préparation** means the worker has started it.
 New Groq writing bilans use
 [Qwen 3.8 27B](https://console.groq.com/docs/model/qwen/qwen3.8-27b); saved bilans
 are not regraded. EE1 defaults to Groq when configured, otherwise to Workers
@@ -137,9 +139,12 @@ The three criteria’s verified citations can also support the grade rationale.
 Non-Copilot transports can retry a temporary failure once within the
 three-minute deadline. Groq can also
 use its one retry to recover from a writing schema rejection in JSON mode.
-When a writing worker shuts down cleanly during a restart, it hands the unfinished
-report back so it can be retried right away. If the worker is killed outright, the
-report becomes retryable once its 45-second lease expires. Heureux does not resend it automatically.
+After a restart, a writing request that never started can resume for up to five
+minutes from submission, with the original provider and GitHub link. After that
+it needs a new request. Once grading starts, the worker renews a 45-second
+lease. A clean shutdown releases it immediately; a killed worker leaves it to
+expire. In either case, retrying a started writing job requires an explicit
+request. The saved answer and any previous report remain available.
 The writing and oral grading prompts ask the model to interpret the exact
 consigne first: purpose, role, register, required content, and time cues.
 They ask it to judge tense and mood in context before grading the original.
@@ -172,12 +177,23 @@ A saved personal proposal stays visible and editable even if the new report has
 no verified draft. Bump `GRADER_VERSION` in the relevant grader when a change
 warrants refreshing its existing bilans.
 
+On Render, one Gunicorn process with four request threads shares Django, the
+catalogue and the lazily loaded Copilot SDK. The oral and written queues each
+run at most one direct HTTP evaluation at a time. They share one Copilot runtime
+slot per instance. A Copilot job waits for that slot **before** claiming its
+lease, loading credentials or starting its grading deadline. Startup and status
+checks wake the queues; idle consumers exit. No separate queue service is needed.
+If saving a result loses its database connection, the worker retries the save
+up to twice without calling the grader again. If the browser loses the queue
+acknowledgement or waits 15 seconds for it, it checks the saved session rather
+than resending the request.
+
 In Render logs, filter for `writing evaluation` or `oral evaluation` and the
 attempt ID. The worker reports time before it started (`queue_ms`) separately
 from its own `elapsed_ms`. `phases_ms` breaks down loading, grading, and saving.
 Within grading, `request` measures the provider call; Copilot also times
 credential resolution (`copilot_auth`, including any refresh) and SDK import
-before that call. `session` includes `runtime_start` (launch and connect) and
+(`sdk_import`). `session` includes `runtime_start` (launch and connect) and
 `session_create`. `reply` measures the wait for the SDK to report turn completion
 (SDK, network, and provider), before decoding and cleanup. The `*_at` milestones
 are first observed SDK events in milliseconds from session readiness, not extra
@@ -586,8 +602,8 @@ pip install -r requirements.txt && python manage.py collectstatic --noinput && p
 The ordinary Gunicorn invocation automatically loads `gunicorn.conf.py`: worker
 and graceful-shutdown timeouts are 210 seconds, above both the 180-second Groq
 scoring timeout and the 90-second audio preparation timeout. Render needs no
-start-command edit. One preparation occupies one
-worker; no threads or queue daemon are required. Vercel serves cached playback
+start-command edit. One audio preparation occupies one request thread.
+Vercel serves cached playback
 but rejects interactive paid preparation because its function runtime is not
 configured for these bounded long requests.
 
@@ -728,14 +744,15 @@ They are case-sensitive and do not allow spaces or punctuation. Registration,
 login, PIN changes, recovery, and account confirmations use the same validation.
 Existing six-digit PINs remain valid; no account migration or PIN reset is needed.
 
-Open the account avatar to choose **Clair**, **Sombre**, **Liseuse** (black on
-white) or **Liseuse sombre** (white on black) under **Apparence**. Both E Ink
+Open the account avatar and use the four circular icons for **Clair** (sun),
+**Sombre** (moon), **Liseuse** (black book on white) or **Liseuse sombre**
+(white book on black). A ring marks the selected appearance. Both E Ink
 themes underline saved highlights, shade the current selection and reverse the
 spoken text. They disable animations and smooth scrolling without changing
 whether read-along is enabled. The choice applies across tabs, sign-in and
 offline pages in the same browser.
 
-**Mise en page** is saved separately in the same browser. **Auto** keeps the
+The three layout icons save **Mise en page** separately in the same browser. **Auto** keeps the
 usual responsive layout. **Mobile** keeps reading pages in a narrow column.
 **Tablette** uses the full width in portrait, with larger text and audio
 controls. Subject progress and any hints follow the response. The page follows

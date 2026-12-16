@@ -1275,7 +1275,6 @@ h2 { font-size: 1.3rem; letter-spacing: -0.01em; }
 }
 .nav__preference button {
   --icon-color: currentColor;
-  --icon-check-color: currentColor;
   min-height: 44px;
   justify-content: center;
   gap: 0.25rem;
@@ -1285,8 +1284,6 @@ h2 { font-size: 1.3rem; letter-spacing: -0.01em; }
   color: var(--text);
   font-weight: 600;
 }
-.nav__preference .ui-icon { width: 1rem; height: 1rem; }
-.nav__preference [aria-pressed="false"] [data-icon="check"] { display: none; }
 :is(.nav__menu, .reader-settings) .nav__preference button[aria-pressed="true"] {
   border-color: var(--primary);
   background: var(--primary);
@@ -1296,46 +1293,39 @@ h2 { font-size: 1.3rem; letter-spacing: -0.01em; }
 
 .display-controls, .reader-settings, [data-offline-settings] { -webkit-tap-highlight-color: transparent; }
 .display-controls {
-  display: grid;
-  gap: 0.8rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.8rem 1.25rem;
   padding: 0.75rem;
   border-radius: var(--radius);
   background: var(--bg-soft);
 }
 .display-controls .nav__preference {
-  gap: 0.45rem;
+  display: flex;
+  gap: 0.5rem;
   padding: 0;
 }
-.display-controls .nav__preference > span {
-  padding-left: 0.2rem;
-  color: var(--text-soft);
-  line-height: 1.2;
-}
-.display-controls .nav__preference button {
-  position: relative;
-  display: flex;
-  align-items: center;
-  min-width: 0;
-  font-size: 0.9rem;
-  line-height: 1.15;
-  cursor: pointer;
+.display-controls .icon-button {
+  width: 44px;
+  height: 44px;
+  padding: 0;
 }
 .display-controls button:is(:hover, :focus-visible) {
   border-color: var(--primary);
 }
-.display-controls__themes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.display-controls__themes button {
-  justify-content: flex-start;
-  gap: 0.4rem;
-  padding: 0.3rem 0.45rem 0.3rem 0.3rem;
-  text-align: left;
+.display-controls__themes button[aria-pressed="true"] {
+  box-shadow: 0 0 0 2px var(--bg-soft), 0 0 0 4px var(--primary);
+}
+.display-controls .icon-button:focus-visible {
+  outline: 2px dashed var(--text);
+  outline-offset: 5px;
 }
 .display-controls__themes .display-controls__swatch {
   --icon-color: #000;
-  width: 2rem;
-  height: 2rem;
-  padding: 0.35rem;
-  border: 1px solid var(--border);
+  width: 100%;
+  height: 100%;
+  padding: 10px;
   border-radius: 50%;
   background: #fff;
 }
@@ -1351,22 +1341,9 @@ h2 { font-size: 1.3rem; letter-spacing: -0.01em; }
   --icon-color: #fff;
   background: #000;
 }
-.display-controls__themes [data-icon="check"] { margin-left: auto; }
-.display-controls__layouts button {
-  flex-direction: column;
-  min-height: 3.6rem;
-  padding-block: 0.4rem;
-}
 .display-controls__layouts .ui-icon {
-  width: 1.25rem;
-  height: 1.25rem;
-}
-.display-controls__layouts [data-icon="check"] {
-  position: absolute;
-  top: 0.55rem;
-  right: 0.65rem;
-  width: 0.85rem;
-  height: 0.85rem;
+  width: 1.375rem;
+  height: 1.375rem;
 }
 
 .nav__install {

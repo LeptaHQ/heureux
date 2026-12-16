@@ -1,10 +1,15 @@
 import json
+import re
+from concurrent.futures import ThreadPoolExecutor
 from datetime import timedelta
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from threading import Barrier
 from unittest.mock import patch
 
 from django.conf import settings
-from django.db import connection
-from django.test import Client, TestCase, TransactionTestCase, override_settings, skipUnlessDBFeature
+from django.db import OperationalError, connection, connections
+from django.test import Client, TestCase, TransactionTestCase, override_settings, skipUnlessDBFeature, tag
 from django.test.utils import CaptureQueriesContext
 from django.urls import reverse
 from django.utils import timezone
@@ -63,6 +68,9 @@ class EE1SimulationTests(TestCase):
 
     def _revision(self, attempt):
         return self.client.get(self._attempt_url(attempt)).context["draft_revision"]
+
+    def _completion_states(self, response):
+        return re.findall(r'data-writing-sujet-label="[^"]*"[^>]*aria-checked="(\w+)"', response.content.decode())
 
     def test_subject_picker_reuses_directory_controls_and_filters_private_sessions(self):
         response = self.client.get(reverse("study:ee1_subject_picker"))
@@ -136,9 +144,9 @@ class EE1SimulationTests(TestCase):
         self.assertEqual(response.context["total"], 1)
         self.assertEqual(response.context["retry_total"], 1)
         self.assertTemplateUsed(response, "study/shared/partials/subject_deduplication_toggle.html")
-        self.assertContains(response, 'aria-checked="true"', count=1)
+        self.assertEqual(self._completion_states(response), ["true"])
         self.assertNotContains(response, self.other_sujet.prompt)
-        self.assertContains(publications, 'aria-checked="true"', count=2)
+        self.assertEqual(self._completion_states(publications), ["true", "true"])
         self.assertContains(publications, f"sujet_id={self.other_sujet.pk}&amp;deduplicate=0")
         self.assertContains(
             publications,
@@ -171,7 +179,7 @@ class EE1SimulationTests(TestCase):
             bilan = self.client.get(url)
             self.assertContains(bilan, self._retry_url(self.sujet))
             self.assertContains(bilan, f'data-writing-sujet-id="{self.sujet.pk}"')
-            self.assertContains(bilan, 'aria-checked="true"', count=1)
+            self.assertEqual(self._completion_states(bilan), ["true"])
             self.assertContains(bilan, 'name="retry" value="0"', count=1)
             self.client.force_login(self.other)
             self.assertEqual(self.client.get(url).status_code, 404)
@@ -180,7 +188,7 @@ class EE1SimulationTests(TestCase):
             )
             other_url = self._attempt_url(other_attempt)
             other_bilan = self.client.get(other_url)
-            self.assertContains(other_bilan, 'aria-checked="false"', count=1)
+            self.assertEqual(self._completion_states(other_bilan), ["false"])
             self.assertNotContains(other_bilan, 'name="retry" value="0"')
             self.other_sujet.is_active = False
             self.other_sujet.save(update_fields=["is_active"])
@@ -446,12 +454,12 @@ class EE1SimulationTests(TestCase):
         self.assertEqual(self.client.get(reverse("study:ee1_simulation_evaluate", args=[attempt.pk])).status_code, 400)
         revision = editor.context["draft_revision"]
 
-        with patch("study.views.writing_simulation.threading.Thread") as thread, self.captureOnCommitCallbacks(execute=True):
+        with patch.object(writing_simulation.evaluations, "wake") as wake, self.captureOnCommitCallbacks(execute=True):
             rejected = self.client.post(url, {
                 "action": "submit", "body": draft, "evaluation_consent": "groq", "draft_revision": revision,
             })
             self.assertContains(rejected, "entre 60 et 120 mots", status_code=400)
-            thread.assert_not_called()
+            wake.assert_not_called()
             attempt.refresh_from_db()
             self.assertEqual(attempt.status, WritingSimulationAttemptStatus.ACTIVE)
             self.assertIsNone(attempt.submitted_at)
@@ -462,7 +470,7 @@ class EE1SimulationTests(TestCase):
                 "action": "submit", "body": body, "evaluation_consent": "groq", "draft_revision": revision,
             })
             self.assertRedirects(response, url, fetch_redirect_response=False)
-        thread.assert_called_once()
+        wake.assert_called_once_with("groq")
         attempt.refresh_from_db()
         self.assertEqual(attempt.status, WritingSimulationAttemptStatus.SUBMITTED)
         self.assertEqual(attempt.evaluation_status, WritingSimulationEvaluationStatus.PROCESSING)
@@ -496,7 +504,7 @@ class EE1SimulationTests(TestCase):
         self.assertContains(page, 'name="evaluation_consent" value="cloudflare"')
         revision = page.context["draft_revision"]
 
-        with patch("study.views.writing_simulation.threading.Thread") as thread, self.captureOnCommitCallbacks(execute=True):
+        with patch.object(writing_simulation.evaluations, "wake") as wake, self.captureOnCommitCallbacks(execute=True):
             rejected = self.client.post(url, {
                 "action": "submit", "body": "Trop court.", "evaluation_consent": "cloudflare", "draft_revision": revision,
             })
@@ -511,16 +519,15 @@ class EE1SimulationTests(TestCase):
         attempt.refresh_from_db()
         self.assertEqual(attempt.evaluation_status, WritingSimulationEvaluationStatus.PROCESSING)
         self.assertEqual(attempt.evaluation, {"provider": "cloudflare", "reports": {}})
-        thread.assert_called_once_with(
-            target=writing_simulation.run_evaluation,
-            args=(attempt.pk, attempt.evaluation_started_at, self.spec, "cloudflare"),
-            daemon=True,
-        )
+        wake.assert_called_once_with("cloudflare")
+        self.assertIsNotNone(attempt.evaluation_queued_at)
+        self.assertIsNone(attempt.evaluation_lease_until)
         self.assertContains(self.client.get(url), 'data-evaluation-provider="cloudflare"')
         bilan = reverse("study:ee1_simulation_evaluate", args=[attempt.pk])
         with CaptureQueriesContext(connection) as reads:
             status = self.client.get(bilan)
         self.assertEqual(status.json()["status"], "processing")
+        self.assertTrue(status.json()["queued"])
         attempt_query, = [query["sql"] for query in reads if WritingSimulationAttempt._meta.db_table in query["sql"]]
         for field in ("body", "position_body", "snapshot"):
             self.assertNotIn(f'"{field}"', attempt_query)
@@ -529,11 +536,14 @@ class EE1SimulationTests(TestCase):
 
         report = {**self._provider_report(), "gradeEvidenceIds": [], "improvedResponse": data["body"]}
         reply = json.dumps(self._workers_reply(json.dumps(report))).encode()
+        job, _ = writing_simulation._claim_evaluation(copilot=False)
+        self.assertEqual((job.attempt_id, job.spec, job.provider), (attempt.pk, self.spec, "cloudflare"))
+        self.assertIsNone(writing_simulation._claim_evaluation(copilot=False)[0])
         with (
             patch.object(evaluation, "_post", return_value=(reply, 86)) as call,
             patch.object(writing_simulation.connections, "close_all"),
         ):
-            writing_simulation.run_evaluation(*thread.call_args.kwargs["args"])
+            job.run()
         call.assert_called_once()
         request = json.loads(call.call_args.args[0])
         packet = json.loads(request["messages"][1]["content"])
@@ -554,7 +564,7 @@ class EE1SimulationTests(TestCase):
         qwen_page = self.client.get(url)
         self.assertContains(qwen_page, "Envoi à Groq (Qwen 3.8 27B) : réponse, consigne.")
 
-        with self.settings(GROQ_API_KEY=""), patch("study.views.writing_simulation.threading.Thread") as thread:
+        with self.settings(GROQ_API_KEY=""), patch.object(writing_simulation.evaluations, "wake") as wake:
             page = self.client.get(url)
             self.assertContains(page, "Envoi à Workers : réponse, consigne.")
             self.assertContains(page, 'name="evaluation_consent" value="cloudflare"')
@@ -564,7 +574,7 @@ class EE1SimulationTests(TestCase):
                     "evaluation_consent": "groq", "draft_revision": qwen_page.context["draft_revision"],
                 })
             self.assertRedirects(submitted, url)
-            thread.assert_not_called()
+            wake.assert_not_called()
 
         attempt.refresh_from_db()
         self.assertEqual(attempt.status, WritingSimulationAttemptStatus.SUBMITTED)
@@ -584,7 +594,7 @@ class EE1SimulationTests(TestCase):
         evaluation_url = reverse("study:ee1_simulation_evaluate", args=[attempt.pk])
         self.assertContains(self.client.get(self._attempt_url(attempt)), "Envoi à Gemini : réponse, consigne.")
         self.assertEqual(self.client.post(evaluation_url, content_type="application/json", data="{}").status_code, 400)
-        with patch("study.views.writing_simulation.threading.Thread") as thread:
+        with patch.object(writing_simulation.evaluations, "wake") as wake:
             for consent in ({"consent": True}, {"consent": True, "provider": "groq"}):
                 rejected = self.client.post(evaluation_url, data=consent, content_type="application/json")
                 self.assertEqual(rejected.status_code, 409)
@@ -599,7 +609,7 @@ class EE1SimulationTests(TestCase):
         self.assertEqual(response.status_code, 202)
         attempt.refresh_from_db()
         self.assertEqual(attempt.evaluation_status, "processing")
-        thread.assert_called_once()
+        wake.assert_called_once_with("gemini")
 
     @override_settings(
         EE1_EVALUATION_PROVIDER="gemini", GEMINI_API_KEY="fixture-gemini-key", GROQ_API_KEY="fixture-groq-key",
@@ -626,31 +636,32 @@ class EE1SimulationTests(TestCase):
         self.assertEqual(self.client.get(url, {"provider": "groq"}).json()["report"], {"score": 9})
         self.assertEqual(self.client.get(url, {"provider": "gemini"}).json()["status"], "not_requested")
 
-        with patch("study.views.writing_simulation.threading.Thread") as thread, self.captureOnCommitCallbacks(execute=True):
+        with patch.object(writing_simulation.evaluations, "wake") as wake, self.captureOnCommitCallbacks(execute=True):
             claim = self.client.post(url, data={"consent": True, "provider": "gemini"}, content_type="application/json")
         self.assertEqual(claim.status_code, 202)
         attempt.refresh_from_db()
-        thread.assert_called_once()
-        self.assertEqual(thread.call_args.kwargs["args"][-1], "gemini")
+        wake.assert_called_once_with("gemini")
+        job, _ = writing_simulation._claim_evaluation(copilot=False)
+        self.assertEqual(job.provider, "gemini")
         self.assertEqual(self.client.get(url, {"provider": "groq"}).json()["report"], {"score": 9})
 
         with (
             patch.object(writing_evaluation, "score", return_value={"score": 11}) as score,
             patch.object(writing_simulation.connections, "close_all"),
         ):
-            writing_simulation.run_evaluation(attempt.pk, attempt.evaluation_started_at, self.spec, "groq")
+            writing_simulation.run_evaluation(attempt.pk, job.started_at, self.spec, "groq")
             score.assert_not_called()
-            writing_simulation.run_evaluation(attempt.pk, attempt.evaluation_started_at, self.spec, "gemini")
+            job.run()
         self.assertEqual(score.call_args.kwargs["provider"], "gemini")
         self.assertContains(self.client.get(self._attempt_url(attempt)), 'data-evaluation-provider="groq"')
         self.assertEqual(self.client.get(url).json()["report"], {"score": 9})
 
-        with self.settings(GEMINI_API_KEY=""), patch("study.views.writing_simulation.threading.Thread") as thread:
+        with self.settings(GEMINI_API_KEY=""), patch.object(writing_simulation.evaluations, "wake") as wake:
             with self.captureOnCommitCallbacks(execute=True):
                 for provider, expected in (("gemini", 11), ("groq", 9)):
                     cached = self.client.post(url, data={"consent": True, "provider": provider}, content_type="application/json")
                     self.assertEqual(cached.json()["report"], {"score": expected})
-            thread.assert_not_called()
+            wake.assert_not_called()
 
         WritingSimulationAttempt.objects.filter(pk=attempt.pk).update(
             evaluation={"provider": "gemini", "reports": {"gemini": {"score": 11}}},
@@ -714,6 +725,39 @@ class EE1SimulationTests(TestCase):
         self.assertEqual(attempt.evaluation_status, WritingSimulationEvaluationStatus.PROCESSING)
         self.assertEqual(attempt.evaluation, {"new": True})
 
+    @override_settings(GROQ_API_KEY="fixture-groq-key")
+    def test_lost_save_connection_retries_only_persistence_and_does_not_reload_the_answer(self):
+        self.client.post(self._start_url(), {"sujet_id": self.sujet.pk})
+        attempt = WritingSimulationAttempt.objects.get(user=self.owner)
+        WritingSimulationAttempt.objects.filter(pk=attempt.pk).update(status="submitted", body="Bonjour !")
+        url = reverse("study:ee1_simulation_evaluate", args=[attempt.pk])
+        response = self.client.post(url, {"consent": True, "provider": "groq"}, content_type="application/json")
+        self.assertEqual(response.status_code, 202)
+        job, _ = writing_simulation._claim_evaluation(copilot=False)
+        save = writing_simulation._save_evaluation
+        failures = [OperationalError()]
+
+        def save_after_reconnect(*args):
+            if failures:
+                raise failures.pop()
+            with CaptureQueriesContext(connection) as reads:
+                status = save(*args)
+            for query in reads:
+                self.assertNotIn('"body"', query["sql"])
+                self.assertNotIn('"snapshot"', query["sql"])
+            return status
+
+        with (
+            patch.object(writing_evaluation, "score", return_value={"score": 12}) as score,
+            patch.object(writing_simulation, "_save_evaluation", side_effect=save_after_reconnect),
+            patch.object(writing_simulation.connections, "close_all"),
+            patch("study.simulation.job_queue.time.sleep"),
+            self.assertLogs("study.simulation.job_queue", "WARNING"),
+        ):
+            job.run()
+        score.assert_called_once()
+        self.assertEqual(self.client.get(url).json()["report"], {"score": 12})
+
     @override_settings(CLOUDFLARE_WORKERS_API_KEY="fixture-workers-token", CLOUDFLARE_ACCOUNT_ID=workers_account_id)
     def test_evaluation_worker_logs_validation_failure_without_private_text(self):
         self.client.post(self._start_url(), {"sujet_id": self.sujet.pk})
@@ -725,7 +769,7 @@ class EE1SimulationTests(TestCase):
         url = reverse("study:ee1_simulation_evaluate", args=[attempt.pk])
         claim = self.client.post(url, data={"consent": True, "provider": "cloudflare"}, content_type="application/json")
         self.assertEqual(claim.status_code, 202)
-        attempt.refresh_from_db()
+        job, _ = writing_simulation._claim_evaluation(copilot=False)
 
         private_citation = "private-model-output"
         report = {**self._provider_report(), "gradeEvidenceIds": [private_citation]}
@@ -735,7 +779,7 @@ class EE1SimulationTests(TestCase):
             patch.object(writing_simulation.connections, "close_all"),
             self.assertLogs(writing_simulation.logger, "INFO") as logs,
         ):
-            writing_simulation.run_evaluation(attempt.pk, attempt.evaluation_started_at, self.spec, "cloudflare")
+            job.run()
 
         context = f"task=ee1 provider=cloudflare attempt={attempt.pk}"
         self.assertTrue(logs.output[0].endswith(f"writing evaluation started {context}"))
@@ -1005,14 +1049,14 @@ class EE1SimulationTests(TestCase):
                      "&lt;small&gt;À bientôt&lt;/small&gt;.</p>\n"],
             "copilot-mai": ["<p>On se retrouve samedi pour dîner.</p>\n"],
         }
-        with patch("study.views.writing_simulation.threading.Thread") as thread, self.captureOnCommitCallbacks(execute=True):
+        with patch.object(writing_simulation.evaluations, "wake") as wake, self.captureOnCommitCallbacks(execute=True):
             for provider, parts in edits.items():
                 saved = self.client.patch(endpoint, {"provider": provider, "parts": parts}, content_type="application/json")
                 self.assertEqual(saved.status_code, 200)
                 self.assertEqual(saved.json()["proposalEdit"], {
                     "parts": parts, "wordCount": _ee_word_count(parts[0]), "renderedParts": rendered[provider],
                 })
-        thread.assert_not_called()
+        wake.assert_not_called()
         for provider, parts in edits.items():
             with self.assertNumQueries(3):
                 result = self.client.get(endpoint, {"provider": provider}).json()
@@ -1070,16 +1114,16 @@ class EE1SimulationTests(TestCase):
         def post(data):
             return self.client.post(endpoint, data, content_type="application/json")
 
-        with patch.object(writing_simulation.threading, "Thread") as thread, self.captureOnCommitCallbacks(execute=True):
+        with patch.object(writing_simulation.evaluations, "wake") as wake, self.captureOnCommitCallbacks(execute=True):
             self.assertEqual(self.client.get(endpoint, query).json()["report"], previous)
             self.assertEqual(post(consent).json()["report"], previous)
             self.assertEqual(post({**refresh, "consent": False}).status_code, 400)
             self.assertEqual(post({**refresh, "provider": "copilot-astra"}).status_code, 409)
-            thread.assert_not_called()
+            wake.assert_not_called()
 
         for outcome in ("timeout", "unversioned", "success"):
             with (
-                patch.object(writing_simulation.threading, "Thread") as thread,
+                patch.object(writing_simulation.evaluations, "wake") as wake,
                 self.captureOnCommitCallbacks(execute=True),
             ):
                 for response in (post(refresh), post(refresh), self.client.get(endpoint, query)):
@@ -1089,15 +1133,16 @@ class EE1SimulationTests(TestCase):
                 reopened = self.client.get(self._attempt_url(attempt)).context["saved_evaluation"]
                 self.assertEqual(reopened["status"], "processing")
                 self.assertEqual(reopened["proposalEdit"]["parts"], edits["groq"]["parts"])
-            thread.assert_called_once()
-            claim = thread.call_args.kwargs
+            wake.assert_called_with("groq")
+            claim, _ = writing_simulation._claim_evaluation(copilot=False)
+            self.assertIsNone(writing_simulation._claim_evaluation(copilot=False)[0])
             error = evaluation.EvaluationError(504, "Bilan hors délai.") if outcome == "timeout" else None
             with (
                 patch.object(writing_simulation.connections, "close_all"),
                 patch.object(writing_evaluation, "GRADER_VERSION", None if outcome == "unversioned" else current_version),
                 patch.object(evaluation, "request_provider_report", return_value=provider_report, side_effect=error) as request,
             ):
-                writing_simulation.run_evaluation(*claim["args"], **claim.get("kwargs", {}))
+                claim.run()
             request.assert_called_once()
             packet = request.call_args.args[2]
             self.assertEqual((packet["subject"], packet["response"]), (attempt.snapshot["prompt"], body))
@@ -1111,9 +1156,9 @@ class EE1SimulationTests(TestCase):
         self.assertEqual((current["graderVersion"], current["score"]), (current_version, provider_report["score"]))
         self.assertEqual(attempt.evaluation["reports"], {"groq": current, "cloudflare": other_model})
         self.assertEqual((attempt.body, attempt.proposal_edits), (body, edits))
-        with patch.object(writing_simulation.threading, "Thread") as thread, self.captureOnCommitCallbacks(execute=True):
+        with patch.object(writing_simulation.evaluations, "wake") as wake, self.captureOnCommitCallbacks(execute=True):
             self.assertEqual(post(refresh).json()["report"], current)
-        thread.assert_not_called()
+        wake.assert_not_called()
         self.client.force_login(self.other)
         self.assertEqual(post(refresh).status_code, 404)
 
@@ -1883,16 +1928,88 @@ class EE1SimulationTests(TestCase):
             post.assert_called_once()
 
 
+@override_settings(GROQ_API_KEY="fixture-groq", COPILOT_GITHUB_CLIENT_ID="")
 @skipUnlessDBFeature("has_select_for_update")
+@tag("database-locking")
 class WritingEvaluationConnectionTests(TransactionTestCase):
+    def setUp(self):
+        self.user = factories.make_user("writing-worker-learner")
+        self.task = factories.make_task(factories.make_part("ee"), "tache-1")
+        self.client.force_login(self.user)
+
+    def _attempt(self, **fields):
+        return WritingSimulationAttempt.objects.create(
+            user=self.user, task=self.task, deadline_at=timezone.now(), status="submitted",
+            snapshot={"prompt": "Invitez un ami."}, body="Bonjour !", word_count=1, **fields,
+        )
+
+    def test_two_consumers_can_only_recover_one_claim_after_worker_start_fails(self):
+        attempt = self._attempt()
+        url = reverse("study:ee1_simulation_evaluate", args=[attempt.pk])
+        with (
+            patch("study.simulation.job_queue.threading.Thread.start", side_effect=RuntimeError),
+            self.assertLogs("study.simulation.job_queue", "ERROR"),
+        ):
+            response = self.client.post(url, {"provider": "groq", "consent": True}, content_type="application/json")
+        self.assertEqual(response.status_code, 202)
+        attempt.refresh_from_db()
+        self.assertIsNotNone(attempt.evaluation_queued_at)
+        self.assertIsNone(attempt.evaluation_started_at)
+        self.assertIsNone(attempt.evaluation_lease_until)
+        barrier = Barrier(2, timeout=10)
+
+        def claim():
+            try:
+                barrier.wait()
+                return writing_simulation._claim_evaluation(copilot=False)[0]
+            finally:
+                connections.close_all()
+
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            requests = [pool.submit(claim) for _ in range(2)]
+            jobs = [request.result(timeout=10) for request in requests]
+        (job,) = [job for job in jobs if job is not None]
+        self.assertEqual((job.attempt_id, job.queued_at), (attempt.pk, attempt.evaluation_queued_at))
+        with patch.object(writing_evaluation, "score", return_value={"score": 12}) as score:
+            job.run()
+        score.assert_called_once()
+        self.assertEqual(self.client.get(url).json()["report"], {"score": 12})
+
+    def test_restart_drains_http_while_copilot_waits_without_a_lease_or_credentials(self):
+        http, linked = self._attempt(), self._attempt()
+        with patch.object(writing_simulation.evaluations, "wake"):
+            writing_simulation._queue_evaluation(linked, "copilot-mai", timezone.now(), copilot_link_id=42)
+            writing_simulation._queue_evaluation(http, "groq", timezone.now())
+        directory = self.enterContext(TemporaryDirectory())
+        self.enterContext(patch.object(copilot_runtime, "_SLOT_PATH", Path(directory) / "copilot.lock"))
+        queue = writing_simulation.evaluations
+        with (
+            patch.object(copilot_runtime, "linked_report_transport") as transport,
+            patch.object(writing_evaluation, "score", return_value={"score": 12}) as score,
+        ):
+            with copilot_runtime.runtime_slot():
+                queue.wake()
+                queue.wake("copilot-mai")
+                waiting = queue._threads[True]
+                runner = queue._threads.get(False)
+                if runner is not None:
+                    runner.join(10)
+                http.refresh_from_db()
+                self.assertEqual(http.evaluation_status, "ready")
+                linked.refresh_from_db()
+                self.assertIsNotNone(linked.evaluation_queued_at)
+                self.assertIsNone(linked.evaluation_lease_until)
+                transport.assert_not_called()
+            waiting.join(10)
+            self.assertFalse(waiting.is_alive())
+        self.assertEqual([call.kwargs["provider"] for call in score.call_args_list], ["groq", "copilot-mai"])
+        self.assertEqual(transport.call_args.args, (self.user.pk, "copilot-mai", 42))
+        linked.refresh_from_db()
+        self.assertEqual(linked.evaluation_status, "ready")
+
     def test_worker_closes_persistent_connections_before_grading_and_after_saving(self):
         started = timezone.now()
-        attempt = WritingSimulationAttempt.objects.create(
-            user=factories.make_user("writing-worker-learner"),
-            task=factories.make_task(factories.make_part("ee"), "tache-1"),
-            deadline_at=started, status="submitted", snapshot={"prompt": "Invitez un ami."},
-            body="Bonjour !", word_count=1, evaluation_status="processing", evaluation_started_at=started,
-        )
+        attempt = self._attempt(evaluation_status="processing", evaluation_started_at=started)
         report = {"score": 12}
         open_at_grading = []
 

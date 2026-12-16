@@ -266,12 +266,22 @@
         const options = post(call, {consent: true, simulation, rows: rows.map(({speaker, text}) => ({speaker, text})),
           ...(provider !== "groq" && {provider}), ...(useGrant && {reviewGrant: grant}), ...(refresh && {refresh: true})});
         const action = refresh ? "Actualiser le bilan" : "Demander le bilan";
-        response = await (useGrant ? fetch(root.dataset.evaluationUrl, options) :
-          window.HeureuxAudioRequest(root.dataset.evaluationUrl, options, {
-            title: action, action,
-            description: `Transcription envoyée à ${label}${provider.startsWith("copilot-") ? " via GitHub Copilot" : ""} pour le bilan.`,
-            confirmBeforeSend: true,
-          }));
+        response = await window.HeureuxSubmitAssessment(root.dataset.evaluationUrl, options, useGrant ? null : {
+          title: action, action,
+          description: `Transcription envoyée à ${label}${provider.startsWith("copilot-") ? " via GitHub Copilot" : ""} pour le bilan.`,
+          confirmBeforeSend: true,
+        });
+        if (!response && pending === call) {
+          status("Vérification de l’état du bilan…", true, true);
+          pollUntil = Date.now() + 300000;
+          response = await readQueuedStatus();
+          if (pending !== call) return;
+          if (response.status === 404) {
+            done(late);
+            return;
+          }
+          if (response.status === 202) status(preparing, true, refreshing);
+        }
       }
       let delay = 1000;
       pollUntil = Date.now() + 300000;

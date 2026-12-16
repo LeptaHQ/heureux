@@ -8,6 +8,7 @@ from django.utils import timezone
 from study.catalogue import registry as catalogue
 from study.models import WritingSimulationAttempt, WritingSimulationAttemptStatus, WritingSimulationEvaluationStatus
 from study.simulation import evaluation, writing_evaluation
+from study.views import writing_simulation
 
 from . import factories
 
@@ -76,7 +77,7 @@ class EE3SimulationTests(TestCase):
             rejected = self.client.post(url, {"action": "submit", "draft_revision": revision, **data})
             self.assertContains(rejected, error, status_code=400)
 
-        with patch("study.views.writing_simulation.threading.Thread") as thread, self.captureOnCommitCallbacks(execute=True):
+        with patch.object(writing_simulation.evaluations, "wake") as wake, self.captureOnCommitCallbacks(execute=True):
             submitted = self.client.post(url, {
                 "action": "submit", "body": synthesis, "position_body": position, "evaluation_consent": "groq",
                 "draft_revision": revision,
@@ -85,12 +86,13 @@ class EE3SimulationTests(TestCase):
         attempt.refresh_from_db()
         self.assertEqual((attempt.body, attempt.position_body, attempt.word_count), (synthesis, position, 120))
         self.assertEqual(attempt.evaluation_status, WritingSimulationEvaluationStatus.PROCESSING)
+        wake.assert_called_once_with("groq")
+        job, _ = writing_simulation._claim_evaluation(copilot=False)
         with (
             patch.object(writing_evaluation, "score", return_value={"score": 12}) as score,
             patch("study.views.writing_simulation.connections.close_all"),
         ):
-            worker = thread.call_args.kwargs
-            worker["target"](*worker["args"])
+            job.run()
         score.assert_called_once_with(
             task_number=3, provider="groq", subject=self.valid.sujet, response=synthesis, position=position,
             documents=[self.valid.document1, self.valid.document2], word_count=120, word_min=120, word_max=180, timings=ANY,
@@ -107,14 +109,14 @@ class EE3SimulationTests(TestCase):
         attempt, url = self.start()
         WritingSimulationAttempt.objects.filter(pk=attempt.pk).update(deadline_at=timezone.now() - timedelta(seconds=1))
         revision = self.client.get(url).context["draft_revision"]
-        with patch("study.views.writing_simulation.threading.Thread") as thread, self.captureOnCommitCallbacks(execute=True):
+        with patch.object(writing_simulation.evaluations, "wake") as wake, self.captureOnCommitCallbacks(execute=True):
             self.assertRedirects(self.client.post(url, {
                 "action": "save", "body": "Le premier document oppose deux idées.",
                 "position_body": "Je défends cette idée.",
                 "evaluation_consent": "groq",
                 "draft_revision": revision,
             }), url + "?saved=1")
-        thread.assert_not_called()
+        wake.assert_not_called()
         attempt.refresh_from_db()
         self.assertEqual(attempt.status, WritingSimulationAttemptStatus.ACTIVE)
         self.assertEqual(attempt.body, "Le premier document oppose deux idées.")

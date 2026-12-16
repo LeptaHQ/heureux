@@ -1306,7 +1306,7 @@ class OralJobConcurrencyTests(TransactionTestCase):
                 self.session.refresh_from_db()
                 self.assertEqual(self.session.report, previous)
             finally:
-                runner = oral_jobs._runner
+                runner = oral_jobs.queue._threads.get(False)
                 release.set()
                 if runner is not None:
                     runner.join(10)

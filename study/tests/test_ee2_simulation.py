@@ -158,7 +158,7 @@ class EE2SimulationTests(TestCase):
                 attempt.refresh_from_db()
                 self.assertEqual(attempt.status, WritingSimulationAttemptStatus.ACTIVE)
 
-        with patch("study.views.writing_simulation.threading.Thread") as thread, self.captureOnCommitCallbacks(execute=True):
+        with patch.object(writing_simulation.evaluations, "wake") as wake, self.captureOnCommitCallbacks(execute=True):
             response = self.client.post(
                 url,
                 {"action": "submit", "body": " ".join(["Bonjour"] * 180), "evaluation_consent": "groq", "draft_revision": revision},
@@ -171,7 +171,9 @@ class EE2SimulationTests(TestCase):
         self.assertEqual(attempt.status, WritingSimulationAttemptStatus.SUBMITTED)
         self.assertEqual(attempt.word_count, 180)
         self.assertEqual(attempt.evaluation_status, "processing")
-        self.assertEqual(thread.call_args.kwargs["args"], (attempt.pk, attempt.evaluation_started_at, writing_simulation.SPECS[2], "groq"))
+        wake.assert_called_once_with("groq")
+        job, _ = writing_simulation._claim_evaluation(copilot=False)
+        self.assertEqual((job.attempt_id, job.spec, job.provider), (attempt.pk, writing_simulation.SPECS[2], "groq"))
 
     def test_existing_draft_uses_new_range_without_changing_finished_attempts(self):
         start = reverse("study:ee2_simulation_start")
@@ -299,9 +301,9 @@ class EE2SimulationTests(TestCase):
         }), url)
         self.assertContains(self.client.get(url), "aucun modèle d’évaluation n’est configuré")
         endpoint = reverse("study:ee2_simulation_evaluate", args=[attempt.pk])
-        with patch("study.views.writing_simulation.threading.Thread") as thread, self.captureOnCommitCallbacks(execute=True):
+        with patch.object(writing_simulation.evaluations, "wake") as wake, self.captureOnCommitCallbacks(execute=True):
             self.assertEqual(self.client.post(endpoint, {"consent": True}, content_type="application/json").status_code, 409)
-        thread.assert_not_called()
+        wake.assert_not_called()
 
     def test_evaluation_worker_uses_ee2_evaluator(self):
         self.client.post(

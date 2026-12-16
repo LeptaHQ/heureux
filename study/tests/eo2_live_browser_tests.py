@@ -895,6 +895,9 @@ class LiveConversationBrowserMixin:
                 route.fulfill(status=403, json={"error": "missing grant"})
             elif len(calls) == 1:
                 route.fulfill(status=429, json={"error": "Quota atteint."})
+            elif len(calls) == 3:
+                # The gateway lost the acknowledgement, not the accepted job.
+                route.fulfill(status=502, content_type="text/html", body="Bad Gateway")
             else:
                 route.fulfill(status=202, json={"status": "processing"})
 

@@ -1,0 +1,80 @@
+<section class="offline-library" data-offline-library hidden aria-labelledby="offline-title">
+  <header class="offline-heading">
+    <h1 id="offline-title" tabindex="-1">Hors ligne</h1>
+    <button class="btn" type="button" data-offline-lock hidden>Verrouiller</button>
+  </header>
+  <div class="offline-row" data-offline-message hidden>
+    <p role="status" aria-live="polite" data-offline-status></p>
+    <button class="btn" type="button" data-offline-cancel hidden>Arrêter</button>
+  </div>
+
+  <form class="card card--pad offline-access" autocomplete="off" data-offline-access hidden>
+    <p data-offline-intro>Les fiches seront chiffrées sur cet appareil et accessibles en lecture seule. Choisissez un code d’au moins 6 caractères, différent de votre PIN de connexion.</p>
+    <label>Code hors ligne
+      <input type="password" required minlength="6" maxlength="128" autocomplete="off" data-offline-code>
+    </label>
+    <label data-offline-repeat>Confirmer le code
+      <input type="password" minlength="6" maxlength="128" autocomplete="off">
+    </label>
+    <button class="btn btn--primary" type="submit">Déverrouiller</button>
+    <button class="linkbtn" type="button" data-offline-reset hidden>Code oublié · Effacer les téléchargements</button>
+  </form>
+
+  <div data-offline-shelf hidden>
+    <div class="card card--pad offline-tools">
+      <div class="offline-row">
+        <strong data-offline-size></strong>
+        <button type="button" class="btn" data-offline-resume hidden>Reprendre</button>
+      </div>
+      <div class="offline-row" data-offline-downloads>
+        <button class="btn btn--primary" data-offline-all type="button">
+          {% include "study/shared/partials/ui_icon.html" with name="download" only %} Télécharger tous les sujets
+        </button>
+        <label><input type="checkbox" data-offline-audio-option> Inclure les audios disponibles (EE2, EO3)</label>
+      </div>
+      <details data-offline-storage>
+        <summary>Gérer le stockage</summary>
+        <label><input type="checkbox" data-offline-sync> Mettre à jour mes téléchargements à l’ouverture et à la reconnexion</label>
+        <div class="offline-row">
+          <button type="button" class="btn" data-offline-update>Mettre à jour</button>
+          <button type="button" class="btn" data-offline-add-audio>Télécharger les audios</button>
+          <button type="button" class="btn" data-offline-remove-audio>Retirer les audios</button>
+          <button type="button" class="btn btn--danger" data-offline-clear>Tout effacer</button>
+        </div>
+      </details>
+    </div>
+    <div class="offline-tasks" data-offline-tasks></div>
+  </div>
+
+  <div data-offline-theme hidden>
+    <div class="offline-row">
+      <button class="btn" type="button" data-offline-home>
+        {% include "study/shared/partials/ui_icon.html" with name="arrow-left" only %} Mes téléchargements
+      </button>
+      <label><input type="checkbox" checked data-offline-deduplicate> Dédupliquer</label>
+    </div>
+    <ol class="card offline-contents" data-offline-contents></ol>
+  </div>
+  <div data-offline-reading hidden>
+    <nav class="offline-row offline-turns" aria-label="Lecture hors ligne">
+      <button class="btn" type="button" data-offline-list>{% include "study/shared/partials/ui_icon.html" with name="book-open" only %} Sommaire</button>
+      <a class="icon-button" title="Ouvrir en ligne" aria-label="Ouvrir en ligne" data-offline-online>
+        {% include "study/shared/partials/ui_icon.html" with name="external-link" only %}
+      </a>
+      <button class="icon-button" type="button" aria-label="Sujet précédent" data-offline-prev>
+        {% include "study/shared/partials/ui_icon.html" with name="arrow-left" only %}
+      </button>
+      <span data-offline-counter aria-live="polite"></span>
+      <button class="icon-button" type="button" aria-label="Sujet suivant" data-offline-next>
+        {% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}
+      </button>
+    </nav>
+    <div data-offline-page></div>
+  </div>
+  <template data-offline-icons>
+    {% include "study/shared/partials/ui_icon.html" with name="download" only %}
+    {% include "study/shared/partials/ui_icon.html" with name="reset" only %}
+    {% include "study/shared/partials/ui_icon.html" with name="trash" only %}
+    {% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}
+  </template>
+</section>

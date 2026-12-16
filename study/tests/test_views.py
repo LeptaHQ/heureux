@@ -207,6 +207,8 @@ class PWATests(TestCase):
         page.update(versions(study_templates / "shared/partials/app_stylesheet.html"))
         page.update(versions(study_templates / "expression/question_bank.html"))
         shell = versions(templates / "sw.js")
+        for path in (templates / "offline.html", study_templates / "offline/library.html"):
+            self.assertLessEqual(versions(path).items(), shell.items())
         mismatched = {
             asset: (version, page[asset])
             for asset, version in shell.items()
@@ -275,6 +277,29 @@ class PWATests(TestCase):
 
     def test_offline_page(self):
         self.assertEqual(self.client.get("/offline/").status_code, 200)
+
+    def test_offline_downloads_are_private_and_only_the_neutral_shell_is_public(self):
+        sujet = factories.make_writing_sujet()
+        library = reverse("study:offline_library")
+        theme = reverse("study:offline_theme", args=["ee", "tache-1", sujet.category])
+        for url in (library, theme):
+            self.assertRedirects(self.client.get(url), reverse("study:login") + "?next=" + url)
+
+        self.client.force_login(factories.make_user("offline-reader"))
+        for url in (library, theme):
+            response = self.client.get(url)
+            self.assertEqual(response.status_code, 200)
+            self.assertIn("private", response["Cache-Control"])
+            self.assertIn("no-store", response["Cache-Control"])
+            self.assertEqual(self.client.post(url).status_code, 405)
+        self.assertContains(self.client.get(library), theme)
+        self.assertNotContains(self.client.get(reverse("offline")), "data-reader-account")
+        for url in (library, reverse("offline")):
+            self.assertIn("media-src 'self' blob:", self.client.get(url)["Content-Security-Policy"])
+        self.assertNotIn("media-src 'self' blob:", self.client.get("/")["Content-Security-Policy"])
+        sujet.is_active = False
+        sujet.save(update_fields=["is_active"])
+        self.assertEqual(self.client.get(theme).status_code, 404)
 
 
 class SmokeTests(TestCase):
@@ -633,14 +658,18 @@ class SmokeTests(TestCase):
         self.assertContains(response, "Translate to English")
         self.assertContains(response, "data-copy-selection")
         self.assertContains(response, "data-read-selection")
+        self.assertContains(response, "data-translate-note-only-selection")
+        self.assertContains(response, 'aria-label="Translate and add to Notes without highlighting"')
+        self.assertContains(response, ">Translate + save</span>")
         self.assertContains(response, "data-translate-note-selection")
         self.assertContains(response, 'aria-label="Translate, add to Notes and highlight"')
-        self.assertContains(response, ">Translate + note</span>")
+        self.assertContains(response, ">Translate + save + highlight</span>")
         self.assertNotContains(response, "DeepL + note")
         self.assertContains(response, "data-note-selection")
         self.assertContains(response, "data-highlight-selection")
         self.assertContains(response, 'aria-keyshortcuts="C"')
         self.assertContains(response, 'aria-keyshortcuts="R"')
+        self.assertContains(response, 'aria-keyshortcuts="S"')
         self.assertContains(response, 'aria-keyshortcuts="T"')
         self.assertContains(response, 'aria-keyshortcuts="D"')
         self.assertContains(response, "S: translate and add to Notes without highlighting.")
@@ -649,9 +678,17 @@ class SmokeTests(TestCase):
         self.assertContains(
             response,
             'class="selection-translate__shortcut"',
-            count=6,
+            count=7,
         )
         rendered = response.content.decode()
+        self.assertLess(
+            rendered.index("data-read-selection"),
+            rendered.index("data-translate-note-only-selection"),
+        )
+        self.assertLess(
+            rendered.index("data-translate-note-only-selection"),
+            rendered.index("data-translate-selection"),
+        )
         self.assertLess(
             rendered.index("data-translate-selection"),
             rendered.index("data-translate-note-selection"),

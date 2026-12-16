@@ -728,12 +728,12 @@ They are case-sensitive and do not allow spaces or punctuation. Registration,
 login, PIN changes, recovery, and account confirmations use the same validation.
 Existing six-digit PINs remain valid; no account migration or PIN reset is needed.
 
-The circular account avatar opens **Apparence** with three choices: **Clair**,
-**Sombre**, and **Liseuse**. The choice is saved per browser and applies across
-the app, including sign-in and the offline page. On E Ink, **Liseuse** underlines
-saved highlights, shades the current selection, and shows the spoken text in
-white on black. It removes animations and smooth scrolling without changing
-whether read-along is enabled.
+Open the account avatar to choose **Clair**, **Sombre**, **Liseuse** (black on
+white) or **Liseuse sombre** (white on black) under **Apparence**. Both E Ink
+themes underline saved highlights, shade the current selection and reverse the
+spoken text. They disable animations and smooth scrolling without changing
+whether read-along is enabled. The choice applies across tabs, sign-in and
+offline pages in the same browser.
 
 **Mise en page** is saved separately in the same browser. **Auto** keeps the
 usual responsive layout. **Mobile** keeps reading pages in a narrow column.
@@ -741,14 +741,39 @@ usual responsive layout. **Mobile** keeps reading pages in a narrow column.
 controls. Subject progress and any hints follow the response. The page follows
 the device’s actual viewport; Heureux does not request or simulate rotation.
 
-With **Liseuse** selected, open **Aa · Réglages de lecture** in the account
-menu to adjust text size and line spacing. Timed EE2 and EO3 recordings can
+In either E Ink theme, open **Aa · Réglages de lecture** in the account menu
+to adjust text size and line spacing. Offline, **Aa** also lets you switch
+appearance and layout. Timed EE2 and EO3 recordings can
 highlight a word or a whole sentence at a time, using the existing recording.
 On subject and lesson pages, tap the right or left edge to move one screen
 forward or back, or use Page Down and Page Up. Scrolling and pen selection
 still work. Reopening a page returns to the last paragraph; explicit links to
 a section take priority. Positions are local to this browser and account, not
 part of study progress. Edge taps and resume can each be turned off.
+
+## Offline reading
+
+While signed in, open **Hors ligne** in the account menu. Choose a local code
+different from the account PIN, then download a theme, a task or all six
+expression tasks. Downloads include the current responses and any available
+Pistes, translations and theme vocabulary. **Inclure les audios disponibles**
+adds existing EE2 and EO3 recordings without generating or paying for new audio.
+Wait for **Téléchargement terminé** before disconnecting. If an update stops,
+each unfinished theme keeps its previous copy.
+
+Reopen Heureux in the same browser or installed app and unlock with the local
+code. **Reprendre** returns to the last page. Downloads are read-only: editing,
+notes, study progress, evaluation, live conversation and new recordings still
+require a connection. **Gérer le stockage** can refresh downloads manually or
+on unlock and reconnection, remove audio, or erase the local library.
+
+The service worker caches only public shell assets and the neutral fallback.
+Each account’s index, pages and audio are encrypted in IndexedDB with AES-GCM
+using a key derived locally from the code (PBKDF2). The code is not sent to
+the server. Signing out locks access until the same account signs back in.
+If the code is lost, reset the library online and download again. Clearing
+browser data or storage eviction can also remove local copies without affecting
+the account.
 
 ## Notes and highlights
 
@@ -764,15 +789,18 @@ is invented or fetched from Google automatically. The **Nouvelle note** dialog
 uses icon-only cancel, save and paste-and-close controls with accessible labels;
 saving creates a note, not a highlight.
 
-The selection toolbar's **Translate + note** button (`D`), between Translate and
-Add to Notes, translates and saves in one background request without opening a
-dialog or stopping playback, and highlights the original French passage. It reuses
-existing coverage without changing saved highlights; partial overlaps use the same
-revision-checked merge as the Highlight action. It captures the original
-French passage and source context before sending; accepted requests can finish
-both saves after navigating away. A spinner and toast report progress and completion.
-This action requires `DEEPL_API_KEY`, accepts at most 2,000 selected characters,
-and never falls back to another provider or saves a note when translation fails.
+On the selection toolbar, **Translate + save** (`S`) sits to the left of
+**Translate** (`T`) and saves the translation to Notes without touching
+highlights. **Translate + save + highlight** (`D`) sits to the right and also
+highlights the French passage. It reuses existing coverage; partial overlaps
+use the same revision-checked merge as the Highlight action.
+
+Both save buttons capture the original French passage and source context in one
+background request without opening a dialog or stopping playback. Accepted
+requests can finish after navigating away. A spinner and toast report progress
+and completion. Both actions require `DEEPL_API_KEY`, accept at most 2,000
+selected characters and never fall back to another provider or save a note when
+translation fails.
 Exact retries reuse the existing note in the same user's source/range/context;
 edited notes and identical text in other contexts are not overwritten. If a
 highlight changed in another tab, the note remains saved and a separate message
@@ -782,7 +810,7 @@ Visible English text in bilingual EO2 questions and EO3 responses also offers
 **Highlight**. English highlights persist separately across language switches
 and reloads; revised translations use separate anchors, never the French ones.
 French paragraph selections ignore hidden glosses instead of losing their
-annotation tools. Notes and **Translate + note** continue to use French sources.
+annotation tools. Notes and both translation save actions use French sources.
 
 Saving a new selection can overwrite an older visible highlight at the exact same
 source surface and character range, even if the stored text differs after an edit.

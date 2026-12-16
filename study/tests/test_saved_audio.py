@@ -223,6 +223,38 @@ class SavedSubjectAudioTests(TestCase):
             self.assertEqual(self.client.get(presentation["url"]).status_code, 404)
             self.assertFalse(narration_presentation(self.model)["ready"])
 
+    @patch("study.audio.french.synthesize")
+    def test_offline_theme_uses_only_the_readers_response_and_authorized_recordings(self, provider):
+        personal = self.edit("Mon introduction hors ligne.")
+        private = self.take(narration_source(self.model, personal, self.user.pk).text, self.user)
+        theme = catalogue.eo_tache_three_taxonomy().by_source[self.prompt.content_key].theme
+        url = reverse("study:offline_theme", args=["eo", "tache-3", theme.slug])
+        self.assertEqual(self.client.get(url).json()["tracks"], [])
+        bundle = self.client.get(url, {"audio": "1"}).json()
+        self.assertEqual(bundle["account"], str(self.user.pk))
+        item = next(item for item in bundle["items"] if item["url"] == prompt_detail_url(self.prompt))
+        self.assertIn(personal.position_claire, item["html"])
+        self.assertIn("data-eo3-english=", item["html"])
+        self.assertIn("subject-hints__french", item["html"])
+        self.assertIn("data-eo3-timing=", item["html"])
+        self.assertEqual(len(bundle["tracks"]), 1)
+        recording = bundle["tracks"][0]
+        self.assertIn(private.fingerprint, recording)
+        self.assertIn(f'data-offline-audio="{recording}"', item["html"])
+        self.assertEqual(self.client.get(recording).content, AUDIO)
+        self.edit("Une introduction plus récente.")
+        updated = self.client.get(url, {"audio": "1"})
+        self.assertContains(updated, "data-eo3-saved-version")
+        for control in ("data-eo3-timing", "data-eo3-prepare", "data-speech-grant", "csrfmiddlewaretoken"):
+            self.assertNotContains(updated, control)
+        self.client.force_login(self.other)
+        other = self.client.get(url, {"audio": "1"})
+        self.assertNotContains(other, "Une introduction plus récente.")
+        self.assertNotContains(other, private.fingerprint)
+        self.assertEqual(self.client.get(recording).status_code, 404)
+        self.assertFalse(FrenchNarrationBudget.objects.exists())
+        provider.assert_not_called()
+
     def test_private_orphan_is_never_treated_as_a_public_previous_version(self):
         private = self.take(self.source.text, self.other, tracked=False)
         self.assertFalse(narration_presentation(self.model)["ready"])
@@ -300,6 +332,41 @@ class SavedWritingAudioTests(TestCase):
 
     def prepare(self, player, **data):
         return self.client.post(player["prepare_url"], data, content_type="application/json")
+
+    def test_offline_equivalents_use_visible_canonical_versions_and_share_the_same_track(self):
+        theme = {"category": "voyages", "category_label": "Voyages"}
+        canonical = factories.make_writing_sujet(
+            self.task, slug="avril-combinaison-4", order=1, versions=("Modèle initial.", "Autre modèle."), **theme,
+        )
+        factories.make_writing_sujet(
+            self.task, slug="aout-combinaison-13", prompt=canonical.prompt, order=2, versions=(), **theme,
+        )
+        saved = saved_writing_take(canonical)
+        PersonalWritingResponse.objects.create(user=self.user, sujet=canonical, body="Mon voyage personnel.")
+        WritingResponseOverride.objects.create(
+            user=self.user, sujet=canonical, version_key=model_version_keys(canonical.model_versions)[1],
+            body="Ma seconde version.",
+        )
+        url = reverse("study:offline_theme", args=["ee", "tache-2", "voyages"])
+        own = self.client.get(url, {"audio": "1"}).json()
+        self.assertEqual(own["tracks"], [])
+        first, alias, vocabulary = own["items"]
+        self.assertFalse(first["duplicate"])
+        self.assertTrue(alias["duplicate"])
+        for item in (first, alias):
+            self.assertIn("Mon voyage personnel.", item["html"])
+            self.assertIn("Ma seconde version.", item["html"])
+            self.assertNotIn("Modèle initial.", item["html"])
+            self.assertNotIn("Autre modèle.", item["html"])
+        self.assertIn('lang="en"', vocabulary["html"])
+        self.client.force_login(self.other)
+        shared = self.client.get(url, {"audio": "1"}).json()
+        self.assertEqual(len(shared["tracks"]), 1)
+        self.assertIn(saved.fingerprint, shared["tracks"][0])
+        for item in shared["items"][:2]:
+            self.assertIn(shared["tracks"][0], item["html"])
+            self.assertNotIn("Mon voyage personnel.", item["html"])
+            self.assertIn("Modèle initial.", item["html"])
 
     @patch("study.audio.french.synthesize", return_value=(AUDIO, TIMING))
     def test_prompt_cleanup_excludes_old_audio_and_preserves_original_downloads_and_notes(self, provider):

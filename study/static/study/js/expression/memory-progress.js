@@ -39,7 +39,7 @@
     errorMessage.textContent = message;
     errorMessage.classList.remove("hidden");
     errorMessage.scrollIntoView({
-      behavior: document.documentElement.dataset.theme === "reader" ? "auto" : "smooth",
+      behavior: document.documentElement.matches('[data-theme|="reader"]') ? "auto" : "smooth",
       block: "nearest"
     });
   }

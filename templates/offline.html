@@ -1,14 +1,39 @@
-{% extends "study/auth/base.html" %}
-{% block title %}Hors ligne · Heureux{% endblock %}
-
-{% block content %}
-<div class="done-state">
-  <div class="done-state__icon done-state__icon--offline">{% include "study/shared/partials/ui_icon.html" with name="wifi-off" only %}</div>
-  <h2>Vous êtes hors ligne</h2>
-  <p>Les fiches et votre progression restent privées et synchronisées en ligne.
-     Reconnectez-vous pour reprendre exactement où vous vous étiez arrêté.</p>
-  <div class="row center" style="justify-content:center;margin-top:1rem;">
-    <a class="btn btn--primary" href="{% url 'study:dashboard' %}">Réessayer</a>
-  </div>
-</div>
-{% endblock %}
+{% load static %}
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hors ligne · Heureux</title>
+  {% include "study/shared/partials/app_stylesheet.html" %}
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="{% static 'study/icons/logo.svg' %}?v=2">
+</head>
+<body>
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="brand" href="{% url 'study:dashboard' %}">
+        <span class="brand__mark" aria-hidden="true"><img src="{% static 'study/icons/logo.svg' %}?v=2" alt=""></span> Heureux
+      </a>
+      <button class="icon-button" type="button" aria-label="Réglages de lecture" aria-haspopup="dialog" aria-controls="reader-settings" data-offline-settings>Aa</button>
+      <a class="btn" href="{% url 'study:dashboard' %}">Réessayer</a>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <div class="done-state" data-offline-empty>
+      <div class="done-state__icon done-state__icon--offline">{% include "study/shared/partials/ui_icon.html" with name="wifi-off" only %}</div>
+      <h2>Vous êtes hors ligne</h2>
+      <p>Une fois connecté, ouvrez « Hors ligne » dans le menu du compte pour télécharger des sujets.</p>
+    </div>
+    {% include "study/offline/shelf.html" %}
+  </main>
+  {% include "study/shared/partials/reader_settings.html" with offline=True only %}
+  <script src="{% static 'study/js/audio/speech.js' %}?v=7"></script>
+  <script src="{% static 'study/js/expression/eo/tache_3/eo3-audio.js' %}?v=22"></script>
+  <script src="{% static 'study/js/expression/eo/tache_2/eo2-question-languages.js' %}?v=2"></script>
+  <script src="{% static 'study/js/expression/eo/tache_3/eo3-response-languages.js' %}?v=1"></script>
+  <script src="{% static 'study/js/reader.js' %}?v=3"></script>
+  <script src="{% static 'study/js/offline-store.js' %}?v=1"></script>
+  <script src="{% static 'study/js/offline.js' %}?v=1"></script>
+</body>
+</html>

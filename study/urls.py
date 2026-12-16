@@ -2,7 +2,7 @@ from django.urls import path, register_converter
 
 from . import views
 from .navigation.routing import FORMULATION_ROUTE_NAMES
-from .views import audio, course, eo2_live, eo2_practice, formulations, github_copilot, simulation, writing_simulation
+from .views import audio, course, eo2_live, eo2_practice, formulations, github_copilot, offline, simulation, writing_simulation
 
 
 class ExpressionPartConverter:
@@ -166,6 +166,11 @@ urlpatterns = [
     ),
     # Main areas
     path("", views.dashboard, name="dashboard"),
+    path("hors-ligne/", offline.library, name="offline_library"),
+    path(
+        "hors-ligne/<expression_part:part_slug>/<slug:task_slug>/<slug:theme_slug>/",
+        offline.theme, name="offline_theme",
+    ),
     path("apprendre/", views.learn, name="learn"),
     path("apprendre/cours/<slug:lesson_slug>/", views.learn_lesson,
          {"course": True}, name="course_lesson"),

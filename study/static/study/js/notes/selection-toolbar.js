@@ -8,6 +8,7 @@
   var selectionCopyLabel = document.querySelector("[data-copy-selection-label]");
   var readButton = document.querySelector("[data-read-selection]");
   var readLabel = document.querySelector("[data-read-selection-label]");
+  var translateNoteOnlyButton = document.querySelector("[data-translate-note-only-selection]");
   var translateButton = document.querySelector("[data-translate-selection]");
   var translateNoteButton = document.querySelector("[data-translate-note-selection]");
   var noteButton = document.querySelector("[data-note-selection]");
@@ -295,12 +296,13 @@
     }
     var bounds = viewportBounds();
     var inset = 8;
+    var sideInset = Math.min(inset, Math.max(0, (bounds.right - bounds.left - actionRect.width) / 2));
     var left = rect.left + (rect.width - actionRect.width) / 2;
     var maxLeft = Math.max(
-      bounds.left + inset,
-      bounds.right - actionRect.width - inset
+      bounds.left + sideInset,
+      bounds.right - actionRect.width - sideInset
     );
-    left = Math.max(bounds.left + inset, Math.min(left, maxLeft));
+    left = Math.max(bounds.left + sideInset, Math.min(left, maxLeft));
     var gap = penMode ? 28 : 8;
     var above = rect.top - actionRect.height - gap;
     var below = rect.bottom + gap;
@@ -366,8 +368,9 @@
   function selectionShortcutButton(key) {
     if (key === "c") return selectionCopyButton;
     if (key === "r") return readButton;
+    if (key === "s") return translateNoteOnlyButton;
     if (key === "t") return translateButton;
-    if (key === "d" || key === "s") return translateNoteButton;
+    if (key === "d") return translateNoteButton;
     if (key === "n") return noteButton;
     if (key === "h") return highlightButton;
     return null;
@@ -409,12 +412,7 @@
     event.preventDefault();
     event.stopImmediatePropagation();
     applySelectionDetails(details);
-    if (button.hidden) return;
-    if (key === "s") {
-      if (window.HeureuxNotes) window.HeureuxNotes.saveTranslatedSelectionNote(false);
-    } else if (!button.disabled) {
-      button.click();
-    }
+    if (!button.hidden && !button.disabled) button.click();
   }
 
   function scheduleSelectionAction(delay) {

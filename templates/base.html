@@ -151,14 +151,27 @@
           </summary>
           <div class="nav__menu">
             <div class="nav__account">
-              <small>Connecté</small>
               <strong>@{{ request.user.username }}</strong>
+              <small>Connecté</small>
             </div>
-            <span class="nav__menu-divider" aria-hidden="true"></span>
-            <a href="{% url 'study:stats' %}"{% if active_nav_area == 'stats' %} class="is-active" aria-current="page"{% endif %}>
-              Stats <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#nav-icon-stats"></use></svg>
-            </a>
-            <a href="{% url 'study:settings' %}" class="{% if request.resolver_match.url_name == 'settings' or request.resolver_match.url_name == 'change_pin' or request.resolver_match.url_name == 'regenerate_recovery_codes' or request.resolver_match.url_name == 'reset_progress' or request.resolver_match.url_name == 'delete_account' %}is-active{% endif %}">Réglages</a>
+            <div class="nav__shortcuts">
+              <a href="{% url 'study:stats' %}"{% if active_nav_area == 'stats' %} class="is-active" aria-current="page"{% endif %}>
+                <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#nav-icon-stats"></use></svg>
+                Stats
+              </a>
+              <a href="{% url 'study:settings' %}" class="{% if request.resolver_match.url_name == 'settings' or request.resolver_match.url_name == 'change_pin' or request.resolver_match.url_name == 'regenerate_recovery_codes' or request.resolver_match.url_name == 'reset_progress' or request.resolver_match.url_name == 'delete_account' %}is-active{% endif %}">
+                <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M3 7h4m6 0h8M3 17h8m6 0h4"></path>
+                  <circle cx="10" cy="7" r="3"></circle><circle cx="14" cy="17" r="3"></circle>
+                </svg>
+                Réglages
+              </a>
+              <a href="{% url 'study:offline_library' %}"{% if request.resolver_match.url_name == 'offline_library' %} class="is-active" aria-current="page"{% endif %}>
+                {% include "study/shared/partials/ui_icon.html" with name="wifi-off" only %}
+                Hors ligne
+              </a>
+            </div>
+            {% include "study/shared/partials/display_controls.html" with show_reader_settings=True only %}
             {% if nav_connect_github %}
               <form method="post" action="{% url 'study:github_copilot_authorize' %}">
                 {% csrf_token %}
@@ -169,46 +182,6 @@
                 </button>
               </form>
             {% endif %}
-            <div class="nav__preference" role="group" aria-labelledby="appearance-label">
-              <span id="appearance-label">Apparence</span>
-              <button type="button" data-theme-option="light" aria-pressed="true">
-                {% include "study/shared/partials/ui_icon.html" with name="sun" only %}
-                {% include "study/shared/partials/ui_icon.html" with name="check" only %}
-                Clair
-              </button>
-              <button type="button" data-theme-option="dark" aria-pressed="false">
-                {% include "study/shared/partials/ui_icon.html" with name="moon" only %}
-                {% include "study/shared/partials/ui_icon.html" with name="check" only %}
-                Sombre
-              </button>
-              <button type="button" data-theme-option="reader" aria-pressed="false">
-                {% include "study/shared/partials/ui_icon.html" with name="book-open" only %}
-                {% include "study/shared/partials/ui_icon.html" with name="check" only %}
-                Liseuse
-              </button>
-            </div>
-            <div class="nav__preference" role="group" aria-labelledby="layout-label">
-              <span id="layout-label">Mise en page</span>
-              <button type="button" data-layout-option="auto" aria-pressed="true" title="Adapter la page à l’écran">
-                {% include "study/shared/partials/ui_icon.html" with name="arrow-left-right" only %}
-                {% include "study/shared/partials/ui_icon.html" with name="check" only %}
-                Auto
-              </button>
-              <button type="button" data-layout-option="mobile" aria-pressed="false" title="Lire sur une colonne étroite">
-                {% include "study/shared/partials/ui_icon.html" with name="smartphone" only %}
-                {% include "study/shared/partials/ui_icon.html" with name="check" only %}
-                Mobile
-              </button>
-              <button type="button" data-layout-option="tablet" aria-pressed="false" title="En portrait, lire en pleine largeur avec un texte agrandi">
-                {% include "study/shared/partials/ui_icon.html" with name="tablet" only %}
-                {% include "study/shared/partials/ui_icon.html" with name="check" only %}
-                Tablette
-              </button>
-            </div>
-            <button class="nav__reader-settings" type="button" aria-haspopup="dialog" aria-controls="reader-settings" data-dialog-open="reader-settings">
-              <span aria-hidden="true">Aa</span> Réglages de lecture
-              {% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}
-            </button>
             <button class="nav__install" type="button" data-install-app hidden>
               <span>Installer l'application</span>
               <span aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="download" only %}</span>
@@ -216,7 +189,12 @@
             <span class="nav__menu-divider" aria-hidden="true"></span>
             <form method="post" action="{% url 'study:logout' %}">
               {% csrf_token %}
-              <button type="submit">Se déconnecter</button>
+              <button type="submit">
+                Se déconnecter
+                <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M10 4H4v16h6M9 12h12m-5-5 5 5-5 5"></path>
+                </svg>
+              </button>
             </form>
           </div>
         </details>
@@ -265,7 +243,7 @@
 
   <span class="pen-pointer-dot" aria-hidden="true" data-pen-cursor></span>
 
-  <div class="selection-translate hidden" role="toolbar" aria-label="Selected text actions" aria-description="D: translate, add to Notes and highlight. S: translate and add to Notes without highlighting." data-selection-translate>
+  <div class="selection-translate hidden" role="toolbar" aria-label="Selected text actions" aria-description="S: translate and add to Notes without highlighting. D: translate, add to Notes and highlight." data-selection-translate>
     <button class="selection-translate__button selection-translate__button--copy" type="button" aria-label="Copy selected text" aria-keyshortcuts="C" data-copy-selection>
       <svg data-icon="copy" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="{% static 'study/icons/ui-icons.svg' %}?v=13#icon-copy"></use></svg>
       <span class="selection-translate__label" aria-live="polite" data-copy-selection-label>Copy</span>
@@ -279,6 +257,19 @@
       <span class="selection-translate__label" aria-live="polite" data-read-selection-label>Read</span>
       <kbd class="selection-translate__shortcut" aria-hidden="true">R</kbd>
     </button>
+    <button class="selection-translate__button selection-translate__button--translate-note" type="button" aria-label="Translate and add to Notes without highlighting" title="Translate and add to Notes without highlighting" aria-keyshortcuts="S" aria-busy="false" data-translate-note-only-selection>
+      <svg data-icon="translate-note-only" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <g data-translate-note-symbol>
+          <path d="M13 3h4l4 4v14h-8M17 3v4h4M16 15h4M18 13v4"></path>
+          <circle cx="8" cy="12" r="6"></circle>
+          <path d="M2 12h12M8 6c1.5 1.7 2.2 3.7 2.2 6S9.5 16.3 8 18M8 6c-1.5 1.7-2.2 3.7-2.2 6S6.5 16.3 8 18"></path>
+        </g>
+        <g data-translate-note-spinner><circle cx="12" cy="12" r="9" opacity="0.25"></circle><path d="M12 3a9 9 0 0 1 9 9"></path></g>
+        <path d="m5 12 4 4L19 6" data-translate-note-saved></path>
+      </svg>
+      <span class="selection-translate__label" aria-live="polite" data-translate-note-only-label>Translate + save</span>
+      <kbd class="selection-translate__shortcut" aria-hidden="true">S</kbd>
+    </button>
     <button class="selection-translate__button selection-translate__button--translate" type="button" aria-label="Translate selected text to English" aria-keyshortcuts="T" aria-controls="translation-panel" aria-haspopup="dialog" data-translate-selection>
       <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
         <circle cx="12" cy="12" r="9"></circle>
@@ -290,14 +281,13 @@
     <button class="selection-translate__button selection-translate__button--translate-note" type="button" aria-label="Translate, add to Notes and highlight" title="Translate, add to Notes and highlight" aria-keyshortcuts="D" aria-busy="false" data-translate-note-selection>
       <svg data-icon="translate-note" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
         <g data-translate-note-symbol>
-          <path d="M13 3h4l4 4v14h-8M17 3v4h4M16 15h4M18 13v4"></path>
-          <circle cx="8" cy="12" r="6"></circle>
-          <path d="M2 12h12M8 6c1.5 1.7 2.2 3.7 2.2 6S9.5 16.3 8 18M8 6c-1.5 1.7-2.2 3.7-2.2 6S6.5 16.3 8 18"></path>
+          <circle cx="8" cy="9" r="6"></circle>
+          <path d="M2 9h12M8 3c3 3.5 3 8.5 0 12M8 3c-3 3.5-3 8.5 0 12M18 7l4 4-8 8h-4v-4zM16 9l4 4M8 22h12"></path>
         </g>
         <g data-translate-note-spinner><circle cx="12" cy="12" r="9" opacity="0.25"></circle><path d="M12 3a9 9 0 0 1 9 9"></path></g>
         <path d="m5 12 4 4L19 6" data-translate-note-saved></path>
       </svg>
-      <span class="selection-translate__label" aria-live="polite" data-translate-note-label>Translate + note</span>
+      <span class="selection-translate__label" aria-live="polite" data-translate-note-label>Translate + save + highlight</span>
       <kbd class="selection-translate__shortcut" aria-hidden="true">D</kbd>
     </button>
     <button class="selection-translate__button selection-translate__button--note" type="button" aria-label="Add selected text to Notes" aria-keyshortcuts="N" aria-controls="selection-note-panel" aria-haspopup="dialog" data-note-selection>
@@ -468,13 +458,13 @@
   <script src="{% static 'study/js/audio/audio-pin.js' %}?v=12"></script>
   <script src="{% static 'study/js/audio/narration.js' %}?v=8"></script>
   <script src="{% static 'study/js/expression/eo/tache_3/audio-preparation.js' %}?v=11"></script>
-  <script src="{% static 'study/js/expression/eo/tache_3/eo3-audio.js' %}?v=21"></script>
+  <script src="{% static 'study/js/expression/eo/tache_3/eo3-audio.js' %}?v=22"></script>
   <script src="{% static 'study/js/expression/eo/tache_3/eo3-cached-reader.js' %}?v=5"></script>
   <script src="{% static 'study/js/review/flashcards.js' %}?v=7"></script>
   <script src="{% static 'study/js/app.js' %}?v=85"></script>
-  <script src="{% static 'study/js/reader.js' %}?v=1"></script>
-  <script src="{% static 'study/js/notes/selection-toolbar.js' %}?v=23"></script>
-  <script src="{% static 'study/js/notes/annotations.js' %}?v=45"></script>
+  <script src="{% static 'study/js/reader.js' %}?v=3"></script>
+  <script src="{% static 'study/js/notes/selection-toolbar.js' %}?v=24"></script>
+  <script src="{% static 'study/js/notes/annotations.js' %}?v=46"></script>
   <script src="{% static 'study/js/expression/eo/tache_2/eo2-question-languages.js' %}?v=2"></script>
   <script src="{% static 'study/js/expression/eo/tache_3/eo3-response-languages.js' %}?v=1"></script>
   {% block scripts %}{% endblock %}

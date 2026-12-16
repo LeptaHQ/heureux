@@ -120,7 +120,7 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
             re.compile(r".*/expression/orale/tache-3/audio/[^/]+/[0-9a-f]{64}/$"),
             lambda route: route.fulfill(body=buffer.getvalue(), content_type="audio/wav"),
         )
-        audio = buffer.getvalue()
+        self.silent_audio = audio = buffer.getvalue()
 
         def serve_preview(route):
             wanted = re.fullmatch(r"bytes=(\d+)-(\d*)", route.request.headers.get("range", ""))
@@ -872,6 +872,62 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
                 dialog.get_by_role("button", name="Annuler", exact=True).click()
                 expect(dialog).to_be_hidden()
 
+    def test_offline_audio_update_keeps_the_previous_theme_on_failure_then_plays_locally(self):
+        task = factories.make_task(factories.make_part("ee"), "tache-2")
+        first = factories.make_writing_sujet(task, order=1)
+        cookies = self.context.cookies()
+        self.context.close()
+        self.context = self.browser.new_context(service_workers="allow")
+        self.context.add_cookies(cookies)
+        self.page = self.context.new_page()
+        self.page.on("pageerror", lambda error: self.errors.append(str(error)))
+        self.page.goto(self.live_server_url + reverse("study:offline_library"))
+        self.page.locator("[data-offline-code]").fill("local-only")
+        self.page.locator("[data-offline-repeat] input").fill("local-only")
+        self.page.get_by_role("button", name="Activer la lecture hors ligne").click()
+        self.page.locator("[data-offline-all]").click()
+        row = self.page.locator(".offline-entry .offline-open")
+        expect(row).to_contain_text("1 fiche", timeout=20000)
+
+        second = factories.make_writing_sujet(task, order=2)
+        takes = [saved_writing_take(sujet) for sujet in (first, second)]
+        EO3Narration.objects.filter(pk__in=[take.fingerprint for take in takes]).update(audio=self.silent_audio)
+        partial = "**/" + takes[1].fingerprint + "/"
+        self.page.route(partial, lambda route: route.fulfill(status=206, body=AUDIO, content_type="audio/mpeg"))
+        self.page.locator("[data-offline-storage] summary").click()
+        self.page.locator("[data-offline-add-audio]").click()
+        expect(self.page.locator("[data-offline-status]")).to_contain_text("indisponible")
+        expect(row).to_contain_text("1 fiche")
+        self.page.unroute(partial)
+        self.page.locator("[data-offline-add-audio]").click()
+        expect(row).to_contain_text("2 fiches · 2 audios")
+        self.page.evaluate("""() => {
+          localStorage.setItem("theme", "reader");
+          localStorage.setItem("layout", "tablet");
+        }""")
+        self.context.set_offline(True)
+        self.page.set_viewport_size({"width": 1404, "height": 1872})
+        self.page.goto(self.live_server_url + reverse(
+            "study:writing_sujet_detail", args=["ee", task.slug, first.pk],
+        ))
+        self.page.locator("[data-offline-code]").fill("local-only")
+        self.page.get_by_role("button", name="Déverrouiller").click()
+        audio = self.page.locator("[data-eo3-audio]")
+        expect(audio).to_have_attribute("src", re.compile("^blob:"))
+        self.assertGreater(self.page.locator(".offline-document").bounding_box()["width"], 1404 * 0.9)
+        self.page.locator("[data-eo3-toggle]").click()
+        expect(audio).not_to_have_js_property("currentTime", 0)
+        self.page.locator("[data-offline-list]").click()
+        self.page.locator("[data-offline-home]").click()
+        self.page.locator("[data-offline-storage] summary").click()
+        self.page.once("dialog", lambda dialog: dialog.accept())
+        self.page.locator("[data-offline-remove-audio]").click()
+        expect(row).not_to_contain_text("audios")
+        self.page.locator("[data-offline-resume]").click()
+        expect(self.page.locator(".t1-response__body")).to_be_visible()
+        expect(self.page.locator("[data-eo3-player]")).to_have_count(0)
+        self.assertFalse(FrenchNarrationBudget.objects.exists())
+
     def test_ee2_tablet_portrait_gives_the_prompt_player_and_answer_the_full_width(self):
         task = factories.make_task(factories.make_part("ee"), "tache-2")
         factories.make_writing_sujet(task, order=1)
@@ -964,6 +1020,12 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.page.wait_for_function("""() => [...CSS.highlights.get("eo3-reading")][0]?.toString() === "Le soleil brille." """)
         self.page.locator("[data-nav-toggle]").click()
         self.page.locator("[data-nav-more] summary").click()
+        self.page.get_by_role("button", name="Liseuse sombre").click()
+        self.assertEqual(self.page.evaluate("""() => {
+            const [range] = CSS.highlights.get("eo3-reading");
+            const style = getComputedStyle(range.startContainer.parentElement, "::highlight(eo3-reading)");
+            return [range.toString(), style.color, style.backgroundColor];
+        }"""), ["Le soleil brille.", "rgb(0, 0, 0)", "rgb(255, 255, 255)"])
         self.page.get_by_role("button", name="Réglages de lecture", exact=True).click()
         self.page.get_by_role("button", name="Mot par mot").click()
         self.page.keyboard.press("Escape")

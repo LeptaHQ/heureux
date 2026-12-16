@@ -7,6 +7,9 @@
       {% include "study/shared/partials/ui_icon.html" with name="x" only %}
     </button>
   </header>
+  {% if offline %}
+    {% include "study/shared/partials/display_controls.html" only %}
+  {% endif %}
   <div class="reader-settings__body">
     <p class="reader-settings__sample">Un peu de lecture<br>chaque matin.</p>
     <div class="nav__preference reader-settings__sizes" role="group" aria-labelledby="reader-size-label">

@@ -3,6 +3,7 @@
   var root = document.documentElement;
   var themeColor = document.querySelector('meta[name="theme-color"]');
   var brandColor = themeColor.content;
+  var readerColors = { reader: "#ffffff", "reader-dark": "#000000" };
 
   function initPreference(key, values, onChange) {
     var option = key + "Option";
@@ -45,8 +46,8 @@
   }
 
   // Restore preferences before CSS loads, including on the offline page.
-  initPreference("theme", ["light", "dark", "reader"], function (name) {
-    themeColor.content = name === "reader" ? "#ffffff" : brandColor;
+  initPreference("theme", ["light", "dark", "reader", "reader-dark"], function (name) {
+    themeColor.content = readerColors[name] || brandColor;
   });
   initPreference("layout", ["auto", "mobile", "tablet"]);
   initPreference("readerSize", ["normal", "small", "large", "xl"]);
@@ -54,6 +55,16 @@
   initPreference("readerAudio", ["word", "sentence"]);
   initPreference("readerEdges", ["on", "off"]);
   initPreference("readerResume", ["last", "start"]);
+
+  // Only devices that have opened the offline library keep an account selector.
+  // The shared offline fallback has no account attribute and cannot switch it.
+  document.addEventListener("DOMContentLoaded", function () {
+    var page = document.querySelector("main[data-reader-account]");
+    var key = "heureux:offline:account";
+    try {
+      if (page && localStorage.getItem(key) !== null) localStorage.setItem(key, page.dataset.readerAccount);
+    } catch (error) { /* Local storage is optional for online study. */ }
+  });
 
   try {
     // Also release the retired override in tabs running the previous version.

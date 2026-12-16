@@ -439,6 +439,153 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.assertEqual(result["fetches"], 2)
         self.assertEqual(result["deleted"], ["heureux-v0"])
 
+    def open_offline_library(self):
+        cookies = self.context.cookies()
+        self.context.close()
+        self.context = self.browser.new_context(
+            service_workers="allow", viewport={"width": 390, "height": 844}, has_touch=True,
+        )
+        self.context.add_cookies(cookies)
+        self.page = self.context.new_page()
+        self.page.goto(self.live_server_url + reverse("study:offline_library"))
+        self.page.locator("[data-offline-code]").fill("local-passphrase")
+        self.page.locator("[data-offline-repeat] input").fill("local-passphrase")
+        self.page.get_by_role("button", name="Activer la lecture hors ligne").click()
+        expect(self.page.locator("[data-offline-shelf]")).to_be_visible()
+
+    def test_offline_library_reopens_encrypted_pages_and_resumes_without_a_connection(self):
+        task = factories.make_task(factories.make_part("ee"), "tache-2")
+        sujet = factories.make_writing_sujet(task, slug="avril-combinaison-4", order=1)
+        factories.make_writing_sujet(task, slug="aout-combinaison-13", order=2, versions=())
+        response = "\n\n".join(f"Mon récit personnel, paragraphe {i} au bord de la mer." for i in range(44))
+        PersonalWritingResponse.objects.create(user=self.user, sujet=sujet, body=response)
+        self.open_offline_library()
+        self.page.get_by_role("button", name="Télécharger Invitations").click()
+        expect(self.page.locator("[data-offline-status]")).to_contain_text("Téléchargement terminé", timeout=20000)
+        self.assert_no_horizontal_overflow()
+        self.page.evaluate("""() => {
+          localStorage.setItem("theme", "reader");
+          localStorage.setItem("layout", "tablet");
+        }""")
+        self.assertTrue(self.page.evaluate("""async () => {
+          const requests = [];
+          for (const name of await caches.keys()) requests.push(...await (await caches.open(name)).keys());
+          const paths = requests.map(request => new URL(request.url).pathname);
+          return paths.includes("/offline/") && paths.every(path =>
+            path.startsWith("/static/") || path === "/offline/" || path === "/manifest.webmanifest"
+          );
+        }"""))
+        self.assertTrue(self.page.evaluate("""async () => {
+          const read = request => new Promise(resolve => { request.onsuccess = () => resolve(request.result); });
+          const db = await read(indexedDB.open("heureux:offline:v1:" + localStorage.getItem("heureux:offline:account")));
+          const files = await read(db.transaction("library").objectStore("library").getAll());
+          db.close();
+          const stored = JSON.stringify(localStorage) + JSON.stringify(files) +
+            files.map(file => new TextDecoder().decode(file.bytes)).join("");
+          return files.length === 2 && !stored.includes("Mon récit personnel") &&
+            !stored.includes("local-passphrase") && !stored.includes("Invitations");
+        }"""))
+        self.page.close()
+        self.context.set_offline(True)
+        self.page = self.context.new_page()
+        self.page.set_viewport_size({"width": 820, "height": 1180})
+        self.page.goto(self.live_server_url + "/")
+        expect(self.page.locator("[data-reader-account]")).to_have_count(0)
+        self.page.locator("[data-offline-settings]").tap()
+        dialog = self.page.get_by_role("dialog", name="Réglages de lecture")
+        expect(dialog.get_by_role("button", name="Tablette", pressed=True)).to_be_visible()
+        dialog.get_by_role("button", name="Sombre", exact=True).tap()
+        expect(dialog.get_by_role("group", name="Taille du texte")).to_be_hidden()
+        dialog.get_by_role("button", name="Liseuse sombre").tap()
+        expect(dialog.get_by_role("group", name="Taille du texte")).to_be_visible()
+        dialog.get_by_role("button", name="Fermer les réglages de lecture").tap()
+        expect(self.page.locator("body")).to_have_css("background-color", "rgb(0, 0, 0)")
+        self.page.locator("[data-offline-code]").fill("incorrect")
+        self.page.get_by_role("button", name="Déverrouiller").click()
+        expect(self.page.locator("[data-offline-status]")).to_contain_text("incorrect")
+        expect(self.page.locator("[data-offline-tasks]")).to_be_empty()
+        self.page.locator("[data-offline-code]").fill("local-passphrase")
+        self.page.get_by_role("button", name="Déverrouiller").click()
+        self.page.locator(".offline-entry .offline-open").click()
+        choices = self.page.locator("[data-offline-contents] .offline-open")
+        expect(choices).to_have_count(1)
+        self.page.locator("[data-offline-deduplicate]").uncheck()
+        expect(choices).to_have_count(2)
+        choices.first.click()
+        expect(self.page.locator(".t1-response__body")).to_contain_text("Mon récit personnel")
+        expect(self.page.locator("[data-offline-online]")).to_be_hidden()
+        self.page.locator("[data-offline-next]").click()
+        expect(self.page.locator("[data-offline-counter]")).to_have_text("2 / 2")
+        self.assert_no_horizontal_overflow()
+        self.page.keyboard.press("PageDown")
+        expect(self.page.locator(".tache-two-consigne")).not_to_be_in_viewport()
+        self.assertGreater(self.page.evaluate("scrollY"), 700)
+        self.page.reload()
+        expect(self.page.locator("html")).to_have_attribute("data-theme", "reader-dark")
+        self.page.locator("[data-offline-code]").fill("local-passphrase")
+        self.page.get_by_role("button", name="Déverrouiller").click()
+        self.page.get_by_role("button", name="Reprendre").click()
+        expect(self.page.locator("[data-offline-counter]")).to_have_text("2 / 2")
+        expect(self.page.locator(".tache-two-consigne")).not_to_be_in_viewport()
+        self.assertGreater(self.page.evaluate("scrollY"), 700)
+        self.page.locator("[data-offline-lock]").click()
+        expect(self.page.locator("[data-offline-page]")).to_be_empty()
+        expect(self.page.locator("[data-offline-contents]")).to_be_empty()
+
+    def test_offline_library_locks_across_tabs_on_logout_and_is_separate_for_the_next_account(self):
+        factories.make_writing_sujet()
+        self.open_offline_library()
+        self.page.locator("[data-offline-all]").click()
+        expect(self.page.locator(".offline-entry .offline-open")).to_be_visible(timeout=20000)
+        self.context.clear_cookies()
+        account = self.context.new_page()
+        account.goto(self.live_server_url + reverse("study:login"))
+        expect(self.page.locator("[data-offline-shelf]")).to_have_count(0)
+        self.context.set_offline(True)
+        self.page.goto(self.live_server_url + "/")
+        expect(self.page.locator("[data-offline-empty]")).to_be_visible()
+        expect(self.page.locator("[data-offline-access]")).to_be_hidden()
+        self.context.set_offline(False)
+        self.client.force_login(factories.make_user("second-reader"))
+        self.context.add_cookies([{
+            "name": settings.SESSION_COOKIE_NAME, "url": self.live_server_url,
+            "value": self.client.cookies[settings.SESSION_COOKIE_NAME].value,
+        }])
+        account.goto(self.live_server_url + reverse("study:offline_library"))
+        expect(account.locator("[data-offline-repeat]")).to_be_visible()
+        account.locator("[data-offline-code]").fill("local-passphrase")
+        account.locator("[data-offline-repeat] input").fill("local-passphrase")
+        account.get_by_role("button", name="Activer la lecture hors ligne").click()
+        expect(account.locator("[data-offline-size]")).to_have_text("Aucun téléchargement")
+
+    def test_offline_refresh_on_reconnection_cannot_be_overwritten_by_a_stale_tab(self):
+        task = factories.make_task(factories.make_part("ee"), "tache-2")
+        factories.make_writing_sujet(task)
+        self.open_offline_library()
+        self.page.locator("[data-offline-all]").click()
+        row = self.page.locator(".offline-entry .offline-open")
+        expect(row).to_contain_text("1 fiche", timeout=20000)
+        stale = self.context.new_page()
+        stale.goto(self.page.url)
+        stale.locator("[data-offline-code]").fill("local-passphrase")
+        stale.get_by_role("button", name="Déverrouiller").click()
+        expect(stale.locator(".offline-entry .offline-open")).to_be_visible()
+        self.context.set_offline(True)
+        expect(self.page.locator("[data-offline-downloads]")).to_be_hidden()
+        self.page.locator("[data-offline-storage] summary").click()
+        self.page.locator("[data-offline-sync]").check()
+        expect(self.page.locator("[data-offline-sync]")).to_be_enabled()
+        factories.make_writing_sujet(task)
+        self.context.set_offline(False)
+        expect(row).to_contain_text("2 fiches")
+        stale.get_by_role("button", name="Retirer Invitations").click()
+        stale.locator("[data-confirm-accept]").click()
+        expect(stale.locator("[data-offline-status]")).to_contain_text("bibliothèque a changé")
+        stale.locator("[data-offline-lock]").click()
+        stale.locator("[data-offline-code]").fill("local-passphrase")
+        stale.get_by_role("button", name="Déverrouiller").click()
+        expect(stale.locator(".offline-entry .offline-open")).to_contain_text("2 fiches")
+
     def assert_progress_before_pistes(self, page):
         status = page.locator(".response-sidebar-card--status")
         hints = page.locator(".subject-hints")
@@ -5867,22 +6014,35 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         choices = self.page.get_by_role("group", name="Apparence")
         selected = choices.get_by_role("button", pressed=True)
         expect(selected).to_have_text("Clair")
-        choices.get_by_role("button", name="Sombre").press("Enter")
+        choices.get_by_role("button", name="Sombre", exact=True).press("Enter")
         expect(selected).to_have_text("Sombre")
         expect(self.page.locator("html")).to_have_attribute("data-theme", "dark")
-        choices.get_by_role("button", name="Liseuse").click()
+        choices.get_by_role("button", name="Liseuse", exact=True).click()
         expect(selected).to_have_text("Liseuse")
         expect(selected.locator('[data-icon="check"]')).to_be_visible()
+        choices.get_by_role("button", name="Liseuse sombre").tap()
+        expect(selected).to_have_text("Liseuse sombre")
+        expect(selected.locator('[data-icon="book-open"]')).to_be_visible()
+        expect(selected.locator('[data-icon="check"]')).to_be_visible()
+        expect(self.page.get_by_role("button", name="Réglages de lecture")).to_be_visible()
+        self.assertTrue(self.page.locator(".display-controls button").evaluate_all("""buttons =>
+          buttons.every(button => button.getBoundingClientRect().height >= 44 && button.scrollWidth <= button.clientWidth)
+        """))
         self.assert_no_horizontal_overflow()
 
         self.page.set_viewport_size({"width": 1024, "height": 768})
         self.page.goto(self.live_server_url + reverse("study:notes_overview"))
-        expect(self.page.locator("body")).to_have_css("background-color", "rgb(255, 255, 255)")
+        expect(self.page.locator("body")).to_have_css("background-color", "rgb(0, 0, 0)")
+        expect(self.page.locator("body")).to_have_css("color", "rgb(255, 255, 255)")
+        expect(self.page.locator('meta[name="theme-color"]')).to_have_attribute("content", "#000000")
         account.click()
-        expect(selected).to_have_text("Liseuse")
+        expect(selected).to_have_text("Liseuse sombre")
         offline = self.context.new_page()
         offline.goto(self.live_server_url + reverse("offline"))
+        expect(offline.locator("html")).to_have_attribute("data-theme", "reader-dark")
+        choices.get_by_role("button", name="Liseuse", exact=True).click()
         expect(offline.locator("html")).to_have_attribute("data-theme", "reader")
+        expect(offline.locator("body")).to_have_css("background-color", "rgb(255, 255, 255)")
         expect(offline.locator("body")).to_have_css("color", "rgb(0, 0, 0)")
         choices.get_by_role("button", name="Clair").click()
         expect(offline.locator("html")).to_have_attribute("data-theme", "light")
@@ -6050,7 +6210,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             summary = self.page.locator(".nav__more > summary")
             expect(avatar).to_be_visible()
             expect(avatar).to_have_text("B")
-            for theme in ("light", "dark", "reader"):
+            for theme in ("light", "dark", "reader", "reader-dark"):
                 self.page.evaluate(
                     "theme => { document.documentElement.dataset.theme = theme; }", theme,
                 )
@@ -6074,7 +6234,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                         )
                         self.assertGreater(styles["width"], 0)
                         self.assertAlmostEqual(styles["width"], styles["height"], delta=0.01)
-                        self.assertEqual(styles["color"], "rgb(255, 255, 255)")
+                        expected_ink = "rgb(0, 0, 0)" if theme == "reader-dark" else "rgb(255, 255, 255)"
+                        self.assertEqual(styles["color"], expected_ink)
                         for radius in styles["radii"]:
                             self.assertGreaterEqual(radius, styles["width"] / 2)
                         if opened:
@@ -7468,9 +7629,10 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(self.page.locator("[data-copy-selection]")).to_be_visible()
         expect(self.page.locator("[data-highlight-selection]")).to_be_hidden()
         expect(self.page.locator("[data-note-selection]")).to_be_hidden()
+        expect(self.page.locator("[data-translate-note-only-selection]")).to_be_hidden()
         expect(self.page.locator("[data-translate-note-selection]")).to_be_hidden()
         self.assertIsNone(self.page.evaluate("window.HeureuxNotes.captureSelection()"))
-        for shortcut in ("h", "n", "d"):
+        for shortcut in ("h", "n", "s", "d"):
             self.page.keyboard.press(shortcut)
         self.assertFalse(Annotation.objects.exists())
 
@@ -9722,23 +9884,28 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         chip = self.page.locator("#card-front .chip--theme")
         theme_color = chip.evaluate("element => getComputedStyle(element).backgroundColor")
 
-        self.page.locator("[data-nav-more] summary").click()
-        self.page.get_by_role("button", name="Liseuse").click()
-        self.page.keyboard.press("Escape")
-        expect(chip).to_have_css("background-color", "rgb(0, 0, 0)")
-        expect(mark).to_have_css("text-decoration-line", "underline")
-        expect(mark).to_have_css("color", "rgb(0, 0, 0)")
-        self.select_prompt(start=0, end=6)
-        self.page.evaluate("document.documentElement.dataset.inputMode = 'pen'")
-        self.assertTrue(mark.evaluate("""element => {
-          const saved = getComputedStyle(element);
-          const selected = getComputedStyle(element, "::selection");
-          return selected.backgroundColor !== saved.backgroundColor
-            && selected.textDecorationStyle === "double";
-        }"""))
         toolbar = self.page.locator("[data-selection-translate]")
-        expect(toolbar).to_have_css("animation-name", "none")
-        expect(toolbar).to_have_css("background-color", "rgb(255, 255, 255)")
+        black, white = "rgb(0, 0, 0)", "rgb(255, 255, 255)"
+        for theme, ink, paper in (("Liseuse", black, white), ("Liseuse sombre", white, black)):
+            with self.subTest(theme=theme):
+                self.page.locator("[data-nav-more] summary").click()
+                self.page.get_by_role("button", name=theme, exact=True).click()
+                self.page.keyboard.press("Escape")
+                expect(chip).to_have_css("background-color", ink)
+                expect(chip).to_have_css("color", paper)
+                expect(mark).to_have_css("text-decoration-line", "underline")
+                expect(mark).to_have_css("color", ink)
+                self.select_prompt(start=0, end=6)
+                self.page.evaluate("document.documentElement.dataset.inputMode = 'pen'")
+                self.assertTrue(mark.evaluate("""element => {
+                  const saved = getComputedStyle(element);
+                  const selected = getComputedStyle(element, "::selection");
+                  return selected.backgroundColor !== saved.backgroundColor
+                    && selected.color === saved.color && selected.textDecorationStyle === "double";
+                }"""))
+                expect(toolbar).to_have_css("animation-name", "none")
+                expect(toolbar).to_have_css("background-color", paper)
+                expect(toolbar.locator("[data-translate-selection]")).to_have_css("color", paper)
         self.page.locator("[data-nav-more] summary").click()
         self.page.get_by_role("button", name="Clair", exact=True).click()
         expect(chip).to_have_css("background-color", theme_color)
@@ -9923,6 +10090,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         shortcuts = {
             "[data-copy-selection]": "C",
             "[data-read-selection]": "R",
+            "[data-translate-note-only-selection]": "S",
             "[data-translate-selection]": "T",
             "[data-translate-note-selection]": "D",
             "[data-note-selection]": "N",
@@ -10083,7 +10251,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.select_prompt(start=0, end=12)
         button = self.page.locator("[data-translate-note-selection]")
         expect(button).to_have_attribute("aria-label", "Translate, add to Notes and highlight")
-        expect(button.locator("[data-translate-note-label]")).to_have_text("Translate + note")
+        expect(button.locator("[data-translate-note-label]")).to_have_text("Translate + save + highlight")
         with self.page.expect_response(
             lambda response: reverse("study:annotation_create") in response.url
         ) as saved:
@@ -10338,7 +10506,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(self.page.locator("mark.user-highlight")).to_have_count(0)
         expect(button).to_be_enabled()
         self.assertEqual(self.page.evaluate("getSelection().toString()"), selected)
-        expect(button.locator("[data-translate-note-label]")).to_have_text("Translate + note")
+        expect(button.locator("[data-translate-note-label]")).to_have_text("Translate + save + highlight")
         button.tap()
         expect(self.page.locator("[data-annotation-toast]")).to_have_text(
             "Note déjà enregistrée et passage surligné.",
@@ -10540,6 +10708,39 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         libre.assert_not_called()
 
     @override_settings(DEEPL_API_KEY="test:fx")
+    @mock.patch("study.views.notes._deepl_translation", return_value="A saved translation.")
+    def test_direct_deepl_note_only_button_leaves_highlighting_optional(self, provider):
+        self.page.set_viewport_size({"width": 320, "height": 568})
+        self.page.evaluate("localStorage.setItem('theme', 'reader-dark')")
+        self.open_direct_deepl_note_review()
+        self.hold_direct_note_reply()
+        self.select_prompt(start=0, end=12)
+        quote = self.page.evaluate("window.getSelection().toString().trim()")
+        save = self.page.get_by_role("button", name="Translate and add to Notes without highlighting")
+        highlight = self.page.locator("[data-translate-note-selection]")
+        save.tap()
+        self.page.wait_for_function("() => typeof window.__releaseDirectNoteReply === 'function'")
+        expect(self.page.locator("[data-translate-note-only-selection]")).to_have_attribute("aria-busy", "true")
+        expect(highlight).to_be_disabled()
+        expect(highlight).to_have_attribute("aria-busy", "false")
+        self.page.evaluate("window.__releaseDirectNoteReply()")
+        expect(self.page.locator("[data-annotation-toast]")).to_have_text("Note enregistrée.")
+        expect(self.page.locator("[data-translate-note-only-label]")).to_have_text("Saved to Notes")
+        expect(self.page.locator("[data-translation-panel]")).to_be_hidden()
+        expect(self.page.locator("[data-note-panel]")).to_be_hidden()
+        expect(self.page.locator("mark.user-highlight")).to_have_count(0)
+        note = Annotation.objects.get(user=self.user)
+        self.assertEqual((note.kind, note.quote, note.body), (AnnotationKind.NOTE, quote, "A saved translation."))
+        expect(highlight).to_be_enabled()
+        self.page.evaluate("window.__releaseDirectNoteReply = null")
+        highlight.tap()
+        self.page.wait_for_function("() => typeof window.__releaseDirectNoteReply === 'function'")
+        self.page.evaluate("window.__releaseDirectNoteReply()")
+        expect(self.page.locator("mark.user-highlight")).to_have_text(quote)
+        self.assertEqual(Annotation.objects.get(user=self.user, kind=AnnotationKind.NOTE).pk, note.pk)
+        provider.assert_called_once_with(quote, "test:fx")
+
+    @override_settings(DEEPL_API_KEY="test:fx")
     @mock.patch("study.views.notes._deepl_translation", return_value="Saved without highlighting.")
     def test_direct_deepl_note_shortcut_s_saves_without_highlighting(self, provider):
         self.open_direct_deepl_note_review()
@@ -10580,8 +10781,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
           const names = await caches.keys();
           const cache = await caches.open(names.find(name => name.startsWith("heureux-")));
           for (const asset of [
-            "/static/study/js/notes/selection-toolbar.js?v=20",
-            "/static/study/js/notes/annotations.js?v=43",
+            "/static/study/js/notes/selection-toolbar.js?v=23",
+            "/static/study/js/notes/annotations.js?v=45",
           ]) {
             await cache.put(asset, new Response("window.__staleNoteScriptLoaded = true;", {
               headers: {"Content-Type": "application/javascript"},
@@ -10603,7 +10804,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
 
     def test_direct_deepl_note_toolbar_fits_small_screens(self):
         self.open_direct_deepl_note_review()
-        for width in (320, 390):
+        for width in (320, 360, 390):
             with self.subTest(width=width):
                 self.page.set_viewport_size({"width": width, "height": 844})
                 self.select_prompt(start=0, end=12)
@@ -10619,7 +10820,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                       };
                     }
                 """)
-                self.assertEqual(len(metrics["buttons"]), 6)
+                self.assertEqual(len(metrics["buttons"]), 7)
                 self.assertGreaterEqual(metrics["left"], 0)
                 self.assertLessEqual(metrics["right"], width)
                 for button in metrics["buttons"]:
@@ -10647,9 +10848,11 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             }
         """)
         expect(self.page.locator("[data-copy-selection]")).to_be_visible()
+        expect(self.page.locator("[data-translate-note-only-selection]")).to_be_hidden()
         expect(self.page.locator("[data-translate-note-selection]")).to_be_hidden()
         expect(self.page.locator("[data-highlight-selection]")).to_be_hidden()
         expect(self.page.locator("[data-note-selection]")).to_be_hidden()
+        self.page.keyboard.press("s")
         self.page.keyboard.press("d")
         self.assertFalse(Annotation.objects.exists())
         provider.assert_not_called()
@@ -10659,26 +10862,19 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
     def test_direct_deepl_note_integrates_with_the_bilingual_eo3_response(self, provider):
         cache.clear()
         self.addCleanup(cache.clear)
-        prompt = self.open_eo3_language_response("culture:p19")
+        prompt = self.open_eo3_language_response()
         root = self.page.locator("[data-eo3-language]")
         root.get_by_role("button", name="Anglais", exact=True).click()
         english = root.locator('[data-eo3-english="nuance"]')
-        english.evaluate("""node => {
-          const range = document.createRange(); range.selectNodeContents(node);
-          const selection = getSelection(); selection.removeAllRanges(); selection.addRange(range);
-          document.dispatchEvent(new Event("selectionchange"));
-        }""")
+        self.select_prompt(target=english)
         expect(self.page.locator("[data-translate-note-selection]")).to_be_hidden()
+        expect(self.page.locator("[data-translate-note-only-selection]")).to_be_hidden()
         provider.assert_not_called()
         root.get_by_role("button", name="Français", exact=True).click()
         french = root.locator('[data-eo3-french="argument-1-exemple"]')
         quote = french.text_content()
         source_key = root.get_attribute("data-annotation-source-key")
-        french.evaluate("""node => {
-          const range = document.createRange(); range.selectNodeContents(node);
-          const selection = getSelection(); selection.removeAllRanges(); selection.addRange(range);
-          document.dispatchEvent(new Event("selectionchange"));
-        }""")
+        self.select_prompt(target=french)
         with self.page.expect_response(
             lambda response: reverse("study:annotation_create") in response.url
         ) as saved:

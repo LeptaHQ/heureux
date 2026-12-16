@@ -10,7 +10,7 @@
   <link rel="icon" type="image/svg+xml" href="{% static 'study/icons/logo.svg' %}?v=2">
 </head>
 <body class="auth-shell">
-  <main class="auth-page">
+  <main class="auth-page" data-reader-account="{{ request.user.pk|default:'' }}">
     <header class="auth-brand">
       <img src="{% static 'study/icons/logo.svg' %}?v=2" alt="">
       <div>

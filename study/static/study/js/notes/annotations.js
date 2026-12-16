@@ -6,8 +6,9 @@
   var main = document.getElementById("main");
   var action = document.querySelector("[data-selection-translate]");
   var noteButton = document.querySelector("[data-note-selection]");
+  var translateNoteOnlyButton = document.querySelector("[data-translate-note-only-selection]");
   var translateNoteButton = document.querySelector("[data-translate-note-selection]");
-  var translateNoteLabel = document.querySelector("[data-translate-note-label]");
+  var translateNoteButtons = [translateNoteOnlyButton, translateNoteButton].filter(Boolean);
   var highlightButton = document.querySelector("[data-highlight-selection]");
   var highlightLabel = highlightButton
     ? highlightButton.querySelector(".selection-translate__label")
@@ -58,7 +59,7 @@
   var mutationTimer = null;
   var highlightsRevision = 0;
   var highlightsRequest = 0;
-  var translatedNotePending = false;
+  var translatedNotePending = null;
   var translatedNoteSavedSelection = null;
   var englishSelector = "[data-eo2-english], [data-eo3-english]";
 
@@ -294,21 +295,32 @@
     ]) : null;
   }
 
-  function updateTranslateNoteButton(details) {
-    if (!translateNoteButton || !translateNoteLabel) return;
-    var saved = Boolean(details && details.fullyHighlighted &&
-      translatedNoteSavedSelection === translatedSelectionKey(details));
-    translateNoteButton.disabled = translatedNotePending || saved;
-    translateNoteButton.classList.toggle("is-busy", translatedNotePending);
-    translateNoteButton.classList.toggle("is-saved", saved && !translatedNotePending);
-    translateNoteButton.setAttribute("aria-busy", String(translatedNotePending));
-    translateNoteLabel.textContent = translatedNotePending
-      ? "Translating & saving…" : saved ? "Saved & highlighted" : "Translate + note";
-    translateNoteButton.setAttribute("aria-label", translatedNotePending
-      ? "Translating, saving to Notes and highlighting"
-      : saved ? "Translation saved to Notes and passage highlighted"
-      : "Translate, add to Notes and highlight");
-    translateNoteButton.setAttribute("title", translateNoteButton.getAttribute("aria-label"));
+  function updateTranslateNoteButtons(details) {
+    var saved = details && !translatedNotePending && translatedNoteSavedSelection &&
+      translatedNoteSavedSelection.key === translatedSelectionKey(details);
+    translateNoteButtons.forEach(function (button) {
+      var highlight = button === translateNoteButton;
+      var busy = translatedNotePending === button;
+      var done = Boolean(saved && translatedNoteSavedSelection.button === button &&
+        (!highlight || details.fullyHighlighted));
+      button.disabled = Boolean(translatedNotePending) || done;
+      button.classList.toggle("is-busy", busy);
+      button.classList.toggle("is-saved", done);
+      button.setAttribute("aria-busy", String(busy));
+      var label = highlight ? "Translate + save + highlight" : "Translate + save";
+      var title = highlight ? "Translate, add to Notes and highlight"
+        : "Translate and add to Notes without highlighting";
+      if (busy) {
+        label = "Translating & saving…";
+        title = highlight ? "Translating, saving to Notes and highlighting" : "Translating and saving to Notes";
+      } else if (done) {
+        label = highlight ? "Saved & highlighted" : "Saved to Notes";
+        title = highlight ? "Translation saved to Notes and passage highlighted" : "Translation saved to Notes";
+      }
+      button.querySelector(".selection-translate__label").textContent = label;
+      button.setAttribute("aria-label", title);
+      button.title = title;
+    });
   }
 
   function updateHighlightButton(details) {
@@ -323,36 +335,20 @@
 
   function rememberSelection() {
     var details = captureSelection();
-    if (details) {
-      currentSelection = details;
-      noteButton.hidden = details.language === "en";
-      highlightButton.hidden = false;
-      noteButton.classList.toggle("hidden", noteButton.hidden);
-      highlightButton.classList.remove("hidden");
-      if (translateNoteButton) {
-        translateNoteButton.hidden = details.language === "en";
-        translateNoteButton.classList.toggle("hidden", translateNoteButton.hidden);
-      }
-      updateTranslateNoteButton(details);
-      updateHighlightButton(details);
-    } else {
+    if (!details) {
       var selection = window.getSelection();
-      if (
-        selection && !selection.isCollapsed && selection.rangeCount
-      ) {
-        // A rejected range must never reuse the previous selection's anchor.
-        currentSelection = null;
-        noteButton.hidden = true;
-        highlightButton.hidden = true;
-        noteButton.classList.add("hidden");
-        highlightButton.classList.add("hidden");
-        if (translateNoteButton) {
-          translateNoteButton.hidden = true;
-          translateNoteButton.classList.add("hidden");
-        }
-        updateHighlightButton(null);
-      }
+      if (!selection || selection.isCollapsed || !selection.rangeCount) return;
     }
+    // A rejected range must never reuse the previous selection's anchor.
+    currentSelection = details;
+    [noteButton].concat(translateNoteButtons).forEach(function (button) {
+      button.hidden = !details || details.language === "en";
+      button.classList.toggle("hidden", button.hidden);
+    });
+    highlightButton.hidden = !details;
+    highlightButton.classList.toggle("hidden", highlightButton.hidden);
+    updateTranslateNoteButtons(details);
+    updateHighlightButton(details);
   }
 
   function showToast(message) {
@@ -470,7 +466,8 @@
 
   function saveTranslatedSelectionNote(alsoHighlight) {
     alsoHighlight = alsoHighlight !== false;
-    if (translatedNotePending || (alsoHighlight && translateNoteButton.disabled)) return;
+    var button = alsoHighlight ? translateNoteButton : translateNoteOnlyButton;
+    if (!button || translatedNotePending || button.disabled) return;
     rememberSelection();
     var details = currentSelection;
     if (!details) {
@@ -481,8 +478,8 @@
       showToast("Sélectionnez le texte français pour traduire et créer une note.");
       return;
     }
-    translatedNotePending = true;
-    updateTranslateNoteButton(details);
+    translatedNotePending = button;
+    updateTranslateNoteButtons(details);
     createAnnotation("note", details, "", true, alsoHighlight)
       .then(function (data) {
         if (
@@ -493,6 +490,7 @@
           throw new Error("Impossible de confirmer l’enregistrement. Consultez vos notes.");
         }
         if (!alsoHighlight) {
+          translatedNoteSavedSelection = { button: button, key: translatedSelectionKey(details) };
           showToast(data.created ? "Note enregistrée." : "Note déjà enregistrée.");
           return;
         }
@@ -519,7 +517,7 @@
           return;
         }
         recordSavedHighlights(result.items, result.removed_ids, details);
-        translatedNoteSavedSelection = translatedSelectionKey(details);
+        translatedNoteSavedSelection = { button: button, key: translatedSelectionKey(details) };
         showToast(data.created
           ? "Note enregistrée et passage surligné."
           : "Note déjà enregistrée et passage surligné.");
@@ -528,8 +526,8 @@
         showToast(error.message);
       })
       .finally(function () {
-        translatedNotePending = false;
-        updateTranslateNoteButton(currentSelection);
+        translatedNotePending = null;
+        updateTranslateNoteButtons(currentSelection);
       });
   }
 
@@ -1005,7 +1003,7 @@
     };
     if (currentSelection === details) {
       updateHighlightButton(details);
-      updateTranslateNoteButton(details);
+      updateTranslateNoteButtons(details);
     }
   }
 
@@ -1323,7 +1321,7 @@
         details.highlightRevisions = {};
         if (currentSelection === details) {
           updateHighlightButton(details);
-          updateTranslateNoteButton(details);
+          updateTranslateNoteButtons(details);
         }
         showToast("Surlignage supprimé.");
       })
@@ -1838,11 +1836,11 @@
   });
   document.addEventListener("pointerup", rememberSelection);
   noteButton.addEventListener("click", openNotePanel);
-  if (translateNoteButton) {
-    translateNoteButton.addEventListener("click", function () {
-      saveTranslatedSelectionNote(true);
+  translateNoteButtons.forEach(function (button) {
+    button.addEventListener("click", function () {
+      saveTranslatedSelectionNote(button === translateNoteButton);
     });
-  }
+  });
   var translateButton = action.querySelector("[data-translate-selection]");
   if (translateButton) {
     translateButton.addEventListener("click", function () {

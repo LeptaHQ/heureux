@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Hors ligne · Heureux{% endblock %}
+{% block content %}
+  {{ offline_catalogue|json_script:"offline-catalogue" }}
+  {% include "study/offline/shelf.html" %}
+  <noscript>Activez JavaScript pour télécharger des sujets.</noscript>
+{% endblock %}
+{% block scripts %}
+  <script src="{% static 'study/js/offline-store.js' %}?v=1"></script>
+  <script src="{% static 'study/js/offline.js' %}?v=1"></script>
+{% endblock %}

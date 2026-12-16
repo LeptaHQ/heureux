@@ -66,8 +66,8 @@
   });
 
   function sentenceMode() {
-    var settings = document.documentElement.dataset;
-    return settings.theme === "reader" && settings.readerAudio === "sentence";
+    var root = document.documentElement;
+    return root.dataset.readerAudio === "sentence" && root.matches('[data-theme|="reader"]');
   }
 
   function normalize(word) {
@@ -246,7 +246,7 @@
     if (rect.top < 80 || rect.bottom > window.innerHeight - 80) {
       window.scrollBy({
         top: rect.top - window.innerHeight * 0.35,
-        behavior: document.documentElement.dataset.theme === "reader" ? "auto" : "smooth"
+        behavior: document.documentElement.matches('[data-theme|="reader"]') ? "auto" : "smooth"
       });
     }
   }

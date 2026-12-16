@@ -1,20 +1,22 @@
 {% load static %}/* Heureux service worker — offline app shell. */
-var CACHE = "heureux-v337";
+var CACHE = "heureux-v339";
 var SHELL = [
   "{% url 'offline' %}",
-  "{% static 'study/css/app.css' %}?v=344",
-  "{% static 'study/js/theme-init.js' %}?v=8",
+  "{% static 'study/css/app.css' %}?v=346",
+  "{% static 'study/js/theme-init.js' %}?v=10",
   "{% static 'study/js/audio/speech.js' %}?v=7",
   "{% static 'study/js/audio/audio-pin.js' %}?v=12",
   "{% static 'study/js/audio/narration.js' %}?v=8",
   "{% static 'study/js/expression/eo/tache_3/audio-preparation.js' %}?v=11",
-  "{% static 'study/js/expression/eo/tache_3/eo3-audio.js' %}?v=21",
+  "{% static 'study/js/expression/eo/tache_3/eo3-audio.js' %}?v=22",
   "{% static 'study/js/expression/eo/tache_3/eo3-cached-reader.js' %}?v=5",
   "{% static 'study/js/review/flashcards.js' %}?v=7",
   "{% static 'study/js/app.js' %}?v=85",
-  "{% static 'study/js/reader.js' %}?v=1",
-  "{% static 'study/js/notes/selection-toolbar.js' %}?v=23",
-  "{% static 'study/js/notes/annotations.js' %}?v=45",
+  "{% static 'study/js/reader.js' %}?v=3",
+  "{% static 'study/js/offline-store.js' %}?v=1",
+  "{% static 'study/js/offline.js' %}?v=1",
+  "{% static 'study/js/notes/selection-toolbar.js' %}?v=24",
+  "{% static 'study/js/notes/annotations.js' %}?v=46",
   "{% static 'study/js/expression/eo/tache_2/eo2-question-languages.js' %}?v=2",
   "{% static 'study/js/expression/eo/tache_3/eo3-response-languages.js' %}?v=1",
   "{% static 'study/js/expression/subject-directory.js' %}?v=4",
@@ -22,7 +24,7 @@ var SHELL = [
   "{% static 'study/js/expression/subject-retry.js' %}?v=2",
   "{% static 'study/js/expression/ee/writing-word-count.js' %}?v=2",
   "{% static 'study/js/comprehension/comprehension-progress.js' %}?v=4",
-  "{% static 'study/js/expression/memory-progress.js' %}?v=5",
+  "{% static 'study/js/expression/memory-progress.js' %}?v=6",
   "{% static 'study/js/expression/ee/formulations/formulation-progress.js' %}?v=2",
   "{% static 'study/js/learning/learning.js' %}?v=13",
   "/manifest.webmanifest",
@@ -43,6 +45,16 @@ self.addEventListener("install", function (event) {
 self.addEventListener("message", function (event) {
   if (event.data && event.data.type === "SKIP_WAITING") {
     self.skipWaiting();
+  }
+  if (event.data && event.data.type === "OFFLINE_READY" && event.ports[0]) {
+    event.waitUntil(caches.open(CACHE).then(function (cache) {
+      return cache.keys();
+    }).then(function (requests) {
+      var cached = new Set(requests.map(function (request) { return request.url; }));
+      event.ports[0].postMessage(SHELL.includes(event.data.script) && SHELL.every(function (path) {
+        return cached.has(new URL(path, self.location.origin).href);
+      }));
+    }));
   }
 });
 

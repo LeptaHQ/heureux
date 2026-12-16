@@ -4,7 +4,8 @@
   var root = document.documentElement;
   var main = document.getElementById("main");
   var content = main.querySelector(".detail-grid > .answer-columns, .eo1-response__body, .learn-lesson-content");
-  if (!content) return;
+  var library = main.querySelector("[data-offline-library]");
+  if (!content && !library) return;
 
   var nav = document.querySelector("header.nav");
   var interactive = "a, button, input, select, textarea, label, summary, nav, .nav, [contenteditable], " +
@@ -14,7 +15,7 @@
   var tap = null;
 
   function canTurn(event) {
-    return root.dataset.theme === "reader" && root.dataset.readerEdges === "on" &&
+    return content && root.matches('[data-theme|="reader"]') && root.dataset.readerEdges === "on" &&
       !event.defaultPrevented && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey &&
       !root.classList.contains("nav-open") && !event.target.closest(interactive) &&
       !(window.visualViewport && window.visualViewport.scale > 1) &&
@@ -56,17 +57,22 @@
     turn(event.key === "PageDown" ? 1 : -1);
   });
 
-  var positionKey = "heureux:reading:" + main.dataset.readerAccount + ":" + location.pathname;
-  var paragraphs = content.querySelectorAll(
+  var positionKey;
+  var paragraphs;
+  var paragraphSelector =
     ".tache-two-consigne p, .markdown-prose p, .markdown-prose li, .ee-source-doc p, .spine-text, " +
     ".arg__idea, .arg__part, [data-tache-two-question], .eo2-dialogue__boundary, .eo2-personal-boundary, " +
     ".formulation-teaching dd, .ce-study-choice, .learn-content-section > p, .learn-key-points li, " +
-    ".learn-example, .learn-mistake"
-  );
+    ".learn-example, .learn-mistake, .offline-document .arg > p";
   var pending = 0;
 
+  function track(account, path) {
+    positionKey = "heureux:reading:" + account + ":" + path;
+    paragraphs = content.querySelectorAll(paragraphSelector);
+  }
+
   function rememberPlace() {
-    return root.dataset.theme === "reader" && root.dataset.readerResume === "last" && !location.hash;
+    return content && root.matches('[data-theme|="reader"]') && root.dataset.readerResume === "last" && !location.hash;
   }
 
   function save() {
@@ -104,8 +110,8 @@
   document.addEventListener("visibilitychange", function () {
     if (document.hidden) save();
   });
-  window.addEventListener("pageshow", function (event) {
-    if (event.persisted || window.scrollY || !rememberPlace() ||
+  function resume() {
+    if (window.scrollY || !rememberPlace() ||
         main.querySelector("[data-eo3-toggle][aria-pressed='true']")) return;
     var mark;
     try { mark = JSON.parse(localStorage.getItem(positionKey)); } catch (error) { return; }
@@ -117,5 +123,22 @@
     if (versions) versions.open = true;
     var box = paragraph.getBoundingClientRect();
     if (box.height) window.scrollBy(0, box.top + mark.fraction * box.height - nav.offsetHeight - 12);
-  });
+  }
+
+  if (library) {
+    document.addEventListener("heureux:reading-page", function (event) {
+      save();
+      tap = content = paragraphs = null;
+      if (!event.detail) return;
+      content = library.querySelector(".detail-grid > .answer-columns");
+      track(main.dataset.offlineUnlocked, "offline:" + event.detail.path);
+      window.scrollTo(0, 0);
+      requestAnimationFrame(resume);
+    });
+  } else {
+    track(main.dataset.readerAccount, location.pathname);
+    window.addEventListener("pageshow", function (event) {
+      if (!event.persisted) resume();
+    });
+  }
 })();

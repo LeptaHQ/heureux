@@ -412,8 +412,8 @@
     ],
     "sport-club-reception-choose-activity": [
       {
-        "french": "Activités pour débuter : souplesse ou renforcement musculaire",
-        "english": "Activities for starting out: flexibility or muscle strengthening"
+        "french": "Cours pour débuter en douceur : souplesse et renforcement musculaire",
+        "english": "Classes for a gentle start: flexibility and strength training"
       },
       {
         "french": "Différence entre pilates et gymnastique douce",
@@ -424,24 +424,24 @@
         "english": "Days and times for both activities, length of each class"
       },
       {
-        "french": "Équipement à apporter ou fourni par le club, notamment les tapis",
-        "english": "Equipment to bring or supplied by the club, including mats"
-      },
-      {
-        "french": "Possibilité de faire un essai et démarche pour le réserver",
-        "english": "Availability of a trial session and how to book it"
+        "french": "Horaires de la salle hors cours, en semaine et le week-end",
+        "english": "Gym opening hours outside classes on weekdays and at weekends"
       },
       {
         "french": "Budget mensuel et nombre de séances comprises",
         "english": "Monthly cost and number of sessions included"
       },
       {
-        "french": "Durée d'engagement et interruption de l'abonnement",
-        "english": "Commitment period and ending membership"
+        "french": "Résiliation possible chaque mois ou engagement à l'année",
+        "english": "Monthly cancellation option or a full year's commitment"
       },
       {
-        "french": "Horaires d'accès hors cours et inclusion dans l'abonnement",
-        "english": "Gym access hours outside classes and inclusion in membership"
+        "french": "Possibilité de faire un essai et démarche pour le réserver",
+        "english": "Availability of a trial session and how to book it"
+      },
+      {
+        "french": "Équipement à apporter ou fourni par le club, notamment les tapis",
+        "english": "Equipment to bring or supplied by the club, including mats"
       }
     ],
     "museum-group-visit-reception": [
@@ -1670,12 +1670,12 @@
     ],
     "friend-sports-center-club-membership": [
       {
-        "french": "Activités proposées et celles déjà essayées par l'ami",
-        "english": "Activities offered and those the friend has already tried"
+        "french": "Sports proposés et cours que l'ami a pu essayer",
+        "english": "Sports on offer and whether your friend has tried a class yet"
       },
       {
-        "french": "Aide apportée aux débutants dans les cours collectifs",
-        "english": "Support for beginners in group classes"
+        "french": "Premier cours : démonstration des mouvements ou rythme du groupe à suivre",
+        "english": "First class: a demonstration of the movements or keeping up with the group"
       },
       {
         "french": "Ambiance conviviale ou compétitive et rencontres entre membres",
@@ -1690,12 +1690,12 @@
         "english": "Equipment to bring or borrow for classes: mat, towel"
       },
       {
-        "french": "Prix de l'abonnement et choix d'une formule mensuelle ou annuelle",
-        "english": "Membership price and choice of a monthly or annual plan"
+        "french": "Paiement au mois ou à l'année et prix de l'abonnement de l'ami",
+        "english": "Monthly or annual payments and the cost of your friend's membership"
       },
       {
-        "french": "Activités comprises dans la formule ou facturées en supplément",
-        "english": "Activities included in the plan or charged extra"
+        "french": "Accès compris dans le prix et supplément éventuel pour la piscine",
+        "english": "What's included in the price and any extra charge for the pool"
       },
       {
         "french": "Cours d'essai sans abonnement immédiat",
@@ -2048,32 +2048,32 @@
         "english": "How the passion for the mountains began"
       },
       {
-        "french": "Attraits de la montagne : calme, paysages ou défi physique",
-        "english": "Mountain attractions: peace, scenery or physical challenge"
-      },
-      {
-        "french": "Régions de montagne préférées et ce qui les rend attirantes",
-        "english": "Favourite mountain regions and what makes them appealing"
-      },
-      {
-        "french": "Saison choisie pour les vallées citées et raisons de ce choix",
-        "english": "Preferred season for the valleys mentioned and reasons for that choice"
+        "french": "Sorties en famille ou entre amis aujourd'hui",
+        "english": "Going with family or friends these days"
       },
       {
         "french": "Randonnée et autres activités pratiquées en montagne",
         "english": "Hiking and other mountain activities"
       },
       {
+        "french": "Région préférée et attraits du lieu",
+        "english": "Favourite region and what makes it appealing"
+      },
+      {
+        "french": "Plus belle saison pour les paysages de cette région",
+        "english": "Best season for scenery in that region"
+      },
+      {
         "french": "Équipement pour s'orienter et faire face aux changements de météo",
         "english": "Equipment for navigation and changing weather"
       },
       {
-        "french": "Durée et dénivelé d'un itinéraire adaptés à sa forme",
-        "english": "Choosing route duration and elevation gain to suit current fitness"
+        "french": "Demi-tour en randonnée à cause du mauvais temps",
+        "english": "Having to turn back on a hike because of bad weather"
       },
       {
-        "french": "Récit d'une sortie marquante et ce qui l'a rendue spéciale",
-        "english": "An account of a memorable outing and what made it special"
+        "french": "Plus beau souvenir d'une sortie en montagne",
+        "english": "Fondest memory of a trip to the mountains"
       }
     ],
     "furniture-delivery-service": [
@@ -2150,8 +2150,12 @@
         "english": "Date of the Vancouver race"
       },
       {
-        "french": "Distances proposées et parcours plats ou avec des côtes",
-        "english": "Available distances and whether routes are flat or hilly"
+        "french": "Distances proposées et choix du voisin",
+        "english": "Available distances and which one the neighbour plans to run"
+      },
+      {
+        "french": "Fréquence et distances des entraînements du voisin pour les dix kilomètres",
+        "english": "How often and how far the neighbour runs to train for the 10 km race"
       },
       {
         "french": "Possibilité d'alterner course et marche sur le cinq kilomètres",
@@ -2166,16 +2170,12 @@
         "english": "Price by distance and inclusions: race bib, refreshments"
       },
       {
-        "french": "Préparation avant la course et augmentation progressive de la distance",
-        "english": "Race preparation and gradually increasing distance"
-      },
-      {
         "french": "Lieu et moment du retrait du dossard et documents nécessaires",
         "english": "Where and when to collect the race bib and documents needed"
       },
       {
-        "french": "Lieu et heure du départ, avance conseillée à l'arrivée",
-        "english": "Start location and time, and how early to arrive"
+        "french": "Lieu de départ et heure à laquelle se présenter le jour de la course",
+        "english": "Starting point and what time to arrive on race day"
       }
     ],
     "colleague-known-region-holiday": [
@@ -2944,12 +2944,12 @@
         "english": "Group mix: regulars and newcomers"
       },
       {
-        "french": "Différences entre niveaux : distance, dénivelé et rythme",
-        "english": "Differences between levels: distance, elevation gain and pace"
+        "french": "Parcours commun ou groupes selon la distance et le dénivelé",
+        "english": "One route for everyone or groups based on distance and elevation gain"
       },
       {
         "french": "Rythme du groupe découverte et attente des marcheurs plus lents",
-        "english": "Discovery group's pace and waiting for slower walkers"
+        "english": "Pace in the introductory group and waiting for slower walkers"
       },
       {
         "french": "Équipement pour la journée et possibilité d'emprunter des bâtons",
@@ -3064,8 +3064,8 @@
     ],
     "neighbor-municipal-pool-information": [
       {
-        "french": "Bassins disponibles, notamment pour faire des longueurs",
-        "english": "Available pools, especially for swimming laps"
+        "french": "Longueur du bassin et couloirs réservés pour faire des longueurs",
+        "english": "Pool length and dedicated lanes for swimming lengths"
       },
       {
         "french": "Répartition des couloirs selon la vitesse",
@@ -3076,24 +3076,24 @@
         "english": "Individual changing cubicles and lockers for belongings"
       },
       {
-        "french": "Créneaux de nage libre en semaine et le week-end, hors cours",
-        "english": "Weekday and weekend public swimming times outside lessons"
+        "french": "Affaires à apporter ou fournies sur place : bonnet, cadenas",
+        "english": "Items to bring or supplied on site: swimming cap, padlock"
+      },
+      {
+        "french": "Horaires d'ouverture de la piscine en semaine et le week-end",
+        "english": "Pool opening hours on weekdays and at weekends"
       },
       {
         "french": "Moments les moins fréquentés",
         "english": "Least busy times"
       },
       {
-        "french": "Prix d'une entrée adulte et limite de durée",
-        "english": "Adult admission price and time limit"
+        "french": "Prix d'une entrée adulte et durée de baignade autorisée",
+        "english": "Adult admission price and how long you can swim"
       },
       {
-        "french": "Carte de plusieurs entrées ou abonnement pour venir régulièrement",
-        "english": "Multi-visit card or membership for regular swimming"
-      },
-      {
-        "french": "Affaires à apporter ou fournies sur place : bonnet, cadenas",
-        "english": "Items to bring or supplied on site: swimming cap, padlock"
+        "french": "Carte ou abonnement plus économique pour deux visites par semaine",
+        "english": "A cheaper pass or membership for two visits a week"
       }
     ],
     "visit-friend-canada-december-preparation": [
@@ -3166,36 +3166,36 @@
     ],
     "neighbor-community-sports-instructor": [
       {
-        "french": "Disciplines proposées et objectifs : endurance, force ou détente",
-        "english": "Sports offered and goals: endurance, strength or relaxation"
+        "french": "Cours proposés, notamment pour travailler l'endurance ou la souplesse",
+        "english": "Classes on offer, especially for stamina or flexibility"
       },
       {
         "french": "Contenu d'un cours de boxe cardio",
         "english": "What a cardio boxing class involves"
       },
       {
+        "french": "Âge des participants et présence de débutants",
+        "english": "Participants' ages and whether beginners attend"
+      },
+      {
         "french": "Lieu des séances et accès à la salle",
         "english": "Session location and room access"
       },
       {
-        "french": "Jours et horaires de chaque discipline, durée d'une séance",
-        "english": "Days and times for each sport, session length"
+        "french": "Jours et horaires des différents cours et durée d'une séance",
+        "english": "Days and times of the different classes and length of a session"
       },
       {
-        "french": "Âge et niveau des participants : débutants ou habitués",
-        "english": "Participants' ages and levels: beginners or regular exercisers"
+        "french": "Tenue et chaussures de salle pour la boxe cardio, gants nécessaires ou non",
+        "english": "Sportswear and indoor trainers for cardio boxing, and whether gloves are needed"
       },
       {
-        "french": "Adhésion ou paiement à la séance et tarif",
-        "english": "Membership or pay-per-session options and price"
+        "french": "Tarif à la séance ou montant de la cotisation annuelle",
+        "english": "Price per session or annual membership fee"
       },
       {
         "french": "Séance d'essai avant adhésion et réservation d'une place",
         "english": "Trial session before joining and booking a place"
-      },
-      {
-        "french": "Matériel à apporter ou fourni selon le cours, notamment les tapis",
-        "english": "Equipment to bring or supplied for each class, including mats"
       }
     ],
     "bicycle-rental-model-and-terms": [
@@ -3442,24 +3442,24 @@
         "english": "Learning with an instructor or someone who already skis"
       },
       {
-        "french": "Pistes proches adaptées aux débutants",
-        "english": "Nearby trails suitable for beginners"
+        "french": "Ce que l'ami arrivait à faire après son premier cours",
+        "english": "What your friend could do after the first lesson"
       },
       {
-        "french": "Cours le week-end : disponibilité, horaires et durée",
-        "english": "Weekend lessons: availability, times and duration"
+        "french": "Piste courte près de chez l'ami, sans descentes difficiles",
+        "english": "A short trail near your friend's home with no steep descents"
       },
       {
-        "french": "Équipement adapté pour débuter : skis, chaussures et bâtons",
-        "english": "Suitable beginner equipment: skis, boots and poles"
+        "french": "Matériel nécessaire et choix de la taille des skis et des bâtons",
+        "english": "Equipment needed and choosing the right size of skis and poles"
       },
       {
         "french": "Location ou achat du matériel pour commencer",
         "english": "Renting or buying equipment to start"
       },
       {
-        "french": "Tenue adaptée au froid et à l'effort",
-        "english": "Clothing suited to cold and exertion"
+        "french": "Tenue pour éviter le froid au départ et la chaleur pendant l'effort",
+        "english": "What to wear to stay warm at first without overheating while skiing"
       },
       {
         "french": "Budget du cours et de la location pour une première journée",
@@ -4262,24 +4262,24 @@
         "english": "First exercises for people not yet comfortable in the water"
       },
       {
-        "french": "Créneaux possibles et durée d'une leçon",
-        "english": "Available time slots and lesson length"
+        "french": "Créneaux encore disponibles pour la prochaine session et durée des leçons",
+        "english": "Time slots still available on the next course and length of each lesson"
       },
       {
-        "french": "Prévenir d'une absence et rattraper la leçon dans un autre groupe",
-        "english": "Reporting an absence and making up the lesson in another group"
+        "french": "Préavis et possibilité de rattraper le cours du mardi avec le groupe du jeudi",
+        "english": "Advance notice and making up a Tuesday lesson with the Thursday group"
       },
       {
         "french": "Prix de la session et tarif réduit pour les résidents",
         "english": "Course price and reduced rate for city residents"
       },
       {
-        "french": "Justificatif pour le tarif résident, par exemple une facture récente",
-        "english": "Proof for the resident rate, such as a recent bill"
+        "french": "Entrée à la piscine comprise dans le tarif des cours ou à payer en plus",
+        "english": "Pool admission on lesson days: included in the price or paid separately"
       },
       {
-        "french": "Confirmation de l'inscription en ligne ou à l'accueil et paiement",
-        "english": "Confirming registration online or at reception and payment"
+        "french": "Inscription au tarif résident avec justificatif de domicile, en ligne ou à l'accueil",
+        "english": "Registering at the resident rate with proof of address, online or at reception"
       },
       {
         "french": "Équipement à apporter et consignes avant d'entrer dans l'eau",
@@ -4360,28 +4360,28 @@
         "english": "Proposed sport and goal: leisure or competition"
       },
       {
-        "french": "Niveau attendu : tenir un échange ou avoir beaucoup d'expérience",
-        "english": "Expected level: sustaining a rally or being highly experienced"
+        "french": "Niveau attendu : savoir servir et tenir un échange ou avoir plus d'expérience",
+        "english": "Expected standard: serving and keeping a rally going or having more experience"
       },
       {
-        "french": "Lieu de pratique et accès depuis le bureau",
-        "english": "Playing venue and access from the office"
+        "french": "Lieu de pratique et temps de trajet depuis le bureau",
+        "english": "Where to play and how long it takes to get there from the office"
       },
       {
-        "french": "Jours et heures disponibles, durée souhaitée des séances",
-        "english": "Available days and times, preferred session length"
+        "french": "Jours et horaires envisagés, à midi ou après le travail",
+        "english": "Proposed days and times, at lunchtime or after work"
       },
       {
-        "french": "Possibilité de venir une seule fois par semaine",
-        "english": "Possibility of attending only once a week"
+        "french": "Possibilité de jouer ensemble une fois par semaine, le mardi",
+        "english": "Playing together once a week on Tuesdays"
       },
       {
         "french": "Raquette et volants à apporter ou à emprunter",
         "english": "Racket and shuttlecocks to bring or borrow"
       },
       {
-        "french": "Partage du prix du terrain et accès au centre compris ou non",
-        "english": "Sharing the court cost and whether centre access is included"
+        "french": "Coût par personne pour une heure, location du terrain et entrée comprises",
+        "english": "Cost per person for an hour, including court hire and admission"
       },
       {
         "french": "Première partie pour voir si l'on joue bien ensemble",

@@ -73,6 +73,7 @@ class SubjectHintsTests(SimpleTestCase):
             "benevolat-associations",
             "travail",
             "ecole-etudes",
+            "sport",
         }
         for response in self.responses:
             if theme_by_key[response.content_key] in reviewed_themes:

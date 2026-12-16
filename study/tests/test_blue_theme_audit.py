@@ -8,7 +8,8 @@ from study.catalogue import registry as catalogue
 from study.catalogue import loader as content
 from study.tests.culture_fixtures import LEISURE_SPLIT_GROUPS
 from study.tests.eo2_review_fixtures import (
-    ACCOMMODATION_FOLLOWUP_FIELDS, PUBLISHED_ARCHIVE_INDEX, PUBLISHED_LAYOUT_SHA, REVIEWED_GROUPS,
+    ACCOMMODATION_FOLLOWUP_FIELDS, PRE_REALNESS_ARCHIVE_COUNTS, PUBLISHED_ARCHIVE_INDEX,
+    PUBLISHED_LAYOUT_SHA, REVIEWED_GROUPS,
 )
 
 
@@ -112,8 +113,10 @@ class BlueThemeAuditTests(SimpleTestCase):
         self.history = json.loads((
             content.QUESTION_BANK_DIR / "dialogue_history/locations.json"
         ).read_text())["groups"]
+        # The blue audit predates the leisure review, including its Sport layouts.
         self.archived_editions = (
-            PUBLISHED_ARCHIVE_INDEX | LEISURE_ARCHIVE_INDEX | LEISURE_ENRICHMENT_ARCHIVE_INDEX
+            {group: PRE_REALNESS_ARCHIVE_COUNTS[group] for group in LEISURE_ARCHIVE_INDEX}
+            | PUBLISHED_ARCHIVE_INDEX | LEISURE_ENRICHMENT_ARCHIVE_INDEX
         )
         self.recorded_models = {
             group: self.history[group]["revisions"][self.archived_editions[group]]
@@ -264,7 +267,10 @@ class BlueThemeAuditTests(SimpleTestCase):
         self.assertEqual(fingerprint(immutable), self.manifest["immutable_content_sha"])
 
     def test_leisure_rewrites_keep_the_exact_pre_edit_annotation_layouts(self):
-        snapshots = [self.recorded_models[group] for group in sorted(LEISURE_ARCHIVE_INDEX)]
+        snapshots = [
+            self.history[group]["revisions"][index]
+            for group, index in sorted(LEISURE_ARCHIVE_INDEX.items())
+        ]
         self.assertEqual(
             fingerprint(snapshots),
             "eab4784964b67e74a562866906bfe2d4414afeb6b8dad699dfec582b393b2861",

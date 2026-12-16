@@ -1958,6 +1958,24 @@ class PublishedTacheTwoHighlightTests(TestCase):
                 self.assert_revision_matches_current(group, revision=revision)
             Annotation.objects.filter(user=self.user).delete()
 
+    def test_sport_dialogue_review_moves_only_highlights_on_retained_questions(self):
+        cases = {
+            "sport-club-reception-choose-activity": (5, {2: 2, 3: 3, 4: 8, 5: 7, 6: 5}),
+            "friend-sports-center-club-membership": (2, {3: 3, 4: 4, 5: 5, 8: 8}),
+            "station-stranger-mountain-passion": (3, {1: 1, 5: 3, 6: 6}),
+            "neighbor-vancouver-running-race": (4, {1: 1, 3: 4, 4: 5, 5: 6, 7: 7}),
+            "acquaintance-hiking-walking-club": (3, {1: 1, 2: 2, 3: 3, 4: 4, 6: 6, 7: 7, 8: 8}),
+            "neighbor-municipal-pool-information": (4, {2: 2, 3: 3, 5: 6, 8: 4}),
+            "neighbor-community-sports-instructor": (3, {2: 2, 3: 4, 7: 8}),
+            "friend-canada-cross-country-skiing": (3, {1: 1, 5: 5, 7: 7, 8: 8}),
+            "municipal-pool-learn-swimming-reception": (3, {1: 1, 2: 2, 5: 5, 8: 8}),
+            "colleague-looking-for-sports-partner": (4, {1: 1, 6: 6, 8: 8}),
+        }
+        for group, (revision, mapping) in cases.items():
+            with self.subTest(group=group):
+                self.assert_revision_highlights_preserved(group, mapping, revision=revision)
+            Annotation.objects.filter(user=self.user).delete()
+
     def test_leisure_enrichments_preserve_unchanged_questions_and_archive_rewritten_highlights(self):
         revisions = {
             "neighbor-photography-association-class": 1,

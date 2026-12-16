@@ -199,18 +199,18 @@ class BlueThemeAuditTests(SimpleTestCase):
                 for text in regression.get("forbidden_strings", []):
                     self.assertNotIn(text, actual)
 
-    def test_yellow_models_outside_authorized_accommodation_followups_remain_untouched(self):
+    def test_yellow_models_and_hints_match_the_reviewed_editions(self):
         reviewed = set(self.manifest["reviewed"]) | ACCOMMODATION_FOLLOWUP_FIELDS.keys()
         protected = {group: row for group, row in self.raw.items() if group not in reviewed}
         self.assertEqual(len(protected), 55)
         self.assertEqual(
             fingerprint(protected),
-            "d516b6ea2368e1dd3d92c40824cfce5a2465dfeb2abfad27054df751c43f872f",
+            "2e8de87cb25fea24231d194a8edcc02fa6560729d2e1d37797057975c4c000eb",
         )
         hints = json.loads(content.TACHE_TWO_SUBJECT_HINTS_PATH.read_text())["groups"]
         self.assertEqual(
             fingerprint({group: hints[group] for group in protected}),
-            "e429d7af0d3c76fa48599cc694987263cffec5f532cb7ebfe67edf146f8c5262",
+            "8dde628d23279ff6e420d912c22357de7b32ce106f351b8baddf965852b087ac",
         )
 
     def test_all_previous_layouts_are_retained_without_simulated_answers(self):

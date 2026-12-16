@@ -133,7 +133,10 @@ class TacheTwoWorkCorpusTests(SimpleTestCase):
                 6: ("s'ajoutent", "décales"), 7: ("rémunéré", "bénévolement"),
                 8: ("sentiment d'être utile",),
             },
-            "colleague-management-promotion-party": {6: ("venir accompagné", "réservée")},
+            "colleague-management-promotion-party": {
+                1: ("Quel jour", "de quelle heure à quelle heure"),
+                4: ("Qui avez-vous invité",), 5: ("venir accompagnés", "reste entre nous"),
+            },
         }
         for group, questions in expected.items():
             for number, phrases in questions.items():

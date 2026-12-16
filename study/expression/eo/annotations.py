@@ -15,7 +15,11 @@ from django.utils import timezone
 
 from study.models import Annotation, AnnotationKind, OralStateSnapshot, Prompt
 from study.expression.eo.tache_3.languages import language_presentation
-from study.notes.anchors import AnnotationRootText, _move_anchor, _render_questions
+from study.notes.anchors import (
+    AnnotationRootText, _matching_fields, _move_anchor, _project, _render_questions,
+    _unique_question_mapping,
+)
+from study.catalogue import registry as catalogue
 from study.expression.eo.history import legacy_variant_annotation_key, variant_annotation_key
 from study.review.progress import subject_progress_by_response
 from study.notes.history import PUBLIC_DIGESTS
@@ -249,17 +253,21 @@ def capture_public_response_anchor(annotation):
     return capture_rendered_response_anchor(annotation, rendered)
 
 
+def _matches_selection(annotation, rendered):
+    start, end = annotation.start_offset, annotation.end_offset
+    return (
+        start is not None and end is not None and bool(annotation.quote)
+        and rendered.slice(start, end) == annotation.quote
+        and rendered.slice(max(0, start - 160), start) == annotation.prefix
+        and rendered.slice(end, end + 160) == annotation.suffix
+    )
+
+
 def capture_rendered_response_anchor(annotation, rendered):
     """Do not infer an old field from a unique quote or generic section labels."""
-    start, end = annotation.start_offset, annotation.end_offset
-    if (
-        start is None or end is None or rendered.slice(start, end) != annotation.quote
-        or not annotation.quote
-        or rendered.slice(max(0, start - 160), start) != annotation.prefix
-        or rendered.slice(end, end + 160) != annotation.suffix
-    ):
+    if not _matches_selection(annotation, rendered):
         return {}
-    return response_field_anchor(rendered, (start, end))
+    return response_field_anchor(rendered, (annotation.start_offset, annotation.end_offset))
 
 
 def _annotations_for_update(user, source_filter):
@@ -301,17 +309,37 @@ def _legacy_personal_contents(prompt, user, content, keys):
 
 
 def _legacy_selection(annotation, rendered):
-    start, end = annotation.start_offset, annotation.end_offset
-    if (
-        start is None or end is None
-        or rendered.slice(start, end) != annotation.quote
-        or rendered.slice(max(0, start - 160), start) != annotation.prefix
-        or rendered.slice(end, end + 160) != annotation.suffix
-    ):
+    if not _matches_selection(annotation, rendered):
         return None
     bound = copy(annotation)
-    bound.response_anchor = response_field_anchor(rendered, (start, end))
+    bound.response_anchor = response_field_anchor(rendered, (annotation.start_offset, annotation.end_offset))
     return bound
+
+
+def _eo2_model_anchor(annotation, prompt, content, surface, rendered, cache):
+    # A :model key survives reordering, but both neighbours of a question can change.
+    if _matches_selection(annotation, rendered):
+        return annotation.start_offset, annotation.end_offset
+    history = catalogue.tache_two_location_history().get(published_dialogue(prompt).group)
+    if history:
+        for index, revision in enumerate(reversed(history.revisions)):
+            key = (surface, index)
+            if key not in cache:
+                if surface == "back" and "aliases" not in cache:
+                    cache["aliases"] = list(lean_prompt_rows(
+                        prompt.response.prompts.filter(is_active=True).select_related("theme"),
+                    ))
+                before = dialogue_response(revision)
+                old = _render_questions(
+                    prompt, before, surface, cache.get("aliases", [prompt]), dialogue=revision,
+                )
+                mapping = _unique_question_mapping(before, content)
+                cache[key] = old, _matching_fields(before, content, old, rendered, mapping)
+            old, fields = cache[key]
+            if _matches_selection(annotation, old):
+                # A verified old selection must never move onto a rewritten question.
+                return _project(annotation, old, rendered, fields)
+    return current_anchor(annotation, rendered)
 
 
 def preserve_public_response_annotations(user, source_filter):
@@ -412,7 +440,15 @@ def preserve_public_response_annotations(user, source_filter):
                                 prompt, content, "position", user,
                             )
                         rendered = rendered_surfaces["position"]
-                    offsets = current_anchor(bound, rendered)
+                    if (
+                        match["model"] and prompt.theme.task.slug == "tache-2"
+                        and not content.is_personal and surface in {"detail", "back"}
+                    ):
+                        offsets = _eo2_model_anchor(
+                            bound, prompt, content, surface, rendered, legacy_surfaces,
+                        )
+                    else:
+                        offsets = current_anchor(bound, rendered)
                     if offsets is None:
                         if annotation.source_key == target:
                             unresolved.add(annotation.pk)

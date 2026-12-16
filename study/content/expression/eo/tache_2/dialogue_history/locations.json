@@ -1164,6 +1164,21 @@
             {"topic": "Transports", "question": "Pour passer de Pioneer Square à la Space Needle puis à Capitol Hill, quels transports sont les plus pratiques ?", "follow_up_to": null},
             {"topic": "Transports", "question": "Pour mon article, quelle difficulté de déplacement faudrait-il signaler aux visiteurs ?", "follow_up_to": null}
           ]
+        },
+        {
+          "group": "friend-city-for-cultural-magazine-article",
+          "opening": "Salut ! Je cherche une ville à présenter dans un magazine culturel et j'aimerais bien avoir ton avis.",
+          "closing": "Merci ! Je vais commencer par les galeries de Pioneer Square et leurs vieux bâtiments en brique.",
+          "questions": [
+            {"topic": "Choix de la ville", "question": "Parmi les villes que tu aimes, laquelle me conseillerais-tu de faire découvrir aux lecteurs du magazine ?", "follow_up_to": null},
+            {"topic": "Choix de la ville", "question": "Qu'est-ce qui la distingue des autres villes que tu connais, selon toi ?", "follow_up_to": 1, "condition": "If a city is named without explaining what makes it distinctive."},
+            {"topic": "Quartier et architecture", "question": "Si je veux raconter la ville à partir d'un seul quartier, lequel tu me conseillerais ?", "follow_up_to": null},
+            {"topic": "Quartier et architecture", "question": "Pour faire contraste avec ces bâtiments anciens, quel monument moderne je pourrais présenter ?", "follow_up_to": 3, "condition": "If older buildings are mentioned, ask for a contrasting modern landmark."},
+            {"topic": "Quartier et architecture", "question": "Et qu'est-ce que cette tour raconte de l'histoire de Seattle ?", "follow_up_to": 4, "condition": "If a modern landmark is suggested but its history is not explained."},
+            {"topic": "Vie culturelle", "question": "Quelle expérience culturelle recommandes-tu le soir pour découvrir l'ambiance locale ?", "follow_up_to": null},
+            {"topic": "Déplacements", "question": "Pour passer de Pioneer Square à la Space Needle puis à Capitol Hill, quels transports sont les plus pratiques ?", "follow_up_to": null},
+            {"topic": "Déplacements", "question": "Pour mon article, quelle difficulté de déplacement faudrait-il signaler aux visiteurs ?", "follow_up_to": null}
+          ]
         }
       ]
     },
@@ -1906,6 +1921,21 @@
           "closing": "Merci pour toutes ces idées ! Je vais choisir celles qui correspondent le mieux à leur âge et à leurs goûts.",
           "questions": [
             {"topic": "Activités à la maison", "question": "Pour les occuper à la maison, quelles activités créatives ou recettes simples pourrais-je adapter à leur âge ?", "follow_up_to": null},
+            {"topic": "Activités à la maison", "question": "Parmi ces idées, laquelle demanderait le moins de préparation ?", "follow_up_to": 1, "condition": "If several home activities are suggested without explaining the preparation each needs."},
+            {"topic": "Activités à la maison", "question": "Quel jeu pourrais-je organiser à la maison pour les faire bouger sans matériel compliqué ?", "follow_up_to": null},
+            {"topic": "Jeux de société", "question": "Et pour un moment plus calme, quel jeu de société aux règles simples je pourrais leur proposer ?", "follow_up_to": null},
+            {"topic": "Sorties", "question": "S'il fait beau, quelle sortie me conseillerais-tu pour qu'ils se dépensent : des jeux au parc ou une activité de plein air encadrée ?", "follow_up_to": null},
+            {"topic": "Sorties", "question": "S'il pleut, où pourrais-je les emmener pour une activité à l'intérieur, comme un atelier ou une exposition interactive ?", "follow_up_to": null},
+            {"topic": "Sorties", "question": "Pour le musée, faut-il réserver un créneau ou peut-on prendre les billets sur place ?", "follow_up_to": 6, "condition": "If a museum is suggested without booking advice; adapt to the indoor outing."},
+            {"topic": "Sorties", "question": "Et pour les entrées au musée, tu sais combien il faudrait compter par enfant et par adulte ?", "follow_up_to": 6, "condition": "If a museum is suggested and the admission prices remain unclear."}
+          ]
+        },
+        {
+          "group": "friend-entertain-visiting-nephews",
+          "opening": "Salut ! Mes neveux vont bientôt venir chez moi, et je cherche des idées pour les occuper.",
+          "closing": "Merci ! Je vais regarder les ateliers du musée et préparer de quoi faire une chasse au trésor.",
+          "questions": [
+            {"topic": "Activités à la maison", "question": "Tu aurais des idées de bricolages ou de recettes toutes simples que je pourrais adapter à leur âge ?", "follow_up_to": null},
             {"topic": "Activités à la maison", "question": "Parmi ces idées, laquelle demanderait le moins de préparation ?", "follow_up_to": 1, "condition": "If several home activities are suggested without explaining the preparation each needs."},
             {"topic": "Activités à la maison", "question": "Quel jeu pourrais-je organiser à la maison pour les faire bouger sans matériel compliqué ?", "follow_up_to": null},
             {"topic": "Jeux de société", "question": "Et pour un moment plus calme, quel jeu de société aux règles simples je pourrais leur proposer ?", "follow_up_to": null},
@@ -3598,6 +3628,21 @@
             {"topic": "Organisation", "question": "Si je participe, y a-t-il quelque chose à apporter, comme des boissons ou des bouchées ?", "follow_up_to": null},
             {"topic": "Organisation", "question": "Quelle tenue conviendrait à cette soirée : vêtements de bureau ou tenue plus habillée ?", "follow_up_to": null}
           ]
+        },
+        {
+          "group": "colleague-management-promotion-party",
+          "opening": "Bonjour ! Félicitations pour votre nomination ! On m'a parlé de la fête que vous préparez.",
+          "closing": "Merci pour ces précisions ! Je vais vérifier si je suis libre vendredi soir.",
+          "questions": [
+            {"topic": "Date et lieu", "question": "Vous avez prévu de fêter votre promotion quel jour et à partir de quelle heure ?", "follow_up_to": null},
+            {"topic": "Date et lieu", "question": "Où est-ce que ça se passe, près du bureau ou un peu plus loin ?", "follow_up_to": null},
+            {"topic": "Date et lieu", "question": "Et s'il pleut, le restaurant pourra accueillir tout le monde à l'intérieur ?", "follow_up_to": 2, "condition": "If they mention a restaurant terrace without a plan for rain."},
+            {"topic": "Invités", "question": "Qui avez-vous invité : l'équipe, d'anciens collègues ou aussi des proches ?", "follow_up_to": null},
+            {"topic": "Invités", "question": "Les collègues peuvent venir accompagnés ou vous préférez qu'on reste entre nous ?", "follow_up_to": 4, "condition": "If colleagues are invited without clarifying whether companions are included."},
+            {"topic": "Organisation de la soirée", "question": "Il y aura un repas sur place ou ce sera plutôt un apéritif avec quelques bouchées ?", "follow_up_to": null},
+            {"topic": "Organisation de la soirée", "question": "Et pour les boissons et les plateaux à partager, il faut prévoir une participation ?", "follow_up_to": 6, "condition": "If drinks and platters are mentioned but payment isn't clear."},
+            {"topic": "Organisation de la soirée", "question": "Quelle tenue conviendrait à cette soirée : vêtements de bureau ou tenue plus habillée ?", "follow_up_to": null}
+          ]
         }
       ]
     },
@@ -4603,6 +4648,21 @@
             {"topic": "Tarifs et inscription", "question": "Le matériel est-il compris dans ce prix ?", "follow_up_to": 6, "condition": "After the fee is given, if materials have not been discussed."},
             {"topic": "Tarifs et inscription", "question": "Quelle est la démarche pour s'inscrire, et jusqu'à quand peut-on le faire ?", "follow_up_to": null}
           ]
+        },
+        {
+          "group": "cultural-center-reception-activities",
+          "opening": "Bonjour ! Je voudrais me renseigner sur les activités de votre centre.",
+          "closing": "Merci ! Je vais vérifier si je peux me libérer le mercredi avant de m'inscrire.",
+          "questions": [
+            {"topic": "Activités et public", "question": "Quelles activités proposez-vous en ce moment, des ateliers réguliers ou aussi des événements ponctuels ?", "follow_up_to": null},
+            {"topic": "Activités et public", "question": "À partir de quel âge peut-on suivre les ateliers de dessin, et accueillent-ils tous les niveaux ?", "follow_up_to": 1, "condition": "If drawing workshops are offered without entry requirements; adapt to the activity selected."},
+            {"topic": "Places et déroulement", "question": "Reste-t-il des places pour la prochaine session de cet atelier ?", "follow_up_to": null},
+            {"topic": "Places et déroulement", "question": "À quels horaires ont lieu ces ateliers, en semaine ou le week-end ?", "follow_up_to": null},
+            {"topic": "Places et déroulement", "question": "Et en dessin, qu'est-ce qu'on apprend au cours de cette session ?", "follow_up_to": null},
+            {"topic": "Tarifs et inscription", "question": "Quel est le tarif pour une session de dessin, et combien d'ateliers comprend-elle ?", "follow_up_to": null},
+            {"topic": "Tarifs et inscription", "question": "Pour ce prix-là, vous fournissez tout le matériel ou il faut apporter ses crayons et un carnet de croquis ?", "follow_up_to": 6, "condition": "After the fee is given, if materials have not been discussed."},
+            {"topic": "Tarifs et inscription", "question": "Quelle est la démarche pour s'inscrire, et jusqu'à quand peut-on le faire ?", "follow_up_to": null}
+          ]
         }
       ]
     },
@@ -4683,6 +4743,21 @@
             {"topic": "Pistes pour l'article", "question": "Pour que ma présentation ne soit pas seulement un éloge, quelle limite ou difficulté de lecture pourrais-je aussi évoquer ?", "follow_up_to": null},
             {"topic": "Pistes pour l'article", "question": "À quel type de lecteur conseillerais-tu ce livre, et pour quelle raison ?", "follow_up_to": null}
           ]
+        },
+        {
+          "group": "friend-reading-for-literary-review",
+          "opening": "Salut ! Je cherche une idée de livre à présenter dans la revue de mon association.",
+          "closing": "Merci ! L'idée de comparer deux lectures du même livre à des âges différents me plaît beaucoup.",
+          "questions": [
+            {"topic": "Choix du livre", "question": "Parmi tes lectures récentes, quel livre me conseillerais-tu de présenter ?", "follow_up_to": null},
+            {"topic": "Choix du livre", "question": "Qu'est-ce qui t'a donné envie de le relire, justement ?", "follow_up_to": 1, "condition": "If they've reread a book but haven't said why."},
+            {"topic": "Contenu et impressions", "question": "Tu peux me dire de quoi ça parle sans me raconter la fin ?", "follow_up_to": null},
+            {"topic": "Contenu et impressions", "question": "Parmi ces rencontres, laquelle t'a le plus marqué, et pour quelle raison ?", "follow_up_to": 3, "condition": "If encounters are mentioned without saying which one stood out."},
+            {"topic": "Pistes pour l'article", "question": "Comment décrirais-tu le style : des phrases et un vocabulaire assez simples, ou une lecture plus exigeante ?", "follow_up_to": null},
+            {"topic": "Pistes pour l'article", "question": "Dans mon article, qu'est-ce que je pourrais mettre en avant pour donner envie de le lire sans résumer l'histoire ?", "follow_up_to": null},
+            {"topic": "Pistes pour l'article", "question": "Et toi, il y a quand même un passage qui t'a moins plu ou que tu as trouvé un peu long ?", "follow_up_to": null},
+            {"topic": "Pistes pour l'article", "question": "À quel type de lecteur conseillerais-tu ce livre, et pour quelle raison ?", "follow_up_to": null}
+          ]
         }
       ]
     },
@@ -4748,6 +4823,21 @@
             {"topic": "Lieu et prix", "question": "Combien avais-tu payé pour cette séance, et avais-tu bénéficié d'un tarif réduit ?", "follow_up_to": 6, "condition": "If they saw it at a paid screening."},
             {"topic": "Lieu et prix", "question": "Pour les lecteurs qui voudraient le voir maintenant, tu leur conseillerais de chercher une séance ou de le louer en ligne ?", "follow_up_to": null}
           ]
+        },
+        {
+          "group": "friend-films-for-association-review",
+          "opening": "Salut ! Je cherche un film à présenter dans la revue de mon association culturelle.",
+          "closing": "Merci ! Je vais essayer de le voir pour pouvoir parler du parcours de la danseuse dans mon article.",
+          "questions": [
+            {"topic": "Choix du film", "question": "Parmi les films que tu as aimés, lequel ferait un bon sujet pour mon article ?", "follow_up_to": null},
+            {"topic": "Choix du film", "question": "C'est plutôt un drame, une comédie ou un mélange des deux ?", "follow_up_to": null},
+            {"topic": "Histoire et avis", "question": "Quelle est l'histoire, sans dévoiler la fin ?", "follow_up_to": null},
+            {"topic": "Histoire et avis", "question": "Dans le parcours de cette danseuse, qu'est-ce qui t'a le plus touché ?", "follow_up_to": 3, "condition": "After the plot is outlined; adapt the reference to its actual subject."},
+            {"topic": "Histoire et avis", "question": "Quels acteurs t'ont marqué, et qu'as-tu pensé de leur façon de jouer ?", "follow_up_to": null},
+            {"topic": "Lieu et prix", "question": "Tu l'as vu où, au cinéma, à la télé ou sur une plateforme ?", "follow_up_to": null},
+            {"topic": "Lieu et prix", "question": "Ton billet t'a coûté combien, et c'était le tarif normal ou tu avais une réduction ?", "follow_up_to": 6, "condition": "If they saw it at a screening and haven't mentioned the price."},
+            {"topic": "Lieu et prix", "question": "Pour les lecteurs qui voudraient le voir maintenant, tu leur conseillerais de chercher une séance ou de le louer en ligne ?", "follow_up_to": null}
+          ]
         }
       ]
     },
@@ -4809,6 +4899,21 @@
             {"topic": "Lieu et moment", "question": "Quel lieu pourrait convenir à cette fête sans gêner les habitants qui n'y participent pas ?", "follow_up_to": null},
             {"topic": "Lieu et moment", "question": "Quel moment serait le plus pratique pour que les voisins puissent venir, même avec des enfants ?", "follow_up_to": null},
             {"topic": "Repas et animations", "question": "Quel type de repas serait le plus facile à prévoir sans laisser toute la préparation à une seule personne ?", "follow_up_to": null},
+            {"topic": "Repas et animations", "question": "Avec ce buffet partagé, quelles dépenses communes faudrait-il prévoir et comment les répartir ?", "follow_up_to": 5, "condition": "If a shared buffet is suggested without a common-cost arrangement."},
+            {"topic": "Repas et animations", "question": "Quelle musique conviendrait à des invités d'âges différents ?", "follow_up_to": null},
+            {"topic": "Repas et animations", "question": "Quelle animation aiderait les voisins à faire connaissance ?", "follow_up_to": null}
+          ]
+        },
+        {
+          "group": "neighbor-party-planning-advice",
+          "opening": "Bonjour ! J'aimerais organiser une fête entre voisins et profiter de vos conseils.",
+          "closing": "Merci pour vos idées ! Je vais me renseigner sur la salle avant de distribuer les invitations.",
+          "questions": [
+            {"topic": "Invités", "question": "Pour une première fête, vous inviteriez juste les voisins qu'on croise tous les jours ou aussi ceux qu'on ne connaît pas encore ?", "follow_up_to": null},
+            {"topic": "Invités", "question": "Et pour les inviter, vous passeriez les voir ou vous leur laisseriez un mot dans la boîte aux lettres ?", "follow_up_to": 1, "condition": "If they suggest a small group without saying how to invite them."},
+            {"topic": "Lieu et moment", "question": "Quel lieu pourrait convenir à cette fête sans gêner les habitants qui n'y participent pas ?", "follow_up_to": null},
+            {"topic": "Lieu et moment", "question": "Quel moment serait le plus pratique pour que les voisins puissent venir, même avec des enfants ?", "follow_up_to": null},
+            {"topic": "Repas et animations", "question": "Et pour le repas, vous verriez plutôt un buffet où chacun apporte un plat ou une commande chez un traiteur ?", "follow_up_to": null},
             {"topic": "Repas et animations", "question": "Avec ce buffet partagé, quelles dépenses communes faudrait-il prévoir et comment les répartir ?", "follow_up_to": 5, "condition": "If a shared buffet is suggested without a common-cost arrangement."},
             {"topic": "Repas et animations", "question": "Quelle musique conviendrait à des invités d'âges différents ?", "follow_up_to": null},
             {"topic": "Repas et animations", "question": "Quelle animation aiderait les voisins à faire connaissance ?", "follow_up_to": null}
@@ -4877,6 +4982,21 @@
             {"topic": "Parution et achat", "question": "À quelle fréquence paraît-elle, et quel jour recevez-vous les nouveaux numéros ?", "follow_up_to": null},
             {"topic": "Parution et achat", "question": "Quel est le prix d'un numéro papier, taxes comprises ?", "follow_up_to": null},
             {"topic": "Parution et achat", "question": "Si je la lis chaque semaine, un abonnement papier reviendrait-il moins cher que l'achat de chaque numéro ?", "follow_up_to": 7, "condition": "If the single-issue price is given but no subscription is mentioned."}
+          ]
+        },
+        {
+          "group": "canadian-press-newsagent-selection",
+          "opening": "Bonjour ! J'aimerais suivre l'actualité canadienne en français, mais je ne sais pas trop par quoi commencer.",
+          "closing": "Merci ! Je vais commencer par le portrait que vous m'avez conseillé.",
+          "questions": [
+            {"topic": "Publication et thèmes", "question": "Quels journaux ou magazines conseilleriez-vous pour découvrir l'actualité canadienne ?", "follow_up_to": null},
+            {"topic": "Publication et thèmes", "question": "Cette revue parle surtout de politique ou aussi de sujets du quotidien, comme la culture et la vie au Canada ?", "follow_up_to": 1, "condition": "If a current-affairs magazine is suggested; adapt to the publication you choose."},
+            {"topic": "Niveau de langue", "question": "Le français des articles est-il plutôt courant, ou faut-il déjà connaître beaucoup de vocabulaire politique et économique ?", "follow_up_to": null},
+            {"topic": "Niveau de langue", "question": "Pour commencer plus facilement, est-ce que la revue propose aussi des articles courts ?", "follow_up_to": 3, "condition": "If political vocabulary is described as specialized and short articles remain unspecified."},
+            {"topic": "Parution et prix", "question": "À quelle fréquence paraît-elle, et quel jour recevez-vous les nouveaux numéros ?", "follow_up_to": null},
+            {"topic": "Parution et prix", "question": "Quel est le prix d'un numéro papier, taxes comprises ?", "follow_up_to": null},
+            {"topic": "Parution et prix", "question": "Si je la lis chaque semaine, un abonnement papier reviendrait-il moins cher que l'achat de chaque numéro ?", "follow_up_to": 6, "condition": "If the price per issue is clear but a subscription hasn't been mentioned."},
+            {"topic": "Choix du numéro", "question": "Est-ce que je peux feuilleter ce numéro et lire un court article pour voir si les sujets et le niveau me conviennent ?", "follow_up_to": null}
           ]
         }
       ]
@@ -4956,6 +5076,21 @@
             {"topic": "Repas", "question": "Pour le repas, tu préférerais un buffet à partager ou un dîner servi à table ?", "follow_up_to": null},
             {"topic": "Repas", "question": "Pour ce buffet, de quoi pourrais-je m'occuper en tenant compte des éventuelles allergies ?", "follow_up_to": 5, "condition": "If a buffet is chosen without assigning your contribution or allergy precautions."},
             {"topic": "Ambiance et décoration", "question": "Quelle ambiance souhaiterais-tu : une soirée tranquille pour discuter ou quelque chose de plus animé avec de la danse ?", "follow_up_to": null},
+            {"topic": "Ambiance et décoration", "question": "Quelle décoration irait bien avec cette ambiance chaleureuse et détendue ?", "follow_up_to": 7, "condition": "If a warm, relaxed atmosphere is chosen without decoration preferences."}
+          ]
+        },
+        {
+          "group": "plan-friends-birthday-with-birthday-person",
+          "opening": "Salut ! Pour ton anniversaire, j'aimerais bien te donner un coup de main.",
+          "closing": "Merci ! Je viendrai un peu avant 19 h pour accueillir les invités.",
+          "questions": [
+            {"topic": "Cadre et budget", "question": "Quand aimerais-tu organiser la fête ?", "follow_up_to": null},
+            {"topic": "Cadre et budget", "question": "Tu préférerais faire ça chez toi ou tu pensais louer une salle ?", "follow_up_to": null},
+            {"topic": "Cadre et budget", "question": "Qui voudrais-tu inviter, et combien serions-nous environ ?", "follow_up_to": 2, "condition": "If the venue depends on how many guests are coming."},
+            {"topic": "Cadre et budget", "question": "Tu pensais mettre combien dans la fête, et tu veux qu'on partage les frais ?", "follow_up_to": null},
+            {"topic": "Repas et coup de main", "question": "Tu as déjà une idée pour le repas, un buffet à partager ou plutôt un dîner à table ?", "follow_up_to": null},
+            {"topic": "Repas et coup de main", "question": "Tu préfères que je t'aide à préparer le buffet ou que je m'occupe d'accueillir les invités ?", "follow_up_to": 5, "condition": "If they choose a buffet but haven't said what you could do."},
+            {"topic": "Ambiance et décoration", "question": "Tu imagines plutôt une soirée tranquille pour discuter ou tu aimerais aussi qu'on danse ?", "follow_up_to": null},
             {"topic": "Ambiance et décoration", "question": "Quelle décoration irait bien avec cette ambiance chaleureuse et détendue ?", "follow_up_to": 7, "condition": "If a warm, relaxed atmosphere is chosen without decoration preferences."}
           ]
         }
@@ -5038,6 +5173,21 @@
             {"topic": "Durée et séances", "question": "Dans quel cinéma l'as-tu vu, et s'agissait-il d'une séance ordinaire ou d'une soirée spéciale ?", "follow_up_to": null},
             {"topic": "Durée et séances", "question": "Tu as vu si ce cinéma proposait d'autres séances cette semaine, et à quelles heures ?", "follow_up_to": 7, "condition": "If the cinema is named but no upcoming screening has been mentioned."}
           ]
+        },
+        {
+          "group": "acquaintance-recent-cinema-film",
+          "opening": "Salut ! J'hésite à aller voir le même film que toi, alors j'aimerais bien avoir ton avis.",
+          "closing": "Merci ! Je vais regarder si je peux y aller samedi soir.",
+          "questions": [
+            {"topic": "Titre et genre", "question": "Quel film as-tu vu, et qui l'a réalisé ?", "follow_up_to": null},
+            {"topic": "Titre et genre", "question": "C'est plutôt une comédie légère ou un film plus sérieux ?", "follow_up_to": null},
+            {"topic": "Histoire, acteurs et avis", "question": "Tu peux me dire de quoi ça parle sans me raconter la fin ?", "follow_up_to": null},
+            {"topic": "Histoire, acteurs et avis", "question": "Qu'est-ce qui t'a plu ou moins plu dans la façon de raconter cette histoire ?", "follow_up_to": 3, "condition": "If the plot is outlined without their opinion of how it is told."},
+            {"topic": "Histoire, acteurs et avis", "question": "Quels sont les acteurs principaux, et quels personnages jouent-ils ?", "follow_up_to": null},
+            {"topic": "Durée et séances", "question": "Combien de temps dure le film ?", "follow_up_to": null},
+            {"topic": "Durée et séances", "question": "Et tu l'as vu dans quel cinéma, ce film ?", "follow_up_to": null},
+            {"topic": "Durée et séances", "question": "Tu as vu si ce cinéma proposait d'autres séances cette semaine, et à quelles heures ?", "follow_up_to": 7, "condition": "If the cinema is named but no upcoming screening has been mentioned."}
+          ]
         }
       ]
     },
@@ -5102,6 +5252,21 @@
             {"topic": "Animations", "question": "Quelles animations proposez-vous, par exemple des rencontres avec des auteurs, des ateliers ou un club de lecture ?", "follow_up_to": null},
             {"topic": "Animations", "question": "Ces animations sont-elles gratuites pour les membres de la bibliothèque ?", "follow_up_to": null},
             {"topic": "Animations", "question": "Pour les rencontres avec les auteurs, faut-il réserver sa place, et peut-on le faire en ligne ou à l'accueil ?", "follow_up_to": 6, "condition": "If author events are offered; adapt to the activity that interests you."}
+          ]
+        },
+        {
+          "group": "neighborhood-library-membership",
+          "opening": "Bonjour ! J'aimerais faire ma carte de bibliothèque et en savoir un peu plus sur vos activités.",
+          "closing": "Merci ! Je vais réunir les justificatifs et regarder s'il reste des places pour jeudi.",
+          "questions": [
+            {"topic": "Inscription et horaires", "question": "Est-ce que je peux m'inscrire ici, et quels justificatifs faut-il vous présenter ?", "follow_up_to": null},
+            {"topic": "Inscription et horaires", "question": "L'inscription est-elle gratuite pour les habitants de la ville, et quel tarif s'applique si l'on habite ailleurs ?", "follow_up_to": null},
+            {"topic": "Inscription et horaires", "question": "Quels sont vos horaires, notamment en fin de journée et le samedi ?", "follow_up_to": null},
+            {"topic": "Documents et prêts", "question": "Une fois que j'ai la carte, qu'est-ce que je peux emprunter en dehors des livres papier ?", "follow_up_to": null},
+            {"topic": "Documents et prêts", "question": "Combien de livres peut-on emprunter à la fois, et pour combien de temps ?", "follow_up_to": null},
+            {"topic": "Animations", "question": "Quelles animations proposez-vous, par exemple des rencontres avec des auteurs, des ateliers ou un club de lecture ?", "follow_up_to": null},
+            {"topic": "Animations", "question": "Ces animations sont-elles gratuites pour les membres de la bibliothèque ?", "follow_up_to": null},
+            {"topic": "Animations", "question": "Et la rencontre avec l'autrice, c'est quand et est-ce qu'il faut réserver sa place ?", "follow_up_to": 6, "condition": "If an author visit is announced without the date or booking details."}
           ]
         }
       ]
@@ -5183,6 +5348,21 @@
             {"topic": "Durée, rythme et séance", "question": "Est-ce que le rythme est plutôt rapide ou posé ?", "follow_up_to": null},
             {"topic": "Durée, rythme et séance", "question": "Avec mon billet déjà acheté, que faut-il vérifier avant de choisir une séance, notamment pour la validité ou les séances exclues ?", "follow_up_to": null}
           ]
+        },
+        {
+          "group": "friend-choose-film-ticket-already-held",
+          "opening": "Salut ! J'ai déjà un billet de cinéma, mais j'hésite encore sur le film à choisir.",
+          "closing": "Merci ! Je vais vérifier mon billet et regarder les séances du « Grand Bain ».",
+          "questions": [
+            {"topic": "Choix et genre", "question": "Parmi les films à l'affiche, lequel tu me conseillerais pour me changer les idées ?", "follow_up_to": null},
+            {"topic": "Choix et genre", "question": "C'est le genre de film qui fait rire du début à la fin ou il y a aussi des moments plus émouvants ?", "follow_up_to": null},
+            {"topic": "Histoire et acteurs", "question": "De quoi parle l'histoire, sans dévoiler la fin ?", "follow_up_to": null},
+            {"topic": "Histoire et acteurs", "question": "La natation synchronisée, c'est vraiment le sujet du film ou c'est surtout une façon de raconter l'histoire du groupe ?", "follow_up_to": 3, "condition": "If a sport is central but its role in the story is unclear."},
+            {"topic": "Histoire et acteurs", "question": "Quels acteurs retrouve-t-on, et lequel t'a le plus convaincu ?", "follow_up_to": null},
+            {"topic": "Durée, rythme et séance", "question": "Combien de temps dure le film ?", "follow_up_to": null},
+            {"topic": "Durée, rythme et séance", "question": "Et sur ces deux heures, tu as trouvé qu'il y avait des longueurs ou tu n'as pas vu le temps passer ?", "follow_up_to": 6, "condition": "If the running time sounds long and they haven't discussed the pace."},
+            {"topic": "Durée, rythme et séance", "question": "Tu sais si je peux utiliser mon billet pour n'importe quelle séance ou s'il y a des restrictions, le week-end par exemple ?", "follow_up_to": null}
+          ]
         }
       ]
     },
@@ -5248,6 +5428,21 @@
             {"topic": "Budget et délai", "question": "Pour quelle date dois-je avoir trouvé le cadeau ?", "follow_up_to": null},
             {"topic": "Budget et délai", "question": "Alors, pour 40 $ maximum, quelle sortie liée à la lecture tu me conseillerais ?", "follow_up_to": 6, "condition": "If the budget is clear and a reading-related outing would suit her."}
           ]
+        },
+        {
+          "group": "friend-sister-birthday-gift",
+          "opening": "Salut ! J'aimerais trouver un cadeau qui plairait vraiment à ta sœur pour son anniversaire.",
+          "closing": "Merci, la balade littéraire, c'est une bonne idée ! Je vais voir comment lui offrir le bon.",
+          "questions": [
+            {"topic": "Goûts et activités", "question": "Qu'est-ce qu'elle aime faire pendant son temps libre, à la maison comme en sortie ?", "follow_up_to": null},
+            {"topic": "Goûts et activités", "question": "Quel genre de livres lui plaît le plus : des romans policiers, des récits de voyage ou des essais, par exemple ?", "follow_up_to": 1, "condition": "If reading is mentioned without preferred genres; adapt to the actual hobby."},
+            {"topic": "Personnalité et type de cadeau", "question": "Et quand elle sort, elle aime bien rencontrer de nouvelles personnes ou elle est plutôt réservée ?", "follow_up_to": null},
+            {"topic": "Personnalité et type de cadeau", "question": "Tu crois qu'un bon livre lui ferait plaisir ou qu'elle préférerait une sortie ?", "follow_up_to": null},
+            {"topic": "Personnalité et type de cadeau", "question": "Tu sais si on lui a déjà offert une activité, comme un atelier ou une sortie ?", "follow_up_to": 4, "condition": "If she prefers an experience and previous gifts have not been mentioned."},
+            {"topic": "Budget et délai", "question": "Quel budget te semblerait raisonnable pour ce cadeau ?", "follow_up_to": null},
+            {"topic": "Budget et délai", "question": "Elle se libère facilement le week-end ou il vaut mieux lui laisser le choix de la date ?", "follow_up_to": null},
+            {"topic": "Budget et délai", "question": "Alors, pour 40 $ maximum, quelle sortie liée à la lecture tu me conseillerais ?", "follow_up_to": 6, "condition": "If the budget is clear and a reading-related outing would suit her."}
+          ]
         }
       ]
     },
@@ -5295,6 +5490,21 @@
             {"topic": "Matériel", "question": "De quel équipement aurez-vous besoin dans ma cuisine : un four, des plaques ou du matériel particulier ?", "follow_up_to": null},
             {"topic": "Matériel", "question": "Faut-il aussi que je fournisse la vaisselle pour le service ?", "follow_up_to": null},
             {"topic": "Tarifs et réservation", "question": "Comment vos tarifs varient-ils selon le menu, et quelles prestations sont comprises ?", "follow_up_to": null},
+            {"topic": "Tarifs et réservation", "question": "Est-ce que ce prix inclut aussi le nettoyage après le repas ?", "follow_up_to": 6, "condition": "After rates are given, unless cleaning is already included."},
+            {"topic": "Tarifs et réservation", "question": "Combien de temps à l'avance faut-il réserver, et demandez-vous un acompte ?", "follow_up_to": null}
+          ]
+        },
+        {
+          "group": "home-chef-family-meal",
+          "opening": "Bonjour ! Je voudrais faire appel à un chef à domicile pour un repas de famille.",
+          "closing": "Merci beaucoup, c'est très clair ! J'en parle à ma famille et je vous recontacte rapidement pour fixer la date.",
+          "questions": [
+            {"topic": "Menus", "question": "Quels menus proposez-vous, et s'agit-il de formules fixes ou de menus personnalisables ?", "follow_up_to": null},
+            {"topic": "Menus", "question": "Que comprend la formule méditerranéenne, par exemple ?", "follow_up_to": 1, "condition": "If several menus are offered; name the one that tempts you."},
+            {"topic": "Menus", "question": "Si certains invités avaient des allergies, dans quelles conditions pourriez-vous adapter les plats ?", "follow_up_to": null},
+            {"topic": "Matériel", "question": "De quel équipement aurez-vous besoin dans ma cuisine : un four, des plaques ou du matériel particulier ?", "follow_up_to": null},
+            {"topic": "Matériel", "question": "Faut-il aussi que je fournisse la vaisselle pour le service ?", "follow_up_to": null},
+            {"topic": "Tarifs et réservation", "question": "Combien coûte chaque menu par personne, et est-ce que les courses et le service sont compris ?", "follow_up_to": null},
             {"topic": "Tarifs et réservation", "question": "Est-ce que ce prix inclut aussi le nettoyage après le repas ?", "follow_up_to": 6, "condition": "After rates are given, unless cleaning is already included."},
             {"topic": "Tarifs et réservation", "question": "Combien de temps à l'avance faut-il réserver, et demandez-vous un acompte ?", "follow_up_to": null}
           ]
@@ -5378,6 +5588,21 @@
             {"topic": "Organisation en groupe", "question": "Et pour le gâteau, vous savez si on peut apporter le nôtre ?", "follow_up_to": null},
             {"topic": "Organisation en groupe", "question": "Combien de temps à l'avance faudrait-il réserver pour un groupe ?", "follow_up_to": null}
           ]
+        },
+        {
+          "group": "local-acquaintance-birthday-restaurant-choice",
+          "opening": "Bonjour ! J'hésite sur le choix du restaurant et j'aimerais bien avoir votre avis.",
+          "closing": "Merci beaucoup ! Je vais appeler chez Lina pour voir si la grande table est libre.",
+          "questions": [
+            {"topic": "Cuisine et ambiance", "question": "Pour fêter mon anniversaire, quelles adresses me conseilleriez-vous dans le coin, et quelle cuisine y propose-t-on ?", "follow_up_to": null},
+            {"topic": "Cuisine et ambiance", "question": "Si certains de mes invités ne mangent pas de viande, lequel conviendrait le mieux ?", "follow_up_to": 1, "condition": "If several restaurants are named and you need meat-free options."},
+            {"topic": "Cuisine et ambiance", "question": "Ces restaurants sont-ils plutôt calmes pour discuter, ou animés avec de la musique ?", "follow_up_to": null},
+            {"topic": "Budget et accueil des groupes", "question": "Pour un repas sans boisson, combien faudrait-il prévoir par personne dans chacun de ces restaurants, taxes et pourboire compris ?", "follow_up_to": null},
+            {"topic": "Budget et accueil des groupes", "question": "Et pour une douzaine de personnes, vous avez déjà essayé une formule de groupe qui reviendrait moins cher ?", "follow_up_to": 4, "condition": "If individual prices are given without group-menu options."},
+            {"topic": "Budget et accueil des groupes", "question": "Chez Lina, vous étiez tous à la même table ou on vous avait séparés ?", "follow_up_to": 5, "condition": "If they've tried a group menu, ask how the group was seated."},
+            {"topic": "Gâteau et réservation", "question": "Et pour le gâteau, vous savez si on peut apporter le nôtre ?", "follow_up_to": null},
+            {"topic": "Gâteau et réservation", "question": "Combien de temps à l'avance faudrait-il réserver pour un groupe ?", "follow_up_to": null}
+          ]
         }
       ]
     },
@@ -5453,6 +5678,21 @@
             {"topic": "Contenu", "question": "Les pâtes fraîches, c'est difficile à réussir quand on débute ?", "follow_up_to": 1, "condition": "If a specific dish is named; substitute that dish."},
             {"topic": "Lieu, horaires et matériel", "question": "Où se déroule cet atelier, dans un restaurant ou une école de cuisine ?", "follow_up_to": null},
             {"topic": "Lieu, horaires et matériel", "question": "Tu sais si les ateliers sont proposés en soirée ou aussi le week-end, et à quels horaires ?", "follow_up_to": null},
+            {"topic": "Lieu, horaires et matériel", "question": "Pour suivre l'atelier, tu as dû apporter des ustensiles ou tout était sur place ?", "follow_up_to": null},
+            {"topic": "Coût et réservation", "question": "Tu as payé combien, et les ingrédients étaient-ils compris ?", "follow_up_to": null},
+            {"topic": "Coût et réservation", "question": "Tu avais réservé combien de temps à l'avance, et les places partaient vite ?", "follow_up_to": null},
+            {"topic": "Coût et réservation", "question": "Une fois que j'ai repéré une date qui me convient, je m'inscris comment ?", "follow_up_to": null}
+          ]
+        },
+        {
+          "group": "friend-cooking-workshop-experience",
+          "opening": "Salut ! Ton atelier de cuisine m'a donné envie d'en faire un, moi aussi.",
+          "closing": "Merci ! Je vais regarder s'il reste de la place un samedi.",
+          "questions": [
+            {"topic": "Contenu", "question": "Qu'est-ce que tu as appris à préparer, plutôt un repas complet ou quelques recettes autour d'un thème ?", "follow_up_to": null},
+            {"topic": "Contenu", "question": "Les pâtes fraîches, c'est difficile à réussir quand on débute ?", "follow_up_to": 1, "condition": "If a dish is named without saying how difficult it was."},
+            {"topic": "Lieu, horaires et matériel", "question": "Tu l'as fait où, cet atelier, dans un restaurant ou dans une école de cuisine ?", "follow_up_to": null},
+            {"topic": "Lieu, horaires et matériel", "question": "Tu avais le choix entre plusieurs horaires, en soirée ou le week-end, par exemple ?", "follow_up_to": null},
             {"topic": "Lieu, horaires et matériel", "question": "Pour suivre l'atelier, tu as dû apporter des ustensiles ou tout était sur place ?", "follow_up_to": null},
             {"topic": "Coût et réservation", "question": "Tu as payé combien, et les ingrédients étaient-ils compris ?", "follow_up_to": null},
             {"topic": "Coût et réservation", "question": "Tu avais réservé combien de temps à l'avance, et les places partaient vite ?", "follow_up_to": null},
@@ -5538,6 +5778,21 @@
             {"topic": "Plateforme", "question": "Est-ce qu'on peut la regarder en version française avec des sous-titres français, ou les options sont limitées ?", "follow_up_to": null},
             {"topic": "Plateforme", "question": "Ta formule coûte combien par mois, et est-ce qu'il y a des publicités pendant les épisodes ?", "follow_up_to": 6, "condition": "If a subscription platform is named without explaining its prices."}
           ]
+        },
+        {
+          "group": "friend-choose-television-series",
+          "opening": "Salut ! J'ai envie de commencer une nouvelle série et j'ai besoin de tes conseils.",
+          "closing": "Merci ! Je vais voir si je peux regarder le premier épisode pour me faire une idée.",
+          "questions": [
+            {"topic": "Genre et histoire", "question": "Pour une série avec du suspense, mais pas trop sombre, tu me conseillerais quoi ?", "follow_up_to": null},
+            {"topic": "Genre et histoire", "question": "Tu peux me raconter le début de l'histoire sans me dévoiler la suite ?", "follow_up_to": null},
+            {"topic": "Genre et histoire", "question": "Qui joue le personnage principal, et qu'est-ce que tu penses de son interprétation ?", "follow_up_to": null},
+            {"topic": "Format des épisodes", "question": "L'histoire se suit d'un épisode à l'autre ou chaque épisode est indépendant ?", "follow_up_to": null},
+            {"topic": "Format des épisodes", "question": "Tu as une idée du nombre d'épisodes et de leur durée ?", "follow_up_to": null},
+            {"topic": "Plateforme", "question": "Tu l'as regardée sur quelle chaîne ou quelle plateforme, et tu as dû payer un supplément ?", "follow_up_to": null},
+            {"topic": "Plateforme", "question": "Ta formule coûte combien par mois, et est-ce qu'il y a des publicités pendant les épisodes ?", "follow_up_to": 6, "condition": "If a subscription platform is named without explaining its prices."},
+            {"topic": "Plateforme", "question": "Tu as pu la regarder en français avec les sous-titres dans la même langue ?", "follow_up_to": null}
+          ]
         }
       ]
     },
@@ -5603,6 +5858,21 @@
             {"topic": "Rythme de publication", "question": "Quel rythme de publication serait réaliste tout en restant assez régulier pour fidéliser les lecteurs ?", "follow_up_to": null},
             {"topic": "Rythme de publication", "question": "En voyage, comment trouver le temps d'écrire un article par semaine sans renoncer aux visites et aux rencontres ?", "follow_up_to": 7, "condition": "If weekly publication is suggested without explaining how to manage it while travelling."}
           ]
+        },
+        {
+          "group": "experienced-blogger-start-travel-blog",
+          "opening": "Bonjour ! J'aimerais lancer mon propre blog de voyage. Votre expérience m'intéresse beaucoup.",
+          "closing": "Merci, ça m'aide à y voir plus clair. Je vais préparer mes rubriques et mon premier article.",
+          "questions": [
+            {"topic": "Lancement", "question": "Quand vous avez lancé votre blog de voyage, par quoi avez-vous commencé ?", "follow_up_to": null},
+            {"topic": "Lancement", "question": "Au lancement, quelles dépenses avez-vous dû prévoir, par exemple pour le nom de domaine ou l'hébergement ?", "follow_up_to": null},
+            {"topic": "Rubriques et contenus", "question": "Quelles rubriques me conseilleriez-vous pour organiser mes récits et mes conseils de voyage ?", "follow_up_to": null},
+            {"topic": "Rubriques et contenus", "question": "Dans la rubrique budget, donnez-vous une somme globale ou le détail des dépenses, par exemple le logement et les repas ?", "follow_up_to": 3, "condition": "If a budget section is suggested; adapt to a section named."},
+            {"topic": "Rubriques et contenus", "question": "Pour montrer ce que je découvre sur place, dans quel cas vaut-il mieux faire une courte vidéo plutôt qu'un récit avec des photos ?", "follow_up_to": null},
+            {"topic": "Rythme de publication", "question": "Le premier article, vous le publieriez avant de partir ou sur place, et qu'est-ce que vous y présenteriez ?", "follow_up_to": null},
+            {"topic": "Rythme de publication", "question": "Quel rythme de publication serait réaliste tout en restant assez régulier pour fidéliser les lecteurs ?", "follow_up_to": null},
+            {"topic": "Rythme de publication", "question": "Pour tenir ce rythme d'un article par semaine, vous écrivez sur place ou vous prenez des notes pour rédiger au retour ?", "follow_up_to": 7, "condition": "If they post weekly but haven't said when they write."}
+          ]
         }
       ]
     },
@@ -5667,6 +5937,21 @@
             {"topic": "Repas", "question": "Pour ce buffet et le gâteau, quel budget par personne faudrait-il prévoir, taxes et livraison comprises ?", "follow_up_to": 5, "condition": "If a catered buffet and cake are suggested without a combined budget."},
             {"topic": "Préserver la surprise", "question": "Qu'est-ce que je pourrais faire pour éloigner ma moitié pendant les préparatifs ?", "follow_up_to": null},
             {"topic": "Préserver la surprise", "question": "Comment envoyer les invitations et coordonner l'arrivée des invités sans gâcher la surprise ?", "follow_up_to": null}
+          ]
+        },
+        {
+          "group": "newcomer-neighbor-partner-surprise-birthday",
+          "opening": "Bonjour ! Je prépare une fête surprise pour l'anniversaire de ma moitié. Comme je viens d'arriver, vos conseils me seraient bien utiles.",
+          "closing": "Merci beaucoup ! Je vais voir le concierge pour la salle et je vous tiens au courant.",
+          "questions": [
+            {"topic": "Lieu et invités", "question": "À votre avis, où est-ce que je pourrais organiser la fête : dans un restaurant ou une salle à louer ?", "follow_up_to": null},
+            {"topic": "Lieu et invités", "question": "La salle se réserve-t-elle auprès du concierge ou en ligne, et quel délai faut-il prévoir ?", "follow_up_to": 1, "condition": "If a room is suggested and booking arrangements remain unknown."},
+            {"topic": "Lieu et invités", "question": "Et vous, pour cette salle, vous aviez dû laisser une caution ou vous occuper du ménage après la fête ?", "follow_up_to": 2, "condition": "If they've booked the room but haven't mentioned a deposit or cleaning."},
+            {"topic": "Lieu et invités", "question": "Comment envoyer les invitations et coordonner l'arrivée des invités sans gâcher la surprise ?", "follow_up_to": null},
+            {"topic": "Repas", "question": "Pour le repas, quelle formule serait simple à préparer discrètement : un traiteur ou des plats faits maison ?", "follow_up_to": null},
+            {"topic": "Repas", "question": "Pour ce buffet et le gâteau, quel budget par personne faudrait-il prévoir, taxes et livraison comprises ?", "follow_up_to": 5, "condition": "If a catered buffet and cake are suggested without a combined budget."},
+            {"topic": "Préserver la surprise", "question": "Pendant que je prépare la salle, vous auriez une idée pour occuper ma moitié une petite heure sans éveiller ses soupçons ?", "follow_up_to": null},
+            {"topic": "Préserver la surprise", "question": "Et comment est-ce que je vous préviens discrètement quand tout le monde est là et que vous pouvez venir ?", "follow_up_to": 7, "condition": "If they offer to bring your partner but haven't arranged a signal."}
           ]
         }
       ]
@@ -5740,6 +6025,21 @@
           "closing": "Merci pour toutes ces informations ! Je vais contacter le responsable pour réserver une soirée d'essai.",
           "questions": [
             {"topic": "Lieu et horaires", "question": "Dans quel lieu le club se réunit-il, et dispose-t-il d'un espace réservé ?", "follow_up_to": null},
+            {"topic": "Lieu et horaires", "question": "À quelle fréquence vous retrouvez-vous, et à quelle heure ?", "follow_up_to": null},
+            {"topic": "Lieu et horaires", "question": "Et si je ne pouvais pas venir chaque semaine, pourrais-je participer de temps en temps ?", "follow_up_to": 2, "condition": "If weekly meetings are mentioned without explaining attendance requirements."},
+            {"topic": "Ambiance et jeux", "question": "Quelle est l'ambiance pendant les soirées, et comment les nouveaux sont-ils accueillis ?", "follow_up_to": null},
+            {"topic": "Ambiance et jeux", "question": "À quels jeux jouez-vous le plus souvent : plutôt des jeux de stratégie ou des jeux d'ambiance aux parties courtes ?", "follow_up_to": null},
+            {"topic": "Prix", "question": "Côté budget, on paie à chaque soirée ou il y a une cotisation annuelle ?", "follow_up_to": null},
+            {"topic": "Prix", "question": "Est-ce que je pourrais faire un essai avant de payer la cotisation, et à quelles conditions ?", "follow_up_to": 6, "condition": "If a membership fee is given without explaining trial options."},
+            {"topic": "Inscription", "question": "Pour une première soirée, faut-il écrire au responsable ou peut-on simplement se présenter au club ?", "follow_up_to": null}
+          ]
+        },
+        {
+          "group": "colleague-board-game-club",
+          "opening": "Bonjour ! Vous m'avez parlé de votre club de jeux de société, et l'idée me tente beaucoup.",
+          "closing": "Merci ! Je vais voir avec le responsable si je peux venir faire un essai jeudi.",
+          "questions": [
+            {"topic": "Lieu et horaires", "question": "Vous jouez où, dans un café ou dans une salle réservée au club ?", "follow_up_to": null},
             {"topic": "Lieu et horaires", "question": "À quelle fréquence vous retrouvez-vous, et à quelle heure ?", "follow_up_to": null},
             {"topic": "Lieu et horaires", "question": "Et si je ne pouvais pas venir chaque semaine, pourrais-je participer de temps en temps ?", "follow_up_to": 2, "condition": "If weekly meetings are mentioned without explaining attendance requirements."},
             {"topic": "Ambiance et jeux", "question": "Quelle est l'ambiance pendant les soirées, et comment les nouveaux sont-ils accueillis ?", "follow_up_to": null},
@@ -5828,6 +6128,21 @@
             {"topic": "Coût et inscription", "question": "Combien coûte l'inscription pour la saison, et qu'est-ce qui est compris dans ce montant ?", "follow_up_to": null},
             {"topic": "Coût et inscription", "question": "Quelles démarches faut-il faire pour rejoindre le groupe cette saison : remplir un formulaire ou venir à une séance d'accueil ?", "follow_up_to": null}
           ]
+        },
+        {
+          "group": "neighbor-gardening-activity-organizer",
+          "opening": "Bonjour ! J'aimerais bien participer aux activités de jardinage que vous organisez dans le quartier.",
+          "closing": "Merci beaucoup ! Je vais remplir le formulaire et préparer mes gants pour samedi.",
+          "questions": [
+            {"topic": "Le potager et les activités", "question": "Quelles activités de jardinage proposez-vous selon les saisons ?", "follow_up_to": null},
+            {"topic": "Le potager et les activités", "question": "Comment les récoltes de ce potager sont-elles partagées ?", "follow_up_to": 1, "condition": "If a shared vegetable garden is described without explaining how harvests are shared."},
+            {"topic": "Le potager et les activités", "question": "Et si je n'ai jamais jardiné, comment vous aidez les débutants à se lancer ?", "follow_up_to": null},
+            {"topic": "Le potager et les activités", "question": "Il se trouve où exactement, ce potager, et par où est-ce qu'on y entre ?", "follow_up_to": 1, "condition": "If a vegetable garden is mentioned without directions."},
+            {"topic": "Horaires et participation", "question": "Quels jours et à quels horaires le groupe se réunit-il selon la saison ?", "follow_up_to": null},
+            {"topic": "Horaires et participation", "question": "Et si je ne suis disponible que le samedi, est-ce que ça vous convient quand même ?", "follow_up_to": 5, "condition": "If Saturdays and another regular time are offered for the group."},
+            {"topic": "Coût et inscription", "question": "Pour la saison, ça coûte combien, et est-ce que les outils et les semences sont fournis ?", "follow_up_to": null},
+            {"topic": "Coût et inscription", "question": "Quelles démarches faut-il faire pour rejoindre le groupe cette saison : remplir un formulaire ou venir à une séance d'accueil ?", "follow_up_to": null}
+          ]
         }
       ]
     },
@@ -5908,6 +6223,21 @@
             {"topic": "Conditions", "question": "En cas de retard, faut-il payer une amende, ou la carte est-elle bloquée jusqu'au retour des documents ?", "follow_up_to": null},
             {"topic": "Conditions", "question": "Et si je perds un document ou qu'il est abîmé, qu'est-ce que je devrai payer ?", "follow_up_to": null}
           ]
+        },
+        {
+          "group": "municipal-library-document-borrowing",
+          "opening": "Bonjour ! J'aimerais savoir comment faire pour emprunter des documents à la bibliothèque.",
+          "closing": "Merci ! Je vais préparer les justificatifs pour pouvoir faire ma carte.",
+          "questions": [
+            {"topic": "Inscription", "question": "Faut-il une carte pour emprunter des documents et, si oui, quels justificatifs dois-je fournir pour l'obtenir ?", "follow_up_to": null},
+            {"topic": "Inscription", "question": "La carte est-elle gratuite pour les résidents de la ville, et quel est le tarif pour les autres ?", "follow_up_to": null},
+            {"topic": "Prêt", "question": "Quels types de documents peut-on emprunter avec la carte municipale ?", "follow_up_to": null},
+            {"topic": "Prêt", "question": "Combien de documents peut-on prendre à la fois, tous types confondus, et y a-t-il une limite particulière pour les DVD ?", "follow_up_to": 3, "condition": "If DVDs are available but borrowing limits haven't been given."},
+            {"topic": "Prêt", "question": "Quelle est la durée du prêt selon le type de document : livre, revue ou DVD, par exemple ?", "follow_up_to": null},
+            {"topic": "Prêt", "question": "Et si je n'ai pas fini mon livre au bout des trois semaines, comment est-ce que je peux prolonger le prêt et à quelles conditions ?", "follow_up_to": 5, "condition": "If a loan period is given without explaining renewals."},
+            {"topic": "Conditions", "question": "En cas de retard, faut-il payer une amende, ou la carte est-elle bloquée jusqu'au retour des documents ?", "follow_up_to": null},
+            {"topic": "Conditions", "question": "Et si je perds un document ou qu'il est abîmé, qu'est-ce que je devrai payer ?", "follow_up_to": null}
+          ]
         }
       ]
     },
@@ -5970,6 +6300,21 @@
             {"topic": "Type de spectacle", "question": "Combien de temps durait la représentation, et y avait-il un entracte ?", "follow_up_to": null},
             {"topic": "Lieu et prix", "question": "Tu l'as vu où à Seattle, dans une salle ou sous un chapiteau ?", "follow_up_to": null},
             {"topic": "Lieu et prix", "question": "Dans quelle fourchette de prix se situaient les billets selon les places, et combien avais-tu payé pour la tienne ?", "follow_up_to": null},
+            {"topic": "Lieu et prix", "question": "Tu avais remarqué des tarifs réduits ou des promotions pour les familles et les groupes ?", "follow_up_to": 6, "condition": "After ticket prices are given, if they seem expensive for readers."},
+            {"topic": "Angle de l'article", "question": "Pour faire sentir l'ambiance aux lecteurs, quel détail du spectacle je devrais raconter dans mon article ?", "follow_up_to": null}
+          ]
+        },
+        {
+          "group": "friend-shows-for-association-article",
+          "opening": "Salut ! Je cherche une idée de spectacle à présenter dans le bulletin de mon association culturelle.",
+          "closing": "Merci ! Je crois que je vais commencer mon article par ce numéro de funambule.",
+          "questions": [
+            {"topic": "Type de spectacle", "question": "Quel spectacle t'a vraiment plu dernièrement, une pièce, un concert ou autre chose ?", "follow_up_to": null},
+            {"topic": "Type de spectacle", "question": "Parmi les acrobaties, la mise en scène et la musique, qu'est-ce qui t'a le plus impressionné, et pourquoi ?", "follow_up_to": 1, "condition": "If contemporary circus is mentioned without explaining what stood out."},
+            {"topic": "Type de spectacle", "question": "Si des parents lisent mon article, tu leur dirais que le spectacle convient aussi aux petits ?", "follow_up_to": null},
+            {"topic": "Type de spectacle", "question": "Combien de temps durait la représentation, et y avait-il un entracte ?", "follow_up_to": null},
+            {"topic": "Lieu et prix", "question": "Tu l'as vu où à Seattle, dans une salle ou sous un chapiteau ?", "follow_up_to": null},
+            {"topic": "Lieu et prix", "question": "Et toi, tu as payé combien ta place, et les prix variaient beaucoup selon l'endroit où on était assis ?", "follow_up_to": null},
             {"topic": "Lieu et prix", "question": "Tu avais remarqué des tarifs réduits ou des promotions pour les familles et les groupes ?", "follow_up_to": 6, "condition": "After ticket prices are given, if they seem expensive for readers."},
             {"topic": "Angle de l'article", "question": "Pour faire sentir l'ambiance aux lecteurs, quel détail du spectacle je devrais raconter dans mon article ?", "follow_up_to": null}
           ]
@@ -6053,6 +6398,21 @@
             {"topic": "Prix", "question": "Quelle participation est demandée aux invités, et qu'est-ce qui est compris dans ce montant ?", "follow_up_to": null},
             {"topic": "Prix", "question": "Si je viens, comment est-ce que je peux te payer et jusqu'à quand ?", "follow_up_to": 7, "condition": "If a contribution is requested, unless payment arrangements are explained."}
           ]
+        },
+        {
+          "group": "friend-birthday-party-on-boat",
+          "opening": "Salut ! J'adore l'idée de fêter ton anniversaire sur un bateau !",
+          "closing": "Merci pour toutes ces infos ! Je vais vérifier que je suis libre avant de te confirmer ma venue.",
+          "questions": [
+            {"topic": "Date et départ", "question": "Tu as choisi quelle date pour la fête sur le bateau ?", "follow_up_to": null},
+            {"topic": "Date et départ", "question": "D'où et à quelle heure le bateau partira-t-il ?", "follow_up_to": null},
+            {"topic": "Date et départ", "question": "À quelle heure au plus tard faut-il être sur le quai pour embarquer ?", "follow_up_to": 2, "condition": "If the departure time is given but the boarding cutoff is unclear."},
+            {"topic": "Date et départ", "question": "Et le retour, c'est prévu pour quelle heure et à quel quai ?", "follow_up_to": null},
+            {"topic": "Invités et tenue", "question": "Tu as invité beaucoup de monde ou c'est plutôt une petite fête entre amis proches ?", "follow_up_to": null},
+            {"topic": "Invités et tenue", "question": "Pour être à l'aise sur le bateau, tu me conseilles quoi comme chaussures et comme veste pour le soir ?", "follow_up_to": null},
+            {"topic": "Prix", "question": "Si tu demandes une participation, ça revient à combien par personne et qu'est-ce que ça comprend ?", "follow_up_to": null},
+            {"topic": "Prix", "question": "Si je viens, comment est-ce que je peux te payer et jusqu'à quand ?", "follow_up_to": 7, "condition": "If a contribution is requested, unless payment arrangements are explained."}
+          ]
         }
       ]
     },
@@ -6100,6 +6460,21 @@
             {"topic": "Horaires et prêt", "question": "Quels sont vos horaires en semaine et le samedi, et proposez-vous une ouverture en soirée ?", "follow_up_to": null},
             {"topic": "Horaires et prêt", "question": "On peut emprunter combien de jeux, et pour combien de temps ?", "follow_up_to": null},
             {"topic": "Horaires et prêt", "question": "Pour un jeu très demandé, peut-on le réserver en ligne ou faut-il passer au comptoir ?", "follow_up_to": null},
+            {"topic": "Inscription", "question": "Quel est le tarif annuel pour les résidents et pour les personnes qui habitent hors de la ville ?", "follow_up_to": null},
+            {"topic": "Inscription", "question": "Comment s'inscrire, et quels justificatifs faut-il pour bénéficier du tarif résident ?", "follow_up_to": 7, "condition": "If a resident rate is offered without registration instructions or required documents."}
+          ]
+        },
+        {
+          "group": "toy-library-membership",
+          "opening": "Bonjour ! J'aimerais m'inscrire à la ludothèque, mais j'ai d'abord quelques questions.",
+          "closing": "Merci beaucoup ! Je reviendrai bientôt avec mes documents pour m'inscrire.",
+          "questions": [
+            {"topic": "Les jeux", "question": "Quels types de jeux proposez-vous pour les enfants, les familles et les adultes ?", "follow_up_to": null},
+            {"topic": "Les jeux", "question": "Pour une soirée entre adultes qui ne jouent pas souvent, quels jeux de société conseilleriez-vous ?", "follow_up_to": 1, "condition": "If board games are offered without recommendations for adult beginners."},
+            {"topic": "Les jeux", "question": "Peut-on jouer librement sur place, et un animateur est-il disponible pour expliquer les règles ?", "follow_up_to": null},
+            {"topic": "Horaires et prêt", "question": "Quels sont vos horaires en semaine et le samedi, et proposez-vous une ouverture en soirée ?", "follow_up_to": null},
+            {"topic": "Horaires et prêt", "question": "On peut emprunter combien de jeux, et pour combien de temps ?", "follow_up_to": null},
+            {"topic": "Horaires et prêt", "question": "Et si le jeu que je veux est déjà emprunté, est-ce que je peux le réserver pour son retour ?", "follow_up_to": null},
             {"topic": "Inscription", "question": "Quel est le tarif annuel pour les résidents et pour les personnes qui habitent hors de la ville ?", "follow_up_to": null},
             {"topic": "Inscription", "question": "Comment s'inscrire, et quels justificatifs faut-il pour bénéficier du tarif résident ?", "follow_up_to": 7, "condition": "If a resident rate is offered without registration instructions or required documents."}
           ]
@@ -6183,6 +6558,21 @@
             {"topic": "Inscription", "question": "La participation est-elle gratuite, ou faut-il payer des frais d'inscription par personne ou par équipe ?", "follow_up_to": null},
             {"topic": "Inscription", "question": "Comment s'inscrire, et avant quelle date ?", "follow_up_to": null}
           ]
+        },
+        {
+          "group": "bookshop-public-game-participation",
+          "opening": "Bonjour ! Votre jeu m'intrigue, et j'aimerais en savoir plus avant de décider si j'y participe.",
+          "closing": "Merci ! Dans ce cas, je vais m'inscrire à la caisse et rejoindre une équipe sur place.",
+          "questions": [
+            {"topic": "Contenu et public", "question": "Quel est le principe du jeu, et joue-t-on seul ou en équipe ?", "follow_up_to": null},
+            {"topic": "Contenu et public", "question": "Faut-il avoir beaucoup lu pour avoir une chance, ou les indices permettent-ils de s'en sortir ?", "follow_up_to": 1, "condition": "If a literary game is described, unless the required knowledge is explained."},
+            {"topic": "Contenu et public", "question": "Et pour les équipes, est-ce que je peux venir sans partenaire et rejoindre un groupe sur place ?", "follow_up_to": 1, "condition": "If teams are required without explaining whether people can come alone."},
+            {"topic": "Contenu et public", "question": "À partir de quel âge peut-on participer ?", "follow_up_to": null},
+            {"topic": "Déroulement et récompenses", "question": "Quand le jeu aura-t-il lieu, et combien de temps faut-il prévoir ?", "follow_up_to": null},
+            {"topic": "Déroulement et récompenses", "question": "Comment est-ce que vous départagez les équipes, et est-ce qu'il y a quelque chose à gagner ?", "follow_up_to": null},
+            {"topic": "Inscription", "question": "La participation est-elle gratuite, ou faut-il payer des frais d'inscription par personne ou par équipe ?", "follow_up_to": null},
+            {"topic": "Inscription", "question": "Comment s'inscrire, et avant quelle date ?", "follow_up_to": null}
+          ]
         }
       ]
     },
@@ -6263,6 +6653,21 @@
             {"topic": "Inscription", "question": "Est-ce qu'on peut faire une séance d'essai, et comment la réserver ?", "follow_up_to": null},
             {"topic": "Inscription", "question": "Et après cette séance gratuite, combien coûte une session et combien de séances comprend-elle ?", "follow_up_to": 7, "condition": "If a free trial is mentioned, unless the full fee is given."}
           ]
+        },
+        {
+          "group": "friend-unspecified-artistic-activity",
+          "opening": "Salut ! Ça me plairait bien de faire quelque chose de créatif, moi aussi.",
+          "closing": "Merci ! Ça me ferait plaisir de venir essayer avec toi mardi.",
+          "questions": [
+            {"topic": "L'activité", "question": "Tu fais quoi comme activité artistique, au juste ?", "follow_up_to": null},
+            {"topic": "L'activité", "question": "Qu'est-ce qui te plaît le plus dans l'impro ?", "follow_up_to": 1, "condition": "If improv is mentioned; ask what they like about the activity named."},
+            {"topic": "L'activité", "question": "Pendant une séance, comment vous inventez une scène quand personne n'a de texte ?", "follow_up_to": 2, "condition": "If they enjoy inventing scenes without explaining how they get started."},
+            {"topic": "L'activité", "question": "La troupe prend aussi des gens qui n'ont jamais joué sur scène ?", "follow_up_to": 1, "condition": "If a troupe is mentioned without entry requirements; otherwise adapt beginner-access wording."},
+            {"topic": "Lieu et horaires", "question": "Vous vous retrouvez où pour répéter, et est-ce qu'on peut y aller en bus ?", "follow_up_to": null},
+            {"topic": "Lieu et horaires", "question": "En général, vous répétez quel jour et de quelle heure à quelle heure ?", "follow_up_to": null},
+            {"topic": "Essai et frais", "question": "Est-ce qu'on peut faire une séance d'essai, et comment la réserver ?", "follow_up_to": null},
+            {"topic": "Essai et frais", "question": "Et après l'essai, vous payez une cotisation ou vous partagez simplement les frais de location de la salle ?", "follow_up_to": 7, "condition": "If a trial is possible but they haven't explained the ongoing costs."}
+          ]
         }
       ]
     },
@@ -6324,6 +6729,21 @@
             {"topic": "Organisation", "question": "Proposez-vous des cours en présence, en ligne, ou dans les deux formats ?", "follow_up_to": null},
             {"topic": "Organisation", "question": "Combien de temps dure une leçon, et à quel rythme conseillez-vous de venir ?", "follow_up_to": null},
             {"topic": "Organisation", "question": "Quels créneaux sont encore disponibles en semaine et le samedi ?", "follow_up_to": null},
+            {"topic": "Organisation", "question": "Si je choisis le samedi, est-ce que je peux garder le même créneau chaque semaine ?", "follow_up_to": 5, "condition": "If weekend slots are offered; adapt to the day that suits you."},
+            {"topic": "Tarifs et matériel", "question": "Combien coûte une leçon, et proposez-vous un tarif si je réserve plusieurs cours ?", "follow_up_to": null},
+            {"topic": "Tarifs et matériel", "question": "Faut-il posséder sa propre guitare, ou existe-t-il une solution de prêt ou de location au début ?", "follow_up_to": null}
+          ]
+        },
+        {
+          "group": "guitar-teacher-lesson-enrollment",
+          "opening": "Bonjour ! J'aimerais prendre des cours de guitare avec vous.",
+          "closing": "Merci beaucoup ! Je vérifie mon emploi du temps et je vous réponds avant vendredi.",
+          "questions": [
+            {"topic": "Styles musicaux", "question": "Quels styles de musique est-ce que vous travaillez avec vos élèves, par exemple du rock ou du classique ?", "follow_up_to": null},
+            {"topic": "Styles musicaux", "question": "Pour le rock, est-ce qu'on pourrait travailler des chansons que je choisis moi-même ?", "follow_up_to": 1, "condition": "If a style interests you, use it to ask about choosing songs."},
+            {"topic": "Organisation", "question": "Où donnez-vous les cours, et est-ce qu'on peut aussi les suivre en ligne ?", "follow_up_to": null},
+            {"topic": "Organisation", "question": "Combien de temps dure une leçon, et à quel rythme conseillez-vous de venir ?", "follow_up_to": null},
+            {"topic": "Organisation", "question": "Est-ce qu'il vous reste des créneaux après 17 h en semaine ou le samedi matin ?", "follow_up_to": null},
             {"topic": "Organisation", "question": "Si je choisis le samedi, est-ce que je peux garder le même créneau chaque semaine ?", "follow_up_to": 5, "condition": "If weekend slots are offered; adapt to the day that suits you."},
             {"topic": "Tarifs et matériel", "question": "Combien coûte une leçon, et proposez-vous un tarif si je réserve plusieurs cours ?", "follow_up_to": null},
             {"topic": "Tarifs et matériel", "question": "Faut-il posséder sa propre guitare, ou existe-t-il une solution de prêt ou de location au début ?", "follow_up_to": null}
@@ -6407,6 +6827,21 @@
             {"topic": "Essai et inscription", "question": "Peut-on assister à un cours d'essai avant de payer la session complète ?", "follow_up_to": null},
             {"topic": "Essai et inscription", "question": "Quel budget total faut-il prévoir pour une session de salsa, en comptant une éventuelle adhésion à l'association ?", "follow_up_to": null},
             {"topic": "Essai et inscription", "question": "Et pour réserver ce cours d'essai, on passe par l'association ou on prévient directement le prof ?", "follow_up_to": 6, "condition": "If a trial is possible and the booking method is unclear."}
+          ]
+        },
+        {
+          "group": "colleague-association-dance-classes",
+          "opening": "Bonjour ! Vous m'avez parlé de vos cours de danse, et ça me tente bien aussi.",
+          "closing": "Merci ! Je vais vérifier s'il reste une place pour un essai le samedi.",
+          "questions": [
+            {"topic": "Les cours", "question": "Quels styles de danse propose l'association, et vous, vous avez choisi lequel ?", "follow_up_to": null},
+            {"topic": "Les cours", "question": "Pour la salsa, faut-il venir avec un partenaire ?", "follow_up_to": 1, "condition": "If partner dances are mentioned; adapt to the style named."},
+            {"topic": "Les cours", "question": "Et quand on n'a jamais dansé, on peut rejoindre votre groupe en cours d'année ou il vaut mieux attendre la prochaine session ?", "follow_up_to": null},
+            {"topic": "Lieu et horaires", "question": "Où ont lieu les cours, et combien de temps faut-il pour s'y rendre depuis le travail ?", "follow_up_to": null},
+            {"topic": "Lieu et horaires", "question": "Vous connaissez les jours et les horaires du prochain groupe de salsa pour débutants ?", "follow_up_to": null},
+            {"topic": "Essai et inscription", "question": "Quel budget total faut-il prévoir pour une session de salsa, en comptant une éventuelle adhésion à l'association ?", "follow_up_to": null},
+            {"topic": "Essai et inscription", "question": "Peut-on assister à un cours d'essai avant de payer la session complète ?", "follow_up_to": null},
+            {"topic": "Essai et inscription", "question": "Et pour réserver ce cours d'essai, on passe par l'association ou on prévient directement le prof ?", "follow_up_to": 7, "condition": "If a trial is possible and the booking method is unclear."}
           ]
         }
       ]
@@ -6503,6 +6938,21 @@
             {"topic": "Coût et accès", "question": "L'abonnement impose-t-il un engagement, ou puis-je l'interrompre en cours d'année ?", "follow_up_to": 6, "condition": "If a subscription is offered and its commitment terms remain unclear."},
             {"topic": "Coût et accès", "question": "Et pour m'entraîner en dehors des cours, quels sont les horaires de la salle et cet accès est-il compris dans l'abonnement ?", "follow_up_to": null}
           ]
+        },
+        {
+          "group": "sport-club-reception-choose-activity",
+          "opening": "Bonjour ! Je voudrais faire du sport régulièrement, mais je ne sais pas encore quel cours choisir.",
+          "closing": "Merci ! Je vais voir quel créneau me convient pour faire un essai.",
+          "questions": [
+            {"topic": "Activités et niveau", "question": "J'aimerais gagner en souplesse et me muscler un peu. Quels cours me conseilleriez-vous pour commencer en douceur ?", "follow_up_to": null},
+            {"topic": "Activités et niveau", "question": "Quelle différence y a-t-il entre le pilates et la gymnastique douce pour quelqu'un qui reprend le sport ?", "follow_up_to": 1, "condition": "If two classes are suggested without a comparison, use the names given."},
+            {"topic": "Horaires", "question": "Quels sont les jours et horaires de ces deux activités, et combien de temps dure chaque cours ?", "follow_up_to": null},
+            {"topic": "Horaires", "question": "Et si je veux m'entraîner en dehors des cours, à quelles heures la salle est-elle ouverte en semaine et le week-end ?", "follow_up_to": null},
+            {"topic": "Abonnement", "question": "Quel budget faut-il prévoir par mois pour suivre ces cours, et combien de séances sont comprises ?", "follow_up_to": null},
+            {"topic": "Abonnement", "question": "Avec cette formule, je peux arrêter d'un mois à l'autre ou je m'engage pour l'année ?", "follow_up_to": 5, "condition": "If a monthly fee is quoted without explaining the minimum commitment."},
+            {"topic": "Essai et matériel", "question": "Est-ce que je peux faire une séance d'essai avant de choisir mon cours, et comment la réserver ?", "follow_up_to": null},
+            {"topic": "Essai et matériel", "question": "Pour ces cours, quel équipement faut-il apporter et qu'est-ce que le club met à disposition, comme les tapis ?", "follow_up_to": null}
+          ]
         }
       ]
     },
@@ -6582,6 +7032,21 @@
             {"topic": "Hébergement et budget", "question": "Est-ce qu'il faut réserver cette auberge longtemps à l'avance ?", "follow_up_to": 4, "condition": "If an inn is recommended without explaining how far ahead to book."},
             {"topic": "Solution en cas de pluie", "question": "S'il pleuvait, est-ce qu'on pourrait quand même sortir quelque part à l'abri plutôt que rester dans la chambre ?", "follow_up_to": null},
             {"topic": "Solution en cas de pluie", "question": "Si je réserve un hébergement, quelles conditions d'annulation me conseilles-tu de vérifier en cas de mauvais temps ?", "follow_up_to": null}
+          ]
+        },
+        {
+          "group": "friend-weekend-getaway-advice",
+          "opening": "Salut ! J'ai envie de changer d'air le temps d'un week-end. Tu connais bien la région, alors j'ai pensé à toi.",
+          "closing": "Merci ! Je vais regarder les horaires du bus et appeler l'auberge pour voir s'il reste une chambre.",
+          "questions": [
+            {"topic": "Destination et activités", "question": "Quel endroit calme me conseillerais-tu pour passer le week-end et me ressourcer ?", "follow_up_to": null},
+            {"topic": "Destination et activités", "question": "Autour de ce lac, quelles balades ou activités tranquilles pourrait-on faire sans passer son temps dans les transports ?", "follow_up_to": 1, "condition": "If a lake is recommended without activities; adapt to the actual destination."},
+            {"topic": "Destination et activités", "question": "Et s'il pleut, tu connais un endroit sympa où je pourrais passer une partie de l'après-midi à l'abri ?", "follow_up_to": null},
+            {"topic": "Trajet aller-retour", "question": "Pour aller au lac, tu prendrais la voiture ou on peut facilement y aller en bus ?", "follow_up_to": null},
+            {"topic": "Trajet aller-retour", "question": "Et le dimanche, tu sais si je peux rentrer en bus en fin de journée ou s'il faut repartir assez tôt ?", "follow_up_to": 4, "condition": "If there's a bus and they haven't described the return trip."},
+            {"topic": "Hébergement et budget", "question": "Pour dormir près du lac, tu connais une petite auberge ou un autre hébergement tranquille accessible à pied ?", "follow_up_to": null},
+            {"topic": "Hébergement et budget", "question": "Est-ce qu'il faut réserver cette auberge longtemps à l'avance ?", "follow_up_to": 6, "condition": "If an inn is recommended without explaining how far ahead to book."},
+            {"topic": "Hébergement et budget", "question": "Et toi, pour deux jours, tu en as eu pour combien en comptant le bus, la nuit à l'auberge et les repas ?", "follow_up_to": null}
           ]
         }
       ]
@@ -6978,6 +7443,21 @@
             {"topic": "Préparation et organisation", "question": "Quand et où faut-il récupérer le dossard, et quels documents doit-on présenter ?", "follow_up_to": null},
             {"topic": "Préparation et organisation", "question": "Le jour même, où et à quelle heure prend-on le départ, et combien de temps à l'avance conseille-t-on d'arriver ?", "follow_up_to": null}
           ]
+        },
+        {
+          "group": "neighbor-vancouver-running-race",
+          "opening": "Bonjour ! La course de Vancouver me tente bien. J'aimerais voir si je pourrais y participer moi aussi.",
+          "closing": "Merci ! Je vais regarder le parcours et les inscriptions sur le site de la course.",
+          "questions": [
+            {"topic": "Parcours et préparation", "question": "À quelle date cette course aura-t-elle lieu ?", "follow_up_to": null},
+            {"topic": "Parcours et préparation", "question": "Quelles distances sont proposées, et vous, vous comptez courir laquelle ?", "follow_up_to": null},
+            {"topic": "Parcours et préparation", "question": "Pour vous préparer aux dix kilomètres, vous courez combien de fois par semaine et sur quelles distances ?", "follow_up_to": 2, "condition": "If your neighbour names their distance without describing their training, adapt the distance."},
+            {"topic": "Parcours et préparation", "question": "Le parcours de cinq kilomètres convient-il à quelqu'un qui alterne course et marche ?", "follow_up_to": 2, "condition": "If walking rules are unclear, use the distance you're considering."},
+            {"topic": "Inscription et départ", "question": "Comment peut-on s'inscrire à la course, et jusqu'à quelle date ?", "follow_up_to": null},
+            {"topic": "Inscription et départ", "question": "Quel est le prix selon la distance choisie, et qu'est-ce qui est compris, comme le dossard ou le ravitaillement ?", "follow_up_to": null},
+            {"topic": "Inscription et départ", "question": "Quand et où faut-il récupérer le dossard, et quels documents doit-on présenter ?", "follow_up_to": 6, "condition": "If the bib is mentioned without explaining how to collect it."},
+            {"topic": "Inscription et départ", "question": "Le jour de la course, il faut se présenter où et à quelle heure pour le départ ?", "follow_up_to": null}
+          ]
         }
       ]
     },
@@ -7123,6 +7603,21 @@
             {"topic": "Tarifs et accès", "question": "Pour venir régulièrement, existe-t-il des cartes de plusieurs entrées ou un abonnement plus avantageux ?", "follow_up_to": 6, "condition": "After the single-entry price is given, if you plan to swim often."},
             {"topic": "Tarifs et accès", "question": "Pour une première visite, que faut-il apporter, comme un bonnet ou un cadenas, et qu'est-ce qui est fourni sur place ?", "follow_up_to": null}
           ]
+        },
+        {
+          "group": "neighbor-municipal-pool-information",
+          "opening": "Bonjour ! Vous allez souvent à la piscine municipale, je crois, et j'ai bien envie de m'y mettre. J'aimerais avoir votre avis avant d'y aller.",
+          "closing": "Merci ! Je vais essayer un matin et je verrai ensuite quelle formule me convient.",
+          "questions": [
+            {"topic": "Bassins et vestiaires", "question": "Le bassin mesure combien de mètres, et est-ce qu'il y a des couloirs réservés pour faire des longueurs ?", "follow_up_to": null},
+            {"topic": "Bassins et vestiaires", "question": "Est-ce que les couloirs sont répartis selon la vitesse de nage ?", "follow_up_to": 1, "condition": "If lap lanes are mentioned, unless their organization is already explained."},
+            {"topic": "Bassins et vestiaires", "question": "Y a-t-il des cabines individuelles pour se changer et des casiers pour laisser ses affaires pendant qu'on nage ?", "follow_up_to": null},
+            {"topic": "Bassins et vestiaires", "question": "Pour une première visite, que faut-il apporter, comme un bonnet ou un cadenas, et qu'est-ce qui est fourni sur place ?", "follow_up_to": null},
+            {"topic": "Horaires et fréquentation", "question": "Vous connaissez les horaires d'ouverture de la piscine en semaine et le week-end ?", "follow_up_to": null},
+            {"topic": "Horaires et fréquentation", "question": "Si je voulais éviter la foule, à quel moment vaudrait-il mieux y aller ?", "follow_up_to": null},
+            {"topic": "Tarifs", "question": "Une entrée adulte, ça coûte combien, et on peut rester aussi longtemps qu'on veut ?", "follow_up_to": null},
+            {"topic": "Tarifs", "question": "Et si j'y vais deux fois par semaine, vous savez s'il y a une carte ou un abonnement qui me reviendrait moins cher ?", "follow_up_to": 7, "condition": "If only the single-entry price is given and you plan to swim regularly."}
+          ]
         }
       ]
     },
@@ -7237,6 +7732,21 @@
             {"topic": "Conditions", "question": "Faut-il prendre une adhésion ou peut-on payer chaque séance séparément, et à quel tarif ?", "follow_up_to": null},
             {"topic": "Conditions", "question": "Avant de payer cette cotisation, est-ce que je peux essayer une séance, et faut-il réserver une place ?", "follow_up_to": 6, "condition": "If membership is required and trial or booking conditions remain unclear."},
             {"topic": "Conditions", "question": "Selon le cours choisi, quel matériel dois-je apporter et qu'est-ce qui est fourni, par exemple pour les tapis ?", "follow_up_to": null}
+          ]
+        },
+        {
+          "group": "neighbor-community-sports-instructor",
+          "opening": "Bonjour ! Les cours de sport que vous donnez dans le quartier m'intéressent. J'aimerais bien en essayer un.",
+          "closing": "Merci ! Je vais appeler l'accueil pour réserver une séance d'essai.",
+          "questions": [
+            {"topic": "Cours et participants", "question": "Quels cours proposez-vous en ce moment, par exemple pour travailler l'endurance ou gagner en souplesse ?", "follow_up_to": null},
+            {"topic": "Cours et participants", "question": "Quand vous dites « boxe cardio », on fait quoi concrètement pendant le cours ?", "follow_up_to": 1, "condition": "If an unfamiliar activity is named; substitute the one mentioned."},
+            {"topic": "Cours et participants", "question": "Les gens qui viennent à vos cours ont quel âge, en général, et est-ce qu'il y a aussi des débutants ?", "follow_up_to": null},
+            {"topic": "Lieu et horaires", "question": "Où ont lieu les séances, et comment accéder à la salle ?", "follow_up_to": null},
+            {"topic": "Lieu et horaires", "question": "Quels jours et à quelles heures ont lieu les différents cours, et combien de temps dure une séance ?", "follow_up_to": null},
+            {"topic": "Matériel et participation", "question": "Pour la boxe cardio, une tenue de sport et des chaussures de salle suffisent ou il faut aussi des gants ?", "follow_up_to": null},
+            {"topic": "Matériel et participation", "question": "Pour participer, on paie à la séance ou à l'année, et ça revient à combien ?", "follow_up_to": null},
+            {"topic": "Matériel et participation", "question": "Avant de payer cette cotisation, est-ce que je peux essayer une séance, et faut-il réserver une place ?", "follow_up_to": 7, "condition": "If membership is required and trial or booking conditions remain unclear."}
           ]
         }
       ]
@@ -7483,6 +7993,21 @@
             {"topic": "Transport", "question": "Si personne n'a de voiture, combien coûterait d'en louer une pour la journée ?", "follow_up_to": 6, "condition": "If driving is recommended and nobody has a car available."},
             {"topic": "Budget", "question": "Quel budget faudrait-il prévoir par personne pour une journée à quatre, activités comprises ?", "follow_up_to": null}
           ]
+        },
+        {
+          "group": "neighbor-friends-countryside-outing-advice",
+          "opening": "Bonjour ! J'aimerais organiser une sortie à la campagne avec des amis et j'aurais besoin de vos conseils.",
+          "closing": "Merci beaucoup pour ces idées ! Je vais en parler à mes amis et organiser le transport dès cette semaine.",
+          "questions": [
+            {"topic": "Lieu", "question": "Quel coin de campagne nous conseilleriez-vous pour une journée entre amis, avec de la nature et un village à découvrir ?", "follow_up_to": null},
+            {"topic": "Lieu", "question": "Sur place, y a-t-il des tables pour pique-niquer, ou faut-il prévoir de quoi s'installer dans l'herbe ?", "follow_up_to": 1, "condition": "After a place is suggested, if you plan to bring food."},
+            {"topic": "Activités", "question": "Quelles activités nous conseilleriez-vous sur place : une balade, une visite ou quelque chose à faire sur le lac ?", "follow_up_to": null},
+            {"topic": "Activités", "question": "Pour le canot, où peut-on louer le matériel, et les gilets de sauvetage sont-ils compris ?", "follow_up_to": 3, "condition": "If canoeing is mentioned; adapt to the equipment needed."},
+            {"topic": "Activités", "question": "Si le temps se gâtait, que pourrait-on faire à l'abri ?", "follow_up_to": null},
+            {"topic": "Transport", "question": "Quel moyen de transport serait le plus pratique pour y aller ?", "follow_up_to": null},
+            {"topic": "Transport", "question": "Si personne n'a de voiture, combien coûterait d'en louer une pour la journée ?", "follow_up_to": 6, "condition": "If driving is recommended and nobody has a car available."},
+            {"topic": "Budget", "question": "Quel budget faudrait-il prévoir par personne pour une journée à quatre, activités comprises ?", "follow_up_to": null}
+          ]
         }
       ]
     },
@@ -7547,6 +8072,21 @@
             {"topic": "Transport", "question": "Quel serait le moyen le plus économique pour faire l'aller-retour, et combien coûte chaque trajet ?", "follow_up_to": null},
             {"topic": "Transport", "question": "Comment trouver un covoiturage et m'assurer d'avoir aussi une place pour le retour ?", "follow_up_to": 6, "condition": "If carpooling is recommended without explaining how to secure both rides."},
             {"topic": "Budget", "question": "Pour deux jours avec une nuit sur place, quel budget minimal prévoir par personne, hébergement, transport, repas et activités compris ?", "follow_up_to": null}
+          ]
+        },
+        {
+          "group": "tourist-office-low-budget-weekend",
+          "opening": "Bonjour ! Je voudrais partir deux jours sans trop dépenser, surtout pour le trajet.",
+          "closing": "Merci beaucoup pour ces idées ! Je vais vérifier le trajet aller-retour et les places disponibles avant de réserver.",
+          "questions": [
+            {"topic": "Destination et transport", "question": "Pour un week-end à petit prix, où me conseilleriez-vous d'aller sans trop m'éloigner de la ville ?", "follow_up_to": null},
+            {"topic": "Destination et transport", "question": "Quel serait le moyen le plus économique pour faire l'aller-retour, et combien coûte chaque trajet ?", "follow_up_to": null},
+            {"topic": "Destination et transport", "question": "Comment trouver un covoiturage et m'assurer d'avoir aussi une place pour le retour ?", "follow_up_to": 2, "condition": "If carpooling is recommended without explaining how to secure both rides."},
+            {"topic": "Hébergement", "question": "Où est-ce que je pourrais dormir sur place sans trop dépenser ?", "follow_up_to": null},
+            {"topic": "Hébergement", "question": "Sans tente, est-ce que je pourrais dormir dans un refuge à petit prix, et quel matériel faudrait-il apporter ?", "follow_up_to": 4, "condition": "If camping is suggested and you have no tent."},
+            {"topic": "Activités sur place", "question": "Une fois l'entrée du parc payée, quelles activités peut-on faire sans supplément, par exemple des balades ou de la baignade ?", "follow_up_to": null},
+            {"topic": "Activités sur place", "question": "Pour une balade facile, quel sentier part près du refuge et combien de temps faut-il prévoir ?", "follow_up_to": 6, "condition": "If hiking is suggested without explaining access from the accommodation."},
+            {"topic": "Budget du week-end", "question": "Pour deux jours avec une nuit sur place, quel budget minimal prévoir par personne, hébergement, transport, repas et activités compris ?", "follow_up_to": null}
           ]
         }
       ]
@@ -7778,6 +8318,21 @@
             {"topic": "Matériel et budget", "question": "À combien reviendrait une séance par personne en partageant le terrain, et l'accès au centre est-il compris ?", "follow_up_to": null},
             {"topic": "Première séance", "question": "Ça vous dirait qu'on fasse une première partie pour voir si on joue bien ensemble ?", "follow_up_to": null}
           ]
+        },
+        {
+          "group": "colleague-looking-for-sports-partner",
+          "opening": "Bonjour ! Vous m'avez dit que vous cherchiez un partenaire de sport. Ça pourrait m'intéresser.",
+          "closing": "Merci ! Je vérifie mon agenda pour mardi prochain et je vous confirme ça demain.",
+          "questions": [
+            {"topic": "Sport et niveau", "question": "Pour quel sport cherchez-vous un partenaire, et est-ce plutôt pour le loisir ou pour préparer une compétition ?", "follow_up_to": null},
+            {"topic": "Sport et niveau", "question": "Pour jouer avec vous, il suffit de savoir servir et de tenir un échange ou vous cherchez quelqu'un de plus expérimenté ?", "follow_up_to": 1, "condition": "If a racket sport is mentioned without specifying the standard expected."},
+            {"topic": "Lieu et disponibilités", "question": "Où est-ce qu'on jouerait, et combien de temps faut-il pour y aller depuis le bureau ?", "follow_up_to": null},
+            {"topic": "Lieu et disponibilités", "question": "Vous pensiez jouer quels jours et à quelles heures, plutôt le midi ou après le travail ?", "follow_up_to": null},
+            {"topic": "Lieu et disponibilités", "question": "Le mardi, ce serait plus facile pour moi. Est-ce que ça vous conviendrait qu'on joue ensemble une fois par semaine ?", "follow_up_to": 4, "condition": "If two days are suggested and only one suits you, adapt the day."},
+            {"topic": "Matériel et budget", "question": "Côté matériel, dois-je venir avec une raquette et des volants, ou peut-on en emprunter sur place ?", "follow_up_to": null},
+            {"topic": "Matériel et budget", "question": "Pour une heure, ça nous reviendrait à combien chacun, en comptant la location du terrain et l'entrée au centre ?", "follow_up_to": null},
+            {"topic": "Première partie", "question": "Ça vous dirait qu'on fasse une première partie pour voir si on joue bien ensemble ?", "follow_up_to": null}
+          ]
         }
       ]
     },
@@ -7838,6 +8393,21 @@
             {"topic": "Destinations", "question": "Pour découvrir des spécialités locales, laquelle de ces excursions recommanderiez-vous, et qu'aurait-on l'occasion de goûter ?", "follow_up_to": 1, "condition": "After several destinations are listed, unless one is already recommended for local specialities."},
             {"topic": "Programme et transport", "question": "À quels jours et à quelle période de l'année cette excursion est-elle proposée ?", "follow_up_to": null},
             {"topic": "Programme et transport", "question": "Pour l'excursion conseillée, proposez-vous un transport, et quels sont le lieu de départ et les horaires aller-retour ?", "follow_up_to": null},
+            {"topic": "Programme et transport", "question": "Comment se répartit la journée entre les visites guidées, les dégustations et les moments libres ?", "follow_up_to": null},
+            {"topic": "Prix et réservation", "question": "Quel est le prix par personne, et quels services sont compris dans ce tarif ?", "follow_up_to": null},
+            {"topic": "Prix et réservation", "question": "Le repas du midi est-il compris, ou faut-il prévoir un supplément ou apporter un pique-nique ?", "follow_up_to": 6, "condition": "After the price is given, unless lunch costs are already clear."},
+            {"topic": "Prix et réservation", "question": "Faut-il réserver longtemps à l'avance et, si oui, peut-on le faire en ligne ou par téléphone ?", "follow_up_to": null}
+          ]
+        },
+        {
+          "group": "specialist-agency-day-excursions",
+          "opening": "Bonjour ! J'aimerais faire une excursion à la journée et j'hésite encore sur la destination.",
+          "closing": "Merci ! Je vais regarder les dates pour la route des vignobles.",
+          "questions": [
+            {"topic": "Destinations", "question": "Quels types de destinations proposez-vous à moins de deux heures de route ?", "follow_up_to": null},
+            {"topic": "Destinations", "question": "Pour découvrir des spécialités locales, laquelle de ces excursions recommanderiez-vous, et qu'aurait-on l'occasion de goûter ?", "follow_up_to": 1, "condition": "After several destinations are listed, unless one is already recommended for local specialities."},
+            {"topic": "Programme et transport", "question": "À quelle période de l'année et quels jours de la semaine peut-on faire cette excursion ?", "follow_up_to": null},
+            {"topic": "Programme et transport", "question": "Si vous organisez le transport, d'où part-on et quels sont les horaires de départ et de retour ?", "follow_up_to": null},
             {"topic": "Programme et transport", "question": "Comment se répartit la journée entre les visites guidées, les dégustations et les moments libres ?", "follow_up_to": null},
             {"topic": "Prix et réservation", "question": "Quel est le prix par personne, et quels services sont compris dans ce tarif ?", "follow_up_to": null},
             {"topic": "Prix et réservation", "question": "Le repas du midi est-il compris, ou faut-il prévoir un supplément ou apporter un pique-nique ?", "follow_up_to": 6, "condition": "After the price is given, unless lunch costs are already clear."},
@@ -7920,6 +8490,21 @@
             {"topic": "Sorties et budget", "question": "Pour le soir, connaissez-vous une sortie calme où écouter un peu de musique sans aller dans un lieu très bruyant ?", "follow_up_to": null},
             {"topic": "Sorties et budget", "question": "Quel budget prévoir par personne pour une nuit sur place, les activités conseillées et un repas ?", "follow_up_to": null},
             {"topic": "Déplacements", "question": "Peut-on faire l'aller-retour en autocar le week-end et, si oui, à quels horaires et comment rejoindre l'auberge depuis l'arrêt ?", "follow_up_to": null},
+            {"topic": "Déplacements", "question": "Pour rentrer après la soirée au bistro, à quelle heure part la dernière navette du village ?", "follow_up_to": 6, "condition": "If a village shuttle is mentioned without its last departure time."},
+            {"topic": "Réservations", "question": "Parmi l'hébergement, le spa et le transport, que faut-il réserver à l'avance, et comment s'y prendre ?", "follow_up_to": null}
+          ]
+        },
+        {
+          "group": "canadian-tourist-office-restful-weekend",
+          "opening": "Bonjour ! J'aimerais profiter du week-end pour me reposer un peu, loin de la ville.",
+          "closing": "Merci beaucoup ! Je vais vérifier les places dans l'autocar avant d'appeler l'auberge.",
+          "questions": [
+            {"topic": "Lieux à découvrir", "question": "Quel endroit calme me conseilleriez-vous pour un week-end réellement reposant, à moins de deux heures d'ici ?", "follow_up_to": null},
+            {"topic": "Lieux à découvrir", "question": "Au spa nordique, y a-t-il un circuit à suivre, ou chacun choisit les bains et les temps de repos à son rythme ?", "follow_up_to": 1, "condition": "If a Nordic spa is suggested without explaining its thermal circuit."},
+            {"topic": "Lieux à découvrir", "question": "Et dans les environs, quelles visites tranquilles conseilleriez-vous : un village, des galeries d'art ou un marché ?", "follow_up_to": null},
+            {"topic": "Sorties et budget", "question": "Et pour le soir, vous connaissez un endroit où écouter un peu de musique tout en pouvant discuter ?", "follow_up_to": null},
+            {"topic": "Sorties et budget", "question": "Quel budget prévoir par personne pour une nuit sur place, les activités conseillées et un repas ?", "follow_up_to": null},
+            {"topic": "Déplacements", "question": "Pour rejoindre l'auberge sans voiture le week-end, est-ce qu'il y a un autocar direct ou une correspondance à prévoir ?", "follow_up_to": null},
             {"topic": "Déplacements", "question": "Pour rentrer après la soirée au bistro, à quelle heure part la dernière navette du village ?", "follow_up_to": 6, "condition": "If a village shuttle is mentioned without its last departure time."},
             {"topic": "Réservations", "question": "Parmi l'hébergement, le spa et le transport, que faut-il réserver à l'avance, et comment s'y prendre ?", "follow_up_to": null}
           ]
@@ -8853,6 +9438,21 @@
             {"topic": "Matériel et adhésion", "question": "Pour une sortie à la journée, quel équipement faut-il apporter, et est-ce qu'on peut emprunter des bâtons au club ?", "follow_up_to": null},
             {"topic": "Matériel et adhésion", "question": "Combien coûte l'adhésion au club, et que couvre-t-elle ?", "follow_up_to": null}
           ]
+        },
+        {
+          "group": "acquaintance-hiking-walking-club",
+          "opening": "Salut ! L'idée de venir marcher avec ton club me tente, et j'aimerais en savoir un peu plus.",
+          "closing": "Merci, ça me tente bien ! Je vais regarder le programme pour choisir une première sortie.",
+          "questions": [
+            {"topic": "Lieux et horaires", "question": "Le club organise ses sorties surtout sur les sentiers des environs ou aussi dans des parcs plus éloignés ?", "follow_up_to": null},
+            {"topic": "Lieux et horaires", "question": "Vous partez quels jours, en général, et faut-il prévoir quelques heures ou toute la journée ?", "follow_up_to": null},
+            {"topic": "Lieux et horaires", "question": "Pour les sorties au parc régional, est-ce qu'il y a du covoiturage, et comment partagez-vous les frais de trajet ?", "follow_up_to": 1, "condition": "If a distant park is mentioned; adapt to the place named."},
+            {"topic": "Participants et niveaux", "question": "Qui est-ce qu'on retrouve dans le groupe : surtout des habitués ou aussi des nouveaux ?", "follow_up_to": null},
+            {"topic": "Participants et niveaux", "question": "Vous faites tous le même parcours ou il y a plusieurs groupes selon la distance et le dénivelé ?", "follow_up_to": null},
+            {"topic": "Participants et niveaux", "question": "Dans le groupe découverte, est-ce qu'on attend les personnes qui marchent moins vite ou faut-il déjà suivre un rythme précis ?", "follow_up_to": 5, "condition": "If a beginner group is mentioned without explaining how it handles different paces."},
+            {"topic": "Matériel et adhésion", "question": "Pour une sortie à la journée, quel équipement faut-il apporter, et est-ce qu'on peut emprunter des bâtons au club ?", "follow_up_to": null},
+            {"topic": "Matériel et adhésion", "question": "Combien coûte l'adhésion au club, et que couvre-t-elle ?", "follow_up_to": null}
+          ]
         }
       ]
     },
@@ -8918,6 +9518,21 @@
             {"topic": "Inscription et accès", "question": "Comment confirmer mon inscription au créneau choisi, en ligne ou à l'accueil, et faut-il payer à ce moment-là ?", "follow_up_to": null},
             {"topic": "Inscription et accès", "question": "Pour la première leçon, quel équipement dois-je apporter et quelles consignes faut-il respecter avant d'entrer dans l'eau ?", "follow_up_to": null}
           ]
+        },
+        {
+          "group": "municipal-pool-learn-swimming-reception",
+          "opening": "Bonjour ! Je voudrais me renseigner sur vos cours de natation.",
+          "closing": "Merci, c'est très clair. Je vais vérifier mes disponibilités avant de choisir un groupe.",
+          "questions": [
+            {"topic": "Cours et créneaux", "question": "Pour un adulte qui ne sait pas nager, proposez-vous des cours en petit groupe ou des leçons individuelles ?", "follow_up_to": null},
+            {"topic": "Cours et créneaux", "question": "Lors des premières séances, qu'est-ce qu'on fait si on n'est pas encore à l'aise dans l'eau ?", "follow_up_to": null},
+            {"topic": "Cours et créneaux", "question": "Pour la prochaine session, quels créneaux sont encore disponibles et combien de temps dure chaque leçon ?", "follow_up_to": null},
+            {"topic": "Cours et créneaux", "question": "Si j'ai un empêchement un mardi, est-ce que je peux rattraper le cours avec le groupe du jeudi en vous prévenant à l'avance ?", "follow_up_to": 3, "condition": "If several groups meet weekly, use the days offered to ask about catch-up lessons."},
+            {"topic": "Tarifs et inscription", "question": "Quel est le prix de la session, et y a-t-il un tarif réduit pour les habitants de la ville ?", "follow_up_to": null},
+            {"topic": "Tarifs et inscription", "question": "Et les jours de cours, l'entrée à la piscine est comprise dans ce tarif ou il faut la payer en plus ?", "follow_up_to": 5, "condition": "If the course price is given without saying whether it includes pool admission."},
+            {"topic": "Tarifs et inscription", "question": "Pour bénéficier du tarif résident, je peux m'inscrire en ligne avec un justificatif de domicile ou il faut passer à l'accueil ?", "follow_up_to": 5, "condition": "If you qualify for the resident rate and registration requirements are still unclear."},
+            {"topic": "Accès au bassin", "question": "Pour la première leçon, quel équipement dois-je apporter et quelles consignes faut-il respecter avant d'entrer dans l'eau ?", "follow_up_to": null}
+          ]
         }
       ]
     },
@@ -8968,6 +9583,21 @@
             {"topic": "Cadeau", "question": "Est-ce qu'il y a aussi des articles adaptés à un petit budget sur cette liste ?", "follow_up_to": 6, "condition": "If a gift list is mentioned without affordable options."},
             {"topic": "Cadeau", "question": "Pour un cadeau choisi sur la liste, vaut-il mieux le faire livrer chez eux ou l'apporter le jour du mariage ?", "follow_up_to": null}
           ]
+        },
+        {
+          "group": "canadian-friend-wedding-guest-preparation",
+          "opening": "Salut ! J'ai hâte d'aller à ce mariage, mais j'aimerais bien savoir à quoi m'attendre.",
+          "closing": "Merci ! Je vais regarder la liste et faire livrer le cadeau chez eux.",
+          "questions": [
+            {"topic": "Déroulement de la cérémonie", "question": "La cérémonie commence à quelle heure, et tu me conseilles d'arriver combien de temps avant ?", "follow_up_to": null},
+            {"topic": "Déroulement de la cérémonie", "question": "Tu sais comment va se passer la cérémonie et si les invités auront un rôle à jouer ?", "follow_up_to": null},
+            {"topic": "Déroulement de la cérémonie", "question": "Et après la cérémonie, les mariés ont prévu une réception sur place ou ailleurs ?", "follow_up_to": null},
+            {"topic": "Invités et tenue", "question": "Qui sera présent au mariage : surtout la famille ou aussi beaucoup d'amis ?", "follow_up_to": null},
+            {"topic": "Invités et tenue", "question": "Quelle tenue les mariés souhaitent-ils pour leurs invités ?", "follow_up_to": null},
+            {"topic": "Cadeau", "question": "Ils ont fait une liste de cadeaux ou ils préféreraient qu'on participe à un projet ?", "follow_up_to": null},
+            {"topic": "Cadeau", "question": "Est-ce qu'il y a aussi des articles adaptés à un petit budget sur cette liste ?", "follow_up_to": 6, "condition": "If a gift list is mentioned without affordable options."},
+            {"topic": "Cadeau", "question": "Pour un cadeau choisi sur la liste, vaut-il mieux le faire livrer chez eux ou l'apporter le jour du mariage ?", "follow_up_to": 6, "condition": "If there's a registry and delivery arrangements are unclear."}
+          ]
         }
       ]
     },
@@ -9017,6 +9647,21 @@
             {"topic": "Traditions", "question": "Et côté repas, quels plats associe-t-on au réveillon, en tenant compte des différences entre régions ?", "follow_up_to": null},
             {"topic": "Le jour de l'An", "question": "Et le 1er janvier, quelles activités peut-on faire en dehors des repas de famille ?", "follow_up_to": null},
             {"topic": "Le jour de l'An", "question": "Avez-vous déjà participé à cette baignade du Nouvel An, et qu'est-ce qui vous a marqué ?", "follow_up_to": 7, "condition": "If a New Year's swim is mentioned without the teacher's own experience."}
+          ]
+        },
+        {
+          "group": "french-teacher-canadian-new-year-customs",
+          "opening": "Bonjour ! Je vais passer le prochain Nouvel An au Canada, et j'aimerais savoir comment on le fête là-bas.",
+          "closing": "Merci beaucoup ! Ça me donne des idées pour fêter le Nouvel An pendant mon séjour au Canada.",
+          "questions": [
+            {"topic": "Fêtes en plein air", "question": "Au Canada, la soirée du 31 décembre se passe-t-elle plutôt à la maison ou dans des fêtes publiques ?", "follow_up_to": null},
+            {"topic": "Fêtes en plein air", "question": "Comment se déroulent ces fêtes en plein air ?", "follow_up_to": 1, "condition": "If outdoor celebrations are mentioned, unless they are already described."},
+            {"topic": "Fêtes en plein air", "question": "Par un tel froid, comment conseilleriez-vous de s'habiller ?", "follow_up_to": 2, "condition": "If very cold temperatures are mentioned."},
+            {"topic": "Le réveillon à la maison", "question": "Et quand on passe le réveillon à la maison, qu'est-ce qu'on fait en attendant minuit ?", "follow_up_to": null},
+            {"topic": "Le réveillon à la maison", "question": "Au Québec, par exemple, quel plat traditionnel du réveillon me conseilleriez-vous de goûter ?", "follow_up_to": 4, "condition": "If they name a region, ask about a local dish they haven't mentioned."},
+            {"topic": "Le réveillon à la maison", "question": "À minuit, qu'est-ce qu'on se dit pour se souhaiter la bonne année ?", "follow_up_to": null},
+            {"topic": "Le jour de l'An", "question": "Et le 1er janvier, quelles activités peut-on faire en dehors des repas de famille ?", "follow_up_to": null},
+            {"topic": "Le jour de l'An", "question": "Et vous, vous avez déjà assisté à cette baignade ou même tenté l'expérience ?", "follow_up_to": 7, "condition": "If a New Year's swim is mentioned without the teacher's own experience."}
           ]
         }
       ]
@@ -9083,6 +9728,21 @@
             {"topic": "Déplacements", "question": "Est-ce qu'on peut rejoindre ces lieux à pied depuis le centre, ou vaut-il mieux prendre les transports ?", "follow_up_to": null},
             {"topic": "Déplacements", "question": "Si je fais plusieurs trajets en bus, est-ce qu'un forfait me reviendrait moins cher que des billets à l'unité ?", "follow_up_to": 7, "condition": "If buses are recommended without comparing passes and single fares."}
           ]
+        },
+        {
+          "group": "colleague-recommended-city-weekend",
+          "opening": "Salut ! Pour le week-end, je crois que je vais suivre ton conseil et découvrir cette ville.",
+          "closing": "Merci ! Je vais chercher une chambre près du marché et garder le parc pour le dimanche.",
+          "questions": [
+            {"topic": "Visites", "question": "Quels lieux valent vraiment le détour si l'on n'a que deux jours pour découvrir la ville ?", "follow_up_to": null},
+            {"topic": "Visites", "question": "Dans quel ordre organiserais-tu ces visites sur le week-end pour éviter les allers-retours inutiles ?", "follow_up_to": 1, "condition": "After several places are recommended, unless an itinerary is already suggested."},
+            {"topic": "Hébergement", "question": "Dans quel quartier me conseillerais-tu de loger pour limiter les trajets vers ces lieux ?", "follow_up_to": null},
+            {"topic": "Hébergement", "question": "Tu as une idée du prix d'une chambre dans ce quartier pour une nuit le week-end, taxes comprises ?", "follow_up_to": 3, "condition": "If they recommend an area but haven't given a room price."},
+            {"topic": "Déplacements", "question": "Et depuis le quartier du marché, je peux tout faire à pied ou il vaut mieux prendre le bus pour certaines visites ?", "follow_up_to": null},
+            {"topic": "Déplacements", "question": "Si je fais plusieurs trajets en bus, est-ce qu'un forfait me reviendrait moins cher que des billets à l'unité ?", "follow_up_to": 5, "condition": "If buses are recommended without comparing passes and single fares."},
+            {"topic": "Restaurants", "question": "Quel restaurant me conseillerais-tu pour goûter une spécialité locale dans une ambiance détendue ?", "follow_up_to": null},
+            {"topic": "Restaurants", "question": "Pour un plat et une boisson, combien faudrait-il compter par personne, taxes et pourboire compris ?", "follow_up_to": 7, "condition": "After restaurants are suggested, unless meal prices are already discussed."}
+          ]
         }
       ]
     },
@@ -9148,6 +9808,21 @@
             {"topic": "Repas", "question": "Quel restaurant conseilleriez-vous pour goûter une spécialité de la région, et qu'est-ce qu'on y mange ?", "follow_up_to": null},
             {"topic": "Repas", "question": "Pour le restaurant que vous recommandez, faut-il réserver une table, et combien de temps à l'avance ?", "follow_up_to": 7, "condition": "If a restaurant is suggested without booking advice."}
           ]
+        },
+        {
+          "group": "holiday-region-tourist-office",
+          "opening": "Bonjour ! J'aimerais découvrir la région pendant mes vacances.",
+          "closing": "Merci pour vos conseils ! Je vais prévoir le parc le matin et le musée après le déjeuner.",
+          "questions": [
+            {"topic": "Parc et accès", "question": "Quel parc me conseilleriez-vous pour profiter du paysage, et qu'est-ce qu'on peut y faire ?", "follow_up_to": null},
+            {"topic": "Parc et accès", "question": "Peut-on rejoindre le parc sans voiture, et y a-t-il des transports pour rentrer en fin de journée ?", "follow_up_to": 1, "condition": "If a park is recommended without transport details; adapt to the actual site."},
+            {"topic": "Musée et organisation des visites", "question": "Et pour découvrir l'histoire de la région, quel musée vaut le détour et qu'est-ce qu'on y voit ?", "follow_up_to": null},
+            {"topic": "Musée et organisation des visites", "question": "Combien de temps faudrait-il prévoir pour le parc et le musée, sans se presser ?", "follow_up_to": null},
+            {"topic": "Musée et organisation des visites", "question": "Quels sont les horaires du parc et du musée, et y a-t-il des jours de fermeture à prévoir ?", "follow_up_to": null},
+            {"topic": "Musée et organisation des visites", "question": "Si je loue un kayak pour une heure et que je fais la visite guidée du musée, ça me revient à combien en tout ?", "follow_up_to": 4, "condition": "If they suggest an hour of kayaking without giving both prices."},
+            {"topic": "Spécialités régionales", "question": "Quel restaurant conseilleriez-vous pour goûter une spécialité de la région, et qu'est-ce qu'on y mange ?", "follow_up_to": null},
+            {"topic": "Spécialités régionales", "question": "Pour le restaurant que vous recommandez, faut-il réserver une table, et combien de temps à l'avance ?", "follow_up_to": 7, "condition": "If a restaurant is suggested without booking advice."}
+          ]
         }
       ]
     },
@@ -9210,6 +9885,21 @@
             {"topic": "Choix du film", "question": "Est-ce que ce film est projeté en français, avec ou sans sous-titres ?", "follow_up_to": null},
             {"topic": "Séance et billets", "question": "À quelles heures est-ce qu'il y a des séances de ce film en fin de journée ?", "follow_up_to": null},
             {"topic": "Séance et billets", "question": "Quel est le prix d'une place, et y a-t-il des séances moins chères ?", "follow_up_to": null},
+            {"topic": "Séance et billets", "question": "Pour celle de vingt heures trente, il vaut mieux réserver ou je peux acheter le billet en arrivant ?", "follow_up_to": 5, "condition": "If that screening is offered without booking instructions; use its actual time."},
+            {"topic": "Séance et billets", "question": "En réservant en ligne, on choisit son siège ou on s'assoit où on veut en arrivant ?", "follow_up_to": 7, "condition": "If online booking is offered without explaining seat selection."}
+          ]
+        },
+        {
+          "group": "canada-cinema-employee-friend",
+          "opening": "Salut ! J'aimerais profiter des vacances pour aller voir un film dans ton cinéma.",
+          "closing": "Merci ! Je vais voir s'il reste une bonne place pour ce soir à 20 h 30.",
+          "questions": [
+            {"topic": "Choix du film", "question": "Quels types de films passent en ce moment dans ton cinéma ?", "follow_up_to": null},
+            {"topic": "Choix du film", "question": "Et si j'ai envie d'une comédie, laquelle tu me conseillerais ?", "follow_up_to": 1, "condition": "If comedies are showing and your friend has not recommended one."},
+            {"topic": "Choix du film", "question": "De quoi parle ce film, sans me dévoiler la fin ?", "follow_up_to": 2, "condition": "After a film is recommended, unless its story is already explained."},
+            {"topic": "Choix du film", "question": "Est-ce que ce film est projeté en français, avec ou sans sous-titres ?", "follow_up_to": null},
+            {"topic": "Séance et billets", "question": "Et si je veux le voir ce soir, il passe à quelles heures ?", "follow_up_to": null},
+            {"topic": "Séance et billets", "question": "C'est combien la place le soir, et est-ce que ça coûte moins cher l'après-midi ?", "follow_up_to": null},
             {"topic": "Séance et billets", "question": "Pour celle de vingt heures trente, il vaut mieux réserver ou je peux acheter le billet en arrivant ?", "follow_up_to": 5, "condition": "If that screening is offered without booking instructions; use its actual time."},
             {"topic": "Séance et billets", "question": "En réservant en ligne, on choisit son siège ou on s'assoit où on veut en arrivant ?", "follow_up_to": 7, "condition": "If online booking is offered without explaining seat selection."}
           ]
@@ -9278,6 +9968,21 @@
             {"topic": "Billets", "question": "Ces pass sont-ils transférables, et quelle démarche faudrait-il suivre pour en mettre un à mon nom ?", "follow_up_to": 6, "condition": "If passes are offered without explaining transfer eligibility or the process."},
             {"topic": "Billets", "question": "Une fois le pass dans mon compte, comment préférez-vous que je vous règle ?", "follow_up_to": 7, "condition": "If the pass can be transferred but payment has not been arranged."}
           ]
+        },
+        {
+          "group": "colleague-unusable-music-festival-tickets",
+          "opening": "Bonjour ! Vos billets pour le festival m'intéressent. J'aimerais bien en savoir un peu plus.",
+          "closing": "Merci ! Je vais vérifier si je suis libre ce week-end-là et je vous donne ma réponse demain.",
+          "questions": [
+            {"topic": "Festival et billets disponibles", "question": "De quel festival s'agit-il, et à quelles dates a-t-il lieu ?", "follow_up_to": null},
+            {"topic": "Festival et billets disponibles", "question": "Quels billets pourriez-vous me céder, et à quel prix ?", "follow_up_to": null},
+            {"topic": "Artistes et programme", "question": "Quels artistes sont à l'affiche, et est-ce plutôt de la pop, du rock ou un mélange de styles ?", "follow_up_to": null},
+            {"topic": "Artistes et programme", "question": "Pour Half Moon Run, quel jour et à quelle heure le concert est-il prévu ?", "follow_up_to": 3, "condition": "If Half Moon Run is named without its schedule; adapt to the actual artist."},
+            {"topic": "Lieu et trajet", "question": "Où se déroule le festival ?", "follow_up_to": null},
+            {"topic": "Lieu et trajet", "question": "Pour aller à Gas Works Park et en revenir après les concerts, quelles solutions existent sans voiture ?", "follow_up_to": 5, "condition": "If Gas Works Park is named without outward and return transport details."},
+            {"topic": "Transfert et paiement", "question": "Ces pass sont-ils transférables, et quelle démarche faudrait-il suivre pour en mettre un à mon nom ?", "follow_up_to": null},
+            {"topic": "Transfert et paiement", "question": "Une fois le pass dans mon compte, comment préférez-vous que je vous règle ?", "follow_up_to": 7, "condition": "If the pass can be transferred but payment has not been arranged."}
+          ]
         }
       ]
     },
@@ -9343,6 +10048,21 @@
             {"topic": "Billets et organisation", "question": "Tu pensais qu'on y irait à deux ou est-ce que d'autres amis se joindront à nous ?", "follow_up_to": null},
             {"topic": "Billets et organisation", "question": "Comment peut-on réserver nos places ensemble ?", "follow_up_to": null}
           ]
+        },
+        {
+          "group": "friend-concert-invitation",
+          "opening": "Salut ! Merci d'avoir pensé à moi pour le concert, ça me tente bien !",
+          "closing": "Merci ! Je vérifie si je suis libre le 14 et je te tiens au courant.",
+          "questions": [
+            {"topic": "Date et style", "question": "C'est quand, ce concert, et à quelle heure devrait-il se terminer ?", "follow_up_to": null},
+            {"topic": "Date et style", "question": "Qui est à l'affiche, et c'est quel genre de musique ?", "follow_up_to": null},
+            {"topic": "Date et style", "question": "Et pendant ce concert de jazz manouche, on reste plutôt assis à écouter ou les gens dansent aussi ?", "follow_up_to": 2, "condition": "If jazz manouche is mentioned without describing seating or dancing."},
+            {"topic": "Lieu et trajet", "question": "Ça se passe où, dans une petite salle intimiste ou dans une grande salle de concert ?", "follow_up_to": null},
+            {"topic": "Lieu et trajet", "question": "Tu sais si on peut aller au Studio 88 en bus et surtout s'il y en a encore après le concert pour rentrer ?", "follow_up_to": 4, "condition": "If Studio 88 is named without outward and return transport details."},
+            {"topic": "Billets et organisation", "question": "Est-ce qu'il reste des places, et combien coûtent-elles ?", "follow_up_to": null},
+            {"topic": "Billets et organisation", "question": "Tu pensais qu'on y irait à deux ou est-ce que d'autres amis se joindront à nous ?", "follow_up_to": null},
+            {"topic": "Billets et organisation", "question": "Comment peut-on réserver nos places ensemble ?", "follow_up_to": null}
+          ]
         }
       ]
     },
@@ -9404,6 +10124,21 @@
             {"topic": "Programme", "question": "Le programme sera-t-il surtout consacré à un style de musique ou permettra-t-il d'en découvrir plusieurs ?", "follow_up_to": null},
             {"topic": "Programme", "question": "Quels artistes seront à l'affiche, et quels jours joueront-ils ?", "follow_up_to": null},
             {"topic": "Programme", "question": "Si je viens le vendredi, les concerts commencent à quelle heure et se terminent vers quelle heure ?", "follow_up_to": null},
+            {"topic": "Billets", "question": "Il faut compter combien pour venir une journée ou pour rester tout le week-end ?", "follow_up_to": null},
+            {"topic": "Billets", "question": "Avec le pass, je pourrais entrer et sortir librement ?", "follow_up_to": 6, "condition": "If a multi-day pass is offered, unless re-entry is already explained."},
+            {"topic": "Billets", "question": "Où peut-on acheter les billets, et y en aura-t-il à l'entrée ?", "follow_up_to": null}
+          ]
+        },
+        {
+          "group": "friend-music-festival-organizer",
+          "opening": "Salut ! J'ai bien envie de venir à ton festival de musique.",
+          "closing": "Merci ! Je vais regarder si je peux venir les trois jours avant de prendre mon billet.",
+          "questions": [
+            {"topic": "Dates et lieu", "question": "Tu l'organises quand, ton festival, et ça dure combien de jours ?", "follow_up_to": null},
+            {"topic": "Dates et lieu", "question": "Où auront lieu les concerts ?", "follow_up_to": null},
+            {"topic": "Programme", "question": "Et côté musique, on pourra écouter un peu de tout ou tu as choisi un style en particulier ?", "follow_up_to": null},
+            {"topic": "Programme", "question": "Quels artistes tu me conseilles de ne pas manquer, et ils passent quel jour ?", "follow_up_to": null},
+            {"topic": "Programme", "question": "Si je viens le vendredi, les concerts commencent à quelle heure et se terminent vers quelle heure ?", "follow_up_to": 4, "condition": "If Friday interests you and you only know the day, not the times."},
             {"topic": "Billets", "question": "Il faut compter combien pour venir une journée ou pour rester tout le week-end ?", "follow_up_to": null},
             {"topic": "Billets", "question": "Avec le pass, je pourrais entrer et sortir librement ?", "follow_up_to": 6, "condition": "If a multi-day pass is offered, unless re-entry is already explained."},
             {"topic": "Billets", "question": "Où peut-on acheter les billets, et y en aura-t-il à l'entrée ?", "follow_up_to": null}
@@ -9638,6 +10373,21 @@
             {"topic": "Sorties", "question": "Le chalet, c'est réservé à ceux qui en possèdent un, ou tes amis en louent parfois à plusieurs ?", "follow_up_to": 6, "condition": "If cottage weekends are mentioned; adapt to the outing described."},
             {"topic": "Sorties", "question": "Les sorties du week-end sont-elles plutôt organisées longtemps à l'avance ou décidées au dernier moment ?", "follow_up_to": null}
           ]
+        },
+        {
+          "group": "friend-canadian-weekend-customs",
+          "opening": "Salut ! Ça m'intéresserait de savoir ce que les gens font le week-end au Canada.",
+          "closing": "Merci ! Tes exemples me donnent une idée plus concrète des week-ends au Canada.",
+          "questions": [
+            {"topic": "Temps libre", "question": "Tu pourrais me décrire un samedi typique chez les Canadiens que tu connais ?", "follow_up_to": null},
+            {"topic": "Temps libre", "question": "Et le dimanche, le rythme est différent ou les gens gardent les mêmes habitudes ?", "follow_up_to": null},
+            {"topic": "Temps libre", "question": "Ce brunch, on le prend plutôt au restaurant ou chez soi ?", "follow_up_to": 2, "condition": "If they mention a Sunday brunch; adapt to the habit described."},
+            {"topic": "Sport", "question": "Dans ton entourage, quels sports pratique-t-on selon les saisons ?", "follow_up_to": null},
+            {"topic": "Sport", "question": "Le hockey, tes amis le pratiquent eux-mêmes ou ils suivent surtout les matchs ?", "follow_up_to": 4, "condition": "If hockey is mentioned; adapt to the sport they actually name."},
+            {"topic": "Sorties", "question": "Et quand tes amis ont envie de changer d'air le week-end, ils aiment bien faire quoi comme sortie ?", "follow_up_to": null},
+            {"topic": "Sorties", "question": "Quand ils partent au chalet, c'est un chalet de famille ou ils en louent un à plusieurs ?", "follow_up_to": 6, "condition": "If cottage weekends are mentioned; adapt to the outing described."},
+            {"topic": "Sorties", "question": "Les sorties du week-end sont-elles plutôt organisées longtemps à l'avance ou décidées au dernier moment ?", "follow_up_to": null}
+          ]
         }
       ]
     },
@@ -9672,6 +10422,21 @@
             {"topic": "Participation", "question": "Est-ce que l'entreprise prend les séances en charge ?", "follow_up_to": null},
             {"topic": "Participation", "question": "Est-ce qu'on s'engage à venir toutes les semaines ou on réserve selon ses disponibilités ?", "follow_up_to": null},
             {"topic": "Participation", "question": "Et pour réserver une place, je m'y prends comment ?", "follow_up_to": 7, "condition": "If booking is required and the method has not been explained."}
+          ]
+        },
+        {
+          "group": "employee-yoga-colleague-organizer",
+          "opening": "Salut ! J'aimerais en savoir un peu plus sur les séances de yoga que tu organises.",
+          "closing": "Merci, c'est très clair ! Je vais vérifier mon planning avant de m'inscrire.",
+          "questions": [
+            {"topic": "Contenu et niveau", "question": "Est-ce que les séances sont accessibles aux débutants, même si on n'a jamais fait de yoga ?", "follow_up_to": null},
+            {"topic": "Contenu et niveau", "question": "Comment se déroule une séance de yoga doux, entre les exercices physiques et les moments de relaxation ?", "follow_up_to": 1, "condition": "If gentle yoga is offered; substitute the type actually mentioned."},
+            {"topic": "Contenu et niveau", "question": "Combien de personnes participent à chaque séance, et est-ce que la personne qui l'anime peut aider chacun à corriger ses postures ?", "follow_up_to": null},
+            {"topic": "Organisation pratique", "question": "Où ont lieu les séances et à quels horaires, plutôt pendant la pause du midi ou après le travail ?", "follow_up_to": null},
+            {"topic": "Organisation pratique", "question": "Quel matériel faut-il apporter, par exemple un tapis ou une serviette, et qu'est-ce qui est fourni sur place ?", "follow_up_to": null},
+            {"topic": "Participation", "question": "Est-ce que l'entreprise prend entièrement les séances en charge ou est-ce qu'il reste une participation à payer ?", "follow_up_to": null},
+            {"topic": "Participation", "question": "Est-ce qu'on s'engage à venir toutes les semaines ou on réserve selon ses disponibilités ?", "follow_up_to": null},
+            {"topic": "Participation", "question": "Et pour réserver une place, comment faut-il s'y prendre et combien de temps à l'avance ?", "follow_up_to": 7, "condition": "If booking is required and its method or deadline remains unclear."}
           ]
         }
       ]
@@ -9723,6 +10488,21 @@
             {"topic": "Matériel et inscription", "question": "Combien coûte l'inscription, et paie-t-on pour toute une session ou à chaque cours ?", "follow_up_to": null},
             {"topic": "Matériel et inscription", "question": "Vous savez comment m'inscrire à la prochaine session, en ligne ou directement auprès de l'association ?", "follow_up_to": null}
           ]
+        },
+        {
+          "group": "neighbor-photography-association-class",
+          "opening": "Bonjour ! Je pense à prendre des cours de photo, moi aussi. J'aimerais bien avoir votre avis.",
+          "closing": "Merci pour votre aide ! Je vais consulter le site de l'association pour la prochaine session.",
+          "questions": [
+            {"topic": "Contenu et niveau", "question": "Pour apprendre à cadrer une photo ou à jouer avec la lumière, vous travaillez surtout en salle ou vous faites aussi des sorties ?", "follow_up_to": null},
+            {"topic": "Contenu et niveau", "question": "Est-ce que ces sorties conviennent aussi aux débutants ?", "follow_up_to": 1, "condition": "If photo outings are mentioned; otherwise ask about the activities actually described."},
+            {"topic": "Lieu et horaires", "question": "Où se déroulent les cours, et les sorties photo restent-elles dans le quartier ?", "follow_up_to": null},
+            {"topic": "Lieu et horaires", "question": "Et vous vous retrouvez quel jour, à quelle heure et pour combien de temps ?", "follow_up_to": null},
+            {"topic": "Matériel et inscription", "question": "Pour commencer, est-ce qu'un téléphone suffit ou faut-il déjà avoir un appareil photo ?", "follow_up_to": null},
+            {"topic": "Matériel et inscription", "question": "Mais si je veux apprendre à faire les réglages sur un appareil, vous savez si l'association peut m'en prêter un ?", "follow_up_to": 5, "condition": "If a phone is sufficient but you want to learn camera settings."},
+            {"topic": "Matériel et inscription", "question": "Vous avez payé combien, et on règle toute la session d'un coup ou à chaque cours ?", "follow_up_to": null},
+            {"topic": "Matériel et inscription", "question": "Vous savez comment m'inscrire à la prochaine session, en ligne ou directement auprès de l'association ?", "follow_up_to": null}
+          ]
         }
       ]
     },
@@ -9771,6 +10551,21 @@
             {"topic": "Participation et bilan", "question": "Avant de passer devant les caméras, tu as eu le temps de faire un essai ?", "follow_up_to": null},
             {"topic": "Participation et bilan", "question": "Et pendant l'enregistrement, qu'est-ce qui t'a mis le plus de pression ?", "follow_up_to": null},
             {"topic": "Participation et bilan", "question": "Et pour t'habituer au chrono, qu'est-ce que tu ferais avant le tournage si c'était à refaire ?", "follow_up_to": 6, "condition": "If the timer caused difficulty; adapt to the problem described."},
+            {"topic": "Participation et bilan", "question": "Avec le recul, qu'est-ce que cette expérience t'a apporté ?", "follow_up_to": null}
+          ]
+        },
+        {
+          "group": "friend-tv-game-participation",
+          "opening": "Salut ! Tu m'as donné envie de tenter ma chance au même jeu que toi. Raconte-moi un peu comment ça s'est passé !",
+          "closing": "Merci ! Je vais regarder le formulaire sur le site de la chaîne et réfléchir à ma vidéo.",
+          "questions": [
+            {"topic": "Contenu du jeu", "question": "Quel était le principe du jeu auquel tu as participé : un quiz, des épreuves pratiques ou un mélange des deux ?", "follow_up_to": null},
+            {"topic": "Inscription et sélection", "question": "Quelles conditions fallait-il remplir pour avoir le droit de s'inscrire ?", "follow_up_to": null},
+            {"topic": "Inscription et sélection", "question": "Tu as fait comment pour poser ta candidature : un simple formulaire ou aussi une vidéo et un entretien ?", "follow_up_to": null},
+            {"topic": "Participation et bilan", "question": "Le jour du jeu, ça t'a pris combien de temps en tout, en comptant les préparatifs ?", "follow_up_to": null},
+            {"topic": "Participation et bilan", "question": "Avant de passer devant les caméras, tu as eu le temps de faire un essai ?", "follow_up_to": 4, "condition": "If they were in a studio and haven't mentioned a practice round."},
+            {"topic": "Participation et bilan", "question": "Pendant la partie, qu'est-ce que tu as trouvé le plus difficile à gérer ?", "follow_up_to": null},
+            {"topic": "Participation et bilan", "question": "Si c'était à refaire, comment tu t'entraînerais pour répondre aussi vite sans te laisser stresser par le chrono ?", "follow_up_to": 6, "condition": "If the timer caused difficulty; adapt to the problem described."},
             {"topic": "Participation et bilan", "question": "Avec le recul, qu'est-ce que cette expérience t'a apporté ?", "follow_up_to": null}
           ]
         }
@@ -9873,6 +10668,21 @@
             {"topic": "Tarifs et inscription", "question": "Peut-on essayer un cours avant de s'inscrire ?", "follow_up_to": null},
             {"topic": "Tarifs et inscription", "question": "À qui dois-je m'adresser pour m'inscrire, au professeur ou à l'accueil du centre ?", "follow_up_to": null}
           ]
+        },
+        {
+          "group": "friend-weekly-theatre-class",
+          "opening": "Salut ! Tes cours de théâtre m'intéressent et j'aimerais savoir comment ça se passe.",
+          "closing": "Merci ! Je vais contacter le prof pour voir si je peux venir jeudi.",
+          "questions": [
+            {"topic": "Contenu et participation", "question": "Qu'est-ce que vous travaillez pendant les cours : plutôt l'improvisation, la voix ou des scènes préparées ?", "follow_up_to": null},
+            {"topic": "Contenu et participation", "question": "Pour ces scènes, il faut se lancer devant tout le monde dès le premier cours ?", "follow_up_to": 1, "condition": "If they mention scenes but haven't said when students perform for the group."},
+            {"topic": "Lieu et horaires", "question": "Quel jour et à quelle heure ont lieu les cours ?", "follow_up_to": null},
+            {"topic": "Lieu et horaires", "question": "Vous répétez où, dans un théâtre ou dans une salle du quartier ?", "follow_up_to": null},
+            {"topic": "Tarifs et inscription", "question": "Et toi, tu as payé combien pour la session, et ça représente combien de cours ?", "follow_up_to": null},
+            {"topic": "Tarifs et inscription", "question": "À ce tarif-là, il y a des textes ou du matériel à acheter en plus ?", "follow_up_to": 5, "condition": "If the fee is given without saying what is included."},
+            {"topic": "Tarifs et inscription", "question": "Tu sais si je pourrais venir essayer un jeudi avant de m'inscrire ?", "follow_up_to": null},
+            {"topic": "Tarifs et inscription", "question": "Et si ça me plaît, je m'inscris auprès du prof ou à l'accueil du centre ?", "follow_up_to": 7, "condition": "If a trial is possible but the enrolment process is unclear."}
+          ]
         }
       ]
     },
@@ -9923,6 +10733,21 @@
             {"topic": "Organisation de la sortie", "question": "Une fois qu'on saura qui vient, comment est-ce qu'on réserve pour être assis ensemble ?", "follow_up_to": null},
             {"topic": "Organisation de la sortie", "question": "Comment pourrait-on s'organiser pour le trajet ?", "follow_up_to": null}
           ]
+        },
+        {
+          "group": "colleague-invitation-unspecified-show",
+          "opening": "Salut, merci d'avoir pensé à moi ! Ça me dirait bien de venir avec toi.",
+          "closing": "Merci ! Je vérifie que je suis libre vendredi et je te donne ma réponse avant midi.",
+          "questions": [
+            {"topic": "Spectacle", "question": "Quel spectacle voudrais-tu aller voir : une pièce de théâtre, un concert ou autre chose ?", "follow_up_to": null},
+            {"topic": "Spectacle", "question": "De quoi ça parle, cette comédie ?", "follow_up_to": 1, "condition": "If they suggest a comedy play without describing the story."},
+            {"topic": "Lieu, horaire et prix", "question": "Dans quelle salle aura lieu la représentation ?", "follow_up_to": null},
+            {"topic": "Lieu, horaire et prix", "question": "On irait quel jour, et c'est de quelle heure à quelle heure ?", "follow_up_to": null},
+            {"topic": "Lieu, horaire et prix", "question": "Combien coûte une place, frais de réservation compris ?", "follow_up_to": null},
+            {"topic": "Organisation de la sortie", "question": "Tu pensais qu'on irait à deux ou d'autres personnes se joindraient à nous ?", "follow_up_to": null},
+            {"topic": "Organisation de la sortie", "question": "Tu as déjà pris des places ou on peut encore réserver ensemble pour être assis côte à côte ?", "follow_up_to": null},
+            {"topic": "Organisation de la sortie", "question": "Pour le trajet, tu préfères qu'on parte ensemble du bureau ou qu'on se retrouve devant la salle ?", "follow_up_to": null}
+          ]
         }
       ]
     },
@@ -9971,6 +10796,21 @@
             {"topic": "Horaires et matériel", "question": "Pour les cours, qu'est-ce qu'on doit apporter, comme un tapis ou une serviette, et qu'est-ce que le centre prête ?", "follow_up_to": null},
             {"topic": "Abonnement et essai", "question": "Combien paies-tu pour ton abonnement, et tu as choisi une formule mensuelle ou annuelle ?", "follow_up_to": null},
             {"topic": "Abonnement et essai", "question": "Quelles activités sont comprises dans cette formule, et lesquelles se paient en supplément ?", "follow_up_to": 6, "condition": "After an actual membership price is given, unless inclusions are already clear."},
+            {"topic": "Abonnement et essai", "question": "Tu sais si je peux essayer un cours sans prendre d'abonnement tout de suite ?", "follow_up_to": null}
+          ]
+        },
+        {
+          "group": "friend-sports-center-club-membership",
+          "opening": "Salut ! Ton centre sportif me tente bien. Avant de m'inscrire, j'aimerais avoir ton avis.",
+          "closing": "Merci, ça me donne envie d'essayer ! Je vais appeler le centre pour réserver un cours.",
+          "questions": [
+            {"topic": "Activités et ambiance", "question": "Qu'est-ce qu'on peut faire comme sport dans ton centre, et toi, tu as déjà eu l'occasion d'essayer un cours ?", "follow_up_to": null},
+            {"topic": "Activités et ambiance", "question": "Et pour ton premier cours, le prof t'a montré les mouvements ou il fallait tout de suite suivre le rythme du groupe ?", "follow_up_to": 1, "condition": "If your friend has tried a class without describing how beginners were helped."},
+            {"topic": "Activités et ambiance", "question": "Tu trouves l'ambiance plutôt conviviale ou compétitive, et est-ce facile de faire connaissance avec les autres membres ?", "follow_up_to": null},
+            {"topic": "Horaires et matériel", "question": "Tu connais les horaires en semaine et le week-end, notamment pour y aller avant ou après le travail ?", "follow_up_to": null},
+            {"topic": "Horaires et matériel", "question": "Pour les cours, qu'est-ce qu'on doit apporter, comme un tapis ou une serviette, et qu'est-ce que le centre prête ?", "follow_up_to": null},
+            {"topic": "Abonnement et essai", "question": "Et ton abonnement, tu le paies au mois ou à l'année, et ça te revient à combien ?", "follow_up_to": null},
+            {"topic": "Abonnement et essai", "question": "À ce prix-là, tu as accès à tout, même à la piscine, ou il y a des suppléments ?", "follow_up_to": 6, "condition": "If a pool and a price are mentioned without saying what's included."},
             {"topic": "Abonnement et essai", "question": "Tu sais si je peux essayer un cours sans prendre d'abonnement tout de suite ?", "follow_up_to": null}
           ]
         }
@@ -10023,6 +10863,21 @@
             {"topic": "Tarifs et essai", "question": "Est-ce qu'il serait possible de régler la session en plusieurs fois ?", "follow_up_to": 6, "condition": "After a session price is given, if instalments would help."},
             {"topic": "Tarifs et essai", "question": "Avant de choisir une formule, est-ce que je pourrais réserver un cours d'essai ?", "follow_up_to": null}
           ]
+        },
+        {
+          "group": "music-school-course-information",
+          "opening": "Bonjour ! J'aimerais prendre des cours de musique et j'hésite encore sur la formule.",
+          "closing": "Merci, c'est très clair ! Je vais voir quel créneau me conviendrait pour un essai.",
+          "questions": [
+            {"topic": "Cours et formules", "question": "Quels sont les instruments enseignés dans votre école ?", "follow_up_to": null},
+            {"topic": "Cours et formules", "question": "Et pour le piano, on a le choix entre des cours particuliers et des cours en petit groupe ?", "follow_up_to": 1, "condition": "If piano is offered, or adapt to another instrument they mention."},
+            {"topic": "Cours et formules", "question": "Pour quelqu'un qui débute complètement, quels seraient les avantages de chaque formule ?", "follow_up_to": 2, "condition": "If both formats are offered without comparing their benefits for beginners."},
+            {"topic": "Créneaux et instruments", "question": "Et pour ces deux formules, quels créneaux proposez-vous en fin de journée ou le samedi ?", "follow_up_to": null},
+            {"topic": "Créneaux et instruments", "question": "Peut-on louer un instrument auprès de l'école au lieu d'en acheter un immédiatement ?", "follow_up_to": null},
+            {"topic": "Tarifs et essai", "question": "Quels sont les tarifs des leçons individuelles et d'une session de cours collectifs ?", "follow_up_to": null},
+            {"topic": "Tarifs et essai", "question": "Est-ce qu'il serait possible de régler la session en plusieurs fois ?", "follow_up_to": 6, "condition": "If a full course price is quoted without mentioning payment options."},
+            {"topic": "Tarifs et essai", "question": "Avant de choisir une formule, est-ce que je pourrais réserver un cours d'essai ?", "follow_up_to": null}
+          ]
         }
       ]
     },
@@ -10056,6 +10911,21 @@
             {"topic": "Tenue et petite attention", "question": "Qu'est-ce que je pourrais apporter pour remercier les hôtes ?", "follow_up_to": null},
             {"topic": "Tenue et petite attention", "question": "Pour ce dessert, y a-t-il des aliments à éviter ?", "follow_up_to": 5, "condition": "If they suggest bringing dessert; adapt to the proposed food."},
             {"topic": "Habitudes sur place", "question": "À l'arrivée, y a-t-il des habitudes à respecter chez les hôtes, par exemple pour les chaussures ?", "follow_up_to": null},
+            {"topic": "Habitudes sur place", "question": "Vers quelle heure vaut-il mieux partir pour ne pas déranger les hôtes ?", "follow_up_to": null}
+          ]
+        },
+        {
+          "group": "new-quebec-resident-first-party",
+          "opening": "Salut, merci de m'avoir invité ! C'est ma première fête ici au Québec, alors je compte sur toi pour me conseiller.",
+          "closing": "Merci, ça me rassure ! Je vais m'occuper du dessert et penser à prendre mes chaussons.",
+          "questions": [
+            {"topic": "Organisation de la soirée", "question": "C'est pour une occasion particulière ou juste pour passer une soirée entre amis ?", "follow_up_to": null},
+            {"topic": "Organisation de la soirée", "question": "La fête a lieu quel jour, et à partir de quelle heure peut-on arriver ?", "follow_up_to": null},
+            {"topic": "Organisation de la soirée", "question": "Où est-ce qu'on se retrouve ?", "follow_up_to": null},
+            {"topic": "Tenue et petite attention", "question": "Quel genre de tenue conviendrait : quelque chose de décontracté ou de plus habillé ?", "follow_up_to": null},
+            {"topic": "Tenue et petite attention", "question": "Qu'est-ce que je pourrais apporter pour remercier les hôtes ?", "follow_up_to": null},
+            {"topic": "Tenue et petite attention", "question": "Pour ce dessert, y a-t-il des aliments à éviter ?", "follow_up_to": 5, "condition": "If they suggest bringing dessert; adapt to the proposed food."},
+            {"topic": "Habitudes sur place", "question": "Et chez eux, on enlève ses chaussures en entrant ou on peut les garder ?", "follow_up_to": null},
             {"topic": "Habitudes sur place", "question": "Vers quelle heure vaut-il mieux partir pour ne pas déranger les hôtes ?", "follow_up_to": null}
           ]
         }

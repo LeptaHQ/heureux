@@ -453,6 +453,46 @@ class TacheTwoDialogueCorpusTests(SimpleTestCase):
         self.assertEqual(dialogue.questions[6].follow_up_to, 6)
         self.assertNotIn("à la canadienne", dialogue.closing)
 
+    def test_sport_reception_explores_the_club_before_recommending_specific_activities(self):
+        dialogues = [
+            row for row in load_tache_two_dialogues().values()
+            if row.group == "sport-club-reception-choose-activity"
+        ]
+        self.assertEqual(len(dialogues), 9)
+        for row in dialogues:
+            offer, goal, comparison, hours, sessions, cost, equipment, trial = row.questions
+            self.assertEqual(offer.question, "Quelles activités sportives proposez-vous dans votre club ?")
+            self.assertNotIn("cours", row.opening)
+            self.assertIn("accès libre", offer.answer)
+            self.assertIn("gagner en souplesse", goal.question)
+            self.assertIn("vous me conseilleriez", goal.question)
+            self.assertEqual(comparison.follow_up_to, 2)
+            for activity in ("pilates", "gymnastique douce"):
+                self.assertIn(activity, goal.answer)
+                self.assertIn(activity, comparison.question)
+            self.assertIn("horaires d'ouverture", hours.question)
+            self.assertIn("quand je veux", hours.question)
+            self.assertIn("horaires fixes", hours.answer)
+            self.assertEqual(sessions.follow_up_to, 4)
+            self.assertIn("créneaux", sessions.question)
+            self.assertIn("deux fois par semaine", cost.question)
+            self.assertIn("apporter", equipment.question)
+            self.assertIn("fournissez", equipment.question)
+            self.assertIn("séance d'essai", trial.question)
+
+    def test_festival_ticket_transfer_does_not_require_a_sale(self):
+        row = next(
+            row for row in load_tache_two_dialogues().values()
+            if row.group == "colleague-unusable-music-festival-tickets"
+        )
+        self.assertIn("si vous les vendez", row.questions[1].question)
+        transfer, payment = row.questions[6:]
+        self.assertIn("transférer un billet", transfer.question)
+        self.assertNotIn("revente", transfer.question)
+        self.assertIn("revente", transfer.answer)
+        self.assertEqual(payment.follow_up_to, 7)
+        self.assertIn("resale", payment.condition)
+
     def test_city_article_question_and_cue_focus_on_a_useful_reader_difficulty(self):
         dialogue = next(
             row for row in load_tache_two_dialogues().values()

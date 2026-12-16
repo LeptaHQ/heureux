@@ -391,10 +391,12 @@ class TacheTwoLocationCorpusTests(SimpleTestCase):
         self.assertIn("code d'accès", watch.questions[4].question)
         self.assertIn("chauffage", watch.questions[5].answer)
         nephews = by_group["friend-entertain-visiting-nephews"]
-        self.assertIn("différents âges", nephews.questions[4].question)
-        self.assertIn("quel budget", nephews.questions[7].question)
-        self.assertIn("enfants et des adultes", nephews.questions[7].question)
-        self.assertIn("parties courtes", nephews.questions[3].question)
+        self.assertIn("adapter à leur âge", nephews.questions[0].question)
+        self.assertIn("règles simples", nephews.questions[3].question)
+        self.assertIn("conditions d'âge et de taille", nephews.questions[4].answer)
+        self.assertIn("atelier compris", nephews.questions[7].question)
+        self.assertIn("tu avais payé combien par enfant et par adulte", nephews.questions[7].question)
+        self.assertEqual(nephews.questions[7].follow_up_to, 6)
         visit = by_group["visit-colleague-minor-accident"]
         self.assertIn("vous aider à la maison", visit.questions[6].question)
         self.assertIn("passer au supermarché pour vous", visit.questions[7].question)
@@ -1898,7 +1900,7 @@ class PublishedTacheTwoHighlightTests(TestCase):
             "neighbor-child-one-day-care": (2, {1: 1, 6: 6, 7: 7}),
             "neighbor-environmental-association-volunteering": (2, {1: 1, 3: 3, 5: 5, 6: 6}),
             "neighbor-home-childcare-provider-referral": (2, {1: 1, 2: 2, 3: 3, 5: 5, 8: 8}),
-            "visit-colleague-minor-accident": (2, {1: 1, 2: 2, 4: 4}),
+            "visit-colleague-minor-accident": (2, {1: 1}),
         }
         for group, (revision, mapping) in cases.items():
             with self.subTest(group=group):
@@ -1960,12 +1962,12 @@ class PublishedTacheTwoHighlightTests(TestCase):
 
     def test_sport_dialogue_review_moves_only_highlights_on_retained_questions(self):
         cases = {
-            "sport-club-reception-choose-activity": (5, {2: 2, 3: 3, 4: 8, 5: 7, 6: 5}),
-            "friend-sports-center-club-membership": (2, {3: 3, 4: 4, 5: 5, 8: 8}),
+            "sport-club-reception-choose-activity": (5, {}),
+            "friend-sports-center-club-membership": (2, {3: 3, 4: 4}),
             "station-stranger-mountain-passion": (3, {1: 1, 5: 3, 6: 6}),
-            "neighbor-vancouver-running-race": (4, {1: 1, 3: 4, 4: 5, 5: 6, 7: 7}),
-            "acquaintance-hiking-walking-club": (3, {1: 1, 2: 2, 3: 3, 4: 4, 6: 6, 7: 7, 8: 8}),
-            "neighbor-municipal-pool-information": (4, {2: 2, 3: 3, 5: 6, 8: 4}),
+            "neighbor-vancouver-running-race": (4, {3: 4, 4: 5, 5: 6, 7: 7}),
+            "acquaintance-hiking-walking-club": (3, {1: 1, 3: 3, 4: 4, 6: 6, 8: 8}),
+            "neighbor-municipal-pool-information": (4, {2: 2, 3: 3, 8: 4}),
             "neighbor-community-sports-instructor": (3, {2: 2, 3: 4, 7: 8}),
             "friend-canada-cross-country-skiing": (3, {1: 1, 5: 5, 7: 7, 8: 8}),
             "municipal-pool-learn-swimming-reception": (3, {1: 1, 2: 2, 5: 5, 8: 8}),
@@ -1975,6 +1977,35 @@ class PublishedTacheTwoHighlightTests(TestCase):
             with self.subTest(group=group):
                 self.assert_revision_highlights_preserved(group, mapping, revision=revision)
             Annotation.objects.filter(user=self.user).delete()
+
+    def test_public_model_highlights_follow_moved_questions_even_when_both_neighbours_change(self):
+        self.configure_group("new-quebec-resident-first-party")
+        self.old = catalogue.tache_two_location_history()[self.current.group].revisions[2]
+        content = dialogue_response(self.current)
+        for surface, suffix in (("detail", ""), ("back", ":back")):
+            with self.subTest(surface=surface):
+                mark = self.highlight(
+                    3, surface=surface, source_key=variant_annotation_key(self.prompt, content) + suffix,
+                    body="My meeting place question.", study_later=True,
+                )
+                self.assertIn(mark.pk, {row["id"] for row in self.fetch()})
+                self.assert_current(mark, surface)
+                rendered = _render_questions(self.prompt, content, surface, [self.prompt])
+                self.assertEqual((mark.start_offset, mark.end_offset), rendered.fields[(4, "question")])
+                self.assertEqual(mark.body, "My meeting place question.")
+                self.assertTrue(mark.study_later)
+
+    def test_public_model_keeps_a_selection_on_a_rewritten_question_off_the_new_wording(self):
+        self.configure_group("friend-sports-center-club-membership")
+        self.old = catalogue.tache_two_location_history()[self.current.group].revisions[3]
+        mark = self.highlight(
+            1, "faire comme sport dans ton centre",
+            source_key=variant_annotation_key(self.prompt, dialogue_response(self.current)),
+            body="My original wording.",
+        )
+        before = Annotation.objects.filter(pk=mark.pk).values().get()
+        self.assertNotIn(mark.pk, {row["id"] for row in self.fetch()})
+        self.assertEqual(Annotation.objects.filter(pk=mark.pk).values().get(), before)
 
     def test_leisure_enrichments_preserve_unchanged_questions_and_archive_rewritten_highlights(self):
         revisions = {

@@ -61,17 +61,17 @@
       "group": "canadian-friend-wedding-guest-preparation",
       "register": "tu",
       "note": "You are invited to a Canadian female friend's upcoming wedding and ask another friend for guidance. Use tu with that friend and future forms for arrangements. Distinguish the ceremony from the reception, learn the guests' role, and ask about attire and gifts. The couple's choices are not universal Canadian rules. Une liste de cadeaux is a gift registry; échange de vœux means an exchange of vows. Dates and arrangements are illustrative.",
-      "opening": "Salut ! J'aimerais bien me préparer pour le mariage auquel je suis invité.",
-      "closing": "Merci pour tes conseils ! Je vais me préparer en tenant compte des souhaits des mariés.",
+      "opening": "Salut ! J'ai hâte d'aller à ce mariage, mais j'aimerais bien savoir à quoi m'attendre.",
+      "closing": "Merci ! Je vais regarder la liste et faire livrer le cadeau chez eux.",
       "questions": [
-        {"topic": "Déroulement de la cérémonie", "question": "Quand aura lieu la cérémonie ?", "answer": "Samedi 4 juillet, à quatorze heures.", "follow_up_to": null},
-        {"topic": "Déroulement de la cérémonie", "question": "La cérémonie et la réception auront-elles lieu au même endroit ?", "answer": "Non, la cérémonie se déroulera à la salle municipale, puis la réception aura lieu dans un hôtel voisin.", "follow_up_to": null},
-        {"topic": "Déroulement de la cérémonie", "question": "Comment se déroulera la cérémonie, et les invités seront-ils amenés à participer ?", "answer": "Il y aura un échange de vœux et quelques lectures. Les invités écouteront, puis seront appelés pour les photos ; aucune intervention n'est attendue de toi.", "follow_up_to": null},
-        {"topic": "Invités et tenue", "question": "Qui sera présent au mariage : surtout la famille ou aussi beaucoup d'amis ?", "answer": "La famille proche des mariés et une cinquantaine d'amis ; ce ne sera donc pas uniquement une réunion de famille.", "follow_up_to": null},
-        {"topic": "Invités et tenue", "question": "Quelle tenue les mariés souhaitent-ils pour leurs invités ?", "answer": "Une tenue élégante, mais pas forcément très formelle.", "follow_up_to": null},
-        {"topic": "Cadeau", "question": "Les mariés ont-ils exprimé une préférence pour les cadeaux, comme une liste ou une contribution à un projet ?", "answer": "Ils ont prévu une liste de cadeaux pour leur nouvel appartement ; ils préfèrent qu'on choisisse quelque chose dessus.", "follow_up_to": null},
-        {"topic": "Cadeau", "question": "Est-ce qu'il y a aussi des articles adaptés à un petit budget sur cette liste ?", "answer": "Oui, plusieurs objets coûtent entre 20 et 40 $.", "follow_up_to": 6, "condition": "If a gift list is mentioned without affordable options."},
-        {"topic": "Cadeau", "question": "Pour un cadeau choisi sur la liste, vaut-il mieux le faire livrer chez eux ou l'apporter le jour du mariage ?", "answer": "Les deux leur conviennent : on peut le faire livrer directement chez eux ou l'apporter à la réception.", "follow_up_to": null}
+        {"topic": "Déroulement de la cérémonie", "question": "La cérémonie commence à quelle heure, et tu me conseilles d'arriver combien de temps avant ?", "answer": "Ça commence à 14 h à la salle municipale. Je te conseille d'y être un quart d'heure avant.", "follow_up_to": null},
+        {"topic": "Déroulement de la cérémonie", "question": "Tu sais comment va se passer la cérémonie et si les invités auront un rôle à jouer ?", "answer": "Il y aura un échange de vœux, puis deux amis liront un texte. Les autres invités n'auront rien à préparer.", "follow_up_to": null},
+        {"topic": "Déroulement de la cérémonie", "question": "Et après la cérémonie, les mariés ont prévu une réception sur place ou ailleurs ?", "answer": "Oui, dans un hôtel à deux rues de là. On peut y aller à pied en cinq minutes.", "follow_up_to": null},
+        {"topic": "Invités et tenue", "question": "Qui sera présent au mariage : surtout la famille ou aussi beaucoup d'amis ?", "answer": "Les deux familles seront là, mais il y aura aussi une bonne cinquantaine d'amis, dont plusieurs qu'on connaît.", "follow_up_to": null},
+        {"topic": "Invités et tenue", "question": "Quelle tenue les mariés souhaitent-ils pour leurs invités ?", "answer": "Sur le faire-part, ils ont écrit « tenue de ville ». Pas besoin de venir en tenue de gala.", "follow_up_to": null},
+        {"topic": "Cadeau", "question": "Ils ont fait une liste de cadeaux ou ils préféreraient qu'on participe à un projet ?", "answer": "Ils ont mis en ligne une liste de choses qui leur manquent pour leur nouvel appartement.", "follow_up_to": null},
+        {"topic": "Cadeau", "question": "Est-ce qu'il y a aussi des articles adaptés à un petit budget sur cette liste ?", "answer": "Oui, il y a des verres et des petits plats entre 20 et 40 $.", "follow_up_to": 6, "condition": "If a gift list is mentioned without affordable options."},
+        {"topic": "Cadeau", "question": "Pour un cadeau choisi sur la liste, vaut-il mieux le faire livrer chez eux ou l'apporter le jour du mariage ?", "answer": "Ils préfèrent la livraison à domicile. Comme ça, ils n'auront pas à tout transporter après la fête.", "follow_up_to": 6, "condition": "If there's a registry and delivery arrangements are unclear."}
       ]
     },
     {
@@ -128,18 +128,18 @@
     {
       "group": "neighbor-home-music-tutor-advice",
       "register": "vous",
-      "note": "Your neighbour knows, or takes lessons with, a teacher offering music lessons at home. They can advise you, but current availability and prices should be confirmed with the teacher. Ask about instruments, level, experience, scheduling and equipment. Use vous with the neighbour; do not treat them as a school receptionist.",
-      "opening": "Bonjour ! Les cours de musique à domicile dont vous m'avez parlé m'intéressent.",
-      "closing": "Merci pour votre aide. Je pourrai contacter le professeur pour confirmer les disponibilités.",
+      "note": "Your neighbour takes music lessons at home or knows a teacher who travels to students' homes. Use vous. Ask about the teacher's background, instruments and experience with beginners. Find out how often lessons take place and whether the price includes travel. If the neighbour doesn't know the current schedule, ask to be put in touch with the teacher rather than expecting a booking.",
+      "opening": "Bonjour ! J'aimerais bien prendre des cours de musique chez moi. Vous connaissez un professeur qui se déplace, je crois.",
+      "closing": "Merci beaucoup ! Je vais lui demander si on peut convenir d'un premier cours.",
       "questions": [
-        {"topic": "Professeur et niveau", "question": "Quels instruments ce professeur enseigne-t-il ?", "answer": "Le piano et la guitare.", "follow_up_to": null},
-        {"topic": "Professeur et niveau", "question": "Ses cours de guitare sont-ils accessibles aux débutants, même sans connaître le solfège ?", "answer": "Oui, il accompagne aussi des personnes qui n'ont jamais joué ni lu de partition. Il leur explique les notions nécessaires au fur et à mesure.", "follow_up_to": 1, "condition": "If guitar is taught; substitute the instrument that interests you."},
-        {"topic": "Professeur et niveau", "question": "Quelle expérience a-t-il dans l'enseignement de la musique ?", "answer": "Il enseigne depuis plusieurs années et a aussi travaillé dans une école de musique.", "follow_up_to": null},
-        {"topic": "Organisation", "question": "À quelle fréquence propose-t-il les cours : chaque semaine ou à un rythme plus souple ?", "answer": "En général, c'est une séance par semaine, mais il peut espacer les leçons selon les objectifs et les disponibilités de chacun.", "follow_up_to": null},
+        {"topic": "Professeur et niveau", "question": "Quels instruments ce professeur enseigne-t-il ?", "answer": "Il donne des cours de piano et de guitare à domicile.", "follow_up_to": null},
+        {"topic": "Professeur et niveau", "question": "Ses cours de guitare sont-ils accessibles aux débutants, même sans connaître le solfège ?", "answer": "Oui, il a appris à une amie à jouer ses premiers accords alors qu'elle ne savait pas lire une partition.", "follow_up_to": 1, "condition": "If guitar is taught; substitute the instrument that interests you."},
+        {"topic": "Professeur et niveau", "question": "Vous savez depuis combien de temps il enseigne et s'il a déjà travaillé dans une école de musique ?", "answer": "Ça fait huit ans qu'il enseigne. Il a passé six ans dans une école de musique avant de se mettre à son compte.", "follow_up_to": null},
+        {"topic": "Organisation", "question": "Il vient toutes les semaines ou on peut aussi prendre un cours tous les quinze jours ?", "answer": "En général, il vient une fois par semaine. Je connais aussi quelqu'un qui le voit un samedi sur deux.", "follow_up_to": null},
         {"topic": "Organisation", "question": "Et si je voulais commencer bientôt, vous savez quels créneaux il a de libres ?", "answer": "Il me semble qu'il lui reste de la place le mercredi soir, mais c'est à confirmer avec lui.", "follow_up_to": null},
-        {"topic": "Tarif et premier cours", "question": "Quel est le tarif d'un cours à domicile, et le déplacement est-il compris ?", "answer": "La dernière fois que j'ai demandé, c'était 35 $ pour une heure, déplacement compris dans notre quartier. Il faudra confirmer son tarif actuel avec lui.", "follow_up_to": null},
+        {"topic": "Tarif et premier cours", "question": "Quel est le tarif d'un cours à domicile, et le déplacement est-il compris ?", "answer": "La dernière fois que je lui ai demandé, c'était 35 $ pour une heure. Dans notre quartier, il ne facturait pas le déplacement en plus.", "follow_up_to": null},
         {"topic": "Tarif et premier cours", "question": "Pour une première leçon, faut-il déjà avoir un instrument chez soi ?", "answer": "Il peut apporter une guitare pour vous faire essayer, mais pour le piano il faut avoir un clavier chez soi.", "follow_up_to": null},
-        {"topic": "Tarif et premier cours", "question": "Vous pourriez me mettre en contact avec lui pour que je vérifie ses disponibilités ?", "answer": "Bien sûr, je peux vous transmettre ses coordonnées.", "follow_up_to": null}
+        {"topic": "Tarif et premier cours", "question": "Vous pourriez me mettre en contact avec lui pour que je vérifie ses disponibilités ?", "answer": "Bien sûr, je peux lui transmettre votre numéro pour qu'il vous rappelle.", "follow_up_to": null}
       ]
     },
     {
@@ -230,18 +230,18 @@
     {
       "group": "friend-weekly-theatre-class",
       "register": "tu",
-      "note": "Your friend already attends weekly theatre classes and you are considering joining. Weekly frequency is given: ask for the specific day and time rather than confirming it again. Explore content, participation, venue, cost and a possible trial. Your friend is a participant, not school management. Use tu; vous in the content question refers to the whole class.",
+      "note": "Your friend takes weekly theatre classes and you want to enrol. Ask what they do in class and how soon a newcomer has to perform. Find out the day, time, venue, price and how to try a class. Use tu with your friend. Vous in questions about rehearsals refers to the group. Follow the actual exercise and trial arrangements they describe.",
       "opening": "Salut ! Tes cours de théâtre m'intéressent et j'aimerais savoir comment ça se passe.",
-      "closing": "Merci pour ces infos ! Je vais voir si je peux essayer un cours avant de m'inscrire.",
+      "closing": "Merci ! Je vais contacter le prof pour voir si je peux venir jeudi.",
       "questions": [
-        {"topic": "Contenu et participation", "question": "Qu'est-ce que vous travaillez pendant les cours : plutôt l'improvisation, la voix ou des scènes préparées ?", "answer": "Un peu des trois : on travaille la voix, on improvise et on prépare de courtes scènes en groupe.", "follow_up_to": null},
-        {"topic": "Contenu et participation", "question": "Pour ces scènes, il faut se lancer devant tout le monde dès le premier cours ?", "answer": "Non, on commence par des exercices à deux. Les petites scènes devant les autres viennent plus tard.", "follow_up_to": 1, "condition": "If acted scenes are part of the course."},
-        {"topic": "Lieu et horaires", "question": "Quel jour et à quelle heure ont lieu les cours ?", "answer": "Le jeudi, de dix-neuf heures à vingt et une heures.", "follow_up_to": null},
-        {"topic": "Lieu et horaires", "question": "Où se trouve la salle de cours, dans un théâtre ou dans un centre de quartier ?", "answer": "C'est au centre culturel, près de l'arrêt de bus principal, et non dans un théâtre.", "follow_up_to": null},
-        {"topic": "Tarifs et inscription", "question": "Combien coûte la session, et combien de semaines de cours comprend-elle ?", "answer": "J'ai payé 180 $ pour une session de douze semaines de cours.", "follow_up_to": null},
+        {"topic": "Contenu et participation", "question": "Qu'est-ce que vous travaillez pendant les cours : plutôt l'improvisation, la voix ou des scènes préparées ?", "answer": "On commence par des exercices de voix et un peu d'improvisation. En ce moment, on prépare aussi de petites scènes à deux.", "follow_up_to": null},
+        {"topic": "Contenu et participation", "question": "Pour ces scènes, il faut se lancer devant tout le monde dès le premier cours ?", "answer": "Non, on répète d'abord avec un partenaire. On joue devant les autres seulement quand on se sent prêt.", "follow_up_to": 1, "condition": "If they mention scenes but haven't said when students perform for the group."},
+        {"topic": "Lieu et horaires", "question": "Quel jour et à quelle heure ont lieu les cours ?", "answer": "Le jeudi, de 19 h à 21 h.", "follow_up_to": null},
+        {"topic": "Lieu et horaires", "question": "Vous répétez où, dans un théâtre ou dans une salle du quartier ?", "answer": "Dans la grande salle du centre culturel, juste en face de la bibliothèque.", "follow_up_to": null},
+        {"topic": "Tarifs et inscription", "question": "Et toi, tu as payé combien pour la session, et ça représente combien de cours ?", "answer": "J'ai payé 180 $ pour douze cours, donc ça me revient à 15 $ la soirée.", "follow_up_to": null},
         {"topic": "Tarifs et inscription", "question": "À ce tarif-là, il y a des textes ou du matériel à acheter en plus ?", "answer": "Non, le prof fournit les textes et on n'a rien d'autre à acheter.", "follow_up_to": 5, "condition": "If the fee is given without saying what is included."},
-        {"topic": "Tarifs et inscription", "question": "Peut-on essayer un cours avant de s'inscrire ?", "answer": "Oui, le premier cours peut servir d'essai, à condition de prévenir le professeur.", "follow_up_to": null},
-        {"topic": "Tarifs et inscription", "question": "À qui dois-je m'adresser pour m'inscrire, au professeur ou à l'accueil du centre ?", "answer": "À l'accueil du centre culturel ; ils gèrent les inscriptions, même si on prévient le professeur pour l'essai.", "follow_up_to": null}
+        {"topic": "Tarifs et inscription", "question": "Tu sais si je pourrais venir essayer un jeudi avant de m'inscrire ?", "answer": "Oui, c'est ce que j'ai fait. Il suffit de prévenir le prof pour qu'il te garde une place.", "follow_up_to": null},
+        {"topic": "Tarifs et inscription", "question": "Et si ça me plaît, je m'inscris auprès du prof ou à l'accueil du centre ?", "answer": "Pour l'inscription, c'est à l'accueil. C'est là que j'ai rempli la fiche et payé la session.", "follow_up_to": 7, "condition": "If a trial is possible but the enrolment process is unclear."}
       ]
     },
     {
@@ -266,16 +266,16 @@
       "register": "tu",
       "note": "You need a film to present in your cultural association's magazine. Ask your friend about a film they liked: genre, story, actors and opinions, plus viewing place and price where specified. You are not necessarily organizing an outing together. Use tu; avoid asking again for details already volunteered.",
       "opening": "Salut ! Je cherche un film à présenter dans la revue de mon association culturelle.",
-      "closing": "Merci pour ton avis ! J'ai maintenant une piste concrète pour préparer mon article.",
+      "closing": "Merci ! Je vais essayer de le voir pour pouvoir parler du parcours de la danseuse dans mon article.",
       "questions": [
-        {"topic": "Choix du film", "question": "Parmi les films que tu as aimés, lequel ferait un bon sujet pour mon article ?", "answer": "En corps, de Cédric Klapisch.", "follow_up_to": null},
-        {"topic": "Choix du film", "question": "C'est plutôt un drame, une comédie ou un mélange des deux ?", "answer": "Une comédie dramatique : le sujet est parfois dur, mais il y a aussi de l'humour.", "follow_up_to": null},
-        {"topic": "Histoire et avis", "question": "Quelle est l'histoire, sans dévoiler la fin ?", "answer": "Une danseuse classique blessée découvre la danse contemporaine et cherche une nouvelle voie.", "follow_up_to": null},
-        {"topic": "Histoire et avis", "question": "Dans le parcours de cette danseuse, qu'est-ce qui t'a le plus touché ?", "answer": "Le fait qu'elle ne cherche pas seulement à retrouver son niveau d'avant. Elle découvre qu'elle peut danser autrement.", "follow_up_to": 3, "condition": "After the plot is outlined; adapt the reference to its actual subject."},
-        {"topic": "Histoire et avis", "question": "Quels acteurs t'ont marqué, et qu'as-tu pensé de leur façon de jouer ?", "answer": "Marion Barbeau rend les scènes de danse très crédibles ; j'ai aussi aimé l'humour qu'apporte Denis Podalydès.", "follow_up_to": null},
-        {"topic": "Lieu et prix", "question": "Où l'as-tu vu, et était-ce une séance ordinaire ou une projection spéciale ?", "answer": "Au cinéma de mon quartier, pendant une soirée consacrée au cinéma français.", "follow_up_to": null},
-        {"topic": "Lieu et prix", "question": "Combien avais-tu payé pour cette séance, et avais-tu bénéficié d'un tarif réduit ?", "answer": "12 $, sans réduction particulière.", "follow_up_to": 6, "condition": "If they saw it at a paid screening."},
-        {"topic": "Lieu et prix", "question": "Pour les lecteurs qui voudraient le voir maintenant, tu leur conseillerais de chercher une séance ou de le louer en ligne ?", "answer": "C'était une projection ponctuelle. Je regarderais d'abord si le film est disponible en location en ligne.", "follow_up_to": null}
+        {"topic": "Choix du film", "question": "Parmi les films que tu as aimés, lequel ferait un bon sujet pour mon article ?", "answer": "Je dirais « En corps », de Cédric Klapisch. Je crois que tu aurais pas mal de choses à raconter sur ce film.", "follow_up_to": null},
+        {"topic": "Choix du film", "question": "C'est plutôt un drame, une comédie ou un mélange des deux ?", "answer": "C'est une comédie dramatique. Le sujet est parfois dur, mais il y a aussi beaucoup d'humour.", "follow_up_to": null},
+        {"topic": "Histoire et avis", "question": "Quelle est l'histoire, sans dévoiler la fin ?", "answer": "C'est l'histoire d'une danseuse classique qui se blesse et qui, pendant sa convalescence, découvre la danse contemporaine.", "follow_up_to": null},
+        {"topic": "Histoire et avis", "question": "Dans le parcours de cette danseuse, qu'est-ce qui t'a le plus touché ?", "answer": "Au début, elle ne pense qu'à retrouver son niveau d'avant. Ce qui m'a touché, c'est de la voir reprendre plaisir à danser autrement.", "follow_up_to": 3, "condition": "After the plot is outlined; adapt the reference to its actual subject."},
+        {"topic": "Histoire et avis", "question": "Quels acteurs t'ont marqué, et qu'as-tu pensé de leur façon de jouer ?", "answer": "Marion Barbeau, surtout. Même sans parler, elle arrive à nous faire sentir la frustration de la danseuse, et Denis Podalydès apporte beaucoup d'humour dans le rôle du père.", "follow_up_to": null},
+        {"topic": "Lieu et prix", "question": "Tu l'as vu où, au cinéma, à la télé ou sur une plateforme ?", "answer": "Au cinéma de mon quartier, pendant une soirée consacrée aux films français.", "follow_up_to": null},
+        {"topic": "Lieu et prix", "question": "Ton billet t'a coûté combien, et c'était le tarif normal ou tu avais une réduction ?", "answer": "J'ai payé 12 $ pour la séance, c'était le plein tarif.", "follow_up_to": 6, "condition": "If they saw it at a screening and haven't mentioned the price."},
+        {"topic": "Lieu et prix", "question": "Pour les lecteurs qui voudraient le voir maintenant, tu leur conseillerais de chercher une séance ou de le louer en ligne ?", "answer": "C'était une séance unique. À leur place, je regarderais d'abord si on peut le louer en ligne.", "follow_up_to": null}
       ]
     },
     {
@@ -300,16 +300,16 @@
       "register": "vous",
       "note": "You want to organize a neighbours' party and ask your neighbour for advice, not tickets to an existing event. Use vous. Compare a manageable guest list, venue and timing before discussing shared food, costs, music and an icebreaker. A suggested room still needs availability and rental terms checked; no permission is assumed. Buffet partagé means a potluck buffet, and jeu de présentation means an introductory icebreaker. Follow the actual suggestions.",
       "opening": "Bonjour ! J'aimerais organiser une fête entre voisins et profiter de vos conseils.",
-      "closing": "Merci pour vos idées. Je vais vérifier le lieu et proposer une date aux voisins.",
+      "closing": "Merci pour vos idées ! Je vais me renseigner sur la salle avant de distribuer les invitations.",
       "questions": [
-        {"topic": "Invités", "question": "Pour une première fête, vaudrait-il mieux inviter tous les voisins concernés ou commencer par les voisins les plus proches ?", "answer": "Je commencerais par les voisins les plus proches, pour garder une première rencontre facile à organiser.", "follow_up_to": null},
-        {"topic": "Invités", "question": "Pour joindre ces voisins proches sans oublier personne, vaudrait-il mieux passer les voir ou laisser un mot ?", "answer": "Un petit mot dans les boîtes aux lettres, avec un contact pour répondre, serait simple.", "follow_up_to": 1, "condition": "If nearby neighbours are suggested and invitation methods remain unspecified."},
-        {"topic": "Lieu et moment", "question": "Quel lieu pourrait convenir à cette fête sans gêner les habitants qui n'y participent pas ?", "answer": "La salle du centre de quartier, si elle est disponible à la location ; elle éviterait de faire du bruit dans les parties communes de l'immeuble.", "follow_up_to": null},
-        {"topic": "Lieu et moment", "question": "Quel moment serait le plus pratique pour que les voisins puissent venir, même avec des enfants ?", "answer": "Un samedi en fin d'après-midi permettrait aux familles de passer sans finir trop tard.", "follow_up_to": null},
-        {"topic": "Repas et animations", "question": "Quel type de repas serait le plus facile à prévoir sans laisser toute la préparation à une seule personne ?", "answer": "Un buffet partagé, où chacun apporte quelque chose en indiquant les ingrédients, répartirait bien la préparation.", "follow_up_to": null},
-        {"topic": "Repas et animations", "question": "Avec ce buffet partagé, quelles dépenses communes faudrait-il prévoir et comment les répartir ?", "answer": "Il resterait les frais de salle et de décoration ; on pourrait les partager entre les participants après leur avoir proposé un budget.", "follow_up_to": 5, "condition": "If a shared buffet is suggested without a common-cost arrangement."},
-        {"topic": "Repas et animations", "question": "Quelle musique conviendrait à des invités d'âges différents ?", "answer": "Une playlist variée, à un volume qui permet de discuter.", "follow_up_to": null},
-        {"topic": "Repas et animations", "question": "Quelle animation aiderait les voisins à faire connaissance ?", "answer": "Un petit jeu de présentation, puis des tables où les gens peuvent discuter.", "follow_up_to": null}
+        {"topic": "Invités", "question": "Pour une première fête, vous inviteriez juste les voisins qu'on croise tous les jours ou aussi ceux qu'on ne connaît pas encore ?", "answer": "Je commencerais par les voisins les plus proches, ceux qu'on croise tous les jours. Ça fait déjà une vingtaine de personnes.", "follow_up_to": null},
+        {"topic": "Invités", "question": "Et pour les inviter, vous passeriez les voir ou vous leur laisseriez un mot dans la boîte aux lettres ?", "answer": "Je laisserais un mot dans chaque boîte aux lettres avec un numéro où vous joindre pour confirmer.", "follow_up_to": 1, "condition": "If they suggest a small group without saying how to invite them."},
+        {"topic": "Lieu et moment", "question": "Quel lieu pourrait convenir à cette fête sans gêner les habitants qui n'y participent pas ?", "answer": "Je me renseignerais sur la petite salle du centre de quartier. Si elle est libre, on pourrait y mettre de la musique sans déranger les voisins.", "follow_up_to": null},
+        {"topic": "Lieu et moment", "question": "Quel moment serait le plus pratique pour que les voisins puissent venir, même avec des enfants ?", "answer": "Le samedi vers 17 h, ça laisserait le temps aux familles de venir avant de coucher les enfants.", "follow_up_to": null},
+        {"topic": "Repas et animations", "question": "Et pour le repas, vous verriez plutôt un buffet où chacun apporte un plat ou une commande chez un traiteur ?", "answer": "Un buffet partagé, ce serait sympa et moins cher. On pourrait faire une liste pour éviter de se retrouver avec dix desserts !", "follow_up_to": null},
+        {"topic": "Repas et animations", "question": "Avec ce buffet partagé, quelles dépenses communes faudrait-il prévoir et comment les répartir ?", "answer": "Il resterait la location de la salle et les boissons. Je proposerais un montant par foyer, à condition que tout le monde soit d'accord.", "follow_up_to": 5, "condition": "If a shared buffet is suggested without a common-cost arrangement."},
+        {"topic": "Repas et animations", "question": "Quelle musique conviendrait à des invités d'âges différents ?", "answer": "On pourrait demander à chaque famille de proposer deux chansons, puis en faire une liste de lecture pour la soirée.", "follow_up_to": null},
+        {"topic": "Repas et animations", "question": "Quelle animation aiderait les voisins à faire connaissance ?", "answer": "Un petit jeu de présentation, par exemple. Chacun donne deux indices sur son passe-temps et les autres essaient de le deviner.", "follow_up_to": null}
       ]
     },
     {

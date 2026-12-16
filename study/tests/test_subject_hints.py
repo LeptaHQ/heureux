@@ -74,6 +74,12 @@ class SubjectHintsTests(SimpleTestCase):
             "travail",
             "ecole-etudes",
             "sport",
+            "arts-loisirs",
+            "fetes",
+            "escapades-tourisme",
+            "culture-medias",
+            "spectacles-festivals",
+            "loisirs-clubs-jeux",
         }
         for response in self.responses:
             if theme_by_key[response.content_key] in reviewed_themes:

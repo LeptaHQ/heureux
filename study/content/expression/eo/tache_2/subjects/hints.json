@@ -84,12 +84,12 @@
         "english": "Menu, from main course to dessert"
       },
       {
-        "french": "Points forts et moins bons côtés du repas",
-        "english": "Highlights and less successful parts of the meal"
+        "french": "Plat choisi entre le poisson et le risotto et avis sur le repas",
+        "english": "Choice of fish or risotto and opinion of the meal"
       },
       {
-        "french": "Animations : musique, jeux ou activités participatives",
-        "english": "Entertainment: music, games or activities for guests"
+        "french": "Après le repas : danse, jeux ou discussions entre invités",
+        "english": "After the meal: dancing, games or chatting with guests"
       },
       {
         "french": "Moment le plus marquant",
@@ -208,8 +208,8 @@
     ],
     "neighbor-photography-association-class": [
       {
-        "french": "Contenu des cours : technique et composition en pratique",
-        "english": "Course content: technique and practical image composition"
+        "french": "Cadrage et lumière : exercices en salle ou sorties photo",
+        "english": "Framing and lighting: indoor exercises or photo outings"
       },
       {
         "french": "Sorties photo adaptées aux débutants",
@@ -220,8 +220,8 @@
         "english": "Class location and photo outings within the neighbourhood"
       },
       {
-        "french": "Horaires en soirée ou le week-end et durée des séances",
-        "english": "Evening or weekend times and session length"
+        "french": "Jour, heure et durée des séances",
+        "english": "Day, start time and length of the sessions"
       },
       {
         "french": "Matériel pour débuter : téléphone ou appareil photo",
@@ -232,8 +232,8 @@
         "english": "Borrowing a camera to learn how to use its settings"
       },
       {
-        "french": "Prix et paiement par session ou par cours",
-        "english": "Price and payment per session or per class"
+        "french": "Prix payé et règlement en une fois ou à la séance",
+        "english": "Amount paid and payment in full or per class"
       },
       {
         "french": "Inscription à la prochaine session : en ligne ou auprès de l'association",
@@ -266,8 +266,8 @@
         "english": "Drawing session fee and number of workshops"
       },
       {
-        "french": "Matériel compris dans le prix",
-        "english": "Materials included in the fee"
+        "french": "Matériel compris dans le prix ou crayons et carnet de croquis à apporter",
+        "english": "Materials included in the price or pencils and a sketchbook to bring"
       },
       {
         "french": "Démarche et date limite d'inscription",
@@ -276,12 +276,16 @@
     ],
     "holiday-region-tourist-office": [
       {
-        "french": "Parcs et musées pour découvrir les paysages et la culture de la région",
-        "english": "Parks and museums for discovering local scenery and culture"
+        "french": "Parc à découvrir pour ses paysages et activités sur place",
+        "english": "Park to visit for its scenery and things to do there"
       },
       {
         "french": "Accès au parc sans voiture et transports de retour en fin de journée",
         "english": "Reaching the park without a car and transport back at the end of the day"
+      },
+      {
+        "french": "Musée recommandé pour l'histoire locale et ce qu'on peut y voir",
+        "english": "Recommended museum for local history and what to see there"
       },
       {
         "french": "Durée à prévoir pour le parc et le musée sans se presser",
@@ -292,12 +296,8 @@
         "english": "Park and museum opening hours and closing days"
       },
       {
-        "french": "Budget des visites, du kayak et d'une visite guidée",
-        "english": "Budget for visits, kayaking and a guided tour"
-      },
-      {
-        "french": "Activités à réserver à l'avance et démarches de réservation",
-        "english": "Activities needing advance booking and how to book"
+        "french": "Coût total d'une heure de kayak et de la visite guidée du musée",
+        "english": "Total cost of one hour of kayaking and the guided museum tour"
       },
       {
         "french": "Restaurant conseillé et spécialités régionales à y goûter",
@@ -378,16 +378,16 @@
     ],
     "new-quebec-resident-first-party": [
       {
+        "french": "Occasion particulière ou simple soirée entre amis",
+        "english": "Special occasion or just an evening with friends"
+      },
+      {
         "french": "Jour de la fête et plage horaire d'arrivée",
         "english": "Party day and arrival window"
       },
       {
         "french": "Lieu de rendez-vous",
         "english": "Meeting place"
-      },
-      {
-        "french": "Petite soirée entre proches ou grande fête avec de nouvelles rencontres",
-        "english": "Small gathering of close friends or larger party with new people"
       },
       {
         "french": "Tenue décontractée ou plus habillée",
@@ -402,8 +402,8 @@
         "english": "Ingredients to avoid in the dessert"
       },
       {
-        "french": "Habitudes à l'arrivée, notamment pour les chaussures",
-        "english": "Arrival etiquette, including shoes"
+        "french": "Chaussures à enlever ou à garder chez les hôtes",
+        "english": "Whether to take shoes off or keep them on at the hosts' home"
       },
       {
         "french": "Heure de départ respectueuse des hôtes",
@@ -488,28 +488,28 @@
         "english": "Quiet walks and activities around the lake without long journeys"
       },
       {
-        "french": "Voiture ou transports en commun pour rejoindre le lac",
-        "english": "Driving or taking public transport to the lake"
+        "french": "Endroit agréable pour passer une partie de l'après-midi à l'abri de la pluie",
+        "english": "Somewhere nice to spend part of a rainy afternoon indoors"
+      },
+      {
+        "french": "Trajet jusqu'au lac en voiture ou en bus",
+        "english": "Getting to the lake by car or bus"
+      },
+      {
+        "french": "Retour en bus le dimanche en fin de journée ou départ plus tôt",
+        "english": "Sunday bus home late in the day or having to leave earlier"
       },
       {
         "french": "Hébergement tranquille à distance de marche du lac",
         "english": "Quiet accommodation within walking distance of the lake"
       },
       {
-        "french": "Budget par personne pour deux jours : nuit, repas et trajet",
-        "english": "Per-person budget for two days: accommodation, meals and travel"
-      },
-      {
         "french": "Délai conseillé pour réserver l'auberge",
         "english": "Recommended lead time for booking the inn"
       },
       {
-        "french": "Sortie à l'abri en cas de pluie plutôt que rester dans la chambre",
-        "english": "An indoor outing in rainy weather rather than staying in the room"
-      },
-      {
-        "french": "Conditions d'annulation à vérifier en cas de mauvais temps",
-        "english": "Cancellation terms to check in case of bad weather"
+        "french": "Dépenses réelles sur deux jours : bus, nuit à l'auberge et repas",
+        "english": "Actual spending over two days: bus, a night at the inn and meals"
       }
     ],
     "canada-cinema-employee-friend": [
@@ -530,12 +530,12 @@
         "english": "French screenings with or without subtitles"
       },
       {
-        "french": "Horaires des séances du film en fin de journée",
-        "english": "Late-afternoon and evening screenings of the film"
+        "french": "Horaires des séances de ce soir pour le film choisi",
+        "english": "Tonight's screening times for the chosen film"
       },
       {
-        "french": "Prix d'une place et séances à tarif réduit",
-        "english": "Ticket price and cheaper screenings"
+        "french": "Prix d'une place le soir et éventuelle réduction l'après-midi",
+        "english": "Evening ticket price and possible afternoon discount"
       },
       {
         "french": "Séance de vingt heures trente : réservation ou achat sur place",
@@ -586,8 +586,8 @@
         "english": "Recent read recommended for the magazine"
       },
       {
-        "french": "Genre du livre recommandé et auteur",
-        "english": "Genre and author of the recommended book"
+        "french": "Raison de relire le livre",
+        "english": "Reason for reading the book again"
       },
       {
         "french": "Sujet du livre sans dévoiler la fin",
@@ -606,8 +606,8 @@
         "english": "An angle that sparks interest without summarising the story"
       },
       {
-        "french": "Limite du livre ou difficulté de lecture pour équilibrer l'article",
-        "english": "A limitation or reading difficulty to balance the article"
+        "french": "Passage moins apprécié ou jugé un peu long",
+        "english": "A passage the reader liked less or found a bit long"
       },
       {
         "french": "Lecteurs conseillés et raison du choix",
@@ -628,20 +628,20 @@
         "english": "Application: form and possible video and interview"
       },
       {
-        "french": "Temps passé au studio le jour du tournage",
-        "english": "Time spent at the studio on filming day"
+        "french": "Temps total consacré au jeu le jour même, préparatifs compris",
+        "english": "Total time spent on the game that day, including preparation"
       },
       {
         "french": "Possibilité d'un essai avant de passer devant les caméras",
         "english": "Practice opportunity before going on camera"
       },
       {
-        "french": "Plus grande source de pression pendant l'enregistrement",
-        "english": "Main source of pressure during recording"
+        "french": "Principale difficulté rencontrée pendant la partie",
+        "english": "Biggest challenge during the game"
       },
       {
-        "french": "Préparation au chrono si l'expérience était à refaire",
-        "english": "Preparing for the timer if doing it again"
+        "french": "Entraînement pour répondre vite sans subir la pression du chrono",
+        "english": "Practising quick answers without feeling pressured by the clock"
       },
       {
         "french": "Bénéfices personnels de l'expérience",
@@ -786,16 +786,16 @@
     ],
     "canadian-friend-wedding-guest-preparation": [
       {
-        "french": "Date et heure de la cérémonie",
-        "english": "Ceremony date and time"
+        "french": "Heure de début de la cérémonie et avance à prévoir",
+        "english": "Start time of the ceremony and how early to arrive"
       },
       {
-        "french": "Même lieu ou lieux distincts pour la cérémonie et la réception",
-        "english": "Same or separate venues for the ceremony and reception"
+        "french": "Déroulement de la cérémonie et rôle éventuel des invités",
+        "english": "How the ceremony will go and any role for guests"
       },
       {
-        "french": "Déroulement de la cérémonie et participation des invités",
-        "english": "Ceremony programme and guests' participation"
+        "french": "Réception prévue sur place ou ailleurs après la cérémonie",
+        "english": "Reception at the same venue or elsewhere after the ceremony"
       },
       {
         "french": "Présence de la famille et des amis",
@@ -806,8 +806,8 @@
         "english": "Couple's preferred guest attire"
       },
       {
-        "french": "Préférences de cadeaux : liste ou contribution à un projet",
-        "english": "Gift preferences: registry or contribution to a project"
+        "french": "Liste de cadeaux ou participation à un projet des mariés",
+        "english": "Gift registry or contribution to a project for the couple"
       },
       {
         "french": "Articles de la liste pour un petit budget",
@@ -930,12 +930,12 @@
         "english": "Access to guitar lessons for beginners who cannot read music"
       },
       {
-        "french": "Expérience du professeur",
-        "english": "Teacher's experience"
+        "french": "Années d'enseignement et expérience en école de musique",
+        "english": "Years of teaching and experience at a music school"
       },
       {
-        "french": "Fréquence des cours : chaque semaine ou rythme plus souple",
-        "english": "Lesson frequency: weekly or a more flexible pace"
+        "french": "Cours chaque semaine ou tous les quinze jours",
+        "english": "Weekly or fortnightly lessons"
       },
       {
         "french": "Créneaux encore disponibles pour commencer bientôt",
@@ -1138,24 +1138,24 @@
         "english": "Class day and times"
       },
       {
-        "french": "Lieu de la salle : théâtre ou centre de quartier",
-        "english": "Classroom venue: theatre or neighbourhood centre"
+        "french": "Lieu des répétitions : théâtre ou salle du quartier",
+        "english": "Rehearsal venue: theatre or local hall"
       },
       {
-        "french": "Coût de la session et nombre de semaines de cours",
-        "english": "Session cost and number of teaching weeks"
+        "french": "Prix payé pour la session et nombre de cours",
+        "english": "Amount paid for the term and number of classes"
       },
       {
         "french": "Textes et matériel compris ou à acheter en plus",
         "english": "Scripts and supplies included or bought separately"
       },
       {
-        "french": "Possibilité d'essayer un cours",
-        "english": "Option to try a class"
+        "french": "Possibilité d'essayer le cours du jeudi avant de s'inscrire",
+        "english": "Trying a Thursday class before signing up"
       },
       {
-        "french": "Inscription auprès du professeur ou de l'accueil du centre",
-        "english": "Registration through the teacher or the centre's reception"
+        "french": "Inscription auprès du prof ou à l'accueil après l'essai",
+        "english": "Signing up with the teacher or at reception after the trial"
       }
     ],
     "new-resident-neighbor-neighborhood-orientation": [
@@ -1214,12 +1214,12 @@
         "english": "Memorable actors and opinion of their performances"
       },
       {
-        "french": "Lieu du visionnage et séance ordinaire ou projection spéciale",
-        "english": "Viewing venue and regular or special screening"
+        "french": "Lieu ou mode de visionnage : cinéma, télé ou plateforme",
+        "english": "Where the friend watched it: cinema, TV or streaming platform"
       },
       {
-        "french": "Prix payé pour la séance et réduction éventuelle",
-        "english": "Screening price paid and any discount"
+        "french": "Prix du billet et réduction éventuelle",
+        "english": "Ticket price and any discount"
       },
       {
         "french": "Où conseiller aux lecteurs de voir le film : cinéma ou location en ligne",
@@ -1262,12 +1262,12 @@
     ],
     "neighbor-party-planning-advice": [
       {
-        "french": "Premiers invités : tous les voisins concernés ou voisins proches",
-        "english": "First guest list: all the neighbours concerned or the closest neighbours"
+        "french": "Première fête : voisins du quotidien ou aussi ceux qu'on ne connaît pas",
+        "english": "First party: neighbours we see every day or also those we don't know"
       },
       {
-        "french": "Moyen de joindre les voisins proches",
-        "english": "Ways to contact nearby neighbours"
+        "french": "Invitation des voisins : visite ou mot dans la boîte aux lettres",
+        "english": "Inviting neighbours in person or with a note in their letterbox"
       },
       {
         "french": "Lieu adapté sans gêner les autres habitants",
@@ -1278,8 +1278,8 @@
         "english": "Convenient time, including for families with children"
       },
       {
-        "french": "Formule de repas pour répartir la préparation",
-        "english": "Meal format that shares the preparation"
+        "french": "Buffet où chacun apporte un plat ou commande chez un traiteur",
+        "english": "Potluck buffet or ordering from a caterer"
       },
       {
         "french": "Dépenses communes et répartition avec un buffet partagé",
@@ -1410,8 +1410,8 @@
         "english": "Performance venue"
       },
       {
-        "french": "Date et horaires de début et de fin",
-        "english": "Date, start time and finish time"
+        "french": "Jour envisagé et heures de début et de fin du spectacle",
+        "english": "Proposed day and start and end times of the show"
       },
       {
         "french": "Prix d'une place, frais de réservation compris",
@@ -1422,12 +1422,12 @@
         "english": "Going together or with other people"
       },
       {
-        "french": "Réservation groupée pour être assis ensemble",
-        "english": "Booking as a group to sit together"
+        "french": "Billets déjà achetés ou réservation commune pour être assis côte à côte",
+        "english": "Tickets already bought or booking together for adjacent seats"
       },
       {
-        "french": "Organisation du trajet",
-        "english": "Travel arrangements"
+        "french": "Départ ensemble du bureau ou rendez-vous devant la salle",
+        "english": "Leaving the office together or meeting outside the venue"
       }
     ],
     "municipal-cultural-service-city-activities": [
@@ -1584,10 +1584,6 @@
         "english": "Short articles for getting started with the magazine"
       },
       {
-        "french": "Lecture d'un court article pour vérifier les sujets et le niveau",
-        "english": "Reading a short article to check the topics and difficulty"
-      },
-      {
         "french": "Fréquence de parution et jour d'arrivée des nouveaux numéros",
         "english": "Publication frequency and day new issues arrive"
       },
@@ -1598,6 +1594,10 @@
       {
         "french": "Abonnement papier comparé à l'achat de chaque numéro",
         "english": "Print subscription compared with buying every issue separately"
+      },
+      {
+        "french": "Lecture d'un court article pour vérifier les sujets et le niveau",
+        "english": "Reading a short article to check the topics and difficulty"
       }
     ],
     "french-teacher-study-abroad-advice": [
@@ -2124,8 +2124,16 @@
         "english": "Area to stay in to keep journeys to the sights short"
       },
       {
-        "french": "Prix d'une nuit en chambre double le week-end, taxes comprises",
-        "english": "Weekend double-room price per night including tax"
+        "french": "Prix d'une chambre pour une nuit le week-end dans ce quartier, taxes comprises",
+        "english": "Cost of a room in the area for one weekend night, including tax"
+      },
+      {
+        "french": "Visites à pied ou en bus depuis le quartier du marché",
+        "english": "Sightseeing on foot or by bus from the market district"
+      },
+      {
+        "french": "Forfait de bus ou billets à l'unité pour plusieurs trajets",
+        "english": "Bus pass versus single tickets for several rides"
       },
       {
         "french": "Restaurant de spécialités locales dans une ambiance détendue",
@@ -2134,14 +2142,6 @@
       {
         "french": "Budget par personne : plat, boisson, taxes et pourboire",
         "english": "Per-person budget: main course, drink, tax and tip"
-      },
-      {
-        "french": "Sites accessibles à pied depuis le centre ou en transports",
-        "english": "Sights reachable on foot from the centre or by public transport"
-      },
-      {
-        "french": "Forfait de bus ou billets à l'unité pour plusieurs trajets",
-        "english": "Bus pass versus single tickets for several rides"
       }
     ],
     "neighbor-vancouver-running-race": [
@@ -2218,28 +2218,28 @@
         "english": "Preferred date and time"
       },
       {
-        "french": "Lieu souhaité : chez soi ou salle à louer",
-        "english": "Preferred venue: at home or a rented room"
+        "french": "Fête chez l'ami ou location d'une salle",
+        "english": "Party at your friend's home or in a rented hall"
       },
       {
         "french": "Personnes à inviter et nombre approximatif",
         "english": "People to invite and approximate number"
       },
       {
-        "french": "Budget maximal et prise en charge des dépenses",
-        "english": "Maximum budget and who pays the expenses"
+        "french": "Budget de la fête et partage éventuel des frais",
+        "english": "Party budget and whether to split the costs"
       },
       {
-        "french": "Repas sous forme de buffet ou de dîner servi à table",
-        "english": "Buffet or a sit-down meal"
+        "french": "Idée de repas : buffet à partager ou dîner à table",
+        "english": "Meal plans: shared buffet or sit-down dinner"
       },
       {
-        "french": "Contribution au buffet et précautions liées aux allergies",
-        "english": "Buffet contribution and allergy precautions"
+        "french": "Aide pour préparer le buffet ou accueillir les invités",
+        "english": "Helping prepare the buffet or welcoming the guests"
       },
       {
-        "french": "Ambiance tranquille pour discuter ou soirée dansante",
-        "english": "Relaxed conversation or a livelier dance party"
+        "french": "Soirée tranquille pour discuter ou envie de danser",
+        "english": "Quiet evening to chat or having a dance"
       },
       {
         "french": "Décoration adaptée à l'ambiance",
@@ -2460,24 +2460,24 @@
         "english": "Film genre and tone: light comedy or a more serious story"
       },
       {
-        "french": "Intrigue sans révéler la fin",
-        "english": "Plot without revealing the ending"
-      },
-      {
-        "french": "Acteurs principaux et personnages qu'ils interprètent",
-        "english": "Main actors and the characters they play"
+        "french": "Intrigue du film sans dévoiler la fin",
+        "english": "Film plot without giving away the ending"
       },
       {
         "french": "Avis sur la façon de raconter l'histoire",
         "english": "Reaction to how the story is told"
       },
       {
+        "french": "Acteurs principaux et personnages qu'ils interprètent",
+        "english": "Main actors and the characters they play"
+      },
+      {
         "french": "Durée du film",
         "english": "Film running time"
       },
       {
-        "french": "Cinéma du visionnage et séance ordinaire ou soirée spéciale",
-        "english": "Cinema attended and regular screening or special event"
+        "french": "Cinéma où le film a été vu",
+        "english": "Cinema where they saw the film"
       },
       {
         "french": "Autres séances de la semaine dans le même cinéma et horaires",
@@ -2554,20 +2554,20 @@
     ],
     "neighborhood-library-membership": [
       {
-        "french": "Lieu d'inscription et documents à apporter pour devenir membre",
-        "english": "Where to register and documents needed to become a member"
+        "french": "Inscription sur place et justificatifs à présenter",
+        "english": "Signing up in person and documents to show"
       },
       {
         "french": "Gratuité pour les habitants de la ville et tarif pour les autres",
         "english": "Free membership for city residents and fee for others"
       },
       {
-        "french": "Emprunts possibles en dehors des livres papier",
-        "english": "Things you can borrow besides print books"
-      },
-      {
         "french": "Horaires d'ouverture, notamment en soirée et le samedi",
         "english": "Opening hours, especially evenings and Saturdays"
+      },
+      {
+        "french": "Emprunts possibles en dehors des livres papier",
+        "english": "Things you can borrow besides print books"
       },
       {
         "french": "Nombre de livres et durée du prêt",
@@ -2582,8 +2582,8 @@
         "english": "Free events or event fees"
       },
       {
-        "french": "Réservation des rencontres avec les auteurs : en ligne ou à l'accueil",
-        "english": "Booking author events online or at reception"
+        "french": "Date de la rencontre avec l'autrice et réservation éventuelle",
+        "english": "Date of the author event and whether booking is needed"
       }
     ],
     "recruiter-scheduled-interview-preparation": [
@@ -2660,32 +2660,32 @@
         "english": "A film now showing that makes a good distraction"
       },
       {
-        "french": "Ton du film : comédie drôle ou histoire émouvante",
-        "english": "Film tone: funny comedy or an emotional story"
+        "french": "Ton du film : humour du début à la fin ou moments d'émotion",
+        "english": "Tone of the film: laughs all the way through or emotional moments too"
       },
       {
         "french": "Histoire sans dévoiler la fin",
         "english": "Story without revealing the ending"
       },
       {
-        "french": "Acteurs du film et interprétation préférée de l'ami",
-        "english": "Film cast and the friend's favourite performance"
-      },
-      {
         "french": "Place de la natation synchronisée dans l'histoire du groupe",
         "english": "How synchronised swimming fits into the group's story"
+      },
+      {
+        "french": "Acteurs du film et interprétation préférée de l'ami",
+        "english": "Film cast and the friend's favourite performance"
       },
       {
         "french": "Durée du film",
         "english": "Film running time"
       },
       {
-        "french": "Rythme rapide ou posé",
-        "english": "Fast or measured pacing"
+        "french": "Rythme sur deux heures : longueurs ou impression que le temps passe vite",
+        "english": "Pace over two hours: slow stretches or time flying by"
       },
       {
-        "french": "Validité du billet déjà acheté et éventuelles séances exclues",
-        "english": "Validity of the ticket already held and any excluded screenings"
+        "french": "Séances accessibles avec le billet et restrictions éventuelles le week-end",
+        "english": "Screenings covered by the ticket and possible weekend restrictions"
       }
     ],
     "friend-sister-birthday-gift": [
@@ -2698,12 +2698,12 @@
         "english": "Preferred books: crime novels, travel writing or essays"
       },
       {
-        "french": "Caractère sociable et spontané ou discret et réfléchi",
-        "english": "Sociable and spontaneous or reserved and thoughtful personality"
+        "french": "Caractère en sortie : goût des rencontres ou tempérament réservé",
+        "english": "Personality on outings: keen to meet people or more reserved"
       },
       {
-        "french": "Préférence entre objet et activité",
-        "english": "Preference for an object or an activity"
+        "french": "Choix entre un bon livre et une sortie",
+        "english": "Choosing between a good book and an outing"
       },
       {
         "french": "Activité déjà offerte en cadeau : atelier ou sortie",
@@ -2714,8 +2714,8 @@
         "english": "Reasonable gift budget"
       },
       {
-        "french": "Date à laquelle le cadeau doit être prêt",
-        "english": "Date the gift needs to be ready"
+        "french": "Disponibilités le week-end ou libre choix de la date",
+        "english": "Weekend availability or letting her choose the date"
       },
       {
         "french": "Sortie liée à la lecture pour 40 $ maximum",
@@ -2744,12 +2744,12 @@
         "english": "Playing hockey or following the matches"
       },
       {
-        "french": "Sorties les plus appréciées dans l'entourage",
-        "english": "Favourite outings among your friend's acquaintances"
+        "french": "Sorties préférées des amis pour changer d'air le week-end",
+        "english": "Friends' favourite outings for a change of scene at the weekend"
       },
       {
-        "french": "Chalet : propriété personnelle ou location à plusieurs",
-        "english": "Cottage weekends: personal ownership or a shared rental"
+        "french": "Séjour dans un chalet de famille ou location à plusieurs",
+        "english": "Staying at a family cottage or renting one together"
       },
       {
         "french": "Sorties prévues à l'avance ou spontanées",
@@ -2812,8 +2812,8 @@
         "english": "Tableware to provide"
       },
       {
-        "french": "Tarifs selon le menu et prestations comprises",
-        "english": "Prices by menu and included services"
+        "french": "Prix de chaque menu par personne, courses et service compris ou non",
+        "english": "Price per person for each menu and whether groceries and service are included"
       },
       {
         "french": "Nettoyage compris dans le prix",
@@ -2864,8 +2864,8 @@
         "english": "Instruments taught"
       },
       {
-        "french": "Cours individuels et collectifs",
-        "english": "Individual and group lessons"
+        "french": "Piano : choix entre cours particuliers et petits groupes",
+        "english": "Piano: choice of private lessons or small groups"
       },
       {
         "french": "Avantages des cours individuels et collectifs pour débuter",
@@ -3000,6 +3000,10 @@
         "english": "Festival name and dates"
       },
       {
+        "french": "Type de billets disponibles et prix de chaque billet",
+        "english": "Type of tickets available and the price of each"
+      },
+      {
         "french": "Artistes à l'affiche et styles : pop, rock ou mélange",
         "english": "Artists and music styles: pop, rock or a mix"
       },
@@ -3014,10 +3018,6 @@
       {
         "french": "Aller-retour à Gas Works Park sans voiture après les concerts",
         "english": "Car-free travel to Gas Works Park and back after the concerts"
-      },
-      {
-        "french": "Type de billets disponibles et prix de chaque billet",
-        "english": "Type of tickets available and the price of each"
       },
       {
         "french": "Possibilité et démarche de transfert d'un pass à son nom",
@@ -3046,12 +3046,12 @@
         "english": "Per-person budget at each restaurant, excluding drinks but including tax and tip"
       },
       {
-        "french": "Formule de groupe plus avantageuse pour un éventuel groupe de douze",
-        "english": "Better-value group menu for a possible party of twelve"
+        "french": "Expérience d'une formule de groupe plus économique pour une douzaine de personnes",
+        "english": "Experience with a better-value group menu for about twelve people"
       },
       {
-        "french": "Possibilité d'une même table pour une douzaine chez Lina",
-        "english": "Possibility of one table for about twelve at Chez Lina"
+        "french": "Disposition du groupe chez Lina : une seule table ou plusieurs",
+        "english": "Group seating at Chez Lina: one table or several"
       },
       {
         "french": "Possibilité d'apporter son propre gâteau",
@@ -3272,20 +3272,20 @@
         "english": "Concert date and expected finish time"
       },
       {
-        "french": "Artiste ou groupe et style de musique",
-        "english": "Artist or band and music style"
+        "french": "Artiste ou groupe et genre de musique",
+        "english": "Artist or band and kind of music"
       },
       {
         "french": "Ambiance du concert : écoute tranquille ou danse",
         "english": "Concert atmosphere: sitting and listening or dancing"
       },
       {
-        "french": "Salle du concert : lieu intimiste ou grande salle",
-        "english": "Concert venue: intimate setting or large hall"
+        "french": "Lieu du concert : petite salle intimiste ou grande salle",
+        "english": "Concert venue: small, intimate setting or large hall"
       },
       {
-        "french": "Aller-retour au Studio 88 en transports en commun",
-        "english": "Public transport to Studio 88 and home after the concert"
+        "french": "Trajet en bus jusqu'au Studio 88 et retour après le concert",
+        "english": "Bus to Studio 88 and service home after the concert"
       },
       {
         "french": "Places restantes et prix",
@@ -3310,12 +3310,12 @@
         "english": "Difficulty of fresh pasta for a beginner"
       },
       {
-        "french": "Lieu de l'atelier : restaurant ou école de cuisine",
-        "english": "Workshop venue: restaurant or cooking school"
+        "french": "Lieu de l'atelier suivi : restaurant ou école de cuisine",
+        "english": "Where the workshop took place: restaurant or cookery school"
       },
       {
-        "french": "Horaires des ateliers en soirée et le week-end",
-        "english": "Evening and weekend workshop times"
+        "french": "Choix des horaires en soirée ou le week-end",
+        "english": "Choice of evening or weekend times"
       },
       {
         "french": "Ustensiles à apporter ou fournis sur place",
@@ -3472,8 +3472,8 @@
     ],
     "friend-entertain-visiting-nephews": [
       {
-        "french": "Activités créatives ou recettes simples à adapter à leur âge",
-        "english": "Creative activities or simple recipes to adapt to their ages"
+        "french": "Bricolages ou recettes faciles à adapter à l'âge des neveux",
+        "english": "Crafts or simple recipes to adapt to the nephews' ages"
       },
       {
         "french": "Idée qui demande le moins de préparation",
@@ -3578,8 +3578,8 @@
         "english": "A suspenseful series that isn't too dark"
       },
       {
-        "french": "Intrigue principale sans révéler la fin",
-        "english": "Main plot without revealing the ending"
+        "french": "Début de l'histoire sans dévoiler la suite",
+        "english": "How the story starts without giving away what happens next"
       },
       {
         "french": "Acteur principal et avis sur son interprétation",
@@ -3594,16 +3594,16 @@
         "english": "Number and length of episodes"
       },
       {
-        "french": "Chaîne ou plateforme de visionnage et accès compris dans l'abonnement",
-        "english": "Viewing channel or platform and inclusion in the subscription"
-      },
-      {
-        "french": "Version française et disponibilité des sous-titres français",
-        "english": "French audio and availability of French subtitles"
+        "french": "Chaîne ou plateforme utilisée et éventuel supplément",
+        "english": "Channel or platform used and any extra charge"
       },
       {
         "french": "Coût mensuel de la formule et présence de publicités",
         "english": "Monthly plan cost and whether it includes adverts"
+      },
+      {
+        "french": "Version française avec sous-titres en français",
+        "english": "French audio with French subtitles"
       }
     ],
     "new-city-friend-low-budget-outings": [
@@ -3772,8 +3772,8 @@
         "english": "Realistic and regular posting frequency"
       },
       {
-        "french": "Organisation de l'écriture hebdomadaire sans sacrifier les visites",
-        "english": "Organising weekly writing without giving up sightseeing"
+        "french": "Article hebdomadaire : rédaction sur place ou notes à exploiter au retour",
+        "english": "Weekly post: writing on the trip or using notes to write it up afterwards"
       }
     ],
     "newcomer-neighbor-partner-surprise-birthday": [
@@ -3786,12 +3786,12 @@
         "english": "Room booking and notice"
       },
       {
-        "french": "Conditions d'utilisation : horaires, ménage ou caution",
-        "english": "Room-use conditions: hours, cleaning or security deposit"
+        "french": "Expérience de location de la salle : caution et ménage après la fête",
+        "english": "Experience renting the room: security deposit and cleanup after the party"
       },
       {
-        "french": "Choix discret d'un petit groupe d'invités qui plairait au partenaire",
-        "english": "Discreet choice of a small guest list the partner would enjoy"
+        "french": "Invitations et arrivée discrète des invités",
+        "english": "Discreet invitations and guest arrivals"
       },
       {
         "french": "Repas discret à préparer : traiteur ou plats faits maison",
@@ -3802,12 +3802,12 @@
         "english": "Buffet and cake budget per person, including tax and delivery"
       },
       {
-        "french": "Éloigner son partenaire pendant les préparatifs",
-        "english": "Keeping your partner away during preparations"
+        "french": "Moyen d'occuper son partenaire une heure sans éveiller ses soupçons",
+        "english": "Keeping a partner busy for an hour without arousing suspicion"
       },
       {
-        "french": "Invitations et arrivée discrète des invités",
-        "english": "Discreet invitations and guest arrivals"
+        "french": "Signal discret au voisin une fois les invités arrivés",
+        "english": "Discreet signal for the neighbour once the guests have arrived"
       }
     ],
     "neighbor-friends-countryside-outing-advice": [
@@ -3914,24 +3914,8 @@
     ],
     "tourist-office-low-budget-weekend": [
       {
-        "french": "Destination nature économique pour le trajet et les activités",
-        "english": "Nature destination with low travel and activity costs"
-      },
-      {
-        "french": "Hébergement économique sur place",
-        "english": "Inexpensive accommodation at the destination"
-      },
-      {
-        "french": "Solution couverte sans tente et équipement requis",
-        "english": "Sheltered option without a tent and required equipment"
-      },
-      {
-        "french": "Activités sans supplément après l'entrée du parc : balades, baignade",
-        "english": "Activities included in park admission: walks, swimming"
-      },
-      {
-        "french": "Sentiers accessibles à pied depuis l'hébergement et durée d'une balade facile",
-        "english": "Trails within walking distance of the accommodation and easy walk duration"
+        "french": "Destination économique pour le week-end à proximité de la ville",
+        "english": "Low-cost weekend destination near the city"
       },
       {
         "french": "Transport économique pour l'aller-retour et coût de chaque trajet",
@@ -3940,6 +3924,22 @@
       {
         "french": "Recherche d'un covoiturage avec retour assuré",
         "english": "Finding a carpool with a confirmed return ride"
+      },
+      {
+        "french": "Hébergement économique sur place",
+        "english": "Inexpensive accommodation at the destination"
+      },
+      {
+        "french": "Sans tente : refuge à petit prix et matériel à apporter",
+        "english": "Without a tent: low-cost lodge and equipment to bring"
+      },
+      {
+        "french": "Activités sans supplément après l'entrée du parc : balades, baignade",
+        "english": "Activities included in park admission: walks, swimming"
+      },
+      {
+        "french": "Sentier facile au départ du refuge et durée de la balade",
+        "english": "Easy trail starting near the lodge and length of the walk"
       },
       {
         "french": "Budget de deux jours : nuit, transport, repas et activités",
@@ -4118,8 +4118,8 @@
     ],
     "colleague-board-game-club": [
       {
-        "french": "Lieu du club et espace réservé",
-        "english": "Club location and reserved space"
+        "french": "Lieu des parties : café ou salle réservée au club",
+        "english": "Where games are played: café or room reserved for the club"
       },
       {
         "french": "Fréquence et horaires des rencontres",
@@ -4156,28 +4156,28 @@
         "english": "Party date and start time"
       },
       {
-        "french": "Lieu prévu pour réunir les invités",
-        "english": "Venue chosen for the guests"
+        "french": "Lieu de rendez-vous pour la soirée",
+        "english": "Where to meet for the party"
       },
       {
-        "french": "Accès au restaurant près du bureau : transports en commun et stationnement",
-        "english": "Access to the restaurant near work: public transport and parking"
+        "french": "Accès au restaurant : bus ou voiture",
+        "english": "Getting to the restaurant: bus or car"
       },
       {
         "french": "Nombre et profil des invités",
         "english": "Number and type of guests"
       },
       {
-        "french": "Place pour un accompagnant parmi une cinquantaine d'invités",
-        "english": "Room for a companion with about fifty guests expected"
+        "french": "Possibilité de venir accompagné ou une place par invitation",
+        "english": "Bringing someone along or one place per invitation"
       },
       {
-        "french": "Programme et ordre : apéritif, discours, repas ou danse",
-        "english": "Programme and order: drinks, speeches, meal or dancing"
+        "french": "Programme de la soirée : dîner, discours et musique pour danser",
+        "english": "Evening plans: dinner, speeches and music for dancing"
       },
       {
-        "french": "Participation aux frais ou aide pour la soirée",
-        "english": "Financial contribution or help with the party"
+        "french": "Participation éventuelle au repas ou aux boissons",
+        "english": "Possible contribution towards the meal or drinks"
       },
       {
         "french": "Date limite et moyen de confirmer sa présence",
@@ -4198,8 +4198,8 @@
         "english": "Support for people who have never gardened"
       },
       {
-        "french": "Lieu des séances : jardin partagé ou terrain prêté",
-        "english": "Session location: shared garden or borrowed land"
+        "french": "Emplacement du potager et entrée à utiliser",
+        "english": "Location of the vegetable garden and which entrance to use"
       },
       {
         "french": "Jours et horaires selon la saison",
@@ -4210,8 +4210,8 @@
         "english": "Whether joining on Saturdays only is possible"
       },
       {
-        "french": "Coût de la saison et prestations comprises",
-        "english": "Season cost and what it includes"
+        "french": "Coût de la saison et fourniture des outils et des semences",
+        "english": "Season fee and whether tools and seeds are provided"
       },
       {
         "french": "Démarches d'adhésion : formulaire ou séance d'accueil",
@@ -4220,8 +4220,8 @@
     ],
     "municipal-library-document-borrowing": [
       {
-        "french": "Documents pour la carte et possibilité d'emprunter dès l'inscription",
-        "english": "Card application documents and borrowing immediately after registration"
+        "french": "Carte nécessaire ou non pour emprunter et justificatifs à fournir",
+        "english": "Whether a card is needed to borrow items and documents required to get one"
       },
       {
         "french": "Gratuité de la carte pour les résidents et tarif pour les autres",
@@ -4240,8 +4240,8 @@
         "english": "Loan periods by item type: book, magazine or DVD"
       },
       {
-        "french": "Démarches et limites de prolongation du prêt après trois semaines",
-        "english": "Loan renewal procedure and limits after three weeks"
+        "french": "Renouvellement du prêt d'un livre après trois semaines : démarche et conditions",
+        "english": "Renewing a book loan after three weeks: process and conditions"
       },
       {
         "french": "Amende éventuelle ou blocage de la carte en cas de retard",
@@ -4466,12 +4466,12 @@
         "english": "Recommended trip for local specialities and products to taste"
       },
       {
-        "french": "Jours de départ et période de l'année pour l'excursion",
-        "english": "Departure days and time of year for the trip"
+        "french": "Période de l'année et jours de la semaine pour l'excursion",
+        "english": "Time of year and days of the week for the trip"
       },
       {
-        "french": "Transport proposé, lieu de départ et horaires aller-retour",
-        "english": "Transport offered, departure point and round-trip times"
+        "french": "Transport organisé : lieu de départ et horaires aller-retour",
+        "english": "If transport is provided: departure point and times for both journeys"
       },
       {
         "french": "Répartition des visites guidées, dégustations et moments libres",
@@ -4492,8 +4492,8 @@
     ],
     "friend-shows-for-association-article": [
       {
-        "french": "Spectacle préféré et type de spectacle",
-        "english": "Favourite show and type of performance"
+        "french": "Spectacle apprécié récemment : pièce, concert ou autre",
+        "english": "A show enjoyed recently: a play, a concert or something else"
       },
       {
         "french": "Acrobaties, mise en scène ou musique marquantes et raisons de cette impression",
@@ -4512,8 +4512,8 @@
         "english": "Venue in Seattle: theatre or big top"
       },
       {
-        "french": "Prix des billets selon les places et somme payée par l'ami",
-        "english": "Ticket price range by seat and amount the friend paid"
+        "french": "Prix payé et différences de tarif selon l'emplacement",
+        "english": "Ticket price paid and how prices varied by seat"
       },
       {
         "french": "Tarifs réduits et promotions remarqués pour familles et groupes",
@@ -4776,16 +4776,16 @@
         "english": "Quiet visits: village, art galleries or market"
       },
       {
-        "french": "Sortie musicale calme pour le soir, sans lieu très bruyant",
-        "english": "A quiet evening music outing away from very noisy venues"
+        "french": "Sortie du soir pour écouter de la musique et discuter",
+        "english": "Somewhere to listen to music and chat in the evening"
       },
       {
         "french": "Budget par personne : nuit, activités conseillées et repas",
         "english": "Per-person budget: night, recommended activities and meal"
       },
       {
-        "french": "Possibilité d'aller-retour en autocar, horaires et liaison jusqu'à l'auberge",
-        "english": "Round-trip coach availability, times and connection to the inn"
+        "french": "Accès à l'auberge sans voiture le week-end : autocar direct ou correspondance",
+        "english": "Weekend travel to the inn without a car: direct coach or connection"
       },
       {
         "french": "Dernière navette depuis le village après la soirée au bistro",
@@ -4798,8 +4798,8 @@
     ],
     "friend-birthday-party-on-boat": [
       {
-        "french": "Date de la fête sur le bateau",
-        "english": "Date of the boat party"
+        "french": "Date choisie pour la fête sur le bateau",
+        "english": "Date chosen for the boat party"
       },
       {
         "french": "Lieu et heure du départ",
@@ -4810,20 +4810,20 @@
         "english": "Latest time to arrive at the dock to board"
       },
       {
-        "french": "Heure et quai de retour",
-        "english": "Return time and dock"
+        "french": "Heure et quai prévus pour le retour",
+        "english": "Expected return time and dock"
       },
       {
-        "french": "Nombre d'invités, amis ou collègues",
-        "english": "Number of guests, friends or colleagues"
+        "french": "Nombre d'invités et éventuelle fête entre amis proches",
+        "english": "Number of guests and whether it's a small party with close friends"
       },
       {
-        "french": "Tenue sur le bateau : chaussures et fraîcheur du soir",
-        "english": "Boat clothing: footwear and cool evening temperatures"
+        "french": "Chaussures adaptées au bateau et veste pour le soir",
+        "english": "Suitable shoes for the boat and a jacket for the evening"
       },
       {
-        "french": "Participation demandée aux invités et prestations comprises",
-        "english": "Guests' requested contribution and what it includes"
+        "french": "Participation éventuelle par personne et prestations comprises",
+        "english": "Possible contribution per person and what it covers"
       },
       {
         "french": "Mode de paiement et date limite si je participe",
@@ -5002,8 +5002,8 @@
     ],
     "friend-city-for-cultural-magazine-article": [
       {
-        "french": "Ville visitée dont l'histoire et la vie culturelle méritent un article",
-        "english": "A visited city whose history and cultural life would make a good article"
+        "french": "Ville aimée par l'ami et conseillée pour le magazine",
+        "english": "A city the friend loves and recommends for the magazine"
       },
       {
         "french": "Particularités par rapport aux autres villes connues",
@@ -5036,20 +5036,20 @@
     ],
     "friend-music-festival-organizer": [
       {
-        "french": "Dates du festival",
-        "english": "Festival dates"
+        "french": "Dates et durée du festival",
+        "english": "Festival dates and length"
       },
       {
         "french": "Lieu des concerts",
         "english": "Concert location"
       },
       {
-        "french": "Programme consacré à un style ou ouvert à plusieurs genres",
-        "english": "Programme focused on one style or spanning several genres"
+        "french": "Diversité des styles musicaux ou style en particulier",
+        "english": "Variety of musical styles or focus on one style"
       },
       {
-        "french": "Artistes à l'affiche et jours de leurs concerts",
-        "english": "Artists on the line-up and their performance days"
+        "french": "Artistes à ne pas manquer et jours de leurs concerts",
+        "english": "Artists not to miss and the days they're playing"
       },
       {
         "french": "Heure du premier et du dernier concert le vendredi",
@@ -5082,24 +5082,24 @@
         "english": "Recommended clothing in very cold weather"
       },
       {
-        "french": "Source des horaires de transport pour le retour d'une fête en ville",
-        "english": "Source for return transport times after a city celebration"
+        "french": "Activités à la maison en attendant minuit le soir du réveillon",
+        "english": "Things to do at home while waiting for midnight on New Year's Eve"
       },
       {
-        "french": "Traditions avant minuit : émission ou compte à rebours",
-        "english": "Traditions before midnight: television show or countdown"
+        "french": "Plat traditionnel à goûter au Québec le soir du réveillon",
+        "english": "Traditional dish to try in Quebec on New Year's Eve"
       },
       {
-        "french": "Plats du réveillon et différences entre régions",
-        "english": "New Year's Eve dishes and regional differences"
+        "french": "Formules de vœux échangées à minuit",
+        "english": "New Year's greetings exchanged at midnight"
       },
       {
         "french": "Activités du premier janvier en dehors des repas de famille",
         "english": "New Year's Day activities beyond family meals"
       },
       {
-        "french": "Expérience personnelle et souvenir de la baignade du Nouvel An",
-        "english": "Personal experience and memory of the New Year's swim"
+        "french": "Baignade du Nouvel An comme spectateur ou participant",
+        "english": "Watching or taking part in the New Year's swim"
       }
     ],
     "fellow-parent-first-school-fete": [
@@ -5226,8 +5226,8 @@
         "english": "Game date and time to allow"
       },
       {
-        "french": "Désignation des gagnants et récompenses",
-        "english": "Choosing winners and prizes"
+        "french": "Classement des équipes et récompense éventuelle",
+        "english": "How teams are ranked and whether there's a prize"
       },
       {
         "french": "Gratuité ou frais par personne ou par équipe",
@@ -5248,28 +5248,28 @@
         "english": "What your friend likes most about improv"
       },
       {
-        "french": "Accueil de personnes sans expérience sur scène",
-        "english": "Whether people with no stage experience can join"
-      },
-      {
         "french": "Construction d'une scène sans texte préparé",
         "english": "Creating a scene without a script"
       },
       {
-        "french": "Lieu des séances et arrêt de bus à proximité",
-        "english": "Session location and nearby bus stop"
+        "french": "Accueil de personnes sans expérience sur scène",
+        "english": "Whether people with no stage experience can join"
       },
       {
-        "french": "Jours et horaires des séances",
-        "english": "Session days and times"
+        "french": "Lieu des répétitions et accès en bus",
+        "english": "Rehearsal venue and bus access"
+      },
+      {
+        "french": "Jour et heures de début et de fin des répétitions",
+        "english": "Rehearsal day and start and finish times"
       },
       {
         "french": "Possibilité et réservation d'une séance d'essai",
         "english": "Availability and booking of a trial session"
       },
       {
-        "french": "Prix de la session après l'essai gratuit et nombre de séances",
-        "english": "Session fee after the free trial and number of meetings"
+        "french": "Après l'essai : cotisation ou partage des frais de location de la salle",
+        "english": "After the trial: membership fee or sharing the cost of hiring the room"
       }
     ],
     "friend-visited-countries-destination-choice": [
@@ -5308,24 +5308,24 @@
     ],
     "guitar-teacher-lesson-enrollment": [
       {
-        "french": "Styles musicaux enseignés",
-        "english": "Musical styles taught"
+        "french": "Styles de musique travaillés en cours, dont le rock et le classique",
+        "english": "Musical styles covered in lessons, such as rock and classical music"
       },
       {
         "french": "Choix personnel de chansons de rock",
         "english": "Choosing your own rock songs"
       },
       {
-        "french": "Cours en présence ou en ligne",
-        "english": "In-person or online lessons"
+        "french": "Lieu des cours et possibilité de les suivre en ligne",
+        "english": "Lesson venue and option of online lessons"
       },
       {
         "french": "Durée des leçons et rythme conseillé",
         "english": "Lesson length and recommended frequency"
       },
       {
-        "french": "Créneaux encore disponibles en semaine et le samedi",
-        "english": "Remaining weekday and Saturday slots"
+        "french": "Disponibilités après 17 h en semaine ou le samedi matin",
+        "english": "Available slots after 5 pm on weekdays or on Saturday mornings"
       },
       {
         "french": "Même créneau le samedi chaque semaine",
@@ -5444,32 +5444,32 @@
     ],
     "colleague-association-dance-classes": [
       {
-        "french": "Styles de danse et conseil pour débuter",
-        "english": "Dance styles and a recommendation for beginners"
+        "french": "Styles proposés et danse choisie par le collègue",
+        "english": "Dance styles on offer and the one your colleague chose"
       },
       {
         "french": "Partenaire nécessaire pour la salsa",
         "english": "Whether salsa requires a partner"
       },
       {
-        "french": "Début des cours en cours d'année",
-        "english": "Starting classes during the year"
+        "french": "Débutant : rejoindre le groupe en cours d'année ou attendre la prochaine session",
+        "english": "Beginners: joining the group during the year or waiting until next term"
       },
       {
         "french": "Lieu des cours et trajet depuis le travail",
         "english": "Class location and journey from work"
       },
       {
-        "french": "Créneaux pour débutants en semaine ou le week-end",
-        "english": "Weekday or weekend beginner class times"
-      },
-      {
-        "french": "Cours d'essai avant de payer la session",
-        "english": "Trial class before paying for the session"
+        "french": "Jours et horaires du prochain groupe de salsa pour débutants",
+        "english": "Days and times for the next beginners' salsa group"
       },
       {
         "french": "Budget d'une session de salsa et adhésion éventuelle",
         "english": "Salsa session budget and any membership fee"
+      },
+      {
+        "french": "Cours d'essai avant de payer la session",
+        "english": "Trial class before paying for the session"
       },
       {
         "french": "Réservation du cours d'essai auprès de l'association ou du prof",
@@ -5478,32 +5478,32 @@
     ],
     "colleague-management-promotion-party": [
       {
-        "french": "Jour choisi pour célébrer la promotion",
-        "english": "Day chosen for the promotion party"
+        "french": "Jour et heure de début de la fête pour la promotion",
+        "english": "Day and start time of the promotion party"
       },
       {
-        "french": "Heures de début et de fin",
-        "english": "Start and finish times"
+        "french": "Lieu de la fête : près du bureau ou plus loin",
+        "english": "Party venue: near the office or further away"
       },
       {
-        "french": "Lieu de la fête et proximité du bureau",
-        "english": "Party venue and distance from the office"
-      },
-      {
-        "french": "Solution prévue en cas de pluie",
-        "english": "Backup plan in case of rain"
+        "french": "Solution à l'intérieur du restaurant en cas de pluie",
+        "english": "Indoor option at the restaurant if it rains"
       },
       {
         "french": "Équipe, anciens collègues ou proches invités",
         "english": "Team, former coworkers or friends and family invited"
       },
       {
-        "french": "Accompagnants des collègues ou nombre limité de participants",
-        "english": "Coworkers' companions or a restricted guest list"
+        "french": "Soirée entre collègues ou possibilité de venir accompagné",
+        "english": "Colleagues only or the option of bringing someone"
       },
       {
-        "french": "Boissons ou bouchées à apporter en cas de participation",
-        "english": "Drinks or finger food to bring if attending"
+        "french": "Repas sur place ou apéritif avec des bouchées",
+        "english": "Meal at the venue or drinks and finger food"
+      },
+      {
+        "french": "Participation éventuelle aux boissons et aux plateaux à partager",
+        "english": "Possible contribution towards drinks and sharing platters"
       },
       {
         "french": "Tenue adaptée à la soirée",

@@ -1240,10 +1240,10 @@ class PublishedTacheTwoHighlightTests(TestCase):
             "recruiter-scheduled-interview-preparation": {2: 1, 3: 3},
             "colleague-internal-job-change": {7: 7, 8: 8},
             "friend-upcoming-job-interview-advice": {4: 4, 7: 7},
-            "retirement-party-invitation": {1: 1, 2: 2, 4: 4},
+            "retirement-party-invitation": {1: 1, 4: 4},
             "supervisor-overseas-job-offer": {1: 1, 2: 2, 3: 3, 4: 7},
             "friend-association-work-experience": {1: 1, 3: 4},
-            "colleague-management-promotion-party": {1: 1, 2: 2, 3: 3, 4: 4, 8: 8},
+            "colleague-management-promotion-party": {8: 8},
         }
         for group, mapping in mappings.items():
             with self.subTest(group=group):
@@ -2030,10 +2030,12 @@ class PublishedTacheTwoHighlightTests(TestCase):
             "canadian-tourist-office-restful-weekend": 3,
             "friend-city-for-cultural-magazine-article": 4,
         }
-        for group, revision in revisions.items():
-            with self.subTest(group=group):
-                self.assert_revision_matches_current(group, revision=revision)
-            Annotation.objects.filter(user=self.user).delete()
+        # The enrichment and conversation reviews archived consecutive editions.
+        for group, first_revision in revisions.items():
+            for revision in (first_revision, first_revision + 1):
+                with self.subTest(group=group, revision=revision):
+                    self.assert_revision_matches_current(group, revision=revision)
+                Annotation.objects.filter(user=self.user).delete()
 
     def test_meal_volunteering_reorder_preserves_moved_questions_and_archives_the_broad_question(self):
         self.assert_revision_highlights_preserved(

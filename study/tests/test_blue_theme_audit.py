@@ -69,16 +69,6 @@ LEISURE_ARCHIVE_INDEX = {
     "station-stranger-mountain-passion": 1,
     "toy-library-membership": 2,
 }
-LEISURE_NOTE_OR_REPLY_ONLY = {
-    "new-quebec-resident-first-party",
-    "newcomer-neighbor-partner-surprise-birthday",
-}
-LEISURE_ENRICHMENT_ARCHIVE_INDEX = {
-    "home-chef-family-meal": 1,
-    "new-quebec-resident-first-party": 0,
-    "colleague-management-promotion-party": 2,
-    "french-teacher-canadian-new-year-customs": 1,
-}
 
 
 def fingerprint(value):
@@ -113,11 +103,12 @@ class BlueThemeAuditTests(SimpleTestCase):
         self.history = json.loads((
             content.QUESTION_BANK_DIR / "dialogue_history/locations.json"
         ).read_text())["groups"]
-        # The blue audit predates the leisure review, including its Sport layouts.
-        self.archived_editions = (
-            {group: PRE_REALNESS_ARCHIVE_COUNTS[group] for group in LEISURE_ARCHIVE_INDEX}
-            | PUBLISHED_ARCHIVE_INDEX | LEISURE_ENRICHMENT_ARCHIVE_INDEX
-        )
+        # Use the original blue themes, before leisure was split and reviewed again.
+        self.archived_editions = {
+            group: PRE_REALNESS_ARCHIVE_COUNTS[group]
+            for theme in ("sport", "arts-loisirs", "fetes", "escapades-tourisme", "culture-medias")
+            for group in self.manifest["themes"][theme]
+        } | PUBLISHED_ARCHIVE_INDEX
         self.recorded_models = {
             group: self.history[group]["revisions"][self.archived_editions[group]]
             if group in self.archived_editions else visible(row)
@@ -152,9 +143,8 @@ class BlueThemeAuditTests(SimpleTestCase):
                 )
         for group, audit in reviewed.items():
             with self.subTest(group=group):
-                if group not in self.archived_editions and group not in LEISURE_NOTE_OR_REPLY_ONLY:
-                    self.assertEqual(fingerprint(self.raw[group]), audit["after_sha"])
                 if group not in self.archived_editions:
+                    self.assertEqual(fingerprint(self.raw[group]), audit["after_sha"])
                     self.assertEqual(fingerprint(self.hints[group]), audit["after_hints_sha"])
                 for field in ("objective", "known", "reason"):
                     self.assertTrue(audit[field].strip())

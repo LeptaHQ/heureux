@@ -140,9 +140,21 @@
       }
     },
     "acquaintance-recent-cinema-film": {
+      "1276074dc7ccd9ed9bd3eb9128441b986e7746b0767a25f6fed169b4c2d7b7ca": {
+        "english": "Which film did you see, and who directed it?",
+        "french": "Quel film as-tu vu, et qui l'a réalisé ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "3649fa6f9b12a9f3c72583c6aed00dbca355b27524f68d6147651ccc69de6cbe": {
         "english": "And which cinema did you see it at?",
         "french": "Et tu l'as vu dans quel cinéma ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "36eb4c1de2b4a84801577e72452fe4691c9027b4f91b6e55d0fcfff3258f0b20": {
+        "english": "Who are the main actors, and which characters do they play?",
+        "french": "Quels sont les acteurs principaux, et quels personnages jouent-ils ?",
         "provider": "editorial",
         "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
@@ -169,6 +181,12 @@
         "french": "Qu'est-ce qui t'a plu ou moins plu dans la façon de raconter cette histoire ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "66ab868910dcdcba2644e5d48044d24617ff586ce31c54bb553a965f14de7e20": {
+        "english": "Is it a light comedy or a more serious film?",
+        "french": "C'est plutôt une comédie légère ou un film plus sérieux ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "84da39dd94623f81fcae8aced54a2de83e7eff0b2b0b6b15357d2af88112b8cb": {
         "english": "How long is the film?",
@@ -199,6 +217,24 @@
         "french": "Tu l'as vu dans quelle langue, et y avait-il des sous-titres ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "c7675d9ef1cafb4fc746836ecea88eeb75a28a9dd1743e01a425d2eec55d20f9": {
+        "english": "Did you notice whether that cinema had any other screenings this week, and at what times?",
+        "french": "Tu as vu si ce cinéma proposait d'autres séances cette semaine, et à quelles heures ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "cd266a892a60465bb26cd42ad3866a7505863f2581926271147a76f2f76879ed": {
+        "english": "And which cinema did you see it at?",
+        "french": "Et tu l'as vu dans quel cinéma, ce film ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "ebd27f5fc6f6b7c0b351cfed58ba6caf6671e1f50537bf2685b43d6783b56cb4": {
+        "english": "Can you tell me what it's about without giving away the ending?",
+        "french": "Tu peux me dire de quoi ça parle sans me raconter la fin ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       }
     },
     "animal-protection-association-invitation": {
@@ -242,11 +278,23 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "1a5bbc40080bf5117f1278bf89ad7e99aa327b2108e480fba8aca6b7fbb8ec37": {
+        "english": "Is it free to take part, or is there a registration fee per person or per team?",
+        "french": "La participation est-elle gratuite, ou faut-il payer des frais d'inscription par personne ou par équipe ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "255a548d36a97ff65a334fcb7e22c2d223bed5ef8456382f5640e7e0dba507c0": {
         "english": "What is the idea behind the game, and do you play alone or in a team?",
         "french": "Quel est le principe du jeu, et joue-t-on seul ou en équipe ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "60a89f4b5e8f6510b70ecb391b35e3c317fc7d15c349cc28c9f629d3327fbd96": {
+        "english": "Do you need to have read a lot to stand a chance, or can you manage with the clues?",
+        "french": "Faut-il avoir beaucoup lu pour avoir une chance, ou les indices permettent-ils de s'en sortir ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "71a1f5586c90f61011d1928fc16823574f7077a7caa493e8d68e07244dc2fd68": {
         "english": "How much does it cost to take part?",
@@ -265,6 +313,12 @@
         "french": "Si le jeu se joue en équipe, peut-on s'inscrire seul et rejoindre un groupe sur place ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "a129d140d47d29863368ca2287437051532e546fc753d7213fe49563ba5c756a": {
+        "english": "How do you decide which team wins, and is there a prize?",
+        "french": "Comment est-ce que vous départagez les équipes, et est-ce qu'il y a quelque chose à gagner ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "cca82bb9f924d17bf9319c0e8cc41bb96c58d68f3784cea70c8a15eb487accc2": {
         "english": "How can we register, and what is the deadline?",
@@ -435,6 +489,12 @@
         "provider": "editorial",
         "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
+      "9b7ff4dd53a892320589a8c27e3c45bd194524f670cf0680d9ae21641c9d5824": {
+        "english": "And if I want to see it tonight, what time are the screenings?",
+        "french": "Et si je veux le voir ce soir, il passe à quelles heures ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "a1dbf78f07f7d7ac68dca9e96e139693e119eb1637f1bdd746688b974377dd88": {
         "english": "For the eight-thirty screening, is it better to book, or can I buy a ticket when I arrive?",
         "french": "Pour celle de vingt heures trente, il vaut mieux réserver ou je peux acheter le billet en arrivant ?",
@@ -446,6 +506,12 @@
         "french": "Est-ce que ce film est projeté en français, avec ou sans sous-titres ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "c9d89d52031e48a4dc1c83487333fba40521b624da20c1aa871c816cfe2206cf": {
+        "english": "How much is an evening ticket, and is it cheaper in the afternoon?",
+        "french": "C'est combien la place le soir, et est-ce que ça coûte moins cher l'après-midi ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "fb8f8afe9e447207915ca58e2f151ce43b07e84591ecf01899922289e7b9d889": {
         "english": "What times are the screenings?",
@@ -636,6 +702,24 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "387f4da9c8738ed025ac6d4bb2e752d78ecc19afbf09d520f10bb5c38e952b81": {
+        "english": "Have they made a gift list, or would they rather we contribute to a project?",
+        "french": "Ils ont fait une liste de cadeaux ou ils préféreraient qu'on participe à un projet ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "4f6bdf66aaf4d207b50d0181f5bd99e415e965c22b208e6587b55a849c197e6c": {
+        "english": "What time does the ceremony start, and how early would you suggest I arrive?",
+        "french": "La cérémonie commence à quelle heure, et tu me conseilles d'arriver combien de temps avant ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "54d097a23d45c01bee0748adf5cdf58e005c08fa2ed7f0061946fc1552daa076": {
+        "english": "If I pick a gift from the list, is it better to have it delivered to their home or bring it to the wedding?",
+        "french": "Pour un cadeau choisi sur la liste, vaut-il mieux le faire livrer chez eux ou l'apporter le jour du mariage ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "5baf91f383a3a03dfaf45466a2d642816227a252d2c915a58e8fda8e411292c0": {
         "english": "Who will be at the wedding?",
         "french": "Qui sera présent au mariage ?",
@@ -647,6 +731,24 @@
         "french": "Quelle tenue les mariés souhaitent-ils pour leurs invités ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "b7ef42d643e8ab743ca1cabd973731e885b74bc6545e9ca637c6e4e4cf240d1f": {
+        "english": "And after the ceremony, are the newlyweds planning a reception there or somewhere else?",
+        "french": "Et après la cérémonie, les mariés ont prévu une réception sur place ou ailleurs ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "bb645a2700348503cfddfd32d97aecf2bd6544225d7807edc3188c3aac0815a9": {
+        "english": "Who'll be at the wedding: mostly family or lots of friends too?",
+        "french": "Qui sera présent au mariage : surtout la famille ou aussi beaucoup d'amis ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "cb5f8963829dc0cc0b78dc2ee781ab21fc73ebf4c7f8702c14aedc4a3c138ccc": {
+        "english": "Do you know how the ceremony will go and whether the guests will have a part to play?",
+        "french": "Tu sais comment va se passer la cérémonie et si les invités auront un rôle à jouer ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "d626471a1504e0c8d20fc8eafaeb6fa881bb66dcc22307e9546c9faec70f8b8f": {
         "english": "If they would like a gift, how would the couple prefer to receive it?",
@@ -680,6 +782,12 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "441c40f532da2c35ec26b6500063a2a003b75280b2811fc1bcef123b62f540f6": {
+        "english": "If I read it every week, would a print subscription be cheaper than buying each issue separately?",
+        "french": "Si je la lis chaque semaine, un abonnement papier reviendrait-il moins cher que l'achat de chaque numéro ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "4a115bdb16fa624475790623e815cfc93f0385b9a12412e8313cc96987304a2e": {
         "english": "What topics does that current-affairs magazine cover?",
         "french": "Quels thèmes aborde cette revue d'actualité ?",
@@ -710,11 +818,29 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "951488d0892c401f561d28b85c221035dcef7ad1f098f8b0ec7f4f99fb8baea5": {
+        "english": "Could I leaf through this issue and read a short article to see if the topics and level suit me?",
+        "french": "Est-ce que je peux feuilleter ce numéro et lire un court article pour voir si les sujets et le niveau me conviennent ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "a0b9746599fd60227441a7fd45491a7a27be6899ac59bdf987ec3f56495b3cdf": {
         "english": "To get started despite that specialised vocabulary, are there short articles too?",
         "french": "Pour commencer malgré ce vocabulaire spécialisé, y trouve-t-on aussi des articles courts ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "dd5e66096082e725ef01345828a2a4944e0c6d85a831b980f33da4a78a7e047e": {
+        "english": "Is the French in the articles fairly everyday language, or do I need to know a lot of political and economic vocabulary already?",
+        "french": "Le français des articles est-il plutôt courant, ou faut-il déjà connaître beaucoup de vocabulaire politique et économique ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "df880afb3a37895e3abd936b4c3aa721cafedca334fa44f104fdb90397cb2b25": {
+        "english": "How much is a print copy, including tax?",
+        "french": "Quel est le prix d'un numéro papier, taxes comprises ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "e4c4542efdfb145f2ba1243bcb7688062ad0eed6a462c9408929e068c23d6069": {
         "english": "And if I like this magazine, would a subscription work out cheaper than buying it each week?",
@@ -727,9 +853,27 @@
         "french": "Puis-je feuilleter ce numéro pour voir si les sujets m'intéressent ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "eda38b70d3b176643ace334cc0e3d9282e7cf367f82282611eda5dcb37bab76c": {
+        "english": "Is this magazine mainly about politics, or does it also cover everyday topics like culture and life in Canada?",
+        "french": "Cette revue parle surtout de politique ou aussi de sujets du quotidien, comme la culture et la vie au Canada ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "eebaf1c17a08ddfbb6fef1235dfb9ee665d38bdb1fc86a83b809c44bba8281a8": {
+        "english": "How often does it come out, and what day do you get new issues?",
+        "french": "À quelle fréquence paraît-elle, et quel jour recevez-vous les nouveaux numéros ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       }
     },
     "canadian-tourist-office-restful-weekend": {
+      "1da9d3d34b35f9e7d5c0d69d258fcc0d133071327033cf0df8b78a63a1546efd": {
+        "english": "Which of the accommodation, spa and transport arrangements need booking in advance, and how can I book them?",
+        "french": "Parmi l'hébergement, le spa et le transport, que faut-il réserver à l'avance, et comment s'y prendre ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "2f8b9c50996fa846779da2c87e7df5b8a872c6835f0e3836272bd97dd2685275": {
         "english": "And nearby, what quiet places would you recommend visiting: a village, art galleries or a market?",
         "french": "Et dans les environs, quelles visites tranquilles conseilleriez-vous : un village, des galeries d'art ou un marché ?",
@@ -754,6 +898,12 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "54d98818350a72c842d3b98ae697b9537847ed18e47365961d67466036674b19": {
+        "english": "And for the evening, do you know a place where we could listen to some music and still have a conversation?",
+        "french": "Et pour le soir, vous connaissez un endroit où écouter un peu de musique tout en pouvant discuter ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "5adc76c39626a011e10ea4dab63ced964ac1f8b3ec32d27eefb29e6462a0746c": {
         "english": "Can I travel there and back by coach at the weekend, and how would I reach the inn from the stop?",
         "french": "Peut-on faire l'aller-retour en autocar le week-end, et comment rejoindre l'auberge depuis l'arrêt ?",
@@ -771,6 +921,12 @@
         "french": "La navette permet-elle aussi de rejoindre le village pour les sorties, et à quelle fréquence passe-t-elle ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "7ff56511fabbbf682a7a0fb8395d16c453702df4531910c92a4455ba9ccf3d76": {
+        "english": "To get to the inn without a car at the weekend, is there a direct coach or would I need to change?",
+        "french": "Pour rejoindre l'auberge sans voiture le week-end, est-ce qu'il y a un autocar direct ou une correspondance à prévoir ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "b022de4610d6aa4e812f5853a014f09fef8946a60d47038e1d74956b72086765": {
         "english": "For the evening, could you recommend a quiet outing?",
@@ -793,6 +949,12 @@
       "d2e0c003d2f775400a5ac8771b940be82260bf28f07de01d8642f513dc5979b9": {
         "english": "And what happens on a first visit to the Nordic spa?",
         "french": "Et au spa nordique, comment se déroule une première visite ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "d34ad4a40bec05f420fabdf13cf2f8e80370854bc1528e49807aaa760501cd26": {
+        "english": "At the Nordic spa, is there a set circuit or can you choose the baths and breaks at your own pace?",
+        "french": "Au spa nordique, y a-t-il un circuit à suivre, ou chacun choisit les bains et les temps de repos à son rythme ?",
         "provider": "editorial",
         "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       }
@@ -911,6 +1073,18 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "58b9a368870cf90c2cca579409d731753da4cb6b4a4e243a145c0b7339f4e19a": {
+        "english": "Do you know which days and times the next beginners' salsa group will meet?",
+        "french": "Vous connaissez les jours et les horaires du prochain groupe de salsa pour débutants ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "5b3aefc80c8c9a02fdb86ab766825312ad11b9017794f0fad06167cadf2d5c45": {
+        "english": "How much should I budget for a term of salsa classes, including any membership fee?",
+        "french": "Quel budget total faut-il prévoir pour une session de salsa, en comptant une éventuelle adhésion à l'association ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "6d1a01441fa41e20742ba1896375986e02d65a002dfabe44228c3fb6de76d52c": {
         "english": "And to book that trial class, do we go through the association or let the teacher know directly?",
         "french": "Et pour réserver ce cours d'essai, on passe par l'association ou on prévient directement le prof ?",
@@ -928,6 +1102,12 @@
         "french": "Pourrait-on y aller ensemble directement après le travail ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "9b430825b211f573aec47a74770813d7f909f31e3a22980691f9b7117cf67b3d": {
+        "english": "Which dance styles does the association offer, and which one did you choose?",
+        "french": "Quels styles de danse propose l'association, et vous, vous avez choisi lequel ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "a05f0ac911862e5d4ef7a81f97bc5234fb424817e5591f66e5ff0d04c5ccf218": {
         "english": "What times are available for beginner classes?",
@@ -952,6 +1132,12 @@
         "french": "Peut-on assister à un cours d'essai avant de payer la session complète ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "eafd480c3d66e82e583ee0c8dce3d33f25fe8ac4ad26e7b782ed115bb9b7287b": {
+        "english": "If I've never danced before, can I join your group partway through the year or is it better to wait until next term?",
+        "french": "Et quand on n'a jamais dansé, on peut rejoindre votre groupe en cours d'année ou il vaut mieux attendre la prochaine session ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       }
     },
     "colleague-babysitter-referral-needs": {
@@ -1001,6 +1187,18 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "48db107ff56cabd423975ecadcdafc8e48010eaa59babefe78d882db96ed82ac": {
+        "english": "Where do you play, in a café or in a room reserved for the club?",
+        "french": "Vous jouez où, dans un café ou dans une salle réservée au club ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "4ebf38b6321f3ba3c86db26770a9cc692662e0bc7adfba28e1675ad7dd372e68": {
+        "english": "And if I couldn't come every week, could I join in occasionally?",
+        "french": "Et si je ne pouvais pas venir chaque semaine, pourrais-je participer de temps en temps ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "6abf1cd426b59022fac6f7180825b2223626712dde2bcccf7d6b11f9691da396": {
         "english": "Where does the club meet, and does it have a reserved space?",
         "french": "Dans quel lieu le club se réunit-il, et dispose-t-il d'un espace réservé ?",
@@ -1030,6 +1228,18 @@
         "french": "Et si je ne pouvais pas venir chaque semaine ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "a2e7a71b6fa28e85d6c3d74e1a531400c2a98b0057ef089c728cb89776c691df": {
+        "english": "Could I try it out before paying the membership fee, and what would the conditions be?",
+        "french": "Est-ce que je pourrais faire un essai avant de payer la cotisation, et à quelles conditions ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "a2f1e3917859ebe9e3631544dafb2e63c69b8d5196adb758abd46e0e3b5b1257": {
+        "english": "What do you play most often: strategy games or party games with short rounds?",
+        "french": "À quels jeux jouez-vous le plus souvent : plutôt des jeux de stratégie ou des jeux d'ambiance aux parties courtes ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "c3cbcf803dc7c61e9f4549f9bba8286101f3aa1323fe4b6ed1228deaf0b286d9": {
         "english": "What is the atmosphere like during the evenings, and how are newcomers welcomed?",
@@ -1199,11 +1409,23 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "1f892d5375ff59453e1ca0d6ef4d52039fbd44a430aa79ac555da4a999d2f5ac": {
+        "english": "Have you bought any tickets yet, or can we still book together so we can sit next to each other?",
+        "french": "Tu as déjà pris des places ou on peut encore réserver ensemble pour être assis côte à côte ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "3ebb3e24e52e1134dadd42af3fa909ea70b02e62377ae4bbcdb041bffff8c330": {
         "english": "What show would you like to see?",
         "french": "Quel spectacle voudrais-tu aller voir ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "593504922b1bfc8cd94fb9d3b97f2f53320e9fc130ee807f2fe52d1dbafd2f14": {
+        "english": "What show did you have in mind: a play, a concert or something else?",
+        "french": "Quel spectacle voudrais-tu aller voir : une pièce de théâtre, un concert ou autre chose ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "5dfe950a38f3f79f5668acb216a59295490aebf2129867f80c5e143dadb93971": {
         "english": "How could we arrange the journey?",
@@ -1234,6 +1456,24 @@
         "french": "À quelle date et à quelle heure est-elle prévue ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "ad21be6b58a08393f5be793029af286aed4ffe394f010184ef1b606f148d5397": {
+        "english": "How much is a ticket, including booking fees?",
+        "french": "Combien coûte une place, frais de réservation compris ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "c7ff66e2399bfc6129f55845715f00960866e3e5380e5d4be10d2acda5a6122f": {
+        "english": "What day would we go, and what time does it start and finish?",
+        "french": "On irait quel jour, et c'est de quelle heure à quelle heure ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "cb94024ec29443d3b1590a9bed9980c46634e1a8daa4aa3ca095c4e974e1f8b0": {
+        "english": "Would you rather travel together from the office or meet outside the venue?",
+        "french": "Pour le trajet, tu préfères qu'on parte ensemble du bureau ou qu'on se retrouve devant la salle ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "ddf78f4ce3418ad3e2ed87dffcc650585970c812b0166aa6952150d8d4ccda11": {
         "english": "Are any other colleagues coming with us?",
@@ -1427,6 +1667,18 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "3307ade11b38314b7a37b5e40ca56f71e13d9aa6871627d60e10670434c8776a": {
+        "english": "Will there be a meal there, or will it be more like drinks and a few snacks?",
+        "french": "Il y aura un repas sur place ou ce sera plutôt un apéritif avec quelques bouchées ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "4aa5697131c55e83a41ef5e312f864ef80bb528fe1b4440d3f90a000ea31e277": {
+        "english": "And should we expect to chip in for the drinks and sharing platters?",
+        "french": "Et pour les boissons et les plateaux à partager, il faut prévoir une participation ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "67b169a310f09268a3f24a3846d494d0023993c846d2166efe96d1d72b618ca1": {
         "english": "Who have you invited: the team, former colleagues or friends and family too?",
         "french": "Qui avez-vous invité : l'équipe, d'anciens collègues ou aussi des proches ?",
@@ -1439,11 +1691,35 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "7904809fd6b495928edcd75c2c726fa26f538a48d4864352df0b5b53c9f8c1b4": {
+        "english": "What day and time are you planning to celebrate your promotion?",
+        "french": "Vous avez prévu de fêter votre promotion quel jour et à partir de quelle heure ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "8002de1a6ac9386411d07ccd2b98c9650ddd2af27c1a40204094e558f108636c": {
+        "english": "And if it rains, will the restaurant be able to accommodate everyone indoors?",
+        "french": "Et s'il pleut, le restaurant pourra accueillir tout le monde à l'intérieur ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "897fcba32f8780d0ab816e66c516480d60784c9cb73f2e0fc67b13c684ab0e13": {
         "english": "If it rains, will the reception move to a covered space that's large enough?",
         "french": "En cas de pluie, la réception sera-t-elle déplacée dans un espace couvert suffisamment grand ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "8a10deeae06ff0cdbd0e2196285e8c04038352d45672b72588199db671a101b9": {
+        "english": "Where is it taking place, near the office or a little further away?",
+        "french": "Où est-ce que ça se passe, près du bureau ou un peu plus loin ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "954a5c7a26335b8bd3e920a1b80886b536f0e522dd5e207647c66d5fea4c4fb0": {
+        "english": "Can colleagues bring someone along, or would you rather keep it just between us?",
+        "french": "Les collègues peuvent venir accompagnés ou vous préférez qu'on reste entre nous ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "a569d44e9774a9700fce8aae8ea931f0e4a828a441cabf99672b2e1f33768eee": {
         "english": "What day have you chosen to celebrate your promotion?",
@@ -1477,6 +1753,18 @@
         "provider": "editorial",
         "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
+      "2ca2f3b98ce3821d6d9d9bacf8d1d9c17495adeb4a64586684d3f41ec2e44ea5": {
+        "english": "What order would you visit those places in over the weekend to avoid going back and forth?",
+        "french": "Dans quel ordre organiserais-tu ces visites sur le week-end pour éviter les allers-retours inutiles ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "2cf1e4904b966e20756a092c6e3df683153a509c537e2ced99993fc970db60c8": {
+        "english": "Which restaurant would you recommend for trying a local speciality in a relaxed setting?",
+        "french": "Quel restaurant me conseillerais-tu pour goûter une spécialité locale dans une ambiance détendue ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "4bc78274d7de0739bfad50cacb57b2551d61aa876666e55221853af7929edb41": {
         "english": "Which neighbourhood would you recommend staying in to keep journeys to those places short?",
         "french": "Dans quel quartier me conseillerais-tu de loger pour limiter les trajets vers ces lieux ?",
@@ -1489,11 +1777,29 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "504a4bc434af8253c3a943e62cb40ba0bb2476ae3f5fd8c65b988631b9a0eea9": {
+        "english": "How much should I allow per person for a main course and a drink, including tax and tip?",
+        "french": "Pour un plat et une boisson, combien faudrait-il compter par personne, taxes et pourboire compris ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "62377f58a52d56e5c4ac1f9acfb218c263dea9cc9cd5c315287953ce67200cf4": {
+        "english": "Which places are really worth a visit if you only have two days to explore the city?",
+        "french": "Quels lieux valent vraiment le détour si l'on n'a que deux jours pour découvrir la ville ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "6e1239bc1be20dd75138a0555aa5bff4602ab6c86c875c0378b36abf8c4a7073": {
         "english": "Is there a good-value transport pass for weekend journeys?",
         "french": "Existe-t-il un forfait de transport intéressant pour les trajets du week-end ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "92cb95a0c9968e5f766d685552f7b333733336ead5ae5b22c325d197f7d4a645": {
+        "english": "And from the market district, can I walk everywhere or would it be better to take a bus for some visits?",
+        "french": "Et depuis le quartier du marché, je peux tout faire à pied ou il vaut mieux prendre le bus pour certaines visites ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "a13c5254ece5733cc858e416ba89a4e9135d1563a9acbf91220b5a70ba618ca6": {
         "english": "What budget should I allow for a night in that area?",
@@ -1518,6 +1824,12 @@
         "french": "Où me conseillerais-tu de manger ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "f13c082e17f0d830e4b8d5c17d8f51d9cc4e59361001b03dce23f2b2c133fe67": {
+        "english": "Do you have an idea of the cost of a room in that area for a weekend night, including tax?",
+        "french": "Tu as une idée du prix d'une chambre dans ce quartier pour une nuit le week-end, taxes comprises ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "f81119465154fab805cf34a534e02b0fb20fd086a05476c996fec83a000629dc": {
         "english": "Which places should I discover first in that city?",
@@ -1606,17 +1918,35 @@
         "provider": "editorial",
         "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
+      "b0eef8067bfa9706dfc55c8a29746e37ed501869f66c5cfc59c2208d7cc09575": {
+        "english": "What are the options for getting to Gas Works Park and back after the concerts without a car?",
+        "french": "Pour aller à Gas Works Park et en revenir après les concerts, quelles solutions existent sans voiture ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "c09c4133968968d907a928ae1f435c97275bed7af43c0f9844cae897f23f90b3": {
         "english": "Where does the festival take place?",
         "french": "Où se déroule le festival ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "cf7337c6119afb309d7b2af05ecbbaefd06aa13b475971c770d9c65df8560f2b": {
+        "english": "Can these passes be transferred, and what would we need to do to put one in my name?",
+        "french": "Ces pass sont-ils transférables, et quelle démarche faudrait-il suivre pour en mettre un à mon nom ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "d6bc671285d4161580501759a328c8de0b92ccbda59456eadea885a7e80db045": {
         "english": "Is it easy to get there without a car?",
         "french": "Est-ce qu'on peut s'y rendre facilement sans voiture ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "d8958cc830ae3a4e3431dc9ba1fd11eac2fdb468804ef6a1f86b77f883ced379": {
+        "english": "Who's on the line-up, and is it mostly pop, rock or a mix of styles?",
+        "french": "Quels artistes sont à l'affiche, et est-ce plutôt de la pop, du rock ou un mélange de styles ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "e0a2d03321d5429f033431e9bd06085aa20c7eea758abae4e533b973acdea50b": {
         "english": "Which artists are on the line-up?",
@@ -1629,6 +1959,12 @@
         "french": "De quel festival s'agit-il, et à quelles dates a-t-il lieu ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "ea6296b90dfeefa1a1197eb03865185aed0bb26c49e4acf84d51630af0918e94": {
+        "english": "What day and time is Half Moon Run playing?",
+        "french": "Pour Half Moon Run, quel jour et à quelle heure le concert est-il prévu ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "eb2f575c48d78bf360465616b9732343c214587c48652e905202747cec59fc84": {
         "english": "How could we check that the tickets are valid and make the payment secure during the transfer?",
@@ -1644,6 +1980,12 @@
       }
     },
     "colleague-wedding-report": {
+      "084c0f7f6280c3caa97a80e6b6a58e9928ee6c1608204c39e32f25a86e2c026d": {
+        "english": "Was it fairly quiet or lively, and did the guests mingle easily?",
+        "french": "L'ambiance était plutôt calme ou animée, et les invités se mélangeaient facilement ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "27c1a1c8ee04767f6e1fb6261cfaf8b304665542073aa116afe806c42d0eb0a9": {
         "english": "What was your most memorable moment of the evening?",
         "french": "Quel moment de la soirée t'a le plus marqué ?",
@@ -1691,6 +2033,30 @@
         "french": "La fête s'est terminée vers quelle heure ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "a260d36c5239756a9cb581557639a158d789668cf5a615a644316a5e271f9a07": {
+        "english": "What was on the menu, from the main course to dessert?",
+        "french": "Qu'est-ce qui était prévu au menu, du plat principal au dessert ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "cc4623819adea4a9289b563279af2b192be0e1096681d54cda222ef30674b0d4": {
+        "english": "Where exactly was the wedding: in a hall, at a restaurant or outdoors?",
+        "french": "Le mariage, c'était où exactement : dans une salle, un restaurant ou en plein air ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "d1609e2d03777d44186bdecf1f7c5522a54cea4e085fe79f4c906f5364b679b9": {
+        "english": "And did you have the fish or the risotto, and did you like it?",
+        "french": "Et toi, tu as pris le poisson ou le risotto, et ça t'a plu ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "e93316e4d6ceb1d7bd66b1583b9ce22d42876b0a0139f8fc278cbb7766e78d38": {
+        "english": "And after the meal, did you dance, play games or just sit and chat?",
+        "french": "Et après le repas, vous avez dansé, fait des jeux ou simplement discuté entre vous ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       }
     },
     "cultural-center-reception-activities": {
@@ -1700,15 +2066,39 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "1a9e9fd1bc2a6ecaf21bfe6ec63130b963ba925bc5bb9b475c61646c912d4be1": {
+        "english": "What activities are you offering at the moment: regular workshops or one-off events as well?",
+        "french": "Quelles activités proposez-vous en ce moment, des ateliers réguliers ou aussi des événements ponctuels ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "3aac40453afa2aba00f1584255c419bd385940de0c319652dd797211ae7ef9b6": {
+        "english": "At that price, do you provide all the materials, or do we need to bring pencils and a sketchbook?",
+        "french": "Pour ce prix-là, vous fournissez tout le matériel ou il faut apporter ses crayons et un carnet de croquis ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "3bd5dc48b2839ea39f563669e0cc02a338b8ea6bee10fd8c2e8a538d72a412c5": {
         "english": "What activities do you offer at the moment?",
         "french": "Quelles activités proposez-vous en ce moment ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "3e28fa72023301447cc60aa3f06c223a7574f6b582a7f5205ef8871eccd4e61e": {
+        "english": "When do the workshops take place, on weekdays or at the weekend?",
+        "french": "À quels horaires ont lieu ces ateliers, en semaine ou le week-end ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "413ac73637be2263158fc6713dee145ffd70c5b4ef51199dc9352cdd4af1e6fe": {
         "english": "And what do we learn in drawing over the course of this session?",
         "french": "Et en dessin, qu'est-ce qu'on apprend au cours de cette session ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "44c269d34109378ea43197de8dbbf4294e711671ad278917c3a75e8f14f5c910": {
+        "english": "How do I sign up, and what's the deadline?",
+        "french": "Quelle est la démarche pour s'inscrire, et jusqu'à quand peut-on le faire ?",
         "provider": "editorial",
         "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
@@ -1741,6 +2131,12 @@
         "french": "Quelle est la démarche pour s'inscrire ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "df3d56a7f41d3aa65345a40a8fef4723e475fed1b2578db4a0240ec84ca79dec": {
+        "english": "How much is a term of drawing classes, and how many workshops does it include?",
+        "french": "Quel est le tarif pour une session de dessin, et combien d'ateliers comprend-elle ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "df82028e32daf6d930e7c6d019baeac8422e1e72ef4b90cc94f3a49b32178e75": {
         "english": "What is the fee for a session?",
@@ -2084,11 +2480,23 @@
       }
     },
     "experienced-blogger-start-travel-blog": {
+      "0681316e915904d120984a6b86d060ad48444709ec81c22c16cd10e78dce5bcf": {
+        "english": "Would you publish the first post before leaving or once you're there, and what would you cover in it?",
+        "french": "Le premier article, vous le publieriez avant de partir ou sur place, et qu'est-ce que vous y présenteriez ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "0b681aa46362e095dbca8dc4c86be2f3f078fb35599faf5c065ad5e3abe6426c": {
         "english": "And when you're travelling, how can you keep up that pace of one article a week?",
         "french": "Et quand on est en voyage, comment tenir ce rythme d'un article par semaine ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "1457bf2edd5c69e3709d0e448653fefd6e37962f4754eebbf1c3325552fcedae": {
+        "english": "In the budget section, do you give an overall figure or break down the expenses, such as accommodation and meals?",
+        "french": "Dans la rubrique budget, donnez-vous une somme globale ou le détail des dépenses, par exemple le logement et les repas ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "170915b20cb204eeeb1b968926ed1e0be9d06aab0a49a41c9f8733eb9e2ab0d0": {
         "english": "What posting frequency would be realistic while staying regular enough to keep readers coming back?",
@@ -2101,6 +2509,12 @@
         "french": "Quels types de contenus attirent le plus de lecteurs ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "311936d6994d355fe217f88cc75501027f7237009253279f50333b4d4f5c8d85": {
+        "english": "To keep up that pace of one post a week, do you write during the trip or take notes and write it up when you get back?",
+        "french": "Pour tenir ce rythme d'un article par semaine, vous écrivez sur place ou vous prenez des notes pour rédiger au retour ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "3bfc0a5ab1b870a164620f3568c4a475ea36d4b4ebf4e984a404acbc08ca7404": {
         "english": "To share what I discover along the way, when is a short video better than a story with photos?",
@@ -2153,6 +2567,12 @@
       "df354a9b83bbf4362bc8799a108b5a9d570776daab0ce70964721ad25d3f701e": {
         "english": "Would you publish the first article before leaving or once you get there?",
         "french": "Le premier article, vous le publieriez avant de partir ou une fois sur place ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "f39fc31029b5832a4a57a284e76463b6c0b395017d39260efa948889fe49785f": {
+        "english": "What costs did you have to budget for at launch, for example a domain name or hosting?",
+        "french": "Au lancement, quelles dépenses avez-vous dû prévoir, par exemple pour le nom de domaine ou l'hébergement ?",
         "provider": "editorial",
         "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       }
@@ -2270,11 +2690,41 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "32792a34caa2777019ff62522fe90824e2397c9e1f0e6bccf1eb3779a7ebf9df": {
+        "english": "And on January 1, what can people do besides having a family meal?",
+        "french": "Et le 1er janvier, quelles activités peut-on faire en dehors des repas de famille ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "60adaca3b17eb8903d5fd1a1554907062c358bf328c72235d2f5ad66d32fa3ef": {
+        "english": "And have you ever watched that New Year's swim or even tried it yourself?",
+        "french": "Et vous, vous avez déjà assisté à cette baignade ou même tenté l'expérience ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "6c59fe8490a325d0b47c064a46e5056ae4075ce81c951a1e39b30b28a346a129": {
         "english": "Is there a particular tradition before midnight?",
         "french": "Est-ce qu'il y a une tradition particulière avant minuit ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "73182c2cd0f03f07afbcaab991036806f1326eb67862439b485aedbb7ab5aeb4": {
+        "english": "In Canada, do people usually spend New Year's Eve at home or at public celebrations?",
+        "french": "Au Canada, la soirée du 31 décembre se passe-t-elle plutôt à la maison ou dans des fêtes publiques ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "77d9384b2e1668cafb6a950ead76cd3002c725ba9ccaaa87f96341a9b4753e5a": {
+        "english": "And when people spend New Year's Eve at home, what do they do while waiting for midnight?",
+        "french": "Et quand on passe le réveillon à la maison, qu'est-ce qu'on fait en attendant minuit ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "78a317d94ff9a2c7c2f0af18609cea0a415e6879205fd36ea94e41b54eddd21c": {
+        "english": "In Quebec, for example, what traditional New Year's Eve dish would you recommend I try?",
+        "french": "Au Québec, par exemple, quel plat traditionnel du réveillon me conseilleriez-vous de goûter ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "7b2b6f5778b9cc542e29d608e4dff440f66cbffd1a4cc2b845a2dfc331e04a5a": {
         "english": "Where do Canadians generally spend the evening of 31 December?",
@@ -2299,6 +2749,12 @@
         "french": "Avez-vous déjà participé vous-même à cette tradition, et comment avez-vous vécu l'expérience ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "dba6f52c69c061433d6a3e4cfdeca9e42a42774d65ee203c8035b0cbf549696e": {
+        "english": "At midnight, what do people say to wish each other a happy New Year?",
+        "french": "À minuit, qu'est-ce qu'on se dit pour se souhaiter la bonne année ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "f906efaa6654f8af0b6c237cf5e5594834098f541b0a829bd83f5210f8303bea": {
         "english": "And when it comes to food, what dishes are typical that evening?",
@@ -2467,6 +2923,12 @@
         "provider": "editorial",
         "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
+      "4425f7a651d93d7c2c9706e41c93f0e05f7b2d44edd14fe00774524b6e6f9d68": {
+        "english": "And what time are you due back, and at which dock?",
+        "french": "Et le retour, c'est prévu pour quelle heure et à quel quai ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "45a5d78b7db5a7bfbb95e6a3df3cb8edd9280912c5b4c68a597c4bcd107e6862": {
         "english": "What is the boarding deadline, and what happens if I arrive after boarding has closed?",
         "french": "Quelle est l'heure limite d'embarquement, et que se passe-t-il si j'arrive après sa fermeture ?",
@@ -2484,6 +2946,12 @@
         "french": "À quelle heure le bateau reviendra-t-il, et le débarquement se fera-t-il au quai de départ ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "904e8836dce915108d791e7fa840037e92e49a56ed38e256d72af9f29053c43c": {
+        "english": "Have you invited lots of people, or is it more of a small party with close friends?",
+        "french": "Tu as invité beaucoup de monde ou c'est plutôt une petite fête entre amis proches ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "b74fc916be4ffb06e56b4c4a9ae652cbe6588443faed6316277e754f42012471": {
         "english": "What's the latest I need to be at the dock to board?",
@@ -2503,11 +2971,29 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "c23adabc3261a076ecb5f11061eede0ae51cd05e202fbf1d11d3b61a5c71f3fe": {
+        "english": "What shoes and jacket would you recommend so I'm comfortable on the boat in the evening?",
+        "french": "Pour être à l'aise sur le bateau, tu me conseilles quoi comme chaussures et comme veste pour le soir ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "c2b51d2a6459c5160c5f03c535e664682e80a88b6c1c73e1631b3662450f4fb8": {
+        "english": "What date have you picked for the boat party?",
+        "french": "Tu as choisi quelle date pour la fête sur le bateau ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "d0a8c31ba5e02cbd49a6f71107e9e4808393bb4d9a2609488008b3ee7fcc8e7b": {
         "english": "How should I pay you, and by what date?",
         "french": "Comment dois-je te payer, et avant quelle date ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "dd32c3314ddd9273c18d20240d8b1b640318a0c278a554eac88d819aeca87e29": {
+        "english": "If you're asking guests to chip in, how much is it per person and what does that cover?",
+        "french": "Si tu demandes une participation, ça revient à combien par personne et qu'est-ce que ça comprend ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       }
     },
     "friend-canada-cross-country-skiing": {
@@ -2665,11 +3151,23 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "38cbbed788f503f7a4c838f828347ec1cbfb0bfc23e43c2b42720fc807450058": {
+        "english": "Do your friends play hockey themselves or do they mostly watch the games?",
+        "french": "Le hockey, tes amis le pratiquent eux-mêmes ou ils suivent surtout les matchs ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "6a1b21bd609590e03c739b88ffaf66ce2f541803060582d89940b90854d75577": {
         "english": "Among the people you know, what outings are most popular?",
         "french": "Dans ton entourage, quelles sorties plaisent le plus ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "73a5be702eaefd4a5a2b5c21b43bd1442bd2fb32998daa90b256617492d00ac0": {
+        "english": "When they go away to a cottage, is it a family cottage or do they rent one together?",
+        "french": "Quand ils partent au chalet, c'est un chalet de famille ou ils en louent un à plusieurs ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "7fc93316ad4d429bf439e20e56d9590bc3b2b799c575e42c67d54beaf5b50086": {
         "english": "Among the people you know, what sports do they do in different seasons?",
@@ -2695,6 +3193,12 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "9f8bc781b1081fefbad3d52d7fdb58303047c9c5b98b19a84cf4067e8c78c464": {
+        "english": "And on Sundays, is the pace different or do people stick to the same routine?",
+        "french": "Et le dimanche, le rythme est différent ou les gens gardent les mêmes habitudes ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "a086076c311f5ff978853aec867c028ae7aebc949c479c41f488dd20ac7c66e6": {
         "english": "Are weekend outings usually planned far in advance or decided at the last minute?",
         "french": "Les sorties du week-end sont-elles plutôt organisées longtemps à l'avance ou décidées au dernier moment ?",
@@ -2706,6 +3210,12 @@
         "french": "Tu pourrais me décrire un samedi typique chez les Canadiens que tu connais ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "ee7df7b1f5903c0a72dc33cb65354fe995314b772d9fe56051b01e5fcbd1c3c0": {
+        "english": "And when your friends want a change of scene at the weekend, what do they like to go out and do?",
+        "french": "Et quand tes amis ont envie de changer d'air le week-end, ils aiment bien faire quoi comme sortie ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       }
     },
     "friend-child-language-stay-abroad": {
@@ -2752,6 +3262,12 @@
       }
     },
     "friend-choose-film-ticket-already-held": {
+      "07b9690d1932554cca98e997c7fb7e6d4b003af656fee18753bb10b6f5e4cb5a": {
+        "english": "Who's in it, and whose performance did you find most convincing?",
+        "french": "Quels acteurs retrouve-t-on, et lequel t'a le plus convaincu ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "2b70ed81dd320822c46b03f5c915781c7585e31d98ee83015b73efc42edc7116": {
         "english": "Do you know what language the film is shown in, and whether there are subtitles?",
         "french": "Sais-tu dans quelle langue ce film est projeté, et s'il y a des sous-titres ?",
@@ -2764,11 +3280,23 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "5b4f30c8a33513e09f3ff4b526832f93ee6436577174746ff1f2af741dfd5ba7": {
+        "english": "Do you know if I can use my ticket for any screening, or are there restrictions, for example at weekends?",
+        "french": "Tu sais si je peux utiliser mon billet pour n'importe quelle séance ou s'il y a des restrictions, le week-end par exemple ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "5d73568f588ab603e3023bdc871e006cdabe7b717ddb4cdaef05d9ac4816b638": {
         "english": "Is the pace fairly fast or more measured?",
         "french": "Est-ce que le rythme est plutôt rapide ou posé ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "5f72ae851555784fb04460efefc05a3fd3c52ce57e85e09c7fdaa4d99281936e": {
+        "english": "Over those two hours, did you find that parts dragged or did the time fly by?",
+        "french": "Et sur ces deux heures, tu as trouvé qu'il y avait des longueurs ou tu n'as pas vu le temps passer ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "6bc8cc8624b98e73c1c646f0c2a0e8831b42ee08f72393106783776dc0c4c52d": {
         "english": "Is synchronised swimming really the subject of the film, or is it mostly a way to tell the group's story?",
@@ -2812,6 +3340,12 @@
         "provider": "editorial",
         "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
+      "d4b641c852ea0337b300230c1bf03f984f2255b26b8b0c210b2322252cf2c940": {
+        "english": "Is it the kind of film that makes you laugh from start to finish, or are there more emotional moments too?",
+        "french": "C'est le genre de film qui fait rire du début à la fin ou il y a aussi des moments plus émouvants ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "df53038d299e78d5af6208dcad05eab8c01ae24f6b464d77d711f6f727bb38e7": {
         "english": "Of the films showing now, which one would you recommend to take my mind off things?",
         "french": "Parmi les films à l'affiche, lequel tu me conseillerais pour me changer les idées ?",
@@ -2844,6 +3378,12 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "41f714b847a567c9c16b7418c0d1ef55cd4ecc389a9e95e5b34d2a82f0e165ac": {
+        "english": "What channel or platform did you watch it on, and did you have to pay extra?",
+        "french": "Tu l'as regardée sur quelle chaîne ou quelle plateforme, et tu as dû payer un supplément ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "4801bf2ddb9802c6e864596a9efb0278360bbf86cafcec9523dfa411e73b886e": {
         "english": "Does the story continue from episode to episode, or does each episode stand on its own?",
         "french": "L'histoire se suit d'un épisode à l'autre ou chaque épisode est indépendant ?",
@@ -2853,6 +3393,12 @@
       "55548d74bc56d8735b57d7b18a73f4eae13aa6613ccf355549860d9d4d2af0db": {
         "english": "And who plays the main character?",
         "french": "Et qui joue le personnage principal ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "55d0f38acddbc4d90b66ff76b89c31f5ec100bd96ffd4154e3684660aebfd336": {
+        "english": "Who plays the main character, and what do you think of their performance?",
+        "french": "Qui joue le personnage principal, et qu'est-ce que tu penses de son interprétation ?",
         "provider": "editorial",
         "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
@@ -2892,11 +3438,29 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "a45da93301165a92eb6365257b99108b05d91011680fe137dd02ee1d0340d46b": {
+        "english": "How much is your plan per month, and are there adverts during the episodes?",
+        "french": "Ta formule coûte combien par mois, et est-ce qu'il y a des publicités pendant les épisodes ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "b0351f025c269c013384fe175dc9a94bd159de7f246f269b608b0a2087ce01d6": {
+        "english": "Can you tell me how the story starts without giving away what happens next?",
+        "french": "Tu peux me raconter le début de l'histoire sans me dévoiler la suite ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "cc0fa6fa2cce7eda6e5b30beb60eae1dbb62df5692548594d657b5c983a64da7": {
         "english": "What series would you recommend at the moment, and what genre is it?",
         "french": "Quelle série me conseillerais-tu en ce moment, et dans quel genre ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "ccb6dad0b4e3199a83bfa69dff38556bbe57a6c54783e5d0d58ba4c9e7ba3cac": {
+        "english": "Were you able to watch it in French with subtitles in the same language?",
+        "french": "Tu as pu la regarder en français avec les sous-titres dans la même langue ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "d3bc7bccb58f8063524e7ba9523acf2bc346dc3809723f79136bf2172f602d11": {
         "english": "Do you know if I can turn on French subtitles on that service?",
@@ -2948,9 +3512,21 @@
       }
     },
     "friend-city-for-cultural-magazine-article": {
+      "1d2cdf0c719e51afbec674c57a4e450c9ecab656737ccf4651fe8d5bd293f287": {
+        "english": "Of the cities you love, which would you recommend I introduce to the magazine's readers?",
+        "french": "Parmi les villes que tu aimes, laquelle me conseillerais-tu de faire découvrir aux lecteurs du magazine ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "23581609bbc0a675d5ba2f45c3b1f433ea5fe3131c5cb6518ec3e96766a85348": {
         "english": "If I want to tell the city's story through a single neighbourhood, which would you recommend?",
         "french": "Si je veux raconter la ville à partir d'un seul quartier, lequel tu me conseillerais ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "37608d1c0f41af815d41fa1f84937e7b506943706bee574d3fc931657c10f63d": {
+        "english": "What's the most convenient way to get from Pioneer Square to the Space Needle and then to Capitol Hill?",
+        "french": "Pour passer de Pioneer Square à la Space Needle puis à Capitol Hill, quels transports sont les plus pratiques ?",
         "provider": "editorial",
         "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
@@ -3065,6 +3641,18 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "054fc0d9fb9c9ad433aa1a4fb64b884d1ace6f0119c39e1abba5351d7af608bb": {
+        "english": "Were you thinking of going just the two of us, or will other friends be joining us?",
+        "french": "Tu pensais qu'on y irait à deux ou est-ce que d'autres amis se joindront à nous ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "082cf1fa764c49d10f8e257a5069f4df96e9b1f472154a2280b13b04d4516a72": {
+        "english": "Who's playing, and what kind of music is it?",
+        "french": "Qui est à l'affiche, et c'est quel genre de musique ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "45005914828d03249bf58e0d013977cb148af7bdf488d7b77165812757ef9ffa": {
         "english": "Is the music fairly mellow or more upbeat?",
         "french": "C'est plutôt calme ou rythmé ?",
@@ -3083,11 +3671,23 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "833b80e2dd1228c03dec269d1a20464333d0be9fd2e368fb95b4639266eed4dc": {
+        "english": "Do you know if we can get to Studio 88 by bus and, more importantly, whether there are still buses home after the concert?",
+        "french": "Tu sais si on peut aller au Studio 88 en bus et surtout s'il y en a encore après le concert pour rentrer ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "9f6bc10f5b824232e12af017e16e0f8960d741bf37393c4b292ab132b961f40d": {
         "english": "Who else is coming with us?",
         "french": "Qui d'autre vient avec nous ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "a572f3376516a258842fd25838079db977973546ad8ebcc345fd82d184259c20": {
+        "english": "Where is it, in a small, intimate venue or a big concert hall?",
+        "french": "Ça se passe où, dans une petite salle intimiste ou dans une grande salle de concert ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "bdd82b61b6d3aee7728938b102f8cd364c0391db944f11293ae968f4403991e9": {
         "english": "What would be the simplest way to get there from my home?",
@@ -3106,6 +3706,12 @@
         "french": "Est-ce qu'il reste des places, et combien coûtent-elles ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "eec75fd8600a55f3406da3f845015754f096cfb6b775c1ece587bfeb35d39daf": {
+        "english": "When is the concert, and what time is it due to finish?",
+        "french": "C'est quand, ce concert, et à quelle heure devrait-il se terminer ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "f559683cf4ba1118c2219aee97ba78367107b7e253127d012d725d5fd4446d99": {
         "english": "Where is it taking place?",
@@ -3133,11 +3739,23 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "4882d9a398ffba40b074e7660fcc7b833087d32a7f0f2cb7829fe8effb4c6c88": {
+        "english": "Could you choose between different times, for example in the evening or at the weekend?",
+        "french": "Tu avais le choix entre plusieurs horaires, en soirée ou le week-end, par exemple ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "5769f3590e154dd4e7fc40171e2505a59ef88afb6613569329a213549ad6e7be": {
         "english": "Are there packages for several workshops?",
         "french": "Existe-t-il des forfaits pour plusieurs ateliers ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "69aeeb9bb8169db47968991db4d8f044525ffbdd4f1a3fb1c79589acb0d06224": {
+        "english": "How far ahead did you book, and did places fill up quickly?",
+        "french": "Tu avais réservé combien de temps à l'avance, et les places partaient vite ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "806481ab848b0ffc6cd904b6b56d58ce3f3d012cb1b0dc49f189f18dbcc683a3": {
         "english": "If I wanted to sign up, how far in advance would I need to book?",
@@ -3148,6 +3766,18 @@
       "8382b9c824f3a5543e706fe6620e2357b7f5245be428f168b08a23dd1ac0a103": {
         "english": "Once I've found a date that works for me, how do I sign up?",
         "french": "Une fois que j'ai repéré une date qui me convient, je m'inscris comment ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "84c1c6fe48d25a02ae57406c23e94c50e9638e6fde9f5458c8919e6782581354": {
+        "english": "Where did you do the workshop, in a restaurant or at a cookery school?",
+        "french": "Tu l'as fait où, cet atelier, dans un restaurant ou dans une école de cuisine ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "944fa7a959ed3b478342cc9076ec64c993851e8e5c2338805baf5348eb855729": {
+        "english": "What did you learn to make, a whole meal or a few recipes around a particular theme?",
+        "french": "Qu'est-ce que tu as appris à préparer, plutôt un repas complet ou quelques recettes autour d'un thème ?",
         "provider": "editorial",
         "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
@@ -3213,6 +3843,12 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "6799e4b6a5b51d5d9d3cfc38dc6575d66ee598f2c86db2097e22f956e1de0c98": {
+        "english": "For the museum, do I need to book a time slot or can I get tickets there?",
+        "french": "Pour le musée, faut-il réserver un créneau ou peut-on prendre les billets sur place ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "83887fd91687814526178d0cb9a517548c70c8a7836fae34f39e7350fee7f1f8": {
         "english": "To keep them busy at home, what creative activities or simple recipes would you recommend?",
         "french": "Pour les occuper à la maison, quelles activités créatives ou recettes simples me conseillerais-tu ?",
@@ -3234,6 +3870,18 @@
       "a0a6eafba49222841a8787a8e64a6a55c153a1d7df495d0563c6c9ff30b7bef2": {
         "english": "And for a quieter moment, what board game with simple rules could I suggest to them?",
         "french": "Et pour un moment plus calme, quel jeu de société aux règles simples je pourrais leur proposer ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "d7681eab08ee72639c5c431f26a75506eae2f02b95507004d9bcb25ae8dc1b0e": {
+        "english": "Do you have any ideas for crafts or simple recipes that I could adapt to their ages?",
+        "french": "Tu aurais des idées de bricolages ou de recettes toutes simples que je pourrais adapter à leur âge ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "e85371f405067e5a66cd108e7051316728b9c775686980022761187f8534352e": {
+        "english": "In good weather, what outing would you suggest to help them burn off energy: games at the park or a supervised outdoor activity?",
+        "french": "S'il fait beau, quelle sortie me conseillerais-tu pour qu'ils se dépensent : des jeux au parc ou une activité de plein air encadrée ?",
         "provider": "editorial",
         "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
@@ -3263,11 +3911,29 @@
         "provider": "editorial",
         "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
+      "5109d6b8527c803a2ef4d4214e33416d198597a9b6549db3ddc45351d8c33d69": {
+        "english": "Where did you see it: at the cinema, on TV or on a streaming platform?",
+        "french": "Tu l'as vu où, au cinéma, à la télé ou sur une plateforme ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "839642ead0dbd011c0b75327500f784fe6c47aa1e7b0f9195540f1a202b712a1": {
+        "english": "How much did your ticket cost, and was that the regular price or did you get a discount?",
+        "french": "Ton billet t'a coûté combien, et c'était le tarif normal ou tu avais une réduction ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "84b64d058109516d0168357ec19b7050a0ed1ab1d2795b913ab8945dbe0661ff": {
         "english": "What did you like about the way it tells her story?",
         "french": "Qu'est-ce qui t'a plu dans cette façon de raconter son parcours ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "84eadbadbbf7e6c3aea5da86db89b2d681d75c44ca23cd5abed9792ce5b0aae6": {
+        "english": "Is it more of a drama, a comedy or a mixture of both?",
+        "french": "C'est plutôt un drame, une comédie ou un mélange des deux ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "8feca282fd3539b24d60acd6c4244f2f1eb7835aa2d64be3ba2c7ae0b87afa56": {
         "english": "What kind of film is it?",
@@ -3298,6 +3964,12 @@
         "french": "Où l'as-tu vu ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "c8eba7a366939203d58413e7e0fdfb50364348aba6893d6dc2251683a234335c": {
+        "english": "Which actors stood out to you, and what did you think of their performances?",
+        "french": "Quels acteurs t'ont marqué, et qu'as-tu pensé de leur façon de jouer ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "e84fed5beeb4fe7ba88390efa6cc5942ad47c6d6def9029ee47d46950bf5ee1d": {
         "english": "What moved you most about this dancer's story?",
@@ -3631,11 +4303,29 @@
         "provider": "editorial",
         "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
+      "1f6ca4d6bbc06365922f10114a7df09435b4789a28ad2ad04bfdb691d23f9515": {
+        "english": "When are you holding the festival, and how many days does it last?",
+        "french": "Tu l'organises quand, ton festival, et ça dure combien de jours ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "24cbb5dc336e40d5f8162c492276a1e7ef2ce4588aeb70912570b2dbd69db948": {
         "english": "On what dates will the festival take place, and how many days will it last?",
         "french": "À quelles dates le festival aura-t-il lieu, et combien de jours durera-t-il ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "464b90c2611fe344ddcdd7d71d7dc3bc1131b0828683debd2b35e08bde062ede": {
+        "english": "Which artists would you recommend I make sure to see, and what days are they playing?",
+        "french": "Quels artistes tu me conseilles de ne pas manquer, et ils passent quel jour ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "6458ac84d1c6ed4e576eef11603f078b7b272e0a5c51c0058f31bf51906168bd": {
+        "english": "As for the music, will there be a bit of everything, or have you picked one particular style?",
+        "french": "Et côté musique, on pourra écouter un peu de tout ou tu as choisi un style en particulier ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "73ab58757554b983cf90d850235669d1fa8438dc52ae7231c9e7990af0b23209": {
         "english": "Which well-known artists are planned, and on what days will they perform?",
@@ -3767,6 +4457,24 @@
       }
     },
     "friend-reading-for-literary-review": {
+      "044370b46a92ecf3308eb6f487ed40083af5dea252b4cd1bd1d7721fdf666643": {
+        "english": "What made you want to read it again?",
+        "french": "Qu'est-ce qui t'a donné envie de le relire, justement ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "115ef9cba9197c4a256a71f6b67e25e01fdc7b12aa1167416712161fd76490a2": {
+        "english": "How would you describe the writing: fairly simple sentences and vocabulary, or something more demanding?",
+        "french": "Comment décrirais-tu le style : des phrases et un vocabulaire assez simples, ou une lecture plus exigeante ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "12d8e396261dd21290a3ded669619ed3dc9b28f4031fb60009d08d871b91e7dc": {
+        "english": "Was there a part you didn't like as much or found a little long?",
+        "french": "Et toi, il y a quand même un passage qui t'a moins plu ou que tu as trouvé un peu long ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "13db15ca98c7d97e5670da2c1b2a05c9c563c129d57c462216eb3f77e0bad323": {
         "english": "Who is the author?",
         "french": "Qui en est l'auteur ?",
@@ -3814,6 +4522,12 @@
         "french": "Comment décrirais-tu le style : plutôt simple ou exigeant ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "b8091a80f9ff8008e115c32d879ef33dbdf624665991016069962a0af6e3f702": {
+        "english": "Which of those encounters stayed with you most, and why?",
+        "french": "Parmi ces rencontres, laquelle t'a le plus marqué, et pour quelle raison ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "cb800f4ccca752612e9ca70ca37c7c61913bc58bf528e74a7620dbf90e92f616": {
         "english": "What kind of book is it, exactly?",
@@ -3921,9 +4635,21 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "6b04f4176645b39aba0fea00bcc0a438788bce1c327ae9733ef7d5a266b7f546": {
+        "english": "What impressed you most about the acrobatics, staging or music, and why?",
+        "french": "Parmi les acrobaties, la mise en scène et la musique, qu'est-ce qui t'a le plus impressionné, et pourquoi ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "73f19a8a6aa5ee25dddba855eb3ed16388a2a934cd86ee99ddffa48a50a20abc": {
         "english": "If parents read my article, would you tell them the show is suitable for young children too?",
         "french": "Si des parents lisent mon article, tu leur dirais que le spectacle convient aussi aux petits ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "8c847e90f39ce2458f2d2662c94e0faf47f7d6f76ebe595c850ea0ae8e1eee5c": {
+        "english": "Did you notice any discounts or special offers for families and groups?",
+        "french": "Tu avais remarqué des tarifs réduits ou des promotions pour les familles et les groupes ?",
         "provider": "editorial",
         "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
@@ -3932,6 +4658,18 @@
         "french": "Dans quel lieu le spectacle était-il présenté, et dans quel secteur de la ville ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "9e966b4753dc40bb11ce4dccc1353fdfcbff5877747999b54c38a813fc0c0fac": {
+        "english": "What show did you really enjoy recently: a play, a concert or something else?",
+        "french": "Quel spectacle t'a vraiment plu dernièrement, une pièce, un concert ou autre chose ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "a08a75a08e48140fbe42f7e40ccf925a36d55c0c2ce00995e5b97debb19134e8": {
+        "english": "How much did you pay for your ticket, and did prices vary much depending on where you sat?",
+        "french": "Et toi, tu as payé combien ta place, et les prix variaient beaucoup selon l'endroit où on était assis ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "c839779a7f3ee9a09440839ed2063f39f77511ea14ca14a2cf3aff47dfc9d9b1": {
         "english": "What audience was the show aimed at, and was it suitable for young children?",
@@ -3959,6 +4697,12 @@
       }
     },
     "friend-sister-birthday-gift": {
+      "11e9a7c7a6b7736a2e7ec678a5217b205523000d74001aae49ed9b4eb4b1a7c9": {
+        "english": "Do you think she'd like a good book, or would she prefer an outing?",
+        "french": "Tu crois qu'un bon livre lui ferait plaisir ou qu'elle préférerait une sortie ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "467a043f3c2ffd6c46f8f3ba78730bfdaad39cba6525d9a773f205c3256da131": {
         "english": "What does she already own that I should avoid giving her?",
         "french": "Qu'est-ce qu'elle possède déjà qu'il vaudrait mieux ne pas lui offrir ?",
@@ -3976,6 +4720,12 @@
         "french": "Comment décrirais-tu son caractère ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "6a09818567ea09365e58714b099d0be50f30ea55bf1f278a1cdfc6bce0183e67": {
+        "english": "Is she usually free at weekends, or would it be better to let her choose the date?",
+        "french": "Elle se libère facilement le week-end ou il vaut mieux lui laisser le choix de la date ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "77df5230d15b82964c418438911367a4ad5722829a6f20b965d5e908751f94cd": {
         "english": "What kind of books does she like most?",
@@ -3995,6 +4745,12 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "a772fb7dc07899254925bb6c79abce343760f2ea00ddaf2961c50bf66e940922": {
+        "english": "What does she like to do in her free time, both at home and when she goes out?",
+        "french": "Qu'est-ce qu'elle aime faire pendant son temps libre, à la maison comme en sortie ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "c0f801c4f7099ac0472ca4b444e07b2c0814d3858d2a494265ec1ac555934f22": {
         "english": "Would she prefer an object or an activity to do?",
         "french": "Préférerait-elle un objet ou une activité à faire ?",
@@ -4012,6 +4768,18 @@
         "french": "Pour quelle date dois-je avoir trouvé le cadeau ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "e2321cd67d3e3ea4aebaaf8d964e3da1df4d7f7138a4bd97ac07bd8e5563071b": {
+        "english": "And when she goes out, does she enjoy meeting new people or is she fairly reserved?",
+        "french": "Et quand elle sort, elle aime bien rencontrer de nouvelles personnes ou elle est plutôt réservée ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "ea2a061fdaef03943789186df23dd42a8b6001ffc512e6272f9139c17a6d3aba": {
+        "english": "What sort of books does she like best: crime novels, travel writing or essays, for example?",
+        "french": "Quel genre de livres lui plaît le plus : des romans policiers, des récits de voyage ou des essais, par exemple ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "eeac7aab4e74378e468d2521f491ac425dc5fcc33446392db31d76dd694926b0": {
         "english": "What does she like doing in her free time?",
@@ -4171,6 +4939,12 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "09c46f69c5b6a546ac13371c3afd8fa7d088d8986ae217a1fc1a9ecb5f36ee4f": {
+        "english": "How did the game you took part in work: was it a quiz, practical challenges or a mix of both?",
+        "french": "Quel était le principe du jeu auquel tu as participé : un quiz, des épreuves pratiques ou un mélange des deux ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "342bf21ef5a8425aa3be88020aa3f8ec5ea83bd123f00ff90fe772ac84821f30": {
         "english": "On filming day, how long did you spend at the studio?",
         "french": "Le jour du tournage, tu as passé combien de temps au studio ?",
@@ -4201,9 +4975,21 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "91e1142f8445f4785034d59a99431f0a25453b81d647f7d5aea457ed975afca8": {
+        "english": "How much time did it take on the day of the game, including getting ready?",
+        "french": "Le jour du jeu, ça t'a pris combien de temps en tout, en comptant les préparatifs ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "9b226013d75a2506eac4a8bc9fbc3fea899e230f52501cc71fdc9276ada94803": {
         "english": "What requirements did you have to meet to be allowed to apply?",
         "french": "Quelles conditions fallait-il remplir pour avoir le droit de s'inscrire ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "a099ebcaddf93746452e9eabd3e4b78bdb8e930122e80e321e8d97fa0cb46909": {
+        "english": "How did you apply: just a form, or did you also need a video and an interview?",
+        "french": "Tu as fait comment pour poser ta candidature : un simple formulaire ou aussi une vidéo et un entretien ?",
         "provider": "editorial",
         "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
@@ -4236,6 +5022,18 @@
         "french": "Tu as dû payer certains frais pour participer ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "ca5aa03c8145916baf00170aa364a56104eae0e7f7133e879ca5dd2aaccf87df": {
+        "english": "What did you find hardest to handle during the game?",
+        "french": "Pendant la partie, qu'est-ce que tu as trouvé le plus difficile à gérer ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "d0b1eca676f366e1aa72259f6a09097872d7e025fd88826b90571d78f69a0686": {
+        "english": "If you did it again, how would you practise answering that quickly without getting stressed by the timer?",
+        "french": "Si c'était à refaire, comment tu t'entraînerais pour répondre aussi vite sans te laisser stresser par le chrono ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "d76dfdd547b66832b77a7535ac599e0b9c7ec41f0a2367066572888a146e086e": {
         "english": "If you did it again, what would you prepare differently before the recording?",
@@ -4285,6 +5083,18 @@
       }
     },
     "friend-unspecified-artistic-activity": {
+      "0e9943ed6226d4f2b0cb2b6b49e4ff082c2dc64d749db15d9fcf494563b7b3bf": {
+        "english": "Where do you meet to rehearse, and can you get there by bus?",
+        "french": "Vous vous retrouvez où pour répéter, et est-ce qu'on peut y aller en bus ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "16bab68d278ed0acda6613f643b042709522aea4c8d335dd0023d3160c663949": {
+        "english": "What day do you usually rehearse, and what time do you start and finish?",
+        "french": "En général, vous répétez quel jour et de quelle heure à quelle heure ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "1e7da88a3bd4b16ac2dbe2cf45b2430cbe0928a4b31db1175eb41b49aa08ba17": {
         "english": "What artistic activity do you do, and is it amateur or professional?",
         "french": "Quelle activité artistique pratiques-tu, et est-ce dans un cadre amateur ou professionnel ?",
@@ -4326,6 +5136,12 @@
         "french": "Quel matériel ou quelle tenue faut-il prévoir pour une première séance ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "897c56b5f2a8ac7413bfd95f50b4fc3a2dd46a3a9d48e99c7889d40f822da4af": {
+        "english": "And after the trial, do you pay a membership fee or just split the cost of hiring the room?",
+        "french": "Et après l'essai, vous payez une cotisation ou vous partagez simplement les frais de location de la salle ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "c5253dd103c219236698d33cb6fad4f862bf5488502e56cefa27b74e36e94c79": {
         "english": "What do you like most about improv?",
@@ -4503,6 +5319,18 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "4343f728664d61009ec0905d3b3ffa93516ccf7de56f90ed0ae506590c474fa7": {
+        "english": "And how much did you spend over two days, including the bus, a night at the inn and meals?",
+        "french": "Et toi, pour deux jours, tu en as eu pour combien en comptant le bus, la nuit à l'auberge et les repas ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "74f947a20225d67196a5fd43e7811067152e3311db79ab8bba51ee71ba5f6ed7": {
+        "english": "What walks or relaxing activities could I do around that lake without spending all my time travelling?",
+        "french": "Autour de ce lac, quelles balades ou activités tranquilles pourrait-on faire sans passer son temps dans les transports ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "86076bac9bed496039816558c8c137495affea5b067105731bddd3524088f146": {
         "english": "What could we do around that lake?",
         "french": "Qu'est-ce qu'on pourrait faire autour de ce lac ?",
@@ -4539,11 +5367,35 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "bbc5ac288e12855e0a2fc4552fceb665971d491270f0f7b9a88c8f257d96b698": {
+        "english": "Do you know a quiet inn or another place to stay within walking distance of the lake?",
+        "french": "Pour dormir près du lac, tu connais une petite auberge ou un autre hébergement tranquille accessible à pied ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "c45d2d9d3c0b63dbc965d79fbf68d68fe2597bb06375031d0f8f93f7025659a2": {
+        "english": "And on Sundays, do you know if I can get a bus back late in the day or if I need to leave fairly early?",
+        "french": "Et le dimanche, tu sais si je peux rentrer en bus en fin de journée ou s'il faut repartir assez tôt ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "d0c698005beecc8c0c0954e7052054dff6dbe99227a9cafff9f0b4d62fc5ba31": {
+        "english": "And if it rains, do you know a nice place where I could spend part of the afternoon indoors?",
+        "french": "Et s'il pleut, tu connais un endroit sympa où je pourrais passer une partie de l'après-midi à l'abri ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "d94e5f5dc3b14164429d40c9b29745e99441bf5087e8d11375f2ba4b76cab7f8": {
         "english": "If I book accommodation, what cancellation conditions would you advise me to check in case of bad weather?",
         "french": "Si je réserve un hébergement, quelles conditions d'annulation me conseilles-tu de vérifier en cas de mauvais temps ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "fc34018192bdc530e2fa3606600940f721606f78362dc0385e8cef8801799007": {
+        "english": "Would you drive to the lake, or is it easy to get there by bus?",
+        "french": "Pour aller au lac, tu prendrais la voiture ou on peut facilement y aller en bus ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       }
     },
     "friend-weekly-theatre-class": {
@@ -4589,11 +5441,35 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "605099f12474ab3d16571a75f81eac4de5237e594392b0661c993e314eb9af25": {
+        "english": "Do you know if I could come along one Thursday to try it before signing up?",
+        "french": "Tu sais si je pourrais venir essayer un jeudi avant de m'inscrire ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "843eeb98990fefd46afd3b325dbab8bd949ef191e35d57b2ce5191648a734b7a": {
+        "english": "Where do you rehearse, in a theatre or in a local hall?",
+        "french": "Vous répétez où, dans un théâtre ou dans une salle du quartier ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "8a3ef8d3c8d291dce540386a359a385cae309f3714593e298b8e2bb79a6f7b0b": {
+        "english": "What do you work on in class: mostly improvisation, voice work or rehearsed scenes?",
+        "french": "Qu'est-ce que vous travaillez pendant les cours : plutôt l'improvisation, la voix ou des scènes préparées ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "8ea4a1d9467cb97feab3674037dd1880ecdeff2739ee7a544bc01b7b569b6471": {
         "english": "What do you work on during the classes?",
         "french": "Qu'est-ce que vous travaillez pendant les cours ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "8ec58a6a0da160f89aeef6eaa1afe4fde3ecca5192aa28de76ec5b91fc6436fe": {
+        "english": "And how much did you pay for the term, and how many classes does that cover?",
+        "french": "Et toi, tu as payé combien pour la session, et ça représente combien de cours ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "9839a2756496ee3b401e3262df0eaa815909516a9678da39ce12e0fdcd8ebc2d": {
         "english": "At that price, are there scripts or supplies we have to buy separately?",
@@ -4606,6 +5482,12 @@
         "french": "Combien coûte la session ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "efe3bb55d485b946ecabb6ce00bdeb512ec63d97be742fbe5c319ad5a3aadb90": {
+        "english": "And if I like it, do I sign up with the teacher or at the centre's reception desk?",
+        "french": "Et si ça me plaît, je m'inscris auprès du prof ou à l'accueil du centre ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       }
     },
     "furniture-delivery-service": {
@@ -4776,9 +5658,21 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "4f268fec63968ea590832fdcb73814a779f243b20b451f26af0dfb672f50e378": {
+        "english": "Do you have any slots left after 5 pm on weekdays or on Saturday mornings?",
+        "french": "Est-ce qu'il vous reste des créneaux après 17 h en semaine ou le samedi matin ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "59b274acf40f76fe650d6b25828f9c76bbcc7c84c2a8044c6f01e77d3f95cd78": {
         "english": "If I choose Saturday, can I keep the same time slot every week?",
         "french": "Si je choisis le samedi, est-ce que je peux garder le même créneau chaque semaine ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "5c701d6477c1c88ba0d2e46cfd02a5484102a1f139057484c96fbb52d81dc140": {
+        "english": "Where do you teach, and can I take lessons online as well?",
+        "french": "Où donnez-vous les cours, et est-ce qu'on peut aussi les suivre en ligne ?",
         "provider": "editorial",
         "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
@@ -4805,6 +5699,12 @@
         "french": "Quels styles musicaux enseignez-vous ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "ffa84e819b3a7fa18c41a88be043e782d66adf2a76cea3a25985e07753fbb703": {
+        "english": "What styles of music do you work on with your students, for example rock or classical music?",
+        "french": "Quels styles de musique est-ce que vous travaillez avec vos élèves, par exemple du rock ou du classique ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       }
     },
     "help-friend-find-rental-needs": {
@@ -5022,6 +5922,12 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "5a28ee668fb1d39db9454dee30ae0b6476c338f87cb7d6c3a7d81e42d3f4a9db": {
+        "english": "If I rent a kayak for an hour and take the guided museum tour, how much will that cost altogether?",
+        "french": "Si je loue un kayak pour une heure et que je fais la visite guidée du musée, ça me revient à combien en tout ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "6129c1ab63d9a8a1814a8daefcf41c17667c78b1fc3dd77de1cfac635ff45ab3": {
         "english": "What activities can we do at the places you recommend?",
         "french": "Quelles activités peut-on faire sur les sites que vous conseillez ?",
@@ -5034,11 +5940,23 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "8f700831438cdef6a36409fc0ca77e0b1eb19c604199907b0bb6307f31b591eb": {
+        "english": "Can I get to the park without a car, and is there transport back at the end of the day?",
+        "french": "Peut-on rejoindre le parc sans voiture, et y a-t-il des transports pour rentrer en fin de journée ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "b12cff41ab2aa7c81048f479d417bbd87cb3168cc4401fd12ac3d0771f9a09a6": {
         "english": "What budget should we allow for those visits?",
         "french": "Quel budget faut-il prévoir pour ces visites ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "c2842040e9b2c6754101eadb2f4159288a280d08e85df6700f7b2fbfe24c11fd": {
+        "english": "What are the park and museum opening hours, and are there any days when they're closed?",
+        "french": "Quels sont les horaires du parc et du musée, et y a-t-il des jours de fermeture à prévoir ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "ca7cdc0740e8e400457cbea79781e901780727d6bdb03a002dffb258e47b2c05": {
         "english": "What are the opening hours of the places you recommend?",
@@ -5052,9 +5970,33 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "e0d8cd731185fb34e90bbba384c35ac5d381868e251468e7079218c8cb07c715": {
+        "english": "And to learn about the region's history, which museum is worth visiting and what can I see there?",
+        "french": "Et pour découvrir l'histoire de la région, quel musée vaut le détour et qu'est-ce qu'on y voit ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "e93036dfc1a8f24f329fb52b86651437b64a68acc36915818b97c376b81d0541": {
+        "english": "For the restaurant you recommend, do I need to reserve a table, and how far ahead?",
+        "french": "Pour le restaurant que vous recommandez, faut-il réserver une table, et combien de temps à l'avance ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "ef58fc52a3b13f3ec07bf1f4ef8bce99ba571bef74ab91b7fe569b2e3b486f9b": {
         "english": "How much time should we allow for the park and the museum without rushing?",
         "french": "Combien de temps faudrait-il prévoir pour le parc et le musée, sans se presser ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "f8c1aa831c35b471aaa3a134c4f969709093d921df045e9d7c385d32a6210836": {
+        "english": "Which restaurant would you recommend for a local speciality, and what do they serve there?",
+        "french": "Quel restaurant conseilleriez-vous pour goûter une spécialité de la région, et qu'est-ce qu'on y mange ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "f9131929b96107faec9d326eefed7686d120501ed9735d01c6dc285853f654ef": {
+        "english": "Which park would you recommend for the scenery, and what can I do there?",
+        "french": "Quel parc me conseilleriez-vous pour profiter du paysage, et qu'est-ce qu'on peut y faire ?",
         "provider": "editorial",
         "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       }
@@ -5072,6 +6014,12 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "274c248b52ae20853bcfc12d70bb620eddfa0299e7590ee41deec4fd5da8d080": {
+        "english": "If any guests had allergies, under what conditions could you adapt the dishes?",
+        "french": "Si certains invités avaient des allergies, dans quelles conditions pourriez-vous adapter les plats ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "29f27be5f208320175a1803c6f77fdc73ab88d8fa06d4dd5b423c9860e908cf6": {
         "english": "Do I also need to provide the tableware for serving?",
         "french": "Faut-il aussi que je fournisse la vaisselle pour le service ?",
@@ -5083,6 +6031,12 @@
         "french": "Combien de temps à l'avance faut-il réserver, et demandez-vous un acompte ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "494f4520aadba87a4efce943d39e914fde1933ed58a7a02cc2d2f7a02c86309b": {
+        "english": "What equipment will you need in my kitchen: an oven, a hob or any special equipment?",
+        "french": "De quel équipement aurez-vous besoin dans ma cuisine : un four, des plaques ou du matériel particulier ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "6c81f771381cf0d7c1a2a7b59ca63dcf7efcbcbca0368a43591edf066b4361c0": {
         "english": "What equipment will you need in my kitchen?",
@@ -5107,6 +6061,18 @@
         "french": "Quels sont vos tarifs ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "dcab19d89cfe6940fb8ff730eb960462301ab10f96d43d3d0eb6926c6cff278e": {
+        "english": "How much is each menu per person, and are groceries and service included?",
+        "french": "Combien coûte chaque menu par personne, et est-ce que les courses et le service sont compris ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "ed4aa8d5d86033d2f066d177127fdbdae3d1cafd77c0c9041faf38e39a29b716": {
+        "english": "What menus do you offer, and are they fixed or can they be tailored to our preferences?",
+        "french": "Quels menus proposez-vous, et s'agit-il de formules fixes ou de menus personnalisables ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       }
     },
     "host-foreign-friends-city-advice": {
@@ -5370,6 +6336,12 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "137bf0a0410d5b68e5e8902d2c9185eeb3d6fa9dab0eb7ca2ee7a2c78dee9ac8": {
+        "english": "And for a party of about twelve, have you tried a group menu that would work out cheaper?",
+        "french": "Et pour une douzaine de personnes, vous avez déjà essayé une formule de groupe qui reviendrait moins cher ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "37dfaca9a5a9f0bda4595c7726b8a767300b3308a0a7f4b62771ffd50eea4988": {
         "english": "Does Chez Lina offer a group menu?",
         "french": "Chez Lina, existe-t-il une formule pour les groupes ?",
@@ -5385,6 +6357,12 @@
       "5677233235736d08eb71a4e06ed05f53ede20e79ae396ffdd2fbabea7db9e785": {
         "english": "If some of my guests don't eat meat, which restaurant would suit them best?",
         "french": "Si certains de mes invités ne mangent pas de viande, lequel conviendrait le mieux ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "58e95238ba70787bd5bc3d79f7fdd4768b71fb386d9d87dd2cb65534511b290f": {
+        "english": "At Chez Lina, were you all at the same table or did they split you up?",
+        "french": "Chez Lina, vous étiez tous à la même table ou on vous avait séparés ?",
         "provider": "editorial",
         "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
@@ -5510,11 +6488,23 @@
       }
     },
     "municipal-library-document-borrowing": {
+      "06f7a63eac11a621976598ee4e6dd511b996bfbbded009f93c2280a78273ce25": {
+        "english": "If I return something late, do I have to pay a fine or is my card blocked until I return the items?",
+        "french": "En cas de retard, faut-il payer une amende, ou la carte est-elle bloquée jusqu'au retour des documents ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "20e5c211758ba1d5cfb05c1372a6b01cbda8f8db5a9b84a6dcc3020821ad3ebf": {
         "english": "Is the card free for residents?",
         "french": "La carte est-elle gratuite pour les résidents ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "379ab43624364a7d9f40b6f4833a17ecc622739c671f2d03f4cbeca9c9796fb9": {
+        "english": "Do I need a card to borrow items, and if so, what documents do I need to get one?",
+        "french": "Faut-il une carte pour emprunter des documents et, si oui, quels justificatifs dois-je fournir pour l'obtenir ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "3ef238f2c8e01800402f09dff25d90dd730e4bb6510c028181a5a51bc4ebb065": {
         "english": "If an item is damaged or lost, how much would I have to pay to replace it, and what fees would apply?",
@@ -5546,11 +6536,29 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "b50dc6441a2a0c9e23e49fc222ad7b383d6cbbadd07817c146d445167b07ebfd": {
+        "english": "How many items can I borrow at once across all formats, and is there a separate limit for DVDs?",
+        "french": "Combien de documents peut-on prendre à la fois, tous types confondus, et y a-t-il une limite particulière pour les DVD ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "c362db84817412c1d08aa85fcf1de5a92191da8c131c8e096585203d5152a03c": {
         "english": "How long can we borrow each type of item for: a book, magazine or DVD, for example?",
         "french": "Quelle est la durée du prêt selon le type de document : livre, revue ou DVD, par exemple ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "dff7b538e6cdda606e96ab65612a80d46173a05acc78441fde2b571105e2fe24": {
+        "english": "Is the card free for city residents, and what does it cost for everyone else?",
+        "french": "La carte est-elle gratuite pour les résidents de la ville, et quel est le tarif pour les autres ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "e197e2addfdc708baa6f8ec8448e93794c29cd7c1a75f2c4fc4f9d05e3ae81cb": {
+        "english": "And if I haven't finished my book after three weeks, how can I renew it and what conditions apply?",
+        "french": "Et si je n'ai pas fini mon livre au bout des trois semaines, comment est-ce que je peux prolonger le prêt et à quelles conditions ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "e51a4a984a9636ce3825b058d4db33559f3807d88936ad47940dce48ed86e777": {
         "english": "What types of items can we borrow with the municipal library card?",
@@ -5734,6 +6742,12 @@
         "provider": "editorial",
         "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
+      "14c0983815f4e7f43a0479e4ba708cdd53e32dc147861b66009d274bba57329c": {
+        "english": "And for both formats, what times are available in the late afternoon or evening, or on Saturdays?",
+        "french": "Et pour ces deux formules, quels créneaux proposez-vous en fin de journée ou le samedi ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "243e541526bbd2af36c44d70e37a5e642c8a5296685e832ec7500933c81fb9e5": {
         "english": "Do you offer a trial lesson before registration?",
         "french": "Proposez-vous un cours d'essai avant l'inscription ?",
@@ -5745,6 +6759,12 @@
         "french": "Quels jours et à quelle heure se donnent les cours ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "71f4eaecfb1cad23bdd0de3fb28957830da914ac9ac534e99e601d1dd79ddef9": {
+        "english": "What are the advantages of each format for a complete beginner?",
+        "french": "Pour quelqu'un qui débute complètement, quels seraient les avantages de chaque formule ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "73adf2371fea4a54ddfcd76ab557a5213db749d0b24bdfb2595833ea98b4e29f": {
         "english": "Can we rent an instrument from the school instead of buying one straight away?",
@@ -5776,11 +6796,23 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "c07316fcfc503b8600edaf327e63e594aa734ac866cbe1910b102443d1957576": {
+        "english": "And for piano, can I choose between private lessons and small group classes?",
+        "french": "Et pour le piano, on a le choix entre des cours particuliers et des cours en petit groupe ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "d422b58e0df2e49aa180430c3a993e2522e834fd51fd7d3dafd61c35e9e78cf7": {
         "english": "How much do the lessons cost?",
         "french": "Combien coûtent les cours ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "f62e56eea7ef3ea0db54bda14ff574f32c645f8b4d92dd66ff50f770d9be39f0": {
+        "english": "How much do individual lessons cost, and how much is a full term of group classes?",
+        "french": "Quels sont les tarifs des leçons individuelles et d'une session de cours collectifs ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       }
     },
     "neighbor-child-one-day-care": {
@@ -6041,6 +7073,18 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "3c59c3de72f8d3afb789461a44a636e4a5647e0d4b8b3ce304ea7d30fa30276f": {
+        "english": "What activities would you recommend there: a walk, a visit or something to do on the lake?",
+        "french": "Quelles activités nous conseilleriez-vous sur place : une balade, une visite ou quelque chose à faire sur le lac ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "7518c4c25f633f44d90a99faf789422599dc84b32f7d038ba2b6cabf1d24d4d4": {
+        "english": "What part of the countryside would you recommend for a day out with friends, with nature and a village to explore?",
+        "french": "Quel coin de campagne nous conseilleriez-vous pour une journée entre amis, avec de la nature et un village à découvrir ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "a27290e33db6b0fc7c5499065e87a2a088abe21d07b96e0d2fabb99c58739539": {
         "english": "What budget should we allow per person for a day out for four, including activities?",
         "french": "Quel budget faudrait-il prévoir par personne pour une journée à quatre, activités comprises ?",
@@ -6059,6 +7103,12 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "be240ac44121e6c3aaeff35487572b2a4620d6bd4fe517075ad2a3e4d1dbe832": {
+        "english": "Are there picnic tables there, or should we bring something to sit on in the grass?",
+        "french": "Sur place, y a-t-il des tables pour pique-niquer, ou faut-il prévoir de quoi s'installer dans l'herbe ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "cd35bfb2d437460a9593672d1db8696aeb65887e468f6c203d02f164375c137c": {
         "english": "If no one has a car, how much would it cost to rent one for the day?",
         "french": "Si personne n'a de voiture, combien coûterait d'en louer une pour la journée ?",
@@ -6071,6 +7121,12 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "dd0a06f332306d930fa6b7ab59021372cfed2ccad448700bcef78f34b5a734aa": {
+        "english": "Where can we rent the canoeing equipment, and are life jackets included?",
+        "french": "Pour le canot, où peut-on louer le matériel, et les gilets de sauvetage sont-ils compris ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "ef13625701a6b4a221fb963666889b7c679daadcc7149950639fc8ddfb36b689": {
         "english": "And where can we rent the canoes?",
         "french": "Et les canots, on peut les louer où ?",
@@ -6079,6 +7135,12 @@
       }
     },
     "neighbor-gardening-activity-organizer": {
+      "1811d470a633d9483cb6c270c072372f01b76dea5d37bb2ac51541246e235def": {
+        "english": "Where exactly is the vegetable garden, and how do we get in?",
+        "french": "Il se trouve où exactement, ce potager, et par où est-ce qu'on y entre ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "38d75fb9773f389aaa0bb40bfc28a3290fc562b6b882e2667911164a81e306d8": {
         "english": "And if I've never gardened, how do you help beginners get started?",
         "french": "Et si je n'ai jamais jardiné, comment vous aidez les débutants à se lancer ?",
@@ -6096,6 +7158,12 @@
         "french": "Quels jours et à quels horaires le groupe se réunit-il selon la saison ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "472af3faa15ec1560fa3233b436f7a33b53a1d6b5ba365de9c4207bda0c290f4": {
+        "english": "How much does the season cost, and are tools and seeds provided?",
+        "french": "Pour la saison, ça coûte combien, et est-ce que les outils et les semences sont fournis ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "61fdd0f4b8b98bff132c388b1b9944d39016748efe55714459ea0046b3f9a385": {
         "english": "How is the produce from that vegetable garden shared?",
@@ -6126,6 +7194,12 @@
         "french": "Quelles démarches faut-il faire pour rejoindre le groupe cette saison ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "d3bbfd187ae5ad4c286589ecb57b402cfa509ecc019f90fab0741b36c6f20c3a": {
+        "english": "How do I join the group this season: do I fill in a form or attend an introductory session?",
+        "french": "Quelles démarches faut-il faire pour rejoindre le groupe cette saison : remplir un formulaire ou venir à une séance d'accueil ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "eba8c7ebac74b635d08903411b7992c3930a261a8c960209fa0a9a33c5e89952": {
         "english": "Where do the sessions take place?",
@@ -6217,6 +7291,24 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "a44a5587bbed4625ce40badfd6905f2f2e7b8ebe9732767d775f64735c906920": {
+        "english": "Do you know how long he's been teaching and whether he's worked at a music school?",
+        "french": "Vous savez depuis combien de temps il enseigne et s'il a déjà travaillé dans une école de musique ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "b56a543ddafb397cdb88d3765ac7c765c69db00af964950019094215900fbae7": {
+        "english": "How much does a lesson at home cost, and is travel included?",
+        "french": "Quel est le tarif d'un cours à domicile, et le déplacement est-il compris ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "c8573165c04e1ec81bf024289196fe94232c3a07ff96e2436f021b523f0ef021": {
+        "english": "Are his guitar lessons suitable for beginners, even if they don't know how to read music?",
+        "french": "Ses cours de guitare sont-ils accessibles aux débutants, même sans connaître le solfège ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "dfe2cb32ce22c6529c39b9b034efe60e9f43f50cf42b7d61f9538d49cc48f09c": {
         "english": "Are his guitar lessons suitable for beginners?",
         "french": "Ses cours de guitare sont-ils accessibles aux débutants ?",
@@ -6234,6 +7326,12 @@
         "french": "Quel est le tarif d'un cours à domicile ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "f620dec806f443ad6dd3cb8fd795a157d90925f2ca10373a9dc4518cbc1a63bc": {
+        "english": "Does he come every week, or can you also have a lesson once a fortnight?",
+        "french": "Il vient toutes les semaines ou on peut aussi prendre un cours tous les quinze jours ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "f8ea437092b4fa75a8bfdded25daaf5834ad200e7e4b1b1579dd059fc39ecd01": {
         "english": "What experience does he have teaching music?",
@@ -6401,11 +7499,35 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "3a71ac3330c8736c5b79f182900dddd05b8fbda66b209d2e17e40d518428cfe8": {
+        "english": "Where could we hold the party without disturbing residents who aren't taking part?",
+        "french": "Quel lieu pourrait convenir à cette fête sans gêner les habitants qui n'y participent pas ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "3fa193adffcc221846b35c8f6c38e9f9118ee66a82f8b1ab8399e3a2116ba51a": {
         "english": "What venue could suit the party?",
         "french": "Quel lieu pourrait convenir à cette fête ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "4186069fdfd0d6f4be783c4ce765b4367f2ff611d1324d6bf4aa20cdcef8e961": {
+        "english": "What time would be most convenient for neighbours to come, even with children?",
+        "french": "Quel moment serait le plus pratique pour que les voisins puissent venir, même avec des enfants ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "43813c5df3a42ef1e5254a6868a150703dd6ccfdf01e64960d5b0ffb4b75d398": {
+        "english": "For the meal, would you go for a buffet where everyone brings a dish or order from a caterer?",
+        "french": "Et pour le repas, vous verriez plutôt un buffet où chacun apporte un plat ou une commande chez un traiteur ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "651bccf7d3683768c6b51644af41420039056f87fede5f5cd98974316da51a6f": {
+        "english": "And to invite them, would you go and see them or leave them a note in their letterbox?",
+        "french": "Et pour les inviter, vous passeriez les voir ou vous leur laisseriez un mot dans la boîte aux lettres ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "844b494aeaab63f5499f601528dabf4549a4c69dfa538fe852c7fc0d1a73b450": {
         "english": "What would be the most convenient time for the gathering?",
@@ -6424,6 +7546,12 @@
         "french": "Pour joindre ces voisins proches sans oublier personne, vaudrait-il mieux passer les voir ou laisser un mot ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "de19988b5d1ecf17cf7ea6024b9020a14143dd2ba7b6d8f15e6c64f8b8b73cc9": {
+        "english": "For a first party, would you invite just the neighbours we see every day or also those we don't know yet?",
+        "french": "Pour une première fête, vous inviteriez juste les voisins qu'on croise tous les jours ou aussi ceux qu'on ne connaît pas encore ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "e57ba81710d930b8ab7b922bd9feca8436a13aa84cd5d09252d54c6047903e1a": {
         "english": "With that shared buffet, what common expenses should we plan for, and how could we split them?",
@@ -6457,11 +7585,23 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "2c8dce9f8433ae85b7caf44857330bf40c4b1460ed42ead19fc772d6055defe4": {
+        "english": "How much did you pay, and do you pay for the whole course at once or one class at a time?",
+        "french": "Vous avez payé combien, et on règle toute la session d'un coup ou à chaque cours ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "30be22b39defc86e3b03d644cb26bdf2c1f017c712b89854b00c5e13ba1fa4a1": {
         "english": "What times are they held?",
         "french": "À quels horaires ont-ils lieu ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "42b240c4e38206a561d22117fdc9759334e39599d8fad0569263f03b778388c0": {
+        "english": "Where are the classes held, and do you stay in the neighbourhood for the photo outings?",
+        "french": "Où se déroulent les cours, et les sorties photo restent-elles dans le quartier ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "63eb02157b7652c14f2f08321ba887830a58c7649d2fcd145d707bce9d26c10c": {
         "english": "Do you know how I can register for the next session?",
@@ -6475,6 +7615,12 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "813a736e62cfdccb5111768913d3a35736f56745a85036745fc5cb9acc233988": {
+        "english": "And what day and time do you meet, and for how long?",
+        "french": "Et vous vous retrouvez quel jour, à quelle heure et pour combien de temps ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "8b719aa3ac995e17ea887fe10e46355c0186732b071319fa1a33d13ad5a58419": {
         "english": "To get started, is a phone enough, or do you already need a camera?",
         "french": "Pour commencer, est-ce qu'un téléphone suffit ou faut-il déjà avoir un appareil photo ?",
@@ -6487,9 +7633,21 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "afbef921e02e83df52c7324087d17e0b1c042faeb6c69e8f54b392c3ed88ee09": {
+        "english": "To learn about framing or working with light, do you mostly practise indoors or do you go on outings too?",
+        "french": "Pour apprendre à cadrer une photo ou à jouer avec la lumière, vous travaillez surtout en salle ou vous faites aussi des sorties ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "b88ca889358b52c53fb06f993d45a7ad33042022fd685ad73abaec31cea34ec8": {
         "english": "But if I want to learn how to use a camera's settings, do you know if the association can lend me one?",
         "french": "Mais si je veux apprendre à faire les réglages sur un appareil, vous savez si l'association peut m'en prêter un ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "d2740a3145916af7aef8c55e2cdae4af3126bc6cfe40d130153784379e64484a": {
+        "english": "Do you know how to sign up for the next course, online or directly through the association?",
+        "french": "Vous savez comment m'inscrire à la prochaine session, en ligne ou directement auprès de l'association ?",
         "provider": "editorial",
         "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       }
@@ -6629,6 +7787,18 @@
       }
     },
     "neighborhood-library-membership": {
+      "0a74e68e34817d89c71cab237c20d8ae9589f234da1bb54ab021d69e73d60339": {
+        "english": "Can I sign up here, and what supporting documents do I need to show you?",
+        "french": "Est-ce que je peux m'inscrire ici, et quels justificatifs faut-il vous présenter ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "0e71dd1a60c5f117d343c989ac577b6dcbf0917ab3891e3b4e7f9687a8982ab4": {
+        "english": "What events do you run, for example author talks, workshops or a book club?",
+        "french": "Quelles animations proposez-vous, par exemple des rencontres avec des auteurs, des ateliers ou un club de lecture ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "1e3f5ac5f83ec61005edc2ed07582c9653f24421f667ce921e8aed0fc811102d": {
         "english": "Do we need to book for those meetings with authors?",
         "french": "Faut-il réserver pour participer à ces rencontres avec les auteurs ?",
@@ -6650,6 +7820,12 @@
       "51fbb0345c11ee642a7e459326f28b040d3b02147ad8b10e1e410dd69daa3ae0": {
         "english": "Once I have the card, what can I borrow besides print books?",
         "french": "Une fois que j'ai la carte, qu'est-ce que je peux emprunter en dehors des livres papier ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "5753126b6cd4ccd263cc60b4b1331782460bb197c13b013ed018aabc329d287b": {
+        "english": "What are your opening hours, especially in the evenings and on Saturdays?",
+        "french": "Quels sont vos horaires, notamment en fin de journée et le samedi ?",
         "provider": "editorial",
         "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
@@ -6676,6 +7852,18 @@
         "french": "L'inscription est-elle payante ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "b50a4636183dde098c266095a9dff83184dec123791c1d8a310ecf1c4320c873": {
+        "english": "Is membership free for city residents, and what does it cost if you live elsewhere?",
+        "french": "L'inscription est-elle gratuite pour les habitants de la ville, et quel tarif s'applique si l'on habite ailleurs ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "bda78a4ebc168a4db828f628d0ee31d414b74a11a02210dae953c0d77fbcddba": {
+        "english": "And when is the event with the author, and do I need to reserve a place?",
+        "french": "Et la rencontre avec l'autrice, c'est quand et est-ce qu'il faut réserver sa place ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "ffa341b1a9b738a4472f7c37b3b1f21703f4fce24be459ca864f5f12c0a17b6a": {
         "english": "What are your opening hours?",
@@ -6859,6 +8047,12 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "1dbe8b7886b9cb20215faff37404617225375d29b4ef7a6864ea3e0deb8c0250": {
+        "english": "Is it for a special occasion or just an evening with friends?",
+        "french": "C'est pour une occasion particulière ou juste pour passer une soirée entre amis ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "3cbf0bee275b30bf3c81032c8582f5d810de72a0bcb332bdd6d8eff70cfd395b": {
         "english": "Where are we meeting?",
         "french": "Où est-ce qu'on se retrouve ?",
@@ -6870,6 +8064,12 @@
         "french": "La fête a lieu quand ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "83136fe0ad8cc31bcf2c16343635a6269eb46e8dd253b45fda8de0143142eb58": {
+        "english": "What day is the party, and what time can we start arriving?",
+        "french": "La fête a lieu quel jour, et à partir de quelle heure peut-on arriver ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "8c98bcd9eff8eb4a28782bbc27ef56fff0b307d6109a21c9f9cbfc78b0d6abea": {
         "english": "What sort of clothes would be suitable?",
@@ -6883,11 +8083,23 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "d698faebd91ea8979d2c06e3ae6e42890de8a9662bae645ba6d9b6853adfd21d": {
+        "english": "And at their place, do people take their shoes off when they come in or can they keep them on?",
+        "french": "Et chez eux, on enlève ses chaussures en entrant ou on peut les garder ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "e0aec4da33cfda9e9553aa3ad351a104299bb7899b33f3ec6bbdeb6c1d934b39": {
         "english": "Is there any custom I should know about when I arrive?",
         "french": "Y a-t-il une habitude à connaître pour l'arrivée ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "e8ec19329fd5e6233b6939fa988c10b4e28fbb726cb2c2e737993cbc6e8c7ade": {
+        "english": "What sort of outfit would be appropriate: something casual or a little dressier?",
+        "french": "Quel genre de tenue conviendrait : quelque chose de décontracté ou de plus habillé ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "ec5a8622f1d9d7a70f0f3ab26a34d71b90d8cfe01e5d8bf6ae3c2c9126a5bb59": {
         "english": "Who will be at the party?",
@@ -7160,6 +8372,12 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "3194c60eb841a289bf3b6a70365b346ef961682c9df66461c0d0d5f32db89ea3": {
+        "english": "While I set up the room, do you have any ideas for keeping my partner busy for an hour without arousing suspicion?",
+        "french": "Pendant que je prépare la salle, vous auriez une idée pour occuper ma moitié une petite heure sans éveiller ses soupçons ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "466a15e6bc0af7e16f1375531c23d303a167d6483859425a5e4138d40c39cd46": {
         "english": "Since I don't know many people here yet, who could I invite?",
         "french": "Comme je connais encore peu de monde ici, qui pourrais-je inviter ?",
@@ -7177,6 +8395,30 @@
         "french": "Qu'est-ce que je pourrais faire pour éloigner ma moitié pendant les préparatifs ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "5381c399ee2f1a2e109773f6f02c8acdb5c43c714f36c6841660e9dbc82ec956": {
+        "english": "And how can I discreetly let you know when everyone's there and you can come over?",
+        "french": "Et comment est-ce que je vous préviens discrètement quand tout le monde est là et que vous pouvez venir ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "868512b85aef6819be7145e8ee6172fd29aa3b9cabbe2e4a9eaa5b6c00e00828": {
+        "english": "How much should I budget per person for that buffet and the cake, including tax and delivery?",
+        "french": "Pour ce buffet et le gâteau, quel budget par personne faudrait-il prévoir, taxes et livraison comprises ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "bb7a5b5f49f637ee570e827d9b1ed1e5f1186a643c85fd8a619e1e5ab6bd6d07": {
+        "english": "What would be easy to arrange discreetly for the meal: a caterer or homemade dishes?",
+        "french": "Pour le repas, quelle formule serait simple à préparer discrètement : un traiteur ou des plats faits maison ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "bd01acd511e8be158d5e28a35add6c278e1ac7ac15aa03a73dc92aa54d6a90ca": {
+        "english": "And for that room, did you have to leave a security deposit or clean up after the party?",
+        "french": "Et vous, pour cette salle, vous aviez dû laisser une caution ou vous occuper du ménage après la fête ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "dfef943930d48a40b98156614af198672c5bed62e2e1e08a1a9fbe969b8d9c08": {
         "english": "How can I send the invitations and coordinate the guests' arrival without spoiling the surprise?",
@@ -7383,11 +8625,29 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "0ad9b07db3f3c478c084846fc836d19adfbb63a90b07e7388f20d5664c3b5eae": {
+        "english": "How much were you thinking of spending on the party, and would you like us to split the costs?",
+        "french": "Tu pensais mettre combien dans la fête, et tu veux qu'on partage les frais ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "17c5cac4a26319476000693ab6834ca5f5c0e2bf7e7f8ed8d7bed8c18b3983c5": {
         "english": "Are there any dietary restrictions to allow for when planning the meal?",
         "french": "Y a-t-il des restrictions alimentaires à prévoir pour le repas ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "4b98eaf802ada16d206265e532950928c09dabf6701e3fc98475b88f9de2be58": {
+        "english": "Do you picture a quiet evening to chat, or would you like to dance as well?",
+        "french": "Tu imagines plutôt une soirée tranquille pour discuter ou tu aimerais aussi qu'on danse ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "5224dbe988410d73ad35b24cf115776a30dffe6946b8179092b318c69d8d6930": {
+        "english": "Would you rather have it at your place or were you thinking of renting a hall?",
+        "french": "Tu préférerais faire ça chez toi ou tu pensais louer une salle ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "6921f605c94d50bb9b958c9c958c96fbe1c17c839d4ef6077fa2b17eab1d9f6c": {
         "english": "Who would you like to invite, and roughly how many of us would there be?",
@@ -7401,6 +8661,12 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "7e7281ad78ca640187450287c6ddc33a5aae6243923fffd4ee95dade7fb153de": {
+        "english": "Would you rather I helped you prepare the buffet or welcomed the guests?",
+        "french": "Tu préfères que je t'aide à préparer le buffet ou que je m'occupe d'accueillir les invités ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "c9c55df8761ff15a8c38199a4a856976514d46c5761513dcd18aae78337aab7b": {
         "english": "When would you like to hold the party?",
         "french": "Quand aimerais-tu organiser la fête ?",
@@ -7412,6 +8678,12 @@
         "french": "Quelle décoration irait bien avec cette ambiance chaleureuse et détendue ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "ef6f692c84567dc36f46801100842519b6c1c4e6fe6847f15ab4cfb66f5ff161": {
+        "english": "Do you have a meal in mind yet, a buffet to share or more of a sit-down dinner?",
+        "french": "Tu as déjà une idée pour le repas, un buffet à partager ou plutôt un dîner à table ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "f8f5f44946e4a7a36055cbd2c4b9b5f3e12b03ac5e00bb8104cee06d80cb3c93": {
         "english": "What total budget would you like to stay within, and who would cover the expenses?",
@@ -7609,6 +8881,30 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "4b91302cb7a5176b6214c010b2486310f96d14b3f29e3f0025fcb10453b43ba8": {
+        "english": "Can we bring someone along, or have you allowed one place per invitation?",
+        "french": "Est-ce qu'on peut venir accompagné ou vous avez prévu une place par invitation ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "5078d158df0a2af0f85710cf16dc051f1e71671b99a059e87128917ee1b44e2f": {
+        "english": "And where are we meeting for the party?",
+        "french": "Et où est-ce qu'on se retrouve pour la soirée ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "6d28f255543d447729803f87391ba014235ac78a4bd0e932714d90b53817cca2": {
+        "english": "To get to the restaurant, would you recommend taking the bus or driving?",
+        "french": "Pour aller au restaurant, vous me conseillez plutôt de prendre le bus ou de venir en voiture ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "76a7e951a3b47c116e0ebdd3b259c37d79052096ec6a69f0af90b06b5f0a2c4c": {
+        "english": "Should I expect to contribute towards the meal or drinks?",
+        "french": "Est-ce qu'il faut prévoir une participation pour le repas ou les boissons ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "7ccbb1d17da29162d3fe891aa7147b74e058e537ddadb40062ea5ae8cbce7c5f": {
         "english": "How many guests are you expecting, and will they mainly be colleagues or friends and family?",
         "french": "Combien d'invités attendez-vous, et s'agira-t-il surtout de collègues ou de proches ?",
@@ -7638,6 +8934,12 @@
         "french": "Peut-on y aller facilement en transports en commun, et y a-t-il un stationnement sur place ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "e31e10b422cf1c0517faf501748cb16f5e44dca9091cddf514bb1553711fa6a8": {
+        "english": "What have you planned for the evening: dinner with a few speeches or music for dancing as well?",
+        "french": "Vous avez prévu quoi pour la soirée, un dîner avec quelques discours ou aussi de la musique pour danser ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       }
     },
     "specialist-agency-day-excursions": {
@@ -7665,6 +8967,12 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "79d7a6281f8389d40f9ba9226ff1d1d0a329ea370dabd58ba80f52f7bfde5100": {
+        "english": "If you arrange transport, where do we leave from and what are the departure and return times?",
+        "french": "Si vous organisez le transport, d'où part-on et quels sont les horaires de départ et de retour ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "7bec1005dfb5c1234570faea9715930448894f0386fcb70e44358577ca4d2eb2": {
         "english": "For the recommended excursion, do you provide transport, and what are the departure point and outward and return times?",
         "french": "Pour l'excursion conseillée, proposez-vous un transport, et quels sont le lieu de départ et les horaires aller-retour ?",
@@ -7683,11 +8991,29 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "a5c8a8e160f9dabb5dd442ca333d27a4f402020b781d91374d550c41ee568276": {
+        "english": "How is the day divided between guided visits, tastings and free time?",
+        "french": "Comment se répartit la journée entre les visites guidées, les dégustations et les moments libres ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "c52678eb19fe098f71641ecbbac999af2b903331f27e004e839470eb5149606c": {
         "english": "On which days is that excursion offered?",
         "french": "Quels jours cette excursion est-elle proposée ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "eee90a84543b5e6abb651ca554bf44583e3666b669f2bad351c14f7cc1bec22c": {
+        "english": "Which of those trips would you recommend for discovering local specialities, and what would we get to taste?",
+        "french": "Pour découvrir des spécialités locales, laquelle de ces excursions recommanderiez-vous, et qu'aurait-on l'occasion de goûter ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "efbc77f350793a2fcc279b65f248668c19b62d75dada33000e1499a7c1316cd2": {
+        "english": "At what time of year and on which days of the week can we take this trip?",
+        "french": "À quelle période de l'année et quels jours de la semaine peut-on faire cette excursion ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       }
     },
     "sport-club-reception-choose-activity": {
@@ -7973,6 +9299,12 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "1230b684b6ffcfe1219f271adec8e985f9b9248faa0827e55f9edc7a27be0f6b": {
+        "english": "Without a tent, could I stay at a low-cost lodge, and what equipment would I need to bring?",
+        "french": "Sans tente, est-ce que je pourrais dormir dans un refuge à petit prix, et quel matériel faudrait-il apporter ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "1a0dfef8f573c875c995574d436856083f8b2a57d1ea47dc7d5c1423ebb218f5": {
         "english": "For two days with one overnight stay, what minimum budget should I allow per person, including accommodation, transport, meals and activities?",
         "french": "Pour deux jours avec une nuit sur place, quel budget minimal prévoir par personne, hébergement, transport, repas et activités compris ?",
@@ -7985,17 +9317,41 @@
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "36b3cfb51ca73d7ff249c6f1ce6a27acacb6c33c04a23400db628477301e866a": {
+        "english": "Once I've paid to enter the park, which activities are included, such as walks or swimming?",
+        "french": "Une fois l'entrée du parc payée, quelles activités peut-on faire sans supplément, par exemple des balades ou de la baignade ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "455a3f55f1901d6b7956aa1e1ad3ebf917c45fdcf2fca58ad20624612d2b02aa": {
         "english": "Where could I stay there without spending too much?",
         "french": "Où est-ce que je pourrais dormir sur place sans trop dépenser ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
       },
+      "79aed6cb6feea6997885fa3297ad8b9fa953806f30758aa568f7fa12de3502c0": {
+        "english": "What would be the cheapest way to get there and back, and how much does each journey cost?",
+        "french": "Quel serait le moyen le plus économique pour faire l'aller-retour, et combien coûte chaque trajet ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
       "838c79c8e452532a952314b119ab27e0796923de058179d7a4c006eeb3e02439": {
         "english": "Which trails are within walking distance of the accommodation you suggest?",
         "french": "Quels sentiers sont accessibles à pied depuis les hébergements proposés ?",
         "provider": "editorial",
         "review_note": "Editorial translation reviewed against the complete French dialogue and source prompt."
+      },
+      "be00a9ab3c6b3157ac5271bac0258a68d3b326c8374d23d4d58f4df0036aca60": {
+        "english": "Where would you recommend for an inexpensive weekend not too far from the city?",
+        "french": "Pour un week-end à petit prix, où me conseilleriez-vous d'aller sans trop m'éloigner de la ville ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "c422f63a2e415301509af7513a43db51100c33291f1f7343d4e9fc304f50f561": {
+        "english": "For an easy walk, which trail starts near the lodge, and how long should I allow?",
+        "french": "Pour une balade facile, quel sentier part près du refuge et combien de temps faut-il prévoir ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       },
       "c9879c4900cbf60deb2731203ea37c4e94a37de06edf4caf96e475ea7f157c64": {
         "english": "What would be the cheapest way to travel there and back?",
@@ -8430,7 +9786,7 @@
     }
   },
   "provider": "deepl",
-  "reviewed_at": "2026-12-16T06:54:27+00:00",
+  "reviewed_at": "2026-12-16T08:13:27+00:00",
   "source_language": "FR",
   "target_language": "EN-GB",
   "version": 1

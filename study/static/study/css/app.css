@@ -1293,18 +1293,25 @@ h2 { font-size: 1.3rem; letter-spacing: -0.01em; }
 
 .display-controls, .reader-settings { -webkit-tap-highlight-color: transparent; }
 .display-controls {
+  --option-gap: clamp(0.375rem, 12vw - 2rem, 1.25rem);
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 1rem;
-  padding: 1rem 0.75rem;
+  grid-template-columns: max-content max-content;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem var(--option-gap);
+  padding: 1rem 0.25rem;
   border-radius: var(--radius);
   background: var(--bg-soft);
 }
 .display-controls .nav__preference {
-  display: flex;
-  justify-content: center;
-  gap: clamp(0.75rem, 8%, 2rem);
+  justify-items: center;
+  gap: 0.5rem var(--option-gap);
   padding: 0;
+}
+.display-controls .display-controls__themes {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  padding-inline-end: var(--option-gap);
+  border-inline-end: 1px solid var(--border-strong);
 }
 .display-controls .nav__preference button {
   width: 44px;
@@ -18938,6 +18945,7 @@ button.custom-select__button {
 .nav__menu .nav__reader-settings { display: none; }
 [data-theme|="reader"] .nav__menu .nav__reader-settings {
   display: flex;
+  grid-column: 1 / -1;
   min-height: 44px;
   justify-content: flex-start;
   border: 1px solid var(--border);

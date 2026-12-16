@@ -6088,17 +6088,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         profile.locator("summary").click()
         expect(stats).to_have_attribute("aria-current", "page")
 
-    def test_display_controls_center_two_rows_and_only_fill_selected_options(self):
-        self.page.set_viewport_size({"width": 1024, "height": 768})
-        self.page.locator("[data-nav-more] summary").click()
+    def test_display_controls_center_layout_beside_theme_grid_and_only_fill_selected_options(self):
         controls = self.page.locator(".display-controls")
-        appearance, layout = controls.get_by_role("group").evaluate_all("""rows => rows.map(row => {
-            const first = row.firstElementChild.getBoundingClientRect();
-            const last = row.lastElementChild.getBoundingClientRect();
-            return {top: first.top, bottom: last.bottom, center: (first.left + last.right) / 2};
-        })""")
-        self.assertGreaterEqual(layout["top"] - appearance["bottom"], 12)
-        self.assertAlmostEqual(appearance["center"], layout["center"], delta=1)
 
         def fills(pressed):
             return set(controls.get_by_role("button", pressed=pressed).evaluate_all("""buttons => buttons.map(button => {
@@ -6106,10 +6097,34 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 return icon === "rgba(0, 0, 0, 0)" ? getComputedStyle(button).backgroundColor : icon;
             })"""))
 
-        active, inactive = fills(True), fills(False)
-        self.assertEqual(len(active), 1)
-        self.assertEqual(len(inactive), 1)
-        self.assertNotEqual(active, inactive)
+        for width in (320, 1024):
+            with self.subTest(width=width):
+                self.page.set_viewport_size({"width": width, "height": 768})
+                toggle = self.page.get_by_role("button", name="Ouvrir le menu")
+                if toggle.is_visible():
+                    toggle.click()
+                self.page.locator("[data-nav-more] summary").click()
+                panel = controls.bounding_box()
+                appearance, layout = controls.get_by_role("group").evaluate_all("""groups => groups.map(group =>
+                    Array.from(group.children, button => button.getBoundingClientRect().toJSON())
+                )""")
+                self.assertEqual(len({button["left"] for button in appearance}), 2)
+                self.assertEqual(len({button["top"] for button in appearance}), 2)
+                self.assertEqual(len({button["left"] for button in layout}), 3)
+                self.assertGreaterEqual(appearance[0]["left"], panel["x"])
+                self.assertLessEqual(layout[-1]["right"], panel["x"] + panel["width"])
+                self.assertLess(
+                    max(button["right"] for button in appearance),
+                    min(button["left"] for button in layout),
+                )
+                middle = (appearance[0]["top"] + appearance[-1]["bottom"]) / 2
+                for button in layout:
+                    self.assertAlmostEqual((button["top"] + button["bottom"]) / 2, middle, delta=1)
+
+                active, inactive = fills(True), fills(False)
+                self.assertEqual(len(active), 1)
+                self.assertEqual(len(inactive), 1)
+                self.assertNotEqual(active, inactive)
 
     def test_account_appearance_follows_the_browser_across_pages_and_tabs(self):
         self.page.set_viewport_size({"width": 320, "height": 568})

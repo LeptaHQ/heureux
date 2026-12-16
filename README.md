@@ -744,16 +744,17 @@ They are case-sensitive and do not allow spaces or punctuation. Registration,
 login, PIN changes, recovery, and account confirmations use the same validation.
 Existing six-digit PINs remain valid; no account migration or PIN reset is needed.
 
-Open the account avatar. The top row offers **Clair** (sun), **Sombre** (moon),
+Open the account avatar. The grid on the left offers **Clair** (sun), **Sombre** (moon),
 **Liseuse** (open book) and **Liseuse sombre** (book with a crescent).
-A filled circle marks the selected option in each row. Both E Ink
+A filled circle marks the selected option in each group. Both E Ink
 themes underline saved highlights, shade the current selection and reverse the
 spoken text. They disable animations and smooth scrolling without changing
 whether read-along is enabled. The choice applies across tabs, sign-in and
 offline pages in the same browser.
 
-The second row saves **Mise en page** separately in the same browser. **Auto** keeps the
-usual responsive layout. **Mobile** keeps reading pages in a narrow column.
+The three icons on the right control **Mise en page**, saved separately in the
+same browser. **Auto** keeps the usual responsive layout. **Mobile** keeps
+reading pages in a narrow column.
 **Tablette** uses the full width in portrait, with larger text and audio
 controls. Subject progress and any hints follow the response. The page follows
 the device’s actual viewport; Heureux does not request or simulate rotation.

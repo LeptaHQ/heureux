@@ -19,6 +19,7 @@
   <meta property="og:site_name" content="Heureux">
   <meta property="og:title" content="{% block og_title %}Heureux{% endblock %}">
   <meta property="og:description" content="{% block og_description %}Révisions pour l'expression et la compréhension du français.{% endblock %}">
+  {% if not offline_shell %}
   <meta property="og:url" content="{{ request.scheme }}://{{ request.get_host }}{{ request.path }}">
   <meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'study/icons/og-image.png' %}?v=2">
   <meta property="og:image:width" content="1200">
@@ -28,15 +29,17 @@
   <meta name="twitter:title" content="{% block twitter_title %}Heureux{% endblock %}">
   <meta name="twitter:description" content="Révisions pour l'expression et la compréhension du français.">
   <meta name="twitter:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'study/icons/og-image.png' %}">
+  {% endif %}
 </head>
 <body
+  {% if offline_shell %}data-offline-shell{% else %}
   data-french-audio-enabled="{{ french_audio_enabled|yesno:'true,false' }}"
   data-french-audio-configured="{{ french_audio_configured|yesno:'true,false' }}"
   data-french-audio-resolve-url="{% url 'study:french_audio_resolve' %}"
-  data-active-area="{{ active_nav_area }}"
   data-annotation-task-id="{% if annotation_task %}{{ annotation_task.id }}{% endif %}"
   data-annotation-source-url="{% url 'study:annotations_for_source' %}"
-  data-annotation-create-url="{% url 'study:annotation_create' %}">
+  data-annotation-create-url="{% url 'study:annotation_create' %}"{% endif %}
+  data-active-area="{{ active_nav_area }}">
   <a class="skip-link" href="#main">Aller au contenu</a>
   <header class="nav">
     <svg class="nav__icon-sprite" aria-hidden="true" focusable="false">
@@ -83,6 +86,9 @@
         <span class="brand__copy">
           <span class="brand__name">Heureux</span>
         </span>
+      </a>
+      <a class="icon-button connection-indicator" href="{% url 'study:offline_library' %}" data-offline-badge aria-label="Hors ligne · Mes téléchargements" title="Hors ligne · Mes téléchargements"{% if not offline_shell %} hidden{% endif %}>
+        {% include "study/shared/partials/ui_icon.html" with name="wifi-off" only %}
       </a>
       <button class="nav__toggle" type="button" aria-label="Ouvrir le menu" aria-controls="primary-navigation" aria-expanded="false" data-nav-toggle>
         <span></span><span></span><span></span>
@@ -145,14 +151,19 @@
 
         <details class="nav__more{% if active_nav_area == 'stats' or request.resolver_match.url_name == 'settings' or request.resolver_match.url_name == 'change_pin' or request.resolver_match.url_name == 'regenerate_recovery_codes' or request.resolver_match.url_name == 'reset_progress' or request.resolver_match.url_name == 'delete_account' %} is-active{% endif %}" data-nav-more>
           <summary aria-label="Compte et réglages" title="Compte et réglages">
-            <span class="nav__avatar" aria-hidden="true">{{ request.user.username|first|upper }}</span>
+            <span class="nav__avatar" aria-hidden="true">{% if offline_shell %}{% include "study/shared/partials/ui_icon.html" with name="book-open" only %}{% else %}{{ request.user.username|first|upper }}{% endif %}</span>
             <span class="nav__more-label">Compte et réglages</span>
             <svg class="nav__chevron" viewBox="0 0 24 24" aria-hidden="true"><use href="#nav-icon-chevron"></use></svg>
           </summary>
           <div class="nav__menu">
             <div class="nav__account">
+              {% if offline_shell %}
+              <strong>Heureux</strong>
+              <small data-connection-label>Hors ligne</small>
+              {% else %}
               <strong>@{{ request.user.username }}</strong>
-              <small>Connecté</small>
+              <small data-connection-label>Connecté</small>
+              {% endif %}
             </div>
             <div class="nav__shortcuts">
               <a href="{% url 'study:stats' %}"{% if active_nav_area == 'stats' %} class="is-active" aria-current="page"{% endif %}>
@@ -172,6 +183,12 @@
               </a>
             </div>
             {% include "study/shared/partials/display_controls.html" with show_reader_settings=True only %}
+            {% if offline_shell %}
+            <a href="{% url 'study:dashboard' %}" data-offline-retry>
+              Réessayer en ligne
+              {% include "study/shared/partials/ui_icon.html" with name="reset" only %}
+            </a>
+            {% else %}
             {% if nav_connect_github %}
               <form method="post" action="{% url 'study:github_copilot_authorize' %}">
                 {% csrf_token %}
@@ -196,12 +213,13 @@
                 </svg>
               </button>
             </form>
+            {% endif %}
           </div>
         </details>
       </nav>
     </div>
   </header>
-  {% if request.user.is_authenticated %}
+  {% if request.user.is_authenticated or offline_shell %}
     <div class="area-atmosphere area-atmosphere--{{ active_nav_area|default:'general' }}" aria-hidden="true">
       <svg class="area-atmosphere__birds" viewBox="0 0 180 72">
         <path d="M10 37c8-12 16-12 24 0 8-12 16-12 24 0"></path>
@@ -219,7 +237,7 @@
       </svg>
     </div>
   {% endif %}
-  <main id="main" class="container" data-reader-account="{{ request.user.pk }}">
+  <main id="main" class="container"{% if not offline_shell %} data-reader-account="{{ request.user.pk }}"{% endif %}>
     {% if copilot_notice %}<p class="notice" role="status">{{ copilot_notice }}</p>{% endif %}
     {% block content %}{% endblock %}
   </main>
@@ -416,6 +434,7 @@
   <div class="annotation-toast hidden" role="status" aria-live="polite" data-annotation-toast></div>
   <div class="annotation-toast hidden" role="alert" aria-live="assertive" data-subject-progress-toast data-comprehension-progress-toast data-formulation-progress-toast></div>
   <div class="annotation-toast prompt-copy-toast hidden" role="status" aria-live="polite" data-prompt-copy-toast></div>
+  <div class="annotation-toast connection-notice hidden" role="status" aria-live="polite" data-connection-notice></div>
 
   {% include "study/shared/partials/reader_settings.html" %}
   <dialog class="form-dialog confirm-dialog" id="app-confirm-dialog" aria-labelledby="app-confirm-title" data-confirm-dialog>
@@ -453,7 +472,8 @@
     <button class="btn btn--primary" type="button" data-pwa-update>Mettre à jour</button>
   </div>
 
-  {% if request.user.is_authenticated %}{% include "study/audio/partials/narrator.html" %}{% include "study/audio/partials/audio_pin_dialog.html" %}{% endif %}
+  {% if request.user.is_authenticated or offline_shell %}{% include "study/audio/partials/narrator.html" %}{% endif %}
+  {% if request.user.is_authenticated %}{% include "study/audio/partials/audio_pin_dialog.html" %}{% endif %}
   <script src="{% static 'study/js/audio/speech.js' %}?v=7"></script>
   <script src="{% static 'study/js/audio/audio-pin.js' %}?v=12"></script>
   <script src="{% static 'study/js/audio/narration.js' %}?v=8"></script>
@@ -461,9 +481,9 @@
   <script src="{% static 'study/js/expression/eo/tache_3/eo3-audio.js' %}?v=22"></script>
   <script src="{% static 'study/js/expression/eo/tache_3/eo3-cached-reader.js' %}?v=5"></script>
   <script src="{% static 'study/js/review/flashcards.js' %}?v=7"></script>
-  <script src="{% static 'study/js/app.js' %}?v=85"></script>
+  <script src="{% static 'study/js/app.js' %}?v=86"></script>
   <script src="{% static 'study/js/reader.js' %}?v=3"></script>
-  <script src="{% static 'study/js/notes/selection-toolbar.js' %}?v=24"></script>
+  <script src="{% static 'study/js/notes/selection-toolbar.js' %}?v=25"></script>
   <script src="{% static 'study/js/notes/annotations.js' %}?v=46"></script>
   <script src="{% static 'study/js/expression/eo/tache_2/eo2-question-languages.js' %}?v=2"></script>
   <script src="{% static 'study/js/expression/eo/tache_3/eo3-response-languages.js' %}?v=1"></script>

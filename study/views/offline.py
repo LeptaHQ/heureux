@@ -4,11 +4,12 @@ import json
 
 from django.conf import settings
 from django.contrib.auth.decorators import login_required
-from django.http import Http404, JsonResponse
+from django.http import Http404, HttpResponse, JsonResponse
 from django.shortcuts import get_object_or_404, render
 from django.template.loader import get_template
 from django.urls import reverse
-from django.views.decorators.http import require_GET
+from django.utils.crypto import salted_hmac
+from django.views.decorators.http import require_GET, require_safe
 
 from study.catalogue import loader, registry
 from study.db.querysets import published_writing_sujets
@@ -32,7 +33,20 @@ from study.expression.personalization import effective_response
 from study.models import PersonalQuestionResponse, PersonalTaskResponse, PersonalWritingResponse, Prompt, Task
 from study.navigation.routing import prompt_detail_url, subject_representatives
 
+from .dashboard import expression_paths
 from .library import _memory_sections, _theme_vocabulary_phrases
+
+
+@require_safe
+def shell(request):
+    # This response goes into a shared cache. Render without a request, user,
+    # CSRF token or database content, even when installation happens at sign-in.
+    paths = expression_paths((part, part.tasks) for part in loader.load_sections())
+    for path in paths:
+        path["tasks"] = [{"task": task} for task in path["part"].tasks]
+    return HttpResponse(get_template("offline.html").render({
+        "offline_shell": True, "active_nav_area": "home", "paths": paths,
+    }))
 
 
 def _tasks():
@@ -82,6 +96,18 @@ def library(request):
         for task in _tasks() for slug, name in _themes(task).items()
     ]
     return render(request, "study/offline/library.html", {"offline_catalogue": catalogue})
+
+
+@login_required
+@require_GET
+def authorize_device(request):
+    # Issued only on explicit activation, never embedded in a page that could
+    # outlive logout. This per-account input is independent of the account PIN.
+    device_input = salted_hmac(
+        "study.offline.personal.v1", f"{request.user.pk}:{request.user.date_joined.isoformat()}",
+        algorithm="sha256",
+    ).hexdigest()
+    return JsonResponse({"account": str(request.user.pk), "input": device_input})
 
 
 def _interview(user, task):

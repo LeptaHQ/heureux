@@ -872,6 +872,26 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
                 dialog.get_by_role("button", name="Annuler", exact=True).click()
                 expect(dialog).to_be_hidden()
 
+    @override_settings(FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=1_000_000, ON_VERCEL=False)
+    @patch("study.audio.french.synthesize")
+    def test_disconnecting_on_a_subject_blocks_audio_preparation_before_the_pin(self, provider):
+        task = factories.make_task(factories.make_part("ee"), "tache-2")
+        sujet = factories.make_writing_sujet(task)
+        self.page.goto(self.live_server_url + reverse("study:writing_sujet_detail", args=["ee", task.slug, sujet.pk]))
+        toggle = self.page.locator("#ee2-response-player [data-eo3-toggle]")
+        self.context.set_offline(True)
+        expect(self.page.locator("[data-offline-badge]")).to_be_visible()
+        toggle.click()
+        expect(self.page.locator("[data-connection-notice]")).to_contain_text("connexion Internet")
+        expect(self.page.locator("[data-audio-pin-dialog]")).to_be_hidden()
+        self.assertFalse(any("/preparer/" in url for url in self.requests))
+        self.context.set_offline(False)
+        expect(self.page.locator("[data-offline-badge]")).to_be_hidden()
+        expect(self.page.locator("[data-audio-pin-dialog]")).to_be_hidden()
+        toggle.click()
+        expect(self.page.locator("[data-audio-pin-dialog]")).to_be_visible()
+        provider.assert_not_called()
+
     def test_offline_audio_update_keeps_the_previous_theme_on_failure_then_plays_locally(self):
         task = factories.make_task(factories.make_part("ee"), "tache-2")
         first = factories.make_writing_sujet(task, order=1)
@@ -882,9 +902,7 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.page = self.context.new_page()
         self.page.on("pageerror", lambda error: self.errors.append(str(error)))
         self.page.goto(self.live_server_url + reverse("study:offline_library"))
-        self.page.locator("[data-offline-code]").fill("local-only")
-        self.page.locator("[data-offline-repeat] input").fill("local-only")
-        self.page.get_by_role("button", name="Activer la lecture hors ligne").click()
+        self.page.locator("[data-offline-personal]").click()
         self.page.locator("[data-offline-all]").click()
         row = self.page.locator(".offline-entry .offline-open")
         expect(row).to_contain_text("1 fiche", timeout=20000)
@@ -910,8 +928,6 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.page.goto(self.live_server_url + reverse(
             "study:writing_sujet_detail", args=["ee", task.slug, first.pk],
         ))
-        self.page.locator("[data-offline-code]").fill("local-only")
-        self.page.get_by_role("button", name="Déverrouiller").click()
         audio = self.page.locator("[data-eo3-audio]")
         expect(audio).to_have_attribute("src", re.compile("^blob:"))
         self.assertGreater(self.page.locator(".offline-document").bounding_box()["width"], 1404 * 0.9)
@@ -920,12 +936,24 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.page.locator("[data-offline-list]").click()
         self.page.locator("[data-offline-home]").click()
         self.page.locator("[data-offline-storage] summary").click()
-        self.page.once("dialog", lambda dialog: dialog.accept())
         self.page.locator("[data-offline-remove-audio]").click()
+        self.page.locator("[data-confirm-accept]").click()
         expect(row).not_to_contain_text("audios")
-        self.page.locator("[data-offline-resume]").click()
+        self.page.get_by_role("button", name="Reprendre").click()
         expect(self.page.locator(".t1-response__body")).to_be_visible()
         expect(self.page.locator("[data-eo3-player]")).to_have_count(0)
+        self.page.get_by_role("button", name="Télécharger l’audio", exact=True).click()
+        expect(self.page.locator("[data-connection-notice]")).to_contain_text("ElevenLabs")
+        self.context.set_offline(False)
+        expect(self.page.locator("[data-offline-online]")).to_have_attribute("href", reverse(
+            "study:writing_sujet_detail", args=["ee", task.slug, first.pk],
+        ))
+        expect(self.page.locator("[data-offline-online]")).to_be_visible()
+        expect(self.page.locator("[data-offline-get-audio]")).to_be_hidden()
+        self.context.set_offline(True)
+        expect(self.page.locator("[data-offline-get-audio]")).to_be_visible()
+        expect(self.page.locator("[data-offline-online]")).to_be_hidden()
+        expect(self.page.locator(".t1-response__body")).to_be_visible()
         self.assertFalse(FrenchNarrationBudget.objects.exists())
 
     def test_ee2_tablet_portrait_gives_the_prompt_player_and_answer_the_full_width(self):

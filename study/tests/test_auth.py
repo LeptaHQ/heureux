@@ -787,6 +787,7 @@ class AuthenticationTests(TestCase):
                 )
 
     def test_offline_page_never_exposes_account_details(self):
+        public_shell = self.client.get(reverse("offline"))
         user = get_user_model().objects.create_user(
             username="privateuser",
             password="482731",
@@ -796,10 +797,12 @@ class AuthenticationTests(TestCase):
         response = self.client.get(reverse("offline"))
 
         self.assertEqual(response.status_code, 200)
-        self.assertContains(response, "Vous êtes hors ligne")
-        self.assertContains(response, "Réessayer")
-        self.assertNotContains(response, user.username)
-        self.assertNotContains(response, "Se déconnecter")
+        self.assertEqual(response.content, public_shell.content)
+        self.assertContains(response, 'data-home-destination="expression"')
+        self.assertContains(response, 'aria-label="Navigation principale"')
+        for private in (user.username, "Se déconnecter", "csrfmiddlewaretoken", "data-reader-account",
+                        "offline-catalogue", "offline-device", "data-audio-pin-dialog"):
+            self.assertNotContains(response, private)
 
     def test_authenticated_pages_are_not_browser_cacheable(self):
         user = get_user_model().objects.create_user(

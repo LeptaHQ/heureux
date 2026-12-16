@@ -8,6 +8,18 @@
   const available = catalogue ? JSON.parse(catalogue.textContent) : [];
   const byUrl = new Map(available.map(entry => [entry.url, entry]));
   const accountKey = "heureux:offline:account";
+  const accessKey = "heureux:offline:access";
+  const connection = window.HeureuxConnection;
+  const libraryPath = root.dataset.offlineLibrary;
+  const expressionPath = document.querySelector('[data-nav-tone="expression"]').pathname;
+  const routes = new Map();
+  const directories = main.querySelectorAll("[data-offline-directory]");
+  main.querySelectorAll("[data-offline-route]").forEach(panel => {
+    routes.set(panel.dataset.offlineRoute, panel);
+    if (panel.dataset.offlineDirectory) routes.set(panel.dataset.offlineDirectory, panel);
+  });
+  const resumeButtons = main.querySelectorAll("[data-offline-resume]");
+  const empty = main.querySelector("[data-offline-empty]");
   const access = find("access");
   const submit = access.querySelector("[type=submit]");
   const confirmation = find("repeat").querySelector("input");
@@ -18,11 +30,10 @@
   const page = find("page");
   const script = new URL(document.currentScript.src);
   const audioLimit = 8 * 1024 * 1024;
+  let activePanel;
   let account;
   let store;
   let downloading;
-  // The fallback is served after a failed navigation, even on Wi-Fi without internet.
-  let connected = Boolean(catalogue) && navigator.onLine;
   let refreshPending = false;
   let current;
   let items = [];
@@ -67,11 +78,11 @@
   }
 
   function packFor(state) {
-    return state && Object.values(store.index.packs).find(pack => pack.id === state.id);
+    return state?.id && store?.index && Object.values(store.index.packs).find(pack => pack.id === state.id);
   }
 
   function lastPage() {
-    if (document.documentElement.dataset.readerResume === "start") return null;
+    if (!store?.index || document.documentElement.dataset.readerResume === "start") return null;
     try {
       const state = JSON.parse(localStorage.getItem("heureux:offline:last:" + account));
       if (packFor(state)) return state;
@@ -114,7 +125,7 @@
       label.textContent = entry.label;
       row.append(label);
     }
-    if (connected && byUrl.has(entry.url)) {
+    if (byUrl.has(entry.url)) {
       row.append(button((pack ? "Mettre à jour " : "Télécharger ") + entry.label,
         () => download([entry], find("audio-option").checked), pack ? "reset" : "download"));
     }
@@ -129,13 +140,12 @@
     const total = saved.concat(media).reduce((sum, file) => sum + file.size, 0);
     find("size").textContent = saved.length ? saved.length + (saved.length === 1 ? " thème" : " thèmes") +
       " · " + size(total) : "Aucun téléchargement";
-    find("resume").hidden = !lastPage();
-    find("downloads").hidden = !connected || !available.length;
+    find("downloads").hidden = !available.length;
     find("audio-option").parentElement.hidden = !available.some(entry => entry.supportsAudio);
     find("sync").checked = index.sync;
     const updates = savedEntries();
-    find("update").hidden = !connected || !updates.length;
-    find("add-audio").hidden = !connected || !updates.some(entry => entry.supportsAudio);
+    find("update").hidden = !updates.length;
+    find("add-audio").hidden = !updates.some(entry => entry.supportsAudio);
     find("remove-audio").hidden = !media.length;
     const tasks = find("tasks");
     const expanded = new Set(Array.from(tasks.querySelectorAll("details[open]"), el => el.dataset.task));
@@ -143,7 +153,6 @@
     const entries = new Map(byUrl);
     saved.forEach(pack => { if (!entries.has(pack.url)) entries.set(pack.url, pack); });
     entries.forEach(function (entry) {
-      if (!index.packs[entry.url] && !connected) return;
       if (!groups.has(entry.task)) groups.set(entry.task, []);
       groups.get(entry.task).push(entry);
     });
@@ -160,7 +169,7 @@
       summary.append(count);
       group.append(summary);
       const published = entries.filter(entry => byUrl.has(entry.url));
-      if (connected && published.length > 1) {
+      if (published.length > 1) {
         group.append(button("Télécharger cette tâche", () => download(published, find("audio-option").checked)));
       }
       entries.forEach(entry => group.append(themeRow(entry)));
@@ -190,17 +199,18 @@
 
   async function fetchFile(url, type, signal) {
     if (localStorage.getItem(accountKey) !== account) throw new Error("Le compte a changé.");
+    if (!connection.online) throw new Error("Téléchargement interrompu. Vérifiez votre connexion Internet.");
     let response;
     try {
       response = await fetch(url, {
         cache: "no-store", mode: "same-origin", redirect: "error", signal: signal
       });
     } catch (error) {
-      if (signal.aborted) throw error;
+      if (signal?.aborted) throw error;
       throw new Error("Téléchargement interrompu. Vérifiez la connexion et votre session, puis réessayez.");
     }
     if (response.status !== 200 || !(response.headers.get("Content-Type") || "").startsWith(type)) {
-      throw new Error("Fichier indisponible. Reconnectez-vous et mettez le thème à jour.");
+      throw new Error("Fichier indisponible. Réessayez la mise à jour plus tard.");
     }
     return response;
   }
@@ -218,6 +228,11 @@
 
   async function download(entries, audio) {
     if (downloading || !entries.length || !store?.index) return;
+    if (!connection.online) {
+      connection.notify(audio ? "Connectez-vous à Internet pour télécharger les audios disponibles." :
+        "Une connexion Internet est nécessaire pour télécharger des sujets.");
+      return;
+    }
     const job = new AbortController();
     downloading = job;
     shelf.inert = true;
@@ -260,9 +275,9 @@
   }
 
   function refresh() {
-    if (!connected || !store?.index?.sync) return;
-    refreshPending = Boolean(current);
-    if (!current) download(savedEntries());
+    if (!connection.online || !store?.index?.sync) return;
+    refreshPending = Boolean(current || activePanel);
+    if (!refreshPending) download(savedEntries());
   }
 
   function closePage() {
@@ -270,6 +285,8 @@
     document.dispatchEvent(new CustomEvent("heureux:reading-page"));
     page.querySelectorAll("audio").forEach(audio => audio.pause());
     page.replaceChildren();
+    find("counter").textContent = "";
+    find("online").hidden = find("get-audio").hidden = find("context").hidden = true;
     blobs.splice(0).forEach(url => URL.revokeObjectURL(url));
   }
 
@@ -320,13 +337,12 @@
       }
     }
     position = index;
-    find("online").hidden = !item.url || !connected;
-    find("online").href = item.url;
     find("prev").disabled = offset === 0;
     find("next").disabled = offset === visible.length - 1;
     find("counter").textContent = (offset + 1) + " / " + visible.length;
     page.append(fragment.content);
     reading.hidden = false;
+    updatePageActions();
     document.dispatchEvent(new CustomEvent("heureux:reading-page", {
       detail: { path: pack.id + ":" + index }
     }));
@@ -337,13 +353,129 @@
     }
   }
 
+  function updatePageActions() {
+    const url = items[position].url;
+    find("online").hidden = !url || !connection.online;
+    find("online").href = url;
+    find("get-audio").hidden = !url || !current.supportsAudio || connection.online ||
+      Boolean(page.querySelector("[data-offline-audio]"));
+  }
+
+  // Download URLs use the same part and task segments as the study pages.
+  // Deriving the directory here also works for themes saved before this shell.
+  function directoryFor(pack) {
+    return Array.from(directories).find(panel =>
+      pack.url.startsWith(panel.dataset.offlineRoute.replace(expressionPath, libraryPath))
+    );
+  }
+
+  function themeSlug(pack) {
+    return pack.url.split("/").at(-2).replace(/^ee-tache-3-/, "");
+  }
+
+  function destination(pack, index) {
+    if (pack.paths[index]) return pack.paths[index];
+    const directory = directoryFor(pack);
+    return directory ? directory.dataset.offlineDirectory + "?theme=" + themeSlug(pack) : libraryPath;
+  }
+
+  function resolve(url) {
+    const path = url.pathname;
+    if (path === libraryPath) return null;
+    if (path === "/offline/") return { route: "/" };
+    const panel = routes.get(path);
+    const packs = Object.values(store?.index?.packs || {});
+    if (panel) {
+      const slug = url.searchParams.get("theme") || url.hash.replace(/^#theme-/, "");
+      if (panel.dataset.offlineDirectory && slug && store?.index) {
+        const pack = packs.find(pack => directoryFor(pack) === panel && themeSlug(pack) === slug);
+        if (pack) return { id: pack.id };
+      }
+      return { route: path };
+    }
+    const pack = packs.find(entry => entry.paths.includes(path));
+    if (pack) return { id: pack.id, index: pack.paths.indexOf(path) };
+    return undefined;
+  }
+
+  function initialState() {
+    const previous = history.state?.offline;
+    if (packFor(previous)) return previous;
+    if (catalogue) return null;
+    const state = resolve(new URL(location.href));
+    if (state !== undefined) return state;
+    // Keep a direct subject URL until the protected index can resolve it.
+    if (store?.exists && !store.index && location.pathname.startsWith(expressionPath)) {
+      return { route: location.pathname };
+    }
+    connection.notify("Cette page n’est pas téléchargée. Ouvrez-la avec une connexion Internet.");
+    return { route: "/" };
+  }
+
+  function showDirectory(panel, path) {
+    panel.querySelectorAll(".task-nav a").forEach(link => {
+      link.classList.toggle("is-active", link.pathname === path);
+    });
+    const themes = panel.querySelector("[data-offline-themes]");
+    themes.replaceChildren();
+    for (const pack of Object.values(store?.index?.packs || {})) {
+      if (directoryFor(pack) !== panel) continue;
+      const link = main.querySelector("[data-offline-destination]").content.firstElementChild.cloneNode(true);
+      link.href = destination(pack);
+      link.querySelector("strong").textContent = pack.label;
+      link.querySelector(".home-destination__copy span").textContent =
+        pack.paths.length + (pack.paths.length === 1 ? " fiche" : " fiches");
+      themes.append(link);
+    }
+    if (!themes.childElementCount) {
+      const hint = document.createElement("p");
+      hint.className = "muted";
+      hint.textContent = "Aucun thème de cette tâche n’est téléchargé sur cet appareil.";
+      themes.append(hint);
+    }
+  }
+
+  function showAccess() {
+    access.reset();
+    find("setup").hidden = store.exists && !store.personal;
+    find("shared").hidden = store.exists;
+    access.hidden = !find("setup").hidden;
+    find("intro").hidden = find("repeat").hidden = find("back").hidden = store.exists;
+    find("remember-option").hidden = !store.exists;
+    confirmation.disabled = store.exists;
+    confirmation.required = !store.exists;
+    find("reset").hidden = !store.exists || !catalogue;
+    submit.textContent = store.exists ? "Déverrouiller" : "Activer la lecture hors ligne";
+  }
+
+  function setArea(area) {
+    if (catalogue) return;
+    document.body.dataset.activeArea = area;
+    document.querySelector(".area-atmosphere").className = "area-atmosphere area-atmosphere--" + (area || "general");
+    document.querySelectorAll("[data-nav-tone]").forEach(link => {
+      const active = link.dataset.navTone === area;
+      link.classList.toggle("is-active", active);
+      if (active) link.setAttribute("aria-current", "page");
+      else link.removeAttribute("aria-current");
+    });
+    document.title = (area === "home" ? "Accueil" : area === "expression" ? "Expression" : "Mes téléchargements") + " · Heureux";
+  }
+
   async function navigate(state, mode = "push") {
-    if (!store?.index || downloading) return;
+    if (downloading) return;
     closePage();
     const token = generation;
     message("");
-    shelf.hidden = theme.hidden = reading.hidden = true;
+    if (activePanel) activePanel.hidden = true;
+    if (empty) empty.hidden = true;
+    activePanel = null;
+    shelf.hidden = theme.hidden = reading.hidden = access.hidden = find("setup").hidden = true;
     const pack = packFor(state);
+    const panel = routes.get(state?.route);
+    let path = libraryPath;
+    let heading = title;
+    root.hidden = false;
+    resumeButtons.forEach(button => { button.hidden = !lastPage(); });
     try {
       if (pack) {
         if (current !== pack) {
@@ -352,21 +484,46 @@
           items = loaded;
           current = pack;
         }
-        title.textContent = pack.task + " · " + pack.label;
+        title.textContent = pack.label;
+        find("task-link").textContent = pack.task;
+        find("task-link").href = directoryFor(pack)?.dataset.offlineDirectory || libraryPath;
+        find("context").hidden = false;
+        find("contents-link").hidden = !Number.isInteger(state.index);
+        path = destination(pack, state.index);
         if (Number.isInteger(state.index) && items[state.index]) await showPage(state.index);
         else showContents();
       } else {
         current = null;
         items = [];
-        title.textContent = "Hors ligne";
-        renderShelf();
-        shelf.hidden = false;
-        if (refreshPending) refresh();
+        title.textContent = "Mes téléchargements";
+        path = state?.route || libraryPath;
+        if (panel && (!panel.dataset.offlineDirectory || !store?.exists || store.index)) {
+          root.hidden = true;
+          if (panel.dataset.offlineDirectory) showDirectory(panel, path);
+          activePanel = panel;
+          activePanel.hidden = false;
+          heading = panel.querySelector("h1");
+        } else if (store?.index) {
+          renderShelf();
+          shelf.hidden = false;
+          if (refreshPending) refresh();
+        } else if (catalogue || (store?.exists && !store.personal)) {
+          showAccess();
+        } else {
+          root.hidden = true;
+          empty.hidden = false;
+          heading = empty.querySelector("h1");
+          if (store?.personal) empty.querySelector("p").textContent =
+            "Pour réactiver cet appareil, ouvrez vos téléchargements en ligne.";
+        }
       }
       if (generation !== token) return;
-      if (mode === "push") history.pushState({ offline: state }, "");
-      if (mode === "replace") history.replaceState({ offline: state }, "");
-      title.focus({ preventScroll: true });
+      if (catalogue) path = libraryPath;
+      setArea(path === "/" ? "home" : path.startsWith(expressionPath) ? "expression" : "");
+      if (mode === "push") history.pushState({ offline: state }, "", path);
+      if (mode === "replace") history.replaceState({ offline: state }, "", state?.route === location.pathname ? location.href : path);
+      heading.tabIndex = -1;
+      heading.focus({ preventScroll: true });
       if (reading.hidden) window.scrollTo(0, 0);
     } catch (error) {
       if (generation !== token) return;
@@ -382,62 +539,81 @@
     if (index !== undefined) navigate({ id: current.id, index: index }, "replace");
   }
 
-  function lock() {
+  function release() {
     downloading?.abort();
     downloading = null;
     refreshPending = false;
     closePage();
-    store.lock();
+    store?.lock();
     current = null;
     items = [];
     main.removeAttribute("data-offline-unlocked");
     shelf.inert = false;
-    shelf.hidden = theme.hidden = reading.hidden = true;
+    root.hidden = shelf.hidden = theme.hidden = reading.hidden = true;
+    resumeButtons.forEach(button => { button.hidden = true; });
+    directories.forEach(panel => panel.querySelector("[data-offline-themes]").replaceChildren());
     find("tasks").replaceChildren();
     find("contents").replaceChildren();
     find("size").textContent = "";
-    find("counter").textContent = "";
     find("online").removeAttribute("href");
+    find("task-link").textContent = "";
+    find("task-link").removeAttribute("href");
     find("cancel").hidden = find("lock").hidden = true;
-    title.textContent = "Hors ligne";
+    title.textContent = "Mes téléchargements";
     message("");
     access.reset();
-    access.hidden = false;
-    find("intro").hidden = find("repeat").hidden = store.exists;
-    confirmation.disabled = store.exists;
-    confirmation.required = !store.exists;
-    find("reset").hidden = !store.exists || !catalogue;
-    submit.textContent = store.exists ? "Déverrouiller" : "Activer la lecture hors ligne";
   }
 
-  access.addEventListener("submit", async function (event) {
-    event.preventDefault();
+  async function openLibrary() {
+    if (store?.index) {
+      find("lock").hidden = false;
+      main.dataset.offlineUnlocked = account;
+    }
+    await navigate(initialState(), "replace");
+    refresh();
+  }
+
+  async function unlock(personal) {
     if (submit.disabled) return;
-    const code = find("code").value;
-    if (!store.exists && code !== confirmation.value) {
-      message("Les deux codes ne correspondent pas.");
+    if (personal && (!catalogue || !connection.online)) {
+      connection.notify("Connectez-vous à Internet pour autoriser cet appareil.");
       return;
     }
+    let code = find("code").value;
+    const remember = personal || find("remember").checked;
     access.reset();
-    submit.disabled = true;
+    submit.disabled = find("personal").disabled = find("shared").disabled = true;
     const token = generation;
     try {
-      await store.unlock(code);
+      if (personal) {
+        const response = await fetchFile(find("personal").dataset.offlinePersonal, "application/json");
+        const device = await response.json();
+        if (generation !== token || account !== localStorage.getItem(accountKey)) return;
+        if (device.account !== account || !device.input) throw new Error("Le compte a changé. Rouvrez les téléchargements.");
+        code = device.input;
+      }
+      const wrapped = await store.unlock(code, { personal, remember });
       if (generation !== token || localStorage.getItem(accountKey) !== account) {
         store.lock();
         return;
       }
-      access.hidden = true;
-      find("lock").hidden = false;
-      main.dataset.offlineUnlocked = account;
-      const pack = Object.values(store.index.packs).find(entry => entry.paths.includes(location.pathname));
-      await navigate(pack ? { id: pack.id, index: pack.paths.indexOf(location.pathname) } : null, "replace");
-      refresh();
+      if (wrapped) localStorage.setItem(accessKey, wrapped);
+      await openLibrary();
     } catch (error) {
-      report(error);
+      store.lock();
+      if (token === generation) report(error);
     } finally {
-      submit.disabled = false;
+      submit.disabled = find("personal").disabled = find("shared").disabled = false;
     }
+  }
+
+  access.addEventListener("submit", function (event) {
+    event.preventDefault();
+    if (!store.exists && find("code").value !== confirmation.value) {
+      message("Les deux codes ne correspondent pas.");
+      return;
+    }
+    unlock(false);
   });
 
   async function remove(pack, audioOnly = false) {
@@ -445,7 +621,7 @@
     const text = label + " de cet appareil ? Les données en ligne ne changeront pas.";
     const confirmed = window.HeureuxConfirm ?
       await window.HeureuxConfirm({ message: text, label: "Retirer", tone: "danger" }) : window.confirm(text);
-    if (!confirmed || downloading) return;
+    if (!confirmed || downloading || localStorage.getItem(accountKey) !== account) return;
     try {
       if (pack) {
         await store.remove(pack.url);
@@ -455,21 +631,31 @@
         find("audio-option").checked = false;
       } else {
         await store.clear();
-        lock();
+        localStorage.removeItem(accessKey);
+        release();
         forgetReading();
         localStorage.setItem("heureux:offline:cleared:" + account, String(Date.now()));
-        if (!catalogue) {
-          root.hidden = true;
-          main.querySelector("[data-offline-empty]").hidden = false;
-        }
+        await navigate(null, "replace");
         return;
       }
       message("");
       renderShelf();
+      resumeButtons.forEach(button => { button.hidden = !lastPage(); });
     } catch (error) { report(error); }
   }
 
-  find("lock").onclick = lock;
+  find("personal").onclick = () => unlock(true);
+  find("shared").onclick = () => {
+    find("setup").hidden = true;
+    access.hidden = false;
+    find("code").focus();
+  };
+  find("back").onclick = () => navigate(null, "replace");
+  find("lock").onclick = () => {
+    localStorage.removeItem(accessKey);
+    release();
+    navigate(null, "replace");
+  };
   find("clear").onclick = find("reset").onclick = () => remove(null);
   find("remove-audio").onclick = () => remove(null, true);
   find("all").onclick = () => download(available, find("audio-option").checked);
@@ -482,52 +668,84 @@
     catch (error) { this.checked = !this.checked; report(error); }
     finally { this.disabled = false; }
   };
-  find("resume").onclick = () => navigate(lastPage());
+  resumeButtons.forEach(button => { button.onclick = () => navigate(lastPage()); });
   find("home").onclick = () => navigate(null, "replace");
   find("list").onclick = () => navigate({ id: current.id }, "replace");
+  find("get-audio").onclick = () => connection.notify(
+    "Cet audio n’est pas téléchargé. Une connexion Internet est nécessaire pour le récupérer ou le créer avec ElevenLabs."
+  );
+  if (catalogue) find("task-link").onclick = event => {
+    event.preventDefault();
+    navigate(null, "replace");
+  };
   find("deduplicate").onchange = showContents;
   find("prev").onclick = () => turn(-1);
   find("next").onclick = () => turn(1);
-  window.addEventListener("popstate", event => navigate(event.state?.offline, "back"));
-  window.addEventListener("pagehide", () => { if (store) lock(); });
+  if (!catalogue) {
+    document.addEventListener("click", function (event) {
+      const link = event.target.closest("a[href]");
+      if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey ||
+          event.shiftKey || event.altKey || link.origin !== location.origin || connection.online) return;
+      if (link.hasAttribute("data-offline-retry") && navigator.onLine) return;
+      if (link.getAttribute("href").startsWith("#")) return;
+      event.preventDefault();
+      const state = resolve(new URL(link.href));
+      if (state === undefined || link.hasAttribute("data-offline-retry")) {
+        connection.notify("Cet espace nécessite une connexion Internet.");
+      } else {
+        navigate(state);
+      }
+    }, true);
+  }
+  window.addEventListener("popstate", () => navigate(initialState(), "back"));
+  window.addEventListener("pagehide", release);
+  window.addEventListener("pageshow", event => {
+    if (event.persisted) location.reload();
+  });
   window.addEventListener("storage", function (event) {
     if (event.key === null || event.key === accountKey || event.key === "heureux:offline:cleared:" + account) {
-      if (store) lock();
+      release();
       location.reload();
+    } else if (event.key === accessKey && !event.newValue && store) {
+      release();
+      navigate(null, "replace");
     }
   });
   for (const event of ["online", "offline"]) {
     window.addEventListener(event, function () {
-      connected = event === "online";
       if (!store?.index) return;
-      if (!reading.hidden) find("online").hidden = !connected || !items[position].url;
-      if (!shelf.hidden) renderShelf();
-      if (connected) refresh();
+      if (!reading.hidden) updatePageActions();
+      if (connection.online) refresh();
     });
   }
 
   async function start() {
-    if (!catalogue) {
-      const settings = document.getElementById("reader-settings");
-      document.querySelector("[data-offline-settings]").onclick = () => settings.showModal();
-      settings.querySelector("[data-dialog-close]").onclick = () => settings.close();
-    }
-    if (catalogue) localStorage.setItem(accountKey, main.dataset.readerAccount);
     account = localStorage.getItem(accountKey);
-    if (!account) return;
+    if (!account && !catalogue) return openLibrary();
+    if (catalogue && account !== main.dataset.readerAccount) throw new Error("Le compte a changé.");
     if (!window.indexedDB || !window.crypto?.subtle || !crypto.randomUUID ||
         !navigator.serviceWorker || !window.caches) {
       throw new Error("Le stockage hors ligne est indisponible dans ce navigateur.");
     }
+    const token = generation;
     store = await window.HeureuxOfflineStore(account);
-    if (!catalogue && !store.exists) return;
-    if (!catalogue) main.querySelector("[data-offline-empty]").hidden = true;
-    root.hidden = false;
-    lock();
+    const wrapped = localStorage.getItem(accessKey);
+    await store.restore(wrapped);
+    if (generation !== token || account !== localStorage.getItem(accountKey) || wrapped !== localStorage.getItem(accessKey)) {
+      store.lock();
+      return;
+    }
+    await openLibrary();
   }
-  start().catch(function (error) {
-    if (!catalogue) return;
-    root.hidden = false;
-    report(error);
+  document.addEventListener("DOMContentLoaded", function () {
+    start().catch(function (error) {
+      if (!catalogue) {
+        navigate({ route: "/" }, "replace");
+        connection.notify("Les téléchargements sont indisponibles dans ce navigateur.");
+      } else {
+        root.hidden = false;
+        report(error);
+      }
+    });
   });
 })();

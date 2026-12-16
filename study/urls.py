@@ -167,6 +167,7 @@ urlpatterns = [
     # Main areas
     path("", views.dashboard, name="dashboard"),
     path("hors-ligne/", offline.library, name="offline_library"),
+    path("hors-ligne/appareil/", offline.authorize_device, name="offline_device"),
     path(
         "hors-ligne/<expression_part:part_slug>/<slug:task_slug>/<slug:theme_slug>/",
         offline.theme, name="offline_theme",

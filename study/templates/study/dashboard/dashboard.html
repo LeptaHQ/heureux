@@ -1,13 +1,24 @@
-{% extends "base.html" %}
+{% extends base_template|default:"base.html" %}
 {% block title %}Accueil · Heureux{% endblock %}
 
 {% block content %}
 <div class="home-page">
   <header class="home-hero">
     <div class="home-hero__copy">
-      <p class="eyebrow">Bonjour @{{ request.user.username }}</p>
+      {% if request.user.is_authenticated %}<p class="eyebrow">Bonjour @{{ request.user.username }}</p>{% endif %}
       <h1>Que veux&#8209;tu travailler aujourd’hui&nbsp;?</h1>
-      <p>Choisis un espace pour continuer.</p>
+      {% if offline_shell %}
+        <div class="offline-shortcuts">
+          <button class="btn btn--primary" type="button" data-offline-resume hidden>
+            {% include "study/shared/partials/ui_icon.html" with name="book-open" only %} Reprendre
+          </button>
+          <a class="btn" href="{% url 'study:offline_library' %}">
+            {% include "study/shared/partials/ui_icon.html" with name="download" only %} Mes téléchargements
+          </a>
+        </div>
+      {% else %}
+        <p>Choisis un espace pour continuer.</p>
+      {% endif %}
     </div>
     <div class="home-study-scene" aria-hidden="true" data-home-study-scene>
       <svg viewBox="0 0 280 200">

@@ -7,6 +7,8 @@ from django.urls import include, path
 from django.views.decorators.cache import never_cache
 from django.views.generic import TemplateView
 
+from study.views.offline import shell as offline_shell
+
 
 def healthz(request):
     """Process-liveness probe for Render — deliberately never touches the DB.
@@ -67,10 +69,6 @@ urlpatterns = [
         ),
         name="manifest",
     ),
-    path(
-        "offline/",
-        TemplateView.as_view(template_name="offline.html"),
-        name="offline",
-    ),
+    path("offline/", offline_shell, name="offline"),
     path("", include("study.urls")),
 ]

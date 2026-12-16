@@ -56,13 +56,19 @@
   initPreference("readerEdges", ["on", "off"]);
   initPreference("readerResume", ["last", "start"]);
 
-  // Only devices that have opened the offline library keep an account selector.
-  // The shared offline fallback has no account attribute and cannot switch it.
+  // The shared shell has no account attribute. A sign-out or account change
+  // revokes automatic access without erasing the previous account's downloads.
   document.addEventListener("DOMContentLoaded", function () {
     var page = document.querySelector("main[data-reader-account]");
     var key = "heureux:offline:account";
     try {
-      if (page && localStorage.getItem(key) !== null) localStorage.setItem(key, page.dataset.readerAccount);
+      if (!page) return;
+      var previous = localStorage.getItem(key);
+      if (previous === null && !page.querySelector("[data-offline-library]")) return;
+      if (previous !== page.dataset.readerAccount) {
+        localStorage.removeItem("heureux:offline:access");
+        localStorage.setItem(key, page.dataset.readerAccount);
+      }
     } catch (error) { /* Local storage is optional for online study. */ }
   });
 

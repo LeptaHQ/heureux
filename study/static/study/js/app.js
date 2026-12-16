@@ -1960,8 +1960,80 @@
     });
   })();
 
+  /* ---------- Connection status and actions that need the server ---------- */
+  var localShell = document.body.hasAttribute("data-offline-shell");
+  var badge = document.querySelector("[data-offline-badge]");
+  var connectionLabel = document.querySelector("[data-connection-label]");
+  var connectionNotice = document.querySelector("[data-connection-notice]");
+  var noticeTimer;
+  // A failed navigation can return the local shell even on connected Wi-Fi.
+  var connected = !localShell && navigator.onLine;
+
+  function connectionChanged(event) {
+    if (event) connected = event.type === "online";
+    if (badge) badge.hidden = connected;
+    if (connectionLabel) connectionLabel.textContent = connected ? (localShell ? "En ligne" : "Connecté") : "Hors ligne";
+    if (connectionNotice) connectionNotice.classList.add("hidden");
+  }
+
+  function notifyConnection(message) {
+    if (!connectionNotice) return;
+    window.clearTimeout(noticeTimer);
+    connectionNotice.textContent = message || "Une connexion Internet est nécessaire pour cette action.";
+    connectionNotice.classList.remove("hidden");
+    noticeTimer = window.setTimeout(function () { connectionNotice.classList.add("hidden"); }, 4500);
+  }
+
+  window.HeureuxConnection = {
+    get online() { return connected && navigator.onLine; },
+    notify: notifyConnection
+  };
+  connectionChanged();
+  window.addEventListener("online", connectionChanged);
+  window.addEventListener("offline", connectionChanged);
+  window.addEventListener("pageshow", function (event) {
+    if (event.persisted && !localShell) {
+      connected = navigator.onLine;
+      connectionChanged();
+    }
+  });
+
+  document.addEventListener("click", function (event) {
+    var control = event.target.closest("a, button");
+    if (!control) return;
+    var online = window.HeureuxConnection.online;
+    var message;
+    if (control.matches("[data-note-selection], [data-highlight-selection], [data-translate-note-selection], " +
+        "[data-translate-note-only-selection], [data-translation-note], [data-translation-note-only]") &&
+        (!online || localShell || document.querySelector("[data-offline-reading]:not([hidden])"))) {
+      message = "Ouvrez la fiche en ligne pour enregistrer des notes ou des surlignages.";
+    } else if (online) {
+      return;
+    } else if (control.matches("[data-eo3-prepare], [data-timed-download], [data-eo3-series-toggle]:not([aria-pressed=true])")) {
+      message = "Une connexion Internet est nécessaire pour obtenir un nouvel audio.";
+    } else if (control.matches("[data-translation-fallback], [data-translation-deepl]")) {
+      message = "Une connexion Internet est nécessaire pour ouvrir ce traducteur.";
+    } else if (!localShell && control.matches("a[href]") && control.origin === location.origin &&
+               control.pathname !== location.pathname && control.pathname !== "/" &&
+               control.pathname !== badge.pathname && !control.pathname.startsWith("/expression/")) {
+      message = "Cet espace nécessite une connexion Internet.";
+    } else {
+      return;
+    }
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    notifyConnection(message);
+  }, true);
+
+  document.addEventListener("submit", function (event) {
+    if (event.defaultPrevented || window.HeureuxConnection.online) return;
+    if (event.target.method === "dialog" || event.target.matches("[data-offline-access]")) return;
+    event.preventDefault();
+    notifyConnection();
+  });
+
   /* ---------- Service worker (PWA) ---------- */
-  if ("serviceWorker" in navigator) {
+  if (!localShell && "serviceWorker" in navigator) {
     var updateBanner = document.querySelector("[data-pwa-update-banner]");
     var updateButton = document.querySelector("[data-pwa-update]");
     var waitingRegistration = null;

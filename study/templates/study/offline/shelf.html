@@ -1,22 +1,46 @@
-<section class="offline-library" data-offline-library hidden aria-labelledby="offline-title">
+<section class="offline-library" data-offline-library="{% url 'study:offline_library' %}" hidden aria-labelledby="offline-title">
+  <nav class="task-context" aria-label="Fil d’Ariane" data-offline-context hidden>
+    <a href="{% url 'study:expression' %}">Expression</a>
+    <span aria-hidden="true">›</span>
+    <a data-offline-task-link></a>
+    <span data-offline-contents-link>
+      <span aria-hidden="true">›</span>
+      <button type="button" class="linkbtn" data-offline-list>Sommaire</button>
+    </span>
+  </nav>
   <header class="offline-heading">
-    <h1 id="offline-title" tabindex="-1">Hors ligne</h1>
-    <button class="btn" type="button" data-offline-lock hidden>Verrouiller</button>
+    <h1 id="offline-title" tabindex="-1">Mes téléchargements</h1>
+    <button class="icon-button" type="button" aria-label="Télécharger l’audio" title="Télécharger l’audio" data-offline-get-audio hidden>
+      {% include "study/shared/partials/ui_icon.html" with name="headphones" only %}
+    </button>
+    <a class="icon-button" title="Ouvrir en ligne" aria-label="Ouvrir en ligne" data-offline-online hidden>
+      {% include "study/shared/partials/ui_icon.html" with name="external-link" only %}
+    </a>
+    <button class="icon-button" type="button" data-offline-lock aria-label="Verrouiller" title="Verrouiller les téléchargements" hidden>
+      <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg>
+    </button>
   </header>
   <div class="offline-row" data-offline-message hidden>
     <p role="status" aria-live="polite" data-offline-status></p>
     <button class="btn" type="button" data-offline-cancel hidden>Arrêter</button>
   </div>
 
+  <div class="card card--pad offline-access" data-offline-setup hidden>
+    <p>Sur un appareil personnel, toute personne utilisant ce navigateur peut ouvrir vos téléchargements jusqu’à la déconnexion.</p>
+    <button class="btn btn--primary" type="button" data-offline-personal="{% url 'study:offline_device' %}">Ouvrir sans code sur cet appareil</button>
+    <button class="btn" type="button" data-offline-shared>Protéger par un code local</button>
+  </div>
   <form class="card card--pad offline-access" autocomplete="off" data-offline-access hidden>
-    <p data-offline-intro>Les fiches seront chiffrées sur cet appareil et accessibles en lecture seule. Choisissez un code d’au moins 6 caractères, différent de votre PIN de connexion.</p>
-    <label>Code hors ligne
+    <p data-offline-intro>Choisissez un code d’au moins 6 caractères, différent du PIN du compte.</p>
+    <label>Code local des téléchargements
       <input type="password" required minlength="6" maxlength="128" autocomplete="off" data-offline-code>
     </label>
     <label data-offline-repeat>Confirmer le code
       <input type="password" minlength="6" maxlength="128" autocomplete="off">
     </label>
+    <label data-offline-remember-option><input type="checkbox" data-offline-remember> Ouvrir sans code sur cet appareil personnel jusqu’à la déconnexion</label>
     <button class="btn btn--primary" type="submit">Déverrouiller</button>
+    <button class="linkbtn" type="button" data-offline-back>Retour</button>
     <button class="linkbtn" type="button" data-offline-reset hidden>Code oublié · Effacer les téléchargements</button>
   </form>
 
@@ -56,16 +80,12 @@
     <ol class="card offline-contents" data-offline-contents></ol>
   </div>
   <div data-offline-reading hidden>
-    <nav class="offline-row offline-turns" aria-label="Lecture hors ligne">
-      <button class="btn" type="button" data-offline-list>{% include "study/shared/partials/ui_icon.html" with name="book-open" only %} Sommaire</button>
-      <a class="icon-button" title="Ouvrir en ligne" aria-label="Ouvrir en ligne" data-offline-online>
-        {% include "study/shared/partials/ui_icon.html" with name="external-link" only %}
-      </a>
-      <button class="icon-button" type="button" aria-label="Sujet précédent" data-offline-prev>
+    <nav class="prompt-nav prompt-nav--subject" aria-label="Navigation entre les sujets">
+      <button class="prompt-nav__link prompt-nav__link--previous" type="button" aria-label="Sujet précédent" data-offline-prev>
         {% include "study/shared/partials/ui_icon.html" with name="arrow-left" only %}
       </button>
-      <span data-offline-counter aria-live="polite"></span>
-      <button class="icon-button" type="button" aria-label="Sujet suivant" data-offline-next>
+      <span class="prompt-nav__position" data-offline-counter aria-live="polite"></span>
+      <button class="prompt-nav__link prompt-nav__link--next" type="button" aria-label="Sujet suivant" data-offline-next>
         {% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}
       </button>
     </nav>

@@ -1,9 +1,9 @@
 {% load static %}/* Heureux service worker — offline app shell. */
-var CACHE = "heureux-v340";
+var CACHE = "heureux-v341";
 var SHELL = [
   "{% url 'offline' %}",
-  "{% static 'study/css/app.css' %}?v=347",
-  "{% static 'study/js/theme-init.js' %}?v=10",
+  "{% static 'study/css/app.css' %}?v=348",
+  "{% static 'study/js/theme-init.js' %}?v=11",
   "{% static 'study/js/audio/speech.js' %}?v=7",
   "{% static 'study/js/audio/audio-pin.js' %}?v=12",
   "{% static 'study/js/audio/narration.js' %}?v=8",
@@ -11,11 +11,11 @@ var SHELL = [
   "{% static 'study/js/expression/eo/tache_3/eo3-audio.js' %}?v=22",
   "{% static 'study/js/expression/eo/tache_3/eo3-cached-reader.js' %}?v=5",
   "{% static 'study/js/review/flashcards.js' %}?v=7",
-  "{% static 'study/js/app.js' %}?v=85",
+  "{% static 'study/js/app.js' %}?v=86",
   "{% static 'study/js/reader.js' %}?v=3",
-  "{% static 'study/js/offline-store.js' %}?v=1",
-  "{% static 'study/js/offline.js' %}?v=1",
-  "{% static 'study/js/notes/selection-toolbar.js' %}?v=24",
+  "{% static 'study/js/offline-store.js' %}?v=2",
+  "{% static 'study/js/offline.js' %}?v=2",
+  "{% static 'study/js/notes/selection-toolbar.js' %}?v=25",
   "{% static 'study/js/notes/annotations.js' %}?v=46",
   "{% static 'study/js/expression/eo/tache_2/eo2-question-languages.js' %}?v=2",
   "{% static 'study/js/expression/eo/tache_3/eo3-response-languages.js' %}?v=1",
@@ -30,6 +30,7 @@ var SHELL = [
   "/manifest.webmanifest",
   "{% static 'study/icons/icon-192.png' %}?v=2",
   "{% static 'study/icons/icon-512.png' %}?v=2",
+  "{% static 'study/icons/favicon-32.png' %}?v=2",
   "{% static 'study/icons/logo.svg' %}?v=2",
   "{% static 'study/icons/ui-icons.svg' %}?v=13"
 ];
@@ -103,7 +104,7 @@ self.addEventListener("fetch", function (event) {
   if (req.mode === "navigate") {
     event.respondWith(
       fetch(req, { cache: "no-store" }).catch(function () {
-        return caches.match("{% url 'offline' %}");
+        return caches.match("{% url 'offline' %}", { cacheName: CACHE });
       })
     );
   }

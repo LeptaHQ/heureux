@@ -281,18 +281,24 @@ class PWATests(TestCase):
     def test_offline_downloads_are_private_and_only_the_neutral_shell_is_public(self):
         sujet = factories.make_writing_sujet()
         library = reverse("study:offline_library")
+        device = reverse("study:offline_device")
         theme = reverse("study:offline_theme", args=["ee", "tache-1", sujet.category])
-        for url in (library, theme):
+        for url in (library, device, theme):
             self.assertRedirects(self.client.get(url), reverse("study:login") + "?next=" + url)
 
         self.client.force_login(factories.make_user("offline-reader"))
-        for url in (library, theme):
+        for url in (library, device, theme):
             response = self.client.get(url)
             self.assertEqual(response.status_code, 200)
             self.assertIn("private", response["Cache-Control"])
             self.assertIn("no-store", response["Cache-Control"])
             self.assertEqual(self.client.post(url).status_code, 405)
         self.assertContains(self.client.get(library), theme)
+        device_input = self.client.get(device).json()["input"]
+        self.assertNotContains(self.client.get(library), device_input)
+        self.assertNotContains(self.client.get(reverse("offline")), device_input)
+        self.client.force_login(factories.make_user("another-reader"))
+        self.assertNotEqual(self.client.get(device).json()["input"], device_input)
         self.assertNotContains(self.client.get(reverse("offline")), "data-reader-account")
         for url in (library, reverse("offline")):
             self.assertIn("media-src 'self' blob:", self.client.get(url)["Content-Security-Policy"])

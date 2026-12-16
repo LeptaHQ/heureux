@@ -1,4 +1,4 @@
-/* IndexedDB is shared by browser users. Only keep the decryption key in this page. */
+/* IndexedDB is shared by browser users. Never persist a readable library key or code. */
 (function () {
   "use strict";
 
@@ -18,13 +18,19 @@
     });
   }
 
-  async function derive(code, salt) {
+  async function derive(code, salt, forWrapping) {
     const material = await crypto.subtle.importKey(
       "raw", new TextEncoder().encode(code), "PBKDF2", false, ["deriveKey"]
     );
     return crypto.subtle.deriveKey(
       { name: "PBKDF2", salt: salt, iterations: 600000, hash: "SHA-256" },
-      material, { name: "AES-GCM", length: 256 }, false, ["encrypt", "decrypt"]
+      material, { name: "AES-GCM", length: 256 }, forWrapping, ["encrypt", "decrypt"]
+    );
+  }
+
+  function unwrap(bytes, device) {
+    return crypto.subtle.unwrapKey(
+      "raw", bytes, device, "AES-KW", "AES-GCM", false, ["encrypt", "decrypt"]
     );
   }
 
@@ -42,6 +48,11 @@
     let header = await get("index");
     let key = null;
     let index = null;
+
+    async function openIndex(candidate) {
+      const bytes = await crypto.subtle.decrypt(cipher("index", header.iv), candidate, header.bytes);
+      return decode(bytes);
+    }
 
     async function seal(id, bytes) {
       const iv = crypto.getRandomValues(new Uint8Array(12));
@@ -67,11 +78,11 @@
       });
     }
 
-    async function commit(next, { file, signal, salt = header.salt } = {}) {
+    async function commit(next, { file, signal, salt = header.salt, personal = header?.personal, device = header?.device } = {}) {
       const previous = header;
       const session = key;
       const encrypted = await seal("index", encode(next));
-      const updated = { ...encrypted, revision: crypto.randomUUID(), salt: salt };
+      const updated = { ...encrypted, revision: crypto.randomUUID(), salt, personal, device };
       const keep = new Set(["index"]);
       Object.values(next.packs).forEach(pack => keep.add(pack.id));
       Object.values(next.media).forEach(track => keep.add(track.id));
@@ -100,25 +111,48 @@
 
     return {
       get exists() { return Boolean(header); },
+      get personal() { return Boolean(header?.personal); },
       get index() { return index; },
 
-      async unlock(code) {
+      async restore(access) {
+        if (!header?.device || !access) return false;
+        try {
+          const candidate = await unwrap(new Uint8Array(JSON.parse(access)), header.device);
+          index = await openIndex(candidate);
+          key = candidate;
+          return true;
+        } catch (error) {
+          return false;
+        }
+      },
+      async unlock(code, { personal = false, remember = false } = {}) {
         const latest = await get("index");
-        if (Boolean(latest) !== Boolean(header)) throw new Error("La bibliothèque a changé. Rechargez la page.");
+        if (Boolean(latest) !== Boolean(header) || (latest && Boolean(latest.personal) !== personal)) {
+          throw new Error("La bibliothèque a changé. Rechargez la page.");
+        }
         header = latest;
         const salt = header ? header.salt : crypto.getRandomValues(new Uint8Array(16));
-        key = await derive(code, salt);
+        const candidate = await derive(code, salt, remember);
+        let next = { packs: {}, media: {}, sync: false };
         if (header) {
           try {
-            const bytes = await crypto.subtle.decrypt(cipher("index", header.iv), key, header.bytes);
-            index = decode(bytes);
+            next = await openIndex(candidate);
           } catch (error) {
-            key = null;
-            throw new Error("Code hors ligne incorrect ou bibliothèque illisible.");
+            throw new Error(personal ? "Téléchargements illisibles sur cet appareil." : "Code local incorrect ou bibliothèque illisible.");
           }
-        } else {
-          await commit({ packs: {}, media: {}, sync: false }, { salt: salt });
         }
+        if (remember) {
+          // The non-exportable wrapping key stays with the encrypted index.
+          // Only the wrapped bytes survive navigation; sign-out removes them synchronously.
+          const device = await crypto.subtle.generateKey({ name: "AES-KW", length: 256 }, false, ["wrapKey", "unwrapKey"]);
+          const wrapped = await crypto.subtle.wrapKey("raw", candidate, device, "AES-KW");
+          key = await unwrap(wrapped, device);
+          await commit(next, { salt, personal, device });
+          return JSON.stringify(Array.from(new Uint8Array(wrapped)));
+        }
+        key = candidate;
+        if (header) index = next;
+        else await commit(next, { salt });
       },
       lock() {
         key = null;

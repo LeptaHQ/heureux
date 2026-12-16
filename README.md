@@ -759,8 +759,8 @@ controls. Subject progress and any hints follow the response. The page follows
 the device’s actual viewport; Heureux does not request or simulate rotation.
 
 In either E Ink theme, open **Aa · Réglages de lecture** in the account menu
-to adjust text size and line spacing. Offline, **Aa** also lets you switch
-appearance and layout. Timed EE2 and EO3 recordings can
+to adjust text size and line spacing. The same appearance, layout and reading
+controls work offline. Timed EE2 and EO3 recordings can
 highlight a word or a whole sentence at a time, using the existing recording.
 On subject and lesson pages, tap the right or left edge to move one screen
 forward or back, or use Page Down and Page Up. Scrolling and pen selection
@@ -770,27 +770,38 @@ part of study progress. Edge taps and resume can each be turned off.
 
 ## Offline reading
 
-While signed in, open **Hors ligne** in the account menu. Choose a local code
-different from the account PIN, then download a theme, a task or all six
-expression tasks. Downloads include the current responses and any available
-Pistes, translations and theme vocabulary. **Inclure les audios disponibles**
-adds existing EE2 and EO3 recordings without generating or paying for new audio.
-Wait for **Téléchargement terminé** before disconnecting. If an update stops,
-each unfinished theme keeps its previous copy.
+While online, open **Hors ligne** in the account menu. On a personal device,
+choose **Ouvrir sans code sur cet appareil** once. Anyone using that browser
+can then read the downloads until you lock them, sign out or switch accounts.
+On a shared device, choose **Protéger par un code local** and use a code
+different from your account PIN. If you already have a local code, you can
+enter it once and tick **Ouvrir sans code** to keep your existing downloads.
 
-Reopen Heureux in the same browser or installed app and unlock with the local
-code. **Reprendre** returns to the last page. Downloads are read-only: editing,
-notes, study progress, evaluation, live conversation and new recordings still
-require a connection. **Gérer le stockage** can refresh downloads manually or
-on unlock and reconnection, remove audio, or erase the local library.
+Download a theme, a task or all six expression tasks. Each copy includes the
+current responses and any available Pistes, translations and theme vocabulary.
+**Inclure les audios disponibles** adds existing EE2 and EO3 recordings without
+generating new audio or spending credits. Wait for **Téléchargement terminé**
+before disconnecting. An interrupted update keeps the previous copy of each
+unfinished theme.
 
-The service worker caches only public shell assets and the neutral fallback.
-Each account’s index, pages and audio are encrypted in IndexedDB with AES-GCM
-using a key derived locally from the code (PBKDF2). The code is not sent to
-the server. Signing out locks access until the same account signs back in.
-If the code is lost, reset the library online and download again. Clearing
-browser data or storage eviction can also remove local copies without affecting
-the account.
+Open Heureux as usual in the same browser or installed app. Follow
+**Expression** to a downloaded theme, open a saved subject link or choose
+**Reprendre** on the home page. No account sign-in is needed offline. Saved
+audio plays locally. Editing, saving notes or highlights, updating progress,
+simulations and getting new ElevenLabs audio need a connection. **Gérer le
+stockage** lets you refresh downloads manually or automatically, remove audio
+or erase local copies without changing the account.
+
+The service worker caches only the public app shell and static assets. Each
+account’s index, pages and audio are encrypted separately in IndexedDB. The
+browser derives the library key from the local code (never sent to the server)
+or an account-specific value obtained during online activation. For automatic
+access, a non-exportable device key wraps the library key. Locking, signing
+out or switching accounts removes the wrapped key, not the downloads. To
+restore access, reopen **Hors ligne** with the same account online and enable
+the device again, or enter your local code. If you forget that code, reset
+the library online and download again. Clearing browser data or storage
+eviction can also remove local copies.
 
 ## Notes and highlights
 

@@ -762,6 +762,7 @@
   }
 
   function remoteTranslate(text) {
+    if (!window.HeureuxConnection.online) return Promise.reject(new Error("offline"));
     var endpoint = panel.dataset.translationEndpoint;
     if (!endpoint) return Promise.reject(new Error("no endpoint"));
     var body = new FormData();
@@ -995,6 +996,25 @@
       showFallback("Select a shorter passage to translate here (maximum 2,000 characters).");
       return;
     }
+    if (!window.HeureuxConnection.online) {
+      // Don't ask the browser to download a missing language model.
+      var offlineFallback = function () {
+        if (currentRequest !== requestNumber) return;
+        localTranslationRequest = null;
+        setStatus("Translation needs an internet connection or an installed French–English model.", false);
+      };
+      if (translatorPromise) {
+        translateOnDevice(text, currentRequest, offlineFallback);
+      } else if (window.Translator && typeof window.Translator.availability === "function") {
+        window.Translator.availability(translatorOptions).then(function (state) {
+          if (state === "available") translateOnDevice(text, currentRequest, offlineFallback);
+          else offlineFallback();
+        }).catch(offlineFallback);
+      } else {
+        offlineFallback();
+      }
+      return;
+    }
     if (serverFirst) {
       translateWithDeepl(text, currentRequest);
       return;
@@ -1143,6 +1163,15 @@
     if (event.key === "Escape" && !panel.classList.contains("hidden")) {
       closePanel();
     }
+  });
+  document.addEventListener("heureux:reading-page", function (event) {
+    if (event.detail) return;
+    closePanel(false);
+    hideAction();
+    selectedText = sourceElement.textContent = resultElement.textContent = "";
+    selectedRect = selectedRange = null;
+    fallbackLink.removeAttribute("href");
+    if (deeplLink) deeplLink.removeAttribute("href");
   });
   window.addEventListener("pagehide", function () {
     closePanel(false);

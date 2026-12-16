@@ -1,12 +1,14 @@
 {% extends "base.html" %}
 {% load static %}
-{% block title %}Hors ligne · Heureux{% endblock %}
+{% block title %}Mes téléchargements · Heureux{% endblock %}
 {% block content %}
-  {{ offline_catalogue|json_script:"offline-catalogue" }}
+  {% if not offline_shell %}
+    {{ offline_catalogue|json_script:"offline-catalogue" }}
+  {% endif %}
   {% include "study/offline/shelf.html" %}
   <noscript>Activez JavaScript pour télécharger des sujets.</noscript>
 {% endblock %}
 {% block scripts %}
-  <script src="{% static 'study/js/offline-store.js' %}?v=1"></script>
-  <script src="{% static 'study/js/offline.js' %}?v=1"></script>
+  <script src="{% static 'study/js/offline-store.js' %}?v=2"></script>
+  <script src="{% static 'study/js/offline.js' %}?v=2"></script>
 {% endblock %}

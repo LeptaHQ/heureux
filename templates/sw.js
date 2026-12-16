@@ -1,8 +1,8 @@
 {% load static %}/* Heureux service worker — offline app shell. */
-var CACHE = "heureux-v341";
+var CACHE = "heureux-v342";
 var SHELL = [
   "{% url 'offline' %}",
-  "{% static 'study/css/app.css' %}?v=348",
+  "{% static 'study/css/app.css' %}?v=349",
   "{% static 'study/js/theme-init.js' %}?v=11",
   "{% static 'study/js/audio/speech.js' %}?v=7",
   "{% static 'study/js/audio/audio-pin.js' %}?v=12",
@@ -32,7 +32,7 @@ var SHELL = [
   "{% static 'study/icons/icon-512.png' %}?v=2",
   "{% static 'study/icons/favicon-32.png' %}?v=2",
   "{% static 'study/icons/logo.svg' %}?v=2",
-  "{% static 'study/icons/ui-icons.svg' %}?v=13"
+  "{% static 'study/icons/ui-icons.svg' %}?v=14"
 ];
 
 self.addEventListener("install", function (event) {

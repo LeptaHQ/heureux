@@ -1293,55 +1293,36 @@ h2 { font-size: 1.3rem; letter-spacing: -0.01em; }
 
 .display-controls, .reader-settings { -webkit-tap-highlight-color: transparent; }
 .display-controls {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.8rem 1.25rem;
-  padding: 0.75rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  padding: 1rem 0.75rem;
   border-radius: var(--radius);
   background: var(--bg-soft);
 }
 .display-controls .nav__preference {
   display: flex;
-  gap: 0.5rem;
+  justify-content: center;
+  gap: clamp(0.75rem, 8%, 2rem);
   padding: 0;
 }
-.display-controls .icon-button {
+.display-controls .nav__preference button {
   width: 44px;
   height: 44px;
   padding: 0;
+  background: var(--surface);
 }
 .display-controls button:is(:hover, :focus-visible) {
   border-color: var(--primary);
 }
-.display-controls__themes button[aria-pressed="true"] {
+.display-controls button[aria-pressed="true"] {
   box-shadow: 0 0 0 2px var(--bg-soft), 0 0 0 4px var(--primary);
 }
 .display-controls .icon-button:focus-visible {
   outline: 2px dashed var(--text);
   outline-offset: 5px;
 }
-.display-controls__themes .display-controls__swatch {
-  --icon-color: #000;
-  width: 100%;
-  height: 100%;
-  padding: 10px;
-  border-radius: 50%;
-  background: #fff;
-}
-[data-theme-option="light"] .display-controls__swatch {
-  --icon-color: #955e00;
-  background: #fff3d4;
-}
-[data-theme-option="dark"] .display-controls__swatch {
-  --icon-color: #dce8ff;
-  background: #101e36;
-}
-[data-theme-option="reader-dark"] .display-controls__swatch {
-  --icon-color: #fff;
-  background: #000;
-}
-.display-controls__layouts .ui-icon {
+.display-controls .icon-button .ui-icon {
   width: 1.375rem;
   height: 1.375rem;
 }
@@ -19053,7 +19034,6 @@ html[data-theme|="reader"] *::after {
   filter: grayscale(1) contrast(1.5);
 }
 [data-theme="reader-dark"] .panel-action__brand-logo { filter: grayscale(1) contrast(1.5) invert(1); }
-[data-theme|="reader"] .display-controls__swatch { filter: grayscale(1); }
 [data-theme|="reader"] .nav__primary-link[data-nav-tone] { --nav-icon-color: currentColor; }
 [data-theme|="reader"] .nav__menu a.is-active,
 [data-theme|="reader"] :is(.markdown-prose, .annotation-markdown, .auth-panel) p a:not(.btn) {

@@ -6088,6 +6088,29 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         profile.locator("summary").click()
         expect(stats).to_have_attribute("aria-current", "page")
 
+    def test_display_controls_center_two_rows_and_only_fill_selected_options(self):
+        self.page.set_viewport_size({"width": 1024, "height": 768})
+        self.page.locator("[data-nav-more] summary").click()
+        controls = self.page.locator(".display-controls")
+        appearance, layout = controls.get_by_role("group").evaluate_all("""rows => rows.map(row => {
+            const first = row.firstElementChild.getBoundingClientRect();
+            const last = row.lastElementChild.getBoundingClientRect();
+            return {top: first.top, bottom: last.bottom, center: (first.left + last.right) / 2};
+        })""")
+        self.assertGreaterEqual(layout["top"] - appearance["bottom"], 12)
+        self.assertAlmostEqual(appearance["center"], layout["center"], delta=1)
+
+        def fills(pressed):
+            return set(controls.get_by_role("button", pressed=pressed).evaluate_all("""buttons => buttons.map(button => {
+                const icon = getComputedStyle(button.querySelector("svg")).backgroundColor;
+                return icon === "rgba(0, 0, 0, 0)" ? getComputedStyle(button).backgroundColor : icon;
+            })"""))
+
+        active, inactive = fills(True), fills(False)
+        self.assertEqual(len(active), 1)
+        self.assertEqual(len(inactive), 1)
+        self.assertNotEqual(active, inactive)
+
     def test_account_appearance_follows_the_browser_across_pages_and_tabs(self):
         self.page.set_viewport_size({"width": 320, "height": 568})
         self.page.get_by_role("button", name="Ouvrir le menu").click()
@@ -6101,9 +6124,10 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(self.page.locator("html")).to_have_attribute("data-theme", "dark")
         choices.get_by_role("button", name="Liseuse", exact=True).click()
         expect(selected).to_have_accessible_name("Liseuse")
+        expect(selected.locator('[data-icon="book-open"]')).to_be_visible()
         choices.get_by_role("button", name="Liseuse sombre").tap()
         expect(selected).to_have_accessible_name("Liseuse sombre")
-        expect(selected.locator('[data-icon="book-open"]')).to_be_visible()
+        expect(selected.locator('[data-icon="book-moon"]')).to_be_visible()
         expect(selected).not_to_have_css("box-shadow", "none")
         expect(self.page.get_by_role("button", name="Réglages de lecture")).to_be_visible()
         self.assertTrue(self.page.locator(".display-controls [aria-pressed]").evaluate_all("""buttons =>

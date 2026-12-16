@@ -14,7 +14,7 @@ from django.urls import reverse
 from django.utils import timezone
 from django.views.decorators.http import require_GET, require_POST
 
-from study.catalogue import loader as content_module
+from study.catalogue.loader import QUESTION_BANK_TASK
 from study.review import queue as queue_module
 from study.review.presentation import (
     card_payload,
@@ -145,12 +145,6 @@ def _batch_index_url(scope: dict) -> str | None:
             if scope.get("task"):
                 theme_query = theme_query.filter(task__slug=scope["task"])
             theme = get_object_or_404(theme_query)
-            task_key = (theme.task.part.slug, theme.task.slug)
-            if task_key == content_module.QUESTION_BANK_TASK:
-                return reverse(
-                    "study:tache_two_theme_vocabulary_detail",
-                    args=[theme.slug.removeprefix("tache-2-")],
-                )
             return reverse(
                 "study:task_vocabulary_theme",
                 args=[
@@ -159,17 +153,12 @@ def _batch_index_url(scope: dict) -> str | None:
                     theme.slug,
                 ],
             )
-        if (
-            scope.get("part"),
-            scope.get("task"),
-        ) == content_module.QUESTION_BANK_TASK:
-            return reverse("study:tache_two_theme_vocabulary")
         if scope.get("part") and scope.get("task"):
             return reverse(
                 "study:task_phrases",
                 args=[scope["part"], scope["task"]],
             )
-        return reverse("study:tache_two_theme_vocabulary")
+        return None
     if scope.get("response"):
         response = get_object_or_404(Response, pk=scope["response"])
         return response_detail_url(response)
@@ -194,6 +183,11 @@ def _batch_index_url(scope: dict) -> str | None:
             task__isnull=False,
         )
         if scope.get("kind") == "vocab":
+            if (theme.task.part.slug, theme.task.slug) == QUESTION_BANK_TASK:
+                return reverse(
+                    "study:task_browse", args=QUESTION_BANK_TASK,
+                    fragment="theme-" + theme.slug.removeprefix("tache-2-"),
+                )
             return reverse(
                 "study:task_vocabulary_theme",
                 args=[
@@ -232,7 +226,7 @@ def _resolved_review_scope(
     saved = session.scope
     if isinstance(saved, dict) and (saved or session.current_card_id):
         current = {key: value for key, value in saved.items() if key not in {"model", "personal"}}
-        if is_written_review_scope(current):
+        if is_written_review_scope(current) or is_retired_vocabulary_scope(current):
             return {"kind": "spine"}, True
         return current, current != saved
     return {"kind": "spine"}, True
@@ -340,11 +334,7 @@ def review(
         scope.get("kind") == "vocab" and scope.get("theme")
     ):
         collection_return_url = _batch_index_url(scope)
-        collection_return_label = (
-            "Retour au vocabulaire par thème"
-            if scope.get("kind") == "theme_vocab"
-            else "Retour au vocabulaire"
-        )
+        collection_return_label = "Retour au thème" if scope.get("theme") else "Retour au vocabulaire"
     if scope.get("batch"):
         try:
             current_batch = int(scope["batch"])
@@ -358,7 +348,7 @@ def review(
             ),
             None,
         )
-        batch_index_url = _batch_index_url(scope)
+        batch_index_url = collection_return_url or _batch_index_url(scope)
         if (
             scope.get("kind") == "vocab"
             and scope.get("response")
@@ -851,7 +841,7 @@ def revisit_list(request, part_slug=None, task_slug=None):
     )
     scope = _task_scope(task) if task else ({"part": part.slug} if part else {})
     content = (request.GET.get("content") or "").strip()
-    if content in {"spine", "vocabulary"}:
+    if content in {"spine", "vocabulary", "theme_vocabulary"}:
         scope["content"] = content
     if is_retired_vocabulary_scope(scope):
         raise Http404
@@ -942,6 +932,7 @@ def revisit_list(request, part_slug=None, task_slug=None):
                 if prompt.is_active and prompt.theme.is_active
                 and not is_retired_vocabulary_task(
                     prompt.theme.task.part.slug, prompt.theme.task.slug,
+                    theme_only=phrase.tier == PhraseTier.THEME,
                 )
             ]
             source_prompt = next(
@@ -972,7 +963,9 @@ def revisit_list(request, part_slug=None, task_slug=None):
                 )
             elif phrase.vocabulary_theme_id:
                 theme = phrase.vocabulary_theme
-                if is_retired_vocabulary_task(theme.task.part.slug, theme.task.slug):
+                if is_retired_vocabulary_task(
+                    theme.task.part.slug, theme.task.slug, theme_only=phrase.tier == PhraseTier.THEME,
+                ):
                     item_url = (
                         prompt_detail_url(source_prompt) if source_prompt
                         else reverse("study:expression")

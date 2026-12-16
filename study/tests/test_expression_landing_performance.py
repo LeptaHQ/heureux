@@ -17,15 +17,12 @@ from study.accounts.services import provision_user_study_data
 from study.catalogue import registry as catalogue
 from study.expression.overview import writing_occurrence_progress
 from study.models import (
-    Annotation, AnnotationKind, Card, CardState, CardType,
-    PersonalWritingResponse, PhraseTier, Prompt, Response, Task,
+    Annotation, AnnotationKind, Card, CardType,
+    PersonalWritingResponse, Prompt, Response, Task,
     WritingResponseOverride, WritingSujet, WritingSujetCompletion,
 )
 from study.expression.eo.history import annotation_owners
 from study.review.progress import progress_summary, subject_progress_by_response, writing_sujet_progress_by_id
-from study.views.helpers import (
-    _review_batches, _theme_vocabulary_batch_summary, summarize_review_batches,
-)
 
 from . import factories
 
@@ -341,37 +338,3 @@ class ExpressionStatisticsProjectionTests(TestCase):
         self.assertEqual(subject_progress_by_response(
             self.user, [oral.pk], summary_only=True,
         )[oral.pk].status, "active")
-
-    def test_projected_lot_counts_preserve_stable_suspended_boundaries_and_freshness(self):
-        scope = {"part": "eo", "task": "tache-2", "kind": "theme_vocab"}
-        cards = []
-        now = timezone.now()
-        for index in range(81):
-            lot = index // 15
-            phrase = factories.make_phrase(
-                tier=PhraseTier.THEME, vocabulary_theme=self.theme,
-                lot_order=index // 3,
-            )
-            card = factories.make_phrase_card(
-                user=self.user, phrase=phrase,
-                suspended=lot == 0 or (lot == 4 and index % 15 != 0),
-                state=CardState.REVIEW if lot in (1, 4, 5) else CardState.NEW,
-                started_at=now if index == 30 else None,
-            )
-            cards.append(card)
-            if index < 3:
-                factories.make_phrase_card(user=self.other, phrase=phrase, state=CardState.REVIEW)
-
-        def assert_equal():
-            batches = _review_batches(scope, self.user)
-            with self.assertNumQueries(1):
-                count, summary = _theme_vocabulary_batch_summary(scope, self.user)
-            self.assertEqual(count, len(batches))
-            self.assertEqual(summary, summarize_review_batches(batches))
-            return count, summary
-
-        self.assertEqual(assert_equal(), (6, progress_summary(total=5, started=4, completed=3)))
-        Card.objects.filter(pk__in=[card.pk for card in cards[:15]]).update(suspended=False)
-        self.assertEqual(assert_equal(), (6, progress_summary(total=6, started=4, completed=3)))
-        Card.objects.filter(user=self.user).delete()
-        self.assertEqual(assert_equal(), (0, progress_summary(total=0, started=0, completed=0)))

@@ -284,13 +284,12 @@ also retains older guided attempts, which have no transcript or audio.
 Expiring a voice transcript keeps the practice count; explicitly deleting it removes
 that occurrence. A progress reset clears attempts and checkmarks but keeps retry bookmarks.
 The EO2 task overview is also metadata-only navigation, retaining its practice
-prompt and links to subjects and vocabulary without summary statistics.
+prompt and a link to **Sujets** without summary statistics.
 Content-bearing subject, vocabulary and question pages retain their learning
 controls and data. Personal statistics remain private, uncached and recalculated
 on each request where displayed. Oral annotation owners reuse request-local
-identities; writing-model availability is projected without loading model JSON. Lot summaries
-aggregate stable phrase units in SQL rather than transferring every card; suspended
-units keep their original lot positions. No private progress is globally cached.
+identities; writing-model availability is projected without loading model JSON.
+No private progress is globally cached.
 
 Exercise lean, JavaScript-free navigation against a disposable PostgreSQL instance:
 
@@ -779,7 +778,7 @@ different from your account PIN. If you already have a local code, you can
 enter it once and tick **Ouvrir sans code** to keep your existing downloads.
 
 Download a theme, a task or all six expression tasks. Each copy includes the
-current responses and any available Pistes, translations and theme vocabulary.
+current responses and any available Pistes, translations and writing formulation vocabulary.
 **Inclure les audios disponibles** adds existing EE2 and EO3 recordings without
 generating new audio or spending credits. Wait for **Téléchargement terminé**
 before disconnecting. An interrupted update keeps the previous copy of each
@@ -1171,10 +1170,9 @@ candidate's objective: an animal-protection association is volunteering, watchin
 a friend's apartment is practical help, and choosing outings for visitors belongs
 to **Sorties, visites & bonnes adresses**. Equivalent consignes always move together. Existing
 memory numbers remain stable; the care and volunteering collections are Mémoires
-12 and 13. Each theme retains 52 reusable questions and 45 vocabulary entries.
-Moved questions retain their original identity through `legacy_memory_number`,
-and moved vocabulary retains its phrase ID, preserving learned state. Exact
-pre-split study collections are kept in `question_bank_history/`.
+12 and 13. Each theme retains 52 reusable questions. Moved questions retain
+their original identity through `legacy_memory_number`. Exact pre-split
+question banks are kept in `question_bank_history/`.
 
 The former **Voyages & vacances** theme is likewise split by objective:
 **Voyages & circuits** (Mémoire 7) covers whole trips, preparation and travel
@@ -1187,16 +1185,13 @@ Travel-blog creation belongs to **Culture, lectures & médias**, and Canadian
 weekend leisure habits belong to **Loisirs, clubs & jeux**; discovering the
 city with friends belongs to **Sorties, visites & bonnes adresses**.
 All equivalent publications move together without changing their consignes,
-dialogues or Pistes. The original 52 Mémoire 7 questions and 45 travel vocabulary
-entries remain available with their exact learning identities; the three
-collections each contain 52 questions and 45 vocabulary entries. Exact pre-split
-snapshots are stored in `question_bank_history/travel.json` and
-`question_bank_history/travel_vocabulary.json`.
+dialogues or Pistes. The original 52 Mémoire 7 questions keep their learning
+identities. Each of the three collections contains 52 questions. The pre-split
+snapshot is stored in `question_bank_history/travel.json`.
 
 The earlier joint culture reorganization retains **Culture, lectures & médias**
 (Mémoire 16), including film/book discussions, libraries and article preparation.
-Its exact source snapshots remain in `question_bank_history/culture.json` and
-`question_bank_history/culture_vocabulary.json`.
+Its exact source snapshot remains in `question_bank_history/culture.json`.
 
 The remaining two broad collections are now separated into **Sorties, visites &
 bonnes adresses** (Mémoire 9), **Cours & ateliers** (Mémoire 10), **Cinéma,
@@ -1210,14 +1205,11 @@ belongs with leisure activities rather than venue-based outings.
 All 61 affected publications move with their equivalents, retaining their 30
 semantic identities, reviewed dialogues and Pistes. Existing slugs and Mémoires
 9 and 10 stay stable; 17 and 18 are appended without renumbering other collections.
-Every one of the previous 104 questions and 90 vocabulary dictionaries survives
-unchanged, including its original learning identity across multiple moves.
-The four collections each contain 52 questions and 45 vocabulary entries.
-Their exact previous layouts are archived in `question_bank_history/leisure.json`
-and `question_bank_history/leisure_vocabulary.json`; whole-section annotation
-offsets are not projected onto reorganized text. The corpus now has 18 themes,
-936 reusable questions, 810 vocabulary entries and 54 vocabulary lots; its
-348 source publications and 164 semantic responses are unchanged.
+All 104 previous questions retain their wording and original learning identities
+across multiple moves. The four collections each contain 52 questions. Previous
+layouts are archived in `question_bank_history/leisure.json`; whole-section
+annotation offsets are not projected onto reorganized text. The corpus now has
+18 themes, 936 reusable questions, 348 publications and 164 semantic responses.
 
 **Travail & emploi** and **Logement & déménagement** remain single themes.
 Retirement and promotion parties belong to **Fêtes & célébrations**; furniture
@@ -1226,11 +1218,11 @@ move belong to **Services du quotidien & entraide**. Renting out one's own home
 for income remains a housing question, and working in an association remains
 employment unless volunteering is specified. These boundary corrections move
 all equivalents and their source-question memory links, without changing
-dialogues, learning identities, reusable question banks or vocabulary collections.
+dialogues, learning identities or reusable question banks.
 
 The EO2 sidebar retains completion, personalisation and individual practice controls;
-practice statistics and vocabulary are no longer displayed there. Vocabulary and
-its saved practice data remain available in their existing dedicated views.
+practice statistics and vocabulary are no longer displayed there. Subject-specific
+vocabulary retains its own cards and learning history.
 
 EO task 3 provides a collapsed English **Comprendre la consigne** explanation on
 the subject and practice front,

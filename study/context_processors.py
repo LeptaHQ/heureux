@@ -49,8 +49,6 @@ EXPRESSION_ROUTES = {
     "task_browse",
     "task_memories",
     "task_memory_detail",
-    "tache_two_theme_vocabulary",
-    "tache_two_theme_vocabulary_detail",
     "task_subject_batch",
     "task_subject_detail",
     "theme_detail",
@@ -89,7 +87,6 @@ STATS_ROUTES = {"stats", "part_stats", "task_stats"}
 VOCABULARY_COLLECTION_ROUTES = {
     "vocabulary", "vocabulary_category", "part_vocabulary",
     "task_phrases", "task_vocabulary_theme", "task_vocabulary_category",
-    "tache_two_theme_vocabulary", "tache_two_theme_vocabulary_detail",
     "comprehension_vocabulary", "comprehension_test_vocabulary",
     "comprehension_oral_vocabulary", "comprehension_oral_test_vocabulary",
 }
@@ -116,12 +113,6 @@ def _explicit_task(request):
     task_slug = kwargs.get("task_slug")
     if match and match.url_name in {"eo_tache_two_live", "eo_tache_three_live"}:
         part_slug = "eo"
-    if match and match.url_name in {
-        "tache_two_theme_vocabulary",
-        "tache_two_theme_vocabulary_detail",
-    }:
-        part_slug = "eo"
-        task_slug = "tache-2"
 
     data = (
         {}

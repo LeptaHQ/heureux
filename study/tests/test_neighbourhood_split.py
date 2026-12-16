@@ -13,8 +13,8 @@ from study.review import scheduling as srs
 from study.accounts.services import provision_user_study_data
 from study.models import (
     Annotation, AnnotationKind, Card, CardType, MemoryQuestionProgress,
-    PersonalQuestionResponse, PersonalResponse, Phrase, Prompt, Rating, Response,
-    ReviewLog, Theme, ThemeVocabularyProgress,
+    PersonalQuestionResponse, PersonalResponse, Prompt, Rating, Response,
+    ReviewLog, Theme,
 )
 from study.tests import factories
 from study.tests.housing_work_fixtures import RECLASSIFIED_GROUPS
@@ -112,19 +112,6 @@ class NeighbourhoodSplitCorpusTests(SimpleTestCase):
                     digest = hashlib.sha256(text.casefold().encode()).hexdigest()
                     self.assertEqual(by_text[text], f"memory:3:question:{digest}")
 
-    def test_original_vocabulary_entries_are_reassigned_without_changing_ids_or_wording(self):
-        original = json.loads((
-            content.QUESTION_BANK_DIR / "question_bank_history/neighbourhood_vocabulary.json"
-        ).read_text())
-        by_id = {
-            entry["id"]: entry
-            for path in content.TACHE_TWO_THEME_VOCABULARY_DIR.glob("*.json")
-            for entry in json.loads(path.read_text())["entries"]
-        }
-        self.assertEqual(len(by_id), 810)
-        for entry in original["entries"]:
-            self.assertEqual(by_id[entry["id"]], entry)
-
     def test_legacy_memory_number_requires_a_positive_integer(self):
         original = json.loads(content.QUESTION_BANK_PATH.read_text())
         for value in (0, -1, True, "3", None):
@@ -196,10 +183,7 @@ class NeighbourhoodSplitPreservationTests(TestCase):
             user=user, task=legacy_theme.task, question_key=learned_key,
             body="My private response to this learned question.",
         )
-        vocabulary = ThemeVocabularyProgress.objects.create(
-            user=user, phrase=Phrase.objects.get(phrase_id="quamc07"),
-        )
-        records = [card, personal, mark, memory, private_question, vocabulary]
+        records = [card, personal, mark, memory, private_question]
         before = [type(row).objects.filter(pk=row.pk).values().get() for row in records]
         reviews = list(ReviewLog.objects.filter(card=card).values())
 

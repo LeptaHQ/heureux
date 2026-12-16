@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import copy
 import json
+import re
 import tempfile
 from datetime import timedelta
 from importlib import import_module
@@ -25,10 +26,6 @@ from study.catalogue.loader import (
     EO_TACHE_THREE_THEME_VOCABULARY_PER_KIND,
     EO_TACHE_THREE_THEME_VOCABULARY_PER_THEME,
     TACHE_TWO_SUBJECT_THEMES_PATH,
-    TACHE_TWO_THEME_VOCABULARY_CATEGORIES,
-    TACHE_TWO_THEME_VOCABULARY_DIR,
-    TACHE_TWO_THEME_VOCABULARY_PER_KIND,
-    TACHE_TWO_THEME_VOCABULARY_PER_THEME,
     TACHE_TWO_VOCABULARY_DIR,
     load_question_bank,
     load_question_banks,
@@ -42,7 +39,6 @@ from study.catalogue.loader import (
     parse_tache_two_responses,
     parse_tache_two_storage_responses,
     parse_tache_two_subject_vocabulary,
-    parse_tache_two_theme_vocabulary,
     tache_two_response_key_by_subject_key,
     tache_two_phrase_id_merges,
     tache_two_subject_content_key,
@@ -64,6 +60,7 @@ from study.models import (
     PhraseTier,
     Prompt,
     Response,
+    ReviewSession,
     Task,
     ThemeVocabularyProgress,
 )
@@ -79,8 +76,6 @@ equivalent_annotation_migration = import_module(
 )
 
 from . import factories
-from .vocabulary_assertions import assert_vocabulary_lot_tables
-from .test_views import FLASHCARD_DECK_HOOKS
 
 
 FINAL_EXACT_RESPONSE_REUSE = (
@@ -1334,116 +1329,6 @@ class QuestionBankContentTests(TestCase):
         )
         self.assertFalse(comprehension_orders & set(vocabulary_orders))
 
-    def test_theme_vocabulary_covers_every_theme_with_three_equal_sections(self):
-        phrases = parse_tache_two_theme_vocabulary()
-
-        self.assertEqual(len(phrases), 18 * TACHE_TWO_THEME_VOCABULARY_PER_THEME)
-        self.assertEqual(len({phrase.phrase_id for phrase in phrases}), len(phrases))
-        self.assertEqual(
-            len({phrase.expression.casefold() for phrase in phrases}),
-            len(phrases),
-        )
-        self.assertTrue(all(phrase.tier == PhraseTier.THEME for phrase in phrases))
-        expected_categories = tuple(
-            category
-            for category in TACHE_TWO_THEME_VOCABULARY_CATEGORIES.values()
-            for _ in range(TACHE_TWO_THEME_VOCABULARY_PER_KIND)
-        )
-        for start in range(0, len(phrases), TACHE_TWO_THEME_VOCABULARY_PER_THEME):
-            theme_phrases = phrases[
-                start : start + TACHE_TWO_THEME_VOCABULARY_PER_THEME
-            ]
-            self.assertEqual(
-                tuple(phrase.category for phrase in theme_phrases),
-                expected_categories,
-            )
-            self.assertEqual(len({phrase.expression.casefold() for phrase in theme_phrases}), 45)
-            for phrase in theme_phrases:
-                self.assertEqual(
-                    phrase.example.casefold().count(phrase.anchor.casefold()),
-                    1,
-                )
-
-    def test_theme_vocabulary_rejects_an_example_without_its_anchor(self):
-        with tempfile.TemporaryDirectory() as temp_dir:
-            directory = Path(temp_dir)
-            for source in TACHE_TWO_THEME_VOCABULARY_DIR.glob("*.json"):
-                payload = json.loads(source.read_text(encoding="utf-8"))
-                if source.name == "arrivee.json":
-                    payload["entries"][0]["example"] = (
-                        "Phrase volontairement invalide sans cible attendue."
-                    )
-                (directory / source.name).write_text(
-                    json.dumps(payload, ensure_ascii=False),
-                    encoding="utf-8",
-                )
-
-            with self.assertRaisesRegex(
-                ValueError,
-                "example must contain its anchor exactly once",
-            ):
-                parse_tache_two_theme_vocabulary(directory=directory)
-
-    def test_theme_vocabulary_rejects_duplicate_targets_across_themes(self):
-        with tempfile.TemporaryDirectory() as temp_dir:
-            directory = Path(temp_dir)
-            arrival_payload = json.loads(
-                (TACHE_TWO_THEME_VOCABULARY_DIR / "arrivee.json").read_text(
-                    encoding="utf-8"
-                )
-            )
-            duplicate_target = arrival_payload["entries"][15]["french"]
-            for source in TACHE_TWO_THEME_VOCABULARY_DIR.glob("*.json"):
-                payload = json.loads(source.read_text(encoding="utf-8"))
-                if source.name == "logement.json":
-                    payload["entries"][15]["french"] = duplicate_target
-                (directory / source.name).write_text(
-                    json.dumps(payload, ensure_ascii=False),
-                    encoding="utf-8",
-                )
-
-            with self.assertRaisesRegex(
-                ValueError,
-                "Duplicate Tâche 2 theme-vocabulary target",
-            ):
-                parse_tache_two_theme_vocabulary(directory=directory)
-
-    def test_theme_vocabulary_requires_noun_articles_and_gender_markers(self):
-        invalid_targets = (
-            (
-                "un logement temporaire",
-                "noun must include an article and a gender/number marker",
-            ),
-            (
-                "un logement temporaire (m./f.)",
-                "noun must include an article and a gender/number marker",
-            ),
-            (
-                "un logement temporaire (f.)",
-                "article and gender/number marker do not agree",
-            ),
-        )
-        for french, expected_error in invalid_targets:
-            with self.subTest(french=french):
-                with tempfile.TemporaryDirectory() as temp_dir:
-                    directory = Path(temp_dir)
-                    for source in TACHE_TWO_THEME_VOCABULARY_DIR.glob(
-                        "*.json"
-                    ):
-                        payload = json.loads(
-                            source.read_text(encoding="utf-8")
-                        )
-                        if source.name == "arrivee.json":
-                            payload["entries"][1]["french"] = french
-                        (directory / source.name).write_text(
-                            json.dumps(payload, ensure_ascii=False),
-                            encoding="utf-8",
-                        )
-
-                    with self.assertRaisesRegex(ValueError, expected_error):
-                        parse_tache_two_theme_vocabulary(directory=directory)
-
-
 class EoTacheThreeThemeVocabularyParserTests(TestCase):
     def test_corpus_covers_every_theme_with_four_complete_lexical_sections(self):
         phrases = parse_eo_tache_three_theme_vocabulary()
@@ -2647,7 +2532,7 @@ class QuestionBankViewTests(TestCase):
         self.assertContains(page, "data-subject-completion-form")
         self.assertContains(page, "Sujets équivalents")
 
-    def test_tache_two_overview_features_theme_vocabulary(self):
+    def test_tache_two_overview_links_only_to_subjects(self):
         response = self.client.get(
             reverse(
                 "study:task_detail",
@@ -2665,18 +2550,9 @@ class QuestionBankViewTests(TestCase):
         self.assertNotContains(response, "Practice guide")
         self.assertNotContains(response, "ai-practice-prompt-content")
         self.assertNotContains(response, "prompt-copy.js")
-        self.assertContains(
-            response,
-            "data-task-choice",
-            count=2,
-        )
-        self.assertContains(
-            response,
-            (
-                'id="theme-vocabulary-overview-panel-title">'
-                "Vocabulaire par thème</strong>"
-            ),
-        )
+        self.assertContains(response, "data-task-choice", count=1)
+        self.assertNotContains(response, "Vocabulaire par thème")
+        self.assertNotContains(response, "vocabulaire-par-theme/")
         self.assertContains(
             response,
             'id="subject-overview-panel-title">Sujets</strong>',
@@ -2685,10 +2561,6 @@ class QuestionBankViewTests(TestCase):
         self.assertNotContains(response, "sujets terminés")
         self.assertNotContains(response, "tache-two-overview-panel__facts")
         self.assertNotContains(response, "memory-overview-hero__metrics")
-        self.assertContains(
-            response,
-            reverse("study:tache_two_theme_vocabulary"),
-        )
         self.assertContains(
             response,
             reverse(
@@ -2706,57 +2578,6 @@ class QuestionBankViewTests(TestCase):
         self.assertNotContains(response, "Sujets &amp; réponses")
         self.assertNotContains(response, "Réflexe Mémoire")
         self.assertNotContains(response, ">Pratiquer</a>")
-
-    def test_theme_vocabulary_has_a_dedicated_directory(self):
-        url = reverse("study:tache_two_theme_vocabulary")
-        response = self.client.get(url)
-
-        self.assertEqual(
-            url,
-            "/expression/orale/tache-2/vocabulaire-par-theme/",
-        )
-        self.assertEqual(response.status_code, 200)
-        self.assertTemplateUsed(
-            response,
-            "study/expression/eo/tache_2/tache_two_theme_vocabulary.html",
-        )
-        self.assertEqual(response.context["theme_count"], 18)
-        self.assertEqual(response.context["phrase_count"], 810)
-        self.assertEqual(response.context["batch_count"], 54)
-        self.assertEqual(response.context["active_nav_area"], "expression")
-        self.assertEqual(response.context["content_task"], self.task)
-        self.assertContains(response, "<span>Vocabulaire par thème</span>", html=True)
-        self.assertContains(response, "data-collection-view-toggle")
-        self.assertContains(response, 'data-collection-view="adaptive"')
-        self.assertContains(response, "collection-table-header--memories")
-        self.assertContains(response, "data-collection-item", count=18)
-        self.assertNotContains(response, "Choisissez une situation")
-        self.assertNotContains(response, "Les 11 thèmes de la Tâche 2")
-        self.assertNotContains(
-            response,
-            "Chaque thème propose trois parcours complémentaires",
-        )
-        for item in response.context["themes"]:
-            self.assertEqual(item["phrase_count"], 45)
-            self.assertEqual(item["word_count"], 15)
-            self.assertEqual(item["expression_count"], 15)
-            self.assertEqual(item["fragment_count"], 15)
-            self.assertEqual(item["batch_count"], 3)
-            self.assertContains(
-                response,
-                item["url"],
-            )
-        self.assertContains(response, "Arrivée &amp; installation")
-        self.assertContains(response, "Fêtes &amp; célébrations")
-        self.assertContains(
-            response,
-            '<a class="is-active" href="'
-            + reverse("study:tache_two_theme_vocabulary")
-            + '">Vocabulaire par thème</a>',
-            html=True,
-        )
-        self.assertNotContains(response, "data-question-bank-question")
-        self.assertNotContains(response, "data-tache-two-subject-month")
 
     def test_social_integration_equivalents_are_grouped_under_arrival_not_neighbourhood(self):
         keys = {
@@ -3882,7 +3703,7 @@ class QuestionBankViewTests(TestCase):
             348,
         )
         self.assertEqual(vocabulary.count(), 5370)
-        self.assertEqual(theme_vocabulary.count(), 810)
+        self.assertFalse(theme_vocabulary.exists())
         self.assertEqual(
             Card.objects.filter(
                 user=self.user,
@@ -3899,33 +3720,67 @@ class QuestionBankViewTests(TestCase):
             ).count(),
             5370,
         )
-        self.assertEqual(
-            Card.objects.filter(
-                user=self.user,
-                card_type=CardType.PHRASE_PRODUCTION,
-                phrase__in=theme_vocabulary,
-            ).count(),
-            810,
-        )
         self.assertFalse(
             Card.objects.filter(
                 user=self.user,
-                card_type=CardType.PHRASE_RECOGNITION,
-                phrase__in=theme_vocabulary,
+                phrase__tier=PhraseTier.THEME,
+                phrase__source_prompts__theme__task=self.task,
             ).exists()
         )
 
-        legacy_directory = self.client.get(
-            reverse(
-                "study:task_phrases",
-                args=[self.task.part.slug, self.task.slug],
-            )
+    def test_removed_eo2_decks_cannot_be_opened_saved_or_downloaded(self):
+        directory = "/expression/orale/tache-2/vocabulaire-par-theme/"
+        theme = self.task.themes.get(slug="tache-2-sport")
+        args = ["eo", "tache-2"]
+        for url in (
+            directory, f"{directory}sport/?batch=1",
+            reverse("study:task_phrases", args=args),
+            reverse("study:task_vocabulary_theme", args=[*args, theme.slug]),
+        ):
+            with self.subTest(url=url):
+                self.assertEqual(self.client.get(url).status_code, 404)
+        for url in (
+            f"{directory}sport/fiches/1/progression/",
+            reverse("study:theme_vocabulary_progress", args=[*args, theme.slug, 1]),
+        ):
+            self.assertEqual(self.client.post(url, {"completed": "1"}).status_code, 404)
+        self.assertFalse(ThemeVocabularyProgress.objects.exists())
+        review = reverse("study:task_review", args=args)
+        for query in (
+            {"kind": "theme_vocab"},
+            {"kind": "theme_vocab", "theme": theme.slug, "batch": "1"},
+            {"kind": "revisit", "content": "theme_vocabulary"},
+        ):
+            self.assertEqual(self.client.get(review, query).status_code, 404)
+        self.assertEqual(self.client.get(reverse("study:review"), {
+            "kind": "theme_vocab", "theme": theme.slug,
+        }).status_code, 404)
+        self.assertNotContains(self.client.get(reverse("study:task_browse", args=args)), directory)
+        download = self.client.get(reverse("study:offline_theme", args=[*args, theme.slug]))
+        self.assertEqual(download.status_code, 200)
+        self.assertEqual(
+            len(download.json()["items"]),
+            Prompt.objects.filter(theme=theme, is_active=True, response__is_active=True).count(),
         )
-        self.assertRedirects(
-            legacy_directory,
-            reverse("study:tache_two_theme_vocabulary"),
-            fetch_redirect_response=False,
-        )
+        self.assertTrue(all(item["url"] for item in download.json()["items"]))
+
+    def test_old_theme_session_resumes_responses_and_subject_reviews_link_to_subjects(self):
+        args = ["eo", "tache-2"]
+        theme = "tache-2-sport"
+        session = ReviewSession.load(self.user)
+        session.scope = {"kind": "theme_vocab", "theme": theme, "batch": "1"}
+        session.save(update_fields=["scope"])
+        self.assertEqual(self.client.get(reverse("study:review")).context["scope"], {"kind": "spine"})
+        session.refresh_from_db()
+        self.assertEqual(session.scope, {"kind": "spine"})
+
+        subjects = reverse("study:task_browse", args=args)
+        practice = self.client.get(reverse("study:task_review", args=args), {"kind": "vocab", "theme": theme})
+        self.assertContains(practice, f'href="{subjects}#theme-sport"')
+        self.assertNotContains(practice, reverse("study:task_vocabulary_theme", args=[*args, theme]))
+        empty = self.client.get(reverse("study:task_revisit_list", args=args), {"content": "vocabulary"})
+        self.assertContains(empty, f'href="{subjects}">Retour aux sujets')
+        self.assertNotContains(empty, reverse("study:task_phrases", args=args))
 
     def test_repeated_subjects_share_one_deck_and_list_equivalents(self):
         shared_url = reverse(
@@ -4569,7 +4424,8 @@ class QuestionBankViewTests(TestCase):
         self.assertTrue(first_subject["progress"].explicitly_completed)
         self.assertEqual(batch.context["subject_batch"]["completed"], 1)
         self.assertEqual(directory.context["subject_summary"]["completed"], 1)
-        self.assertContains(batch, 'aria-checked="true"', count=1)
+        checked = re.findall(r'data-subject-label="[^"]*"[^>]*aria-checked="true"', batch.content.decode())
+        self.assertEqual(len(checked), 1)
 
         cleared = self.client.post(
             completion_url,
@@ -4604,309 +4460,7 @@ class QuestionBankViewTests(TestCase):
         self.assertEqual(missing_batch.status_code, 404)
         self.assertEqual(missing_subject.status_code, 404)
 
-    def test_theme_vocabulary_cards_use_the_shared_flashcard_standard(self):
-        response = self.client.get(
-            reverse(
-                "study:tache_two_theme_vocabulary_detail",
-                args=["logement"],
-            )
-        )
-
-        for hook in FLASHCARD_DECK_HOOKS:
-            with self.subTest(hook=hook):
-                self.assertContains(response, hook)
-        # Card mode joins the standard without losing the table controls.
-        self.assertContains(response, "data-theme-vocabulary-previous")
-        self.assertContains(response, "data-theme-vocabulary-next")
-        self.assertContains(response, "data-theme-vocabulary-deck-progress")
-        self.assertContains(response, "collection-table--phrases")
-        self.assertContains(response, "data-collection-view=\"adaptive\"")
-        self.assertContains(response, "data-theme-vocabulary-recall")
-        self.assertContains(response, "data-theme-vocabulary-status-filter")
-        self.assertContains(response, "flashcard-deck__actions", count=45)
-
-    def test_oral_vocabulary_lots_open_tables(self):
-        for task_slug, theme_slug, url in (
-            (
-                "tache-2", "tache-2-logement",
-                reverse("study:tache_two_theme_vocabulary_detail", args=["logement"]),
-            ),
-            (
-                "tache-3", "culture",
-                reverse("study:task_vocabulary_theme", args=["eo", "tache-3", "culture"]),
-            ),
-        ):
-            assert_vocabulary_lot_tables(
-                self, url,
-                {"part": "eo", "task": task_slug, "kind": "theme_vocab", "theme": theme_slug},
-                "phrase_sections",
-            )
-
-    def test_theme_vocabulary_detail_groups_contextual_entries(self):
-        response = self.client.get(
-            reverse(
-                "study:tache_two_theme_vocabulary_detail",
-                args=["logement"],
-            )
-        )
-
-        self.assertEqual(response.status_code, 200)
-        self.assertTemplateUsed(
-            response,
-            "study/vocabulary/theme_vocabulary_detail.html",
-        )
-        self.assertEqual(response.context["theme_data"].slug, "logement")
-        self.assertEqual(response.context["phrase_count"], 45)
-        self.assertEqual(
-            [len(section["phrases"]) for section in response.context["phrase_sections"]],
-            [15, 15, 15],
-        )
-        self.assertEqual(len(response.context["review_batches"]), 3)
-        self.assertEqual(
-            [batch["title"] for batch in response.context["review_batches"]],
-            ["Mots clés", "Expressions utiles", "Fragments de phrase"],
-        )
-        self.assertContains(
-            response,
-            "class=\"phrase card theme-vocabulary-phrase",
-            count=45,
-        )
-        self.assertContains(
-            response,
-            "data-theme-vocabulary-progress-form",
-            count=45,
-        )
-        self.assertContains(response, "data-read-aloud-key=", count=45)
-        self.assertContains(response, 'role="checkbox"', count=45)
-        learned_summary = response.context["learned_summary"]
-        self.assertEqual(learned_summary.completed, 0)
-        self.assertEqual(learned_summary.total, 45)
-        self.assertContains(response, "Mots clés")
-        self.assertContains(response, "Expressions utiles")
-        self.assertContains(response, "Fragments de phrase")
-        self.assertContains(response, "Lot 01 · Mots clés")
-        self.assertContains(response, "data-theme-vocabulary-recall")
-        self.assertContains(
-            response,
-            'data-theme-vocabulary-status-filter="all"',
-            count=1,
-        )
-        self.assertContains(
-            response,
-            'data-theme-vocabulary-status-filter="learning"',
-            count=1,
-        )
-        self.assertContains(
-            response,
-            'data-theme-vocabulary-status-filter="learned"',
-            count=1,
-        )
-        self.assertContains(response, "data-flashcard-card", count=45)
-        self.assertContains(response, "data-theme-vocabulary-deck-progress")
-        self.assertContains(response, "data-theme-vocabulary-previous")
-        self.assertContains(response, "data-theme-vocabulary-next")
-        self.assertContains(
-            response,
-            'data-recall-controls="theme-vocabulary-recall-catalog"',
-            count=1,
-        )
-        self.assertContains(response, "data-recall-catalog", count=1)
-        self.assertContains(
-            response,
-            'data-theme-vocabulary-recall-column="french"',
-            count=1,
-        )
-        self.assertContains(
-            response,
-            'data-theme-vocabulary-recall-column="meaning"',
-            count=1,
-        )
-        self.assertContains(
-            response,
-            'data-theme-vocabulary-recall-cell="french"',
-            count=45,
-        )
-        self.assertContains(
-            response,
-            'data-theme-vocabulary-recall-cell="meaning"',
-            count=45,
-        )
-        self.assertContains(
-            response,
-            'data-recall-cell="french"',
-            count=45,
-        )
-        self.assertContains(
-            response,
-            'data-recall-cell="meaning"',
-            count=45,
-        )
-        self.assertNotContains(response, "Repères pour les noms")
-        self.assertNotContains(response, "Registre :")
-        self.assertNotContains(response, "Mémoires")
-
-    def test_theme_vocabulary_learned_marker_is_visual_only(self):
-        detail_url = reverse(
-            "study:tache_two_theme_vocabulary_detail",
-            args=["logement"],
-        )
-        detail = self.client.get(detail_url)
-        phrase = detail.context["phrase_sections"][0]["phrases"][0]
-        card = Card.objects.get(
-            user=self.user,
-            phrase=phrase,
-            card_type=CardType.PHRASE_PRODUCTION,
-        )
-        progress_url = reverse(
-            "study:tache_two_theme_vocabulary_progress",
-            args=["logement", phrase.pk],
-        )
-
-        marked = self.client.post(
-            progress_url,
-            {"completed": "1"},
-            HTTP_X_REQUESTED_WITH="fetch",
-        )
-
-        self.assertEqual(marked.status_code, 200)
-        self.assertEqual(
-            marked.json(),
-            {
-                "completed": True,
-                "phrase_id": phrase.phrase_id,
-                "learned": 1,
-                "total": 45,
-            },
-        )
-        self.assertTrue(
-            ThemeVocabularyProgress.objects.filter(
-                user=self.user,
-                phrase=phrase,
-            ).exists()
-        )
-        card.refresh_from_db()
-        self.assertEqual(card.state, CardState.NEW)
-        refreshed = self.client.get(detail_url)
-        self.assertContains(
-            refreshed,
-            f'id="phrase-{phrase.phrase_id}"',
-        )
-        self.assertContains(refreshed, 'aria-checked="true"', count=1)
-        learned_summary = refreshed.context["learned_summary"]
-        self.assertEqual(learned_summary.completed, 1)
-        self.assertEqual(learned_summary.total, 45)
-
-        # Explicit values make retries idempotent.
-        self.client.post(
-            progress_url,
-            {"completed": "1"},
-            HTTP_X_REQUESTED_WITH="fetch",
-        )
-        self.assertEqual(
-            ThemeVocabularyProgress.objects.filter(
-                user=self.user,
-                phrase=phrase,
-            ).count(),
-            1,
-        )
-
-        unmarked = self.client.post(progress_url, {"completed": "0"})
-        self.assertEqual(
-            unmarked.url,
-            detail_url + f"#phrase-{phrase.phrase_id}",
-        )
-        self.assertFalse(
-            ThemeVocabularyProgress.objects.filter(
-                user=self.user,
-                phrase=phrase,
-            ).exists()
-        )
-
-    def test_theme_vocabulary_progress_validates_value_and_theme(self):
-        logement = self.client.get(
-            reverse(
-                "study:tache_two_theme_vocabulary_detail",
-                args=["logement"],
-            )
-        )
-        logement_phrase = logement.context["phrase_sections"][0]["phrases"][0]
-        wrong_theme = self.client.get(
-            reverse(
-                "study:tache_two_theme_vocabulary_detail",
-                args=["travail"],
-            )
-        )
-        travail_phrase = wrong_theme.context["phrase_sections"][0]["phrases"][0]
-
-        invalid = self.client.post(
-            reverse(
-                "study:tache_two_theme_vocabulary_progress",
-                args=["logement", logement_phrase.pk],
-            ),
-            {"completed": "oui"},
-            HTTP_X_REQUESTED_WITH="fetch",
-        )
-        unrelated = self.client.post(
-            reverse(
-                "study:tache_two_theme_vocabulary_progress",
-                args=["logement", travail_phrase.pk],
-            ),
-            {"completed": "1"},
-        )
-
-        self.assertEqual(invalid.status_code, 400)
-        self.assertEqual(
-            invalid.json(),
-            {"error": "État d’apprentissage invalide."},
-        )
-        self.assertEqual(unrelated.status_code, 404)
-        self.assertFalse(ThemeVocabularyProgress.objects.exists())
-
-    def test_theme_vocabulary_review_keeps_its_theme_and_returns_to_it(self):
-        detail_url = reverse(
-            "study:tache_two_theme_vocabulary_detail",
-            args=["logement"],
-        )
-        detail = self.client.get(detail_url)
-        review = self.client.get(
-            detail.context["review_batches"][0]["review_url"]
-        )
-        state = self.client.get(reverse("study:review_next")).json()
-
-        self.assertEqual(review.status_code, 200)
-        self.assertEqual(review.context["scope"]["kind"], "theme_vocab")
-        self.assertEqual(review.context["active_nav_area"], "expression")
-        self.assertEqual(
-            review.context["scope"]["theme"],
-            "tache-2-logement",
-        )
-        self.assertEqual(review.context["batch_index_url"], detail_url)
-        self.assertIn("Vocabulaire du thème", state["front_html"])
-        self.assertIn("Réponse française", state["back_html"])
-
-    def test_mixed_theme_vocabulary_review_returns_to_its_theme(self):
-        detail_url = reverse(
-            "study:tache_two_theme_vocabulary_detail",
-            args=["logement"],
-        )
-        detail = self.client.get(detail_url)
-        theme = self.task.themes.get(slug="tache-2-logement")
-        Card.objects.filter(
-            user=self.user,
-            phrase__tier=PhraseTier.THEME,
-            phrase__source_prompts__theme=theme,
-        ).update(
-            state=CardState.REVIEW,
-            due=timezone.now() + timedelta(days=30),
-        )
-
-        review = self.client.get(detail.context["mixed_review_url"])
-
-        self.assertEqual(review.context["collection_return_url"], detail_url)
-        self.assertContains(review, f'href="{detail_url}"')
-        self.assertContains(review, "Retour au vocabulaire par thème")
-
-    def test_legacy_memory_urls_redirect_and_unknown_theme_is_not_found(self):
+    def test_legacy_memory_urls_redirect_to_subjects(self):
         legacy_index = self.client.get(
             reverse(
                 "study:task_memories",
@@ -4917,12 +4471,6 @@ class QuestionBankViewTests(TestCase):
             reverse(
                 "study:task_memory_detail",
                 args=[self.task.part.slug, self.task.slug, 12],
-            )
-        )
-        missing_theme = self.client.get(
-            reverse(
-                "study:tache_two_theme_vocabulary_detail",
-                args=["theme-inconnu"],
             )
         )
         unrelated = self.client.get(
@@ -4938,32 +4486,11 @@ class QuestionBankViewTests(TestCase):
             )
         )
 
-        self.assertRedirects(
-            legacy_index,
-            reverse("study:tache_two_theme_vocabulary"),
-        )
-        self.assertRedirects(
-            legacy_detail,
-            reverse("study:tache_two_theme_vocabulary"),
-        )
-        self.assertEqual(missing_theme.status_code, 404)
+        subjects = reverse("study:task_browse", args=["eo", "tache-2"])
+        self.assertRedirects(legacy_index, subjects)
+        self.assertRedirects(legacy_detail, subjects)
         self.assertEqual(unrelated.status_code, 404)
         self.assertEqual(unrelated_index.status_code, 404)
-
-    def test_every_theme_vocabulary_detail_is_available(self):
-        index = self.client.get(reverse("study:tache_two_theme_vocabulary"))
-
-        for item in index.context["themes"]:
-            detail = self.client.get(item["url"])
-
-            self.assertEqual(detail.status_code, 200)
-            self.assertEqual(detail.context["theme_data"], item["data"])
-            self.assertEqual(detail.context["phrase_count"], 45)
-            self.assertEqual(
-                [len(section["phrases"]) for section in detail.context["phrase_sections"]],
-                [15, 15, 15],
-            )
-            self.assertEqual(len(detail.context["review_batches"]), 3)
 
     def test_task_card_links_to_content_without_summary_statistics(self):
         task_url = reverse(
@@ -4977,10 +4504,7 @@ class QuestionBankViewTests(TestCase):
 
         self.assertEqual(response.status_code, 200)
         self.assertContains(response, task_url)
-        self.assertNotContains(
-            response,
-            "164 sujets · 18 thèmes · 810 fiches de vocabulaire",
-        )
+        self.assertNotContains(response, "fiches de vocabulaire")
         self.assertNotContains(response, "lots terminés")
         self.assertNotContains(response, "sujets terminés")
         self.assertNotContains(response, "À commencer")
@@ -4990,57 +4514,6 @@ class QuestionBankViewTests(TestCase):
             if row["task"].pk == self.task.pk
         )
         self.assertEqual(set(task_card), {"task"})
-
-    def test_theme_vocabulary_progress_is_limited_to_study_pages(self):
-        theme = self.task.themes.get(slug="tache-2-logement")
-        first_lot_phrase_ids = list(
-            Phrase.objects.filter(
-                tier=PhraseTier.THEME,
-                source_prompts__theme=theme,
-            )
-            .order_by("lot_order")
-            .values_list("pk", flat=True)[:15]
-        )
-        Card.objects.filter(
-            user=self.user,
-            phrase_id__in=first_lot_phrase_ids,
-            card_type=CardType.PHRASE_PRODUCTION,
-        ).update(state=CardState.LEARNING)
-
-        detail = self.client.get(
-            reverse(
-                "study:tache_two_theme_vocabulary_detail",
-                args=["logement"],
-            )
-        )
-        directory = self.client.get(
-            reverse("study:tache_two_theme_vocabulary")
-        )
-        overview = self.client.get(
-            reverse(
-                "study:task_detail",
-                args=[self.task.part.slug, self.task.slug],
-            )
-        )
-        task_list = self.client.get(
-            reverse("study:part_detail", args=[self.task.part.slug]), {"stats": "1"},
-        )
-        directory_item = next(
-            item
-            for item in directory.context["themes"]
-            if item["data"].slug == "logement"
-        )
-        task_card = next(
-            item
-            for item in task_list.context["tasks"]
-            if item["task"].pk == self.task.pk
-        )
-
-        self.assertEqual(detail.context["summary"]["completed"], 1)
-        self.assertEqual(directory_item["summary"]["completed"], 1)
-        self.assertNotIn("theme_vocabulary", overview.context)
-        self.assertEqual(set(task_card), {"task"})
-        self.assertNotContains(task_list, "lots terminés")
 
     def test_legacy_memory_progress_post_does_not_create_progress(self):
         bank = load_question_bank()
@@ -5057,7 +4530,7 @@ class QuestionBankViewTests(TestCase):
 
         self.assertRedirects(
             response,
-            reverse("study:tache_two_theme_vocabulary"),
+            reverse("study:task_browse", args=["eo", "tache-2"]),
         )
         self.assertFalse(MemoryQuestionProgress.objects.exists())
 
@@ -5074,7 +4547,7 @@ class QuestionBankViewTests(TestCase):
             memory_number=bank.number,
             question_key=bank.question_keys[1],
         )
-        phrase = Phrase.objects.filter(tier=PhraseTier.THEME).first()
+        phrase = factories.make_phrase(tier=PhraseTier.THEME)
         own_theme_progress = ThemeVocabularyProgress.objects.create(
             user=self.user,
             phrase=phrase,

@@ -5,7 +5,6 @@
     type="button"
     data-flashcard-previous
     {% if deck == "notes" %}data-study-previous{% endif %}
-    {% if deck == "theme-vocabulary" %}data-theme-vocabulary-previous{% endif %}
     data-flashcard-control
     aria-keyshortcuts="ArrowLeft"
     disabled
@@ -29,7 +28,6 @@
     type="button"
     data-flashcard-next
     {% if deck == "notes" %}data-study-next{% endif %}
-    {% if deck == "theme-vocabulary" %}data-theme-vocabulary-next{% endif %}
     data-flashcard-control
     aria-keyshortcuts="ArrowRight"
   >

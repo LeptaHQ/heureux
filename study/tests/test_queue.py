@@ -269,8 +269,8 @@ class QueueCountsTests(TestCase):
         )
 
     def test_theme_vocabulary_uses_production_cards_in_lots_of_fifteen(self):
-        task = make_task(part=make_part("eo"), slug="tache-2")
-        theme = make_theme(slug="tache-2-logement", task=task)
+        task = make_task(part=make_part("eo"), slug="tache-1")
+        theme = make_theme(slug="other-theme", task=task)
         response = make_spine_card(theme=theme).response
         theme_cards = []
         for lot_order in range(1, 17):
@@ -295,7 +295,7 @@ class QueueCountsTests(TestCase):
         scope = {
             "kind": "theme_vocab",
             "part": "eo",
-            "task": "tache-2",
+            "task": task.slug,
             "theme": theme.slug,
             "batch": "1",
         }

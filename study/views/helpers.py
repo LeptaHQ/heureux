@@ -2,9 +2,7 @@
 
 from __future__ import annotations
 
-from django.db import connection
-from django.db.models import Case, Count, Max, Q, Value, When
-from django.db.models.functions import Coalesce
+from django.db.models import Count, Q
 from django.http import Http404
 from django.shortcuts import get_object_or_404
 from django.utils import timezone
@@ -692,57 +690,6 @@ def summarize_review_batches(batches) -> ProgressSummary:
     )
 
 
-def _theme_vocabulary_batch_summary(scope, user):
-    """Only lot counts, without transferring cards or building review links."""
-    scope = {key: value for key, value in scope.items() if key != "batch"}
-    units = queue_module.narrow(queue_module.scoped_cards(
-        scope, user=user, include_suspended=True,
-    )).values("phrase_id", "phrase__lot_order").annotate(
-        active=Max(Case(
-            When(suspended=False, then=Value(1)), default=Value(0),
-        )),
-        started=Max(Case(
-            When(
-                Q(suspended=False)
-                & (Q(started_at__isnull=False) | ~Q(state=CardState.NEW)),
-                then=Value(1),
-            ),
-            default=Value(0),
-        )),
-        incomplete=Max(Case(
-            When(suspended=False, state=CardState.NEW, then=Value(1)),
-            default=Value(0),
-        )),
-    )
-    sql, params = units.query.sql_with_params()
-    # Number all phrase units before excluding suspended ones: they keep their
-    # place in stable lots, exactly as review_batches_from_rows does.
-    with connection.cursor() as cursor:
-        cursor.execute(f"""
-            WITH units AS ({sql}), numbered AS (
-                SELECT
-                    (ROW_NUMBER() OVER (
-                        ORDER BY "phrase__lot_order", "phrase_id"
-                    ) - 1) / %s AS batch,
-                    active, started, incomplete
-                FROM units
-            ), batches AS (
-                SELECT batch, SUM(active) AS active, SUM(started) AS started,
-                       SUM(incomplete) AS incomplete
-                FROM numbered GROUP BY batch
-            )
-            SELECT COUNT(*),
-                   COUNT(CASE WHEN active > 0 THEN 1 END),
-                   COUNT(CASE WHEN started > 0 THEN 1 END),
-                   COUNT(CASE WHEN active > 0 AND incomplete = 0 THEN 1 END)
-            FROM batches
-        """, (*params, queue_module.batch_size(scope)))
-        batch_count, total, started, completed = cursor.fetchone()
-    return batch_count, progress_summary(
-        total=total, started=started, completed=completed,
-    )
-
-
 def _recent_review_logs(logs):
     """Page history even when pooled connections disable server-side cursors."""
     ordered = logs.select_related(
@@ -895,7 +842,6 @@ _EMPTY_TASK_CONTENT_COUNTS = {
     "functional_phrase_count": 0,
     "subject_vocabulary_count": 0,
     "subject_vocabulary_prompt_count": 0,
-    "theme_vocabulary_count": 0,
     "writing_sujet_ids": (),
     "writing_sujet_category_count": 0,
     "writing_sujet_response_count": 0,
@@ -953,7 +899,6 @@ def _task_content_counts(tasks, *, landing=False):
     ]
     phrase_counts = {
         "shared": Count("id", distinct=True, filter=Q(tier=PhraseTier.SHARED)),
-        "theme": Count("id", distinct=True, filter=Q(tier=PhraseTier.THEME)),
     }
     if not landing:
         phrase_counts.update(
@@ -966,38 +911,19 @@ def _task_content_counts(tasks, *, landing=False):
     for row in (
         Phrase.objects.filter(
             is_active=True,
-            tier__in=(
-                PhraseTier.SHARED,
-                *(() if landing else (PhraseTier.SUBJECT,)),
-                PhraseTier.THEME,
-            ),
-        )
-        .filter(
-            Q(
-                source_prompts__is_active=True,
-                source_prompts__theme__is_active=True,
-                source_prompts__theme__task_id__in=phrase_task_ids,
-            )
-            | Q(
-                vocabulary_theme__is_active=True,
-                vocabulary_theme__task_id__in=phrase_task_ids,
-            )
-        )
-        .annotate(
-            content_task_id=Coalesce(
-                "vocabulary_theme__task_id",
-                "source_prompts__theme__task_id",
-            )
+            tier__in=(PhraseTier.SHARED,) if landing else (PhraseTier.SHARED, PhraseTier.SUBJECT),
+            source_prompts__is_active=True,
+            source_prompts__theme__is_active=True,
+            source_prompts__theme__task_id__in=phrase_task_ids,
         )
         .order_by()
-        .values("content_task_id")
+        .values("source_prompts__theme__task_id")
         .annotate(**phrase_counts)
     ):
-        entry = counts[row["content_task_id"]]
+        entry = counts[row["source_prompts__theme__task_id"]]
         entry["phrase_count"] = row["shared"]
         entry["functional_phrase_count"] = row.get("functional", 0)
         entry["subject_vocabulary_count"] = row.get("subject", 0)
-        entry["theme_vocabulary_count"] = row["theme"]
 
     for row in (() if landing else (
         Prompt.objects.filter(
@@ -1272,47 +1198,13 @@ def _task_card(
     if (
         task.available
         and with_stats
+        and batched_stats is None
         and task_key == content_module.QUESTION_BANK_TASK
     ):
-        if batched_stats is None:
-            subject_state = _tache_two_progress(
-                user,
-                catalogue.tache_two_subject_months(),
-            )
-            subject_summary = subject_state["summary"]
-        else:
-            subject_summary = batched_stats
-        vocabulary_scope = {**_task_scope(task), "kind": "theme_vocab"}
-        if with_deck_stats:
-            vocabulary_batches = _review_batches(vocabulary_scope, user)
-            batch_count = len(vocabulary_batches)
-            vocabulary_progress = summarize_review_batches(vocabulary_batches)
-        else:
-            batch_count, vocabulary_progress = _theme_vocabulary_batch_summary(
-                vocabulary_scope, user,
-            )
-        task_progress = combine_progress(
-            [vocabulary_progress, subject_summary["progress"]]
+        subject_state = _tache_two_progress(
+            user,
+            catalogue.tache_two_subject_months(),
         )
-        vocabulary_count = content_totals["theme_vocabulary_count"]
-        vocabulary_theme_count = len(
-            catalogue.tache_two_subject_themes()[0]
-        )
-        question_bank = {
-            "title": "Vocabulaire par thème",
-            "theme_vocabulary": True,
-            "theme_count": vocabulary_theme_count,
-            "vocabulary_count": vocabulary_count,
-            "batch_count": batch_count,
-            "subject_count": subject_summary["total"],
-            "progress": task_progress,
-            "vocabulary_progress": vocabulary_progress,
-            "subject_progress": subject_summary["progress"],
-            "active_count": max(
-                task_progress.started - task_progress.completed,
-                0,
-            ),
-        }
     if task.available:
         if not with_stats:
             response_stats = None

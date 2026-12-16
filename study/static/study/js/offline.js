@@ -90,14 +90,21 @@
     return null;
   }
 
-  function forgetReading(pack) {
+  function forgetReading(pack, index) {
     const prefix = "heureux:reading:" + account + ":offline:" + (pack ? pack.id + ":" : "");
     const last = "heureux:offline:last:" + account;
     try {
-      for (const key of Object.keys(localStorage)) {
-        if (key.startsWith(prefix)) localStorage.removeItem(key);
+      if (index !== undefined) {
+        localStorage.removeItem(prefix + index);
+      } else {
+        for (const key of Object.keys(localStorage)) {
+          if (key.startsWith(prefix)) localStorage.removeItem(key);
+        }
       }
-      if (!pack || JSON.parse(localStorage.getItem(last))?.id === pack.id) localStorage.removeItem(last);
+      const saved = JSON.parse(localStorage.getItem(last));
+      if (!pack || (saved?.id === pack.id && (index === undefined || saved.index === index))) {
+        localStorage.removeItem(last);
+      }
     } catch (error) { /* No text or code is stored in a bookmark. */ }
   }
 
@@ -566,6 +573,22 @@
 
   async function openLibrary() {
     if (store?.index) {
+      // Older EO2 packs ended with a URL-less vocabulary page. Keep subject indices and bookmarks.
+      const token = generation;
+      for (const pack of Object.values(store.index.packs)) {
+        if (!pack.url.startsWith(libraryPath + "orale/tache-2/") || pack.paths.at(-1) !== "") continue;
+        try {
+          const pages = await store.pages(pack.id);
+          if (generation !== token) return;
+          if (pages.at(-1)?.title !== "Vocabulaire" || pages.at(-1).url) continue;
+          await store.save({ ...pack, items: pages.slice(0, -1) }, pack.withAudio);
+          if (generation !== token) return;
+          forgetReading(pack, pages.length - 1);
+        } catch (error) {
+          if (generation !== token) return;
+          connection.notify("Mise à jour impossible. Téléchargez à nouveau le thème « " + pack.label + " ».");
+        }
+      }
       find("lock").hidden = false;
       main.dataset.offlineUnlocked = account;
     }

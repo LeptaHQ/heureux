@@ -13,8 +13,8 @@ from study.review import scheduling as srs
 from study.accounts.services import provision_user_study_data
 from study.models import (
     Annotation, AnnotationKind, Card, CardType, MemoryQuestionProgress,
-    PersonalQuestionResponse, PersonalResponse, Phrase, Prompt, Rating,
-    Response, ReviewLog, Theme, ThemeVocabularyProgress,
+    PersonalQuestionResponse, PersonalResponse, Prompt, Rating,
+    Response, ReviewLog, Theme,
 )
 from study.tests import factories
 from study.tests.housing_work_fixtures import RECLASSIFIED_GROUPS
@@ -69,7 +69,7 @@ class TravelSplitCorpusTests(SimpleTestCase):
         ).encode()
         self.assertEqual(
             hashlib.sha256(snapshot).hexdigest(),
-            "a30f7add52d779190ab42864bd7e7612ae7b584c102f0e38722990ff66a3520f",
+            "b18e57bf81c5876160bb0585612862817e4fc64c867ee5a6a6370ec8f3932913",
         )
 
     def test_every_old_memory_question_survives_once_with_its_exact_learning_key(self):
@@ -100,31 +100,6 @@ class TravelSplitCorpusTests(SimpleTestCase):
             if bank.number in {7, 14, 15}:
                 self.assertEqual(bank.question_count, 52)
                 self.assertEqual(bank.category_count, 13)
-
-    def test_all_original_vocabulary_entries_keep_their_fields_and_ids(self):
-        original = json.loads((
-            content.QUESTION_BANK_DIR / "question_bank_history/travel_vocabulary.json"
-        ).read_text())
-        snapshot = json.dumps(original, ensure_ascii=False, sort_keys=True).encode()
-        self.assertEqual(
-            hashlib.sha256(snapshot).hexdigest(),
-            "eea88c0ad72419aba4dbe3f13548d2a6d7000ead2b03c4ba55b2f94e2d5d0943",
-        )
-        entries = [
-            entry for path in content.TACHE_TWO_THEME_VOCABULARY_DIR.glob("*.json")
-            for entry in json.loads(path.read_text())["entries"]
-        ]
-        by_id = {entry["id"]: entry for entry in entries}
-        self.assertEqual(len(entries), 810)
-        self.assertEqual(len(by_id), 810)
-        for entry in original["entries"]:
-            self.assertEqual(by_id[entry["id"]], entry)
-        for slug in ("voyages", "escapades-tourisme", "hebergements-touristiques"):
-            vocabulary = json.loads((
-                content.TACHE_TWO_THEME_VOCABULARY_DIR / f"{slug}.json"
-            ).read_text())
-            self.assertEqual(len(vocabulary["entries"]), 45)
-
 
 class TravelSplitPreservationTests(TestCase):
     def test_import_is_idempotent_and_preserves_old_travel_learning_and_private_data(self):
@@ -160,14 +135,7 @@ class TravelSplitPreservationTests(TestCase):
             source_path="/expression/orale/tache-2/", quote="Mon passage appris.",
             start_offset=0, end_offset=18, body="My saved travel note.", study_later=True,
         )
-        vocabulary = ThemeVocabularyProgress.objects.create(
-            user=user, phrase=Phrase.objects.get(phrase_id="voymc04"),
-        )
-        vocabulary_card = Card.objects.get(
-            user=user, phrase=vocabulary.phrase, card_type=CardType.PHRASE_PRODUCTION,
-        )
-        srs.review(vocabulary_card, Rating.GOOD)
-        records = [card, personal, annotation, vocabulary, vocabulary_card]
+        records = [card, personal, annotation]
         learned = {}
         for bank in content.load_question_banks():
             if bank.number not in {14, 15}:
@@ -184,7 +152,7 @@ class TravelSplitPreservationTests(TestCase):
                 ),
             ])
         before = [type(row).objects.filter(pk=row.pk).values().get() for row in records]
-        reviews = list(ReviewLog.objects.filter(card__in=[card, vocabulary_card]).values())
+        reviews = list(ReviewLog.objects.filter(card=card).values())
 
         call_command("import_content", stdout=StringIO())
         call_command("import_content", stdout=StringIO())
@@ -195,9 +163,7 @@ class TravelSplitPreservationTests(TestCase):
         )), response_ids)
         for row, expected in zip(records, before):
             self.assertEqual(type(row).objects.filter(pk=row.pk).values().get(), expected)
-        self.assertEqual(
-            list(ReviewLog.objects.filter(card__in=[card, vocabulary_card]).values()), reviews,
-        )
+        self.assertEqual(list(ReviewLog.objects.filter(card=card).values()), reviews)
         _, mapping = catalogue.tache_two_subject_themes()
         for current in Prompt.objects.filter(content_key__in=keys).select_related("theme"):
             self.assertEqual(current.theme.slug, f"tache-2-{mapping[current.content_key]}")
@@ -207,17 +173,12 @@ class TravelSplitPreservationTests(TestCase):
         for number, key in learned.items():
             self.assertEqual(states[number]["completed_keys"], {key})
             self.assertNotIn(key, states[7]["completed_keys"])
-        self.assertEqual(
-            set(vocabulary.phrase.source_prompts.values_list("theme__slug", flat=True)),
-            {"tache-2-hebergements-touristiques"},
-        )
 
-    def test_new_theme_directories_and_vocabulary_are_available(self):
+    def test_new_themes_are_available_in_the_subject_directory(self):
         call_command("import_content", stdout=StringIO())
         user = factories.make_user("travel-directory")
         provision_user_study_data(user)
         self.client.force_login(user)
-        directory = self.client.get(reverse("study:tache_two_theme_vocabulary"))
         subjects = self.client.get(reverse("study:task_browse", args=["eo", "tache-2"]))
         for slug, name in (
             ("voyages", "Voyages & circuits"),
@@ -225,11 +186,4 @@ class TravelSplitPreservationTests(TestCase):
             ("hebergements-touristiques", "Hébergements touristiques"),
         ):
             with self.subTest(theme=slug):
-                self.assertContains(directory, escape(name))
                 self.assertContains(subjects, escape(name))
-                detail = self.client.get(reverse(
-                    "study:tache_two_theme_vocabulary_detail", args=[slug],
-                ))
-                self.assertEqual(detail.status_code, 200)
-                self.assertEqual(detail.context["phrase_count"], 45)
-                self.assertEqual(len(detail.context["review_batches"]), 3)

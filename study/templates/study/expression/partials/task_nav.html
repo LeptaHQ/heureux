@@ -25,8 +25,6 @@
   {% elif part.slug == 'eo' and task.slug == 'tache-2' %}
     <a class="{% if request.resolver_match.url_name == 'task_browse' or request.resolver_match.url_name == 'task_subject_batch' or request.resolver_match.url_name == 'task_subject_detail' %}is-active{% endif %}"
        href="{% subject_url 'study:task_browse' part.slug task.slug %}">Sujets</a>
-    <a class="{% if request.resolver_match.url_name == 'tache_two_theme_vocabulary' or request.resolver_match.url_name == 'tache_two_theme_vocabulary_detail' %}is-active{% endif %}"
-       href="{% url 'study:tache_two_theme_vocabulary' %}">Vocabulaire par thème</a>
   {% elif part.slug == 'eo' and task.slug == 'tache-3' %}
     <a class="{% if request.resolver_match.url_name == 'task_browse' or request.resolver_match.url_name == 'response_detail' %}is-active{% endif %}"
        href="{% subject_url 'study:task_browse' part.slug task.slug %}">Sujets</a>

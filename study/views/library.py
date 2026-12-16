@@ -458,75 +458,6 @@ def _theme_vocabulary_scope(task, theme=None):
     return scope
 
 
-def _theme_vocabulary_batch_summary(batches):
-    progress = summarize_review_batches(batches)
-    return {
-        "progress": progress,
-        "completed": progress.completed,
-        "total": progress.total,
-        "started_new": max(progress.started - progress.completed, 0),
-    }
-
-
-def _theme_vocabulary_status_counts(themes):
-    counts = {"all": len(themes), "new": 0, "active": 0, "done": 0}
-    for item in themes:
-        counts[item["summary"]["progress"].status] += 1
-    return counts
-
-
-def _theme_vocabulary_directory_batches(task, user, themes):
-    """Task-level lots and each theme's lots, from one fetch of the rows.
-
-    A theme-vocabulary card always targets a phrase, so a theme's deck is
-    exactly the task's rows whose phrase is sourced from a prompt of that
-    theme. The task query already orders the rows down to the card id, so
-    filtering that list per theme yields the same lots — and the same lot
-    numbers — as running the query once per theme.
-    """
-    scope = _theme_vocabulary_scope(task)
-    rows = batch_rows(scope, user)
-    theme_slugs_by_phrase = {}
-    phrase_ids = {row["phrase_id"] for row in rows}
-    if phrase_ids:
-        if _ee_writing_tache(task) is not None:
-            phrase_themes = Phrase.objects.filter(
-                pk__in=phrase_ids,
-            ).values_list("pk", "vocabulary_theme__slug")
-        elif (task.part.slug, task.slug) == content_module.EE_TACHE_THREE_TASK:
-            phrase_themes = Phrase.objects.filter(
-                pk__in=phrase_ids,
-                source_prompts__is_active=True,
-                source_prompts__response__is_active=True,
-                source_prompts__theme__is_active=True,
-                source_prompts__theme__task=task,
-            ).order_by().values_list("pk", "source_prompts__theme__slug").distinct()
-        else:
-            phrase_themes = (
-                Phrase.objects.filter(pk__in=phrase_ids)
-                .order_by()
-                .values_list("pk", "source_prompts__theme__slug")
-                .distinct()
-            )
-        for phrase_id, theme_slug in phrase_themes:
-            if theme_slug:
-                theme_slugs_by_phrase.setdefault(phrase_id, set()).add(
-                    theme_slug
-                )
-    batches_by_theme = {}
-    for theme in themes:
-        batches_by_theme[theme.slug] = review_batches_from_rows(
-            [
-                row
-                for row in rows
-                if theme.slug
-                in theme_slugs_by_phrase.get(row["phrase_id"], ())
-            ],
-            _theme_vocabulary_scope(task, theme),
-        )
-    return review_batches_from_rows(rows, scope), batches_by_theme
-
-
 def part_detail(request, part_slug):
     part = get_object_or_404(
         ExamPart.objects.filter(is_active=True).prefetch_related(
@@ -1997,7 +1928,7 @@ def task_memories(request, part_slug, task_slug):
             task_slug=task.slug,
         )
     if (task.part.slug, task.slug) == content_module.QUESTION_BANK_TASK:
-        return redirect("study:tache_two_theme_vocabulary")
+        return redirect("study:task_browse", task.part.slug, task.slug)
     memories = _load_task_memoires(task)
     return render(
         request,
@@ -2012,38 +1943,6 @@ def task_memories(request, part_slug, task_slug):
             **_question_bank_memory_context(request.user, memories),
         },
     )
-
-
-TACHE_TWO_THEME_VOCABULARY_SECTIONS = (
-    {
-        "category": "Thème · Mots clés",
-        "title": "Mots clés",
-        "description": (
-            "Le vocabulaire concret pour comprendre la situation et nommer "
-            "précisément ce dont vous avez besoin."
-        ),
-        "icon": "book-open",
-    },
-    {
-        "category": "Thème · Expressions utiles",
-        "title": "Expressions utiles",
-        "description": (
-            "Des tournures naturelles pour demander des détails, "
-            "comparer les options et préciser vos critères."
-        ),
-        "icon": "messages",
-    },
-    {
-        "category": "Thème · Fragments de phrase",
-        "title": "Fragments de phrase",
-        "description": (
-            "Des débuts et morceaux de questions réutilisables pour relancer, "
-            "clarifier et garder l’échange fluide."
-        ),
-        "icon": "sparkles",
-    },
-)
-
 
 
 def _theme_vocabulary_phrases(task, theme=None):
@@ -2067,103 +1966,6 @@ def _theme_vocabulary_phrases(task, theme=None):
             Q(source_prompts__theme=theme) | Q(vocabulary_theme=theme)
         )
     return phrases.distinct()
-
-
-def tache_two_theme_vocabulary(request):
-    task = _route_task("eo", "tache-2", request=request)
-    taxonomy, _subject_mapping = (
-        catalogue.tache_two_subject_themes()
-    )
-    theme_slugs = [f"tache-2-{item.slug}" for item in taxonomy]
-    theme_models = Theme.objects.filter(
-        task=task,
-        is_active=True,
-        slug__in=theme_slugs,
-    ).in_bulk(field_name="slug")
-    phrase_counts = {
-        (row["source_prompts__theme__slug"], row["category__name"]): (
-            row["total"]
-        )
-        for row in _theme_vocabulary_phrases(task)
-        .order_by()
-        .values("source_prompts__theme__slug", "category__name")
-        .annotate(total=Count("pk", distinct=True))
-    }
-
-    themes = []
-    ordered_themes = [
-        (theme_data, theme_models[f"tache-2-{theme_data.slug}"])
-        for theme_data in taxonomy
-        if f"tache-2-{theme_data.slug}" in theme_models
-    ]
-    task_batches, batches_by_theme = _theme_vocabulary_directory_batches(
-        task,
-        request.user,
-        [theme for _theme_data, theme in ordered_themes],
-    )
-    for theme_data, theme in ordered_themes:
-        batches = batches_by_theme[theme.slug]
-        next_batch = next(
-            (batch for batch in batches if batch["is_next"]),
-            None,
-        )
-        counts = {
-            section["category"]: phrase_counts.get(
-                (theme.slug, section["category"]),
-                0,
-            )
-            for section in TACHE_TWO_THEME_VOCABULARY_SECTIONS
-        }
-        themes.append(
-            {
-                "data": theme_data,
-                "theme": theme,
-                "phrase_count": sum(counts.values()),
-                "word_count": counts["Thème · Mots clés"],
-                "expression_count": counts[
-                    "Thème · Expressions utiles"
-                ],
-                "fragment_count": counts[
-                    "Thème · Fragments de phrase"
-                ],
-                "batch_count": len(batches),
-                "progress_unit": "lots terminés",
-                "summary": _theme_vocabulary_batch_summary(batches),
-                "url": reverse(
-                    "study:tache_two_theme_vocabulary_detail",
-                    args=[theme_data.slug],
-                ),
-                "review_url": (
-                    next_batch["review_url"] if next_batch else ""
-                ),
-            }
-        )
-
-    scope = _theme_vocabulary_scope(task)
-    batches = task_batches
-    next_batch = next(
-        (batch for batch in batches if batch["is_next"]),
-        None,
-    )
-    return render(
-        request,
-        "study/expression/eo/tache_2/tache_two_theme_vocabulary.html",
-        {
-            "part": task.part,
-            "task": task,
-            "section": "theme-vocabulary",
-            "themes": themes,
-            "theme_count": len(themes),
-            "phrase_count": sum(item["phrase_count"] for item in themes),
-            "batch_count": len(batches),
-            "summary": _theme_vocabulary_batch_summary(batches),
-            "theme_status_counts": _theme_vocabulary_status_counts(themes),
-            "review_url": (
-                next_batch["review_url"] if next_batch else ""
-            ),
-            "mixed_review_url": review_url(scope),
-        },
-    )
 
 
 def _selected_vocabulary_batch(values, batches):
@@ -2224,164 +2026,6 @@ def _vocabulary_lot_groups(groups, selected_batch):
     ]
 
 
-def _theme_vocabulary_detail_context(
-    request,
-    *,
-    task,
-    theme,
-    theme_data,
-    sections,
-    section,
-    directory_url,
-    back_label,
-    vocabulary_label,
-    hero_description,
-    pathways_description,
-    label_batches_by_section=True,
-):
-    phrases = list(
-        _theme_vocabulary_phrases(task, theme)
-        .select_related("category")
-        .order_by("order", "pk")
-    )
-    learned_phrase_ids = set(
-        ThemeVocabularyProgress.objects.filter(
-            user=request.user,
-            phrase_id__in=[phrase.pk for phrase in phrases],
-        ).values_list("phrase_id", flat=True)
-    )
-    for phrase in phrases:
-        phrase.is_explicitly_learned = phrase.pk in learned_phrase_ids
-        if (task.part.slug, task.slug) == content_module.QUESTION_BANK_TASK:
-            phrase.progress_url = reverse(
-                "study:tache_two_theme_vocabulary_progress",
-                args=[theme_data.slug, phrase.pk],
-            )
-        else:
-            phrase.progress_url = reverse(
-                "study:theme_vocabulary_progress",
-                args=[
-                    task.part.slug,
-                    task.slug,
-                    theme.slug,
-                    phrase.pk,
-                ],
-            )
-    phrases_by_category = {
-        section_data["category"]: [] for section_data in sections
-    }
-    for phrase in phrases:
-        phrases_by_category.setdefault(phrase.category.name, []).append(phrase)
-    phrase_sections = [
-        {
-            **section_data,
-            "phrases": phrases_by_category[section_data["category"]],
-        }
-        for section_data in sections
-    ]
-
-    scope = _theme_vocabulary_scope(task, theme)
-    batches = _review_batches(scope, request.user)
-    if label_batches_by_section:
-        for batch, section_data in zip(batches, sections):
-            batch["title"] = section_data["title"]
-    next_batch = next(
-        (batch for batch in batches if batch["is_next"]),
-        None,
-    )
-    lot_context = _vocabulary_lot_context(
-        request, batches, "theme-vocabulary-recall-catalog",
-    )
-    phrase_sections = _vocabulary_lot_groups(
-        phrase_sections, lot_context["selected_batch"],
-    )
-    catalog_phrases = [
-        phrase for group in phrase_sections for phrase in group["phrases"]
-    ]
-    catalog_learned_count = sum(
-        phrase.is_explicitly_learned for phrase in catalog_phrases
-    )
-    return {
-        **lot_context,
-        "part": task.part,
-        "task": task,
-        "section": section,
-        "theme": theme,
-        "theme_data": theme_data,
-        "theme_title": (
-            theme_data.name
-            if hasattr(theme_data, "name")
-            and (task.part.slug, task.slug)
-            == content_module.QUESTION_BANK_TASK
-            else theme.display_name
-        ),
-        "theme_icon": theme_data.icon,
-        "directory_url": directory_url,
-        "back_label": back_label,
-        "vocabulary_label": vocabulary_label,
-        "hero_description": hero_description,
-        "pathways_description": pathways_description,
-        "phrase_count": len(phrases),
-        "learned_summary": progress_summary(
-            total=len(phrases),
-            started=len(learned_phrase_ids),
-            completed=len(learned_phrase_ids),
-        ),
-        "unlearned_count": len(phrases) - len(learned_phrase_ids),
-        "catalog_phrase_count": len(catalog_phrases),
-        "catalog_learned_count": catalog_learned_count,
-        "catalog_unlearned_count": len(catalog_phrases) - catalog_learned_count,
-        "phrase_sections": phrase_sections,
-        "review_batches": batches,
-        "summary": _theme_vocabulary_batch_summary(batches),
-        "review_url": next_batch["review_url"] if next_batch else "",
-        "mixed_review_url": review_url(scope),
-    }
-
-
-def tache_two_theme_vocabulary_detail(request, theme_slug):
-    task = _route_task("eo", "tache-2", request=request)
-    taxonomy, _subject_mapping = (
-        catalogue.tache_two_subject_themes()
-    )
-    theme_data = next(
-        (item for item in taxonomy if item.slug == theme_slug),
-        None,
-    )
-    if theme_data is None:
-        raise Http404
-    theme = get_object_or_404(
-        Theme,
-        task=task,
-        slug=f"tache-2-{theme_slug}",
-        is_active=True,
-    )
-    return render(
-        request,
-        "study/vocabulary/theme_vocabulary_detail.html",
-        _theme_vocabulary_detail_context(
-            request,
-            task=task,
-            theme=theme,
-            theme_data=theme_data,
-            sections=TACHE_TWO_THEME_VOCABULARY_SECTIONS,
-            section="theme-vocabulary",
-            directory_url=reverse("study:tache_two_theme_vocabulary"),
-            back_label="Tous les thèmes",
-            vocabulary_label="Vocabulaire par thème",
-            hero_description=(
-                "Apprenez les éléments utiles, puis combinez-les pour mener "
-                "une interaction souple plutôt que réciter une liste de "
-                "questions."
-            ),
-            pathways_description=(
-                "Commencez par les mots, passez aux expressions, puis "
-                "entraînez-vous à produire des fragments de questions."
-            ),
-        ),
-    )
-
-
 def _update_theme_vocabulary_progress(
     request,
     *,
@@ -2439,31 +2083,6 @@ def _update_theme_vocabulary_progress(
 
 
 @require_POST
-def tache_two_theme_vocabulary_progress(request, theme_slug, phrase_pk):
-    task = _route_task("eo", "tache-2", request=request)
-    theme = get_object_or_404(
-        Theme,
-        task=task,
-        slug=f"tache-2-{theme_slug}",
-        is_active=True,
-    )
-    phrase = get_object_or_404(
-        _theme_vocabulary_phrases(task, theme),
-        pk=phrase_pk,
-    )
-    return _update_theme_vocabulary_progress(
-        request,
-        task=task,
-        theme=theme,
-        phrase=phrase,
-        return_url=reverse(
-            "study:tache_two_theme_vocabulary_detail",
-            args=[theme_slug],
-        ),
-    )
-
-
-@require_POST
 def theme_vocabulary_progress(
     request,
     part_slug,
@@ -2472,9 +2091,7 @@ def theme_vocabulary_progress(
     phrase_pk,
 ):
     task = _route_task(part_slug, task_slug, request=request)
-    if is_retired_vocabulary_task(task.part.slug, task.slug):
-        raise Http404
-    if (task.part.slug, task.slug) == content_module.QUESTION_BANK_TASK:
+    if is_retired_vocabulary_task(task.part.slug, task.slug, theme_only=True):
         raise Http404
     theme = get_object_or_404(
         Theme,
@@ -3109,7 +2726,7 @@ def task_memory_detail(request, part_slug, task_slug, memory_number):
             task_slug=task.slug,
         )
     if (task.part.slug, task.slug) == content_module.QUESTION_BANK_TASK:
-        return redirect("study:tache_two_theme_vocabulary")
+        return redirect("study:task_browse", task.part.slug, task.slug)
     memories = _load_task_memoires(task)
     question_bank = _memory_by_number(memories, memory_number)
     return render(
@@ -3129,7 +2746,7 @@ def task_memory_progress(request, part_slug, task_slug, memory_number):
     if (task.part.slug, task.slug) == content_module.EE_TACHE_THREE_TASK:
         return redirect("study:ee_formulations")
     if (task.part.slug, task.slug) == content_module.QUESTION_BANK_TASK:
-        return redirect("study:tache_two_theme_vocabulary")
+        return redirect("study:task_browse", task.part.slug, task.slug)
     memories = _load_task_memoires(task)
     memory = _memory_by_number(memories, memory_number)
     question_key = request.POST.get("question_key", "").strip()
@@ -4740,13 +4357,8 @@ def phrases(
             "study/shared/coming_soon.html",
             {"part": task.part, "task": task},
         )
-    if task and is_retired_vocabulary_task(task.part.slug, task.slug):
+    if task and is_retired_vocabulary_task(task.part.slug, task.slug, theme_only=True):
         raise Http404
-    if task and (
-        task.part.slug,
-        task.slug,
-    ) == content_module.QUESTION_BANK_TASK:
-        return redirect("study:tache_two_theme_vocabulary")
     if vocabulary_theme_slug and task is None:
         raise Http404
     if vocabulary_theme_slug and category_slug:

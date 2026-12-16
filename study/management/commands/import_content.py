@@ -42,6 +42,7 @@ from study.models import (
     Family,
     Phrase,
     PhraseCategory,
+    PhraseTier,
     PersonalResponse,
     PersonalWritingResponse,
     Prompt,
@@ -150,11 +151,6 @@ class Command(BaseCommand):
                 tache_two_responses
             )
         )
-        tache_two_theme_vocabulary = (
-            content.parse_tache_two_theme_vocabulary(
-                tache_two_responses
-            )
-        )
         comprehension_tests = content.load_comprehension_tests()
         comprehension_vocabulary = content.parse_comprehension_vocabulary(
             comprehension_tests
@@ -163,7 +159,6 @@ class Command(BaseCommand):
             *phrases,
             *subject_vocabulary,
             *tache_two_vocabulary,
-            *tache_two_theme_vocabulary,
             *(item.phrase for item in comprehension_vocabulary),
         ]
         phrase_id_locations = {}
@@ -1326,11 +1321,14 @@ class Command(BaseCommand):
         seen_phrases = {phrase.pk for phrase in phrase_by_id.values()}
         prompt_sources = Prompt.objects.filter(phrases__isnull=False).order_by()
         written = Q(vocabulary_theme__task__part__slug="ee")
-        # A retired written asset can still be the only definition for an
-        # existing oral or comprehension card. Keep its non-written links.
+        # A retired catalogue can still be the only definition for a card
+        # shared with another active oral or comprehension source.
+        surviving_themes = active_phrases(Phrase.objects.filter(tier=PhraseTier.THEME))
         retained = dict(
             Phrase.objects.filter(
-                written | Q(pk__in=prompt_sources.filter(theme__task__part__slug="ee").values("phrases")),
+                written
+                | Q(pk__in=prompt_sources.filter(theme__task__part__slug="ee").values("phrases"))
+                | Q(pk__in=surviving_themes.values("pk")),
             ).filter(
                 Q(pk__in=prompt_sources.exclude(theme__task__part__slug="ee").values("phrases"))
                 | Q(source_questions__isnull=False)

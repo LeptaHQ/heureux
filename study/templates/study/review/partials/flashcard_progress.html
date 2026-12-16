@@ -6,7 +6,6 @@
       class="flashcard-deck__progress-value"
       data-flashcard-progress
       {% if deck == "notes" %}data-study-progress{% endif %}
-      {% if deck == "theme-vocabulary" %}data-theme-vocabulary-deck-progress{% endif %}
       {% if deck == "review" %}id="review-progress"{% endif %}
       role="status"
       aria-live="polite"
@@ -17,7 +16,6 @@
       class="flashcard-deck__progress-fill"
       data-flashcard-progress-bar
       {% if deck == "notes" %}data-study-progress-bar{% endif %}
-      {% if deck == "theme-vocabulary" %}data-theme-vocabulary-deck-progress-bar{% endif %}
       {% if deck == "review" %}id="progress"{% endif %}
     ></span>
   </span>

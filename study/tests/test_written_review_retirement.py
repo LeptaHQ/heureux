@@ -9,7 +9,7 @@ from study.management.commands.import_content import Command
 from study.models import (
     Annotation, Card, CardState, CardType, Phrase, PhraseCategory, PhraseTier,
     PersonalResponse, Rating, ReviewLog, ReviewSession, Theme,
-    ThemeVocabularyProgress, WritingSimulationAttempt, WrittenResponseCompletion,
+    ThemeVocabularyProgress, WrittenResponseCompletion,
 )
 from study.review.progress import subject_progress_by_response
 from study.review.queue import scoped_cards
@@ -135,7 +135,7 @@ class WrittenReviewMigrationTests(TransactionTestCase):
         unclaimed = Card.objects.create(
             card_type=CardType.SPINE, response=finished.response, subject_completed_at=now,
         )
-        oral_task = factories.make_task(factories.make_part("eo"), "tache-2")
+        oral_task = factories.make_task(factories.make_part("eo"), "tache-1")
         oral = factories.make_spine_card(user=user, theme=factories.make_theme("oral", task=oral_task))
         oral_prompt = oral.response.prompts.get()
         ee_prompt = finished.response.prompts.get()
@@ -178,8 +178,8 @@ class WrittenReviewMigrationTests(TransactionTestCase):
         bookmark = self.legacy_apps.get_model("study", "SubjectBookmark").objects.create(
             user_id=user.pk, response_id=finished.response_id,
         )
-        attempt = WritingSimulationAttempt.objects.create(
-            user=user, task=task, prompt=ee_prompt, body="Mon texte", deadline_at=now,
+        attempt = self.legacy_apps.get_model("study", "WritingSimulationAttempt").objects.create(
+            user_id=user.pk, task_id=task.pk, prompt_id=ee_prompt.pk, body="Mon texte", deadline_at=now,
         )
 
         MigrationExecutor(connection).migrate([("study", "0083_retire_written_review")])
@@ -189,7 +189,6 @@ class WrittenReviewMigrationTests(TransactionTestCase):
             {(user.pk, finished.response_id, now), (user.pk, historic.response_id, now),
              (None, unclaimed.response_id, now)},
         )
-        self.assertEqual(subject_progress_by_response(user, [practiced.response_id])[practiced.response_id].status, "new")
         self.assertEqual(set(Card.objects.values_list("pk", flat=True)), {oral.pk, shared_card.pk, comp_card.pk})
         self.assertEqual(set(ReviewLog.objects.values_list("pk", flat=True)), {log.pk for log in logs[2:]})
         self.assertEqual(set(Phrase.objects.values_list("pk", flat=True)), {shared.pk, comp.pk})
@@ -205,11 +204,14 @@ class WrittenReviewMigrationTests(TransactionTestCase):
         self.assertEqual((mixed.current_card_id, mixed.presentation_token, mixed.revisit_seen_card_ids),
                          (oral.pk, "oral-token", [oral.pk]))
 
+        executor = MigrationExecutor(connection)
+        executor.migrate(executor.loader.graph.leaf_nodes())
+        self.assertEqual(subject_progress_by_response(user, [practiced.response_id])[practiced.response_id].status, "new")
         command = Command()
         retained = command._import_phrases([], {})
         command._link_comprehension_vocabulary([], retained=retained)
         self.assertEqual(
-            list(scoped_cards({"part": "eo", "task": "tache-2", "kind": "theme_vocab"}, user=user)),
+            list(scoped_cards({"part": "eo", "task": oral_task.slug, "kind": "theme_vocab"}, user=user)),
             [shared_card],
         )
         self.assertEqual(list(scoped_cards({"kind": "vocab"}, user=user)), [comp_card])

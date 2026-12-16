@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-from django.db.models import Q
 from django.test import TestCase
 from django.test.utils import CaptureQueriesContext
 from django.db import connection
@@ -66,23 +65,6 @@ def legacy_task_counts(task):
             theme__task=task,
             phrases__is_active=True,
             phrases__tier=PhraseTier.SUBJECT,
-        )
-        .distinct()
-        .count(),
-        "theme_vocabulary_count": Phrase.objects.filter(
-            is_active=True,
-            tier=PhraseTier.THEME,
-        )
-        .filter(
-            Q(
-                source_prompts__is_active=True,
-                source_prompts__theme__is_active=True,
-                source_prompts__theme__task=task,
-            )
-            | Q(
-                vocabulary_theme__is_active=True,
-                vocabulary_theme__task=task,
-            )
         )
         .distinct()
         .count(),
@@ -159,7 +141,6 @@ class TaskContentCountsTests(TestCase):
         self.assertEqual(counts["functional_phrase_count"], 6)
         self.assertEqual(counts["subject_vocabulary_count"], 6)
         self.assertEqual(counts["subject_vocabulary_prompt_count"], 6)
-        self.assertEqual(counts["theme_vocabulary_count"], 6)
 
     def test_unavailable_tasks_read_as_zero_without_querying(self):
         with self.assertNumQueries(0):
@@ -174,7 +155,6 @@ class TaskContentCountsTests(TestCase):
                 "functional_phrase_count": 0,
                 "subject_vocabulary_count": 0,
                 "subject_vocabulary_prompt_count": 0,
-                "theme_vocabulary_count": 0,
                 "writing_sujet_ids": (),
                 "writing_sujet_category_count": 0,
                 "writing_sujet_response_count": 0,

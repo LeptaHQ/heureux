@@ -14,8 +14,8 @@ from study.review import scheduling as srs
 from study.accounts.services import provision_user_study_data
 from study.models import (
     Annotation, AnnotationKind, Card, CardType, MemoryQuestionProgress,
-    PersonalQuestionResponse, PersonalResponse, Phrase, Prompt, Rating,
-    Response, ReviewLog, Theme, ThemeVocabularyProgress,
+    PersonalQuestionResponse, PersonalResponse, Prompt, Rating,
+    Response, ReviewLog, Theme,
 )
 from study.tests import factories
 from study.tests.culture_fixtures import (
@@ -135,44 +135,16 @@ class LeisureSplitCorpusTests(SimpleTestCase):
                         original["row"].get(field, ""),
                     )
 
-    def test_all_previous_vocabulary_dictionaries_survive_unchanged(self):
-        snapshot = read(ROOT / "question_bank_history/leisure_vocabulary.json")["themes"]
-        self.assertEqual(
-            fingerprint(snapshot),
-            "93e87927d494965c53884bc83a632eca8870f4c1a6a909e78935278e6e25213b",
-        )
-        entries = [
-            entry for path in content.TACHE_TWO_THEME_VOCABULARY_DIR.glob("*.json")
-            for entry in read(path)["entries"]
-        ]
-        self.assertEqual(len(entries), 810)
-        by_id = {entry["id"]: entry for entry in entries}
-        self.assertEqual(len(by_id), 810)
-        originals = [entry for theme in snapshot for entry in theme["entries"]]
-        self.assertEqual(len(originals), 90)
-        for original in originals:
-            self.assertEqual(by_id[original["id"]], original)
-
     def test_the_fourteen_unrelated_learning_collections_remain_exact(self):
         memories = {
             path.name: read(path)
             for path in ROOT.glob("master_question_bank_*.json")
             if int(path.stem.rsplit("_", 1)[1]) not in NUMBERS.values()
         }
-        vocabulary = {
-            path.name: read(path)
-            for path in content.TACHE_TWO_THEME_VOCABULARY_DIR.glob("*.json")
-            if path.stem not in NUMBERS
-        }
         self.assertEqual(len(memories), 14)
-        self.assertEqual(len(vocabulary), 14)
         self.assertEqual(
             fingerprint(memories),
             "9edb7ab6a41afc4c4e9d07f3dfd9749b38f05d9cf0730fd693e95973f18d788b",
-        )
-        self.assertEqual(
-            fingerprint(vocabulary),
-            "7ac9ee3ad225d4eeb58cb33e125a55fb905b1405782c14e49766ddbcd2b7c4f1",
         )
 
 
@@ -269,32 +241,6 @@ class LeisureSplitPreservationTests(TestCase):
                 ),
             ])
 
-        destination_by_phrase = {
-            entry["id"]: path.stem
-            for path in content.TACHE_TWO_THEME_VOCABULARY_DIR.glob("*.json")
-            for entry in read(path)["entries"]
-        }
-        vocabulary_destinations = {}
-        snapshots = read(ROOT / "question_bank_history/leisure_vocabulary.json")["themes"]
-        for snapshot in snapshots:
-            old_prompt = Prompt.objects.filter(
-                content_key__in=keys, theme=old_themes[snapshot["theme"]],
-            ).first()
-            for entry in snapshot["entries"]:
-                slug = destination_by_phrase[entry["id"]]
-                if slug in vocabulary_destinations.values():
-                    continue
-                phrase = Phrase.objects.get(phrase_id=entry["id"])
-                phrase.source_prompts.set([old_prompt])
-                marker = ThemeVocabularyProgress.objects.create(user=user, phrase=phrase)
-                card = Card.objects.get(
-                    user=user, phrase=phrase, card_type=CardType.PHRASE_PRODUCTION,
-                )
-                srs.review(card, Rating.GOOD)
-                records.extend([marker, card])
-                reviewed_cards.append(card)
-                vocabulary_destinations[phrase.pk] = slug
-        self.assertEqual(set(vocabulary_destinations.values()), set(NUMBERS))
         before = [type(row).objects.filter(pk=row.pk).values().get() for row in records]
         reviews = list(ReviewLog.objects.filter(card__in=reviewed_cards).values())
 
@@ -319,13 +265,6 @@ class LeisureSplitPreservationTests(TestCase):
         states = _memory_progress(user, banks)
         for number, expected in learned.items():
             self.assertEqual(states[number]["completed_keys"], expected)
-        for phrase_pk, slug in vocabulary_destinations.items():
-            self.assertEqual(
-                set(Phrase.objects.get(pk=phrase_pk).source_prompts.values_list(
-                    "theme__slug", flat=True,
-                )),
-                {f"tache-2-{slug}"},
-            )
         self.client.force_login(user)
         page = self.client.get(reverse("study:task_browse", args=["eo", "tache-2"]))
         self.assertEqual(page.status_code, 200)

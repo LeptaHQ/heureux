@@ -189,7 +189,6 @@ class ExpressionNavigationBrowserTests(StaticLiveServerTestCase):
         call_command("import_content", stdout=StringIO())
         destinations = (
             ("eo", "tache-2", (
-                ("Vocabulaire par thème", reverse("study:tache_two_theme_vocabulary")),
                 ("Sujets", reverse("study:task_browse", args=["eo", "tache-2"])),
             )),
             ("eo", "tache-3", (

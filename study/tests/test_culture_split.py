@@ -14,8 +14,8 @@ from study.review import scheduling as srs
 from study.accounts.services import provision_user_study_data
 from study.models import (
     Annotation, AnnotationKind, Card, CardType, MemoryQuestionProgress,
-    PersonalQuestionResponse, PersonalResponse, Phrase, Prompt, Rating,
-    Response, ReviewLog, Theme, ThemeVocabularyProgress,
+    PersonalQuestionResponse, PersonalResponse, Prompt, Rating,
+    Response, ReviewLog, Theme,
 )
 from study.tests import factories
 from study.tests.culture_fixtures import (
@@ -69,7 +69,7 @@ class CultureSplitCorpusTests(SimpleTestCase):
         }
         self.assertEqual(
             fingerprint([raw[group] for group in sorted(ALL_CULTURE_GROUPS)]),
-            "f2db35e90c0b836cc8917fa74c41a7b542edcc5ad4e7e47094d83380b77af9cd",
+            "689d247165c54f9e47bc42e088ef9db98eb63f6f0b794632eca2fd33f4fba3cc",
         )
 
     def test_museum_visit_develops_the_practical_details_and_aligns_every_piste(self):
@@ -246,29 +246,6 @@ class CultureSplitCorpusTests(SimpleTestCase):
             "26512e7e292f64b95518de03cb6f5ebcef4d24329aaab9a3e814040e954bd358",
         )
 
-    def test_all_ninety_original_vocabulary_entries_keep_their_exact_fields_and_ids(self):
-        originals = json.loads((
-            content.QUESTION_BANK_DIR / "question_bank_history/culture_vocabulary.json"
-        ).read_text())["themes"]
-        self.assertEqual(
-            fingerprint(originals),
-            "2462fbda3143e2ec1c0573d5fb6ed01990e82df6593ba7aa8a9f46afe1f1784d",
-        )
-        entries = [
-            entry for path in content.TACHE_TWO_THEME_VOCABULARY_DIR.glob("*.json")
-            for entry in json.loads(path.read_text())["entries"]
-        ]
-        by_id = {entry["id"]: entry for entry in entries}
-        self.assertEqual(len(entries), 810)
-        self.assertEqual(len(by_id), 810)
-        count = 0
-        for original in originals:
-            for entry in original["entries"]:
-                count += 1
-                self.assertEqual(by_id[entry["id"]], entry)
-        self.assertEqual(count, 90)
-
-
 class CultureSplitPreservationTests(TestCase):
     def test_import_twice_preserves_old_collection_ids_private_material_and_learning(self):
         call_command("import_content", stdout=StringIO())
@@ -318,19 +295,6 @@ class CultureSplitPreservationTests(TestCase):
             start_offset=0, end_offset=18, body="My saved culture note.", study_later=True,
         )
         records = [card, personal, annotation]
-        reviewed_cards = [card]
-        vocabulary = {}
-        for phrase_id, slug in (("artmc08", "culture-medias"), ("soreu13", "arts-loisirs")):
-            marker = ThemeVocabularyProgress.objects.create(
-                user=user, phrase=Phrase.objects.get(phrase_id=phrase_id),
-            )
-            phrase_card = Card.objects.get(
-                user=user, phrase=marker.phrase, card_type=CardType.PHRASE_PRODUCTION,
-            )
-            srs.review(phrase_card, Rating.GOOD)
-            reviewed_cards.append(phrase_card)
-            records.extend([marker, phrase_card])
-            vocabulary[marker.phrase_id] = slug
         learned = defaultdict(set)
         banks = {bank.number: bank for bank in content.load_question_banks()}
         for destination, origin in ((9, 10), (18, 9), (16, 9), (16, 10)):
@@ -349,7 +313,7 @@ class CultureSplitPreservationTests(TestCase):
                 ),
             ])
         before = [type(row).objects.filter(pk=row.pk).values().get() for row in records]
-        reviews = list(ReviewLog.objects.filter(card__in=reviewed_cards).values())
+        reviews = list(ReviewLog.objects.filter(card=card).values())
 
         call_command("import_content", stdout=StringIO())
         call_command("import_content", stdout=StringIO())
@@ -360,9 +324,7 @@ class CultureSplitPreservationTests(TestCase):
         )), response_ids)
         for row, expected in zip(records, before):
             self.assertEqual(type(row).objects.filter(pk=row.pk).values().get(), expected)
-        self.assertEqual(
-            list(ReviewLog.objects.filter(card__in=reviewed_cards).values()), reviews,
-        )
+        self.assertEqual(list(ReviewLog.objects.filter(card=card).values()), reviews)
         _, mapping = catalogue.tache_two_subject_themes()
         for current in Prompt.objects.filter(content_key__in=keys).select_related("theme"):
             self.assertEqual(current.theme.slug, f"tache-2-{mapping[current.content_key]}")
@@ -375,20 +337,12 @@ class CultureSplitPreservationTests(TestCase):
         states = _memory_progress(user, content.load_question_banks())
         for number, expected in learned.items():
             self.assertEqual(states[number]["completed_keys"], expected)
-        for phrase_pk, slug in vocabulary.items():
-            self.assertEqual(
-                set(Phrase.objects.get(pk=phrase_pk).source_prompts.values_list(
-                    "theme__slug", flat=True,
-                )),
-                {f"tache-2-{slug}"},
-            )
 
-    def test_the_five_collection_names_and_vocabulary_routes_are_available(self):
+    def test_the_five_collection_names_are_available_in_subjects(self):
         call_command("import_content", stdout=StringIO())
         user = factories.make_user("culture-directory")
         provision_user_study_data(user)
         self.client.force_login(user)
-        directory = self.client.get(reverse("study:tache_two_theme_vocabulary"))
         subjects = self.client.get(reverse("study:task_browse", args=["eo", "tache-2"]))
         for slug, label in (
             ("arts-loisirs", "Cours & ateliers"),
@@ -398,11 +352,4 @@ class CultureSplitPreservationTests(TestCase):
             ("loisirs-clubs-jeux", "Loisirs, clubs & jeux"),
         ):
             with self.subTest(theme=slug):
-                self.assertContains(directory, escape(label))
                 self.assertContains(subjects, escape(label))
-                detail = self.client.get(reverse(
-                    "study:tache_two_theme_vocabulary_detail", args=[slug],
-                ))
-                self.assertEqual(detail.status_code, 200)
-                self.assertEqual(detail.context["phrase_count"], 45)
-                self.assertEqual(len(detail.context["review_batches"]), 3)

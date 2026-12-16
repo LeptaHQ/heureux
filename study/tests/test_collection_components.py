@@ -19,29 +19,17 @@ class CollectionComponentTests(SimpleTestCase):
         )
         item = SimpleNamespace(
             summary=SimpleNamespace(progress=progress), theme=theme,
-            data=SimpleNamespace(name=theme.display_name, icon=theme.icon),
             url="/vocabulaire/?theme=famille&lot=1",
             section_counts=[{
                 "count": 2, "short_title": "mots", "title": "Mots utiles",
             }],
             progress_unit="lots terminés", phrase_count=4,
-            word_count=1, expression_count=2, fragment_count=1,
         )
         context = {
             "part": part, "task": task, "themes": [item],
             "summary": progress, "csrf_token": "a" * 64,
         }
         yield "task-card", "study/vocabulary/task_vocabulary.html", context
-        yield "theme-card", "study/vocabulary/theme_vocabulary_directory.html", context
-        for count in (0, 4):
-            fallback = SimpleNamespace(**{
-                **vars(item), "section_counts": [], "phrase_count": count,
-            })
-            yield (
-                f"theme-card-fallback-{count}",
-                "study/vocabulary/theme_vocabulary_directory.html",
-                {**context, "themes": [fallback]},
-            )
         memory = SimpleNamespace(
             number=1, icon="book", label="Collection 01", title="Mes projets",
             subtitle="Des questions utiles.", category_count=2, question_count=4,
@@ -124,17 +112,11 @@ class CollectionComponentTests(SimpleTestCase):
             for name, template, context in self.render_cases()
             if "card" in name
         }
-        for name in ("task-card", "theme-card"):
-            markup = cases[name]
-            self.assertIn("data-theme-vocabulary-directory-item", markup)
-            self.assertIn('data-theme-vocabulary-status="active"', markup)
-            self.assertIn('Famille &amp; &quot;amis&quot;', markup)
-        self.assertIn("<b>2</b> mots", cases["task-card"])
-        self.assertIn("<b>2</b> Mots utiles", cases["theme-card"])
-        self.assertIn("<b>0</b> fiches", cases["theme-card-fallback-0"])
-        self.assertIn("<b>1</b> mots", cases["theme-card-fallback-4"])
-        self.assertIn("<b>2</b> expressions", cases["theme-card-fallback-4"])
-        self.assertIn("<b>1</b> fragments", cases["theme-card-fallback-4"])
+        markup = cases["task-card"]
+        self.assertIn("data-theme-vocabulary-directory-item", markup)
+        self.assertIn('data-theme-vocabulary-status="active"', markup)
+        self.assertIn('Famille &amp; &quot;amis&quot;', markup)
+        self.assertIn("<b>2</b> mots", markup)
         self.assertIn(
             reverse("study:task_memory_detail", args=("eo", "tache-2", 1)),
             cases["memory-card"],

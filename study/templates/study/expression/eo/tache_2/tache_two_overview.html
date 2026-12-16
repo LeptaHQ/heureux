@@ -15,8 +15,6 @@
   </header>
 
   <div class="home-destinations area-section">
-    {% url 'study:tache_two_theme_vocabulary' as vocabulary_url %}
-    {% include "study/shared/partials/destination_link.html" with url=vocabulary_url title="Vocabulaire par thème" description="Des mots, expressions et fragments pour construire vos questions." icon="sparkles" tone="tache-3" title_id="theme-vocabulary-overview-panel-title" choice="vocabulary" only %}
     {% url 'study:task_browse' part.slug task.slug as subjects_url %}
     {% include "study/shared/partials/destination_link.html" with url=subjects_url title="Sujets" description="Les sujets complets, classés par thème." icon="file-text" tone="expression" title_id="subject-overview-panel-title" choice="subjects" only %}
   </div>

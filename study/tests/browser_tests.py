@@ -458,6 +458,55 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             self.page.get_by_role("button", name="Ouvrir sans code sur cet appareil", exact=True).click()
         expect(self.page.locator("[data-offline-shelf]")).to_be_visible()
 
+    def test_existing_offline_eo2_pack_loses_only_the_retired_page(self):
+        task = self._import_eo_tache_two_content()
+        theme = task.themes.get(slug="tache-2-sport")
+        url = reverse("study:offline_theme", args=["eo", task.slug, theme.slug])
+        self.open_offline_library()
+
+        def legacy_pack(route):
+            response = route.fetch()
+            data = response.json()
+            data["items"].append({"url": "", "title": "Vocabulaire", "html": "<p>Ancien lot</p>"})
+            route.fulfill(response=response, json=data)
+
+        self.page.route("**" + url, legacy_pack)
+        group = self.page.locator(f'[data-offline-tasks] details[data-task="{task.short_label}"]')
+        if not group.evaluate("group => group.open"):
+            group.locator("summary").click()
+        group.get_by_role("button", name="Télécharger " + theme.display_name).click()
+        expect(self.page.locator("[data-offline-status]")).to_contain_text("Téléchargement terminé", timeout=20000)
+        count = theme.prompts.filter(is_active=True, response__is_active=True).count()
+        pack = group.locator(".offline-open").filter(has_text=theme.display_name)
+        expect(pack).to_contain_text(f"{count + 1} fiches")
+        pack.click()
+        home = self.page.locator("[data-offline-home]")
+        expect(home).to_be_visible()
+        bookmarks = self.page.evaluate("""count => {
+            const account = localStorage.getItem("heureux:offline:account");
+            const { id } = history.state.offline;
+            const prefix = "heureux:reading:" + account + ":offline:" + id + ":";
+            const last = "heureux:offline:last:" + account;
+            localStorage.setItem(prefix + 0, JSON.stringify({paragraph: 2, fraction: 0}));
+            localStorage.setItem(prefix + count, JSON.stringify({paragraph: 3, fraction: 0}));
+            localStorage.setItem(last, JSON.stringify({id, index: count}));
+            return [prefix + 0, prefix + count, last];
+        }""", count)
+        home.click()
+        self.page.reload()
+        expect(pack).to_contain_text(f"{count} fiches")
+        self.assertEqual(
+            self.page.evaluate("keys => keys.map(key => JSON.parse(localStorage.getItem(key)))", bookmarks),
+            [{"paragraph": 2, "fraction": 0}, None, None],
+        )
+        if not group.evaluate("group => group.open"):
+            group.locator("summary").click()
+        pack.click()
+        self.page.locator("[data-offline-deduplicate]").uncheck()
+        choices = self.page.locator("[data-offline-contents] .offline-open")
+        expect(choices).to_have_count(count)
+        expect(choices.filter(has_text="Vocabulaire")).to_have_count(0)
+
     def test_offline_library_reopens_encrypted_pages_and_resumes_without_a_connection(self):
         task = factories.make_task(factories.make_part("ee"), "tache-2")
         sujet = factories.make_writing_sujet(task, slug="avril-combinaison-4", order=1)
@@ -727,54 +776,6 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             self.assertGreaterEqual(geometry["inputWidth"], 180)
         self.assert_no_horizontal_overflow()
 
-    def assert_no_theme_vocabulary_action_overlap(self, card):
-        overlapping_text = card.evaluate(
-            """
-            card => {
-              const example = card.querySelector(".phrase__ex");
-              const walker = document.createTreeWalker(
-                example,
-                NodeFilter.SHOW_TEXT
-              );
-              const textRects = [];
-              let node;
-              while ((node = walker.nextNode())) {
-                if (!node.textContent.trim()) continue;
-                const range = document.createRange();
-                range.selectNodeContents(node);
-                textRects.push(...range.getClientRects());
-              }
-              const actionRects = [
-                card.querySelector(".flashcard-deck__card-meta"),
-                card.querySelector(".theme-vocabulary-learn-check"),
-              ].map(element => element.getBoundingClientRect());
-              return textRects.flatMap(text => actionRects
-                .filter(action =>
-                  text.left < action.right
-                  && text.right > action.left
-                  && text.top < action.bottom
-                  && text.bottom > action.top
-                )
-                .map(action => ({
-                  text: {
-                    left: text.left,
-                    right: text.right,
-                    top: text.top,
-                    bottom: text.bottom,
-                  },
-                  action: {
-                    left: action.left,
-                    right: action.right,
-                    top: action.top,
-                    bottom: action.bottom,
-                  },
-                }))
-              );
-            }
-            """
-        )
-        self.assertEqual(overlapping_text, [])
-
     def touch_swipe(self, locator, from_x, to_x, y):
         locator.evaluate(
             """
@@ -884,15 +885,11 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             theme_by_name,
             family_by_name,
         )
-        prompt_index = command._import_prompts(
+        command._import_prompts(
             responses,
             response_by_key,
             theme_by_name,
             family_by_name,
-        )
-        command._import_phrases(
-            content.parse_tache_two_theme_vocabulary(responses),
-            prompt_index,
         )
         command._sync_cards(response_by_key, user=self.user)
         return task_by_slug["eo/tache-2"]
@@ -6445,508 +6442,6 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             "3px",
         )
 
-    def test_tache_two_theme_vocabulary_is_structured_on_desktop_and_mobile(
-        self,
-    ):
-        self._import_eo_tache_two_content()
-        part_path = reverse("study:part_detail", args=["eo"])
-        overview_path = reverse("study:task_detail", args=["eo", "tache-2"])
-        directory_path = reverse("study:tache_two_theme_vocabulary")
-        subjects_path = reverse("study:task_browse", args=["eo", "tache-2"])
-        expected_detail_path = reverse(
-            "study:tache_two_theme_vocabulary_detail",
-            args=["arrivee"],
-        )
-
-        self.page.set_viewport_size({"width": 1280, "height": 850})
-        self.page.goto(self.live_server_url + part_path)
-        task_card = self.page.locator(
-            f'.home-destination[href="{overview_path}"]'
-        ).first
-        task_card.wait_for()
-        self.assertEqual(task_card.locator(".deck__progress-copy").count(), 0)
-        self.page.goto(self.live_server_url + overview_path)
-        self.page.get_by_role(
-            "heading",
-            name="Tâche 2",
-            exact=True,
-        ).wait_for()
-        self.assertEqual(self.page.locator("[data-prompt-copy], .eo2-guidelines").count(), 0)
-        overview_panels = self.page.locator(
-            "[data-task-choice]"
-        )
-        self.assertEqual(overview_panels.count(), 2)
-        self.assertEqual(
-            len(
-                self.page.locator(".home-destinations").evaluate(
-                    "element => getComputedStyle(element)"
-                    ".gridTemplateColumns.split(' ')"
-                )
-            ),
-            2,
-        )
-        self.assertEqual(
-            overview_panels.nth(0).locator(".home-destination__copy > strong").filter(
-                has_text="Vocabulaire par thème",
-            ).count(),
-            1,
-        )
-        self.assertEqual(
-            overview_panels.nth(1).locator(".home-destination__copy > strong").filter(
-                has_text="Sujets",
-            ).count(),
-            1,
-        )
-        self.assertEqual(
-            overview_panels.nth(0).get_attribute("href"),
-            directory_path,
-        )
-        self.assertEqual(
-            overview_panels.nth(1).get_attribute("href"),
-            subjects_path,
-        )
-        overview_nav = self.page.locator(".task-nav")
-        self.assertEqual(overview_nav.locator("a").count(), 3)
-        self.assertEqual(
-            overview_nav.locator("a.is-active").inner_text(),
-            "Vue d'ensemble",
-        )
-        self.assertEqual(
-            self.page.locator("[data-collection-view-toggle]").count(),
-            0,
-        )
-
-        self.page.set_viewport_size({"width": 320, "height": 700})
-        self.assertEqual(
-            len(
-                self.page.locator(".home-destinations").evaluate(
-                    "element => getComputedStyle(element)"
-                    ".gridTemplateColumns.split(' ')"
-                )
-            ),
-            1,
-        )
-        self.assert_no_horizontal_overflow()
-
-        self.page.set_viewport_size({"width": 1280, "height": 850})
-        overview_panels.nth(0).click()
-        self.page.wait_for_url(self.live_server_url + directory_path)
-        self.page.get_by_role(
-            "heading",
-            name="Vocabulaire par thème",
-            exact=True,
-        ).wait_for()
-        self.assertEqual(
-            [int(value) for value in self.page.locator(
-                ".memory-overview-hero__metrics dd"
-            ).all_text_contents()],
-            [18, 810, 54],
-        )
-        directory_nav = self.page.locator(".task-nav")
-        self.assertEqual(directory_nav.locator("a").count(), 3)
-        self.assertEqual(
-            directory_nav.locator("a.is-active").inner_text(),
-            "Vocabulaire par thème",
-        )
-        cards_toggle = self.page.get_by_role("button", name="Cartes")
-        table_toggle = self.page.get_by_role("button", name="Tableau")
-        table_header = self.page.locator(".collection-table-header--memories")
-        self.assertEqual(table_toggle.get_attribute("aria-pressed"), "true")
-        cards_toggle.click()
-        self.assertEqual(cards_toggle.get_attribute("aria-pressed"), "true")
-        self.assertEqual(
-            self.page.locator("html").get_attribute(
-                "data-collection-view-mode"
-            ),
-            "cards",
-        )
-        theme_entries = self.page.locator(".theme-vocabulary-entry.memory-entry")
-        self.assertEqual(theme_entries.count(), 18)
-        labels = [label.strip() for label in theme_entries.locator("h2").all_text_contents()]
-        for label in (
-            "Sorties, visites & bonnes adresses",
-            "Cours & ateliers",
-            "Cinéma, spectacles & festivals",
-            "Loisirs, clubs & jeux",
-        ):
-            self.assertIn(label, labels)
-        first_theme_entry = theme_entries.first
-        self.assertLess(
-            first_theme_entry.bounding_box()["width"],
-            self.page.locator("main").bounding_box()["width"] * 0.65,
-        )
-        self.assertEqual(
-            first_theme_entry.get_attribute("href"),
-            expected_detail_path,
-        )
-        self.assert_no_horizontal_overflow()
-
-        table_toggle.click()
-        self.assertEqual(table_toggle.get_attribute("aria-pressed"), "true")
-        self.assertEqual(
-            self.page.locator("html").get_attribute(
-                "data-collection-view-mode"
-            ),
-            "table",
-        )
-        self.assertTrue(table_header.is_visible())
-        self.assertLessEqual(first_theme_entry.bounding_box()["height"], 170)
-        self.assert_no_horizontal_overflow()
-
-        self.page.set_viewport_size({"width": 320, "height": 700})
-        self.assertEqual(theme_entries.count(), 18)
-        self.assert_no_horizontal_overflow()
-
-        self.page.set_viewport_size({"width": 1280, "height": 850})
-        first_theme_title = first_theme_entry.locator("h2").inner_text()
-        first_theme_entry.click()
-        self.page.wait_for_url(self.live_server_url + expected_detail_path)
-        self.page.get_by_role("heading", name=first_theme_title).wait_for()
-        hero_border = self.page.locator(".theme-vocabulary-hero").evaluate(
-            """
-            hero => {
-              const style = getComputedStyle(hero);
-              return {
-                topWidth: style.borderTopWidth,
-                topColor: style.borderTopColor,
-                sideWidth: style.borderLeftWidth,
-                sideColor: style.borderLeftColor,
-              };
-            }
-            """
-        )
-        self.assertEqual(hero_border["topWidth"], hero_border["sideWidth"])
-        self.assertEqual(hero_border["topColor"], hero_border["sideColor"])
-        detail_nav = self.page.locator(".task-nav")
-        self.assertEqual(detail_nav.locator("a").count(), 3)
-        self.assertEqual(
-            detail_nav.locator("a.is-active").inner_text(),
-            "Vocabulaire par thème",
-        )
-        self.open_vocabulary_lots(3)
-        batch_layout = self.page.locator(".batch-card").evaluate_all(
-            """
-            cards => cards.map(card => {
-              const cardBox = card.getBoundingClientRect();
-              const statusBox = card.querySelector(
-                '.batch-card__count'
-              ).getBoundingClientRect();
-              return {
-                width: cardBox.width,
-                statusContained:
-                  statusBox.left >= cardBox.left
-                  && statusBox.right <= cardBox.right,
-              };
-            })
-            """
-        )
-        self.assertTrue(
-            all(item["width"] > 250 for item in batch_layout)
-        )
-        self.assertTrue(
-            all(item["statusContained"] for item in batch_layout)
-        )
-        self.assertEqual(
-            self.page.locator(".theme-vocabulary-group").count(),
-            3,
-        )
-        self.assertEqual(
-            self.page.locator(".theme-vocabulary-group__count")
-            .all_text_contents(),
-            ["15 fiches", "15 fiches", "15 fiches"],
-        )
-        self.assertEqual(
-            self.page.locator(".theme-vocabulary-phrase").count(),
-            45,
-        )
-        learned_forms = self.page.locator(
-            "[data-theme-vocabulary-progress-form]"
-        )
-        self.assertEqual(learned_forms.count(), 45)
-        first_learned_button = learned_forms.first.locator("button")
-        self.assertEqual(
-            first_learned_button.get_attribute("aria-checked"),
-            "false",
-        )
-        self.assertEqual(
-            self.page.locator(".theme-vocabulary-phrase [data-read-aloud]")
-            .count(),
-            45,
-        )
-        self.assertTrue(
-            self.page.locator(
-                ".theme-vocabulary-phrase [data-read-aloud]"
-            ).first.is_enabled()
-        )
-        with self.page.expect_response(
-            lambda response: "/progression/" in response.url
-        ) as learned_response:
-            first_learned_button.click()
-        self.assertTrue(learned_response.value.ok)
-        self.page.wait_for_function(
-            """
-            () => document.querySelector(
-              '[data-theme-vocabulary-progress-form] button'
-            )?.getAttribute('aria-checked') === 'true'
-            """
-        )
-        self.assertTrue(
-            self.page.locator(".theme-vocabulary-phrase").first.evaluate(
-                "card => card.classList.contains('is-learned')"
-            )
-        )
-        self.assertEqual(
-            self.page.locator(
-                "[data-theme-vocabulary-learned-count]"
-            ).inner_text(),
-            "1",
-        )
-        self.page.evaluate(
-            """
-            () => {
-              const originalFetch = window.fetch.bind(window);
-              window.__themeProgressActive = 0;
-              window.__themeProgressMaxActive = 0;
-              window.fetch = (input, init) => {
-                const url = typeof input === "string" ? input : input.url;
-                if (!url.includes("/progression/")) {
-                  return originalFetch(input, init);
-                }
-                window.__themeProgressActive += 1;
-                window.__themeProgressMaxActive = Math.max(
-                  window.__themeProgressMaxActive,
-                  window.__themeProgressActive
-                );
-                return new Promise(resolve => setTimeout(resolve, 80))
-                  .then(() => originalFetch(input, init))
-                  .finally(() => {
-                    window.__themeProgressActive -= 1;
-                  });
-              };
-            }
-            """
-        )
-        learned_forms.nth(1).locator("button").click()
-        learned_forms.nth(2).locator("button").click()
-        self.page.wait_for_function(
-            """
-            () => document.querySelector(
-              '[data-theme-vocabulary-learned-count]'
-            )?.textContent.trim() === '3'
-            """
-        )
-        self.assertEqual(
-            self.page.evaluate("window.__themeProgressMaxActive"),
-            1,
-        )
-        detail_table_toggle = self.page.get_by_role("button", name="Tableau")
-        detail_cards_toggle = self.page.get_by_role("button", name="Cartes")
-        self.assertEqual(
-            detail_table_toggle.get_attribute("aria-pressed"),
-            "true",
-        )
-        self.assertTrue(
-            self.page.locator(
-                ".theme-vocabulary-catalog [data-collection-table-header]"
-            ).first.is_visible()
-        )
-        first_theme_phrase = self.page.locator(
-            ".theme-vocabulary-phrase"
-        ).first
-        self.assertIn(
-            "au moment de vous installer",
-            first_theme_phrase.locator(".phrase__ex").inner_text(),
-        )
-        self.assert_no_theme_vocabulary_action_overlap(first_theme_phrase)
-        self.assert_no_horizontal_overflow()
-
-        recall_controls = self.page.locator(
-            "[data-theme-vocabulary-recall]"
-        )
-        french_recall = self.page.locator(
-            '[data-theme-vocabulary-recall-column="french"]'
-        )
-        meaning_recall = self.page.locator(
-            '[data-theme-vocabulary-recall-column="meaning"]'
-        )
-        first_french = self.page.locator(
-            '[data-theme-vocabulary-recall-cell="french"]'
-        ).first
-        first_meaning = self.page.locator(
-            '[data-theme-vocabulary-recall-cell="meaning"]'
-        ).first
-        first_french_content = first_french.locator(
-            ".theme-vocabulary-recall__content"
-        )
-        first_meaning_content = first_meaning.locator(
-            ".theme-vocabulary-recall__content"
-        )
-        self.assertTrue(recall_controls.is_visible())
-        french_recall.click()
-        self.assertEqual(french_recall.get_attribute("aria-pressed"), "true")
-        self.assertEqual(first_french.get_attribute("role"), "button")
-        self.assertEqual(first_french.get_attribute("aria-pressed"), "false")
-        first_phrase_read = self.page.locator(
-            ".theme-vocabulary-phrase [data-read-aloud]"
-        ).first
-        self.assertTrue(first_phrase_read.is_enabled())
-        first_phrase_read.click()
-        self.assertEqual(first_french.get_attribute("aria-pressed"), "false")
-        first_phrase_read.click()
-        self.assertNotEqual(
-            first_french_content.evaluate(
-                "element => getComputedStyle(element).filter"
-            ),
-            "none",
-        )
-        first_french.click()
-        self.assertEqual(first_french.get_attribute("aria-pressed"), "true")
-        self.assertTrue(first_phrase_read.is_enabled())
-        self.assertEqual(
-            first_french_content.evaluate(
-                "element => getComputedStyle(element).filter"
-            ),
-            "none",
-        )
-
-        meaning_recall.click()
-        self.assertEqual(french_recall.get_attribute("aria-pressed"), "false")
-        self.assertEqual(meaning_recall.get_attribute("aria-pressed"), "true")
-        self.assertIsNone(first_french.get_attribute("role"))
-        self.assertEqual(first_meaning.get_attribute("aria-pressed"), "false")
-        self.assertNotEqual(
-            first_meaning_content.evaluate(
-                "element => getComputedStyle(element).filter"
-            ),
-            "none",
-        )
-        first_meaning.focus()
-        self.page.keyboard.press("Enter")
-        self.assertEqual(first_meaning.get_attribute("aria-pressed"), "true")
-        self.assertEqual(
-            first_meaning_content.evaluate(
-                "element => getComputedStyle(element).filter"
-            ),
-            "none",
-        )
-
-        detail_cards_toggle.click()
-        self.assertEqual(
-            self.page.locator("html").get_attribute(
-                "data-collection-view-mode"
-            ),
-            "cards",
-        )
-        self.page.locator(
-            "[data-theme-vocabulary-deck] [data-flashcard-flip]"
-        ).click()
-        self.assertTrue(first_meaning.is_visible())
-        self.assertTrue(recall_controls.is_visible())
-        self.assertEqual(first_meaning.get_attribute("role"), "button")
-        self.assertEqual(
-            first_meaning_content.evaluate(
-                "element => getComputedStyle(element).filter"
-            ),
-            "none",
-        )
-        visible_example = self.page.locator(
-            ".theme-vocabulary-phrase:not("
-            ".theme-vocabulary-card--inactive) "
-            "[data-flashcard-back] .phrase__ex"
-        ).inner_text()
-        self.page.evaluate(
-            """
-            () => {
-              window.__themeVocabularySpoken = [];
-              window.speechSynthesis.cancel = () => {};
-              window.speechSynthesis.resume = () => {};
-              window.speechSynthesis.speak = utterance => {
-                window.__themeVocabularySpoken.push(utterance.text);
-              };
-            }
-            """
-        )
-        first_phrase_read.click()
-        self.page.wait_for_function(
-            "() => window.__themeVocabularySpoken.length > 0"
-        )
-        self.assertEqual(
-            self.page.evaluate("window.__themeVocabularySpoken.join(' ')"),
-            visible_example,
-        )
-        first_phrase_read.click()
-        meaning_recall.click()
-        meaning_recall.click()
-        self.assertEqual(first_meaning.get_attribute("aria-pressed"), "false")
-        self.assertNotEqual(
-            first_meaning_content.evaluate(
-                "element => getComputedStyle(element).filter"
-            ),
-            "none",
-        )
-        first_meaning.click()
-        self.assertTrue(
-            self.page.locator(
-                ".theme-vocabulary-phrase:not("
-                ".theme-vocabulary-card--inactive) [data-flashcard-back]"
-            ).is_visible()
-        )
-        self.assertEqual(
-            first_meaning_content.evaluate(
-                "element => getComputedStyle(element).filter"
-            ),
-            "none",
-        )
-        visible_cards = self.page.locator(
-            ".theme-vocabulary-phrase"
-        ).evaluate_all(
-            """
-            cards => cards.filter(card => (
-              getComputedStyle(card).display !== 'none'
-              && card.getClientRects().length
-            )).length
-            """
-        )
-        self.assertEqual(visible_cards, 1)
-        active_card_box = self.page.locator(
-            ".theme-vocabulary-phrase:not("
-            ".theme-vocabulary-card--inactive)"
-        ).bounding_box()
-        main_box = self.page.locator("main").bounding_box()
-        self.assertLessEqual(
-            active_card_box["x"] + active_card_box["width"],
-            main_box["x"] + main_box["width"] + 1,
-        )
-        self.assert_no_horizontal_overflow()
-
-        self.page.set_viewport_size({"width": 320, "height": 700})
-        self.assertEqual(
-            self.page.locator(".theme-vocabulary-phrase").evaluate_all(
-                """
-                cards => cards.filter(card => (
-                  getComputedStyle(card).display !== 'none'
-                  && card.getClientRects().length
-                )).length
-                """
-            ),
-            1,
-        )
-        self.assertTrue(
-            self.page.locator(
-                "[data-theme-vocabulary-previous]"
-            ).is_visible()
-        )
-        self.assertTrue(
-            self.page.locator("[data-theme-vocabulary-next]").is_visible()
-        )
-        self.assert_no_horizontal_overflow()
-
-        self.page.set_viewport_size({"width": 1280, "height": 850})
-        self.page.get_by_role("link", name="Tous les thèmes").click()
-        self.page.wait_for_url(self.live_server_url + directory_path)
-        self.assertEqual(cards_toggle.get_attribute("aria-pressed"), "true")
-        self.assert_no_horizontal_overflow()
-
     def test_work_school_models_and_equivalents_show_matching_questions_notes_and_pistes(self):
         from study.tests.test_tache_two_work_school_review import REVIEWED_GROUPS
 
@@ -8554,7 +8049,13 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             expect(reset).to_be_visible()
             self.assert_no_horizontal_overflow()
 
-    def assert_reviewed_eo2_reorder_highlights(self, cases):
+    def test_revised_eo2_sport_and_party_questions_keep_public_highlights_on_both_surfaces(self):
+        self.assert_reviewed_eo2_reorder_highlights((
+            ("employee-yoga-colleague-organizer", {3: 3, 5: 5, 7: 7}),
+            ("new-quebec-resident-first-party", {3: 4, 6: 8, 8: 3}),
+        ), public_model=True)
+
+    def assert_reviewed_eo2_reorder_highlights(self, cases, *, public_model=False):
         from study.catalogue import registry as catalogue
         from study.notes.anchors import _render_questions
         from study.expression.eo.history import variant_annotation_key
@@ -8571,6 +8072,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 old = catalogue.tache_two_location_history()[group].revisions[-1]
                 previous = dialogue_response(old)
                 old_key = variant_annotation_key(prompt, previous, tache_two_dialogue=old)
+                if public_model:
+                    old_key = variant_annotation_key(prompt, dialogue_response(dialogues[key]))
                 detail = prompt_detail_url(prompt)
                 practice = review_url({
                     "part": "eo", "task": "tache-2", "kind": "spine",
@@ -8712,25 +8215,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         )
         self.page.set_viewport_size({"width": 1280, "height": 850})
         self.page.goto(self.live_server_url + overview_path)
-        theme_vocabulary_heading = self.page.get_by_role(
-            "link",
-            name="Vocabulaire par thème",
-            exact=True,
-        )
-        subject_heading = self.page.get_by_role(
-            "link",
-            name="Sujets",
-            exact=True,
-        )
-        theme_vocabulary_heading.wait_for()
-        subject_heading.wait_for()
-        self.assertLess(
-            abs(
-                theme_vocabulary_heading.bounding_box()["y"]
-                - subject_heading.bounding_box()["y"]
-            ),
-            2,
-        )
+        expect(self.page.get_by_role("link", name="Vocabulaire par thème")).to_have_count(0)
+        expect(self.page.locator('[data-task-choice="subjects"]')).to_be_visible()
         self.assertEqual(
             self.page.locator("[data-tache-two-subject-batch]").count(),
             0,
@@ -8763,44 +8249,20 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             subject_count,
         )
         self.assertEqual(self.page.get_by_role("note").count(), 0)
-        prompt_payload = json.loads(
-            self.page.locator("#tache-two-theme-prompts").text_content()
-        )
-        card_copy = self.page.locator(
-            '[data-subject-collection] [data-prompt-copy]'
-        ).first
-        card_prompt_key = card_copy.get_attribute("data-prompt-copy-key")
-        card_copy.evaluate("button => button.click()")
-        self.page.wait_for_function(
-            "expected => window.__subjectPromptCopied === expected",
-            arg=prompt_payload[card_prompt_key],
-        )
-        self.assertEqual(
-            self.page.evaluate("window.__subjectPromptCopied"),
-            prompt_payload[card_prompt_key],
-        )
-        self.assertEqual(self.page.url, self.live_server_url + index_path)
+        expect(self.page.locator('[data-subject-collection] [data-prompt-copy]')).to_have_count(0)
 
         self.page.set_viewport_size({"width": 320, "height": 700})
         self.assert_no_horizontal_overflow()
         self.page.set_viewport_size({"width": 1280, "height": 850})
-        self.page.get_by_role("button", name="Tableau").click()
         table_group = self.page.locator(
             f'[data-t1-table-theme]:has(a[href="{subject_path}"])'
         )
-        table_group.locator("summary").click()
+        if not table_group.evaluate("group => group.open"):
+            table_group.locator("summary").click()
         first_row = table_group.locator(
             f'[data-t1-table-subject]:has(a[href="{subject_path}"])'
         )
-        table_copy = first_row.locator("[data-prompt-copy]")
-        table_prompt_key = table_copy.get_attribute("data-prompt-copy-key")
-        self.page.evaluate("window.__subjectPromptCopied = null")
-        table_copy.click()
-        self.page.wait_for_function(
-            "expected => window.__subjectPromptCopied === expected",
-            arg=prompt_payload[table_prompt_key],
-        )
-        self.assertEqual(self.page.url, self.live_server_url + index_path)
+        expect(first_row.locator(".t1-table__questions")).to_contain_text("8")
         completion_gap = first_row.evaluate(
             """
             row => {
@@ -8872,11 +8334,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             0,
         )
         self.page.get_by_text("Progression du sujet", exact=True).wait_for()
-        self.page.get_by_role(
-            "link",
-            name="Pratiquer ce sujet",
-            exact=True,
-        ).wait_for()
+        expect(self.page.get_by_role("link", name="Pratiquer ce sujet", exact=True)).to_have_count(0)
         self.page.get_by_role("heading", name="Pistes", exact=True).wait_for()
         prompt_note = self.page.locator("details.eo2-prompt-note")
         expect(prompt_note).not_to_have_attribute("open", "")
@@ -8888,10 +8346,10 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(
             prompt_note.get_by_role("link", name="Modifier la note", exact=True)
         ).to_be_visible()
-        hints = self.page.locator(".subject-hints__list")
+        hints = self.page.locator(".subject-hints")
         hint_text = hints.inner_text()
-        self.assertGreaterEqual(hints.locator("[lang=fr]").count(), 5)
-        self.assertEqual(hints.locator("[lang=fr]").count(), hints.locator("[lang=en]").count())
+        for lang in ("fr", "en"):
+            expect(hints.locator(f".subject-hints__list [lang={lang}]")).to_have_count(8)
         self.assertEqual(
             self.page.get_by_role("link", name="Pratiquer les vocabs", exact=True).count(),
             0,
@@ -9006,16 +8464,13 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.assert_no_horizontal_overflow()
         self.page.set_viewport_size({"width": 1280, "height": 850})
 
-        self.page.get_by_role(
-            "link",
-            name="Pratiquer ce sujet",
-            exact=True,
-        ).click()
-        self.page.get_by_text(
-            "Questions d'interaction",
-            exact=True,
-        ).wait_for()
-        self.page.locator("[data-review-card]").click()
+        prompt = Prompt.objects.get(content_key="tache2:janvier:batch-01:subject-01")
+        self.page.goto(
+            self.live_server_url + reverse("study:review")
+            + f"?kind=spine&response={prompt.response_id}&prompt={prompt.pk}&reset=1"
+        )
+        self.page.locator("#card-front .prompt-text").wait_for()
+        self.page.locator("#reveal").click()
         self.page.get_by_text(
             "Quand puis-je venir chercher les meubles ?",
             exact=True,
@@ -9469,52 +8924,6 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 self.assert_no_horizontal_overflow()
         phrase.refresh_from_db()
         self.assertTrue(phrase.is_active)
-
-    def test_theme_vocabulary_group_heads_use_readable_small_type(self):
-        self._import_eo_tache_two_content()
-        self.page.set_viewport_size({"width": 1280, "height": 800})
-        self.page.goto(
-            self.live_server_url
-            + reverse(
-                "study:tache_two_theme_vocabulary_detail",
-                args=["arrivee"],
-            )
-        )
-        # Group heads label the table view; card mode folds them into cards.
-        self.page.get_by_role("button", name="Tableau").first.click()
-        group_head = self.page.locator(".theme-vocabulary-group__head").first
-        group_head.wait_for()
-
-        typography = group_head.evaluate(
-            """
-            element => {
-              const title = element.querySelector('h3');
-              const description = element.querySelector('p');
-              const count = element.querySelector(
-                '.theme-vocabulary-group__count'
-              );
-              return {
-                titleSize: parseFloat(getComputedStyle(title).fontSize),
-                descriptionSize: parseFloat(
-                  getComputedStyle(description).fontSize
-                ),
-                descriptionLineHeight: parseFloat(
-                  getComputedStyle(description).lineHeight
-                ),
-                countSize: parseFloat(getComputedStyle(count).fontSize),
-              };
-            }
-            """
-        )
-
-        self.assertGreaterEqual(typography["titleSize"], 16)
-        self.assertGreaterEqual(typography["descriptionSize"], 13)
-        self.assertGreaterEqual(
-            typography["descriptionLineHeight"],
-            typography["descriptionSize"] * 1.3,
-        )
-        self.assertGreaterEqual(typography["countSize"], 12)
-        self.assert_no_horizontal_overflow()
 
     def test_subject_completion_checkbox_is_explicit_on_mobile(self):
         page_errors = []
@@ -17234,7 +16643,6 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
           const controls = deck.querySelector('[data-flashcard-controls]');
           const card = deck.querySelector(
             '[data-flashcard-card]:not(.hidden):not(' +
-            '.theme-vocabulary-card--inactive):not(' +
             '.comprehension-vocabulary-phrase--inactive)'
           );
           const buttons = [...controls.querySelectorAll(
@@ -17281,7 +16689,6 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             before()
         self.page.locator(
             "[data-flashcard-card]:not(.hidden):not("
-            ".theme-vocabulary-card--inactive):not("
             ".comprehension-vocabulary-phrase--inactive)"
         ).first.wait_for()
         return self.page.evaluate(self.DECK_METRICS)
@@ -17743,11 +17150,6 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 body="verso %d" % index,
                 study_later=True,
             )
-        self._import_eo_tache_two_content()
-        vocabulary_url = reverse(
-            "study:tache_two_theme_vocabulary_detail",
-            args=["arrivee"],
-        )
         written_test, _ = self._make_comprehension_vocabulary(
             ComprehensionMode.ECRITE,
             number=41,
@@ -17780,13 +17182,9 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 review = self._deck_metrics(
                     reverse("study:review") + "?kind=spine&reset=1"
                 )
-                vocabulary = self._deck_metrics(
-                    vocabulary_url, before=choose_cards
-                )
                 decks = {
                     "notes": notes,
                     "review": review,
-                    "vocabulary": vocabulary,
                 }
                 for name, url in comprehension_urls.items():
                     decks[name] = self._deck_metrics(

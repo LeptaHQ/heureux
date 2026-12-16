@@ -40,7 +40,7 @@ def scope_from_request(request) -> dict:
     }:
         scope["kind"] = kind
     content = data.get("content")
-    if content in {"spine", "vocabulary"}:
+    if content in {"spine", "vocabulary", "theme_vocabulary"}:
         scope["content"] = content
     for key in ("part", "task", "theme", "family", "category", "test"):
         value = (data.get(key) or "").strip()
@@ -86,28 +86,9 @@ def scope_label(scope: dict) -> str:
             .first()
         )
         if theme:
-            from study.catalogue import loader as content_module
-
-            scope_name = "Thème"
-            if scope.get("kind") == "theme_vocab":
-                vocabulary_name = (
-                    "Vocabulaire par thème"
-                    if theme.task is not None
-                    and (
-                        theme.task.part.slug,
-                        theme.task.slug,
-                    )
-                    == content_module.QUESTION_BANK_TASK
-                    else "Vocabulaire"
-                )
-                return with_batch(
-                    f"{vocabulary_name} · {theme.display_name}"
-                )
-            if scope.get("kind") == "vocab":
+            if scope.get("kind") in {"vocab", "theme_vocab"}:
                 return with_batch(f"Vocabulaire · {theme.display_name}")
-            return with_batch(
-                f"{scope_name} · {theme.display_name}"
-            )
+            return with_batch(f"Thème · {theme.display_name}")
     if scope.get("category"):
         category = PhraseCategory.objects.filter(
             slug=scope["category"],
@@ -175,18 +156,7 @@ def scope_label(scope: dict) -> str:
                 f"· {number_label}"
             )
     if scope.get("kind") == "theme_vocab":
-        from study.catalogue import loader as content_module
-
-        vocabulary_name = (
-            "Vocabulaire par thème"
-            if (
-                scope.get("part"),
-                scope.get("task"),
-            )
-            == content_module.QUESTION_BANK_TASK
-            else "Vocabulaire"
-        )
-        return with_batch(vocabulary_name)
+        return with_batch("Vocabulaire")
     if scope.get("task"):
         tasks = Task.objects.filter(
             slug=scope["task"],

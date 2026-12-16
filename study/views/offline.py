@@ -34,7 +34,7 @@ from study.models import PersonalQuestionResponse, PersonalTaskResponse, Persona
 from study.navigation.routing import prompt_detail_url, subject_representatives
 
 from .dashboard import expression_paths
-from .library import _memory_sections, _theme_vocabulary_phrases
+from .library import _memory_sections
 
 
 @require_safe
@@ -256,13 +256,6 @@ def _vocabulary(task, slug):
         category = next((item for item in get_ee_formulations().categories
                          if item.kind == "theme" and item.slug == slug.removeprefix("ee-tache-3-")), None)
         return formulation_language_for(category)
-    if task.slug == "tache-2":
-        theme = get_object_or_404(task.themes, slug=slug, is_active=True)
-        return [
-            {"french": row.expression, "english": row.english_cue, "usage": row.note,
-             "examples": [{"text": row.example}]}
-            for row in _theme_vocabulary_phrases(task, theme)
-        ]
     return ()
 
 

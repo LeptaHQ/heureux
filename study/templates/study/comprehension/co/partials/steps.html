@@ -1,10 +1,17 @@
 <nav class="co-step" aria-label="Navigation entre les questions">
   {% if previous_number %}
-    <a class="btn btn--icon" aria-label="Question précédente, Q{{ previous_number }}" href="{% if attempt %}{% url test.question_route test.slug attempt.pk previous_number %}{% if attempt.status == 'completed' %}?correction=1{% endif %}{% else %}{% url test.study_route test.slug previous_number %}{% endif %}">
+    <a class="btn btn--icon" aria-label="Question précédente, Q{{ previous_number }}" href="{% if attempt %}{% url test.question_route test.slug attempt.pk previous_number %}{% if attempt.status == 'completed' %}?correction=1{% endif %}{% else %}{% url test.study_route test.slug previous_number %}{% if quick_review %}?review=1{% endif %}{% endif %}">
       {% include "study/shared/partials/ui_icon.html" with name="arrow-left" only %}
     </a>
   {% endif %}
-  {% if attempt.status == 'completed' %}
+  {% if quick_review %}
+    <a class="btn" href="{% url 'study:listening_quick_review' test.slug %}#q{{ question.number }}">Quick review</a>
+    {% if next_number %}
+      <a class="btn btn--icon" aria-label="Question suivante, Q{{ next_number }}" href="{% url test.study_route test.slug next_number %}?review=1">
+        {% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}
+      </a>
+    {% endif %}
+  {% elif attempt.status == 'completed' %}
     <a class="btn btn--primary" href="{% url test.results_route test.slug attempt.pk %}">Voir mes résultats {% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</a>
   {% elif next_number %}
     <a class="btn{% if answer %} btn--primary{% endif %}" href="{% if attempt %}{% url test.question_route test.slug attempt.pk next_number %}{% else %}{% url test.study_route test.slug next_number %}{% endif %}">

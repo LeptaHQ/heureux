@@ -20,6 +20,7 @@ COMPREHENSION_ROUTES = {
     "comprehension_oral_overview",
     "comprehension_oral_test",
     "comprehension_oral_question_study",
+    "listening_quick_review",
     "comprehension_oral_start",
     "comprehension_oral_question",
     "comprehension_oral_results",
@@ -68,7 +69,7 @@ SIMULATION_ROUTES = {
     "ee1_simulation_start", "ee1_simulation_attempt", "ee1_subject_picker",
     "ee2_simulation_start", "ee2_simulation_attempt", "ee2_subject_picker",
     "ee3_simulation", "ee3_simulation_start", "ee3_simulation_attempt", "ee3_subject_picker",
-    "eo3_topic_picker",
+    "eo3_topic_picker", "listening_simulation",
 }
 NOTES_ROUTES = {
     "notes_overview",

@@ -639,6 +639,10 @@ class SubjectRetry(models.Model):
         related_name="training_retry_markers",
     )
     formulation_key = models.CharField(max_length=120, null=True, blank=True)
+    comprehension_test = models.ForeignKey(
+        "ComprehensionTest", on_delete=models.CASCADE, null=True, blank=True,
+        related_name="retry_markers",
+    )
     created_at = models.DateTimeField(default=timezone.now)
 
     class Meta:
@@ -646,12 +650,18 @@ class SubjectRetry(models.Model):
             models.CheckConstraint(
                 name="subject_retry_has_one_target",
                 condition=(
-                    Q(response__isnull=False, sujet__isnull=True, training_task__isnull=True, formulation_key__isnull=True)
-                    | Q(response__isnull=True, sujet__isnull=False, training_task__isnull=True, formulation_key__isnull=True)
-                    | Q(response__isnull=True, sujet__isnull=True, training_task__isnull=False, formulation_key__isnull=True)
-                    | (
-                        Q(response__isnull=True, sujet__isnull=True, training_task__isnull=True, formulation_key__isnull=False)
-                        & ~Q(formulation_key="")
+                    Q(comprehension_test__isnull=True) & (
+                        Q(response__isnull=False, sujet__isnull=True, training_task__isnull=True, formulation_key__isnull=True)
+                        | Q(response__isnull=True, sujet__isnull=False, training_task__isnull=True, formulation_key__isnull=True)
+                        | Q(response__isnull=True, sujet__isnull=True, training_task__isnull=False, formulation_key__isnull=True)
+                        | (
+                            Q(response__isnull=True, sujet__isnull=True, training_task__isnull=True, formulation_key__isnull=False)
+                            & ~Q(formulation_key="")
+                        )
+                    )
+                    | Q(
+                        comprehension_test__isnull=False, response__isnull=True, sujet__isnull=True,
+                        training_task__isnull=True, formulation_key__isnull=True,
                     )
                 ),
             ),
@@ -666,6 +676,9 @@ class SubjectRetry(models.Model):
             ),
             models.UniqueConstraint(
                 fields=["user", "formulation_key"], name="unique_user_formulation_retry",
+            ),
+            models.UniqueConstraint(
+                fields=["user", "comprehension_test"], name="unique_user_comprehension_retry",
             ),
         ]
 
@@ -1269,6 +1282,26 @@ class ComprehensionQuestion(models.Model):
         return f"{self.test.title} · Q{self.number}"
 
 
+class ComprehensionQuestionOverride(models.Model):
+    """An individual exception to a listening test's completion or retry marker."""
+
+    class Kind(models.TextChoices):
+        COMPLETED = "completed", "Terminé"
+        RETRY = "retry", "À refaire"
+
+    user = models.ForeignKey(django_settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
+    question = models.ForeignKey(ComprehensionQuestion, on_delete=models.CASCADE)
+    kind = models.CharField(max_length=10, choices=Kind.choices)
+    marked = models.BooleanField()
+
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(
+                fields=["user", "question", "kind"], name="unique_comprehension_question_override",
+            ),
+        ]
+
+
 class ComprehensionChoice(models.Model):
     """A possible response and its post-answer rationale."""
 
@@ -1328,6 +1361,8 @@ class ComprehensionAttempt(models.Model):
     )
     current_question = models.PositiveSmallIntegerField(default=1)
     counts_for_progress = models.BooleanField(default=True, db_default=True)
+    is_simulation = models.BooleanField(default=False, db_default=False)
+    audio_played = models.BooleanField(default=False, db_default=False)
     score = models.PositiveSmallIntegerField(null=True, blank=True)
     total_questions = models.PositiveSmallIntegerField(default=0)
     content_snapshot = models.JSONField(default=dict, blank=True)
@@ -1339,7 +1374,7 @@ class ComprehensionAttempt(models.Model):
         ordering = ["-started_at", "-id"]
         constraints = [
             models.UniqueConstraint(
-                fields=["user", "test"],
+                fields=["user", "test", "is_simulation"],
                 condition=Q(status=ComprehensionAttemptStatus.IN_PROGRESS),
                 name="unique_active_comprehension_attempt",
             ),

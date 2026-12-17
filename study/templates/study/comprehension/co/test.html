@@ -1,19 +1,31 @@
 {% extends "study/comprehension/co/base.html" %}
+{% load study_retries %}
 {% block title %}{{ test.title }} · Compréhension orale · Heureux{% endblock %}
 {% block listening %}
   <header class="co-cover">
     <div>
       <p class="eyebrow">{% include "study/shared/partials/ui_icon.html" with name="headphones" only %} Compréhension orale</p>
-      <h1>{{ test.title }}</h1>
-      {% if questions %}
+      <div class="co-actions">
+        <h1>{{ test.title }}</h1>
+        {% if questions or test.active_simulation %}
+          {% listening_retry test %}
+          {% include "study/comprehension/partials/comprehension_completion_form.html" %}
+        {% endif %}
+      </div>
+      {% if questions or test.active_simulation %}
         <p>{{ test.active_question_count }} questions disponibles · <span>{{ test.description }}</span></p>
         {% if test.best_attempt %}<p>Meilleur score : <strong>{{ test.best_attempt.score }}/{{ test.best_attempt.total_questions }}</strong></p>{% endif %}
       {% else %}
         <p>Test archivé · Vos résultats sont conservés.</p>
       {% endif %}
     </div>
-    {% if questions %}
-      <div class="co-practice">
+    {% if questions or test.active_simulation %}
+      <section class="co-practice">
+        <h2>Entraînement</h2>
+        {% if test.active_simulation %}
+          <p>Terminez la simulation pour retrouver votre entraînement.</p>
+        {% else %}
+        <p>Réécoute, vitesse réglable et correction immédiate.</p>
         {% if test.active_attempt %}
           <label>{{ test.active_answered_count }} sur {{ test.attempt_question_count }} terminées
             <progress value="{{ test.active_answered_count }}" max="{{ test.attempt_question_count }}"></progress>
@@ -21,7 +33,7 @@
         {% endif %}
         <form method="post" action="{% url test.start_route test.slug %}">
           {% csrf_token %}
-          <button class="btn btn--primary btn--block" type="submit">
+          <button class="btn btn--block" type="submit">
             {% include "study/shared/partials/ui_icon.html" with name="play" only %}
             {% if test.active_attempt %}Continuer · Q{{ test.active_attempt.current_question }}{% elif test.latest_attempt %}Refaire le test{% else %}Pratiquer ce test{% endif %}
           </button>
@@ -36,21 +48,32 @@
             </form>
           </details>
         {% endif %}
-      </div>
+        {% endif %}
+      </section>
+      <section class="co-practice">
+        <h2>Simulation</h2>
+        <p>Une écoute, dans l’ordre. Correction à la fin.</p>
+        {% include "study/comprehension/co/partials/simulation_action.html" %}
+      </section>
     {% endif %}
   </header>
   {% if questions %}
     <section aria-labelledby="co-index">
       <div class="co-heading">
-        <h2 id="co-index">{% if test.active_attempt %}{% if test.active_attempt.content_snapshot.practice_mode == "errors" %}À revoir{% else %}Tentative en cours{% endif %}{% else %}Écoute libre{% endif %}</h2>
+        <h2 id="co-index">{% if test.active_attempt %}{% if test.active_attempt.content_snapshot.practice_mode == "errors" %}À revoir{% else %}Tentative en cours{% endif %}{% else %}Questions{% endif %}</h2>
         <a class="btn" href="{% url test.study_list_route %}">
           {% include "study/shared/partials/ui_icon.html" with name="bookmark" only %}
           À étudier <span data-question-study-test-count="{{ test.slug }}">{{ test.study_marked_count }}</span>
         </a>
       </div>
-      <div class="co-index">
+      <table class="co-index" aria-labelledby="co-index">
+        <thead>
+          <tr><th scope="col">Question</th><th scope="col">À étudier</th><th scope="col">À refaire</th><th scope="col">Terminé</th></tr>
+        </thead>
+        <tbody>
         {% for item in questions %}
-          <div data-question-study-row="{{ item.question.pk }}" class="co-track{% if item.is_to_study %} is-to-study{% endif %}">
+          <tr data-question-study-row="{{ item.question.pk }}" class="co-track{% if item.is_to_study %} is-to-study{% endif %}">
+            <th scope="row">
             <a href="{% if test.active_attempt %}{% url test.question_route test.slug test.active_attempt.pk item.question.number %}{% else %}{% url test.study_route test.slug item.question.number %}{% endif %}" aria-label="Question {{ item.question.number }}{% if item.answer %}, {% if item.answer.is_correct %}bonne réponse{% elif not item.answer.selected_choice_id %}réponse consultée{% else %}à revoir{% endif %}{% endif %}">
               {% if item.answer.is_correct %}
                 {% include "study/shared/partials/ui_icon.html" with name="check" icon_class="co-right" only %}
@@ -63,21 +86,23 @@
               {% endif %}
               Q{{ item.question.number }}
             </a>
-            {% include "study/comprehension/partials/comprehension_question_study_form.html" with csrf_token=csrf_token marker=item.study_marker next_url=request.get_full_path variant="row" only %}
-          </div>
+            </th>
+            <td>{% include "study/comprehension/partials/comprehension_question_study_form.html" with csrf_token=csrf_token marker=item.study_marker next_url=request.get_full_path variant="row" only %}</td>
+            <td>{% listening_retry test item.question %}</td>
+            <td>{% include "study/comprehension/partials/comprehension_completion_form.html" with row_question=item.question %}</td>
+          </tr>
         {% endfor %}
-      </div>
+        </tbody>
+      </table>
     </section>
-    <div class="co-completion">
-      {% include "study/comprehension/partials/comprehension_progress_control.html" %}
-    </div>
   {% endif %}
-  {% if attempt_history %}
+  {% if attempt_history and not test.active_simulation %}
     <section class="co-history">
       <h2>Historique</h2>
       {% for attempt in attempt_history %}
         <a href="{% url test.results_route test.slug attempt.pk %}">
           <time datetime="{{ attempt.completed_at|date:'c' }}">{{ attempt.completed_at|date:"j M Y · H:i" }}</time>
+          <span>{% if attempt.is_simulation %}Simulation{% else %}Entraînement{% endif %}</span>
           <strong>{{ attempt.score }}/{{ attempt.total_questions }} · {{ attempt.percentage }} %</strong>
           {% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}
         </a>

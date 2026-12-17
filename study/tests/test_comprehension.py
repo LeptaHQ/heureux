@@ -52,15 +52,16 @@ class ComprehensionContentTests(SimpleTestCase):
                 "test-9",
                 "test-10",
                 "co-test-1",
+                "co-test-2",
             ],
         )
         self.assertEqual(
             [len(test.questions) for test in tests],
-            [39] * 10,
+            [39] * 11,
         )
         self.assertEqual(
             [test.is_published for test in tests],
-            [True] * 10,
+            [True] * 11,
         )
         self.assertEqual(
             {
@@ -68,7 +69,7 @@ class ComprehensionContentTests(SimpleTestCase):
                 for test in tests
                 if test.mode == "orale"
             },
-            {"co-test-1": list(range(1, 40))},
+            {"co-test-1": list(range(1, 40)), "co-test-2": list(range(1, 40))},
         )
         self.assertTrue(
             all(
@@ -159,20 +160,30 @@ class ComprehensionContentTests(SimpleTestCase):
                     )
 
     def test_listening_notebook_preserves_turns_and_separates_narration(self):
-        questions = {q.number: q for q in content.load_comprehension_tests()[-1].questions}
-        self.assertEqual(
-            "".join(c.letter for q in questions.values() for c in q.choices if c.is_correct),
-            "CAACAAACDBBCBCDCBCBCDCCCBCDACCBDACABACA",
-        )
-        for question in questions.values():
-            with self.subTest(number=question.number):
-                self.assertTrue(question.prompt_en)
-                self.assertTrue(question.passage_en or question.listening.get("image"))
-                self.assertTrue(all(c.rationale and c.text_en for c in question.choices))
-                self.assertNotRegex(question.passage_fr, r"\*|Note de transcription|Après la question|Question \d+")
-                self.assertTrue(question.listening["strategies"])
-                self.assertTrue(question.listening["vocabulary"])
-                self.assertTrue(question.listening["clues"])
+        notebooks = {t.slug: t.questions for t in content.load_comprehension_tests() if t.mode == "orale"}
+        for slug, key in (
+            ("co-test-1", "CAACAAACDBBCBCDCBCBCDCCCBCDACCBDACABACA"),
+            ("co-test-2", "DDAAADACBDAADAADACCBCCADDCCDACBDBCBDACD"),
+        ):
+            self.assertEqual("".join(c.letter for q in notebooks[slug] for c in q.choices if c.is_correct), key)
+            for question in notebooks[slug]:
+                with self.subTest(test=slug, number=question.number):
+                    self.assertEqual(bool(question.prompt_en), bool(question.prompt_fr))
+                    self.assertEqual(bool(question.passage_en), bool(question.passage_fr))
+                    self.assertTrue(all(c.rationale and c.text_en for c in question.choices))
+                    self.assertNotRegex(question.passage_fr, r"\*|Note de transcription|Après la question|Question \d+")
+                    self.assertTrue(question.listening["strategies"])
+                    self.assertTrue(question.listening["vocabulary"])
+                    self.assertTrue(question.listening["clues"])
+                    self.assertTrue(question.listening["topic"])
+                    self.assertNotIn("notes_fr", question.listening)
+                    self.assertNotIn("notes_en", question.listening)
+                    self.assertNotRegex(
+                        f"{question.passage_en} {question.prompt_en}",
+                        r"Transcript note|After the question|On-screen instruction|"
+                        r"Additional words shown|wording here is unclear|screenshot",
+                    )
+        questions = {q.number: q for q in notebooks["co-test-1"]}
         self.assertEqual(
             [turn["speaker"] for turn in questions[23].listening["turns"]],
             ["Reportage", "Question", "Réponse"],
@@ -180,7 +191,6 @@ class ComprehensionContentTests(SimpleTestCase):
         self.assertIn("Ce sont deux pères, deux mères ?", questions[23].passage_fr)
         self.assertNotIn("Jacques :", questions[29].passage_fr)
         self.assertNotIn("Merci.", questions[30].prompt_fr)
-        self.assertIn("Merci.", questions[30].listening["notes_fr"])
         self.assertEqual(
             [q.number for q in questions.values() if q.listening.get("spoken_choices")],
             list(range(1, 10)),
@@ -189,13 +199,24 @@ class ComprehensionContentTests(SimpleTestCase):
         self.assertEqual(questions[1].passage_fr, "")
         self.assertEqual(questions[1].prompt_fr, "Regardez l'image 1.")
 
+        second = notebooks["co-test-2"]
+        self.assertEqual([q.number for q in second if q.listening.get("image")], [1, 2, 3])
+        self.assertEqual([q.number for q in second if not q.prompt_fr], [2, 3])
+        self.assertEqual([q.number for q in second if not q.passage_fr], [1, 2, 3, 4, 5, 6, 8])
+        self.assertEqual([q.number for q in second if q.listening.get("spoken_choices")], [1, 2, 3, 4, 5, 6, 8])
+
     def test_spoken_replies_must_match_the_choice_table(self):
         source = (content.COMPREHENSION_DIR / "co" / "test_01.md").read_text(encoding="utf-8")
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "mismatch.md"
-            path.write_text(source.replace("A. À midi et demi.", "A. À midi."), encoding="utf-8")
-            with self.assertRaisesRegex(ValueError, "Q2 spoken replies do not match"):
-                content._parse_listening_notebook(path, "co-test-1")
+            for original, replacement in (
+                ("A. À midi et demi.", "A. À midi."),
+                ("D. In room B10.", "D. In room B10.\n\n*On-screen instruction: A.*"),
+            ):
+                with self.subTest(original=original):
+                    path.write_text(source.replace(original, replacement), encoding="utf-8")
+                    with self.assertRaisesRegex(ValueError, "Q2 spoken replies do not match"):
+                        content._parse_listening_notebook(path, "co-test-1")
 
 
 class ListeningMigrationTests(TransactionTestCase):
@@ -238,9 +259,12 @@ class ListeningMigrationTests(TransactionTestCase):
         )
         ComprehensionAnswer.objects.create(attempt_id=active.pk, question_id=pinned[-1]["id"], is_correct=False)
 
-        MigrationExecutor(connection).migrate([("study", "0091_listening_test_progress")])
+        MigrationExecutor(connection).migrate(latest)
         command._import_comprehension_tests(tests)
-        self.assertEqual(set(ComprehensionTest.objects.filter(mode="orale")), {new, unrelated})
+        self.assertEqual(
+            set(ComprehensionTest.objects.filter(mode="orale").values_list("slug", flat=True)),
+            {new.slug, "co-test-2", unrelated.slug},
+        )
         self.assertEqual(phrase.source_questions.get().test, written)
         retained = {new.pk, written.pk, unrelated.pk}
         self.assertEqual(set(ComprehensionAnswer.objects.values_list("attempt__test_id", flat=True)), retained)
@@ -249,6 +273,8 @@ class ListeningMigrationTests(TransactionTestCase):
         self.assertEqual(new.attempts.get(user=user).score, 1)
         resumed = new.attempts.get(pk=active.pk)
         self.assertTrue(resumed.counts_for_progress)
+        self.assertFalse(resumed.is_simulation)
+        self.assertFalse(resumed.audio_played)
         self.assertEqual(resumed.current_question, 24)
         self.assertEqual(resumed.content_snapshot["questions"], pinned)
         self.assertEqual(resumed.answers.get().question.number, 23)
@@ -282,6 +308,7 @@ class ComprehensionImportTests(TestCase):
                 ("ecrite", 9, True),
                 ("ecrite", 10, True),
                 ("orale", 1, True),
+                ("orale", 2, True),
             ],
         )
         self.assertEqual(
@@ -305,11 +332,12 @@ class ComprehensionImportTests(TestCase):
                 ("ecrite", 9): 39,
                 ("ecrite", 10): 39,
                 ("orale", 1): 39,
+                ("orale", 2): 39,
             },
         )
 
     def test_expanding_the_notebook_keeps_an_existing_attempt_on_its_original_questions(self):
-        test = content.load_comprehension_tests()[-1]
+        test = next(t for t in content.load_comprehension_tests() if t.slug == "co-test-1")
         command = Command()
         command._import_comprehension_tests([
             replace(test, questions=test.questions[-17:], expected_question_count=17)
@@ -318,14 +346,9 @@ class ComprehensionImportTests(TestCase):
         start = reverse("study:comprehension_oral_start", args=[test.slug])
         first = self.client.post(start, follow=True)
         attempt = first.context["attempt"]
-        attempt.content_snapshot["questions"].reverse()
-        attempt.current_question = 39
-        attempt.save(update_fields=["content_snapshot", "current_question"])
         command._import_comprehension_tests([test])
         resumed = self.client.post(start, follow=True)
-        attempt.refresh_from_db()
-        self.assertEqual(attempt.current_question, 23)
-        self.assertEqual(attempt.content_snapshot["questions"][0]["number"], 39)
+        self.assertEqual(resumed.context["question"]["number"], 23)
         self.assertEqual(resumed.context["attempt"].pk, attempt.pk)
         self.assertEqual([q["number"] for q in resumed.context["navigator"]], list(range(23, 40)))
         detail = self.client.get(reverse("study:comprehension_oral_test", args=[test.slug]))
@@ -1496,11 +1519,178 @@ class OralComprehensionFlowTests(TestCase):
     def setUp(self):
         self.user = factories.make_user("co-learner")
         self.client.force_login(self.user)
-        Command()._import_comprehension_tests([content.load_comprehension_tests()[-1]])
-        self.test = ComprehensionTest.objects.get(mode=ComprehensionMode.ORALE)
+        self.notebooks = [t for t in content.load_comprehension_tests() if t.mode == "orale"]
+        Command()._import_comprehension_tests(self.notebooks[:1])
+        self.test = ComprehensionTest.objects.get(slug="co-test-1")
 
     def question_url(self, attempt, number):
         return reverse("study:comprehension_oral_question", args=[self.test.slug, attempt.pk, number])
+
+    def test_simulation_pins_one_play_and_one_question_until_early_finish(self):
+        start = reverse("study:comprehension_oral_start", args=[self.test.slug])
+        practice = factories.make_comprehension_attempt(test=self.test, user=self.user, answered_questions=2)
+        picker = reverse("study:listening_simulation")
+        self.assertContains(self.client.get(reverse("study:simulation")), f'href="{picker}"')
+        Command()._import_comprehension_tests(self.notebooks)
+        other = ComprehensionTest.objects.get(slug="co-test-2")
+        draft = factories.make_comprehension_test(mode=ComprehensionMode.ORALE, number=3, is_published=False)
+        listing = self.client.get(picker)
+        self.assertEqual(listing.context["active_nav_area"], "simulation")
+        self.assertContains(listing, start)
+        self.assertContains(listing, reverse("study:comprehension_oral_start", args=[other.slug]))
+        self.assertNotContains(listing, draft.slug)
+        response = self.client.post(start, {"action": "simulation"}, follow=True)
+        exam = response.context["attempt"]
+        first = self.question_url(exam, 1)
+        second = self.question_url(exam, 2)
+        results = reverse("study:comprehension_oral_results", args=[self.test.slug, exam.pk])
+        self.assertTrue(exam.is_simulation)
+        self.assertNotContains(response, "anniversaire")
+        self.assertNotContains(response, "Voir la réponse")
+        self.assertNotContains(response, "co-map")
+        self.assertNotContains(self.client.get(reverse("study:comprehension_oral_test", args=[self.test.slug])), "co-track")
+        for url in (
+            second + "?correction=1", results, self.question_url(practice, 1),
+            reverse("study:listening_quick_review", args=[self.test.slug]),
+            reverse("study:comprehension_oral_question_study", args=[self.test.slug, 26]) + "?review=1",
+        ):
+            self.assertRedirects(self.client.get(url), first, fetch_redirect_response=False)
+        review = self.client.get(reverse("study:listening_quick_review", args=[other.slug]))
+        self.assertContains(review, "1 · At the gym")
+        self.assertContains(review, "39 · A dispute with a bank")
+        self.assertContains(review, "what he <strong>had to</strong> do")
+        self.assertRedirects(self.client.post(second, {"action": "finish"}), first, fetch_redirect_response=False)
+        choice = self.test.questions.get(number=1).choices.get(letter="C")
+        for data in ({"action": "reveal"}, {"action": "play", "choice": choice.pk}, {"choice": [choice.pk] * 2}):
+            self.assertEqual(self.client.post(first, data).status_code, 400)
+        self.assertFalse(exam.answers.exists())
+        self.assertEqual(len(self.client.post(first, {"action": "play"}).json()["parts"]), 5)
+        self.assertContains(self.client.post(start, {"action": "simulation"}, follow=True), "data-co-played")
+        self.assertEqual(self.client.post(first, {"action": "play"}).status_code, 409)
+        self.assertRedirects(self.client.post(first, {"choice": choice.pk}), second)
+        self.assertRedirects(self.client.post(first, {"action": "finish"}), second)
+        self.assertNotContains(self.client.get(second), "data-co-played")
+        export = self.client.get(reverse("study:export_account")).json()["comprehension_attempts"]
+        saved = next(item for item in export if item["is_simulation"])
+        self.assertEqual(saved["content_snapshot"], {})
+        self.assertEqual(saved["answers"][0]["selected_choice"], "C")
+        self.assertNotIn("is_correct", saved["answers"][0])
+        self.assertNotIn("question_snapshot", saved["answers"][0])
+        self.assertRedirects(self.client.post(second, {"action": "finish"}), results, fetch_redirect_response=False)
+        report = self.client.get(results)
+        self.assertContains(report, "38 sans réponse")
+        self.assertContains(report, "Q1 — Bon anniversaire, maman !")
+        self.assertContains(report, "Question 2, sans réponse")
+        self.assertNotContains(report, "Réponse consultée")
+        self.assertEqual(report.context["attempt"].score, 1)
+        self.assertEqual(exam.answers.get().question_snapshot, {})
+        self.assertRedirects(self.client.get(first + "?correction=1"), results, fetch_redirect_response=False)
+        self.assertRedirects(self.client.post(start), self.question_url(practice, 3))
+        self.assertEqual(practice.answers.count(), 2)
+        retake = self.client.post(start, {"action": "simulation"})
+        self.assertRedirects(self.client.get(results), retake.url, fetch_redirect_response=False)
+        self.client.force_login(factories.make_user("co-other"))
+        self.assertEqual(self.client.post(first, {"action": "play"}).status_code, 404)
+        self.assertEqual(self.client.get(results).status_code, 404)
+
+    def test_simulation_finishes_with_last_choice_and_does_not_enable_written_exams(self):
+        written = factories.make_comprehension_test()
+        self.assertEqual(self.client.post(
+            reverse("study:comprehension_start", args=[written.slug]), {"action": "simulation"},
+        ).status_code, 400)
+        self.test.questions.exclude(number__in=[23, 26]).update(is_active=False)
+        first = self.client.post(reverse("study:comprehension_oral_start", args=[self.test.slug]), {"action": "simulation"})
+        question = self.test.questions.get(number=23)
+        self.assertEqual(self.client.post(first.url, {"action": "play"}).json()["parts"],
+                         [question.passage_fr, question.prompt_fr])
+        last = self.client.post(first.url, {"choice": question.choices.get(is_correct=True).pk})
+        page = self.client.get(last.url)
+        self.assertContains(page, "Question 26")
+        self.assertNotContains(page, "Suivante")
+        self.assertNotContains(page, "Le français, une langue vivante")
+        final_choice = self.test.questions.get(number=26).choices.get(is_correct=True)
+        report = self.client.post(last.url, {"choice": final_choice.pk, "action": "finish"}, follow=True)
+        self.assertEqual(report.context["attempt"].score, 2)
+        self.assertEqual(report.context["unanswered_count"], 0)
+        self.assertContains(report, "Le français, une langue vivante")
+        self.assertFalse(self.test.explicit_completions.exists())
+
+    def test_bulk_markers_cover_questions_outside_error_practice_and_preserve_study(self):
+        start = reverse("study:comprehension_oral_start", args=[self.test.slug])
+        detail = reverse("study:comprehension_oral_test", args=[self.test.slug])
+        retry = reverse("study:comprehension_oral_retry", args=[self.test.slug])
+        done = reverse("study:comprehension_oral_test_completion", args=[self.test.slug])
+        individual = reverse("study:comprehension_oral_question_marker", args=[self.test.slug, 39])
+        other = factories.make_user("co-other")
+        source = factories.make_comprehension_attempt(
+            user=self.user, test=self.test, status=ComprehensionAttemptStatus.COMPLETED, answered_questions=39,
+        )
+        source.answers.filter(question__number=1).update(is_correct=False)
+        question = self.test.questions.get(number=39)
+        ComprehensionQuestionStudy.objects.create(user=self.user, question=question)
+        self.assertEqual(self.client.post(individual, {"retry": "1", "completed": "1"}).status_code, 400)
+        self.assertEqual(self.client.post(retry, {"retry": ["0", "1"]}).status_code, 400)
+        self.client.post(start, {"action": "errors", "attempt_id": source.pk})
+        self.assertEqual(len(self.client.get(detail).context["questions"]), 1)
+        self.client.post(retry, {"retry": "1"})
+        self.client.post(done, {"completed": "1"})
+        self.client.post(start, {"action": "restart"})
+        rows = self.client.get(detail).context["questions"]
+        self.assertEqual(len(rows), 39)
+        self.assertTrue(all(row["question"].marked_for_retry and row["question"].explicitly_completed for row in rows))
+        self.client.post(individual, {"retry": "0"})
+        self.client.post(individual, {"completed": "0"})
+        rows = self.client.get(detail).context["questions"]
+        self.assertFalse(rows[-1]["question"].explicitly_completed)
+        self.assertFalse(rows[-1]["question"].marked_for_retry)
+        self.assertTrue(rows[0]["question"].explicitly_completed)
+        self.assertTrue(rows[0]["question"].marked_for_retry)
+        self.client.force_login(other)
+        untouched = self.client.get(detail).context["questions"]
+        self.assertFalse(any(row["question"].marked_for_retry or row["question"].explicitly_completed for row in untouched))
+        self.client.post(individual, {"retry": "1"})
+        self.client.force_login(self.user)
+        self.client.post(done, {"completed": "0"})
+        self.assertTrue(self.client.get(detail).context["questions"][0]["question"].marked_for_retry)
+        self.client.post(retry, {"retry": "0"})
+        rows = self.client.get(detail).context["questions"]
+        self.assertFalse(any(row["question"].marked_for_retry or row["question"].explicitly_completed for row in rows))
+        self.assertTrue(rows[-1]["is_to_study"])
+        self.assertEqual(source.answers.count(), 39)
+        self.client.force_login(other)
+        self.assertTrue(self.client.get(detail).context["questions"][-1]["question"].marked_for_retry)
+
+    def test_quick_review_preserves_notebook_topics_and_uses_unscored_question_links(self):
+        review = self.client.get(reverse("study:listening_quick_review", args=[self.test.slug]))
+        self.assertEqual([q.number for q in review.context["questions"]], list(range(1, 40)))
+        self.assertContains(review, "26 · French as a living language")
+        self.assertContains(review, "<em>il évolue vite</em>")
+        self.assertContains(review, "A and C both say <em>maman</em>.")
+        url = reverse("study:comprehension_oral_question_study", args=[self.test.slug, 26]) + "?review=1"
+        self.assertContains(review, f'href="{url}"')
+        self.assertContains(self.client.get(url), "Écoute libre · Sans score")
+        self.assertFalse(self.test.attempts.exists())
+        practice = factories.make_comprehension_attempt(test=self.test, user=self.user)
+        self.assertContains(self.client.post(url, {"action": "reveal"}), "Le français, une langue vivante")
+        self.assertFalse(practice.answers.exists())
+
+    def test_practice_and_results_use_the_same_spoken_replies_from_the_attempt(self):
+        self.test.questions.exclude(number=2).update(is_active=False)
+        start = self.client.post(reverse("study:comprehension_oral_start", args=[self.test.slug]))
+        question = self.test.questions.get(number=2)
+        choice = question.choices.get(letter="B")
+        correction = self.client.post(start.url, {"choice": choice.pk}, follow=True)
+        attempt = correction.context["attempt"]
+        self.assertEqual(attempt.answers.get().question_snapshot, {})
+        question.choices.update(text_fr="Nouvelle réponse", text_en="New reply")
+        results = self.client.get(reverse("study:comprehension_oral_results", args=[self.test.slug, attempt.pk]))
+        for page in (correction, results):
+            self.assertContains(page, "Votre choix : B · Bonne réponse : A")
+            panels = page.content.decode().split("Transcription française</summary>")[1].split("Les autres choix</summary>")[0]
+            self.assertEqual(panels.count("À midi et demi."), 1)
+            self.assertEqual(panels.count("At 12:30 p.m."), 1)
+            self.assertNotIn("Nouvelle réponse", panels)
+            self.assertNotIn("New reply", panels)
 
     def test_oral_library_and_test_keep_original_question_numbers(self):
         overview = self.client.get(
@@ -1595,6 +1785,7 @@ class OralComprehensionFlowTests(TestCase):
         self.assertEqual(attempt.current_question, 39)
         self.assertEqual(attempt.total_questions, 39)
         self.assertEqual(attempt.score, 38)
+        self.assertFalse(attempt.answers.exclude(question_snapshot={}).exists())
         self.assertRedirects(
             response,
             self.question_url(attempt, 39) + "?correction=1",

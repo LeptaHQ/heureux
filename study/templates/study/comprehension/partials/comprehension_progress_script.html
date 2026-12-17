@@ -1,1 +1,5 @@
-{% load static %}<script src="{% static 'study/js/comprehension/comprehension-progress.js' %}?v=5"></script>
+{% load static %}<script src="{% static 'study/js/comprehension/comprehension-progress.js' %}?v=6"></script>
+{% if listening %}
+  <script src="{% static 'study/js/expression/subject-directory.js' %}?v=4"></script>
+  <script src="{% static 'study/js/expression/subject-retry.js' %}?v=3"></script>
+{% endif %}

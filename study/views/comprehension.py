@@ -9,7 +9,7 @@ from django.contrib.auth import (
     get_user_model,
 )
 from django.db import transaction
-from django.db.models import Count, Prefetch, Q
+from django.db.models import Count, Exists, OuterRef, Prefetch, Q
 from django.http import Http404, HttpResponseBadRequest, HttpResponseNotAllowed, JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
@@ -24,12 +24,15 @@ from ..models import (
     ComprehensionChoice,
     ComprehensionMode,
     ComprehensionQuestion,
+    ComprehensionQuestionOverride,
     ComprehensionQuestionStudy,
     ComprehensionTest,
     ComprehensionTestCompletion,
     Phrase,
     PhraseTier,
+    SubjectRetry,
 )
+from study.expression.subject_retries import subject_retry_key
 from study.review.progress import progress_summary
 
 COMPREHENSION_GROUP_SIZE = 5
@@ -202,6 +205,10 @@ def _comprehension_test_cards(
         attempts = attempts.filter(test__slug=slug)
     if published_only:
         tests = tests.filter(is_active=True, is_published=True)
+    if mode == ComprehensionMode.ORALE:
+        tests = tests.annotate(marked_for_retry=Exists(
+            SubjectRetry.objects.filter(user=user, comprehension_test_id=OuterRef("pk"))
+        ))
     tests = list(
         tests.annotate(
             active_question_count=Count(
@@ -226,6 +233,10 @@ def _comprehension_test_cards(
     )
     for test in tests:
         _prepare_comprehension_test(test)
+        test.active_simulation = next((
+            attempt for attempt in test.user_attempts
+            if attempt.is_simulation and attempt.status == ComprehensionAttemptStatus.IN_PROGRESS
+        ), None)
         current_attempts = [
             attempt for attempt in test.user_attempts if attempt.counts_for_progress
         ]
@@ -328,7 +339,6 @@ def _comprehension_groups(tests, group_count):
             None,
         )
         tests_by_number = {test.number: test for test in group_tests}
-        tests_by_number.update({test.number: test for test in published})
         slots = [
             {
                 "number": test_number,
@@ -452,8 +462,7 @@ def _comprehension_snapshot_questions(snapshot):
                 for question in questions
             )
         ):
-            # Older listening attempts pinned the same questions in reverse order.
-            return sorted(questions, key=lambda question: question["number"])
+            return questions
     return None
 
 
@@ -610,6 +619,28 @@ def comprehension_oral_overview(request):
     )
 
 
+@require_GET
+def listening_simulation(request):
+    tests = _comprehension_test_cards(request.user, mode=ComprehensionMode.ORALE, published_only=True)
+    return render(request, "study/comprehension/co/simulation.html", {
+        "tests": [test for test in tests if test.active_question_count],
+    })
+
+
+@require_GET
+def listening_quick_review(request, test_slug):
+    test = get_object_or_404(
+        ComprehensionTest, slug=test_slug, mode=ComprehensionMode.ORALE, is_active=True, is_published=True,
+    )
+    exam = _active_listening_simulation(test, request.user)
+    if exam:
+        return redirect(_comprehension_question_url(exam, exam.current_question))
+    return render(request, "study/comprehension/co/quick_review.html", {
+        "test": _prepare_comprehension_test(test),
+        "questions": test.questions.filter(is_active=True).only("number", "listening").order_by("number"),
+    })
+
+
 def _comprehension_group_detail_response(request, *, mode, group_number):
     tests = _comprehension_test_cards(
         request.user, mode=mode, published_only=mode == ComprehensionMode.ORALE,
@@ -625,6 +656,7 @@ def _comprehension_group_detail_response(request, *, mode, group_number):
         "study/comprehension/comprehension_group.html",
         {
             "group": group,
+            "listening": mode == ComprehensionMode.ORALE,
             "overview_route": routes["overview"],
             "mode_label": f"Compréhension {mode.label.lower()}",
             "group_label": COMPREHENSION_GROUP_LABELS[mode],
@@ -677,7 +709,7 @@ def comprehension_test_detail(
     if test is None:
         raise Http404
     questions = []
-    if test.is_active and test.is_published:
+    if test.is_active and test.is_published and not test.active_simulation:
         question_qs = test.questions.filter(is_active=True)
         if mode == ComprehensionMode.ORALE:
             if test.active_attempt:
@@ -702,6 +734,15 @@ def comprehension_test_detail(
             else {}
         )
         question_list = list(question_qs.order_by("number"))
+        if mode == ComprehensionMode.ORALE:
+            overrides = {
+                (pk, kind): marked for pk, kind, marked in ComprehensionQuestionOverride.objects.filter(
+                    user=request.user, question__test=test,
+                ).values_list("question_id", "kind", "marked")
+            }
+            for question in question_list:
+                question.explicitly_completed = overrides.get((question.pk, "completed"), test.explicitly_completed)
+                question.marked_for_retry = overrides.get((question.pk, "retry"), test.marked_for_retry)
         marked_ids = _comprehension_study_marked_ids(
             request.user,
             [question.pk for question in question_list],
@@ -778,6 +819,10 @@ def comprehension_test_completion(
             )
         return HttpResponseBadRequest("État de progression invalide.")
 
+    if mode == ComprehensionMode.ORALE:
+        ComprehensionQuestionOverride.objects.filter(
+            user=request.user, question__test=test, kind=ComprehensionQuestionOverride.Kind.COMPLETED,
+        ).delete()
     if completed == "1":
         ComprehensionTestCompletion.objects.get_or_create(
             user=request.user,
@@ -826,6 +871,51 @@ def _comprehension_safe_next(request):
     ):
         return candidate
     return ""
+
+
+@require_POST
+@transaction.atomic
+def listening_marker(request, test_slug, number=None):
+    test = get_object_or_404(
+        ComprehensionTest, slug=test_slug, mode=ComprehensionMode.ORALE,
+        is_active=True, is_published=True,
+    )
+    background = request.headers.get("X-Requested-With") == "fetch"
+    kinds = [kind for kind in ComprehensionQuestionOverride.Kind if kind in request.POST]
+    if (
+        len(kinds) != 1 or request.POST.getlist(kinds[0]) not in (["0"], ["1"])
+        or (number is None and kinds[0] != "retry")
+    ):
+        error = "État de progression invalide."
+        return JsonResponse({"error": error}, status=400) if background else HttpResponseBadRequest(error)
+
+    get_user_model().objects.select_for_update().get(pk=request.user.pk)
+    kind = kinds[0]
+    marked = request.POST[kind] == "1"
+    overrides = ComprehensionQuestionOverride.objects.filter(user=request.user, kind=kind)
+    retries = SubjectRetry.objects.filter(user=request.user, comprehension_test=test)
+    if number is None:
+        if marked:
+            SubjectRetry.objects.get_or_create(user=request.user, comprehension_test=test)
+        else:
+            retries.delete()
+        overrides.filter(question__test=test).delete()
+        key = subject_retry_key("listening-test", test.pk)
+    else:
+        question = get_object_or_404(test.questions, number=number, is_active=True)
+        inherited = retries.exists() if kind == "retry" else test.explicit_completions.filter(user=request.user).exists()
+        if marked == inherited:
+            overrides.filter(question=question).delete()
+        else:
+            ComprehensionQuestionOverride.objects.update_or_create(
+                user=request.user, question=question, kind=kind, defaults={"marked": marked},
+            )
+        key = subject_retry_key("listening-question", question.pk)
+    if not background:
+        return redirect(_comprehension_safe_next(request) or _comprehension_test_url(test))
+    if kind == "retry":
+        return JsonResponse({"key": key, "retry": marked})
+    return JsonResponse({"question_id": question.pk, "completed": marked})
 
 
 def _comprehension_study_url(mode, test_slug, number):
@@ -1017,7 +1107,10 @@ def comprehension_question_study(
     if test is None:
         raise Http404
 
-    if mode == ComprehensionMode.ORALE and test.active_attempt and any(
+    if test.active_simulation:
+        return redirect(_comprehension_question_url(test.active_simulation, test.active_simulation.current_question))
+    quick_review = mode == ComprehensionMode.ORALE and request.GET.get("review") == "1"
+    if not quick_review and mode == ComprehensionMode.ORALE and test.active_attempt and any(
         item["number"] == number
         for item in _comprehension_attempt_questions(test.active_attempt)
     ):
@@ -1081,6 +1174,7 @@ def comprehension_question_study(
 
     context["previous_number"] = previous.number if previous else None
     context["next_number"] = following.number if following else None
+    context["quick_review"] = quick_review
     if request.method == "POST":
         selected = next(
             (choice for choice in choices if str(choice.pk) == request.POST.get("choice")),
@@ -1125,7 +1219,7 @@ def _comprehension_results_url(attempt):
     )
 
 
-def _sync_comprehension_attempt_position(attempt):
+def _sync_comprehension_attempt_position(attempt, *, finish=False):
     if attempt.status != ComprehensionAttemptStatus.IN_PROGRESS:
         return None
     questions = _comprehension_attempt_questions(attempt)
@@ -1140,10 +1234,11 @@ def _sync_comprehension_attempt_position(attempt):
         ),
         None,
     )
-    if next_question:
+    if next_question and not finish:
         if attempt.current_question != next_question["number"]:
             attempt.current_question = next_question["number"]
-            attempt.save(update_fields=["current_question", "updated_at"])
+            attempt.audio_played = False
+            attempt.save(update_fields=["current_question", "audio_played", "updated_at"])
         return next_question["number"]
 
     attempt.status = ComprehensionAttemptStatus.COMPLETED
@@ -1169,7 +1264,8 @@ def comprehension_start(
     mode=ComprehensionMode.ECRITE,
 ):
     action = request.POST.get("action", "continue")
-    if action not in {"continue", "restart", "errors"}:
+    simulation = mode == ComprehensionMode.ORALE and action == "simulation"
+    if not simulation and action not in {"continue", "restart", "errors"}:
         return HttpResponseBadRequest("Action de test invalide.")
 
     with transaction.atomic():
@@ -1182,15 +1278,14 @@ def comprehension_start(
             is_published=True,
         )
         _prepare_comprehension_test(test)
-        active_attempt = (
-            ComprehensionAttempt.objects.select_for_update()
-            .filter(
-                user=request.user,
-                test=test,
-                status=ComprehensionAttemptStatus.IN_PROGRESS,
-            )
-            .first()
+        active = ComprehensionAttempt.objects.select_for_update().filter(
+            user=request.user, test=test, status=ComprehensionAttemptStatus.IN_PROGRESS,
         )
+        if mode == ComprehensionMode.ORALE:
+            exam = active.filter(is_simulation=True).first()
+            if exam:
+                return redirect(_comprehension_question_url(exam, exam.current_question))
+        active_attempt = None if simulation else active.filter(is_simulation=False).first()
         focused_snapshot = None
         if action == "errors" and active_attempt is None:
             source_attempt_id = request.POST.get("attempt_id", "")
@@ -1248,6 +1343,8 @@ def comprehension_start(
             active_attempt = ComprehensionAttempt.objects.create(
                 user=request.user,
                 test=test,
+                is_simulation=simulation,
+                counts_for_progress=not simulation,
                 current_question=questions[0]["number"],
                 total_questions=len(questions),
                 content_snapshot=content_snapshot,
@@ -1276,6 +1373,28 @@ def _comprehension_attempt(request, test_slug, attempt_id, mode):
     return attempt
 
 
+def _active_listening_simulation(test, user):
+    if test.mode != ComprehensionMode.ORALE:
+        return None
+    return test.attempts.filter(
+        user=user, is_simulation=True, status=ComprehensionAttemptStatus.IN_PROGRESS,
+    ).only("current_question", "test_id").first()
+
+
+def _play_listening_simulation(attempt, question):
+    # Claim this exact question atomically, even across tabs. Never embed the script in the exam page.
+    claimed = ComprehensionAttempt.objects.filter(
+        pk=attempt.pk, user_id=attempt.user_id, is_simulation=True, audio_played=False,
+        status=ComprehensionAttemptStatus.IN_PROGRESS, current_question=question["number"],
+    ).update(audio_played=True, updated_at=timezone.now())
+    if not claimed:
+        return JsonResponse({"error": "Cette écoute n’est plus disponible."}, status=409)
+    parts = [question["passage_fr"], question["prompt_fr"]]
+    if question.get("listening", {}).get("spoken_choices"):
+        parts.extend(f"{choice['letter']}. {choice['text_fr']}" for choice in question["choices"])
+    return JsonResponse({"parts": [part for part in parts if part]})
+
+
 def _comprehension_question_context(attempt, question_number, error=""):
     questions = _comprehension_attempt_questions(attempt)
     if not questions:
@@ -1290,6 +1409,15 @@ def _comprehension_question_context(attempt, question_number, error=""):
     )
     if question_index is None:
         return None
+
+    if attempt.is_simulation:
+        question = questions[question_index]
+        return {
+            "attempt": attempt, "test": attempt.test, "simulation": True,
+            "active_nav_area": "simulation", "question": question, "choices": question["choices"],
+            "position": question_index + 1, "total_questions": len(questions),
+            "answered_count": question_index, "last_question": question_index + 1 == len(questions),
+        }
 
     answered_ids = set(
         attempt.answers.values_list("question_id", flat=True)
@@ -1421,16 +1549,21 @@ def comprehension_question(
         or not attempt.test.is_published
     ):
         return redirect(_comprehension_overview_url(attempt.test))
+    exam = _active_listening_simulation(attempt.test, request.user) if not attempt.is_simulation else None
+    if exam:
+        return redirect(_comprehension_question_url(exam, exam.current_question))
     if (
         attempt.status == ComprehensionAttemptStatus.COMPLETED
         and not (
-            request.method == "GET"
+            not attempt.is_simulation and request.method == "GET"
             and request.GET.get("correction") == "1"
         )
     ):
         return redirect(_comprehension_results_url(attempt))
     if attempt.status == ComprehensionAttemptStatus.ABANDONED:
         return redirect(_comprehension_test_url(attempt.test))
+    if attempt.is_simulation and number != attempt.current_question:
+        return redirect(_comprehension_question_url(attempt, attempt.current_question))
 
     context = _comprehension_question_context(attempt, number)
     if context is None:
@@ -1456,7 +1589,15 @@ def comprehension_question(
     if request.method != "POST":
         return render(request, template, context)
 
-    if context["answer"] is not None:
+    finish = False
+    if attempt.is_simulation:
+        actions = request.POST.getlist("action")
+        if actions == ["play"] and "choice" not in request.POST:
+            return _play_listening_simulation(attempt, context["question"])
+        finish = actions == ["finish"]
+        if (actions and not finish) or len(request.POST.getlist("choice")) > 1:
+            return HttpResponseBadRequest("Action de simulation invalide.")
+    elif context["answer"] is not None:
         return redirect(_comprehension_question_url(attempt, number))
     selected_choice_id = request.POST.get("choice")
     reveal = _is_listening_reveal(request, mode)
@@ -1471,7 +1612,7 @@ def comprehension_question(
     selected_choice = (
         ComprehensionChoice.objects.filter(
             pk=selected_choice_id,
-            question=context["question_model"],
+            question_id=context["question"]["id"],
         ).first()
         if (
             selected_choice_data
@@ -1480,8 +1621,8 @@ def comprehension_question(
         )
         else None
     )
-    if not reveal and (
-        selected_choice is None or (mode == ComprehensionMode.ORALE and "action" in request.POST)
+    if not reveal and not (finish and selected_choice_id is None) and (
+        selected_choice is None or (mode == ComprehensionMode.ORALE and not finish and "action" in request.POST)
     ):
         context["answer_error"] = "Choisissez une réponse."
         return render(
@@ -1498,25 +1639,35 @@ def comprehension_question(
             user=request.user,
         )
         if locked_attempt.status == ComprehensionAttemptStatus.COMPLETED:
+            if locked_attempt.is_simulation:
+                return redirect(_comprehension_results_url(attempt))
             return redirect(
                 f"{_comprehension_question_url(locked_attempt, number)}"
                 "?correction=1"
             )
         if locked_attempt.status != ComprehensionAttemptStatus.IN_PROGRESS:
             return redirect(_comprehension_test_url(attempt.test))
-        ComprehensionAnswer.objects.get_or_create(
-            attempt=locked_attempt,
-            question=context["question_model"],
-            defaults={
+        if locked_attempt.is_simulation and locked_attempt.current_question != number:
+            return redirect(_comprehension_question_url(attempt, locked_attempt.current_question))
+        if selected_choice or reveal:
+            defaults = {
                 "selected_choice": selected_choice,
                 "is_correct": not reveal and selected_choice_data["is_correct"],
-                "question_snapshot": _snapshot_with_selected_choice(
-                    context["question"],
-                    "" if reveal else selected_choice_data["letter"],
-                ),
-            },
-        )
-        next_question_number = _sync_comprehension_attempt_position(locked_attempt)
+            }
+            if mode == ComprehensionMode.ECRITE:
+                defaults["question_snapshot"] = _snapshot_with_selected_choice(
+                    context["question"], selected_choice_data["letter"],
+                )
+            ComprehensionAnswer.objects.get_or_create(
+                attempt=locked_attempt,
+                question_id=context["question"]["id"],
+                defaults=defaults,
+            )
+        next_question_number = _sync_comprehension_attempt_position(locked_attempt, finish=finish)
+        if locked_attempt.is_simulation:
+            if next_question_number is None:
+                return redirect(_comprehension_results_url(attempt))
+            return redirect(_comprehension_question_url(attempt, next_question_number))
         if next_question_number is None:
             return redirect(
                 f"{_comprehension_question_url(locked_attempt, number)}"
@@ -1539,6 +1690,9 @@ def comprehension_results(
         attempt_id,
         mode,
     )
+    exam = _active_listening_simulation(attempt.test, request.user)
+    if exam:
+        return redirect(_comprehension_question_url(exam, exam.current_question))
     if attempt.status == ComprehensionAttemptStatus.IN_PROGRESS:
         return redirect(
             _comprehension_question_url(attempt, attempt.current_question)
@@ -1556,24 +1710,38 @@ def comprehension_results(
         ).exists(),
     )
 
-    submitted_answers = list(
-        attempt.answers.select_related(
-            "question",
-            "selected_choice",
+    if mode == ComprehensionMode.ORALE:
+        # The listening attempt holds the whole notebook, even when the learner finishes early.
+        submitted_answers = list(
+            attempt.answers.select_related("selected_choice")
+            .only("question_id", "is_correct", "selected_choice__letter")
+            .order_by()
         )
-        .order_by("question__number")
-    )
+        answers = {answer.question_id: answer for answer in submitted_answers}
+        reviewed = [
+            (item["id"], item, answers.get(item["id"]))
+            for item in _comprehension_attempt_questions(attempt)
+        ]
+    else:
+        submitted_answers = list(
+            attempt.answers.select_related("question", "selected_choice").order_by("question__number")
+        )
+        reviewed = [
+            (answer.question_id, _comprehension_answer_snapshot(answer), answer)
+            for answer in submitted_answers
+        ]
     review_items = []
     marked_ids = _comprehension_study_marked_ids(
         request.user,
-        [answer.question_id for answer in submitted_answers],
+        [pk for pk, _, _ in reviewed],
     )
-    for answer in submitted_answers:
-        question = _comprehension_answer_snapshot(answer)
+    for question_id, question, answer in reviewed:
         choices = question["choices"]
-        is_to_study = answer.question_id in marked_ids
-        result = "correcte" if answer.is_correct else "incorrecte"
-        if answer.selected_choice_id is None:
+        is_to_study = question_id in marked_ids
+        result = "correcte" if answer and answer.is_correct else "incorrecte"
+        if not answer:
+            result = "sans réponse"
+        elif answer.selected_choice_id is None:
             result = "réponse consultée"
         review_items.append(
             {
@@ -1583,7 +1751,7 @@ def comprehension_results(
                 "answer": answer,
                 "selected_letter": (
                     question.get("selected_letter")
-                    or answer.selected_letter
+                    or (answer.selected_letter if answer else "")
                 ),
                 "correct_choice": next(
                     (choice for choice in choices if choice["is_correct"]),
@@ -1593,8 +1761,8 @@ def comprehension_results(
                 "study_marker": _comprehension_study_marker(
                     mode=attempt.test.mode,
                     test_slug=attempt.test.slug,
-                    question_id=answer.question_id,
-                    number=answer.question.number,
+                    question_id=question_id,
+                    number=question["number"],
                     is_to_study=is_to_study,
                 ),
             }
@@ -1608,6 +1776,8 @@ def comprehension_results(
             "group_number": attempt.test.group_number,
             "review_items": review_items,
             "wrong_count": attempt.total_questions - (attempt.score or 0),
+            "unanswered_count": attempt.total_questions - len(submitted_answers) if attempt.is_simulation else 0,
+            **({"active_nav_area": "simulation"} if attempt.is_simulation else {}),
             "revealed_count": sum(not answer.selected_choice_id for answer in submitted_answers),
             "study_marked_count": len(marked_ids),
             "is_error_practice": (

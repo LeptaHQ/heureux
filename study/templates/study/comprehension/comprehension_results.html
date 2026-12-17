@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% load static %}
 {% block page_styles %}
-  {% if test.mode == 'orale' %}<link rel="stylesheet" href="{% static 'study/css/listening.css' %}?v=5">{% endif %}
+  {% if test.mode == 'orale' %}<link rel="stylesheet" href="{% static 'study/css/listening.css' %}?v=6">{% endif %}
 {% endblock %}
 {% block title %}Résultats · {{ test.title }} · {{ test.mode_title }} · Heureux{% endblock %}
 
@@ -30,16 +30,20 @@
     </div>
     <div class="ce-results-hero__copy">
       <h1>{{ test.title }}</h1>
-      <p>{% if is_error_practice %}Entraînement ciblé terminé{% else %}Tentative terminée{% endif %} · <b>{{ attempt.percentage }} %</b></p>
+      <p>{% if attempt.is_simulation %}Simulation terminée{% elif is_error_practice %}Entraînement ciblé terminé{% else %}Tentative terminée{% endif %} · <b>{{ attempt.percentage }} %</b></p>
       <div class="ce-results-hero__facts">
-        <span class="is-correct"><b>{{ attempt.score }}</b> bonnes réponses</span>
-        <span class="is-wrong"><b>{{ wrong_count }}</b> à revoir{% if revealed_count %}, dont {{ revealed_count }} réponse{{ revealed_count|pluralize }} consultée{{ revealed_count|pluralize }}{% endif %}</span>
+        <span class="is-correct"><b>{{ attempt.score }}</b> bonne{{ attempt.score|pluralize }} réponse{{ attempt.score|pluralize }}</span>
+        <span class="is-wrong"><b>{{ wrong_count }}</b> à revoir{% if unanswered_count %}, dont {{ unanswered_count }} sans réponse{% elif revealed_count %}, dont {{ revealed_count }} réponse{{ revealed_count|pluralize }} consultée{{ revealed_count|pluralize }}{% endif %}</span>
         <span>Tentative du <b>{{ attempt.completed_at|date:"j M Y" }}</b></span>
       </div>
     </div>
     <div class="ce-results-hero__actions">
-      {% include "study/comprehension/partials/comprehension_progress_control.html" with test=test %}
-      {% if wrong_count and test.is_active and test.is_published %}
+      {% if attempt.is_simulation %}
+        <a class="btn" href="{% url test.detail_route test.slug %}">Retour à l’entraînement</a>
+      {% else %}
+        {% include "study/comprehension/partials/comprehension_progress_control.html" with test=test %}
+      {% endif %}
+      {% if wrong_count and test.is_active and test.is_published and not attempt.is_simulation %}
       <form method="post" action="{% url test.start_route test.slug %}">
         {% csrf_token %}
         <input type="hidden" name="action" value="errors">
@@ -50,8 +54,8 @@
       {% if test.is_active and test.is_published %}
       <form method="post" action="{% url test.start_route test.slug %}">
         {% csrf_token %}
-        <input type="hidden" name="action" value="continue">
-        <button class="btn{% if not wrong_count %} btn--primary{% endif %}" type="submit">Refaire le test{% if test.mode != 'orale' %} complet{% endif %}</button>
+        <input type="hidden" name="action" value="{% if attempt.is_simulation %}simulation{% else %}continue{% endif %}">
+        <button class="btn{% if not wrong_count or attempt.is_simulation %} btn--primary{% endif %}" type="submit">{% if attempt.is_simulation %}Refaire la simulation{% else %}Refaire le test{% if test.mode != 'orale' %} complet{% endif %}{% endif %}</button>
       </form>
       {% else %}
         <span class="ce-results-archived">Ce test n’est plus disponible et ne peut pas être recommencé.</span>
@@ -87,7 +91,7 @@
       {% for item in review_items %}
         <a href="#question-{{ item.question.number }}"
            class="{% if item.answer.is_correct %}is-correct{% else %}is-wrong{% endif %}{% if item.is_to_study %} is-to-study{% endif %}"
-           data-question-study-map="{{ item.answer.question_id }}"
+           data-question-study-map="{{ item.study_marker.question_id }}"
            data-question-study-base-label="{{ item.map_label }}"
            aria-label="{{ item.map_label }}{% if item.is_to_study %}, à étudier{% endif %}">
           {{ item.question.number }}
@@ -106,13 +110,13 @@
     </div>
 
     {% for item in review_items %}
-      <details class="ce-review-item{% if item.answer.is_correct %} is-correct{% else %} is-wrong{% endif %}{% if item.is_to_study %} is-to-study{% endif %}" id="question-{{ item.question.number }}" data-question-study-row="{{ item.answer.question_id }}">
+      <details class="ce-review-item{% if item.answer.is_correct %} is-correct{% else %} is-wrong{% endif %}{% if item.is_to_study %} is-to-study{% endif %}" id="question-{{ item.question.number }}" data-question-study-row="{{ item.study_marker.question_id }}">
         <summary>
           <span class="ce-review-item__number">{{ item.question.number }}</span>
           <span class="ce-review-item__prompt">{{ item.question.listening.title|default:item.question.prompt_fr }}</span>
           <span class="ce-review-item__status">
             <span class="question-study-badge">À étudier</span>
-            {% if item.answer.is_correct %}Correcte <b>{% include "study/shared/partials/ui_icon.html" with name="check" only %}</b>{% elif not item.selected_letter %}Consultée <b>{% include "study/shared/partials/ui_icon.html" with name="eye" only %}</b>{% else %}À revoir <b>{% include "study/shared/partials/ui_icon.html" with name="x" only %}</b>{% endif %}
+            {% if not item.answer %}Sans réponse{% elif item.answer.is_correct %}Correcte <b>{% include "study/shared/partials/ui_icon.html" with name="check" only %}</b>{% elif not item.selected_letter %}Consultée <b>{% include "study/shared/partials/ui_icon.html" with name="eye" only %}</b>{% else %}À revoir <b>{% include "study/shared/partials/ui_icon.html" with name="x" only %}</b>{% endif %}
           </span>
         </summary>
         <div class="ce-review-item__body">

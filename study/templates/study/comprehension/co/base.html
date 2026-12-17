@@ -1,11 +1,16 @@
 {% extends "base.html" %}
 {% load static %}
 {% block page_styles %}
-  <link rel="stylesheet" href="{% static 'study/css/listening.css' %}?v=5">
+  <link rel="stylesheet" href="{% static 'study/css/listening.css' %}?v=6">
 {% endblock %}
 {% block content %}
 <div class="ce-shell co">
   <nav class="ce-breadcrumb" aria-label="Fil d’Ariane">
+    {% if active_nav_area == "simulation" %}
+      <a href="{% url 'study:simulation' %}">Simulation</a>
+      <span aria-hidden="true">›</span>
+      {% if test %}<a href="{% url 'study:listening_simulation' %}">Compréhension orale</a>{% else %}<span>Compréhension orale</span>{% endif %}
+    {% else %}
     <a href="{% url 'study:comprehension_hub' %}">Compréhension</a>
     <span aria-hidden="true">›</span>
     {% if test %}
@@ -19,11 +24,12 @@
     {% else %}
       <span>Compréhension orale</span>
     {% endif %}
+    {% endif %}
   </nav>
   {% block listening %}{% endblock %}
 </div>
 {% endblock %}
 {% block scripts %}
   {{ block.super }}
-  {% include "study/comprehension/partials/comprehension_progress_script.html" %}
+  {% if not simulation %}{% include "study/comprehension/partials/comprehension_progress_script.html" with listening=True %}{% endif %}
 {% endblock %}

@@ -534,23 +534,29 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         from study.catalogue import loader as content
         from study.management.commands.import_content import Command
 
-        test = content.load_comprehension_tests()[-1]
-        Command()._import_comprehension_tests([test])
-        for question in test.questions:
-            if question.number > 9:
-                continue
-            with self.subTest(number=question.number):
-                self.page.goto(self.live_server_url + reverse(
-                    "study:comprehension_oral_question_study", args=[test.slug, question.number],
-                ))
-                self.page.locator('[data-co-audio-target="dialogue"]').click()
-                expected = [
-                    question.passage_fr, question.prompt_fr,
-                    *(f"{choice.letter}. {choice.text_fr}" for choice in question.choices),
-                ]
-                self.assertEqual(self.finish_listening(), " ".join(" ".join(expected).split()))
-                self.page.locator('[data-co-audio-target="question"]').click()
-                self.assertEqual(self.finish_listening(), question.prompt_fr)
+        tests = [t for t in content.load_comprehension_tests() if t.mode == "orale"]
+        Command()._import_comprehension_tests(tests)
+        for test in tests:
+            for question in test.questions[:9]:
+                with self.subTest(test=test.slug, number=question.number):
+                    self.page.goto(self.live_server_url + reverse(
+                        "study:comprehension_oral_question_study", args=[test.slug, question.number],
+                    ))
+                    if question.listening.get("image"):
+                        self.assertTrue(self.page.locator(".co-picture").evaluate(
+                            "img => img.decode().then(() => img.naturalWidth > 0)"
+                        ))
+                    self.page.locator('[data-co-audio-target="dialogue"]').click()
+                    expected = [question.passage_fr, question.prompt_fr]
+                    if question.listening.get("spoken_choices"):
+                        expected.extend(f"{choice.letter}. {choice.text_fr}" for choice in question.choices)
+                    self.assertEqual(self.finish_listening(), " ".join(" ".join(expected).split()))
+                    prompt = self.page.locator('[data-co-audio-target="question"]')
+                    if question.prompt_fr:
+                        prompt.click()
+                        self.assertEqual(self.finish_listening(), " ".join(question.prompt_fr.split()))
+                    else:
+                        expect(prompt).to_have_count(0)
         self.assert_no_general_audio_requests()
 
     def finish_listening(self):
@@ -561,6 +567,50 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
             }
             return __spoken.splice(0).map(item => item.text).join(" ");
         }""")
+
+    def test_listening_simulation_plays_one_normal_speed_sequence_and_restores_the_lock(self):
+        from study.catalogue import loader as content
+        from study.management.commands.import_content import Command
+
+        tests = [t for t in content.load_comprehension_tests() if t.mode == "orale"]
+        Command()._import_comprehension_tests(tests)
+        test = next(t for t in tests if t.slug == "co-test-2")
+        self.page.goto(self.live_server_url + reverse("study:simulation"))
+        self.page.get_by_role("link", name="Compréhension orale", exact=True).click()
+        row = self.page.locator(".co-exam-row").filter(has_text=test.title)
+        row.get_by_role("button", name="Démarrer la simulation").click()
+        expect(self.page.locator("h1")).to_have_text("Question 1")
+        player = self.page.locator("[data-co-audio-reader]")
+        play = player.get_by_role("button")
+        expect(play).to_have_count(1)
+        expect(player.locator("[data-eo3-speed-toggle], [data-co-audio-stop], [data-eo3-restart]")).to_have_count(0)
+        expect(self.page.locator(".co-map, .co-feedback, .co-reveal, .co-notebook")).to_have_count(0)
+        for width in (1280, 390, 320):
+            self.page.set_viewport_size({"width": width, "height": 844})
+            self.assertTrue(self.page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+        play.click()
+        expect(play).to_have_attribute("aria-pressed", "true")
+        expect(play).to_be_disabled()
+        expect(self.page.locator("[data-narrator]")).to_be_hidden()
+        question = test.questions[0]
+        expected = [question.prompt_fr, *(f"{c.letter}. {c.text_fr}" for c in question.choices)]
+        self.assertEqual(self.finish_listening(), " ".join(expected))
+        self.assertTrue(self.page.evaluate("__utterances.every(utterance => utterance.rate === 1)"))
+        self.page.reload()
+        expect(play).to_be_disabled()
+        expect(player.get_by_role("status")).to_have_text("Écoute utilisée")
+        self.page.get_by_role("radio", name="C", exact=True).check()
+        self.page.get_by_role("button", name="Suivante").click()
+        expect(self.page.locator("h1")).to_have_text("Question 2")
+        expect(play).to_be_enabled()
+        expect(self.page.locator(".co-feedback")).to_have_count(0)
+        play.click()
+        expect(play).to_have_attribute("aria-pressed", "true")
+        self.assertEqual(self.finish_listening(), " ".join(f"{c.letter}. {c.text_fr}" for c in test.questions[1].choices))
+        self.page.get_by_role("button", name="Terminer").click()
+        expect(self.page.locator(".ce-results-hero")).to_contain_text("Simulation terminée")
+        expect(self.page.locator(".ce-results-hero")).to_contain_text("38 sans réponse")
+        self.assert_no_general_audio_requests()
 
     def test_comprehension_question_dialogue_share_transport_and_rate(self):
         from study.models import ComprehensionMode

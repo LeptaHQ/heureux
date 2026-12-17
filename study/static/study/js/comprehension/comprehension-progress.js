@@ -48,16 +48,15 @@
   function initCompletionForms() {
     var completionError = "Impossible d’enregistrer cette progression.";
 
-    function matchingForms(testId) {
-      return document.querySelectorAll(
-        'form[data-comprehension-test-id="' +
-          testId +
-          '"]'
+    function matchingForms(testId, questionId) {
+      return document.querySelectorAll(questionId
+        ? '[data-comprehension-question-completion="' + questionId + '"]'
+        : '[data-comprehension-test-id="' + testId + '"], [data-comprehension-parent="' + testId + '"]'
       );
     }
 
-    function setPending(testId, pending) {
-      matchingForms(testId).forEach(function (form) {
+    function setPending(forms, pending) {
+      forms.forEach(function (form) {
         var button = form.querySelector("button");
         form.dataset.pending = pending ? "true" : "false";
         if (!button) return;
@@ -82,7 +81,7 @@
     function updatePage(data) {
       var testId = String(data.test_id);
       var completed = data.completed;
-      matchingForms(testId).forEach(function (form) {
+      matchingForms(testId, data.question_id).forEach(function (form) {
         var input = form.querySelector(
           "[data-comprehension-completed-input]"
         );
@@ -93,6 +92,10 @@
         if (!button) return;
         var testLabel = button.dataset.comprehensionLabel || "ce test";
         button.setAttribute("aria-checked", completed ? "true" : "false");
+        if (form.hasAttribute("data-comprehension-question-completion")) {
+          button.title = completed ? "Question terminée" : "Marquer comme terminée";
+          return;
+        }
         button.setAttribute(
           "aria-label",
           (completed
@@ -104,6 +107,7 @@
           : "Marquer comme terminé";
       });
 
+      if (data.question_id) return;
       document.querySelectorAll(
         '[data-comprehension-progress-status="' + testId + '"]'
       ).forEach(function (status) {
@@ -118,15 +122,17 @@
 
     document.addEventListener("submit", function (event) {
       var form = event.target.closest(
-        "[data-comprehension-completion-form], [data-comprehension-reset-form]"
+        "[data-comprehension-completion-form], [data-comprehension-reset-form], [data-comprehension-question-completion]"
       );
       if (!form) return;
       event.preventDefault();
       if (form.dataset.pending === "true") return;
 
-      var testId = form.dataset.comprehensionTestId;
+      var testId = form.dataset.comprehensionTestId || form.dataset.comprehensionParent;
+      var forms = matchingForms(testId, form.dataset.comprehensionQuestionCompletion);
+      if (Array.from(forms).some(item => item.dataset.pending === "true")) return;
       clearError();
-      setPending(testId, true);
+      setPending(forms, true);
 
       submitForm(form, completionError)
         .then(function (data) {
@@ -143,7 +149,7 @@
           showError(error.message || completionError);
         })
         .finally(function () {
-          setPending(testId, false);
+          setPending(forms, false);
         });
     });
   }

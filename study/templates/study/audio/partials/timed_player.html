@@ -1,16 +1,23 @@
 <section class="eo3-audio{% if not device and not audio.ready and not audio.on_demand and not audio.prepare_url %} hidden{% endif %}"
          {% if player_id %}id="{{ player_id }}"{% endif %}
+         {% if single %}data-co-single data-speech-private="false"{% if played %} data-co-played{% endif %}{% endif %}
          {% if not device and not audio.ready and not audio.on_demand and not audio.prepare_url %}hidden{% endif %}
          data-eo3-player data-flashcard-ignore-toggle{% if audio.writing %} data-timed-response data-annotation-exclude{% if audio.private %} data-timed-private{% endif %}{% endif %}{% if device %} data-co-audio-reader data-annotation-exclude aria-label="Lecteur audio français"{% else %} aria-label="Écouter la réponse"{% endif %}>
   <div class="eo3-audio__row">
     {% if previous_url %}<a class="eo3-audio__nav" href="{{ previous_url }}" data-eo3-nav aria-label="Sujet précédent et lecture" title="Sujet précédent"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></a>{% endif %}
     {% if device %}
-      {% if device.listening.spoken_choices %}
+      {% if not device.prompt_fr %}
+        {% include "study/audio/partials/player_toggle.html" with target="dialogue" label="les quatre propositions en français" only %}
+      {% elif device.listening.spoken_choices %}
         {% include "study/audio/partials/player_toggle.html" with target="dialogue" label="la question et les quatre propositions en français" only %}
       {% else %}
         {% include "study/audio/partials/player_toggle.html" with target="dialogue" label="le dialogue puis la question en français" only %}
       {% endif %}
-      {% include "study/audio/partials/player_toggle.html" with target="question" label="la question seule en français" only %}
+      {% if single %}
+        <span data-eo3-audio-status role="status">{% if played %}Écoute utilisée{% else %}Une seule écoute{% endif %}</span>
+      {% elif device.prompt_fr %}
+        {% include "study/audio/partials/player_toggle.html" with target="question" label="la question seule en français" only %}
+      {% endif %}
     {% else %}
       {% include "study/audio/partials/player_toggle.html" with audio=audio player_id=player_id only %}
     {% endif %}
@@ -20,7 +27,7 @@
       <span class="eo3-audio__time" data-eo3-time aria-hidden="true">0:00<span class="eo3-audio__total"> / –:––</span></span>
       <input class="eo3-audio__seek" type="range" min="0" max="1000" step="1" value="0" data-eo3-seek aria-label="Position de lecture">
     {% endif %}
-    {% if audio.ready or device %}
+    {% if audio.ready or device and not single %}
       <div class="eo3-audio__options">
         {% include "study/audio/partials/speed_menu.html" %}
         {% if audio.timing and not no_read_along %}<button class="eo3-audio__restart eo3-audio__switch" type="button" data-eo3-read-along-toggle aria-pressed="true" aria-label="Surligner le mot lu" title="Surligner le mot lu"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 11-6 6v3h9l3-3"/><path d="m22 12-4.6 4.6a2 2 0 0 1-2.8 0l-5.2-5.2a2 2 0 0 1 0-2.8L14 4"/></svg></button>{% endif %}
@@ -30,21 +37,23 @@
         {% if audio.download_name %}<a class="eo3-audio__restart" href="{{ audio.url }}" download="{{ audio.download_name }}" aria-label="Télécharger l’audio (MP3)" title="Télécharger l’audio (MP3)" data-timed-download>{% include "study/shared/partials/ui_icon.html" with name="download" only %}</a>{% endif %}
         {% if audio.refresh_url %}{% spaceless %}<button class="eo3-audio__restart" type="button" data-annotation-exclude data-eo3-prepare="{{ audio.refresh_url }}" data-eo3-refresh aria-label="Créer un nouvel audio" title="Créer un nouvel audio · code PIN requis"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"></path></svg></button>{% endspaceless %}{% endif %}
       </div>
-    {% else %}
+    {% elif not single %}
       <span class="eo3-audio__hint">{% if audio.writing %}Préparer l’audio · ElevenLabs{% else %}Écouter la réponse{% endif %}</span>
     {% endif %}
   </div>
   {% if device %}
+    {% if not single %}
     <p class="sr-only" role="status" data-eo3-audio-status>Voix de l’appareil.</p>
     {% load study_speech %}
     {% if device.passage_fr %}<span hidden data-co-audio-text="dialogue" {% speech_attrs device.passage_fr private=False %}>{{ device.passage_fr }}</span>{% endif %}
-    <span hidden data-co-audio-text="question" {% speech_attrs device.prompt_fr private=False %}>{{ device.prompt_fr }}</span>
+    {% if device.prompt_fr %}<span hidden data-co-audio-text="question" {% speech_attrs device.prompt_fr private=False %}>{{ device.prompt_fr }}</span>{% endif %}
     {% if device.listening.spoken_choices %}
       {% for choice in choices %}
         {% with reply=choice.letter|add:". "|add:choice.text_fr %}
           <span hidden data-co-audio-text="choice" {% speech_attrs reply private=False %}>{{ reply }}</span>
         {% endwith %}
       {% endfor %}
+    {% endif %}
     {% endif %}
   {% elif audio.ready %}
     <span class="sr-only">Voix française de synthèse · ElevenLabs</span>

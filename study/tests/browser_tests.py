@@ -16473,7 +16473,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.assert_no_horizontal_overflow()
 
     def test_listening_quiz_hides_topics_and_reveals_on_choice_or_request(self):
-        test = content.load_comprehension_tests()[-1]
+        test = next(t for t in content.load_comprehension_tests() if t.slug == "co-test-1")
         Command()._import_comprehension_tests([test])
         self.page.set_viewport_size({"width": 1280, "height": 844})
         self.page.goto(self.live_server_url + reverse("study:comprehension_oral_overview"))
@@ -16540,6 +16540,12 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(choices).to_have_text(list("ABCD"))
         for width in (1280, 390, 320):
             self.page.set_viewport_size({"width": width, "height": 844})
+            self.assertTrue(choices.evaluate_all("""buttons => buttons.every(button => {
+                const badge = button.querySelector('.co-letter').getBoundingClientRect();
+                const left = button.getBoundingClientRect().left + button.clientLeft
+                    + parseFloat(getComputedStyle(button).paddingLeft);
+                return Math.abs(badge.left - left) < 1;
+            })"""), width)
             boxes = choices.evaluate_all("buttons => buttons.map(button => button.getBoundingClientRect())")
             for previous, current in zip(boxes, boxes[1:]):
                 self.assertEqual(current["left"], previous["left"])
@@ -16565,7 +16571,9 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             self.page.get_by_role("button", name=mode, exact=True).click()
             batch.locator(":scope > summary").click()
             expect(row.get_by_role("link", name="Continuer Test 1 · Q3")).to_be_visible()
-            for width in (1280, 768, 540, 450, 390, 320):
+            expect(row.get_by_role("link", name="Quick review")).to_be_visible()
+            expect(row.get_by_role("button", name="À refaire")).to_be_visible()
+            for width in (1280, 768, 540, 521, 450, 390, 320):
                 self.page.set_viewport_size({"width": width, "height": 844})
                 self.assert_no_horizontal_overflow()
                 self.assertTrue(row.evaluate("""row => {
@@ -16585,6 +16593,60 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(row.get_by_role("checkbox")).not_to_be_checked()
         expect(row.get_by_role("link", name="Découvrir le test")).to_be_visible()
         expect(batch.locator(".t1-theme__meta .progress-status")).to_have_text("0/1")
+
+    def test_listening_table_shares_retry_and_cascades_each_marker_independently(self):
+        Command()._import_comprehension_tests([t for t in content.load_comprehension_tests() if t.mode == "orale"])
+        self.page.goto(self.live_server_url + reverse("study:comprehension_oral_overview"))
+        batch = self.page.locator("[data-comprehension-batch-group]").first
+        batch.locator(":scope > summary").click()
+        tests = batch.locator(".comprehension-progress-row")
+        expect(tests).to_have_count(2)
+        retry = tests.first.get_by_role("button", name="À refaire")
+        retry.click()
+        expect(retry).to_have_attribute("aria-pressed", "true")
+        expect(retry).to_be_enabled()
+        expect(retry).to_have_css("color", "rgb(213, 31, 53)")
+        expect(tests.last.get_by_role("button", name="À refaire")).to_have_attribute("aria-pressed", "false")
+        tests.first.get_by_role("link", name="Quick review").click()
+        expect(self.page.locator(".co-review tbody tr")).to_have_count(39)
+        for width in (1280, 390, 320):
+            self.page.set_viewport_size({"width": width, "height": 844})
+            self.assert_no_horizontal_overflow()
+        self.page.get_by_role("link", name="26 · French as a living language").click()
+        expect(self.page.locator(".co-sheet")).to_contain_text("Sans score")
+        self.page.get_by_role("link", name="Test 1", exact=True).click()
+        rows = self.page.locator(".co-index tbody tr")
+        marked = rows.locator('.subject-retry [aria-pressed="true"]')
+        done = rows.locator('[aria-checked="true"]')
+        expect(marked).to_have_count(39)
+        for width in (1280, 390, 320):
+            self.page.set_viewport_size({"width": width, "height": 844})
+            self.assert_no_horizontal_overflow()
+            self.assertTrue(rows.first.evaluate("""row => [...row.querySelectorAll('button, a')].every(item => {
+                const box = item.getBoundingClientRect();
+                return item.contains(document.elementFromPoint(box.x+box.width/2, box.y+box.height/2));
+            })"""))
+        cover = self.page.locator(".co-cover")
+        cover.get_by_role("checkbox").click()
+        expect(done).to_have_count(39)
+        rows.first.get_by_role("checkbox").click()
+        expect(done).to_have_count(38)
+        rows.last.get_by_role("button", name="À refaire").click()
+        expect(rows.last.get_by_role("button", name="À refaire")).to_be_enabled()
+        rows.first.locator("[data-question-study-button]").click()
+        expect(rows.first.locator("[data-question-study-button]")).to_have_attribute("aria-pressed", "true")
+        self.page.reload()
+        expect(marked).to_have_count(38)
+        expect(done).to_have_count(38)
+        cover.get_by_role("button", name="À refaire").click()
+        expect(marked).to_have_count(0)
+        expect(done).to_have_count(38)
+        cover.get_by_role("checkbox").click()
+        expect(done).to_have_count(0)
+        self.page.reload()
+        expect(marked).to_have_count(0)
+        expect(done).to_have_count(0)
+        expect(rows.first.locator("[data-question-study-button]")).to_have_attribute("aria-pressed", "true")
 
     def test_comprehension_rows_keep_status_visible_on_narrow_phones(self):
         self.disable_service_worker()

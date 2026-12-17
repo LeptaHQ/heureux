@@ -203,6 +203,7 @@ urlpatterns = [
     path("expression/", views.expression_hub, name="expression"),
     path("simulation/", simulation.hub, name="simulation"),
     path("simulation/<expression_part:part_slug>/", simulation.track, name="simulation_track"),
+    path("simulation/co/", views.listening_simulation, name="listening_simulation"),
     *_writing_simulation_routes(),
     path("simulation/orale/tache-2/sujets/", eo2_practice.picker, name="eo2_topic_picker"),
     path("simulation/orale/tache-3/sujets/", eo2_live.opinion_picker, name="eo3_topic_picker"),
@@ -334,6 +335,21 @@ urlpatterns = [
         views.comprehension_question_study_toggle,
         {"mode": "orale"},
         name="comprehension_oral_question_study_toggle",
+    ),
+    path(
+        "comprehension/orale/tests/<slug:test_slug>/quick-review/",
+        views.listening_quick_review,
+        name="listening_quick_review",
+    ),
+    path(
+        "comprehension/orale/tests/<slug:test_slug>/a-refaire/",
+        views.listening_marker,
+        name="comprehension_oral_retry",
+    ),
+    path(
+        "comprehension/orale/tests/<slug:test_slug>/questions/<int:number>/marqueurs/",
+        views.listening_marker,
+        name="comprehension_oral_question_marker",
     ),
     path(
         "comprehension/orale/tests/<slug:test_slug>/progression/",

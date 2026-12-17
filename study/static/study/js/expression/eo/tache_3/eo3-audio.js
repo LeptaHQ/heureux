@@ -15,16 +15,47 @@
   var devicePlayback = null;
 
   document.querySelectorAll("[data-co-audio-reader]").forEach(function (player) {
+    if (player.hasAttribute("data-co-played")) return;
     if (!narrator || !narrator.supported) {
-      player.querySelector(".eo3-audio__row").classList.add("hidden");
+      if (!player.hasAttribute("data-co-single")) player.querySelector(".eo3-audio__row").classList.add("hidden");
       announce(player, "Audio français indisponible dans ce navigateur.", true);
       return;
     }
     player.querySelectorAll("[data-eo3-toggle]").forEach(function (button) {
       button.disabled = false;
     });
-    player.querySelector("[data-eo3-restart]").disabled = true;
+    var restart = player.querySelector("[data-eo3-restart]");
+    if (restart) restart.disabled = true;
   });
+
+  async function playOnce(player, button) {
+    button.disabled = true;
+    announce(player, "Chargement…", true);
+    try {
+      var body = new FormData();
+      body.set("action", "play");
+      body.set("csrfmiddlewaretoken", document.querySelector(".co-exam [name=csrfmiddlewaretoken]").value);
+      var response = await fetch(location.href, {method: "POST", body: body, redirect: "error", cache: "no-store"});
+      if (response.status === 409) {
+        announce(player, "Écoute déjà utilisée.", true);
+        return;
+      }
+      if (!response.ok) throw new Error();
+      var data = await response.json();
+      narrator.start({
+        source: "comprehension-audio", inline: true, nodes: [player], text: data.parts, rate: 1,
+        onstate: function (state) {
+          var playing = state === "playing";
+          button.setAttribute("aria-pressed", String(playing));
+          announce(player, playing ? "Lecture en cours…" : "Écoute utilisée", true);
+        },
+        onerror: function () { announce(player, "Lecture interrompue. Vérifiez la voix de l’appareil.", true); },
+        onstop: function () { announce(player, "Écoute utilisée", true); }
+      });
+    } catch {
+      announce(player, "Écoute indisponible. Actualisez la page pour vérifier son état.", true);
+    }
+  }
 
   function toggleDevice(player, button) {
     if (devicePlayback && devicePlayback.button === button) {
@@ -493,7 +524,8 @@
       var player = toggle.closest("[data-eo3-player]") ||
         (toggle.dataset.eo3Toggle && document.getElementById(toggle.dataset.eo3Toggle));
       if (toggle.hasAttribute("data-co-audio-target")) {
-        toggleDevice(player, toggle);
+        if (player.hasAttribute("data-co-single")) playOnce(player, toggle);
+        else toggleDevice(player, toggle);
         return;
       }
       var narration = player && player.querySelector(selector);

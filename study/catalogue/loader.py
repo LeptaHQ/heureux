@@ -3767,20 +3767,23 @@ def _ce_plain_text(value: str) -> str:
 
 
 def _listening_passage(text: str, number: int, *, illustrated: bool) -> Tuple[str, str, str]:
-    passage, marker, rest = text.partition(f"**Question {number}.** ")
-    prompt, _, notes = rest.partition("\n")
-    if not marker or (not illustrated and not passage.strip()) or not prompt.strip():
-        raise ValueError(f"Q{number} needs a passage and numbered prompt")
-    return passage.strip(), prompt.strip(), notes.strip()
+    passage, marker, rest = text.partition(f"**Question {number}.**")
+    prompt, _, replies = rest.partition("\n")
+    passage, prompt, replies = passage.strip(), prompt.strip(), replies.strip()
+    if not marker or (not prompt and not (illustrated and replies)):
+        raise ValueError(f"Q{number} needs a numbered prompt or an image with spoken choices")
+    if not passage and not (illustrated or replies):
+        raise ValueError(f"Q{number} needs a passage, image or spoken choices")
+    return passage, prompt, replies
 
 
 def _parse_listening_notebook(path: Path, slug: str) -> Tuple[ComprehensionQuestionData, ...]:
     text = path.read_text(encoding="utf-8")
     overview, *sections = re.split(r"(?m)^## Test \d+ · Q(\d+) — (.+)$", text)
     clues = {
-        int(number): (words, tip)
-        for number, words, tip in re.findall(
-            r"(?m)^\| (\d+) · [^|\n]+ \| ([^|\n]+) \| ([^|\n]+) \|$", overview
+        int(number): (topic, words, tip)
+        for number, topic, words, tip in re.findall(
+            r"(?m)^\| (\d+) · ([^|\n]+) \| ([^|\n]+) \| ([^|\n]+) \|$", overview
         )
     }
     questions = []
@@ -3802,8 +3805,8 @@ def _parse_listening_notebook(path: Path, slug: str) -> Tuple[ComprehensionQuest
                 raise ValueError(f"{path.name} Q{number} is missing its illustration")
             media["image"] = f"study/images/{Path(image[2]).name}"
             media["image_alt"] = image[1]
-        passage, prompt_fr, notes_fr = _listening_passage(french, number, illustrated=bool(image))
-        passage_en, prompt_en, notes_en = _listening_passage(english, number, illustrated=bool(image))
+        passage, prompt_fr, replies_fr = _listening_passage(french, number, illustrated=bool(image))
+        passage_en, prompt_en, replies_en = _listening_passage(english, number, illustrated=bool(image))
 
         # Only speech before the numbered prompt belongs in the dialogue.
         # An unnumbered « Question : » (Q23) is a speaker, not the exam prompt.
@@ -3824,14 +3827,17 @@ def _parse_listening_notebook(path: Path, slug: str) -> Tuple[ComprehensionQuest
             or len(answers) != 1
         ):
             raise ValueError(f"{path.name} Q{number} needs A–D, four explanations and one answer")
-        if notes_fr.startswith("**Propositions à l’oral") or notes_en.startswith("**Spoken replies"):
-            for column, notes in enumerate((notes_fr, notes_en), start=1):
-                replies = [f"{row[0]}. {row[column]}" for row in rows]
-                if notes.split("\n\n")[1:5] != replies:
+        if replies_fr or replies_en:
+            if not replies_fr.startswith("**Propositions à l’oral") or not replies_en.startswith(
+                ("**Spoken replies", "**Spoken options")
+            ):
+                raise ValueError(f"{path.name} Q{number} only allows bilingual spoken replies after the prompt")
+            for column, replies in enumerate((replies_fr, replies_en), start=1):
+                if replies.split("\n\n")[1:] != [f"{row[0]}. {row[column]}" for row in rows]:
                     raise ValueError(f"{path.name} Q{number} spoken replies do not match A–D")
             media["spoken_choices"] = True
         rationales = dict(explanations)
-        words, tip = clues[number]
+        topic, words, tip = clues[number]
         questions.append(
             ComprehensionQuestionData(
                 content_key=f"co:{slug}:q{number:02d}",
@@ -3855,8 +3861,7 @@ def _parse_listening_notebook(path: Path, slug: str) -> Tuple[ComprehensionQuest
                     **media,
                     "title": f"Q{number} — {title}",
                     "turns": turns,
-                    "notes_fr": notes_fr,
-                    "notes_en": notes_en,
+                    "topic": topic,
                     "clues": words,
                     "tip": tip,
                     "vocabulary": vocabulary.strip(),

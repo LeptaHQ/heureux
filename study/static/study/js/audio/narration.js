@@ -185,6 +185,7 @@
     var label = String(value).replace(".", ",") + "×";
     document.querySelectorAll("[data-narrator], [data-co-audio-reader]").forEach(function (reader) {
       var trigger = reader.querySelector("[data-eo3-speed-toggle]");
+      if (!trigger) return;
       trigger.textContent = label;
       trigger.setAttribute("aria-label", "Vitesse de lecture : " + label);
       reader.querySelectorAll("[data-eo3-speed]").forEach(function (option) {

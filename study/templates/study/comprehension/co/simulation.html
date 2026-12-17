@@ -1,0 +1,24 @@
+{% extends "study/comprehension/co/base.html" %}
+{% load study_retries %}
+{% block title %}Simulation · Compréhension orale · Heureux{% endblock %}
+{% block listening %}
+  <header class="sim-head">
+    <p class="sim-kicker">{% include "study/shared/partials/ui_icon.html" with name="headphones" only %} CO · TCF Canada</p>
+    <h1>Compréhension orale</h1>
+    <p>Une seule écoute à vitesse normale. Les questions se suivent dans l’ordre, sans retour en arrière. Correction à la fin.</p>
+  </header>
+  {% for test in tests %}
+    <article class="co-heading co-exam-row">
+      <div>
+        <h2>{{ test.title }}</h2>
+        <span>{{ test.active_question_count }} questions</span>
+      </div>
+      <div class="co-actions">
+        {% listening_retry test %}
+        {% include "study/comprehension/co/partials/simulation_action.html" %}
+      </div>
+    </article>
+  {% empty %}
+    <p class="empty">Aucun test disponible.</p>
+  {% endfor %}
+{% endblock %}

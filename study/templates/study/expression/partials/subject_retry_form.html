@@ -3,6 +3,7 @@
   method="post"
   action="{{ retry_url }}"
   data-subject-retry-key="{{ key }}"
+  {% if parent_key %}data-retry-parent="{{ parent_key }}"{% endif %}
   data-annotation-exclude>
   {% csrf_token %}
   <input type="hidden" name="next" value="{{ next }}">

@@ -303,8 +303,6 @@ Avec la pédagogie Le professeur n'a plus à répéter son cours d'une classe à
 
 **Question 36.** Quelle est l'originalité de l'enseignement selon cette méthode ?
 
-*Note de transcription : la capture affiche « Avec la pédagogie Le professeur » sans ponctuation entre les deux groupes.*
-
 </details>
 
 <details lang="en" markdown="1">
@@ -613,8 +611,6 @@ Mais à la plupart, pas la plupart, mais de plus en plus de gens gèrent sépar�
 
 **Question 32.** Selon cette intervenante, qu'est-ce qui modifie la gestion de l'argent au sein de la famille?
 
-*Note de transcription : « un axe à à l'argent » et « plus et moins égalitaire » correspondent probablement à « un accès à l’argent » et « plus ou moins égalitaire ».*
-
 </details>
 
 <details lang="en" markdown="1">
@@ -695,8 +691,6 @@ But most people, well, not most, but more and more people manage their money sep
 Et de trouver que le comportement de ces trous noirs existe, c'est une confirmation de la valeur de la science en général, qui sont par exemple les idées des trous noirs. Ça vous donne confiance dans la science.
 
 **Question 31.** Selon Hubert Reeves, pourquoi cette première observation d'un trou noir est-elle importante ?
-
-*Note de transcription : le début de la question du journaliste semble avoir été mal transcrit. La formulation attendue est « Quelle a été votre réaction ? »*
 
 </details>
 
@@ -788,8 +782,6 @@ And finding that black holes really do behave that way confirms the value of sci
 
 **Question 30.** Pourquoi Chris a-t-il préféré suivre un enseignement à distance ?
 
-**Après la question :** Merci.
-
 </details>
 
 <details lang="en" markdown="1">
@@ -812,8 +804,6 @@ And finding that black holes really do behave that way confirms the value of sci
 **Chris:** Maybe. I don’t know if you could say that.
 
 **Question 30.** Why did Chris prefer distance learning?
-
-**After the question:** Thank you.
 
 </details>
 
@@ -896,8 +886,6 @@ And finding that black holes really do behave that way confirms the value of sci
 
 **Question 29.** Pourquoi Jacques veut-il aller à Gaspé?
 
-**Après la question :** Je ne sais pas.
-
 </details>
 
 <details lang="en" markdown="1">
@@ -912,8 +900,6 @@ And finding that black holes really do behave that way confirms the value of sci
 **Pierre:** Just so you know, my dear Jacques, I’m going there to wander around and explore the area. When it comes to the real estate agencies, you’re on your own, all right?
 
 **Question 29.** Why does Jacques want to go to Gaspé?
-
-**After the question:** I don’t know.
 
 </details>
 
@@ -1084,8 +1070,6 @@ Ces boudins, une fois réalisés, seront revendus à des ports aux communautés 
 
 **Question 27.** Qu'apprend-on sur Thierry Gras ?
 
-*Note de transcription : la capture indique « le Varroa ». Il s’agit probablement du « Varois », un habitant du Var. Pour reprendre « sa collecte », on attendrait « afin qu’elle soit transformée » ; pour « les cheveux », « afin qu’ils soient transformés ».*
-
 </details>
 
 <details lang="en" markdown="1">
@@ -1177,8 +1161,6 @@ Il évolue vite parce qu'il est soumis aujourd'hui beaucoup plus qu'hier évidem
 Donc c'est une langue qui évolue très très vite, on le voit, à chaque fois qu'un dictionnaire sort, des nouveaux mots arrivent, des nouvelles expressions arrivent, le rythme s'est accéléré, mais tout ça me semble-t-il est l'objet d'une langue vivante, simplement, et à charge pour les institutions diverses et variées de canaliser les choses pour aider la langue à à la fois évoluer et à garder sa structure et sa vitalité.
 
 **Question 26.** Quelles caractéristiques de la langue française évoque Étienne de Montétu ?
-
-*Note de transcription : la capture donne deux orthographes du nom de l’intervenant, « Montetti » et « Montétu ». Les deux sont conservées ici.*
 
 </details>
 
@@ -1272,8 +1254,6 @@ So it’s a language that’s changing very, very quickly. You can see it every 
 
 **Question 25.** Que souhaite cette intervenante ?
 
-*Note de transcription : la phrase « mais encore faut-il » reste en suspens. La répartition des répliques autour de cette interruption est déduite du texte.*
-
 </details>
 
 <details lang="en" markdown="1">
@@ -1363,8 +1343,6 @@ So it’s a language that’s changing very, very quickly. You can see it every 
 
 **Question 24.** Pourquoi la femme refuse-t-elle d'aller dans les Laurentides ?
 
-*Note de transcription : « Les vaillants cours » désigne probablement la famille Vaillancourt, nom donné dans la réponse B.*
-
 </details>
 
 <details lang="en" markdown="1">
@@ -1452,8 +1430,6 @@ Alors, Alors tous les deux en avaient assez de voir leur petit se bourrer de gâ
 
 **Question 23.** Que font ces deux parents ?
 
-*Note de transcription : « un sourcieux Lémy » semble désigner la commune de Sourcieux-les-Mines. La capture indique « au fourneau » ; l’expression courante s’écrit « se mettre aux fourneaux ».*
-
 </details>
 
 <details lang="en" markdown="1">
@@ -1468,8 +1444,6 @@ Alors, Alors tous les deux en avaient assez de voir leur petit se bourrer de gâ
 Well, they’d both had enough of seeing their little ones stuff themselves with cakes after lunch at school. That’s how they got the idea of teaming up to take charge of the school meal service.
 
 **Question 23.** What do these two parents do?
-
-*The town’s name is a likely reading of the unclear phrase in the screenshot.*
 
 </details>
 
@@ -1541,8 +1515,6 @@ Sauf qu'il n'habitait plus là depuis des années et que j'étais assez rassuré
 Mais je l'avais écrite et je me dis que que si un jour j'avais reçu un petit mot de Brassens me disant « J'ai lu vos chansons et j'aimerais bien vous en parler », ça m'aurait intéressé.
 
 **Question 22.** Qu'aurait souhaité cette personne en allant chez George Brassens ?
-
-*Note de transcription : la capture indique « Florimant », probablement pour « Florimont ». Elle donne « Georges » dans le récit et « George » dans la question. Le « que que » est conservé.*
 
 </details>
 
@@ -1918,8 +1890,6 @@ Non seulement il y a de la croissance grâce à la migration interne, mais le ta
 
 **Question 18.** D'après cette chronique, pourquoi l'Alberta a-t-elle une économie en pleine croissance ?
 
-*Note de lecture : la question porte sur l’économie. La chronique dit que le boom économique a attiré les migrants, puis explique surtout la croissance de la population par les arrivées et les naissances.*
-
 </details>
 
 <details lang="en" markdown="1">
@@ -1932,8 +1902,6 @@ It’s mainly young people who are making the move to this western province. The
 Not only is the population growing because people are moving there from elsewhere in Canada, but the birth rate in Alberta is rising too. Both factors contribute greatly to this explosive growth.
 
 **Question 18.** According to this report, why is Alberta’s economy growing so rapidly?
-
-*Reading note: The question asks about the economy. The report says the economic boom attracted people, then explains how new arrivals and births drive population growth.*
 
 </details>
 
@@ -2013,8 +1981,6 @@ Ainsi, dès l'entretien d'embauche, seules 34% des femmes osent négocier leur s
 
 **Question 17.** Qu'explique l'intervenant à propos des femmes par rapport aux hommes ?
 
-*Note de transcription : la capture indique « ils méritent ». Si le pronom reprend « un élément », on attendrait « il mérite ». « Nantes-Odensia » désigne vraisemblablement l’école Audencia, à Nantes.*
-
 </details>
 
 <details lang="en" markdown="1">
@@ -2029,8 +1995,6 @@ According to the firm KPMG and the Nantes-Odensia business school, women are ind
 For instance, as early as the job interview, only 34% of women dare to negotiate their salary, whereas 41% of men don’t hesitate to do so. That’s a difference of seven percentage points. The gap narrows a little over time but is still there later in their careers.
 
 **Question 17.** What does the speaker say about women compared with men?
-
-*Transcript note: The translation takes “one factor” as the reference for the plural pronoun in the screenshot. “Nantes-Odensia” likely refers to Audencia Business School in Nantes.*
 
 </details>
 
@@ -2109,8 +2073,6 @@ Et donc, sur des études qui ont été faites par exemple sur des rats, on a con
 
 **Question 16.** Selon l'intervenant, qu'est-ce qui explique les troubles du comportement ?
 
-*Note de transcription : la capture donne « n’aiment » à deux reprises. « N’aient » (du verbe avoir) conviendrait mieux devant « de temps libre » et « de jeu libre ». La phrase sur les rats est également coupée après « à l’extérieur ». La traduction suit le sens probable de ces passages, sans modifier le texte français de la capture.*
-
 </details>
 
 <details lang="en" markdown="1">
@@ -2123,8 +2085,6 @@ Now, a growing number of scientific studies draw a direct link between these pro
 For example, studies on rats found that rats that don’t move around, can’t play and can’t go outside freely develop behavioural problems just like the ones we’re seeing in children today.
 
 **Question 16.** According to the speaker, what explains the behavioural problems?
-
-*Transcript note: The screenshot twice says “n’aiment” (don’t like), possibly for “n’aient” (don’t have), and breaks off mid-sentence in the example about rats. The translation gives the likely sense. The clear phrases about playing outside are enough to answer the question either way.*
 
 </details>
 
@@ -2532,8 +2492,6 @@ This writing workshop, which you can easily slip into your bag, brings out the c
 
 **Question 11.** Que va faire Loïc ?
 
-*Note de transcription : la capture indique « une formation au premier secours ». L’expression habituelle est « une formation aux premiers secours » ou « une formation en secourisme ».*
-
 </details>
 
 <details lang="en" markdown="1">
@@ -2624,8 +2582,6 @@ This writing workshop, which you can easily slip into your bag, brings out the c
 
 **Question 10.** Quel est le problème avec la voiture ?
 
-*Note de transcription : la capture ne montre pas le numéro de la question. Elle contient « Trouver un logement. » au début de la réponse C. Cette phrase semble étrangère au dialogue ; la proposition qui concerne la voiture est « Elle est irréparable. »*
-
 </details>
 
 <details lang="en" markdown="1">
@@ -2644,8 +2600,6 @@ This writing workshop, which you can easily slip into your bag, brings out the c
 **Buyer:** At that price, it’s a good deal.
 
 **Question 10.** What’s wrong with the car?
-
-*Transcript note: The question number isn’t visible in the screenshot. The first part of C, “Find a place to live,” appears unrelated. The part about the car means “It’s beyond repair.”*
 
 </details>
 
@@ -3203,8 +3157,6 @@ C. J'aimerais essayer la dernière.
 
 D. Vous êtes ouvert le lundi.
 
-*Consigne à l’écran : « Écoutez les 4 propositions, choisissez celle qui correspond à l'image ». L’illustration n’est pas visible dans la capture. La réponse C est indiquée en vert.*
-
 </details>
 
 <details lang="en" markdown="1">
@@ -3227,8 +3179,6 @@ B. I love shopping the sales.
 C. I’d like to try on the last one.
 
 D. You’re open on Mondays.
-
-*On-screen instruction: “Listen to the four options and choose the one that matches the picture.” The picture isn’t visible in the screenshot. C is highlighted in green.*
 
 </details>
 
@@ -3303,8 +3253,6 @@ C. Le train va bientôt partir.
 
 D. Voici vos billets, madame.
 
-*Consigne à l’écran : « Écoutez les 4 propositions, choisissez celle qui correspond à l'image ». L’illustration n’est pas visible dans la capture. La réponse A est indiquée en vert.*
-
 </details>
 
 <details lang="en" markdown="1">
@@ -3323,8 +3271,6 @@ B. It closes at 6 p.m.
 C. The train is about to leave.
 
 D. Here are your tickets, ma’am.
-
-*On-screen instruction: “Listen to the four options and choose the one that matches the picture.” The picture isn’t visible in the screenshot. A is highlighted in green.*
 
 </details>
 
@@ -3398,8 +3344,6 @@ C. C'est le jeudi.
 
 D. Dans la salle B10.
 
-*Consigne à l’écran : « Écoutez les 4 propositions, choisissez celle qui correspond à l'image ». L’illustration n’est pas visible dans la capture. La réponse A est indiquée en vert.*
-
 </details>
 
 <details lang="en" markdown="1">
@@ -3418,8 +3362,6 @@ B. With the teacher.
 C. It’s on Thursdays.
 
 D. In room B10.
-
-*On-screen instruction: “Listen to the four options and choose the one that matches the picture.” The picture isn’t visible in the screenshot. A is highlighted in green.*
 
 </details>
 
@@ -3494,8 +3436,6 @@ C. Bon anniversaire, maman.
 
 D. Non, je n'ai pas envie.
 
-*Consigne à l’écran : « Écoutez les 4 propositions, choisissez celle qui correspond à l'image ».*
-
 </details>
 
 <details lang="en" markdown="1">
@@ -3512,8 +3452,6 @@ B. Careful, it’s very hot.
 C. Happy birthday, Mum.
 
 D. No, I don’t feel like it.
-
-*On-screen instruction: “Listen to the four options and choose the one that matches the picture.”*
 
 </details>
 

@@ -79,11 +79,14 @@
     const attribute = done ? completionKey : retryKey;
     const key = form.getAttribute(attribute);
     const matching = [...document.querySelectorAll(`[${attribute}="${CSS.escape(key)}"]`)];
+    const children = [...document.querySelectorAll(`[data-retry-parent="${CSS.escape(key)}"]`)];
+    if (children.some(item => item.querySelector("button").hasAttribute("aria-busy"))) return;
     const inPicker = Boolean(results?.contains(form));
     const focus = directory.saveFocus(form);
     const body = new FormData(form);
     const checked = body.get(done ? "value" : "retry") === "1";
     if (inPicker) pickerSave(true);
+    for (const item of children) item.querySelector("button").disabled = true;
     for (const item of matching) {
       const button = item.querySelector("button");
       button.setAttribute("aria-busy", "true");
@@ -110,10 +113,12 @@
         throw new Error();
       }
       saved = true;
+      for (const item of children) mark(item, false, checked);
     } catch {
       for (const item of matching) mark(item, done, !checked);
       message(failure);
     } finally {
+      for (const item of children) item.querySelector("button").disabled = false;
       for (const item of matching) {
         const button = item.querySelector("button");
         button.removeAttribute("aria-busy");

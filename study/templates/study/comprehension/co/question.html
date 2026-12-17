@@ -3,7 +3,15 @@
 {% block title %}{% if answer and question.listening.title %}{{ question.listening.title }}{% else %}Question {{ question.number }}{% endif %} · {{ test.title }} · Compréhension orale · Heureux{% endblock %}
 {% block listening %}
   <div class="co-session">
-    {% if attempt %}
+    {% if simulation %}
+      <div class="co-position">
+        <div>
+          <strong>Simulation</strong>
+          <progress value="{{ answered_count }}" max="{{ total_questions }}" aria-label="Réponses enregistrées"></progress>
+          <span>{{ answered_count }} / {{ total_questions }}</span>
+        </div>
+      </div>
+    {% elif attempt %}
       <nav class="co-position" aria-label="Accès direct aux questions">
         <div>
           <strong>Questions</strong>
@@ -28,16 +36,38 @@
           <p class="eyebrow">{% if attempt %}{{ test.title }}{% else %}Écoute libre · Sans score{% endif %} · {{ position }} sur {{ total_questions }}</p>
           <h1 tabindex="-1">{% if answer and question.listening.title %}{{ question.listening.title }}{% else %}Question {{ question.number }}{% endif %}</h1>
         </div>
-        {% include "study/comprehension/partials/comprehension_question_study_form.html" with csrf_token=csrf_token marker=study_marker next_url=request.get_full_path variant="quiz" only %}
+        {% if not simulation %}
+          {% include "study/comprehension/partials/comprehension_question_study_form.html" with csrf_token=csrf_token marker=study_marker next_url=request.get_full_path variant="quiz" only %}
+        {% endif %}
       </header>
       {% include "study/comprehension/co/partials/recording.html" %}
-      {% if answer %}
+      {% if simulation %}
+        <form class="co-answer co-exam" method="post">
+          {% csrf_token %}
+          <div class="co-choices" role="radiogroup" aria-label="Choisir une réponse">
+            {% for choice in choices %}
+              <label class="co-choice">
+                <span class="co-letter">{{ choice.letter }}</span>
+                <span>{% if not question.listening.spoken_choices %}{{ choice.text_fr }}{% endif %}</span>
+                <input type="radio" name="choice" value="{{ choice.id }}"{% if not last_question %} required{% endif %}>
+              </label>
+            {% endfor %}
+          </div>
+          {% if answer_error %}<p role="alert" class="ce-answer-error">{{ answer_error }}</p>{% endif %}
+          <div class="co-step">
+            {% if not last_question %}
+              <button type="submit" class="btn btn--primary">Suivante {% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</button>
+            {% endif %}
+            <button type="submit" class="btn{% if last_question %} btn--primary{% endif %}" name="action" value="finish" formnovalidate>Terminer</button>
+          </div>
+        </form>
+      {% elif answer %}
         {% include "study/comprehension/co/partials/correction.html" with show_steps=True %}
       {% else %}
         <div class="co-pending">
           <form method="post" class="co-answer">
             {% csrf_token %}
-            <div class="co-choices{% if question.listening.spoken_choices %} co-spoken{% endif %}" role="group" aria-label="Choisir une réponse pour la valider">
+            <div class="co-choices" role="group" aria-label="Choisir une réponse pour la valider">
               {% for choice in choices %}
                 <button class="co-choice" type="submit" name="choice" value="{{ choice.id }}">
                   <span class="co-letter">{{ choice.letter }}</span>
@@ -61,5 +91,5 @@
 {% endblock %}
 {% block scripts %}
   {{ block.super }}
-  <script src="{% static 'study/js/comprehension/listening.js' %}?v=2"></script>
+  {% if not simulation %}<script src="{% static 'study/js/comprehension/listening.js' %}?v=2"></script>{% endif %}
 {% endblock %}

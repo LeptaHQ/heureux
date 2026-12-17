@@ -47,6 +47,7 @@ from ..models import (
     CardState,
     ComprehensionAnswer,
     ComprehensionAttempt,
+    ComprehensionQuestionOverride,
     ComprehensionQuestionStudy,
     ComprehensionTestCompletion,
     ComprehensionAttemptStatus,
@@ -80,7 +81,7 @@ from .review import (
 from study.learning.practice import lock_course_user, public_snapshot
 from study.simulation.oral_jobs import lock_simulations
 
-ACCOUNT_EXPORT_VERSION = 19
+ACCOUNT_EXPORT_VERSION = 20
 
 
 def _auth_redirect(request):
@@ -407,6 +408,9 @@ def reset_progress(request):
         ReviewLog.objects.filter(user=request.user).delete()
         ComprehensionAttempt.objects.filter(user=request.user).delete()
         ComprehensionTestCompletion.objects.filter(user=request.user).delete()
+        ComprehensionQuestionOverride.objects.filter(
+            user=request.user, kind=ComprehensionQuestionOverride.Kind.COMPLETED,
+        ).delete()
         ComprehensionQuestionStudy.objects.filter(user=request.user).delete()
         WritingSujetCompletion.objects.filter(user=request.user).delete()
         WritingSujetAdoptedActivity.objects.filter(user=request.user).delete()
@@ -582,6 +586,8 @@ def export_account(request):
             "status",
             "current_question",
             "counts_for_progress",
+            "is_simulation",
+            "audio_played",
             "score",
             "total_questions",
             "content_snapshot",
@@ -614,6 +620,8 @@ def export_account(request):
                 "status": attempt.status,
                 "current_question": attempt.current_question,
                 "counts_for_progress": attempt.counts_for_progress,
+                "is_simulation": attempt.is_simulation,
+                "audio_played": attempt.audio_played,
                 "score": attempt.score,
                 "total_questions": attempt.total_questions,
                 "content_snapshot": (
@@ -628,8 +636,10 @@ def export_account(request):
                     {
                         "question_key": answer.question.content_key,
                         "selected_choice": answer.selected_letter,
-                        "is_correct": answer.is_correct,
-                        "question_snapshot": answer.question_snapshot,
+                        **({
+                            "is_correct": answer.is_correct,
+                            "question_snapshot": answer.question_snapshot,
+                        } if not attempt.is_simulation or attempt.status == ComprehensionAttemptStatus.COMPLETED else {}),
                         "submitted_at": answer.submitted_at,
                     }
                     for answer in attempt.answers.all()
@@ -800,6 +810,10 @@ def export_account(request):
             .select_related("test")
             .order_by("completed_at", "pk")
         ],
+        "comprehension_question_overrides": list(
+            ComprehensionQuestionOverride.objects.filter(user=request.user)
+            .order_by("pk").values("kind", "marked", question_key=F("question__content_key"))
+        ),
         "comprehension_question_studies": [
             {
                 "question_key": marker.question.content_key,
@@ -846,8 +860,8 @@ def export_account(request):
         ),
         "subject_retries": [
             {"response_key": response_key, "sujet": sujet, "formulation_key": formulation_key,
-             "part": part, "task": task, "created_at": created_at}
-            for created_at, response_key, sujet, formulation_key, part, task in request.user.subject_retries
+             "part": part, "task": task, "test": test_slug, "created_at": created_at}
+            for created_at, response_key, sujet, formulation_key, part, task, test_slug in request.user.subject_retries
             .order_by("created_at", "pk").values_list(
                 "created_at",
                 "response__content_key",
@@ -855,6 +869,7 @@ def export_account(request):
                 "formulation_key",
                 Coalesce("response__theme__task__part__slug", "sujet__task__part__slug", "training_task__part__slug"),
                 Coalesce("response__theme__task__slug", "sujet__task__slug", "training_task__slug"),
+                "comprehension_test__slug",
             )
         ],
         "learning_lesson_progress": [

@@ -508,35 +508,49 @@ The input label and signal indicator stay on the device.
 
 ## Compréhension orale
 
-`study/content/comprehension/co/test_01.md` is the listening notebook for
-Heureux Test 1 (source Série 40). The notebook runs from Q39 to Q1 for review.
+`study/content/comprehension/co/` contains the notebooks for Test 1 (Série 40)
+and Test 2 (Série 39). Both run from Q39 to Q1 for review.
 Heureux presents questions, results and bookmarks from Q1 to Q39.
 Keep the original numbers, quick-review rows, numbered prompts, four
 bilingual options, answer keys and choice explanations together when adding
 questions. Update the published count and range in `comprehension/tests.json`.
-The numbered navigator sits above the quiz. In the shared EE2/EO3 inline player,
+In **Entraînement**, the numbered navigator sits above the quiz. In the shared EE2/EO3 inline player,
 the gold play button reads the French dialogue followed by the question once.
 The blue button replaces playback with just the question. Both use device speech
 with the same speed, pause, restart and stop controls, without a recording timeline
-or a floating player. Speaker labels and editorial notes are for review only.
+or a floating player. Speaker labels are displayed but not read aloud. Keep
+editorial notes and fragments after the question out of both transcripts.
 
-For Q9–Q1, the gold button also reads A–D in order. Keep the spoken replies
-after each numbered prompt in sync with the bilingual choices table. Only the
-letters appear on the buttons until correction. Q1 uses the supplied illustration
-in `study/static/study/images/` instead of a dialogue. Q4–Q2 use the spoken
-context alone because their source screenshots did not include the pictures.
-Existing attempts keep their original questions; start a new attempt for all 39.
+For spoken options (Test 1 Q1–Q9; Test 2 Q1–Q6 and Q8), the gold button reads
+A–D in order. The importer checks both languages against the choices table,
+then uses that table alone for playback and correction. Only the letters
+appear on the buttons until correction. Test 1 Q1 and Test 2 Q1–Q3 use the
+supplied illustrations in `study/static/study/images/`. Test 2 Q2–Q3 have
+no spoken prompt, so only A–D play and there is no question-only button.
+Keep personal answer annotations out of the shared notebooks.
 
-The listening library uses the shared five-test batches. **Remettre à commencer**
-ends the current attempt and clears that learner’s progress and completion for
-the test, keeping past results and **À étudier** bookmarks.
+The listening library uses the shared five-test batches. **Quick review** shows
+the notebook’s English topics, French cues and listening tips. Each row opens
+the question without scoring or changing the current practice attempt.
+Changing **Terminé** or **À refaire** on a test sets that marker on all its
+questions. Individual questions can then be adjusted independently. Neither
+marker affects scores or **À étudier**. **Remettre à commencer** ends the
+current practice attempt and clears practice progress and completion, keeping
+past results and both kinds of bookmarks.
 
-Apply migrations before running `import_content`. Migration `0091_listening_test_progress`
+**Simulation** starts from the test or **Simulation → Compréhension orale**.
+Each question allows one full playback at normal speed, even after a refresh.
+Learners answer in order. **Terminer** opens the corrections and counts any
+unanswered questions as zero. Practice and Quick review for that test become
+available again after the simulation, with practice progress unchanged.
+
+Apply migrations before running `import_content` to populate review topics.
+If upgrading from before `0091_listening_test_progress`, that migration
 permanently removes the seven original `oral-test-*` tests (1, 4, 5, 6, 8, 9, 10)
-and their attempts, answers, completion marks and bookmarks. It preserves
-written tests and resumes `co-test-1` at the lowest unanswered number in each
-learner’s existing question set.
-In a scored session, choosing an option or using **Voir la réponse** locks
+and their attempts, answers, completion marks and bookmarks.
+Each attempt stores its questions in exam order once, so the correction uses
+the same material even if a notebook has since changed.
+In scored practice, choosing an option or using **Voir la réponse** locks
 the correction. Viewing without choosing earns no point and includes the
 question in targeted review. Écoute libre does not start a scored attempt.
 

@@ -2,6 +2,7 @@
 Comprehension test row — one numbered test slot in a batch-detail list, shared
 by the written and oral comprehension pages.
 {% endcomment %}
+{% load study_retries %}
 {% with test=slot.test %}
   <article
     class="qrow ce-group-test-row{% if test and test.is_accessible %} comprehension-progress-row{% else %} ce-group-test-row--pending{% endif %}"
@@ -23,6 +24,12 @@ by the written and oral comprehension pages.
         <span class="ce-group-test-row__progress-copy">Archivé</span>
       {% elif test and not test.is_published and test.is_accessible %}
         <span class="ce-group-test-row__progress-copy">Indisponible</span>
+      {% elif test.active_simulation %}
+        <a class="icon-button" href="{% url test.question_route test.slug test.active_simulation.pk test.active_simulation.current_question %}"
+           aria-label="Reprendre la simulation · Q{{ test.active_simulation.current_question }}" title="Reprendre la simulation">
+          {% include "study/shared/partials/ui_icon.html" with name="play" only %}
+        </a>
+        <span class="ce-group-test-row__progress-copy">Simulation · Q{{ test.active_simulation.current_question }}</span>
       {% elif test.active_attempt and test.active_answered_count or test.active_attempt and not test.explicitly_completed %}
         {% if test.mode == "orale" %}
           <a class="icon-button" href="{% url test.question_route test.slug test.active_attempt.pk test.active_attempt.current_question %}"
@@ -49,7 +56,14 @@ by the written and oral comprehension pages.
             class="progress-status progress-status--{{ test.progress.status }}"
             data-comprehension-progress-status="{{ test.pk }}">{{ test.progress.label }}</span>
           {% if test.mode == "orale" %}
+            {% if not test.active_simulation %}
+              <a class="icon-button" href="{% url 'study:listening_quick_review' test.slug %}"
+                 title="Quick review" aria-label="Quick review · {{ test.title }}">
+                {% include "study/shared/partials/ui_icon.html" with name="book-open" only %}
+              </a>
+            {% endif %}
             {% include "study/expression/partials/subject_status_reset_form.html" with reset_test=test subject_label=test.title return_to=request.get_full_path %}
+            {% listening_retry test %}
           {% endif %}
           {% include "study/comprehension/partials/comprehension_completion_form.html" with test=test refresh=True %}
           <span class="subject-collection__arrow ce-group-test-row__arrow" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</span>

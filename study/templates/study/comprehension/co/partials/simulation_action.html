@@ -1,0 +1,7 @@
+<form method="post" action="{% url test.start_route test.slug %}">
+  {% csrf_token %}
+  <button class="btn btn--primary btn--block" name="action" value="simulation">
+    {% include "study/shared/partials/ui_icon.html" with name="play" only %}
+    {% if test.active_simulation %}Reprendre · Q{{ test.active_simulation.current_question }}{% else %}Démarrer la simulation{% endif %}
+  </button>
+</form>

@@ -530,6 +530,36 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         expect(self.page.locator("[data-co-audio-reader] [role=status]")).to_have_text("Lecture terminée.")
         self.assert_no_general_audio_requests()
 
+    def test_listening_plays_spoken_replies_only_with_the_full_recording(self):
+        from study.catalogue import loader as content
+        from study.management.commands.import_content import Command
+
+        test = content.load_comprehension_tests()[-1]
+        Command()._import_comprehension_tests([test])
+        for question in test.questions[-9:]:
+            with self.subTest(number=question.number):
+                self.page.goto(self.live_server_url + reverse(
+                    "study:comprehension_oral_question_study", args=[test.slug, question.number],
+                ))
+                self.page.locator('[data-co-audio-target="dialogue"]').click()
+                expected = [
+                    question.passage_fr, question.prompt_fr,
+                    *(f"{choice.letter}. {choice.text_fr}" for choice in question.choices),
+                ]
+                self.assertEqual(self.finish_listening(), " ".join(" ".join(expected).split()))
+                self.page.locator('[data-co-audio-target="question"]').click()
+                self.assertEqual(self.finish_listening(), question.prompt_fr)
+        self.assert_no_general_audio_requests()
+
+    def finish_listening(self):
+        return self.page.evaluate("""() => {
+            const active = document.querySelector('[data-co-audio-target][aria-pressed=true]');
+            for (let i = 0; i < 40 && active.getAttribute("aria-pressed") === "true"; i++) {
+                __utterances.at(-1).onend();
+            }
+            return __spoken.splice(0).map(item => item.text).join(" ");
+        }""")
+
     def test_comprehension_question_dialogue_share_transport_and_rate(self):
         from study.models import ComprehensionMode
 

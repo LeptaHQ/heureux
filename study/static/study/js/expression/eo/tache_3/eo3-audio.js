@@ -33,10 +33,9 @@
       else handle.resume();
       return;
     }
-    var nodes = [player.querySelector('[data-co-audio-text="question"]')];
-    if (button.dataset.coAudioTarget === "dialogue") {
-      nodes.unshift(player.querySelector('[data-co-audio-text="dialogue"]'));
-    }
+    var nodes = Array.from(player.querySelectorAll(
+      button.dataset.coAudioTarget === "dialogue" ? "[data-co-audio-text]" : '[data-co-audio-text="question"]'
+    ));
     var state;
     function sync(value) {
       state = value;

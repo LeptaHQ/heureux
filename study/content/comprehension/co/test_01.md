@@ -32,6 +32,28 @@ The French follows the supplied screenshots, including hesitations and apparent 
 | 25 · Food labels | *ce qui est inacceptable*, *pas indiqué sur les emballages* | Turn the speaker’s complaint into the change she wants. |
 | 24 · Summer holidays | *Oh non !*, *tous nos étés depuis dix ans* | Pair the reaction with the reason that follows. A familiar routine can be a reason to try somewhere new. |
 | 23 · School meals | *restaurant scolaire*, *se sont mis au fourneau* | Match the action to the right people: the children eat the cakes; the parents do the cooking. |
+| 22 · A song for Brassens | *j’avais écrit*, *une espèce de chanson*, *j’étais allé lui porter* | Follow what he wrote and who he took it to. The note he imagines later goes in the opposite direction. |
+| 21 · Corinne’s work trips | *rentrée de sa mission au Japon*, *plusieurs villes*, *elle repart*, *la semaine prochaine* | Link the trip she’s just finished to the next one. *Pas du tout* rules out sightseeing, not travel. |
+| 20 · Everyday maths | *alors qu’il faudrait les enseigner*, *il suggère*, *au jeu de la marchande* | Listen for what he wants to change: how maths is taught, not when children start or which children learn it. |
+| 19 · The director’s meeting | *il faut les prévenir*, *je ne serai pas à l’heure* | Who’s going to be late? The director. He wants the staff representatives told, not the meeting moved. |
+| 18 · Young Canadians moving to Alberta | *surtout les jeunes*, *se déplacent vers*, *un effet double* | Match who’s moving to where they’re going. More births are the second effect, not evidence of a government policy. |
+| 17 · Negotiating pay | *négocieraient moins leur salaire*, *osent négocier*, *n’hésitent pas à le faire* | Every choice says *moins*. Listen for the action being compared. The interview is when the negotiation happens. |
+| 16 · Playing outside | *beaucoup moins à l’extérieur*, *ne jouent pas dehors*, *sortir librement à l’extérieur* | Keep what’s missing and where: less play outdoors. Don’t invent a reason why the children stay inside. |
+| 15 · Laurent’s dinner | *Laurent a préparé le repas*, *c’était excellent*, *un chef à la maison* | Who cooked, and how was the food? Going home was the backup plan, not a stated preference. |
+| 14 · Getting started with writing | *envie d’écrire*, *mais qui ne savent pas par quoi commencer*, *mettre à l’écrit* | They already want to write. What does the notebook help them do? Get started and put their own memories into words. |
+| 13 · A train announcement | *merci d’indiquer*, *votre nom et votre numéro de téléphone*, *sur vos sacs et valises* | Listen for what goes where. Putting your contact details on your bags means labelling your luggage. |
+| 12 · Mathieu’s advice | *aller aux Etats-Unis*, *alors fais-le*, *en plus* | Replace *le* with the original plan. Better English and meeting people are benefits of going abroad. |
+| 11 · Loïc’s decision | *une formation*, *j’ai toujours voulu la faire*, *cette fois, je m’y mets* | Find what *la* refers to, then listen for the moment Loïc turns a wish into a decision. |
+| 10 · A car for sale | *mais*, *elle ne démarre pas*, *la réparation*, *une bonne affaire* | Match the symptom to the problem: a car that won’t start is *en panne*. The prices explain the deal. |
+| 9 · Maxime’s camping idea | *faire du camping*, *qu’est-ce que tu en penses ?*, *pourquoi pas ?* | Listen for a reaction to the actual plan. A cheerful “yes” can still lead to the wrong accommodation. |
+| 8 · Picking up Salva | *tu peux passer*, *au collège*, *j’y serai* | All four replies start with *oui*. Listen for who commits to going: *tu peux… ?* → *j’y serai*. |
+| 7 · Arriving for a job interview | *j’ai rendez-vous*, *pour un poste de vendeuse*, *asseyez-vous* | Identify the appointment, then picture what the receptionist would invite the candidate to do. |
+| 6 · A meal at Philippe’s | *chez toi*, *j’apporte quelque chose à manger*, *j’ai déjà préparé* | Check whether the reason fits the yes or no. Philippe has already made the meal, so there’s no need to bring food. |
+| 5 · The bus to the mall | *ce bus va au centre commercial*, *le dernier arrêt* | Replace the mall with the station. The reply about the last stop still works because the question is about the route. |
+| 4 · A long skirt | *une jupe longue*, *celle-ci*, *essayer la dernière* | Put *jupe* back after *la dernière*. The customer wants to try on the last skirt. |
+| 3 · Finding the station | *je cherche la gare*, *droit devant vous* | Hear the hidden *où ?* The traveller needs directions. *Droit devant* means straight ahead; *à droite* means to the right. |
+| 2 · When French class ends | *à quelle heure*, *finit*, *à midi et demi* | Expect a clock time. *Le jeudi* gives a day, and the number in *la salle B10* identifies a room. |
+| 1 · A present for Mum | *donne-moi*, *bon anniversaire*, *maman* | A and C both say *maman*. Follow the gift: is the child asking to receive it or handing it over? |
 
 </details>
 
@@ -1506,3 +1528,2039 @@ Well, they’d both had enough of seeing their little ones stuff themselves with
 **Hear it → recognize it:** *se mettre aux fourneaux* → *préparer les repas* (cook the meals); *le restaurant scolaire* → *la cantine* (the school cafeteria). Together they give **C. Ils préparent les repas de la cantine.**
 
 **Follow the subject, especially after *voir*.** In *les parents voient les enfants manger des gâteaux*, the parents see and the children eat. Nobody creates cake recipes (A). A professional cook isn’t necessarily teaching cooking classes (B), and taking over a meal service tells you nothing about whether the food is organic (D).
+
+## Test 40 · Q22 — Une chanson pour Georges Brassens
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Intervenant :** Quand j'étais adolescent, j'avais écrit un long poème à Georges Brassens. J'avais fini de le recopier, enfin c'était une espèce de chanson que j'avais fini de recopier dans le bistrot en face de l'impasse Florimant où il habitait, et j'étais allé lui porter.
+
+Sauf qu'il n'habitait plus là depuis des années et que j'étais assez rassuré qu'il n'habite plus là parce que je ne sais pas ce que je lui aurais raconté.
+
+Mais je l'avais écrite et je me dis que que si un jour j'avais reçu un petit mot de Brassens me disant « J'ai lu vos chansons et j'aimerais bien vous en parler », ça m'aurait intéressé.
+
+**Question 22.** Qu'aurait souhaité cette personne en allant chez George Brassens ?
+
+*Note de transcription : la capture indique « Florimant », probablement pour « Florimont ». Elle donne « Georges » dans le récit et « George » dans la question. Le « que que » est conservé.*
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Speaker:** When I was a teenager, I wrote a long poem for Georges Brassens. I’d finished copying it out. Well, it was a sort of song, really. I’d finished copying it out in the café across from the little dead-end street where he lived, Impasse Florimont, and I went to give it to him.
+
+Except he hadn’t lived there for years. I was actually quite relieved he didn’t live there anymore, because I have no idea what I would have said to him.
+
+But I had written it, and I think that if one day I’d received a little note from Brassens saying, “I’ve read your songs and I’d really like to talk to you about them,” I’d have been interested.
+
+**Question 22.** What was the speaker hoping to do when he went to Georges Brassens’s place?
+
+</details>
+
+<details markdown="1">
+<summary>Q22 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Lui apporter un livre. | Bring him a book. |
+| B | Lui demander conseil. | Ask him for advice. |
+| C | Lui présenter son travail. | Show him his work. |
+| D | Lui proposer une interview. | Suggest an interview with him. |
+
+**Answer: C**
+
+**A.** *Apporter* fits *porter*, but *un livre* doesn’t fit *un poème* or *une chanson*. He’s taking Brassens something he wrote himself.
+
+**B.** He imagines Brassens saying *j’aimerais bien vous en parler*. That’s Brassens offering to discuss the songs, not the teenager asking for advice.
+
+**C.** *J’avais écrit* tells you it’s his own work. *J’étais allé lui porter* tells you he went to give it to Brassens. Put those together and you get *lui présenter son travail*.
+
+**D.** The only conversation he imagines is about his songs. He never proposes interviewing Brassens.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| quand j’étais adolescent | when I was a teenager |
+| finir de faire quelque chose | finish doing something |
+| recopier un texte | copy out a text |
+| enfin… | well… / I mean… (here, he’s rephrasing) |
+| une espèce de chanson | a sort of song |
+| un bistrot / une impasse | a café or small bar / a dead-end street |
+| en face de… | across from… |
+| aller chez quelqu’un | go to someone’s place |
+| aller porter quelque chose à quelqu’un | go and take something to someone |
+| sauf que… | except that… / the thing is… |
+| ne plus habiter là depuis des années | not have lived there for years |
+| être rassuré | feel relieved or reassured |
+| recevoir un petit mot de quelqu’un | get a short note from someone |
+| j’aimerais bien vous en parler | I’d really like to talk to you about it or them |
+| demander conseil à quelqu’un | ask someone for advice |
+| présenter son travail à quelqu’un | show someone one’s work |
+
+**One piece of writing, two names.** Listen to *le* in *j’avais fini de le recopier*. It refers to *le poème*. Then *enfin* signals a small correction: it was really *une espèce de chanson*. That explains the feminine spelling in *je l’avais écrite*. The final *e* is silent, so your listening clue is *enfin*, not the spelling.
+
+**The two pronouns in *vous en parler*.** Start with *parler de vos chansons* (talk about your songs). Add the listener: *vous parler de vos chansons* (talk to you about your songs). Replace *de vos chansons* with *en*: *vous en parler*. Compare Q23’s *en avoir assez*: there, *en* was part of “being fed up”; here it points back to the topic.
+
+**A useful pair.** *Je suis allé lui montrer ma chanson.* — I went to show him my song. *Je suis allé lui demander comment l’améliorer.* — I went to ask him how to improve it. The second sentence gives you the request for advice that’s missing from the recording.
+
+### Listening strategies
+
+**Listening trick · Follow the delivery.** Every option begins with *lui*, so knowing he went to see Brassens won’t separate them. Listen for what he took with him. *J’avais écrit un long poème* + *j’étais allé lui porter* → *lui montrer ce qu’il avait écrit* → **C. Lui présenter son travail.** You can get there before the story about the note.
+
+**The familiar verb can be bait.** A gives you *apporter*, a close match for *porter*, but changes the object to a book. C changes the verb and uses a broader noun: *son travail* covers the poem or song he wrote. Check the whole idea, not just the word that sounds familiar.
+
+**Who’s talking now?** As in Q29, keep track of whose idea you’re hearing. Here the voice doesn’t change, but the speaker imagines a note from Brassens. Inside the quote, *je* is Brassens and *vos chansons* are the teenager’s songs. *Si j’avais reçu… ça m’aurait intéressé* means “If I’d received… I’d have been interested.” The question asks about his original visit, not the reply he imagines.
+
+## Test 40 · Q21 — Corinne, toujours en déplacement
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Collègue :** Stéphane, est-ce que Corinne est rentrée de sa mission au Japon ?
+
+**Stéphane :** Oui, elle était au bureau hier et aujourd'hui, mais elle est très fatiguée.
+
+**Collègue :** La pauvre ! Sa mission a été plus difficile que d'habitude ?
+
+**Stéphane :** Oui, elle a eu des réunions dans plusieurs villes. Elle n'a pas arrêté de circuler.
+
+**Collègue :** C'est sympa ! Elle a pu découvrir plein de lieux différents ?
+
+**Stéphane :** Pas du tout. Elle terminait très tard le soir.
+
+**Collègue :** Elle devrait prendre des vacances ?
+
+**Stéphane :** Impossible. Elle repart pour une conférence au Canada la semaine prochaine.
+
+**Question 21.** Qu'apprend-on sur Corinne ?
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Colleague:** Stéphane, is Corinne back from her work trip to Japan?
+
+**Stéphane:** Yes, she was in the office yesterday and today, but she’s really tired.
+
+**Colleague:** Poor thing! Was this trip harder than usual?
+
+**Stéphane:** Yes, she had meetings in several cities. She was constantly on the move.
+
+**Colleague:** That sounds nice! Did she get to explore lots of different places?
+
+**Stéphane:** Not at all. She didn’t finish work until very late in the evening.
+
+**Colleague:** Shouldn’t she take a vacation?
+
+**Stéphane:** Impossible. She’s off again next week, this time to Canada for a conference.
+
+**Question 21.** What do we learn about Corinne?
+
+</details>
+
+<details markdown="1">
+<summary>Q21 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Elle est en congé. | She’s on leave. |
+| B | Elle est tombée malade. | She fell ill. |
+| C | Elle travaille la nuit. | She works nights. |
+| D | Elle voyage souvent. | She travels often. |
+
+**Answer: D**
+
+**A.** *Elle devrait prendre des vacances ?* is a suggestion. Stéphane answers *Impossible*. He’s already told us she was in the office yesterday and today.
+
+**B.** *Très fatiguée* means very tired. *La pauvre !* shows sympathy, but neither speaker says Corinne got sick.
+
+**C.** *Elle terminait très tard le soir* tells us when she finished work on that trip. It doesn’t tell us she normally works nights.
+
+**D.** She’s back from Japan, where she had meetings in several cities. Now *elle repart* — she’s leaving again — for Canada next week. That’s how the speakers tell us she travels often without saying *souvent*.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| rentrer de mission | come back from a work assignment |
+| être en déplacement | be away on business |
+| La pauvre ! / Le pauvre ! | Poor thing! / Poor guy! |
+| plus difficile que d’habitude | harder than usual |
+| avoir des réunions | have meetings |
+| dans plusieurs villes | in several cities |
+| ne pas arrêter de faire quelque chose | keep doing something; not stop doing it |
+| circuler | move around; go from place to place |
+| elle a pu… ? | did she get to…? / was she able to…? |
+| plein de lieux différents | lots of different places |
+| pas du tout | not at all |
+| terminer tard le soir | finish late in the evening |
+| prendre des vacances / être en congé | take a vacation / be on leave |
+| tomber malade | fall ill; get sick |
+| repartir | leave again; set off again |
+| la semaine prochaine | next week |
+
+**A negative that means “keep going.”** *Elle a arrêté de travailler* means “She stopped working.” Add *ne… pas* around *a* and you get *Elle n’a pas arrêté de travailler* — “She worked nonstop.” You’re negating the stopping, not the working. In casual speech you may hear *Elle a pas arrêté de…* The little *pas* still changes everything.
+
+**Three verbs tell the story.** *Elle part au Japon* — She’s leaving for Japan. *Elle rentre du Japon* — She’s coming back from Japan. *Elle repart la semaine prochaine* — She’s off again next week. Listen for the extra *re-* in *repart*. It connects the next trip to the one she’s just finished.
+
+**A suggestion or a fact?** *Tu devrais te reposer* means “You should get some rest.” *Tu te reposes* means “You’re resting.” The same distinction separates *elle devrait prendre des vacances* from *elle est en congé*. In Q22, the speaker imagined a reply. Here a colleague suggests a break. Neither tells you what actually happened.
+
+### Listening strategies
+
+**Listening trick · Hear frequency without hearing *souvent*.** At the start, keep *mission au Japon* in mind. At the end, listen for *elle repart… au Canada la semaine prochaine*. Even if you miss the middle, you’ve heard about a return and another departure close together. That’s **D. Elle voyage souvent.**
+
+**What exactly does *pas du tout* reject?** Repeat the last question in your head: did she get to explore? No. She still travelled between cities for meetings. *Se déplacer* means getting from place to place; *visiter* means taking time to see a place. You can do the first without doing the second.
+
+**Watch for a change in the claim.** *Elle terminait très tard le soir* describes late finishes during one assignment. *Elle travaille la nuit* turns that into a regular work schedule. Compare *J’ai fini à 23 h hier* (I finished at 11 last night) with *Je travaille de nuit* (I work nights). Only the second tells you what shift I work.
+
+## Test 40 · Q20 — Les maths au quotidien
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Présentation :** Comment réconcilier les élèves et les maths ? Les maths apparaissent beaucoup trop techniques et déconnectées du monde qui nous entoure, alors qu'il faudrait les enseigner comme un outil de réflexion ancré dans le quotidien, affirme Nicolas Pinel.
+
+Il suggère de montrer que les maths sont à la portée de tous, en revenant à des choses très concrètes justement, en mettant les enfants dans des situations de réussite, afin qu'ils prennent du plaisir et retrouvent un sentiment de compétence.
+
+Les tout-petits peuvent par exemple apprendre à rejouer au jeu de la marchande, car figurez-vous que beaucoup d'enfants aujourd'hui ne savent plus rendre la monnaie. La place du jeu est essentielle pour combattre l'anxiété qui naît de l'échec et de la mésestime de soi.
+
+**Question 20.** Que préconise Nicolas Pinel pour les mathématiques ?
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Presenter:** How can we get students to warm up to maths again? Maths seems far too technical and disconnected from the world around us, says Nicolas Pinel. Instead, we should teach it as a way of thinking through everyday situations.
+
+He suggests showing children that maths is within everyone’s reach by getting back to really practical things and giving them opportunities to succeed. That way, they can enjoy it and feel capable again.
+
+Very young children, for example, can learn to play shop again. Believe it or not, many children today no longer know how to give change. Play is essential in helping children overcome the anxiety that comes from failure and low self-esteem.
+
+**Question 20.** What does Nicolas Pinel recommend for maths?
+
+</details>
+
+<details markdown="1">
+<summary>Q20 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | De créer des groupes de recherche scientifique. | Set up scientific research groups. |
+| B | De reculer l'âge de début de leur apprentissage. | Have children start learning maths at a later age. |
+| C | De réviser les méthodes pédagogiques actuelles. | Rethink current teaching methods. |
+| D | De sélectionner les meilleurs élèves des écoles. | Select the best students in schools. |
+
+**Answer: C**
+
+**A.** *Un outil de réflexion* means a tool for thinking. Pinel’s example is a child figuring out how much change to give a customer. He never suggests forming research groups.
+
+**B.** *Les tout-petits* brings up age, but only to show how even very young children can practise maths through play. He doesn’t suggest waiting until they’re older.
+
+**C.** Listen to what comes after *il faudrait les enseigner*: make maths part of everyday life. Playing shop is one example of teaching differently. That’s what *réviser les méthodes pédagogiques actuelles* means here.
+
+**D.** *À la portée de tous* means everyone can do it. He wants to give every child a chance to succeed, not pick the ones who already get the best marks.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| préconiser quelque chose / préconiser de faire quelque chose | recommend something / recommend doing something |
+| réconcilier quelqu’un avec quelque chose | help someone warm up to something again |
+| beaucoup trop technique | far too technical |
+| le monde qui nous entoure | the world around us |
+| alors qu’il faudrait… | whereas we should… |
+| un outil de réflexion | a tool for thinking things through |
+| ancré dans le quotidien | rooted in everyday life |
+| être à la portée de tous | be within everyone’s reach |
+| mettre un enfant en situation de réussite | give a child a chance to succeed |
+| prendre du plaisir à faire quelque chose | enjoy doing something |
+| retrouver un sentiment de compétence | feel capable again |
+| les tout-petits | very young children |
+| jouer à la marchande | play shop; pretend to be a shopkeeper |
+| figurez-vous que… | believe it or not… / would you believe… |
+| rendre la monnaie | give someone their change |
+| naître de quelque chose | arise from something |
+| l’échec / la mésestime de soi | failure / low self-esteem |
+| reculer l’âge de… | raise the age at which something starts |
+| les méthodes pédagogiques actuelles | current teaching methods |
+
+**What does *réviser* mean here?** *Je révise mes maths pour le contrôle.* — I’m studying maths for the test. *Le professeur révise sa façon d’enseigner les maths.* — The teacher is rethinking how to teach maths. Listen for the object: a student reviews a subject, but here it’s the teaching method that needs a rethink.
+
+**Picture the game.** *Ça fait trois euros. Tu me donnes cinq euros. Combien est-ce que je te rends ?* — That comes to three euros. You give me five. How much change do I give you? The child does the subtraction while playing shop. That’s *un outil de réflexion ancré dans le quotidien* in one little exchange.
+
+**Two ways to hear *la portée*.** *Mets les clés à ma portée.* — Put the keys where I can reach them. *Cet exercice est à la portée de tous.* — Everyone can do this exercise. The first is about reaching with your hand; the second is about what you’re capable of doing.
+
+**Listen for what the negative changes.** In Q21, *elle n’a pas arrêté de circuler* meant she kept moving. Here, *ne savent plus rendre la monnaie* means they no longer know how to give change. *Savoir* followed by a verb means “know how to”: *Je sais nager* — I can swim.
+
+### Listening strategies
+
+**Listening trick · Match the question verb to its echo.** *Que préconise Nicolas Pinel ?* means *Qu’est-ce qu’il recommande ?* The presenter has already introduced the answer with *il faudrait* (we should) and *il suggère* (he suggests). In *il faudrait les enseigner*, *les* refers to *les maths*. Listen to how he wants them taught.
+
+**Hear it → recognize it:** *beaucoup trop techniques et déconnectées* describes the problem. *Alors que* introduces the contrast: *ancré dans le quotidien*, *des choses très concrètes*, *rejouer au jeu de la marchande*. All three point to a different way of teaching → **C. De réviser les méthodes pédagogiques actuelles.**
+
+**Sort the choices before listening.** A is about organising research, B about *when* to start, C about *how* to teach and D about *whom* to select. The opening word is already *comment*. The shopkeeper game confirms it: the children still learn maths, but now they learn it by giving change. As in Q36’s flipped classroom, ask yourself what the students actually do differently.
+
+## Test 40 · Q19 — Le directeur sera en retard
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Directeur :** La rencontre avec les représentants du personnel est bien prévue aujourd'hui ?
+
+**Collègue :** Oui, monsieur, à 15h dans la salle du rez-de-chaussée.
+
+**Directeur :** Il faut les prévenir que je ne serai pas à l'heure. J'attends un appel très important d'un de nos importateurs.
+
+**Collègue :** D'accord, mais je croyais que vous lui aviez parlé hier.
+
+**Directeur :** Non, il n'a pas pu me téléphoner.
+
+**Question 19.** Que demande le directeur ?
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Director:** The meeting with the staff representatives is scheduled for today, right?
+
+**Colleague:** Yes, sir, at 3 p.m. in the room on the ground floor.
+
+**Director:** We need to let them know I’ll be late. I’m waiting for a very important call from one of our importers.
+
+**Colleague:** Okay, but I thought you’d spoken to him yesterday.
+
+**Director:** No, he wasn’t able to call me.
+
+**Question 19.** What is the director asking someone to do?
+
+</details>
+
+<details markdown="1">
+<summary>Q19 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | D'annuler une réunion. | Cancel a meeting. |
+| B | D'informer de son retard. | Let them know he’ll be late. |
+| C | De recevoir un client. | Meet with a client. |
+| D | De reporter un entretien. | Postpone an appointment. |
+
+**Answer: B**
+
+**A.** *La rencontre* and *une réunion* can describe the same event. The verb is the trap: the director asks someone to pass on a message, not to cancel the meeting.
+
+**B.** *Il faut les prévenir* means “We need to let them know.” What’s the message? *Je ne serai pas à l’heure* — “I’ll be late.” Put the two parts together: *informer les représentants de son retard*.
+
+**C.** *J’attends un appel* means he’s waiting for a phone call. The importer is the person who’s supposed to call, not a visitor the colleague has been asked to receive.
+
+**D.** *Je ne serai pas à l’heure* tells us about the director’s arrival. To postpone the appointment, he’d need to ask for it to take place later. He never asks anyone to change the time.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| une rencontre / une réunion | a meeting |
+| les représentants du personnel | staff representatives |
+| C’est bien prévu aujourd’hui ? | It’s scheduled for today, right? |
+| le rez-de-chaussée | the ground floor |
+| prévenir quelqu’un que… | let someone know that… |
+| informer quelqu’un de quelque chose | inform someone of something |
+| être à l’heure / être en retard | be on time / be late |
+| avoir dix minutes de retard | be running ten minutes late |
+| attendre un appel | be waiting for a call |
+| un importateur | an importer |
+| je croyais que… | I thought… |
+| il n’a pas pu me téléphoner | he wasn’t able to call me |
+| annuler / reporter / avancer une réunion | cancel / postpone / bring a meeting forward |
+| recevoir un client | see a client; meet with a client |
+| un entretien | a formal conversation, meeting or interview |
+
+**Two ways to pass on the same message.** *Préviens-les que je serai en retard.* — Let them know I’ll be late. *Informe-les de mon retard.* — Tell them about my delay. In the first version, *que* introduces a whole sentence. In the second, *de* introduces a noun. When someone else describes the director’s request, *mon retard* becomes *son retard* — his delay.
+
+**A handy expression for everyday life.** *Je vais avoir dix minutes de retard. Tu peux prévenir les autres ?* — I’m going to be ten minutes late. Can you let the others know? When *prévenir* is followed by a person, think “give someone a heads-up.” Compare *prévenir un accident* — to prevent an accident.
+
+**Follow the pronouns.** In *les prévenir*, *les* means the staff representatives. In *vous lui aviez parlé*, *lui* means the importer. *Je croyais que vous lui aviez parlé hier* is what the colleague thought had happened. The director corrects that assumption: *Non, il n’a pas pu me téléphoner.*
+
+### Listening strategies
+
+**Listening trick · Turn the instruction into a message.** When you hear *il faut* followed by a verb, listen for the action. Here it’s *prévenir*. Imagine you’re the colleague. What would you tell the people in the room? *Le directeur sera en retard.* That gives you **B. D’informer de son retard.** You don’t need to catch *importateurs* to get there.
+
+**Hear it → recognize it:** *Il faut les prévenir* → *les informer*. *Je ne serai pas à l’heure* → *je serai en retard* → *son retard*. Neither *informer* nor *retard* is spoken. Both ideas are there.
+
+**Whose time changes?** *J’arriverai à 15 h 30* means “I’ll arrive at 3:30.” *Reportez la réunion à 15 h 30* means “Move the meeting back to 3:30.” The time is identical, but only the second sentence asks someone to change the schedule. That’s the difference between B and D.
+
+**Match the question to the right sentence.** *Que demande le directeur ?* points to *Il faut les prévenir…* If the question were *Pourquoi sera-t-il en retard ?*, you’d need the next sentence: *J’attends un appel très important…* The phone call explains the request; it isn’t the request itself.
+
+## Test 40 · Q18 — L’Alberta attire les jeunes Canadiens
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Chronique :** L'Alberta est devenue une terre de prédilection pour de nombreux migrants canadiens. Le boom économique de ces dernières années a attiré des gens d'un peu partout au Canada.
+
+Cette migration interne au Canada implique surtout les jeunes qui se déplacent vers cette province de l'Ouest. Ce sont les gens qui sont le plus susceptibles d'avoir des enfants, alors il y a un effet double.
+
+Non seulement il y a de la croissance grâce à la migration interne, mais le taux de naissance augmente aussi en Alberta. Les deux facteurs contribuent grandement à cette croissance explosive.
+
+**Question 18.** D'après cette chronique, pourquoi l'Alberta a-t-elle une économie en pleine croissance ?
+
+*Note de lecture : la question porte sur l’économie. La chronique dit que le boom économique a attiré les migrants, puis explique surtout la croissance de la population par les arrivées et les naissances.*
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Commentator:** Alberta has become a favourite destination for many Canadians moving within the country. The economic boom of recent years has attracted people from all over Canada.
+
+It’s mainly young people who are making the move to this western province. They’re the people most likely to have children, so there’s a double effect.
+
+Not only is the population growing because people are moving there from elsewhere in Canada, but the birth rate in Alberta is rising too. Both factors contribute greatly to this explosive growth.
+
+**Question 18.** According to this report, why is Alberta’s economy growing so rapidly?
+
+*Reading note: The question asks about the economy. The report says the economic boom attracted people, then explains how new arrivals and births drive population growth.*
+
+</details>
+
+<details markdown="1">
+<summary>Q18 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Elle accueille une main-d'œuvre ciblée et expérimentée. | It attracts a specifically targeted group of experienced workers. |
+| B | Elle bénéficie d'une situation géographique privilégiée. | It benefits from an advantageous geographical location. |
+| C | Elle est la destination d'une population migrante jeune. | It’s a destination for young migrants. |
+| D | Elle pratique une politique nataliste très attractive. | It has a very attractive policy encouraging people to have children. |
+
+**Answer: C**
+
+**A.** The report describes the newcomers’ age, not their work experience. It doesn’t say anyone deliberately recruited them or selected them for particular skills.
+
+**B.** *Cette province de l’Ouest* tells us where Alberta is. Nothing suggests that being in the west gives it an economic advantage.
+
+**C.** *Surtout les jeunes qui se déplacent vers cette province* tells us both who’s moving and where they’re going. Alberta is their *destination*. This is the only choice the report supports, even though the question asks about the economy and the two effects described concern population growth.
+
+**D.** *Le taux de naissance augmente* reports a rise in births. The speaker links it to the age of the people moving in. There’s no mention of a government measure to encourage births.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| d’après cette chronique | according to this report / radio segment |
+| une terre de prédilection | a favourite destination |
+| le boom économique de ces dernières années | the economic boom of recent years |
+| attirer des gens d’un peu partout | attract people from all over |
+| la migration interne | people moving within the same country |
+| surtout | mainly; especially |
+| se déplacer vers | move towards; head to |
+| être susceptible de faire quelque chose | be likely to do something |
+| un effet double | a twofold effect |
+| non seulement… mais… aussi | not only… but also |
+| grâce à | thanks to; because of |
+| le taux de naissance / le taux de natalité | the birth rate |
+| contribuer grandement à | contribute greatly to |
+| être en pleine croissance | be growing rapidly |
+| la main-d’œuvre | the workforce |
+| ciblé / expérimenté | targeted / experienced |
+| bénéficier de | benefit from |
+| une politique nataliste | a policy aimed at encouraging births |
+
+**A useful shortcut for *de prédilection*.** *La randonnée, c’est mon activité de prédilection.* — Hiking is my favourite activity. *L’Alberta est leur destination de prédilection.* — Alberta is their favourite destination. Even if you miss this expression at the start, *a attiré des gens* gives you another chance to hear the same idea.
+
+**Two meanings of *susceptible*.** *Il est susceptible.* — He’s easily offended. *Il est susceptible de déménager.* — He may well move. Listen for *de* followed by a verb. Here, *les gens qui sont le plus susceptibles d’avoir des enfants* means “the people most likely to have children.” It tells you why their age matters.
+
+**Keep the direction of travel.** *Ils viennent d’un peu partout au Canada* tells you where they’re coming from. *Ils se déplacent vers l’Alberta* tells you where they’re going. Compare *Ils quittent l’Alberta* — They’re leaving Alberta. The place name alone won’t tell you which way they’re moving.
+
+### Listening strategies
+
+**Listening trick · Turn the verb into the noun in the answer.** *Les jeunes se déplacent vers l’Alberta* → *L’Alberta est leur destination.* Who are they? *Les jeunes* → *une population migrante jeune*. Put those pieces together and you have **C. Elle est la destination d’une population migrante jeune.**
+
+**When you hear *un effet double*, listen for two things.** *Non seulement* introduces the first: people move to Alberta. *Mais… aussi* adds the second: the birth rate rises. *Les deux facteurs* refers back to those two changes. You don’t need to invent a third factor, such as a new policy.
+
+**Test the tempting answer by changing one sentence.** *Le taux de naissance augmente* means the birth rate is rising. *Le gouvernement encourage les familles à avoir plus d’enfants* means the government encourages families to have more children. You’d need evidence like the second sentence for D. Hearing *naissance* is only enough to identify the topic.
+
+**Check which way the cause runs.** In *Le boom économique… a attiré des gens*, the boom did the attracting. The report then explains why the population grows. It doesn’t establish the reverse claim that migration caused the boom. When the question is imprecise, stick to the choice you can support word for word.
+
+## Test 40 · Q17 — Oser négocier son salaire
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Présentation :** On a beaucoup parlé des inégalités salariales entre les femmes et les hommes. Un élément d'explication à ces différences, Philippe ?
+
+**Philippe :** Les femmes négocieraient moins leur salaire, alors oui, ça n'est qu'un élément. Mais ils méritent d'être pris en compte dès le début, à l'embauche ou bien au cours de leur carrière.
+
+Les femmes sont en effet moins portées sur la négociation, la défense de leurs intérêts, à en croire le cabinet KPMG et l'école de commerce Nantes-Odensia.
+
+Ainsi, dès l'entretien d'embauche, seules 34% des femmes osent négocier leur salaire, alors que 41% des hommes n'hésitent pas à le faire. Sept points de différence. Un écart qui se réduit un peu au fil du temps, mais qui subsiste plus tard dans la carrière.
+
+**Question 17.** Qu'explique l'intervenant à propos des femmes par rapport aux hommes ?
+
+*Note de transcription : la capture indique « ils méritent ». Si le pronom reprend « un élément », on attendrait « il mérite ». « Nantes-Odensia » désigne vraisemblablement l’école Audencia, à Nantes.*
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Host:** There’s been a lot of talk about the pay gap between women and men. Philippe, what’s one possible explanation for these differences?
+
+**Philippe:** Women appear to be less likely to negotiate their pay. Now, yes, that’s just one factor. But it’s worth taking into account right from the start, when they’re hired, or later in their careers.
+
+According to the firm KPMG and the Nantes-Odensia business school, women are indeed less inclined to negotiate and stand up for their own interests.
+
+For instance, as early as the job interview, only 34% of women dare to negotiate their salary, whereas 41% of men don’t hesitate to do so. That’s a difference of seven percentage points. The gap narrows a little over time but is still there later in their careers.
+
+**Question 17.** What does the speaker say about women compared with men?
+
+*Transcript note: The translation takes “one factor” as the reference for the plural pronoun in the screenshot. “Nantes-Odensia” likely refers to Audencia Business School in Nantes.*
+
+</details>
+
+<details markdown="1">
+<summary>Q17 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Elles ont moins tendance à faire carrière. | They’re less likely to pursue a career. |
+| B | Elles osent moins discuter leur contrat. | They’re more hesitant to negotiate the terms of their contract. |
+| C | Elles préparent moins leurs entretiens. | They prepare less for their interviews. |
+| D | Elles travaillent moins à temps complet. | They’re less likely to work full-time. |
+
+**Answer: B**
+
+**A.** *Au cours de leur carrière* tells us when the gap is observed. The speaker compares how often people negotiate, not how likely they are to pursue a career.
+
+**B.** *Osent négocier leur salaire* gives you the action. Pay is one of the terms of an employment contract, so negotiating pay is a way of *discuter son contrat*. The figures tell you which group does it less often.
+
+**C.** *Dès l’entretien d’embauche* means “as early as the job interview.” We hear what happens during the interview, not how much anyone prepared beforehand.
+
+**D.** *Au fil du temps* means “as time goes by.” The speaker follows the gap over the years, not the number of hours people work each week.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| les inégalités salariales | pay disparities |
+| un élément d’explication | one factor that helps explain something |
+| négocier son salaire | negotiate one’s pay |
+| ça n’est qu’un élément | that’s only one factor |
+| prendre en compte | take into account |
+| dès l’embauche | right from the time someone is hired |
+| au cours de sa carrière | over the course of one’s career |
+| être moins porté sur quelque chose | be less inclined towards something |
+| défendre ses intérêts | stand up for one’s own interests |
+| à en croire… | according to… / if … is to be believed |
+| un entretien d’embauche | a job interview |
+| oser faire quelque chose | dare to do something; have the courage to do it |
+| ne pas hésiter à faire quelque chose | not hesitate to do something |
+| discuter les conditions d’un contrat | negotiate the terms of a contract |
+| un écart qui se réduit | a gap that narrows |
+| au fil du temps | as time goes by |
+| subsister | remain; persist |
+| par rapport à | compared with |
+| à temps complet / à temps partiel | full-time / part-time |
+
+**What does *discuter* mean here?** *On a discuté de mon salaire.* — We talked about my pay. *J’ai discuté le salaire proposé.* — I negotiated the salary they offered. In the second sentence, the amount itself is up for discussion. That’s how *discuter leur contrat* can stand for negotiating a term such as pay.
+
+**What does *le faire* replace?** *J’aimerais demander une augmentation, mais je n’ose pas le faire.* — I’d like to ask for a raise, but I don’t dare. Here *le faire* means *demander une augmentation*. In the report, *les hommes n’hésitent pas à le faire* means *les hommes n’hésitent pas à négocier leur salaire*. Both percentages refer to the same action.
+
+**Why *négocieraient*?** Here the conditional introduces a reported finding: “Women appear to negotiate their pay less often.” The source comes a little later with *à en croire…* There’s no need to wait for an “if” clause. And *ça n’est qu’un élément* limits the claim: Philippe offers one possible explanation for the pay gap, not the whole explanation.
+
+### Listening strategies
+
+**Listening trick · Ignore the word all four choices share.** Each one says *moins*. What do people do less often? *Faire carrière*, *discuter leur contrat*, *préparer leurs entretiens* or *travailler à temps complet*? Keep *négocier leur salaire* in mind. Which action could you perform by asking, *Est-ce que le salaire proposé est négociable ?* That’s **B. Elles osent moins discuter leur contrat.**
+
+**Hear it → recognize it:** *négocieraient moins leur salaire* → *moins portées sur la négociation* → *seules 34% des femmes osent négocier leur salaire*. You get three chances to catch the comparison. Even if you miss both numbers, the first two clues give you the direction.
+
+**Give the numbers a label.** The seven points separate the percentages of people who negotiate at the interview: 34% of women and 41% of men. They don’t tell you how much anyone earns. The opening topic is the pay gap, but the figures measure the negotiation gap.
+
+**Listen past *mais*.** *L’écart se réduit un peu* means the gap gets a little smaller. *Mais il subsiste* means it’s still there. Compare *L’écart a disparu* — The gap has disappeared. If you stop at *se réduit*, you miss the difference between “smaller” and “gone.”
+
+## Test 40 · Q16 — Les enfants jouent moins dehors
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Intervenant :** En fait, en quelques mots, les jeunes jouent beaucoup moins à l'extérieur. Les jeunes sont plus inactifs, les jeunes ont plus de troubles de comportement.
+
+Or, de plus en plus d'études scientifiques font un lien direct entre le fait que les enfants n'aiment même pas de temps libre, n'aiment pas de jeu libre et ne jouent pas dehors, ne sont pas en lien avec la nature qui les environne.
+
+Et donc, sur des études qui ont été faites par exemple sur des rats, on a constaté que des rats qui ne bougent pas, qui ne peuvent pas jouer, qui ne peuvent pas sortir librement à l'extérieur. on développe des troubles de comportement, comme ceux que l'on constate absolument actuellement chez les enfants.
+
+**Question 16.** Selon l'intervenant, qu'est-ce qui explique les troubles du comportement ?
+
+*Note de transcription : la capture donne « n’aiment » à deux reprises. « N’aient » (du verbe avoir) conviendrait mieux devant « de temps libre » et « de jeu libre ». La phrase sur les rats est également coupée après « à l’extérieur ». La traduction suit le sens probable de ces passages, sans modifier le texte français de la capture.*
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Speaker:** Well, to put it briefly, young people play outside much less. They’re less active, and they have more behavioural problems.
+
+Now, a growing number of scientific studies draw a direct link between these problems and the fact that children don’t even have free time or opportunities for unstructured play, don’t play outside and aren’t in touch with the natural world around them.
+
+For example, studies on rats found that rats that don’t move around, can’t play and can’t go outside freely develop behavioural problems just like the ones we’re seeing in children today.
+
+**Question 16.** According to the speaker, what explains the behavioural problems?
+
+*Transcript note: The screenshot twice says “n’aiment” (don’t like), possibly for “n’aient” (don’t have), and breaks off mid-sentence in the example about rats. The translation gives the likely sense. The clear phrases about playing outside are enough to answer the question either way.*
+
+</details>
+
+<details markdown="1">
+<summary>Q16 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Un emploi du temps surchargé. | An overloaded schedule. |
+| B | Un encadrement trop rigide. | Overly strict supervision. |
+| C | Un manque d'activités de plein air. | A lack of outdoor activities. |
+| D | Un usage excessif des écrans. | Too much screen time. |
+
+**Answer: C**
+
+**A.** *Temps libre* might make you picture a child rushing from one lesson to the next. The speaker never says the children’s schedules are packed.
+
+**B.** *Jeu libre* means play where children decide what to do. The speaker doesn’t blame adults for imposing strict rules. *Sortir librement* comes up in the example about rats.
+
+**C.** *Les jeunes jouent beaucoup moins à l’extérieur* gives you the whole answer. *Beaucoup moins* points to *un manque*, and *jouer à l’extérieur* is an example of an *activité de plein air*. The speaker repeats it more simply: *ne jouent pas dehors*.
+
+**D.** It’s easy to picture a child on a tablet instead of playing outside. But the speaker never mentions screens or tells us what children do instead.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| en quelques mots | in a nutshell; to put it briefly |
+| beaucoup moins | much less |
+| jouer dehors / jouer à l’extérieur | play outside |
+| une activité de plein air | an outdoor activity |
+| un manque de | a lack of; not enough |
+| les troubles du comportement | behavioural problems |
+| de plus en plus d’études | a growing number of studies |
+| faire un lien entre deux choses | draw a connection between two things |
+| le temps libre | free time |
+| le jeu libre | unstructured play |
+| la nature qui les environne | the natural world around them |
+| constater que… | observe that…; find that… |
+| bouger | move; be physically active |
+| chez les enfants | in children; among children |
+| un emploi du temps surchargé | a packed schedule |
+| un encadrement trop rigide | overly strict supervision |
+| un usage excessif des écrans | excessive screen use |
+
+**Three ways to say “outside.”** *Les enfants jouent dehors.* — The children are playing outside. *Le cours aura lieu à l’extérieur.* — The class will take place outside. *On va voir un film en plein air.* — We’re going to see a film outdoors. Listen for the same idea in *un cinéma de plein air* — an outdoor cinema.
+
+**Free time, free play or outdoor play?** *Après l’école, Léa a une heure de temps libre.* — After school, Léa has an hour of free time. If she makes up a game in her bedroom, that’s *du jeu libre*. If she goes cycling in the park, that’s *une activité de plein air*. Only the last expression tells you where the activity happens.
+
+**Two different ways to hear “less.”** *Les enfants bougent moins* and *les enfants sont plus inactifs* point in the same direction: children are less active. Listen to the adjective after *plus*. More inactivity means less movement.
+
+### Listening strategies
+
+**Listening trick · Catch the summary before the example.** *En quelques mots* tells you a short version is coming. Keep just three words from the first sentence: *jouent*, *moins*, *extérieur*. Later, *ne jouent pas dehors* confirms the same idea. You don’t need to untangle the sentence about rats to answer.
+
+**Hear it → recognize it:** *jouent beaucoup moins* → *un manque d’activités*; *à l’extérieur* → *dehors* → *de plein air*. Put the amount and the place together: **C. Un manque d’activités de plein air.**
+
+**Stop at the cause the speaker gives.** *Qu’est-ce qui explique les troubles du comportement ?* asks what the speaker links to the behavioural problems: too little outdoor play. *Pourquoi les enfants jouent-ils moins dehors ?* would ask a different question. A packed schedule, strict rules or screen time might come to mind, but the speaker doesn’t give any of those explanations.
+
+## Test 40 · Q15 — Laurent, un chef à la maison
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Personne 1 :** Laurent et toi, vous avez dîné en ville hier soir ?
+
+**Personne 2 :** Ben non, notre restaurant préféré était fermé et il n'y avait plus de place à la pizzeria.
+
+**Personne 1 :** Qu'est-ce que vous avez fait ?
+
+**Personne 2 :** On est rentrés chez nous, Laurent a préparé le repas, c'était excellent !
+
+**Personne 1 :** T'as de la chance d'avoir un chef à la maison.
+
+**Question 15.** Qu'apprend-on sur Laurent ?
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Speaker 1:** Did you and Laurent go out for dinner last night?
+
+**Speaker 2:** Well, no. Our favourite restaurant was closed, and the pizzeria was full.
+
+**Speaker 1:** So what did you do?
+
+**Speaker 2:** We went home. Laurent made dinner, and it was delicious!
+
+**Speaker 1:** You’re lucky to have a chef at home.
+
+**Question 15.** What do we learn about Laurent?
+
+</details>
+
+<details markdown="1">
+<summary>Q15 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Il a un restaurant. | He owns a restaurant. |
+| B | Il déteste les pizzas. | He hates pizza. |
+| C | Il préfère rester chez lui. | He prefers to stay home. |
+| D | Il sait bien faire la cuisine. | He’s a good cook. |
+
+**Answer: D**
+
+**A.** *Notre restaurant préféré* is their favourite place to eat. Saying “our favourite restaurant” doesn’t mean they own it. The compliment *un chef à la maison* doesn’t establish that Laurent runs a restaurant either.
+
+**B.** *Il n’y avait plus de place à la pizzeria* tells us why they didn’t eat there: it was full. It tells us nothing about Laurent’s taste in pizza.
+
+**C.** *On est rentrés chez nous* means they went back home after their plans fell through. The word *préféré* describes the restaurant, not how Laurent likes to spend his evenings.
+
+**D.** *Laurent a préparé le repas* tells you who cooked. *C’était excellent !* tells you how good the food was. Put those together and you get *Laurent cuisine bien*. The other speaker agrees: *un chef à la maison*.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| dîner en ville | go out for dinner |
+| hier soir | last night |
+| ben non | well, no |
+| notre restaurant préféré | our favourite restaurant |
+| être fermé | be closed |
+| il n’y avait plus de place | there were no seats left; it was full |
+| rentrer chez soi | go back home |
+| rester chez soi | stay home |
+| préparer le repas | make the meal |
+| faire la cuisine | cook |
+| savoir bien faire la cuisine | be a good cook |
+| avoir de la chance de… | be lucky to… |
+| Qu’apprend-on sur… ? | What do we learn about…? |
+
+**Two verbs that can change your answer.** *On est restés chez nous.* — We stayed home. *On est rentrés chez nous.* — We went back home. Listen for *restés* versus *rentrés*. And even if someone says *On est restés chez nous hier soir*, that tells you about one evening. *On préfère rester chez nous* tells you what they generally like better.
+
+**Listen for the little word *plus*.** *Il y avait de la place.* — There was room. *Il n’y avait plus de place.* — There was no room left. In conversation, you might hear *Y avait plus de place*. At a restaurant, that means they can’t seat you. On a train, it means there are no seats left.
+
+**A compliment you can reuse.** *T’as de la chance* is the conversational form of *Tu as de la chance*. *T’as de la chance d’habiter près du métro !* — You’re lucky to live near the metro! Here, the speaker jokingly calls Laurent *un chef* because the meal was so good.
+
+**From an action to a skill.** *Il a fait la cuisine hier soir.* — He cooked last night. *Il sait faire la cuisine.* — He knows how to cook. *Il sait bien faire la cuisine.* — He’s a good cook. As in Q20’s *savoir rendre la monnaie*, *savoir* followed by a verb tells you what someone knows how to do. Here *bien* adds the praise you heard in *excellent*.
+
+### Listening strategies
+
+**Listening trick · Pair the name with the reaction.** When you hear *Qu’apprend-on sur Laurent ?*, replay the words around his name: *Laurent a préparé le repas, c’était excellent !* The action gives you *faire la cuisine*. The reaction gives you *bien*. That’s **D. Il sait bien faire la cuisine.**
+
+**Hear it → recognize it:** *Laurent a préparé le repas* + *c’était excellent* → *Laurent cuisine très bien*. If you missed the reaction, the other speaker gives you a second chance with *un chef à la maison*. It’s a compliment, not a job description.
+
+**Don’t stitch together words from different sentences.** C sounds familiar because you’ve heard *préféré* and *chez nous*. But what did they like best? A restaurant. Why did they go home? One place was closed and the other was full. The conversation never says Laurent preferred staying in.
+
+## Test 40 · Q14 — Un coup de pouce pour se mettre à écrire
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Présentation :** Un cahier d'un nouveau genre vient de voir le jour. Il a été imaginé pour tous ceux qui ont envie d'écrire mais qui ne savent pas par quoi commencer.
+
+Cet atelier d'écriture, qu'on peut facilement glisser dans son sac, amène la créativité qui est en chacun de nous. Il permet de mieux se connaître et aide à mettre à l'écrit les instants précieux de sa vie.
+
+**Question 14.** Que permet ce cahier ?
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Presenter:** A new kind of notebook has just come out. It was designed for anyone who wants to write but doesn’t know where to start.
+
+This writing workshop, which you can easily slip into your bag, brings out the creativity in each of us. It helps you get to know yourself better and put the precious moments of your life down on paper.
+
+**Question 14.** What does this notebook help you do?
+
+</details>
+
+<details markdown="1">
+<summary>Q14 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | D'aider les enfants à faire leurs devoirs. | Help children with their homework. |
+| B | De découvrir des écrivains célèbres. | Discover famous writers. |
+| C | De se motiver pour rédiger des textes. | Find the motivation to start writing. |
+| D | De travailler des techniques graphiques. | Practise graphic techniques. |
+
+**Answer: C**
+
+**A.** A *cahier* might make you think of school, but the speaker says *tous ceux qui ont envie d’écrire* — anyone who wants to write. There’s no mention of children or homework.
+
+**B.** *Écrire* and *écrivains* sound related, but who’s doing the writing? You are. The notebook helps you put moments from your own life into words, not discover other authors.
+
+**C.** The people described already want to write, *mais* they don’t know where to start. The notebook helps them turn that wish into something on the page. Here, *se motiver pour rédiger des textes* means getting yourself going so you actually write.
+
+**D.** *Créativité* could suggest drawing, but listen to what the notebook helps you do with that creativity: *mettre à l’écrit les instants précieux de sa vie*. You’re writing about memories, not practising visual techniques.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| un cahier d’un nouveau genre | a new kind of notebook |
+| venir de faire quelque chose | have just done something |
+| voir le jour | come into being; be launched |
+| être imaginé pour | be designed for |
+| tous ceux qui… | all those who…; anyone who… |
+| avoir envie de faire quelque chose | feel like doing something; want to do it |
+| ne pas savoir par quoi commencer | not know where to start |
+| un atelier d’écriture | a writing workshop |
+| glisser quelque chose dans son sac | slip something into one’s bag |
+| chacun de nous | each of us |
+| permettre de faire quelque chose | enable someone to do something |
+| mieux se connaître | get to know oneself better |
+| mettre quelque chose à l’écrit | put something in writing |
+| les instants précieux de sa vie | the precious moments in one’s life |
+| rédiger un texte | write a text; compose a piece of writing |
+| se mettre à écrire | start writing |
+| donner un coup de pouce à quelqu’un | give someone a helping hand |
+
+**Two expressions tucked into one sentence.** *Un cahier vient de voir le jour.* Start with *voir le jour*: the notebook has come into existence. Add *vient de* and it has **just** come out. Compare *Je viens d’écrire ma première page* — I’ve just written my first page — with *Je vais écrire ma première page* — I’m going to write my first page.
+
+**From wanting to doing.** *J’ai envie d’écrire, mais je ne sais pas par quoi commencer.* — I want to write, but I don’t know where to start. Imagine a friend asks, *Tu te souviens de ton premier jour d’école ?* — Do you remember your first day of school? Suddenly you have a first sentence. *Je me mets à écrire.* — I start writing. That little push is the idea behind *se motiver* here.
+
+**Who’s discovering whom?** *Ce cahier m’aide à mieux me connaître.* — This notebook helps me get to know myself better. *Ce livre me fait découvrir des écrivains.* — This book introduces me to writers. The little *se* in *mieux se connaître* points back to the person using the notebook.
+
+### Listening strategies
+
+**Listening trick · Use the question as a cue.** *Que permet ce cahier ?* echoes *Il permet de…* Keep listening through *et aide à…* The first benefit is self-discovery. The second, *mettre à l’écrit*, gives you the match for *rédiger des textes*.
+
+**Hear it → recognize it:** *avoir envie d’écrire* → *ne pas savoir par quoi commencer* → *mettre à l’écrit les instants précieux de sa vie*. Someone goes from wanting to write to putting memories on paper. That’s **C. De se motiver pour rédiger des textes.**
+
+**Skip the aside on a first listen.** In *Cet atelier d’écriture, qu’on peut facilement glisser dans son sac, amène la créativité…*, the bit about the bag just tells you the notebook is portable. If you lose the thread, pick it up again at *Il permet de…* The question asks what the notebook helps you do, not where you can carry it.
+
+## Test 40 · Q13 — Une annonce dans le train
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Annonce :** Mesdames et Messieurs, votre attention s'il vous plaît. Pour votre sécurité dans le train, merci d'indiquer votre nom et votre numéro de téléphone sur vos sacs et valises. Merci.
+
+**Question 13.** Qu'est-ce qu'il faut faire ?
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Announcement:** Ladies and gentlemen, may I have your attention, please? For your safety on the train, please put your name and phone number on your bags and suitcases. Thank you.
+
+**Question 13.** What do you need to do?
+
+</details>
+
+<details markdown="1">
+<summary>Q13 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Appeler le contrôleur. | Call the ticket inspector. |
+| B | Étiqueter ses bagages. | Label your luggage. |
+| C | Montrer son billet. | Show your ticket. |
+| D | Surveiller ses affaires. | Keep an eye on your belongings. |
+
+**Answer: B**
+
+**A.** *Votre numéro de téléphone* is your own phone number. It’s information to put on the bag, not a number you’re asked to call.
+
+**B.** *Indiquer votre nom et votre numéro de téléphone sur vos sacs et valises* describes what goes on a luggage label. *Étiqueter* names the action, and *bagages* covers both *sacs* and *valises*.
+
+**C.** *Dans le train* tells you where the announcement is made. You might expect a ticket check, but there’s no request to show a *billet*.
+
+**D.** *Pour votre sécurité* gives the reason for the request. To ask you to watch your belongings, the announcement might say *Gardez un œil sur vos affaires*. Here it asks you to put your details on them.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| Votre attention s’il vous plaît. | May I have your attention, please? |
+| pour votre sécurité | for your safety |
+| merci de + infinitive | please do something |
+| indiquer son nom | give or write down one’s name |
+| ses coordonnées | one’s contact details |
+| un sac / une valise | a bag / a suitcase |
+| les bagages | luggage |
+| une étiquette / étiqueter | a label or tag / to label or tag |
+| le contrôleur | the ticket inspector |
+| montrer son billet | show one’s ticket |
+| surveiller ses affaires | keep an eye on one’s belongings |
+| Qu’est-ce qu’il faut faire ? | What do we need to do? |
+
+**Two jobs for *merci*.** *Merci de fermer la porte.* — Please close the door. *Merci d’avoir fermé la porte.* — Thank you for closing the door. In an announcement, *merci de* followed by a simple infinitive often introduces a polite instruction. The standalone *Merci* at the end is the thank-you.
+
+**Why *votre*, then *vos*, then *ses*?** The announcer speaks directly to passengers: *votre nom*, *votre numéro* — one name, one number. For more than one item, it’s *vos sacs et valises*. The answer gives the general rule: *Il faut étiqueter ses bagages.* Compare *Vous devez étiqueter vos bagages.* Both tell you to label your own luggage.
+
+**One useful family of words.** *Une étiquette* is a label. *Mettre une étiquette sur sa valise* means to put a tag on your suitcase. A shorter way to say it is *étiqueter sa valise*.
+
+### Listening strategies
+
+**Listening trick · Listen for what goes where.** If *indiquer* goes by too quickly, keep *nom*, *numéro de téléphone* and *sur vos sacs et valises*. Picture your name and number on your suitcase. What are you looking at? A luggage tag. That’s **B. Étiqueter ses bagages.**
+
+**Hear it → recognize it:** *indiquer son nom et son numéro sur…* → *étiqueter*; *sacs et valises* → *bagages*. Neither word in the answer needs to appear in the announcement.
+
+**Separate the reason from the instruction.** In Q19, *il faut les prévenir* gave you the request and the phone call explained why. Here the order is reversed. *Pour votre sécurité* tells you why. *Merci d’indiquer…* tells you what to do. Don’t settle on D before you hear the verb.
+
+## Test 40 · Q12 — Le conseil de Mathieu : partir à l’étranger
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Ami :** Alors Mathieu, j'aurais besoin d'un conseil. Est-ce que tu penses que je devrais aller aux Etats-Unis pour finir mon master ?
+
+**Mathieu :** C'est très personnel comme décision. Est-ce que tu crois que ce sera une bonne opportunité pour ta carrière ?
+
+**Ami :** Oui, d'après mes profs, si j'y vais, j'aurai un meilleur niveau d'anglais et je pourrai plus facilement obtenir un poste dans une entreprise bilingue.
+
+**Mathieu :** Alors fais-le et en plus tu feras de nouvelles connaissances.
+
+**Question 12.** Que conseille Mathieu à son ami ?
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Friend:** Mathieu, I could use some advice. Do you think I should go to the United States to finish my master’s degree?
+
+**Mathieu:** That’s a very personal decision. Do you think it’ll be a good opportunity for your career?
+
+**Friend:** Yes. According to my professors, if I go there, my English will improve and it’ll be easier for me to get a job at a bilingual company.
+
+**Mathieu:** Then go for it! And you’ll meet new people too.
+
+**Question 12.** What does Mathieu advise his friend to do?
+
+</details>
+
+<details markdown="1">
+<summary>Q12 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | D'apprendre une langue. | Learn a language. |
+| B | D'arrêter ses études. | Quit studying. |
+| C | De partir à l'étranger. | Go abroad. |
+| D | De rencontrer du monde. | Meet people. |
+
+**Answer: C**
+
+**A.** It’s the friend who says *j’aurai un meilleur niveau d’anglais*. He expects his English to improve if he goes. Mathieu doesn’t tell him to take up a language.
+
+**B.** *Finir mon master* means completing the degree. Compare *arrêter mes études* — quitting my studies. His plan is to go somewhere else to finish, not to drop out.
+
+**C.** The friend asks whether he should *aller aux Etats-Unis*. Mathieu answers *Alors fais-le* — “Then do it.” The action he’s encouraging is the trip to another country: *partir à l’étranger*.
+
+**D.** *Faire de nouvelles connaissances* really does mean *rencontrer du monde*. But Mathieu adds *en plus tu feras…* — “and you’ll also…” He’s predicting an extra benefit, not telling his friend to go out and meet people.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| j’aurais besoin d’un conseil | I could use some advice |
+| tu penses que je devrais… ? | do you think I should…? |
+| finir son master | finish one’s master’s degree |
+| d’après mes profs | according to my professors |
+| si j’y vais | if I go there |
+| avoir un meilleur niveau d’anglais | have a better command of English |
+| obtenir un poste | get a job; secure a position |
+| une entreprise bilingue | a bilingual company |
+| Alors fais-le ! | Then do it! / Go for it! |
+| en plus | besides; on top of that |
+| faire de nouvelles connaissances | meet new people |
+| partir à l’étranger | go abroad |
+| conseiller à quelqu’un de faire quelque chose | advise someone to do something |
+
+**One place, one plan.** In *si j’y vais*, *y* stands for the place: *si je vais aux États-Unis*. In *fais-le*, *le* stands for the whole plan: *aller aux États-Unis pour finir son master*. The friend names the destination once. Both speakers can then refer back to it without repeating it.
+
+**The same verb gives you the answer and the trap.** *Fais-le !* — Do it! That’s advice. *Tu feras de nouvelles connaissances.* — You’ll meet new people. That’s a prediction. Compare *Va rencontrer du monde !* — Go meet people! That would make D the advice.
+
+**A useful distinction.** *J’ai fait la connaissance de Léa à Montréal.* — I met Léa in Montreal. *J’ai amélioré mes connaissances en anglais.* — I improved my knowledge of English. In *faire de nouvelles connaissances*, the speaker is talking about people.
+
+### Listening strategies
+
+**Listening trick · Put the first question next to the final answer.** *Je devrais aller aux Etats-Unis… ?* — *Alors fais-le.* With the middle taken out, it’s easy to hear what Mathieu recommends: **C. De partir à l’étranger.**
+
+**Hear it → recognize it:** *aller aux Etats-Unis* names a particular destination. *Partir à l’étranger* describes the same trip more generally. As in Q13, the correct choice replaces a specific example with a broader expression.
+
+**Don’t stop at a perfect synonym.** D translates the last few words almost exactly. Check the question: *Que conseille Mathieu ?* The advice comes before *en plus*. If you were asked *Quel autre avantage Mathieu mentionne-t-il ?* — “What other advantage does Mathieu mention?” — D would be right.
+
+## Test 40 · Q11 — Loïc se décide à suivre une formation
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Loïc :** Alors Catherine, c'était bien ces deux jours de congé ?
+
+**Catherine :** Mais enfin Loïc, ce n'était pas des vacances. C'était une formation au premier secours que je te conseille vraiment de faire aussi. Elle est très intéressante et surtout, elle est toujours utile. Au travail, mais aussi dans la vie de tous les jours. Demande l'accord du directeur et vas-y.
+
+**Loïc :** Tu as raison, j'ai toujours voulu la faire. Cette fois, je m'y mets.
+
+**Question 11.** Que va faire Loïc ?
+
+*Note de transcription : la capture indique « une formation au premier secours ». L’expression habituelle est « une formation aux premiers secours » ou « une formation en secourisme ».*
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Loïc:** So, Catherine, did you enjoy those two days off?
+
+**Catherine:** Oh, come on, Loïc, it wasn’t a vacation. It was a first aid course, and I really recommend you take it too. It’s very interesting and, most importantly, it’s always useful. At work, but also in everyday life. Get the director’s approval and go for it.
+
+**Loïc:** You’re right. I’ve always wanted to take it. This time, I’m going to do it.
+
+**Question 11.** What is Loïc going to do?
+
+</details>
+
+<details markdown="1">
+<summary>Q11 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Demander de l'aide. | Ask for help. |
+| B | Participer à une formation. | Take part in a training course. |
+| C | Partir en vacances. | Go on vacation. |
+| D | Travailler avec sa collègue. | Work with his colleague. |
+
+**Answer: B**
+
+**A.** *Demande l’accord du directeur* means “Ask for the director’s approval.” The verb matches, but *l’accord* is permission, not *de l’aide*.
+
+**B.** Catherine recommends the course. Loïc replies *j’ai toujours voulu la faire*. Replace *la* with *cette formation*. Then *cette fois, je m’y mets* tells you he’s decided to act on that wish.
+
+**C.** The two days off were Catherine’s, not Loïc’s. She even corrects his assumption: *ce n’était pas des vacances*.
+
+**D.** *Au travail* tells you where first aid skills are useful. Catherine never says she and Loïc will work together or take the course together.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| deux jours de congé | two days off |
+| Mais enfin ! | Oh, come on! |
+| une formation aux premiers secours | a first aid course |
+| suivre une formation | take a training course |
+| je te conseille de… | I advise you to…; I recommend you… |
+| surtout | above all; most importantly |
+| dans la vie de tous les jours | in everyday life |
+| demander l’accord de quelqu’un | ask for someone’s approval |
+| demander de l’aide | ask for help |
+| Vas-y ! | Go ahead! / Go for it! |
+| Tu as raison. | You’re right. |
+| j’ai toujours voulu… | I’ve always wanted to… |
+| cette fois | this time |
+| se mettre à quelque chose | get started on something |
+| je m’y mets | I’m getting started; I’m getting down to it |
+
+**What’s hidden in *la faire*?** Catherine says *une formation*. Loïc says *J’ai toujours voulu la faire* instead of repeating *J’ai toujours voulu faire cette formation*. Compare *un stage* → *J’ai toujours voulu le faire*. The little word changes with the noun.
+
+**You already know *je m’y mets* from Q14.** *Je me mets à écrire.* — I start writing. *Je me mets au travail.* — I get down to work. Once the activity is clear, *y* can stand in for it: *D’accord, je m’y mets !* — Okay, I’ll get started!
+
+**One verb, two very different requests.** *Est-ce que je peux suivre cette formation ?* — May I take this course? That’s *demander l’accord*. *Tu peux m’aider à remplir le formulaire ?* — Can you help me fill out the form? That’s *demander de l’aide*.
+
+### Listening strategies
+
+**Listening trick · Wait for Loïc’s answer.** *Je te conseille…* tells you what Catherine wants him to do. *J’ai toujours voulu…* tells you what he’s wanted for a while. Only *cette fois, je m’y mets* tells you he’s decided to do it now. That’s **B. Participer à une formation.**
+
+**Hear it → recognize it:** *une formation* → *la faire* → *je m’y mets*. The course is named just once, but Loïc refers to it twice. As with Mathieu’s *fais-le*, mentally put the missing action back in.
+
+**Check both the person and the time.** *Qu’a fait Catherine ?* asks about her past. *Que va faire Loïc ?* asks about his plan. They’re talking about the same course, but only Catherine has taken it so far.
+
+## Test 40 · Q10 — Une voiture à vendre qui ne démarre pas
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Vendeur :** Allô ?
+
+**Acheteur :** Oui, bonjour. Je vous appelle pour votre petite annonce. Est-ce que votre voiture est toujours à vendre ?
+
+**Vendeur :** Eh ben oui, mais vous avez compris qu'elle ne démarre pas.
+
+**Acheteur :** Oui, ça j'ai compris. Vous voulez la vendre 800 euros ?
+
+**Vendeur :** La réparation coûte 300 euros, alors j'ai décidé de la laisser à 500 euros.
+
+**Acheteur :** À ce prix-là, c'est une bonne affaire.
+
+**Question 10.** Quel est le problème avec la voiture ?
+
+*Note de transcription : la capture ne montre pas le numéro de la question. Elle contient « Trouver un logement. » au début de la réponse C. Cette phrase semble étrangère au dialogue ; la proposition qui concerne la voiture est « Elle est irréparable. »*
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Seller:** Hello?
+
+**Buyer:** Hi, I’m calling about your ad. Is your car still for sale?
+
+**Seller:** Well, yes, but you do understand that it won’t start.
+
+**Buyer:** Yes, I got that. Are you asking €800 for it?
+
+**Seller:** The repair costs €300, so I’ve decided to let it go for €500.
+
+**Buyer:** At that price, it’s a good deal.
+
+**Question 10.** What’s wrong with the car?
+
+*Transcript note: The question number isn’t visible in the screenshot. The first part of C, “Find a place to live,” appears unrelated. The part about the car means “It’s beyond repair.”*
+
+</details>
+
+<details markdown="1">
+<summary>Q10 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Elle est déjà vendue. | It’s already been sold. |
+| B | Elle est en panne. | It’s broken down. |
+| C | Trouver un logement.Elle est irréparable. | Find a place to live. It’s beyond repair. |
+| D | Elle est trop chère. | It’s too expensive. |
+
+**Answer: B**
+
+**A.** The buyer asks whether the car is *toujours à vendre* — still for sale. *Eh ben oui* confirms it is. The word *mais* introduces a problem with the car, not a change in its availability.
+
+**B.** *Elle ne démarre pas* means the car won’t start. That’s a specific way of saying something isn’t working. *Elle est en panne* describes its general condition.
+
+**C.** *Irréparable* means it can’t be fixed. The seller actually quotes a price for the repair: *La réparation coûte 300 euros*. A car can be *en panne* without being *irréparable*.
+
+**D.** Three prices make this tempting, but *à ce prix-là, c’est une bonne affaire* means “at that price, it’s a good deal.” Nobody complains that the car costs too much.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| une petite annonce | a classified ad; a listing |
+| je vous appelle pour… | I’m calling about… |
+| être toujours à vendre | still be for sale |
+| être déjà vendu / vendue | already be sold |
+| démarrer | start up |
+| être en panne | be broken down; be out of order |
+| tomber en panne | break down; stop working |
+| ça, j’ai compris | I got that part |
+| la réparation | the repair |
+| réparable / irréparable | repairable / beyond repair |
+| la laisser à 500 euros | let it go for €500 |
+| à ce prix-là | at that price |
+| faire une bonne affaire | get a good deal |
+| trop cher / trop chère | too expensive |
+
+**A handy distinction for everyday life.** *Ma voiture est tombée en panne hier.* — My car broke down yesterday. *Elle est encore en panne aujourd’hui.* — It’s still not working today. *Tomber* tells you when it happened. *Être* tells you what state it’s in now. You can use the same expression for a lift: *L’ascenseur est en panne.* — The elevator is out of order.
+
+**When *toujours* means “still.”** *Vous vendez toujours votre voiture ?* — Are you still selling your car? Compare *Je prends toujours le train.* — I always take the train. The caller wants to know whether something that was true when the ad appeared is still true now.
+
+**At the bargaining table.** *Vous me la laissez à 500 euros ?* — Would you let me have it for €500? Here *la* replaces *la voiture*. In a conversation about price, *laisser quelque chose à quelqu’un pour un certain prix* means agreeing to sell it for that amount.
+
+### Listening strategies
+
+**Listening trick · Split the reply at *mais*.** *Eh ben oui* answers “Is it still for sale?” What follows *mais* answers “What’s wrong with it?” Hold on to *elle ne démarre pas* → **B. Elle est en panne.**
+
+**Hear it → recognize it:** *La voiture ne démarre pas*, *l’ascenseur ne marche pas*, *l’imprimante ne fonctionne plus*. Three different symptoms, one expression: *être en panne*. The answer can name the general problem without repeating the verb you heard.
+
+**Give each number a job.** €800 is the price the buyer asks about, €300 is the repair cost, and €500 is what the seller will accept. If the question were *Combien coûte la réparation ?*, you’d need €300. For *Quel est le problème ?*, you only need the word *réparation* to help rule out *irréparable*.
+
+## Test 40 · Q9 — La proposition de Maxime : partir camper
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Consigne :** Écoutez les quatre propositions, choisissez la bonne réponse.
+
+**Interlocuteur :** Maxime propose de faire du camping dans le sud de la France pour les prochaines vacances.
+
+**Question 9.** Qu'est-ce que tu en penses ?
+
+**Propositions à l’oral :**
+
+A. Bien sûr, je réserve l'hôtel.
+
+B. On reste à la maison.
+
+C. Non, l'appartement est trop cher.
+
+D. Pourquoi pas ? Les enfants vont adorer.
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Instructions:** Listen to the four options and choose the correct answer.
+
+**Speaker:** Maxime suggests going camping in the south of France for our next vacation.
+
+**Question 9.** What do you think of that?
+
+**Spoken replies:**
+
+A. Of course, I’ll book the hotel.
+
+B. We’re staying home.
+
+C. No, the apartment is too expensive.
+
+D. Why not? The kids will love it.
+
+</details>
+
+<details markdown="1">
+<summary>Q9 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Bien sûr, je réserve l'hôtel. | Of course, I’ll book the hotel. |
+| B | On reste à la maison. | We’re staying home. |
+| C | Non, l'appartement est trop cher. | No, the apartment is too expensive. |
+| D | Pourquoi pas ? Les enfants vont adorer. | Why not? The kids will love it. |
+
+**Answer: D**
+
+**A.** *Bien sûr* sounds like agreement. Wait for *l’hôtel*. Maxime suggested camping, so booking a hotel doesn’t follow his plan.
+
+**B.** *On reste à la maison* could be a blunt counterproposal. It announces a different plan without saying what the speaker thinks of camping. D answers the invitation to give an opinion more naturally.
+
+**C.** *Non* could introduce a perfectly good refusal, but *l’appartement* comes out of nowhere. Nobody mentioned renting an apartment or how much it would cost.
+
+**D.** *Pourquoi pas ?* means the speaker is open to the idea. *Les enfants vont adorer* explains why: the kids will love camping. Both halves respond to Maxime’s suggestion.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| les quatre propositions | the four possible answers |
+| proposer de faire quelque chose | suggest doing something |
+| faire du camping / camper | go camping / camp |
+| dans le sud de la France | in the south of France |
+| pour les prochaines vacances | for the next vacation |
+| Qu’est-ce que tu en penses ? | What do you think of it? |
+| bien sûr | of course |
+| réserver une chambre d’hôtel | book a hotel room |
+| rester à la maison | stay home |
+| trop cher | too expensive |
+| Pourquoi pas ? | Why not? / Sounds good to me. |
+| Les enfants vont adorer. | The kids are going to love it. |
+
+**Put the idea back in.** *Qu’est-ce que tu penses de cette idée ?* becomes *Qu’est-ce que tu en penses ?* Here *en* replaces *de cette idée*. You’ll also hear the shorter *T’en penses quoi ?* In Q12, Mathieu’s *fais-le* pointed back to a plan. Here *en* points back to Maxime’s suggestion to go camping.
+
+**Two very different questions.** *Pourquoi ?* — Why? You’re asking for a reason. *Pourquoi pas ?* — Why not? In response to a suggestion, that can be a relaxed way to say yes. *On va se promener ? — Pourquoi pas, il fait beau !* — Shall we go for a walk? — Sure, why not? It’s lovely out!
+
+**Listen for the future.** *Les enfants adorent le camping.* — The kids love camping. *Les enfants vont adorer.* — The kids are going to love it. *Vont* followed by *adorer* predicts their reaction. It doesn’t mean the children are going somewhere else.
+
+### Listening strategies
+
+**Listening trick · Hold on to two things before A starts.** The plan is *camping*. The question asks for an *opinion*. Now give each spoken reply a short label: A — hotel; B — stay home; C — expensive apartment; D — kids will love it. The reply that reacts directly to the plan is **D. Pourquoi pas ? Les enfants vont adorer.**
+
+**Hear it → recognize it:** *Qu’est-ce que tu en penses ?* → *Ça te plaît comme idée ?* An answer can be positive or negative. *Non, je n’aime pas dormir sous la tente* — “No, I don’t like sleeping in a tent” — would fit too. The real test is whether the reason matches the suggestion.
+
+**Don’t choose on the first two words.** *Bien sûr* sounds positive but leads to a hotel. *Pourquoi pas ?* contains *pas* but leads to an enthusiastic prediction. In a question with spoken choices, keep the letter and the last meaningful detail together.
+
+## Test 40 · Q8 — Qui va chercher Salva au collège ?
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Consigne :** Écoutez les quatre propositions, choisissez la bonne réponse.
+
+**Interlocuteur :** Chérie, demain soir je vais chez le médecin à 18h30.
+
+**Question 8.** Tu peux passer au collège chercher Salva ?
+
+**Propositions à l’oral :**
+
+A. Oui, c'est juste.
+
+B. Oui, elle va sortir.
+
+C. Oui, j'y serai.
+
+D. Oui, tu as raison.
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Instructions:** Listen to the four options and choose the correct answer.
+
+**Speaker:** Honey, I’m going to the doctor’s at 6:30 tomorrow evening.
+
+**Question 8.** Can you stop by the school to pick up Salva?
+
+**Spoken replies:**
+
+A. Yes, that’s correct.
+
+B. Yes, she’s going to come out.
+
+C. Yes, I’ll be there.
+
+D. Yes, you’re right.
+
+</details>
+
+<details markdown="1">
+<summary>Q8 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Oui, c'est juste. | Yes, that’s correct. |
+| B | Oui, elle va sortir. | Yes, she’s going to come out. |
+| C | Oui, j'y serai. | Yes, I’ll be there. |
+| D | Oui, tu as raison. | Yes, you’re right. |
+
+**Answer: C**
+
+**A.** *C’est juste* confirms that a statement is correct. It would fit *C’est bien demain, ton rendez-vous ?* — “Your appointment is tomorrow, right?” Here the speaker asks for a favour.
+
+**B.** *Elle va sortir* tells us what she’s going to do. Even if Salva is about to come out of school, we still don’t know whether the person being asked will be there to pick her up.
+
+**C.** *Tu peux passer au collège… ?* asks the listener to go somewhere. *J’y serai* means *je serai au collège* — “I’ll be at the school.” That’s a commitment to be there for the pickup.
+
+**D.** *Tu as raison* agrees with someone’s opinion. The speaker needs someone to pick up Salva, not someone to say the plan makes sense.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| chérie | honey; darling |
+| demain soir | tomorrow evening |
+| aller chez le médecin | go to the doctor’s |
+| à 18h30 | at 6:30 p.m. |
+| tu peux… ? | can you…? |
+| passer au collège | stop by the school |
+| le collège | middle school in France |
+| passer chercher quelqu’un | stop by to pick someone up |
+| c’est juste | that’s correct |
+| elle va sortir | she’s going to come out |
+| j’y serai | I’ll be there |
+| tu as raison | you’re right |
+
+**Does *chercher* mean “look for” or “pick up”?** *Je cherche Salva.* — I’m looking for Salva. *Je vais chercher Salva au collège.* — I’m going to pick Salva up at school. A useful line for making plans: *Je passe te chercher à huit heures.* — I’ll pick you up at eight.
+
+**One little word, three useful replies.** *Tu viens au collège ?* — Are you coming to the school? *J’y vais.* — I’m heading there. *J’y suis.* — I’m there. *J’y serai.* — I’ll be there. As in Q12’s *si j’y vais*, *y* saves you from repeating the place. The verb tells you whether you’re going there, already there or promising to be there later.
+
+**Which place does *y* mean?** The speaker mentions two places. *Je vais chez le médecin* is the speaker’s plan. *Tu peux passer au collège ?* is the listener’s task. The reply is about the school. The time *18h30* belongs to the doctor’s appointment; the speaker doesn’t give a separate pickup time.
+
+### Listening strategies
+
+**Listening trick · Ignore the four identical openings.** Every reply starts with *oui*. Keep only what comes next: A — *c’est juste*; B — *elle va sortir*; C — *j’y serai*; D — *tu as raison*. Which one tells you the listener will show up? **C. Oui, j’y serai.**
+
+**Hear it → recognize it:** *Tu peux passer au collège chercher Salva ?* → *Tu peux aller chercher Salva à l’école ?* → *Oui, je serai là.* You can catch the exchange even if you miss the name and the time.
+
+**Predict the kind of reply.** In Q9, *Qu’est-ce que tu en penses ?* invited an opinion. Here, *Tu peux… ?* asks for a favour. Imagine the speaker hanging up after each reply. Only *j’y serai* makes it clear someone will be waiting for Salva.
+
+## Test 40 · Q7 — Un rendez-vous pour un poste de vendeuse
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Consigne :** Écoutez les quatre propositions, choisissez la bonne réponse.
+
+**Accueil :** Bonjour madame, est-ce que je peux vous aider ?
+
+**Question 7.** Bonjour, oui, j'ai rendez-vous avec madame Kader à 10h pour un poste de vendeuse.
+
+**Propositions à l’oral pour répondre à la candidate :**
+
+A. Bien, asseyez-vous.
+
+B. Entendu, allongez-vous.
+
+C. Pardon, taisez-vous.
+
+D. Silence, levez-vous.
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Instructions:** Listen to the four options and choose the correct answer.
+
+**Receptionist:** Good morning, ma’am. Can I help you?
+
+**Question 7.** Good morning. Yes, I have a 10 a.m. appointment with Ms Kader about a sales assistant position.
+
+**Spoken replies to the applicant:**
+
+A. All right, have a seat.
+
+B. Understood, lie down.
+
+C. Excuse me, be quiet.
+
+D. Silence! Stand up.
+
+</details>
+
+<details markdown="1">
+<summary>Q7 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Bien, asseyez-vous. | All right, have a seat. |
+| B | Entendu, allongez-vous. | Understood, lie down. |
+| C | Pardon, taisez-vous. | Excuse me, be quiet. |
+| D | Silence, levez-vous. | Silence! Stand up. |
+
+**Answer: A**
+
+**A.** The applicant has just explained who she’s there to see and why. *Asseyez-vous* is a natural invitation to take a seat while she waits.
+
+**B.** *Entendu* sounds perfectly reasonable. But *allongez-vous* means “lie down.” A doctor might say it during an examination. *Pour un poste de vendeuse* tells you this appointment is about a job.
+
+**C.** *Pardon* can sound polite, but *taisez-vous* tells someone to stop talking. The applicant has simply answered the question *Est-ce que je peux vous aider ?*
+
+**D.** *Levez-vous* asks someone to stand up. Nothing suggests the applicant is seated or that anyone needs to call for silence.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| Est-ce que je peux vous aider ? | Can I help you? |
+| avoir rendez-vous avec quelqu’un | have an appointment with someone |
+| prendre rendez-vous | make an appointment |
+| un poste de vendeuse | a sales assistant position |
+| un entretien d’embauche | a job interview |
+| bien / entendu | all right / understood |
+| s’asseoir → asseyez-vous | have a seat |
+| s’allonger → allongez-vous | lie down |
+| se taire → taisez-vous | be quiet |
+| se lever → levez-vous | stand up |
+
+**Already booked or still arranging it?** *J’aimerais prendre rendez-vous avec Mme Kader.* — I’d like to make an appointment with Ms Kader. A natural reply would be *Vous êtes libre mardi ?* — Are you free on Tuesday? Here she says *J’ai rendez-vous avec madame Kader à 10h*. She already has a time. That’s why an invitation to sit down makes sense.
+
+**Listen for the words after *pour*.** *J’ai rendez-vous à 10 h pour un examen médical.* — I have a medical appointment at ten. *J’ai rendez-vous à 10 h pour un poste de vendeuse.* — I have an appointment at ten about a sales job. The first half is identical. The second half changes the scene.
+
+**Two ways to offer a seat.** *Asseyez-vous, je vous en prie.* — Please, have a seat. *Prenez place, madame.* — Please take a seat, ma’am. You may also hear *Assoyez-vous*, especially in Canada. It’s the same invitation.
+
+### Listening strategies
+
+**Listening trick · Listen just before *vous*.** All four instructions end in *-ez-vous*. Match each letter to a quick mental picture: A — sit; B — lie down; C — stop talking; D — stand. Which one fits someone who’s just arrived for a job interview? **A. Bien, asseyez-vous.**
+
+**Hear it → recognize it:** *un poste de vendeuse* → *un emploi dans la vente* → *un entretien d’embauche*. Remember *obtenir un poste* in Q12? Here too, *un poste* means a job. She’s not a customer asking to speak to a salesperson.
+
+**Whose turn is next?** The receptionist asks a question. The applicant answers it. Now you’re choosing the receptionist’s next line. Don’t answer *Est-ce que je peux vous aider ?* again. The applicant has already done that.
+
+## Test 40 · Q6 — Un repas chez Philippe
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Consigne :** Écoutez les quatre propositions, choisissez la bonne réponse.
+
+**Invité :** Salut Philippe, je serai chez toi dans une demi-heure.
+
+**Question 6.** Est-ce que j'apporte quelque chose à manger ?
+
+**Propositions à l’oral :**
+
+A. Non, j'ai déjà préparé un bon repas.
+
+B. Non, j'ai vraiment très faim.
+
+C. Oui, j'ai fait les courses hier.
+
+D. Oui, on pourra aller au restaurant.
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Instructions:** Listen to the four options and choose the correct answer.
+
+**Guest:** Hi Philippe, I’ll be at your place in half an hour.
+
+**Question 6.** Should I bring something to eat?
+
+**Spoken replies:**
+
+A. No, I’ve already made a nice meal.
+
+B. No, I’m really hungry.
+
+C. Yes, I did the grocery shopping yesterday.
+
+D. Yes, we’ll be able to go to a restaurant.
+
+</details>
+
+<details markdown="1">
+<summary>Q6 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Non, j'ai déjà préparé un bon repas. | No, I’ve already made a nice meal. |
+| B | Non, j'ai vraiment très faim. | No, I’m really hungry. |
+| C | Oui, j'ai fait les courses hier. | Yes, I did the grocery shopping yesterday. |
+| D | Oui, on pourra aller au restaurant. | Yes, we’ll be able to go to a restaurant. |
+
+**Answer: A**
+
+**A.** The guest offers to bring food. Philippe’s *déjà* tells you the meal is already prepared. That explains the *non*: there’s no need to bring anything.
+
+**B.** *J’ai vraiment très faim* tells you Philippe is hungry. That might explain why he’d welcome some food, but it doesn’t explain why he’s turning the offer down.
+
+**C.** *J’ai fait les courses hier* means Philippe bought groceries yesterday. That would make more sense after *non* than after *oui*. He hasn’t said what he still needs.
+
+**D.** *On pourra aller au restaurant* would fit a question like *On sort manger ?* — “Shall we go out to eat?” The guest is asking what to bring to Philippe’s place.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| chez toi / chez moi | at your place / at my place |
+| je serai chez toi | I’ll be at your place |
+| dans une demi-heure | in half an hour |
+| apporter quelque chose | bring something |
+| quelque chose à manger | something to eat |
+| quelque chose à boire | something to drink |
+| déjà | already |
+| préparer un bon repas | make a nice meal |
+| avoir très faim | be very hungry |
+| faire les courses | do the grocery shopping |
+| on pourra… | we’ll be able to… |
+
+**An offer or a request?** *Est-ce que j’apporte du pain ?* — Shall I bring some bread? *Est-ce que tu peux apporter du pain ?* — Can you bring some bread? The change from *je* to *tu* changes who’s expected to bring it. In Q8, *Tu peux passer au collège ?* asked the listener for a favour. Here the speaker volunteers to do something.
+
+**When or for how long?** *Je serai chez toi dans une demi-heure.* — I’ll be at your place in half an hour. *Je resterai chez toi pendant une demi-heure.* — I’ll stay at your place for half an hour. *Dans* tells you when the visit starts; *pendant* tells you how long it lasts.
+
+**Two replies you can use at a friend’s place.** *Oui, tu peux apporter le dessert ?* — Yes, could you bring dessert? *Non, ne t’embête pas, j’ai déjà tout ce qu’il faut.* — No, don’t go to any trouble. I’ve already got everything I need.
+
+### Listening strategies
+
+**Listening trick · Put “because” after each reply.** “No, because I’ve already cooked” makes sense. “No, because I’m really hungry” leaves you wondering why. The speaker doesn’t have to say *parce que* for you to test the connection.
+
+**Hear it → recognize it:** *J’ai déjà préparé un bon repas* → *le repas est prêt* → *pas besoin d’apporter à manger*. That’s **A. Non, j’ai déjà préparé un bon repas.**
+
+**Keep the yes or no attached to the reason.** All four replies are about food. Remember them in pairs: A — no, already cooked; B — no, hungry; C — yes, already shopped; D — yes, eat out. If you only remember *repas*, *faim*, *courses* and *restaurant*, you lose the clue that separates the choices.
+
+## Test 40 · Q5 — Le bus pour le centre commercial
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Consigne :** Écoutez les quatre propositions, choisissez la bonne réponse.
+
+**Question 5.** Excusez-moi, est-ce que ce bus va au centre commercial ?
+
+**Propositions à l’oral :**
+
+A. Oui, c'est le dernier arrêt.
+
+B. Oui, il y a de bonnes promotions.
+
+C. Ah oui, je préfère cette petite boutique.
+
+D. Oui, nous voulons offrir une robe.
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Instructions:** Listen to the four options and choose the correct answer.
+
+**Question 5.** Excuse me, does this bus go to the shopping centre?
+
+**Spoken replies:**
+
+A. Yes, it’s the last stop.
+
+B. Yes, there are some good deals.
+
+C. Oh yes, I prefer this little shop.
+
+D. Yes, we want to give someone a dress as a gift.
+
+</details>
+
+<details markdown="1">
+<summary>Q5 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Oui, c'est le dernier arrêt. | Yes, it’s the last stop. |
+| B | Oui, il y a de bonnes promotions. | Yes, there are some good deals. |
+| C | Ah oui, je préfère cette petite boutique. | Oh yes, I prefer this little shop. |
+| D | Oui, nous voulons offrir une robe. | Yes, we want to give someone a dress as a gift. |
+
+**Answer: A**
+
+**A.** *C’est le dernier arrêt* means the shopping centre is the last stop on the route. That confirms the passenger can take this bus and even tells them where to get off.
+
+**B.** *De bonnes promotions* would answer *Est-ce qu’il y a des réductions en ce moment ?* — “Are there any discounts at the moment?” A good deal tells you nothing about where the bus goes.
+
+**C.** *Je préfère cette petite boutique* tells you which shop someone likes better. The passenger isn’t choosing between shops.
+
+**D.** *Offrir une robe* explains what someone wants to give as a gift. The passenger hasn’t asked what anyone plans to buy.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| Excusez-moi… | Excuse me… |
+| Est-ce que ce bus va à… ? | Does this bus go to…? |
+| un centre commercial | a shopping centre; a mall |
+| un arrêt de bus | a bus stop |
+| le prochain arrêt | the next stop |
+| le dernier arrêt / le terminus | the last stop / the end of the line |
+| descendre du bus | get off the bus |
+| de bonnes promotions | good deals; special offers |
+| une boutique | a shop |
+| offrir une robe à quelqu’un | give someone a dress as a gift |
+
+**Listen for the *r* in *dernier arrêt*.** In *le dernier bus*, the final *r* of *dernier* is silent. In *le dernier arrêt*, you hear it link to the vowel at the start of *arrêt*. Keep listening for the noun: *le dernier bus* is the last bus of the day, while *le dernier arrêt* is the last stop on the route.
+
+**A question you can use on the bus.** *Excusez-moi, je descends où pour aller au centre commercial ?* — Excuse me, where do I get off for the mall? *Vous descendez au terminus.* — Get off at the end of the line. That’s another way to give the information in A.
+
+**What does *offrir* add?** *J’achète une robe.* — I’m buying a dress. *J’offre une robe à ma sœur.* — I’m giving my sister a dress as a gift. The second sentence tells you who the dress is for.
+
+### Listening strategies
+
+**Listening trick · Swap the destination.** Imagine the question was *Est-ce que ce bus va à la gare ?* — “Does this bus go to the station?” The answer *Oui, c’est le dernier arrêt* still works perfectly. The discounts, the shop and the dress only sounded relevant because you heard *centre commercial*.
+
+**Hear it → recognize it:** *Ce bus va au centre commercial ?* → *Est-ce que je peux prendre ce bus pour y aller ?* → **A. Oui, c’est le dernier arrêt.** The word *y* in the paraphrase stands for the destination, just as it did in Q8’s *j’y serai*.
+
+**Listen past *oui*.** In Q6, every option was about food. Here, three replies are about shopping, but the question is about transport. Keep one clue per letter: A — *arrêt*; B — *promotions*; C — *boutique*; D — *robe*. Which one tells you where to get off?
+
+## Test 40 · Q4 — À la recherche d’une jupe longue
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Consigne :** Écoutez les quatre propositions, choisissez la bonne réponse.
+
+**Accueil :** Bonjour madame, je peux vous aider ?
+
+**Cliente :** Bonjour, je cherche une jupe longue.
+
+**Question 4.** Oui, comme celle-ci.
+
+**Propositions à l’oral :**
+
+A. Ces bottes sont parfaites.
+
+B. J'adore faire les soldes.
+
+C. J'aimerais essayer la dernière.
+
+D. Vous êtes ouvert le lundi.
+
+*Consigne à l’écran : « Écoutez les 4 propositions, choisissez celle qui correspond à l'image ». L’illustration n’est pas visible dans la capture. La réponse C est indiquée en vert.*
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Instructions:** Listen to the four options and choose the correct answer.
+
+**Shop assistant:** Good morning, ma’am. Can I help you?
+
+**Customer:** Good morning. I’m looking for a long skirt.
+
+**Question 4.** Yes, like this one.
+
+**Spoken replies:**
+
+A. These boots are perfect.
+
+B. I love shopping the sales.
+
+C. I’d like to try on the last one.
+
+D. You’re open on Mondays.
+
+*On-screen instruction: “Listen to the four options and choose the one that matches the picture.” The picture isn’t visible in the screenshot. C is highlighted in green.*
+
+</details>
+
+<details markdown="1">
+<summary>Q4 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Ces bottes sont parfaites. | These boots are perfect. |
+| B | J'adore faire les soldes. | I love shopping the sales. |
+| C | J'aimerais essayer la dernière. | I’d like to try on the last one. |
+| D | Vous êtes ouvert le lundi. | You’re open on Mondays. |
+
+**Answer: C**
+
+**A.** *Ces bottes* means “these boots.” It switches from the skirt the customer asked for to a different item, and from singular to plural.
+
+**B.** *Faire les soldes* means shopping during the sales. It’s something you might say in a shop, but it doesn’t tell the assistant which skirt the customer wants to try.
+
+**C.** *Une jupe* is feminine and singular. Both *celle-ci* (“this one”) and *la dernière* (“the last one”) can refer back to it. Put the noun back: *J’aimerais essayer la dernière jupe.* In a clothing shop, *essayer* means “try on.”
+
+**D.** *Le lundi* means “on Mondays.” This is about opening days, not the item the customer is choosing.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| Je peux vous aider ? | Can I help you? |
+| je cherche… | I’m looking for… |
+| une jupe longue | a long skirt |
+| comme celle-ci | like this one |
+| j’aimerais… | I’d like to… |
+| essayer un vêtement | try on an item of clothing |
+| la dernière | the last one (feminine) |
+| des bottes | boots |
+| faire les soldes | shop the sales |
+| une cabine d’essayage | a fitting room |
+| le lundi | on Mondays |
+
+**The same word as in Q5, with a different ending.** *Un arrêt* → *le dernier arrêt*. *Une jupe* → *la dernière jupe*. Once both speakers know they’re talking about skirts, the customer can drop *jupe* and say *la dernière*. In English we add “one”; in French the adjective can stand on its own with the article.
+
+**Try swapping the item.** *Un pantalon* → *celui-ci* → *le dernier*. *Une jupe* → *celle-ci* → *la dernière*. *Des bottes* → *celles-ci* → *les dernières*. In speech, *celle-ci* and *celles-ci* sound the same. Listen for *la* versus *les* in the reply to hear the difference in number.
+
+**A useful line in a shop.** *J’aime bien celle-ci. Est-ce que je peux l’essayer ?* — I like this one. Can I try it on? Compare *J’essaie de trouver ma taille* — I’m trying to find my size. *Essayer* followed by clothing means “try on”; *essayer de* followed by a verb means “try to.”
+
+### Listening strategies
+
+**Listening trick · Remember the item with its article.** Keep *une jupe* in your head, not just “clothes.” When you hear *la dernière*, try filling in the missing noun. *La dernière jupe* fits, and *essayer* is exactly what the customer might ask to do next. That gives you **C. J’aimerais essayer la dernière.**
+
+**Hear it → recognize it:** *Je cherche une jupe longue* → *comme celle-ci* → *j’aimerais essayer la dernière*. The customer names the item once. The two shorter expressions keep the conversation about skirts without repeating *jupe*.
+
+**Same opening, different scene.** Q7 also started with *Je peux vous aider ?* There it was *un poste de vendeuse*, a sales job. Here it’s *une jupe longue*, something to buy. Wait for what the visitor wants before predicting the reply.
+
+## Test 40 · Q3 — Le chemin de la gare
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Consigne :** Écoutez les quatre propositions, choisissez la bonne réponse.
+
+**Question 3.** Excusez-moi, monsieur, je cherche la gare, s'il vous plaît.
+
+**Propositions à l’oral :**
+
+A. C'est droit devant vous.
+
+B. Elle ferme à 18h.
+
+C. Le train va bientôt partir.
+
+D. Voici vos billets, madame.
+
+*Consigne à l’écran : « Écoutez les 4 propositions, choisissez celle qui correspond à l'image ». L’illustration n’est pas visible dans la capture. La réponse A est indiquée en vert.*
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Instructions:** Listen to the four options and choose the correct answer.
+
+**Question 3.** Excuse me, sir. Could you help me find the train station, please?
+
+**Spoken replies:**
+
+A. It’s straight ahead.
+
+B. It closes at 6 p.m.
+
+C. The train is about to leave.
+
+D. Here are your tickets, ma’am.
+
+*On-screen instruction: “Listen to the four options and choose the one that matches the picture.” The picture isn’t visible in the screenshot. A is highlighted in green.*
+
+</details>
+
+<details markdown="1">
+<summary>Q3 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | C'est droit devant vous. | It’s straight ahead. |
+| B | Elle ferme à 18h. | It closes at 6 p.m. |
+| C | Le train va bientôt partir. | The train is about to leave. |
+| D | Voici vos billets, madame. | Here are your tickets, ma’am. |
+
+**Answer: A**
+
+**A.** *Je cherche la gare* is a polite way to ask where the station is. *Droit devant vous* gives the traveller a direction: straight ahead.
+
+**B.** *Elle* can refer to *la gare*, so the sentence sounds relevant. But *à 18h* answers *À quelle heure ferme la gare ?* — “What time does the station close?”
+
+**C.** *Le train va bientôt partir* tells the traveller to expect a departure soon. It might make her hurry, but she still wouldn’t know which way to go.
+
+**D.** *Voici vos billets* is what someone might say while handing over tickets. The traveller is trying to find the station, not asking for tickets.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| Excusez-moi, monsieur. | Excuse me, sir. |
+| je cherche la gare | I’m looking for the train station |
+| Où se trouve la gare ? | Where’s the station? |
+| droit devant vous | straight ahead of you |
+| allez tout droit | go straight ahead |
+| tournez à droite / à gauche | turn right / left |
+| elle ferme à 18h | it closes at 6 p.m. |
+| bientôt | soon |
+| le train va bientôt partir | the train is about to leave |
+| voici vos billets | here are your tickets |
+
+**One sound changes the direction.** *Allez tout droit, puis tournez à droite.* — Go straight, then turn right. In *droit*, the final *t* is silent. In *droite*, you hear it. If you hear *droit devant vous*, keep looking ahead.
+
+**Two ways to hear *je cherche*.** In Q4, *Je cherche une jupe longue* invites a shop assistant to show the customer an item. Here, *Je cherche la gare* invites someone to point the way. The words after *je cherche* tell you what kind of help would be useful.
+
+**A phrase you can use when you’re lost.** *Excusez-moi, pour aller à la gare, s’il vous plaît ?* — Excuse me, how do I get to the station? *Continuez tout droit. La gare est sur votre gauche.* — Keep going straight. The station is on your left.
+
+### Listening strategies
+
+**Listening trick · Hear the question that isn’t spoken.** The traveller never says *où*. Turn *Je cherche la gare* into *Où est la gare ?* in your head. Now the reply needs to give a location or directions. That’s **A. C’est droit devant vous.**
+
+**Hear it → recognize it:** *droit devant vous* → *tout droit* → *continuez dans cette direction*. If you miss *droit*, *devant vous* still tells you where to look.
+
+**Give each option a job.** A gives a direction, B a closing time, C a departure warning and D tickets. Just as in Q5, the reply that helps the traveller get there beats one that merely mentions the same topic.
+
+## Test 40 · Q2 — À quelle heure finit le cours de français ?
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Consigne :** Écoutez les 4 propositions, choisissez la bonne réponse.
+
+**Question 2.** À quelle heure finit le cours de français ?
+
+**Propositions à l’oral :**
+
+A. À midi et demi.
+
+B. Avec le professeur.
+
+C. C'est le jeudi.
+
+D. Dans la salle B10.
+
+*Consigne à l’écran : « Écoutez les 4 propositions, choisissez celle qui correspond à l'image ». L’illustration n’est pas visible dans la capture. La réponse A est indiquée en vert.*
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Instructions:** Listen to the four options and choose the correct answer.
+
+**Question 2.** What time does French class end?
+
+**Spoken replies:**
+
+A. At 12:30 p.m.
+
+B. With the teacher.
+
+C. It’s on Thursdays.
+
+D. In room B10.
+
+*On-screen instruction: “Listen to the four options and choose the one that matches the picture.” The picture isn’t visible in the screenshot. A is highlighted in green.*
+
+</details>
+
+<details markdown="1">
+<summary>Q2 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | À midi et demi. | At 12:30 p.m. |
+| B | Avec le professeur. | With the teacher. |
+| C | C'est le jeudi. | It’s on Thursdays. |
+| D | Dans la salle B10. | In room B10. |
+
+**Answer: A**
+
+**A.** *À quelle heure* asks for a clock time. *Midi* is noon and *et demi* adds half an hour. The full reply is *Le cours de français finit à midi et demi.*
+
+**B.** *Avec le professeur* answers *Avec qui ?* — “With whom?” It gives a person, not an end time.
+
+**C.** *Le jeudi* tells you which day the class takes place. It would answer *Quel jour a lieu le cours ?* You could know the class meets every Thursday and still have no idea when it ends.
+
+**D.** You hear *dix* in *B10*, but *dans la salle* tells you that number belongs to a room. Compare *à dix heures* — “at ten o’clock.”
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| à quelle heure ? | at what time? |
+| le cours de français | French class |
+| commencer / finir | start / end |
+| se terminer | come to an end; finish |
+| à midi / à minuit | at noon / at midnight |
+| à midi et demi | at 12:30 p.m. |
+| à une heure et demie | at half past one |
+| avec qui ? | with whom? |
+| quel jour ? | what day? |
+| le jeudi | on Thursdays |
+| dans quelle salle ? | in which room? |
+
+**One class, three different questions.** *Le cours commence à onze heures et finit à midi et demi.* — Class starts at eleven and ends at half past twelve. *À quelle heure commence le cours ?* — At 11. *À quelle heure finit le cours ?* — At 12:30. *Combien de temps dure le cours ?* — An hour and a half. Listen for the verb as well as the question words.
+
+**Half past or half an hour?** *À midi et demi* tells you what the clock will show: 12:30 p.m. In Q6, *dans une demi-heure* told you how long until the guest arrived: thirty minutes from now. They only mean the same arrival time if it’s noon right now.
+
+**Three ways to ask the same thing.** *À quelle heure finit le cours ?* — *Le cours finit à quelle heure ?* — *Ça se termine à quelle heure ?* In everyday speech, the clue *à quelle heure* can come at the end.
+
+### Listening strategies
+
+**Listening trick · Predict the answer before A starts.** As soon as you hear *à quelle heure*, picture a clock. The options give you a time, a person, a day and a room. Only **A. À midi et demi.** tells you where the hands of the clock would be.
+
+**Hear it → recognize it:** *midi et demi* → *douze heures trente*. Don’t wait for *heures* or a number. *Midi* and *minuit* can give you a perfectly precise time without either.
+
+**Watch the unit.** A day belongs on a calendar, a room number on a door and a time on a clock. In Q3, *Elle ferme à 18h* gave a time when you needed directions. Here a clock time is exactly what you need.
+
+## Test 40 · Q1 — Bon anniversaire, maman !
+
+![Une petite fille et une femme assise sur un canapé tiennent un paquet entouré d’un ruban.](../../../static/study/images/test-40-q1.png)
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Question 1.** Regardez l'image 1.
+
+**Propositions à l’oral :**
+
+A. Donne-moi ça, maman.
+
+B. Attention, c'est très chaud.
+
+C. Bon anniversaire, maman.
+
+D. Non, je n'ai pas envie.
+
+*Consigne à l’écran : « Écoutez les 4 propositions, choisissez celle qui correspond à l'image ».*
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Question 1.** Look at picture 1.
+
+**Spoken replies:**
+
+A. Give me that, Mum.
+
+B. Careful, it’s very hot.
+
+C. Happy birthday, Mum.
+
+D. No, I don’t feel like it.
+
+*On-screen instruction: “Listen to the four options and choose the one that matches the picture.”*
+
+</details>
+
+<details markdown="1">
+<summary>Q1 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Donne-moi ça, maman. | Give me that, Mum. |
+| B | Attention, c'est très chaud. | Careful, it’s very hot. |
+| C | Bon anniversaire, maman. | Happy birthday, Mum. |
+| D | Non, je n'ai pas envie. | No, I don’t feel like it. |
+
+**Answer: C**
+
+**A.** *Maman* fits, but listen to *moi*. The child would be asking Mum to give her something. In the picture, she appears to be offering Mum the wrapped box.
+
+**B.** *Attention, c’est très chaud* is a warning. There is a cup on the table, but the two people are holding a present, not passing a hot drink.
+
+**C.** The little girl seems to be handing the seated woman a gift tied with a ribbon. *Bon anniversaire, maman* is what she might say as she gives it to her. The ribbon tells you it’s a present; the words tell you the occasion.
+
+**D.** *Je n’ai pas envie* is a refusal. You’d expect it after a suggestion like *Tu veux sortir ?* — “Do you want to go out?” Nothing about the exchange suggests the girl is refusing.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| un cadeau | a present |
+| offrir un cadeau à quelqu’un | to give someone a present |
+| tendre un paquet à quelqu’un | to hold out a package to someone |
+| recevoir un cadeau | to receive a present |
+| donne-moi ça | give me that |
+| tiens, c’est pour toi | here, this is for you |
+| bon anniversaire ! / joyeux anniversaire ! | happy birthday! |
+| attention, c’est chaud ! | careful, it’s hot! |
+| avoir envie de faire quelque chose | to feel like doing something |
+
+**Same two people, opposite directions.** Imagine the little girl speaking. *Maman, donne-moi ça.* — “Mum, give me that.” The object comes **to the girl**. *Tiens, maman, c’est pour toi.* — “Here, Mum, this is for you.” The object goes **to Mum**. That little *moi* is enough to change the scene.
+
+**A sound worth catching.** In *bon anniversaire*, the *n* links into the next word. If it sounds like *bon-nanniversaire*, you’re hearing two words joined together. In Q5, the same kind of link helped you hear *dernier arrêt*.
+
+### Listening strategies
+
+**Listening trick · Give the picture a verb.** Before the options start, try *La petite fille offre un cadeau.* — “The little girl is giving a present.” Now listen for what she might say while doing it. You don’t need to hear the word *cadeau*.
+
+**Hear it → recognize it:** *Bon anniversaire, maman* → *Elle souhaite un bon anniversaire à sa mère.* — She’s wishing her mother a happy birthday.
+
+**When two options share a word, set it aside.** A and C both end in *maman*. Replay just the beginnings in your head: *Donne-moi ça* or *Bon anniversaire*? Which would you say as you handed someone a present?

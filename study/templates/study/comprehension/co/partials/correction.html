@@ -53,7 +53,9 @@
         {{ question.passage_en|markdown }}
         <p><strong>Question {{ question.number }}.</strong> {{ question.prompt_en }}</p>
         {{ question.listening.notes_en|markdown }}
-        {% for choice in choices %}<p><strong>{{ choice.letter }}.</strong> {{ choice.text_en }}</p>{% endfor %}
+        {% if not question.listening.spoken_choices %}
+          {% for choice in choices %}<p><strong>{{ choice.letter }}.</strong> {{ choice.text_en }}</p>{% endfor %}
+        {% endif %}
       </div>
     </details>
     <details>

@@ -30,18 +30,18 @@
         </div>
         {% include "study/comprehension/partials/comprehension_question_study_form.html" with csrf_token=csrf_token marker=study_marker next_url=request.get_full_path variant="quiz" only %}
       </header>
-      {% include "study/audio/partials/timed_player.html" with device=question request=request only %}
+      {% include "study/comprehension/co/partials/recording.html" %}
       {% if answer %}
         {% include "study/comprehension/co/partials/correction.html" with show_steps=True %}
       {% else %}
         <div class="co-pending">
           <form method="post" class="co-answer">
             {% csrf_token %}
-            <div class="co-choices" role="group" aria-label="Choisir une réponse pour la valider">
+            <div class="co-choices{% if question.listening.spoken_choices %} co-spoken{% endif %}" role="group" aria-label="Choisir une réponse pour la valider">
               {% for choice in choices %}
                 <button class="co-choice" type="submit" name="choice" value="{{ choice.id }}">
                   <span class="co-letter">{{ choice.letter }}</span>
-                  <span>{{ choice.text_fr }}</span>
+                  {% if not question.listening.spoken_choices %}<span>{{ choice.text_fr }}</span>{% endif %}
                 </button>
               {% endfor %}
             </div>
@@ -61,5 +61,5 @@
 {% endblock %}
 {% block scripts %}
   {{ block.super }}
-  {% if not answer %}<script src="{% static 'study/js/comprehension/listening.js' %}?v=1"></script>{% endif %}
+  <script src="{% static 'study/js/comprehension/listening.js' %}?v=2"></script>
 {% endblock %}

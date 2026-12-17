@@ -105,8 +105,8 @@
       "mode": "orale",
       "number": 1,
       "title": "Test 1",
-      "description": "Q39 à Q23",
-      "expected_question_count": 17,
+      "description": "Q39 à Q1",
+      "expected_question_count": 39,
       "order": 1,
       "source": "test_01.md",
       "is_published": true

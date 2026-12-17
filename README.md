@@ -509,8 +509,8 @@ The input label and signal indicator stay on the device.
 ## Compréhension orale
 
 `study/content/comprehension/co/test_01.md` is the listening notebook for
-Heureux Test 1 (source Série 40). Its 17 reviewed questions run from Q39 to
-Q23. Keep the original numbers, quick-review rows, numbered prompts, four
+Heureux Test 1 (source Série 40). Its 39 reviewed questions run from Q39 to
+Q1. Keep the original numbers, quick-review rows, numbered prompts, four
 bilingual options, answer keys and choice explanations together when adding
 questions. Update the published count and range in `comprehension/tests.json`.
 The numbered navigator sits above the quiz. In the shared EE2/EO3 inline player,
@@ -518,6 +518,13 @@ the gold play button reads the French dialogue followed by the question once.
 The blue button replaces playback with just the question. Both use device speech
 with the same speed, pause, restart and stop controls, without a recording timeline
 or a floating player. Speaker labels and editorial notes are for review only.
+
+For Q9–Q1, the gold button also reads A–D in order. Keep the spoken replies
+after each numbered prompt in sync with the bilingual choices table. Only the
+letters appear on the buttons until correction. Q1 uses the supplied illustration
+in `study/static/study/images/` instead of a dialogue. Q4–Q2 use the spoken
+context alone because their source screenshots did not include the pictures.
+Existing attempts keep their original questions; start a new attempt for all 39.
 
 Apply migration `0090_listening_notebook` before running `import_content`.
 The old oral seeds are removed unless needed for personal progress, in which

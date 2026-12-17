@@ -5,7 +5,11 @@
   <div class="eo3-audio__row">
     {% if previous_url %}<a class="eo3-audio__nav" href="{{ previous_url }}" data-eo3-nav aria-label="Sujet précédent et lecture" title="Sujet précédent"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></a>{% endif %}
     {% if device %}
-      {% include "study/audio/partials/player_toggle.html" with target="dialogue" label="le dialogue puis la question en français" only %}
+      {% if device.listening.spoken_choices %}
+        {% include "study/audio/partials/player_toggle.html" with target="dialogue" label="la question et les quatre propositions en français" only %}
+      {% else %}
+        {% include "study/audio/partials/player_toggle.html" with target="dialogue" label="le dialogue puis la question en français" only %}
+      {% endif %}
       {% include "study/audio/partials/player_toggle.html" with target="question" label="la question seule en français" only %}
     {% else %}
       {% include "study/audio/partials/player_toggle.html" with audio=audio player_id=player_id only %}
@@ -33,8 +37,15 @@
   {% if device %}
     <p class="sr-only" role="status" data-eo3-audio-status>Voix de l’appareil.</p>
     {% load study_speech %}
-    <span hidden data-co-audio-text="dialogue" {% speech_attrs device.passage_fr private=False %}>{{ device.passage_fr }}</span>
+    {% if device.passage_fr %}<span hidden data-co-audio-text="dialogue" {% speech_attrs device.passage_fr private=False %}>{{ device.passage_fr }}</span>{% endif %}
     <span hidden data-co-audio-text="question" {% speech_attrs device.prompt_fr private=False %}>{{ device.prompt_fr }}</span>
+    {% if device.listening.spoken_choices %}
+      {% for choice in choices %}
+        {% with reply=choice.letter|add:". "|add:choice.text_fr %}
+          <span hidden data-co-audio-text="choice" {% speech_attrs reply private=False %}>{{ reply }}</span>
+        {% endwith %}
+      {% endfor %}
+    {% endif %}
   {% elif audio.ready %}
     <span class="sr-only">Voix française de synthèse · ElevenLabs</span>
     <p class="sr-only" role="status" data-eo3-audio-status>Lecture à 0,85× par défaut.</p>

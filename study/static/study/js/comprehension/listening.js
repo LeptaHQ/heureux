@@ -1,6 +1,13 @@
 (() => {
   "use strict";
 
+  function showCurrentQuestion() {
+    const map = document.querySelector(".co-map");
+    const current = map?.querySelector("[aria-current]");
+    if (current) map.scrollTop = current.offsetTop - (map.clientHeight - current.offsetHeight) / 2;
+  }
+
+  showCurrentQuestion();
   const form = document.querySelector(".co-answer");
   if (!form || !window.fetch) return;
 
@@ -36,6 +43,7 @@
       document.title = page.title;
       document.querySelector(".co-sheet h1").replaceWith(heading);
       if (progress) progress.replaceWith(updated);
+      showCurrentQuestion();
       form.closest(".co-pending").replaceWith(feedback);
       heading.focus({preventScroll: true});
       if (heading.getBoundingClientRect().top < 0) heading.scrollIntoView();

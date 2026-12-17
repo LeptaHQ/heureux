@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% load static %}
 {% block page_styles %}
-  {% if test.mode == 'orale' %}<link rel="stylesheet" href="{% static 'study/css/listening.css' %}?v=3">{% endif %}
+  {% if test.mode == 'orale' %}<link rel="stylesheet" href="{% static 'study/css/listening.css' %}?v=4">{% endif %}
 {% endblock %}
 {% block title %}Résultats · {{ test.title }} · {{ test.mode_title }} · Heureux{% endblock %}
 
@@ -120,7 +120,7 @@
             {% include "study/comprehension/partials/comprehension_question_study_form.html" with csrf_token=csrf_token marker=item.study_marker next_url=request.get_full_path variant="review" show_text=True only %}
           </div>
           {% if test.mode == "orale" %}
-            {% include "study/audio/partials/timed_player.html" with device=item.question request=request only %}
+            {% include "study/comprehension/co/partials/recording.html" with question=item.question choices=item.choices request=request only %}
             {% include "study/comprehension/co/partials/correction.html" with question=item.question answer=item.answer selected_letter=item.selected_letter choices=item.choices correct_choice=item.correct_choice %}
           {% else %}
           <div class="ce-review-item__passage">{{ item.question.passage_fr }}</div>

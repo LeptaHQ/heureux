@@ -90,6 +90,12 @@
 .co:has(.co-session) { max-width: 48rem; }
 .co-sheet .co-heading { flex-wrap: nowrap; margin-top: 0; }
 .co-sheet h1 { font-size: clamp(1.55rem, 4vw, 2.15rem); line-height: 1.16; }
+.co-picture {
+  display: block;
+  max-width: 100%;
+  max-height: 36vh;
+  margin: 0 auto .75rem;
+}
 .co-sheet .question-study__icon svg { width: 1.2rem; height: 1.2rem; }
 .co .eo3-audio { container-type: inline-size; }
 .co .eo3-audio__row { gap: .25rem; padding: .25rem; }
@@ -114,6 +120,8 @@
 .co-answer, .co-feedback { margin-top: 1rem; }
 .co-answer[aria-busy] button { cursor: progress; opacity: .65; }
 .co-choices { display: grid; gap: .55rem; }
+.co-spoken { grid-template-columns: repeat(4, 1fr); }
+.co-spoken .co-choice { grid-template-columns: 1fr; justify-items: center; padding: .6rem; }
 .co-choice {
   --radius-action: var(--radius-lg);
   display: grid;
@@ -160,15 +168,18 @@ button.co-choice:is(:hover, :focus-visible) .co-letter {
 .co-position progress { flex: 1; min-width: 0; margin: 0; }
 .co-position span { font-variant-numeric: tabular-nums; }
 .co-map {
+  position: relative;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: .25rem;
   margin-top: .5rem;
+  max-height: 5.25rem;
+  overflow-y: auto;
 }
 .co-map a {
   position: relative;
-  width: min(2.6rem, (100% - 4rem) / 17);
+  width: min(2.25rem, (100% - 4.75rem) / 20);
   aspect-ratio: 1;
   font-variant-numeric: tabular-nums;
   border: 1px solid var(--border);
@@ -255,7 +266,7 @@ button.co-choice:is(:hover, :focus-visible) .co-letter {
   .co-step .btn, .co-reveal .btn { min-height: 44px; }
 }
 @container (max-width: 39rem) {
-  .co-map a { width: min(2.5rem, (100% - 2rem) / 9); }
+  .co-map a { width: min(2.5rem, (100% - 1.5rem) / 7); }
 }
 @container (max-width: 25rem) {
   .co .eo3-audio__row { gap: .125rem; padding-inline: .125rem; }

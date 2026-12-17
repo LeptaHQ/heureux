@@ -1,0 +1,5 @@
+{% load static %}
+{% if question.listening.image %}
+  <img class="co-picture" src="{% static question.listening.image %}" alt="{{ question.listening.image_alt }}">
+{% endif %}
+{% include "study/audio/partials/timed_player.html" with device=question choices=choices request=request only %}

@@ -3766,10 +3766,10 @@ def _ce_plain_text(value: str) -> str:
     return re.sub(r"\s+", " ", value).strip()
 
 
-def _listening_passage(text: str, number: int) -> Tuple[str, str, str]:
+def _listening_passage(text: str, number: int, *, illustrated: bool) -> Tuple[str, str, str]:
     passage, marker, rest = text.partition(f"**Question {number}.** ")
     prompt, _, notes = rest.partition("\n")
-    if not marker or not passage.strip() or not prompt.strip():
+    if not marker or (not illustrated and not passage.strip()) or not prompt.strip():
         raise ValueError(f"Q{number} needs a passage and numbered prompt")
     return passage.strip(), prompt.strip(), notes.strip()
 
@@ -3795,17 +3795,24 @@ def _parse_listening_notebook(path: Path, slug: str) -> Tuple[ComprehensionQuest
         if len(parts) != 3 or not vocabulary.strip() or not strategies.strip():
             raise ValueError(f"{path.name} Q{number} has incomplete listening material")
         french, english, options = parts
-        passage, prompt_fr, notes_fr = _listening_passage(french, number)
-        passage_en, prompt_en, notes_en = _listening_passage(english, number)
+        media = {}
+        image = re.search(r"(?m)^!\[([^\]\n]+)\]\(([^)\n]+)\)$", disclosures)
+        if image:
+            if not (path.parent / image[2]).is_file():
+                raise ValueError(f"{path.name} Q{number} is missing its illustration")
+            media["image"] = f"study/images/{Path(image[2]).name}"
+            media["image_alt"] = image[1]
+        passage, prompt_fr, notes_fr = _listening_passage(french, number, illustrated=bool(image))
+        passage_en, prompt_en, notes_en = _listening_passage(english, number, illustrated=bool(image))
 
-        # Only speech before the numbered prompt belongs in the recording.
+        # Only speech before the numbered prompt belongs in the dialogue.
         # An unnumbered « Question : » (Q23) is a speaker, not the exam prompt.
         prefix, *segments = re.split(r"(?m)^\*\*([^*\n]+) :\*\* ", passage)
         turns = [
             {"speaker": speaker, "text": speech.strip()}
             for speaker, speech in zip(segments[::2], segments[1::2])
         ]
-        if prefix or not turns or any(not turn["text"] or "*" in turn["text"] for turn in turns):
+        if prefix or any(not turn["text"] or "*" in turn["text"] for turn in turns):
             raise ValueError(f"{path.name} Q{number} has an invalid French speaker turn")
 
         rows = re.findall(r"(?m)^\| ([A-D]) \| ([^|\n]+) \| ([^|\n]+) \|$", options)
@@ -3817,6 +3824,12 @@ def _parse_listening_notebook(path: Path, slug: str) -> Tuple[ComprehensionQuest
             or len(answers) != 1
         ):
             raise ValueError(f"{path.name} Q{number} needs A–D, four explanations and one answer")
+        if notes_fr.startswith("**Propositions à l’oral") or notes_en.startswith("**Spoken replies"):
+            for column, notes in enumerate((notes_fr, notes_en), start=1):
+                replies = [f"{row[0]}. {row[column]}" for row in rows]
+                if notes.split("\n\n")[1:5] != replies:
+                    raise ValueError(f"{path.name} Q{number} spoken replies do not match A–D")
+            media["spoken_choices"] = True
         rationales = dict(explanations)
         words, tip = clues[number]
         questions.append(
@@ -3839,6 +3852,7 @@ def _parse_listening_notebook(path: Path, slug: str) -> Tuple[ComprehensionQuest
                     for letter, fr, en in rows
                 ),
                 listening={
+                    **media,
                     "title": f"Q{number} — {title}",
                     "turns": turns,
                     "notes_fr": notes_fr,

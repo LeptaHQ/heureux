@@ -1197,6 +1197,7 @@ class ComprehensionTest(models.Model):
         constraints = [
             models.UniqueConstraint(
                 fields=["mode", "number"],
+                condition=Q(mode="ecrite") | Q(is_active=True),
                 name="unique_comprehension_mode_test_number",
             ),
         ]
@@ -1252,6 +1253,7 @@ class ComprehensionQuestion(models.Model):
     prompt_fr = models.TextField()
     prompt_en = models.TextField(blank=True)
     correct_explanation = models.TextField(blank=True)
+    listening = models.JSONField(default=dict, blank=True)
     is_active = models.BooleanField(default=True, db_index=True)
 
     class Meta:
@@ -1376,6 +1378,8 @@ class ComprehensionAnswer(models.Model):
         ComprehensionChoice,
         on_delete=models.PROTECT,
         related_name="submitted_answers",
+        null=True,
+        blank=True,
     )
     is_correct = models.BooleanField()
     question_snapshot = models.JSONField(default=dict, blank=True)
@@ -1388,6 +1392,10 @@ class ComprehensionAnswer(models.Model):
                 fields=["attempt", "question"],
                 name="unique_comprehension_attempt_answer",
             ),
+            models.CheckConstraint(
+                condition=Q(selected_choice__isnull=False) | Q(is_correct=False),
+                name="comprehension_reveal_no_credit",
+            ),
         ]
 
     def clean(self):
@@ -1398,9 +1406,16 @@ class ComprehensionAnswer(models.Model):
         if self.question_id and self.selected_choice_id:
             if self.selected_choice.question_id != self.question_id:
                 raise ValidationError("The choice does not belong to this question.")
+        if self.attempt_id and not self.selected_choice_id:
+            if self.attempt.test.mode != ComprehensionMode.ORALE:
+                raise ValidationError("A written answer requires a choice.")
+
+    @property
+    def selected_letter(self) -> str:
+        return self.selected_choice.letter if self.selected_choice_id else ""
 
     def __str__(self) -> str:
-        return f"{self.attempt} · Q{self.question.number}: {self.selected_choice.letter}"
+        return f"{self.attempt} · Q{self.question.number}: {self.selected_letter or 'Réponse consultée'}"
 
 
 class ComprehensionQuestionStudy(models.Model):

@@ -60,8 +60,12 @@
               <article class="qrow ce-study-library__row{% if item.is_available %} comprehension-progress-row{% endif %} is-to-study" data-question-study-row="{{ item.question.pk }}">
                 <span class="qrow__num">{{ item.question.number }}</span>
                 <span class="qrow__text">
-                  <strong>{{ item.question.prompt_fr }}</strong>
-                  <small>{{ item.question.passage_fr|truncatechars:140 }}</small>
+                  {% if mode == 'orale' %}
+                    <strong>Question {{ item.question.number }}</strong>
+                  {% else %}
+                    <strong>{{ item.question.prompt_fr }}</strong>
+                    <small>{{ item.question.passage_fr|truncatechars:140 }}</small>
+                  {% endif %}
                   <span class="ce-study-library__meta">
                     <span class="question-study-badge">À étudier</span>
                     <span>Marquée le {{ item.created_at|date:"j M Y" }}</span>
@@ -76,7 +80,7 @@
                 </span>
                 {% if item.is_available %}
                   <a class="comprehension-row-hit-area" href="{{ item.study_url }}">
-                    <span class="sr-only">Étudier la question {{ item.question.number }} : {{ item.question.prompt_fr }}</span>
+                    <span class="sr-only">Étudier la question {{ item.question.number }}{% if mode != 'orale' %} : {{ item.question.prompt_fr }}{% endif %}</span>
                   </a>
                 {% endif %}
               </article>

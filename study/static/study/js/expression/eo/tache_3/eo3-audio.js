@@ -8,7 +8,60 @@
   function announce(player, text, visible) {
     var status = player.querySelector("[data-eo3-audio-status]");
     status.textContent = text;
-    if (player.hasAttribute("data-timed-response")) status.classList.toggle("sr-only", !visible);
+    if (player.matches("[data-timed-response], [data-co-audio-reader]")) status.classList.toggle("sr-only", !visible);
+  }
+
+  var narrator = window.HeureuxNarrator;
+  var devicePlayback = null;
+
+  document.querySelectorAll("[data-co-audio-reader]").forEach(function (player) {
+    if (!narrator || !narrator.supported) {
+      player.querySelector(".eo3-audio__row").classList.add("hidden");
+      announce(player, "Audio français indisponible dans ce navigateur.", true);
+      return;
+    }
+    player.querySelectorAll("[data-eo3-toggle]").forEach(function (button) {
+      button.disabled = false;
+    });
+    player.querySelector("[data-eo3-restart]").disabled = true;
+  });
+
+  function toggleDevice(player, button) {
+    if (devicePlayback && devicePlayback.button === button) {
+      var handle = devicePlayback.handle;
+      if (handle.state() === "playing") handle.pause();
+      else handle.resume();
+      return;
+    }
+    var nodes = [player.querySelector('[data-co-audio-text="question"]')];
+    if (button.dataset.coAudioTarget === "dialogue") {
+      nodes.unshift(player.querySelector('[data-co-audio-text="dialogue"]'));
+    }
+    var state;
+    function sync(value) {
+      state = value;
+      var playing = value === "playing";
+      button.setAttribute("aria-pressed", String(playing));
+      var action = playing ? "Mettre en pause" : (value === "paused" ? "Reprendre" : "Écouter");
+      button.title = action + " " + button.dataset.coAudioLabel;
+      button.setAttribute("aria-label", button.title);
+      player.querySelector("[data-co-audio-stop]").disabled = !playing && value !== "paused";
+      player.querySelector("[data-eo3-restart]").disabled = value === "stopped" || value === "error";
+    }
+    // Browser speech has no duration or seek position. Only the active track owns the transport.
+    devicePlayback = {
+      button: button,
+      handle: narrator.start({
+        source: "comprehension-audio", inline: true, text: nodes.map(narrator.nodeText), nodes: nodes,
+        onstate: sync,
+        onstatus: function (text) { announce(player, text, state === "error"); },
+        onstop: function () {
+          devicePlayback = null;
+          sync("stopped");
+          announce(player, "Lecture arrêtée.");
+        }
+      })
+    };
   }
 
   function syncToggles(audio) {
@@ -414,12 +467,13 @@
       var speed = series.querySelector("[data-eo3-series-speed]");
       speed.value = String(rate);
       speed.dispatchEvent(new Event("change", { bubbles: true }));
+    } else if (option.closest("[data-narrator], [data-co-audio-reader]")) {
+      if (!narrator || !narrator.supported) return;
+      narrator.setRate(rate);
     } else if (player) {
       var audio = player.querySelector(selector);
       audio.defaultPlaybackRate = rate;
       audio.playbackRate = rate;
-    } else if (option.closest("[data-narrator]") && window.HeureuxNarrator) {
-      window.HeureuxNarrator.setRate(rate);
     } else return;
     list.querySelectorAll("[data-eo3-speed]").forEach(function (item) {
       item.setAttribute("aria-checked", String(item === option));
@@ -429,7 +483,9 @@
     list.hidden = true;
     trigger.setAttribute("aria-expanded", "false");
     trigger.focus();
-    if (player) announce(player, "Vitesse de lecture : " + option.textContent + ".");
+    if (player && !player.hasAttribute("data-co-audio-reader")) {
+      announce(player, "Vitesse de lecture : " + option.textContent + ".");
+    }
   });
 
   document.addEventListener("click", function (event) {
@@ -437,6 +493,10 @@
     if (toggle && !toggle.disabled) {
       var player = toggle.closest("[data-eo3-player]") ||
         (toggle.dataset.eo3Toggle && document.getElementById(toggle.dataset.eo3Toggle));
+      if (toggle.hasAttribute("data-co-audio-target")) {
+        toggleDevice(player, toggle);
+        return;
+      }
       var narration = player && player.querySelector(selector);
       if (!narration) {
         var preparation = player && player.querySelector("[data-eo3-prepare]");
@@ -496,9 +556,16 @@
       } catch (error) { /* Navigation still works without autoplay. */ }
       return;
     }
-    var button = event.target.closest("[data-eo3-restart]");
+    var button = event.target.closest("[data-eo3-restart], [data-co-audio-stop]");
     if (!button) return;
-    var audio = button.closest("[data-eo3-player]").querySelector(selector);
+    var owner = button.closest("[data-eo3-player]");
+    if (owner.hasAttribute("data-co-audio-reader")) {
+      if (!devicePlayback || !owner.contains(devicePlayback.button)) return;
+      if (button.hasAttribute("data-co-audio-stop")) devicePlayback.handle.stop();
+      else devicePlayback.handle.restart();
+      return;
+    }
+    var audio = owner.querySelector(selector);
     if (audio.seeking) {
       // Interrupting an in-flight seek can stall Chromium.
       audio.addEventListener("seeked", rewindAfterSeek);

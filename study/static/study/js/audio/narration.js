@@ -183,10 +183,13 @@
     if (rates.indexOf(value) === -1) return;
     rate = value;
     var label = String(value).replace(".", ",") + "×";
-    speed.textContent = label;
-    speed.setAttribute("aria-label", "Vitesse de lecture : " + label);
-    speedMenu.querySelectorAll("[data-eo3-speed]").forEach(function (option) {
-      option.setAttribute("aria-checked", String(Number(option.dataset.eo3Speed) === value));
+    document.querySelectorAll("[data-narrator], [data-co-audio-reader]").forEach(function (reader) {
+      var trigger = reader.querySelector("[data-eo3-speed-toggle]");
+      trigger.textContent = label;
+      trigger.setAttribute("aria-label", "Vitesse de lecture : " + label);
+      reader.querySelectorAll("[data-eo3-speed]").forEach(function (option) {
+        option.setAttribute("aria-checked", String(Number(option.dataset.eo3Speed) === value));
+      });
     });
     document.dispatchEvent(new CustomEvent("heureux:narration-rate", { detail: { rate: value } }));
     if (current && current.state === "playing") {
@@ -216,7 +219,7 @@
   }
 
   function start(options) {
-    stop();
+    stop(options.inline);
     document.dispatchEvent(new CustomEvent("heureux:speech-start", {
       detail: { source: options.source }
     }));
@@ -225,12 +228,13 @@
       private: !(options.nodes || []).length || options.nodes.some(function (node) {
         return node.dataset.speechPrivate !== "false";
       }),
-      parts: speech.chunks(options.text), state: "ready",
+      parts: Array.isArray(options.text) ? options.text.flatMap(speech.chunks) : speech.chunks(options.text),
+      state: "ready",
       index: 0, utteranceId: 0, voice: null, waitingForVoice: false, voiceTimer: null
     };
     var item = current;
-    panel.hidden = false;
-    if (viewport) fitViewport();
+    panel.hidden = Boolean(options.inline);
+    if (viewport && !panel.hidden) fitViewport();
     privacy.hidden = !item.private;
     setRate(options.rate || rate);
     if (!item.parts.length) failed("Aucun texte français à lire.");
@@ -239,6 +243,7 @@
       stop: function () { if (current === item) stop(true); },
       pause: function () { if (current === item) pause(); },
       resume: function () { if (current === item) resume(); },
+      restart: function () { if (current === item) device(); },
       state: function () { return current === item ? item.state : "stopped"; }
     };
   }

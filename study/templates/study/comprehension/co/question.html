@@ -1,0 +1,65 @@
+{% extends "study/comprehension/co/base.html" %}
+{% load static %}
+{% block title %}{% if answer and question.listening.title %}{{ question.listening.title }}{% else %}Question {{ question.number }}{% endif %} · {{ test.title }} · Compréhension orale · Heureux{% endblock %}
+{% block listening %}
+  <div class="co-session">
+    {% if attempt %}
+      <nav class="co-position" aria-label="Accès direct aux questions">
+        <div>
+          <strong>Questions</strong>
+          <progress value="{{ answered_count }}" max="{{ total_questions }}" aria-label="Questions terminées"></progress>
+          <span>{{ answered_count }} / {{ total_questions }}</span>
+          <a class="co-exit" href="{% url test.detail_route test.slug %}">Retour au test</a>
+        </div>
+        <div class="co-map">
+          {% for item in navigator %}
+            <a href="{% url test.question_route test.slug attempt.pk item.number %}{% if attempt.status == 'completed' %}?correction=1{% endif %}"
+               class="{% if item.is_answered %}is-answered{% endif %}{% if item.is_to_study %} is-to-study{% endif %}"
+               data-question-study-map="{{ item.question_id }}"
+               data-question-study-base-label="Question {{ item.number }}{% if item.is_answered %}, terminée{% endif %}"
+               aria-label="Question {{ item.number }}{% if item.is_answered %}, terminée{% endif %}{% if item.is_to_study %}, à étudier{% endif %}"{% if item.is_current %} aria-current="step"{% endif %}>{{ item.number }}</a>
+          {% endfor %}
+        </div>
+      </nav>
+    {% endif %}
+    <article class="co-sheet" data-question-study-row="{{ study_marker.question_id }}">
+      <header class="co-heading">
+        <div>
+          <p class="eyebrow">{% if attempt %}{{ test.title }}{% else %}Écoute libre · Sans score{% endif %} · {{ position }} sur {{ total_questions }}</p>
+          <h1 tabindex="-1">{% if answer and question.listening.title %}{{ question.listening.title }}{% else %}Question {{ question.number }}{% endif %}</h1>
+        </div>
+        {% include "study/comprehension/partials/comprehension_question_study_form.html" with csrf_token=csrf_token marker=study_marker next_url=request.get_full_path variant="quiz" only %}
+      </header>
+      {% include "study/audio/partials/timed_player.html" with device=question request=request only %}
+      {% if answer %}
+        {% include "study/comprehension/co/partials/correction.html" with show_steps=True %}
+      {% else %}
+        <div class="co-pending">
+          <form method="post" class="co-answer">
+            {% csrf_token %}
+            <div class="co-choices" role="group" aria-label="Choisir une réponse pour la valider">
+              {% for choice in choices %}
+                <button class="co-choice" type="submit" name="choice" value="{{ choice.id }}">
+                  <span class="co-letter">{{ choice.letter }}</span>
+                  <span>{{ choice.text_fr }}</span>
+                </button>
+              {% endfor %}
+            </div>
+            <p class="ce-answer-error" role="alert"{% if not answer_error %} hidden{% endif %}>{{ answer_error }}</p>
+            <div class="co-reveal">
+              <button class="btn" type="submit" name="action" value="reveal">
+                {% include "study/shared/partials/ui_icon.html" with name="eye" only %} Voir la réponse
+              </button>
+              {% if attempt %}<small>Sans point</small>{% endif %}
+            </div>
+          </form>
+          {% include "study/comprehension/co/partials/steps.html" %}
+        </div>
+      {% endif %}
+    </article>
+  </div>
+{% endblock %}
+{% block scripts %}
+  {{ block.super }}
+  {% if not answer %}<script src="{% static 'study/js/comprehension/listening.js' %}?v=1"></script>{% endif %}
+{% endblock %}

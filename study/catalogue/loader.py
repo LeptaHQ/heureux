@@ -957,6 +957,7 @@ class ComprehensionQuestionData:
     prompt_en: str
     correct_explanation: str
     choices: Tuple[ComprehensionChoiceData, ...]
+    listening: dict = field(default_factory=dict)
 
 
 @dataclass(frozen=True)
@@ -3765,6 +3766,95 @@ def _ce_plain_text(value: str) -> str:
     return re.sub(r"\s+", " ", value).strip()
 
 
+def _listening_passage(text: str, number: int) -> Tuple[str, str, str]:
+    passage, marker, rest = text.partition(f"**Question {number}.** ")
+    prompt, _, notes = rest.partition("\n")
+    if not marker or not passage.strip() or not prompt.strip():
+        raise ValueError(f"Q{number} needs a passage and numbered prompt")
+    return passage.strip(), prompt.strip(), notes.strip()
+
+
+def _parse_listening_notebook(path: Path, slug: str) -> Tuple[ComprehensionQuestionData, ...]:
+    text = path.read_text(encoding="utf-8")
+    overview, *sections = re.split(r"(?m)^## Test \d+ · Q(\d+) — (.+)$", text)
+    clues = {
+        int(number): (words, tip)
+        for number, words, tip in re.findall(
+            r"(?m)^\| (\d+) · [^|\n]+ \| ([^|\n]+) \| ([^|\n]+) \|$", overview
+        )
+    }
+    questions = []
+    for index in range(0, len(sections), 3):
+        raw_number, title, block = sections[index:index + 3]
+        number = int(raw_number)
+        if number not in clues or number != 39 - len(questions) or number < 1:
+            raise ValueError(f"{path.name} needs numbered clues and questions descending from Q39")
+        disclosures, _, learning = block.partition("### Vocabulary & useful expressions")
+        vocabulary, _, strategies = learning.partition("### Listening strategies")
+        parts = re.findall(r"<summary>[^<]+</summary>\s*(.*?)\s*</details>", disclosures, re.S)
+        if len(parts) != 3 or not vocabulary.strip() or not strategies.strip():
+            raise ValueError(f"{path.name} Q{number} has incomplete listening material")
+        french, english, options = parts
+        passage, prompt_fr, notes_fr = _listening_passage(french, number)
+        passage_en, prompt_en, notes_en = _listening_passage(english, number)
+
+        # Only speech before the numbered prompt belongs in the recording.
+        # An unnumbered « Question : » (Q23) is a speaker, not the exam prompt.
+        prefix, *segments = re.split(r"(?m)^\*\*([^*\n]+) :\*\* ", passage)
+        turns = [
+            {"speaker": speaker, "text": speech.strip()}
+            for speaker, speech in zip(segments[::2], segments[1::2])
+        ]
+        if prefix or not turns or any(not turn["text"] or "*" in turn["text"] for turn in turns):
+            raise ValueError(f"{path.name} Q{number} has an invalid French speaker turn")
+
+        rows = re.findall(r"(?m)^\| ([A-D]) \| ([^|\n]+) \| ([^|\n]+) \|$", options)
+        answers = re.findall(r"(?m)^\*\*Answer: ([A-D])\*\*$", options)
+        explanations = re.findall(r"(?m)^\*\*([A-D])\.\*\* (.+)$", options)
+        if (
+            [row[0] for row in rows] != list("ABCD")
+            or [row[0] for row in explanations] != list("ABCD")
+            or len(answers) != 1
+        ):
+            raise ValueError(f"{path.name} Q{number} needs A–D, four explanations and one answer")
+        rationales = dict(explanations)
+        words, tip = clues[number]
+        questions.append(
+            ComprehensionQuestionData(
+                content_key=f"co:{slug}:q{number:02d}",
+                number=number,
+                passage_fr="\n\n".join(turn["text"] for turn in turns),
+                passage_en=passage_en,
+                prompt_fr=prompt_fr,
+                prompt_en=prompt_en,
+                correct_explanation=rationales[answers[0]],
+                choices=tuple(
+                    ComprehensionChoiceData(
+                        letter=letter,
+                        text_fr=fr,
+                        text_en=en,
+                        rationale=rationales[letter],
+                        is_correct=letter == answers[0],
+                    )
+                    for letter, fr, en in rows
+                ),
+                listening={
+                    "title": f"Q{number} — {title}",
+                    "turns": turns,
+                    "notes_fr": notes_fr,
+                    "notes_en": notes_en,
+                    "clues": words,
+                    "tip": tip,
+                    "vocabulary": vocabulary.strip(),
+                    "strategies": strategies.strip(),
+                },
+            )
+        )
+    if not questions or len(clues) != len(questions):
+        raise ValueError(f"{path.name} listening clues and questions do not match")
+    return tuple(questions)
+
+
 def _parse_comprehension_source(
     path: Path,
     *,
@@ -3775,6 +3865,8 @@ def _parse_comprehension_source(
 ) -> Tuple[ComprehensionQuestionData, ...]:
     if mode not in {"ecrite", "orale"}:
         raise ValueError(f"Invalid comprehension mode: {mode!r}")
+    if mode == "orale":
+        return _parse_listening_notebook(path, slug)
     if first_question_number < 1:
         raise ValueError("Comprehension question numbering must start above zero")
 
@@ -3895,10 +3987,7 @@ def _parse_comprehension_source(
             )
         questions.append(
             ComprehensionQuestionData(
-                content_key=(
-                    f"{'ce' if mode == 'ecrite' else 'co'}:"
-                    f"{slug}:q{number:02d}"
-                ),
+                content_key=f"ce:{slug}:q{number:02d}",
                 number=number,
                 passage_fr=passage_fr,
                 passage_en=passage_en,

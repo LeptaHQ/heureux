@@ -1,0 +1,87 @@
+{% extends "study/comprehension/co/base.html" %}
+{% block title %}{{ test.title }} · Compréhension orale · Heureux{% endblock %}
+{% block listening %}
+  <header class="co-cover">
+    <div>
+      <p class="eyebrow">{% include "study/shared/partials/ui_icon.html" with name="headphones" only %} Compréhension orale</p>
+      <h1>{{ test.title }}</h1>
+      {% if questions %}
+        <p>{{ test.active_question_count }} questions disponibles · <span>{{ test.description }}</span></p>
+        {% if test.best_attempt %}<p>Meilleur score : <strong>{{ test.best_attempt.score }}/{{ test.best_attempt.total_questions }}</strong></p>{% endif %}
+      {% else %}
+        <p>Test archivé · Vos résultats sont conservés.</p>
+      {% endif %}
+    </div>
+    {% if questions %}
+      <div class="co-practice">
+        {% if test.active_attempt %}
+          <label>{{ test.active_answered_count }} sur {{ test.attempt_question_count }} terminées
+            <progress value="{{ test.active_answered_count }}" max="{{ test.attempt_question_count }}"></progress>
+          </label>
+        {% endif %}
+        <form method="post" action="{% url test.start_route test.slug %}">
+          {% csrf_token %}
+          <button class="btn btn--primary btn--block" type="submit">
+            {% include "study/shared/partials/ui_icon.html" with name="play" only %}
+            {% if test.active_attempt %}Continuer · Q{{ test.active_attempt.current_question }}{% elif test.latest_attempt %}Refaire le test{% else %}Pratiquer ce test{% endif %}
+          </button>
+        </form>
+        {% if test.active_attempt %}
+          <details class="ce-restart">
+            <summary>Recommencer</summary>
+            <p>La tentative en cours sera abandonnée.</p>
+            <form method="post" action="{% url test.start_route test.slug %}">
+              {% csrf_token %}
+              <button class="btn" name="action" value="restart">Confirmer</button>
+            </form>
+          </details>
+        {% endif %}
+      </div>
+    {% endif %}
+  </header>
+  {% if questions %}
+    <section aria-labelledby="co-index">
+      <div class="co-heading">
+        <h2 id="co-index">{% if test.active_attempt %}{% if test.attempt_question_count < test.active_question_count %}À revoir{% else %}Tentative en cours{% endif %}{% else %}Écoute libre{% endif %}</h2>
+        <a class="btn" href="{% url test.study_list_route %}">
+          {% include "study/shared/partials/ui_icon.html" with name="bookmark" only %}
+          À étudier <span data-question-study-test-count="{{ test.slug }}">{{ test.study_marked_count }}</span>
+        </a>
+      </div>
+      <div class="co-index">
+        {% for item in questions %}
+          <div data-question-study-row="{{ item.question.pk }}" class="co-track{% if item.is_to_study %} is-to-study{% endif %}">
+            <a href="{% if test.active_attempt %}{% url test.question_route test.slug test.active_attempt.pk item.question.number %}{% else %}{% url test.study_route test.slug item.question.number %}{% endif %}" aria-label="Question {{ item.question.number }}{% if item.answer %}, {% if item.answer.is_correct %}bonne réponse{% elif not item.answer.selected_choice_id %}réponse consultée{% else %}à revoir{% endif %}{% endif %}">
+              {% if item.answer.is_correct %}
+                {% include "study/shared/partials/ui_icon.html" with name="check" icon_class="co-right" only %}
+              {% elif item.answer and not item.answer.selected_choice_id %}
+                {% include "study/shared/partials/ui_icon.html" with name="eye" only %}
+              {% elif item.answer %}
+                {% include "study/shared/partials/ui_icon.html" with name="x" icon_class="co-wrong" only %}
+              {% else %}
+                {% include "study/shared/partials/ui_icon.html" with name="headphones" only %}
+              {% endif %}
+              Q{{ item.question.number }}
+            </a>
+            {% include "study/comprehension/partials/comprehension_question_study_form.html" with csrf_token=csrf_token marker=item.study_marker next_url=request.get_full_path variant="row" only %}
+          </div>
+        {% endfor %}
+      </div>
+    </section>
+    <div class="co-completion">
+      {% include "study/comprehension/partials/comprehension_progress_control.html" %}
+    </div>
+  {% endif %}
+  {% if attempt_history %}
+    <section class="co-history">
+      <h2>Historique</h2>
+      {% for attempt in attempt_history %}
+        <a href="{% url test.results_route test.slug attempt.pk %}">
+          <time datetime="{{ attempt.completed_at|date:'c' }}">{{ attempt.completed_at|date:"j M Y · H:i" }}</time>
+          <strong>{{ attempt.score }}/{{ attempt.total_questions }} · {{ attempt.percentage }} %</strong>
+          {% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}
+        </a>
+      {% endfor %}
+    </section>
+  {% endif %}
+{% endblock %}

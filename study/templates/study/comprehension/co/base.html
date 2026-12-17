@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% load static %}
+{% block page_styles %}
+  <link rel="stylesheet" href="{% static 'study/css/listening.css' %}?v=3">
+{% endblock %}
+{% block content %}
+<div class="ce-shell co">
+  <nav class="ce-breadcrumb" aria-label="Fil d’Ariane">
+    <a href="{% url 'study:comprehension_hub' %}">Compréhension</a>
+    <span aria-hidden="true">›</span>
+    {% if test %}
+      <a href="{% url test.overview_route %}">Compréhension orale</a>
+      <span aria-hidden="true">›</span>
+      {% if question %}
+        <a href="{% url test.detail_route test.slug %}">{{ test.title }}</a>
+      {% else %}
+        <span>{{ test.title }}</span>
+      {% endif %}
+    {% else %}
+      <span>Compréhension orale</span>
+    {% endif %}
+  </nav>
+  {% block listening %}{% endblock %}
+</div>
+{% endblock %}
+{% block scripts %}
+  {{ block.super }}
+  {% include "study/comprehension/partials/comprehension_progress_script.html" %}
+{% endblock %}

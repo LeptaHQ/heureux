@@ -15808,7 +15808,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         )
 
         dialogue = self.page.locator(
-            '[data-co-audio-play][data-co-audio-target="dialogue"]'
+            '[data-eo3-toggle][data-co-audio-target="dialogue"]'
         )
         dialogue.wait_for()
         dialogue.dispatch_event(
@@ -15829,11 +15829,17 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 "button": 0,
             },
         )
-        self.assertEqual(
-            dialogue.get_attribute("aria-label"),
-            "Écouter le dialogue en français",
-        )
-        stop = self.page.get_by_role("button", name="Arrêter la lecture")
+        question = self.page.locator('[data-co-audio-target="question"]')
+        for button, name in (
+            (dialogue, "Écouter le dialogue puis la question en français"),
+            (question, "Écouter la question seule en français"),
+        ):
+            expect(button).to_have_accessible_name(name)
+            expect(button).to_have_attribute("title", name)
+            expect(button).to_have_text("")
+            self.assertGreaterEqual(button.bounding_box()["width"], 48)
+            self.assertGreaterEqual(button.bounding_box()["height"], 48)
+        stop = self.page.get_by_role("button", name="Arrêter la lecture", exact=True)
         stop_metrics = stop.evaluate(
             """element => {
               const style = getComputedStyle(element);
@@ -15851,11 +15857,19 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             delta=0.5,
         )
         self.assertEqual(stop_metrics["radius"], "50%")
-        self.assertGreaterEqual(dialogue.bounding_box()["height"], 48)
-        self.assertGreaterEqual(
-            self.page.get_by_label("Vitesse de lecture").bounding_box()["height"],
-            48,
-        )
+        player = self.page.locator("[data-co-audio-reader]")
+        speed = player.locator("[data-eo3-speed-toggle]")
+        self.assertGreaterEqual(speed.bounding_box()["height"], 48)
+        speed.click()
+        menu = player.get_by_role("menu")
+        expect(menu).to_be_visible()
+        bounds = menu.bounding_box()
+        self.assertGreaterEqual(bounds["x"], 0)
+        self.assertLessEqual(bounds["x"] + bounds["width"], 320)
+        self.assertGreaterEqual(bounds["y"], 0)
+        self.assertLessEqual(bounds["y"] + bounds["height"], 568)
+        self.page.keyboard.press("Escape")
+        expect(speed).to_be_focused()
 
         self.assertTrue(dialogue.is_enabled())
         self.assertFalse(stop.is_enabled())
@@ -15863,7 +15877,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         dialogue.click()
         expect(dialogue).to_have_attribute("aria-pressed", "false")
         expect(stop).to_be_disabled()
-        expect(self.page.locator("[data-co-audio-status]")).to_have_text(
+        expect(player.get_by_role("status")).to_be_visible()
+        expect(player.get_by_role("status")).to_have_text(
             "Lecture indisponible. Vérifiez la voix de l’appareil."
         )
         dialogue.click()
@@ -16404,58 +16419,86 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.assertLessEqual(max(summary_heights), 96)
         self.assert_no_horizontal_overflow()
 
-    def test_comprehension_batches_reuse_nested_tables_in_both_modes(self):
+    def test_comprehension_batches_use_nested_tables_for_written_tests(self):
         self.disable_service_worker()
         factories.make_comprehension_test(question_count=2)
-        factories.make_comprehension_test(
-            number=1,
-            question_count=2,
-            mode=ComprehensionMode.ORALE,
-        )
         self.page.set_viewport_size({"width": 1292, "height": 844})
 
-        for route_name, batch_count in (
-            ("study:comprehension_overview", 8),
-            ("study:comprehension_oral_overview", 2),
-        ):
-            with self.subTest(route=route_name):
-                self.page.goto(self.live_server_url + reverse(route_name))
-                self.page.get_by_role(
-                    "button",
-                    name="Tableau",
-                    exact=True,
-                ).click()
-                batches = self.page.locator(
-                    "[data-comprehension-batch-group]"
-                )
-                self.assertEqual(batches.count(), batch_count)
-                self.assertTrue(batches.evaluate_all(
-                    "groups => groups.every(group => !group.open)"
-                ))
+        self.page.goto(self.live_server_url + reverse("study:comprehension_overview"))
+        self.page.get_by_role("button", name="Tableau", exact=True).click()
+        batches = self.page.locator("[data-comprehension-batch-group]")
+        self.assertEqual(batches.count(), 8)
+        self.assertTrue(batches.evaluate_all(
+            "groups => groups.every(group => !group.open)"
+        ))
 
-                first_batch = batches.first
-                first_row = first_batch.locator(
-                    ".ce-group-test-row"
-                ).first
-                expect(first_row).not_to_be_visible()
-                first_batch.locator(":scope > summary").click()
-                expect(first_row).to_be_visible()
-                expect(first_batch.locator(
-                    ".collection-table-header--tests"
-                )).to_be_visible()
-                self.assertEqual(
-                    first_batch.locator(".ce-group-test-row").count(),
-                    5,
-                )
-                self.assert_no_horizontal_overflow()
+        first_batch = batches.first
+        first_row = first_batch.locator(".ce-group-test-row").first
+        expect(first_row).not_to_be_visible()
+        first_batch.locator(":scope > summary").click()
+        expect(first_row).to_be_visible()
+        expect(first_batch.locator(".collection-table-header--tests")).to_be_visible()
+        self.assertEqual(first_batch.locator(".ce-group-test-row").count(), 5)
+        self.assert_no_horizontal_overflow()
 
-                self.page.set_viewport_size({"width": 390, "height": 844})
-                expect(first_row).to_be_visible()
-                expect(first_batch.locator(
-                    ".collection-table-header--tests"
-                )).not_to_be_visible()
-                self.assert_no_horizontal_overflow()
-                self.page.set_viewport_size({"width": 1292, "height": 844})
+        self.page.set_viewport_size({"width": 390, "height": 844})
+        expect(first_row).to_be_visible()
+        expect(first_batch.locator(".collection-table-header--tests")).not_to_be_visible()
+        self.assert_no_horizontal_overflow()
+
+    def test_listening_quiz_hides_topics_and_reveals_on_choice_or_request(self):
+        test = content.load_comprehension_tests()[-1]
+        Command()._import_comprehension_tests([test])
+        self.page.set_viewport_size({"width": 1280, "height": 844})
+        self.page.goto(self.live_server_url + reverse("study:comprehension_oral_overview"))
+        self.page.get_by_role("link", name="Ouvrir le test").click()
+        expect(self.page.locator(".co-track")).to_have_count(17)
+        self.assertNotIn("Le français, une langue vivante", self.page.content())
+        self.assert_no_horizontal_overflow()
+        self.page.get_by_role("button", name="Pratiquer ce test").click()
+        expect(self.page.locator("h1")).to_have_text("Question 39")
+        self.page.get_by_role("link", name="Question 26", exact=True).click()
+        expect(self.page.locator("h1")).to_have_text("Question 26")
+        title = "Q26 — Le français, une langue vivante"
+        self.assertNotIn(title, self.page.content())
+        self.assertNotIn("Étienne", self.page.locator("main").inner_text())
+        expect(self.page.locator(".co-notebook")).to_have_count(0)
+        navigator = self.page.get_by_role("navigation", name="Accès direct aux questions")
+        expect(navigator.get_by_role("link", name="Question 26", exact=True)).to_have_attribute("aria-current", "step")
+        player = self.page.locator("[data-eo3-player]")
+        for width in (1280, 414, 390, 320):
+            self.page.set_viewport_size({"width": width, "height": 844})
+            layout = navigator.bounding_box()
+            self.assertLessEqual(layout["y"] + layout["height"], player.bounding_box()["y"])
+            self.assertLessEqual(layout["height"], 140)
+            self.assertLessEqual(player.bounding_box()["height"], 75)
+            self.assert_no_horizontal_overflow()
+        self.page.evaluate("window.listeningQuestion = true")
+        self.page.locator("button.co-choice").nth(1).click()
+        expect(self.page.locator("h1")).to_have_text(title)
+        self.assertTrue(self.page.evaluate("window.listeningQuestion === true"))
+        expect(self.page.locator(".co-choice.is-wrong .co-letter")).to_have_text("B")
+        expect(self.page.locator(".co-choice.is-correct .co-letter")).to_have_text("C")
+        expect(navigator.get_by_role("progressbar")).to_have_attribute("value", "1")
+        expect(self.page.locator(".co-why")).to_contain_text("Pourquoi pas B ?")
+        expect(self.page.locator(".co-notebook details[open]")).to_have_count(0)
+        self.page.get_by_text("Transcription française", exact=True).click()
+        expect(self.page.get_by_text("Journaliste :", exact=True)).to_be_visible()
+        expect(self.page.get_by_text("Interviewer:", exact=True)).not_to_be_visible()
+        self.page.get_by_text("Traduction anglaise", exact=True).click()
+        expect(self.page.get_by_text("Interviewer:", exact=True)).to_be_visible()
+        self.page.set_viewport_size({"width": 320, "height": 720})
+        self.page.get_by_text("Vocabulaire et expressions", exact=True).click()
+        expect(self.page.locator(".co-notebook table").first).to_be_visible()
+        self.assert_no_horizontal_overflow()
+        self.page.get_by_role("link", name="Question suivante").click()
+        expect(self.page.locator("h1")).to_have_text("Question 25")
+        self.assertNotIn("Savoir ce qu’on mange", self.page.content())
+        self.page.get_by_role("button", name="Voir la réponse").click()
+        expect(self.page.locator("h1")).to_have_text("Q25 — Savoir ce qu’on mange")
+        expect(self.page.get_by_role("status").filter(has_text="0 point")).to_be_visible()
+        expect(self.page.locator("button.co-choice")).to_have_count(0)
+        self.assert_no_horizontal_overflow()
 
     def test_comprehension_rows_keep_status_visible_on_narrow_phones(self):
         self.disable_service_worker()
@@ -17736,16 +17779,16 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             question_count=2,
             mode=ComprehensionMode.ORALE,
         )
-        first = test.questions.get(number=1)
+        first = test.questions.get(number=2)
 
         self.page.goto(
             self.live_server_url
             + reverse("study:comprehension_oral_test", args=[test.slug])
         )
         self.page.get_by_role("button", name="Pratiquer ce test").click()
-        self.page.get_by_role("heading", name="Question 1 sur 2").wait_for()
+        self.page.get_by_role("heading", name="Question 2").wait_for()
         marker = self.page.locator(
-            ".ce-answer-card [data-question-study-button]"
+            ".co-sheet [data-question-study-button]"
         )
         self.assertEqual(marker.get_attribute("aria-pressed"), "false")
         self.assert_no_horizontal_overflow()
@@ -17756,7 +17799,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             marker.click()
         self.page.wait_for_function(
             "() => document.querySelector("
-            "'.ce-answer-card [data-question-study-button]')"
+            "'.co-sheet [data-question-study-button]')"
             ".getAttribute('aria-pressed') === 'true'"
         )
         map_item = self.page.locator(
@@ -17764,25 +17807,22 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         )
         self.assertIn("is-to-study", map_item.get_attribute("class"))
         self.assertIn("à étudier", map_item.get_attribute("aria-label"))
-        self.assertEqual(
-            marker.locator("[data-question-study-text]").inner_text().strip(),
-            "Retirer de l’étude",
-        )
+        self.assertIn("Retirer de l’étude", marker.get_attribute("aria-label"))
         self.assert_no_horizontal_overflow()
 
         # Answering keeps the marker: it is question state, not attempt state.
-        self.page.locator(".ce-choice", has_text="Choix A français 1").click()
+        self.page.locator(".co-choice", has_text="Choix A français 2").click()
         self.page.get_by_text("Bonne réponse").first.wait_for()
         self.assertEqual(
             self.page.locator(
-                ".ce-answer-card [data-question-study-button]"
+                ".co-sheet [data-question-study-button]"
             ).get_attribute("aria-pressed"),
             "true",
         )
 
         self.page.get_by_role("link", name="Question suivante").click()
-        self.page.get_by_role("heading", name="Question 2 sur 2").wait_for()
-        self.page.locator(".ce-choice", has_text="Choix A français 2").click()
+        self.page.get_by_role("heading", name="Question 1").wait_for()
+        self.page.locator(".co-choice", has_text="Choix A français 1").click()
         self.page.get_by_role("link", name="Voir mes résultats").click()
         self.page.get_by_role("heading", name=test.title).wait_for()
         self.assertIn(
@@ -17806,6 +17846,9 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         )
         self.assertIn("is-to-study", review_item.get_attribute("class"))
         review_item.locator("summary").first.click()
+        self.page.set_viewport_size({"width": 320, "height": 568})
+        player = review_item.locator("[data-co-audio-reader]")
+        self.assertLessEqual(player.bounding_box()["height"], 75)
         review_marker = review_item.locator("[data-question-study-button]")
         self.assertEqual(review_marker.get_attribute("aria-pressed"), "true")
         self.assert_no_horizontal_overflow()

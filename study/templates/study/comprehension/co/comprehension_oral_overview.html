@@ -1,61 +1,41 @@
-{% extends "base.html" %}
+{% extends "study/comprehension/co/base.html" %}
 {% block title %}Compréhension orale · Heureux{% endblock %}
-
-{% block content %}
-<div class="ce-shell">
-  <nav class="ce-breadcrumb" aria-label="Fil d’Ariane">
-    <a href="{% url 'study:dashboard' %}">Accueil</a>
-    <span aria-hidden="true">›</span>
-    <a href="{% url 'study:comprehension_hub' %}">Compréhension</a>
-    <span aria-hidden="true">›</span>
-    <span>Compréhension orale</span>
-  </nav>
-
-  <header class="ce-library-hero">
-    <div class="ce-library-hero__copy">
-      <h1>Compréhension orale</h1>
-      <div class="ce-library-hero__actions">
-        <a class="btn" href="{% url 'study:comprehension_oral_vocabulary' %}">Vocabulaire des tests</a>
-        <a class="btn btn--primary ce-library-hero__study" href="{{ study_list_url }}">
-          Questions à étudier
-          <span class="ce-library-hero__study-count" data-question-study-mode-count="orale">{{ study_marked_count }}</span>
-        </a>
-      </div>
-    </div>
-    <div class="ce-library-hero__metrics" aria-label="Progression en compréhension orale">
-      <div>
-        <strong>{{ published_count }}</strong>
-        <span>test{{ published_count|pluralize }} disponible{{ published_count|pluralize }}</span>
-      </div>
-      <div>
-        <strong>{{ completed_count }}</strong>
-        <span>test{{ completed_count|pluralize }} terminé{{ completed_count|pluralize }}</span>
-      </div>
-      <div>
-        <strong data-question-study-mode-count="orale">{{ study_marked_count }}</strong>
-        <span>questions à étudier</span>
-      </div>
-      <div>
-        <strong>{% if best_percentage is not None %}{{ best_percentage }} %{% else %}—{% endif %}</strong>
-        <span>meilleur résultat</span>
-      </div>
+{% block listening %}
+  <header class="co-heading">
+    <h1>Compréhension orale</h1>
+    <div class="co-actions">
+      {% if has_vocabulary %}<a class="btn" href="{% url 'study:comprehension_oral_vocabulary' %}">Vocabulaire des tests</a>{% endif %}
+      <a class="btn" href="{% url 'study:comprehension_oral_study_list' %}">
+        {% include "study/shared/partials/ui_icon.html" with name="bookmark" only %}
+        À étudier <span data-question-study-mode-count="orale">{{ study_marked_count }}</span>
+      </a>
     </div>
   </header>
-
-  {% if groups %}
-    {% include "study/shared/partials/collection_view_toggle.html" %}
+  {% for test in tests %}
+    <article class="co-cover">
+      <div>
+        <p class="eyebrow">{% include "study/shared/partials/ui_icon.html" with name="headphones" only %} {{ test.active_question_count }} questions</p>
+        <h2><a href="{% url test.detail_route test.slug %}">{{ test.title }}</a></h2>
+        <p>{{ test.description }}{% if test.best_attempt %} · Meilleur score : {{ test.best_attempt.percentage }} %{% endif %}</p>
+      </div>
+      <div class="co-actions">
+        {% if test.active_attempt %}
+          <a class="btn btn--primary" href="{% url test.question_route test.slug test.active_attempt.pk test.active_attempt.current_question %}">Continuer · {{ test.active_answered_count }}/{{ test.attempt_question_count }}</a>
+        {% endif %}
+        <a class="btn{% if not test.active_attempt %} btn--primary{% endif %}" href="{% url test.detail_route test.slug %}">
+          Ouvrir le test {% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}
+        </a>
+      </div>
+    </article>
+  {% empty %}
+    <p class="empty">Aucun test disponible.</p>
+  {% endfor %}
+  {% if archives %}
+    <details class="co-archive">
+      <summary>Historique des anciens tests</summary>
+      {% for test in archives %}
+        <a href="{% url test.detail_route test.slug %}">{{ test.title }} · Archivé <span>Voir l’historique</span></a>
+      {% endfor %}
+    </details>
   {% endif %}
-
-  <div class="ce-section-heading">
-    <h2>Batches</h2>
-    <p>{{ groups|length }} batches de 5 tests</p>
-  </div>
-
-  {% include "study/comprehension/partials/comprehension_batch_collection.html" with groups=groups batch_icon="microphone" accent="var(--co-teal)" %}
-</div>
-{% endblock %}
-
-{% block scripts %}
-  {{ block.super }}
-  {% include "study/comprehension/partials/comprehension_progress_script.html" %}
 {% endblock %}

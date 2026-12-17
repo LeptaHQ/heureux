@@ -36,6 +36,7 @@ from study.models import (
     CardType,
     ContentImportState,
     ComprehensionChoice,
+    ComprehensionMode,
     ComprehensionQuestion,
     ComprehensionTest,
     ExamPart,
@@ -707,6 +708,20 @@ class Command(BaseCommand):
         return mapping
 
     def _import_comprehension_tests(self, tests):
+        # Release oral numbers before inserting a different edition. Never
+        # repoint an attempt, completion or study marker to a replacement.
+        retired = ComprehensionTest.objects.filter(mode=ComprehensionMode.ORALE).exclude(
+            slug__in=[test.slug for test in tests if test.mode == ComprehensionMode.ORALE]
+        )
+        retired.filter(
+            slug__startswith="oral-test-",
+            attempts__isnull=True,
+            explicit_completions__isnull=True,
+        ).exclude(questions__study_markers__isnull=False).delete()
+        retired.update(is_active=False, is_published=False)
+        ComprehensionChoice.objects.filter(question__test__in=retired).update(is_active=False)
+        ComprehensionQuestion.objects.filter(test__in=retired).update(is_active=False)
+
         test_fields = [
             "mode",
             "number",
@@ -767,6 +782,7 @@ class Command(BaseCommand):
             "prompt_fr",
             "prompt_en",
             "correct_explanation",
+            "listening",
             "is_active",
         ]
         existing_questions = ComprehensionQuestion.objects.in_bulk(
@@ -785,6 +801,7 @@ class Command(BaseCommand):
                 "prompt_fr": question_data.prompt_fr,
                 "prompt_en": question_data.prompt_en,
                 "correct_explanation": question_data.correct_explanation,
+                "listening": question_data.listening,
                 "is_active": True,
             }
             question = existing_questions.get(question_data.content_key)

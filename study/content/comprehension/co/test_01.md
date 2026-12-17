@@ -1,0 +1,1508 @@
+# TCF Canada · Compréhension orale
+
+**Heureux | French transcripts, English translations, vocabulary, useful expressions & listening strategies**
+
+## Test 40 · Quick review
+
+**Heureux · Test 1** — The source screenshots are labelled Série 40. Keep their question numbers when adding them to Heureux.
+
+Each test has 39 questions. We review them from Q39 down to Q1. Listen first, then open the French transcript or the English translation as needed.
+
+The French follows the supplied screenshots, including hesitations and apparent transcription errors. Speaker labels and paragraph breaks are inferred from the text, not checked against audio.
+
+<details markdown="1">
+<summary>Review the listening clues by question</summary>
+
+| Question | Listen for | What to do with it |
+| --- | --- | --- |
+| 39 · Performance reviews | *afin de*, *vous permettra de* | Separate the reason for the meeting from the benefits mentioned. |
+| 38 · A meat-free diet | *émissions de carbone*, *consommation d’eau* | Group the things measured, not the words in the topic. |
+| 37 · A New Yorker | *sauf que*, *pour ainsi dire* | Separate who someone is from what they’re compared to. |
+| 36 · The flipped classroom | *à la maison*, *en classe* | Test an absolute claim against one concrete detail. |
+| 35 · Cities and climate | *non pas… mais plutôt…* | Identify the idea the speaker sets aside and the one she develops. |
+| 34 · Flowers and insects | *en conséquence*, *pour les attirer* | Distinguish the trigger, the reaction and its purpose. |
+| 33 · Travel | *d’autres cultures*, *d’autres normes*, *autrement* | Notice how several phrases express one idea. |
+| 32 · Household finances | *parce que*, *alors*, *pas la plupart* | Find the cause and keep the speaker’s correction. |
+| 31 · Black holes | *au départ*, *une théorie*, *une confirmation* | Connect the earlier prediction to what the observation established. |
+| 30 · Distance learning | *ça ne se passait pas bien avec…* | Listen past the problem to find out who or what it involved. |
+| 29 · A trip to Gaspé | *mon petit Jacques*, *moi, j’y vais…* | Match each speaker to their own reason for going. |
+| 28 · On a film set | *à elle*, *nous étions dirigés par*, *lui* | Track who acts, who directs and whose background is being described. |
+| 27 · Hair and marine pollution | *il stocke*, *afin que*, *retenir certains polluants* | Distinguish the material used from what it protects. |
+| 26 · French as a living language | *il évolue vite*, *à chaque fois*, *le rythme s’est accéléré* | Separate the change itself from its causes. Listen for how often it happens, not just how fast. |
+| 25 · Food labels | *ce qui est inacceptable*, *pas indiqué sur les emballages* | Turn the speaker’s complaint into the change she wants. |
+| 24 · Summer holidays | *Oh non !*, *tous nos étés depuis dix ans* | Pair the reaction with the reason that follows. A familiar routine can be a reason to try somewhere new. |
+| 23 · School meals | *restaurant scolaire*, *se sont mis au fourneau* | Match the action to the right people: the children eat the cakes; the parents do the cooking. |
+
+</details>
+
+## Test 40 · Q39 — L’entretien d’évaluation
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Responsable de la réunion :** Bonjour et bienvenue à tous. Je vous ai convoqué aujourd'hui afin de faire un point sur les fiches préparatoires à votre entretien d'évaluation. J'ai entendu ici et là que nombreux sont ceux parmi vous qui rechignent à les remplir. Ils ont tort.
+
+Toute cette phase de réflexion vous permettra de mieux cerner les difficultés que vous avez rencontrées cette année et d'y remédier. Vous pourrez ainsi fixer de nouveaux objectifs plus en adéquation avec les besoins réels de l'entreprise. Et surtout, de mieux faire évoluer votre carrière. Formation, promotion, augmentation.
+
+Ah! Je vois qu'il y a déjà des questions.
+
+**Question 39.** Quel est le but de cette réunion?
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Meeting leader:** Hello and welcome, everyone. I’ve called you all here today to go over the forms you’re supposed to fill out in preparation for your performance reviews. I’ve heard here and there that many of you are reluctant to fill them out. Those of you who feel that way are mistaken.
+
+Taking this time to reflect will help you pinpoint the difficulties you’ve encountered this year and work out how to address them. You’ll then be able to set new goals that are more closely aligned with what the company actually needs. And above all, you’ll be in a better position to advance your career. Training, a promotion, a pay raise.
+
+Ah! I see we already have some questions.
+
+**Question 39.** What is the purpose of this meeting?
+
+</details>
+
+<details markdown="1">
+<summary>Q39 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Expliquer l'intérêt de renseigner un document. | Explain the benefits of filling out a document. |
+| B | Motiver les employés ayant un mauvais bilan. | Motivate employees with poor performance records. |
+| C | Présenter un nouveau système d'avancement. | Introduce a new system for career advancement. |
+| D | Remercier l'équipe pour son investissement. | Thank the team for its dedication. |
+
+**Answer: A**
+
+**A.** *Remplir les fiches* means filling out the forms. The speaker explains what employees stand to gain by doing it: *vous permettra de…*
+
+**B.** Everyone is asked to reflect on difficulties. The speaker never singles out employees with poor performance reviews.
+
+**C.** Training, promotions and raises are possible benefits of the review. There’s no announcement of a new promotion system.
+
+**D.** *Bienvenue* welcomes the team to the meeting. The speaker doesn’t thank them for their work.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| convoquer quelqu’un à une réunion | call someone to a meeting |
+| faire le point sur quelque chose | review something; take stock of it |
+| une fiche préparatoire | a preparation form |
+| un entretien d’évaluation | a performance review |
+| rechigner à faire quelque chose | be reluctant to do something |
+| avoir tort | be wrong |
+| cerner une difficulté | pinpoint a problem |
+| remédier à un problème / y remédier | address a problem / do something about it |
+| fixer des objectifs | set goals |
+| en adéquation avec les besoins | in line with the needs |
+| faire évoluer sa carrière | advance one’s career |
+| une formation / une promotion / une augmentation | training / a promotion / a pay raise |
+| un bilan / l’investissement de l’équipe | an assessment / the team’s dedication |
+
+**One verb, two meanings.** *Vous pouvez me renseigner ?* — Can you give me some information? But *Pouvez-vous renseigner cette rubrique ?* — Can you fill in this section? Listen for whether the object is a person or a field on a form.
+
+### Listening strategies
+
+**Listening trick · Purpose or benefit?** When you hear *Quel est le but de cette réunion ?* (What is the purpose of this meeting?), imagine finishing the sentence *Je vous ai réunis pour…* (I’ve brought you together to…). The speaker wants reluctant employees to understand why the forms are worth completing. Training, promotions and raises are reasons to take the forms seriously, not announcements being made today.
+
+**Hear it → recognize it:** *remplir une fiche* → *renseigner un document* (fill out a form); *ce que ça vous permettra de faire* → *l’intérêt de le faire* (what you’ll gain by doing it).
+
+**Purpose signals:** *afin de*, *dans le but de*, *pour* (in order to). **Benefit signals:** *ça vous permettra de*, *vous pourrez ainsi* (this will enable you to; that way you’ll be able to).
+
+## Test 40 · Q38 — Un régime sans viande
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Présentation :** Qu'est-ce qui se passe si tous nos petits amis qu'on entend ici disparaissent de nos assiettes ? Selon une récente simulation conduite à l'université John Hopkins, le résultat serait net et sans bavure.
+
+Si les humains poussent le curseur jusqu'à se passer totalement des protéines animales, on obtient une baisse record de moins 70% des émissions de carbone liées à l'alimentation. Quant à la consommation d'eau, elle serait diminuée d'environ 20%.
+
+Donc c'est énorme et pourtant cette étude ne conclut pas qu'il faut abandonner la viande et les protéines animales.
+
+**Question 38.** Que révèle l'étude menée sur un régime alimentaire sans viande ?
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Presenter:** What happens if all those little friends of ours you can hear here disappear from our plates? According to a recent simulation carried out at Johns Hopkins University, the result would be clear-cut.
+
+If people went as far as cutting out animal protein altogether, we’d see a record 70% drop in food-related carbon emissions. As for water use, it would fall by about 20%.
+
+So that’s a huge difference. And yet the study doesn’t conclude that we should give up meat and animal protein.
+
+**Question 38.** What does the study on a meat-free diet reveal?
+
+</details>
+
+<details markdown="1">
+<summary>Q38 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Ses avantages nutritionnels. | Its nutritional benefits. |
+| B | Ses conséquences financières. | Its financial consequences. |
+| C | Ses effets sur l'environnement. | Its effects on the environment. |
+| D | Ses répercussions sur la santé. | Its effects on health. |
+
+**Answer: C**
+
+**A.** Animal protein is what the researchers remove from the diet. They don’t measure whether the new diet is more nutritious.
+
+**B.** The two percentages describe emissions and water use, not savings in money.
+
+**C.** *Émissions de carbone* and *consommation d’eau* are the two things measured. Both tell us about the environmental impact.
+
+**D.** The study looks at what happens to emissions and water use, not what happens to people’s health.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| disparaître de nos assiettes | disappear from our diets |
+| une étude menée sur… | a study conducted on… |
+| un résultat net et sans bavure | a clear-cut result |
+| pousser le curseur jusqu’à… | take things as far as… |
+| se passer de protéines animales | do without animal protein |
+| une baisse record | a record drop |
+| lié à l’alimentation | related to food or diet |
+| quant à la consommation d’eau | as for water use |
+| diminuer d’environ 20 % | decrease by about 20% |
+| et pourtant | and yet |
+| les répercussions sur la santé | the effects on health |
+
+**Listen for the little word *de*.** *Qu’est-ce qui se passe ?* — What’s happening? *On peut se passer de viande.* — We can do without meat. Compare Q30: *Ça se passe bien avec lui.* — Things are going well with him.
+
+### Listening strategies
+
+**Listening trick · What did the researchers measure?** *Que révèle l’étude ?* means “What does the study reveal?” Meat and animal protein tell you what changed in the diet. Carbon emissions and water use tell you what the researchers measured. Both measurements point to the environment, even though nobody says *environnement*.
+
+**Hear it → recognize it:** *une baisse des émissions de carbone* + *une diminution de la consommation d’eau* → *des effets sur l’environnement* (environmental effects).
+
+**Build categories from pairs of clues.** *Prix, dépenses, budget* suggest finances; *vitamines, nutriments, carences* suggest nutrition; *maladies, risques, espérance de vie* suggest health. A single word like *eau* could fit several categories. The second clue helps you decide.
+
+**A finding isn’t a recommendation.** *L’étude ne conclut pas qu’il faut…* means “The study does not conclude that we must…” The final qualification limits the recommendation; it doesn’t cancel the findings.
+
+## Test 40 · Q37 — Un New-Yorkais pas comme les autres
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Journaliste :** D'apparence Vlad est un new-yorkais comme les autres, sauf que lui a pour ainsi dire l'âme d'un Cro-Magnon. Vlad vit en style paléo, comme dans Paléolithique, une époque où les hommes vivaient principalement de chasse et de cueillettes.
+
+Les adeptes du paléo pratiquent des exercices intensifs et se nourrissent uniquement d'aliments crus, fruits, légumes, poissons et viande, ceux-là plus adaptés à l'homme que les graines ou les céréales.
+
+Il achète uniquement bio et très important pour lui, il aime sa viande extrêmement fraîche.
+
+**Question 37.** De qui parle la journaliste ?
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Journalist:** At first glance, Vlad looks like any other New Yorker, except that he has the soul of a Cro-Magnon, so to speak. Vlad lives a paleo lifestyle. That’s “paleo” as in the Paleolithic era, a time when humans lived mainly by hunting and gathering.
+
+People who follow the paleo lifestyle exercise intensively and eat only raw foods: fruit, vegetables, fish and meat. They consider these foods better suited to humans than seeds or grains.
+
+He buys only organic food and, very importantly for him, he likes his meat extremely fresh.
+
+**Question 37.** Who is the journalist talking about?
+
+</details>
+
+<details markdown="1">
+<summary>Q37 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | D'un citadin original. | An unconventional city dweller. |
+| B | D'un cuisinier renommé. | A renowned chef. |
+| C | D'un historien passionné. | A passionate historian. |
+| D | D'un homme préhistorique. | A prehistoric man. |
+
+**Answer: A**
+
+**A.** *Un New-Yorkais* gives you the city dweller. After *sauf que*, the journalist describes what makes his lifestyle unusual.
+
+**B.** The food list tells you what Vlad eats, not what he does for a living.
+
+**C.** The journalist explains the Paleolithic era to describe Vlad’s habits. She doesn’t say he studies history.
+
+**D.** *Pour ainsi dire* means “so to speak.” The journalist compares a modern New Yorker to a prehistoric human.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| d’apparence / à première vue | judging by appearances / at first glance |
+| comme les autres, sauf que… | like everyone else, except that… |
+| pour ainsi dire | so to speak |
+| avoir l’âme de… | have the spirit of… |
+| la chasse et la cueillette | hunting and gathering |
+| un adepte de… | a follower or enthusiast of… |
+| se nourrir de… | live on; eat |
+| uniquement / cru / bio | exclusively / raw / organic |
+| les graines / les céréales | seeds / grains |
+| un cuisinier renommé | a renowned chef |
+
+**Three words to keep apart.** *Un citadin* lives in a city. *Un citoyen* is a citizen. *Un campagnard* lives in the countryside. In Q33, *les modes de vie* means ways of life; here, *un mode de vie original* means an unusual one.
+
+### Listening strategies
+
+**Listening trick · Keep both sides of the contrast.** *Comme les autres, sauf que…* gives you an ordinary starting point and then the exception. Keep *New-Yorkais* for where Vlad lives and the comparison with a prehistoric human for what makes him unusual.
+
+**Hear it → recognize it:** *un New-Yorkais* → *un citadin* (a city dweller); *il vit en style paléo* → *il a un mode de vie original* (he has an unconventional lifestyle).
+
+**Figurative language:** *Elle a l’âme d’une exploratrice.* — She has an explorer’s spirit. That tells you something about her personality, not necessarily her occupation. Listen for *pour ainsi dire* before taking a description literally.
+
+**Contrast signals:** *contrairement à* (unlike), *à la différence de* (unlike), *en revanche* (on the other hand), *mais en réalité* (but in reality). The second half may change only one part of the picture.
+
+## Test 40 · Q36 — La classe inversée
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Présentation :** C'est un nouveau concept venu des États-Unis. L'idée est de donner les cours à apprendre aux élèves le soir à la maison et de faire les exercices et les devoirs en classe. En France, ça commence tout juste à se développer.
+
+La méthode est apparue en 2007. Deux jeunes professeurs américains se demandaient comment captiver des élèves très souvent absents. Ils ont eu l'idée d'enregistrer leurs cours que chacun pouvait visionner quand il voulait et ça a eu des effets très positifs. Moins d'absentéisme, plus d'interactivité en classe.
+
+Avec la pédagogie Le professeur n'a plus à répéter son cours d'une classe à l'autre. Il passe davantage de temps à expliquer, à faire réfléchir les élèves. Il discute de ce qui n'a pas été compris. Les élèves ne sont plus passifs en classe. Ils deviennent acteurs de leurs apprentissages.
+
+**Question 36.** Quelle est l'originalité de l'enseignement selon cette méthode ?
+
+*Note de transcription : la capture affiche « Avec la pédagogie Le professeur » sans ponctuation entre les deux groupes.*
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Presenter:** It’s a new idea from the United States. Students are given lessons to study at home in the evening, and they do their exercises and homework in class. In France, it’s only just starting to catch on.
+
+The method first appeared in 2007. Two young American teachers were wondering how to engage students who were often absent. They came up with the idea of recording their lessons so that each student could watch them whenever they wanted. The results were very positive: less absenteeism and more interaction in class.
+
+With this approach, teachers no longer have to repeat the same lesson from one class to the next. They spend more time explaining things and getting students to think. They discuss what the students haven’t understood. The students are no longer passive in class. They take an active role in their own learning.
+
+**Question 36.** What makes this teaching method distinctive?
+
+</details>
+
+<details markdown="1">
+<summary>Q36 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Il a été conçu pour des élèves en difficulté. | It was designed for students struggling at school. |
+| B | Il favorise l'implication des apprenants. | It encourages learners to take an active role. |
+| C | Il requiert un aménagement des salles. | It requires changes to the classroom layout or facilities. |
+| D | Il se pratique complètement à distance. | It takes place entirely remotely. |
+
+**Answer: B**
+
+**A.** The original students were often absent. That doesn’t tell us whether they were struggling academically.
+
+**B.** *Les élèves ne sont plus passifs.* Students now discuss what they didn’t understand and take an active role in learning.
+
+**C.** The teachers change how class time is spent. No one mentions changing the classrooms themselves.
+
+**D.** Students watch lessons at home but do exercises *en classe*. That rules out *complètement*.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| l’originalité d’une méthode | what makes a method distinctive |
+| l’enseignement / les devoirs | teaching / homework |
+| commencer tout juste à… | only just be starting to… |
+| se demander comment… | wonder how to… |
+| captiver les élèves | engage the students |
+| enregistrer un cours / visionner un cours | record a lesson / watch a recorded lesson |
+| l’absentéisme | frequent absence; absenteeism |
+| la pédagogie | the approach to teaching |
+| faire réfléchir quelqu’un | get someone thinking |
+| un apprenant / une apprenante | a learner |
+| favoriser l’implication | encourage involvement |
+| être conçu pour / requérir | be designed for / require |
+| un aménagement des salles | changes to the classroom layout or facilities |
+
+**Two meanings of *plus*.** *Il y a plus d’interactivité.* — There’s more interaction. *Les élèves ne sont plus passifs.* — Students are no longer passive. *Le prof n’a plus à répéter le cours.* — The teacher no longer has to repeat the lesson. In casual speech, *ne* can disappear, so listen to the whole sentence.
+
+**Useful paraphrases:** *davantage de temps* → *plus de temps* (more time); *être acteur de son apprentissage* → *participer activement à son apprentissage* (take an active role in learning).
+
+### Listening strategies
+
+**Listening trick · Test the strongest word.** If an option says *complètement à distance* (entirely remote), one activity *en classe* is enough to rule it out. Now listen for what students actually do differently: they discuss, think and participate.
+
+**Hear it → recognize it:** *les élèves ne sont plus passifs* + *ils deviennent acteurs de leurs apprentissages* → *la méthode favorise l’implication des apprenants* (the method encourages learners to take an active role).
+
+**Words worth checking:** *entièrement, uniquement, exclusivement, toujours, jamais, obligatoirement, tous*. They’re not automatically wrong. Ask whether the recording supports the full extent of the claim.
+
+## Test 40 · Q35 — Adapter la ville au changement climatique
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Intervenante :** Dans le cadre du CRAD, je coordonne un projet de recherche justement sur l'adaptation du milieu urbain au changement climatique.
+
+L'adaptation, ça veut dire non pas l'atténuation nécessairement des gaz à effet de serre, mais plutôt puisque le climat change, il faut s'y adapter, il faut voir à ce que la ville s'y adapte pour anticiper les changements plutôt qu'y réagir et avoir à payer pour tout ce que ça veut dire comme bris, catastrophe, désorganisation, déstructuration.
+
+Alors ce qu'on fait nous, c'est depuis trois ans, on mène une démarche participative pour savoir sur quoi se fonder pour justement planifier l'adaptation.
+
+**Question 35.** Sur quoi porte le projet de recherche mentionné par l'intervenante ?
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Speaker:** As part of my work at CRAD, I coordinate a research project specifically on adapting urban environments to climate change.
+
+Adaptation doesn’t necessarily mean reducing greenhouse gas emissions. The idea is that since the climate is changing, we need to adapt to it. We need to make sure the city adapts so that we can anticipate the changes rather than react to them and have to pay for everything that entails: damage, disasters, disruption and the breakdown of existing structures.
+
+So what we’ve been doing for the past three years is involving people in the process of figuring out what we should base our adaptation plans on.
+
+**Question 35.** What does the research project mentioned by the speaker focus on?
+
+</details>
+
+<details markdown="1">
+<summary>Q35 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Un aménagement territorial en fonction des données météorologiques. | Land-use planning based on weather data. |
+| B | Un programme de réduction des différentes sources de pollution. | A programme to reduce various sources of pollution. |
+| C | Une analyse comparative entre les modes de vie citadins et ruraux. | A comparison of urban and rural lifestyles. |
+| D | Une proposition de prévention renforcée des grands cataclysmes. | A proposal to strengthen measures to prevent major disasters. |
+
+**Answer: A**
+
+**A.** *L’adaptation du milieu urbain* and *anticiper les changements* point to planning how cities respond to changing climate conditions.
+
+**B.** *Non pas… mais plutôt…* separates two goals. Reducing emissions is the one she sets aside to explain adaptation.
+
+**C.** The researcher discusses cities, but never compares city life with life in the countryside.
+
+**D.** The aim is to prepare cities for damage, not to stop major natural events from happening.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| dans le cadre de… | as part of… |
+| coordonner un projet / mener une étude | coordinate a project / conduct a study |
+| le milieu urbain | the urban environment |
+| l’atténuation / l’adaptation | mitigation / adaptation |
+| les gaz à effet de serre | greenhouse gases |
+| puisque / plutôt que | since / rather than |
+| voir à ce que la ville s’adapte | make sure the city adapts |
+| anticiper un changement / y réagir | prepare for a change / react to it |
+| un bris / une désorganisation | damage or breakage / disruption |
+| mener une démarche participative | involve people in a decision-making process |
+| se fonder sur / en fonction de | be based on / according to |
+| un cataclysme | a major disaster |
+
+**Same word, different scale.** Q36: *l’aménagement des salles* — adapting classrooms. Here: *l’aménagement du territoire* — land-use planning. The noun after *de* tells you what’s being organized.
+
+### Listening strategies
+
+**Listening trick · What is the speaker correcting?** After *non pas… mais plutôt…* (not… but rather…), keep the contrast intact. Here the researcher distinguishes reducing emissions from preparing cities for the effects of a changing climate. *Pas nécessairement* means “not necessarily,” not “never.”
+
+**Hear it → recognize it:** *adapter le milieu urbain* + *anticiper les changements* → *planifier l’aménagement de la ville en tenant compte du climat* (plan the city around changing climate conditions). The answer mentions weather data; that’s an inference from the planning context, not a phrase the researcher uses.
+
+**Follow *y* back to its meaning.** *S’adapter au changement → s’y adapter* (adapt to it). *Réagir aux changements → y réagir* (react to them). If you miss the noun, listen for the verb that tells you how the two ideas relate.
+
+**Question language:** *Sur quoi porte cette étude ?* — What is this study about? Compare *Il ne s’agit pas de supprimer le risque, mais d’en limiter les effets.* — The aim isn’t to eliminate the risk but to limit its effects.
+
+## Test 40 · Q34 — Les fleurs et les insectes
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Présentation :** Les fleurs ont des oreilles ! Eh oui, pourquoi pas ? Les scientifiques affirment donc que les plantes peuvent entendre le bourdonnement des abeilles et des papillons de nuit qui passent à proximité et produire en conséquence un nectar plus sucré pour les attirer.
+
+C'est en étudiant les œnothères, qui sont des plantes herbacées que l'on connaît aussi sous le nom d'onagre, qu'ils ont pu observer le phénomène.
+
+Les chercheurs pour cela ont diffusé à cette plante des enregistrements de vol d'insectes volants et 3 minutes plus tard seulement, le taux de sucre dans le nectar était passé de 16 à environ 20 %.
+
+**Question 34.** Quelle est la réaction des fleurs quand elles entendent des insectes ?
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Presenter:** Flowers have ears! Well, yes, why not? Scientists say that plants can hear the buzzing of bees and moths passing nearby and, in response, produce sweeter nectar to attract them.
+
+They were able to observe this phenomenon while studying evening primroses, herbaceous plants known in French as *œnothères* or *onagres*.
+
+To do this, the researchers played recordings of insects in flight to the plant. Just three minutes later, the sugar content of the nectar had risen from 16% to about 20%.
+
+**Question 34.** How do flowers react when they hear insects?
+
+</details>
+
+<details markdown="1">
+<summary>Q34 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Elles communiquent entre elles. | They communicate with one another. |
+| B | Elles évitent d'émettre des odeurs. | They avoid giving off scents. |
+| C | Elles les incitent à venir butiner. | They encourage the insects to come and gather nectar. |
+| D | Elles se protègent de leurs attaques. | They protect themselves from the insects’ attacks. |
+
+**Answer: C**
+
+**A.** *Entre elles* would mean flower to flower. The flowers are responding to insects.
+
+**B.** Researchers measure the sugar in the nectar. The speaker says nothing about the flowers giving off less scent.
+
+**C.** *Un nectar plus sucré pour les attirer* means sweeter nectar to draw insects in. That’s what *les incitent à venir butiner* describes.
+
+**D.** The flowers draw insects closer. The speaker never describes an attack or a defensive response.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| affirmer que… | state that… |
+| le bourdonnement d’une abeille | the buzzing of a bee |
+| un papillon / un papillon de nuit | a butterfly / a moth |
+| à proximité | nearby |
+| un nectar plus sucré | sweeter nectar |
+| une plante herbacée | a herbaceous plant |
+| diffuser un enregistrement | play a recording |
+| le taux de sucre | the sugar content |
+| attirer / repousser | attract / repel |
+| butiner | gather nectar or pollen from flowers |
+| émettre une odeur | give off a scent |
+| se protéger de… | protect oneself from… |
+
+**Useful verb pattern:** *inciter quelqu’un à faire quelque chose* → *encourager quelqu’un à…* (encourage someone to…). *Les réductions incitent les clients à acheter davantage.* — Discounts encourage customers to buy more.
+
+### Listening strategies
+
+**Listening trick · Trigger, reaction, purpose.** The flowers detect buzzing. *En conséquence* introduces the reaction: sweeter nectar. *Pour* introduces the purpose: attracting insects. The answer describes the reaction through what it encourages the insects to do.
+
+**Hear it → recognize it:** *pour les attirer* → *les inciter à venir butiner* (encourage them to come and gather nectar). Even if *butiner* is unfamiliar, *inciter à venir* gives you the direction: the flowers draw insects closer.
+
+**Who does what to whom?** In *elles les incitent à venir*, *elles* refers to the flowers and *les* to the insects. *Elles communiquent entre elles* means the flowers communicate with one another. Changing a pronoun changes the participants.
+
+**Result signals:** *en conséquence, par conséquent, de ce fait, c’est pourquoi* (as a result; that’s why). *Passer de 16 à 20 %* means go from 16% to 20%. *Passer de… à…* gives the endpoints; the numbers tell you whether the change is an increase or a decrease.
+
+## Test 40 · Q33 — Voyager et découvrir d’autres cultures
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Intervenant :** Dans l'idée de tourisme, il y a l'idée de voyage, et dans cette idée de voyage, il y a quand même l'idée qui me paraît intéressante, qui est la notion d'exploration, de découverte d'autres cultures, de découverte d'autres normes, et finalement aussi d'émancipation par rapport aux normes qui sont celles de notre quotidien, et dont on s'aperçoit qu'elles peuvent avoir un caractère relatif lorsqu'on s'aperçoit que d'autres gens ailleurs vivent autrement.
+
+**Question 33.** Que permet le tourisme selon cet intervenant ?
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Speaker:** When we think of tourism, we think of travel. And there’s something about travel that I find particularly interesting: the idea of exploring, of discovering other cultures, of discovering other ways of doing things and, ultimately, of freeing ourselves from the norms that shape our everyday lives. When we realize that people elsewhere live differently, we begin to see that our own norms aren’t necessarily universal.
+
+**Question 33.** According to this speaker, what does tourism allow people to do?
+
+</details>
+
+<details markdown="1">
+<summary>Q33 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | De côtoyer des us et coutumes différents. | Experience different customs and traditions. |
+| B | De mettre le monde à la portée de tout budget. | Make world travel affordable on any budget. |
+| C | De partager une aventure avec les siens. | Share an adventure with loved ones. |
+| D | De participer à l'essor économique d'un endroit. | Contribute to a place’s economic growth. |
+
+**Answer: A**
+
+**A.** *D’autres cultures*, *d’autres normes* and *vivent autrement* all describe encountering different customs and ways of life.
+
+**B.** The speaker talks about discovering the world, not about how much it costs to travel.
+
+**C.** *Exploration* may suggest adventure, but *avec les siens* adds family or loved ones the speaker never mentions.
+
+**D.** Tourism can help local businesses, but the speaker’s point is what travellers learn about other cultures.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| ce qui me paraît intéressant | what I find interesting |
+| la notion de… | the idea of… |
+| les normes du quotidien | the conventions of everyday life |
+| s’émanciper de certaines normes | free oneself from certain conventions |
+| par rapport à… | in relation to… |
+| avoir un caractère relatif | depend on context rather than be universal |
+| ailleurs / autrement | elsewhere / differently |
+| côtoyer des personnes | spend time with; come into contact with people |
+| les us et coutumes | customs and traditions |
+| les siens | one’s family or loved ones |
+| l’essor économique | economic growth |
+
+**A useful pair:** *s’apercevoir que* → *se rendre compte que* (realize that). *J’ai aperçu Léa.* — I caught sight of Léa. *Je me suis aperçu que j’avais tort.* — I realized I was wrong.
+
+**Don’t confuse these with Q35.** *Sur quoi porte l’étude ?* — What is the study about? *Ce voyage est à la portée de tous.* — This trip is within everyone’s reach. *À la portée de tout budget* specifically means affordable on any budget.
+
+### Listening strategies
+
+**Listening trick · Compress a long sentence.** Keep the repeated pieces: *d’autres cultures… d’autres normes… d’autres gens… autrement*. The speaker is building one idea: travel shows us that people live differently. When you hear *selon cet intervenant*, choose the benefit this speaker describes, not another real-world benefit of tourism.
+
+**Hear it → recognize it:** *découvrir d’autres cultures* → *côtoyer des us et coutumes différents* (come into contact with different customs and traditions).
+
+**Listen for whose view counts:** *selon…*, *d’après…*, *aux yeux de…*, *du point de vue de…* (according to; in the eyes of; from the standpoint of). *L’essor* is in a distractor here. In Q32, the same word helps unlock the answer.
+
+## Test 40 · Q32 — L’argent au sein du couple
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Intervenante :** Je vous disais, il y a une grande variation sur les façons de gérer l'argent, mais on retrouve quand même deux grandes logiques dans lesquelles à peu près tout le monde s'insère.
+
+Une logique de mise en commun des revenus, donc c'est ce qui touche, c'est ce qui ressemble le plus au revenu familial, le concept de revenu familial qu'on voit dans nos politiques sociales. Alors c'est vraiment une mise en commun des revenus. Ça donne l'impression aussi que les deux ont un axe à à l'argent et que les deux aussi partagent ou qu'il y a une redistribution plus et moins égalitaire dans le couple.
+
+Mais à la plupart, pas la plupart, mais de plus en plus de gens gèrent séparément et on le voit dans les études internationales aussi, comme vous disiez, justement parce que les femmes gagnent de l'argent maintenant, alors il y a une possibilité maintenant de gérer séparément.
+
+**Question 32.** Selon cette intervenante, qu'est-ce qui modifie la gestion de l'argent au sein de la famille?
+
+*Note de transcription : « un axe à à l'argent » et « plus et moins égalitaire » correspondent probablement à « un accès à l’argent » et « plus ou moins égalitaire ».*
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Speaker:** As I was saying, people manage money in all sorts of ways, but there are still two broad approaches that just about everyone fits into.
+
+One approach is to pool incomes. That’s the one that has to do with… well, it’s the one that comes closest to the idea of household income we see in our social policies. So it really is a matter of pooling incomes. It also gives the impression that both partners have access to the money and that both share it, or that the money is divided more or less equally between them.
+
+But most people, well, not most, but more and more people manage their money separately. We see that in international studies too, as you were saying, precisely because women now earn money. So managing money separately is now an option.
+
+**Question 32.** According to the speaker, what is changing the way families manage their money?
+
+</details>
+
+<details markdown="1">
+<summary>Q32 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | L'attribution d'aides financières. | The granting of financial assistance. |
+| B | Les inégalités salariales. | Pay disparities. |
+| C | Les modes de consommation. | Consumer spending habits. |
+| D | L'essor du travail féminin. | The rise in women’s paid employment. |
+
+**Answer: D**
+
+**A.** Social policies come up as an example of how household income is defined, not as a new source of financial aid.
+
+**B.** *Redistribution* describes how partners share money. It doesn’t compare what their employers pay them.
+
+**C.** The change is about who manages the income, not what families buy.
+
+**D.** Listen after *parce que*: women now earn their own income, which makes managing money separately possible.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| gérer l’argent / la gestion de l’argent | manage money / money management |
+| à peu près tout le monde | almost everyone |
+| s’insérer dans une catégorie | fit into a category |
+| mettre les revenus en commun | pool income |
+| le revenu familial | household income |
+| avoir accès à l’argent | have access to the money |
+| une redistribution plus ou moins égalitaire | a more or less equal sharing of resources |
+| au sein de la famille | within the family |
+| gérer séparément | manage separately |
+| l’attribution d’aides financières | the granting of financial assistance |
+| les inégalités salariales | pay disparities |
+| les modes de consommation | spending or consumption habits |
+
+**Useful families:** *l’essor du télétravail* (the rise of remote work), *un secteur en plein essor* (a booming sector), *prendre son essor* (take off). *Gagner sa vie* (earn a living), *toucher un salaire* (receive a salary), *percevoir un revenu* (receive an income), *subvenir à ses besoins* (support oneself).
+
+**Verbs become nouns.** *Mettre en commun → la mise en commun; gérer → la gestion; attribuer → l’attribution; redistribuer → la redistribution.* In Q31, the answer makes the change in the other direction.
+
+### Listening strategies
+
+**Listening trick · Which way does the explanation run?** *Qu’est-ce qui modifie… ?* asks what causes the change. In *parce que les femmes gagnent de l’argent maintenant… alors…*, the speaker gives the cause after *parce que* and the consequence after *alors*. Earning an income makes separate financial management possible.
+
+**Hear it → recognize it:** *les femmes gagnent de l’argent maintenant* → *l’essor du travail féminin* (the rise in women’s paid employment). Nothing here compares the amounts men and women earn.
+
+**Keep the correction.** *La plupart… pas la plupart, mais de plus en plus de gens…* — Most people… not most, but more and more people… If the share rises from 10% to 30%, it’s growing, but it’s still not a majority. Listen for *ou plutôt* (or rather), *je veux dire* (I mean) and *non, en fait* (no, actually).
+
+**Cause signals:** *parce que, puisque, car, en raison de, grâce à, à cause de*. **Result signals:** *donc, alors, ainsi, c’est pourquoi, ce qui entraîne*. If you hear *À quoi est dû ce phénomène ?* or *Comment s’explique cette évolution ?*, go back to the cause.
+
+## Test 40 · Q31 — La première observation d’un trou noir
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Journaliste :** Là on vient très récemment d'observer pour la première fois un trou noir, Hubert, est-ce qu'elle a été votre réaction ?
+
+**Hubert Reeves :** Oui, c'est le moment où on découvre une chose pour la première fois et surtout le fait que cette idée des trous noirs qui a été inventée par Einstein dans les années 1915, je ne me souviens pas, c'était au départ une théorie.
+
+Et de trouver que le comportement de ces trous noirs existe, c'est une confirmation de la valeur de la science en général, qui sont par exemple les idées des trous noirs. Ça vous donne confiance dans la science.
+
+**Question 31.** Selon Hubert Reeves, pourquoi cette première observation d'un trou noir est-elle importante ?
+
+*Note de transcription : le début de la question du journaliste semble avoir été mal transcrit. La formulation attendue est « Quelle a été votre réaction ? »*
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Interviewer:** We’ve just recently observed a black hole for the first time. Hubert, what was your reaction?
+
+**Hubert Reeves:** Well, there’s that moment when you discover something for the very first time. And above all, there’s the fact that this idea of black holes, which Einstein came up with around 1915—I don’t remember exactly—started out as a theory.
+
+And finding that black holes really do behave that way confirms the value of science in general. The idea of black holes is one example of that. It gives you confidence in science.
+
+**Question 31.** According to Hubert Reeves, why is this first observation of a black hole important?
+
+</details>
+
+<details markdown="1">
+<summary>Q31 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Elle annonce de futures découvertes. | It signals future discoveries. |
+| B | Elle confirme une théorie ancienne. | It confirms a long-standing theory. |
+| C | Elle illustre les progrès du matériel scientifique. | It illustrates advances in scientific equipment. |
+| D | Elle permet la poursuite des travaux d'Einstein. | It allows Einstein’s research to be continued. |
+
+**Answer: B**
+
+**A.** *Pour la première fois* describes what has just happened. The speaker makes no prediction about future discoveries.
+
+**B.** The date places the idea in the past. *Au départ une théorie* and *une confirmation* explain why observing it now matters.
+
+**C.** The observation gives him confidence in science. He doesn’t discuss improvements in instruments.
+
+**D.** Einstein’s name tells you where the idea came from. The speaker talks about confirming the idea, not continuing the research.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| un trou noir | a black hole |
+| venir de faire quelque chose | have just done something |
+| pour la première fois | for the first time |
+| surtout / avant tout | above all / first and foremost |
+| au départ / à l’origine | initially / originally |
+| se souvenir de… | remember… |
+| le comportement | behaviour |
+| donner confiance en la science | inspire confidence in science |
+| annoncer de futures découvertes | signal future discoveries |
+| le matériel scientifique | scientific equipment |
+| poursuivre les travaux d’un chercheur | continue a researcher’s work |
+
+**Listen for the words after *venir*.** *Il vient de Paris.* — He’s from Paris. *Il vient de quitter Paris.* — He’s just left Paris. *Il vient visiter Paris.* — He’s coming to visit Paris.
+
+**Position changes meaning.** *Un ancien professeur* — a former teacher. *Une théorie ancienne* — a long-standing theory, not necessarily an obsolete one. *Des travaux routiers* means roadworks; *les travaux d’Einstein* means Einstein’s research.
+
+### Listening strategies
+
+**Listening trick · Event or significance?** *Pourquoi cette observation est-elle importante ?* asks what the observation established. Connect three details from different parts of the interview: the date places the idea in the past, *au départ* tells you its original status, and *confirmation* tells you what changed.
+
+**Hear it → recognize it:** *1915* → *ancienne* (long-standing); *au départ une théorie* → *une théorie*; *une confirmation* → *elle confirme*. Hearing Einstein’s name doesn’t tell you whether the speaker means confirming an idea or continuing someone’s work.
+
+**What happened to the theory?** *Étayer* (support with evidence), *corroborer* (corroborate), *confirmer* (confirm), *remettre en cause* (call into question), *contredire* (contradict) and *réfuter* (refute) point in different directions. Keep the verb, not just the scientist’s name.
+
+**Importance signals:** *et surtout…* (and above all…), *l’essentiel, c’est…* (the main thing is…), *ce qu’il faut retenir, c’est…* (what you need to remember is…). Listen for the idea the speaker singles out.
+
+## Test 40 · Q30 — Chris et l’enseignement à distance
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Journaliste :** Chris, tu as 14 ans et tu suis l'enseignement à distance. Pourquoi as-tu suivi ce parcours plutôt que l'école ?
+
+**Chris :** Parce que l'école ne me convenait pas et j'avais vraiment une soif d'apprendre et je trouve que l'apprentissage à distance est plus pédagogique et plus centré sur les cours.
+
+**Journaliste :** C'est bizarre parce qu'il n'y a pas de prof. On a l'impression que c'est plus pédagogique quand il y a des profs.
+
+**Chris :** Tout dépend du prof.
+
+**Journaliste :** Et ceux que tu avais rencontrés, ils n'étaient pas bien ?
+
+**Chris :** Non, je ne trouve pas. D'autant plus que j'avais 8 ans en 4e année de primaire. Et j'étais avec des élèves beaucoup plus âgés que moi. Ça ne se passait pas bien avec eux, ou avec le prof.
+
+**Journaliste :** Tu es une sorte de petit génie, alors ?
+
+**Chris :** Peut-être. Je ne sais pas si on peut dire ça.
+
+**Question 30.** Pourquoi Chris a-t-il préféré suivre un enseignement à distance ?
+
+**Après la question :** Merci.
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Interviewer:** Chris, you’re 14 and you’re studying remotely. Why did you choose that route rather than going to school?
+
+**Chris:** Because school didn’t suit me, and I was really eager to learn. I find that distance learning is a more effective way to learn and that the focus is more on the lessons themselves.
+
+**Interviewer:** That’s surprising, because there’s no teacher. You’d think you’d learn better with teachers there.
+
+**Chris:** It all depends on the teacher.
+
+**Interviewer:** And the ones you’d had, weren’t they any good?
+
+**Chris:** No, I don’t think so. Especially since I was eight when I was in Grade 4. And I was with students who were much older than me. I wasn’t getting along with them or with the teacher.
+
+**Interviewer:** So you’re a bit of a child genius, then?
+
+**Chris:** Maybe. I don’t know if you could say that.
+
+**Question 30.** Why did Chris prefer distance learning?
+
+**After the question:** Thank you.
+
+</details>
+
+<details markdown="1">
+<summary>Q30 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Il avait accumulé du retard à l'école primaire. | He had fallen behind in primary school. |
+| B | Il avait besoin de plus de cours de pédagogie. | He needed more courses in teaching methods. |
+| C | Il rencontrait des difficultés avec les enseignants. | He was having difficulties with his teachers. |
+| D | Il trouvait le programme d'enseignement trop compliqué. | He found the curriculum too complicated. |
+
+**Answer: C**
+
+**A.** Chris was younger than his classmates. Nothing suggests that he had fallen behind.
+
+**B.** *Plus pédagogique* describes how well a lesson helps him learn. A *cours de pédagogie* would teach him how to teach.
+
+**C.** Don’t stop at *avec eux* (his classmates). Chris adds *ou avec le prof*, so he was having trouble with the teacher too.
+
+**D.** *L’école ne me convenait pas* means school didn’t suit him. He never says the material was too hard.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| suivre un enseignement à distance | study remotely |
+| un parcours scolaire | an educational path |
+| plutôt que… | rather than… |
+| convenir à quelqu’un | suit someone; work for someone |
+| avoir soif d’apprendre | be eager to learn |
+| être centré sur les cours | be focused on the lessons |
+| avoir l’impression que… | have the impression that… |
+| tout dépend du prof | it all depends on the teacher |
+| d’autant plus que… | especially since… |
+| beaucoup plus âgé que moi | much older than me |
+| une sorte de petit génie | something of a little genius |
+| accumuler du retard | fall increasingly behind |
+| le programme d’enseignement | the curriculum |
+
+**Prepositions narrow the problem down.** *Des difficultés avec les enseignants* — problems with teachers. *Des difficultés en maths* — trouble with maths. *Des difficultés à suivre le cours* — trouble keeping up with the lesson. These aren’t interchangeable.
+
+**Same root, different subject.** *Un cours plus pédagogique* — a lesson that’s more effective for learning. *Un cours de pédagogie* — a course about teaching methods. Chris is judging the way he learns, not asking to study teaching. Compare Q36 on classroom teaching.
+
+**Everyday French → formal French**
+
+| What you might hear | What you might read | English |
+| --- | --- | --- |
+| Ça ne me convient pas. | Ce n’est pas adapté à mes besoins. | It doesn’t meet my needs. |
+| J’ai soif d’apprendre. | Je souhaite acquérir des connaissances. | I’m keen to learn. |
+| Je n’arrive pas à suivre. | J’ai du mal à suivre le rythme. | I can’t keep up. |
+| Je ne m’entends pas avec lui. | Nos relations sont difficiles. | We don’t get along. |
+| Je n’ai pas assez d’argent. | Je manque de moyens financiers. | I don’t have enough money. |
+
+**Two useful verbs:** *rencontrer un professeur* (meet a teacher), *rencontrer des difficultés* (experience difficulties, also Q39), *rencontrer du succès* (be successful). *Suivre un cours* (take a class), *suivre une formation* (take a training course), *suivre un conseil* (follow advice), *suivre l’actualité* (keep up with current affairs).
+
+### Listening strategies
+
+**Listening trick · Listen past the word “problem.”** *L’école ne me convenait pas* tells you school didn’t suit Chris, but not why. The useful detail comes later: *avec eux, ou avec le prof*. Listen for who or what follows the expression of difficulty.
+
+**Hear it → recognize it:** *ça ne se passait pas bien avec le prof* → *il ne s’entendait pas bien avec le professeur* → *il rencontrait des difficultés avec les enseignants* (he was having trouble with his teachers).
+
+**Watch the speaker change.** The interviewer suggests that having a teacher should make learning easier. Chris answers *Tout dépend du prof.* For a question about Chris’s decision, keep his response separate from the interviewer’s assumption.
+
+## Test 40 · Q29 — Deux projets pour un voyage à Gaspé
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Jacques :** Allo Pierre? Ici Jacques. Je t'appelle pour te dire que pendant les vacances scolaires, je vais à Gaspé comme tous les ans. Ça t'intéresse de venir avec moi?
+
+**Pierre :** Écoute, a priori, y a pas de problème. Il faut que je vérifie quand se déroule le festival du cinéma ici. Mais sinon, oui?
+
+**Jacques :** D'abord, il faut que je te dise, cette année, j'y vais pas vraiment pour me balader. J'ai décidé de me trouver une petite maison. J'adore y aller, et depuis le temps que j'y vais, il vaut mieux que je me décide d'investir. En plus, j'ai beaucoup d'amis là-bas.
+
+**Pierre :** Je te préviens, mon petit Jacques. Moi, j'y vais pour me balader et visiter la région. Les agences immobilières, tu te débrouilleras sans moi, hein?
+
+**Question 29.** Pourquoi Jacques veut-il aller à Gaspé?
+
+**Après la question :** Je ne sais pas.
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Jacques:** Hello, Pierre? It’s Jacques. I’m calling to let you know I’m going to Gaspé during the school holidays, like I do every year. Would you like to come along?
+
+**Pierre:** Well, as far as I know, that should be fine. I need to check when the film festival here is taking place. But otherwise, yes.
+
+**Jacques:** First, there’s something I should tell you. This year I’m not really going there to wander around. I’ve decided to find myself a little house. I love going there, and I’ve been going for so long now that I’d better finally take the plunge and invest. Besides, I have lots of friends there.
+
+**Pierre:** Just so you know, my dear Jacques, I’m going there to wander around and explore the area. When it comes to the real estate agencies, you’re on your own, all right?
+
+**Question 29.** Why does Jacques want to go to Gaspé?
+
+**After the question:** I don’t know.
+
+</details>
+
+<details markdown="1">
+<summary>Q29 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Pour mieux connaître la région. | To get to know the area better. |
+| B | Pour aller voir un festival. | To attend a festival. |
+| C | Pour s'acheter une maison. | To buy himself a house. |
+| D | Pour rendre visite à un ami. | To visit a friend. |
+
+**Answer: C**
+
+**A.** *Moi, j’y vais pour me balader* is Pierre speaking. Jacques has just said sightseeing isn’t his main reason this year.
+
+**B.** Pierre needs to check the local festival dates before agreeing to go. The festival isn’t the reason for Jacques’s trip.
+
+**C.** *Me trouver une petite maison* tells you what Jacques wants. *Investir* and the reference to real estate agencies point to buying it.
+
+**D.** Jacques adds that he has friends there. He doesn’t say he’s making the trip to visit one of them.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| Allô Pierre ? Ici Jacques. | Hi Pierre, it’s Jacques. |
+| pendant les vacances scolaires | during the school break |
+| comme tous les ans / cette année | as I do every year / this year |
+| Ça t’intéresse de venir avec moi ? | Would you like to come with me? |
+| a priori, y a pas de problème | as far as I can tell, that should be fine |
+| vérifier quand se déroule le festival | check when the festival takes place |
+| mais sinon, oui | but otherwise, yes |
+| il faut que je te dise… | there’s something I should tell you… |
+| se balader / visiter la région | wander around / explore the area |
+| depuis le temps que j’y vais | given how long I’ve been going there |
+| il vaut mieux que… | it would be better if… |
+| se décider à faire quelque chose | finally make up one’s mind to do something |
+| investir dans l’immobilier | invest in real estate |
+| je te préviens | just so you know; fair warning |
+| tu te débrouilleras sans moi | you’ll be on your own for that |
+| rendre visite à quelqu’un | visit someone |
+
+**One short word, different jobs.** Q35: *s’y adapter* means adapt **to it**. Here *j’y vais* means I’m going **there**, to Gaspé. In *y a pas de problème*, the whole phrase stands for *il n’y a pas de problème* (there’s no problem).
+
+**Phrases worth reusing.** *Le festival se déroule où ?* — Where does the festival take place? *Comment s’est déroulé l’entretien ?* — How did the interview go? Compare Q30: *Comment ça s’est passé ?* (How did it go?). *Tu veux un coup de main ? — Merci, je me débrouille.* — Do you need a hand? — Thanks, I can manage.
+
+### Listening strategies
+
+**Listening trick · Who owns the plan?** *Ici Jacques* identifies the caller. Later, *Je te préviens, mon petit Jacques* tells you the speaker is addressing Jacques, so it’s Pierre speaking now. When he adds *Moi, j’y vais pour…* (As for me, I’m going there to…), give that plan to Pierre. Both men mention *se balader*, but only Pierre gives it as his reason for going.
+
+**Hear it → recognize it:** *me trouver une petite maison* (find myself a little house) could mean renting or buying. *Investir* (invest) points to buying; *les agences immobilières* (real estate agencies) reinforces the property search. Together they support *s’acheter une maison* (buy a house for oneself).
+
+**Catch the quiet negative.** *J’y vais pas vraiment pour me balader* is conversational French for *Je n’y vais pas vraiment pour me balader* — I’m not really going there to wander around. Don’t wait for *ne*. The words *pas vraiment* tell you it isn’t Jacques’s main purpose, even if he might still do it.
+
+**Keep the places straight.** *Ici* in *le festival du cinéma ici* means where Pierre is now; *là-bas* means over there in Gaspé. *Visiter la région* means explore the area; *rendre visite à un ami* means visit a friend. *J’ai beaucoup d’amis là-bas* says who lives there, not what Jacques plans to do.
+
+## Test 40 · Q28 — Un couple sur un plateau de cinéma
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Journaliste :** Bonjour, Jean Raymond, tout le monde vous connaît au Québec à présent. Comment s'est passé le tournage de Cris et Châtiment avec votre femme Isabelle ?
+
+**Jean Raymond :** Bien, c'était son premier rôle au cinéma. Sa vie à elle, c'est le théâtre. Elle a une formation de tragédie très, très classique.
+
+**Journaliste :** Le film n'est pas particulièrement drôle.
+
+**Jean Raymond :** Non, non. C'est l'adaptation d'un très grand livre, internationalement connu pour sa noirceur, Tourner ensemble n'a pas été un problème, finalement.
+
+**Journaliste :** Vous aviez des appréhensions ?
+
+**Jean Raymond :** Bien sûr. Nous sommes un couple et là, nous étions des collègues. C'est toujours délicat. Mais nous étions très bien dirigés par Guy Dargo, qui n'est pas n'importe qui et qui, lui, n'en était pas à son premier film.
+
+**Question 28.** Qui est l'homme interviewé ?
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Interviewer:** Hello, Jean Raymond. Everyone in Quebec knows you by now. How did filming *Cris et Châtiment* with your wife Isabelle go?
+
+**Jean Raymond:** Well, it was her first film role. Theatre is her life. She’s had very, very traditional training in classical tragedy.
+
+**Interviewer:** The film isn’t particularly funny.
+
+**Jean Raymond:** No, no. It’s an adaptation of a great book, known around the world for its dark tone. In the end, working together on the film wasn’t a problem.
+
+**Interviewer:** Did you have any misgivings?
+
+**Jean Raymond:** Of course. We’re a couple, and here we were working as colleagues. That’s always tricky. But we had excellent direction from Guy Dargo, who’s not just anybody. And it certainly wasn’t his first film.
+
+**Question 28.** Who is the man being interviewed?
+
+</details>
+
+<details markdown="1">
+<summary>Q28 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Un acteur de cinéma. | A film actor. |
+| B | Un acteur de théâtre. | A theatre actor. |
+| C | Un metteur en scène. | A director. |
+| D | Un écrivain célèbre. | A famous writer. |
+
+**Answer: A**
+
+**A.** Jean and Isabelle worked together on her first film role. *Nous étions très bien dirigés* puts him alongside her as an actor.
+
+**B.** *Sa vie à elle, c’est le théâtre.* The words *à elle* tell you this is Isabelle’s background.
+
+**C.** *Dirigés par Guy* means Guy directed them. Jean was on the receiving end of that direction.
+
+**D.** The film is based on a famous book. Nobody says Jean wrote it.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| à présent | now; by now |
+| Comment s’est passé le tournage ? | How did filming go? |
+| tourner dans un film / jouer dans une pièce | act in a film / act in a play |
+| décrocher un rôle / interpréter un rôle | land a role / play a role |
+| avoir une formation classique | have classical training |
+| pas particulièrement drôle | not particularly funny |
+| l’adaptation d’un livre | a screen adaptation of a book |
+| la noirceur d’une œuvre | the darkness of a work; its bleak tone |
+| finalement | in the end; as it turned out |
+| avoir des appréhensions | have misgivings; feel nervous beforehand |
+| c’est délicat | it’s tricky; it needs careful handling |
+| un réalisateur / une réalisatrice | a film director |
+| un metteur en scène / une metteuse en scène | a director, especially in theatre |
+| un écrivain célèbre | a famous writer |
+
+**Two uses of *premier*, two different people.** *C’était son premier rôle au cinéma* — It was Isabelle’s first film role. *Lui, il n’en était pas à son premier film* — Guy had made films before. *Je n’en suis pas à mon premier entretien* means “I’ve done interviews before.” The expression signals experience without giving a count.
+
+**Don’t translate *n’importe qui* in isolation.** *Tu peux demander à n’importe qui.* — You can ask anyone. *Ce n’est pas n’importe qui !* — That’s not just anybody! Here it signals respect for Guy’s standing.
+
+### Listening strategies
+
+**Listening trick · Who did what?** In Q29, *moi, j’y vais…* separated Pierre’s plans from Jacques’s. Here, *sa vie à elle* singles out Isabelle, *nous* brings Jean Raymond and Isabelle together, and *qui, lui…* singles out Guy Dargo. Keep three short labels in mind: Isabelle — theatre; the couple — acting together; Guy — directing.
+
+**Hear it → recognize it:** *tourner ensemble* (work on a film together) puts Jean Raymond on the same film as Isabelle. *Nous étions très bien dirigés par Guy Dargo* (Guy Dargo directed us very well) tells you which side of the camera he’s on. Together with Isabelle’s first acting role, those clues point to *un acteur de cinéma* (a film actor).
+
+**Reverse the passive.** *Nous étions dirigés par Guy* → *Guy nous dirigeait* (Guy was directing us). Compare *J’ai été formée par Léa* (Léa trained me) with *J’ai formé Léa* (I trained Léa). After a passive verb, listen for *par* and a name to identify who performed the action.
+
+**Before versus after.** *J’avais des appréhensions, mais finalement, tout s’est bien passé.* — I was nervous beforehand, but in the end everything went well. A speaker can describe both a worry and a good outcome. Compare *Comment ça s’est passé ?* (Q30) and *Comment ça s’est déroulé ?* (Q29).
+
+## Test 40 · Q27 — Des cheveux contre la pollution marine
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Journaliste :** Cette initiative nous emmène dans le Var Mathilde où Thierry Gras est coiffeur depuis 30 ans. Installé à Saint-Zacharie à côté d'Aubagne, cela fait des années qu'il stocke les cheveux qu'il coupe.
+
+Dans quelques jours, il va envoyer pour la première fois sa collecte dans des centres de réinsertion afin qu'il soit transformé, je cite, en barrière anti-pollution.
+
+La fibre capillaire aurait comme effet de pouvoir retenir certains polluants comme les huiles solaires ou les hydrocarbures, deux importantes causes de pollution marine. Avec un kilo de cheveux, on peut pomper 8 litres de pétrole, annonce le Varroa.
+
+Ces boudins, une fois réalisés, seront revendus à des ports aux communautés de communes. Plusieurs d'entre eux se déclarent déjà intéressés.
+
+**Question 27.** Qu'apprend-on sur Thierry Gras ?
+
+*Note de transcription : la capture indique « le Varroa ». Il s’agit probablement du « Varois », un habitant du Var. Pour reprendre « sa collecte », on attendrait « afin qu’elle soit transformée » ; pour « les cheveux », « afin qu’ils soient transformés ».*
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Reporter:** This initiative takes us to the Var, Mathilde, where Thierry Gras has been a hairdresser for 30 years. He’s based in Saint-Zacharie, near Aubagne, and he’s been saving the hair he cuts for years.
+
+In a few days, for the first time, he’ll send the hair he’s collected to centres that help people reintegrate into society, so it can be turned into what he calls, and I quote, “an anti-pollution barrier.”
+
+Hair fibres are said to be able to trap certain pollutants, such as suntan oils and hydrocarbons, two major sources of marine pollution. “With one kilogram of hair, you can soak up eight litres of oil,” says the man from the Var.
+
+Once made, these absorbent booms will be sold on to ports and groups of municipalities. Several have already expressed interest.
+
+**Question 27.** What do we learn about Thierry Gras?
+
+</details>
+
+<details markdown="1">
+<summary>Q27 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Il commercialise des filets de pêche fabriqués à partir de cheveux. | He markets fishing nets made from hair. |
+| B | Il dénonce la toxicité de certains traitements pour les cheveux. | He speaks out against the toxicity of certain hair treatments. |
+| C | Il propose un produit pour protéger les cheveux des particules fines. | He offers a product to protect hair from fine particles. |
+| D | Il récupère les cheveux de ses clients pour nettoyer les océans. | He collects his clients’ hair to clean up the oceans. |
+
+**Answer: D**
+
+**A.** The product traps oil, not fish. The references to ports and sales don’t make it a fishing net.
+
+**B.** The pollutants are in the water. Thierry isn’t warning people about the products they put on their hair.
+
+**C.** This reverses the roles. Hair is the material used to protect the water, not what needs protection.
+
+**D.** *Il stocke les cheveux qu’il coupe* gives you the material. *Retenir certains polluants* tells you how it helps clean the water.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| un coiffeur / une coiffeuse | a hairdresser |
+| être installé à… | be based in… |
+| stocker / récupérer les cheveux coupés | store / collect hair clippings |
+| une collecte | a collection effort or the material collected |
+| un centre de réinsertion | a centre that helps people reintegrate into society |
+| transformer quelque chose en… | turn something into… |
+| je cite | and I quote |
+| la fibre capillaire | hair fibre |
+| retenir un polluant | trap a pollutant |
+| les huiles solaires / les hydrocarbures | suntan oils / hydrocarbons |
+| du pétrole / de l’essence | oil (petroleum) / gasoline |
+| un boudin absorbant | a long, tube-shaped absorbent barrier, called a boom |
+| une fois réalisés | once made |
+| revendre / commercialiser | resell or sell on / market |
+| une communauté de communes | a group of municipalities that share local services |
+| se déclarer intéressé | express interest |
+| un filet de pêche / les particules fines | a fishing net / fine particles |
+
+**One verb, three meanings.** *Les cheveux retiennent le pétrole.* — Hair traps oil. *J’ai retenu son nom.* — I remembered his name. *Un imprévu m’a retenu au bureau.* — Something unexpected kept me at the office. The object tells you which meaning fits.
+
+**Purpose, two ways.** Q39 used *afin de* followed by an infinitive. Here, compare *Il récupère les cheveux afin de protéger la mer* (he collects hair to protect the sea) with *Il les envoie afin qu’ils soient transformés* (he sends them away so they can be processed). The subject changes from *il* to *ils*, so use *afin que* with the subjunctive.
+
+**Three time clues.** *Depuis 30 ans* tells you how long he’s been a hairdresser. *Cela fait des années qu’il stocke…* says he’s been saving hair for years, without saying how many. *Dans quelques jours, pour la première fois* refers to his first shipment, not his first collection.
+
+**Reporting a claim.** *La fibre capillaire aurait…* signals a reported effect: hair fibres are said to have this property. The reporter attributes the figure of eight litres per kilogram to the speaker.
+
+### Listening strategies
+
+**Listening trick · What protects what?** Compare *protéger les cheveux de la pollution* (protect hair from pollution) with *protéger la mer de la pollution grâce aux cheveux* (use hair to protect the sea from pollution). The first makes hair the thing being protected; the second makes it the material doing the work. That reversal is the trap in C.
+
+**Hear it → recognize it:** *il stocke les cheveux qu’il coupe* + *sa collecte* → *il récupère les cheveux de ses clients*. *Retenir certains polluants* + *pollution marine* → *nettoyer les océans*. Together, these give **D**. You can identify the purpose even if *boudins* and *hydrocarbures* are unfamiliar.
+
+**Follow the material, not just the sale.** The report moves from *les cheveux* to *sa collecte*, then to *une barrière anti-pollution* and *ces boudins*. The finished product traps oil, not fish. As in Q28, the passive matters: *seront revendus* says the booms will be sold, not that Thierry personally sells fishing nets.
+
+## Test 40 · Q26 — Le français, une langue vivante
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Journaliste :** Étienne de Montetti, est-ce que selon vous le français est en danger aujourd'hui ?
+
+**Étienne :** Non, je ne pense pas. Je ne pense pas d'abord parce qu'il est parlé en France et puis dans de très grands pays francophones.
+
+Il évolue vite parce qu'il est soumis aujourd'hui beaucoup plus qu'hier évidemment à des influences. L'influence de l'anglais mais aussi à l'influence des nouvelles technologies, du SMS qui forment un nouveau vocabulaire.
+
+Donc c'est une langue qui évolue très très vite, on le voit, à chaque fois qu'un dictionnaire sort, des nouveaux mots arrivent, des nouvelles expressions arrivent, le rythme s'est accéléré, mais tout ça me semble-t-il est l'objet d'une langue vivante, simplement, et à charge pour les institutions diverses et variées de canaliser les choses pour aider la langue à à la fois évoluer et à garder sa structure et sa vitalité.
+
+**Question 26.** Quelles caractéristiques de la langue française évoque Étienne de Montétu ?
+
+*Note de transcription : la capture donne deux orthographes du nom de l’intervenant, « Montetti » et « Montétu ». Les deux sont conservées ici.*
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Interviewer:** Étienne de Montetti, do you think the French language is in danger today?
+
+**Étienne:** No, I don’t think so. I don’t think so, first of all because it’s spoken in France and also in some very large French-speaking countries.
+
+It’s changing quickly because it’s obviously subject to far more influences today than it was in the past. There’s the influence of English, but also that of new technologies and text messaging, which are creating a whole new vocabulary.
+
+So it’s a language that’s changing very, very quickly. You can see it every time a dictionary comes out: new words appear, new expressions appear. The pace has picked up. But it seems to me that all of this is simply what happens with a living language. And it’s up to the various institutions to guide those changes so that the language can both evolve and retain its structure and vitality.
+
+**Question 26.** What characteristics of the French language does Étienne de Montétu mention?
+
+</details>
+
+<details markdown="1">
+<summary>Q26 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Elle est aussi employée en informatique. | It’s also used in computing. |
+| B | Elle est en compétition avec l'anglais. | It’s competing with English. |
+| C | Elle est en perpétuelle transformation. | It’s constantly changing. |
+| D | Elle est protégée par l'État français. | It’s protected by the French government. |
+
+**Answer: C**
+
+**A.** Technology influences French vocabulary. That’s different from using French in computing.
+
+**B.** English influences French. The speaker doesn’t describe the two languages as rivals.
+
+**C.** *Il évolue vite* tells you French changes quickly. *À chaque fois qu’un dictionnaire sort* tells you it keeps changing. That’s what *en perpétuelle transformation* means.
+
+**D.** The speaker wants various institutions to guide change. He doesn’t say the French government protects the language.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| selon vous | in your opinion |
+| être en danger | be at risk |
+| un pays francophone | a French-speaking country |
+| évoluer / se transformer | evolve / change |
+| être soumis à des influences | be subject to influences |
+| aujourd’hui beaucoup plus qu’hier | far more today than in the past |
+| à chaque fois que… | every time… |
+| un dictionnaire sort | a dictionary comes out |
+| le rythme s’est accéléré | the pace has picked up |
+| me semble-t-il | it seems to me |
+| une langue vivante | a living language |
+| à charge pour les institutions de… | it’s up to the institutions to… |
+| canaliser les changements | steer or guide the changes |
+| à la fois… et… | both… and… |
+| garder sa structure et sa vitalité | retain its structure and vitality |
+| évoquer une caractéristique | mention a feature |
+| être en perpétuelle transformation | be constantly changing |
+
+**Speed and continuity are different clues.** *Elle évolue vite* means “It changes quickly.” *Elle ne cesse d’évoluer* means “It keeps changing.” For *en perpétuelle transformation*, listen for recurring evidence: every dictionary brings new words and expressions. A slower change could still be continuous.
+
+**A negative that means “keeps going.”** Compare *elle n’évolue plus* (it no longer changes) with *elle ne cesse d’évoluer* (it keeps changing). In the second sentence, the verb being negated is *cesser* (to stop). The language doesn’t stop changing.
+
+**One verb, three contexts.** *Je sors du bureau.* — I’m leaving the office. *Son film sort vendredi.* — Their film comes out on Friday. *Un nouveau dictionnaire vient de sortir.* — A new dictionary has just come out. Compare *venir de* in Q31.
+
+**Two uses of *fois*.** *Elle peut à la fois évoluer et garder sa structure.* — It can both evolve and retain its structure. *À chaque fois qu’un dictionnaire sort…* — Every time a dictionary comes out… One combines two ideas; the other signals repetition. Compare Q27: *pour la première fois* (for the first time) and *une fois réalisés* (once made).
+
+### Listening strategies
+
+**Listening trick · The interviewer’s question and the exam question differ.** *Le français est-il en danger ?* asks for a yes or no. *Quelles caractéristiques… ?* asks how the speaker describes French. After *donc*, he restates his main point: it’s a language that keeps changing.
+
+**Hear it → recognize it:** *il évolue* (*le français*) and *une langue qui évolue* refer to the same thing. *Évoluer* gives you *transformation*; *à chaque fois… de nouveaux mots, de nouvelles expressions* gives you *perpétuelle*. Together they point to **C. Elle est en perpétuelle transformation.**
+
+**Keep the relationship, not just the keyword.** Technology influences French; that doesn’t say how French is used in computing (A). English influences French; influence isn’t competition (B). Various institutions are tasked with guiding change; the speaker doesn’t specifically say the French state protects the language (D).
+
+## Test 40 · Q25 — Savoir ce qu’on mange
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Journaliste :** On a l'impression, en vous entendant, qu'on est en train de s'empoisonner chaque fois qu'on va à la cantine.
+
+**Intervenante :** Ce qui est inacceptable, c'est qu'il y a plein de substances qui sont invisibles à l'œil nu dans les aliments, que le consommateur ne peut pas choisir s'il va les avaler ou pas, puisque ça n'est pas indiqué sur les emballages, qu'on ne le sait pas, et que oui, c'est dangereux pour la santé. Donc, ce qu'on ne veut pas, c'est alimenter les peurs, mais encore faut-il.
+
+**Journaliste :** Un petit peu, là, quand même.
+
+**Intervenante :** Non, non, mais parce que la peur, la seule façon de ne pas l'alimenter, c'est de dire, eh bien oui, faisons ce qu'il faut pour qu'effectivement, quand on achète nos aliments, que ce soit au supermarché ou ailleurs, on n'ait pas à se poser la question des substances cachées qui peuvent être dangereuses pour notre santé. Voilà.
+
+**Question 25.** Que souhaite cette intervenante ?
+
+*Note de transcription : la phrase « mais encore faut-il » reste en suspens. La répartition des répliques autour de cette interruption est déduite du texte.*
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Interviewer:** Listening to you, you’d think we were poisoning ourselves every time we went to the cafeteria.
+
+**Speaker:** What’s unacceptable is that there are all sorts of substances in our food that we can’t see with the naked eye. Consumers can’t choose whether or not to swallow them because they’re not listed on the packaging. We don’t know they’re there. And yes, that’s dangerous for our health. So what we don’t want to do is fuel people’s fears, but we still need to…
+
+**Interviewer:** You’re doing that a little bit right now, though.
+
+**Speaker:** No, no, because the only way to avoid fuelling that fear is to say, well, yes, let’s do what it takes to make sure that when we buy our food, whether at the supermarket or elsewhere, we don’t have to wonder whether it contains hidden substances that could harm our health. That’s it.
+
+**Question 25.** What does this speaker want?
+
+</details>
+
+<details markdown="1">
+<summary>Q25 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Un meilleur contrôle des repas dans les cantines. | Better monitoring of meals in cafeterias. |
+| B | Une information complète pour le consommateur. | Full information for consumers. |
+| C | Une promotion des produits bons pour la santé. | Promotion of products that are good for your health. |
+| D | Une suppression des emballages en plastique. | An end to plastic packaging. |
+
+**Answer: B**
+
+**A.** The interviewer mentions the cafeteria. The speaker broadens the issue to food bought *au supermarché ou ailleurs*.
+
+**B.** *Ça n’est pas indiqué sur les emballages.* She wants people to know what’s in their food so they can choose for themselves.
+
+**C.** Health is why she cares. She wants information about ingredients, not a campaign promoting particular foods.
+
+**D.** She wants information on the packaging. She doesn’t call for the packaging to be removed or even mention plastic.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| en vous entendant | listening to you; from what you’re saying |
+| être en train de s’empoisonner | be in the process of poisoning oneself |
+| la cantine | a school or workplace cafeteria |
+| ce qui est inacceptable, c’est que… | what’s unacceptable is that… |
+| plein de substances | lots of substances |
+| invisible à l’œil nu | invisible to the naked eye |
+| avaler | swallow |
+| le consommateur / la consommatrice | the consumer |
+| être indiqué sur l’emballage | be listed on the packaging |
+| l’étiquette / l’étiquetage | the label / labelling |
+| alimenter les peurs | fuel people’s fears |
+| encore faut-il… | but we still need to…; that still requires… |
+| faire ce qu’il faut | do what it takes |
+| que ce soit au supermarché ou ailleurs | whether at the supermarket or elsewhere |
+| se poser la question de… | wonder about… |
+| faire un choix éclairé | make an informed choice |
+
+**Food or fuel?** *Les aliments* means food. *Alimenter* can mean feed, supply or fuel: *alimenter une ville en eau* (supply a town with water), *alimenter une rumeur* (fuel a rumour). In *la peur, la seule façon de ne pas l’alimenter*, the *l’* stands for *la peur*. Compare *les avaler*: *les* refers to the substances.
+
+**A small change in word order.** *On n’a pas à vérifier.* — We don’t have to check. *On n’a pas vérifié.* — We didn’t check. The first is about an obligation; the second is about a past action. Here, *pour qu’on n’ait pas à se poser la question* means “so we don’t have to wonder.” As in Q27, *pour que* takes the subjunctive: *on a* becomes *qu’on ait*.
+
+**Two kinds of “whether.”** *Choisir si on va les avaler ou pas* gives a choice: whether or not to consume them. *Que ce soit au supermarché ou ailleurs* says the same concern applies in either place. *Que ce soit en ligne ou en magasin, je compare les prix.* — Whether I’m shopping online or in a store, I compare prices.
+
+### Listening strategies
+
+**Listening trick · Turn the complaint into a request.** *Que souhaite cette intervenante ?* asks what she wants, even if she never says *je souhaite*. Listen for *ce qui est inacceptable*. What exactly is missing? Consumers can’t see the substances, the packaging doesn’t list them, and people can’t make an informed choice.
+
+**Hear it → recognize it:** *ça n’est pas indiqué sur les emballages* + *on ne le sait pas* → *indiquer clairement ce que contiennent les aliments* → **B. Une information complète pour le consommateur** (full information for consumers).
+
+**Keep the interviewer’s example separate from the speaker’s request.** As in Q26, the opening sets the scene. The interviewer says *cantine*, but the speaker says *au supermarché ou ailleurs*, so her concern goes beyond cafeteria meals (A). Health is the reason she cares, not a request to promote healthy foods (C). She wants information **on** the packaging, not the removal of plastic packaging (D).
+
+**Recover after an interruption.** If you lose the thread after *mais encore faut-il…*, pick it up at *faisons ce qu’il faut pour que…* and listen for the result: *on n’ait pas à se poser la question*. The shopping locations in between can wait.
+
+## Test 40 · Q24 — Les vacances dans les Laurentides
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Femme :** Qu'est-ce que tu veux faire pour les prochaines vacances? Il faut qu'on s'organise.
+
+**Interlocuteur :** Oui, sinon ce sera difficile de trouver un chalet disponible. J'aimerais bien aller dans les Laurentides. Les vaillants cours y seront tout le mois d'août.
+
+**Femme :** Oh non! On y passe tous nos étés depuis dix ans.
+
+**Question 24.** Pourquoi la femme refuse-t-elle d'aller dans les Laurentides ?
+
+*Note de transcription : « Les vaillants cours » désigne probablement la famille Vaillancourt, nom donné dans la réponse B.*
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Woman:** What do you want to do for our next vacation? We need to start making plans.
+
+**Other speaker:** Yes, otherwise it’ll be hard to find a cottage that’s available. I’d really like to go to the Laurentians. The Vaillancourts will be there for the whole month of August.
+
+**Woman:** Oh no! We’ve spent every summer there for the past ten years.
+
+**Question 24.** Why doesn’t the woman want to go to the Laurentians?
+
+</details>
+
+<details markdown="1">
+<summary>Q24 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Parce qu'elle craint les grosses chaleurs de l'été. | Because she dreads the intense summer heat. |
+| B | Parce qu'elle pense que les Vaillancourt sont ennuyeux. | Because she thinks the Vaillancourts are boring. |
+| C | Parce qu'elle souhaite changer de destination estivale. | Because she wants to go somewhere different this summer. |
+| D | Parce qu'elle trouve les chalets inconfortables. | Because she finds the cottages uncomfortable. |
+
+**Answer: C**
+
+**A.** Summer tells you when they travel. There’s no mention of heat or the weather.
+
+**B.** The family’s name comes just before *Oh non !* Listen to what follows: she objects to repeating the trip, not to the people.
+
+**C.** *Oh non !* tells you how she feels about spending every summer there for ten years. She wants to go somewhere else.
+
+**D.** The concern is finding a cottage that’s available, not whether it’s comfortable.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| les prochaines vacances | the next vacation |
+| il faut qu’on s’organise | we need to start making plans |
+| sinon | otherwise |
+| un chalet disponible | an available cottage |
+| j’aimerais bien… | I’d really like to… |
+| les Laurentides | the Laurentians |
+| y passer ses vacances | spend one’s vacation there |
+| tout le mois d’août | the whole month of August |
+| tous les étés / tous nos étés | every summer / all our summers |
+| depuis dix ans | for the past ten years |
+| craindre les grosses chaleurs | dread intense heat |
+| trouver quelqu’un ennuyeux | find someone boring |
+| une destination estivale | a summer destination |
+| changer de destination | choose a different destination |
+
+**One word changes the calendar.** *On y passe tout l’été.* — We spend the whole summer there. *On y passe tous les étés.* — We spend every summer there. Here, *tout le mois d’août* tells you how long the Vaillancourts will stay, while *tous nos étés* tells you how often the speakers go back.
+
+**Unpack *on y passe*.** As in Q29 (*j’y vais*), *y* means “there.” Replace it with *dans les Laurentides*: *On passe tous nos étés dans les Laurentides.* With a time expression, *passer* means “spend”: *J’ai passé deux semaines à Québec.* — I spent two weeks in Quebec City. Compare Q30: *Comment ça s’est passé ?* — How did it go?
+
+**A familiar noun inside a formal adjective.** *Une destination estivale* → *un endroit où l’on va en été*. Compare *les vacances d’été* and *la période estivale* (the summer season). *La saison hivernale* is the winter season.
+
+**Two meanings of *trouver*.** *Trouver un chalet disponible* means find an available cottage. *Trouver les chalets inconfortables* means think the cottages are uncomfortable. Compare *J’ai trouvé un hôtel* (I found a hotel) and *J’ai trouvé cet hôtel trop cher* (I thought that hotel was too expensive).
+
+### Listening strategies
+
+**Listening trick · Supply the missing *parce que*.** *Oh non ! [Parce qu’]on y passe tous nos étés depuis dix ans.* The reaction gives you the refusal; the next sentence explains it. The woman never says *je veux aller ailleurs*, but that’s the idea behind **C. Parce qu’elle souhaite changer de destination estivale.**
+
+**Hear it → recognize it:** *y* → the same place; *tous nos étés* → every summer; *depuis dix ans* → a long-standing habit. Compare *Oh oui ! On y passe tous nos étés depuis dix ans.* With enthusiasm, the same routine could be a reason to go back. It’s *Oh non !* that makes it an objection.
+
+**Don’t invent an opinion.** Summer doesn’t imply a fear of heat (A). The Vaillancourts are mentioned just before the refusal, but she says nothing about their personalities (B). Availability is a booking issue, not a judgment about comfort (D). Listen to the words after her reaction before deciding what prompted it.
+
+## Test 40 · Q23 — Deux parents aux fourneaux
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Reportage :** Nous allons ce matin dans le Rhône, un sourcieux Lémy. Dans cette commune de 2027 habitant au cœur des monts du Lyonnais, l'école a accepté de confier la gestion du restaurant scolaire à l'association des parents d'élèves. Ainsi, deux parents se sont mis au fourneau.
+
+**Question :** Ce sont deux pères, deux mères ?
+
+**Réponse :** Eh bien, il y a une maman et un papa. Patrice Michalon est cuisinier de métier, il est accompagné de Virginie Siena et leurs deux enfants sont scolarisés dans l'école.
+
+Alors, Alors tous les deux en avaient assez de voir leur petit se bourrer de gâteaux après la cantine. C'est ainsi qu'ils ont eu l'idée de s'associer pour reprendre en main la restauration.
+
+**Question 23.** Que font ces deux parents ?
+
+*Note de transcription : « un sourcieux Lémy » semble désigner la commune de Sourcieux-les-Mines. La capture indique « au fourneau » ; l’expression courante s’écrit « se mettre aux fourneaux ».*
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Reporter:** This morning we’re heading to Sourcieux-les-Mines in the Rhône. In this town of 2,027 people in the heart of the Monts du Lyonnais, the school has agreed to put the parents’ association in charge of running the school cafeteria. So two parents have taken over the cooking.
+
+**Question:** Are they two dads or two mums?
+
+**Answer:** Well, there’s one mum and one dad. Patrice Michalon is a cook by trade. He’s joined by Virginie Siena, and their two children attend the school.
+
+Well, they’d both had enough of seeing their little ones stuff themselves with cakes after lunch at school. That’s how they got the idea of teaming up to take charge of the school meal service.
+
+**Question 23.** What do these two parents do?
+
+*The town’s name is a likely reading of the unclear phrase in the screenshot.*
+
+</details>
+
+<details markdown="1">
+<summary>Q23 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Ils créent des recettes de gâteaux. | They create cake recipes. |
+| B | Ils donnent des cours de cuisine. | They teach cooking classes. |
+| C | Ils préparent les repas de la cantine. | They prepare the school cafeteria meals. |
+| D | Ils proposent une restauration bio. | They offer organic meals. |
+
+**Answer: C**
+
+**A.** The children eat the cakes. Nothing suggests that the parents are creating cake recipes.
+
+**B.** Patrice is a professional cook working in a school. He isn’t described as teaching anyone to cook.
+
+**C.** *Se mettre aux fourneaux* means to start cooking. *Le restaurant scolaire* tells you they’re preparing cafeteria meals.
+
+**D.** Taking charge of the meal service tells you who cooks, not whether the ingredients are organic.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| une commune / un habitant | a municipality / a resident |
+| au cœur de… | in the heart of… |
+| confier la gestion de quelque chose à quelqu’un | put someone in charge of running something |
+| le restaurant scolaire / la cantine | the school cafeteria |
+| l’association des parents d’élèves | the parents’ association |
+| se mettre aux fourneaux | start cooking; take charge of the cooking |
+| être cuisinier de métier | be a cook by trade |
+| être scolarisé dans une école | attend a school |
+| en avoir assez de… | have had enough of… |
+| se bourrer de gâteaux | stuff oneself with cakes |
+| c’est ainsi que… | that’s how… |
+| s’associer pour… | team up to… |
+| reprendre en main | take charge of; get back under control |
+| la restauration scolaire | the school meal service |
+| une restauration bio | a meal service offering organic food |
+
+**From the stove to the action.** *Un fourneau* is a stove. *Ce soir, c’est moi qui me mets aux fourneaux !* — I’m doing the cooking tonight! *Se mettre à* also works with a verb: *Elle s’est mise à cuisiner* (she started cooking) or *Il s’est mis à pleuvoir* (it started raining).
+
+**Listen for *en*.** *J’ai assez de pain* means “I have enough bread.” *J’en ai assez de faire la queue* means “I’m fed up with waiting in line.” *Ils en avaient assez de voir…* tells you what the parents were tired of seeing. Compare Q24: the woman’s *Oh non !* implied she wanted a change; here the frustration is explicit.
+
+**One word, two fields.** *La restauration d’un tableau* means restoring a painting. *Travailler dans la restauration* means working in food service. Here *restaurant scolaire*, *cuisinier* and *cantine* tell you which meaning fits. *Bio* means organic, as in Q37, but no one says the food here is organic.
+
+### Listening strategies
+
+**Listening trick · Separate the action from the motivation.** *Que font ces deux parents ?* asks what the parents do. *Deux parents se sont mis au fourneau* supplies the action. *Ils en avaient assez de voir…* explains why. The cake detail would matter much more if the question began with *Pourquoi… ?*
+
+**Hear it → recognize it:** *se mettre aux fourneaux* → *préparer les repas* (cook the meals); *le restaurant scolaire* → *la cantine* (the school cafeteria). Together they give **C. Ils préparent les repas de la cantine.**
+
+**Follow the subject, especially after *voir*.** In *les parents voient les enfants manger des gâteaux*, the parents see and the children eat. Nobody creates cake recipes (A). A professional cook isn’t necessarily teaching cooking classes (B), and taking over a meal service tells you nothing about whether the food is organic (D).

@@ -1,17 +1,17 @@
 {% load static %}/* Heureux service worker — offline app shell. */
-var CACHE = "heureux-v344";
+var CACHE = "heureux-v346";
 var SHELL = [
   "{% url 'offline' %}",
-  "{% static 'study/css/app.css' %}?v=351",
+  "{% static 'study/css/app.css' %}?v=352",
   "{% static 'study/js/theme-init.js' %}?v=11",
   "{% static 'study/js/audio/speech.js' %}?v=7",
   "{% static 'study/js/audio/audio-pin.js' %}?v=12",
-  "{% static 'study/js/audio/narration.js' %}?v=8",
+  "{% static 'study/js/audio/narration.js' %}?v=10",
   "{% static 'study/js/expression/eo/tache_3/audio-preparation.js' %}?v=11",
-  "{% static 'study/js/expression/eo/tache_3/eo3-audio.js' %}?v=22",
+  "{% static 'study/js/expression/eo/tache_3/eo3-audio.js' %}?v=24",
   "{% static 'study/js/expression/eo/tache_3/eo3-cached-reader.js' %}?v=5",
   "{% static 'study/js/review/flashcards.js' %}?v=7",
-  "{% static 'study/js/app.js' %}?v=86",
+  "{% static 'study/js/app.js' %}?v=87",
   "{% static 'study/js/reader.js' %}?v=3",
   "{% static 'study/js/offline-store.js' %}?v=2",
   "{% static 'study/js/offline.js' %}?v=3",

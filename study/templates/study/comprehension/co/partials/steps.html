@@ -1,0 +1,16 @@
+<nav class="co-step" aria-label="Navigation entre les questions">
+  {% if previous_number %}
+    <a class="btn btn--icon" aria-label="Question précédente, Q{{ previous_number }}" href="{% if attempt %}{% url test.question_route test.slug attempt.pk previous_number %}{% if attempt.status == 'completed' %}?correction=1{% endif %}{% else %}{% url test.study_route test.slug previous_number %}{% endif %}">
+      {% include "study/shared/partials/ui_icon.html" with name="arrow-left" only %}
+    </a>
+  {% endif %}
+  {% if attempt.status == 'completed' %}
+    <a class="btn btn--primary" href="{% url test.results_route test.slug attempt.pk %}">Voir mes résultats {% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</a>
+  {% elif next_number %}
+    <a class="btn{% if answer %} btn--primary{% endif %}" href="{% if attempt %}{% url test.question_route test.slug attempt.pk next_number %}{% else %}{% url test.study_route test.slug next_number %}{% endif %}">
+      {% if answer %}Question suivante{% else %}Passer{% endif %} · Q{{ next_number }} {% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}
+    </a>
+  {% else %}
+    <a class="btn" href="{% url test.detail_route test.slug %}">Retour au test</a>
+  {% endif %}
+</nav>

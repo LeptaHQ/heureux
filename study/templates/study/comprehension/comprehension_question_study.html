@@ -30,7 +30,7 @@
         <div class="spine-label">{{ test.source_label }}</div>
         <p class="spine-text ce-study-passage">{{ question.passage_fr }}</p>
         {% if test.mode == "orale" %}
-          {% include "study/comprehension/co/partials/comprehension_audio_reader.html" with question=question request=request only %}
+          {% include "study/audio/partials/timed_player.html" with device=question request=request only %}
         {% endif %}
         {% if question.prompt_en or question.passage_en %}
           <details class="ce-study-translation">

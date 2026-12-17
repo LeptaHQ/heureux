@@ -625,7 +625,7 @@ def export_account(request):
                 "answers": [
                     {
                         "question_key": answer.question.content_key,
-                        "selected_choice": answer.selected_choice.letter,
+                        "selected_choice": answer.selected_letter,
                         "is_correct": answer.is_correct,
                         "question_snapshot": answer.question_snapshot,
                         "submitted_at": answer.submitted_at,

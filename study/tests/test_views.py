@@ -250,7 +250,7 @@ class PWATests(TestCase):
 
         comprehension_pages = (
             "comprehension/comprehension_group.html",
-            "comprehension/co/comprehension_oral_overview.html",
+            "comprehension/co/base.html",
             "comprehension/ce/comprehension_overview.html",
             "comprehension/comprehension_question.html",
             "comprehension/comprehension_question_study.html",
@@ -450,7 +450,7 @@ class SmokeTests(TestCase):
             written_overview,
             reverse("study:comprehension_vocabulary"),
         )
-        self.assertContains(
+        self.assertNotContains(
             oral_overview,
             reverse("study:comprehension_oral_vocabulary"),
         )
@@ -976,7 +976,8 @@ class SmokeTests(TestCase):
             reverse("study:comprehension_oral_overview"),
         )
         self.assertContains(response, "8 lots")
-        self.assertContains(response, "2 groupes")
+        self.assertNotContains(response, "2 groupes")
+        self.assertContains(response, "1 test disponible")
         self.assertNotContains(response, "Parcours en préparation")
         self.assertContains(
             response,

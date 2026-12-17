@@ -60,7 +60,7 @@
       </header>
       <div class="ce-passage-card__text">{{ question.passage_fr }}</div>
       {% if test.mode == "orale" %}
-        {% include "study/comprehension/co/partials/comprehension_audio_reader.html" with question=question embedded=True request=request only %}
+        {% include "study/audio/partials/timed_player.html" with device=question request=request only %}
       {% endif %}
     </article>
 

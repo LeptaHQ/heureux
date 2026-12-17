@@ -1,0 +1,7 @@
+<button class="subject-audio-toggle" type="button" data-annotation-exclude data-eo3-toggle="{{ player_id }}" aria-pressed="false"
+  {% if target %}data-co-audio-target="{{ target }}" data-co-audio-label="{{ label }}" aria-label="Écouter {{ label }}" title="Écouter {{ label }}" disabled
+  {% elif audio.ready or audio.on_demand %}aria-label="Écouter la réponse" title="Écouter la réponse"
+  {% elif audio.prepare_url %}data-eo3-unavailable aria-label="Préparer le premier extrait audio" title="Préparer le premier extrait audio : confirmation du coût requise."
+  {% else %}data-eo3-unavailable aria-label="Écouter la réponse : narration indisponible" title="{{ audio.sample_issue|default:'La narration de cette réponse n’est pas encore prête.' }}" disabled{% endif %}>
+  <svg class="subject-audio-toggle__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path data-eo3-play-icon d="m8 5 11 7-11 7z" fill="currentColor" stroke="none"/><path data-eo3-pause-icon d="M8 5v14M16 5v14" stroke-width="3"/></svg>
+</button>

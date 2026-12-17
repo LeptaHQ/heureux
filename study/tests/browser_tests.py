@@ -16451,12 +16451,17 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         Command()._import_comprehension_tests([test])
         self.page.set_viewport_size({"width": 1280, "height": 844})
         self.page.goto(self.live_server_url + reverse("study:comprehension_oral_overview"))
-        self.page.get_by_role("link", name="Ouvrir le test").click()
+        expect(self.page.locator("html")).to_have_attribute("data-collection-view-mode", "table")
+        batch = self.page.locator("[data-comprehension-batch-group]").first
+        batch.locator(":scope > summary").click()
+        expect(batch.locator(".ce-group-test-row")).to_have_count(5)
+        expect(batch.locator(".collection-table-header--tests")).to_be_visible()
+        batch.get_by_role("link", name="Découvrir le test").click()
         expect(self.page.locator(".co-track")).to_have_count(39)
         self.assertNotIn("Le français, une langue vivante", self.page.content())
         self.assert_no_horizontal_overflow()
         self.page.get_by_role("button", name="Pratiquer ce test").click()
-        expect(self.page.locator("h1")).to_have_text("Question 39")
+        expect(self.page.locator("h1")).to_have_text("Question 1")
         self.page.get_by_role("link", name="Question 26", exact=True).click()
         expect(self.page.locator("h1")).to_have_text("Question 26")
         title = "Q26 — Le français, une langue vivante"
@@ -16492,10 +16497,10 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(self.page.locator(".co-notebook table").first).to_be_visible()
         self.assert_no_horizontal_overflow()
         self.page.get_by_role("link", name="Question suivante").click()
-        expect(self.page.locator("h1")).to_have_text("Question 25")
-        self.assertNotIn("Savoir ce qu’on mange", self.page.content())
+        expect(self.page.locator("h1")).to_have_text("Question 27")
+        self.assertNotIn("Des cheveux contre la pollution marine", self.page.content())
         self.page.get_by_role("button", name="Voir la réponse").click()
-        expect(self.page.locator("h1")).to_have_text("Q25 — Savoir ce qu’on mange")
+        expect(self.page.locator("h1")).to_have_text("Q27 — Des cheveux contre la pollution marine")
         expect(self.page.get_by_role("status").filter(has_text="0 point")).to_be_visible()
         expect(self.page.locator("button.co-choice")).to_have_count(0)
         self.assert_no_horizontal_overflow()
@@ -16505,7 +16510,14 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         picture = self.page.locator(".co-picture")
         expect(picture).to_be_visible()
         self.assertTrue(picture.evaluate("image => image.decode().then(() => image.naturalWidth > 0)"))
-        expect(self.page.locator("button.co-choice")).to_have_text(list("ABCD"))
+        choices = self.page.locator("button.co-choice")
+        expect(choices).to_have_text(list("ABCD"))
+        for width in (1280, 390, 320):
+            self.page.set_viewport_size({"width": width, "height": 844})
+            boxes = choices.evaluate_all("buttons => buttons.map(button => button.getBoundingClientRect())")
+            for previous, current in zip(boxes, boxes[1:]):
+                self.assertEqual(current["left"], previous["left"])
+                self.assertGreaterEqual(current["top"], previous["bottom"])
         self.assertNotIn("anniversaire", self.page.locator("main").inner_text())
         expect(navigator.locator("[aria-current]")).to_be_in_viewport(ratio=0.99)
         self.assert_no_horizontal_overflow()
@@ -16516,6 +16528,37 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.get_by_text("Traduction anglaise", exact=True).click()
         expect(self.page.get_by_text("C. Happy birthday, Mum.", exact=True)).to_have_count(1)
         self.assert_no_horizontal_overflow()
+
+    def test_listening_batch_actions_keep_the_test_visible_and_reset_progress(self):
+        test = factories.make_comprehension_test(mode=ComprehensionMode.ORALE, question_count=39)
+        factories.make_comprehension_attempt(user=self.user, test=test, answered_questions=2)
+        self.page.goto(self.live_server_url + reverse("study:comprehension_oral_overview"))
+        batch = self.page.locator("[data-comprehension-batch-group]").first
+        row = batch.locator(".comprehension-progress-row")
+        for mode in ("Cartes", "Tableau"):
+            self.page.get_by_role("button", name=mode, exact=True).click()
+            batch.locator(":scope > summary").click()
+            expect(row.get_by_role("link", name="Continuer Test 1 · Q3")).to_be_visible()
+            for width in (1280, 768, 540, 450, 390, 320):
+                self.page.set_viewport_size({"width": width, "height": 844})
+                self.assert_no_horizontal_overflow()
+                self.assertTrue(row.evaluate("""row => {
+                    const controls = [...row.querySelectorAll('button, .icon-button')];
+                    return controls.every(control => {
+                        const rect = control.getBoundingClientRect();
+                        return control.contains(document.elementFromPoint(
+                            rect.left + rect.width / 2, rect.top + rect.height / 2
+                        ));
+                    });
+                }"""), (mode, width))
+        row.get_by_role("checkbox").click()
+        expect(batch.locator(".t1-theme__meta .progress-status")).to_have_text("1/1")
+        expect(row.get_by_role("checkbox")).to_be_checked()
+        row.get_by_role("button", name="Remettre ce test à commencer").click()
+        expect(row.locator(".progress-status")).to_have_text("À commencer")
+        expect(row.get_by_role("checkbox")).not_to_be_checked()
+        expect(row.get_by_role("link", name="Découvrir le test")).to_be_visible()
+        expect(batch.locator(".t1-theme__meta .progress-status")).to_have_text("0/1")
 
     def test_comprehension_rows_keep_status_visible_on_narrow_phones(self):
         self.disable_service_worker()
@@ -17796,14 +17839,14 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             question_count=2,
             mode=ComprehensionMode.ORALE,
         )
-        first = test.questions.get(number=2)
+        first = test.questions.get(number=1)
 
         self.page.goto(
             self.live_server_url
             + reverse("study:comprehension_oral_test", args=[test.slug])
         )
         self.page.get_by_role("button", name="Pratiquer ce test").click()
-        self.page.get_by_role("heading", name="Question 2").wait_for()
+        self.page.get_by_role("heading", name="Question 1").wait_for()
         marker = self.page.locator(
             ".co-sheet [data-question-study-button]"
         )
@@ -17828,7 +17871,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.assert_no_horizontal_overflow()
 
         # Answering keeps the marker: it is question state, not attempt state.
-        self.page.locator(".co-choice", has_text="Choix A français 2").click()
+        self.page.locator(".co-choice", has_text="Choix A français 1").click()
         self.page.get_by_text("Bonne réponse").first.wait_for()
         self.assertEqual(
             self.page.locator(
@@ -17838,8 +17881,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         )
 
         self.page.get_by_role("link", name="Question suivante").click()
-        self.page.get_by_role("heading", name="Question 1").wait_for()
-        self.page.locator(".co-choice", has_text="Choix A français 1").click()
+        self.page.get_by_role("heading", name="Question 2").wait_for()
+        self.page.locator(".co-choice", has_text="Choix A français 2").click()
         self.page.get_by_role("link", name="Voir mes résultats").click()
         self.page.get_by_role("heading", name=test.title).wait_for()
         self.assertIn(

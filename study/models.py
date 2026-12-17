@@ -1327,6 +1327,7 @@ class ComprehensionAttempt(models.Model):
         db_index=True,
     )
     current_question = models.PositiveSmallIntegerField(default=1)
+    counts_for_progress = models.BooleanField(default=True, db_default=True)
     score = models.PositiveSmallIntegerField(null=True, blank=True)
     total_questions = models.PositiveSmallIntegerField(default=0)
     content_snapshot = models.JSONField(default=dict, blank=True)

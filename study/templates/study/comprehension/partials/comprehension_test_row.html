@@ -24,6 +24,12 @@ by the written and oral comprehension pages.
       {% elif test and not test.is_published and test.is_accessible %}
         <span class="ce-group-test-row__progress-copy">Indisponible</span>
       {% elif test.active_attempt and test.active_answered_count or test.active_attempt and not test.explicitly_completed %}
+        {% if test.mode == "orale" %}
+          <a class="icon-button" href="{% url test.question_route test.slug test.active_attempt.pk test.active_attempt.current_question %}"
+             aria-label="Continuer {{ test.title }} · Q{{ test.active_attempt.current_question }}" title="Continuer">
+            {% include "study/shared/partials/ui_icon.html" with name="play" only %}
+          </a>
+        {% endif %}
         <span class="ce-group-test-row__progress-copy">{{ test.active_answered_count }}/{{ test.attempt_question_count }}</span>
         <progress class="ce-group-test-row__progress" value="{{ test.active_answered_count }}" max="{{ test.attempt_question_count }}" aria-label="Progression : {{ test.active_answered_count }} sur {{ test.attempt_question_count }} questions"></progress>
       {% elif test.best_attempt %}
@@ -42,6 +48,9 @@ by the written and oral comprehension pages.
           <span
             class="progress-status progress-status--{{ test.progress.status }}"
             data-comprehension-progress-status="{{ test.pk }}">{{ test.progress.label }}</span>
+          {% if test.mode == "orale" %}
+            {% include "study/expression/partials/subject_status_reset_form.html" with reset_test=test subject_label=test.title return_to=request.get_full_path %}
+          {% endif %}
           {% include "study/comprehension/partials/comprehension_completion_form.html" with test=test refresh=True %}
           <span class="subject-collection__arrow ce-group-test-row__arrow" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</span>
         </div>

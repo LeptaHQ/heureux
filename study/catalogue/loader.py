@@ -3866,7 +3866,8 @@ def _parse_listening_notebook(path: Path, slug: str) -> Tuple[ComprehensionQuest
         )
     if not questions or len(clues) != len(questions):
         raise ValueError(f"{path.name} listening clues and questions do not match")
-    return tuple(questions)
+    # The notebook is reviewed backwards; practice follows exam order.
+    return tuple(reversed(questions))
 
 
 def _parse_comprehension_source(

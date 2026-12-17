@@ -3810,7 +3810,10 @@ html[data-collection-view-mode="table"]
     3.5rem
     minmax(7.25rem, 0.34fr)
     minmax(18rem, 1fr)
-    minmax(8rem, 0.48fr);
+    var(--test-status-width, minmax(8rem, 0.48fr));
+}
+.collection-table--tests:has([data-comprehension-reset-form]) {
+  --test-status-width: 14rem;
 }
 .collection-table--phrases {
   --collection-table-columns: minmax(10rem, 0.85fr) minmax(9rem, 0.7fr) minmax(0, 1.5fr);
@@ -4751,7 +4754,7 @@ html[data-collection-view-mode="table"] .review-batches {
       3.5rem
       minmax(7rem, 0.4fr)
       minmax(11rem, 1fr)
-      4rem;
+      var(--test-status-width, 4rem);
   }
   html[data-collection-view-mode="table"]
     .collection-table--revisit
@@ -15987,8 +15990,7 @@ html[data-collection-view-mode="table"]
   z-index: 2;
   pointer-events: none;
 }
-.comprehension-progress-row .comprehension-completion-check,
-.comprehension-progress-row .comprehension-completion-check * {
+.comprehension-progress-row :is(.comprehension-completion-check, .subject-status-reset, .icon-button) {
   pointer-events: auto;
 }
 .comprehension-progress-row:hover {
@@ -16003,6 +16005,34 @@ html[data-collection-view-mode="table"]
   align-items: center;
   justify-content: flex-start;
   gap: 0.4rem;
+}
+@media (max-width: 640px) {
+  .collection-table--tests:has([data-comprehension-reset-form]) {
+    --test-status-width: 8.5rem;
+  }
+}
+@media (max-width: 520px) {
+  html[data-collection-view-mode="table"] .ce-group-test-row:has([data-comprehension-reset-form]) {
+    column-gap: 0.4rem;
+  }
+  html[data-collection-view-mode="table"] .ce-group-test-row > .ce-group-test-row__progress-cell:has(.icon-button) {
+    padding: 0;
+  }
+}
+@media (max-width: 440px) {
+  html:not([data-collection-view-mode="table"]) .ce-group-test-row:has([data-comprehension-reset-form]) {
+    grid-template-columns: 2.25rem auto minmax(0, 1fr);
+  }
+  html:not([data-collection-view-mode="table"]) .ce-group-test-row:has([data-comprehension-reset-form]) > .ce-group-test-row__status-cell {
+    grid-column: 2 / -1;
+  }
+  html:not([data-collection-view-mode="table"]) .ce-group-test-row:has([data-comprehension-reset-form]) > .ce-group-test-row__facts {
+    grid-column: 1 / 3;
+    grid-row: 2;
+  }
+  html:not([data-collection-view-mode="table"]) .ce-group-test-row:has([data-comprehension-reset-form]) > .ce-group-test-row__progress-cell {
+    grid-column: 3;
+  }
 }
 .ce-results-hero__actions .explicit-completion-control {
   width: 100%;

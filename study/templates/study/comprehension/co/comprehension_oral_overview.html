@@ -11,31 +11,10 @@
       </a>
     </div>
   </header>
-  {% for test in tests %}
-    <article class="co-cover">
-      <div>
-        <p class="eyebrow">{% include "study/shared/partials/ui_icon.html" with name="headphones" only %} {{ test.active_question_count }} questions</p>
-        <h2><a href="{% url test.detail_route test.slug %}">{{ test.title }}</a></h2>
-        <p>{{ test.description }}{% if test.best_attempt %} · Meilleur score : {{ test.best_attempt.percentage }} %{% endif %}</p>
-      </div>
-      <div class="co-actions">
-        {% if test.active_attempt %}
-          <a class="btn btn--primary" href="{% url test.question_route test.slug test.active_attempt.pk test.active_attempt.current_question %}">Continuer · {{ test.active_answered_count }}/{{ test.attempt_question_count }}</a>
-        {% endif %}
-        <a class="btn{% if not test.active_attempt %} btn--primary{% endif %}" href="{% url test.detail_route test.slug %}">
-          Ouvrir le test {% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}
-        </a>
-      </div>
-    </article>
-  {% empty %}
+  {% if groups %}
+    {% include "study/shared/partials/collection_view_toggle.html" %}
+    {% include "study/comprehension/partials/comprehension_batch_collection.html" with groups=groups batch_icon="headphones" accent="var(--co-teal)" %}
+  {% else %}
     <p class="empty">Aucun test disponible.</p>
-  {% endfor %}
-  {% if archives %}
-    <details class="co-archive">
-      <summary>Historique des anciens tests</summary>
-      {% for test in archives %}
-        <a href="{% url test.detail_route test.slug %}">{{ test.title }} · Archivé <span>Voir l’historique</span></a>
-      {% endfor %}
-    </details>
   {% endif %}
 {% endblock %}

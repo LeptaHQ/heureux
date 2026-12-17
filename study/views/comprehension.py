@@ -33,12 +33,7 @@ from ..models import (
 from study.review.progress import progress_summary
 
 COMPREHENSION_GROUP_SIZE = 5
-
-
-COMPREHENSION_GROUP_COUNTS = {
-    ComprehensionMode.ECRITE: 8,
-    ComprehensionMode.ORALE: 2,
-}
+WRITTEN_GROUP_COUNT = 8
 
 COMPREHENSION_GROUP_LABELS = {
     ComprehensionMode.ECRITE: "Batch",
@@ -72,14 +67,6 @@ COMPREHENSION_ROUTE_NAMES = {
         "study_list": "study:comprehension_oral_study_list",
     },
 }
-
-
-def _comprehension_group_count(mode):
-    return COMPREHENSION_GROUP_COUNTS.get(mode, 0)
-
-
-def _question_order(mode):
-    return "-number" if mode == ComprehensionMode.ORALE else "number"
 
 
 def _comprehension_study_marked_ids(user, question_ids):
@@ -239,10 +226,13 @@ def _comprehension_test_cards(
     )
     for test in tests:
         _prepare_comprehension_test(test)
+        current_attempts = [
+            attempt for attempt in test.user_attempts if attempt.counts_for_progress
+        ]
         test.active_attempt = next(
             (
                 attempt
-                for attempt in test.user_attempts
+                for attempt in current_attempts
                 if attempt.status == ComprehensionAttemptStatus.IN_PROGRESS
             ),
             None,
@@ -252,12 +242,11 @@ def _comprehension_test_cards(
             for attempt in test.user_attempts
             if attempt.status == ComprehensionAttemptStatus.COMPLETED
         ]
-        test.latest_attempt = (
-            test.completed_attempts[0] if test.completed_attempts else None
-        )
+        completed = [attempt for attempt in test.completed_attempts if attempt.counts_for_progress]
+        test.latest_attempt = completed[0] if completed else None
         test.best_attempt = max(
             (
-                attempt for attempt in test.completed_attempts
+                attempt for attempt in completed
                 if test.mode != ComprehensionMode.ORALE
                 or attempt.total_questions == test.active_question_count
             ),
@@ -277,7 +266,7 @@ def _comprehension_test_cards(
             explicitly_completed=(
                 test.pk in explicitly_completed_test_ids
             ),
-            has_activity=bool(test.user_attempts),
+            has_activity=bool(current_attempts),
         )
     return tests
 
@@ -394,7 +383,7 @@ def _comprehension_summary(user):
             ),
             attempt_count=Count(
                 "attempts",
-                filter=Q(attempts__user=user),
+                filter=Q(attempts__user=user, attempts__counts_for_progress=True),
                 distinct=True,
             ),
             has_explicit_completion=Exists(
@@ -439,11 +428,12 @@ def _comprehension_summary(user):
         ComprehensionAttempt.objects.filter(
             user=user,
             status=ComprehensionAttemptStatus.COMPLETED,
+            counts_for_progress=True,
             score__isnull=False,
             total_questions__gt=0,
         ).filter(
             Q(test__mode=ComprehensionMode.ECRITE)
-            | Q(test__is_active=True, total_questions=F("test__expected_question_count"))
+            | Q(test__is_active=True, test__is_published=True, total_questions=F("test__expected_question_count"))
         ).values_list("test__mode", "score", "total_questions")
     ):
         percentage = round(100 * score / total_questions)
@@ -457,8 +447,7 @@ def _comprehension_summary(user):
         for test in tests
         if (
             (test.is_active and test.is_published)
-            or test.has_activity
-            or test.explicitly_completed
+            or (test.mode == ComprehensionMode.ECRITE and (test.has_activity or test.explicitly_completed))
         )
     ]
     written_tests = [
@@ -467,23 +456,19 @@ def _comprehension_summary(user):
     oral_tests = [
         test for test in tests if test.mode == ComprehensionMode.ORALE
     ]
-    current_oral = [test for test in oral_tests if test.is_active and test.is_published]
-    if current_oral:
-        oral_tests = current_oral
-        tests = written_tests + oral_tests
     summary = _comprehension_mode_summary(
         tests,
-        group_count=_comprehension_group_count(ComprehensionMode.ECRITE),
+        group_count=WRITTEN_GROUP_COUNT,
         best_percentage=max(best_by_mode.values(), default=None),
     )
     summary["ecrite"] = _comprehension_mode_summary(
         written_tests,
-        group_count=_comprehension_group_count(ComprehensionMode.ECRITE),
+        group_count=WRITTEN_GROUP_COUNT,
         best_percentage=best_by_mode.get(ComprehensionMode.ECRITE),
     )
     summary["orale"] = _comprehension_mode_summary(
         oral_tests,
-        group_count=_comprehension_group_count(ComprehensionMode.ORALE),
+        group_count=_comprehension_group_count(ComprehensionMode.ORALE, oral_tests),
         best_percentage=best_by_mode.get(ComprehensionMode.ORALE),
     )
     return summary
@@ -500,6 +485,12 @@ def comprehension_hub(request):
 
 def _comprehension_group_number(test_number):
     return ((test_number - 1) // COMPREHENSION_GROUP_SIZE) + 1
+
+
+def _comprehension_group_count(mode, tests):
+    if mode == ComprehensionMode.ECRITE:
+        return WRITTEN_GROUP_COUNT
+    return max((_comprehension_group_number(test.number) for test in tests), default=0)
 
 
 def _comprehension_groups(tests, group_count):
@@ -637,7 +628,7 @@ def _build_comprehension_test_snapshot(test):
                 queryset=ComprehensionChoice.objects.filter(is_active=True),
             )
         )
-        .order_by(_question_order(test.mode))
+        .order_by("number")
     )
     return {
         "questions": [
@@ -656,11 +647,13 @@ def _comprehension_snapshot_questions(snapshot):
             and all(
                 isinstance(question, dict)
                 and question.get("id")
+                and isinstance(question.get("number"), int)
                 and question.get("choices")
                 for question in questions
             )
         ):
-            return questions
+            # Older listening attempts pinned the same questions in reverse order.
+            return sorted(questions, key=lambda question: question["number"])
     return None
 
 
@@ -698,7 +691,7 @@ def _restore_comprehension_attempt_snapshot(attempt):
     questions = (
         attempt.test.questions.filter(question_filter)
         .prefetch_related("choices")
-        .order_by(_question_order(attempt.test.mode))
+        .order_by("number")
     )
     serialized = []
     for question in questions:
@@ -761,16 +754,12 @@ def _comprehension_answer_snapshot(answer):
 
 
 def _comprehension_overview_response(request, *, mode, template):
-    tests = _comprehension_test_cards(request.user, mode=mode)
+    oral = mode == ComprehensionMode.ORALE
+    tests = _comprehension_test_cards(request.user, mode=mode, published_only=oral)
     published = [
         test
         for test in tests
         if test.is_active and test.is_published
-    ]
-    completed_attempts = [
-        attempt
-        for test in published
-        for attempt in test.completed_attempts
     ]
     return render(
         request,
@@ -778,14 +767,18 @@ def _comprehension_overview_response(request, *, mode, template):
         {
             "groups": _comprehension_groups(
                 tests,
-                _comprehension_group_count(mode),
+                _comprehension_group_count(mode, tests),
             ),
+            "default_collection_view": "table" if oral else "",
+            "has_vocabulary": oral and Phrase.objects.filter(
+                is_active=True, tier=PhraseTier.COMPREHENSION, source_questions__test__in=published,
+            ).exists(),
             "published_count": len(published),
             "completed_count": sum(
                 test.explicitly_completed for test in published
             ),
             "best_percentage": max(
-                (attempt.percentage for attempt in completed_attempts),
+                (test.best_attempt.percentage for test in published if test.best_attempt),
                 default=None,
             ),
             "study_marked_count": _comprehension_study_mode_count(
@@ -810,30 +803,21 @@ def comprehension_overview(request):
 
 @require_GET
 def comprehension_oral_overview(request):
-    tests = _comprehension_test_cards(request.user, mode=ComprehensionMode.ORALE)
-    published = [test for test in tests if test.is_active and test.is_published]
-    return render(
+    return _comprehension_overview_response(
         request,
-        "study/comprehension/co/comprehension_oral_overview.html",
-        {
-            "tests": published,
-            "archives": [test for test in tests if test not in published and test.is_accessible],
-            "has_vocabulary": Phrase.objects.filter(
-                is_active=True, tier=PhraseTier.COMPREHENSION, source_questions__test__in=published,
-            ).exists(),
-            "study_marked_count": _comprehension_study_mode_count(
-                request.user, ComprehensionMode.ORALE
-            ),
-        },
+        mode=ComprehensionMode.ORALE,
+        template="study/comprehension/co/comprehension_oral_overview.html",
     )
 
 
 def _comprehension_group_detail_response(request, *, mode, group_number):
-    group_count = _comprehension_group_count(mode)
+    tests = _comprehension_test_cards(
+        request.user, mode=mode, published_only=mode == ComprehensionMode.ORALE,
+    )
+    group_count = _comprehension_group_count(mode, tests)
     if not 1 <= group_number <= group_count:
         raise Http404
 
-    tests = _comprehension_test_cards(request.user, mode=mode)
     group = _comprehension_groups(tests, group_count)[group_number - 1]
     routes = COMPREHENSION_ROUTE_NAMES[mode]
     return render(
@@ -917,7 +901,7 @@ def comprehension_test_detail(
             if progress_attempt
             else {}
         )
-        question_list = list(question_qs.order_by(_question_order(mode)))
+        question_list = list(question_qs.order_by("number"))
         marked_ids = _comprehension_study_marked_ids(
             request.user,
             [question.pk for question in question_list],
@@ -951,6 +935,7 @@ def comprehension_test_detail(
 
 
 @require_POST
+@transaction.atomic
 def comprehension_test_completion(
     request,
     test_slug,
@@ -961,10 +946,14 @@ def comprehension_test_completion(
         slug=test_slug,
         mode=mode,
     )
-    has_activity = ComprehensionAttempt.objects.filter(
+    if mode == ComprehensionMode.ORALE:
+        get_user_model().objects.select_for_update().get(pk=request.user.pk)
+    attempts = ComprehensionAttempt.objects.filter(
         user=request.user,
         test=test,
-    ).exists()
+        counts_for_progress=True,
+    )
+    has_activity = attempts.exists()
     existing_completion = ComprehensionTestCompletion.objects.filter(
         user=request.user,
         test=test,
@@ -977,7 +966,11 @@ def comprehension_test_completion(
         raise Http404
 
     completed = request.POST.get("completed")
-    if completed not in {"0", "1"}:
+    action = request.POST.get("action", "")
+    if (
+        completed not in {"0", "1"} or action not in {"", "reset"}
+        or (action == "reset" and (completed != "0" or mode != ComprehensionMode.ORALE))
+    ):
         if request.headers.get("X-Requested-With") == "fetch":
             return JsonResponse(
                 {"error": "État de progression invalide."},
@@ -992,6 +985,13 @@ def comprehension_test_completion(
         )
         explicitly_completed = True
     else:
+        if action == "reset":
+            attempts.filter(status=ComprehensionAttemptStatus.IN_PROGRESS).update(
+                status=ComprehensionAttemptStatus.ABANDONED,
+                updated_at=timezone.now(),
+            )
+            attempts.update(counts_for_progress=False)
+            has_activity = False
         existing_completion.delete()
         explicitly_completed = False
 
@@ -1013,7 +1013,7 @@ def comprehension_test_completion(
         )
 
     _prepare_comprehension_test(test)
-    return redirect(reverse(test.detail_route, args=[test.slug]))
+    return redirect(_comprehension_safe_next(request) or reverse(test.detail_route, args=[test.slug]))
 
 
 def _comprehension_safe_next(request):
@@ -1114,7 +1114,7 @@ def _comprehension_study_list_response(request, *, mode):
         .order_by(
             "question__test__order",
             "question__test__number",
-            "-question__number" if mode == ComprehensionMode.ORALE else "question__number",
+            "question__number",
             "id",
         )
     )
@@ -1233,7 +1233,7 @@ def comprehension_question_study(
                 ),
             )
         )
-        .order_by(_question_order(mode))
+        .order_by("number")
     )
     try:
         position = next(
@@ -1751,7 +1751,9 @@ def comprehension_results(
             user=request.user,
             test=attempt.test,
         ).exists(),
-        has_activity=True,
+        has_activity=attempt.counts_for_progress or attempt.test.attempts.filter(
+            user=request.user, counts_for_progress=True,
+        ).exists(),
     )
 
     submitted_answers = list(
@@ -1759,7 +1761,7 @@ def comprehension_results(
             "question",
             "selected_choice",
         )
-        .order_by("-question__number" if mode == ComprehensionMode.ORALE else "question__number")
+        .order_by("question__number")
     )
     review_items = []
     marked_ids = _comprehension_study_marked_ids(

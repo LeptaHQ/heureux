@@ -80,7 +80,7 @@ from .review import (
 from study.learning.practice import lock_course_user, public_snapshot
 from study.simulation.oral_jobs import lock_simulations
 
-ACCOUNT_EXPORT_VERSION = 18
+ACCOUNT_EXPORT_VERSION = 19
 
 
 def _auth_redirect(request):
@@ -581,6 +581,7 @@ def export_account(request):
             "test__slug",
             "status",
             "current_question",
+            "counts_for_progress",
             "score",
             "total_questions",
             "content_snapshot",
@@ -612,6 +613,7 @@ def export_account(request):
                 "test": attempt.test.slug,
                 "status": attempt.status,
                 "current_question": attempt.current_question,
+                "counts_for_progress": attempt.counts_for_progress,
                 "score": attempt.score,
                 "total_questions": attempt.total_questions,
                 "content_snapshot": (

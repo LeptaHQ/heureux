@@ -1081,9 +1081,9 @@ class SmokeTests(TestCase):
         self.assertEqual(
             reverse(
                 "study:comprehension_oral_question_study",
-                args=["oral-test-1", 2],
+                args=["co-test-1", 2],
             ),
-            "/comprehension/orale/tests/oral-test-1/questions/2/",
+            "/comprehension/orale/tests/co-test-1/questions/2/",
         )
         self.assertEqual(
             reverse("study:part_detail", args=["ee"]),

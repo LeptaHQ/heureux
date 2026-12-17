@@ -24,7 +24,7 @@
 
   function submitForm(form, fallback) {
     var csrf = form.querySelector("input[name='csrfmiddlewaretoken']");
-    return fetch(form.action, {
+    return fetch(form.getAttribute("action"), {
       method: "POST",
       body: new FormData(form),
       credentials: "same-origin",
@@ -50,7 +50,7 @@
 
     function matchingForms(testId) {
       return document.querySelectorAll(
-        '[data-comprehension-completion-form][data-comprehension-test-id="' +
+        'form[data-comprehension-test-id="' +
           testId +
           '"]'
       );
@@ -86,9 +86,10 @@
         var input = form.querySelector(
           "[data-comprehension-completed-input]"
         );
+        if (!input) return;
         var button = form.querySelector("button");
         form.classList.toggle("is-complete", completed);
-        if (input) input.value = completed ? "0" : "1";
+        input.value = completed ? "0" : "1";
         if (!button) return;
         var testLabel = button.dataset.comprehensionLabel || "ce test";
         button.setAttribute("aria-checked", completed ? "true" : "false");
@@ -117,7 +118,7 @@
 
     document.addEventListener("submit", function (event) {
       var form = event.target.closest(
-        "[data-comprehension-completion-form]"
+        "[data-comprehension-completion-form], [data-comprehension-reset-form]"
       );
       if (!form) return;
       event.preventDefault();
@@ -131,6 +132,10 @@
         .then(function (data) {
           updatePage(data);
           if (form.dataset.comprehensionCompletionRefresh === "true") {
+            var batch = form.closest("[data-comprehension-batch-group]");
+            if (batch && batch.id) {
+              history.replaceState(history.state, "", "#" + batch.id);
+            }
             window.location.reload();
           }
         })

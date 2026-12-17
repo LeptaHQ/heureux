@@ -8,6 +8,7 @@
     {% for group in groups %}
       <details
         class="t1-theme t1-table-group comprehension-batch-group"
+        id="batch-{{ group.number }}"
         style="--accent: {{ accent }};"
         data-t1-table-theme
         data-comprehension-batch-group="{{ group.number }}">

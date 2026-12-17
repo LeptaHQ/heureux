@@ -536,7 +536,9 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
 
         test = content.load_comprehension_tests()[-1]
         Command()._import_comprehension_tests([test])
-        for question in test.questions[-9:]:
+        for question in test.questions:
+            if question.number > 9:
+                continue
             with self.subTest(number=question.number):
                 self.page.goto(self.live_server_url + reverse(
                     "study:comprehension_oral_question_study", args=[test.slug, question.number],

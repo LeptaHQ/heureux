@@ -713,11 +713,6 @@ class Command(BaseCommand):
         retired = ComprehensionTest.objects.filter(mode=ComprehensionMode.ORALE).exclude(
             slug__in=[test.slug for test in tests if test.mode == ComprehensionMode.ORALE]
         )
-        retired.filter(
-            slug__startswith="oral-test-",
-            attempts__isnull=True,
-            explicit_completions__isnull=True,
-        ).exclude(questions__study_markers__isnull=False).delete()
         retired.update(is_active=False, is_published=False)
         ComprehensionChoice.objects.filter(question__test__in=retired).update(is_active=False)
         ComprehensionQuestion.objects.filter(test__in=retired).update(is_active=False)

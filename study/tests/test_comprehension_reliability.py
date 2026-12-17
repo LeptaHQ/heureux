@@ -109,7 +109,7 @@ class ComprehensionReliabilityTests(TestCase):
                     ).exists()
                 )
 
-    def test_hub_keeps_archived_explicit_completion_without_practice(self):
+    def test_only_written_archives_count_toward_hub_progress(self):
         for mode in ComprehensionMode:
             with self.subTest(mode=mode):
                 test = factories.make_comprehension_test(mode=mode)
@@ -123,10 +123,12 @@ class ComprehensionReliabilityTests(TestCase):
                 response = self.client.get(reverse("study:comprehension_hub"))
 
                 summary = response.context["comprehension"][mode]
-                self.assertTrue(summary["path_available"])
-                self.assertEqual(summary["test_count"], 1)
-                self.assertEqual(summary["completed_test_count"], 1)
-                self.assertEqual(summary["progress"].status, "done")
+                written = mode == ComprehensionMode.ECRITE
+                self.assertEqual(summary["path_available"], written)
+                self.assertEqual(summary["test_count"], int(written))
+                self.assertEqual(summary["completed_test_count"], int(written))
+                if written:
+                    self.assertEqual(summary["progress"].status, "done")
                 self.assertIsNone(summary["active_attempt"])
                 self.assertFalse(test.attempts.exists())
                 completion.refresh_from_db()

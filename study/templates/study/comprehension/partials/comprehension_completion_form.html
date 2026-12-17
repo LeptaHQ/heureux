@@ -6,6 +6,7 @@
   data-comprehension-test-id="{{ test.pk }}"
   {% if refresh %}data-comprehension-completion-refresh="true"{% endif %}>
   {% csrf_token %}
+  {% if refresh and test.mode == "orale" %}<input type="hidden" name="next" value="{{ request.get_full_path }}">{% endif %}
   <input
     type="hidden"
     name="completed"

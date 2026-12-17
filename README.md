@@ -509,8 +509,9 @@ The input label and signal indicator stay on the device.
 ## Compréhension orale
 
 `study/content/comprehension/co/test_01.md` is the listening notebook for
-Heureux Test 1 (source Série 40). Its 39 reviewed questions run from Q39 to
-Q1. Keep the original numbers, quick-review rows, numbered prompts, four
+Heureux Test 1 (source Série 40). The notebook runs from Q39 to Q1 for review.
+Heureux presents questions, results and bookmarks from Q1 to Q39.
+Keep the original numbers, quick-review rows, numbered prompts, four
 bilingual options, answer keys and choice explanations together when adding
 questions. Update the published count and range in `comprehension/tests.json`.
 The numbered navigator sits above the quiz. In the shared EE2/EO3 inline player,
@@ -526,10 +527,15 @@ in `study/static/study/images/` instead of a dialogue. Q4–Q2 use the spoken
 context alone because their source screenshots did not include the pictures.
 Existing attempts keep their original questions; start a new attempt for all 39.
 
-Apply migration `0090_listening_notebook` before running `import_content`.
-The old oral seeds are removed unless needed for personal progress, in which
-case they are archived under their original slugs. Test 1 uses `co-test-1`,
-so its attempts and study markers are independent of the old Test 1.
+The listening library uses the shared five-test batches. **Remettre à commencer**
+ends the current attempt and clears that learner’s progress and completion for
+the test, keeping past results and **À étudier** bookmarks.
+
+Apply migrations before running `import_content`. Migration `0091_listening_test_progress`
+permanently removes the seven original `oral-test-*` tests (1, 4, 5, 6, 8, 9, 10)
+and their attempts, answers, completion marks and bookmarks. It preserves
+written tests and resumes `co-test-1` at the lowest unanswered number in each
+learner’s existing question set.
 In a scored session, choosing an option or using **Voir la réponse** locks
 the correction. Viewing without choosing earns no point and includes the
 question in targeted review. Écoute libre does not start a scored attempt.

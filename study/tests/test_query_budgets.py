@@ -1196,10 +1196,12 @@ class ComprehensionHistoryVolumeTests(QueryBudgetTestCase):
             all('"content_snapshot"' not in sql for sql in attempt_selects)
         )
 
-    def test_hub_uses_scalar_history_rows(self):
-        self._assert_attempt_snapshots_not_selected(
-            reverse("study:comprehension_hub")
-        )
+    def test_hub_only_checks_test_availability_without_loading_history(self):
+        response, queries = self._queries(reverse("study:comprehension_hub"))
+        self.assertEqual(response.status_code, 200)
+        for query in queries:
+            for table in ("attempt", "answer", "question", "testcompletion"):
+                self.assertNotIn(f'"study_comprehension{table}"', query["sql"])
 
     def test_test_detail_defers_attempt_snapshots(self):
         self._assert_attempt_snapshots_not_selected(

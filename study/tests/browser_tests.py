@@ -16216,6 +16216,32 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         )
         self.assert_no_horizontal_overflow()
 
+    def test_comprehension_matches_the_expression_hub_layout(self):
+        Command()._import_sections(load_sections())
+        factories.make_comprehension_test(mode="orale")
+        links = self.page.locator(".area-section .home-destinations > a.home-destination")
+
+        def layout(route):
+            self.page.goto(self.live_server_url + reverse(route))
+            expect(links).to_have_count(2)
+            self.assert_no_horizontal_overflow()
+            return links.evaluate_all("""links => links.map(link => {
+                const style = getComputedStyle(link);
+                return [link.offsetLeft, link.offsetWidth, style.minHeight, style.padding];
+            })""")
+
+        for width in (320, 1280):
+            with self.subTest(width=width):
+                self.page.set_viewport_size({"width": width, "height": 800})
+                self.assertEqual(layout("study:expression"), layout("study:comprehension_hub"))
+                expect(links.locator("strong")).to_have_text(["Écrite", "Orale"])
+                expect(links.locator(".home-destination__icon svg")).to_have_count(2)
+                expect(links.locator(".home-destination__arrow")).to_have_count(2)
+
+        links.last.focus()
+        self.page.keyboard.press("Enter")
+        expect(self.page).to_have_url(self.live_server_url + reverse("study:comprehension_oral_overview"))
+
     def test_mobile_comprehension_quiz_correction_and_results(self):
         self.disable_service_worker()
         test = factories.make_comprehension_test(question_count=2)
@@ -16236,7 +16262,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.assert_no_horizontal_overflow()
 
         self.page.locator(
-            ".expression-path--available",
+            ".home-destination--ce",
             has_text="Écrite",
         ).click()
         self.page.get_by_role(

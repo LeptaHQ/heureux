@@ -9,7 +9,7 @@ from django.contrib.auth import (
     get_user_model,
 )
 from django.db import transaction
-from django.db.models import Count, Exists, F, OuterRef, Prefetch, Q
+from django.db.models import Count, Prefetch, Q
 from django.http import Http404, HttpResponseBadRequest, HttpResponseNotAllowed, JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
@@ -271,215 +271,15 @@ def _comprehension_test_cards(
     return tests
 
 
-def _comprehension_mode_summary(
-    tests,
-    *,
-    group_count=0,
-    best_percentage=None,
-):
-    available_tests = [
-        test
-        for test in tests
-        if test.is_active and test.is_published
-    ]
-    active_test = next(
-        (test for test in available_tests if test.active_attempt),
-        None,
-    )
-    completed_attempts = [
-        attempt
-        for test in tests
-        for attempt in test.completed_attempts
-    ]
-    next_test = active_test or next(
-        (
-            test
-            for test in available_tests
-            if not test.explicitly_completed
-        ),
-        available_tests[0] if available_tests else None,
-    )
-    progress_tests = available_tests or tests
-    progress_completed_count = sum(
-        test.explicitly_completed for test in progress_tests
-    )
-    progress_started_count = sum(
-        test.progress.status != "new" for test in progress_tests
-    )
-    mode_progress = progress_summary(
-        total=len(progress_tests),
-        started=progress_started_count,
-        completed=progress_completed_count,
-    )
-    return {
-        "group_count": group_count,
-        "test_count": len(tests),
-        "available_test_count": len(available_tests),
-        "path_available": bool(tests),
-        "completed_test_count": sum(
-            test.explicitly_completed for test in tests
-        ),
-        "progress": mode_progress,
-        "active_attempt": (
-            active_test.active_attempt if active_test else None
-        ),
-        "active_answered_count": (
-            active_test.active_answered_count if active_test else 0
-        ),
-        "active_question_count": (
-            active_test.attempt_question_count if active_test else 0
-        ),
-        "best_percentage": (
-            best_percentage
-            if best_percentage is not None
-            else max(
-                (attempt.percentage for attempt in completed_attempts),
-                default=None,
-            )
-        ),
-        "next_test": next_test,
-        "next_test_url": (
-            reverse(next_test.detail_route, args=[next_test.slug])
-            if next_test
-            else ""
-        ),
-        "active_attempt_url": (
-            reverse(
-                active_test.question_route,
-                args=[
-                    active_test.slug,
-                    active_test.active_attempt.pk,
-                    active_test.active_attempt.current_question,
-                ],
-            )
-            if active_test
-            else ""
-        ),
-    }
-
-
-def _comprehension_summary(user):
-    active_attempts = (
-        ComprehensionAttempt.objects.filter(
-            user=user,
-            status=ComprehensionAttemptStatus.IN_PROGRESS,
-        )
-        .annotate(answer_total=Count("answers"))
-        .defer("content_snapshot")
-        .order_by("-started_at", "-pk")
-    )
-    tests = list(
-        ComprehensionTest.objects.filter(
-            Q(is_active=True)
-            | Q(attempts__user=user)
-            | Q(explicit_completions__user=user)
-        )
-        .distinct()
-        .annotate(
-            active_question_count=Count(
-                "questions",
-                filter=Q(questions__is_active=True),
-                distinct=True,
-            ),
-            attempt_count=Count(
-                "attempts",
-                filter=Q(attempts__user=user, attempts__counts_for_progress=True),
-                distinct=True,
-            ),
-            has_explicit_completion=Exists(
-                ComprehensionTestCompletion.objects.filter(
-                    user=user,
-                    test_id=OuterRef("pk"),
-                )
-            ),
-        )
-        .prefetch_related(
-            Prefetch(
-                "attempts",
-                queryset=active_attempts,
-                to_attr="active_user_attempts",
-            )
-        )
-    )
-    for test in tests:
-        _prepare_comprehension_test(test)
-        test.active_attempt = (
-            test.active_user_attempts[0]
-            if test.active_user_attempts
-            else None
-        )
-        test.completed_attempts = []
-        test.active_answered_count = (
-            test.active_attempt.answer_total if test.active_attempt else 0
-        )
-        test.attempt_question_count = (
-            test.active_attempt.total_questions
-            if test.active_attempt
-            else test.active_question_count
-        )
-        _attach_comprehension_test_progress(
-            test,
-            explicitly_completed=test.has_explicit_completion,
-            has_activity=bool(test.attempt_count),
-        )
-
-    best_by_mode = {}
-    for mode, score, total_questions in (
-        ComprehensionAttempt.objects.filter(
-            user=user,
-            status=ComprehensionAttemptStatus.COMPLETED,
-            counts_for_progress=True,
-            score__isnull=False,
-            total_questions__gt=0,
-        ).filter(
-            Q(test__mode=ComprehensionMode.ECRITE)
-            | Q(test__is_active=True, test__is_published=True, total_questions=F("test__expected_question_count"))
-        ).values_list("test__mode", "score", "total_questions")
-    ):
-        percentage = round(100 * score / total_questions)
-        best_by_mode[mode] = max(
-            best_by_mode.get(mode, percentage),
-            percentage,
-        )
-
-    tests = [
-        test
-        for test in tests
-        if (
-            (test.is_active and test.is_published)
-            or (test.mode == ComprehensionMode.ECRITE and (test.has_activity or test.explicitly_completed))
-        )
-    ]
-    written_tests = [
-        test for test in tests if test.mode == ComprehensionMode.ECRITE
-    ]
-    oral_tests = [
-        test for test in tests if test.mode == ComprehensionMode.ORALE
-    ]
-    summary = _comprehension_mode_summary(
-        tests,
-        group_count=WRITTEN_GROUP_COUNT,
-        best_percentage=max(best_by_mode.values(), default=None),
-    )
-    summary["ecrite"] = _comprehension_mode_summary(
-        written_tests,
-        group_count=WRITTEN_GROUP_COUNT,
-        best_percentage=best_by_mode.get(ComprehensionMode.ECRITE),
-    )
-    summary["orale"] = _comprehension_mode_summary(
-        oral_tests,
-        group_count=_comprehension_group_count(ComprehensionMode.ORALE, oral_tests),
-        best_percentage=best_by_mode.get(ComprehensionMode.ORALE),
-    )
-    return summary
-
-
 @require_GET
 def comprehension_hub(request):
+    oral_available = ComprehensionTest.objects.filter(
+        mode=ComprehensionMode.ORALE, is_active=True, is_published=True,
+    ).exists()
     return render(
         request,
         "study/comprehension/comprehension_hub.html",
-        {"comprehension": _comprehension_summary(request.user)},
+        {"oral_available": oral_available},
     )
 
 

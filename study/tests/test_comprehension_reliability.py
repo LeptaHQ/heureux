@@ -109,8 +109,11 @@ class ComprehensionReliabilityTests(TestCase):
                     ).exists()
                 )
 
-    def test_only_written_archives_count_toward_hub_progress(self):
-        for mode in ComprehensionMode:
+    def test_only_written_library_includes_archived_completions(self):
+        for mode, route in (
+            (ComprehensionMode.ECRITE, "study:comprehension_overview"),
+            (ComprehensionMode.ORALE, "study:comprehension_oral_overview"),
+        ):
             with self.subTest(mode=mode):
                 test = factories.make_comprehension_test(mode=mode)
                 completion = ComprehensionTestCompletion.objects.create(
@@ -120,20 +123,20 @@ class ComprehensionReliabilityTests(TestCase):
                 test.is_published = False
                 test.save(update_fields=["is_active", "is_published"])
 
-                response = self.client.get(reverse("study:comprehension_hub"))
-
-                summary = response.context["comprehension"][mode]
-                written = mode == ComprehensionMode.ECRITE
-                self.assertEqual(summary["path_available"], written)
-                self.assertEqual(summary["test_count"], int(written))
-                self.assertEqual(summary["completed_test_count"], int(written))
-                if written:
-                    self.assertEqual(summary["progress"].status, "done")
-                self.assertIsNone(summary["active_attempt"])
+                groups = self.client.get(reverse(route)).context["groups"]
+                if mode == ComprehensionMode.ECRITE:
+                    group = groups[0]
+                    self.assertEqual(group["tests"], [test])
+                    self.assertEqual(group["history_count"], 1)
+                    self.assertEqual(group["completed_count"], 1)
+                    self.assertEqual(group["tests"][0].progress.status, "done")
+                    self.assertIsNone(group["active_attempt"])
+                else:
+                    self.assertEqual(groups, [])
                 self.assertFalse(test.attempts.exists())
                 completion.refresh_from_db()
 
-    def test_hub_does_not_include_another_users_archived_completion(self):
+    def test_written_library_does_not_include_another_users_archived_completion(self):
         other_user = factories.make_user("other-comprehension-reliability")
         test = factories.make_comprehension_test()
         ComprehensionTestCompletion.objects.create(user=other_user, test=test)
@@ -141,11 +144,11 @@ class ComprehensionReliabilityTests(TestCase):
         test.is_published = False
         test.save(update_fields=["is_active", "is_published"])
 
-        response = self.client.get(reverse("study:comprehension_hub"))
+        response = self.client.get(reverse("study:comprehension_overview"))
 
-        summary = response.context["comprehension"]["ecrite"]
-        self.assertFalse(summary["path_available"])
-        self.assertEqual(summary["completed_test_count"], 0)
+        group = response.context["groups"][0]
+        self.assertEqual(group["tests"], [])
+        self.assertEqual(group["completed_count"], 0)
 
     def test_legacy_results_do_not_change_historical_totals(self):
         test = factories.make_comprehension_test(question_count=3)

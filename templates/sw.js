@@ -1,8 +1,8 @@
 {% load static %}/* Heureux service worker — offline app shell. */
-var CACHE = "heureux-v348";
+var CACHE = "heureux-v349";
 var SHELL = [
   "{% url 'offline' %}",
-  "{% static 'study/css/app.css' %}?v=353",
+  "{% static 'study/css/app.css' %}?v=354",
   "{% static 'study/js/theme-init.js' %}?v=11",
   "{% static 'study/js/audio/speech.js' %}?v=7",
   "{% static 'study/js/audio/audio-pin.js' %}?v=12",

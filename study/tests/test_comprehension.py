@@ -622,53 +622,21 @@ class ComprehensionFlowTests(TestCase):
         )
         self.assertEqual(attempt.answers.count(), 1)
 
-    def test_test_progress_bubbles_to_group_and_skill_path(self):
-        untouched_overview = self.client.get(
-            reverse("study:comprehension_overview"),
-        )
-        untouched_hub = self.client.get(reverse("study:comprehension_hub"))
-        self.assertEqual(
-            untouched_overview.context["groups"][0]["progress"].status,
-            "new",
-        )
-        self.assertEqual(
-            untouched_hub.context["comprehension"]["ecrite"][
-                "progress"
-            ].status,
-            "new",
-        )
+    def test_test_progress_bubbles_to_group_and_written_overview(self):
+        def assert_progress(status, completed):
+            overview = self.client.get(reverse("study:comprehension_overview"))
+            group = overview.context["groups"][0]
+            self.assertEqual(group["slots"][0]["test"].progress.status, status)
+            self.assertEqual(group["progress"].status, status)
+            self.assertEqual(overview.context["completed_count"], completed)
 
+        assert_progress("new", 0)
         attempt = self.start()
-        active_overview = self.client.get(
-            reverse("study:comprehension_overview"),
-        )
-        active_hub = self.client.get(reverse("study:comprehension_hub"))
-        self.assertEqual(
-            active_overview.context["groups"][0]["progress"].status,
-            "active",
-        )
-        self.assertEqual(
-            active_hub.context["comprehension"]["ecrite"]["progress"].status,
-            "active",
-        )
+        assert_progress("active", 0)
 
         for question_number in range(1, 4):
             self.submit(attempt, question_number, "A")
-        completed_overview = self.client.get(
-            reverse("study:comprehension_overview"),
-        )
-        completed_hub = self.client.get(reverse("study:comprehension_hub"))
-        self.assertEqual(
-            completed_overview.context["groups"][0]["progress"].status,
-            "active",
-        )
-        self.assertEqual(
-            completed_hub.context["comprehension"]["ecrite"][
-                "progress"
-            ].status,
-            "active",
-        )
-        self.assertEqual(completed_overview.context["completed_count"], 0)
+        assert_progress("active", 0)
 
         self.client.post(
             reverse(
@@ -678,22 +646,7 @@ class ComprehensionFlowTests(TestCase):
             {"completed": "1"},
             HTTP_X_REQUESTED_WITH="fetch",
         )
-        explicit_overview = self.client.get(
-            reverse("study:comprehension_overview"),
-        )
-        explicit_hub = self.client.get(reverse("study:comprehension_hub"))
-
-        self.assertEqual(
-            explicit_overview.context["groups"][0]["progress"].status,
-            "done",
-        )
-        self.assertEqual(
-            explicit_hub.context["comprehension"]["ecrite"][
-                "progress"
-            ].status,
-            "done",
-        )
-        self.assertEqual(explicit_overview.context["completed_count"], 1)
+        assert_progress("done", 1)
 
     def test_explicit_completion_is_reversible_and_user_owned(self):
         completion_url = reverse(
@@ -1735,8 +1688,8 @@ class OralComprehensionFlowTests(TestCase):
             answered_questions=39,
         )
         self.test.is_active = False
-        self.test.is_published = False
-        self.test.save(update_fields=["is_active", "is_published"])
+        self.test.save(update_fields=["is_active"])
+        factories.make_comprehension_test(mode="orale", number=2, is_published=False)
 
         hub = self.client.get(reverse("study:comprehension_hub"))
         overview = self.client.get(
@@ -1746,7 +1699,10 @@ class OralComprehensionFlowTests(TestCase):
             reverse("study:comprehension_oral_group", args=[1])
         )
 
-        self.assertFalse(hub.context["comprehension"]["orale"]["path_available"])
+        self.assertNotContains(hub, reverse("study:comprehension_oral_overview"))
+        self.assertContains(hub, 'class="home-destination home-destination--co" aria-disabled="true"')
+        self.assertContains(hub, "Parcours en préparation")
+        self.assertContains(hub, reverse("study:comprehension_overview"))
         self.assertContains(overview, "Aucun test disponible.")
         self.assertNotContains(overview, "Historique des anciens tests")
         self.assertNotContains(overview, self.test.slug)
@@ -1783,9 +1739,9 @@ class OralComprehensionFlowTests(TestCase):
         self.assertEqual(detail.context["test"].progress.status, "new")
         self.assertEqual(detail.context["attempt_history"], [past])
         self.assertIsNone(detail.context["test"].best_attempt)
-        summary = self.client.get(reverse("study:comprehension_hub")).context["comprehension"]["orale"]
-        self.assertEqual(summary["progress"].status, "new")
-        self.assertIsNone(summary["best_percentage"])
+        overview = self.client.get(reverse("study:comprehension_oral_overview"))
+        self.assertEqual(overview.context["groups"][0]["progress"].status, "new")
+        self.assertIsNone(overview.context["best_percentage"])
         fresh = self.client.post(reverse("study:comprehension_oral_start", args=[self.test.slug]), follow=True)
         self.assertNotEqual(fresh.context["attempt"].pk, active.pk)
         self.assertEqual(fresh.context["question"]["number"], 1)
@@ -1800,7 +1756,7 @@ class OralComprehensionFlowTests(TestCase):
             {"completed": "1"},
             HTTP_X_REQUESTED_WITH="fetch",
         )
-        hub = self.client.get(reverse("study:comprehension_hub"))
+        overview = self.client.get(reverse("study:comprehension_oral_overview"))
         group = self.client.get(
             reverse("study:comprehension_oral_group", args=[1])
         )
@@ -1813,10 +1769,8 @@ class OralComprehensionFlowTests(TestCase):
                 test=self.test,
             ).exists()
         )
-        self.assertEqual(
-            hub.context["comprehension"]["orale"]["progress"].status,
-            "done",
-        )
+        self.assertEqual(overview.context["groups"][0]["progress"].status, "done")
+        self.assertEqual(overview.context["completed_count"], 1)
         self.assertContains(group, 'aria-checked="true"')
 
 

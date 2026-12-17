@@ -954,7 +954,8 @@ class SmokeTests(TestCase):
             self.assertNotContains(response, removed_surface)
 
     def test_comprehension_hub_is_the_parent_of_written_and_oral_paths(self):
-        factories.make_comprehension_test()
+        written = factories.make_comprehension_test()
+        factories.make_comprehension_attempt(user=self.user, test=written, answered_questions=1)
         factories.make_comprehension_test(
             mode="orale",
             question_count=2,
@@ -965,6 +966,9 @@ class SmokeTests(TestCase):
         self.assertEqual(response.status_code, 200)
         self.assertContains(response, "<h1>Compréhension</h1>", html=True)
         self.assertNotContains(response, 'aria-label="Fil d’Ariane"')
+        self.assertContains(response, "Choisir un parcours")
+        self.assertTemplateUsed(response, "study/shared/partials/destination_link.html", count=2)
+        self.assertContains(response, "home-destination__arrow", count=2)
         self.assertContains(response, ">Écrite</strong>")
         self.assertContains(response, ">Orale</strong>")
         self.assertContains(
@@ -975,9 +979,9 @@ class SmokeTests(TestCase):
             response,
             reverse("study:comprehension_oral_overview"),
         )
-        self.assertContains(response, "8 lots")
-        self.assertNotContains(response, "2 groupes")
-        self.assertContains(response, "1 test disponible")
+        self.assertNotContains(response, "area-hero__metrics")
+        self.assertNotContains(response, "progress-status")
+        self.assertNotContains(response, "1/3 répondues")
         self.assertNotContains(response, "Parcours en préparation")
         self.assertContains(
             response,

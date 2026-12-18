@@ -127,7 +127,7 @@ REPORTING_LANGUAGE = (
     _item(
         "souligner",
         "to emphasize",
-        "Le premier souligne son accès large à l’information, à la culture et aux enjeux sociaux.",
+        "Le premier souligne qu’elle rend l’information et la culture accessibles à tous et sensibilise le public aux enjeux sociaux.",
         _source("janvier", "7", "position"),
     ),
     _item(
@@ -163,7 +163,7 @@ REPORTING_LANGUAGE = (
     _item(
         "privilégier",
         "to favour",
-        "De son côté, le second privilégie l’engagement associatif quotidien, qui aide les bénéficiaires à trouver un logement, un emploi et leur autonomie.",
+        "De son côté, le second privilégie le bénévolat associatif pour aider les personnes sans abri à retrouver leur autonomie grâce à un logement et à un emploi.",
         _source("janvier", "4", "position"),
     ),
     _item(

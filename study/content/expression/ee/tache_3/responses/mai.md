@@ -8,15 +8,15 @@
 
 ### Les jeux vidéo chez les enfants : un usage à encadrer
 
-**Partie 1 — Synthèse (45 mots)**
+**Partie 1 — Synthèse (46 mots)**
 
-Les deux documents abordent les effets des jeux vidéo chez les enfants. Le premier associe les jeux violents à des comportements agressifs, malgré la vigilance des parents. En revanche, le second souligne qu’une pratique adaptée peut améliorer la concentration, la créativité et la capacité d’analyse.
+Les deux documents abordent les effets des jeux vidéo chez les enfants. Le premier associe les jeux violents à des comportements agressifs, malgré la vigilance des parents. En revanche, le second souligne que les jeux vidéo peuvent améliorer la concentration, la créativité et la capacité d’analyse.
 
-**Partie 2 — Point de vue personnel (97 mots)**
+**Partie 2 — Point de vue personnel (93 mots)**
 
-Pour ma part, les jeux vidéo ont leur place parmi les loisirs des enfants, avec des limites claires. Tout d’abord, certains jeux encouragent la réflexion. En effet, avancer exige d’anticiper, d’essayer plusieurs solutions et d’apprendre de ses erreurs. De plus, choisir des contenus adaptés évite d’exposer inutilement les plus jeunes à des scènes violentes. Par exemple, des parents pourraient sélectionner un jeu de construction, y jouer brièvement avec leur enfant et discuter de ses choix. En conclusion, je recommande un usage accompagné et raisonnable qui laisse du temps pour le sommeil, les amis et les activités physiques.
+Pour ma part, je préfère choisir les jeux vidéo avec les enfants plutôt que de tout interdire. Tout d’abord, certains jeux apprennent à réfléchir avant d’agir. En effet, pour réussir une partie, il faut souvent comprendre ses erreurs et essayer une autre solution. De plus, jouer ensemble aide les parents à voir comment leur enfant réagit. Par exemple, si un jeu de combat le rend nerveux, ils peuvent essayer avec lui un jeu où on construit une ville. En conclusion, je recommande des jeux qui font réfléchir les enfants sans les rendre agressifs.
 
-**Total : 152 mots (titre compris)**
+**Total : 149 mots (titre compris)**
 
 ---
 
@@ -26,15 +26,15 @@ Pour ma part, les jeux vidéo ont leur place parmi les loisirs des enfants, avec
 
 ### Les parcs zoologiques : protéger sans emprisonner
 
-**Partie 1 — Synthèse (46 mots)**
+**Partie 1 — Synthèse (51 mots)**
 
-Les deux documents abordent les parcs zoologiques. Le premier considère la captivité comme une prison inadaptée aux besoins naturels des animaux sauvages. En revanche, le second met en avant les soins et l’augmentation des reproductions dans les zoos, qui peuvent contribuer à sauver des espèces menacées.
+Les deux documents abordent les parcs zoologiques. Le premier compare les zoos à des prisons qui privent les animaux sauvages de liberté et de leur milieu naturel. En revanche, le second met en avant les soins et les naissances plus nombreuses en captivité, qui peuvent contribuer à sauver des espèces menacées.
 
-**Partie 2 — Point de vue personnel (103 mots)**
+**Partie 2 — Point de vue personnel (92 mots)**
 
-Pour ma part, les zoos ne sont acceptables que s’ils donnent la priorité aux animaux plutôt qu’au spectacle. Tout d’abord, un espace adapté réduit certaines contraintes de la captivité, car l’animal peut se déplacer, se cacher et retrouver des comportements naturels. De plus, des programmes scientifiques peuvent contribuer à préserver une espèce menacée en organisant sa reproduction. Par exemple, un parc pourrait participer à un programme de conservation et préparer une réintroduction lorsque les conditions le permettent. En conclusion, je soutiens les établissements qui prouvent leur utilité pour la conservation et garantissent le bien-être animal, non ceux qui se contentent d’attirer des visiteurs.
+Pour ma part, je suis pour les zoos à condition que le bien-être des animaux passe avant le plaisir des visiteurs. Tout d’abord, les animaux ont besoin d’espace, car ils doivent pouvoir se déplacer librement. Il faut aussi qu’ils puissent se cacher quand ils veulent être tranquilles. De plus, certains parcs aident à sauver des espèces menacées. Par exemple, un zoo peut prendre soin de jeunes tortues, puis les relâcher dans une réserve où elles pourront vivre en sécurité. En conclusion, un bon zoo doit protéger les animaux et respecter leurs besoins.
 
-**Total : 155 mots (titre compris)**
+**Total : 149 mots (titre compris)**
 
 ---
 
@@ -48,11 +48,11 @@ Pour ma part, les zoos ne sont acceptables que s’ils donnent la priorité aux 
 
 Les deux documents abordent la place du travail dans la vie. Le premier dénonce la fatigue et le manque de temps pour les proches, puis propose de travailler moins. En revanche, le second souligne que l’emploi construit l’identité, crée des relations et nourrit le sentiment d’être utile.
 
-**Partie 2 — Point de vue personnel (106 mots)**
+**Partie 2 — Point de vue personnel (93 mots)**
 
-Pour ma part, le travail est important, mais il ne doit pas définir toute notre existence. Tout d’abord, participer à un projet renforce le sentiment d’utilité, car on voit comment ses compétences aident les autres. Les relations avec les collègues peuvent aussi réduire l’isolement. De plus, du temps libre permet de préserver les liens familiaux que le travail ne remplace pas. Par exemple, une entreprise pourrait répartir les tâches sur quatre jours pour que les salariés gardent une journée pour leurs proches. En conclusion, je défends un travail qui donne une place dans la société sans absorber le temps nécessaire pour vivre en dehors du bureau.
+Pour ma part, je pense que le travail est important, mais qu’il faut aussi garder du temps pour ses proches. Tout d’abord, travailler en équipe permet de se sentir utile. Quand j’aide un collègue à résoudre un problème, je vois ce que je peux apporter aux autres. De plus, des horaires raisonnables facilitent la vie de famille. Par exemple, une entreprise pourrait répartir les tâches sur quatre jours pour que les parents puissent passer le mercredi avec leurs enfants. En conclusion, je tiens autant à ma vie professionnelle qu’aux moments passés en famille.
 
-**Total : 160 mots (titre compris)**
+**Total : 147 mots (titre compris)**
 
 ---
 
@@ -62,15 +62,15 @@ Pour ma part, le travail est important, mais il ne doit pas définir toute notre
 
 ### Les jeux vidéo : prévenir la dépendance sans interdire
 
-**Partie 1 — Synthèse (51 mots)**
+**Partie 1 — Synthèse (45 mots)**
 
-Les deux documents publiés sont identiques et abordent la dépendance aux jeux vidéo. Ils expliquent tous deux que le jeu devient une addiction lorsqu’il remplace les relations, les études, le travail, les loisirs ou le sport. La source ayant dupliqué le même texte, elle ne fournit aucun point de vue opposé.
+Les deux documents publiés sont identiques et abordent la dépendance aux jeux vidéo. Le texte décrit une pratique qui prend le pas sur les relations, les études, le travail ou les autres loisirs. Il insiste sur le risque de baisse des résultats scolaires à l’adolescence.
 
-**Partie 2 — Point de vue personnel (104 mots)**
+**Partie 2 — Point de vue personnel (100 mots)**
 
-Pour ma part, il vaut mieux encadrer les jeux vidéo que les interdire systématiquement. Tout d’abord, des limites régulières empêchent le jeu de prendre toute la place dans la journée. Elles préservent ainsi le temps nécessaire aux études et au sommeil. De plus, discuter des habitudes permet de repérer une difficulté, car un adolescent qui abandonne ses amis ou ses activités peut avoir besoin d’aide. Par exemple, des parents pourraient convenir d’un horaire de jeu et consulter un professionnel si leur enfant n’arrive plus à s’arrêter. En conclusion, je recommande un accompagnement attentif, avec des règles et une aide adaptée en cas de dépendance.
+Pour ma part, je préfère limiter le temps de jeu plutôt que d’interdire les jeux vidéo. Tout d’abord, choisir une heure pour arrêter permet de garder du temps pour les autres activités. Le jeune peut ainsi faire ses devoirs et dormir suffisamment. De plus, les parents doivent être attentifs aux changements dans ses habitudes. Par exemple, un adolescent qui abandonne le football pour jouer seul tous les soirs a peut-être besoin d’aide. Ses parents peuvent consulter un professionnel si leur enfant n’arrive plus à s’arrêter. En conclusion, je conseille de fixer des horaires et de rester à l’écoute des jeunes.
 
-**Total : 163 mots (titre compris)**
+**Total : 153 mots (titre compris)**
 
 ---
 
@@ -82,13 +82,13 @@ Pour ma part, il vaut mieux encadrer les jeux vidéo que les interdire systémat
 
 **Partie 1 — Synthèse (49 mots)**
 
-Les deux documents abordent l’organisation de grands événements sportifs. Le premier dénonce leur coût, le risque d’endettement et le détournement de fonds destinés à la santé ou à l’éducation. En revanche, le second valorise les emplois, les infrastructures modernes, les retombées économiques et la visibilité culturelle qu’ils peuvent apporter.
+Les deux documents abordent l’organisation de grandes compétitions sportives. Le premier craint que l’État s’endette et préfère consacrer l’argent public à la santé et à l’éducation. En revanche, le second estime que ces compétitions font connaître la culture du pays, créent des emplois et permettent de moderniser les installations.
 
-**Partie 2 — Point de vue personnel (101 mots)**
+**Partie 2 — Point de vue personnel (98 mots)**
 
-Pour ma part, un grand événement sportif est justifié seulement s’il laisse un bénéfice durable aux habitants. Tout d’abord, rénover des équipements existants peut améliorer la vie quotidienne, car ils restent utilisables après la compétition. De plus, protéger les dépenses essentielles évite qu’un spectacle temporaire prive les citoyens de services utiles pendant des années. Par exemple, une ville pourrait moderniser un stade déjà utilisé par les associations sans réduire le budget des écoles. En conclusion, je soutiens les projets dont les coûts sont transparents et l’usage futur prévu, mais pas une compétition financée au détriment de la santé ou de l’éducation.
+Pour ma part, je soutiens les grandes compétitions sportives si les habitants en profitent aussi après la finale. Tout d’abord, il vaut mieux rénover que construire, car les habitants utilisent déjà les équipements du quartier. Par exemple, une ville pourrait moderniser sa piscine pour un championnat, puis y accueillir les écoles toute l’année. De plus, un projet trop cher risque de réduire le budget des services publics. L’argent utilisé pour rembourser les dettes manque ensuite aux écoles et aux hôpitaux. En conclusion, je suis favorable aux projets utiles à long terme qui respectent le budget de la ville.
 
-**Total : 157 mots (titre compris)**
+**Total : 154 mots (titre compris)**
 
 ---
 
@@ -98,15 +98,15 @@ Pour ma part, un grand événement sportif est justifié seulement s’il laisse
 
 ### Le végétarisme : une démarche écologique à nuancer
 
-**Partie 1 — Synthèse (50 mots)**
+**Partie 1 — Synthèse (53 mots)**
 
-Les deux documents abordent l’impact écologique du végétarisme. Le premier met en avant la protection animale et relie l’élevage à une part importante des émissions de carbone. En revanche, le second cite une étude selon laquelle la production et le transport de certains végétaux peuvent davantage polluer que la viande.
+Les deux documents abordent le végétarisme et l’environnement. Le premier cite le respect des animaux et la pollution liée à l’élevage parmi les raisons de devenir végétarien. En revanche, le second cite une étude selon laquelle une laitue pourrait polluer davantage qu’un poulet si l’on tient compte de la production et du transport.
 
-**Partie 2 — Point de vue personnel (100 mots)**
+**Partie 2 — Point de vue personnel (95 mots)**
 
-Pour ma part, une alimentation plus végétale est souhaitable, mais il faut aussi examiner son mode de production. Tout d’abord, manger moins de viande peut réduire la demande d’élevage intensif, ce qui limite notre soutien à des pratiques nuisibles aux animaux. De plus, choisir des aliments de saison évite certains transports et certaines cultures très énergivores. Par exemple, une famille pourrait remplacer un repas de viande par des lentilles locales plutôt que par des légumes transportés en avion. En conclusion, je défends une alimentation davantage végétale, sans croire que chaque produit végétal est écologique : l’origine et la production comptent aussi.
+Pour ma part, je préfère manger plus souvent végétarien, sans renoncer complètement à la viande. Tout d’abord, remplacer une partie de la viande par des lentilles peut réduire la pollution liée à l’élevage. On évite ainsi de produire et de transporter une partie de la nourriture des animaux. De plus, le transport des légumes peut lui aussi polluer. Par exemple, pour ma soupe, je choisis des légumes de saison de ma région plutôt que des produits transportés par avion. En conclusion, je privilégie les repas sans viande et les produits locaux pour limiter la pollution.
 
-**Total : 157 mots (titre compris)**
+**Total : 155 mots (titre compris)**
 
 ---
 
@@ -116,15 +116,15 @@ Pour ma part, une alimentation plus végétale est souhaitable, mais il faut aus
 
 ### La viande : réduire plutôt que supprimer
 
-**Partie 1 — Synthèse (46 mots)**
+**Partie 1 — Synthèse (51 mots)**
 
-Les deux documents abordent la consommation de viande. Le premier valorise une consommation réduite, jugée bénéfique pour l’équilibre alimentaire, la santé et la planète. En revanche, le second défend une alimentation variée, souligne la difficulté des menus végétariens et craint qu’une diminution entraîne fatigue ou carences.
+Les deux documents abordent la consommation de viande. Le premier présente un homme qui mange moins de viande pour sa santé et pense aussi protéger la planète. En revanche, le second rapporte qu’une jeune femme trouve les repas végétariens difficiles à préparer et s’est sentie fatiguée en mangeant moins de viande.
 
-**Partie 2 — Point de vue personnel (105 mots)**
+**Partie 2 — Point de vue personnel (86 mots)**
 
-Pour ma part, réduire progressivement la viande est plus réaliste que la supprimer sans préparation. Tout d’abord, varier les sources de protéines permet de découvrir d’autres repas sans renoncer à une alimentation complète. Il faut toutefois apprendre à couvrir ses besoins plutôt que simplement retirer un aliment. De plus, avancer par étapes facilite le changement, car on a le temps de trouver des recettes appréciées. Par exemple, une personne pourrait préparer des pois chiches deux soirs par semaine et demander conseil si elle ressent une fatigue persistante. En conclusion, je recommande une réduction adaptée à chacun, fondée sur des repas variés et des informations fiables.
+Pour ma part, je préfère réduire ma consommation de viande petit à petit. Tout d’abord, manger moins de viande m’encourage à varier mes repas. Les œufs et les pois chiches m’apportent eux aussi des protéines. De plus, changer ses habitudes progressivement laisse le temps de découvrir de nouvelles recettes. Par exemple, je peux commencer par une omelette aux légumes le lundi, puis ajouter un curry de pois chiches le jeudi. En conclusion, je préfère avancer à mon rythme pour garder le plaisir de manger de tout.
 
-**Total : 157 mots (titre compris)**
+**Total : 143 mots (titre compris)**
 
 ---
 
@@ -138,10 +138,10 @@ Pour ma part, réduire progressivement la viande est plus réaliste que la suppr
 
 Les deux documents abordent la vie en colocation. Le premier valorise les échanges, le partage des tâches, l’entraide et l’ouverture à d’autres habitudes. En revanche, le second souligne le manque de calme, les invités imposés et les conflits ménagers, qui nécessitent de la diplomatie.
 
-**Partie 2 — Point de vue personnel (104 mots)**
+**Partie 2 — Point de vue personnel (98 mots)**
 
-Pour ma part, la colocation est enrichissante si elle laisse une place à la vie privée. Tout d’abord, partager des repas et des loisirs facilite l’intégration dans une nouvelle ville, car les échanges réguliers permettent de mieux se connaître. De plus, apprendre à négocier développe le respect des autres au lieu de laisser les petits désaccords s’accumuler. Par exemple, deux colocataires pourraient prévoir une soirée commune et convenir de prévenir avant d’inviter des amis, pour préserver aussi des moments calmes. En conclusion, je recommande cette vie partagée pour sa convivialité et son apprentissage du dialogue, avec des responsabilités claires et le respect de l’intimité.
+Pour ma part, j’aime la colocation à condition que chacun puisse aussi passer du temps seul. Tout d’abord, partager un logement aide à se sentir moins seul quand on arrive dans une nouvelle ville. Les repas du soir permettent de faire connaissance et de nouer des amitiés. De plus, la vie à plusieurs apprend à respecter les besoins des autres. Par exemple, avant d’inviter des amis, je peux demander à ma colocataire si elle a besoin de calme pour étudier. En conclusion, une bonne colocation permet de profiter de la compagnie des autres tout en gardant son intimité.
 
-**Total : 155 mots (titre compris)**
+**Total : 149 mots (titre compris)**
 
 ---

@@ -78,7 +78,7 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
         )
         self.assertTrue(all(offset >= 0 for offset in offsets), text)
         self.assertEqual(offsets, tuple(sorted(offsets)), text)
-        self.assertIn(self.concrete_support_marker, text)
+        self.assertIn(self.concrete_support_marker, text[offsets[1]:offsets[3]])
         first_argument = text[offsets[1]:offsets[2]]
         second_argument = text[offsets[2]:offsets[3]]
         self.assertGreaterEqual(content._ee_word_count(first_argument), 8, text)
@@ -88,6 +88,7 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
         for marker in (
             self.stance_marker,
             self.first_argument_marker,
+            self.concrete_support_marker,
             self.second_argument_marker,
             self.conclusion_marker,
         ):
@@ -150,11 +151,11 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
             source["ee-tache3:decembre:combinaison-13"].synthese,
         )
         self.assertIn(
-            "le second, revenu chez ses parents après la perte d’un emploi",
+            "témoignage d’un jeune rentré chez ses parents après avoir perdu son emploi",
             source["ee-tache3:decembre:combinaison-15"].synthese,
         )
         self.assertIn(
-            "dont l’une est devenue auteure",
+            "Il cite aussi une amatrice devenue professionnelle, puis auteure de livres de cuisine",
             effective["ee-tache3:janvier:combinaison-2"].position,
         )
         self.assertNotIn(
@@ -194,7 +195,7 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
             source["ee-tache3:octobre:combinaison-1"].point_de_vue,
         )
         self.assertIn(
-            "dégradations non autorisées",
+            "demander l’accord des propriétaires peut éviter des conflits et réduire les frais de nettoyage",
             source["ee-tache3:novembre:combinaison-10"].point_de_vue,
         )
         self.assertIn(
@@ -223,7 +224,8 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
         effective = self.response_by_key
         flight = effective["ee-tache3:janvier:combinaison-19"].position_claire
         self.assertIn("les frais de bagage peuvent augmenter la facture", flight)
-        self.assertIn("un billet comprenant sa valise", flight)
+        self.assertIn("avec une valise, un aller-retour à bas prix", flight)
+        self.assertIn("peut coûter plus cher qu’un billet classique", flight)
         self.assertIn("la sécurité soit garantie quel que soit le tarif", flight)
         self.assertNotIn("meilleures garanties de sécurité", flight)
         devices = effective["ee-tache3:aout:combinaison-13"].position_claire

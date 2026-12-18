@@ -25,8 +25,8 @@ Ce dossier regroupe les **sujets sources** et l'ensemble des **réponses modèle
   Le premier… De son côté / En revanche, le second… » selon la relation réelle,
   puis « Pour ma part… Tout d’abord… De plus… En conclusion… ». Chacun des deux
   arguments reçoit un appui immédiat : exemple, explication, conséquence,
-  condition, comparaison ou preuve brève. Au moins un « Par exemple… » concret
-  figure dans chaque Partie 2, sans imposer un second exemple artificiel. Les formulations
+  condition, comparaison ou preuve brève. Dans les modèles, un seul « Par exemple… »
+  illustre l’un des deux arguments, pas forcément le second. Les formulations
   ne remplacent pas l’analyse : un document absent, dupliqué ou hors sujet est
   signalé honnêtement, sans argument inventé.
 - Les champs existants `heading` / `reformulation` portent le titre. Le chargeur valide
@@ -83,19 +83,24 @@ Ce dossier regroupe les **sujets sources** et l'ensemble des **réponses modèle
 
 ### Points de vue : clarté et développement
 
-Les Parties 2 actuelles visent un entraînement **NCLC 7–8**, sans garantir un
-résultat à l'épreuve. Elles privilégient un français précis et accessible :
-position claire, deux points distincts expliqués par un mécanisme ou une
-conséquence, exemple concret relié au raisonnement, puis conclusion cohérente.
-Une condition peut constituer le second point si son utilité est expliquée ;
-un simple conseil ou une liste d'avantages ne suffit pas.
+Les Parties 2 visent le **NCLC 7**, sans garantir un résultat à l'épreuve.
+Pour préparer un sujet, retenir deux idées en quelques mots, puis expliquer
+chacune : **position → raison 1 + appui → raison 2 + appui → conclusion**.
+Un exemple concret suffit. Pour l’autre raison, expliquer pourquoi elle compte
+ou ce qu’elle change dans la vie quotidienne. Une condition peut constituer
+le second point si son utilité est expliquée.
+
+Pour les devoirs à la maison, par exemple, les documents de mars invitent à
+parler de **révision et de repos** ; ceux de juillet, d’**autonomie et d’égalité
+des chances**. On peut reprendre les mêmes connecteurs, mais pas le même
+raisonnement sans relire les deux documents.
 
 Les 138 blocs mensuels et les dix remplacements de l'auteur utilisent le même
-point de vue pour un sujet canonique donné, sans ajouter de variante. Les titres,
-les synthèses et les documents restent inchangés. Les citations et traductions
-des fiches sont alignées sur ces réponses actuelles. Pour mémoriser, retenir la
-chaîne **position → raison → pourquoi/comment → exemple → conclusion**, puis
-l'adapter au sujet, plutôt que réciter un texte sans comprendre ses liens.
+point de vue pour un sujet canonique donné, sans ajouter de variante. Les titres
+et les documents sources restent inchangés. La synthèse respecte l’ordre des
+documents de chaque publication, même s’il est inversé. Les citations et
+traductions des fiches suivent les réponses effectives. Pour s’entraîner, viser
+environ 90 à 100 mots pour l’avis et vérifier aussi le total **titre compris**.
 
 ### Format, chargement et identités stables
 

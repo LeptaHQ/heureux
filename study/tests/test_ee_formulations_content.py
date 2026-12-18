@@ -143,7 +143,7 @@ JUSTIFIED_LANGUAGE_INFLECTIONS = {
     (
         "reporting",
         "souligner",
-        "Le premier souligne son accès large à l’information, à la culture et aux enjeux sociaux.",
+        "Le premier souligne qu’elle rend l’information et la culture accessibles à tous et sensibilise le public aux enjeux sociaux.",
     ): "souligne",
     (
         "reporting",
@@ -173,7 +173,7 @@ JUSTIFIED_LANGUAGE_INFLECTIONS = {
     (
         "reporting",
         "privilégier",
-        "De son côté, le second privilégie l’engagement associatif quotidien, qui aide les bénéficiaires à trouver un logement, un emploi et leur autonomie.",
+        "De son côté, le second privilégie le bénévolat associatif pour aider les personnes sans abri à retrouver leur autonomie grâce à un logement et à un emploi.",
     ): "privilégie",
     (
         "reporting",
@@ -257,6 +257,7 @@ class EeFormulationsContentTests(SimpleTestCase):
             "avis-priorite-normative": "il faut que",
             "concession-bien-que": "bien que",
             "concession-malgre-nom": "malgré",
+            "concession-sans-renoncer": "sans renoncer",
             "condition-subjonctif": r"à condition qu(?:e |['’])",
             "condition-si-present": " si ",
         }

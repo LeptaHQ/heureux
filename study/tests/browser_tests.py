@@ -16484,6 +16484,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(batch.locator(".collection-table-header--tests")).to_be_visible()
         batch.get_by_role("link", name="Découvrir le test").click()
         expect(self.page.locator(".co-track")).to_have_count(39)
+        test_width = self.page.locator(".co-cover").bounding_box()["width"]
         self.assertNotIn("Le français, une langue vivante", self.page.content())
         self.assert_no_horizontal_overflow()
         self.page.get_by_role("button", name="Pratiquer ce test").click()
@@ -16494,6 +16495,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         attempt.save(update_fields=["content_snapshot"])
         self.page.get_by_role("link", name="Question 26", exact=True).click()
         expect(self.page.locator("h1")).to_have_text("Question 26")
+        self.assertAlmostEqual(self.page.locator(".co-sheet").bounding_box()["width"], test_width, delta=1)
         title = "Q26 — Le français, une langue vivante"
         self.assertNotIn(title, self.page.content())
         self.assertNotIn("Étienne", self.page.locator("main").inner_text())
@@ -16503,10 +16505,12 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         links = navigator.locator(".co-map a")
         expect(links).to_have_text([str(number) for number in range(1, 40)])
         player = self.page.locator("[data-eo3-player]")
-        for width in (1280, 414, 390, 320):
+        for width in (1280, 1024, 414, 390, 320):
             self.page.set_viewport_size({"width": width, "height": 844})
             positions = links.evaluate_all("links => links.map(link => [link.offsetTop, link.offsetLeft])")
             self.assertEqual(positions, sorted(positions), width)
+            if width >= 1024:
+                self.assertEqual(sum(top == positions[0][0] for top, _ in positions), 20)
             layout = navigator.bounding_box()
             self.assertLessEqual(layout["y"] + layout["height"], player.bounding_box()["y"])
             self.assertLessEqual(layout["height"], 140)

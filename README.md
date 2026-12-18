@@ -812,11 +812,13 @@ In either E Ink theme, open **Aa · Réglages de lecture** in the account menu
 to adjust text size and line spacing. The same appearance, layout and reading
 controls work offline. Timed EE2 and EO3 recordings can
 highlight a word or a whole sentence at a time, using the existing recording.
-On subject and lesson pages, tap the right or left edge to move one screen
-forward or back, or use Page Down and Page Up. Scrolling and pen selection
-still work. Reopening a page returns to the last paragraph; explicit links to
-a section take priority. Positions are local to this browser and account, not
-part of study progress. Edge taps and resume can each be turned off.
+On subject and lesson pages, listening tests, Quick review and corrections,
+tap the right or left edge to move one screen forward or back, or use Page Down
+and Page Up. Scrolling and pen selection still work. In listening practice,
+the question numbers scroll with the page and opening a transcript brings it
+into view. Subject and lesson pages reopen at the last paragraph; explicit
+links to a section take priority. Positions are local to this browser and
+account, not part of study progress. Edge taps and resume can each be turned off.
 
 ## Offline reading
 

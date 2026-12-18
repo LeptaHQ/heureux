@@ -231,6 +231,8 @@ button.co-choice:is(:hover, :focus-visible) .co-letter, label.co-choice:has(:che
   justify-content: center;
   gap: .25rem max(.25rem, (100% - 20 * var(--co-number-size)) / 19);
   margin-top: .5rem;
+}
+html:not([data-theme|="reader"]) .co-map {
   max-height: 5.25rem;
   overflow-y: auto;
 }
@@ -279,6 +281,7 @@ button.co-choice:is(:hover, :focus-visible) .co-letter, label.co-choice:has(:che
 .co-choice.is-correct .co-letter, .co-choice.is-wrong .co-letter { background: var(--surface); }
 .co-notebook { display: grid; gap: .45rem; margin-top: 1.2rem; }
 .co-notebook details { min-width: 0; border: 1px solid var(--border); background: var(--surface); }
+[data-theme|="reader"] .co-notebook details { scroll-margin-top: 5.5rem; }
 .co-notebook details[open] { border-color: var(--co-line); }
 .co-notebook summary {
   display: flex;

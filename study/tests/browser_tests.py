@@ -16637,6 +16637,53 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         resume.click()
         expect(self.page.locator("h1")).to_have_text("Question 3")
 
+    def test_listening_reader_turns_the_test_table_but_not_when_tapping_a_marker(self):
+        test = factories.make_comprehension_test(mode=ComprehensionMode.ORALE, question_count=39)
+        self.page.set_viewport_size({"width": 930, "height": 1240})
+        self.page.evaluate("localStorage.setItem('theme', 'reader')")
+        self.page.goto(self.live_server_url + reverse("study:comprehension_oral_test", args=[test.slug]))
+        marker = self.page.locator(".co-track").first.get_by_role("checkbox")
+        marker.tap()
+        expect(marker).to_be_checked()
+        self.assertEqual(self.page.evaluate("scrollY"), 0)
+
+        self.page.touchscreen.tap(922, 620)
+        self.assertGreater(self.page.evaluate("scrollY"), 0)
+        self.page.touchscreen.tap(8, 620)
+        self.assertEqual(self.page.evaluate("scrollY"), 0)
+
+    def test_listening_reader_scrolls_past_question_numbers_and_reveals_the_transcript(self):
+        test = next(t for t in content.load_comprehension_tests() if t.slug == "co-test-1")
+        Command()._import_comprehension_tests([test])
+        self.page.set_viewport_size({"width": 620, "height": 825})
+        self.page.evaluate("""() => {
+            localStorage.setItem("theme", "reader-dark");
+            localStorage.setItem("layout", "tablet");
+        }""")
+        self.page.goto(self.live_server_url + reverse("study:comprehension_oral_test", args=[test.slug]))
+        self.page.get_by_role("button", name="Pratiquer ce test").tap()
+        numbers = self.page.locator(".co-map")
+        expect(numbers.get_by_role("link", name="Question 39", exact=True)).to_be_in_viewport()
+        if self.browser.browser_type.name == "chromium":
+            box = numbers.bounding_box()
+            client = self.context.new_cdp_session(self.page)
+            client.send("Input.synthesizeScrollGesture", {
+                "x": 310, "y": round(box["y"] + box["height"] / 2), "yDistance": -110,
+                "preventFling": True, "gestureSourceType": "touch",
+            })
+            self.page.wait_for_function("scrollY > 0")
+
+        numbers.get_by_role("link", name="Question 26", exact=True).tap()
+        self.page.get_by_role("button", name="Voir la réponse").tap()
+        transcript = self.page.get_by_text("Transcription et traduction", exact=True)
+        transcript.evaluate("el => scrollBy(0, el.getBoundingClientRect().bottom - innerHeight + 10)")
+        transcript.tap()
+        expect(self.page.locator(".co-turn").first).to_be_in_viewport(ratio=0.99)
+        self.assertGreaterEqual(transcript.bounding_box()["y"], self.page.locator("header.nav").bounding_box()["height"])
+        before = self.page.evaluate("scrollY")
+        self.page.touchscreen.tap(612, 420)
+        self.assertGreater(self.page.evaluate("scrollY"), before)
+
     def test_listening_table_shares_retry_and_cascades_each_marker_independently(self):
         Command()._import_comprehension_tests([t for t in content.load_comprehension_tests() if t.mode == "orale"])
         self.page.goto(self.live_server_url + reverse("study:comprehension_oral_overview"))

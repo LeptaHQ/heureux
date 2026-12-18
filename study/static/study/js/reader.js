@@ -4,8 +4,9 @@
   var root = document.documentElement;
   var main = document.getElementById("main");
   var content = main.querySelector(".detail-grid > .answer-columns, .eo1-response__body, .learn-lesson-content");
+  var listening = Boolean(main.querySelector(".co-index, .co-review, .co-pending, .co-feedback"));
   var library = main.querySelector("[data-offline-library]");
-  if (!content && !library) return;
+  if (!content && !listening && !library) return;
 
   var nav = document.querySelector("header.nav");
   var interactive = "a, button, input, select, textarea, label, summary, nav, .nav, [contenteditable], " +
@@ -15,7 +16,7 @@
   var tap = null;
 
   function canTurn(event) {
-    return content && root.matches('[data-theme|="reader"]') && root.dataset.readerEdges === "on" &&
+    return (content || listening) && root.matches('[data-theme|="reader"]') && root.dataset.readerEdges === "on" &&
       !event.defaultPrevented && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey &&
       !root.classList.contains("nav-open") && !event.target.closest(interactive) &&
       !(window.visualViewport && window.visualViewport.scale > 1) &&
@@ -56,6 +57,16 @@
     event.preventDefault();
     turn(event.key === "PageDown" ? 1 : -1);
   });
+
+  if (listening) {
+    // Corrections can arrive after answering, and native toggle events don't bubble.
+    main.addEventListener("toggle", function (event) {
+      if (event.target.matches(".co-notebook > details[open]") && root.matches('[data-theme|="reader"]')) {
+        event.target.scrollIntoView({ block: "nearest" });
+      }
+    }, true);
+    return;
+  }
 
   var positionKey;
   var paragraphs;

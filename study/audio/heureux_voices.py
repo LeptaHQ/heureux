@@ -3,6 +3,14 @@
 # Recognize the collection without publishing its share locator.
 HEUREUX_COLLECTION_ID_SHA256 = "bec5def348e80db5826e28ffa75506513f3e148ff7639ef155dcf2dd5770dc74"
 
+LISTENING_VOICES = {
+    "E": "Qrl71rx6Yg8RvyPYRGCQ",  # Guillaume
+    "F": "d3AXX0BlgJHYFCuH9X88",  # Emilie
+    "M": "FNOttooGMYDRXmqkQ0Fz",  # Martin
+    "F2": "BewlJwjEWiFLWoXrbGMf",  # Sophie
+    "M2": "AfbuxQ9DVtS4azaxN1W7",  # Léo
+}
+
 HEUREUX_VOICES = (
     (
         "n1u6R6yj3qEpDLH3liBh", "Alex - Native French",
@@ -17,11 +25,11 @@ HEUREUX_VOICES = (
         "database/workspace/b74e8cdecf704f329b14597ec33d5cea/voices/rPVufKNutioPFV4by3r0/KIXMLodq1GMqhU7gWE1G.mp3",
     ),
     (
-        "FNOttooGMYDRXmqkQ0Fz", "Martin Dupont - Podcast Narrator",
+        LISTENING_VOICES["M"], "Martin Dupont - Podcast Narrator",
         "database/workspace/3e36197119e140b39fbba60fdd4ce83d/voices/FNOttooGMYDRXmqkQ0Fz/qydSEtDzfDzfiu1UqOj5.mp3",
     ),
     (
-        "d3AXX0BlgJHYFCuH9X88", "Emilie - Podcast Host",
+        LISTENING_VOICES["F"], "Emilie - Podcast Host",
         "database/workspace/68ef427ffc1d4953a23a1dacb5b3e194/voices/d3AXX0BlgJHYFCuH9X88/Cuff4TBPpqYBU6Mii94O.mp3",
     ),
     ("gidGFDFyCSnGFnZ9hK7l", "Koraly – Virtual Assistant", None),
@@ -31,13 +39,13 @@ HEUREUX_VOICES = (
     ),
     ("zPy2sgLU4pZ7Xrjh87uz", "Justine - Serene French Woman", None),
     (
-        "BewlJwjEWiFLWoXrbGMf", "Sophie - Engaging and Warm",
+        LISTENING_VOICES["F2"], "Sophie - Engaging and Warm",
         "database/workspace/b09293132b5b405687ff1419e9760d0b/voices/BewlJwjEWiFLWoXrbGMf/c97f2a27-c01f-43d0-9bda-8b6f74b5c362.mp3",
     ),
     ("Hy28BjVfgieDVMiyQpQe", "Chloé - Warm, Friendly & UGC Ready", None),
     ("D6VK2PsbVdaFL5aALfRc", "Eva - Quiet, Calm and Positive", None),
     (
-        "Qrl71rx6Yg8RvyPYRGCQ", "Guillaume - Narrator",
+        LISTENING_VOICES["E"], "Guillaume - Narrator",
         "custom/voices/Qrl71rx6Yg8RvyPYRGCQ/buzH27F7AdN9DzU1N55C.mp3",
     ),
     ("5l4ttmr4SKNgi0HnOelT", "Paul K — Deep French Narrator", None),
@@ -46,7 +54,7 @@ HEUREUX_VOICES = (
         "database/workspace/7c9dc35f65ae421aa3c0137fbbb6ba97/voices/YwEKgPNrswweXodAZi29/a2472036-eca9-45e7-abb6-2e25e5575b87.mp3",
     ),
     (
-        "AfbuxQ9DVtS4azaxN1W7", "Léo - Reassuring and Dynamic",
+        LISTENING_VOICES["M2"], "Léo - Reassuring and Dynamic",
         "database/workspace/0c997c49a0d74f83bef0a9d942b92f0f/voices/AfbuxQ9DVtS4azaxN1W7/RdF3GH356ehVu2eylw45.mp3",
     ),
     ("UBXZKOKbt62aLQHhc1Jm", "François Louis - Deep, Warm and Poised", None),

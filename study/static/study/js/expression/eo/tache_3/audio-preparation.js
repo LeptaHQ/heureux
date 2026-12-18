@@ -7,6 +7,8 @@
     event.preventDefault();
     event.stopPropagation();
     var player = button.closest("[data-eo3-player]");
+    var listening = player.hasAttribute("data-co-audio-reader");
+    if (listening) player.querySelector("[data-co-audio-stop]").click();
     var status = player.querySelector("[data-eo3-prepare-status]");
     var toggle = player.querySelector("[data-eo3-toggle]") ||
       (player.id && document.querySelector('[data-eo3-toggle="' + player.id + '"]'));
@@ -17,7 +19,7 @@
     var onDemand = refreshing || button.hasAttribute("data-eo3-on-demand");
     var writing = player.hasAttribute("data-timed-response");
     var privateResponse = player.hasAttribute("data-timed-private");
-    (onDemand && !refreshing ? Promise.resolve(true) : window.HeureuxConfirm(refreshing ? {
+    (listening || (onDemand && !refreshing) ? Promise.resolve(true) : window.HeureuxConfirm(refreshing ? {
       message: "L’enregistrement conservé reste disponible. Préparer le texte actuel avec la voix par défaut " +
         "ou une autre voix ? Seul un nouvel enregistrement consomme des crédits ElevenLabs.",
       label: "Continuer avec le code PIN", tone: "safe", icon: "download", title: "Créer un nouvel audio"
@@ -36,7 +38,7 @@
         toggle.title = "Préparation de l’audio en cours…";
         toggle.setAttribute("aria-label", "Préparation de l’audio en cours");
       }
-      status.textContent = writing ? "Préparation de l’enregistrement…" : onDemand ? "" :
+      status.textContent = writing || listening ? "Préparation de l’enregistrement…" : onDemand ? "" :
         "Préparation en cours… Cela peut prendre jusqu’à deux minutes. " +
         "Ne relancez pas l’action : un délai dépassé peut tout de même être facturé.";
       var csrf = document.querySelector("[name=csrfmiddlewaretoken]");
@@ -46,7 +48,13 @@
         body: JSON.stringify({
           confirm_cost: true, player_id: player.id || "", refresh: refreshing, consent: privateResponse
         })
-      }, writing ? {
+      }, listening ? {
+        confirmBeforeSend: true,
+        title: "Préparer l’audio avec ElevenLabs",
+        description: "Cette question complète (" + button.dataset.eo3Characters +
+          " caractères) consommera des crédits ElevenLabs. Les écoutes suivantes réutiliseront l’enregistrement.",
+        action: "Autoriser et générer l'audio"
+      } : writing ? {
         confirmBeforeSend: true,
         chooseVoice: onDemand,
         title: "Nouvel audio ElevenLabs",
@@ -79,6 +87,7 @@
         document.dispatchEvent(new CustomEvent("heureux:audio-prepared", {
           detail: {player: fresh, playback: playback}
         }));
+        if (listening) fresh.querySelector("[data-eo3-toggle]").focus({preventScroll: true});
         if (onDemand && fresh && (!refreshing || wasPlaying) &&
             !fresh.closest(".hidden, [hidden], [aria-hidden='true'], [inert], details:not([open])")) {
           var freshToggle = fresh.querySelector("[data-eo3-toggle]") || toggle;
@@ -86,9 +95,11 @@
         }
       }).catch(function (error) {
         if (!player.isConnected) return;
-        if (error.name === "AbortError") {
-          status.textContent = "Préparation annulée.";
-          button.disabled = false;
+        if (error.name === "AbortError" || listening) {
+          var cancelled = error.name === "AbortError";
+          status.textContent = cancelled ? "Préparation annulée." :
+            error.message + " Actualisez la page pour vérifier le résultat avant toute nouvelle demande.";
+          button.disabled = !cancelled;
           if (toggle) {
             toggle.removeAttribute("aria-busy");
             toggle.disabled = previousToggle.disabled;

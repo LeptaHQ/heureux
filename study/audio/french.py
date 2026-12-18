@@ -13,6 +13,7 @@ from django.urls import reverse
 from django.utils import timezone
 from django.views.decorators.debug import sensitive_variables
 
+from study.audio import listening
 from study.audio.pins import require_generation_pin
 from study.expression.eo.tache_3.audio import (
     NarrationError, NarrationSource, NarrationSpec, OUTPUT_FORMAT, PreSynthesisRejection, SAMPLE_GROUP,
@@ -130,6 +131,8 @@ def saved_speech(text, user_id, owner_id):
 
 
 def has_saved_recording(recording, *, current_only=False, voice_id=None):
+    if recording.target_group.startswith(listening.PREFIX):
+        return listening.recordings([recording.target_group]).filter(pk=recording.pk).exists()
     if recording.target_group:
         return saved_narration(NarrationSource(
             recording.target_group, recording.text, recording.owner_id,
@@ -184,7 +187,16 @@ def generate_prepared(fingerprint, *, pin=None, refresh=False, voice_id=None):
                 recording.save(update_fields=["status"])
             return False
         require_generation_pin(pin)
-        if recording.target_group.startswith(EE2_NARRATION_PREFIX):
+        if recording.target_group.startswith(listening.PREFIX):
+            if not settings.FRENCH_AUDIO_ENABLED or not on_demand or recording.owner_id is not None:
+                raise NarrationError("La préparation audio pour la compréhension orale est désactivée.")
+            question = listening.published_questions().filter(
+                content_key=recording.target_group.removeprefix(listening.PREFIX),
+            ).first()
+            spec = listening.question_spec(question) if question else None
+            if spec is None or spec.text != recording.text:
+                raise NarrationError("La question a changé. Rechargez la page.")
+        elif recording.target_group.startswith(EE2_NARRATION_PREFIX):
             if not settings.FRENCH_AUDIO_ENABLED or not on_demand:
                 raise NarrationError("La préparation audio pour la tâche 2 est désactivée.")
             # The preparation view has authorized this exact saved text and owner.
@@ -249,7 +261,7 @@ def generate_prepared(fingerprint, *, pin=None, refresh=False, voice_id=None):
     # Commit the spend reservation before networking: a crash must not refund it.
     timing = []
     try:
-        if recording.target_group:
+        if recording.target_group and not spec.dialogue:
             audio, timing = synthesize(spec, timing=True)
         else:
             audio = synthesize(spec)

@@ -10,7 +10,7 @@ from django.contrib.auth import (
 )
 from django.db import transaction
 from django.db.models import Count, Exists, OuterRef, Prefetch, Q
-from django.http import Http404, HttpResponseBadRequest, HttpResponseNotAllowed, JsonResponse
+from django.http import Http404, HttpResponse, HttpResponseBadRequest, HttpResponseNotAllowed, JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
 from django.utils import timezone
@@ -33,6 +33,7 @@ from ..models import (
     PhraseTier,
     SubjectRetry,
 )
+from study.audio import listening
 from study.expression.subject_retries import subject_retry_key
 from study.review.progress import progress_summary
 from .simulation import listening_picker_context
@@ -1182,6 +1183,7 @@ def comprehension_question_study(
     context["previous_number"] = previous.number if previous else None
     context["next_number"] = following.number if following else None
     context["quick_review"] = quick_review
+    context["listening_audio"] = listening.players([question]).get(question.pk)
     if request.method == "POST":
         selected = next(
             (choice for choice in choices if str(choice.pk) == request.POST.get("choice")),
@@ -1388,7 +1390,7 @@ def _active_listening_simulation(test, user):
     ).only("current_question", "test_id").first()
 
 
-def _play_listening_simulation(attempt, question):
+def _play_listening_simulation(attempt, question, recording):
     # Claim this exact question atomically, even across tabs. Never embed the script in the exam page.
     claimed = ComprehensionAttempt.objects.filter(
         pk=attempt.pk, user_id=attempt.user_id, is_simulation=True, audio_played=False,
@@ -1396,10 +1398,17 @@ def _play_listening_simulation(attempt, question):
     ).update(audio_played=True, updated_at=timezone.now())
     if not claimed:
         return JsonResponse({"error": "Cette écoute n’est plus disponible."}, status=409)
+    if recording:
+        # Return bytes with the claim, not a reusable media URL or the script.
+        audio = listening.recorded_audio(question["content_key"], recording)
+        if audio:
+            response = HttpResponse(bytes(audio), content_type="audio/mpeg")
+            response["Cache-Control"] = "private, no-store"
+            return response
     parts = [question["passage_fr"], question["prompt_fr"]]
     if question.get("listening", {}).get("spoken_choices"):
         parts.extend(f"{choice['letter']}. {choice['text_fr']}" for choice in question["choices"])
-    return JsonResponse({"parts": [part for part in parts if part]})
+    return JsonResponse({"parts": [part for part in parts if part]}, headers={"Cache-Control": "private, no-store"})
 
 
 def _comprehension_question_context(attempt, question_number, error=""):
@@ -1419,8 +1428,10 @@ def _comprehension_question_context(attempt, question_number, error=""):
 
     if attempt.is_simulation:
         question = questions[question_index]
+        player = listening.snapshot_players([question]).get(question["id"], {})
         return {
             "attempt": attempt, "test": attempt.test, "simulation": True,
+            "simulation_recording": player.get("fingerprint"),
             "active_nav_area": "simulation", "question": question, "choices": question["choices"],
             "position": question_index + 1, "total_questions": len(questions),
             "answered_count": question_index, "last_question": question_index + 1 == len(questions),
@@ -1593,6 +1604,9 @@ def comprehension_question(
         if mode == ComprehensionMode.ORALE
         else "study/comprehension/comprehension_question.html"
     )
+    if mode == ComprehensionMode.ORALE and not attempt.is_simulation:
+        question = context["question"]
+        context["listening_audio"] = listening.snapshot_players([question]).get(question["id"])
     if request.method != "POST":
         return render(request, template, context)
 
@@ -1600,7 +1614,7 @@ def comprehension_question(
     if attempt.is_simulation:
         actions = request.POST.getlist("action")
         if actions == ["play"] and "choice" not in request.POST:
-            return _play_listening_simulation(attempt, context["question"])
+            return _play_listening_simulation(attempt, context["question"], context["simulation_recording"])
         finish = actions == ["finish"]
         if (actions and not finish) or len(request.POST.getlist("choice")) > 1:
             return HttpResponseBadRequest("Action de simulation invalide.")
@@ -1738,6 +1752,9 @@ def comprehension_results(
             for answer in submitted_answers
         ]
     review_items = []
+    recordings = listening.snapshot_players(
+        [question for _, question, _ in reviewed],
+    ) if mode == ComprehensionMode.ORALE else {}
     marked_ids = _comprehension_study_marked_ids(
         request.user,
         [pk for pk, _, _ in reviewed],
@@ -1753,6 +1770,7 @@ def comprehension_results(
         review_items.append(
             {
                 "question": question,
+                "listening_audio": recordings.get(question_id),
                 "map_label": f"Question {question['number']}, {result}",
                 "choices": choices,
                 "answer": answer,

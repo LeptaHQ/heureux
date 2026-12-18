@@ -219,6 +219,43 @@ class ComprehensionContentTests(SimpleTestCase):
         self.assertEqual([q.number for q in fourth if q.listening.get("spoken_choices")], list(range(1, 9)))
         self.assertEqual([q.number for q in fourth[:8] if q.passage_fr], [4, 6])
 
+    def test_listening_voice_roles_follow_speakers_not_paragraphs(self):
+        tests = {t.number: t.questions for t in content.load_comprehension_tests() if t.mode == "orale"}
+
+        def voices(test, number):
+            listening = tests[test][number - 1].listening
+            return (
+                [turn["voice_role"] for turn in listening["turns"]],
+                listening.get("prompt_voice_role"),
+                listening.get("spoken_choices_voice_role"),
+            )
+
+        self.assertEqual(voices(1, 7), (["E", "M"], "F", "M"))
+        self.assertEqual(voices(1, 23), (["F", "M", "F"], "E", None))
+        self.assertEqual(voices(2, 2), ([], None, "F"))
+        self.assertEqual(set(voices(2, 13)[0]), {"F", "F2"})
+        self.assertEqual(set(voices(3, 12)[0]), {"F", "M", "F2", "M2"})
+        self.assertEqual(voices(4, 4), (["M", "F"], "M", "F"))
+        self.assertEqual(voices(4, 6), (["M"], "F", "M"))
+        self.assertEqual(voices(4, 22), (["F", "M", "M"], "E", None))
+        self.assertEqual(voices(4, 25), (["M", "F", "M2"], "E", None))
+
+    def test_listening_cast_rejects_missing_speakers_and_misassigned_narration(self):
+        source = content.COMPREHENSION_DIR / "co" / "test_04.md"
+        questions = content._parse_listening_notebook(source, "co-test-4")
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / source.name
+            for number, slot, role in ((6, "À l’accueil", None), (6, "spoken_choices", "E"), (9, "prompt", "F")):
+                with self.subTest(number=number, slot=slot):
+                    casts = json.loads(source.with_suffix(".voices.json").read_text(encoding="utf-8"))
+                    if role is None:
+                        del casts[str(number)][slot]
+                    else:
+                        casts[str(number)][slot] = role
+                    path.with_suffix(".voices.json").write_text(json.dumps(casts), encoding="utf-8")
+                    with self.assertRaisesRegex(ValueError, f"Q{number} "):
+                        content._assign_listening_voices(path, list(questions))
+
     def test_spoken_replies_must_match_the_choice_table(self):
         source = (content.COMPREHENSION_DIR / "co" / "test_01.md").read_text(encoding="utf-8")
         with tempfile.TemporaryDirectory() as directory:
@@ -1843,7 +1880,8 @@ class OralComprehensionFlowTests(TestCase):
         self.assertEqual([q["number"] for q in first.context["navigator"]], list(range(1, 40)))
         self.assertContains(first, 'aria-label="Lecteur audio français"')
         self.assertContains(first, 'class="co-picture"')
-        self.assertContains(first, 'data-co-audio-target="question"')
+        self.assertContains(first, 'data-co-audio-target="dialogue"', count=1)
+        self.assertNotContains(first, 'data-co-audio-target="question"')
         self.assertTemplateUsed(first, "study/audio/partials/timed_player.html")
         self.assertNotContains(first, "data-eo3-time")
         self.assertNotContains(first, "data-eo3-seek")
@@ -1883,6 +1921,7 @@ class OralComprehensionFlowTests(TestCase):
         self.assertEqual([item["question"]["number"] for item in results.context["review_items"]], list(range(1, 40)))
         self.assertContains(results, "sur 39")
         self.assertContains(results, 'data-co-audio-reader', count=39)
+        self.assertNotContains(results, 'data-co-audio-target="question"')
         self.assertContains(results, 'data-co-audio-text="choice"', count=36)
         self.assertContains(results, 'class="co-picture"', count=1)
         self.assertContains(results, "dont 1 réponse consultée")

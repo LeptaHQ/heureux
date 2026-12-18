@@ -2,4 +2,4 @@
 {% if question.listening.image %}
   <img class="co-picture" src="{% static question.listening.image %}" alt="{{ question.listening.image_alt }}">
 {% endif %}
-{% include "study/audio/partials/timed_player.html" with device=question choices=choices request=request single=simulation played=attempt.audio_played only %}
+{% include "study/audio/partials/timed_player.html" with device=question choices=choices audio=listening_audio lazy=True request=request single=simulation played=attempt.audio_played recorded=simulation_recording only %}

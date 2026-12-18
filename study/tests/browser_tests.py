@@ -15829,16 +15829,13 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 "button": 0,
             },
         )
-        question = self.page.locator('[data-co-audio-target="question"]')
-        for button, name in (
-            (dialogue, "Écouter le dialogue puis la question en français"),
-            (question, "Écouter la question seule en français"),
-        ):
-            expect(button).to_have_accessible_name(name)
-            expect(button).to_have_attribute("title", name)
-            expect(button).to_have_text("")
-            self.assertGreaterEqual(button.bounding_box()["width"], 48)
-            self.assertGreaterEqual(button.bounding_box()["height"], 48)
+        expect(self.page.locator("[data-co-audio-target]")).to_have_count(1)
+        name = "Écouter le dialogue puis la question en français"
+        expect(dialogue).to_have_accessible_name(name)
+        expect(dialogue).to_have_attribute("title", name)
+        expect(dialogue).to_have_text("")
+        self.assertGreaterEqual(dialogue.bounding_box()["width"], 48)
+        self.assertGreaterEqual(dialogue.bounding_box()["height"], 48)
         stop = self.page.get_by_role("button", name="Arrêter la lecture", exact=True)
         stop_metrics = stop.evaluate(
             """element => {

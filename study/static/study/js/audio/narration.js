@@ -183,7 +183,7 @@
     if (rates.indexOf(value) === -1) return;
     rate = value;
     var label = String(value).replace(".", ",") + "×";
-    document.querySelectorAll("[data-narrator], [data-co-audio-reader]").forEach(function (reader) {
+    document.querySelectorAll("[data-narrator], [data-co-audio-reader]:not([data-co-recorded])").forEach(function (reader) {
       var trigger = reader.querySelector("[data-eo3-speed-toggle]");
       if (!trigger) return;
       trigger.textContent = label;

@@ -16,13 +16,15 @@ from django.views.decorators.debug import sensitive_post_parameters, sensitive_v
 from study.catalogue import registry as catalogue
 from study.catalogue.loader import ee_writing_canonical_slug_by_slug
 from study.accounts.services import authorize_audio_generation
+from study.audio import listening
 from study.audio.pins import AudioPinError
 from study.audio.voice_previews import voice_preview_metadata
 from study.db.querysets import published_writing_sujets
 from study.expression.ee import audio as writing_audio
 from study.expression.ee.responses import overrides_by_sujet, visible_writing_models, writing_subject_navigation
 from study.expression.eo.tache_3.audio import (
-    ELEVENLABS_ID, NarrationError, NarrationSource, SAMPLE_GROUP, matching_public_narration, narration_presentation,
+    ELEVENLABS_ID, NarrationError, NarrationSource, PreSynthesisRejection, SAMPLE_GROUP,
+    matching_public_narration, narration_presentation,
     narration_source, on_demand_enabled, personal_narrations, public_narration_sources, saved_narration,
     saved_narrations, saved_recordings, source_matches_recording, text_narration_spec,
 )
@@ -35,6 +37,7 @@ from study.audio.french import (
     SpeechError, accessible_recordings, enqueue, generate_prepared, has_saved_recording, media_url,
     resolve_sources, saved_speech, speech_spec,
 )
+from .comprehension import _active_listening_simulation
 
 
 def _audio_json(data, status=200):
@@ -278,6 +281,73 @@ def french_audio_voices(request):
         if data is not None:
             return _audio_json(data)
     return _audio_json({"message": "Les extraits ElevenLabs sont indisponibles pour le moment."}, 503)
+
+
+def _co_question(user, question_id):
+    if not settings.FRENCH_AUDIO_ENABLED:
+        raise Http404
+    question = get_object_or_404(listening.published_questions().select_related("test"), pk=question_id)
+    if _active_listening_simulation(question.test, user):
+        raise Http404
+    return question
+
+
+@login_required
+@require_POST
+@sensitive_post_parameters("pin")
+@sensitive_variables("data")
+def co_audio_prepare(request, question_id, fingerprint):
+    question = _co_question(request.user, question_id)
+    try:
+        data = _confirmed_preparation(request)
+    except (ValueError, UnicodeDecodeError):
+        return _audio_json({"message": "Confirmez explicitement le coût de préparation de cette question."}, 400)
+    spec = listening.question_spec(question)
+    if spec is None or spec.fingerprint != fingerprint:
+        return _audio_json({"message": "La question ou les voix ont changé. Rechargez la page."}, 409)
+    try:
+        player = listening.players([question]).get(question_id)
+        if not player or not player.get("ready"):
+            if not on_demand_enabled():
+                return _audio_json({"message": "La préparation audio n’est pas disponible."}, 503)
+            if EO3Narration.objects.filter(pk=fingerprint).exists():
+                raise NarrationError("L’enregistrement est incohérent. Faites-le vérifier avant de le recréer.")
+            authorize_audio_generation(request, data.get("pin"))
+            _prepare_on_demand(spec, request.user, pin=data.get("pin"))
+            player = listening.players([question]).get(question_id)
+            if not player or not player.get("ready"):
+                raise NarrationError("L’enregistrement n’est pas disponible. Rechargez la page.")
+    except AudioPinError as exc:
+        return _audio_json({"error": exc.code, "message": str(exc)}, exc.status)
+    except PreSynthesisRejection:
+        return _audio_json({
+            "message": "Le forfait ElevenLabs ne permet pas d’utiliser les voix de cette question. "
+            "La voix de l’appareil reste disponible.",
+        }, 409)
+    except NarrationError as exc:
+        return _audio_json({
+            "message": f"Préparation non terminée : {exc} Aucune nouvelle tentative automatique.",
+        }, 409)
+    return _audio_json({
+        "state": "ready", "html": render_to_string(
+            TIMED_PLAYER, {"device": question, "audio": player, "lazy": True}, request,
+        ),
+    })
+
+
+@login_required
+@require_safe
+def co_audio(request, question_id, fingerprint):
+    question = _co_question(request.user, question_id)
+    spec = listening.question_spec(question)
+    if spec is None or spec.fingerprint != fingerprint:
+        raise Http404
+    audio = listening.recorded_audio(question.content_key, fingerprint)
+    if not audio:
+        raise Http404
+    response = audio_response(request, bytes(audio), fingerprint)
+    response["Cache-Control"] = "private, no-store"
+    return response
 
 
 @login_required

@@ -514,11 +514,11 @@ Heureux presents questions, results and bookmarks from Q1 to Q39.
 Keep the original numbers, quick-review rows, numbered prompts, four
 bilingual options, answer keys and choice explanations together when adding
 questions. Update the published count and range in `comprehension/tests.json`.
-In **Entraînement**, the numbered navigator sits above the quiz. In the shared EE2/EO3 inline player,
-the gold play button reads the French dialogue followed by the question once.
-The blue button replaces playback with just the question. Both use device speech
-with the same speed, pause, restart and stop controls, without a recording timeline
-or a floating player. Speaker labels are displayed but not read aloud. Keep
+In **Entraînement**, the numbered navigator sits above the quiz. The single
+gold play button plays the full French sequence: dialogue, question and any
+spoken options. It uses the saved recording when available and the device
+voice otherwise. Both support speed, pause, restart and stop. Play never
+prepares a recording. Speaker labels are displayed but not read aloud. Keep
 editorial notes and fragments after the question out of both transcripts.
 
 For spoken options (Tests 1 and 3 Q1–Q9; Test 2 Q1–Q6 and Q8; Test 4 Q1–Q8), the gold button reads
@@ -528,9 +528,33 @@ appear on the buttons until correction. Test 1 Q1, Test 2 Q1–Q3 and Test 3
 Q1, Q2 and Q5 use the supplied illustrations in `study/static/study/images/`.
 Test 4 Q1 uses an original Heureux drawing of a spectator watching a juggler
 because the source did not include the picture.
-Test 2 Q2–Q3 and Test 3 Q1–Q2 have no spoken prompt, so only A–D play
-and there is no question-only button.
+Test 2 Q2–Q3 and Test 3 Q1–Q2 have no spoken prompt, so only A–D play.
 Keep personal answer annotations out of the shared notebooks.
+
+Each `test_NN.voices.json` beside a CO notebook assigns French voice roles
+by question and exact speaker label, not paragraph position. `E` is the exam
+narrator; `F` and `M` are female and male roles, with `F2` and `M2` for
+distinct additional speakers. These are casting choices, not identifications
+from the original audio. Reuse the same role for a returning speaker.
+The importer adds `voice_role` to each ordered turn, `prompt_voice_role`
+when there is a prompt, and one `spoken_choices_voice_role` for all four
+spoken alternatives. In Test 4 Q6 the receptionist speaks first and voices
+the alternatives; the applicant speaks the numbered prompt. Run `import_content`
+after changing the notebooks or cast. Existing attempts keep their original
+questions; only identical French scripts can use the current recording.
+
+**Preparing a question.** In free listening, practice or results, select
+**Préparer l’audio avec ElevenLabs** (download icon), check the character
+count and credit notice, then enter the generation PIN to confirm. Press Play
+when the recording is ready. One Text to Dialogue request (`eleven_v3`,
+French, at most 2,000 input characters) produces a single MP3 shared by
+signed-in learners. `LISTENING_VOICES` in `study/audio/heureux_voices.py`
+maps the roles to Guillaume, Emilie, Martin, Sophie and Léo from the Heureux
+collection. The ElevenLabs account needs access to those voices and model;
+the single-voice picker and `ELEVENLABS_MODEL_ID` do not override the cast.
+Preparation requires `FRENCH_AUDIO_ENABLED`, `FRENCH_AUDIO_GENERATION_ENABLED`,
+`ELEVENLABS_API_KEY`, `AI_PIN` and a positive `FRENCH_AUDIO_CHARACTER_BUDGET`.
+Turning off generation or removing the key or PIN does not disable saved audio.
 
 The listening library uses the shared five-test batches. **Quick review** shows
 the notebook’s English topics, French cues and listening tips. Each row opens
@@ -543,6 +567,8 @@ past results and both kinds of bookmarks.
 
 **Simulation** starts from the test or **Simulation → Compréhension orale**.
 Each question allows one full playback at normal speed, even after a refresh.
+The server delivers the saved MP3 or device speech only after claiming that
+play. Simulation never prepares audio or exposes a reusable recording link.
 Learners answer in order. **Terminer** opens the corrections and counts any
 unanswered questions as zero. Practice and Quick review for that test become
 available again after the simulation, with practice progress unchanged.
@@ -661,9 +687,10 @@ configured for these bounded long requests.
 Generation uses the official pinned ElevenLabs Python SDK with an explicitly
 configured HTTPX client, not its permissive defaults: SDK and transport retries
 are zero, redirects and environment proxies are disabled, and requests are
-restricted to the fixed ElevenLabs HTTPS text-to-speech endpoint. The timeout
-is 90 seconds; input is limited to 10,000 characters and streamed MP3 output to
-8 MB. EO3 generation uses the fixed `/with-timestamps` endpoint, returning base64
+restricted to the fixed ElevenLabs HTTPS text-to-speech and text-to-dialogue
+endpoints. The timeout is 90 seconds; input is limited to 10,000 characters
+(2,000 for CO dialogue) and streamed MP3 output to 8 MB.
+EO3 generation uses the fixed `/with-timestamps` endpoint, returning base64
 MP3 audio and character alignment as JSON (up to 16 MB declared response size);
 decoded audio retains the 8 MB limit.
 A response hook bounds/sanitizes errors before the SDK can buffer them.
@@ -676,10 +703,9 @@ approval, an operator can enable `FRENCH_AUDIO_GENERATION_ENABLED=True` and set 
 finite positive `FRENCH_AUDIO_CHARACTER_BUDGET`. This is a **lifetime input
 character ceiling**, including the sample and failed/uncertain attempts, not a
 currency estimate or daily reset. Model pricing/multipliers still apply at
-ElevenLabs. Web requests cannot raise or reset it. Each new recording then needs
-its own explicit **Préparer cet enregistrement** cost confirmation. Ordinary
-read clicks only look up the cache; a missing/error recording never silently
-switches engines. **Voix de l’appareil** is an explicit alternative.
+ElevenLabs. Web requests cannot raise or reset it. Each new recording needs
+its own explicit cost confirmation. In CO, Play uses only saved audio or the
+device voice, without a paid request.
 
 Every **new** ElevenLabs recording also requires the separate server-side
 `AI_PIN`. Set it in Render's Environment settings; leaving it empty blocks
@@ -718,10 +744,10 @@ audio, calls ElevenLabs or asks for a
 generation PIN. Playback does not mark subjects complete.
 
 **Other read buttons use browser/system speech.** EO1, EO2, writing, vocabulary,
-notes, selected text and comprehension reading use `SpeechSynthesis`, with French
+notes, selected text and written comprehension use `SpeechSynthesis`, with French
 voice selection, pause/resume, restart and speed controls. They do not look up or
 prepare ElevenLabs recordings, even when saved audio or provider credentials exist.
-Only the dedicated EO3 and EE2 audio players use ElevenLabs recordings. Starting another
+Only the dedicated CO, EO3 and EE2 audio players use ElevenLabs recordings. Starting another
 reader, changing a flashcard or leaving the page stops the previous reading.
 
 The retained server-side audio service accepts only user-bound, signed, server-rendered French source

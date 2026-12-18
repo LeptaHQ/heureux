@@ -156,11 +156,10 @@
   width: 48px;
   height: 48px;
 }
-.co [data-co-audio-target="question"] {
-  --audio-gold: var(--ce-blue);
-  --audio-gold-soft: color-mix(in srgb, var(--ce-blue) 16%, var(--ce-blue-soft));
-  --audio-gold-ink: var(--ce-blue);
-  --audio-gold-on: var(--surface);
+.co [data-eo3-prepare] .ui-icon { width: 1.2rem; height: 1.2rem; }
+@container (max-width: 320px) {
+  .co [data-eo3-time] { display: none; }
+  .co [data-eo3-seek] { min-width: 1.5rem; }
 }
 .co .subject-audio-toggle::before { width: 2.25rem; height: 2.25rem; }
 .co .subject-audio-toggle__icon { width: 1.15rem; height: 1.15rem; }

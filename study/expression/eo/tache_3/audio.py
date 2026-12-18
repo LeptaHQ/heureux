@@ -11,7 +11,7 @@ import re
 import httpx
 from elevenlabs.client import ElevenLabs
 from elevenlabs.core.api_error import ApiError
-from elevenlabs.types import VoiceSettings
+from elevenlabs.types import DialogueInput, VoiceSettings
 
 from django.conf import settings
 from django.db import transaction
@@ -25,6 +25,7 @@ from study.models import EO3Narration, FrenchNarration, FrenchNarrationBudget
 OUTPUT_FORMAT = "mp3_44100_64"
 ELEVENLABS_ID = re.compile(r"[A-Za-z0-9_-]{1,128}")
 MAX_AUDIO_BYTES = 8 * 1024 * 1024
+MAX_DIALOGUE_CHARACTERS = 2000
 # Base64 audio plus per-character alignment for at most 10,000 characters.
 MAX_TIMED_RESPONSE_BYTES = 16 * 1024 * 1024
 WORD = re.compile(r"[^\W_]+(?:['’-][^\W_]+)*")
@@ -101,7 +102,9 @@ def _check_provider_request(request):
     if (
         request.method != "POST" or request.url.scheme != "https"
         or request.url.host != "api.elevenlabs.io" or request.url.port not in (None, 443)
-        or not re.fullmatch(r"/v1/text-to-speech/[A-Za-z0-9_-]{1,128}(?:/with-timestamps)?", request.url.path)
+        or not re.fullmatch(
+            r"/v1/(?:text-to-dialogue|text-to-speech/[A-Za-z0-9_-]{1,128}(?:/with-timestamps)?)", request.url.path,
+        )
     ):
         raise NarrationError("The narration request must use the fixed ElevenLabs HTTPS endpoint.")
 
@@ -136,6 +139,7 @@ class NarrationSpec:
     voice_id: str
     model_id: str
     fingerprint: str
+    dialogue: tuple[tuple[str, str], ...] = ()
 
 
 @dataclass(frozen=True)
@@ -456,6 +460,12 @@ def synthesize(spec, *, timing=False):
         or not all(re.fullmatch(r"[A-Za-z0-9_-]{1,128}", value) for value in (spec.voice_id, spec.model_id))
     ):
         raise NarrationError("Invalid narration source, voice or model; no provider request was made.")
+    if spec.dialogue and (
+        timing or len(spec.text) > MAX_DIALOGUE_CHARACTERS or len({voice for voice, _ in spec.dialogue}) > 10
+        or any(not ELEVENLABS_ID.fullmatch(voice) or not text.strip() for voice, text in spec.dialogue)
+        or "".join(text for _, text in spec.dialogue) != spec.text
+    ):
+        raise NarrationError("Invalid dialogue or more than 2,000 characters; no provider request was made.")
     words = []
     try:
         with httpx.Client(
@@ -495,11 +505,20 @@ def synthesize(spec, *, timing=False):
                         alignment.character_start_times_seconds, alignment.character_end_times_seconds,
                     )
             else:
-                with client.text_to_speech.with_raw_response.convert(
-                    voice_id=spec.voice_id, text=spec.text, model_id=spec.model_id,
-                    output_format=OUTPUT_FORMAT, voice_settings=VoiceSettings(**VOICE_SETTINGS),
-                    request_options={"max_retries": 0, "timeout_in_seconds": 90, "chunk_size": 8192},
-                ) as response:
+                options = {"max_retries": 0, "timeout_in_seconds": 90, "chunk_size": 8192}
+                if spec.dialogue:
+                    stream = client.text_to_dialogue.with_raw_response.convert(
+                        inputs=[DialogueInput(voice_id=voice, text=text) for voice, text in spec.dialogue],
+                        model_id=spec.model_id, language_code="fr", output_format=OUTPUT_FORMAT,
+                        request_options=options,
+                    )
+                else:
+                    stream = client.text_to_speech.with_raw_response.convert(
+                        voice_id=spec.voice_id, text=spec.text, model_id=spec.model_id,
+                        output_format=OUTPUT_FORMAT, voice_settings=VoiceSettings(**VOICE_SETTINGS),
+                        request_options=options,
+                    )
+                with stream as response:
                     audio = bytearray()
                     for chunk in response.data:
                         audio.extend(chunk)

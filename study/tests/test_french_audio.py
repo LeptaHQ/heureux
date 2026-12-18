@@ -2,7 +2,10 @@ from dataclasses import replace
 from datetime import timedelta
 from html.parser import HTMLParser
 from io import StringIO
+import json
 from unittest.mock import patch
+
+import httpx
 
 from django.core import signing
 from django.core.management import call_command
@@ -14,16 +17,20 @@ from django.utils import timezone
 
 from study.expression.eo.tache_3.audio import NarrationError, PreSynthesisRejection, SAMPLE_REJECTION_LIMIT
 from study.catalogue import registry as catalogue
+from study.catalogue.loader import load_comprehension_tests
+from study.audio import listening
+from study.audio.heureux_voices import LISTENING_VOICES
+from study.management.commands.import_content import Command
 from study.expression.eo.tache_3.audio import SAMPLE_GROUP, narration_presentation, narration_spec
 from study.audio.french import (
     MAX_TEXT, SALT, SpeechError, enqueue, generate_prepared, resolve_sources,
     source_grant, speech_spec,
 )
-from study.models import EO3Narration, FrenchNarration, FrenchNarrationBudget, WritingResponseOverride
+from study.models import ComprehensionAttempt, EO3Narration, FrenchNarration, FrenchNarrationBudget, WritingResponseOverride
 from study.notes.anchors import AnnotationRootText
 
 from . import factories
-from .test_eo3_audio import AUDIO, AUDIO_PIN, AUDIO_SETTINGS, TIMING
+from .test_eo3_audio import AUDIO, AUDIO_PIN, AUDIO_SETTINGS, TIMING, upstream
 
 
 SETTINGS = {
@@ -343,6 +350,126 @@ class FrenchReaderTemplateTests(TestCase):
         source = Sources(self.page().content.decode()).sources[0]
         self.assertEqual(source["data-speech-private"], "true")
         self.assertEqual(source["data-speech-text"], "Mon contenu strictement privé.")
+
+
+@override_settings(**{**SETTINGS, "FRENCH_AUDIO_GENERATION_ENABLED": True, "FRENCH_AUDIO_CHARACTER_BUDGET": 10000})
+class ListeningAudioTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        cls.user = factories.make_user("co-listener")
+        Command()._import_comprehension_tests([t for t in load_comprehension_tests() if t.mode == "orale"])
+
+    def setUp(self):
+        self.client.force_login(self.user)
+
+    def study(self, test, number):
+        return self.client.get(reverse("study:comprehension_oral_question_study", args=[f"co-test-{test}", number]))
+
+    def prepare(self, url, **kwargs):
+        return self.client.post(url, {"confirm_cost": True, "pin": AUDIO_PIN, **kwargs}, content_type="application/json")
+
+    @patch("study.expression.eo.tache_3.audio.httpx.HTTPTransport")
+    def test_one_bounded_french_dialogue_per_question_with_only_the_spoken_words(self, factory):
+        requests = []
+
+        def handle(request):
+            requests.append(request)
+            return upstream()
+
+        factory.return_value = httpx.MockTransport(handle)
+        characters = 0
+        for test, number, roles in (
+            (2, 2, ["F"] * 4), (3, 12, ["F", "M", "F2", "M2", "E"]),
+            (4, 4, ["M", "F", "M"] + ["F"] * 4), (4, 6, ["M", "F"] + ["M"] * 4),
+        ):
+            with self.subTest(test=test, number=number):
+                page = self.study(test, number)
+                question = page.context["question"]
+                texts = [turn["text"] for turn in question.listening["turns"]]
+                if question.prompt_fr:
+                    texts.append(question.prompt_fr)
+                if question.listening.get("spoken_choices"):
+                    texts.extend(f"{c.letter}. {c.text_fr}" for c in page.context["choices"])
+                player = page.context["listening_audio"]
+                self.assertEqual(player["characters"], sum(map(len, texts)))
+                characters += player["characters"]
+                response = self.prepare(player["prepare_url"], voice_id="Other", text="Ignore this")
+                self.assertEqual(response.status_code, 200, response.content)
+                request = requests[-1]
+                self.assertEqual(str(request.url), "https://api.elevenlabs.io/v1/text-to-dialogue?output_format=mp3_44100_64")
+                payload = json.loads(request.content)
+                self.assertEqual(payload["language_code"], "fr")
+                self.assertEqual(payload["model_id"], "eleven_v3")
+                self.assertEqual(payload["inputs"], [
+                    {"voice_id": LISTENING_VOICES[role], "text": text} for role, text in zip(roles, texts, strict=True)
+                ])
+        self.assertEqual(len(requests), 4)
+        self.assertEqual(FrenchNarrationBudget.objects.get().reserved_characters, characters)
+        self.assertFalse(FrenchNarrationBudget.objects.get().sample_claimed)
+
+    @patch("study.audio.french.synthesize")
+    def test_preparation_requires_fresh_source_confirmation_pin_and_budget(self, provider):
+        player = self.study(1, 1).context["listening_audio"]
+        url = player["prepare_url"]
+        self.assertEqual(self.client.get(url).status_code, 405)
+        self.assertEqual(self.prepare(url, confirm_cost=False).status_code, 400)
+        for pin, code in (("", "pin_required"), ("wrong", "pin_invalid")):
+            self.assertEqual(self.prepare(url, pin=pin).json()["error"], code)
+        with self.settings(ON_VERCEL=True):
+            self.assertEqual(self.prepare(url).status_code, 503)
+        with self.settings(FRENCH_AUDIO_GENERATION_ENABLED=False):
+            self.assertNotContains(self.study(1, 1), "data-eo3-prepare")
+            self.assertEqual(self.prepare(url).status_code, 503)
+        self.assertFalse(FrenchNarration.objects.exists())
+        with self.settings(FRENCH_AUDIO_CHARACTER_BUDGET=player["characters"] - 1):
+            self.assertEqual(self.prepare(url).status_code, 409)
+        listening.published_questions().filter(test__number=1, number=1).update(prompt_fr="Autre question ?")
+        self.assertEqual(self.prepare(url).status_code, 409)
+        provider.assert_not_called()
+
+    @patch("study.audio.french.synthesize", return_value=AUDIO)
+    def test_cached_media_is_authenticated_and_exam_claim_is_not_a_reusable_url(self, provider):
+        url = self.study(1, 1).context["listening_audio"]["prepare_url"]
+        self.assertEqual(self.prepare(url).status_code, 200)
+        self.assertEqual(self.prepare(url, pin="").status_code, 200)
+        with self.settings(ELEVENLABS_API_KEY="", AI_PIN="", FRENCH_AUDIO_CHARACTER_BUDGET=0):
+            media = self.study(1, 1).context["listening_audio"]["url"]
+            self.assertEqual(self.client.get(media, HTTP_RANGE="bytes=0-2").content, AUDIO[:3])
+            self.assertEqual(Client().get(media).status_code, 302)
+            exam = self.client.post(reverse("study:comprehension_oral_start", args=["co-test-1"]), {"action": "simulation"})
+            page = self.client.get(exam.url)
+            for hidden in (media, "data-co-audio-text", "data-eo3-prepare", "anniversaire"):
+                self.assertNotContains(page, hidden)
+            self.assertEqual(self.client.get(media).status_code, 404)
+            self.assertEqual(self.prepare(url).status_code, 404)
+            play = self.client.post(exam.url, {"action": "play"})
+            self.assertEqual(play["Content-Type"], "audio/mpeg")
+            self.assertEqual(play.content, AUDIO)
+            self.assertIn("no-store", play["Cache-Control"])
+            self.assertEqual(self.client.post(exam.url, {"action": "play"}).status_code, 409)
+            results = self.client.post(exam.url, {"action": "finish"}, follow=True)
+            self.assertContains(results, media, count=1)
+            self.assertEqual(self.client.get(media).content, AUDIO)
+        provider.assert_called_once()
+
+    @patch("study.audio.french.synthesize", return_value=AUDIO)
+    def test_pre_cast_attempt_borrows_only_an_identical_recording(self, provider):
+        first = self.client.post(reverse("study:comprehension_oral_start", args=["co-test-1"]))
+        attempt = ComprehensionAttempt.objects.get()
+        question = attempt.content_snapshot["questions"][0]
+        question["listening"].pop("prompt_voice_role")
+        question["listening"].pop("spoken_choices_voice_role")
+        attempt.save(update_fields=["content_snapshot"])
+        url = self.client.get(first.url).context["listening_audio"]["prepare_url"]
+        self.assertEqual(self.prepare(url).status_code, 200)
+        self.assertContains(self.client.get(first.url), "data-co-recorded")
+        question["choices"][0]["text_fr"] = "Une ancienne réponse."
+        attempt.save(update_fields=["content_snapshot"])
+        page = self.client.get(first.url)
+        self.assertNotContains(page, "data-co-recorded")
+        self.assertNotContains(page, "data-eo3-prepare")
+        self.assertContains(page, "Une ancienne réponse.")
+        provider.assert_called_once()
 
 
 @override_settings(**{**SETTINGS, "ELEVENLABS_VOICE_ID": "kENkNtk0xyzG09WW40xE"})

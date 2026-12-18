@@ -13,34 +13,62 @@
 
   var narrator = window.HeureuxNarrator;
   var devicePlayback = null;
+  var ExamAudio = window.AudioContext || window.webkitAudioContext;
 
   document.querySelectorAll("[data-co-audio-reader]").forEach(function (player) {
     if (player.hasAttribute("data-co-played")) return;
-    if (!narrator || !narrator.supported) {
-      if (!player.hasAttribute("data-co-single")) player.querySelector(".eo3-audio__row").classList.add("hidden");
+    if (player.querySelector(selector)) return;
+    var restart = player.querySelector("[data-eo3-restart]");
+    if (restart) restart.disabled = true;
+    if (player.hasAttribute("data-co-recorded") ? !ExamAudio : !narrator || !narrator.supported) {
       announce(player, "Audio français indisponible dans ce navigateur.", true);
       return;
     }
-    player.querySelectorAll("[data-eo3-toggle]").forEach(function (button) {
-      button.disabled = false;
-    });
-    var restart = player.querySelector("[data-eo3-restart]");
-    if (restart) restart.disabled = true;
+    player.querySelector("[data-eo3-toggle]").disabled = false;
   });
 
   async function playOnce(player, button) {
     button.disabled = true;
     announce(player, "Chargement…", true);
+    var context;
+    function finishRecording() {
+      document.removeEventListener("heureux:speech-start", finishRecording);
+      window.removeEventListener("pagehide", finishRecording);
+      if (context && context.state !== "closed") context.close();
+      button.setAttribute("aria-pressed", "false");
+      announce(player, "Écoute utilisée", true);
+    }
     try {
+      // Unlock audio in the tap gesture, before claiming the one-shot response.
+      if (player.hasAttribute("data-co-recorded")) {
+        context = new ExamAudio();
+        await context.resume();
+      }
       var body = new FormData();
       body.set("action", "play");
       body.set("csrfmiddlewaretoken", document.querySelector(".co-exam [name=csrfmiddlewaretoken]").value);
       var response = await fetch(location.href, {method: "POST", body: body, redirect: "error", cache: "no-store"});
       if (response.status === 409) {
+        finishRecording();
         announce(player, "Écoute déjà utilisée.", true);
         return;
       }
       if (!response.ok) throw new Error();
+      if (response.headers.get("Content-Type") === "audio/mpeg") {
+        if (!context) context = new ExamAudio();
+        var source = context.createBufferSource();
+        source.buffer = await context.decodeAudioData(await response.arrayBuffer());
+        source.connect(context.destination);
+        source.onended = finishRecording;
+        document.dispatchEvent(new CustomEvent("heureux:speech-start", {detail: {source: "co-exam"}}));
+        document.addEventListener("heureux:speech-start", finishRecording);
+        window.addEventListener("pagehide", finishRecording);
+        source.start();
+        button.setAttribute("aria-pressed", "true");
+        announce(player, "Lecture en cours…", true);
+        return;
+      }
+      if (context) context.close();
       var data = await response.json();
       narrator.start({
         source: "comprehension-audio", inline: true, nodes: [player], text: data.parts, rate: 1,
@@ -53,8 +81,17 @@
         onstop: function () { announce(player, "Écoute utilisée", true); }
       });
     } catch {
+      finishRecording();
       announce(player, "Écoute indisponible. Actualisez la page pour vérifier son état.", true);
     }
+  }
+
+  function syncListening(player, button, playing, paused) {
+    var action = playing ? "Mettre en pause" : (paused ? "Reprendre" : "Écouter");
+    button.title = action + " " + button.dataset.coAudioLabel;
+    button.setAttribute("aria-label", button.title);
+    button.setAttribute("aria-pressed", String(playing));
+    player.querySelector("[data-co-audio-stop]").disabled = !playing && !paused;
   }
 
   function toggleDevice(player, button) {
@@ -64,18 +101,11 @@
       else handle.resume();
       return;
     }
-    var nodes = Array.from(player.querySelectorAll(
-      button.dataset.coAudioTarget === "dialogue" ? "[data-co-audio-text]" : '[data-co-audio-text="question"]'
-    ));
+    var nodes = Array.from(player.querySelectorAll("[data-co-audio-text]"));
     var state;
     function sync(value) {
       state = value;
-      var playing = value === "playing";
-      button.setAttribute("aria-pressed", String(playing));
-      var action = playing ? "Mettre en pause" : (value === "paused" ? "Reprendre" : "Écouter");
-      button.title = action + " " + button.dataset.coAudioLabel;
-      button.setAttribute("aria-label", button.title);
-      player.querySelector("[data-co-audio-stop]").disabled = !playing && value !== "paused";
+      syncListening(player, button, value === "playing", value === "paused");
       player.querySelector("[data-eo3-restart]").disabled = value === "stopped" || value === "error";
     }
     // Browser speech has no duration or seek position. Only the active track owns the transport.
@@ -104,9 +134,13 @@
       button.removeAttribute("data-eo3-unavailable");
       button.removeAttribute("aria-busy");
       if (player.id) button.setAttribute("aria-controls", player.id);
-      button.setAttribute("aria-label", "Écouter la réponse");
-      button.setAttribute("aria-pressed", String(playing));
-      button.title = playing ? "Mettre la lecture en pause" : "Écouter la réponse";
+      if (button.dataset.coAudioLabel) {
+        syncListening(player, button, playing, audio.currentTime > 0 && !audio.ended);
+      } else {
+        button.setAttribute("aria-label", "Écouter la réponse");
+        button.setAttribute("aria-pressed", String(playing));
+        button.title = playing ? "Mettre la lecture en pause" : "Écouter la réponse";
+      }
     });
   }
 
@@ -433,7 +467,8 @@
     document.dispatchEvent(new CustomEvent("heureux:speech-start", {
       detail: { source: "eo3-narration" }
     }));
-    announce(audio.closest("[data-eo3-player]"), "Lecture de la réponse française.");
+    var player = audio.closest("[data-eo3-player]");
+    announce(player, player.hasAttribute("data-co-recorded") ? "Lecture en français · ElevenLabs." : "Lecture de la réponse française.");
   }, true);
 
   document.addEventListener("toggle", function (event) {
@@ -497,7 +532,7 @@
       var speed = series.querySelector("[data-eo3-series-speed]");
       speed.value = String(rate);
       speed.dispatchEvent(new Event("change", { bubbles: true }));
-    } else if (option.closest("[data-narrator], [data-co-audio-reader]")) {
+    } else if (option.closest("[data-narrator], [data-co-audio-reader]:not([data-co-recorded])")) {
       if (!narrator || !narrator.supported) return;
       narrator.setRate(rate);
     } else if (player) {
@@ -523,12 +558,12 @@
     if (toggle && !toggle.disabled) {
       var player = toggle.closest("[data-eo3-player]") ||
         (toggle.dataset.eo3Toggle && document.getElementById(toggle.dataset.eo3Toggle));
-      if (toggle.hasAttribute("data-co-audio-target")) {
+      var narration = player && player.querySelector(selector);
+      if (toggle.hasAttribute("data-co-audio-target") && !narration) {
         if (player.hasAttribute("data-co-single")) playOnce(player, toggle);
         else toggleDevice(player, toggle);
         return;
       }
-      var narration = player && player.querySelector(selector);
       if (!narration) {
         var preparation = player && player.querySelector("[data-eo3-prepare]");
         if (preparation && !preparation.disabled) {
@@ -590,13 +625,20 @@
     var button = event.target.closest("[data-eo3-restart], [data-co-audio-stop]");
     if (!button) return;
     var owner = button.closest("[data-eo3-player]");
-    if (owner.hasAttribute("data-co-audio-reader")) {
+    var audio = owner.querySelector(selector);
+    if (owner.hasAttribute("data-co-audio-reader") && !audio) {
       if (!devicePlayback || !owner.contains(devicePlayback.button)) return;
       if (button.hasAttribute("data-co-audio-stop")) devicePlayback.handle.stop();
       else devicePlayback.handle.restart();
       return;
     }
-    var audio = owner.querySelector(selector);
+    if (button.hasAttribute("data-co-audio-stop")) {
+      audio.pause();
+      audio.currentTime = 0;
+      syncToggles(audio);
+      announce(owner, "Lecture arrêtée.");
+      return;
+    }
     if (audio.seeking) {
       // Interrupting an in-flight seek can stall Chromium.
       audio.addEventListener("seeked", rewindAfterSeek);

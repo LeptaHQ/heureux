@@ -3777,6 +3777,40 @@ def _listening_passage(text: str, number: int, *, illustrated: bool) -> Tuple[st
     return passage, prompt, replies
 
 
+def _assign_listening_voices(path: Path, questions: List[ComprehensionQuestionData]) -> None:
+    cast_path = path.with_suffix(".voices.json")
+    casts = json.loads(cast_path.read_text(encoding="utf-8"), object_pairs_hook=_unique_json_fields)
+    if not isinstance(casts, dict) or casts.keys() != {str(q.number) for q in questions}:
+        raise ValueError(f"{cast_path.name} must cover exactly the notebook questions")
+
+    for question in questions:
+        listening = question.listening
+        cast = casts[str(question.number)]
+        slots = {turn["speaker"] for turn in listening["turns"]}
+        if question.prompt_fr:
+            slots.add("prompt")
+        if listening.get("spoken_choices"):
+            slots.add("spoken_choices")
+        if not isinstance(cast, dict) or cast.keys() != slots:
+            raise ValueError(f"{cast_path.name} Q{question.number} expected voice roles for {sorted(slots)}")
+
+        # A numbered prompt can be a line of dialogue rather than an exam question.
+        for slot, role in cast.items():
+            narrator = slot == "Consigne" or (
+                slot == "prompt" and ("image" in listening or not listening.get("spoken_choices"))
+            )
+            allowed = ("E",) if narrator else ("F", "F2", "M", "M2")
+            if role not in allowed:
+                raise ValueError(f"{cast_path.name} Q{question.number} invalid voice for {slot}: {role!r}")
+
+        for turn in listening["turns"]:
+            turn["voice_role"] = cast[turn["speaker"]]
+        if question.prompt_fr:
+            listening["prompt_voice_role"] = cast["prompt"]
+        if listening.get("spoken_choices"):
+            listening["spoken_choices_voice_role"] = cast["spoken_choices"]
+
+
 def _parse_listening_notebook(path: Path, slug: str) -> Tuple[ComprehensionQuestionData, ...]:
     text = path.read_text(encoding="utf-8")
     overview, *sections = re.split(r"(?m)^## Test \d+ · Q(\d+) — (.+)$", text)
@@ -3871,6 +3905,7 @@ def _parse_listening_notebook(path: Path, slug: str) -> Tuple[ComprehensionQuest
         )
     if not questions or len(clues) != len(questions):
         raise ValueError(f"{path.name} listening clues and questions do not match")
+    _assign_listening_voices(path, questions)
     # The notebook is reviewed backwards; practice follows exam order.
     return tuple(reversed(questions))
 

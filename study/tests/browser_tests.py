@@ -16550,8 +16550,14 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(verdict).to_be_visible()
         last_choice = self.page.locator(".co-feedback .co-choice").last.bounding_box()
         self.assertGreater(verdict.bounding_box()["y"], last_choice["y"] + last_choice["height"])
+        self.assertAlmostEqual(verdict.bounding_box()["width"], last_choice["width"], delta=1)
         expect(self.page.locator("button.co-choice")).to_have_count(0)
         self.assert_no_horizontal_overflow()
+
+        self.page.set_viewport_size({"width": 1280, "height": 844})
+        self.assertLess(verdict.bounding_box()["width"], test_width)
+        for section in (player, self.page.locator(".co-choices"), self.page.locator(".co-notebook details").first):
+            self.assertAlmostEqual(section.bounding_box()["width"], test_width, delta=1)
 
         navigator.get_by_role("link", name="Question 1", exact=True).click()
         expect(self.page.locator("h1")).to_have_text("Question 1")

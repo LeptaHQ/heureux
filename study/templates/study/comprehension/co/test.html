@@ -1,10 +1,9 @@
 {% extends "study/comprehension/co/base.html" %}
-{% load study_retries %}
+{% load study_markdown study_retries %}
 {% block title %}{{ test.title }} · Compréhension orale · Heureux{% endblock %}
 {% block listening %}
   <header class="co-cover">
     <div>
-      <p class="eyebrow">{% include "study/shared/partials/ui_icon.html" with name="headphones" only %} Compréhension orale</p>
       <div class="co-actions">
         <h1>{{ test.title }}</h1>
         {% if questions or test.active_simulation %}
@@ -20,40 +19,43 @@
       {% endif %}
     </div>
     {% if questions or test.active_simulation %}
-      <section class="co-practice">
-        <h2>Entraînement</h2>
+      <section class="co-practice" aria-label="Entraînement">
         {% if test.active_simulation %}
           <p>Terminez la simulation pour retrouver votre entraînement.</p>
         {% else %}
-        <p>Réécoute, vitesse réglable et correction immédiate.</p>
-        {% if test.active_attempt %}
-          <label>{{ test.active_answered_count }} sur {{ test.attempt_question_count }} terminées
-            <progress value="{{ test.active_answered_count }}" max="{{ test.attempt_question_count }}"></progress>
-          </label>
-        {% endif %}
-        <form method="post" action="{% url test.start_route test.slug %}">
-          {% csrf_token %}
-          <button class="btn btn--block" type="submit">
-            {% include "study/shared/partials/ui_icon.html" with name="play" only %}
-            {% if test.active_attempt %}Continuer · Q{{ test.active_attempt.current_question }}{% elif test.latest_attempt %}Refaire le test{% else %}Pratiquer ce test{% endif %}
-          </button>
-        </form>
-        {% if test.active_attempt %}
-          <details class="ce-restart">
-            <summary>Recommencer</summary>
-            <p>La tentative en cours sera abandonnée.</p>
+          <div class="co-actions">
             <form method="post" action="{% url test.start_route test.slug %}">
               {% csrf_token %}
-              <button class="btn" name="action" value="restart">Confirmer</button>
+              <button class="btn btn--sm" type="submit">
+                {% include "study/shared/partials/ui_icon.html" with name="headphones" only %}
+                {% if test.active_attempt %}Continuer · Q{{ test.active_attempt.current_question }}{% elif test.latest_attempt %}Refaire le test{% else %}Pratiquer ce test{% endif %}
+              </button>
             </form>
-          </details>
-        {% endif %}
+            {% if test.active_attempt %}
+              <details class="ce-restart">
+                <summary class="icon-button" aria-label="Recommencer l’entraînement" title="Recommencer l’entraînement">
+                  {% include "study/shared/partials/ui_icon.html" with name="reset" only %}
+                </summary>
+                <p>La tentative en cours sera abandonnée.</p>
+                <form method="post" action="{% url test.start_route test.slug %}">
+                  {% csrf_token %}
+                  <button class="btn btn--sm" name="action" value="restart">Confirmer</button>
+                </form>
+              </details>
+            {% endif %}
+          </div>
+          {% if test.active_attempt %}
+            <label>{{ test.active_answered_count }} sur {{ test.attempt_question_count }} terminées
+              <progress value="{{ test.active_answered_count }}" max="{{ test.attempt_question_count }}"></progress>
+            </label>
+          {% else %}
+            <p>Réécoute, vitesse réglable et correction immédiate.</p>
+          {% endif %}
         {% endif %}
       </section>
-      <section class="co-practice">
-        <h2>Simulation</h2>
-        <p>Une écoute, dans l’ordre. Correction à la fin.</p>
+      <section aria-label="Simulation">
         {% include "study/comprehension/co/partials/simulation_action.html" %}
+        <p>Une écoute, dans l’ordre. Correction à la fin.</p>
       </section>
     {% endif %}
   </header>
@@ -74,7 +76,9 @@
         {% for item in questions %}
           <tr data-question-study-row="{{ item.question.pk }}" class="co-track{% if item.is_to_study %} is-to-study{% endif %}">
             <th scope="row">
-            <a href="{% if test.active_attempt %}{% url test.question_route test.slug test.active_attempt.pk item.question.number %}{% else %}{% url test.study_route test.slug item.question.number %}{% endif %}" aria-label="Question {{ item.question.number }}{% if item.answer %}, {% if item.answer.is_correct %}bonne réponse{% elif not item.answer.selected_choice_id %}réponse consultée{% else %}à revoir{% endif %}{% endif %}">
+            <a href="{% if test.active_attempt %}{% url test.question_route test.slug test.active_attempt.pk item.question.number %}{% else %}{% url test.study_route test.slug item.question.number %}{% endif %}"
+               aria-label="Question {{ item.question.number }}{% if item.answer %}, {% if item.answer.is_correct %}bonne réponse{% elif not item.answer.selected_choice_id %}réponse consultée{% else %}à revoir{% endif %}{% endif %}"
+               {% if item.question.listening.topic %}aria-describedby="co-topic-{{ item.question.pk }}"{% endif %}>
               {% if item.answer.is_correct %}
                 {% include "study/shared/partials/ui_icon.html" with name="check" icon_class="co-right" only %}
               {% elif item.answer and not item.answer.selected_choice_id %}
@@ -84,7 +88,10 @@
               {% else %}
                 {% include "study/shared/partials/ui_icon.html" with name="headphones" only %}
               {% endif %}
-              Q{{ item.question.number }}
+              <strong>Q{{ item.question.number }}</strong>
+              {% if item.question.listening.topic %}
+                <span lang="en" id="co-topic-{{ item.question.pk }}">{{ item.question.listening.topic|markdown_inline }}</span>
+              {% endif %}
             </a>
             </th>
             <td>{% include "study/comprehension/partials/comprehension_question_study_form.html" with csrf_token=csrf_token marker=item.study_marker next_url=request.get_full_path variant="row" only %}</td>

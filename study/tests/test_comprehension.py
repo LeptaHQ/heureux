@@ -1797,6 +1797,9 @@ class OralComprehensionFlowTests(TestCase):
         self.assertContains(detail, "Q1 à Q39")
         self.assertEqual([item["question"].number for item in detail.context["questions"]], list(range(1, 40)))
         self.assertContains(detail, 'aria-label="Question 1"')
+        self.assertContains(detail, "A present for Mum")
+        self.assertContains(detail, "Household finances")
+        self.assertNotContains(detail, "il évolue vite")
         self.assertNotContains(detail, "Le français, une langue vivante")
         self.assertNotContains(detail, "Étienne")
         self.assertEqual(

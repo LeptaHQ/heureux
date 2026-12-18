@@ -16616,6 +16616,27 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(row.get_by_role("link", name="Découvrir le test")).to_be_visible()
         expect(batch.locator(".t1-theme__meta .progress-status")).to_have_text("0/1")
 
+    def test_listening_test_header_keeps_resume_and_simulation_beside_progress(self):
+        test = factories.make_comprehension_test(mode=ComprehensionMode.ORALE, question_count=39)
+        factories.make_comprehension_attempt(user=self.user, test=test, answered_questions=2)
+        self.page.set_viewport_size({"width": 1280, "height": 844})
+        self.page.goto(self.live_server_url + reverse("study:comprehension_oral_test", args=[test.slug]))
+        cover = self.page.locator(".co-cover")
+        resume = cover.get_by_role("button", name="Continuer · Q3")
+        simulation = cover.get_by_role("button", name="Démarrer la simulation")
+        expect(cover.get_by_role("progressbar")).to_have_attribute("value", "2")
+        self.assertLessEqual(cover.bounding_box()["height"], 110)
+        self.assertAlmostEqual(resume.bounding_box()["y"], simulation.bounding_box()["y"], delta=2)
+
+        self.page.set_viewport_size({"width": 320, "height": 568})
+        restart = cover.get_by_label("Recommencer l’entraînement")
+        restart.click()
+        expect(cover.get_by_role("button", name="Confirmer")).to_be_visible()
+        self.assert_no_horizontal_overflow()
+        restart.click()
+        resume.click()
+        expect(self.page.locator("h1")).to_have_text("Question 3")
+
     def test_listening_table_shares_retry_and_cascades_each_marker_independently(self):
         Command()._import_comprehension_tests([t for t in content.load_comprehension_tests() if t.mode == "orale"])
         self.page.goto(self.live_server_url + reverse("study:comprehension_oral_overview"))
@@ -16638,6 +16659,11 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(self.page.locator(".co-sheet")).to_contain_text("Sans score")
         self.page.get_by_role("link", name="Test 1", exact=True).click()
         rows = self.page.locator(".co-index tbody tr")
+        question = rows.nth(25).get_by_role("link")
+        expect(question).to_contain_text("French as a living language")
+        expect(question).to_have_attribute(
+            "href", reverse("study:comprehension_oral_question_study", args=["co-test-1", 26]),
+        )
         marked = rows.locator('.subject-retry [aria-pressed="true"]')
         done = rows.locator('[aria-checked="true"]')
         expect(marked).to_have_count(39)

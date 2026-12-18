@@ -1,9 +1,9 @@
 <form method="post" action="{% url test.start_route test.slug %}">
   {% csrf_token %}
-  <button class="btn btn--primary {% if compact %}btn--sm{% else %}btn--block{% endif %}" name="action" value="simulation"
+  <button class="btn btn--primary btn--sm" name="action" value="simulation"
     {% if compact %}aria-label="{% if test.active_simulation %}Reprendre · Q{{ test.active_simulation.current_question }}{% else %}Démarrer la simulation{% endif %} : {{ test.title }}"{% endif %}>
     {% include "study/shared/partials/ui_icon.html" with name="play" only %}
     {% if compact %}<span>{% if test.active_simulation %}Reprendre{% else %}Démarrer{% endif %}</span>
-    {% elif test.active_simulation %}Reprendre · Q{{ test.active_simulation.current_question }}{% else %}Démarrer la simulation{% endif %}
+    {% elif test.active_simulation %}Reprendre la simulation · Q{{ test.active_simulation.current_question }}{% else %}Démarrer la simulation{% endif %}
   </button>
 </form>

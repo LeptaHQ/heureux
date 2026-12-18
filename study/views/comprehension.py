@@ -722,7 +722,7 @@ def comprehension_test_detail(
             if test.active_attempt:
                 pinned = _comprehension_attempt_questions(test.active_attempt)
                 question_qs = test.questions.filter(pk__in=[item["id"] for item in pinned])
-            question_qs = question_qs.only("number")
+            question_qs = question_qs.only("number", "listening")
         else:
             question_qs = question_qs.prefetch_related(
                 Prefetch("choices", queryset=ComprehensionChoice.objects.filter(is_active=True))

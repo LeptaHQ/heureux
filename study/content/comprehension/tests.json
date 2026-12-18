@@ -121,6 +121,17 @@
       "order": 2,
       "source": "test_02.md",
       "is_published": true
+    },
+    {
+      "slug": "co-test-3",
+      "mode": "orale",
+      "number": 3,
+      "title": "Test 3",
+      "description": "Q1 à Q39",
+      "expected_question_count": 39,
+      "order": 3,
+      "source": "test_03.md",
+      "is_published": true
     }
   ]
 }

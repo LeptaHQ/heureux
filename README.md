@@ -508,8 +508,8 @@ The input label and signal indicator stay on the device.
 
 ## Compréhension orale
 
-`study/content/comprehension/co/` contains the notebooks for Test 1 (Série 40)
-and Test 2 (Série 39). Both run from Q39 to Q1 for review.
+`study/content/comprehension/co/` contains the notebooks for Test 1 (Série 40),
+Test 2 (Série 39) and Test 3. All three run from Q39 to Q1 for review.
 Heureux presents questions, results and bookmarks from Q1 to Q39.
 Keep the original numbers, quick-review rows, numbered prompts, four
 bilingual options, answer keys and choice explanations together when adding
@@ -521,12 +521,13 @@ with the same speed, pause, restart and stop controls, without a recording timel
 or a floating player. Speaker labels are displayed but not read aloud. Keep
 editorial notes and fragments after the question out of both transcripts.
 
-For spoken options (Test 1 Q1–Q9; Test 2 Q1–Q6 and Q8), the gold button reads
+For spoken options (Tests 1 and 3 Q1–Q9; Test 2 Q1–Q6 and Q8), the gold button reads
 A–D in order. The importer checks both languages against the choices table,
 then uses that table alone for playback and correction. Only the letters
-appear on the buttons until correction. Test 1 Q1 and Test 2 Q1–Q3 use the
-supplied illustrations in `study/static/study/images/`. Test 2 Q2–Q3 have
-no spoken prompt, so only A–D play and there is no question-only button.
+appear on the buttons until correction. Test 1 Q1, Test 2 Q1–Q3 and Test 3
+Q1, Q2 and Q5 use the supplied illustrations in `study/static/study/images/`.
+Test 2 Q2–Q3 and Test 3 Q1–Q2 have no spoken prompt, so only A–D play
+and there is no question-only button.
 Keep personal answer annotations out of the shared notebooks.
 
 The listening library uses the shared five-test batches. **Quick review** shows
@@ -545,9 +546,10 @@ unanswered questions as zero. Practice and Quick review for that test become
 available again after the simulation, with practice progress unchanged.
 
 Apply migrations before running `import_content` to populate review topics.
-If upgrading from before `0091_listening_test_progress`, that migration
-permanently removes the seven original `oral-test-*` tests (1, 4, 5, 6, 8, 9, 10)
-and their attempts, answers, completion marks and bookmarks.
+The one-time `0093_clean_listening_catalogue` migration permanently removes
+any remaining listening tests outside `co-test-1`, `co-test-2` and `co-test-3`,
+including their attempts, answers and markers. It leaves written tests and
+progress on the three current listening tests alone.
 Each attempt stores its questions in exam order once, so the correction uses
 the same material even if a notebook has since changed.
 In scored practice, choosing an option or using **Voir la réponse** locks

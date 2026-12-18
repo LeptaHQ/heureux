@@ -68,3 +68,4 @@ class Command(BaseCommand):
         )
         call_command("restore_writing_audio", verbosity=verbosity)
         call_command("backfill_response_anchors", verbosity=verbosity)
+        call_command("apply_reviewed_ee3_opinions", verbosity=verbosity)

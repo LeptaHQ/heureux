@@ -2348,12 +2348,12 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.assert_no_horizontal_overflow()
 
     def test_ee3_note_can_extend_a_legacy_model_highlight(self):
-        _, task = self._import_ee_tache_three_content()
-        response = self.user.study_cards.filter(
-            response__theme__task=task
-        ).first().response
-        canonical = response.prompts.get(is_canonical=True)
-        path = response_detail_url(response)
+        months, task = self._import_ee_tache_three_content()
+        canonical = Prompt.objects.select_related("response").get(
+            content_key=months[0].combinaisons[0].content_key,
+        )
+        response = canonical.response
+        path = prompt_detail_url(canonical)
         self.page.goto(self.live_server_url + path)
         root = self.page.locator(
             "[data-annotation-root]"
@@ -2473,12 +2473,12 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(progress_status).to_have_text("À commencer")
 
     def test_ee3_document_and_unchanged_response_highlights_survive_edit(self):
-        _, task = self._import_ee_tache_three_content()
-        response = self.user.study_cards.filter(
-            response__theme__task=task
-        ).first().response
-        canonical = response.prompts.get(is_canonical=True)
-        path = response_detail_url(response)
+        months, task = self._import_ee_tache_three_content()
+        canonical = Prompt.objects.select_related("response").get(
+            content_key=months[0].combinaisons[0].content_key,
+        )
+        response = canonical.response
+        path = prompt_detail_url(canonical)
         edit_url = reverse(
             "study:edit_response",
             args=[task.part.slug, task.slug, canonical.pk],

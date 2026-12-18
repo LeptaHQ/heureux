@@ -1510,6 +1510,46 @@ class EeTacheThreePageTests(TestCase):
             180,
         )
 
+    def test_ee3_opinion_edit_recovers_shifted_highlights_only_with_unique_context(self):
+        from study.notes.anchors import _render_ee_tache_three_root
+
+        prompt = self._first_prompt()
+        personal = PersonalResponse.objects.create(
+            user=self.user, response=prompt.response, source_prompt=prompt,
+            position="Le premier recommande de lire un livre. Le second préfère lire un livre.",
+            position_claire="À mon avis, il faut toujours emporter un roman.",
+        )
+        content = effective_response(prompt.response, self.user, prompt=prompt)
+        key = variant_annotation_key(prompt, content)
+        old = _render_ee_tache_three_root(prompt, content)
+
+        def highlight(quote, prefix, suffix):
+            start = old.text.index(quote.encode("utf-16-le")) // 2
+            # The old layout included extra text before the answer.
+            return Annotation.objects.create(
+                user=self.user, task=self.task, kind=AnnotationKind.HIGHLIGHT,
+                source_path=prompt_detail_url(prompt), source_key=key,
+                quote=quote, prefix=prefix, suffix=suffix,
+                start_offset=start + 93, end_offset=start + 93 + len(quote),
+            )
+
+        kept = highlight("recommande", "Ancienne mise en page. Le premier ", " de lire un livre. Le second")
+        ambiguous = highlight("un livre", "lire ", ".")
+        removed = highlight("emporter un roman", "À mon avis, il faut toujours ", ".")
+        result = self.client.post(
+            reverse("study:edit_response", args=["ee", "tache-3", prompt.pk]),
+            {"position": personal.position, "position_claire": prompt.response.position_claire},
+        )
+        self.assertEqual(result.status_code, 302)
+        revised = effective_response(prompt.response, self.user, prompt=prompt)
+        new = _render_ee_tache_three_root(prompt, revised)
+        kept.refresh_from_db()
+        self.assertEqual(kept.source_key, variant_annotation_key(prompt, revised))
+        self.assertEqual(new.slice(kept.start_offset, kept.end_offset), kept.quote)
+        for untouched in (ambiguous, removed):
+            untouched.refresh_from_db()
+            self.assertEqual(untouched.source_key, key)
+
     def test_alias_edit_preserves_a_matching_legacy_document_highlight(self):
         from study.notes.anchors import _render_ee_tache_three_root
 

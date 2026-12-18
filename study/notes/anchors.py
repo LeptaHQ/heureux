@@ -354,14 +354,22 @@ def _project_unchanged_annotation(
     new,
     *,
     validate_context=False,
+    recover_shifted=False,
 ):
     start, end = annotation.start_offset, annotation.end_offset
-    if (
-        start is None
-        or end is None
-        or old.slice(start, end) != annotation.quote
-    ):
+    if start is None or end is None:
         return None
+    expected = None
+    if old.slice(start, end) != annotation.quote:
+        # EE3 layout changes can shift the text without changing its variant key.
+        if not recover_shifted or not (annotation.prefix or annotation.suffix):
+            return None
+        before = _find_contextual_anchor(annotation, old)
+        after = _find_contextual_anchor(annotation, new)
+        if len(before) != 1 or len(after) != 1:
+            return None
+        start, end, _score = before[0]
+        expected = after[0][:2]
     if validate_context and (
         annotation.prefix
         and not old.slice(0, start).endswith(annotation.prefix)
@@ -378,6 +386,8 @@ def _project_unchanged_annotation(
         if block.a <= start and end <= block.a + block.size:
             new_start = block.b + start - block.a
             new_end = new_start + end - start
+            if expected is not None and expected != (new_start, new_end):
+                return None
             if new.slice(new_start, new_end) == annotation.quote:
                 return new_start, new_end
     return None
@@ -557,6 +567,7 @@ def preserve_ee_tache_three_highlights(response, user, *, selected_prompt=None):
                         annotation,
                         old,
                         new,
+                        recover_shifted=surface == "detail",
                     )
                     if offsets is None:
                         continue

@@ -568,6 +568,48 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
             return __spoken.splice(0).map(item => item.text).join(" ");
         }""")
 
+    def test_listening_simulation_table_filters_sorts_and_refreshes_bookmarks(self):
+        from study.models import ComprehensionMode
+
+        for number in (1, 2):
+            factories.make_comprehension_test(mode=ComprehensionMode.ORALE, number=number)
+        picker = self.live_server_url + reverse("study:listening_simulation")
+        self.page.goto(picker)
+        table = self.page.get_by_role("table", name="Tests de simulation · Compréhension orale")
+        rows = table.locator("tbody tr")
+        expect(rows).to_have_count(2)
+        start = rows.first.get_by_role("button", name="Démarrer la simulation")
+        status = rows.first.locator(".progress-status")
+        for width in (1280, 390, 320):
+            self.page.set_viewport_size({"width": width, "height": 844})
+            self.assertTrue(self.page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+            self.assertTrue(table.evaluate("table => table.scrollWidth <= table.parentElement.clientWidth"))
+            expect(start).to_be_in_viewport()
+            self.assertLessEqual(status.bounding_box()["height"], start.bounding_box()["height"])
+
+        filters = self.page.get_by_role("form", name="Filtrer et trier les tests")
+        filters.get_by_role("button", name="Tri Ordre du catalogue").click()
+        filters.get_by_role("option", name="Numéro décroissant").click()
+        expect(rows.first).to_contain_text("Test 2")
+        retry = self.page.get_by_role("button", name="À refaire : Test 2")
+        retry.click()
+        expect(self.page.locator(".oral-sujet-result-count")).to_contain_text("1 à refaire")
+        filters.get_by_role("button", name="Statut Tous les statuts").click()
+        filters.get_by_role("option", name="À refaire").click()
+        expect(rows).to_have_count(1)
+        search = self.page.get_by_role("searchbox", name="Rechercher un test")
+        search.fill("Test 2")
+        search.press("Enter")
+        expect(self.page).to_have_url(re.compile(r"q=Test[+]2&etat=retry&tri=za"))
+        expect(retry).to_have_attribute("aria-pressed", "true")
+        self.page.evaluate("window.pickerDocument = true")
+        retry.click()
+        expect(self.page.get_by_text("Aucun test ne correspond à ces filtres.")).to_be_visible()
+        self.assertTrue(self.page.evaluate("window.pickerDocument"))
+        filters.get_by_role("link", name="Réinitialiser les filtres").click()
+        expect(self.page).to_have_url(picker)
+        expect(rows).to_have_count(2)
+
     def test_listening_simulation_plays_one_normal_speed_sequence_and_restores_the_lock(self):
         from study.catalogue import loader as content
         from study.management.commands.import_content import Command
@@ -577,7 +619,7 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         test = next(t for t in tests if t.slug == "co-test-2")
         self.page.goto(self.live_server_url + reverse("study:simulation"))
         self.page.get_by_role("link", name="Compréhension orale", exact=True).click()
-        row = self.page.locator(".co-exam-row").filter(has_text=test.title)
+        row = self.page.get_by_role("row").filter(has_text=test.title)
         row.get_by_role("button", name="Démarrer la simulation").click()
         expect(self.page.locator("h1")).to_have_text("Question 1")
         player = self.page.locator("[data-co-audio-reader]")
@@ -601,6 +643,9 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         expect(player.get_by_role("status")).to_have_text("Écoute utilisée")
         self.page.get_by_role("radio", name="C", exact=True).check()
         self.page.get_by_role("button", name="Suivante").click()
+        expect(self.page.locator("h1")).to_have_text("Question 2")
+        self.page.get_by_role("link", name="Compréhension orale", exact=True).click()
+        row.get_by_role("button", name="Reprendre · Q2").click()
         expect(self.page.locator("h1")).to_have_text("Question 2")
         expect(play).to_be_enabled()
         expect(self.page.locator(".co-feedback")).to_have_count(0)

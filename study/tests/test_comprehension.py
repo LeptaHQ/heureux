@@ -346,10 +346,14 @@ class ComprehensionImportTests(TestCase):
         start = reverse("study:comprehension_oral_start", args=[test.slug])
         first = self.client.post(start, follow=True)
         attempt = first.context["attempt"]
+        attempt.content_snapshot["questions"].reverse()
+        attempt.current_question = 39
+        attempt.save(update_fields=["content_snapshot", "current_question"])
         command._import_comprehension_tests([test])
         resumed = self.client.post(start, follow=True)
         self.assertEqual(resumed.context["question"]["number"], 23)
         self.assertEqual(resumed.context["attempt"].pk, attempt.pk)
+        self.assertEqual(resumed.context["attempt"].content_snapshot, attempt.content_snapshot)
         self.assertEqual([q["number"] for q in resumed.context["navigator"]], list(range(23, 40)))
         detail = self.client.get(reverse("study:comprehension_oral_test", args=[test.slug]))
         self.assertContains(detail, "Tentative en cours")
@@ -1526,11 +1530,64 @@ class OralComprehensionFlowTests(TestCase):
     def question_url(self, attempt, number):
         return reverse("study:comprehension_oral_question", args=[self.test.slug, attempt.pk, number])
 
+    def test_simulation_picker_filters_and_sorts_only_the_learners_exam_sessions(self):
+        picker = reverse("study:listening_simulation")
+        second = factories.make_comprehension_test(mode=ComprehensionMode.ORALE, number=2)
+        tenth = factories.make_comprehension_test(mode=ComprehensionMode.ORALE, number=10)
+        factories.make_comprehension_test(mode=ComprehensionMode.ORALE, number=3, question_count=0)
+        factories.make_comprehension_test(number=4)
+        factories.make_comprehension_attempt(user=self.user, test=second)
+        self.client.post(reverse("study:comprehension_oral_test_completion", args=[second.slug]), {"completed": "1"})
+        first = self.client.post(reverse("study:comprehension_oral_start", args=[self.test.slug]), {"action": "simulation"})
+        self.client.post(first.url, {"action": "finish"})
+        self.client.post(reverse("study:comprehension_oral_start", args=[tenth.slug]), {"action": "simulation"})
+
+        def numbers(**filters):
+            return [test.number for test in self.client.get(picker, filters).context["page"]]
+
+        self.assertEqual(numbers(tri="az"), [1, 2, 10])
+        self.assertEqual(numbers(tri="za"), [10, 2, 1])
+        self.assertEqual(numbers(tri="least"), [2, 1, 10])
+        self.assertEqual(numbers(tri="recent"), [10, 1, 2])
+        self.assertEqual(numbers(etat="new"), [2])
+        self.assertEqual(numbers(etat="active"), [10])
+        self.assertEqual(numbers(etat="done"), [1])
+        self.assertEqual(numbers(q=" TEST 1 ", tri="za"), [10, 1])
+        self.assertEqual(numbers(q="10", etat="done"), [])
+        self.client.post(reverse("study:comprehension_oral_start", args=[self.test.slug]), {"action": "simulation"})
+        active = self.client.get(picker, {"etat": "active", "tri": "recent"})
+        self.assertEqual([(test.number, test.simulation_count) for test in active.context["page"]], [(1, 2), (10, 1)])
+        self.assertContains(active, "Dernière séance :", count=2)
+        self.assertEqual(numbers(etat="done"), [])
+        self.client.force_login(factories.make_user("other-listener"))
+        self.assertEqual(numbers(etat="new"), [1, 2, 10])
+
+    def test_simulation_picker_keeps_bookmarks_and_filter_state_for_full_and_partial_results(self):
+        picker = reverse("study:listening_simulation")
+        retry = reverse("study:comprehension_oral_retry", args=[self.test.slug])
+        filtered = f"{picker}?q=Test&etat=retry&tri=za"
+        self.assertContains(self.client.get(filtered), "Aucun test ne correspond à ces filtres.")
+        self.assertRedirects(self.client.post(retry, {"retry": "1", "next": filtered}), filtered)
+        listing = self.client.get(filtered)
+        self.assertContains(listing, 'name="retry" value="0"')
+        self.assertContains(listing, 'aria-label="Réinitialiser les filtres"')
+        self.assertContains(listing, 'aria-sort="descending"')
+        self.assertNotContains(listing, 'name="theme"')
+        self.assertNotContains(listing, 'name="deduplicate"')
+        fragment = self.client.get(filtered, headers={"x-requested-with": "fetch"})
+        self.assertContains(fragment, 'id="co-test-results"')
+        self.assertContains(fragment, f'aria-label="À refaire : {self.test.title}"')
+        self.assertNotContains(fragment, "<html")
+        self.client.force_login(factories.make_user("other-listener"))
+        self.assertContains(self.client.get(filtered), "Aucun test ne correspond à ces filtres.")
+
     def test_simulation_pins_one_play_and_one_question_until_early_finish(self):
         start = reverse("study:comprehension_oral_start", args=[self.test.slug])
         practice = factories.make_comprehension_attempt(test=self.test, user=self.user, answered_questions=2)
         picker = reverse("study:listening_simulation")
-        self.assertContains(self.client.get(reverse("study:simulation")), f'href="{picker}"')
+        hub = self.client.get(reverse("study:simulation"))
+        self.assertContains(hub, f'href="{picker}"')
+        self.assertNotContains(hub, "TCF Canada · Entraînement")
         Command()._import_comprehension_tests(self.notebooks)
         other = ComprehensionTest.objects.get(slug="co-test-2")
         draft = factories.make_comprehension_test(mode=ComprehensionMode.ORALE, number=3, is_published=False)
@@ -1686,11 +1743,11 @@ class OralComprehensionFlowTests(TestCase):
         results = self.client.get(reverse("study:comprehension_oral_results", args=[self.test.slug, attempt.pk]))
         for page in (correction, results):
             self.assertContains(page, "Votre choix : B · Bonne réponse : A")
-            panels = page.content.decode().split("Transcription française</summary>")[1].split("Les autres choix</summary>")[0]
-            self.assertEqual(panels.count("À midi et demi."), 1)
-            self.assertEqual(panels.count("At 12:30 p.m."), 1)
-            self.assertNotIn("Nouvelle réponse", panels)
-            self.assertNotIn("New reply", panels)
+            panel = page.content.decode().split("Transcription et traduction</summary>")[1].split("</details>")[0]
+            self.assertEqual(panel.count("À midi et demi."), 1)
+            self.assertEqual(panel.count("At 12:30 p.m."), 1)
+            self.assertNotIn("Nouvelle réponse", panel)
+            self.assertNotIn("New reply", panel)
 
     def test_oral_library_and_test_keep_original_question_numbers(self):
         overview = self.client.get(

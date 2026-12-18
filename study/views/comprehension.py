@@ -16,6 +16,7 @@ from django.urls import reverse
 from django.utils import timezone
 from django.utils.http import url_has_allowed_host_and_scheme
 from django.views.decorators.http import require_GET, require_POST, require_http_methods
+from django.views.decorators.vary import vary_on_headers
 
 from ..models import (
     ComprehensionAnswer,
@@ -34,6 +35,7 @@ from ..models import (
 )
 from study.expression.subject_retries import subject_retry_key
 from study.review.progress import progress_summary
+from .simulation import listening_picker_context
 
 COMPREHENSION_GROUP_SIZE = 5
 WRITTEN_GROUP_COUNT = 8
@@ -462,7 +464,8 @@ def _comprehension_snapshot_questions(snapshot):
                 for question in questions
             )
         ):
-            return questions
+            # Older listening attempts stored questions in reverse notebook order.
+            return sorted(questions, key=lambda question: question["number"])
     return None
 
 
@@ -620,11 +623,15 @@ def comprehension_oral_overview(request):
 
 
 @require_GET
+@vary_on_headers("X-Requested-With")
 def listening_simulation(request):
     tests = _comprehension_test_cards(request.user, mode=ComprehensionMode.ORALE, published_only=True)
-    return render(request, "study/comprehension/co/simulation.html", {
-        "tests": [test for test in tests if test.active_question_count],
-    })
+    context = listening_picker_context(request, [test for test in tests if test.active_question_count])
+    template = (
+        "study/comprehension/co/partials/simulation_results.html" if request.headers.get("X-Requested-With") == "fetch"
+        else "study/comprehension/co/simulation.html"
+    )
+    return render(request, template, context)
 
 
 @require_GET

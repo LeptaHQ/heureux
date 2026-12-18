@@ -1,17 +1,5 @@
 {% load study_markdown %}
 <section class="co-feedback" aria-label="Correction">
-  <div class="co-verdict" role="status">
-    {% if answer.is_correct %}
-      <strong>{% include "study/shared/partials/ui_icon.html" with name="check" icon_class="co-right" only %} Bonne réponse : {{ correct_choice.letter }}</strong>
-    {% elif selected_letter %}
-      <strong>{% include "study/shared/partials/ui_icon.html" with name="x" icon_class="co-wrong" only %} Votre choix : {{ selected_letter }} · Bonne réponse : {{ correct_choice.letter }}</strong>
-    {% elif not answer and attempt.is_simulation %}
-      <strong>Sans réponse · Bonne réponse : {{ correct_choice.letter }}</strong>
-    {% else %}
-      <strong>{% include "study/shared/partials/ui_icon.html" with name="eye" only %} Réponse consultée · {{ correct_choice.letter }}{% if attempt %} · 0 point{% endif %}</strong>
-    {% endif %}
-    <div lang="en">{{ question.correct_explanation|markdown }}</div>
-  </div>
   <div class="co-choices">
     {% for choice in choices %}
       <div class="co-choice{% if choice.is_correct %} is-correct{% elif choice.letter == selected_letter %} is-wrong{% endif %}">
@@ -24,6 +12,18 @@
         {% endif %}
       </div>
     {% endfor %}
+  </div>
+  <div class="co-verdict" role="status">
+    {% if answer.is_correct %}
+      <strong>{% include "study/shared/partials/ui_icon.html" with name="check" icon_class="co-right" only %} Bonne réponse : {{ correct_choice.letter }}</strong>
+    {% elif selected_letter %}
+      <strong>{% include "study/shared/partials/ui_icon.html" with name="x" icon_class="co-wrong" only %} Votre choix : {{ selected_letter }} · Bonne réponse : {{ correct_choice.letter }}</strong>
+    {% elif not answer and attempt.is_simulation %}
+      <strong>Sans réponse · Bonne réponse : {{ correct_choice.letter }}</strong>
+    {% else %}
+      <strong>{% include "study/shared/partials/ui_icon.html" with name="eye" only %} Réponse consultée · {{ correct_choice.letter }}{% if attempt %} · 0 point{% endif %}</strong>
+    {% endif %}
+    <div lang="en">{{ question.correct_explanation|markdown }}</div>
   </div>
   {% if selected_letter and not answer.is_correct %}
     {% for choice in choices %}
@@ -38,8 +38,9 @@
   {% if show_steps %}{% include "study/comprehension/co/partials/steps.html" %}{% endif %}
   <div class="co-notebook">
     <details>
-      <summary>Transcription française</summary>
+      <summary>Transcription et traduction</summary>
       <div lang="fr">
+        <h3 class="eyebrow">Transcription française</h3>
         {% for turn in question.listening.turns %}
           <p class="co-turn"><strong>{{ turn.speaker }} :</strong> {{ turn.text }}</p>
         {% empty %}
@@ -50,30 +51,32 @@
           {% for choice in choices %}<p><strong>{{ choice.letter }}.</strong> {{ choice.text_fr }}</p>{% endfor %}
         {% endif %}
       </div>
-    </details>
-    <details>
-      <summary>Traduction anglaise</summary>
       <div lang="en">
+        <h3 class="eyebrow" lang="fr">Traduction anglaise</h3>
         {{ question.passage_en|markdown }}
         {% if question.prompt_en %}<p><strong>Question {{ question.number }}.</strong> {{ question.prompt_en }}</p>{% endif %}
         {% for choice in choices %}<p><strong>{{ choice.letter }}.</strong> {{ choice.text_en }}</p>{% endfor %}
       </div>
     </details>
     <details>
-      <summary>Les autres choix</summary>
+      <summary>{% if question.listening %}Autres choix et indices décisifs{% else %}Les autres choix{% endif %}</summary>
       <div lang="en">
+        {% if question.listening %}<h3 class="eyebrow" lang="fr">Les autres choix</h3>{% endif %}
         {% for choice in choices %}
           {% if not choice.is_correct and choice.letter != selected_letter %}
             <p><strong>{{ choice.letter }}.</strong> {{ choice.rationale|markdown_inline }}</p>
           {% endif %}
         {% endfor %}
       </div>
+      {% if question.listening %}
+        <div>
+          <h3 class="eyebrow">Indices décisifs</h3>
+          <p lang="fr">{{ question.listening.clues|markdown_inline }}</p>
+          <p lang="en">{{ question.listening.tip|markdown_inline }}</p>
+        </div>
+      {% endif %}
     </details>
     {% if question.listening %}
-      <details>
-        <summary>Indices décisifs</summary>
-        <div><p lang="fr">{{ question.listening.clues|markdown_inline }}</p><p lang="en">{{ question.listening.tip|markdown_inline }}</p></div>
-      </details>
       <details>
         <summary>Vocabulaire et expressions</summary>
         <div lang="en">{{ question.listening.vocabulary|markdown }}</div>

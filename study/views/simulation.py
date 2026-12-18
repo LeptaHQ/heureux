@@ -12,6 +12,7 @@ from django.views.decorators.http import require_safe
 from study.catalogue.loader import EE_WRITING_PRACTICE_WORD_LIMITS
 from study.models import Task
 from study.navigation.routing import subject_representatives, subject_selection_url
+from study.review.progress import progress_summary
 
 
 TRACKS = {
@@ -40,6 +41,7 @@ TASK_FORMATS = {
 }
 PICKER_STATUSES = {"new": "Sans séance", "done": "Déjà pratiqués"}
 MARKER_STATUSES = {"new": "Sans séance", "done": "Terminés", "not-done": "Non terminés", "retry": "À refaire"}
+LISTENING_STATUSES = {"new": "À commencer", "active": "En cours", "done": "Terminés", "retry": "À refaire"}
 PICKER_ORDERS = {"recent": "Dernière séance", "least": "Moins pratiqués d’abord"}
 
 
@@ -57,19 +59,44 @@ def _fold(value):
     return "".join(c for c in unicodedata.normalize("NFKD", value.casefold()) if not unicodedata.combining(c))
 
 
-def subject_picker_context(request, subjects, attempts, *, done_groups=None, retry_groups=None):
+def _picker_selection(request, statuses, *, theme="", default_status=""):
     query = request.GET.get("q", "").strip()[:120]
-    theme = request.GET.get("theme", "")
-    status = request.GET.get("etat", request.GET.get("status", "") if done_groups is not None else "")
-    statuses = MARKER_STATUSES if done_groups is not None else PICKER_STATUSES
-    if retry_groups is not None:
-        statuses = {**statuses, "retry": MARKER_STATUSES["retry"]}
+    status = request.GET.get("etat", default_status)
     if status not in statuses:
         status = ""
     order = request.GET.get("tri", "")
     if order not in {"az", "za", *PICKER_ORDERS}:
         order = ""
-    needle = _fold(query)
+    return {
+        "query": query, "status": status, "order": order, "theme": theme,
+        "active": bool(theme or query or status or order),
+        "status_choices": statuses.items(), "extra_orders": PICKER_ORDERS.items(),
+    }
+
+
+def _picker_page(request, rows, order, *, title, latest, count):
+    if order in {"az", "za"}:
+        rows.sort(key=title, reverse=order == "za")
+    elif order == "recent":
+        def recency(row):
+            date = latest(row)
+            return date is not None, date
+        rows.sort(key=recency, reverse=True)
+    elif order == "least":
+        rows.sort(key=count)
+    return Paginator(rows, 15).get_page(request.GET.get("page"))
+
+
+def subject_picker_context(request, subjects, attempts, *, done_groups=None, retry_groups=None):
+    statuses = MARKER_STATUSES if done_groups is not None else PICKER_STATUSES
+    if retry_groups is not None:
+        statuses = {**statuses, "retry": MARKER_STATUSES["retry"]}
+    selection = _picker_selection(
+        request, statuses, theme=request.GET.get("theme", ""),
+        default_status=request.GET.get("status", "") if done_groups is not None else "",
+    )
+    theme, status, order = selection["theme"], selection["status"], selection["order"]
+    needle = _fold(selection["query"])
     deduplicate = request.GET.get("deduplicate", "1") == "1"
     themes, filtered = {}, []
     total, practiced_total, done_total, retry_total = set(), set(), set(), set()
@@ -97,26 +124,50 @@ def subject_picker_context(request, subjects, attempts, *, done_groups=None, ret
         filtered.append(subject)
     if deduplicate:
         filtered = list(subject_representatives(filtered, key=attrgetter("group")).values())
-    if order in {"az", "za"}:
-        filtered.sort(key=lambda subject: _fold(subject.title), reverse=order == "za")
-    elif order == "recent":
-        def recency(subject):
-            latest = attempts.get(subject.key, {}).get("latest")
-            return latest is not None, latest
-        filtered.sort(key=recency, reverse=True)
-    elif order == "least":
-        filtered.sort(key=lambda subject: attempts.get(subject.key, {}).get("count", 0))
     return {
-        "page": Paginator(filtered, 15).get_page(request.GET.get("page")),
+        "page": _picker_page(
+            request, filtered, order, title=lambda subject: _fold(subject.title),
+            latest=lambda subject: attempts.get(subject.key, {}).get("latest"),
+            count=lambda subject: attempts.get(subject.key, {}).get("count", 0),
+        ),
         "total": len(total),
         "practiced_total": len(practiced_total), "done_total": len(done_total), "retry_total": len(retry_total),
         "directory_selection": {
+            **selection,
             "themes": sorted(themes.items(), key=lambda item: _fold(item[1])),
-            "theme": theme, "unavailable_theme": theme and theme not in themes,
-            "query": query, "status": status, "order": order,
-            "active": bool(theme or query or status or order),
-            "status_choices": statuses.items(), "extra_orders": PICKER_ORDERS.items(),
+            "unavailable_theme": theme and theme not in themes,
         },
+    }
+
+
+def listening_picker_context(request, tests):
+    selection = _picker_selection(request, LISTENING_STATUSES)
+    status, order = selection["status"], selection["order"]
+    needle = _fold(selection["query"])
+    filtered = []
+    for test in tests:
+        completed = [attempt for attempt in test.completed_attempts if attempt.is_simulation]
+        active = test.active_simulation
+        latest = active or (completed[0] if completed else None)
+        test.simulation_count = len(completed) + bool(active)
+        test.latest_simulation_at = latest.started_at if latest else None
+        test.simulation_progress = progress_summary(
+            total=1, started=bool(active), completed=active is None and bool(completed),
+        )
+        if status == "retry" and not test.marked_for_retry:
+            continue
+        if status and status != "retry" and status != test.simulation_progress.status:
+            continue
+        if needle and needle not in _fold(test.title) and needle != str(test.number):
+            continue
+        filtered.append(test)
+    return {
+        "page": _picker_page(
+            request, filtered, order, title=attrgetter("number"),
+            latest=attrgetter("latest_simulation_at"), count=attrgetter("simulation_count"),
+        ),
+        "total": len(tests), "retry_total": sum(test.marked_for_retry for test in tests),
+        "directory_selection": selection, "test_picker": True,
     }
 
 

@@ -1,10 +1,10 @@
 .co {
   --co-line: color-mix(in srgb, var(--co-teal) 22%, var(--border));
   --co-tint: color-mix(in srgb, var(--co-teal-soft) 62%, var(--surface));
-  max-width: 64rem;
   margin: 0 auto;
   overflow-wrap: anywhere;
 }
+.co:not(.sim-page) { max-width: 64rem; }
 .co .ce-breadcrumb { margin-bottom: .65rem; }
 .co .eyebrow, .co-verdict > strong, .co-why > strong, .co-track a, .co-actions, .co-reveal, .co-step {
   display: flex;
@@ -42,7 +42,21 @@
 .co-practice > p { font-size: .92rem; }
 .co-practice > form { margin-top: .85rem; }
 .co-practice label { display: block; margin-top: .55rem; }
-.co-exam-row { padding: 1rem; border-block: 1px solid var(--co-line); background: var(--co-tint); }
+.co .sim-head .muted { margin: .45rem 0 0; font-size: .92rem; }
+.co .oral-sujet-filters__field { flex: 1 1 11rem; grid-column: auto; }
+.co-test-table .btn { min-width: 7rem; }
+.co-test-sessions { font-variant-numeric: tabular-nums; }
+@media (pointer: coarse) {
+  .co-test-table .btn { min-height: 44px; }
+}
+@media (max-width: 520px) {
+  .co-test-table .btn span { display: none; }
+  .co-test-table .btn { min-width: 44px; height: 44px; padding: 0; }
+  .co-test-table .progress-status { gap: .25rem; padding-inline: .3rem; }
+}
+@media (max-width: 379px) {
+  .co-test-table .co-test-sessions { display: none; }
+}
 .co-practice label, .co-position, .co-exit, .co-reveal small {
   color: var(--text-soft);
   font-size: .9rem;
@@ -235,15 +249,14 @@ button.co-choice:is(:hover, :focus-visible) .co-letter, label.co-choice:has(:che
 .co-exit { text-decoration: underline; }
 
 .co-verdict, .co-why {
+  margin-top: 1rem;
   padding: clamp(.85rem, 2vw, 1.15rem);
   color: var(--text);
   line-height: 1.6;
   border-left: 3px solid var(--co-teal);
   background: var(--co-tint);
 }
-.co-verdict { margin-bottom: 1rem; }
 .co-why {
-  margin-top: 1rem;
   border-color: var(--accent);
   background: color-mix(in srgb, var(--accent-soft) 70%, var(--surface));
 }
@@ -282,6 +295,11 @@ button.co-choice:is(:hover, :focus-visible) .co-letter, label.co-choice:has(:che
   background: color-mix(in srgb, var(--ce-blue-soft) 55%, var(--surface));
   line-height: 1.65;
 }
+.co-notebook details > div + div {
+  border-top: 2px solid var(--co-line);
+  background: var(--co-tint);
+}
+.co-notebook .eyebrow { font-size: .92rem; }
 .co-notebook details > div > :first-child { margin-top: 0; }
 .co-notebook details > div > :last-child { margin-bottom: 0; }
 .co-notebook p { margin: 0 0 .8rem; }

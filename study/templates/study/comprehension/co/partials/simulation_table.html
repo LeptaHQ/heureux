@@ -1,0 +1,41 @@
+{% extends "study/shared/partials/table.html" %}
+{% load study_retries %}
+{% block native_table_classes %} eo2-topic-table co-test-table{% endblock %}
+{% block native_table_caption %}Tests de simulation · Compréhension orale{% endblock %}
+{% block native_table_head %}
+  <thead><tr>
+    <th scope="col"{% if directory_selection.order == 'az' %} aria-sort="ascending"{% elif directory_selection.order == 'za' %} aria-sort="descending"{% endif %}>Test</th>
+    <th scope="col" class="co-test-sessions"{% if directory_selection.order == 'least' %} aria-sort="ascending"{% elif directory_selection.order == 'recent' %} aria-sort="descending"{% endif %}>Séances</th>
+    <th scope="col">Statut</th>
+    <th scope="col"><span class="sr-only">Simulation</span></th>
+  </tr></thead>
+{% endblock %}
+{% block native_table_body %}
+  <tbody>
+    {% for test in page %}
+      <tr class="t1-table__row" id="test-{{ test.pk }}">
+        <td class="t1-table__subject">
+          <div class="t1-table__subject-copy">
+            <div>
+              <strong>{{ test.title }}</strong>
+              <span class="t1-table__subject-date">{{ test.active_question_count }} question{{ test.active_question_count|pluralize }}</span>
+            </div>
+            {% listening_retry test %}
+          </div>
+        </td>
+        <td class="co-test-sessions">
+          {{ test.simulation_count }}
+          {% if test.latest_simulation_at %}
+            <time class="t1-table__subject-date" datetime="{{ test.latest_simulation_at|date:'c' }}">
+              <span class="sr-only">Dernière séance : </span>{{ test.latest_simulation_at|date:"j M Y" }}
+            </time>
+          {% endif %}
+        </td>
+        <td>
+          <span class="progress-status progress-status--{{ test.simulation_progress.status }}">{{ test.simulation_progress.label }}{% if test.active_simulation %} · Q{{ test.active_simulation.current_question }}{% endif %}</span>
+        </td>
+        <td>{% include "study/comprehension/co/partials/simulation_action.html" with compact=True %}</td>
+      </tr>
+    {% endfor %}
+  </tbody>
+{% endblock %}

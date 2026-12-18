@@ -4,14 +4,14 @@
   action="{% if search_url %}{{ search_url }}{% else %}{% url 'study:task_search' part.slug task.slug %}{% endif %}"
   role="search"
   data-subject-directory-search>
-  <label class="sr-only" for="subject-directory-search">Rechercher dans les sujets</label>
+  <label class="sr-only" for="subject-directory-search">{{ search_label|default:"Rechercher dans les sujets" }}</label>
   <input
     id="subject-directory-search"
     class="search-form__input"
     type="search"
     name="q"
     {% if directory_selection.query %}value="{{ directory_selection.query }}"{% endif %}
-    placeholder="{% if search_url %}Rechercher un sujet ou un thème…{% elif directory_selection %}Rechercher dans tous les sujets…{% else %}Rechercher des mots dans les sujets…{% endif %}"
+    placeholder="{% if search_label %}{{ search_label }}…{% elif search_url %}Rechercher un sujet ou un thème…{% elif directory_selection %}Rechercher dans tous les sujets…{% else %}Rechercher des mots dans les sujets…{% endif %}"
     autocomplete="off">
   {% if search_url %}
     {% if directory_selection.theme %}<input type="hidden" name="theme" value="{{ directory_selection.theme }}">{% endif %}

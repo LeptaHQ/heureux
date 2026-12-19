@@ -63,7 +63,7 @@
     {% endif %}
     <section aria-labelledby="co-index">
       <div class="co-heading">
-        <h2 id="co-index">{% if test.active_attempt %}{% if test.active_attempt.content_snapshot.practice_mode == "errors" %}À revoir{% else %}Tentative en cours{% endif %}{% else %}Questions{% endif %}</h2>
+        <h2 id="co-index">{% if test.active_attempt %}{% if test.active_attempt.practice_mode == "errors" %}À revoir{% else %}Tentative en cours{% endif %}{% else %}Questions{% endif %}</h2>
         <div class="co-actions">
           <a class="btn" href="{% url test.study_list_route %}">
             {% include "study/shared/partials/ui_icon.html" with name="bookmark" only %}
@@ -85,11 +85,11 @@
                     <th scope="row">
                       <a href="{% if test.active_attempt %}{% url test.question_route test.slug test.active_attempt.pk item.question.number %}{% else %}{% url test.study_route test.slug item.question.number %}{% endif %}"
                          aria-label="Question {{ item.question.number }}"
-                         {% if item.question.listening.topic %}aria-describedby="co-topic-{{ item.question.pk }}"{% endif %}>
+                         {% if item.question.topic %}aria-describedby="co-topic-{{ item.question.pk }}"{% endif %}>
                         {% include "study/shared/partials/ui_icon.html" with name="headphones" only %}
                         <strong>{{ item.question.number|stringformat:"02d" }}</strong>
-                        {% if item.question.listening.topic %}
-                          <span lang="en" id="co-topic-{{ item.question.pk }}">{{ item.question.listening.topic|markdown_inline }}</span>
+                        {% if item.question.topic %}
+                          <span lang="en" id="co-topic-{{ item.question.pk }}">{{ item.question.topic|markdown_inline }}</span>
                         {% endif %}
                       </a>
                     </th>

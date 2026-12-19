@@ -4262,7 +4262,8 @@ def phrases(
         all_phrases = all_phrases.filter(
             source_prompts__theme__task=task
         ).distinct()
-    categories = list(
+    # Comprehension decks are grouped by test, not by shared-expression category.
+    categories = [] if comprehension_mode else list(
         PhraseCategory.objects.filter(
             is_active=True,
             phrases__in=all_phrases
@@ -4281,7 +4282,7 @@ def phrases(
         .values("phrase__category_id")
         .annotate(total=Count("id", distinct=True))
         .values_list("phrase__category_id", "total")
-    )
+    ) if categories else {}
     # One grouped count for every category instead of a count per category.
     category_phrase_counts = dict(
         all_phrases.select_related(None)
@@ -4290,7 +4291,7 @@ def phrases(
         .values("category_id")
         .annotate(total=Count("pk", distinct=True))
         .values_list("category_id", "total")
-    )
+    ) if categories else {}
     functional_categories = [
         category
         for category in categories
@@ -4360,7 +4361,12 @@ def phrases(
             )
             .select_related("category")
             .prefetch_related(
-                "source_questions__test",
+                Prefetch(
+                    "source_questions",
+                    queryset=ComprehensionQuestion.objects.select_related("test").only(
+                        "number", "test__mode", "test__slug", "test__title",
+                    ),
+                ),
                 # The catalogue prints the prompts an entry comes from, so
                 # they are fetched with the page rather than one query per
                 # entry as the template walked the list.
@@ -4400,14 +4406,14 @@ def phrases(
             phrases_by_category.setdefault(phrase.category_id, []).append(
                 phrase
             )
-        for category in PhraseCategory.objects.filter(
-            pk__in=phrases_by_category,
-            is_active=True,
-        ).order_by("order"):
+        for phrases in phrases_by_category.values():
+            category = phrases[0].category
+            if not category.is_active:
+                continue
             grouped.append(
                 {
                     "category": category,
-                    "phrases": phrases_by_category[category.pk],
+                    "phrases": phrases,
                 }
             )
         selected_test_phrase_count = len(test_phrases)
@@ -4456,7 +4462,7 @@ def phrases(
             vocabulary_theme,
         )
 
-    if comprehension_directory:
+    if comprehension_directory and not selected_test:
         tests = (
             ComprehensionTest.objects.filter(
                 is_active=True,

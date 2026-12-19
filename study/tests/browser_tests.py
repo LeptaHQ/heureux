@@ -18335,7 +18335,15 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
 
         self.page.get_by_role("link", name="Question suivante").click()
         self.page.get_by_role("heading", name="Question 2").wait_for()
-        self.page.locator(".co-choice", has_text="Choix A français 2").click()
+        question_url = self.page.url
+        with self.page.expect_response(
+            lambda response: response.url == question_url and response.request.method == "POST"
+        ) as answer:
+            self.page.locator(".co-choice", has_text="Choix A français 2").click()
+        self.assertEqual(answer.value.status, 200)
+        expect(self.page).to_have_url(question_url + "?correction=1")
+        self.page.reload()
+        expect(self.page.locator(".co-verdict")).to_contain_text("Bonne réponse : A")
         self.page.get_by_role("link", name="Voir mes résultats").click()
         self.page.get_by_role("heading", name=test.title).wait_for()
         self.assertIn(

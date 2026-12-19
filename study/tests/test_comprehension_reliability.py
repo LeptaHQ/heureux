@@ -5,7 +5,7 @@ from concurrent.futures import ThreadPoolExecutor
 from threading import Event
 
 from django.db import close_old_connections, connection, transaction
-from django.test import TestCase, TransactionTestCase, skipUnlessDBFeature, tag
+from django.test import Client, TestCase, TransactionTestCase, skipUnlessDBFeature, tag
 from django.urls import reverse
 
 from study.models import (
@@ -203,6 +203,25 @@ class ComprehensionReliabilityTests(TestCase):
         self.assertEqual(stale_attempt.content_snapshot, pinned_snapshot)
         self.assertEqual(stale_attempt.total_questions, 2)
 
+    def test_listening_pages_repair_invalid_legacy_notebooks_without_losing_answers(self):
+        test = factories.make_comprehension_test(mode=ComprehensionMode.ORALE, question_count=2)
+        attempt = factories.make_comprehension_attempt(user=self.user, test=test, answered_questions=1)
+        url = reverse("study:comprehension_oral_question", args=[test.slug, attempt.pk, 2])
+        question = test.questions.get(number=2)
+        partial = {"id": question.pk, "number": question.number}
+        for damaged in (
+            {}, {"questions": "invalid"}, {"questions": [None]}, {"questions": [partial]},
+            {"questions": [{**partial, "choices": []}]}, {"questions": [{**partial, "choices": [None]}]},
+        ):
+            with self.subTest(snapshot=damaged):
+                test.attempts.filter(pk=attempt.pk).update(content_snapshot=damaged)
+                response = self.client.get(url)
+                self.assertContains(response, "Choix A français 2")
+                self.assertEqual(response.context["answered_count"], 1)
+                attempt.refresh_from_db()
+                self.assertEqual([item["number"] for item in attempt.content_snapshot["questions"]], [1, 2])
+                self.assertEqual(attempt.answers.get().selected_letter, "A")
+
     def test_unparseable_error_practice_id_returns_bad_request(self):
         for mode in ComprehensionMode:
             with self.subTest(mode=mode):
@@ -289,6 +308,57 @@ class ComprehensionReliabilityTests(TestCase):
 @skipUnlessDBFeature("has_select_for_update")
 @tag("database-locking")
 class ComprehensionSnapshotConcurrencyTests(TransactionTestCase):
+    def _post_with_concurrent_reveal(self, url, data, *, question_url):
+        headers = {"X-Requested-With": "fetch"}
+        waiting = Event()
+
+        def reveal():
+            client = Client()
+            client.cookies = self.client.cookies.copy()
+
+            def observe_lock(execute, sql, params, many, context):
+                if ComprehensionAttempt._meta.db_table in sql and "FOR UPDATE" in sql.upper():
+                    waiting.set()
+                return execute(sql, params, many, context)
+
+            try:
+                with connection.execute_wrapper(observe_lock):
+                    return client.post(question_url, {"action": "reveal"}, headers=headers)
+            finally:
+                connection.close()
+
+        with ThreadPoolExecutor(max_workers=1) as pool:
+            with transaction.atomic():
+                first = self.client.post(url, data, headers=headers)
+                second = pool.submit(reveal)
+                self.assertTrue(waiting.wait(10))
+            return first, second.result(timeout=10)
+
+    def test_two_tabs_submitting_the_last_answer_get_the_first_correction(self):
+        user = factories.make_user("concurrent-listener")
+        test = factories.make_comprehension_test(mode=ComprehensionMode.ORALE, question_count=1)
+        self.client.force_login(user)
+        url = self.client.post(reverse("study:comprehension_oral_start", args=[test.slug])).url
+        wrong = test.questions.get().choices.get(letter="B")
+        first, retry = self._post_with_concurrent_reveal(url, {"choice": wrong.pk}, question_url=url)
+
+        for response in (first, retry):
+            self.assertContains(response, "Votre choix : B · Bonne réponse : A")
+            self.assertEqual(response["Content-Location"], url + "?correction=1")
+        attempt = test.attempts.get()
+        self.assertEqual(attempt.answers.get().selected_choice_id, wrong.pk)
+        self.assertEqual(attempt.score, 0)
+
+    def test_practice_reveal_waits_for_a_simulation_starting_in_another_tab(self):
+        self.client.force_login(factories.make_user("concurrent-exam"))
+        test = factories.make_comprehension_test(mode=ComprehensionMode.ORALE, question_count=1)
+        start = reverse("study:comprehension_oral_start", args=[test.slug])
+        practice = self.client.post(start)
+        exam, feedback = self._post_with_concurrent_reveal(start, {"action": "simulation"}, question_url=practice.url)
+
+        self.assertRedirects(feedback, exam.url, fetch_redirect_response=False)
+        self.assertFalse(test.attempts.get(is_simulation=False).answers.exists())
+
     def test_concurrent_legacy_readers_preserve_the_first_pinned_snapshot(self):
         user = factories.make_user("concurrent-comprehension")
         test = factories.make_comprehension_test(question_count=1)

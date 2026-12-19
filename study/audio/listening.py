@@ -4,7 +4,8 @@ import hashlib
 import json
 
 from django.conf import settings
-from django.db.models import Prefetch
+from django.db import connections
+from django.db.models import F, Func, JSONField, Prefetch, Value, prefetch_related_objects
 from django.urls import reverse
 
 from study.audio.heureux_voices import LISTENING_VOICES
@@ -18,16 +19,40 @@ from study.models import ComprehensionChoice, ComprehensionMode, ComprehensionQu
 
 PREFIX = "co/"
 END_PAUSE_FRAMES = round(2 * 44100 / 1152)  # Two seconds of MPEG-1 Layer III audio.
+SCRIPT_FIELDS = ("turns", "prompt_voice_role", "spoken_choices", "spoken_choices_voice_role")
 
 
 def published_questions():
     return ComprehensionQuestion.objects.filter(
         is_active=True, test__mode=ComprehensionMode.ORALE, test__is_active=True, test__is_published=True,
-    ).prefetch_related(Prefetch("choices", queryset=ComprehensionChoice.objects.filter(is_active=True)))
+    ).only("test_id", "number", "content_key", "passage_fr", "prompt_fr", "listening")
+
+
+def script_rows(questions):
+    """Batch audio lookups don't need the bilingual notes, vocabulary or illustrations."""
+    return questions.only("test_id", "is_active", "number", "content_key", "passage_fr", "prompt_fr").annotate(
+        **{key: F(f"listening__{key}") for key in SCRIPT_FIELDS},
+    )
+
+
+def _script(question):
+    if hasattr(question, "turns"):
+        return {key: getattr(question, key) for key in SCRIPT_FIELDS if getattr(question, key) is not None}
+    return question.listening
+
+
+def _prefetch_spoken_choices(questions):
+    prefetch_related_objects(
+        [question for question in questions if _script(question).get("spoken_choices")],
+        Prefetch(
+            "choices",
+            queryset=ComprehensionChoice.objects.filter(is_active=True).only("question_id", "letter", "text_fr"),
+        ),
+    )
 
 
 def question_spec(question, snapshot=None):
-    listening = question.listening
+    listening = _script(question)
     turns = listening.get("turns", [])
     if question.passage_fr != "\n\n".join(turn["text"] for turn in turns):
         return None
@@ -36,6 +61,9 @@ def question_spec(question, snapshot=None):
         parts.append((listening.get("prompt_voice_role"), question.prompt_fr))
     replies = []
     if listening.get("spoken_choices"):
+        # Single recording preparations also need the active options. A batch
+        # or a free-listening page has already populated the relation.
+        _prefetch_spoken_choices([question])
         replies = [(choice.letter, choice.text_fr) for choice in question.choices.all()]
         if [letter for letter, _ in replies] != list("ABCD"):
             return None
@@ -69,9 +97,15 @@ def question_spec(question, snapshot=None):
 
 
 def recordings(groups, *, with_timing=False):
-    return saved_recordings(groups, with_timing=with_timing).filter(
+    takes = saved_recordings(groups, with_timing=with_timing).filter(
         saved_text__isnull=False, saved_owner_id__isnull=True,
     )
+    if with_timing and connections[takes.db].vendor == "postgresql":
+        # The listening player uses the start time, not each word and end time.
+        takes = takes.defer("timing").annotate(word_starts=Func(
+            "timing", Value("$[*][*][1]"), function="jsonb_path_query_array", output_field=JSONField(),
+        ))
+    return takes
 
 
 def _with_end_pause(audio):
@@ -131,9 +165,10 @@ def _saved_take(question, snapshot, spec, takes, *, current_only):
         prompt = snapshot["prompt_fr"]
         choices = ((choice["letter"], choice["text_fr"]) for choice in snapshot["choices"])
     else:
-        listening = question.listening
+        listening = _script(question)
         prompt = question.prompt_fr
-        choices = ((choice.letter, choice.text_fr) for choice in question.choices.all())
+        spoken = question.choices.all() if listening.get("spoken_choices") else ()
+        choices = ((choice.letter, choice.text_fr) for choice in spoken)
     replies = "".join(f"{letter}. {text}" for letter, text in choices) if listening.get("spoken_choices") else ""
     text = "".join(turn["text"] for turn in listening.get("turns", [])) + prompt + replies
 
@@ -147,31 +182,30 @@ def _saved_take(question, snapshot, spec, takes, *, current_only):
     return SavedNarration(previous, False) if previous else None
 
 
-def _can_prepare(user):
-    return on_demand_enabled() and generation_authorization_available(user)
+def can_prepare(user):
+    return settings.FRENCH_AUDIO_ENABLED and on_demand_enabled() and generation_authorization_available(user)
 
 
-def test_needs_preparation(test, user):
-    if not settings.FRENCH_AUDIO_ENABLED or not _can_prepare(user):
-        return False
-    # A short practice attempt can omit questions that still belong to the full playlist.
-    questions = published_questions().filter(test=test).only("content_key", "passage_fr", "prompt_fr", "listening")
+def test_needs_preparation(questions):
+    _prefetch_spoken_choices(questions)
     specs = [spec for question in questions if (spec := question_spec(question))]
-    saved = recordings([spec.group for spec in specs])
+    saved = recordings([spec.group for spec in specs]).filter(pk__in=[spec.fingerprint for spec in specs]).order_by()
     ready = set(saved.values_list("group", "pk"))
     return any((spec.group, spec.fingerprint) not in ready for spec in specs)
 
 
-def players(questions, snapshots=None, *, user=None, for_download=False):
+def players(questions, snapshots=None, *, user=None, for_download=False, with_timing=True):
     if not settings.FRENCH_AUDIO_ENABLED:
         return {}
     questions = list(questions)
+    _prefetch_spoken_choices(questions)
     groups = [PREFIX + question.content_key for question in questions]
     versions = {}
-    for take in recordings(groups, with_timing=not for_download):
+    with_timing = with_timing and not for_download
+    for take in recordings(groups, with_timing=with_timing):
         versions.setdefault(take.group, []).append(take)
-    can_prepare = _can_prepare(user)
-    current_only = for_download and can_prepare
+    allow_preparation = can_prepare(user)
+    current_only = for_download and allow_preparation
     result = {}
     for question in questions:
         pk = question.pk
@@ -184,14 +218,17 @@ def players(questions, snapshots=None, *, user=None, for_download=False):
         if saved:
             # Omit mismatched offsets so the player estimates timing from the displayed words.
             recording = saved.recording
-            timing = recording.timing if not for_download and saved.matches_text else []
-            starts = [word[1] for turn in timing for word in turn]
+            starts = []
+            if with_timing and saved.matches_text:
+                starts = getattr(recording, "word_starts", None)
+                if starts is None:
+                    starts = [word[1] for turn in recording.timing for word in turn]
             result[pk] = {
                 "ready": True, "fingerprint": recording.pk, "stale": not saved.matches_text,
                 "url": reverse("study:co_audio", args=[pk, recording.pk]),
                 "word_starts": json.dumps(starts, separators=(",", ":")) if starts else "",
             }
-        elif spec and can_prepare:
+        elif spec and allow_preparation:
             result[pk] = {
                 "prepare_url": reverse("study:co_audio_prepare", args=[pk, spec.fingerprint]),
                 "characters": len(spec.text),
@@ -200,6 +237,9 @@ def players(questions, snapshots=None, *, user=None, for_download=False):
     return result
 
 
-def snapshot_players(questions, *, user=None):
+def snapshot_players(questions, *, user=None, with_timing=True):
     snapshots = {question["id"]: question for question in questions}
-    return players(published_questions().filter(pk__in=snapshots), snapshots, user=user)
+    return players(
+        script_rows(published_questions().filter(pk__in=snapshots)).order_by(),
+        snapshots, user=user, with_timing=with_timing,
+    )

@@ -1275,6 +1275,23 @@ class ComprehensionImportTests(TestCase):
         question_bulk_update.assert_not_called()
         choice_bulk_update.assert_not_called()
 
+    def test_removed_choice_is_archived_and_reuses_its_id_when_restored(self):
+        notebook = next(test for test in content.load_comprehension_tests() if test.mode == "orale")
+        question = notebook.questions[0]
+        original = replace(notebook, questions=(question,), expected_question_count=1)
+        command = Command()
+        command._import_comprehension_tests([original])
+        test = ComprehensionTest.objects.get(slug=notebook.slug)
+        attempt = factories.make_comprehension_attempt(user=factories.make_user(), test=test, answered_questions=1)
+        answer = attempt.answers.get()
+        remaining = tuple(choice for choice in question.choices if choice.letter != answer.selected_letter)
+        command._import_comprehension_tests([replace(original, questions=(replace(question, choices=remaining),))])
+        self.assertFalse(ComprehensionChoice.objects.get(pk=answer.selected_choice_id).is_active)
+        self.assertEqual(test.questions.get().choices.filter(is_active=True).count(), 3)
+        command._import_comprehension_tests([original])
+        self.assertTrue(attempt.answers.get().selected_choice.is_active)
+        self.assertEqual(attempt.answers.get().selected_choice_id, answer.selected_choice_id)
+
     def test_missing_shared_test_is_archived_not_deleted(self):
         test = factories.make_comprehension_test()
         user = factories.make_user("ce-archive")
@@ -2687,6 +2704,7 @@ class OralComprehensionFlowTests(TestCase):
         errors = self.client.get(detail)
         self.assertEqual(len(errors.context["questions"]), 1)
         self.assertContains(errors, 'class="co-index"', count=1)
+        self.assertContains(errors, "À revoir")
         self.client.post(retry, {"retry": "1"})
         self.client.post(done, {"completed": "1"})
         self.client.post(start, {"action": "restart"})
@@ -2755,7 +2773,50 @@ class OralComprehensionFlowTests(TestCase):
         self.assertFalse(self.test.attempts.exists())
         practice = factories.make_comprehension_attempt(test=self.test, user=self.user)
         self.assertContains(self.client.post(url, {"action": "reveal"}), "Le français, une langue vivante")
+        feedback = self.client.post(url, {"action": "reveal"}, headers={"X-Requested-With": "fetch"})
+        self.assertContains(feedback, "Le français, une langue vivante")
+        self.assertContains(feedback, "Réponse consultée · C")
+        self.assertContains(feedback, '?review=1"')
+        self.assertNotContains(feedback, "<html")
+        self.assertNotContains(feedback, "data-co-audio-reader")
         self.assertFalse(practice.answers.exists())
+
+    def test_fetch_returns_the_saved_correction_and_progress_without_redirecting(self):
+        self.test.questions.exclude(number__in=[1, 26]).update(is_active=False)
+        start = self.client.post(reverse("study:comprehension_oral_start", args=[self.test.slug]))
+        attempt = self.test.attempts.get()
+        question = self.test.questions.get(number=26)
+        ComprehensionQuestionStudy.objects.create(user=self.user, question=question)
+        url = self.question_url(attempt, 26)
+        headers = {"X-Requested-With": "fetch"}
+        wrong = question.choices.get(letter="B")
+        response = self.client.post(url, {"choice": wrong.pk}, headers=headers)
+
+        self.assertContains(response, "Votre choix : B · Bonne réponse : C")
+        self.assertEqual(response["Content-Location"], url)
+        self.assertContains(response, "Q26 — Le français, une langue vivante")
+        self.assertContains(response, 'aria-label="Question 26, terminée, à refaire"')
+        self.assertContains(response, "1 / 2")
+        self.assertContains(response, "Question suivante · Q1")
+        for extra in ("<html", "data-co-audio-reader", "data-question-study-button", 'name="choice"'):
+            self.assertNotContains(response, extra)
+        retry = self.client.post(url, {"action": "reveal"}, headers=headers)
+        self.assertContains(retry, "Votre choix : B · Bonne réponse : C")
+        self.assertEqual(attempt.answers.get().selected_choice_id, wrong.pk)
+
+        correction_url = start.url + "?correction=1"
+        last = self.client.post(start.url, {"action": "reveal"}, headers=headers)
+        self.assertEqual(last["Content-Location"], correction_url)
+        self.assertContains(last, "Voir mes résultats")
+        self.assertContains(last, "2 / 2")
+        correct = self.test.questions.get(number=1).choices.get(is_correct=True)
+        duplicate = self.client.post(start.url, {"choice": correct.pk}, headers=headers)
+        self.assertEqual(duplicate["Content-Location"], correction_url)
+        for page in (last, duplicate, self.client.get(correction_url)):
+            self.assertContains(page, "Réponse consultée · C · 0 point")
+        attempt.refresh_from_db()
+        self.assertEqual(attempt.score, 0)
+        self.assertEqual(attempt.answers.count(), 2)
 
     def test_practice_and_results_use_the_same_spoken_replies_from_the_attempt(self):
         self.test.questions.exclude(number=2).update(is_active=False)
@@ -3623,7 +3684,7 @@ class ComprehensionQuestionStudyTests(TestCase):
 
     def test_overview_query_count_does_not_grow_with_more_tests(self):
         self.client.get(reverse("study:comprehension_overview"))
-        with self.assertNumQueries(6):
+        with self.assertNumQueries(5):
             self.client.get(reverse("study:comprehension_overview"))
 
         for number in range(3, 8):
@@ -3636,7 +3697,7 @@ class ComprehensionQuestionStudyTests(TestCase):
                 question=extra.questions.get(number=1),
             )
 
-        with self.assertNumQueries(6):
+        with self.assertNumQueries(5):
             self.client.get(reverse("study:comprehension_overview"))
 
     def test_test_detail_loads_markers_in_one_query(self):
@@ -3648,7 +3709,7 @@ class ComprehensionQuestionStudyTests(TestCase):
         url = reverse("study:comprehension_test", args=[self.test.slug])
         self.client.get(url)
 
-        with self.assertNumQueries(8):
+        with self.assertNumQueries(7):
             response = self.client.get(url)
 
         self.assertEqual(
@@ -3668,7 +3729,7 @@ class ComprehensionQuestionStudyTests(TestCase):
         larger_url = reverse("study:comprehension_test", args=[larger.slug])
         self.client.get(larger_url)
 
-        with self.assertNumQueries(8):
+        with self.assertNumQueries(7):
             larger_response = self.client.get(larger_url)
 
         self.assertEqual(

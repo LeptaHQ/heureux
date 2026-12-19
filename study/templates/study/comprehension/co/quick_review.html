@@ -17,12 +17,12 @@
           <tr id="q{{ question.number }}">
             <th scope="row">
               <a href="{% url test.study_route test.slug question.number %}?review=1">
-                <span>{{ question.number }} · {{ question.listening.topic|markdown_inline }}</span>
+                <span>{{ question.number }} · {{ question.topic|markdown_inline }}</span>
                 {% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}
               </a>
             </th>
-            <td><span aria-hidden="true">Listen for</span><div lang="fr">{{ question.listening.clues|markdown_inline }}</div></td>
-            <td><span aria-hidden="true">What to do with it</span>{{ question.listening.tip|markdown_inline }}</td>
+            <td><span aria-hidden="true">Listen for</span><div lang="fr">{{ question.clues|markdown_inline }}</div></td>
+            <td><span aria-hidden="true">What to do with it</span>{{ question.tip|markdown_inline }}</td>
           </tr>
         {% empty %}
           <tr><td colspan="3" lang="fr">Aucune question disponible.</td></tr>

@@ -356,6 +356,15 @@ class QueueCountsTests(TestCase):
         self.assertFalse(deck.filter(pk=recognition.pk).exists())
         self.assertFalse(deck.filter(pk=other_card.pk).exists())
 
+        phrase.is_active = False
+        phrase.save(update_fields=["is_active"])
+        self.assertFalse(deck.exists())
+        phrase.is_active = True
+        phrase.save(update_fields=["is_active"])
+        first_test.is_active = False
+        first_test.save(update_fields=["is_active"])
+        self.assertFalse(deck.exists())
+
     def test_content_scopes_keep_responses_and_vocabulary_separate(self):
         response_card = make_spine_card()
         shared_phrase = make_phrase()

@@ -579,12 +579,20 @@ class Command(BaseCommand):
     def _import_comprehension_tests(self, tests):
         # Release oral numbers before inserting a different edition. Never
         # repoint an attempt, completion or study marker to a replacement.
-        retired = ComprehensionTest.objects.filter(mode=ComprehensionMode.ORALE).exclude(
-            slug__in=[test.slug for test in tests if test.mode == ComprehensionMode.ORALE]
+        retired_ids = list(
+            ComprehensionTest.objects.filter(mode=ComprehensionMode.ORALE)
+            .exclude(slug__in=[test.slug for test in tests if test.mode == ComprehensionMode.ORALE])
+            .order_by().values_list("pk", flat=True)
         )
-        retired.update(is_active=False, is_published=False)
-        ComprehensionChoice.objects.filter(question__test__in=retired).update(is_active=False)
-        ComprehensionQuestion.objects.filter(test__in=retired).update(is_active=False)
+        if retired_ids:
+            ComprehensionTest.objects.filter(
+                Q(is_active=True) | Q(is_published=True), pk__in=retired_ids,
+            ).update(is_active=False, is_published=False)
+            retired_questions = ComprehensionQuestion.objects.filter(test_id__in=retired_ids)
+            ComprehensionChoice.objects.filter(
+                question_id__in=retired_questions.values("pk"), is_active=True,
+            ).update(is_active=False)
+            retired_questions.filter(is_active=True).update(is_active=False)
 
         test_fields = [
             "mode",
@@ -702,9 +710,8 @@ class Command(BaseCommand):
             (choice.question_id, choice.letter): choice
             for choice in ComprehensionChoice.objects.filter(
                 question_id__in=question_ids
-            )
+            ).order_by()
         }
-        seen_choice_ids = set()
         new_choices = []
         changed_choices = []
         for _test, question_data in question_rows:
@@ -717,8 +724,8 @@ class Command(BaseCommand):
                     "is_correct": choice_data.is_correct,
                     "is_active": True,
                 }
-                choice = existing_choices.get(
-                    (question.pk, choice_data.letter)
+                choice = existing_choices.pop(
+                    (question.pk, choice_data.letter), None
                 )
                 if choice is None:
                     choice = ComprehensionChoice(
@@ -729,15 +736,10 @@ class Command(BaseCommand):
                     new_choices.append(choice)
                 elif _apply_values(choice, values):
                     changed_choices.append(choice)
-                if choice.pk is not None:
-                    seen_choice_ids.add(choice.pk)
 
         ComprehensionChoice.objects.bulk_create(
             new_choices,
             batch_size=IMPORT_BATCH_SIZE,
-        )
-        seen_choice_ids.update(
-            choice.pk for choice in new_choices if choice.pk is not None
         )
         if changed_choices:
             ComprehensionChoice.objects.bulk_update(
@@ -746,21 +748,19 @@ class Command(BaseCommand):
                 batch_size=IMPORT_BATCH_SIZE,
             )
 
-        if question_ids:
-            ComprehensionChoice.objects.filter(
-                question_id__in=question_ids
-            ).exclude(pk__in=seen_choice_ids).update(is_active=False)
+        missing_choice_ids = [choice.pk for choice in existing_choices.values() if choice.is_active]
+        if missing_choice_ids:
+            ComprehensionChoice.objects.filter(pk__in=missing_choice_ids).update(is_active=False)
 
         seen_question_ids = set(question_ids)
         seen_test_ids = {test.pk for test in tests_by_slug.values()}
         if seen_test_ids:
             ComprehensionQuestion.objects.filter(
-                test_id__in=seen_test_ids
+                test_id__in=seen_test_ids, is_active=True,
             ).exclude(pk__in=seen_question_ids).update(is_active=False)
-        ComprehensionTest.objects.exclude(pk__in=seen_test_ids).update(
-            is_active=False,
-            is_published=False,
-        )
+        ComprehensionTest.objects.filter(
+            Q(is_active=True) | Q(is_published=True), mode=ComprehensionMode.ECRITE,
+        ).exclude(pk__in=seen_test_ids).update(is_active=False, is_published=False)
 
     @staticmethod
     def _link_comprehension_vocabulary(vocabulary, *, retained=()):

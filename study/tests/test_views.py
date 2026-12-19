@@ -550,7 +550,7 @@ class SmokeTests(TestCase):
                 )
                 self.assertContains(
                     detail,
-                    "js/comprehension-vocabulary-deck.js",
+                    "js/vocabulary/comprehension-vocabulary-deck.js",
                 )
                 # Every entry stays in the page exactly once, and the table
                 # view keeps its columns and contextual links.
@@ -611,7 +611,7 @@ class SmokeTests(TestCase):
                 self.assertNotContains(directory, "data-flashcard-deck")
                 self.assertNotContains(
                     directory,
-                    "js/comprehension-vocabulary-deck.js",
+                    "js/vocabulary/comprehension-vocabulary-deck.js",
                 )
                 self.assertContains(directory, test.title)
 

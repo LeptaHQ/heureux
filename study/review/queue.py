@@ -103,9 +103,12 @@ def scoped_cards(
     include_completed_focus: bool = False,
 ):
     """Active scoped cards; completed focus is only for previous/undo history."""
+    scope = scope or {}
+    # The test filter below requires a phrase linked to an active test. Such a
+    # phrase cannot be retired, and these cards never target a response.
+    cards = Card.objects.filter(phrase__is_active=True) if scope.get("test") else Card.objects.current_content()
     qs = (
-        Card.objects.current_content()
-        .filter(user=user)
+        cards.filter(user=user)
         .select_related(
             "response__theme",
             "response__family",
@@ -116,7 +119,6 @@ def scoped_cards(
             "phrase__sources_raw",
         )
     )
-    scope = scope or {}
     kind = scope.get("kind")
     content = scope.get("content")
     qs = exclude_retired_vocabulary_in_scope(qs, scope)

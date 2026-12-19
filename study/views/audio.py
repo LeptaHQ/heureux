@@ -278,7 +278,8 @@ def co_audio_playlist(request, test_slug):
     if not settings.FRENCH_AUDIO_ENABLED:
         raise Http404
     questions = list(
-        listening.published_questions().filter(test__slug=test_slug).select_related("test").order_by("number")
+        listening.script_rows(listening.published_questions().filter(test__slug=test_slug))
+        .select_related("test").order_by("number")
     )
     if not questions or _active_listening_simulation(questions[0].test, request.user):
         raise Http404
@@ -302,10 +303,13 @@ def co_audio_playlist(request, test_slug):
     })
 
 
-def _co_question(user, question_id):
+def _co_question(user, question_id, *, playback=False):
     if not settings.FRENCH_AUDIO_ENABLED:
         raise Http404
-    question = get_object_or_404(listening.published_questions().select_related("test"), pk=question_id)
+    questions = listening.published_questions().select_related("test")
+    if playback:
+        questions = questions.only("content_key", "test__mode")
+    question = get_object_or_404(questions, pk=question_id)
     if _active_listening_simulation(question.test, user):
         raise Http404
     return question
@@ -359,7 +363,7 @@ def co_audio_prepare(request, question_id, fingerprint):
 @login_required
 @require_safe
 def co_audio(request, question_id, fingerprint):
-    question = _co_question(request.user, question_id)
+    question = _co_question(request.user, question_id, playback=True)
     # Saved takes remain bound to this published question, even after its script changes.
     audio = listening.recorded_audio(question.content_key, fingerprint)
     if not audio:

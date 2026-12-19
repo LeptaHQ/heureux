@@ -7,11 +7,12 @@ shape it replaced so the numbers cannot drift.
 
 from __future__ import annotations
 
+from dataclasses import replace
 from unittest.mock import patch
 
 from django.db import connection
 from django.db.models import Count, Q
-from django.test import TestCase
+from django.test import TestCase, override_settings
 from django.test.utils import CaptureQueriesContext
 from django.urls import reverse
 from django.utils import timezone
@@ -27,9 +28,11 @@ from study.models import (
     Card,
     CardState,
     CardType,
+    ComprehensionAttempt,
     ComprehensionAttemptStatus,
     ComprehensionMode,
     ComprehensionTest,
+    ComprehensionTestCompletion,
     ContentImportState,
     MemoryQuestionProgress,
     PersonalResponse,
@@ -55,6 +58,7 @@ from study.views.helpers import (
 from study.views.library import _distinct_count, _limited_results
 
 from . import factories
+from .test_french_audio import SETTINGS as AUDIO_SETTINGS
 
 
 
@@ -726,6 +730,8 @@ class ComprehensionVocabularyDirectoryTests(TestCase):
         self.assertEqual(len(ctx.captured_queries), before)
 
     def test_directory_and_test_pages_stay_within_budget(self):
+        oral = factories.make_comprehension_test(mode=ComprehensionMode.ORALE)
+        self.shared.source_questions.add(oral.questions.first())
         pages = {
             "directory": reverse("study:comprehension_vocabulary"),
             "test": reverse(
@@ -733,14 +739,126 @@ class ComprehensionVocabularyDirectoryTests(TestCase):
                 args=["test-1"],
             ),
             "test_detail": reverse("study:comprehension_test", args=["test-1"]),
+            "oral_directory": reverse("study:comprehension_oral_vocabulary"),
+            "oral_test": reverse("study:comprehension_oral_test_vocabulary", args=[oral.slug]),
         }
-        budgets = {"directory": 12, "test": 20, "test_detail": 12}
+        budgets = {"directory": 12, "test": 20, "test_detail": 12, "oral_directory": 6, "oral_test": 7}
         for key, url in pages.items():
             with self.subTest(page=key):
                 self.client.get(url)
                 with CaptureQueriesContext(connection) as ctx:
                     self.assertEqual(self.client.get(url).status_code, 200)
                 self.assertLessEqual(len(ctx.captured_queries), budgets[key])
+
+
+@override_settings(**{**AUDIO_SETTINGS, "FRENCH_AUDIO_GENERATION_ENABLED": True, "FRENCH_AUDIO_CHARACTER_BUDGET": 10000})
+class ListeningPageBudgetTests(QueryBudgetTestCase):
+    @classmethod
+    def setUpTestData(cls):
+        cls.user = factories.make_user("listening-budget")
+        short, full = [test for test in content_module.load_comprehension_tests() if test.mode == "orale"][:2]
+        Command()._import_comprehension_tests([
+            replace(short, questions=short.questions[:2], expected_question_count=2), full,
+        ])
+        cls.short = ComprehensionTest.objects.get(slug=short.slug)
+        cls.full = ComprehensionTest.objects.get(slug=full.slug)
+
+    def setUp(self):
+        self.client.force_login(self.user)
+
+    def test_overview_counts_questions_without_joining_learners_histories(self):
+        other = factories.make_user("other-listening-budget")
+        ComprehensionTestCompletion.objects.create(user=other, test=self.full)
+        for learner in (self.user, other):
+            factories.make_comprehension_attempt(user=learner, test=self.full, answered_questions=2)
+            factories.make_comprehension_attempt(
+                user=learner, test=self.full, status=ComprehensionAttemptStatus.COMPLETED,
+            )
+
+        response, queries = self._queries(reverse("study:comprehension_oral_overview"))
+        self.assertEqual(response.status_code, 200)
+        test = next(item for item in response.context["groups"][0]["tests"] if item == self.full)
+        self.assertEqual(test.active_question_count, 39)
+        self.assertEqual(test.active_answered_count, 2)
+        self.assertFalse(test.explicitly_completed)
+        self.assertLessEqual(len(queries), 6)
+        for query in queries:
+            self.assertNotIn('JOIN "study_comprehensionattempt"', query["sql"])
+            self.assertNotIn('JOIN "study_comprehensiontestcompletion"', query["sql"])
+            self.assertNotIn('"content_snapshot"', query["sql"])
+
+    def test_notebook_reads_stay_flat_from_two_to_39_questions(self):
+        budgets = {"detail": 9, "review": 5, "free": 8, "results": 11, "playlist": 6}
+        counts = {}
+        for test in (self.short, self.full):
+            attempt = factories.make_comprehension_attempt(
+                user=self.user, test=test, status=ComprehensionAttemptStatus.COMPLETED,
+                answered_questions=test.expected_question_count,
+            )
+            pages = {
+                "detail": reverse("study:comprehension_oral_test", args=[test.slug]),
+                "review": reverse("study:listening_quick_review", args=[test.slug]),
+                "free": reverse("study:comprehension_oral_question_study", args=[test.slug, 1]),
+                "results": reverse("study:comprehension_oral_results", args=[test.slug, attempt.pk]),
+                "playlist": reverse("study:co_audio_playlist", args=[test.slug]),
+            }
+            for name, url in pages.items():
+                with self.subTest(page=name, test=test.slug):
+                    count = self._query_count(url)
+                    self.assertLessEqual(count, budgets[name])
+                    self.assertEqual(count, counts.setdefault(name, count))
+
+    def test_answer_reads_one_snapshot_without_rebuilding_the_player(self):
+        start = self.client.post(reverse("study:comprehension_oral_start", args=[self.full.slug]))
+        question = self.client.get(start.url)
+        choice = question.context["choices"][0]
+        with CaptureQueriesContext(connection) as queries:
+            response = self.client.post(start.url, {"choice": choice["id"]}, headers={"X-Requested-With": "fetch"})
+        self.assertContains(response, 'class="co-feedback"')
+        self.assertLessEqual(len(queries), 10)
+        reads = [query["sql"] for query in queries if query["sql"].startswith("SELECT")]
+        self.assertEqual(sum('"content_snapshot"' in sql for sql in reads), 1)
+        self.assertFalse(any("narration" in sql for sql in reads))
+        if connection.vendor == "postgresql":
+            attempt = response.context["attempt"]
+            self.assertIn("content_snapshot", attempt.get_deferred_fields())
+            self.assertEqual([q["number"] for q in attempt.question_page if "choices" in q], [1])
+
+    def test_history_pages_are_bounded_and_do_not_determine_the_active_or_best_attempt(self):
+        self.client.post(reverse("study:comprehension_oral_start", args=[self.full.slug]))
+        active = self.full.attempts.get()
+        now = timezone.now()
+        history = ComprehensionAttempt.objects.bulk_create([
+            ComprehensionAttempt(
+                user=self.user, test=self.full, status=ComprehensionAttemptStatus.COMPLETED,
+                started_at=now, completed_at=now, score=38 if i == 0 else 10, total_questions=39,
+                is_simulation=simulation, counts_for_progress=not simulation,
+            )
+            for simulation in (False, True) for i in range(17)
+        ])
+        short = self.full.attempts.create(
+            user=self.user, status=ComprehensionAttemptStatus.COMPLETED, score=1, total_questions=1,
+        )
+        detail = reverse("study:comprehension_oral_test", args=[self.full.slug], query={"seances": 2})
+        setup = reverse("study:listening_simulation", query={"test": self.full.slug, "seances": 2})
+        for url, sessions in ((detail, [active, *history[:17], short]), (setup, history[17:])):
+            with self.subTest(url=url):
+                response, queries = self._queries(url)
+                self.assertEqual(response.status_code, 200)
+                self.assertEqual(response.context["saved_sessions_page"].paginator.count, len(sessions))
+                self.assertEqual(
+                    [row["id"] for row in response.context["saved_sessions"]],
+                    [attempt.pk for attempt in sessions[::-1][8:16]],
+                )
+                self.assertTrue(any("LIMIT 8 OFFSET 8" in query["sql"] for query in queries))
+                test = response.context["test"]
+                if url == detail:
+                    self.assertEqual(test.active_attempt, active)
+                    self.assertEqual(test.latest_attempt, short)
+                    self.assertEqual(test.best_attempt, history[0])
+                    if connection.vendor == "postgresql":
+                        self.assertIn("content_snapshot", test.active_attempt.get_deferred_fields())
+                self.assertLessEqual(len(test.user_attempts), 3)
 
 
 class ComprehensionTestDetailScopeTests(TestCase):

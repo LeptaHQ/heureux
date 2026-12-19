@@ -1,4 +1,4 @@
-{% extends "study/comprehension/co/base.html" %}
+{% extends feedback_template|default:"study/comprehension/co/base.html" %}
 {% load static %}
 {% block title %}{% if answer and question.listening.title %}{{ question.listening.title }}{% else %}Question {{ question.number }}{% endif %} · {{ test.title }} · Compréhension orale · Heureux{% endblock %}
 {% block listening %}
@@ -41,11 +41,11 @@
           <p class="eyebrow">{% if attempt %}{{ test.title }}{% else %}Écoute libre · Sans score{% endif %} · {{ position }} sur {{ total_questions }}{% if simulation %} · {{ question_points }} pts{% endif %}</p>
           <h1 tabindex="-1">{% if answer and question.listening.title %}{{ question.listening.title }}{% else %}Question {{ question.number }}{% endif %}</h1>
         </div>
-        {% if not simulation %}
+        {% if not simulation and not feedback_template %}
           {% include "study/comprehension/partials/comprehension_question_study_form.html" with csrf_token=csrf_token marker=study_marker next_url=request.get_full_path variant="quiz" only %}
         {% endif %}
       </header>
-      {% include "study/comprehension/co/partials/recording.html" %}
+      {% if not feedback_template %}{% include "study/comprehension/co/partials/recording.html" %}{% endif %}
       {% if simulation %}
         <form class="co-answer co-exam" method="post">
           {% csrf_token %}
@@ -102,5 +102,5 @@
 {% endblock %}
 {% block scripts %}
   {{ block.super }}
-  <script src="{% static 'study/js/comprehension/listening.js' %}?v=5"></script>
+  <script src="{% static 'study/js/comprehension/listening.js' %}?v=6"></script>
 {% endblock %}

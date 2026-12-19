@@ -103,12 +103,15 @@
     const body = new FormData(form);
     body.set(event.submitter.name, event.submitter.value);
     form.setAttribute("aria-busy", "true");
+    event.submitter.classList.add("is-pending");
     form.querySelectorAll("button").forEach(button => { button.disabled = true; });
     const error = form.querySelector("[role=alert]");
     error.hidden = true;
 
     try {
-      const response = await fetch(location.href, {method: "POST", body, cache: "no-store"});
+      const response = await fetch(location.href, {
+        method: "POST", body, cache: "no-store", headers: {"X-Requested-With": "fetch"}
+      });
       if (!response.ok) throw new Error();
       if (new URL(response.url).pathname !== location.pathname) {
         location.assign(response.url);
@@ -122,7 +125,8 @@
       const updated = page.querySelector(".co-position");
       if (!feedback || !heading || (progress && !updated)) throw new Error();
 
-      if (response.redirected) history.replaceState(history.state, "", response.url);
+      const correction = response.headers.get("Content-Location");
+      if (correction || response.redirected) history.replaceState(history.state, "", correction || response.url);
       document.querySelector("[data-co-audio-stop]:enabled")?.click();
       document.title = page.title;
       document.querySelector(".co-sheet h1").replaceWith(heading);
@@ -135,6 +139,7 @@
       error.textContent = "Impossible d’afficher la correction. Actualisez la question avant de réessayer.";
       error.hidden = false;
       form.removeAttribute("aria-busy");
+      event.submitter.classList.remove("is-pending");
       form.querySelectorAll("button").forEach(button => { button.disabled = false; });
     }
   });

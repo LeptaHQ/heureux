@@ -146,13 +146,11 @@ def listening_picker_context(request, tests):
     needle = _fold(selection["query"])
     filtered = []
     for test in tests:
-        completed = [attempt for attempt in test.completed_attempts if attempt.is_simulation]
         active = test.active_simulation
-        latest = active or (completed[0] if completed else None)
-        test.simulation_count = len(completed) + bool(active)
-        test.latest_simulation_at = latest.started_at if latest else None
+        if active:
+            test.latest_simulation_at = active.started_at
         test.simulation_progress = progress_summary(
-            total=1, started=bool(active), completed=active is None and bool(completed),
+            total=1, started=bool(active), completed=active is None and bool(test.simulation_count),
         )
         if status == "retry" and not test.marked_for_retry:
             continue
@@ -183,8 +181,11 @@ def picker_rows(context, attempts, row_for):
     ]
 
 
-def saved_session_context(request, sessions, row_for):
-    page = Paginator(sessions, 8).get_page(request.GET.get("seances"))
+def saved_session_context(request, sessions, row_for, *, total=None):
+    paginator = Paginator(sessions, 8)
+    if total is not None:
+        paginator.count = total
+    page = paginator.get_page(request.GET.get("seances"))
     page.object_list = [row_for(session) for session in page.object_list]
     return {"saved_sessions": page.object_list, "saved_sessions_page": page}
 

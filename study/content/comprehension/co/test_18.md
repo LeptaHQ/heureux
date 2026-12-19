@@ -39,7 +39,7 @@ All 39 questions have French text on screen. Q1–Q4 also have pictures. The rec
 
 **Q21–Q29.** Q21 follows Test 7 for the introduction and the name in the question. Q22 uses *juge et partie*, as in Test 17. In Q24, Test 11 helps restore *pêche d’intérieur*, and this card clarifies *geler à attendre le poisson*. In Q26, C reads *à rassembler* for the documents to gather. Q27 gives the start time but leaves out the contradictory end time printed as “10 h à 10 h.” The boat passes under *ponts* (bridges). The names *Safim* and *Ogania* are uncertain. Q28 restores *à l’ordre du jour* and *tâches*. Q29 reads *ce communiqué* in the question and *on entend* in C.
 
-**Q30–Q39.** Q31 uses *prônant* for promoting the benefits of sustainable development. Q33 follows Test 11 Q35 where the account of the convent and the demolitions breaks down. The exact quotation and the reference to Détroit are uncertain. Q35 uses one spelling, *Denis Talledec*, for the two versions of the name. Q36 follows Test 17 for *mouvement de fond* and *sur la toile*. Q37 uses Test 13’s *rare* rather than *rural*: the speaker calls the ecosystem *assez unique*. Q38’s choice mismatch is explained with the key. In Q39 the card reads *je ne saurais pas rentrer*. The practice reading *je ne serais pas rentrée* (“I wouldn’t have gone home”) fits the journalist’s imagined purchase and *cela m’aurait peut-être aidée*. It’s a reconstruction, not a verified quotation.
+**Q30–Q39.** Q31 uses *prônant* for promoting the benefits of sustainable development. Q33 follows Test 11 Q35 where the account of the convent and the demolitions breaks down. The exact quotation and the reference to Détroit are uncertain. Q35 uses one spelling, *Denis Talledec*, for the two versions of the name. Q36 follows Test 17 for *mouvement de fond* and *sur la toile*. Q37 uses Test 13’s *rare* rather than *rural*: the speaker calls the ecosystem *assez unique*. Q38’s choice mismatch is explained with the key. In Q39, Test 40 Q39 confirms *Eyrolles* and *je ne serais pas rentrée* (“I wouldn’t have gone home”) for the printed *Erol* and *je ne saurais pas rentrer*.
 
 </details>
 
@@ -97,7 +97,7 @@ All 39 questions have French text on screen. Q1–Q4 also have pictures. The rec
 <details lang="fr" markdown="1">
 <summary>Transcription française · passages reconstitués</summary>
 
-**Journaliste :** Peut-être aurais-je dû, moi aussi, faire l’acquisition de l’un de ces nombreux manuels du bonheur proposés par la librairie Erol. Cela m’aurait peut-être aidée à positiver, à voir les choses autrement, comme le prônent justement ces ouvrages. Ainsi, je ne serais pas rentrée avec la sensation un peu déprimante, je dois le dire, que pour être heureux, il faut faire des efforts.
+**Journaliste :** Peut-être aurais-je dû, moi aussi, faire l’acquisition de l’un de ces nombreux manuels du bonheur proposés par la librairie Eyrolles. Cela m’aurait peut-être aidée à positiver, à voir les choses autrement, comme le prônent justement ces ouvrages. Ainsi, je ne serais pas rentrée avec la sensation un peu déprimante, je dois le dire, que pour être heureux, il faut faire des efforts.
 
 Le bonheur n’est pas inné, nous disent les spécialistes, il s’apprend. Et donc, au rayon bonheur de la librairie, je ne l’invente pas, il y a bien une étiquette « bonheur » sur un rayon, les manuels proposent leur aide à grands coups d’exercices, de conseils, rédigés généralement à l’impératif. On lit : « Ne vous souciez pas du regard des autres. »
 
@@ -108,7 +108,7 @@ Le bonheur n’est pas inné, nous disent les spécialistes, il s’apprend. Et 
 <details lang="en" markdown="1">
 <summary>English translation · includes reconstructed wording</summary>
 
-**Journalist:** Perhaps I should have bought one of the many guides to happiness on offer at the Erol bookshop myself. It might have helped me look on the bright side, to see things differently, just as these books recommend. That way I wouldn’t have gone home with the slightly depressing feeling, I have to admit, that being happy takes effort.
+**Journalist:** Perhaps I should have bought one of the many guides to happiness on offer at the Eyrolles bookshop myself. It might have helped me look on the bright side, to see things differently, just as these books recommend. That way I wouldn’t have gone home with the slightly depressing feeling, I have to admit, that being happy takes effort.
 
 Happiness isn’t something we’re born with, the experts tell us. We learn it. So, in the happiness section of the shop, and I’m not making this up, there really is a shelf labelled “Happiness,” the guides offer to help with loads of exercises and advice, generally written as commands. Here’s one: “Don’t worry about what other people think of you.”
 

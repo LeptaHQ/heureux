@@ -550,7 +550,8 @@ Test 22 (Série 19), Test 23 (Série 18), Test 24 (Série 17), Test 25 (Série 1
 Test 26 (Série 15), Test 27 (Série 14), Test 28 (Série 13), Test 29 (Série 12),
 Test 30 (Série 11), Test 31 (Série 10), Test 32 (Série 9), Test 33 (Série 8),
 Test 34 (Série 7), Test 35 (Série 5), Test 36 (Série 4), Test 37 (Série 3),
-Test 38 (Série 2) and Test 39 (Série 1). All notebooks run from Q39 to Q1 for review.
+Test 38 (Série 2), Test 39 (Série 1) and Test 40 (Série 43).
+All notebooks run from Q39 to Q1 for review.
 Heureux presents questions, results and bookmarks from Q1 to Q39.
 Keep the original numbers, quick-review rows, numbered prompts, four
 bilingual options, answer keys and choice explanations together when adding
@@ -565,12 +566,12 @@ editorial notes and fragments after the question out of both transcripts.
 
 For spoken options (Tests 1, 3, 11, 16, 22, 23, 27, 28, 31, 36 and 38 Q1–Q9; Test 2 Q1–Q6 and Q8; Tests 4, 6, 8, 15, 17, 19, 24 and 39 Q1–Q8;
 Tests 5, 20 and 30 Q1–Q6; Tests 7, 13, 14, 21, 26, 34 and 37 Q1–Q7; Tests 9, 10, 12, 18, 25, 29, 32 and 33 Q1–Q10;
-Test 35 Q1–Q11), the gold button reads A–D in order.
+Tests 35 and 40 Q1–Q11), the gold button reads A–D in order.
 The importer checks both languages against the choices table,
 then uses that table alone for playback and correction. Only the letters
 appear on the buttons until correction. The supplied illustrations in
 `study/static/study/images/` cover Q1 in Tests 1, 7, 14, 21 and 25, Q1–Q3 in Tests 2, 6,
-8, 28 and 38, Q1, Q2 and Q5 in Test 3, Q1–Q2 in Tests 9, 12, 16, 17, 22, 23, 26, 29, 30, 34, 36, 37 and 39, Q1–Q4 in Tests 10, 18, 24, 27 and 31,
+8, 28 and 38, Q1, Q2 and Q5 in Test 3, Q1–Q2 in Tests 9, 12, 16, 17, 22, 23, 26, 29, 30, 34, 36, 37, 39 and 40, Q1–Q4 in Tests 10, 18, 24, 27 and 31,
 Q1–Q5 in Tests 15 and 33 and Q1–Q8 in Test 35. Test 15 Q3 reuses the winter scene from Test 3 Q2.
 Test 11 Q1 and Test 13 Q2 reuse the market scene from Test 6 Q2.
 Test 13 Q1 reuses the gym reception desk from Test 2 Q1.
@@ -593,10 +594,14 @@ Test 24 Q1, the airport question has no spoken prompt and longer choices C and D
 Test 38 opens with a new post office drawing. Q2 and Q3 reuse the winter
 scene from Test 3 Q2 and the restaurant from Test 12 Q2.
 Test 39 reuses Test 3 Q1’s office and adds a luggage counter in Q2.
+Test 40 Q1 shows Pierre introducing the chef, not washing dishes as in Test 7.
+Its image uses the `-serie-43` suffix because `test-40-q1.png` is the
+birthday picture from Série 40 (Test 1), also used in Tests 20 and 35.
+Q2 shows the same examination as Test 29 Q2. Both start with *Regardez l’image*.
 Test 4 Q1 and Test 5 Q1–Q4 use original Heureux practice illustrations
 because the source did not include the pictures.
 Test 2 Q2–Q3, Test 3 Q1–Q2, Test 15 Q3–Q5, Test 17 Q1–Q2, Test 18 Q1 and Q3,
-Test 19 Q1, Test 23 Q2, Test 26 Q1, Test 27 Q4, Test 31 Q1–Q4, Test 33 Q1–Q5
+Test 19 Q1, Test 23 Q2, Test 26 Q1, Test 27 Q4, Test 31 Q1–Q4, Test 33 Q1–Q5,
 Tests 34–37 Q1–Q2, Test 38 Q1–Q3 and Test 39 Q1–Q2 have no spoken prompt, so only A–D play.
 Test 22 Q1 plays the instructions followed directly by A–D. Q3 and Q10
 also keep the narrator’s instructions separate from the conversation.
@@ -689,6 +694,10 @@ where the source repeated B as C. Q31 gives a percentage of the bill,
 which none of the choices mentions; the notes explain why C is closest.
 Test 39 Q19 has 50 applicants, not 150 as in Test 30 Q20. Q38 confirms
 *projets miniers* (mining projects) in Test 28 Q38’s report on the Plan Nord.
+Test 40 Q3 follows Test 17 Q3’s adapted prompt because the request has
+no letter on the card. Q38 restores the question about *longévité* in
+Tests 7 and 27. Q39 confirms *Eyrolles* and *je ne serais pas rentrée*
+in Tests 7, 18 and 37.
 Keep personal answer annotations out of the shared notebooks.
 
 Each `test_NN.voices.json` beside a CO notebook assigns French voice roles

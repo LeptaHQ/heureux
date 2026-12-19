@@ -45,7 +45,7 @@ The Série 3 screen recording shows the expanded French text of all 39 questions
 
 **Q32–Q36.** Q32 prints *versés savoir-faire* and *l’affaire André d’art*. The discussion of ironwork suggests *vers ces savoir-faire* and *la ferronnerie d’art*. Both are reconstructions. In Q33, *la cuisiner* refers to *la courge*, as in Test 21 Q33. Q34 reads *ses pairs* (peers) for the identical-sounding *ses pères* (fathers), given *les autres* and *l’effet de groupe*. The change of speaker at *C’est ça qu’on peut dire* is inferred. Q35 keeps the spoken-style *je serais peut-être pas parti* and the printed *l’importance de pieds de vigne* in D. Tests 12 Q34, 21 Q35 and 22 Q34 instead have *l’importation de pieds de vigne*. Q36 keeps the unusual plural *gymnastiques rythmiques* in D.
 
-**Q37–Q39.** Q37 confirms *jouets* where the original Test 27 Q37 card says *jeux vidéo*. We read *dans le commerce* for *sur le commerce* and *autorisation de mise sur le marché* for *autorisation mis sur le marché*. Q38 D uses *domination de fait* (power in practice) for *domination faite*, as in Test 35 Q39. Q39 keeps *Erol* as printed. Following Test 18 Q39, we read *je ne serais pas rentrée* for *je ne saurais pas rentrer*. “I wouldn’t have gone home” fits what she imagines might have happened if she’d bought a book. The exact wording is uncertain.
+**Q37–Q39.** Q37 confirms *jouets* where the original Test 27 Q37 card says *jeux vidéo*. We read *dans le commerce* for *sur le commerce* and *autorisation de mise sur le marché* for *autorisation mis sur le marché*. Q38 D uses *domination de fait* (power in practice) for *domination faite*, as in Test 35 Q39. In Q39, Test 40 Q39 confirms *Eyrolles* and *je ne serais pas rentrée* for *Erol* and *je ne saurais pas rentrer*. “I wouldn’t have gone home” fits what she imagines might have happened if she’d bought a book.
 
 </details>
 
@@ -103,7 +103,7 @@ The Série 3 screen recording shows the expanded French text of all 39 questions
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Journaliste :** Peut-être aurais-je dû, moi aussi, faire l’acquisition de l’un de ces nombreux manuels du bonheur proposés par la librairie Erol. Cela m’aurait peut-être aidée à positiver, à voir les choses autrement, comme le prônent justement ces ouvrages. Ainsi, je ne serais pas rentrée avec la sensation un peu déprimante, je dois le dire, que pour être heureux, il faut faire des efforts.
+**Journaliste :** Peut-être aurais-je dû, moi aussi, faire l’acquisition de l’un de ces nombreux manuels du bonheur proposés par la librairie Eyrolles. Cela m’aurait peut-être aidée à positiver, à voir les choses autrement, comme le prônent justement ces ouvrages. Ainsi, je ne serais pas rentrée avec la sensation un peu déprimante, je dois le dire, que pour être heureux, il faut faire des efforts.
 
 **Journaliste :** Le bonheur n’est pas inné, nous disent les spécialistes, il s’apprend. Et donc, au rayon bonheur de la librairie — je ne l’invente pas, il y a bien une étiquette « bonheur » sur un rayon — les manuels proposent leur aide à grands coups d’exercices, de conseils, rédigés généralement à l’impératif. On lit : « Ne vous souciez pas du regard des autres. »
 
@@ -114,7 +114,7 @@ The Série 3 screen recording shows the expanded French text of all 39 questions
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Journalist:** Perhaps I should have bought one of the many guides to happiness on offer at the Erol bookshop myself. It might have helped me look on the bright side, to see things differently, just as these books recommend. That way I wouldn’t have gone home with the slightly depressing feeling, I have to admit, that being happy takes effort.
+**Journalist:** Perhaps I should have bought one of the many guides to happiness on offer at the Eyrolles bookshop myself. It might have helped me look on the bright side, to see things differently, just as these books recommend. That way I wouldn’t have gone home with the slightly depressing feeling, I have to admit, that being happy takes effort.
 
 **Journalist:** Happiness isn’t something we’re born with, the experts tell us. We learn it. So, in the happiness section of the shop — and I’m not making this up, there really is a shelf labelled “Happiness” — the guides offer to help with loads of exercises and advice, generally written as commands. Here’s one: “Don’t worry about what other people think of you.”
 

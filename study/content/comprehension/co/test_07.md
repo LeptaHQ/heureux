@@ -37,7 +37,9 @@ In Q8, the screenshot says *perdue* and *L’idée est au bout de la rue*. The q
 
 The film discussion belongs at Q16, between Marc’s call and the DVD player. Q17 omits an unclear phrase before *bonjour* and leaves the customer’s unfinished phrase open. Q21 uses the surname from the question. Q22 keeps this test’s own choices, including the unexpected reference to film studios. In Q26, Test 9 Q25 and Test 17 Q26 clarify *résidais-tu*, *Montcalm* and *ça se fait en quelques jours*. Q29 retains *au bord* as printed.
 
-In Q31, the wording about cleaning up space, the forecast and *je simule* is reconstructed from context. Q34 uses *ce que j’appelle du sens* from the same interview in Test 3. Q37’s repeated phrase is best read as *l’appât du gain*. Q38 keeps the clear opening and the explanation about local boards. The middle is partly reconstructed, the unclear name and a fragment about the founders are omitted, and the final question is based on the interviewer’s opening words.
+In Q31, the wording about cleaning up space, the forecast and *je simule* is reconstructed from context. Q34 uses *ce que j’appelle du sens* from the same interview in Test 3. Test 40 Q37 confirms the repeated phrase *l’appât du gain*.
+
+Test 40 Q38 helps restore the guest’s title, the passage about the founders and the question about *la longévité*. This screenshot says 138 countries, not 136 as in Test 40. In Q39, Test 40 confirms the bookshop’s name, *Eyrolles*, and *je ne serais pas rentrée* (“I wouldn’t have gone home”) for the printed *je ne saurais pas rentrer*.
 
 </details>
 
@@ -49,7 +51,7 @@ In Q31, the wording about cleaning up space, the forecast and *je simule* is rec
 | Question | Listen for | What to do with it |
 | --- | --- | --- |
 | 39 · A bookshop visit | *peut-être*, *sensation un peu déprimante*, *faire des efforts*, *il s’apprend* | What did she actually take away from the shop, even without buying a book? |
-| 38 · The Alliance française network | *dans chaque pays*, *à caractère local*, *en contact*, *autonomie* | Who makes decisions in each country? Who do they stay in touch with? |
+| 38 · The Alliance française network | *une telle vitalité*, *à caractère local*, *en contact*, *autonomie*, *longévité* | Who makes decisions in each country? Who do they stay in touch with? |
 | 37 · Taking a job in London | *une fortune*, *pourquoi ?*, *je me suis endetté*, *pas du tout ma voie* | What did he need the salary for when he accepted? What did he realize later? |
 | 36 · Games for older adults | *complètement inactive*, *encore jouer*, *maintenir*, *vivacité d’esprit* | Even if someone barely moves, what can still get a workout? |
 | 35 · Cities and crime | *répète-t-on*, *mais*, *néanmoins*, *se garder de* | Whose idea is illustrated by the rats? Whose view does the example of Japan support? |
@@ -95,7 +97,7 @@ In Q31, the wording about cleaning up space, the forecast and *je simule* is rec
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Journaliste :** Peut-être aurais-je dû, moi aussi, faire l’acquisition de l’un de ces nombreux manuels du bonheur proposés par la librairie Erol. Cela m’aurait peut-être aidée à positiver, à voir les choses autrement, comme le prônent justement ces ouvrages. Ainsi, je ne saurais pas rentrer avec la sensation un peu déprimante, je dois le dire, que pour être heureux, il faut faire des efforts.
+**Journaliste :** Peut-être aurais-je dû, moi aussi, faire l’acquisition de l’un de ces nombreux manuels du bonheur proposés par la librairie Eyrolles. Cela m’aurait peut-être aidée à positiver, à voir les choses autrement, comme le prônent justement ces ouvrages. Ainsi, je ne serais pas rentrée avec la sensation un peu déprimante, je dois le dire, que pour être heureux, il faut faire des efforts.
 
 Le bonheur n’est pas inné, nous disent les spécialistes, il s’apprend. Et donc, au rayon bonheur de la librairie, je ne l’invente pas, il y a bien une étiquette « bonheur » sur un rayon, les manuels proposent leur aide à grands coups d’exercices, de conseils, rédigés généralement à l’impératif. On lit : « Ne vous souciez pas du regard des autres. »
 
@@ -106,7 +108,7 @@ Le bonheur n’est pas inné, nous disent les spécialistes, il s’apprend. Et 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Journalist:** Perhaps I should have bought one of the many guides to happiness on offer at the Erol bookshop myself. It might have helped me look on the bright side, to see things differently, just as these books recommend. That way I couldn’t go home with the slightly depressing feeling, I have to admit, that being happy takes effort.
+**Journalist:** Perhaps I should have bought one of the many guides to happiness on offer at the Eyrolles bookshop myself. It might have helped me look on the bright side, to see things differently, just as these books recommend. That way I wouldn’t have gone home with the slightly depressing feeling, I have to admit, that being happy takes effort.
 
 Happiness isn’t something we’re born with, the experts tell us. We learn it. So, in the happiness section of the shop, and I’m not making this up, there really is a shelf labelled “Happiness,” the guides offer to help with loads of exercises and advice, generally written as commands. Here’s one: “Don’t worry about what other people think of you.”
 
@@ -159,24 +161,24 @@ Happiness isn’t something we’re born with, the experts tell us. We learn it.
 ## Test 7 · Q38 — Le réseau des Alliances françaises
 
 <details lang="fr" markdown="1">
-<summary>Lecture française abrégée · réponse adaptée et question reformulée d’après l’introduction</summary>
+<summary>Transcription française · passages reconstitués</summary>
 
-**Journaliste :** Bonjour. Le réseau Alliance française, présent dans cent trente-huit pays du monde, existe depuis plus de cent trente ans. Comment expliquez-vous une telle vitalité ?
+**Journaliste :** Bonjour, Monsieur le Secrétaire général. Le réseau Alliance française, présent dans cent trente-huit pays du monde, existe depuis plus de cent trente ans. Comment expliquez-vous une telle vitalité ?
 
-**Invité :** Tout d’abord, cela tient à son mode de fonctionnement original. Le but n’est pas de faire des bénéfices. Le personnel des Alliances est principalement composé d’étrangers. Il y a aussi des expatriés. Le réseau bénéficie de l’appui et du soutien du ministère des Affaires étrangères. Et néanmoins, il n’existe aucune Alliance française strictement française. Dans chaque pays, il y a un conseil d’administration à caractère local, parfaitement responsable, en contact avec la Fondation, mais dans une grande autonomie, pour autant que les principes mêmes de l’Alliance française dans le monde soient respectés.
+**Invité :** Tout d’abord, cela tient à son mode de fonctionnement original. Hormis faire vivre ceux qui y travaillent, elle n’a pas pour but de faire des bénéfices. D’autre part, son principe, né du pari audacieux de ses fondateurs, est assez singulier. Le personnel des Alliances est principalement composé d’étrangers. Des détachés, des expatriés nous rejoignent, certes, grâce à l’appui et au soutien du ministère des Affaires étrangères. Et néanmoins, il n’existe aucune Alliance française strictement française. Dans chaque pays, il y a un conseil d’administration à caractère local, parfaitement responsable, en contact avec la Fondation, mais dans une grande autonomie. Et ce, pour autant que les principes mêmes de l’Alliance française dans le monde soient respectés.
 
-**Question 38.** D’après la personne interrogée, sur quoi repose la vitalité des Alliances françaises ?
+**Question 38.** D’après la personne interrogée, sur quoi repose la longévité des Alliances françaises ?
 
 </details>
 
 <details lang="en" markdown="1">
-<summary>English translation of the abridged reading</summary>
+<summary>English translation · includes reconstructed wording</summary>
 
-**Interviewer:** Hello. The Alliance française network operates in 138 countries around the world and has been around for over 130 years. How do you explain why it’s still going so strong?
+**Interviewer:** Hello, Mr Secretary General. The Alliance française network operates in 138 countries around the world and has been around for over 130 years. How do you explain why it’s still going so strong?
 
-**Guest:** First of all, it comes down to the distinctive way it operates. The aim isn’t to make a profit. Most of the people who work for the Alliances are foreign nationals. There are also expatriates on staff. The network has the backing and support of the Ministry of Foreign Affairs. And yet no Alliance française is exclusively French. In each country, there’s a local board of directors that takes full responsibility. It stays in touch with the Foundation but has a great deal of independence, provided it respects the principles the Alliance française upholds worldwide.
+**Guest:** First of all, it comes down to the distinctive way it operates. It has to provide a living for the people who work there, but its aim isn’t to make a profit. Then there’s the rather unusual idea behind it, a bold gamble by its founders. Most of the people who work for the Alliances are foreign nationals. Of course, staff on secondment and expatriates join us thanks to the support of the Ministry of Foreign Affairs. And yet no Alliance française is exclusively French. In each country, there’s a local board of directors that takes full responsibility. It stays in touch with the Foundation but has a great deal of independence, provided it respects the principles the Alliance française upholds worldwide.
 
-**Question 38.** According to the guest, what accounts for the continued vitality of the Alliances françaises?
+**Question 38.** According to the guest, why have the Alliances françaises lasted so long?
 
 </details>
 
@@ -207,6 +209,7 @@ Happiness isn’t something we’re born with, the experts tell us. We learn it.
 | Français | English in context |
 | --- | --- |
 | une telle vitalité | such vitality, staying power |
+| la longévité | how long something lasts |
 | Cela tient à… | That’s down to… |
 | reposer sur | to rest on, depend on |
 | un mode de fonctionnement | a way of operating |
@@ -219,7 +222,7 @@ Happiness isn’t something we’re born with, the experts tell us. We learn it.
 
 ### Listening strategies
 
-**Use the first question to recover the last one.** *Comment expliquez-vous une telle vitalité ?* is already asking why a network that’s over 130 years old is still going strong. When you hear *cela tient à*, you know the explanation is starting. The final question here is reconstructed from that clear opening.
+**Listen for the question twice.** The interviewer asks why the network is still going strong (*vitalité*) after 130 years. The final question asks why it’s lasted so long (*longévité*). Both lead back to the guest’s first words, *cela tient à* — “it’s down to…”
 
 **Listen for two pieces of the answer.** *À caractère local* gives you **who**. *En contact avec la Fondation* tells you **how they work together**. Imagine a local team choosing its own programme and keeping the Foundation informed. Now *collaboration* and *autonomie* make sense together.
 

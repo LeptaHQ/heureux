@@ -37,7 +37,7 @@ The Série 14 recording shows the questions but has no sound. Practice voices re
 
 **Q32–Q36.** The ending of Q32 here mentions not having access to money and loses the reason for the change. Test 1 Q32 supplies the parallel passage about pooled incomes and women earning money. This card in turn clarifies *ont accès à l’argent*. Q33 follows the matching report in Test 20 Q32 where the last line breaks up. Q34’s minister is read as *Michèle Delaunay*. The change of voice before the home care estimate is inferred; the projection for 2020 belongs to the report. In Q35 *dépasser* is partly obscured. The closing call for evidence is clear. Q36 keeps the unusual greeting *j’espère bien que vous êtes bien chez vous*.
 
-**Q37–Q39.** Q37 prints *nouvel est passé* and *jeux vidéo*. Test 37 Q37 opens with *Noël est passé* and discusses *jouets*, matching all four choices here. We use that reading to reconstruct the host’s concern about toy safety. In Q38, Test 7 Q38 confirms *vitalité* rather than *vulgarité* and helps recover the condition on local autonomy. This version starts with the reply. In Q39 the middle breaks up around *notre humeur et notre cerveau* and *les repères fondamentaux de la vie*. The reading uses Test 29 Q39 for the contrast between activity and distraction and the crucial negative *à aucun moment notre cerveau n’entre*. This card’s *monde naturel* and *selon l’interprète* differ from *ordre naturel* and *selon l’intervenant* in Test 29.
+**Q37–Q39.** Q37 prints *nouvel est passé* and *jeux vidéo*. Test 37 Q37 opens with *Noël est passé* and discusses *jouets*, matching all four choices here. We use that reading to reconstruct the host’s concern about toy safety. In Q38, Test 40 Q38 gives *longévité* for the printed *vulgarité*. Test 7 Q38 helps recover the condition on local autonomy. This version starts with the reply. In Q39 the middle breaks up around *notre humeur et notre cerveau* and *les repères fondamentaux de la vie*. The reading uses Test 29 Q39 for the contrast between activity and distraction and the crucial negative *à aucun moment notre cerveau n’entre*. This card’s *monde naturel* and *selon l’interprète* differ from *ordre naturel* and *selon l’intervenant* in Test 29.
 
 </details>
 
@@ -160,7 +160,7 @@ The Série 14 recording shows the questions but has no sound. Practice voices re
 
 **Invité :** Tout d’abord, cela tient à son mode de fonctionnement original. En effet, l’Alliance française n’a pas pour objectif de générer des bénéfices. D’autre part, son principe, né de la volonté de ses fondateurs, est assez singulier. Le personnel des Alliances françaises est principalement composé d’étrangers, de détachés, d’expatriés et de personnes soutenues par le ministère des Affaires étrangères. Cependant, aucune Alliance française n’est strictement française. Dans chaque pays, il y a un conseil d’administration à caractère local, parfaitement responsable, en contact avec la Fondation, mais dans une grande autonomie, pour autant que les principes mêmes de l’Alliance française dans le monde soient respectés.
 
-**Question 38.** D’après la personne interrogée, sur quoi repose la vitalité des Alliances françaises ?
+**Question 38.** D’après la personne interrogée, sur quoi repose la longévité des Alliances françaises ?
 
 </details>
 
@@ -169,7 +169,7 @@ The Série 14 recording shows the questions but has no sound. Practice voices re
 
 **Guest:** First of all, it’s down to its distinctive way of working. The Alliance française doesn’t aim to make a profit. Another unusual feature is the principle its founders wanted it to follow. The staff of the Alliances françaises are made up mainly of foreign nationals, people on secondment, expatriates and people supported by the Ministry of Foreign Affairs. Yet no Alliance française is exclusively French. Each country has a local board that takes full responsibility and stays in touch with the Foundation, but has considerable independence as long as the worldwide principles of the Alliance française are respected.
 
-**Question 38.** According to the guest, what accounts for the vitality of the Alliances françaises?
+**Question 38.** According to the guest, why have the Alliances françaises lasted so long?
 
 </details>
 
@@ -185,7 +185,7 @@ The Série 14 recording shows the questions but has no sound. Practice voices re
 
 **Answer: A**
 
-**A.** In every country a local board takes responsibility and stays *en contact avec la Fondation*. It has the freedom to act locally while following shared principles. **The network thrives because it works with people in each country and gives them a real say.**
+**A.** In every country a local board takes responsibility and stays *en contact avec la Fondation*. It can make decisions locally while following shared principles. **The guest credits that partnership with local teams for the network’s staying power.**
 
 **B.** Expatriates appear in a list of people who work there. The speaker never describes how they’re trained.
 
@@ -209,6 +209,7 @@ The Série 14 recording shows the questions but has no sound. Practice voices re
 | l’autonomie | independence |
 | pour autant que | provided that |
 | reposer sur | to be based on |
+| la longévité | how long something lasts |
 
 ### Listening strategies
 

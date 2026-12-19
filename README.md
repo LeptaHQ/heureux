@@ -608,11 +608,12 @@ of that test.
 The listening library uses the shared five-test batches. **Quick review** shows
 the notebook’s English topics, French cues and listening tips. Each row opens
 the question without scoring or changing the current practice attempt.
-Changing **Terminé** or **À refaire** on a test sets that marker on all its
-questions. Individual questions can then be adjusted independently. Neither
-marker affects scores or **À étudier**. **Remettre à commencer** ends the
-current practice attempt and clears practice progress and completion, keeping
-past results and both kinds of bookmarks.
+**À refaire** adds a question to the same list from the test, practice or
+correction page. Marking a test includes all its questions; you can then remove
+individual questions. Removing the test keeps questions you bookmarked yourself.
+**Terminé** also applies to the whole test unless adjusted for a question.
+Neither action affects scores. **Remettre à commencer** ends the current practice
+attempt and clears practice progress and completion, keeping results and bookmarks.
 
 Listening practice and review default to **1.25×**. Learners can adjust the
 speed from the player’s speed menu. After an answer is revealed, Play opens
@@ -623,7 +624,11 @@ ElevenLabs dialogue request. Older recordings without timestamps use estimated
 timing; they are not regenerated. Device voices without word boundaries
 always highlight the current sentence.
 
-**Simulation** starts from the test or **Simulation → Compréhension orale**.
+**Pratique** starts or resumes an untimed attempt with replay and immediate
+correction. **Simulation** starts from the test list, the test itself or
+**Simulation → Compréhension orale**. The [TCF Canada listening limit](https://www.france-education-international.fr/test/tcf-canada?langue=fr)
+is 35 minutes for 39 questions. The clock continues across tabs and reloads.
+At zero the simulation ends and only submitted answers count.
 Each question allows one full playback at normal speed, even after a refresh.
 The server delivers the saved MP3 or device speech only after claiming that
 play. Simulation never prepares audio or exposes a reusable recording link.

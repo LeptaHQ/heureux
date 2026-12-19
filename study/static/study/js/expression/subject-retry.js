@@ -113,7 +113,9 @@
         throw new Error();
       }
       saved = true;
-      for (const item of children) mark(item, false, checked);
+      if (data.marked_ids) {
+        document.dispatchEvent(new CustomEvent("heureux:question-bookmarks", {detail: data}));
+      }
     } catch {
       for (const item of matching) mark(item, done, !checked);
       message(failure);

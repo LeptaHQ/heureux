@@ -1,8 +1,8 @@
 {% load static %}/* Heureux service worker — offline app shell. */
-var CACHE = "heureux-v355";
+var CACHE = "heureux-v356";
 var SHELL = [
   "{% url 'offline' %}",
-  "{% static 'study/css/app.css' %}?v=357",
+  "{% static 'study/css/app.css' %}?v=358",
   "{% static 'study/js/theme-init.js' %}?v=12",
   "{% static 'study/js/audio/speech.js' %}?v=7",
   "{% static 'study/js/audio/audio-pin.js' %}?v=14",
@@ -21,9 +21,9 @@ var SHELL = [
   "{% static 'study/js/expression/eo/tache_3/eo3-response-languages.js' %}?v=1",
   "{% static 'study/js/expression/subject-directory.js' %}?v=4",
   "{% static 'study/js/expression/subject-progress.js' %}?v=9",
-  "{% static 'study/js/expression/subject-retry.js' %}?v=3",
+  "{% static 'study/js/expression/subject-retry.js' %}?v=4",
   "{% static 'study/js/expression/ee/writing-word-count.js' %}?v=2",
-  "{% static 'study/js/comprehension/comprehension-progress.js' %}?v=6",
+  "{% static 'study/js/comprehension/comprehension-progress.js' %}?v=7",
   "{% static 'study/js/expression/memory-progress.js' %}?v=6",
   "{% static 'study/js/expression/ee/formulations/formulation-progress.js' %}?v=2",
   "{% static 'study/js/learning/learning.js' %}?v=13",

@@ -9,6 +9,8 @@
           <strong>Simulation</strong>
           <progress value="{{ answered_count }}" max="{{ total_questions }}" aria-label="Réponses enregistrées"></progress>
           <span>{{ answered_count }} / {{ total_questions }}</span>
+          <strong role="timer" aria-label="Temps restant" data-remaining="{{ remaining_seconds }}"
+                  data-results="{% url test.results_route test.slug attempt.pk %}">{{ remaining_time }}</strong>
         </div>
       </div>
     {% elif attempt %}
@@ -25,7 +27,7 @@
                class="{% if item.is_answered %}is-answered{% endif %}{% if item.is_to_study %} is-to-study{% endif %}"
                data-question-study-map="{{ item.question_id }}"
                data-question-study-base-label="Question {{ item.number }}{% if item.is_answered %}, terminée{% endif %}"
-               aria-label="Question {{ item.number }}{% if item.is_answered %}, terminée{% endif %}{% if item.is_to_study %}, à étudier{% endif %}"{% if item.is_current %} aria-current="step"{% endif %}>{{ item.number }}</a>
+               aria-label="Question {{ item.number }}{% if item.is_answered %}, terminée{% endif %}{% if item.is_to_study %}, à refaire{% endif %}"{% if item.is_current %} aria-current="step"{% endif %}>{{ item.number }}</a>
           {% endfor %}
         </div>
       </nav>
@@ -91,5 +93,5 @@
 {% endblock %}
 {% block scripts %}
   {{ block.super }}
-  {% if not simulation %}<script src="{% static 'study/js/comprehension/listening.js' %}?v=2"></script>{% endif %}
+  <script src="{% static 'study/js/comprehension/listening.js' %}?v=3"></script>
 {% endblock %}

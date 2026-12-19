@@ -3797,11 +3797,10 @@ html[data-collection-view-mode="table"]
   justify-self: stretch;
 }
 .collection-table--tests {
-  --collection-table-columns:
-    6.5rem minmax(0, 1fr) var(--test-actions-width, 6rem) 9rem;
+  --collection-table-columns: 6.5rem minmax(0, 1fr) 6rem 9rem;
 }
-.collection-table--tests:has([data-comprehension-reset-form]) {
-  --test-actions-width: 11.5rem;
+.collection-table--listening {
+  --collection-table-columns: 6.5rem 12.5rem minmax(0, 1fr) 7.5rem 8.5rem;
 }
 .collection-table--phrases {
   --collection-table-columns: minmax(10rem, 0.85fr) minmax(9rem, 0.7fr) minmax(0, 1.5fr);
@@ -4252,7 +4251,11 @@ html[data-collection-view-mode="table"]
 html[data-collection-view-mode="table"]
   .qlist.collection-table--tests
   > .collection-table-header--tests
-  > span:nth-child(3) {
+  > span:nth-last-child(2),
+html[data-collection-view-mode="table"]
+  .qlist.collection-table--listening
+  > .collection-table-header--tests
+  > span:nth-child(2) {
   justify-content: center;
 }
 .table-cell-empty {
@@ -9944,6 +9947,7 @@ html[data-collection-view-mode="table"]
   padding: 0.6rem 1rem;
 }
 .ce-group-test-row__number,
+.ce-group-test-row__modes,
 .ce-group-test-row__progress-cell,
 .ce-group-test-row__actions,
 .ce-group-test-row__status-cell {
@@ -9959,23 +9963,68 @@ html[data-collection-view-mode="table"]
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
+.ce-group-test-row__modes,
 .ce-group-test-row__actions {
   justify-content: center;
   gap: 0.25rem;
 }
-.ce-group-test-row .icon-button {
-  flex: none;
-  width: 2rem;
-  height: 2rem;
+.ce-group-test-row__modes form {
+  display: flex;
+  margin: 0;
+  gap: 0.35rem;
 }
-.ce-group-test-row .icon-button .ui-icon,
-.ce-group-test-row .subject-status-reset .ui-icon {
-  width: 0.9rem;
-  height: 0.9rem;
+html:not([data-theme|="reader"]) .btn.co-practice-button {
+  --icon-color: currentColor;
+  background: #ffdc65;
+  border-color: #e9bf39;
+  color: #402c00;
+}
+.btn.co-simulation-button {
+  --icon-color: currentColor;
+  background: var(--again);
+  border-color: var(--again);
+  color: var(--primary-ink);
+}
+.btn:is(.co-practice-button, .co-simulation-button):hover {
+  filter: brightness(0.93);
+}
+.ce-group-test-row__modes .btn {
+  min-height: 1.75rem;
+  padding: 0.15rem 0.55rem;
+  font-size: 0.8rem;
+  pointer-events: auto;
+  white-space: nowrap;
+}
+.collection-table--listening .ce-group-test-row {
+  --co-action-size: 1.625rem;
+}
+.collection-table--listening .ce-group-test-row :is(.icon-button, .subject-status-reset, .comprehension-completion-check) {
+  flex: none;
+  width: var(--co-action-size);
+  height: var(--co-action-size);
+  min-width: 0;
+  margin: 0;
+}
+.collection-table--listening .ce-group-test-row :is(.icon-button, button) .ui-icon {
+  width: 1rem;
+  height: 1rem;
 }
 .ce-group-test-row__actions button::before {
+  box-sizing: border-box;
   width: 100%;
   height: 100%;
+}
+@media (pointer: coarse) {
+  .collection-table--listening .ce-group-test-row { --co-action-size: 1.8rem; }
+  .ce-group-test-row__modes { min-height: 44px; }
+  .ce-group-test-row__modes .btn { position: relative; }
+  .ce-group-test-row__modes .btn::after {
+    content: "";
+    position: absolute;
+    inset: 50% 0 auto;
+    height: 44px;
+    transform: translateY(-50%);
+  }
 }
 .ce-group-test-row__progress-copy {
   color: var(--text-soft);
@@ -10104,6 +10153,22 @@ html:not([data-collection-view-mode="table"])
   .ce-group-test-row__progress-copy:has(+ progress) {
     flex: none;
   }
+  .collection-table--listening .ce-group-test-row {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+  }
+  .collection-table--listening .ce-group-test-row__modes {
+    grid-area: 2 / 1 / 3 / 3;
+    justify-content: flex-start;
+  }
+  .collection-table--listening .ce-group-test-row__progress-cell { grid-area: 1 / 2; }
+  .collection-table--listening .ce-group-test-row__actions { grid-area: 2 / 3; }
+  .collection-table--listening .ce-group-test-row__status-cell { grid-area: 1 / 3; }
+  .ce-group-test-row--pending .ce-group-test-row__modes { display: none; }
+}
+@media (max-width: 379px) {
+  .ce-group-test-row__modes .btn { padding-inline: 0.35rem; font-size: 0.76rem; }
+  .collection-table--listening .ce-group-test-row__actions { gap: 0.1rem; }
+  .collection-table--listening .ce-group-test-row__arrow { display: none; }
 }
 .ce-study-index__hero {
   display: grid;

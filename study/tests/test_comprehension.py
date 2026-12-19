@@ -4,6 +4,7 @@ import json
 import re
 import tempfile
 from dataclasses import replace
+from datetime import timedelta
 from pathlib import Path
 from unittest.mock import patch
 
@@ -280,6 +281,29 @@ class ComprehensionContentTests(SimpleTestCase):
 
 
 class ListeningMigrationTests(TransactionTestCase):
+    def test_merged_bookmarks_keep_individual_selections_opt_outs_and_completion(self):
+        executor = MigrationExecutor(connection)
+        latest = executor.loader.graph.leaf_nodes()
+        self.addCleanup(lambda: MigrationExecutor(connection).migrate(latest))
+        before = executor.migrate([("study", "0094_recording_lease")])
+        overrides = before.apps.get_model("study", "ComprehensionQuestionOverride").objects
+        user = factories.make_user()
+        test = factories.make_comprehension_test(mode=ComprehensionMode.ORALE, question_count=3)
+        first, second, third = test.questions.order_by("number")
+        test.retry_markers.create(user=user)
+        ComprehensionQuestionStudy.objects.create(user=user, question=second)
+        for question in (first, second, third):
+            overrides.create(user_id=user.pk, question_id=question.pk, kind="retry", marked=question == first)
+        overrides.create(user_id=user.pk, question_id=second.pk, kind="completed", marked=True)
+
+        after = MigrationExecutor(connection).migrate(latest)
+        exceptions = after.apps.get_model("study", "ComprehensionQuestionOverride").objects
+        self.assertCountEqual(exceptions.values_list("question_id", "kind"), [(second.pk, "completed"), (third.pk, "retry")])
+        self.client.force_login(user)
+        detail = self.client.get(reverse("study:comprehension_oral_test", args=[test.slug]))
+        self.assertEqual([row["is_to_study"] for row in detail.context["questions"]], [True, True, False])
+        self.assertTrue(detail.context["questions"][1]["question"].explicitly_completed)
+
     def test_cleanup_keeps_only_current_oral_tests_and_preserves_written_progress(self):
         executor = MigrationExecutor(connection)
         latest = executor.loader.graph.leaf_nodes()
@@ -894,7 +918,10 @@ class ComprehensionFlowTests(TestCase):
         self.assertContains(overview, "data-comprehension-reset-form", count=2)
         self.assertContains(overview, "data-comprehension-completion-form", count=2)
         self.assertContains(overview, "1/3")
-        self.assertContains(overview, reverse("study:comprehension_oral_question", args=[oral.slug, oral.attempts.get().pk, 2]))
+        for page in (overview, group):
+            self.assertContains(page, reverse("study:comprehension_oral_start", args=[oral.slug]))
+            self.assertContains(page, "Continuer à la question 2")
+            self.assertContains(page, 'name="action" value="simulation"')
         self.assertContains(
             overview,
             reverse("study:comprehension_oral_test", args=[oral.slug]),
@@ -1725,6 +1752,45 @@ class OralComprehensionFlowTests(TestCase):
         self.assertEqual(self.client.post(first, {"action": "play"}).status_code, 404)
         self.assertEqual(self.client.get(results).status_code, 404)
 
+    def test_simulation_deadline_survives_resume_and_rejects_late_audio_and_answers(self):
+        start = reverse("study:comprehension_oral_start", args=[self.test.slug])
+        practice = factories.make_comprehension_attempt(test=self.test, user=self.user, answered_questions=2)
+        first = self.client.post(start, {"action": "simulation"}, follow=True)
+        exam = first.context["attempt"]
+        results = reverse("study:comprehension_oral_results", args=[self.test.slug, exam.pk])
+        choice = self.test.questions.get(number=1).choices.get(is_correct=True)
+        second = self.client.post(self.question_url(exam, 1), {"choice": choice.pk}).url
+        deadline = exam.started_at + timedelta(minutes=35)
+        with patch("study.views.comprehension.timezone.now", return_value=deadline - timedelta(seconds=7)):
+            resumed = self.client.post(start, {"action": "simulation"}, follow=True)
+            self.assertContains(resumed, 'data-remaining="7"')
+            self.assertContains(resumed, "00:07")
+        with patch("study.views.comprehension.timezone.now", return_value=deadline):
+            late = self.test.questions.get(number=2).choices.get(is_correct=True)
+            self.assertRedirects(self.client.post(second, {"choice": late.pk}), results, fetch_redirect_response=False)
+            self.assertRedirects(self.client.post(second, {"action": "play"}), results, fetch_redirect_response=False)
+            self.assertRedirects(self.client.post(start), self.question_url(practice, 3))
+        exam.refresh_from_db()
+        self.assertEqual(exam.completed_at, deadline)
+        self.assertFalse(exam.audio_played)
+        self.assertEqual(exam.score, 1)
+        self.assertEqual(exam.answers.count(), 1)
+        self.assertContains(self.client.get(results), "38 sans réponse")
+
+    def test_expired_simulation_no_longer_blocks_the_test_list_or_review(self):
+        start = reverse("study:comprehension_oral_start", args=[self.test.slug])
+        self.client.post(start, {"action": "simulation"})
+        exam = self.test.attempts.get()
+        with patch("study.views.comprehension.timezone.now", return_value=exam.started_at + timedelta(hours=1)):
+            overview = self.client.get(reverse("study:comprehension_oral_overview"))
+            self.assertContains(overview, "Pratique : Test 1")
+            self.assertContains(overview, reverse("study:listening_quick_review", args=[self.test.slug]))
+            picker = self.client.get(reverse("study:listening_simulation"), {"etat": "done"})
+            self.assertEqual(list(picker.context["page"]), [self.test])
+        exam.refresh_from_db()
+        self.assertEqual(exam.score, 0)
+        self.assertEqual(exam.completed_at, exam.started_at + timedelta(minutes=35))
+
     def test_simulation_finishes_with_last_choice_and_does_not_enable_written_exams(self):
         written = factories.make_comprehension_test()
         self.assertEqual(self.client.post(
@@ -1747,12 +1813,14 @@ class OralComprehensionFlowTests(TestCase):
         self.assertContains(report, "Le français, une langue vivante")
         self.assertFalse(self.test.explicit_completions.exists())
 
-    def test_bulk_markers_cover_questions_outside_error_practice_and_preserve_study(self):
+    def test_bulk_markers_include_questions_outside_error_practice_and_keep_individual_bookmarks(self):
         start = reverse("study:comprehension_oral_start", args=[self.test.slug])
         detail = reverse("study:comprehension_oral_test", args=[self.test.slug])
         retry = reverse("study:comprehension_oral_retry", args=[self.test.slug])
         done = reverse("study:comprehension_oral_test_completion", args=[self.test.slug])
         individual = reverse("study:comprehension_oral_question_marker", args=[self.test.slug, 39])
+        bookmark = reverse("study:comprehension_oral_question_study_toggle", args=[self.test.slug, 38])
+        listing = reverse("study:comprehension_oral_study_list")
         other = factories.make_user("co-other")
         source = factories.make_comprehension_attempt(
             user=self.user, test=self.test, status=ComprehensionAttemptStatus.COMPLETED, answered_questions=39,
@@ -1761,36 +1829,44 @@ class OralComprehensionFlowTests(TestCase):
         question = self.test.questions.get(number=39)
         ComprehensionQuestionStudy.objects.create(user=self.user, question=question)
         self.assertEqual(self.client.post(individual, {"retry": "1", "completed": "1"}).status_code, 400)
+        self.assertEqual(self.client.post(individual, {"retry": "1"}).status_code, 400)
         self.assertEqual(self.client.post(retry, {"retry": ["0", "1"]}).status_code, 400)
         self.client.post(start, {"action": "errors", "attempt_id": source.pk})
-        self.assertEqual(len(self.client.get(detail).context["questions"]), 1)
+        errors = self.client.get(detail)
+        self.assertEqual(len(errors.context["questions"]), 1)
+        self.assertContains(errors, 'class="co-index"', count=1)
         self.client.post(retry, {"retry": "1"})
         self.client.post(done, {"completed": "1"})
         self.client.post(start, {"action": "restart"})
         rows = self.client.get(detail).context["questions"]
         self.assertEqual(len(rows), 39)
-        self.assertTrue(all(row["question"].marked_for_retry and row["question"].explicitly_completed for row in rows))
-        self.client.post(individual, {"retry": "0"})
+        self.assertTrue(all(row["is_to_study"] and row["question"].explicitly_completed for row in rows))
+        self.assertEqual(self.client.get(listing).context["marked_count"], 39)
+        self.assertEqual(ComprehensionQuestionStudy.objects.count(), 1)
+        removed = self.client.post(bookmark, {"study": "0"}, HTTP_X_REQUESTED_WITH="fetch")
+        self.assertEqual(removed.json()["test_marked_count"], 38)
         self.client.post(individual, {"completed": "0"})
-        rows = self.client.get(detail).context["questions"]
+        page = self.client.get(detail)
+        self.assertEqual(page.context["test"].study_marked_count, 38)
+        rows = page.context["questions"]
         self.assertFalse(rows[-1]["question"].explicitly_completed)
-        self.assertFalse(rows[-1]["question"].marked_for_retry)
+        self.assertFalse(rows[-2]["is_to_study"])
         self.assertTrue(rows[0]["question"].explicitly_completed)
-        self.assertTrue(rows[0]["question"].marked_for_retry)
+        self.assertTrue(rows[0]["is_to_study"])
         self.client.force_login(other)
         untouched = self.client.get(detail).context["questions"]
-        self.assertFalse(any(row["question"].marked_for_retry or row["question"].explicitly_completed for row in untouched))
-        self.client.post(individual, {"retry": "1"})
+        self.assertFalse(any(row["is_to_study"] or row["question"].explicitly_completed for row in untouched))
+        self.client.post(bookmark, {"study": "1"})
         self.client.force_login(self.user)
         self.client.post(done, {"completed": "0"})
-        self.assertTrue(self.client.get(detail).context["questions"][0]["question"].marked_for_retry)
+        self.assertEqual(self.client.get(listing).context["marked_count"], 38)
         self.client.post(retry, {"retry": "0"})
         rows = self.client.get(detail).context["questions"]
-        self.assertFalse(any(row["question"].marked_for_retry or row["question"].explicitly_completed for row in rows))
-        self.assertTrue(rows[-1]["is_to_study"])
+        self.assertFalse(any(row["question"].explicitly_completed for row in rows))
+        self.assertEqual([row["question"].number for row in rows if row["is_to_study"]], [39])
         self.assertEqual(source.answers.count(), 39)
         self.client.force_login(other)
-        self.assertTrue(self.client.get(detail).context["questions"][-1]["question"].marked_for_retry)
+        self.assertTrue(self.client.get(detail).context["questions"][-2]["is_to_study"])
 
     def test_quick_review_preserves_notebook_topics_and_uses_unscored_question_links(self):
         review = self.client.get(reverse("study:listening_quick_review", args=[self.test.slug]))
@@ -1862,8 +1938,14 @@ class OralComprehensionFlowTests(TestCase):
         )
         self.assertContains(detail, "Compréhension orale")
         self.assertContains(detail, "39 questions disponibles")
-        self.assertContains(detail, "Q39")
-        self.assertContains(detail, "Q1 à Q39")
+        self.assertContains(detail, 'aria-label="Questions 1 à 20"')
+        self.assertContains(detail, 'aria-label="Questions 21 à 39"')
+        self.assertContains(detail, "<strong>01</strong>")
+        self.assertContains(detail, "<strong>39</strong>")
+        self.assertNotContains(detail, "Q39")
+        self.assertNotContains(detail, "À étudier")
+        self.assertContains(detail, "data-question-study-button", count=39)
+        self.assertContains(detail, 'data-subject-retry-key=', count=1)
         self.assertEqual([item["question"].number for item in detail.context["questions"]], list(range(1, 40)))
         self.assertContains(detail, 'aria-label="Question 1"')
         self.assertContains(detail, "A present for Mum")

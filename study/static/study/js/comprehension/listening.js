@@ -1,6 +1,25 @@
 (() => {
   "use strict";
 
+  const timer = document.querySelector(".co-position [role=timer]");
+  if (timer) {
+    const deadline = Date.now() + Number(timer.dataset.remaining) * 1000;
+    const tick = () => {
+      const left = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+      timer.textContent = `${String(Math.floor(left / 60)).padStart(2, "0")}:${String(left % 60).padStart(2, "0")}`;
+      timer.classList.toggle("is-warning", left < 180);
+      if (!left) {
+        window.clearInterval(interval);
+        location.replace(timer.dataset.results);
+      }
+    };
+    const interval = window.setInterval(tick, 1000);
+    window.addEventListener("pageshow", tick);
+    document.addEventListener("visibilitychange", tick);
+    tick();
+    return;
+  }
+
   function showCurrentQuestion() {
     const map = document.querySelector(".co-map");
     const current = map?.querySelector("[aria-current]");

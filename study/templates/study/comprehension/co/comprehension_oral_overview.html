@@ -7,7 +7,7 @@
       {% if has_vocabulary %}<a class="btn" href="{% url 'study:comprehension_oral_vocabulary' %}">Vocabulaire des tests</a>{% endif %}
       <a class="btn" href="{% url 'study:comprehension_oral_study_list' %}">
         {% include "study/shared/partials/ui_icon.html" with name="bookmark" only %}
-        À étudier <span data-question-study-mode-count="orale">{{ study_marked_count }}</span>
+        Questions à refaire <span data-question-study-mode-count="orale">{{ study_marked_count }}</span>
       </a>
     </div>
   </header>

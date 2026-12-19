@@ -1,5 +1,5 @@
 {% comment %}
-Shared « À étudier » marker for one comprehension question.
+Shared bookmark for one comprehension question.
 
 Every surface that shows a question reuses this control, so a question can be
 marked from the test list, the correction page, a live attempt, or the results.
@@ -21,6 +21,10 @@ Parameters:
   data-question-study-question="{{ marker.question_id }}"
   data-question-study-mode="{{ marker.mode }}"
   data-question-study-test="{{ marker.test_slug }}"
+  data-bookmark-label="{{ marker.labels.label }}"
+  data-bookmark-add="{{ marker.labels.add }}"
+  data-bookmark-remove="{{ marker.labels.remove }}"
+  {% if parent_id %}data-retry-parent="listening-test:{{ parent_id }}"{% endif %}
   {% if variant == "list" %}data-question-study-refresh="true"{% endif %}>
   {% csrf_token %}
   <input type="hidden" name="next" value="{{ next_url }}">
@@ -33,8 +37,8 @@ Parameters:
     class="question-study__button"
     type="submit"
     aria-pressed="{% if marker.marked %}true{% else %}false{% endif %}"
-    aria-label="{% if marker.marked %}Retirer de l’étude{% else %}Ajouter à étudier{% endif %} : question {{ marker.question_number }}"
-    title="{% if marker.marked %}Retirer de l’étude{% else %}Ajouter à étudier{% endif %}"
+    aria-label="{{ marker.action }} : question {{ marker.question_number }}"
+    title="{{ marker.action }}"
     data-question-study-button
     data-question-study-number="{{ marker.question_number }}">
     <span class="question-study__icon" aria-hidden="true">
@@ -44,8 +48,7 @@ Parameters:
       <span
         class="question-study__text"
         aria-hidden="true"
-        data-question-study-text>{% if marker.marked %}Retirer de l’étude{% else %}Ajouter à étudier{% endif %}</span>
+        data-question-study-text>{{ marker.action }}</span>
     {% endif %}
-    <span class="sr-only" data-question-study-label>{% if marker.marked %}Retirer de l’étude{% else %}Ajouter à étudier{% endif %} : question {{ marker.question_number }}</span>
   </button>
 </form>

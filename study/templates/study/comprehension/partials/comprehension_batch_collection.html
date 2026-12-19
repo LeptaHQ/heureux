@@ -14,10 +14,10 @@
         data-comprehension-batch-group="{{ group.number }}">
         {% include "study/shared/partials/theme_group_summary.html" with title=group.label icon=batch_icon count_text=group.summary_count_text status=group.progress.status completed=group.progress.completed total=group.progress.total progress_text=group.summary_progress_text only %}
         <div
-          class="qlist ce-group-test-list collection-table collection-table--tests comprehension-batch-tests"
+          class="qlist ce-group-test-list collection-table collection-table--tests comprehension-batch-tests{% if listening %} collection-table--listening{% endif %}"
           data-collection-view="adaptive"
           aria-label="Tests du batch {{ group.number }}">
-          {% include "study/shared/partials/collection_table_header.html" with variant="tests" column_1="Test" column_2="Progression" column_3="Actions" column_4="État" only %}
+          {% include "study/shared/partials/collection_table_header.html" with variant="tests" column_1="Test" column_2=listening|yesno:"Mode," column_3="Progression" column_4="Actions" column_5="État" only %}
           {% for slot in group.slots %}
             {% include "study/comprehension/partials/comprehension_test_row.html" with slot=slot %}
           {% endfor %}

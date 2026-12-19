@@ -4,6 +4,7 @@ import json
 import os
 import re
 from dataclasses import asdict, replace
+from datetime import timedelta
 from io import StringIO
 from threading import Event
 from unittest import mock
@@ -12368,7 +12369,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
 
         self.assertEqual(
             header.locator("span").all_text_contents(),
-            ["Test", "Progression", "Actions", "État"],
+            ["Test", "Mode", "Progression", "Actions", "État"],
         )
         expect(table.locator(".ce-group-test-row__number")).to_have_text(
             ["Test 01", "Test 02", "Test 03", "Test 04", "Test 05"]
@@ -12376,13 +12377,17 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         progress = first_row.locator(".ce-group-test-row__progress-cell")
         actions = first_row.locator(".ce-group-test-row__actions")
         expect(progress.get_by_role("link", name="Quick review")).to_be_visible()
-        expect(actions.get_by_role("link", name="Continuer")).to_be_visible()
+        modes = first_row.locator(".ce-group-test-row__modes")
+        expect(modes.get_by_role("button")).to_have_text(["Pratique", "Simulation"])
+        expect(actions.get_by_role("link")).to_have_count(0)
         expect(actions.get_by_role("checkbox")).to_be_visible()
         expect(first_row.locator(".ce-group-test-row__status-cell")).to_have_text("En cours")
         self.assertNotIn("31 questions", first_row.inner_text())
         self.assertTrue(actions.evaluate("""cell => {
             const sizes = [...cell.querySelectorAll('button, a')].map(control => control.getBoundingClientRect());
-            return sizes.every(rect => rect.width === sizes[0].width && rect.height === sizes[0].height);
+            return sizes.length === 3 && sizes.every(rect =>
+                rect.width === sizes[0].width && rect.width === rect.height && rect.width < 32
+            );
         }"""))
         self.assertEqual(
             header.evaluate(
@@ -16648,7 +16653,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         for mode in ("Cartes", "Tableau"):
             self.page.get_by_role("button", name=mode, exact=True).click()
             batch.locator(":scope > summary").click()
-            expect(row.get_by_role("link", name="Continuer Test 1 · Q3")).to_be_visible()
+            expect(row.get_by_role("button", name="Pratique : Test 1 · Continuer à la question 3")).to_be_visible()
+            expect(row.get_by_role("button", name="Simulation : Test 1")).to_be_visible()
             expect(row.get_by_role("link", name="Quick review")).to_be_visible()
             expect(row.get_by_role("button", name="À refaire")).to_be_visible()
             for width in (1280, 768, 540, 521, 450, 390, 320):
@@ -16672,13 +16678,32 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(row.get_by_role("link", name="Découvrir le test")).to_be_visible()
         expect(batch.locator(".t1-theme__meta .progress-status")).to_have_text("0/1")
 
+    def test_listening_modes_resume_practice_and_end_simulation_at_zero(self):
+        test = factories.make_comprehension_test(mode=ComprehensionMode.ORALE, question_count=39)
+        factories.make_comprehension_attempt(user=self.user, test=test, answered_questions=2)
+        url = self.live_server_url + reverse("study:comprehension_oral_group", args=[1])
+        self.page.goto(url)
+        modes = self.page.locator(".ce-group-test-row__modes").first
+        modes.get_by_role("button", name="Pratique").click()
+        expect(self.page.locator("h1")).to_have_text("Question 3")
+        expect(self.page.get_by_role("timer")).to_have_count(0)
+        self.page.goto(url)
+        modes.get_by_role("button", name="Simulation").click()
+        expect(self.page.locator("h1")).to_have_text("Question 1")
+        timer = self.page.get_by_role("timer", name="Temps restant")
+        expect(timer).to_have_text(re.compile(r"35:00|34:5\d"))
+        test.attempts.filter(is_simulation=True).update(started_at=timezone.now() - timedelta(minutes=34, seconds=58))
+        self.page.reload()
+        expect(self.page.locator(".ce-results-hero")).to_contain_text("Simulation terminée")
+        expect(self.page.locator(".ce-results-hero")).to_contain_text("39 sans réponse")
+
     def test_listening_test_header_keeps_resume_and_simulation_beside_progress(self):
         test = factories.make_comprehension_test(mode=ComprehensionMode.ORALE, question_count=39)
         factories.make_comprehension_attempt(user=self.user, test=test, answered_questions=2)
         self.page.set_viewport_size({"width": 1280, "height": 844})
         self.page.goto(self.live_server_url + reverse("study:comprehension_oral_test", args=[test.slug]))
         cover = self.page.locator(".co-cover")
-        resume = cover.get_by_role("button", name="Continuer · Q3")
+        resume = cover.get_by_role("button", name="Continuer · 03")
         simulation = cover.get_by_role("button", name="Démarrer la simulation")
         expect(cover.get_by_role("progressbar")).to_have_attribute("value", "2")
         self.assertLessEqual(cover.bounding_box()["height"], 110)
@@ -16740,7 +16765,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.touchscreen.tap(612, 420)
         self.assertGreater(self.page.evaluate("scrollY"), before)
 
-    def test_listening_table_shares_retry_and_cascades_each_marker_independently(self):
+    def test_listening_tables_share_one_bookmark_and_keep_completion_independent(self):
         Command()._import_comprehension_tests([t for t in content.load_comprehension_tests() if t.mode == "orale"])
         self.page.goto(self.live_server_url + reverse("study:comprehension_oral_overview"))
         batch = self.page.locator("[data-comprehension-batch-group]").first
@@ -16751,6 +16776,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         retry.click()
         expect(retry).to_have_attribute("aria-pressed", "true")
         expect(retry).to_be_enabled()
+        expect(self.page.locator('[data-question-study-mode-count="orale"]')).to_have_text("39")
         expect(retry).to_have_css("color", "rgb(213, 31, 53)")
         expect(tests.last.get_by_role("button", name="À refaire")).to_have_attribute("aria-pressed", "false")
         tests.first.get_by_role("link", name="Quick review").click()
@@ -16761,18 +16787,33 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.get_by_role("link", name="26 · French as a living language").click()
         expect(self.page.locator(".co-sheet")).to_contain_text("Sans score")
         self.page.get_by_role("link", name="Test 1", exact=True).click()
-        rows = self.page.locator(".co-index tbody tr")
+        tables = self.page.locator(".co-index")
+        expect(tables).to_have_count(2)
+        expect(tables.first.locator("tbody tr")).to_have_count(20)
+        expect(tables.last.locator("tbody tr")).to_have_count(19)
+        rows = tables.locator("tbody tr")
+        expect(rows.locator("a > strong")).to_have_text([f"{i:02d}" for i in range(1, 40)])
+        expect(rows.locator('a > [data-icon="headphones"]')).to_have_count(39)
+        expect(rows.get_by_role("button")).to_have_count(39)
         question = rows.nth(25).get_by_role("link")
         expect(question).to_contain_text("French as a living language")
         expect(question).to_have_attribute(
             "href", reverse("study:comprehension_oral_question_study", args=["co-test-1", 26]),
         )
-        marked = rows.locator('.subject-retry [aria-pressed="true"]')
+        marked = rows.locator('[data-question-study-button][aria-pressed="true"]')
         done = rows.locator('[aria-checked="true"]')
+        count = self.page.locator("[data-question-study-test-count]")
         expect(marked).to_have_count(39)
-        for width in (1280, 390, 320):
+        expect(count).to_have_text("39")
+        for width in (1280, 930, 390, 320):
             self.page.set_viewport_size({"width": width, "height": 844})
             self.assert_no_horizontal_overflow()
+            left, right = tables.first.bounding_box(), tables.last.bounding_box()
+            if width >= 930:
+                self.assertAlmostEqual(left["y"], right["y"], delta=1)
+                self.assertLess(left["x"] + left["width"], right["x"])
+            else:
+                self.assertGreater(right["y"], left["y"] + left["height"])
             self.assertTrue(rows.first.evaluate("""row => [...row.querySelectorAll('button, a')].every(item => {
                 const box = item.getBoundingClientRect();
                 return item.contains(document.elementFromPoint(box.x+box.width/2, box.y+box.height/2));
@@ -16782,20 +16823,21 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(done).to_have_count(39)
         rows.first.get_by_role("checkbox").click()
         expect(done).to_have_count(38)
-        rows.last.get_by_role("button", name="À refaire").click()
-        expect(rows.last.get_by_role("button", name="À refaire")).to_be_enabled()
-        rows.first.locator("[data-question-study-button]").click()
-        expect(rows.first.locator("[data-question-study-button]")).to_have_attribute("aria-pressed", "true")
+        rows.last.get_by_role("button", name="Retirer des questions à refaire").click()
+        expect(count).to_have_text("38")
         self.page.reload()
         expect(marked).to_have_count(38)
         expect(done).to_have_count(38)
         cover.get_by_role("button", name="À refaire").click()
         expect(marked).to_have_count(0)
+        expect(count).to_have_text("0")
         expect(done).to_have_count(38)
+        rows.first.get_by_role("button", name="Ajouter aux questions à refaire").click()
+        expect(count).to_have_text("1")
         cover.get_by_role("checkbox").click()
         expect(done).to_have_count(0)
         self.page.reload()
-        expect(marked).to_have_count(0)
+        expect(marked).to_have_count(1)
         expect(done).to_have_count(0)
         expect(rows.first.locator("[data-question-study-button]")).to_have_attribute("aria-pressed", "true")
 
@@ -18095,8 +18137,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             '[data-question-study-map="%d"]' % first.pk
         )
         self.assertIn("is-to-study", map_item.get_attribute("class"))
-        self.assertIn("à étudier", map_item.get_attribute("aria-label"))
-        self.assertIn("Retirer de l’étude", marker.get_attribute("aria-label"))
+        self.assertIn("à refaire", map_item.get_attribute("aria-label"))
+        self.assertIn("Retirer des questions à refaire", marker.get_attribute("aria-label"))
         self.assert_no_horizontal_overflow()
 
         # Answering keeps the marker: it is question state, not attempt state.
@@ -18157,7 +18199,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             review_item.get_attribute("class"),
         )
         self.assertNotIn(
-            "à étudier",
+            "à refaire",
             self.page.locator(
                 '[data-question-study-map="%d"]' % first.pk
             ).get_attribute("aria-label"),
@@ -18172,7 +18214,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             self.live_server_url
             + reverse("study:comprehension_oral_study_list")
         )
-        self.page.get_by_text("Aucune question à étudier").wait_for()
+        self.page.get_by_text("Aucune question à refaire").wait_for()
         self.assert_no_horizontal_overflow()
 
     def test_selection_note_pending_paste_blocks_save_and_restores_focus(self):

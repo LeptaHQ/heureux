@@ -755,7 +755,7 @@ def export_account(request):
         ],
         "comprehension_question_overrides": list(
             ComprehensionQuestionOverride.objects.filter(user=request.user)
-            .order_by("pk").values("kind", "marked", question_key=F("question__content_key"))
+            .order_by("pk").values("kind", question_key=F("question__content_key"))
         ),
         "comprehension_question_studies": [
             {

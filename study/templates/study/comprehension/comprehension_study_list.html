@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% block title %}Questions à étudier · {{ mode_title }} · Heureux{% endblock %}
+{% block title %}Questions {{ bookmark.label }} · {{ mode_title }} · Heureux{% endblock %}
 
 {% block content %}
 <div class="ce-shell ce-study-library">
@@ -10,22 +10,26 @@
     <span aria-hidden="true">›</span>
     <a href="{% url overview_route %}">{{ mode_title }}</a>
     <span aria-hidden="true">›</span>
-    <span>Questions à étudier</span>
+    <span>Questions {{ bookmark.label }}</span>
   </nav>
 
   <header class="ce-library-hero">
     <div class="ce-library-hero__copy">
       <p class="eyebrow">{{ mode_title }}</p>
-      <h1>Questions à étudier</h1>
-      <p class="ce-study-library__intro">Les questions que vous marquez « À étudier » restent ici jusqu’à ce que vous les retiriez, quelle que soit votre réponse ou l’avancement du test.</p>
+      <h1>Questions {{ bookmark.label }}</h1>
+      {% if mode == "orale" %}
+        <p class="ce-study-library__intro">Si vous retirez un test, les questions que vous avez marquées individuellement restent ici.</p>
+      {% else %}
+        <p class="ce-study-library__intro">Les questions que vous marquez « À étudier » restent ici jusqu’à ce que vous les retiriez, quelle que soit votre réponse ou l’avancement du test.</p>
+      {% endif %}
       <div class="ce-library-hero__actions">
         <a class="btn" href="{% url overview_route %}">Retour aux tests</a>
       </div>
     </div>
-    <div class="ce-library-hero__metrics" aria-label="Questions marquées à étudier">
+    <div class="ce-library-hero__metrics" aria-label="Questions marquées {{ bookmark.label }}">
       <div>
         <strong data-question-study-mode-count="{{ mode }}">{{ marked_count }}</strong>
-        <span>questions à étudier</span>
+        <span>questions {{ bookmark.label }}</span>
       </div>
       <div>
         <strong>{{ groups|length }}</strong>
@@ -67,7 +71,7 @@
                     <small>{{ item.question.passage_fr|truncatechars:140 }}</small>
                   {% endif %}
                   <span class="ce-study-library__meta">
-                    <span class="question-study-badge">À étudier</span>
+                    <span class="question-study-badge">{{ bookmark.label|capfirst }}</span>
                     <span>Marquée le {{ item.created_at|date:"j M Y" }}</span>
                     {% if not item.is_available %}<span class="ce-study-library__unavailable">Indisponible</span>{% endif %}
                   </span>
@@ -92,8 +96,8 @@
   {% else %}
     <div class="done-state done-state--plain">
       <div class="done-state__icon done-state__icon--success">{% include "study/shared/partials/ui_icon.html" with name="check" only %}</div>
-      <h2>Aucune question à étudier</h2>
-      <p>Sur une question, choisissez « Ajouter à étudier » : elle apparaîtra ici pour vos révisions.</p>
+      <h2>Aucune question {{ bookmark.label }}</h2>
+      <p>Sur une question, choisissez « {{ bookmark.add }} » : elle apparaîtra ici pour vos révisions.</p>
       <a class="btn btn--primary" href="{% url overview_route %}">Ouvrir les tests de {{ mode_title|lower }}</a>
     </div>
   {% endif %}

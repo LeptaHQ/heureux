@@ -4,12 +4,15 @@ from __future__ import annotations
 
 import copy
 from dataclasses import replace
+from datetime import timedelta
+from math import ceil
 
 from django.contrib.auth import (
     get_user_model,
 )
 from django.db import transaction
-from django.db.models import Count, Exists, OuterRef, Prefetch, Q
+from django.db.models import Count, Exists, OuterRef, Prefetch, Q, Subquery
+from django.db.models.functions import Coalesce
 from django.http import Http404, HttpResponse, HttpResponseBadRequest, HttpResponseNotAllowed, JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
@@ -40,10 +43,20 @@ from .simulation import listening_picker_context
 
 COMPREHENSION_GROUP_SIZE = 5
 WRITTEN_GROUP_COUNT = 8
+LISTENING_SIMULATION_DURATION = timedelta(minutes=35)
 
 COMPREHENSION_GROUP_LABELS = {
     ComprehensionMode.ECRITE: "Batch",
     ComprehensionMode.ORALE: "Batch",
+}
+
+QUESTION_BOOKMARK_LABELS = {
+    ComprehensionMode.ECRITE: {
+        "label": "à étudier", "add": "Ajouter à étudier", "remove": "Retirer de l’étude",
+    },
+    ComprehensionMode.ORALE: {
+        "label": "à refaire", "add": "Ajouter aux questions à refaire", "remove": "Retirer des questions à refaire",
+    },
 }
 
 
@@ -75,6 +88,20 @@ COMPREHENSION_ROUTE_NAMES = {
 }
 
 
+def _bookmarked_questions(user):
+    """One list: explicit bookmarks plus tests to redo, minus individual opt-outs."""
+    saved = ComprehensionQuestionStudy.objects.filter(user=user, question_id=OuterRef("pk")).order_by()
+    test = SubjectRetry.objects.filter(user=user, comprehension_test_id=OuterRef("test_id"))
+    excluded = ComprehensionQuestionOverride.objects.filter(
+        user=user, question_id=OuterRef("pk"), kind=ComprehensionQuestionOverride.Kind.RETRY,
+    )
+    return ComprehensionQuestion.objects.filter(
+        Exists(saved) | (Q(is_active=True) & Exists(test) & ~Exists(excluded))
+    ).annotate(bookmarked_at=Coalesce(
+        Subquery(saved.values("created_at")), Subquery(test.values("created_at")),
+    ))
+
+
 def _comprehension_study_marked_ids(user, question_ids):
     """Return the marked question ids among ``question_ids`` in one query."""
     question_ids = [
@@ -83,18 +110,12 @@ def _comprehension_study_marked_ids(user, question_ids):
     if not question_ids:
         return set()
     return set(
-        ComprehensionQuestionStudy.objects.filter(
-            user=user,
-            question_id__in=question_ids,
-        ).values_list("question_id", flat=True)
+        _bookmarked_questions(user).filter(pk__in=question_ids).values_list("pk", flat=True)
     )
 
 
 def _comprehension_study_mode_count(user, mode):
-    return ComprehensionQuestionStudy.objects.filter(
-        user=user,
-        question__test__mode=mode,
-    ).count()
+    return _bookmarked_questions(user).filter(test__mode=mode).count()
 
 
 def _comprehension_study_toggle_url(mode, test_slug, number):
@@ -113,6 +134,7 @@ def _comprehension_study_marker(
     is_to_study,
 ):
     """Build the template payload consumed by the shared marker partial."""
+    labels = QUESTION_BOOKMARK_LABELS[mode]
     return {
         "toggle_url": _comprehension_study_toggle_url(mode, test_slug, number),
         "question_id": question_id,
@@ -120,6 +142,8 @@ def _comprehension_study_marker(
         "test_slug": test_slug,
         "mode": mode,
         "marked": is_to_study,
+        "labels": labels,
+        "action": labels["remove" if is_to_study else "add"],
     }
 
 
@@ -140,6 +164,7 @@ def _prepare_comprehension_test(test):
     test.results_route = routes["results"]
     test.completion_route = routes["completion"]
     test.study_list_route = routes["study_list"]
+    test.bookmark_label = QUESTION_BOOKMARK_LABELS[test.mode]["label"]
     test.mode_title = f"Compréhension {test.get_mode_display().lower()}"
     test.source_label = (
         "Document"
@@ -220,8 +245,8 @@ def _comprehension_test_cards(
                 distinct=True,
             ),
             study_marked_count=Count(
-                "questions__study_markers",
-                filter=Q(questions__study_markers__user=user),
+                "questions",
+                filter=Q(questions__in=_bookmarked_questions(user)),
                 distinct=True,
             ),
         ).prefetch_related(
@@ -240,6 +265,8 @@ def _comprehension_test_cards(
             attempt for attempt in test.user_attempts
             if attempt.is_simulation and attempt.status == ComprehensionAttemptStatus.IN_PROGRESS
         ), None)
+        if test.active_simulation and _expire_listening_simulation(test.active_simulation):
+            test.active_simulation = None
         current_attempts = [
             attempt for attempt in test.user_attempts if attempt.counts_for_progress
         ]
@@ -585,6 +612,7 @@ def _comprehension_overview_response(request, *, mode, template):
                 tests,
                 _comprehension_group_count(mode, tests),
             ),
+            "listening": oral,
             "default_collection_view": "table" if oral else "",
             "has_vocabulary": oral and Phrase.objects.filter(
                 is_active=True, tier=PhraseTier.COMPREHENSION, source_questions__test__in=published,
@@ -746,14 +774,13 @@ def comprehension_test_detail(
         )
         question_list = list(question_qs.order_by("number"))
         if mode == ComprehensionMode.ORALE:
-            overrides = {
-                (pk, kind): marked for pk, kind, marked in ComprehensionQuestionOverride.objects.filter(
-                    user=request.user, question__test=test,
-                ).values_list("question_id", "kind", "marked")
-            }
+            overrides = set(
+                ComprehensionQuestionOverride.objects.filter(
+                    user=request.user, question__test=test, kind=ComprehensionQuestionOverride.Kind.COMPLETED,
+                ).values_list("question_id", flat=True)
+            )
             for question in question_list:
-                question.explicitly_completed = overrides.get((question.pk, "completed"), test.explicitly_completed)
-                question.marked_for_retry = overrides.get((question.pk, "retry"), test.marked_for_retry)
+                question.explicitly_completed = test.explicitly_completed != (question.pk in overrides)
         marked_ids = _comprehension_study_marked_ids(
             request.user,
             [question.pk for question in question_list],
@@ -773,6 +800,7 @@ def comprehension_test_detail(
             }
             for question in question_list
         ]
+    midpoint = (len(questions) + 1) // 2
     return render(
         request,
         "study/comprehension/co/test.html"
@@ -781,6 +809,7 @@ def comprehension_test_detail(
         {
             "test": test,
             "questions": questions,
+            "question_columns": (questions[:midpoint], questions[midpoint:]),
             "attempt_history": test.completed_attempts[:6],
         },
     )
@@ -892,41 +921,42 @@ def listening_marker(request, test_slug, number=None):
         is_active=True, is_published=True,
     )
     background = request.headers.get("X-Requested-With") == "fetch"
-    kinds = [kind for kind in ComprehensionQuestionOverride.Kind if kind in request.POST]
+    kind = "retry" if number is None else "completed"
     if (
-        len(kinds) != 1 or request.POST.getlist(kinds[0]) not in (["0"], ["1"])
-        or (number is None and kinds[0] != "retry")
+        request.POST.getlist(kind) not in (["0"], ["1"])
+        or {"retry", "completed"}.intersection(request.POST) != {kind}
     ):
         error = "État de progression invalide."
         return JsonResponse({"error": error}, status=400) if background else HttpResponseBadRequest(error)
 
     get_user_model().objects.select_for_update().get(pk=request.user.pk)
-    kind = kinds[0]
     marked = request.POST[kind] == "1"
     overrides = ComprehensionQuestionOverride.objects.filter(user=request.user, kind=kind)
-    retries = SubjectRetry.objects.filter(user=request.user, comprehension_test=test)
     if number is None:
         if marked:
             SubjectRetry.objects.get_or_create(user=request.user, comprehension_test=test)
         else:
-            retries.delete()
+            SubjectRetry.objects.filter(user=request.user, comprehension_test=test).delete()
         overrides.filter(question__test=test).delete()
-        key = subject_retry_key("listening-test", test.pk)
+        if background:
+            bookmarks = _bookmarked_questions(request.user).filter(test=test)
+            return JsonResponse({
+                "key": subject_retry_key("listening-test", test.pk),
+                "retry": marked,
+                "test_slug": test.slug,
+                "mode": test.mode,
+                "marked_ids": list(bookmarks.values_list("pk", flat=True)),
+                "mode_marked_count": _comprehension_study_mode_count(request.user, test.mode),
+            })
     else:
         question = get_object_or_404(test.questions, number=number, is_active=True)
-        inherited = retries.exists() if kind == "retry" else test.explicit_completions.filter(user=request.user).exists()
-        if marked == inherited:
+        if marked == test.explicit_completions.filter(user=request.user).exists():
             overrides.filter(question=question).delete()
         else:
-            ComprehensionQuestionOverride.objects.update_or_create(
-                user=request.user, question=question, kind=kind, defaults={"marked": marked},
-            )
-        key = subject_retry_key("listening-question", question.pk)
-    if not background:
-        return redirect(_comprehension_safe_next(request) or _comprehension_test_url(test))
-    if kind == "retry":
-        return JsonResponse({"key": key, "retry": marked})
-    return JsonResponse({"question_id": question.pk, "completed": marked})
+            ComprehensionQuestionOverride.objects.get_or_create(user=request.user, question=question, kind=kind)
+        if background:
+            return JsonResponse({"question_id": question.pk, "completed": marked})
+    return redirect(_comprehension_safe_next(request) or _comprehension_test_url(test))
 
 
 def _comprehension_study_url(mode, test_slug, number):
@@ -937,13 +967,14 @@ def _comprehension_study_url(mode, test_slug, number):
 
 
 @require_POST
+@transaction.atomic
 def comprehension_question_study_toggle(
     request,
     test_slug,
     number,
     mode=ComprehensionMode.ECRITE,
 ):
-    """Add or remove the current learner's « À étudier » marker.
+    """Add or remove the current learner's question bookmark.
 
     Archived tests and questions stay togglable so a learner can always clear a
     marker they no longer need, and every query below is scoped to the signed-in
@@ -966,6 +997,15 @@ def comprehension_question_study_toggle(
             )
         return HttpResponseBadRequest("État d’étude invalide.")
 
+    if mode == ComprehensionMode.ORALE:
+        get_user_model().objects.select_for_update().get(pk=request.user.pk)
+        exception = {
+            "user": request.user, "question": question, "kind": ComprehensionQuestionOverride.Kind.RETRY,
+        }
+        if value == "0" and SubjectRetry.objects.filter(user=request.user, comprehension_test=question.test).exists():
+            ComprehensionQuestionOverride.objects.get_or_create(**exception)
+        else:
+            ComprehensionQuestionOverride.objects.filter(**exception).delete()
     if value == "1":
         ComprehensionQuestionStudy.objects.get_or_create(
             user=request.user,
@@ -991,10 +1031,7 @@ def comprehension_question_study_toggle(
                     request.user,
                     mode,
                 ),
-                "test_marked_count": ComprehensionQuestionStudy.objects.filter(
-                    user=request.user,
-                    question__test=question.test,
-                ).count(),
+                "test_marked_count": _bookmarked_questions(request.user).filter(test=question.test).count(),
             }
         )
 
@@ -1005,24 +1042,15 @@ def comprehension_question_study_toggle(
 
 
 def _comprehension_study_list_response(request, *, mode):
-    """Render the mode-scoped library of questions marked « À étudier »."""
-    markers = (
-        ComprehensionQuestionStudy.objects.filter(
-            user=request.user,
-            question__test__mode=mode,
-        )
-        .select_related("question", "question__test")
-        .order_by(
-            "question__test__order",
-            "question__test__number",
-            "question__number",
-            "id",
-        )
+    """Render the mode-scoped library of bookmarked questions."""
+    questions = (
+        _bookmarked_questions(request.user).filter(test__mode=mode)
+        .select_related("test")
+        .order_by("test__order", "test__number", "number", "id")
     )
     groups = []
     current = None
-    for marker in markers:
-        question = marker.question
+    for question in questions:
         test = question.test
         is_available = (
             test.is_active and test.is_published and question.is_active
@@ -1045,7 +1073,7 @@ def _comprehension_study_list_response(request, *, mode):
         current["items"].append(
             {
                 "question": question,
-                "created_at": marker.created_at,
+                "created_at": question.bookmarked_at,
                 "is_available": is_available,
                 "study_url": (
                     _comprehension_study_url(mode, test.slug, question.number)
@@ -1067,6 +1095,7 @@ def _comprehension_study_list_response(request, *, mode):
         "study/comprehension/comprehension_study_list.html",
         {
             "mode": mode,
+            "bookmark": QUESTION_BOOKMARK_LABELS[mode],
             "mode_title": (
                 f"Compréhension {ComprehensionMode(mode).label.lower()}"
             ),
@@ -1253,10 +1282,15 @@ def _sync_comprehension_attempt_position(attempt, *, finish=False):
             attempt.save(update_fields=["current_question", "audio_played", "updated_at"])
         return next_question["number"]
 
+    attempt.total_questions = len(questions)
+    _finish_comprehension_attempt(attempt, timezone.now())
+    return None
+
+
+def _finish_comprehension_attempt(attempt, completed_at):
     attempt.status = ComprehensionAttemptStatus.COMPLETED
     attempt.score = attempt.answers.filter(is_correct=True).count()
-    attempt.total_questions = len(questions)
-    attempt.completed_at = timezone.now()
+    attempt.completed_at = completed_at
     attempt.save(
         update_fields=[
             "status",
@@ -1266,7 +1300,23 @@ def _sync_comprehension_attempt_position(attempt, *, finish=False):
             "updated_at",
         ]
     )
-    return None
+
+
+def _expire_listening_simulation(attempt):
+    if not attempt.is_simulation or attempt.status != ComprehensionAttemptStatus.IN_PROGRESS:
+        return False
+    deadline = attempt.started_at + LISTENING_SIMULATION_DURATION
+    if timezone.now() < deadline:
+        return False
+    # A suspended tab must not keep practice locked or extend the exam.
+    with transaction.atomic():
+        attempt.refresh_from_db(
+            from_queryset=ComprehensionAttempt.objects.select_for_update(),
+            fields=["status", "score", "completed_at"],
+        )
+        if attempt.status == ComprehensionAttemptStatus.IN_PROGRESS:
+            _finish_comprehension_attempt(attempt, deadline)
+    return True
 
 
 @require_POST
@@ -1295,7 +1345,7 @@ def comprehension_start(
         )
         if mode == ComprehensionMode.ORALE:
             exam = active.filter(is_simulation=True).first()
-            if exam:
+            if exam and not _expire_listening_simulation(exam):
                 return redirect(_comprehension_question_url(exam, exam.current_question))
         active_attempt = None if simulation else active.filter(is_simulation=False).first()
         focused_snapshot = None
@@ -1381,6 +1431,7 @@ def _comprehension_attempt(request, test_slug, attempt_id, mode):
         test__slug=test_slug,
         test__mode=mode,
     )
+    _expire_listening_simulation(attempt)
     _prepare_comprehension_test(attempt.test)
     return attempt
 
@@ -1388,17 +1439,22 @@ def _comprehension_attempt(request, test_slug, attempt_id, mode):
 def _active_listening_simulation(test, user):
     if test.mode != ComprehensionMode.ORALE:
         return None
-    return test.attempts.filter(
+    exam = test.attempts.filter(
         user=user, is_simulation=True, status=ComprehensionAttemptStatus.IN_PROGRESS,
-    ).only("current_question", "test_id").first()
+    ).defer("content_snapshot").first()
+    if exam and not _expire_listening_simulation(exam):
+        return exam
+    return None
 
 
 def _play_listening_simulation(attempt, question, recording):
     # Claim this exact question atomically, even across tabs. Never embed the script in the exam page.
+    now = timezone.now()
     claimed = ComprehensionAttempt.objects.filter(
         pk=attempt.pk, user_id=attempt.user_id, is_simulation=True, audio_played=False,
         status=ComprehensionAttemptStatus.IN_PROGRESS, current_question=question["number"],
-    ).update(audio_played=True, updated_at=timezone.now())
+        started_at__gt=now - LISTENING_SIMULATION_DURATION,
+    ).update(audio_played=True, updated_at=now)
     if not claimed:
         return JsonResponse({"error": "Cette écoute n’est plus disponible."}, status=409)
     if recording:
@@ -1432,8 +1488,11 @@ def _comprehension_question_context(attempt, question_number, error=""):
     if attempt.is_simulation:
         question = questions[question_index]
         player = listening.snapshot_players([question]).get(question["id"], {})
+        remaining = max(0, ceil((attempt.started_at + LISTENING_SIMULATION_DURATION - timezone.now()).total_seconds()))
+        minutes, seconds = divmod(remaining, 60)
         return {
             "attempt": attempt, "test": attempt.test, "simulation": True,
+            "remaining_seconds": remaining, "remaining_time": f"{minutes:02d}:{seconds:02d}",
             "simulation_recording": player.get("fingerprint"),
             "active_nav_area": "simulation", "question": question, "choices": question["choices"],
             "position": question_index + 1, "total_questions": len(questions),
@@ -1662,6 +1721,7 @@ def comprehension_question(
             pk=attempt.pk,
             user=request.user,
         )
+        _expire_listening_simulation(locked_attempt)
         if locked_attempt.status == ComprehensionAttemptStatus.COMPLETED:
             if locked_attempt.is_simulation:
                 return redirect(_comprehension_results_url(attempt))

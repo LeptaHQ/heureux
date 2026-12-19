@@ -155,9 +155,7 @@
   }
 
   function initQuestionStudyForms() {
-    var studyError = "Impossible d’enregistrer cette question à étudier.";
-    var addLabel = "Ajouter à étudier";
-    var removeLabel = "Retirer de l’étude";
+    var studyError = "Impossible d’enregistrer cette question.";
 
     function matchingForms(questionId) {
       return document.querySelectorAll(
@@ -188,27 +186,22 @@
       });
     }
 
-    function updatePage(data) {
-      var questionId = String(data.question_id);
-      var marked = Boolean(data.is_to_study);
-      var label = marked ? removeLabel : addLabel;
-
-      matchingForms(questionId).forEach(function (form) {
+    function updateQuestion(questionId, marked) {
+      var forms = matchingForms(questionId);
+      forms.forEach(function (form) {
+        var label = marked ? form.dataset.bookmarkRemove : form.dataset.bookmarkAdd;
         var input = form.querySelector("[data-question-study-input]");
         var button = form.querySelector("[data-question-study-button]");
         form.classList.toggle("is-marked", marked);
         if (input) input.value = marked ? "0" : "1";
         if (!button) return;
-        var number =
-          button.dataset.questionStudyNumber || data.question_number;
+        var number = button.dataset.questionStudyNumber;
         var fullLabel = label + " : question " + number;
         button.setAttribute("aria-pressed", marked ? "true" : "false");
         button.setAttribute("aria-label", fullLabel);
         button.title = label;
         var text = button.querySelector("[data-question-study-text]");
         if (text) text.textContent = label;
-        var srLabel = button.querySelector("[data-question-study-label]");
-        if (srLabel) srLabel.textContent = fullLabel;
       });
 
       document.querySelectorAll(
@@ -221,13 +214,25 @@
       ).forEach(function (item) {
         item.classList.toggle("is-to-study", marked);
         var baseLabel = item.dataset.questionStudyBaseLabel;
-        if (baseLabel) {
+        if (baseLabel && forms.length) {
           item.setAttribute(
             "aria-label",
-            baseLabel + (marked ? ", à étudier" : "")
+            baseLabel + (marked ? ", " + forms[0].dataset.bookmarkLabel : "")
           );
         }
       });
+    }
+
+    function updatePage(data) {
+      if (data.marked_ids) {
+        var markedIds = new Set(data.marked_ids);
+        document.querySelectorAll('[data-question-study-test="' + CSS.escape(data.test_slug) + '"]').forEach(function (form) {
+          var id = Number(form.dataset.questionStudyQuestion);
+          updateQuestion(id, markedIds.has(id));
+        });
+      } else {
+        updateQuestion(data.question_id, data.is_to_study);
+      }
       var resultsMarkedCount = document.querySelectorAll(
         ".ce-results-map__grid [data-question-study-map].is-to-study"
       ).length;
@@ -247,9 +252,13 @@
       );
       setCount(
         '[data-question-study-test-count="' + data.test_slug + '"]',
-        data.test_marked_count
+        data.marked_ids ? data.marked_ids.length : data.test_marked_count
       );
     }
+
+    document.addEventListener("heureux:question-bookmarks", function (event) {
+      updatePage(event.detail);
+    });
 
     document.addEventListener("submit", function (event) {
       var form = event.target.closest("[data-question-study-form]");

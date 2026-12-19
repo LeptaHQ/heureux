@@ -25,7 +25,7 @@
         {% endif %}
       </div>
       {% if questions or test.active_simulation %}
-        <p>{{ test.active_question_count }} questions disponibles · <span>{{ test.description }}</span></p>
+        <p>{{ test.active_question_count }} questions disponibles</p>
         {% if test.best_attempt %}<p>Meilleur score : <strong>{{ test.best_attempt.score }}/{{ test.best_attempt.total_questions }}</strong></p>{% endif %}
       {% else %}
         <p>Test archivé · Vos résultats sont conservés.</p>
@@ -39,9 +39,9 @@
           <div class="co-actions">
             <form method="post" action="{% url test.start_route test.slug %}">
               {% csrf_token %}
-              <button class="btn btn--sm" type="submit">
+              <button class="btn btn--sm co-practice-button" type="submit">
                 {% include "study/shared/partials/ui_icon.html" with name="headphones" only %}
-                {% if test.active_attempt %}Continuer · Q{{ test.active_attempt.current_question }}{% elif test.latest_attempt %}Refaire le test{% else %}Pratiquer ce test{% endif %}
+                {% if test.active_attempt %}Continuer · {{ test.active_attempt.current_question|stringformat:"02d" }}{% elif test.latest_attempt %}Refaire le test{% else %}Pratiquer ce test{% endif %}
               </button>
             </form>
             {% if test.active_attempt %}
@@ -68,7 +68,7 @@
       </section>
       <section aria-label="Simulation">
         {% include "study/comprehension/co/partials/simulation_action.html" %}
-        <p>Une écoute, dans l’ordre. Correction à la fin.</p>
+        <p>35 min · Une écoute par question. Correction à la fin.</p>
       </section>
     {% endif %}
   </header>
@@ -81,42 +81,52 @@
         <h2 id="co-index">{% if test.active_attempt %}{% if test.active_attempt.content_snapshot.practice_mode == "errors" %}À revoir{% else %}Tentative en cours{% endif %}{% else %}Questions{% endif %}</h2>
         <a class="btn" href="{% url test.study_list_route %}">
           {% include "study/shared/partials/ui_icon.html" with name="bookmark" only %}
-          À étudier <span data-question-study-test-count="{{ test.slug }}">{{ test.study_marked_count }}</span>
+          Questions à refaire <span data-question-study-test-count="{{ test.slug }}">{{ test.study_marked_count }}</span>
         </a>
       </div>
-      <table class="co-index" aria-labelledby="co-index">
-        <thead>
-          <tr><th scope="col">Question</th><th scope="col">À étudier</th><th scope="col">À refaire</th><th scope="col">Terminé</th></tr>
-        </thead>
-        <tbody>
-        {% for item in questions %}
-          <tr data-question-study-row="{{ item.question.pk }}" class="co-track{% if item.is_to_study %} is-to-study{% endif %}">
-            <th scope="row">
-            <a href="{% if test.active_attempt %}{% url test.question_route test.slug test.active_attempt.pk item.question.number %}{% else %}{% url test.study_route test.slug item.question.number %}{% endif %}"
-               aria-label="Question {{ item.question.number }}{% if item.answer %}, {% if item.answer.is_correct %}bonne réponse{% elif not item.answer.selected_choice_id %}réponse consultée{% else %}à revoir{% endif %}{% endif %}"
-               {% if item.question.listening.topic %}aria-describedby="co-topic-{{ item.question.pk }}"{% endif %}>
-              {% if item.answer.is_correct %}
-                {% include "study/shared/partials/ui_icon.html" with name="check" icon_class="co-right" only %}
-              {% elif item.answer and not item.answer.selected_choice_id %}
-                {% include "study/shared/partials/ui_icon.html" with name="eye" only %}
-              {% elif item.answer %}
-                {% include "study/shared/partials/ui_icon.html" with name="x" icon_class="co-wrong" only %}
-              {% else %}
-                {% include "study/shared/partials/ui_icon.html" with name="headphones" only %}
-              {% endif %}
-              <strong>Q{{ item.question.number }}</strong>
-              {% if item.question.listening.topic %}
-                <span lang="en" id="co-topic-{{ item.question.pk }}">{{ item.question.listening.topic|markdown_inline }}</span>
-              {% endif %}
-            </a>
-            </th>
-            <td>{% include "study/comprehension/partials/comprehension_question_study_form.html" with csrf_token=csrf_token marker=item.study_marker next_url=request.get_full_path variant="row" only %}</td>
-            <td>{% listening_retry test item.question %}</td>
-            <td>{% include "study/comprehension/partials/comprehension_completion_form.html" with row_question=item.question %}</td>
-          </tr>
+      <div class="co-index-grid">
+        {% for column in question_columns %}
+          {% if column %}
+            {% with last=column|last %}
+            <table class="co-index" aria-label="Question{{ column|length|pluralize }} {{ column.0.question.number }}{% if column|length > 1 %} à {{ last.question.number }}{% endif %}">
+              <thead>
+                <tr><th scope="col">Question</th><th scope="col">Actions</th></tr>
+              </thead>
+              <tbody>
+                {% for item in column %}
+                  <tr data-question-study-row="{{ item.question.pk }}" class="co-track{% if item.is_to_study %} is-to-study{% endif %}">
+                    <th scope="row">
+                      <a href="{% if test.active_attempt %}{% url test.question_route test.slug test.active_attempt.pk item.question.number %}{% else %}{% url test.study_route test.slug item.question.number %}{% endif %}"
+                         aria-label="Question {{ item.question.number }}{% if item.answer %}, {% if item.answer.is_correct %}bonne réponse{% elif not item.answer.selected_choice_id %}réponse consultée{% else %}à revoir{% endif %}{% endif %}"
+                         {% if item.question.listening.topic %}aria-describedby="co-topic-{{ item.question.pk }}"{% endif %}>
+                        {% include "study/shared/partials/ui_icon.html" with name="headphones" only %}
+                        <strong>{{ item.question.number|stringformat:"02d" }}</strong>
+                        {% if item.question.listening.topic %}
+                          <span lang="en" id="co-topic-{{ item.question.pk }}">{{ item.question.listening.topic|markdown_inline }}</span>
+                        {% endif %}
+                        {% if item.answer.is_correct %}
+                          {% include "study/shared/partials/ui_icon.html" with name="check" icon_class="co-right" only %}
+                        {% elif item.answer and not item.answer.selected_choice_id %}
+                          {% include "study/shared/partials/ui_icon.html" with name="eye" only %}
+                        {% elif item.answer %}
+                          {% include "study/shared/partials/ui_icon.html" with name="x" icon_class="co-wrong" only %}
+                        {% endif %}
+                      </a>
+                    </th>
+                    <td>
+                      <div class="t1-table__actions">
+                        {% include "study/comprehension/partials/comprehension_question_study_form.html" with csrf_token=csrf_token marker=item.study_marker next_url=request.get_full_path variant="row" parent_id=test.pk only %}
+                        {% include "study/comprehension/partials/comprehension_completion_form.html" with row_question=item.question %}
+                      </div>
+                    </td>
+                  </tr>
+                {% endfor %}
+              </tbody>
+            </table>
+            {% endwith %}
+          {% endif %}
         {% endfor %}
-        </tbody>
-      </table>
+      </div>
     </section>
   {% endif %}
   {% if attempt_history and not test.active_simulation %}

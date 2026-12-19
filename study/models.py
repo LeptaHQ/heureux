@@ -1284,7 +1284,7 @@ class ComprehensionQuestion(models.Model):
 
 
 class ComprehensionQuestionOverride(models.Model):
-    """An individual exception to a listening test's completion or retry marker."""
+    """A question that differs from its test's completion or opts out of its bookmark."""
 
     class Kind(models.TextChoices):
         COMPLETED = "completed", "Terminé"
@@ -1293,7 +1293,6 @@ class ComprehensionQuestionOverride(models.Model):
     user = models.ForeignKey(django_settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
     question = models.ForeignKey(ComprehensionQuestion, on_delete=models.CASCADE)
     kind = models.CharField(max_length=10, choices=Kind.choices)
-    marked = models.BooleanField()
 
     class Meta:
         constraints = [
@@ -1456,12 +1455,7 @@ class ComprehensionAnswer(models.Model):
 
 
 class ComprehensionQuestionStudy(models.Model):
-    """A learner's « À étudier » marker on one comprehension question.
-
-    The marker is question-level and independent of attempts: it survives a
-    restart, an answer of any kind, and an explicit test completion. Deleting
-    the row is the only way to clear it.
-    """
+    """One bookmark per learner and question, independent of attempts and completion."""
 
     user = models.ForeignKey(
         django_settings.AUTH_USER_MODEL,

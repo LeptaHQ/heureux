@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% load static %}
 {% block page_styles %}
-  {% if test.mode == 'orale' %}<link rel="stylesheet" href="{% static 'study/css/listening.css' %}?v=16">{% endif %}
+  {% if test.mode == 'orale' %}<link rel="stylesheet" href="{% static 'study/css/listening.css' %}?v=17">{% endif %}
 {% endblock %}
 {% block title %}Résultats · {{ test.title }} · {{ test.mode_title }} · Heureux{% endblock %}
 
@@ -68,7 +68,7 @@
       {% else %}
         <a class="btn" href="{% url test.overview_route %}">Retour aux tests</a>
       {% endif %}
-      <a class="btn" href="{% url test.study_list_route %}">Questions à étudier</a>
+      <a class="btn" href="{% url test.study_list_route %}">Questions {{ test.bookmark_label }}</a>
     </div>
   </header>
 
@@ -84,7 +84,7 @@
         <span
           class="is-to-study{% if not study_marked_count %} hidden{% endif %}"
           data-question-study-results-count
-        ><b data-question-study-results-value>{{ study_marked_count }}</b> à étudier</span>
+        ><b data-question-study-results-value>{{ study_marked_count }}</b> {{ test.bookmark_label }}</span>
       </div>
     </div>
     <div class="ce-results-map__grid">
@@ -93,7 +93,7 @@
            class="{% if item.answer.is_correct %}is-correct{% else %}is-wrong{% endif %}{% if item.is_to_study %} is-to-study{% endif %}"
            data-question-study-map="{{ item.study_marker.question_id }}"
            data-question-study-base-label="{{ item.map_label }}"
-           aria-label="{{ item.map_label }}{% if item.is_to_study %}, à étudier{% endif %}">
+           aria-label="{{ item.map_label }}{% if item.is_to_study %}, {{ test.bookmark_label }}{% endif %}">
           {{ item.question.number }}
         </a>
       {% endfor %}
@@ -115,7 +115,7 @@
           <span class="ce-review-item__number">{{ item.question.number }}</span>
           <span class="ce-review-item__prompt">{{ item.question.listening.title|default:item.question.prompt_fr }}</span>
           <span class="ce-review-item__status">
-            <span class="question-study-badge">À étudier</span>
+            <span class="question-study-badge">{{ test.bookmark_label|capfirst }}</span>
             {% if not item.answer %}Sans réponse{% elif item.answer.is_correct %}Correcte <b>{% include "study/shared/partials/ui_icon.html" with name="check" only %}</b>{% elif not item.selected_letter %}Consultée <b>{% include "study/shared/partials/ui_icon.html" with name="eye" only %}</b>{% else %}À revoir <b>{% include "study/shared/partials/ui_icon.html" with name="x" only %}</b>{% endif %}
           </span>
         </summary>

@@ -443,18 +443,18 @@ class ListeningAudioTests(TestCase):
         questions.filter(number__gt=2).update(is_active=False)
         first, second = self.client.get(playlist).json()["missing"]
         self.assertEqual(self.prepare(first["prepare_url"]).status_code, 200)
-        self.assertContains(self.client.get(detail), 'aria-label="Télécharger et écouter le test"')
+        self.assertContains(self.client.get(detail), 'aria-label="Télécharger les audios du test"')
         with self.settings(FRENCH_AUDIO_GENERATION_ENABLED=False):
             self.assertContains(self.client.get(detail), 'aria-label="Écouter le test"')
 
         self.assertEqual(self.prepare(second["prepare_url"]).status_code, 200)
         questions.filter(number=1).update(correct_explanation="Updated explanation.")
         ready = self.client.get(detail)
-        self.assertNotContains(ready, "Télécharger et écouter le test")
+        self.assertNotContains(ready, "Télécharger les audios du test")
         self.assertContains(ready, 'aria-label="Écouter le test"')
 
         questions.filter(number=2).update(prompt_fr="Regardez la deuxième image.")
-        self.assertContains(self.client.get(detail), 'aria-label="Télécharger et écouter le test"')
+        self.assertContains(self.client.get(detail), 'aria-label="Télécharger les audios du test"')
         self.assertEqual([item["number"] for item in self.client.get(playlist).json()["missing"]], [2])
         self.assertEqual(provider.call_count, 2)
 

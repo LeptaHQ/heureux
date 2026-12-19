@@ -615,8 +615,7 @@ Turning off generation or removing the key or PIN does not disable saved audio.
 Heureux adds about two seconds of silence to the end of each CO recording
 at playback. This works for previously saved recordings without using more credits.
 
-**Écouter le test** plays the saved recordings. When preparation is available,
-the button shows a download arrow and reads **Télécharger et écouter le test**
+When preparation is available, **Télécharger les audios du test** appears
 only if a recording is missing or its spoken text or voices have changed.
 The check covers all published questions, even during a shorter practice
 attempt. The confirmation dialog shows the number of missing recordings
@@ -627,9 +626,10 @@ before each new recording. Stopping, leaving the page or encountering an
 error stops further requests. A request already sent can still be billed.
 Check uncertain charges before restarting; the next click checks the cache
 again. Recordings are saved on Heureux, not as an offline download.
-Playback follows question order at 1.25× by default. With generation disabled,
-only saved questions play. The control is unavailable during a simulation
-of that test.
+When the recordings are ready, the button changes to **Écouter le test**.
+Press it to start playback in question order at 1.25× by default. With
+generation disabled, only saved questions play. The control is unavailable
+during a simulation of that test.
 
 The listening library uses the shared five-test batches. **Quick review** shows
 the notebook’s English topics, French cues and listening tips. Each row opens

@@ -7,16 +7,14 @@
       <div class="co-actions">
         <h1>{{ test.title }}</h1>
         {% if questions and french_audio_enabled %}
-          {% with label=listening_needs_preparation|yesno:"Télécharger et écouter le test,Écouter le test" %}
-          <button class="icon-button" type="button" data-co-series data-eo3-series-toggle data-annotation-exclude
+          {% with label=listening_needs_preparation|yesno:"Télécharger les audios du test,Écouter le test" %}
+          <button class="icon-button" type="button" data-eo3-series-toggle data-annotation-exclude
+            data-co-series="{{ listening_needs_preparation|yesno:'download,play' }}"
             data-eo3-series-url="{% url 'study:co_audio_playlist' test.slug %}" aria-pressed="false"
             aria-label="{{ label }}" title="{{ label }}">
             <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8">
               <g data-eo3-series-start-icon>
-                <g data-co-series-download{% if not listening_needs_preparation %} class="hidden"{% endif %}>
-                  <path d="M7 4v11m-4-4 4 4 4-4M2 18v2h10v-2"></path>
-                  <path d="M15 6l7 6-7 6z" fill="currentColor"></path>
-                </g>
+                <path data-co-series-download{% if not listening_needs_preparation %} class="hidden"{% endif %} d="M12 3v12M7.5 10.5 12 15l4.5-4.5M4 20h16"></path>
                 <path data-co-series-play{% if listening_needs_preparation %} class="hidden"{% endif %} d="M7 5l11 7-11 7z" fill="currentColor"></path>
               </g>
               <path data-eo3-series-stop-icon d="M6 6h12v12H6z" fill="currentColor"></path>

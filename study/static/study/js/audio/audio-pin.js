@@ -410,7 +410,7 @@
       return {number: item.number, url: item.prepare_url};
     });
     var credentials = await requestAuthorization("", signal, {
-      title: test + " · Préparer et écouter",
+      title: test + " · Télécharger les audios",
       description: questions.length + (questions.length === 1 ? " audio manquant" : " audios manquants") +
         " · " + characters + " caractères au maximum. Seuls les nouveaux enregistrements consomment des crédits ElevenLabs.",
       download: true,

@@ -215,7 +215,8 @@
     var validated = validate(data);
     if (listening && !signal.aborted) {
       var missing = data.missing.length > 0;
-      startLabel = startTitle = missing ? "Télécharger et écouter le test" : "Écouter le test";
+      toggle.dataset.coSeries = missing ? "download" : "play";
+      startLabel = startTitle = missing ? "Télécharger les audios du test" : "Écouter le test";
       toggle.querySelector("[data-co-series-download]").classList.toggle("hidden", !missing);
       toggle.querySelector("[data-co-series-play]").classList.toggle("hidden", missing);
     }
@@ -223,7 +224,7 @@
   }
   async function start() {
     active = true;
-    phase = "playlist-loading";
+    phase = toggle.dataset.coSeries === "download" ? "preparing" : "playlist-loading";
     skipped = 0;
     index = -1;
     tracks = [];
@@ -239,14 +240,16 @@
     theme.textContent = listening ? "" : "Audios enregistrés uniquement";
     render();
     message("");
-    document.dispatchEvent(new CustomEvent("heureux:speech-start", {detail: {source: source}}));
-    setPlaybackSession(true);
-    audio.src = unlock;
-    audio.play().catch(function () {
-      if (!listening && active && token === epoch && index < 0) {
-        message("Si nécessaire, appuyez sur Lecture après le chargement.");
-      }
-    });
+    if (phase !== "preparing") {
+      document.dispatchEvent(new CustomEvent("heureux:speech-start", {detail: {source: source}}));
+      setPlaybackSession(true);
+      audio.src = unlock;
+      audio.play().catch(function () {
+        if (!listening && active && token === epoch && index < 0) {
+          message("Si nécessaire, appuyez sur Lecture après le chargement.");
+        }
+      });
+    }
     var url = new URL(toggle.dataset.eo3SeriesUrl, location.href);
     if (url.origin !== location.origin) {
       stop("Le lien de lecture continue est invalide.");
@@ -276,6 +279,10 @@
       if (!tracks.length) {
         stop(listening ? "Aucun audio disponible pour ce test. La préparation est désactivée."
           : "Aucun audio enregistré disponible à partir de ce sujet dans ce thème.");
+        return;
+      }
+      if (phase === "preparing") {
+        stop("Les audios sont prêts.");
         return;
       }
       skipped = tracks[0].position - list.data.start_position;

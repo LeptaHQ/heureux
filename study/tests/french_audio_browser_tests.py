@@ -894,18 +894,26 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.page.goto(self.live_server_url + reverse("study:comprehension_oral_test", args=[test.slug]))
         return self.page.locator("[data-co-series]")
 
+    def assert_listening_download_ready(self, toggle):
+        expect(toggle).to_have_accessible_name("Écouter le test")
+        expect(toggle).to_have_attribute("aria-pressed", "false")
+        expect(self.page.locator("[data-eo3-series-panel]")).to_be_hidden()
+        self.assertIsNone(self.page.locator("[data-eo3-series-audio]").get_attribute("src"))
+
     @override_settings(FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=10000)
     @patch("study.audio.french.synthesize")
     def test_listening_series_only_prepares_missing_questions_and_replays_in_order(self, provider):
         self.page.set_viewport_size({"width": 320, "height": 640})
         toggle = self.listening_series()
         provider.return_value = self.silent_audio, []
+        expect(toggle).to_have_accessible_name("Télécharger les audios du test")
         expect(toggle.locator("[data-co-series-download]")).to_be_visible()
         url = toggle.get_attribute("data-eo3-series-url")
         first, second, third = self.client.get(url).json()["missing"]
         provider.assert_not_called()
         toggle.click()
         dialog = self.page.locator("[data-audio-pin-dialog]")
+        expect(dialog.get_by_role("heading")).to_contain_text("Télécharger les audios")
         expect(dialog).to_contain_text("3 audios manquants")
         expect(dialog.locator("[data-audio-pin-device]")).to_be_hidden()
         dialog.get_by_role("button", name="Annuler").click()
@@ -919,6 +927,10 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         expect(dialog).to_contain_text(f'{first["characters"] + third["characters"]} caractères')
         expect(dialog).to_contain_text("crédits ElevenLabs")
         self.enter_audio_pin()
+        self.assert_listening_download_ready(toggle)
+        expect(toggle.locator("[data-co-series-download]")).to_be_hidden()
+        expect(toggle.locator("[data-co-series-play]")).to_be_visible()
+        toggle.click()
         audio = self.page.locator("[data-eo3-series-audio]")
         title = self.page.locator("[data-eo3-series-title]")
         expect(title).to_have_text("Question 1")
@@ -933,8 +945,6 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         toggle.click()
         expect(toggle).to_have_accessible_name("Écouter le test")
         expect(toggle).to_have_attribute("title", "Écouter le test")
-        expect(toggle.locator("[data-co-series-download]")).to_be_hidden()
-        expect(toggle.locator("[data-co-series-play]")).to_be_visible()
         self.page.set_viewport_size({"width": 1280, "height": 844})
         self.page.reload()
         expect(toggle).to_have_accessible_name("Écouter le test")
@@ -946,6 +956,18 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.assertEqual([urlsplit(u).path for u in self.requests if "/preparer/" in u], [
             first["prepare_url"], third["prepare_url"],
         ])
+        self.assertEqual(provider.call_count, 3)
+
+    @override_settings(FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=10000)
+    @patch("study.audio.french.synthesize")
+    def test_listening_download_stays_silent_if_all_questions_were_prepared_since_page_load(self, provider):
+        toggle = self.listening_series()
+        provider.return_value = self.silent_audio, []
+        for item in self.client.get(toggle.get_attribute("data-eo3-series-url")).json()["missing"]:
+            self.client.post(item["prepare_url"], {"confirm_cost": True, "pin": AUDIO_PIN}, content_type="application/json")
+        toggle.click()
+        self.assert_listening_download_ready(toggle)
+        expect(self.page.locator("[data-audio-pin-dialog]")).to_be_hidden()
         self.assertEqual(provider.call_count, 3)
 
     @override_settings(FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=10000)
@@ -965,7 +987,7 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         expect(self.page.locator("[data-audio-pin-dialog]")).to_contain_text("2 audios manquants")
         self.assertEqual(provider.call_count, 2)
         self.enter_audio_pin()
-        expect(self.page.locator("[data-eo3-series-title]")).to_have_text("Question 1")
+        self.assert_listening_download_ready(toggle)
         self.assertEqual(provider.call_count, 4)
         self.assertEqual(provider.call_args_list[1], provider.call_args_list[2])
 
@@ -989,7 +1011,7 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         toggle.click()
         expect(self.page.locator("[data-audio-pin-dialog]")).to_contain_text("3 audios manquants")
         self.enter_audio_pin()
-        expect(self.page.locator("[data-eo3-series-counter]")).to_have_text("1 / 3 audios")
+        self.assert_listening_download_ready(toggle)
         self.assertEqual(provider.call_count, 3)
 
     @override_settings(ADMIN_PIN="", FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=10000)
@@ -1001,14 +1023,14 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         provider.return_value = self.silent_audio, []
         requests = []
         self.page.on("request", lambda r: requests.append(r.post_data_json) if "/preparer/" in r.url else None)
-        self.listening_series().click()
+        toggle = self.listening_series()
+        toggle.click()
         dialog = self.page.locator("[data-audio-pin-dialog]")
         expect(dialog).to_contain_text("3 audios manquants")
         expect(dialog.locator("[data-audio-pin-input]")).to_be_hidden()
         provider.assert_not_called()
         dialog.get_by_role("button", name="Télécharger l’audio").click()
-        self.page.wait_for_function("() => document.querySelector('[data-eo3-series-audio]').currentTime > 0")
-        expect(self.page.locator("[data-eo3-series-title]")).to_have_text("Question 1")
+        self.assert_listening_download_ready(toggle)
         self.assertEqual(requests, [{"confirm_cost": True}] * 3)
         self.assertEqual(provider.call_count, 3)
 

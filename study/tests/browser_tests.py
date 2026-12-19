@@ -16818,6 +16818,15 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 const box = item.getBoundingClientRect();
                 return item.contains(document.elementFromPoint(box.x+box.width/2, box.y+box.height/2));
             })"""))
+            checkbox = rows.first.get_by_role("checkbox")
+            button = checkbox.bounding_box()
+            tick = checkbox.locator("svg").bounding_box()
+            bookmark = rows.first.get_by_role("button").bounding_box()
+            for axis, size in (("x", "width"), ("y", "height")):
+                self.assertAlmostEqual(button[size], bookmark[size], delta=1)
+                self.assertAlmostEqual(
+                    tick[axis] + tick[size] / 2, button[axis] + button[size] / 2, delta=1,
+                )
         cover = self.page.locator(".co-cover")
         cover.get_by_role("checkbox").click()
         expect(done).to_have_count(39)

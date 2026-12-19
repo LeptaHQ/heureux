@@ -17669,6 +17669,7 @@ button.custom-select__button {
   }
   [data-layout="tablet"] body { font-size: max(17px, 1rem); }
   [data-layout="tablet"] .offline-library { max-width: none; }
+  [data-layout="tablet"][data-theme|="reader"] .co:has(> .co-session) { max-width: none; }
   [data-layout="tablet"] :is(
     .detail-grid, .answer-columns, .detail-side, .ce-question-layout, .course-reading-layout, .ee1-writing-editor
   ) {
@@ -17948,6 +17949,8 @@ html[data-theme|="reader"] :is(
   .answer-columns .arg__part p, .offline-document .arg > p, .eo1-response__body, .tache-two-question__content p,
   .answer-columns .eo2-dialogue__question, .eo2-dialogue__boundary p, .eo2-personal-boundary,
   .ce-study-choice__answer strong, .ce-study-correct-answer strong, .formulation-entry-guidance dd,
+  .co-index-grid, .co-track a > span, .co-review-layout, .co-choice, .co-verdict, .co-why,
+  .co-notebook details > div, .co .ce-review-item__prompt, .co .ce-study-library__intro, .co .sim-head p,
   .learn-lesson-content .learn-content-section > p, .learn-key-points li,
   .learn-example blockquote, .learn-mistake p
 ) {
@@ -18040,6 +18043,7 @@ html[data-theme|="reader"] :is(a, button, input, select, textarea, summary):focu
   --ce-coral: var(--text-soft);
   --ce-coral-soft: var(--bg-soft);
 }
+[data-theme|="reader"] .collection-table--listening .ce-group-test-row { --co-action-size: 2rem; }
 [data-theme|="reader"] .lv-studio {
   --lv-action: var(--primary);
   --lv-action-ink: var(--primary-ink);
@@ -18050,13 +18054,15 @@ html[data-theme|="reader"] :is(a, button, input, select, textarea, summary):focu
 [data-theme|="reader"] .bg-review { background: #555; }
 [data-theme|="reader"] .bg-learning { background: #999; }
 [data-theme|="reader"] .ee1-timer.is-warning,
+[data-theme|="reader"] .co-position [role="timer"].is-warning,
+[data-theme|="reader"] .co-choice.is-correct .co-letter,
 [data-theme|="reader"] :is(.ce-results-map__legend, .ce-results-map__grid) .is-correct {
   border-color: var(--text);
   background: var(--text);
   color: var(--surface);
 }
 [data-theme|="reader"] :is(.ce-results-map__legend, .ce-results-map__grid) .is-wrong,
-[data-theme|="reader"] .ce-choice.is-wrong {
+[data-theme|="reader"] :is(.ce-choice, .co-choice).is-wrong {
   border: 2px dashed var(--text);
   background: var(--surface);
   color: var(--text);

@@ -2,7 +2,7 @@
 {% block title %}Questions {{ bookmark.label }} · {{ mode_title }} · Heureux{% endblock %}
 
 {% block content %}
-<div class="ce-shell ce-study-library">
+<div class="ce-shell ce-study-library{% if mode == 'orale' %} co{% endif %}">
   <nav class="ce-breadcrumb" aria-label="Fil d’Ariane">
     <a href="{% url 'study:dashboard' %}">Accueil</a>
     <span aria-hidden="true">›</span>

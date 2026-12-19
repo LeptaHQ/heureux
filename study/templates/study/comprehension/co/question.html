@@ -4,7 +4,7 @@
 {% block listening %}
   <div class="co-session"{% if attempt and not answer %} data-co-autoplay{% endif %}>
     {% if simulation %}
-      <div class="co-position">
+      <div class="co-position co-position--exam">
         <div>
           <strong>Simulation</strong>
           <progress value="{{ answered_count }}" max="{{ total_questions }}" aria-label="Questions terminées"></progress>
@@ -12,7 +12,7 @@
           <span class="co-timers">
             <strong role="timer" aria-label="Temps restant" data-remaining="{{ remaining_seconds }}"
                     data-results="{% url test.results_route test.slug attempt.pk %}">{{ remaining_time }}</strong>
-            <small>Réponse : <span role="timer" aria-label="Temps de réponse" data-answer-seconds="12"></span></small>
+            <small>Réponse : <span role="timer" aria-label="Temps de réponse" data-answer-seconds="10"></span></small>
           </span>
         </div>
       </div>
@@ -49,7 +49,7 @@
       {% if simulation %}
         <form class="co-answer co-exam" method="post">
           {% csrf_token %}
-          <div class="co-choices" role="radiogroup" aria-label="Choisir une réponse">
+          <div class="co-choices{% if question.listening.spoken_choices %} co-choices--spoken{% endif %}" role="radiogroup" aria-label="Choisir une réponse">
             {% for choice in choices %}
               <label class="co-choice">
                 <span class="co-letter">{{ choice.letter }}</span>
@@ -73,7 +73,7 @@
         <div class="co-pending">
           <form method="post" class="co-answer">
             {% csrf_token %}
-            <div class="co-choices" role="group" aria-label="Choisir une réponse pour la valider">
+            <div class="co-choices{% if question.listening.spoken_choices %} co-choices--spoken{% endif %}" role="group" aria-label="Choisir une réponse pour la valider">
               {% for choice in choices %}
                 <button class="co-choice" type="submit" name="choice" value="{{ choice.id }}">
                   <span class="co-letter">{{ choice.letter }}</span>

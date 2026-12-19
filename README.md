@@ -722,7 +722,7 @@ At zero the simulation ends and only submitted answers count.
 Each question allows one full playback at normal speed, even after a refresh.
 The server delivers the saved MP3 or device speech only after claiming that
 play. Simulation never prepares audio or exposes a reusable recording link.
-The 12-second answer timer starts after playback, including the final pause.
+The 10-second answer timer starts after playback, including the final pause.
 This is a simulation rule, not a published TCF Canada time limit.
 At zero, the simulation saves your
 selection or marks the question **Sans réponse**, then moves on. You can
@@ -1004,7 +1004,10 @@ the device’s actual viewport; Heureux does not request or simulate rotation.
 
 In either E Ink theme, open **Aa · Réglages de lecture** in the account menu
 to adjust text size and line spacing. The same appearance, layout and reading
-controls work offline. Timed EE2 and EO3 recordings can
+controls work offline. Listening choices, transcripts, explanations and Quick
+review follow those settings. The speed options open below the player controls
+without covering the question, and both simulation clocks stay in view.
+Timed EE2 and EO3 recordings can
 highlight a word or a whole sentence at a time, using the existing recording.
 On subject and lesson pages, listening tests, Quick review and corrections,
 tap the right or left edge to move one screen forward or back, or use Page Down

@@ -16798,6 +16798,36 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.touchscreen.tap(8, 490)
         self.assertEqual(self.page.evaluate("scrollY"), 0)
 
+    def test_listening_reader_applies_text_settings_from_quick_review_to_the_transcript(self):
+        test = next(t for t in content.load_comprehension_tests() if t.slug == "co-test-1")
+        Command()._import_comprehension_tests([test])
+        self.page.set_viewport_size({"width": 930, "height": 1240})
+        self.page.evaluate("""() => {
+            localStorage.setItem("theme", "reader");
+            localStorage.setItem("layout", "tablet");
+            localStorage.setItem("readerSize", "xl");
+            localStorage.setItem("readerSpacing", "wide");
+        }""")
+        self.page.goto(self.live_server_url + reverse("study:listening_quick_review", args=[test.slug]))
+        typography = "el => [getComputedStyle(el).fontSize, getComputedStyle(el).lineHeight]"
+        sample = self.page.locator(".reader-settings__sample").evaluate(typography)
+        clue = self.page.locator("#q26 td").first
+        self.assertEqual(clue.evaluate(typography), sample)
+        self.assertGreater(clue.bounding_box()["y"], self.page.locator("#q26 th").bounding_box()["y"])
+        self.assert_no_horizontal_overflow()
+
+        self.page.locator("#q26 a").tap()
+        choice = self.page.locator("button.co-choice").nth(1)
+        self.assertEqual(choice.evaluate(typography), sample)
+        choice.tap()
+        expect(self.page.locator(".co-why")).to_be_visible()
+        self.page.get_by_text("Transcription et traduction", exact=True).tap()
+        for selector in (
+            ".co-choice.is-correct", ".co-verdict p", ".co-why p", ".co-turn", '.co-notebook [lang="en"] > p',
+        ):
+            self.assertEqual(self.page.locator(selector).first.evaluate(typography), sample, selector)
+        self.assert_no_horizontal_overflow()
+
     def test_listening_reader_scrolls_past_question_numbers_and_reveals_the_transcript(self):
         test = next(t for t in content.load_comprehension_tests() if t.slug == "co-test-1")
         Command()._import_comprehension_tests([test])
@@ -16810,6 +16840,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.get_by_role("button", name="Nouvelle pratique").tap()
         numbers = self.page.locator(".co-map")
         expect(numbers.get_by_role("link", name="Question 39", exact=True)).to_be_in_viewport()
+        expect(self.page.locator("button.co-choice").last).to_be_in_viewport(ratio=0.99)
         if self.browser.browser_type.name == "chromium":
             box = numbers.bounding_box()
             client = self.context.new_cdp_session(self.page)
@@ -16820,6 +16851,15 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             self.page.wait_for_function("scrollY > 0")
 
         numbers.get_by_role("link", name="Question 26", exact=True).tap()
+        player = self.page.locator("[data-co-audio-reader]")
+        speed = player.locator("[data-eo3-speed-toggle]")
+        speed.tap()
+        menu = player.get_by_role("menu").bounding_box()
+        trigger = speed.bounding_box()
+        self.assertGreaterEqual(menu["y"], trigger["y"] + trigger["height"])
+        self.assertLessEqual(menu["y"] + menu["height"], self.page.locator(".co-choices").bounding_box()["y"])
+        self.page.keyboard.press("Escape")
+        expect(speed).to_be_focused()
         self.page.get_by_role("button", name="Voir la réponse").tap()
         transcript = self.page.get_by_text("Transcription et traduction", exact=True)
         transcript.evaluate("el => scrollBy(0, el.getBoundingClientRect().bottom - innerHeight + 10)")
@@ -16829,6 +16869,28 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         before = self.page.evaluate("scrollY")
         self.page.touchscreen.tap(612, 420)
         self.assertGreater(self.page.evaluate("scrollY"), before)
+
+    def test_listening_reader_keeps_both_clocks_visible_when_paging_through_exam_choices(self):
+        test = factories.make_comprehension_test(mode=ComprehensionMode.ORALE)
+        self.page.set_viewport_size({"width": 320, "height": 568})
+        self.page.evaluate("""() => {
+            localStorage.setItem("theme", "reader-dark");
+            localStorage.setItem("readerSize", "xl");
+            localStorage.setItem("readerSpacing", "wide");
+        }""")
+        self.page.goto(self.live_server_url + reverse("study:listening_simulation", query={"test": test.slug}))
+        self.page.get_by_role("button", name="Démarrer la simulation").tap()
+        exam = self.page.get_by_role("timer", name="Temps restant")
+        expect(exam).to_be_visible()
+        self.page.touchscreen.tap(312, 280)
+        self.assertGreater(self.page.evaluate("scrollY"), 0)
+        self.assertGreaterEqual(exam.bounding_box()["y"], self.page.locator("header.nav").bounding_box()["height"])
+        expect(self.page.get_by_role("timer", name="Temps de réponse")).to_be_in_viewport(ratio=0.99)
+        expect(self.page.get_by_role("radio", checked=True)).to_have_count(0)
+        last = self.page.get_by_role("radio").last
+        last.tap()
+        expect(last).to_be_checked()
+        self.assert_no_horizontal_overflow()
 
     def test_listening_tables_share_one_bookmark_and_keep_completion_independent(self):
         Command()._import_comprehension_tests([t for t in content.load_comprehension_tests() if t.mode == "orale"])

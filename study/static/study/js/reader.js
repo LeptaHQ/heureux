@@ -4,16 +4,18 @@
   var root = document.documentElement;
   var main = document.getElementById("main");
   var content = main.querySelector(".detail-grid > .answer-columns, .eo1-response__body, .learn-lesson-content");
-  var listening = Boolean(main.querySelector(".co-index, .co-review, .co-pending, .co-feedback"));
+  var listening = main.querySelector(".co");
   var library = main.querySelector("[data-offline-library]");
   if (!content && !listening && !library) return;
 
   var nav = document.querySelector("header.nav");
-  var interactive = "a, button, input, select, textarea, label, summary, nav, .nav, [contenteditable], " +
+  var examBar = listening && listening.querySelector(".co-position--exam");
+  var interactive = "a, button, input, select, textarea, label, summary, nav, .nav, .co-position--exam, [contenteditable], " +
     "[role='button'], [role='dialog'], [role='toolbar'], [data-eo3-player], [data-narrator], .user-highlight";
   var overlay = "dialog[open], [data-nav-more][open], [data-eo3-speed-toggle][aria-expanded='true'], " +
     "[data-selection-translate]:not(.hidden), [data-translation-panel]:not(.hidden), [data-note-panel]:not(.hidden)";
   var tap = null;
+  var touchTurn = false;
 
   function canTurn(event) {
     return (content || listening) && root.matches('[data-theme|="reader"]') && root.dataset.readerEdges === "on" &&
@@ -24,7 +26,7 @@
   }
 
   function turn(direction) {
-    var height = window.innerHeight - nav.offsetHeight;
+    var height = window.innerHeight - nav.offsetHeight - (examBar ? examBar.offsetHeight : 0);
     // Keep a couple of lines in view so a page break never loses a line.
     var step = Math.max(1, Math.floor(height - Math.max(48, height * 0.08)));
     window.scrollBy(0, direction * step);
@@ -34,6 +36,7 @@
   // Check before a tap can dismiss the selection, menu or translation panel.
   document.addEventListener("pointerdown", function (event) {
     tap = null;
+    touchTurn = false;
     if (!event.isPrimary || event.pointerType === "pen" || event.button !== 0) return;
     var edge = Math.max(44, Math.min(140, root.clientWidth * 0.13));
     if (event.clientX > edge && event.clientX < root.clientWidth - edge) return;
@@ -50,8 +53,13 @@
     tap = null;
     if (!start || event.pointerId !== start.id || event.timeStamp - start.time > 500 ||
         Math.hypot(event.clientX - start.x, event.clientY - start.y) > 10 || !canTurn(event)) return;
+    touchTurn = event.pointerType === "touch";
     turn(start.direction);
   });
+  // WebKit can send the tap's click to an answer that just scrolled under the finger.
+  document.addEventListener("touchend", function (event) {
+    if (touchTurn && event.cancelable) event.preventDefault();
+  }, { passive: false });
   document.addEventListener("keydown", function (event) {
     if ((event.key !== "PageUp" && event.key !== "PageDown") || !canTurn(event)) return;
     event.preventDefault();
@@ -59,6 +67,12 @@
   });
 
   if (listening) {
+    if (examBar) {
+      new ResizeObserver(function () {
+        examBar.style.top = nav.offsetHeight + "px";
+      }).observe(nav);
+    }
+
     // Corrections can arrive after answering, and native toggle events don't bubble.
     main.addEventListener("toggle", function (event) {
       if (event.target.matches(".co-notebook > details[open]") && root.matches('[data-theme|="reader"]')) {

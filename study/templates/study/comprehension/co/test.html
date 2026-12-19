@@ -42,7 +42,6 @@
               Nouvelle pratique
             </button>
           </form>
-          <p>Réécoute, vitesse réglable et correction immédiate.</p>
         {% endif %}
       </section>
       <section aria-label="Simulation">
@@ -50,7 +49,6 @@
           {% include "study/shared/partials/ui_icon.html" with name="clock" only %}
           Simulation{% if test.active_simulation %} en cours{% endif %}
         </a>
-        <p>35 min · Une écoute par question. Correction à la fin.</p>
       </section>
       <div class="co-actions co-cover__status">
         {% listening_retry test %}

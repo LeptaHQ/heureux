@@ -1,4 +1,6 @@
-{% if url %}
+{% if submit %}
+  <button class="home-destination home-destination--{{ tone }}" type="submit">
+{% elif url %}
   <a class="home-destination home-destination--{{ tone }}{% if available is False %} home-destination--soon{% endif %}"{% if task_slug %} data-expression-task="{{ task_slug }}"{% endif %}{% if choice %} data-task-choice="{{ choice }}"{% endif %} href="{{ url }}"{% if title_id %} aria-labelledby="{{ title_id }}"{% endif %}>
 {% else %}
   <article class="home-destination home-destination--{{ tone }}" aria-disabled="true">
@@ -10,9 +12,9 @@
     <strong{% if title_id %} id="{{ title_id }}"{% endif %}>{{ title }}{% if format_label %} <small>· {{ format_label }}</small>{% endif %}</strong>
     <span>{{ description }}</span>
   </span>
-  {% if url and available is not False %}
+  {% if submit or url and available is not False %}
     <span class="home-destination__arrow" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</span>
   {% else %}
     <span class="badge-soon">À venir</span>
   {% endif %}
-{% if url %}</a>{% else %}</article>{% endif %}
+{% if submit %}</button>{% elif url %}</a>{% else %}</article>{% endif %}

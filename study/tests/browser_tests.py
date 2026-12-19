@@ -16423,11 +16423,12 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             """
             cells => cells.map(cell => {
               const box = cell.getBoundingClientRect();
-              return { width: box.width, height: box.height };
+              return { width: box.width, height: box.height, radius: getComputedStyle(cell).borderRadius };
             })
             """
         )
         self.assertTrue(map_cells)
+        self.assertTrue(all(cell["radius"] == "50%" for cell in map_cells))
         self.assertLessEqual(max(cell["width"] for cell in map_cells), 44)
         self.assertTrue(
             all(abs(cell["width"] - cell["height"]) <= 1 for cell in map_cells)
@@ -16439,6 +16440,13 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         )
         self.assertLessEqual(max(summary_heights), 96)
         self.assert_no_horizontal_overflow()
+
+        retry = self.page.get_by_role("button", name="Entraînement ciblé")
+        restart = self.page.get_by_role("button", name="Refaire le test")
+        box = retry.bounding_box()
+        self.assertLessEqual(box["y"] + box["height"], restart.bounding_box()["y"])
+        retry.click()
+        expect(self.page.locator("h1")).to_have_text("Question 1 sur 1")
 
     def test_comprehension_batches_use_nested_tables_for_written_tests(self):
         self.disable_service_worker()
@@ -18248,9 +18256,15 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.assertIn("is-to-study", review_item.get_attribute("class"))
         review_item.locator("summary").first.click()
         self.page.set_viewport_size({"width": 320, "height": 568})
-        player = review_item.locator("[data-co-audio-reader]")
-        self.assertLessEqual(player.bounding_box()["height"], 75)
+        player = review_item.locator("[data-co-audio-reader]").bounding_box()
+        self.assertLessEqual(player["height"], 75)
         review_marker = review_item.locator("[data-question-study-button]")
+        expect(review_marker).to_have_text("")
+        bookmark = review_marker.bounding_box()
+        self.assertLessEqual(player["x"] + player["width"], bookmark["x"])
+        self.assertAlmostEqual(
+            player["y"] + player["height"] / 2, bookmark["y"] + bookmark["height"] / 2, delta=2,
+        )
         self.assertEqual(review_marker.get_attribute("aria-pressed"), "true")
         self.assert_no_horizontal_overflow()
 

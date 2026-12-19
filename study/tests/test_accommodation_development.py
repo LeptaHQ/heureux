@@ -239,28 +239,28 @@ class AccommodationDevelopmentTests(SimpleTestCase):
         self.assertEqual(self.hints[row.group][1]["english"], "Pitch size, shade and quiet surroundings")
         self.assertIn("tent branch is illustrative", row.note)
 
-    def test_seaside_rental_uses_a_us_example_and_open_stay_length_and_equipment_questions(self):
+    def test_seaside_rental_checks_dates_location_capacity_and_what_the_price_includes(self):
         row = self.by_group["neighbor-seaside-house-rental"]
-        self.assertIn("quartier de Seattle", row.questions[0].question)
-        self.assertIn("combien de temps", row.questions[0].question)
-        self.assertIn("en voiture", row.questions[0].answer)
-        self.assertIn("durée du séjour est-elle flexible", row.questions[1].question)
-        self.assertNotIn("au moins une semaine", row.questions[1].question)
-        self.assertIn("300 $, déduit du loyer", row.questions[2].answer)
-        self.assertEqual(row.questions[3].follow_up_to, 3)
-        self.assertIn("distincte de l'acompte", row.questions[3].answer)
+        self.assertIn("au moins une semaine", row.questions[0].question)
+        self.assertIn("sept nuits au minimum", row.questions[0].answer)
+        self.assertIn("secteur de Seattle", row.questions[1].question)
+        self.assertIn("kilomètres du centre-ville", row.questions[1].answer)
+        self.assertIn("la plage à pied", row.questions[2].question)
+        self.assertIn("commerces, restaurants ou activités", row.questions[3].question)
+        self.assertIn("chambres et de lits", row.questions[4].question)
         self.assertTrue(row.questions[5].question.startswith("Quels équipements"))
         self.assertIn("par exemple", row.questions[5].question)
-        self.assertIn("la plage et les commerces à pied", row.questions[6].question)
-        self.assertIn("obtenir par écrit", row.questions[7].question)
-        self.assertIn("remise des clés", row.questions[7].question)
+        self.assertIn("300 $, déduit du loyer", row.questions[6].answer)
+        self.assertEqual(row.questions[7].follow_up_to, 7)
+        self.assertIn("compris dans ce tarif", row.questions[7].question)
+        self.assertIn("80 $ de plus", row.questions[7].answer)
         self.assertIn("not help finding your main home", row.note)
         self.assertNotRegex(
             " ".join((row.opening, *(q.question for q in row.questions))),
             r"Carleton|Gaspésie",
         )
         self.assertEqual(
-            self.hints[row.group][1]["english"], "Available dates and flexibility of stay length",
+            self.hints[row.group][0]["english"], "Available dates and minimum stay",
         )
 
     def test_colleague_rental_keeps_availability_first_and_distinguishes_advance_and_damage_deposits(self):

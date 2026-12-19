@@ -1310,6 +1310,18 @@
       "fb368580b205e7ea3e07b9fabcc227ee63476189e8ab66d786164d1bfc8d090c": {
         "english": "What experience or training would you like the person to have, particularly in first aid?",
         "french": "Quelle expérience ou formation souhaitez-vous que la personne possède, notamment en premiers secours ?"
+      },
+      "4442b90cc4c5a76ea27c1c92cdd16cf1f967189f61d2fae86cf96461dda128fd": {
+        "english": "What would the babysitter have to do: pick the children up from school, help with homework or prepare meals?",
+        "french": "Quelles tâches la personne devra-t-elle assurer : sortie de l'école, aide aux devoirs ou préparation des repas ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "e6f0d4c3c8a8e7cf7aa81b1a644ccd5cc2a1c2d7ffa27aab66b3f17b961dc48a": {
+        "english": "How would you like to meet the person I might recommend?",
+        "french": "Comment souhaitez-vous rencontrer la personne que je pourrais vous recommander ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       }
     },
     "colleague-board-game-club": {
@@ -8340,6 +8352,48 @@
       "f942a1ab8b2407acf7e103f8ffe5c8ac028c8c3025ee93d35bc515805e48edf5": {
         "english": "In which part of Seattle is the house located, and how long does it take to get to the city centre?",
         "french": "Dans quel quartier de Seattle se trouve la maison, et combien de temps faut-il pour rejoindre le centre-ville ?"
+      },
+      "954f1378d4c7ecfd157464814cf7a241889dc1bca1c255446b6a9a64a37b7218": {
+        "english": "Which dates are still available, and do you have to book for at least a week?",
+        "french": "Quelles périodes sont encore disponibles, et faut-il réserver au moins une semaine ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "3d83d31e2a7dadc05ec5a8009ef623e89cb8742951b6bec9470c87532534f2c0": {
+        "english": "Which part of Seattle is the house in, and how far is it from the city centre?",
+        "french": "Dans quel secteur de Seattle se situe la maison, et à quelle distance se trouve le centre ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "0186e94bdc2630956d933116fff54111ce394acd142ce555f3f1f9964b3b2496": {
+        "english": "Can you walk to the beach from the house?",
+        "french": "Est-ce qu'on peut rejoindre la plage à pied depuis la maison ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "0e13baf365fd8e19198b2a3ac6136bf499dfb6166daf7e50e4f0e3c37a9924b7": {
+        "english": "What shops, restaurants or activities are easy to get to nearby?",
+        "french": "Quels commerces, restaurants ou activités trouve-t-on facilement dans les environs ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "46e54d8bb7e0f0d53dcfa9f8d9f91762f8fd5c388f8b7975cf813c78c000a58b": {
+        "english": "What facilities are available to guests, such as a fully equipped kitchen, a washing machine or a barbecue?",
+        "french": "Quels équipements sont à la disposition des locataires, par exemple une cuisine équipée, un lave-linge ou un barbecue ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "2ea4e55947292e8e5cd37c45dc85e36052ea9b76974d3e01e05ff7dd540e31e5": {
+        "english": "How much do you charge for a week in July, and do I need to pay a deposit when booking?",
+        "french": "Quel tarif demandez-vous pour une semaine en juillet, et faut-il verser un dépôt à la réservation ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
+      },
+      "c874281bad5ae18a2cc455fa31cd2c539145a4b57b7291152ac72dd6f8276b06": {
+        "english": "Does that price include water, electricity, parking and end-of-stay cleaning?",
+        "french": "L'eau, l'électricité, le stationnement et le ménage de fin de séjour sont-ils compris dans ce tarif ?",
+        "provider": "editorial",
+        "review_note": "Editorial translation aligned with the complete French dialogue and source prompt."
       }
     },
     "neighbor-vancouver-running-race": {

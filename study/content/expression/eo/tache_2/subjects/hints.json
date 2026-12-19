@@ -1868,8 +1868,8 @@
         "english": "Proposed pay, payment method and timing"
       },
       {
-        "french": "Première rencontre avec les enfants avant de confirmer la garde",
-        "english": "Initial meeting with the children before confirming childcare"
+        "french": "Façon de rencontrer la personne recommandée",
+        "english": "How to meet the person being recommended"
       }
     ],
     "hotel-host-services": [
@@ -1976,36 +1976,36 @@
     ],
     "neighbor-seaside-house-rental": [
       {
-        "french": "Périodes disponibles et souplesse de la durée du séjour",
-        "english": "Available dates and flexibility of stay length"
+        "french": "Dates disponibles et durée minimale du séjour",
+        "english": "Available dates and minimum stay"
+      },
+      {
+        "french": "Quartier de Seattle et distance du centre-ville",
+        "english": "Seattle neighbourhood and distance from the city centre"
+      },
+      {
+        "french": "Accès à pied à la plage depuis la maison",
+        "english": "Walking to the beach from the house"
+      },
+      {
+        "french": "Commerces, restaurants et activités à proximité",
+        "english": "Nearby shops, restaurants and activities"
       },
       {
         "french": "Chambres, lits et capacité de couchage",
         "english": "Bedrooms, beds and sleeping capacity"
       },
       {
-        "french": "Quartier de Seattle et temps de trajet vers le centre-ville",
-        "english": "Seattle neighbourhood and travel time downtown"
+        "french": "Équipements disponibles : cuisine, lave-linge ou barbecue",
+        "english": "Available facilities: kitchen, washing machine or barbecue"
       },
       {
-        "french": "Équipements disponibles, par exemple lave-linge ou barbecue",
-        "english": "Available equipment, such as a washing machine or barbecue"
+        "french": "Tarif d'une semaine en juillet et dépôt à la réservation",
+        "english": "Price for a week in July and deposit when booking"
       },
       {
-        "french": "Accès à pied à la plage et aux commerces, temps de marche",
-        "english": "Walking access to the beach and shops, and walking times"
-      },
-      {
-        "french": "Prix pour la semaine choisie et acompte déduit du loyer",
-        "english": "Price for the chosen week and advance payment credited to the rent"
-      },
-      {
-        "french": "Prestations comprises et caution remboursable distincte",
-        "english": "Included services and separate refundable damage deposit"
-      },
-      {
-        "french": "Visite et conditions écrites d'annulation et de remise des clés",
-        "english": "Viewing and written cancellation and key-handover terms"
+        "french": "Eau, électricité, stationnement et ménage compris dans le tarif ou en supplément",
+        "english": "Water, electricity, parking and final cleaning: included or extra"
       }
     ],
     "friend-holiday-apartment-watch": [

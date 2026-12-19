@@ -556,6 +556,21 @@
             {"topic": "Maison et cadre", "question": "Peut-on rejoindre la plage et les commerces à pied, et le quartier reste-t-il calme le soir ?", "follow_up_to": null},
             {"topic": "Conditions de location", "question": "Avant de réserver, peut-on visiter la maison et obtenir par écrit les conditions d'annulation et de remise des clés ?", "follow_up_to": null}
           ]
+        },
+        {
+          "group": "neighbor-seaside-house-rental",
+          "opening": "Bonjour Ève ! Votre maison à Seattle pourrait bien me convenir pour les vacances, alors j'aimerais avoir quelques précisions.",
+          "closing": "Merci pour ces précisions, Ève ! Je vais vérifier mes dates et les conditions de location avant de me décider.",
+          "questions": [
+            {"topic": "Disponibilités et capacité", "question": "Quelles périodes sont encore disponibles, et la durée du séjour est-elle flexible ?", "follow_up_to": null},
+            {"topic": "Disponibilités et capacité", "question": "Combien de chambres et de lits y a-t-il, et combien de personnes peuvent dormir confortablement ?", "follow_up_to": null},
+            {"topic": "Maison et cadre", "question": "Dans quel quartier de Seattle se trouve la maison, et combien de temps faut-il pour rejoindre le centre-ville ?", "follow_up_to": null},
+            {"topic": "Maison et cadre", "question": "Quels équipements sont à la disposition des locataires, par exemple un lave-linge ou un barbecue ?", "follow_up_to": null},
+            {"topic": "Maison et cadre", "question": "Peut-on rejoindre la plage et les commerces à pied, et combien de temps faut-il prévoir ?", "follow_up_to": null},
+            {"topic": "Prix et garanties", "question": "Pour une semaine en juillet, quel serait le montant total, et quel acompte faudrait-il verser pour réserver ?", "follow_up_to": null},
+            {"topic": "Prix et garanties", "question": "Que comprend ce prix, et une caution remboursable est-elle demandée en plus de l'acompte ?", "follow_up_to": 6, "condition": "If rent is quoted without clarifying inclusions or a separate damage deposit."},
+            {"topic": "Conditions de location", "question": "Avant de réserver, peut-on visiter la maison et obtenir par écrit les conditions d'annulation et de remise des clés ?", "follow_up_to": null}
+          ]
         }
       ]
     },
@@ -1673,6 +1688,21 @@
             {"topic": "Profil et rémunération", "question": "Quelle expérience ou formation souhaitez-vous que la personne possède, notamment en premiers secours ?", "follow_up_to": null},
             {"topic": "Profil et rémunération", "question": "Quelle rémunération proposez-vous pour cette garde, et comment et quand sera-t-elle versée ?", "follow_up_to": null},
             {"topic": "Profil et rémunération", "question": "Comment souhaitez-vous rencontrer la personne que je pourrais vous recommander ?", "follow_up_to": null}
+          ]
+        },
+        {
+          "group": "colleague-babysitter-referral-needs",
+          "opening": "Bonjour ! Pour voir si je peux vous recommander quelqu'un, j'aimerais préciser vos besoins pour la garde.",
+          "closing": "Merci pour ces précisions. Je vais voir si une personne de mon entourage correspond à vos besoins.",
+          "questions": [
+            {"topic": "Enfants et organisation", "question": "Combien d'enfants faudrait-il garder et quels âges ont-ils ?", "follow_up_to": null},
+            {"topic": "Enfants et organisation", "question": "Quels jours et horaires faut-il couvrir, et à partir de quand et pour quelle durée ?", "follow_up_to": null},
+            {"topic": "Enfants et organisation", "question": "Dans quel quartier se ferait la garde, et serait-ce chez vous ou chez la personne recommandée ?", "follow_up_to": null},
+            {"topic": "Tâches à assurer", "question": "Quelles tâches devra assurer la personne : sortie de l'école, aide aux devoirs ou préparation des repas ?", "follow_up_to": null},
+            {"topic": "Tâches à assurer", "question": "Y a-t-il des allergies, des aliments à éviter ou des soins particuliers dont la personne devra tenir compte ?", "follow_up_to": 4, "condition": "If the duties involve meals or care needs that have not been explained."},
+            {"topic": "Profil et rémunération", "question": "Quelle expérience ou formation souhaitez-vous que la personne possède, notamment en premiers secours ?", "follow_up_to": null},
+            {"topic": "Profil et rémunération", "question": "Quelle rémunération proposez-vous pour cette garde, et comment et quand sera-t-elle versée ?", "follow_up_to": null},
+            {"topic": "Profil et rémunération", "question": "Souhaitez-vous prévoir une première rencontre entre la personne et vos enfants avant de confirmer la garde ?", "follow_up_to": null}
           ]
         }
       ]

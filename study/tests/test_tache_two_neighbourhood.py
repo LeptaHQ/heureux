@@ -499,23 +499,21 @@ class TacheTwoNeighbourhoodCorpusTests(SimpleTestCase):
         self.assertIn("tarif actuel", provider.questions[6].answer)
         self.assertIn("avec son accord", provider.questions[7].answer)
 
-    def test_babysitter_first_meeting_includes_children_before_confirming_care(self):
+    def test_babysitter_referral_asks_how_to_meet_the_recommended_person(self):
         row = self.by_group["colleague-babysitter-referral-needs"]
         self.assertEqual(
             row.questions[7].question,
-            "Souhaitez-vous prévoir une première rencontre entre la personne et vos enfants avant de confirmer la garde ?",
+            "Comment souhaitez-vous rencontrer la personne que je pourrais vous recommander ?",
         )
-        self.assertTrue(row.questions[7].answer.startswith("Oui"))
+        self.assertIn("par téléphone", row.questions[7].answer)
         self.assertIn("avec les enfants", row.questions[7].answer)
         self.assertEqual(
             self.hints[row.group][7]["english"],
-            "Initial meeting with the children before confirming childcare",
+            "How to meet the person being recommended",
         )
         before = self.history[row.group]["revisions"][3]
-        self.assertEqual(
-            [question.question for question in row.questions[:7]],
-            [question["question"] for question in before["questions"][:7]],
-        )
+        for index in (0, 1, 2, 4, 5, 6, 7):
+            self.assertEqual(row.questions[index].question, before["questions"][index]["question"])
         snapshot = json.dumps(before, ensure_ascii=False, sort_keys=True).encode()
         self.assertEqual(
             hashlib.sha256(snapshot).hexdigest(),

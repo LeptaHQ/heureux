@@ -155,7 +155,7 @@ class TacheTwoLocationCorpusTests(SimpleTestCase):
                     hashlib.sha256(snapshot).hexdigest(), superseded_layouts[group],
                 )
                 self.assertIn("Seattle", by_group[group].opening)
-                self.assertIn("Alki", by_group[group].questions[2].answer)
+                self.assertIn("Alki", by_group[group].questions[1].answer)
                 continue
             matches = [
                 row for row in (*history.revisions[1:], by_group[group])
@@ -413,7 +413,7 @@ class TacheTwoLocationCorpusTests(SimpleTestCase):
                 "Allergies, foods to avoid and care needs to tell the recommended person",
                 "Experience, training and first aid",
                 "Proposed pay, payment method and timing",
-                "Initial meeting with the children before confirming childcare",
+                "How to meet the person being recommended",
             ),
             "grocery-store-home-delivery": (
                 "Delivery to the address given",
@@ -1655,7 +1655,7 @@ class PublishedTacheTwoHighlightTests(TestCase):
 
     def test_babysitter_referral_reorder_preserves_unchanged_questions_and_archived_notes(self):
         self.assert_revision_highlights_preserved(
-            "colleague-babysitter-referral-needs", {1: 1}, revision=0,
+            "colleague-babysitter-referral-needs", {1: 1, 8: 8}, revision=0,
         )
 
     def test_grocery_fee_before_timing_reorder_preserves_unchanged_question_highlights(self):
@@ -1831,7 +1831,7 @@ class PublishedTacheTwoHighlightTests(TestCase):
         cases = {
             "animal-protection-association-invitation": (0, {3: 3, 6: 6}),
             "child-friends-family-holiday-invitation": (1, {6: 6}),
-            "colleague-babysitter-referral-needs": (1, {1: 1, 4: 4, 6: 6}),
+            "colleague-babysitter-referral-needs": (1, {1: 1, 6: 6, 8: 8}),
             "friend-holiday-apartment-watch": (1, {1: 1, 2: 2, 4: 5}),
             "friend-homeless-meal-volunteering": (1, {2: 4, 5: 5, 7: 7}),
             "friend-three-year-old-weekend-care": (2, {3: 3}),
@@ -1890,7 +1890,7 @@ class PublishedTacheTwoHighlightTests(TestCase):
         cases = {
             "animal-protection-association-invitation": (1, {1: 1, 2: 2, 3: 3, 6: 6, 7: 7}),
             "child-friends-family-holiday-invitation": (2, {4: 4, 5: 5, 6: 6}),
-            "colleague-babysitter-referral-needs": (2, {1: 1, 2: 2, 3: 3, 4: 4, 6: 6}),
+            "colleague-babysitter-referral-needs": (2, {1: 1, 2: 2, 3: 3, 6: 6, 8: 8}),
             "friend-holiday-apartment-watch": (2, {1: 1, 2: 2, 5: 5}),
             "friend-homeless-meal-volunteering": (2, {2: 4, 3: 1, 5: 5, 7: 7}),
             "friend-three-year-old-weekend-care": (3, {3: 3, 4: 4}),
@@ -1914,12 +1914,10 @@ class PublishedTacheTwoHighlightTests(TestCase):
             revision=2,
         )
 
-    def test_babysitter_first_meeting_refinement_preserves_all_other_question_highlights(self):
-        self.assert_revision_highlights_preserved(
-            "colleague-babysitter-referral-needs",
-            {number: number for number in range(1, 8)},
-            revision=3,
-        )
+    def test_babysitter_referral_preserves_retained_questions_in_both_meeting_layouts(self):
+        for revision in (3, 4):
+            self.assert_revision_matches_current("colleague-babysitter-referral-needs", revision=revision)
+            Annotation.objects.filter(user=self.user).delete()
 
     def test_apartment_watering_refinement_preserves_moved_visit_question_and_other_highlights(self):
         self.assert_revision_highlights_preserved(
@@ -2109,9 +2107,9 @@ class PublishedTacheTwoHighlightTests(TestCase):
         )
 
     def test_seaside_house_development_preserves_the_retained_capacity_question_and_old_notes(self):
-        self.assert_revision_matches_current(
-            "neighbor-seaside-house-rental", revision=0,
-        )
+        for revision, retained in enumerate(({2: 3, 3: 4, 4: 5, 6: 1, 7: 7, 8: 8}, {5: 5}, {2: 5})):
+            self.assert_revision_highlights_preserved("neighbor-seaside-house-rental", retained, revision=revision)
+            Annotation.objects.filter(user=self.user).delete()
 
     def test_summer_house_development_recovers_retained_and_pre_geography_highlights(self):
         self.assert_revision_matches_current(

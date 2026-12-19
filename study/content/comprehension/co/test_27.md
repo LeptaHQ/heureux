@@ -37,7 +37,7 @@ The Série 14 recording shows the questions but has no sound. Practice voices re
 
 **Q32–Q36.** The ending of Q32 here mentions not having access to money and loses the reason for the change. Test 1 Q32 supplies the parallel passage about pooled incomes and women earning money. This card in turn clarifies *ont accès à l’argent*. Q33 follows the matching report in Test 20 Q32 where the last line breaks up. Q34’s minister is read as *Michèle Delaunay*. The change of voice before the home care estimate is inferred; the projection for 2020 belongs to the report. In Q35 *dépasser* is partly obscured. The closing call for evidence is clear. Q36 keeps the unusual greeting *j’espère bien que vous êtes bien chez vous*.
 
-**Q37–Q39.** Q37 says *jeux vidéo* but all four options say *jouets*. The opening, probably *Noël*, and the first speaker’s concern are reconstructed. The second speaker distinguishes safety rules from prior approval. In Q38, Test 7 Q38 confirms *vitalité* rather than *vulgarité* and helps recover the condition on local autonomy. This version starts with the reply. In Q39 the middle breaks up around *notre humeur et notre cerveau* and *les repères fondamentaux de la vie*. The reading uses Test 29 Q39 for the contrast between activity and distraction and the crucial negative *à aucun moment notre cerveau n’entre*. This card’s *monde naturel* and *selon l’interprète* differ from *ordre naturel* and *selon l’intervenant* in Test 29.
+**Q37–Q39.** Q37 prints *nouvel est passé* and *jeux vidéo*. Test 37 Q37 opens with *Noël est passé* and discusses *jouets*, matching all four choices here. We use that reading to reconstruct the host’s concern about toy safety. In Q38, Test 7 Q38 confirms *vitalité* rather than *vulgarité* and helps recover the condition on local autonomy. This version starts with the reply. In Q39 the middle breaks up around *notre humeur et notre cerveau* and *les repères fondamentaux de la vie*. The reading uses Test 29 Q39 for the contrast between activity and distraction and the crucial negative *à aucun moment notre cerveau n’entre*. This card’s *monde naturel* and *selon l’interprète* differ from *ordre naturel* and *selon l’intervenant* in Test 29.
 
 </details>
 
@@ -216,14 +216,14 @@ The Série 14 recording shows the questions but has no sound. Practice voices re
 
 **Put the two halves of the arrangement together.** A local board can make its own decisions and still stay in touch with the Foundation. Picture the phone line between them: what relationship does it represent?
 
-## Test 27 · Q37 — Les jeux et la sécurité
+## Test 27 · Q37 — La sécurité des jouets
 
 <details lang="fr" markdown="1">
 <summary>Transcription française · passages reconstitués</summary>
 
-**Animateur :** Bonjour à tous, Noël est passé et maintenant on va s’intéresser aux jeux vidéo. Alors, il faut dire que je pensais qu’on ne pouvait pas mettre dans le commerce un jeu qui n’était pas sain pour les enfants et pour les gens qui jouent aussi.
+**Animateur :** Bonjour à tous, Noël est passé et maintenant on va s’intéresser aux jouets. Alors, il faut dire que je pensais qu’on ne pouvait pas mettre dans le commerce un jouet qui n’était pas sain pour les enfants et pour les grands qui jouent aussi.
 
-**Invitée :** Il est vrai que pour les jeux, il existe des réglementations qui s’appliquent, notamment sur l’interdiction de certaines substances qui ne doivent pas être présentes dans le jeu, ou alors avec une limite de concentration. Après, comme pour tous les produits de consommation sur le marché, il n’y a pas d’autorisation de mise sur le marché comme ça existe pour les médicaments.
+**Invitée :** Il est vrai que pour les jouets, il existe des réglementations qui s’appliquent, notamment sur l’interdiction de certaines substances qui ne doivent pas être présentes dans les jouets, ou alors avec une limite de concentration. Après, comme pour tous les produits de consommation sur le marché, il n’y a pas d’autorisation de mise sur le marché comme ça existe pour les médicaments.
 
 **Question 37.** De quoi s’étonne le premier interlocuteur ?
 
@@ -232,9 +232,9 @@ The Série 14 recording shows the questions but has no sound. Practice voices re
 <details lang="en" markdown="1">
 <summary>English translation · includes reconstructed wording</summary>
 
-**Host:** Hello everyone. Christmas is over and now we’re going to look at video games. I must say, I thought you couldn’t put a game on sale if it wasn’t safe for children and for other people who play it too.
+**Host:** Hello everyone. Christmas is over and now we’re going to look at toys. I must say, I thought you couldn’t put a toy on sale if it wasn’t safe for children and for the grown-ups who play with it too.
 
-**Guest:** It’s true that games are subject to regulations. Some substances are banned from games altogether, while others are allowed only up to a certain concentration. But like consumer products generally, games don’t need the kind of approval medicines require before they can go on sale.
+**Guest:** It’s true that toys are subject to regulations. Some substances are banned from toys altogether, while others are allowed only up to a certain concentration. But like consumer products generally, toys don’t need the kind of approval medicines require before they can go on sale.
 
 **Question 37.** What surprises the first speaker?
 
@@ -252,9 +252,9 @@ The Série 14 recording shows the questions but has no sound. Practice voices re
 
 **Answer: A**
 
-**A.** The host assumed an unsafe game couldn’t reach the shops. The guest explains there’s no advance approval like the one required for medicines. **What surprises him is that a product can go on sale without that prior health clearance.** The options say “toys” although the opening says “video games.” Read “without a health check” narrowly here: safety rules still apply.
+**A.** *Je pensais qu’on ne pouvait pas…* tells you what the host had assumed: an unsafe toy couldn’t make it onto the shelves. The guest explains that safety rules still apply, but toys don’t need the advance approval required for medicines. **He’s surprised a toy can go on sale without that prior health check.**
 
-**B.** Other people playing are mentioned in connection with safety. The host doesn’t say they take toys away from children.
+**B.** The host mentions *les grands* because adults play too and the toys need to be safe for them. He doesn’t say they take toys away from children.
 
 **C.** The opening locates the discussion after a holiday. It doesn’t compare levels of interest over the year.
 

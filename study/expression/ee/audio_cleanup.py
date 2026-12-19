@@ -11,7 +11,7 @@ from django.db import transaction
 from study.audio.french import normalize_text
 from study.expression.ee.audio import narration_group, private_track, response_sources
 from study.expression.ee.prompts import display_writing_prompt
-from study.expression.ee.responses import overrides_by_sujet, writing_model_versions
+from study.expression.ee.responses import writing_model_versions
 from study.expression.eo.tache_3.audio import (
     MAX_AUDIO_BYTES, WORD, NarrationError, NarrationSource, narration_fingerprint,
     saved_recordings, source_matches_recording,
@@ -112,15 +112,11 @@ def recovery_source(journal, sujet, canonical):
     key = hashlib.sha256(prompt.encode()).hexdigest()[:16]
     group = narration_group(sujet_id, f"prompt-{key}-{match[1]}")
     text = f"{prompt}\n\n{body}"
-    overrides = (
-        overrides_by_sujet(journal.owner_id, [canonical.pk]).get(canonical.pk, {})
-        if journal.owner_id is not None else {}
-    )
     personal = PersonalWritingResponse.objects.filter(
         sujet=canonical, user_id=journal.owner_id,
     ).first() if journal.owner_id is not None else None
     sources = response_sources(
-        sujet, canonical, writing_model_versions(canonical, overrides), personal, journal.owner_id,
+        sujet, canonical, writing_model_versions(canonical), personal, journal.owner_id,
     )
     if not any(
         source.group == group and source.text == text and source.owner_id == journal.owner_id

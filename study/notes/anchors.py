@@ -212,12 +212,6 @@ def _ee_tache_three_root_context(prompt, content):
             (source.document1, source.document2)
         ),
         "ee_response_copy_text": copy_text,
-        "ee_response_origin": (
-            "author"
-            if prompt.response.content_key
-            in content_module.load_ee_tache_three_author_responses()
-            else "original"
-        ),
         "ee_position_blocks": ee_tache_three_position_blocks(
             content.position_claire
         ),

@@ -226,12 +226,6 @@
      "source_field": "body"
     },
     {
-     "french": "Chers amis,",
-     "english": "Dear friends,",
-     "source_key": "ee-tache1:novembre:combinaison-4",
-     "source_field": "body"
-    },
-    {
      "french": "Coucou Jo et Nan,",
      "english": "Hey Jo and Nan,",
      "source_key": "ee-tache1:mai:combinaison-3-bis",
@@ -276,19 +270,13 @@
    "english": "I hope [subject pronoun] [verb] well!",
    "usage": "Après l'appel, une phrase de nouvelles réchauffe le message avant d'entrer dans le sujet.",
    "grammar": "« J'espère que » est suivi de l'indicatif, jamais du subjonctif : j'espère que tu vas bien.",
-   "example": "J’espère que tu vas bien !",
-   "example_english": "I hope you're doing well!",
-   "source_key": "ee-tache1:janvier:combinaison-2",
+   "example": "J’espère que vous allez bien !",
+   "example_english": "I hope you're all doing well!",
+   "source_key": "ee-tache1:janvier:combinaison-19",
    "transfer_prompt": "Ouvrez un message à un ancien collègue dont vous n'avez pas de nouvelles depuis un an.",
    "essential": false,
    "themes": [],
    "examples": [
-    {
-     "french": "J’espère que tu vas bien !",
-     "english": "I hope you're doing well!",
-     "source_key": "ee-tache1:janvier:combinaison-2",
-     "source_field": "body"
-    },
     {
      "french": "J’espère que vous allez bien !",
      "english": "I hope you're all doing well!",
@@ -322,12 +310,6 @@
      "french": "Ravi de te lire !",
      "english": "Delighted to hear from you!",
      "source_key": "ee-tache1:mars:combinaison-3",
-     "source_field": "body"
-    },
-    {
-     "french": "Merci pour ton message !",
-     "english": "Thanks for your message!",
-     "source_key": "ee-tache1:mars:combinaison-1",
      "source_field": "body"
     },
     {
@@ -392,19 +374,13 @@
    "english": "Subject: [news or request in a few words]",
    "usage": "Un courriel, une annonce ou un avis commence par une ligne d'objet brève, sans phrase complète.",
    "grammar": "Groupe nominal ou phrase courte, majuscule initiale, pas de point final.",
-   "example": "Objet : Nous avons gagné la finale !",
-   "example_english": "Subject: We won the final!",
-   "source_key": "ee-tache1:decembre:combinaison-16",
+   "example": "Avis aux sportifs du campus !",
+   "example_english": "Attention, campus sports lovers!",
+   "source_key": "ee-tache1:janvier:combinaison-7",
    "transfer_prompt": "Rédigez l'objet d'un message annonçant que vous cherchez un covoiturage.",
    "essential": false,
    "themes": [],
    "examples": [
-    {
-     "french": "Objet : Nous avons gagné la finale !",
-     "english": "Subject: We won the final!",
-     "source_key": "ee-tache1:decembre:combinaison-16",
-     "source_field": "body"
-    },
     {
      "french": "Avis aux sportifs du campus !",
      "english": "Attention, campus sports lovers!",
@@ -453,8 +429,8 @@
      "source_field": "body"
     },
     {
-     "french": "Je vous écris au sujet de votre annonce",
-     "english": "I'm writing about your listing",
+     "french": "Je vous contacte au sujet de votre recherche de vélo.",
+     "english": "I’m contacting you about your search for a bicycle.",
      "source_key": "ee-tache1:mars:combinaison-10",
      "source_field": "body"
     }
@@ -488,9 +464,9 @@
      "source_field": "body"
     },
     {
-     "french": "Ravi que vous vouliez m’offrir un cadeau pour mon anniversaire !",
-     "english": "Delighted that you want to give me a birthday present!",
-     "source_key": "ee-tache1:mai:combinaison-3-bis",
+     "french": "Je suis ravi que tu viennes à mon mariage !",
+     "english": "I’m delighted you’re coming to my wedding!",
+     "source_key": "ee-tache1:janvier:combinaison-2",
      "source_field": "body"
     },
     {
@@ -515,22 +491,22 @@
    "english": "I have [adjective] news: [the news]!",
    "usage": "Les sujets qui demandent d'annoncer un événement gagnent à commencer par cette phrase d'accroche.",
    "grammar": "Deux-points pour présenter la nouvelle. « Nouvelle » est féminin : une excellente nouvelle.",
-   "example": "J’ai une super nouvelle : j’ai décroché un poste d’ingénieur logiciel chez Microsoft !",
-   "example_english": "I have great news: I landed a job as a software engineer at Microsoft!",
+   "example": "J’ai une super nouvelle : j’ai décroché un poste d’ingénieur logiciel dans une entreprise de transport !",
+   "example_english": "I’ve got great news: I’ve landed a software engineering job at a transport company!",
    "source_key": "ee-tache1:janvier:combinaison-4",
    "transfer_prompt": "Annoncez à des amis que vous venez de réussir votre permis de conduire.",
    "essential": false,
    "themes": [],
    "examples": [
     {
-     "french": "J’ai une super nouvelle : j’ai décroché un poste d’ingénieur logiciel chez Microsoft !",
-     "english": "I have great news: I landed a job as a software engineer at Microsoft!",
+     "french": "J’ai une super nouvelle : j’ai décroché un poste d’ingénieur logiciel dans une entreprise de transport !",
+     "english": "I’ve got great news: I’ve landed a software engineering job at a transport company!",
      "source_key": "ee-tache1:janvier:combinaison-4",
      "source_field": "body"
     },
     {
-     "french": "J’ai une excellente nouvelle : mon club de volley a remporté la compétition régionale samedi dernier !",
-     "english": "I have excellent news: my volleyball club won the regional competition last Saturday!",
+     "french": "J’ai une excellente nouvelle à vous annoncer : j’ai remporté ma première course avec mon club ce week-end !",
+     "english": "I’ve got great news: I won my first race with my club this weekend!",
      "source_key": "ee-tache1:decembre:combinaison-16",
      "source_field": "body"
     },
@@ -576,21 +552,15 @@
      "source_field": "body"
     },
     {
-     "french": "Je suis inscrit dans cette école depuis trois mois et j’en suis ravi.",
-     "english": "I've been enrolled in this school for three months and I'm delighted with it.",
-     "source_key": "ee-tache1:avril:combinaison-15",
+     "french": "J’apprends le français depuis un an, mais j’ai encore des difficultés à m’exprimer spontanément.",
+     "english": "I’ve been learning French for a year, but I still find it hard to express myself spontaneously.",
+     "source_key": "ee-tache1:janvier:combinaison-17",
      "source_field": "body"
     },
     {
      "french": "Ça fait maintenant un mois que j’ai emménagé à Seattle, et je m’y plais beaucoup.",
      "english": "It's now been a month since I moved to Seattle, and I really like it here.",
      "source_key": "ee-tache1:mai:combinaison-2",
-     "source_field": "body"
-    },
-    {
-     "french": "J’ai commencé chez Microsoft il y a trois semaines comme ingénieur logiciel",
-     "english": "I started at Microsoft three weeks ago as a software engineer",
-     "source_key": "ee-tache1:janvier:combinaison-9",
      "source_field": "body"
     }
    ]
@@ -603,29 +573,17 @@
    "english": "[Status or profession], I [verb] [what you are looking for].",
    "usage": "Dans une annonce ou une lettre formelle, présentez-vous en une phrase avant d'exposer votre demande.",
    "grammar": "Un groupe détaché en tête de phrase (« Étudiant en informatique, ... ») remplace une subordonnée et allège le style.",
-   "example": "Étudiant en informatique, je cherche un partenaire pour bouger régulièrement.",
-   "example_english": "As a computer science student, I'm looking for a partner to exercise with regularly.",
+   "example": "Étudiant en informatique, je cherche un partenaire avec qui faire du sport régulièrement.",
+   "example_english": "I’m a computer science student looking for someone to exercise with regularly.",
    "source_key": "ee-tache1:janvier:combinaison-7",
    "transfer_prompt": "Présentez-vous dans une annonce où vous cherchez un partenaire de conversation en français.",
    "essential": false,
    "themes": [],
    "examples": [
     {
-     "french": "Étudiant en informatique, je cherche un partenaire pour bouger régulièrement.",
-     "english": "As a computer science student, I'm looking for a partner to exercise with regularly.",
+     "french": "Étudiant en informatique, je cherche un partenaire avec qui faire du sport régulièrement.",
+     "english": "I’m a computer science student looking for someone to exercise with regularly.",
      "source_key": "ee-tache1:janvier:combinaison-7",
-     "source_field": "body"
-    },
-    {
-     "french": "Je m’appelle Cornelius et je réside aux États-Unis, où je travaille comme ingénieur logiciel chez Microsoft.",
-     "english": "My name is Cornelius and I live in the United States, where I work as a software engineer at Microsoft.",
-     "source_key": "ee-tache1:janvier:combinaison-17",
-     "source_field": "body"
-    },
-    {
-     "french": "Je suis un sportif du dimanche, mais assidu !",
-     "english": "I'm a weekend athlete, but a dedicated one!",
-     "source_key": "ee-tache1:mars:combinaison-5",
      "source_field": "body"
     }
    ]
@@ -698,20 +656,20 @@
    "slug": "rappeler-un-souvenir",
    "category": "mise-en-contexte",
    "label": "Rappeler un souvenir commun",
-   "french": "Tu te souviens ? Nous devions [projet manqué] il y a [durée].",
-   "english": "Do you remember? We were supposed to [missed plan] [length of time] ago.",
-   "usage": "Un souvenir partagé rend le message personnel et prépare l'invitation qui suit.",
-   "grammar": "L'imparfait « nous devions » raconte un projet passé non réalisé ; « il y a » + durée situe le moment.",
-   "example": "tu te souviens ? Nous devions y passer nos vacances il y a trois ans !",
-   "example_english": "do you remember? We were supposed to spend our holidays there three years ago!",
+   "french": "Tu te souviens de [repère connu] ?",
+   "english": "Do you remember [familiar landmark]?",
+   "usage": "Un repère que votre ami connaît déjà peut l’aider à situer un lieu inconnu.",
+   "grammar": "« Se souvenir de » se construit avec un nom : de la montagne, du parc, des jardins.",
+   "example": "Tu te souviens de la montagne qui domine Kumasi ?",
+   "example_english": "Do you remember the mountain overlooking Kumasi?",
    "source_key": "ee-tache1:janvier:combinaison-2",
    "transfer_prompt": "Rappelez à une amie le voyage que vous aviez prévu ensemble avant de l'inviter de nouveau.",
    "essential": false,
    "themes": [],
    "examples": [
     {
-     "french": "tu te souviens ? Nous devions y passer nos vacances il y a trois ans !",
-     "english": "do you remember? We were supposed to spend our holidays there three years ago!",
+     "french": "Tu te souviens de la montagne qui domine Kumasi ?",
+     "english": "Do you remember the mountain overlooking Kumasi?",
      "source_key": "ee-tache1:janvier:combinaison-2",
      "source_field": "body"
     }
@@ -821,8 +779,8 @@
      "source_field": "body"
     },
     {
-     "french": "Je vous invite à passer le week-end du 16 août chez moi, près du lac Washington.",
-     "english": "I'm inviting you to spend the weekend of August 16 at my place, near Lake Washington.",
+     "french": "Je vous invite à passer le week-end prochain chez moi, près du parc Westlake.",
+     "english": "I’d like to invite you to spend next weekend at my place near Westlake Park.",
      "source_key": "ee-tache1:aout:combinaison-19",
      "source_field": "body"
     }
@@ -897,15 +855,21 @@
      "source_field": "body"
     },
     {
-     "french": "nous pourrions essayer le kayak avant de déjeuner au centre-ville",
-     "english": "we could try kayaking before having lunch downtown",
-     "source_key": "ee-tache1:novembre:combinaison-4",
+     "french": "Si tu es libre samedi matin, on pourrait y aller ensemble pour ta première séance.",
+     "english": "If you’re free on Saturday morning, we could go together for your first session.",
+     "source_key": "ee-tache1:juillet:combinaison-6",
      "source_field": "body"
     },
     {
      "french": "on pourrait y aller à 18 h 30",
      "english": "we could go there at 6:30 p.m.",
      "source_key": "ee-tache1:decembre:combinaison-6",
+     "source_field": "body"
+    },
+    {
+     "french": "Que diriez-vous de passer le week-end prochain ensemble au parc national du mont Rainier ?",
+     "english": "How about spending next weekend together in Mount Rainier National Park?",
+     "source_key": "ee-tache1:novembre:combinaison-4",
      "source_field": "body"
     }
    ]
@@ -929,12 +893,6 @@
      "french": "j’aimerais que tu viennes t’entraîner avec moi chaque semaine",
      "english": "I'd like you to come and train with me every week",
      "source_key": "ee-tache1:avril:combinaison-12",
-     "source_field": "body"
-    },
-    {
-     "french": "J’aimerais que nous passions un week-end sportif ensemble les 8 et 9 novembre à Annecy.",
-     "english": "I'd like us to spend a sporty weekend together on November 8 and 9 in Annecy.",
-     "source_key": "ee-tache1:novembre:combinaison-4",
      "source_field": "body"
     },
     {
@@ -995,12 +953,6 @@
      "english": "We'll meet at my place at 9 a.m., then we'll take the bus to Westlake Park.",
      "source_key": "ee-tache1:avril:combinaison-14",
      "source_field": "body"
-    },
-    {
-     "french": "On se retrouvera au centre-ville à 8 h, puis on prendra le bus jusqu’au parc Westlake.",
-     "english": "We'll meet downtown at 8 a.m., then we'll take the bus to Westlake Park.",
-     "source_key": "ee-tache1:aout:combinaison-3",
-     "source_field": "body"
     }
    ]
   },
@@ -1023,12 +975,6 @@
      "french": "Génial, j’accepte avec plaisir !",
      "english": "Great, I happily accept!",
      "source_key": "ee-tache1:janvier:combinaison-12",
-     "source_field": "body"
-    },
-    {
-     "french": "Quelle bonne idée !",
-     "english": "What a great idea!",
-     "source_key": "ee-tache1:avril:combinaison-15",
      "source_field": "body"
     },
     {
@@ -1067,8 +1013,8 @@
      "source_field": "body"
     },
     {
-     "french": "Vous pourrez arriver le samedi vers 10 h et repartir le dimanche en fin d’après-midi.",
-     "english": "You can arrive on Saturday around 10 a.m. and leave on Sunday in the late afternoon.",
+     "french": "J’ai prévu une sortie à vélo au bord du lac Washington le samedi, suivie d’une randonnée dans le parc national du mont Rainier le dimanche.",
+     "english": "I’ve planned a bike ride along Lake Washington on Saturday, followed by a hike in Mount Rainier National Park on Sunday.",
      "source_key": "ee-tache1:aout:combinaison-19",
      "source_field": "body"
     }
@@ -1096,8 +1042,8 @@
      "source_field": "body"
     },
     {
-     "french": "je reste ouvert à d’autres activités en plein air",
-     "english": "I'm open to other outdoor activities",
+     "french": "J’aimerais faire du vélo le vendredi et de la randonnée le samedi, mais je reste ouvert à d’autres activités de plein air.",
+     "english": "I’d like to cycle on Fridays and hike on Saturdays, but I’m open to other outdoor activities.",
      "source_key": "ee-tache1:janvier:combinaison-7",
      "source_field": "body"
     },
@@ -1304,23 +1250,23 @@
    "english": "You'll find [facility 1], [facility 2] and [facility 3] there.",
    "usage": "Les sujets qui demandent de présenter une salle, un hôtel ou une école attendent cette liste concrète.",
    "grammar": "« On y trouve » et « il propose » évitent la répétition de « il y a ». Le partitif disparaît après une négation.",
-   "example": "On y trouve des vélos stationnaires, des appareils de musculation et des cours collectifs de yoga et de boxe.",
-   "example_english": "You'll find stationary bikes, weight machines and group yoga and boxing classes there.",
-   "source_key": "ee-tache1:mars:combinaison-3",
+   "example": "Les salles de classe sont spacieuses et bien équipées, avec des ordinateurs et des tableaux numériques.",
+   "example_english": "The classrooms are spacious and well equipped, with computers and interactive whiteboards.",
+   "source_key": "ee-tache1:mai:combinaison-6",
    "transfer_prompt": "Listez les équipements d'une bibliothèque que vous recommandez.",
    "essential": false,
    "themes": [],
    "examples": [
     {
-     "french": "On y trouve des vélos stationnaires, des appareils de musculation et des cours collectifs de yoga et de boxe.",
-     "english": "You'll find stationary bikes, weight machines and group yoga and boxing classes there.",
-     "source_key": "ee-tache1:mars:combinaison-3",
+     "french": "Les salles de classe sont spacieuses et bien équipées, avec des ordinateurs et des tableaux numériques.",
+     "english": "The classrooms are spacious and well equipped, with computers and interactive whiteboards.",
+     "source_key": "ee-tache1:mai:combinaison-6",
      "source_field": "body"
     },
     {
-     "french": "On y trouve des tableaux interactifs, des tablettes et des casques pour la compréhension orale.",
-     "english": "You'll find interactive whiteboards, tablets and headsets for listening practice there.",
-     "source_key": "ee-tache1:mai:combinaison-6",
+     "french": "Côté équipements, tu y trouveras des vélos stationnaires et des appareils de musculation.",
+     "english": "As for equipment, you’ll find exercise bikes and weight machines there.",
+     "source_key": "ee-tache1:mars:combinaison-3",
      "source_field": "body"
     },
     {
@@ -1388,21 +1334,27 @@
      "source_field": "body"
     },
     {
-     "french": "Les professeurs sont chaleureux et expérimentés",
-     "english": "The teachers are warm and experienced",
-     "source_key": "ee-tache1:mars:combinaison-2",
+     "french": "Mes collègues sont chaleureux, compétents et toujours prêts à aider.",
+     "english": "My colleagues are friendly, skilled and always ready to help.",
+     "source_key": "ee-tache1:janvier:combinaison-9",
      "source_field": "body"
     },
     {
-     "french": "un personnel toujours prêt à aider",
-     "english": "staff always ready to help",
-     "source_key": "ee-tache1:mars:combinaison-4",
+     "french": "Les professeurs sont compétents, patients et très pédagogues.",
+     "english": "The teachers are knowledgeable, patient and very good at explaining things.",
+     "source_key": "ee-tache1:avril:combinaison-15",
      "source_field": "body"
     },
     {
-     "french": "Mes camarades viennent du monde entier, ce qui rend nos échanges très riches sur le plan culturel.",
-     "english": "My classmates come from all over the world, which makes our exchanges culturally very rich.",
+     "french": "Mes camarades sont accueillants et viennent du monde entier, ce qui me permet de découvrir différentes cultures et d’enrichir mes échanges.",
+     "english": "My classmates are welcoming and come from all over the world. That lets me discover different cultures and makes our conversations richer.",
      "source_key": "ee-tache1:juin:combinaison-1",
+     "source_field": "body"
+    },
+    {
+     "french": "Le personnel est accueillant et l’ambiance conviviale.",
+     "english": "The staff are welcoming and the atmosphere is friendly.",
+     "source_key": "ee-tache1:mars:combinaison-4",
      "source_field": "body"
     }
    ]
@@ -1415,29 +1367,17 @@
    "english": "It's a [object], [year] model, in [condition].",
    "usage": "Pour vendre ou demander un objet, donnez le type, l'âge et l'état avant le prix.",
    "grammar": "« En bon état », « en parfait état » : la préposition « en » est figée, sans article.",
-   "example": "C’est un vélo de montagne, modèle 2021, en très bon état.",
-   "example_english": "It's a mountain bike, 2021 model, in very good condition.",
+   "example": "Je l’ai acheté il y a trois mois et je l’ai peu utilisé, donc il est en très bon état.",
+   "example_english": "I bought it three months ago and have hardly used it, so it’s in very good condition.",
    "source_key": "ee-tache1:mars:combinaison-10",
    "transfer_prompt": "Décrivez un ordinateur portable que vous mettez en vente.",
    "essential": false,
    "themes": [],
    "examples": [
     {
-     "french": "C’est un vélo de montagne, modèle 2021, en très bon état.",
-     "english": "It's a mountain bike, 2021 model, in very good condition.",
+     "french": "Je l’ai acheté il y a trois mois et je l’ai peu utilisé, donc il est en très bon état.",
+     "english": "I bought it three months ago and have hardly used it, so it’s in very good condition.",
      "source_key": "ee-tache1:mars:combinaison-10",
-     "source_field": "body"
-    },
-    {
-     "french": "Ce vélo léger est idéal pour les pistes cyclables et les terrains variés.",
-     "english": "This lightweight bike is ideal for bike paths and varied terrain.",
-     "source_key": "ee-tache1:mars:combinaison-10",
-     "source_field": "body"
-    },
-    {
-     "french": "Pour les chaussures, du noir, du bleu ou un mélange des deux me convient parfaitement.",
-     "english": "For the shoes, black, blue or a mix of the two suits me perfectly.",
-     "source_key": "ee-tache1:mai:combinaison-3-bis",
      "source_field": "body"
     }
    ]
@@ -1450,19 +1390,13 @@
    "english": "It's perched [position] and offers [remarkable asset].",
    "usage": "Un détail spectaculaire (vue, hauteur, verdure) rend la description mémorable.",
    "grammar": "« Offrir » sert à présenter un avantage : le parc offre une vue, l'hôtel offre un jardin.",
-   "example": "Il est perché au sommet de la montagne qui domine la ville et offre une vue à couper le souffle.",
-   "example_english": "It's perched at the top of the mountain overlooking the city and offers a breathtaking view.",
+   "example": "Impossible de le manquer",
+   "example_english": "You can't miss it",
    "source_key": "ee-tache1:janvier:combinaison-2",
    "transfer_prompt": "Mettez en valeur la vue depuis un point haut de votre ville.",
    "essential": false,
    "themes": [],
    "examples": [
-    {
-     "french": "Il est perché au sommet de la montagne qui domine la ville et offre une vue à couper le souffle.",
-     "english": "It's perched at the top of the mountain overlooking the city and offers a breathtaking view.",
-     "source_key": "ee-tache1:janvier:combinaison-2",
-     "source_field": "body"
-    },
     {
      "french": "Impossible de le manquer",
      "english": "You can't miss it",
@@ -1505,9 +1439,9 @@
      "source_field": "body"
     },
     {
-     "french": "ouvre du lundi au vendredi, de 6 h à 19 h",
-     "english": "opens Monday to Friday, from 6 a.m. to 7 p.m.",
-     "source_key": "ee-tache1:mars:combinaison-4",
+     "french": "Nous partirons du centre-ville samedi à 7 h et rentrerons dimanche vers 17 h.",
+     "english": "We’ll leave the city centre at 7 a.m. on Saturday and return around 5 p.m. on Sunday.",
+     "source_key": "ee-tache1:novembre:combinaison-4",
      "source_field": "body"
     },
     {
@@ -1526,16 +1460,16 @@
    "english": "[Event] will take place from [start date] to [end date] at [place].",
    "usage": "Une date complète et un lieu précis transforment une idée en rendez-vous réel.",
    "grammar": "« Avoir lieu » signifie se dérouler. « Du ... au ... » encadre une période, « de ... à ... » des horaires.",
-   "example": "Le festival de films de Seattle aura lieu du 12 au 14 août au cinéma Cornell, près de la station Westlake.",
-   "example_english": "The Seattle film festival will take place from August 12 to 14 at the Cornell cinema, near Westlake station.",
+   "example": "Le festival de films de Seattle aura lieu du 12 au 14 août au cinéma Lumière, près de la station Westlake.",
+   "example_english": "The Seattle film festival will take place from August 12 to 14 at the Lumière cinema, near Westlake station.",
    "source_key": "ee-tache1:aout:combinaison-1",
    "transfer_prompt": "Annoncez les dates et le lieu d'un festival de votre région.",
    "essential": true,
    "themes": [],
    "examples": [
     {
-     "french": "Le festival de films de Seattle aura lieu du 12 au 14 août au cinéma Cornell, près de la station Westlake.",
-     "english": "The Seattle film festival will take place from August 12 to 14 at the Cornell cinema, near Westlake station.",
+     "french": "Le festival de films de Seattle aura lieu du 12 au 14 août au cinéma Lumière, près de la station Westlake.",
+     "english": "The Seattle film festival will take place from August 12 to 14 at the Lumière cinema, near Westlake station.",
      "source_key": "ee-tache1:aout:combinaison-1",
      "source_field": "body"
     },
@@ -1581,8 +1515,8 @@
      "source_field": "body"
     },
     {
-     "french": "une séance coûte 8 dollars et l’abonnement mensuel 45 dollars",
-     "english": "a single session costs 8 dollars and the monthly membership 45 dollars",
+     "french": "Pour les tarifs, compte 8 dollars par séance ou 45 dollars par mois. Tu peux profiter d’une séance d’essai avant de t’engager.",
+     "english": "Expect to pay $8 per session or $45 a month. You can try a session before you commit.",
      "source_key": "ee-tache1:mars:combinaison-3",
      "source_field": "body"
     },
@@ -1634,14 +1568,14 @@
      "source_field": "body"
     },
     {
-     "french": "Plusieurs formules existent, de 5 à 50 dollars la semaine",
-     "english": "Several packages are available, from 5 to 50 dollars a week",
-     "source_key": "ee-tache1:mars:combinaison-4",
+     "french": "Côté tarifs, compte 20 € par séance ou 180 € pour un abonnement mensuel.",
+     "english": "As for fees, expect to pay €20 per session or €180 for a monthly pass.",
+     "source_key": "ee-tache1:mars:combinaison-2",
      "source_field": "body"
     },
     {
-     "french": "une séance coûte 20 €, l’abonnement mensuel 180 €, et la première leçon d’essai est gratuite",
-     "english": "a session costs €20, the monthly membership €180, and the first trial lesson is free",
+     "french": "Tu peux aussi profiter d’un cours d’essai gratuit avant de t’inscrire.",
+     "english": "You can also take a free trial class before you sign up.",
      "source_key": "ee-tache1:mars:combinaison-2",
      "source_field": "body"
     }
@@ -1757,8 +1691,8 @@
      "source_field": "body"
     },
     {
-     "french": "Tu peux réserver sur www.adhotel.com.",
-     "english": "You can book at www.adhotel.com.",
+     "french": "Tu peux réserver sur le site de l’hôtel.",
+     "english": "You can book on the hotel’s website.",
      "source_key": "ee-tache1:juillet:combinaison-44",
      "source_field": "body"
     },
@@ -1774,38 +1708,32 @@
    "slug": "expliquer-l-entree-et-les-cles",
    "category": "informations-pratiques",
    "label": "Expliquer l'entrée et les clés",
-   "french": "Pour entrer, compose [code] à [porte], puis [action suivante].",
-   "english": "To get in, enter [code] at [door], then [next action].",
-   "usage": "Les sujets d'accueil demandent des consignes d'accès très concrètes : code, clés, Wi-Fi.",
-   "grammar": "Les consignes s'écrivent à l'impératif deuxième personne : compose, prends, appelle.",
-   "example": "Pour entrer, compose le code 2480 à la porte principale, puis prends l’ascenseur.",
-   "example_english": "To get in, enter code 2480 at the main door, then take the elevator.",
-   "source_key": "ee-tache1:decembre:combinaison-15",
+   "french": "Pour entrer, utilise [moyen d’accès], puis [étape suivante].",
+   "english": "To get in, use [means of entry], then [next step].",
+   "usage": "Indiquez à votre invité comment entrer dans l’immeuble et récupérer les clés.",
+   "grammar": "À l’impératif, « utilise » ne prend pas de s, mais « prends » en garde un.",
+   "example": "Je te donnerai les clés et les consignes vendredi.",
+   "example_english": "I’ll give you the keys and instructions on Friday.",
+   "source_key": "ee-tache1:avril:combinaison-13",
    "transfer_prompt": "Expliquez à un invité comment entrer chez vous pendant votre absence.",
    "essential": false,
    "themes": [],
    "examples": [
     {
-     "french": "Pour entrer, compose le code 2480 à la porte principale, puis prends l’ascenseur.",
-     "english": "To get in, enter code 2480 at the main door, then take the elevator.",
-     "source_key": "ee-tache1:decembre:combinaison-15",
-     "source_field": "body"
-    },
-    {
-     "french": "Je laisserai les clés sous le vase bleu devant l’appartement.",
-     "english": "I'll leave the keys under the blue vase in front of the apartment.",
-     "source_key": "ee-tache1:decembre:combinaison-15",
-     "source_field": "body"
-    },
-    {
-     "french": "les clés sont sous la boîte rouge, dans la salle à manger",
-     "english": "the keys are under the red box, in the dining room",
+     "french": "Je te donnerai les clés et les consignes vendredi.",
+     "english": "I’ll give you the keys and instructions on Friday.",
      "source_key": "ee-tache1:avril:combinaison-13",
      "source_field": "body"
     },
     {
-     "french": "Le Wi-Fi s’appelle « Bellevue » et le mot de passe est inscrit sur le réfrigérateur.",
-     "english": "The Wi-Fi is called \"Bellevue\" and the password is written on the fridge.",
+     "french": "Pour entrer, utilise le badge à la porte principale, puis prends l’ascenseur.",
+     "english": "To get in, use the access card at the main entrance, then take the lift.",
+     "source_key": "ee-tache1:decembre:combinaison-15",
+     "source_field": "body"
+    },
+    {
+     "french": "Je te remettrai les clés avant mon départ.",
+     "english": "I’ll give you the keys before I leave.",
      "source_key": "ee-tache1:decembre:combinaison-15",
      "source_field": "body"
     }
@@ -1819,23 +1747,17 @@
    "english": "Bring [item 1], [item 2] and [item 3].",
    "usage": "Terminez l'organisation d'une sortie par la liste de ce que chacun doit prévoir.",
    "grammar": "« Apporter » concerne un objet, « amener » une personne. L'impératif pluriel se termine par -ez.",
-   "example": "Apportez des chaussures confortables, un maillot de bain et votre bonne humeur !",
-   "example_english": "Bring comfortable shoes, a swimsuit and your good mood!",
+   "example": "Pensez à prendre des chaussures confortables.",
+   "example_english": "Remember to bring comfortable shoes.",
    "source_key": "ee-tache1:aout:combinaison-19",
    "transfer_prompt": "Dites à des amis ce qu'ils doivent apporter pour une journée à la plage.",
    "essential": false,
    "themes": [],
    "examples": [
     {
-     "french": "Apportez des chaussures confortables, un maillot de bain et votre bonne humeur !",
-     "english": "Bring comfortable shoes, a swimsuit and your good mood!",
+     "french": "Pensez à prendre des chaussures confortables.",
+     "english": "Remember to bring comfortable shoes.",
      "source_key": "ee-tache1:aout:combinaison-19",
-     "source_field": "body"
-    },
-    {
-     "french": "apporte simplement un casque et une bouteille d’eau",
-     "english": "just bring a helmet and a bottle of water",
-     "source_key": "ee-tache1:juillet:combinaison-6",
      "source_field": "body"
     },
     {
@@ -1848,12 +1770,6 @@
      "french": "Tu dois seulement prendre des chaussures confortables et une veste légère.",
      "english": "You only need to bring comfortable shoes and a light jacket.",
      "source_key": "ee-tache1:avril:combinaison-10",
-     "source_field": "body"
-    },
-    {
-     "french": "pensez seulement à apporter des chaussures confortables et des vêtements chauds",
-     "english": "just remember to bring comfortable shoes and warm clothes",
-     "source_key": "ee-tache1:novembre:combinaison-4",
      "source_field": "body"
     }
    ]
@@ -1880,8 +1796,8 @@
      "source_field": "body"
     },
     {
-     "french": "chaque séance dure une heure et demie",
-     "english": "each session lasts an hour and a half",
+     "french": "Elle propose des cours de français et d’espagnol trois fois par semaine, à raison d’une heure et demie par séance.",
+     "english": "It offers French and Spanish classes three times a week, with each session lasting an hour and a half.",
      "source_key": "ee-tache1:mars:combinaison-2",
      "source_field": "body"
     },
@@ -1889,12 +1805,6 @@
      "french": "le week-end prochain, de 8 h à 14 h",
      "english": "next weekend, from 8 a.m. to 2 p.m.",
      "source_key": "ee-tache1:mars:combinaison-9",
-     "source_field": "body"
-    },
-    {
-     "french": "Nous roulons de 8 h à 9 h 30, en petit groupe très chaleureux.",
-     "english": "We ride from 8 a.m. to 9:30 a.m., in a small and very friendly group.",
-     "source_key": "ee-tache1:juillet:combinaison-6",
      "source_field": "body"
     }
    ]
@@ -1948,29 +1858,23 @@
    "english": "I recommend [place], [location or strong point].",
    "usage": "« Recommander » est plus engageant que « conseiller » : utilisez-le pour un lieu que vous fréquentez vraiment.",
    "grammar": "Le pronom complément se place devant le verbe : je te la recommande, je te le recommande.",
-   "example": "je te recommande Jeff’s Gym, au 123, rue Ag, dans mon quartier, entouré d’arbres",
-   "example_english": "I recommend Jeff's Gym, at 123 rue Ag, in my neighborhood, surrounded by trees",
-   "source_key": "ee-tache1:mars:combinaison-3",
+   "example": "Bref, je te recommande vivement ce centre !",
+   "example_english": "In short, I highly recommend this centre!",
+   "source_key": "ee-tache1:mai:combinaison-6",
    "transfer_prompt": "Recommandez à un ami le café où vous travaillez le week-end.",
    "essential": false,
    "themes": [],
    "examples": [
     {
-     "french": "je te recommande Jeff’s Gym, au 123, rue Ag, dans mon quartier, entouré d’arbres",
-     "english": "I recommend Jeff's Gym, at 123 rue Ag, in my neighborhood, surrounded by trees",
-     "source_key": "ee-tache1:mars:combinaison-3",
-     "source_field": "body"
-    },
-    {
-     "french": "je fréquente la salle Jeff et je te la recommande vivement",
-     "english": "I go to the Jeff gym and I strongly recommend it to you",
-     "source_key": "ee-tache1:mars:combinaison-4",
-     "source_field": "body"
-    },
-    {
-     "french": "je suis des cours au centre Langues et cultures pour tous depuis trois mois et je te le recommande vivement",
-     "english": "I've been taking classes at the Langues et cultures pour tous center for three months and I strongly recommend it to you",
+     "french": "Bref, je te recommande vivement ce centre !",
+     "english": "In short, I highly recommend this centre!",
      "source_key": "ee-tache1:mai:combinaison-6",
+     "source_field": "body"
+    },
+    {
+     "french": "Puisque tu veux te mettre au sport, je te recommande la salle Jeff’s Gym, située près de la bibliothèque, dans mon quartier.",
+     "english": "Since you want to start exercising, I recommend Jeff’s Gym, near the library in my neighbourhood.",
+     "source_key": "ee-tache1:mars:combinaison-3",
      "source_field": "body"
     },
     {
@@ -2061,21 +1965,9 @@
      "source_field": "body"
     },
     {
-     "french": "choisis plutôt le matin, pour que tu puisses profiter pleinement des cours",
-     "english": "choose the morning instead, so that you can make the most of the classes",
+     "french": "Pense à vérifier les effectifs avant de choisir tes horaires.",
+     "english": "Remember to check the class sizes before choosing your schedule.",
      "source_key": "ee-tache1:avril:combinaison-15",
-     "source_field": "body"
-    },
-    {
-     "french": "Viens plutôt le matin, je t’accompagnerai !",
-     "english": "Come in the morning instead, I'll go with you!",
-     "source_key": "ee-tache1:mai:combinaison-6",
-     "source_field": "body"
-    },
-    {
-     "french": "Viens avec moi samedi, je t’attendrai à l’entrée !",
-     "english": "Come with me on Saturday, I'll wait for you at the entrance!",
-     "source_key": "ee-tache1:juillet:combinaison-6",
      "source_field": "body"
     }
    ]
@@ -2114,9 +2006,9 @@
      "source_field": "body"
     },
     {
-     "french": "il faudrait donc que tu partes un peu plus tôt",
-     "english": "so you'd need to leave a little earlier",
-     "source_key": "ee-tache1:mars:combinaison-3",
+     "french": "Le seul bémol, c’est le trajet : il faut compter une heure de bus depuis chez toi. Pars donc un peu plus tôt.",
+     "english": "The only downside is the journey: allow an hour by bus from your place. So leave a little earlier.",
+     "source_key": "ee-tache1:mars:combinaison-4",
      "source_field": "body"
     },
     {
@@ -2130,12 +2022,6 @@
      "english": "so you need to let them know in advance if you arrive later",
      "source_key": "ee-tache1:juillet:combinaison-44",
      "source_field": "body"
-    },
-    {
-     "french": "il faudrait juste que tu saches laquelle te convient avant de t’engager",
-     "english": "you'd just need to know which one suits you before committing",
-     "source_key": "ee-tache1:mars:combinaison-4",
-     "source_field": "body"
     }
    ]
   },
@@ -2147,29 +2033,17 @@
    "english": "Tell me [what you prefer]; I'll go with you so that [purpose].",
    "usage": "Finir un conseil par une offre d'aide rend le message coopératif et naturel.",
    "grammar": "Le futur simple exprime un engagement ferme : je t'accompagnerai, je t'aiderai.",
-   "example": "je t’accompagnerai pour que tu puisses t’inscrire facilement !",
-   "example_english": "I'll go with you so that you can enroll easily!",
+   "example": "Si tu as besoin d’autres renseignements, n’hésite pas à me demander !",
+   "example_english": "If you need any more information, just ask!",
    "source_key": "ee-tache1:mars:combinaison-2",
    "transfer_prompt": "Proposez d'accompagner un ami à son premier cours de sport.",
    "essential": false,
    "themes": [],
    "examples": [
     {
-     "french": "je t’accompagnerai pour que tu puisses t’inscrire facilement !",
-     "english": "I'll go with you so that you can enroll easily!",
+     "french": "Si tu as besoin d’autres renseignements, n’hésite pas à me demander !",
+     "english": "If you need any more information, just ask!",
      "source_key": "ee-tache1:mars:combinaison-2",
-     "source_field": "body"
-    },
-    {
-     "french": "Dis-moi si tu veux essayer, je t’accompagnerai !",
-     "english": "Tell me if you want to try, I'll go with you!",
-     "source_key": "ee-tache1:mars:combinaison-4",
-     "source_field": "body"
-    },
-    {
-     "french": "Dis-moi quand tu veux t’inscrire, je t’aiderai à remplir le dossier.",
-     "english": "Tell me when you want to enroll, I'll help you fill in the application.",
-     "source_key": "ee-tache1:avril:combinaison-15",
      "source_field": "body"
     },
     {
@@ -2206,12 +2080,6 @@
      "english": "I especially recommend the vegetable pasta: it's a must!",
      "source_key": "ee-tache1:decembre:combinaison-6",
      "source_field": "body"
-    },
-    {
-     "french": "Je recommande le vélo à tous ceux qui veulent se détendre en restant actifs.",
-     "english": "I recommend cycling to anyone who wants to relax while staying active.",
-     "source_key": "ee-tache1:mars:combinaison-5",
-     "source_field": "body"
     }
    ]
   },
@@ -2237,8 +2105,8 @@
      "source_field": "body"
     },
     {
-     "french": "Pourriez-vous me mettre en relation avec un partenaire ?",
-     "english": "Could you put me in touch with a partner?",
+     "french": "Pourriez-vous me mettre en relation avec un partenaire linguistique ?",
+     "english": "Could you put me in touch with a language partner?",
      "source_key": "ee-tache1:janvier:combinaison-17",
      "source_field": "body"
     },
@@ -2489,9 +2357,9 @@
      "source_field": "body"
     },
     {
-     "french": "Dites-moi si ce programme vous convient !",
-     "english": "Let me know if this plan suits you!",
-     "source_key": "ee-tache1:novembre:combinaison-4",
+     "french": "Dites-moi quel jour vous conviendrait le mieux.",
+     "english": "Let me know which day would suit you best.",
+     "source_key": "ee-tache1:mars:combinaison-10",
      "source_field": "body"
     },
     {
@@ -2565,8 +2433,8 @@
      "source_field": "body"
     },
     {
-     "french": "Je vous remercie par avance de votre réponse.",
-     "english": "Thank you in advance for your reply.",
+     "french": "Je vous remercie par avance de votre aide et reste dans l’attente de votre réponse.",
+     "english": "Thank you in advance for your help. I look forward to your reply.",
      "source_key": "ee-tache1:janvier:combinaison-17",
      "source_field": "body"
     },
@@ -2609,12 +2477,6 @@
      "french": "c’était un week-end dépaysant et ressourçant",
      "english": "it was a refreshing weekend that took me out of my routine",
      "source_key": "ee-tache1:mars:combinaison-7",
-     "source_field": "body"
-    },
-    {
-     "french": "L’université Cornell est vraiment incroyable.",
-     "english": "Cornell University is truly amazing.",
-     "source_key": "ee-tache1:juin:combinaison-1",
      "source_field": "body"
     }
    ]
@@ -2662,16 +2524,16 @@
    "english": "What I appreciate most is [favorite element].",
    "usage": "Cette mise en relief fait ressortir votre avis personnel au milieu d'une description.",
    "grammar": "« Ce que ... , c'est ... » met en relief le complément ; ne supprimez pas le « c'est ».",
-   "example": "Ce que j’apprécie le plus, c’est l’accent mis sur l’expression orale : j’ai gagné en confiance dès le premier mois.",
-   "example_english": "What I appreciate most is the focus on speaking: I gained confidence from the very first month.",
+   "example": "Ce que j’apprécie particulièrement, c’est l’importance accordée à l’expression orale.",
+   "example_english": "What I particularly appreciate is the emphasis on speaking.",
    "source_key": "ee-tache1:avril:combinaison-15",
    "transfer_prompt": "Dites ce que vous appréciez le plus dans votre quartier.",
    "essential": false,
    "themes": [],
    "examples": [
     {
-     "french": "Ce que j’apprécie le plus, c’est l’accent mis sur l’expression orale : j’ai gagné en confiance dès le premier mois.",
-     "english": "What I appreciate most is the focus on speaking: I gained confidence from the very first month.",
+     "french": "Ce que j’apprécie particulièrement, c’est l’importance accordée à l’expression orale.",
+     "english": "What I particularly appreciate is the emphasis on speaking.",
      "source_key": "ee-tache1:avril:combinaison-15",
      "source_field": "body"
     },
@@ -2679,12 +2541,6 @@
      "french": "j’apprécie particulièrement le marché de Pike Place, connu pour son ambiance animée, ses produits frais et ses musiciens de rue",
      "english": "I particularly like Pike Place Market, known for its lively atmosphere, its fresh produce and its street musicians",
      "source_key": "ee-tache1:mai:combinaison-1",
-     "source_field": "body"
-    },
-    {
-     "french": "une cafétéria africaine que j’apprécie beaucoup",
-     "english": "an African cafeteria that I like a lot",
-     "source_key": "ee-tache1:mars:combinaison-1",
      "source_field": "body"
     }
    ]
@@ -2697,23 +2553,17 @@
    "english": "I'm glad that [people] [verb], so [consequence].",
    "usage": "Reliez votre satisfaction à un fait concret de votre nouvelle vie ou de votre séjour.",
    "grammar": "Les verbes de sentiment (être content, ravi, heureux que) commandent le subjonctif : qu'ils soient.",
-   "example": "Je suis content que la moitié d’entre eux soient francophones, donc je pratique tous les jours.",
-   "example_english": "I'm glad that half of them are French speakers, so I practice every day.",
+   "example": "Je suis content que plusieurs d’entre eux soient francophones, ce qui me permet de pratiquer le français au quotidien.",
+   "example_english": "I’m glad several of them speak French, which allows me to practise every day.",
    "source_key": "ee-tache1:janvier:combinaison-9",
    "transfer_prompt": "Dites votre satisfaction que vos nouveaux voisins parlent votre langue.",
    "essential": false,
    "themes": [],
    "examples": [
     {
-     "french": "Je suis content que la moitié d’entre eux soient francophones, donc je pratique tous les jours.",
-     "english": "I'm glad that half of them are French speakers, so I practice every day.",
+     "french": "Je suis content que plusieurs d’entre eux soient francophones, ce qui me permet de pratiquer le français au quotidien.",
+     "english": "I’m glad several of them speak French, which allows me to practise every day.",
      "source_key": "ee-tache1:janvier:combinaison-9",
-     "source_field": "body"
-    },
-    {
-     "french": "Je suis ravi que plusieurs collègues soient francophones ; je pourrai enfin pratiquer mon français au quotidien.",
-     "english": "I'm delighted that several colleagues are French speakers; I'll finally be able to practice my French every day.",
-     "source_key": "ee-tache1:janvier:combinaison-4",
      "source_field": "body"
     }
    ]
@@ -2726,16 +2576,16 @@
    "english": "This activity helps me [benefit 1] and [benefit 2].",
    "usage": "Justifiez une recommandation par l'effet ressenti : c'est plus convaincant qu'une liste d'équipements.",
    "grammar": "« Aider à » + infinitif, « permettre de » + infinitif : deux constructions à ne pas confondre.",
-   "example": "Cette activité m’aide à gérer le stress et à me vider l’esprit.",
-   "example_english": "This activity helps me manage stress and clear my head.",
+   "example": "Le sport contribue à maintenir une bonne condition physique et à mieux gérer le stress après le travail.",
+   "example_english": "Exercise helps you stay fit and manage stress better after work.",
    "source_key": "ee-tache1:mars:combinaison-5",
    "transfer_prompt": "Expliquez ce que la marche quotidienne vous apporte.",
    "essential": false,
    "themes": [],
    "examples": [
     {
-     "french": "Cette activité m’aide à gérer le stress et à me vider l’esprit.",
-     "english": "This activity helps me manage stress and clear my head.",
+     "french": "Le sport contribue à maintenir une bonne condition physique et à mieux gérer le stress après le travail.",
+     "english": "Exercise helps you stay fit and manage stress better after work.",
      "source_key": "ee-tache1:mars:combinaison-5",
      "source_field": "body"
     },
@@ -2749,12 +2599,6 @@
      "french": "Cet événement nous permet de renforcer nos liens familiaux et d'exprimer notre reconnaissance à Dieu.",
      "english": "This celebration allows us to strengthen our family ties and express our gratitude to God.",
      "source_key": "ee-tache1:octobre:combinaison-4",
-     "source_field": "body"
-    },
-    {
-     "french": "l’activité est agréable et me vide l’esprit après une longue semaine",
-     "english": "the activity is enjoyable and clears my head after a long week",
-     "source_key": "ee-tache1:juillet:combinaison-6",
      "source_field": "body"
     }
    ]
@@ -2781,9 +2625,9 @@
      "source_field": "body"
     },
     {
-     "french": "J’ai commencé le vélo il y a un an, dans mon quartier.",
-     "english": "I started cycling a year ago, in my neighborhood.",
-     "source_key": "ee-tache1:mars:combinaison-5",
+     "french": "Depuis mon arrivée, j’ai gagné en confiance et je m’exprime beaucoup plus facilement en français.",
+     "english": "Since I started, I’ve gained confidence and can express myself in French much more easily.",
+     "source_key": "ee-tache1:avril:combinaison-15",
      "source_field": "body"
     }
    ]
@@ -2796,34 +2640,22 @@
    "english": "[Decisive action], then [other people's reaction]. What a feeling!",
    "usage": "Un récit de victoire ou de surprise vit grâce à une action précise et à une exclamation.",
    "grammar": "Le passé composé enchaîne les actions ; « quelle » + nom forme une exclamation sans article.",
-   "example": "J’ai marqué le dernier point après un échange interminable, puis mes coéquipiers ont couru vers moi.",
-   "example_english": "I scored the final point after an endless rally, then my teammates ran towards me.",
+   "example": "Quelle émotion en entendant mes coéquipiers applaudir !",
+   "example_english": "What a thrill to hear my teammates applauding!",
    "source_key": "ee-tache1:decembre:combinaison-16",
    "transfer_prompt": "Racontez le moment le plus marquant d'une compétition ou d'une fête.",
    "essential": false,
    "themes": [],
    "examples": [
     {
-     "french": "J’ai marqué le dernier point après un échange interminable, puis mes coéquipiers ont couru vers moi.",
-     "english": "I scored the final point after an endless rally, then my teammates ran towards me.",
+     "french": "Quelle émotion en entendant mes coéquipiers applaudir !",
+     "english": "What a thrill to hear my teammates applauding!",
      "source_key": "ee-tache1:decembre:combinaison-16",
      "source_field": "body"
     },
     {
-     "french": "Menés de deux manches, nous sommes restés concentrés.",
-     "english": "Two sets down, we stayed focused.",
-     "source_key": "ee-tache1:decembre:combinaison-16",
-     "source_field": "body"
-    },
-    {
-     "french": "Quelle émotion !",
-     "english": "What a feeling!",
-     "source_key": "ee-tache1:decembre:combinaison-16",
-     "source_field": "body"
-    },
-    {
-     "french": "Nous avons reçu une coupe et une médaille chacun.",
-     "english": "We each received a trophy and a medal.",
+     "french": "Même si le parcours était exigeant, je me suis accroché jusqu’à la fin et j’ai franchi la ligne d’arrivée en première position.",
+     "english": "Even though the course was demanding, I hung on until the end and crossed the finish line in first place.",
      "source_key": "ee-tache1:decembre:combinaison-16",
      "source_field": "body"
     }
@@ -2851,21 +2683,15 @@
      "source_field": "body"
     },
     {
-     "french": "En résumé, j’adore étudier ici.",
-     "english": "All in all, I love studying here.",
-     "source_key": "ee-tache1:juin:combinaison-1",
+     "french": "Bref, je te recommande vivement ce centre !",
+     "english": "In short, I highly recommend this centre!",
+     "source_key": "ee-tache1:mai:combinaison-6",
      "source_field": "body"
     },
     {
      "french": "En résumé, Seattle est une ville merveilleuse !",
      "english": "All in all, Seattle is a wonderful city!",
      "source_key": "ee-tache1:mai:combinaison-1",
-     "source_field": "body"
-    },
-    {
-     "french": "Bref, c’est l’idéal pour progresser vite !",
-     "english": "In short, it's ideal for making fast progress!",
-     "source_key": "ee-tache1:avril:combinaison-15",
      "source_field": "body"
     },
     {
@@ -2898,12 +2724,6 @@
      "source_field": "body"
     },
     {
-     "french": "Le chauffage fonctionne mal, donc il faudra aussi le remplacer.",
-     "english": "The heating works badly, so it will also have to be replaced.",
-     "source_key": "ee-tache1:mars:combinaison-9",
-     "source_field": "body"
-    },
-    {
      "french": "Mon appartement est devenu trop grand : je cherche donc un colocataire.",
      "english": "My apartment has become too big: so I'm looking for a flatmate.",
      "source_key": "ee-tache1:aout:combinaison-14",
@@ -2919,16 +2739,16 @@
    "english": "I am contacting you regarding [order reference], placed on [date].",
    "usage": "Une réclamation commence toujours par les références : numéro, date, produit.",
    "grammar": "« Se permettre de » + infinitif est une formule de politesse ; « suite à » introduit la cause.",
-   "example": "Je me permets de vous contacter suite à la réception de ma commande n° 1234, passée le 4 juin 2024.",
-   "example_english": "I am contacting you regarding the delivery of my order no. 1234, placed on June 4, 2024.",
+   "example": "Je me permets de vous contacter à la suite de la réception de ma commande n° 1234, passée le 4 juin 2024.",
+   "example_english": "I’m writing about the delivery of my order no. 1234, placed on 4 June 2024.",
    "source_key": "ee-tache1:mars:combinaison-6",
    "transfer_prompt": "Rappelez la référence d'une commande de meubles livrée en retard.",
    "essential": false,
    "themes": [],
    "examples": [
     {
-     "french": "Je me permets de vous contacter suite à la réception de ma commande n° 1234, passée le 4 juin 2024.",
-     "english": "I am contacting you regarding the delivery of my order no. 1234, placed on June 4, 2024.",
+     "french": "Je me permets de vous contacter à la suite de la réception de ma commande n° 1234, passée le 4 juin 2024.",
+     "english": "I’m writing about the delivery of my order no. 1234, placed on 4 June 2024.",
      "source_key": "ee-tache1:mars:combinaison-6",
      "source_field": "body"
     }
@@ -2956,8 +2776,8 @@
      "source_field": "body"
     },
     {
-     "french": "De plus, le chargeur était absent du colis.",
-     "english": "What's more, the charger was missing from the package.",
+     "french": "De plus, le chargeur manquait dans le colis.",
+     "english": "The charger was also missing from the parcel.",
      "source_key": "ee-tache1:mars:combinaison-6",
      "source_field": "body"
     },
@@ -2977,21 +2797,21 @@
    "english": "So that [problem] is resolved quickly, I am requesting [desired solution].",
    "usage": "Une réclamation efficace nomme la solution attendue, puis une solution de repli.",
    "grammar": "« Pour que » + subjonctif passif (soit résolu) ; le conditionnel « je souhaiterais » adoucit la seconde demande.",
-   "example": "Pour que ce désagrément soit résolu rapidement, je demande l’envoi d’un appareil de remplacement en parfait état.",
-   "example_english": "So that this inconvenience is resolved quickly, I am requesting that a replacement device in perfect condition be sent.",
+   "example": "Je vous prie donc de bien vouloir m’envoyer un appareil de remplacement en parfait état.",
+   "example_english": "I would therefore ask you to send me a replacement device in perfect condition.",
    "source_key": "ee-tache1:mars:combinaison-6",
    "transfer_prompt": "Demandez le remplacement d'un article défectueux, ou son remboursement.",
    "essential": true,
    "themes": [],
    "examples": [
     {
-     "french": "Pour que ce désagrément soit résolu rapidement, je demande l’envoi d’un appareil de remplacement en parfait état.",
-     "english": "So that this inconvenience is resolved quickly, I am requesting that a replacement device in perfect condition be sent.",
+     "french": "Je vous prie donc de bien vouloir m’envoyer un appareil de remplacement en parfait état.",
+     "english": "I would therefore ask you to send me a replacement device in perfect condition.",
      "source_key": "ee-tache1:mars:combinaison-6",
      "source_field": "body"
     },
     {
-     "french": "Si ce modèle n’est plus disponible, je souhaiterais un remboursement intégral.",
+     "french": "Si ce modèle n’est plus disponible, je souhaiterais obtenir un remboursement intégral.",
      "english": "If this model is no longer available, I would like a full refund.",
      "source_key": "ee-tache1:mars:combinaison-6",
      "source_field": "body"
@@ -3006,16 +2826,16 @@
    "english": "The only downside is that [drawback], so [advice to avoid it].",
    "usage": "Une recommandation crédible mentionne un inconvénient unique, suivi d'une solution.",
    "grammar": "« Le seul bémol est que » + indicatif ; après deux-points, un groupe nominal suffit.",
-   "example": "Le seul bémol est qu'il y a souvent des embouteillages après 13 h, donc sois ponctuelle.",
-   "example_english": "The only downside is that there are often traffic jams after 1 p.m., so be on time.",
+   "example": "Le seul bémol est qu'il y a souvent des embouteillages après 13 h, donc mieux vaut y aller le matin.",
+   "example_english": "The only drawback is that traffic often builds up after 1 p.m., so it’s better to go in the morning.",
    "source_key": "ee-tache1:janvier:combinaison-6",
    "transfer_prompt": "Signalez l'unique inconvénient d'une salle de sport que vous recommandez.",
    "essential": true,
    "themes": [],
    "examples": [
     {
-     "french": "Le seul bémol est qu'il y a souvent des embouteillages après 13 h, donc sois ponctuelle.",
-     "english": "The only downside is that there are often traffic jams after 1 p.m., so be on time.",
+     "french": "Le seul bémol est qu'il y a souvent des embouteillages après 13 h, donc mieux vaut y aller le matin.",
+     "english": "The only drawback is that traffic often builds up after 1 p.m., so it’s better to go in the morning.",
      "source_key": "ee-tache1:janvier:combinaison-6",
      "source_field": "body"
     },
@@ -3026,39 +2846,21 @@
      "source_field": "body"
     },
     {
-     "french": "Le seul bémol : les cours commencent tôt.",
-     "english": "The only downside: the classes start early.",
-     "source_key": "ee-tache1:mars:combinaison-2",
-     "source_field": "body"
-    },
-    {
-     "french": "Le seul bémol est que les groupes du soir sont parfois nombreux",
-     "english": "The only downside is that the evening groups are sometimes large",
+     "french": "Le seul inconvénient, c’est que les groupes du soir sont parfois trop nombreux. Pense à vérifier les effectifs avant de choisir tes horaires.",
+     "english": "The only downside is that evening classes are sometimes too large. Remember to check the class sizes before choosing your schedule.",
      "source_key": "ee-tache1:avril:combinaison-15",
      "source_field": "body"
     },
     {
-     "french": "Le seul bémol reste le manque de temps",
-     "english": "The only downside is still the lack of time",
-     "source_key": "ee-tache1:mars:combinaison-5",
-     "source_field": "body"
-    },
-    {
-     "french": "Le seul bémol est que mes cours commencent à sept heures ; le réveil est difficile !",
-     "english": "The only downside is that my classes start at seven; getting up is hard!",
+     "french": "Le seul bémol, c’est que les cours commencent à sept heures : le réveil est parfois difficile !",
+     "english": "The only downside is that classes start at seven: getting up is sometimes hard!",
      "source_key": "ee-tache1:juin:combinaison-1",
      "source_field": "body"
     },
     {
-     "french": "Le seul bémol : compte une heure de bus depuis chez toi, il faudrait donc que tu partes un peu plus tôt.",
-     "english": "The only downside: count an hour by bus from your place, so you'd need to leave a little earlier.",
-     "source_key": "ee-tache1:mars:combinaison-3",
-     "source_field": "body"
-    },
-    {
-     "french": "Le seul bémol : les groupes du soir sont chargés.",
-     "english": "The only downside: the evening groups are full.",
-     "source_key": "ee-tache1:mai:combinaison-6",
+     "french": "Le seul bémol, c’est le trajet : il faut compter une heure de bus depuis chez toi. Pars donc un peu plus tôt.",
+     "english": "The only downside is the journey: allow an hour by bus from your place. So leave a little earlier.",
+     "source_key": "ee-tache1:mars:combinaison-4",
      "source_field": "body"
     }
    ]
@@ -3112,29 +2914,23 @@
    "english": "Because of [constraint], I'm available [possible times].",
    "usage": "Dans une annonce ou une demande, précisez vos disponibilités réelles pour éviter les malentendus.",
    "grammar": "« En raison de » et « compte tenu de » + nom ; ne les suivez jamais d'un verbe conjugué.",
-   "example": "En raison de mes cours, je suis disponible le vendredi après-midi et le week-end.",
-   "example_english": "Because of my classes, I'm available on Friday afternoons and at the weekend.",
-   "source_key": "ee-tache1:janvier:combinaison-7",
+   "example": "J’apprends le français depuis un an, mais j’ai encore des difficultés à m’exprimer spontanément.",
+   "example_english": "I’ve been learning French for a year, but I still find it hard to express myself spontaneously.",
+   "source_key": "ee-tache1:janvier:combinaison-17",
    "transfer_prompt": "Indiquez vos disponibilités pour un échange linguistique hebdomadaire.",
    "essential": false,
    "themes": [],
    "examples": [
     {
-     "french": "En raison de mes cours, je suis disponible le vendredi après-midi et le week-end.",
-     "english": "Because of my classes, I'm available on Friday afternoons and at the weekend.",
-     "source_key": "ee-tache1:janvier:combinaison-7",
-     "source_field": "body"
-    },
-    {
-     "french": "Compte tenu de mes obligations professionnelles, je suis disponible uniquement les week-ends, de 8 h à 17 h.",
-     "english": "Given my work commitments, I'm only available at weekends, from 8 a.m. to 5 p.m.",
+     "french": "J’apprends le français depuis un an, mais j’ai encore des difficultés à m’exprimer spontanément.",
+     "english": "I’ve been learning French for a year, but I still find it hard to express myself spontaneously.",
      "source_key": "ee-tache1:janvier:combinaison-17",
      "source_field": "body"
     },
     {
-     "french": "alors le trajet est long, mais j’en profite pour écouter mes podcasts",
-     "english": "so the commute is long, but I take advantage of it to listen to my podcasts",
-     "source_key": "ee-tache1:janvier:combinaison-9",
+     "french": "En raison de mon emploi du temps universitaire, je suis disponible le vendredi après-midi et le week-end.",
+     "english": "Because of my university schedule, I’m available on Friday afternoons and at weekends.",
+     "source_key": "ee-tache1:janvier:combinaison-7",
      "source_field": "body"
     }
    ]
@@ -3147,16 +2943,16 @@
    "english": "I remain at your disposal to [proposed step].",
    "usage": "Terminez une réclamation en montrant votre coopération : cela rend la demande plus acceptable.",
    "grammar": "« Rester à la disposition de quelqu'un » est figé ; l'infinitif suit « pour ».",
-   "example": "Je reste à votre disposition pour retourner le produit défectueux.",
-   "example_english": "I remain at your disposal to return the faulty product.",
+   "example": "Je reste à votre disposition pour vous retourner le produit défectueux.",
+   "example_english": "I’m available to arrange the return of the faulty product.",
    "source_key": "ee-tache1:mars:combinaison-6",
    "transfer_prompt": "Proposez de renvoyer un article défectueux à vos frais.",
    "essential": false,
    "themes": [],
    "examples": [
     {
-     "french": "Je reste à votre disposition pour retourner le produit défectueux.",
-     "english": "I remain at your disposal to return the faulty product.",
+     "french": "Je reste à votre disposition pour vous retourner le produit défectueux.",
+     "english": "I’m available to arrange the return of the faulty product.",
      "source_key": "ee-tache1:mars:combinaison-6",
      "source_field": "body"
     }
@@ -3190,8 +2986,8 @@
      "source_field": "body"
     },
     {
-     "french": "Hâte de fêter ensemble !",
-     "english": "Can't wait to celebrate together!",
+     "french": "Hâte de fêter ça ensemble !",
+     "english": "I can’t wait to celebrate together!",
      "source_key": "ee-tache1:avril:combinaison-8",
      "source_field": "body"
     },
@@ -3249,8 +3045,8 @@
      "source_field": "body"
     },
     {
-     "french": "N’hésitez pas à me contacter si besoin.",
-     "english": "Don't hesitate to contact me if you need anything.",
+     "french": "N’hésitez pas à me demander si vous avez besoin de précisions.",
+     "english": "Feel free to ask me if you need more details.",
      "source_key": "ee-tache1:mai:combinaison-3-bis",
      "source_field": "body"
     },
@@ -3270,12 +3066,6 @@
      "french": "En cas de problème, n’hésite pas à me contacter.",
      "english": "If there's a problem, don't hesitate to contact me.",
      "source_key": "ee-tache1:avril:combinaison-13",
-     "source_field": "body"
-    },
-    {
-     "french": "N’hésitez pas à me contacter.",
-     "english": "Don't hesitate to contact me.",
-     "source_key": "ee-tache1:mars:combinaison-10",
      "source_field": "body"
     }
    ]
@@ -3376,28 +3166,22 @@
    "english": "Come and see me, I'll show you around [place]!",
    "usage": "Quand le message raconte une nouvelle vie, l'invitation finale est presque obligatoire.",
    "grammar": "Futur simple de « faire » : je ferai. « Faire visiter » à quelqu'un signifie guider la visite.",
-   "example": "Viens me voir, je te ferai visiter le campus !",
-   "example_english": "Come and see me, I'll show you around the campus!",
-   "source_key": "ee-tache1:juin:combinaison-1",
+   "example": "Je te ferai visiter les locaux.",
+   "example_english": "I’ll show you around the premises.",
+   "source_key": "ee-tache1:janvier:combinaison-4",
    "transfer_prompt": "Terminez un message sur votre nouveau travail en invitant un ami à passer.",
    "essential": false,
    "themes": [],
    "examples": [
     {
-     "french": "Viens me voir, je te ferai visiter le campus !",
-     "english": "Come and see me, I'll show you around the campus!",
-     "source_key": "ee-tache1:juin:combinaison-1",
-     "source_field": "body"
-    },
-    {
-     "french": "Dis-moi quand tu passes à Seattle, je te ferai visiter les locaux !",
-     "english": "Tell me when you're in Seattle, I'll show you around the offices!",
+     "french": "Je te ferai visiter les locaux.",
+     "english": "I’ll show you around the premises.",
      "source_key": "ee-tache1:janvier:combinaison-4",
      "source_field": "body"
     },
     {
-     "french": "Passe nous voir un midi, pour que je te fasse visiter les nouveaux locaux !",
-     "english": "Drop by one lunchtime, so that I can show you around the new offices!",
+     "french": "Viens me rendre visite quand tu veux !",
+     "english": "Come and visit whenever you like!",
      "source_key": "ee-tache1:mars:combinaison-1",
      "source_field": "body"
     },
@@ -3443,39 +3227,15 @@
      "source_field": "body"
     },
     {
-     "french": "À très bientôt,",
-     "english": "See you very soon,",
-     "source_key": "ee-tache1:avril:combinaison-15",
-     "source_field": "body"
-    },
-    {
-     "french": "À vite,",
-     "english": "See you soon,",
-     "source_key": "ee-tache1:janvier:combinaison-3",
-     "source_field": "body"
-    },
-    {
      "french": "À samedi,",
      "english": "See you Saturday,",
      "source_key": "ee-tache1:novembre:combinaison-12",
      "source_field": "body"
     },
     {
-     "french": "Bises,",
-     "english": "Kisses,",
-     "source_key": "ee-tache1:mai:combinaison-6",
-     "source_field": "body"
-    },
-    {
      "french": "Bisous,",
      "english": "Hugs,",
      "source_key": "ee-tache1:janvier:combinaison-4",
-     "source_field": "body"
-    },
-    {
-     "french": "Amicalement,",
-     "english": "Best wishes,",
-     "source_key": "ee-tache1:novembre:combinaison-4",
      "source_field": "body"
     },
     {
@@ -3494,17 +3254,17 @@
    "english": "Looking forward to your reply, I remain, [salutation], yours sincerely.",
    "usage": "Réservez la formule longue aux réclamations ; « Cordialement » suffit pour une demande courante.",
    "grammar": "La formule reprend exactement l'appel du début : Madame, Monsieur. « Agréer » reste à l'infinitif après « prier de ».",
-   "example": "Dans l’attente de votre réponse, je vous prie d’agréer, Madame, Monsieur, mes salutations distinguées.",
-   "example_english": "Looking forward to your reply, I remain, Madam, Sir, yours sincerely.",
-   "source_key": "ee-tache1:mars:combinaison-6",
+   "example": "Je vous remercie par avance de votre aide et reste dans l’attente de votre réponse.",
+   "example_english": "Thank you in advance for your help. I look forward to your reply.",
+   "source_key": "ee-tache1:janvier:combinaison-17",
    "transfer_prompt": "Terminez une lettre de réclamation adressée à un service client.",
    "essential": true,
    "themes": [],
    "examples": [
     {
-     "french": "Dans l’attente de votre réponse, je vous prie d’agréer, Madame, Monsieur, mes salutations distinguées.",
-     "english": "Looking forward to your reply, I remain, Madam, Sir, yours sincerely.",
-     "source_key": "ee-tache1:mars:combinaison-6",
+     "french": "Je vous remercie par avance de votre aide et reste dans l’attente de votre réponse.",
+     "english": "Thank you in advance for your help. I look forward to your reply.",
+     "source_key": "ee-tache1:janvier:combinaison-17",
      "source_field": "body"
     },
     {
@@ -3554,20 +3314,26 @@
    "slug": "laisser-ses-coordonnees",
    "category": "conclusions",
    "label": "Laisser ses coordonnées",
-   "french": "Écrivez-moi à [adresse de contact], nous [prochaine étape au futur].",
-   "english": "Write to me at [contact address], we'll [next step].",
+   "french": "Écrivez-moi par [moyen de contact] afin que nous puissions [projet].",
+   "english": "Write to me via [contact method] so we can [plan].",
    "usage": "Une annonce publique se termine par le moyen de vous joindre et la suite prévue.",
-   "grammar": "Impératif pluriel + pronom : écrivez-moi, contactez-moi. Le futur simple annonce l'étape suivante.",
-   "example": "Écrivez-moi à abc@gm.com, nous fixerons une première séance.",
-   "example_english": "Write to me at abc@gm.com, we'll arrange a first session.",
-   "source_key": "ee-tache1:janvier:combinaison-7",
+   "grammar": "À l’impératif, reliez le verbe et le pronom par un trait d’union : écrivez-moi. « Afin que » exige le subjonctif.",
+   "example": "Pour une visite, contactez-moi par l’intermédiaire du journal.",
+   "example_english": "To arrange a viewing, contact me through the newspaper.",
+   "source_key": "ee-tache1:aout:combinaison-14",
    "transfer_prompt": "Terminez une annonce où vous cherchez un partenaire de conversation.",
    "essential": false,
    "themes": [],
    "examples": [
     {
-     "french": "Écrivez-moi à abc@gm.com, nous fixerons une première séance.",
-     "english": "Write to me at abc@gm.com, we'll arrange a first session.",
+     "french": "Pour une visite, contactez-moi par l’intermédiaire du journal.",
+     "english": "To arrange a viewing, contact me through the newspaper.",
+     "source_key": "ee-tache1:aout:combinaison-14",
+     "source_field": "body"
+    },
+    {
+     "french": "Si vous êtes intéressé(e), écrivez-moi par l’intermédiaire du journal afin que nous puissions organiser une première sortie.",
+     "english": "If you’re interested, write to me through the newspaper so we can arrange a first outing.",
      "source_key": "ee-tache1:janvier:combinaison-7",
      "source_field": "body"
     }
@@ -3817,12 +3583,12 @@
    "slug": "inv-expliquer-une-fete",
    "category": "invitations",
    "label": "Expliquer une fête de son pays",
-   "french": "[Fête] est la fête la plus [adjectif] [lieu], célébrée par [participants].",
-   "english": "[Festival] is the most [adjective] celebration [place], celebrated by [participants].",
+   "french": "[Fête] est une des grandes fêtes [lieu]. Dans ma famille, [habitude].",
+   "english": "[Celebration] is one of the main holidays in [place]. In my family, [custom].",
    "usage": "Quand un correspondant demande une tradition, présentez la fête, la date, puis le déroulement.",
-   "grammar": "Superlatif « le plus » + adjectif accordé ; le pronom « on » décrit une habitude collective.",
-   "example": "Noël est la fête la plus grande au Ghana, célébrée par la majorité des habitants, même non-chrétiens.",
-   "example_english": "Christmas is the biggest celebration in Ghana, celebrated by most people, even non-Christians.",
+   "grammar": "« Une des » est suivi d’un nom au pluriel. Avec « dans ma famille », on précise de quelle tradition on parle.",
+   "example": "Noël est une des grandes fêtes au Ghana. Dans ma famille, on s’y prépare plusieurs semaines à l’avance.",
+   "example_english": "Christmas is one of the major holidays in Ghana. In my family, we start getting ready for it several weeks in advance.",
    "source_key": "ee-tache1:octobre:combinaison-4",
    "transfer_prompt": "Présentez la fête la plus importante de votre pays à un correspondant.",
    "essential": false,
@@ -3831,14 +3597,8 @@
    ],
    "examples": [
     {
-     "french": "Noël est la fête la plus grande au Ghana, célébrée par la majorité des habitants, même non-chrétiens.",
-     "english": "Christmas is the biggest celebration in Ghana, celebrated by most people, even non-Christians.",
-     "source_key": "ee-tache1:octobre:combinaison-4",
-     "source_field": "body"
-    },
-    {
-     "french": "Ce jour-là, on va à l'église, puis on fête avec nos proches autour de bons plats et de musique.",
-     "english": "On that day, we go to church, then we celebrate with our loved ones over good food and music.",
+     "french": "Noël est une des grandes fêtes au Ghana. Dans ma famille, on s’y prépare plusieurs semaines à l’avance.",
+     "english": "Christmas is one of the major holidays in Ghana. In my family, we start getting ready for it several weeks in advance.",
      "source_key": "ee-tache1:octobre:combinaison-4",
      "source_field": "body"
     },
@@ -3858,8 +3618,8 @@
    "english": "As for [item], I'd prefer it in [color], but I'm open to [other options].",
    "usage": "Répondre à une offre de cadeau demande d'être précis sans paraître exigeant.",
    "grammar": "Le conditionnel « je préférerais » adoucit ; « quant à » et « concernant » changent de sujet.",
-   "example": "Quant au pull, je le préférerais en blanc ou en gris, mais je reste ouvert à d’autres couleurs.",
-   "example_english": "As for the sweater, I'd prefer it in white or gray, but I'm open to other colors.",
+   "example": "Pour le pull, je préférerais du blanc ou du gris, mais je reste ouvert à d’autres couleurs.",
+   "example_english": "For the sweater, I’d prefer white or grey, but I’m open to other colours.",
    "source_key": "ee-tache1:mai:combinaison-3-bis",
    "transfer_prompt": "Répondez à des amis qui veulent vous offrir un vêtement pour votre anniversaire.",
    "essential": false,
@@ -3868,14 +3628,14 @@
    ],
    "examples": [
     {
-     "french": "Quant au pull, je le préférerais en blanc ou en gris, mais je reste ouvert à d’autres couleurs.",
-     "english": "As for the sweater, I'd prefer it in white or gray, but I'm open to other colors.",
+     "french": "Pour le pull, je préférerais du blanc ou du gris, mais je reste ouvert à d’autres couleurs.",
+     "english": "For the sweater, I’d prefer white or grey, but I’m open to other colours.",
      "source_key": "ee-tache1:mai:combinaison-3-bis",
      "source_field": "body"
     },
     {
-     "french": "Concernant la taille, je prends la même taille que Jo, cela ne devrait donc pas être difficile.",
-     "english": "As for the size, I take the same size as Jo, so it shouldn't be difficult.",
+     "french": "Quant au sweat, j’aimerais qu’il soit noir ou bleu, ou qu’il combine ces deux couleurs.",
+     "english": "As for the hoodie, I’d like it to be black, blue or a combination of the two.",
      "source_key": "ee-tache1:mai:combinaison-3-bis",
      "source_field": "body"
     }
@@ -3905,8 +3665,8 @@
      "source_field": "body"
     },
     {
-     "french": "Vers 11 h, nous visiterons le musée d’histoire situé près de l’ancienne mairie.",
-     "english": "Around 11 a.m., we'll visit the history museum near the old town hall.",
+     "french": "Une fois sur place, nous louerons des vélos pour faire le tour du lac avant de nous détendre à l’ombre.",
+     "english": "Once there, we’ll rent bikes to ride around the lake before relaxing in the shade.",
      "source_key": "ee-tache1:aout:combinaison-3",
      "source_field": "body"
     }
@@ -4069,8 +3829,8 @@
    "english": "I have exactly the perfect place: [suggested place].",
    "usage": "Cette accroche répond directement à une demande de suggestion et lance la description.",
    "grammar": "« Exactement » et « justement » renforcent l'adéquation entre la demande et votre réponse.",
-   "example": "J'ai exactement l'endroit parfait : le parc Umbo.",
-   "example_english": "I have exactly the perfect place: Umbo Park.",
+   "example": "J'ai l'endroit parfait : le parc Umbo.",
+   "example_english": "I’ve got the perfect spot: Umbo Park.",
    "source_key": "ee-tache1:janvier:combinaison-6",
    "transfer_prompt": "Répondez à un ami qui cherche un lieu calme pour travailler.",
    "essential": false,
@@ -4081,8 +3841,8 @@
    ],
    "examples": [
     {
-     "french": "J'ai exactement l'endroit parfait : le parc Umbo.",
-     "english": "I have exactly the perfect place: Umbo Park.",
+     "french": "J'ai l'endroit parfait : le parc Umbo.",
+     "english": "I’ve got the perfect spot: Umbo Park.",
      "source_key": "ee-tache1:janvier:combinaison-6",
      "source_field": "body"
     },
@@ -4164,8 +3924,8 @@
    "english": "[Necessary item] is in [exact location].",
    "usage": "Chaque objet confié doit avoir un emplacement précis : le destinataire ne doit rien chercher.",
    "grammar": "« Se trouver » s'accorde avec le sujet ; les couleurs se placent après le nom : les tiroirs marron.",
-   "example": "sa nourriture se trouve dans les tiroirs marron de la cuisine",
-   "example_english": "its food is in the brown drawers in the kitchen",
+   "example": "Sa nourriture se trouve dans les tiroirs marron de la cuisine.",
+   "example_english": "Her food is in the brown kitchen drawers.",
    "source_key": "ee-tache1:avril:combinaison-13",
    "transfer_prompt": "Indiquez à un invité où trouver les draps et les produits ménagers.",
    "essential": false,
@@ -4174,8 +3934,8 @@
    ],
    "examples": [
     {
-     "french": "sa nourriture se trouve dans les tiroirs marron de la cuisine",
-     "english": "its food is in the brown drawers in the kitchen",
+     "french": "Sa nourriture se trouve dans les tiroirs marron de la cuisine.",
+     "english": "Her food is in the brown kitchen drawers.",
      "source_key": "ee-tache1:avril:combinaison-13",
      "source_field": "body"
     }
@@ -4326,8 +4086,8 @@
    "english": "[City] will let you visit [site] and discover [theme].",
    "usage": "Pour un séjour de plusieurs jours, attribuez un intérêt différent à chaque ville.",
    "grammar": "« Permettre de » + infinitif ; au futur simple, « permettra » annonce ce que le voyage rendra possible.",
-   "example": "Enfin, Washington te permettra de visiter la Maison-Blanche et de découvrir l’histoire politique du pays.",
-   "example_english": "Finally, Washington will let you visit the White House and discover the country's political history.",
+   "example": "Enfin, Washington te permettra de voir la Maison-Blanche et de découvrir l’histoire politique du pays.",
+   "example_english": "Finally, in Washington you’ll be able to see the White House and learn about the country’s political history.",
    "source_key": "ee-tache1:avril:combinaison-7",
    "transfer_prompt": "Proposez un itinéraire de trois villes à un ami qui visite votre pays.",
    "essential": false,
@@ -4336,8 +4096,8 @@
    ],
    "examples": [
     {
-     "french": "Enfin, Washington te permettra de visiter la Maison-Blanche et de découvrir l’histoire politique du pays.",
-     "english": "Finally, Washington will let you visit the White House and discover the country's political history.",
+     "french": "Enfin, Washington te permettra de voir la Maison-Blanche et de découvrir l’histoire politique du pays.",
+     "english": "Finally, in Washington you’ll be able to see the White House and learn about the country’s political history.",
      "source_key": "ee-tache1:avril:combinaison-7",
      "source_field": "body"
     },
@@ -4478,8 +4238,8 @@
      "source_field": "body"
     },
     {
-     "french": "Garde ces dates libres et envoie-moi une copie de ton passeport d’ici vendredi.",
-     "english": "Keep these dates free and send me a copy of your passport by Friday.",
+     "french": "Garde ces dates libres et vérifie que ton passeport est toujours valide.",
+     "english": "Keep those dates free and check that your passport is still valid.",
      "source_key": "ee-tache1:avril:combinaison-10",
      "source_field": "body"
     }
@@ -4839,8 +4599,8 @@
      "source_field": "body"
     },
     {
-     "french": "Je souhaite une personne calme, respectueuse et non-fumeuse.",
-     "english": "I'm looking for someone quiet, respectful and non-smoking.",
+     "french": "Pour une visite, contactez-moi par l’intermédiaire du journal.",
+     "english": "To arrange a viewing, contact me through the newspaper.",
      "source_key": "ee-tache1:aout:combinaison-14",
      "source_field": "body"
     },
@@ -4944,8 +4704,8 @@
      "source_field": "body"
     },
     {
-     "french": "Enfin, je voudrais installer un verrou numérique afin d’améliorer la sécurité.",
-     "english": "Finally, I'd like to install a digital lock in order to improve security.",
+     "french": "Enfin, je voudrais accrocher quelques tableaux dans le salon.",
+     "english": "Finally, I’d like to hang a few pictures in the living room.",
      "source_key": "ee-tache1:mars:combinaison-9",
      "source_field": "body"
     },
@@ -5109,12 +4869,6 @@
      "english": "you can also buy a pass for several trips",
      "source_key": "ee-tache1:janvier:combinaison-3",
      "source_field": "body"
-    },
-    {
-     "french": "tu peux t’abonner au service Lime pour profiter de leurs vélos électriques",
-     "english": "you can subscribe to the Lime service to use their electric bikes",
-     "source_key": "ee-tache1:janvier:combinaison-1",
-     "source_field": "body"
     }
    ]
   },
@@ -5188,8 +4942,8 @@
    "english": "I specialize in [field], exactly what I studied at [school].",
    "usage": "Reliez le nouveau poste à votre formation : la nouvelle paraît cohérente.",
    "grammar": "« Se spécialiser dans » + nom de domaine ; « ce que » reprend l'idée précédente.",
-   "example": "Je me spécialise dans l’optimisation des bases de données à grande échelle, exactement ce que j’ai étudié à Cornell.",
-   "example_english": "I specialize in large-scale database optimization, exactly what I studied at Cornell.",
+   "example": "Je me spécialise dans le développement d’applications pour les voyageurs, exactement ce que j’ai étudié à l’université.",
+   "example_english": "I specialise in developing apps for travellers, exactly what I studied at university.",
    "source_key": "ee-tache1:janvier:combinaison-4",
    "transfer_prompt": "Annoncez votre nouveau poste et le domaine dont vous vous occupez.",
    "essential": false,
@@ -5198,14 +4952,14 @@
    ],
    "examples": [
     {
-     "french": "Je me spécialise dans l’optimisation des bases de données à grande échelle, exactement ce que j’ai étudié à Cornell.",
-     "english": "I specialize in large-scale database optimization, exactly what I studied at Cornell.",
+     "french": "Je me spécialise dans le développement d’applications pour les voyageurs, exactement ce que j’ai étudié à l’université.",
+     "english": "I specialise in developing apps for travellers, exactly what I studied at university.",
      "source_key": "ee-tache1:janvier:combinaison-4",
      "source_field": "body"
     },
     {
-     "french": "J’ai commencé chez Microsoft il y a trois semaines comme ingénieur logiciel : j’optimise des bases de données à grande échelle et c’est passionnant.",
-     "english": "I started at Microsoft three weeks ago as a software engineer: I optimize large-scale databases and it's fascinating.",
+     "french": "Je développe des applications pour les voyageurs et je trouve ce travail passionnant !",
+     "english": "I develop apps for travellers and find the work fascinating!",
      "source_key": "ee-tache1:janvier:combinaison-9",
      "source_field": "body"
     }
@@ -5219,8 +4973,8 @@
    "english": "Our offices are in [type of building or campus], and [benefit offered].",
    "usage": "Décrire les locaux donne du concret à un message sur le travail.",
    "grammar": "« Occuper » évite la répétition de « se trouver » ; « y » reprend le lieu : les repas y sont offerts.",
-   "example": "Nos bureaux occupent un bâtiment lumineux du campus de Redmond, et les repas y sont offerts chaque midi.",
-   "example_english": "Our offices are in a bright building on the Redmond campus, and meals are provided there every lunchtime.",
+   "example": "Nos bureaux se trouvent dans un bâtiment lumineux près du centre-ville, et les repas sont offerts chaque midi.",
+   "example_english": "Our offices are in a bright building near the city centre, and lunch is provided every day.",
    "source_key": "ee-tache1:janvier:combinaison-4",
    "transfer_prompt": "Décrivez vos nouveaux locaux à un ami curieux.",
    "essential": false,
@@ -5229,14 +4983,14 @@
    ],
    "examples": [
     {
-     "french": "Nos bureaux occupent un bâtiment lumineux du campus de Redmond, et les repas y sont offerts chaque midi.",
-     "english": "Our offices are in a bright building on the Redmond campus, and meals are provided there every lunchtime.",
+     "french": "Nos bureaux se trouvent dans un bâtiment lumineux près du centre-ville, et les repas sont offerts chaque midi.",
+     "english": "Our offices are in a bright building near the city centre, and lunch is provided every day.",
      "source_key": "ee-tache1:janvier:combinaison-4",
      "source_field": "body"
     },
     {
-     "french": "Nos bureaux occupent un campus verdoyant à Redmond",
-     "english": "Our offices are on a green campus in Redmond",
+     "french": "Nos bureaux se trouvent sur un campus verdoyant, et chaque employé dispose de son propre bureau.",
+     "english": "Our offices are on a green campus, and each employee has their own office.",
      "source_key": "ee-tache1:janvier:combinaison-9",
      "source_field": "body"
     }
@@ -5250,9 +5004,9 @@
    "english": "Each employee has [individual equipment], and we share [shared spaces].",
    "usage": "Opposez l'équipement individuel et les espaces partagés pour décrire des locaux.",
    "grammar": "« Disposer de » + nom ; « doté de » et « équipé de » se construisent aussi avec « de ».",
-   "example": "Chaque employé dispose de son bureau équipé d’un ordinateur récent, et nous partageons de grandes salles de réunion dotées d’écrans, des espaces de détente et une cafétéria africaine que j’apprécie beaucoup.",
-   "example_english": "Each employee has their own desk with a recent computer, and we share large meeting rooms fitted with screens, relaxation areas and an African cafeteria that I like a lot.",
-   "source_key": "ee-tache1:mars:combinaison-1",
+   "example": "Nos bureaux se trouvent sur un campus verdoyant, et chaque employé dispose de son propre bureau.",
+   "example_english": "Our offices are on a green campus, and each employee has their own office.",
+   "source_key": "ee-tache1:janvier:combinaison-9",
    "transfer_prompt": "Décrivez l'équipement et les espaces communs de votre entreprise.",
    "essential": false,
    "themes": [
@@ -5260,8 +5014,20 @@
    ],
    "examples": [
     {
-     "french": "Chaque employé dispose de son bureau équipé d’un ordinateur récent, et nous partageons de grandes salles de réunion dotées d’écrans, des espaces de détente et une cafétéria africaine que j’apprécie beaucoup.",
-     "english": "Each employee has their own desk with a recent computer, and we share large meeting rooms fitted with screens, relaxation areas and an African cafeteria that I like a lot.",
+     "french": "Nos bureaux se trouvent sur un campus verdoyant, et chaque employé dispose de son propre bureau.",
+     "english": "Our offices are on a green campus, and each employee has their own office.",
+     "source_key": "ee-tache1:janvier:combinaison-9",
+     "source_field": "body"
+    },
+    {
+     "french": "Au rez-de-chaussée, nous partageons plusieurs salles de réunion.",
+     "english": "On the ground floor, we share several meeting rooms.",
+     "source_key": "ee-tache1:mars:combinaison-1",
+     "source_field": "body"
+    },
+    {
+     "french": "À l’étage, les bureaux sont lumineux et chaque employé dispose de son propre espace de travail.",
+     "english": "Upstairs, the offices are bright and each employee has their own workspace.",
      "source_key": "ee-tache1:mars:combinaison-1",
      "source_field": "body"
     }
@@ -5275,8 +5041,8 @@
    "english": "[Company] has moved to [city], at [address], right next to [landmark].",
    "usage": "Un déménagement d'entreprise se raconte avec l'adresse, le quartier et l'accès.",
    "grammar": "« Emménager » signifie s'installer dans un nouveau lieu ; « déménager » signifie le quitter.",
-   "example": "Themelios a emménagé à Faw, au 1233, rue Ode, juste à côté de l’ancien stade.",
-   "example_english": "Themelios has moved to Faw, at 1233 rue Ode, right next to the old stadium.",
+   "example": "Le campus se trouve à Seattle, dans un quartier dynamique et verdoyant.",
+   "example_english": "The campus is in a lively, leafy neighbourhood in Seattle.",
    "source_key": "ee-tache1:mars:combinaison-1",
    "transfer_prompt": "Racontez à un ami l'installation de votre entreprise dans de nouveaux locaux.",
    "essential": false,
@@ -5285,20 +5051,14 @@
    ],
    "examples": [
     {
-     "french": "Themelios a emménagé à Faw, au 1233, rue Ode, juste à côté de l’ancien stade.",
-     "english": "Themelios has moved to Faw, at 1233 rue Ode, right next to the old stadium.",
+     "french": "Le campus se trouve à Seattle, dans un quartier dynamique et verdoyant.",
+     "english": "The campus is in a lively, leafy neighbourhood in Seattle.",
      "source_key": "ee-tache1:mars:combinaison-1",
      "source_field": "body"
     },
     {
-     "french": "Le quartier est dynamique et les arbres autour du bâtiment créent une ambiance calme.",
-     "english": "The neighborhood is lively and the trees around the building create a calm atmosphere.",
-     "source_key": "ee-tache1:mars:combinaison-1",
-     "source_field": "body"
-    },
-    {
-     "french": "Enfin, des pistes cyclables permettent de venir à vélo.",
-     "english": "Finally, bike paths make it possible to come by bike.",
+     "french": "Mon entreprise de transport vient d’emménager dans ses nouveaux locaux.",
+     "english": "The transport company I work for has just moved into its new premises.",
      "source_key": "ee-tache1:mars:combinaison-1",
      "source_field": "body"
     }
@@ -5312,8 +5072,8 @@
    "english": "My colleagues are [quality] and [second quality], so [consequence for you].",
    "usage": "L'ambiance humaine est ce que le destinataire retient le mieux d'un nouveau travail.",
    "grammar": "« Prêt à » + infinitif ; « la moitié d'entre eux » s'accorde au pluriel avec le verbe.",
-   "example": "Mes collègues sont chaleureux et toujours prêts à aider.",
-   "example_english": "My colleagues are warm and always ready to help.",
+   "example": "Mes collègues sont chaleureux, compétents et toujours prêts à aider.",
+   "example_english": "My colleagues are friendly, skilled and always ready to help.",
    "source_key": "ee-tache1:janvier:combinaison-9",
    "transfer_prompt": "Décrivez l'ambiance entre collègues dans votre nouveau travail.",
    "essential": false,
@@ -5322,8 +5082,8 @@
    ],
    "examples": [
     {
-     "french": "Mes collègues sont chaleureux et toujours prêts à aider.",
-     "english": "My colleagues are warm and always ready to help.",
+     "french": "Mes collègues sont chaleureux, compétents et toujours prêts à aider.",
+     "english": "My colleagues are friendly, skilled and always ready to help.",
      "source_key": "ee-tache1:janvier:combinaison-9",
      "source_field": "body"
     },
@@ -5343,8 +5103,8 @@
    "english": "[School] offers [language] classes [frequency]; each session lasts [length].",
    "usage": "Fréquence et durée sont les premières informations attendues sur un cours.",
    "grammar": "« Trois fois par semaine » exprime la fréquence ; « durer » ne prend pas de préposition.",
-   "example": "propose des cours de français et d’espagnol trois fois par semaine ; chaque séance dure une heure et demie",
-   "example_english": "offers French and Spanish classes three times a week; each session lasts an hour and a half",
+   "example": "Elle propose des cours de français et d’espagnol trois fois par semaine, à raison d’une heure et demie par séance.",
+   "example_english": "It offers French and Spanish classes three times a week, with each session lasting an hour and a half.",
    "source_key": "ee-tache1:mars:combinaison-2",
    "transfer_prompt": "Présentez le rythme d'un cours de langue à un ami intéressé.",
    "essential": false,
@@ -5353,8 +5113,8 @@
    ],
    "examples": [
     {
-     "french": "propose des cours de français et d’espagnol trois fois par semaine ; chaque séance dure une heure et demie",
-     "english": "offers French and Spanish classes three times a week; each session lasts an hour and a half",
+     "french": "Elle propose des cours de français et d’espagnol trois fois par semaine, à raison d’une heure et demie par séance.",
+     "english": "It offers French and Spanish classes three times a week, with each session lasting an hour and a half.",
      "source_key": "ee-tache1:mars:combinaison-2",
      "source_field": "body"
     }
@@ -5368,8 +5128,8 @@
    "english": "Some also teach online, which is handy if [reader's constraint].",
    "usage": "Anticipez la contrainte du destinataire (distance, horaires) en proposant une alternative.",
    "grammar": "« Ce qui » reprend toute la proposition précédente et introduit le commentaire.",
-   "example": "certains enseignent aussi en ligne, ce qui est pratique si tu habites loin",
-   "example_english": "some also teach online, which is handy if you live far away",
+   "example": "certains proposent des cours en ligne si tu ne peux pas te déplacer.",
+   "example_english": "some offer online classes if you can’t get there in person.",
    "source_key": "ee-tache1:mars:combinaison-2",
    "transfer_prompt": "Proposez une solution à distance à un ami qui habite loin du centre.",
    "essential": false,
@@ -5378,9 +5138,15 @@
    ],
    "examples": [
     {
-     "french": "certains enseignent aussi en ligne, ce qui est pratique si tu habites loin",
-     "english": "some also teach online, which is handy if you live far away",
+     "french": "certains proposent des cours en ligne si tu ne peux pas te déplacer.",
+     "english": "some offer online classes if you can’t get there in person.",
      "source_key": "ee-tache1:mars:combinaison-2",
+     "source_field": "body"
+    },
+    {
+     "french": "En ligne, on travaille aussi la compréhension orale avec des podcasts.",
+     "english": "Online, we also practise listening comprehension with podcasts.",
+     "source_key": "ee-tache1:mai:combinaison-6",
      "source_field": "body"
     }
    ]
@@ -5393,9 +5159,9 @@
    "english": "The classrooms are [adjective] and take [class size], so that [consequence].",
    "usage": "Un petit effectif est l'argument le plus convaincant pour une école de langue.",
    "grammar": "« Si bien que » + indicatif exprime la conséquence réelle ; « peu d'élèves » sans article.",
-   "example": "Les salles sont lumineuses et accueillent peu d’élèves, si bien que chacun participe.",
-   "example_english": "The classrooms are bright and take few students, so that everyone takes part.",
-   "source_key": "ee-tache1:mai:combinaison-6",
+   "example": "Le seul inconvénient, c’est que les groupes du soir sont parfois trop nombreux. Pense à vérifier les effectifs avant de choisir tes horaires.",
+   "example_english": "The only downside is that evening classes are sometimes too large. Remember to check the class sizes before choosing your schedule.",
+   "source_key": "ee-tache1:avril:combinaison-15",
    "transfer_prompt": "Décrivez les conditions de travail dans votre école de langue.",
    "essential": false,
    "themes": [
@@ -5403,14 +5169,14 @@
    ],
    "examples": [
     {
-     "french": "Les salles sont lumineuses et accueillent peu d’élèves, si bien que chacun participe.",
-     "english": "The classrooms are bright and take few students, so that everyone takes part.",
-     "source_key": "ee-tache1:mai:combinaison-6",
+     "french": "Le seul inconvénient, c’est que les groupes du soir sont parfois trop nombreux. Pense à vérifier les effectifs avant de choisir tes horaires.",
+     "english": "The only downside is that evening classes are sometimes too large. Remember to check the class sizes before choosing your schedule.",
+     "source_key": "ee-tache1:avril:combinaison-15",
      "source_field": "body"
     },
     {
-     "french": "nous travaillons souvent en binômes, ce qui donne confiance à l’oral",
-     "english": "we often work in pairs, which builds confidence in speaking",
+     "french": "Les salles de classe sont spacieuses et bien équipées, avec des ordinateurs et des tableaux numériques.",
+     "english": "The classrooms are spacious and well equipped, with computers and interactive whiteboards.",
      "source_key": "ee-tache1:mai:combinaison-6",
      "source_field": "body"
     }
@@ -5424,9 +5190,9 @@
    "english": "The teachers know how to [teaching skill], and the sessions are [adjective].",
    "usage": "Ce que font les professeurs vaut mieux qu'une suite d'adjectifs sur leur gentillesse.",
    "grammar": "« Savoir » + infinitif exprime la compétence ; « réexpliquer autrement » précise la méthode.",
-   "example": "Les professeurs, chaleureux et expérimentés, savent réexpliquer une règle autrement",
-   "example_english": "The teachers, warm and experienced, know how to explain a rule a different way",
-   "source_key": "ee-tache1:mai:combinaison-6",
+   "example": "Les professeurs sont compétents, patients et très pédagogues.",
+   "example_english": "The teachers are knowledgeable, patient and very good at explaining things.",
+   "source_key": "ee-tache1:avril:combinaison-15",
    "transfer_prompt": "Expliquez ce qui fait la qualité d'un professeur que vous appréciez.",
    "essential": false,
    "themes": [
@@ -5434,15 +5200,15 @@
    ],
    "examples": [
     {
-     "french": "Les professeurs, chaleureux et expérimentés, savent réexpliquer une règle autrement",
-     "english": "The teachers, warm and experienced, know how to explain a rule a different way",
-     "source_key": "ee-tache1:mai:combinaison-6",
+     "french": "Les professeurs sont compétents, patients et très pédagogues.",
+     "english": "The teachers are knowledgeable, patient and very good at explaining things.",
+     "source_key": "ee-tache1:avril:combinaison-15",
      "source_field": "body"
     },
     {
-     "french": "Les professeurs sont très pédagogues et les séances vraiment interactives.",
-     "english": "The teachers are very good at explaining and the sessions are really interactive.",
-     "source_key": "ee-tache1:avril:combinaison-15",
+     "french": "Les professeurs savent réexpliquer autrement une règle difficile.",
+     "english": "The teachers know how to explain a difficult rule again in a different way.",
+     "source_key": "ee-tache1:mai:combinaison-6",
      "source_field": "body"
     }
    ]
@@ -5455,8 +5221,8 @@
    "english": "Although [constraint], [people] always take the time to [action].",
    "usage": "Nuancez une description positive avec une concession : le texte gagne en crédibilité.",
    "grammar": "« Bien que » exige le subjonctif : bien que leur emploi du temps soit chargé.",
-   "example": "bien que leur emploi du temps soit chargé, ils prennent toujours le temps de répondre à nos questions",
-   "example_english": "although their schedule is busy, they always take the time to answer our questions",
+   "example": "Bien que leur emploi du temps soit chargé, ils prennent le temps de répondre à nos questions.",
+   "example_english": "Although their schedule is busy, they take the time to answer our questions.",
    "source_key": "ee-tache1:juin:combinaison-1",
    "transfer_prompt": "Décrivez vos professeurs d'université malgré leur emploi du temps chargé.",
    "essential": false,
@@ -5465,14 +5231,14 @@
    ],
    "examples": [
     {
-     "french": "bien que leur emploi du temps soit chargé, ils prennent toujours le temps de répondre à nos questions",
-     "english": "although their schedule is busy, they always take the time to answer our questions",
+     "french": "Bien que leur emploi du temps soit chargé, ils prennent le temps de répondre à nos questions.",
+     "english": "Although their schedule is busy, they take the time to answer our questions.",
      "source_key": "ee-tache1:juin:combinaison-1",
      "source_field": "body"
     },
     {
-     "french": "Le campus, magnifique et verdoyant, invite à travailler dans une ambiance agréable.",
-     "english": "The campus, magnificent and green, makes you want to work in a pleasant atmosphere.",
+     "french": "Mes camarades sont accueillants et viennent du monde entier, ce qui me permet de découvrir différentes cultures et d’enrichir mes échanges.",
+     "english": "My classmates are welcoming and come from all over the world. That lets me discover different cultures and makes our conversations richer.",
      "source_key": "ee-tache1:juin:combinaison-1",
      "source_field": "body"
     }
@@ -5486,8 +5252,8 @@
    "english": "As a beginner in [language], I read your listing about [listing topic] with interest.",
    "usage": "Une demande à une association se construit sur le besoin réel, pas sur l'envie générale.",
    "grammar": "« Souhaiter que » impose le subjonctif : je souhaite que nos échanges soient plus naturels.",
-   "example": "Débutant en français, j’ai lu avec intérêt votre annonce concernant les échanges linguistiques.",
-   "example_english": "As a beginner in French, I read your listing about language exchanges with interest.",
+   "example": "Je me permets de vous contacter après avoir découvert votre annonce sur les échanges linguistiques.",
+   "example_english": "I’m writing after seeing your advertisement about language exchanges.",
    "source_key": "ee-tache1:janvier:combinaison-17",
    "transfer_prompt": "Répondez à une annonce proposant des échanges linguistiques.",
    "essential": false,
@@ -5496,14 +5262,14 @@
    ],
    "examples": [
     {
-     "french": "Débutant en français, j’ai lu avec intérêt votre annonce concernant les échanges linguistiques.",
-     "english": "As a beginner in French, I read your listing about language exchanges with interest.",
+     "french": "Je me permets de vous contacter après avoir découvert votre annonce sur les échanges linguistiques.",
+     "english": "I’m writing after seeing your advertisement about language exchanges.",
      "source_key": "ee-tache1:janvier:combinaison-17",
      "source_field": "body"
     },
     {
-     "french": "Je collabore chaque jour avec des collègues francophones et je souhaite que nos échanges soient plus naturels, au bureau comme en privé.",
-     "english": "I work every day with French-speaking colleagues and I'd like our conversations to be more natural, at the office as well as privately.",
+     "french": "Pourriez-vous me mettre en relation avec un partenaire linguistique ?",
+     "english": "Could you put me in touch with a language partner?",
      "source_key": "ee-tache1:janvier:combinaison-17",
      "source_field": "body"
     }
@@ -5533,14 +5299,14 @@
      "source_field": "body"
     },
     {
-     "french": "Je prévois du vélo le vendredi et de la randonnée le samedi",
-     "english": "I'm planning cycling on Fridays and hiking on Saturdays",
+     "french": "J’aimerais faire du vélo le vendredi et de la randonnée le samedi, mais je reste ouvert à d’autres activités de plein air.",
+     "english": "I’d like to cycle on Fridays and hike on Saturdays, but I’m open to other outdoor activities.",
      "source_key": "ee-tache1:janvier:combinaison-7",
      "source_field": "body"
     },
     {
-     "french": "Depuis le mois dernier, je fais du vélo chaque samedi matin au parc du lac.",
-     "english": "Since last month, I've been cycling every Saturday morning in the lakeside park.",
+     "french": "Je m’entraîne à Jeff’s Gym près du parc Westlake le vendredi après-midi.",
+     "english": "I train at Jeff’s Gym near Westlake Park on Friday afternoons.",
      "source_key": "ee-tache1:juillet:combinaison-6",
      "source_field": "body"
     }
@@ -5554,8 +5320,8 @@
    "english": "I'm a beginner at [activity]: whatever your level, all that counts is [quality sought].",
    "usage": "Dans une annonce sportive, rassurez sur le niveau pour élargir les réponses.",
    "grammar": "« Peu importe » est invariable ; l'inversion « seule compte la bonne humeur » met en relief.",
-   "example": "Je débute en montagne : peu importe votre niveau, seule compte la bonne humeur.",
-   "example_english": "I'm a beginner in the mountains: whatever your level, all that counts is a good mood.",
+   "example": "Je débute en randonnée. Peu importe votre niveau, l’essentiel est d’avoir envie de progresser ensemble.",
+   "example_english": "I’m new to hiking. Your level doesn’t matter; what counts is wanting to improve together.",
    "source_key": "ee-tache1:janvier:combinaison-7",
    "transfer_prompt": "Cherchez un partenaire de sport sans exiger un niveau particulier.",
    "essential": false,
@@ -5564,8 +5330,8 @@
    ],
    "examples": [
     {
-     "french": "Je débute en montagne : peu importe votre niveau, seule compte la bonne humeur.",
-     "english": "I'm a beginner in the mountains: whatever your level, all that counts is a good mood.",
+     "french": "Je débute en randonnée. Peu importe votre niveau, l’essentiel est d’avoir envie de progresser ensemble.",
+     "english": "I’m new to hiking. Your level doesn’t matter; what counts is wanting to improve together.",
      "source_key": "ee-tache1:janvier:combinaison-7",
      "source_field": "body"
     }
@@ -5579,8 +5345,8 @@
    "english": "As for prices, [option 1] costs [price]; [trial or discount] before committing.",
    "usage": "Une salle de sport se juge sur ses formules : séance, mois, essai gratuit.",
    "grammar": "« S'engager » signifie signer un abonnement ; « un essai est offert » emploie le passif.",
-   "example": "Côté tarifs, une séance coûte 8 dollars et l’abonnement mensuel 45 dollars ; un essai est offert avant de t’engager.",
-   "example_english": "As for prices, a session costs 8 dollars and the monthly membership 45 dollars; a trial is free before you commit.",
+   "example": "Pour les tarifs, compte 8 dollars par séance ou 45 dollars par mois. Tu peux profiter d’une séance d’essai avant de t’engager.",
+   "example_english": "Expect to pay $8 per session or $45 a month. You can try a session before you commit.",
    "source_key": "ee-tache1:mars:combinaison-3",
    "transfer_prompt": "Donnez les tarifs d'une salle de sport à un ami qui hésite.",
    "essential": false,
@@ -5589,8 +5355,8 @@
    ],
    "examples": [
     {
-     "french": "Côté tarifs, une séance coûte 8 dollars et l’abonnement mensuel 45 dollars ; un essai est offert avant de t’engager.",
-     "english": "As for prices, a session costs 8 dollars and the monthly membership 45 dollars; a trial is free before you commit.",
+     "french": "Pour les tarifs, compte 8 dollars par séance ou 45 dollars par mois. Tu peux profiter d’une séance d’essai avant de t’engager.",
+     "english": "Expect to pay $8 per session or $45 a month. You can try a session before you commit.",
      "source_key": "ee-tache1:mars:combinaison-3",
      "source_field": "body"
     }
@@ -5604,9 +5370,9 @@
    "english": "If you don't have [equipment], rental costs [price] on site.",
    "usage": "Levez l'obstacle matériel : c'est souvent la seule raison de refuser une sortie sportive.",
    "grammar": "« Si » + présent, résultat au présent. « Sur place » signifie à l'endroit même.",
-   "example": "Si tu n’as pas de vélo, la location coûte 12 dollars sur place.",
-   "example_english": "If you don't have a bike, rental costs 12 dollars on site.",
-   "source_key": "ee-tache1:juillet:combinaison-6",
+   "example": "Si vous n’avez pas de vélo, vous pourrez en louer un sur place.",
+   "example_english": "If you don’t have a bike, you can rent one there.",
+   "source_key": "ee-tache1:aout:combinaison-19",
    "transfer_prompt": "Proposez une sortie à vélo à un ami qui n'a pas de vélo.",
    "essential": false,
    "themes": [
@@ -5614,15 +5380,9 @@
    ],
    "examples": [
     {
-     "french": "Si tu n’as pas de vélo, la location coûte 12 dollars sur place.",
-     "english": "If you don't have a bike, rental costs 12 dollars on site.",
-     "source_key": "ee-tache1:juillet:combinaison-6",
-     "source_field": "body"
-    },
-    {
-     "french": "Le matériel peut être loué sur place",
-     "english": "Equipment can be rented on site",
-     "source_key": "ee-tache1:novembre:combinaison-4",
+     "french": "Si vous n’avez pas de vélo, vous pourrez en louer un sur place.",
+     "english": "If you don’t have a bike, you can rent one there.",
+     "source_key": "ee-tache1:aout:combinaison-19",
      "source_field": "body"
     }
    ]
@@ -5635,9 +5395,9 @@
    "english": "The trail runs through [type of scenery]: [effect felt].",
    "usage": "Le cadre d'entraînement compte autant que l'effort : décrivez-le en une phrase.",
    "grammar": "« Traverser » se construit sans préposition ; « en » + participe présent exprime la simultanéité.",
-   "example": "La piste traverse un cadre verdoyant",
-   "example_english": "The trail runs through green surroundings",
-   "source_key": "ee-tache1:juillet:combinaison-6",
+   "example": "Ma piste préférée traverse une forêt et longe un lac.",
+   "example_english": "My favourite trail crosses a forest and follows the shore of a lake.",
+   "source_key": "ee-tache1:mars:combinaison-5",
    "transfer_prompt": "Décrivez le parcours où vous courez ou pédalez chaque semaine.",
    "essential": false,
    "themes": [
@@ -5645,20 +5405,8 @@
    ],
    "examples": [
     {
-     "french": "La piste traverse un cadre verdoyant",
-     "english": "The trail runs through green surroundings",
-     "source_key": "ee-tache1:juillet:combinaison-6",
-     "source_field": "body"
-    },
-    {
-     "french": "En traversant la forêt, je profite de paysages magnifiques",
-     "english": "As I ride through the forest, I enjoy magnificent scenery",
-     "source_key": "ee-tache1:mars:combinaison-5",
-     "source_field": "body"
-    },
-    {
-     "french": "les cyclistes du coin forment une communauté motivante",
-     "english": "the local cyclists form a motivating community",
+     "french": "Ma piste préférée traverse une forêt et longe un lac.",
+     "english": "My favourite trail crosses a forest and follows the shore of a lake.",
      "source_key": "ee-tache1:mars:combinaison-5",
      "source_field": "body"
     }
@@ -5672,9 +5420,9 @@
    "english": "On Saturday morning, we'll do [activity], then we'll [second activity].",
    "usage": "Un week-end sportif s'organise demi-journée par demi-journée.",
    "grammar": "Futur simple pour le programme ; « puis » enchaîne sans répéter le sujet.",
-   "example": "Samedi matin, nous ferons une randonnée de deux heures dans les montagnes, puis nous partagerons un pique-nique.",
-   "example_english": "On Saturday morning, we'll go on a two-hour hike in the mountains, then we'll share a picnic.",
-   "source_key": "ee-tache1:novembre:combinaison-4",
+   "example": "J’ai prévu une sortie à vélo au bord du lac Washington le samedi, suivie d’une randonnée dans le parc national du mont Rainier le dimanche.",
+   "example_english": "I’ve planned a bike ride along Lake Washington on Saturday, followed by a hike in Mount Rainier National Park on Sunday.",
+   "source_key": "ee-tache1:aout:combinaison-19",
    "transfer_prompt": "Organisez un week-end sportif pour un groupe d'amis.",
    "essential": false,
    "themes": [
@@ -5682,21 +5430,15 @@
    ],
    "examples": [
     {
-     "french": "Samedi matin, nous ferons une randonnée de deux heures dans les montagnes, puis nous partagerons un pique-nique.",
-     "english": "On Saturday morning, we'll go on a two-hour hike in the mountains, then we'll share a picnic.",
+     "french": "J’ai prévu une sortie à vélo au bord du lac Washington le samedi, suivie d’une randonnée dans le parc national du mont Rainier le dimanche.",
+     "english": "I’ve planned a bike ride along Lake Washington on Saturday, followed by a hike in Mount Rainier National Park on Sunday.",
+     "source_key": "ee-tache1:aout:combinaison-19",
+     "source_field": "body"
+    },
+    {
+     "french": "Le dimanche, nous pourrons faire une balade à vélo dans les environs avant de rentrer.",
+     "english": "On Sunday, we can take a bike ride in the area before heading home.",
      "source_key": "ee-tache1:novembre:combinaison-4",
-     "source_field": "body"
-    },
-    {
-     "french": "Tout d’abord, nous ferons une randonnée dans un cadre verdoyant, puis nous déjeunerons au bord de l’eau.",
-     "english": "First of all, we'll go on a hike in green surroundings, then we'll have lunch by the water.",
-     "source_key": "ee-tache1:aout:combinaison-19",
-     "source_field": "body"
-    },
-    {
-     "french": "Dimanche matin, les plus courageux pourront courir autour du lac.",
-     "english": "On Sunday morning, the bravest can run around the lake.",
-     "source_key": "ee-tache1:aout:combinaison-19",
      "source_field": "body"
     }
    ]
@@ -5723,12 +5465,6 @@
      "english": "Don't hesitate to invite your colleagues if they're interested.",
      "source_key": "ee-tache1:avril:combinaison-12",
      "source_field": "body"
-    },
-    {
-     "french": "en petit groupe très chaleureux",
-     "english": "in a small and very friendly group",
-     "source_key": "ee-tache1:juillet:combinaison-6",
-     "source_field": "body"
     }
    ]
   },
@@ -5740,8 +5476,8 @@
    "english": "[Competition] took place at [venue], in front of [audience].",
    "usage": "Le récit sportif situe d'abord l'événement, puis raconte l'action et propose de fêter.",
    "grammar": "« Se dérouler » au passé composé s'accorde avec le sujet : la finale s'est déroulée.",
-   "example": "La finale s’est déroulée au gymnase de Seattle, devant près de deux cents personnes.",
-   "example_english": "The final took place at the Seattle gym, in front of nearly two hundred people.",
+   "example": "J’ai une excellente nouvelle à vous annoncer : j’ai remporté ma première course avec mon club ce week-end !",
+   "example_english": "I’ve got great news: I won my first race with my club this weekend!",
    "source_key": "ee-tache1:decembre:combinaison-16",
    "transfer_prompt": "Annoncez à vos amis la victoire de votre équipe et proposez de fêter ça.",
    "essential": false,
@@ -5750,14 +5486,14 @@
    ],
    "examples": [
     {
-     "french": "La finale s’est déroulée au gymnase de Seattle, devant près de deux cents personnes.",
-     "english": "The final took place at the Seattle gym, in front of nearly two hundred people.",
+     "french": "J’ai une excellente nouvelle à vous annoncer : j’ai remporté ma première course avec mon club ce week-end !",
+     "english": "I’ve got great news: I won my first race with my club this weekend!",
      "source_key": "ee-tache1:decembre:combinaison-16",
      "source_field": "body"
     },
     {
-     "french": "Dites-moi si vous êtes libres vendredi : j’aimerais fêter cette victoire avec vous !",
-     "english": "Let me know if you're free on Friday: I'd like to celebrate this win with you!",
+     "french": "La course s’est déroulée samedi matin et réunissait une cinquantaine de participants.",
+     "english": "The race took place on Saturday morning and drew around fifty participants.",
      "source_key": "ee-tache1:decembre:combinaison-16",
      "source_field": "body"
     }
@@ -5771,8 +5507,8 @@
    "english": "I've found [accommodation] near [natural site], easily reachable by [transport].",
    "usage": "Pour un week-end collectif, l'hébergement et son accès rassurent tout le groupe.",
    "grammar": "« Accessible en train » : « en » devant un moyen de transport dans lequel on monte.",
-   "example": "J’ai trouvé un petit chalet près du lac, facilement accessible en train depuis Lyon.",
-   "example_english": "I've found a small chalet near the lake, easily reachable by train from Lyon.",
+   "example": "J’ai trouvé un chalet près du parc, assez grand pour nous tous.",
+   "example_english": "I found a cabin near the park that’s big enough for all of us.",
    "source_key": "ee-tache1:novembre:combinaison-4",
    "transfer_prompt": "Proposez un hébergement de groupe pour un week-end à la montagne.",
    "essential": false,
@@ -5781,8 +5517,8 @@
    ],
    "examples": [
     {
-     "french": "J’ai trouvé un petit chalet près du lac, facilement accessible en train depuis Lyon.",
-     "english": "I've found a small chalet near the lake, easily reachable by train from Lyon.",
+     "french": "J’ai trouvé un chalet près du parc, assez grand pour nous tous.",
+     "english": "I found a cabin near the park that’s big enough for all of us.",
      "source_key": "ee-tache1:novembre:combinaison-4",
      "source_field": "body"
     }
@@ -5796,8 +5532,8 @@
    "english": "I happen to have [item] for sale.",
    "usage": "Répondez à l'annonce en annonçant immédiatement ce que vous proposez.",
    "grammar": "« Justement » souligne la coïncidence ; « à vendre » se place après le nom.",
-   "example": "j’ai justement un vélo à vendre",
-   "example_english": "I happen to have a bike for sale",
+   "example": "J’ai justement un vélo de montagne bleu à vendre.",
+   "example_english": "I happen to have a blue mountain bike for sale.",
    "source_key": "ee-tache1:mars:combinaison-10",
    "transfer_prompt": "Répondez à quelqu'un qui cherche un meuble d'occasion.",
    "essential": false,
@@ -5806,8 +5542,8 @@
    ],
    "examples": [
     {
-     "french": "j’ai justement un vélo à vendre",
-     "english": "I happen to have a bike for sale",
+     "french": "J’ai justement un vélo de montagne bleu à vendre.",
+     "english": "I happen to have a blue mountain bike for sale.",
      "source_key": "ee-tache1:mars:combinaison-10",
      "source_field": "body"
     }
@@ -5821,8 +5557,8 @@
    "english": "I only used it [period of use], so it works [assessment].",
    "usage": "Un usage limité et un entretien régulier rassurent l'acheteur mieux qu'un adjectif.",
    "grammar": "Passé composé avec accord du participe après le complément d'objet direct placé avant : je l'ai utilisé.",
-   "example": "Je l’ai utilisé uniquement pendant un été, donc il fonctionne parfaitement.",
-   "example_english": "I only used it for one summer, so it works perfectly.",
+   "example": "Je l’ai acheté il y a trois mois et je l’ai peu utilisé, donc il est en très bon état.",
+   "example_english": "I bought it three months ago and have hardly used it, so it’s in very good condition.",
    "source_key": "ee-tache1:mars:combinaison-10",
    "transfer_prompt": "Rassurez un acheteur sur l'état d'un appareil que vous vendez.",
    "essential": false,
@@ -5831,14 +5567,8 @@
    ],
    "examples": [
     {
-     "french": "Je l’ai utilisé uniquement pendant un été, donc il fonctionne parfaitement.",
-     "english": "I only used it for one summer, so it works perfectly.",
-     "source_key": "ee-tache1:mars:combinaison-10",
-     "source_field": "body"
-    },
-    {
-     "french": "D’ailleurs, je l’entretiens régulièrement.",
-     "english": "Besides, I maintain it regularly.",
+     "french": "Je l’ai acheté il y a trois mois et je l’ai peu utilisé, donc il est en très bon état.",
+     "english": "I bought it three months ago and have hardly used it, so it’s in very good condition.",
      "source_key": "ee-tache1:mars:combinaison-10",
      "source_field": "body"
     }
@@ -5852,8 +5582,8 @@
    "english": "I'm asking [amount], but I'm open to negotiation.",
    "usage": "Annoncez un prix ferme tout en laissant une marge de discussion.",
    "grammar": "« Proposer un prix de » + montant ; « ouvert à » + nom.",
-   "example": "Je propose un prix de 500 $, mais je suis ouvert à la négociation.",
-   "example_english": "I'm asking $500, but I'm open to negotiation.",
+   "example": "Je le propose à 250 $, mais je suis ouvert à la négociation si vous venez le chercher près du parc Westlake.",
+   "example_english": "I’m asking $250 for it, but I’m open to negotiation if you pick it up near Westlake Park.",
    "source_key": "ee-tache1:mars:combinaison-10",
    "transfer_prompt": "Fixez le prix d'un objet que vous vendez à un inconnu.",
    "essential": false,
@@ -5862,8 +5592,8 @@
    ],
    "examples": [
     {
-     "french": "Je propose un prix de 500 $, mais je suis ouvert à la négociation.",
-     "english": "I'm asking $500, but I'm open to negotiation.",
+     "french": "Je le propose à 250 $, mais je suis ouvert à la négociation si vous venez le chercher près du parc Westlake.",
+     "english": "I’m asking $250 for it, but I’m open to negotiation if you pick it up near Westlake Park.",
      "source_key": "ee-tache1:mars:combinaison-10",
      "source_field": "body"
     }
@@ -5877,8 +5607,8 @@
    "english": "If you're interested, we could meet [time] at [place] so that you can [try it].",
    "usage": "Terminez une annonce de vente par une rencontre concrète et un créneau précis.",
    "grammar": "« Afin que » + subjonctif : afin que vous puissiez l'essayer.",
-   "example": "Si vous êtes intéressé, nous pourrions nous rencontrer samedi entre 11h et 13h sur les pistes cyclables du centre-ville afin que vous puissiez l’essayer.",
-   "example_english": "If you're interested, we could meet on Saturday between 11 a.m. and 1 p.m. on the downtown bike paths so that you can try it out.",
+   "example": "Si vous êtes intéressé, vous pouvez venir l’essayer samedi ou dimanche, entre 10 h et 12 h.",
+   "example_english": "If you’re interested, you can come and try it out on Saturday or Sunday between 10 a.m. and noon.",
    "source_key": "ee-tache1:mars:combinaison-10",
    "transfer_prompt": "Proposez un rendez-vous d'essai à un acheteur potentiel.",
    "essential": false,
@@ -5887,8 +5617,8 @@
    ],
    "examples": [
     {
-     "french": "Si vous êtes intéressé, nous pourrions nous rencontrer samedi entre 11h et 13h sur les pistes cyclables du centre-ville afin que vous puissiez l’essayer.",
-     "english": "If you're interested, we could meet on Saturday between 11 a.m. and 1 p.m. on the downtown bike paths so that you can try it out.",
+     "french": "Si vous êtes intéressé, vous pouvez venir l’essayer samedi ou dimanche, entre 10 h et 12 h.",
+     "english": "If you’re interested, you can come and try it out on Saturday or Sunday between 10 a.m. and noon.",
      "source_key": "ee-tache1:mars:combinaison-10",
      "source_field": "body"
     }
@@ -5934,8 +5664,8 @@
    "english": "I'd like this person to be [quality 1], [quality 2] and [quality 3].",
    "usage": "Une annonce de recherche se termine par le profil attendu, formulé avec tact.",
    "grammar": "« J'aimerais que » + subjonctif : que cette personne soit. « Un petit plus si » reste familier.",
-   "example": "J’aimerais que cette personne soit sérieuse, dynamique et agréable ; un petit plus si vous parlez français !",
-   "example_english": "I'd like this person to be serious, energetic and pleasant; a bonus if you speak French!",
+   "example": "Je recherche une personne sérieuse, dynamique et sympathique. Ce serait un plus si vous parliez français !",
+   "example_english": "I’m looking for a reliable, energetic and friendly person. It would be a bonus if you spoke French!",
    "source_key": "ee-tache1:janvier:combinaison-7",
    "transfer_prompt": "Décrivez le partenaire que vous cherchez dans une annonce.",
    "essential": false,
@@ -5945,8 +5675,8 @@
    ],
    "examples": [
     {
-     "french": "J’aimerais que cette personne soit sérieuse, dynamique et agréable ; un petit plus si vous parlez français !",
-     "english": "I'd like this person to be serious, energetic and pleasant; a bonus if you speak French!",
+     "french": "Je recherche une personne sérieuse, dynamique et sympathique. Ce serait un plus si vous parliez français !",
+     "english": "I’m looking for a reliable, energetic and friendly person. It would be a bonus if you spoke French!",
      "source_key": "ee-tache1:janvier:combinaison-7",
      "source_field": "body"
     }

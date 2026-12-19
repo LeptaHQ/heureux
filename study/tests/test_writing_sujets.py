@@ -5,6 +5,7 @@ import re
 
 from django.test import Client, TestCase
 from django.urls import reverse
+from django.utils import timezone
 
 from study.catalogue.loader import (
     WritingCategoryData,
@@ -20,11 +21,11 @@ from study.models import (
     WritingSujet,
     WritingSujetAdoptedActivity,
     WritingSujetCompletion,
-    WritingResponseOverride,
     WrittenSubjectReset,
 )
 
 from study.views.account import ACCOUNT_EXPORT_VERSION
+from study.views.helpers import expression_task_summaries
 
 from . import factories
 
@@ -53,7 +54,7 @@ class WritingSujetImportTests(TestCase):
     def _import(self, *categories):
         Command()._import_writing_sujets(categories, self.task_by_slug)
 
-    def test_import_creates_grouped_sujets_with_best_first_versions(self):
+    def test_import_keeps_only_the_primary_model_per_sujet(self):
         self._import(
             _category(
                 "invitations",
@@ -75,7 +76,7 @@ class WritingSujetImportTests(TestCase):
         self.assertEqual(first.category, "invitations")
         self.assertEqual(first.category_label, "Invitations")
         self.assertEqual(first.order, 1)
-        self.assertEqual(first.versions, [{"body": "Meilleure."}, {"body": "Autre."}])
+        self.assertEqual(first.versions, [{"body": "Meilleure."}])
         self.assertTrue(first.has_model_response)
         self.assertEqual(second.category, "sorties")
         self.assertEqual(second.order, 2)
@@ -210,12 +211,6 @@ class WritingSujetViewTests(TestCase):
             args=["ee", "tache-1", sujet.pk],
         )
 
-    def _version_delete_url(self, sujet, card):
-        return reverse(
-            "study:writing_response_delete",
-            args=["ee", sujet.task.slug, sujet.pk, card["key"]],
-        )
-
     def test_subject_picker_stays_in_the_active_task_and_category(self):
         second = factories.make_writing_sujet(
             self.task, slug="seconde-invitation", order=4,
@@ -265,7 +260,7 @@ class WritingSujetViewTests(TestCase):
         self.assertContains(empty, "Aucun sujet ne correspond à ces filtres.")
         self.assertNotContains(empty, "data-subject-collection-row")
 
-    def test_main_response_has_edit_but_no_delete_and_rejects_direct_deletion(self):
+    def test_model_can_be_personalized_but_not_deleted(self):
         page = self.client.get(self._detail_url(self.multi))
         main = re.search(
             r'<section[^>]+aria-labelledby="t1-model-label">(.*?)</section>',
@@ -273,68 +268,13 @@ class WritingSujetViewTests(TestCase):
         ).group(1)
         self.assertIn("data-writing-response-edit", main)
         self.assertNotIn("data-writing-response-delete", main)
-        self.assertContains(page, "data-writing-response-delete", count=2)
-        url = self._version_delete_url(self.multi, page.context["primary_version_card"])
-        self.assertEqual(self.client.get(url).status_code, 405)
-        rejected = self.client.post(url)
-        self.assertEqual(rejected.status_code, 400)
-        self.assertContains(rejected, "principale", status_code=400)
-        self.assertFalse(WritingResponseOverride.objects.exists())
+        self.assertNotContains(page, "data-writing-response-delete")
+        self.client.post(self._edit_url(self.multi), {"action": "reset"})
+        self.multi.refresh_from_db()
+        self.assertEqual(self.multi.model_versions, [{"body": "Version A la meilleure."}])
         edit = self.client.get(self._edit_url(self.multi))
         self.assertEqual(edit.context["body_value"], self.multi.model_versions[0]["body"])
         self.assertNotContains(edit, "Supprimer ma version")
-
-    def test_delete_alternative_keeps_main_and_original_copy_and_annotation_numbers(self):
-        original = list(self.multi.versions)
-        page = self.client.get(self._detail_url(self.multi))
-        cards = page.context["model_version_cards"]
-        annotation = Annotation.objects.create(
-            user=self.owner, task=self.task, kind=AnnotationKind.HIGHLIGHT,
-            source_path=self._detail_url(self.multi),
-            source_key=f"writing-sujet:{self.multi.pk}:model-3",
-            quote="Version C.", start_offset=0, end_offset=10,
-        )
-        response = self.client.post(self._version_delete_url(self.multi, cards[1]) + "?deduplicate=0")
-        self.assertRedirects(response, self._detail_url(self.multi) + "?deleted=1&deduplicate=0")
-        page = self.client.get(self._detail_url(self.multi))
-        self.assertEqual([card["number"] for card in page.context["model_version_cards"]], [1, 3])
-        self.assertEqual(page.context["primary_version"], original[0])
-        self.assertEqual(page.context["response_copy_texts"], {
-            "model-1": original[0]["body"], "model-3": original[2]["body"],
-        })
-        self.assertContains(page, f'data-annotation-source-key="writing-sujet:{self.multi.pk}:model-3"')
-        self.assertNotContains(page, "Version B.")
-        self.multi.refresh_from_db()
-        annotation.refresh_from_db()
-        self.assertEqual(self.multi.versions, original)
-        self.assertEqual(annotation.quote, "Version C.")
-        self.assertFalse(PersonalWritingResponse.objects.filter(user=self.owner).exists())
-
-    def test_personal_main_is_kept_when_every_model_is_deleted(self):
-        personal = PersonalWritingResponse.objects.create(
-            user=self.owner, sujet=self.multi, body="Ma réponse principale, intacte.",
-        )
-        WritingSujetCompletion.objects.create(user=self.owner, sujet=self.multi)
-        page = self.client.get(self._detail_url(self.multi))
-        self.assertContains(page, "data-writing-response-delete", count=2)
-        for card in page.context["model_version_cards"]:
-            self.assertEqual(self.client.post(self._version_delete_url(self.multi, card)).status_code, 302)
-        page = self.client.get(self._detail_url(self.multi))
-        self.assertContains(page, personal.body)
-        self.assertNotContains(page, "data-writing-response-delete")
-        self.assertNotContains(page, "Voir la réponse modèle")
-        self.assertEqual(page.context["response_copy_texts"], {"personal": personal.body})
-        self.assertEqual(page.context["writing_progress"].status, "done")
-        personal.refresh_from_db()
-        self.assertEqual(personal.body, "Ma réponse principale, intacte.")
-        directory = self.client.get(reverse("study:task_browse", args=["ee", "tache-1"]))
-        row = next(row for category in directory.context["categories"]
-                   for row in category["sujets"] if row["sujet"].pk == self.multi.pk)
-        self.assertEqual(row["version_count"], 1)
-        self.client.force_login(self.other)
-        other_page = self.client.get(self._detail_url(self.multi))
-        self.assertEqual(len(other_page.context["model_versions"]), 3)
-        self.assertNotContains(other_page, personal.body)
 
     def test_writing_responses_render_markdown_safely(self):
         PersonalWritingResponse.objects.create(
@@ -348,88 +288,51 @@ class WritingSujetViewTests(TestCase):
 
         page = self.client.get(self._detail_url(self.multi))
 
-        self.assertContains(page, 'class="t1-response__body markdown-prose"', count=3)
+        self.assertContains(page, 'class="t1-response__body markdown-prose"', count=2)
         self.assertContains(
             page,
             "<p>Salut <strong>Cédric</strong>,<br>viens au <em>château</em>.</p>",
             html=True,
         )
         self.assertContains(page, "<ul><li>samedi</li><li>dimanche</li></ul>", html=True)
-        self.assertNotContains(page, "<p>Version A la meilleure.</p>", html=True)
+        self.assertContains(page, "<p>Version A la meilleure.</p>", html=True)
         self.assertNotContains(page, "<script>alert(1)</script>")
         edit = self.client.get(self._edit_url(self.multi))
         self.assertContains(edit, 'aria-describedby="t1-body-hint"')
         self.assertContains(edit, "Markdown pris en charge")
 
-    def test_editing_one_alternative_does_not_replace_the_main_response(self):
-        original = list(self.multi.versions)
-        page = self.client.get(self._detail_url(self.multi))
-        card = page.context["model_version_cards"][1]
-        url = card["edit_url"] + "&deduplicate=0"
-        editor = self.client.get(url)
-        self.assertEqual(editor.context["body_value"], original[1]["body"])
-        self.assertTrue(editor.context["editing_model_version"])
-        invalid = self.client.post(url, {"body": "  "})
-        self.assertContains(invalid, "ne peut pas être vide")
-        self.assertFalse(WritingResponseOverride.objects.exists())
-        changed = "Autre réponse modifiée.\n\nUn deuxième paragraphe."
-        saved = self.client.post(url, {"body": changed})
-        self.assertRedirects(saved, self._detail_url(self.multi) + "?saved=1&deduplicate=0")
-        page = self.client.get(self._detail_url(self.multi))
-        self.assertEqual(page.context["primary_version"], original[0])
-        self.assertEqual(page.context["response_copy_texts"]["model-2"], changed)
-        self.assertEqual(page.context["model_version_cards"][1]["key"], card["key"])
-        self.assertEqual(page.context["writing_progress"].status, "active")
-        self.assertFalse(PersonalWritingResponse.objects.filter(user=self.owner).exists())
-        self.multi.refresh_from_db()
-        self.assertEqual(self.multi.versions, original)
-        self.client.force_login(self.other)
-        self.assertEqual(
-            self.client.get(url).context["body_value"], original[1]["body"],
-        )
-
-    def test_edit_delete_validate_version_scope_csrf_and_stale_links(self):
-        page = self.client.get(self._detail_url(self.multi))
-        card = page.context["model_version_cards"][1]
-        url = self._version_delete_url(self.multi, card)
+    def test_edit_and_reset_reject_stale_forms_and_require_csrf(self):
+        url = self._edit_url(self.multi)
         secured = Client(enforce_csrf_checks=True)
         secured.force_login(self.owner)
-        self.assertEqual(secured.post(url).status_code, 403)
-        self.assertEqual(self.client.get(self._edit_url(self.multi) + "?version=invalid").status_code, 404)
-        wrong_task = reverse(
-            "study:writing_response_delete", args=["ee", "tache-2", self.multi.pk, card["key"]],
-        )
-        self.assertEqual(self.client.post(wrong_task).status_code, 404)
-        self.assertEqual(self.client.post(url).status_code, 302)
-        self.assertEqual(self.client.get(card["edit_url"]).status_code, 404)
-        self.assertEqual(self.client.post(card["edit_url"], {"body": "Stale edit"}).status_code, 404)
-        self.assertTrue(WritingResponseOverride.objects.get(user=self.owner).is_deleted)
+        self.assertEqual(secured.post(url, {"action": "reset"}).status_code, 403)
+        self.assertEqual(self.client.get(url + "?version=invalid").status_code, 404)
+        self.assertEqual(self.client.post(url + "?version=old", {"body": "Stale edit"}).status_code, 404)
+        self.client.post(url, {"body": "Mon texte."})
+        self.client.post(url, {"action": "reset"})
+        stale = self.client.post(url, {"private_source": "personal", "body": "Ancien texte."})
+        self.assertEqual(stale.status_code, 409)
+        self.assertFalse(PersonalWritingResponse.objects.exists())
 
     def test_second_writing_task_has_the_same_response_controls(self):
         task = factories.make_task(self.part, "tache-2")
         sujet = factories.make_writing_sujet(task, versions=("Récit principal.", "Autre récit."))
         url = reverse("study:writing_sujet_detail", args=["ee", task.slug, sujet.pk])
         page = self.client.get(url)
-        self.assertContains(page, "data-writing-response-edit", count=2)
-        self.assertContains(page, "data-writing-response-delete", count=1)
-        card = page.context["model_version_cards"][1]
-        self.assertEqual(self.client.post(card["edit_url"], {"body": "Mon autre récit."}).status_code, 302)
-        self.assertContains(self.client.get(url), "Mon autre récit.")
-        self.assertEqual(self.client.post(self._version_delete_url(sujet, card)).status_code, 302)
+        self.assertContains(page, "data-writing-response-edit", count=1)
+        self.assertNotContains(page, "data-writing-response-delete")
+        edit = reverse("study:writing_sujet_edit", args=["ee", task.slug, sujet.pk])
+        self.assertEqual(self.client.post(edit, {"body": "Mon autre récit."}).status_code, 302)
+        both = self.client.get(url)
+        self.assertContains(both, "Mon autre récit.")
+        self.assertContains(both, "Récit principal.")
+        self.assertContains(both, "data-writing-response-edit", count=1)
+        self.assertContains(both, "data-writing-response-delete", count=1)
+        self.assertEqual(self.client.post(edit, {"action": "reset"}).status_code, 302)
         final = self.client.get(url)
         self.assertContains(final, "Récit principal.")
         self.assertNotContains(final, "Mon autre récit.")
         self.assertNotContains(final, "data-writing-response-delete")
-
-    def test_identical_models_have_distinct_controls(self):
-        self.multi.versions = [{"body": "Identique."}, {"body": "Identique."}]
-        self.multi.save(update_fields=["versions"])
-        cards = self.client.get(self._detail_url(self.multi)).context["model_version_cards"]
-        self.assertNotEqual(cards[0]["key"], cards[1]["key"])
-        self.assertEqual(self.client.post(self._version_delete_url(self.multi, cards[1])).status_code, 302)
-        page = self.client.get(self._detail_url(self.multi))
-        self.assertEqual(len(page.context["model_versions"]), 1)
-        self.assertEqual(page.context["primary_version_card"]["key"], cards[0]["key"])
 
     def test_task_detail_and_browse_list_categories(self):
         for name in ("task_detail", "task_browse"):
@@ -526,12 +429,7 @@ class WritingSujetViewTests(TestCase):
         self.assertEqual(progress_by_sujet[self.single.pk].status, "new")
         self.assertEqual(browse.context["subject_progress"].started, 1)
 
-        part_page = self.client.get(reverse("study:part_detail", args=["ee"]), {"stats": "1"})
-        task_card = next(
-            item
-            for item in part_page.context["tasks"]
-            if item["task"].pk == self.task.pk
-        )
+        task_card = expression_task_summaries(timezone.now(), self.owner, [self.task])[self.task.pk]
         self.assertEqual(task_card["stats"]["seen"], 1)
         self.assertEqual(task_card["stats"]["started_new"], 1)
 
@@ -551,14 +449,14 @@ class WritingSujetViewTests(TestCase):
             "new",
         )
 
-    def test_detail_shows_best_version_first_with_others_toggle(self):
+    def test_detail_never_displays_retired_alternatives(self):
         page = self.client.get(self._detail_url(self.multi))
 
         self.assertEqual(page.status_code, 200)
         self.assertContains(page, "Version A la meilleure.")
-        self.assertContains(page, "Voir les autres versions (2)")
-        self.assertContains(page, "Version B.")
-        self.assertContains(page, "Version C.")
+        self.assertNotContains(page, "Voir les autres versions")
+        self.assertNotContains(page, "Version B.")
+        self.assertNotContains(page, "Version C.")
 
     def test_detail_single_version_has_no_others_toggle(self):
         page = self.client.get(self._detail_url(self.single))
@@ -606,7 +504,7 @@ class WritingSujetViewTests(TestCase):
         self.assertContains(page, "Invitez Cédric au château.")
         self.assertContains(page, "Version A la meilleure.")
 
-    def test_save_edits_main_model_and_preserves_publication_selection(self):
+    def test_save_keeps_the_model_and_preserves_publication_selection(self):
         result = self.client.post(
             self._edit_url(self.multi) + "?deduplicate=0",
             {"action": "save", "body": "Coucou, voici ma version à moi."},
@@ -617,18 +515,28 @@ class WritingSujetViewTests(TestCase):
             self._detail_url(self.multi) + "?saved=1&deduplicate=0",
             fetch_redirect_response=False,
         )
-        override = WritingResponseOverride.objects.get(
+        personal = PersonalWritingResponse.objects.get(
             user=self.owner, sujet=self.multi
         )
-        self.assertEqual(override.body, "Coucou, voici ma version à moi.")
-        self.assertFalse(PersonalWritingResponse.objects.filter(user=self.owner).exists())
+        self.assertEqual(personal.body, "Coucou, voici ma version à moi.")
 
         detail = self.client.get(result.url)
-        self.assertContains(detail, 'id="t1-model-label">Réponse</div>')
+        self.assertContains(detail, 'id="t1-model-label">Réponse modèle</div>')
+        self.assertContains(detail, 'id="t1-personal-label">Ma réponse</div>')
+        self.assertContains(detail, "Version A la meilleure.")
         self.assertContains(detail, "Coucou, voici ma version à moi.")
         self.assertNotContains(detail, "Voir la réponse modèle")
         self.assertContains(detail, "En cours")
         self.assertNotContains(detail, "Sujet terminé")
+
+    def test_saving_the_model_does_not_make_a_personal_copy(self):
+        url = self._edit_url(self.multi)
+        for previous in (None, "Mon premier essai."):
+            if previous:
+                self.client.post(url, {"body": previous})
+            self.client.post(url, {"body": self.multi.model_versions[0]["body"] + "\r\n"})
+            self.assertFalse(PersonalWritingResponse.objects.exists())
+            self.assertNotContains(self.client.get(self._detail_url(self.multi)), "t1-personal-label")
 
     def test_completion_is_explicit_and_reversible(self):
         self.client.post(

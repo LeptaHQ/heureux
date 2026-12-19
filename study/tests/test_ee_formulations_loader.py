@@ -343,7 +343,7 @@ class EeFormulationsLoaderTests(SimpleTestCase):
                 self.load()
             entry[field] = original
 
-    def test_secondary_example_uses_effective_author_override(self):
+    def test_secondary_example_must_match_the_current_model(self):
         self.payload["entries"][0]["examples"].append(
             {
                 "french": "Il faut la financer.",

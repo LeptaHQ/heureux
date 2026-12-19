@@ -107,11 +107,12 @@ class OralHighlightPersonalizationTests(TestCase):
         )
         return annotation
 
-    def test_first_personal_save_without_text_changes_preserves_every_highlight(self):
+    def test_unchanged_save_keeps_the_model_and_every_highlight(self):
         marks = [self._highlight(number) for number in (1, 2, 3)]
         old_key = marks[0].source_key
         self._save(self.rows)
-        self.assertNotEqual(variant_annotation_key(self.prompt, self._content()), old_key)
+        self.assertFalse(PersonalResponse.objects.filter(user=self.user, response=self.response).exists())
+        self.assertEqual(variant_annotation_key(self.prompt, self._content()), old_key)
         for mark in marks:
             self._assert_current(mark)
         self.assertEqual(Annotation.objects.count(), 3)

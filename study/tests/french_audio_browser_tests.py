@@ -18,7 +18,10 @@ from playwright.sync_api import expect, sync_playwright
 
 from study.expression.eo.tache_3.audio import NarrationError, narration_spec, word_timings
 from study.audio.french import resolve_sources, speech_spec
-from study.models import Card, CardType, EO3Narration, FrenchNarration, FrenchNarrationBudget, PersonalResponse, PersonalTaskResponse, Prompt
+from study.models import (
+    Card, CardType, EO3Narration, FrenchNarration, FrenchNarrationBudget,
+    PersonalResponse, PersonalTaskResponse, PersonalWritingResponse, Prompt,
+)
 from study.navigation.routing import prompt_detail_url, review_url
 from study.expression.eo.tache_3.responses import reviewed_model
 
@@ -1590,14 +1593,14 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         task = factories.make_task(factories.make_part("ee"), "tache-2")
         factories.make_writing_sujet(task, order=1)
         sujet = factories.make_writing_sujet(
-            task, order=2, prompt="Analysez le sujet d'examen suivant : INFOS FAMILLES Lisez ceci.\nConsigne à suivre.", versions=(
-                "Bonjour, voici mon article.", "**Écoutez** mon autre réponse.",
-            ),
+            task, order=2, prompt="Analysez le sujet d'examen suivant : INFOS FAMILLES Lisez ceci.\nConsigne à suivre.",
+            versions=("**Écoutez** la réponse modèle.",),
         )
+        personal = PersonalWritingResponse.objects.create(user=self.user, sujet=sujet, body="Bonjour, voici mon article.")
         following = factories.make_writing_sujet(task, order=3)
-        self.cached_audio(saved_writing_take(sujet), 20)
-        self.cached_audio(saved_writing_take(sujet, index=1, timing=[
-            [["Analysez", 0, 100], ["le", 100, 200], ["Consigne", 300, 1000]],
+        self.cached_audio(saved_writing_take(sujet, personal=personal), 20)
+        self.cached_audio(saved_writing_take(sujet, timing=[
+            [["Lisez", 0, 100], ["ceci", 100, 200], ["Consigne", 300, 1000]],
             [["Écoutez", 1400, 5000]],
         ]), 20)
         self.cached_audio(saved_writing_take(following), 20)
@@ -1664,12 +1667,10 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
             return !audio.seeking && audio.currentTime > 0 && audio.currentTime < 2;
         }""")
 
-        alternate = self.page.locator("#ee2-response-model-2")
-        summary = self.page.locator(".t1-versions__summary")
-        summary.click()
-        body = self.page.locator(".t1-versions [data-timed-response-text]")
+        model = self.page.locator("#ee2-response-model-1")
+        body = self.page.locator(".section-card--model [data-timed-response-text]")
         prose = body.inner_html()
-        alternate.locator("[data-eo3-toggle]").click()
+        model.locator("[data-eo3-toggle]").click()
         expect(playback).to_have_attribute("aria-pressed", "false")
         self.page.wait_for_function("""() => {
             const ranges = CSS.highlights.get('eo3-reading');
@@ -1681,13 +1682,15 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
             const ranges = CSS.highlights.get('eo3-reading');
             const range = ranges && [...ranges][0];
             return range && range.toString() === 'Écoutez' &&
-                range.startContainer.parentElement.closest('.t1-versions [data-timed-response-text]');
+                range.startContainer.parentElement.closest('.section-card--model [data-timed-response-text]');
         }""")
         self.assertEqual(body.inner_html(), prose)
-        summary.click()
-        expect(alternate.locator("[data-eo3-toggle]")).to_have_attribute("aria-pressed", "false")
-        self.assertTrue(alternate.locator("audio").evaluate("audio => audio.paused"))
-        self.assertEqual(self.page.evaluate("CSS.highlights.get('eo3-reading').size"), 0)
+        playback.click()
+        expect(model.locator("[data-eo3-toggle]")).to_have_attribute("aria-pressed", "false")
+        self.assertTrue(model.locator("audio").evaluate("audio => audio.paused"))
+        self.assertTrue(self.page.evaluate("""() => [...CSS.highlights.get('eo3-reading')].every(
+            range => !range.startContainer.parentElement.closest('.section-card--model')
+        )"""))
 
         main.get_by_role("link", name="Sujet suivant et lecture").click()
         self.page.wait_for_url(self.live_server_url + reverse(
@@ -1836,8 +1839,9 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         provider.assert_called_once()
 
     @override_settings(FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=1_000_000, ON_VERCEL=False)
-    @patch("study.audio.french.synthesize", return_value=(AUDIO, TIMING))
-    def test_ee2_preparation_keeps_the_closed_alternate_quiet_and_the_main_player_intact(self, provider):
+    @patch("study.audio.french.synthesize")
+    def test_ee2_preparing_the_model_leaves_the_private_player_intact(self, provider):
+        provider.return_value = self.silent_audio, TIMING
         default_clip = f"{PUBLIC_CLIPS}DefaultVoice/preview.mp3"
         listed_clip = f"{PUBLIC_CLIPS}WritingVoice/french.mp3"
         self.voice_catalogue = {
@@ -1848,16 +1852,16 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
             ],
         }
         task = factories.make_task(factories.make_part("ee"), "tache-2")
-        sujet = factories.make_writing_sujet(task, versions=("Bonjour, voici mon récit.", "Voici un autre récit."))
-        self.cached_audio(saved_writing_take(sujet), 20)
+        sujet = factories.make_writing_sujet(task, versions=("Voici le récit modèle.",))
+        personal = PersonalWritingResponse.objects.create(user=self.user, sujet=sujet, body="Bonjour, voici mon récit.")
+        private_take = saved_writing_take(sujet, personal=personal)
+        self.cached_audio(private_take, 20)
         self.page.goto(self.live_server_url + reverse("study:writing_sujet_detail", args=["ee", task.slug, sujet.pk]))
         main = self.page.locator("#ee2-response-player")
         main.locator("[data-eo3-toggle]").click()
         self.page.wait_for_function("() => document.querySelector('#ee2-response-player audio').currentTime > 0")
-        alternate = self.page.locator("#ee2-response-model-2")
-        summary = self.page.locator(".t1-versions__summary")
-        summary.click()
-        alternate.locator("[data-eo3-toggle]").click()
+        model = self.page.locator("#ee2-response-model-1")
+        model.locator("[data-eo3-toggle]").click()
         pin_dialog = self.page.locator("[data-audio-pin-dialog]")
         expect(pin_dialog.locator("[data-audio-pin-description]")).to_be_hidden()
         expect(pin_dialog).not_to_contain_text("Écoutez les extraits sans dépenser de crédits")
@@ -1909,28 +1913,20 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.assertTrue(preview.evaluate("audio => audio.paused && !audio.hasAttribute('src')"))
         self.assertTrue(pin_dialog.evaluate("dialog => dialog.scrollWidth <= dialog.clientWidth"))
         self.page.set_viewport_size({"width": 390, "height": 844})
-        prepare_url = alternate.locator("[data-eo3-prepare]").get_attribute("data-eo3-prepare")
+        prepare_url = model.locator("[data-eo3-prepare]").get_attribute("data-eo3-prepare")
         self.assertNotIn(self.live_server_url + prepare_url, self.requests)
         provider.assert_not_called()
-        held = []
-        self.page.route(self.live_server_url + prepare_url, lambda route: held.append(route))
         with self.page.expect_request(self.live_server_url + prepare_url):
             self.enter_audio_pin()
-        summary.click()
-        self.assertEqual(len(held), 1)
-        held[0].continue_()
-        expect(alternate.locator("[data-timed-download]")).to_have_count(1)
-        self.assertTrue(alternate.locator("audio").evaluate("audio => audio.paused"))
+        expect(model.locator("[data-timed-download]")).to_have_count(1)
         generated = provider.call_args.args[0]
         self.assertEqual(generated.voice_id, "WritingVoice")
-        expect(alternate.locator("[data-timed-download]")).to_have_attribute("href", re.compile(generated.fingerprint))
-        self.assertEqual(generated.text, f"{sujet.prompt}\n\nVoici un autre récit.")
+        expect(model.locator("[data-timed-download]")).to_have_attribute("href", re.compile(generated.fingerprint))
+        self.assertEqual(generated.text, f"{sujet.prompt}\n\nVoici le récit modèle.")
         provider.assert_called_once_with(generated, timing=True)
-        self.cached_audio(generated, 20)
-        summary.click()
-        alternate.locator("[data-eo3-toggle]").click()
-        expect(alternate.locator("[data-eo3-toggle]")).to_have_attribute("aria-pressed", "true")
-        expect(self.page.locator("#ee2-response-player [data-eo3-toggle]")).to_have_attribute("aria-pressed", "false")
+        expect(model.locator("[data-eo3-toggle]")).to_have_attribute("aria-pressed", "true")
+        expect(main.locator("[data-timed-download]")).to_have_attribute("href", re.compile(private_take.fingerprint))
+        expect(main.locator("[data-eo3-toggle]")).to_have_attribute("aria-pressed", "false")
 
     @patch("study.audio.french.synthesize")
     def test_ee2_saved_series_plays_the_next_recording_without_preparing_missing_audio(self, provider):

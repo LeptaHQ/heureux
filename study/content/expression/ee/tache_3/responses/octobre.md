@@ -62,14 +62,14 @@ Pour ma part, je recommande les cours de langue en ligne si on a une bonne conne
 
 ### Les maisons de retraite : accompagner sans rompre les liens
 
-**Partie 1 — Synthèse (55 mots)**
+**Partie 1 — Synthèse (54 mots)**
 
-Les deux documents abordent la prise en charge des personnes âgées. Le premier décrit une société où les familles accueillent leurs proches devenus dépendants plutôt que de les confier à des inconnus. En revanche, le second affirme que les maisons de retraite réduisent l’isolement, assurent des soins adaptés et rassurent les familles, malgré leur coût.
+Les deux documents abordent la prise en charge des personnes âgées. Le premier préfère la vie avec les jeunes générations et trouve étrange de confier un proche à des personnes inconnues. En revanche, le second affirme que les maisons de retraite réduisent l’isolement, assurent des soins adaptés et rassurent les familles, malgré leur coût.
 
 **Partie 2 — Point de vue personnel (96 mots)**
 
 Pour ma part, si le prix reste abordable, une maison de retraite peut aider la famille sans la remplacer. Tout d’abord, un suivi régulier permet de repérer rapidement un problème de santé. Une infirmière qui connaît bien un résident remarque plus facilement un changement dans ses habitudes. De plus, une résidence proche de la famille facilite les visites. Par exemple, si la résidence est près de mon bureau, je peux déjeuner avec ma mère après sa partie de cartes. En conclusion, le plus important est de choisir selon les soins nécessaires, la distance et le budget.
 
-**Total : 160 mots (titre compris)**
+**Total : 159 mots (titre compris)**
 
 ---

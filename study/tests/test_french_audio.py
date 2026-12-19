@@ -28,7 +28,7 @@ from study.audio.french import (
     MAX_TEXT, SALT, SpeechError, enqueue, generate_prepared, resolve_sources,
     source_grant, speech_spec,
 )
-from study.models import ComprehensionAttempt, EO3Narration, FrenchNarration, FrenchNarrationBudget, WritingResponseOverride
+from study.models import ComprehensionAttempt, EO3Narration, FrenchNarration, FrenchNarrationBudget, PersonalWritingResponse
 from study.notes.anchors import AnnotationRootText
 
 from . import factories
@@ -356,17 +356,17 @@ class FrenchReaderTemplateTests(TestCase):
             AnnotationRootText(response.content.decode()).text,
         )
 
-    def test_private_override_of_shared_ee_model_does_not_receive_public_grant(self):
-        from study.expression.ee.responses import model_version_keys
-
-        WritingResponseOverride.objects.create(
-            user=self.user, sujet=self.sujet,
-            version_key=model_version_keys(self.sujet.model_versions)[0],
-            body="Mon contenu strictement privé.",
+    def test_personal_answer_and_shared_model_have_independent_readers(self):
+        PersonalWritingResponse.objects.create(
+            user=self.user, sujet=self.sujet, body="Mon contenu strictement privé.",
         )
-        source = Sources(self.page().content.decode()).sources[0]
-        self.assertEqual(source["data-speech-private"], "true")
-        self.assertEqual(source["data-speech-text"], "Mon contenu strictement privé.")
+        private, model = Sources(self.page().content.decode()).sources
+        self.assertEqual(private["data-speech-private"], "true")
+        self.assertEqual(private["data-speech-text"], "Mon contenu strictement privé.")
+        self.assertEqual(model["data-speech-private"], "false")
+        self.assertEqual(model["data-speech-text"], self.sujet.model_versions[0]["body"])
+        editor = self.client.get(reverse("study:writing_sujet_edit", args=["ee", "tache-1", self.sujet.pk]))
+        self.assertEqual(Sources(editor.content.decode()).sources[0]["data-speech-text"], model["data-speech-text"])
 
 
 @override_settings(**{**SETTINGS, "FRENCH_AUDIO_GENERATION_ENABLED": True, "FRENCH_AUDIO_CHARACTER_BUDGET": 10000})

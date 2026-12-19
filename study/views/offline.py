@@ -18,7 +18,7 @@ from study.expression.ee.formulations.catalogue import get_ee_formulations
 from study.expression.ee.formulations.languages import formulation_language_for
 from study.expression.ee.formulations.vocabulary import formulation_vocabulary_for
 from study.expression.ee.prompts import display_writing_prompt
-from study.expression.ee.responses import overrides_by_sujet, visible_writing_models
+from study.expression.ee.responses import writing_model_versions
 from study.expression.eo.history import preferred_personals
 from study.expression.eo.tache_2.dialogues import (
     hint_section_presentation, prompt_note_presentation, published_dialogue, question_presentation,
@@ -112,11 +112,11 @@ def authorize_device(request):
 
 def _interview(user, task):
     answer = PersonalTaskResponse.objects.filter(user=user, task=task).first()
-    if answer:
-        yield {
-            "title": "Ma présentation", "url": reverse("study:eo_tache_one_response"),
-            "presentation": answer.body,
-        }
+    yield {
+        "title": "Ma présentation" if answer else "Présentation modèle",
+        "url": reverse("study:eo_tache_one_response"),
+        "presentation": answer.body if answer else registry.eo_tache_one_model(),
+    }
     answers = dict(PersonalQuestionResponse.objects.filter(
         user=user, task=task,
     ).values_list("question_key", "body"))
@@ -151,7 +151,6 @@ def _writing(user, task, slug, audio):
     missing = {canonical.get(row.slug, row.slug) for row in sujets} - by_slug.keys()
     by_slug.update({row.slug: row for row in published.filter(slug__in=missing)})
     ids = [row.pk for row in by_slug.values()]
-    overrides = overrides_by_sujet(user, ids)
     personal = {row.sujet_id: row for row in PersonalWritingResponse.objects.filter(
         user=user, sujet_id__in=ids,
     )}
@@ -163,9 +162,9 @@ def _writing(user, task, slug, audio):
         if source is None:
             raise Http404
         own = personal.get(source.pk)
-        cards = visible_writing_models(source, overrides.get(source.pk, {}), has_personal=own is not None)
+        cards = writing_model_versions(source)
         answers = {
-            row["copy_key"]: {"body": row["content"]["body"], "personal": row["content"].get("origin") == "personal"}
+            row["copy_key"]: {"body": row["content"]["body"], "personal": False}
             for row in cards
         }
         if own:

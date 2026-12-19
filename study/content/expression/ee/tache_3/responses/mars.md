@@ -98,15 +98,15 @@ Pour ma part, je préfère l’école publique, car il faut que tous les enfants
 
 ### Les devoirs à la maison : utiles sans créer d’inégalités
 
-**Partie 1 — Synthèse (52 mots)**
+**Partie 1 — Synthèse (59 mots)**
 
-Les deux documents abordent les devoirs à la maison. Le premier estime qu’ils développent l’autonomie et renforcent le lien familial, mais propose de les limiter à quinze minutes par soir. En revanche, le second dénonce le stress, la fatigue et les inégalités qu’ils peuvent engendrer et considère que l’autonomie s’acquiert à l’école.
+Les deux documents abordent les devoirs à la maison. Le premier estime qu’ils développent l’autonomie et renforcent le lien familial, mais qu’ils devraient être limités à quinze minutes par soir. En revanche, le second souligne qu’ils peuvent provoquer du stress et de la fatigue et renforcer les inégalités entre les élèves. Il considère que l’autonomie s’acquiert plutôt à l’école.
 
 **Partie 2 — Point de vue personnel (91 mots)**
 
 Pour ma part, je trouve les devoirs utiles à condition que les enfants puissent les faire seuls en quinze minutes. Tout d’abord, une courte révision aide à retenir ce qu’on a appris en classe. Par exemple, en récitant une poésie sans regarder son cahier, l’enfant repère les passages qu’il doit revoir. De plus, des devoirs courts laissent du temps pour se reposer. Après l’école, les enfants peuvent encore jouer et profiter de leur famille. En conclusion, je garderais les révisions simples pour la maison et les exercices difficiles pour la classe.
 
-**Total : 152 mots (titre compris)**
+**Total : 159 mots (titre compris)**
 
 ---
 
@@ -116,15 +116,15 @@ Pour ma part, je trouve les devoirs utiles à condition que les enfants puissent
 
 ### Les technologies à l’école : des outils à encadrer
 
-**Partie 1 — Synthèse (49 mots)**
+**Partie 1 — Synthèse (58 mots)**
 
-Les deux documents abordent les technologies à l’école. Le premier affirme que les tablettes et ordinateurs stimulent l’engagement, la créativité et l’autonomie tout en donnant accès à de nombreuses ressources. En revanche, le second redoute la dépendance aux écrans et la diminution des interactions humaines nécessaires au développement équilibré.
+Les deux documents abordent l’usage des technologies à l’école. Le premier soutient leur utilisation en soulignant leur rôle dans la préparation des élèves à l’avenir ainsi que leurs effets sur l’engagement, la créativité et l’autonomie. En revanche, le second met en garde contre un usage intensif, qui pourrait favoriser une dépendance aux écrans et réduire les interactions humaines.
 
 **Partie 2 — Point de vue personnel (94 mots)**
 
 Pour ma part, je pense que le numérique est utile à l’école si le professeur guide les élèves. Tout d’abord, les exercices sur tablette permettent à chacun d’avancer à son rythme. Ainsi, un élève peut revoir une explication pendant que les autres passent à l’exercice suivant. De plus, le professeur peut apprendre aux élèves à vérifier les informations sur Internet. Par exemple, ils peuvent comparer deux articles en classe et expliquer pourquoi l’un leur semble plus fiable que l’autre. En conclusion, les écrans peuvent aider les élèves à progresser seuls et à réfléchir ensemble.
 
-**Total : 151 mots (titre compris)**
+**Total : 160 mots (titre compris)**
 
 ---
 

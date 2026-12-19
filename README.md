@@ -797,19 +797,19 @@ Operator generation commands also request it through a masked interactive termin
 `--dry-run` and already-cached recordings need no PIN. Do not put the PIN in command
 arguments or reuse an account login PIN.
 
-**EE2 uses the same player on each saved response version.** It reads the consigne
-first, then the response, and offers an MP3 download once the recording is saved.
+**EE2 keeps the model player alongside the learner’s own player.** Each reads the
+consigne first, then its response, and offers an MP3 download once recorded.
 An equivalent publication shares the canonical recording only if its consigne
 matches. Older response-only recordings are not used for full readings. The
-confirmation dialog requires approval before sending a personal response or edited copy to ElevenLabs.
+confirmation dialog requires approval before sending a personal response to ElevenLabs.
 
 The EO3 and EE2 progress rows also offer **cached-only continuous reading** (`≫`).
 It starts at the current sujet, stays within the current theme and follows the
 same publication order/deduplication as the sujet navigation. Missing, empty
 or unavailable recordings are skipped. Saved sujet recordings remain playable
 after voice changes and response edits. Earlier-text versions are labelled;
-private takes remain accessible only to their owner. A saved public EO3 model can
-also be played when an edited response has not been recorded yet.
+private takes remain accessible only to their owner. When a personal answer has
+no recording, continuous reading can play the recorded EE2 or EO3 model.
 One reusable audio element advances without reloading the page, with a now-playing
 source link, pause, next and stop controls. Playback speed is adjustable from
 0.5× to 2× (default 0.85×), retaining the chosen speed across tracks. The optional
@@ -845,8 +845,8 @@ Inspect provider usage and interrupted `working` rows before any manual
 recovery; never reset `sample_claimed` or `reserved_characters` merely to hide
 an error.
 
-**Private text stays on device by default.** Private answers/overrides, EO1
-presentations, notes and unrecognized selections use an explicitly local French
+**Private text stays on device by default.** Personal answers (including EO1
+presentations), notes and unrecognized selections use an explicitly local French
 device voice, never a remote OS voice by default. If no local French voice is
 available, the reader says so instead of uploading. It briefly waits for a
 not-yet-loaded device voice list and allows retry after a French local voice is
@@ -1193,9 +1193,11 @@ The original EO3 vocabulary sources remain archival evidence, but imports no lon
 load its themed banks or provision retired vocabulary cards. Other tasks keep their
 existing vocabulary features.
 
-EE1 keeps one authored repository-default response per canonical subject in
-`study/content/expression/ee/tache_1/responses/`. Imports update that reference corpus without
-deleting learner-authored responses, overrides, highlights or completion history.
+Each EE and EO task has shared models. EE1 and EE2 have one model per canonical
+subject in `study/content/expression/ee/tache_<n>/responses/`. EE3 uses the
+canonical monthly answer, and EO1 uses `study/content/expression/eo/tache_1/presentation.md`.
+Migration `0096` adopts the reviewed answers once and removes the old writing
+version controls. Later edits are private; imports never publish them.
 
 ## Subject pistes and oral equivalence
 
@@ -1447,16 +1449,12 @@ account's latest answer. The cache contains no learner state. The card follows
 progression without a separate header shortcut and stays outside response
 annotation roots; other writing themes/tasks remain unchanged.
 
-EE task 1 model pencils edit that response in place in the learner's account,
-using its existing model identity rather than creating a separate personal copy.
-Repeated saves keep one current response. An existing personal answer replaces
-its unedited main-model counterpart in the display and directory counts; neither
-its text nor separately edited alternatives are deleted. Unchanged highlights
-and quoted notes are carried across targeted edits, including former model
-highlights on an existing personal answer. Removed or ambiguous selections stay
-in Notes instead of being painted onto unrelated text. No response-history
-archive is created. Shared source models, other accounts, and EE2/EE3 editing
-behavior are unchanged.
+On EE1 and EE2, **Personnaliser la réponse** starts from the model. Saving a
+change creates or updates one private answer. The model remains available in
+the editor, on the subject page and offline. Each answer has its own copy and
+read controls and its own highlights. Deleting the personal answer or saving
+the unchanged model leaves only the model. Removed or ambiguous selections
+stay in Notes rather than being attached to unrelated text.
 
 EO task 2 and task 3 use editorial `semantic_groups.json` partitions, including
 singletons. A shared answer or question-body hash is **not** proof of equivalence.
@@ -1538,11 +1536,8 @@ so workers using the pre-upgrade ORM can finish inserts during replacement.
   practice-overview URLs have no routes and return 404, without redirects.
   Individual practice sessions, study content, and saved progress remain.
   Oral and written completion controls share one JavaScript controller.
-  EE1/EE2 response cards have per-account Edit controls and Delete controls on
-  alternatives only, with confirmation. The main response cannot be deleted
-  through these controls. Migration `0054` stores private model-version edits and
-  deletions without changing shared content; equivalent prompts share them.
-  Removing a version preserves the remaining copy and annotation identifiers.
+  Equivalent EE1/EE2 prompts share the same model, personal answer and progress.
+  Only the personal answer can be deleted, with confirmation.
 - Vocabulary listings start in table view and remember their card/table choice
   separately from subject and note listings. Study/review sessions retain their
   flashcard behavior. Selecting a guided lot opens its entries in table view;
@@ -1654,8 +1649,8 @@ Answer normalization preserves accents and internal punctuation, while allowing
 case, typographic apostrophes, whitespace and optional terminal `. ! ? …`.
 Items testing capitalization or terminal punctuation can explicitly set
 `case_sensitive` or `terminal_punctuation_sensitive` to `true`.
-Account export format 11 includes reading, session history, course productions,
-saved Gemini Live sessions, private writing-response overrides, and annotation
+Account export format 21 includes reading, session history, course productions,
+saved Gemini Live sessions, personal writing responses, and annotation
 completion/source metadata; unfinished and abandoned session answer keys remain
 hidden. Confirmed progress reset removes course history, productions and saved
 Gemini Live sessions, preserving notes and highlights.

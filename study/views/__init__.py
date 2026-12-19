@@ -63,7 +63,6 @@ from .library import (
     task_subject_detail,
     theme_detail,
     theme_vocabulary_progress,
-    writing_response_delete,
     writing_sujet_completion,
     writing_sujet_detail,
     writing_sujet_edit,

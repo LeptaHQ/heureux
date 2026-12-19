@@ -179,12 +179,31 @@ def save_personal(response, user, defaults, *, source_prompt=None, snapshot_prev
     current = PersonalResponse.objects.select_for_update().filter(
         response=response, user=user,
     ).first()
+    if source_prompt is not None and _matches_model(response, source_prompt, defaults):
+        if current is not None and current.is_active:
+            current.delete()
+        return None
     if current is not None and snapshot_previous:
         snapshot(current, "personal")
     return PersonalResponse.objects.update_or_create(
         response=response, user=user,
         defaults={**defaults, "source_prompt": source_prompt, "is_active": True},
     )[0]
+
+
+def _matches_model(response, prompt, defaults):
+    from study.expression.personalization import effective_response
+
+    model = effective_response(response, None, prompt=prompt, model_only=True)
+    for field in ("reformulation", "position", "position_claire", "nuance", "conclusion"):
+        if defaults[field].replace("\r\n", "\n") != getattr(model, field):
+            return False
+    # Annotation identities are not edits to the spoken text.
+    arguments = [
+        {key: value for key, value in argument.items() if key != "annotation_id"}
+        for argument in defaults["arguments"]
+    ]
+    return arguments == [asdict(argument) for argument in model.arguments]
 
 
 def _prompt_path_reference(path):

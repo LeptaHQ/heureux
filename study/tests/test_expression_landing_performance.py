@@ -19,7 +19,7 @@ from study.expression.overview import writing_occurrence_progress
 from study.models import (
     Annotation, AnnotationKind, Card, CardType,
     PersonalWritingResponse, Prompt, Response, Task,
-    WritingResponseOverride, WritingSujet, WritingSujetCompletion,
+    WritingSujet, WritingSujetAdoptedActivity, WritingSujetCompletion,
 )
 from study.expression.eo.history import annotation_owners
 from study.review.progress import progress_summary, subject_progress_by_response, writing_sujet_progress_by_id
@@ -127,8 +127,8 @@ class ExpressionLandingPerformanceTests(TestCase):
             )
             a, b, c, d = sorted(weights)[:4]
             PersonalWritingResponse.objects.create(user=self.user, sujet_id=a, body="")
-            WritingResponseOverride.objects.create(
-                user=self.user, sujet_id=b, version_key="model-1", body="Edit", is_deleted=True,
+            WritingSujetAdoptedActivity.objects.create(
+                user=self.user, sujet_id=b, started_at=timezone.now(), latest_at=timezone.now(),
             )
             WritingSujetCompletion.objects.create(user=self.user, sujet_id=c)
             mark = Annotation.objects.create(
@@ -196,29 +196,15 @@ class ExpressionLandingPerformanceTests(TestCase):
             else:
                 progress.assert_not_called()
 
-    def test_writing_directory_counts_do_not_fetch_private_override_bodies(self):
-        from study.expression.ee.responses import (
-            active_model_version_count, model_version_keys, overrides_by_sujet, replaced_model_key,
-        )
-        sujet = WritingSujet.objects.filter(is_active=True).first()
-        models = [{"body": "Public model"}]
-        key = model_version_keys(models)[0]
-        override = WritingResponseOverride.objects.create(
-            user=self.user, sujet=sujet, version_key=key, body="Very private " * 1000,
-        )
-        for body, deleted in (("Very private " * 1000, False), ("", False), ("", True)):
-            WritingResponseOverride.objects.filter(pk=override.pk).update(body=body, is_deleted=deleted)
-            full = overrides_by_sujet(self.user, [sujet.pk])[sujet.pk]
-            with CaptureQueriesContext(connection) as queries, self.assertNumQueries(1):
-                flags = overrides_by_sujet(self.user, [sujet.pk], metadata_only=True)[sujet.pk]
-            self.assertIsInstance(flags[key].body, bool)
-            self.assertNotIn('"study_writingresponseoverride"."body",', queries[0]["sql"])
-            self.assertEqual(active_model_version_count(models, full), active_model_version_count(models, flags))
-            self.assertEqual(
-                replaced_model_key(models, full, has_personal=True),
-                replaced_model_key(models, flags, has_personal=True),
-            )
-        self.assertEqual(overrides_by_sujet(self.other, [sujet.pk], metadata_only=True), {})
+    def test_writing_directory_counts_do_not_fetch_private_answer_bodies(self):
+        sujet = WritingSujet.objects.filter(task__slug="tache-1", is_active=True).first()
+        PersonalWritingResponse.objects.create(user=self.user, sujet=sujet, body="Very private " * 1000)
+        with CaptureQueriesContext(connection) as queries:
+            page = self.client.get(reverse("study:task_browse", args=["ee", "tache-1"]))
+        self.assertEqual(page.status_code, 200)
+        self.assertNotContains(page, "Very private")
+        for query in queries:
+            self.assertNotIn('"study_personalwritingresponse"."body"', query["sql"].partition(" FROM ")[0])
 
     def test_navigation_cannot_bypass_authentication_or_inactive_parts(self):
         self.client.logout()

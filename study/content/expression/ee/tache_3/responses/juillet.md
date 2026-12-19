@@ -152,15 +152,15 @@ Pour ma part, je suis favorable à la gratuité des transports, à condition que
 
 ### Les devoirs à la maison : utiles sans inégalités
 
-**Partie 1 — Synthèse (48 mots)**
+**Partie 1 — Synthèse (51 mots)**
 
-Les deux documents abordent les devoirs à la maison. Le premier estime qu’ils développent l’autonomie des élèves et permettent aux parents de suivre leur scolarité. En revanche, le second réclame leur suppression, car il conteste leur efficacité et dénonce les inégalités liées à l’aide reçue à la maison.
+Les deux documents abordent les devoirs à la maison. Le premier estime qu’ils permettent aux élèves de gagner en autonomie et favorisent l’implication des parents dans leur scolarité. En revanche, le second conteste leur efficacité et dénonce les inégalités entre les élèves selon le soutien dont ils bénéficient à la maison.
 
 **Partie 2 — Point de vue personnel (93 mots)**
 
 Pour ma part, je suis pour des devoirs courts que chaque enfant peut faire sans l’aide de ses parents. Tout d’abord, faire ses devoirs seul apprend à s’organiser. L’enfant choisit le moment de relire sa leçon et vérifie ce qu’il a retenu. De plus, commencer les exercices difficiles en classe réduit les inégalités. Par exemple, avant de donner un problème à faire à la maison, le professeur peut expliquer la première étape à tous. En conclusion, les devoirs doivent aider les enfants à devenir autonomes sans obliger les parents à remplacer le professeur.
 
-**Total : 149 mots (titre compris)**
+**Total : 152 mots (titre compris)**
 
 ---
 

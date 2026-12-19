@@ -8,15 +8,15 @@
 
 ### Les maisons de retraite : un accompagnement sous conditions
 
-**Partie 1 — Synthèse (49 mots)**
+**Partie 1 — Synthèse (57 mots)**
 
-Les deux documents abordent les maisons de retraite. Le premier met en avant les soins professionnels, les activités et la vie sociale qui évitent l’isolement des aînés. En revanche, le second craint l’éloignement de la famille, le manque de personnel et des conditions insuffisantes, et préfère l’aide à domicile.
+Les deux documents abordent les maisons de retraite. Le premier les considère comme une solution adaptée aux personnes âgées, grâce aux soins et à l’encadrement professionnels, et aux activités favorisant leur vie sociale et réduisant l’isolement. En revanche, le second souligne l’éloignement familial, le manque de personnel et des conditions parfois difficiles. Il préfère l’aide à domicile.
 
 **Partie 2 — Point de vue personnel (88 mots)**
 
 Pour ma part, je suis pour les maisons de retraite si les personnes âgées choisissent elles-mêmes d’y vivre. Tout d’abord, la présence de soignants jour et nuit rassure les résidents. Ils savent qu’en cas de problème, quelqu’un pourra les aider rapidement. De plus, on peut se faire des amis sans perdre le contact avec sa famille. Par exemple, une résidente peut jardiner avec ses voisins et inviter ses petits-enfants à récolter les tomates. En conclusion, je choisirais une résidence où l’on se sent en sécurité et bien entouré.
 
-**Total : 145 mots (titre compris)**
+**Total : 153 mots (titre compris)**
 
 ---
 

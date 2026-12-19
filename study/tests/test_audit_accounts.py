@@ -9,7 +9,7 @@ from django.urls import reverse
 from django.utils import timezone
 
 from study.accounts.services import _recovery_code_digest, generate_recovery_codes
-from study.models import AccountRecoveryCode, Annotation, AnnotationKind, WritingResponseOverride
+from study.models import AccountRecoveryCode, Annotation, AnnotationKind, PersonalWritingResponse
 from study.views.account import ACCOUNT_EXPORT_VERSION
 
 from . import factories
@@ -17,20 +17,13 @@ from . import factories
 
 @override_settings(PASSWORD_HASHERS=["django.contrib.auth.hashers.MD5PasswordHasher"])
 class AccountReliabilityTests(TestCase):
-    def test_export_preserves_owned_writing_overrides_and_annotation_state(self):
+    def test_export_preserves_owned_writing_answers_and_annotation_state(self):
         owner = factories.make_user("export-owner")
         other = factories.make_user("export-other")
         sujet = factories.make_writing_sujet(is_active=False)
-        overrides = [
-            WritingResponseOverride.objects.create(
-                user=owner, sujet=sujet, version_key="model-1", body="My revised model",
-            ),
-            WritingResponseOverride.objects.create(
-                user=owner, sujet=sujet, version_key="model-2", is_deleted=True,
-            ),
-        ]
-        WritingResponseOverride.objects.create(
-            user=other, sujet=sujet, version_key="model-1", body="Another learner's edit",
+        answer = PersonalWritingResponse.objects.create(user=owner, sujet=sujet, body="My revised model")
+        PersonalWritingResponse.objects.create(
+            user=other, sujet=sujet, body="Another learner's edit",
         )
         prompt = factories.make_response().prompts.get()
         note = Annotation.objects.create(
@@ -40,7 +33,7 @@ class AccountReliabilityTests(TestCase):
         Annotation.objects.create(
             user=other, kind=AnnotationKind.NOTE, body="Another learner's note",
         )
-        before_overrides = list(WritingResponseOverride.objects.order_by("pk").values())
+        before_answers = list(PersonalWritingResponse.objects.order_by("pk").values())
         before_annotations = list(Annotation.objects.order_by("pk").values())
         self.client.force_login(owner)
 
@@ -49,17 +42,16 @@ class AccountReliabilityTests(TestCase):
         self.assertEqual(response.status_code, 200)
         payload = response.json()
         self.assertEqual(payload["version"], ACCOUNT_EXPORT_VERSION)
-        self.assertEqual(payload["writing_response_overrides"], [
+        self.assertNotIn("writing_response_overrides", payload)
+        self.assertEqual(payload["personal_writing_responses"], [
             {
                 "part": sujet.task.part.slug,
                 "task": sujet.task.slug,
                 "sujet": sujet.slug,
-                "version_key": override.version_key,
-                "body": override.body,
-                "is_deleted": override.is_deleted,
-                "updated_at": override.updated_at.isoformat(timespec="milliseconds").replace("+00:00", "Z"),
+                "body": answer.body,
+                "created_at": answer.created_at.isoformat(timespec="milliseconds").replace("+00:00", "Z"),
+                "updated_at": answer.updated_at.isoformat(timespec="milliseconds").replace("+00:00", "Z"),
             }
-            for override in overrides
         ])
         self.assertEqual(len(payload["annotations"]), 1)
         exported_note = payload["annotations"][0]
@@ -68,7 +60,7 @@ class AccountReliabilityTests(TestCase):
         self.assertTrue(exported_note["study_later"])
         self.assertEqual(exported_note["id"], note.pk)
         self.assertEqual(
-            list(WritingResponseOverride.objects.order_by("pk").values()), before_overrides,
+            list(PersonalWritingResponse.objects.order_by("pk").values()), before_answers,
         )
         self.assertEqual(
             list(Annotation.objects.order_by("pk").values()), before_annotations,

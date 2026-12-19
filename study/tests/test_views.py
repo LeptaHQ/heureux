@@ -1314,6 +1314,21 @@ class EeTacheThreePageTests(TestCase):
                 self.assertNotIn("Document 1", expected)
                 self.assertNotIn("Copier la réponse", expected)
 
+    def test_saving_the_unchanged_ee3_answer_keeps_the_model_online_and_offline(self):
+        prompt = self._first_prompt()
+        url = reverse("study:edit_response", args=["ee", self.task.slug, prompt.pk])
+        saved = self.client.post(url, {
+            name: getattr(prompt.response, name).replace("\n", "\r\n")
+            for name in ("reformulation", "position", "position_claire")
+        })
+        detail_url = prompt_detail_url(prompt)
+        self.assertRedirects(saved, detail_url)
+        self.assertFalse(PersonalResponse.objects.filter(user=self.user).exists())
+        self.assertContains(self.client.get(detail_url), "Réponse modèle")
+        pack = self.client.get(reverse("study:offline_theme", args=["ee", self.task.slug, prompt.theme.slug])).json()
+        item = next(item for item in pack["items"] if item["url"] == detail_url)
+        self.assertIn("Réponse modèle", item["html"])
+
     def test_written_response_can_be_personalized_from_its_edit_button(self):
         prompt = self._first_prompt()
         detail_url = prompt_detail_url(prompt)
@@ -2179,7 +2194,8 @@ class EeTacheThreePageTests(TestCase):
         self.assertContains(response, "Janvier 2025")
         self.assertNotContains(response, "Combinaison")
         self.assertContains(response, "Documents sources")
-        self.assertContains(response, "Version de l’auteur")
+        self.assertFalse(response.context["response_content"].is_personal)
+        self.assertNotContains(response, "Version de l’auteur")
         self.assertNotContains(response, "Pratiquer ce thème")
         self.assertNotIn("theme_review_url", response.context)
         self.assertNotContains(response, 'aria-label="Pratiquer cette réponse"')

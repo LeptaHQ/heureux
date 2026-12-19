@@ -1,6 +1,5 @@
 """Narrow parser/cache contracts without modifying the bundled corpus."""
 
-import json
 import shutil
 from io import StringIO
 from pathlib import Path
@@ -14,111 +13,6 @@ from django.test import SimpleTestCase
 from study.catalogue import registry as catalogue
 from study.catalogue import loader as content
 from study.management.commands.sync_content import THEMES
-
-
-class AuthorResponseCacheTests(SimpleTestCase):
-    key = "ee-tache3:janvier:combinaison-1"
-
-    def payload(self, heading="Original heading"):
-        return json.dumps({
-            "version": 1,
-            "responses": [{
-                "content_key": self.key,
-                "heading": heading,
-                "synthese": " ".join(["synthèse"] * 40),
-                "point_de_vue": " ".join(["opinion"] * 80),
-                "origin": "author",
-            }],
-        })
-
-    def setUp(self):
-        catalogue.clear_catalogue_cache()
-        self.addCleanup(catalogue.clear_catalogue_cache)
-        for name, value in (
-            ("load_ee_subject_keys", (self.key,)),
-            ("ee_canonical_by_content_key", {}),
-        ):
-            mocked = patch.object(content, name, return_value=value)
-            mocked.start()
-            self.addCleanup(mocked.stop)
-
-    def test_custom_paths_are_reparsed_and_invalid_edits_are_rejected(self):
-        path = Path("custom-author-responses.json")
-        with patch.object(Path, "read_text", side_effect=[
-            self.payload(), self.payload("Changed heading"), "{}",
-        ]) as read:
-            self.assertEqual(
-                content.load_ee_tache_three_author_responses(path)[self.key]["heading"],
-                "Original heading",
-            )
-            self.assertEqual(
-                content.load_ee_tache_three_author_responses(path)[self.key]["heading"],
-                "Changed heading",
-            )
-            with self.assertRaises(ValueError):
-                content.load_ee_tache_three_author_responses(path)
-        self.assertEqual(read.call_count, 3)
-
-    def test_default_cache_is_deeply_read_only_and_clear_reloads_it(self):
-        with patch.object(Path, "read_text", side_effect=[
-            self.payload(), self.payload("Changed heading"),
-        ]) as read:
-            first = content.load_ee_tache_three_author_responses()
-            self.assertIs(content.load_ee_tache_three_author_responses(), first)
-            with self.assertRaises(TypeError):
-                first[self.key]["heading"] = "Not source content"
-            with self.assertRaises(TypeError):
-                first["invented-key"] = first[self.key]
-            catalogue.clear_catalogue_cache()
-            self.assertEqual(
-                content.load_ee_tache_three_author_responses()[self.key]["heading"],
-                "Changed heading",
-            )
-        self.assertEqual(read.call_count, 2)
-
-    def test_explicit_bundled_path_is_fresh_for_imports(self):
-        with patch.object(Path, "read_text", side_effect=[
-            self.payload(), self.payload("New import heading"),
-        ]):
-            cached = content.load_ee_tache_three_author_responses()
-            imported = content.load_ee_tache_three_author_responses(
-                content.EE_TACHE_THREE_AUTHOR_RESPONSES_PATH
-            )
-            self.assertEqual(cached[self.key]["heading"], "Original heading")
-            self.assertEqual(imported[self.key]["heading"], "New import heading")
-
-    def test_boolean_schema_version_is_not_an_integer_version(self):
-        payload = self.payload().replace('"version": 1', '"version": true')
-        with patch.object(Path, "read_text", return_value=payload):
-            with self.assertRaises(ValueError):
-                content.load_ee_tache_three_author_responses(Path("custom.json"))
-
-    def test_response_parser_bypasses_a_warmed_request_cache(self):
-        source = content.EeTacheThreeCombinaison(
-            content_key=self.key, combinaison="Combinaison 1", position=1,
-            sujet="Subject", heading="Source heading",
-            document1="First document", document2="Second document",
-            synthese="Source synthesis", point_de_vue="Source opinion",
-            title_missing=False, document2_missing=False,
-            documents_identical=False, document1_invalid=False,
-        )
-        month = content.EeTacheThreeMonth(
-            number=1, slug="janvier", name="Janvier",
-            combinaisons=(source,),
-        )
-        theme = content.EeSubjectThemeData("theme", "Theme", "book", 1)
-        with (
-            patch.object(content, "load_ee_subject_themes", return_value=(
-                (theme,), {self.key: theme.slug},
-            )),
-            patch.object(Path, "read_text", side_effect=[
-                self.payload(), self.payload("Fresh imported heading"),
-            ]),
-        ):
-            content.load_ee_tache_three_author_responses()
-            response = content.parse_ee_tache_three_responses((month,))[0]
-            self.assertEqual(response.reformulation, "Fresh imported heading")
-            self.assertEqual(response.content_key, self.key)
 
 
 class SemanticManifestContractTests(SimpleTestCase):

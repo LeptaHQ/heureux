@@ -206,15 +206,15 @@ Pour ma part, je trouve les jeux vidéo utiles si on limite le temps passé deva
 
 ### L’uniforme scolaire : l’égalité sans effacer la personnalité
 
-**Partie 1 — Synthèse (45 mots)**
+**Partie 1 — Synthèse (44 mots)**
 
-Les deux documents abordent le port de l’uniforme scolaire. Le premier estime qu’il limite l’expression personnelle des élèves à travers leurs vêtements. En revanche, le second considère qu’il renforce le sentiment d’appartenance, réduit les différences visibles entre classes sociales et allège les dépenses des familles.
+Les deux documents abordent le port de l’uniforme scolaire. Le premier estime qu’il limite l’expression personnelle des élèves par leurs vêtements. En revanche, le second considère qu’il renforce le sentiment d’appartenance, réduit les différences visibles entre classes sociales et allège les dépenses des familles.
 
 **Partie 2 — Point de vue personnel (96 mots)**
 
 Pour ma part, je suis favorable à un uniforme simple et abordable, à condition de laisser un peu de choix aux élèves. Tout d’abord, une tenue commune réduit la pression liée aux marques. Quand tous les élèves portent le même haut, les différences de budget se voient moins. De plus, chacun peut garder son style tout en portant les couleurs de son école. Par exemple, un collège peut imposer un polo bleu et laisser les élèves choisir leur pantalon et leurs accessoires. En conclusion, je préfère un uniforme qui rapproche les élèves sans effacer leur personnalité.
 
-**Total : 148 mots (titre compris)**
+**Total : 147 mots (titre compris)**
 
 ---
 

@@ -329,8 +329,8 @@
           "usage": "Nom féminin pluriel ; collocations utiles : « laisser les clés sous… », « rendre les clés », « le trousseau de clés ».",
           "examples": [
             {
-              "french": "Important : les clés sont sous la boîte rouge, dans la salle à manger.",
-              "english": "Important: the keys are under the red box, in the dining room.",
+              "french": "Je te donnerai les clés et les consignes vendredi.",
+              "english": "I’ll give you the keys and instructions on Friday.",
               "source_key": "ee-tache1:avril:combinaison-13",
               "source_field": "body"
             }
@@ -393,14 +393,14 @@
           ]
         },
         {
-          "slug": "composer-le-code",
-          "term": "compose le code",
-          "meaning": "enter the door code",
-          "usage": "Impératif de « composer » (un code, un numéro) ; on ne dit pas « taper le code » dans un registre soigné.",
+          "slug": "badge-acces",
+          "term": "le badge",
+          "meaning": "the access card",
+          "usage": "« Utiliser un badge » ou « passer son badge » permet de décrire l’entrée dans un immeuble.",
           "examples": [
             {
-              "french": "Pour entrer, compose le code 2480 à la porte principale, puis prends l’ascenseur.",
-              "english": "To get in, enter the code 2480 at the main door, then take the lift.",
+              "french": "Pour entrer, utilise le badge à la porte principale, puis prends l’ascenseur.",
+              "english": "To get in, use the access card at the main entrance, then take the lift.",
               "source_key": "ee-tache1:decembre:combinaison-15",
               "source_field": "body"
             }
@@ -959,14 +959,14 @@
           ]
         },
         {
-          "slug": "velos-electriques",
-          "term": "vélos électriques",
-          "meaning": "electric bikes",
-          "usage": "Nom masculin pluriel ; « profiter de leurs vélos électriques », « louer un vélo électrique ». L’adjectif se place après le nom.",
+          "slug": "louer-un-velo",
+          "term": "louer un vélo",
+          "meaning": "to rent a bicycle",
+          "usage": "« Louer un vélo » pour une heure ou pour la journée, à la différence d’un achat.",
           "examples": [
             {
-              "french": "Enfin, tu peux t’abonner au service Lime pour profiter de leurs vélos électriques.",
-              "english": "Finally, you can subscribe to the Lime service to make use of their electric bikes.",
+              "french": "Enfin, si tu souhaites faire de l'exercice, tu peux aussi louer un vélo et profiter des pistes cyclables.",
+              "english": "Finally, if you’d like to get some exercise, you can also rent a bike and use the cycle paths.",
               "source_key": "ee-tache1:janvier:combinaison-1",
               "source_field": "body"
             }
@@ -1026,8 +1026,8 @@
           "usage": "« Décrocher un poste / un emploi / un entretien » est familier mais courant ; on précise la fonction avec « de » : « un poste d’ingénieur ».",
           "examples": [
             {
-              "french": "J’ai une super nouvelle : j’ai décroché un poste d’ingénieur logiciel chez Microsoft !",
-              "english": "I have great news: I've landed a software engineer job at Microsoft!",
+              "french": "J’ai une super nouvelle : j’ai décroché un poste d’ingénieur logiciel dans une entreprise de transport !",
+              "english": "I’ve got great news: I’ve landed a software engineering job at a transport company!",
               "source_key": "ee-tache1:janvier:combinaison-4",
               "source_field": "body"
             }
@@ -1040,8 +1040,8 @@
           "usage": "Verbe pronominal suivi de « dans + domaine » (jamais « en » pour une activité) ; forme nominale : « une spécialisation en ».",
           "examples": [
             {
-              "french": "Je me spécialise dans l’optimisation des bases de données à grande échelle, exactement ce que j’ai étudié à Cornell.",
-              "english": "I specialise in large-scale database optimisation, exactly what I studied at Cornell.",
+              "french": "Je me spécialise dans le développement d’applications pour les voyageurs, exactement ce que j’ai étudié à l’université.",
+              "english": "I specialise in developing apps for travellers, exactly what I studied at university.",
               "source_key": "ee-tache1:janvier:combinaison-4",
               "source_field": "body"
             }
@@ -1054,8 +1054,8 @@
           "usage": "Nom masculin pluriel : « visiter / occuper les locaux ». À distinguer de l’adjectif « local » (spécialités locales).",
           "examples": [
             {
-              "french": "Dis-moi quand tu passes à Seattle, je te ferai visiter les locaux !",
-              "english": "Tell me when you're coming to Seattle, I'll show you round the offices!",
+              "french": "Je te ferai visiter les locaux.",
+              "english": "I’ll show you around the premises.",
               "source_key": "ee-tache1:janvier:combinaison-4",
               "source_field": "body"
             }
@@ -1068,8 +1068,8 @@
           "usage": "« Prêt à + infinitif » s’accorde avec la personne : « toujours prêts à aider ». Registre courant pour décrire des collègues.",
           "examples": [
             {
-              "french": "Mes collègues sont chaleureux et toujours prêts à aider.",
-              "english": "My colleagues are warm and always ready to help.",
+              "french": "Mes collègues sont chaleureux, compétents et toujours prêts à aider.",
+              "english": "My colleagues are friendly, skilled and always ready to help.",
               "source_key": "ee-tache1:janvier:combinaison-9",
               "source_field": "body"
             }
@@ -1082,8 +1082,8 @@
           "usage": "Adjectif ou nom : « des collègues francophones », « un francophone ». Utile pour parler de la pratique de la langue au travail.",
           "examples": [
             {
-              "french": "Je suis content que la moitié d’entre eux soient francophones, donc je pratique tous les jours.",
-              "english": "I'm glad half of them are French speakers, so I practise every day.",
+              "french": "Je suis content que plusieurs d’entre eux soient francophones, ce qui me permet de pratiquer le français au quotidien.",
+              "english": "I’m glad several of them speak French, which allows me to practise every day.",
               "source_key": "ee-tache1:janvier:combinaison-9",
               "source_field": "body"
             }
@@ -1096,8 +1096,8 @@
           "usage": "« Verdoyant » (plein de verdure) se place après le nom et s’accorde : « une région verdoyante ». Registre soigné et descriptif.",
           "examples": [
             {
-              "french": "Nos bureaux occupent un campus verdoyant à Redmond, alors le trajet est long, mais j’en profite pour écouter mes podcasts.",
-              "english": "Our offices occupy a leafy campus in Redmond, so the commute is long, but I use it to listen to my podcasts.",
+              "french": "Nos bureaux se trouvent sur un campus verdoyant, et chaque employé dispose de son propre bureau.",
+              "english": "Our offices are on a green campus, and each employee has their own office.",
               "source_key": "ee-tache1:janvier:combinaison-9",
               "source_field": "body"
             }
@@ -1110,8 +1110,8 @@
           "usage": "Adjectif issu de « passionner » : « un travail passionnant », « c’est passionnant ». Ne pas confondre avec « passionné » (qui éprouve la passion).",
           "examples": [
             {
-              "french": "J’ai commencé chez Microsoft il y a trois semaines comme ingénieur logiciel : j’optimise des bases de données à grande échelle et c’est passionnant.",
-              "english": "I started at Microsoft three weeks ago as a software engineer: I optimise large-scale databases and it's fascinating.",
+              "french": "Je développe des applications pour les voyageurs et je trouve ce travail passionnant !",
+              "english": "I develop apps for travellers and find the work fascinating!",
               "source_key": "ee-tache1:janvier:combinaison-9",
               "source_field": "body"
             }
@@ -1124,8 +1124,8 @@
           "usage": "Nom composé sans article intérieur ; « réunion » reste au singulier. Voisins utiles : « espaces de détente », « cafétéria ».",
           "examples": [
             {
-              "french": "Chaque employé dispose de son bureau équipé d’un ordinateur récent, et nous partageons de grandes salles de réunion dotées d’écrans, des espaces de détente et une cafétéria africaine que j’apprécie beaucoup.",
-              "english": "Each employee has their own desk with a recent computer, and we share large meeting rooms fitted with screens, relaxation areas and an African cafeteria that I really like.",
+              "french": "Au rez-de-chaussée, nous partageons plusieurs salles de réunion.",
+              "english": "On the ground floor, we share several meeting rooms.",
               "source_key": "ee-tache1:mars:combinaison-1",
               "source_field": "body"
             }
@@ -1138,8 +1138,8 @@
           "usage": "« Disposer de + nom » est plus soutenu que « avoir » ; la préposition « de » est obligatoire : « chaque employé dispose d’un bureau ».",
           "examples": [
             {
-              "french": "Chaque employé dispose de son bureau équipé d’un ordinateur récent, et nous partageons de grandes salles de réunion dotées d’écrans, des espaces de détente et une cafétéria africaine que j’apprécie beaucoup.",
-              "english": "Each employee has their own desk with a recent computer, and we share large meeting rooms fitted with screens, relaxation areas and an African cafeteria that I really like.",
+              "french": "À l’étage, les bureaux sont lumineux et chaque employé dispose de son propre espace de travail.",
+              "english": "Upstairs, the offices are bright and each employee has their own workspace.",
               "source_key": "ee-tache1:mars:combinaison-1",
               "source_field": "body"
             }
@@ -1152,8 +1152,8 @@
           "usage": "Adjectif invariable en genre : « un quartier dynamique », « une équipe dynamique ». Positif dans une description de lieu de travail.",
           "examples": [
             {
-              "french": "Le quartier est dynamique et les arbres autour du bâtiment créent une ambiance calme.",
-              "english": "The neighbourhood is lively and the trees around the building create a calm atmosphere.",
+              "french": "Le campus se trouve à Seattle, dans un quartier dynamique et verdoyant.",
+              "english": "The campus is in a lively, leafy neighbourhood in Seattle.",
               "source_key": "ee-tache1:mars:combinaison-1",
               "source_field": "body"
             }
@@ -1171,8 +1171,8 @@
           "usage": "Nom masculin pluriel : « participer à des échanges linguistiques ». Le partenaire est « un partenaire linguistique ».",
           "examples": [
             {
-              "french": "Débutant en français, j’ai lu avec intérêt votre annonce concernant les échanges linguistiques.",
-              "english": "As a beginner in French, I read your advert about language exchanges with interest.",
+              "french": "Je me permets de vous contacter après avoir découvert votre annonce sur les échanges linguistiques.",
+              "english": "I’m writing after seeing your advertisement about language exchanges.",
               "source_key": "ee-tache1:janvier:combinaison-17",
               "source_field": "body"
             }
@@ -1185,8 +1185,8 @@
           "usage": "« Mettre quelqu’un en relation avec quelqu’un » ; registre formel, fréquent dans une demande polie à une institution.",
           "examples": [
             {
-              "french": "Pourriez-vous me mettre en relation avec un partenaire ?",
-              "english": "Could you put me in touch with a partner?",
+              "french": "Pourriez-vous me mettre en relation avec un partenaire linguistique ?",
+              "english": "Could you put me in touch with a language partner?",
               "source_key": "ee-tache1:janvier:combinaison-17",
               "source_field": "body"
             }
@@ -1194,27 +1194,27 @@
         },
         {
           "slug": "abonnement-mensuel",
-          "term": "l’abonnement mensuel",
+          "term": "un abonnement mensuel",
           "meaning": "the monthly membership / pass",
           "usage": "« Mensuel » se place après le nom ; variantes : « hebdomadaire », « annuel ». Utile pour détailler des tarifs de cours.",
           "examples": [
             {
-              "french": "Côté prix, une séance coûte 20 €, l’abonnement mensuel 180 €, et la première leçon d’essai est gratuite.",
-              "english": "As for prices, a session costs €20, the monthly pass €180, and the first trial lesson is free.",
+              "french": "Côté tarifs, compte 20 € par séance ou 180 € pour un abonnement mensuel.",
+              "english": "As for fees, expect to pay €20 per session or €180 for a monthly pass.",
               "source_key": "ee-tache1:mars:combinaison-2",
               "source_field": "body"
             }
           ]
         },
         {
-          "slug": "lecon-d-essai",
-          "term": "leçon d’essai",
-          "meaning": "trial lesson",
-          "usage": "« D’essai » qualifie ce qui est offert avant l’inscription : « une leçon / une séance d’essai », « un essai gratuit ».",
+          "slug": "cours-essai",
+          "term": "cours d’essai",
+          "meaning": "trial class",
+          "usage": "« Un cours d’essai » permet de découvrir la méthode avant de s’inscrire. On peut préciser s’il est gratuit ou payant.",
           "examples": [
             {
-              "french": "Côté prix, une séance coûte 20 €, l’abonnement mensuel 180 €, et la première leçon d’essai est gratuite.",
-              "english": "As for prices, a session costs €20, the monthly pass €180, and the first trial lesson is free.",
+              "french": "Tu peux aussi profiter d’un cours d’essai gratuit avant de t’inscrire.",
+              "english": "You can also take a free trial class before you sign up.",
               "source_key": "ee-tache1:mars:combinaison-2",
               "source_field": "body"
             }
@@ -1227,8 +1227,8 @@
           "usage": "Verbe pronominal « s’inscrire à + cours » ou « dans + établissement » ; le nom est « l’inscription ».",
           "examples": [
             {
-              "french": "Dis-moi ce que tu préfères ; je t’accompagnerai pour que tu puisses t’inscrire facilement !",
-              "english": "Tell me what you prefer; I'll come with you so that you can enrol easily!",
+              "french": "Tu peux aussi profiter d’un cours d’essai gratuit avant de t’inscrire.",
+              "english": "You can also take a free trial class before you sign up.",
               "source_key": "ee-tache1:mars:combinaison-2",
               "source_field": "body"
             }
@@ -1241,8 +1241,8 @@
           "usage": "Adjectif appliqué aux enseignants : « des professeurs très pédagogues ». Comme nom, « un pédagogue » désigne un spécialiste de l’enseignement.",
           "examples": [
             {
-              "french": "Les professeurs sont très pédagogues et les séances vraiment interactives.",
-              "english": "The teachers are very good at explaining and the sessions are really interactive.",
+              "french": "Les professeurs sont compétents, patients et très pédagogues.",
+              "english": "The teachers are knowledgeable, patient and very good at explaining things.",
               "source_key": "ee-tache1:avril:combinaison-15",
               "source_field": "body"
             }
@@ -1255,8 +1255,8 @@
           "usage": "Terme du vocabulaire de l’apprentissage, avec « la compréhension orale », « l’expression écrite » ; s’emploie avec l’article défini.",
           "examples": [
             {
-              "french": "Ce que j’apprécie le plus, c’est l’accent mis sur l’expression orale : j’ai gagné en confiance dès le premier mois.",
-              "english": "What I appreciate most is the emphasis on speaking: I gained confidence from the very first month.",
+              "french": "Ce que j’apprécie particulièrement, c’est l’importance accordée à l’expression orale.",
+              "english": "What I particularly appreciate is the emphasis on speaking.",
               "source_key": "ee-tache1:avril:combinaison-15",
               "source_field": "body"
             }
@@ -1269,8 +1269,8 @@
           "usage": "« Gagner en + nom sans article » (en confiance, en assurance, en rapidité) ; construction soignée pour décrire un progrès.",
           "examples": [
             {
-              "french": "Ce que j’apprécie le plus, c’est l’accent mis sur l’expression orale : j’ai gagné en confiance dès le premier mois.",
-              "english": "What I appreciate most is the emphasis on speaking: I gained confidence from the very first month.",
+              "french": "Depuis mon arrivée, j’ai gagné en confiance et je m’exprime beaucoup plus facilement en français.",
+              "english": "Since I started, I’ve gained confidence and can express myself in French much more easily.",
               "source_key": "ee-tache1:avril:combinaison-15",
               "source_field": "body"
             }
@@ -1283,8 +1283,8 @@
           "usage": "S’emploie avec l’article défini et se complète par le matériel : « des casques pour la compréhension orale ».",
           "examples": [
             {
-              "french": "On y trouve des tableaux interactifs, des tablettes et des casques pour la compréhension orale.",
-              "english": "There are interactive whiteboards, tablets and headsets for listening comprehension.",
+              "french": "En ligne, on travaille aussi la compréhension orale avec des podcasts.",
+              "english": "Online, we also practise listening comprehension with podcasts.",
               "source_key": "ee-tache1:mai:combinaison-6",
               "source_field": "body"
             }
@@ -1297,8 +1297,8 @@
           "usage": "Nom masculin figé (jamais « emploi de temps ») : « un emploi du temps chargé », « mon emploi du temps est libre le samedi ».",
           "examples": [
             {
-              "french": "Les professeurs sont chaleureux et expérimentés ; bien que leur emploi du temps soit chargé, ils prennent toujours le temps de répondre à nos questions.",
-              "english": "The teachers are warm and experienced; although their timetable is busy, they always take the time to answer our questions.",
+              "french": "Bien que leur emploi du temps soit chargé, ils prennent le temps de répondre à nos questions.",
+              "english": "Although their schedule is busy, they take the time to answer our questions.",
               "source_key": "ee-tache1:juin:combinaison-1",
               "source_field": "body"
             }
@@ -1316,8 +1316,8 @@
           "usage": "« Se mettre à + activité » marque le début d’une pratique ; variante « se remettre au sport » après une interruption.",
           "examples": [
             {
-              "french": "Puisque tu veux te mettre au sport, je te recommande Jeff’s Gym, au 123, rue Ag, dans mon quartier, entouré d’arbres.",
-              "english": "Since you want to take up sport, I recommend Jeff's Gym, at 123, rue Ag, in my neighbourhood, surrounded by trees.",
+              "french": "Puisque tu veux te mettre au sport, je te recommande la salle Jeff’s Gym, située près de la bibliothèque, dans mon quartier.",
+              "english": "Since you want to start exercising, I recommend Jeff’s Gym, near the library in my neighbourhood.",
               "source_key": "ee-tache1:mars:combinaison-3",
               "source_field": "body"
             }
@@ -1358,8 +1358,8 @@
           "usage": "« La musculation » désigne le renforcement musculaire ; « faire de la musculation ». Voisins : « des vélos stationnaires », « des cours collectifs ».",
           "examples": [
             {
-              "french": "On y trouve des vélos stationnaires, des appareils de musculation et des cours collectifs de yoga et de boxe.",
-              "english": "There you'll find exercise bikes, weight machines and group classes in yoga and boxing.",
+              "french": "Côté équipements, tu y trouveras des vélos stationnaires et des appareils de musculation.",
+              "english": "As for equipment, you’ll find exercise bikes and weight machines there.",
               "source_key": "ee-tache1:mars:combinaison-3",
               "source_field": "body"
             }
@@ -1386,8 +1386,8 @@
           "usage": "Collocation fixe avec « gérer » ; souvent introduite par « m’aide à » : « cette activité m’aide à gérer le stress ».",
           "examples": [
             {
-              "french": "Cette activité m’aide à gérer le stress et à me vider l’esprit.",
-              "english": "This activity helps me manage stress and clear my head.",
+              "french": "Le sport contribue à maintenir une bonne condition physique et à mieux gérer le stress après le travail.",
+              "english": "Exercise helps you stay fit and manage stress better after work.",
               "source_key": "ee-tache1:mars:combinaison-5",
               "source_field": "body"
             }
@@ -1400,8 +1400,8 @@
           "usage": "Groupe nominal fréquent dans les consignes d’une sortie : « apportez / prenez des chaussures confortables ». L’adjectif suit le nom.",
           "examples": [
             {
-              "french": "Apportez des chaussures confortables, un maillot de bain et votre bonne humeur !",
-              "english": "Bring comfortable shoes, a swimming costume and your good mood!",
+              "french": "Pensez à prendre des chaussures confortables.",
+              "english": "Remember to bring comfortable shoes.",
               "source_key": "ee-tache1:aout:combinaison-19",
               "source_field": "body"
             }
@@ -1414,8 +1414,8 @@
           "usage": "« À vélo » (moyen de transport) et non « en vélo » ; « une balade » est une promenade de loisir, plus courte qu’une randonnée.",
           "examples": [
             {
-              "french": "L’après-midi, je propose une balade à vélo au bord du lac.",
-              "english": "In the afternoon, I suggest a bike ride along the lake.",
+              "french": "Le dimanche, nous pourrons faire une balade à vélo dans les environs avant de rentrer.",
+              "english": "On Sunday, we can take a bike ride in the area before heading home.",
               "source_key": "ee-tache1:novembre:combinaison-4",
               "source_field": "body"
             }
@@ -1423,13 +1423,13 @@
         },
         {
           "slug": "remporter",
-          "term": "a remporté",
-          "meaning": "won (a match, a competition)",
-          "usage": "« Remporter » s’emploie avec une compétition, un prix, une victoire ; pour un adversaire on dit « battre ».",
+          "term": "j’ai remporté",
+          "meaning": "I won",
+          "usage": "« Remporter une course » ou « remporter une compétition » met l’accent sur la victoire, pas seulement sur la participation.",
           "examples": [
             {
-              "french": "J’ai une excellente nouvelle : mon club de volley a remporté la compétition régionale samedi dernier !",
-              "english": "I have excellent news: my volleyball club won the regional competition last Saturday!",
+              "french": "J’ai une excellente nouvelle à vous annoncer : j’ai remporté ma première course avec mon club ce week-end !",
+              "english": "I’ve got great news: I won my first race with my club this weekend!",
               "source_key": "ee-tache1:decembre:combinaison-16",
               "source_field": "body"
             }
@@ -1442,8 +1442,8 @@
           "usage": "Nom masculin (féminin : « coéquipière ») réservé au sport d’équipe ; au travail on dit plutôt « mes collègues ».",
           "examples": [
             {
-              "french": "J’ai marqué le dernier point après un échange interminable, puis mes coéquipiers ont couru vers moi.",
-              "english": "I scored the final point after an endless rally, then my teammates ran over to me.",
+              "french": "Quelle émotion en entendant mes coéquipiers applaudir !",
+              "english": "What a thrill to hear my teammates applauding!",
               "source_key": "ee-tache1:decembre:combinaison-16",
               "source_field": "body"
             }
@@ -1461,8 +1461,8 @@
           "usage": "« Passer une commande », « recevoir sa commande » ; on ajoute le numéro avec « n° ». Nom féminin, base de toute réclamation.",
           "examples": [
             {
-              "french": "Je me permets de vous contacter suite à la réception de ma commande n° 1234, passée le 4 juin 2024.",
-              "english": "I am writing to you following the delivery of my order no. 1234, placed on 4 June 2024.",
+              "french": "Je me permets de vous contacter à la suite de la réception de ma commande n° 1234, passée le 4 juin 2024.",
+              "english": "I’m writing about the delivery of my order no. 1234, placed on 4 June 2024.",
               "source_key": "ee-tache1:mars:combinaison-6",
               "source_field": "body"
             }
@@ -1503,8 +1503,8 @@
           "usage": "Nom masculin invariable : « un colis », « des colis ». Collocations : « absent du colis », « recevoir un colis », « retourner un colis ».",
           "examples": [
             {
-              "french": "De plus, le chargeur était absent du colis.",
-              "english": "What's more, the charger was missing from the parcel.",
+              "french": "De plus, le chargeur manquait dans le colis.",
+              "english": "The charger was also missing from the parcel.",
               "source_key": "ee-tache1:mars:combinaison-6",
               "source_field": "body"
             }
@@ -1517,8 +1517,8 @@
           "usage": "« De remplacement » qualifie le produit envoyé à la place du produit défectueux ; verbe associé : « remplacer ».",
           "examples": [
             {
-              "french": "Pour que ce désagrément soit résolu rapidement, je demande l’envoi d’un appareil de remplacement en parfait état.",
-              "english": "So that this inconvenience is resolved quickly, I am requesting that a replacement device in perfect condition be sent.",
+              "french": "Je vous prie donc de bien vouloir m’envoyer un appareil de remplacement en parfait état.",
+              "english": "I would therefore ask you to send me a replacement device in perfect condition.",
               "source_key": "ee-tache1:mars:combinaison-6",
               "source_field": "body"
             }
@@ -1531,7 +1531,7 @@
           "usage": "« Intégral » = complet ; on dit aussi « le remboursement total ». Verbe : « rembourser quelqu’un ».",
           "examples": [
             {
-              "french": "Si ce modèle n’est plus disponible, je souhaiterais un remboursement intégral.",
+              "french": "Si ce modèle n’est plus disponible, je souhaiterais obtenir un remboursement intégral.",
               "english": "If this model is no longer available, I would like a full refund.",
               "source_key": "ee-tache1:mars:combinaison-6",
               "source_field": "body"
@@ -1545,8 +1545,8 @@
           "usage": "« Défectueux » se dit d’un objet qui ne fonctionne pas correctement ; collocation : « retourner le produit défectueux ».",
           "examples": [
             {
-              "french": "Je reste à votre disposition pour retourner le produit défectueux.",
-              "english": "I remain available to return the faulty product.",
+              "french": "Je reste à votre disposition pour vous retourner le produit défectueux.",
+              "english": "I’m available to arrange the return of the faulty product.",
               "source_key": "ee-tache1:mars:combinaison-6",
               "source_field": "body"
             }
@@ -1559,8 +1559,8 @@
           "usage": "Locution invariable placée après le nom : « un vélo à vendre », « une maison à vendre ». Contraire : « à louer ».",
           "examples": [
             {
-              "french": "Je vous écris au sujet de votre annonce : j’ai justement un vélo à vendre.",
-              "english": "I am writing about your advert: I happen to have a bike for sale.",
+              "french": "J’ai justement un vélo de montagne bleu à vendre.",
+              "english": "I happen to have a blue mountain bike for sale.",
               "source_key": "ee-tache1:mars:combinaison-10",
               "source_field": "body"
             }
@@ -1573,8 +1573,8 @@
           "usage": "« En + adjectif + état » (bon, parfait, mauvais) après le nom ou le verbe « être » ; essentiel dans une annonce de vente.",
           "examples": [
             {
-              "french": "C’est un vélo de montagne, modèle 2021, en très bon état.",
-              "english": "It's a mountain bike, 2021 model, in very good condition.",
+              "french": "Je l’ai acheté il y a trois mois et je l’ai peu utilisé, donc il est en très bon état.",
+              "english": "I bought it three months ago and have hardly used it, so it’s in very good condition.",
               "source_key": "ee-tache1:mars:combinaison-10",
               "source_field": "body"
             }
@@ -1587,8 +1587,8 @@
           "usage": "« Être ouvert à + nom » ; l’adjectif s’accorde (« ouverte à la négociation »). Formule polie pour annoncer un prix discutable.",
           "examples": [
             {
-              "french": "Je propose un prix de 500 $, mais je suis ouvert à la négociation.",
-              "english": "I'm asking $500, but I'm open to negotiation.",
+              "french": "Je le propose à 250 $, mais je suis ouvert à la négociation si vous venez le chercher près du parc Westlake.",
+              "english": "I’m asking $250 for it, but I’m open to negotiation if you pick it up near Westlake Park.",
               "source_key": "ee-tache1:mars:combinaison-10",
               "source_field": "body"
             }

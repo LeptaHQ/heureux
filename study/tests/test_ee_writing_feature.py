@@ -11,7 +11,6 @@ from django.utils.html import escape
 
 from study.catalogue import loader as content
 from study.accounts.services import provision_user_study_data
-from study.expression.ee.annotations import rendered_writing_body
 from study.expression.ee.formulations.catalogue import get_ee_formulations
 from study.expression.ee.formulations.progress import formulation_language_content_key
 from study.expression.ee.prompts import display_writing_prompt
@@ -33,11 +32,9 @@ from study.models import (
     WritingSujet,
     WritingSujetAdoptedActivity,
     WritingSujetCompletion,
-    WritingResponseOverride,
     WrittenSubjectReset,
 )
 from study.templatetags.study_markdown import french_wordcount
-from study.expression.ee.responses import model_version_keys, writing_model_versions
 from study.views.helpers import expression_task_summaries
 
 from . import factories
@@ -159,38 +156,12 @@ class EeWritingContentTests(SimpleTestCase):
             content._ee_word_count(text),
         )
 
-    def test_advanced_author_responses_use_natural_subjunctive_triggers(
-        self,
-    ):
-        responses = []
-        for tache in (2,):
-            responses.extend(
-                (tache, sujet.source_key, version.body)
-                for category in content.load_ee_writing_categories(tache)
-                for sujet in category.sujets
-                for version in sujet.versions
-                if version.origin == "author"
-            )
-        responses.extend(
-            (
-                3,
-                content_key,
-                f"{response['synthese']} {response['point_de_vue']}",
-            )
-            for content_key, response in (
-                content.load_ee_tache_three_author_responses().items()
-            )
-        )
-
-        self.assertEqual(
-            {
-                tache: sum(item[0] == tache for item in responses)
-                for tache in (2, 3)
-            },
-            {2: 3, 3: 10},
-        )
-        for tache, content_key, body in responses:
-            with self.subTest(tache=tache, content_key=content_key):
+    def test_reviewed_january_tache_three_models_keep_natural_subjunctive_triggers(self):
+        responses = {row.content_key: row for row in content.parse_ee_tache_three_responses()}
+        for number in (1, 2, 3, 5, 9, 10, 16, 17, 18, 19):
+            with self.subTest(number=number):
+                response = responses[f"ee-tache3:janvier:combinaison-{number}"]
+                body = f"{response.position} {response.position_claire}"
                 trigger_count = len(_SUBJUNCTIVE_TRIGGER_RE.findall(body))
                 self.assertGreaterEqual(trigger_count, 1)
                 self.assertLessEqual(trigger_count, 2)
@@ -263,7 +234,7 @@ class EeWritingContentTests(SimpleTestCase):
             )
 
     def test_every_distinct_tache_one_and_two_subject_has_a_valid_response(self):
-        expected = {1: (11, 63, 60, 120), 2: (13, 70, 120, 150)}
+        expected = {1: (11, 63, 60, 120), 2: (13, 70, 120, 180)}
         for tache, (theme_count, canonical_count, minimum, maximum) in expected.items():
             with self.subTest(tache=tache):
                 categories = content.load_ee_writing_categories(tache)
@@ -273,50 +244,15 @@ class EeWritingContentTests(SimpleTestCase):
                     for sujet in category.sujets
                 ]
                 canonical = [sujet for sujet in sujets if sujet.versions]
-                versions = [
-                    version
-                    for sujet in canonical
-                    for version in sujet.versions
-                ]
-
                 self.assertEqual(len(categories), theme_count)
                 self.assertEqual(len(sujets), 138)
                 self.assertEqual(len(canonical), canonical_count)
-                self.assertTrue(versions)
-                for version in versions:
-                    ceiling = 180 if version.origin == "practice" else maximum
-                    self.assertLessEqual(
-                        minimum, content._ee_word_count(version.body), version.origin,
-                    )
-                    self.assertLessEqual(
-                        content._ee_word_count(version.body), ceiling, version.origin,
-                    )
-                    if tache == 2 and version.origin != "practice":
-                        self.assertTrue(minimum <= len(version.body.split()) <= maximum)
-                if tache == 2:
-                    self.assertEqual(len(versions), canonical_count)
-                    self.assertEqual(sum(v.origin == "practice" for v in versions), 55)
-                else:
-                    self.assertEqual(len(versions), 63)
-                    self.assertTrue(all(
-                        not re.search(r"\bCorn\b", version.body)
-                        for version in versions
-                    ))
-                self.assertEqual(
-                    {version.origin for version in versions},
-                    {"author"} if tache == 1 else {"author", "original", "practice"},
-                )
                 for sujet in canonical:
-                    origins = [version.origin for version in sujet.versions]
-                    if "author" in origins:
-                        self.assertEqual(origins[0], "author")
-                        self.assertEqual(
-                            origins,
-                            sorted(
-                                origins,
-                                key={"author": 0, "original": 1}.get,
-                            ),
-                        )
+                    self.assertEqual(len(sujet.versions), 1, sujet.slug)
+                    model = sujet.versions[0]
+                    self.assertEqual(model.origin, "author" if tache == 1 else "practice")
+                    self.assertTrue(minimum <= content._ee_word_count(model.body) <= maximum, sujet.slug)
+                    self.assertNotRegex(model.body, r"\bCorn\b")
 
     def test_trimmed_themes_keep_only_their_main_response(self):
         categories = {
@@ -387,12 +323,8 @@ class EeTacheThreeUnifiedResponseTests(SimpleTestCase):
                     group.canonical,
                 )
 
-    def test_author_overrides_and_all_tache_three_models_respect_part_limits(self):
-        author = content.load_ee_tache_three_author_responses()
-        responses = content.parse_ee_tache_three_responses()
-
-        self.assertEqual(len(author), 10)
-        for response in responses:
+    def test_all_tache_three_models_respect_part_limits(self):
+        for response in content.parse_ee_tache_three_responses():
             with self.subTest(response=response.content_key):
                 self.assertLessEqual(
                     40,
@@ -493,286 +425,7 @@ class EeWritingImportPreservationTests(TestCase):
             for model, rows in before.items():
                 self.assertEqual(list(model.objects.order_by("pk").values()), rows)
 
-    def test_retiring_an_ee2_alternate_preserves_other_saved_work_without_publishing_it(self):
-        task = factories.make_task(self.part, "tache-2")
-        categories = content.load_ee_writing_categories(2)
-        source = next(
-            sujet for category in categories for sujet in category.sujets
-            if sujet.source_key == "ee-tache2:janvier:combinaison-6"
-        )
-        models = [{"body": v.body, "origin": v.origin} for v in source.versions]
-        old_models = [*models, {"body": "Ancienne variante de ce récit.", "origin": "original"}]
-        sujet = WritingSujet.objects.create(
-            task=task, slug=source.slug, prompt=source.prompt, versions=old_models,
-        )
-        old_key = model_version_keys(sujet.model_versions)[1]
-        private = WritingResponseOverride.objects.create(
-            user=self.user, sujet=sujet, version_key=old_key, body="Mon texte privé.",
-        )
-        other = factories.make_user("hidden-ee2-model")
-        hidden = WritingResponseOverride.objects.create(
-            user=other, sujet=sujet, version_key=old_key, is_deleted=True,
-        )
-        highlight = Annotation.objects.create(
-            user=other, task=task, kind=AnnotationKind.HIGHLIGHT,
-            source_key=f"writing-sujet:{sujet.pk}:model-2", quote="Ancienne variante",
-            start_offset=0, end_offset=len("Ancienne variante"),
-        )
-        expected_mark = Annotation.objects.values().get(pk=highlight.pk)
-        expected_mark["source_key"] = f"writing-sujet:{sujet.pk}:archived-model-{old_key}"
-        updated_at = private.updated_at
-        for _ in range(2):
-            self.command._import_writing_sujets(
-                categories, {"ee/tache-2": task}, task_key="ee/tache-2",
-            )
-            sujet.refresh_from_db()
-            private.refresh_from_db()
-            hidden.refresh_from_db()
-            self.assertEqual(sujet.model_versions, models)
-            self.assertEqual(private.version_key, old_key)
-            self.assertEqual(private.body, "Mon texte privé.")
-            self.assertEqual(private.updated_at, updated_at)
-            self.assertEqual(hidden.version_key, old_key)
-            self.assertTrue(hidden.is_deleted)
-            self.assertEqual(
-                [card["content"] for card in writing_model_versions(sujet, {old_key: private})],
-                models,
-            )
-            self.assertEqual(len(writing_model_versions(sujet, {old_key: hidden})), 1)
-            self.assertEqual(Annotation.objects.values().get(pk=highlight.pk), expected_mark)
-
-    def test_study_site_cleanup_keeps_private_model_edits(self):
-        task = factories.make_task(self.part, "tache-2")
-        categories = content.load_ee_writing_categories(2)
-        old_keys = {
-            "janvier-combinaison-2": "6c9a89797e97927c069e90125e50979bc3b1bfce85ca753d0a2dc6444e68c761-1",
-            "mars-combinaison-4": "0e68589958392833218b86182e8cd4e5e3d9929f454067546cb211bb10ea6bd8-1",
-        }
-        sources = {
-            source.slug: source for category in categories for source in category.sujets
-        }
-        private_edits = []
-        for slug, old_key in old_keys.items():
-            source = sources[slug]
-            sujet = WritingSujet.objects.create(
-                task=task, slug=slug, prompt=source.prompt,
-                versions=[{"body": v.body, "origin": v.origin} for v in source.versions],
-            )
-            private_edits.append(WritingResponseOverride.objects.create(
-                user=self.user, sujet=sujet, version_key=old_key,
-                body=f"Mon texte privé pour {slug}.",
-            ))
-        for _ in range(2):
-            self.command._import_writing_sujets(
-                categories, {"ee/tache-2": task}, task_key="ee/tache-2",
-            )
-            for private in private_edits:
-                private.refresh_from_db()
-                private.sujet.refresh_from_db()
-                key = model_version_keys(private.sujet.model_versions)[0]
-                self.assertEqual(private.version_key, key)
-                self.assertEqual(private.body, f"Mon texte privé pour {private.sujet.slug}.")
-                self.assertEqual(
-                    writing_model_versions(private.sujet, {key: private})[0]["content"]["body"],
-                    private.body,
-                )
-
-    def test_training_email_split_moves_specific_work_without_copying_completion(self):
-        task = factories.make_task(self.part, "tache-2")
-        categories = content.load_ee_writing_categories(2)
-        sources = {
-            sujet.source_key: sujet for category in categories for sujet in category.sujets
-        }
-        article_source = sources["ee-tache2:avril:combinaison-14"]
-        email_source = sources["ee-tache2:juin:combinaison-2"]
-        # This is the email stored as the third model before the subject split.
-        old_email = (
-            "Objet : Retour sur notre journée de formation\n\n"
-            "Bonjour à toutes et à tous,\n\n"
-            "Je souhaite partager quelques impressions sur la formation à la cybersécurité suivie "
-            "hier au siège. Le matin, nous avons appris à reconnaître les courriels frauduleux et "
-            "à créer des mots de passe solides. Le formateur nous a ensuite placés face à de faux "
-            "messages : par équipes, nous devions repérer les liens suspects et justifier nos "
-            "réponses. Après le déjeuner, une simulation de fuite de données nous a montré "
-            "précisément qui prévenir et quelles mesures prendre.\n\n"
-            "J’ai apprécié le ton accessible du formateur ainsi que les exemples tirés de "
-            "situations professionnelles récentes. Surtout, je comprends maintenant que la "
-            "sécurité dépend de petits réflexes quotidiens, pas seulement du service informatique. "
-            "Je vous enverrai mes notes et la liste de vérification distribuée pendant la séance.\n\n"
-            "Bien cordialement,"
-        )
-        old_models = [
-            {"body": version.body, "origin": version.origin}
-            for version in article_source.versions
-        ] + [
-            {"body": "Ancienne variante de l’article.", "origin": "original"},
-            {"body": old_email, "origin": "original"},
-        ]
-        article = WritingSujet.objects.create(
-            task=task, slug=article_source.slug, prompt=article_source.prompt, versions=old_models,
-        )
-        email = WritingSujet.objects.create(
-            task=task, slug=email_source.slug, prompt=email_source.prompt, versions=[],
-        )
-        old_key = model_version_keys(article.model_versions)[2]
-        private = WritingResponseOverride.objects.create(
-            user=self.user, sujet=article, version_key=old_key, body="Mon courriel personnel.",
-        )
-        other = factories.make_user("deleted-old-email")
-        deleted = WritingResponseOverride.objects.create(
-            user=other, sujet=article, version_key=old_key, is_deleted=True,
-        )
-        personal = PersonalWritingResponse.objects.create(
-            user=self.user, sujet=article, body="Ma réponse partagée, conservée.",
-        )
-        completed = WritingSujetCompletion.objects.create(user=self.user, sujet=article)
-        original_personal = PersonalWritingResponse.objects.values().get(pk=personal.pk)
-        old_path = reverse("study:writing_sujet_detail", args=["ee", "tache-2", article.pk])
-        new_path = reverse("study:writing_sujet_detail", args=["ee", "tache-2", email.pk])
-        quote = "reconnaître les courriels frauduleux"
-        start = rendered_writing_body(old_email).text.index(quote.encode("utf-16-le")) // 2
-        for source_key, source_path, body in (
-            (f"writing-sujet:{article.pk}:model-3", old_path, "Premier commentaire"),
-            (f"writing-sujet:{email.pk}:model-1", new_path, "Second commentaire"),
-        ):
-            Annotation.objects.create(
-                user=other, task=task, kind=AnnotationKind.HIGHLIGHT,
-                source_key=source_key, source_path=source_path, quote=quote, body=body,
-                start_offset=start, end_offset=start + len(quote), study_later=True,
-            )
-        for _ in range(2):
-            self.command._import_writing_sujets(
-                categories, {"ee/tache-2": task}, task_key="ee/tache-2",
-            )
-            private.refresh_from_db()
-            deleted.refresh_from_db()
-            article.refresh_from_db()
-            email.refresh_from_db()
-            self.assertEqual((len(article.model_versions), len(email.model_versions)), (1, 1))
-            self.assertEqual(private.sujet_id, email.pk)
-            self.assertEqual(private.version_key, model_version_keys(email.model_versions)[0])
-            self.assertEqual(private.body, "Mon courriel personnel.")
-            self.assertEqual(deleted.sujet_id, article.pk)
-            self.assertEqual(len(writing_model_versions(email, {})), 1)
-            self.assertTrue(WritingSujetCompletion.objects.filter(pk=completed.pk, sujet=article).exists())
-            self.assertFalse(WritingSujetCompletion.objects.filter(sujet=email).exists())
-            self.assertEqual(
-                PersonalWritingResponse.objects.values().get(pk=personal.pk), original_personal
-            )
-            mark = Annotation.objects.get(
-                source_key=f"writing-sujet:{email.pk}:model-1", source_path=new_path,
-            )
-            self.assertIn("Premier commentaire", mark.body)
-            self.assertIn("Second commentaire", mark.body)
-            self.assertFalse(Annotation.objects.filter(source_key__startswith="writing-import:").exists())
-        self.client.force_login(other)
-        marks = self.client.get(
-            reverse("study:annotations_for_source"), {"source_path": new_path}
-        ).json()["highlights"]
-        self.assertEqual([item["id"] for item in marks], [mark.pk])
-        self.assertEqual(
-            rendered_writing_body(email_source.versions[0].body).slice(
-                marks[0]["start_offset"], marks[0]["end_offset"],
-            ),
-            quote,
-        )
-
-    def test_promoting_primary_and_trimming_alternatives_preserves_private_work(self):
-        source = next(
-            sujet for category in self.categories for sujet in category.sujets
-            if sujet.source_key == "ee-tache1:janvier:combinaison-2"
-        )
-        main = source.versions[0].body
-        previous_main = (
-            "Salut Cédric, voici mon ancienne réponse modèle de référence."
-        )
-        alternative = "Une ancienne alternative."
-        sujet = factories.make_writing_sujet(
-            self.task, slug=source.slug, prompt=source.prompt,
-            versions=(previous_main, alternative),
-        )
-        previous_keys = model_version_keys(sujet.model_versions)
-        private = WritingResponseOverride.objects.create(
-            user=self.user,
-            sujet=sujet,
-            version_key=previous_keys[0],
-            body="Mon adaptation privée du modèle principal.",
-        )
-        other = factories.make_user("hidden-ee1-primary")
-        hidden = WritingResponseOverride.objects.create(
-            user=other,
-            sujet=sujet,
-            version_key=previous_keys[0],
-            is_deleted=True,
-        )
-        private_updated_at = private.updated_at
-        personal = PersonalWritingResponse.objects.create(
-            user=self.user, sujet=sujet, body="Ma version choisie, à conserver.",
-        )
-        completion = WritingSujetCompletion.objects.create(user=self.user, sujet=sujet)
-        for number, body in enumerate((previous_main, alternative), 1):
-            Annotation.objects.create(
-                user=self.user, task=self.task, kind=AnnotationKind.HIGHLIGHT,
-                quote=body[:7], start_offset=0, end_offset=7,
-                source_key=f"writing-sujet:{sujet.pk}:model-{number}",
-                source_path=reverse(
-                    "study:writing_sujet_detail", args=["ee", "tache-1", sujet.pk],
-                ),
-            )
-        saved_personal = PersonalWritingResponse.objects.values().get(pk=personal.pk)
-        saved_completion = WritingSujetCompletion.objects.values().get(pk=completion.pk)
-        saved_annotations = list(Annotation.objects.order_by("pk").values())
-        for annotation, version_key in zip(
-            saved_annotations,
-            previous_keys,
-        ):
-            annotation["source_key"] = (
-                f"writing-sujet:{sujet.pk}:archived-model-{version_key}"
-            )
-        for _ in range(2):
-            self.command._import_writing_sujets(self.categories, self.task_by_slug)
-            sujet.refresh_from_db()
-            private.refresh_from_db()
-            hidden.refresh_from_db()
-            new_key = model_version_keys(sujet.model_versions)[0]
-            self.assertEqual(sujet.prompt, source.prompt)
-            self.assertEqual(
-                sujet.model_versions,
-                [{"body": main, "origin": source.versions[0].origin}],
-            )
-            self.assertEqual(private.version_key, new_key)
-            self.assertEqual(
-                private.body,
-                "Mon adaptation privée du modèle principal.",
-            )
-            self.assertEqual(private.updated_at, private_updated_at)
-            self.assertEqual(hidden.version_key, new_key)
-            self.assertTrue(hidden.is_deleted)
-            self.assertEqual(
-                writing_model_versions(
-                    sujet,
-                    {new_key: private},
-                )[0]["content"]["body"],
-                private.body,
-            )
-            self.assertEqual(
-                writing_model_versions(
-                    sujet,
-                    {new_key: hidden},
-                ),
-                [],
-            )
-            self.assertEqual(
-                PersonalWritingResponse.objects.values().get(pk=personal.pk),
-                saved_personal,
-            )
-            self.assertEqual(
-                WritingSujetCompletion.objects.values().get(pk=completion.pk),
-                saved_completion,
-            )
-            self.assertEqual(list(Annotation.objects.order_by("pk").values()), saved_annotations)
-
-    def test_linking_subjects_preserves_supplied_versions_and_learner_work(self):
+    def test_linking_subjects_keeps_one_model_and_preserves_learner_work(self):
         sources = {
             sujet.source_key: sujet
             for category in self.categories
@@ -852,80 +505,18 @@ class EeWritingImportPreservationTests(TestCase):
             self.assertEqual(alias.prompt, alias_source.prompt)
             self.assertEqual(
                 [version["body"] for version in canonical.model_versions],
-                [version.body for version in source.versions],
+                [source.versions[0].body],
             )
             self.assertFalse(alias.model_versions)
             self.assertEqual(personal.sujet_id, canonical.pk)
             self.assertEqual(personal.body, "Ma réponse à Barbara.")
             self.assertEqual(completion.sujet_id, canonical.pk)
-            for highlight, version_number in zip(highlights, (1, 3)):
+            for highlight, owner in zip(highlights, (canonical, alias)):
                 highlight.refresh_from_db()
-                self.assertEqual(
-                    highlight.source_key,
-                    f"writing-sujet:{canonical.pk}:model-{version_number}",
-                )
-                body = canonical.model_versions[version_number - 1]["body"]
-                self.assertEqual(
-                    body[highlight.start_offset:highlight.end_offset],
-                    highlight.quote,
-                )
+                self.assertEqual(highlight.source_key, f"writing-sujet:{owner.pk}:model-1")
                 self.assertTrue(highlight.study_later)
-
-    def test_new_author_version_keeps_existing_canonical_highlights_on_their_text(self):
-        source = next(
-            sujet
-            for category in self.categories
-            for sujet in category.sujets
-            if sujet.source_key == "ee-tache1:aout:combinaison-14"
-        )
-        self.assertEqual(source.versions[0].origin, "author")
-        original_body = (
-            "Chambre lumineuse près du centre, avec un balcon calme."
-        )
-        source = replace(
-            source,
-            versions=(
-                source.versions[0],
-                content.WritingVersionData(
-                    body=original_body,
-                    origin="original",
-                ),
-            ),
-        )
-        categories = tuple(
-            replace(category, sujets=tuple(
-                source if sujet.slug == source.slug else sujet
-                for sujet in category.sujets
-            ))
-            for category in self.categories
-        )
-        canonical = factories.make_writing_sujet(
-            self.task,
-            slug=source.slug,
-            prompt=source.prompt,
-            versions=(original_body,),
-        )
-        start = original_body.index("Chambre")
-        highlight = Annotation.objects.create(
-            user=self.user,
-            task=self.task,
-            kind=AnnotationKind.HIGHLIGHT,
-            quote="Chambre",
-            source_key=f"writing-sujet:{canonical.pk}:model-1",
-            start_offset=start,
-            end_offset=start + len("Chambre"),
-        )
-
-        self.command._import_writing_sujets(categories, self.task_by_slug)
-        highlight.refresh_from_db()
-        canonical.refresh_from_db()
-        self.assertEqual(
-            highlight.source_key, f"writing-sujet:{canonical.pk}:model-2"
-        )
-        self.assertEqual(canonical.model_versions[1]["body"], original_body)
-        self.assertFalse(
-            Annotation.objects.filter(source_key__startswith="writing-import:").exists()
-        )
+            self.assertEqual(highlights[0].quote, primary_quote)
+            self.assertEqual(highlights[1].quote, "Gas Works Park")
 
     def test_matching_legacy_sujet_keeps_its_identity_and_private_draft(self):
         source = next(
@@ -1281,9 +872,8 @@ class EeWritingPageTests(TestCase):
             started_at=before_reset, latest_at=completion.completed_at,
         )
         retry = SubjectRetry.objects.create(user=self.user, sujet=canonical)
-        edit = WritingResponseOverride.objects.create(
-            user=self.user, sujet=canonical, version_key=model_version_keys(original_models)[0],
-            body="Ma version de cet article.",
+        edit = PersonalWritingResponse.objects.create(
+            user=self.user, sujet=canonical, body="Ma version de cet article.",
         )
         start = self.client.post(reverse("study:ee2_simulation_start"), {"sujet_id": alias.pk})
         attempt = WritingSimulationAttempt.objects.get(user=self.user, sujet=alias)
@@ -1346,10 +936,6 @@ class EeWritingPageTests(TestCase):
         personal = PersonalWritingResponse.objects.create(
             user=self.user, sujet=canonical, body="Ma réponse à conserver.",
         )
-        edit = WritingResponseOverride.objects.create(
-            user=self.user, sujet=canonical, version_key=model_version_keys(canonical.model_versions)[0],
-            body="Mon autre version.",
-        )
         highlight = Annotation.objects.create(
             user=self.user, task=task, kind=AnnotationKind.HIGHLIGHT,
             source_key=f"writing-sujet:{canonical.pk}:personal", quote="Ma réponse",
@@ -1369,7 +955,7 @@ class EeWritingPageTests(TestCase):
         })
         self.assertFalse(WritingSujetCompletion.objects.filter(user=self.user, sujet=canonical).exists())
         self.assertTrue(WritingSujetCompletion.objects.filter(user=other, sujet=canonical).exists())
-        self.assertTrue(WritingResponseOverride.objects.filter(pk=edit.pk, body=edit.body).exists())
+        self.assertTrue(PersonalWritingResponse.objects.filter(pk=personal.pk, body=personal.body).exists())
         self.assertTrue(Annotation.objects.filter(pk=highlight.pk, hidden_on_source=False).exists())
         self.assertTrue(SubjectRetry.objects.filter(pk=retry.pk).exists())
         self.assertEqual(WritingSimulationAttempt.objects.get(user=self.user, sujet=alias).body, draft)
@@ -1735,7 +1321,7 @@ class EeWritingPageTests(TestCase):
                 if tache == 1:
                     self.assertEqual(
                         representative["version_count"],
-                        selected["version_count"] or 1,
+                        selected["version_count"] + 1,
                     )
                 self.assertEqual(representative["source"], selected["source"])
                 self.assertNotContains(page, "publications liées")
@@ -2001,44 +1587,6 @@ class EeWritingPageTests(TestCase):
                 )
                 self.assertNotContains(edit, "Combinaison")
 
-    def test_trimmed_responses_use_plain_headings_for_models_and_personal_answers(self):
-        for theme, count in (("invitations", 9), ("sorties", 8), ("accueil", 5)):
-            sujets = [
-                sujet for sujet in WritingSujet.objects.filter(
-                    task=self.tasks[1], category=theme, is_active=True,
-                )
-                if sujet.model_versions
-            ]
-            self.assertEqual(len(sujets), count)
-            for sujet in sujets:
-                with self.subTest(theme=theme, sujet=sujet.slug):
-                    versions = sujet.model_versions
-                    url = reverse("study:writing_sujet_detail", args=["ee", "tache-1", sujet.pk])
-                    page = self.client.get(url)
-                    self.assertContains(
-                        page, '<div class="spine-label" id="t1-model-label">Réponse</div>',
-                        html=True,
-                    )
-                    self.assertEqual(page.context["primary_version"], versions[0])
-                    self.assertEqual(page.context["other_version_count"], 0)
-                    self.assertNotContains(page, "Voir les autres versions")
-                    personal = PersonalWritingResponse.objects.create(
-                        user=self.user, sujet=sujet, body="Ma réponse choisie reste intacte.",
-                    )
-                    page = self.client.get(url)
-                    self.assertContains(
-                        page, '<div class="spine-label" id="t1-personal-label">Réponse</div>',
-                        html=True,
-                    )
-                    self.assertContains(page, "data-annotation-root", count=1)
-                    self.assertNotContains(page, "Voir la réponse modèle")
-                    self.assertEqual(
-                        page.context["response_copy_texts"],
-                        {"personal": personal.body},
-                    )
-                    sujet.refresh_from_db()
-                    self.assertEqual(sujet.model_versions, versions)
-
     def test_response_controls_are_shared_by_aliases_and_survive_content_import(self):
         task = self.tasks[1]
         mapping = content.ee_writing_canonical_slug_by_slug(1)
@@ -2051,19 +1599,9 @@ class EeWritingPageTests(TestCase):
         original = canonical.versions
         alias_url = reverse("study:writing_sujet_detail", args=["ee", task.slug, alias.pk])
         canonical_url = reverse("study:writing_sujet_detail", args=["ee", task.slug, canonical.pk])
-        card = self.client.get(alias_url).context["model_version_cards"][0]
-        personal = PersonalWritingResponse.objects.create(
-            user=self.user, sujet=canonical, body="Ma réponse principale reste la même.",
-        )
-        self.assertEqual(self.client.post(card["edit_url"], {"body": "Mon autre réponse."}).status_code, 302)
-        self.assertEqual(
-            self.client.get(canonical_url).context["response_copy_texts"][card["copy_key"]],
-            "Mon autre réponse.",
-        )
-        delete_url = reverse(
-            "study:writing_response_delete", args=["ee", task.slug, alias.pk, card["key"]],
-        )
-        self.assertEqual(self.client.post(delete_url).status_code, 302)
+        edit_url = reverse("study:writing_sujet_edit", args=["ee", task.slug, alias.pk])
+        self.assertContains(self.client.get(alias_url), f'href="{edit_url}"')
+        self.assertEqual(self.client.post(edit_url, {"body": "Mon autre réponse."}).status_code, 302)
         Command()._import_writing_sujets(
             content.load_ee_writing_categories(1),
             {"ee/tache-1": task},
@@ -2071,37 +1609,13 @@ class EeWritingPageTests(TestCase):
         )
         for url in (alias_url, canonical_url):
             page = self.client.get(url)
-            self.assertNotIn(card["copy_key"], page.context["response_copy_texts"])
-            self.assertEqual(page.context["personal"].body, personal.body)
+            self.assertEqual(page.context["response_copy_texts"], {
+                "model-1": original[0]["body"], "personal": "Mon autre réponse.",
+            })
+        self.assertEqual(self.client.post(edit_url, {"action": "reset"}).status_code, 302)
+        self.assertEqual(self.client.get(canonical_url).context["response_copy_texts"], {"model-1": original[0]["body"]})
         canonical.refresh_from_db()
         self.assertEqual(canonical.versions, original)
-        override = WritingResponseOverride.objects.get(user=self.user, sujet=canonical)
-        self.assertTrue(override.is_deleted)
-        self.assertEqual(override.body, "Mon autre réponse.")
-
-    def test_untrimmed_themes_and_other_tasks_keep_existing_response_headings(self):
-        for tache, theme in ((1, "voyages"), (2, "travail")):
-            with self.subTest(tache=tache):
-                sujet = factories.make_writing_sujet(
-                    self.tasks[tache], slug=f"heading-control-{tache}", category=theme,
-                    versions=("Cette réponse conserve son intitulé.",),
-                )
-                url = reverse("study:writing_sujet_detail", args=["ee", f"tache-{tache}", sujet.pk])
-                page = self.client.get(url)
-                self.assertContains(
-                    page, '<div class="spine-label" id="t1-model-label">Réponse modèle</div>',
-                    html=True,
-                )
-                PersonalWritingResponse.objects.create(
-                    user=self.user, sujet=sujet, body="Une réponse personnelle inchangée.",
-                )
-                page = self.client.get(url)
-                self.assertContains(
-                    page,
-                    '<div class="spine-label" id="t1-personal-label">'
-                    'Ma version <span class="chip chip--accent">Personnelle</span></div>',
-                    html=True,
-                )
 
     def test_multiline_subject_keeps_its_visible_structure(self):
         task = self.tasks[1]
@@ -2153,10 +1667,9 @@ class EeWritingPageTests(TestCase):
                     {"action": "save", "body": "Ma réponse personnelle partagée."},
                 )
                 self.assertEqual(saved.status_code, 302)
-                edit = WritingResponseOverride.objects.get(user=self.user, sujet__task=task)
+                edit = PersonalWritingResponse.objects.get(user=self.user, sujet__task=task)
                 self.assertEqual(edit.sujet_id, canonical.pk)
                 self.assertEqual(edit.body, "Ma réponse personnelle partagée.")
-                self.assertFalse(PersonalWritingResponse.objects.filter(user=self.user, sujet__task=task).exists())
 
                 detail = self.client.get(
                     reverse(
@@ -2167,7 +1680,7 @@ class EeWritingPageTests(TestCase):
                 self.assertEqual(detail.context["progress_sujet"], canonical)
                 self.assertContains(detail, "Ma réponse personnelle partagée.")
                 self.assertContains(detail, "Sujets équivalents")
-                self.assertContains(detail, "progression sont partagées")
+                self.assertContains(detail, "partagent le même modèle, votre réponse et votre progression")
 
                 completed = self.client.post(
                     completion_url,
@@ -2188,35 +1701,15 @@ class EeWritingPageTests(TestCase):
                     ).exists()
                 )
 
-    def test_each_writing_response_version_has_its_own_plain_text_copy(self):
+    def test_model_and_personal_answer_have_separate_plain_text_copies(self):
         other_user = factories.make_user("other-response-copy-user")
         for tache in (1, 2):
             task = self.tasks[tache]
-            sujets = list(WritingSujet.objects.filter(task=task, is_active=True))
-            sujet = next(
-                (
-                    sujet for sujet in sujets
-                    if len(sujet.model_versions) > 1
-                ),
-                None,
-            )
-            if sujet is None:
-                sujet = sujets[0]
-                sujet.versions = [
-                    *sujet.model_versions,
-                    {
-                        "body": "Une seconde réponse modèle pour vérifier la copie.",
-                        "origin": "author",
-                    },
-                ]
-                sujet.save(update_fields=["versions"])
+            sujet = next(row for row in task.writing_sujets.all() if row.has_model_response)
             PersonalWritingResponse.objects.create(
                 user=other_user, sujet=sujet, body="Réponse privée d'un autre compte."
             )
-            expected = {
-                f"model-{number}": version["body"]
-                for number, version in enumerate(sujet.model_versions, 1)
-            }
+            expected = {"model-1": sujet.model_versions[0]["body"]}
             for has_personal in (False, True):
                 with self.subTest(tache=tache, personal=has_personal):
                     if has_personal:
@@ -2225,7 +1718,6 @@ class EeWritingPageTests(TestCase):
                             user=self.user, sujet=sujet, body=body
                         )
                         expected["personal"] = body
-                        expected.pop("model-1")
                     page = self.client.get(
                         reverse(
                             "study:writing_sujet_detail",
@@ -2319,13 +1811,13 @@ class EeWritingPageTests(TestCase):
                 )
                 self.assertEqual(page.status_code, 200)
                 self.assertEqual(page.context["progress_sujet"], canonical)
-                self.assertEqual(len(page.context["model_versions"]), 1)
+                self.assertEqual(page.context["primary_version"], canonical.model_versions[0])
                 self.assertEqual(
                     page.context["equivalent_sujets"][0]["sujet"], linked
                 )
                 self.assertEqual(page.context["writing_progress"].status, "done")
                 self.assertEqual(
-                    page.context["primary_version"]["body"],
+                    page.context["personal"].body,
                     "Voici ma suggestion pour Barbara.",
                 )
                 self.assertContains(page, "Sujets équivalents")
@@ -2375,7 +1867,7 @@ class EeWritingPageTests(TestCase):
                         if tache == 1:
                             self.assertEqual(
                                 row["version_count"],
-                                len(canonical.model_versions) or int(index % 3 == 1),
+                                len(canonical.model_versions) + int(index % 3 == 1),
                             )
                         self.assertEqual(row["equivalent_count"], len(group.members) - 1)
                         self.assertEqual(

@@ -49,9 +49,9 @@ Ce dossier regroupe les **sujets sources** et l'ensemble des **réponses modèle
   thématique. Il s'agit d'une boîte à outils : on ne copie pas toutes les
   formulations dans une seule réponse. Un titre reste un choix adapté au support,
   pas une exigence générale ; une conclusion reprend la position sans argument neuf.
-- Le corpus étudié est celui des **78 réponses effectives** renvoyées par
-  `parse_ee_tache_three_responses()`, avec les dix remplacements de l'auteur,
-  et non les 138 variantes brutes. Chaque réponse fournit au moins un exemple
+- Le corpus étudié est celui des **78 réponses modèles** renvoyées par
+  `parse_ee_tache_three_responses()`, et non les 138 publications datées.
+  Chaque réponse fournit au moins un exemple
   substantiel ; la couverture ne repose pas sur des titres quasi identiques.
 - Les champs `french`, `usage`, `grammar` et `transfer_prompt` sont rédigés pour
   apprendre à réutiliser un raisonnement. `french` est une formulation adaptée,
@@ -95,9 +95,8 @@ parler de **révision et de repos** ; ceux de juillet, d’**autonomie et d’é
 des chances**. On peut reprendre les mêmes connecteurs, mais pas le même
 raisonnement sans relire les deux documents.
 
-Les 138 blocs mensuels et les dix remplacements de l'auteur utilisent le même
-point de vue pour un sujet canonique donné, sans ajouter de variante. Les titres
-et les documents sources restent inchangés. La synthèse respecte l’ordre des
+Les publications équivalentes partagent le point de vue du sujet canonique.
+Dans les fichiers mensuels, la synthèse respecte l’ordre des
 documents de chaque publication, même s’il est inversé. Les citations et
 traductions des fiches suivent les réponses effectives. Pour s’entraîner, viser
 environ 90 à 100 mots pour l’avis et vérifier aussi le total **titre compris**.
@@ -225,17 +224,14 @@ entre les textes ressort de leur contenu.
   ces empreintes et exige une nouvelle revue. Le membre `canonical`
   est toujours le plus ancien du groupe. Mêmes règles de validation que l'Expression
   orale Tâche 2.
-- `author_responses.json` — **10 réponses rédigées par l'auteur** qui remplacent le
-  modèle fourni. Chaque `content_key` doit être un sujet `canonical` ; les entrées
-  sont classées par ordre de publication. Elles proviennent de sa
-  [banque personnelle EE](https://dot-ear-743.notion.site/2d82e3acbb10809eb5d2c44ed17bccbf?v=3d02e3acbb1080e5878b000c3c0edec0).
+- `responses/<mois>.md` fournit directement le titre, la synthèse et le point
+  de vue du sujet canonique. Il n’y a pas de deuxième banque de réponses.
 
 L'audit d'équivalence de septembre 2026 porte sur les 138 sujets et leurs 276
 champs documentaires, dont deux vides. Il ajoute trois groupes (restauration rapide
 et obésité, bureaux réglables, objets connectés) et étend trois groupes (caméras
 à l'école, réduction du temps de travail, restauration rapide et déchets plastiques).
-Les fichiers sources, les 138 modèles archivés et les dix réponses de l'auteur
-restent inchangés. Les 180 fiches supplémentaires devenues alias utilisent le
+Les 180 fiches supplémentaires devenues alias utilisent le
 mécanisme existant de rapprochement des calendriers de révision.
 
 Seules les paires complètes sont comparées : les sujets de livraison de repas
@@ -303,12 +299,9 @@ n'a été modifié** ; seules les réponses et leurs comptes de mots ont été c
 `Partie 2`) antérieures étaient fausses d'un ou deux mots (Janvier C10, Août C15,
 Novembre C8) et ont été corrigées **sans toucher à la prose**.
 
-`author_responses.json` : la réponse « vols à bas prix » était rattachée à Mars C8,
-devenu alias ; elle est déplacée sur le sujet canonique Janvier C19. Janvier C3 perd
-une concession auto-contradictoire et Janvier C17 ne prétend plus citer
-« plusieurs experts » absents des documents. Les dix réponses effectives utilisent
-désormais le même squelette à deux arguments soutenus que le reste du corpus,
-tout en conservant leurs idées propres.
+La réponse « vols à bas prix » de Mars C8 est rattachée au sujet canonique
+Janvier C19. Janvier C3 perd une concession auto-contradictoire et Janvier C17
+ne prétend plus citer « plusieurs experts » absents des documents.
 
 ## Reproduction
 

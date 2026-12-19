@@ -528,8 +528,8 @@
           "source_field": "position"
         },
         {
-          "french": "Le premier juge la formation et l’expérience indispensables, même quand on réussit ses recettes.",
-          "english": "The first considers training and experience essential, even when someone can follow recipes successfully.",
+          "french": "Le premier estime que la réussite de recettes ne suffit pas et que la formation et l’expérience sont nécessaires.",
+          "english": "The first argues that successfully following recipes is not enough and that training and experience are necessary.",
           "source_key": "ee-tache3:janvier:combinaison-2",
           "source_field": "position"
         },
@@ -546,8 +546,8 @@
           "source_field": "position"
         },
         {
-          "french": "Le premier dénonce la pollution des océans, où les déchets menacent la faune marine et remontent dans la chaîne alimentaire.",
-          "english": "The first condemns ocean pollution, where waste threatens marine wildlife and moves up the food chain.",
+          "french": "Le premier dénonce la pollution des océans, où les déchets menacent la faune marine et peuvent remonter dans la chaîne alimentaire.",
+          "english": "The first condemns ocean pollution, where waste threatens marine life and can move up the food chain.",
           "source_key": "ee-tache3:janvier:combinaison-10",
           "source_field": "position"
         },
@@ -564,8 +564,8 @@
           "source_field": "position"
         },
         {
-          "french": "Le premier met en avant les soins professionnels, les activités et la vie sociale qui évitent l’isolement des aînés.",
-          "english": "The first highlights professional care, activities and social life that prevent older people from becoming isolated.",
+          "french": "Le premier les considère comme une solution adaptée aux personnes âgées, grâce aux soins et à l’encadrement professionnels, et aux activités favorisant leur vie sociale et réduisant l’isolement.",
+          "english": "The first considers them a suitable option for older people thanks to professional care and supervision and activities that encourage social contact and reduce isolation.",
           "source_key": "ee-tache3:aout:combinaison-1",
           "source_field": "position"
         },
@@ -599,8 +599,8 @@
           "source_field": "position"
         },
         {
-          "french": "De son côté, le second présente des cuisiniers formés en ligne qui se sont fait connaître sur les réseaux sociaux. Il cite aussi une amatrice devenue professionnelle, puis auteure de livres de cuisine.",
-          "english": "The second, for its part, describes cooks who trained online and became well known on social media. It also mentions an amateur who turned professional and later wrote cookbooks.",
+          "french": "De son côté, le second présente des cuisiniers autodidactes formés en ligne qui ont connu le succès sur les réseaux sociaux. Il cite aussi une amatrice devenue professionnelle, puis auteure.",
+          "english": "The second, for its part, describes self-taught cooks who learned online and found success on social media. It also mentions an amateur who became a professional cook and later an author.",
           "source_key": "ee-tache3:janvier:combinaison-2",
           "source_field": "position"
         },
@@ -670,20 +670,20 @@
           "source_field": "position"
         },
         {
-          "french": "Le premier estime qu’ils développent l’autonomie et renforcent le lien familial, mais propose de les limiter à quinze minutes par soir.",
-          "english": "The first argues that homework builds independence and strengthens family ties but suggests limiting it to fifteen minutes each evening.",
+          "french": "Le premier estime qu’ils développent l’autonomie et renforcent le lien familial, mais qu’ils devraient être limités à quinze minutes par soir.",
+          "english": "The first argues that homework builds independence and strengthens family ties but should be limited to fifteen minutes per evening.",
           "source_key": "ee-tache3:mars:combinaison-6",
           "source_field": "position"
         },
         {
-          "french": "Le premier affirme que les tablettes et ordinateurs stimulent l’engagement, la créativité et l’autonomie tout en donnant accès à de nombreuses ressources.",
-          "english": "The first states that tablets and computers stimulate engagement, creativity and independence while providing access to many resources.",
+          "french": "Le premier soutient leur utilisation en soulignant leur rôle dans la préparation des élèves à l’avenir ainsi que leurs effets sur l’engagement, la créativité et l’autonomie.",
+          "english": "The first supports using them, highlighting how they prepare pupils for the future and affect engagement, creativity and independence.",
           "source_key": "ee-tache3:mars:combinaison-7",
           "source_field": "position"
         },
         {
-          "french": "Le premier compare les zoos à des prisons qui privent les animaux sauvages de liberté et de leur milieu naturel.",
-          "english": "The first compares zoos to prisons that deprive wild animals of their freedom and natural habitat.",
+          "french": "Le premier critique la présence d’animaux sauvages dans les zoos, qu’il considère comme des prisons, et souligne leur besoin de nature et de liberté.",
+          "english": "The first criticises keeping wild animals in zoos, which it views as prisons, and stresses their need for a natural environment and freedom.",
           "source_key": "ee-tache3:mai:combinaison-2",
           "source_field": "position"
         },
@@ -759,8 +759,8 @@
           "source_field": "position"
         },
         {
-          "french": "En revanche, le second met en avant les soins et les naissances plus nombreuses en captivité, qui peuvent contribuer à sauver des espèces menacées.",
-          "english": "By contrast, the second highlights the care provided and the higher number of births in captivity, which can help save endangered species.",
+          "french": "En revanche, le second met en avant les soins et l’augmentation du nombre de reproductions dans les zoos, qui peuvent contribuer à sauver des espèces menacées.",
+          "english": "By contrast, the second highlights the care animals receive and increased breeding in zoos, which can help save endangered species.",
           "source_key": "ee-tache3:mai:combinaison-2",
           "source_field": "position"
         },

@@ -16,10 +16,9 @@ from study.catalogue import registry as catalogue
 from study.catalogue import loader as content
 from study.management.commands.import_content import Command
 from study.models import (
-    Annotation, AnnotationKind, PersonalWritingResponse, WritingResponseOverride,
+    Annotation, AnnotationKind, PersonalWritingResponse,
     WritingSujet, WritingSujetCompletion,
 )
-from study.expression.ee.responses import model_version_keys
 
 from . import factories
 
@@ -180,7 +179,7 @@ class WritingHintsContentTests(SimpleTestCase):
         expected_topics = {
             "janvier-combinaison-1": (
                 "Anna", "week-end", "TCAT", "marchés", "1,50 $", "ponctuelle",
-                "Taxis", "application", "Lime", "combiner bus et vélo",
+                "Taxis", "application", "location", "pistes cyclables", "combiner bus et vélo",
             ),
             "janvier-combinaison-3": (
                 "Mehdi", "Ithaca", "TCAT", "1,50 $", "abonnement", "ponctuel",
@@ -273,21 +272,19 @@ class WritingHintsViewTests(TestCase):
                 self.assertNotContains(page, "<dt>Réponses modèles</dt>")
                 self.assertNotContains(page, "subject-progress-control__help")
 
-    def test_personal_answers_edits_deletions_and_annotations_remain_private_and_unchanged(self):
+    def test_personal_answers_and_annotations_remain_private_and_unchanged(self):
         canonical = WritingSujet.objects.get(task=self.task, slug="janvier-combinaison-2")
         alias = WritingSujet.objects.get(task=self.task, slug="mars-combinaison-12")
         personal = PersonalWritingResponse.objects.create(
             user=self.user, sujet=canonical, body="Bonjour, voici mon message personnel à conserver.",
         )
         WritingSujetCompletion.objects.create(user=self.user, sujet=canonical)
-        key = model_version_keys(canonical.model_versions)[0]
-        WritingResponseOverride.objects.create(user=self.user, sujet=canonical, version_key=key, is_deleted=True)
         Annotation.objects.create(
             user=self.user, task=self.task, kind=AnnotationKind.HIGHLIGHT,
             source_path=self.url(alias), source_key=f"writing-sujet:{canonical.pk}:personal",
             quote="mon message personnel", start_offset=15, end_offset=35,
         )
-        tracked = (WritingSujet, PersonalWritingResponse, WritingResponseOverride, WritingSujetCompletion, Annotation)
+        tracked = (WritingSujet, PersonalWritingResponse, WritingSujetCompletion, Annotation)
         before = {model: list(model.objects.order_by("pk").values()) for model in tracked}
         expected = catalogue.ee_tache_one_subject_hints()[canonical.slug]
         for sujet in (canonical, alias):
@@ -296,11 +293,13 @@ class WritingHintsViewTests(TestCase):
                 self.assertIs(page.context["subject_hints"], expected)
                 self.assertTrue(page.context["explicitly_completed"])
                 self.assertContains(page, personal.body)
-                self.assertEqual(page.context["response_copy_texts"], {"personal": personal.body})
-                self.assertNotContains(page, "data-writing-response-delete")
+                self.assertEqual(page.context["response_copy_texts"], {
+                    "personal": personal.body, "model-1": canonical.model_versions[0]["body"],
+                })
+                self.assertContains(page, "data-writing-response-delete", count=1)
         self.assertEqual(before, {model: list(model.objects.order_by("pk").values()) for model in tracked})
         other = factories.make_user("other-writing-pistes")
-        WritingResponseOverride.objects.create(user=other, sujet=canonical, version_key=key, body="Mon modèle modifié.")
+        PersonalWritingResponse.objects.create(user=other, sujet=canonical, body="Mon modèle modifié.")
         self.client.force_login(other)
         page = self.client.get(self.url(alias))
         self.assertIs(page.context["subject_hints"], expected)
@@ -314,7 +313,7 @@ class WritingHintsViewTests(TestCase):
         with patch("study.views.library.catalogue.ee_tache_one_subject_hints", return_value={sujet.slug: ()}):
             baseline = self.client.get(self.url(sujet))
         roots = re.compile(
-            r'<div\s+class="t1-response__body markdown-prose"\s+data-annotation-root\s+data-annotation-source-key="([^"]+)">(.*?)</div>',
+            r'<div\s+class="t1-response__body markdown-prose"[^>]*\bdata-annotation-root\s+data-annotation-source-key="([^"]+)">(.*?)</div>',
             re.S,
         )
         annotated = roots.findall(page.content.decode())
@@ -325,17 +324,12 @@ class WritingHintsViewTests(TestCase):
         for control in ("data-writing-response-edit", "data-writing-response-delete", "data-response-copy"):
             self.assertEqual(page.content.count(control.encode()), baseline.content.count(control.encode()))
 
-    def test_housing_equivalents_preserve_personal_answers_and_overrides(self):
+    def test_housing_equivalents_preserve_personal_answers_and_model(self):
         canonical = WritingSujet.objects.get(task=self.task, slug="aout-combinaison-14")
         personal = PersonalWritingResponse.objects.create(
             user=self.user, sujet=canonical, body="Ma recherche personnelle de colocataire.",
         )
-        WritingResponseOverride.objects.create(
-            user=self.user, sujet=canonical,
-            version_key=model_version_keys(canonical.model_versions)[0],
-            body="Mon modèle modifié reste inchangé.",
-        )
-        tracked = (WritingSujet, PersonalWritingResponse, WritingResponseOverride)
+        tracked = (WritingSujet, PersonalWritingResponse)
         before = {model: list(model.objects.order_by("pk").values()) for model in tracked}
         expected = catalogue.ee_tache_one_subject_hints()[canonical.slug]
         for slug in ("aout-combinaison-14", "aout-combinaison-16", "novembre-combinaison-11"):
@@ -345,20 +339,15 @@ class WritingHintsViewTests(TestCase):
                 self.assertEqual(page.status_code, 200)
                 self.assertIs(page.context["subject_hints"], expected)
                 self.assertEqual(page.context["response_copy_texts"]["personal"], personal.body)
-                self.assertIn("Mon modèle modifié reste inchangé.", page.context["response_copy_texts"].values())
+                self.assertEqual(page.context["response_copy_texts"]["model-1"], canonical.model_versions[0]["body"])
         self.assertEqual(before, {model: list(model.objects.order_by("pk").values()) for model in tracked})
 
     def test_transport_publications_preserve_answers_highlights_and_completion(self):
-        tracked = (WritingSujet, PersonalWritingResponse, WritingResponseOverride, WritingSujetCompletion, Annotation)
+        tracked = (WritingSujet, PersonalWritingResponse, WritingSujetCompletion, Annotation)
         for slug, publications in (("janvier-combinaison-1", 3), ("janvier-combinaison-3", 4)):
             canonical = WritingSujet.objects.get(task=self.task, slug=slug)
             personal = PersonalWritingResponse.objects.create(
                 user=self.user, sujet=canonical, body="Ma réponse personnelle sur les transports.",
-            )
-            override = WritingResponseOverride.objects.create(
-                user=self.user, sujet=canonical,
-                version_key=model_version_keys(canonical.model_versions)[0],
-                body="Mon modèle de transport modifié reste inchangé.",
             )
             WritingSujetCompletion.objects.create(user=self.user, sujet=canonical)
             start = personal.body.index("transports")
@@ -379,7 +368,7 @@ class WritingHintsViewTests(TestCase):
                     self.assertIs(page.context["subject_hints"], expected)
                     self.assertTrue(page.context["explicitly_completed"])
                     self.assertEqual(page.context["response_copy_texts"]["personal"], personal.body)
-                    self.assertIn(override.body, page.context["response_copy_texts"].values())
+                    self.assertEqual(page.context["response_copy_texts"]["model-1"], canonical.model_versions[0]["body"])
             self.assertEqual(before, {model: list(model.objects.order_by("pk").values()) for model in tracked})
 
     def test_unrequested_themes_custom_sujets_and_ee2_keep_their_existing_page(self):

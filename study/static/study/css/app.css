@@ -15841,18 +15841,6 @@ html[data-collection-view-mode="table"]
 .t1-response__body p { margin: 0 0 0.7rem; }
 .t1-response__body p:last-child { margin-bottom: 0; }
 
-.t1-versions { border: 1px solid var(--border); border-radius: 12px; background: var(--surface); }
-.t1-versions__summary {
-  cursor: pointer;
-  padding: 0.75rem 1rem;
-  font-weight: 600;
-  color: var(--primary);
-  list-style: none;
-}
-.t1-versions__summary::-webkit-details-marker { display: none; }
-.t1-versions__summary:hover { opacity: 0.82; }
-.t1-versions__list { display: flex; flex-direction: column; gap: 0.7rem; padding: 0 0.7rem 0.7rem; }
-
 .t1-edit-form__textarea {
   width: 100%;
   min-height: 18rem;

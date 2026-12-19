@@ -619,6 +619,7 @@ class TacheTwoDialogueViewTests(TestCase):
         self.assertIn(str(escape(dialogue.note)), practice["front_html"])
         self.assertEqual(practice["back_html"].count("data-tache-two-question"), 8)
         self.assertEqual(editor.context["question_formset"].total_form_count(), 8)
+        self.assertNotContains(editor, "Version personnelle")
         self.assertContains(editor, 'name="opening"')
         self.assertContains(editor, 'name="closing"')
         self.assertContains(editor, 'name="prompt_note"', count=1)
@@ -652,6 +653,7 @@ class TacheTwoDialogueViewTests(TestCase):
         editor = self.client.get(self.edit_url)
         practice = self.review()
         self.assertContains(detail, "Quand puis-je passer ?")
+        self.assertContains(editor, "Version personnelle")
         self.assertIn("Quand puis-je passer ?", practice["back_html"])
         self.assertIn(str(escape(catalogue.tache_two_dialogues()[self.prompt.content_key].note)), practice["front_html"])
         for html in (detail.content.decode(), editor.content.decode(), practice["back_html"]):
@@ -810,8 +812,7 @@ class TacheTwoDialogueViewTests(TestCase):
         self.assertEqual(personal.nuance, note)
 
         self.assertEqual(self.client.post(self.edit_url, self.question_payload("")).status_code, 302)
-        personal.refresh_from_db()
-        self.assertEqual(personal.nuance, "")
+        self.assertFalse(PersonalResponse.objects.filter(pk=personal.pk).exists())
         detail = self.client.get(self.detail_url)
         self.assertContains(detail, str(escape(self.dialogue.note)))
         self.assertNotContains(detail, note)

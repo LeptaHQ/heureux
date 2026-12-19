@@ -11,10 +11,9 @@ from study.models import Annotation, AnnotationKind, PersonalWritingResponse, Wr
 from study.notes.anchors import AnnotationRootText, _move_anchor, _project_unchanged_annotation
 from study.expression.eo.annotations import current_anchor
 from study.templatetags.study_markdown import render_markdown_prose
-from study.expression.ee.responses import overrides_by_sujet, replaced_model_key, writing_model_versions
 
 
-WRITING_KEY = re.compile(r"writing-sujet:(?P<sujet>\d+):(?P<version>personal|model-[1-9]\d*)")
+WRITING_KEY = re.compile(r"writing-sujet:(?P<sujet>\d+):(?P<version>personal|model-1)")
 
 
 class WritingSourceChanged(Exception):
@@ -95,7 +94,7 @@ def preserve_edited_writing_annotations(user, sujet, key, before_body, after_bod
 def preserve_writing_response_annotations(user, source_filter, *, ee2_sujet_id=None):
     """Recover unchanged selections from a former copy; retain all other Notes."""
     if ee2_sujet_id is not None:
-        # Match the order of response edits and adoption: subject, then annotations.
+        # Match the order of response edits: subject, then annotations.
         WritingSujet.objects.select_for_update(no_key=True).only("pk").filter(pk=ee2_sujet_id).first()
         source_filter &= Q(source_key__startswith=f"writing-sujet:{ee2_sujet_id}:")
     annotations = list(
@@ -117,35 +116,25 @@ def preserve_writing_response_annotations(user, source_filter, *, ee2_sujet_id=N
         item.sujet_id: item
         for item in PersonalWritingResponse.objects.filter(user=user, sujet__in=sujets)
     }
-    overrides = overrides_by_sujet(user, [sujet.pk for sujet in sujets])
     unresolved = set()
     for sujet in sujets:
-        versions = writing_model_versions(sujet, overrides.get(sujet.pk, {}))
-        bodies = {f"model-{item['number']}": item["content"]["body"] for item in versions}
+        bodies = {"model-1": version["body"] for version in sujet.model_versions}
         own = personal.get(sujet.pk)
-        replaced = replaced_model_key(
-            sujet.model_versions, overrides.get(sujet.pk, {}), has_personal=own is not None,
-        )
         if own is not None:
             bodies["personal"] = own.body
         rendered = {}
         for annotation, version in grouped[sujet.pk]:
             if annotation.task_id not in {None, sujet.task_id}:
                 continue
-            target_version = "personal" if version == "model-1" and replaced else version
-            body = bodies.get(target_version)
-            if body is None:
+            body = bodies.get(version)
+            if body is None or not annotation.quote:
                 continue
-            target = f"writing-sujet:{sujet.pk}:{target_version}"
-            if not annotation.quote and annotation.kind == AnnotationKind.NOTE:
-                _save_anchor(annotation, {"source_key": target})
-                continue
-            if target_version not in rendered:
-                rendered[target_version] = rendered_writing_body(body)
-            text = rendered[target_version]
+            if version not in rendered:
+                rendered[version] = rendered_writing_body(body)
+            text = rendered[version]
             offsets = current_anchor(annotation, text)
             if offsets is None:
                 unresolved.add(annotation.pk)
                 continue
-            _save_anchor(annotation, _anchor_values(target, text, offsets))
+            _save_anchor(annotation, _anchor_values(annotation.source_key, text, offsets))
     return unresolved

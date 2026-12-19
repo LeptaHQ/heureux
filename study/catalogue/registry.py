@@ -126,6 +126,12 @@ def tache_three_prompt_notes() -> Mapping[str, TacheThreePromptNote]:
 
 
 @lru_cache(maxsize=1)
+def eo_tache_one_model() -> str:
+    path = content.EO_TACHE_ONE_QUESTION_BANK_DIR / "presentation.md"
+    return path.read_text(encoding="utf-8").strip()
+
+
+@lru_cache(maxsize=1)
 def ee_tache_one_subject_hints() -> Mapping[str, tuple[content.SubjectHintData, ...]]:
     return MappingProxyType(
         content.load_ee_tache_one_subject_hints(categories=ee_writing_categories(1))
@@ -213,6 +219,7 @@ def clear_catalogue_cache() -> None:
     tache_three_models.cache_clear()
     tache_three_public_models.cache_clear()
     tache_three_prompt_notes.cache_clear()
+    eo_tache_one_model.cache_clear()
     ee_tache_one_subject_hints.cache_clear()
     task_memoires.cache_clear()
     eo_tache_three_family_labels.cache_clear()
@@ -224,4 +231,3 @@ def clear_catalogue_cache() -> None:
     ee_tache_three_sources_by_key.cache_clear()
     ee_writing_sources_by_slug.cache_clear()
     content.ee_writing_canonical_slug_by_slug.cache_clear()
-    content._load_default_ee_tache_three_author_responses.cache_clear()

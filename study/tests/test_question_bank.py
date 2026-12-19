@@ -2029,13 +2029,28 @@ class EoTacheOneResponseViewTests(TestCase):
                     nav.index(f'href="{self.questions_url}">Questions</a>'),
                 )
 
-    def test_empty_response_tab_opens_the_editor(self):
+    def test_response_tab_and_offline_pack_share_the_model_without_a_personal_copy(self):
         response = self.client.get(self.url)
 
         self.assertEqual(response.status_code, 200)
         self.assertTemplateUsed(response, "study/expression/eo/tache_1/eo_tache_one_response.html")
-        self.assertTrue(response.context["editing"])
+        self.assertFalse(response.context["editing"])
         self.assertIsNone(response.context["personal_response"])
+        model = catalogue.eo_tache_one_model()
+        self.assertEqual(response.context["word_count"], _ee_word_count(model))
+        self.assertContains(response, "Réponse modèle")
+        self.assertContains(response, 'data-annotation-source-key="response:eo:tache-1:model"')
+        self.assertContains(response, 'data-speech-private="false"')
+        self.assertContains(response, 'aria-label="Copier la réponse modèle"')
+        self.assertNotContains(response, 'name="body"')
+        self.assertNotContains(response, 'value="delete"')
+        offline = reverse("study:offline_theme", args=["eo", "tache-1", "entretien"])
+        presentation = self.client.get(offline).json()["items"][0]
+        self.assertEqual(presentation["url"], self.url)
+        for paragraph in model.split("\n\n"):
+            self.assertContains(response, paragraph)
+            self.assertIn(paragraph, presentation["html"])
+        self.assertFalse(PersonalTaskResponse.objects.exists())
         self.assertContains(
             response,
             f'<a class="is-active" href="{self.url}">Réponse</a>',
@@ -2046,15 +2061,24 @@ class EoTacheOneResponseViewTests(TestCase):
             f'<a class="is-active" href="{self.questions_url}">Questions</a>',
             html=True,
         )
+
+    def test_unchanged_model_does_not_create_an_override(self):
+        response = self.client.get(self.url, {"modifier": "1"})
+        model = catalogue.eo_tache_one_model()
+        self.assertTrue(response.context["editing"])
+        self.assertEqual(response.context["body_value"], model)
         self.assertContains(response, 'name="body"')
         self.assertContains(
             response,
             f'maxlength="{PERSONAL_TASK_RESPONSE_MAX_LENGTH}"',
         )
         self.assertContains(response, '<input type="hidden" name="action" value="save">', html=True)
-        self.assertNotContains(response, ">Annuler</a>")
+        self.assertContains(response, ">Annuler</a>")
         self.assertNotContains(response, "Durée estimée</dt>")
         self.assertNotContains(response, 'value="delete"')
+        saved = self.client.post(self.url, {"body": model.replace("\n", "\r\n")})
+        self.assertRedirects(saved, self.url)
+        self.assertFalse(PersonalTaskResponse.objects.exists())
 
     def test_saving_a_response_shows_it_ready_to_practise(self):
         body = (
@@ -2155,7 +2179,7 @@ class EoTacheOneResponseViewTests(TestCase):
         )
 
     def test_editor_is_not_an_annotation_root(self):
-        response = self.client.get(self.url)
+        response = self.client.get(self.url, {"modifier": "1"})
 
         self.assertEqual(response.context["annotation_task"], self.task)
         self.assertNotContains(response, "data-annotation-root")
@@ -2239,7 +2263,7 @@ class EoTacheOneResponseViewTests(TestCase):
         self.assertContains(task_notes, "Citer Interstellar.")
 
     def test_editor_explains_markdown_support(self):
-        response = self.client.get(self.url)
+        response = self.client.get(self.url, {"modifier": "1"})
 
         self.assertContains(response, 'aria-describedby="eo1-response-hint"')
         self.assertContains(response, "Markdown pris en charge")
@@ -2318,7 +2342,7 @@ class EoTacheOneResponseViewTests(TestCase):
             PERSONAL_TASK_RESPONSE_MAX_LENGTH - 1,
         )
 
-    def test_deleting_the_response_reopens_the_editor(self):
+    def test_deleting_the_response_restores_the_shared_model(self):
         PersonalTaskResponse.objects.create(
             user=self.user,
             task=self.task,
@@ -2336,7 +2360,8 @@ class EoTacheOneResponseViewTests(TestCase):
             PersonalTaskResponse.objects.filter(user=self.user).exists()
         )
         page = self.client.get(f"{self.url}?deleted=1")
-        self.assertTrue(page.context["editing"])
+        self.assertFalse(page.context["editing"])
+        self.assertEqual(page.context["body_value"], catalogue.eo_tache_one_model())
         self.assertContains(page, "Votre réponse a été supprimée.")
 
     def test_unknown_actions_and_methods_are_rejected(self):
@@ -2358,7 +2383,8 @@ class EoTacheOneResponseViewTests(TestCase):
         response = self.client.get(self.url)
         self.client.post(self.url, {"action": "delete"})
 
-        self.assertTrue(response.context["editing"])
+        self.assertFalse(response.context["editing"])
+        self.assertEqual(response.context["body_value"], catalogue.eo_tache_one_model())
         self.assertNotContains(response, "Présentation d’un autre utilisateur.")
         self.assertTrue(
             PersonalTaskResponse.objects.filter(user=other_user).exists()

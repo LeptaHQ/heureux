@@ -45,7 +45,7 @@
         {% with number=forloop.counter|stringformat:"s" %}
           {% if answer.audio %}{% include "study/audio/partials/timed_player.html" with audio=answer.audio player_id="offline-player-"|add:number only %}{% endif %}
           <section class="card section-card">
-            <h2 class="spine-label">{% if answer.personal %}Ma version{% elif forloop.first %}Réponse modèle{% else %}Version {{ forloop.counter }}{% endif %}</h2>
+            <h2 class="spine-label">{% if answer.personal %}Ma réponse{% else %}Réponse modèle{% endif %}</h2>
             <div class="t1-response__body markdown-prose" id="offline-player-{{ number }}-text">{{ answer.body|markdown_prose }}</div>
             <p class="muted">{{ answer.body|french_wordcount }} mots</p>
           </section>
@@ -65,7 +65,7 @@
         {% if comparison.documents_identical %}<p class="muted">Les deux documents publiés sont identiques.</p>{% endif %}
       </section>
       <section class="card section-card">
-        <h2 class="spine-label">{% if response_content.is_personal %}Ma version{% else %}Réponse{% endif %}</h2>
+        <h2 class="spine-label">{% if response_content.is_personal %}Ma réponse{% else %}Réponse modèle{% endif %}</h2>
         {% if response_content.reformulation %}<h3>{{ response_content.reformulation }}</h3>{% endif %}
         {% if response_content.position %}
           <h3 class="spine-label">Synthèse</h3>

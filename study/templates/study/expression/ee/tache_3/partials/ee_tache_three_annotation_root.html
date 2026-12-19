@@ -11,7 +11,7 @@
 
       {% if ee_response_copy_text %}
         <section class="card section-card section-card--ee-response" aria-label="Réponse complète" data-read-aloud-scope><header class="ee-response-card__head" data-annotation-exclude>
-            <div class="spine-label">Réponse</div>
+            <div class="spine-label">{% if response_content.is_personal %}Ma réponse{% else %}Réponse modèle{% endif %}</div>
             <div class="ee-response-card__title-row">
               <div>
                 {% if response_content.reformulation %}<h2 class="spine-text">{{ response_content.reformulation }}</h2>{% endif %}
@@ -28,7 +28,7 @@
               </div>
             </div>
           </header><div class="ee-response-card__parts" data-read-aloud-text data-read-aloud-value="{{ ee_response_copy_text }}" {% speech_attrs ee_response_copy_text private=response_content.is_personal %} lang="fr">{% if response_content.position %}<section class="ee-response-part section-card--ee-synthese">
-          <div class="spine-label">Partie 1 — Synthèse <span class="spine-count">· {{ response_content.position|french_wordcount }} mots</span>{% if ee_response_origin == "author" %} <span class="chip chip--accent">Version de l’auteur</span>{% endif %}</div>
+          <div class="spine-label">Partie 1 — Synthèse <span class="spine-count">· {{ response_content.position|french_wordcount }} mots</span></div>
           <p class="spine-text">{{ response_content.position }}</p>
         </section>
       {% endif %}

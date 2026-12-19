@@ -330,9 +330,8 @@ class EO3ResponseEditTests(TestCase):
         self.assertEqual(self.save(self.edited_example(self.model)).pk, personal.pk)
 
     def test_editor_starts_with_model_and_labels_position_as_pistes_metadata(self):
-        page = self.client.get(reverse(
-            "study:edit_response", args=["eo", "tache-3", self.prompt.pk],
-        ))
+        url = reverse("study:edit_response", args=["eo", "tache-3", self.prompt.pk])
+        page = self.client.get(url)
         self.assertEqual(page.context["form"]["position_claire"].value(), self.model.position_claire)
         self.assertContains(page, "Enregistrer la réponse")
         self.assertNotContains(page, "Enregistrer ma version")
@@ -346,6 +345,8 @@ class EO3ResponseEditTests(TestCase):
             page.content.index(b'for="id_position"'),
         )
         self.assertTrue(page.context["form"]["reformulation"].is_hidden)
+        saved = self.client.post(url, {field.name: field.value() for field in page.context["form"]})
+        self.assertRedirects(saved, prompt_detail_url(self.prompt), fetch_redirect_response=False)
         self.assertFalse(PersonalResponse.objects.exists())
 
     def test_position_is_in_pistes_not_the_spoken_answer_for_models_and_edits(self):

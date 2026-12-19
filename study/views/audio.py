@@ -21,7 +21,7 @@ from study.audio.pins import AudioPinError
 from study.audio.voice_previews import voice_preview_metadata
 from study.db.querysets import published_writing_sujets
 from study.expression.ee import audio as writing_audio
-from study.expression.ee.responses import overrides_by_sujet, visible_writing_models, writing_subject_navigation
+from study.expression.ee.responses import writing_model_versions, writing_subject_navigation
 from study.expression.eo.tache_3.audio import (
     ELEVENLABS_ID, NarrationError, NarrationSource, PreSynthesisRejection, SAMPLE_GROUP,
     matching_public_narration, narration_presentation,
@@ -59,7 +59,7 @@ def _ee2_subjects():
     )
 
 
-def _ee2_audio_sources(sujets, canonical_slugs, user, *, primary_only=False):
+def _ee2_audio_sources(sujets, canonical_slugs, user):
     def canonical_slug(sujet):
         return canonical_slugs.get(sujet.slug, sujet.slug)
 
@@ -69,7 +69,6 @@ def _ee2_audio_sources(sujets, canonical_slugs, user, *, primary_only=False):
         )
     }
     ids = [row.pk for row in canonicals.values()]
-    overrides = overrides_by_sujet(user, ids)
     personals = {
         personal.sujet_id: personal for personal in PersonalWritingResponse.objects.filter(
             user=user, sujet_id__in=ids,
@@ -81,9 +80,7 @@ def _ee2_audio_sources(sujets, canonical_slugs, user, *, primary_only=False):
         if canonical is None:
             continue
         personal = personals.get(canonical.pk)
-        cards = visible_writing_models(canonical, overrides.get(canonical.pk, {}), has_personal=personal is not None)
-        if primary_only:
-            cards = () if personal is not None else cards[:1]
+        cards = writing_model_versions(canonical)
         result[sujet.pk] = writing_audio.response_sources(sujet, canonical, cards, personal, user.pk)
     return result
 
@@ -95,18 +92,19 @@ def ee2_audio_playlist(request, sujet_id):
     sujets = _ee2_subjects()
     selected = get_object_or_404(sujets.defer("versions"), pk=sujet_id)
     canonical = ee_writing_canonical_slug_by_slug(2)
-    items, start = writing_subject_navigation(
+    items, start, _ = writing_subject_navigation(
         selected, canonical, deduplicate=request.GET.get("deduplicate", "1") == "1",
     )
     remaining = items[start - 1:]
-    sources = _ee2_audio_sources(remaining, canonical, request.user, primary_only=True)
+    sources = _ee2_audio_sources(remaining, canonical, request.user)
+    ready = saved_narrations(
+        [source for group in sources.values() for source in group.values()], require_journal=True,
+    )
+    # Prefer the learner's take, but don't skip a recorded model for an unrecorded draft.
     candidates = [
-        (position, item, next(iter(sources.get(item.pk, {}).values()), None))
+        (position, item, next((s for s in sources.get(item.pk, {}).values() if s in ready), None))
         for position, item in enumerate(remaining, start)
     ]
-    ready = saved_narrations(
-        [source for _, _, source in candidates if source is not None], require_journal=True,
-    )
     return _audio_json({
         "theme": selected.category_label,
         "start_position": start,
@@ -120,7 +118,7 @@ def ee2_audio_playlist(request, sujet_id):
                 "audio_url": writing_audio.recording_url(source, ready[source].recording.pk),
                 "previous_version": not ready[source].matches_text,
             }
-            for position, item, source in candidates if source in ready
+            for position, item, source in candidates if source is not None
         ],
     })
 

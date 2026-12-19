@@ -130,8 +130,6 @@
         mark.fraction < 0 || mark.fraction >= 1) return;
     var paragraph = paragraphs[mark.paragraph];
     if (!paragraph) return;
-    var versions = paragraph.closest("details.t1-versions");
-    if (versions) versions.open = true;
     var box = paragraph.getBoundingClientRect();
     if (box.height) window.scrollBy(0, box.top + mark.fraction * box.height - nav.offsetHeight - 12);
   }

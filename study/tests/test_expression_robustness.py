@@ -11,11 +11,10 @@ from study.models import (
     PersonalWritingResponse,
     PhraseTier,
     ReviewLog,
-    WritingResponseOverride,
+    WritingSujetAdoptedActivity,
     WritingSujetCompletion,
 )
 from study.views.library import _learning_activity, _stats_scope_cards
-from study.expression.ee.responses import model_version_keys
 
 from . import factories
 
@@ -197,21 +196,15 @@ class ExpressionEditorContractTests(TestCase):
         self.assertFalse(PersonalResponse.objects.filter(user=self.user).exists())
 
     def test_writing_reset_cannot_remove_the_only_remaining_response(self):
-        for versions in ((), ("Shared answer",)):
-            with self.subTest(versions=versions):
-                sujet = factories.make_writing_sujet(versions=versions)
-                personal = PersonalWritingResponse.objects.create(
-                    user=self.user, sujet=sujet, body="My only remaining answer",
-                )
-                for key in model_version_keys(sujet.model_versions):
-                    WritingResponseOverride.objects.create(
-                        user=self.user, sujet=sujet, version_key=key, is_deleted=True,
-                    )
-                url = reverse("study:writing_sujet_edit", args=["ee", "tache-1", sujet.pk])
-                result = self.client.post(url, {"action": "reset"})
-                self.assertEqual(result.status_code, 400)
-                personal.refresh_from_db()
-                self.assertEqual(personal.body, "My only remaining answer")
+        sujet = factories.make_writing_sujet(versions=())
+        personal = PersonalWritingResponse.objects.create(
+            user=self.user, sujet=sujet, body="My only remaining answer",
+        )
+        url = reverse("study:writing_sujet_edit", args=["ee", "tache-1", sujet.pk])
+        result = self.client.post(url, {"action": "reset"})
+        self.assertEqual(result.status_code, 400)
+        personal.refresh_from_db()
+        self.assertEqual(personal.body, "My only remaining answer")
 
 
 class WritingLearningActivityTests(TestCase):
@@ -227,11 +220,8 @@ class WritingLearningActivityTests(TestCase):
             sujet = factories.make_writing_sujet(task)
             for user in (self.user, self.other):
                 PersonalWritingResponse.objects.create(user=user, sujet=sujet, body="My main answer")
-                WritingResponseOverride.objects.create(
-                    user=user, sujet=sujet, version_key="edited", body="My alternative answer",
-                )
-                WritingResponseOverride.objects.create(
-                    user=user, sujet=sujet, version_key="hidden", is_deleted=True,
+                WritingSujetAdoptedActivity.objects.create(
+                    user=user, sujet=sujet, started_at=timezone.now(), latest_at=timezone.now(),
                 )
                 WritingSujetCompletion.objects.create(user=user, sujet=sujet)
 
@@ -262,9 +252,9 @@ class WritingLearningActivityTests(TestCase):
         PersonalWritingResponse.objects.filter(
             user=self.user, sujet__task=self.first_task,
         ).update(updated_at=old_day)
-        WritingResponseOverride.objects.filter(
-            user=self.user, sujet__task=self.first_task, version_key="edited",
-        ).update(updated_at=previous_day)
+        WritingSujetAdoptedActivity.objects.filter(
+            user=self.user, sujet__task=self.first_task,
+        ).update(started_at=old_day, latest_at=previous_day)
         WritingSujetCompletion.objects.filter(
             user=self.user, sujet__task=self.first_task,
         ).update(completed_at=previous_day)
@@ -278,7 +268,7 @@ class WritingLearningActivityTests(TestCase):
     def test_activity_sources_are_batched_for_every_scope_in_one_query(self):
         now = timezone.now()
         PersonalWritingResponse.objects.update(updated_at=now)
-        WritingResponseOverride.objects.update(updated_at=now)
+        WritingSujetAdoptedActivity.objects.update(latest_at=now)
         WritingSujetCompletion.objects.update(completed_at=now)
         for scope, total in (
             ({}, 6),
@@ -364,7 +354,7 @@ class WritingLearningActivityTests(TestCase):
         PersonalWritingResponse.objects.filter(
             user=self.user, sujet__task=self.second_task,
         ).update(updated_at=cutoff)
-        WritingResponseOverride.objects.filter(user=self.user).update(updated_at=now)
+        WritingSujetAdoptedActivity.objects.filter(user=self.user).update(latest_at=now)
         WritingSujetCompletion.objects.filter(user=self.user).update(completed_at=now)
         with timezone.override("America/Los_Angeles"):
             with self.assertNumQueries(1):

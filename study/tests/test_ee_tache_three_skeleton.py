@@ -155,7 +155,7 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
             source["ee-tache3:decembre:combinaison-15"].synthese,
         )
         self.assertIn(
-            "Il cite aussi une amatrice devenue professionnelle, puis auteure de livres de cuisine",
+            "Il cite aussi une amatrice devenue professionnelle, puis auteure",
             effective["ee-tache3:janvier:combinaison-2"].position,
         )
         self.assertNotIn(

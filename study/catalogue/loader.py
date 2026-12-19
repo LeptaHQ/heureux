@@ -66,13 +66,9 @@ EE_TACHE_THREE_DIR = EE_CONTENT_DIR / "tache_3"
 EE_TACHE_THREE_RESPONSES_DIR = EE_TACHE_THREE_DIR / "responses"
 EE_TACHE_THREE_SUBJECTS_DIR = EE_TACHE_THREE_DIR / "subjects"
 EE_TACHE_THREE_MEMOIRES_DIR = EE_TACHE_THREE_DIR / "memoires"
-EE_TACHE_THREE_AUTHOR_RESPONSES_PATH = (
-    EE_TACHE_THREE_DIR / "author_responses.json"
-)
 
 EE_TACHE_ONE_TASK = ("ee", "tache-1")
 EE_TACHE_ONE_DIR = EE_CONTENT_DIR / "tache_1"
-EE_TACHE_ONE_SUJETS_PATH = EE_TACHE_ONE_DIR / "sujets.json"
 EE_TACHE_ONE_SUBJECT_HINTS_PATH = EE_TACHE_ONE_DIR / "hints.json"
 EE_TACHE_ONE_HINT_THEMES = frozenset({"invitations", "sorties", "accueil", "voyages", "ville", "logement", "transport"})
 
@@ -3257,36 +3253,6 @@ def fit_ee_tache_three_answer(
     return heading, synthese, point_de_vue
 
 
-def load_ee_tache_two_response_key_updates():
-    path = EE_TACHE_TWO_DIR / "response_key_updates.json"
-    payload = json.loads(path.read_text(encoding="utf-8"))
-    if (
-        not isinstance(payload, dict)
-        or set(payload) != {"version", "subjects"}
-        or type(payload["version"]) is not int
-        or payload["version"] != 1
-        or not isinstance(payload["subjects"], dict)
-    ):
-        raise ValueError("Invalid EE Tâche 2 response-key update manifest")
-    source_slugs = {ee_writing_sujet_slug(key) for key in load_ee_subject_keys(2)}
-    for slug, aliases in payload["subjects"].items():
-        if slug not in source_slugs or not isinstance(aliases, dict):
-            raise ValueError(f"Invalid EE Tâche 2 response-key subject: {slug}")
-        for before, after in aliases.items():
-            if (
-                not isinstance(after, dict)
-                or set(after) != {"subject", "key"}
-                or not isinstance(after["subject"], str)
-                or after["subject"] not in source_slugs
-                or not isinstance(after["key"], str)
-                or (slug, before) == (after["subject"], after["key"])
-                or not re.fullmatch(r"[0-9a-f]{64}-[1-9]\d*", before)
-                or not re.fullmatch(r"[0-9a-f]{64}-[1-9]\d*", after["key"])
-            ):
-                raise ValueError(f"Invalid EE Tâche 2 response-key update: {slug}")
-    return payload["subjects"]
-
-
 def load_ee_writing_categories(
     tache: int,
     *,
@@ -3295,7 +3261,7 @@ def load_ee_writing_categories(
 ) -> Tuple[WritingCategoryData, ...]:
     """Build the complete themed Tâche 1/2 writing catalogue.
 
-    All 138 dated occurrences are retained. Model versions live only on the
+    All 138 dated occurrences are retained. The model lives only on the
     canonical occurrence, so equivalent republications share one response and
     learner progression while remaining independently discoverable.
     """
@@ -3370,38 +3336,24 @@ def load_ee_writing_categories(
                 raise ValueError(f"{location} has invalid fields")
             content_key = str(row["content_key"])
             raw_versions = row["versions"]
-            if not isinstance(raw_versions, list) or not raw_versions:
-                raise ValueError(f"{location} needs at least one version")
-            versions: List[WritingVersionData] = []
-            seen_bodies: set[str] = set()
-            for version_index, version in enumerate(raw_versions, start=1):
-                version_location = f"{location} version {version_index}"
-                if not isinstance(version, dict) or set(version) != {
-                    "body",
-                    "origin",
-                }:
-                    raise ValueError(f"{version_location} has invalid fields")
-                body = str(version["body"]).strip()
-                origin = str(version["origin"]).strip()
-                practice_model = tache == 2 and origin == "practice"
-                if not body or (origin not in {"author", "original"} and not practice_model):
-                    raise ValueError(f"{version_location} has invalid content")
-                minimum, maximum = (
-                    EE_WRITING_PRACTICE_WORD_LIMITS[tache] if practice_model else model_limits
-                )
-                count = _ee_word_count(body)
-                if not minimum <= count <= maximum:
-                    raise ValueError(
-                        f"{version_location} has {count} words; expected "
-                        f"{minimum}-{maximum}"
-                    )
-                signature = _ee_subject_signature_text(body)
-                if signature in seen_bodies:
-                    raise ValueError(f"{location} repeats a response version")
-                seen_bodies.add(signature)
-                versions.append(WritingVersionData(body=body, origin=origin))
+            if not isinstance(raw_versions, list) or len(raw_versions) != 1:
+                raise ValueError(f"{location} needs exactly one model")
+            version = raw_versions[0]
+            if not isinstance(version, dict) or set(version) != {"body", "origin"}:
+                raise ValueError(f"{location} has invalid fields")
+            body = version["body"]
+            origin = version["origin"]
+            practice_model = tache == 2 and origin == "practice"
+            if not isinstance(body, str) or (origin not in {"author", "original"} and not practice_model):
+                raise ValueError(f"{location} has invalid content")
+            minimum, maximum = (
+                EE_WRITING_PRACTICE_WORD_LIMITS[tache] if practice_model else model_limits
+            )
+            count = _ee_word_count(body)
+            if not minimum <= count <= maximum:
+                raise ValueError(f"{location} has {count} words; expected {minimum}-{maximum}")
             actual_keys.append(content_key)
-            versions_by_key[content_key] = tuple(versions)
+            versions_by_key[content_key] = (WritingVersionData(body=body.strip(), origin=origin),)
         if actual_keys != expected_by_theme[theme_slug]:
             raise ValueError(
                 f"{path.name} must contain its canonical subjects in "
@@ -3449,70 +3401,6 @@ def load_ee_writing_categories(
                 slug=theme.slug,
                 label=theme.name,
                 order=theme.order,
-                sujets=tuple(sujets),
-            )
-        )
-    return tuple(categories)
-
-
-def load_ee_tache_one_categories(
-    path: Path = EE_TACHE_ONE_SUJETS_PATH,
-) -> Tuple[WritingCategoryData, ...]:
-    """Load EE Tâche 1 message sujets grouped by theme category.
-
-    The bundled ``sujets.json`` lists ``categories`` (slug + label) each holding
-    ordered ``sujets`` (slug + prompt + best-first ``versions``). Slugs are
-    verified unique across the whole task so they can key stable URLs.
-    """
-    data = json.loads(path.read_text(encoding="utf-8"))
-    categories_raw = data.get("categories")
-    if not isinstance(categories_raw, list) or not categories_raw:
-        raise ValueError("EE Tâche 1 sujets.json must contain a categories list")
-
-    categories: List[WritingCategoryData] = []
-    seen_slugs: set[str] = set()
-    for category_order, category in enumerate(categories_raw, start=1):
-        slug = (category.get("slug") or "").strip()
-        label = (category.get("label") or "").strip()
-        if not slug or not label:
-            raise ValueError("Every EE Tâche 1 category needs a slug and label")
-        sujets_raw = category.get("sujets")
-        if not isinstance(sujets_raw, list) or not sujets_raw:
-            raise ValueError(f"EE Tâche 1 category {slug!r} has no sujets")
-
-        sujets: List[WritingSujetData] = []
-        for sujet in sujets_raw:
-            sujet_slug = (sujet.get("slug") or "").strip()
-            prompt = (sujet.get("prompt") or "").strip()
-            if not sujet_slug or not prompt:
-                raise ValueError(
-                    f"EE Tâche 1 sujet in {slug!r} needs a slug and prompt"
-                )
-            if sujet_slug in seen_slugs:
-                raise ValueError(
-                    f"Duplicate EE Tâche 1 sujet slug {sujet_slug!r}"
-                )
-            seen_slugs.add(sujet_slug)
-            versions = tuple(
-                WritingVersionData(body=body)
-                for version in (sujet.get("versions") or [])
-                if (body := (version.get("body") or "").strip())
-            )
-            sujets.append(
-                WritingSujetData(
-                    category=slug,
-                    category_label=label,
-                    slug=sujet_slug,
-                    order=len(sujets) + 1,
-                    prompt=prompt,
-                    versions=versions,
-                )
-            )
-        categories.append(
-            WritingCategoryData(
-                slug=slug,
-                label=label,
-                order=category_order,
                 sujets=tuple(sujets),
             )
         )
@@ -3587,85 +3475,6 @@ def _ee_tache_three_documents_html(documents: Tuple[str, ...]) -> str:
     return "".join(blocks)
 
 
-@lru_cache(maxsize=1)
-def _load_default_ee_tache_three_author_responses() -> Mapping[str, Mapping[str, str]]:
-    return MappingProxyType({
-        key: MappingProxyType(values)
-        for key, values in _parse_ee_tache_three_author_responses(
-            EE_TACHE_THREE_AUTHOR_RESPONSES_PATH
-        ).items()
-    })
-
-
-def load_ee_tache_three_author_responses(
-    path: Optional[Path] = None,
-) -> Mapping[str, Mapping[str, str]]:
-    """Share immutable bundled responses; reparse explicit paths for imports."""
-    if path is None:
-        return _load_default_ee_tache_three_author_responses()
-    return _parse_ee_tache_three_author_responses(path)
-
-
-def _parse_ee_tache_three_author_responses(path: Path) -> Dict[str, Dict[str, str]]:
-    payload = json.loads(
-        path.read_text(encoding="utf-8"), object_pairs_hook=_unique_json_fields
-    )
-    if (
-        not isinstance(payload, dict)
-        or set(payload) != {"version", "responses"}
-        or type(payload["version"]) is not int
-        or payload["version"] != 1
-        or not isinstance(payload["responses"], list)
-    ):
-        raise ValueError("EE Tâche 3 author responses must use version 1")
-
-    keys = load_ee_subject_keys(3)
-    order = {key: index for index, key in enumerate(keys)}
-    canonical_by_key = ee_canonical_by_content_key(3)
-    canonical_keys = {canonical_by_key.get(key, key) for key in keys}
-    responses: Dict[str, Dict[str, str]] = {}
-    actual_order: List[int] = []
-    for index, row in enumerate(payload["responses"], start=1):
-        location = f"EE Tâche 3 author response {index}"
-        if not isinstance(row, dict) or set(row) != {
-            "content_key",
-            "heading",
-            "synthese",
-            "point_de_vue",
-            "origin",
-        }:
-            raise ValueError(f"{location} has invalid fields")
-        values = {
-            field: str(row[field]).strip()
-            for field in (
-                "content_key",
-                "heading",
-                "synthese",
-                "point_de_vue",
-                "origin",
-            )
-        }
-        content_key = values["content_key"]
-        if (
-            content_key not in canonical_keys
-            or canonical_by_key.get(content_key, content_key) != content_key
-        ):
-            raise ValueError(f"{location} must reference a canonical subject")
-        if content_key in responses:
-            raise ValueError(f"Duplicate author response for {content_key!r}")
-        if values["origin"] != "author" or not all(values.values()):
-            raise ValueError(f"{location} has invalid content")
-        _validate_ee_tache_three_answer(
-            values["heading"], values["synthese"], values["point_de_vue"],
-            location=location,
-        )
-        responses[content_key] = values
-        actual_order.append(order[content_key])
-    if actual_order != sorted(actual_order):
-        raise ValueError("EE Tâche 3 author responses must be in publication order")
-    return responses
-
-
 def parse_ee_tache_three_responses(
     months: Optional[Tuple[EeTacheThreeMonth, ...]] = None,
 ) -> List[ResponseData]:
@@ -3673,17 +3482,11 @@ def parse_ee_tache_three_responses(
     themes, theme_slug_by_key = load_ee_subject_themes(3)
     theme_by_slug = {theme.slug: theme for theme in themes}
     canonical_by_key = ee_canonical_by_content_key(3)
-    author_responses = load_ee_tache_three_author_responses(
-        EE_TACHE_THREE_AUTHOR_RESPONSES_PATH
-    )
     occurrences = [
         combinaison
         for month in months
         for combinaison in month.combinaisons
     ]
-    occurrence_by_key = {
-        occurrence.content_key: occurrence for occurrence in occurrences
-    }
     members_by_canonical: Dict[str, List[EeTacheThreeCombinaison]] = {}
     prompt_number_by_key: Dict[str, int] = {}
     theme_prompt_counts: Dict[str, int] = {}
@@ -3707,16 +3510,13 @@ def parse_ee_tache_three_responses(
         )
         if combinaison.content_key != canonical_key:
             continue
-        canonical = occurrence_by_key[canonical_key]
+        canonical = combinaison
         theme_data = theme_by_slug[theme_slug_by_key[canonical_key]]
         theme = ee_subject_theme_name(3, theme_data)
         family = ee_subject_family_name(3, theme_data)
-        authored = author_responses.get(canonical_key)
-        heading = authored["heading"] if authored else canonical.heading
-        synthese = authored["synthese"] if authored else canonical.synthese
-        point_de_vue = (
-            authored["point_de_vue"] if authored else canonical.point_de_vue
-        )
+        heading = canonical.heading
+        synthese = canonical.synthese
+        point_de_vue = canonical.point_de_vue
         _validate_ee_tache_three_answer(
             heading, synthese, point_de_vue, location=canonical_key,
         )

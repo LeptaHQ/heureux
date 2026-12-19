@@ -6,7 +6,7 @@
 {% include "study/expression/partials/task_nav.html" %}
 <div class="page-head response-edit__head">
   <div>
-    <p class="eyebrow">{% if not is_writing_tache_three and not single_response_eo3 %}Version personnelle · {% endif %}{% if is_writing_tache_three %}Expression écrite{% else %}Expression orale{% endif %} · {% if is_tache_two %}Tâche 2{% else %}Tâche 3{% endif %}</p>
+    <p class="eyebrow">{% if is_tache_two and has_personal_response %}Version personnelle · {% endif %}{% if is_writing_tache_three %}Expression écrite{% else %}Expression orale{% endif %} · {% if is_tache_two %}Tâche 2{% else %}Tâche 3{% endif %}</p>
     <h1>{% if is_tache_two %}Modifier mes questions{% else %}Modifier ma réponse{% endif %}</h1>
     <p>
       {% if is_tache_two %}

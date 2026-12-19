@@ -65,7 +65,7 @@ from ..models import (
     ThemeVocabularyProgress,
     WritingSujet,
     WritingSujetCompletion,
-    WritingResponseOverride,
+    WritingSujetAdoptedActivity,
     WrittenResponseCompletion,
     WrittenSubjectReset,
 )
@@ -116,19 +116,11 @@ from study.navigation.routing import (
     vocabulary_url,
 )
 from study.expression.ee.responses import (
-    active_model_version_count,
-    overrides_by_sujet,
-    replaced_model_key,
-    visible_writing_models,
     writing_model_versions,
     writing_subject_navigation,
     writing_theme_subjects,
-    writing_version_edit_url,
 )
-from study.expression.ee.annotations import (
-    preserve_edited_writing_annotations,
-    preserve_writing_response_annotations,
-)
+from study.expression.ee.annotations import preserve_edited_writing_annotations
 from ..templatetags.study_markdown import render_markdown_prose
 
 from .helpers import (
@@ -153,18 +145,6 @@ from .helpers import (
     summarize_review_batches,
     tache_two_publication,
 )
-
-
-def _source_writing_models(source):
-    """Return the source-controlled JSON shape stored on WritingSujet."""
-    return [
-        (
-            {"body": version.body, "origin": version.origin}
-            if source.source_key
-            else {"body": version.body}
-        )
-        for version in source.versions
-    ]
 
 
 def _prompt_response_ids_by_theme(themes, *, display_theme_slugs=None):
@@ -650,7 +630,7 @@ def _has_ee_tache_one_content(task):
 
 
 def _ee_tache_one_subject_context(user, task):
-    """Group EE Tâche 1 message sujets by theme, best model version first."""
+    """Group EE Tâche 1 messages by theme."""
     sujets = list(
         WritingSujet.objects.filter(task=task, is_active=True).order_by(
             "order",
@@ -662,13 +642,11 @@ def _ee_tache_one_subject_context(user, task):
         (sujet.pk for sujet in sujets),
         task_id=task.pk,
     )
-    overrides = overrides_by_sujet(user, [sujet.pk for sujet in sujets])
     categories = []
     current = None
     response_count = 0
     for sujet in sujets:
-        model_versions = writing_model_versions(sujet, overrides.get(sujet.pk, {}))
-        if model_versions:
+        if sujet.has_model_response:
             response_count += 1
         progress = progress_by_sujet[sujet.pk]
         is_personalized = progress.is_personalized
@@ -676,13 +654,8 @@ def _ee_tache_one_subject_context(user, task):
         row = {
             "sujet": sujet,
             "prompt": display_writing_prompt(sujet.prompt),
-            "version_count": len(model_versions) + int(is_personalized) - int(
-                replaced_model_key(
-                    sujet.model_versions, overrides.get(sujet.pk, {}),
-                    has_personal=is_personalized,
-                ) is not None
-            ),
-            "has_model_response": bool(model_versions),
+            "version_count": int(sujet.has_model_response) + int(is_personalized),
+            "has_model_response": sujet.has_model_response,
             "is_personalized": is_personalized,
             "explicitly_completed": explicitly_completed,
             "progress": progress,
@@ -792,14 +765,9 @@ def _ee_writing_subject_context(
         slug: sujets_by_slug[canonical_slug_by_slug[slug]]
         for slug in source_by_slug
     }
-    source_models_by_canonical_slug = {
-        slug: _source_writing_models(source_by_slug[slug])
-        for slug in {sujet.slug for sujet in canonical_by_slug.values()}
-    }
     canonical_ids = {
         sujet.pk for sujet in canonical_by_slug.values()
     }
-    overrides = overrides_by_sujet(user, canonical_ids, metadata_only=True) if tache == 1 else {}
     progress_by_canonical = writing_sujet_progress_by_id(
         user,
         canonical_ids,
@@ -838,18 +806,10 @@ def _ee_writing_subject_context(
                 "equivalent_count": equivalent_count_by_id[canonical.pk] - 1,
             }
             if tache == 1:
-                models = source_models_by_canonical_slug[canonical.slug]
-                model_overrides = overrides.get(canonical.pk, {})
-                model_version_count = active_model_version_count(models, model_overrides)
+                models = source_by_slug[canonical.slug].versions
                 row.update(
-                    version_count=(
-                        model_version_count + int(progress.is_personalized)
-                        - int(replaced_model_key(
-                            models, model_overrides,
-                            has_personal=progress.is_personalized,
-                        ) is not None)
-                    ),
-                    has_model_response=bool(model_version_count),
+                    version_count=len(models) + int(progress.is_personalized),
+                    has_model_response=bool(models),
                 )
             rows.append(row)
         if deduplicate and not rows:
@@ -883,10 +843,7 @@ def _ee_writing_subject_context(
         "category_count": len(categories),
         "sujet_count": len(source_by_slug),
         "distinct_count": len(canonical_ids),
-        "response_count": sum(
-            bool(source_models_by_canonical_slug[slug])
-            for slug in source_models_by_canonical_slug
-        ),
+        "response_count": sum(bool(source.versions) for source in source_by_slug.values()),
         "personalized_count": sum(
             item.is_personalized for item in distinct_progress
         ),
@@ -2654,8 +2611,9 @@ def eo_tache_one_response(request):
         user=request.user,
         task=task,
     ).first()
-    body_value = personal.body if personal is not None else ""
-    editing = personal is None or request.GET.get("modifier") == "1"
+    model = catalogue.eo_tache_one_model()
+    body_value = personal.body if personal is not None else model
+    editing = request.GET.get("modifier") == "1"
     error = ""
 
     if request.method == "POST":
@@ -2678,6 +2636,10 @@ def eo_tache_one_response(request):
             error = "Votre réponse ne peut pas être vide."
         elif len(cleaned) > PERSONAL_TASK_RESPONSE_MAX_LENGTH:
             error = "Votre réponse ne peut pas dépasser 10 000 caractères."
+        elif cleaned == model:
+            if personal is not None:
+                personal.delete()
+            return redirect(page_url)
         else:
             PersonalTaskResponse.objects.update_or_create(
                 user=request.user,
@@ -2687,11 +2649,7 @@ def eo_tache_one_response(request):
             return redirect(f"{page_url}?saved=1")
         editing = True
 
-    word_count = (
-        content_module._ee_word_count(personal.body)
-        if personal is not None
-        else 0
-    )
+    word_count = content_module._ee_word_count(body_value)
     return render(
         request,
         "study/expression/eo/tache_1/eo_tache_one_response.html",
@@ -2700,6 +2658,7 @@ def eo_tache_one_response(request):
             "task": task,
             "annotation_task": task,
             "personal_response": personal,
+            "is_personal": personal is not None,
             "editing": editing,
             "body_value": body_value,
             "error": error,
@@ -3327,7 +3286,6 @@ def response_detail(request, part_slug, task_slug, prompt_id):
     ee_source_month = None
     ee_equivalent_subjects = []
     ee_source_warnings = []
-    ee_response_origin = "original"
     ee_subject_instruction = ""
     ee_subject_copy_text = ""
     ee_response_copy_text = ""
@@ -3358,10 +3316,6 @@ def response_detail(request, part_slug, task_slug, prompt_id):
         ee_position_blocks = ee_tache_three_position_blocks(
             response_content.position_claire
         )
-        if response.content_key in (
-            content_module.load_ee_tache_three_author_responses()
-        ):
-            ee_response_origin = "author"
         source_row = _ee_tache_three_sources_by_key().get(
             selected_prompt.content_key
         )
@@ -3446,7 +3400,6 @@ def response_detail(request, part_slug, task_slug, prompt_id):
             "ee_source_month": ee_source_month,
             "ee_equivalent_subjects": ee_equivalent_subjects,
             "ee_source_warnings": ee_source_warnings,
-            "ee_response_origin": ee_response_origin,
             "ee_subject_instruction": ee_subject_instruction,
             "ee_subject_copy_text": ee_subject_copy_text,
             "ee_response_copy_text": ee_response_copy_text,
@@ -3616,7 +3569,7 @@ def edit_response(request, part_slug, task_slug, prompt_id):
             with preserve_tache_two_highlights(
                 response, request.user, question_mapping=question_mapping,
             ):
-                save_personal(
+                saved = save_personal(
                     response, request.user, {
                         "reformulation": (
                             conversation_form.cleaned_data["opening"]
@@ -3632,7 +3585,7 @@ def edit_response(request, part_slug, task_slug, prompt_id):
                         ),
                     }, source_prompt=selected_prompt,
                 )
-            return redirect(routing.subject_selection_url(f"{detail_url}?saved=1", request))
+            return redirect(routing.subject_selection_url(f"{detail_url}?saved=1" if saved else detail_url, request))
         return render(
             request,
             "study/expression/response_edit.html",
@@ -3692,14 +3645,14 @@ def edit_response(request, part_slug, task_slug, prompt_id):
             else preserve_eo3_response_annotations(response, request.user)
         )
         with highlight_context:
-            save_personal(
+            saved = save_personal(
                 response,
                 request.user,
                 defaults,
                 source_prompt=selected_prompt,
                 snapshot_previous=not is_eo3,
             )
-        return redirect(routing.subject_selection_url(f"{detail_url}?saved=1", request))
+        return redirect(routing.subject_selection_url(f"{detail_url}?saved=1" if saved else detail_url, request))
 
     argument_fields = []
     for order in form.argument_orders:
@@ -3757,6 +3710,24 @@ def _canonical_writing_sujet(task, sujet, tache):
     )
 
 
+def _writing_answers(sujet, canonical, tache, personal=None):
+    cards = writing_model_versions(canonical)
+    texts = {card["copy_key"]: card["content"]["body"] for card in cards}
+    if personal is not None:
+        texts["personal"] = personal.body
+    players = {}
+    if tache == 2 and settings.FRENCH_AUDIO_ENABLED:
+        players = response_players(response_sources(
+            sujet, canonical, cards, personal, personal.user_id if personal else None,
+        ))
+    return {
+        "primary_version": cards[0]["content"] if cards else None,
+        "model_audio": players.get("model-1"),
+        "personal_audio": players.get("personal"),
+        "response_copy_texts": texts,
+    }
+
+
 def writing_sujet_detail(request, part_slug, task_slug, sujet_id):
     task, sujet, tache = _route_writing_sujet(
         request,
@@ -3777,33 +3748,17 @@ def writing_sujet_detail(request, part_slug, task_slug, sujet_id):
     )[canonical.pk]
     explicitly_completed = writing_progress.explicitly_completed
     writing_started_at = writing_progress.started_at
-    overrides = overrides_by_sujet(request.user, [canonical.pk]).get(canonical.pk, {})
-    version_cards = visible_writing_models(canonical, overrides, has_personal=personal is not None)
-    for version in version_cards:
-        version["edit_url"] = writing_version_edit_url(part_slug, task_slug, sujet.pk, version["key"])
-    personal_audio = None
     cached_playlist_url = ""
     if tache == 2 and settings.FRENCH_AUDIO_ENABLED:
-        players = response_players(response_sources(sujet, canonical, version_cards, personal, request.user.pk))
-        personal_audio = players.get("personal")
-        for version in version_cards:
-            version["audio"] = players.get(version["copy_key"])
         cached_playlist_url = routing.subject_selection_url(
             reverse("study:ee2_audio_playlist", args=[sujet.pk]), request,
         )
-    model_versions = [version["content"] for version in version_cards]
-    response_copy_texts = {
-        version["copy_key"]: version["content"]["body"]
-        for version in version_cards
-    }
-    if personal is not None:
-        response_copy_texts["personal"] = personal.body
     sources_by_slug = _ee_writing_sources_by_slug(tache)
     source = sources_by_slug.get(sujet.slug)
     canonical_slug_by_slug = (
         content_module.ee_writing_canonical_slug_by_slug(tache)
     )
-    navigation_items, position = writing_subject_navigation(
+    navigation_items, position, equivalents = writing_subject_navigation(
         sujet, canonical_slug_by_slug, deduplicate=request.GET.get("deduplicate", "1") == "1",
     )
     total = len(navigation_items)
@@ -3815,10 +3770,7 @@ def writing_sujet_detail(request, part_slug, task_slug, sujet_id):
             request,
             [(category.slug, category.label) for category in _ee_writing_source_categories(tache)],
             sujet.category, position=position, total=total,
-            subjects=lambda slug: writing_theme_subjects(
-                task.pk, slug, canonical_slug_by_slug,
-                deduplicate=request.GET.get("deduplicate", "1") == "1",
-            ),
+            subjects=lambda slug: writing_theme_subjects(task.pk, slug)[:1],
             subject_url=lambda item: reverse(
                 "study:writing_sujet_detail", args=[part_slug, task_slug, item.pk],
             ),
@@ -3843,16 +3795,7 @@ def writing_sujet_detail(request, part_slug, task_slug, sujet_id):
             "sujet": candidate,
             "source": sources_by_slug[candidate.slug],
         }
-        for candidate in WritingSujet.objects.filter(
-            task=task,
-            is_active=True,
-            slug__in=[
-                slug
-                for slug, canonical_slug in canonical_slug_by_slug.items()
-                if canonical_slug == canonical.slug
-            ],
-        ).defer("versions").order_by("order", "pk")
-        if candidate.pk != sujet.pk
+        for candidate in equivalents
     ]
     minimum, maximum = content_module.EE_WRITING_PRACTICE_WORD_LIMITS[tache]
     subject_hints = ()
@@ -3875,27 +3818,12 @@ def writing_sujet_detail(request, part_slug, task_slug, sujet_id):
             "word_limit_min": minimum,
             "word_limit_max": maximum,
             "personal": personal,
-            "personal_audio": personal_audio,
+            **_writing_answers(sujet, canonical, tache, personal),
             "cached_playlist_url": cached_playlist_url,
             "has_personal": personal is not None,
-            "has_response_edits": personal is not None or any(
-                item["content"].get("origin") == "personal" for item in version_cards
-            ),
             "writing_progress": writing_progress,
             "writing_started_at": writing_started_at,
             "explicitly_completed": explicitly_completed,
-            "model_versions": model_versions,
-            "model_version_cards": version_cards,
-            "primary_version_card": version_cards[0] if version_cards else None,
-            "other_version_cards": version_cards[1:],
-            "response_copy_texts": response_copy_texts,
-            "primary_version": model_versions[0] if model_versions else None,
-            "plain_response_heading": (
-                tache == 1
-                and canonical.category in {"invitations", "sorties", "accueil"}
-            ),
-            "other_versions": model_versions[1:],
-            "other_version_count": max(len(model_versions) - 1, 0),
             "previous_sujet": previous_sujet,
             "next_sujet": next_sujet,
             "position": position,
@@ -3903,7 +3831,6 @@ def writing_sujet_detail(request, part_slug, task_slug, sujet_id):
             "sujet_choices": sujet_choices,
             "theme_navigation": theme_navigation,
             "personal_reset": request.GET.get("reset") == "1",
-            "response_deleted": request.GET.get("deleted") == "1",
         },
     )
 
@@ -3974,6 +3901,8 @@ def writing_sujet_completion(request, part_slug, task_slug, sujet_id):
 
 @transaction.atomic
 def writing_sujet_edit(request, part_slug, task_slug, sujet_id):
+    if "version" in request.GET:
+        raise Http404
     task, sujet, tache = _route_writing_sujet(
         request,
         part_slug,
@@ -3991,94 +3920,42 @@ def writing_sujet_edit(request, part_slug, task_slug, sujet_id):
         "study:writing_sujet_detail",
         args=[part_slug, task_slug, sujet.pk],
     )
-    overrides = overrides_by_sujet(request.user, [canonical.pk]).get(canonical.pk, {})
-    version_cards = writing_model_versions(canonical, overrides)
-    version_key = request.GET.get("version")
-    editing_version = None
-    if version_key is not None:
-        editing_version = next((item for item in version_cards if item["key"] == version_key), None)
-        if editing_version is None:
-            raise Http404
-    elif personal is None and version_cards:
-        editing_version = version_cards[0]
-        version_key = editing_version["key"]
-    private_source = ""
-    if tache == 2:
-        if editing_version is None and personal is not None:
-            private_source = "personal"
-        elif editing_version is not None and editing_version["content"].get("origin") == "personal":
-            private_source = "override"
-        if request.method == "POST" and request.POST.get("private_source") in {"personal", "override"}:
-            if request.POST["private_source"] != private_source:
-                return JsonResponse({"error": "Cette réponse a changé. Actualisez la page avant de réessayer."}, status=409)
-    replaced = replaced_model_key(
-        canonical.model_versions, overrides, has_personal=personal is not None,
-    )
-    if request.method == "POST" and request.POST.get("action", "save") not in {"save", "reset"}:
-        return HttpResponseBadRequest("Action invalide.")
-    if request.method == "POST" and request.POST.get("action") == "reset":
-        if editing_version is not None:
-            return HttpResponseBadRequest("Action indisponible pour cette réponse.")
-        if personal is not None:
-            if not version_cards:
-                return HttpResponseBadRequest("La réponse principale ne peut pas être supprimée.")
-            if replaced:
-                preserve_edited_writing_annotations(
-                    request.user, canonical, f"writing-sujet:{canonical.pk}:personal",
-                    personal.body, version_cards[0]["content"]["body"],
-                    target_key=f"writing-sujet:{canonical.pk}:model-1",
-                )
-            personal.delete()
-        return redirect(routing.subject_selection_url(f"{detail_url}?reset=1", request))
-
-    body_value = (
-        editing_version["content"]["body"] if editing_version is not None
-        else personal.body if personal is not None
-        else ""
-    )
+    model = canonical.model_versions[0]["body"] if canonical.has_model_response else ""
+    body_value = personal.body if personal is not None else model
     error = ""
     if request.method == "POST":
-        body_value = request.POST.get("body") or ""
+        action = request.POST.get("action", "save")
+        if action not in {"save", "reset"}:
+            return HttpResponseBadRequest("Action invalide.")
+        if request.POST.get("private_source") and personal is None:
+            return JsonResponse({"error": "Cette réponse a changé. Actualisez la page avant de réessayer."}, status=409)
+        body_value = request.POST.get("body", "").replace("\r\n", "\n").replace("\r", "\n")
         cleaned = body_value.strip()
+        source_key = f"writing-sujet:{canonical.pk}:personal"
+        if action == "reset" or (model and cleaned == model.replace("\r\n", "\n")):
+            if personal is not None:
+                if not model:
+                    return HttpResponseBadRequest("La réponse principale ne peut pas être supprimée.")
+                preserve_edited_writing_annotations(
+                    request.user, canonical, source_key, personal.body, model,
+                    target_key=f"writing-sujet:{canonical.pk}:model-1",
+                )
+                personal.delete()
+                detail_url += "?reset=1"
+            return redirect(routing.subject_selection_url(detail_url, request))
         if not cleaned:
             error = "Votre message ne peut pas être vide."
         else:
-            previous_body = (
-                editing_version["content"]["body"] if editing_version is not None
-                else personal.body if personal is not None else ""
-            )
-            if tache == 2 and editing_version and not private_source and cleaned == previous_body:
-                return redirect(routing.subject_selection_url(detail_url, request))
-            source_key = (
-                f"writing-sujet:{canonical.pk}:model-{editing_version['number']}"
-                if editing_version is not None else f"writing-sujet:{canonical.pk}:personal"
-            )
-            preserve_writing_response_annotations(
-                request.user, Q(source_key__startswith=f"writing-sujet:{canonical.pk}:"),
-            )
-            if editing_version is not None:
-                WritingResponseOverride.objects.update_or_create(
-                    user=request.user,
-                    sujet=canonical,
-                    version_key=version_key,
-                    defaults={"body": cleaned},
+            if personal is not None:
+                preserve_edited_writing_annotations(
+                    request.user, canonical, source_key, personal.body, cleaned,
                 )
-            else:
-                PersonalWritingResponse.objects.update_or_create(
-                    user=request.user,
-                    sujet=canonical,
-                    defaults={"body": cleaned},
-                )
-            preserve_edited_writing_annotations(
-                request.user, canonical, source_key, previous_body, cleaned,
+            PersonalWritingResponse.objects.update_or_create(
+                user=request.user, sujet=canonical, defaults={"body": cleaned},
             )
             return redirect(routing.subject_selection_url(f"{detail_url}?saved=1", request))
 
     source = _ee_writing_sources_by_slug(tache).get(sujet.slug)
-    hidden_keys = {replaced}
-    if editing_version is not None:
-        hidden_keys.add(editing_version["key"])
-    version_cards = [item for item in version_cards if item["key"] not in hidden_keys]
     minimum, maximum = content_module.EE_WRITING_PRACTICE_WORD_LIMITS[tache]
     return render(
         request,
@@ -4097,38 +3974,10 @@ def writing_sujet_edit(request, part_slug, task_slug, sujet_id):
             "body_value": body_value,
             "error": error,
             "has_personal": personal is not None,
-            "private_source": private_source,
-            "model_versions": [item["content"] for item in version_cards],
-            "model_version_cards": version_cards,
-            "editing_model_version": editing_version is not None,
+            **_writing_answers(sujet, canonical, tache),
             "detail_url": routing.subject_selection_url(detail_url, request),
         },
     )
-
-
-@require_POST
-@transaction.atomic
-def writing_response_delete(request, part_slug, task_slug, sujet_id, version_key):
-    task, sujet, tache = _route_writing_sujet(request, part_slug, task_slug, sujet_id)
-    canonical = _canonical_writing_sujet(task, sujet, tache)
-    canonical = WritingSujet.objects.select_for_update().get(pk=canonical.pk)
-    versions = writing_model_versions(
-        canonical, overrides_by_sujet(request.user, [canonical.pk]).get(canonical.pk, {}),
-    )
-    version = next((item for item in versions if item["key"] == version_key), None)
-    if version is None:
-        raise Http404
-    has_personal = PersonalWritingResponse.objects.filter(user=request.user, sujet=canonical).exists()
-    if not has_personal and version == versions[0]:
-        return HttpResponseBadRequest("La réponse principale ne peut pas être supprimée.")
-    WritingResponseOverride.objects.update_or_create(
-        user=request.user,
-        sujet=canonical,
-        version_key=version_key,
-        defaults={"is_deleted": True},
-    )
-    url = reverse("study:writing_sujet_detail", args=[part_slug, task_slug, sujet.pk])
-    return redirect(routing.subject_selection_url(f"{url}?deleted=1", request))
 
 
 def _category_review_batches(phrase_scope, user, categories) -> dict:
@@ -5146,8 +4995,8 @@ def _learning_activity(scope, user, scoped_cards, logs_base, now):
             ),
             (
                 "responses", "Réponses rédigées",
-                WritingResponseOverride.objects.filter(**writing_scope).exclude(body=""),
-                "updated_at",
+                WritingSujetAdoptedActivity.objects.filter(**writing_scope),
+                "latest_at",
             ),
         ])
         written = WrittenResponseCompletion.objects.filter(user=user, response__is_active=True)

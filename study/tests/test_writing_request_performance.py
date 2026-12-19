@@ -13,8 +13,7 @@ from django.utils import timezone
 
 from study.catalogue import loader as content_loader
 from study.models import (
-    Annotation, PersonalWritingResponse, WritingResponseOverride,
-    WritingSujet, WritingSujetCompletion,
+    Annotation, PersonalWritingResponse, WritingSujet, WritingSujetAdoptedActivity, WritingSujetCompletion,
 )
 from study.review.progress import writing_sujet_progress_by_id, writing_sujet_started_at
 
@@ -35,14 +34,10 @@ class WritingActivityTimestampTests(TestCase):
             user=self.user, sujet=first, body="Un texte personnel.",
             created_at=self.now - timedelta(days=3),
         )
-        for index, days in enumerate((7, 4)):
-            edit = WritingResponseOverride.objects.create(
-                user=self.user, sujet=first,
-                version_key=f"model-{index}", body="Un modèle modifié.",
-            )
-            WritingResponseOverride.objects.filter(pk=edit.pk).update(
-                updated_at=self.now - timedelta(days=days),
-            )
+        WritingSujetAdoptedActivity.objects.create(
+            user=self.user, sujet=first,
+            started_at=self.now - timedelta(days=7), latest_at=self.now - timedelta(days=4),
+        )
         other_task = factories.make_task(self.task.part, "tache-2")
         for user, task, days in (
             (self.user, None, 5),
@@ -55,9 +50,6 @@ class WritingActivityTimestampTests(TestCase):
                 created_at=self.now - timedelta(days=days),
             )
         WritingSujetCompletion.objects.create(user=self.user, sujet=completed)
-        WritingResponseOverride.objects.create(
-            user=self.user, sujet=completed, version_key="model-1", body="",
-        )
         ids = [sujet.pk for sujet in self.sujets]
         with self.assertNumQueries(3):
             dated = writing_sujet_progress_by_id(

@@ -310,13 +310,7 @@ class PersonalResponse(models.Model):
 
 
 class WritingSujet(models.Model):
-    """An EE Tâche 1/2 writing prompt with shared model responses.
-
-    Sujets are grouped by theme category. Every model version is kept, best
-    first, inside ``versions``. Model edits use per-version private overrides.
-    Existing EE1 personal answers replace the unedited main model in the display;
-    separately edited alternatives and the shared source content are retained.
-    """
+    """An EE1/2 publication. Only the canonical subject carries a model."""
 
     task = models.ForeignKey(
         Task, on_delete=models.CASCADE, related_name="writing_sujets"
@@ -346,10 +340,10 @@ class WritingSujet(models.Model):
 
     @property
     def model_versions(self) -> list:
-        """Return the non-empty model responses, best first."""
+        """Keep the source metadata used by saved narration fingerprints."""
         return [
             version
-            for version in (self.versions or [])
+            for version in (self.versions or [])[:1]
             if isinstance(version, dict) and (version.get("body") or "").strip()
         ]
 
@@ -389,33 +383,6 @@ class PersonalWritingResponse(models.Model):
 
     def __str__(self) -> str:
         return f"{self.user_id} · {self.sujet_id}"
-
-
-class WritingResponseOverride(models.Model):
-    """A learner's edit or deletion of one shared writing model version."""
-
-    user = models.ForeignKey(
-        django_settings.AUTH_USER_MODEL,
-        on_delete=models.CASCADE,
-        related_name="writing_response_overrides",
-    )
-    sujet = models.ForeignKey(
-        WritingSujet,
-        on_delete=models.CASCADE,
-        related_name="response_overrides",
-    )
-    version_key = models.CharField(max_length=80)
-    body = models.TextField(blank=True)
-    is_deleted = models.BooleanField(default=False)
-    updated_at = models.DateTimeField(auto_now=True)
-
-    class Meta:
-        constraints = [
-            models.UniqueConstraint(
-                fields=["user", "sujet", "version_key"],
-                name="unique_user_writing_version",
-            ),
-        ]
 
 
 class WritingSujetCompletion(models.Model):

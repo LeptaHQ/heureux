@@ -26,15 +26,15 @@ Pour ma part, je préfère choisir les jeux vidéo avec les enfants plutôt que 
 
 ### Les parcs zoologiques : protéger sans emprisonner
 
-**Partie 1 — Synthèse (51 mots)**
+**Partie 1 — Synthèse (57 mots)**
 
-Les deux documents abordent les parcs zoologiques. Le premier compare les zoos à des prisons qui privent les animaux sauvages de liberté et de leur milieu naturel. En revanche, le second met en avant les soins et les naissances plus nombreuses en captivité, qui peuvent contribuer à sauver des espèces menacées.
+Les deux documents abordent les parcs zoologiques. Le premier critique la présence d’animaux sauvages dans les zoos, qu’il considère comme des prisons, et souligne leur besoin de nature et de liberté. En revanche, le second met en avant les soins et l’augmentation du nombre de reproductions dans les zoos, qui peuvent contribuer à sauver des espèces menacées.
 
 **Partie 2 — Point de vue personnel (92 mots)**
 
 Pour ma part, je suis pour les zoos à condition que le bien-être des animaux passe avant le plaisir des visiteurs. Tout d’abord, les animaux ont besoin d’espace, car ils doivent pouvoir se déplacer librement. Il faut aussi qu’ils puissent se cacher quand ils veulent être tranquilles. De plus, certains parcs aident à sauver des espèces menacées. Par exemple, un zoo peut prendre soin de jeunes tortues, puis les relâcher dans une réserve où elles pourront vivre en sécurité. En conclusion, un bon zoo doit protéger les animaux et respecter leurs besoins.
 
-**Total : 149 mots (titre compris)**
+**Total : 155 mots (titre compris)**
 
 ---
 
@@ -100,7 +100,7 @@ Pour ma part, je soutiens les grandes compétitions sportives si les habitants e
 
 **Partie 1 — Synthèse (53 mots)**
 
-Les deux documents abordent le végétarisme et l’environnement. Le premier cite le respect des animaux et la pollution liée à l’élevage parmi les raisons de devenir végétarien. En revanche, le second cite une étude selon laquelle une laitue pourrait polluer davantage qu’un poulet si l’on tient compte de la production et du transport.
+Les deux documents abordent l’impact écologique du végétarisme. Le premier met en avant la protection animale et relie l’élevage à une part importante des émissions de carbone. En revanche, le second cite une étude selon laquelle la production et le transport de certains végétaux peuvent être plus polluants que ceux de la viande.
 
 **Partie 2 — Point de vue personnel (95 mots)**
 

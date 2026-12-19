@@ -11,11 +11,11 @@ from django.test import TestCase, override_settings
 from django.urls import reverse
 
 from study.expression.ee.audio import narration_group, recording_url, response_sources
-from study.expression.ee.responses import model_version_keys, writing_model_versions
+from study.expression.ee.responses import writing_model_versions
 from study.expression.eo.tache_3.audio import WORD, NarrationSource, text_narration_spec
 from study.models import (
     Annotation, AnnotationKind, EO3Narration, FrenchNarration, FrenchNarrationBudget,
-    PersonalWritingResponse, WritingResponseOverride,
+    PersonalWritingResponse,
 )
 
 from . import factories
@@ -47,23 +47,17 @@ class WritingAudioCleanupTests(TestCase):
     def setUp(self):
         self.client.force_login(self.user)
 
-    def original(self, *, kind="public", sujet=None, canonical=None, prefix=None):
+    def original(self, *, private=False, sujet=None, canonical=None, prefix=None):
         sujet = sujet or self.sujet
         canonical = canonical or sujet
-        personal, overrides = None, {}
+        personal = None
         owner = None
-        if kind == "personal":
+        if private:
             owner = self.user.pk
             personal = PersonalWritingResponse.objects.create(
                 user=self.user, sujet=canonical, body="Mon texte privé.",
             )
-        elif kind == "copy":
-            owner = self.user.pk
-            key = model_version_keys(canonical.model_versions)[0]
-            overrides[key] = WritingResponseOverride.objects.create(
-                user=self.user, sujet=canonical, version_key=key, body="Ma copie privée.",
-            )
-        cards = writing_model_versions(canonical, overrides)
+        cards = writing_model_versions(canonical)
         sources = response_sources(sujet, canonical, cards, personal, owner)
         self.source = sources["personal" if personal else "model-1"]
         prompt = (prefix or "Analysez le sujet d'examen suivant : INFOS FAMILLES ") + sujet.prompt
@@ -130,7 +124,7 @@ class WritingAudioCleanupTests(TestCase):
         self.assertEqual(errors, "")
         with self.settings(FRENCH_AUDIO_GENERATION_ENABLED=False, ELEVENLABS_API_KEY=""):
             page = self.detail()
-            player = page.context["primary_version_card"]["audio"]
+            player = page.context["model_audio"]
             self.assertTrue(player["ready"])
             self.assertFalse(player["stale"])
             self.assertNotContains(page, "Consigne corrigée")
@@ -180,22 +174,17 @@ class WritingAudioCleanupTests(TestCase):
         provider.assert_not_called()
 
     @patch("study.audio.french.synthesize")
-    def test_private_personal_and_model_copies_remain_owner_only(self, provider):
-        for kind in ("personal", "copy"):
-            sujet = factories.make_writing_sujet(
-                self.task, prompt="Racontez votre expérience.", versions=("Mon récit.",),
-            )
-            original = self.original(kind=kind, sujet=sujet)
-            output, errors = self.restore()
-            self.assertEqual(errors, "")
-            journal = FrenchNarration.objects.get(target_group=self.source.group)
-            self.assertEqual(journal.owner_id, self.user.pk)
-            url = recording_url(self.source, journal.pk)
-            self.assertEqual(self.client.get(url).status_code, 200)
-            self.client.force_login(self.other)
-            self.assertEqual(self.client.get(url).status_code, 404)
-            self.client.force_login(self.user)
-            self.assertEqual(bytes(EO3Narration.objects.get(pk=original.fingerprint).audio), self.audio)
+    def test_restored_personal_recording_remains_owner_only(self, provider):
+        original = self.original(private=True)
+        _, errors = self.restore()
+        self.assertEqual(errors, "")
+        journal = FrenchNarration.objects.get(target_group=self.source.group)
+        self.assertEqual(journal.owner_id, self.user.pk)
+        url = recording_url(self.source, journal.pk)
+        self.assertEqual(self.client.get(url).status_code, 200)
+        self.client.force_login(self.other)
+        self.assertEqual(self.client.get(url).status_code, 404)
+        self.assertEqual(bytes(EO3Narration.objects.get(pk=original.fingerprint).audio), self.audio)
         provider.assert_not_called()
 
     def test_alias_restores_to_its_clean_canonical_without_duplicate_takes(self):
@@ -209,11 +198,11 @@ class WritingAudioCleanupTests(TestCase):
         self.assertIn("1 restored locally", output)
         self.assertEqual(errors, "")
         for sujet in (self.sujet, alias):
-            self.assertTrue(self.detail(sujet).context["primary_version_card"]["audio"]["ready"])
+            self.assertTrue(self.detail(sujet).context["model_audio"]["ready"])
         self.assertEqual(EO3Narration.objects.count(), 2)
 
     def test_missing_timing_and_changed_private_response_are_not_guessed(self):
-        original = self.original(kind="personal")
+        original = self.original(private=True)
         PersonalWritingResponse.objects.filter(user=self.user, sujet=self.sujet).update(body="Une réponse modifiée.")
         with patch("study.expression.ee.audio_cleanup.trim_recording") as trim:
             output, errors = self.restore()
@@ -269,7 +258,7 @@ class WritingAudioCleanupTests(TestCase):
         self.assertIn("1 restored locally", output)
         self.assertIn("1 originals retained", output)
         self.assertIn("cannot be located safely", errors)
-        self.assertTrue(self.detail().context["primary_version_card"]["audio"]["ready"])
+        self.assertTrue(self.detail().context["model_audio"]["ready"])
         self.assertEqual(EO3Narration.objects.count(), 3)
 
     def test_an_existing_clean_take_can_resolve_an_unrestorable_current_candidate(self):
@@ -290,5 +279,5 @@ class WritingAudioCleanupTests(TestCase):
         self.assertIn("1 originals retained", output)
         self.assertIn("cannot be located safely", errors)
         trim.assert_not_called()
-        self.assertTrue(self.detail().context["primary_version_card"]["audio"]["ready"])
+        self.assertTrue(self.detail().context["model_audio"]["ready"])
         self.assertEqual(EO3Narration.objects.count(), 2)

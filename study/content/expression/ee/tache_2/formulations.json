@@ -148,14 +148,14 @@
       "english": "I wanted to [goal]. You need to plan for [specific preparations].",
       "usage": "Explain what motivated you to leave. If you're recommending a similar trip, tell your reader what to plan before leaving.",
       "grammar": "« Je voulais » sets out a past intention. For something you had already done before leaving, use the plus-que-parfait: « J’avais déjà réservé. »",
-      "example": "Je voulais sortir de ma routine et vivre une aventure unique.",
-      "example_english": "I wanted to break out of my routine and have a unique adventure.",
+      "example": "Je voulais sortir de ma routine et vivre de nouvelles expériences.",
+      "example_english": "I wanted to break out of my routine and have new experiences.",
       "source_key": "ee-tache2:avril:combinaison-5",
       "transfer_prompt": "Explain what you had planned before leaving on a trip or changing jobs.",
       "essential": false, "themes": ["voyages"],
       "examples": [
-        {"french": "Je voulais sortir de ma routine et vivre une aventure unique.", "english": "I wanted to break out of my routine and have a unique adventure.", "source_key": "ee-tache2:avril:combinaison-5", "source_field": "body"},
-        {"french": "Il faut prévoir un budget pour les billets, l’hébergement, les transports et les repas.", "english": "You need to budget for tickets, accommodation, transport and meals.", "source_key": "ee-tache2:mai:combinaison-3", "source_field": "body"}
+        {"french": "Je voulais sortir de ma routine et vivre de nouvelles expériences.", "english": "I wanted to break out of my routine and have new experiences.", "source_key": "ee-tache2:avril:combinaison-5", "source_field": "body"},
+        {"french": "À mon avis, voyager pendant un an est une expérience enrichissante, à condition de bien préparer son départ.", "english": "In my opinion, travelling for a year is a rewarding experience, provided you prepare well before leaving.", "source_key": "ee-tache2:mai:combinaison-3", "source_field": "body"}
       ]
     },
     {
@@ -203,12 +203,12 @@
       "english": "I enjoyed [positive point]. However, I didn’t find [downside] very [adjective].",
       "usage": "If the prompt asks for both sides, mention one thing you enjoyed and one genuine drawback. Explain why the drawback mattered or what your reader should know about it.",
       "grammar": "Use « cependant » to introduce a contrast. In « j’ai trouvé les transports peu pratiques », the adjective agrees with « les transports ».",
-      "example": "Cependant, j’ai trouvé les transports en commun peu pratiques. J’ai donc dû prendre des taxis assez souvent, ce qui a augmenté mes dépenses.",
-      "example_english": "However, I found public transport inconvenient. I had to take taxis quite often, which made the trip more expensive.",
+      "example": "J'ai particulièrement apprécié le mélange entre l'animation urbaine et les espaces verts. Cependant, tout n'était pas parfait. J'ai trouvé que la circulation était assez dense et que les restaurants étaient relativement chers.",
+      "example_english": "I especially liked the mix of bustling city life and green spaces. However, not everything was perfect. I found the traffic quite heavy and the restaurants relatively expensive.",
       "source_key": "ee-tache2:decembre:combinaison-6",
       "transfer_prompt": "Give a balanced opinion of a place you visited by describing one thing you liked and one real difficulty.",
       "essential": false, "themes": ["voyages", "travail"],
-      "examples": [{"french": "Cependant, j’ai trouvé les transports en commun peu pratiques. J’ai donc dû prendre des taxis assez souvent, ce qui a augmenté mes dépenses.", "english": "However, I found public transport inconvenient. I had to take taxis quite often, which made the trip more expensive.", "source_key": "ee-tache2:decembre:combinaison-6", "source_field": "body"}]
+      "examples": [{"french": "J'ai particulièrement apprécié le mélange entre l'animation urbaine et les espaces verts. Cependant, tout n'était pas parfait. J'ai trouvé que la circulation était assez dense et que les restaurants étaient relativement chers.", "english": "I especially liked the mix of bustling city life and green spaces. However, not everything was perfect. I found the traffic quite heavy and the restaurants relatively expensive.", "source_key": "ee-tache2:decembre:combinaison-6", "source_field": "body"}]
     },
     {
       "slug": "justifier-un-conseil-par-un-souvenir", "category": "conseils", "label": "Back up a recommendation with a personal experience",

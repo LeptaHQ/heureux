@@ -17,7 +17,7 @@ from study.models import (
     Rating,
     ReviewLog,
     ReviewSession,
-    WritingResponseOverride,
+    WritingSujetAdoptedActivity,
 )
 from study.review.progress import writing_sujet_progress_by_id
 from study.views.helpers import (
@@ -231,15 +231,12 @@ class RecentSessionReliabilityTests(TestCase):
 
 
 class WritingProgressReliabilityTests(TestCase):
-    def test_model_edits_start_subject_and_aggregate_progress_for_the_owner(self):
+    def test_adopted_model_activity_counts_only_for_its_original_owner(self):
         user = factories.make_user()
         other = factories.make_user()
         sujet = factories.make_writing_sujet()
-        WritingResponseOverride.objects.create(
-            user=user,
-            sujet=sujet,
-            version_key="model-1",
-            body="My saved revision.",
+        WritingSujetAdoptedActivity.objects.create(
+            user=user, sujet=sujet, started_at=timezone.now(), latest_at=timezone.now(),
         )
 
         progress = writing_sujet_progress_by_id(user, [sujet.pk])[sujet.pk]

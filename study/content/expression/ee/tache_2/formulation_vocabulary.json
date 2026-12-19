@@ -27,12 +27,12 @@
         {
           "slug": "a-couper-le-souffle", "term": "à couper le souffle", "meaning": "breathtaking",
           "usage": "Use it for a view that really impressed you. Give a detail that lets the reader picture it, such as the light at sunrise.",
-          "examples": [{"french": "Ensuite, je suis parti au Kenya et en Tanzanie, où j’ai admiré des paysages à couper le souffle.", "english": "Then I went to Kenya and Tanzania, where I took in some breathtaking scenery.", "source_key": "ee-tache2:avril:combinaison-5", "source_field": "body"}]
+          "examples": [{"french": "Enfin, en Chine, j'ai été impressionné par les paysages à couper le souffle, les temples anciens et les avancées technologiques.", "english": "Finally, in China, I was impressed by the breathtaking scenery, ancient temples and technological advances.", "source_key": "ee-tache2:avril:combinaison-5", "source_field": "body"}]
         },
         {
           "slug": "vaut-le-detour", "term": "incontournable", "meaning": "not to be missed",
           "usage": "Use it to recommend a place or dish you think is a must. Give a reason so your reader knows why it's worth trying.",
-          "examples": [{"french": "J’ai notamment goûté aux crab cakes, un plat incontournable de la région.", "english": "I tried crab cakes, a regional dish you shouldn’t miss.", "source_key": "ee-tache2:decembre:combinaison-6", "source_field": "body"}]
+          "examples": [{"french": "Pendant mon séjour, j'ai commencé par explorer Pike Place Market, un marché incontournable où j'ai découvert des produits locaux et goûté quelques spécialités.", "english": "I started my stay by exploring Pike Place Market, a must-see market where I discovered local produce and tried a few specialities.", "source_key": "ee-tache2:decembre:combinaison-6", "source_field": "body"}]
         }
       ]
     },

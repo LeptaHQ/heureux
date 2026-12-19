@@ -7,22 +7,19 @@ Le parcours actif s'appuie sur le corpus source 2025 :
 
 - `subjects/<mois>.json` + `sujets-2025.json` / `.md` — corpus **source** 2025,
   recopié tel quel depuis les combinaisons publiées.
-- `responses/<theme>.json` — **104 versions** de **60 à 120 mots** pour les
-  63 exercices distincts. Les versions `origin: author` viennent de la
-  [banque personnelle de l'auteur](https://dot-ear-743.notion.site/2d82e3acbb10809eb5d2c44ed17bccbf?v=3d02e3acbb1080e5878b000c3c0edec0) ;
-  les sujets restants ont reçu une réponse originale rédigée dans le même registre.
-- `sujets.json` — ancienne banque éditoriale conservée comme référence historique ;
-  elle n'alimente plus le parcours 2025.
+- `responses/<theme>.json` — **63 réponses modèles** de **60 à 120 mots**,
+  une par exercice distinct.
 - `ai_examiner_prompt.md` — prompt d’évaluation propre à la Tâche 1, disponible
   depuis la vue d’ensemble avant de copier un sujet.
 - `formulations.json` — parcours pédagogique par fonctions et par thèmes.
 - `formulation_vocabulary.json` — **110 mots et expressions utiles**, soit 10
   références issues des réponses pour chacun des 11 thèmes.
 
-`load_ee_writing_categories(1)` valide les limites, place les versions de l'auteur
-en premier et fournit les 138 publications à l'importeur. Une publication équivalente
-conserve sa date et sa consigne, mais partage réponse, personnalisation et progression
-avec son sujet canonique.
+`load_ee_writing_categories(1)` vérifie les limites et l’unicité du modèle,
+puis fournit les 138 publications à l’importeur. Chaque publication conserve
+sa date et sa consigne, mais partage le modèle, la réponse personnelle et la
+progression avec son sujet canonique. Le modèle reste visible à côté de la
+réponse personnelle.
 
 ### Méthodologie appliquée
 
@@ -67,8 +64,7 @@ et les Tâches 1, 2 et 3 d'une même combinaison portent donc la même clé au p
 ## Thèmes et sujets équivalents
 
 - `subject_themes.json` — 11 thèmes (`slug`, `name`, `icon`, `order`) et la table
-  `content_key → thème` couvrant **les 138 sujets**. La taxonomie reprend les
-  catégories déjà utilisées par `sujets.json`.
+  `content_key → thème` couvrant **les 138 sujets**.
 - `equivalent_groups.json` — **41 groupes** (116 sujets) publiés sous des consignes
   équivalentes, dans le même mois ou d'un mois à l'autre. Les écarts admis sont
   uniquement éditoriaux (`week-end`/`weekend`, abréviation `RDV`, salutation
@@ -77,16 +73,14 @@ et les Tâches 1, 2 et 3 d'une même combinaison portent donc la même clé au p
   seul groupe et tous les membres partagent son thème.
   **63 sujets distincts** subsistent une fois les doublons regroupés.
 
-Les combinaisons 6 et 10 de janvier (déjeuner en plein air pour Barbara) partagent
-les trois versions de réponse sous la combinaison 6. L'import conserve les deux
-publications et leurs identifiants, rapproche la personnalisation et la progression,
-et rattache les surlignages à la version de réponse correspondante.
+Les combinaisons 6 et 10 de janvier (déjeuner en plein air pour Barbara)
+partagent le modèle de la combinaison 6. Les deux publications conservent
+leurs identifiants.
 
 L'audit de septembre 2026 couvre les 138 publications des 11 thèmes. Les nouvelles
 liaisons incluent notamment les journées entre amis, les visites au restaurant,
 les festivals de cinéma, les rencontres d'auteur, la garde de maison, les annonces
-de colocation et la recherche d'un partenaire sportif. Les 104 versions existantes
-restent disponibles, les versions de l'auteur en premier.
+de colocation et la recherche d'un partenaire sportif.
 
 Un sujet simplement proche reste indépendant : un avis après une visite au
 restaurant n'est pas une invitation à le découvrir ; les transports pour un

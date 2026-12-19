@@ -15,7 +15,6 @@ from pathlib import Path
 from django.core.management.base import BaseCommand, CommandError
 from django.db import transaction
 from django.db.models import Max, Min, OuterRef, Q, Subquery
-from django.urls import reverse
 from django.utils import timezone
 
 from study.catalogue import loader as content
@@ -361,7 +360,7 @@ class Command(BaseCommand):
         *,
         task_key="ee/tache-1",
     ):
-        """Upsert one EE writing corpus without touching learner-owned versions."""
+        """Update the canonical models independently of learners' own answers."""
         part_slug, task_slug = task_key.split("/", 1)
         task = task_by_slug.get(task_key)
         if task is None:
@@ -378,9 +377,6 @@ class Command(BaseCommand):
         existing = list(
             WritingSujet.objects.filter(task=task).order_by("pk")
         )
-        previous_model_versions = {
-            sujet.pk: sujet.model_versions for sujet in existing
-        }
         existing_by_slug = {sujet.slug: sujet for sujet in existing}
         legacy_by_prompt = defaultdict(list)
         for sujet in existing:
@@ -391,7 +387,6 @@ class Command(BaseCommand):
 
         seen = set()
         claimed_legacy = set()
-        imported_sujets = {}
         order = 0
         for category in categories:
             for sujet in category.sujets:
@@ -410,7 +405,7 @@ class Command(BaseCommand):
                             if sujet.source_key
                             else {"body": version.body}
                         )
-                        for version in sujet.versions
+                        for version in sujet.versions[:1]
                     ],
                     "is_active": True,
                 }
@@ -441,37 +436,9 @@ class Command(BaseCommand):
                         setattr(obj, field, value)
                 obj.save()
                 seen.add(obj.pk)
-                imported_sujets[obj.slug] = obj
         WritingSujet.objects.filter(task=task).exclude(pk__in=seen).update(
             is_active=False
         )
-        model_targets = {}
-        override_model_targets = {}
-        if task_key == "ee/tache-2":
-            from study.expression.ee.responses import model_update_targets
-
-            model_targets = model_update_targets(
-                imported_sujets, content.load_ee_tache_two_response_key_updates()
-            )
-        elif task_key == "ee/tache-1":
-            from study.expression.ee.responses import model_version_keys
-
-            # EE1 intentionally keeps one current repository default. Carry a
-            # learner's edit or deletion of the former primary model onto its
-            # replacement, while removed alternatives remain archived.
-            for sujet in imported_sujets.values():
-                previous = previous_model_versions.get(sujet.pk, ())
-                current = sujet.model_versions
-                if not previous or len(current) != 1:
-                    continue
-                previous_key = model_version_keys(previous)[0]
-                current_key = model_version_keys(current)[0]
-                if previous_key != current_key:
-                    override_model_targets[(sujet.pk, previous_key)] = (
-                        sujet,
-                        current_key,
-                        1,
-                    )
         conflicts = self._reconcile_writing_sujet_state(
             task,
             {
@@ -479,9 +446,6 @@ class Command(BaseCommand):
                 for category in categories
                 for sujet in category.sujets
             },
-            previous_model_versions,
-            model_targets,
-            override_model_targets,
         )
         if conflicts:
             self.stdout.write(self.style.WARNING(
@@ -489,13 +453,7 @@ class Command(BaseCommand):
             ))
 
     @staticmethod
-    def _reconcile_writing_sujet_state(
-        task,
-        canonical_slug_by_slug,
-        previous_model_versions,
-        model_targets=None,
-        override_model_targets=None,
-    ):
+    def _reconcile_writing_sujet_state(task, canonical_slug_by_slug):
         """Move private writing work from equivalent aliases to the canonical sujet."""
         sujets = {
             sujet.slug: sujet
@@ -504,92 +462,7 @@ class Command(BaseCommand):
                 slug__in=canonical_slug_by_slug,
             )
         }
-        model_key_moves = []
-        archived_model_keys = []
-        from study.expression.ee.responses import model_version_keys, remap_model_overrides
-
-        model_targets = model_targets or {}
-        override_targets = dict(model_targets)
-        override_targets.update(override_model_targets or {})
-        for source_slug, canonical_slug in canonical_slug_by_slug.items():
-            source = sujets.get(source_slug)
-            canonical = sujets.get(canonical_slug)
-            if source is None or canonical is None:
-                continue
-            canonical_version_keys = model_version_keys(canonical.model_versions)
-            canonical_numbers_by_key = {
-                key: number for number, key in enumerate(canonical_version_keys, 1)
-            }
-            previous = previous_model_versions.get(source.pk, ())
-            previous_keys = model_version_keys(previous)
-            reserved_numbers = {
-                canonical_numbers_by_key[key]
-                for key in previous_keys if key in canonical_numbers_by_key
-            }
-            available_numbers_by_body = defaultdict(list)
-            for number, version in enumerate(canonical.model_versions, 1):
-                if number not in reserved_numbers:
-                    available_numbers_by_body[version["body"]].append(number)
-            for number, (version, version_key) in enumerate(
-                zip(previous, previous_keys), 1
-            ):
-                target_number = canonical_numbers_by_key.get(version_key)
-                if target_number is None:
-                    candidates = available_numbers_by_body[version["body"]]
-                    target_number = candidates.pop(0) if candidates else None
-                destination = canonical
-                target_path = None
-                if target_number is None:
-                    target = model_targets.get((source.pk, version_key))
-                    if target is None:
-                        if source.pk == canonical.pk or number <= len(source.model_versions):
-                            archived_model_keys.append((
-                                f"writing-sujet:{source.pk}:model-{number}",
-                                f"writing-sujet:{source.pk}:archived-model-{version_key}",
-                            ))
-                        continue
-                    destination, _, target_number = target
-                else:
-                    # Adding origin metadata or sharing an unchanged alias model
-                    # must not strand the private edit under its former digest.
-                    override_targets.setdefault(
-                        (source.pk, version_key),
-                        (
-                            canonical,
-                            canonical_version_keys[target_number - 1],
-                            target_number,
-                        ),
-                    )
-                if destination.pk != source.pk:
-                    target_path = reverse(
-                        "study:writing_sujet_detail",
-                        args=[task.part.slug, task.slug, destination.pk],
-                    )
-                source_key = f"writing-sujet:{source.pk}:model-{number}"
-                target_key = f"writing-sujet:{destination.pk}:model-{target_number}"
-                if source_key != target_key:
-                    model_key_moves.append(
-                        (
-                            source_key,
-                            f"writing-import:{task.pk}:{source.pk}:model-{number}",
-                            target_key,
-                            target_path,
-                        )
-                    )
-        conflicts = remap_model_overrides(override_targets)
-        # A removed model's ordinal can be reused by a different model. Retain
-        # its marks under its stable digest instead of merging unrelated quotes.
-        for source_key, archived_key in archived_model_keys:
-            Command._move_annotation_source_key(source_key, archived_key)
-        # Stage all version moves before resolving their final keys: ordering
-        # author versions first can otherwise overwrite another version's marks.
-        for source_key, temporary_key, _, _ in model_key_moves:
-            Command._move_annotation_source_key(source_key, temporary_key)
-        for _, temporary_key, target_key, target_path in model_key_moves:
-            Command._move_annotation_source_key(
-                temporary_key, target_key, target_path=target_path
-            )
-
+        conflicts = 0
         adopted_targets = {}
         for alias_slug, canonical_slug in canonical_slug_by_slug.items():
             if alias_slug == canonical_slug:
@@ -639,11 +512,7 @@ class Command(BaseCommand):
             Command._move_annotation_source_prefix(
                 f"writing-sujet:{alias.pk}:",
                 f"writing-sujet:{canonical.pk}:",
-                exclude_prefixes=(
-                    f"writing-sujet:{alias.pk}:model-",
-                    f"writing-sujet:{alias.pk}:archived-model-",
-                    f"writing-sujet:{alias.pk}:personal",
-                ),
+                exclude_prefixes=(f"writing-sujet:{alias.pk}:personal", f"writing-sujet:{alias.pk}:model-"),
             )
         if adopted_targets:
             resets = WrittenSubjectReset.objects.filter(

@@ -10,7 +10,6 @@ from django.test import SimpleTestCase
 from study.catalogue.loader import (
     EE_TACHE_THREE_MEMOIRES_DIR,
     load_ee_subject_themes,
-    load_ee_tache_three_author_responses,
     parse_ee_tache_three_responses,
 )
 from study.expression.ee.formulations.catalogue import (
@@ -230,13 +229,6 @@ class EeFormulationsContentTests(SimpleTestCase):
         self.assertNotIn("ee-tache3:mars:combinaison-8", sources)
         self.assertIn("ee-tache3:janvier:combinaison-19", sources)
 
-    def test_every_author_override_is_used(self):
-        authors = load_ee_tache_three_author_responses()
-        self.assertEqual(len(authors), 10)
-        self.assertLessEqual(
-            set(authors), {entry.source_key for entry in self.catalog.entries}
-        )
-
     def test_quotations_are_verbatim_effective_evidence(self):
         normalize = lambda text: " ".join(text.split())
         for entry in self.catalog.entries:
@@ -452,7 +444,6 @@ class EeFormulationsContentTests(SimpleTestCase):
         self.assertEqual(len(keys), len(set(keys)))
 
     def test_theme_language_is_grounded_in_both_response_parts(self):
-        authors = load_ee_tache_three_author_responses()
         provenance_sources = set()
         used_cross_theme_provenance = set()
         self.assertEqual(len(self.responses), 78)
@@ -535,7 +526,6 @@ class EeFormulationsContentTests(SimpleTestCase):
                 {"reformulation", "position", "position_claire"},
             )
         self.assertEqual(provenance_sources, set(self.responses))
-        self.assertLessEqual(set(authors), provenance_sources)
         self.assertEqual(
             used_cross_theme_provenance,
             {

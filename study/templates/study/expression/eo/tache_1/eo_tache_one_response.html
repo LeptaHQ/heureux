@@ -10,12 +10,12 @@
   <div class="question-bank-hero__copy">
     <h1 class="title-with-icon" style="--icon-accent: {{ task.color }};">
       <span class="title-with-icon__glyph">{% include "study/shared/partials/ui_icon.html" with name=task.icon only %}</span>
-      <span>Ma réponse</span>
+      <span>{% if personal_response or editing %}Ma réponse{% else %}Réponse modèle{% endif %}</span>
     </h1>
-    <p>Collez votre présentation pour la relire et l’entraîner à voix haute. Elle reste privée dans votre espace.</p>
+    {% if editing %}<p>Votre présentation reste privée dans votre espace.</p>{% endif %}
   </div>
-  {% if personal_response %}
-    <dl class="question-bank-hero__metrics" aria-label="Longueur de votre réponse">
+  {% if not editing %}
+    <dl class="question-bank-hero__metrics" aria-label="Longueur de la réponse">
       <div><dt>Mots</dt><dd>{{ word_count }}</dd></div>
       <div><dt>Durée estimée</dt><dd>≈ {{ speaking_duration }}</dd></div>
     </dl>
@@ -45,7 +45,7 @@
       </div>
     </section>
     <div class="response-edit__actions">
-      {% if personal_response %}<a class="btn" href="{% url 'study:eo_tache_one_response' %}">Annuler</a>{% endif %}
+      <a class="btn" href="{% url 'study:eo_tache_one_response' %}">Annuler</a>
       <button class="btn btn--primary" type="submit">Enregistrer</button>
     </div>
   </form>
@@ -53,14 +53,17 @@
   <article class="card card--pad eo1-response" aria-labelledby="eo1-response-title" data-read-aloud-scope>
     <header class="eo1-response__head">
       <div>
-        <h2 id="eo1-response-title">Votre présentation</h2>
-        <p class="muted">Mise à jour le {{ personal_response.updated_at|date:"j F Y" }}</p>
+        <h2 id="eo1-response-title">{% if personal_response %}Votre présentation{% else %}Présentation{% endif %}</h2>
+        {% if personal_response %}<p class="muted">Mise à jour le {{ personal_response.updated_at|date:"j F Y" }}</p>{% endif %}
       </div>
       <div class="writing-response-controls">
-        {% include "study/audio/partials/read_aloud_button.html" with label="Lire ma présentation en français" compact=True only %}
-        <a class="icon-button" href="{% url 'study:eo_tache_one_response' %}?modifier=1" data-response-edit aria-label="Modifier ma réponse" title="Modifier ma réponse">
+        {% include "study/audio/partials/read_aloud_button.html" with label=is_personal|yesno:"Lire ma présentation en français,Lire la présentation modèle en français" compact=True only %}
+        {% with edit_label=is_personal|yesno:"Modifier ma réponse,Personnaliser la réponse" %}
+        <a class="icon-button" href="{% url 'study:eo_tache_one_response' %}?modifier=1" data-response-edit aria-label="{{ edit_label }}" title="{{ edit_label }}">
           {% include "study/shared/partials/ui_icon.html" with name="pencil" only %}
         </a>
+        {% endwith %}
+        {% if personal_response %}
         <form method="post" action="{% url 'study:eo_tache_one_response' %}"
               data-response-delete
               data-confirm="Supprimer votre réponse de votre espace ? Cette action est définitive."
@@ -72,22 +75,23 @@
             <svg class="ui-icon" data-icon="trash" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M9 7V4h6v3M7 7l1 13h8l1-13M10 11v5M14 11v5"></path></svg>
           </button>
         </form>
-        {% include "study/expression/partials/response_copy_button.html" with source_id="eo1-response-copy" label="Copier ma réponse" label_hidden=True only %}
+        {% endif %}
+        {% include "study/expression/partials/response_copy_button.html" with source_id="eo1-response-copy" label=is_personal|yesno:"Copier ma réponse,Copier la réponse modèle" label_hidden=True only %}
       </div>
     </header>
     <div
       class="eo1-response__body markdown-prose"
-      data-read-aloud-text lang="fr" {% speech_attrs personal_response.body|markdown_prose %}
+      data-read-aloud-text lang="fr" {% speech_attrs body_value|markdown_prose private=is_personal %}
       data-annotation-root
-      data-annotation-source-key="personal-response:{{ task.part.slug }}:{{ task.slug }}">{{ personal_response.body|markdown_prose }}</div>
+      data-annotation-source-key="{% if personal_response %}personal-response:eo:tache-1{% else %}response:eo:tache-1:model{% endif %}">{{ body_value|markdown_prose }}</div>
     <p class="eo1-response__note">Durée estimée pour un débit posé d’environ {{ speaking_words_per_minute }} mots par minute.</p>
   </article>
-  {{ personal_response.body|json_script:"eo1-response-copy" }}
+  {{ body_value|json_script:"eo1-response-copy" }}
 {% endif %}
 </div>
 {% endblock %}
 
 {% block scripts %}
   {{ block.super }}
-  {% if personal_response and not editing %}<script src="{% static 'study/js/shared/prompt-copy.js' %}?v=3"></script>{% endif %}
+  {% if not editing %}<script src="{% static 'study/js/shared/prompt-copy.js' %}?v=3"></script>{% endif %}
 {% endblock %}

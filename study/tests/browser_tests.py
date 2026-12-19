@@ -576,7 +576,9 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.locator("[data-offline-deduplicate]").uncheck()
         expect(choices).to_have_count(2)
         choices.first.click()
-        expect(self.page.locator(".t1-response__body")).to_contain_text("Mon récit personnel")
+        expect(self.page.locator(".t1-response__body")).to_contain_text([
+            "Mon récit personnel", sujet.model_versions[0]["body"],
+        ])
         expect(self.page.locator("[data-offline-online]")).to_be_hidden()
         self.page.locator("[data-offline-next]").click()
         expect(self.page).to_have_url(second_url)
@@ -1854,7 +1856,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(self.page.locator("#lv-assess")).to_have_count(0)
         expect(self.page.locator("#lv-transcript .lv-written-response")).to_have_text(body)
 
-    def test_writing_response_copy_buttons_copy_each_model_and_personal_text(self):
+    def test_writing_copy_buttons_keep_the_model_available_beside_personal_text(self):
         self.context.add_init_script(
             """
             Object.defineProperty(navigator, "clipboard", {
@@ -1869,28 +1871,21 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         part = factories.make_part("ee")
         for tache in (1, 2):
             task = factories.make_task(part, f"tache-{tache}")
-            versions = (
-                "Bonjour,\n\nVoici ma première version.\nMerci !",
-                "Une autre version.\n\nAvec ses propres paragraphes.",
-            )
-            sujet = factories.make_writing_sujet(task, versions=versions)
+            model = "Bonjour,\n\nVoici ma première version.\nMerci !"
+            sujet = factories.make_writing_sujet(task, versions=(model,))
             detail_url = self.live_server_url + reverse(
                 "study:writing_sujet_detail", args=["ee", task.slug, sujet.pk]
             )
             for personal in (False, True):
-                expected = {
-                    f"model-{number}": body
-                    for number, body in enumerate(versions, 1)
-                }
+                expected = {"model-1": model}
                 if personal:
                     body = "Ma version privée.\n\nLes caractères < > & sont conservés."
                     PersonalWritingResponse.objects.create(
                         user=self.user, sujet=sujet, body=body
                     )
                     expected["personal"] = body
-                    expected.pop("model-1")
                 self.page.goto(detail_url)
-                self.page.locator(".t1-versions > summary").click()
+                expect(self.page.locator(".t1-response__body")).to_have_count(len(expected))
                 for key, text in expected.items():
                     button = self.page.locator(
                         '[data-prompt-copy-source="ee-writing-response-content"]'
@@ -1904,16 +1899,16 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                     self.assertEqual(self.page.url, detail_url)
                 self.assert_no_horizontal_overflow()
 
-    def test_ee2_editor_counts_up_to_180_words_and_replaces_the_current_response(self):
+    def test_ee2_editor_counts_up_to_180_words_and_keeps_the_model_visible(self):
         task = factories.make_task(factories.make_part("ee"), "tache-2")
-        original, alternative = "Le récit d'origine.", "Un autre récit."
-        sujet = factories.make_writing_sujet(task, versions=(original, alternative))
+        original = "Le récit d'origine."
+        sujet = factories.make_writing_sujet(task, versions=(original,))
         path = reverse("study:writing_sujet_detail", args=["ee", task.slug, sujet.pk])
         self.page.goto(self.live_server_url + path)
-        edit = self.page.get_by_role("link", name="Modifier la réponse principale")
-        edit.click()
+        self.page.get_by_role("link", name="Personnaliser la réponse").click()
         editor = self.page.get_by_label("Votre réponse", exact=True)
         expect(editor).to_have_value(original)
+        expect(self.page.locator(".section-card--model .t1-response__body")).to_have_text(original)
         status = self.page.locator("[data-writing-word-status]")
         for count, guidance in ((181, "1 mot à retirer"), (153, "dans la limite")):
             with self.subTest(count=count):
@@ -1922,9 +1917,10 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 expect(status).to_have_text(f"{count} mots · {guidance} · objectif 120–180")
         self.page.get_by_role("button", name="Enregistrer les modifications", exact=True).click()
         responses = self.page.locator(".t1-response__body")
-        expect(responses).to_have_text([body, alternative])
-        edit.click()
+        expect(responses).to_have_text([body, original])
+        self.page.get_by_role("link", name="Modifier ma réponse").click()
         expect(editor).to_have_value(body)
+        expect(self.page.locator(".section-card--model .t1-response__body")).to_have_text(original)
 
     def test_ee1_pistes_preserve_personal_response_highlights_and_copy_controls(self):
         task = self._import_ee_writing_content()[1]
@@ -1966,13 +1962,11 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.assertEqual(root.text_content(), saved["text"])
         main = self.page.locator(".section-card--personal")
         expect(main.locator("[data-writing-response-edit]")).to_have_count(1)
-        expect(main.locator("[data-writing-response-delete]")).to_have_count(0)
+        expect(main.locator("[data-writing-response-delete]")).to_have_count(1)
         main.get_by_role("button", name="Copier ma réponse", exact=True).click()
         self.page.wait_for_function("window.__copiedResponse !== undefined")
         self.assertEqual(self.page.evaluate("window.__copiedResponse"), body)
-        original = hints.inner_text()
-        expect(self.page.locator(".t1-versions > summary")).to_have_count(0)
-        self.assertEqual(hints.inner_text(), original)
+        expect(self.page.locator(".section-card--model")).to_be_visible()
         self.assert_no_horizontal_overflow()
 
     def test_ee1_pistes_share_equivalent_subjects_without_javascript(self):
@@ -2019,26 +2013,15 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         finally:
             context.close()
 
-    def test_writing_response_controls_edit_and_delete_only_selected_alternatives(self):
+    def test_only_the_personal_answer_can_be_deleted_and_the_model_keeps_its_marks(self):
         part = factories.make_part("ee")
         task = factories.make_task(part, "tache-1")
-        sujet = factories.make_writing_sujet(
-            task, versions=("Premier modèle.", "Deuxième modèle.", "Troisième modèle."),
-        )
+        sujet = factories.make_writing_sujet(task, versions=("Réponse partagée.",))
         body = "Ma réponse principale.\n\nElle reste inchangée."
         personal = PersonalWritingResponse.objects.create(user=self.user, sujet=sujet, body=body)
         path = reverse("study:writing_sujet_detail", args=["ee", task.slug, sujet.pk])
-        self.context.add_init_script("""
-            Object.defineProperty(navigator, "clipboard", {
-              configurable: true,
-              value: {writeText: text => {
-                window.__copiedResponse = text;
-                return Promise.resolve();
-              }}
-            });
-        """)
         self.page.goto(self.live_server_url + path + "?deduplicate=0")
-        for suffix, quote in (("personal", "Ma réponse principale."), ("model-3", "Troisième modèle.")):
+        for suffix, quote in (("personal", "Ma réponse principale."), ("model-1", "Réponse partagée.")):
             root = self.page.locator(
                 f'[data-annotation-source-key="writing-sujet:{sujet.pk}:{suffix}"]'
             )
@@ -2056,15 +2039,13 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             )
         self.page.reload()
         main = self.page.locator(".section-card--personal")
-        expect(main.locator("[data-writing-response-edit]")).to_have_count(1)
-        expect(main.locator("[data-writing-response-delete]")).to_have_count(0)
+        model = self.page.locator(".section-card--model")
+        expect(model.locator("[data-writing-response-edit], [data-writing-response-delete]")).to_have_count(0)
+        expect(model.locator("mark.user-highlight")).to_have_text("Réponse partagée.")
         expect(main.locator('[data-writing-response-edit] [data-icon="pencil"]')).to_be_visible()
-        expect(main.locator(".writing-response-controls .icon-button")).to_have_count(2)
-        expect(main.locator('[data-writing-response-edit]')).to_have_attribute(
-            "aria-label", "Modifier la réponse principale",
-        )
+        expect(main.locator('[data-writing-response-delete] [data-icon="trash"]')).to_be_visible()
+        expect(main.get_by_role("link", name="Modifier ma réponse")).to_be_visible()
         expect(main.locator("mark.user-highlight")).to_have_text("Ma réponse principale.")
-        self.page.locator(".t1-versions > summary").click()
         for width in (390, 1183):
             self.page.set_viewport_size({"width": width, "height": 844})
             self.assert_no_horizontal_overflow()
@@ -2079,48 +2060,25 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                     self.assertEqual(box["height"], 32)
                     self.assertAlmostEqual(box["y"], boxes[0]["y"], delta=1)
                 self.assertEqual([box["x"] for box in boxes], sorted(box["x"] for box in boxes))
-        second = self.page.locator(
-            f'[data-annotation-source-key="writing-sujet:{sujet.pk}:model-2"]'
-        ).locator("xpath=ancestor::section[1]")
-        expect(second.locator('[data-writing-response-delete] [data-icon="trash"]')).to_be_visible()
-        expect(second.locator(".writing-response-controls .icon-button")).to_have_count(3)
-        second.locator("[data-writing-response-delete] button").click()
+        delete = main.get_by_role("button", name="Supprimer ma réponse")
+        delete.click()
         dialog = self.page.locator("[data-confirm-dialog]")
         expect(dialog).to_be_visible()
         dialog.get_by_role("button", name="Annuler", exact=True).click()
-        expect(second).to_be_visible()
-        second.locator("[data-writing-response-delete] button").click()
+        expect(main).to_be_visible()
+        delete.click()
         with self.page.expect_navigation():
             dialog.locator("[data-confirm-accept]").click()
         self.assertIn("deduplicate=0", self.page.url)
-        expect(second).to_have_count(0)
-        expect(main.locator("mark.user-highlight")).to_have_text("Ma réponse principale.")
-        self.page.locator(".t1-versions > summary").click()
-        third = self.page.locator(
-            f'[data-annotation-source-key="writing-sujet:{sujet.pk}:model-3"]'
-        ).locator("xpath=ancestor::section[1]")
-        expect(third.locator("mark.user-highlight")).to_have_text("Troisième modèle.")
-        third.locator("[data-writing-response-edit]").click()
-        expect(self.page.locator('textarea[name="body"]')).to_have_value("Troisième modèle.")
-        changed = "Troisième modèle. Voici mes précisions."
-        self.page.locator('textarea[name="body"]').fill(changed)
-        self.page.get_by_role("button", name="Enregistrer les modifications", exact=True).click()
-        self.page.locator(".t1-versions > summary").click()
-        expect(third.locator(".t1-response__body")).to_have_text(changed)
-        expect(third.locator("mark.user-highlight")).to_have_text("Troisième modèle.")
-        third.locator('[data-prompt-copy-key="model-3"]').click()
-        self.page.wait_for_function("text => window.__copiedResponse === text", arg=changed)
-        expect(main.locator("mark.user-highlight")).to_have_text("Ma réponse principale.")
-        personal.refresh_from_db()
-        self.assertEqual(personal.body, body)
-        main.locator("[data-writing-response-edit]").click()
-        expect(self.page.locator('textarea[name="body"]')).to_have_value(body)
-        expect(self.page.get_by_role("button", name="Supprimer ma version", exact=True)).to_have_count(0)
+        expect(main).to_have_count(0)
+        expect(model.locator("mark.user-highlight")).to_have_text("Réponse partagée.")
+        expect(model.get_by_role("link", name="Personnaliser la réponse")).to_be_visible()
+        self.assertFalse(PersonalWritingResponse.objects.filter(pk=personal.pk).exists())
 
-    def test_ee1_model_opening_edit_keeps_one_response_and_the_same_highlights(self):
+    def test_ee1_personalizing_the_opening_leaves_model_highlights_in_place(self):
         self._assert_ee1_opening_edit_preserves_highlights()
 
-    def test_ee1_existing_copy_consolidates_and_keeps_highlights_when_edited_again(self):
+    def test_ee1_existing_copy_keeps_its_own_highlights_when_edited_again(self):
         self._assert_ee1_opening_edit_preserves_highlights(existing_copy=True)
 
     def _assert_ee1_opening_edit_preserves_highlights(self, *, existing_copy=False):
@@ -2130,6 +2088,9 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         sujet = factories.make_writing_sujet(task, versions=(ORIGINAL,))
         path = reverse("study:writing_sujet_detail", args=["ee", task.slug, sujet.pk])
         key = f"writing-sujet:{sujet.pk}:model-1"
+        if existing_copy:
+            PersonalWritingResponse.objects.create(user=self.user, sujet=sujet, body=EDITED)
+            key = f"writing-sujet:{sujet.pk}:personal"
         self.page.goto(self.live_server_url + path + "?deduplicate=0")
         root = self.page.locator(f'[data-annotation-source-key="{key}"]')
         saved = []
@@ -2145,13 +2106,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 user=self.user, task=task, kind=AnnotationKind.HIGHLIGHT,
                 source_path=path, source_key=key, quote=quote, **offsets,
             ))
-        if existing_copy:
-            PersonalWritingResponse.objects.create(user=self.user, sujet=sujet, body=EDITED)
-            key = f"writing-sujet:{sujet.pk}:personal"
-            root = self.page.locator(f'[data-annotation-source-key="{key}"]')
         self.page.reload()
-        expect(self.page.locator(".t1-response__body[data-annotation-root]")).to_have_count(1)
-        expect(self.page.locator(".t1-versions > summary")).to_have_count(0)
+        expect(self.page.locator(".t1-response__body[data-annotation-root]")).to_have_count(2 if existing_copy else 1)
         expect(root.locator("mark.user-highlight")).to_have_count(len(saved))
         root.locator("xpath=ancestor::section[1]").locator("[data-writing-response-edit]").click()
         changed = (
@@ -2161,29 +2117,25 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.locator('textarea[name="body"]').fill(changed)
         self.page.locator('button[type="submit"][value="save"]').click()
         self.assertIn("deduplicate=0", self.page.url)
-        expect(self.page.locator(".t1-versions > summary")).to_have_count(0)
-        expect(self.page.locator(".t1-response__body[data-annotation-root]")).to_have_count(1)
-        expect(root).to_contain_text("Je suis ravi que tu viennes à mon mariage")
+        expect(self.page.locator(".section-card--personal")).to_contain_text("Je suis ravi que tu viennes à mon mariage")
+        expect(self.page.locator(".section-card--model")).to_contain_text("Salut Cédric,")
         for _ in range(2):
             for annotation in saved:
                 expect(root.locator(f'mark[data-highlight-id="{annotation.pk}"]')).to_have_text(annotation.quote)
             self.page.reload()
-        self.assertEqual(
-            PersonalWritingResponse.objects.filter(user=self.user, sujet=sujet).count(),
-            int(existing_copy),
-        )
+        self.assertEqual(PersonalWritingResponse.objects.get(user=self.user, sujet=sujet).body, changed)
 
     def test_ee2_article_title_is_in_the_answer_and_copy_without_losing_highlights(self):
         tasks = self._import_ee_writing_content()
-        sujet = tasks[2].writing_sujets.get(slug="janvier-combinaison-6")
-        body = sujet.model_versions[1]["body"]
-        title, _, old_body = body.partition("\n\n")
-        quote = "vallée du Douro"
+        sujet = tasks[2].writing_sujets.get(slug="janvier-combinaison-2")
+        body = sujet.model_versions[0]["body"]
+        title, _, old_body = body.replace("\r\n", "\n").partition("\n\n")
+        quote = "apprendre le français"
         start = old_body.index(quote)
         path = reverse("study:writing_sujet_detail", args=["ee", "tache-2", sujet.pk])
         Annotation.objects.create(
             user=self.user, task=tasks[2], kind=AnnotationKind.HIGHLIGHT,
-            source_path=path, source_key=f"writing-sujet:{sujet.pk}:model-2",
+            source_path=path, source_key=f"writing-sujet:{sujet.pk}:model-1",
             quote=quote, start_offset=start, end_offset=start + len(quote),
             prefix=old_body[max(0, start - 160):start],
             suffix=old_body[start + len(quote):start + len(quote) + 160],
@@ -2196,13 +2148,12 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         """)
         self.page.goto(self.live_server_url + path)
         root = self.page.locator(
-            f'[data-annotation-root][data-annotation-source-key="writing-sujet:{sujet.pk}:model-2"]'
+            f'[data-annotation-root][data-annotation-source-key="writing-sujet:{sujet.pk}:model-1"]'
         )
-        root.locator("xpath=ancestor::details[1]").locator(":scope > summary").click()
         expect(root.locator("p").first).to_have_text(title)
         expect(root.locator("mark.user-highlight")).to_have_text(quote)
         self.page.locator(
-            '[data-prompt-copy-source="ee-writing-response-content"][data-prompt-copy-key="model-2"]'
+            '[data-prompt-copy-source="ee-writing-response-content"][data-prompt-copy-key="model-1"]'
         ).click()
         self.page.wait_for_function("window.__answerCopy !== undefined")
         self.assertEqual(self.page.evaluate("window.__answerCopy"), body)
@@ -2220,11 +2171,12 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             });
             """
         )
-        _, task = self._import_ee_tache_three_content()
-        card = self.user.study_cards.filter(response__theme__task=task).first()
-        response = card.response
-        canonical = response.prompts.get(is_canonical=True)
-        path = response_detail_url(response)
+        months, task = self._import_ee_tache_three_content()
+        canonical = Prompt.objects.select_related("response").get(
+            content_key=months[0].combinaisons[0].content_key,
+        )
+        response = canonical.response
+        path = prompt_detail_url(canonical)
         self.page.goto(self.live_server_url + path)
         root = self.page.locator(
             "[data-annotation-root]"
@@ -2341,6 +2293,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                     ],
                 )
                 response_card = self.page.locator(".section-card--ee-response")
+                expect(response_card.locator(".ee-response-card__head .spine-label")).to_have_text("Réponse modèle")
                 expect(response_card.locator(".ee-response-part")).to_have_count(2)
                 expect(
                     response_card.locator("[data-outline-label]")
@@ -2479,17 +2432,14 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(root.locator("mark.user-highlight")).to_have_text(legacy.quote)
 
     def test_ee3_highlight_updates_subject_progress_without_reload(self):
-        _, task = self._import_ee_tache_three_content()
-        response = self.user.study_cards.filter(
-            response__theme__task=task
-        ).first().response
-        path = response_detail_url(response)
-        self.page.goto(self.live_server_url + path)
+        months, _ = self._import_ee_tache_three_content()
+        prompt = Prompt.objects.get(content_key=months[0].combinaisons[0].content_key)
+        self.page.goto(self.live_server_url + prompt_detail_url(prompt))
         root = self.page.locator(
             ".section-card--ee-response [data-outline-label='Position']"
         )
         progress_status = self.page.locator(
-            f'[data-subject-progress-status="{response.pk}"]'
+            f'[data-subject-progress-status="{prompt.response_id}"]'
         )
         expect(progress_status).to_have_text("À commencer")
         self.select_prompt(start=0, end=24, target=root)
@@ -3406,7 +3356,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 self.click_subject_marker(card.get_by_role("button", name=re.compile("^Remettre ce sujet à commencer :")))
                 expect(card.locator(".progress-status")).to_have_text("À commencer")
                 expect(card.get_by_text("Commencée")).to_have_count(0)
-                expect(self.page.locator(".t1-response__body")).to_contain_text(personal.body)
+                expect(self.page.locator(".section-card--personal .t1-response__body")).to_contain_text(personal.body)
                 self.click_subject_marker(card.get_by_role("checkbox"))
                 expect(card.locator(".progress-status")).to_have_text("Terminé")
                 self.assertTrue(PersonalWritingResponse.objects.filter(pk=personal.pk, body=personal.body).exists())
@@ -4846,30 +4796,16 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(self.page.locator('[data-prompt-copy-source="oral-response-copy"]')).to_have_count(0)
         expect(self.page.locator("#oral-response-copy")).to_have_count(0)
         self.assertNotIn("is-personalized", self.page.locator("body").get_attribute("class") or "")
-        source_data = self.page.locator(".answer-columns[data-annotation-root]").first.evaluate("""
-            root => {
-              const quote = root.querySelector(".spine-text").textContent;
-              const text = root.textContent;
-              const start = text.indexOf(quote);
-              return {
-                quote, start, end: start + quote.length,
-                prefix: text.slice(Math.max(0, start - 160), start),
-                suffix: text.slice(start + quote.length, start + quote.length + 160),
-                key: JSON.parse(root.dataset.annotationLegacySourceKeys)[0]
-              };
-            }
-        """)
-        Annotation.objects.create(
-            user=self.user, task=prompt.theme.task, kind=AnnotationKind.HIGHLIGHT,
-            source_path=url, source_key=source_data["key"], quote=source_data["quote"],
-            start_offset=source_data["start"], end_offset=source_data["end"],
-            prefix=source_data["prefix"], suffix=source_data["suffix"],
-        )
+        root = self.page.locator(".answer-columns[data-annotation-root]")
+        expect(root).to_have_attribute("data-annotation-source-key", f"response:{prompt.content_key}:model")
+        introduction = root.locator('[data-response-field="introduction"]')
+        quote = introduction.text_content()
+        self.save_current_prompt_highlight(introduction)
         self.page.reload()
-        expect(self.page.locator("mark.user-highlight")).to_have_count(1)
+        expect(introduction.locator("mark.user-highlight")).to_have_text(quote)
         PersonalResponse.objects.create(
             user=self.user, response=prompt.response,
-            position="Changed beginning. " + source_data["quote"],
+            position="Changed beginning. " + quote,
         )
         self.page.goto(self.live_server_url + url)
         expect(self.page.locator("mark.user-highlight")).to_have_count(0)
@@ -4878,7 +4814,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             + reverse("study:task_notes", args=["eo", "tache-3"])
             + "?tab=highlights"
         )
-        expect(self.page.get_by_text(source_data["quote"], exact=True)).to_be_visible()
+        expect(self.page.get_by_text(quote, exact=True)).to_be_visible()
 
         task = self._import_eo_tache_two_content()
         single = next(group for group in content.parse_tache_two_responses() if len(group.prompts) == 1)

@@ -4,8 +4,6 @@ import json
 import hashlib
 import re
 from dataclasses import replace
-from pathlib import Path
-from unittest.mock import patch
 
 from django.test import SimpleTestCase, TestCase
 from django.utils import timezone
@@ -33,15 +31,12 @@ from .test_ee_tache_three_memory_translations import AnnotationRootText
 
 
 SOURCE_TITLE_DIGEST = (
-    "92aba32efb8383e66a459dedf8cf9f2cbbc6bcc8772e8356ff2e9cad86f468a8"
-)
-AUTHOR_TITLE_DIGEST = (
-    "279153a67d657634510081cb94dc2151d712abe96965e9cb179c564aec8b812c"
+    "a2781705f5f1d8c041109e00d0acfa65cd9e568c5c9a353e63ad7ff88d4b11c1"
 )
 
 
 class EeTacheThreeTitleContentTests(SimpleTestCase):
-    def test_source_and_author_titles_are_unchanged(self):
+    def test_monthly_sources_retain_the_published_titles(self):
         source_titles = []
         for path in sorted(content.EE_TACHE_THREE_RESPONSES_DIR.glob("*.md")):
             text = path.read_text(encoding="utf-8")
@@ -57,21 +52,6 @@ class EeTacheThreeTitleContentTests(SimpleTestCase):
         self.assertEqual(
             hashlib.sha256("\n".join(source_titles).encode()).hexdigest(),
             SOURCE_TITLE_DIGEST,
-        )
-
-        payload = json.loads(
-            content.EE_TACHE_THREE_AUTHOR_RESPONSES_PATH.read_text(
-                encoding="utf-8"
-            )
-        )
-        author_titles = [
-            f"{row['content_key']}|{row['heading']}"
-            for row in payload["responses"]
-        ]
-        self.assertEqual(len(author_titles), 10)
-        self.assertEqual(
-            hashlib.sha256("\n".join(author_titles).encode()).hexdigest(),
-            AUTHOR_TITLE_DIGEST,
         )
 
     def test_all_source_totals_include_the_title_without_changing_part_counts(self):
@@ -99,9 +79,8 @@ class EeTacheThreeTitleContentTests(SimpleTestCase):
                     count += 1
         self.assertEqual(count, 138)
 
-    def test_effective_titles_follow_author_overrides_and_canonical_groups(self):
+    def test_each_model_uses_the_canonical_monthly_answer(self):
         responses = content.parse_ee_tache_three_responses()
-        authors = content.load_ee_tache_three_author_responses()
         sources = {
             row.content_key: row
             for month in content.load_ee_tache_three_months()
@@ -109,14 +88,12 @@ class EeTacheThreeTitleContentTests(SimpleTestCase):
         }
         self.assertEqual(len(responses), 78)
         self.assertEqual(sum(len(row.prompts) for row in responses), 138)
-        self.assertEqual(len(authors), 10)
         for row in responses:
             with self.subTest(key=row.content_key):
-                author = authors.get(row.content_key)
                 source = sources[row.content_key]
-                self.assertEqual(row.reformulation, author["heading"] if author else source.heading)
-                self.assertEqual(row.position, author["synthese"] if author else source.synthese)
-                self.assertEqual(row.position_claire, author["point_de_vue"] if author else source.point_de_vue)
+                self.assertEqual(row.reformulation, source.heading)
+                self.assertEqual(row.position, source.synthese)
+                self.assertEqual(row.position_claire, source.point_de_vue)
                 answer = content.ee_tache_three_answer_text(
                     row.reformulation, row.position, row.position_claire,
                 )
@@ -138,29 +115,7 @@ class EeTacheThreeTitleContentTests(SimpleTestCase):
         with self.assertRaisesMessage(ValueError, "including title) has 182 words"):
             content._ee_tache_three_parse_essays(source)
 
-    def test_author_parser_rejects_a_title_that_pushes_the_total_over_180(self):
-        payload = {
-            "version": 1,
-            "responses": [{
-                "content_key": "ee-tache3:janvier:combinaison-1",
-                "heading": "Un titre",
-                "synthese": " ".join(["synthèse"] * 60),
-                "point_de_vue": " ".join(["opinion"] * 120),
-                "origin": "author",
-            }],
-        }
-        with patch.object(Path, "read_text", return_value=json.dumps(payload)):
-            # Keep the bundled membership contracts independent of the mocked file.
-            with (
-                patch.object(content, "load_ee_subject_keys", return_value=(
-                    "ee-tache3:janvier:combinaison-1",
-                )),
-                patch.object(content, "ee_canonical_by_content_key", return_value={}),
-                self.assertRaisesMessage(ValueError, "including title) has 182 words"),
-            ):
-                content.load_ee_tache_three_author_responses(Path("author-responses.json"))
-
-    def test_merged_parser_validates_the_effective_answer_with_its_title(self):
+    def test_parser_validates_the_effective_answer_with_its_title(self):
         months = content.load_ee_tache_three_months()
         response = months[0].combinaisons[3]
         body_count = content._ee_word_count(
@@ -227,7 +182,7 @@ class EeTacheThreeTitlePageTests(TestCase):
                     page, f'<h2 class="spine-text">{row.reformulation}</h2>', html=True,
                 )
                 self.assertContains(page, 'aria-label="Réponse complète"', count=1)
-                self.assertContains(page, '<div class="spine-label">Réponse</div>', html=True)
+                self.assertContains(page, '<div class="spine-label">Réponse modèle</div>', html=True)
                 self.assertContains(page, 'class="detail-head detail-head--compact"')
                 self.assertContains(
                     page,

@@ -278,15 +278,15 @@ Pour ma part, je trouve normal de vivre chez ses parents si cela permet de prép
 
 ### La croissance urbaine : densifier sans détruire
 
-**Partie 1 — Synthèse (50 mots)**
+**Partie 1 — Synthèse (55 mots)**
 
-Les deux documents abordent les effets de la croissance des villes sur l’environnement. Le premier rappelle que les arbres retiennent du carbone et regrette qu’on les coupe pour construire des routes et des bâtiments. En revanche, le second indique qu’un citadin consomme moins d’énergie qu’une personne vivant à la campagne.
+Les deux documents abordent l’impact environnemental de l’expansion des villes. Le premier dénonce la déforestation et la disparition d’espaces verts capables de retenir le carbone, remplacés par des bâtiments et des routes. En revanche, le second rappelle qu’un citadin consomme moins d’énergie qu’un habitant rural, ce qui nuance l’idée que les villes seraient systématiquement antiécologiques.
 
 **Partie 2 — Point de vue personnel (97 mots)**
 
 Pour ma part, je pense qu’une ville peut grandir sans sacrifier ses espaces verts. Tout d’abord, construire des logements près des transports en commun permet de limiter les trajets en voiture. Quand le métro est à deux pas de chez soi, on l’utilise plus facilement pour aller travailler. De plus, il vaut mieux construire sur des terrains déjà bétonnés que de couper des arbres. Par exemple, la mairie peut construire des logements et aménager un jardin sur un ancien parking. En conclusion, je préfère des quartiers bien desservis où il reste de la place pour la nature.
 
-**Total : 153 mots (titre compris)**
+**Total : 158 mots (titre compris)**
 
 ---
 

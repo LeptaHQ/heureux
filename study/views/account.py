@@ -29,7 +29,6 @@ from study.accounts.services import (
     provision_user_study_data,
     reset_pin_with_recovery,
 )
-from study.expression.ee.adoption import AdoptionUnavailable, adopt_ee2_defaults, preview_ee2_adoption
 from ..forms import (
     ChangePinForm,
     CurrentPinForm,
@@ -63,7 +62,6 @@ from ..models import (
     ReviewSession,
     Settings,
     ThemeVocabularyProgress,
-    WritingResponseOverride,
     WritingSimulationAttempt,
     WritingSujetAdoptedActivity,
     WritingSujetCompletion,
@@ -78,7 +76,7 @@ from .review import (
 from study.learning.practice import lock_course_user, public_snapshot
 from study.simulation.oral_jobs import lock_simulations
 
-ACCOUNT_EXPORT_VERSION = 20
+ACCOUNT_EXPORT_VERSION = 21
 
 
 def _auth_redirect(request):
@@ -216,7 +214,6 @@ def _render_settings(request, *, section="compte", status=200, **forms):
             user=request.user,
             suspended=True,
         ).count()
-        context["ee2_defaults_adopted"] = request.GET.get("ee2_defaults") == "adopted"
     else:
         context["reset_form"] = ResetProgressForm(request.user, auto_id="id_reset_progress_%s")
         if request.user.get_username() != ACCOUNT_ADMIN_USERNAME:
@@ -226,7 +223,6 @@ def _render_settings(request, *, section="compte", status=200, **forms):
 
 
 @never_cache
-@sensitive_post_parameters("current_pin")
 def settings_view(request):
     if request.method == "POST":
         action = request.POST.get("action", "")
@@ -236,38 +232,9 @@ def settings_view(request):
                 suspended=True,
             ).update(suspended=False)
             return redirect(reverse("study:settings", query={"section": "donnees", "unsuspended": 1}))
-        if action == "adopt_ee2_defaults":
-            form = CurrentPinForm(request.user, request.POST)
-            if not form.is_valid():
-                return _ee2_defaults_preview(request, form=form, status=400)
-            try:
-                adopt_ee2_defaults(request.user, request.POST.get("snapshot", ""))
-            except AdoptionUnavailable:
-                return _ee2_defaults_preview(request, status=409)
-            return redirect(reverse("study:settings", query={"section": "donnees", "ee2_defaults": "adopted"}))
         return HttpResponseBadRequest("Invalid settings action.")
     section = request.GET.get("section")
-    if section == "donnees" and request.GET.get("ee2_defaults") == "preview":
-        return _ee2_defaults_preview(request)
     return _render_settings(request, section=section if section in _SETTINGS_SECTIONS else "compte")
-
-
-def _ee2_defaults_preview(request, *, form=None, status=200):
-    error = ""
-    try:
-        preview = preview_ee2_adoption(request.user)
-    except AdoptionUnavailable:
-        preview = None
-        error = "Certaines copies ne correspondent pas aux modèles actuels. Aucune n’a été supprimée."
-    else:
-        if status == 409:
-            error = "La confirmation n’est plus valide ou un surlignage est en conflit. Rien n’a été supprimé."
-        elif preview is None:
-            error = "Vous n’avez aucune copie personnelle ou version masquée pour cette tâche."
-    return _render_settings(
-        request, section="donnees", status=status, ee2_defaults_preview=preview,
-        ee2_defaults_error=error, ee2_defaults_form=form or CurrentPinForm(request.user),
-    )
 
 
 @require_POST
@@ -657,20 +624,6 @@ def export_account(request):
             )
             .select_related("sujet__task__part")
             .order_by("created_at", "pk")
-        ],
-        "writing_response_overrides": [
-            {
-                "part": override.sujet.task.part.slug,
-                "task": override.sujet.task.slug,
-                "sujet": override.sujet.slug,
-                "version_key": override.version_key,
-                "body": override.body,
-                "is_deleted": override.is_deleted,
-                "updated_at": override.updated_at,
-            }
-            for override in WritingResponseOverride.objects.filter(user=request.user)
-            .select_related("sujet__task__part")
-            .order_by("updated_at", "pk")
         ],
         "personal_question_responses": [
             {

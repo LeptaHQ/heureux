@@ -18046,6 +18046,18 @@ html[data-theme|="reader"] :is(a, button, input, select, textarea, summary):focu
   --ce-coral-soft: var(--bg-soft);
 }
 [data-theme|="reader"] .collection-table--listening .ce-group-test-row { --co-action-size: 2rem; }
+[data-theme|="reader"] .co .ce-group-test-row__modes .icon-button {
+  border-color: var(--border-strong);
+  background: var(--surface);
+}
+[data-theme|="reader"] .co .comprehension-completion-check [aria-checked="false"] .ui-icon { visibility: hidden; }
+[data-theme|="reader"] .co progress {
+  appearance: none;
+  height: .5rem;
+  border: 1px solid var(--text);
+  background: var(--surface);
+}
+[data-theme|="reader"] .co progress::-webkit-progress-bar { background: var(--surface); }
 [data-theme|="reader"] .lv-studio {
   --lv-action: var(--primary);
   --lv-action-ink: var(--primary-ink);
@@ -18057,6 +18069,9 @@ html[data-theme|="reader"] :is(a, button, input, select, textarea, summary):focu
 [data-theme|="reader"] .bg-learning { background: #999; }
 [data-theme|="reader"] .ee1-timer.is-warning,
 [data-theme|="reader"] .co-position [role="timer"].is-warning,
+[data-theme|="reader"] .co .subject-retry [aria-pressed="true"],
+[data-theme|="reader"] .co .question-study.is-marked .question-study__icon,
+[data-theme|="reader"] .co .eo3-speed__button[aria-expanded="true"],
 [data-theme|="reader"] .co-choice.is-correct .co-letter,
 [data-theme|="reader"] :is(.ce-results-map__legend, .ce-results-map__grid) .is-correct {
   border-color: var(--text);

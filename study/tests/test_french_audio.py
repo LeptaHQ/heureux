@@ -1,3 +1,4 @@
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import replace
 from datetime import timedelta
 from html.parser import HTMLParser
@@ -6,6 +7,7 @@ import json
 from pathlib import Path
 import subprocess
 from tempfile import TemporaryDirectory
+from threading import Barrier
 from unittest.mock import Mock, patch
 
 import httpx
@@ -15,9 +17,9 @@ from django.contrib.auth import get_user_model
 from django.core import signing
 from django.core.management import call_command
 from django.core.management.base import CommandError
-from django.db import OperationalError
+from django.db import OperationalError, connections
 from django.template import Context, Template
-from django.test import Client, SimpleTestCase, TestCase, override_settings
+from django.test import Client, SimpleTestCase, TestCase, TransactionTestCase, override_settings, skipUnlessDBFeature, tag
 from django.urls import reverse
 from django.utils import timezone
 
@@ -56,6 +58,16 @@ def listening_mp3(source, *, seek_table=False):
             capture_output=True, check=True, timeout=30,
         )
         return clip.read_bytes()
+
+
+def working_listening_recording(test_slug, number):
+    question = listening.published_questions().get(test__slug=test_slug, number=number)
+    spec = listening.question_spec(question)
+    return FrenchNarration.objects.create(
+        pk=spec.fingerprint, target_group=spec.group, text=spec.text,
+        voice_id=spec.voice_id, model_id=spec.model_id,
+        status="working", lease_until=timezone.now() + french.RECORDING_LEASE,
+    )
 
 
 class Sources(HTMLParser):
@@ -306,7 +318,7 @@ class FrenchAudioTests(TestCase):
 
     @override_settings(FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=500)
     @patch("study.audio.french.synthesize")
-    def test_stale_requests_configuration_and_concurrent_work_fail_before_spend(self, provider):
+    def test_stale_requests_changed_settings_and_duplicate_claims_fail_before_spend(self, provider):
         recording = enqueue(self.spec, self.user.pk, None)
         with self.settings(ELEVENLABS_VOICE_ID="OtherVoice"):
             with self.assertRaisesMessage(NarrationError, "changed"):
@@ -314,10 +326,8 @@ class FrenchAudioTests(TestCase):
         FrenchNarration.objects.filter(pk=recording.pk).update(created_at=timezone.now() - timedelta(days=2))
         with self.assertRaisesMessage(NarrationError, "expired"):
             generate_prepared(recording.pk, pin=AUDIO_PIN)
-        FrenchNarration.objects.filter(pk=recording.pk).update(created_at=timezone.now())
-        busy = enqueue(speech_spec("En cours."), self.user.pk, None)
-        FrenchNarration.objects.filter(pk=busy.pk).update(status="working")
-        with self.assertRaisesMessage(NarrationError, "in progress"):
+        FrenchNarration.objects.filter(pk=recording.pk).update(created_at=timezone.now(), status="working")
+        with self.assertRaises(french.RecordingBusy):
             generate_prepared(recording.pk, pin=AUDIO_PIN)
         provider.assert_not_called()
         self.assertEqual(FrenchNarrationBudget.objects.get().reserved_characters, 0)
@@ -384,6 +394,46 @@ class FrenchReaderTemplateTests(TestCase):
         self.assertEqual(model["data-speech-text"], self.sujet.model_versions[0]["body"])
         editor = self.client.get(reverse("study:writing_sujet_edit", args=["ee", "tache-1", self.sujet.pk]))
         self.assertEqual(Sources(editor.content.decode()).sources[0]["data-speech-text"], model["data-speech-text"])
+
+
+@skipUnlessDBFeature("has_select_for_update")
+@tag("database-locking")
+@override_settings(**{**SETTINGS, "FRENCH_AUDIO_GENERATION_ENABLED": True, "FRENCH_AUDIO_CHARACTER_BUDGET": 10000})
+class ListeningAudioConcurrencyTests(TransactionTestCase):
+    @patch("study.audio.french.synthesize")
+    def test_different_tests_can_record_together_and_reserve_both_costs(self, provider):
+        tests = [
+            replace(test, questions=test.questions[:1], expected_question_count=1)
+            for test in load_comprehension_tests() if test.slug in ("co-test-1", "co-test-2")
+        ]
+        Command()._import_comprehension_tests(tests)
+        self.client.force_login(factories.make_user("parallel-listener"))
+        items = [
+            self.client.get(reverse("study:co_audio_playlist", args=[test.slug])).json()["missing"][0]
+            for test in tests
+        ]
+        both_recording = Barrier(2, timeout=10)
+
+        def synthesize(spec, *, timing):
+            both_recording.wait()
+            return AUDIO, []
+
+        def prepare(item):
+            client = Client()
+            client.cookies = self.client.cookies.copy()
+            try:
+                return client.post(
+                    item["prepare_url"], {"confirm_cost": True, "pin": AUDIO_PIN}, content_type="application/json",
+                ).status_code
+            finally:
+                connections.close_all()
+
+        provider.side_effect = synthesize
+        total = sum(item["characters"] for item in items)
+        with self.settings(FRENCH_AUDIO_CHARACTER_BUDGET=total), ThreadPoolExecutor(max_workers=2) as pool:
+            self.assertEqual(list(pool.map(prepare, items)), [200, 200])
+        self.assertEqual(provider.call_count, 2)
+        self.assertEqual(FrenchNarrationBudget.objects.get().reserved_characters, total)
 
 
 @override_settings(**{**SETTINGS, "FRENCH_AUDIO_GENERATION_ENABLED": True, "FRENCH_AUDIO_CHARACTER_BUDGET": 10000})
@@ -536,24 +586,28 @@ class ListeningAudioTests(TestCase):
         )
 
     @patch("study.audio.french.synthesize", return_value=(AUDIO, []))
-    def test_live_recording_blocks_spend_but_an_abandoned_recording_does_not(self, provider):
-        first = listening.question_spec(self.study(1, 37).context["question"])
-        second = self.study(1, 38).context["listening_audio"]
-        recording = FrenchNarration.objects.create(
-            pk=first.fingerprint, status="working", target_group=first.group, text=first.text,
-            voice_id=first.voice_id, model_id=first.model_id, lease_until=timezone.now() + timedelta(seconds=30),
-        )
-        response = self.prepare(second["prepare_url"])
+    def test_live_recording_blocks_only_the_same_question_until_its_lease_expires(self, provider):
+        first = self.study(1, 37).context["listening_audio"]
+        second = self.study(2, 37).context["listening_audio"]
+        recording = working_listening_recording("co-test-1", 37)
+        response = self.prepare(first["prepare_url"])
         self.assertEqual(response.status_code, 409)
         self.assertEqual(response.json()["error"], "recording_busy")
         provider.assert_not_called()
-        recording.lease_until = timezone.now() - timedelta(seconds=1)
-        recording.save(update_fields=["lease_until"])
+
         self.assertEqual(self.prepare(second["prepare_url"]).status_code, 200)
         recording.refresh_from_db()
-        self.assertEqual(recording.status, "failed")
+        self.assertEqual(recording.status, "working")
         self.assertEqual(FrenchNarrationBudget.objects.get().reserved_characters, second["characters"])
         provider.assert_called_once()
+
+        recording.lease_until = timezone.now() - timedelta(seconds=1)
+        recording.save(update_fields=["lease_until"])
+        self.assertEqual(self.prepare(first["prepare_url"]).status_code, 200)
+        self.assertEqual(provider.call_count, 2)
+        self.assertEqual(
+            FrenchNarrationBudget.objects.get().reserved_characters, first["characters"] + second["characters"],
+        )
 
     @patch("study.audio.french.synthesize")
     def test_late_result_cannot_complete_or_release_a_replacement_attempt(self, provider):

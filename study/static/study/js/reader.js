@@ -9,7 +9,7 @@
   if (!content && !listening && !library) return;
 
   var nav = document.querySelector("header.nav");
-  var examBar = listening && listening.querySelector(".co-position--exam");
+  var session = listening && listening.querySelector(".co-session");
   var interactive = "a, button, input, select, textarea, label, summary, nav, .nav, .co-position--exam, [contenteditable], " +
     "[role='button'], [role='dialog'], [role='toolbar'], [data-eo3-player], [data-narrator], .user-highlight";
   var overlay = "dialog[open], [data-nav-more][open], [data-eo3-speed-toggle][aria-expanded='true'], " +
@@ -26,7 +26,7 @@
   }
 
   function turn(direction) {
-    var height = window.innerHeight - nav.offsetHeight - (examBar ? examBar.offsetHeight : 0);
+    var height = window.innerHeight - (parseFloat(getComputedStyle(root).scrollPaddingTop) || nav.offsetHeight);
     // Keep a couple of lines in view so a page break never loses a line.
     var step = Math.max(1, Math.floor(height - Math.max(48, height * 0.08)));
     window.scrollBy(0, direction * step);
@@ -67,10 +67,15 @@
   });
 
   if (listening) {
-    if (examBar) {
-      new ResizeObserver(function () {
-        examBar.style.top = nav.offsetHeight + "px";
-      }).observe(nav);
+    if (session) {
+      // Preparing a recording replaces the player, not the surrounding session.
+      var resize = new ResizeObserver(function () {
+        var bar = session.querySelector(".co-position--exam, [data-co-audio-reader]");
+        root.style.setProperty("--co-nav-height", nav.offsetHeight + "px");
+        root.style.setProperty("--co-bar-height", bar.offsetHeight + "px");
+      });
+      resize.observe(nav);
+      resize.observe(session);
     }
 
     // Corrections can arrive after answering, and native toggle events don't bubble.

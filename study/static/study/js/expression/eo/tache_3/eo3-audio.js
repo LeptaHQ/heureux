@@ -470,13 +470,17 @@
     }
     if (!follow || Date.now() - userScrolledAt < 4000) return;
     var rect = range.getBoundingClientRect();
-    if (entry.sentence && rect.height > window.innerHeight * 0.65 - 80) {
+    var page = getComputedStyle(document.documentElement);
+    var top = parseFloat(page.scrollPaddingTop) || 80;
+    var bottom = window.innerHeight - (parseFloat(page.scrollPaddingBottom) || 80);
+    if (entry.sentence && rect.height > bottom - top) {
       rect = entry.range.getBoundingClientRect();
     }
     if (!rect.height) return;
-    if (rect.top < 80 || rect.bottom > window.innerHeight - 80) {
+    if (rect.top < top || rect.bottom > bottom) {
+      var target = Math.max(top, Math.min(window.innerHeight * 0.35, bottom - rect.height));
       window.scrollBy({
-        top: rect.top - window.innerHeight * 0.35,
+        top: rect.top - target,
         behavior: document.documentElement.matches('[data-theme|="reader"]') ? "auto" : "smooth"
       });
     }

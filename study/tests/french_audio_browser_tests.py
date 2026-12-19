@@ -27,7 +27,7 @@ from study.expression.eo.tache_3.responses import reviewed_model
 
 from . import factories
 from .browser_server import BrowserLiveServerThread
-from .test_french_audio import SETTINGS, listening_mp3
+from .test_french_audio import SETTINGS, listening_mp3, working_listening_recording
 from .test_eo3_audio import AUDIO, AUDIO_PIN, TIMING, timed_upstream, upstream
 from .test_saved_audio import saved_writing_take
 from .test_voice_previews import PUBLIC_CLIPS
@@ -671,6 +671,35 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.finish_listening()
         expect(play).to_be_disabled()
 
+    def test_listening_reader_keeps_the_spoken_text_below_the_free_listening_controls(self):
+        from study.catalogue import loader as content
+        from study.management.commands.import_content import Command
+
+        test = next(t for t in content.load_comprehension_tests() if t.slug == "co-test-5")
+        Command()._import_comprehension_tests([test])
+        self.page.set_viewport_size({"width": 320, "height": 568})
+        self.page.add_init_script("""
+            localStorage.setItem("theme", "reader");
+            localStorage.setItem("readerSize", "xl");
+            localStorage.setItem("readerSpacing", "wide");
+        """)
+        self.page.goto(self.live_server_url + reverse("study:comprehension_oral_question_study", args=[test.slug, 13]))
+        self.page.get_by_role("button", name="Voir la transcription").tap()
+        player = self.page.locator("[data-co-audio-reader]")
+        turn = self.page.locator("[data-co-spoken]").first
+        expect(turn).to_be_in_viewport()
+        expect(player).to_be_in_viewport(ratio=0.99)
+        player.locator("[data-eo3-toggle]").tap()
+        self.page.evaluate("__utterances.at(-1).onstart()")
+        nav = self.page.locator("header.nav").bounding_box()
+        turn.evaluate("(el, y) => scrollBy(0, el.getBoundingClientRect().top - y)", nav["height"] + 40)
+        bar = player.bounding_box()
+        self.assertLess(turn.bounding_box()["y"], bar["y"] + bar["height"])
+        self.page.evaluate("__utterances.at(-1).onboundary({name: 'word', charIndex: 19})")
+        spoken = self.page.evaluate("[...CSS.highlights.get('eo3-reading')][0].getBoundingClientRect()")
+        self.assertGreaterEqual(spoken["top"], bar["y"] + bar["height"])
+        self.assertLessEqual(spoken["bottom"], self.page.viewport_size["height"])
+
     def test_listening_device_follows_the_revealed_turn_without_reading_speaker_labels(self):
         from study.catalogue import loader as content
         from study.management.commands.import_content import Command
@@ -750,6 +779,7 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.page.get_by_role("button", name="Mot par mot").click()
         self.page.keyboard.press("Escape")
         self.page.wait_for_function(f"() => {paint} === 'anniversaire'")
+        self.assertGreaterEqual(player.locator("[data-eo3-seek]").bounding_box()["height"], 44)
         player.locator("[data-co-audio-stop]").click()
         self.page.wait_for_function("() => !document.querySelector('[data-eo3-audio]').seeking")
         self.assertIsNone(self.page.evaluate(paint))
@@ -857,7 +887,7 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         test = next(t for t in content.load_comprehension_tests() if t.slug == "co-test-1")
         Command()._import_comprehension_tests([test])
         provider.return_value = self.silent_audio, []
-        busy = FrenchNarration.objects.create(pk="a" * 64, status="working")
+        busy = working_listening_recording(test.slug, 38)
         self.page.goto(self.live_server_url + reverse("study:comprehension_oral_question_study", args=[test.slug, 38]))
         player = self.page.locator("[data-co-audio-reader]")
         play = player.locator("[data-eo3-toggle]")
@@ -865,7 +895,7 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         player.locator('[data-eo3-speed="1.5"]').click()
         play.click()
         self.enter_audio_pin()
-        expect(player.locator("[data-eo3-prepare-status]")).to_contain_text("Un enregistrement est en cours")
+        expect(player.locator("[data-eo3-prepare-status]")).to_contain_text("Cet enregistrement est déjà en cours")
         expect(play).to_be_enabled()
         busy.status = "failed"
         busy.save(update_fields=["status"])
@@ -1045,10 +1075,10 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         toggle.click()
         self.enter_audio_pin("incorrect")
         expect(status).to_contain_text("Question 1 : Code incorrect")
-        busy = FrenchNarration.objects.create(pk="a" * 64, status="working")
+        busy = working_listening_recording("co-test-1", 1)
         toggle.click()
         self.enter_audio_pin()
-        expect(status).to_contain_text("Question 1 : Un enregistrement est en cours")
+        expect(status).to_contain_text("Question 1 : Cet enregistrement est déjà en cours")
         expect(toggle).to_have_attribute("aria-pressed", "false")
         provider.assert_not_called()
         busy.status = "failed"

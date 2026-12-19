@@ -36,7 +36,8 @@ logger = logging.getLogger(__name__)
 
 
 class RecordingBusy(NarrationError):
-    """No new provider call was made."""
+    def __init__(self):
+        super().__init__("Cet enregistrement est déjà en cours. Aucune nouvelle demande envoyée.")
 
 
 def expire_recordings(now):
@@ -219,6 +220,8 @@ def generate_prepared(fingerprint, *, pin=None, actor=None, refresh=False, voice
             return False
         if actor is None or not is_account_admin(actor):
             require_generation_pin(pin)
+        if recording.status == "working":
+            raise RecordingBusy()
         if recording.target_group.startswith(listening.PREFIX):
             if not settings.FRENCH_AUDIO_ENABLED or not on_demand or recording.owner_id is not None:
                 raise NarrationError("La préparation audio pour la compréhension orale est désactivée.")
@@ -284,8 +287,6 @@ def generate_prepared(fingerprint, *, pin=None, actor=None, refresh=False, voice
             raise NarrationError("The lifetime character ceiling is exhausted or zero.")
         if not on_demand:
             expire_recordings(timezone.now())
-        if FrenchNarration.objects.filter(status="working").exists():
-            raise RecordingBusy("Another recording is in progress. No concurrent paid calls are allowed.")
         budget.reserved_characters += len(spec.text)
         if recording.target_group and not on_demand:
             budget.sample_claimed = True

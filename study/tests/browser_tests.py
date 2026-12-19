@@ -16817,8 +16817,10 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.evaluate("localStorage.setItem('theme', 'reader')")
         self.page.goto(self.live_server_url + reverse("study:comprehension_oral_test", args=[test.slug]))
         marker = self.page.locator(".co-track").first.get_by_role("checkbox")
+        expect(marker.locator("svg")).not_to_be_visible()
         marker.tap()
         expect(marker).to_be_checked()
+        expect(marker.locator("svg")).to_be_visible()
         self.assertEqual(self.page.evaluate("scrollY"), 0)
 
         self.page.touchscreen.tap(922, 490)
@@ -16867,6 +16869,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.goto(self.live_server_url + reverse("study:comprehension_oral_test", args=[test.slug]))
         self.page.get_by_role("button", name="Nouvelle pratique").tap()
         numbers = self.page.locator(".co-map")
+        expect(self.page.locator(".co-picture")).to_have_css("filter", "grayscale(1)")
         expect(numbers.get_by_role("link", name="Question 39", exact=True)).to_be_in_viewport()
         expect(self.page.locator("button.co-choice").last).to_be_in_viewport(ratio=0.99)
         if self.browser.browser_type.name == "chromium":
@@ -16893,10 +16896,21 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         transcript.evaluate("el => scrollBy(0, el.getBoundingClientRect().bottom - innerHeight + 10)")
         transcript.tap()
         expect(self.page.locator(".co-turn").first).to_be_in_viewport(ratio=0.99)
-        self.assertGreaterEqual(transcript.bounding_box()["y"], self.page.locator("header.nav").bounding_box()["height"])
+        bar = player.bounding_box()
+        self.assertGreaterEqual(bar["y"], self.page.locator("header.nav").bounding_box()["height"])
+        self.assertGreaterEqual(transcript.bounding_box()["y"], bar["y"] + bar["height"])
         before = self.page.evaluate("scrollY")
+        # WebKit's locator.tap() scrolls the sticky controls before dispatching the touch.
+        for control in (speed, player.locator('[data-eo3-speed="1"]')):
+            box = control.bounding_box()
+            self.page.touchscreen.tap(box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
+        expect(speed).to_be_focused()
+        self.page.wait_for_function("y => Math.abs(scrollY - y) <= 2", arg=before)
         self.page.touchscreen.tap(612, 420)
-        self.assertGreater(self.page.evaluate("scrollY"), before)
+        step = self.page.evaluate("scrollY") - before
+        self.assertGreater(step, 0)
+        self.assertLess(step, self.page.viewport_size["height"] - bar["y"] - bar["height"])
+        expect(player).to_be_in_viewport(ratio=0.99)
 
     def test_listening_reader_keeps_both_clocks_visible_when_paging_through_exam_choices(self):
         test = factories.make_comprehension_test(mode=ComprehensionMode.ORALE)

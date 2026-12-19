@@ -4,9 +4,10 @@ import json
 import re
 
 from django.conf import settings
+from django.contrib.auth import get_user_model
+from django.contrib.auth.decorators import login_required
 from django.db import transaction
 from django.utils import timezone
-from django.contrib.auth.decorators import login_required
 from django.http import Http404, HttpResponse, HttpResponseNotModified, JsonResponse
 from django.shortcuts import get_object_or_404
 from django.template.loader import render_to_string
@@ -217,8 +218,10 @@ def _requested_narration(model, fingerprint, user):
 
 @sensitive_variables("pin")
 def _prepare_on_demand(spec, user, owner=None, *, pin=None, refresh=False, voice_id=None):
-    now = timezone.now()
     with transaction.atomic():
+        # Two different recordings must not both claim the account's last daily slot.
+        get_user_model().objects.select_for_update().only("pk").get(pk=user.pk)
+        now = timezone.now()
         expire_recordings(now)
         recent = FrenchNarration.objects.filter(
             requested_by=user, target_group__gt="", created_at__gte=now - timedelta(days=1),
@@ -233,7 +236,7 @@ def _prepare_on_demand(spec, user, owner=None, *, pin=None, refresh=False, voice
             },
         )
         if recording.status == "working":
-            raise RecordingBusy("La préparation est déjà en cours. Réessayez dans un instant.")
+            raise RecordingBusy()
         # A superseded take can still have saved media that depends on this journal.
         if recording.status == "ready" or (
             recording.status == "superseded"
@@ -345,11 +348,8 @@ def co_audio_prepare(request, question_id, fingerprint):
                 raise NarrationError("L’enregistrement n’est pas disponible. Rechargez la page.")
     except AudioPinError as exc:
         return _audio_json({"error": exc.code, "message": str(exc)}, exc.status)
-    except RecordingBusy:
-        return _audio_json({
-            "error": "recording_busy",
-            "message": "Un enregistrement est en cours. Aucune nouvelle demande envoyée. Réessayez dans un instant.",
-        }, 409)
+    except RecordingBusy as exc:
+        return _audio_json({"error": "recording_busy", "message": str(exc)}, 409)
     except PreSynthesisRejection:
         return _audio_json({
             "message": "Le forfait ElevenLabs ne permet pas d’utiliser les voix de cette question. "

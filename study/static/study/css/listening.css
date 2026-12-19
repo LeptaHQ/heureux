@@ -365,7 +365,6 @@ html:not([data-theme|="reader"]) .co-map {
 .co-choice.is-correct .co-letter, .co-choice.is-wrong .co-letter { background: var(--surface); }
 .co-notebook { display: grid; gap: .45rem; margin-top: 1.2rem; }
 .co-notebook details { min-width: 0; border: 1px solid var(--border); background: var(--surface); }
-[data-theme|="reader"] :is(.co-sheet h1, .co-notebook details) { scroll-margin-top: 5.5rem; }
 .co-notebook details[open] { border-color: var(--co-line); }
 .co-notebook summary {
   display: flex;
@@ -412,19 +411,82 @@ html:not([data-theme|="reader"]) .co-map {
 [data-theme|="reader"] .co-map { --co-number-size: 2.5rem; }
 :where([data-theme|="reader"]) .co-map a { width: var(--co-number-size); }
 [data-theme|="reader"] .co-map a.is-answered { border-width: 2px; }
-[data-theme|="reader"] .co-position--exam {
+[data-theme|="reader"] .co-position { margin-bottom: .5rem; }
+html[data-theme|="reader"]:has(.co-session) {
+  scroll-padding-block: calc(var(--co-nav-height, 5rem) + var(--co-bar-height, 0px) + .5rem) .5rem;
+}
+[data-theme|="reader"] .ce-review-item .co-notebook details { scroll-margin-top: 5.5rem; }
+[data-theme|="reader"] .co-position--exam,
+[data-theme|="reader"] .co-sheet > [data-co-audio-reader]:not([data-co-single]) {
   position: sticky;
+  top: var(--co-nav-height);
   z-index: 2;
   padding-block: .25rem;
   background: var(--surface);
 }
+/* Focusing a sticky control only needs to clear the site navigation, not the player itself. */
+[data-theme|="reader"] .co-sheet [data-co-audio-reader] :is(button, input) {
+  scroll-margin-top: calc(-1 * var(--co-bar-height) - .5rem);
+}
 [data-theme|="reader"] .co-timers [role="timer"] { font-size: 1rem; font-weight: 700; }
-[data-theme|="reader"] .co-letter { border-radius: 50%; font-size: 1.05rem; line-height: 1; }
+[data-theme|="reader"] .co-picture { filter: grayscale(1); }
+[data-theme|="reader"] .co :is(.co-sheet, .ce-review-item__body) {
+  --border: var(--text);
+  --border-strong: var(--text);
+  --co-line: var(--text);
+  background: var(--surface);
+}
+[data-theme|="reader"] .co :is(.co-choice.is-correct, .co-verdict, .co-why, .co-notebook details > div) {
+  background: var(--surface);
+}
+[data-theme|="reader"] .co-heading .eyebrow { font-size: clamp(.78rem, 4vw, .92rem); }
+[data-theme|="reader"] .co-notebook .eyebrow { font-size: max(1rem, .8em); }
+[data-theme|="reader"] .co-notebook summary { font-size: 1.125rem; line-height: 1.35; }
+[data-theme|="reader"] .co .question-study--quiz .question-study__button { padding: 0; }
+[data-theme|="reader"] .co .question-study--quiz .question-study__icon { width: 2.1rem; height: 2.1rem; }
+[data-theme|="reader"] .co-letter,
+[data-theme|="reader"] .co .eo3-speed__button,
+[data-theme|="reader"] .co .subject-audio-toggle[aria-pressed="false"]:not([aria-busy="true"])::before {
+  border: 1px solid var(--text);
+  background: var(--surface);
+  color: var(--text);
+}
+[data-theme|="reader"] .co-letter {
+  width: 2em;
+  height: 2em;
+  border-radius: 50%;
+  font-size: clamp(1.05rem, .85em, 1.25rem);
+  line-height: 1;
+}
 [data-theme|="reader"] .co-choices--spoken { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 [data-theme|="reader"] .co-choices--spoken .co-choice {
   display: flex;
   justify-content: center;
   padding-inline: .5rem;
+}
+
+[data-theme|="reader"] .co .subject-audio-toggle::before { box-shadow: none; }
+[data-theme|="reader"] .co .subject-audio-toggle[aria-pressed="true"] { opacity: 1; }
+[data-theme|="reader"] .co .eo3-audio__restart:disabled { opacity: .55; }
+[data-theme|="reader"] .co .eo3-audio__seek {
+  appearance: none;
+  height: 44px;
+  margin: 0;
+  background: linear-gradient(var(--text) 0 0) center / 100% 2px no-repeat;
+}
+[data-theme|="reader"] .co .eo3-audio__seek::-webkit-slider-thumb {
+  appearance: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 50%;
+  background: var(--text);
+}
+[data-theme|="reader"] .co .eo3-audio__seek::-moz-range-thumb {
+  width: 1.25rem;
+  height: 1.25rem;
+  border: 0;
+  border-radius: 50%;
+  background: var(--text);
 }
 
 /* Keep the question and all four answers clear of the speed menu. */

@@ -759,10 +759,11 @@ only if a recording is missing or its spoken text or voices have changed.
 The check covers all published questions, even during a shorter practice
 attempt. The confirmation dialog counts missing recordings and updates
 separately and shows their maximum total characters.
-Confirm once for that list (learners enter the PIN). Heureux prepares one
-question at a time, checking authorization, cache, daily limit and budget
-before each new recording. Stopping, leaving the page or encountering an
-error stops further requests. A request already sent can still be billed.
+Confirm once for that list (learners enter the PIN). Each download prepares
+one question at a time, checking authorization, cache, daily limit and budget
+before each new recording. Different tests can run in parallel. Stopping,
+leaving the page or encountering an error stops further requests. A request
+already sent can still be billed.
 Check uncertain charges before restarting; the next click checks the cache
 again. Recordings are saved on Heureux, not as an offline download.
 When the recordings are ready, the button changes to **Écouter le test**.
@@ -1008,12 +1009,15 @@ snapshots, valid for one hour, or a verified substring for selected text.
 Reload after editing/expiry. It rejects arbitrary unsigned text, forged or
 cross-account grants, over 32 sources, and over 10,000 combined characters.
 Preparation requests are limited to 3 pending and 10 new requests per account
-per 24 hours, with 100 pending/working requests globally. A transactional DB
-reservation serializes paid calls. A failed synthesis or save releases the slot
-without refunding the reservation. A live worker renews its 45-second lease
-every 15 seconds; after a crash the next request can reclaim the expired slot.
-A lost browser response does not prove the worker stopped. Refresh to check for
-saved audio before requesting the same question again. Failed or ambiguous
+per 24 hours, with 100 pending/working requests globally.
+
+Different recordings can be prepared in parallel, subject to ElevenLabs’
+limits. Heureux reserves characters in a short database transaction before
+each paid call. A second request for the same recording is blocked while its
+45-second lease is active. Workers renew the lease every 15 seconds. After a
+crash, a new request can reclaim the recording once the lease expires.
+Failures never refund the reservation. If the browser loses the response,
+refresh to check for saved audio before requesting it again. Failed or ambiguous
 attempts are never automatically retried. Only the narrowly classified
 sample rejection above releases its slot. Pending requests expire
 after 24 hours but still occupy the queue until removed by a trusted operator.

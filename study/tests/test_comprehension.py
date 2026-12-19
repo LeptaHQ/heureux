@@ -2757,7 +2757,7 @@ class OralComprehensionFlowTests(TestCase):
             ),
         )
         self.assertContains(detail, "Compréhension orale")
-        self.assertContains(detail, "39 questions disponibles")
+        self.assertNotContains(detail, "questions disponibles")
         self.assertContains(detail, 'aria-label="Questions 1 à 20"')
         self.assertContains(detail, 'aria-label="Questions 21 à 39"')
         self.assertContains(detail, "<strong>01</strong>")

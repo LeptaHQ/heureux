@@ -16630,6 +16630,11 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 self.assert_opens_in_current_tab(forward.click, last)
                 expect(navigation.locator(".custom-select__value")).to_have_text(["Test 36"] * 2)
                 expect(navigation.locator('[rel="next"]')).to_have_count(0)
+                picker = navigation.first.get_by_role("button", name="Choisir un test")
+                picker.click()
+                menu = navigation.first.get_by_role("listbox")
+                self.assertLess(menu.bounding_box()["width"], 2 * picker.bounding_box()["width"])
+                self.page.keyboard.press("Escape")
                 self.page.set_viewport_size({"width": 320, "height": 568})
                 self.assert_no_horizontal_overflow()
                 back = navigation.last.get_by_role("link", name="Test précédent")
@@ -16800,6 +16805,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         )
         self.page.get_by_role("link", name="Retour au test").click()
         self.page.set_viewport_size({"width": 1280, "height": 844})
+        expect(self.page.locator(".co-cover")).not_to_contain_text("Meilleur score")
         sessions.filter(has_text="39/39").click()
         expect(self.page).to_have_url(self.live_server_url + reverse(
             "study:comprehension_oral_results", args=[test.slug, completed.pk],

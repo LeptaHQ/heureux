@@ -24,10 +24,7 @@
           {% endwith %}
         {% endif %}
       </div>
-      {% if questions or test.active_simulation %}
-        <p>{{ test.active_question_count }} questions disponibles</p>
-        {% if test.best_attempt %}<p>Meilleur score : <strong>{{ test.best_attempt.score }}/{{ test.best_attempt.total_questions }}</strong></p>{% endif %}
-      {% else %}
+      {% if not questions and not test.active_simulation %}
         <p>Test archivé · Vos résultats sont conservés.</p>
       {% endif %}
     </div>

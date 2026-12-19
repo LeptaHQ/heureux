@@ -8390,9 +8390,11 @@ a.qrow:focus-visible {
 .prompt-nav__picker .custom-select__list {
   right: auto;
   left: 50%;
-  width: min(36rem, calc(100vw - 2rem));
+  width: 36rem;
+  max-width: calc(100vw - 2rem);
   transform: translateX(-50%);
 }
+.ce-shell .prompt-nav__picker .custom-select__list { width: max-content; }
 .prompt-nav__picker .custom-select__option {
   align-items: flex-start;
   white-space: normal;

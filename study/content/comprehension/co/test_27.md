@@ -37,7 +37,7 @@ The Série 14 recording shows the questions but has no sound. Practice voices re
 
 **Q32–Q36.** The ending of Q32 here mentions not having access to money and loses the reason for the change. Test 1 Q32 supplies the parallel passage about pooled incomes and women earning money. This card in turn clarifies *ont accès à l’argent*. Q33 follows the matching report in Test 20 Q32 where the last line breaks up. Q34’s minister is read as *Michèle Delaunay*. The change of voice before the home care estimate is inferred; the projection for 2020 belongs to the report. In Q35 *dépasser* is partly obscured. The closing call for evidence is clear. Q36 keeps the unusual greeting *j’espère bien que vous êtes bien chez vous*.
 
-**Q37–Q39.** Q37 says *jeux vidéo* but all four options say *jouets*. The opening, probably *Noël*, and the first speaker’s concern are reconstructed. The second speaker distinguishes safety rules from prior approval. In Q38, Test 7 Q38 confirms *vitalité* rather than *vulgarité* and helps recover the condition on local autonomy. This version starts with the reply. In Q39, *inaction* is a likely reading. The middle breaks up around *notre humeur et notre cerveau* (“our mood and our brain”) and *les repères fondamentaux de la vie ou les aspects psychologiques de l’existence* (“the basic reference points of life or the psychological aspects of existence”). The reading paraphrases the contrast between doing things and turning to distractions, then pauses. It’s unclear whether the speaker says the brain enters the final state of awareness or fails to do so.
+**Q37–Q39.** Q37 says *jeux vidéo* but all four options say *jouets*. The opening, probably *Noël*, and the first speaker’s concern are reconstructed. The second speaker distinguishes safety rules from prior approval. In Q38, Test 7 Q38 confirms *vitalité* rather than *vulgarité* and helps recover the condition on local autonomy. This version starts with the reply. In Q39 the middle breaks up around *notre humeur et notre cerveau* and *les repères fondamentaux de la vie*. The reading uses Test 29 Q39 for the contrast between activity and distraction and the crucial negative *à aucun moment notre cerveau n’entre*. This card’s *monde naturel* and *selon l’interprète* differ from *ordre naturel* and *selon l’intervenant* in Test 29.
 
 </details>
 
@@ -48,7 +48,7 @@ The Série 14 recording shows the questions but has no sound. Practice voices re
 
 | Question | Listen for | What to do with it |
 | --- | --- | --- |
-| 39 · The gaps in a busy day | *peu à peu*, *si on n’y prend pas garde*, *expulsés de nos journées*, *les temps d’attente*, *être là*, *ressentir* | When every little wait fills up with a task or distraction, what kind of moment disappears? |
+| 39 · The gaps in a busy day | *peu à peu*, *si on n’y prend pas garde*, *expulsés de nos journées*, *les temps d’attente*, *à aucun moment*, *être là* | When every little wait fills up with a task or distraction, what kind of moment disappears? |
 | 38 · How the Alliances françaises work | *cependant*, *aucune*, *dans chaque pays*, *à caractère local*, *en contact avec*, *autonomie* | Who makes decisions in each country, and with whom do those decision-makers stay in touch? |
 | 37 · Safety rules for playthings | *je pensais*, *dans le commerce*, *des réglementations*, *certaines substances*, *pas d’autorisation*, *les médicaments* | What did the first speaker assume had to happen before a product could go on sale? |
 | 36 · Before starting a business | *comment faire*, *oui, mais*, *je connais bien*, *je dispose déjà*, *ne négligez pas cette étape* | After the explanation, what does the man think he already has, and why might that make the study seem unnecessary? |
@@ -95,7 +95,7 @@ The Série 14 recording shows the questions but has no sound. Practice voices re
 <details lang="fr" markdown="1">
 <summary>Transcription française · passages reconstitués</summary>
 
-**Intervenant :** Dans nos vies contemporaines, peu à peu, si on n’y prend pas garde, vont être expulsés de nos journées tous les temps d’attente et d’inaction. Soit on est dans l’action, on fait des choses, soit on se repose en se distrayant… Il y a un mode très simple qui consiste à être là, conscient que je suis vivant, conscient que j’appartiens à un monde naturel, et à se contenter de ressentir ces phénomènes.
+**Intervenant :** Dans nos vies contemporaines, peu à peu, si on n’y prend pas garde, vont être expulsés de nos journées tous les temps d’attente et d’inaction. Soit on fait des choses avec nos mains ou avec notre cerveau, soit on se repose en se distrayant. On regarde si on a des messages sur Internet, on écoute de la musique, on se passe un film. Mais à aucun moment notre cerveau n’entre sur un mode très simple qui est d’être là, conscient que je suis vivant, conscient que j’appartiens à un monde naturel, et juste se contenter de ressentir ces phénomènes.
 
 **Question 39.** Selon l’interprète, qu’est-ce qui caractérise nos vies contemporaines ?
 
@@ -104,7 +104,7 @@ The Série 14 recording shows the questions but has no sound. Practice voices re
 <details lang="en" markdown="1">
 <summary>English translation · includes reconstructed wording</summary>
 
-**Speaker:** In our lives today, little by little, if we’re not careful, all the moments of waiting and doing nothing will be squeezed out of our days. Either we’re busy doing things or we relax by finding something to distract us… There’s a very simple state of just being here, aware that I’m alive, aware that I’m part of the natural world and content simply to feel these things.
+**Speaker:** In our lives today, little by little, if we’re not careful, all the moments of waiting and doing nothing will be squeezed out of our days. We’re either busy doing things with our hands or our minds, or we relax by distracting ourselves. We check our messages online, listen to music or put on a film. But our minds never settle into that very simple state of just being here, aware that I’m alive, aware that I’m part of the natural world and content simply to feel these things.
 
 **Question 39.** According to the speaker, what characterizes our lives today?
 
@@ -122,7 +122,7 @@ The Série 14 recording shows the questions but has no sound. Practice voices re
 
 **Answer: A**
 
-**A.** The speaker warns that *les temps d’attente* are being squeezed out of our days. Think of a minute when you have nothing to do except notice what’s around you. **Those unfilled pauses are the *temps morts* that modern life leaves less and less room for.**
+**A.** Even when we’re waiting, we check messages or put on music. *À aucun moment* means “at no point”: we never stop to just notice what’s around us. **Those unfilled pauses are the *temps morts* that are disappearing from our days.**
 
 **B.** He mentions distractions but doesn’t say they bore us. Even something entertaining can fill a quiet moment.
 
@@ -142,7 +142,7 @@ The Série 14 recording shows the questions but has no sound. Practice voices re
 | un temps d’attente | a period of waiting |
 | l’inaction | inactivity |
 | un temps mort | an idle moment, a lull |
-| un repère | a reference point |
+| à aucun moment… ne | at no point, never |
 | être conscient de | to be aware of |
 | se contenter de | to be content to |
 | ressentir | to feel |

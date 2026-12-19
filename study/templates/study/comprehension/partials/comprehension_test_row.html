@@ -17,18 +17,25 @@ by the written and oral comprehension pages.
     {% if listening %}
       <div class="ce-group-test-row__modes">
         {% if test.active_simulation %}
-          <a class="btn btn--sm co-simulation-button"
+          <a class="icon-button co-simulation-button"
              href="{% url test.question_route test.slug test.active_simulation.pk test.active_simulation.current_question %}"
-             aria-label="Reprendre la simulation : {{ test.title }}">Reprendre</a>
+             title="Reprendre la simulation · Question {{ test.active_simulation.current_question }}"
+             aria-label="Reprendre la simulation : {{ test.title }}">
+            {% include "study/shared/partials/ui_icon.html" with name="play" only %}
+          </a>
         {% elif test.active_question_count %}
           <form method="post" action="{% url test.start_route test.slug %}">
             {% csrf_token %}
-            <button class="btn btn--sm co-practice-button" name="action" value="continue"
-                    title="Réécoute et correction immédiate"
-                    aria-label="Pratique : {{ test.title }}{% if test.active_attempt %} · Continuer à la question {{ test.active_attempt.current_question }}{% endif %}">Pratique</button>
-            <button class="btn btn--sm co-simulation-button" name="action" value="simulation"
-                    title="35 min · Une écoute par question"
-                    aria-label="Simulation : {{ test.title }} · 35 min · Une écoute par question">Simulation</button>
+            <button class="icon-button co-practice-button" name="action" value="continue"
+                    title="Pratique · Réécoute et correction immédiate"
+                    aria-label="Pratique : {{ test.title }}{% if test.active_attempt %} · Continuer à la question {{ test.active_attempt.current_question }}{% endif %}">
+              {% include "study/shared/partials/ui_icon.html" with name="headphones" only %}
+            </button>
+            <button class="icon-button co-simulation-button" name="action" value="simulation"
+                    title="Simulation · 35 min · Une écoute par question"
+                    aria-label="Simulation : {{ test.title }} · 35 min · Une écoute par question">
+              {% include "study/shared/partials/ui_icon.html" with name="clock" only %}
+            </button>
           </form>
         {% else %}
           <span class="table-cell-empty">—</span>

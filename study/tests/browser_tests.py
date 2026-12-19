@@ -12377,19 +12377,24 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         progress = first_row.locator(".ce-group-test-row__progress-cell")
         actions = first_row.locator(".ce-group-test-row__actions")
         modes = first_row.locator(".ce-group-test-row__modes")
-        expect(modes.get_by_role("button")).to_have_text(["Pratique", "Simulation"])
+        for label, icon in (("Pratique", "headphones"), ("Simulation", "clock")):
+            button = modes.get_by_role("button", name=label)
+            expect(button).to_have_text("")
+            expect(button).to_have_attribute("title", re.compile(f"^{label}"))
+            expect(button.locator(f'[data-icon="{icon}"]')).to_be_visible()
         expect(modes.get_by_role("link", name="Quick review")).to_be_visible()
         expect(progress.get_by_role("link")).to_have_count(0)
         expect(actions.get_by_role("link")).to_have_count(0)
         expect(actions.get_by_role("checkbox")).to_be_visible()
         expect(first_row.locator(".ce-group-test-row__status-cell")).to_have_text("En cours")
         self.assertNotIn("31 questions", first_row.inner_text())
-        self.assertTrue(actions.evaluate("""cell => {
-            const sizes = [...cell.querySelectorAll('button, a')].map(control => control.getBoundingClientRect());
-            return sizes.length === 3 && sizes.every(rect =>
-                rect.width === sizes[0].width && rect.width === rect.height && rect.width < 32
-            );
-        }"""))
+        for cell in (modes, actions):
+            self.assertTrue(cell.evaluate("""cell => {
+                const sizes = [...cell.querySelectorAll('button, a')].map(control => control.getBoundingClientRect());
+                return sizes.length === 3 && sizes.every(rect =>
+                    rect.width === sizes[0].width && rect.width === rect.height && rect.width < 32
+                );
+            }"""))
         self.assertEqual(
             header.evaluate(
                 "element => getComputedStyle(element).gridTemplateColumns"
@@ -16700,6 +16705,11 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(self.page.locator("h1")).to_have_text("Question 1")
         timer = self.page.get_by_role("timer", name="Temps restant")
         expect(timer).to_have_text(re.compile(r"35:00|34:5\d"))
+        self.page.goto(url)
+        resume = modes.get_by_role("link", name="Reprendre la simulation")
+        expect(resume.locator('[data-icon="play"]')).to_be_visible()
+        resume.click()
+        expect(timer).to_be_visible()
         test.attempts.filter(is_simulation=True).update(started_at=timezone.now() - timedelta(minutes=34, seconds=58))
         self.page.reload()
         expect(self.page.locator(".ce-results-hero")).to_contain_text("Simulation terminée")

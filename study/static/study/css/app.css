@@ -3801,7 +3801,7 @@ html[data-collection-view-mode="table"]
 }
 .collection-table--listening {
   --collection-table-columns:
-    minmax(6.5rem, 1fr) minmax(14rem, 2fr) minmax(0, 11rem)
+    minmax(6.5rem, 1fr) minmax(9rem, 1fr) minmax(0, 11rem)
     minmax(7.5rem, 1fr) minmax(7.5rem, 1fr);
 }
 .collection-table--phrases {
@@ -9973,7 +9973,7 @@ html[data-collection-view-mode="table"]
 .ce-group-test-row__modes form {
   display: flex;
   margin: 0;
-  gap: 0.35rem;
+  gap: inherit;
 }
 html:not([data-theme|="reader"]) .btn.co-practice-button {
   --icon-color: currentColor;
@@ -9990,12 +9990,15 @@ html:not([data-theme|="reader"]) .btn.co-practice-button {
 .btn:is(.co-practice-button, .co-simulation-button):hover {
   filter: brightness(0.93);
 }
-.ce-group-test-row__modes .btn {
-  min-height: 1.75rem;
-  padding: 0.15rem 0.55rem;
-  font-size: 0.8rem;
-  pointer-events: auto;
-  white-space: nowrap;
+.icon-button.co-practice-button { color: var(--warning); }
+.icon-button.co-simulation-button { color: var(--again); }
+.ce-group-test-row__modes .icon-button {
+  border-color: color-mix(in srgb, currentColor 22%, var(--surface));
+  background: color-mix(in srgb, currentColor 7%, var(--surface));
+}
+.ce-group-test-row__modes .icon-button:is(:hover, :focus-visible) {
+  border-color: currentColor;
+  background: color-mix(in srgb, currentColor 14%, var(--surface));
 }
 .collection-table--listening .ce-group-test-row {
   --co-action-size: 1.625rem;
@@ -10018,14 +10021,18 @@ html:not([data-theme|="reader"]) .btn.co-practice-button {
 }
 @media (pointer: coarse) {
   .collection-table--listening .ce-group-test-row { --co-action-size: 1.8rem; }
-  .ce-group-test-row__modes { min-height: 44px; }
-  .ce-group-test-row__modes .btn { position: relative; }
-  .ce-group-test-row__modes .btn::after {
+  .ce-group-test-row__modes {
+    min-height: 44px;
+    gap: max(0.25rem, 44px - var(--co-action-size));
+  }
+  .ce-group-test-row__modes .icon-button { position: relative; }
+  .ce-group-test-row__modes .icon-button::after {
     content: "";
     position: absolute;
-    inset: 50% 0 auto;
+    inset: 50% auto auto 50%;
+    width: 44px;
     height: 44px;
-    transform: translateY(-50%);
+    transform: translate(-50%, -50%);
   }
 }
 .ce-group-test-row__progress-copy {
@@ -10179,8 +10186,6 @@ html:not([data-collection-view-mode="table"])
     padding-inline: 0.25rem;
   }
   .collection-table--listening .ce-group-test-row { padding-inline: 0.3rem; }
-  .ce-group-test-row__modes form { gap: 0.2rem; }
-  .ce-group-test-row__modes .btn { padding-inline: 0.35rem; font-size: 0.76rem; }
   .collection-table--listening .ce-group-test-row__actions { gap: 0.1rem; }
   .collection-table--listening .ce-group-test-row__arrow { display: none; }
 }

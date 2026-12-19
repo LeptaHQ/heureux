@@ -545,7 +545,8 @@ The input label and signal indicator stay on the device.
 Test 2 (Série 39), Tests 3–7, Test 8 (Série 31), Test 9 (Série 33),
 Test 10 (Série 32), Test 11 (Série 30), Test 12 (Série 29), Test 13 (Série 28),
 Test 14 (Série 27), Test 15 (Série 26), Test 16 (Série 25), Test 17 (Série 24),
-Test 18 (Série 23) and Test 19 (Série 22). All nineteen run from Q39 to Q1 for review.
+Test 18 (Série 23), Test 19 (Série 22) and Test 20 (Série 21).
+All twenty run from Q39 to Q1 for review.
 Heureux presents questions, results and bookmarks from Q1 to Q39.
 Keep the original numbers, quick-review rows, numbered prompts, four
 bilingual options, answer keys and choice explanations together when adding
@@ -559,7 +560,7 @@ and stop. Speaker labels are displayed but not read aloud. Keep
 editorial notes and fragments after the question out of both transcripts.
 
 For spoken options (Tests 1, 3, 11 and 16 Q1–Q9; Test 2 Q1–Q6 and Q8; Tests 4, 6, 8, 15, 17 and 19 Q1–Q8;
-Test 5 Q1–Q6; Tests 7, 13 and 14 Q1–Q7; Tests 9, 10, 12 and 18 Q1–Q10), the gold button reads A–D in order.
+Tests 5 and 20 Q1–Q6; Tests 7, 13 and 14 Q1–Q7; Tests 9, 10, 12 and 18 Q1–Q10), the gold button reads A–D in order.
 The importer checks both languages against the choices table,
 then uses that table alone for playback and correction. Only the letters
 appear on the buttons until correction. The supplied illustrations in
@@ -569,6 +570,8 @@ and Q1–Q5 in Test 15. Test 15 Q3 reuses the winter scene from Test 3 Q2.
 Test 11 Q1 and Test 13 Q2 reuse the market scene from Test 6 Q2.
 Test 13 Q1 reuses the gym reception desk from Test 2 Q1.
 Test 19 Q1 reuses the post office scene from Test 16 Q1.
+Test 20 Q1 reuses the birthday present from Test 1 Q1. Q2–Q4 are spoken
+exchanges despite the picture instruction on the source cards.
 Test 4 Q1 and Test 5 Q1–Q4 use original Heureux practice illustrations
 because the source did not include the pictures.
 Test 2 Q2–Q3, Test 3 Q1–Q2, Test 15 Q3–Q5, Test 17 Q1–Q2, Test 18 Q1 and Q3,
@@ -603,6 +606,9 @@ Test 11 Q38 (B). The source card marks A in an unrelated set of choices.
 Test 19 Q9 uses the same choices as Test 4 Q9 but asks about a missing passport
 copy in a phone message. Test 19 Q18 clarifies *une rencontre des ministres*
 in Test 18 Q18. The bulletins keep their different locations: India and Asia.
+Test 19 Q15 clarifies the traffic noise in Test 20 Q16. Martin invites
+Laurence in Test 20 Q18, but Laurent in Test 15 Q18 and Test 19 Q19.
+The flea market report is Test 20 Q30 despite “Question 31” in the transcript.
 Keep personal answer annotations out of the shared notebooks.
 
 Each `test_NN.voices.json` beside a CO notebook assigns French voice roles

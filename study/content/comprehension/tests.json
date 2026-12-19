@@ -308,6 +308,17 @@
       "order": 19,
       "source": "test_19.md",
       "is_published": true
+    },
+    {
+      "slug": "co-test-20",
+      "mode": "orale",
+      "number": 20,
+      "title": "Test 20",
+      "description": "Q1 à Q39",
+      "expected_question_count": 39,
+      "order": 20,
+      "source": "test_20.md",
+      "is_published": true
     }
   ]
 }

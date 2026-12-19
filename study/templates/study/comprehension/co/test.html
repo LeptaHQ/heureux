@@ -6,9 +6,6 @@
     <div>
       <div class="co-actions">
         <h1>{{ test.title }}</h1>
-        {% if questions or test.active_simulation %}
-          {% listening_retry test %}
-        {% endif %}
         {% if questions and french_audio_enabled %}
           {% with label=listening_needs_preparation|yesno:"Télécharger et écouter le test,Écouter le test" %}
           <button class="icon-button" type="button" data-co-series data-eo3-series-toggle data-annotation-exclude
@@ -78,6 +75,7 @@
             </form>
           </details>
         {% endif %}
+        {% listening_retry test %}
         {% include "study/comprehension/partials/comprehension_completion_form.html" %}
       </div>
     {% endif %}

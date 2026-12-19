@@ -198,6 +198,17 @@
       "order": 9,
       "source": "test_09.md",
       "is_published": true
+    },
+    {
+      "slug": "co-test-10",
+      "mode": "orale",
+      "number": 10,
+      "title": "Test 10",
+      "description": "Q1 à Q39",
+      "expected_question_count": 39,
+      "order": 10,
+      "source": "test_10.md",
+      "is_published": true
     }
   ]
 }

@@ -94,12 +94,12 @@
     }
   }
 
-  function failed(text) {
+  function failed(text, reason) {
     if (!current) return;
     clearVoiceWait(current);
     state("error");
     message(text);
-    if (current.options.onerror) current.options.onerror();
+    if (current.options.onerror) current.options.onerror(reason);
   }
 
   function ended() {
@@ -134,13 +134,13 @@
       item.index += 1;
       speakNext();
     };
-    utterance.onerror = function () {
+    utterance.onerror = function (event) {
       if (current !== item || item.utteranceId !== id || item.state !== "playing") return;
-      failed("Lecture indisponible. Vérifiez la voix de l’appareil.");
+      failed("Lecture indisponible. Vérifiez la voix de l’appareil.", event && event.error);
     };
     item.utterance = utterance;
     try { speech.synthesis.speak(utterance); }
-    catch (error) { failed("Lecture indisponible. Vérifiez la voix de l’appareil."); }
+    catch (error) { failed("Lecture indisponible. Vérifiez la voix de l’appareil.", error.name); }
   }
 
   function beginDevice(item) {

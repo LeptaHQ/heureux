@@ -2,15 +2,18 @@
 {% load static %}
 {% block title %}{% if answer and question.listening.title %}{{ question.listening.title }}{% else %}Question {{ question.number }}{% endif %} · {{ test.title }} · Compréhension orale · Heureux{% endblock %}
 {% block listening %}
-  <div class="co-session">
+  <div class="co-session"{% if attempt and not answer %} data-co-autoplay{% endif %}>
     {% if simulation %}
       <div class="co-position">
         <div>
           <strong>Simulation</strong>
-          <progress value="{{ answered_count }}" max="{{ total_questions }}" aria-label="Réponses enregistrées"></progress>
+          <progress value="{{ answered_count }}" max="{{ total_questions }}" aria-label="Questions terminées"></progress>
           <span>{{ answered_count }} / {{ total_questions }}</span>
-          <strong role="timer" aria-label="Temps restant" data-remaining="{{ remaining_seconds }}"
-                  data-results="{% url test.results_route test.slug attempt.pk %}">{{ remaining_time }}</strong>
+          <span class="co-timers">
+            <strong role="timer" aria-label="Temps restant" data-remaining="{{ remaining_seconds }}"
+                    data-results="{% url test.results_route test.slug attempt.pk %}">{{ remaining_time }}</strong>
+            <small>Réponse : <span role="timer" aria-label="Temps de réponse" data-answer-seconds="15"></span></small>
+          </span>
         </div>
       </div>
     {% elif attempt %}
@@ -61,6 +64,7 @@
               <button type="submit" class="btn btn--primary">Suivante {% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</button>
             {% endif %}
             <button type="submit" class="btn{% if last_question %} btn--primary{% endif %}" name="action" value="finish" formnovalidate>Terminer</button>
+            <button type="submit" name="action" value="timeout" formnovalidate hidden></button>
           </div>
         </form>
       {% elif answer %}
@@ -93,5 +97,5 @@
 {% endblock %}
 {% block scripts %}
   {{ block.super }}
-  <script src="{% static 'study/js/comprehension/listening.js' %}?v=3"></script>
+  <script src="{% static 'study/js/comprehension/listening.js' %}?v=4"></script>
 {% endblock %}

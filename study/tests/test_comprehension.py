@@ -1852,6 +1852,32 @@ class OralComprehensionFlowTests(TestCase):
         self.assertEqual(self.client.post(first, {"action": "play"}).status_code, 404)
         self.assertEqual(self.client.get(results).status_code, 404)
 
+    def test_simulation_timeout_moves_past_unanswered_questions_in_exam_order(self):
+        self.test.questions.exclude(number__in=[1, 3, 5]).update(is_active=False)
+        start = reverse("study:comprehension_oral_start", args=[self.test.slug])
+        first = self.client.post(start, {"action": "simulation"}).url
+        exam = self.test.attempts.get()
+        second = self.question_url(exam, 3)
+        last = self.question_url(exam, 5)
+        timeout = {"action": "timeout"}
+        self.assertEqual(self.client.post(first, timeout).status_code, 400)
+        self.client.post(first, {"action": "play"})
+        self.assertRedirects(self.client.post(first, timeout), second)
+        self.assertFalse(exam.answers.exists())
+        self.assertRedirects(self.client.post(first, timeout), second, fetch_redirect_response=False)
+        self.assertNotContains(self.client.get(second), "data-co-played")
+
+        choice = self.test.questions.get(number=3).choices.get(is_correct=True)
+        self.assertRedirects(self.client.post(second, {"choice": choice.pk}), last)
+        self.client.post(last, {"action": "play"})
+        report = self.client.post(last, timeout, follow=True)
+        self.assertEqual(report.context["attempt"].score, 1)
+        self.assertContains(report, "2 sans réponse")
+        self.assertContains(report, "Question 1, sans réponse")
+        self.assertNotContains(report, "Réponse consultée")
+        practice = self.client.post(start).url
+        self.assertEqual(self.client.post(practice, timeout).status_code, 400)
+
     def test_simulation_deadline_survives_resume_and_rejects_late_audio_and_answers(self):
         start = reverse("study:comprehension_oral_start", args=[self.test.slug])
         practice = factories.make_comprehension_attempt(test=self.test, user=self.user, answered_questions=2)

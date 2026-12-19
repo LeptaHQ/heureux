@@ -290,6 +290,8 @@ button.co-choice:is(:hover, :focus-visible) .co-letter, label.co-choice:has(:che
   border-bottom: 1px solid var(--co-line);
 }
 .co-position span { font-variant-numeric: tabular-nums; }
+.co-timers { display: grid; text-align: right; white-space: nowrap; line-height: 1.35; }
+.co-timers small { font-size: .8rem; }
 .co-position [role="timer"] {
   font-variant-numeric: tabular-nums;
   color: var(--text);

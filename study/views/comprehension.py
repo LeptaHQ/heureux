@@ -1322,21 +1322,16 @@ def _comprehension_results_url(attempt):
     )
 
 
-def _sync_comprehension_attempt_position(attempt, *, finish=False):
+def _sync_comprehension_attempt_position(attempt, *, finish=False, advance_from=None):
     if attempt.status != ComprehensionAttemptStatus.IN_PROGRESS:
         return None
     questions = _comprehension_attempt_questions(attempt)
-    answered_question_ids = set(
-        attempt.answers.values_list("question_id", flat=True)
-    )
-    next_question = next(
-        (
-            question
-            for question in questions
-            if question["id"] not in answered_question_ids
-        ),
-        None,
-    )
+    if advance_from is not None:
+        # A simulation never returns to a timed-out question, even when it has no answer row.
+        next_question = next((q for q in questions if q["number"] > advance_from), None)
+    else:
+        answered_question_ids = set(attempt.answers.values_list("question_id", flat=True))
+        next_question = next((q for q in questions if q["id"] not in answered_question_ids), None)
     if next_question and not finish:
         if attempt.current_question != next_question["number"]:
             attempt.current_question = next_question["number"]
@@ -1753,12 +1748,14 @@ def comprehension_question(
         return render(request, template, context)
 
     finish = False
+    allow_blank = False
     if attempt.is_simulation:
         actions = request.POST.getlist("action")
         if actions == ["play"] and "choice" not in request.POST:
             return _play_listening_simulation(attempt, context["question"], context["simulation_recording"])
         finish = actions == ["finish"]
-        if (actions and not finish) or len(request.POST.getlist("choice")) > 1:
+        allow_blank = finish or (actions == ["timeout"] and attempt.audio_played)
+        if (actions and not allow_blank) or len(request.POST.getlist("choice")) > 1:
             return HttpResponseBadRequest("Action de simulation invalide.")
     elif context["answer"] is not None:
         return redirect(_comprehension_question_url(attempt, number))
@@ -1784,8 +1781,8 @@ def comprehension_question(
         )
         else None
     )
-    if not reveal and not (finish and selected_choice_id is None) and (
-        selected_choice is None or (mode == ComprehensionMode.ORALE and not finish and "action" in request.POST)
+    if not reveal and not (allow_blank and selected_choice_id is None) and (
+        selected_choice is None or (mode == ComprehensionMode.ORALE and not attempt.is_simulation and "action" in request.POST)
     ):
         context["answer_error"] = "Choisissez une réponse."
         return render(
@@ -1827,7 +1824,9 @@ def comprehension_question(
                 question_id=context["question"]["id"],
                 defaults=defaults,
             )
-        next_question_number = _sync_comprehension_attempt_position(locked_attempt, finish=finish)
+        next_question_number = _sync_comprehension_attempt_position(
+            locked_attempt, finish=finish, advance_from=number if locked_attempt.is_simulation else None,
+        )
         if locked_attempt.is_simulation:
             if next_question_number is None:
                 return redirect(_comprehension_results_url(attempt))

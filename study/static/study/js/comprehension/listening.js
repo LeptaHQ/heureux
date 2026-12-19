@@ -1,19 +1,68 @@
 (() => {
   "use strict";
 
-  const timer = document.querySelector(".co-position [role=timer]");
+  const form = document.querySelector(".co-answer");
+  const player = document.querySelector("[data-co-autoplay] [data-co-audio-reader]");
+  const play = player?.querySelector('[data-co-audio-target][aria-pressed="false"]:enabled');
+  if (play && !player.hasAttribute("data-co-prepare")) {
+    let pending;
+    const schedule = () => {
+      window.clearTimeout(pending);
+      if (!document.hidden) pending = window.setTimeout(() => play.click(), 2000);
+    };
+    const cancel = () => {
+      window.clearTimeout(pending);
+      document.removeEventListener("visibilitychange", schedule);
+    };
+    play.addEventListener("click", cancel, {once: true});
+    form.addEventListener("submit", cancel, {once: true});
+    document.addEventListener("heureux:speech-start", cancel, {once: true});
+    window.addEventListener("pagehide", cancel, {once: true});
+    document.addEventListener("visibilitychange", schedule);
+    schedule();
+  }
+
+  const timer = document.querySelector(".co-position [data-remaining]");
   if (timer) {
     const deadline = Date.now() + Number(timer.dataset.remaining) * 1000;
+    const answerTimer = document.querySelector("[data-answer-seconds]");
+    const duration = Number(answerTimer.dataset.answerSeconds) * 1000;
+    const key = `heureux:co-answer:${location.pathname}`;
+    let answerDeadline = 0;
+    let submitted = false;
+    let timeout;
+    if (player?.hasAttribute("data-co-played")) {
+      try { answerDeadline = Number(sessionStorage.getItem(key)); } catch {}
+    }
     const tick = () => {
-      const left = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+      window.clearTimeout(timeout);
+      if (submitted) return;
+      const now = Date.now();
+      const total = Math.max(0, deadline - now);
+      const answer = answerDeadline ? Math.max(0, answerDeadline - now) : duration;
+      const left = Math.ceil(total / 1000);
       timer.textContent = `${String(Math.floor(left / 60)).padStart(2, "0")}:${String(left % 60).padStart(2, "0")}`;
       timer.classList.toggle("is-warning", left < 180);
-      if (!left) {
-        window.clearInterval(interval);
+      answerTimer.textContent = `${Math.ceil(answer / 1000)} s`;
+      answerTimer.classList.toggle("is-warning", answer <= 5000);
+      if (!total) {
         location.replace(timer.dataset.results);
+      } else if (!answer) {
+        form.requestSubmit(form.querySelector('[value="timeout"]'));
+      } else {
+        // Playback can finish between two ticks of the exam clock.
+        timeout = window.setTimeout(tick, Math.min(total % 1000 || 1000, answer % 1000 || 1000));
       }
     };
-    const interval = window.setInterval(tick, 1000);
+    player?.addEventListener("heureux:co-audio-ended", () => {
+      answerDeadline = Date.now() + duration;
+      try { sessionStorage.setItem(key, answerDeadline); } catch {}
+      tick();
+    }, {once: true});
+    form.addEventListener("submit", () => {
+      submitted = true;
+      try { sessionStorage.removeItem(key); } catch {}
+    });
     window.addEventListener("pageshow", tick);
     document.addEventListener("visibilitychange", tick);
     tick();
@@ -27,7 +76,6 @@
   }
 
   showCurrentQuestion();
-  const form = document.querySelector(".co-answer");
   if (!form || !window.fetch) return;
 
   form.addEventListener("submit", async event => {

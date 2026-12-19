@@ -645,6 +645,11 @@ correction. Starting another practice keeps the previous one in **Historique**.
 Resume any unfinished practice from there, open a completed attempt’s corrections,
 or delete one session without changing bookmarks or manual completion.
 
+In practice and simulation, available audio starts two seconds after you open
+an unanswered question. Pressing Play first cancels the automatic start.
+If the browser blocks playback, tap Play. Autoplay never prepares a recording
+or opens a credit confirmation.
+
 **Simulation** opens the selected test in **Simulation → Compréhension orale**,
 with a separate history. Only **Démarrer** starts the clock. The
 [TCF Canada listening limit](https://www.france-education-international.fr/test/tcf-canada?langue=fr)
@@ -653,9 +658,12 @@ At zero the simulation ends and only submitted answers count.
 Each question allows one full playback at normal speed, even after a refresh.
 The server delivers the saved MP3 or device speech only after claiming that
 play. Simulation never prepares audio or exposes a reusable recording link.
-Learners answer in order. **Terminer** opens the corrections and counts any
-unanswered questions as zero. Practice and Quick review for that test become
-available again after the simulation, with practice progress unchanged.
+After playback ends, you have 15 seconds to answer. This is a simulation rule,
+not a published TCF Canada time limit. At zero, the simulation saves your
+selection or marks the question **Sans réponse**, then moves on. You can
+advance early with **Suivante**, but you can’t go back. **Terminer** opens
+the corrections and counts unanswered questions as zero. Practice and Quick
+review for that test become available again with practice progress unchanged.
 
 Apply migrations before running `import_content` to populate review topics.
 The one-time `0093_clean_listening_catalogue` migration permanently removes

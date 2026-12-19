@@ -27,22 +27,40 @@
     player.querySelector("[data-eo3-toggle]").disabled = false;
   });
 
-  async function playOnce(player, button) {
+  async function playOnce(player, button, autoplay) {
     button.disabled = true;
     announce(player, "Chargement…", true);
-    var context;
+    var context, source;
+    function requireTap() {
+      button.disabled = false;
+      announce(player, "Touchez lecture pour écouter.", true);
+    }
+    function ended() {
+      player.dispatchEvent(new Event("heureux:co-audio-ended"));
+    }
     function finishRecording() {
       document.removeEventListener("heureux:speech-start", finishRecording);
       window.removeEventListener("pagehide", finishRecording);
+      if (source) source.onended = null;
       if (context && context.state !== "closed") context.close();
       button.setAttribute("aria-pressed", "false");
       announce(player, "Écoute utilisée", true);
     }
     try {
-      // Unlock audio in the tap gesture, before claiming the one-shot response.
       if (player.hasAttribute("data-co-recorded")) {
         context = new ExamAudio();
-        await context.resume();
+        if (autoplay && context.state === "suspended") {
+          // WebKit starts suspended even when autoplay is allowed. A blocked resume may never settle.
+          await Promise.race([
+            context.resume().catch(function () {}),
+            new Promise(function (resolve) { window.setTimeout(resolve, 1000); })
+          ]);
+          if (context.state !== "running") {
+            context.close();
+            requireTap();
+            return;
+          }
+        } else await context.resume();
       }
       var body = new FormData();
       body.set("action", "play");
@@ -56,10 +74,10 @@
       if (!response.ok) throw new Error();
       if (response.headers.get("Content-Type") === "audio/mpeg") {
         if (!context) context = new ExamAudio();
-        var source = context.createBufferSource();
+        source = context.createBufferSource();
         source.buffer = await context.decodeAudioData(await response.arrayBuffer());
         source.connect(context.destination);
-        source.onended = finishRecording;
+        source.onended = function () { finishRecording(); ended(); };
         document.dispatchEvent(new CustomEvent("heureux:speech-start", {detail: {source: "co-exam"}}));
         document.addEventListener("heureux:speech-start", finishRecording);
         window.addEventListener("pagehide", finishRecording);
@@ -70,14 +88,28 @@
       }
       if (context) context.close();
       var data = await response.json();
-      narrator.start({
+      var speech = narrator.start({
         source: "comprehension-audio", inline: true, nodes: [player], text: data.parts, rate: 1,
         onstate: function (state) {
           var playing = state === "playing";
           button.setAttribute("aria-pressed", String(playing));
           announce(player, playing ? "Lecture en cours…" : "Écoute utilisée", true);
         },
-        onerror: function () { announce(player, "Lecture interrompue. Vérifiez la voix de l’appareil.", true); },
+        onend: ended,
+        onerror: function (reason) {
+          if (autoplay && (reason === "not-allowed" || reason === "NotAllowedError")) {
+            // Retry the blocked utterance on a tap without claiming the question again.
+            requireTap();
+            button.addEventListener("click", function (event) {
+              event.stopPropagation();
+              button.disabled = true;
+              autoplay = false;
+              speech.restart();
+            }, { once: true });
+          } else {
+            announce(player, "Lecture interrompue. Vérifiez la voix de l’appareil.", true);
+          }
+        },
         onstop: function () { announce(player, "Écoute utilisée", true); }
       });
     } catch {
@@ -645,7 +677,7 @@
         (toggle.dataset.eo3Toggle && document.getElementById(toggle.dataset.eo3Toggle));
       var narration = player && player.querySelector(selector);
       if (toggle.hasAttribute("data-co-audio-target") && !narration) {
-        if (player.hasAttribute("data-co-single")) playOnce(player, toggle);
+        if (player.hasAttribute("data-co-single")) playOnce(player, toggle, !event.isTrusted);
         else if (player.dataset.coPrepare && window.HeureuxConnection.online &&
                  (!devicePlayback || devicePlayback.button !== toggle || devicePlayback.handle.state() === "ended")) {
           if (devicePlayback) devicePlayback.handle.stop();

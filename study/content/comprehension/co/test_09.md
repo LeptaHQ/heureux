@@ -37,7 +37,7 @@ The supplied Série 33 screen recording has no audio track. These readings follo
 
 **Q29 and Q30.** The parallel interview in Test 6 Q27 identifies the author of *Entre les murs* as François Bégaudeau, printed here as “François Rufus.” The previous film’s title, *En route*, is uncertain and kept as printed. Q30’s introduction and question give conflicting names, “Priscilla Pellet-Duel” and “Christina Pellet-Douelle.” The reading uses the name of the journalist at *Psychologies Magazine*, Christilla Pellé-Douël. The unclear opening fragment “Hot de vie” is omitted.
 
-**Q33–Q38.** Q33 keeps the speaker’s unusual wording about economic growth and the printed distinction between *redevances* in the report and *recettes fiscales* in the options. Q35 reads *redoux* for “redout.” It keeps *grosses cèdres* as printed; in standard French, say *de gros cèdres*. Q38 uses the spellings *Carolei* and *Sabrevois, en Montérégie* for “Carolé” and “Sabrevoix, à Montérégie.” The name *Sophie Barry* is as printed and is uncertain.
+**Q33–Q38.** Test 16 Q33 clarifies *la croissance de l’économie*. The report says *redevances* but the choice says *recettes fiscales*. Q35 reads *redoux* for “redout.” It keeps *grosses cèdres* as printed; in standard French, say *de gros cèdres*. Q38 uses the spellings *Carolei* and *Sabrevois, en Montérégie* for “Carolé” and “Sabrevoix, à Montérégie.” The name *Sophie Barry* is as printed and is uncertain.
 
 **Q34 · Provisional practice set.** The recording gives the car-sound passage and prompt, but its entire answer table belongs to Test 1 Q35 on urban planning. The four options below document that mismatch. None fits the passage. Q34 keeps the French and uses four new bilingual practice choices until the original car-sound options can be verified.
 
@@ -512,7 +512,7 @@ The people in that profession, a field in which France is doing rather well, are
 
 **Jean-Philippe :** Ce que propose François Legault, c’est d’investir 100 % des redevances tirées des ressources naturelles pour rembourser la dette. On pourrait aller chercher environ 200 millions de dollars par année, mais pour Simon Tremblay-Pépin de l’Institut de recherche et d’information socio-économique, ce n’est pas du tout une bonne idée.
 
-**Simon Tremblay-Pépin :** Au lieu d’investir dans des services publics qui, évidemment, sont dynamiques, qui aident à favoriser la croissance d’économie et donc à réduire son rapport avec la dette, on décide de le retirer du secteur de l’économie. Donc, ça me semble tout à fait une très, très mauvaise idée de se tenter là-dedans.
+**Simon Tremblay-Pépin :** Au lieu d’investir dans des services publics qui, évidemment, sont dynamiques, qui aident à favoriser la croissance de l’économie et donc à réduire son rapport avec la dette, on décide de le retirer du secteur de l’économie. Donc, ça me semble tout à fait une très, très mauvaise idée de se tenter là-dedans.
 
 **Question 33.** Sur quoi s’opposent François Legault et Simon Tremblay-Pépin ?
 

@@ -35,7 +35,7 @@ These practice readings follow the supplied screenshots. The speaker labels and 
 
 In Q8, the screenshot says *perdue* and *L’idée est au bout de la rue*. The question says *cet homme*, and the same exchange in Test 6 Q10 gives *perdu* and *Le musée est au bout de la rue*. I’ve used that reading here. The landmark is uncertain, but the traveller says exactly why he’s in a hurry.
 
-The film discussion belongs at Q16, between Marc’s call and the DVD player. Q17 omits an unclear phrase before *bonjour* and leaves the customer’s unfinished phrase open. Q21 uses the surname from the question. Q22 keeps this test’s own choices, including the unexpected reference to film studios. Q26 and Q29 retain *dans quelques jours* and *au bord* as printed.
+The film discussion belongs at Q16, between Marc’s call and the DVD player. Q17 omits an unclear phrase before *bonjour* and leaves the customer’s unfinished phrase open. Q21 uses the surname from the question. Q22 keeps this test’s own choices, including the unexpected reference to film studios. In Q26, Test 9 Q25 and Test 17 Q26 clarify *résidais-tu*, *Montcalm* and *ça se fait en quelques jours*. Q29 retains *au bord* as printed.
 
 In Q31, the wording about cleaning up space, the forecast and *je simule* is reconstructed from context. Q34 uses *ce que j’appelle du sens* from the same interview in Test 3. Q37’s repeated phrase is best read as *l’appât du gain*. Q38 keeps the clear opening and the explanation about local boards. The middle is partly reconstructed, the unclear name and a fragment about the founders are omitted, and the final question is based on the interviewer’s opening words.
 
@@ -61,7 +61,7 @@ In Q31, the wording about cleaning up space, the forecast and *je simule* is rec
 | 29 · Patrick’s training course | *on pensait*, *il n’y a que moi*, *malgré*, *les autres* | Once it started raining, which plan did Patrick still like? |
 | 28 · Marie’s Saturday night | *je n’y suis pas allée*, *pas eu envie*, *annulée*, *je suis rentrée* | Cross off every invitation she declined and every plan that fell through. Who went bowling? |
 | 27 · Géraldine’s new job | *non, c’est que*, *deux fois par semaine*, *six heures*, *récupérer* | Which problem does her friend suggest? Which one does Géraldine describe herself? |
-| 26 · Renting in Québec City | *très simple*, *quelques jours*, *sur place*, *ce n’était pas le cas* | What’s easy to do? What should you still check before signing? |
+| 26 · Renting in Québec City | *très simple*, *ça se fait en quelques jours*, *sur place*, *ce n’était pas le cas* | What’s easy to do? What should you still check before signing? |
 | 25 · The soil doctors | *rendre la santé*, *invitent les paysans*, *autrement*, *sans pour autant* | Are they changing the crops, the size of the fields or the way farmers work them? |
 | 24 · A psychologist on TV | *dans un souci éthique*, *je ne veux pas*, *rabattre de la clientèle* | What could viewers become if he kept seeing private patients? |
 | 23 · Making a living from music | *un autre métier*, *parce que*, *suffisamment*, *vivre de* | Why do so many composers have a second job? What does the percentage count? |
@@ -1002,9 +1002,9 @@ Several companies and agencies have proposed ways of cleaning up space, but none
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Journaliste :** Camille, à ton arrivée à Québec, dans quel type de logement résides-tu ?
+**Journaliste :** Camille, à ton arrivée à Québec, dans quel type de logement résidais-tu ?
 
-**Camille :** J’ai d’abord habité un appartement en colocation, dans le quartier Le Montcalme. Au bout de six mois à peine, j’ai emménagé à deux pas du centre-ville. C’est très simple de trouver un logement ici. Ça, c’est dans quelques jours.
+**Camille :** J’ai d’abord habité un appartement en colocation, dans le quartier de Montcalm. Au bout de six mois à peine, j’ai emménagé à deux pas du centre-ville. C’est très simple de trouver un logement ici. Ça se fait en quelques jours.
 
 **Journaliste :** Comment as-tu trouvé ton premier appartement ?
 
@@ -1019,7 +1019,7 @@ Several companies and agencies have proposed ways of cleaning up space, but none
 
 **Interviewer:** Camille, when you arrived in Québec City, what kind of place were you living in?
 
-**Camille:** At first I shared an apartment in a neighbourhood called Le Montcalme. Barely six months later I moved to a place a stone’s throw from downtown. It’s very easy to find somewhere to live here. That’s in a few days.
+**Camille:** At first I shared an apartment in the Montcalm neighbourhood. Barely six months later I moved to a place a stone’s throw from downtown. It’s very easy to find somewhere to live here. You can do it in a few days.
 
 **Interviewer:** How did you find your first apartment?
 
@@ -1041,7 +1041,7 @@ Several companies and agencies have proposed ways of cleaning up space, but none
 
 **Answer: A**
 
-**A.** Camille says *c’est très simple de trouver un logement ici*, mentions *quelques jours* and later says *trouver facilement*. **The advantage is how readily you can find a place.** The reference to a few days makes a quick search the best fit. The six months are the time before Camille moved again, not six months spent searching.
+**A.** Camille says *ça se fait en quelques jours* just after talking about finding a home. **The search takes only a few days.** The six months tell you how long Camille lived in the first apartment, not how long it took to find one.
 
 **B.** Camille shared a place at first. The actual recommendation is *chercher sur place*, looking in person once you’re there, whether you want a flatmate or not.
 
@@ -1067,7 +1067,7 @@ Several companies and agencies have proposed ways of cleaning up space, but none
 
 ### Listening strategies
 
-**Don’t confuse *dans* and *en*.** *Dans quelques jours* normally means “a few days from now.” *En quelques jours* would say how long the search took. The wording here is unusual, so don’t turn it into an exact time limit. Listen for what Camille says twice: *très simple* and *facilement*.
+**Don’t confuse *dans* and *en*.** *Je déménage dans quelques jours* tells you when I’m moving: a few days from now. *J’ai trouvé en quelques jours* tells you how long the search took. Which one could you replace with *rapidement*?
 
 **Hear the difference one little word makes.** *Les pièces sont lumineuses* tells you they’re bright. *Voir si les pièces sont lumineuses* tells you to check. Don’t turn a checklist into a promise.
 

@@ -264,6 +264,28 @@
       "order": 15,
       "source": "test_15.md",
       "is_published": true
+    },
+    {
+      "slug": "co-test-16",
+      "mode": "orale",
+      "number": 16,
+      "title": "Test 16",
+      "description": "Q1 à Q39",
+      "expected_question_count": 39,
+      "order": 16,
+      "source": "test_16.md",
+      "is_published": true
+    },
+    {
+      "slug": "co-test-17",
+      "mode": "orale",
+      "number": 17,
+      "title": "Test 17",
+      "description": "Q1 à Q39",
+      "expected_question_count": 39,
+      "order": 17,
+      "source": "test_17.md",
+      "is_published": true
     }
   ]
 }

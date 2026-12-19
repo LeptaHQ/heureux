@@ -441,7 +441,7 @@ But there’s one thing you can’t get away with, and that’s not always givin
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Intervenante :** J’aime bien cet aspect du travail qui est travail en équipe. C’est plus agréable que le travail en atelier où on est tout seul sur ses plans et qui a un côté plus calme ou plus cérébral. Là, ça bouge partout, il y a du monde partout. Souvent, on travaille la nuit. Ça a des côtés sympas, mais ça peut être franchement fatigant.
+**Intervenante :** J’aime bien cet aspect du travail qui est le travail en équipe. C’est plus agréable que le travail en atelier où on est tout seul sur ses plans et qui a un côté plus calme ou plus cérébral. Là, ça bouge partout, il y a du monde partout. Souvent, on travaille la nuit. Ça a des côtés sympas, mais ça peut être franchement fatigant.
 
 Et puis, dans ce métier, les perspectives d’évolution sont diverses. On peut entrer dans une carrière type star-system où on va devenir très connu et gagner beaucoup d’argent. Moi, c’est pas trop mon cas. C’est vraiment la possibilité d’être dans une recherche artistique qui me motive.
 

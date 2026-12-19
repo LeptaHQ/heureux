@@ -33,11 +33,11 @@ The supplied Série 32 screen recording has no audio track. The French follows t
 
 **Q33, Q36 and Q37 are practice reconstructions, not verbatim transcripts.** The printed French breaks down for several sentences at a time. Q33 keeps the contrast between a note in German and a search for it in French. The subject of the note is unclear. Q36 builds on *suite harmonique*, *ailleurs* and the marked answer about unpredictability. Q37 keeps the reversal of perspective and *ce que nous sommes*. The precise opening question is lost. Q33 and Q36 also need reconstructed prompts. The printed choices and keys are intact for all three.
 
-**Q5–Q22.** Q5 B keeps the awkward *faire prendre le train*. Q8 A uses *Ce jouet est beaucoup trop cher* from the same exchange in Test 7 Q7 for “Se jouer beaucoup trop cher.” Q10 keeps *2 h 30* and *de bus 78* as shown, even though Test 9 has a different version. Q11 keeps Pierre’s odd reference to *un atelier*. Q12 reads *pris tes congés* for “prêté congé.” Q16’s final exchange about getting down is reconstructed; the site name *du Vert* is uncertain. Q18 restores *qui n’en ont pas, contre quelques euros*. Q21’s “fiches de paix” are *fiches de paie*. Q22 reads *comment faire l’assemblage*.
+**Q5–Q22.** Q5 B uses *je préfère prendre le train* from the same exchange in Test 16 Q4. Q8 A uses *Ce jouet est beaucoup trop cher* from the same exchange in Test 7 Q7 for “Se jouer beaucoup trop cher.” Q10 keeps *2 h 30* and *de bus 78* as shown, even though Test 9 has a different version. Q11 keeps Pierre’s odd reference to *un atelier*. Q12 reads *pris tes congés* for “prêté congé.” Q16’s final exchange about getting down is reconstructed; the site name *du Vert* is uncertain. Q18 restores *qui n’en ont pas, contre quelques euros*. Q21’s “fiches de paix” are *fiches de paie*. Q22 reads *comment faire l’assemblage*.
 
 **Q24–Q28.** Q24’s words about a hut “au-dessous d’une cour” and a “pêche d’un terrial” are reconstructed as a hut over the hole and a joke about fishing indoors. Q25 uses Test 5 Q25 to restore the magazine’s name but keeps this version’s unusual *quatre semaines*, *illusions de prix*, *plan d’achat* and plural *directeurs*. Q26 restores *convoqué*, *ce mois-ci* and *que reproche*. Q27 repeats Q26’s office summons in the middle of an interview about immigration. That stray line is omitted and the broken transition to *on y gagne* is repaired. Test 5 Q27 confirms *directrice* in Q28.
 
-**Q30–Q38.** Q30’s broken sentence about interviewing Barthes and Foucault is repaired. Q31’s stray “édia” and an unfinished lead-in to the search for records are omitted. Test 3 Q32 supplies the parallel reading for Philippe’s two broken phrases. Q34’s transcript says “Question 35,” but the newspaper interview is on card 34. The reading restores *le hic*, the link between editorial bias and elected officials, and *que redoute Jean*. Q38’s opening about ties forming and breaking is reconstructed; the speaker’s argument from *l’affect du moment* onward is clear. Stray numbering fragments and the separate *merci* after Q36 and Q37 aren’t part of the practice audio.
+**Q30–Q38.** Q30’s broken sentence about interviewing Barthes and Foucault is repaired. Q31 omits a stray “édia” and restores *ce qu’on a commencé par trouver* from Test 16 Q31. Test 3 Q32 supplies the parallel reading for Philippe’s two broken phrases. Q34’s transcript says “Question 35,” but the newspaper interview is on card 34. The reading restores *le hic*, the link between editorial bias and elected officials, and *que redoute Jean*. Q38’s opening about ties forming and breaking is reconstructed; the speaker’s argument from *l’affect du moment* onward is clear. Stray numbering fragments and the separate *merci* after Q36 and Q37 aren’t part of the practice audio.
 
 </details>
 
@@ -644,7 +644,7 @@ The supplied Série 32 screen recording has no audio track. The French follows t
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Voyageur :** On fait un petit tour de France, c’est-à-dire qu’on est partis vers le sud et on s’est arrêtés à La Rochelle parce que nos ancêtres viennent de La Rochelle. Ils sont partis au XVIIe siècle pour le Québec du port de La Rochelle. Donc on est venu voir le port et essayer de trouver une trace de nos ancêtres. C’était plutôt compliqué d’avoir des traces écrites, surtout quand un ancêtre n’était pas capitaine de bateau ou quelque chose comme ça.
+**Voyageur :** On fait un petit tour de France, c’est-à-dire qu’on est partis vers le sud et on s’est arrêtés à La Rochelle parce que nos ancêtres viennent de La Rochelle. Ils sont partis au XVIIe siècle pour le Québec du port de La Rochelle. Donc on est venus voir le port et essayer de trouver une trace de nos ancêtres. Ce qu’on a commencé par trouver, c’est que c’était plutôt compliqué d’avoir des traces écrites, surtout quand un ancêtre n’était pas capitaine de bateau ou quelque chose comme ça.
 
 **Question 31.** De quoi parle cet intervenant ?
 
@@ -653,7 +653,7 @@ The supplied Série 32 screen recording has no audio track. The French follows t
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Traveller:** We’re touring France a bit. We headed south and stopped in La Rochelle because our ancestors came from there. They left the port of La Rochelle for Québec in the seventeenth century. So we came to see the port and try to find some trace of our ancestors. It was pretty hard to find written records, especially if an ancestor wasn’t a ship’s captain or something like that.
+**Traveller:** We’re touring France a bit. We headed south and stopped in La Rochelle because our ancestors came from there. They left the port of La Rochelle for Québec in the seventeenth century. So we came to see the port and try to find some trace of our ancestors. The first thing we found was that it was pretty hard to track down written records, especially if an ancestor wasn’t a ship’s captain or something like that.
 
 **Question 31.** What is this speaker talking about?
 
@@ -696,7 +696,7 @@ The supplied Série 32 screen recording has no audio track. The French follows t
 
 ### Listening strategies
 
-**Change centuries with the pronoun.** *On s’est arrêtés* is the present-day group. *Ils sont partis* takes you back to the ancestors. *On est venu* brings you back to the visitors.
+**Change centuries with the pronoun.** *On s’est arrêtés* is the present-day group. *Ils sont partis* takes you back to the ancestors. *On est venus* brings you back to the visitors.
 
 **Wait for *parce que*.** The first few words might make you think of cycling. Why did they choose this particular stop? That small question gets you past the famous name.
 
@@ -2574,7 +2574,7 @@ D. Yes, have you made a reservation?
 
 A. Oui, je peux te conseiller un hôtel.
 
-B. Oui, je peux faire prendre le train.
+B. Oui, je préfère prendre le train.
 
 C. Oui, je retourne au Maroc.
 
@@ -2591,7 +2591,7 @@ D. Oui, je vais rester chez moi.
 
 A. Yes, I can recommend a hotel to you.
 
-B. Yes, I can have someone take the train.
+B. Yes, I prefer to take the train.
 
 C. Yes, I’m going back to Morocco.
 
@@ -2605,7 +2605,7 @@ D. Yes, I’m going to stay home.
 | | Français | English |
 | --- | --- | --- |
 | A | Oui, je peux te conseiller un hôtel. | Yes, I can recommend a hotel to you. |
-| B | Oui, je peux faire prendre le train. | Yes, I can have someone take the train. |
+| B | Oui, je préfère prendre le train. | Yes, I prefer to take the train. |
 | C | Oui, je retourne au Maroc. | Yes, I’m going back to Morocco. |
 | D | Oui, je vais rester chez moi. | Yes, I’m going to stay home. |
 
@@ -2613,7 +2613,7 @@ D. Yes, I’m going to stay home.
 
 **A.** She’s offering travel advice to the other person. She hasn’t said whether she herself is going away.
 
-**B.** The phrasing is awkward: *faire prendre* normally needs someone to take the train. It doesn’t tell us that Sophia is taking a trip.
+**B.** *Je préfère prendre le train* tells us how she likes to travel. She could prefer trains every summer and still have no plans to go away this year.
 
 **C.** *Tu pars ?* asks whether she’s **going away**. *Je retourne au Maroc* gives her destination and tells us she’s been there before. That’s a concrete plan for her own holiday.
 

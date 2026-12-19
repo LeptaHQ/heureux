@@ -31,7 +31,7 @@ For Q39, try letting the scientific words go by. Can you still hear what changes
 
 The Série 30 screen recording has no audio track. Practice audio uses the French below, with a consistent voice for each speaker. Q1–Q9 include spoken choices. From Q10 on, read the choices yourself.
 
-Where the displayed text broke down, a few phrases have been reconstructed for practice. Q26 uses the clearer question from Test 13 Q26, *que font les touristes… ?*, so you know who *ils* refers to in the choices. The names *canal de l’Ourcq* (Q33), *Aznavour* (Q34) and *Détroit* (Q35) are likely readings, not confirmed by audio. The quotation in Q37 is approximate. None of the answers depends on recognizing those names or recalling the quotation word for word.
+Where the displayed text broke down, a few phrases have been reconstructed for practice. Q26 uses the clearer question from Test 13 Q26, *que font les touristes… ?*, so you know who *ils* refers to in the choices. The names *canal de l’Ourcq* (Q33), *Aznavour* (Q34) and *Détroit* (Q35) are likely readings, not confirmed by audio. The quotation in Q37 is approximate. None of the answers depends on recognizing those names or recalling the quotation word for word. Test 16 Q39 clarifies the lines about serotonin, altruism and everyday aggression in Q39.
 
 </details>
 
@@ -89,7 +89,7 @@ Where the displayed text broke down, a few phrases have been reconstructed for p
 <details lang="fr" markdown="1">
 <summary>Transcription française · passages reconstitués</summary>
 
-**Journaliste :** D’après les chercheurs, plus nous manifestons d’amabilité et plus nous sécrétons de sérotonine, l’hormone de l’humeur. De plus, l’altruisme aura des effets positifs sur le cerveau en activant des connexions qui sont moins vivaces quand la compassion est absente. Les pensées hostiles ou agressives augmentent le rythme cardiaque et la pression artérielle alors que la gentillesse abaisse le niveau de stress et apaise la tension. On a vu des gens mourir de méchanceté. L’agressivité répétée augmente les risques cardiaques et conduit à une solitude qui aggrave tous les problèmes.
+**Journaliste :** D’après les chercheurs, plus nous manifestons d’amabilité et plus nous sécrétons de sérotonine, l’hormone de la bonne humeur. De plus, l’altruisme aurait des effets positifs sur le cerveau en activant des connexions qui sont moins vivaces quand la compassion est absente. Les pensées hostiles ou agressives augmentent le rythme cardiaque et la pression artérielle, alors que la gentillesse abaisse le niveau de stress et apaise la tension. On a vu des gens mourir de méchanceté. L’agressivité pratiquée au quotidien augmente les risques cardiaques et conduit à une solitude qui aggrave tous les problèmes.
 
 **Question 39.** D’après les chercheurs dont parle le journaliste, qu’est-ce qui est bénéfique pour la santé ?
 
@@ -98,7 +98,7 @@ Where the displayed text broke down, a few phrases have been reconstructed for p
 <details lang="en" markdown="1">
 <summary>English translation · includes reconstructed wording</summary>
 
-**Journalist:** According to the researchers, the more kindness we show, the more serotonin, the mood hormone, we release. What’s more, altruism will have positive effects on the brain by activating connections that are less active when compassion is absent. Hostile or aggressive thoughts raise heart rate and blood pressure, whereas kindness lowers stress levels and eases tension. We’ve seen people die of spite. Repeated aggression increases heart risks and leads to loneliness, which makes every problem worse.
+**Journalist:** According to the researchers, the more kindness we show, the more serotonin, the “feel-good” hormone, we release. Altruism is also thought to benefit the brain by activating connections that are less active when compassion is absent. Hostile or aggressive thoughts raise heart rate and blood pressure, whereas kindness lowers stress levels and eases tension. We’ve seen people die of spite. Acting aggressively day after day increases the risk of heart problems and leads to loneliness, which makes every problem worse.
 
 **Question 39.** According to the researchers the journalist mentions, what is good for your health?
 

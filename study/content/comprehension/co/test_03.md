@@ -477,7 +477,7 @@ Test 14 Q35 clarifies *un lien de confiance*. Choice A uses the same practice wo
 
 **Jean-Philippe :** Ce que propose François Legault, c’est d’investir 100 % des redevances tirées des ressources naturelles pour rembourser la dette. On pourrait aller chercher environ 200 millions de dollars par année, mais pour Simon Tremblay-Pépin de l’Institut de recherche et d’information socio-économique, ce n’est pas du tout une bonne idée.
 
-**Simon Tremblay-Pépin :** Au lieu d’investir dans des services publics qui, évidemment, sont dynamiques, qui aident à favoriser la croissance d’économie et donc à réduire son rapport avec la dette, on décide de le retirer du secteur de l’économie. Donc, ça me semble tout à fait une très, très mauvaise idée de se tenter là-dedans.
+**Simon Tremblay-Pépin :** Au lieu d’investir dans des services publics qui, évidemment, sont dynamiques, qui aident à favoriser la croissance de l’économie et donc à réduire son rapport avec la dette, on décide de le retirer du secteur de l’économie. Donc, ça me semble tout à fait une très, très mauvaise idée de se tenter là-dedans.
 
 **Question 33.** Sur quoi s’opposent François Legault et Simon Tremblay-Pépin ?
 
@@ -2490,7 +2490,7 @@ B. Désolé, je ne peux pas t’aider.
 
 C. Désolé, je préfère le menu à 18 euros.
 
-D. Désolé, je te réponds dans la soirée. Merci.
+D. Désolé, je te réponds dans la soirée.
 
 </details>
 
@@ -2507,7 +2507,7 @@ B. Sorry, I can’t help you.
 
 C. Sorry, I’d prefer the 18-euro set menu.
 
-D. Sorry, I’ll get back to you this evening. Thanks.
+D. Sorry, I’ll get back to you this evening.
 
 </details>
 
@@ -2519,7 +2519,7 @@ D. Sorry, I’ll get back to you this evening. Thanks.
 | A | Désolé, je mange avec mes collègues. | Sorry, I’m having lunch with my colleagues. |
 | B | Désolé, je ne peux pas t’aider. | Sorry, I can’t help you. |
 | C | Désolé, je préfère le menu à 18 euros. | Sorry, I’d prefer the 18-euro set menu. |
-| D | Désolé, je te réponds dans la soirée. Merci. | Sorry, I’ll get back to you this evening. Thanks. |
+| D | Désolé, je te réponds dans la soirée. | Sorry, I’ll get back to you this evening. |
 
 **Answer: A**
 

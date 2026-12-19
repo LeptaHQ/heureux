@@ -766,10 +766,10 @@ leaving the page or encountering an error stops further requests. A request
 already sent can still be billed.
 Check uncertain charges before restarting; the next click checks the cache
 again. Recordings are saved on Heureux, not as an offline download.
-When the recordings are ready, the button changes to **Écouter le test**.
-Press it to start playback in question order at 1.25× by default. With
-generation disabled, only saved questions play. The control is unavailable
-during a simulation of that test.
+Once every recording is up to date, a headphones icon with a check mark
+replaces the button. **Audios prêts** is a status, not a playback control.
+Open a question to listen. When preparation is unavailable or a simulation
+of that test is in progress, the header shows neither the button nor the icon.
 
 The arrows and picker at the top and bottom of each test page switch between
 published tests in the same comprehension mode without starting an attempt.

@@ -7,21 +7,22 @@
     <div>
       <div class="co-actions">
         <h1>{{ test.title }}</h1>
-        {% if questions and french_audio_enabled %}
-          {% with label=listening_needs_preparation|yesno:"Télécharger les audios du test,Écouter le test" %}
-          <button class="icon-button" type="button" data-eo3-series-toggle data-annotation-exclude
-            data-co-series="{{ listening_needs_preparation|yesno:'download,play' }}"
-            data-eo3-series-url="{% url 'study:co_audio_playlist' test.slug %}" aria-pressed="false"
-            aria-label="{{ label }}" title="{{ label }}">
-            <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8">
-              <g data-eo3-series-start-icon>
-                <path data-co-series-download{% if not listening_needs_preparation %} class="hidden"{% endif %} d="M12 3v12M7.5 10.5 12 15l4.5-4.5M4 20h16"></path>
-                <path data-co-series-play{% if listening_needs_preparation %} class="hidden"{% endif %} d="M7 5l11 7-11 7z" fill="currentColor"></path>
-              </g>
-              <path data-eo3-series-stop-icon d="M6 6h12v12H6z" fill="currentColor"></path>
-            </svg>
-          </button>
-          {% endwith %}
+        {% if questions and listening_audio_state %}
+          {% if listening_audio_state == "download" %}
+            <button class="icon-button" type="button" data-eo3-series-toggle data-co-series="download" data-annotation-exclude
+              data-eo3-series-url="{% url 'study:co_audio_playlist' test.slug %}" aria-pressed="false"
+              aria-label="Télécharger les audios du test" title="Télécharger les audios du test">
+              <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path data-eo3-series-start-icon data-co-series-download d="M12 3v12M7.5 10.5 12 15l4.5-4.5M4 20h16"></path>
+                <path data-eo3-series-stop-icon d="M6 6h12v12H6z" fill="currentColor"></path>
+              </svg>
+            </button>
+          {% endif %}
+          <span class="co-audio-ready" role="img" aria-label="Audios prêts" title="Audios prêts"
+            data-co-audio-ready data-annotation-exclude{% if listening_audio_state != "ready" %} hidden{% endif %}>
+            {% include "study/shared/partials/ui_icon.html" with name="headphones" only %}
+            {% include "study/shared/partials/ui_icon.html" with name="check" only %}
+          </span>
         {% endif %}
       </div>
       {% if not questions and not test.active_simulation %}
@@ -58,8 +59,8 @@
     {% include "study/comprehension/co/partials/history.html" %}
   {% endif %}
   {% if questions %}
-    {% if french_audio_enabled %}
-      {% include "study/audio/partials/saved_series.html" with default_rate="1.25" only %}
+    {% if listening_audio_state == "download" %}
+      {% include "study/audio/partials/saved_series.html" with prepare_only=True only %}
     {% endif %}
     <section aria-labelledby="co-index">
       <div class="co-heading">

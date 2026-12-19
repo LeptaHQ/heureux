@@ -33,6 +33,17 @@
   border-bottom: 1px solid var(--co-line);
 }
 .co-cover h1 { font-size: 1.65rem; }
+.co-audio-ready { position: relative; color: var(--success); font-size: 1.4rem; line-height: 1; }
+.co-audio-ready [data-icon="check"] {
+  position: absolute;
+  right: -.25em;
+  bottom: -.1em;
+  padding: .1em;
+  border-radius: 50%;
+  font-size: .65em;
+  color: var(--surface);
+  background: var(--success);
+}
 .co-cover p {
   margin: .25rem 0 0;
   color: var(--text-soft);

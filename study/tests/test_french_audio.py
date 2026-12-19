@@ -489,19 +489,26 @@ class ListeningAudioTests(TestCase):
     def test_listening_download_is_offered_only_for_missing_or_changed_recordings(self, provider):
         detail = reverse("study:comprehension_oral_test", args=["co-test-5"])
         playlist = reverse("study:co_audio_playlist", args=["co-test-5"])
+
+        def assert_ready():
+            response = self.client.get(detail)
+            self.assertContains(response, 'aria-label="Audios prêts"')
+            self.assertNotContains(response, "data-eo3-series-toggle")
+            self.assertNotContains(response, "data-eo3-series-panel")
+
         questions = listening.published_questions().filter(test__slug="co-test-5")
         questions.filter(number__gt=2).update(is_active=False)
         first, second = self.client.get(playlist).json()["missing"]
         self.assertEqual(self.prepare(first["prepare_url"]).status_code, 200)
         self.assertContains(self.client.get(detail), 'aria-label="Télécharger les audios du test"')
         with self.settings(FRENCH_AUDIO_GENERATION_ENABLED=False):
-            self.assertContains(self.client.get(detail), 'aria-label="Écouter le test"')
+            disabled = self.client.get(detail)
+            self.assertNotContains(disabled, "data-co-series")
+            self.assertNotContains(disabled, "data-co-audio-ready")
 
         self.assertEqual(self.prepare(second["prepare_url"]).status_code, 200)
         questions.filter(number=1).update(correct_explanation="Updated explanation.")
-        ready = self.client.get(detail)
-        self.assertNotContains(ready, "Télécharger les audios du test")
-        self.assertContains(ready, 'aria-label="Écouter le test"')
+        assert_ready()
 
         choice = questions.get(number=1).choices.get(letter="A")
         original_text = choice.text_fr
@@ -510,10 +517,10 @@ class ListeningAudioTests(TestCase):
         self.assertContains(self.client.get(detail), 'data-co-series="download"')
         choice.text_fr = original_text
         choice.save(update_fields=["text_fr"])
-        self.assertContains(self.client.get(detail), 'data-co-series="play"')
+        assert_ready()
         with patch.dict(LISTENING_VOICES, {"M": "different-voice"}):
             self.assertContains(self.client.get(detail), 'data-co-series="download"')
-        self.assertContains(self.client.get(detail), 'data-co-series="play"')
+        assert_ready()
 
         original = self.study(5, 2).context
         previous = original["listening_audio"]["url"]
@@ -532,11 +539,11 @@ class ListeningAudioTests(TestCase):
         self.assertEqual(provider.call_count, 2)
         self.assertEqual(self.prepare(update).status_code, 200)
         self.assertNotEqual(self.study(5, 2).context["listening_audio"]["url"], previous)
-        self.assertNotContains(self.client.get(detail), "Télécharger les audios du test")
+        assert_ready()
         questions.filter(number=2).update(prompt_fr=original["question"].prompt_fr)
         self.assertEqual(self.study(5, 2).context["listening_audio"]["url"], previous)
         self.assertEqual(provider.call_count, 3)
-        self.assertContains(self.client.get(detail), 'data-co-series="play"')
+        assert_ready()
         EO3Narration.objects.filter(pk=original["listening_audio"]["fingerprint"]).delete()
         self.assertContains(self.client.get(detail), 'data-co-series="download"')
 

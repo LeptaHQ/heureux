@@ -190,9 +190,13 @@ def can_prepare(user):
     return settings.FRENCH_AUDIO_ENABLED and on_demand_enabled() and generation_authorization_available(user)
 
 
-def _missing_recordings(expected):
+def _recording_state(expected, questions):
+    if not expected:
+        return None
     saved = recordings([group for group, _ in expected]).filter(pk__in=[pk for _, pk in expected]).order_by()
-    return not expected.issubset(saved.values_list("group", "pk"))
+    if not expected.issubset(saved.values_list("group", "pk")):
+        return "download"
+    return "ready" if len(expected) == sum(q.is_active for q in questions) else None
 
 
 def _script_revision(questions):
@@ -218,7 +222,7 @@ def preparation_index(rows, test_id):
         if cached is not None:
             questions = list(rows.only("test_id", "number", "is_active"))
             if cached[0] == _script_revision(questions):
-                return questions, _missing_recordings(cached[1])
+                return questions, _recording_state(cached[1], questions)
         rows = rows.annotate(script_replies=replies)
 
     questions = list(script_rows(rows))
@@ -228,7 +232,7 @@ def preparation_index(rows, test_id):
     expected = {(spec.group, spec.fingerprint) for q in active if (spec := question_spec(q))}
     if postgres:
         cache.set(key, (_script_revision(questions), expected), timeout=3600)
-    return questions, _missing_recordings(expected)
+    return questions, _recording_state(expected, questions)
 
 
 def players(questions, snapshots=None, *, user=None, for_download=False, with_timing=True):

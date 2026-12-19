@@ -939,19 +939,26 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         return self.page.locator("[data-co-series]")
 
     def assert_listening_download_ready(self, toggle):
-        expect(toggle).to_have_accessible_name("Écouter le test")
-        expect(toggle).to_have_attribute("aria-pressed", "false")
+        ready = self.page.locator(".co-cover").get_by_role("img", name="Audios prêts")
+        expect(ready).to_be_visible()
+        expect(ready).to_have_attribute("title", "Audios prêts")
+        expect(ready).to_have_js_property("tabIndex", -1)
+        expect(ready.locator('[data-icon="headphones"]')).to_be_visible()
+        expect(ready.locator('[data-icon="check"]')).to_be_visible()
+        expect(toggle).to_have_count(0)
         expect(self.page.locator("[data-eo3-series-panel]")).to_be_hidden()
-        self.assertIsNone(self.page.locator("[data-eo3-series-audio]").get_attribute("src"))
+        expect(self.page.locator("[data-eo3-series-audio]")).to_have_count(0)
+        return ready
 
     @override_settings(FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=10000)
     @patch("study.audio.french.synthesize")
-    def test_listening_series_only_prepares_missing_questions_and_replays_in_order(self, provider):
+    def test_listening_series_only_prepares_missing_questions_then_shows_a_ready_icon(self, provider):
         self.page.set_viewport_size({"width": 320, "height": 640})
         toggle = self.listening_series()
         provider.return_value = self.silent_audio, []
         expect(toggle).to_have_accessible_name("Télécharger les audios du test")
         expect(toggle.locator("[data-co-series-download]")).to_be_visible()
+        expect(self.page.locator("[data-co-audio-ready]")).to_be_hidden()
         url = toggle.get_attribute("data-eo3-series-url")
         first, second, third = self.client.get(url).json()["missing"]
         provider.assert_not_called()
@@ -971,32 +978,18 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         expect(dialog).to_contain_text(f'{first["characters"] + third["characters"]} caractères')
         expect(dialog).to_contain_text("crédits ElevenLabs")
         self.enter_audio_pin()
-        self.assert_listening_download_ready(toggle)
-        expect(toggle.locator("[data-co-series-download]")).to_be_hidden()
-        expect(toggle.locator("[data-co-series-play]")).to_be_visible()
-        toggle.click()
-        audio = self.page.locator("[data-eo3-series-audio]")
-        title = self.page.locator("[data-eo3-series-title]")
-        expect(title).to_have_text("Question 1")
-        self.page.wait_for_function("() => document.querySelector('[data-eo3-series-audio]').currentTime > 0")
-        self.assertEqual(audio.evaluate("a => a.playbackRate"), 1.25)
-        expect(self.page.locator("[data-eo3-series-panel] [data-eo3-speed-toggle]")).to_have_text("1,25×")
+        ready = self.assert_listening_download_ready(toggle)
+        expect(self.page.locator("[data-eo3-series-status]")).to_have_text("Les audios sont prêts.")
         self.assertTrue(self.page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
-        audio.evaluate("a => a.currentTime = a.duration - 0.1")
-        expect(title).to_have_text("Question 2")
-        self.page.locator("[data-eo3-series-next]").click()
-        expect(title).to_have_text("Question 3")
-        toggle.click()
-        expect(toggle).to_have_accessible_name("Écouter le test")
-        expect(toggle).to_have_attribute("title", "Écouter le test")
+        playlist_requests = self.requests.count(self.live_server_url + url)
+        ready.click()
         self.page.set_viewport_size({"width": 1280, "height": 844})
         self.page.reload()
-        expect(toggle).to_have_accessible_name("Écouter le test")
-        expect(toggle.locator("[data-co-series-download]")).to_be_hidden()
-        expect(toggle.locator("[data-co-series-play]")).to_be_visible()
-        toggle.click()
-        expect(title).to_have_text("Question 1")
+        self.assert_listening_download_ready(toggle)
+        expect(self.page.locator("[data-eo3-series-panel]")).to_have_count(0)
         expect(dialog).to_be_hidden()
+        self.assertEqual(self.requests.count(self.live_server_url + url), playlist_requests)
+        self.assertFalse(any(re.search(r"/comprehension/orale/audio/\d+/[a-f0-9]{64}/$", u) for u in self.requests))
         self.assertEqual([urlsplit(u).path for u in self.requests if "/preparer/" in u], [
             first["prepare_url"], third["prepare_url"],
         ])
@@ -1013,6 +1006,20 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.assert_listening_download_ready(toggle)
         expect(self.page.locator("[data-audio-pin-dialog]")).to_be_hidden()
         self.assertEqual(provider.call_count, 3)
+
+    @override_settings(FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=10000)
+    @patch("study.audio.french.synthesize")
+    def test_listening_download_does_not_mark_an_incomplete_test_ready(self, provider):
+        toggle = self.listening_series()
+        provider.return_value = self.silent_audio, []
+        ComprehensionQuestion.objects.filter(test__slug="co-test-1", number=3).update(listening={})
+        toggle.click()
+        self.enter_audio_pin()
+        expect(self.page.locator("[data-eo3-series-status]")).to_contain_text("indisponibles")
+        expect(self.page.locator("[data-co-audio-ready]")).to_be_hidden()
+        self.page.reload()
+        expect(self.page.locator("[data-co-series], [data-co-audio-ready]")).to_have_count(0)
+        self.assertEqual(provider.call_count, 2)
 
     @override_settings(FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=10000)
     @patch("study.audio.french.synthesize")
@@ -1124,7 +1131,8 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
             toggle.click()
             with self.page.expect_request("**/preparer/"):
                 self.enter_audio_pin()
-            expect(self.page.locator("[data-eo3-series-pause]")).to_be_hidden()
+            expect(self.page.get_by_role("progressbar", name="Progression de la préparation")).to_be_visible()
+            expect(self.page.locator("[data-eo3-series-pause]")).to_have_count(0)
             if event == "stop":
                 self.page.get_by_role("button", name="Arrêter la préparation").click()
             else:

@@ -941,14 +941,14 @@ def _listening_index(test, user):
         )),
     ).order_by("number")
     if prepare:
-        questions, needs_preparation = listening.preparation_index(rows, test.pk)
+        questions, audio_state = listening.preparation_index(rows, test.pk)
     else:
-        questions, needs_preparation = list(rows.only("test_id", "number")), False
+        questions, audio_state = list(rows.only("test_id", "number")), None
     if pinned is not None:
         questions = [q for q in questions if q.pk in pinned]
     for question in questions:
         question.explicitly_completed = test.explicitly_completed != question.completion_overridden
-    return questions, needs_preparation
+    return questions, audio_state
 
 
 @require_GET
@@ -974,11 +974,11 @@ def comprehension_test_detail(
     if test is None:
         raise Http404
     questions = []
-    needs_preparation = False
+    audio_state = None
     if test.is_active and test.is_published and not test.active_simulation:
         answers = {}
         if mode == ComprehensionMode.ORALE:
-            question_list, needs_preparation = _listening_index(test, request.user)
+            question_list, audio_state = _listening_index(test, request.user)
         else:
             question_list = test.questions.filter(is_active=True).annotate(
                 is_to_study=_question_is_marked(request.user),
@@ -1027,7 +1027,7 @@ def comprehension_test_detail(
             "question_columns": (questions[:midpoint], questions[midpoint:]),
             **_test_navigation(test, navigation, test.detail_route),
             "empty_highlight_source": "" if getattr(test, "has_highlights", True) else request.get_full_path(),
-            "listening_needs_preparation": needs_preparation,
+            "listening_audio_state": audio_state,
             **history,
         },
     )

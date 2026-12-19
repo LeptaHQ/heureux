@@ -38,6 +38,7 @@ from study.models import (
     ComprehensionAttemptStatus,
     ComprehensionMode,
     ComprehensionQuestionStudy,
+    ComprehensionTest,
     LearningLessonProgress,
     CourseAttempt,
     CourseProduction,
@@ -66,6 +67,7 @@ from .browser_server import BrowserLiveServerThread
 from .course_fixtures import course_catalog, sectioned_course_lesson
 from .eo2_live_browser_tests import LiveConversationBrowserMixin
 from .formulation_browser_tests import FormulationBrowserTests
+from .test_eo3_audio import AUDIO_SETTINGS
 
 
 @override_settings(
@@ -16736,9 +16738,14 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.locator(".lv-saved").get_by_text("0/39").click()
         expect(self.page.locator(".ce-results-hero")).to_contain_text("39 sans réponse")
 
-    @override_settings(FRENCH_AUDIO_ENABLED=True)
+    @override_settings(
+        **AUDIO_SETTINGS, FRENCH_AUDIO_ENABLED=True, FRENCH_AUDIO_GENERATION_ENABLED=True,
+        FRENCH_AUDIO_CHARACTER_BUDGET=10000,
+    )
     def test_listening_test_header_starts_a_new_practice_beside_simulation(self):
-        test = factories.make_comprehension_test(mode=ComprehensionMode.ORALE, question_count=39)
+        fixture = next(t for t in content.load_comprehension_tests() if t.slug == "co-test-1")
+        Command()._import_comprehension_tests([fixture])
+        test = ComprehensionTest.objects.get(slug=fixture.slug)
         factories.make_comprehension_attempt(user=self.user, test=test, answered_questions=2)
         self.page.set_viewport_size({"width": 1280, "height": 844})
         self.page.goto(self.live_server_url + reverse("study:comprehension_oral_test", args=[test.slug]))

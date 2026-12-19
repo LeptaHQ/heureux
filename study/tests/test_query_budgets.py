@@ -800,7 +800,8 @@ class ListeningPageBudgetTests(QueryBudgetTestCase):
 
         with self.settings(FRENCH_AUDIO_GENERATION_ENABLED=False):
             response, queries = self._queries(url)
-            self.assertContains(response, 'data-co-series="play"')
+            self.assertNotContains(response, "data-co-series")
+            self.assertNotContains(response, "data-co-audio-ready")
             self.assertFalse(any("narration" in query["sql"] for query in queries))
 
     def test_listening_highlights_only_read_the_current_learners_visible_source(self):

@@ -1,4 +1,4 @@
-/* One native audio element. Only CO offers a separately confirmed preparation. */
+/* CO prepares recordings without playing them. EO3 and EE2 play saved series. */
 (function () {
   "use strict";
   var toggle = document.querySelector("[data-eo3-series-toggle]");
@@ -27,7 +27,7 @@
   var playTicket = 0;
   var request = null;
   var source = "eo3-cached-series";
-  var rate = Number(speed.value);
+  var rate = speed && Number(speed.value);
   var repeatTwice = false;
   var playNumber = 1;
   var lastTime = 0;
@@ -36,8 +36,9 @@
   var unlock = "data:audio/wav;base64,UklGRsQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YaAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA";
 
   function message(text) {
+    // Expose the live region before the download finishes so its result is announced.
+    status.hidden = !text && !(listening && active);
     status.textContent = text || "";
-    status.hidden = !text;
   }
   function clock(value) {
     if (!isFinite(value)) return "–:––";
@@ -84,7 +85,10 @@
     toggle.setAttribute("aria-label", active ? stopLabel : startLabel);
     toggle.title = active ? stopLabel : startTitle;
     panel.hidden = !active;
-    if (listening) panel.querySelector(".eo3-cached-reader__controls").classList.toggle("hidden", index < 0);
+    if (listening) {
+      label.textContent = "Préparation…";
+      return;
+    }
     pause.disabled = index < 0;
     next.disabled = index < 0 || index + 1 >= tracks.length;
     var playing = phase === "playing";
@@ -92,14 +96,13 @@
     pause.title = pause.getAttribute("aria-label");
     panel.classList.toggle("is-paused", !playing);
     repeat.setAttribute("aria-pressed", String(repeatTwice));
-    label.textContent = phase === "preparing" ? "Préparation…" : playing ? "En lecture" : phase === "paused"
+    label.textContent = playing ? "En lecture" : phase === "paused"
       ? "En pause" : phase === "blocked" ? "En attente" : "Chargement…";
     if (repeatTwice && index >= 0) label.textContent += " · écoute " + playNumber + "/2";
     skips.textContent = skipped ? skippedMessage() : "";
     renderTime();
   }
   function skippedMessage() {
-    if (listening) return skipped + (skipped === 1 ? " question sans audio ignorée." : " questions sans audio ignorées.");
     return skipped + (skipped === 1 ? " sujet sans audio ignoré." : " sujets sans audio ignorés.");
   }
   function stop(text) {
@@ -112,11 +115,13 @@
     index = -1;
     tracks = [];
     lastTime = 0;
-    audio.loop = false;
-    audio.pause();
-    audio.removeAttribute("src");
-    audio.load();
-    setPlaybackSession(false);
+    if (audio) {
+      audio.loop = false;
+      audio.pause();
+      audio.removeAttribute("src");
+      audio.load();
+      setPlaybackSession(false);
+    }
     render();
     message(text);
   }
@@ -125,7 +130,7 @@
     if (failed) skipped += 1;
     if (index + 1 >= tracks.length) {
       skipped += totalSubjects - tracks[index].position;
-      var ending = listening ? "Fin de l’écoute du test." : "Fin des enregistrements disponibles dans ce thème.";
+      var ending = "Fin des enregistrements disponibles dans ce thème.";
       if (skipped) ending += " " + skippedMessage();
       stop(ending);
       return;
@@ -159,7 +164,7 @@
     lastTime = 0;
     var track = tracks[index];
     phase = "track-loading";
-    title.textContent = listening ? track.title : "Sujet " + track.position + " · " + track.title;
+    title.textContent = "Sujet " + track.position + " · " + track.title;
     title.href = track.source_url;
     title.title = track.title;
     var version = panel.querySelector("[data-eo3-series-version]");
@@ -212,19 +217,11 @@
     }
     var data = await response.json();
     if (!response.ok) throw new Error(data.message || "Lecture continue indisponible.");
-    var validated = validate(data);
-    if (listening && !signal.aborted) {
-      var missing = data.missing.length > 0;
-      toggle.dataset.coSeries = missing ? "download" : "play";
-      startLabel = startTitle = missing ? "Télécharger les audios du test" : "Écouter le test";
-      toggle.querySelector("[data-co-series-download]").classList.toggle("hidden", !missing);
-      toggle.querySelector("[data-co-series-play]").classList.toggle("hidden", missing);
-    }
-    return {data: data, tracks: validated};
+    return {data: data, tracks: validate(data)};
   }
   async function start() {
     active = true;
-    phase = toggle.dataset.coSeries === "download" ? "preparing" : "playlist-loading";
+    phase = listening ? "preparing" : "playlist-loading";
     skipped = 0;
     index = -1;
     tracks = [];
@@ -240,12 +237,12 @@
     theme.textContent = listening ? "" : "Audios enregistrés uniquement";
     render();
     message("");
-    if (phase !== "preparing") {
+    if (!listening) {
       document.dispatchEvent(new CustomEvent("heureux:speech-start", {detail: {source: source}}));
       setPlaybackSession(true);
       audio.src = unlock;
       audio.play().catch(function () {
-        if (!listening && active && token === epoch && index < 0) {
+        if (active && token === epoch && index < 0) {
           message("Si nécessaire, appuyez sur Lecture après le chargement.");
         }
       });
@@ -260,7 +257,6 @@
       if (signal.aborted) return;
       if (listening && list.data.missing.length) {
         await window.HeureuxPrepareListening(list.data.theme, list.data.missing, signal, function (number, step, count) {
-          phase = "preparing";
           title.textContent = "Question " + number;
           panel.querySelector("[data-eo3-series-counter]").textContent = step + " / " + count;
           setProgress((step - 1) / count * 100);
@@ -274,19 +270,26 @@
         if (list.data.missing.length) throw new Error("Le test a changé. Vérifiez les audios avant de relancer.");
       }
       request = null;
+      if (listening) {
+        var outdated = list.tracks.some(function (track) { return track.previous_version; });
+        if (list.tracks.length !== list.data.total_subjects || outdated) {
+          stop("Certains audios du test sont indisponibles. Rechargez la page.");
+          return;
+        }
+        status.classList.add("sr-only");
+        stop("Les audios sont prêts.");
+        toggle.remove();
+        document.querySelector("[data-co-audio-ready]").hidden = false;
+        return;
+      }
       tracks = list.tracks;
       totalSubjects = list.data.total_subjects;
       if (!tracks.length) {
-        stop(listening ? "Aucun audio disponible pour ce test. La préparation est désactivée."
-          : "Aucun audio enregistré disponible à partir de ce sujet dans ce thème.");
-        return;
-      }
-      if (phase === "preparing") {
-        stop("Les audios sont prêts.");
+        stop("Aucun audio enregistré disponible à partir de ce sujet dans ce thème.");
         return;
       }
       skipped = tracks[0].position - list.data.start_position;
-      theme.textContent = list.data.theme + (listening ? "" : " · audios enregistrés uniquement");
+      theme.textContent = list.data.theme + " · audios enregistrés uniquement";
       loadTrack(0);
     } catch (error) {
       if (!signal.aborted) stop(error.message || "Lecture continue indisponible. Rechargez la page.");
@@ -298,6 +301,17 @@
       : "Lecture continue arrêtée.");
     else start();
   });
+  document.addEventListener("heureux:speech-start", function (event) {
+    if (active && (!event.detail || event.detail.source !== source)) stop();
+  });
+  document.addEventListener("play", function (event) {
+    if (active && event.target !== audio && event.target instanceof HTMLMediaElement) stop();
+  }, true);
+  document.addEventListener("heureux:flashcard-change", function () { if (active) stop(); });
+  window.addEventListener("pagehide", function () { if (active) stop(); });
+  render();
+  if (listening) return;
+
   pause.addEventListener("click", function () {
     if (!active || index < 0) return;
     if (phase === "playing") {
@@ -364,13 +378,4 @@
   });
   document.addEventListener("visibilitychange", syncBackgroundLoop);
   audio.addEventListener("error", function () { if (active && index >= 0 && audio.error) advance(true); });
-  document.addEventListener("heureux:speech-start", function (event) {
-    if (active && (!event.detail || event.detail.source !== source)) stop();
-  });
-  document.addEventListener("play", function (event) {
-    if (active && event.target !== audio && event.target instanceof HTMLMediaElement) stop();
-  }, true);
-  document.addEventListener("heureux:flashcard-change", function () { if (active) stop(); });
-  window.addEventListener("pagehide", function () { if (active) stop(); });
-  render();
 })();

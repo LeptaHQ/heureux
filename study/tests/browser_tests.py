@@ -16492,7 +16492,6 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         attempt.save(update_fields=["content_snapshot"])
         self.page.get_by_role("link", name="Question 26", exact=True).click()
         expect(self.page.locator("h1")).to_have_text("Question 26")
-        self.assertAlmostEqual(self.page.locator(".co-sheet").bounding_box()["width"], test_width, delta=1)
         title = "Q26 — Le français, une langue vivante"
         self.assertNotIn(title, self.page.content())
         self.assertNotIn("Étienne", self.page.locator("main").inner_text())
@@ -16501,7 +16500,11 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(navigator.get_by_role("link", name="Question 26", exact=True)).to_have_attribute("aria-current", "step")
         links = navigator.locator(".co-map a")
         expect(links).to_have_text([str(number) for number in range(1, 40)])
+        question_width = navigator.bounding_box()["width"]
+        self.assertLess(question_width, test_width)
+        heading = self.page.locator(".co-sheet .co-heading")
         player = self.page.locator("[data-eo3-player]")
+        choice_list = self.page.locator(".co-choices")
         for width in (1280, 1024, 414, 390, 320):
             self.page.set_viewport_size({"width": width, "height": 844})
             positions = links.evaluate_all("links => links.map(link => [link.offsetTop, link.offsetLeft])")
@@ -16509,6 +16512,10 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             if width >= 1024:
                 self.assertEqual(sum(top == positions[0][0] for top, _ in positions), 20)
             layout = navigator.bounding_box()
+            for section in (heading, player, choice_list):
+                box = section.bounding_box()
+                self.assertAlmostEqual(box["x"], layout["x"], delta=1)
+                self.assertAlmostEqual(box["width"], layout["width"], delta=1)
             self.assertLessEqual(layout["y"] + layout["height"], player.bounding_box()["y"])
             self.assertLessEqual(layout["height"], 140)
             self.assertLessEqual(player.bounding_box()["height"], 75)
@@ -16552,9 +16559,10 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.assert_no_horizontal_overflow()
 
         self.page.set_viewport_size({"width": 1280, "height": 844})
-        self.assertLess(verdict.bounding_box()["width"], test_width)
-        for section in (player, self.page.locator(".co-choices"), self.page.locator(".co-notebook details").first):
-            self.assertAlmostEqual(section.bounding_box()["width"], test_width, delta=1)
+        for section in (navigator, heading, player, choice_list, verdict):
+            self.assertAlmostEqual(section.bounding_box()["width"], question_width, delta=1)
+        notebook = self.page.locator(".co-notebook details").first
+        self.assertAlmostEqual(notebook.bounding_box()["width"], test_width, delta=1)
 
         navigator.get_by_role("link", name="Question 1", exact=True).click()
         expect(self.page.locator("h1")).to_have_text("Question 1")

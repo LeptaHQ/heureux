@@ -1,5 +1,9 @@
 from django.contrib import admin
+from django.contrib.auth import get_user_model
+from django.contrib.auth.admin import UserAdmin
 
+from .accounts.permissions import is_account_admin
+from .forms import LearnerCreationForm
 from .models import (
     Annotation,
     Argument,
@@ -25,6 +29,22 @@ from .models import (
     ThemeVocabularyProgress,
     WritingSujetCompletion,
 )
+
+
+User = get_user_model()
+admin.site.unregister(User)
+
+
+@admin.register(User)
+class AccountAdmin(UserAdmin):
+    add_form = LearnerCreationForm
+    add_fieldsets = ((None, {"fields": ("username", "pin", "pin_confirm")}),)
+
+    def has_add_permission(self, request):
+        return is_account_admin(request.user) and super().has_add_permission(request)
+
+    def has_change_permission(self, request, obj=None):
+        return is_account_admin(request.user) and super().has_change_permission(request, obj)
 
 
 class ArgumentInline(admin.TabularInline):

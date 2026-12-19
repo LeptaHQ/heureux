@@ -1,4 +1,4 @@
-<dialog class="form-dialog audio-pin-dialog" aria-labelledby="audio-pin-title" data-audio-pin-dialog>
+<dialog class="form-dialog audio-pin-dialog" aria-labelledby="audio-pin-title" data-audio-pin-dialog{% if nav_is_account_admin %} data-audio-admin{% endif %}>
   <form data-audio-pin-form>
     <header class="form-dialog__header">
       <div class="form-dialog__heading">
@@ -58,6 +58,7 @@
       </button>
       <button class="icon-button confirm-dialog__action audio-pin-dialog__submit" type="submit" aria-label="Autoriser et générer l'audio" title="Autoriser et générer l'audio">
         {% include "study/shared/partials/ui_icon.html" with name="check" only %}
+        {% include "study/shared/partials/ui_icon.html" with name="download" icon_hidden=True only %}
       </button>
     </footer>
   </form>

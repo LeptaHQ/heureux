@@ -12,6 +12,7 @@ from django.utils import timezone
 from django.utils.crypto import salted_hmac
 from django.views.decorators.debug import sensitive_variables
 
+from study.accounts.permissions import is_account_admin
 from study.models import (
     AccountRecoveryCode,
     Card,
@@ -439,7 +440,9 @@ def reserve_throttled_action(key_hash: str, now=None, *, limit=LOGIN_FAILURE_LIM
 def authorize_audio_generation(request, pin):
     from study.audio.pins import AudioPinError, require_generation_pin
 
-    if not django_settings.AI_PIN or pin is None or pin == "":
+    if is_account_admin(request.user):
+        return
+    if not django_settings.ADMIN_PIN or pin is None or pin == "":
         require_generation_pin(pin)
     now = timezone.now()
     error = None

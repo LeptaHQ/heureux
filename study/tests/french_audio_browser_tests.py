@@ -1045,7 +1045,7 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         expect(pin_dialog.locator("[data-audio-voice-input]")).to_have_value("")
         self.assertFalse(any(AUDIO_PIN in url for url in self.requests))
         self.assertNotIn(AUDIO_PIN, self.page.evaluate("JSON.stringify({...localStorage, ...sessionStorage})"))
-        with self.settings(AI_PIN=""):
+        with self.settings(ADMIN_PIN=""):
             self.page.reload()
             expect(self.page.locator("[data-eo3-audio]")).to_have_count(1)
             self.page.locator("[data-eo3-toggle]").click()
@@ -1065,7 +1065,7 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         expect(self.page.locator("[data-confirm-dialog]")).to_be_hidden()
         self.assert_no_general_audio_requests()
         self.page.locator("[data-narrator-close]").click()
-        with self.settings(AI_PIN=""):
+        with self.settings(ADMIN_PIN=""):
             read.click()
             self.assertEqual(self.page.evaluate("__spoken.length"), 2)
         provider.assert_not_called()
@@ -1554,6 +1554,44 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
                     self.assertTrue(stops[0]["expanded"], stops)
         provider.assert_not_called()
 
+    @override_settings(
+        ADMIN_PIN="", FRENCH_AUDIO_GENERATION_ENABLED=True,
+        FRENCH_AUDIO_CHARACTER_BUDGET=1_000_000, ON_VERCEL=False,
+    )
+    @patch("study.audio.french.synthesize", return_value=(AUDIO, TIMING))
+    def test_admin_can_prepare_ee2_audio_after_one_confirmation_without_a_pin(self, provider):
+        self.user.username = "corn"
+        self.user.is_staff = self.user.is_superuser = True
+        self.user.save(update_fields=["username", "is_staff", "is_superuser"])
+        self.voice_catalogue["voices"] = [{"id": "WritingVoice", "name": "Camille", "preview_url": None}]
+        self.writing("tache-2")
+        player = self.page.locator("#ee2-response-player")
+        prepare_url = self.live_server_url + player.locator("[data-eo3-prepare]").get_attribute("data-eo3-prepare")
+        requests = []
+        self.page.on("request", lambda request: requests.append(request.post_data_json) if request.url == prepare_url else None)
+
+        play = player.locator("[data-eo3-toggle]")
+        play.click()
+        dialog = self.page.locator("[data-audio-pin-dialog]")
+        expect(dialog).to_contain_text("crédits ElevenLabs")
+        expect(dialog.get_by_label("Code", exact=True)).to_be_hidden()
+        expect(self.page.locator("[data-confirm-dialog]")).to_be_hidden()
+        dialog.get_by_role("button", name="Annuler", exact=True).click()
+        expect(play).to_be_enabled()
+        self.assertEqual(requests, [])
+        provider.assert_not_called()
+
+        play.click()
+        dialog.locator("[data-audio-voice-choice]").click()
+        dialog.get_by_role("button", name="Camille", exact=True).click()
+        dialog.get_by_role("button", name="Télécharger l’audio", exact=True).click()
+        expect(player.locator("[data-timed-download]")).to_be_visible()
+        self.assertEqual(len(requests), 1)
+        self.assertIs(requests[0]["confirm_cost"], True)
+        self.assertNotIn("pin", requests[0])
+        self.assertEqual(provider.call_args.args[0].voice_id, "WritingVoice")
+        provider.assert_called_once()
+
     @override_settings(FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=1_000_000, ON_VERCEL=False)
     @patch("study.audio.french.synthesize", return_value=(AUDIO, TIMING))
     def test_ee2_preparation_keeps_the_closed_alternate_quiet_and_the_main_player_intact(self, provider):
@@ -1734,7 +1772,7 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
 
     @override_settings(
         FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=1000000,
-        AI_PIN="",
+        ADMIN_PIN="",
     )
     @patch("study.audio.french.synthesize")
     def test_cached_series_advances_skips_and_finishes_without_generation(self, provider):
@@ -1778,7 +1816,7 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
 
     @override_settings(
         FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=1000000,
-        AI_PIN="",
+        ADMIN_PIN="",
     )
     @patch("study.audio.french.synthesize")
     def test_cached_series_speed_and_twice_mode_repeat_each_track_exactly_twice(self, provider):
@@ -1989,7 +2027,7 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
 
     @override_settings(
         FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=1000000,
-        AI_PIN="",
+        ADMIN_PIN="",
     )
     @patch("study.audio.french.synthesize")
     def test_cached_series_reuses_previous_text_and_voice_without_preparing(self, provider):
@@ -2012,7 +2050,7 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
 
     @override_settings(
         FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=1000000,
-        AI_PIN="",
+        ADMIN_PIN="",
     )
     @patch("study.audio.french.synthesize")
     def test_cached_series_with_no_audio_does_not_prepare_or_ask_for_pin(self, provider):

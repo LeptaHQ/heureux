@@ -7,6 +7,7 @@ from unittest.mock import Mock, patch
 
 import httpx
 
+from django.contrib.auth import get_user_model
 from django.core import signing
 from django.core.management import call_command
 from django.core.management.base import CommandError
@@ -494,12 +495,23 @@ class ListeningAudioTests(TestCase):
         self.assertEqual(self.prepare(url).status_code, 409)
         provider.assert_not_called()
 
+    @override_settings(ADMIN_PIN="")
+    @patch("study.audio.french.synthesize", return_value=AUDIO)
+    def test_designated_admin_can_prepare_listening_when_no_generation_pin_is_configured(self, provider):
+        self.assertNotContains(self.study(1, 1), "data-co-prepare")
+        self.client.force_login(get_user_model().objects.create_superuser(username="corn"))
+        audio = self.study(1, 1).context["listening_audio"]
+        response = self.client.post(audio["prepare_url"], {"confirm_cost": True}, content_type="application/json")
+        self.assertEqual(response.status_code, 200, response.content)
+        self.assertTrue(self.study(1, 1).context["listening_audio"]["ready"])
+        provider.assert_called_once()
+
     @patch("study.audio.french.synthesize", return_value=AUDIO)
     def test_cached_media_is_authenticated_and_exam_claim_is_not_a_reusable_url(self, provider):
         url = self.study(1, 1).context["listening_audio"]["prepare_url"]
         self.assertEqual(self.prepare(url).status_code, 200)
         self.assertEqual(self.prepare(url, pin="").status_code, 200)
-        with self.settings(ELEVENLABS_API_KEY="", AI_PIN="", FRENCH_AUDIO_CHARACTER_BUDGET=0):
+        with self.settings(ELEVENLABS_API_KEY="", ADMIN_PIN="", FRENCH_AUDIO_CHARACTER_BUDGET=0):
             media = self.study(1, 1).context["listening_audio"]["url"]
             self.assertEqual(self.client.get(media, HTTP_RANGE="bytes=0-2").content, AUDIO[:3])
             self.assertEqual(Client().get(media).status_code, 302)

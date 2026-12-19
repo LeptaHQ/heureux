@@ -8884,7 +8884,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         )
         self.assert_no_horizontal_overflow()
 
-    @override_settings(GEMINI_API_KEY="fixture-not-a-key", AI_PIN="test-audio-pin")
+    @override_settings(GEMINI_API_KEY="fixture-not-a-key", ADMIN_PIN="test-audio-pin")
     def test_eo3_vocabulary_removal_preserves_mobile_subject_progress(self):
         prompt = self.first.response.prompts.get(is_canonical=True)
         phrase = factories.make_phrase(tier=PhraseTier.SUBJECT)

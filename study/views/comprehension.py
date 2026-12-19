@@ -1183,7 +1183,7 @@ def comprehension_question_study(
     context["previous_number"] = previous.number if previous else None
     context["next_number"] = following.number if following else None
     context["quick_review"] = quick_review
-    context["listening_audio"] = listening.players([question]).get(question.pk)
+    context["listening_audio"] = listening.players([question], user=request.user).get(question.pk)
     if request.method == "POST":
         selected = next(
             (choice for choice in choices if str(choice.pk) == request.POST.get("choice")),
@@ -1606,7 +1606,7 @@ def comprehension_question(
     )
     if mode == ComprehensionMode.ORALE and not attempt.is_simulation:
         question = context["question"]
-        context["listening_audio"] = listening.snapshot_players([question]).get(question["id"])
+        context["listening_audio"] = listening.snapshot_players([question], user=request.user).get(question["id"])
     if request.method != "POST":
         return render(request, template, context)
 
@@ -1753,7 +1753,7 @@ def comprehension_results(
         ]
     review_items = []
     recordings = listening.snapshot_players(
-        [question for _, question, _ in reviewed],
+        [question for _, question, _ in reviewed], user=request.user,
     ) if mode == ComprehensionMode.ORALE else {}
     marked_ids = _comprehension_study_marked_ids(
         request.user,

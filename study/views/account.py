@@ -4,13 +4,11 @@ from __future__ import annotations
 
 
 from django.contrib.auth import (
-    get_user_model,
     login as auth_login,
     logout as auth_logout,
     update_session_auth_hash,
 )
 from django.db import transaction
-from django.db.utils import IntegrityError
 from django.db.models import F, Prefetch
 from django.db.models.functions import Coalesce
 from django.http import HttpResponseBadRequest, JsonResponse
@@ -26,10 +24,8 @@ from study.accounts import github_copilot
 from study.accounts.services import (
     authenticate_with_throttle,
     generate_recovery_codes,
-    login_throttle_key,
     provision_user_study_data,
     reset_pin_with_recovery,
-    reserve_throttled_action,
 )
 from study.expression.ee.adoption import AdoptionUnavailable, adopt_ee2_defaults, preview_ee2_adoption
 from ..forms import (
@@ -37,7 +33,6 @@ from ..forms import (
     CurrentPinForm,
     DeleteAccountForm,
     RecoveryForm,
-    RegistrationForm,
     ResetProgressForm,
     UsernamePinForm,
 )
@@ -121,59 +116,6 @@ def login_view(request):
     return render(
         request,
         "study/auth/login.html",
-        {"form": form, "next": _auth_next_value(request)},
-    )
-
-
-@never_cache
-@sensitive_post_parameters("pin", "pin_confirm")
-def register_view(request):
-    if request.user.is_authenticated:
-        return redirect(_auth_redirect(request))
-    form = RegistrationForm(request.POST or None)
-    if request.method == "POST" and form.is_valid():
-        throttle_key = login_throttle_key(
-            request,
-            "",
-            purpose="registration",
-        )
-        if reserve_throttled_action(throttle_key):
-            form.add_error(
-                None,
-                "Création temporairement indisponible. Réessayez plus tard.",
-            )
-        else:
-            try:
-                with transaction.atomic():
-                    user = get_user_model().objects.create_user(
-                        username=form.cleaned_data["username"],
-                        password=form.cleaned_data["pin"],
-                    )
-                    provision_user_study_data(user)
-                    recovery_codes = generate_recovery_codes(user)
-            except IntegrityError:
-                if not get_user_model().objects.filter(
-                    username__iexact=form.cleaned_data["username"]
-                ).exists():
-                    raise
-                form.add_error(
-                    "username",
-                    "Ce nom d'utilisateur est déjà utilisé.",
-                )
-            else:
-                auth_login(
-                    request,
-                    user,
-                    backend="django.contrib.auth.backends.ModelBackend",
-                )
-                request.session["new_recovery_codes"] = recovery_codes
-                request.session["post_recovery_redirect"] = _auth_redirect(
-                    request
-                )
-                return redirect("study:recovery_codes")
-    return render(
-        request,
-        "study/auth/register.html",
         {"form": form, "next": _auth_next_value(request)},
     )
 

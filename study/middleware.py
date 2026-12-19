@@ -5,11 +5,13 @@ from __future__ import annotations
 from time import perf_counter
 
 from django.db import connection
-from django.http import JsonResponse
+from django.http import HttpResponseForbidden, JsonResponse
 from django.contrib.auth.views import redirect_to_login
 from django.conf import settings
 from django.urls import Resolver404, resolve, reverse
 from django.utils.cache import patch_cache_control
+
+from study.accounts.permissions import is_account_admin
 
 HEALTH_CHECK_PATH = "/healthz"
 
@@ -116,14 +118,13 @@ class AuthenticationRequiredMiddleware:
 
     public_paths = {
         "/compte/connexion/",
-        "/compte/inscription/",
         "/compte/recuperation/",
         "/healthz",
         "/manifest.webmanifest",
         "/sw.js",
         "/offline/",
     }
-    public_prefixes = ("/admin/", "/static/")
+    public_prefixes = ("/static/",)
 
     def __init__(self, get_response):
         self.get_response = get_response
@@ -133,7 +134,10 @@ class AuthenticationRequiredMiddleware:
             self.public_prefixes
         )
         if request.user.is_authenticated:
-            response = self.get_response(request)
+            if request.path_info.startswith("/admin/") and not is_account_admin(request.user):
+                response = HttpResponseForbidden("Accès réservé à l’administrateur.")
+            else:
+                response = self.get_response(request)
             patch_cache_control(response, private=True, no_store=True)
             return response
         if is_public:

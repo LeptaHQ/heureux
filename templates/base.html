@@ -161,7 +161,7 @@
               <strong>Heureux</strong>
               <small data-connection-label>Hors ligne</small>
               {% else %}
-              <strong>@{{ request.user.username }}</strong>
+              <strong>@{{ request.user.username }}{% if nav_is_account_admin %} <span class="chip chip--sm">Admin</span>{% endif %}</strong>
               <small data-connection-label>Connecté</small>
               {% endif %}
             </div>
@@ -182,6 +182,12 @@
                 Hors ligne
               </a>
             </div>
+            {% if nav_is_account_admin and not offline_shell %}
+            <a href="{% url 'admin:auth_user_add' %}">
+              Créer un compte
+              {% include "study/shared/partials/ui_icon.html" with name="users" only %}
+            </a>
+            {% endif %}
             {% include "study/shared/partials/display_controls.html" with show_reader_settings=True only %}
             {% if offline_shell %}
             <a href="{% url 'study:dashboard' %}" data-offline-retry>

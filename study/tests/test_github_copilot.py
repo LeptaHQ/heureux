@@ -486,7 +486,7 @@ class GitHubCopilotTests(TestCase):
         self.assertEqual(self.client.get(endpoint, {"provider": "copilot-opus"}).json()["status"], "processing")
         self.assertEqual(self.client.post(endpoint, consent, content_type="application/json").status_code, 409)
 
-    @override_settings(GEMINI_API_KEY="fixture-voice", AI_PIN="fixture-pin")
+    @override_settings(GEMINI_API_KEY="fixture-voice", ADMIN_PIN="fixture-pin")
     def test_copilot_oral_launch_grant_queues_mai_only_for_its_saved_attempt(self):
         link = self._link()
         part = factories.make_part("eo")
@@ -581,7 +581,7 @@ class GitHubCopilotTests(TestCase):
         for endpoint, query, _ in saved_reports:
             self.assertEqual(self.client.get(endpoint, query).status_code, 404)
 
-    @override_settings(GEMINI_API_KEY="fixture-voice", AI_PIN="fixture-pin")
+    @override_settings(GEMINI_API_KEY="fixture-voice", ADMIN_PIN="fixture-pin")
     def test_oral_launch_with_a_stale_link_does_not_authorize_an_automatic_bilan(self):
         previous = self._link()
         old_link_id = previous.pk
@@ -601,7 +601,7 @@ class GitHubCopilotTests(TestCase):
         self.assertEqual(exchange.status_code, 200, exchange.content)
         self.assertNotIn("reviewGrant", exchange.json())
 
-    @override_settings(AI_PIN="fixture-pin")
+    @override_settings(ADMIN_PIN="fixture-pin")
     def test_oral_manual_job_cannot_switch_links_after_queueing(self):
         link = self._link()
         factories.make_task(factories.make_part("eo"), "tache-2")

@@ -7,6 +7,7 @@ from threading import Barrier, Event
 from unittest.mock import ANY, Mock, patch
 
 from django.conf import settings
+from django.contrib.auth import get_user_model
 from django.db import connections
 from django.test import Client, TestCase, TransactionTestCase, override_settings, skipUnlessDBFeature, tag
 from django.urls import reverse
@@ -23,7 +24,7 @@ from . import factories
 PILOT_PIN = "test-audio-pin"
 
 
-@override_settings(GEMINI_API_KEY="test-pilot-key", GROQ_API_KEY="test-groq-key", AI_PIN=PILOT_PIN)
+@override_settings(GEMINI_API_KEY="test-pilot-key", GROQ_API_KEY="test-groq-key", ADMIN_PIN=PILOT_PIN)
 class GeminiLiveTests(TestCase):
     @classmethod
     def setUpTestData(cls):
@@ -90,8 +91,8 @@ class GeminiLiveTests(TestCase):
     def test_unavailable_simulation_has_no_fallback_or_microphone_access(self):
         for gate in (
             {"GEMINI_API_KEY": ""},
-            {"AI_PIN": ""},
-            {"AI_PIN": "x" * 129},
+            {"ADMIN_PIN": ""},
+            {"ADMIN_PIN": "x" * 129},
         ):
             with self.subTest(gate=next(iter(gate))), self.settings(**gate):
                 page = self.client.get(self.live)
@@ -191,6 +192,17 @@ class GeminiLiveTests(TestCase):
         self.assert_private(locked, 429)
         self.assertEqual(locked.json()["error"], "pin_locked")
         self.transport.assert_not_called()
+
+    @override_settings(ADMIN_PIN="")
+    def test_designated_admin_can_mint_without_a_pin_but_needs_consent_and_the_provider(self):
+        self.client.force_login(get_user_model().objects.create_superuser(username="corn"))
+        self.assertIs(self.client.get(self.live).context["gemini_live_available"], True)
+        self.assert_private(self.post('{"consent":false}'), 400)
+        with self.settings(GEMINI_API_KEY=""):
+            self.assert_private(self.post('{"consent":true}'), 403)
+        self.transport.assert_not_called()
+        self.assert_private(self.post('{"consent":true}'), 200)
+        self.transport.assert_called_once()
 
     def test_selected_publication_supplies_the_situation_register_and_grounded_replies(self):
         theme = factories.make_theme("subject-live", task=self.task)
@@ -541,7 +553,7 @@ class GeminiLiveTests(TestCase):
         })), 400)
         self.assert_private(self.evaluate(pin=""), 403)
         self.assert_private(self.client.post(self.eval_url, {"consent": True}, content_type="application/json"), 403)
-        for key in ("AI_PIN", "GROQ_API_KEY"):
+        for key in ("ADMIN_PIN", "GROQ_API_KEY"):
             with self.settings(**{key: ""}):
                 self.assert_private(self.evaluate(), 403)
         transport.assert_not_called()
@@ -830,7 +842,7 @@ class GeminiLiveTests(TestCase):
         self.assertEqual(self.evaluate(simulation=str(simulation.pk)).json()["score"], 12)
         simulation.refresh_from_db()
         self.assertEqual(simulation.report["score"], 12)
-        with self.settings(GROQ_API_KEY="", GEMINI_API_KEY="", AI_PIN=""):
+        with self.settings(GROQ_API_KEY="", GEMINI_API_KEY="", ADMIN_PIN=""):
             self.assertEqual(self.evaluate(simulation=str(simulation.pk), pin="").json(), simulation.report)
             offline = self.client.get(self.live, {"simulation": simulation.pk})
             self.assert_no_live_policy(offline)
@@ -1004,7 +1016,7 @@ class GeminiLiveTests(TestCase):
         self.assertEqual(self.client.get(url).status_code, 404)
         self.assertEqual(self.post(grant, url=token).status_code, 403)
 
-    @override_settings(GEMINI_API_KEY="", GROQ_API_KEY="", AI_PIN="")
+    @override_settings(GEMINI_API_KEY="", GROQ_API_KEY="", ADMIN_PIN="")
     def test_older_opinion_sessions_are_listed_and_can_be_reopened_without_voice(self):
         task = factories.make_task(self.task.part, "tache-3")
         prompt = factories.make_response(theme=factories.make_theme("opinion-history", task=task)).prompts.get()
@@ -1176,6 +1188,24 @@ class GeminiLiveTests(TestCase):
         self.assertEqual(self.client.get(self.eval_url, query).json(), session.report)
         self.assertFalse(OralEvaluationJob.objects.exists())
 
+    @override_settings(ADMIN_PIN="")
+    def test_designated_admin_can_request_and_complete_a_queued_review_without_a_pin(self):
+        transport = self.evaluation_fixture()
+        self.reviewer = get_user_model().objects.create_superuser(username="corn")
+        self.client.force_login(self.reviewer)
+        session = self.review_session(self.rows)
+        body = {"consent": True, "rows": self.rows, "simulation": str(session.pk)}
+        self.assert_private(self.post(url=self.eval_url, body=json.dumps({**body, "consent": False})), 400)
+        self.assert_private(self.post(url=self.eval_url, body=json.dumps(body)), 202)
+        transport.assert_not_called()
+
+        self.complete()
+        self.finish_job(session.pk)
+        session.refresh_from_db()
+        self.assertEqual(session.report["score"], 12)
+        self.assertFalse(OralEvaluationJob.objects.exists())
+        transport.assert_called_once()
+
     def test_queued_review_rechecks_eligibility_and_is_removed_with_its_transcript(self):
         transport = self.evaluation_fixture()
         session = self.review_session(self.rows)
@@ -1246,7 +1276,7 @@ class GeminiLiveTests(TestCase):
         self.assertEqual(self.eval_connection.request.call_count, 2)
 
 
-@override_settings(GROQ_API_KEY="fixture-groq", AI_PIN=PILOT_PIN)
+@override_settings(GROQ_API_KEY="fixture-groq", ADMIN_PIN=PILOT_PIN)
 @skipUnlessDBFeature("has_select_for_update")
 @tag("database-locking")
 class OralJobConcurrencyTests(TransactionTestCase):

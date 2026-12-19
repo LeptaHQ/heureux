@@ -292,16 +292,18 @@
     };
   }
 
-  function requestPin(message, signal, prompt, voiceId) {
+  function requestAuthorization(message, signal, prompt, voiceId, withoutPin) {
     if (signal && signal.aborted) return Promise.reject(cancelled());
     if (!dialog || typeof dialog.showModal !== "function") {
       return Promise.reject(new Error("Le formulaire PIN est indisponible. Rechargez la page."));
     }
-    if (pending) return Promise.reject(new Error("Une saisie de code PIN est déjà en cours."));
+    if (pending) return Promise.reject(new Error("Une confirmation est déjà en cours."));
     pending = true;
     return new Promise(function (resolve, reject) {
       var form = dialog.querySelector("[data-audio-pin-form]");
       var input = dialog.querySelector("[data-audio-pin-input]");
+      var pinLabel = input.closest("label");
+      var pinHelp = dialog.querySelector("#audio-pin-help");
       var voiceField = dialog.querySelector("[data-audio-voice-field]");
       var picker = prompt && prompt.chooseVoice && voiceField && voiceField.dataset.audioVoiceUrl
         ? voicePicker(voiceField, voiceId) : null;
@@ -313,17 +315,26 @@
       var title = dialog.querySelector("h2");
       var description = dialog.querySelector("[data-audio-pin-description]");
       var submitButton = form.querySelector("[type=submit]");
+      var checkIcon = submitButton.querySelector('[data-icon="check"]');
+      var downloadIcon = submitButton.querySelector('[data-icon="download"]');
+      var download = Boolean(withoutPin && prompt && prompt.download);
       var originalTitle = title.textContent, originalDescription = description.textContent;
       var originalAction = submitButton.getAttribute("aria-label");
       function setAction(label) {
         submitButton.title = label;
         submitButton.setAttribute("aria-label", label);
       }
+      function setPinless(pinless) {
+        input.disabled = pinLabel.hidden = pinHelp.hidden = pinless;
+        checkIcon.toggleAttribute("hidden", pinless && download);
+        downloadIcon.toggleAttribute("hidden", !(pinless && download));
+      }
       if (customPrompt) {
         title.textContent = prompt.title;
         description.textContent = prompt.description;
-        setAction(prompt.action);
       }
+      if (download || customPrompt) setAction(download ? "Télécharger l’audio" : prompt.action || originalAction);
+      setPinless(Boolean(withoutPin));
       var settled = false;
       input.value = "";
       input.setAttribute("aria-invalid", message ? "true" : "false");
@@ -345,13 +356,14 @@
         if (signal) signal.removeEventListener("abort", close);
         pending = false;
         if (dialog.open) dialog.close();
+        setPinless(false);
         if (customPrompt) {
           title.textContent = originalTitle;
           description.textContent = originalDescription;
-          setAction(originalAction);
         }
+        if (download || customPrompt) setAction(originalAction);
         if (previousFocus && previousFocus.isConnected) previousFocus.focus({preventScroll: true});
-        // AudioContext.resume must run in the PIN submit gesture, before any fetch.
+        // AudioContext.resume must run in the submit gesture, before any fetch.
         if (value !== null && prompt && prompt.onConfirm) {
           try { resolve(Promise.resolve(prompt.onConfirm()).then(function () { return value; })); }
           catch (error) { reject(error); }
@@ -365,7 +377,7 @@
       function submit(event) {
         event.preventDefault();
         if (!form.reportValidity()) return;
-        var credentials = {pin: input.value};
+        var credentials = withoutPin ? {} : {pin: input.value};
         if (picker) credentials.voice_id = picker.value();
         finish(credentials);
       }
@@ -379,7 +391,7 @@
       }
       if (signal) signal.addEventListener("abort", close, {once: true});
       dialog.showModal();
-      (picker && !message ? picker.choice : input).focus();
+      (picker && !message ? picker.choice : withoutPin ? submitButton : input).focus();
     });
   }
 
@@ -388,9 +400,10 @@
       return Promise.reject(new Error("La demande audio doit rester sur ce site."));
     }
     var original = JSON.parse(options.body);
-    function askThenSend(message, voiceId) {
+    var withoutPin = Boolean(dialog && dialog.hasAttribute("data-audio-admin"));
+    function askThenSend(message, voiceId, withoutPin) {
       if (prompt && prompt.onPrompt && !(options.signal && options.signal.aborted)) prompt.onPrompt();
-      return requestPin(message, options.signal, prompt, voiceId).then(function (value) {
+      return requestAuthorization(message, options.signal, prompt, voiceId, withoutPin).then(function (value) {
         if (value === null || (options.signal && options.signal.aborted)) throw cancelled();
         return send(value);
       });
@@ -408,6 +421,6 @@
         });
       });
     }
-    return prompt && prompt.confirmBeforeSend ? askThenSend("") : send();
+    return withoutPin || (prompt && prompt.confirmBeforeSend) ? askThenSend("", undefined, withoutPin) : send();
   };
 })();

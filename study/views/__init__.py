@@ -9,7 +9,6 @@ from .account import (
     recover_account,
     recovery_codes_view,
     regenerate_recovery_codes,
-    register_view,
     reset_progress,
     settings_view,
 )

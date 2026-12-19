@@ -23,7 +23,7 @@ class LiveConversationBrowserMixin:
         self.page.get_by_role("group", name="Modèles d’évaluation").get_by_role("button", name=name).click()
 
     @override_settings(
-        GEMINI_API_KEY="fixture-gemini", GROQ_API_KEY="fixture-groq", AI_PIN=PILOT_PIN,
+        GEMINI_API_KEY="fixture-gemini", GROQ_API_KEY="fixture-groq", ADMIN_PIN=PILOT_PIN,
         CLOUDFLARE_WORKERS_API_KEY="fixture-workers", CLOUDFLARE_ACCOUNT_ID="0123456789abcdef" * 2,
     )
     def test_oral_bilan_reuses_the_model_picker_and_keeps_a_failed_switch_private(self):
@@ -81,10 +81,10 @@ class LiveConversationBrowserMixin:
         self.page.goto(self.live_server_url + reverse("study:eo2_topic_picker", query={"etat": "retry"}))
         expect(retry).to_have_attribute("aria-pressed", "true")
 
-    def open_live_pilot(self, *, subject_args=(), opinion=False, workers=False):
+    def open_live_pilot(self, *, subject_args=(), opinion=False, workers=False, pin=PILOT_PIN):
         """Real Web Audio and worklet; synthetic input and a local stand-in for Gemini."""
         self.enterContext(override_settings(
-            GROQ_API_KEY="fixture-groq-key", GEMINI_API_KEY="fixture-not-a-key", AI_PIN=PILOT_PIN,
+            GROQ_API_KEY="fixture-groq-key", GEMINI_API_KEY="fixture-not-a-key", ADMIN_PIN=pin,
             CLOUDFLARE_WORKERS_API_KEY="fixture-workers" if workers else "",
             CLOUDFLARE_ACCOUNT_ID="0123456789abcdef" * 2 if workers else "",
         ))
@@ -776,6 +776,26 @@ class LiveConversationBrowserMixin:
         self.finish_prompt()
         self.assertEqual(self.page.evaluate("[probe.calls,probe.readers.length]"), [0, 1])
 
+    def test_native_voice_admin_confirms_without_a_pin_before_minting_a_token(self):
+        self.user.username = "corn"
+        self.user.is_staff = self.user.is_superuser = True
+        self.user.save(update_fields=["username", "is_staff", "is_superuser"])
+        self.open_live_pilot(pin="")
+        self.start.click()
+        expect(self.pin_dialog.get_by_role("heading")).to_have_text("Autoriser la simulation")
+        expect(self.pin_dialog.get_by_label("Code", exact=True)).to_be_hidden()
+        self.pin_dialog.get_by_role("button", name="Annuler").click()
+        expect(self.page.locator("#lv-status")).to_contain_text("annulée")
+        self.assertEqual(self.token_requests, [])
+        self.assertEqual(self.page.evaluate("probe.calls"), 0)
+
+        self.start.click()
+        self.pin_dialog.get_by_role("button", name="Autoriser cette simulation").click()
+        self.finish_prompt()
+        self.assertEqual(len(self.token_requests), 1)
+        self.assertIs(self.token_requests[0]["consent"], True)
+        self.assertNotIn("pin", self.token_requests[0])
+
     def test_native_voice_prep_waits_for_last_audible_chunk_after_turn_complete(self):
         self.open_live_pilot()
         self.page.clock.install()
@@ -967,7 +987,7 @@ class LiveConversationBrowserMixin:
         self.assertEqual(calls[2]["rows"][-1], {"speaker": "user", "text": original})
         self.assertEqual(self.page.evaluate("[probe.calls,probe.track.readyState]"), [1, "ended"])
 
-    @override_settings(GROQ_API_KEY="fixture-groq", AI_PIN=PILOT_PIN)
+    @override_settings(GROQ_API_KEY="fixture-groq", ADMIN_PIN=PILOT_PIN)
     def test_oral_bilan_reopens_a_queued_review_without_resending_the_transcript(self):
         factories.make_task(self.part, "tache-2")
         saved = LiveSimulation.objects.create(
@@ -995,7 +1015,7 @@ class LiveConversationBrowserMixin:
         self.assertEqual(requests, [("GET", {"provider": ["groq"], "simulation": [str(saved.pk)]})] * 3)
         expect(self.page.locator("[data-audio-pin-dialog]")).to_be_hidden()
 
-    @override_settings(GROQ_API_KEY="fixture-groq", AI_PIN=PILOT_PIN)
+    @override_settings(GROQ_API_KEY="fixture-groq", ADMIN_PIN=PILOT_PIN)
     def test_oral_bilan_recovers_after_reconnecting_without_resending_the_transcript(self):
         factories.make_task(self.part, "tache-2")
         saved = LiveSimulation.objects.create(
@@ -1031,7 +1051,7 @@ class LiveConversationBrowserMixin:
         self.assertEqual(requests, ["GET", "GET", "GET"])
         expect(self.page.locator("[data-audio-pin-dialog]")).to_be_hidden()
 
-    @override_settings(GROQ_API_KEY="fixture-groq", AI_PIN=PILOT_PIN)
+    @override_settings(GROQ_API_KEY="fixture-groq", ADMIN_PIN=PILOT_PIN)
     def test_oral_bilan_rides_out_a_server_restart_without_resending_the_transcript(self):
         factories.make_task(self.part, "tache-2")
         saved = LiveSimulation.objects.create(
@@ -1086,7 +1106,7 @@ class LiveConversationBrowserMixin:
         self.assertEqual(requests, ["GET"] * 3)
         expect(self.page.locator("[data-audio-pin-dialog]")).to_be_hidden()
 
-    @override_settings(GROQ_API_KEY="fixture-groq", GEMINI_API_KEY="", CLOUDFLARE_WORKERS_API_KEY="", AI_PIN=PILOT_PIN)
+    @override_settings(GROQ_API_KEY="fixture-groq", GEMINI_API_KEY="", CLOUDFLARE_WORKERS_API_KEY="", ADMIN_PIN=PILOT_PIN)
     def test_oral_bilan_refresh_requires_confirmation_and_preserves_feedback_until_ready(self):
         factories.make_task(self.part, "tache-2")
         rows = [{"speaker": "user", "text": "Combien coûte le prêt ?"}]
@@ -1199,7 +1219,7 @@ class LiveConversationBrowserMixin:
 
         LiveSimulation.objects.filter(pk=simulation.pk).update(report=report)
         reviews = len(calls)
-        with override_settings(GEMINI_API_KEY="", GROQ_API_KEY="", AI_PIN=""):
+        with override_settings(GEMINI_API_KEY="", GROQ_API_KEY="", ADMIN_PIN=""):
             self.page.goto(self.live_server_url + reverse("study:eo_tache_two_live"))
             saved = self.page.locator(".lv-saved li")
             expect(saved).to_have_count(1)

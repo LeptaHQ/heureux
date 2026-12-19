@@ -23,17 +23,45 @@
     var onDemand = listening || refreshing || button.hasAttribute("data-eo3-on-demand");
     var writing = player.hasAttribute("data-timed-response");
     var privateResponse = player.hasAttribute("data-timed-private");
-    (onDemand && !refreshing ? Promise.resolve(true) : window.HeureuxConfirm(refreshing ? {
+    var confirmWithoutPin = Boolean(document.querySelector("[data-audio-pin-dialog][data-audio-admin]"));
+    var confirmation = refreshing ? {
       message: "L’enregistrement conservé reste disponible. Préparer le texte actuel avec la voix par défaut " +
         "ou une autre voix ? Seul un nouvel enregistrement consomme des crédits ElevenLabs.",
       label: "Continuer avec le code PIN", tone: "safe", icon: "download", title: "Créer un nouvel audio"
-    } : {
+    } : onDemand ? null : {
       message: "Préparer uniquement le premier extrait Culture, sujet 1 (" +
         button.dataset.eo3Characters + " caractères), voix configurée " + button.dataset.eo3Voice +
         ", avec ElevenLabs ? Cette action consomme des crédits. " +
         "Un seul essai est autorisé pour toute l’application avant votre écoute. Aucun autre texte ne sera généré.",
       label: "Confirmer et préparer cet extrait", tone: "safe", icon: "download", title: "Préparer l’audio"
-    })).then(function (confirmed) {
+    };
+    var privateNotice = writing && privateResponse
+      ? "La consigne et votre réponse personnelle seront envoyées à ElevenLabs pour créer un enregistrement privé."
+      : "";
+    var prompt = listening ? {
+      confirmBeforeSend: true,
+      title: "Préparer l’audio avec ElevenLabs",
+      description: "Cette question complète (" + player.dataset.eo3Characters +
+        " caractères) consommera des crédits ElevenLabs. Les écoutes suivantes réutiliseront l’enregistrement.",
+      onDevice: playDevice && function () { useDevice = true; },
+      action: "Autoriser et générer l'audio"
+    } : writing ? {
+      confirmBeforeSend: true,
+      chooseVoice: onDemand,
+      title: "Nouvel audio ElevenLabs",
+      description: privateNotice,
+      action: "Autoriser et générer l'audio"
+    } : onDemand ? { confirmBeforeSend: refreshing, chooseVoice: true } : {};
+    if (confirmWithoutPin) {
+      prompt.download = true;
+      if (confirmation) {
+        prompt.title = confirmation.title;
+        prompt.description = [confirmation.message, privateNotice].filter(Boolean).join(" ");
+      } else if (writing) {
+        prompt.description = [privateNotice, "Ce nouvel audio consomme des crédits ElevenLabs."].filter(Boolean).join(" ");
+      }
+    }
+    (confirmation && !confirmWithoutPin ? window.HeureuxConfirm(confirmation) : Promise.resolve(true)).then(function (confirmed) {
       if (!confirmed) return;
       button.disabled = true;
       if (toggle) {
@@ -52,22 +80,7 @@
         body: JSON.stringify({
           confirm_cost: true, player_id: player.id || "", refresh: refreshing, consent: privateResponse
         })
-      }, listening ? {
-        confirmBeforeSend: true,
-        title: "Préparer l’audio avec ElevenLabs",
-        description: "Cette question complète (" + player.dataset.eo3Characters +
-          " caractères) consommera des crédits ElevenLabs. Les écoutes suivantes réutiliseront l’enregistrement.",
-        onDevice: playDevice && function () { useDevice = true; },
-        action: "Autoriser et générer l'audio"
-      } : writing ? {
-        confirmBeforeSend: true,
-        chooseVoice: onDemand,
-        title: "Nouvel audio ElevenLabs",
-        description: privateResponse
-          ? "La consigne et votre réponse personnelle seront envoyées à ElevenLabs pour créer un enregistrement privé."
-          : "",
-        action: "Autoriser et générer l'audio"
-      } : onDemand ? { confirmBeforeSend: refreshing, chooseVoice: true } : undefined).then(function (response) {
+      }, prompt).then(function (response) {
         if (!response.headers.get("Content-Type")?.includes("application/json")) {
           throw new Error("Réponse du serveur non confirmée (HTTP " + response.status + ").");
         }

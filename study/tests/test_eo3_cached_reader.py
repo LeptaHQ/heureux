@@ -23,7 +23,7 @@ from .test_eo3_audio import AUDIO, AUDIO_SETTINGS
 CACHED_SETTINGS = {
     **AUDIO_SETTINGS,
     "ELEVENLABS_API_KEY": "",
-    "AI_PIN": "",
+    "ADMIN_PIN": "",
     "FRENCH_AUDIO_GENERATION_ENABLED": False,
     "FRENCH_AUDIO_CHARACTER_BUDGET": 0,
 }

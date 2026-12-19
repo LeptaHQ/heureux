@@ -5,8 +5,10 @@ from io import StringIO
 from unittest.mock import MagicMock, patch
 
 from django.contrib.auth import get_user_model
+from django.contrib.auth.models import Permission
 from django.core.exceptions import ValidationError
 from django.core.management import call_command
+from django.core.management.base import CommandError
 from django.test import Client, RequestFactory, SimpleTestCase, TestCase, override_settings
 from django.urls import reverse
 from django.utils import timezone
@@ -30,8 +32,8 @@ from study.forms import (
     PIN_PATTERN,
     ChangePinForm,
     CurrentPinForm,
+    LearnerCreationForm,
     RecoveryForm,
-    RegistrationForm,
     UsernamePinForm,
 )
 from study.models import (
@@ -54,7 +56,7 @@ class PinFieldTests(SimpleTestCase):
     def test_all_pin_fields_accept_letters_digits_and_longer_values(self):
         forms = (
             (UsernamePinForm(), ("pin",)),
-            (RegistrationForm(), ("pin", "pin_confirm")),
+            (LearnerCreationForm(), ("pin", "pin_confirm")),
             (ChangePinForm(None), ("current_pin", "new_pin", "new_pin_confirm")),
             (RecoveryForm(), ("new_pin", "new_pin_confirm")),
             (CurrentPinForm(None), ("current_pin",)),
@@ -80,6 +82,200 @@ class PinFieldTests(SimpleTestCase):
         for pin in ("", "12345", "abcde", "a" * 129, "12 ab6", "12ab!6", "AbCdEf\n"):
             with self.subTest(pin=pin), self.assertRaises(ValidationError):
                 field.clean(pin)
+
+
+@override_settings(PASSWORD_HASHERS=["django.contrib.auth.hashers.MD5PasswordHasher"])
+class AdminAccountCreationTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        cls.admin = get_user_model().objects.create_superuser(
+            username="corn",
+            password="AdminPin482731",
+        )
+
+    def test_designated_admin_can_create_a_learner_who_can_sign_in(self):
+        card = factories.make_spine_card(user=None)
+        self.client.force_login(self.admin)
+        url = reverse("admin:auth_user_add")
+        dashboard = self.client.get(reverse("study:dashboard"))
+        self.assertContains(dashboard, '<span class="chip chip--sm">Admin</span>', html=True)
+        self.assertContains(dashboard, f'href="{url}"')
+        response = self.client.post(url, {
+            "username": "  Alice.Smith  ",
+            "pin": "482731",
+            "pin_confirm": "482731",
+            "is_staff": "on",
+            "is_superuser": "on",
+        })
+
+        self.assertEqual(response.status_code, 302)
+        user = get_user_model().objects.get(username="alice.smith")
+        self.assertNotEqual(user.password, "482731")
+        self.assertTrue(user.check_password("482731"))
+        self.assertTrue(user.is_active)
+        self.assertFalse(user.is_staff)
+        self.assertFalse(user.is_superuser)
+        self.assertEqual(int(self.client.session["_auth_user_id"]), self.admin.pk)
+
+        learner = Client()
+        response = learner.post(reverse("study:login"), {
+            "username": "ALICE.SMITH",
+            "pin": "482731",
+        })
+
+        self.assertRedirects(response, reverse("study:dashboard"))
+        self.assertEqual(int(learner.session["_auth_user_id"]), user.pk)
+        card.refresh_from_db()
+        self.assertEqual(card.user, user)
+
+    def test_admin_creation_rejects_invalid_usernames_and_pins(self):
+        factories.make_user("Alice")
+        self.client.force_login(self.admin)
+        for username, pin, confirmation, field in (
+            ("ALICE", "482731", "482731", "username"),
+            ("invalid name", "482731", "482731", "username"),
+            ("new-learner", "12ab!6", "12ab!6", "pin"),
+            ("new-learner", "AbCdEf", "abcdef", "pin_confirm"),
+        ):
+            with self.subTest(username=username, field=field):
+                response = self.client.post(reverse("admin:auth_user_add"), {
+                    "username": username,
+                    "pin": pin,
+                    "pin_confirm": confirmation,
+                })
+                self.assertEqual(response.status_code, 200)
+                self.assertIn(field, response.context["adminform"].form.errors)
+        self.assertEqual(get_user_model().objects.count(), 2)
+
+    def test_only_designated_admin_can_access_account_creation(self):
+        learner = factories.make_user("existing-learner")
+        staff = get_user_model().objects.create_user(username="staff", is_staff=True)
+        staff.user_permissions.add(*Permission.objects.filter(
+            content_type__app_label="auth", codename__in=("add_user", "change_user"),
+        ))
+        other_admin = get_user_model().objects.create_superuser(
+            username="other-admin", password="OtherAdminPin482731",
+        )
+        url = reverse("admin:auth_user_add")
+        data = {"username": "new-learner", "pin": "482731", "pin_confirm": "482731"}
+        self.assertRedirects(
+            self.client.get(url), f"{reverse('study:login')}?next={url}",
+            fetch_redirect_response=False,
+        )
+        self.assertEqual(self.client.post(url, data).status_code, 302)
+
+        for user in (learner, staff, other_admin):
+            with self.subTest(user=user):
+                client = Client()
+                client.force_login(user)
+                self.assertEqual(client.get(url).status_code, 403)
+                self.assertEqual(client.post(url, data).status_code, 403)
+                dashboard = client.get(reverse("study:dashboard"))
+                self.assertNotContains(dashboard, '<span class="chip chip--sm">Admin</span>', html=True)
+                self.assertNotContains(dashboard, f'href="{url}"')
+        self.assertFalse(get_user_model().objects.filter(username="new-learner").exists())
+
+        self.client.force_login(staff)
+        self.assertEqual(self.client.post(
+            reverse("admin:auth_user_change", args=[staff.pk]), {"is_superuser": "on"},
+        ).status_code, 403)
+        self.assertEqual(self.client.post(
+            reverse("admin:auth_user_password_change", args=[self.admin.pk]),
+            {"password1": "DifferentAdminPin123", "password2": "DifferentAdminPin123"},
+        ).status_code, 403)
+
+
+@override_settings(
+    PASSWORD_HASHERS=["django.contrib.auth.hashers.MD5PasswordHasher"],
+    ADMIN_PIN="FixtureGenerationPin123",
+)
+class AccountAdminActivationTests(TestCase):
+    def activate(self, code="FixtureGenerationPin123", pin="FreshAdminPin482731", confirmation=None, **options):
+        command = "study.management.commands.activate_account_admin"
+        with (
+            patch(f"{command}.sys.stdin.isatty", return_value=True),
+            patch(f"{command}.getpass.getpass", side_effect=[code, pin, pin if confirmation is None else confirmation]),
+        ):
+            call_command("activate_account_admin", **options)
+
+    def test_activation_rotates_credentials_for_the_existing_designated_account(self):
+        user = factories.make_user("corn", pin="LearnerPin123")
+        learner = factories.make_user("learner")
+        generate_recovery_codes(user)
+        self.client.force_login(user)
+        url = reverse("admin:index")
+        self.assertEqual(self.client.get(url).status_code, 403)
+
+        output = StringIO()
+        self.activate(stdout=output)
+
+        user.refresh_from_db()
+        self.assertNotIn("FreshAdminPin482731", output.getvalue())
+        self.assertNotIn("FixtureGenerationPin123", output.getvalue())
+        self.assertFalse(user.check_password("LearnerPin123"))
+        self.assertFalse(user.check_password("FixtureGenerationPin123"))
+        self.assertFalse(AccountRecoveryCode.objects.filter(user=user).exists())
+        self.assertTrue(get_user_model().objects.filter(pk=learner.pk).exists())
+        self.assertRedirects(
+            self.client.get(url), f"{reverse('study:login')}?next={url}",
+            fetch_redirect_response=False,
+        )
+        response = self.client.post(reverse("study:login"), {
+            "username": "Corn", "pin": "FreshAdminPin482731", "next": url,
+        })
+        self.assertRedirects(response, url)
+        self.assertEqual(int(self.client.session["_auth_user_id"]), user.pk)
+
+    def test_activation_requires_an_existing_user_and_distinct_confirmed_credentials(self):
+        learner = factories.make_user("learner")
+        with self.assertRaisesMessage(CommandError, "No active account"):
+            self.activate(delete_other_users=True)
+        self.assertTrue(get_user_model().objects.filter(pk=learner.pk).exists())
+
+        user = factories.make_user("corn", pin="ExistingLearnerPin123")
+        with self.settings(ADMIN_PIN=""), self.assertRaisesMessage(CommandError, "Set ADMIN_PIN"):
+            self.activate()
+        for entered, error in (
+            ({"code": "IncorrectCode"}, "Incorrect ADMIN_PIN"),
+            ({"pin": "FixtureGenerationPin123"}, "must differ from ADMIN_PIN"),
+            ({"pin": "ExistingLearnerPin123"}, "must differ from the current account PIN"),
+            ({"confirmation": "DifferentPin123"}, "PINs do not match"),
+        ):
+            with self.subTest(error=error):
+                with self.assertRaisesMessage(CommandError, error):
+                    self.activate(**entered)
+        user.refresh_from_db()
+        self.assertFalse(user.is_staff)
+        self.assertFalse(user.is_superuser)
+        self.assertTrue(user.check_password("ExistingLearnerPin123"))
+
+    def test_initial_cleanup_keeps_corn_and_shared_content_and_deletes_all_other_accounts(self):
+        user_model = get_user_model()
+        admin = factories.make_user("corn")
+        learner = factories.make_user("old-learner")
+        user_model.objects.create_superuser(username="other-admin")
+        user_model.objects.create_user(username="inactive-test", is_active=False)
+        admin_card = factories.make_spine_card(user=admin)
+        learner_card = factories.make_spine_card(user=learner)
+        shared_card = factories.make_spine_card(user=None)
+        output = StringIO()
+
+        self.activate(delete_other_users=True, stdout=output)
+
+        self.assertEqual(list(user_model.objects.values_list("pk", flat=True)), [admin.pk])
+        admin.refresh_from_db()
+        self.assertTrue(admin.is_superuser)
+        self.assertTrue(Card.objects.filter(pk=admin_card.pk, user=admin).exists())
+        self.assertTrue(Card.objects.filter(pk=shared_card.pk, user__isnull=True).exists())
+        self.assertFalse(Card.objects.filter(pk=learner_card.pk).exists())
+        self.assertIn("Deleted 3 other account(s).", output.getvalue())
+
+    @patch("study.management.commands.activate_account_admin.sys.stdin.isatty", return_value=False)
+    @patch("study.management.commands.activate_account_admin.getpass.getpass")
+    def test_activation_cannot_use_an_unmasked_terminal(self, prompt, isatty):
+        with self.assertRaisesMessage(CommandError, "interactive terminal"):
+            call_command("activate_account_admin")
+        prompt.assert_not_called()
 
 
 @override_settings(
@@ -110,10 +306,19 @@ class AuthenticationTests(TestCase):
         login = self.client.get(reverse("study:login"))
         self.assertEqual(login.status_code, 200)
         self.assertNotContains(login, "recovery-codes.js")
-        self.assertEqual(
-            self.client.get(reverse("study:register")).status_code,
-            200,
-        )
+        self.assertNotContains(login, "/compte/inscription/")
+
+    def test_public_registration_routes_no_longer_create_accounts(self):
+        for path in ("/compte/inscription/", "/register/"):
+            with self.subTest(path=path):
+                self.assertEqual(self.client.get(path).status_code, 404)
+                response = self.client.post(path, {
+                    "username": "public-learner",
+                    "pin": "482731",
+                    "pin_confirm": "482731",
+                })
+                self.assertEqual(response.status_code, 404)
+        self.assertFalse(get_user_model().objects.exists())
 
     def test_removed_routes_are_404_for_anonymous_visitors(self):
         for path in (
@@ -169,101 +374,6 @@ class AuthenticationTests(TestCase):
             reverse("study:search"),
             status_code=404,
         )
-
-    def test_registration_normalizes_username_and_hashes_six_digit_pin(self):
-        legacy_card = factories.make_spine_card(
-            state=CardState.REVIEW,
-            reps=4,
-            needs_revisit=True,
-        )
-        legacy_settings = Settings.load()
-        legacy_session = ReviewSession.load()
-        legacy_session.current_card = legacy_card
-        legacy_session.save(update_fields=["current_card"])
-
-        response = self.client.post(
-            reverse("study:register"),
-            {
-                "username": "  Alice.Smith  ",
-                "pin": "482731",
-                "pin_confirm": "482731",
-            },
-        )
-
-        self.assertRedirects(response, reverse("study:recovery_codes"))
-        user = get_user_model().objects.get()
-        self.assertEqual(user.username, "alice.smith")
-        self.assertNotEqual(user.password, "482731")
-        self.assertTrue(user.check_password("482731"))
-        legacy_card.refresh_from_db()
-        legacy_settings.refresh_from_db()
-        legacy_session.refresh_from_db()
-        self.assertEqual(legacy_card.user, user)
-        self.assertEqual(legacy_card.reps, 4)
-        self.assertEqual(legacy_settings.user, user)
-        self.assertEqual(legacy_session.user, user)
-        self.assertEqual(legacy_session.current_card, legacy_card)
-        self.assertEqual(
-            AccountRecoveryCode.objects.filter(user=user).count(),
-            8,
-        )
-
-    def test_registration_rejects_duplicate_username_case_insensitively(self):
-        factories.make_user("alice")
-        response = self.client.post(
-            reverse("study:register"),
-            {
-                "username": "ALICE",
-                "pin": "123456",
-                "pin_confirm": "123456",
-            },
-        )
-        self.assertEqual(response.status_code, 200)
-        self.assertContains(response, "déjà utilisé")
-        self.assertEqual(get_user_model().objects.count(), 1)
-
-    def test_registration_requires_matching_valid_alphanumeric_pins(self):
-        for number, (pin, confirmation) in enumerate((
-            ("12345", "12345"),
-            ("abcde", "abcde"),
-            ("a" * 129, "a" * 129),
-            ("12ab!6", "12ab!6"),
-            ("12 ab6", "12 ab6"),
-            ("123456", "654321"),
-            ("AbCdEf", "abcdef"),
-        )):
-            with self.subTest(pin=pin, confirmation=confirmation):
-                response = self.client.post(
-                    reverse("study:register"),
-                    {
-                        "username": f"user{number}",
-                        "pin": pin,
-                        "pin_confirm": confirmation,
-                    },
-                )
-                self.assertEqual(response.status_code, 200)
-        self.assertEqual(get_user_model().objects.count(), 0)
-
-    def test_registration_and_login_accept_alphabetic_and_longer_pins(self):
-        for number, pin in enumerate(("AbCdEf", "LongerPin123", "123456789")):
-            with self.subTest(pin=pin):
-                username = f"flexible-pin-{number}"
-                response = self.client.post(
-                    reverse("study:register"),
-                    {"username": username, "pin": pin, "pin_confirm": pin},
-                )
-                self.assertRedirects(response, reverse("study:recovery_codes"))
-                user = get_user_model().objects.get(username=username)
-                self.assertNotEqual(user.password, pin)
-                self.assertTrue(user.check_password(pin))
-                self.client.post(reverse("study:logout"))
-                response = self.client.post(
-                    reverse("study:login"),
-                    {"username": username, "pin": pin},
-                )
-                self.assertRedirects(response, reverse("study:dashboard"))
-                self.assertEqual(int(self.client.session["_auth_user_id"]), user.pk)
-                self.client.post(reverse("study:logout"))
 
     def test_alphanumeric_pin_login_is_case_sensitive(self):
         factories.make_user("case-sensitive-pin", pin="LongerPin123")
@@ -323,35 +433,6 @@ class AuthenticationTests(TestCase):
         self.assertNotIn("_auth_user_id", self.client.session)
         self.assertContains(response, "réessayez plus tard")
 
-    def test_registration_is_limited_to_five_accounts_per_window(self):
-        for number in range(5):
-            response = self.client.post(
-                reverse("study:register"),
-                {
-                    "username": f"user{number}",
-                    "pin": "482731",
-                    "pin_confirm": "482731",
-                },
-            )
-            self.assertRedirects(response, reverse("study:recovery_codes"))
-            self.client.post(reverse("study:logout"))
-
-        throttle = LoginThrottle.objects.get()
-        locked_until = throttle.locked_until
-        response = self.client.post(
-            reverse("study:register"),
-            {
-                "username": "usersix",
-                "pin": "482731",
-                "pin_confirm": "482731",
-            },
-        )
-
-        self.assertEqual(get_user_model().objects.count(), 5)
-        self.assertContains(response, "temporairement indisponible")
-        throttle.refresh_from_db()
-        self.assertEqual(throttle.locked_until, locked_until)
-
     def test_login_admission_is_bounded_per_client_address(self):
         for number in range(IP_ATTEMPT_LIMIT):
             self.client.post(
@@ -407,35 +488,12 @@ class AuthenticationTests(TestCase):
         self.assertEqual(throttle.failures, 0)
         self.assertIsNone(throttle.locked_until)
 
-    def test_registration_preserves_safe_next_through_recovery_codes(self):
-        response = self.client.post(
-            reverse("study:register"),
-            {
-                "username": "next-user",
-                "pin": "482731",
-                "pin_confirm": "482731",
-                "next": "/progression/",
-            },
-        )
-        self.assertRedirects(
-            response,
-            reverse("study:recovery_codes"),
-            fetch_redirect_response=False,
-        )
-
-        codes_page = self.client.get(reverse("study:recovery_codes"))
-
-        self.assertContains(codes_page, 'href="/progression/"')
-
     def test_recovery_codes_are_displayed_once(self):
-        self.client.post(
-            reverse("study:register"),
-            {
-                "username": "codes-user",
-                "pin": "482731",
-                "pin_confirm": "482731",
-            },
+        self.client.force_login(factories.make_user("codes-user", pin="482731"))
+        response = self.client.post(
+            reverse("study:regenerate_recovery_codes"), {"current_pin": "482731"},
         )
+        self.assertRedirects(response, reverse("study:recovery_codes"), fetch_redirect_response=False)
         codes = self.client.session["new_recovery_codes"]
 
         first = self.client.get(reverse("study:recovery_codes"))
@@ -687,7 +745,7 @@ class AuthenticationTests(TestCase):
 
     def test_import_does_not_give_legacy_progress_to_an_admin(self):
         admin = get_user_model().objects.create_superuser(
-            username="admin",
+            username="corn",
             password="482731",
         )
         self.client.force_login(admin)

@@ -4,6 +4,40 @@ Heureux is a Django study application. It combines guided French lessons,
 model responses, reusable vocabulary, comprehension practice, spaced
 repetition, notes, highlights, and explicit completion tracking.
 
+## Learner accounts
+
+Only the active Corn account can access `/admin/` or create learner accounts
+after activation. Public signup is disabled.
+
+Rename the deployment's `AI_PIN` environment key to `ADMIN_PIN`. This is the
+shared authorization code, not an account login PIN. After confirming ownership
+of the existing account, activate it from a trusted interactive terminal
+connected to the deployment database:
+
+```bash
+python manage.py activate_account_admin
+```
+
+For the initial test-account cleanup only, run this instead. It permanently
+deletes every other account and its account-owned data, preserving Corn's account
+and study data. Omit the flag for later PIN rotations.
+
+```bash
+python manage.py activate_account_admin --delete-other-users
+```
+
+Enter `ADMIN_PIN` when prompted, then choose a different account PIN of 12 to
+128 letters or digits. The command stores only its hash, signs out old sessions
+and invalidates old recovery codes. Sign in normally with the new account PIN
+and generate fresh codes under **Réglages → Compte**. The signed-in admin
+confirms ElevenLabs recordings and oral simulations without re-entering a PIN.
+Keep `ADMIN_PIN` configured if learners use those features.
+
+The **Admin** account menu has a **Créer un compte** shortcut to the Django
+user form. Enter the learner's username and initial PIN and share those
+credentials privately. The learner signs in normally and can change their PIN
+and generate their own recovery codes in **Réglages → Compte**.
+
 ## Local development
 
 Local development uses Python 3.12. Render runs Python 3.11, so application code and migrations must also work on 3.11.
@@ -337,8 +371,9 @@ says so instead of opening a different exercise.
 
 In the photo-workshop scenario, a French-speaking receptionist answers the
 learner’s questions about two workshops. The interlocutor can be interrupted
-and may misunderstand or invent facts. **Démarrer** opens the consent and PIN dialog.
-Enter the PIN once for the attempt. Gemini reads the selected French prompt
+and may misunderstand or invent facts. **Démarrer** opens the consent dialog.
+Learners enter the authorization PIN once for the attempt; the signed-in admin
+only confirms. Gemini reads the selected French prompt
 with the microphone off and both clocks stopped. When playback finishes,
 the **2:00** preparation countdown starts automatically. Skip the remaining
 preparation or let it expire to open the exchange. Its **3:30** countdown
@@ -436,7 +471,7 @@ arrives, keeping the learner’s thirty most recent sessions per task. The setup
 screen lists that subject’s retained sessions under **Séances enregistrées**.
 Reopening one shows its stored bilan and corrections without calling the grader or
 opening the microphone. If it has no bilan yet and its original consigne is saved,
-the sparkle icon requests one with the PIN.
+the sparkle icon requests one after confirmation (with the PIN for learners).
 On a partial rubric the same icon, **Réévaluer le bilan**, requests a fresh assessment
 of that transcript without repeating the simulation. Only a complete new rubric
 replaces the saved partial one; marks from separate assessments are never combined.
@@ -458,7 +493,7 @@ To enable the pilot for a test account:
    a paid tier to work around a quota error.
 2. Set `GEMINI_API_KEY` for the conversation and optional Gemini grading, and a [Groq key](https://console.groq.com/keys)
    as `GROQ_API_KEY` for Groq bilans, **only in the server’s secret settings**. The voice pilot uses the existing
-   `AI_PIN`; it needs neither an account-ID list nor an ElevenLabs API key.
+   `ADMIN_PIN` for learners; it needs neither an account-ID list nor an ElevenLabs API key.
    Restart the server. An operator must verify billing, age, region and the
    [provider’s terms](https://aistudio.google.com/docs/terms); Heureux does
    not check these. This is a private adult pilot in Canada and the US, not
@@ -466,8 +501,9 @@ To enable the pilot for a test account:
    testers trusted to authorize ElevenLabs generation too. Unset `GEMINI_API_KEY`
    to stop new Gemini calls, or only `GROQ_API_KEY` to stop new Groq bilans, without affecting narration.
 3. Sign in as an approved tester, choose an EO2 topic under **Simulation**,
-   then select **Démarrer**. Heureux checks the PIN before reading the prompt
-   and never sends the PIN to Google. The reading and the exchange use separate,
+   then select **Démarrer**. Heureux verifies the admin session or the learner's
+   authorization PIN before reading the prompt. It never sends the PIN to
+   Google. The reading and the exchange use separate,
    short-lived, single-use Google tokens. The exchange token is minted after
    microphone permission, so none of its lifetime is lost during preparation.
    The automatic review uses a separate, time-limited authorization bound to the
@@ -546,8 +582,8 @@ after changing the notebooks or cast. Existing attempts keep their original
 questions; only identical French scripts can use the current recording.
 
 **Preparing a question.** In free listening, practice or results, press
-**Play**, check the character count and credit notice, then enter the generation
-PIN to prepare and play the recording. **Voix de l’appareil** plays without
+**Play**, check the character count and credit notice, then confirm to prepare
+and play the recording. Learners also enter the generation PIN. **Voix de l’appareil** plays without
 a PIN or a paid request. One Text to Dialogue request (`eleven_v3`,
 French, at most 2,000 input characters) produces a single MP3 shared by
 signed-in learners. `LISTENING_VOICES` in `study/audio/heureux_voices.py`
@@ -555,7 +591,8 @@ maps the roles to Guillaume, Emilie, Martin, Sophie and Léo from the Heureux
 collection. The ElevenLabs account needs access to those voices and model;
 the single-voice picker and `ELEVENLABS_MODEL_ID` do not override the cast.
 Preparation requires `FRENCH_AUDIO_ENABLED`, `FRENCH_AUDIO_GENERATION_ENABLED`,
-`ELEVENLABS_API_KEY`, `AI_PIN` and a positive `FRENCH_AUDIO_CHARACTER_BUDGET`.
+`ELEVENLABS_API_KEY` and a positive `FRENCH_AUDIO_CHARACTER_BUDGET`. Learners
+also need `ADMIN_PIN`.
 Turning off generation or removing the key or PIN does not disable saved audio.
 
 The listening library uses the shared five-test batches. **Quick review** shows
@@ -611,7 +648,7 @@ Set the server environment (Render: **Environment**, not Build Command):
 
 ```text
 ELEVENLABS_API_KEY=<server secret>
-AI_PIN=<separate server-side generation PIN>
+ADMIN_PIN=<shared authorization code, not an account sign-in PIN>
 ELEVENLABS_VOICE_ID=kENkNtk0xyzG09WW40xE
 ELEVENLABS_MODEL_ID=eleven_multilingual_v2
 EO3_AUDIO_ENABLED=True
@@ -711,15 +748,12 @@ currency estimate or daily reset. Model pricing/multipliers still apply at
 ElevenLabs. Web requests cannot raise or reset it. Each new recording needs
 its own explicit cost confirmation. Pressing Play alone never spends credits.
 
-Every **new** ElevenLabs recording also requires the separate server-side
-`AI_PIN`. Set it in Render's Environment settings; leaving it empty blocks
-new generation, not playback of cached audio. The app requests it in a masked
-dialog for each recording, including edited EO3 responses and general French
-read-aloud. In CO the Play button opens the PIN dialog directly for a new
-recording. The app does not remember the PIN or unlock later
-requests. Incorrect attempts use the existing database-backed IP/account
-throttles. The PIN is never
-included in a URL, saved in an audio record, rendered in HTML or sent to ElevenLabs.
+For each **new** ElevenLabs recording, the signed-in admin clicks
+**Télécharger l’audio** in the confirmation dialog without entering a PIN.
+Learners enter the separate `ADMIN_PIN` in a masked dialog each time. Leaving
+it empty blocks learner generation, not cached playback. Incorrect attempts
+use the database-backed IP/account throttles. The PIN is never included in a
+URL, saved in an audio record, rendered in HTML or sent to ElevenLabs.
 Operator generation commands also request it through a masked interactive terminal;
 `--dry-run` and already-cached recordings need no PIN. Do not put the PIN in command
 arguments or reuse an account login PIN.
@@ -727,8 +761,8 @@ arguments or reuse an account login PIN.
 **EE2 uses the same player on each saved response version.** It reads the consigne
 first, then the response, and offers an MP3 download once the recording is saved.
 An equivalent publication shares the canonical recording only if its consigne
-matches. Older response-only recordings are not used for full readings. The PIN
-dialog requires approval before sending a personal response or edited copy to ElevenLabs.
+matches. Older response-only recordings are not used for full readings. The
+confirmation dialog requires approval before sending a personal response or edited copy to ElevenLabs.
 
 The EO3 and EE2 progress rows also offer **cached-only continuous reading** (`≫`).
 It starts at the current sujet, stays within the current theme and follows the
@@ -789,8 +823,8 @@ still prevent duplicate generation, but are not a reason to discard paid audio.
 EO3 playback first finds a saved take for the sujet and authorized owner, preferring
 matching text and the current voice when available. Earlier versions stay available
 and never paint word-by-word highlighting over changed text. Creating an updated
-recording is a separate download-icon action with explicit credit confirmation and
-a fresh PIN. The new configured voice applies to genuinely missing or explicitly
+recording is a separate download-icon action with explicit credit confirmation.
+Learners also enter a fresh PIN. The new configured voice applies to genuinely missing or explicitly
 refreshed recordings, not ordinary playback. General read-aloud does not use this
 recording cache.
 
@@ -992,8 +1026,9 @@ rounded corners without pill-shaped ends. Icon buttons are circular and text
 buttons are pill-shaped, including inside cards, toolbars, and dialogs.
 Standard text buttons, menus, and simulation actions share compact padding.
 Simulation actions retain a 44 px minimum height on touch devices. Sign-in,
-registration, and signed-in pages load the same versioned stylesheet.
-The shared audio PIN dialog uses compact cancel (×) and confirm (✓) controls.
+recovery, and signed-in pages load the same versioned stylesheet.
+The shared authorization dialog uses compact cancel and confirm controls, with
+a download icon for the admin's ElevenLabs confirmation.
 Note and translation pop-ups also round the DeepL and Google **G** action links.
 Translate works with touch taps as well as mouse and keyboard
 activation. When `DEEPL_API_KEY` is set, the panel translates through DeepL on the

@@ -466,7 +466,7 @@ def review_purpose(provider, *, link_id=None, attempt=None):
 
 @sensitive_variables()
 def authorize(request, task, pin, *, grant, subject_key, provider, attempt=None):
-    if not live_conversation.pin_available_to(request.user, task):
+    if not live_conversation.authorization_available_to(request.user, task):
         raise EvaluationError(403, "Le bilan n’est pas disponible.")
     configured, link_id = providers_for(request)
     if provider not in configured:

@@ -245,7 +245,7 @@ def _prepare_on_demand(spec, user, owner=None, *, pin=None, refresh=False, voice
             FrenchNarration.objects.filter(pk=recording.pk).update(
                 status="pending", created_at=now, requested_by=user,
             )
-    return generate_prepared(spec.fingerprint, pin=pin, refresh=refresh, voice_id=voice_id)
+    return generate_prepared(spec.fingerprint, pin=pin, actor=user, refresh=refresh, voice_id=voice_id)
 
 
 @sensitive_variables("data")
@@ -303,7 +303,7 @@ def co_audio_prepare(request, question_id, fingerprint):
     if spec is None or spec.fingerprint != fingerprint:
         return _audio_json({"message": "La question ou les voix ont changé. Rechargez la page."}, 409)
     try:
-        player = listening.players([question]).get(question_id)
+        player = listening.players([question], user=request.user).get(question_id)
         if not player or not player.get("ready"):
             if not on_demand_enabled():
                 return _audio_json({"message": "La préparation audio n’est pas disponible."}, 503)
@@ -311,7 +311,7 @@ def co_audio_prepare(request, question_id, fingerprint):
                 raise NarrationError("L’enregistrement est incohérent. Faites-le vérifier avant de le recréer.")
             authorize_audio_generation(request, data.get("pin"))
             _prepare_on_demand(spec, request.user, pin=data.get("pin"))
-            player = listening.players([question]).get(question_id)
+            player = listening.players([question], user=request.user).get(question_id)
             if not player or not player.get("ready"):
                 raise NarrationError("L’enregistrement n’est pas disponible. Rechargez la page.")
     except AudioPinError as exc:
@@ -462,7 +462,7 @@ def eo3_audio_prepare(request, group, fingerprint):
                     "target_group": SAMPLE_GROUP, "requested_by": request.user,
                 },
             )
-            generate_prepared(fingerprint, pin=data.get("pin"), refresh=refresh)
+            generate_prepared(fingerprint, pin=data.get("pin"), actor=request.user, refresh=refresh)
     except (AudioPinError, SpeechError) as exc:
         return _audio_json({"error": exc.code, "message": str(exc)}, exc.status)
     except NarrationError as exc:
@@ -528,7 +528,7 @@ def french_audio_resolve(request):
             authorize_audio_generation(request, data.get("pin"))
             recording = enqueue(spec, request.user.pk, owner)
             try:
-                generate_prepared(recording.pk, pin=data.get("pin"))
+                generate_prepared(recording.pk, pin=data.get("pin"), actor=request.user)
             except NarrationError as exc:
                 raise SpeechError("preparation", f"Préparation non terminée : {exc}", 409) from None
             recording.refresh_from_db()

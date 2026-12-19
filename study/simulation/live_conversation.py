@@ -14,6 +14,7 @@ from django.utils.crypto import get_random_string
 from django.views.decorators.debug import sensitive_variables
 
 from study.accounts.services import account_throttle_key, authorize_audio_generation, reserve_throttled_action
+from study.audio.pins import generation_authorization_available
 from study.catalogue.loader import TacheTwoSubjectData
 from study.expression.eo.tache_2.dialogues import TacheTwoDialogue
 
@@ -81,16 +82,16 @@ def subject_instruction(subject: TacheTwoSubjectData, dialogue: TacheTwoDialogue
     )
 
 
-def pin_available_to(user, task):
+def authorization_available_to(user, task):
     return bool(
         user.is_authenticated and user.is_active
-        and 0 < len(settings.AI_PIN) <= 128
+        and generation_authorization_available(user)
         and task and task.available and task.part.available
     )
 
 
 def available_to(user, task):
-    return bool(settings.GEMINI_API_KEY and pin_available_to(user, task))
+    return bool(settings.GEMINI_API_KEY and authorization_available_to(user, task))
 
 
 class LiveTokenError(Exception):

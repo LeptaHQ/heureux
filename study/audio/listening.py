@@ -8,6 +8,7 @@ from django.db.models import Prefetch
 from django.urls import reverse
 
 from study.audio.heureux_voices import LISTENING_VOICES
+from study.audio.pins import generation_authorization_available
 from study.expression.eo.tache_3.audio import (
     MAX_DIALOGUE_CHARACTERS, NarrationSpec, OUTPUT_FORMAT, on_demand_enabled, saved_recordings,
 )
@@ -73,7 +74,7 @@ def recorded_audio(content_key, fingerprint):
     return recordings([PREFIX + content_key]).filter(pk=fingerprint).values_list("audio", flat=True).first()
 
 
-def players(questions, snapshots=None):
+def players(questions, snapshots=None, *, user=None):
     if not settings.FRENCH_AUDIO_ENABLED:
         return {}
     specs = {}
@@ -82,6 +83,7 @@ def players(questions, snapshots=None):
         if spec:
             specs[question.pk] = spec
     ready = set(recordings([spec.group for spec in specs.values()]).values_list("group", "pk"))
+    can_prepare = on_demand_enabled() and generation_authorization_available(user)
     result = {}
     for pk, spec in specs.items():
         if (spec.group, spec.fingerprint) in ready:
@@ -89,7 +91,7 @@ def players(questions, snapshots=None):
                 "ready": True, "fingerprint": spec.fingerprint,
                 "url": reverse("study:co_audio", args=[pk, spec.fingerprint]),
             }
-        elif on_demand_enabled() and settings.AI_PIN:
+        elif can_prepare:
             result[pk] = {
                 "prepare_url": reverse("study:co_audio_prepare", args=[pk, spec.fingerprint]),
                 "characters": len(spec.text),
@@ -97,6 +99,6 @@ def players(questions, snapshots=None):
     return result
 
 
-def snapshot_players(questions):
+def snapshot_players(questions, *, user=None):
     snapshots = {question["id"]: question for question in questions}
-    return players(published_questions().filter(pk__in=snapshots), snapshots)
+    return players(published_questions().filter(pk__in=snapshots), snapshots, user=user)

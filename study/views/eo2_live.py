@@ -227,7 +227,8 @@ def oral_live(request, task_slug, **publication):
     monologue = task.slug == "tache-3"
     subject_url = subject_selection_url(subject.detail_url, request) if subject.detail_url else ""
     configured, link_id = (
-        oral_evaluation.providers_for(request) if live_conversation.pin_available_to(request.user, task) else (set(), None)
+        oral_evaluation.providers_for(request)
+        if live_conversation.authorization_available_to(request.user, task) else (set(), None)
     )
     auto_provider = next((provider for provider in ORAL_AUTOMATIC_PROVIDERS if provider in configured), "")
     selected_provider = auto_provider or next((provider for provider in PROVIDER_LABELS if provider in configured), "groq")

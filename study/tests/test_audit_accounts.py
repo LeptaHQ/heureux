@@ -3,7 +3,6 @@ from __future__ import annotations
 from threading import Event, Thread
 from unittest.mock import patch
 
-from django.contrib.auth import get_user_model
 from django.db import IntegrityError, connection, connections, transaction
 from django.test import TestCase, TransactionTestCase, override_settings, skipUnlessDBFeature, tag
 from django.urls import reverse
@@ -97,30 +96,6 @@ class AccountReliabilityTests(TestCase):
         self.assertEqual(
             list(AccountRecoveryCode.objects.filter(user=user).values()), original_codes,
         )
-
-    def test_registration_propagates_provisioning_integrity_errors_and_rolls_back(self):
-        with patch(
-            "study.views.account.provision_user_study_data",
-            side_effect=IntegrityError("Study data constraint failed"),
-        ):
-            with self.assertRaisesMessage(IntegrityError, "Study data constraint failed"):
-                self.client.post(reverse("study:register"), {
-                    "username": "new-account", "pin": "123456", "pin_confirm": "123456",
-                })
-        self.assertFalse(get_user_model().objects.filter(username="new-account").exists())
-        self.assertFalse(AccountRecoveryCode.objects.exists())
-        self.assertNotIn("_auth_user_id", self.client.session)
-
-    def test_registration_handles_a_username_claimed_after_form_validation(self):
-        user = factories.make_user("claimed-account")
-        with patch("study.forms.RegistrationForm.clean_username", return_value=user.username):
-            response = self.client.post(reverse("study:register"), {
-                "username": user.username, "pin": "654321", "pin_confirm": "654321",
-            })
-        self.assertContains(response, "déjà utilisé")
-        self.assertEqual(get_user_model().objects.count(), 1)
-        user.refresh_from_db()
-        self.assertTrue(user.check_password("123456"))
 
     def test_failed_code_rotation_preserves_previous_codes(self):
         user = factories.make_user()

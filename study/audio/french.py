@@ -15,6 +15,7 @@ from django.urls import reverse
 from django.utils import timezone
 from django.views.decorators.debug import sensitive_variables
 
+from study.accounts.permissions import is_account_admin
 from study.audio import listening
 from study.audio.pins import require_generation_pin
 from study.expression.eo.tache_3.audio import (
@@ -199,7 +200,7 @@ def enqueue(spec, user_id, owner_id):
 
 
 @sensitive_variables("pin")
-def generate_prepared(fingerprint, *, pin=None, refresh=False, voice_id=None):
+def generate_prepared(fingerprint, *, pin=None, actor=None, refresh=False, voice_id=None):
     with transaction.atomic():
         budget, _ = FrenchNarrationBudget.objects.get_or_create(pk=1)
         budget = FrenchNarrationBudget.objects.select_for_update().get(pk=budget.pk)
@@ -216,7 +217,8 @@ def generate_prepared(fingerprint, *, pin=None, refresh=False, voice_id=None):
                 recording.status = "superseded"
                 recording.save(update_fields=["status"])
             return False
-        require_generation_pin(pin)
+        if actor is None or not is_account_admin(actor):
+            require_generation_pin(pin)
         if recording.target_group.startswith(listening.PREFIX):
             if not settings.FRENCH_AUDIO_ENABLED or not on_demand or recording.owner_id is not None:
                 raise NarrationError("La préparation audio pour la compréhension orale est désactivée.")

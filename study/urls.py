@@ -127,7 +127,6 @@ urlpatterns = [
     ),
     # Account
     path("compte/connexion/", views.login_view, name="login"),
-    path("compte/inscription/", views.register_view, name="register"),
     path(
         "compte/recuperation/",
         views.recover_account,

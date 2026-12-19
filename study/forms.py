@@ -75,15 +75,17 @@ class UsernamePinForm(forms.Form):
             )
         return username
 
-class RegistrationForm(UsernamePinForm):
+
+class LearnerCreationForm(UsernamePinForm, forms.ModelForm):
+    pin = pin_field("Code PIN initial", autocomplete="new-password")
     pin_confirm = pin_field(
         "Confirmer le code PIN",
         autocomplete="new-password",
     )
 
-    def __init__(self, *args, **kwargs):
-        super().__init__(*args, **kwargs)
-        self.fields["pin"].widget.attrs["autocomplete"] = "new-password"
+    class Meta:
+        model = get_user_model()
+        fields = ("username",)
 
     def clean_username(self):
         username = super().clean_username()
@@ -98,6 +100,14 @@ class RegistrationForm(UsernamePinForm):
         if pin and confirmation and pin != confirmation:
             self.add_error("pin_confirm", "Les deux codes PIN ne correspondent pas.")
         return cleaned
+
+    def save(self, commit=True):
+        user = super().save(commit=False)
+        user.set_password(self.cleaned_data["pin"])
+        if commit:
+            user.save()
+            self.save_m2m()
+        return user
 
 
 class PinConfirmationMixin:

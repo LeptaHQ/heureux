@@ -3,12 +3,12 @@ import time
 import uuid
 from datetime import timedelta
 
-from django.conf import settings
 from django.db import connections, transaction
 from django.db.models import Min, Q
 from django.utils import timezone
 from django.views.decorators.debug import sensitive_variables
 
+from study.audio.pins import generation_authorization_available
 from study.models import LiveSimulation, OralEvaluationJob, Task
 from study.simulation import copilot_runtime, oral_evaluation
 from study.simulation.evaluation import (
@@ -57,20 +57,23 @@ def _claim(*, copilot=None):
 
 
 def _source(job):
-    snapshot = LiveSimulation.objects.filter(
+    session = LiveSimulation.objects.filter(
         pk=job.simulation_id, user__is_active=True,
-    ).values("snapshot", "rows", "subject_key", "user_id").first()
-    if not snapshot or not 0 < len(settings.AI_PIN) <= 128:
+    ).select_related("user").only(
+        "snapshot", "rows", "subject_key",
+        "user__username", "user__is_active", "user__is_staff", "user__is_superuser",
+    ).first()
+    if session is None or not generation_authorization_available(session.user):
         return None
     if job.provider not in copilot_runtime.MODELS and job.provider not in available_providers():
         return None
-    monologue = snapshot["subject_key"].startswith(EO3_KEY_PREFIX)
-    if not snapshot["snapshot"].get("prompt") or not Task.objects.filter(
+    monologue = session.subject_key.startswith(EO3_KEY_PREFIX)
+    if not session.snapshot.get("prompt") or not Task.objects.filter(
         part__slug="eo", part__available=True, slug="tache-3" if monologue else "tache-2", available=True,
     ).exists():
         return None
-    rows = [{"speaker": row["speaker"], "text": row["text"]} for row in snapshot["rows"]]
-    return snapshot["snapshot"]["prompt"], rows, monologue, snapshot["user_id"]
+    rows = [{"speaker": row["speaker"], "text": row["text"]} for row in session.rows]
+    return session.snapshot["prompt"], rows, monologue, session.user_id
 
 
 @sensitive_variables()

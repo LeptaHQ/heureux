@@ -8637,7 +8637,7 @@ a.qrow:focus-visible {
 .audio-pin-dialog :is([data-audio-pin-error], [data-audio-pin-description]):empty {
   display: none;
 }
-.audio-pin-dialog__field {
+.audio-pin-dialog__field:not([hidden]) {
   display: grid;
   gap: 0.45rem;
   margin: 0;
@@ -8801,6 +8801,9 @@ a.qrow:focus-visible {
   border-color: var(--primary);
   background: var(--primary);
   color: var(--primary-ink);
+}
+.audio-pin-dialog__submit [hidden] {
+  display: none;
 }
 .confirm-dialog {
   width: min(calc(100% - 2rem), 440px);

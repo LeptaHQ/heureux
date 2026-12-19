@@ -2100,6 +2100,9 @@ class OralComprehensionFlowTests(TestCase):
         answer = attempt.answers.get(question=last)
         self.assertIsNone(answer.selected_choice_id)
         self.assertFalse(answer.is_correct)
+        index = self.client.get(reverse("study:comprehension_oral_test", args=[self.test.slug]))
+        self.assertNotContains(index, 'data-icon="eye"')
+        self.assertContains(index, "co-wrong", count=1)
         exported = self.client.get(reverse("study:export_account")).json()
         self.assertEqual(exported["comprehension_attempts"][0]["answers"][-1]["selected_choice"], "")
 

@@ -106,9 +106,7 @@
                         {% endif %}
                         {% if item.answer.is_correct %}
                           {% include "study/shared/partials/ui_icon.html" with name="check" icon_class="co-right" only %}
-                        {% elif item.answer and not item.answer.selected_choice_id %}
-                          {% include "study/shared/partials/ui_icon.html" with name="eye" only %}
-                        {% elif item.answer %}
+                        {% elif item.answer.selected_choice_id %}
                           {% include "study/shared/partials/ui_icon.html" with name="x" icon_class="co-wrong" only %}
                         {% endif %}
                       </a>

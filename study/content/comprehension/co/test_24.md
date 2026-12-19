@@ -72,11 +72,11 @@ Q21 C reads *météoritiques* on screen. The cyclist is describing weather, so t
 | 22 · A mountain weekend indoors | *splendide*, *gâché*, *parce qu’il a plu*, *comme prévu*, *on aurait pu*, *beaucoup de route* | Why did the cards and dominoes come out instead of the hiking boots? |
 | 21 · A long bike ride in India | *c’était dur*, *quarante degrés à l’ombre*, *je ne recommencerai pas*, *voies cyclables*, *chaleureux*, *seul* | What makes him say he wouldn’t do it again? Who had trouble understanding whom? |
 | 20 · Why the travel agent recommends a package | *encore temps*, *vous avez le temps*, *il vaut mieux*, *tout compris*, *pas forcément*, *le plus facile* | Which advantage does the agent promise after qualifying the customer’s guess? |
-| 19 · What the shopkeeper accepts | *accrocher*, *une affiche*, *je vais la mettre*, *sur la porte*, *ce carton*, *à la pharmacie* | Which object gets a definite place in the shop, and which is sent next door? |
+| 19 · What the shopkeeper accepts | *accrocher*, *cette affiche*, *je vais la mettre*, *sur la porte*, *ce carton*, *à la pharmacie* | Which object gets a definite place in the shop, and which is sent next door? |
 | 18 · An invitation and a debate about esports | *Malo*, *chez moi*, *on pourrait regarder*, *championnat du monde*, *les participants*, *certains champions* | Which verb describes what the friends would do, before the debate about the players begins? |
-| 17 · An invitation for a singer | *au profit de*, *se produire*, *gratuitement*, *sur scène*, *à votre disposition*, *récolter des fonds* | What will the singer give, and what does the association hope to collect? |
+| 17 · An invitation for a singer | *au profit d’un programme*, *se produire*, *gratuitement*, *sur scène*, *à votre disposition*, *récolter suffisamment de fonds* | What is the singer asked to give, and what does the association hope to collect? |
 | 16 · What Julie missed in class | *annulé*, *absente*, *à cause de la grippe*, *le faire*, *dans deux semaines*, *puisque tu es là* | What does *le* refer to when the classmate mentions two weeks? |
-| 15 · Marie’s time in Vienna | *tu pourrais*, *goûter*, *je serai occupée*, *du matin au soir*, *des clients*, *pas cette fois* | Whose ideas are in the guidebook, and what’s already in Marie’s diary? |
+| 15 · Marie’s time in Vienna | *tu pourrais*, *goûter*, *je serai occupée*, *du matin au soir*, *des clients*, *pas cette fois* | What does her friend suggest, and what’s already in Marie’s diary? |
 | 14 · A passenger wants an explanation | *une heure de retard*, *pas cette fois*, *je n’en sais pas plus*, *un comble*, *renseigner*, *peut-être* | What does the display already tell him, and which question can nobody answer? |
 | 13 · Comparing travel packages | *mille trois cents euros*, *la semaine*, *entre le dix et le quinze*, *au-dessus de mes moyens*, *catégorie inférieure* | Which detail in the offer makes the customer ask for another one? |
 | 12 · Getting to the library on foot | *si vous êtes en voiture*, *à pied*, *vingt-cinq minutes*, *tout droit*, *deux carrefours*, *sur votre droite* | Could you sketch a route from the instructions? Could you give its length in kilometres? |
@@ -174,11 +174,11 @@ Q21 C reads *météoritiques* on screen. The cyclist is describing weather, so t
 <details lang="en" markdown="1">
 <summary>English translation · includes reconstructed wording</summary>
 
-**Guest:** Opening a bed and breakfast means choosing a particular way of life in which you share your daily routine with visitors, either all year round or for part of the year. It’s a friendly arrangement that’s proved popular, with more than 110,000 in France.
+**Expert:** Opening a bed and breakfast means choosing a particular way of life in which you share your daily routine with visitors, either all year round or for part of the year. It’s a friendly arrangement that’s proved popular, with more than 110,000 in France.
 
 **Interviewer:** Are there fewer demands on the owners of rural holiday rentals?
 
-**Guest:** Yes, absolutely. If you have less time, all you need to do with a rural holiday rental is be there when the holidaymakers arrive and leave. In contrast, it means accommodation that’s quite separate from your own home. It’s usually near the owner’s place, but guests stay there completely independently for the week or the weekend.
+**Expert:** Yes, absolutely. If you have less time, all you need to do with a rural holiday rental is be there when the holidaymakers arrive and leave. In contrast, it means accommodation that’s quite separate from your own home. It’s usually near the owner’s place, but guests stay there completely independently for the week or the weekend.
 
 **Question 38.** What can the owner of a rural holiday rental offer?
 
@@ -394,7 +394,7 @@ Q21 C reads *météoritiques* on screen. The cyclist is describing weather, so t
 
 **Answer: A**
 
-**A.** The author gives the example of people who *se vantent de ne rien connaître aux mathématiques*, who boast that they know nothing about maths. He calls that a serious mistake. **He wants educated people to see how absurd it is to be proud of a gap in their scientific knowledge.**
+**A.** The author gives the example of someone claiming to be educated while *se vantant de ne rien connaître aux mathématiques*, boasting about knowing nothing about maths. He calls that a serious mistake. **He wants educated people to see how absurd it is to be proud of a gap in their scientific knowledge.**
 
 **B.** He does defend something passionately, but it’s the inclusion of science in general education. He isn’t asking for a stronger defence of the classical subjects already valued.
 
@@ -451,7 +451,7 @@ Q21 C reads *météoritiques* on screen. The cyclist is describing weather, so t
 | --- | --- | --- |
 | A | Elle doit servir d’exemple aux enfants. | It should set an example for children. |
 | B | Elle est automatique en cas de réunion. | It applies automatically when there’s a meeting. |
-| C | Elle répond à un besoin des employés. | It meets a need expressed by employees. |
+| C | Elle répond à un besoin des employés. | It meets a need the employees have. |
 | D | Elle s’applique très rarement au travail. | It’s very rarely applied at work. |
 
 **Answer: D**
@@ -460,7 +460,7 @@ Q21 C reads *météoritiques* on screen. The cyclist is describing weather, so t
 
 **B.** The meeting room is where a rule might make sense. The speaker says very few employers actually ask for phones to be switched off there.
 
-**C.** Higher productivity and greater happiness are possible benefits the speaker imagines. We don’t hear employees saying they need or want such a rule.
+**C.** Higher productivity and greater happiness are possible benefits the speaker imagines. She doesn’t establish that employees need such a rule.
 
 **D.** *À ce jour, très peu de patrons demandent…* means “At present, very few bosses ask…” If hardly any bosses require phones to be switched off even going into meetings, **the rule is rarely applied at work**.
 
@@ -522,7 +522,7 @@ Q21 C reads *météoritiques* on screen. The cyclist is describing weather, so t
 
 **Answer: A**
 
-**A.** Escoffier and Ritz won diners over by *dédiant… les nouveaux plats… aux convives célèbres*, dedicating dishes to famous guests. A name like **Peach Melba** made that link visible on the menu. The reporter credits the idea of **naming dishes in famous customers’ honour** with making their fortune.
+**A.** Escoffier and Ritz dedicated new dishes *aux convives célèbres*, “to famous diners”. The guests’ names became part of the dishes’ names, as in **Peach Melba**. The reporter says this way of honouring well-known customers won people over and made the partners rich.
 
 **B.** The famous guests had dishes named after them. They weren’t put in charge of advertising the restaurant.
 
@@ -625,7 +625,7 @@ Q21 C reads *météoritiques* on screen. The cyclist is describing weather, so t
 
 **Journaliste :** Là, on vient très récemment d’observer pour la première fois un trou noir, Hubert Reeves. Quelle a été votre réaction ?
 
-**Hubert Reeves :** Oui, c’est le moment où on découvre une chose pour la première fois. Et surtout, cette idée des trous noirs, qui a été inventée par Einstein dans les années mille neuf cent dix à quinze, je ne me souviens pas, c’était au départ une théorie. Et de constater que ces trous noirs existent et se comportent comme prévu, c’est une confirmation de la valeur de la science en général, de ces idées sur les trous noirs, par exemple. Ça vous donne confiance dans la science.
+**Hubert Reeves :** Oui, c’est le moment où on découvre une chose pour la première fois. Et surtout, cette idée des trous noirs, qui a été inventée par Einstein entre mille neuf cent dix et mille neuf cent quinze, je ne me souviens pas, c’était au départ une théorie. Et de constater que ces trous noirs existent et se comportent comme prévu, c’est une confirmation de la valeur de la science en général, de ces idées sur les trous noirs, par exemple. Ça vous donne confiance dans la science.
 
 **Question 31.** Selon Hubert Reeves, pourquoi cette première observation d’un trou noir est-elle importante ?
 
@@ -906,7 +906,7 @@ Q21 C reads *météoritiques* on screen. The cyclist is describing weather, so t
 
 ### Listening strategies
 
-**Notice the two uses of *remplir*.** In *une fonction que ne remplissent pas…*, it means meeting a need: pleasure. *Remplir l’estomac* later means filling the stomach. The repeated verb can make the passing comment about hunger sound more central than it is.
+**Notice the two uses of *remplir*.** In *une fonction que ne remplissent pas les fruits et légumes*, the speaker means fruit and vegetables don’t give children the pleasure they’re looking for. Later, *cela ne remplit pas l’estomac* means “it doesn’t fill you up”. The repeated verb can make the passing comment about hunger sound more central than it is.
 
 **Put brackets around *certes… mais*.** The speaker acknowledges several familiar opinions, then returns to the word *plaisir*. What people enjoy eating connects the opening problem to her conclusion.
 
@@ -1030,7 +1030,7 @@ Q21 C reads *météoritiques* on screen. The cyclist is describing weather, so t
 
 **C.** He stresses that the parcel is urgent, but he doesn’t call the post office to complain or ask Tom for compensation. He asks Tom to keep him informed.
 
-**D.** Mr Durand opens with *avez-vous bien reçu le colis ?*, “Did you receive the parcel?” He then asks Tom to let him know when it arrives. **He’s calling for an update on the delivery.**
+**D.** Mr Durand asks *avez-vous bien reçu le colis… ?*, “Did you receive the parcel…?” He then asks Tom to let him know when it arrives. **He’s calling for an update on the delivery.**
 
 </details>
 
@@ -1572,7 +1572,7 @@ Q21 C reads *météoritiques* on screen. The cyclist is describing weather, so t
 | A | De participer à un match. | To take part in a match. |
 | B | De préparer une épreuve sportive. | To prepare for a sports event. |
 | C | De tester un nouveau jeu. | To try out a new game. |
-| D | De voir une compétition mondiale. | To watch a world championship. |
+| D | De voir une compétition mondiale. | To watch a worldwide competition. |
 
 **Answer: D**
 
@@ -1841,7 +1841,7 @@ Q21 C reads *météoritiques* on screen. The cyclist is describing weather, so t
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Voyageur :** Bonjour madame, je viens de voir à l’affichage que le train pour Londres a une heure de retard. Pourquoi ? C’est encore des cheminots qui ne sont pas contents ?
+**Voyageur :** Bonjour madame, je viens de voir à l’affichage que le train pour Londres a une heure de retard. Pourquoi ? C’est encore, encore des cheminots qui ne sont pas contents ?
 
 **Employée :** Non, pas cette fois. Mais malheureusement, je n’en sais pas plus que vous.
 
@@ -1856,7 +1856,7 @@ Q21 C reads *météoritiques* on screen. The cyclist is describing weather, so t
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Passenger:** Hello, ma’am. I’ve just seen on the board that the train to London is an hour late. Why? Is it the railway workers being unhappy again?
+**Passenger:** Hello, ma’am. I’ve just seen on the board that the train to London is an hour late. Why? Is it the railway workers again, unhappy about something?
 
 **Employee:** No, not this time. Unfortunately, I don’t know any more than you do.
 
@@ -2275,7 +2275,7 @@ Q21 C reads *météoritiques* on screen. The cyclist is describing weather, so t
 
 **B.** The woman prefers the Italian restaurant’s pizzas. Nobody gives ingredients or explains a family method of cooking them.
 
-**C.** They decide **what to buy for dinner**. After suggesting pizza, the man asks *tu peux en acheter une avant de rentrer ?* The woman agrees to pick one up. That purchase is what *des courses pour un repas* describes.
+**C.** They decide **what to buy for dinner**. After suggesting pizza, the man asks *tu peux en acheter une avant de rentrer à la maison ?* The woman agrees to pick one up. That purchase is what *des courses pour un repas* describes.
 
 **D.** The supermarket is about to close, but nobody asks what time it opens or closes. The deadline explains why they need a quick decision about food.
 
@@ -2585,9 +2585,9 @@ D. Tuesday, eight in the evening, at my place.
 
 **A.** *Au restaurant grec* answers “Where do you want to eat?” The speaker is asking for a food choice.
 
-**B.** *Il n’y a pas de bar* tells you what a place lacks. It doesn’t say what the listener would like to eat.
+**B.** *Il n’y a pas de bar* tells you what isn’t available. It doesn’t say what the listener would like to eat.
 
-**C.** *Qu’est-ce que tu veux manger ?* asks **what food you want**. *Juste une salade* names a dish and means that a salad alone would be enough for dinner.
+**C.** *Qu’est-ce que tu veux manger ce soir ?* asks **what food you want tonight**. *Juste une salade* names a dish and means that a salad alone would be enough for dinner.
 
 **D.** Tuesday at eight at the listener’s place would arrange a meeting. The speaker has already said *ce soir* and still needs a menu choice.
 

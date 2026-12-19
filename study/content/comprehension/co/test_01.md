@@ -10,6 +10,8 @@ Each test has 39 questions. We review them from Q39 down to Q1. Listen first, th
 
 The French follows the supplied screenshots, including hesitations and apparent transcription errors. Speaker labels and paragraph breaks are inferred from the text, not checked against audio.
 
+In Q16, Test 35’s *n’aient pas de jeu libre* helps explain the printed *n’aiment pas*. The speaker is talking about children **not having** time to play, not disliking it. The link to behavioural problems and the end of the example about rats are reconstructed.
+
 <details markdown="1">
 <summary>Review the listening clues by question</summary>
 
@@ -2063,26 +2065,26 @@ For instance, as early as the job interview, only 34% of women dare to negotiate
 ## Test 40 · Q16 — Les enfants jouent moins dehors
 
 <details lang="fr" markdown="1">
-<summary>Transcription française</summary>
+<summary>Transcription française · passages reconstitués</summary>
 
 **Intervenant :** En fait, en quelques mots, les jeunes jouent beaucoup moins à l'extérieur. Les jeunes sont plus inactifs, les jeunes ont plus de troubles de comportement.
 
-Or, de plus en plus d'études scientifiques font un lien direct entre le fait que les enfants n'aiment même pas de temps libre, n'aiment pas de jeu libre et ne jouent pas dehors, ne sont pas en lien avec la nature qui les environne.
+Or, de plus en plus d'études scientifiques font un lien direct entre ces troubles et le fait que les enfants n'aient même pas de temps libre, n'aient pas de jeu libre, ne jouent pas dehors et ne soient pas en lien avec la nature qui les environne.
 
-Et donc, sur des études qui ont été faites par exemple sur des rats, on a constaté que des rats qui ne bougent pas, qui ne peuvent pas jouer, qui ne peuvent pas sortir librement à l'extérieur. on développe des troubles de comportement, comme ceux que l'on constate absolument actuellement chez les enfants.
+Et donc, dans des études qui ont été faites, par exemple sur des rats, on a constaté que des rats qui ne bougent pas, qui ne peuvent pas jouer, qui ne peuvent pas sortir librement à l'extérieur, ont développé des troubles de comportement comme ceux que l'on constate actuellement chez les enfants.
 
 **Question 16.** Selon l'intervenant, qu'est-ce qui explique les troubles du comportement ?
 
 </details>
 
 <details lang="en" markdown="1">
-<summary>English translation</summary>
+<summary>English translation · includes reconstructed wording</summary>
 
 **Speaker:** Well, to put it briefly, young people play outside much less. They’re less active, and they have more behavioural problems.
 
 Now, a growing number of scientific studies draw a direct link between these problems and the fact that children don’t even have free time or opportunities for unstructured play, don’t play outside and aren’t in touch with the natural world around them.
 
-For example, studies on rats found that rats that don’t move around, can’t play and can’t go outside freely develop behavioural problems just like the ones we’re seeing in children today.
+For example, studies on rats found that rats that don’t move around, can’t play and can’t go outside freely developed behavioural problems just like the ones we’re seeing in children today.
 
 **Question 16.** According to the speaker, what explains the behavioural problems?
 

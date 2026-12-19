@@ -37,7 +37,7 @@ The Série 19 screen recording has no audio track. The practice readings follow 
 
 **Q30–Q37.** The readings use the usual spellings *Titouan Lamazou*, *Dominique Wolton* and *Avranches*. Q33 leaves out an unclear lead-in before *Jean-Philippe* and follows Test 16 Q33 for the comment about taking money out of the economy. The answer says *recettes fiscales*, but the report specifically says *redevances*. Q34 and Test 21 Q35 both confirm *il y a dix ans* in Test 12 Q34. Q37 uses *extraction* as in Test 13 Q37, rather than “distraction.”
 
-**Q38–Q39.** Q38 reconstructs *tant d’Européens*, the list of criticisms and the warning about breaking a consensus. An unclear aside after *l’expression* is omitted. Q39 reads *ou moins jeunes* and *je n’arrive pas à faire autrement* for unclear fragments. The psychologist’s name is rendered as *Jean-Pierre Couteron*. The explicit references to loss of control and distress are clear.
+**Q38–Q39.** Test 35 Q39 clarifies *tant d’Européens*, *romantiques, utopistes* and *l’expression de Victor Hugo* in Q38. The warning about breaking a consensus follows that version too. Q39 reads *ou moins jeunes* and *je n’arrive pas à faire autrement* for unclear fragments. The psychologist’s name is rendered as *Jean-Pierre Couteron*. The explicit references to loss of control and distress are clear.
 
 </details>
 
@@ -166,7 +166,7 @@ The Série 19 screen recording has no audio track. The practice readings follow 
 
 **Chroniqueur :** Avant-hier, dans une tribune officielle, une élue française a brisé un tabou, et sans doute heureusement. En parlant des États-Unis d’Europe comme de l’objectif ultime du processus d’unification européenne, elle a d’un coup redonné une clarté à cette entreprise si complexe qu’elle en est devenue obscure à tant d’Européens.
 
-**Chroniqueur :** De crainte de passer pour de doux rêveurs, de bons utopistes ignorants des réalités politiques, même les plus déterminés des partisans de l’unité de l’Europe n’osaient plus employer l’expression. On ne peut pas, dit-on, parce que ce serait briser net un consensus, ce serait rompre avec certaines nations, susciter de nouvelles querelles bien plus violentes encore que celles du traité constitutionnel.
+**Chroniqueur :** De crainte de passer pour de doux rêveurs, romantiques, utopistes, ignorants des réalités politiques, même les plus déterminés des partisans de l’unité de l’Europe n’osaient plus employer l’expression de Victor Hugo. On ne peut pas, dit-on, ce serait briser net un consensus, ce serait rompre avec certaines nations, susciter de nouvelles querelles bien plus violentes encore que celles du traité constitutionnel.
 
 **Chroniqueur :** L’idée véhiculée par les États-Unis d’Europe, c’est-à-dire des États soumis à un pouvoir fédéral, n’est pas du tout à l’ordre du jour.
 
@@ -179,7 +179,7 @@ The Série 19 screen recording has no audio track. The practice readings follow 
 
 **Commentator:** The day before yesterday, in a public statement, a French elected representative broke a taboo, probably for the best. By speaking of a United States of Europe as the ultimate goal of European unification, she suddenly brought clarity back to an undertaking so complex that many Europeans have lost sight of what it means.
 
-**Commentator:** Even the most determined supporters of European unity no longer dared to use the phrase, for fear of being seen as well-meaning dreamers, idealists out of touch with political reality. People say you can’t use it because that would shatter a consensus, cause a break with some nations and spark new disputes even fiercer than those over the constitutional treaty.
+**Commentator:** Even the most determined supporters of European unity no longer dared to use Victor Hugo’s phrase for fear of being seen as dreamers, romantics, utopians out of touch with political reality. People say you can’t use it because that would shatter a consensus, cause a break with some nations and spark new disputes even fiercer than those over the constitutional treaty.
 
 **Commentator:** The idea behind a United States of Europe, that is, states under a federal authority, isn’t on the agenda at all.
 

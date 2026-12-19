@@ -11,7 +11,7 @@ The four opening pictures are original Heureux illustrations based on the spoken
 
 The French transcripts have been cleaned up for listening practice. In Q9, the later reference to the president supports *présidents* rather than *résidents*. Test 2 Q11 helps clarify Marie’s dialogue in Q10, but the answer choices differ. Test 15 Q12 confirms *je m’absente quatre heures par semaine*. In Q23, Tests 24 and 25 Q24 both read *je suis ce que je porte* (“I am what I wear”) where the earlier text had *je sais ce que je pense*. Parts of Q32 are reconstructed. In Q38, *cette élue* agrees with *sa mairesse* and sounds exactly like the printed *cet élu*.
 
-Q15 repeats the same choice for B and C in the source. Two items are labelled Q18: the call comes first, followed by the director’s meeting, which also appears as Test 1 Q19. Q25, Q27 and Q37–Q39 follow the source sequence. The explanations for Q26 and Q31 distinguish the intended answer from what the transcript establishes.
+Q15 repeats B as C in the source. The same jacket conversation in Test 38 Q16 gives us the missing C, *De choisir une tenue multicolore*. Two items are labelled Q18: the call comes first, followed by the director’s meeting, which also appears as Test 1 Q19. Q25, Q27 and Q37–Q39 follow the source sequence. The explanations for Q26 and Q31 distinguish the intended answer from what the transcript establishes.
 
 </details>
 
@@ -1896,7 +1896,7 @@ Q15 repeats the same choice for B and C in the source. Two items are labelled Q1
 | --- | --- | --- |
 | A | D’essayer un vêtement près du corps. | To try on a close-fitting garment. |
 | B | De changer la taille de l’article choisi. | To get the item she chose in a different size. |
-| C | De changer la taille de l’article choisi. | To get the item she chose in a different size. |
+| C | De choisir une tenue multicolore. | To choose a multicoloured outfit. |
 | D | De compléter son achat avec un pull. | To buy a sweater as well. |
 
 **Answer: A**
@@ -1905,7 +1905,7 @@ Q15 repeats the same choice for B and C in the source. Two items are labelled Q1
 
 **B.** When the first jacket isn’t available in black, the assistant offers *ce modèle-là*, a different style. She doesn’t offer the same jacket in another size.
 
-**C.** The original choices give B and C the same wording. *Trop serrée* might make you expect the assistant to fetch a larger size. Instead, she tells the customer the close fit is fashionable.
+**C.** You do hear a colour, *en noir*, but it’s the customer asking for black. The assistant suggests a different cut, not an outfit in several colours.
 
 **D.** It’s the customer who mentions wearing a cardigan underneath. The assistant says *vous n’en avez pas besoin*: the wool is warm enough on its own.
 

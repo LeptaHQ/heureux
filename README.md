@@ -612,7 +612,7 @@ Preparation requires `FRENCH_AUDIO_ENABLED`, `FRENCH_AUDIO_GENERATION_ENABLED`,
 `ELEVENLABS_API_KEY` and a positive `FRENCH_AUDIO_CHARACTER_BUDGET`. Learners
 also need `ADMIN_PIN`.
 Turning off generation or removing the key or PIN does not disable saved audio.
-Heureux adds about one second of silence to the end of each CO recording
+Heureux adds about two seconds of silence to the end of each CO recording
 at playback. This works for previously saved recordings without using more credits.
 
 **Écouter le test** plays the saved recordings. When preparation is available,

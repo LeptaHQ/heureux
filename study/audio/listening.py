@@ -16,7 +16,7 @@ from study.models import ComprehensionChoice, ComprehensionMode, ComprehensionQu
 
 
 PREFIX = "co/"
-END_PAUSE_FRAMES = round(44100 / 1152)  # One second of MPEG-1 Layer III audio.
+END_PAUSE_FRAMES = round(2 * 44100 / 1152)  # Two seconds of MPEG-1 Layer III audio.
 
 
 def published_questions():

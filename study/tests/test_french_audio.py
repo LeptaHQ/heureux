@@ -591,7 +591,7 @@ class ListeningAudioTests(TestCase):
         provider.assert_called_once()
 
     @patch("study.audio.french.synthesize")
-    def test_playback_adds_one_silent_second_without_changing_the_saved_question(self, provider):
+    def test_playback_adds_two_silent_seconds_without_changing_the_saved_question(self, provider):
         def decode(audio):
             return subprocess.run(
                 [
@@ -612,7 +612,7 @@ class ListeningAudioTests(TestCase):
             before, after = decode(original), decode(played)
             self.assertTrue(after.startswith(before))
             added = after[len(before):]
-            self.assertAlmostEqual(len(added) / (44100 * 2), 1, delta=.02)
+            self.assertAlmostEqual(len(added) / (44100 * 2), 2, delta=.02)
             self.assertFalse(any(added[1152 * 2:]))
             self.assertEqual(self.client.head(media)["Content-Length"], str(len(played)))
             tail = self.client.get(media, HTTP_RANGE=f"bytes={len(original)}-", HTTP_IF_RANGE=response["ETag"])

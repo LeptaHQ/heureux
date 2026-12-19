@@ -442,9 +442,9 @@
     if (!entries.length) { paint.clear(); return; }
     var now = audio.currentTime * 1000;
     if (state.estimated) {
-      // Spread untimed CO words over the speech, not the silent second at the end.
+      // Spread untimed CO words over the speech, not the two-second pause.
       var duration = audio.duration;
-      now = audio.currentTime / (duration > 1 ? duration - 1 : duration);
+      now = audio.currentTime / (duration > 2 ? duration - 2 : duration);
     }
     var low = 0;
     var high = entries.length - 1;

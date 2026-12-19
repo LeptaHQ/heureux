@@ -363,6 +363,17 @@
       "order": 24,
       "source": "test_24.md",
       "is_published": true
+    },
+    {
+      "slug": "co-test-25",
+      "mode": "orale",
+      "number": 25,
+      "title": "Test 25",
+      "description": "Q1 à Q39",
+      "expected_question_count": 39,
+      "order": 25,
+      "source": "test_25.md",
+      "is_published": true
     }
   ]
 }

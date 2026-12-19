@@ -9,7 +9,7 @@ Try answering the journalist in Q33: *Qu’est-ce qu’un restaurateur doit fair
 
 The four opening pictures are original Heureux illustrations based on the spoken choices and answer key. The source did not include the pictures or audio. The speaker assignments are inferred from the dialogue.
 
-The French transcripts have been cleaned up for listening practice. In Q9, the later reference to the president supports *présidents* rather than *résidents*. Test 2 Q11 helps clarify Marie’s dialogue in Q10, but the answer choices differ. Test 15 Q12 confirms *je m’absente quatre heures par semaine*. Parts of Q32 are reconstructed. In Q38, *cette élue* agrees with *sa mairesse* and sounds exactly like the printed *cet élu*.
+The French transcripts have been cleaned up for listening practice. In Q9, the later reference to the president supports *présidents* rather than *résidents*. Test 2 Q11 helps clarify Marie’s dialogue in Q10, but the answer choices differ. Test 15 Q12 confirms *je m’absente quatre heures par semaine*. In Q23, Tests 24 and 25 Q24 both read *je suis ce que je porte* (“I am what I wear”) where the earlier text had *je sais ce que je pense*. Parts of Q32 are reconstructed. In Q38, *cette élue* agrees with *sa mairesse* and sounds exactly like the printed *cet élu*.
 
 Q15 repeats the same choice for B and C in the source. Two items are labelled Q18: the call comes first, followed by the director’s meeting, which also appears as Test 1 Q19. Q25, Q27 and Q37–Q39 follow the source sequence. The explanations for Q26 and Q31 distinguish the intended answer from what the transcript establishes.
 
@@ -1266,7 +1266,7 @@ Q15 repeats the same choice for B and C in the source. Two items are labelled Q1
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Intervenante :** Alors, pourquoi accumulons-nous des objets ? Avant tout, l’objet nous signale. L’objet, c’est un peu nous. Je sais ce que j’ai, je sais ce que je pense, je sais ce que je possède. Et en fait, l’objet, via le regard d’autrui sur notre objet, nous permet de nous construire une identité, qui on est, notre intérêt. Tout ça passe effectivement par la médiation des objets, que ce soit les vêtements, que ce soit une voiture, que ce soit un lieu de résidence, des chaussures ou je ne sais quoi. Donc l’objet est très important.
+**Intervenante :** Alors, pourquoi accumulons-nous des objets ? Avant tout, l’objet nous signale. L’objet, c’est un peu nous. Je suis ce que j’ai, je suis ce que je porte, je suis ce que je possède. Et en fait, l’objet, via le regard d’autrui sur notre objet, nous permet de nous construire une identité, qui on est, notre intérêt. Tout ça passe effectivement par la médiation des objets, que ce soit les vêtements, que ce soit une voiture, que ce soit un lieu de résidence, des chaussures ou je ne sais quoi. Donc l’objet est très important.
 
 **Question 23.** Selon l’intervenante, pourquoi accumulons-nous des objets ?
 
@@ -1275,7 +1275,7 @@ Q15 repeats the same choice for B and C in the source. Two items are labelled Q1
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Speaker:** So why do we accumulate things? First and foremost, the things we own say something about us. They’re a little part of who we are. I know what I have, I know what I think, I know what I own. And in fact, the way other people see our belongings helps us build a sense of identity: who we are, what interests us. Objects are how all this gets across, whether it’s clothes, a car, where we live, shoes or whatever else. So the things we own are very important.
+**Speaker:** So why do we accumulate things? First and foremost, the things we own say something about us. They’re a little part of who we are. I am what I have, I am what I wear, I am what I own. And in fact, the way other people see our belongings helps us build a sense of identity: who we are, what interests us. Objects are how all this gets across, whether it’s clothes, a car, where we live, shoes or whatever else. So the things we own are very important.
 
 **Question 23.** According to the speaker, why do we accumulate things?
 

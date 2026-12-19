@@ -29,9 +29,9 @@ In Q33, pause before *pourtant*. Would you take the job? Listen to the next sent
 
 The Série 27 screen recording has no audio track. Practice voices read the French below. The picture in Q1 comes from the recording. Q1–Q7 include spoken choices. From Q8 on, read the choices yourself. The numbers and keys follow the 39 marked cards, not the occasional stray number or the explanations underneath them.
 
-**Q5–Q13.** Q5 D keeps the puzzling *les acteurs sont peu produits* with a literal translation. The intended description is unclear. Q8’s broken ending reads *sans billet*, Q9 uses *auprès de la personne* and Q10 restores *salade de crudités*. Q12 keeps *Sanovi* as displayed here, rather than *Sanofi* in Test 2. Q13’s damaged reply is read as *Il fait beau* followed by the route through the park. The stray “Assistance” is omitted. Walking is inferred, not stated.
+**Q5–Q13.** Q5 D follows Test 25 Q5: *les acteurs sont peu connus* rather than the puzzling *peu produits*. The question keeps this card’s *on sortira ?* Q8’s broken ending reads *sans billet*, Q9 uses *auprès de la personne* and Q10 restores *salade de crudités*. Q12 keeps *Sanovi* as displayed here, rather than *Sanofi* in Test 2. Q13’s damaged reply is read as *Il fait beau* followed by the route through the park. The stray “Assistance” is omitted. Walking is inferred, not stated.
 
-**Q15–Q23.** Q15 keeps the displayed train number *8-1791*. Q18 addresses Malo but then asks what Malo proposes. The practice question asks about the first speaker, who actually makes the invitation. Q19 restores *Qu’ont fait ces personnes ?* Q20 keeps the name *Blanche Maison* as printed. The words about snow holding up the carrier until tomorrow are reconstructed. Q22’s *Saint-Mandé*, *revenu* and *est-elle difficile* are likely readings. Test 4 Q23 confirms *le meilleur chasseur*.
+**Q15–Q23.** Q15 keeps the displayed train number *8-1791*. Q18 addresses Malo but then asks what Malo proposes. The practice question asks about the first speaker, who actually makes the invitation. Q19 restores *Qu’ont fait ces personnes ?* Q20 keeps the name *Blanche Maison* as printed. Test 25 Q21 clarifies the broken ending: *la neige a interrompu le trafic*. Q22’s *Saint-Mandé*, *revenu* and *est-elle difficile* are likely readings. Test 4 Q23 confirms *le meilleur chasseur*.
 
 **Q24–Q28.** Q24 reads *secteur textile* for a garbled phrase. The key applies to the original aim of Le Relais, while the question sounds more general. In Q25 the book title is restored, but the sentences about finding a path and about power break down. The double negative about power is as printed; don’t rely on it to decide what the author believes. Pauses mark gaps rather than invented endings. In Q26 the name before *utilise désormais* and part of the smartphone instructions are unclear. The reading keeps the reference to three minutes without guessing what the user does on the phone. Test 3 Q27 clarifies the reference to men and women. Q28 retains the school name *Roosevelt* as shown, though the name is uncertain.
 
@@ -1341,7 +1341,7 @@ The Série 27 screen recording has no audio track. Practice voices read the Fren
 
 **Madame Leroy :** Allô, bonjour, je suis madame Leroy. J’ai passé une commande de vêtements par téléphone il y a dix jours avec une livraison à domicile et pourtant rien n’est arrivé pour l’instant.
 
-**Conseiller :** Donnez-moi votre numéro client Blanche Maison, s’il vous plaît, je vais vérifier. Ah, en effet, la livraison n’a pas été faite. La neige a retenu le transporteur. Il ne pourra livrer que demain.
+**Conseiller :** Donnez-moi votre numéro client Blanche Maison, s’il vous plaît, je vais vérifier. Ah, en effet, la livraison n’a pas été faite. La neige a interrompu le trafic. Le transporteur ne pourra vous livrer que demain.
 
 **Question 20.** Pourquoi y a-t-il un retard de livraison ?
 
@@ -1352,7 +1352,7 @@ The Série 27 screen recording has no audio track. Practice voices read the Fren
 
 **Mrs Leroy:** Hello, this is Mrs Leroy. I ordered some clothes by phone ten days ago for home delivery, but nothing’s arrived yet.
 
-**Customer service agent:** Please give me your Blanche Maison customer number. I’ll check. Ah, you’re right, the delivery hasn’t been made. The snow has held up the carrier. He won’t be able to deliver until tomorrow.
+**Customer service agent:** Please give me your Blanche Maison customer number. I’ll check. Ah, you’re right, the delivery hasn’t been made. Snow has brought traffic to a halt. The carrier won’t be able to deliver to you until tomorrow.
 
 **Question 20.** Why has the delivery been delayed?
 
@@ -1370,7 +1370,7 @@ The Série 27 screen recording has no audio track. Practice voices read the Fren
 
 **Answer: A**
 
-**A.** The employee traces the delay to *la neige*: the snow has held up the carrier, who can’t deliver until tomorrow. **It’s the journey by road that’s been disrupted.** The answer describes the effect of the weather on traffic.
+**A.** *La neige a interrompu le trafic* means “Snow has brought traffic to a halt.” **The delivery van can’t get through.** The answer describes the same problem in different words: *la circulation routière est coupée*.
 
 **B.** The employee finds the order and can give a new delivery time. It’s late, not unaccounted for.
 
@@ -1389,7 +1389,7 @@ The Série 27 screen recording has no audio track. Practice voices read the Fren
 | à domicile | to your home |
 | pourtant | and yet |
 | pour l’instant | so far |
-| retenir | to hold up here |
+| interrompre le trafic | to bring traffic to a halt |
 | un transporteur | a carrier |
 | ne… que demain | not until tomorrow |
 
@@ -1397,7 +1397,7 @@ The Série 27 screen recording has no audio track. Practice voices read the Fren
 
 **Wait for the person with the answer.** Madame Leroy can tell you how long she’s waited. Only after *je vais vérifier* do you hear what caused the wait.
 
-**Listen for a cause and its effect.** You hear weather in the call and traffic in the answers. Think of a delivery van that can’t get through. What would you tell the next driver about the road?
+**Listen for a cause and its effect.** The agent says *la neige* first. What did the snow do? Match *interrompu le trafic* in the call to *la circulation routière est coupée* in the answer.
 
 ## Test 14 · Q19 — En sortant, deux avis
 
@@ -2419,7 +2419,7 @@ B. C’est vrai, j’aime bien cette salle.
 
 C. D’accord, approchons-nous de l’écran.
 
-D. Non, les acteurs sont peu produits.
+D. Non. Les acteurs sont peu connus.
 
 </details>
 
@@ -2436,7 +2436,7 @@ B. That’s true, I like this theatre.
 
 C. OK, let’s move closer to the screen.
 
-D. No, the actors are rarely produced.
+D. No. The actors aren’t very well known.
 
 </details>
 
@@ -2448,7 +2448,7 @@ D. No, the actors are rarely produced.
 | A | Attends, ça vient juste de commencer. | Wait, it’s only just started. |
 | B | C’est vrai, j’aime bien cette salle. | That’s true, I like this theatre. |
 | C | D’accord, approchons-nous de l’écran. | OK, let’s move closer to the screen. |
-| D | Non, les acteurs sont peu produits. | No, the actors are rarely produced. |
+| D | Non. Les acteurs sont peu connus. | No. The actors aren’t very well known. |
 
 **Answer: A**
 
@@ -2458,7 +2458,7 @@ D. No, the actors are rarely produced.
 
 **C.** Moving closer would help if they couldn’t see. It takes them further into the theatre when the suggestion was to leave.
 
-**D.** The wording about the actors is unclear even in French. It gives no clear reason to stay or to leave. Don’t learn *peu produits* as a way to describe acting.
+**D.** *Peu connus* tells you the actors aren’t famous. That doesn’t give someone who’s bored a reason to stay.
 
 </details>
 

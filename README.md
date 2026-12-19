@@ -668,7 +668,7 @@ At zero the simulation ends and only submitted answers count.
 Each question allows one full playback at normal speed, even after a refresh.
 The server delivers the saved MP3 or device speech only after claiming that
 play. Simulation never prepares audio or exposes a reusable recording link.
-The 15-second answer timer starts after playback, including the final pause.
+The 12-second answer timer starts after playback, including the final pause.
 This is a simulation rule, not a published TCF Canada time limit.
 At zero, the simulation saves your
 selection or marks the question **Sans réponse**, then moves on. You can

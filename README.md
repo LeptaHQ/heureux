@@ -550,8 +550,8 @@ Test 22 (Série 19), Test 23 (Série 18), Test 24 (Série 17), Test 25 (Série 1
 Test 26 (Série 15), Test 27 (Série 14), Test 28 (Série 13), Test 29 (Série 12),
 Test 30 (Série 11), Test 31 (Série 10), Test 32 (Série 9), Test 33 (Série 8),
 Test 34 (Série 7), Test 35 (Série 5), Test 36 (Série 4), Test 37 (Série 3),
-Test 38 (Série 2), Test 39 (Série 1), Test 40 (Série 43), Test 41 (Série 6)
-and Test 42 (Série 41).
+Test 38 (Série 2), Test 39 (Série 1), Test 40 (Série 43), Test 41 (Série 6),
+Test 42 (Série 41) and Test 43 (Série 42).
 All notebooks run from Q39 to Q1 for review.
 Heureux presents questions, results and bookmarks from Q1 to Q39.
 Keep the original numbers, quick-review rows, numbered prompts, four
@@ -565,14 +565,14 @@ unavailable, Play uses the device voice. Both support speed, pause, restart
 and stop. Speaker labels are displayed but not read aloud. Keep
 editorial notes and fragments after the question out of both transcripts.
 
-For spoken options (Tests 1, 3, 11, 16, 22, 23, 27, 28, 31, 36 and 38 Q1–Q9; Test 2 Q1–Q6 and Q8; Tests 4, 6, 8, 15, 17, 19, 24 and 39 Q1–Q8;
+For spoken options (Tests 1, 3, 11, 16, 22, 23, 27, 28, 31, 36 and 38 Q1–Q9; Test 2 Q1–Q6 and Q8; Tests 4, 6, 8, 15, 17, 19, 24, 39 and 43 Q1–Q8;
 Tests 5, 20 and 30 Q1–Q6; Tests 7, 13, 14, 21, 26, 34, 37 and 42 Q1–Q7; Tests 9, 10, 12, 18, 25, 29, 32, 33 and 41 Q1–Q10;
 Tests 35 and 40 Q1–Q11), the gold button reads A–D in order.
 The importer checks both languages against the choices table,
 then uses that table alone for playback and correction. Only the letters
 appear on the buttons until correction. The supplied illustrations in
 `study/static/study/images/` cover Q1 in Tests 1, 7, 14, 21 and 25, Q1–Q3 in Tests 2, 6,
-8, 28 and 38, Q1, Q2 and Q5 in Test 3, Q1–Q2 in Tests 9, 12, 16, 17, 22, 23, 26, 29, 30, 34, 36, 37, 39, 40, 41 and 42, Q1–Q4 in Tests 10, 18, 24, 27 and 31,
+8, 28 and 38, Q1, Q2 and Q5 in Test 3, Q1–Q2 in Tests 9, 12, 16, 17, 22, 23, 26, 29, 30, 34, 36, 37, 39, 40, 41, 42 and 43, Q1–Q4 in Tests 10, 18, 24, 27 and 31,
 Q1–Q5 in Tests 15 and 33 and Q1–Q8 in Test 35. Test 15 Q3 reuses the winter scene from Test 3 Q2.
 Test 11 Q1 and Test 13 Q2 reuse the market scene from Test 6 Q2.
 Test 13 Q1 reuses the gym reception desk from Test 2 Q1.
@@ -604,6 +604,9 @@ the restaurant from Test 12 Q2.
 Test 42 opens with two people sharing an umbrella and two diners looking
 at menus. Q3 and Q8 include the narrator’s instructions. Q8 has written
 choices despite the four-proposition label below the transcript.
+Test 43 opens at a bakery. Q2 reuses the restaurant picture from Test 42
+with different spoken options. The narrator gives instructions in Q3
+and Q9; written choices start at Q9.
 Test 4 Q1 and Test 5 Q1–Q4 use original Heureux practice illustrations
 because the source did not include the pictures.
 Test 2 Q2–Q3, Test 3 Q1–Q2, Test 15 Q3–Q5, Test 17 Q1–Q2, Test 18 Q1 and Q3,
@@ -711,6 +714,12 @@ chimiques* means using less chemical fertilizer, not necessarily none.
 Test 42 Q17 restores *par un ami de mon père* in Test 2 Q17. Q25 and Q30
 clarify *je déteste les conflits* and *on souhaite leur donner* in Test 14.
 Q39 swaps A and B compared with Tests 11, 16 and 23; C is still correct.
+Test 43 Q18 keeps the keyed B but corrects the direction of the visit:
+Julie says *Viens chez moi*. The notebook preserves the printed B and its
+translation. Q29 and Q30 restore *ont foré* and *mon film* in Test 2.
+The actor describes a motorcycle accident in Test 2 and a car accident
+in Test 43. France Inter’s programme listings clarify the names in
+Q23 and Q29 of both tests.
 Keep personal answer annotations out of the shared notebooks.
 
 Each `test_NN.voices.json` beside a CO notebook assigns French voice roles

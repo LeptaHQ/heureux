@@ -9,6 +9,10 @@ Listen once before opening the transcript. Pick A, B, C or D and try to name the
 
 In Q17 the reply to *Comment tu as trouvé ce stage ?* starts mid-sentence on the card. Test 42 Q17 supplies the missing words: *Par un ami de mon père* (“Through a friend of my father’s”).
 
+In Q23, [France Inter’s report on the bike tracker](https://www.radiofrance.fr/franceinter/podcasts/l-esprit-d-initiative/geolocaliser-son-velo-en-cas-de-vol-5043996) identifies Alexandre Luternauer, Gabriel Marsili and the Autonomy trade show. In Q29, [the original programme](https://www.radiofrance.fr/franceinter/podcasts/les-savanturiers/le-rechauffement-climatique-peut-il-faire-apparaitre-de-nouveaux-virus-9264791) is *Les Savanturiers* with Fabienne Chauvière. Test 43 Q29 supplies the missing verb *ont foré*.
+
+In Q30, Test 43 Q30 clarifies *mon film*. Here the actor has a motorcycle accident; in the other version it’s a car accident.
+
 </details>
 
 ## Test 2 · Quick review
@@ -707,7 +711,7 @@ And finding that black holes really do behave this way confirms the value of sci
 
 **Acteur :** Oui en fait j’ai toujours voulu le faire. Puis il se trouve que j’ai fait des écoles, conservatoires, comme vous le savez, la comédie française. Et puis le théâtre m’a ouvert ses bras. Et puis ensuite le cinéma.
 
-Et quand c’est facile comme ça, quand ça marche, on se dit bon on se laisse aller, moi j’étais porté. Et puis je me disais un jour il va falloir que je le fasse quand même en film. Et puis comme une espèce de… presque de fainéantise quoi. Je le ferai demain.
+Et quand c’est facile comme ça, quand ça marche, on se dit bon on se laisse aller, moi j’étais porté. Et puis je me disais un jour il va falloir que je le fasse quand même, mon film. Et puis comme une espèce de… presque de fainéantise quoi. Je le ferai demain.
 
 Un jour, j’ai eu un accident de moto et j’ai eu très peur. En revenant chez moi, en sortant de l’hôpital, je me suis dit que j’aurais pu mourir et que je n’aurais jamais fait ce que j’avais envie de faire.
 
@@ -722,7 +726,7 @@ Un jour, j’ai eu un accident de moto et j’ai eu très peur. En revenant chez
 
 **Actor:** Well, actually, I’ve always wanted to do it. As it happens, I went to drama schools, conservatories, and, as you know, the Comédie-Française. Then the theatre welcomed me with open arms. And after that, so did the film world.
 
-And when things come that easily, when everything’s going well, you think, well, you just go with the flow. I was swept along by it all. I kept telling myself, “One day I really will have to get around to directing a film.” And then there was a sort of… almost laziness, I suppose. “I’ll do it tomorrow.”
+And when things come that easily, when everything’s going well, you think, well, you just go with the flow. I was swept along by it all. I kept telling myself, “One day I really will have to get around to making my film.” And then there was a sort of… almost laziness, I suppose. “I’ll do it tomorrow.”
 
 One day, I had a motorcycle accident and it really scared me. On my way home from the hospital, I thought, “I could have died, and I would never have done what I really wanted to do.”
 
@@ -779,13 +783,13 @@ One day, I had a motorcycle accident and it really scared me. On my way home fro
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Éric :** L’actualité des sciences, les aventuriers à présent. Bonjour Fabienne Sauvière.
+**Éric :** L’actualité des sciences, Les Savanturiers à présent. Bonjour Fabienne Chauvière.
 
-**Fabienne :** Bonjour Eric.
+**Fabienne :** Bonjour Éric.
 
 **Éric :** Avec une première question liée à l’actualité pour commencer. Le réchauffement climatique peut-il faire apparaître de nouveaux virus ?
 
-**Fabienne :** Le nouveau coronavirus, Éric, n’est pas rassurant, mais d’autres virus pourraient faire leur apparition. Des chercheurs… des glaciers de l’Himalaya. L’article n’est pas encore publié, mais on sait qu’ils ont trouvé 33 virus, dont 28 inconnus, dans de la glace vieille de 15 000 ans.
+**Fabienne :** Le nouveau coronavirus, Éric, n’est pas rassurant, mais d’autres virus pourraient faire leur apparition. Des chercheurs ont foré des glaciers de l’Himalaya. L’article n’est pas encore publié, mais on sait qu’ils ont trouvé 33 virus, dont 28 inconnus, dans de la glace vieille de 15 000 ans.
 
 **Éric :** Donc c’est une raison supplémentaire de redouter la fonte des glaces ?
 
@@ -798,13 +802,13 @@ One day, I had a motorcycle accident and it really scared me. On my way home fro
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Éric:** Science news, and now the adventurers. Hello, Fabienne Sauvière.
+**Éric:** And now for science news with Les Savanturiers. Hello, Fabienne Chauvière.
 
 **Fabienne:** Hello, Éric.
 
 **Éric:** Let’s start with a question about something in the news. Could global warming cause new viruses to appear?
 
-**Fabienne:** The new coronavirus is worrying enough, Éric, but other viruses could emerge. The researchers’ article on Himalayan glaciers hasn’t been published yet, but we know they found 33 viruses, 28 of them previously unknown, in ice that was 15,000 years old.
+**Fabienne:** The new coronavirus is worrying enough, Éric, but other viruses could emerge. Researchers drilled into glaciers in the Himalayas. Their article hasn’t been published yet, but we know they found 33 viruses, 28 of them previously unknown, in ice that was 15,000 years old.
 
 **Éric:** So that’s one more reason to fear the melting of the ice?
 
@@ -832,7 +836,7 @@ One day, I had a motorcycle accident and it really scared me. On my way home fro
 
 **C.** The researchers have already found viruses in ancient ice. That discovery doesn’t tell us that warming will make research easier worldwide.
 
-**D.** *Il* refers to *le réchauffement climatique*. D says drilling would make warming happen faster. The journalist never makes that claim.
+**D.** *Des chercheurs ont foré* means researchers drilled into the ice. That’s how they found the viruses. The journalist never says drilling speeds up global warming.
 
 </details>
 
@@ -840,7 +844,7 @@ One day, I had a motorcycle accident and it really scared me. On my way home fro
 
 | Français | English in context |
 | --- | --- |
-| les aventuriers | the adventurers |
+| forer / un forage | to drill / drilling |
 | à présent / jusqu’à présent | now / until now |
 | faire son apparition | to appear, to emerge |
 | 33 virus, dont 28 inconnus | 33 viruses, 28 of which were previously unknown |
@@ -1218,7 +1222,7 @@ We are what we do, that’s true, but… isn’t that too high a price to pay?
 
 **Reportage :** 400 000 vélos sont volés chaque année en France et seulement 3 % sont restitués à leurs propriétaires. Beaucoup de cyclistes renoncent du coup à en acheter un de peur de se le faire voler.
 
-C’est pourquoi plusieurs constructeurs se sont succédés sur le stand d’Alexandre Luther Noer et Gabriel Marsili, deux jeunes diplômés de l’école d’informatique Epitech qui avaient un stand au dernier salon autonomie qui s’est tenu à Paris il y a quelques jours.
+C’est pourquoi plusieurs constructeurs se sont succédé sur le stand d’Alexandre Luternauer et Gabriel Marsili, deux jeunes diplômés de l’école d’informatique Epitech qui avaient un stand au dernier salon Autonomy qui s’est tenu à Paris il y a quelques jours.
 
 Ils voulaient voir les premiers prototypes de leur tracker, cette innovation qui permet de géolocaliser en toute discrétion un vélo volé.
 
@@ -1231,7 +1235,7 @@ Ils voulaient voir les premiers prototypes de leur tracker, cette innovation qui
 
 **Reporter:** Every year, 400,000 bicycles are stolen in France, and only 3% are returned to their owners. As a result, many cyclists decide against buying a bike for fear of having it stolen.
 
-That’s why several manufacturers came one after another to the booth of Alexandre Luther Noer and Gabriel Marsili, two recent graduates of the Epitech computer science school. The pair were exhibiting at the latest Autonomie trade show, held in Paris a few days ago.
+That’s why several manufacturers came one after another to the booth of Alexandre Luternauer and Gabriel Marsili, two recent graduates of the Epitech computer science school. The pair were exhibiting at the latest Autonomy trade show, held in Paris a few days ago.
 
 The manufacturers wanted to see the first prototypes of the graduates’ tracker, an invention that makes it possible to discreetly locate a stolen bicycle.
 

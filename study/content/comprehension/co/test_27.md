@@ -31,7 +31,7 @@ The Série 14 recording shows the questions but has no sound. Practice voices re
 
 **Q9–Q17.** Other versions help resolve *à cette heure-là* (Test 20 Q6), *service des inscriptions* (Test 19 Q9), *Paris-Bercy* (Test 13 Q13), *l’île principale* (Test 24 Q13) and *les toiles* (Test 12 Q15). The Seychelles card says “Question 14” inside Q13. It’s Q13, and unlike Tests 21 and 24, this version never says the offer is unaffordable. In Q14 the masculine question and choices identify the visitor. Q15 keeps the displayed *Marc Pitot* and *Infologues*, though Test 7 Q15 has *Marc Ito* and *InfoLog*. Q16’s obscured word is read as *public*. Q17 uses *gentil* for Gilles and *amie* for the person he addresses as *confiante*.
 
-**Q18–Q28.** In Q18, *sous vos jambes* is odd but visible. Charles’s final *prendre les projets* is unclear; *prendre du repos* is a possible reading, not a verified quotation. Q20’s *quel jour* is read as *quel temps*. A is printed without *plus*; its English gives the intended comparison. Q22’s repeated *là* is read once. Q24 spells the name both *Cattel* and *Kattel*; the reading follows the question. Tests 15 and 20 help restore Q25’s school introduction and the example of a pupil working with a text. Q28 restores *où il s’arrête* and *à l’ordre du jour*.
+**Q18–Q28.** In Q18, *sous vos jambes* is odd but visible. Charles’s final *prendre les projets* is unclear; *prendre du repos* is a possible reading, not a verified quotation. Q20’s card says *quel jour* and omits *plus* in A. The same exchange in Test 33 Q20 confirms *quel temps* and *Il fait plus beau qu’hier*. Q22’s repeated *là* is read once. Q24 spells the name both *Cattel* and *Kattel*; the reading follows the question. Tests 15 and 20 help restore Q25’s school introduction and the example of a pupil working with a text. Q28 restores *où il s’arrête* and *à l’ordre du jour*.
 
 **Q29–Q30.** Q29’s *personnalités totalement gratuites* and *hospitalité des banques* don’t make sense in context. The reading keeps free lodging and cultural exchange without guessing who offers the accommodation. The founder’s aim is paraphrased. In Q30 the remarks about traffic, the metro, the power going out and the final comment about the car are reconstructed around *courant*, *attendre que ça revienne* and the marked choice. The unusual *deux quarts d’heure* is as displayed.
 
@@ -1461,14 +1461,14 @@ The Série 14 recording shows the questions but has no sound. Practice voices re
 
 | | Français | English |
 | --- | --- | --- |
-| A | Il fait beau qu’hier. | The weather is nicer than yesterday. |
+| A | Il fait plus beau qu’hier. | The weather is nicer than yesterday. |
 | B | Il fait plus mauvais qu’hier. | The weather is worse than yesterday. |
 | C | Il pleut plus qu’hier. | It’s raining more than yesterday. |
 | D | Il y a moins de soleil qu’hier. | There’s less sunshine than yesterday. |
 
 **Answer: A**
 
-**A.** Yesterday it rained all day. Today it’s cold but sunny and dry, and *j’aime mieux* means “I prefer it.” **The speakers think today’s weather is better than yesterday’s.** The printed French is missing *plus*: say *Il fait plus beau qu’hier*.
+**A.** Yesterday it rained all day. Today it’s cold but sunny, and *j’aime mieux ce froid sec* means “I prefer this dry cold.” That’s why *Il fait plus beau qu’hier* fits: **the weather is nicer today, even though it’s cold.**
 
 **B.** The first complaint is about the cold. By the end they’ve compared the two days and prefer today.
 
@@ -1496,7 +1496,7 @@ The Série 14 recording shows the questions but has no sound. Practice voices re
 
 **Give each day its own weather symbol.** Put the rain under *hier* and the sun under *ce matin*. Add a cold thermometer to today without moving the rain.
 
-**Use *mieux* to restore the comparison.** Say *j’aime mieux aujourd’hui* and then *il fait plus beau qu’hier*. Both point in the same direction. Learn the complete comparative, not the missing word on the card.
+**Listen for the change after *mais*.** If you stop at *quel froid !*, you might think today is worse. *Mais au moins, il y a du soleil* gives you the upside, and *j’aime mieux* tells you which day wins.
 
 ## Test 27 · Q19 — Un appel à Madame Tremblay
 

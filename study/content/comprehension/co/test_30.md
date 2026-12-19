@@ -45,7 +45,7 @@ The Série 11 screen recording shows the expanded cards but has no audio track. 
 
 **Q33–Q35.** Q33 reads *un grossiste en Midi-Pyrénées* for the unclear *un gros système midi-pyrénée*. We give *Les quoi ?* to a second voice, though the presenter might be asking the question herself. Q34 follows Test 11 Q35 for the grey stone buildings, the convent, the remark about its condition and the cities. The exact quotation and *Détroit* are uncertain. Q35 reads *têtes d’affiche* and, less certainly, *on ne fait pas assez attention à l’artistique*.
 
-**Q36–Q39.** Q36 uses the label *meilleur avant* (“best before”) for the card’s *meilleure avant*. Test 24 Q37 says *date d’expiration* instead and supports reading *insalubre* (“unsafe”) for *insoluble*. Q37 follows Test 7 Q37 for *l’appât du gain* and *voie*. Q38 keeps the card’s spelling *Dupuis* and reads CO₂ as *CO deux*. In Q39, *femelles* comes from the choice; the researcher describes what attracts the male cells.
+**Q36–Q39.** Q36 uses the label *meilleur avant* (“best before”) for the card’s *meilleure avant*. Test 24 Q37 says *date d’expiration* instead and supports reading *insalubre* (“unsafe”) for *insoluble*. Q37 follows Test 7 Q37 for *l’appât du gain* and *voie*. Q38 uses *Libération*’s spelling *Gérard Dupuy* for the printed *Dupuis*, as in Tests 6 and 33, and reads CO₂ as *CO deux*. In Q39, *femelles* comes from the choice; the researcher describes what attracts the male cells.
 
 </details>
 
@@ -187,9 +187,9 @@ The Série 11 screen recording shows the expanded cards but has no audio track. 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Journaliste :** Les pays européens sont presque tous d’excellents élèves de l’écologie. « Est-ce une bonne nouvelle ? » s’interroge Le Figaro. Pas si sûr. L’Europe, dit Gérard Dupuis dans Libération, ne paraît vertueuse que parce que son double décimètre était truqué. Les quotas de rejet de CO deux fixés à l’avance ont été calculés de manière à ne pas trop effaroucher les industriels. Du coup, ils ne servaient à rien.
+**Journaliste :** Les pays européens sont presque tous d’excellents élèves de l’écologie. « Est-ce une bonne nouvelle ? » s’interroge Le Figaro. Pas si sûr. L’Europe, dit Gérard Dupuy dans Libération, ne paraît vertueuse que parce que son double décimètre était truqué. Les quotas de rejet de CO deux fixés à l’avance ont été calculés de manière à ne pas trop effaroucher les industriels. Du coup, ils ne servaient à rien.
 
-**Journaliste :** Mais, reconnaît Gérard Dupuis, il serait tout aussi erroné, à l’inverse, d’avoir des exigences drastiques mais irréalistes. Les industriels savent d’ailleurs agiter un épouvantail efficace. La méthode la plus simple pour arriver à une absence complète de pollution, c’est de fermer une usine et de la délocaliser sous d’autres cieux. Ce n’est pas toujours une menace en l’air.
+**Journaliste :** Mais, reconnaît Gérard Dupuy, il serait tout aussi erroné, à l’inverse, d’avoir des exigences drastiques mais irréalistes. Les industriels savent d’ailleurs agiter un épouvantail efficace. La méthode la plus simple pour arriver à une absence complète de pollution, c’est de fermer une usine et de la délocaliser sous d’autres cieux. Ce n’est pas toujours une menace en l’air.
 
 **Question 38.** D’après le journaliste, en quoi les bons résultats européens en matière d’écologie sont-ils contestables ?
 
@@ -198,9 +198,9 @@ The Série 11 screen recording shows the expanded cards but has no audio track. 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Journalist:** Almost all European countries get top marks for their environmental record. “Is that good news?” asks Le Figaro. Not necessarily. Europe only looks virtuous, says Gérard Dupuis in Libération, because the ruler used to measure its performance was rigged. The limits on CO₂ emissions were set in advance at levels that wouldn’t alarm industry too much. As a result, they served no purpose.
+**Journalist:** Almost all European countries get top marks for their environmental record. “Is that good news?” asks Le Figaro. Not necessarily. Europe only looks virtuous, says Gérard Dupuy in Libération, because the ruler used to measure its performance was rigged. The limits on CO₂ emissions were set in advance at levels that wouldn’t alarm industry too much. As a result, they served no purpose.
 
-**Journalist:** But, Gérard Dupuis acknowledges, going to the opposite extreme and setting drastic but unrealistic requirements would be just as misguided. Industrialists know how to play on a very real fear. The easiest way to eliminate pollution altogether is to close a factory and move it somewhere else. That isn’t always an empty threat.
+**Journalist:** But, Gérard Dupuy acknowledges, going to the opposite extreme and setting drastic but unrealistic requirements would be just as misguided. Industrialists know how to play on a very real fear. The easiest way to eliminate pollution altogether is to close a factory and move it somewhere else. That isn’t always an empty threat.
 
 **Question 38.** According to the journalist, what makes Europe’s good environmental results open to question?
 

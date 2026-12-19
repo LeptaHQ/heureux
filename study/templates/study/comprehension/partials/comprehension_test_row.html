@@ -33,15 +33,15 @@ by the written and oral comprehension pages.
         {% else %}
           <span class="table-cell-empty">—</span>
         {% endif %}
+        {% if test.is_accessible and not test.active_simulation %}
+          <a class="icon-button" href="{% url 'study:listening_quick_review' test.slug %}"
+             title="Quick review" aria-label="Quick review · {{ test.title }}">
+            {% include "study/shared/partials/ui_icon.html" with name="book-open" only %}
+          </a>
+        {% endif %}
       </div>
     {% endif %}
     <div class="ce-group-test-row__progress-cell">
-      {% if test.mode == "orale" and test.is_accessible and not test.active_simulation %}
-        <a class="icon-button" href="{% url 'study:listening_quick_review' test.slug %}"
-           title="Quick review" aria-label="Quick review · {{ test.title }}">
-          {% include "study/shared/partials/ui_icon.html" with name="book-open" only %}
-        </a>
-      {% endif %}
       {% if test and not test.is_active or test and not test.is_published and test.is_accessible %}
         <span class="ce-group-test-row__progress-copy">
           {% if not test.is_active %}Archivé{% else %}Indisponible{% endif %}

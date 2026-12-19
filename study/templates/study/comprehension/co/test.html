@@ -8,7 +8,6 @@
         <h1>{{ test.title }}</h1>
         {% if questions or test.active_simulation %}
           {% listening_retry test %}
-          {% include "study/comprehension/partials/comprehension_completion_form.html" %}
         {% endif %}
         {% if questions and french_audio_enabled %}
           <button class="icon-button" type="button" data-co-series data-eo3-series-toggle data-annotation-exclude
@@ -44,18 +43,6 @@
                 {% if test.active_attempt %}Continuer · {{ test.active_attempt.current_question|stringformat:"02d" }}{% elif test.latest_attempt %}Refaire le test{% else %}Pratiquer ce test{% endif %}
               </button>
             </form>
-            {% if test.active_attempt %}
-              <details class="ce-restart">
-                <summary class="icon-button" aria-label="Recommencer l’entraînement" title="Recommencer l’entraînement">
-                  {% include "study/shared/partials/ui_icon.html" with name="reset" only %}
-                </summary>
-                <p>La tentative en cours sera abandonnée.</p>
-                <form method="post" action="{% url test.start_route test.slug %}">
-                  {% csrf_token %}
-                  <button class="btn btn--sm" name="action" value="restart">Confirmer</button>
-                </form>
-              </details>
-            {% endif %}
           </div>
           {% if test.active_attempt %}
             <label>{{ test.active_answered_count }} sur {{ test.attempt_question_count }} terminées
@@ -70,6 +57,21 @@
         {% include "study/comprehension/co/partials/simulation_action.html" %}
         <p>35 min · Une écoute par question. Correction à la fin.</p>
       </section>
+      <div class="co-actions co-cover__status">
+        {% if test.active_attempt and not test.active_simulation %}
+          <details class="ce-restart">
+            <summary class="icon-button" aria-label="Recommencer l’entraînement" title="Recommencer l’entraînement">
+              {% include "study/shared/partials/ui_icon.html" with name="reset" only %}
+            </summary>
+            <form method="post" action="{% url test.start_route test.slug %}">
+              {% csrf_token %}
+              <p>La tentative en cours sera abandonnée.</p>
+              <button class="btn btn--sm" name="action" value="restart">Confirmer</button>
+            </form>
+          </details>
+        {% endif %}
+        {% include "study/comprehension/partials/comprehension_completion_form.html" %}
+      </div>
     {% endif %}
   </header>
   {% if questions %}

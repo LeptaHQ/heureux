@@ -12376,9 +12376,10 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         )
         progress = first_row.locator(".ce-group-test-row__progress-cell")
         actions = first_row.locator(".ce-group-test-row__actions")
-        expect(progress.get_by_role("link", name="Quick review")).to_be_visible()
         modes = first_row.locator(".ce-group-test-row__modes")
         expect(modes.get_by_role("button")).to_have_text(["Pratique", "Simulation"])
+        expect(modes.get_by_role("link", name="Quick review")).to_be_visible()
+        expect(progress.get_by_role("link")).to_have_count(0)
         expect(actions.get_by_role("link")).to_have_count(0)
         expect(actions.get_by_role("checkbox")).to_be_visible()
         expect(first_row.locator(".ce-group-test-row__status-cell")).to_have_text("En cours")
@@ -12409,6 +12410,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(progress_copy).to_have_text("3/31")
         copy_box = progress_copy.bounding_box()
         bar_box = progress_bar.bounding_box()
+        self.assertLess(progress.bounding_box()["width"], modes.bounding_box()["width"])
+        self.assertLess(bar_box["width"], actions.bounding_box()["width"])
         self.assertGreaterEqual(bar_box["x"], copy_box["x"] + copy_box["width"])
         self.assertLessEqual(
             abs(
@@ -16655,11 +16658,16 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             batch.locator(":scope > summary").click()
             expect(row.get_by_role("button", name="Pratique : Test 1 · Continuer à la question 3")).to_be_visible()
             expect(row.get_by_role("button", name="Simulation : Test 1")).to_be_visible()
-            expect(row.get_by_role("link", name="Quick review")).to_be_visible()
+            review = row.locator(".ce-group-test-row__modes").get_by_role("link", name="Quick review")
+            expect(review).to_be_visible()
             expect(row.get_by_role("button", name="À refaire")).to_be_visible()
-            for width in (1280, 768, 540, 521, 450, 390, 320):
+            for width in (1280, 768, 701, 540, 521, 450, 390, 320):
                 self.page.set_viewport_size({"width": width, "height": 844})
                 self.assert_no_horizontal_overflow()
+                box = review.bounding_box()
+                actions = row.locator(".ce-group-test-row__actions button").first.bounding_box()
+                self.assertLessEqual(box["x"] + box["width"], actions["x"], (mode, width))
+                self.assertGreater(row.get_by_role("progressbar").bounding_box()["width"], 0, (mode, width))
                 self.assertTrue(row.evaluate("""row => {
                     const controls = [...row.querySelectorAll('button, .icon-button')];
                     return controls.every(control => {
@@ -16697,6 +16705,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(self.page.locator(".ce-results-hero")).to_contain_text("Simulation terminée")
         expect(self.page.locator(".ce-results-hero")).to_contain_text("39 sans réponse")
 
+    @override_settings(FRENCH_AUDIO_ENABLED=True)
     def test_listening_test_header_keeps_resume_and_simulation_beside_progress(self):
         test = factories.make_comprehension_test(mode=ComprehensionMode.ORALE, question_count=39)
         factories.make_comprehension_attempt(user=self.user, test=test, answered_questions=2)
@@ -16709,8 +16718,19 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.assertLessEqual(cover.bounding_box()["height"], 110)
         self.assertAlmostEqual(resume.bounding_box()["y"], simulation.bounding_box()["y"], delta=2)
 
-        self.page.set_viewport_size({"width": 320, "height": 568})
         restart = cover.get_by_label("Recommencer l’entraînement")
+        for width in (1280, 930, 768, 390, 320):
+            self.page.set_viewport_size({"width": width, "height": 844})
+            header = cover.bounding_box()
+            audio = cover.locator("[data-co-series]").bounding_box()
+            reset = restart.bounding_box()
+            status = cover.get_by_role("checkbox").bounding_box()
+            self.assertLessEqual(audio["x"] + audio["width"], reset["x"])
+            self.assertLess(reset["x"] + reset["width"], status["x"])
+            self.assertAlmostEqual(reset["y"], status["y"], delta=1)
+            self.assertAlmostEqual(reset["width"], status["width"], delta=1)
+            self.assertAlmostEqual(status["x"] + status["width"], header["x"] + header["width"], delta=1)
+            self.assert_no_horizontal_overflow()
         restart.click()
         expect(cover.get_by_role("button", name="Confirmer")).to_be_visible()
         self.assert_no_horizontal_overflow()

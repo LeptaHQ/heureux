@@ -26,7 +26,7 @@
 .co-heading h1, .co-heading h2, .co-cover h1 { margin: 0; }
 .co-cover {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr)) auto;
   gap: .75rem 1rem;
   padding-bottom: .75rem;
   border-bottom: 1px solid var(--co-line);
@@ -38,13 +38,26 @@
   font-size: .85rem;
   line-height: 1.4;
 }
-.co-cover section:last-child { text-align: right; }
+.co-cover section:last-of-type { text-align: right; }
 .co-history { margin-top: 1.5rem; }
 .co-actions { flex-wrap: wrap; }
 .co-practice label { display: flex; align-items: center; gap: .5rem; }
 .co-practice progress { max-width: 6rem; }
-.co-practice summary { width: 2rem; height: 2rem; list-style: none; }
-.co-practice summary::-webkit-details-marker { display: none; }
+.co-cover__status { position: relative; place-self: start end; flex-wrap: nowrap; }
+.co-cover summary { list-style: none; }
+.co-cover summary::-webkit-details-marker { display: none; }
+.co-cover .ce-restart form {
+  position: absolute;
+  z-index: 3;
+  top: calc(100% + .35rem);
+  right: 0;
+  width: min(15rem, 80vw);
+  padding: .75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--card-radius);
+  background: var(--surface);
+}
+.co-cover .ce-restart p { margin: 0 0 .5rem; }
 @media (min-width: 851px) {
   .co-practice { text-align: center; }
   .co-practice .co-actions, .co-practice label { justify-content: center; }
@@ -55,7 +68,6 @@
 .co-test-sessions { font-variant-numeric: tabular-nums; }
 @media (pointer: coarse) {
   .co-test-table .btn, .co-cover .btn { min-height: 44px; }
-  .co-practice summary { width: 44px; height: 44px; }
 }
 @media (max-width: 520px) {
   .co-test-table .btn span { display: none; }
@@ -108,6 +120,7 @@
 .co-index tbody th { padding: 0; }
 .co-index td { padding: 0 .4rem; }
 .co-index .t1-table__actions { gap: .2rem; }
+.co-cover :is(.icon-button, .comprehension-completion-check),
 .co-index .comprehension-completion-check,
 .co-index .question-study__button {
   min-width: 0;
@@ -117,15 +130,15 @@
   margin: 0;
   padding: 0;
 }
-.co-index .comprehension-completion-check { flex-basis: auto; }
-.co-index .comprehension-completion-check button::before {
+:is(.co-cover, .co-index) .comprehension-completion-check { flex-basis: auto; }
+:is(.co-cover, .co-index) .comprehension-completion-check button::before {
   box-sizing: border-box;
   width: 100%;
   height: 100%;
 }
 .co-index .question-study__icon { background: transparent; }
 .co-index .question-study__icon svg,
-.co-index .comprehension-completion-check .ui-icon { width: .9rem; height: .9rem; }
+:is(.co-cover, .co-index) .comprehension-completion-check .ui-icon { width: .9rem; height: .9rem; }
 .co-index .question-study__button { border-color: var(--border); }
 .co-index .question-study.is-marked .question-study__button {
   background: var(--warning-soft);
@@ -144,6 +157,7 @@
 .co-track a > .ui-icon:last-child { margin-left: auto; }
 .co-track:is(:hover, :focus-within) { background: var(--co-tint); }
 @media (pointer: coarse) {
+  .co-cover :is(.icon-button, .comprehension-completion-check),
   .co-index .comprehension-completion-check,
   .co-index .question-study__button { width: 40px; height: 40px; }
 }
@@ -362,13 +376,13 @@ html:not([data-theme|="reader"]) .co-map {
 
 @media (max-width: 850px) {
   .co-cover { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .co-cover > div { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 0 1rem; }
+  .co-cover__status { grid-area: 1 / 2; }
 }
 @media (max-width: 620px) {
-  .co-cover { grid-template-columns: 1fr; }
-  .co-cover section { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem .75rem; }
+  .co-cover { grid-template-columns: minmax(0, 1fr) auto; }
+  .co-cover section { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: .25rem .75rem; }
   .co-cover section > p, .co-practice label { flex: 1 1 9rem; margin: 0; }
-  .co-cover section:last-child { text-align: left; }
+  .co-cover section:last-of-type { text-align: left; }
   .co-track a { padding-inline: .45rem; gap: .35rem; font-size: .9rem; }
   .co-index td { padding-inline: .2rem; }
   .co-review thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }

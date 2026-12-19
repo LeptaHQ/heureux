@@ -35,7 +35,7 @@ The singer’s card is Q19 even though its transcript ends with “Question 20.�
 
 **Q12–Q23.** The same conversations in Test 7 Q12 and Test 2 Q14 and Q24 help resolve *fait visiter les locaux*, *je le connais*, *un train de vie* and *fut un parfait désastre*. Q19 omits an unclear phrase about music before the advice to students. Q20’s closing wish and Q21’s *je ne recommencerai pas* are readings from context. Q23 restores the full question *Qu’est-ce que Gérard aurait aimé faire ?*, as in Test 2 Q24 and Test 12 Q23.
 
-**Q25–Q32.** Q25 follows Test 31 Q25 for the caller’s *votre formation* (“your course”). The card prints *notre formation* for both speakers, but only the adviser works for the centre. Q26 keeps *salle de musique* in the question despite the paintings in the dialogue. The closing joke about cleaning is reconstructed. Q27 restores *à peine a-t-on* and leaves out the unclear phrase after *c’est pratique quand même*. In Q29, the opening and the links around *marché aux puces* and *en premier lieu* are reconstructed. Q32 keeps the two printed versions of the project name, *Capite 2* and *Capito 2*. The names are uncertain; the description of the fieldwork is clear.
+**Q25–Q32.** Q25 follows Test 31 Q25 for the caller’s *votre formation* (“your course”). The card prints *notre formation* for both speakers, but only the adviser works for the centre. Q26 keeps *salle de musique* in the question despite the paintings in the dialogue. The closing joke about cleaning is reconstructed. Test 41 Q26 helps restore *à peine a-t-on* and *logé, nourri, blanchi* in Q27, where the card prints *les journées blanches*. In Q29, the opening and the links around *marché aux puces* and *en premier lieu* are reconstructed. Q32 keeps the two printed versions of the project name, *Capite 2* and *Capito 2*. The names are uncertain; the description of the fieldwork is clear.
 
 **Q35–Q39.** Q35 restores the sense of the lines about starting out on stage and resisting routine. Q36 uses the title *Auto-stop* and the original publisher’s name, *Les Allusifs*; the introduction to the musician is partly reconstructed. Q37 uses the expression *remettre les pendules à l’heure*. The same passage in Test 14 Q39 confirms both the subjunctive *je regrette qu’il n’y ait pas* in Q38 and the end of choice D, *échanges culturels*. Q39 uses the film’s title *Demain*, which sounds just like the printed *deux mains*.
 
@@ -60,7 +60,7 @@ The singer’s card is Q19 even though its transcript ends with “Question 20.�
 | 30 · Practising spoken English | *j’ai beau*, *la chambre à côté*, *deux soirs par semaine*, *moitié en anglais*, *moitié en français* | Who does the exercises? Who has coffee with whom, and how often? |
 | 29 · Recognition for street recyclers | *font de la récup leur métier*, *une association*, *un travail*, *reconnu comme tel* | What does tel refer back to? How would the association like this activity to be treated? |
 | 28 · Booking an appointment | *finis*, *au bout du fil*, *désormais*, *en un clic*, *à n’importe quelle heure* | What did people use to spend time doing before they could book online? |
-| 27 · Leaving home | *démunis*, *raisons économiques*, *on est bien*, *prennent soin de tout*, *c’est pratique* | Who looks after whom in the example at the end? |
+| 27 · Leaving home | *démunis*, *raisons économiques*, *on est bien*, *prennent soin de tout*, *logé, nourri, blanchi* | Who looks after whom in the example at the end? |
 | 26 · A barrier in front of the paintings | *une alarme*, *je voulais rien voler*, *non, non*, *pas assez nombreux* | What explanation comes from the staff member rather than the visitor? |
 | 25 · Applying for sales training | *depuis 4 ans*, *malheureusement*, *mais j’y pense*, *deux étés*, *caissier* | What does the caller add between the first objection and the request for a résumé? |
 | 24 · A French book prize in Austria | *d’abord*, *surtout*, *outil d’apprentissage*, *lecture suivie* | What are students practising as they read their way through a book? |
@@ -930,7 +930,7 @@ A recent study puts the figure at one in three employees who feel overwhelmed by
 
 **Invitée :** Tout à fait. On invoque des raisons économiques pour rester à la maison le plus longtemps. Ceci est parfois lié aussi à une question d’immaturité. On est bien à la maison, maman et papa prennent soin de tout.
 
-**Journaliste :** C’est pratique quand même.
+**Journaliste :** C’est pratique quand même, logé, nourri, blanchi.
 
 **Invitée :** Exactement.
 
@@ -949,7 +949,7 @@ A recent study puts the figure at one in three employees who feel overwhelmed by
 
 **Guest:** Absolutely. People cite financial reasons for staying at home as long as they can. Sometimes it also has to do with immaturity. Life is good at home. Mum and Dad take care of everything.
 
-**Interviewer:** It certainly is convenient.
+**Interviewer:** It certainly is convenient. You get a place to live, meals and even your laundry done for you.
 
 **Guest:** Exactly.
 
@@ -971,7 +971,7 @@ A recent study puts the figure at one in three employees who feel overwhelmed by
 
 **A.** The guest says leaving can be hard for parents and children alike. She doesn’t say the children stay because they’re afraid of hurting their parents.
 
-**B.** *On est bien à la maison* means “life is good at home.” Why? *Maman et papa prennent soin de tout.* **Having your parents take care of everything makes staying home comfortable and convenient.** That’s the benefit the answer calls *le confort*.
+**B.** *On est bien à la maison* means “life is good at home.” The interviewer spells out why: *logé, nourri, blanchi*. **You have a roof over your head, meals on the table and someone to do your laundry.** That’s the comfort of living with your parents, and the guest agrees: *exactement*.
 
 **C.** Enjoying life at home doesn’t necessarily mean being able to visit whenever you like. The concrete benefit she gives is having everyday things handled for you.
 
@@ -990,6 +990,7 @@ A recent study puts the figure at one in three employees who feel overwhelmed by
 | franchir la porte | to cross the threshold |
 | invoquer une raison | to cite a reason |
 | prendre soin de tout | to take care of everything |
+| logé, nourri, blanchi | with accommodation, meals and laundry provided |
 | procurer | to provide |
 
 ### Listening strategies

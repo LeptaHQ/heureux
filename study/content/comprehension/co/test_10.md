@@ -37,7 +37,7 @@ The supplied Série 32 screen recording has no audio track. The French follows t
 
 **Q24–Q28.** Q24’s words about a hut “au-dessous d’une cour” and a “pêche d’un terrial” are reconstructed as a hut over the hole and a joke about fishing indoors. Q25 uses Test 5 Q25 to restore the magazine’s name but keeps this version’s unusual *quatre semaines*, *illusions de prix*, *plan d’achat* and plural *directeurs*. Q26 restores *convoqué*, *ce mois-ci* and *que reproche*. Q27 repeats Q26’s office summons in the middle of an interview about immigration. That stray line is omitted and the broken transition to *on y gagne* is repaired. Test 5 Q27 confirms *directrice* in Q28.
 
-**Q30–Q38.** Q30’s broken sentence about interviewing Barthes and Foucault is repaired. Q31 omits a stray “édia” and restores *ce qu’on a commencé par trouver* from Test 16 Q31. Test 3 Q32 supplies the parallel reading for Philippe’s two broken phrases. Q34’s transcript says “Question 35,” but the newspaper interview is on card 34. The reading restores *le hic*, the link between editorial bias and elected officials, and *que redoute Jean*. Q38’s opening about ties forming and breaking is reconstructed; the speaker’s argument from *l’affect du moment* onward is clear. Stray numbering fragments and the separate *merci* after Q36 and Q37 aren’t part of the practice audio.
+**Q30–Q38.** Q30’s broken sentence about interviewing Barthes and Foucault is repaired. Q31 omits a stray “édia” and restores *ce qu’on a commencé par trouver* from Test 16 Q31. Test 3 Q32 supplies the parallel reading for Philippe’s two broken phrases. Q34’s transcript says “Question 35,” but the newspaper interview is on card 34. The reading restores *le hic*, the link between editorial bias and elected officials, and *que redoute Jean*. Test 41 Q39 clarifies Q38’s opening: *les liens se créent d’un clic, se défont d’un clic*. The transition to *les rencontres* is reconstructed. This card says *spontanéité* rather than *instantanéité*. Stray numbering fragments and the separate *merci* after Q36 and Q37 aren’t part of the practice audio.
 
 </details>
 
@@ -49,7 +49,7 @@ The supplied Série 32 screen recording has no audio track. The French follows t
 | Question | Listen for | What to do with it |
 | --- | --- | --- |
 | 39 · An experiment with algae | *quoi au juste*, *leur système de reproduction*, *aucun rôle*, *attirent*, *par la suite* | Listen for two different questions: what is being studied now, and what could it be used for later? |
-| 38 · Friendship online | *la précarité*, *l’affect du moment*, *si on maintient*, *durable*, *à l’échelle d’une vie* | How long does it take to decide whether to keep a friendship, and how long might that friendship otherwise last? |
+| 38 · Friendship online | *d’un clic*, *la précarité*, *l’affect du moment*, *si on maintient*, *durable*, *à l’échelle d’une vie* | How long does it take to decide whether to keep a friendship, and how long might that friendship otherwise last? |
 | 37 · Turning the question around | *ce retournement*, *de haut*, *sur ce piédestal*, *ce que nous sommes*, *le propre de l’humain* | Who is doing the observing at first? Who comes under scrutiny in the end? |
 | 36 · Where a melody goes next | *la suite harmonique*, *tout d’un coup*, *ailleurs*, *vous vous attendiez*, *l’auditeur* | Imagine humming along. At what point would you lose track of the tune? |
 | 35 · The story of a pepper | *rapporté d’Amérique du Sud*, *appellation*, *fin août*, *fin novembre*, *un stade très précis* | Keep three facts separate: where the pepper came from, when it’s picked and what the protected name applies to. |
@@ -179,7 +179,7 @@ The supplied Série 32 screen recording has no audio track. The French follows t
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Intervenant :** Dans les relations d’amitié virtuelles, bien souvent, les liens se créent et se défont vite. Ce qui me frappe, c’est la précarité de la relation humaine dans ces réseaux-là, et puis même aussi dans les rencontres qu’on a appris à faire sur le mode de la spontanéité. C’est une forme de speed meeting, ce qui fait qu’on cède à l’affect du moment pour décider si on maintient une relation ou pas. Et donc, le caractère durable des vertus des amitiés à l’échelle d’une vie, on peut se poser la question de leur existence à l’avenir.
+**Intervenant :** Dans les relations d’amitié virtuelles, bien souvent, les liens se créent d’un clic, se défont d’un clic. Il y a une précarité de la relation humaine dans ces réseaux-là, et puis même aussi dans les rencontres qu’on a appris à faire sur le mode de la spontanéité, ce qui est une forme de speed meeting, ce qui fait qu’on cède à l’affect du moment pour décider si on maintient une relation ou pas. Et donc, le caractère durable des vertus des amitiés à l’échelle d’une vie, on peut se poser la question de leur existence à l’avenir.
 
 **Question 38.** Que regrette l’intervenant dans ce type de relation ?
 
@@ -188,7 +188,7 @@ The supplied Série 32 screen recording has no audio track. The French follows t
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Speaker:** In online friendships, bonds often form and come apart quickly. What strikes me is how insecure relationships are on those networks, and even in the spontaneous encounters we’ve grown used to. It’s a kind of speed meeting, so we let the feeling of the moment decide whether or not to keep a relationship going. When it comes to the lasting benefits of friendships over a lifetime, you have to wonder whether they’ll still exist in the future.
+**Speaker:** Online, friendships often begin with a click and end with a click. Relationships are fragile on those networks, and even in the spontaneous encounters we’ve grown used to. It’s a kind of speed meeting, so we let the feeling of the moment decide whether or not to keep a relationship going. When it comes to the lasting benefits of friendships over a lifetime, you have to wonder whether they’ll still exist in the future.
 
 **Question 38.** What does the speaker regret about this kind of relationship?
 
@@ -206,7 +206,7 @@ The supplied Série 32 screen recording has no audio track. The French follows t
 
 **Answer: A**
 
-**A.** *L’affect du moment* is how you feel right now. If that decides *si on maintient une relation ou pas*, a passing feeling can end a friendship. **He regrets how easily people give up on a bond that could have lasted a lifetime.**
+**A.** *Les liens se créent d’un clic, se défont d’un clic* means a friendship can end as easily as it began. If *l’affect du moment* (how you feel right now) decides whether you stay friends, **a passing feeling can end a lasting bond**. That’s what makes the commitment fragile.
 
 **B.** *Speed meeting* suggests quick encounters. He doesn’t count friends or say anyone has too many.
 

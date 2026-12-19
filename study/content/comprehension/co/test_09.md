@@ -24,12 +24,10 @@ In Q28 and Q34, two people describe work that’s hard to put into words. One in
 | 31–35 | D C B A C |
 | 36–39 | D B D A |
 
-Q34 uses provisional practice choices. None of the four options shown in the recording answers the question about car sounds.
-
 </details>
 
 <details markdown="1">
-<summary>About the transcripts and Q34’s replacement choices</summary>
+<summary>About the transcripts</summary>
 
 The supplied Série 33 screen recording has no audio track. These readings follow its on-screen French. Speaker breaks, punctuation and voices are aids to practice, not identifications from the original audio. Q1 and Q2 use new illustrations of the recorded scenes. Q3 and Q4 still show a generic picture instruction on the page, but the speakers are asking for replies. Q1–Q10 have spoken options. The separate *Merci* after Q25, Q32 and Q33 is outside the question and isn’t read aloud.
 
@@ -38,13 +36,6 @@ The supplied Série 33 screen recording has no audio track. These readings follo
 **Q29 and Q30.** The parallel interview in Test 6 Q27 identifies the author of *Entre les murs* as François Bégaudeau, printed here as “François Rufus.” The previous film’s title, *En route*, is uncertain and kept as printed. Q30’s introduction and question give conflicting names, “Priscilla Pellet-Duel” and “Christina Pellet-Douelle.” The reading uses the name of the journalist at *Psychologies Magazine*, Christilla Pellé-Douël. The unclear opening fragment “Hot de vie” is omitted.
 
 **Q33–Q38.** Test 16 Q33 clarifies *la croissance de l’économie*. The report says *redevances* but the choice says *recettes fiscales*. Q35 reads *redoux* for “redout.” It keeps *grosses cèdres* as printed; in standard French, say *de gros cèdres*. Q38 uses the spellings *Carolei* and *Sabrevois, en Montérégie* for “Carolé” and “Sabrevoix, à Montérégie.” The name *Sophie Barry* is as printed and is uncertain.
-
-**Q34 · Provisional practice set.** The recording gives the car-sound passage and prompt, but its entire answer table belongs to Test 1 Q35 on urban planning. The four options below document that mismatch. None fits the passage. Q34 keeps the French and uses four new bilingual practice choices until the original car-sound options can be verified.
-
-* A. *Un aménagement territorial en fonction des données météorologiques.* Land-use planning based on weather data.
-* B. *Un programme de réduction des différentes sources de pollution.* A programme to reduce various sources of pollution.
-* C. *Une analyse comparative entre les modes de vie citadins et ruraux.* A comparison of urban and rural lifestyles.
-* D. *Une proposition de prévention renforcée des grands cataclysmes.* A proposal to strengthen measures to prevent major disasters.
 
 </details>
 
@@ -461,8 +452,6 @@ The people in that profession, a field in which France is doing rather well, are
 <details markdown="1">
 <summary>Q34 · Choices & answer</summary>
 
-*Provisional practice choices. The recording pairs this passage with four unrelated options. See the transcript notes for the originals.*
-
 | | Français | English |
 | --- | --- | --- |
 | A | Pour permettre aux conducteurs de personnaliser les sons de leur voiture. | To let drivers customize the sounds their car makes. |
@@ -472,7 +461,7 @@ The people in that profession, a field in which France is doing rather well, are
 
 **Answer: A**
 
-**A.** Think of ordering *à la carte*: you choose what you want. The next sentence tells you what drivers will be able to choose **with one click: how their engine or turn signals sound**. That’s what *personnaliser* means here. This answer is for practice only. None of the recording’s four choices about urban planning fits the passage.
+**A.** Think of ordering *à la carte*: you choose what you want. The next sentence tells you what drivers will be able to choose **with one click: how their engine or turn signals sound**. That’s what *personnaliser* means here.
 
 **B.** *Transformer les bruits… en sons* means changing what drivers hear. The reporter expects them to hear the indicators, not sit in complete silence.
 

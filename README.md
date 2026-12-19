@@ -615,9 +615,8 @@ Test 19 Q1, Test 23 Q2, Test 26 Q1, Test 27 Q4, Test 31 Q1–Q4, Test 33 Q1–Q5
 Tests 34–37 Q1–Q2, Test 38 Q1–Q3 and Tests 39 and 41 Q1–Q2 have no spoken prompt, so only A–D play.
 Test 22 Q1 plays the instructions followed directly by A–D. Q3 and Q10
 also keep the narrator’s instructions separate from the conversation.
-Test 9 Q34 keeps the car-sound transcript and prompt. Its written choices
-are provisional because the source shows Test 1 Q35’s urban-planning options.
-Replacing those choices alone will not change the recording.
+Test 9 Q34 uses choices written for the car-sound passage because the
+source repeats Test 1 Q35’s urban-planning options.
 When a passage recurs, compare the prompt and all four choices, not just
 the question number or answer letter. If the new set resolves a mismatch,
 update the earlier notebook’s bilingual choices, explanations and key together.

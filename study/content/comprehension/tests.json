@@ -330,6 +330,17 @@
       "order": 21,
       "source": "test_21.md",
       "is_published": true
+    },
+    {
+      "slug": "co-test-22",
+      "mode": "orale",
+      "number": 22,
+      "title": "Test 22",
+      "description": "Q1 à Q39",
+      "expected_question_count": 39,
+      "order": 22,
+      "source": "test_22.md",
+      "is_published": true
     }
   ]
 }

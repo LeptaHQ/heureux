@@ -1893,7 +1893,7 @@
     fetchHighlights();
   });
   setupStudyDeck();
-  fetchHighlights();
+  if (document.body.dataset.emptyHighlightSource !== sourcePath) fetchHighlights();
 
   // Lets the translation panel turn a translated passage into a note without
   // duplicating the selection capture logic that lives in this module.

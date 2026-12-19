@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 from time import perf_counter
 
 from django.db import connection
@@ -17,18 +18,19 @@ HEALTH_CHECK_PATH = "/healthz"
 
 
 class DirectoryTimingMiddleware:
-    """Expose aggregate request timings for the two oral subject directories."""
+    """Expose aggregate request timings for oral subject and listening test indexes."""
 
     paths = {
         "/expression/orale/tache-2/sujets/",
         "/expression/orale/tache-3/sujets/",
     }
+    listening_test = re.compile(r"/comprehension/orale/tests/[-a-zA-Z0-9_]+/")
 
     def __init__(self, get_response):
         self.get_response = get_response
 
     def __call__(self, request):
-        if request.path_info not in self.paths:
+        if request.path_info not in self.paths and not self.listening_test.fullmatch(request.path_info):
             return self.get_response(request)
         query_count = 0
         query_seconds = 0.0

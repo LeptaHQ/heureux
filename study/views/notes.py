@@ -1477,18 +1477,20 @@ def annotations_for_source(request):
     except ValueError:
         return HttpResponseBadRequest("Invalid source path.")
     canonical_path, source_filter = _annotation_source_scope(source_path)
-    from study.notes.anchors import recover_published_tache_two_highlights
-    from study.expression.eo.annotations import preserve_public_response_annotations
-    from study.expression.ee.annotations import preserve_writing_response_annotations
+    unresolved = set()
+    if not canonical_path.startswith(COMPREHENSION_PATH_PREFIX):
+        from study.notes.anchors import recover_published_tache_two_highlights
+        from study.expression.eo.annotations import preserve_public_response_annotations
+        from study.expression.ee.annotations import preserve_writing_response_annotations
 
-    recover_published_tache_two_highlights(request.user, source_filter)
-    unresolved = preserve_public_response_annotations(request.user, source_filter)
-    writing_match = WRITING_SUJET_PATH_RE.fullmatch(canonical_path.split("?", 1)[0])
-    if writing_match and writing_match["part"] == "ecrite" and writing_match["task"] in {"tache-1", "tache-2"}:
-        ee2_sujet_id = int(writing_match["sujet_id"]) if writing_match["task"] == "tache-2" else None
-        unresolved.update(preserve_writing_response_annotations(
-            request.user, source_filter, ee2_sujet_id=ee2_sujet_id,
-        ))
+        recover_published_tache_two_highlights(request.user, source_filter)
+        unresolved = preserve_public_response_annotations(request.user, source_filter)
+        writing_match = WRITING_SUJET_PATH_RE.fullmatch(canonical_path.split("?", 1)[0])
+        if writing_match and writing_match["part"] == "ecrite" and writing_match["task"] in {"tache-1", "tache-2"}:
+            ee2_sujet_id = int(writing_match["sujet_id"]) if writing_match["task"] == "tache-2" else None
+            unresolved.update(preserve_writing_response_annotations(
+                request.user, source_filter, ee2_sujet_id=ee2_sujet_id,
+            ))
     highlights = list(
         Annotation.objects.filter(
             source_filter,

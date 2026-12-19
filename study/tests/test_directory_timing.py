@@ -13,7 +13,7 @@ class DirectoryTimingTests(TestCase):
     def setUp(self):
         self.factory = RequestFactory()
 
-    def test_both_directories_report_app_and_database_time(self):
+    def test_subject_directories_and_listening_tests_report_app_and_database_time(self):
         def view(request):
             with connection.cursor() as cursor:
                 cursor.execute("SELECT %s", ["private timing parameter"])
@@ -21,7 +21,7 @@ class DirectoryTimingTests(TestCase):
             return HttpResponse("Directory")
 
         middleware = DirectoryTimingMiddleware(view)
-        for path in sorted(middleware.paths):
+        for path in (*sorted(middleware.paths), "/comprehension/orale/tests/co-test-27/?seances=2"):
             with self.subTest(path=path):
                 with patch("study.middleware.perf_counter", side_effect=[1, 2, 3, 5]):
                     response = middleware(self.factory.get(path))
@@ -34,7 +34,10 @@ class DirectoryTimingTests(TestCase):
 
     def test_other_requests_do_not_install_database_wrappers(self):
         middleware = DirectoryTimingMiddleware(lambda request: HttpResponse())
-        for path in ("/healthz", "/expression/", "/expression/orale/tache-3/sujets/1/"):
+        for path in (
+            "/healthz", "/expression/", "/expression/orale/tache-3/sujets/1/",
+            "/comprehension/orale/tests/co-test-27/audios/", "/comprehension/orale/tests/co-test-27/questions/1/",
+        ):
             with self.subTest(path=path):
                 with patch.object(connection, "execute_wrapper") as wrapper:
                     response = middleware(self.factory.get(path))

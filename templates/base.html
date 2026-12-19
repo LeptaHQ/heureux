@@ -38,6 +38,7 @@
   data-french-audio-resolve-url="{% url 'study:french_audio_resolve' %}"
   data-annotation-task-id="{% if annotation_task %}{{ annotation_task.id }}{% endif %}"
   data-annotation-source-url="{% url 'study:annotations_for_source' %}"
+  {% if empty_highlight_source %}data-empty-highlight-source="{{ empty_highlight_source }}"{% endif %}
   data-annotation-create-url="{% url 'study:annotation_create' %}"{% endif %}
   data-active-area="{{ active_nav_area }}">
   <a class="skip-link" href="#main">Aller au contenu</a>
@@ -494,7 +495,7 @@
   <script src="{% static 'study/js/app.js' %}?v=87"></script>
   <script src="{% static 'study/js/reader.js' %}?v=7"></script>
   <script src="{% static 'study/js/notes/selection-toolbar.js' %}?v=25"></script>
-  <script src="{% static 'study/js/notes/annotations.js' %}?v=46"></script>
+  <script src="{% static 'study/js/notes/annotations.js' %}?v=47"></script>
   <script src="{% static 'study/js/expression/eo/tache_2/eo2-question-languages.js' %}?v=2"></script>
   <script src="{% static 'study/js/expression/eo/tache_3/eo3-response-languages.js' %}?v=1"></script>
   {% block scripts %}{% endblock %}

@@ -16766,6 +16766,19 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         practice.click()
         expect(self.page.locator("h1")).to_have_text("Question 1")
 
+    def test_listening_test_skips_empty_highlight_fetch_but_restores_a_new_selection(self):
+        test = factories.make_comprehension_test(mode=ComprehensionMode.ORALE)
+        source = reverse("study:annotations_for_source")
+        requests = []
+        self.page.on("request", lambda request: requests.append(urlsplit(request.url).path))
+        self.page.goto(self.live_server_url + reverse("study:comprehension_oral_test", args=[test.slug]))
+        self.assertNotIn(source, requests)
+        heading = self.page.locator(".co-cover h1")
+        highlight = self.save_current_prompt_highlight(heading)
+        self.page.reload()
+        expect(heading.locator(f'mark[data-highlight-id="{highlight}"]')).to_have_text(test.title)
+        self.assertIn(source, requests)
+
     def test_listening_history_resumes_and_confirms_deletion_of_one_practice(self):
         test = factories.make_comprehension_test(mode=ComprehensionMode.ORALE, question_count=39)
         first = factories.make_comprehension_attempt(user=self.user, test=test, answered_questions=2)

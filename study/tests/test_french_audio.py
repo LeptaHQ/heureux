@@ -503,6 +503,18 @@ class ListeningAudioTests(TestCase):
         self.assertNotContains(ready, "Télécharger les audios du test")
         self.assertContains(ready, 'aria-label="Écouter le test"')
 
+        choice = questions.get(number=1).choices.get(letter="A")
+        original_text = choice.text_fr
+        choice.text_fr = "Une autre réponse."
+        choice.save(update_fields=["text_fr"])
+        self.assertContains(self.client.get(detail), 'data-co-series="download"')
+        choice.text_fr = original_text
+        choice.save(update_fields=["text_fr"])
+        self.assertContains(self.client.get(detail), 'data-co-series="play"')
+        with patch.dict(LISTENING_VOICES, {"M": "different-voice"}):
+            self.assertContains(self.client.get(detail), 'data-co-series="download"')
+        self.assertContains(self.client.get(detail), 'data-co-series="play"')
+
         original = self.study(5, 2).context
         previous = original["listening_audio"]["url"]
         questions.filter(number=2).update(prompt_fr="Regardez la deuxième image.")
@@ -524,6 +536,9 @@ class ListeningAudioTests(TestCase):
         questions.filter(number=2).update(prompt_fr=original["question"].prompt_fr)
         self.assertEqual(self.study(5, 2).context["listening_audio"]["url"], previous)
         self.assertEqual(provider.call_count, 3)
+        self.assertContains(self.client.get(detail), 'data-co-series="play"')
+        EO3Narration.objects.filter(pk=original["listening_audio"]["fingerprint"]).delete()
+        self.assertContains(self.client.get(detail), 'data-co-series="download"')
 
     @patch("study.audio.french.synthesize", return_value=(AUDIO, TIMING))
     def test_practice_uses_the_saved_q38_recording_across_a_prompt_correction(self, provider):

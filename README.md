@@ -81,7 +81,7 @@ Use `EXPLAIN (ANALYZE, BUFFERS)` on representative reads in an isolated seeded
 PostgreSQL database to evaluate planner changes; production network round trips,
 cold starts, concurrency and browser rendering require separate measurement.
 
-EO2/EO3 subject directories expose aggregate `Server-Timing` response metrics:
+EO2/EO3 subject directories and CO test detail pages expose aggregate `Server-Timing` response metrics:
 `app` includes session/authentication, view work and template rendering; `db`
 measures SQL execution, with the query count in its description. It excludes
 connection setup/health checks and result fetching, which remain inside `app`.

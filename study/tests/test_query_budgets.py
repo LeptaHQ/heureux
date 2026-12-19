@@ -787,8 +787,46 @@ class ListeningPageBudgetTests(QueryBudgetTestCase):
             self.assertNotIn('JOIN "study_comprehensiontestcompletion"', query["sql"])
             self.assertNotIn('"content_snapshot"', query["sql"])
 
+    def test_unstarted_test_skips_empty_attempts_and_does_not_reload_unchanged_scripts(self):
+        url = reverse("study:comprehension_oral_test", args=[self.full.slug])
+        response, queries = self._queries(url)
+        self.assertContains(response, 'data-co-series="download"')
+        self.assertEqual(len(response.context["questions"]), 39)
+        self.assertEqual(response.context["saved_sessions"], [])
+        self.assertLessEqual(len(queries), 5 if connection.vendor == "postgresql" else 7)
+        if connection.vendor == "postgresql":
+            for row in response.context["questions"]:
+                self.assertTrue({"passage_fr", "prompt_fr", "listening"} <= row["question"].get_deferred_fields())
+
+        with self.settings(FRENCH_AUDIO_GENERATION_ENABLED=False):
+            response, queries = self._queries(url)
+            self.assertContains(response, 'data-co-series="play"')
+            self.assertFalse(any("narration" in query["sql"] for query in queries))
+
+    def test_listening_highlights_only_read_the_current_learners_visible_source(self):
+        detail = reverse("study:comprehension_oral_test", args=[self.full.slug])
+        source = detail + "?seances=2"
+        for user, path, hidden in (
+            (factories.make_user("other-listener"), source, False),
+            (self.user, detail, False),
+            (self.user, source, True),
+        ):
+            Annotation.objects.create(
+                user=user, kind=AnnotationKind.HIGHLIGHT, source_path=path, hidden_on_source=hidden,
+                quote="Test", start_offset=0, end_offset=4,
+            )
+        self.assertContains(self.client.get(source), f'data-empty-highlight-source="{source}"')
+        mark = Annotation.objects.get(user=self.user, source_path=source)
+        mark.hidden_on_source = False
+        mark.save(update_fields=["hidden_on_source"])
+        self.assertNotContains(self.client.get(source), "data-empty-highlight-source")
+        response, queries = self._queries(reverse("study:annotations_for_source", query={"source_path": source}))
+        self.assertEqual([item["id"] for item in response.json()["highlights"]], [mark.pk])
+        self.assertLessEqual(len(queries), 3)
+
     def test_notebook_reads_stay_flat_from_two_to_39_questions(self):
-        budgets = {"detail": 9, "review": 5, "free": 8, "results": 11, "playlist": 6}
+        detail = 6 if connection.vendor == "postgresql" else 8
+        budgets = {"detail": detail, "review": 5, "free": 8, "results": 11, "playlist": 6}
         counts = {}
         for test in (self.short, self.full):
             attempt = factories.make_comprehension_attempt(

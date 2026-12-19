@@ -11,10 +11,11 @@ from math import ceil
 from django.contrib.auth import (
     get_user_model,
 )
-from django.db import transaction
+from django.contrib.postgres.expressions import ArraySubquery
+from django.db import connections, transaction
 from django.db.models import Case, Count, Exists, OuterRef, Prefetch, Q, Subquery, When, prefetch_related_objects
 from django.db.models.fields.json import KT
-from django.db.models.functions import Coalesce
+from django.db.models.functions import Coalesce, JSONArray
 from django.http import Http404, HttpResponse, HttpResponseBadRequest, HttpResponseNotAllowed, JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
@@ -24,6 +25,8 @@ from django.views.decorators.http import require_GET, require_POST, require_http
 from django.views.decorators.vary import vary_on_headers
 
 from ..models import (
+    Annotation,
+    AnnotationKind,
     ComprehensionAnswer,
     ComprehensionAttempt,
     ComprehensionAttemptStatus,
@@ -249,13 +252,18 @@ def _listening_card_rows(tests, attempts, *, detail, simulations_only):
     best = finished.filter(total_questions=OuterRef("active_question_count")).order_by(
         Coalesce("score", 0).desc(), "-started_at", "-pk",
     )
+    if detail:
+        tests = tests.annotate(has_live_attempt=Exists(attempts.filter(test_id=OuterRef("pk"), status=active)))
     tests = list(tests.annotate(
         has_practice=Exists(practice),
         latest_id=Subquery(finished.values("pk")[:1]),
         best_id=Subquery(best.values("pk")[:1]),
     ))
     summary_ids = {pk for test in tests for pk in (test.latest_id, test.best_id) if pk}
-    rows = attempts.filter(Q(status=active) | Q(pk__in=summary_ids)).defer("content_snapshot")
+    selected = Q(pk__in=summary_ids)
+    if not detail or any(test.has_live_attempt for test in tests):
+        selected |= Q(status=active)
+    rows = attempts.filter(selected).defer("content_snapshot")
     if detail:
         rows = listening_attempt_page(rows).annotate(
             practice_mode=Case(When(status=active, is_simulation=False, then=KT("content_snapshot__practice_mode"))),
@@ -276,6 +284,7 @@ def _comprehension_test_cards(
     slug=None,
     group_number=None,
     simulations_only=False,
+    detail_path=None,
 ):
     """Test rows with this learner's attempts and progress attached.
 
@@ -315,6 +324,14 @@ def _comprehension_test_cards(
         )
         if slug and not simulations_only:
             tests = tests.annotate(study_marked_count=_related_count(_bookmarked_questions(user), "test_id"))
+        if detail_path:
+            tests = tests.annotate(has_highlights=Exists(Annotation.objects.filter(
+                user=user, source_path=detail_path[:500], kind=AnnotationKind.HIGHLIGHT, hidden_on_source=False,
+            )))
+            if connections[tests.db].vendor == "postgresql":
+                tests = tests.annotate(navigation=ArraySubquery(
+                    _published_tests(mode).values(item=JSONArray("slug", "title")),
+                ))
         tests = _listening_card_rows(tests, attempts, detail=bool(slug), simulations_only=simulations_only)
     else:
         attempts = attempts.defer("content_snapshot").annotate(answer_total=Count("answers")).order_by(
@@ -744,6 +761,10 @@ def _listening_history(request, test, *, simulation):
         When(status=ComprehensionAttemptStatus.COMPLETED, then=0),
         default=_related_count(ComprehensionAnswer.objects.all(), "attempt_id"),
     ))
+    if not simulation:
+        practice = [row for row in test.user_attempts if not row.is_simulation]
+        if len(practice) == test.session_count:
+            sessions = practice
     history = saved_session_context(request, sessions, lambda attempt: {
         "id": attempt.pk, "created_at": attempt.started_at, "attempt": attempt,
     }, total=test.session_count)
@@ -820,8 +841,8 @@ def _published_tests(mode):
 
 def _test_navigation(test, tests, route):
     choices = [
-        {"label": item.title, "url": reverse(route, args=[item.slug]), "selected": item == test}
-        for item in tests
+        {"label": title, "url": reverse(route, args=[slug]), "selected": slug == test.slug}
+        for slug, title in tests
     ]
     index = next((i for i, choice in enumerate(choices) if choice["selected"]), None)
     if index is None:
@@ -846,7 +867,7 @@ def listening_quick_review(request, test_slug):
     exam = exams.get(test.pk)
     if exam:
         return redirect(_comprehension_question_url(exam, exam.current_question))
-    available = (item for item in tests if item.pk not in exams)
+    available = ((item.slug, item.title) for item in tests if item.pk not in exams)
     return render(request, "study/comprehension/co/quick_review.html", {
         "test": _prepare_comprehension_test(test),
         "questions": test.questions.filter(is_active=True).only("test_id", "number").annotate(
@@ -912,16 +933,17 @@ def _listening_index(test, user):
     visible = Q(is_active=True) if pinned is None else Q(pk__in=pinned)
     if prepare and pinned is not None:
         visible |= Q(is_active=True)
-    rows = test.questions.filter(visible)
-    rows = listening.script_rows(rows) if prepare else rows.only("test_id", "number")
-    questions = list(rows.annotate(
+    rows = test.questions.filter(visible).annotate(
         topic=KT("listening__topic"),
         is_to_study=_question_is_marked(user),
         completion_overridden=Exists(ComprehensionQuestionOverride.objects.filter(
             user=user, question_id=OuterRef("pk"), kind=ComprehensionQuestionOverride.Kind.COMPLETED,
         )),
-    ).order_by("number"))
-    needs_preparation = prepare and listening.test_needs_preparation([q for q in questions if q.is_active])
+    ).order_by("number")
+    if prepare:
+        questions, needs_preparation = listening.preparation_index(rows, test.pk)
+    else:
+        questions, needs_preparation = list(rows.only("test_id", "number")), False
     if pinned is not None:
         questions = [q for q in questions if q.pk in pinned]
     for question in questions:
@@ -942,6 +964,7 @@ def comprehension_test_detail(
                 request.user,
                 mode=mode,
                 slug=test_slug,
+                detail_path=request.get_full_path(),
             )
             if item.slug == test_slug
             and item.is_accessible
@@ -990,6 +1013,9 @@ def comprehension_test_detail(
         history["attempt_history"] = test.completed_attempts[:6]
     elif not test.active_simulation:
         history = _listening_history(request, test, simulation=False)
+    navigation = getattr(test, "navigation", None)
+    if navigation is None:
+        navigation = _published_tests(mode).values_list("slug", "title")
     return render(
         request,
         "study/comprehension/co/test.html"
@@ -999,7 +1025,8 @@ def comprehension_test_detail(
             "test": test,
             "questions": questions,
             "question_columns": (questions[:midpoint], questions[midpoint:]),
-            **_test_navigation(test, _published_tests(mode).only("slug", "title"), test.detail_route),
+            **_test_navigation(test, navigation, test.detail_route),
+            "empty_highlight_source": "" if getattr(test, "has_highlights", True) else request.get_full_path(),
             "listening_needs_preparation": needs_preparation,
             **history,
         },

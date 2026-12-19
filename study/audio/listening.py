@@ -4,8 +4,11 @@ import hashlib
 import json
 
 from django.conf import settings
+from django.contrib.postgres.expressions import ArraySubquery
+from django.core.cache import cache
 from django.db import connections
-from django.db.models import F, Func, JSONField, Prefetch, Value, prefetch_related_objects
+from django.db.models import Case, F, Func, JSONField, OuterRef, Prefetch, TextField, Value, When, prefetch_related_objects
+from django.db.models.functions import Cast, JSONArray, MD5
 from django.urls import reverse
 
 from study.audio.heureux_voices import LISTENING_VOICES
@@ -18,6 +21,7 @@ from study.models import ComprehensionChoice, ComprehensionMode, ComprehensionQu
 
 
 PREFIX = "co/"
+MODEL_ID = "eleven_v3"
 END_PAUSE_FRAMES = round(2 * 44100 / 1152)  # Two seconds of MPEG-1 Layer III audio.
 SCRIPT_FIELDS = ("turns", "prompt_voice_role", "spoken_choices", "spoken_choices_voice_role")
 
@@ -61,10 +65,11 @@ def question_spec(question, snapshot=None):
         parts.append((listening.get("prompt_voice_role"), question.prompt_fr))
     replies = []
     if listening.get("spoken_choices"):
-        # Single recording preparations also need the active options. A batch
-        # or a free-listening page has already populated the relation.
-        _prefetch_spoken_choices([question])
-        replies = [(choice.letter, choice.text_fr) for choice in question.choices.all()]
+        if hasattr(question, "script_replies"):
+            replies = [(letter, text) for letter, text in question.script_replies]
+        else:
+            _prefetch_spoken_choices([question])
+            replies = [(choice.letter, choice.text_fr) for choice in question.choices.all()]
         if [letter for letter, _ in replies] != list("ABCD"):
             return None
         parts.extend((listening.get("spoken_choices_voice_role"), f"{letter}. {text}") for letter, text in replies)
@@ -89,11 +94,10 @@ def question_spec(question, snapshot=None):
     text = "".join(part for _, part in dialogue)
     if len(text) > MAX_DIALOGUE_CHARACTERS:
         return None
-    model = "eleven_v3"
-    identity = [group, model, "fr", OUTPUT_FORMAT, dialogue]
+    identity = [group, MODEL_ID, "fr", OUTPUT_FORMAT, dialogue]
     fingerprint = hashlib.sha256(json.dumps(identity, ensure_ascii=False).encode()).hexdigest()
     cast = "-".join(dict.fromkeys(voice for voice, _ in dialogue))
-    return NarrationSpec(group, text, cast, model, fingerprint, dialogue)
+    return NarrationSpec(group, text, cast, MODEL_ID, fingerprint, dialogue)
 
 
 def recordings(groups, *, with_timing=False):
@@ -186,12 +190,45 @@ def can_prepare(user):
     return settings.FRENCH_AUDIO_ENABLED and on_demand_enabled() and generation_authorization_available(user)
 
 
-def test_needs_preparation(questions):
-    _prefetch_spoken_choices(questions)
-    specs = [spec for question in questions if (spec := question_spec(question))]
-    saved = recordings([spec.group for spec in specs]).filter(pk__in=[spec.fingerprint for spec in specs]).order_by()
-    ready = set(saved.values_list("group", "pk"))
-    return any((spec.group, spec.fingerprint) not in ready for spec in specs)
+def _missing_recordings(expected):
+    saved = recordings([group for group, _ in expected]).filter(pk__in=[pk for _, pk in expected]).order_by()
+    return not expected.issubset(saved.values_list("group", "pk"))
+
+
+def _script_revision(questions):
+    return MODEL_ID, OUTPUT_FORMAT, LISTENING_VOICES, tuple(q.script_revision for q in questions if q.is_active)
+
+
+def preparation_index(rows, test_id):
+    """Cache only the published script identities, never availability or learner data."""
+    postgres = connections[rows.db].vendor == "postgresql"
+    if postgres:
+        key = f"co:script-index:{test_id}"
+        choices = ComprehensionChoice.objects.filter(
+            question_id=OuterRef("pk"), is_active=True,
+        ).order_by("letter").values(reply=JSONArray("letter", "text_fr"))
+        replies = Case(When(listening__spoken_choices=True, then=ArraySubquery(choices)))
+        # Check actual script inputs, including direct edits outside imports.
+        # On a miss read the script and its revision in the same statement.
+        script = JSONArray(
+            "content_key", "passage_fr", "prompt_fr", *(f"listening__{field}" for field in SCRIPT_FIELDS), replies,
+        )
+        rows = rows.annotate(script_revision=MD5(Cast(script, TextField())))
+        cached = cache.get(key)
+        if cached is not None:
+            questions = list(rows.only("test_id", "number", "is_active"))
+            if cached[0] == _script_revision(questions):
+                return questions, _missing_recordings(cached[1])
+        rows = rows.annotate(script_replies=replies)
+
+    questions = list(script_rows(rows))
+    active = [q for q in questions if q.is_active]
+    if not postgres:
+        _prefetch_spoken_choices(active)
+    expected = {(spec.group, spec.fingerprint) for q in active if (spec := question_spec(q))}
+    if postgres:
+        cache.set(key, (_script_revision(questions), expected), timeout=3600)
+    return questions, _missing_recordings(expected)
 
 
 def players(questions, snapshots=None, *, user=None, for_download=False, with_timing=True):

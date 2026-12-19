@@ -1,4 +1,5 @@
 from datetime import timedelta
+import hashlib
 import json
 import re
 
@@ -376,7 +377,7 @@ def co_audio(request, question_id, fingerprint):
     audio = listening.recorded_audio(question.content_key, fingerprint)
     if not audio:
         raise Http404
-    response = audio_response(request, bytes(audio), fingerprint)
+    response = audio_response(request, audio, hashlib.sha256(audio).hexdigest())
     response["Cache-Control"] = "private, no-store"
     return response
 

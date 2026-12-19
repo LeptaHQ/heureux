@@ -440,7 +440,12 @@
     if (!state.transcript && !readAlongOn()) { clearReading(audio); return; }
     var entries = state.entries;
     if (!entries.length) { paint.clear(); return; }
-    var now = state.estimated ? audio.currentTime / audio.duration : audio.currentTime * 1000;
+    var now = audio.currentTime * 1000;
+    if (state.estimated) {
+      // Spread untimed CO words over the speech, not the silent second at the end.
+      var duration = audio.duration;
+      now = audio.currentTime / (duration > 1 ? duration - 1 : duration);
+    }
     var low = 0;
     var high = entries.length - 1;
     var found = -1;

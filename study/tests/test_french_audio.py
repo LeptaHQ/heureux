@@ -3,9 +3,13 @@ from datetime import timedelta
 from html.parser import HTMLParser
 from io import StringIO
 import json
+from pathlib import Path
+import subprocess
+from tempfile import TemporaryDirectory
 from unittest.mock import Mock, patch
 
 import httpx
+import imageio_ffmpeg
 
 from django.contrib.auth import get_user_model
 from django.core import signing
@@ -39,6 +43,19 @@ SETTINGS = {
     **AUDIO_SETTINGS, "FRENCH_AUDIO_ENABLED": True,
     "FRENCH_AUDIO_GENERATION_ENABLED": False, "FRENCH_AUDIO_CHARACTER_BUDGET": 0,
 }
+
+
+def listening_mp3(source, *, seek_table=False):
+    with TemporaryDirectory() as folder:
+        clip = Path(folder) / "question.mp3"
+        subprocess.run(
+            [
+                imageio_ffmpeg.get_ffmpeg_exe(), "-v", "error", "-f", "lavfi", "-i", source,
+                "-ar", "44100", "-b:a", "64k", "-write_xing", str(int(seek_table)), str(clip),
+            ],
+            capture_output=True, check=True, timeout=30,
+        )
+        return clip.read_bytes()
 
 
 class Sources(HTMLParser):
@@ -571,6 +588,41 @@ class ListeningAudioTests(TestCase):
         response = self.client.post(audio["prepare_url"], {"confirm_cost": True}, content_type="application/json")
         self.assertEqual(response.status_code, 200, response.content)
         self.assertTrue(self.study(1, 1).context["listening_audio"]["ready"])
+        provider.assert_called_once()
+
+    @patch("study.audio.french.synthesize")
+    def test_playback_adds_one_silent_second_without_changing_the_saved_question(self, provider):
+        def decode(audio):
+            return subprocess.run(
+                [
+                    imageio_ffmpeg.get_ffmpeg_exe(), "-v", "error", "-f", "mp3", "-i", "pipe:0",
+                    "-f", "s16le", "pipe:1",
+                ],
+                input=audio, capture_output=True, check=True, timeout=30,
+            ).stdout
+
+        original = listening_mp3("sine=frequency=440:duration=1")
+        provider.return_value = original, TIMING
+        url = self.study(1, 1).context["listening_audio"]["prepare_url"]
+        self.assertEqual(self.prepare(url).status_code, 200)
+        with self.settings(FRENCH_AUDIO_GENERATION_ENABLED=False):
+            media = self.study(1, 1).context["listening_audio"]["url"]
+            response = self.client.get(media)
+            played = response.content
+            before, after = decode(original), decode(played)
+            self.assertTrue(after.startswith(before))
+            added = after[len(before):]
+            self.assertAlmostEqual(len(added) / (44100 * 2), 1, delta=.02)
+            self.assertFalse(any(added[1152 * 2:]))
+            self.assertEqual(self.client.head(media)["Content-Length"], str(len(played)))
+            tail = self.client.get(media, HTTP_RANGE=f"bytes={len(original)}-", HTTP_IF_RANGE=response["ETag"])
+            self.assertEqual(tail.status_code, 206)
+            self.assertEqual(tail.content, played[len(original):])
+            with patch("study.audio.listening.MAX_AUDIO_BYTES", len(original)):
+                self.assertEqual(self.client.get(media, HTTP_IF_NONE_MATCH=response["ETag"]).content, original)
+        saved = EO3Narration.objects.get()
+        self.assertEqual(bytes(saved.audio), original)
+        self.assertEqual(saved.timing, TIMING)
         provider.assert_called_once()
 
     @patch("study.audio.french.synthesize", return_value=(AUDIO, TIMING))

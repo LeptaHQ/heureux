@@ -27,7 +27,7 @@ from study.expression.eo.tache_3.responses import reviewed_model
 
 from . import factories
 from .browser_server import BrowserLiveServerThread
-from .test_french_audio import SETTINGS
+from .test_french_audio import SETTINGS, listening_mp3
 from .test_eo3_audio import AUDIO, AUDIO_PIN, TIMING, timed_upstream, upstream
 from .test_saved_audio import saved_writing_take
 from .test_voice_previews import PUBLIC_CLIPS
@@ -705,7 +705,8 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         question = test.questions[0]
         text = "\n\n".join([question.prompt_fr, *(f"{c.letter}. {c.text_fr}" for c in question.choices)])
         starts = [index * 0.05 for index in range(len(text))]
-        provider.return_value = self.silent_audio, word_timings(text, list(text), starts, [t + 0.05 for t in starts])
+        recording = listening_mp3("anullsrc=r=44100:cl=mono:d=10")
+        provider.return_value = recording, word_timings(text, list(text), starts, [t + 0.05 for t in starts])
         self.page.goto(self.live_server_url + reverse("study:comprehension_oral_question_study", args=[test.slug, 1]))
         player = self.page.locator("[data-co-audio-reader]")
         play = player.locator("[data-eo3-toggle]")
@@ -745,7 +746,7 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         expect(transcript).to_have_count(1)
         play.click()
         self.page.wait_for_function(f"() => {paint} === 'Regardez'")
-        audio.evaluate("a => { a.pause(); a.currentTime = a.duration - 0.05; }")
+        audio.evaluate("a => { a.pause(); a.currentTime = a.duration - 1.05; }")
         self.page.wait_for_function(f"() => {paint} === 'envie'")
         provider.assert_called_once()
 
@@ -757,7 +758,7 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
 
         test = next(t for t in content.load_comprehension_tests() if t.slug == "co-test-1")
         Command()._import_comprehension_tests([test])
-        provider.return_value = self.silent_audio, []
+        provider.return_value = listening_mp3("anullsrc=r=44100:cl=stereo:d=20", seek_table=True), []
         self.page.set_viewport_size({"width": 320, "height": 640})
         first = self.client.post(reverse("study:comprehension_oral_start", args=[test.slug]))
         self.page.clock.install()
@@ -792,6 +793,7 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.assertEqual(audio.evaluate("a => a.defaultPlaybackRate"), 1.25)
         self.assertTrue(self.page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
         self.page.wait_for_function("() => document.querySelector('[data-eo3-audio]').currentTime > 0")
+        self.assertAlmostEqual(audio.evaluate("a => a.duration"), 21, delta=.08)
         self.assertEqual(audio.evaluate("a => a.playbackRate"), 1.25)
         player.locator("[data-eo3-speed-toggle]").click()
         player.locator('[data-eo3-speed="0.85"]').click()
@@ -822,6 +824,7 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         expect(play).to_have_attribute("aria-pressed", "true")
         expect(play).to_be_disabled()
         self.assertEqual(self.page.evaluate("__spoken.length"), 0)
+        self.assertAlmostEqual(self.page.evaluate("__recording.buffer.duration"), 21, delta=.08)
         self.page.evaluate("__recording.stop()")
         expect(player).to_contain_text("Écoute utilisée")
         self.page.clock.run_for(1000)

@@ -612,6 +612,8 @@ Preparation requires `FRENCH_AUDIO_ENABLED`, `FRENCH_AUDIO_GENERATION_ENABLED`,
 `ELEVENLABS_API_KEY` and a positive `FRENCH_AUDIO_CHARACTER_BUDGET`. Learners
 also need `ADMIN_PIN`.
 Turning off generation or removing the key or PIN does not disable saved audio.
+Heureux adds about one second of silence to the end of each CO recording
+at playback. This works for previously saved recordings without using more credits.
 
 **Écouter le test** plays the saved recordings. When preparation is available,
 the button shows a download arrow and reads **Télécharger et écouter le test**
@@ -666,8 +668,9 @@ At zero the simulation ends and only submitted answers count.
 Each question allows one full playback at normal speed, even after a refresh.
 The server delivers the saved MP3 or device speech only after claiming that
 play. Simulation never prepares audio or exposes a reusable recording link.
-After playback ends, you have 15 seconds to answer. This is a simulation rule,
-not a published TCF Canada time limit. At zero, the simulation saves your
+The 15-second answer timer starts after playback, including the final pause.
+This is a simulation rule, not a published TCF Canada time limit.
+At zero, the simulation saves your
 selection or marks the question **Sans réponse**, then moves on. You can
 advance early with **Suivante**, but you can’t go back. **Terminer** opens
 the corrections and counts unanswered questions as zero. Practice and Quick

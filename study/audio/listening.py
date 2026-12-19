@@ -10,12 +10,13 @@ from django.urls import reverse
 from study.audio.heureux_voices import LISTENING_VOICES
 from study.audio.pins import generation_authorization_available
 from study.expression.eo.tache_3.audio import (
-    MAX_DIALOGUE_CHARACTERS, NarrationSpec, OUTPUT_FORMAT, on_demand_enabled, saved_recordings,
+    MAX_AUDIO_BYTES, MAX_DIALOGUE_CHARACTERS, NarrationSpec, OUTPUT_FORMAT, on_demand_enabled, saved_recordings,
 )
 from study.models import ComprehensionChoice, ComprehensionMode, ComprehensionQuestion
 
 
 PREFIX = "co/"
+END_PAUSE_FRAMES = round(44100 / 1152)  # One second of MPEG-1 Layer III audio.
 
 
 def published_questions():
@@ -70,8 +71,46 @@ def recordings(groups):
     return saved_recordings(groups).filter(saved_text__isnull=False, saved_owner_id__isnull=True)
 
 
+def _with_end_pause(audio):
+    """Append silence to the playback copy without re-encoding the speech."""
+    start = 0
+    if audio.startswith(b"ID3"):
+        # The four seven-bit ID3v2 size bytes exclude the ten-byte header.
+        for digit in audio[6:10]:
+            start = (start << 7) | digit
+        start += 10
+
+    # Only pad ElevenLabs' mp3_44100_64 format. A padded frame is 209 bytes;
+    # zero side information and data encode silence in the original channel mode.
+    header = audio[start:start + 4]
+    if len(audio) < start + 208 or header[:2] != b"\xff\xfb" or header[2] & 0xFC != 0x50:
+        return audio
+    mode = header[3] & 0xC0
+    frame = bytes((0xFF, 0xFB, 0x52, mode)).ljust(209, b"\0")
+    pause = frame * END_PAUSE_FRAMES
+    if len(audio) + len(pause) > MAX_AUDIO_BYTES:
+        return audio
+
+    # WebKit trusts the frame and byte counts after the mono/stereo side information.
+    tag = start + 4 + (17 if mode == 0xC0 else 32)
+    if audio[tag:tag + 4] not in (b"Xing", b"Info"):
+        return audio + pause
+    result = bytearray(audio)
+    offset = tag + 8
+    for flag, extra in ((1, END_PAUSE_FRAMES), (2, len(pause))):
+        if audio[tag + 7] & flag:
+            count = int.from_bytes(audio[offset:offset + 4], "big")
+            if count > len(audio):
+                return audio
+            result[offset:offset + 4] = (count + extra).to_bytes(4, "big")
+            offset += 4
+    result.extend(pause)
+    return bytes(result)
+
+
 def recorded_audio(content_key, fingerprint):
-    return recordings([PREFIX + content_key]).filter(pk=fingerprint).values_list("audio", flat=True).first()
+    audio = recordings([PREFIX + content_key]).filter(pk=fingerprint).values_list("audio", flat=True).first()
+    return _with_end_pause(bytes(audio)) if audio else None
 
 
 def _recording_plan(questions, snapshots=None):

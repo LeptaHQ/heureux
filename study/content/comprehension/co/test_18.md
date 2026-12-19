@@ -35,7 +35,7 @@ All 39 questions have French text on screen. Q1–Q4 also have pictures. The rec
 
 **Q1–Q10.** Listen to A–D. Q1 and Q3 go straight to the options; Q2 and Q4 first tell you to look at the picture. Q2 has the same choices as Test 15 Q2 but a different scene. Q7 uses *jouer de la guitare*, as in Test 2 Q5. Q10 uses the commands *parlez* and *rappelez*, which sound like the printed infinitives. From Q11 on, read the choices yourself.
 
-**Q11–Q20.** Q11 is Karine’s story from Test 5 with a different set of choices. Q13 keeps *Angleterre* in A even though the friend mentions *Argentine*. Q15 follows Test 16 Q13 for the school interview. Q16’s broken opening is read as *pour ce septuagénaire à la retraite*; the exact age is uncertain. Q17 uses *desseins* for plans. Q18 keeps the unusual wording of B. Q20 reads the name as *Hélène Carrère d’Encausse*.
+**Q11–Q20.** Q11 is Karine’s story from Test 5 with a different set of choices. Q13 keeps *Angleterre* in A even though the friend mentions *Argentine*. Q15 follows Test 16 Q13 for the school interview. Q16’s broken opening is read as *pour ce septuagénaire à la retraite*; the exact age is uncertain. Q17 uses *desseins* for plans. In Q18, B uses *une rencontre des ministres* from Test 19 Q18 instead of the garbled *l’élargissement des ministres*. This bulletin says *en Asie*; Test 19 says *en Inde*. Q20 reads the name as *Hélène Carrère d’Encausse*.
 
 **Q21–Q29.** Q21 follows Test 7 for the introduction and the name in the question. Q22 uses *juge et partie*, as in Test 17. In Q24, Test 11 helps restore *pêche d’intérieur*, and this card clarifies *geler à attendre le poisson*. In Q26, C reads *à rassembler* for the documents to gather. Q27 gives the start time but leaves out the contradictory end time printed as “10 h à 10 h.” The boat passes under *ponts* (bridges). The names *Safim* and *Ogania* are uncertain. Q28 restores *à l’ordre du jour* and *tâches*. Q29 reads *ce communiqué* in the question and *on entend* in C.
 
@@ -1524,7 +1524,7 @@ Happiness isn’t something we’re born with, the experts tell us. We learn it.
 | | Français | English |
 | --- | --- | --- |
 | A | L’état de la recherche mondiale sur le cancer. | The state of cancer research worldwide. |
-| B | L’élargissement des ministres européens de l’écologie. | An expansion in the ranks of European environment ministers. |
+| B | Une rencontre des ministres européens de l’écologie. | A meeting of European environment ministers. |
 | C | La lutte contre le réchauffement climatique en Asie. | The fight against global warming in Asia. |
 | D | Un reportage sur les lieux d’un tremblement de terre. | A report from the scene of an earthquake. |
 
@@ -1532,7 +1532,7 @@ Happiness isn’t something we’re born with, the experts tell us. We learn it.
 
 **A.** The last headline announces fundraising concerts. We don’t hear about progress in research.
 
-**B.** The wording of this choice is odd. The leaders we actually hear about are Canadian provincial premiers meeting in Ottawa. There’s no mention of Europe or of adding ministers.
+**B.** There is a meeting about climate change, but listen to who’s going: *les premiers ministres des provinces* are Canada’s provincial premiers, not European environment ministers. Their meeting in Ottawa is the second story.
 
 **C.** Two real details, one false pairing. Asia goes with the earthquake. Climate change goes with the meeting in Ottawa.
 

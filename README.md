@@ -544,8 +544,8 @@ The input label and signal indicator stay on the device.
 `study/content/comprehension/co/` contains the notebooks for Test 1 (Série 40),
 Test 2 (Série 39), Tests 3–7, Test 8 (Série 31), Test 9 (Série 33),
 Test 10 (Série 32), Test 11 (Série 30), Test 12 (Série 29), Test 13 (Série 28),
-Test 14 (Série 27), Test 15 (Série 26), Test 16 (Série 25), Test 17 (Série 24)
-and Test 18 (Série 23). All eighteen run from Q39 to Q1 for review.
+Test 14 (Série 27), Test 15 (Série 26), Test 16 (Série 25), Test 17 (Série 24),
+Test 18 (Série 23) and Test 19 (Série 22). All nineteen run from Q39 to Q1 for review.
 Heureux presents questions, results and bookmarks from Q1 to Q39.
 Keep the original numbers, quick-review rows, numbered prompts, four
 bilingual options, answer keys and choice explanations together when adding
@@ -558,7 +558,7 @@ unavailable, Play uses the device voice. Both support speed, pause, restart
 and stop. Speaker labels are displayed but not read aloud. Keep
 editorial notes and fragments after the question out of both transcripts.
 
-For spoken options (Tests 1, 3, 11 and 16 Q1–Q9; Test 2 Q1–Q6 and Q8; Tests 4, 6, 8, 15 and 17 Q1–Q8;
+For spoken options (Tests 1, 3, 11 and 16 Q1–Q9; Test 2 Q1–Q6 and Q8; Tests 4, 6, 8, 15, 17 and 19 Q1–Q8;
 Test 5 Q1–Q6; Tests 7, 13 and 14 Q1–Q7; Tests 9, 10, 12 and 18 Q1–Q10), the gold button reads A–D in order.
 The importer checks both languages against the choices table,
 then uses that table alone for playback and correction. Only the letters
@@ -568,10 +568,11 @@ and 8, Q1, Q2 and Q5 in Test 3, Q1–Q2 in Tests 9, 12, 16 and 17, Q1–Q4 in Te
 and Q1–Q5 in Test 15. Test 15 Q3 reuses the winter scene from Test 3 Q2.
 Test 11 Q1 and Test 13 Q2 reuse the market scene from Test 6 Q2.
 Test 13 Q1 reuses the gym reception desk from Test 2 Q1.
+Test 19 Q1 reuses the post office scene from Test 16 Q1.
 Test 4 Q1 and Test 5 Q1–Q4 use original Heureux practice illustrations
 because the source did not include the pictures.
-Test 2 Q2–Q3, Test 3 Q1–Q2, Test 15 Q3–Q5, Test 17 Q1–Q2 and Test 18 Q1 and Q3
-have no spoken prompt, so only A–D play.
+Test 2 Q2–Q3, Test 3 Q1–Q2, Test 15 Q3–Q5, Test 17 Q1–Q2, Test 18 Q1 and Q3,
+and Test 19 Q1 have no spoken prompt, so only A–D play.
 Test 9 Q34 keeps the car-sound transcript and prompt. Its written choices
 are provisional because the source shows Test 1 Q35’s urban-planning options.
 Replacing those choices alone will not change the recording.
@@ -599,6 +600,9 @@ Test 18 Q2 has the same choices as Test 15 Q2 but a different picture.
 Q37 uses *site naturel rare* from Test 13 Q37, consistent with *assez unique*.
 Q38 pairs the interview about strain at work with its matching choices from
 Test 11 Q38 (B). The source card marks A in an unrelated set of choices.
+Test 19 Q9 uses the same choices as Test 4 Q9 but asks about a missing passport
+copy in a phone message. Test 19 Q18 clarifies *une rencontre des ministres*
+in Test 18 Q18. The bulletins keep their different locations: India and Asia.
 Keep personal answer annotations out of the shared notebooks.
 
 Each `test_NN.voices.json` beside a CO notebook assigns French voice roles

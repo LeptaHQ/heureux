@@ -140,12 +140,7 @@
 }
 .co-history time { margin-right: auto; color: var(--text-soft); }
 
-.co-position,
-.co-sheet > :not(.co-feedback),
-.co-sheet .co-feedback > :not(.co-notebook) {
-  max-width: min(100%, 48rem);
-  margin-inline: auto;
-}
+.co-session { max-width: 48rem; margin-inline: auto; }
 .co-sheet .co-heading { flex-wrap: nowrap; margin-top: 0; }
 .co-sheet h1 { font-size: clamp(1.55rem, 4vw, 2.15rem); line-height: 1.16; }
 .co-picture {

@@ -16559,10 +16559,9 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.assert_no_horizontal_overflow()
 
         self.page.set_viewport_size({"width": 1280, "height": 844})
-        for section in (navigator, heading, player, choice_list, verdict):
+        notebook = self.page.locator(".co-notebook")
+        for section in (navigator, heading, player, choice_list, verdict, notebook):
             self.assertAlmostEqual(section.bounding_box()["width"], question_width, delta=1)
-        notebook = self.page.locator(".co-notebook details").first
-        self.assertAlmostEqual(notebook.bounding_box()["width"], test_width, delta=1)
 
         navigator.get_by_role("link", name="Question 1", exact=True).click()
         expect(self.page.locator("h1")).to_have_text("Question 1")

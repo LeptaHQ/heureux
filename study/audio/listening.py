@@ -74,21 +74,38 @@ def recorded_audio(content_key, fingerprint):
     return recordings([PREFIX + content_key]).filter(pk=fingerprint).values_list("audio", flat=True).first()
 
 
-def players(questions, snapshots=None, *, user=None):
-    if not settings.FRENCH_AUDIO_ENABLED:
-        return {}
+def _recording_plan(questions, snapshots=None):
     specs = {}
     for question in questions:
         spec = question_spec(question, snapshots[question.pk] if snapshots else None)
         if spec:
             specs[question.pk] = spec
+    return specs, recordings([spec.group for spec in specs.values()])
+
+
+def _can_prepare(user):
+    return on_demand_enabled() and generation_authorization_available(user)
+
+
+def test_needs_preparation(test, user):
+    if not settings.FRENCH_AUDIO_ENABLED or not _can_prepare(user):
+        return False
+    # A short practice attempt can omit questions that still belong to the full playlist.
+    questions = published_questions().filter(test=test).only("content_key", "passage_fr", "prompt_fr", "listening")
+    specs, saved = _recording_plan(questions)
+    ready = set(saved.values_list("group", "pk"))
+    return any((spec.group, spec.fingerprint) not in ready for spec in specs.values())
+
+
+def players(questions, snapshots=None, *, user=None):
+    if not settings.FRENCH_AUDIO_ENABLED:
+        return {}
+    specs, saved = _recording_plan(questions, snapshots)
     ready = {
         (group, fingerprint): timing
-        for group, fingerprint, timing in recordings([spec.group for spec in specs.values()]).values_list(
-            "group", "pk", "timing",
-        )
+        for group, fingerprint, timing in saved.values_list("group", "pk", "timing")
     }
-    can_prepare = on_demand_enabled() and generation_authorization_available(user)
+    can_prepare = _can_prepare(user)
     result = {}
     for pk, spec in specs.items():
         if (spec.group, spec.fingerprint) in ready:

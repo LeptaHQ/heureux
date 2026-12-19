@@ -419,6 +419,29 @@ class ListeningAudioTests(TestCase):
         provider.assert_called_once()
 
     @patch("study.audio.french.synthesize", return_value=(AUDIO, []))
+    def test_listening_download_is_offered_only_for_missing_or_changed_recordings(self, provider):
+        detail = reverse("study:comprehension_oral_test", args=["co-test-5"])
+        playlist = reverse("study:co_audio_playlist", args=["co-test-5"])
+        questions = listening.published_questions().filter(test__slug="co-test-5")
+        questions.filter(number__gt=2).update(is_active=False)
+        first, second = self.client.get(playlist).json()["missing"]
+        self.assertEqual(self.prepare(first["prepare_url"]).status_code, 200)
+        self.assertContains(self.client.get(detail), 'aria-label="Télécharger et écouter le test"')
+        with self.settings(FRENCH_AUDIO_GENERATION_ENABLED=False):
+            self.assertContains(self.client.get(detail), 'aria-label="Écouter le test"')
+
+        self.assertEqual(self.prepare(second["prepare_url"]).status_code, 200)
+        questions.filter(number=1).update(correct_explanation="Updated explanation.")
+        ready = self.client.get(detail)
+        self.assertNotContains(ready, "Télécharger et écouter le test")
+        self.assertContains(ready, 'aria-label="Écouter le test"')
+
+        questions.filter(number=2).update(prompt_fr="Regardez la deuxième image.")
+        self.assertContains(self.client.get(detail), 'aria-label="Télécharger et écouter le test"')
+        self.assertEqual([item["number"] for item in self.client.get(playlist).json()["missing"]], [2])
+        self.assertEqual(provider.call_count, 2)
+
+    @patch("study.audio.french.synthesize", return_value=(AUDIO, []))
     def test_failed_save_releases_the_next_question_without_refunding_or_repeating(self, provider):
         first, second = [self.study(1, n).context["listening_audio"] for n in (37, 38)]
         with (

@@ -212,7 +212,14 @@
     }
     var data = await response.json();
     if (!response.ok) throw new Error(data.message || "Lecture continue indisponible.");
-    return {data: data, tracks: validate(data)};
+    var validated = validate(data);
+    if (listening && !signal.aborted) {
+      var missing = data.missing.length > 0;
+      startLabel = startTitle = missing ? "Télécharger et écouter le test" : "Écouter le test";
+      toggle.querySelector("[data-co-series-download]").classList.toggle("hidden", !missing);
+      toggle.querySelector("[data-co-series-play]").classList.toggle("hidden", missing);
+    }
+    return {data: data, tracks: validated};
   }
   async function start() {
     active = true;

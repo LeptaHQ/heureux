@@ -592,9 +592,12 @@ Preparation requires `FRENCH_AUDIO_ENABLED`, `FRENCH_AUDIO_GENERATION_ENABLED`,
 also need `ADMIN_PIN`.
 Turning off generation or removing the key or PIN does not disable saved audio.
 
-**Télécharger et écouter le test** on a CO test page checks all published
-questions, even during a shorter practice attempt. The confirmation dialog
-shows the number of missing recordings and their maximum total characters.
+**Écouter le test** plays the saved recordings. When preparation is available,
+the button shows a download arrow and reads **Télécharger et écouter le test**
+only if a recording is missing or its spoken text or voices have changed.
+The check covers all published questions, even during a shorter practice
+attempt. The confirmation dialog shows the number of missing recordings
+and their maximum total characters.
 Confirm once for that list (learners enter the PIN). Heureux prepares one
 question at a time, checking authorization, cache, daily limit and budget
 before each new recording. Stopping, leaving the page or encountering an

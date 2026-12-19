@@ -10,17 +10,22 @@
           {% listening_retry test %}
         {% endif %}
         {% if questions and french_audio_enabled %}
+          {% with label=listening_needs_preparation|yesno:"Télécharger et écouter le test,Écouter le test" %}
           <button class="icon-button" type="button" data-co-series data-eo3-series-toggle data-annotation-exclude
             data-eo3-series-url="{% url 'study:co_audio_playlist' test.slug %}" aria-pressed="false"
-            aria-label="Télécharger et écouter le test" title="Télécharger et écouter le test">
+            aria-label="{{ label }}" title="{{ label }}">
             <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8">
               <g data-eo3-series-start-icon>
-                <path d="M7 4v11m-4-4 4 4 4-4M2 18v2h10v-2"></path>
-                <path d="M15 6l7 6-7 6z" fill="currentColor"></path>
+                <g data-co-series-download{% if not listening_needs_preparation %} class="hidden"{% endif %}>
+                  <path d="M7 4v11m-4-4 4 4 4-4M2 18v2h10v-2"></path>
+                  <path d="M15 6l7 6-7 6z" fill="currentColor"></path>
+                </g>
+                <path data-co-series-play{% if listening_needs_preparation %} class="hidden"{% endif %} d="M7 5l11 7-11 7z" fill="currentColor"></path>
               </g>
               <path data-eo3-series-stop-icon d="M6 6h12v12H6z" fill="currentColor"></path>
             </svg>
           </button>
+          {% endwith %}
         {% endif %}
       </div>
       {% if questions or test.active_simulation %}

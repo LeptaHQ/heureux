@@ -810,6 +810,11 @@ def comprehension_test_detail(
             "test": test,
             "questions": questions,
             "question_columns": (questions[:midpoint], questions[midpoint:]),
+            "listening_needs_preparation": (
+                mode == ComprehensionMode.ORALE
+                and bool(questions)
+                and listening.test_needs_preparation(test, request.user)
+            ),
             "attempt_history": test.completed_attempts[:6],
         },
     )

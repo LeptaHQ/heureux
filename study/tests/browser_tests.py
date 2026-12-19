@@ -16700,7 +16700,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         batch = self.page.locator("[data-comprehension-batch-group]").first
         batch.locator(":scope > summary").click()
         tests = batch.locator(".comprehension-progress-row")
-        expect(tests).to_have_count(4)
+        expect(tests).to_have_count(5)
         retry = tests.first.get_by_role("button", name="À refaire")
         retry.click()
         expect(retry).to_have_attribute("aria-pressed", "true")

@@ -29,7 +29,7 @@ For Q31–Q39, try one little trick. When you hear *complètement*, ask “What,
 
 These are practice readings based on the supplied transcripts, not transcriptions checked against the original audio. The speaker labels suggest how to follow the exchanges. In Q4, the room number is uncertain. In Q19, the applicant count differs between versions. Neither detail decides the answer.
 
-Test 21 Q23 clarifies the opening of Q24: the cars *étaient à essayer*, “were available to try out”. Q27 omits an unclear fragment after *mon précédent film*. Q29 and Q37 draw on clearer versions of the same passages in earlier tests. Q32 keeps the repeated sentence about marketing products only once. The start of the interviewee’s reply in Q33 is reconstructed. The names at the end of Q39 are uncertain.
+Test 21 Q23 clarifies the opening of Q24: the cars *étaient à essayer*, “were available to try out”. Q27 omits an unclear fragment after *mon précédent film*. Q29 and Q37 draw on clearer versions of the same passages in earlier tests. Q32 keeps the repeated sentence about marketing products only once. The start of the interviewee’s reply in Q33 is reconstructed. In Q39, Tests 9 and 36 Q38 help identify *Carolei* and *Sabrevois, en Montérégie* for the garbled *Caroli* and *Sabrevour des Régis*. The surname *Barry* is still uncertain.
 
 In Q35, Test 14 Q35 clarifies *un lien de confiance*. Choice A has been adapted for practice. The speaker says *presque aucun moyen* (hardly any way) and *la population* (the public), not *aucun moyen* (no way) and *les écologistes* (environmentalists).
 
@@ -91,7 +91,7 @@ In Q35, Test 14 Q35 clarifies *un lien de confiance*. Choice A has been adapted 
 
 **Journaliste :** La qualité, vous savez, la très grande qualité, tout ça, ça a un prix. Si on veut trouver une place sur le marché, il faut donc, et c’est tout un exercice, arriver à produire des aliments à des coûts qui sont quand même abordables.
 
-**Journaliste :** Et c’est l’exercice qui occupe en ce moment Sophie Barry de Caroli. C’est une petite fabrique de pâtes et de sauce qui est installée à Sabrevour des Régis.
+**Journaliste :** Et c’est l’exercice qui occupe en ce moment Sophie Barry de Carolei. C’est une petite fabrique de pâtes et de sauce qui est installée à Sabrevois, en Montérégie.
 
 **Question 39.** Que cherche à faire cette entreprise ?
 
@@ -102,7 +102,7 @@ In Q35, Test 14 Q35 clarifies *un lien de confiance*. Choice A has been adapted 
 
 **Journalist:** Quality, you know, really high quality, comes at a price. So if you want to carve out a place for yourself in the market, you have to find a way to produce food at a cost that’s still affordable. And that’s quite a challenge.
 
-**Journalist:** That’s the challenge Sophie Barry of Caroli is working on right now. It’s a small pasta and sauce factory based in Sabrevour des Régis.
+**Journalist:** That’s the challenge Sophie Barry of Carolei is working on right now. It’s a small pasta and sauce factory based in Sabrevois, in the Montérégie region.
 
 **Question 39.** What is this company trying to do?
 

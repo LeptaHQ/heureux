@@ -548,8 +548,9 @@ Test 14 (Série 27), Test 15 (Série 26), Test 16 (Série 25), Test 17 (Série 2
 Test 18 (Série 23), Test 19 (Série 22), Test 20 (Série 21), Test 21 (Série 20),
 Test 22 (Série 19), Test 23 (Série 18), Test 24 (Série 17), Test 25 (Série 16),
 Test 26 (Série 15), Test 27 (Série 14), Test 28 (Série 13), Test 29 (Série 12),
-Test 30 (Série 11), Test 31 (Série 10), Test 32 (Série 9), Test 33 (Série 8)
-Test 34 (Série 7) and Test 35 (Série 5). All thirty-five run from Q39 to Q1 for review.
+Test 30 (Série 11), Test 31 (Série 10), Test 32 (Série 9), Test 33 (Série 8),
+Test 34 (Série 7), Test 35 (Série 5) and Test 36 (Série 4).
+All thirty-six run from Q39 to Q1 for review.
 Heureux presents questions, results and bookmarks from Q1 to Q39.
 Keep the original numbers, quick-review rows, numbered prompts, four
 bilingual options, answer keys and choice explanations together when adding
@@ -562,14 +563,14 @@ unavailable, Play uses the device voice. Both support speed, pause, restart
 and stop. Speaker labels are displayed but not read aloud. Keep
 editorial notes and fragments after the question out of both transcripts.
 
-For spoken options (Tests 1, 3, 11, 16, 22, 23, 27, 28 and 31 Q1–Q9; Test 2 Q1–Q6 and Q8; Tests 4, 6, 8, 15, 17, 19 and 24 Q1–Q8;
+For spoken options (Tests 1, 3, 11, 16, 22, 23, 27, 28, 31 and 36 Q1–Q9; Test 2 Q1–Q6 and Q8; Tests 4, 6, 8, 15, 17, 19 and 24 Q1–Q8;
 Tests 5, 20 and 30 Q1–Q6; Tests 7, 13, 14, 21, 26 and 34 Q1–Q7; Tests 9, 10, 12, 18, 25, 29, 32 and 33 Q1–Q10;
 Test 35 Q1–Q11), the gold button reads A–D in order.
 The importer checks both languages against the choices table,
 then uses that table alone for playback and correction. Only the letters
 appear on the buttons until correction. The supplied illustrations in
 `study/static/study/images/` cover Q1 in Tests 1, 7, 14, 21 and 25, Q1–Q3 in Tests 2, 6,
-8 and 28, Q1, Q2 and Q5 in Test 3, Q1–Q2 in Tests 9, 12, 16, 17, 22, 23, 26, 29, 30 and 34, Q1–Q4 in Tests 10, 18, 24, 27 and 31,
+8 and 28, Q1, Q2 and Q5 in Test 3, Q1–Q2 in Tests 9, 12, 16, 17, 22, 23, 26, 29, 30, 34 and 36, Q1–Q4 in Tests 10, 18, 24, 27 and 31,
 Q1–Q5 in Tests 15 and 33 and Q1–Q8 in Test 35. Test 15 Q3 reuses the winter scene from Test 3 Q2.
 Test 11 Q1 and Test 13 Q2 reuse the market scene from Test 6 Q2.
 Test 13 Q1 reuses the gym reception desk from Test 2 Q1.
@@ -586,11 +587,12 @@ Test 33 Q3 reuses the map from Test 9 Q2 and Q4–Q5 reuse Test 15 Q4–Q5.
 Test 34 Q1 reuses the gallery from Test 6 Q1.
 Test 35 adds the cinema queue in Q4. Q1–Q3 reuse Test 1 Q1, Test 31 Q1
 and Test 27 Q2; Q5–Q8 reuse Test 3 Q5, Test 29 Q2, Test 12 Q2 and Test 24 Q4.
+Test 36 reuses the gallery from Test 6 Q1 and the pool from Test 18 Q4.
 Test 4 Q1 and Test 5 Q1–Q4 use original Heureux practice illustrations
 because the source did not include the pictures.
 Test 2 Q2–Q3, Test 3 Q1–Q2, Test 15 Q3–Q5, Test 17 Q1–Q2, Test 18 Q1 and Q3,
 Test 19 Q1, Test 23 Q2, Test 26 Q1, Test 27 Q4, Test 31 Q1–Q4, Test 33 Q1–Q5
-and Tests 34 and 35 Q1–Q2 have no spoken prompt, so only A–D play.
+and Tests 34–36 Q1–Q2 have no spoken prompt, so only A–D play.
 Test 22 Q1 plays the instructions followed directly by A–D. Q3 and Q10
 also keep the narrator’s instructions separate from the conversation.
 Test 9 Q34 keeps the car-sound transcript and prompt. Its written choices
@@ -670,6 +672,10 @@ Test 35 Q16 helps restore *n’aient pas de jeu libre* in Test 1 Q16.
 Q37 keeps the sociologist’s own question in his turn and restores the
 exam prompt from Tests 15 and 21 Q39. Q39 clarifies *l’expression de
 Victor Hugo* in Test 22 Q38.
+Test 36 Q15 reads *les toiles* for *les étoiles* in the Matisse passage.
+Q36 uses *Biographie de la faim* for the printed *fin* and flags the
+reconstructed opening. Q38 helps locate Test 6 Q39’s pasta factory in
+Sabrevois, Montérégie.
 Keep personal answer annotations out of the shared notebooks.
 
 Each `test_NN.voices.json` beside a CO notebook assigns French voice roles

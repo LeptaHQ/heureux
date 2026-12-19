@@ -643,6 +643,8 @@ during a simulation of that test.
 The listening library uses the shared five-test batches. **Quick review** shows
 the notebook’s English topics, French cues and listening tips. Each row opens
 the question without scoring or changing the current practice attempt.
+The arrows and test picker above and below the table switch between available
+Quick reviews in catalogue order, skipping tests currently in simulation.
 **À refaire** adds a question to the same list from the test, practice or
 correction page. Marking a test includes all its questions; you can then remove
 individual questions. Removing the test keeps questions you bookmarked yourself.

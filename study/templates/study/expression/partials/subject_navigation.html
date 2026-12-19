@@ -1,8 +1,8 @@
 {% comment %}
 Shared previous/next navigation for subject detail pages: round arrow links
 around a "Sujet N sur M" pill. Callers pass resolved URLs and titles;
-optional choices turn the pill into a subject picker. Label, noun and the
-action names default to the subject wording.
+optional choices turn the pill into a picker. Choices without a position
+use their label as-is. Labels and actions default to the subject wording.
 {% endcomment %}
 {% firstof previous_url theme_navigation.previous.url as previous_destination %}
 {% firstof next_url theme_navigation.next.url as next_destination %}
@@ -19,7 +19,7 @@ action names default to the subject wording.
 
   {% if choices %}
   <div class="prompt-nav__picker">
-    <label class="sr-only" for="prompt-select-{% if bottom %}bottom{% else %}top{% endif %}">Choisir un sujet dans ce thème</label>
+    <label class="sr-only" for="prompt-select-{% if bottom %}bottom{% else %}top{% endif %}">{{ picker_label|default:"Choisir un sujet dans ce thème" }}</label>
     <select id="prompt-select-{% if bottom %}bottom{% else %}top{% endif %}" class="prompt-nav__select" data-custom-select data-subject-select>
       {% regroup choices by group as choice_groups %}
       {% for group in choice_groups %}
@@ -27,7 +27,7 @@ action names default to the subject wording.
         <optgroup label="{{ group.grouper.name }}">
         {% endif %}
           {% for choice in group.list %}
-          <option value="{{ choice.url }}" data-short-label="Sujet {{ choice.position }} sur {{ total }}"{% if choice.selected %} selected{% endif %}>Sujet {{ choice.position }} · {{ choice.label }}</option>
+          <option value="{{ choice.url }}"{% if choice.position %} data-short-label="Sujet {{ choice.position }} sur {{ total }}"{% endif %}{% if choice.selected %} selected{% endif %}>{% if choice.position %}Sujet {{ choice.position }} · {% endif %}{{ choice.label }}</option>
           {% endfor %}
         {% if group.grouper %}
         </optgroup>

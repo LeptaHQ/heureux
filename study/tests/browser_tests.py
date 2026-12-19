@@ -16605,6 +16605,28 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(opened.get_by_text("C. Happy birthday, Mum.", exact=True)).to_be_visible()
         self.assert_no_horizontal_overflow()
 
+    def test_listening_quick_review_switches_tests_from_both_navigation_rows(self):
+        Command()._import_comprehension_tests([t for t in content.load_comprehension_tests() if t.mode == "orale"][:3])
+        first, second, third = [reverse("study:listening_quick_review", args=[f"co-test-{n}"]) for n in (1, 2, 3)]
+        self.page.goto(self.live_server_url + first)
+        navigation = self.page.get_by_role("navigation", name="Navigation entre les tests")
+        expect(navigation).to_have_count(2)
+        for width, row in ((1280, navigation.first), (320, navigation.last)):
+            self.page.set_viewport_size({"width": width, "height": 844})
+            expect(navigation.locator(".custom-select__value")).to_have_text(["Test 1"] * 2)
+            expect(navigation.locator('[rel="prev"]')).to_have_count(0)
+            row.get_by_role("button", name="Choisir un test").click()
+            options = row.get_by_role("option")
+            expect(options).to_have_text(["Test 1", "Test 2", "Test 3"])
+            expect(row.get_by_role("listbox")).to_be_in_viewport(ratio=0.99)
+            self.assert_no_horizontal_overflow()
+            self.assert_opens_in_current_tab(options.last.click, third)
+            expect(navigation.locator(".custom-select__value")).to_have_text(["Test 3"] * 2)
+            expect(navigation.locator('[rel="next"]')).to_have_count(0)
+            self.assert_opens_in_current_tab(row.get_by_role("link", name="Test précédent").click, second)
+            expect(navigation.locator(".custom-select__value")).to_have_text(["Test 2"] * 2)
+            self.assert_opens_in_current_tab(row.get_by_role("link", name="Test précédent").click, first)
+
     def test_listening_batch_actions_keep_the_test_visible_and_reset_progress(self):
         test = factories.make_comprehension_test(mode=ComprehensionMode.ORALE, question_count=39)
         factories.make_comprehension_attempt(user=self.user, test=test, answered_questions=2)

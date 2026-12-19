@@ -726,15 +726,34 @@ def listening_session_delete(request, test_slug):
 
 @require_GET
 def listening_quick_review(request, test_slug):
-    test = get_object_or_404(
-        ComprehensionTest, slug=test_slug, mode=ComprehensionMode.ORALE, is_active=True, is_published=True,
-    )
-    exam = _active_listening_simulation(test, request.user)
+    tests = ComprehensionTest.objects.filter(
+        mode=ComprehensionMode.ORALE, is_active=True, is_published=True,
+    ).order_by("order", "number")
+    test = next((item for item in tests if item.slug == test_slug), None)
+    if test is None:
+        raise Http404
+    exams = {
+        exam.test_id: exam for exam in _active_listening_simulations(request.user)
+        if not _expire_listening_simulation(exam)
+    }
+    exam = exams.get(test.pk)
     if exam:
         return redirect(_comprehension_question_url(exam, exam.current_question))
+    choices = [
+        {
+            "label": item.title,
+            "url": reverse("study:listening_quick_review", args=[item.slug]),
+            "selected": item == test,
+        }
+        for item in tests if item.pk not in exams
+    ]
+    index = next(i for i, choice in enumerate(choices) if choice["selected"])
     return render(request, "study/comprehension/co/quick_review.html", {
         "test": _prepare_comprehension_test(test),
         "questions": test.questions.filter(is_active=True).only("number", "listening").order_by("number"),
+        "choices": choices,
+        "previous": choices[index - 1] if index else None,
+        "next": choices[index + 1] if index + 1 < len(choices) else None,
     })
 
 
@@ -1511,12 +1530,16 @@ def _comprehension_attempt(request, test_slug, attempt_id, mode):
     return attempt
 
 
+def _active_listening_simulations(user):
+    return ComprehensionAttempt.objects.filter(
+        user=user, is_simulation=True, status=ComprehensionAttemptStatus.IN_PROGRESS,
+    ).defer("content_snapshot")
+
+
 def _active_listening_simulation(test, user):
     if test.mode != ComprehensionMode.ORALE:
         return None
-    exam = test.attempts.filter(
-        user=user, is_simulation=True, status=ComprehensionAttemptStatus.IN_PROGRESS,
-    ).defer("content_snapshot").first()
+    exam = _active_listening_simulations(user).filter(test=test).first()
     if exam and not _expire_listening_simulation(exam):
         return exam
     return None

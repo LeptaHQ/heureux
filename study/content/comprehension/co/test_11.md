@@ -31,6 +31,8 @@ For Q39, try letting the scientific words go by. Can you still hear what changes
 
 The Série 30 screen recording has no audio track. Practice audio uses the French below, with a consistent voice for each speaker. Q1–Q9 include spoken choices. From Q10 on, read the choices yourself.
 
+Test 18 clarifies *vous devez geler à attendre le poisson sans bouger* in Q24: you must be freezing while you wait for a fish without moving. It also confirms *tripalium* and *le malaise s’est déplacé* in Q38.
+
 Where the displayed text broke down, a few phrases have been reconstructed for practice. Q26 uses the clearer question from Test 13 Q26, *que font les touristes… ?*, so you know who *ils* refers to in the choices. The names *canal de l’Ourcq* (Q33), *Aznavour* (Q34) and *Détroit* (Q35) are likely readings, not confirmed by audio. The quotation in Q37 is approximate. None of the answers depends on recognizing those names or recalling the quotation word for word. Test 16 Q39 clarifies the lines about serotonin, altruism and everyday aggression in Q39.
 
 </details>
@@ -150,7 +152,7 @@ Where the displayed text broke down, a few phrases have been reconstructed for p
 ## Test 11 · Q38 — Le mal-être au travail
 
 <details lang="fr" markdown="1">
-<summary>Transcription française · passages reconstitués</summary>
+<summary>Transcription française</summary>
 
 **Journaliste :** Alors aussi bien dans le public que dans le privé, ce mal-être au travail résulte selon vous d’une mutation sociale profonde et structurelle du marché du travail, de notre rapport au travail ?
 
@@ -161,7 +163,7 @@ Where the displayed text broke down, a few phrases have been reconstructed for p
 </details>
 
 <details lang="en" markdown="1">
-<summary>English translation · includes reconstructed wording</summary>
+<summary>English translation</summary>
 
 **Interviewer:** So, in both the public and private sectors, do you think this distress at work stems from a deep, structural social change in the labour market and in our relationship with work?
 
@@ -1055,7 +1057,7 @@ Where the displayed text broke down, a few phrases have been reconstructed for p
 
 **Paul :** On l’appelle blanche parce qu’on pêche l’hiver à la ligne en creusant des trous dans la glace des lacs et des rivières gelées.
 
-**Amie :** Mais vous, vous devez geler et attendre le poisson sans bouger.
+**Amie :** Mais vous, vous devez geler à attendre le poisson sans bouger.
 
 **Paul :** Non, car chaque pêcheur se protège du froid en installant une cabane en bois au-dessus des trous.
 

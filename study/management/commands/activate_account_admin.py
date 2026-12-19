@@ -9,9 +9,8 @@ from django.utils.crypto import constant_time_compare
 from django.views.decorators.debug import sensitive_variables
 
 from study.accounts.permissions import ACCOUNT_ADMIN_USERNAME
+from study.accounts.services import activate_account_admin, delete_learner_accounts
 from study.forms import PIN_MAX_LENGTH, PIN_RE
-from study.models import AccountRecoveryCode, LiveSimulation
-from study.simulation.oral_jobs import lock_simulations
 
 
 class Command(BaseCommand):
@@ -49,19 +48,13 @@ class Command(BaseCommand):
                 raise CommandError(f"No active account named {ACCOUNT_ADMIN_USERNAME}.")
             if user.check_password(pin):
                 raise CommandError("The new account PIN must differ from the current account PIN.")
-            user.set_password(pin)
-            user.is_staff = user.is_superuser = True
-            user.save(update_fields=["password", "is_staff", "is_superuser"])
-            AccountRecoveryCode.objects.filter(user=user).delete()
+            activate_account_admin(user, pin)
             if options["delete_other_users"]:
                 others = user_model.objects.exclude(pk=user.pk)
-                other_ids = list(others.order_by("pk").select_for_update(no_key=True).values_list("pk", flat=True))
-                lock_simulations(LiveSimulation.objects.filter(user_id__in=other_ids))
-                _, removed = user_model.objects.filter(pk__in=other_ids).delete()
+                count = delete_learner_accounts(others)
                 if others.exists():
                     raise CommandError("Other accounts still exist. No changes were made.")
 
         self.stdout.write(self.style.SUCCESS(f"Admin access activated for @{user.username}."))
         if options["delete_other_users"]:
-            count = removed.get(user_model._meta.label, 0)
             self.stdout.write(self.style.SUCCESS(f"Deleted {count} other account(s)."))

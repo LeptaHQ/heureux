@@ -6,37 +6,34 @@ repetition, notes, highlights, and explicit completion tracking.
 
 ## Learner accounts
 
-Only the active Corn account can access `/admin/` or create learner accounts
-after activation. Public signup is disabled.
+Public signup is disabled. With `ADMIN_PIN` configured, the existing active
+`corn` account becomes the sole admin on its next successful sign-in. Use
+Corn's own login PIN, which must differ from the shared `ADMIN_PIN`. If already
+signed in, sign out and back in. Activation expires old sessions and recovery
+codes once, without changing the login PIN or deleting any accounts. Generate
+fresh recovery codes under **Réglages → Compte**.
 
-Rename the deployment's `AI_PIN` environment key to `ADMIN_PIN`. This is the
-shared authorization code, not an account login PIN. After confirming ownership
-of the existing account, activate it from a trusted interactive terminal
-connected to the deployment database:
+The **Admin** account menu and **Réglages → Compte** offer two shortcuts:
+
+- **Créer un compte**: enter the learner's username and initial PIN. Share
+  those credentials privately. Learners can change their PIN in settings.
+- **Gérer les comptes**: search all accounts, enable or disable a learner,
+  or select one, several or all other accounts. Choose **Supprimer les comptes
+  sélectionnés** and review the names before confirming. Deletion permanently
+  removes those accounts and their personal data. Corn cannot be selected.
+
+The signed-in admin confirms ElevenLabs recordings and oral simulations without
+re-entering a PIN. Learners still need the shared code. On older deployments,
+rename `AI_PIN` to `ADMIN_PIN`.
+
+For operator-assisted PIN rotation, run the following in a trusted terminal.
+It prompts for the shared code and a new private PIN of 12–128 letters or
+digits. The optional `--delete-other-users` flag permanently deletes all
+other accounts.
 
 ```bash
 python manage.py activate_account_admin
 ```
-
-For the initial test-account cleanup only, run this instead. It permanently
-deletes every other account and its account-owned data, preserving Corn's account
-and study data. Omit the flag for later PIN rotations.
-
-```bash
-python manage.py activate_account_admin --delete-other-users
-```
-
-Enter `ADMIN_PIN` when prompted, then choose a different account PIN of 12 to
-128 letters or digits. The command stores only its hash, signs out old sessions
-and invalidates old recovery codes. Sign in normally with the new account PIN
-and generate fresh codes under **Réglages → Compte**. The signed-in admin
-confirms ElevenLabs recordings and oral simulations without re-entering a PIN.
-Keep `ADMIN_PIN` configured if learners use those features.
-
-The **Admin** account menu has a **Créer un compte** shortcut to the Django
-user form. Enter the learner's username and initial PIN and share those
-credentials privately. The learner signs in normally and can change their PIN
-and generate their own recovery codes in **Réglages → Compte**.
 
 ## Local development
 

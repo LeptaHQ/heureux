@@ -100,7 +100,7 @@ services:
       # Required for any natural-voice audio (EO3 narration + read-aloud).
       - key: ELEVENLABS_API_KEY
         sync: false
-      # For admin activation and learner simulation or paid recording requests.
+      # Activates Corn on sign-in and authorizes learner simulation or paid recording requests.
       # Not the account login PIN. The signed-in admin confirms web requests without it.
       - key: ADMIN_PIN
         sync: false

@@ -927,6 +927,39 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(self.page.locator("#settings-delete")).not_to_have_attribute("open", "")
         self.assert_no_horizontal_overflow()
 
+    @override_settings(ADMIN_PIN="FixtureGenerationPin123")
+    def test_corn_can_review_and_delete_all_other_accounts_from_the_account_menu(self):
+        factories.make_user("corn", pin="PersonalPin123")
+        factories.make_user("second-learner")
+        self.context.clear_cookies()
+        self.page.goto(self.live_server_url + reverse("study:login"))
+        self.page.locator("#id_username").fill("Corn")
+        self.page.locator("#id_pin").fill("PersonalPin123")
+        self.page.get_by_role("button", name="Continuer").click()
+        self.page.get_by_role("button", name="Ouvrir le menu").click()
+        self.page.get_by_label("Compte et réglages").click()
+        self.page.get_by_role("link", name="Gérer les comptes").click()
+
+        table = self.page.locator("#result_list")
+        expect(table.get_by_text("Admin", exact=True)).to_be_visible()
+        expect(table.locator("input.action-select")).to_have_count(2)
+        self.assert_no_horizontal_overflow()
+        for confirm in (False, True):
+            self.page.locator("#action-toggle").check()
+            self.page.locator('select[name="action"]').select_option("delete_selected")
+            self.page.locator('button[name="index"]').click()
+            preview = self.page.locator("#content")
+            expect(preview).to_contain_text("@browser-user")
+            expect(preview).to_contain_text("@second-learner")
+            expect(preview).not_to_contain_text("@corn")
+            if not confirm:
+                preview.locator(".cancel-link").click()
+                expect(table.locator("input.action-select")).to_have_count(2)
+            else:
+                preview.locator('input[type="submit"]').click()
+        expect(table.locator("tbody tr")).to_have_count(1)
+        expect(table.get_by_role("link", name="corn")).to_be_visible()
+
     def test_account_menu_continues_to_github_under_the_same_origin_form_policy(self):
         self.page.set_viewport_size({"width": 1183, "height": 844})
         requests = []

@@ -1,8 +1,11 @@
 from django.contrib import admin
+from django.contrib.admin.actions import delete_selected
 from django.contrib.auth import get_user_model
 from django.contrib.auth.admin import UserAdmin
+from django.db import transaction
 
 from .accounts.permissions import is_account_admin
+from .accounts.services import delete_learner_accounts
 from .forms import LearnerCreationForm
 from .models import (
     Annotation,
@@ -39,12 +42,43 @@ admin.site.unregister(User)
 class AccountAdmin(UserAdmin):
     add_form = LearnerCreationForm
     add_fieldsets = ((None, {"fields": ("username", "pin", "pin_confirm")}),)
+    fieldsets = ((None, {"fields": ("username", "is_active")}),)
+    list_display = ("username", "is_active", "last_login", "date_joined")
+    list_filter = ("is_active",)
+    search_fields = ("username",)
+    actions = ("delete_selected",)
+
+    def get_readonly_fields(self, request, obj=None):
+        return ("username",) if obj else ()
 
     def has_add_permission(self, request):
         return is_account_admin(request.user) and super().has_add_permission(request)
 
     def has_change_permission(self, request, obj=None):
-        return is_account_admin(request.user) and super().has_change_permission(request, obj)
+        return is_account_admin(request.user) and obj != request.user and super().has_change_permission(request, obj)
+
+    def has_delete_permission(self, request, obj=None):
+        return is_account_admin(request.user) and obj != request.user and super().has_delete_permission(request, obj)
+
+    def action_checkbox(self, obj):
+        return "Admin" if is_account_admin(obj) else super().action_checkbox(obj)
+
+    @admin.action(permissions=["delete"], description="Supprimer les comptes sélectionnés")
+    @transaction.atomic
+    def delete_selected(self, request, queryset):
+        # Django's "select across pages" includes rows without a checkbox.
+        return delete_selected(self, request, queryset.exclude(pk=request.user.pk))
+
+    def get_deleted_objects(self, objs, request):
+        # Don't enumerate thousands of private cards and notes on the confirmation page.
+        accounts = [f"@{user.username} et ses données personnelles" for user in objs]
+        return accounts, {self.opts.verbose_name_plural: len(accounts)}, set(), []
+
+    def delete_model(self, request, obj):
+        delete_learner_accounts(User.objects.filter(pk=obj.pk))
+
+    def delete_queryset(self, request, queryset):
+        delete_learner_accounts(queryset)
 
 
 class ArgumentInline(admin.TabularInline):

@@ -9,15 +9,17 @@ from django.contrib.auth import authenticate, get_user_model
 from django.db import connection, transaction
 from django.db.models import Q
 from django.utils import timezone
-from django.utils.crypto import salted_hmac
+from django.utils.crypto import constant_time_compare, salted_hmac
 from django.views.decorators.debug import sensitive_variables
 
-from study.accounts.permissions import is_account_admin
+from study.accounts.permissions import ACCOUNT_ADMIN_USERNAME, is_account_admin
+from study.forms import PIN_MAX_LENGTH
 from study.models import (
     AccountRecoveryCode,
     Card,
     CardType,
     ContentImportState,
+    LiveSimulation,
     LoginThrottle,
     PhraseTier,
     Response,
@@ -397,6 +399,31 @@ def _record_throttle_tier_failure(throttles, now) -> None:
     )
 
 
+@sensitive_variables("pin")
+def activate_account_admin(user, pin):
+    """Promote the locked Corn account and invalidate pre-admin credentials."""
+    # A fresh salt revokes older sessions even when the login PIN stays the same.
+    user.set_password(pin)
+    user.is_staff = user.is_superuser = True
+    user.save(update_fields=["password", "is_staff", "is_superuser"])
+    AccountRecoveryCode.objects.filter(user=user).delete()
+
+
+@transaction.atomic
+def delete_learner_accounts(users):
+    from study.simulation.oral_jobs import lock_simulations
+
+    ids = list(
+        users.exclude(username=ACCOUNT_ADMIN_USERNAME)
+        .order_by("pk").select_for_update(no_key=True).values_list("pk", flat=True)
+    )
+    lock_simulations(LiveSimulation.objects.filter(user_id__in=ids))
+    user_model = get_user_model()
+    _, removed = user_model.objects.filter(pk__in=ids).delete()
+    return removed.get(user_model._meta.label, 0)
+
+
+@sensitive_variables("pin")
 def authenticate_with_throttle(request, username: str, pin: str):
     """Authenticate under per-address, pair, and account-wide failure caps."""
     now = timezone.now()
@@ -415,6 +442,18 @@ def authenticate_with_throttle(request, username: str, pin: str):
 
         user = authenticate(request, username=username, password=pin)
         if user is not None:
+            if (
+                user.get_username() == ACCOUNT_ADMIN_USERNAME
+                and not is_account_admin(user)
+                and 0 < len(django_settings.ADMIN_PIN) <= PIN_MAX_LENGTH
+                and not constant_time_compare(pin, django_settings.ADMIN_PIN)
+            ):
+                # A concurrent PIN reset or deactivation must win over promotion.
+                if not get_user_model().objects.select_for_update().filter(
+                    pk=user.pk, username=ACCOUNT_ADMIN_USERNAME, is_active=True, password=user.password,
+                ).exists():
+                    return None, False
+                activate_account_admin(user, pin)
             _, pair_throttle, account_throttle = throttles
             pair_throttle.delete()
             account_throttle.delete()

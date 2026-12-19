@@ -25,6 +25,15 @@
   {% if section == "compte" %}
   <section class="settings-group" aria-labelledby="settings-account">
     <h2 id="settings-account">Compte</h2>
+    {% if nav_is_account_admin %}
+      <div class="settings-row settings-row__head">
+        <a class="settings-action" href="{% url 'admin:auth_user_changelist' %}">
+          {% include "study/shared/partials/ui_icon.html" with name="users" only %}
+          Gérer les comptes
+        </a>
+        <a class="settings-action" href="{% url 'admin:auth_user_add' %}">Créer un compte</a>
+      </div>
+    {% endif %}
     <details class="settings-row" id="settings-pin"{% if change_pin_form.errors %} open{% endif %}>
       <summary class="settings-row__head" aria-labelledby="settings-pin-title" aria-describedby="settings-pin-description">
         <span class="settings-row__copy">
@@ -131,6 +140,7 @@
       {% url 'study:reset_progress' as reset_url %}
       {% include "study/account/partials/settings_form.html" with form=reset_form action=reset_url button_label="Réinitialiser définitivement" button_class="btn--danger" %}
     </details>
+    {% if delete_account_form %}
     <details class="settings-row" id="settings-delete"{% if delete_account_form.errors %} open{% endif %}>
       <summary class="settings-row__head" aria-labelledby="settings-delete-title" aria-describedby="settings-delete-description">
         <span class="settings-row__copy">
@@ -141,6 +151,7 @@
       {% url 'study:delete_account' as delete_url %}
       {% include "study/account/partials/settings_form.html" with form=delete_account_form action=delete_url button_label="Supprimer définitivement mon profil" button_class="btn--danger" %}
     </details>
+    {% endif %}
   </section>
   {% endif %}
     </div>

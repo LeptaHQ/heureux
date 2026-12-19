@@ -8,6 +8,7 @@ from django.contrib.auth import (
     logout as auth_logout,
     update_session_auth_hash,
 )
+from django.core.exceptions import PermissionDenied
 from django.db import transaction
 from django.db.models import F, Prefetch
 from django.db.models.functions import Coalesce
@@ -21,6 +22,7 @@ from django.views.decorators.debug import sensitive_post_parameters
 from django.views.decorators.http import require_GET, require_POST
 
 from study.accounts import github_copilot
+from study.accounts.permissions import ACCOUNT_ADMIN_USERNAME
 from study.accounts.services import (
     authenticate_with_throttle,
     generate_recovery_codes,
@@ -216,10 +218,9 @@ def _render_settings(request, *, section="compte", status=200, **forms):
         ).count()
         context["ee2_defaults_adopted"] = request.GET.get("ee2_defaults") == "adopted"
     else:
-        context.update(
-            reset_form=ResetProgressForm(request.user, auto_id="id_reset_progress_%s"),
-            delete_account_form=DeleteAccountForm(request.user, auto_id="id_delete_account_%s"),
-        )
+        context["reset_form"] = ResetProgressForm(request.user, auto_id="id_reset_progress_%s")
+        if request.user.get_username() != ACCOUNT_ADMIN_USERNAME:
+            context["delete_account_form"] = DeleteAccountForm(request.user, auto_id="id_delete_account_%s")
     context.update(forms)
     return render(request, "study/account/settings.html", context, status=status)
 
@@ -859,6 +860,8 @@ def export_account(request):
 @require_POST
 @sensitive_post_parameters("current_pin")
 def delete_account(request):
+    if request.user.get_username() == ACCOUNT_ADMIN_USERNAME:
+        raise PermissionDenied
     form = DeleteAccountForm(
         request.user,
         request.POST,

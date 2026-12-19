@@ -100,6 +100,7 @@ class AdminAccountCreationTests(TestCase):
         dashboard = self.client.get(reverse("study:dashboard"))
         self.assertContains(dashboard, '<span class="chip chip--sm">Admin</span>', html=True)
         self.assertContains(dashboard, f'href="{url}"')
+        self.assertContains(dashboard, f'href="{reverse("admin:auth_user_changelist")}"')
         response = self.client.post(url, {
             "username": "  Alice.Smith  ",
             "pin": "482731",
@@ -147,6 +148,72 @@ class AdminAccountCreationTests(TestCase):
                 self.assertIn(field, response.context["adminform"].form.errors)
         self.assertEqual(get_user_model().objects.count(), 2)
 
+    def test_select_all_previews_only_other_accounts_and_deletes_the_confirmed_set(self):
+        users = get_user_model().objects
+        learner = factories.make_user("old-learner")
+        inactive = users.create_user(username="inactive-test", is_active=False)
+        staff = users.create_superuser(username="former-admin")
+        admin_card = factories.make_spine_card(user=self.admin)
+        learner_card = factories.make_spine_card(user=learner)
+        shared_card = factories.make_spine_card(user=None)
+        self.client.force_login(self.admin)
+        url = reverse("admin:auth_user_changelist")
+        page = self.client.get(url)
+        for user in (self.admin, learner, inactive, staff):
+            self.assertContains(page, user.username)
+
+        preview = self.client.post(url, {
+            "action": "delete_selected", "index": "0", "select_across": "1",
+            "_selected_action": [learner.pk],
+        })
+        self.assertCountEqual(preview.context["queryset"], [learner, inactive, staff])
+        self.assertNotContains(preview, str(learner_card))
+        self.assertEqual(users.count(), 4)
+
+        new_learner = factories.make_user("new-learner")
+        response = self.client.post(url, {
+            "action": "delete_selected", "post": "yes",
+            "_selected_action": [self.admin.pk, learner.pk, inactive.pk, staff.pk],
+        })
+        self.assertRedirects(response, url)
+        self.assertCountEqual(users.all(), [self.admin, new_learner])
+        self.assertTrue(Card.objects.filter(pk=admin_card.pk, user=self.admin).exists())
+        self.assertTrue(Card.objects.filter(pk=shared_card.pk, user__isnull=True).exists())
+        self.assertFalse(Card.objects.filter(pk=learner_card.pk).exists())
+
+    def test_admin_can_delete_one_learner_but_cannot_remove_or_disable_corn(self):
+        learner = factories.make_user("old-learner")
+        self.client.force_login(self.admin)
+        settings = self.client.get(reverse("study:settings", query={"section": "actions"}))
+        self.assertNotContains(settings, 'id="settings-delete"')
+        for url, data in (
+            (reverse("admin:auth_user_delete", args=[self.admin.pk]), {"post": "yes"}),
+            (reverse("admin:auth_user_change", args=[self.admin.pk]), {"username": "renamed"}),
+            (reverse("study:delete_account"), {
+                "current_pin": "AdminPin482731", "username_confirmation": "corn",
+            }),
+        ):
+            with self.subTest(url=url):
+                self.assertEqual(self.client.post(url, data).status_code, 403)
+
+        url = reverse("admin:auth_user_delete", args=[learner.pk])
+        self.assertContains(self.client.get(url), learner.username)
+        self.assertRedirects(self.client.post(url, {"post": "yes"}), reverse("admin:auth_user_changelist"))
+        self.assertEqual(list(get_user_model().objects.all()), [self.admin])
+
+    def test_managing_a_learner_changes_access_but_not_identity_or_privileges(self):
+        learner = factories.make_user("learner", pin="PersonalPin123")
+        self.client.force_login(self.admin)
+        url = reverse("admin:auth_user_change", args=[learner.pk])
+        for active in (False, True):
+            data = {"username": "renamed", "is_staff": "on", "is_superuser": "on"}
+            if active:
+                data["is_active"] = "on"
+            self.assertRedirects(self.client.post(url, data), reverse("admin:auth_user_changelist"))
+            learner.refresh_from_db()
+            self.assertFalse(learner.is_staff or learner.is_superuser)
+            self.assertEqual(Client().login(username="learner", password="PersonalPin123"), active)
+
     def test_only_designated_admin_can_access_account_creation(self):
         learner = factories.make_user("existing-learner")
         staff = get_user_model().objects.create_user(username="staff", is_staff=True)
@@ -170,9 +237,15 @@ class AdminAccountCreationTests(TestCase):
                 client.force_login(user)
                 self.assertEqual(client.get(url).status_code, 403)
                 self.assertEqual(client.post(url, data).status_code, 403)
+                accounts = reverse("admin:auth_user_changelist")
+                self.assertEqual(client.get(accounts).status_code, 403)
+                self.assertEqual(client.post(accounts, {
+                    "action": "delete_selected", "post": "yes", "_selected_action": [learner.pk],
+                }).status_code, 403)
                 dashboard = client.get(reverse("study:dashboard"))
                 self.assertNotContains(dashboard, '<span class="chip chip--sm">Admin</span>', html=True)
                 self.assertNotContains(dashboard, f'href="{url}"')
+                self.assertNotContains(dashboard, f'href="{accounts}"')
         self.assertFalse(get_user_model().objects.filter(username="new-learner").exists())
 
         self.client.force_login(staff)
@@ -197,6 +270,53 @@ class AccountAdminActivationTests(TestCase):
             patch(f"{command}.getpass.getpass", side_effect=[code, pin, pin if confirmation is None else confirmation]),
         ):
             call_command("activate_account_admin", **options)
+
+    def test_configured_pin_activates_corn_on_first_successful_account_login_only(self):
+        user = factories.make_user("corn", pin="PersonalPin123")
+        learner = factories.make_user("learner")
+        generate_recovery_codes(user)
+        previous_session = Client()
+        previous_session.force_login(user)
+        login = reverse("study:login")
+        accounts = reverse("admin:auth_user_changelist")
+        self.assertEqual(previous_session.get(accounts).status_code, 403)
+        self.client.post(login, {"username": "Corn", "pin": "FixtureGenerationPin123"})
+        user.refresh_from_db()
+        self.assertFalse(user.is_staff)
+        self.assertNotIn("_auth_user_id", self.client.session)
+
+        response = self.client.post(login, {"username": "Corn", "pin": "PersonalPin123", "next": accounts})
+        self.assertRedirects(response, accounts)
+        user.refresh_from_db()
+        self.assertTrue(user.is_staff and user.is_superuser)
+        self.assertTrue(user.check_password("PersonalPin123"))
+        self.assertFalse(AccountRecoveryCode.objects.filter(user=user).exists())
+        self.assertRedirects(previous_session.get(accounts), f"{login}?next={accounts}", fetch_redirect_response=False)
+        learner.refresh_from_db()
+        self.assertFalse(learner.is_staff or learner.is_superuser)
+
+        generate_recovery_codes(user)
+        second = Client()
+        second.post(login, {"username": "corn", "pin": "PersonalPin123"})
+        self.assertEqual(self.client.get(accounts).status_code, 200)
+        self.assertTrue(AccountRecoveryCode.objects.filter(user=user).exists())
+
+    def test_automatic_activation_requires_a_configured_pin_and_the_active_designated_account(self):
+        user = factories.make_user("corn", pin="PersonalPin123")
+        learner = factories.make_user("learner", pin="PersonalPin123")
+        for account, code in (
+            (user, ""), (user, "x" * 129), (user, "PersonalPin123"), (learner, "FixtureGenerationPin123"),
+        ):
+            with self.subTest(username=account.username, configured=bool(code)), self.settings(ADMIN_PIN=code):
+                client = Client()
+                response = client.post(reverse("study:login"), {"username": account.username, "pin": "PersonalPin123"})
+                self.assertRedirects(response, reverse("study:dashboard"))
+                self.assertEqual(client.get(reverse("admin:index")).status_code, 403)
+        user.is_active = False
+        user.save(update_fields=["is_active"])
+        self.client.post(reverse("study:login"), {"username": "corn", "pin": "PersonalPin123"})
+        self.assertNotIn("_auth_user_id", self.client.session)
+        self.assertFalse(get_user_model().objects.filter(is_staff=True).exists())
 
     def test_activation_rotates_credentials_for_the_existing_designated_account(self):
         user = factories.make_user("corn", pin="LearnerPin123")

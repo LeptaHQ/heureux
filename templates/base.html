@@ -183,9 +183,13 @@
               </a>
             </div>
             {% if nav_is_account_admin and not offline_shell %}
+            <a href="{% url 'admin:auth_user_changelist' %}">
+              Gérer les comptes
+              {% include "study/shared/partials/ui_icon.html" with name="users" only %}
+            </a>
             <a href="{% url 'admin:auth_user_add' %}">
               Créer un compte
-              {% include "study/shared/partials/ui_icon.html" with name="users" only %}
+              {% include "study/shared/partials/ui_icon.html" with name="pen-line" only %}
             </a>
             {% endif %}
             {% include "study/shared/partials/display_controls.html" with show_reader_settings=True only %}

@@ -19,7 +19,7 @@ from playwright.sync_api import expect, sync_playwright
 from study.expression.eo.tache_3.audio import NarrationError, narration_spec, word_timings
 from study.audio.french import resolve_sources, speech_spec
 from study.models import (
-    Card, CardType, EO3Narration, FrenchNarration, FrenchNarrationBudget,
+    Card, CardType, ComprehensionQuestion, EO3Narration, FrenchNarration, FrenchNarrationBudget,
     PersonalResponse, PersonalTaskResponse, PersonalWritingResponse, Prompt,
 )
 from study.navigation.routing import prompt_detail_url, review_url
@@ -983,6 +983,38 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.assert_listening_download_ready(toggle)
         expect(self.page.locator("[data-audio-pin-dialog]")).to_be_hidden()
         self.assertEqual(provider.call_count, 3)
+
+    @override_settings(FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=10000)
+    @patch("study.audio.french.synthesize")
+    def test_listening_estimates_highlights_for_previous_audio_until_bulk_refresh(self, provider):
+        toggle = self.listening_series()
+        detail = self.page.url
+        provider.return_value = listening_mp3("anullsrc=r=44100:cl=mono:d=10"), TIMING
+        first = self.client.get(toggle.get_attribute("data-eo3-series-url")).json()["missing"][0]
+        self.client.post(first["prepare_url"], {"confirm_cost": True, "pin": AUDIO_PIN}, content_type="application/json")
+        ComprehensionQuestion.objects.filter(test__slug="co-test-1", number=1).update(prompt_fr="Observez la photo.")
+        practice = self.client.post(reverse("study:comprehension_oral_start", args=["co-test-1"]))
+        self.page.goto(self.live_server_url + practice.url)
+        player = self.page.locator("[data-co-audio-reader]")
+        expect(player.locator("[data-eo3-saved-version]")).to_contain_text("surlignage approximatif")
+        self.page.get_by_role("button", name="Voir la transcription").click()
+        paint = "[...CSS.highlights.get('eo3-reading')][0]?.toString()"
+        self.page.wait_for_function(f"() => {paint} === 'Observez la photo.'")
+        player.locator("audio").evaluate("a => { a.pause(); a.currentTime = a.duration - 2.05; }")
+        self.page.wait_for_function(f"() => {paint}?.includes('envie')")
+        self.assertEqual(self.page.evaluate("__spoken.length"), 0)
+        dialog = self.page.locator("[data-audio-pin-dialog]")
+        expect(dialog).to_be_hidden()
+        provider.assert_called_once()
+
+        self.page.goto(detail)
+        expect(toggle).to_have_accessible_name("Télécharger les audios du test")
+        toggle.click()
+        expect(dialog).to_contain_text("2 audios manquants")
+        expect(dialog).to_contain_text("1 audio à mettre à jour")
+        self.enter_audio_pin()
+        self.assert_listening_download_ready(toggle)
+        self.assertEqual(provider.call_count, 4)
 
     @override_settings(FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=10000)
     @patch("study.audio.french.synthesize")

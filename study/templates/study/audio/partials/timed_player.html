@@ -60,7 +60,9 @@
   {% elif audio.ready %}
     <span class="sr-only">Voix française de synthèse · ElevenLabs</span>
     <p class="sr-only" role="status" data-eo3-audio-status>Lecture à {{ default_rate|floatformat:2 }}× par défaut.</p>
-    {% if audio.stale %}{% spaceless %}<p class="muted eo3-audio__note" data-annotation-exclude data-eo3-saved-version>Enregistrement précédent : il ne suit pas les dernières modifications du texte.</p>{% endspaceless %}{% endif %}
+    {% if audio.stale %}
+      <p class="muted eo3-audio__note" data-annotation-exclude data-eo3-saved-version>{% if device %}Version audio différente · surlignage approximatif.{% else %}Enregistrement précédent : il ne suit pas les dernières modifications du texte.{% endif %}</p>
+    {% endif %}
     {% if audio.refresh_url %}{% spaceless %}<p class="muted eo3-audio__note" role="status" data-annotation-exclude data-eo3-prepare-status></p>{% endspaceless %}{% endif %}
   {% elif audio.unconfigured %}
     <div class="spine-label">Écouter la réponse</div>

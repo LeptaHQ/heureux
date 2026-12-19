@@ -453,10 +453,68 @@ class ListeningAudioTests(TestCase):
         self.assertNotContains(ready, "Télécharger les audios du test")
         self.assertContains(ready, 'aria-label="Écouter le test"')
 
+        original = self.study(5, 2).context
+        previous = original["listening_audio"]["url"]
         questions.filter(number=2).update(prompt_fr="Regardez la deuxième image.")
         self.assertContains(self.client.get(detail), 'aria-label="Télécharger les audios du test"')
-        self.assertEqual([item["number"] for item in self.client.get(playlist).json()["missing"]], [2])
+        self.assertEqual(self.study(5, 2).context["listening_audio"]["url"], previous)
+        self.assertEqual(self.client.get(previous).content, AUDIO)
+        with self.settings(FRENCH_AUDIO_GENERATION_ENABLED=False):
+            track = self.client.get(playlist).json()["tracks"][1]
+            self.assertEqual(track["audio_url"], previous)
+            self.assertTrue(track["previous_version"])
+        missing = self.client.get(playlist).json()["missing"]
+        self.assertEqual([item["number"] for item in missing], [2])
+        update = missing[0]["prepare_url"]
+        self.assertEqual(self.prepare(update, pin="").json()["error"], "pin_required")
         self.assertEqual(provider.call_count, 2)
+        self.assertEqual(self.prepare(update).status_code, 200)
+        self.assertNotEqual(self.study(5, 2).context["listening_audio"]["url"], previous)
+        self.assertNotContains(self.client.get(detail), "Télécharger les audios du test")
+        questions.filter(number=2).update(prompt_fr=original["question"].prompt_fr)
+        self.assertEqual(self.study(5, 2).context["listening_audio"]["url"], previous)
+        self.assertEqual(provider.call_count, 3)
+
+    @patch("study.audio.french.synthesize", return_value=(AUDIO, TIMING))
+    def test_practice_uses_the_saved_q38_recording_across_a_prompt_correction(self, provider):
+        questions = listening.published_questions().filter(test__slug="co-test-5")
+        questions.exclude(number=38).update(is_active=False)
+        current = questions.get().prompt_fr
+        questions.update(prompt_fr=current.replace("cette élue", "cet élu"))
+        practice = self.client.post(reverse("study:comprehension_oral_start", args=["co-test-5"]))
+
+        questions.update(prompt_fr=current)
+        playlist = reverse("study:co_audio_playlist", args=["co-test-5"])
+        item = self.client.get(playlist).json()["missing"][0]
+        self.assertIn("data-co-starts", self.prepare(item["prepare_url"]).json()["html"])
+        ready = self.client.get(playlist).json()
+        self.assertEqual(ready["missing"], [])
+        page = self.client.get(practice.url)
+        self.assertContains(page, "Selon cet élu,")
+        self.assertContains(page, ready["tracks"][0]["audio_url"])
+        self.assertContains(page, "data-eo3-saved-version")
+        self.assertNotContains(page, "data-co-starts")
+        self.assertNotContains(page, "data-co-prepare")
+        provider.assert_called_once()
+
+    @patch("study.audio.french.synthesize", return_value=(AUDIO, TIMING))
+    def test_saved_take_must_belong_to_the_same_question_and_have_a_public_journal(self, provider):
+        self.assertEqual(self.prepare(self.study(1, 37).context["listening_audio"]["prepare_url"]).status_code, 200)
+        player = self.study(1, 37).context["listening_audio"]
+        other = self.study(1, 38).context["question"]
+        wrong_url = reverse("study:co_audio", args=[other.pk, player["fingerprint"]])
+        self.assertEqual(self.client.get(wrong_url).status_code, 404)
+        listening.published_questions().filter(test__slug="co-test-1", number=37).update(prompt_fr="Autre question ?")
+        with self.settings(FRENCH_AUDIO_GENERATION_ENABLED=False):
+            FrenchNarration.objects.update(owner=self.user)
+            self.assertEqual(self.client.get(player["url"]).status_code, 404)
+            self.assertIsNone(self.study(1, 37).context["listening_audio"])
+            FrenchNarration.objects.update(owner=None)
+            FrenchNarration.objects.all().delete()
+            self.assertTrue(EO3Narration.objects.exists())
+            self.assertEqual(self.client.get(player["url"]).status_code, 404)
+            self.assertContains(self.study(1, 37), "Voix de l’appareil")
+        provider.assert_called_once()
 
     @patch("study.audio.french.synthesize", return_value=(AUDIO, []))
     def test_failed_save_releases_the_next_question_without_refunding_or_repeating(self, provider):

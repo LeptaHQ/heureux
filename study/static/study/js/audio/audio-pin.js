@@ -409,9 +409,14 @@
       characters += item.characters;
       return {number: item.number, url: item.prepare_url};
     });
+    var updates = missing.filter(function (item) { return item.stale; }).length;
+    var count = questions.length - updates;
+    var summary = [];
+    if (count) summary.push(count + (count === 1 ? " audio manquant" : " audios manquants"));
+    if (updates) summary.push(updates + (updates === 1 ? " audio à mettre à jour" : " audios à mettre à jour"));
     var credentials = await requestAuthorization("", signal, {
       title: test + " · Télécharger les audios",
-      description: questions.length + (questions.length === 1 ? " audio manquant" : " audios manquants") +
+      description: summary.join(" · ") +
         " · " + characters + " caractères au maximum. Seuls les nouveaux enregistrements consomment des crédits ElevenLabs.",
       download: true,
       action: "Autoriser et générer l'audio"

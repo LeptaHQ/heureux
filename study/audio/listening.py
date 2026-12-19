@@ -1,4 +1,4 @@
-"""One published French question, one cast, one cached recording."""
+"""Prepare the published CO script and play the best saved take for each question."""
 
 import hashlib
 import json
@@ -10,7 +10,8 @@ from django.urls import reverse
 from study.audio.heureux_voices import LISTENING_VOICES
 from study.audio.pins import generation_authorization_available
 from study.expression.eo.tache_3.audio import (
-    MAX_AUDIO_BYTES, MAX_DIALOGUE_CHARACTERS, NarrationSpec, OUTPUT_FORMAT, on_demand_enabled, saved_recordings,
+    MAX_AUDIO_BYTES, MAX_DIALOGUE_CHARACTERS, NarrationSpec, OUTPUT_FORMAT, SavedNarration,
+    on_demand_enabled, saved_recordings,
 )
 from study.models import ComprehensionChoice, ComprehensionMode, ComprehensionQuestion
 
@@ -42,7 +43,7 @@ def question_spec(question, snapshot=None):
     if not parts or any(role not in LISTENING_VOICES for role, _ in parts):
         return None
 
-    # Attempts pinned before casting can borrow today's voices, never today's changed script.
+    # Only the published script can be prepared. Older attempts can still play saved takes.
     if snapshot is not None:
         saved = snapshot.get("listening", {})
         if (
@@ -67,8 +68,10 @@ def question_spec(question, snapshot=None):
     return NarrationSpec(group, text, cast, model, fingerprint, dialogue)
 
 
-def recordings(groups):
-    return saved_recordings(groups).filter(saved_text__isnull=False, saved_owner_id__isnull=True)
+def recordings(groups, *, with_timing=False):
+    return saved_recordings(groups, with_timing=with_timing).filter(
+        saved_text__isnull=False, saved_owner_id__isnull=True,
+    )
 
 
 def _with_end_pause(audio):
@@ -113,13 +116,35 @@ def recorded_audio(content_key, fingerprint):
     return _with_end_pause(bytes(audio)) if audio else None
 
 
-def _recording_plan(questions, snapshots=None):
-    specs = {}
-    for question in questions:
-        spec = question_spec(question, snapshots[question.pk] if snapshots else None)
-        if spec:
-            specs[question.pk] = spec
-    return specs, recordings([spec.group for spec in specs.values()])
+def _saved_take(question, snapshot, spec, takes, *, current_only):
+    if not takes:
+        return None
+    if spec:
+        for take in takes:
+            if take.pk == spec.fingerprint:
+                return SavedNarration(take, True)
+        if current_only:
+            return None
+
+    if snapshot is not None:
+        listening = snapshot.get("listening", {})
+        prompt = snapshot["prompt_fr"]
+        choices = ((choice["letter"], choice["text_fr"]) for choice in snapshot["choices"])
+    else:
+        listening = question.listening
+        prompt = question.prompt_fr
+        choices = ((choice.letter, choice.text_fr) for choice in question.choices.all())
+    replies = "".join(f"{letter}. {text}" for letter, text in choices) if listening.get("spoken_choices") else ""
+    text = "".join(turn["text"] for turn in listening.get("turns", [])) + prompt + replies
+
+    # Newest first, but prefer the displayed words and never read different A–D options.
+    previous = None
+    for take in takes:
+        if take.saved_text == text:
+            return SavedNarration(take, True)
+        if previous is None and (not replies or take.saved_text.endswith(replies)):
+            previous = take
+    return SavedNarration(previous, False) if previous else None
 
 
 def _can_prepare(user):
@@ -131,34 +156,46 @@ def test_needs_preparation(test, user):
         return False
     # A short practice attempt can omit questions that still belong to the full playlist.
     questions = published_questions().filter(test=test).only("content_key", "passage_fr", "prompt_fr", "listening")
-    specs, saved = _recording_plan(questions)
+    specs = [spec for question in questions if (spec := question_spec(question))]
+    saved = recordings([spec.group for spec in specs])
     ready = set(saved.values_list("group", "pk"))
-    return any((spec.group, spec.fingerprint) not in ready for spec in specs.values())
+    return any((spec.group, spec.fingerprint) not in ready for spec in specs)
 
 
-def players(questions, snapshots=None, *, user=None):
+def players(questions, snapshots=None, *, user=None, for_download=False):
     if not settings.FRENCH_AUDIO_ENABLED:
         return {}
-    specs, saved = _recording_plan(questions, snapshots)
-    ready = {
-        (group, fingerprint): timing
-        for group, fingerprint, timing in saved.values_list("group", "pk", "timing")
-    }
+    questions = list(questions)
+    groups = [PREFIX + question.content_key for question in questions]
+    versions = {}
+    for take in recordings(groups, with_timing=not for_download):
+        versions.setdefault(take.group, []).append(take)
     can_prepare = _can_prepare(user)
+    current_only = for_download and can_prepare
     result = {}
-    for pk, spec in specs.items():
-        if (spec.group, spec.fingerprint) in ready:
-            # The same player survives answer reveal. Send offsets, never the transcript, with the MP3.
-            starts = [word[1] for turn in ready[spec.group, spec.fingerprint] for word in turn]
+    for question in questions:
+        pk = question.pk
+        snapshot = snapshots[pk] if snapshots else None
+        if snapshot is not None and snapshot.get("content_key") != question.content_key:
+            continue
+        spec = question_spec(question, snapshot)
+        takes = versions.get(PREFIX + question.content_key, ())
+        saved = _saved_take(question, snapshot, spec, takes, current_only=current_only)
+        if saved:
+            # Omit mismatched offsets so the player estimates timing from the displayed words.
+            recording = saved.recording
+            timing = recording.timing if not for_download and saved.matches_text else []
+            starts = [word[1] for turn in timing for word in turn]
             result[pk] = {
-                "ready": True, "fingerprint": spec.fingerprint,
-                "url": reverse("study:co_audio", args=[pk, spec.fingerprint]),
+                "ready": True, "fingerprint": recording.pk, "stale": not saved.matches_text,
+                "url": reverse("study:co_audio", args=[pk, recording.pk]),
                 "word_starts": json.dumps(starts, separators=(",", ":")) if starts else "",
             }
-        elif can_prepare:
+        elif spec and can_prepare:
             result[pk] = {
                 "prepare_url": reverse("study:co_audio_prepare", args=[pk, spec.fingerprint]),
                 "characters": len(spec.text),
+                **({"stale": True} if takes else {}),
             }
     return result
 

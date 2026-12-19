@@ -289,7 +289,7 @@ def co_audio_playlist(request, test_slug):
     )
     if not questions or _active_listening_simulation(questions[0].test, request.user):
         raise Http404
-    players = listening.players(questions, user=request.user)
+    players = listening.players(questions, user=request.user, for_download=True)
     tracks, missing = [], []
     for position, question in enumerate(questions, 1):
         player = players.get(question.pk)
@@ -299,11 +299,10 @@ def co_audio_playlist(request, test_slug):
             tracks.append({
                 "position": position, "title": f"Question {question.number}", "audio_url": player["url"],
                 "source_url": reverse("study:comprehension_oral_question_study", args=[test_slug, question.number]),
+                **({"previous_version": True} if player["stale"] else {}),
             })
         else:
-            missing.append({
-                "number": question.number, "prepare_url": player["prepare_url"], "characters": player["characters"],
-            })
+            missing.append({"number": question.number, **player})
     return _audio_json({
         "theme": questions[0].test.title, "start_position": 1, "total_subjects": len(questions),
         "tracks": tracks, "missing": missing,
@@ -334,7 +333,7 @@ def co_audio_prepare(request, question_id, fingerprint):
         return _audio_json({"message": "La question ou les voix ont changé. Rechargez la page."}, 409)
     try:
         player = listening.players([question], user=request.user).get(question_id)
-        if not player or not player.get("ready"):
+        if not player or player.get("fingerprint") != fingerprint:
             if not on_demand_enabled():
                 return _audio_json({"message": "La préparation audio n’est pas disponible."}, 503)
             if EO3Narration.objects.filter(pk=fingerprint).exists():
@@ -342,7 +341,7 @@ def co_audio_prepare(request, question_id, fingerprint):
             authorize_audio_generation(request, data.get("pin"))
             _prepare_on_demand(spec, request.user, pin=data.get("pin"))
             player = listening.players([question], user=request.user).get(question_id)
-            if not player or not player.get("ready"):
+            if not player or player.get("fingerprint") != fingerprint:
                 raise NarrationError("L’enregistrement n’est pas disponible. Rechargez la page.")
     except AudioPinError as exc:
         return _audio_json({"error": exc.code, "message": str(exc)}, exc.status)
@@ -371,9 +370,7 @@ def co_audio_prepare(request, question_id, fingerprint):
 @require_safe
 def co_audio(request, question_id, fingerprint):
     question = _co_question(request.user, question_id)
-    spec = listening.question_spec(question)
-    if spec is None or spec.fingerprint != fingerprint:
-        raise Http404
+    # Saved takes remain bound to this published question, even after its script changes.
     audio = listening.recorded_audio(question.content_key, fingerprint)
     if not audio:
         raise Http404

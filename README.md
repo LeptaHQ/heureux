@@ -615,7 +615,11 @@ when there is a prompt, and one `spoken_choices_voice_role` for all four
 spoken alternatives. In Test 4 Q6 the receptionist speaks first and voices
 the alternatives; the applicant speaks the numbered prompt. Run `import_content`
 after changing the notebooks or cast. Existing attempts keep their original
-questions; only identical French scripts can use the current recording.
+questions. Playback prefers the current recording, then a saved take with
+the same words, then the most recent recording of that question with compatible
+spoken choices. Only when none is available does Heureux offer the device voice.
+If the words differ, the player flags the other version and estimates the
+highlighting from the displayed transcript instead of using mismatched timestamps.
 
 **Preparing a question.** In free listening, practice or results, press
 **Play**, check the character count and credit notice, then confirm to prepare
@@ -636,8 +640,8 @@ at playback. This works for previously saved recordings without using more credi
 When preparation is available, **Télécharger les audios du test** appears
 only if a recording is missing or its spoken text or voices have changed.
 The check covers all published questions, even during a shorter practice
-attempt. The confirmation dialog shows the number of missing recordings
-and their maximum total characters.
+attempt. The confirmation dialog counts missing recordings and updates
+separately and shows their maximum total characters.
 Confirm once for that list (learners enter the PIN). Heureux prepares one
 question at a time, checking authorization, cache, daily limit and budget
 before each new recording. Stopping, leaving the page or encountering an

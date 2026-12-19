@@ -1,10 +1,8 @@
-from datetime import timedelta
 import hashlib
 import json
 import re
 
 from django.conf import settings
-from django.contrib.auth import get_user_model
 from django.contrib.auth.decorators import login_required
 from django.db import transaction
 from django.utils import timezone
@@ -48,7 +46,6 @@ def _audio_json(data, status=200):
     return response
 
 
-ON_DEMAND_DAILY_LIMIT = 100
 TIMED_PLAYER = "study/audio/partials/timed_player.html"
 
 
@@ -219,15 +216,8 @@ def _requested_narration(model, fingerprint, user):
 @sensitive_variables("pin")
 def _prepare_on_demand(spec, user, owner=None, *, pin=None, refresh=False, voice_id=None):
     with transaction.atomic():
-        # Two different recordings must not both claim the account's last daily slot.
-        get_user_model().objects.select_for_update().only("pk").get(pk=user.pk)
         now = timezone.now()
         expire_recordings(now)
-        recent = FrenchNarration.objects.filter(
-            requested_by=user, target_group__gt="", created_at__gte=now - timedelta(days=1),
-        )
-        if recent.count() >= ON_DEMAND_DAILY_LIMIT:
-            raise NarrationError("Limite quotidienne de préparation atteinte. Réessayez demain.")
         recording, created = FrenchNarration.objects.select_for_update().get_or_create(
             fingerprint=spec.fingerprint,
             defaults={

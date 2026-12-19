@@ -671,6 +671,20 @@ class ListeningAudioTests(TestCase):
         self.assertEqual(FrenchNarrationBudget.objects.get().reserved_characters, characters)
         self.assertFalse(FrenchNarrationBudget.objects.get().sample_claimed)
 
+    @patch("study.audio.french.synthesize", return_value=(AUDIO, []))
+    def test_preparation_continues_after_100_recordings_in_one_day(self, provider):
+        FrenchNarration.objects.bulk_create([
+            FrenchNarration(
+                pk=f"{number:064x}", target_group=f"co/previous-{number}", requested_by=self.user, status="ready",
+            )
+            for number in range(100)
+        ])
+        player = self.study(1, 15).context["listening_audio"]
+        response = self.prepare(player["prepare_url"])
+        self.assertEqual(response.status_code, 200, response.content)
+        self.assertEqual(FrenchNarrationBudget.objects.get().reserved_characters, player["characters"])
+        provider.assert_called_once()
+
     @patch("study.audio.french.synthesize")
     def test_preparation_requires_fresh_source_confirmation_pin_and_budget(self, provider):
         player = self.study(1, 1).context["listening_audio"]

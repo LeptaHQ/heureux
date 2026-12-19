@@ -760,7 +760,7 @@ The check covers all published questions, even during a shorter practice
 attempt. The confirmation dialog counts missing recordings and updates
 separately and shows their maximum total characters.
 Confirm once for that list (learners enter the PIN). Each download prepares
-one question at a time, checking authorization, cache, daily limit and budget
+one question at a time, checking authorization, cache and character budget
 before each new recording. Different tests can run in parallel. Stopping,
 leaving the page or encountering an error stops further requests. A request
 already sent can still be billed.
@@ -1008,14 +1008,15 @@ The retained server-side audio service accepts only user-bound, signed, server-r
 snapshots, valid for one hour, or a verified substring for selected text.
 Reload after editing/expiry. It rejects arbitrary unsigned text, forged or
 cross-account grants, over 32 sources, and over 10,000 combined characters.
-Preparation requests are limited to 3 pending and 10 new requests per account
-per 24 hours, with 100 pending/working requests globally.
+This signed-source queue is limited to 3 pending and 10 new requests per
+account per 24 hours, with 100 pending/working requests globally.
 
-Different recordings can be prepared in parallel, subject to ElevenLabs’
-limits. Heureux reserves characters in a short database transaction before
-each paid call. A second request for the same recording is blocked while its
-45-second lease is active. Workers renew the lease every 15 seconds. After a
-crash, a new request can reclaim the recording once the lease expires.
+CO, EO3 and EE2 have no daily recording cap. Different recordings can be
+prepared in parallel, subject to ElevenLabs’ limits. Heureux reserves
+characters in a short database transaction before each paid call. A second
+request for the same recording is blocked while its 45-second lease is active.
+Workers renew the lease every 15 seconds. After a crash, a new request can
+reclaim the recording once the lease expires.
 Failures never refund the reservation. If the browser loses the response,
 refresh to check for saved audio before requesting it again. Failed or ambiguous
 attempts are never automatically retried. Only the narrowly classified

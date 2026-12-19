@@ -82,15 +82,16 @@ class ComprehensionContentTests(SimpleTestCase):
                 "co-test-28",
                 "co-test-29",
                 "co-test-30",
+                "co-test-31",
             ],
         )
         self.assertEqual(
             [len(test.questions) for test in tests],
-            [39] * 39,
+            [39] * 40,
         )
         self.assertEqual(
             [test.is_published for test in tests],
-            [True] * 39,
+            [True] * 40,
         )
         self.assertEqual(
             {
@@ -98,7 +99,7 @@ class ComprehensionContentTests(SimpleTestCase):
                 for test in tests
                 if test.mode == "orale"
             },
-            {f"co-test-{number}": list(range(1, 40)) for number in range(1, 31)},
+            {f"co-test-{number}": list(range(1, 40)) for number in range(1, 32)},
         )
         self.assertTrue(
             all(
@@ -221,6 +222,7 @@ class ComprehensionContentTests(SimpleTestCase):
             ("co-test-28", "BBACDAADDABCCCDDACCDDCCBBDBBADBACAADABA"),
             ("co-test-29", "ADBADDBCDAABADDDABCAACBDAACCADDDDCAABAA"),
             ("co-test-30", "CADCDACBDAAAABDBABCADADDBABBBABADCCACBA"),
+            ("co-test-31", "AAABABACABCACBCBADCDCBCBBDABDCBDACCABAD"),
         ):
             self.assertEqual("".join(c.letter for q in notebooks[slug] for c in q.choices if c.is_correct), key)
             for question in notebooks[slug]:
@@ -560,6 +562,18 @@ class ComprehensionContentTests(SimpleTestCase):
         self.assertIn("meilleur avant", thirtieth[35].passage_fr)
         self.assertEqual(thirtieth[35].choices[0].text_fr, "Les acheteurs.")
 
+        thirty_first = notebooks["co-test-31"]
+        self.assertEqual([q.number for q in thirty_first if q.listening.get("image")], [1, 2, 3, 4])
+        self.assertEqual(thirty_first[1].listening["image"], twenty_third[1].listening["image"])
+        self.assertEqual([q.number for q in thirty_first if not q.prompt_fr], [1, 2, 3, 4])
+        self.assertEqual([q.number for q in thirty_first if q.listening.get("spoken_choices")], list(range(1, 10)))
+        self.assertEqual([q.number for q in thirty_first[:9] if q.passage_fr], [9])
+        for question in (eighth[24], thirty_first[24]):
+            self.assertIn("intéressé par votre formation en vente", question.passage_fr)
+            self.assertIn("notre formation s’adresse", question.passage_fr)
+        self.assertIn("ont accès à l’argent", thirty_first[31].passage_fr)
+        self.assertNotIn("Selon cette intervenante", thirty_first[31].passage_fr)
+
     def test_listening_voice_roles_follow_speakers_not_paragraphs(self):
         tests = {t.number: t.questions for t in content.load_comprehension_tests() if t.mode == "orale"}
 
@@ -653,6 +667,8 @@ class ComprehensionContentTests(SimpleTestCase):
         self.assertEqual(voices(30, 1), (["E"], "E", "F"))
         self.assertEqual(voices(30, 6), (["M"], "F", "M"))
         self.assertEqual(voices(30, 32), (["F", "M", "M"], "E", None))
+        self.assertEqual(voices(31, 1), ([], None, "M"))
+        self.assertEqual(voices(31, 9), (["M"], "F", "M"))
 
     def test_listening_cast_rejects_missing_speakers_and_misassigned_narration(self):
         source = content.COMPREHENSION_DIR / "co" / "test_04.md"
@@ -717,9 +733,9 @@ class ListeningMigrationTests(TransactionTestCase):
         user = factories.make_user("co-import")
         old, *others = [
             factories.make_comprehension_test(mode=ComprehensionMode.ORALE, number=number, question_count=1)
-            for number in (1, 4, 5, 6, *range(8, 31))
+            for number in (1, 4, 5, 6, *range(8, 32))
         ]
-        archived = factories.make_comprehension_test(mode=ComprehensionMode.ORALE, number=31)
+        archived = factories.make_comprehension_test(mode=ComprehensionMode.ORALE, number=32)
         tests = content.load_comprehension_tests()
         command = Command()
         command._import_comprehension_tests([test for test in tests if test.mode != "orale" or test.number <= 3])
@@ -780,6 +796,7 @@ class ListeningMigrationTests(TransactionTestCase):
         self.assertEqual(ComprehensionTest.objects.get(slug="co-test-28").question_count, 39)
         self.assertEqual(ComprehensionTest.objects.get(slug="co-test-29").question_count, 39)
         self.assertEqual(ComprehensionTest.objects.get(slug="co-test-30").question_count, 39)
+        self.assertEqual(ComprehensionTest.objects.get(slug="co-test-31").question_count, 39)
         self.assertEqual(phrase.source_questions.get().test, written)
         retained = {new.pk, written.pk}
         self.assertEqual(set(ComprehensionAnswer.objects.values_list("attempt__test_id", flat=True)), retained)
@@ -852,6 +869,7 @@ class ComprehensionImportTests(TestCase):
                 ("orale", 28, True),
                 ("orale", 29, True),
                 ("orale", 30, True),
+                ("orale", 31, True),
             ],
         )
         self.assertEqual(
@@ -904,6 +922,7 @@ class ComprehensionImportTests(TestCase):
                 ("orale", 28): 39,
                 ("orale", 29): 39,
                 ("orale", 30): 39,
+                ("orale", 31): 39,
             },
         )
 
@@ -2165,7 +2184,7 @@ class OralComprehensionFlowTests(TestCase):
         self.assertNotContains(hub, "TCF Canada · Entraînement")
         Command()._import_comprehension_tests(self.notebooks)
         other = ComprehensionTest.objects.get(slug="co-test-2")
-        draft = factories.make_comprehension_test(mode=ComprehensionMode.ORALE, number=31, is_published=False)
+        draft = factories.make_comprehension_test(mode=ComprehensionMode.ORALE, number=32, is_published=False)
         listing = self.client.get(picker)
         self.assertEqual(listing.context["active_nav_area"], "simulation")
         self.assertContains(listing, start)
@@ -2202,6 +2221,10 @@ class OralComprehensionFlowTests(TestCase):
         self.assertContains(second_page, reverse("study:comprehension_oral_start", args=["co-test-29"]))
         self.assertContains(second_page, reverse("study:comprehension_oral_start", args=["co-test-30"]))
         self.assertNotContains(second_page, draft.slug)
+        self.assertContains(second_page, 'rel="next" href="?page=3"')
+        third_page = self.client.get(picker, {"page": 3})
+        self.assertContains(third_page, reverse("study:comprehension_oral_start", args=["co-test-31"]))
+        self.assertNotContains(third_page, draft.slug)
         response = self.client.post(start, {"action": "simulation"}, follow=True)
         exam = response.context["attempt"]
         first = self.question_url(exam, 1)

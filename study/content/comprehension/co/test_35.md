@@ -2521,7 +2521,7 @@ D. You can keep the change.
 
 ## Test 35 · Q6 — Au cabinet médical
 
-![Un médecin examine une personne assise sur une table d’examen, le dos découvert.](../../../static/study/images/test-29-q2.png)
+![Une médecin pose son stéthoscope sur le dos d’un homme assis sur une table d’examen.](../../../static/study/images/test-29-q2.png)
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2573,7 +2573,7 @@ D. Take a deep breath.
 
 **B.** The patient’s back is already bare. This instruction would fit an earlier moment, before the examination.
 
-**C.** The patient is already sitting on the examination table, facing the doctor.
+**C.** The patient is already sitting on the examination table. The doctor has started listening to his lungs.
 
 **D.** The doctor is examining a patient who’s already seated with their back bare. To listen to the lungs with a stethoscope, a doctor asks the patient to **breathe deeply**. That’s the instruction *respirez bien fort*.
 

@@ -29,7 +29,7 @@ Save Q19 and Q35 for a second listen together. A woman tells you how she sings. 
 <details markdown="1">
 <summary>About the transcripts</summary>
 
-These practice readings follow the on-screen French in the supplied recording of Série 31. It has no audio track. The speaker breaks, punctuation and casting are reading aids, not identifications from the original voices. Q1–Q3 use the pictures in the recording. Q4 has a generic picture instruction on the page, but the speaker is asking for directions. Q1–Q8 include spoken choices.
+These practice readings follow the on-screen French in the supplied recording of Série 31. It has no audio track. The speaker breaks, punctuation and casting are reading aids, not identifications from the original voices. Q1–Q3 use new illustrations of the scenes in the recording. Q4 has a generic picture instruction on the page, but the speaker is asking for directions. Q1–Q8 include spoken choices.
 
 The singer’s card is Q19 even though its transcript ends with “Question 20.” The next card, Marie’s phone call, is Q20. Where a word was obscured by the pointer, another frame of the same question supplied the reading.
 
@@ -2892,7 +2892,7 @@ D. Look, the smoke is coming from there.
 
 **C.** *Il s’est cassé la jambe* is about a person’s leg. The two people are looking at the car, not tending to an injury.
 
-**D.** Trace the dark wavy lines down to the open hood. **Smoke is coming from the engine area**, and one person is pointing straight at it. That’s exactly what *la fumée vient de là* means.
+**D.** Follow the dark cloud down to the open hood. **Smoke is coming from the engine area**, and one person is pointing straight at it. That’s exactly what *la fumée vient de là* means.
 
 </details>
 

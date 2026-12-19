@@ -33,7 +33,7 @@ In Q1 you can see rain, but a picture can’t tell you how many days it’s been
 <details markdown="1">
 <summary>About the practice audio and source readings</summary>
 
-The Série 41 screen recording has no audio track. These practice readings follow the 39 expanded French transcripts. The key follows the green rows and *Bonne réponse* labels. Punctuation, speaker changes, voices and the way numbers are read aloud are editorial choices. We use standard elisions such as *qu’il* for *que il*. Both colour illustrations are cropped from this recording with their original markings.
+The Série 41 screen recording has no audio track. These practice readings follow the 39 expanded French transcripts. The key follows the green rows and *Bonne réponse* labels. Punctuation, speaker changes, voices and the way numbers are read aloud are editorial choices. We use standard elisions such as *qu’il* for *que il*. Both illustrations show the scenes from the recording.
 
 **Q1–Q10.** Q1 and Q2 say *Regardez l’image* and the number before the four options. Q2 shows the diners from Test 23 Q2 in a new illustration with different options. Q3 and Q8 each begin with spoken instructions. Only Q1–Q7 include spoken A–D. The label below Q8–Q10 still says to listen to four options, but the transcripts end at the question and the choices are printed. Q5 B says *Elle* as in Test 30 Q5, not *Il* as in Test 28 Q5. Q8 has the same call as Test 39 Q13, here with the instructions and the reference *433 JS*. In Q9 Laura says *Non, je pense*, as in Test 39 Q10.
 

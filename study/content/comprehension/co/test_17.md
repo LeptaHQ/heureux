@@ -31,7 +31,7 @@ In Q37, try explaining Claude’s opinion in a single sentence that starts with 
 
 All 39 questions in Série 24 have written French transcripts. The practice readings use those transcripts. The video has no audio track to check unclear words against, so the notes below identify the main repairs. Speaker breaks and voices are for practice. The printed answers and highlighted choices agree on all 39 questions.
 
-**Q1–Q8.** Q1 and Q2 show the supplied pictures and play only the four options. Q3 shows no picture or separate question. The customer’s request is printed as A, so the practice prompt asks which reply answers A. All four options stay in their original positions. Q5 reads *partir* for “Parquire,” as in Test 16. From Q9 on, read the choices yourself.
+**Q1–Q8.** Q1 and Q2 show a picture and play only the four options. Q3 shows no picture or separate question. The customer’s request is printed as A, so the practice prompt asks which reply answers A. All four options stay in their original positions. Q5 reads *partir* for “Parquire,” as in Test 16. From Q9 on, read the choices yourself.
 
 **Q10–Q19.** In Q10, *venez chercher* uses the infinitive. Q12 reads *du temps de gagné* and *moins disponibles*, consistent with the examples of trying to contact professors. In Q15 the line after *rénovations* is garbled. *À prévoir* is a plausible practice reading, not confirmed wording. In Q16 the pointer obscures the end of *on ne se verra pas*. Q19 starts with *Rémi, vous avez deux activités*, just as it does in Test 19 Q20. The interview establishes two jobs, not necessarily two employers.
 

@@ -29,7 +29,7 @@ Finish with Q39. When you hear *attirent les cellules mâles*, pause and draw an
 <details markdown="1">
 <summary>About the source and the reconstructed readings</summary>
 
-The supplied Série 32 screen recording has no audio track. The French follows the displayed transcripts, with punctuation and speaker breaks for practice. The voices are casting choices. All 39 answer letters come from the marked cards. The four pictures come from the recording, and Q1–Q10 have spoken options.
+The supplied Série 32 screen recording has no audio track. The French follows the displayed transcripts, with punctuation and speaker breaks for practice. The voices are casting choices. All 39 answer letters come from the marked cards. The four illustrations show the scenes from the recording, and Q1–Q10 have spoken options.
 
 **Q33, Q36 and Q37 are practice reconstructions, not verbatim transcripts.** The printed French breaks down for several sentences at a time. Q33 keeps the contrast between a note in German and a search for it in French. The subject of the note is unclear. Q36 builds on *suite harmonique*, *ailleurs* and the marked answer about unpredictability. Q37 keeps the reversal of perspective and *ce que nous sommes*. The precise opening question is lost. Q33 and Q36 also need reconstructed prompts. The printed choices and keys are intact for all three.
 
@@ -2876,7 +2876,7 @@ D. Here you go, you can keep the change.
 
 ## Test 10 · Q1 — Le voyageur et sa valise
 
-![Un agent tend le bras vers un comptoir. Un voyageur s’en approche en tirant une valise à roulettes.](../../../static/study/images/test-10-q1.png)
+![Un agent tend le bras vers une balance à côté du comptoir. Un voyageur s’en approche en tirant une valise à roulettes.](../../../static/study/images/test-10-q1.png)
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2928,7 +2928,7 @@ D. There you are, your suitcase is ready.
 
 **B.** A price would make sense if the agent were showing the man a case for sale. The traveller has brought his own.
 
-**C.** The traveller is still pulling the case. The agent extends his arm towards the counter, showing him **where to put it down**. His hand supplies the meaning of *ici* (“here”).
+**C.** The traveller is still pulling the case. The agent points to the scale beside the counter, showing him **where to put it down**. His hand supplies the meaning of *ici* (“here”).
 
 **D.** That sounds like someone handing a bag back. Here it’s still in the traveller’s hand as he approaches.
 

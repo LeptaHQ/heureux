@@ -31,7 +31,7 @@ Q34 uses provisional practice choices. None of the four options shown in the rec
 <details markdown="1">
 <summary>About the transcripts and Q34’s replacement choices</summary>
 
-The supplied Série 33 screen recording has no audio track. These readings follow its on-screen French. Speaker breaks, punctuation and voices are aids to practice, not identifications from the original audio. Q1 and Q2 use the recorded pictures. Q3 and Q4 still show a generic picture instruction on the page, but the speakers are asking for replies. Q1–Q10 have spoken options. The separate *Merci* after Q25, Q32 and Q33 is outside the question and isn’t read aloud.
+The supplied Série 33 screen recording has no audio track. These readings follow its on-screen French. Speaker breaks, punctuation and voices are aids to practice, not identifications from the original audio. Q1 and Q2 use new illustrations of the recorded scenes. Q3 and Q4 still show a generic picture instruction on the page, but the speakers are asking for replies. Q1–Q10 have spoken options. The separate *Merci* after Q25, Q32 and Q33 is outside the question and isn’t read aloud.
 
 **Q12 and Q19.** Both cards really do contain the fisherman interview. The first transcript calls itself “Question 19”; the card heading says Q12. Q19 supplies *vous avez pris la suite* for Q12’s broken *vous êtes pris la suite*. The small differences between the two versions, including *ça a rapporté* and *ça rapportait*, remain. Q13 keeps the spellings *Périne* in the greeting and *Perrine* in the question.
 
@@ -2904,7 +2904,7 @@ D. My car is in the parking lot.
 
 **C.** The woman is consulting a map and the man is pointing down the street. **He’s showing her where to find an entrance.** *Là-bas* is the spoken equivalent of that pointing finger.
 
-**D.** Part of a car is visible on the road, but we can’t tell who owns it or see a parking lot. *Ma voiture* adds information the picture doesn’t give us.
+**D.** A car is visible down the street, but we can’t tell who owns it or see a parking lot. *Ma voiture* adds information the picture doesn’t give us.
 
 </details>
 

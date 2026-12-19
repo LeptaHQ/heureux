@@ -2719,7 +2719,7 @@ D. It’s very cloudy.
 
 ## Test 33 · Q3 — Un plan dans la rue
 
-![Une femme consulte un plan déplié. Un homme, un panier au bras, lui montre une direction du doigt.](../../../static/study/images/test-09-q2.png)
+![Une femme consulte un plan déplié. Un homme, un panier à la main, lui montre une direction du doigt.](../../../static/study/images/test-09-q2.png)
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2773,7 +2773,7 @@ D. My car is in the car park.
 
 **C.** The woman is looking at a map while the man points down the street. *L’entrée de la préfecture est là-bas* gives her **a direction to a building entrance**. His finger shows exactly what *là-bas*, “over there”, means. You don’t need to read a sign on the building.
 
-**D.** There are cars in the street, but nothing picks one out as his. The map and pointing gesture together make giving directions a better fit than reporting where he parked.
+**D.** There’s a car down the street, but nothing tells us it’s his. The map and pointing gesture together make giving directions a better fit than reporting where he parked.
 
 </details>
 
@@ -2852,7 +2852,7 @@ D. Can you help me make the meal?
 
 **C.** The meal is ready and the boy is sitting in front of a full plate, head down, without eating. The man holds out a hand as if asking a question. **“Why don’t you want to eat?”** fits the boy’s apparent reluctance to start his dinner.
 
-**D.** The cooking pot is steaming and food is already on the plates. It’s late to ask for help preparing this meal.
+**D.** The pot is steaming and the boy’s dinner is already on his plate. It’s late to ask for help preparing this meal.
 
 </details>
 

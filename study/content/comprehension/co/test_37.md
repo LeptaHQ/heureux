@@ -2905,6 +2905,6 @@ D. Your train leaves in 30 minutes. Have a good afternoon!
 
 ### Listening strategies
 
-**Look past the people first.** Cover the left window and several counters could fit. Uncover the planes, then listen for the name of a document you’d use there.
+**Look past the people first.** Cover the windows and several counters could fit. Uncover the planes, then listen for the name of a document you’d use there.
 
 **Ignore the polite endings for one round.** Each line ends with a good wish. Try keeping only *film*, *embarquement*, *table* and *train*. Which word fits both the setting and the handover?

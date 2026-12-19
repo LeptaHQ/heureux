@@ -2631,7 +2631,7 @@ D. Yes, here’s your bill.
 
 ## Test 27 · Q4 — Un renseignement dans la rue
 
-![Une femme tient un plan déplié. Un homme, un panier au bras, lui montre la direction d’un bâtiment au bout de la rue.](../../../static/study/images/test-09-q2.png)
+![Une femme tient un plan déplié. Un homme, un panier à la main, lui montre la direction d’un bâtiment au bout de la rue.](../../../static/study/images/test-09-q2.png)
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2685,7 +2685,7 @@ D. My car is in the car park.
 
 **C.** The woman has a map and the man is pointing towards a building down the street. **He’s showing her where to go.** *Là-bas*, “over there,” does in words what his finger does in the picture.
 
-**D.** There’s a car at the edge of the drawing, but the man is pointing past it. Nothing identifies it as his or shows a car park.
+**D.** There’s a car near the building, but nothing tells us it’s his. The man is helping someone with a map, not pointing out where he parked.
 
 </details>
 

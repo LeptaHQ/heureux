@@ -27,7 +27,7 @@ In Q33, pause before *pourtant*. Would you take the job? Listen to the next sent
 <details markdown="1">
 <summary>About the practice audio and the source readings</summary>
 
-The Série 27 screen recording has no audio track. Practice voices read the French below. The picture in Q1 comes from the recording. Q1–Q7 include spoken choices. From Q8 on, read the choices yourself. The numbers and keys follow the 39 marked cards, not the occasional stray number or the explanations underneath them.
+The Série 27 screen recording has no audio track. Practice voices read the French below. The illustration in Q1 shows the classroom scene from the recording. Q1–Q7 include spoken choices. From Q8 on, read the choices yourself. The numbers and keys follow the 39 marked cards, not the occasional stray number or the explanations underneath them.
 
 **Q5–Q13.** Q5 D follows Test 25 Q5: *les acteurs sont peu connus* rather than the puzzling *peu produits*. The question keeps this card’s *on sortira ?* Q8’s broken ending reads *sans billet*, Q9 uses *auprès de la personne* and Q10 restores *salade de crudités*. Q12 keeps *Sanovi* as displayed here, rather than *Sanofi* in Test 2. Q13’s damaged reply is read as *Il fait beau* followed by the route through the park. The stray “Assistance” is omitted. Walking is inferred, not stated.
 

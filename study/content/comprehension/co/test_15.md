@@ -2649,7 +2649,7 @@ D. It’s very cloudy.
 
 **A.** The sun is out, both hikers are in shorts and sun hats, and one has stopped on the climb. **Getting tired from walking in the heat** fits those clues together. *Me fatigue* tells you how the heat is affecting the speaker.
 
-**B.** The shaded drawing can look dim, but the sun is well above the ridge. There’s no clear sign of approaching night.
+**B.** The sun is still high above the ridge. Nothing suggests it’s about to get dark.
 
 **C.** The distant peak might suggest cold weather. Down on the trail the hikers have bare legs and short sleeves, and neither is wrapping up.
 

@@ -33,7 +33,7 @@ Q4 has two plausible conversational replies. A answers the question about the fr
 <details markdown="1">
 <summary>About the practice audio</summary>
 
-The Série 12 screen recording shows all 39 expanded transcripts but has no audio track. The printed answers and green rows agree throughout. The voices, punctuation and turn breaks are for practice. Q1 and Q2 use the pictures from this recording. Listen to A–D for Q1–Q10. From Q11 on, read the options.
+The Série 12 screen recording shows all 39 expanded transcripts but has no audio track. The printed answers and green rows agree throughout. The voices, punctuation and turn breaks are for practice. Q1 and Q2 use new illustrations of the scenes in the recording. Listen to A–D for Q1–Q10. From Q11 on, read the options.
 
 **Q1–Q10.** Q1 reads *Marc* for the repeated *marque*, as in Test 22 Q1, but the drawing is different. Q7 keeps *pas ici* and the unusual *je te reviens demain*. Q9 keeps the short *Que penses-tu ?* Q10 tests how to give a start date, not the festival’s actual schedule.
 
@@ -2790,7 +2790,7 @@ D. You’re right.
 
 ## Test 29 · Q2 — Au cabinet médical
 
-![Un médecin examine une personne assise sur une table d’examen, le dos découvert.](../../../static/study/images/test-29-q2.png)
+![Une médecin pose son stéthoscope sur le dos d’un homme assis sur une table d’examen.](../../../static/study/images/test-29-q2.png)
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2842,7 +2842,7 @@ D. Take a deep breath.
 
 **B.** The patient’s back is already bare. This instruction would fit an earlier moment, before the examination.
 
-**C.** The patient is already sitting on the examination table, facing the doctor.
+**C.** The patient is already sitting on the examination table. The doctor has started listening to his lungs.
 
 **D.** The doctor is examining a patient who’s already seated with their back bare. To listen to the lungs with a stethoscope, a doctor asks the patient to **breathe deeply**. That’s the instruction *respirez bien fort*.
 

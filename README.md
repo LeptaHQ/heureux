@@ -570,8 +570,9 @@ Tests 5, 20 and 30 Q1–Q6; Tests 7, 13, 14, 21, 26, 34, 37 and 42 Q1–Q7; Test
 Tests 35 and 40 Q1–Q11), the gold button reads A–D in order.
 The importer checks both languages against the choices table,
 then uses that table alone for playback and correction. Only the letters
-appear on the buttons until correction. The supplied illustrations in
-`study/static/study/images/` cover Q1 in Tests 1, 7, 14, 21 and 25, Q1–Q3 in Tests 2, 6,
+appear on the buttons until correction. The 105 picture questions share
+74 full-colour practice illustrations in `study/static/study/images/`.
+These cover Q1 in Tests 1, 7, 14, 21 and 25, Q1–Q3 in Tests 2, 6,
 8, 28 and 38, Q1, Q2 and Q5 in Test 3, Q1–Q2 in Tests 9, 12, 16, 17, 22, 23, 26, 29, 30, 34, 36, 37, 39, 40, 41, 42 and 43, Q1–Q4 in Tests 10, 18, 24, 27 and 31,
 Q1–Q5 in Tests 15 and 33 and Q1–Q8 in Test 35. Test 15 Q3 reuses the winter scene from Test 3 Q2.
 Test 11 Q1 and Test 13 Q2 reuse the market scene from Test 6 Q2.
@@ -607,8 +608,8 @@ choices despite the four-proposition label below the transcript.
 Test 43 opens at a bakery. Q2 reuses the restaurant picture from Test 42
 with different spoken options. The narrator gives instructions in Q3
 and Q9; written choices start at Q9.
-Test 4 Q1 and Test 5 Q1–Q4 use original Heureux practice illustrations
-because the source did not include the pictures.
+For Test 4 Q1 and Test 5 Q1–Q4, the scenes are based on the spoken choices
+and answer key because the source did not include the pictures.
 Test 2 Q2–Q3, Test 3 Q1–Q2, Test 15 Q3–Q5, Test 17 Q1–Q2, Test 18 Q1 and Q3,
 Test 19 Q1, Test 23 Q2, Test 26 Q1, Test 27 Q4, Test 31 Q1–Q4, Test 33 Q1–Q5,
 Tests 34–37 Q1–Q2, Test 38 Q1–Q3 and Tests 39 and 41 Q1–Q2 have no spoken prompt, so only A–D play.

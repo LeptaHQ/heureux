@@ -33,7 +33,7 @@ Compare the numbers in Q30–Q32. What do marks tell you about a class? What do 
 <details markdown="1">
 <summary>About the practice audio and source readings</summary>
 
-The Série 2 screen recording shows all 39 expanded cards and has no audio track. The key follows the green rows. Punctuation, speaker breaks and voices are for practice. Q1–Q3 go straight to four statements about the pictures. Q1 uses the stippled version of the post office drawing. Q2 and Q3 reuse Test 3 Q2 and Test 12 Q2. In Q4–Q9, listen to the exchange and four possible replies. From Q10 on, read the choices.
+The Série 2 screen recording shows all 39 expanded cards and has no audio track. The key follows the green rows. Punctuation, speaker breaks and voices are for practice. Q1–Q3 go straight to four statements about the pictures. Q1 shows the post office from a different angle than Test 18 Q1. Q2 and Q3 reuse Test 3 Q2 and Test 12 Q2. In Q4–Q9, listen to the exchange and four possible replies. From Q10 on, read the choices.
 
 **Q4–Q9.** Q4 names Anne and says *nous déjeunons*, unlike Test 12 Q4. Q6 includes the final *merci* with D because that’s where it appears. It may be a separate closing; Test 16 Q6 ends at *soirée*. Q8 says *en forêt*, not *en famille* as in Test 10 Q9. In Q9, Yann says *oui* rather than *ouais* as in Test 9 Q10. His host asks the opening question and voices the possible replies.
 

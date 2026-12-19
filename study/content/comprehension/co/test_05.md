@@ -2860,7 +2860,7 @@ D. It’s very cloudy.
 
 ## Test 5 · Q2 — Une consultation
 
-![Une patiente debout montre une marque rouge sur son avant-bras à un médecin qui tend les mains vers elle.](../../../static/study/images/test-05-q2.png)
+![Une patiente debout montre une marque rouge sur son avant-bras à un médecin qui tend la main vers elle.](../../../static/study/images/test-05-q2.png)
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>

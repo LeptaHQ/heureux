@@ -33,7 +33,7 @@ Q8 asks about the fault, not the discount. Q25 gives a reason for refusing the t
 <details markdown="1">
 <summary>About the practice audio and source readings</summary>
 
-The Série 7 screen recording shows all 39 expanded transcripts but has no audio track. The green rows agree with the answers on the cards. The voices, turn breaks and punctuation are for practice. Q1 and Q2 go straight to the four statements. The gallery picture is the same as Test 6 Q1. The shopping picture comes from this recording. Listen to A–D through Q7. From Q8 on, read the options.
+The Série 7 screen recording shows all 39 expanded transcripts but has no audio track. The green rows agree with the answers on the cards. The voices, turn breaks and punctuation are for practice. Q1 and Q2 go straight to the four statements. The gallery picture is the same as Test 6 Q1. The shopping illustration shows the scene from this recording. Listen to A–D through Q7. From Q8 on, read the options.
 
 **Q3–Q17.** In Q3 A, the shop context suggests *les chèques* (“cheques”) for the similar-sounding *l’échec* (“failure”). The exact wording is uncertain. Q10 confirms *auprès de la personne* in Test 14 Q9. Q11 uses *clair* to agree with *lieu*. In Q12 the student’s line about applying by post or online is read as a question. In Q17 the line about free places for children is read as part of the pitch for Rome.
 

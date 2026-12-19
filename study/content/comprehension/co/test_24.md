@@ -31,7 +31,7 @@ Q30 has an imperfect set of choices. The speaker gives a percentage range and sa
 <details markdown="1">
 <summary>About the practice audio and transcript</summary>
 
-The Série 17 screen recording has no audio track. The practice voices read the expanded French transcripts, with turns inferred from the conversation. Q1–Q4 use the four pictures from the recording. Q1–Q8 include spoken choices. From Q9 on, read the options yourself. Q5 and Q9 include the instructions shown at the change of task.
+The Série 17 screen recording has no audio track. The practice voices read the expanded French transcripts, with turns inferred from the conversation. Q1–Q4 use new illustrations of the scenes in the recording. Q1–Q8 include spoken choices. From Q9 on, read the options yourself. Q5 and Q9 include the instructions shown at the change of task.
 
 **Q2–Q16.** Q2 C reads *Qui est ton téléphone ?* on screen. That would mean “Who is your phone?” The practice version uses the likely *Qui est au téléphone ?* (“Who’s on the phone?”), but the exact words are uncertain. Q9’s broken prompt follows Test 17 Q9. Q13 restores *aux Seychelles* and *en auriez-vous d’autres* and keeps this card’s B, *La durée du voyage*. Q14’s final *panneau* is also clear in Test 23.
 
@@ -2924,6 +2924,6 @@ D. Your train leaves in thirty minutes.
 
 ### Listening strategies
 
-**Look beyond the two people.** A counter and a piece of paper could mean a cinema ticket, a train ticket or a boarding pass. The little planes on the left settle the question.
+**Look beyond the two people.** A counter and a piece of paper could mean a cinema ticket, a train ticket or a boarding pass. The planes you can see through the window settle the question.
 
 **Keep the words after *carte*.** A *carte* could even be a menu. *D’embarquement* tells you the person will use it to board. Listen for the whole phrase as one item.

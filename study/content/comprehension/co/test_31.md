@@ -2812,7 +2812,7 @@ D. Here’s your badge, sir.
 
 **B.** This sounds like someone answering a company phone. The receptionist and visitor can see each other across the lobby; no telephone conversation is shown.
 
-**C.** This also gives directions, but we can see a revolving door behind the visitor, not a cafeteria.
+**C.** The lift is behind him, not a cafeteria. And the receptionist is pointing up.
 
 **D.** *Voici* suggests handing him something. He’s already several steps away from the desk, carrying his briefcase.
 
@@ -2833,7 +2833,7 @@ D. Here’s your badge, sir.
 
 ### Listening strategies
 
-**Step into his shoes.** You’re holding a briefcase and facing lift doors. What would you still need to ask the person at reception before going up?
+**Step into his shoes.** You’re standing by the lift with your briefcase. What would you still need to ask the person at reception before going up?
 
 **Test the direction against the drawing.** *Derrière vous* and *au troisième étage* both tell you where something is. Look behind him first, then think about what the lift is for.
 

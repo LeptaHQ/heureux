@@ -29,7 +29,7 @@ In Q38, the reporter introduces two groups with reservations about the same proj
 <details markdown="1">
 <summary>About the practice audio</summary>
 
-The Série 25 screen recording has no audio track. The French follows the text on the cards, with speaker breaks and voices chosen for practice. Both the highlighted rows and the printed answers give the key above. Q1–Q2 use the supplied pictures. Q3–Q4 ask for replies even though the page still displays a picture instruction. Q1–Q9 include spoken choices. From Q10 on, read A–D yourself.
+The Série 25 screen recording has no audio track. The French follows the text on the cards, with speaker breaks and voices chosen for practice. Both the highlighted rows and the printed answers give the key above. Q1–Q2 use new illustrations of the two scenes on the cards. Q3–Q4 ask for replies even though the page still displays a picture instruction. Q1–Q9 include spoken choices. From Q10 on, read A–D yourself.
 
 **Q2–Q19.** Q2 reads *image 2* for “image de” and keeps the printed noun *boissons*, with feminine agreement. The card says “les petits boissons.” *Les petits poissons* (“the little fish”) would also sound plausible at the beach, but the recording can’t confirm it. The pointing gesture supports D, though the picture can’t establish a family relationship. In Q7 the pointer partly covers *il y a*. Test 11 Q15 helps restore *où* and *limitrophe* in Q15. Q19 drops an extra *pour* before *venir*.
 

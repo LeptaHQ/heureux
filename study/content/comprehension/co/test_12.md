@@ -29,7 +29,7 @@ In Q39, give each group its own line on your page. The last opinion you hear is 
 <details markdown="1">
 <summary>About the practice audio</summary>
 
-The Série 29 screen recording has no audio track. Practice audio uses the French below, with a consistent voice for each speaker. Q1 and Q2 use the pictures from the recording. Q1–Q10 include spoken choices. From Q11 on, read the choices yourself.
+The Série 29 screen recording has no audio track. Practice audio uses the French below, with a consistent voice for each speaker. Q1 and Q2 use new illustrations of the scenes in the recording. Q1–Q10 include spoken choices. From Q11 on, read the choices yourself.
 
 Some on-screen sentences were garbled. The marked passages are practice reconstructions, not verbatim audio. In Q13, the park and kiosk suggest walking. The Matisse conversation is Q15 here, even though the on-screen transcript says Q14, its number in Test 3. Q24 keeps the link between ship size and danger without relying on an uncertain tanker capacity. Q31 reports a forecast made at the time, not a current fact.
 

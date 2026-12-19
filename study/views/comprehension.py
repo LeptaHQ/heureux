@@ -44,6 +44,13 @@ from .simulation import listening_picker_context, saved_session_context
 COMPREHENSION_GROUP_SIZE = 5
 WRITTEN_GROUP_COUNT = 8
 LISTENING_SIMULATION_DURATION = timedelta(minutes=35)
+LISTENING_SIMULATION_POINTS = {
+    number: points
+    for first, last, points in (
+        (1, 4, 3), (5, 10, 9), (11, 19, 15), (20, 29, 21), (30, 35, 26), (36, 39, 33),
+    )
+    for number in range(first, last + 1)
+}
 
 COMPREHENSION_GROUP_LABELS = {
     ComprehensionMode.ECRITE: "Batch",
@@ -1592,6 +1599,7 @@ def _comprehension_question_context(attempt, question_number, error=""):
             "attempt": attempt, "test": attempt.test, "simulation": True,
             "remaining_seconds": remaining, "remaining_time": f"{minutes:02d}:{seconds:02d}",
             "simulation_recording": player.get("fingerprint"),
+            "question_points": LISTENING_SIMULATION_POINTS[question_number],
             "active_nav_area": "simulation", "question": question, "choices": question["choices"],
             "position": question_index + 1, "total_questions": len(questions),
             "answered_count": question_index, "last_question": question_index + 1 == len(questions),
@@ -1924,9 +1932,15 @@ def comprehension_results(
         request.user,
         [pk for pk, _, _ in reviewed],
     )
+    earned_points = total_points = 0
     for question_id, question, answer in reviewed:
         choices = question["choices"]
         is_to_study = question_id in marked_ids
+        points = LISTENING_SIMULATION_POINTS[question["number"]] if attempt.is_simulation else None
+        if points:
+            total_points += points
+            if answer and answer.is_correct:
+                earned_points += points
         result = "correcte" if answer and answer.is_correct else "incorrecte"
         if not answer:
             result = "sans réponse"
@@ -1935,6 +1949,7 @@ def comprehension_results(
         review_items.append(
             {
                 "question": question,
+                "points": points,
                 "listening_audio": recordings.get(question_id),
                 "map_label": f"Question {question['number']}, {result}",
                 "choices": choices,
@@ -1965,6 +1980,8 @@ def comprehension_results(
             "test": attempt.test,
             "group_number": attempt.test.group_number,
             "review_items": review_items,
+            "earned_points": earned_points,
+            "total_points": total_points,
             "wrong_count": attempt.total_questions - (attempt.score or 0),
             "unanswered_count": attempt.total_questions - len(submitted_answers) if attempt.is_simulation else 0,
             **({"active_nav_area": "simulation"} if attempt.is_simulation else {}),

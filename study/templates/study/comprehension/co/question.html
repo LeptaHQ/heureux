@@ -38,7 +38,7 @@
     <article class="co-sheet" data-question-study-row="{{ study_marker.question_id }}">
       <header class="co-heading">
         <div>
-          <p class="eyebrow">{% if attempt %}{{ test.title }}{% else %}Écoute libre · Sans score{% endif %} · {{ position }} sur {{ total_questions }}</p>
+          <p class="eyebrow">{% if attempt %}{{ test.title }}{% else %}Écoute libre · Sans score{% endif %} · {{ position }} sur {{ total_questions }}{% if simulation %} · {{ question_points }} pts{% endif %}</p>
           <h1 tabindex="-1">{% if answer and question.listening.title %}{{ question.listening.title }}{% else %}Question {{ question.number }}{% endif %}</h1>
         </div>
         {% if not simulation %}

@@ -719,6 +719,12 @@ advance early with **Suivante**, but you can’t go back. **Terminer** opens
 the corrections and counts unanswered questions as zero. Practice and Quick
 review for that test become available again with practice progress unchanged.
 
+Listening simulations also show the practice points printed on the source cards:
+Q1–4 earn 3 each, Q5–10 earn 9, Q11–19 earn 15, Q20–29 earn 21, Q30–35 earn
+26 and Q36–39 earn 33. Only correct answers earn points. The **Score indicatif**
+uses the questions saved with the attempt (699 points for all 39). It is not an
+official TCF score. The correct-answer count and percentage stay unweighted.
+
 Apply migrations before running `import_content` to populate review topics.
 The one-time `0093_clean_listening_catalogue` migration permanently removes
 any remaining listening tests outside `co-test-1`, `co-test-2` and `co-test-3`,

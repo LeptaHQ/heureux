@@ -2057,6 +2057,7 @@ class OralComprehensionFlowTests(TestCase):
         second = self.question_url(exam, 2)
         results = reverse("study:comprehension_oral_results", args=[self.test.slug, exam.pk])
         self.assertTrue(exam.is_simulation)
+        self.assertContains(response, "1 sur 39 · 3 pts")
         batch = self.client.get(reverse("study:comprehension_oral_group", args=[1]))
         setup = reverse("study:listening_simulation", query={"test": self.test.slug})
         self.assertContains(batch, f'href="{setup}"')
@@ -2099,6 +2100,9 @@ class OralComprehensionFlowTests(TestCase):
         self.assertRedirects(self.client.post(second, {"action": "finish"}), results, fetch_redirect_response=False)
         report = self.client.get(results)
         self.assertContains(report, "38 sans réponse")
+        self.assertContains(report, "3/699 pts")
+        self.assertContains(report, "3/3 pts", count=1)
+        self.assertContains(report, "0/33 pts", count=4)
         self.assertContains(report, "Q1 — Bon anniversaire, maman !")
         self.assertContains(report, "Question 2, sans réponse")
         self.assertNotContains(report, "Réponse consultée")
@@ -2112,6 +2116,25 @@ class OralComprehensionFlowTests(TestCase):
         self.client.force_login(factories.make_user("co-other"))
         self.assertEqual(self.client.post(first, {"action": "play"}).status_code, 404)
         self.assertEqual(self.client.get(results).status_code, 404)
+
+    def test_simulation_points_use_original_question_numbers_even_for_a_partial_test(self):
+        numbers = [4, 5, 10, 11, 19, 20, 29, 30, 35, 36]
+        self.test.questions.exclude(number__in=numbers).update(is_active=False)
+        start = reverse("study:comprehension_oral_start", args=[self.test.slug])
+        response = self.client.post(start, {"action": "simulation"})
+        for number in numbers:
+            question = self.test.questions.get(number=number)
+            choice = question.choices.filter(is_correct=number in (5, 20, 36)).first()
+            response = self.client.post(response.url, {"choice": choice.pk})
+
+        report = self.client.get(response.url)
+        self.assertEqual(report.context["attempt"].score, 3)
+        self.assertEqual(
+            [item["points"] for item in report.context["review_items"]],
+            [3, 9, 9, 15, 15, 21, 21, 26, 26, 33],
+        )
+        self.assertContains(report, "63/178 pts")
+        self.assertContains(report, "0/26 pts", count=2)
 
     def test_simulation_timeout_moves_past_unanswered_questions_in_exam_order(self):
         self.test.questions.exclude(number__in=[1, 3, 5]).update(is_active=False)
@@ -2432,6 +2455,7 @@ class OralComprehensionFlowTests(TestCase):
         self.assertEqual(results.status_code, 200)
         self.assertEqual([item["question"]["number"] for item in results.context["review_items"]], list(range(1, 40)))
         self.assertContains(results, "sur 39")
+        self.assertNotContains(results, "Score indicatif")
         self.assertContains(results, 'data-co-audio-reader', count=39)
         self.assertNotContains(results, 'data-co-audio-target="question"')
         self.assertContains(results, 'data-co-audio-text="choice"', count=36)

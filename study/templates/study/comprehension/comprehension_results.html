@@ -40,6 +40,7 @@
       <h1>{{ test.title }}</h1>
       <p>{% if attempt.is_simulation %}Simulation terminée{% elif is_error_practice %}Entraînement ciblé terminé{% else %}Tentative terminée{% endif %} · <b>{{ attempt.percentage }} %</b></p>
       <div class="ce-results-hero__facts">
+        {% if attempt.is_simulation %}<span>Score indicatif : <b>{{ earned_points }}/{{ total_points }} pts</b></span>{% endif %}
         <span class="is-correct"><b>{{ attempt.score }}</b> bonne{{ attempt.score|pluralize }} réponse{{ attempt.score|pluralize }}</span>
         <span class="is-wrong"><b>{{ wrong_count }}</b> à revoir{% if unanswered_count %}, dont {{ unanswered_count }} sans réponse{% elif revealed_count %}, dont {{ revealed_count }} réponse{{ revealed_count|pluralize }} consultée{{ revealed_count|pluralize }}{% endif %}</span>
         <span>Tentative du <b>{{ attempt.completed_at|date:"j M Y" }}</b></span>
@@ -134,7 +135,7 @@
       <details class="ce-review-item{% if item.answer.is_correct %} is-correct{% else %} is-wrong{% endif %}{% if item.is_to_study %} is-to-study{% endif %}" id="question-{{ item.question.number }}" data-question-study-row="{{ item.study_marker.question_id }}">
         <summary>
           <span class="ce-review-item__number">{{ item.question.number }}</span>
-          <span class="ce-review-item__prompt">{{ item.question.listening.title|default:item.question.prompt_fr }}</span>
+          <span class="ce-review-item__prompt">{{ item.question.listening.title|default:item.question.prompt_fr }}{% if item.points %} · <small>{% if item.answer.is_correct %}{{ item.points }}{% else %}0{% endif %}/{{ item.points }} pts</small>{% endif %}</span>
           <span class="ce-review-item__status">
             <span class="question-study-badge">{{ test.bookmark_label|capfirst }}</span>
             {% if not item.answer %}Sans réponse{% elif item.answer.is_correct %}Correcte <b>{% include "study/shared/partials/ui_icon.html" with name="check" only %}</b>{% elif not item.selected_letter %}Consultée <b>{% include "study/shared/partials/ui_icon.html" with name="eye" only %}</b>{% else %}À revoir <b>{% include "study/shared/partials/ui_icon.html" with name="x" only %}</b>{% endif %}

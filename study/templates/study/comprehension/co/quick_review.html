@@ -11,7 +11,7 @@
   {% include "study/comprehension/partials/test_navigation.html" %}
   <div class="co-review-layout">
     <table class="co-review" lang="en" aria-label="Quick review">
-      <thead><tr><th scope="col">Question</th><th scope="col">Listen for</th><th scope="col">What to do with it</th></tr></thead>
+      <thead><tr><th scope="col">Question</th><th scope="col">Listen for</th><th scope="col">Tip</th></tr></thead>
       <tbody>
         {% for question in questions %}
           <tr id="q{{ question.number }}">
@@ -22,7 +22,7 @@
               </a>
             </th>
             <td><span aria-hidden="true">Listen for</span><div lang="fr">{{ question.clues|markdown_inline }}</div></td>
-            <td><span aria-hidden="true">What to do with it</span>{{ question.tip|markdown_inline }}</td>
+            <td><span aria-hidden="true">Tip</span>{{ question.tip|markdown_inline }}</td>
           </tr>
         {% empty %}
           <tr><td colspan="3" lang="fr">Aucune question disponible.</td></tr>

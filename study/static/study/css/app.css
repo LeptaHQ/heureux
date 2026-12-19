@@ -15766,6 +15766,8 @@ html[data-collection-view-mode="table"]
   align-items: center;
   gap: 0.35rem;
 }
+.co .ce-study-library__row { display: flex; align-items: center; }
+.co .ce-study-library__row .question-study__text { display: none; }
 
 @media (max-width: 760px) {
   .ce-answer-card__head { grid-template-columns: auto minmax(0, 1fr); }
@@ -18046,6 +18048,28 @@ html[data-theme|="reader"] :is(a, button, input, select, textarea, summary):focu
   --ce-coral: var(--text-soft);
   --ce-coral-soft: var(--bg-soft);
 }
+[data-theme|="reader"] .co {
+  --border: var(--border-strong);
+  --card-border: var(--border);
+  -webkit-tap-highlight-color: transparent;
+}
+html[data-theme|="reader"] .co :focus-visible,
+html[data-theme|="reader"] .co button:focus-visible::before,
+html[data-theme|="reader"] .co .comprehension-progress-row:has(.comprehension-row-hit-area:focus-visible) {
+  box-shadow: none;
+}
+html[data-theme|="reader"] .co :is(summary, .comprehension-row-hit-area, .co-track a, .co-history-row):focus-visible {
+  outline-offset: -3px;
+}
+[data-theme|="reader"] .co .collection-view-toggle button {
+  border-color: var(--border);
+  color: var(--text);
+}
+[data-theme|="reader"] .co .collection-view-toggle svg { color: currentColor; }
+[data-theme|="reader"] .co .ce-study-library__row {
+  background: var(--surface);
+  border-color: var(--border);
+}
 [data-theme|="reader"] .collection-table--listening .ce-group-test-row { --co-action-size: 2rem; }
 [data-theme|="reader"] .co .ce-group-test-row__modes .icon-button {
   border-color: var(--border-strong);
@@ -18070,6 +18094,7 @@ html[data-theme|="reader"] :is(a, button, input, select, textarea, summary):focu
 [data-theme|="reader"] .bg-learning { background: #999; }
 [data-theme|="reader"] .ee1-timer.is-warning,
 [data-theme|="reader"] .co-position [role="timer"].is-warning,
+[data-theme|="reader"] .co .collection-view-toggle button[aria-pressed="true"],
 [data-theme|="reader"] .co .subject-retry [aria-pressed="true"],
 [data-theme|="reader"] .co .question-study.is-marked .question-study__icon,
 [data-theme|="reader"] .co .eo3-speed__button[aria-expanded="true"],

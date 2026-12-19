@@ -2527,6 +2527,8 @@ class OralComprehensionFlowTests(TestCase):
         self.assertNotContains(response, "Voir la réponse")
         self.assertNotContains(response, "data-co-transcript")
         self.assertNotContains(response, "co-map")
+        self.assertNotContains(response, "data-eo3-nav")
+        self.assertTemplateNotUsed(response, "study/expression/partials/subject_navigation.html")
         self.assertNotContains(self.client.get(reverse("study:comprehension_oral_test", args=[self.test.slug])), "co-track")
         for url in (
             second + "?correction=1", results, self.question_url(practice, 1),
@@ -2769,7 +2771,13 @@ class OralComprehensionFlowTests(TestCase):
         self.assertContains(review, "A and C both say <em>maman</em>.")
         url = reverse("study:comprehension_oral_question_study", args=[self.test.slug, 26]) + "?review=1"
         self.assertContains(review, f'href="{url}"')
-        self.assertContains(self.client.get(url), "Écoute libre · Sans score")
+        page = self.client.get(url)
+        self.assertContains(page, "Écoute libre · Sans score")
+        self.assertTemplateUsed(page, "study/expression/partials/subject_navigation.html", count=1)
+        self.assertContains(page, f'href="{review.wsgi_request.path}#q26"')
+        for number in (25, 27):
+            adjacent = reverse("study:comprehension_oral_question_study", args=[self.test.slug, number])
+            self.assertContains(page, f'href="{adjacent}?review=1"', count=2)
         self.assertFalse(self.test.attempts.exists())
         practice = factories.make_comprehension_attempt(test=self.test, user=self.user)
         self.assertContains(self.client.post(url, {"action": "reveal"}), "Le français, une langue vivante")
@@ -2797,7 +2805,7 @@ class OralComprehensionFlowTests(TestCase):
         self.assertContains(response, "Q26 — Le français, une langue vivante")
         self.assertContains(response, 'aria-label="Question 26, terminée, à refaire"')
         self.assertContains(response, "1 / 2")
-        self.assertContains(response, "Question suivante · Q1")
+        self.assertContains(response, f'href="{start.url}" rel="next" aria-label="Question suivante : Q1"')
         for extra in ("<html", "data-co-audio-reader", "data-question-study-button", 'name="choice"'):
             self.assertNotContains(response, extra)
         retry = self.client.post(url, {"action": "reveal"}, headers=headers)
@@ -2962,6 +2970,8 @@ class OralComprehensionFlowTests(TestCase):
         self.assertContains(results, "sur 39")
         self.assertNotContains(results, "Score indicatif")
         self.assertContains(results, 'data-co-audio-reader', count=39)
+        self.assertNotContains(results, "data-eo3-nav")
+        self.assertNotContains(results, 'id="co-question-player"')
         self.assertNotContains(results, 'data-co-audio-target="question"')
         self.assertContains(results, 'data-co-audio-text="choice"', count=36)
         self.assertContains(results, 'class="co-picture"', count=1)
@@ -2974,6 +2984,7 @@ class OralComprehensionFlowTests(TestCase):
         )
         self.assertEqual(retry.context["total_questions"], 1)
         self.assertContains(retry, "Question 23")
+        self.assertContains(retry, "À revoir · 1 sur 1")
         self.assertNotContains(retry, "Deux parents aux fourneaux")
 
     def test_wrong_choice_and_explicit_reveal_pin_distinct_immutable_corrections(self):

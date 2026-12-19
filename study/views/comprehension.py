@@ -1351,6 +1351,29 @@ def _wants_listening_feedback(request):
 def _listening_question_response(request, context):
     attempt = context.get("attempt")
     question = context["question"]
+    test = context["test"]
+    context["next_action"] = "Question suivante" if context.get("answer") or context.get("quick_review") else "Passer"
+    for direction in ("previous", "next"):
+        number = context.get(f"{direction}_number")
+        if number is None:
+            continue
+        if attempt:
+            url = _comprehension_correction_url(attempt, number)
+        else:
+            url = _comprehension_study_url(test.mode, test.slug, number)
+            if context["quick_review"]:
+                url += "?review=1"
+        context[direction] = {"url": url, "label": f"Q{number}"}
+    if context.get("quick_review"):
+        context["return_link"] = {
+            "url": reverse("study:listening_quick_review", args=[test.slug], fragment=f"q{question.number}"),
+            "label": "Quick review",
+        }
+    elif attempt and attempt.status == ComprehensionAttemptStatus.COMPLETED:
+        context["return_link"] = {"url": _comprehension_results_url(attempt), "label": "Voir mes résultats"}
+    elif not attempt and not context["next_number"]:
+        context["return_link"] = {"url": _comprehension_test_url(test), "label": "Retour au test"}
+
     feedback = context.get("answer") and _wants_listening_feedback(request)
     if feedback:
         # The existing player stays mounted. Only send the title, progress and correction.
@@ -1683,7 +1706,9 @@ def comprehension_start(
 def _comprehension_attempt(request, test_slug, attempt_id, mode, *, lock=False, page_number=None):
     attempts = ComprehensionAttempt.objects.select_related("test")
     if mode == ComprehensionMode.ORALE and page_number is not None:
-        attempts = listening_attempt_page(attempts, page_number)
+        attempts = listening_attempt_page(attempts, page_number).annotate(
+            practice_mode=KT("content_snapshot__practice_mode"),
+        )
     if lock:
         attempts = attempts.select_for_update(of=("self",))
     attempt = get_object_or_404(
@@ -1991,8 +2016,8 @@ def comprehension_question(
             if play:
                 return _play_listening_simulation(attempt, question, player.get("fingerprint"))
             context["simulation_recording"] = player.get("fingerprint")
-        elif context["answer"] and attempt.status == ComprehensionAttemptStatus.IN_PROGRESS:
-            # A learner can jump to any number, including the last one.
+        elif attempt.status == ComprehensionAttemptStatus.IN_PROGRESS and (context["answer"] or not context["next_number"]):
+            # Skipping or answering the last question can wrap to an earlier unanswered one.
             navigator, position = context["navigator"], context["position"]
             remaining = navigator[position:] + navigator[:position - 1]
             context["next_number"] = next((item["number"] for item in remaining if not item["is_answered"]), None)

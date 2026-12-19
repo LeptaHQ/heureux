@@ -16567,7 +16567,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.get_by_text("Vocabulaire et expressions", exact=True).click()
         expect(self.page.locator(".co-notebook table").first).to_be_visible()
         self.assert_no_horizontal_overflow()
-        self.page.get_by_role("link", name="Question suivante").click()
+        self.page.get_by_role("link", name="Question suivante : Q27").click()
         expect(self.page.locator("h1")).to_have_text("Question 27")
         self.assertNotIn("Des cheveux contre la pollution marine", self.page.content())
         self.page.get_by_role("button", name="Voir la réponse").click()
@@ -16848,6 +16848,33 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.touchscreen.tap(8, 490)
         self.assertEqual(self.page.evaluate("scrollY"), 0)
 
+    def test_listening_reader_keeps_bookmarks_distinct_from_keyboard_focus(self):
+        test = factories.make_comprehension_test(mode=ComprehensionMode.ORALE, question_count=2)
+        factories.make_comprehension_attempt(
+            user=self.user, test=test, answered_questions=2, status=ComprehensionAttemptStatus.COMPLETED,
+        )
+        ComprehensionQuestionStudy.objects.create(user=self.user, question=test.questions.get(number=1))
+        self.page.set_viewport_size({"width": 930, "height": 1240})
+        for theme in ("reader", "reader-dark"):
+            with self.subTest(theme=theme):
+                self.page.evaluate("theme => localStorage.setItem('theme', theme)", theme)
+                self.page.goto(self.live_server_url + reverse("study:comprehension_oral_test", args=[test.slug]))
+                history = self.page.locator(".lv-saved ul")
+                expect(history).to_have_css("border-top-style", "solid")
+                history.get_by_role("link").click()
+                marked = self.page.locator(".ce-results-map__grid .is-to-study")
+                expect(marked).to_have_css("box-shadow", "none")
+                self.assertNotEqual(marked.evaluate("el => getComputedStyle(el, '::after').content"), "none")
+                self.page.keyboard.press("Tab")
+                summary = self.page.locator(".ce-review-item > summary").first
+                summary.focus()
+                expect(summary).to_have_css("outline-style", "solid")
+                expect(summary).to_have_css("box-shadow", "none")
+                self.page.get_by_role("link", name="Questions à refaire").click()
+                row = self.page.locator(".ce-study-library__row")
+                expect(row.get_by_role("button", name="Retirer des questions à refaire")).to_be_visible()
+                expect(row.locator(".question-study__text")).not_to_be_visible()
+
     def test_listening_reader_applies_text_settings_from_quick_review_to_the_transcript(self):
         test = next(t for t in content.load_comprehension_tests() if t.slug == "co-test-1")
         Command()._import_comprehension_tests([test])
@@ -16861,6 +16888,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.goto(self.live_server_url + reverse("study:listening_quick_review", args=[test.slug]))
         typography = "el => [getComputedStyle(el).fontSize, getComputedStyle(el).lineHeight]"
         sample = self.page.locator(".reader-settings__sample").evaluate(typography)
+        expect(self.page.locator(".co-review")).to_have_css("border-left-style", "solid")
         clue = self.page.locator("#q26 td").first
         self.assertEqual(clue.evaluate(typography), sample)
         self.assertGreater(clue.bounding_box()["y"], self.page.locator("#q26 th").bounding_box()["y"])
@@ -16871,6 +16899,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.assertEqual(choice.evaluate(typography), sample)
         choice.tap()
         expect(self.page.locator(".co-why")).to_be_visible()
+        for panel in (".co-verdict", ".co-why"):
+            expect(self.page.locator(panel)).to_have_css("border-top-style", "solid")
         self.page.get_by_text("Transcription et traduction", exact=True).tap()
         for selector in (
             ".co-choice.is-correct", ".co-verdict p", ".co-why p", ".co-turn", '.co-notebook [lang="en"] > p',
@@ -16889,6 +16919,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.goto(self.live_server_url + reverse("study:comprehension_oral_test", args=[test.slug]))
         self.page.get_by_role("button", name="Nouvelle pratique").tap()
         numbers = self.page.locator(".co-map")
+        expect(self.page.locator(".co-sheet .co-heading")).to_have_text("Question 1")
+        expect(self.page.locator(".co-sheet .question-study__icon")).to_have_css("border-top-style", "solid")
         expect(self.page.locator(".co-picture")).to_have_css("filter", "grayscale(1)")
         expect(numbers.get_by_role("link", name="Question 39", exact=True)).to_be_in_viewport()
         expect(self.page.locator("button.co-choice").last).to_be_in_viewport(ratio=0.99)
@@ -16903,8 +16935,13 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
 
         numbers.get_by_role("link", name="Question 26", exact=True).tap()
         player = self.page.locator("[data-co-audio-reader]")
+        expect(player.locator("[data-eo3-nav]")).to_have_count(2)
+        expect(player.get_by_role("link", name="Question précédente et lecture")).to_have_css("border-top-style", "solid")
+        navigation = self.page.get_by_role("navigation", name="Navigation entre les questions")
+        expect(navigation.get_by_role("link", name="Passer")).to_have_css("box-shadow", "none")
         speed = player.locator("[data-eo3-speed-toggle]")
         speed.tap()
+        expect(player.locator("[data-eo3-speed]").first).to_have_css("border-top-style", "solid")
         menu = player.get_by_role("menu").bounding_box()
         trigger = speed.bounding_box()
         self.assertGreaterEqual(menu["y"], trigger["y"] + trigger["height"])
@@ -18353,7 +18390,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             "true",
         )
 
-        self.page.get_by_role("link", name="Question suivante").click()
+        self.page.get_by_role("link", name="Question suivante : Q2").click()
         self.page.get_by_role("heading", name="Question 2").wait_for()
         question_url = self.page.url
         with self.page.expect_response(
@@ -18362,6 +18399,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             self.page.locator(".co-choice", has_text="Choix A français 2").click()
         self.assertEqual(answer.value.status, 200)
         expect(self.page).to_have_url(question_url + "?correction=1")
+        expect(self.page.locator('[data-eo3-nav="prev"]')).to_have_attribute("href", re.compile(r"\?correction=1$"))
         self.page.reload()
         expect(self.page.locator(".co-verdict")).to_contain_text("Bonne réponse : A")
         self.page.get_by_role("link", name="Voir mes résultats").click()

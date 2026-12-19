@@ -130,7 +130,15 @@
       document.querySelector("[data-co-audio-stop]:enabled")?.click();
       document.title = page.title;
       document.querySelector(".co-sheet h1").replaceWith(heading);
-      if (progress) progress.replaceWith(updated);
+      if (progress) {
+        progress.replaceWith(updated);
+        // The next unanswered question and completed-attempt URLs can change after a choice.
+        for (const link of document.querySelectorAll("[data-co-audio-reader] [data-eo3-nav]")) {
+          const target = feedback.querySelector(`[rel="${link.dataset.eo3Nav}"]`);
+          if (target) link.href = target.getAttribute("href");
+          else link.remove();
+        }
+      }
       showCurrentQuestion();
       form.closest(".co-pending").replaceWith(feedback);
       heading.focus({preventScroll: true});

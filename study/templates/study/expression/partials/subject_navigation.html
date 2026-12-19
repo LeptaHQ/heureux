@@ -17,7 +17,9 @@ use their label as-is. Labels and actions default to the subject wording.
     {% endif %}
   </div>
 
-  {% if choices %}
+  {% if return_link %}
+  <a class="btn" href="{{ return_link.url }}">{{ return_link.label }}</a>
+  {% elif choices %}
   <div class="prompt-nav__picker">
     <label class="sr-only" for="prompt-select-{% if bottom %}bottom{% else %}top{% endif %}">{{ picker_label|default:"Choisir un sujet dans ce thème" }}</label>
     <select id="prompt-select-{% if bottom %}bottom{% else %}top{% endif %}" class="prompt-nav__select" data-custom-select data-subject-select>

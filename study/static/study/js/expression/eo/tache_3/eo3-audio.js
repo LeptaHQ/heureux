@@ -127,7 +127,8 @@
   }
 
   function selectedRate(player) {
-    return Number(player.querySelector('[data-eo3-speed][aria-checked="true"]').dataset.eo3Speed);
+    var option = player.querySelector('[data-eo3-speed][aria-checked="true"]');
+    return option ? Number(option.dataset.eo3Speed) : 0.85;
   }
 
   function toggleDevice(player, button) {
@@ -751,8 +752,8 @@
       try {
         sessionStorage.setItem(continueKey, JSON.stringify({
           playerId: navPlayer.id,
-          destination: navPlayer.hasAttribute("data-timed-response") ? nav.href : "",
-          rate: current ? current.playbackRate : 0.85,
+          destination: navPlayer.matches("[data-timed-response], [data-co-audio-reader]") ? nav.href : "",
+          rate: current ? current.playbackRate : selectedRate(navPlayer),
           loop: Boolean(current && current.loop)
         }));
       } catch (error) { /* Navigation still works without autoplay. */ }
@@ -848,8 +849,9 @@
     if (!saved || (saved.destination && saved.destination !== location.href)) return;
     var player = document.getElementById(saved.playerId || "eo3-response-player");
     var toggle = player && player.querySelector("[data-eo3-toggle]");
-    if (!toggle || toggle.disabled) return;
+    if (!toggle || toggle.disabled || player.hasAttribute("data-co-single")) return;
     if (!applySettings(player, saved)) pendingSettings = saved;
+    if (player.dataset.coPrepare) return;
     if (!player.querySelector("[data-eo3-on-demand]")) {
       toggle.click();
       return;

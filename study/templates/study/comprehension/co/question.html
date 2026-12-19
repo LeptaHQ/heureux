@@ -38,14 +38,20 @@
     <article class="co-sheet" data-question-study-row="{{ study_marker.question_id }}">
       <header class="co-heading">
         <div>
-          <p class="eyebrow">{% if attempt %}{{ test.title }}{% else %}Écoute libre · Sans score{% endif %} · {{ position }} sur {{ total_questions }}{% if simulation %} · {{ question_points }} pts{% endif %}</p>
+          {% if simulation %}
+            <p class="eyebrow">{{ position }} sur {{ total_questions }} · {{ question_points }} pts</p>
+          {% elif not attempt %}
+            <p class="eyebrow">Écoute libre · Sans score · {{ position }} sur {{ total_questions }}</p>
+          {% elif attempt.practice_mode == "errors" %}
+            <p class="eyebrow">À revoir · {{ position }} sur {{ total_questions }}</p>
+          {% endif %}
           <h1 tabindex="-1">{% if answer and question.listening.title %}{{ question.listening.title }}{% else %}Question {{ question.number }}{% endif %}</h1>
         </div>
         {% if not simulation and not feedback_template %}
           {% include "study/comprehension/partials/comprehension_question_study_form.html" with csrf_token=csrf_token marker=study_marker next_url=request.get_full_path variant="quiz" only %}
         {% endif %}
       </header>
-      {% if not feedback_template %}{% include "study/comprehension/co/partials/recording.html" %}{% endif %}
+      {% if not feedback_template %}{% include "study/comprehension/co/partials/recording.html" with player_id="co-question-player" %}{% endif %}
       {% if simulation %}
         <form class="co-answer co-exam" method="post">
           {% csrf_token %}
@@ -59,7 +65,7 @@
             {% endfor %}
           </div>
           {% if answer_error %}<p role="alert" class="ce-answer-error">{{ answer_error }}</p>{% endif %}
-          <div class="co-step">
+          <div class="co-actions">
             {% if not last_question %}
               <button type="submit" class="btn btn--primary">Suivante {% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</button>
             {% endif %}
@@ -102,5 +108,5 @@
 {% endblock %}
 {% block scripts %}
   {{ block.super }}
-  <script src="{% static 'study/js/comprehension/listening.js' %}?v=6"></script>
+  <script src="{% static 'study/js/comprehension/listening.js' %}?v=7"></script>
 {% endblock %}

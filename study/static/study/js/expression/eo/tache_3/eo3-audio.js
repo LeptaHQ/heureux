@@ -326,7 +326,7 @@
     if (transcript) {
       // Scrolling back to Play shouldn't suppress following the first words.
       userScrolledAt = 0;
-      transcript.open = true;
+      if (transcript.closest(".co-feedback")) transcript.open = true;
     }
     return transcript;
   }
@@ -354,14 +354,16 @@
       var word = offset === null ? chunk[0] : chunk.findLast(function (item) { return item.start <= offset; });
       if (!word || !word.entry) return;
       // Voices without word boundaries can still follow the current sentence.
-      showReading(word.entry, false, offset === null || sentenceMode());
+      showReading(word.entry, transcript.open, offset === null || sentenceMode());
     };
   }
 
   function buildReadAlong(audio) {
     var state = readAlong.get(audio);
     var bySentence = sentenceMode();
-    if (state && !state.dirty && state.bySentence === bySentence) return state;
+    // Answering replaces the transcript but keeps the same audio player.
+    if (state && !state.dirty && state.bySentence === bySentence &&
+        (!state.transcript || state.transcript.isConnected)) return state;
     var player = audio.closest("[data-eo3-player]");
     var transcript = listeningTranscript(player);
     if (!transcript && !audio.dataset.eo3Timing) return null;
@@ -456,16 +458,17 @@
     if (found === state.current) return;
     state.current = found;
     if (found < 0) { paint.clear(); return; }
-    showReading(entries[found], audio.paused, state.bySentence);
+    var follow = !audio.paused && (!state.transcript || state.transcript.open);
+    showReading(entries[found], follow, state.bySentence);
   }
 
-  function showReading(entry, paused, bySentence) {
+  function showReading(entry, follow, bySentence) {
     var range = bySentence && entry.sentence ? entry.sentence : entry.range;
     if (!paint.has(range)) {
       paint.clear();
       paint.add(range);
     }
-    if (paused || Date.now() - userScrolledAt < 4000) return;
+    if (!follow || Date.now() - userScrolledAt < 4000) return;
     var rect = range.getBoundingClientRect();
     if (entry.sentence && rect.height > window.innerHeight * 0.65 - 80) {
       rect = entry.range.getBoundingClientRect();

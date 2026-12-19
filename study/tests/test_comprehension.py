@@ -1888,6 +1888,7 @@ class OralComprehensionFlowTests(TestCase):
         self.assertNotContains(batch, reverse("study:listening_quick_review", args=[self.test.slug]))
         self.assertNotContains(response, "anniversaire")
         self.assertNotContains(response, "Voir la réponse")
+        self.assertNotContains(response, "data-co-transcript")
         self.assertNotContains(response, "co-map")
         self.assertNotContains(self.client.get(reverse("study:comprehension_oral_test", args=[self.test.slug])), "co-track")
         for url in (
@@ -2259,7 +2260,9 @@ class OralComprehensionFlowTests(TestCase):
         self.assertNotContains(before, title)
         self.assertNotContains(before, "Replacement")
         self.assertNotContains(before, "Note de transcription")
-        self.assertNotContains(before, "Transcription française")
+        self.assertContains(before, "Voir la transcription")
+        self.assertNotContains(before, "Bonne réponse :")
+        self.assertNotContains(before, "Autres choix et indices décisifs")
         self.assertContains(before, 'name="choice"', count=4)
         self.assertContains(before, "Voir la réponse")
         self.assertRedirects(

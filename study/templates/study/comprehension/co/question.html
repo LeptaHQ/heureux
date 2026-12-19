@@ -87,8 +87,14 @@
                 {% include "study/shared/partials/ui_icon.html" with name="eye" only %} Voir la réponse
               </button>
               {% if attempt %}<small>Sans point</small>{% endif %}
+              <button class="btn hidden" type="button" aria-controls="co-transcript">
+                {% include "study/shared/partials/ui_icon.html" with name="file-text" only %} Voir la transcription
+              </button>
             </div>
           </form>
+          <div class="co-notebook" id="co-transcript">
+            {% include "study/comprehension/co/partials/transcript.html" %}
+          </div>
           {% include "study/comprehension/co/partials/steps.html" %}
         </div>
       {% endif %}
@@ -97,5 +103,5 @@
 {% endblock %}
 {% block scripts %}
   {{ block.super }}
-  <script src="{% static 'study/js/comprehension/listening.js' %}?v=4"></script>
+  <script src="{% static 'study/js/comprehension/listening.js' %}?v=5"></script>
 {% endblock %}

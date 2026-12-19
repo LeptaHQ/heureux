@@ -279,7 +279,7 @@ button.co-choice:is(:hover, :focus-visible) .co-letter, label.co-choice:has(:che
   background: var(--ce-blue);
   color: var(--primary-ink);
 }
-.co-reveal { margin-top: .85rem; }
+.co-reveal { flex-wrap: wrap; margin-top: .85rem; }
 .co-step { margin-top: 1rem; padding-top: .8rem; border-top: 1px solid var(--border); }
 .co-step a:last-child { margin-left: auto; }
 .co-step .btn--icon { width: 44px; height: 44px; }

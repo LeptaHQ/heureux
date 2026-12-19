@@ -642,9 +642,11 @@ Neither action affects scores. **Remettre à commencer** ends the current practi
 attempt and clears practice progress and completion, keeping results and bookmarks.
 
 Listening practice and review default to **1.25×**. Learners can adjust the
-speed from the player’s speed menu. After an answer is revealed, Play opens
-the French transcript and highlights the current sentence by default, including
-spoken choices. Select **Mot par mot** in the Reader settings to follow
+speed from the player’s speed menu. In practice and free listening,
+**Voir la transcription** expands **Transcription et traduction** without
+revealing or submitting an answer. Play opens the transcript automatically
+only after correction. By default, playback highlights the current French
+sentence, including spoken choices. Select **Mot par mot** in the Reader settings to follow
 individual words instead. New recordings use word timestamps from the same
 ElevenLabs dialogue request. Older recordings without timestamps use estimated
 timing; they are not regenerated. Device voices without word boundaries
@@ -684,7 +686,7 @@ progress on those three listening tests alone. The subsequent import adds Tests 
 Each attempt stores its questions in exam order once, so the correction uses
 the same material even if a notebook has since changed.
 In scored practice, choosing an option or using **Voir la réponse** locks
-the correction. Viewing without choosing earns no point and includes the
+the correction. Revealing the answer without choosing earns no point and includes the
 question in targeted review. Écoute libre does not start a scored attempt.
 
 ## French narration across the app

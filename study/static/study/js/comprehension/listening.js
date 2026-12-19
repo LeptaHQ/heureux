@@ -76,6 +76,23 @@
   }
 
   showCurrentQuestion();
+  const panel = document.getElementById("co-transcript");
+  if (panel) {
+    const transcript = panel.querySelector("[data-co-transcript]");
+    const show = form.querySelector('[aria-controls="co-transcript"]');
+    const sync = () => {
+      panel.classList.toggle("hidden", !transcript.open);
+      show.classList.toggle("hidden", transcript.open);
+    };
+    sync();
+    show.addEventListener("click", () => { transcript.open = true; });
+    transcript.addEventListener("toggle", () => {
+      sync();
+      (transcript.open ? transcript.querySelector("summary") : show).focus();
+      if (transcript.open) transcript.scrollIntoView({block: "nearest"});
+    });
+  }
+
   if (!form || !window.fetch) return;
 
   form.addEventListener("submit", async event => {

@@ -5,6 +5,7 @@
   overflow-wrap: anywhere;
 }
 .co:not(.sim-page) { max-width: 64rem; }
+.co:has(> .co-session) { max-width: 48rem; }
 .co .ce-breadcrumb { margin-bottom: .65rem; }
 .co .eyebrow, .co-verdict > strong, .co-why > strong, .co-track a, .co-actions, .co-reveal, .co-step {
   display: flex;
@@ -32,7 +33,7 @@
   border-bottom: 1px solid var(--co-line);
 }
 .co-cover h1 { font-size: 1.65rem; }
-.co-cover p, .co-practice label {
+.co-cover p {
   margin: .25rem 0 0;
   color: var(--text-soft);
   font-size: .85rem;
@@ -40,26 +41,9 @@
 }
 .co-cover section:last-of-type { text-align: right; }
 .co-actions { flex-wrap: wrap; }
-.co-practice label { display: flex; align-items: center; gap: .5rem; }
-.co-practice progress { max-width: 6rem; }
-.co-cover__status { position: relative; place-self: start end; flex-wrap: nowrap; }
-.co-cover summary { list-style: none; }
-.co-cover summary::-webkit-details-marker { display: none; }
-.co-cover .ce-restart form {
-  position: absolute;
-  z-index: 3;
-  top: calc(100% + .35rem);
-  right: 0;
-  width: min(15rem, 80vw);
-  padding: .75rem;
-  border: 1px solid var(--border);
-  border-radius: var(--card-radius);
-  background: var(--surface);
-}
-.co-cover .ce-restart p { margin: 0 0 .5rem; }
+.co-cover__status { place-self: start end; flex-wrap: nowrap; }
 @media (min-width: 851px) {
   .co-practice { text-align: center; }
-  .co-practice .co-actions, .co-practice label { justify-content: center; }
 }
 .co .sim-head .muted { margin: .45rem 0 0; font-size: .92rem; }
 .co .oral-sujet-filters__field { flex: 1 1 11rem; grid-column: auto; }
@@ -80,7 +64,7 @@
   color: var(--text-soft);
   font-size: .9rem;
 }
-:is(.co-practice, .co-position) progress {
+.co-position progress {
   display: block;
   flex: 1;
   min-width: 0;
@@ -225,7 +209,6 @@
 .co .lv-saved form { margin: 0; }
 .co .lv-saved .icon-button { width: 1.75rem; height: 1.75rem; min-width: 0; min-height: 0; }
 
-.co-session { max-width: 48rem; margin-inline: auto; }
 .co-sheet .co-heading { flex-wrap: nowrap; margin-top: 0; }
 .co-sheet h1 { font-size: clamp(1.55rem, 4vw, 2.15rem); line-height: 1.16; }
 .co-picture {
@@ -418,7 +401,7 @@ html:not([data-theme|="reader"]) .co-map {
 @media (max-width: 620px) {
   .co-cover { grid-template-columns: minmax(0, 1fr) auto; }
   .co-cover section { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: .25rem .75rem; }
-  .co-cover section > p, .co-practice label { flex: 1 1 9rem; margin: 0; }
+  .co-cover section > p { flex: 1 1 9rem; margin: 0; }
   .co-cover section:last-of-type { text-align: left; }
   .co-track a { padding-inline: .45rem; gap: .35rem; font-size: .9rem; }
   .co-index td { padding-inline: .2rem; }

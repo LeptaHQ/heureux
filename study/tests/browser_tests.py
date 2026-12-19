@@ -16546,7 +16546,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         test_width = self.page.locator(".co-cover").bounding_box()["width"]
         self.assertNotIn("Le français, une langue vivante", self.page.content())
         self.assert_no_horizontal_overflow()
-        self.page.get_by_role("button", name="Pratiquer ce test").click()
+        self.page.get_by_role("button", name="Nouvelle pratique").click()
         expect(self.page.locator("h1")).to_have_text("Question 1")
         # Older attempts saved the questions in notebook order, Q39 to Q1.
         attempt = self.user.comprehension_attempts.get()
@@ -16564,6 +16564,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(links).to_have_text([str(number) for number in range(1, 40)])
         question_width = navigator.bounding_box()["width"]
         self.assertLess(question_width, test_width)
+        breadcrumb = self.page.get_by_role("navigation", name="Fil d’Ariane")
         heading = self.page.locator(".co-sheet .co-heading")
         player = self.page.locator("[data-eo3-player]")
         choice_list = self.page.locator(".co-choices")
@@ -16574,7 +16575,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             if width >= 1024:
                 self.assertEqual(sum(top == positions[0][0] for top, _ in positions), 20)
             layout = navigator.bounding_box()
-            for section in (heading, player, choice_list):
+            for section in (breadcrumb, heading, player, choice_list):
                 box = section.bounding_box()
                 self.assertAlmostEqual(box["x"], layout["x"], delta=1)
                 self.assertAlmostEqual(box["width"], layout["width"], delta=1)
@@ -16730,48 +16731,40 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(self.page.locator(".ce-results-hero")).to_contain_text("39 sans réponse")
 
     @override_settings(FRENCH_AUDIO_ENABLED=True)
-    def test_listening_test_header_keeps_resume_and_simulation_beside_progress(self):
+    def test_listening_test_header_starts_a_new_practice_beside_simulation(self):
         test = factories.make_comprehension_test(mode=ComprehensionMode.ORALE, question_count=39)
         factories.make_comprehension_attempt(user=self.user, test=test, answered_questions=2)
         self.page.set_viewport_size({"width": 1280, "height": 844})
         self.page.goto(self.live_server_url + reverse("study:comprehension_oral_test", args=[test.slug]))
         cover = self.page.locator(".co-cover")
-        resume = cover.get_by_role("button", name="Continuer · 03")
+        practice = cover.get_by_role("button", name="Nouvelle pratique")
         simulation = cover.get_by_role("link", name="Simulation")
         expect(simulation).to_have_attribute("href", reverse("study:listening_simulation", query={"test": test.slug}))
-        expect(cover.get_by_role("progressbar")).to_have_attribute("value", "2")
+        expect(cover.get_by_label("Recommencer l’entraînement")).to_have_count(0)
+        expect(self.page.locator(".co-history-row")).to_contain_text("En cours · 2/39")
         self.assertLessEqual(cover.bounding_box()["height"], 110)
-        self.assertAlmostEqual(resume.bounding_box()["y"], simulation.bounding_box()["y"], delta=2)
+        self.assertAlmostEqual(practice.bounding_box()["y"], simulation.bounding_box()["y"], delta=2)
 
-        restart = cover.get_by_label("Recommencer l’entraînement")
         for width in (1280, 930, 768, 390, 320):
             self.page.set_viewport_size({"width": width, "height": 844})
             header = cover.bounding_box()
             audio = cover.locator("[data-co-series]").bounding_box()
-            reset = restart.bounding_box()
             bookmark = cover.get_by_role("button", name="À refaire").bounding_box()
             status = cover.get_by_role("checkbox").bounding_box()
-            self.assertLessEqual(audio["x"] + audio["width"], reset["x"])
-            self.assertLess(reset["x"] + reset["width"], bookmark["x"])
+            self.assertLessEqual(audio["x"] + audio["width"], bookmark["x"])
             self.assertLess(bookmark["x"] + bookmark["width"], status["x"])
-            for control in (reset, bookmark):
-                self.assertAlmostEqual(control["y"], status["y"], delta=1)
-                self.assertAlmostEqual(control["width"], status["width"], delta=1)
+            self.assertAlmostEqual(bookmark["y"], status["y"], delta=1)
+            self.assertAlmostEqual(bookmark["width"], status["width"], delta=1)
             self.assertAlmostEqual(status["x"] + status["width"], header["x"] + header["width"], delta=1)
             self.assert_no_horizontal_overflow()
-        restart.click()
-        expect(cover.get_by_role("button", name="Nouvelle séance")).to_be_visible()
-        self.assert_no_horizontal_overflow()
-        restart.click()
-        resume.click()
-        expect(self.page.locator("h1")).to_have_text("Question 3")
+        practice.click()
+        expect(self.page.locator("h1")).to_have_text("Question 1")
 
     def test_listening_history_resumes_and_confirms_deletion_of_one_practice(self):
         test = factories.make_comprehension_test(mode=ComprehensionMode.ORALE, question_count=39)
         first = factories.make_comprehension_attempt(user=self.user, test=test, answered_questions=2)
         self.page.goto(self.live_server_url + reverse("study:comprehension_oral_test", args=[test.slug]))
-        self.page.get_by_label("Recommencer l’entraînement").click()
-        self.page.get_by_role("button", name="Nouvelle séance").click()
+        self.page.get_by_role("button", name="Nouvelle pratique").click()
         expect(self.page.locator("h1")).to_have_text("Question 1")
         self.page.get_by_role("link", name="Retour au test").click()
         sessions = self.page.locator(".lv-saved li")
@@ -16835,7 +16828,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             localStorage.setItem("layout", "tablet");
         }""")
         self.page.goto(self.live_server_url + reverse("study:comprehension_oral_test", args=[test.slug]))
-        self.page.get_by_role("button", name="Pratiquer ce test").tap()
+        self.page.get_by_role("button", name="Nouvelle pratique").tap()
         numbers = self.page.locator(".co-map")
         expect(numbers.get_by_role("link", name="Question 39", exact=True)).to_be_in_viewport()
         if self.browser.browser_type.name == "chromium":
@@ -18222,7 +18215,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             self.live_server_url
             + reverse("study:comprehension_oral_test", args=[test.slug])
         )
-        self.page.get_by_role("button", name="Pratiquer ce test").click()
+        self.page.get_by_role("button", name="Nouvelle pratique").click()
         self.page.get_by_role("heading", name="Question 1").wait_for()
         marker = self.page.locator(
             ".co-sheet [data-question-study-button]"

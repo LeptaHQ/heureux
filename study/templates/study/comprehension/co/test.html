@@ -37,22 +37,14 @@
         {% if test.active_simulation %}
           <p>Terminez la simulation pour retrouver votre entraînement.</p>
         {% else %}
-          <div class="co-actions">
-            <form method="post" action="{% url test.start_route test.slug %}">
-              {% csrf_token %}
-              <button class="btn btn--sm co-practice-button" type="submit">
-                {% include "study/shared/partials/ui_icon.html" with name="headphones" only %}
-                {% if test.active_attempt %}Continuer · {{ test.active_attempt.current_question|stringformat:"02d" }}{% elif test.latest_attempt %}Refaire le test{% else %}Pratiquer ce test{% endif %}
-              </button>
-            </form>
-          </div>
-          {% if test.active_attempt %}
-            <label>{{ test.active_answered_count }} sur {{ test.attempt_question_count }} terminées
-              <progress value="{{ test.active_answered_count }}" max="{{ test.attempt_question_count }}"></progress>
-            </label>
-          {% else %}
-            <p>Réécoute, vitesse réglable et correction immédiate.</p>
-          {% endif %}
+          <form method="post" action="{% url test.start_route test.slug %}">
+            {% csrf_token %}
+            <button class="btn btn--sm co-practice-button" type="submit" name="action" value="restart">
+              {% include "study/shared/partials/ui_icon.html" with name="headphones" only %}
+              Nouvelle pratique
+            </button>
+          </form>
+          <p>Réécoute, vitesse réglable et correction immédiate.</p>
         {% endif %}
       </section>
       <section aria-label="Simulation">
@@ -63,18 +55,6 @@
         <p>35 min · Une écoute par question. Correction à la fin.</p>
       </section>
       <div class="co-actions co-cover__status">
-        {% if test.active_attempt and not test.active_simulation %}
-          <details class="ce-restart">
-            <summary class="icon-button" aria-label="Recommencer l’entraînement" title="Recommencer l’entraînement">
-              {% include "study/shared/partials/ui_icon.html" with name="reset" only %}
-            </summary>
-            <form method="post" action="{% url test.start_route test.slug %}">
-              {% csrf_token %}
-              <p>La séance en cours restera dans l’historique.</p>
-              <button class="btn btn--sm" name="action" value="restart">Nouvelle séance</button>
-            </form>
-          </details>
-        {% endif %}
         {% listening_retry test %}
         {% include "study/comprehension/partials/comprehension_completion_form.html" %}
       </div>

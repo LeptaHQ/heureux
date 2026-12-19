@@ -8,7 +8,7 @@
       {% include "study/shared/partials/ui_icon.html" with name="headphones" only %} {{ test.title }}
     </a>
   </header>
-  {% include "study/comprehension/co/partials/quick_review_navigation.html" %}
+  {% include "study/comprehension/partials/test_navigation.html" %}
   <div class="co-review-layout">
     <table class="co-review" lang="en" aria-label="Quick review">
       <thead><tr><th scope="col">Question</th><th scope="col">Listen for</th><th scope="col">What to do with it</th></tr></thead>
@@ -30,5 +30,5 @@
       </tbody>
     </table>
   </div>
-  {% include "study/comprehension/co/partials/quick_review_navigation.html" with bottom=True %}
+  {% include "study/comprehension/partials/test_navigation.html" with bottom=True %}
 {% endblock %}

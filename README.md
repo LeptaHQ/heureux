@@ -731,6 +731,8 @@ Press it to start playback in question order at 1.25× by default. With
 generation disabled, only saved questions play. The control is unavailable
 during a simulation of that test.
 
+The arrows and picker at the top and bottom of each test page switch between
+published tests in the same comprehension mode without starting an attempt.
 The listening library uses the shared five-test batches. **Quick review** shows
 the notebook’s English topics, French cues and listening tips. Each row opens
 the question without scoring or changing the current practice attempt.

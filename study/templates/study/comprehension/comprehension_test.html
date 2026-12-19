@@ -17,6 +17,7 @@
     <span>{{ test.title }}</span>
   </nav>
 
+  {% include "study/comprehension/partials/test_navigation.html" %}
   <header class="ce-study-index__hero">
     <div class="ce-study-index__copy">
       <p class="eyebrow">Test {{ test.order|stringformat:"02d" }}</p>
@@ -123,6 +124,7 @@
       </div>
     </section>
   {% endif %}
+  {% include "study/comprehension/partials/test_navigation.html" with bottom=True %}
 </div>
 {% endblock %}
 

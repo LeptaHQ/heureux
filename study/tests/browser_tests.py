@@ -16613,6 +16613,28 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(opened.get_by_text("C. Happy birthday, Mum.", exact=True)).to_be_visible()
         self.assert_no_horizontal_overflow()
 
+    def test_comprehension_test_arrows_cross_batches_without_switching_modes(self):
+        navigation = self.page.get_by_role("navigation", name="Navigation entre les tests")
+        for mode, route in (
+            (ComprehensionMode.ECRITE, "study:comprehension_test"),
+            (ComprehensionMode.ORALE, "study:comprehension_oral_test"),
+        ):
+            with self.subTest(mode=mode):
+                tests = [factories.make_comprehension_test(mode=mode, number=n) for n in (35, 36)]
+                first, last = [reverse(route, args=[test.slug]) for test in tests]
+                self.page.set_viewport_size({"width": 1280, "height": 844})
+                self.page.goto(self.live_server_url + first)
+                expect(navigation).to_have_count(2)
+                expect(navigation.locator('[rel="prev"]')).to_have_count(0)
+                forward = navigation.first.get_by_role("link", name="Test suivant")
+                self.assert_opens_in_current_tab(forward.click, last)
+                expect(navigation.locator(".custom-select__value")).to_have_text(["Test 36"] * 2)
+                expect(navigation.locator('[rel="next"]')).to_have_count(0)
+                self.page.set_viewport_size({"width": 320, "height": 568})
+                self.assert_no_horizontal_overflow()
+                back = navigation.last.get_by_role("link", name="Test précédent")
+                self.assert_opens_in_current_tab(back.tap, first)
+
     def test_listening_quick_review_switches_tests_from_both_navigation_rows(self):
         Command()._import_comprehension_tests([t for t in content.load_comprehension_tests() if t.mode == "orale"][:3])
         first, second, third = [reverse("study:listening_quick_review", args=[f"co-test-{n}"]) for n in (1, 2, 3)]

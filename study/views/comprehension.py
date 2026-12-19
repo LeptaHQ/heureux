@@ -731,11 +731,30 @@ def listening_session_delete(request, test_slug):
     ))
 
 
+def _published_tests(mode):
+    return ComprehensionTest.objects.filter(
+        mode=mode, is_active=True, is_published=True,
+    ).order_by("order", "number")
+
+
+def _test_navigation(test, tests, route):
+    choices = [
+        {"label": item.title, "url": reverse(route, args=[item.slug]), "selected": item == test}
+        for item in tests
+    ]
+    index = next((i for i, choice in enumerate(choices) if choice["selected"]), None)
+    if index is None:
+        return {}
+    return {
+        "choices": choices,
+        "previous": choices[index - 1] if index else None,
+        "next": choices[index + 1] if index + 1 < len(choices) else None,
+    }
+
+
 @require_GET
 def listening_quick_review(request, test_slug):
-    tests = ComprehensionTest.objects.filter(
-        mode=ComprehensionMode.ORALE, is_active=True, is_published=True,
-    ).order_by("order", "number")
+    tests = _published_tests(ComprehensionMode.ORALE)
     test = next((item for item in tests if item.slug == test_slug), None)
     if test is None:
         raise Http404
@@ -746,21 +765,11 @@ def listening_quick_review(request, test_slug):
     exam = exams.get(test.pk)
     if exam:
         return redirect(_comprehension_question_url(exam, exam.current_question))
-    choices = [
-        {
-            "label": item.title,
-            "url": reverse("study:listening_quick_review", args=[item.slug]),
-            "selected": item == test,
-        }
-        for item in tests if item.pk not in exams
-    ]
-    index = next(i for i, choice in enumerate(choices) if choice["selected"])
+    available = (item for item in tests if item.pk not in exams)
     return render(request, "study/comprehension/co/quick_review.html", {
         "test": _prepare_comprehension_test(test),
         "questions": test.questions.filter(is_active=True).only("number", "listening").order_by("number"),
-        "choices": choices,
-        "previous": choices[index - 1] if index else None,
-        "next": choices[index + 1] if index + 1 < len(choices) else None,
+        **_test_navigation(test, available, "study:listening_quick_review"),
     })
 
 
@@ -889,6 +898,7 @@ def comprehension_test_detail(
             "test": test,
             "questions": questions,
             "question_columns": (questions[:midpoint], questions[midpoint:]),
+            **_test_navigation(test, _published_tests(mode).only("slug", "title"), test.detail_route),
             "listening_needs_preparation": (
                 mode == ComprehensionMode.ORALE
                 and bool(questions)

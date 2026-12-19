@@ -2,6 +2,7 @@
 {% load study_markdown study_retries %}
 {% block title %}{{ test.title }} · Compréhension orale · Heureux{% endblock %}
 {% block listening %}
+  {% include "study/comprehension/partials/test_navigation.html" %}
   <header class="co-cover">
     <div>
       <div class="co-actions">
@@ -111,4 +112,5 @@
       </div>
     </section>
   {% endif %}
+  {% include "study/comprehension/partials/test_navigation.html" with bottom=True %}
 {% endblock %}

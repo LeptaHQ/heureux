@@ -2581,7 +2581,7 @@ class OralComprehensionFlowTests(TestCase):
         self.client.force_login(other)
         self.assertTrue(self.client.get(detail).context["questions"][-2]["is_to_study"])
 
-    def test_quick_review_navigation_uses_available_oral_tests_in_catalogue_order(self):
+    def test_oral_test_and_quick_review_navigation_use_available_tests_in_catalogue_order(self):
         previous = factories.make_comprehension_test(mode=ComprehensionMode.ORALE, number=7)
         previous.order = 0
         previous.save(update_fields=["order"])
@@ -2593,17 +2593,19 @@ class OralComprehensionFlowTests(TestCase):
         archived.save(update_fields=["is_active"])
         factories.make_comprehension_test()
 
-        urls = [reverse("study:listening_quick_review", args=[item.slug]) for item in (previous, self.test, following)]
-        review = self.client.get(urls[1])
-        self.assertTemplateUsed(review, "study/expression/partials/subject_navigation.html", count=2)
-        self.assertEqual([choice["url"] for choice in review.context["choices"]], urls)
-        self.assertContains(review, f'href="{urls[0]}" rel="prev"', count=2)
-        self.assertContains(review, f'href="{urls[2]}" rel="next"', count=2)
-        self.assertContains(review, f'href="{reverse("study:comprehension_oral_test", args=[self.test.slug])}"')
+        for route in ("study:comprehension_oral_test", "study:listening_quick_review"):
+            with self.subTest(route=route):
+                urls = [reverse(route, args=[item.slug]) for item in (previous, self.test, following)]
+                page = self.client.get(urls[1])
+                self.assertTemplateUsed(page, "study/expression/partials/subject_navigation.html", count=2)
+                self.assertEqual([choice["url"] for choice in page.context["choices"]], urls)
+                self.assertContains(page, f'href="{urls[0]}" rel="prev"', count=2)
+                self.assertContains(page, f'href="{urls[2]}" rel="next"', count=2)
         self.assertFalse(ComprehensionAttempt.objects.filter(user=self.user).exists())
 
     def test_quick_review_preserves_notebook_topics_and_uses_unscored_question_links(self):
         review = self.client.get(reverse("study:listening_quick_review", args=[self.test.slug]))
+        self.assertContains(review, f'href="{reverse("study:comprehension_oral_test", args=[self.test.slug])}"')
         self.assertEqual([q.number for q in review.context["questions"]], list(range(1, 40)))
         self.assertContains(review, "26 · French as a living language")
         self.assertContains(review, "<em>il évolue vite</em>")

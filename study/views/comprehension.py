@@ -282,6 +282,9 @@ def _comprehension_test_cards(
             ),
             has_activity=bool(current_attempts),
         )
+        test.resume_attempt = test.active_simulation
+        if not test.resume_attempt and (test.active_answered_count or not test.explicitly_completed):
+            test.resume_attempt = test.active_attempt
     return tests
 
 

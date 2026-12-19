@@ -1673,6 +1673,10 @@ class OralComprehensionFlowTests(TestCase):
         second = self.question_url(exam, 2)
         results = reverse("study:comprehension_oral_results", args=[self.test.slug, exam.pk])
         self.assertTrue(exam.is_simulation)
+        batch = self.client.get(reverse("study:comprehension_oral_group", args=[1]))
+        self.assertContains(batch, f'href="{first}"')
+        self.assertNotContains(batch, self.question_url(practice, 3))
+        self.assertNotContains(batch, reverse("study:listening_quick_review", args=[self.test.slug]))
         self.assertNotContains(response, "anniversaire")
         self.assertNotContains(response, "Voir la réponse")
         self.assertNotContains(response, "co-map")
@@ -1844,7 +1848,11 @@ class OralComprehensionFlowTests(TestCase):
         )
         self.assertContains(overview, "data-comprehension-batch-group=", count=1)
         self.assertContains(overview, "À venir", count=4)
-        self.assertContains(group, "39 questions")
+        for listing in (overview, group):
+            self.assertContains(listing, "Test 01")
+            self.assertContains(listing, "Test 05")
+            self.assertNotContains(listing, "39 questions")
+            self.assertContains(listing, reverse("study:listening_quick_review", args=[self.test.slug]))
         self.assertContains(
             group,
             reverse(

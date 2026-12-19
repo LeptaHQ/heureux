@@ -12368,8 +12368,22 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
 
         self.assertEqual(
             header.locator("span").all_text_contents(),
-            ["Test", "Questions", "Progression", "État"],
+            ["Test", "Progression", "Actions", "État"],
         )
+        expect(table.locator(".ce-group-test-row__number")).to_have_text(
+            ["Test 01", "Test 02", "Test 03", "Test 04", "Test 05"]
+        )
+        progress = first_row.locator(".ce-group-test-row__progress-cell")
+        actions = first_row.locator(".ce-group-test-row__actions")
+        expect(progress.get_by_role("link", name="Quick review")).to_be_visible()
+        expect(actions.get_by_role("link", name="Continuer")).to_be_visible()
+        expect(actions.get_by_role("checkbox")).to_be_visible()
+        expect(first_row.locator(".ce-group-test-row__status-cell")).to_have_text("En cours")
+        self.assertNotIn("31 questions", first_row.inner_text())
+        self.assertTrue(actions.evaluate("""cell => {
+            const sizes = [...cell.querySelectorAll('button, a')].map(control => control.getBoundingClientRect());
+            return sizes.every(rect => rect.width === sizes[0].width && rect.height === sizes[0].height);
+        }"""))
         self.assertEqual(
             header.evaluate(
                 "element => getComputedStyle(element).gridTemplateColumns"
@@ -12399,7 +12413,6 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             1,
         )
         self.assertNotIn("répondues", first_row.inner_text())
-        expect(first_row.locator(".ce-group-test-row__action")).to_have_count(0)
         aligned_edges = self.page.evaluate(
             """
             () => {
@@ -16809,7 +16822,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(rows.first).to_be_visible()
         self.assertEqual(rows.count(), 2)
 
-        for width, single_line in ((390, True), (360, False), (320, False)):
+        for width in (390, 360, 320):
             with self.subTest(width=width):
                 self.page.set_viewport_size({"width": width, "height": 844})
                 layout = rows.evaluate_all(
@@ -16821,38 +16834,28 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                       const right = box.right - parseFloat(style.paddingRight);
                       const rect = selector =>
                         row.querySelector(selector).getBoundingClientRect();
-                      const facts = row.querySelector(
-                        '.ce-group-test-row__facts'
-                      );
+                      const label = row.querySelector('.ce-group-test-row__number');
                       const parts = [
-                        '.qrow__num',
-                        '.ce-group-test-row__facts',
+                        '.ce-group-test-row__number',
                         '.progress-status',
                         '[data-comprehension-completion-form] button',
                         '.ce-group-test-row__arrow',
                       ].map(rect);
                       return {
-                        factsClipped: facts.scrollWidth > facts.clientWidth,
+                        labelClipped: label.scrollWidth > label.clientWidth,
                         inside: parts.every(
                           part => part.left >= left - 1 && part.right <= right + 1
                         ),
-                        factsTop: rect('.ce-group-test-row__facts').top,
-                        statusTop: rect('.progress-status').top,
+                        labelTop: label.getBoundingClientRect().top,
                         statusBottom: rect('.progress-status').bottom,
                       };
                     })
                     """
                 )
                 for row in layout:
-                    self.assertFalse(row["factsClipped"])
+                    self.assertFalse(row["labelClipped"])
                     self.assertTrue(row["inside"])
-                    if single_line:
-                        self.assertLess(row["factsTop"], row["statusBottom"])
-                    else:
-                        self.assertGreaterEqual(
-                            row["factsTop"],
-                            row["statusBottom"],
-                        )
+                    self.assertLess(row["labelTop"], row["statusBottom"])
                 self.assert_no_horizontal_overflow()
 
     def test_mobile_oral_completion_control_uses_the_shared_flow(self):

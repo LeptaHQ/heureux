@@ -5,44 +5,52 @@ by the written and oral comprehension pages.
 {% load study_retries %}
 {% with test=slot.test %}
   <article
-    class="qrow ce-group-test-row{% if test and test.is_accessible %} comprehension-progress-row{% else %} ce-group-test-row--pending{% endif %}"
+    class="ce-group-test-row{% if test and test.is_accessible %} comprehension-progress-row{% else %} ce-group-test-row--pending{% endif %}"
     data-collection-item
     {% if not test or not test.is_accessible %}aria-disabled="true"{% endif %}>
-    <span class="qrow__num">{{ slot.number|stringformat:"02d" }}</span>
-    <span class="ce-group-test-row__facts">
-      {% if test.is_active and test.is_published %}
-        <strong>{{ test.active_question_count }} questions</strong>
-      {% elif test.user_attempts %}
-        <strong>{{ test.completed_attempts|length }}</strong>
-        <span>tentative{{ test.completed_attempts|length|pluralize }}</span>
-      {% else %}
-        <span class="table-cell-empty" aria-label="Aucune donnée">—</span>
+    <span class="ce-group-test-row__number">
+      Test {{ slot.number|stringformat:"02d" }}
+      {% if test.is_accessible %}
+        <span class="subject-collection__arrow ce-group-test-row__arrow" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</span>
       {% endif %}
     </span>
     <div class="ce-group-test-row__progress-cell">
-      {% if test and not test.is_active %}
-        <span class="ce-group-test-row__progress-copy">Archivé</span>
-      {% elif test and not test.is_published and test.is_accessible %}
-        <span class="ce-group-test-row__progress-copy">Indisponible</span>
-      {% elif test.active_simulation %}
-        <a class="icon-button" href="{% url test.question_route test.slug test.active_simulation.pk test.active_simulation.current_question %}"
-           aria-label="Reprendre la simulation · Q{{ test.active_simulation.current_question }}" title="Reprendre la simulation">
-          {% include "study/shared/partials/ui_icon.html" with name="play" only %}
+      {% if test.mode == "orale" and test.is_accessible and not test.active_simulation %}
+        <a class="icon-button" href="{% url 'study:listening_quick_review' test.slug %}"
+           title="Quick review" aria-label="Quick review · {{ test.title }}">
+          {% include "study/shared/partials/ui_icon.html" with name="book-open" only %}
         </a>
+      {% endif %}
+      {% if test and not test.is_active or test and not test.is_published and test.is_accessible %}
+        <span class="ce-group-test-row__progress-copy">
+          {% if not test.is_active %}Archivé{% else %}Indisponible{% endif %}
+          {% if test.user_attempts %} · {{ test.completed_attempts|length }} tentative{{ test.completed_attempts|length|pluralize }}{% endif %}
+        </span>
+      {% elif test.active_simulation %}
         <span class="ce-group-test-row__progress-copy">Simulation · Q{{ test.active_simulation.current_question }}</span>
-      {% elif test.active_attempt and test.active_answered_count or test.active_attempt and not test.explicitly_completed %}
-        {% if test.mode == "orale" %}
-          <a class="icon-button" href="{% url test.question_route test.slug test.active_attempt.pk test.active_attempt.current_question %}"
-             aria-label="Continuer {{ test.title }} · Q{{ test.active_attempt.current_question }}" title="Continuer">
-            {% include "study/shared/partials/ui_icon.html" with name="play" only %}
-          </a>
-        {% endif %}
+      {% elif test.resume_attempt %}
         <span class="ce-group-test-row__progress-copy">{{ test.active_answered_count }}/{{ test.attempt_question_count }}</span>
         <progress class="ce-group-test-row__progress" value="{{ test.active_answered_count }}" max="{{ test.attempt_question_count }}" aria-label="Progression : {{ test.active_answered_count }} sur {{ test.attempt_question_count }} questions"></progress>
       {% elif test.best_attempt %}
         <span class="ce-group-test-row__progress-copy">Meilleur score · <strong>{{ test.best_attempt.percentage }} %</strong></span>
-      {% else %}
+      {% elif not test.is_accessible or test.mode != "orale" %}
         <span class="table-cell-empty" aria-label="Aucune donnée">—</span>
+      {% endif %}
+    </div>
+    <div class="ce-group-test-row__actions">
+      {% if test.is_accessible %}
+        {% if test.mode == "orale" %}
+          {% if test.resume_attempt %}
+            <a class="icon-button" href="{% url test.question_route test.slug test.resume_attempt.pk test.resume_attempt.current_question %}"
+               aria-label="{% if test.active_simulation %}Reprendre la simulation{% else %}Continuer {{ test.title }}{% endif %} · Q{{ test.resume_attempt.current_question }}"
+               title="{% if test.active_simulation %}Reprendre la simulation{% else %}Continuer{% endif %}">
+              {% include "study/shared/partials/ui_icon.html" with name="play" only %}
+            </a>
+          {% endif %}
+          {% include "study/expression/partials/subject_status_reset_form.html" with reset_test=test subject_label=test.title return_to=request.get_full_path %}
+          {% listening_retry test %}
+        {% endif %}
+        {% include "study/comprehension/partials/comprehension_completion_form.html" with test=test refresh=True %}
       {% endif %}
     </div>
     <div class="ce-group-test-row__status-cell">
@@ -51,23 +59,9 @@ by the written and oral comprehension pages.
       {% elif not test.is_accessible %}
         <span class="progress-status progress-status--soon">Bientôt</span>
       {% else %}
-        <div class="ce-group-test-row__status-line">
-          <span
-            class="progress-status progress-status--{{ test.progress.status }}"
-            data-comprehension-progress-status="{{ test.pk }}">{{ test.progress.label }}</span>
-          {% if test.mode == "orale" %}
-            {% if not test.active_simulation %}
-              <a class="icon-button" href="{% url 'study:listening_quick_review' test.slug %}"
-                 title="Quick review" aria-label="Quick review · {{ test.title }}">
-                {% include "study/shared/partials/ui_icon.html" with name="book-open" only %}
-              </a>
-            {% endif %}
-            {% include "study/expression/partials/subject_status_reset_form.html" with reset_test=test subject_label=test.title return_to=request.get_full_path %}
-            {% listening_retry test %}
-          {% endif %}
-          {% include "study/comprehension/partials/comprehension_completion_form.html" with test=test refresh=True %}
-          <span class="subject-collection__arrow ce-group-test-row__arrow" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</span>
-        </div>
+        <span
+          class="progress-status progress-status--{{ test.progress.status }}"
+          data-comprehension-progress-status="{{ test.pk }}">{{ test.progress.label }}</span>
       {% endif %}
     </div>
     {% if test and test.is_accessible %}

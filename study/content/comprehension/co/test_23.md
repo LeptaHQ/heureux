@@ -35,7 +35,7 @@ The Série 18 screen recording has no audio track. The practice readings follow 
 
 **Q11–Q19.** Q11 reads *porte C* for “porte de C”. Q13 follows Test 19 Q12 for the likely *somme à régler*. Q15 keeps *Pascale* throughout, as in the introduction and Tests 19 and 21. In Q17, *lecture*, *desseins* and the names of the monuments follow the clearer parallel in Test 18 Q17. The last phrase is approximate. In Q19 the last remark about the music could belong to either speaker.
 
-**Q22–Q27.** Much of Q22 is garbled. The question about combining sport and schoolwork, the lines about healthy habits, training, picking up food and fitting everything into the schedule are reconstructed. Eating in the car and running out of time are clear. In Q23 the greeting says “Nouguay” but both the question and the explanation say *Duguay*. We use *Duguay* throughout and leave out the stray *merci* after the question. Tests 3 and 18 have *Nouguet*. In Q25, *tourne-toi* follows Test 13 Q25. This version has no mountain reference and ends with *je les prends*. Q26 reads *tous* for “douze” before *des spécialistes*. In Q27, the owner’s tax and the absence of rent point to *propriétaire* rather than “procurateur”. The tax rules are those described in the dialogue.
+**Q22–Q27.** Q22 uses Test 28 Q22 to recover the examples in the mother’s reply: the children eat on the way to the rink and do extra homework in advance. The lines about healthy habits and keeping to the schedule are reconstructed. In Q23 the greeting says “Nouguay” but both the question and the explanation say *Duguay*. We use *Duguay* throughout and leave out the stray *merci* after the question. Tests 3 and 18 have *Nouguet*. In Q25, *tourne-toi* follows Test 13 Q25. This version has no mountain reference and ends with *je les prends*. Q26 reads *tous* for “douze” before *des spécialistes*. In Q27, the owner’s tax and the absence of rent point to *propriétaire* rather than “procurateur”. The tax rules are those described in the dialogue.
 
 **Q28–Q33.** Q28 follows Test 18 Q27 for *au gré de la Seine*, the comparison with walking or taking a coach, and *sous* rather than *sur* the bridges. The company name *Sarine* is uncertain. The words after *clientèle* and before *nous allons longer* are too garbled to recover. Q29 uses *assurez-vous* as in Test 11 Q28 but keeps *cet imprévu*. In Q31, *au coin du feu* replaces “au point du feu”. The card asks about “la famille de réfugiés”, but both the passage and the explanation describe families in the future. We read *la famille du futur* and supply the missing *la* in A. Q32 restores *faisait son chemin* and agreement in the question. The last lines in Q33 about workshops closing are approximate.
 
@@ -67,7 +67,7 @@ The Série 18 screen recording has no audio track. The practice readings follow 
 | 25 · Trying on a few pairs | *la forme des branches*, *tourne-toi*, *trois paires*, *la couleur de tes cheveux*, *je les prends* | All four things come in pairs. Which has a part called a *branche* that a friend could see better if you turned sideways? |
 | 24 · What’s changing at campsites? | *de plus en plus nombreux*, *plus seulement*, *cinq étoiles*, *restaurants gastronomiques*, *salles de bain privées*, *hôtellerie de plein air* | Which two facilities might you expect in a smart hotel? Why would the speaker bring them up while talking about camping? |
 | 23 · A message from human resources | *votre candidature*, *présélectionné*, *si ce poste vous intéresse toujours*, *nous aimerions vous rencontrer*, *me rappeler* | How far has the application got? If you returned this call, what would you still need to arrange? |
-| 22 · Fitting sport around family life | *beaucoup d’heures de sport*, *les études*, *un grand paradoxe*, *dans la voiture*, *pas le temps*, *les horaires* | What does the mother want sport to teach the children? What does the family have to do at mealtimes to make it all fit? |
+| 22 · Fitting sport around family life | *beaucoup d’heures de sport*, *les études*, *un grand paradoxe*, *dans la voiture*, *plus de devoirs*, *les horaires* | What does the mother want sport to teach the children? What happens to meals and homework on training days? |
 | 21 · Mathieu gets his mark | *c’est vrai*, *je ne pensais pas*, *la meilleure note*, *ça alors*, *je ne peux pas le croire* | What result was Mathieu expecting? Which three little reactions tell you how far out his prediction was? |
 | 20 · Scientists meet the public | *les citoyens*, *à la rencontre du public*, *l’ambition*, *à chacun*, *acquérir des connaissances*, *une opinion éclairée* | Imagine leaving one of these talks. What should you now understand or be able to decide for yourself? |
 | 19 · Two friends discuss what they’ve seen | *le scénario*, *la fin*, *l’acteur principal*, *ce rôle*, *la musique* | What kind of experience would let you comment on the ending, the casting and the music all at once? |
@@ -1245,9 +1245,9 @@ The Série 18 screen recording has no audio track. The practice readings follow 
 
 **Journaliste :** Est-ce que c’est toujours compatible, ça, d’avoir beaucoup d’heures de sport comme ça et de pouvoir concilier les études aussi ?
 
-**Mère :** Non, spontanément, ce n’est pas toujours compatible. Et puis c’est un grand paradoxe qui entre en jeu, parce qu’on fait faire du sport à nos enfants pour développer des valeurs de rigueur, de saines habitudes de vie, de qualité de vie, et puis on se retrouve à devoir composer avec des habitudes qui ne sont pas de très, très grande qualité.
+**Mère :** Non, spontanément, ce n’est pas toujours compatible. Et puis c’est un grand paradoxe qui s’installe d’entrée de jeu, parce qu’on fait faire du sport à nos enfants pour développer des valeurs de rigueur, de saines habitudes de vie, de qualité de vie, et puis on se retrouve à devoir composer avec des habitudes qui ne sont pas de très, très grande qualité.
 
-**Mère :** On va faire manger les enfants dans la voiture en revenant d’un entraînement. On va chercher de quoi manger deux ou trois fois plus parce qu’on sait que, tel ou tel jour, on n’aura pas le temps de préparer le repas. Donc on fait plusieurs entorses à la règle, parfois, pour réussir à respecter les horaires.
+**Mère :** On va faire manger les enfants dans la voiture en s’en allant à l’aréna. On va faire deux ou trois fois plus de devoirs parce qu’on sait que, tel ou tel jour, on n’aura pas le temps de les faire. Donc on fait plusieurs entorses à l’hygiène de vie, parfois, pour réussir à respecter les horaires.
 
 **Question 22.** Qu’est-ce qui inquiète cette mère de famille ?
 
@@ -1258,9 +1258,9 @@ The Série 18 screen recording has no audio track. The practice readings follow 
 
 **Interviewer:** Is it always possible to fit in that many hours of sport and keep up with schoolwork too?
 
-**Mother:** No, my first reaction is that they don’t always go together. And there’s a real contradiction here. We get our children involved in sport to teach them discipline, to encourage healthy habits and a good quality of life. Then we find ourselves having to make do with habits that really aren’t very good at all.
+**Mother:** No, my first reaction is that they don’t always go together. And right from the start there’s a real contradiction. We get our children involved in sport to teach them discipline, to encourage healthy habits and a good quality of life. Then we find ourselves having to make do with habits that really aren’t very good at all.
 
-**Mother:** We’ll have the children eat in the car on the way back from practice. We’ll pick up food two or three times as often because we know that on certain days we won’t have time to make a meal. So sometimes we bend our usual rules in several ways just to keep to the schedule.
+**Mother:** We’ll have the children eat in the car on the way to the ice rink. We’ll do two or three times as much homework because we know that on certain days we won’t have time to do it. So sometimes we compromise on healthy routines just to keep to the schedule.
 
 **Question 22.** What worries this mother?
 
@@ -1282,7 +1282,7 @@ The Série 18 screen recording has no audio track. The practice readings follow 
 
 **B.** She values the discipline sport can teach. She doesn’t criticize what the children do during training.
 
-**C.** Sport is supposed to encourage healthy habits, yet the children end up eating *dans la voiture* because there’s so little time. **Fitting sport into the day forces the family to compromise on everyday routines.** That’s the pressure the mother is worried about.
+**C.** Sport is supposed to encourage healthy habits, yet the children eat in the car on the way to the rink and do extra homework ahead of time. **The mother worries that fitting sport into the week disrupts meals and schoolwork.** Those are the demands she means by *les contraintes*.
 
 **D.** Her example is a meal squeezed into a car journey. She says nothing about scores, wins or how well the children play.
 
@@ -1293,11 +1293,13 @@ The Série 18 screen recording has no audio track. The practice readings follow 
 | Français | English in context |
 | --- | --- |
 | concilier deux activités | to balance two activities |
-| entrer en jeu | to come into play |
+| d’entrée de jeu | right from the start |
 | la rigueur | discipline |
 | de saines habitudes de vie | healthy habits |
 | composer avec | to make do with, work around |
-| faire une entorse à la règle | to bend the rules |
+| l’aréna | the ice rink |
+| les devoirs | homework |
+| faire une entorse à l’hygiène de vie | to compromise on healthy habits |
 | les contraintes | the demands, constraints |
 
 ### Listening strategies

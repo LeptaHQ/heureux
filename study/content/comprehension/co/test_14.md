@@ -33,7 +33,7 @@ The Série 27 screen recording has no audio track. Practice voices read the Fren
 
 **Q15–Q23.** Q15 keeps the displayed train number *8-1791*. Q18 addresses Malo but then asks what Malo proposes. The practice question asks about the first speaker, who actually makes the invitation. Q19 restores *Qu’ont fait ces personnes ?* Q20 keeps the name *Blanche Maison* as printed. Test 25 Q21 clarifies the broken ending: *la neige a interrompu le trafic*. Q22’s *Saint-Mandé*, *revenu* and *est-elle difficile* are likely readings. Test 4 Q23 confirms *le meilleur chasseur*.
 
-**Q24–Q28.** Q24 reads *secteur textile* for a garbled phrase. The key applies to the original aim of Le Relais, while the question sounds more general. In Q25 the book title is restored, but the sentences about finding a path and about power break down. The double negative about power is as printed; don’t rely on it to decide what the author believes. Pauses mark gaps rather than invented endings. In Q26 the name before *utilise désormais* and part of the smartphone instructions are unclear. The reading keeps the reference to three minutes without guessing what the user does on the phone. Test 3 Q27 clarifies the reference to men and women. Q28 retains the school name *Roosevelt* as shown, though the name is uncertain.
+**Q24–Q28.** Q24 reads *secteur textile* for a garbled phrase. The key applies to the original aim of Le Relais, while the question sounds more general. In Q25 the book title is restored, but the sentences about finding a path and about power break down. The double negative about power is as printed; don’t rely on it to decide what the author believes. Pauses mark gaps rather than invented endings. In Q26 the name before *utilise désormais* and part of the smartphone instructions are unclear. The reading keeps the reference to three minutes without guessing what the user does on the phone. Test 3 Q27 clarifies the reference to men and women. Q28 uses *De Rochebelle* for “Roosevelt” in the same Sainte-Foy report as Test 28 Q28. The pupil says *la nourriture mexicaine* on this card and *la nourriture, le choix* in the other version. It’s the study, not one pupil’s preferences, that answers the question.
 
 **Q30–Q36.** Q30 uses *on a souhaité* for an unclear change of speaker or pronoun. Q31 uses the transition to adults from Tests 3 and 8 but keeps this version’s *difficultés fonctionnelles*. Q33’s name *Céline Carat* is uncertain. The lead-in to the graduate’s account and the question about *dualité* are reconstructed; the graduate’s name is unclear. Q34’s opening, the interviewer’s question and the final condition are practice reconstructions. In Q35, Tests 3 and 6 confirm *la moitié de la population*. This version has different choices. In Q36 the description of changing cultural references is approximate.
 
@@ -816,7 +816,7 @@ The Série 27 screen recording has no audio track. Practice voices read the Fren
 <details lang="fr" markdown="1">
 <summary>Transcription française · passages reconstitués</summary>
 
-**Journaliste :** Des menus équilibrés, un bar à salades et une sandwicherie. L’école secondaire de Roosevelt à Sainte-Foy, au Québec, fait tout pour inciter les jeunes à mieux manger.
+**Journaliste :** Des menus équilibrés, un bar à salades et une sandwicherie. L’école secondaire De Rochebelle à Sainte-Foy, au Québec, fait tout pour inciter les jeunes à mieux manger.
 
 **Élève :** J’aime la nourriture mexicaine, les sandwichs et le bar à salades. Ah, je suis fatiguée de manger gras.
 
@@ -831,7 +831,7 @@ The Série 27 screen recording has no audio track. Practice voices read the Fren
 <details lang="en" markdown="1">
 <summary>English translation · includes reconstructed wording</summary>
 
-**Reporter:** Balanced menus, a salad bar and a sandwich counter. Roosevelt High School in Sainte-Foy, Québec, is doing everything it can to encourage young people to eat better.
+**Reporter:** Balanced menus, a salad bar and a sandwich counter. De Rochebelle High School in Sainte-Foy, Québec, is doing everything it can to encourage young people to eat better.
 
 **Student:** I like Mexican food, the sandwiches and the salad bar. Oh, I’m tired of eating greasy food.
 

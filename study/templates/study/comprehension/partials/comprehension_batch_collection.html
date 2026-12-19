@@ -9,7 +9,7 @@
       <details
         class="t1-theme t1-table-group comprehension-batch-group"
         id="batch-{{ group.number }}"
-        style="--accent: {{ accent }};"
+        style="--accent: var(--ce-blue);"
         data-t1-table-theme
         data-comprehension-batch-group="{{ group.number }}">
         {% include "study/shared/partials/theme_group_summary.html" with title=group.label icon=batch_icon count_text=group.summary_count_text status=group.progress.status completed=group.progress.completed total=group.progress.total progress_text=group.summary_progress_text only %}

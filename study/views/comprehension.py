@@ -757,11 +757,6 @@ def _comprehension_group_detail_response(request, *, mode, group_number):
             "overview_route": routes["overview"],
             "mode_label": f"Compréhension {mode.label.lower()}",
             "group_label": COMPREHENSION_GROUP_LABELS[mode],
-            "accent": (
-                "var(--co-teal)"
-                if mode == ComprehensionMode.ORALE
-                else "var(--ce-blue)"
-            ),
         },
     )
 

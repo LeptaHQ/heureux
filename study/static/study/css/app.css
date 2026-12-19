@@ -9801,15 +9801,13 @@ html[data-input-mode="pen"] .selection-translate__shortcut { display: none; }
   font-weight: 650;
 }
 
-/* ---------- Compréhension écrite ---------- */
+/* ---------- Compréhension écrite et orale ---------- */
 .ce-shell {
   --ce-ink: #123876;
   --ce-blue: #2358ad;
   --ce-blue-soft: #eaf1fc;
   --ce-coral: #df4d55;
   --ce-coral-soft: #fff0f1;
-  --co-teal: #287b78;
-  --co-teal-soft: #e7f4f2;
   width: 100%;
 }
 [data-theme="dark"] .ce-shell {
@@ -9818,8 +9816,6 @@ html[data-input-mode="pen"] .selection-translate__shortcut { display: none; }
   --ce-blue-soft: #172e53;
   --ce-coral: #ff7b82;
   --ce-coral-soft: #3a1c29;
-  --co-teal: #67d2ca;
-  --co-teal-soft: #123a37;
 }
 .ce-breadcrumb {
   display: flex;
@@ -11725,6 +11721,7 @@ button.ce-choice:focus-visible .ce-choice__radio {
 }
 .home-destination--comprehension,
 .home-destination--ce,
+.home-destination--co,
 .home-destination--tache-1 {
   --home-destination-accent: var(--tone-comprehension);
   --home-destination-soft: var(--tone-comprehension-soft);
@@ -11739,7 +11736,6 @@ button.ce-choice:focus-visible .ce-choice__radio {
   --home-destination-soft: var(--tone-notes-soft);
 }
 .home-destination--simulation,
-.home-destination--co,
 .home-destination--eo,
 .home-destination--tache-2 {
   --home-destination-accent: var(--tone-oral);
@@ -18031,7 +18027,6 @@ html[data-theme|="reader"] :is(a, button, input, select, textarea, summary):focu
 [data-theme|="reader"] [style*="--theme-vocabulary-accent:"] { --theme-vocabulary-accent: var(--text) !important; }
 [data-theme|="reader"] [style*="--deck-color:"] { --deck-color: var(--text) !important; }
 [data-theme|="reader"] [style*="--chip:"] { --chip: var(--text) !important; }
-[data-theme|="reader"] [style*="--ce-row-accent:"] { --ce-row-accent: var(--text) !important; }
 [data-theme|="reader"] [style*="--accent:"] { --accent: var(--text) !important; }
 [data-theme|="reader"] :is(.chip--theme, .chip--active, .panel-action, .btn--primary) {
   --icon-color: currentColor;
@@ -18044,8 +18039,6 @@ html[data-theme|="reader"] :is(a, button, input, select, textarea, summary):focu
   --ce-blue-soft: var(--bg-soft);
   --ce-coral: var(--text-soft);
   --ce-coral-soft: var(--bg-soft);
-  --co-teal: var(--text);
-  --co-teal-soft: var(--bg-soft);
 }
 [data-theme|="reader"] .lv-studio {
   --lv-action: var(--primary);

@@ -1,6 +1,6 @@
 .co {
-  --co-line: color-mix(in srgb, var(--co-teal) 22%, var(--border));
-  --co-tint: color-mix(in srgb, var(--co-teal-soft) 62%, var(--surface));
+  --co-line: color-mix(in srgb, var(--ce-blue) 22%, var(--border));
+  --co-tint: color-mix(in srgb, var(--ce-blue-soft) 62%, var(--surface));
   margin: 0 auto;
   overflow-wrap: anywhere;
 }
@@ -13,7 +13,7 @@
 }
 .co .eyebrow {
   margin: 0 0 .35rem;
-  color: var(--co-teal);
+  color: var(--ce-blue);
   font-size: .78rem;
 }
 .co-heading, .co-position > div:first-child {
@@ -90,11 +90,11 @@
   border-radius: 1rem;
   overflow: hidden;
   background: var(--border);
-  accent-color: var(--co-teal);
+  accent-color: var(--ce-blue);
 }
 .co progress::-webkit-progress-bar { background: var(--border); }
-.co progress::-webkit-progress-value { background: var(--co-teal); }
-.co progress::-moz-progress-bar { background: var(--co-teal); }
+.co progress::-webkit-progress-value { background: var(--ce-blue); }
+.co progress::-moz-progress-bar { background: var(--ce-blue); }
 .co-index-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
@@ -158,7 +158,7 @@
   font-variant-numeric: tabular-nums;
 }
 .co-track a > strong, .co-track a > .ui-icon { flex: none; }
-.co-track a > .ui-icon:first-child { color: var(--co-teal); }
+.co-track a > .ui-icon:first-child { color: var(--ce-blue); }
 .co-track:is(:hover, :focus-within) { background: var(--co-tint); }
 @media (pointer: coarse) {
   .co-cover { --co-marker-target: 40px; }
@@ -175,7 +175,7 @@
   align-items: baseline;
   justify-content: space-between;
   gap: .6rem;
-  color: var(--co-teal);
+  color: var(--ce-blue);
 }
 .co-review a .ui-icon { flex: none; align-self: center; }
 .co-review tbody tr:is(:hover, :focus-within, :target) { background: var(--co-tint); }
@@ -219,9 +219,9 @@
   background: var(--co-tint);
   text-decoration: none;
 }
-.co-history-row:focus-visible { outline: 2px solid var(--co-teal); }
+.co-history-row:focus-visible { outline: 2px solid var(--ce-blue); }
 .co-history-row time { color: var(--text-soft); }
-:is(a, button).co-history-row time { color: var(--co-teal); }
+:is(a, button).co-history-row time { color: var(--ce-blue); }
 .co .lv-saved form { margin: 0; }
 .co .lv-saved .icon-button { width: 1.75rem; height: 1.75rem; min-width: 0; min-height: 0; }
 
@@ -278,8 +278,8 @@
   text-align: left;
 }
 button.co-choice, label.co-choice { cursor: pointer; touch-action: manipulation; }
-.co-exam .co-choice input { width: 1.2rem; height: 1.2rem; accent-color: var(--co-teal); }
-.co-exam .co-choice:focus-within { outline: 2px solid var(--co-teal); outline-offset: 2px; }
+.co-exam .co-choice input { width: 1.2rem; height: 1.2rem; accent-color: var(--ce-blue); }
+.co-exam .co-choice:focus-within { outline: 2px solid var(--ce-blue); outline-offset: 2px; }
 .co-exam .co-step { justify-content: space-between; flex-direction: row-reverse; }
 .co-letter, .co-map a {
   display: grid;
@@ -290,10 +290,10 @@ button.co-choice, label.co-choice { cursor: pointer; touch-action: manipulation;
 .co-letter { width: 2.1rem; height: 2.1rem; border-radius: var(--radius-field); background: var(--bg-soft); }
 button.co-choice:is(:hover, :focus-visible), label.co-choice:has(:checked) {
   background: var(--co-tint);
-  border-color: var(--co-teal);
+  border-color: var(--ce-blue);
 }
 button.co-choice:is(:hover, :focus-visible) .co-letter, label.co-choice:has(:checked) .co-letter {
-  background: var(--co-teal);
+  background: var(--ce-blue);
   color: var(--primary-ink);
 }
 .co-reveal { margin-top: .85rem; }
@@ -334,8 +334,8 @@ html:not([data-theme|="reader"]) .co-map {
   border-radius: 50%;
   background: var(--surface);
 }
-.co-map a:is(:hover, .is-answered) { background: var(--co-teal-soft); color: var(--text); border-color: var(--co-teal); }
-.co-map a[aria-current] { background: var(--co-teal); color: var(--primary-ink); }
+.co-map a:is(:hover, .is-answered) { background: var(--ce-blue-soft); color: var(--text); border-color: var(--ce-blue); }
+.co-map a[aria-current] { background: var(--ce-blue); color: var(--primary-ink); }
 .co-map .is-to-study::after {
   content: "";
   position: absolute;
@@ -354,7 +354,7 @@ html:not([data-theme|="reader"]) .co-map {
   padding: clamp(.85rem, 2vw, 1.15rem);
   color: var(--text);
   line-height: 1.6;
-  border-left: 3px solid var(--co-teal);
+  border-left: 3px solid var(--ce-blue);
   background: var(--co-tint);
 }
 .co-why {
@@ -386,7 +386,7 @@ html:not([data-theme|="reader"]) .co-map {
 .co-notebook summary::-webkit-details-marker { display: none; }
 .co-notebook summary::after {
   content: "+";
-  color: var(--co-teal);
+  color: var(--ce-blue);
   font-size: 1.25rem;
 }
 .co-notebook [open] summary::after { content: "−"; }

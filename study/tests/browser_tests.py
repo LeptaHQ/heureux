@@ -16294,6 +16294,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 expect(links.locator("strong")).to_have_text(["Écrite", "Orale"])
                 expect(links.locator(".home-destination__icon svg")).to_have_count(2)
                 expect(links.locator(".home-destination__arrow")).to_have_count(2)
+                icons = links.locator(".home-destination__icon")
+                expect(icons.last).to_have_css("color", icons.first.evaluate("icon => getComputedStyle(icon).color"))
 
         links.last.focus()
         self.page.keyboard.press("Enter")
@@ -16776,6 +16778,10 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(sessions).to_have_count(2)
         history = self.page.get_by_role("region", name="Historique · Pratique")
         expect(history.locator(".btn")).to_have_count(0)
+        for theme, blue in (("dark", "rgb(143, 182, 255)"), ("light", "rgb(35, 88, 173)")):
+            self.page.evaluate("theme => document.documentElement.dataset.theme = theme", theme)
+            expect(history.locator("time").first).to_have_css("color", blue)
+            expect(self.page.locator('.co-track [data-icon="headphones"]').first).to_have_css("color", blue)
         for width in (1280, 390, 320):
             self.page.set_viewport_size({"width": width, "height": 844})
             box = history.bounding_box()

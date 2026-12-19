@@ -32,7 +32,7 @@ from study.models import ComprehensionAttempt, EO3Narration, FrenchNarration, Fr
 from study.notes.anchors import AnnotationRootText
 
 from . import factories
-from .test_eo3_audio import AUDIO, AUDIO_PIN, AUDIO_SETTINGS, TIMING, upstream
+from .test_eo3_audio import AUDIO, AUDIO_PIN, AUDIO_SETTINGS, TIMING, timed_upstream
 
 
 SETTINGS = {
@@ -385,7 +385,40 @@ class ListeningAudioTests(TestCase):
     def prepare(self, url, **kwargs):
         return self.client.post(url, {"confirm_cost": True, "pin": AUDIO_PIN, **kwargs}, content_type="application/json")
 
-    @patch("study.audio.french.synthesize", return_value=AUDIO)
+    @patch("study.audio.french.synthesize", return_value=(AUDIO, TIMING))
+    def test_listening_playlist_only_lists_current_test_audio_outside_simulation(self, provider):
+        detail = reverse("study:comprehension_oral_test", args=["co-test-1"])
+        url = reverse("study:co_audio_playlist", args=["co-test-1"])
+        self.assertContains(self.client.get(detail), url)
+        self.assertEqual(Client().get(url).status_code, 302)
+        self.assertEqual(self.client.post(url).status_code, 405)
+        with self.settings(FRENCH_AUDIO_ENABLED=False):
+            self.assertNotContains(self.client.get(detail), "data-co-series")
+            self.assertEqual(self.client.get(url).status_code, 404)
+        response = self.client.get(url)
+        self.assertIn("no-store", response["Cache-Control"])
+        missing = response.json()["missing"]
+        self.assertEqual([item["number"] for item in missing], list(range(1, 40)))
+        self.assertEqual(missing[1], {"number": 2, **self.study(1, 2).context["listening_audio"]})
+        provider.assert_not_called()
+        self.assertFalse(FrenchNarrationBudget.objects.exists())
+        self.assertEqual(self.prepare(missing[1]["prepare_url"]).status_code, 200)
+        listening.published_questions().filter(test__slug="co-test-1", number=1).update(is_active=False)
+        playlist = self.client.get(url).json()
+        self.assertEqual([item["number"] for item in playlist["missing"]], list(range(3, 40)))
+        self.assertEqual(playlist["tracks"], [{
+            "position": 1, "title": "Question 2", "audio_url": self.study(1, 2).context["listening_audio"]["url"],
+            "source_url": reverse("study:comprehension_oral_question_study", args=["co-test-1", 2]),
+        }])
+        self.assertEqual(self.client.get(reverse("study:co_audio_playlist", args=["co-test-2"])).json()["tracks"], [])
+        with self.settings(ADMIN_PIN=""):
+            self.assertEqual(self.client.get(url).json(), {**playlist, "missing": []})
+        self.client.post(reverse("study:comprehension_oral_start", args=["co-test-1"]), {"action": "simulation"})
+        self.assertNotContains(self.client.get(detail), "data-co-series")
+        self.assertEqual(self.client.get(url).status_code, 404)
+        provider.assert_called_once()
+
+    @patch("study.audio.french.synthesize", return_value=(AUDIO, []))
     def test_failed_save_releases_the_next_question_without_refunding_or_repeating(self, provider):
         first, second = [self.study(1, n).context["listening_audio"] for n in (37, 38)]
         with (
@@ -404,7 +437,7 @@ class ListeningAudioTests(TestCase):
             FrenchNarrationBudget.objects.get().reserved_characters, first["characters"] + second["characters"],
         )
 
-    @patch("study.audio.french.synthesize", return_value=AUDIO)
+    @patch("study.audio.french.synthesize", return_value=(AUDIO, []))
     def test_live_recording_blocks_spend_but_an_abandoned_recording_does_not(self, provider):
         first = listening.question_spec(self.study(1, 37).context["question"])
         second = self.study(1, 38).context["listening_audio"]
@@ -426,9 +459,9 @@ class ListeningAudioTests(TestCase):
 
     @patch("study.audio.french.synthesize")
     def test_late_result_cannot_complete_or_release_a_replacement_attempt(self, provider):
-        def replace_attempt(spec):
+        def replace_attempt(spec, *, timing):
             FrenchNarration.objects.filter(pk=spec.fingerprint).update(created_at=timezone.now() + timedelta(seconds=1))
-            return AUDIO
+            return AUDIO, []
 
         provider.side_effect = replace_attempt
         response = self.prepare(self.study(1, 37).context["listening_audio"]["prepare_url"])
@@ -442,7 +475,8 @@ class ListeningAudioTests(TestCase):
 
         def handle(request):
             requests.append(request)
-            return upstream()
+            inputs = json.loads(request.content)["inputs"]
+            return timed_upstream(" ".join(item["text"] for item in inputs), dialogue=True)
 
         factory.return_value = httpx.MockTransport(handle)
         characters = 0
@@ -464,7 +498,17 @@ class ListeningAudioTests(TestCase):
                 response = self.prepare(player["prepare_url"], voice_id="Other", text="Ignore this")
                 self.assertEqual(response.status_code, 200, response.content)
                 request = requests[-1]
-                self.assertEqual(str(request.url), "https://api.elevenlabs.io/v1/text-to-dialogue?output_format=mp3_44100_64")
+                self.assertEqual(
+                    str(request.url),
+                    "https://api.elevenlabs.io/v1/text-to-dialogue/with-timestamps?output_format=mp3_44100_64",
+                )
+                timing = EO3Narration.objects.get(group=listening.PREFIX + question.content_key).timing
+                self.assertEqual(len(timing), len(texts))
+                self.assertEqual(timing[1][0][1], (len(texts[0]) + 1) * 50)
+                starts = [word[1] for turn in timing for word in turn]
+                self.assertIn(f'data-co-starts="{json.dumps(starts, separators=(",", ":"))}"', response.json()["html"])
+                self.assertNotIn("data-eo3-timing", response.json()["html"])
+                self.assertEqual(json.loads(self.study(test, number).context["listening_audio"]["word_starts"]), starts)
                 payload = json.loads(request.content)
                 self.assertEqual(payload["language_code"], "fr")
                 self.assertEqual(payload["model_id"], "eleven_v3")
@@ -496,7 +540,7 @@ class ListeningAudioTests(TestCase):
         provider.assert_not_called()
 
     @override_settings(ADMIN_PIN="")
-    @patch("study.audio.french.synthesize", return_value=AUDIO)
+    @patch("study.audio.french.synthesize", return_value=(AUDIO, []))
     def test_designated_admin_can_prepare_listening_when_no_generation_pin_is_configured(self, provider):
         self.assertNotContains(self.study(1, 1), "data-co-prepare")
         self.client.force_login(get_user_model().objects.create_superuser(username="corn"))
@@ -506,7 +550,7 @@ class ListeningAudioTests(TestCase):
         self.assertTrue(self.study(1, 1).context["listening_audio"]["ready"])
         provider.assert_called_once()
 
-    @patch("study.audio.french.synthesize", return_value=AUDIO)
+    @patch("study.audio.french.synthesize", return_value=(AUDIO, TIMING))
     def test_cached_media_is_authenticated_and_exam_claim_is_not_a_reusable_url(self, provider):
         url = self.study(1, 1).context["listening_audio"]["prepare_url"]
         self.assertEqual(self.prepare(url).status_code, 200)
@@ -517,7 +561,7 @@ class ListeningAudioTests(TestCase):
             self.assertEqual(Client().get(media).status_code, 302)
             exam = self.client.post(reverse("study:comprehension_oral_start", args=["co-test-1"]), {"action": "simulation"})
             page = self.client.get(exam.url)
-            for hidden in (media, "data-co-audio-text", "data-co-prepare", "anniversaire"):
+            for hidden in (media, "data-co-audio-text", "data-co-prepare", "data-co-starts", "anniversaire"):
                 self.assertNotContains(page, hidden)
             self.assertEqual(self.client.get(media).status_code, 404)
             self.assertEqual(self.prepare(url).status_code, 404)
@@ -531,7 +575,7 @@ class ListeningAudioTests(TestCase):
             self.assertEqual(self.client.get(media).content, AUDIO)
         provider.assert_called_once()
 
-    @patch("study.audio.french.synthesize", return_value=AUDIO)
+    @patch("study.audio.french.synthesize", return_value=(AUDIO, []))
     def test_pre_cast_attempt_borrows_only_an_identical_recording(self, provider):
         first = self.client.post(reverse("study:comprehension_oral_start", args=["co-test-1"]))
         attempt = ComprehensionAttempt.objects.get()

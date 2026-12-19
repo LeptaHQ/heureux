@@ -103,7 +103,7 @@ def _check_provider_request(request):
         request.method != "POST" or request.url.scheme != "https"
         or request.url.host != "api.elevenlabs.io" or request.url.port not in (None, 443)
         or not re.fullmatch(
-            r"/v1/(?:text-to-dialogue|text-to-speech/[A-Za-z0-9_-]{1,128}(?:/with-timestamps)?)", request.url.path,
+            r"/v1/(?:text-to-dialogue|text-to-speech/[A-Za-z0-9_-]{1,128})(?:/with-timestamps)?", request.url.path,
         )
     ):
         raise NarrationError("The narration request must use the fixed ElevenLabs HTTPS endpoint.")
@@ -461,7 +461,7 @@ def synthesize(spec, *, timing=False):
     ):
         raise NarrationError("Invalid narration source, voice or model; no provider request was made.")
     if spec.dialogue and (
-        timing or len(spec.text) > MAX_DIALOGUE_CHARACTERS or len({voice for voice, _ in spec.dialogue}) > 10
+        len(spec.text) > MAX_DIALOGUE_CHARACTERS or len({voice for voice, _ in spec.dialogue}) > 10
         or any(not ELEVENLABS_ID.fullmatch(voice) or not text.strip() for voice, text in spec.dialogue)
         or "".join(text for _, text in spec.dialogue) != spec.text
     ):
@@ -481,10 +481,18 @@ def synthesize(spec, *, timing=False):
                 api_key=settings.ELEVENLABS_API_KEY, base_url="https://api.elevenlabs.io",
                 timeout=90, follow_redirects=False, httpx_client=transport,
             )
+            if spec.dialogue:
+                endpoint = client.text_to_dialogue.with_raw_response
+                source = {
+                    "inputs": [DialogueInput(voice_id=voice, text=text) for voice, text in spec.dialogue],
+                    "language_code": "fr",
+                }
+            else:
+                endpoint = client.text_to_speech.with_raw_response
+                source = {"voice_id": spec.voice_id, "text": spec.text, "voice_settings": VoiceSettings(**VOICE_SETTINGS)}
             if timing:
-                response = client.text_to_speech.with_raw_response.convert_with_timestamps(
-                    voice_id=spec.voice_id, text=spec.text, model_id=spec.model_id,
-                    output_format=OUTPUT_FORMAT, voice_settings=VoiceSettings(**VOICE_SETTINGS),
+                response = endpoint.convert_with_timestamps(
+                    **source, model_id=spec.model_id, output_format=OUTPUT_FORMAT,
                     request_options={"max_retries": 0, "timeout_in_seconds": 90},
                 )
                 encoded = response.data.audio_base_64
@@ -500,24 +508,17 @@ def synthesize(spec, *, timing=False):
                     ) from None
                 alignment = response.data.alignment
                 if alignment is not None:
+                    # Keep turn boundaries even when the provider joins inputs without spaces.
+                    script = "\n\n".join(text for _, text in spec.dialogue) if spec.dialogue else spec.text
                     words = word_timings(
-                        spec.text, alignment.characters,
+                        script, alignment.characters,
                         alignment.character_start_times_seconds, alignment.character_end_times_seconds,
                     )
             else:
-                options = {"max_retries": 0, "timeout_in_seconds": 90, "chunk_size": 8192}
-                if spec.dialogue:
-                    stream = client.text_to_dialogue.with_raw_response.convert(
-                        inputs=[DialogueInput(voice_id=voice, text=text) for voice, text in spec.dialogue],
-                        model_id=spec.model_id, language_code="fr", output_format=OUTPUT_FORMAT,
-                        request_options=options,
-                    )
-                else:
-                    stream = client.text_to_speech.with_raw_response.convert(
-                        voice_id=spec.voice_id, text=spec.text, model_id=spec.model_id,
-                        output_format=OUTPUT_FORMAT, voice_settings=VoiceSettings(**VOICE_SETTINGS),
-                        request_options=options,
-                    )
+                stream = endpoint.convert(
+                    **source, model_id=spec.model_id, output_format=OUTPUT_FORMAT,
+                    request_options={"max_retries": 0, "timeout_in_seconds": 90, "chunk_size": 8192},
+                )
                 with stream as response:
                     audio = bytearray()
                     for chunk in response.data:

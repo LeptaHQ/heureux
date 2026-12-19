@@ -37,18 +37,18 @@
   {% endif %}
   {% if show_steps %}{% include "study/comprehension/co/partials/steps.html" %}{% endif %}
   <div class="co-notebook">
-    <details>
+    <details data-co-transcript>
       <summary>Transcription et traduction</summary>
       <div lang="fr">
         <h3 class="eyebrow">Transcription française</h3>
         {% for turn in question.listening.turns %}
-          <p class="co-turn"><strong>{{ turn.speaker }} :</strong> {{ turn.text }}</p>
+          <p class="co-turn"><strong>{{ turn.speaker }} :</strong> <span data-co-spoken>{{ turn.text }}</span></p>
         {% empty %}
-          {% if question.passage_fr %}{{ question.passage_fr|linebreaks }}{% endif %}
+          {% if question.passage_fr %}<div data-co-spoken>{{ question.passage_fr|linebreaks }}</div>{% endif %}
         {% endfor %}
-        {% if question.prompt_fr %}<p><strong>Question {{ question.number }}.</strong> {{ question.prompt_fr }}</p>{% endif %}
+        {% if question.prompt_fr %}<p><strong>Question {{ question.number }}.</strong> <span data-co-spoken>{{ question.prompt_fr }}</span></p>{% endif %}
         {% if question.listening.spoken_choices %}
-          {% for choice in choices %}<p><strong>{{ choice.letter }}.</strong> {{ choice.text_fr }}</p>{% endfor %}
+          {% for choice in choices %}<p data-co-spoken><strong>{{ choice.letter }}.</strong> {{ choice.text_fr }}</p>{% endfor %}
         {% endif %}
       </div>
       <div lang="en">

@@ -1,9 +1,12 @@
-/* A read-only playlist: one native audio element, no synthesis requests. */
+/* One native audio element. Only CO offers a separately confirmed preparation. */
 (function () {
   "use strict";
   var toggle = document.querySelector("[data-eo3-series-toggle]");
   var panel = document.querySelector("[data-eo3-series-panel]");
   if (!toggle || !panel) return;
+  var listening = toggle.hasAttribute("data-co-series");
+  var startLabel = toggle.getAttribute("aria-label");
+  var startTitle = toggle.title;
   var audio = panel.querySelector("[data-eo3-series-audio]");
   var pause = panel.querySelector("[data-eo3-series-pause]");
   var next = panel.querySelector("[data-eo3-series-next]");
@@ -24,7 +27,7 @@
   var playTicket = 0;
   var request = null;
   var source = "eo3-cached-series";
-  var rate = 0.85;
+  var rate = Number(speed.value);
   var repeatTwice = false;
   var playNumber = 1;
   var lastTime = 0;
@@ -41,14 +44,16 @@
     value = Math.max(0, Math.round(value));
     return Math.floor(value / 60) + ":" + String(value % 60).padStart(2, "0");
   }
+  function setProgress(percent) {
+    progress.setAttribute("aria-valuenow", String(Math.round(percent)));
+    progress.querySelector("span").style.width = percent + "%";
+  }
   function renderTime() {
     if (index < 0) return;
     panel.querySelector("[data-eo3-series-time]").textContent =
       clock(audio.currentTime / rate) + " / " + clock(audio.duration / rate);
-    var percent = isFinite(audio.duration) && audio.duration > 0
-      ? Math.min(100, audio.currentTime / audio.duration * 100) : 0;
-    progress.setAttribute("aria-valuenow", String(Math.round(percent)));
-    progress.querySelector("span").style.width = percent + "%";
+    setProgress(isFinite(audio.duration) && audio.duration > 0
+      ? Math.min(100, audio.currentTime / audio.duration * 100) : 0);
   }
   function applyRate() {
     audio.defaultPlaybackRate = rate;
@@ -75,11 +80,11 @@
   }
   function render() {
     toggle.setAttribute("aria-pressed", String(active));
-    toggle.setAttribute("aria-label", active
-      ? "Arrêter la lecture continue" : "Lire les audios enregistrés à la suite");
-    toggle.title = active ? "Arrêter la lecture continue"
-      : "Lecture continue · audios enregistrés uniquement";
+    var stopLabel = phase === "preparing" ? "Arrêter la préparation" : "Arrêter la lecture continue";
+    toggle.setAttribute("aria-label", active ? stopLabel : startLabel);
+    toggle.title = active ? stopLabel : startTitle;
     panel.hidden = !active;
+    if (listening) panel.querySelector(".eo3-cached-reader__controls").classList.toggle("hidden", index < 0);
     pause.disabled = index < 0;
     next.disabled = index < 0 || index + 1 >= tracks.length;
     var playing = phase === "playing";
@@ -87,13 +92,15 @@
     pause.title = pause.getAttribute("aria-label");
     panel.classList.toggle("is-paused", !playing);
     repeat.setAttribute("aria-pressed", String(repeatTwice));
-    label.textContent = playing ? "En lecture" : phase === "paused"
+    label.textContent = phase === "preparing" ? "Préparation…" : playing ? "En lecture" : phase === "paused"
       ? "En pause" : phase === "blocked" ? "En attente" : "Chargement…";
     if (repeatTwice && index >= 0) label.textContent += " · écoute " + playNumber + "/2";
-    skips.textContent = skipped
-      ? skipped + (skipped === 1 ? " sujet sans audio ignoré." : " sujets sans audio ignorés.")
-      : "";
+    skips.textContent = skipped ? skippedMessage() : "";
     renderTime();
+  }
+  function skippedMessage() {
+    if (listening) return skipped + (skipped === 1 ? " question sans audio ignorée." : " questions sans audio ignorées.");
+    return skipped + (skipped === 1 ? " sujet sans audio ignoré." : " sujets sans audio ignorés.");
   }
   function stop(text) {
     active = false;
@@ -118,9 +125,8 @@
     if (failed) skipped += 1;
     if (index + 1 >= tracks.length) {
       skipped += totalSubjects - tracks[index].position;
-      var ending = "Fin des enregistrements disponibles dans ce thème.";
-      if (skipped) ending += " " + skipped + (skipped === 1
-        ? " sujet sans audio ignoré." : " sujets sans audio ignorés.");
+      var ending = listening ? "Fin de l’écoute du test." : "Fin des enregistrements disponibles dans ce thème.";
+      if (skipped) ending += " " + skippedMessage();
       stop(ending);
       return;
     }
@@ -153,7 +159,7 @@
     lastTime = 0;
     var track = tracks[index];
     phase = "track-loading";
-    title.textContent = "Sujet " + track.position + " · " + track.title;
+    title.textContent = listening ? track.title : "Sujet " + track.position + " · " + track.title;
     title.href = track.source_url;
     title.title = track.title;
     var version = panel.querySelector("[data-eo3-series-version]");
@@ -169,16 +175,17 @@
   }
   function validate(data) {
     if (!data || !Array.isArray(data.tracks) || typeof data.theme !== "string" ||
+        (listening && !Array.isArray(data.missing)) ||
         !Number.isInteger(data.start_position) || !Number.isInteger(data.total_subjects) ||
         data.start_position < 1 || data.start_position > data.total_subjects) {
       throw new Error("La liste des enregistrements est invalide.");
     }
     var previous = data.start_position - 1;
     var writing = toggle.dataset.eo3SeriesUrl.startsWith("/expression/ecrite/tache-2/");
-    var mediaPath = writing
+    var mediaPath = listening ? /^\/comprehension\/orale\/audio\/\d+\/[a-f0-9]{64}\/$/ : writing
       ? /^\/expression\/ecrite\/tache-2\/audio\/\d+\/[a-z0-9_-]+\/[a-f0-9]{64}\/$/
       : /^\/expression\/orale\/tache-3\/audio\/[a-z0-9_-]+\/[a-f0-9]{64}\/$/i;
-    var subjectPath = writing
+    var subjectPath = listening ? /^\/comprehension\/orale\/tests\/[\w-]+\/questions\/\d+\/$/ : writing
       ? /^\/expression\/ecrite\/tache-2\/sujets\/messages\/\d+\/$/
       : /^\/expression\/orale\/tache-3\/sujets\/\d+\/$/;
     return data.tracks.map(function (track) {
@@ -198,7 +205,16 @@
       return Object.assign({}, track, {audio_url: media.href, source_url: link.href});
     });
   }
-  function start() {
+  async function playlist(url, signal) {
+    var response = await fetch(url, {credentials: "same-origin", redirect: "error", signal: signal});
+    if (!response.headers.get("Content-Type")?.includes("application/json")) {
+      throw new Error("Lecture continue indisponible. Rechargez la page.");
+    }
+    var data = await response.json();
+    if (!response.ok) throw new Error(data.message || "Lecture continue indisponible.");
+    return {data: data, tracks: validate(data)};
+  }
+  async function start() {
     active = true;
     phase = "playlist-loading";
     skipped = 0;
@@ -206,17 +222,21 @@
     tracks = [];
     var token = ++epoch;
     request = new AbortController();
+    var signal = request.signal;
     title.removeAttribute("href");
+    title.removeAttribute("title");
     title.textContent = "Recherche des audios déjà préparés…";
+    setProgress(0);
     panel.querySelector("[data-eo3-series-counter]").textContent = "";
-    panel.querySelector("[data-eo3-series-theme]").textContent = "Audios enregistrés uniquement";
+    var theme = panel.querySelector("[data-eo3-series-theme]");
+    theme.textContent = listening ? "" : "Audios enregistrés uniquement";
     render();
     message("");
     document.dispatchEvent(new CustomEvent("heureux:speech-start", {detail: {source: source}}));
     setPlaybackSession(true);
     audio.src = unlock;
     audio.play().catch(function () {
-      if (active && token === epoch && index < 0) {
+      if (!listening && active && token === epoch && index < 0) {
         message("Si nécessaire, appuyez sur Lecture après le chargement.");
       }
     });
@@ -225,35 +245,43 @@
       stop("Le lien de lecture continue est invalide.");
       return;
     }
-    fetch(url, {credentials: "same-origin", redirect: "error", signal: request.signal})
-      .then(function (response) {
-        return response.json().then(function (data) {
-          if (!response.ok) throw new Error(data.message || "Lecture continue indisponible.");
-          return data;
+    try {
+      var list = await playlist(url, signal);
+      if (signal.aborted) return;
+      if (listening && list.data.missing.length) {
+        await window.HeureuxPrepareListening(list.data.theme, list.data.missing, signal, function (number, step, count) {
+          phase = "preparing";
+          title.textContent = "Question " + number;
+          panel.querySelector("[data-eo3-series-counter]").textContent = step + " / " + count;
+          setProgress((step - 1) / count * 100);
+          theme.textContent = "Un enregistrement déjà lancé peut être facturé même après l’arrêt.";
+          render();
         });
-      })
-      .then(function (data) {
-        if (!active || token !== epoch) return;
-        request = null;
-        tracks = validate(data);
-        totalSubjects = data.total_subjects;
-        if (!tracks.length) {
-          stop("Aucun audio enregistré disponible à partir de ce sujet dans ce thème.");
-          return;
-        }
-        skipped = tracks[0].position - data.start_position;
-        panel.querySelector("[data-eo3-series-theme]").textContent =
-          data.theme + " · audios enregistrés uniquement";
-        loadTrack(0);
-      })
-      .catch(function (error) {
-        if (!active || token !== epoch || error.name === "AbortError") return;
-        stop(error.message || "Lecture continue indisponible. Rechargez la page.");
-      });
+        if (signal.aborted) return;
+        // Re-read the cache once, never extend the approved list or retry a charge.
+        list = await playlist(url, signal);
+        if (signal.aborted) return;
+        if (list.data.missing.length) throw new Error("Le test a changé. Vérifiez les audios avant de relancer.");
+      }
+      request = null;
+      tracks = list.tracks;
+      totalSubjects = list.data.total_subjects;
+      if (!tracks.length) {
+        stop(listening ? "Aucun audio disponible pour ce test. La préparation est désactivée."
+          : "Aucun audio enregistré disponible à partir de ce sujet dans ce thème.");
+        return;
+      }
+      skipped = tracks[0].position - list.data.start_position;
+      theme.textContent = list.data.theme + (listening ? "" : " · audios enregistrés uniquement");
+      loadTrack(0);
+    } catch (error) {
+      if (!signal.aborted) stop(error.message || "Lecture continue indisponible. Rechargez la page.");
+    }
   }
 
   toggle.addEventListener("click", function () {
-    if (active) stop("Lecture continue arrêtée.");
+    if (active) stop(phase === "preparing" ? "Préparation arrêtée. L’audio en cours peut être facturé."
+      : "Lecture continue arrêtée.");
     else start();
   });
   pause.addEventListener("click", function () {

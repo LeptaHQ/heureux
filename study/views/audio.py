@@ -280,6 +280,37 @@ def french_audio_voices(request):
     return _audio_json({"message": "Les extraits ElevenLabs sont indisponibles pour le moment."}, 503)
 
 
+@login_required
+@require_GET
+def co_audio_playlist(request, test_slug):
+    if not settings.FRENCH_AUDIO_ENABLED:
+        raise Http404
+    questions = list(
+        listening.published_questions().filter(test__slug=test_slug).select_related("test").order_by("number")
+    )
+    if not questions or _active_listening_simulation(questions[0].test, request.user):
+        raise Http404
+    players = listening.players(questions, user=request.user)
+    tracks, missing = [], []
+    for position, question in enumerate(questions, 1):
+        player = players.get(question.pk)
+        if not player:
+            continue
+        if player.get("ready"):
+            tracks.append({
+                "position": position, "title": f"Question {question.number}", "audio_url": player["url"],
+                "source_url": reverse("study:comprehension_oral_question_study", args=[test_slug, question.number]),
+            })
+        else:
+            missing.append({
+                "number": question.number, "prepare_url": player["prepare_url"], "characters": player["characters"],
+            })
+    return _audio_json({
+        "theme": questions[0].test.title, "start_position": 1, "total_subjects": len(questions),
+        "tracks": tracks, "missing": missing,
+    })
+
+
 def _co_question(user, question_id):
     if not settings.FRENCH_AUDIO_ENABLED:
         raise Http404

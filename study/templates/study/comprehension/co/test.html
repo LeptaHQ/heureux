@@ -10,6 +10,19 @@
           {% listening_retry test %}
           {% include "study/comprehension/partials/comprehension_completion_form.html" %}
         {% endif %}
+        {% if questions and french_audio_enabled %}
+          <button class="icon-button" type="button" data-co-series data-eo3-series-toggle data-annotation-exclude
+            data-eo3-series-url="{% url 'study:co_audio_playlist' test.slug %}" aria-pressed="false"
+            aria-label="Télécharger et écouter le test" title="Télécharger et écouter le test">
+            <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8">
+              <g data-eo3-series-start-icon>
+                <path d="M7 4v11m-4-4 4 4 4-4M2 18v2h10v-2"></path>
+                <path d="M15 6l7 6-7 6z" fill="currentColor"></path>
+              </g>
+              <path data-eo3-series-stop-icon d="M6 6h12v12H6z" fill="currentColor"></path>
+            </svg>
+          </button>
+        {% endif %}
       </div>
       {% if questions or test.active_simulation %}
         <p>{{ test.active_question_count }} questions disponibles · <span>{{ test.description }}</span></p>
@@ -60,6 +73,9 @@
     {% endif %}
   </header>
   {% if questions %}
+    {% if french_audio_enabled %}
+      {% include "study/audio/partials/saved_series.html" with default_rate="1.25" only %}
+    {% endif %}
     <section aria-labelledby="co-index">
       <div class="co-heading">
         <h2 id="co-index">{% if test.active_attempt %}{% if test.active_attempt.content_snapshot.practice_mode == "errors" %}À revoir{% else %}Tentative en cours{% endif %}{% else %}Questions{% endif %}</h2>

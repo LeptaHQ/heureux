@@ -1,5 +1,5 @@
 from io import BytesIO, StringIO
-from dataclasses import asdict
+from dataclasses import asdict, replace
 import json
 import os
 import re
@@ -16,7 +16,7 @@ from django.test import override_settings
 from django.urls import reverse
 from playwright.sync_api import expect, sync_playwright
 
-from study.expression.eo.tache_3.audio import NarrationError, narration_spec
+from study.expression.eo.tache_3.audio import NarrationError, narration_spec, word_timings
 from study.audio.french import resolve_sources, speech_spec
 from study.models import Card, CardType, EO3Narration, FrenchNarration, FrenchNarrationBudget, PersonalResponse, PersonalTaskResponse, Prompt
 from study.navigation.routing import prompt_detail_url, review_url
@@ -569,6 +569,91 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
             return __spoken.splice(0).map(item => item.text).join(" ");
         }""")
 
+    def test_listening_device_follows_the_revealed_turn_without_reading_speaker_labels(self):
+        from study.catalogue import loader as content
+        from study.management.commands.import_content import Command
+
+        test = next(t for t in content.load_comprehension_tests() if t.slug == "co-test-1")
+        Command()._import_comprehension_tests([test])
+        self.page.goto(self.live_server_url + reverse("study:comprehension_oral_question_study", args=[test.slug, 10]))
+        play = self.page.locator("[data-co-audio-reader] [data-eo3-toggle]")
+        paint = "[...CSS.highlights.get('eo3-reading')][0]?.toString()"
+        play.click()
+        self.finish_listening()
+        self.assertIsNone(self.page.evaluate(paint))
+        self.page.get_by_role("button", name="Voir la réponse").click()
+        transcript = self.page.locator("[data-co-transcript]")
+        expect(transcript).to_have_js_property("open", False)
+        self.page.evaluate("window.dispatchEvent(new WheelEvent('wheel'))")
+        play.click()
+        expect(transcript).to_have_js_property("open", True)
+        self.page.evaluate("__utterances.at(-1).onboundary({name: 'word', charIndex: 0})")
+        self.assertEqual(self.page.evaluate(paint), "Allô ?")
+        expect(transcript.locator("[data-co-spoken]").first).to_be_in_viewport()
+        self.page.evaluate("__utterances.at(-1).onend()")
+        self.page.evaluate("__utterances.at(-1).onstart()")
+        self.assertEqual(self.page.evaluate(paint), "Oui, bonjour.")
+        self.page.evaluate("__utterances.at(-1).onboundary({name: 'word', charIndex: 5})")
+        self.assertEqual(self.page.evaluate(paint), "Oui, bonjour.")
+        self.page.locator("[data-co-audio-stop]").click()
+        self.page.evaluate("__utterances.at(-1).onboundary({name: 'word', charIndex: 0})")
+        self.assertIsNone(self.page.evaluate(paint))
+
+    @override_settings(FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=10000)
+    @patch("study.audio.french.synthesize")
+    def test_listening_replay_follows_timed_choices_and_reuses_older_untimed_recordings(self, provider):
+        from study.catalogue import loader as content
+        from study.management.commands.import_content import Command
+
+        test = next(t for t in content.load_comprehension_tests() if t.slug == "co-test-1")
+        Command()._import_comprehension_tests([test])
+        question = test.questions[0]
+        text = "\n\n".join([question.prompt_fr, *(f"{c.letter}. {c.text_fr}" for c in question.choices)])
+        starts = [index * 0.05 for index in range(len(text))]
+        provider.return_value = self.silent_audio, word_timings(text, list(text), starts, [t + 0.05 for t in starts])
+        self.page.goto(self.live_server_url + reverse("study:comprehension_oral_question_study", args=[test.slug, 1]))
+        player = self.page.locator("[data-co-audio-reader]")
+        play = player.locator("[data-eo3-toggle]")
+        audio = player.locator("audio")
+        transcript = self.page.locator("[data-co-transcript]")
+        paint = "[...CSS.highlights.get('eo3-reading')][0]?.toString()"
+        play.click()
+        self.enter_audio_pin()
+        expect(play).to_have_attribute("aria-pressed", "true")
+        expect(transcript).to_have_count(0)
+        self.assertIsNone(self.page.evaluate(paint))
+        self.page.locator("button.co-choice").first.click()
+        expect(transcript).to_have_js_property("open", False)
+        play.click()
+        expect(transcript).to_have_js_property("open", True)
+        self.page.wait_for_function(f"prompt => {paint} === prompt", arg=question.prompt_fr)
+        audio.evaluate("(a, t) => { a.pause(); a.currentTime = t; }", starts[text.index("anniversaire")] + 0.1)
+        self.page.wait_for_function(f"() => {paint} === 'Bon anniversaire, maman.'")
+        self.assertTrue(transcript.evaluate(
+            "el => el.contains([...CSS.highlights.get('eo3-reading')][0].startContainer)"
+        ))
+        self.page.locator("[data-nav-toggle]").click()
+        self.page.locator("[data-nav-more] summary").click()
+        self.page.get_by_role("button", name="Liseuse", exact=True).click()
+        self.page.get_by_role("button", name="Réglages de lecture", exact=True).click()
+        expect(self.page.get_by_role("button", name="Par phrase")).to_have_attribute("aria-pressed", "true")
+        self.page.get_by_role("button", name="Mot par mot").click()
+        self.page.keyboard.press("Escape")
+        self.page.wait_for_function(f"() => {paint} === 'anniversaire'")
+        player.locator("[data-co-audio-stop]").click()
+        self.page.wait_for_function("() => !document.querySelector('[data-eo3-audio]').seeking")
+        self.assertIsNone(self.page.evaluate(paint))
+
+        EO3Narration.objects.update(timing=[])
+        self.page.reload()
+        self.page.get_by_role("button", name="Voir la réponse").click()
+        expect(transcript).to_have_count(1)
+        play.click()
+        self.page.wait_for_function(f"() => {paint} === 'Regardez'")
+        audio.evaluate("a => { a.pause(); a.currentTime = a.duration - 0.05; }")
+        self.page.wait_for_function(f"() => {paint} === 'envie'")
+        provider.assert_called_once()
+
     @override_settings(FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=10000)
     @patch("study.audio.french.synthesize")
     def test_listening_only_prepares_on_confirmation_then_reuses_the_recording_in_simulation(self, provider):
@@ -577,7 +662,7 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
 
         test = next(t for t in content.load_comprehension_tests() if t.slug == "co-test-1")
         Command()._import_comprehension_tests([test])
-        provider.return_value = self.silent_audio
+        provider.return_value = self.silent_audio, []
         self.page.set_viewport_size({"width": 320, "height": 640})
         self.page.goto(self.live_server_url + reverse("study:comprehension_oral_question_study", args=[test.slug, 1]))
         player = self.page.locator("[data-co-audio-reader]")
@@ -642,7 +727,7 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
 
         test = next(t for t in content.load_comprehension_tests() if t.slug == "co-test-1")
         Command()._import_comprehension_tests([test])
-        provider.return_value = self.silent_audio
+        provider.return_value = self.silent_audio, []
         busy = FrenchNarration.objects.create(pk="a" * 64, status="working")
         self.page.goto(self.live_server_url + reverse("study:comprehension_oral_question_study", args=[test.slug, 38]))
         player = self.page.locator("[data-co-audio-reader]")
@@ -684,6 +769,145 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         expect(play).to_have_attribute("aria-pressed", "true")
         self.assertEqual(self.page.evaluate("__spoken.at(-1).rate"), 1.25)
         self.assertEqual(self.requests.count(url), 1)
+
+    def listening_series(self):
+        from study.catalogue.loader import load_comprehension_tests
+        from study.management.commands.import_content import Command
+
+        test = next(t for t in load_comprehension_tests() if t.slug == "co-test-1")
+        Command()._import_comprehension_tests([replace(test, questions=test.questions[:3], expected_question_count=3)])
+        self.page.goto(self.live_server_url + reverse("study:comprehension_oral_test", args=[test.slug]))
+        return self.page.locator("[data-co-series]")
+
+    @override_settings(FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=10000)
+    @patch("study.audio.french.synthesize")
+    def test_listening_series_only_prepares_missing_questions_and_replays_in_order(self, provider):
+        self.page.set_viewport_size({"width": 320, "height": 640})
+        toggle = self.listening_series()
+        provider.return_value = self.silent_audio, []
+        url = toggle.get_attribute("data-eo3-series-url")
+        first, second, third = self.client.get(url).json()["missing"]
+        provider.assert_not_called()
+        toggle.click()
+        dialog = self.page.locator("[data-audio-pin-dialog]")
+        expect(dialog).to_contain_text("3 audios manquants")
+        expect(dialog.locator("[data-audio-pin-device]")).to_be_hidden()
+        dialog.get_by_role("button", name="Annuler").click()
+        expect(toggle).to_have_attribute("aria-pressed", "false")
+        provider.assert_not_called()
+
+        # Another listener prepared Q2 after this page loaded.
+        self.client.post(second["prepare_url"], {"confirm_cost": True, "pin": AUDIO_PIN}, content_type="application/json")
+        toggle.click()
+        expect(dialog).to_contain_text("2 audios manquants")
+        expect(dialog).to_contain_text(f'{first["characters"] + third["characters"]} caractères')
+        expect(dialog).to_contain_text("crédits ElevenLabs")
+        self.enter_audio_pin()
+        audio = self.page.locator("[data-eo3-series-audio]")
+        title = self.page.locator("[data-eo3-series-title]")
+        expect(title).to_have_text("Question 1")
+        self.page.wait_for_function("() => document.querySelector('[data-eo3-series-audio]').currentTime > 0")
+        self.assertEqual(audio.evaluate("a => a.playbackRate"), 1.25)
+        expect(self.page.locator("[data-eo3-series-panel] [data-eo3-speed-toggle]")).to_have_text("1,25×")
+        self.assertTrue(self.page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+        audio.evaluate("a => a.currentTime = a.duration - 0.1")
+        expect(title).to_have_text("Question 2")
+        self.page.locator("[data-eo3-series-next]").click()
+        expect(title).to_have_text("Question 3")
+        toggle.click()
+        self.page.set_viewport_size({"width": 1280, "height": 844})
+        toggle.click()
+        expect(title).to_have_text("Question 1")
+        expect(dialog).to_be_hidden()
+        self.assertEqual([urlsplit(u).path for u in self.requests if "/preparer/" in u], [
+            first["prepare_url"], third["prepare_url"],
+        ])
+        self.assertEqual(provider.call_count, 3)
+
+    @override_settings(FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=10000)
+    @patch("study.audio.french.synthesize")
+    def test_listening_series_stops_on_error_and_needs_new_consent_for_remaining_questions(self, provider):
+        toggle = self.listening_series()
+        recording = self.silent_audio, []
+        provider.side_effect = [recording, NarrationError("Échec simulé."), recording, recording]
+        toggle.click()
+        self.enter_audio_pin()
+        status = self.page.locator("[data-eo3-series-status]")
+        expect(status).to_contain_text("Question 2")
+        expect(status).to_contain_text("Échec simulé")
+        expect(toggle).to_have_attribute("aria-pressed", "false")
+        toggle.click()
+        expect(self.page.locator("[data-audio-pin-dialog]")).to_contain_text("2 audios manquants")
+        self.assertEqual(provider.call_count, 2)
+        self.enter_audio_pin()
+        expect(self.page.locator("[data-eo3-series-title]")).to_have_text("Question 1")
+        self.assertEqual(provider.call_count, 4)
+        self.assertEqual(provider.call_args_list[1], provider.call_args_list[2])
+
+    @override_settings(FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=10000)
+    @patch("study.audio.french.synthesize")
+    def test_listening_series_stops_before_spending_on_invalid_pin_or_busy_recording(self, provider):
+        toggle = self.listening_series()
+        status = self.page.locator("[data-eo3-series-status]")
+        toggle.click()
+        self.enter_audio_pin("incorrect")
+        expect(status).to_contain_text("Question 1 : Code incorrect")
+        busy = FrenchNarration.objects.create(pk="a" * 64, status="working")
+        toggle.click()
+        self.enter_audio_pin()
+        expect(status).to_contain_text("Question 1 : Un enregistrement est en cours")
+        expect(toggle).to_have_attribute("aria-pressed", "false")
+        provider.assert_not_called()
+        busy.status = "failed"
+        busy.save(update_fields=["status"])
+        provider.return_value = self.silent_audio, []
+        toggle.click()
+        expect(self.page.locator("[data-audio-pin-dialog]")).to_contain_text("3 audios manquants")
+        self.enter_audio_pin()
+        expect(self.page.locator("[data-eo3-series-counter]")).to_have_text("1 / 3 audios")
+        self.assertEqual(provider.call_count, 3)
+
+    @override_settings(ADMIN_PIN="", FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=10000)
+    @patch("study.audio.french.synthesize")
+    def test_admin_confirms_the_whole_listening_series_without_a_pin(self, provider):
+        self.user.username = "corn"
+        self.user.is_staff = self.user.is_superuser = True
+        self.user.save(update_fields=["username", "is_staff", "is_superuser"])
+        provider.return_value = self.silent_audio, []
+        requests = []
+        self.page.on("request", lambda r: requests.append(r.post_data_json) if "/preparer/" in r.url else None)
+        self.listening_series().click()
+        dialog = self.page.locator("[data-audio-pin-dialog]")
+        expect(dialog).to_contain_text("3 audios manquants")
+        expect(dialog.locator("[data-audio-pin-input]")).to_be_hidden()
+        provider.assert_not_called()
+        dialog.get_by_role("button", name="Télécharger l’audio").click()
+        self.page.wait_for_function("() => document.querySelector('[data-eo3-series-audio]').currentTime > 0")
+        expect(self.page.locator("[data-eo3-series-title]")).to_have_text("Question 1")
+        self.assertEqual(requests, [{"confirm_cost": True}] * 3)
+        self.assertEqual(provider.call_count, 3)
+
+    @override_settings(FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=10000)
+    @patch("study.audio.french.synthesize")
+    def test_stopping_or_leaving_the_test_cancels_pending_listening_preparations(self, provider):
+        toggle = self.listening_series()
+        pending = []
+        self.page.route("**/comprehension/orale/audio/*/*/preparer/", lambda route: pending.append(route))
+        for event in ("stop", "pagehide"):
+            toggle.click()
+            with self.page.expect_request("**/preparer/"):
+                self.enter_audio_pin()
+            expect(self.page.locator("[data-eo3-series-pause]")).to_be_hidden()
+            if event == "stop":
+                self.page.get_by_role("button", name="Arrêter la préparation").click()
+            else:
+                self.page.evaluate("window.dispatchEvent(new PageTransitionEvent('pagehide'))")
+            expect(toggle).to_have_attribute("aria-pressed", "false")
+            pending[-1].fulfill(json={"state": "ready"})
+            expect(self.page.locator("[data-eo3-series-panel]")).to_be_hidden()
+        self.assertEqual(len(pending), 2)
+        self.assertFalse(FrenchNarration.objects.exists())
+        provider.assert_not_called()
 
     def test_listening_simulation_table_filters_sorts_and_refreshes_bookmarks(self):
         from study.models import ComprehensionMode
@@ -772,6 +996,15 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.page.get_by_role("button", name="Terminer").click()
         expect(self.page.locator(".ce-results-hero")).to_contain_text("Simulation terminée")
         expect(self.page.locator(".ce-results-hero")).to_contain_text("38 sans réponse")
+        second = self.page.locator("#question-2")
+        second.locator(":scope > summary").click()
+        second.locator("[data-eo3-toggle]").click()
+        self.page.evaluate("__utterances.at(-1).onboundary({name: 'word', charIndex: 0})")
+        expect(self.page.locator("[data-co-transcript][open]")).to_have_count(1)
+        self.assertTrue(second.evaluate("""el => {
+            const [range] = CSS.highlights.get("eo3-reading");
+            return range.toString() === "A." && el.contains(range.startContainer);
+        }"""))
         self.assert_no_general_audio_requests()
 
     def test_comprehension_question_dialogue_share_transport_and_rate(self):

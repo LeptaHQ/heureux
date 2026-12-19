@@ -82,14 +82,22 @@ def players(questions, snapshots=None, *, user=None):
         spec = question_spec(question, snapshots[question.pk] if snapshots else None)
         if spec:
             specs[question.pk] = spec
-    ready = set(recordings([spec.group for spec in specs.values()]).values_list("group", "pk"))
+    ready = {
+        (group, fingerprint): timing
+        for group, fingerprint, timing in recordings([spec.group for spec in specs.values()]).values_list(
+            "group", "pk", "timing",
+        )
+    }
     can_prepare = on_demand_enabled() and generation_authorization_available(user)
     result = {}
     for pk, spec in specs.items():
         if (spec.group, spec.fingerprint) in ready:
+            # The same player survives answer reveal. Send offsets, never the transcript, with the MP3.
+            starts = [word[1] for turn in ready[spec.group, spec.fingerprint] for word in turn]
             result[pk] = {
                 "ready": True, "fingerprint": spec.fingerprint,
                 "url": reverse("study:co_audio", args=[pk, spec.fingerprint]),
+                "word_starts": json.dumps(starts, separators=(",", ":")) if starts else "",
             }
         elif can_prepare:
             result[pk] = {

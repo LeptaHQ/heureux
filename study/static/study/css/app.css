@@ -8599,7 +8599,7 @@ a.qrow:focus-visible {
   background: var(--primary);
   color: var(--primary-ink);
 }
-.audio-pin-dialog__submit [hidden] {
+.audio-pin-dialog .form-dialog__actions [hidden] {
   display: none;
 }
 .confirm-dialog {

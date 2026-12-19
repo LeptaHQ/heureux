@@ -300,7 +300,7 @@ def generate_prepared(fingerprint, *, pin=None, actor=None, refresh=False, voice
     timing = []
     try:
         threading.Thread(target=_renew_recording, args=(claim, finished), daemon=True).start()
-        if recording.target_group and not spec.dialogue:
+        if recording.target_group:
             audio, timing = synthesize(spec, timing=True)
         else:
             audio = synthesize(spec)

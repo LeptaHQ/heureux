@@ -51,10 +51,11 @@ def upstream(audio=AUDIO, content_type="audio/mpeg", status=200, headers=None):
     )
 
 
-def timed_upstream(text):
+def timed_upstream(text, *, dialogue=False):
     characters = list(text)
     body = json.dumps({
         "audio_base64": base64.b64encode(AUDIO).decode(),
+        **({"voice_segments": []} if dialogue else {}),
         "alignment": {
             "characters": characters,
             "character_start_times_seconds": [index * 0.05 for index in range(len(characters))],

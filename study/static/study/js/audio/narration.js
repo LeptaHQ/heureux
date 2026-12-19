@@ -119,6 +119,16 @@
     utterance.rate = item.rate;
     utterance.pitch = 1;
     if (item.voice) utterance.voice = item.voice;
+    if (item.options.onboundary) {
+      var boundary = function (offset) {
+        if (current !== item || item.utteranceId !== id || item.state !== "playing") return;
+        item.options.onboundary(item.parts, item.index, offset);
+      };
+      utterance.onstart = function () { boundary(null); };
+      utterance.onboundary = function (event) {
+        if (event.name !== "sentence") boundary(event.charIndex);
+      };
+    }
     utterance.onend = function () {
       if (current !== item || item.utteranceId !== id || item.state !== "playing") return;
       item.index += 1;

@@ -90,6 +90,10 @@ def _studio_routes(base, publication, task_slug, name):
 
 urlpatterns = [
     path(
+        "comprehension/orale/tests/<slug:test_slug>/audios/",
+        audio.co_audio_playlist, name="co_audio_playlist",
+    ),
+    path(
         "comprehension/orale/audio/<int:question_id>/<str:fingerprint>/preparer/",
         audio.co_audio_prepare, name="co_audio_prepare",
     ),

@@ -52,7 +52,7 @@
   initPreference("layout", ["auto", "mobile", "tablet"]);
   initPreference("readerSize", ["normal", "small", "large", "xl"]);
   initPreference("readerSpacing", ["normal", "compact", "wide"]);
-  initPreference("readerAudio", ["word", "sentence"]);
+  initPreference("readerAudio", root.hasAttribute("data-co-listening") ? ["sentence", "word"] : ["word", "sentence"]);
   initPreference("readerEdges", ["on", "off"]);
   initPreference("readerResume", ["last", "start"]);
 

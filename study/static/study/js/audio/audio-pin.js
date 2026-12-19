@@ -395,6 +395,53 @@
     });
   }
 
+  // Authorization belongs only to this list. Each question still goes through
+  // the ordinary server-side permission, quota, cache and spending checks.
+  window.HeureuxPrepareListening = async function (test, missing, signal, progress) {
+    var characters = 0;
+    var questions = missing.map(function (item) {
+      if (!Number.isInteger(item.number) || item.number < 1 ||
+          !Number.isInteger(item.characters) || item.characters < 1 ||
+          typeof item.prepare_url !== "string" ||
+          !/^\/comprehension\/orale\/audio\/\d+\/[a-f0-9]{64}\/preparer\/$/.test(item.prepare_url)) {
+        throw new Error("La liste des questions à préparer est invalide.");
+      }
+      characters += item.characters;
+      return {number: item.number, url: item.prepare_url};
+    });
+    var credentials = await requestAuthorization("", signal, {
+      title: test + " · Préparer et écouter",
+      description: questions.length + (questions.length === 1 ? " audio manquant" : " audios manquants") +
+        " · " + characters + " caractères au maximum. Seuls les nouveaux enregistrements consomment des crédits ElevenLabs.",
+      download: true,
+      action: "Autoriser et générer l'audio"
+    }, undefined, dialog && dialog.hasAttribute("data-audio-admin"));
+    if (!credentials) throw cancelled();
+    var csrf = document.querySelector("[name=csrfmiddlewaretoken]");
+    for (var i = 0; i < questions.length; i++) {
+      if (signal.aborted) throw cancelled();
+      var question = questions[i];
+      progress(question.number, i + 1, questions.length);
+      var response, data;
+      try {
+        response = await fetch(question.url, {
+          method: "POST", credentials: "same-origin", redirect: "error", signal: signal,
+          headers: {"Content-Type": "application/json", "X-CSRFToken": csrf.value},
+          body: JSON.stringify({confirm_cost: true, ...credentials})
+        });
+        data = await response.json();
+      } catch (error) {
+        if (signal.aborted) throw cancelled();
+        throw new Error("Question " + question.number + " : préparation non confirmée. " +
+          "Vérifiez la consommation ElevenLabs avant de relancer.");
+      }
+      if (!response.ok || !data || data.state !== "ready") {
+        throw new Error("Question " + question.number + " : " +
+          (data && data.message || "préparation non confirmée. Vérifiez la consommation ElevenLabs avant de relancer."));
+      }
+    }
+  };
+
   window.HeureuxAudioRequest = function (url, options, prompt) {
     if (new URL(url, location.href).origin !== location.origin) {
       return Promise.reject(new Error("La demande audio doit rester sur ce site."));

@@ -106,8 +106,14 @@
       return;
     }
     var nodes = Array.from(player.querySelectorAll("[data-co-audio-text]"));
+    var follow;
     var state;
     function sync(value) {
+      if (value === "playing" && state !== "paused") {
+        var transcript = openListeningTranscript(player);
+        if (transcript) follow = deviceReading(transcript);
+      }
+      if (follow && value !== "playing" && value !== "paused") paint.clear();
       state = value;
       syncListening(player, button, value === "playing", value === "paused");
       player.querySelector("[data-eo3-restart]").disabled = value === "stopped" || value === "error";
@@ -118,6 +124,9 @@
       handle: narrator.start({
         source: "comprehension-audio", inline: true, text: nodes.map(narrator.nodeText), nodes: nodes,
         rate: selectedRate(player), onstate: sync,
+        onboundary: function (parts, index, offset) {
+          if (follow) follow(parts, index, offset);
+        },
         onstatus: function (text) { announce(player, text, state === "error"); },
         onstop: function () {
           devicePlayback = null;
@@ -188,7 +197,7 @@
 
   function sentenceMode() {
     var root = document.documentElement;
-    return root.dataset.readerAudio === "sentence" && root.matches('[data-theme|="reader"]');
+    return root.dataset.readerAudio === "sentence" && root.matches('[data-co-listening], [data-theme|="reader"]');
   }
 
   function normalize(word) {
@@ -275,30 +284,87 @@
     return scope;
   }
 
+  function listeningTranscript(player) {
+    if (!paint || !player.hasAttribute("data-co-audio-reader")) return null;
+    return player.parentElement.querySelector("[data-co-transcript]");
+  }
+
+  function openListeningTranscript(player) {
+    var transcript = listeningTranscript(player);
+    if (transcript) {
+      // Scrolling back to Play shouldn't suppress following the first words.
+      userScrolledAt = 0;
+      transcript.open = true;
+    }
+    return transcript;
+  }
+
+  function listeningWords(transcript, bySentence) {
+    return Array.from(transcript.querySelectorAll("[data-co-spoken]")).flatMap(function (field) {
+      return textTokens(field, true, bySentence);
+    });
+  }
+
+  function deviceReading(transcript) {
+    var words = listeningWords(transcript, true);
+    var chunks;
+    return function (parts, index, offset) {
+      // Speech offsets restart at zero for every utterance, including after a pause.
+      if (!chunks) {
+        var cursor = 0;
+        chunks = parts.map(function (part) {
+          return Array.from(part.matchAll(WORD), function (match) {
+            return { start: match.index, entry: words[cursor++] };
+          });
+        });
+      }
+      var chunk = chunks[index];
+      var word = offset === null ? chunk[0] : chunk.findLast(function (item) { return item.start <= offset; });
+      if (!word || !word.entry) return;
+      // Voices without word boundaries can still follow the current sentence.
+      showReading(word.entry, false, offset === null || sentenceMode());
+    };
+  }
+
   function buildReadAlong(audio) {
     var state = readAlong.get(audio);
     var bySentence = sentenceMode();
     if (state && !state.dirty && state.bySentence === bySentence) return state;
-    var paragraphs;
-    try { paragraphs = JSON.parse(audio.dataset.eo3Timing || "[]"); } catch (error) { paragraphs = []; }
     var player = audio.closest("[data-eo3-player]");
+    var transcript = listeningTranscript(player);
+    if (!transcript && !audio.dataset.eo3Timing) return null;
+    var timing;
+    try { timing = JSON.parse(audio.dataset.coStarts || audio.dataset.eo3Timing || "[]"); } catch (error) { timing = []; }
     var writing = player.hasAttribute("data-timed-response");
-    var scope = writing ? document.getElementById(player.id + "-text") : readingScope(player);
+    var scope = transcript || (writing ? document.getElementById(player.id + "-text") : readingScope(player));
     var subject = writing ? player.closest("[data-ee2-audio-scope]") : scope;
     var prompt = subject && subject.querySelector("[data-eo3-read-prompt]");
-    var fields = !scope ? [] : writing ? [scope] : Array.from(scope.querySelectorAll("[data-response-field]"));
+    var fields = !scope ? [] : (writing || transcript) ? [scope] : Array.from(scope.querySelectorAll("[data-response-field]"));
     var entries = [];
-    if (scope && Array.isArray(paragraphs) && paragraphs.length > 1) {
-      if (prompt) align(paragraphs[0], textTokens(prompt, writing, bySentence), entries);
+    var estimated = false;
+    if (transcript) {
+      entries = listeningWords(transcript, bySentence);
+      estimated = timing.length !== entries.length;
+      // Older MP3s have no alignment. Weight their progress by word length without re-synthesizing.
+      var weight = 0;
+      entries.forEach(function (entry, index) {
+        entry.start = estimated ? weight : timing[index];
+        weight += entry.word.length + 2;
+      });
+      if (estimated) entries.forEach(function (entry) { entry.start /= weight; });
+    } else if (scope && Array.isArray(timing) && timing.length > 1) {
+      if (prompt) align(timing[0], textTokens(prompt, writing, bySentence), entries);
       var tokens = [];
       fields.forEach(function (field) {
         tokens = tokens.concat(textTokens(field, writing, bySentence));
       });
-      align([].concat.apply([], paragraphs.slice(1)), tokens, entries);
+      align([].concat.apply([], timing.slice(1)), tokens, entries);
     }
     entries.sort(function (a, b) { return a.start - b.start; });
     state = state || { frame: 0 };
     state.entries = entries;
+    state.estimated = estimated;
+    state.transcript = transcript;
     state.current = -1;
     state.bySentence = bySentence;
     state.dirty = false;
@@ -336,12 +402,13 @@
   }
 
   function updateReading(audio) {
-    if (!paint || !audio.dataset.eo3Timing || active !== audio || audio.ended) return;
-    if (!readAlongOn()) { clearReading(audio); return; }
+    if (!paint || active !== audio || audio.ended) return;
     var state = buildReadAlong(audio);
+    if (!state) return;
+    if (!state.transcript && !readAlongOn()) { clearReading(audio); return; }
     var entries = state.entries;
     if (!entries.length) { paint.clear(); return; }
-    var now = audio.currentTime * 1000;
+    var now = state.estimated ? audio.currentTime / audio.duration : audio.currentTime * 1000;
     var low = 0;
     var high = entries.length - 1;
     var found = -1;
@@ -352,13 +419,16 @@
     if (found === state.current) return;
     state.current = found;
     if (found < 0) { paint.clear(); return; }
-    var entry = entries[found];
-    var range = entry.sentence || entry.range;
+    showReading(entries[found], audio.paused, state.bySentence);
+  }
+
+  function showReading(entry, paused, bySentence) {
+    var range = bySentence && entry.sentence ? entry.sentence : entry.range;
     if (!paint.has(range)) {
       paint.clear();
       paint.add(range);
     }
-    if (audio.paused || Date.now() - userScrolledAt < 4000) return;
+    if (paused || Date.now() - userScrolledAt < 4000) return;
     var rect = range.getBoundingClientRect();
     if (entry.sentence && rect.height > window.innerHeight * 0.65 - 80) {
       rect = entry.range.getBoundingClientRect();
@@ -374,6 +444,7 @@
 
   function trackReading(audio) {
     var state = readAlong.get(audio) || buildReadAlong(audio);
+    if (!state) return;
     cancelAnimationFrame(state.frame);
     (function tick() {
       updateReading(audio);
@@ -413,8 +484,9 @@
         if (sentenceMode()) updateReading(audio);
       });
       audio.addEventListener("seeked", function () { updateReading(audio); });
-      audio.addEventListener("ended", function () { clearReading(audio); });
+      audio.addEventListener("ended", function () { finishReading(audio); });
       audio.addEventListener("error", function () {
+        finishReading(audio);
         syncToggles(audio);
         announce(audio.closest("[data-eo3-player]"),
           "Lecture indisponible. Rechargez la page pour vérifier la version de la réponse, puis réessayez.", true);
@@ -442,6 +514,12 @@
     });
   }
 
+  function finishReading(audio) {
+    if (active !== audio) return;
+    clearReading(audio);
+    active = null;
+  }
+
   function stop() {
     if (active) {
       active.pause();
@@ -466,12 +544,13 @@
       active.pause();
       clearReading(active);
     }
+    var player = audio.closest("[data-eo3-player]");
+    if (active !== audio) openListeningTranscript(player);
     active = audio;
     syncToggles(audio);
     document.dispatchEvent(new CustomEvent("heureux:speech-start", {
       detail: { source: "eo3-narration" }
     }));
-    var player = audio.closest("[data-eo3-player]");
     announce(player, player.hasAttribute("data-co-recorded") ? "Lecture en français · ElevenLabs." : "Lecture de la réponse française.");
   }, true);
 
@@ -647,6 +726,7 @@
     }
     if (button.hasAttribute("data-co-audio-stop")) {
       audio.pause();
+      finishReading(audio);
       audio.currentTime = 0;
       syncToggles(audio);
       announce(owner, "Lecture arrêtée.");

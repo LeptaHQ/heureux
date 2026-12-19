@@ -592,6 +592,19 @@ Preparation requires `FRENCH_AUDIO_ENABLED`, `FRENCH_AUDIO_GENERATION_ENABLED`,
 also need `ADMIN_PIN`.
 Turning off generation or removing the key or PIN does not disable saved audio.
 
+**Télécharger et écouter le test** on a CO test page checks all published
+questions, even during a shorter practice attempt. The confirmation dialog
+shows the number of missing recordings and their maximum total characters.
+Confirm once for that list (learners enter the PIN). Heureux prepares one
+question at a time, checking authorization, cache, daily limit and budget
+before each new recording. Stopping, leaving the page or encountering an
+error stops further requests. A request already sent can still be billed.
+Check uncertain charges before restarting; the next click checks the cache
+again. Recordings are saved on Heureux, not as an offline download.
+Playback follows question order at 1.25× by default. With generation disabled,
+only saved questions play. The control is unavailable during a simulation
+of that test.
+
 The listening library uses the shared five-test batches. **Quick review** shows
 the notebook’s English topics, French cues and listening tips. Each row opens
 the question without scoring or changing the current practice attempt.
@@ -602,7 +615,13 @@ current practice attempt and clears practice progress and completion, keeping
 past results and both kinds of bookmarks.
 
 Listening practice and review default to **1.25×**. Learners can adjust the
-speed from the player’s speed menu.
+speed from the player’s speed menu. After an answer is revealed, Play opens
+the French transcript and highlights the current sentence by default, including
+spoken choices. Select **Mot par mot** in the Reader settings to follow
+individual words instead. New recordings use word timestamps from the same
+ElevenLabs dialogue request. Older recordings without timestamps use estimated
+timing; they are not regenerated. Device voices without word boundaries
+always highlight the current sentence.
 
 **Simulation** starts from the test or **Simulation → Compréhension orale**.
 Each question allows one full playback at normal speed, even after a refresh.
@@ -742,12 +761,14 @@ approval, an operator can enable `FRENCH_AUDIO_GENERATION_ENABLED=True` and set 
 finite positive `FRENCH_AUDIO_CHARACTER_BUDGET`. This is a **lifetime input
 character ceiling**, including the sample and failed/uncertain attempts, not a
 currency estimate or daily reset. Model pricing/multipliers still apply at
-ElevenLabs. Web requests cannot raise or reset it. Each new recording needs
-its own explicit cost confirmation. Pressing Play alone never spends credits.
+ElevenLabs. Web requests cannot raise or reset it. New recordings require
+explicit cost confirmation, individually or as a fixed CO test selection.
+Pressing Play alone never spends credits.
 
-For each **new** ElevenLabs recording, the signed-in admin clicks
+For each preparation, the signed-in admin clicks
 **Télécharger l’audio** in the confirmation dialog without entering a PIN.
-Learners enter the separate `ADMIN_PIN` in a masked dialog each time. Leaving
+Learners enter the separate `ADMIN_PIN` in a masked dialog. The PIN stays
+in memory only for the confirmed operation, never for later actions. Leaving
 it empty blocks learner generation, not cached playback. Incorrect attempts
 use the database-backed IP/account throttles. The PIN is never included in a
 URL, saved in an audio record, rendered in HTML or sent to ElevenLabs.

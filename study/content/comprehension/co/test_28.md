@@ -41,7 +41,7 @@ The Série 13 screen recording is silent. The practice voices read the expanded 
 
 **Q28–Q33.** Q28 reads *De Rochebelle* for the school named “de Rochebel” in Sainte-Foy. The repeated start of the sentence about the study has been joined into one sentence. Q30’s *Titouan Lamazou* follows Test 22 Q30. Test 16 Q32 helps recover *le canal de l’Ourcq* and *étudiants fauchés* in Q32. In Q33 D, the words on screen are *sait combien peut lui être utile*. The practice choice adds *il* to complete the sentence. The missing subject is uncertain.
 
-**Q34–Q39.** Q34 follows the card heading even though the question in the transcript has no number. Q35’s opening about a trial at a newspaper follows Test 10 Q34. Test 8 Q37 confirms *remettre les pendules à l’heure*. Q38 keeps the displayed *projets militaires*. *Projets miniers* would fit the context but isn’t confirmed by the other versions. Neither reading is needed to answer. Test 22 Q39 supports *captiver son public* and the spelling *Jean-Pierre Couteron*.
+**Q34–Q39.** Q34 follows the card heading even though the question in the transcript has no number. Q35’s opening about a trial at a newspaper follows Test 10 Q34. Test 8 Q37 confirms *remettre les pendules à l’heure*. Q38 reads *projets miniers* (“mining projects”), as in Test 39 Q38, rather than the displayed *projets militaires*. Test 22 Q39 supports *captiver son public* and the spelling *Jean-Pierre Couteron*.
 
 </details>
 
@@ -171,7 +171,7 @@ The Série 13 screen recording is silent. The practice voices read the expanded 
 
 **Journaliste :** Le Plan Nord mise aussi sur l’appui des populations locales, notamment celui des Inuits et des Amérindiens que l’on va former aux nouveaux emplois. Certaines nations, comme celle des Inuits, ont des réticences. Ce conseiller juridique milite pour que son peuple et le gouvernement du Québec signent une entente pour sortir les Autochtones de leur dépendance économique.
 
-**Conseiller juridique :** De toute évidence, les retombées économiques pour les communautés autochtones des Inuits ne seront pas là, tout simplement. Mais je pense que c’est une responsabilité du gouvernement, de l’État québécois également, de s’assurer que les jeunes Inuits soient formés et qu’ils aient accès à des jobs valorisants dans le cadre des projets militaires.
+**Conseiller juridique :** De toute évidence, les retombées économiques pour les communautés autochtones des Inuits ne seront pas là, tout simplement. Mais je pense que c’est une responsabilité du gouvernement, de l’État québécois également, de s’assurer que les jeunes Inuits soient formés et qu’ils aient accès à des jobs valorisants dans le cadre des projets miniers.
 
 **Journaliste :** Certains environnementalistes ont des réserves face à ce plan qui va faciliter l’exploitation de zones jusque-là vierges.
 
@@ -184,7 +184,7 @@ The Série 13 screen recording is silent. The practice voices read the expanded 
 
 **Reporter:** The Plan Nord also counts on support from local communities, particularly the Inuit and First Nations people who are to be trained for the new jobs. Some nations, including the Inuit, have reservations. This legal adviser is pressing for his people and the Quebec government to sign an agreement to help Indigenous people gain economic independence.
 
-**Legal adviser:** Clearly, the economic benefits for Indigenous Inuit communities simply won’t be there. But I think the government, the Quebec government, also has a responsibility to make sure young Inuit receive training and have access to rewarding jobs on military projects.
+**Legal adviser:** Clearly, the economic benefits for Indigenous Inuit communities simply won’t be there. But I think the government, the Quebec government, also has a responsibility to make sure young Inuit receive training and have access to rewarding jobs on mining projects.
 
 **Reporter:** Some environmentalists have reservations about the plan because it will make it easier to develop previously untouched areas.
 

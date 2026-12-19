@@ -33,9 +33,9 @@ The Série 27 screen recording has no audio track. Practice voices read the Fren
 
 **Q15–Q23.** Q15 keeps the displayed train number *8-1791*. Q18 addresses Malo but then asks what Malo proposes. The practice question asks about the first speaker, who actually makes the invitation. Q19 restores *Qu’ont fait ces personnes ?* Q20 keeps the name *Blanche Maison* as printed. Test 25 Q21 clarifies the broken ending: *la neige a interrompu le trafic*. Q22’s *Saint-Mandé*, *revenu* and *est-elle difficile* are likely readings. Test 4 Q23 confirms *le meilleur chasseur*.
 
-**Q24–Q28.** Q24 reads *secteur textile* for a garbled phrase. The key applies to the original aim of Le Relais, while the question sounds more general. In Q25 the book title is restored, but the sentences about finding a path and about power break down. The double negative about power is as printed; don’t rely on it to decide what the author believes. Pauses mark gaps rather than invented endings. In Q26 the name before *utilise désormais* and part of the smartphone instructions are unclear. The reading keeps the reference to three minutes without guessing what the user does on the phone. Test 3 Q27 clarifies the reference to men and women. Q28 uses *De Rochebelle* for “Roosevelt” in the same Sainte-Foy report as Test 28 Q28. The pupil says *la nourriture mexicaine* on this card and *la nourriture, le choix* in the other version. It’s the study, not one pupil’s preferences, that answers the question.
+**Q24–Q28.** Q24 reads *secteur textile* for a garbled phrase. The key applies to the original aim of Le Relais, while the question sounds more general. In Q25 the book title is restored. Test 42 Q25 clarifies the author’s false start about power, *si ce n’est à perdre son temps* and the missing ending *je déteste les conflits*. In Q26 the name before *utilise désormais* and part of the smartphone instructions are unclear. The reading keeps the reference to three minutes without guessing what the user does on the phone. Test 3 Q27 clarifies the reference to men and women. Q28 uses *De Rochebelle* for “Roosevelt” in the same Sainte-Foy report as Test 28 Q28. The pupil says *la nourriture mexicaine* on this card and *la nourriture, le choix* in the other version. It’s the study, not one pupil’s preferences, that answers the question.
 
-**Q30–Q36.** Q30 uses *on a souhaité* for an unclear change of speaker or pronoun. Q31 uses the transition to adults from Tests 3 and 8 but keeps this version’s *difficultés fonctionnelles*. Q33’s name *Céline Carat* is uncertain. The lead-in to the graduate’s account and the question about *dualité* are reconstructed; the graduate’s name is unclear. Q34’s opening, the interviewer’s question and the final condition are practice reconstructions. In Q35, Tests 3 and 6 confirm *la moitié de la population*. This version has different choices. In Q36 the description of changing cultural references is approximate.
+**Q30–Q36.** Q30 follows Test 42 Q30 for *on souhaite leur donner* but keeps this card’s closing words, *mais les convertir*. Q31 uses the transition to adults from Tests 3 and 8 but keeps this version’s *difficultés fonctionnelles*. Q33’s name *Céline Carat* is uncertain. The lead-in to the graduate’s account and the question about *dualité* are reconstructed; the graduate’s name is unclear. Q34’s opening, the interviewer’s question and the final condition are practice reconstructions. In Q35, Tests 3 and 6 confirm *la moitié de la population*. This version has different choices. In Q36 the description of changing cultural references is approximate.
 
 **Q37–Q39.** The shoe rental card is Q37, not 33. Tests 3 and 4 help restore the rental terms and question. In Q38 the repeated line about acoustics is read once and two disconnected fragments are omitted. The wording of the choices in Q35 and Q38 goes a little further than the speakers do; the explanations distinguish the closest answer from what is said outright. The cultural venues card is Q39, not 38. The separate *merci* after the question isn’t part of the reading.
 
@@ -692,7 +692,7 @@ The Série 27 screen recording has no audio track. Practice voices read the Fren
 <details lang="fr" markdown="1">
 <summary>Transcription française · passages reconstitués</summary>
 
-**Porte-parole :** Les consommateurs sont de plus en plus conscients de l’impact qu’ils ont sur l’environnement. On a souhaité leur donner une information pertinente pour qu’ils puissent, à travers leurs actes de consommation quotidiens, réduire leur impact carbone. Ils n’oublient pas que l’agriculture peut générer jusqu’à la moitié du CO2 dans les entreprises. On va dire que c’est l’ADN de notre entreprise qui a été, depuis le départ, de pousser la consommation responsable. Pousser la consommation responsable, c’est non seulement faire une sélection des producteurs les plus engagés, mais aussi donner les moyens aux consommateurs de faire le choix le plus éthique. C’est à travers ce genre d’informations qu’on va pouvoir non seulement sensibiliser les consommateurs, mais les convertir.
+**Porte-parole :** Les consommateurs sont de plus en plus conscients de l’impact qu’ils ont sur l’environnement. On souhaite leur donner une information pertinente pour qu’ils puissent, à travers leurs actes de consommation quotidiens, réduire leur impact carbone. Ils n’oublient pas que l’agriculture peut générer jusqu’à la moitié du CO2 dans les entreprises. On va dire que c’est l’ADN de notre entreprise qui a été, depuis le départ, de pousser la consommation responsable. Pousser la consommation responsable, c’est non seulement faire une sélection des producteurs les plus engagés, mais aussi donner les moyens aux consommateurs de faire le choix le plus éthique. C’est à travers ce genre d’informations qu’on va pouvoir non seulement sensibiliser les consommateurs, mais les convertir.
 
 **Question 30.** Quel est l’objectif de cette entreprise ?
 
@@ -701,7 +701,7 @@ The Série 27 screen recording has no audio track. Practice voices read the Fren
 <details lang="en" markdown="1">
 <summary>English translation · includes reconstructed wording</summary>
 
-**Company representative:** Consumers are increasingly aware of their impact on the environment. We wanted to give them relevant information so they could reduce their carbon footprint through their everyday purchases. They bear in mind that agriculture can account for up to half of companies’ carbon dioxide emissions. You could say that encouraging responsible consumption has been in our company’s DNA from the start. Encouraging responsible consumption means not only selecting the most committed producers but also giving consumers the means to make the most ethical choice. With this kind of information we’ll be able not only to raise consumers’ awareness but to win them over.
+**Company representative:** Consumers are increasingly aware of their impact on the environment. We want to give them relevant information so they can reduce their carbon footprint through their everyday purchases. They bear in mind that agriculture can account for up to half of companies’ carbon dioxide emissions. You could say that encouraging responsible consumption has been in our company’s DNA from the start. Encouraging responsible consumption means not only selecting the most committed producers but also giving consumers the means to make the most ethical choice. With this kind of information we’ll be able not only to raise consumers’ awareness but to win them over.
 
 **Question 30.** What is this company’s objective?
 
@@ -1016,7 +1016,7 @@ The Série 27 screen recording has no audio track. Practice voices read the Fren
 
 **Journaliste :** Le titre du livre, c’est « Tous les hommes n’habitent pas le monde de la même façon ». Ça raconte les différentes manières d’être au monde. Quelle est la vôtre ?
 
-**Auteur :** J’ai commencé par tâtonner. J’ai ensuite essayé de trouver un chemin qui soit… Je n’ai pas trop peur… Quelque chose qui serait bienveillant. Je suis toujours allé vers quelque chose qui était compréhensible, où je savais qu’il n’y avait pas de combat inutile. Le pouvoir n’est pas un truc qui ne sert absolument à rien. C’est juste… à faire de son temps… Et essayer d’aller vers quelque chose de… Maintenant, moi, j’ai une obsession de la douceur. J’adore me battre, s’il le faut, mais je déteste…
+**Auteur :** J’ai commencé par tâtonner. J’ai ensuite essayé de trouver un chemin qui soit… où j’ai pas trop peur, quelque chose de… ce serait bienveillant. Je suis toujours allé vers quelque chose qui était compréhensible, où je savais qu’il n’y avait pas de combat inutile, que le pouvoir n’est pas un truc… ne sert absolument à rien si ce n’est à perdre son temps. Et essayer d’aller vers quelque chose de… de doux, quoi. Moi, j’ai une obsession de la douceur. J’adore me battre, s’il le faut, mais je déteste les conflits.
 
 **Question 25.** Qu’explique l’auteur ?
 
@@ -1027,7 +1027,7 @@ The Série 27 screen recording has no audio track. Practice voices read the Fren
 
 **Interviewer:** The title of the book is “Not Everyone Lives in the World the Same Way.” It’s about different ways of being in the world. What’s yours?
 
-**Author:** I started out feeling my way. Then I tried to find a path that would be… I’m not too afraid… Something that would be kind. I always went towards something I could understand, where I knew there’d be no pointless fighting. Power isn’t something that serves absolutely no purpose. It’s just… to do with one’s time… And trying to move towards something… Now, I’m obsessed with gentleness. I love to fight if I have to, but I hate…
+**Author:** I started out feeling my way. Then I tried to find a path that would be… where I wouldn’t be too afraid, something… something kind. I always went towards something I could understand, where I knew there’d be no pointless fighting, that power isn’t something… it’s no use at all except to waste your time. And to try to move towards something… something gentle, you know. I’m obsessed with gentleness. I love to fight if I have to, but I hate conflict.
 
 **Question 25.** What does the author explain?
 
@@ -1047,7 +1047,7 @@ The Série 27 screen recording has no audio track. Practice voices read the Fren
 
 **A.** *La douceur* sounds close, but *toute forme* is absolute. He explicitly leaves room to fight when he has to and doesn’t discuss every form of violence.
 
-**B.** He looks for a path with no *combat inutile*, no pointless fight. He’ll still fight *s’il le faut*, if he has to. **What he objects to is a clash that gets you nowhere.** That’s what *stérilité* means here: nothing useful comes of it.
+**B.** He’ll fight *s’il le faut* (“if he has to”), but he wants to avoid a *combat inutile* (“a pointless fight”). So when he says *je déteste les conflits*, think of an argument that wastes everyone’s time. **Nothing useful comes of it.** That’s what *la stérilité des affrontements* means here.
 
 **C.** *Me battre, s’il le faut* shows he’s willing to get involved when it matters. He doesn’t say he’ll always stay neutral.
 

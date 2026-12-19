@@ -4,6 +4,13 @@
 
 Listen once before opening the transcript. Pick A, B, C or D and try to name the phrase that convinced you. When we review the answer, compare that phrase with the wording of the correct choice.
 
+<details markdown="1">
+<summary>About the practice readings</summary>
+
+In Q17 the reply to *Comment tu as trouvé ce stage ?* starts mid-sentence on the card. Test 42 Q17 supplies the missing words: *Par un ami de mon père* (“Through a friend of my father’s”).
+
+</details>
+
 ## Test 2 · Quick review
 
 <details markdown="1">
@@ -1683,7 +1690,7 @@ Not only is the population growing because people are moving there from other pa
 
 **Autre personne :** Toi qui adores les chiffres, c’est super. Comment tu as trouvé ce stage ?
 
-**Jeune femme :** … de mon père. Il travaille là-bas.
+**Jeune femme :** Par un ami de mon père. Il travaille là-bas.
 
 **Question 17.** Pourquoi ce stage intéresse-t-il la jeune femme ?
 
@@ -1704,7 +1711,7 @@ Not only is the population growing because people are moving there from other pa
 
 **Other speaker:** That’s great for you, since you love numbers! How did you find this internship?
 
-**Young woman:** … my father. He works there.
+**Young woman:** Through a friend of my father’s. He works there.
 
 **Question 17.** Why is the young woman interested in this internship?
 
@@ -1750,7 +1757,7 @@ Not only is the population growing because people are moving there from other pa
 
 **Listen on both sides of *mais*.** *Assez loin… mais je suis super contente.* The distance hasn’t put her off. *Pas beaucoup… mais ce sera une bonne expérience.* The pay isn’t the attraction either. Now listen for what makes the work worthwhile: statistics for someone who loves numbers.
 
-**Whose question are you answering?** The friend asks *Comment tu as trouvé ce stage ?* (“How did you find it?”). The test asks *Pourquoi ce stage l’intéresse-t-il ?* (“Why is she interested?”). Even if the last reply is hard to catch, you already have the reason.
+**Whose question are you answering?** *Comment tu as trouvé ce stage ?* asks **how** she found it: through a friend of her father’s. The test asks **why** she wants it. Go back one line: *Toi qui adores les chiffres…*
 
 ## Test 2 · Q16 — Un chef à la maison
 

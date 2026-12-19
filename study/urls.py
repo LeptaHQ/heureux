@@ -369,6 +369,11 @@ urlpatterns = [
         name="comprehension_oral_test_completion",
     ),
     path(
+        "comprehension/orale/tests/<slug:test_slug>/seances/supprimer/",
+        views.listening_session_delete,
+        name="listening_session_delete",
+    ),
+    path(
         "comprehension/orale/tests/<slug:test_slug>/commencer/",
         views.comprehension_start,
         {"mode": "orale"},

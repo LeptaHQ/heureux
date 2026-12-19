@@ -996,7 +996,7 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.page.get_by_role("button", name="Suivante").click()
         expect(self.page.locator("h1")).to_have_text("Question 2")
         self.page.get_by_role("link", name="Compréhension orale", exact=True).click()
-        row.get_by_role("button", name="Reprendre · Q2").click()
+        row.get_by_role("link", name="Reprendre · Q2").click()
         expect(self.page.locator("h1")).to_have_text("Question 2")
         expect(play).to_be_enabled()
         expect(self.page.locator(".co-feedback")).to_have_count(0)

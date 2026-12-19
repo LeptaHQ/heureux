@@ -2,14 +2,22 @@
 {% block title %}Simulation · Compréhension orale · Heureux{% endblock %}
 {% block listening %}
   <header class="sim-head">
-    <h1>Choisir un test</h1>
+    <h1>{% if test %}{{ test.title }}{% else %}Choisir un test{% endif %}</h1>
     <p class="muted">35 min · Une seule écoute à vitesse normale par question. Répondez dans l’ordre, sans retour en arrière. Correction à la fin.</p>
   </header>
-  {% if total %}
-    <div class="collection-toolbar">
-      {% include "study/shared/partials/subject_directory_search.html" with search_url=request.path search_label="Rechercher un test" %}
+  {% if test %}
+    <div class="co-actions">
+      {% include "study/comprehension/co/partials/simulation_action.html" %}
+      <a class="btn btn--sm" href="{% url 'study:listening_simulation' %}">Choisir un autre test</a>
     </div>
-    {% include "study/shared/partials/subject_directory_filters.html" %}
+    {% include "study/comprehension/co/partials/history.html" %}
+  {% else %}
+    {% if total %}
+      <div class="collection-toolbar">
+        {% include "study/shared/partials/subject_directory_search.html" with search_url=request.path search_label="Rechercher un test" %}
+      </div>
+      {% include "study/shared/partials/subject_directory_filters.html" %}
+    {% endif %}
+    {% include "study/comprehension/co/partials/simulation_results.html" %}
   {% endif %}
-  {% include "study/comprehension/co/partials/simulation_results.html" %}
 {% endblock %}

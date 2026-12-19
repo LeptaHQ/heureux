@@ -16,7 +16,7 @@
   color: var(--co-teal);
   font-size: .78rem;
 }
-.co-heading, .co-history a, .co-position > div:first-child {
+.co-heading, .co-position > div:first-child {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -39,7 +39,6 @@
   line-height: 1.4;
 }
 .co-cover section:last-of-type { text-align: right; }
-.co-history { margin-top: 1.5rem; }
 .co-actions { flex-wrap: wrap; }
 .co-practice label { display: flex; align-items: center; gap: .5rem; }
 .co-practice progress { max-width: 6rem; }
@@ -154,7 +153,6 @@
 }
 .co-track a > strong, .co-track a > .ui-icon { flex: none; }
 .co-track a > .ui-icon:first-child { color: var(--co-teal); }
-.co-track a > .ui-icon:last-child { margin-left: auto; }
 .co-track:is(:hover, :focus-within) { background: var(--co-tint); }
 @media (pointer: coarse) {
   .co-cover :is(.icon-button, .comprehension-completion-check),
@@ -182,11 +180,28 @@
   color: var(--text-soft);
 }
 .co .question-study__button:hover .question-study__icon { color: var(--warning); }
-.co-history a {
-  padding: .8rem .25rem;
+.co .lv-saved { margin-top: 1.5rem; }
+.co .lv-saved h2 { scroll-margin-top: 5rem; margin-bottom: .5rem; }
+.co .lv-saved ul { padding: 0; margin: 0; list-style: none; }
+.co .lv-saved li {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  padding-block: .45rem;
   border-bottom: 1px solid var(--border);
 }
-.co-history time { margin-right: auto; color: var(--text-soft); }
+.co .lv-saved li > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  flex: 1;
+  gap: .2rem .75rem;
+  font-size: .9rem;
+  font-variant-numeric: tabular-nums;
+}
+.co .lv-saved time { color: var(--text-soft); }
+.co .lv-saved form { margin: 0; }
+.co .lv-saved .icon-button { width: 2rem; height: 2rem; }
 
 .co-session { max-width: 48rem; margin-inline: auto; }
 .co-sheet .co-heading { flex-wrap: nowrap; margin-top: 0; }
@@ -391,9 +406,7 @@ html:not([data-theme|="reader"]) .co-map {
   .co-review :is(th, td) { padding: .65rem .8rem; border: 0; }
   .co-review tr { border-bottom: 1px solid var(--co-line); }
   .co-review td > span { display: block; font-size: .78rem; color: var(--text-soft); font-weight: 700; }
-  .co-history a { flex-wrap: wrap; gap: .4rem; }
-  .co-history time { width: 100%; }
-  .co-history strong { margin-left: auto; }
+  .co .lv-saved time { width: 100%; }
   .co-choice { font-size: 1rem; gap: .5rem; }
   .co-step .btn, .co-reveal .btn { min-height: 44px; }
 }

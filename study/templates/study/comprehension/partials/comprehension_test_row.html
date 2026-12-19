@@ -16,20 +16,18 @@ by the written and oral comprehension pages.
     </span>
     {% if listening %}
       <div class="ce-group-test-row__modes">
-        {% if test.active_simulation %}
-          <a class="btn btn--sm co-simulation-button"
-             href="{% url test.question_route test.slug test.active_simulation.pk test.active_simulation.current_question %}"
-             aria-label="Reprendre la simulation : {{ test.title }}">Reprendre</a>
-        {% elif test.active_question_count %}
-          <form method="post" action="{% url test.start_route test.slug %}">
-            {% csrf_token %}
-            <button class="btn btn--sm co-practice-button" name="action" value="continue"
-                    title="Réécoute et correction immédiate"
-                    aria-label="Pratique : {{ test.title }}{% if test.active_attempt %} · Continuer à la question {{ test.active_attempt.current_question }}{% endif %}">Pratique</button>
-            <button class="btn btn--sm co-simulation-button" name="action" value="simulation"
-                    title="35 min · Une écoute par question"
-                    aria-label="Simulation : {{ test.title }} · 35 min · Une écoute par question">Simulation</button>
-          </form>
+        {% if test.is_accessible and test.active_question_count %}
+          {% if not test.active_simulation %}
+            <form method="post" action="{% url test.start_route test.slug %}">
+              {% csrf_token %}
+              <button class="btn btn--sm co-practice-button" name="action" value="continue"
+                      title="Réécoute et correction immédiate"
+                      aria-label="Pratique : {{ test.title }}{% if test.active_attempt %} · Continuer à la question {{ test.active_attempt.current_question }}{% endif %}">Pratique</button>
+            </form>
+          {% endif %}
+          <a class="btn btn--sm co-simulation-button" href="{% url 'study:listening_simulation' %}?test={{ test.slug }}"
+             title="35 min · Une écoute par question"
+             aria-label="Simulation : {{ test.title }} · 35 min · Une écoute par question">Simulation</a>
         {% else %}
           <span class="table-cell-empty">—</span>
         {% endif %}

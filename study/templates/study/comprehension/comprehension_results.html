@@ -1,13 +1,20 @@
 {% extends "base.html" %}
 {% load static %}
 {% block page_styles %}
-  {% if test.mode == 'orale' %}<link rel="stylesheet" href="{% static 'study/css/listening.css' %}?v=19">{% endif %}
+  {% if test.mode == 'orale' %}<link rel="stylesheet" href="{% static 'study/css/listening.css' %}?v=20">{% endif %}
 {% endblock %}
 {% block title %}Résultats · {{ test.title }} · {{ test.mode_title }} · Heureux{% endblock %}
 
 {% block content %}
 <div class="ce-shell ce-results{% if test.mode == 'orale' %} co{% endif %}">
   <nav class="ce-breadcrumb" aria-label="Fil d’Ariane">
+    {% if attempt.is_simulation %}
+    <a href="{% url 'study:simulation' %}">Simulation</a>
+    <span aria-hidden="true">›</span>
+    <a href="{% url 'study:listening_simulation' %}">Compréhension orale</a>
+    <span aria-hidden="true">›</span>
+    <a href="{% url 'study:listening_simulation' %}?test={{ test.slug }}">{{ test.title }}</a>
+    {% else %}
     <a href="{% url 'study:dashboard' %}">Accueil</a>
     <span aria-hidden="true">›</span>
     <a href="{% url 'study:comprehension_hub' %}">Compréhension</a>
@@ -19,6 +26,7 @@
     {% endif %}
     <span aria-hidden="true">›</span>
     <a href="{% url test.detail_route test.slug %}">{{ test.title }}</a>
+    {% endif %}
     <span aria-hidden="true">›</span>
     <span>Résultats</span>
   </nav>
@@ -52,18 +60,24 @@
       </form>
       {% endif %}
       {% if test.is_active and test.is_published %}
+      {% if attempt.is_simulation %}
+      <a class="btn btn--primary" href="{% url 'study:listening_simulation' %}?test={{ test.slug }}">Refaire la simulation</a>
+      {% else %}
       <form method="post" action="{% url test.start_route test.slug %}">
         {% csrf_token %}
-        <input type="hidden" name="action" value="{% if attempt.is_simulation %}simulation{% else %}continue{% endif %}">
-        <button class="btn{% if not wrong_count or attempt.is_simulation %} btn--primary{% endif %}" type="submit">{% if attempt.is_simulation %}Refaire la simulation{% else %}Refaire le test{% if test.mode != 'orale' %} complet{% endif %}{% endif %}</button>
+        <input type="hidden" name="action" value="{% if test.mode == 'orale' %}restart{% else %}continue{% endif %}">
+        <button class="btn{% if not wrong_count %} btn--primary{% endif %}" type="submit">Refaire le test{% if test.mode != 'orale' %} complet{% endif %}</button>
       </form>
+      {% endif %}
       {% else %}
         <span class="ce-results-archived">Ce test n’est plus disponible et ne peut pas être recommencé.</span>
       {% endif %}
       {% if has_vocabulary %}
         <a class="btn" href="{% if test.mode == 'orale' %}{% url 'study:comprehension_oral_test_vocabulary' test.slug %}{% else %}{% url 'study:comprehension_test_vocabulary' test.slug %}{% endif %}">Pratiquer le vocabulaire</a>
       {% endif %}
-      {% if group_number %}
+      {% if attempt.is_simulation %}
+        <a class="btn" href="{% url 'study:listening_simulation' %}">Retour aux tests</a>
+      {% elif group_number %}
         <a class="btn" href="{% url test.group_route group_number %}">Retour au {{ test.group_label_lower }}</a>
       {% else %}
         <a class="btn" href="{% url test.overview_route %}">Retour aux tests</a>

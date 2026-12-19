@@ -39,7 +39,7 @@ from ..models import (
 from study.audio import listening
 from study.expression.subject_retries import subject_retry_key
 from study.review.progress import progress_summary
-from .simulation import listening_picker_context
+from .simulation import listening_picker_context, saved_session_context
 
 COMPREHENSION_GROUP_SIZE = 5
 WRITTEN_GROUP_COUNT = 8
@@ -654,16 +654,74 @@ def comprehension_oral_overview(request):
     )
 
 
+def _listening_history(request, test, *, simulation):
+    sessions = [attempt for attempt in test.user_attempts if attempt.is_simulation == simulation]
+    history = saved_session_context(request, sessions, lambda attempt: {
+        "id": attempt.pk, "created_at": attempt.started_at, "attempt": attempt,
+    })
+    page = history["saved_sessions_page"]
+    history["delete_url"] = reverse(
+        "study:listening_session_delete", args=[test.slug],
+        query={"seances": page.number} if page.number > 1 else None,
+    )
+    return history
+
+
 @require_GET
 @vary_on_headers("X-Requested-With")
 def listening_simulation(request):
-    tests = _comprehension_test_cards(request.user, mode=ComprehensionMode.ORALE, published_only=True)
-    context = listening_picker_context(request, [test for test in tests if test.active_question_count])
+    selected = request.GET.get("test")
+    tests = _comprehension_test_cards(
+        request.user, mode=ComprehensionMode.ORALE, published_only=True, slug=selected,
+    )
+    available = [test for test in tests if test.active_question_count]
+    if selected:
+        if not available:
+            raise Http404
+        test = available[0]
+        return render(request, "study/comprehension/co/simulation.html", {
+            "test": test, **_listening_history(request, test, simulation=True),
+        })
+    context = listening_picker_context(request, available)
     template = (
         "study/comprehension/co/partials/simulation_results.html" if request.headers.get("X-Requested-With") == "fetch"
         else "study/comprehension/co/simulation.html"
     )
     return render(request, template, context)
+
+
+def _posted_attempt_id(request, field):
+    values = request.POST.getlist(field)
+    if len(values) != 1:
+        raise Http404
+    value = values[0]
+    if not (0 < len(value) <= 18 and value.isascii() and value.isdecimal()):
+        raise Http404
+    return int(value)
+
+
+@require_POST
+@transaction.atomic
+def listening_session_delete(request, test_slug):
+    attempt_id = _posted_attempt_id(request, "simulation")
+    get_user_model().objects.select_for_update().get(pk=request.user.pk)
+    attempt = get_object_or_404(
+        ComprehensionAttempt.objects.select_for_update().select_related("test").defer("content_snapshot"),
+        pk=attempt_id, user=request.user, test__slug=test_slug, test__mode=ComprehensionMode.ORALE,
+    )
+    attempt.delete()
+    if not attempt.test.is_active or not attempt.test.is_published:
+        return redirect("study:comprehension_oral_overview")
+    query = {}
+    page = request.GET.get("seances", "")
+    if page.isdecimal():
+        query["seances"] = page
+    if attempt.is_simulation:
+        query["test"] = test_slug
+        return redirect(reverse("study:listening_simulation", query=query, fragment="lv-saved-title"))
+    return redirect(reverse(
+        "study:comprehension_oral_test", args=[test_slug], query=query, fragment="lv-saved-title",
+    ))
 
 
 @require_GET
@@ -769,7 +827,7 @@ def comprehension_test_detail(
                     "selected_choice_id",
                 )
             }
-            if progress_attempt
+            if progress_attempt and mode == ComprehensionMode.ECRITE
             else {}
         )
         question_list = list(question_qs.order_by("number"))
@@ -815,7 +873,11 @@ def comprehension_test_detail(
                 and bool(questions)
                 and listening.test_needs_preparation(test, request.user)
             ),
-            "attempt_history": test.completed_attempts[:6],
+            **(
+                _listening_history(request, test, simulation=False)
+                if mode == ComprehensionMode.ORALE
+                else {"attempt_history": test.completed_attempts[:6]}
+            ),
         },
     )
 
@@ -1331,8 +1393,12 @@ def comprehension_start(
     mode=ComprehensionMode.ECRITE,
 ):
     action = request.POST.get("action", "continue")
-    simulation = mode == ComprehensionMode.ORALE and action == "simulation"
-    if not simulation and action not in {"continue", "restart", "errors"}:
+    listening_test = mode == ComprehensionMode.ORALE
+    simulation = listening_test and action == "simulation"
+    resume = listening_test and action == "resume"
+    if len(request.POST.getlist("action")) > 1 or (
+        not simulation and not resume and action not in {"continue", "restart", "errors"}
+    ):
         return HttpResponseBadRequest("Action de test invalide.")
 
     with transaction.atomic():
@@ -1348,13 +1414,21 @@ def comprehension_start(
         active = ComprehensionAttempt.objects.select_for_update().filter(
             user=request.user, test=test, status=ComprehensionAttemptStatus.IN_PROGRESS,
         )
-        if mode == ComprehensionMode.ORALE:
+        if listening_test:
             exam = active.filter(is_simulation=True).first()
             if exam and not _expire_listening_simulation(exam):
                 return redirect(_comprehension_question_url(exam, exam.current_question))
         active_attempt = None if simulation else active.filter(is_simulation=False).first()
-        focused_snapshot = None
-        if action == "errors" and active_attempt is None:
+        saved = None
+        if resume:
+            saved = get_object_or_404(
+                ComprehensionAttempt.objects.select_for_update(),
+                pk=_posted_attempt_id(request, "attempt_id"), user=request.user, test=test,
+                is_simulation=False,
+                status__in=[ComprehensionAttemptStatus.IN_PROGRESS, ComprehensionAttemptStatus.ABANDONED],
+            )
+        content_snapshot = None
+        if action == "errors" and (listening_test or active_attempt is None):
             source_attempt_id = request.POST.get("attempt_id", "")
             if not source_attempt_id.isdecimal():
                 return HttpResponseBadRequest(
@@ -1371,6 +1445,7 @@ def comprehension_start(
                 pk=source_attempt_id,
                 user=request.user,
                 test=test,
+                is_simulation=False,
                 status=ComprehensionAttemptStatus.COMPLETED,
             )
             wrong_question_ids = set(
@@ -1387,26 +1462,31 @@ def comprehension_start(
             ]
             if not focused_questions:
                 return redirect(_comprehension_results_url(source_attempt))
-            focused_snapshot = {
+            content_snapshot = {
                 "practice_mode": "errors",
                 "source_attempt_id": source_attempt.pk,
                 "questions": focused_questions,
             }
-        if active_attempt is None or action == "restart":
-            content_snapshot = (
-                focused_snapshot
-                if focused_snapshot is not None
-                else _build_comprehension_test_snapshot(test)
-            )
-            questions = content_snapshot["questions"]
-            if not questions:
+        elif not resume and (active_attempt is None or action == "restart"):
+            content_snapshot = _build_comprehension_test_snapshot(test)
+            if not content_snapshot["questions"]:
                 return HttpResponseBadRequest("Ce test ne contient aucune question.")
-            if active_attempt:
-                active_attempt.status = ComprehensionAttemptStatus.ABANDONED
-                active_attempt.completed_at = timezone.now()
-                active_attempt.save(
-                    update_fields=["status", "completed_at", "updated_at"]
-                )
+
+        if active_attempt and (content_snapshot or (saved and saved != active_attempt)):
+            # Only one practice is current. Its answers and pinned questions stay
+            # with the stopped attempt, which CO history can activate again.
+            active_attempt.status = ComprehensionAttemptStatus.ABANDONED
+            active_attempt.completed_at = timezone.now()
+            active_attempt.save(update_fields=["status", "completed_at", "updated_at"])
+            active_attempt = None
+        if saved and active_attempt is None:
+            saved.status = ComprehensionAttemptStatus.IN_PROGRESS
+            saved.counts_for_progress = True
+            saved.completed_at = None
+            saved.save(update_fields=["status", "counts_for_progress", "completed_at", "updated_at"])
+            active_attempt = saved
+        elif content_snapshot:
+            questions = content_snapshot["questions"]
             active_attempt = ComprehensionAttempt.objects.create(
                 user=request.user,
                 test=test,

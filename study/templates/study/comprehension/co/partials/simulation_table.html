@@ -17,14 +17,19 @@
         <td class="t1-table__subject">
           <div class="t1-table__subject-copy">
             <div>
-              <strong>{{ test.title }}</strong>
+              <a href="{% url 'study:listening_simulation' %}?test={{ test.slug }}"><strong>{{ test.title }}</strong></a>
               <span class="t1-table__subject-date">{{ test.active_question_count }} question{{ test.active_question_count|pluralize }}</span>
             </div>
             {% listening_retry test %}
           </div>
         </td>
         <td class="co-test-sessions">
-          {{ test.simulation_count }}
+          {% if test.simulation_count %}
+            <a href="{% url 'study:listening_simulation' %}?test={{ test.slug }}#lv-saved-title"
+               aria-label="Historique de {{ test.title }} · {{ test.simulation_count }} séance{{ test.simulation_count|pluralize }}">{{ test.simulation_count }}</a>
+          {% else %}
+            0
+          {% endif %}
           {% if test.latest_simulation_at %}
             <time class="t1-table__subject-date" datetime="{{ test.latest_simulation_at|date:'c' }}">
               <span class="sr-only">Dernière séance : </span>{{ test.latest_simulation_at|date:"j M Y" }}

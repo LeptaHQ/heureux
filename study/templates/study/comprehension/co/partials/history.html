@@ -1,0 +1,30 @@
+{% extends "study/simulation/partials/saved_sessions.html" %}
+{% block history_title %}Historique · {% if active_nav_area == "simulation" %}Simulation{% else %}Pratique{% endif %}{% endblock %}
+{% block delete_message %}Supprimer cette séance et ses réponses ? Cette action est définitive.{% endblock %}
+{% block session_info %}
+  {% with attempt=item.attempt %}
+    <div>
+      <time datetime="{{ item.created_at|date:'c' }}">{{ item.created_at|date:"j M Y · H:i" }}</time>
+      <span>
+        {% if attempt.status == "completed" %}
+          {{ attempt.score }}/{{ attempt.total_questions }} · {{ attempt.percentage }} %
+        {% else %}
+          {% if attempt.status == "in_progress" %}En cours{% else %}En pause{% endif %} · {{ attempt.answer_total }}/{{ attempt.total_questions }}
+        {% endif %}
+      </span>
+    </div>
+    {% if attempt.status == "completed" %}
+      {% if not test.active_simulation %}
+        <a class="btn btn--sm" href="{% url test.results_route test.slug attempt.pk %}">Résultats</a>
+      {% endif %}
+    {% elif attempt.is_simulation %}
+      <a class="btn btn--sm" href="{% url test.question_route test.slug attempt.pk attempt.current_question %}">Reprendre</a>
+    {% elif test.is_active and test.is_published %}
+      <form method="post" action="{% url test.start_route test.slug %}">
+        {% csrf_token %}
+        <input type="hidden" name="attempt_id" value="{{ attempt.pk }}">
+        <button class="btn btn--sm" name="action" value="resume">Reprendre</button>
+      </form>
+    {% endif %}
+  {% endwith %}
+{% endblock %}

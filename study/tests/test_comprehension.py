@@ -949,7 +949,8 @@ class ComprehensionFlowTests(TestCase):
         for page in (overview, group):
             self.assertContains(page, reverse("study:comprehension_oral_start", args=[oral.slug]))
             self.assertContains(page, "Continuer à la question 2")
-            self.assertContains(page, 'name="action" value="simulation"')
+            self.assertContains(page, reverse("study:listening_simulation", query={"test": oral.slug}))
+            self.assertNotContains(page, 'name="action" value="simulation"')
         self.assertContains(
             overview,
             reverse("study:comprehension_oral_test", args=[oral.slug]),
@@ -1731,7 +1732,9 @@ class OralComprehensionFlowTests(TestCase):
         results = reverse("study:comprehension_oral_results", args=[self.test.slug, exam.pk])
         self.assertTrue(exam.is_simulation)
         batch = self.client.get(reverse("study:comprehension_oral_group", args=[1]))
-        self.assertContains(batch, f'href="{first}"')
+        setup = reverse("study:listening_simulation", query={"test": self.test.slug})
+        self.assertContains(batch, f'href="{setup}"')
+        self.assertContains(self.client.get(setup), f'href="{first}"')
         self.assertNotContains(batch, self.question_url(practice, 3))
         self.assertNotContains(batch, reverse("study:listening_quick_review", args=[self.test.slug]))
         self.assertNotContains(response, "anniversaire")
@@ -2115,9 +2118,70 @@ class OralComprehensionFlowTests(TestCase):
         self.assertFalse(answer.is_correct)
         index = self.client.get(reverse("study:comprehension_oral_test", args=[self.test.slug]))
         self.assertNotContains(index, 'data-icon="eye"')
-        self.assertContains(index, "co-wrong", count=1)
+        self.assertNotContains(index, "co-wrong")
         exported = self.client.get(reverse("study:export_account")).json()
         self.assertEqual(exported["comprehension_attempts"][0]["answers"][-1]["selected_choice"], "")
+
+    def test_practice_history_switches_the_saved_attempt_and_deletes_only_its_answers(self):
+        start = reverse("study:comprehension_oral_start", args=[self.test.slug])
+        detail = reverse("study:comprehension_oral_test", args=[self.test.slug])
+        delete = reverse("study:listening_session_delete", args=[self.test.slug])
+        question = self.test.questions.get(number=1)
+        marker = ComprehensionQuestionStudy.objects.create(user=self.user, question=question)
+        completion = ComprehensionTestCompletion.objects.create(user=self.user, test=self.test)
+        first = self.client.post(start, follow=True).context["attempt"]
+        self.client.post(self.question_url(first, 1), {"choice": question.choices.get(is_correct=True).pk})
+        second = self.client.post(start, {"action": "restart"}, follow=True).context["attempt"]
+        self.client.post(self.question_url(second, 1), {"action": "reveal"})
+        listing = self.client.get(detail)
+        self.assertNotContains(listing, "co-right")
+        self.assertEqual([row["id"] for row in listing.context["saved_sessions"]], [second.pk, first.pk])
+        self.assertContains(listing, "En pause · 1/39")
+        self.assertRedirects(
+            self.client.post(start, {"action": "resume", "attempt_id": first.pk}),
+            self.question_url(first, 2),
+        )
+        self.assertTrue(first.answers.get().is_correct)
+        self.assertIsNone(second.answers.get().selected_choice_id)
+        self.assertRedirects(self.client.post(start), self.question_url(first, 2))
+        self.assertEqual(self.client.get(delete).status_code, 405)
+        self.assertEqual(self.client.post(delete, {"simulation": [first.pk, second.pk]}).status_code, 404)
+        self.client.post(delete, {"simulation": second.pk})
+        self.assertEqual(list(self.test.attempts.all()), [first])
+        self.assertFalse(ComprehensionAnswer.objects.filter(attempt=second).exists())
+        marker.refresh_from_db()
+        completion.refresh_from_db()
+
+    def test_session_controls_are_scoped_to_the_learner_test_and_mode(self):
+        start = reverse("study:comprehension_oral_start", args=[self.test.slug])
+        delete = reverse("study:listening_session_delete", args=[self.test.slug])
+        setup = reverse("study:listening_simulation", query={"test": self.test.slug})
+        other = factories.make_user("second-listener")
+        second = factories.make_comprehension_test(mode=ComprehensionMode.ORALE, number=2)
+        for test, user in ((self.test, other), (second, self.user)):
+            foreign = factories.make_comprehension_attempt(test=test, user=user)
+            self.assertEqual(self.client.post(start, {"action": "resume", "attempt_id": foreign.pk}).status_code, 404)
+            self.assertEqual(self.client.post(delete, {"simulation": foreign.pk}).status_code, 404)
+            foreign.refresh_from_db()
+        practice = factories.make_comprehension_attempt(test=self.test, user=self.user, answered_questions=2)
+        self.assertFalse(self.client.get(setup).context["saved_sessions"])
+        self.assertEqual(self.test.attempts.filter(user=self.user).count(), 1)
+        exam = self.client.post(start, {"action": "simulation"}, follow=True).context["attempt"]
+        self.client.post(self.question_url(exam, 1), {"action": "play"})
+        history = self.client.get(setup)
+        self.assertEqual([row["id"] for row in history.context["saved_sessions"]], [exam.pk])
+        self.assertNotContains(history, "Résultats")
+        self.assertRedirects(
+            self.client.post(start, {"action": "resume", "attempt_id": practice.pk}),
+            self.question_url(exam, 1),
+        )
+        self.assertEqual(self.client.post(self.question_url(exam, 1), {"action": "play"}).status_code, 409)
+        self.client.post(self.question_url(exam, 1), {"action": "finish"})
+        self.assertContains(self.client.get(setup), reverse("study:comprehension_oral_results", args=[self.test.slug, exam.pk]))
+        self.assertEqual(self.client.post(start, {"action": "resume", "attempt_id": exam.pk}).status_code, 404)
+        self.assertRedirects(self.client.post(delete, {"simulation": exam.pk}), setup + "#lv-saved-title")
+        self.assertEqual(practice.answers.count(), 2)
+        self.assertFalse(self.client.get(setup).context["saved_sessions"])
 
     def test_standalone_listening_keeps_the_same_gate_without_starting_an_attempt(self):
         url = reverse("study:comprehension_oral_question_study", args=[self.test.slug, 26])
@@ -2185,7 +2249,7 @@ class OralComprehensionFlowTests(TestCase):
         )
         detail = self.client.get(reverse("study:comprehension_oral_test", args=[self.test.slug]))
         self.assertEqual(detail.context["test"].progress.status, "new")
-        self.assertEqual(detail.context["attempt_history"], [past])
+        self.assertEqual([row["id"] for row in detail.context["saved_sessions"]], [active.pk, past.pk])
         self.assertIsNone(detail.context["test"].best_attempt)
         overview = self.client.get(reverse("study:comprehension_oral_overview"))
         self.assertEqual(overview.context["groups"][0]["progress"].status, "new")

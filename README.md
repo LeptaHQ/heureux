@@ -628,8 +628,13 @@ timing; they are not regenerated. Device voices without word boundaries
 always highlight the current sentence.
 
 **Pratique** starts or resumes an untimed attempt with replay and immediate
-correction. **Simulation** starts from the test list, the test itself or
-**Simulation → Compréhension orale**. The [TCF Canada listening limit](https://www.france-education-international.fr/test/tcf-canada?langue=fr)
+correction. Starting another practice keeps the previous one in **Historique**.
+Resume any unfinished practice from there, open a completed attempt’s corrections,
+or delete one session without changing bookmarks or manual completion.
+
+**Simulation** opens the selected test in **Simulation → Compréhension orale**,
+with a separate history. Only **Démarrer** starts the clock. The
+[TCF Canada listening limit](https://www.france-education-international.fr/test/tcf-canada?langue=fr)
 is 35 minutes for 39 questions. The clock continues across tabs and reloads.
 At zero the simulation ends and only submitted answers count.
 Each question allows one full playback at normal speed, even after a refresh.

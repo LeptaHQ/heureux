@@ -1,9 +1,17 @@
-<form method="post" action="{% url test.start_route test.slug %}">
-  {% csrf_token %}
-  <button class="btn btn--sm co-simulation-button" name="action" value="simulation"
-    {% if compact %}aria-label="{% if test.active_simulation %}Reprendre · Q{{ test.active_simulation.current_question }}{% else %}Démarrer la simulation{% endif %} : {{ test.title }}"{% endif %}>
+{% if test.active_simulation %}
+  <a class="btn btn--sm co-simulation-button"
+     href="{% url test.question_route test.slug test.active_simulation.pk test.active_simulation.current_question %}"
+     {% if compact %}aria-label="Reprendre · Q{{ test.active_simulation.current_question }} : {{ test.title }}"{% endif %}>
     {% include "study/shared/partials/ui_icon.html" with name="clock" only %}
-    {% if compact %}<span>{% if test.active_simulation %}Reprendre{% else %}Démarrer{% endif %}</span>
-    {% elif test.active_simulation %}Reprendre la simulation · {{ test.active_simulation.current_question|stringformat:"02d" }}{% else %}Démarrer la simulation{% endif %}
-  </button>
-</form>
+    {% if compact %}<span>Reprendre</span>{% else %}Reprendre la simulation · {{ test.active_simulation.current_question|stringformat:"02d" }}{% endif %}
+  </a>
+{% else %}
+  <form method="post" action="{% url test.start_route test.slug %}">
+    {% csrf_token %}
+    <button class="btn btn--sm co-simulation-button" name="action" value="simulation"
+      {% if compact %}aria-label="Démarrer la simulation : {{ test.title }}"{% endif %}>
+      {% include "study/shared/partials/ui_icon.html" with name="clock" only %}
+      {% if compact %}<span>Démarrer</span>{% else %}Démarrer la simulation{% endif %}
+    </button>
+  </form>
+{% endif %}

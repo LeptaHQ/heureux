@@ -214,7 +214,7 @@ class CultureEditorialTests(SimpleTestCase):
     def test_examples_demonstrate_concrete_prompt_faithful_mechanisms(self):
         for number, argument, required in (
             (1, 2, ("à 14 heures", "à midi", "une fois par semaine", "le week-end")),
-            (4, 2, ("a droit", "aide au logement", "formulaire")),
+            (4, 2, ("payer la cantine", "la mairie peut proposer un tarif réduit", "Une association de parents", "remplir le dossier")),
             (6, 0, ("un essai", "la voiture en ville", "la pollution", "sans transports en commun", "interdiction totale")),
             (11, 0, ("un logement", "petit emploi", "compatriotes déjà installés qui connaissent le terrain")),
             (11, 1, ("installées depuis des années", "très peu la langue locale", "presque fréquenté que leur communauté")),
@@ -439,14 +439,14 @@ class CultureEditorialTests(SimpleTestCase):
 
     def test_traditions_keep_the_selected_version_and_explained_family_heritage(self):
         response = self.response(10)
-        self.assertIn("restant libre de l'adapter et de le partager", response.position_claire)
-        self.assertIn("les traditions donnent des repères", response.arguments[0].idea)
-        self.assertIn("Ce lien avec sa vie d'avant peut aider à trouver sa place dans la nouvelle", response.arguments[0].developpement)
-        self.assertIn("rendre le changement plus facile à vivre", response.arguments[0].consequence)
-        self.assertIn("Les enfants qui grandissent ailleurs ne peuvent pas deviner", response.arguments[1].developpement)
-        self.assertIn("connaître leurs origines tout en appartenant pleinement au pays", response.arguments[1].developpement)
-        self.assertIn("une histoire qu'il peut comprendre et s'approprier, pas seulement une règle", response.arguments[1].consequence)
-        self.assertIn("d'échanger ses propres souvenirs", response.arguments[2].developpement)
+        self.assertIn("ne doit pas devenir une obligation de tout garder intact", response.position_claire)
+        self.assertIn("se sentir chez soi", response.arguments[0].idea)
+        self.assertIn("retrouver une partie de sa vie d'avant", response.arguments[0].developpement)
+        self.assertIn("tout en continuant à apprendre la langue", response.arguments[0].consequence)
+        self.assertIn("Les enfants ne peuvent pas deviner", response.arguments[1].developpement)
+        self.assertIn("sentiment de double appartenance", response.arguments[1].developpement)
+        self.assertIn("pas une consigne à suivre sans explication", response.arguments[1].consequence)
+        self.assertIn("partager à leur tour leurs propres habitudes", response.arguments[2].developpement)
         self.assertIn("ni de porter atteinte aux droits des autres", response.nuance)
         self.assertIn("n'exige pas que chaque pratique soit reproduite exactement", response.nuance)
         self.assertIn("restant libre d'évoluer", self.plans["eo/tache-3/culture-p10"].conclusion.french)
@@ -454,9 +454,9 @@ class CultureEditorialTests(SimpleTestCase):
 
     def test_family_transmission_example_explains_the_meal_and_family_memories(self):
         example = self.response(10).arguments[1].exemple
-        self.assertIn("expliquer pourquoi ce plat compte pour eux", example)
+        self.assertIn("raconter pourquoi la famille prépare un repas particulier", example)
         self.assertIn("appeler les grands-parents pour écouter leurs souvenirs", example)
-        self.assertIn("plutôt que demander simplement à l'enfant de suivre la tradition", example)
+        self.assertIn("L'enfant découvre cette tradition familiale", example)
         self.assertNotIn("camarades", example)
         cue = self.plans["eo/tache-3/culture-p10"].arguments[1].example
         self.assertNotIn("camarades", cue.french)

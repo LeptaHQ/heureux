@@ -518,35 +518,35 @@
       "prompt_signatures": {
         "culture:p4": "e2bdd518b8f561d0f7acfd850bd5ebca8bad04cfcc59b113b2b5c68cabc3251c"
       },
-      "reformulation": "Quelle cause devrait recevoir la priorité dans le monde actuel ?",
-      "position": "À mon avis, la priorité mondiale est la lutte contre la pauvreté et l'exclusion.",
-      "position_claire": "À mon avis, la lutte contre la pauvreté et l'exclusion est prioritaire dans le monde actuel. Elle permet de vivre dignement et de préparer son avenir. Cela n'exclut pas d'autres urgences dans certaines situations.",
+      "reformulation": "Quelle cause devrait passer en premier dans le monde aujourd'hui ?",
+      "position": "À mon avis, la lutte contre la pauvreté est prioritaire : elle touche à la dignité humaine et on peut agir ensemble.",
+      "position_claire": "À mon avis, la lutte contre la pauvreté devrait passer en premier dans le monde aujourd'hui. Beaucoup d'autres causes sociales, humanitaires ou culturelles méritent aussi d'être défendues. Mais quand on n'a pas de quoi se nourrir ou se loger, comment peut-on préparer son avenir ?",
       "arguments": [
         {
-          "idea": "Tout d'abord, répondre aux besoins essentiels ne peut pas toujours attendre.",
-          "developpement": "Quand une personne manque de nourriture ou d'un logement sûr, elle doit d'abord faire face à cette urgence. Lui demander de préparer son avenir sans l'aider à vivre aujourd'hui serait peu réaliste.",
-          "exemple": "Pensons à un parent qui n'a plus assez d'argent pour payer à la fois le loyer et les courses. Une aide alimentaire temporaire peut lui permettre de nourrir ses enfants tout en gardant l'argent nécessaire pour payer le logement.",
-          "consequence": "L'aide répond ainsi à une urgence sans obliger la famille à sacrifier un autre besoin essentiel."
+          "idea": "Tout d'abord, lutter contre la pauvreté, c'est répondre à une urgence humaine.",
+          "developpement": "Pour vivre dignement, il faut qu'on puisse au moins manger à sa faim et avoir un toit. Or, quand l'argent manque, on se retrouve parfois obligé de choisir entre ces deux besoins essentiels.",
+          "exemple": "Prenons l'exemple d'un parent qui a mis de côté l'argent du loyer, mais qui n'a plus de quoi faire les courses jusqu'à la fin du mois.",
+          "consequence": "Un panier de provisions peut alors l'aider à nourrir ses enfants sans toucher à l'argent du loyer."
         },
         {
-          "idea": "Ensuite, la pauvreté peut entraîner plusieurs difficultés qui se renforcent.",
-          "developpement": "Un logement instable peut perturber le sommeil, la santé et la scolarité. Ces difficultés peuvent ensuite limiter l'accès à une formation ou à un emploi. Réduire la précarité aide donc à interrompre cette suite de problèmes.",
-          "exemple": "Un élève qui change souvent d'hébergement peut perdre ses affaires et manquer des cours pendant les déplacements. Un logement plus stable et un espace pour ses devoirs ne garantissent pas sa réussite, mais retirent des obstacles concrets à sa scolarité.",
-          "consequence": "Stabiliser le logement peut donc améliorer plusieurs aspects de sa vie, sans garantir à lui seul sa réussite."
+          "idea": "Ensuite, la pauvreté peut entraîner toute une série de difficultés qui se renforcent.",
+          "developpement": "Un problème de logement peut avoir des conséquences sur la santé, sur la scolarité et, plus tard, sur l'accès à l'emploi. C'est comme ça que la pauvreté risque de se transmettre d'une génération à l'autre.",
+          "exemple": "Prenons l'exemple d'un enfant qui doit changer plusieurs fois d'école parce que sa famille ne trouve pas de logement stable. À chaque déménagement, il peut manquer des cours et avoir du mal à suivre dans sa nouvelle classe.",
+          "consequence": "Aider cette famille à trouver un logement durable, c'est donc aussi donner à cet enfant de meilleures chances de poursuivre ses études."
         },
         {
-          "idea": "Enfin, combattre l'exclusion aide les personnes à faire valoir leurs droits.",
-          "developpement": "Une aide peut exister sans que les personnes concernées sachent comment la demander. Expliquer les conditions et les démarches permet de faire valoir un droit, plutôt que de devoir compter uniquement sur des secours ponctuels.",
-          "exemple": "Une personne qui a droit à une aide au logement peut renoncer à la demander parce qu'elle ne comprend pas le formulaire. Un accompagnateur lui explique les pièces à fournir et lui montre comment suivre le dossier, afin qu'elle puisse demander cette aide elle-même.",
-          "consequence": "On soutient ainsi son autonomie au lieu de décider systématiquement à sa place."
+          "idea": "Enfin, c'est une cause pour laquelle on peut agir ensemble, à plusieurs niveaux.",
+          "developpement": "Les pouvoirs publics ont des moyens que les citoyens n'ont pas. De leur côté, les associations qui travaillent dans un quartier connaissent souvent les difficultés des familles qui y vivent. En réunissant leurs efforts, ils peuvent apporter une aide plus adaptée.",
+          "exemple": "Par exemple, dans une commune où des familles n'ont pas les moyens de payer la cantine, la mairie peut proposer un tarif réduit. Une association de parents peut informer les familles concernées et les aider à remplir le dossier.",
+          "consequence": "Les enfants peuvent alors déjeuner à l'école, y compris ceux dont les parents ne savaient pas que cette aide existait."
         }
       ],
-      "nuance": "Cependant, une guerre, une catastrophe ou un manque d'eau potable peuvent devenir l'urgence absolue dans un lieu donné. Les priorités doivent suivre les besoins réels. Ma préférence pour cette cause est un choix argumenté, pas un classement valable en toute circonstance.",
-      "conclusion": "Bref, lutter contre la pauvreté permet de répondre aux besoins essentiels, d'éviter l'accumulation des difficultés et de renforcer l'autonomie. Le but est de participer à la société, pas seulement de survivre.",
+      "nuance": "Cependant, l'ordre des priorités peut varier selon les pays et les circonstances. Après une catastrophe naturelle, par exemple, il faut parfois rétablir l'accès à l'eau potable avant toute autre chose, quel que soit le revenu des habitants.",
+      "conclusion": "En conclusion, je donnerais la priorité à la lutte contre la pauvreté. Elle permet de répondre à des besoins immédiats, mais aussi d'éviter que les difficultés d'aujourd'hui ne limitent l'avenir des enfants. Et surtout, nous pouvons agir ensemble pour changer la situation.",
       "argument_ids": [
         1,
         2,
-        3
+        4
       ]
     },
     "culture-p8": {

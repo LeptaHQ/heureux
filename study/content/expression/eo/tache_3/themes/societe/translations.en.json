@@ -574,6 +574,81 @@
       "f56f986c5fb765da8902d0137a760df40441e4cc631bfdc8245a8860ed5931ef": {
         "english": "A pupil who frequently changes accommodation may lose their belongings and miss lessons whilst moving from place to place. More stable accommodation and a space to do their homework do not guarantee their success, but they do remove practical obstacles to their education.",
         "french": "Un élève qui change souvent d'hébergement peut perdre ses affaires et manquer des cours pendant les déplacements. Un logement plus stable et un espace pour ses devoirs ne garantissent pas sa réussite, mais retirent des obstacles concrets à sa scolarité."
+      },
+      "7d9272c4a3c39c54bdf2f42fab9f7403f4cc3454964290666eada16acfc4d213": {
+        "french": "À mon avis, la lutte contre la pauvreté devrait passer en premier dans le monde aujourd'hui. Beaucoup d'autres causes sociales, humanitaires ou culturelles méritent aussi d'être défendues. Mais quand on n'a pas de quoi se nourrir ou se loger, comment peut-on préparer son avenir ?",
+        "english": "In my view, fighting poverty should come first in the world today. Many other social, humanitarian and cultural causes also deserve our support. But if you can’t afford food or a place to live, how can you plan for the future?",
+        "review_note": "Editorial translation of the shared French model; no provider call."
+      },
+      "191c5948b178b2cd7e1f6aa760054ec7820980725ae5c2e7a18992f59ad9ec78": {
+        "french": "Tout d'abord, lutter contre la pauvreté, c'est répondre à une urgence humaine.",
+        "english": "First of all, fighting poverty means meeting an urgent human need.",
+        "review_note": "Editorial translation of the shared French model; no provider call."
+      },
+      "fb291a906743c4ced90e8702191178cffcef763e61e562daab6f6daec6193d83": {
+        "french": "Pour vivre dignement, il faut qu'on puisse au moins manger à sa faim et avoir un toit. Or, quand l'argent manque, on se retrouve parfois obligé de choisir entre ces deux besoins essentiels.",
+        "english": "To live with dignity, we need at least enough to eat and a roof over our heads. Yet when money is short, people sometimes have to choose between those two basic needs.",
+        "review_note": "Editorial translation of the shared French model; no provider call."
+      },
+      "d8324ae226ae09488a2f6c0973cf71f4a260c7da6f14874010cdb13178796c18": {
+        "french": "Prenons l'exemple d'un parent qui a mis de côté l'argent du loyer, mais qui n'a plus de quoi faire les courses jusqu'à la fin du mois.",
+        "english": "Take a parent who has set aside the rent money but can no longer afford groceries for the rest of the month.",
+        "review_note": "Editorial translation of the shared French model; no provider call."
+      },
+      "5c451c67e3eead77b8a49ca84f9dd3bb7d34e35fc3d0cbd5310e99068b497ac2": {
+        "french": "Un panier de provisions peut alors l'aider à nourrir ses enfants sans toucher à l'argent du loyer.",
+        "english": "A food parcel can then help them feed their children without dipping into the rent money.",
+        "review_note": "Editorial translation of the shared French model; no provider call."
+      },
+      "1ef4ff10b1574417b47d8d0bf709414b3467fcac647cc10a2c11456df77ee1d1": {
+        "french": "Ensuite, la pauvreté peut entraîner toute une série de difficultés qui se renforcent.",
+        "english": "Next, poverty can lead to a whole series of difficulties that reinforce one another.",
+        "review_note": "Editorial translation of the shared French model; no provider call."
+      },
+      "f6eb1136fce4820896e08b2dfa0e0c5fcfdc4be2306c0eaceaaeb7c9d94e1330": {
+        "french": "Un problème de logement peut avoir des conséquences sur la santé, sur la scolarité et, plus tard, sur l'accès à l'emploi. C'est comme ça que la pauvreté risque de se transmettre d'une génération à l'autre.",
+        "english": "A housing problem can affect health, schooling and, later on, access to employment. That is how poverty can be passed down from one generation to the next.",
+        "review_note": "Editorial translation of the shared French model; no provider call."
+      },
+      "9aade7db650baf2420e9e5d83f3e5636089cacdb31b02a6c32a43adc48ff385f": {
+        "french": "Prenons l'exemple d'un enfant qui doit changer plusieurs fois d'école parce que sa famille ne trouve pas de logement stable. À chaque déménagement, il peut manquer des cours et avoir du mal à suivre dans sa nouvelle classe.",
+        "english": "Take a child who has to change schools several times because the family cannot find stable housing. With each move, the child may miss lessons and struggle to keep up in the new class.",
+        "review_note": "Editorial translation of the shared French model; no provider call."
+      },
+      "f7cf2937cd237212cde6776868cd8c311f5a72dcfe0e5cb69a8335f0d50d4a2c": {
+        "french": "Aider cette famille à trouver un logement durable, c'est donc aussi donner à cet enfant de meilleures chances de poursuivre ses études.",
+        "english": "Helping the family find a long-term home also gives the child a better chance of continuing their education.",
+        "review_note": "Editorial translation of the shared French model; no provider call."
+      },
+      "14f73be3405b2ae62d6c3032057e167ce4f2ae3fd8a6cfe21511080ac1444a98": {
+        "french": "Enfin, c'est une cause pour laquelle on peut agir ensemble, à plusieurs niveaux.",
+        "english": "Finally, this is a cause we can work on together at several levels.",
+        "review_note": "Editorial translation of the shared French model; no provider call."
+      },
+      "5780ec7aa530351c00d7611863352931555c3a71bc7f842a46577105a74f4ebe": {
+        "french": "Les pouvoirs publics ont des moyens que les citoyens n'ont pas. De leur côté, les associations qui travaillent dans un quartier connaissent souvent les difficultés des familles qui y vivent. En réunissant leurs efforts, ils peuvent apporter une aide plus adaptée.",
+        "english": "Public authorities have resources that individual citizens do not. Community organisations, for their part, are often familiar with the difficulties faced by local families. By working together, they can offer support that better meets those needs.",
+        "review_note": "Editorial translation of the shared French model; no provider call."
+      },
+      "69949a3f0b3827c8fff609f384e9bc52097eaba055da817ec016fc71719ef292": {
+        "french": "Par exemple, dans une commune où des familles n'ont pas les moyens de payer la cantine, la mairie peut proposer un tarif réduit. Une association de parents peut informer les familles concernées et les aider à remplir le dossier.",
+        "english": "For example, in a town where some families cannot afford school meals, the local council can offer a reduced rate. A parents’ association can tell the families concerned and help them fill in the application.",
+        "review_note": "Editorial translation of the shared French model; no provider call."
+      },
+      "6720b1bc027e778af61ea28d304e7e890edcc2b196872a13962f504d8830bef8": {
+        "french": "Les enfants peuvent alors déjeuner à l'école, y compris ceux dont les parents ne savaient pas que cette aide existait.",
+        "english": "The children can then have lunch at school, including those whose parents did not know this help was available.",
+        "review_note": "Editorial translation of the shared French model; no provider call."
+      },
+      "1036c7aef86e58f1c14399d2b9657777ef5ed5ab26c9a3bb3e6f22fcd4e0030b": {
+        "french": "Cependant, l'ordre des priorités peut varier selon les pays et les circonstances. Après une catastrophe naturelle, par exemple, il faut parfois rétablir l'accès à l'eau potable avant toute autre chose, quel que soit le revenu des habitants.",
+        "english": "However, priorities can vary depending on the country and the circumstances. After a natural disaster, for instance, restoring access to drinking water sometimes has to come before anything else, regardless of people’s incomes.",
+        "review_note": "Editorial translation of the shared French model; no provider call."
+      },
+      "bd12ee353175ec3fb3934f693b1017b1698d114bd5782947ee8295dc969c0029": {
+        "french": "En conclusion, je donnerais la priorité à la lutte contre la pauvreté. Elle permet de répondre à des besoins immédiats, mais aussi d'éviter que les difficultés d'aujourd'hui ne limitent l'avenir des enfants. Et surtout, nous pouvons agir ensemble pour changer la situation.",
+        "english": "In conclusion, I would give priority to fighting poverty. It helps meet immediate needs and can also keep today’s difficulties from limiting children’s futures. Above all, we can work together to change the situation.",
+        "review_note": "Editorial translation of the shared French model; no provider call."
       }
     },
     "eo/tache-3/culture-p8": {

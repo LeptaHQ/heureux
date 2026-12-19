@@ -35,7 +35,7 @@ REVIEWED_CLAUSES = {
     "culture-p33": "Il est normal qu'on pose à une célébrité les mêmes questions qu'aux autres candidats",
     "culture-p34": "bien que l'achat d'occasion soit souvent plus économique",
     "culture-p35": "sans qu'elle ait à prouver son utilité économique",
-    "culture-p4": "afin qu'elle puisse demander cette aide elle-même",
+    "culture-p4": "il faut qu'on puisse au moins manger à sa faim et avoir un toit",
     "culture-p5": "Il faut que le pays choisi offre de réelles possibilités pour son projet",
     "culture-p6": "Je ne pense pas que le livre soit devenu inutile",
     "culture-p7": "Cela ne signifie pas que toute œuvre doive plaire à tout le monde",

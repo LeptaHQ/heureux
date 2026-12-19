@@ -1305,16 +1305,24 @@ class EO3ResponseLanguageTests(SimpleTestCase):
         self.assertEqual(result["total"], 15)
         provider.assert_not_called()
 
+    @override_settings(EO3_RESPONSE_TRANSLATIONS_PATH=DEFAULT_PATH)
+    def test_poverty_example_distinguishes_rent_already_saved_from_food_aid(self):
+        model = catalogue.tache_three_public_models()["eo/tache-3/culture-p4"]
+        result = language_presentation(model, model.response, model.response.arguments)
+        self.assertEqual(result["available"], 15)
+        self.assertIn("set aside the rent money", result["fields"]["argument-1-exemple"])
+        self.assertIn("without dipping into the rent money", result["fields"]["argument-1-consequence"])
+
     def test_traditions_english_covers_all_fifteen_selected_version_blocks(self):
         data = read_manifest(DEFAULT_PATH)
         if not data["groups"]:
             self.skipTest("DeepL response translations have not been prepared.")
-        model = scoped_models()["eo/tache-3/culture-p10"]
+        model = catalogue.tache_three_public_models()["eo/tache-3/culture-p10"]
         rows = data["groups"][model.group]
         self.assertEqual({key for key, _ in model.source_prompts}, {"culture:p10", "culture:p32"})
-        self.assertIn("a language, customs and a pace that may be very different", rows[fingerprint(model.response.arguments[0].developpement)]["english"])
-        self.assertIn("a story they can understand and make their own, not just a rule", rows[fingerprint(model.response.arguments[1].consequence)]["english"])
-        self.assertIn("making room for new habits", rows[fingerprint(model.response.conclusion)]["english"])
+        self.assertIn("Keeping a familiar habit", rows[fingerprint(model.response.arguments[0].developpement)]["english"])
+        self.assertIn("a story they can understand, not an instruction", rows[fingerprint(model.response.arguments[1].consequence)]["english"])
+        self.assertIn("stay open to others", rows[fingerprint(model.response.conclusion)]["english"])
         with (
             override_settings(EO3_RESPONSE_TRANSLATIONS_PATH=DEFAULT_PATH),
             patch("study.translations.service.urllib.request.urlopen") as provider,

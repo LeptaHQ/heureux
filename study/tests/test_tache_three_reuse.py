@@ -175,11 +175,12 @@ class TacheThreeReuseTests(SimpleTestCase):
 
     def test_familiar_routines_do_not_replace_adult_privacy_in_the_practical_answer(self):
         tradition = self.response("culture-p10").arguments[0]
-        self.assertIn("un geste familier peut apporter du réconfort", tradition.developpement)
-        self.assertIn("rendre le changement plus facile à vivre", tradition.consequence)
+        self.assertIn("Garder une habitude familière", tradition.developpement)
+        self.assertIn("Retrouver ces saveurs lui apporte du réconfort", tradition.exemple)
+        self.assertIn("tout en continuant à apprendre la langue", tradition.consequence)
         self.assertIn("parler sa langue", self.response("culture-p1").arguments[1].exemple)
-        self.assertIn("parents ne décident plus de tous ses choix", self.response("famille-p16").arguments[2].developpement)
-        self.assertIn("respecte les espaces communs", self.response("famille-p16").arguments[2].exemple)
+        self.assertIn("garder la possibilité d'organiser sa vie", self.response("famille-p16").arguments[2].developpement)
+        self.assertIn("elle garde sa liberté tout en respectant leur repos", self.response("famille-p16").arguments[2].exemple)
 
     def test_friendship_answers_support_nonnecessity_without_merging_their_benefits(self):
         happiness = self.response("culture-p16")

@@ -96,48 +96,48 @@
     },
     "culture-p4": {
       "introduction": {
-        "french": "Priorité : lutter contre la pauvreté et l'exclusion.",
-        "english": "Priority: fight poverty and exclusion."
+        "french": "Priorité à la lutte contre la pauvreté : difficile de préparer son avenir sans le nécessaire.",
+        "english": "Fighting poverty comes first: it’s hard to plan for the future without the basics."
       },
       "arguments": [
         {
           "point": {
-            "french": "Les besoins essentiels sont urgents.",
-            "english": "Basic needs are urgent."
+            "french": "Vivre dignement : répondre aux besoins les plus urgents.",
+            "english": "Living with dignity means meeting the most urgent needs."
           },
           "example": {
-            "french": "Un parent peut nourrir ses enfants grâce à une aide, sans sacrifier le loyer.",
-            "english": "Aid may let a parent feed their children without sacrificing rent."
+            "french": "Un panier de provisions pour nourrir ses enfants sans toucher à l'argent du loyer.",
+            "english": "A food parcel helps a parent feed the children without using the rent money."
           }
         },
         {
           "point": {
-            "french": "La précarité entraîne des difficultés liées.",
-            "english": "Insecurity creates interconnected difficulties."
+            "french": "Des difficultés qui se renforcent et peuvent se transmettre entre générations.",
+            "english": "Difficulties can build on each other and carry over to the next generation."
           },
           "example": {
-            "french": "Un élève souvent relogé : la stabilité retire des obstacles, sans garantir sa réussite.",
-            "english": "A pupil often moves: stability removes obstacles without guaranteeing success."
+            "french": "À chaque déménagement, un enfant change d'école et risque de prendre du retard.",
+            "english": "With each move, a child changes schools and risks falling behind."
           }
         },
         {
           "point": {
-            "french": "Comprendre les démarches aide à exercer ses droits.",
-            "english": "Understanding procedures helps people claim their rights."
+            "french": "Pouvoirs publics et associations : agir ensemble.",
+            "english": "Public authorities and community organisations can work together."
           },
           "example": {
-            "french": "Un accompagnateur explique la demande d'aide au logement pour que la personne la fasse elle-même.",
-            "english": "A support worker explains a housing-aid application so the person can make it themselves."
+            "french": "Cantine : la mairie baisse le tarif et des parents aident les familles à faire la demande.",
+            "english": "School meals: the council cuts the price and other parents help families apply."
           }
         }
       ],
       "nuance": {
-        "french": "Guerre, catastrophe ou manque d'eau peuvent devenir prioritaires localement.",
-        "english": "War, disaster or lack of water may take priority locally."
+        "french": "Après une catastrophe, l'accès à l'eau potable peut passer avant tout.",
+        "english": "After a disaster, access to drinking water may come first."
       },
       "conclusion": {
-        "french": "Répondre aux besoins essentiels pour participer à la société, pas seulement survivre.",
-        "english": "Meet basic needs to participate in society, not just survive."
+        "french": "Répondre aux besoins essentiels et agir ensemble pour protéger l'avenir des enfants.",
+        "english": "Meet basic needs and work together to protect children’s futures."
       }
     },
     "culture-p8": {

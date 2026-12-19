@@ -295,29 +295,29 @@
       },
       "reformulation": "Quelle place garder aux traditions et à la culture d'origine dans un pays d'accueil ?",
       "position": "Il est souhaitable de préserver ce qui compte, sans fermer la porte à d'autres pratiques.",
-      "position_claire": "Oui, je pense qu'on peut préserver sa culture et ses traditions dans un pays d'accueil sans se fermer à sa nouvelle vie. S'intégrer ne signifie pas effacer tout ce qui nous a construits. L'important est de garder cet héritage vivant, en restant libre de l'adapter et de le partager.",
+      "position_claire": "À mon avis, préserver sa culture et ses traditions dans un pays d'accueil est souhaitable, mais ne doit pas devenir une obligation de tout garder intact. Ces pratiques peuvent apporter des repères, transmettre une histoire et créer des échanges avec d'autres habitants.",
       "arguments": [
         {
-          "idea": "Tout d'abord, les traditions donnent des repères lorsque beaucoup de choses changent autour de nous.",
-          "developpement": "En arrivant dans un autre pays, on découvre une langue, des habitudes et un rythme parfois très différents. Retrouver un geste familier peut apporter du réconfort et rappeler qu'on n'a pas tout perdu en partant. Ce lien avec sa vie d'avant peut aider à trouver sa place dans la nouvelle.",
-          "exemple": "Par exemple, après une journée fatigante, une personne peut préparer un plat qu'elle mangeait souvent en famille dans son pays. Retrouver ces saveurs l'aide à se sentir chez elle, tout en lui laissant l'envie de découvrir d'autres cuisines.",
-          "consequence": "Garder certains repères peut donc rendre le changement plus facile à vivre, plutôt que l'empêcher."
+          "idea": "Tout d'abord, les traditions aident à se sentir chez soi dans un nouveau pays.",
+          "developpement": "Quand on s'installe à l'étranger, beaucoup de choses changent à la fois. Garder une habitude familière permet de retrouver une partie de sa vie d'avant dans son nouveau quotidien.",
+          "exemple": "Après une journée fatigante, une personne peut préparer un plat de son pays qu'elle mangeait souvent en famille. Retrouver ces saveurs lui apporte du réconfort et l'aide à se sentir chez elle, sans l'empêcher de découvrir la cuisine locale.",
+          "consequence": "Ces repères aident à se sentir bien, tout en continuant à apprendre la langue et les habitudes locales."
         },
         {
-          "idea": "Ensuite, transmettre sa culture permet aux enfants de mieux comprendre leur histoire familiale.",
-          "developpement": "Les enfants qui grandissent ailleurs ne peuvent pas deviner ce que certaines fêtes ou habitudes représentent pour leurs parents. Leur en parler leur donne accès à des souvenirs et à des liens qui les concernent aussi. Ils peuvent alors connaître leurs origines tout en appartenant pleinement au pays où ils vivent.",
-          "exemple": "Prenons l'exemple d'une famille qui prépare un repas particulier pour une fête. Les parents peuvent expliquer pourquoi ce plat compte pour eux et appeler les grands-parents pour écouter leurs souvenirs, plutôt que demander simplement à l'enfant de suivre la tradition.",
-          "consequence": "L'enfant reçoit ainsi une histoire qu'il peut comprendre et s'approprier, pas seulement une règle à respecter."
+          "idea": "Ensuite, la transmission culturelle donne aux enfants accès à leur histoire familiale.",
+          "developpement": "Les enfants ne peuvent pas deviner les souvenirs et les pratiques que leurs parents n'expliquent jamais. Les transmettre leur permet de comprendre leurs origines et peut leur donner un sentiment de double appartenance : à leur culture familiale et à celle du pays où ils grandissent.",
+          "exemple": "Pendant une fête, des parents peuvent raconter pourquoi la famille prépare un repas particulier et appeler les grands-parents pour écouter leurs souvenirs. L'enfant découvre cette tradition familiale tout en participant aux fêtes.",
+          "consequence": "L'héritage devient une histoire accessible, pas une consigne à suivre sans explication."
         },
         {
-          "idea": "Enfin, partager ses traditions peut aussi créer des liens avec les habitants du pays d'accueil.",
-          "developpement": "Une différence devient plus facile à découvrir quand elle est présentée avec ouverture. Un plat ou une fête peut donner envie de poser des questions et d'échanger ses propres souvenirs. La culture d'origine n'est alors pas seulement quelque chose que l'on garde entre soi.",
-          "exemple": "Par exemple, lors d'un repas de quartier, une famille peut apporter un plat de son pays et raconter comment elle le prépare. Un voisin propose ensuite sa propre recette : chacun a quelque chose à faire découvrir et une raison d'engager la conversation.",
-          "consequence": "Préserver sa culture peut donc aller de pair avec une participation à la vie locale."
+          "idea": "Enfin, des traditions partagées peuvent tisser des liens entre les cultures.",
+          "developpement": "Une pratique devient un point de rencontre lorsqu'on la présente aux autres avec ouverture. Les voisins peuvent poser des questions et partager à leur tour leurs propres habitudes.",
+          "exemple": "Dans un repas de quartier, une famille peut apporter un plat de son pays et expliquer comment elle le prépare. Un autre participant propose ensuite sa recette. La différence donne alors un sujet de conversation et une occasion de se connaître.",
+          "consequence": "Préserver sa culture peut donc aussi aider à participer à la vie locale."
         }
       ],
-      "nuance": "Bien sûr, une tradition ne justifie ni de forcer un enfant à la suivre ni de porter atteinte aux droits des autres. Garder un héritage vivant n'exige pas que chaque pratique soit reproduite exactement. Les traditions peuvent évoluer avec les personnes et leur nouvelle vie.",
-      "conclusion": "En conclusion, je suis favorable à cette transmission, à condition qu'elle reste ouverte et libre. On peut connaître son histoire, la partager avec ses enfants et ses voisins, tout en faisant une place à de nouvelles habitudes.",
+      "nuance": "Cependant, une tradition ne justifie ni de forcer un enfant à la suivre ni de porter atteinte aux droits des autres. Elle peut évoluer avec le contexte et les choix de chacun. Garder un héritage vivant n'exige pas que chaque pratique soit reproduite exactement.",
+      "conclusion": "En conclusion, je suis favorable à la préservation des traditions lorsqu'elle apporte des repères, une transmission et des échanges. Le bon équilibre consiste à connaître son histoire tout en restant libre de la faire évoluer et de s'ouvrir aux autres.",
       "argument_ids": [
         1,
         2,

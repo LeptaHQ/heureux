@@ -892,6 +892,7 @@ class TacheThreeModelContentTests(SimpleTestCase):
 
     def test_culture_retained_reasons_and_replaced_transmission_keep_distinct_argument_ids(self):
         replacements = {
+            "culture-p4": (1, 2, 4),
             "culture-p11": (1, 5, 6),
             "culture-p15": (1, 2, 5),
             "culture-p16": (1, 4, 5),

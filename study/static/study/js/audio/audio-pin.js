@@ -396,7 +396,7 @@
   }
 
   // Authorization belongs only to this list. Each question still goes through
-  // the ordinary server-side permission, quota, cache and spending checks.
+  // the ordinary server-side permission, cache and spending checks.
   window.HeureuxPrepareListening = async function (test, missing, signal, progress) {
     var characters = 0;
     var questions = missing.map(function (item) {

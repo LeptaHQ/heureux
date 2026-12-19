@@ -8428,6 +8428,7 @@ a.qrow:focus-visible {
   padding: 0.65rem 0.85rem;
 }
 .audio-pin-dialog .icon-button {
+  --icon-color: currentColor;
   --icon-x-color: currentColor;
   --icon-check-color: currentColor;
   flex: none;

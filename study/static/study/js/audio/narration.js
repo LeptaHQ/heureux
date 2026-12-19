@@ -116,7 +116,7 @@
     var id = ++item.utteranceId;
     var utterance = new speech.Utterance(item.parts[item.index]);
     utterance.lang = "fr-FR";
-    utterance.rate = rate;
+    utterance.rate = item.rate;
     utterance.pitch = 1;
     if (item.voice) utterance.voice = item.voice;
     utterance.onend = function () {
@@ -182,6 +182,7 @@
     value = Number(value);
     if (rates.indexOf(value) === -1) return;
     rate = value;
+    if (current) current.rate = value;
     var label = String(value).replace(".", ",") + "×";
     document.querySelectorAll("[data-narrator], [data-co-audio-reader]:not([data-co-recorded])").forEach(function (reader) {
       var trigger = reader.querySelector("[data-eo3-speed-toggle]");
@@ -225,7 +226,7 @@
       detail: { source: options.source }
     }));
     current = {
-      options: options, nodes: options.nodes || [],
+      options: options, nodes: options.nodes || [], rate: options.rate || rate,
       private: !(options.nodes || []).length || options.nodes.some(function (node) {
         return node.dataset.speechPrivate !== "false";
       }),
@@ -237,7 +238,6 @@
     panel.hidden = Boolean(options.inline);
     if (viewport && !panel.hidden) fitViewport();
     privacy.hidden = !item.private;
-    setRate(options.rate || rate);
     if (!item.parts.length) failed("Aucun texte français à lire.");
     else device();
     return {
@@ -285,7 +285,7 @@
 
   window.HeureuxNarrator = {
     start: start, stop: stop, setRate: setRate, nodeText: nodeText,
-    rate: function () { return rate; },
+    rate: function () { return current ? current.rate : rate; },
     supported: speech.supported,
     visible: visible
   };

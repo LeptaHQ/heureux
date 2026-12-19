@@ -3,13 +3,14 @@ from datetime import timedelta
 from html.parser import HTMLParser
 from io import StringIO
 import json
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 import httpx
 
 from django.core import signing
 from django.core.management import call_command
 from django.core.management.base import CommandError
+from django.db import OperationalError
 from django.template import Context, Template
 from django.test import Client, SimpleTestCase, TestCase, override_settings
 from django.urls import reverse
@@ -18,7 +19,7 @@ from django.utils import timezone
 from study.expression.eo.tache_3.audio import NarrationError, PreSynthesisRejection, SAMPLE_REJECTION_LIMIT
 from study.catalogue import registry as catalogue
 from study.catalogue.loader import load_comprehension_tests
-from study.audio import listening
+from study.audio import french, listening
 from study.audio.heureux_voices import LISTENING_VOICES
 from study.management.commands.import_content import Command
 from study.expression.eo.tache_3.audio import SAMPLE_GROUP, narration_presentation, narration_spec
@@ -303,6 +304,21 @@ class FrenchAudioTests(TestCase):
         provider.assert_not_called()
         self.assertEqual(FrenchNarrationBudget.objects.get().reserved_characters, 0)
 
+    def test_worker_renews_only_a_live_recording(self):
+        recording = enqueue(self.spec, self.user.pk, None)
+        now = timezone.now()
+        claim = FrenchNarration.objects.filter(pk=recording.pk)
+        claim.update(status="working", lease_until=now + timedelta(seconds=5))
+        finished = Mock()
+        with patch.object(french.timezone, "now", return_value=now), patch.object(french.connections, "close_all"):
+            finished.wait.side_effect = [False, True]
+            french._renew_recording(claim, finished)
+            self.assertEqual(claim.get().lease_until, now + french.RECORDING_LEASE)
+            claim.update(lease_until=now)
+            finished.wait.side_effect = [False, True]
+            french._renew_recording(claim, finished)
+            self.assertEqual(claim.get().lease_until, now)
+
     def test_private_and_public_identical_text_never_share_a_recording(self):
         public = self.ready()
         private = self.ready(private=True)
@@ -368,6 +384,57 @@ class ListeningAudioTests(TestCase):
     def prepare(self, url, **kwargs):
         return self.client.post(url, {"confirm_cost": True, "pin": AUDIO_PIN, **kwargs}, content_type="application/json")
 
+    @patch("study.audio.french.synthesize", return_value=AUDIO)
+    def test_failed_save_releases_the_next_question_without_refunding_or_repeating(self, provider):
+        first, second = [self.study(1, n).context["listening_audio"] for n in (37, 38)]
+        with (
+            patch.object(EO3Narration.objects, "update_or_create", side_effect=OperationalError("connection lost")),
+            self.assertLogs("study.audio.french", level="ERROR"),
+        ):
+            response = self.prepare(first["prepare_url"])
+        self.assertEqual(response.status_code, 409)
+        self.assertIn("Sauvegarde", response.json()["message"])
+        self.assertEqual(FrenchNarration.objects.get().status, "failed")
+        self.assertFalse(EO3Narration.objects.exists())
+        self.assertEqual(self.prepare(second["prepare_url"]).status_code, 200)
+        self.assertTrue(self.study(1, 38).context["listening_audio"]["ready"])
+        self.assertEqual(provider.call_count, 2)
+        self.assertEqual(
+            FrenchNarrationBudget.objects.get().reserved_characters, first["characters"] + second["characters"],
+        )
+
+    @patch("study.audio.french.synthesize", return_value=AUDIO)
+    def test_live_recording_blocks_spend_but_an_abandoned_recording_does_not(self, provider):
+        first = listening.question_spec(self.study(1, 37).context["question"])
+        second = self.study(1, 38).context["listening_audio"]
+        recording = FrenchNarration.objects.create(
+            pk=first.fingerprint, status="working", target_group=first.group, text=first.text,
+            voice_id=first.voice_id, model_id=first.model_id, lease_until=timezone.now() + timedelta(seconds=30),
+        )
+        response = self.prepare(second["prepare_url"])
+        self.assertEqual(response.status_code, 409)
+        self.assertEqual(response.json()["error"], "recording_busy")
+        provider.assert_not_called()
+        recording.lease_until = timezone.now() - timedelta(seconds=1)
+        recording.save(update_fields=["lease_until"])
+        self.assertEqual(self.prepare(second["prepare_url"]).status_code, 200)
+        recording.refresh_from_db()
+        self.assertEqual(recording.status, "failed")
+        self.assertEqual(FrenchNarrationBudget.objects.get().reserved_characters, second["characters"])
+        provider.assert_called_once()
+
+    @patch("study.audio.french.synthesize")
+    def test_late_result_cannot_complete_or_release_a_replacement_attempt(self, provider):
+        def replace_attempt(spec):
+            FrenchNarration.objects.filter(pk=spec.fingerprint).update(created_at=timezone.now() + timedelta(seconds=1))
+            return AUDIO
+
+        provider.side_effect = replace_attempt
+        response = self.prepare(self.study(1, 37).context["listening_audio"]["prepare_url"])
+        self.assertEqual(response.status_code, 409)
+        self.assertEqual(FrenchNarration.objects.get().status, "working")
+        self.assertFalse(EO3Narration.objects.exists())
+
     @patch("study.expression.eo.tache_3.audio.httpx.HTTPTransport")
     def test_one_bounded_french_dialogue_per_question_with_only_the_spoken_words(self, factory):
         requests = []
@@ -418,7 +485,7 @@ class ListeningAudioTests(TestCase):
         with self.settings(ON_VERCEL=True):
             self.assertEqual(self.prepare(url).status_code, 503)
         with self.settings(FRENCH_AUDIO_GENERATION_ENABLED=False):
-            self.assertNotContains(self.study(1, 1), "data-eo3-prepare")
+            self.assertNotContains(self.study(1, 1), "data-co-prepare")
             self.assertEqual(self.prepare(url).status_code, 503)
         self.assertFalse(FrenchNarration.objects.exists())
         with self.settings(FRENCH_AUDIO_CHARACTER_BUDGET=player["characters"] - 1):
@@ -438,7 +505,7 @@ class ListeningAudioTests(TestCase):
             self.assertEqual(Client().get(media).status_code, 302)
             exam = self.client.post(reverse("study:comprehension_oral_start", args=["co-test-1"]), {"action": "simulation"})
             page = self.client.get(exam.url)
-            for hidden in (media, "data-co-audio-text", "data-eo3-prepare", "anniversaire"):
+            for hidden in (media, "data-co-audio-text", "data-co-prepare", "anniversaire"):
                 self.assertNotContains(page, hidden)
             self.assertEqual(self.client.get(media).status_code, 404)
             self.assertEqual(self.prepare(url).status_code, 404)
@@ -467,7 +534,7 @@ class ListeningAudioTests(TestCase):
         attempt.save(update_fields=["content_snapshot"])
         page = self.client.get(first.url)
         self.assertNotContains(page, "data-co-recorded")
-        self.assertNotContains(page, "data-eo3-prepare")
+        self.assertNotContains(page, "data-co-prepare")
         self.assertContains(page, "Une ancienne réponse.")
         provider.assert_called_once()
 

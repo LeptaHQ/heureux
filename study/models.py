@@ -227,6 +227,7 @@ class FrenchNarration(models.Model):
     voice_id = models.CharField(max_length=128)
     model_id = models.CharField(max_length=128)
     status = models.CharField(max_length=12, default="pending")
+    lease_until = models.DateTimeField(null=True, blank=True)
     target_group = models.CharField(max_length=160, blank=True, default="")
     audio = models.BinaryField(default=bytes)
     created_at = models.DateTimeField(default=timezone.now)

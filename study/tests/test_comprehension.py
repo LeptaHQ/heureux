@@ -1886,6 +1886,7 @@ class OralComprehensionFlowTests(TestCase):
         self.assertNotContains(first, "data-eo3-time")
         self.assertNotContains(first, "data-eo3-seek")
         self.assertNotContains(first, "data-eo3-prepare")
+        self.assertNotContains(first, "data-co-prepare")
 
         for number in range(1, 40):
             question = self.test.questions.get(number=number)

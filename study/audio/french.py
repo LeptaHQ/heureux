@@ -3,11 +3,13 @@
 from datetime import timedelta
 import hashlib
 import json
+import logging
 import re
+import threading
 
 from django.conf import settings
 from django.core import signing
-from django.db import transaction
+from django.db import DatabaseError, InterfaceError, connection, connections, transaction
 from django.db.models import Case, Q, Value, When
 from django.urls import reverse
 from django.utils import timezone
@@ -28,6 +30,34 @@ MAX_SOURCES = 32
 GRANT_AGE = 3600
 SALT = "study.french-audio.source.v1"
 EE2_NARRATION_PREFIX = "ee/tache-2/"
+RECORDING_LEASE = timedelta(seconds=45)
+logger = logging.getLogger(__name__)
+
+
+class RecordingBusy(NarrationError):
+    """No new provider call was made."""
+
+
+def expire_recordings(now):
+    # Older workers have no heartbeat; keep their original grace period during a rollout.
+    FrenchNarration.objects.filter(
+        Q(lease_until__lte=now) | Q(lease_until__isnull=True, created_at__lt=now - timedelta(minutes=10)),
+        status="working",
+    ).update(status="failed", lease_until=None)
+
+
+def _renew_recording(claim, finished):
+    try:
+        while not finished.wait(15):
+            now = timezone.now()
+            try:
+                if not claim.filter(lease_until__gt=now).update(lease_until=now + RECORDING_LEASE):
+                    break
+            except (DatabaseError, InterfaceError) as exc:
+                logger.warning("Audio lease renewal failed error=%s", type(exc).__name__)
+                connections.close_all()
+    finally:
+        connections.close_all()
 
 
 class SpeechError(Exception):
@@ -250,43 +280,58 @@ def generate_prepared(fingerprint, *, pin=None, refresh=False, voice_id=None):
             budget.reserved_characters + len(spec.text) > settings.FRENCH_AUDIO_CHARACTER_BUDGET
         ):
             raise NarrationError("The lifetime character ceiling is exhausted or zero.")
+        if not on_demand:
+            expire_recordings(timezone.now())
         if FrenchNarration.objects.filter(status="working").exists():
-            raise NarrationError("Another recording is in progress. No concurrent paid calls are allowed.")
+            raise RecordingBusy("Another recording is in progress. No concurrent paid calls are allowed.")
         budget.reserved_characters += len(spec.text)
         if recording.target_group and not on_demand:
             budget.sample_claimed = True
         budget.save(update_fields=["reserved_characters", "sample_claimed"])
         recording.status = "working"
-        recording.save(update_fields=["status"])
+        recording.lease_until = timezone.now() + RECORDING_LEASE
+        recording.save(update_fields=["status", "lease_until"])
     # Commit the spend reservation before networking: a crash must not refund it.
+    claim = FrenchNarration.objects.filter(pk=fingerprint, status="working", created_at=recording.created_at)
+    finished = threading.Event()
+    saved = False
     timing = []
     try:
+        threading.Thread(target=_renew_recording, args=(claim, finished), daemon=True).start()
         if recording.target_group and not spec.dialogue:
             audio, timing = synthesize(spec, timing=True)
         else:
             audio = synthesize(spec)
+        _save_recording(claim, recording, spec, audio, timing)
+        saved = True
+        return True
     except PreSynthesisRejection:
         if recording.target_group and not on_demand:
             with transaction.atomic():
                 budget = FrenchNarrationBudget.objects.select_for_update().get(pk=1)
                 # Persist the proof and release its unbilled slot together, never on generic failures.
-                changed = FrenchNarration.objects.filter(
-                    pk=fingerprint, status="working", target_group=SAMPLE_GROUP,
-                ).update(status="plan_denied")
+                changed = claim.filter(target_group=SAMPLE_GROUP).update(status="plan_denied", lease_until=None)
                 if changed:
                     budget.sample_claimed = False
                     budget.save(update_fields=["sample_claimed"])
-        else:
-            FrenchNarration.objects.filter(pk=fingerprint).update(status="failed")
         raise
-    except NarrationError:
-        FrenchNarration.objects.filter(pk=fingerprint).update(status="failed")
-        raise
+    except (DatabaseError, InterfaceError) as exc:
+        logger.error("Audio save failed error=%s", type(exc).__name__)
+        if not connection.in_atomic_block:
+            connection.close()
+        raise NarrationError("Sauvegarde de l’audio non confirmée. Vérifiez la consommation ElevenLabs.") from exc
+    finally:
+        finished.set()
+        if not saved:
+            # A late failure must never release a newer attempt for the same text.
+            claim.update(status="failed", lease_until=None)
+
+
+def _save_recording(claim, recording, spec, audio, timing):
     if recording.target_group:
         with transaction.atomic():
-            # A deleted account must not resurrect a private recording.
-            if not FrenchNarration.objects.filter(pk=fingerprint).update(status="ready"):
-                raise NarrationError("The request was deleted during generation; no recording was saved.")
+            if not claim.update(status="ready", lease_until=None):
+                raise NarrationError("La demande a expiré ou a été supprimée. Aucun audio enregistré.")
             EO3Narration.objects.update_or_create(
                 fingerprint=spec.fingerprint,
                 defaults={
@@ -298,12 +343,9 @@ def generate_prepared(fingerprint, *, pin=None, refresh=False, voice_id=None):
                 # Keep earlier owner-bound takes playable instead of wasting their paid generation.
                 superseded = FrenchNarration.objects.filter(
                     owner_id=recording.owner_id, target_group=recording.target_group, status="ready",
-                ).exclude(pk=fingerprint)
+                ).exclude(pk=recording.pk)
                 superseded.update(status="superseded")
-        return True
+        return
     # A deleted account must not resurrect a private recording.
-    if not FrenchNarration.objects.filter(pk=fingerprint, status="working").update(
-        audio=audio, status="ready",
-    ):
+    if not claim.update(audio=audio, status="ready", lease_until=None):
         raise NarrationError("The request was deleted during generation; no recording was saved.")
-    return True

@@ -308,6 +308,7 @@
       var customPrompt = prompt && prompt.title;
       var status = dialog.querySelector("[data-audio-pin-error]");
       var cancelButtons = dialog.querySelectorAll("[data-audio-pin-cancel]");
+      var device = dialog.querySelector("[data-audio-pin-device]");
       var previousFocus = document.activeElement;
       var title = dialog.querySelector("h2");
       var description = dialog.querySelector("[data-audio-pin-description]");
@@ -337,6 +338,10 @@
         dialog.removeEventListener("cancel", close);
         dialog.removeEventListener("close", close);
         cancelButtons.forEach(function (button) { button.removeEventListener("click", close); });
+        if (device) {
+          device.hidden = true;
+          device.removeEventListener("click", useDevice);
+        }
         if (signal) signal.removeEventListener("abort", close);
         pending = false;
         if (dialog.open) dialog.close();
@@ -353,6 +358,10 @@
         } else resolve(value);
       }
       function close() { finish(null); }
+      function useDevice() {
+        prompt.onDevice();
+        close();
+      }
       function submit(event) {
         event.preventDefault();
         if (!form.reportValidity()) return;
@@ -364,6 +373,10 @@
       dialog.addEventListener("cancel", close);
       dialog.addEventListener("close", close);
       cancelButtons.forEach(function (button) { button.addEventListener("click", close); });
+      if (device && prompt && prompt.onDevice) {
+        device.hidden = false;
+        device.addEventListener("click", useDevice);
+      }
       if (signal) signal.addEventListener("abort", close, {once: true});
       dialog.showModal();
       (picker && !message ? picker.choice : input).focus();
@@ -388,7 +401,7 @@
         body: JSON.stringify(payload), redirect: "error"
       });
       return fetch(url, request).then(function (response) {
-        if (response.status !== 403) return response;
+        if (response.status !== 403 || !response.headers.get("Content-Type")?.includes("application/json")) return response;
         return response.clone().json().then(function (data) {
           if (data.error !== "pin_required" && data.error !== "pin_invalid") return response;
           return askThenSend(data.error === "pin_invalid" ? data.message : "", payload.voice_id);

@@ -20,7 +20,7 @@
     if (player.querySelector(selector)) return;
     var restart = player.querySelector("[data-eo3-restart]");
     if (restart) restart.disabled = true;
-    if (player.hasAttribute("data-co-recorded") ? !ExamAudio : !narrator || !narrator.supported) {
+    if (!player.dataset.coPrepare && (player.hasAttribute("data-co-recorded") ? !ExamAudio : !narrator || !narrator.supported)) {
       announce(player, "Audio français indisponible dans ce navigateur.", true);
       return;
     }
@@ -94,6 +94,10 @@
     player.querySelector("[data-co-audio-stop]").disabled = !playing && !paused;
   }
 
+  function selectedRate(player) {
+    return Number(player.querySelector('[data-eo3-speed][aria-checked="true"]').dataset.eo3Speed);
+  }
+
   function toggleDevice(player, button) {
     if (devicePlayback && devicePlayback.button === button) {
       var handle = devicePlayback.handle;
@@ -113,7 +117,7 @@
       button: button,
       handle: narrator.start({
         source: "comprehension-audio", inline: true, text: nodes.map(narrator.nodeText), nodes: nodes,
-        onstate: sync,
+        rate: selectedRate(player), onstate: sync,
         onstatus: function (text) { announce(player, text, state === "error"); },
         onstop: function () {
           devicePlayback = null;
@@ -395,8 +399,8 @@
       }
       audio.dataset.eo3Initialized = "true";
       syncReadAlongToggles();
-      audio.defaultPlaybackRate = 0.85;
-      audio.playbackRate = 0.85;
+      audio.defaultPlaybackRate = selectedRate(audio.closest("[data-eo3-player]"));
+      audio.playbackRate = audio.defaultPlaybackRate;
       audio.preservesPitch = true;
       if ("webkitPreservesPitch" in audio) audio.webkitPreservesPitch = true;
       ["loadedmetadata", "durationchange", "timeupdate", "ratechange", "play", "pause", "ended", "seeked"]
@@ -533,8 +537,10 @@
       speed.value = String(rate);
       speed.dispatchEvent(new Event("change", { bubbles: true }));
     } else if (option.closest("[data-narrator], [data-co-audio-reader]:not([data-co-recorded])")) {
-      if (!narrator || !narrator.supported) return;
-      narrator.setRate(rate);
+      if (!player || !player.dataset.coPrepare || (devicePlayback && player.contains(devicePlayback.button))) {
+        if (!narrator || !narrator.supported) return;
+        narrator.setRate(rate);
+      }
     } else if (player) {
       var audio = player.querySelector(selector);
       audio.defaultPlaybackRate = rate;
@@ -561,7 +567,14 @@
       var narration = player && player.querySelector(selector);
       if (toggle.hasAttribute("data-co-audio-target") && !narration) {
         if (player.hasAttribute("data-co-single")) playOnce(player, toggle);
-        else toggleDevice(player, toggle);
+        else if (player.dataset.coPrepare && window.HeureuxConnection.online &&
+                 (!devicePlayback || devicePlayback.button !== toggle || devicePlayback.handle.state() === "ended")) {
+          if (devicePlayback) devicePlayback.handle.stop();
+          window.HeureuxPrepareAudio(toggle, narrator && narrator.supported ? function () {
+            toggleDevice(player, toggle);
+          } : null);
+        } else if (narrator && narrator.supported) toggleDevice(player, toggle);
+        else announce(player, "Une connexion Internet est nécessaire pour obtenir un nouvel audio.", true);
         return;
       }
       if (!narration) {

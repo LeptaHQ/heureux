@@ -516,9 +516,10 @@ bilingual options, answer keys and choice explanations together when adding
 questions. Update the published count and range in `comprehension/tests.json`.
 In **Entraînement**, the numbered navigator sits above the quiz. The single
 gold play button plays the full French sequence: dialogue, question and any
-spoken options. It uses the saved recording when available and the device
-voice otherwise. Both support speed, pause, restart and stop. Play never
-prepares a recording. Speaker labels are displayed but not read aloud. Keep
+spoken options. Saved recordings play immediately. If there is no recording,
+Play offers ElevenLabs preparation or the device voice. When preparation is
+unavailable, Play uses the device voice. Both support speed, pause, restart
+and stop. Speaker labels are displayed but not read aloud. Keep
 editorial notes and fragments after the question out of both transcripts.
 
 For spoken options (Tests 1 and 3 Q1–Q9; Test 2 Q1–Q6 and Q8; Test 4 Q1–Q8), the gold button reads
@@ -543,10 +544,10 @@ the alternatives; the applicant speaks the numbered prompt. Run `import_content`
 after changing the notebooks or cast. Existing attempts keep their original
 questions; only identical French scripts can use the current recording.
 
-**Preparing a question.** In free listening, practice or results, select
-**Préparer l’audio avec ElevenLabs** (download icon), check the character
-count and credit notice, then enter the generation PIN to confirm. Press Play
-when the recording is ready. One Text to Dialogue request (`eleven_v3`,
+**Preparing a question.** In free listening, practice or results, press
+**Play**, check the character count and credit notice, then enter the generation
+PIN to prepare and play the recording. **Voix de l’appareil** plays without
+a PIN or a paid request. One Text to Dialogue request (`eleven_v3`,
 French, at most 2,000 input characters) produces a single MP3 shared by
 signed-in learners. `LISTENING_VOICES` in `study/audio/heureux_voices.py`
 maps the roles to Guillaume, Emilie, Martin, Sophie and Léo from the Heureux
@@ -564,6 +565,9 @@ questions. Individual questions can then be adjusted independently. Neither
 marker affects scores or **À étudier**. **Remettre à commencer** ends the
 current practice attempt and clears practice progress and completion, keeping
 past results and both kinds of bookmarks.
+
+Listening practice and review default to **1.25×**. Learners can adjust the
+speed from the player’s speed menu.
 
 **Simulation** starts from the test or **Simulation → Compréhension orale**.
 Each question allows one full playback at normal speed, even after a refresh.
@@ -704,15 +708,14 @@ finite positive `FRENCH_AUDIO_CHARACTER_BUDGET`. This is a **lifetime input
 character ceiling**, including the sample and failed/uncertain attempts, not a
 currency estimate or daily reset. Model pricing/multipliers still apply at
 ElevenLabs. Web requests cannot raise or reset it. Each new recording needs
-its own explicit cost confirmation. In CO, Play uses only saved audio or the
-device voice, without a paid request.
+its own explicit cost confirmation. Pressing Play alone never spends credits.
 
 Every **new** ElevenLabs recording also requires the separate server-side
 `AI_PIN`. Set it in Render's Environment settings; leaving it empty blocks
 new generation, not playback of cached audio. The app requests it in a masked
 dialog for each recording, including edited EO3 responses and general French
-read-aloud. Audio cost confirmations use a download icon to continue to the PIN
-step and a cross to cancel. The app does not remember the PIN or unlock later
+read-aloud. In CO the Play button opens the PIN dialog directly for a new
+recording. The app does not remember the PIN or unlock later
 requests. Incorrect attempts use the existing database-backed IP/account
 throttles. The PIN is never
 included in a URL, saved in an audio record, rendered in HTML or sent to ElevenLabs.
@@ -756,8 +759,12 @@ Reload after editing/expiry. It rejects arbitrary unsigned text, forged or
 cross-account grants, over 32 sources, and over 10,000 combined characters.
 Preparation requests are limited to 3 pending and 10 new requests per account
 per 24 hours, with 100 pending/working requests globally. A transactional DB
-reservation serializes paid calls and prevents duplicate billing. Failed or
-ambiguous attempts are never automatically retried. Only the narrowly classified
+reservation serializes paid calls. A failed synthesis or save releases the slot
+without refunding the reservation. A live worker renews its 45-second lease
+every 15 seconds; after a crash the next request can reclaim the expired slot.
+A lost browser response does not prove the worker stopped. Refresh to check for
+saved audio before requesting the same question again. Failed or ambiguous
+attempts are never automatically retried. Only the narrowly classified
 sample rejection above releases its slot. Pending requests expire
 after 24 hours but still occupy the queue until removed by a trusted operator.
 Inspect provider usage and interrupted `working` rows before any manual

@@ -34,8 +34,8 @@ from study.expression.personalization import effective_response
 from study.navigation.routing import prompt_detail_url, subject_selection_url
 from study.expression.eo.tache_3.responses import reviewed_model
 from study.audio.french import (
-    SpeechError, accessible_recordings, enqueue, generate_prepared, has_saved_recording, media_url,
-    resolve_sources, saved_speech, speech_spec,
+    RecordingBusy, SpeechError, accessible_recordings, enqueue, expire_recordings, generate_prepared,
+    has_saved_recording, media_url, resolve_sources, saved_speech, speech_spec,
 )
 from .comprehension import _active_listening_simulation
 
@@ -220,10 +220,7 @@ def _requested_narration(model, fingerprint, user):
 def _prepare_on_demand(spec, user, owner=None, *, pin=None, refresh=False, voice_id=None):
     now = timezone.now()
     with transaction.atomic():
-        # A crashed worker must not block every later request forever.
-        FrenchNarration.objects.filter(
-            status="working", created_at__lt=now - timedelta(minutes=10),
-        ).update(status="failed")
+        expire_recordings(now)
         recent = FrenchNarration.objects.filter(
             requested_by=user, target_group__gt="", created_at__gte=now - timedelta(days=1),
         )
@@ -237,7 +234,7 @@ def _prepare_on_demand(spec, user, owner=None, *, pin=None, refresh=False, voice
             },
         )
         if recording.status == "working":
-            raise NarrationError("La préparation est déjà en cours. Réessayez dans un instant.")
+            raise RecordingBusy("La préparation est déjà en cours. Réessayez dans un instant.")
         # A superseded take can still have saved media that depends on this journal.
         if recording.status == "ready" or (
             recording.status == "superseded"
@@ -319,6 +316,11 @@ def co_audio_prepare(request, question_id, fingerprint):
                 raise NarrationError("L’enregistrement n’est pas disponible. Rechargez la page.")
     except AudioPinError as exc:
         return _audio_json({"error": exc.code, "message": str(exc)}, exc.status)
+    except RecordingBusy:
+        return _audio_json({
+            "error": "recording_busy",
+            "message": "Un enregistrement est en cours. Aucune nouvelle demande envoyée. Réessayez dans un instant.",
+        }, 409)
     except PreSynthesisRejection:
         return _audio_json({
             "message": "Le forfait ElevenLabs ne permet pas d’utiliser les voix de cette question. "

@@ -60,7 +60,7 @@
 @media (max-width: 379px) {
   .co-test-table .co-test-sessions { display: none; }
 }
-.co-position, .co-exit, .co-reveal small {
+.co-position, .co-exit {
   color: var(--text-soft);
   font-size: .9rem;
 }

@@ -1337,7 +1337,7 @@ So it’s a language that’s changing very, very quickly. You can see it every 
 
 **Femme :** Qu'est-ce que tu veux faire pour les prochaines vacances? Il faut qu'on s'organise.
 
-**Interlocuteur :** Oui, sinon ce sera difficile de trouver un chalet disponible. J'aimerais bien aller dans les Laurentides. Les vaillants cours y seront tout le mois d'août.
+**Interlocuteur :** Oui, sinon ce sera difficile de trouver un chalet disponible. J'aimerais bien aller dans les Laurentides. Les Vaillancourt y seront tout le mois d'août.
 
 **Femme :** Oh non! On y passe tous nos étés depuis dix ans.
 
@@ -1508,13 +1508,13 @@ Well, they’d both had enough of seeing their little ones stuff themselves with
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Intervenant :** Quand j'étais adolescent, j'avais écrit un long poème à Georges Brassens. J'avais fini de le recopier, enfin c'était une espèce de chanson que j'avais fini de recopier dans le bistrot en face de l'impasse Florimant où il habitait, et j'étais allé lui porter.
+**Intervenant :** Quand j'étais adolescent, j'avais écrit un long poème à Georges Brassens. J'avais fini de le recopier, enfin c'était une espèce de chanson que j'avais fini de recopier dans le bistrot en face de l'impasse Florimont où il habitait, et j'étais allé lui porter.
 
 Sauf qu'il n'habitait plus là depuis des années et que j'étais assez rassuré qu'il n'habite plus là parce que je ne sais pas ce que je lui aurais raconté.
 
-Mais je l'avais écrite et je me dis que que si un jour j'avais reçu un petit mot de Brassens me disant « J'ai lu vos chansons et j'aimerais bien vous en parler », ça m'aurait intéressé.
+Mais je l'avais écrite et je me dis que si un jour j'avais reçu un petit mot de Brassens me disant « J'ai lu vos chansons et j'aimerais bien vous en parler », ça m'aurait intéressé.
 
-**Question 22.** Qu'aurait souhaité cette personne en allant chez George Brassens ?
+**Question 22.** Qu'aurait souhaité cette personne en allant chez Georges Brassens ?
 
 </details>
 

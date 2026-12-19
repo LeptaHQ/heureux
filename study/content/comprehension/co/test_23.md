@@ -39,7 +39,7 @@ The Série 18 screen recording has no audio track. The practice readings follow 
 
 **Q28–Q33.** Q28 follows Test 18 Q27 for *au gré de la Seine*, the comparison with walking or taking a coach, and *sous* rather than *sur* the bridges. The company name *Sarine* is uncertain. The words after *clientèle* and before *nous allons longer* are too garbled to recover. Q29 uses *assurez-vous* as in Test 11 Q28 but keeps *cet imprévu*. In Q31, *au coin du feu* replaces “au point du feu”. The card asks about “la famille de réfugiés”, but both the passage and the explanation describe families in the future. We read *la famille du futur* and supply the missing *la* in A. Q32 restores *faisait son chemin* and agreement in the question. The last lines in Q33 about workshops closing are approximate.
 
-**Q34–Q39.** Q34’s programme introduction and *ça dure* are reconstructed. The guest’s reply uses *invente* from the introduction for “attend” and omits an unclear aside. *Philippe Eiffel* is the spelling on the card. Q35’s opening is read as the companies paying for audits; the firm’s name is unclear and omitted. Q36 reconstructs the opening, the local partners and benefits, the transition into the selection criteria and the likely *Tanzanie*. Q37 reads *Sciences Humaines* and *cruauté* but keeps the printed *Thomas Le Feltier*; the names are uncertain. Q38 reads *ça devrait s’arranger* for “s’allonger”. The agreement is clearest in the comparison with neighbours, not the breakdown by age and sex. Q39 follows Tests 11 and 16 Q39 for the serotonin phrase and the broken ending about aggression and isolation. It keeps this card’s *a des effets positifs* and *abaisse la tension*. The medical claims in these reports are the speakers’ views.
+**Q34–Q39.** Q34 follows Test 34 Q35 for *Le Zoom de France Info*, *ça dure*, *qui a beaucoup apporté* and *elle invente*. The card calls the guest *Philippe Eiffel*. Test 34 gives *Éven*; the French national library lists him as *Philippe Even*. This version ends with *l’éliminer* rather than *la guérir*. Q35’s opening is read as the companies paying for audits; the firm’s name is unclear and omitted. Q36 reconstructs the opening, the local partners and benefits, the transition into the selection criteria and the likely *Tanzanie*. Q37 reads *Sciences Humaines* and *cruauté*. The magazine credits the article to *Thomas Lepeltier*, printed here as *Thomas Le Feltier* and in Test 34 as *Thomas Le Pelletier*. Q38 reads *ça devrait s’arranger* for “s’allonger”. The agreement is clearest in the comparison with neighbours, not the breakdown by age and sex. Q39 follows Tests 11 and 16 Q39 for the serotonin phrase and the broken ending about aggression and isolation. It keeps this card’s *a des effets positifs* and *abaisse la tension*. The medical claims in these reports are the speakers’ views.
 
 </details>
 
@@ -247,7 +247,7 @@ The Série 18 screen recording has no audio track. The practice readings follow 
 
 **Auteur :** Oui, c’est une question d’éthique animale. Moi, je pense qu’il y a une grande évolution de la société. La notion de cruauté envers les animaux a de plus en plus de mal à être acceptée. Or, on a assisté, ces cinquante dernières années, à la mise en place d’une industrie de la viande qui fait terriblement souffrir les animaux.
 
-**Question 37.** Sur quoi s’appuient les recommandations de Thomas Le Feltier ?
+**Question 37.** Sur quoi s’appuient les recommandations de Thomas Lepeltier ?
 
 </details>
 
@@ -258,7 +258,7 @@ The Série 18 screen recording has no audio track. The practice readings follow 
 
 **Writer:** Yes, it’s a question of animal ethics. I think society is changing enormously. People are finding cruelty to animals harder and harder to accept. Yet over the last fifty years we’ve seen a meat industry develop that causes animals terrible suffering.
 
-**Question 37.** What does Thomas Le Feltier base his recommendations on?
+**Question 37.** What does Thomas Lepeltier base his recommendations on?
 
 </details>
 
@@ -445,9 +445,9 @@ The Série 18 screen recording has no audio track. The practice readings follow 
 <details lang="fr" markdown="1">
 <summary>Transcription française · passages reconstitués</summary>
 
-**Journaliste :** France Info consacre ce matin une émission aux dérives de l’industrie pharmaceutique, ou comment inventer de nouvelles maladies pour recycler d’anciennes molécules. Le mal de dos est devenu une spondylarthrite ankylosante, une période de tristesse cache forcément une dépression. Aujourd’hui, on a l’impression, Philippe Eiffel, que tout est maladie.
+**Journaliste :** Le Zoom de France Info consacré ce matin aux dérives de l’industrie pharmaceutique, ou comment inventer de nouvelles maladies pour recycler d’anciennes molécules. Le mal de dos est devenu une spondylarthrite ankylosante, une période de tristesse cache forcément une dépression. Aujourd’hui, on a l’impression, Philippe Even, que tout est maladie.
 
-**Invité :** Oui, ça fait maintenant quinze ans que ça dure. Vous savez, quand une industrie comme celle-là ne trouve plus de médicaments, alors elle invente des maladies pour recycler les molécules antérieures et trouver de nouveaux créneaux d’exploitation. C’est absolument scandaleux.
+**Invité :** Oui, ça fait maintenant quinze ans que ça dure. Vous savez, quand une industrie comme celle-là, qui a beaucoup apporté, ne trouve plus de médicaments, alors elle invente des maladies pour recycler les molécules antérieures et trouver de nouveaux créneaux d’exploitation. C’est absolument scandaleux.
 
 **Invité :** La spondylarthrite ankylosante est une maladie exceptionnelle. Et deuxièmement, malheureusement, on n’a aucun moyen de l’éliminer.
 
@@ -458,9 +458,9 @@ The Série 18 screen recording has no audio track. The practice readings follow 
 <details lang="en" markdown="1">
 <summary>English translation · includes reconstructed wording</summary>
 
-**Presenter:** This morning France Info is looking at alleged abuses in the pharmaceutical industry, or how to invent new illnesses to find new uses for old drugs. Backache has turned into ankylosing spondylitis, and a spell of sadness supposedly has to mean there’s depression underneath. These days, Philippe Eiffel, you get the impression that everything’s an illness.
+**Presenter:** This morning, France Info’s Le Zoom looks at alleged abuses in the pharmaceutical industry, or how to invent new illnesses to find new uses for old drugs. Backache has turned into ankylosing spondylitis, and a spell of sadness supposedly has to mean there’s depression underneath. These days, Philippe Even, you get the impression that everything’s an illness.
 
-**Guest:** Yes, this has been going on for fifteen years now. You know, when an industry like that stops discovering new drugs, it invents illnesses so it can reuse existing compounds and find new markets for them. It’s absolutely scandalous.
+**Guest:** Yes, this has been going on for fifteen years now. You know, when an industry like that, one that’s contributed so much, stops discovering new drugs, it invents illnesses so it can reuse existing compounds and find new markets for them. It’s absolutely scandalous.
 
 **Guest:** Ankylosing spondylitis is a very rare disease. And secondly, unfortunately, we have no way of getting rid of it.
 

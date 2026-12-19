@@ -440,6 +440,17 @@
       "order": 31,
       "source": "test_31.md",
       "is_published": true
+    },
+    {
+      "slug": "co-test-32",
+      "mode": "orale",
+      "number": 32,
+      "title": "Test 32",
+      "description": "Q1 à Q39",
+      "expected_question_count": 39,
+      "order": 32,
+      "source": "test_32.md",
+      "is_published": true
     }
   ]
 }

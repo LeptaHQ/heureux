@@ -35,7 +35,7 @@ All 39 questions in Série 24 have written French transcripts. The practice read
 
 **Q10–Q19.** In Q10, *venez chercher* uses the infinitive. Q12 reads *du temps de gagné* and *moins disponibles*, consistent with the examples of trying to contact professors. In Q15 the line after *rénovations* is garbled. *À prévoir* is a plausible practice reading, not confirmed wording. In Q16 the pointer obscures the end of *on ne se verra pas*. Q19 starts with *Rémi, vous avez deux activités*, just as it does in Test 19 Q20. The interview establishes two jobs, not necessarily two employers.
 
-**Q20–Q29.** Q20 drops a stray reference to a second question. Q22 follows Test 4 for the federation’s name and the expression *juge et partie*. Q23 smooths out hesitations and repeated words. Q25 reads *créditer* for putting money on a gift card. In Q26, Test 9 Q25 helps restore *à deux pas du centre-ville*. Q27’s closing *sauf moi* clarifies the broken sentence about recognizing oneself as a writer. In Q28, *confiture* fits both references to the jam. The contradictory fragment about the hour is omitted. Q29 is a short excerpt; it only tells us about setting time aside to read.
+**Q20–Q29.** Q20 drops a stray reference to a second question. Q22 follows Test 4 for the federation’s name and the expression *juge et partie*. Q23 smooths out hesitations and repeated words. Q25 reads *créditer* for putting money on a gift card. In Q26, Test 9 Q25 helps restore *à deux pas du centre-ville*. Q27’s closing *sauf moi* clarifies the broken sentence about recognizing oneself as a writer. In Q28, Test 32 Q28 confirms *confiture* and supplies *à l’heure normale* for the garbled *à l’heure, oui, mais à l’heure, non*. Q29 is a short excerpt; it only tells us about setting time aside to read.
 
 **Q30–Q39.** Q30’s introduction is reconstructed. The speaker lists protections but doesn’t describe checking every formality. In Q31, *parlers* means ways of speaking. Q32 follows Test 15 for *foot* and *il n’y a pas que la santé*. Q34 uses *expatriés* for the partly obscured word. Q35’s broken opening exchange is rephrased around the clear example about maths. Q36 reads *mouvement de fond* for a lasting trend. Q37’s last sentence reconstructs the reference to parents’ difficulties raising their children. In Q38, *boom minier* and *bungalows* follow the earlier Fermont passages. *Cette élue* agrees with *la mairesse* and sounds like the printed *cet élu*. Q39 uses *Monet* and *Impression, soleil levant*, as in Test 5. The guide’s description of the light as *crépuscule* is kept.
 
@@ -59,7 +59,7 @@ All 39 questions in Série 24 have written French transcripts. The practice read
 | 31 · A new radio programme | *à travers la chanson*, *surtout*, *différents parlers*, *acadien*, *québécois*, *pour terminer* | What will the audience hear, and what does the presenter especially want them to discover through it? |
 | 30 · Renting out a car | *un propriétaire*, *il a peur*, *un contrat*, *un système d’assurance*, *un système de caution*, *rassuré* | Whose worry is the speaker addressing? Which parts of the rental arrangement help with it? |
 | 29 · Making time to read | *les enfants à côté*, *se donner la peine*, *ce temps-là*, *consacré à la lecture* | Picture the speaker protecting a few minutes of her day. What does she want to spend them on? |
-| 28 · An observation at breakfast | *une horloge interne*, *la confiture*, *à l’intérieur*, *quand même*, *donc*, *un mécanisme de mesure du temps* | What changed when the man ate indoors? What did the bees do despite that change? |
+| 28 · An observation at breakfast | *une horloge interne*, *la confiture*, *à l’intérieur*, *quand même*, *à l’heure normale*, *un mécanisme de mesure du temps* | What changed when the man ate indoors? What stayed the same? |
 | 27 · A writer looks back | *je n’ai jamais arrêté*, *tout petit garçon*, *écrivait des histoires*, *ce que je faisais*, *le pommier*, *sauf moi* | When did he start writing? When did he realize there was anything unusual about it? |
 | 26 · Apartment hunting in Québec City | *six mois à peine*, *en quelques jours*, *sur place*, *ce n’était pas le cas* | One duration describes Camille’s stay; the other describes a search. Which one matters here? |
 | 25 · A return at a clothes shop | *il y a trois jours*, *un avoir*, *il est valable*, *dans une semaine*, *la carte cadeau*, *elle est valable* | Attach each time period to a noun. Which one goes with *il*, and which with *elle*? |
@@ -809,7 +809,7 @@ All 39 questions in Série 24 have written French transcripts. The practice read
 <details lang="fr" markdown="1">
 <summary>Transcription française · passages reconstitués</summary>
 
-**Intervenant :** Le premier à avoir une indication que les organismes, et en particulier les animaux, avaient une horloge interne, c’est un médecin suisse qui observait les abeilles en prenant son petit déjeuner à la terrasse de son chalet. Elles étaient attirées par la confiture. Et puis un jour, il faisait mauvais, il a pris son petit déjeuner à l’intérieur. Les abeilles ne pouvaient pas sentir la confiture, mais elles sont quand même venues la chercher. Donc, c’est une indication qu’il n’y avait pas juste un rythme, mais un mécanisme de mesure du temps.
+**Intervenant :** Le premier à avoir une indication que les organismes, et en particulier les animaux, avaient une horloge interne, c’est un médecin suisse qui observait les abeilles en prenant son petit déjeuner à la terrasse de son chalet. Elles étaient attirées par la confiture. Et puis un jour, il faisait mauvais, il a pris son petit déjeuner à l’intérieur. Les abeilles ne pouvaient pas sentir la confiture, mais elles sont quand même venues la chercher à l’heure normale. Donc, c’est une indication qu’il n’y avait pas juste un rythme, mais un mécanisme de mesure du temps.
 
 **Question 28.** Quelle conclusion le savant a-t-il tirée en observant les abeilles ?
 
@@ -818,7 +818,7 @@ All 39 questions in Série 24 have written French transcripts. The practice read
 <details lang="en" markdown="1">
 <summary>English translation · includes reconstructed wording</summary>
 
-**Speaker:** The first person to get a clue that living things, particularly animals, had an internal clock was a Swiss doctor who watched bees while having breakfast on the terrace of his chalet. They were attracted by the jam. Then one day the weather was bad and he had breakfast indoors. The bees couldn’t smell the jam, but they still came looking for it. So that suggested there was more than just a rhythm at work. There was a way of measuring time.
+**Speaker:** The first person to get a clue that living things, particularly animals, had an internal clock was a Swiss doctor who watched bees while having breakfast on the terrace of his chalet. They were attracted by the jam. Then one day the weather was bad and he had breakfast indoors. The bees couldn’t smell the jam, but they still came looking for it at the usual time. So that suggested there was more than just a rhythm at work. There was a way of measuring time.
 
 **Question 28.** What conclusion did the scientist draw from watching the bees?
 
@@ -836,7 +836,7 @@ All 39 questions in Série 24 have written French transcripts. The practice read
 
 **Answer: A**
 
-**A.** Even when the doctor ate indoors and the bees couldn’t smell the jam, they still came looking for it. He takes that as a clue that **the bees can keep track of time internally**. His phrase *un mécanisme de mesure du temps* is another way of describing an internal clock.
+**A.** When the doctor moved indoors, the bees couldn’t smell the jam. Yet they still came *à l’heure normale*, at the usual breakfast time. **The bees seemed to know when to arrive even without the smell to guide them.** That’s what the doctor means by *une horloge interne*, an internal clock.
 
 **B.** They used to come for the jam while he was sitting outside. He doesn’t describe them avoiding him.
 
@@ -855,6 +855,7 @@ All 39 questions in Série 24 have written French transcripts. The practice read
 | la confiture | jam |
 | sentir | to smell |
 | quand même | all the same, even so |
+| à l’heure normale | at the usual time |
 | mesurer le temps | to measure time |
 | tirer une conclusion | to draw a conclusion |
 

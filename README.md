@@ -548,7 +548,8 @@ Test 14 (Série 27), Test 15 (Série 26), Test 16 (Série 25), Test 17 (Série 2
 Test 18 (Série 23), Test 19 (Série 22), Test 20 (Série 21), Test 21 (Série 20),
 Test 22 (Série 19), Test 23 (Série 18), Test 24 (Série 17), Test 25 (Série 16),
 Test 26 (Série 15), Test 27 (Série 14), Test 28 (Série 13), Test 29 (Série 12),
-Test 30 (Série 11) and Test 31 (Série 10). All thirty-one run from Q39 to Q1 for review.
+Test 30 (Série 11), Test 31 (Série 10) and Test 32 (Série 9).
+All thirty-two run from Q39 to Q1 for review.
 Heureux presents questions, results and bookmarks from Q1 to Q39.
 Keep the original numbers, quick-review rows, numbered prompts, four
 bilingual options, answer keys and choice explanations together when adding
@@ -562,7 +563,7 @@ and stop. Speaker labels are displayed but not read aloud. Keep
 editorial notes and fragments after the question out of both transcripts.
 
 For spoken options (Tests 1, 3, 11, 16, 22, 23, 27, 28 and 31 Q1–Q9; Test 2 Q1–Q6 and Q8; Tests 4, 6, 8, 15, 17, 19 and 24 Q1–Q8;
-Tests 5, 20 and 30 Q1–Q6; Tests 7, 13, 14, 21 and 26 Q1–Q7; Tests 9, 10, 12, 18, 25 and 29 Q1–Q10), the gold button reads A–D in order.
+Tests 5, 20 and 30 Q1–Q6; Tests 7, 13, 14, 21 and 26 Q1–Q7; Tests 9, 10, 12, 18, 25, 29 and 32 Q1–Q10), the gold button reads A–D in order.
 The importer checks both languages against the choices table,
 then uses that table alone for playback and correction. Only the letters
 appear on the buttons until correction. The supplied illustrations in
@@ -653,6 +654,9 @@ buyers may throw away food they could still use.
 Test 31 Q25 clarifies the exchange in Test 8 Q25: the applicant says
 *votre formation* and the adviser says *notre formation*. The centres
 are labelled CDV and CDB respectively. Q32 reads the duplicated prompt once.
+Test 32 has no pictures. Q26 confirms *Loïc Le Meur* and *Seesmic* in
+Test 30 Q26. Q28 restores *à l’heure normale* in Test 17 Q28: the bees
+arrive at the usual time even without the smell of jam.
 Keep personal answer annotations out of the shared notebooks.
 
 Each `test_NN.voices.json` beside a CO notebook assigns French voice roles

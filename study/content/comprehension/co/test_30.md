@@ -24,6 +24,8 @@ For Q35 and Q38, ask yourself what the numbers actually tell you. Do more festiv
 | 31–35 | B A D C C |
 | 36–39 | A C B A |
 
+**Points shown on the cards:** Q1–4: 3 each; Q5–10: 9; Q11–19: 15; Q20–29: 21; Q30–35: 26; Q36–39: 33. Total: 699.
+
 **Three explanations on the cards can lead you astray.** In Q2 the picture shows a woman holding a phone out to a child, not two children playing video games. In Q32, *aux dépens des valeurs sûres* means the old favourites lose out, not that the city favours tradition. In Q36 the note says the industry loses out, but the card marks *les acheteurs*. The speaker describes buyers throwing away food that may still be good. He also mentions pressure on businesses, but he doesn’t say they changed the rules on dates.
 
 </details>
@@ -37,7 +39,7 @@ The Série 11 screen recording shows the expanded cards but has no audio track. 
 
 **Q13–Q24.** Thomas makes the invitation in Q13. The card doesn’t mark the turns around *ça va ?* or *ce n’est pas loin*. Q14 uses *Pascale* from the introduction for *Pascal* in the question. In Q15, Rachida is the one leaving before her brother arrives. Q16 reads *ils me manquent* for the family and friends, and Q17 uses *déçue* to agree with *restée*. Q20 follows Test 22 Q19 for the broken line about internships and 150 applicants. In Q22, B really does say *en autonomie*, unlike *en automne* in Test 26 Q23. In Q24, only the boyfriend was transferred.
 
-**Q26–Q31.** Q26 has *Loïc Lemaire* in the introduction, *Loïc Lemeur* in the question and *sismique* for the company. The profile points to Loïc Le Meur and Seesmic. The opening and the link about the size of the business are reconstructed. Q27 leaves the stray *Merci* after the question out of the reading. Q29 keeps *au bord* as printed; it isn’t clear what the place is. Q30 reads *prêt à remplacer*. In Q31 we keep the speaker’s hesitation about 1915 and use the parallel passage in Test 26 Q31 for the damaged sentence about what the observation confirms.
+**Q26–Q31.** Q26 has *Loïc Lemaire* in the introduction, *Loïc Lemeur* in the question and *sismique* for the company. Test 32 Q26 confirms *Loïc Le Meur* and *Seesmic*. This card says *il était commerçant*, not *ils étaient commerçants*. The opening and the link about the size of the business are reconstructed. Q27 leaves the stray *Merci* after the question out of the reading. Q29 keeps *au bord* as printed; it isn’t clear what the place is. Q30 reads *prêt à remplacer*. In Q31 we keep the speaker’s hesitation about 1915 and use the parallel passage in Test 26 Q31 for the damaged sentence about what the observation confirms.
 
 **Q32.** The card jumps straight from *Des commentaires sur la gastronomie de Toronto ?* to *à Toronto, la capitale des affaires, on gère tout au dépens des valeurs sûres*. The practice reading corrects *au* to *aux* and restores the missing middle from Test 5 Q33. Test 21 Q32 has the same restaurant example but says *très tendance* where Test 5 has *très en avance*. We can’t tell which phrase was spoken here.
 

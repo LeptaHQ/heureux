@@ -35,6 +35,7 @@ from study.models import (
     Card,
     CardState,
     CardType,
+    ComprehensionAttemptStatus,
     ComprehensionMode,
     ComprehensionQuestionStudy,
     LearningLessonProgress,
@@ -16714,7 +16715,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(resume.locator('[data-icon="play"]')).to_be_visible()
         resume.click()
         expect(self.page).to_have_url(setup)
-        self.page.get_by_role("link", name="Reprendre la simulation").click()
+        self.page.locator(".lv-saved time").click()
         expect(timer).to_be_visible()
         test.attempts.filter(is_simulation=True).update(started_at=timezone.now() - timedelta(minutes=34, seconds=58))
         self.page.reload()
@@ -16723,7 +16724,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.get_by_role("link", name="Refaire la simulation").click()
         expect(self.page).to_have_url(setup)
         expect(self.page.locator(".lv-saved li")).to_have_count(1)
-        self.page.locator(".lv-saved").get_by_role("link", name="Résultats").click()
+        self.page.locator(".lv-saved").get_by_text("0/39").click()
         expect(self.page.locator(".ce-results-hero")).to_contain_text("39 sans réponse")
 
     @override_settings(FRENCH_AUDIO_ENABLED=True)
@@ -16768,13 +16769,16 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.get_by_role("button", name="Nouvelle séance").click()
         expect(self.page.locator("h1")).to_have_text("Question 1")
         self.page.get_by_role("link", name="Retour au test").click()
-        self.page.get_by_role("link", name="Historique · 2").click()
         sessions = self.page.locator(".lv-saved li")
         expect(sessions).to_have_count(2)
+        history = self.page.get_by_role("region", name="Historique · Pratique")
+        expect(history.locator(".btn")).to_have_count(0)
         for width in (1280, 390, 320):
             self.page.set_viewport_size({"width": width, "height": 844})
+            box = history.bounding_box()
+            self.assertLessEqual(box["y"] + box["height"], self.page.locator(".co-index-grid").bounding_box()["y"])
             self.assert_no_horizontal_overflow()
-        sessions.last.get_by_role("button", name="Reprendre").click()
+        sessions.last.get_by_text("En pause").click()
         expect(self.page.locator("h1")).to_have_text("Question 3")
         self.page.get_by_role("link", name="Retour au test").click()
         delete = sessions.first.get_by_role("button", name="Supprimer la séance")
@@ -16786,10 +16790,21 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         dialog.locator("[data-confirm-accept]").click()
         expect(sessions).to_have_count(1)
         self.assertEqual(test.attempts.get(), first)
+        sessions.first.locator("time").click()
+        expect(self.page.locator("h1")).to_have_text("Question 3")
+        completed = factories.make_comprehension_attempt(
+            user=self.user, test=test, status=ComprehensionAttemptStatus.COMPLETED, answered_questions=39,
+        )
+        self.page.get_by_role("link", name="Retour au test").click()
+        self.page.set_viewport_size({"width": 1280, "height": 844})
+        sessions.filter(has_text="39/39").click()
+        expect(self.page).to_have_url(self.live_server_url + reverse(
+            "study:comprehension_oral_results", args=[test.slug, completed.pk],
+        ))
 
     def test_listening_reader_turns_the_test_table_but_not_when_tapping_a_marker(self):
         test = factories.make_comprehension_test(mode=ComprehensionMode.ORALE, question_count=39)
-        self.page.set_viewport_size({"width": 930, "height": 1240})
+        self.page.set_viewport_size({"width": 930, "height": 980})
         self.page.evaluate("localStorage.setItem('theme', 'reader')")
         self.page.goto(self.live_server_url + reverse("study:comprehension_oral_test", args=[test.slug]))
         marker = self.page.locator(".co-track").first.get_by_role("checkbox")
@@ -16797,9 +16812,9 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(marker).to_be_checked()
         self.assertEqual(self.page.evaluate("scrollY"), 0)
 
-        self.page.touchscreen.tap(922, 620)
+        self.page.touchscreen.tap(922, 490)
         self.assertGreater(self.page.evaluate("scrollY"), 0)
-        self.page.touchscreen.tap(8, 620)
+        self.page.touchscreen.tap(8, 490)
         self.assertEqual(self.page.evaluate("scrollY"), 0)
 
     def test_listening_reader_scrolls_past_question_numbers_and_reveals_the_transcript(self):
@@ -16891,6 +16906,10 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             button = checkbox.bounding_box()
             tick = checkbox.locator("svg").bounding_box()
             bookmark = rows.first.get_by_role("button").bounding_box()
+            ring = rows.first.locator(".question-study__icon").bounding_box()
+            self.assertLessEqual(ring["width"], 26)
+            self.assertLessEqual(rows.first.bounding_box()["height"], 38)
+            self.assertEqual(checkbox.evaluate("el => getComputedStyle(el, '::before').width"), f"{ring['width']:g}px")
             for axis, size in (("x", "width"), ("y", "height")):
                 self.assertAlmostEqual(button[size], bookmark[size], delta=1)
                 self.assertAlmostEqual(

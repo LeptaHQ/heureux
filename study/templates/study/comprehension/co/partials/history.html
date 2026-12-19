@@ -1,30 +1,31 @@
 {% extends "study/simulation/partials/saved_sessions.html" %}
-{% block history_title %}Historique · {% if active_nav_area == "simulation" %}Simulation{% else %}Pratique{% endif %}{% endblock %}
+{% block history_title %}Historique · {% if active_nav_area == "simulation" %}Simulation{% else %}Pratique{% endif %} <span class="muted">({{ saved_sessions_page.paginator.count }})</span>{% endblock %}
 {% block delete_message %}Supprimer cette séance et ses réponses ? Cette action est définitive.{% endblock %}
 {% block session_info %}
   {% with attempt=item.attempt %}
-    <div>
-      <time datetime="{{ item.created_at|date:'c' }}">{{ item.created_at|date:"j M Y · H:i" }}</time>
-      <span>
-        {% if attempt.status == "completed" %}
-          {{ attempt.score }}/{{ attempt.total_questions }} · {{ attempt.percentage }} %
-        {% else %}
-          {% if attempt.status == "in_progress" %}En cours{% else %}En pause{% endif %} · {{ attempt.answer_total }}/{{ attempt.total_questions }}
-        {% endif %}
-      </span>
-    </div>
-    {% if attempt.status == "completed" %}
-      {% if not test.active_simulation %}
-        <a class="btn btn--sm" href="{% url test.results_route test.slug attempt.pk %}">Résultats</a>
-      {% endif %}
-    {% elif attempt.is_simulation %}
-      <a class="btn btn--sm" href="{% url test.question_route test.slug attempt.pk attempt.current_question %}">Reprendre</a>
-    {% elif test.is_active and test.is_published %}
-      <form method="post" action="{% url test.start_route test.slug %}">
+    {% if attempt.status == "completed" and not test.active_simulation %}
+      {% url test.results_route test.slug attempt.pk as session_url %}
+    {% elif attempt.status == "in_progress" and test.is_active and test.is_published %}
+      {% url test.question_route test.slug attempt.pk attempt.current_question as session_url %}
+    {% endif %}
+    {% if session_url %}
+      <a class="co-history-row" href="{{ session_url }}">
+        <span class="sr-only">{% if attempt.status == "completed" %}Résultats du{% else %}Reprendre la séance du{% endif %}</span>
+        {% include "study/comprehension/co/partials/history_summary.html" %}
+      </a>
+    {% elif attempt.status == "abandoned" and not attempt.is_simulation and test.is_active and test.is_published %}
+      <form class="co-history-resume" method="post" action="{% url test.start_route test.slug %}">
         {% csrf_token %}
         <input type="hidden" name="attempt_id" value="{{ attempt.pk }}">
-        <button class="btn btn--sm" name="action" value="resume">Reprendre</button>
+        <button class="co-history-row" type="submit" name="action" value="resume">
+          <span class="sr-only">Reprendre la séance du</span>
+          {% include "study/comprehension/co/partials/history_summary.html" %}
+        </button>
       </form>
+    {% else %}
+      <div class="co-history-row">
+        {% include "study/comprehension/co/partials/history_summary.html" %}
+      </div>
     {% endif %}
   {% endwith %}
 {% endblock %}

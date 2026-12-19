@@ -1,0 +1,8 @@
+<time datetime="{{ attempt.started_at|date:'c' }}">{{ attempt.started_at|date:"j M Y · H:i" }}</time>
+<span>
+  {% if attempt.status == "completed" %}
+    {{ attempt.score }}/{{ attempt.total_questions }} · {{ attempt.percentage }} %
+  {% else %}
+    {% if attempt.status == "in_progress" %}En cours{% else %}En pause{% endif %} · {{ attempt.answer_total }}/{{ attempt.total_questions }}
+  {% endif %}
+</span>

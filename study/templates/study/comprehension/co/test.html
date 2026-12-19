@@ -82,6 +82,9 @@
       </div>
     {% endif %}
   </header>
+  {% if not test.active_simulation %}
+    {% include "study/comprehension/co/partials/history.html" %}
+  {% endif %}
   {% if questions %}
     {% if french_audio_enabled %}
       {% include "study/audio/partials/saved_series.html" with default_rate="1.25" only %}
@@ -90,12 +93,6 @@
       <div class="co-heading">
         <h2 id="co-index">{% if test.active_attempt %}{% if test.active_attempt.content_snapshot.practice_mode == "errors" %}À revoir{% else %}Tentative en cours{% endif %}{% else %}Questions{% endif %}</h2>
         <div class="co-actions">
-          {% if saved_sessions %}
-            <a class="btn" href="#lv-saved-title">
-              {% include "study/shared/partials/ui_icon.html" with name="clock" only %}
-              Historique · {{ saved_sessions_page.paginator.count }}
-            </a>
-          {% endif %}
           <a class="btn" href="{% url test.study_list_route %}">
             {% include "study/shared/partials/ui_icon.html" with name="bookmark" only %}
             Questions à refaire <span data-question-study-test-count="{{ test.slug }}">{{ test.study_marked_count }}</span>
@@ -139,8 +136,5 @@
         {% endfor %}
       </div>
     </section>
-  {% endif %}
-  {% if not test.active_simulation %}
-    {% include "study/comprehension/co/partials/history.html" %}
   {% endif %}
 {% endblock %}

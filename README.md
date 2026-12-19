@@ -545,8 +545,8 @@ The input label and signal indicator stay on the device.
 Test 2 (Série 39), Tests 3–7, Test 8 (Série 31), Test 9 (Série 33),
 Test 10 (Série 32), Test 11 (Série 30), Test 12 (Série 29), Test 13 (Série 28),
 Test 14 (Série 27), Test 15 (Série 26), Test 16 (Série 25), Test 17 (Série 24),
-Test 18 (Série 23), Test 19 (Série 22) and Test 20 (Série 21).
-All twenty run from Q39 to Q1 for review.
+Test 18 (Série 23), Test 19 (Série 22), Test 20 (Série 21) and Test 21 (Série 20).
+All twenty-one run from Q39 to Q1 for review.
 Heureux presents questions, results and bookmarks from Q1 to Q39.
 Keep the original numbers, quick-review rows, numbered prompts, four
 bilingual options, answer keys and choice explanations together when adding
@@ -560,11 +560,11 @@ and stop. Speaker labels are displayed but not read aloud. Keep
 editorial notes and fragments after the question out of both transcripts.
 
 For spoken options (Tests 1, 3, 11 and 16 Q1–Q9; Test 2 Q1–Q6 and Q8; Tests 4, 6, 8, 15, 17 and 19 Q1–Q8;
-Tests 5 and 20 Q1–Q6; Tests 7, 13 and 14 Q1–Q7; Tests 9, 10, 12 and 18 Q1–Q10), the gold button reads A–D in order.
+Tests 5 and 20 Q1–Q6; Tests 7, 13, 14 and 21 Q1–Q7; Tests 9, 10, 12 and 18 Q1–Q10), the gold button reads A–D in order.
 The importer checks both languages against the choices table,
 then uses that table alone for playback and correction. Only the letters
 appear on the buttons until correction. The supplied illustrations in
-`study/static/study/images/` cover Q1 in Tests 1, 7 and 14, Q1–Q3 in Tests 2, 6
+`study/static/study/images/` cover Q1 in Tests 1, 7, 14 and 21, Q1–Q3 in Tests 2, 6
 and 8, Q1, Q2 and Q5 in Test 3, Q1–Q2 in Tests 9, 12, 16 and 17, Q1–Q4 in Tests 10 and 18
 and Q1–Q5 in Test 15. Test 15 Q3 reuses the winter scene from Test 3 Q2.
 Test 11 Q1 and Test 13 Q2 reuse the market scene from Test 6 Q2.
@@ -609,6 +609,10 @@ in Test 18 Q18. The bulletins keep their different locations: India and Asia.
 Test 19 Q15 clarifies the traffic noise in Test 20 Q16. Martin invites
 Laurence in Test 20 Q18, but Laurent in Test 15 Q18 and Test 19 Q19.
 The flea market report is Test 20 Q30 despite “Question 31” in the transcript.
+Test 21 keeps Mathieu’s advice at Q12 despite the transcript’s “Question 13”.
+Q13 is the Seychelles trip. Test 13 Q15 clarifies *remercier* in Test 21 Q16 B.
+Test 21 Q23 clarifies *étaient à essayer* in Test 6 Q24. Test 21 Q35 restores
+*il y a dix ans* in Test 12 Q34, and Q37 confirms *équité* in Test 12 Q37 C.
 Keep personal answer annotations out of the shared notebooks.
 
 Each `test_NN.voices.json` beside a CO notebook assigns French voice roles

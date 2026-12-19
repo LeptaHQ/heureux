@@ -29,7 +29,7 @@ For Q31–Q39, try one little trick. When you hear *complètement*, ask “What,
 
 These are practice readings based on the supplied transcripts, not transcriptions checked against the original audio. The speaker labels suggest how to follow the exchanges. In Q4, the room number is uncertain. In Q19, the applicant count differs between versions. Neither detail decides the answer.
 
-Q24’s opening verb and the start of the interviewee’s reply in Q33 are reconstructed. Q27 omits an unclear fragment after *mon précédent film*. Q29 and Q37 draw on clearer versions of the same passages in earlier tests. Q32 keeps the repeated sentence about marketing products only once. The names at the end of Q39 are uncertain.
+Test 21 Q23 clarifies the opening of Q24: the cars *étaient à essayer*, “were available to try out”. Q27 omits an unclear fragment after *mon précédent film*. Q29 and Q37 draw on clearer versions of the same passages in earlier tests. Q32 keeps the repeated sentence about marketing products only once. The start of the interviewee’s reply in Q33 is reconstructed. The names at the end of Q39 are uncertain.
 
 In Q35, Test 14 Q35 clarifies *un lien de confiance*. Choice A has been adapted for practice. The speaker says *presque aucun moyen* (hardly any way) and *la population* (the public), not *aucun moyen* (no way) and *les écologistes* (environmentalists).
 
@@ -1202,7 +1202,7 @@ In Q35, Test 14 Q35 clarifies *un lien de confiance*. Choice A has been adapted 
 <details lang="fr" markdown="1">
 <summary>Transcription française · première phrase reconstituée</summary>
 
-**Journaliste :** Les différents modèles de véhicules sans conducteur ont été essayés dans les rues de Las Vegas la semaine dernière. Pour le moment, il s’agit seulement d’expérimentation en attendant une réglementation. Le secteur s’intéresse à ce que l’on fera dans ces voitures quand elles conduiront vraiment toutes seules, persuadé que c’est l’intérieur de la voiture et les services proposés qui feront la différence demain, bien plus que le moteur.
+**Journaliste :** Oui, différents modèles de véhicules sans conducteur étaient à essayer dans les rues de Las Vegas la semaine dernière. Pour le moment, il s’agit seulement d’expérimentation en attendant une réglementation. Le secteur s’intéresse à ce que l’on fera dans ces voitures quand elles conduiront vraiment toutes seules, persuadé que c’est l’intérieur de la voiture et les services proposés qui feront la différence demain, bien plus que le moteur.
 
 **Journaliste :** Plusieurs concepts d’habitacles futuristes étaient présentés sur le salon. Des voitures avec des écrans partout, intégrés dans les vitres ou faisant toute la largeur du tableau de bord, des véhicules qui se personnaliseront en fonction de leurs passagers.
 
@@ -1213,7 +1213,7 @@ In Q35, Test 14 Q35 clarifies *un lien de confiance*. Choice A has been adapted 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Journalist:** Various models of driverless vehicles were tested on the streets of Las Vegas last week. For now, these are just trials while the industry waits for regulations. The industry is interested in what we’ll do inside these cars once they really can drive themselves. It’s convinced that what will set cars apart in the future is their interiors and the services they offer, much more than their engines.
+**Journalist:** Yes, various models of driverless vehicles were available to try out on the streets of Las Vegas last week. For now, these are just trials while the industry waits for regulations. The industry is interested in what we’ll do inside these cars once they really can drive themselves. It’s convinced that what will set cars apart in the future is their interiors and the services they offer, much more than their engines.
 
 **Journalist:** Several futuristic cabin designs were on display at the show. There were cars with screens everywhere, built into the windows or stretching the full width of the dashboard, and vehicles that will adapt to their passengers.
 

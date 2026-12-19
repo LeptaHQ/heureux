@@ -33,9 +33,9 @@ The Série 29 screen recording has no audio track. Practice audio uses the Frenc
 
 Some on-screen sentences were garbled. The marked passages are practice reconstructions, not verbatim audio. In Q13, the park and kiosk suggest walking. The Matisse conversation is Q15 here, even though the on-screen transcript says Q14, its number in Test 3. Q24 keeps the link between ship size and danger without relying on an uncertain tanker capacity. Q31 reports a forecast made at the time, not a current fact.
 
-In Q33, *peu de jeunes diplômés* fits both figures: only 10 to 15 out of 90 graduates choose farm work. It also explains why older vets can’t find replacements. In Q39, an ellipsis marks an unclear phrase rather than guessing what the adviser said about the economic benefits.
+In Q33, *peu de jeunes diplômés* fits both figures: only 10 to 15 out of 90 graduates choose farm work. It also explains why older vets can’t find replacements. In Q34, Test 21 Q35 clarifies the garbled *Tina*: Daniel and his wife decided to start *il y a dix ans*, ten years ago. In Q39, an ellipsis marks an unclear phrase rather than guessing what the adviser said about the economic benefits.
 
-Two choice repairs are worth knowing: the broken wording in Q30 A is read as installing picnic shelters, and Q37 C uses *équité* (fairness), which fits *réduit les discriminations*. All 39 answer letters follow the displayed key.
+Two choice repairs are worth knowing: the broken wording in Q30 A is read as installing picnic shelters, and Q37 C uses *équité* (fairness), which fits *réduit les discriminations*. Test 21 Q37 prints *équité* in the same choice. All 39 answer letters follow the displayed key.
 
 </details>
 
@@ -438,7 +438,7 @@ Two choice repairs are worth knowing: the broken wording in Q30 A is read as ins
 
 **Journaliste :** Depuis quelques années, les vignerons ont investi des sommes importantes au Québec pour se lancer dans une nouvelle culture, comme Daniel Desmoulins qui a ouvert le vignoble de L’Ange-Gardien en face du fleuve Saint-Laurent.
 
-**Daniel :** Faire du vin au Québec, c’est un challenge. Je ne serais peut-être pas parti là-dessus il y a vingt ans, mais je trouvais que les produits étaient de mieux en mieux et c’est pour ça qu’avec ma femme, on a dit : « On va se lancer. » Dans le vin, je pense qu’on a des produits extrêmement intéressants parce qu’il y a un petit peu d’acidité. Et il y a toujours le vin de glace, on a la température pour ça. On cueille le raisin fin décembre, début janvier.
+**Daniel :** Faire du vin au Québec, c’est un challenge. Je ne serais peut-être pas parti là-dessus il y a vingt ans, mais je trouvais que les produits étaient de mieux en mieux et c’est pour ça qu’il y a dix ans, avec ma femme, on a dit : « On va se lancer. » Dans le vin, je pense qu’on a des produits extrêmement intéressants parce qu’il y a un petit peu d’acidité. Et il y a toujours le vin de glace, on a la température pour ça. On cueille le raisin fin décembre, début janvier.
 
 **Question 34.** Qu’est-ce qui a décidé Daniel Desmoulins à démarrer son activité ?
 
@@ -449,7 +449,7 @@ Two choice repairs are worth knowing: the broken wording in Q30 A is read as ins
 
 **Reporter:** In recent years winegrowers in Quebec have invested large sums in growing a new crop. One of them is Daniel Desmoulins, who opened the L’Ange-Gardien vineyard overlooking the St. Lawrence River.
 
-**Daniel:** Making wine in Quebec is a challenge. I might not have taken it on twenty years ago, but I thought the wines were getting better and better. That’s why my wife and I said, “Let’s give it a go.” I think we make some really interesting wines because there’s a little acidity. And there’s always ice wine. We have the right temperatures for that. We pick the grapes in late December or early January.
+**Daniel:** Making wine in Quebec is a challenge. I might not have taken it on twenty years ago, but I thought the wines were getting better and better. That’s why, ten years ago, my wife and I said, “Let’s give it a go.” I think we make some really interesting wines because there’s a little acidity. And there’s always ice wine. We have the right temperatures for that. We pick the grapes in late December or early January.
 
 **Question 34.** What persuaded Daniel Desmoulins to start his business?
 

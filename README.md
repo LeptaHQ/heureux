@@ -542,8 +542,8 @@ The input label and signal indicator stay on the device.
 ## Compréhension orale
 
 `study/content/comprehension/co/` contains the notebooks for Test 1 (Série 40),
-Test 2 (Série 39), Tests 3–7, Test 8 (Série 31), Test 9 (Série 33) and
-Test 10 (Série 32). All ten run from Q39 to Q1 for review.
+Test 2 (Série 39), Tests 3–7, Test 8 (Série 31), Test 9 (Série 33),
+Test 10 (Série 32) and Test 11 (Série 30). All eleven run from Q39 to Q1 for review.
 Heureux presents questions, results and bookmarks from Q1 to Q39.
 Keep the original numbers, quick-review rows, numbered prompts, four
 bilingual options, answer keys and choice explanations together when adding
@@ -556,19 +556,24 @@ unavailable, Play uses the device voice. Both support speed, pause, restart
 and stop. Speaker labels are displayed but not read aloud. Keep
 editorial notes and fragments after the question out of both transcripts.
 
-For spoken options (Tests 1 and 3 Q1–Q9; Test 2 Q1–Q6 and Q8; Tests 4, 6 and 8 Q1–Q8;
+For spoken options (Tests 1, 3 and 11 Q1–Q9; Test 2 Q1–Q6 and Q8; Tests 4, 6 and 8 Q1–Q8;
 Test 5 Q1–Q6; Test 7 Q1–Q7; Tests 9 and 10 Q1–Q10), the gold button reads A–D in order.
 The importer checks both languages against the choices table,
 then uses that table alone for playback and correction. Only the letters
 appear on the buttons until correction. The supplied illustrations in
 `study/static/study/images/` cover Q1 in Tests 1 and 7, Q1–Q3 in Tests 2, 6
 and 8, Q1, Q2 and Q5 in Test 3, Q1–Q2 in Test 9 and Q1–Q4 in Test 10.
+Test 11 Q1 reuses the market scene from Test 6 Q2.
 Test 4 Q1 and Test 5 Q1–Q4 use original Heureux practice illustrations
 because the source did not include the pictures.
 Test 2 Q2–Q3 and Test 3 Q1–Q2 have no spoken prompt, so only A–D play.
 Test 9 Q34 keeps the car-sound transcript and prompt. Its written choices
 are provisional because the source shows Test 1 Q35’s urban-planning options.
 Replacing those choices alone will not change the recording.
+When a passage recurs, compare the prompt and all four choices, not just
+the question number or answer letter. If the new set resolves a mismatch,
+update the earlier notebook’s bilingual choices, explanations and key together.
+Keep valid variants: the same snow damage is C in Test 9 Q35 and A in Test 11 Q32.
 Test 10 Q33, Q36 and Q37 use reconstructed practice readings because the
 on-screen French is garbled and the video has no audio track. The notebook
 documents the repairs; all three retain the displayed choices and keys.

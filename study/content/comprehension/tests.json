@@ -209,6 +209,17 @@
       "order": 10,
       "source": "test_10.md",
       "is_published": true
+    },
+    {
+      "slug": "co-test-11",
+      "mode": "orale",
+      "number": 11,
+      "title": "Test 11",
+      "description": "Q1 à Q39",
+      "expected_question_count": 39,
+      "order": 11,
+      "source": "test_11.md",
+      "is_published": true
     }
   ]
 }

@@ -547,7 +547,7 @@ Test 10 (Série 32), Test 11 (Série 30), Test 12 (Série 29), Test 13 (Série 2
 Test 14 (Série 27), Test 15 (Série 26), Test 16 (Série 25), Test 17 (Série 24),
 Test 18 (Série 23), Test 19 (Série 22), Test 20 (Série 21), Test 21 (Série 20),
 Test 22 (Série 19), Test 23 (Série 18), Test 24 (Série 17), Test 25 (Série 16)
-and Test 26 (Série 15). All twenty-six run from Q39 to Q1 for review.
+Test 26 (Série 15) and Test 27 (Série 14). All twenty-seven run from Q39 to Q1 for review.
 Heureux presents questions, results and bookmarks from Q1 to Q39.
 Keep the original numbers, quick-review rows, numbered prompts, four
 bilingual options, answer keys and choice explanations together when adding
@@ -560,13 +560,13 @@ unavailable, Play uses the device voice. Both support speed, pause, restart
 and stop. Speaker labels are displayed but not read aloud. Keep
 editorial notes and fragments after the question out of both transcripts.
 
-For spoken options (Tests 1, 3, 11, 16, 22 and 23 Q1–Q9; Test 2 Q1–Q6 and Q8; Tests 4, 6, 8, 15, 17, 19 and 24 Q1–Q8;
+For spoken options (Tests 1, 3, 11, 16, 22, 23 and 27 Q1–Q9; Test 2 Q1–Q6 and Q8; Tests 4, 6, 8, 15, 17, 19 and 24 Q1–Q8;
 Tests 5 and 20 Q1–Q6; Tests 7, 13, 14, 21 and 26 Q1–Q7; Tests 9, 10, 12, 18 and 25 Q1–Q10), the gold button reads A–D in order.
 The importer checks both languages against the choices table,
 then uses that table alone for playback and correction. Only the letters
 appear on the buttons until correction. The supplied illustrations in
 `study/static/study/images/` cover Q1 in Tests 1, 7, 14, 21 and 25, Q1–Q3 in Tests 2, 6
-and 8, Q1, Q2 and Q5 in Test 3, Q1–Q2 in Tests 9, 12, 16, 17, 22, 23 and 26, Q1–Q4 in Tests 10, 18 and 24
+and 8, Q1, Q2 and Q5 in Test 3, Q1–Q2 in Tests 9, 12, 16, 17, 22, 23 and 26, Q1–Q4 in Tests 10, 18, 24 and 27
 and Q1–Q5 in Test 15. Test 15 Q3 reuses the winter scene from Test 3 Q2.
 Test 11 Q1 and Test 13 Q2 reuse the market scene from Test 6 Q2.
 Test 13 Q1 reuses the gym reception desk from Test 2 Q1.
@@ -575,10 +575,11 @@ Test 20 Q1 reuses the birthday present from Test 1 Q1. Q2–Q4 are spoken
 exchanges despite the picture instruction on the source cards.
 Test 23 Q1 reuses the guitarist from Test 15 Q1, but D now specifies a piano.
 Test 26 Q2 reuses the school scene from Test 8 Q2.
+Test 27 Q1 reuses the guitarist from Test 15 Q1 and Q4 the street map from Test 9 Q2.
 Test 4 Q1 and Test 5 Q1–Q4 use original Heureux practice illustrations
 because the source did not include the pictures.
 Test 2 Q2–Q3, Test 3 Q1–Q2, Test 15 Q3–Q5, Test 17 Q1–Q2, Test 18 Q1 and Q3,
-Test 19 Q1, Test 23 Q2 and Test 26 Q1 have no spoken prompt, so only A–D play.
+Test 19 Q1, Test 23 Q2, Test 26 Q1 and Test 27 Q4 have no spoken prompt, so only A–D play.
 Test 22 Q1 plays the instructions followed directly by A–D. Q3 and Q10
 also keep the narrator’s instructions separate from the conversation.
 Test 9 Q34 keeps the car-sound transcript and prompt. Its written choices
@@ -631,6 +632,9 @@ in Test 14. Tests 24 and 25 Q24 confirm *je suis ce que je porte* in Test 5 Q23.
 Test 26 Q22 keeps the printed letter B but replaces the unsupported claim
 about adoption with the father’s explanation: his children picked up local
 accents where they first went to school. The notebook preserves the source B.
+Test 27 Q20 explains the missing *plus* in the printed comparison.
+Test 27 and Test 1 Q32 clarify each other: both partners have access to
+pooled income, and women earning money makes separate budgets possible.
 Keep personal answer annotations out of the shared notebooks.
 
 Each `test_NN.voices.json` beside a CO notebook assigns French voice roles

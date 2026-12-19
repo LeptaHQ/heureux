@@ -605,7 +605,7 @@ To do this, the researchers played recordings of insects in flight to the plant.
 
 **Intervenante :** Je vous disais, il y a une grande variation sur les façons de gérer l'argent, mais on retrouve quand même deux grandes logiques dans lesquelles à peu près tout le monde s'insère.
 
-Une logique de mise en commun des revenus, donc c'est ce qui touche, c'est ce qui ressemble le plus au revenu familial, le concept de revenu familial qu'on voit dans nos politiques sociales. Alors c'est vraiment une mise en commun des revenus. Ça donne l'impression aussi que les deux ont un axe à à l'argent et que les deux aussi partagent ou qu'il y a une redistribution plus et moins égalitaire dans le couple.
+Une logique de mise en commun des revenus, donc c'est ce qui touche, c'est ce qui ressemble le plus au revenu familial, le concept de revenu familial qu'on voit dans nos politiques sociales. Alors c'est vraiment une mise en commun des revenus. Ça donne l'impression aussi que les deux ont accès à l'argent et que les deux aussi partagent ou qu'il y a une redistribution plus ou moins égalitaire dans le couple.
 
 Mais à la plupart, pas la plupart, mais de plus en plus de gens gèrent séparément et on le voit dans les études internationales aussi, comme vous disiez, justement parce que les femmes gagnent de l'argent maintenant, alors il y a une possibilité maintenant de gérer séparément.
 

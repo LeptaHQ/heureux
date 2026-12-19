@@ -31,7 +31,7 @@ These are practice readings based on the supplied transcripts, not transcription
 
 Q24’s opening verb and the start of the interviewee’s reply in Q33 are reconstructed. Q27 omits an unclear fragment after *mon précédent film*. Q29 and Q37 draw on clearer versions of the same passages in earlier tests. Q32 keeps the repeated sentence about marketing products only once. The names at the end of Q39 are uncertain.
 
-In Q35, choice A has been adapted for practice. The speaker says *presque aucun moyen* (hardly any way) and *la population* (the public), not *aucun moyen* (no way) and *les écologistes* (environmentalists).
+In Q35, Test 14 Q35 clarifies *un lien de confiance*. Choice A has been adapted for practice. The speaker says *presque aucun moyen* (hardly any way) and *la population* (the public), not *aucun moyen* (no way) and *les écologistes* (environmentalists).
 
 </details>
 
@@ -369,7 +369,7 @@ In Q35, choice A has been adapted for practice. The speaker says *presque aucun 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Journaliste :** Est-ce que vous pensez que la population s’est réapproprié ses forêts ou a renoué un lien de conscience avec l’industrie forestière ?
+**Journaliste :** Est-ce que vous pensez que la population s’est réapproprié ses forêts ou a renoué un lien de confiance avec l’industrie forestière ?
 
 **Représentant :** Je dirais que le lien n’est pas encore refait à l’heure actuelle. On a beaucoup de travail à faire, puis on met beaucoup d’espoir sur nos domaines, nos associations forestières régionales dans chacune des régions. Mais le gros point, c’est que la moitié de la population est autour de Montréal, la couronne à Montréal. Il n’y a même pas d’association forestière ici. Donc, on n’a presque aucun moyen de sensibiliser la population sur les valeurs écologiques, les valeurs économiques du milieu forestier comme tel, puis de vivre aussi de cette forêt-là.
 
@@ -380,7 +380,7 @@ In Q35, choice A has been adapted for practice. The speaker says *presque aucun 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Interviewer:** Do you think people have come to see the forests as their own again, or regained a sense of connection with the forestry industry?
+**Interviewer:** Do you think people have come to see the forests as their own again, or regained their trust in the forestry industry?
 
 **Representative:** I’d say that connection hasn’t been restored yet. We’ve got a lot of work to do. We’re pinning a lot of hope on our sector, on our regional forestry associations across Québec. But the big issue is that half the population lives around Montréal, in the surrounding suburbs. There isn’t even a forestry association here. So we have almost no way of making people aware of the environmental and economic value of forests and how people can also earn a living from them.
 

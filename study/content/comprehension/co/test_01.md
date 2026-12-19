@@ -684,7 +684,7 @@ But most people, well, not most, but more and more people manage their money sep
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Journaliste :** Là on vient très récemment d'observer pour la première fois un trou noir, Hubert, est-ce qu'elle a été votre réaction ?
+**Journaliste :** Là, on vient très récemment d'observer pour la première fois un trou noir, Hubert. Quelle a été votre réaction ?
 
 **Hubert Reeves :** Oui, c'est le moment où on découvre une chose pour la première fois et surtout le fait que cette idée des trous noirs qui a été inventée par Einstein dans les années 1915, je ne me souviens pas, c'était au départ une théorie.
 
@@ -721,7 +721,7 @@ And finding that black holes really do behave that way confirms the value of sci
 
 **A.** *Pour la première fois* describes what has just happened. The speaker makes no prediction about future discoveries.
 
-**B.** The date places the idea in the past. *Au départ une théorie* and *une confirmation* explain why observing it now matters.
+**B.** Reeves traces the idea of black holes back to Einstein’s time, when *c’était au départ une théorie* — it was originally a theory. Now scientists have actually observed a black hole. That’s *une confirmation*: **the observation backs up a prediction made long ago**.
 
 **C.** The observation gives him confidence in science. He doesn’t discuss improvements in instruments.
 

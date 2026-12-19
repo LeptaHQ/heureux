@@ -9,7 +9,7 @@ Try answering the journalist in Q33: *Qu’est-ce qu’un restaurateur doit fair
 
 The four opening pictures are original Heureux illustrations based on the spoken choices and answer key. The source did not include the pictures or audio. The speaker assignments are inferred from the dialogue.
 
-The French transcripts have been cleaned up for listening practice. In Q9, the later reference to the president supports *présidents* rather than *résidents*. Test 2 Q11 helps clarify Marie’s dialogue in Q10, but the answer choices differ. Q12’s *je m’absente* and parts of Q32 are reconstructions, not verified quotations.
+The French transcripts have been cleaned up for listening practice. In Q9, the later reference to the president supports *présidents* rather than *résidents*. Test 2 Q11 helps clarify Marie’s dialogue in Q10, but the answer choices differ. Test 15 Q12 confirms *je m’absente quatre heures par semaine*. Parts of Q32 are reconstructed. In Q38, *cette élue* agrees with *sa mairesse* and sounds exactly like the printed *cet élu*.
 
 Q15 repeats the same choice for B and C in the source. Two items are labelled Q18: the call comes first, followed by the director’s meeting, which also appears as Test 1 Q19. Q25, Q27 and Q37–Q39 follow the source sequence. The explanations for Q26 and Q31 distinguish the intended answer from what the transcript establishes.
 
@@ -146,7 +146,7 @@ Q15 repeats the same choice for B and C in the source. Two items are labelled Q1
 
 **Mairesse :** Il y a des secteurs de rue qui vont ouvrir d’ici les prochaines semaines, d’ici le prochain mois. Pourquoi ? Pour répondre aux besoins de construire des logements, des habitations, des bungalows, des appartements aussi pour les gens. C’est tout un défi qu’on a à relever.
 
-**Question 38.** Selon cet élu, en quoi consiste le défi à relever ?
+**Question 38.** Selon cette élue, en quoi consiste le défi à relever ?
 
 </details>
 
@@ -2156,7 +2156,7 @@ Q15 repeats the same choice for B and C in the source. Two items are labelled Q1
 
 **Two ways to say “I have to.”** *Il faut que je parle avec mon responsable* and *je dois parler avec mon responsable* mean the same thing. In the answer, someone else is describing him, so *je dois* becomes *il doit*.
 
-**A note on the wording.** *Je m’absente* is a reconstruction of an unclear phrase. Even if you miss it, *il faut que je parle avec mon responsable* and *j’espère qu’il sera d’accord* tell you whose approval he needs.
+**The same conversation comes up in Test 15 Q12.** There, *les cours ont lieu en journée* names the timetable problem. Here, *j’espère qu’il sera d’accord* tells you what’s still uncertain: will his manager let him take those four hours off?
 
 ### Listening strategies
 

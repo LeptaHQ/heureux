@@ -4,6 +4,13 @@
 
 For the pictures, imagine what the person is about to say. For the short exchanges, try answering in your own words before you hear A–D. Then listen for the reply that does the same job.
 
+<details markdown="1">
+<summary>About Q35</summary>
+
+Test 14 Q35 clarifies *un lien de confiance*. Choice A uses the same practice wording as Test 6 Q35. The speaker says it’s hard to reach *la population*, the public. The original choice mistakenly narrowed that to *les écologistes*, environmentalists.
+
+</details>
+
 ## Test 3 · Quick review
 
 <details markdown="1">
@@ -332,7 +339,7 @@ For the pictures, imagine what the person is about to say. For the short exchang
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Journaliste :** Est-ce que vous pensez que la population s’est réappropriée ses forêts ou a renoué un lien de conscience avec l’industrie forestière ?
+**Journaliste :** Est-ce que vous pensez que la population s’est réapproprié ses forêts ou a renoué un lien de confiance avec l’industrie forestière ?
 
 **Représentant :** Je dirais que le lien n’est pas encore refait à l’heure actuelle. On a beaucoup de travail à faire, puis on met beaucoup d’espoir sur nos domaines, nos associations forestières régionales dans chacune des régions. Mais le gros point, c’est que la moitié de la population est autour de Montréal, la couronne à Montréal. Il n’y a même pas d’association forestière ici. Donc, on n’a presque aucun moyen de sensibiliser la population sur les valeurs écologiques, les valeurs économiques du milieu forestier comme tel, puis de vivre aussi de cette forêt-là.
 
@@ -343,7 +350,7 @@ For the pictures, imagine what the person is about to say. For the short exchang
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Interviewer:** Do you think people have reclaimed their forests as their own or regained a sense of connection with the forestry industry?
+**Interviewer:** Do you think people have reclaimed their forests as their own or regained their trust in the forestry industry?
 
 **Representative:** I’d say that connection hasn’t been restored yet. We still have a lot of work to do, and we’re pinning a lot of hope on our sector, on the regional forestry associations in each region. But the big issue is that half the population lives around Montreal, in the surrounding suburban area. There isn’t even a forestry association here. So we have almost no way of raising public awareness of the ecological and economic value of forests or of how people can also make a living from them.
 
@@ -356,14 +363,14 @@ For the pictures, imagine what the person is about to say. For the short exchang
 
 | | Français | English |
 | --- | --- | --- |
-| A | Problème de communication, aucun moyen de sensibiliser les écologistes. | A communication problem: no way to raise awareness among environmentalists. |
+| A | Il est difficile de sensibiliser la population à la valeur des forêts. | It’s hard to raise public awareness of the value of forests. |
 | B | Le lien avec la forêt est bien établi grâce aux efforts continus. | The connection with the forest is firmly established thanks to ongoing efforts. |
 | C | Les associations forestières sont suffisamment réparties pour couvrir les besoins. | Forestry associations are spread widely enough to meet people’s needs. |
 | D | La population urbaine est totalement engagée avec l’industrie forestière. | People in urban areas are fully engaged with the forestry industry. |
 
 **Answer: A**
 
-**A.** There isn’t even a local forestry association, so the speaker has *presque aucun moyen de sensibiliser la population* — almost no way to reach the public about the value of forests. **That difficulty getting the message out is the communication problem in A.** It’s the closest choice, not an exact match: he says “almost no way,” not “no way,” and means the public, not specifically environmentalists.
+**A.** The speaker relies on local forestry associations to reach people. Around Montreal, where half the population lives, there isn’t even one. That leaves him with *presque aucun moyen de sensibiliser la population*, hardly any way to get the message out. **It’s hard to show people why forests matter, both for the environment and for local jobs.**
 
 **B.** Listen to his first sentence: *le lien n’est pas encore refait*. The connection hasn’t been restored yet. *Bien établi* would mean the opposite.
 
@@ -394,7 +401,7 @@ For the pictures, imagine what the person is about to say. For the short exchang
 
 **Track three short expressions.** *Pas encore* gives you the situation: the connection hasn’t been restored. *Même pas* identifies the local gap: not even one association. *Donc* introduces the conclusion: they have very few ways to reach the public.
 
-**Put the conclusion in your own words before reading A–D.** A more accurate answer would be *Il est difficile de sensibiliser la population de la région de Montréal aux valeurs écologiques et économiques de la forêt.* It’s hard to reach people around Montreal about the ecological and economic value of forests. If you noticed that A changed the audience, you understood the French correctly.
+**Turn the negative into a simpler sentence.** *On n’a presque aucun moyen de les joindre* means “We have hardly any way to reach them.” How would you say that with *difficile*? *Il est difficile de les joindre.* That’s the same change of wording you’re listening for here.
 
 ## Test 3 · Q34 — Donner du sens à son épargne
 

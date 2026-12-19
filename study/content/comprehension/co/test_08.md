@@ -33,11 +33,11 @@ These practice readings follow the on-screen French in the supplied recording of
 
 The singer’s card is Q19 even though its transcript ends with “Question 20.” The next card, Marie’s phone call, is Q20. Where a word was obscured by the pointer, another frame of the same question supplied the reading.
 
-**Q12–Q23.** The same conversations in Test 7 Q12 and Test 2 Q14 and Q24 help resolve *fait visiter les locaux*, *je le connais*, *un train de vie* and *fut un parfait désastre*. Q19 omits an unclear phrase about music before the advice to students. Q20’s closing wish and Q21’s *je ne recommencerai pas* are readings from context. Q23 keeps the printed question; in standard French you’d ask *Qu’est-ce que Gérard aurait aimé faire ?*
+**Q12–Q23.** The same conversations in Test 7 Q12 and Test 2 Q14 and Q24 help resolve *fait visiter les locaux*, *je le connais*, *un train de vie* and *fut un parfait désastre*. Q19 omits an unclear phrase about music before the advice to students. Q20’s closing wish and Q21’s *je ne recommencerai pas* are readings from context. Q23 restores the full question *Qu’est-ce que Gérard aurait aimé faire ?*, as in Test 2 Q24 and Test 12 Q23.
 
 **Q25–Q32.** Q25 keeps the caller’s *notre formation* as printed; someone calling a training centre would normally say *votre formation*. Q26 keeps *salle de musique* in the question despite the paintings in the dialogue. The closing joke about cleaning is reconstructed. Q27 restores *à peine a-t-on* and leaves out the unclear phrase after *c’est pratique quand même*. In Q29, the opening and the links around *marché aux puces* and *en premier lieu* are reconstructed. Q32 keeps the two printed versions of the project name, *Capite 2* and *Capito 2*. The names are uncertain; the description of the fieldwork is clear.
 
-**Q35–Q39.** Q35 restores the sense of the lines about starting out on stage and resisting routine. Q36 uses the title *Auto-stop* and the original publisher’s name, *Les Allusifs*; the introduction to the musician is partly reconstructed. Q37 uses the expression *remettre les pendules à l’heure*. In Q38, the last choice ends at *culture* on screen; *échanges culturels* completes the phrase. The speaker’s *je regrette qu’il n’y a pas* is kept as printed. In standard French, say *je regrette qu’il n’y ait pas*. Q39 uses the film’s title *Demain*, which sounds just like the printed *deux mains*.
+**Q35–Q39.** Q35 restores the sense of the lines about starting out on stage and resisting routine. Q36 uses the title *Auto-stop* and the original publisher’s name, *Les Allusifs*; the introduction to the musician is partly reconstructed. Q37 uses the expression *remettre les pendules à l’heure*. The same passage in Test 14 Q39 confirms both the subjunctive *je regrette qu’il n’y ait pas* in Q38 and the end of choice D, *échanges culturels*. Q39 uses the film’s title *Demain*, which sounds just like the printed *deux mains*.
 
 </details>
 
@@ -165,7 +165,7 @@ Rob Hopkins also regrets that public authorities don’t support this local acti
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Intervenante :** On voit vraiment que les pratiques culturelles sont clivées, malheureusement, aujourd’hui, même au niveau de la jeunesse, qui pourrait être fédérée par le phénomène générationnel. Les pratiques culturelles sont très, très séparées. Je regrette qu’il n’y a pas plus de lieux qui permettent aux jeunes de se retrouver sur des terrains festifs. Ça, c’est vrai que ce sont des moments où ils se retrouvent à vivre ensemble et sans être dans une posture justement d’affrontement.
+**Intervenante :** On voit vraiment que les pratiques culturelles sont clivées, malheureusement, aujourd’hui, même au niveau de la jeunesse, qui pourrait être fédérée par le phénomène générationnel. Les pratiques culturelles sont très, très séparées. Je regrette qu’il n’y ait pas plus de lieux qui permettent aux jeunes de se retrouver sur des terrains festifs. Ça, c’est vrai que ce sont des moments où ils se retrouvent à vivre ensemble et sans être dans une posture justement d’affrontement.
 
 Et ça manque, effectivement. Il y a les salles de cinéma, même dans les salles de cinéma, même dans les multiplexes. On voit que selon les films, les publics ne sont pas les mêmes et qu’effectivement, cela permet à des gens de se retrouver, mais ce sont des gens souvent qui ont des pratiques séparées.
 
@@ -196,7 +196,7 @@ And we really are short of that. There are cinemas, but even in cinemas, even in
 
 **Answer: A**
 
-**A.** *Je regrette qu’il n’y a pas plus de lieux qui permettent aux jeunes de se retrouver* means **she wishes there were more places where young people could meet and have fun together**. *Ça manque* repeats the shortage. The choice calls those places *des structures*.
+**A.** *Je regrette qu’il n’y ait pas plus de lieux qui permettent aux jeunes de se retrouver* means **she wishes there were more places where young people could meet and have fun together**. *Ça manque* repeats the shortage. The choice calls those places *des structures*.
 
 **B.** Too few places now doesn’t mean there used to be more. She doesn’t describe venues closing or disappearing.
 
@@ -1237,7 +1237,7 @@ A recent study puts the figure at one in three employees who feel overwhelmed by
 
 Mais aujourd’hui, à 62 ans, je me dis que le bilan n’est peut-être pas aussi positif que ça. J’ai une jolie maison, un train de vie plutôt élevé, je n’ai jamais été marié, je n’ai jamais eu d’enfant, ma vie amoureuse fut un parfait désastre. On existe par ce que l’on fait, certes, mais le prix n’est-il pas trop élevé ?
 
-**Question 23.** Que Gérard aurait aimé faire ?
+**Question 23.** Qu’est-ce que Gérard aurait aimé faire ?
 
 </details>
 

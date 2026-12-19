@@ -31,7 +31,7 @@ For Q39, try letting the scientific words go by. Can you still hear what changes
 
 The Série 30 screen recording has no audio track. Practice audio uses the French below, with a consistent voice for each speaker. Q1–Q9 include spoken choices. From Q10 on, read the choices yourself.
 
-Where the displayed text broke down, a few phrases have been reconstructed for practice. The names *canal de l’Ourcq* (Q33), *Aznavour* (Q34) and *Détroit* (Q35) are likely readings, not confirmed by audio. The quotation in Q37 is approximate. None of the answers depends on recognizing those names or recalling the quotation word for word.
+Where the displayed text broke down, a few phrases have been reconstructed for practice. Q26 uses the clearer question from Test 13 Q26, *que font les touristes… ?*, so you know who *ils* refers to in the choices. The names *canal de l’Ourcq* (Q33), *Aznavour* (Q34) and *Détroit* (Q35) are likely readings, not confirmed by audio. The quotation in Q37 is approximate. None of the answers depends on recognizing those names or recalling the quotation word for word.
 
 </details>
 
@@ -926,7 +926,7 @@ Where the displayed text broke down, a few phrases have been reconstructed for p
 
 **Journaliste :** Il va faire chaud cette semaine, très chaud, la chaleur va de nouveau être difficile à supporter. Cette situation fait les affaires des professionnels du tourisme de la montagne. Là-bas, pendant la nuit, les températures vont de 12 à 15 degrés, ce qui permet de mieux se reposer. Pendant la journée, il est possible de faire des activités nautiques dans l’eau bien fraîche, c’est ce dont tout le monde rêve actuellement.
 
-**Question 26.** Selon le reportage, que pointe-t-on ici pendant les grandes chaleurs ?
+**Question 26.** Selon le reportage, que font les touristes pendant les grandes chaleurs ?
 
 </details>
 
@@ -935,7 +935,7 @@ Where the displayed text broke down, a few phrases have been reconstructed for p
 
 **Reporter:** It’s going to be hot this week, very hot. Once again, the heat will be hard to bear. That’s good news for people working in mountain tourism. Up there, temperatures range from 12 to 15 degrees at night, so people can get a better rest. During the day, they can enjoy water sports in lovely cool water. That’s what everyone’s dreaming of right now.
 
-**Question 26.** According to the report, what trend is being highlighted here during very hot weather?
+**Question 26.** According to the report, what do tourists do in very hot weather?
 
 </details>
 
@@ -945,7 +945,7 @@ Where the displayed text broke down, a few phrases have been reconstructed for p
 | | Français | English |
 | --- | --- | --- |
 | A | Ils annulent leurs activités. | They cancel their activities. |
-| B | Ils partent à la montagne | They head for the mountains. |
+| B | Ils partent à la montagne. | They head for the mountains. |
 | C | Ils préfèrent sortir la nuit. | They prefer going out at night. |
 | D | Ils restent au frais à l’intérieur. | They stay cool indoors. |
 

@@ -95,7 +95,7 @@ Today, many children take part in numerous activities outside school. According 
 
 **C.** The activities encroach on home life. The text never presents them as a way to bring the family closer.
 
-**D.** The parents see a packed schedule as a sign of **bonne parentalité**, good parenting. Even when the children are exhausted, the parents can tell themselves they’ve done right by them. That’s what *se donner bonne conscience* means here.
+**D.** The parents see a packed schedule as a sign of *bonne parentalité*, good parenting. Even when the children are exhausted, **the parents can tell themselves they’ve done right by them**. That’s what *se donner bonne conscience* means here.
 
 </details>
 
@@ -149,7 +149,7 @@ In response to Julien, who asks about the use of Franglais in our magazine, we c
 
 **Answer: A**
 
-**A.** The editors try to limit anglicisms yet acknowledge that foreign words have entered everyday speech. Their willingness to use **check-list** when readers know it illustrates acceptance of language change.
+**A.** The editors try to limit anglicisms yet acknowledge that foreign words have entered everyday speech. Their willingness to use *check-list* when readers know it illustrates **acceptance of language change**.
 
 **B.** Trying to avoid English borrowings is not a ban. The editors explicitly say they cannot eliminate them all.
 
@@ -210,9 +210,9 @@ Now they were there. No longer alert and wary, gathered in groups, herds, lines 
 
 **Answer: B**
 
-**A.** **“Non plus”** cancels the description of alert, wary herds. Anxiety belongs to the behavior the animals have stopped displaying.
+**A.** *“Non plus”* cancels the description of alert, wary herds. Anxiety belongs to the behavior the animals have stopped displaying.
 
-**B.** **“En paix,”** **“au pas du loisir”** and the absence of fear or haste all describe the stillness of this moment. Even at a distance, the narrator can see the different species mingling peacefully.
+**B.** *“En paix,”* *“au pas du loisir”* and the absence of fear or haste all describe the stillness of this moment. Even at a distance, the narrator can see **the different species mingling peacefully**.
 
 **C.** The sheer number of animals might seem intimidating, but the narrator describes safety, not a terrifying sight.
 
@@ -272,7 +272,7 @@ For the good of their people, governments must address both short- and long-term
 
 **A.** Governments are introduced as facing competing priorities. The conclusion is about cooperation, not assigning ecology to the state.
 
-**B.** **“Ensemble”** and **“harmonisées”** point to the same idea: combining efforts improves the prospects of sustainable-development strategies. The appeal to Europeans puts that principle into practice.
+**B.** *“Ensemble”* and *“harmonisées”* point to the same idea: **combining efforts improves the prospects of sustainable-development strategies**. The appeal to Europeans puts that principle into practice.
 
 **C.** The text discusses economic and environmental transitions together. It makes no judgment about trade barriers or protectionism.
 
@@ -331,7 +331,7 @@ An energy consultancy says power cuts are expected in mainland France this winte
 
 **A.** The reactors are closing. Tests on reactors are not mentioned.
 
-**B.** **“En effet”** introduces the cause: German reactor closures will prevent an electricity supplier from meeting demand. That puts the supply to France at risk.
+**B.** *“En effet”* introduces the cause: **German reactor closures will prevent an electricity supplier from meeting demand**. That puts the supply to France at risk.
 
 **C.** The author describes French exports but never compares total French production with domestic needs.
 
@@ -394,7 +394,7 @@ I don’t know her first name, but in the Alps there is a person with a wonderfu
 
 **C.** The prehistoric engravings are encountered among the rocks themselves. The acoustic demonstration takes place in a natural cirque, not a museum gallery.
 
-**D.** The guide leads visitors through the Alps, among rock engravings and geological formations. The rocky cirque and the ground beneath their feet place the visit in a natural landscape.
+**D.** The guide leads visitors through the Alps, among rock engravings and geological formations. The rocky cirque and the ground beneath their feet **place the visit in a natural landscape**.
 
 </details>
 
@@ -452,7 +452,7 @@ In France, between 200,000 and 500,000 cases of mental-health disorders are link
 
 **B.** Employees may imagine a tougher colleague could have coped, but the author explicitly says that belief is usually false.
 
-**C.** The author says burnout **“n’est pas encore reconnu”** and asks for **“une reconnaissance de la maladie.”** The desired change is for burnout to receive official recognition.
+**C.** The author says burnout *“n’est pas encore reconnu”* and asks for *“une reconnaissance de la maladie.”* The desired change is for **burnout to receive official recognition**.
 
 **D.** The article assesses recognition of the illness, not the effectiveness of any treatment.
 
@@ -508,7 +508,7 @@ Digital technology is profoundly changing education, but, according to philosoph
 
 **Answer: A**
 
-**A.** The teacher shows students how different accounts can coexist and why knowledge requires facing uncertainty. Learning to evaluate those accounts develops critical thinking.
+**A.** The teacher shows students how different accounts can coexist and why knowledge requires facing uncertainty. **Learning to evaluate those accounts develops critical thinking.**
 
 **B.** Different versions come from different sources. The teacher is not asked to organize debates among students.
 
@@ -567,7 +567,7 @@ No one would think of entering a cinema or theater without paying, and those ind
 
 **Answer: A**
 
-**A.** Cinema and theater pay authors, yet photographers often receive neither a budget nor royalties for exhibitions. The author uses that contrast to show how little value photography receives compared with other arts.
+**A.** Cinema and theater pay authors, yet photographers often receive neither a budget nor royalties for exhibitions. The author uses that contrast to show **how little value photography receives compared with other arts**.
 
 **B.** The author refers to many photography festivals and venues. Their payment practices, not a shortage of events, are the problem.
 
@@ -628,7 +628,7 @@ Every year on August 10, the people of Guadeloupe gather in Pointe-à-Pitre to c
 
 **A.** Mass is only the beginning. A procession and a public feast make the celebration more than a religious service.
 
-**B.** The public is invited to a feast featuring the **“meilleurs plats créoles.”** The invitation to **“goûter au vrai parfum des Antilles”** reinforces the opportunity to discover local flavors.
+**B.** The public is invited to a feast featuring the *“meilleurs plats créoles.”* The invitation to *“goûter au vrai parfum des Antilles”* reinforces **the opportunity to discover local flavors**.
 
 **C.** Residents gather every year, and the invitation goes to the local population. The event is not reserved for tourists.
 
@@ -688,7 +688,7 @@ Two worlds are clashing: the old agriculture and the new. Intensive farming back
 
 **A.** Lower food prices are presented as a past achievement of intensive farming, not the future goal being advocated.
 
-**B.** The journalist sees a future in **“techniques inédites”** that combine technology and ecology to replace harmful substances. That is a call for new production methods.
+**B.** The journalist sees a future in *“techniques inédites”* that combine technology and ecology to replace harmful substances. That is **a call for new production methods**.
 
 **C.** The proposal concerns how food is produced, not fair pricing or trading arrangements for farmers.
 
@@ -746,11 +746,11 @@ The disillusionment of young people in France today is worrying. It is mainly ca
 
 **Answer: C**
 
-**A.** The generational conflict is introduced with **“également”** as an additional possibility. The text does not identify competition from older people as the leading cause.
+**A.** The generational conflict is introduced with *“également”* as an additional possibility. The text does not identify competition from older people as the leading cause.
 
 **B.** Pressure on wages and fewer jobs are economic conditions, not a claim that young people are racing to outperform one another.
 
-**C.** **“Surtout due à la crise internationale”** identifies the main cause. Fewer openings, pressure on wages and scarce promotions explain how a difficult economy affects young people.
+**C.** *“Surtout due à la crise internationale”* identifies the main cause. Fewer openings, pressure on wages and scarce promotions explain **how a difficult economy affects young people**.
 
 **D.** The author contrasts generations’ opportunities without reporting that parents criticize their children.
 
@@ -807,7 +807,7 @@ The city of Montreuil is imposing new rules on downtown real-estate projects to 
 
 **A.** The mix concerns what buildings are used for, not the social backgrounds of their residents.
 
-**B.** Montreuil wants shops and artists’ studios alongside housing, especially on ground floors. This **“mixité des usages”** means a wider range of downtown activities.
+**B.** Montreuil wants shops and artists’ studios alongside housing, especially on ground floors. This *“mixité des usages”* means **a wider range of downtown activities**.
 
 **C.** The rules limit developers’ tendency to build only profitable housing; increasing overall property development is not the stated aim.
 
@@ -870,7 +870,7 @@ In families, parents have conflicts simply because each has their own parenting 
 
 **C.** Family culture helps explain disagreements, but the author does not tell parents to reject their upbringing.
 
-**D.** Parents are allowed to disagree about methods provided they agree on **“les valeurs fondamentales”** they want to pass on to their child.
+**D.** Parents are allowed to disagree about methods **provided they agree** on *“les valeurs fondamentales”* they want to pass on to their child.
 
 </details>
 
@@ -929,7 +929,7 @@ The problem with large charitable organizations is that they do not have a close
 
 **C.** The educational effort concerns what donors need to understand, not a training course for charity managers.
 
-**D.** The Committee wants to restore donors’ trust by explaining what resources charities use and why some work must be paid for. Its code of ethics and oversight support that transparency.
+**D.** The Committee wants to **restore donors’ trust by explaining what resources charities use** and why some work must be paid for. Its code of ethics and oversight support that transparency.
 
 </details>
 
@@ -983,13 +983,13 @@ The problem with large charitable organizations is that they do not have a close
 
 **Answer: D**
 
-**A.** The **“grands”** are the older children at the center. Their new garden access does not establish that the age limit was raised.
+**A.** The *“grands”* are the older children at the center. Their new garden access does not establish that the age limit was raised.
 
 **B.** Resurfacing the garden might improve safety, but the passage never identifies safety as the purpose of the work.
 
 **C.** A slide and a bench are playground equipment, not evidence of a new arts program.
 
-**D.** The text states that capacity increased and that the center now receives 52 children. The renovation therefore made more places available.
+**D.** The text states that capacity increased and that the center now receives 52 children. The renovation therefore **made more places available**.
 
 </details>
 
@@ -1044,7 +1044,7 @@ Last night, at the final concert of the jazz festival organized by the city of N
 
 **Answer: A**
 
-**A.** The packed hall shouted to keep Mell onstage when she tried to leave. The strength of that reaction shows enthusiastic acclaim.
+**A.** The packed hall shouted to keep Mell onstage when she tried to leave. The strength of that reaction shows **enthusiastic acclaim**.
 
 **B.** The audience wanted the singer to continue performing, not to cancel the concert.
 
@@ -1109,7 +1109,7 @@ In Belgium, a creative technology studio is offering the public a new kind of ar
 
 **C.** Participants wear a headset, but the text does not ask them to supply any equipment or artistic medium.
 
-**D.** Participants recall a personal story for thirty to sixty seconds. Choosing that episode from their own lives is their contribution to the artwork.
+**D.** Participants recall a personal story for thirty to sixty seconds. **Choosing that episode from their own lives** is their contribution to the artwork.
 
 </details>
 
@@ -1168,7 +1168,7 @@ Slower information processing, reduced attention and poorer short-term memory…
 
 **C.** Maintaining social contact is one protective habit, not a goal of increasing the number of friends.
 
-**D.** The opening identifies a decline in **“mémorisation à court terme.”** The advice aims to preserve cognitive health, including the ability to remember.
+**D.** The opening identifies a decline in *“mémorisation à court terme.”* The advice aims to **preserve cognitive health, including the ability to remember**.
 
 </details>
 
@@ -1224,7 +1224,7 @@ Set in the heart of a tropical garden and beside a large beach of fine sand, the
 
 **A.** The hotel welcomes families, but that does not imply a supervised club for children.
 
-**B.** **“Salles de musculation et de fitness”** directly describes a dedicated area for exercise and fitness.
+**B.** *“Salles de musculation et de fitness”* directly describes **a dedicated area for exercise and fitness**.
 
 **C.** A restaurant is available. There is no statement that the room price includes every meal.
 
@@ -1289,7 +1289,7 @@ Source: http://prof-inet.cslaval.qc.ca/
 
 **A.** The students seek partners to collaborate with, not opponents in a competition.
 
-**B.** The students want to compare constellations in the two hemispheres and study their histories. This is a joint study of celestial objects.
+**B.** The students want to compare constellations in the two hemispheres and study their histories. This is **a joint study of celestial objects**.
 
 **C.** Teachers may prepare the work earlier, but the two student groups carry out the project. It is not teacher training.
 
@@ -1346,7 +1346,7 @@ The “classes in the morning, sports in the afternoon” experiment, which bega
 
 **Answer: A**
 
-**A.** Students **“parlent plus de leurs activités avec leurs parents.”** Talking more at home is the reported improvement in family communication.
+**A.** Students *“parlent plus de leurs activités avec leurs parents.”* Talking more at home is **the reported improvement in family communication**.
 
 **B.** The passage explicitly says there was no effect on concentration.
 
@@ -1412,7 +1412,7 @@ The internet has become part of people’s shopping habits, and no sector seems 
 
 **C.** The safety concerns relate to health and medication. The text makes no claim about secure payment technology.
 
-**D.** Three quarters of respondents say they’re not ready to buy medicine online: **“ne pas être prêts à acheter un médicament sur Internet.”** They want the guidance and reassurance they get at a pharmacy. That explains why so many are wary of buying medicine online.
+**D.** Three quarters of respondents say they’re not ready to buy medicine online: *“ne pas être prêts à acheter un médicament sur Internet.”* They want the guidance and reassurance they get at a pharmacy. That explains **why so many are wary of buying medicine online**.
 
 </details>
 
@@ -1472,7 +1472,7 @@ Dear Sarah, I’m back in the mountains. The holiday was wonderful: this year we
 
 **C.** The boat took them to the island. They did not spend their holiday on board.
 
-**D.** In **“Nous y avons passé toute la semaine,”** **y** points back to the Île de Ré. The time spent there identifies the island as the holiday destination.
+**D.** In *“Nous y avons passé toute la semaine,”* *y* points back to the Île de Ré. The time spent there identifies **the island as the holiday destination**.
 
 </details>
 
@@ -1525,7 +1525,7 @@ Source: brochure.
 
 **Answer: A**
 
-**A.** **“Un spectacle privé dans votre établissement”** means the theater comes to the school. The class attends a performance on a date arranged by the school.
+**A.** *“Un spectacle privé dans votre établissement”* means the theater comes to the school. **The class attends a performance** on a date arranged by the school.
 
 **B.** The discussion after the performance is about the particular play, not theater history.
 
@@ -1587,7 +1587,7 @@ Several types of swimming lessons are offered at the city’s pools for children
 
 **A.** The notice explicitly says there is no need to book.
 
-**B.** The fees **“comprennent systématiquement”** admission to the pool and sauna. Sauna access is included in every lesson price.
+**B.** The fees *“comprennent systématiquement”* admission to the pool and sauna. **Sauna access is included in every lesson price.**
 
 **C.** School holidays are the stated exception to the year-round schedule.
 
@@ -1646,7 +1646,7 @@ Whether they are students or employees, many young people face housing problems.
 
 **A.** The retirees offer accommodation rather than submitting rental requests of their own.
 
-**B.** The association wants to **“faire se rencontrer ces générations”** by matching young adults with retired people who have a spare room. They would share a home.
+**B.** The association wants to *“faire se rencontrer ces générations”* by matching young adults with retired people who have a spare room. **They would share a home.**
 
 **C.** The room is inside a retired person’s home, not a self-contained studio.
 
@@ -1708,11 +1708,11 @@ I can’t wait for next year!
 
 **A.** The writer gives no paint colors or color preferences.
 
-**B.** Calling the cars ugly, likening one to a vacuum cleaner and comparing width with height all criticize their shape and appearance.
+**B.** Calling the cars ugly, likening one to a vacuum cleaner and comparing width with height all **criticize their shape and appearance**.
 
 **C.** One car is expressly described as inexpensive. The objection is that it is still unattractive.
 
-**D.** **“Plus large que haut”** describes proportions, not whether the car is too large or too small overall.
+**D.** *“Plus large que haut”* describes proportions, not whether the car is too large or too small overall.
 
 </details>
 
@@ -1773,7 +1773,7 @@ Sarah.
 
 **A.** Lunch was when Daniel missed the call, not a proposed meal with Mr. Dubois.
 
-**B.** Daniel must send **“un courriel demain”** before 5 p.m. to confirm. That is the instruction attached to tomorrow.
+**B.** Daniel must send *“un courriel demain”* **before 5 p.m. to confirm**. That is the instruction attached to tomorrow.
 
 **C.** The file is the subject of the future discussion, not something the message tells Daniel to send.
 
@@ -1832,9 +1832,9 @@ The European Union is going to offer a “Youth Card” to students on the conti
 
 **A.** The card is described in terms of countries visited. Museum admission is never mentioned.
 
-**B.** Visiting more than fifteen countries establishes that the Youth Card is a travel offer even though the source omits the transport noun.
+**B.** Visiting more than fifteen countries establishes that **the Youth Card is a travel offer** even though the source omits the transport noun.
 
-**C.** **“Pendant un mois maximum”** sets a limit on the travel benefit; it does not grant a month off.
+**C.** *“Pendant un mois maximum”* sets a limit on the travel benefit; it does not grant a month off.
 
 **D.** Being a student is an eligibility condition. The offer does not include coursework or enrollment for a semester.
 
@@ -1891,7 +1891,7 @@ To make sure your parcels arrive before the holidays, we offer express delivery.
 
 **A.** Christmas explains the deadline, but the service does not sell gifts.
 
-**B.** The notice promises express transport of **“vos colis”** so they arrive before the holidays. The service sends parcels.
+**B.** The notice promises express transport of *“vos colis”* so they arrive before the holidays. **The service sends parcels.**
 
 **C.** Transport is provided for the parcels. Customers are not offered trucks to rent.
 
@@ -1948,7 +1948,7 @@ I didn’t know www.lamode.com, but I read positive reviews on a forum. So I wen
 
 **Answer: A**
 
-**A.** Martine recounts reading reviews, visiting the website, choosing a dress and ordering it. The sequence explains how she bought an item online.
+**A.** Martine recounts reading reviews, visiting the website, choosing a dress and ordering it. The sequence explains **how she bought an item online**.
 
 **B.** The dress was inexpensive, but Martine herself wore it. She was not looking for a gift.
 
@@ -2011,9 +2011,9 @@ Are you afraid of flying? You’re not alone! Statistics show that a quarter of 
 
 **A.** Planes are what the passengers fear, not products Airplus offers in this advertisement.
 
-**B.** The phrase **“pas un jeu”** means “not a game.” The printed option *yeux* means “eyes” and has nothing to do with the service.
+**B.** The phrase *“pas un jeu”* means “not a game.” The printed option *yeux* means “eyes” and has nothing to do with the service.
 
-**C.** **“Des stages peuvent vous aider”** names the training sessions that Airplus offers to help people board a plane without fear.
+**C.** *“Des stages peuvent vous aider”* names the training sessions that Airplus offers to **help people board a plane without fear**.
 
 **D.** The statistics establish how common the fear is. They are background information, not the service advertised.
 
@@ -2071,11 +2071,11 @@ Do you have ideas for creating original dishes using seasonal ingredients, decor
 
 **A.** Colors and decoration are features of the dishes, not the subject of a painting lesson.
 
-**B.** Participants must propose original dishes using seasonal ingredients and register for the **“Parcours des chefs.”** The entries are culinary creations.
+**B.** Participants must **propose original dishes using seasonal ingredients** and register for the *“Parcours des chefs.”* The entries are culinary creations.
 
 **C.** Seasonal produce is used as an ingredient; there is no exhibition of plants.
 
-**D.** **Parcours** is part of the event name. The instructions concern cooking, not running through a forest.
+**D.** *Parcours* is part of the event name. The instructions concern cooking, not running through a forest.
 
 </details>
 
@@ -2130,7 +2130,7 @@ Sophie and her parents are very happy to announce the birth of Adrien, on May 7.
 
 **A.** The announcement names Sophie and her parents, not a group of Adrien’s friends.
 
-**B.** **“Sophie et ses parents”** are the people announcing Adrien’s birth. Their shared family announcement identifies the writers.
+**B.** *“Sophie et ses parents”* are **the people announcing Adrien’s birth**. Their shared family announcement identifies the writers.
 
 **C.** This is a personal birth announcement, not a medical notice from the doctors who attended the birth.
 
@@ -2191,7 +2191,7 @@ Martine.
 
 **A.** The existing plan is a movie night, not dinner.
 
-**B.** Martine’s daughter is sick, so Martine must stay home. She is explaining the problem that prevents her from attending movie night.
+**B.** Martine’s daughter is sick, so Martine must stay home. She is explaining **the problem that prevents her from attending movie night**.
 
 **C.** Staying home to care for her daughter does not amount to inviting Sophie over.
 
@@ -2257,7 +2257,7 @@ The medical office.
 
 **C.** The patient must bring a list of current medicines. The office is not advertising products.
 
-**D.** The doctor’s name, appointment time and instructions to arrive early all serve to remind the recipient of an existing appointment.
+**D.** The doctor’s name, appointment time and instructions to arrive early all serve to **remind the recipient of an existing appointment**.
 
 </details>
 
@@ -2310,7 +2310,7 @@ Learn a foreign language without going to class! Lingua Mobile offers several mo
 
 **Answer: A**
 
-**A.** **“Par Internet,”** **“depuis chez vous”** and **“de votre bureau”** establish that the lessons can be taken remotely.
+**A.** *“Par Internet,”* *“depuis chez vous”* and *“de votre bureau”* establish that **the lessons can be taken remotely**.
 
 **B.** The advertisement describes how classes are delivered, not the teachers’ qualifications or years of experience.
 
@@ -2379,7 +2379,7 @@ Meet people from all over the world and discover other cultures! The program inc
 
 **C.** Meals are on the program, but eating together is not the same as taking cooking lessons.
 
-**D.** **“Faites connaissance avec des gens du monde entier”** directly invites participants to meet people from other countries.
+**D.** *“Faites connaissance avec des gens du monde entier”* directly invites participants to **meet people from other countries**.
 
 </details>
 

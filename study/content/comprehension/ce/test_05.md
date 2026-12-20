@@ -89,7 +89,7 @@ Information and communication technologies (ICT) have transformed almost every a
 
 **Answer: A**
 
-**A.** Broadening access to knowledge means a teacher can draw on more material when designing active learning experiences. A expresses this benefit from the teacher’s perspective.
+**A.** Broadening access to knowledge means **a teacher can draw on more material** when designing active learning experiences. A expresses this benefit from the teacher’s perspective.
 
 **B.** Active learning does not specify a social platform or a motivational technique.
 
@@ -152,11 +152,11 @@ What is “banquise” (pack ice)? A mass of floating ice, rather like a giant i
 
 **A.** The author traces the history of a borrowed word, not the accuracy of a translation.
 
-**B.** The writer first makes a connection with **banc** sound obvious, then traces the word to Norse instead. The reader experiences how persuasive a false origin can be.
+**B.** The writer first makes a connection with *banc* sound obvious, then traces the word to Norse instead. The reader experiences **how persuasive a false origin can be**.
 
 **C.** The ending for ice is cited as a feature several languages share, not a difference between dialects.
 
-**D.** No linguist expresses regret about vocabulary change. **Hélas** introduces the writer’s playful correction.
+**D.** No linguist expresses regret about vocabulary change. *Hélas* introduces the writer’s playful correction.
 
 </details>
 
@@ -212,7 +212,7 @@ In their new series, Nil publishers invite authors to undertake an intimate exer
 
 **A.** The publisher issues an invitation. Nothing suggests Ernaux had promised anyone a letter.
 
-**B.** The hidden death is the specific family history Ernaux confronts. Addressing her sister gives her a way to work through the kind of persistent pain the series targets.
+**B.** The hidden death is the specific family history Ernaux confronts. Addressing her sister gives her a way to **work through the kind of persistent pain the series targets**.
 
 **C.** Distress about a family secret is not necessarily guilt; Ernaux is seeking the facts, not forgiveness.
 
@@ -273,11 +273,11 @@ School Stories — Bernard Martin. For a long time, the author of this book asto
 
 **A.** The alphabet illustrates the author’s difficulties; the book is not described as a reading primer.
 
-**B.** He taught French. **Histoire de** introduces his purpose, not his subject.
+**B.** He taught French. *Histoire de* introduces his purpose, not his subject.
 
-**C.** The phrase **science infuse** concerns knowledge acquired without study, not a school science curriculum.
+**C.** The phrase *science infuse* concerns knowledge acquired without study, not a school science curriculum.
 
-**D.** Someone once defeated by the alphabet became both a novelist and a teacher of French. That reversal explains why readers who struggled at school might find the book heartening.
+**D.** Someone once defeated by the alphabet became both a novelist and a teacher of French. That reversal explains why **readers who struggled at school might find the book heartening**.
 
 </details>
 
@@ -337,7 +337,7 @@ We have to face facts: a “day” is no longer the unit of time for a daily new
 
 **C.** An accurate, well-written story can still be old news. No editorial quality judgment is made.
 
-**D.** The concrete case is the printed daily: what does it still offer if its readers already know every story? D best captures that doubt, though the argument addresses print more specifically than all traditional media.
+**D.** The concrete case is the printed daily: **what does it still offer if its readers already know every story?** D best captures that doubt, though the argument addresses print more specifically than all traditional media.
 
 </details>
 
@@ -396,7 +396,7 @@ In principle, democracy seems an attractive way to organize power in society. Pe
 
 **B.** National variations reflect different histories. Adaptability is presented as a sign of resilience.
 
-**C.** The paragraph spans early failures, centuries of change and unfinished work today. All three stages support a gradual process rather than a single founding event.
+**C.** The paragraph spans early failures, centuries of change and unfinished work today. All three stages support **a gradual process rather than a single founding event**.
 
 **D.** The writer describes actual functioning democracies, not an ideal beyond reach.
 
@@ -459,7 +459,7 @@ The European Commission had considered Iceland’s application to join the Union
 
 **C.** The proposal involves switching to the euro, not strengthening the króna itself.
 
-**D.** Bank failures and a falling currency explain why a reluctant country reconsidered. The stated aim of stability addresses the wider economic crisis.
+**D.** Bank failures and a falling currency explain why a reluctant country reconsidered. The stated aim of **stability addresses the wider economic crisis**.
 
 </details>
 
@@ -520,7 +520,7 @@ I loved cinema matinees. They gave me the courage to face other people’s curio
 
 **C.** Her children explain why short outings are convenient, not the emotional effect of the films.
 
-**D.** Following other people’s difficulties shifts her attention away from her own. The relief lasts while she is absorbed in the story; it need not solve the underlying problems.
+**D.** Following other people’s difficulties **shifts her attention away from her own**. The relief lasts while she is absorbed in the story; it need not solve the underlying problems.
 
 </details>
 
@@ -583,7 +583,7 @@ Pascale.
 
 **A.** The number counts a recurring occasion; no founding date or age is given for the station.
 
-**B.** The feminine ordinal *la 200e* fits *émission* and supplies the only numbered milestone for Des Airs. That’s why the key gives B. The link to Saturday is indirect: July 1 is the broadcast date, and the email never explicitly names Saturday’s occasion.
+**B.** The feminine ordinal *la 200e* fits *émission* and supplies **the only numbered milestone** for Des Airs. That’s why the key gives B. The link to Saturday is indirect: July 1 is the broadcast date, and the email never explicitly names Saturday’s occasion.
 
 **C.** A final broadcast makes a farewell plausible, but Pascale does not say Saturday was a leaving party. The numbered milestone is explicitly named as an occasion.
 
@@ -645,7 +645,7 @@ We got used long ago to no longer encountering ticket punchers on the metro or a
 
 **B.** Staff take on a broader range of tasks after redeployment. No lack of qualifications is blamed for slowing automation.
 
-**C.** Businesses would like to economize, but customers still want someone there to help. Retaining employees in different roles is a response to that customer preference.
+**C.** Businesses would like to economize, but **customers still want someone there to help**. Retaining employees in different roles is a response to that customer preference.
 
 **D.** The examples span several sectors, but no technical feature of a job is said to make it impossible to automate.
 
@@ -704,7 +704,7 @@ Yours sincerely.
 
 **Answer: A**
 
-**A.** A partial payment has already been made. The customer is asked to settle the balance, not to pay the entire price a second time.
+**A.** A partial payment has already been made. The customer is asked to **settle the balance**, not to pay the entire price a second time.
 
 **B.** Dispatch is going ahead today despite the shortfall. There is no warning of delay.
 
@@ -766,7 +766,7 @@ For centuries the movements have been the same. Precision is mandatory. And time
 
 **A.** Fashion shows establish a predictable deadline; the article does not mention changing tastes or designs.
 
-**B.** The workshops need extra hands when production peaks. With no outside school training new glove makers, they cannot simply hire ready-trained craftspeople for the season.
+**B.** The workshops need extra hands when production peaks. With no outside school training new glove makers, **they cannot simply hire ready-trained craftspeople for the season**.
 
 **C.** External training has disappeared. That is different from saying existing in-house instruction teaches the wrong skills.
 
@@ -826,9 +826,9 @@ At first surprised by the film’s naïveté, then sceptical about the usual rat
 
 **A.** The film’s offbeat direction wins the viewer over, and the director is applauded at the end.
 
-**B.** The initial scepticism specifically targets familiar conventions of student comedies. Some originality later on is compatible with finding particular scenes clichéd.
+**B.** The initial scepticism specifically targets familiar conventions of student comedies. Some originality later on is compatible with **finding particular scenes clichéd**.
 
-**C.** The adjective **savoureuse** conveys enjoyment of the performances, not disappointment.
+**C.** The adjective *savoureuse* conveys enjoyment of the performances, not disappointment.
 
 **D.** Occasional slow pacing is mentioned, but the reviewer does not attribute it to a poorly constructed script.
 
@@ -887,7 +887,7 @@ Across Toulouse’s green spaces, regularly mown lawns are giving way to 150 hec
 
 **A.** Neither the residents nor the councillor mention spending.
 
-**B.** Residents saw longer grass and thought the land looked dirty. Their letters reflected perceived neglect, even though the change was deliberate.
+**B.** Residents saw longer grass and thought the land looked dirty. **Their letters reflected perceived neglect**, even though the change was deliberate.
 
 **C.** Greater diversity is the councillor’s ecological aim, not the residents’ stated concern.
 
@@ -950,7 +950,7 @@ Travel is in Sandrine Mercier and Michel Fonovich’s blood. The two journalists
 
 **B.** The stories cover major transitions and disappointments, not regular daily routines.
 
-**C.** Around thirty people provide as many distinct trajectories. The reviewer can point out shared openness precisely because their backgrounds differ so widely.
+**C.** Around thirty people provide as many distinct trajectories. The reviewer can point out shared openness precisely because **their backgrounds differ so widely**.
 
 **D.** The praise for sincerity and warmth describes the expatriates telling their stories, not the journalists’ prose.
 
@@ -1011,7 +1011,7 @@ In its ongoing fight against illiteracy, the Au Cœur des Mots association is tr
 
 **B.** Reading itself is promoted, with no mention of joining a discussion group.
 
-**C.** A collection of donated books available to borrow is a lending library in practice. The final sentence confirms that access is intended for everyone.
+**C.** A collection of donated books available to borrow is **a lending library in practice**. The final sentence confirms that access is intended for everyone.
 
 **D.** The association will circulate existing books, not write or publish instructional material.
 
@@ -1074,7 +1074,7 @@ After a year of renovations, the municipal Tanger nursery has once again been we
 
 **C.** A crocodile-shaped bench is play-area furniture, not an arts programme.
 
-**D.** The article explicitly says capacity increased and gives the new total of 52. More children can now attend, even without a change in age limits.
+**D.** The article explicitly says capacity increased and gives the new total of 52. **More children can now attend**, even without a change in age limits.
 
 </details>
 
@@ -1135,7 +1135,7 @@ The way is clear for the mayor of Paris, but not without obstacles. Determined t
 
 **C.** He acknowledges the value of cycling infrastructure and does not call for more of it.
 
-**D.** Two traffic lanes would become one. The resulting queues could keep responders from reaching incidents quickly, which explains the prefect’s concern about crisis response.
+**D.** Two traffic lanes would become one. The resulting **queues could keep responders from reaching incidents quickly**, which explains the prefect’s concern about crisis response.
 
 </details>
 
@@ -1190,7 +1190,7 @@ A major gathering on the French digital scene, Les Rencontres de la Pyramide pre
 
 **Answer: A**
 
-**A.** Exhibitions, performances, artists and workshops all form part of one named gathering. A covers both the indoor and outdoor programme.
+**A.** Exhibitions, performances, artists and workshops **all form part of one named gathering**. A covers both the indoor and outdoor programme.
 
 **B.** The existing hall has been transformed for an exhibition, not opened as a cinema.
 
@@ -1253,7 +1253,7 @@ Wednesday, November 12
 
 **Answer: A**
 
-**A.** The usual outlets charge €15, whereas waiting until match night at the stadium costs €20. Buying beforehand is the option that captures the €5 saving.
+**A.** The usual outlets charge €15, whereas waiting until match night at the stadium costs €20. **Buying beforehand is the option that captures the €5 saving.**
 
 **B.** The notice covers one fixture only, with no multi-match package.
 
@@ -1320,13 +1320,13 @@ The management of Les Barques campsite
 
 **Answer: A**
 
-**A.** She needs to confirm her visit promptly via the Internet. Email is the only offered action that fits both requirements, although the message does not specify email over an online form.
+**A.** She needs to **confirm her visit promptly via the Internet**. Email is the only offered action that fits both requirements, although the message does not specify email over an online form.
 
 **B.** The campsite does not request a payment or deposit.
 
 **C.** Her initial enquiry has already identified a free pitch. The next step is confirmation, not starting over.
 
-**D.** The word **uniquement** excludes a phone booking.
+**D.** The word *uniquement* excludes a phone booking.
 
 </details>
 
@@ -1380,7 +1380,7 @@ Nurses, bakers, taxi drivers: traditionally, these are night jobs. Today, as com
 
 **Answer: A**
 
-**A.** The programme follows four workers to show what sustained tiredness does to them. Physical health and mood are consequences it can document through their experiences.
+**A.** The programme follows four workers to show **what sustained tiredness does to them**. Physical health and mood are consequences it can document through their experiences.
 
 **B.** No danger particular to cities is described. Fatigue can affect workers anywhere.
 
@@ -1443,7 +1443,7 @@ The sales start this Wednesday in Paris and half of France’s departments, an e
 
 **A.** The 10% figure explains why retailers rely on the sales, not why they resent them.
 
-**B.** The date is called early, and the clothes have barely reached the shops. Retailers lose the chance to sell new stock at full price for long.
+**B.** The date is called early, and the clothes have barely reached the shops. **Retailers lose the chance to sell new stock at full price for long.**
 
 **C.** The passage gives no customer numbers or complaint about attendance.
 
@@ -1503,11 +1503,11 @@ There are many proven advantages to choosing Switzerland for all or part of one�
 
 **A.** Missing programmes are listed as a drawback. Breadth is not among the advantages claimed.
 
-**B.** The word **petits** refers to countries, not enrolment or class sizes.
+**B.** The word *petits* refers to countries, not enrolment or class sizes.
 
 **C.** The courses are described as often expensive, which contradicts this proposed benefit.
 
-**D.** In **celle des formations**, **celle** stands for **la qualité**. The writer praises both living standards and the quality of education, despite the cost.
+**D.** In *celle des formations*, *celle* stands for *la qualité*. The writer praises both living standards and **the quality of education**, despite the cost.
 
 </details>
 
@@ -1570,7 +1570,7 @@ Jörg Hans.
 
 **C.** His first sentence says he is already studying French.
 
-**D.** He asks the publisher for a placement to learn the profession. An internship is a form of work experience, so the broader wording of D fits.
+**D.** He asks the publisher for a placement to learn the profession. **An internship is a form of work experience**, so the broader wording of D fits.
 
 </details>
 
@@ -1632,7 +1632,7 @@ Hélène.
 
 **C.** The session identifies which assessments she needs. The message does not describe what happened during it.
 
-**D.** Hélène offers Tuesday before ten, checks whether that suits Nathalie and gives Wednesday as an alternative. These are arrangements for a meeting, not a report on its topics.
+**D.** Hélène offers Tuesday before ten, checks whether that suits Nathalie and gives Wednesday as an alternative. These are **arrangements for a meeting**, not a report on its topics.
 
 </details>
 
@@ -1689,7 +1689,7 @@ I’m not a journalist, but when you love something, you want to introduce other
 
 **B.** He describes himself as a musician-presenter and gives no account of journalism training.
 
-**C.** His show lets listeners discover jazz and blues and understand his enthusiasm. His aim is to spark their curiosity about music he loves.
+**C.** His show lets listeners discover jazz and blues and understand his enthusiasm. His aim is to **spark their curiosity about music he loves**.
 
 **D.** He wants to create interest, not respond to requests listeners have already made.
 
@@ -1746,7 +1746,7 @@ The mental exercise of switching from one language to another also exercises emo
 
 **Answer: A**
 
-**A.** The article links the simultaneous activation of two languages to the brain’s ability to fight certain illnesses. Health is the category that includes this stated benefit.
+**A.** The article links the simultaneous activation of two languages to **the brain’s ability to fight certain illnesses**. Health is the category that includes this stated benefit.
 
 **B.** Moving between cultures does not establish that people form social connections more easily.
 
@@ -1814,7 +1814,7 @@ The principal
 
 **B.** The requested task concerns submitting candidates, not arranging rooms or running the tests.
 
-**C.** The principal addresses colleagues who have pupils of their own and can forward their applications. This identifies the teachers responsible for entering candidates.
+**C.** The principal addresses colleagues who have pupils of their own and can forward their applications. This identifies **the teachers responsible for entering candidates**.
 
 **D.** No invigilation duties are assigned. The requested action happens months before the tests.
 
@@ -1874,7 +1874,7 @@ Muriel Simonet
 
 **Answer: A**
 
-**A.** She has to show her diplomas at the course. Those qualifications are evidenced by documents she must have with her.
+**A.** She has to show her diplomas at the course. Those qualifications are evidenced by **documents she must have with her**.
 
 **B.** Her file has already been registered, and the sender asks for no reply.
 
@@ -1943,7 +1943,7 @@ Pierre
 
 **C.** The number of files explains why the meeting may run long. Ahmed receives no reading assignment.
 
-**D.** The direct question asks Ahmed to pass the information on to people in the affected departments. In this context *prévenir* simply means to let them know.
+**D.** The direct question asks Ahmed to **pass the information on to people in the affected departments**. In this context *prévenir* simply means to let them know.
 
 </details>
 
@@ -2002,7 +2002,7 @@ Think you have the most beautiful garden? Send a photo to grandjeu@jardimarche.c
 
 **B.** The email address is for sending a photograph, not placing an order.
 
-**C.** Anyone who thinks their garden stands out can submit a photograph, but only three people win. That distinction between entrants and winners identifies a contest.
+**C.** Anyone who thinks their garden stands out can submit a photograph, but only three people win. **That distinction between entrants and winners identifies a contest.**
 
 **D.** The reward is a store voucher; no gardening equipment is promised.
 
@@ -2061,7 +2061,7 @@ Solange Lafert (Customer Relations).
 
 **Answer: A**
 
-**A.** The shop has selected him as its winner and has something waiting for him to collect. Of the four options, a gift is the only item that serves as a reward.
+**A.** The shop has selected him as its winner and has something waiting for him to collect. Of the four options, **a gift is the only item that serves as a reward**.
 
 **B.** The current letter notifies him of the result; it does not promise another letter.
 
@@ -2126,7 +2126,7 @@ The Branféré centre opened last spring in a park in Brittany. Primary-school c
 
 **C.** Brittany is the location of the park, not a condition for a school to be invited.
 
-**D.** The pupils spend several days getting to know the natural world. Learning to respect it is part of that educational activity.
+**D.** The pupils spend several days **getting to know the natural world**. Learning to respect it is part of that educational activity.
 
 </details>
 
@@ -2184,7 +2184,7 @@ Price: €25 per person, maximum 28 passengers per cruise.
 
 **A.** The boat carries passengers on a journey. There is no tour of its rooms or equipment.
 
-**B.** The boat leaves a pier and follows sea currents for two and a half hours. The tide determines the departure, confirming that passengers go out on the water.
+**B.** The boat leaves a pier and follows sea currents for two and a half hours. The tide determines the departure, confirming that **passengers go out on the water**.
 
 **C.** The description refers to passengers and currents, not a walking route through streets.
 
@@ -2243,7 +2243,7 @@ The Council of Europe offers its employees training in languages of European Uni
 
 **Answer: A**
 
-**A.** The invitation to sign up for Italian and German identifies classes as the benefit. The key takes **offre à ses salariés** to mean employer-provided at no charge; the notice does not explicitly give a price.
+**A.** The invitation to sign up for Italian and German identifies classes as the benefit. The key takes *offre à ses salariés* to mean **employer-provided at no charge**; the notice does not explicitly give a price.
 
 **B.** The employees are invited to learn languages, not to apply for new positions.
 
@@ -2303,7 +2303,7 @@ Claude, your teacher, welcomes you to a comfortable apartment in Montmartre. On 
 
 **Answer: A**
 
-**A.** Claude is introduced as the teacher and the programme starts with French lessons. Both details point to the learning goal announced in the headline.
+**A.** Claude is introduced as the teacher and **the programme starts with French lessons**. Both details point to the learning goal announced in the headline.
 
 **B.** The apartment is where Claude welcomes learners. No rental terms are offered.
 
@@ -2366,11 +2366,11 @@ A. Delmont
 
 **Answer: A**
 
-**A.** A seat on a named flight is secured with a plane ticket. Marie is asked to arrange it through the agency on the director’s behalf.
+**A.** A seat on a named flight is secured with **a plane ticket**. Marie is asked to arrange it through the agency on the director’s behalf.
 
 **B.** The seat is for the director, not Marie.
 
-**C.** The object of **prenez** is a seat on a flight, not an appointment with someone.
+**C.** The object of *prenez* is a seat on a flight, not an appointment with someone.
 
 **D.** The phone number belongs to the travel agency, not a co-worker.
 
@@ -2425,7 +2425,7 @@ A. Delmont
 
 **Answer: A**
 
-**A.** The advertiser describes a home by its room count, separate kitchen and outlook. Together these features identify the type of property being offered for rent.
+**A.** The advertiser describes a home by its room count, separate kitchen and outlook. Together these features identify **the type of property being offered for rent**.
 
 **B.** A kitchen is listed as part of the premises, not as a place offering food or a menu.
 

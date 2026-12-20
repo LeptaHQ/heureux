@@ -17,7 +17,7 @@ by the written and oral comprehension pages.
     <div class="ce-group-test-row__modes">
       {% if test.active_simulation %}
         <a class="icon-button co-simulation-button"
-           href="{% url 'study:listening_simulation' %}?test={{ test.slug }}"
+           href="{% url test.simulation_route %}?test={{ test.slug }}"
            title="Reprendre la simulation · Question {{ test.active_simulation.current_question }}"
            aria-label="Reprendre la simulation : {{ test.title }}">
           {% include "study/shared/partials/ui_icon.html" with name="play" only %}
@@ -31,13 +31,11 @@ by the written and oral comprehension pages.
             {% include "study/shared/partials/ui_icon.html" with name=listening|yesno:"headphones,play" only %}
           </button>
         </form>
-        {% if listening %}
-          <a class="icon-button co-simulation-button" href="{% url 'study:listening_simulation' %}?test={{ test.slug }}"
-             title="Simulation · 35 min · Une écoute par question"
-             aria-label="Simulation : {{ test.title }} · 35 min · Une écoute par question">
-            {% include "study/shared/partials/ui_icon.html" with name="clock" only %}
-          </a>
-        {% endif %}
+        <a class="icon-button co-simulation-button" href="{% url test.simulation_route %}?test={{ test.slug }}"
+           title="Simulation · {{ test.simulation_minutes }} min{% if listening %} · Une écoute par question{% endif %}"
+           aria-label="Simulation : {{ test.title }} · {{ test.simulation_minutes }} min{% if listening %} · Une écoute par question{% endif %}">
+          {% include "study/shared/partials/ui_icon.html" with name="clock" only %}
+        </a>
         <a class="icon-button" href="{% url test.review_route test.slug %}"
            title="Quick review" aria-label="Quick review · {{ test.title }}">
           {% include "study/shared/partials/ui_icon.html" with name="book-open" only %}

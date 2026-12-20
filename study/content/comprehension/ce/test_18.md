@@ -93,13 +93,13 @@ With Sweden’s fashion industry booming, the council feels it is crucial to enc
 
 **Answer: A**
 
-**A.** The question repeats the verb *a décidé*. Follow it in the passage: **de ne plus organiser de semaine de la mode cette année dans sa forme traditionnelle**. **The council is calling off this year’s traditional fashion week**, where new collections would normally be shown. That’s the sense in which this test uses A. It doesn’t say all collection presentations will stop forever.
+**A.** The question repeats the verb *a décidé*. Follow it in the passage: *de ne plus organiser de semaine de la mode cette année dans sa forme traditionnelle*. **The council is calling off this year’s traditional fashion week**, where new collections would normally be shown. That’s the sense in which this test uses A. It doesn’t say all collection presentations will stop forever.
 
 **B.** The industry is expanding. The council wants to change how it develops, but gives no target for making fewer garments.
 
-**C.** The text mentions **nouvelles demandes**, new demands. That tells us nothing about customers’ ages or a campaign aimed at them.
+**C.** The text mentions *nouvelles demandes*, new demands. That tells us nothing about customers’ ages or a campaign aimed at them.
 
-**D.** Supporting responsible brands really is a goal. But the wording changes to **il lui semble crucial**, “it considers it essential.” That tells us what the council hopes to encourage, whereas **a donc décidé** introduces the specific change to this year’s event. That distinction is why this test favours A.
+**D.** Supporting responsible brands really is a goal. But the wording changes to *il lui semble crucial*, “it considers it essential.” That tells us what the council hopes to encourage, whereas *a donc décidé* introduces the specific change to this year’s event. That distinction is why this test favours A.
 
 </details>
 
@@ -156,13 +156,13 @@ Shorter days and changes in the intensity of sunlight can trigger a biochemical 
 
 **Answer: C**
 
-**A.** **L’évitement des situations sociales** means avoiding social situations. It’s listed as a symptom in individuals, not a trend in society that causes the disorder.
+**A.** *L’évitement des situations sociales* means avoiding social situations. It’s listed as a symptom in individuals, not a trend in society that causes the disorder.
 
-**B.** **Dès le début de la saison froide** tells us when the problem tends to appear each year. A seasonal change in daylight isn’t the same as a long-term change in climate.
+**B.** *Dès le début de la saison froide* tells us when the problem tends to appear each year. A seasonal change in daylight isn’t the same as a long-term change in climate.
 
-**C.** **Des jours plus courts** means fewer hours of daylight. The other trigger is a change in **l’intensité du rayonnement solaire**, how strong the sunlight is. **The common factor as winter approaches is less light, which the passage says can trigger an imbalance in the brain.**
+**C.** *Des jours plus courts* means fewer hours of daylight. The other trigger is a change in *l’intensité du rayonnement solaire*, how strong the sunlight is. **The common factor as winter approaches is less light, which the passage says can trigger an imbalance in the brain.**
 
-**D.** Fibre, protein and vitamins appear after **Pour le prévenir et essayer de le traiter**. The author is suggesting ways to address the condition, not saying a deficiency caused it.
+**D.** Fibre, protein and vitamins appear after *Pour le prévenir et essayer de le traiter*. The author is suggesting ways to address the condition, not saying a deficiency caused it.
 
 </details>
 
@@ -227,11 +227,11 @@ Adapted from scienceshumaines.com
 
 **Answer: A**
 
-**A.** **Fruit d’une pensée élaborée depuis la Renaissance** identifies a long intellectual tradition. Its question is how society should help each person flourish. That makes individualism **part of a philosophical inquiry about how we live together**.
+**A.** *Fruit d’une pensée élaborée depuis la Renaissance* identifies a long intellectual tradition. Its question is how society should help each person flourish. That makes individualism **part of a philosophical inquiry about how we live together**.
 
-**B.** **A souvent mauvaise presse** means it often gets a bad press. It doesn’t say how often a subject appears in the headlines.
+**B.** *A souvent mauvaise presse* means it often gets a bad press. It doesn’t say how often a subject appears in the headlines.
 
-**C.** **Actuels** dates the criticism people make today. The idea itself goes back to the Renaissance.
+**C.** *Actuels* dates the criticism people make today. The idea itself goes back to the Renaissance.
 
 **D.** An old idea needn’t be obsolete. De Singly defends the aim of helping each person flourish rather than dismissing it as out of date.
 
@@ -294,11 +294,11 @@ So what about the reputation for picking fights that people so readily give them
 
 **Answer: B**
 
-**A.** The description **habiles commerçants** presents them as skilled traders. It gives no reason to doubt their ability to negotiate.
+**A.** The description *habiles commerçants* presents them as skilled traders. It gives no reason to doubt their ability to negotiate.
 
-**B.** The archaeologist concedes that the Gauls fought but says there were conflicts **comme à toutes les époques**. He also describes their peaceful work on the land. **He questions the stereotype that the Gauls were especially eager to fight**, not the existence of warfare.
+**B.** The archaeologist concedes that the Gauls fought but says there were conflicts *comme à toutes les époques*. He also describes their peaceful work on the land. **He questions the stereotype that the Gauls were especially eager to fight**, not the existence of warfare.
 
-**C.** The pottery and jewellery are evidence that the Gauls were **un peuple qui aime les belles choses**. Their appreciation of beauty is supported, not challenged.
+**C.** The pottery and jewellery are evidence that the Gauls were *un peuple qui aime les belles choses*. Their appreciation of beauty is supported, not challenged.
 
 **D.** Raising animals and cultivating the land are part of the evidence against the warrior stereotype. The writer doesn’t question the Gauls’ farming skills.
 
@@ -361,13 +361,13 @@ The collected volume, which has already sold 130,000 copies, stands out for its 
 
 **Answer: D**
 
-**A.** A **feuilleton** can be a TV serial, but here it appeared as **cinq journaux**. The adaptation mentioned at the start takes a crime novel and turns it into a comic.
+**A.** A *feuilleton* can be a TV serial, but here it appeared as *cinq journaux*. The adaptation mentioned at the start takes a crime novel and turns it into a comic.
 
 **B.** The people aged 15 to 35 are the first readers. The article says the story came from Pierre Siniac’s novel, not from those readers’ lives.
 
 **C.** The reader has to do something to the last pages of the book to discover the ending. That’s quite different from having to wait for another publication.
 
-**D.** The last words are **plusieurs dénouements sont possibles**. A *dénouement* is how the mystery is resolved. **The writer has come up with more than one possible ending.** That’s why the answer talks about *différents scénarios*, not just different ways of publishing the comic.
+**D.** The last words are *plusieurs dénouements sont possibles*. A *dénouement* is how the mystery is resolved. **The writer has come up with more than one possible ending.** That’s why the answer talks about *différents scénarios*, not just different ways of publishing the comic.
 
 </details>
 
@@ -427,13 +427,13 @@ Manufacturing an electric vehicle uses twice as much energy as making a vehicle 
 
 **Answer: A**
 
-**A.** The rare metals in the battery help explain why making an electric car uses **deux fois plus d’énergie**. Yet the expert also points to less cobalt in some alloys and *des méthodes performantes de recyclage*. **There’s an environmental drawback alongside real progress in reducing it. That combination is what *mitigé* means here.**
+**A.** The rare metals in the battery help explain why making an electric car uses *deux fois plus d’énergie*. Yet the expert also points to less cobalt in some alloys and *des méthodes performantes de recyclage*. **There’s an environmental drawback alongside real progress in reducing it.** That combination is what *mitigé* means here.
 
-**B.** The comparison measures energy used, not money spent. The closing reference to **modèles économiques** says the improved processes still need business models. It doesn’t give the cost of making a battery.
+**B.** The comparison measures energy used, not money spent. The closing reference to *modèles économiques* says the improved processes still need business models. It doesn’t give the cost of making a battery.
 
-**C.** **La fabrication** means manufacturing. The energy figure concerns the factory, not the electricity a driver needs to recharge the battery or how easy that is to do.
+**C.** *La fabrication* means manufacturing. The energy figure concerns the factory, not the electricity a driver needs to recharge the battery or how easy that is to do.
 
-**D.** The expert describes effective ways to recycle batteries. She never says they’re indestructible. **N’existe pas** refers to a miracle material, not to a way of disposing of batteries.
+**D.** The expert describes effective ways to recycle batteries. She never says they’re indestructible. *N’existe pas* refers to a miracle material, not to a way of disposing of batteries.
 
 </details>
 
@@ -494,13 +494,13 @@ A business incubator provides a network, a team, a timetable and premises to hel
 
 **Answer: C**
 
-**A.** The group supports **des femmes qui innovent**, women developing new ideas. Nothing says they’re unemployed or trying to return to the workforce.
+**A.** The group supports *des femmes qui innovent*, women developing new ideas. Nothing says they’re unemployed or trying to return to the workforce.
 
-**B.** The percentages tell us what proportion of people on boards and in incubators are women. They don’t compare anyone’s wages. The money sought from **financeurs** is for business projects, not salaries to be made equal.
+**B.** The percentages tell us what proportion of people on boards and in incubators are women. They don’t compare anyone’s wages. The money sought from *financeurs* is for business projects, not salaries to be made equal.
 
-**C.** The opening definition gives the purpose of an incubator: **créer son entreprise**, to start one’s own business. With Pionnières, women’s participation in incubators has risen in the capital, and the association encourages women to approach **financeurs** to back their projects. **The goal is for more women to launch businesses of their own.**
+**C.** The opening definition gives the purpose of an incubator: *créer son entreprise*, to start one’s own business. With Pionnières, women’s participation in incubators has risen in the capital, and the association encourages women to approach *financeurs* to back their projects. **The goal is for more women to launch businesses of their own.**
 
-**D.** **Conseils d’administration** and **plafond de verre** may suggest promotions. But the boards of large firms are a point of comparison. The women getting support are seeking backing for their own ventures, not senior jobs in those firms.
+**D.** *Conseils d’administration* and *plafond de verre* may suggest promotions. But the boards of large firms are a point of comparison. The women getting support are seeking backing for their own ventures, not senior jobs in those firms.
 
 </details>
 
@@ -567,7 +567,7 @@ I have always wanted to encourage my students not to shut themselves inside a si
 
 **B.** The students discover another way of looking at the world by studying a language. The speaker doesn’t say that this makes them want to travel.
 
-**C.** When you know only one language, your way of seeing things can feel like the only possible one. A second language gives you something to compare it with. **You suddenly notice a limit you’d been living with all along.** That’s the **prison** you lived in **sans forcément s’en rendre compte**, without necessarily realizing it.
+**C.** When you know only one language, your way of seeing things can feel like the only possible one. A second language gives you something to compare it with. **You suddenly notice a limit you’d been living with all along.** That’s the *prison* you lived in *sans forcément s’en rendre compte*, without necessarily realizing it.
 
 **D.** The newly discovered freedom concerns ways of thinking, not the number of people one knows.
 
@@ -629,11 +629,11 @@ I’ve noticed that dealing with someone in person makes it much easier to solve
 
 **Answer: A**
 
-**A.** The writer wants staff to remain available **aux guichets ou par téléphone** to answer questions. Contact **en chair et en os** also makes problems much easier to solve. **People doing their paperwork online still need the option of speaking to a real person.**
+**A.** The writer wants staff to remain available *aux guichets ou par téléphone* to answer questions. Contact *en chair et en os* also makes problems much easier to solve. **People doing their paperwork online still need the option of speaking to a real person.**
 
-**B.** The word **facilite** does mean “makes easier,” but its subject is **le contact en chair et en os**. The writer credits the person helping, not the online procedure itself.
+**B.** The word *facilite* does mean “makes easier,” but its subject is *le contact en chair et en os*. The writer credits the person helping, not the online procedure itself.
 
-**C.** **La résolution des problèmes** is about getting difficulties sorted out. There’s no comparison of how long an office takes to process a file before and after going online.
+**C.** *La résolution des problèmes* is about getting difficulties sorted out. There’s no comparison of how long an office takes to process a file before and after going online.
 
 **D.** The writer wants staff to continue helping the public. That’s a recommendation about the service people need, not a prediction that jobs will be cut.
 
@@ -702,11 +702,11 @@ Adapted from Libération.fr
 
 **A.** Lower food prices appear among the old system’s achievements. The journalist then says that system has had its day, rather than making cheap food the proposal.
 
-**B.** The investigation endorses **l’alliance de la technologie et de l’écologie** and **une panoplie de techniques inédites**. **The proposed change is how food is produced: use new farming techniques instead of harmful chemicals.**
+**B.** The investigation endorses *l’alliance de la technologie et de l’écologie* and *une panoplie de techniques inédites*. **The proposed change is how food is produced: use new farming techniques instead of harmful chemicals.**
 
 **C.** Pressure to stay competitive helps explain farmers’ reluctance to change. No trading arrangement or fair price for producers is proposed.
 
-**D.** The writer understands defenders of the past but recommends techniques described as **inédites**, new rather than handed down.
+**D.** The writer understands defenders of the past but recommends techniques described as *inédites*, new rather than handed down.
 
 </details>
 
@@ -770,7 +770,7 @@ Adapted from lemonde.fr
 
 **B.** The same occupational backgrounds account for 40% of medical students but only 30% of university students overall. **Some social groups are overrepresented in medicine.** That’s the divide the writer identifies.
 
-**C.** There may be students from different backgrounds, but **les plus clivées socialement** stresses an enduring imbalance. Broad diversity isn’t the journalist’s conclusion.
+**C.** There may be students from different backgrounds, but *les plus clivées socialement* stresses an enduring imbalance. Broad diversity isn’t the journalist’s conclusion.
 
 **D.** Women now make up nearly seven in ten first-year students. The article discusses that change without describing discriminatory treatment.
 
@@ -829,7 +829,7 @@ The city of Montreuil is imposing new rules on downtown real-estate projects to 
 
 **A.** The mix concerns what buildings are used for, not the social backgrounds of their residents.
 
-**B.** If developers built only apartments, people would come home to sleep and go elsewhere to shop or work. Montreuil wants shops and artists’ studios on the ground floor too. **More kinds of activity in the town centre** is what the writer means by **la mixité des usages**.
+**B.** If developers built only apartments, people would come home to sleep and go elsewhere to shop or work. Montreuil wants shops and artists’ studios on the ground floor too. **More kinds of activity in the town centre** is what the writer means by *la mixité des usages*.
 
 **C.** The rules limit developers’ tendency to build only profitable housing; increasing overall property development is not the stated aim.
 
@@ -892,7 +892,7 @@ When patients put themselves in the hands of a doctor or hospital like this, the
 
 **A.** The writer mentions prices when describing how people buy a car. The ethical concern about implants is whether marketing could influence a doctor’s recommendation. We’re not told the devices cost too much.
 
-**B.** Patients often can’t judge which implant suits them best, so they trust the specialist. **En retour** tells us what the specialist owes them: **une éthique et un professionnalisme sans faille**. **Doctors must put patients’ needs ahead of commercial pressure.** Those professional duties are what *déontologie médicale* means.
+**B.** Patients often can’t judge which implant suits them best, so they trust the specialist. *En retour* tells us what the specialist owes them: *une éthique et un professionnalisme sans faille*. **Doctors must put patients’ needs ahead of commercial pressure.** Those professional duties are what *déontologie médicale* means.
 
 **C.** Manufacturers are criticized for aggressive marketing. The article asks the medical profession to resist that influence. It never proposes a document for manufacturers to sign.
 
@@ -961,13 +961,13 @@ According to Nick Prior, a sociologist of culture at the University of Edinburgh
 
 **Answer: D**
 
-**A.** **Hypermoderne** might make you think of technology. Look at the writer’s actual examples, though: having a coffee and buying a present don’t require a virtual visit.
+**A.** *Hypermoderne* might make you think of technology. Look at the writer’s actual examples, though: having a coffee and buying a present don’t require a virtual visit.
 
 **B.** A university sociologist comments on the change. Quoting a researcher isn’t evidence that museums have started working together on scientific projects.
 
 **C.** A museum shop sells things, but that tells you nothing about who runs it. You’d need evidence of an agreement with a private business to infer a partnership.
 
-**D.** Imagine two visitors. One comes to look at paintings, the other comes for a coffee and a gift. The museum now caters to both. **It offers more than exhibitions**, which is how it meets the **attentes variées**, or different expectations, of its visitors. *L’élargissement des champs d’activité* means exactly that: a wider range of things to do.
+**D.** Imagine two visitors. One comes to look at paintings, the other comes for a coffee and a gift. The museum now caters to both. **It offers more than exhibitions**, which is how it meets the *attentes variées*, or different expectations, of its visitors. *L’élargissement des champs d’activité* means exactly that: a wider range of things to do.
 
 </details>
 
@@ -1037,9 +1037,9 @@ From anonymous faces and bodies in motion to elegantly posed figures and people 
 
 **B.** The description keeps bringing us back to real people: their faces, their movements, how they pose and how they enjoy themselves. The writer stresses an exchange with them rather than detached reflection.
 
-**C.** Sidibé pays close attention to each person and shows what makes them distinctive. **To *mettre en valeur* someone is to show them at their best.** Here *l’autre* is the person in front of the camera.
+**C.** Sidibé pays close attention to each person and shows what makes them distinctive. To *mettre en valeur* someone is to **show them at their best**. Here *l’autre* is the person in front of the camera.
 
-**D.** **Embellir** tells us how he wants people to look in the picture. It doesn’t tell us he altered the photograph afterwards. A flattering portrait is not evidence of retouching.
+**D.** *Embellir* tells us how he wants people to look in the picture. It doesn’t tell us he altered the photograph afterwards. A flattering portrait is not evidence of retouching.
 
 </details>
 
@@ -1103,11 +1103,11 @@ Every lunchtime, the children at Rochechouart preschool in Paris sit down at the
 
 **A.** The cafeteria is where the children learn to sort their waste. The writer never compares how much work the staff had before and after the change.
 
-**B.** **À l’issue du déjeuner** means after lunch. It tells us when the children sort their waste, not how eagerly they look forward to eating.
+**B.** *À l’issue du déjeuner* means after lunch. It tells us when the children sort their waste, not how eagerly they look forward to eating.
 
-**C.** **Plus on vieillit** is a general comment about habits getting harder to change with age. The people the children actually influence are their parents, not older pupils.
+**C.** *Plus on vieillit* is a general comment about habits getting harder to change with age. The people the children actually influence are their parents, not older pupils.
 
-**D.** At school the children learn to sort their waste. At home it’s the parents who risk **se faire rappeler à l’ordre**, being told off for not sorting theirs. **The children now encourage people around them to copy the habit.** That’s why the writer calls them **ambassadeurs du tri**.
+**D.** At school the children learn to sort their waste. At home it’s the parents who risk *se faire rappeler à l’ordre*, being told off for not sorting theirs. **The children now encourage people around them to copy the habit.** That’s why the writer calls them *ambassadeurs du tri*.
 
 </details>
 
@@ -1162,13 +1162,13 @@ Failure is part of being human. People who claim never to have stumbled are ofte
 
 **Answer: B**
 
-**A.** The author ends by saying that after hardship **on apprécie mieux son bonheur**: we value our happiness more. That’s appreciation, not lingering resentment.
+**A.** The author ends by saying that after hardship *on apprécie mieux son bonheur*: we value our happiness more. That’s appreciation, not lingering resentment.
 
-**B.** Failure can make us **plus sages**, wiser, and the author links later success to setbacks we’ve learned from, **les échecs dont on a su tirer les leçons**. **Those lessons add to the experience we can draw on the next time we face a challenge.**
+**B.** Failure can make us *plus sages*, wiser, and the author links later success to setbacks we’ve learned from, *les échecs dont on a su tirer les leçons*. **Those lessons add to the experience we can draw on the next time we face a challenge.**
 
-**C.** **Plus combatifs** suggests being more willing to keep trying. Being open to **de nouvelles voies** also means being ready to try something new, the opposite of holding back.
+**C.** *Plus combatifs* suggests being more willing to keep trying. Being open to *de nouvelles voies* also means being ready to try something new, the opposite of holding back.
 
-**D.** Feeling **plus libres de nous tromper** means being less afraid to make mistakes. It doesn’t say we become more inclined to excuse faults or forgive others.
+**D.** Feeling *plus libres de nous tromper* means being less afraid to make mistakes. It doesn’t say we become more inclined to excuse faults or forgive others.
 
 </details>
 
@@ -1229,13 +1229,13 @@ Most children form bonds with the children who are most like them. These similar
 
 **Answer: B**
 
-**A.** The schoolyard is where these friendships can be observed. **Ensuite** puts the choice of favourite friends at a later stage, but it doesn’t say how quickly any friendship changes.
+**A.** The schoolyard is where these friendships can be observed. *Ensuite* puts the choice of favourite friends at a later stage, but it doesn’t say how quickly any friendship changes.
 
-**B.** Children **tissent des liens** with those who **leur ressemblent le plus**, the ones most like them. The writer gives two examples: being the same age and having similar physical features. **Those shared traits are the starting point for a friendship.**
+**B.** Children *tissent des liens* with those who *leur ressemblent le plus*, the ones most like them. The writer gives two examples: being the same age and having similar physical features. **Those shared traits are the starting point for a friendship.**
 
-**C.** The children use **critères d’évaluation** to decide whom to choose as friends. That’s about how they judge others, not whether having friends makes them feel better about themselves.
+**C.** The children use *critères d’évaluation* to decide whom to choose as friends. That’s about how they judge others, not whether having friends makes them feel better about themselves.
 
-**D.** The phrase **conditions nécessaires à la formation** concerns what it takes for a friendship to begin. The writer never discusses how long it lasts or what it takes to keep it going.
+**D.** The phrase *conditions nécessaires à la formation* concerns what it takes for a friendship to begin. The writer never discusses how long it lasts or what it takes to keep it going.
 
 </details>
 
@@ -1306,13 +1306,13 @@ André Cellier
 
 **Answer: A**
 
-**A.** **Me restituer la somme de 80 euros** means “give me back the €80”. It’s exactly the sum he paid. **He wants the seller to refund the purchase price.**
+**A.** *Me restituer la somme de 80 euros* means “give me back the €80”. It’s exactly the sum he paid. **He wants the seller to refund the purchase price.**
 
 **B.** He intends to buy another model, but he doesn’t ask the seller to replace this one with it. The thing he requests is money.
 
-**C.** **Par chèque** explains how he paid. He gives no instructions for mailing or delivering a phone.
+**C.** *Par chèque* explains how he paid. He gives no instructions for mailing or delivering a phone.
 
-**D.** **Après réflexion** introduces a change of mind about features. He doesn’t allege that the phone is faulty or that the seller did anything wrong.
+**D.** *Après réflexion* introduces a change of mind about features. He doesn’t allege that the phone is faulty or that the seller did anything wrong.
 
 </details>
 
@@ -1370,13 +1370,13 @@ It’s a trend that’s swept through Lyon in recent months. Vegetarians and eve
 
 **Answer: A**
 
-**A.** Vegetarians used to get a bland substitute. Now they can order **des plats originaux et goûteux** and find **de véritables alternatives aux plats carnés**. **Restaurants have changed their menus to cater to new tastes.**
+**A.** Vegetarians used to get a bland substitute. Now they can order *des plats originaux et goûteux* and find *de véritables alternatives aux plats carnés*. **Restaurants have changed their menus to cater to new tastes.**
 
 **B.** The writer even thinks one vegetarian restaurant could compete for a star. That’s praise for its quality, not a report of decline.
 
-**C.** **Alternatives** means other options are available. The end of unimaginative substitutes doesn’t mean Lyon is abandoning its traditional pork dishes.
+**C.** *Alternatives* means other options are available. The end of unimaginative substitutes doesn’t mean Lyon is abandoning its traditional pork dishes.
 
-**D.** The local food specialist welcomes the new possibilities. Her enthusiastic **vraiment manger à Lyon** is hardly a hostile review.
+**D.** The local food specialist welcomes the new possibilities. Her enthusiastic *vraiment manger à Lyon* is hardly a hostile review.
 
 </details>
 
@@ -1435,7 +1435,7 @@ The city of Clermont-Ferrand is now part of UNESCO’s “Learning Cities.” Th
 
 **A.** The cities share experience with one another, but they are not creating cultural venues.
 
-**B.** **Tout au long de la vie** means throughout life. The cities want people to have opportunities to learn even after they leave school. **That’s continuing education, or *la formation continue*.**
+**B.** *Tout au long de la vie* means throughout life. The cities want people to have opportunities to learn even after they leave school. That’s **continuing education**, or *la formation continue*.
 
 **C.** The project concerns lifelong learning, with no objective of changing jobs or careers.
 
@@ -1498,9 +1498,9 @@ Aline Vaquet
 
 **Answer: B**
 
-**A.** **“Adresser”** here means to send a document. The agency is not notifying tenants of an address.
+**A.** *“Adresser”* here means to send a document. The agency is not notifying tenants of an address.
 
-**B.** The agency asks for **votre nouvelle attestation**, the certificate showing the tenant is insured for the coming year. **That certificate is proof, or *un justificatif*.** The agency needs it to bring the tenant’s file up to date.
+**B.** The agency asks for *votre nouvelle attestation*, the certificate showing the tenant is insured for the coming year. **That certificate is proof**, or *un justificatif*. The agency needs it to bring the tenant’s file up to date.
 
 **C.** The tenants are expected to have insurance already; the agency offers no new policy.
 
@@ -1564,13 +1564,13 @@ Information at salon-agriculture-strasbourg.fr
 
 **Answer: D**
 
-**A.** The poster lists activities for children, but **le Salon de l’agriculture** names the event. A fair can offer activities without being an activity park.
+**A.** The poster lists activities for children, but *le Salon de l’agriculture* names the event. A fair can offer activities without being an activity park.
 
-**B.** A **tarif spécial** is a special admission price. It isn’t a prize, and the poster never says a family could win a trip.
+**B.** A *tarif spécial* is a special admission price. It isn’t a prize, and the poster never says a family could win a trip.
 
 **C.** Children can go on outings with animals. The poster doesn’t put those outings on a farm, and they’re just one part of the event.
 
-**D.** **Salon** here means a fair devoted to a particular field. **The workshops, stalls and animal activities all belong to one large agricultural exhibition.**
+**D.** *Salon* here means a fair devoted to a particular field. **The workshops, stalls and animal activities all belong to one large agricultural exhibition.**
 
 </details>
 
@@ -1626,7 +1626,7 @@ The City of Paris is launching a worldwide competition for innovative urban desi
 
 **Answer: A**
 
-**A.** An architect has to be involved, but the contest is open to everyone. The city wants to draw on *les idées des riverains*, local residents’ ideas. **Residents and professionals will design projects together.** That’s what **co-construire la ville avec les citoyens** means.
+**A.** An architect has to be involved, but the contest is open to everyone. The city wants to draw on *les idées des riverains*, local residents’ ideas. **Residents and professionals will design projects together.** That’s what *co-construire la ville avec les citoyens* means.
 
 **B.** Participants are asked to design projects, not simply comment on new buildings.
 
@@ -1686,11 +1686,11 @@ The Grand Culturo is an exchange between individuals of books, comic books, reco
 
 **Answer: C**
 
-**A.** **“Sans argent”** excludes purchasing items, even at low prices.
+**A.** *“Sans argent”* excludes purchasing items, even at low prices.
 
 **B.** A wide variety of items is available for exchange, but rare collections are not advertised.
 
-**C.** Books, games, paintings and musical instruments are all on the list. **L’échange entre particuliers** tells you how you get them: you swap with other visitors. **You can come away with many different kinds of items without buying them.**
+**C.** Books, games, paintings and musical instruments are all on the list. *L’échange entre particuliers* tells you how you get them: you swap with other visitors. **You can come away with many different kinds of items without buying them.**
 
 **D.** The participants exchange things directly as private individuals; there is no meeting with artisans.
 
@@ -1746,7 +1746,7 @@ Management
 
 **Answer: A**
 
-**A.** Afternoon closure and the 9 a.m. to 12:30 p.m. collection window announce a temporary change in opening hours.
+**A.** Afternoon closure and the 9 a.m. to 12:30 p.m. collection window announce **a temporary change in opening hours**.
 
 **B.** The notice gives no prices or change in fees.
 
@@ -1805,11 +1805,11 @@ A surprising project: José, 13, won the Climate Prize last year. He came up wit
 
 **Answer: B**
 
-**A.** The children don’t deposit their savings. They bring in plastic and cardboard, so **banque** describes how the scheme rewards them.
+**A.** The children don’t deposit their savings. They bring in plastic and cardboard, so *banque* describes how the scheme rewards them.
 
-**B.** Children collect **plastique, carton…** and earn a currency they can exchange for real money. **José has found a new way to encourage recycling:** reward children for collecting recyclable waste.
+**B.** Children collect *plastique, carton…* and earn a currency they can exchange for real money. **José has found a new way to encourage recycling:** reward children for collecting recyclable waste.
 
-**C.** The conditional **“si”** explains how to earn a reward, not a requirement that children work.
+**C.** The conditional *“si”* explains how to earn a reward, not a requirement that children work.
 
 **D.** The article presents a practical solution without describing the harm caused by waste.
 
@@ -1868,9 +1868,9 @@ Join the orchestra for City of Rouen employees! Rehearsals start up again in Sep
 
 **A.** A concert audience doesn’t need years of experience playing an instrument. The notice asks for musicians and gives rehearsal times, not a performance date.
 
-**B.** **Rejoignez l’orchestre** means “join the orchestra.” It’s made up of **agents de la ville**, people who work for the city. **The invitation is to become a player in the municipal orchestra.**
+**B.** *Rejoignez l’orchestre* means “join the orchestra.” It’s made up of *agents de la ville*, people who work for the city. **The invitation is to become a player in the municipal orchestra.**
 
-**C.** September is when **les répétitions reprennent**, meaning the musicians start rehearsing together again. The ad assumes readers already play an instrument. It doesn’t offer lessons.
+**C.** September is when *les répétitions reprennent*, meaning the musicians start rehearsing together again. The ad assumes readers already play an instrument. It doesn’t offer lessons.
 
 **D.** The conservatory is where rehearsals take place. The Thursday schedule tells musicians when to meet there, not when visitors can tour the building.
 
@@ -1933,9 +1933,9 @@ The students were able to learn about different industries and apply for positio
 
 **A.** The schools bring students together with employers. The students’ nationalities and any special welcome for newcomers are never mentioned.
 
-**B.** The companies **recrutent**, meaning they’re hiring. Students can **déposer leur candidature** for actual positions. **Meeting employers and applying for vacancies in one place makes the job search easier.**
+**B.** The companies *recrutent*, meaning they’re hiring. Students can *déposer leur candidature* for actual positions. **Meeting employers and applying for vacancies in one place makes the job search easier.**
 
-**C.** **Comme tous les ans** tells you the event happens every year. It doesn’t connect the event to the start of a university term.
+**C.** *Comme tous les ans* tells you the event happens every year. It doesn’t connect the event to the start of a university term.
 
 **D.** The workshops offer advice and students learn about industries. The things they can apply for are *des postes*, jobs, not courses.
 
@@ -2002,13 +2002,13 @@ Real estate agent
 
 **Answer: B**
 
-**A.** **Agent immobilier** is the job of the person who signs the message. We don’t know what Mr Belveau does for a living.
+**A.** *Agent immobilier* is the job of the person who signs the message. We don’t know what Mr Belveau does for a living.
 
-**B.** **Vous quittez l’appartement que vous louez** tells us Mr Belveau is leaving his rented home. The request to hand back the key, **rendre votre clé**, confirms it. **He’s moving out, so his address is changing.**
+**B.** *Vous quittez l’appartement que vous louez* tells us Mr Belveau is leaving his rented home. The request to hand back the key, *rendre votre clé*, confirms it. **He’s moving out, so his address is changing.**
 
 **C.** *Quitter* on its own could mean leaving for a while. But if he were coming back to live there after a holiday, he’d still need his key.
 
-**D.** **Universitaire** describes the residence where he already rents an apartment. The document he’ll sign goes with returning a key, not enrolling in a course.
+**D.** *Universitaire* describes the residence where he already rents an apartment. The document he’ll sign goes with returning a key, not enrolling in a course.
 
 </details>
 
@@ -2075,13 +2075,13 @@ René Duroc.
 
 **Answer: A**
 
-**A.** **Pas de problème** sounds like agreement. The next sentence tells us what René has agreed to: **vérifier ensemble le dossier**. **He’ll help Louise check the file before she sees the director.**
+**A.** *Pas de problème* sounds like agreement. The next sentence tells us what René has agreed to: *vérifier ensemble le dossier*. **He’ll help Louise check the file before she sees the director.**
 
 **B.** René says he’s received Louise’s note and tells her what they can do. He doesn’t ask her for any information.
 
-**C.** The cafeteria is where they’ll talk about the file again. **On en reparlera** points back to their work, not to a lunch invitation.
+**C.** The cafeteria is where they’ll talk about the file again. *On en reparlera* points back to their work, not to a lunch invitation.
 
-**D.** **Avant ton rendez-vous** treats Louise’s appointment as already arranged. René offers help preparing for it, not help scheduling it.
+**D.** *Avant ton rendez-vous* treats Louise’s appointment as already arranged. René offers help preparing for it, not help scheduling it.
 
 </details>
 
@@ -2145,9 +2145,9 @@ Duration: 1 hour 30 minutes
 
 **Answer: A**
 
-**A.** The notice and ID will be checked **au début de l’épreuve**, at the start of the test. The notice gives her a room, a start time and ninety minutes. **She is being called in as a candidate to sit the exam.**
+**A.** The notice and ID will be checked *au début de l’épreuve*, at the start of the test. The notice gives her a room, a start time and ninety minutes. **She is being called in as a candidate to sit the exam.**
 
-**B.** **Certificat de langue française** names the qualification. A test that’s about to start is different from collecting a certificate already earned.
+**B.** *Certificat de langue française* names the qualification. A test that’s about to start is different from collecting a certificate already earned.
 
 **C.** The documents will be requested **from her**. A supervisor might check other people’s ID, but the notice gives her no such duty.
 
@@ -2210,13 +2210,13 @@ Michel, your hairdresser
 
 **Answer: D**
 
-**A.** **Venez** does ask the reader to do something, but Michel isn’t recommending a hairstyle or giving tips. He wants the person to collect something.
+**A.** *Venez* does ask the reader to do something, but Michel isn’t recommending a hairstyle or giving tips. He wants the person to collect something.
 
 **B.** He asks the customer to come to the shop soon. There’s no date or time when the shop will be closed.
 
 **C.** Birthdays are often celebrated over a meal, but Michel says to come to his shop for a surprise, not to join him for dinner.
 
-**D.** The customer can **retirer** the surprise, meaning pick it up. Couple that with the birthday greeting and **Michel is promising a birthday gift**, even though he keeps its contents a secret.
+**D.** The customer can *retirer* the surprise, meaning pick it up. Couple that with the birthday greeting and **Michel is promising a birthday gift**, even though he keeps its contents a secret.
 
 </details>
 
@@ -2275,11 +2275,11 @@ Marc
 
 **A.** Marc mentions schoolwork but not shopping for a book. The place where Sophie is to meet him is a stadium.
 
-**B.** **J’ai fini mes devoirs** puts his homework behind him. It’s the reason he’s free to go out later.
+**B.** *J’ai fini mes devoirs* puts his homework behind him. It’s the reason he’s free to go out later.
 
-**C.** Sophie is to collect him at four **après mon match de foot**. The match comes just before the pickup. **Playing football is the sport Marc is doing until then.**
+**C.** Sophie is to collect him at four *après mon match de foot*. The match comes just before the pickup. **Playing football is the sport Marc is doing until then.**
 
-**D.** **On peut aller au cinéma** is a suggestion for when they’re together. Marc isn’t already watching a film.
+**D.** *On peut aller au cinéma* is a suggestion for when they’re together. Marc isn’t already watching a film.
 
 </details>
 
@@ -2337,11 +2337,11 @@ The association “Le français en action” teaches the language in a different
 
 **A.** *Jouer* can mean “to play,” but *jouer au théâtre* means “to act on stage.” The notice doesn’t mention any board games.
 
-**B.** The opening question names the goal, **apprendre le français**. The association **enseigne la langue**, and acting is how learners practise it. **It’s a French course taught through theatre.**
+**B.** The opening question names the goal, *apprendre le français*. The association *enseigne la langue*, and acting is how learners practise it. **It’s a French course taught through theatre.**
 
-**C.** **Comme de vrais acteurs** means “like real actors.” It describes how the learners will perform, not people they’ll get to meet.
+**C.** *Comme de vrais acteurs* means “like real actors.” It describes how the learners will perform, not people they’ll get to meet.
 
-**D.** In **vous jouerez**, the learners are the ones acting. If they were going to watch a play, they’d be in the audience instead.
+**D.** In *vous jouerez*, the learners are the ones acting. If they were going to watch a play, they’d be in the audience instead.
 
 </details>
 
@@ -2400,11 +2400,11 @@ Grenoble is the first city in Europe to ban advertising on its streets. The city
 
 **Answer: B**
 
-**A.** **Planter des arbres** means putting new trees in the ground. It says nothing about whether anyone has been cutting down existing trees.
+**A.** *Planter des arbres* means putting new trees in the ground. It says nothing about whether anyone has been cutting down existing trees.
 
-**B.** In **pour la remplacer**, **la** refers to the advertising that used to be on the streets. The council wants trees or spaces for public messages in its place. **Either proposal would change what people see as they walk through the city.**
+**B.** In *pour la remplacer*, *la* refers to the advertising that used to be on the streets. The council wants trees or spaces for public messages in its place. **Either proposal would change what people see as they walk through the city.**
 
-**C.** **D’Europe** tells us where Grenoble was the first city to ban street advertising. **Informations culturelles** gives an example of what people could post. Neither phrase says artists are being invited.
+**C.** *D’Europe* tells us where Grenoble was the first city to ban street advertising. *Informations culturelles* gives an example of what people could post. Neither phrase says artists are being invited.
 
 **D.** The council wants to replace advertising in the streets. There’s no plan to collect the old advertisements or put them on display in a museum.
 
@@ -2471,13 +2471,13 @@ Tom
 
 **Answer: B**
 
-**A.** Tom is in the sun, but **Anne et moi** tells us who’s there with him. *Tout seul* would mean he was there alone.
+**A.** Tom is in the sun, but *Anne et moi* tells us who’s there with him. *Tout seul* would mean he was there alone.
 
-**B.** Tom writes that he and Anne **passons d’excellentes vacances**. Calling the holiday “wonderful” tells us how he feels about it. **He’s enjoying his time away**, which is what *profiter des vacances* means.
+**B.** Tom writes that he and Anne *passons d’excellentes vacances*. Calling the holiday “wonderful” tells us how he feels about it. **He’s enjoying his time away**, which is what *profiter des vacances* means.
 
-**C.** In **toi qui travailles**, “you” is Julie. Tom contrasts her day at work with the time he and Anne are spending in the sun.
+**C.** In *toi qui travailles*, “you” is Julie. Tom contrasts her day at work with the time he and Anne are spending in the sun.
 
-**D.** **Belles** describes **plages**, the beaches of Corsica. Tom doesn’t say he’s visiting a city.
+**D.** *Belles* describes *plages*, the beaches of Corsica. Tom doesn’t say he’s visiting a city.
 
 </details>
 
@@ -2540,11 +2540,11 @@ Naïla
 
 **Answer: C**
 
-**A.** **Une semaine** is how long Naïla has to wait for her new phone. She hasn’t arranged to meet anyone, so there’s no appointment to cancel.
+**A.** *Une semaine* is how long Naïla has to wait for her new phone. She hasn’t arranged to meet anyone, so there’s no appointment to cancel.
 
-**B.** **Vous pouvez m’écrire ici** tells people where they can contact her. She gives them news about herself rather than asking how they are.
+**B.** *Vous pouvez m’écrire ici* tells people where they can contact her. She gives them news about herself rather than asking how they are.
 
-**C.** **Mon téléphone est cassé** tells us what’s wrong. Naïla has to **attendre une semaine** for a replacement, so she tells her friends to write to her here for now. **She’s explaining why they can’t reach her on her usual phone.**
+**C.** *Mon téléphone est cassé* tells us what’s wrong. Naïla has to *attendre une semaine* for a replacement, so she tells her friends to write to her here for now. **She’s explaining why they can’t reach her on her usual phone.**
 
 **D.** Naïla has ordered a phone for herself. She isn’t offering to order, repair or do anything else for other people.
 
@@ -2614,7 +2614,7 @@ The secretary
 
 **B.** This infers a new medical appointment from the missing certificate. The message requests the document, not a visit to a doctor.
 
-**C.** In **merci de nous les envoyer**, the word **les** refers to the medical certificate and the photocopy of her ID. **Ms Medina needs to send those two documents** to complete her registration, either by post or by email.
+**C.** In *merci de nous les envoyer*, the word *les* refers to the medical certificate and the photocopy of her ID. **Ms Medina needs to send those two documents** to complete her registration, either by post or by email.
 
 **D.** This assumes a fee is outstanding. The incomplete registration file lacks paperwork, and the secretary asks for no payment.
 

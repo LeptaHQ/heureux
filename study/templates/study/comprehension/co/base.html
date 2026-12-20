@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% load static %}
 {% block page_styles %}
-  <link rel="stylesheet" href="{% static 'study/css/listening.css' %}?v=33">
+  <link rel="stylesheet" href="{% static 'study/css/listening.css' %}?v=34">
 {% endblock %}
 {% block content %}
 <div class="ce-shell co{% if test_picker %} sim-page{% endif %}">
@@ -9,10 +9,10 @@
     {% if active_nav_area == "simulation" %}
       <a href="{% url 'study:simulation' %}">Simulation</a>
       <span aria-hidden="true">›</span>
-      {% if test %}<a href="{% url 'study:listening_simulation' %}">Compréhension orale</a>{% else %}<span aria-current="page">Compréhension orale</span>{% endif %}
+      {% if test %}<a href="{% url test.simulation_route %}">{{ test.mode_title }}</a>{% else %}<span aria-current="page">{{ mode_title }}</span>{% endif %}
       {% if test %}
         <span aria-hidden="true">›</span>
-        {% if question %}<a href="{% url 'study:listening_simulation' %}?test={{ test.slug }}">{{ test.title }}</a>{% else %}<span aria-current="page">{{ test.title }}</span>{% endif %}
+        {% if question %}<a href="{% url test.simulation_route %}?test={{ test.slug }}">{{ test.title }}</a>{% else %}<span aria-current="page">{{ test.title }}</span>{% endif %}
       {% endif %}
     {% else %}
     <a href="{% url 'study:comprehension_hub' %}">Compréhension</a>

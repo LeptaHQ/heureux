@@ -30,7 +30,7 @@ from .comprehension import (
     comprehension_marker,
     comprehension_quick_review,
     comprehension_session_delete,
-    listening_simulation,
+    comprehension_simulation,
 )
 from .dashboard import dashboard, expression_hub
 from .learning import (

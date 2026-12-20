@@ -562,9 +562,10 @@ such as `ce-test-1`, its catalogue number, `expected_question_count` (normally
 - Follow with the English translation and numbered prompt, bilingual choices
   A–D, one answer and four explanations. Keep the answer and rationale specific
   to the test and question, even when the same document appears elsewhere.
-  The keyed explanation stands on its own. Bold direct quotes from the French
-  card in the explanations, for example **“Faites connaissance avec des gens
-  du monde entier”**. Don’t bold English paraphrases as if they were quotes.
+  The keyed explanation stands on its own. Italicize French quotes in all four
+  explanations and bold the decisive English reasoning, for example:
+  *“Faites connaissance avec des gens du monde entier”* directly invites
+  participants to **meet people from other countries**.
 - Optional `test_NN.evidence.json` entries map question numbers to the exact
   `card` filename, `answer` letter, image `height` and `rects` (x, y, width,
   height in pixels on the 1320-pixel-wide card). Mark supporting phrases only;
@@ -581,6 +582,16 @@ use **Voir la réponse** (no credit) to see the English translation and notes.
 Practice runs in ascending order and keeps each attempt’s original corrections.
 Quick review is unscored. Batches hold five tests and appear as tests become
 available. Separate 50-entry review decks in `ce/vocabulary/` are optional.
+
+**Simulation → Compréhension écrite** gives you 60 minutes for 39 questions.
+The clock starts with **Démarrer** and keeps running if you leave or reload.
+Your choice is saved as soon as you select it. Use **Suivante** or the
+numbered buttons to skip questions and revise answers. **Terminer** ends
+the test early. At zero the test ends automatically. Corrections, translations
+and evidence appear in the results, including for unanswered questions.
+The **Score indicatif** uses the same question weights as CO (699 points for
+39 questions), not an official TCF score. The percentage is the share of
+questions answered correctly. Simulation history is separate from practice.
 
 ## Compréhension orale
 

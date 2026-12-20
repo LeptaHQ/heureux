@@ -93,7 +93,7 @@ I’m naïve enough to think that a little imagination isn’t entirely absurd w
 
 **B.** The sarcasm does call the phone’s benefits into question, but that general criticism misses the specific habit the author describes: filling every spare moment with the phone.
 
-**C.** Even a few minutes in a waiting room go to watching videos instead of looking around or letting the mind wander. **En permanence** means “all the time.” The writer worries that **constant use leaves no room for the boredom and observation that feed imagination**.
+**C.** Even a few minutes in a waiting room go to watching videos instead of looking around or letting the mind wander. *En permanence* means “all the time.” The writer worries that **constant use leaves no room for the boredom and observation that feed imagination**.
 
 **D.** Calling Facebook alerts important is ironic, not an expression of wonder at the engineering.
 
@@ -156,7 +156,7 @@ Inevitably, the tie is losing its former prestige. Serge Carreira, a lecturer at
 
 **C.** This invents a meeting-only context; even a worker who never sees clients must comply.
 
-**D.** The tie is a symbol of **respect vis-à-vis de ses interlocuteurs**, respect for the people you’re dealing with. Wearing it to show a client that respect is a gesture of courtesy.
+**D.** The tie is a symbol of *respect vis-à-vis de ses interlocuteurs*, respect for the people you’re dealing with. Wearing it to show a client that respect is **a gesture of courtesy**.
 
 </details>
 
@@ -215,11 +215,11 @@ Through this new university project, the president and his team champion an inno
 
 **Answer: C**
 
-**A.** **Excellence** describes the quality of the education. The words **pour le plus grand nombre** make it clear that the university wants to reach more than just the brightest students.
+**A.** *Excellence* describes the quality of the education. The words *pour le plus grand nombre* make it clear that the university wants to reach more than just the brightest students.
 
 **B.** This confuses a general commitment to innovation with technological leadership.
 
-**C.** **Pour le plus grand nombre** means “for as many people as possible.” Bringing institutions together is how the university plans to make high-quality courses available to a wider public.
+**C.** *Pour le plus grand nombre* means “for as many people as possible.” Bringing institutions together is how the university plans to **make high-quality courses available to a wider public**.
 
 **D.** This transfers the novelty of the institutional model to the subjects taught.
 
@@ -276,7 +276,7 @@ Are video games sexist? Maybe yes, maybe no. In any case, even a sharp-eyed visi
 
 **Answer: A**
 
-**A.** The visitor struggles to find a **personnage principal féminin**: a woman who leads the story. Princesses waiting to be rescued are in the games, but they aren’t the heroes. The one famous exception explains *quasi-absence*, “almost none.”
+**A.** The visitor struggles to find a *personnage principal féminin*: **a woman who leads the story**. Princesses waiting to be rescued are in the games, but they aren’t the heroes. The one famous exception explains *quasi-absence*, “almost none.”
 
 **B.** The writer discusses who gets to be the hero, not whether games encourage violence.
 
@@ -339,7 +339,7 @@ Rather than multiplying tests and simulated exercises, some companies choose to 
 
 **A.** Fewer assessments might save time, but the manager never cites speed as the motive.
 
-**B.** The manager trusts a good employee to recommend another good one. That makes hiring less of a gamble. **Limiter les risques** in the passage and *minimiser les aléas* in the answer express the same idea.
+**B.** The manager trusts a good employee to recommend another good one. **That makes hiring less of a gamble.** *Limiter les risques* in the passage and *minimiser les aléas* in the answer express the same idea.
 
 **C.** No savings are claimed; a referral can even trigger a substantial payment.
 
@@ -400,9 +400,9 @@ Environmental awareness has sharpened considerably in recent times. Individuals 
 
 **Answer: B**
 
-**A.** Customers already have **une idée précise** of the homes they want. The challenge is to meet that demand, not to persuade them to want greener homes.
+**A.** Customers already have *une idée précise* of the homes they want. The challenge is to meet that demand, not to persuade them to want greener homes.
 
-**B.** The customers already know what they want. It’s the construction firms that need to **élargir les domaines de compétences**, or learn to do more kinds of work. Training the people who build the homes would give them those skills.
+**B.** The customers already know what they want. It’s the construction firms that need to *élargir les domaines de compétences*, or learn to do more kinds of work. **Training the people who build the homes would give them those skills.**
 
 **C.** This turns a benefit for both parties into a profitability problem.
 
@@ -465,7 +465,7 @@ Nurturing children’s imaginations means making room for moments of boredom tha
 
 **A.** This mistakes a description of contemplative children for advice about what to teach.
 
-**B.** With **les matériaux les moins finis**, the child decides what the materials will become. Even boredom gives children time to think up something to do. In both examples **the children invent the activity themselves**.
+**B.** With *les matériaux les moins finis*, the child decides what the materials will become. Even boredom gives children time to think up something to do. In both examples **the children invent the activity themselves**.
 
 **C.** This has adults choosing the activity, whereas unfinished materials leave it open.
 
@@ -524,13 +524,13 @@ At the start of adolescence, around age 11 or 12, children long for independence
 
 **Answer: A**
 
-**A.** The child shows the parent how a game works, then the parent plays **avec lui**, “with the child.” That makes the parent a participant in the child’s digital world.
+**A.** The child shows the parent how a game works, then the parent plays *avec lui*, “with the child.” **That makes the parent a participant in the child’s digital world.**
 
 **B.** This would address excess, but the doctor sets no time limit.
 
 **C.** This makes the parent choose when the child’s interests are the starting point.
 
-**D.** The doctor does mention browsing the web, but he asks parents to explore it **avec leur enfant**. Letting a child show you around is different from monitoring where they go.
+**D.** The doctor does mention browsing the web, but he asks parents to explore it *avec leur enfant*. Letting a child show you around is different from monitoring where they go.
 
 </details>
 
@@ -589,7 +589,7 @@ At the start of adolescence, around age 11 or 12, children long for independence
 
 **B.** The studies mention practical usefulness, not the novelty of the solution.
 
-**C.** People understand the problem **tout aussi bien**, just as well. What changes is the decision: it’s **plus réfléchi, moins dicté par les émotions**. Thinking it through more and relying less on feelings is what *solliciter davantage la raison* means.
+**C.** People understand the problem *tout aussi bien*, just as well. What changes is the decision: it’s *plus réfléchi, moins dicté par les émotions*. **Thinking it through more and relying less on feelings** is what *solliciter davantage la raison* means.
 
 **D.** Careful thinking describes the quality of the decision, not how quickly it is reached.
 
@@ -648,11 +648,11 @@ Current research on motivation indicates that confidence in one’s abilities en
 
 **A.** The same pupil can feel confident in French and struggle with maths. Success in one subject doesn’t guarantee mastery of every subject.
 
-**B.** **Dans une matière** ties the extra effort to the subject pupils already feel good at. In subjects where they feel less capable, they tend to lose interest.
+**B.** *Dans une matière* ties the extra effort to the subject pupils already feel good at. In subjects where they feel less capable, they tend to lose interest.
 
 **C.** This reverses the final contrast: they lose interest where they feel ineffective, not where they find things easy.
 
-**D.** Where students feel capable, they deliberately choose work that presents **un défi**, a challenge. Picking a task that stretches their abilities is how they set themselves a high goal in that subject.
+**D.** Where students feel capable, they deliberately choose work that presents *un défi*, a challenge. Picking a task that stretches their abilities is how they **set themselves a high goal** in that subject.
 
 </details>
 
@@ -717,7 +717,7 @@ That’s my answer to the old grouches who accuse young people of no longer havi
 
 **B.** This specifies a type of memory and a gain not reported.
 
-**C.** The passage compares today’s technologies with the shift **de l’oral à l’écrit**, from speech to writing. The references to different regions of the brain show what changes: **the way we process information**.
+**C.** The passage compares today’s technologies with the shift *de l’oral à l’écrit*, from speech to writing. The references to different regions of the brain show what changes: **the way we process information**.
 
 **D.** This misreads an analogy about writing’s arrival as a forecast of its disappearance.
 
@@ -776,7 +776,7 @@ In the Himalayas, one of the most significant achievements is Elisabeth Revol’
 
 **Answer: A**
 
-**A.** Women are still a minority and often climb in a supporting role. But a new generation is **en train de bouleverser la donne**, changing that picture. Élisabeth Revol’s winter ascent shows why women are gaining recognition among elite climbers. That’s what *gagner en visibilité* means here.
+**A.** Women are still a minority and often climb in a supporting role. But a new generation is *en train de bouleverser la donne*, changing that picture. Élisabeth Revol’s winter ascent shows why **women are gaining recognition among elite climbers**. That’s what *gagner en visibilité* means here.
 
 **B.** This invents a competition: a historic ascent is not a contest result.
 
@@ -839,9 +839,9 @@ Could the nine billion people who will inhabit Earth in 2050 be fed solely by or
 
 **Answer: B**
 
-**A.** **Diminuer la consommation de viande** means eating less meat, not giving it up. The writer treats that as one condition for a change in farming, not as a diet whose effects are being studied.
+**A.** *Diminuer la consommation de viande* means eating less meat, not giving it up. The writer treats that as one condition for a change in farming, not as a diet whose effects are being studied.
 
-**B.** Some researchers answer yes at the start, but the author ends with **les incertitudes scientifiques demeurent**: scientists still aren’t sure how much food each farming method can produce. That uncertainty is the point the author leaves us with.
+**B.** Some researchers answer yes at the start, but the author ends with *les incertitudes scientifiques demeurent*: **scientists still aren’t sure how much food each farming method can produce**. That uncertainty is the point the author leaves us with.
 
 **C.** This mistakes a list of inputs to remove for an analysis of chemical effects.
 
@@ -904,11 +904,11 @@ No, despite his famous song, Georges Brassens isn’t buried at the Cimetière m
 
 **A.** Visitors are asking for directions at a cemetery. The manager describes their confusion about the location, not an invasion of anyone’s privacy.
 
-**B.** **Les trois-quarts** means three quarters, not everyone. The manager also mentions visitors looking for the graves of other famous people.
+**B.** *Les trois-quarts* means three quarters, not everyone. The manager also mentions visitors looking for the graves of other famous people.
 
 **C.** This confuses having the wrong cemetery with physical difficulty reaching a grave.
 
-**D.** Three out of four visitors who ask about famous graves at the Cimetière marin want to see Brassens’s tomb. He’s buried at Le Py. They’ve come to the wrong cemetery, which explains *le malentendu*, the misunderstanding.
+**D.** Three out of four visitors who ask about famous graves at the Cimetière marin want to see Brassens’s tomb. He’s buried at Le Py. **They’ve come to the wrong cemetery**, which explains *le malentendu*, the misunderstanding.
 
 </details>
 
@@ -965,11 +965,11 @@ I’m a Parisian born and bred. I was born there in 1840, under good King Louis-
 
 **Answer: C**
 
-**A.** He explains why his father moved to Le Havre, but never says he was unhappy there. **Vagabonde** describes how freely he roamed as a child.
+**A.** He explains why his father moved to Le Havre, but never says he was unhappy there. *Vagabonde* describes how freely he roamed as a child.
 
 **B.** This reads diligence into a remark about how little he learned.
 
-**C.** **On n’a jamais pu me plier … à une règle** means nobody could ever make him obey a rule. Calling himself **un indiscipliné de naissance** tells us this resistance to authority goes back to his earliest childhood.
+**C.** *On n’a jamais pu me plier … à une règle* means nobody could ever make him obey a rule. Calling himself *un indiscipliné de naissance* tells us **this resistance to authority goes back to his earliest childhood**.
 
 **D.** This attributes the family’s values to him, although he only describes them.
 
@@ -1030,11 +1030,11 @@ They are called “sprites” or “red sprites.” Specialists classify them as
 
 **A.** Academic teams investigate the glows; they are not the glows themselves.
 
-**B.** The lights last only **quelques millisecondes**. The researchers think these brief flashes come from storms: **ces lueurs proviendraient d’orages**. The conditional ending signals that this is their proposed explanation.
+**B.** The lights last only *quelques millisecondes*. The researchers think **these brief flashes come from storms**: *ces lueurs proviendraient d’orages*. The conditional ending signals that this is their proposed explanation.
 
 **C.** The label refers to a visible event, not to people watching for signals.
 
-**D.** This relies on the old interpretation expressly rejected by **à tort** and substitutes vibrations for visible light.
+**D.** This relies on the old interpretation expressly rejected by *à tort* and substitutes vibrations for visible light.
 
 </details>
 
@@ -1095,7 +1095,7 @@ I have never regretted it.
 
 **B.** The comparison with migration describes the pull of laughter. It does not say that the doctor moved to a warmer country.
 
-**C.** The doctor remembers laughing more when he was in contact with people. What he wanted was **du lien**, a connection with others. Clinical work gave him the everyday human interaction he missed in research.
+**C.** The doctor remembers laughing more when he was in contact with people. What he wanted was *du lien*, a connection with others. Clinical work gave him **the everyday human interaction he missed in research**.
 
 **D.** This would require a wish for prestige; the rewards named are happiness, connection and health.
 
@@ -1154,7 +1154,7 @@ This morning Barbara’s colleagues may be lucky enough to have croissants waiti
 
 **Answer: A**
 
-**A.** **Produits invendus** are foods the shop hasn’t sold. Offering them at a discount lets someone buy and eat them before the shop has to throw them away. That’s how the scheme reduces food waste.
+**A.** *Produits invendus* are foods the shop hasn’t sold. Offering them at a discount lets someone buy and eat them before the shop has to throw them away. That’s how **the scheme reduces food waste**.
 
 **B.** This reverses pickup into delivery merely because Barbara takes pastries to work.
 
@@ -1221,7 +1221,7 @@ The switch to winter time is much easier to handle than the switch to summer tim
 
 **C.** This reverses the logic. People must change their behavior *if* they want to keep their rhythm; the time change does not automatically fit it.
 
-**D.** The writer links **se lever plus tard** to **se coucher plus tard**. If you get up later and want to keep your usual rhythm, you’ll go to bed later too. That changes your bedtime, *le moment du coucher*.
+**D.** The writer links *se lever plus tard* to *se coucher plus tard*. If you get up later and want to keep your usual rhythm, you’ll go to bed later too. **That changes your bedtime**, *le moment du coucher*.
 
 </details>
 
@@ -1278,7 +1278,7 @@ What main resource do researchers lack? Time.
 
 **Answer: A**
 
-**A.** The platform invites Internet users to read the photographed labels and type in the information. Each person adds a little to the same collection of data. That’s what makes the site collaborative.
+**A.** The platform invites Internet users to read the photographed labels and type in the information. **Each person adds a little to the same collection of data.** That’s what makes the site collaborative.
 
 **B.** This implies gathering new survey responses, not copying existing labels.
 
@@ -1349,7 +1349,7 @@ This clearly shows that mistakes are not valued enough in their education and ar
 
 **C.** This invents a comparison between fields where the examples actually span several.
 
-**D.** Pupils would rather say nothing than make a mistake. Yet the artists and scientists learnt things by examining their errors that they might never have understood otherwise. **Trop peu valorisée** means school gives too little credit to that chance to improve.
+**D.** Pupils would rather say nothing than make a mistake. Yet the artists and scientists learnt things by examining their errors that they might never have understood otherwise. *Trop peu valorisée* means **school gives too little credit to that chance to improve**.
 
 </details>
 
@@ -1406,11 +1406,11 @@ Complete your entry form and send it to: special.ete@monsupermarche.com
 
 **Answer: C**
 
-**A.** **Gratuit** describes entry to the competition. It doesn’t mean the supermarket has reduced the prices of goods on its shelves.
+**A.** *Gratuit* describes entry to the competition. It doesn’t mean the supermarket has reduced the prices of goods on its shelves.
 
-**B.** **Pendant tout l’été** tells you when the competition runs. The prizes include books, tickets and meals, but no holiday.
+**B.** *Pendant tout l’été* tells you when the competition runs. The prizes include books, tickets and meals, but no holiday.
 
-**C.** The customer fills in an entry form, *un bulletin*, for a chance to win. That makes the offer a prize competition, *un jeu*. The items on offer are prizes, not things every customer gets.
+**C.** The customer fills in an entry form, *un bulletin*, for a chance to win. That makes the offer **a prize competition**, *un jeu*. The items on offer are prizes, not things every customer gets.
 
 **D.** This mistakes tickets to shows for a celebration organized by the store.
 
@@ -1467,9 +1467,9 @@ By mail order, beauty products are often cheaper because you can get free gifts.
 
 **Answer: B**
 
-**A.** **Souvent moins chers** means the products are often cheaper. Delivery charges can change the total, but *toujours plus chers* says they’re always more expensive.
+**A.** *Souvent moins chers* means the products are often cheaper. Delivery charges can change the total, but *toujours plus chers* says they’re always more expensive.
 
-**B.** *Les frais de port* are delivery charges. If they cost more than the amount you save, the order ends up costing more overall. That’s why the writer suggests combining orders to qualify for free delivery.
+**B.** *Les frais de port* are delivery charges. If they cost more than the amount you save, **the order ends up costing more overall**. That’s why the writer suggests combining orders to qualify for free delivery.
 
 **C.** This confuses a gift worth less than postage with a worthless gift.
 
@@ -1528,7 +1528,7 @@ All staff are strongly encouraged to attend the meeting on Friday, May 4 at 10 a
 
 **Answer: A**
 
-**A.** The meeting is meant to **désamorcer les tensions**, or ease tensions. The two problems named are how demanding the work is and how safe it is. Addressing both would improve employees’ working conditions.
+**A.** The meeting is meant to *désamorcer les tensions*, or ease tensions. The two problems named are how demanding the work is and how safe it is. Addressing both would **improve employees’ working conditions**.
 
 **B.** The notice mentions no dismissals or threat of losing jobs.
 
@@ -1597,7 +1597,7 @@ Since arriving in June, many new members have been dismayed at the amount of pap
 
 **C.** This focuses on examination speed when the problem is routine printing.
 
-**D.** Every amendment used to be printed, using thousands of packs of paper each year. Reading those amendments on tablets replaces the printed copies. The saving is in paper.
+**D.** Every amendment used to be printed, using thousands of packs of paper each year. Reading those amendments on tablets replaces the printed copies. **The saving is in paper.**
 
 </details>
 
@@ -1656,7 +1656,7 @@ The national anti-fraud directorate nevertheless reports encouraging results. Fe
 
 **A.** This introduces a count of vendors, though the story mentions only one.
 
-**B.** The word **car** explains the trip to the emergency room: the cream-filled doughnuts had spent the day in the sun. The danger came from keeping the food in the heat. That’s what *mal conservés* means here.
+**B.** The word *car* explains the trip to the emergency room: the cream-filled doughnuts had spent the day in the sun. The danger came from **keeping the food in the heat**. That’s what *mal conservés* means here.
 
 **C.** This confuses the timing of the snack with the cause of illness.
 
@@ -1717,7 +1717,7 @@ Hello, I ordered a dress (reference 35100) on your website “mamode.com” two 
 
 **Answer: A**
 
-**A.** A month after the promised date, the dress still hasn’t arrived. **Je vous demande de me rembourser** means “I’m asking you to refund me.” She wants the shop to undo the purchase and return her money.
+**A.** A month after the promised date, the dress still hasn’t arrived. *Je vous demande de me rembourser* means “I’m asking you to refund me.” She wants the shop to **undo the purchase and return her money**.
 
 **B.** An exchange presumes she has received an item and wants a substitute; neither condition is met.
 
@@ -1782,9 +1782,9 @@ It was already known that chocolate was good for blood pressure. Scientists now 
 
 **B.** The article mentions three squares a day. It doesn’t say how much anyone currently eats, so there’s no basis for reading that as “eat less.”
 
-**C.** The article reports a suggestion to eat **trois carrés par jour**, three squares of chocolate a day. **Par jour** gives the frequency expressed by *quotidiennement*, “daily.”
+**C.** The article reports a suggestion to eat *trois carrés par jour*, **three squares of chocolate a day**. *Par jour* gives the frequency expressed by *quotidiennement*, “daily.”
 
-**D.** **Trois carrés** means three squares of chocolate. The researchers aren’t talking about tablets or capsules.
+**D.** *Trois carrés* means three squares of chocolate. The researchers aren’t talking about tablets or capsules.
 
 </details>
 
@@ -1849,11 +1849,11 @@ Register at the department office.
 
 **A.** Houston is the name of the partner university. The notice tells students to register at the office and says nothing about travelling.
 
-**B.** **Inscrivez-vous** means register for the event. The university paper will publish the best presentation, but students don’t have to subscribe to it.
+**B.** *Inscrivez-vous* means register for the event. The university paper will publish the best presentation, but students don’t have to subscribe to it.
 
-**C.** **Faire un exposé sur un film au choix** means giving a presentation about a film the student chooses. The students will tell others about the film, not just sit and watch it.
+**C.** *Faire un exposé sur un film au choix* means **giving a presentation about a film the student chooses**. The students will tell others about the film, not just sit and watch it.
 
-**D.** Students choose a film and prepare an **exposé**, a presentation. The notice gives them no list of questions to answer.
+**D.** Students choose a film and prepare an *exposé*, a presentation. The notice gives them no list of questions to answer.
 
 </details>
 
@@ -1913,7 +1913,7 @@ Ms. Fernand, homeroom teacher.
 
 **Answer: A**
 
-**A.** The teacher refers back to a phone call and writes **nous pourrons nous rencontrer mardi prochain**: “We’ll be able to meet next Tuesday.” That confirms the appointment they discussed.
+**A.** The teacher refers back to a phone call and writes *nous pourrons nous rencontrer mardi prochain*: “We’ll be able to meet next Tuesday.” **That confirms the appointment they discussed.**
 
 **B.** This assigns Tuesday to a test instead of a conversation.
 
@@ -1979,11 +1979,11 @@ Jean
 
 **Answer: A**
 
-**A.** Sales at the markets are going so well that Jean wants to stay in Montélimar another week. Asking someone else to go to the Biotopia meeting **à ma place**, “in my place,” lets him carry on selling.
+**A.** Sales at the markets are going so well that Jean wants to stay in Montélimar another week. Asking someone else to go to the Biotopia meeting *à ma place*, “in my place,” **lets him carry on selling**.
 
-**B.** Jean says **une semaine de plus**, one more week. He’s extending a stay, not moving to Montélimar permanently.
+**B.** Jean says *une semaine de plus*, one more week. He’s extending a stay, not moving to Montélimar permanently.
 
-**C.** Jean asks Georges to attend that meeting **à ma place**, which rules out Jean attending it himself.
+**C.** Jean asks Georges to attend that meeting *à ma place*, which rules out Jean attending it himself.
 
 **D.** This reverses the caller and recipient: Georges can call Jean, not Jean calling Biotopia.
 
@@ -2041,9 +2041,9 @@ Join the party: bring cakes, drinks and your good spirits!
 
 **Answer: A**
 
-**A.** **Venez avec des gâteaux** asks parents to bring cakes. The answer uses the broader word *nourriture*, food, rather than repeating the particular food named in the invitation.
+**A.** *Venez avec des gâteaux* **asks parents to bring cakes**. The answer uses the broader word *nourriture*, food, rather than repeating the particular food named in the invitation.
 
-**B.** This misreads **offrent** as an invitation to bring gifts when the children are putting on a show.
+**B.** This misreads *offrent* as an invitation to bring gifts when the children are putting on a show.
 
 **C.** This belongs to the musical performance, not the parents’ contribution.
 
@@ -2103,9 +2103,9 @@ Send us your article on the following subjects: neighborhood life, sport, cookin
 
 **Answer: A**
 
-**A.** **Le mensuel de notre ville** comes out once a month. It invites readers to submit articles and promises to publish the ones it selects in the next issue. That’s how we know a local paper is speaking.
+**A.** *Le mensuel de notre ville* comes out once a month. It invites readers to submit articles and promises to publish the ones it selects in the next issue. That’s how we know **a local paper is speaking**.
 
-**B.** **Cuisine** is one topic people can write about, alongside sport and poetry. The sender is asking for articles, not inviting anyone to eat.
+**B.** *Cuisine* is one topic people can write about, alongside sport and poetry. The sender is asking for articles, not inviting anyone to eat.
 
 **C.** This assumes a neighborhood organization although the neighborhood is a topic, not the sender.
 
@@ -2177,7 +2177,7 @@ Cannelle
 
 **B.** This expands a single daytime task into responsibility for the whole event.
 
-**C.** In **pourrais-tu t’occuper d’eux en journée ?**, **eux** refers to **les petits**, the guests’ children. Cannelle is asking Elke to look after them during the day. The dancing is for later, once they’re in bed.
+**C.** In *pourrais-tu t’occuper d’eux en journée ?*, *eux* refers to *les petits*, the guests’ children. Cannelle is asking Elke to **look after them during the day**. The dancing is for later, once they’re in bed.
 
 **D.** This turns a shared plan after bedtime into a request to prepare a performance.
 
@@ -2239,11 +2239,11 @@ Enter the best recipe competition!
 
 **Answer: A**
 
-**A.** The chefs are **de votre région**, from the local area. Visitors can **goûter leurs délicieux produits**, taste their products. Tasting the apples and cheeses is how visitors get to know the local food.
+**A.** The chefs are *de votre région*, from the local area. Visitors can *goûter leurs délicieux produits*, taste their products. Tasting the apples and cheeses is how visitors **get to know the local food**.
 
 **B.** The fair does have a recipe competition, but the organisers never say the winner will receive a traditional meal.
 
-**C.** **Discuter avec eux** means you can talk to the chefs and producers. There’s no mention of a class where they teach you to cook.
+**C.** *Discuter avec eux* means you can talk to the chefs and producers. There’s no mention of a class where they teach you to cook.
 
 **D.** This changes meeting farmers at the fair into traveling to their farms.
 
@@ -2303,7 +2303,7 @@ Hotel management
 
 **Answer: A**
 
-**A.** The management asks readers not to take the bath towels or objects from the room’s minibar away with them. Who uses those things and then checks out? The hotel guests.
+**A.** The management asks readers not to take the bath towels or objects from the room’s minibar away with them. Who uses those things and then checks out? **The hotel guests.**
 
 **B.** This would call for housekeeping instructions rather than a request not to take amenities away.
 
@@ -2369,13 +2369,13 @@ Claudia
 
 **Answer: C**
 
-**A.** In **je suis en rendez-vous**, **je** is Claudia. She’s the one at the appointment, so she asks Jean to pick up the children.
+**A.** In *je suis en rendez-vous*, *je* is Claudia. She’s the one at the appointment, so she asks Jean to pick up the children.
 
-**B.** **Bisous** is an affectionate sign-off. The message gives a school pickup instruction, with no suggestion that Jean and Claudia meet for lunch.
+**B.** *Bisous* is an affectionate sign-off. The message gives a school pickup instruction, with no suggestion that Jean and Claudia meet for lunch.
 
-**C.** Claudia is in an appointment, so Jean must **aller chercher les enfants à l’école**, pick the children up from school. The answer describes that specific task more broadly as taking care of the children.
+**C.** Claudia is in an appointment, so Jean must *aller chercher les enfants à l’école*, pick the children up from school. The answer describes that specific task more broadly as **taking care of the children**.
 
-**D.** The verb **aller chercher** requires picking the children up in person; a phone call would not accomplish that.
+**D.** The verb *aller chercher* requires picking the children up in person; a phone call would not accomplish that.
 
 </details>
 
@@ -2443,7 +2443,7 @@ Laura
 
 **C.** This supplies a social plan that does not explain the urgent reference to kickoff.
 
-**D.** Laura is at the stadium entrance and says **fais vite, le match va commencer**. She wants Mathilde to hurry so they don’t miss the start of the match. That’s the sporting event they’ve come to watch.
+**D.** Laura is at the stadium entrance and says *fais vite, le match va commencer*. She wants Mathilde to hurry so they don’t miss the start of the match. That’s **the sporting event they’ve come to watch**.
 
 </details>
 
@@ -2503,7 +2503,7 @@ More information at jeunes.gouv.fr.
 
 **A.** *Chercher un logement* means looking for somewhere to live. The suggestion that follows is to live in another person’s home, not to buy an apartment.
 
-**B.** **Vivre chez une personne âgée** means living in an older person’s home. The site is suggesting that the student share someone’s home during their studies.
+**B.** *Vivre chez une personne âgée* means living in an older person’s home. The site is suggesting that the student **share someone’s home during their studies**.
 
 **C.** This changes a person sharing the home into someone who lives next door.
 

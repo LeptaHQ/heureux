@@ -1,7 +1,7 @@
 {% extends "study/shared/partials/table.html" %}
 {% load study_retries %}
 {% block native_table_classes %} eo2-topic-table co-test-table{% endblock %}
-{% block native_table_caption %}Tests de simulation · Compréhension orale{% endblock %}
+{% block native_table_caption %}Tests de simulation · {{ mode_title }}{% endblock %}
 {% block native_table_head %}
   <thead><tr>
     <th scope="col"{% if directory_selection.order == 'az' %} aria-sort="ascending"{% elif directory_selection.order == 'za' %} aria-sort="descending"{% endif %}>Test</th>
@@ -17,7 +17,7 @@
         <td class="t1-table__subject">
           <div class="t1-table__subject-copy">
             <div>
-              <a href="{% url 'study:listening_simulation' %}?test={{ test.slug }}"><strong>{{ test.title }}</strong></a>
+              <a href="{% url test.simulation_route %}?test={{ test.slug }}"><strong>{{ test.title }}</strong></a>
               <span class="t1-table__subject-date">{{ test.active_question_count }} question{{ test.active_question_count|pluralize }}</span>
             </div>
             {% comprehension_retry test %}
@@ -25,7 +25,7 @@
         </td>
         <td class="co-test-sessions">
           {% if test.simulation_count %}
-            <a href="{% url 'study:listening_simulation' %}?test={{ test.slug }}#lv-saved-title"
+            <a href="{% url test.simulation_route %}?test={{ test.slug }}#lv-saved-title"
                aria-label="Historique de {{ test.title }} · {{ test.simulation_count }} séance{{ test.simulation_count|pluralize }}">{{ test.simulation_count }}</a>
           {% else %}
             0

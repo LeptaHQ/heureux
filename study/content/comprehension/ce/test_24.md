@@ -99,9 +99,9 @@ In short, thanks to that smartphone, you can constantly watch the fruits of othe
 
 **B.** The sarcasm does call the phone’s benefits into question, but that general criticism misses the specific habit the author describes: filling every spare moment with the phone.
 
-**C.** Even a few minutes in a waiting room go to watching videos instead of looking around or letting the mind wander. **En permanence** means “all the time.” The writer worries that **constant use leaves no room for the boredom and observation that feed imagination**.
+**C.** Even a few minutes in a waiting room go to watching videos instead of looking around or letting the mind wander. *En permanence* means “all the time.” The writer worries that **constant use leaves no room for the boredom and observation that feed imagination**.
 
-**D.** The phrase **de la plus haute importance** makes ordinary Facebook alerts sound like urgent world news. It’s a joke about our priorities, not admiration for the technology.
+**D.** The phrase *de la plus haute importance* makes ordinary Facebook alerts sound like urgent world news. It’s a joke about our priorities, not admiration for the technology.
 
 </details>
 
@@ -162,11 +162,11 @@ The people most directly affected don’t always understand this formality: Joss
 
 **A.** Carreira is a fashion specialist, but he explains what the tie communicates to other people, not whether it makes a man look stylish.
 
-**B.** **Statutaire** connects the tie with professional status. But *entre pairs* would mean colleagues recognizing one another as equals. Carreira specifically mentions clients, who needn’t be colleagues at all.
+**B.** *Statutaire* connects the tie with professional status. But *entre pairs* would mean colleagues recognizing one another as equals. Carreira specifically mentions clients, who needn’t be colleagues at all.
 
 **C.** The article identifies whole sectors where the rule survives, not a custom specific to meetings. Josselin has to wear a tie even though he never deals with clients.
 
-**D.** The tie is a symbol of **respect vis-à-vis de ses interlocuteurs**, respect for the people you’re dealing with. **Wearing it to show a client that respect is a gesture of courtesy.** That explains why the rule feels odd to someone like Josselin.
+**D.** The tie is a symbol of *respect vis-à-vis de ses interlocuteurs*, respect for the people you’re dealing with. **Wearing it to show a client that respect is a gesture of courtesy.** That explains why the rule feels odd to someone like Josselin.
 
 </details>
 
@@ -225,9 +225,9 @@ Le Monde de l’éducation has undergone many changes since 1974. After thirty-f
 
 **Answer: B**
 
-**A.** Readers already report exceptionally high satisfaction. Nothing in the survey says they wanted a different format. The reason for changing course comes after **mais**.
+**A.** Readers already report exceptionally high satisfaction. Nothing in the survey says they wanted a different format. The reason for changing course comes after *mais*.
 
-**B.** Only about 40,000 copies were sold, yet over 1.1 million people read the magazine. The word **photocopillé** blends photocopying with *piller*, “to plunder”. **The publisher blames unauthorized copying for an unsustainable gap between sales and readership.** The figures show the gap; the pun tells you how the publisher explains it.
+**B.** Only about 40,000 copies were sold, yet over 1.1 million people read the magazine. The word *photocopillé* blends photocopying with *piller*, “to plunder”. **The publisher blames unauthorized copying for an unsustainable gap between sales and readership.** The figures show the gap; the pun tells you how the publisher explains it.
 
 **C.** The free supplement is what the magazine will become, not an earlier offer that caused the change. No end date is given for the new format.
 
@@ -364,9 +364,9 @@ This enlightened architect puts up no mere structures. He invites us to feel tha
 
 **A.** The writer calls Nouvel a poet and compares the dome to lace. Those images describe the impression his work makes. They don’t identify any art movements he borrowed from.
 
-**B.** **Bâtit sans dénaturer** means he builds without spoiling the character of the place. The dome looks so light that it seems to join the landscape to the clouds. **What the passage calls *s’allier au paysage*, B calls *se fondre dans son environnement*: the building fits its setting.**
+**B.** *Bâtit sans dénaturer* means he builds without spoiling the character of the place. The dome looks so light that it seems to join the landscape to the clouds. What the passage calls *s’allier au paysage*, B calls *se fondre dans son environnement*: **the building fits its setting**.
 
-**C.** **Un poète** is what the play of light and shade makes this builder in the writer’s eyes. It tells us nothing about which books Nouvel reads or where he gets his ideas.
+**C.** *Un poète* is what the play of light and shade makes this builder in the writer’s eyes. It tells us nothing about which books Nouvel reads or where he gets his ideas.
 
 **D.** The four pillars are a real construction detail, but the writer mentions them to explain why the dome looks light. There’s no claim that the technique is familiar or that Nouvel wants to showcase it.
 
@@ -429,9 +429,9 @@ In his report, Federico Romano reveals these two sides of the river. Pangani may
 
 **Answer: A**
 
-**A.** The river provides livelihoods and has supplied fresh water for decades. Now people have no alternative but to drink its increasingly polluted water. **The community depends on the very thing that puts it at risk.** That’s the **ambivalence** Romano reveals.
+**A.** The river provides livelihoods and has supplied fresh water for decades. Now people have no alternative but to drink its increasingly polluted water. **The community depends on the very thing that puts it at risk.** That’s the *ambivalence* Romano reveals.
 
-**B.** **De plus en plus viciée** describes a change in water quality. There’s no report that the water level is falling or that the river may disappear.
+**B.** *De plus en plus viciée* describes a change in water quality. There’s no report that the water level is falling or that the river may disappear.
 
 **C.** The water itself is polluted. The writer follows that water to the people who drink it, not to contaminated soil or farmland.
 
@@ -496,11 +496,11 @@ Once again this year, culture lovers hardly know where to turn or what to spend 
 
 **A.** The names at the end are examples of festivals. The article doesn’t identify performers returning to the stage.
 
-**B.** Regions and departments are public authorities. The writer links the rising number of festivals to the publicity those authorities see in **leur investissement**. **Public money has helped more festivals get off the ground.**
+**B.** Regions and departments are public authorities. The writer links the rising number of festivals to the publicity those authorities see in *leur investissement*. **Public money has helped more festivals get off the ground.**
 
 **C.** Growing attendance tells us that people are coming. It doesn’t say organizers have changed the music or format to follow a fashion.
 
-**D.** **Porte-monnaie** is a joke about having too many tempting ways to spend money. No ticket price is linked to any particular act or programme.
+**D.** *Porte-monnaie* is a joke about having too many tempting ways to spend money. No ticket price is linked to any particular act or programme.
 
 </details>
 
@@ -557,11 +557,11 @@ She also argued that children’s literature isn’t “a lesser form of culture
 
 **Answer: C**
 
-**A.** **Particulièrement soignés** tells us how much care goes into the music, text and pictures. It doesn’t tell us to count pictures or give them more space than words.
+**A.** *Particulièrement soignés* tells us how much care goes into the music, text and pictures. It doesn’t tell us to count pictures or give them more space than words.
 
 **B.** A story can stimulate imagination, but Moreau’s test is how it makes readers feel. She says nothing about protecting a child’s imaginative world.
 
-**C.** Moreau says that if adults aren’t *émus*, children won’t be either. A good book must **parler autant aux enfants qu’aux adultes**. **It has to move both audiences.** Here *toucher* means to affect someone emotionally.
+**C.** Moreau says that if adults aren’t *émus*, children won’t be either. A good book must *parler autant aux enfants qu’aux adultes*. **It has to move both audiences.** Here *toucher* means to affect someone emotionally.
 
 **D.** Traditional rhymes might suggest a shared heritage, but she’s discussing the universal appeal of stories, not requiring every book to promote older literature.
 
@@ -626,11 +626,11 @@ Florence
 
 **Answer: C**
 
-**A.** **Que tu te plaises dans la nouvelle résidence** refers to Amélie settling into a new home. It suggests a recent move, although it doesn’t give the date.
+**A.** *Que tu te plaises dans la nouvelle résidence* refers to Amélie settling into a new home. It suggests a recent move, although it doesn’t give the date.
 
-**B.** Florence is pleased with **ta proposition** and thinks she can **te rejoindre bientôt**. Her reply makes sense as an acceptance of Amélie’s invitation to visit.
+**B.** Florence is pleased with *ta proposition* and thinks she can *te rejoindre bientôt*. Her reply makes sense as an acceptance of Amélie’s invitation to visit.
 
-**C.** **Les travaux… dans la maison** refers to building or renovation work at Amélie’s home. **Nothing tells us how busy Florence is.** Her own workload is the missing information, which is exactly what *absente* asks you to find.
+**C.** *Les travaux… dans la maison* refers to building or renovation work at Amélie’s home. **Nothing tells us how busy Florence is.** Her own workload is the missing information, which is exactly what *absente* asks you to find.
 
 **D.** Florence says being near the sea makes life more pleasant and looks forward to the beach. That’s enough to infer that she likes the seaside.
 
@@ -698,7 +698,7 @@ From the very beginning, his personality and his way with words were a hit with 
 
 **C.** The journalist starts by denying that Bocuse was the most creative chef of his generation. No signature recipe is offered to explain the crowds.
 
-**D.** Bocuse had **du culot** and a gift for leading people. His personality and memorable turns of phrase won over journalists, whose profiles brought in diners. **His ability to make an impression on people is what *charisme* captures.**
+**D.** Bocuse had *du culot* and a gift for leading people. His personality and memorable turns of phrase won over journalists, whose profiles brought in diners. **His ability to make an impression on people** is what *charisme* captures.
 
 </details>
 
@@ -764,7 +764,7 @@ Their disappearance “will have catastrophic consequences both for the planet�
 
 **A.** The researchers name food production, not changes in temperature or rainfall, as the factor that must change.
 
-**B.** The scientists warn of extinction **si les modes de production alimentaire ne changent pas**. That identifies **how we produce food** as a cause of the decline. *Les méthodes de culture* refers to how crops are grown, so it captures the agricultural part of the warning. The wording is narrower than the article’s, but it’s the only choice about producing food.
+**B.** The scientists warn of extinction *si les modes de production alimentaire ne changent pas*. That identifies **how we produce food** as a cause of the decline. *Les méthodes de culture* refers to how crops are grown, so it captures the agricultural part of the warning. The wording is narrower than the article’s, but it’s the only choice about producing food.
 
 **C.** Insects feed other animals, but that ecological role does not establish that birds are causing the decline.
 
@@ -825,11 +825,11 @@ Then there’s an environmental problem: growing oil palms is so profitable that
 
 **A.** Finding it in a third of everyday products tells us how often manufacturers use it. It doesn’t show that shoppers choose those products because they want palm oil.
 
-**B.** **Culture** means growing the oil palm here. The paragraph discusses land use and expanding plantations, not whether the farming techniques are traditional.
+**B.** *Culture* means growing the oil palm here. The paragraph discusses land use and expanding plantations, not whether the farming techniques are traditional.
 
-**C.** The health point is presented as a criticism, not praise for nutritional value. **Serait** also signals a reported claim rather than the writer establishing a medical fact.
+**C.** The health point is presented as a criticism, not praise for nutritional value. *Serait* also signals a reported claim rather than the writer establishing a medical fact.
 
-**D.** **La culture du palmier à huile étant très rentable** means “because growing oil palms is very profitable”. That clause directly explains why plantations keep expanding. **Growers have a strong financial incentive to produce more.** The higher cost of alternatives also helps explain why manufacturers keep using it.
+**D.** *La culture du palmier à huile étant très rentable* means “because growing oil palms is very profitable”. That clause directly explains why plantations keep expanding. **Growers have a strong financial incentive to produce more.** The higher cost of alternatives also helps explain why manufacturers keep using it.
 
 </details>
 
@@ -889,13 +889,13 @@ With a more urban look, this line offers men and women close-fitting cuts and li
 
 **Answer: A**
 
-**A.** The last line invites men and women to imagine wearing the new collection this winter. **Coupes près du corps** describes how the clothes fit and **couleurs toniques** how they look. **This is a designer presenting a clothing range to potential customers.**
+**A.** The last line invites men and women to imagine wearing the new collection this winter. *Coupes près du corps* describes how the clothes fit and *couleurs toniques* how they look. **This is a designer presenting a clothing range to potential customers.**
 
-**B.** The opening explores different meanings of **Renaissance**, but those meanings are inspiration for a product. A dictionary wouldn’t normally tell readers what outfits they’ll find for winter.
+**B.** The opening explores different meanings of *Renaissance*, but those meanings are inspiration for a product. A dictionary wouldn’t normally tell readers what outfits they’ll find for winter.
 
 **C.** The humanist artists supply a theme. The writer quickly leaves them behind to describe what men and women can wear today rather than teaching us about a period of art.
 
-**D.** A museum can have a **collection**, too. But **des tenues à leurs mesures** are outfits to fit the readers themselves, not exhibits for them to look at.
+**D.** A museum can have a *collection*, too. But *des tenues à leurs mesures* are outfits to fit the readers themselves, not exhibits for them to look at.
 
 </details>
 
@@ -959,7 +959,7 @@ Teachers also see digital textbooks as a way to capture pupils’ attention and 
 
 **C.** *Toujours* would have to hold even for maps and photographs. The first sentence is a direct counterexample.
 
-**D.** **Les évaluations** are tests, one of the activities done on paper. The survey doesn’t say teachers switch materials as pupils make progress.
+**D.** *Les évaluations* are tests, one of the activities done on paper. The survey doesn’t say teachers switch materials as pupils make progress.
 
 </details>
 
@@ -1024,7 +1024,7 @@ SEND US YOUR MESSAGES AND WE’LL PUBLISH THEM.
 
 **B.** Teachers share a commitment to their work. That doesn’t mean the lesson they teach pupils is how to enjoy teamwork.
 
-**C.** **Ce sont les profs qui font tourner la boutique** means **the teachers keep the school system running**. The writer makes the same point in reverse: without them, **l’école française se serait effondrée** — the system would have collapsed.
+**C.** *Ce sont les profs qui font tourner la boutique* means **the teachers keep the school system running**. The writer makes the same point in reverse: without them, *l’école française se serait effondrée* — the system would have collapsed.
 
 **D.** The teachers’ own love of their profession is clear. No one says that many pupils decide to follow a particular career as a result.
 
@@ -1087,13 +1087,13 @@ The Australian environmental protection foundation called the announcement “hi
 
 **Answer: A**
 
-**A.** The opening gives the rule, **limites strictes à la pêche**. The next concrete measure is a **réseau de parcs naturels**. **Put the two together and you get protected areas where fishing will be restricted.** A restriction needn’t be a total ban.
+**A.** The opening gives the rule, *limites strictes à la pêche*. The next concrete measure is a *réseau de parcs naturels*. **Put the two together and you get protected areas where fishing will be restricted.** A restriction needn’t be a total ban.
 
 **B.** The minister appeals to the whole planet, but the project the article describes is Australia’s own network of parks. There’s no joint international policy here.
 
 **C.** Limits might eventually need enforcement, but the announcement describes the parks. It never specifies inspectors, patrols or checks.
 
-**D.** Follow **recevra** and **en contrepartie**. The fishing industry will receive compensation for the impact of the parks. A tax would be money collected from sales, not a payment to the industry.
+**D.** Follow *recevra* and *en contrepartie*. The fishing industry will receive compensation for the impact of the parks. A tax would be money collected from sales, not a payment to the industry.
 
 </details>
 
@@ -1156,13 +1156,13 @@ M. Hure, school textbook publisher
 
 **Answer: B**
 
-**A.** Digital editions are now standard, but the publisher still works closely with **le manuel classique**. Adding a version is different from ending the print edition.
+**A.** Digital editions are now standard, but the publisher still works closely with *le manuel classique*. Adding a version is different from ending the print edition.
 
-**B.** Teachers’ expectations and the equipment in schools don’t yet match what a fully digital approach would require. **Pas encore** and **à ce stade** leave the door open. **More preparation is needed before the whole system can change.**
+**B.** Teachers’ expectations and the equipment in schools don’t yet match what a fully digital approach would require. *Pas encore* and *à ce stade* leave the door open. **More preparation is needed before the whole system can change.**
 
 **C.** *Ne… que* means “only”. That would make electronic materials compulsory and exclusive, just when the publisher is questioning apps that leave the printed book behind.
 
-**D.** **En ligne** names one format in which textbooks appear. The publisher discusses what schools and teachers are ready for, not how much internet access pupils should have.
+**D.** *En ligne* names one format in which textbooks appear. The publisher discusses what schools and teachers are ready for, not how much internet access pupils should have.
 
 </details>
 
@@ -1223,9 +1223,9 @@ German journalist Greta Taubert decided to opt out of consumer society for a yea
 
 **A.** She stayed in her Berlin apartment. The community garden shows one way she managed in a city; she gives no verdict on country life.
 
-**B.** **Pendant un an** tells you how long her experiment lasted. Greta doesn’t say that having enough time is what makes the lifestyle possible.
+**B.** *Pendant un an* tells you how long her experiment lasted. Greta doesn’t say that having enough time is what makes the lifestyle possible.
 
-**C.** She actually lived this way for a year, so it can be done. But she’s relieved not to live so radically any more: **c’était difficile**. **The achievement explains *possible* and her relief explains *pénible*.**
+**C.** She actually lived this way for a year, so **it can be done**. But she’s relieved not to live so radically any more: *c’était difficile*. The achievement explains *possible* and her relief explains *pénible*.
 
 **D.** Greta speaks about her own arrangements with neighbours and friends. She doesn’t claim that everyone could make the same arrangements.
 
@@ -1294,13 +1294,13 @@ André Cellier
 
 **Answer: A**
 
-**A.** **Me restituer la somme de 80 euros** means “give me back the €80”. It’s exactly the sum he paid. **He wants the seller to refund the purchase price.**
+**A.** *Me restituer la somme de 80 euros* means “give me back the €80”. It’s exactly the sum he paid. **He wants the seller to refund the purchase price.**
 
 **B.** He intends to buy another model, but he doesn’t ask the seller to replace this one with it. The thing he requests is money.
 
-**C.** **Par chèque** explains how he paid. He gives no instructions for mailing or delivering a phone.
+**C.** *Par chèque* explains how he paid. He gives no instructions for mailing or delivering a phone.
 
-**D.** **Après réflexion** introduces a change of mind about features. He doesn’t allege that the phone is faulty or that the seller did anything wrong.
+**D.** *Après réflexion* introduces a change of mind about features. He doesn’t allege that the phone is faulty or that the seller did anything wrong.
 
 </details>
 
@@ -1361,7 +1361,7 @@ And even if the sight of food gives us a foretaste of the pleasure to come, redu
 
 **A.** Travel is mentioned as another popular online subject. There’s no discussion of tourist restaurants or damaging reviews.
 
-**B.** People rush to **« poster » immédiatement leur assiette**, even if the meal gets cold. For Bocuse the smell mattered; online a dish **en met plein la vue**. **The appeal shifts from eating the meal to showing how it looks.**
+**B.** People rush to *« poster » immédiatement leur assiette*, even if the meal gets cold. For Bocuse the smell mattered; online a dish *en met plein la vue*. **The appeal shifts from eating the meal to showing how it looks.**
 
 **C.** Bocuse describes what he loves about a meal. He isn’t giving an online cooking lesson or revealing a recipe.
 
@@ -1424,11 +1424,11 @@ Although Belgium and France both claim to have invented them, their origins have
 
 **Answer: B**
 
-**A.** Belgium and France both claim the invention, but **on n’en a toujours pas trouvé l’origine** explicitly leaves that question open.
+**A.** Belgium and France both claim the invention, but *on n’en a toujours pas trouvé l’origine* explicitly leaves that question open.
 
-**B.** The writer names the desired texture, **moelleuses dedans, croquantes dehors**, then gives a method after **il faut**. **Cooking them and then frying them in two stages is the tip for getting that texture.**
+**B.** The writer names the desired texture, *moelleuses dedans, croquantes dehors*, then gives a method after *il faut*. **Cooking them and then frying them in two stages is the tip for getting that texture.**
 
-**C.** **Au restaurant** is a general setting. There isn’t a single restaurant name or address a reader could use.
+**C.** *Au restaurant* is a general setting. There isn’t a single restaurant name or address a reader could use.
 
 **D.** The burger boom helps explain why restaurants serve so many fries. That’s a real clue in favour of D, but it doesn’t explain their lasting appeal in general. The article gives a much more explicit answer to how to prepare them well.
 
@@ -1487,13 +1487,13 @@ A book published by the magazine L’Étudiant offers a step-by-step approach to
 
 **Answer: C**
 
-**A.** **Un objectif professionnel** is the career someone hopes to pursue. It guides the choice of studies; there’s no list of companies offering placements.
+**A.** *Un objectif professionnel* is the career someone hopes to pursue. It guides the choice of studies; there’s no list of companies offering placements.
 
-**B.** **Une démarche** can be a procedure, but here the steps help a student decide what to study. The book doesn’t explain how to submit forms once that choice is made.
+**B.** *Une démarche* can be a procedure, but here the steps help a student decide what to study. The book doesn’t explain how to submit forms once that choice is made.
 
-**C.** The opening asks **quel parcours** would suit the student. The book offers **une démarche progressive** based on interests and career plans. **It’s a method for working out which course suits you.**
+**C.** The opening asks *quel parcours* would suit the student. The book offers *une démarche progressive* based on interests and career plans. **It’s a method for working out which course suits you.**
 
-**D.** **Le mieux adapté** means “best suited” to one student’s tastes and abilities. That’s a personal fit, not a ranking of universities.
+**D.** *Le mieux adapté* means “best suited” to one student’s tastes and abilities. That’s a personal fit, not a ranking of universities.
 
 </details>
 
@@ -1554,11 +1554,11 @@ The documentary about him shows the role an artist and his vision can play in a 
 
 **Answer: B**
 
-**A.** The documentary is **consacré** to Emmanuel: it’s about him. His own activity is making art, not acting in the film.
+**A.** The documentary is *consacré* to Emmanuel: it’s about him. His own activity is making art, not acting in the film.
 
-**B.** He takes waste he finds in Kinshasa and turns it into **tableaux en relief**, pictures with raised surfaces. **That unusual use of discarded materials is what makes his artwork distinctive.**
+**B.** He takes waste he finds in Kinshasa and turns it into *tableaux en relief*, pictures with raised surfaces. **That unusual use of discarded materials is what makes his artwork distinctive.**
 
-**C.** The mention of polio describes the artist. The text immediately rules out a government position with **ce poste n’est pas officiel**.
+**C.** The mention of polio describes the artist. The text immediately rules out a government position with *ce poste n’est pas officiel*.
 
 **D.** The city is where he finds his materials. The person doing something with the waste is Emmanuel, not the local council.
 
@@ -1619,13 +1619,13 @@ It has achieved its goal: 65% of visitors come from the surrounding region in no
 
 **Answer: B**
 
-**A.** **Aller rarement au musée** describes the usual habits of people who did come. Even a very busy museum could attract people who seldom visit museums elsewhere.
+**A.** *Aller rarement au musée* describes the usual habits of people who did come. Even a very busy museum could attract people who seldom visit museums elsewhere.
 
-**B.** The writer says **l’objectif est atteint**, then gives evidence: 65% of visitors come from the region. **Nearly two out of three are local, so the museum has won over a local audience.**
+**B.** The writer says *l’objectif est atteint*, then gives evidence: 65% of visitors come from the region. **Nearly two out of three are local, so the museum has won over a local audience.**
 
-**C.** **Originaires de la région** describes where the visitors come from. The article doesn’t say the displays teach the history of northern France.
+**C.** *Originaires de la région* describes where the visitors come from. The article doesn’t say the displays teach the history of northern France.
 
-**D.** Read **du Louvre-Paris** as the source of the works and **y** as “at Lens”. The works travel from Paris to Lens, the reverse of what D suggests.
+**D.** Read *du Louvre-Paris* as the source of the works and *y* as “at Lens”. The works travel from Paris to Lens, the reverse of what D suggests.
 
 </details>
 
@@ -1688,9 +1688,9 @@ The programme includes activities for children and dessert tastings. Visitors wi
 
 **B.** An invitation to taste desserts is not a prize draw. There’s no contest or mention of gifts.
 
-**C.** **Des dégustations de desserts** means visitors get to taste desserts. **Goûter des recettes** uses “recipes” to mean the finished dishes people can sample.
+**C.** *Des dégustations de desserts* means visitors get to taste desserts. *Goûter des recettes* uses “recipes” to mean **the finished dishes people can sample**.
 
-**D.** **Voir sur grand écran** puts visitors in the audience. They’ll watch the characters, not play them in a film.
+**D.** *Voir sur grand écran* puts visitors in the audience. They’ll watch the characters, not play them in a film.
 
 </details>
 
@@ -1751,13 +1751,13 @@ P.S. My phone is broken!
 
 **Answer: D**
 
-**A.** **Une urgence** tells us something needed immediate attention. It doesn’t specify a hospital, much less a scheduled appointment.
+**A.** *Une urgence* tells us something needed immediate attention. It doesn’t specify a hospital, much less a scheduled appointment.
 
-**B.** **Tu peux m’attendre** only makes sense if Dominique expects to see Pierre later. It’s a delay rather than a cancellation.
+**B.** *Tu peux m’attendre* only makes sense if Dominique expects to see Pierre later. It’s a delay rather than a cancellation.
 
 **C.** The postscript reports a broken phone. It never says Dominique intends to buy another one or that this was the reason for going out.
 
-**D.** Dominique asks Pierre to wait at the café and says **je serai de retour à la maison vers 19 h**. The apology makes sense if Pierre was expecting him sooner. **He won’t be home as soon as Pierre expected.**
+**D.** Dominique asks Pierre to wait at the café and says *je serai de retour à la maison vers 19 h*. The apology makes sense if Pierre was expecting him sooner. **He won’t be home as soon as Pierre expected.**
 
 </details>
 
@@ -1815,13 +1815,13 @@ c&p@4Ltrophy.fr
 
 **Answer: A**
 
-**A.** **Recherchent des solutions pour payer leur voyage** tells us what’s still missing: a way to cover the cost of travelling to take part in the rally. **They need financial help for the trip.**
+**A.** *Recherchent des solutions pour payer leur voyage* tells us what’s still missing: a way to cover the cost of travelling to take part in the rally. **They need financial help for the trip.**
 
-**B.** The school will receive **matériel**, a broad word for supplies. The friends don’t specify books or ask readers to send any.
+**B.** The school will receive *matériel*, a broad word for supplies. The friends don’t specify books or ask readers to send any.
 
 **C.** The 10 kg of food is something they plan to deliver to the school. It isn’t what the appeal asks the reader to provide.
 
-**D.** **Tour automobile** tells you it’s a car event. They say they need help paying for the journey, not finding a vehicle.
+**D.** *Tour automobile* tells you it’s a car event. They say they need help paying for the journey, not finding a vehicle.
 
 </details>
 
@@ -1883,9 +1883,9 @@ At the opening, the bookshop treated its generous donors to a drink. Depending o
 
 **B.** Some donors received a book. What determined the gift was the size of their donation, not the outcome of a reading contest.
 
-**C.** **Offert un verre** describes hospitality at the opening. Offering guests a drink on one occasion is different from opening a tearoom.
+**C.** *Offert un verre* describes hospitality at the opening. Offering guests a drink on one occasion is different from opening a tearoom.
 
-**D.** **Financer son déménagement** tells you the money paid for a move. **S’agrandir** tells you what the move made possible: expansion. **Together they describe moving into a larger space.**
+**D.** *Financer son déménagement* tells you the money paid for a move. *S’agrandir* tells you what the move made possible: expansion. **Together they describe moving into a larger space.**
 
 </details>
 
@@ -1949,11 +1949,11 @@ Come and visit our shop for:
 
 **Answer: C**
 
-**A.** A local producer might make chocolates, but **produits de la région** could cover many things. It doesn’t tell you the shop stocks chocolate.
+**A.** A local producer might make chocolates, but *produits de la région* could cover many things. It doesn’t tell you the shop stocks chocolate.
 
-**B.** **Journaux et magazines** are newspapers and magazines. Selling those doesn’t tell us that the shop also sells novels.
+**B.** *Journaux et magazines* are newspapers and magazines. Selling those doesn’t tell us that the shop also sells novels.
 
-**C.** The first item is **bagages**, the general term for luggage. **A *valise* is a suitcase, one of the things sold as luggage.** You don’t need to find the exact word *valise* on the sign.
+**C.** The first item is *bagages*, the general term for luggage. A *valise* is **a suitcase, one of the things sold as luggage**. You don’t need to find the exact word *valise* on the sign.
 
 **D.** You could pack clothes in the luggage on sale, but the list never mentions clothing. *Ses vêtements* is an odd way to phrase this option; the item to check is *vêtements*.
 
@@ -2013,7 +2013,7 @@ Prizes: a stay in Brussels or a cooking workshop.
 
 **Answer: A**
 
-**A.** **Partagez vos prises de vue** is the entry instruction. The examples **portraits, paysages** identify what to share: **photos showing Europe in your everyday life**.
+**A.** *Partagez vos prises de vue* is the entry instruction. The examples *portraits, paysages* identify what to share: **photos showing Europe in your everyday life**.
 
 **B.** Italian food could appear in a picture, and a cooking workshop is a possible prize. Neither requires entrants to invent a recipe.
 
@@ -2079,11 +2079,11 @@ Dogs, cats, fish, horses or even snakes: French people love looking after them, 
 
 **A.** The list includes animals you might see outdoors. The verbs describe caring for them rather than spotting them in the wild.
 
-**B.** **Les nourrir** means actually feeding the animals. The article describes a much more direct relationship than watching a programme.
+**B.** *Les nourrir* means actually feeding the animals. The article describes a much more direct relationship than watching a programme.
 
-**C.** France has a high number of animals **par habitant**, and the writer describes sharing daily life with them. **The picture is of widespread pet ownership.**
+**C.** France has a high number of animals *par habitant*, and the writer describes sharing daily life with them. **The picture is of widespread pet ownership.**
 
-**D.** A snake could be found at a zoo, but **vivre à leurs côtés** describes living alongside the animals, not an occasional visit.
+**D.** A snake could be found at a zoo, but *vivre à leurs côtés* describes living alongside the animals, not an occasional visit.
 
 </details>
 
@@ -2139,13 +2139,13 @@ Lesconseilsdeclemence-lyon.fr
 
 **Answer: C**
 
-**A.** **Dîner** means to eat dinner. A place where you can have a meal isn’t necessarily somewhere you can prepare it yourself.
+**A.** *Dîner* means to eat dinner. A place where you can have a meal isn’t necessarily somewhere you can prepare it yourself.
 
 **B.** University classes are the reason the reader has moved to Lyon. Clémence is giving tips for the evening, not recommending a campus or library.
 
-**C.** Her list is for **dîner ou faire la fête**. **A night out for dinner or a party is a way to have fun.** *S’amuser* covers the idea without repeating the examples.
+**C.** Her list is for *dîner ou faire la fête*. **A night out for dinner or a party is a way to have fun.** *S’amuser* covers the idea without repeating the examples.
 
-**D.** **Vous ne connaissez pas la ville** could introduce a walking tour, but the specific recommendations are places to eat and party.
+**D.** *Vous ne connaissez pas la ville* could introduce a walking tour, but the specific recommendations are places to eat and party.
 
 </details>
 
@@ -2209,11 +2209,11 @@ Principal
 
 **A.** The children are already attending classes. There are no steps for registering them at the school.
 
-**B.** **Venir chercher** tells parents when they may collect their children. **Doivent avoir quitté** sets the latest time anyone can leave. **Both rules concern when children go home.**
+**B.** *Venir chercher* tells parents when they may collect their children. *Doivent avoir quitté* sets the latest time anyone can leave. **Both rules concern when children go home.**
 
 **C.** Eating at school is an exception to the usual pick-up arrangement. The principal doesn’t tell families what will be served or how to order lunch.
 
-**D.** **Après les cours** marks the end of lessons, not the beginning or length of a rest period.
+**D.** *Après les cours* marks the end of lessons, not the beginning or length of a rest period.
 
 </details>
 
@@ -2269,13 +2269,13 @@ If you fancy a taste of modern Spain on your lunch break, this is the place for 
 
 **Answer: D**
 
-**A.** The invitation is to **goûter**, to taste. Customers come on their lunch break to eat, not to learn how to cook.
+**A.** The invitation is to *goûter*, to taste. Customers come on their lunch break to eat, not to learn how to cook.
 
-**B.** **Ambiance chaleureuse** describes how welcoming the place feels. The only things on the programme are dishes, not performances.
+**B.** *Ambiance chaleureuse* describes how welcoming the place feels. The only things on the programme are dishes, not performances.
 
 **C.** The food is what *nous fait voyager*: its flavours transport the diners. There’s no competition or prize at the end of lunch.
 
-**D.** Tapas and Serrano ham share the menu with duck hearts and foie gras. The last line names Spain and southwestern France. **The prefix *franco-* brings those two culinary traditions together in one answer.**
+**D.** Tapas and Serrano ham share the menu with duck hearts and foie gras. The last line names Spain and southwestern France. The prefix *franco-* **brings those two culinary traditions together** in one answer.
 
 </details>
 
@@ -2332,13 +2332,13 @@ June, at 3:30 p.m. in room 454.
 
 **Answer: A**
 
-**A.** **Juin** gives the month, but you still can’t tell which day to turn up. **There is no exact date.** Neither of the numbers that follow is a day of the month.
+**A.** *Juin* gives the month, but you still can’t tell which day to turn up. **There is no exact date.** Neither of the numbers that follow is a day of the month.
 
-**B.** **Biologie** in the heading tells you what students will be tested on.
+**B.** *Biologie* in the heading tells you what students will be tested on.
 
-**C.** **En salle 454** gives the room. You know where to go once you know the day.
+**C.** *En salle 454* gives the room. You know where to go once you know the day.
 
-**D.** **À 15 h 30** is a precise time in the 24-hour clock: half past three in the afternoon.
+**D.** *À 15 h 30* is a precise time in the 24-hour clock: half past three in the afternoon.
 
 </details>
 
@@ -2399,13 +2399,13 @@ Driss
 
 **Answer: C**
 
-**A.** The concert was the original plan. **Je ne peux pas** tells you Driss can’t make it tonight.
+**A.** The concert was the original plan. *Je ne peux pas* tells you Driss can’t make it tonight.
 
-**B.** Driss is already planning to travel. He wants to see Camille **avant mon départ**, before he leaves, not arrange a trip together.
+**B.** Driss is already planning to travel. He wants to see Camille *avant mon départ*, before he leaves, not arrange a trip together.
 
-**C.** Driss says **viens déjeuner à la maison dimanche**. From his point of view **à la maison** is his own home. **He’s inviting Camille to lunch at his place on Sunday.**
+**C.** Driss says *viens déjeuner à la maison dimanche*. From his point of view *à la maison* is his own home. **He’s inviting Camille to lunch at his place on Sunday.**
 
-**D.** **Je dois rester avec eux** means Driss himself will stay with the children. He isn’t asking Camille to babysit.
+**D.** *Je dois rester avec eux* means Driss himself will stay with the children. He isn’t asking Camille to babysit.
 
 </details>
 
@@ -2465,13 +2465,13 @@ Pierre
 
 **Answer: A**
 
-**A.** Read **je ne peux pas venir ce soir** on its own: “I can’t come tonight.” **The other person should no longer expect Pierre to be there.**
+**A.** Read *je ne peux pas venir ce soir* on its own: “I can’t come tonight.” **The other person should no longer expect Pierre to be there.**
 
-**B.** **Ce soir** refers to an existing plan. Pierre doesn’t suggest a new time or place to meet.
+**B.** *Ce soir* refers to an existing plan. Pierre doesn’t suggest a new time or place to meet.
 
-**C.** The verb **venir** might make you think of an arrival, but **ne peux pas** rules out coming tonight.
+**C.** The verb *venir* might make you think of an arrival, but *ne peux pas* rules out coming tonight.
 
-**D.** **Si tard** goes with **te le dire**: he’s sorry for giving so little notice. Someone running late would still be on the way.
+**D.** *Si tard* goes with *te le dire*: he’s sorry for giving so little notice. Someone running late would still be on the way.
 
 </details>
 
@@ -2525,7 +2525,7 @@ Learn a foreign language without going to class! Lingua Mobile offers several mo
 
 **Answer: A**
 
-**A.** You can follow the course **par internet**, either at home or at the office. **The class comes to you wherever you are.** That’s what *à distance* means in a school advertisement.
+**A.** You can follow the course *par internet*, either at home or at the office. **The class comes to you wherever you are.** That’s what *à distance* means in a school advertisement.
 
 **B.** The advertisement describes how classes are delivered, not the teachers’ qualifications or years of experience.
 
@@ -2587,7 +2587,7 @@ Cars, mopeds and bicycles may not cross the park.
 
 **A.** A *vélomoteur* is a moped, not exactly a *moto*. The sign bans motorized two-wheelers of that kind. It gives no reason to think a motorcycle is an exception.
 
-**B.** **Interdite** introduces a list of vehicles. **You can walk through the park without using any of them.** That makes *à pied* the one unambiguous way to comply with the sign.
+**B.** *Interdite* introduces a list of vehicles. **You can walk through the park without using any of them.** That makes *à pied* the one unambiguous way to comply with the sign.
 
 **C.** *Vélo* is the everyday word for *bicyclette*. Even a bicycle without a motor is on the list.
 

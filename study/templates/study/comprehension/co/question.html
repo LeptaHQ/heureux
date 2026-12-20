@@ -2,7 +2,7 @@
 {% load static %}
 {% block title %}{% if answer and notebook.title %}{{ notebook.title }}{% else %}Question {{ question.number }}{% endif %} · {{ test.title }} · {{ test.mode_title }} · Heureux{% endblock %}
 {% block listening %}
-  <div class="co-session"{% if listening and attempt and not answer %} data-co-autoplay{% endif %}>
+  <div class="co-session{% if simulation and not listening %} ce-exam{% endif %}"{% if listening and attempt and not answer %} data-co-autoplay{% endif %}>
     {% if simulation %}
       <div class="co-position co-position--exam">
         <div>
@@ -10,27 +10,36 @@
           <progress value="{{ answered_count }}" max="{{ total_questions }}" aria-label="Questions terminées"></progress>
           <span>{{ answered_count }} / {{ total_questions }}</span>
           <span class="co-timers">
-            <strong role="timer" aria-label="Temps restant" data-remaining="{{ remaining_seconds }}"
+            <strong role="timer" aria-label="Temps restant" data-remaining="{{ remaining_seconds|floatformat:'-3u' }}"
                     data-results="{% url test.results_route test.slug attempt.pk %}">{{ remaining_time }}</strong>
-            <small>Réponse : <span role="timer" aria-label="Temps de réponse" data-answer-seconds="10"></span></small>
+            {% if listening %}<small>Réponse : <span role="timer" aria-label="Temps de réponse" data-answer-seconds="10"></span></small>{% endif %}
           </span>
         </div>
       </div>
-    {% elif attempt %}
+    {% endif %}
+    {% if navigator %}
       <nav class="co-position" aria-label="Accès direct aux questions">
+        {% if not simulation %}
         <div>
           <strong>Questions</strong>
           <progress value="{{ answered_count }}" max="{{ total_questions }}" aria-label="Questions terminées"></progress>
           <span>{{ answered_count }} / {{ total_questions }}</span>
           <a class="co-exit" href="{% url test.detail_route test.slug %}">Retour au test</a>
         </div>
+        {% endif %}
         <div class="co-map">
           {% for item in navigator %}
+            {% if simulation %}
+            <button type="submit" form="co-exam" name="target" value="{{ item.number }}"
+                    class="{% if item.is_answered %}is-answered{% endif %}"
+                    aria-label="Question {{ item.number }}{% if item.is_answered %}, terminée{% endif %}"{% if item.is_current %} aria-current="step"{% endif %}>{{ item.number }}</button>
+            {% else %}
             <a href="{% url test.question_route test.slug attempt.pk item.number %}{% if attempt.status == 'completed' %}?correction=1{% endif %}"
                class="{% if item.is_answered %}is-answered{% endif %}{% if item.is_to_study %} is-to-study{% endif %}"
                data-question-study-map="{{ item.question_id }}"
                data-question-study-base-label="Question {{ item.number }}{% if item.is_answered %}, terminée{% endif %}"
                aria-label="Question {{ item.number }}{% if item.is_answered %}, terminée{% endif %}{% if item.is_to_study %}, {{ test.bookmark_label }}{% endif %}"{% if item.is_current %} aria-current="step"{% endif %}>{{ item.number }}</a>
+            {% endif %}
           {% endfor %}
         </div>
       </nav>
@@ -55,24 +64,24 @@
         {% include "study/comprehension/co/partials/recording.html" with player_id="co-question-player" %}
       {% endif %}
       {% if simulation %}
-        <form class="co-answer co-exam" method="post">
+        <form id="co-exam" class="co-answer co-exam" method="post">
           {% csrf_token %}
           <div class="co-choices{% if question.listening.spoken_choices %} co-choices--spoken{% endif %}" role="radiogroup" aria-label="Choisir une réponse">
             {% for choice in choices %}
               <label class="co-choice">
                 <span class="co-letter">{{ choice.letter }}</span>
                 <span>{% if not question.listening.spoken_choices %}{{ choice.text_fr }}{% endif %}</span>
-                <input type="radio" name="choice" value="{{ choice.id }}"{% if not last_question %} required{% endif %}>
+                <input type="radio" name="choice" value="{{ choice.id }}"{% if choice.id == selected_choice_id %} checked{% endif %}{% if listening and not last_question %} required{% endif %}>
               </label>
             {% endfor %}
           </div>
-          {% if answer_error %}<p role="alert" class="ce-answer-error">{{ answer_error }}</p>{% endif %}
+          <p role="alert" class="ce-answer-error"{% if not answer_error %} hidden{% endif %}>{{ answer_error }}</p>
           <div class="co-actions">
             {% if not last_question %}
-              <button type="submit" class="btn btn--primary">Suivante {% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</button>
+              <button type="submit" class="btn btn--primary"{% if next_target %} name="target" value="{{ next_target }}"{% endif %}>Suivante {% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</button>
             {% endif %}
             <button type="submit" class="btn{% if last_question %} btn--primary{% endif %}" name="action" value="finish" formnovalidate>Terminer</button>
-            <button type="submit" name="action" value="timeout" formnovalidate hidden></button>
+            {% if listening %}<button type="submit" name="action" value="timeout" formnovalidate hidden></button>{% endif %}
           </div>
         </form>
       {% elif answer %}
@@ -114,5 +123,5 @@
 {% endblock %}
 {% block scripts %}
   {{ block.super }}
-  <script src="{% static 'study/js/comprehension/listening.js' %}?v=9"></script>
+  <script src="{% static 'study/js/comprehension/listening.js' %}?v=11"></script>
 {% endblock %}

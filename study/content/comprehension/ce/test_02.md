@@ -95,7 +95,7 @@ The history of human societies revolves around the search for a fairer world. Re
 
 **C.** Sincerity is an ingredient of the justification, not a proposed way to fight injustice.
 
-**D.** People in power need a convincing explanation for why they have more than others. The writer says it often mixes **sincérité** with **hypocrisie**. Some of it may be sincere, but the rest can mislead. An argument that sounds convincing yet misleads is *un argument fallacieux*.
+**D.** People in power need a convincing explanation for why they have more than others. The writer says it often mixes *sincérité* with *hypocrisie*. Some of it may be sincere, but the rest can mislead. **An argument that sounds convincing yet misleads** is *un argument fallacieux*.
 
 </details>
 
@@ -150,7 +150,7 @@ In this respect, every major turning point in human history deprives people of s
 
 **Answer: A**
 
-**A.** Serres balances losses in memory and information processing against gains in connecting ideas and creating. Those are changes in mental abilities.
+**A.** Serres balances losses in memory and information processing against gains in connecting ideas and creating. Those are **changes in mental abilities**.
 
 **B.** Connecting individuals and ideas does not imply that scientific research has become global.
 
@@ -214,7 +214,7 @@ The Battle of Bouvines, won on 27 July 1214 by the French king Philip Augustus a
 
 **B.** He compares several legends across centuries rather than tracing one medieval legend to its origin.
 
-**C.** Barthélemy compares political retellings of Bouvines with the historical evidence. His final concern is how those stories shape the way the French see themselves.
+**C.** Barthélemy compares political retellings of Bouvines with the historical evidence. His final concern is **how those stories shape the way the French see themselves**.
 
 **D.** Describing the actual clash as less epic challenges the myth rather than reinforcing it.
 
@@ -271,7 +271,7 @@ Many conspiracy theories circulate online. Rather than simply refuting them, the
 
 **A.** The monitoring website is a research tool. The program goes beyond finding theories online to explain their origins.
 
-**B.** The podcast traces where theories came from and how they spread. Bornstein says their history helps explain the present.
+**B.** The podcast traces **where theories came from and how they spread**. Bornstein says their history helps explain the present.
 
 **C.** The speaker quoted is the presenter; the description promises no interviews with people spreading theories.
 
@@ -336,7 +336,7 @@ The book, which has already sold 130,000 copies, is notable for its originality.
 
 **C.** The endings are already in the book; the reader need not wait for a later publication.
 
-**D.** **“Plusieurs dénouements sont possibles”** means that the author devised alternative endings. Cutting the last pages reveals the different possibilities.
+**D.** *“Plusieurs dénouements sont possibles”* means that **the author devised alternative endings**. Cutting the last pages reveals the different possibilities.
 
 </details>
 
@@ -392,7 +392,7 @@ Escalating media criticism has turned tourism from a pleasant activity into a ta
 
 **A.** Media criticism frames the debate, but the author’s examples target the people who profit from overcrowding.
 
-**B.** **“La cause ? L’appât du gain”** identifies financial self-interest. Development plans, profits and property sales illustrate that motive across the sector.
+**B.** *“La cause ? L’appât du gain”* identifies **financial self-interest**. Development plans, profits and property sales illustrate that motive across the sector.
 
 **C.** The author blames the decisions of officials, professionals and residents, not tourists’ disregard for the environment.
 
@@ -450,7 +450,7 @@ How can this vicious circle be broken? Psychologists recommend displaying books 
 
 **Answer: A**
 
-**A.** The child gives up when decoding must lead to understanding. The author explicitly links a failure to understand with a loss of reading pleasure.
+**A.** The child gives up when decoding must lead to understanding. The author explicitly links **a failure to understand with a loss of reading pleasure**.
 
 **B.** The family’s suggested role is to put books within sight. Pressure from relatives is not given as a cause.
 
@@ -513,7 +513,7 @@ I have always wanted to encourage my students not to shut themselves inside a si
 
 **B.** The students need not move abroad; the point is to recognize the limits of their own cultural viewpoint.
 
-**C.** The metaphor of the invisible prison describes a limitation that becomes apparent only when another language reveals a different way to see the world.
+**C.** The metaphor of the invisible prison describes a limitation that becomes apparent only when **another language reveals a different way to see the world**.
 
 **D.** The newly discovered freedom concerns ways of thinking, not the number of people one knows.
 
@@ -571,7 +571,7 @@ The time for subordination is over; the time for cooperation has arrived. In eve
 
 **Answer: A**
 
-**A.** The shift from **“subordination”** to **“coopération”** changes who decides how work is done. Employees accept an explanation of the goal but want control over the method.
+**A.** The shift from *“subordination”* to *“coopération”* **changes who decides how work is done**. Employees accept an explanation of the goal but want control over the method.
 
 **B.** Wanting autonomy does not imply avoiding roles that carry responsibility.
 
@@ -638,7 +638,7 @@ Lurking in the ocean depths off North America, swell sharks have brownish or gra
 
 **C.** Recognizing another shark does not establish that sharks normally travel in groups.
 
-**D.** The sharks see blue and green particularly well. Crawford suggests that the fluorescent patterns could therefore help them identify one another.
+**D.** The sharks see blue and green particularly well. Crawford suggests that **the fluorescent patterns could therefore help them identify one another**.
 
 </details>
 
@@ -695,7 +695,7 @@ More than 40% of insect species are in decline and a third are threatened. Their
 
 **A.** The researchers name food production, not changes in temperature or rainfall, as the factor that must change.
 
-**B.** The condition **“Si les modes de production alimentaire ne changent pas”** points to how food is produced. Farming methods are the closest match.
+**B.** The condition *“Si les modes de production alimentaire ne changent pas”* points to **how food is produced**. Farming methods are the closest match.
 
 **C.** Insects feed other animals, but that ecological role does not establish that birds are causing the decline.
 
@@ -752,7 +752,7 @@ Within the Group of 16, a coalition of teachers’ unions and parent representat
 
 **Answer: A**
 
-**A.** A one-day strike failed to win unanimous support. Lost pay and uncertain turnout explain why the group is considering weekly meetings instead: the disagreement is about how to act together.
+**A.** A one-day strike failed to win unanimous support. Lost pay and uncertain turnout explain why the group is considering weekly meetings instead: **the disagreement is about how to act together**.
 
 **B.** The passage identifies the unions involved but never debates what their professional role should be.
 
@@ -814,9 +814,9 @@ The industry is hardly on a strict diet, or even showing much restraint, but it 
 
 **A.** Poor sales do not amount to an announcement that bookshops intend to close.
 
-**B.** **“Catastrophique”** describes booksellers’ revenue, not the literary quality of the new books.
+**B.** *“Catastrophique”* describes booksellers’ revenue, not the literary quality of the new books.
 
-**C.** The total of 524 novels is described as the lowest number of titles in twenty years. The publishing season is smaller than before.
+**C.** The total of 524 novels is described as the lowest number of titles in twenty years. **The publishing season is smaller than before.**
 
 **D.** Suggesting that the tradition be ended is not the same as refusing to participate this year.
 
@@ -874,13 +874,13 @@ Collaborative consumption, based on exchange, sharing, and renting rather than o
 
 **Answer: C**
 
-**A.** **“N’est plus”** rules out the idea that sharing still concerns only a few activists.
+**A.** *“N’est plus”* rules out the idea that sharing still concerns only a few activists.
 
 **B.** What sharing reinforces is a new approach to consumption, not the established system.
 
-**C.** **“Mouvement de fond”** and the spread of carpooling facilities show that sharing fits a broader trend in consumption.
+**C.** *“Mouvement de fond”* and the spread of carpooling facilities show that **sharing fits a broader trend in consumption**.
 
-**D.** Lecoeur explicitly answers **“Non”** when asked whether the economic crisis caused the change.
+**D.** Lecoeur explicitly answers *“Non”* when asked whether the economic crisis caused the change.
 
 </details>
 
@@ -939,7 +939,7 @@ The high-pitched sound of little voices echoes in time with the clatter of cutle
 
 **C.** The example concerns the children’s parents, not older pupils.
 
-**D.** The children carry their new routine home. Even parents may be called to order if they fail to sort their waste, showing how the children influence people around them.
+**D.** The children carry their new routine home. Even parents may be called to order if they fail to sort their waste, showing how **the children influence people around them**.
 
 </details>
 
@@ -993,9 +993,9 @@ This is the daily challenge for consumers who care about what they eat: how can 
 
 **Answer: B**
 
-**A.** **“Utilisation facultative”** means that displaying the label is optional.
+**A.** *“Utilisation facultative”* means that displaying the label is optional.
 
-**B.** One letter and one color communicate nutritional quality without requiring shoppers to decipher complicated tables. That makes food labels easier to read.
+**B.** One letter and one color communicate nutritional quality without requiring shoppers to decipher complicated tables. **That makes food labels easier to read.**
 
 **C.** The state introduced the system. Manufacturers decide whether to use it, not whether to create it.
 
@@ -1053,7 +1053,7 @@ In ten years, the number of light sources in public spaces in France—advertisi
 
 **Answer: A**
 
-**A.** Public light sources increased by 30%. The loss of visible stars and the deaths of insects illustrate why the author deplores that increase.
+**A.** Public light sources increased by 30%. The loss of visible stars and the deaths of insects illustrate why **the author deplores that increase**.
 
 **B.** The insects are disappearing rather than multiplying.
 
@@ -1116,9 +1116,9 @@ Encouraged by the fear of losing one’s job, presenteeism is difficult to detec
 
 **A.** The author mentions a French belief without establishing worldwide prevalence.
 
-**B.** Exhaustion and loss of concentration make employees less effective: the impact is on productivity.
+**B.** Exhaustion and loss of concentration make employees less effective: **the impact is on productivity**.
 
-**C.** **“Difficile à repérer”** directly contradicts the claim that the behavior is easy to detect.
+**C.** *“Difficile à repérer”* directly contradicts the claim that the behavior is easy to detect.
 
 **D.** Fear of losing a job encourages the behavior. That does not mean the behavior reduces employment.
 
@@ -1177,7 +1177,7 @@ André Cellier
 
 **Answer: A**
 
-**A.** **“Me restituer la somme de 80 euros”** asks the seller to return the payment: a refund.
+**A.** *“Me restituer la somme de 80 euros”* asks the seller to **return the payment: a refund**.
 
 **B.** The writer plans to buy a different device but does not ask the store to exchange phones.
 
@@ -1236,7 +1236,7 @@ A trend has swept through Lyon in recent months. Vegetarians (and even vegans) c
 
 **Answer: A**
 
-**A.** The contrast between a bland vegetable substitute and inventive meat-free dishes shows how restaurants have changed their menus to suit new tastes.
+**A.** The contrast between a bland vegetable substitute and inventive meat-free dishes shows how **restaurants have changed their menus to suit new tastes**.
 
 **B.** A vegetarian restaurant is described as a possible contender for a star, not as evidence of declining quality.
 
@@ -1297,7 +1297,7 @@ The city of Clermont-Ferrand is now part of UNESCO’s “Learning Cities.” Th
 
 **A.** The cities share experience with one another, but they are not creating cultural venues.
 
-**B.** **“Une éducation de qualité tout au long de la vie”** means education throughout life. Continuing education expresses that aim.
+**B.** *“Une éducation de qualité tout au long de la vie”* means education throughout life. **Continuing education** expresses that aim.
 
 **C.** The project concerns lifelong learning, with no objective of changing jobs or careers.
 
@@ -1361,9 +1361,9 @@ Aline Vaquet
 
 **Answer: B**
 
-**A.** **“Adresser”** here means to send a document. The agency is not notifying tenants of an address.
+**A.** *“Adresser”* here means to send a document. The agency is not notifying tenants of an address.
 
-**B.** The request to send a new insurance certificate, **“nous adresser votre nouvelle attestation,”** asks for documentation to update the tenant’s file.
+**B.** The request to send a new insurance certificate, *“nous adresser votre nouvelle attestation,”* asks for **documentation to update the tenant’s file**.
 
 **C.** The tenants are expected to have insurance already; the agency offers no new policy.
 
@@ -1431,7 +1431,7 @@ Information at salon-agriculture-strasbourg.fr.
 
 **C.** A walk with animals is one fair activity; the venue is not described as a farm.
 
-**D.** The **“Salon de l’agriculture”** brings workshops, animal activities and food stands together at one fair. A large exhibition captures the full event.
+**D.** The *“Salon de l’agriculture”* brings workshops, animal activities and food stands together at one fair. **A large exhibition captures the full event.**
 
 </details>
 
@@ -1485,7 +1485,7 @@ The City of Paris is launching a worldwide competition for innovative urban desi
 
 **Answer: A**
 
-**A.** Paris invites professionals and residents to develop innovative designs with an architect. **“Co-construire la ville avec les citoyens”** confirms the collaborative goal.
+**A.** Paris invites **professionals and residents to develop innovative designs with an architect**. *“Co-construire la ville avec les citoyens”* confirms the collaborative goal.
 
 **B.** Participants are asked to design projects, not simply comment on new buildings.
 
@@ -1545,11 +1545,11 @@ The Grand Culturo is an exchange between individuals of books, comic books, reco
 
 **Answer: C**
 
-**A.** **“Sans argent”** excludes purchasing items, even at low prices.
+**A.** *“Sans argent”* excludes purchasing items, even at low prices.
 
 **B.** A wide variety of items is available for exchange, but rare collections are not advertised.
 
-**C.** The long list of books, recordings, games and instruments shows the variety of things visitors can obtain through exchange.
+**C.** The long list of books, recordings, games and instruments shows **the variety of things visitors can obtain through exchange**.
 
 **D.** The participants exchange things directly as private individuals; there is no meeting with artisans.
 
@@ -1605,7 +1605,7 @@ Management
 
 **Answer: A**
 
-**A.** Afternoon closure and the 9 a.m. to 12:30 p.m. collection window announce a temporary change in opening hours.
+**A.** Afternoon closure and the 9 a.m. to 12:30 p.m. collection window announce **a temporary change in opening hours**.
 
 **B.** The notice gives no prices or change in fees.
 
@@ -1664,11 +1664,11 @@ A surprising project: José, 13, won the Climate Prize last year. He came up wit
 
 **Answer: B**
 
-**A.** The word **“banque”** names the mechanism for rewarding waste collection, not ordinary banking services for minors.
+**A.** The word *“banque”* names the mechanism for rewarding waste collection, not ordinary banking services for minors.
 
-**B.** José’s idea turns collected waste into a currency children can redeem for money. The incentive to recycle is what makes the project unusual.
+**B.** José’s idea turns collected waste into a currency children can redeem for money. **The incentive to recycle** is what makes the project unusual.
 
-**C.** The conditional **“si”** explains how to earn a reward, not a requirement that children work.
+**C.** The conditional *“si”* explains how to earn a reward, not a requirement that children work.
 
 **D.** The article presents a practical solution without describing the harm caused by waste.
 
@@ -1725,7 +1725,7 @@ Do you work for the City of Rouen? Are you a musician who has played an instrume
 
 **A.** A concert would have an audience; this invitation is to musicians for recurring rehearsals.
 
-**B.** **“Rejoignez”** invites experienced musicians to become players in the city employees’ orchestra.
+**B.** *“Rejoignez”* invites experienced musicians to **become players in the city employees’ orchestra**.
 
 **C.** September is when rehearsals resume, not the start of music lessons.
 
@@ -1786,9 +1786,9 @@ For information, call 06 35 75 67 80.
 
 **A.** The subject advertised is English; there is no driving instruction.
 
-**B.** **“Donne cours d’anglais”** means that the student offers English lessons. She wants to teach a language.
+**B.** *“Donne cours d’anglais”* means that the student offers English lessons. **She wants to teach a language.**
 
-**C.** **“Donne”** puts her in the teacher’s role, not the learner’s.
+**C.** *“Donne”* puts her in the teacher’s role, not the learner’s.
 
 **D.** The advertisement supplies a contact number for lessons, not a destination or travel plan.
 
@@ -1848,7 +1848,7 @@ Electrica company.
 
 **Answer: A**
 
-**A.** Alice can log into her account and **“régler”** her electricity bill, which means paying it online.
+**A.** Alice can log into her account and *“régler”* her electricity bill, which means **paying it online**.
 
 **B.** Alice is being asked to pay the company, not offered money back.
 
@@ -1914,7 +1914,7 @@ Muriel Simonet
 
 **Answer: A**
 
-**A.** Presenting diplomas is compulsory: **“la présentation de vos diplômes est obligatoire.”** She therefore needs to bring documents.
+**A.** Presenting diplomas is compulsory: *“la présentation de vos diplômes est obligatoire.”* **She therefore needs to bring documents.**
 
 **B.** The application has already been registered. The email requests no further confirmation.
 
@@ -1978,7 +1978,7 @@ A traditional dance competition is being organized by the town hall of our beaut
 
 **B.** Berlin is a prize for winners, not the activity offered to all entrants.
 
-**C.** **“Une compétition de danse traditionnelle”** describes an artistic competition. The notice explains how to enter it.
+**C.** *“Une compétition de danse traditionnelle”* describes **an artistic competition**. The notice explains how to enter it.
 
 **D.** The festival title mentions music, but the announced activity is a dance contest, not lessons.
 
@@ -2035,9 +2035,9 @@ Activity: table tennis at 3 p.m., Place de la Victoire.
 
 **Answer: B**
 
-**A.** **“Apportez un plat”** asks people to bring food, not to cook together.
+**A.** *“Apportez un plat”* asks people to bring food, not to cook together.
 
-**B.** The association invites local residents to bring a dish and a drink around noon and share them. That is a neighborhood meal.
+**B.** The association invites local residents to bring a dish and a drink around noon and share them. That is **a neighborhood meal**.
 
 **C.** Table tennis is on the program, but nobody is asked to enroll.
 
@@ -2096,13 +2096,13 @@ Lali
 
 **Answer: D**
 
-**A.** **“La fête du cinéma”** names a film festival, not a birthday celebration.
+**A.** *“La fête du cinéma”* names a film festival, not a birthday celebration.
 
 **B.** Friday’s visit is for choosing a film; there is no dinner invitation.
 
 **C.** Saturday and Sunday are possible screening days, not dates for a trip away.
 
-**D.** The cinema festival and the plan to choose **“ce qu’on ira voir”** together point to watching films over the weekend.
+**D.** The cinema festival and the plan to choose *“ce qu’on ira voir”* together point to **watching films over the weekend**.
 
 </details>
 
@@ -2161,7 +2161,7 @@ Discover the secrets of General de Gaulle’s life on Politike, the French polit
 
 **C.** Radio has scheduled broadcasts, but the announced showing of a film points to a visual medium.
 
-**D.** A named channel is scheduling a documentary followed by a film at 8 p.m. The combination points to television.
+**D.** A named channel is scheduling a documentary followed by a film at 8 p.m. **The combination points to television.**
 
 </details>
 
@@ -2221,7 +2221,7 @@ You can request a refund for your train ticket on our website at “www.montrain
 
 **C.** The instructions concern a ticket already bought, not changing a travel plan.
 
-**D.** **“Demander le remboursement”** and the choice of a transfer or cash explain how passengers can recover their ticket money.
+**D.** *“Demander le remboursement”* and the choice of a transfer or cash explain **how passengers can recover their ticket money**.
 
 </details>
 
@@ -2278,7 +2278,7 @@ You can bring them to the town hall every Wednesday morning.
 
 **A.** Donors receive nothing in return, so this is not a book exchange.
 
-**B.** The association passes donated items to children **“en cadeau”** for the holidays. The purpose is gift giving.
+**B.** The association passes donated items to children *“en cadeau”* for the holidays. **The purpose is gift giving.**
 
 **C.** The notice requests old toys but offers no repair service.
 
@@ -2339,7 +2339,7 @@ Gabin.
 
 **A.** A private home would not normally direct visitors to room 335 on the third floor.
 
-**B.** The birth announcement and news that mother and baby are well explain why visitors need a room number: they are most likely visiting a maternity ward.
+**B.** The birth announcement and news that mother and baby are well explain why visitors need a room number: they are most likely **visiting a maternity ward**.
 
 **C.** Hotels also have numbered rooms, but the newborn and the health update point to medical care rather than travel.
 
@@ -2399,7 +2399,7 @@ Robert
 
 **Answer: A**
 
-**A.** **“Marions-nous !”** means “Let’s get married!” Robert is asking Sophie to be his wife.
+**A.** *“Marions-nous !”* means “Let’s get married!” **Robert is asking Sophie to be his wife.**
 
 **B.** The compliments lead to a proposal, not encouragement to face a difficulty.
 

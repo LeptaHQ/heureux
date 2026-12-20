@@ -1,14 +1,14 @@
 {% extends "study/comprehension/co/base.html" %}
-{% block title %}Simulation · Compréhension orale · Heureux{% endblock %}
+{% block title %}Simulation · {{ mode_title }} · Heureux{% endblock %}
 {% block listening %}
   <header class="sim-head">
     <h1>{% if test %}{{ test.title }}{% else %}Choisir un test{% endif %}</h1>
-    <p class="muted">35 min · Après 2 s, une seule écoute à vitesse normale, puis 10 s pour répondre. Passage automatique sans retour. Correction à la fin.</p>
+    <p class="muted">{{ simulation_minutes }} min · {% if listening %}Une seule écoute à vitesse normale, puis 10 s pour répondre. Passage automatique sans retour.{% else %}Réponses enregistrées automatiquement. Vous pouvez changer de question et modifier vos réponses jusqu’à la fin du temps imparti.{% endif %} Correction à la fin.</p>
   </header>
   {% if test %}
     <div class="co-actions">
       {% include "study/comprehension/co/partials/simulation_action.html" %}
-      <a class="btn btn--sm" href="{% url 'study:listening_simulation' %}">Choisir un autre test</a>
+      <a class="btn btn--sm" href="{% url test.simulation_route %}">Choisir un autre test</a>
     </div>
     {% include "study/comprehension/co/partials/history.html" %}
   {% else %}

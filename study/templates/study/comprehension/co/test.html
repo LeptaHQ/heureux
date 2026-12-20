@@ -43,17 +43,11 @@
           </form>
         {% endif %}
       </section>
-      <section aria-label="{{ listening|yesno:'Simulation,Quick review' }}">
-        {% if listening %}
-          <a class="btn btn--sm co-simulation-button" href="{% url 'study:listening_simulation' %}?test={{ test.slug }}">
-            {% include "study/shared/partials/ui_icon.html" with name="clock" only %}
-            Simulation{% if test.active_simulation %} en cours{% endif %}
-          </a>
-        {% else %}
-          <a class="btn btn--sm" href="{% url test.review_route test.slug %}">
-            {% include "study/shared/partials/ui_icon.html" with name="book-open" only %} Quick review
-          </a>
-        {% endif %}
+      <section aria-label="Simulation">
+        <a class="btn btn--sm co-simulation-button" href="{% url test.simulation_route %}?test={{ test.slug }}">
+          {% include "study/shared/partials/ui_icon.html" with name="clock" only %}
+          Simulation{% if test.active_simulation %} en cours{% endif %}
+        </a>
       </section>
       <div class="co-actions co-cover__status">
         {% comprehension_retry test %}
@@ -72,6 +66,11 @@
       <div class="co-heading">
         <h2 id="co-index">{% if test.active_attempt %}{% if test.active_attempt.practice_mode == "errors" %}À revoir{% else %}Tentative en cours{% endif %}{% else %}Questions{% endif %}</h2>
         <div class="co-actions">
+          {% if not listening %}
+            <a class="btn" href="{% url test.review_route test.slug %}">
+              {% include "study/shared/partials/ui_icon.html" with name="book-open" only %} Quick review
+            </a>
+          {% endif %}
           <a class="btn" href="{% url test.study_list_route %}">
             {% include "study/shared/partials/ui_icon.html" with name="bookmark" only %}
             Questions {{ test.bookmark_label }} <span data-question-study-test-count="{{ test.slug }}">{{ test.study_marked_count }}</span>

@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% load static %}
 {% block page_styles %}
-  <link rel="stylesheet" href="{% static 'study/css/listening.css' %}?v=33">
+  <link rel="stylesheet" href="{% static 'study/css/listening.css' %}?v=34">
 {% endblock %}
 {% block title %}Résultats · {{ test.title }} · {{ test.mode_title }} · Heureux{% endblock %}
 
@@ -11,9 +11,9 @@
     {% if attempt.is_simulation %}
     <a href="{% url 'study:simulation' %}">Simulation</a>
     <span aria-hidden="true">›</span>
-    <a href="{% url 'study:listening_simulation' %}">Compréhension orale</a>
+    <a href="{% url test.simulation_route %}">{{ test.mode_title }}</a>
     <span aria-hidden="true">›</span>
-    <a href="{% url 'study:listening_simulation' %}?test={{ test.slug }}">{{ test.title }}</a>
+    <a href="{% url test.simulation_route %}?test={{ test.slug }}">{{ test.title }}</a>
     {% else %}
     <a href="{% url 'study:dashboard' %}">Accueil</a>
     <span aria-hidden="true">›</span>
@@ -54,13 +54,13 @@
       <div class="home-destinations">
         {% if attempt.is_simulation %}
           {% url test.detail_route test.slug as practice_url %}
-          {% url 'study:listening_simulation' as simulation_url %}
-          {% include "study/shared/partials/destination_link.html" with url=practice_url title="Retour à l’entraînement" description="Réécouter les questions à votre rythme." icon="headphones" tone="comprehension" only %}
+          {% url test.simulation_route as simulation_url %}
+          {% include "study/shared/partials/destination_link.html" with url=practice_url title="Retour à l’entraînement" description=listening|yesno:"Réécouter les questions à votre rythme.,Relire les documents à votre rythme." icon=listening|yesno:"headphones,book-open" tone="comprehension" only %}
         {% endif %}
         {% if not test.is_active or not test.is_published %}
           <span class="ce-results-archived">Ce test n’est plus disponible et ne peut pas être recommencé.</span>
         {% elif attempt.is_simulation %}
-          {% include "study/shared/partials/destination_link.html" with url=simulation_url|add:"?test="|add:test.slug title="Refaire la simulation" description="Une seule écoute par question." icon="clock" tone="simulation" only %}
+          {% include "study/shared/partials/destination_link.html" with url=simulation_url|add:"?test="|add:test.slug title="Refaire la simulation" description=listening|yesno:"Une seule écoute par question.,60 minutes pour répondre aux questions." icon="clock" tone="simulation" only %}
         {% else %}
           {% if wrong_count %}
             <form method="post" action="{% url test.start_route test.slug %}">
@@ -82,12 +82,12 @@
           {% if test.mode == 'orale' %}{% url 'study:comprehension_oral_test_vocabulary' test.slug as vocabulary_url %}{% else %}{% url 'study:comprehension_test_vocabulary' test.slug as vocabulary_url %}{% endif %}
           {% include "study/shared/partials/destination_link.html" with url=vocabulary_url title="Pratiquer le vocabulaire" description="Réviser les mots et expressions de ce test." icon="book-open" tone="learning" only %}
         {% endif %}
-        {% if group_number %}
+        {% if group_number and not attempt.is_simulation %}
           {% url test.group_route group_number as group_url %}
           {% include "study/shared/partials/destination_link.html" with url=group_url title="Retour au "|add:test.group_label_lower description="Choisir un autre test de ce groupe." icon="compass" tone="comprehension" only %}
         {% else %}
           {% url test.overview_route as overview_url %}
-          {% include "study/shared/partials/destination_link.html" with url=simulation_url|default:overview_url title="Retour aux tests" description="Choisir un autre test de compréhension orale." icon="compass" tone="comprehension" only %}
+          {% include "study/shared/partials/destination_link.html" with url=simulation_url|default:overview_url title="Retour aux tests" description=listening|yesno:"Choisir un autre test de compréhension orale.,Choisir un autre test de compréhension écrite." icon="compass" tone="comprehension" only %}
         {% endif %}
         {% url test.study_list_route as study_url %}
         {% include "study/shared/partials/destination_link.html" with url=study_url title="Questions "|add:test.bookmark_label description="Vos questions marquées, tous tests confondus." icon="bookmark" tone="notes" only %}

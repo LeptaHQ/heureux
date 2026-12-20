@@ -95,11 +95,11 @@ This “mission letter” from the French Republic gives the crew an ambitious p
 
 **Answer: C**
 
-**A.** **Études scientifiques** describes research to be done on the voyage. The people doing that research aren’t described as trainees.
+**A.** *Études scientifiques* describes research to be done on the voyage. The people doing that research aren’t described as trainees.
 
 **B.** The rivers are the destination and environmental protection is the broad purpose. Neither detail says the crew will invent pollution-control methods.
 
-**C.** The vessel is bound for South America’s **grands fleuves**. Its studies include **la biosphère**, the living world. **Observing the ecosystem there matches both the destination and the scientific task.**
+**C.** The vessel is bound for South America’s *grands fleuves*. Its studies include *la biosphère*, the living world. **Observing the ecosystem there matches both the destination and the scientific task.**
 
 **D.** The minister signs the letter giving the crew its assignment. Receiving a government assignment doesn’t mean the crew will speak on the government’s behalf.
 
@@ -160,13 +160,13 @@ Most don’t dare refuse, and they’re wrong about that. To persuade them to gi
 
 **Answer: B**
 
-**A.** This is a close alternative. The writer explicitly mentions **une habileté** and **une technique**, then praises actors by implication. But that need for skill is the reason for the criticism. It stops short of saying that a novelist must have acting talent.
+**A.** This is a close alternative. The writer explicitly mentions *une habileté* and *une technique*, then praises actors by implication. But that need for skill is the reason for the criticism. It stops short of saying that a novelist must have acting talent.
 
-**B.** The writer thinks novelists are wrong to accept these readings (**ils ont tort**). Hearing an actor read the same book would show them just how much their own delivery may have missed. **A weak reading can make good writing sound worse than it is.** That’s the implied criticism behind *dessert*, “does a disservice to”; the words on the page haven’t changed.
+**B.** The writer thinks novelists are wrong to accept these readings (*ils ont tort*). Hearing an actor read the same book would show them just how much their own delivery may have missed. **A weak reading can make good writing sound worse than it is.** That’s the implied criticism behind *dessert*, “does a disservice to”; the words on the page haven’t changed.
 
 **C.** The author calls these literary programmes extravagant in the sense of absurd. The fact that readings are a regular feature on television is no endorsement of the format.
 
-**D.** **Leur vanité** concerns the novelists who agree to perform. The writer doesn’t say their readings make the programmes themselves pretentious.
+**D.** *Leur vanité* concerns the novelists who agree to perform. The writer doesn’t say their readings make the programmes themselves pretentious.
 
 </details>
 
@@ -224,9 +224,9 @@ I used to fear that the sheer bulk of the volume would put a good many people of
 
 **Answer: A**
 
-**A.** **Éluder** means to dodge a difficulty. **N’a voulu éluder aucune** means the author wanted to skip **none** of the pitfalls of French. That’s why the volume is so large and keeps growing: **it aims to cover the subject thoroughly**. The index makes that wealth of information usable.
+**A.** *Éluder* means to dodge a difficulty. *N’a voulu éluder aucune* means the author wanted to skip **none** of the pitfalls of French. That’s why the volume is so large and keeps growing: **it aims to cover the subject thoroughly**. The index makes that wealth of information usable.
 
-**B.** The print is **serrée**, densely set, but the book itself keeps expanding. More words on a page don’t make the treatment brief.
+**B.** The print is *serrée*, densely set, but the book itself keeps expanding. More words on a page don’t make the treatment brief.
 
 **C.** Each edition adds material, but keeping up with changing usage doesn’t by itself mean the author has invented a new approach. The praise centres on how much is covered and how carefully.
 
@@ -294,13 +294,13 @@ But we need to be able to talk about the particular beauty of nature that enchan
 
 **Answer: B**
 
-**A.** **Rassurant** describes the tone of the language. Describing the words as reassuring doesn’t tell us whether they actually ease tensions in society.
+**A.** *Rassurant* describes the tone of the language. Describing the words as reassuring doesn’t tell us whether they actually ease tensions in society.
 
-**B.** The speaker calls the current approach **factuel** and **pratico-pratique**. The final list spells out what gets the attention: material, practical and biological aspects. **The speaker thinks today’s discussion dwells on concrete facts and practical concerns**, leaving too little room for beauty.
+**B.** The speaker calls the current approach *factuel* and *pratico-pratique*. The final list spells out what gets the attention: material, practical and biological aspects. **The speaker thinks today’s discussion dwells on concrete facts and practical concerns**, leaving too little room for beauty.
 
 **C.** A *programme utopique* imagines an ideal world. Here the complaint is almost the reverse: the language is so practical that it leaves out what moves us.
 
-**D.** **La terre** appears beside plants in a sentence about feeling a connection to nature. The speaker never describes a particular soil problem or how to treat it.
+**D.** *La terre* appears beside plants in a sentence about feeling a connection to nature. The speaker never describes a particular soil problem or how to treat it.
 
 </details>
 
@@ -364,11 +364,11 @@ A sign of the times, referrals are now accepted and openly championed by everyon
 
 **A.** Fewer assessments might save time, but the manager never cites speed as the motive.
 
-**B.** The manager trusts a good employee to recommend another good one. **That makes hiring less of a gamble.** **Limiter les risques** in the passage and *minimiser les aléas* in the answer express the same idea.
+**B.** The manager trusts a good employee to recommend another good one. **That makes hiring less of a gamble.** *Limiter les risques* in the passage and *minimiser les aléas* in the answer express the same idea.
 
 **C.** The €4,000 is money the company pays out after a successful referral. We’re not told that hiring costs fall.
 
-**D.** Referrals are an alternative to adding more tests. But when the manager says **ça permet de**, the benefit he identifies is a more reliable hire, not an easier process.
+**D.** Referrals are an alternative to adding more tests. But when the manager says *ça permet de*, the benefit he identifies is a more reliable hire, not an easier process.
 
 </details>
 
@@ -427,9 +427,9 @@ The appeal of this art is twofold: without touching the site hosting the event, 
 
 **A.** Projected light can change a building’s appearance and adapt it to a theme. A familiar façade can become the setting for a particular event even though nobody touches the stone. **That new look and atmosphere give the existing place a new dimension.**
 
-**B.** **Sans toucher au site** means there’s no physical work on the building. Creating a backdrop with light doesn’t repair the structure.
+**B.** *Sans toucher au site* means there’s no physical work on the building. Creating a backdrop with light doesn’t repair the structure.
 
-**C.** **Modifier littéralement l’aspect** can describe a striking visual change. It doesn’t say the change remains once the lights go out.
+**C.** *Modifier littéralement l’aspect* can describe a striking visual change. It doesn’t say the change remains once the lights go out.
 
 **D.** The examples are monuments, public buildings and remarkable sites. The writer never says they were neglected or chosen for that reason.
 
@@ -497,7 +497,7 @@ In other words, the child’s best interests end up being more or less sacrifice
 
 **B.** Local authorities have to consider costs, for example the cost of running school buses. Having to examine an expense doesn’t make it impossible to pay.
 
-**C.** A schedule that suits working parents also has to fit local services, transport and other interests. The journalist says **l’intérêt de l’enfant** gets sacrificed in the process. The school week is meant for children, yet their needs can end up coming last. **It’s hard to satisfy everyone at once.**
+**C.** A schedule that suits working parents also has to fit local services, transport and other interests. The journalist says *l’intérêt de l’enfant* gets sacrificed in the process. The school week is meant for children, yet their needs can end up coming last. **It’s hard to satisfy everyone at once.**
 
 **D.** The committee will seek experts’ views. The journalist never tells us what those experts think, so we can’t tell whether they disagree. The tension is between many different needs.
 
@@ -564,7 +564,7 @@ His view of human distress is infinitely kind and tender. He does not offer a mo
 
 **A.** This turns the women’s testimony into a call to fight back. The review describes an appeal to the audience’s feelings, not a campaign for action.
 
-**B.** The scenes show family tensions that women live with every day. **Il fait simplement appel à notre sensibilité** tells us what the playwright wants from the audience: **to feel the pain behind those ordinary encounters.**
+**B.** The scenes show family tensions that women live with every day. *Il fait simplement appel à notre sensibilité* tells us what the playwright wants from the audience: **to feel the pain behind those ordinary encounters.**
 
 **C.** The women live in housing projects, but the play isn’t trying to prove a general claim about life there. The reviewer stresses the absence of a moral and the near absence of a social message.
 
@@ -629,7 +629,7 @@ As Thibaut Carpentier, director of the consultancy Obstand, explains, companies 
 
 **B.** Staff take on a broader range of tasks after redeployment. No lack of qualifications is blamed for slowing automation.
 
-**C.** The phrase **ont du mal à se passer d’une personne humaine** means customers find it hard to do without a person there. **Their reluctance to lose human contact is what holds full automation back.** It explains why companies reassign staff rather than eliminate their jobs.
+**C.** The phrase *ont du mal à se passer d’une personne humaine* means customers find it hard to do without a person there. **Their reluctance to lose human contact is what holds full automation back.** It explains why companies reassign staff rather than eliminate their jobs.
 
 **D.** The examples span several sectors, but no technical feature of a job is said to make it impossible to automate.
 
@@ -692,9 +692,9 @@ While the motorway speed limit is 130 km/h in France, it’s only 120 km/h in Be
 
 **A.** The figures illustrate differences across countries. The writer doesn’t examine or give an opinion about any one law.
 
-**B.** **Ce qu’il faut savoir** means “what you need to know.” The two comparisons warn drivers not to assume the same rules apply everywhere. **The practical advice is to check the rules where you’ll be driving.**
+**B.** *Ce qu’il faut savoir* means “what you need to know.” The two comparisons warn drivers not to assume the same rules apply everywhere. **The practical advice is to check the rules where you’ll be driving.**
 
-**C.** **Notables** means the differences can be considerable. That observation doesn’t say the rules are unfair or ask anyone to change them.
+**C.** *Notables* means the differences can be considerable. That observation doesn’t say the rules are unfair or ask anyone to change them.
 
 **D.** The opening describes a habit of many tourists. No particular driver, journey or incident becomes the subject of a story.
 
@@ -754,13 +754,13 @@ Of course, these well-known and respected figures are chosen not for the glitz a
 
 **Answer: A**
 
-**A.** **Cette diversité** points back to **la variété des invités**. A Nobel laureate, a TV star and a chess grandmaster are examples of **the different kinds of people Parliament invites**. Here *hôtes* means guests, the people Parliament receives.
+**A.** *Cette diversité* points back to *la variété des invités*. A Nobel laureate, a TV star and a chess grandmaster are examples of **the different kinds of people Parliament invites**. Here *hôtes* means guests, the people Parliament receives.
 
-**B.** The subjects are varied too, which makes this tempting. But **n’a d’égale que** compares two things: the variety of guests just listed and the range of topics introduced next. The latter is called **l’éclectisme des sujets**.
+**B.** The subjects are varied too, which makes this tempting. But *n’a d’égale que* compares two things: the variety of guests just listed and the range of topics introduced next. The latter is called *l’éclectisme des sujets*.
 
 **C.** Countries at war and relations between countries are discussion topics. There’s no list of the guests’ countries of origin or of national delegations.
 
-**D.** A parliament can debate bills, but none is named. The examples preceding **cette diversité** are people, not pieces of legislation.
+**D.** A parliament can debate bills, but none is named. The examples preceding *cette diversité* are people, not pieces of legislation.
 
 </details>
 
@@ -819,11 +819,11 @@ Many similar observations show that food companies know how we behave and how we
 
 **Answer: A**
 
-**A.** The colour example shows how a change in what shoppers see can affect how much they buy. Companies exploit our taste for sugar (**elles exploitent**) and take advantage of gaps in nutrition education (**en profitent**). **The criticism is that companies use that knowledge to steer customers’ choices.**
+**A.** The colour example shows how a change in what shoppers see can affect how much they buy. Companies exploit our taste for sugar (*elles exploitent*) and take advantage of gaps in nutrition education (*en profitent*). **The criticism is that companies use that knowledge to steer customers’ choices.**
 
 **B.** If customers were unpredictable, it would be hard to take advantage of their habits. The example shows a pattern: put different colours on offer and families tend to buy more.
 
-**C.** A shared preference for sugar is described as **innée**, something we’re born with. The writer doesn’t say manufacturers have made everyone’s tastes alike or that all the sweets taste the same.
+**C.** A shared preference for sugar is described as *innée*, something we’re born with. The writer doesn’t say manufacturers have made everyone’s tastes alike or that all the sweets taste the same.
 
 **D.** Different colours might make you think of artificial colouring, but the study looks at how much people buy. It never identifies what gives the sweets their colours or how much of it is used.
 
@@ -894,7 +894,7 @@ If the concentration of plastic keeps rising, certain species could continue to 
 
 **C.** The passage follows the reproduction of an insect, not the effects of eating contaminated seafood or any illness among local people.
 
-**D.** Plastic gives certain species an advantage as a breeding ground. If a few become dominant, other species may be pushed out and **the range of animal life could shrink**. This is the closest option to **déséquilibrer l’écosystème**. The text warns of an imbalance; it doesn’t report a measured loss of species.
+**D.** Plastic gives certain species an advantage as a breeding ground. If a few become dominant, other species may be pushed out and **the range of animal life could shrink**. This is the closest option to *déséquilibrer l’écosystème*. The text warns of an imbalance; it doesn’t report a measured loss of species.
 
 </details>
 
@@ -953,13 +953,13 @@ The world market could even face a massive surplus because of the boom in US pro
 
 **Answer: D**
 
-**A.** **Une chute de la demande** means demand has fallen. The rise mentioned in the report concerns production, not how much gas people use.
+**A.** *Une chute de la demande* means demand has fallen. The rise mentioned in the report concerns production, not how much gas people use.
 
 **B.** The climate conference is the source of the data. The text links the fall in demand to the economic crisis, without describing an effect of demand on climate.
 
-**C.** It’s American **production** that is booming. The report gives no comparison of US needs with those of other countries or with an earlier period.
+**C.** It’s American *production* that is booming. The report gives no comparison of US needs with those of other countries or with an earlier period.
 
-**D.** The agency finds that global reserves are **plus importantes que prévues**: **there’s more gas than expected**. It also reports rising US output and a possible surplus. D is the closest choice because it points to greater availability. It’s imprecise: a higher estimate than forecast doesn’t prove the reserves themselves grew over time.
+**D.** The agency finds that global reserves are *plus importantes que prévues*: **there’s more gas than expected**. It also reports rising US output and a possible surplus. D is the closest choice because it points to greater availability. It’s imprecise: a higher estimate than forecast doesn’t prove the reserves themselves grew over time.
 
 </details>
 
@@ -1019,13 +1019,13 @@ Maud’s account is very typical of student life today:
 
 **Answer: A**
 
-**A.** Her father’s $500 doesn’t even cover the $600 rent. Then **mais** introduces the good news: her application for rent assistance **vient d’être accepté** (“has just been approved”), with **accepté** agreeing with **dossier**. **Once she gets that help, less of her own money will have to go towards rent**, so she’ll have more to spend on other things.
+**A.** Her father’s $500 doesn’t even cover the $600 rent. Then *mais* introduces the good news: her application for rent assistance *vient d’être accepté* (“has just been approved”), with *accepté* agreeing with *dossier*. **Once she gets that help, less of her own money will have to go towards rent**, so she’ll have more to spend on other things.
 
 **B.** She works, but she also receives money from her father and has applied for housing assistance. Her relief comes from getting help, not managing alone.
 
-**C.** She already has work supervising students at a high school. **Dois travailler** describes a financial necessity, not an easy job search.
+**C.** She already has work supervising students at a high school. *Dois travailler* describes a financial necessity, not an easy job search.
 
-**D.** The location she looked for was **près de la fac**, near campus. We don’t know where her parents live.
+**D.** The location she looked for was *près de la fac*, near campus. We don’t know where her parents live.
 
 </details>
 
@@ -1085,9 +1085,9 @@ Humans lack physical defences. They have no fangs, claws or armour; they are fra
 
 **Answer: A**
 
-**A.** After **d’autre part**, the author says of humanity, **il tend à faire groupe**: people form groups with others of their kind. By acting together, they multiply what each can achieve. **Social cooperation is the second advantage.** A is the intended answer only if *fréquence* is understood as a slip for *fréquentation* (“association with”). The passage says nothing about how numerous or frequent people were.
+**A.** After *d’autre part*, the author says of humanity, *il tend à faire groupe*: people form groups with others of their kind. By acting together, they multiply what each can achieve. **Social cooperation is the second advantage.** A is the intended answer only if *fréquence* is understood as a slip for *fréquentation* (“association with”). The passage says nothing about how numerous or frequent people were.
 
-**B.** **Sur la planète** tells you the extent of human dominance. The writer never describes homes, shelter or improvements to the environment.
+**B.** *Sur la planète* tells you the extent of human dominance. The writer never describes homes, shelter or improvements to the environment.
 
 **C.** The list of physical features stresses what people lack. The writer doesn’t say their bodies changed to overcome these disadvantages.
 
@@ -1154,9 +1154,9 @@ Nearly a century later, the poet’s wish has finally been fulfilled. More than 
 
 **Answer: B**
 
-**A.** The metaphor calls arrogance and prejudice the **victimes** of the struggle. They’re what the campaign overcame, not the qualities of the campaigners.
+**A.** The metaphor calls arrogance and prejudice the *victimes* of the struggle. They’re what the campaign overcame, not the qualities of the campaigners.
 
-**B.** In 1909 Apollinaire argued that the Louvre should admit works from beyond Europe. Nearly a century later, sculptures from four other parts of the world enter the museum. **Le vœu du poète est enfin comblé** means his wish has finally come true: **the view he championed has prevailed**.
+**B.** In 1909 Apollinaire argued that the Louvre should admit works from beyond Europe. Nearly a century later, sculptures from four other parts of the world enter the museum. *Le vœu du poète est enfin comblé* means his wish has finally come true: **the view he championed has prevailed**.
 
 **C.** The continents identify where the sculptures came from. The struggle described was for recognition of their artistic worth, not an archaeological search.
 
@@ -1220,11 +1220,11 @@ But more and more parents want their teenager to stay at home. A smartphone lets
 
 **A.** The writer describes parents trying to keep teenagers close to home. Nothing suggests that phones prevent young people from engaging with adults or adult life.
 
-**B.** **Pathologique** describes an unhealthy relationship between parents and teenagers. The text never describes someone who can’t stop using a phone.
+**B.** *Pathologique* describes an unhealthy relationship between parents and teenagers. The text never describes someone who can’t stop using a phone.
 
 **C.** The adolescent uses the phone to keep up with real friends. The writer questions how much independence teenagers have, not whether they lose touch with reality.
 
-**D.** **Le désir de mainmise** means wanting to keep control. With a smartphone, a teenager can chat with friends while remaining **à la maison**, where some parents want them. **The phone can help parents control how much freedom their teenager has** without cutting off contact with friends.
+**D.** *Le désir de mainmise* means wanting to keep control. With a smartphone, a teenager can chat with friends while remaining *à la maison*, where some parents want them. **The phone can help parents control how much freedom their teenager has** without cutting off contact with friends.
 
 </details>
 
@@ -1283,11 +1283,11 @@ Does the traditional cast-iron and wooden bench still have a future among all th
 
 **Answer: B**
 
-**A.** **Verts** describes the colour of the old benches. Nothing is said about the environmental impact of the new seats.
+**A.** *Verts* describes the colour of the old benches. Nothing is said about the environmental impact of the new seats.
 
-**B.** **Pour la première fois** introduces the new step: the city **recueille l’avis** of people who use the seats and people who live nearby. **Asking the public what it thinks** brings those views into the decision. The text doesn’t tell us which designs will win.
+**B.** *Pour la première fois* introduces the new step: the city *recueille l’avis* of people who use the seats and people who live nearby. **Asking the public what it thinks** brings those views into the decision. The text doesn’t tell us which designs will win.
 
-**C.** **Depuis le mois de décembre** tells us when the new seating appeared, but not when it will be removed. A start date doesn’t prove the installation is temporary.
+**C.** *Depuis le mois de décembre* tells us when the new seating appeared, but not when it will be removed. A start date doesn’t prove the installation is temporary.
 
 **D.** Cast iron and wood are the materials in the traditional bench. The writer doesn’t even specify what the twelve new designs are made of.
 
@@ -1354,11 +1354,11 @@ Elisa
 
 **Answer: C**
 
-**A.** **Que vos projets… voient enfin le jour !** expresses a hope that the plans will come true. Elisa isn’t announcing that a purchase has gone through.
+**A.** *Que vos projets… voient enfin le jour !* expresses a hope that the plans will come true. Elisa isn’t announcing that a purchase has gone through.
 
 **B.** Elisa recalls Corsica, but that’s a shared memory, not a personal update. Most of the letter is about what she hopes will happen for her friends.
 
-**C.** **Cette année qui débute** identifies the occasion. **Qu’elle vous apporte…** means “May this year bring you…” Elisa wishes the couple success, happiness and a move to Nancy. **These are personalized New Year’s greetings.**
+**C.** *Cette année qui débute* identifies the occasion. *Qu’elle vous apporte…* means “May this year bring you…” Elisa wishes the couple success, happiness and a move to Nancy. **These are personalized New Year’s greetings.**
 
 **D.** Elisa hopes to go away with them again. Corsica is where they went before, and she offers no dates or destination for a new holiday.
 
@@ -1425,13 +1425,13 @@ Director of Human Resources
 
 **Answer: D**
 
-**A.** The writer offers a time and wants her to **confirmer**, to say she’ll be there. Cancelling would mean saying she won’t come.
+**A.** The writer offers a time and wants her to *confirmer*, to say she’ll be there. Cancelling would mean saying she won’t come.
 
-**B.** She does need copies of her ID and diplomas. The instruction is **apporter**, to bring them along, not *chercher*, to look for or collect documents.
+**B.** She does need copies of her ID and diplomas. The instruction is *apporter*, to bring them along, not *chercher*, to look for or collect documents.
 
 **C.** The director names the documents and how to provide them. A résumé is not on the list, and nothing needs to be sent in advance.
 
-**D.** **Merci de nous rappeler pour confirmer** is a polite request to call back. They’ve already spoken by phone, and the director now wants **a return call to confirm Thursday’s meeting**.
+**D.** *Merci de nous rappeler pour confirmer* is a polite request to call back. They’ve already spoken by phone, and the director now wants **a return call to confirm Thursday’s meeting**.
 
 </details>
 
@@ -1489,11 +1489,11 @@ A book published by the magazine L’Étudiant offers a step-by-step approach to
 
 **Answer: C**
 
-**A.** **Un objectif professionnel** is the career someone hopes to pursue. It guides the choice of studies; there’s no list of companies offering placements.
+**A.** *Un objectif professionnel* is the career someone hopes to pursue. It guides the choice of studies; there’s no list of companies offering placements.
 
-**B.** **Une démarche** can be a procedure, but here the steps help a student decide what to study. The book doesn’t explain how to submit forms once that choice is made.
+**B.** *Une démarche* can be a procedure, but here the steps help a student decide what to study. The book doesn’t explain how to submit forms once that choice is made.
 
-**C.** The opening asks **quel parcours** would suit the student. The book offers **une démarche progressive** based on interests and career plans. **It’s a method for working out which course suits you.**
+**C.** The opening asks *quel parcours* would suit the student. The book offers *une démarche progressive* based on interests and career plans. **It’s a method for working out which course suits you.**
 
 **D.** The book starts with a student’s interests and goals to help them choose a course. It doesn’t promise a shortlist of institutions.
 
@@ -1556,13 +1556,13 @@ But there’s also a social dimension. We behave towards a child in a very parti
 
 **Answer: A**
 
-**A.** *L’appétit pour découvrir le monde* is a hunger to find out about things. That eagerness is **curiosity**. **Donc** then connects it to the result: learning a language is easier.
+**A.** *L’appétit pour découvrir le monde* is a hunger to find out about things. That eagerness is **curiosity**. *Donc* then connects it to the result: learning a language is easier.
 
-**B.** **Découvrir** means finding out about the world around you. The writer doesn’t credit a child’s ability to invent stories or imagine things.
+**B.** *Découvrir* means finding out about the world around you. The writer doesn’t credit a child’s ability to invent stories or imagine things.
 
 **C.** The opening asks whether age limits the level a learner can reach. It doesn’t compare how well children and adults remember words.
 
-**D.** In **on se comporte avec l’enfant**, it’s other people’s behaviour towards the child that matters. Nothing says children learn because they follow orders.
+**D.** In *on se comporte avec l’enfant*, it’s other people’s behaviour towards the child that matters. Nothing says children learn because they follow orders.
 
 </details>
 
@@ -1621,11 +1621,11 @@ The service offers help choosing an activity, looks for clubs that can accommoda
 
 **Answer: C**
 
-**A.** The **premier contact** is specifically with a sports club, and that help is only offered **si besoin**, if needed. Introducing people to each other isn’t the aim of the service.
+**A.** The *premier contact* is specifically with a sports club, and that help is only offered *si besoin*, if needed. Introducing people to each other isn’t the aim of the service.
 
-**B.** The centre searches for **clubs capables de les accueillir**. An accessible club is not the same thing as an individual coach.
+**B.** The centre searches for *clubs capables de les accueillir*. An accessible club is not the same thing as an individual coach.
 
-**C.** The first sentence sets the goal: **un accès égal au sport**. By helping a person with a disability choose an activity and find a suitable club, **the centre makes it easier for that person to take up a sport**. That’s the practical encouragement the answer describes.
+**C.** The first sentence sets the goal: *un accès égal au sport*. By helping a person with a disability choose an activity and find a suitable club, **the centre makes it easier for that person to take up a sport**. That’s the practical encouragement the answer describes.
 
 **D.** The plan is tailored to one person’s interests and abilities. There’s no mention of opponents, teams or competitions.
 
@@ -1690,7 +1690,7 @@ But homework adds to an already long day. With six hours of classes a day, four 
 
 **A.** The writer worries about long days, but no classes are being cut. The school is offering an hour after lessons.
 
-**B.** The children can **revenir en classe faire leurs devoirs** between five and six on Mondays. *Leur travail du soir* is another way to say “their homework”. **They can do that work at school with help.**
+**B.** The children can *revenir en classe faire leurs devoirs* between five and six on Mondays. *Leur travail du soir* is another way to say “their homework”. **They can do that work at school with help.**
 
 **C.** The principal even comments on how well the homework gets done. Moving one session into school doesn’t abolish homework for the week.
 
@@ -1753,9 +1753,9 @@ Amandine’s experience is not unusual among young people. Qualifications no lon
 
 **Answer: B**
 
-**A.** Amandine has finished her degree and wants **mon premier emploi**, her first job. A *stage* would be a training placement, which isn’t what she’s trying to find.
+**A.** Amandine has finished her degree and wants *mon premier emploi*, her first job. A *stage* would be a training placement, which isn’t what she’s trying to find.
 
-**B.** After seven months without a job, Amandine prepares to move to England. The final sentence explains that many young people decide to **partir à l’étranger pour obtenir un emploi**. **The article concerns leaving France to find work.** The strong word *nécessité* describes their perceived predicament, not a claim that every graduate must emigrate.
+**B.** After seven months without a job, Amandine prepares to move to England. The final sentence explains that many young people decide to *partir à l’étranger pour obtenir un emploi*. **The article concerns leaving France to find work.** The strong word *nécessité* describes their perceived predicament, not a claim that every graduate must emigrate.
 
 **C.** She already has a master’s degree. The article says qualifications no longer guarantee stability; it does not say graduates have received too little training.
 
@@ -1817,9 +1817,9 @@ Adopted separately at birth, Indonesian twin sisters found each other 29 years l
 
 **B.** This changes a shared profession into a shared workplace. Both are teachers, but no common school is identified.
 
-**C.** The sisters found each other **en Suède** and discovered they were living only 40 km apart. The story presents them as **both living in Sweden**. The country comes from the setting of their reunion, not from the distance alone.
+**C.** The sisters found each other *en Suède* and discovered they were living only 40 km apart. The story presents them as **both living in Sweden**. The country comes from the setting of their reunion, not from the distance alone.
 
-**D.** This conflicts with **adoptées séparément à la naissance**: the girls were adopted separately, not by the same family.
+**D.** This conflicts with *adoptées séparément à la naissance*: the girls were adopted separately, not by the same family.
 
 </details>
 
@@ -1877,7 +1877,7 @@ It was already known that chocolate was good for blood pressure. Scientists now 
 
 **B.** The article mentions three squares a day. It doesn’t say how much anyone currently eats, so there’s no basis for reading that as “eat less.”
 
-**C.** The researchers suggest **consommer trois carrés par jour**. A *carré* here is a square of chocolate, and **par jour** means “per day”. **Eating chocolate daily** is the suggestion being reported. **Pourrait** signals a possibility, not a guarantee of protection.
+**C.** The researchers suggest *consommer trois carrés par jour*. A *carré* here is a square of chocolate, and *par jour* means “per day”. **Eating chocolate daily** is the suggestion being reported. *Pourrait* signals a possibility, not a guarantee of protection.
 
 **D.** The article describes a food and a quantity in squares. It doesn’t prescribe a medical treatment.
 
@@ -1938,13 +1938,13 @@ The management of J. Monnet School
 
 **Answer: A**
 
-**A.** Parents can **rencontrer les professeurs** and have their questions answered. **They can talk directly with the teachers**, the people the answer calls *le personnel enseignant*.
+**A.** Parents can *rencontrer les professeurs* and have their questions answered. **They can talk directly with the teachers**, the people the answer calls *le personnel enseignant*.
 
 **B.** The school administration signs the invitation. A signature doesn’t mean the principal will give a presentation.
 
-**C.** A **journée portes ouvertes** lets families meet the people at the school. There’s no scheduled talk or conference.
+**C.** A *journée portes ouvertes* lets families meet the people at the school. There’s no scheduled talk or conference.
 
-**D.** In **répondre à vos questions**, the questions belong to the parents. It’s the school staff who will answer, not the parents filling out a form.
+**D.** In *répondre à vos questions*, the questions belong to the parents. It’s the school staff who will answer, not the parents filling out a form.
 
 </details>
 
@@ -2003,7 +2003,7 @@ Prizes: a stay in Brussels or a cooking workshop.
 
 **Answer: A**
 
-**A.** **Partagez vos prises de vue** is the entry instruction. The examples **portraits, paysages** identify what to share: **photos showing Europe in your everyday life**.
+**A.** *Partagez vos prises de vue* is the entry instruction. The examples *portraits, paysages* identify what to share: **photos showing Europe in your everyday life**.
 
 **B.** Italian food could appear in a picture, and a cooking workshop is a possible prize. Neither requires entrants to invent a recipe.
 
@@ -2138,11 +2138,11 @@ P. Guignoux
 
 **A.** The children are already attending classes. There are no steps for registering them at the school.
 
-**B.** **Venir chercher** tells parents when they may collect their children. **Doivent avoir quitté** sets the latest time anyone can leave. **Both rules concern when children go home.**
+**B.** *Venir chercher* tells parents when they may collect their children. *Doivent avoir quitté* sets the latest time anyone can leave. **Both rules concern when children go home.**
 
 **C.** Eating at school is an exception to the usual pick-up arrangement. The principal doesn’t tell families what will be served or how to order lunch.
 
-**D.** **Après les cours** marks the end of lessons, not the beginning or length of a rest period.
+**D.** *Après les cours* marks the end of lessons, not the beginning or length of a rest period.
 
 </details>
 
@@ -2198,13 +2198,13 @@ Lali
 
 **Answer: D**
 
-**A.** **“La fête du cinéma”** names a film festival, not a birthday celebration.
+**A.** *“La fête du cinéma”* names a film festival, not a birthday celebration.
 
 **B.** Friday’s visit is for choosing a film; there is no dinner invitation.
 
 **C.** Saturday and Sunday are possible screening days, not dates for a trip away.
 
-**D.** Lali wants to choose **ce qu’on ira voir**, what they’ll go and see. The event is **la fête du cinéma**, a film festival. **They’re going to pick a film on Friday and watch it over the weekend.**
+**D.** Lali wants to choose *ce qu’on ira voir*, what they’ll go and see. The event is *la fête du cinéma*, a film festival. **They’re going to pick a film on Friday and watch it over the weekend.**
 
 </details>
 
@@ -2261,13 +2261,13 @@ Sam
 
 **Answer: A**
 
-**A.** Sam says **pense à prendre des vêtements chauds** because the mountains get very cold in winter. **Héloïse needs to choose clothes suitable for the cold.** The answer gives the general task; Sam specifies what to pack.
+**A.** Sam says *pense à prendre des vêtements chauds* because the mountains get very cold in winter. **Héloïse needs to choose clothes suitable for the cold.** The answer gives the general task; Sam specifies what to pack.
 
-**B.** **Je t’ai envoyé** means Sam has already sent her the timetable by text. Finding it isn’t a task Sam assigns her.
+**B.** *Je t’ai envoyé* means Sam has already sent her the timetable by text. Finding it isn’t a task Sam assigns her.
 
-**C.** Sam does want a reply that evening, but **appelle-moi** means “call me”, not “email me”.
+**C.** Sam does want a reply that evening, but *appelle-moi* means “call me”, not “email me”.
 
-**D.** **Quand tu viendras chez moi** tells us she’ll be visiting Sam at home. No one asks her to book accommodation.
+**D.** *Quand tu viendras chez moi* tells us she’ll be visiting Sam at home. No one asks her to book accommodation.
 
 </details>
 
@@ -2323,13 +2323,13 @@ A production company is LOOKING FOR young mothers facing the challenges of raisi
 
 **Answer: C**
 
-**A.** **Jeunes** comes just before **mères**. It tells you about the age of the mothers, not the age of the children.
+**A.** *Jeunes* comes just before *mères*. It tells you about the age of the mothers, not the age of the children.
 
 **B.** There’s no *et* joining two groups of performers. The children are mentioned as the people the women are raising.
 
-**C.** Read across the interruption: **recherche … de jeunes mères**. **The company wants young mothers as extras.** *Mamans* is the familiar word for **mères**.
+**C.** Read across the interruption: *recherche … de jeunes mères*. **The company wants young mothers as extras.** *Mamans* is the familiar word for *mères*.
 
-**D.** **Parents/enfants** describes the subject of the film. The notice doesn’t ask anyone to bring children to appear alongside them.
+**D.** *Parents/enfants* describes the subject of the film. The notice doesn’t ask anyone to bring children to appear alongside them.
 
 </details>
 
@@ -2388,13 +2388,13 @@ Djamel: 2–6 p.m.: Rehearsal with…
 
 **Answer: D**
 
-**A.** A rehearsal might involve singing, but the only **répétition** belongs to Djamel on Sunday. The schedule doesn’t say what he rehearses.
+**A.** A rehearsal might involve singing, but the only *répétition* belongs to Djamel on Sunday. The schedule doesn’t say what he rehearses.
 
-**B.** Marthe does have a **course** with Claire. It’s on Sunday morning, not Saturday at noon.
+**B.** Marthe does have a *course* with Claire. It’s on Sunday morning, not Saturday at noon.
 
 **C.** Noon falls inside the study session from 11 to 1, but it’s Djamel who’s studying. The time alone leaves two possible entries.
 
-**D.** Under **samedi**, Marthe’s activity from noon to one is a **cours de natation**, a swimming lesson. The verb for what she does in that lesson is *nager*: **elle nage** means “she swims”.
+**D.** Under *samedi*, Marthe’s activity from noon to one is a *cours de natation*, a swimming lesson. The verb for what she does in that lesson is *nager*: *elle nage* means “**she swims**”.
 
 </details>
 
@@ -2453,13 +2453,13 @@ Lucie
 
 **Answer: A**
 
-**A.** Lucie asks for seats **au cinéma pour un film après 20 h**. A showing after eight falls after her 7:30 meeting, so **going to a film is her evening plan**. The question doesn’t say she has to start at 7:30 sharp.
+**A.** Lucie asks for seats *au cinéma pour un film après 20 h*. A showing after eight falls after her 7:30 meeting, so **going to a film is her evening plan**. The question doesn’t say she has to start at 7:30 sharp.
 
-**B.** You can reserve seats for a meal too, but **au cinéma** tells you where these seats are. There’s no mention of Fred or food.
+**B.** You can reserve seats for a meal too, but *au cinéma* tells you where these seats are. There’s no mention of Fred or food.
 
-**C.** **Nos places** suggests Lucie will have company. It doesn’t mean she’ll go to someone’s house.
+**C.** *Nos places* suggests Lucie will have company. It doesn’t mean she’ll go to someone’s house.
 
-**D.** **Jusqu’à 19 h 30** gives the end of the meeting. Staying at work after that is not what she asks the other person to arrange.
+**D.** *Jusqu’à 19 h 30* gives the end of the meeting. Staying at work after that is not what she asks the other person to arrange.
 
 </details>
 
@@ -2517,13 +2517,13 @@ Sandra
 
 **Answer: C**
 
-**A.** French is the class she’s missing. **Je ne viens pas** means she won’t be there, and she doesn’t say she’ll study at home instead.
+**A.** French is the class she’s missing. *Je ne viens pas* means she won’t be there, and she doesn’t say she’ll study at home instead.
 
 **B.** Sandra is apologizing for being unavailable. She doesn’t name the person she’s writing to or invite anyone over.
 
-**C.** **Je suis malade et je reste à la maison** gives both the reason and the plan: Sandra is ill, so **she’s staying home**. When you report her words, *chez elle* means “at her place”.
+**C.** *Je suis malade et je reste à la maison* gives both the reason and the plan: Sandra is ill, so **she’s staying home**. When you report her words, *chez elle* means “at her place”.
 
-**D.** The library is where the two had planned to work together. **Je ne peux pas** cancels that arrangement for today.
+**D.** The library is where the two had planned to work together. *Je ne peux pas* cancels that arrangement for today.
 
 </details>
 
@@ -2585,9 +2585,9 @@ Best wishes.
 
 **A.** A birthday marks another year of someone’s life. The family is introducing Adrien to their friends for the first time.
 
-**B.** **L’arrivée d’un nouveau membre** means the family has gained someone. There’s no news of a loss.
+**B.** *L’arrivée d’un nouveau membre* means the family has gained someone. There’s no news of a loss.
 
-**C.** Someone getting married can join a family too, but the message tells you when Adrien **a vu le jour**, not whom he married.
+**C.** Someone getting married can join a family too, but the message tells you when Adrien *a vu le jour*, not whom he married.
 
 **D.** When the subject is a person, *voir le jour* means “to be born”. The writers name the new family member and tell us the morning he was born. **They’re announcing Adrien’s birth.**
 

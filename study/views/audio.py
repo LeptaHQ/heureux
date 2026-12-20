@@ -37,7 +37,7 @@ from study.audio.french import (
     RecordingBusy, SpeechError, accessible_recordings, enqueue, expire_recordings, generate_prepared,
     has_saved_recording, media_url, resolve_sources, saved_speech, speech_spec,
 )
-from .comprehension import _active_listening_simulation
+from .comprehension import _active_comprehension_simulation
 
 
 def _audio_json(data, status=200):
@@ -281,7 +281,7 @@ def co_audio_playlist(request, test_slug):
         listening.script_rows(listening.published_questions().filter(test__slug=test_slug))
         .select_related("test").order_by("number")
     )
-    if not questions or _active_listening_simulation(questions[0].test, request.user):
+    if not questions or _active_comprehension_simulation(questions[0].test, request.user):
         raise Http404
     players = listening.players(questions, user=request.user, for_download=True)
     tracks, missing = [], []
@@ -310,7 +310,7 @@ def _co_question(user, question_id, *, playback=False):
     if playback:
         questions = questions.only("content_key", "test__mode")
     question = get_object_or_404(questions, pk=question_id)
-    if _active_listening_simulation(question.test, user):
+    if _active_comprehension_simulation(question.test, user):
         raise Http404
     return question
 

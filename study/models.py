@@ -1370,7 +1370,7 @@ class ComprehensionAttempt(models.Model):
 
 
 class ComprehensionAnswer(models.Model):
-    """An immutable submitted answer within one learner attempt."""
+    """A submitted answer, revisable only during a reading simulation."""
 
     attempt = models.ForeignKey(
         ComprehensionAttempt,

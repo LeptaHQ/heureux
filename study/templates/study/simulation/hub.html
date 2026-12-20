@@ -10,6 +10,8 @@
       {% url 'study:simulation_track' slug as track_url %}
       {% include "study/shared/partials/destination_link.html" with url=track_url title=track.title description=track.description icon=track.icon tone=slug title_id="sim-title-"|add:slug only %}
     {% endfor %}
+    {% url 'study:reading_simulation' as reading_url %}
+    {% include "study/shared/partials/destination_link.html" with url=reading_url title="Compréhension écrite" description="39 questions en 60 minutes, correction en fin de test." icon="book-open" tone="comprehension" title_id="sim-title-ce" only %}
     {% url 'study:listening_simulation' as listening_url %}
     {% include "study/shared/partials/destination_link.html" with url=listening_url title="Compréhension orale" description="Une écoute par question, correction en fin de test." icon="headphones" tone="comprehension" title_id="sim-title-co" only %}
   </div>

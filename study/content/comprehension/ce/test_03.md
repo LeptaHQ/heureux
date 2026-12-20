@@ -89,13 +89,13 @@ I may be naïve, but I think a little imagination is not entirely absurd when wr
 
 **Answer: C**
 
-**A.** This takes **si nécessaire, si vital** literally. The example of supposedly urgent Facebook notifications makes the praise sound ironic.
+**A.** This takes *si nécessaire, si vital* literally. The example of supposedly urgent Facebook notifications makes the praise sound ironic.
 
-**B.** This broadly questions the phone’s benefits. The more precise clue is **en permanence**: constant use crowds out time to think, not every use of the device.
+**B.** This broadly questions the phone’s benefits. The more precise clue is *en permanence*: constant use crowds out time to think, not every use of the device.
 
-**C.** The author’s criticism focuses on using the phone constantly: it makes boredom and observation disappear, and people watch others’ imagination “at the expense of” their own. That points to excessive use.
+**C.** The author’s criticism focuses on using the phone constantly: it makes boredom and observation disappear, and people watch others’ imagination “at the expense of” their own. That points to **excessive use**.
 
-**D.** This reads **ce charmant objet** as admiration. The author describes a loss of imagination, not a technical achievement worth celebrating.
+**D.** This reads *ce charmant objet* as admiration. The author describes a loss of imagination, not a technical achievement worth celebrating.
 
 </details>
 
@@ -153,7 +153,7 @@ The sounds [v] and [f], produced by bringing the lower lip toward the upper teet
 
 **A.** This mistakes testing an earlier theory for plagiarism. The passage names Hockett and says the new study appears to confirm his theory.
 
-**B.** The passage gives two reasons the study is controversial: linguists usually explain language change culturally, not biologically, and the study contradicts a long-established hypothesis. Those are established ideas being challenged.
+**B.** The passage gives two reasons the study is controversial: linguists usually explain language change culturally, not biologically, and the study contradicts a long-established hypothesis. Those are **established ideas being challenged**.
 
 **C.** This confuses a disputed hypothesis with an untestable one. The disagreement concerns the explanation of language change, not whether evidence can be gathered.
 
@@ -218,7 +218,7 @@ Bioethics is the subject of a controversy between two schools of thought. The fi
 
 **C.** This asks who pays for research. Public health spending is mentioned, but no research funding arrangement is debated.
 
-**D.** The second school fears embryo selection and ever-wider criteria for choosing traits, including criteria unrelated to disease. That is concern about eugenic selection and genetic “improvement” going too far.
+**D.** The second school fears embryo selection and ever-wider criteria for choosing traits, including criteria unrelated to disease. That is concern about **eugenic selection and genetic “improvement” going too far**.
 
 </details>
 
@@ -279,7 +279,7 @@ Robots are being used in many areas: production, services, data management, urba
 
 **C.** This assumes a net improvement in unemployment. Jobs were both lost and created, and the text gives no overall unemployment trend.
 
-**D.** The passage explicitly says automation “has changed how the company operates” and describes more complex processes and pressure on employees. That supports D.
+**D.** The passage explicitly says **automation “has changed how the company operates”** and describes more complex processes and pressure on employees. That supports D.
 
 </details>
 
@@ -334,7 +334,7 @@ This author’s ambition is nothing less than to change the art of writing. But 
 
 **Answer: A**
 
-**A.** The author says they want to do away with stories and plot. That is a radical departure from familiar narrative conventions, so A fits.
+**A.** The author says they want to do away with stories and plot. That is **a radical departure from familiar narrative conventions**, so A fits.
 
 **B.** This suggests finding fresh inspiration, but the author wants to change narrative form by removing plot, not find new story ideas.
 
@@ -399,7 +399,7 @@ The four-day school week, which is highly controversial, is criticized in a parl
 
 **B.** This assumes a legal requirement. The figure of 180 days is an international average, not a law France is said to violate.
 
-**C.** The MP’s quoted criticism is that the schedule prioritized parents’ and teachers’ rhythms “at the expense of” children. That directly supports C.
+**C.** The MP’s quoted criticism is that the schedule **prioritized parents’ and teachers’ rhythms “at the expense of” children**. That directly supports C.
 
 **D.** This turns criticism of the timetable into a causal claim about school failure. The report cites no such effect on achievement.
 
@@ -458,11 +458,11 @@ It is a remarkable phenomenon called crown shyness: the foliage of certain trees
 
 **A.** This concerns how trees spread into unoccupied territory. The author observes gaps between the crowns of trees already growing together.
 
-**B.** The author describes trees as seeming to leave a gap deliberately and says trees of the same species would “agree” to create a beneficial environment. That supports the idea of coordination or communication, though the passage presents it as an interpretation (**“comme si”**, **“s'entendrait”**).
+**B.** The author describes trees as seeming to leave a gap deliberately and says trees of the same species would “agree” to create a beneficial environment. That supports **the idea of coordination or communication**, though the passage presents it as an interpretation (*“comme si”*, *“s'entendrait”*).
 
 **C.** This implies competition for growth. The final sentence instead interprets the spacing as helping the whole group survive.
 
-**D.** This treats **timidité** as a literal feeling. The expression names a pattern in the foliage, and **comme si** signals a comparison.
+**D.** This treats *timidité* as a literal feeling. The expression names a pattern in the foliage, and *comme si* signals a comparison.
 
 </details>
 
@@ -520,7 +520,7 @@ Joël Pommerat presents a very short play whose formal purity and meaning both c
 
 **A.** This turns the women’s testimony into a call to fight back. The review describes an appeal to the audience’s feelings, not a campaign for action.
 
-**B.** The passage says the play “simply appeals to our sensitivity,” and describes its tender view of human distress. That supports an aim of moving the audience.
+**B.** The passage says the play “simply appeals to our sensitivity,” and describes its tender view of human distress. That supports an aim of **moving the audience**.
 
 **C.** This treats the play as an argument about the condition of women generally. The reviewer stresses the absence of a moral and the near absence of a social message.
 
@@ -585,7 +585,7 @@ The philosopher Glenn Albrecht has two passions: watching birds and inventing wo
 
 **C.** This takes the “maps” metaphor literally. The quotation is about exploring the world through words, not abolishing borders.
 
-**D.** Albrecht sees a gap: people feel emotions about changes to the Earth but lack words to describe them. He coins terms to fill that gap, so **D** names his work.
+**D.** Albrecht sees a gap: people feel emotions about changes to the Earth but lack words to describe them. **He coins terms to fill that gap**, so D names his work.
 
 </details>
 
@@ -646,7 +646,7 @@ A strange creature made of old newspapers, pyjamas “customized” with salmon 
 
 **C.** This reverses the order of events. Artists reuse materials to create the works; the passage does not say the finished pieces will be recycled.
 
-**D.** A newspaper sculpture, drawings and embroidery require different ways of making art. That variety directly supports **D**.
+**D.** A newspaper sculpture, drawings and embroidery require **different ways of making art**. That variety directly supports D.
 
 </details>
 
@@ -704,7 +704,7 @@ Yet these two strands cannot be separated. Every transmission of knowledge also 
 
 **A.** This sets a starting age for teaching values. The author explains how knowledge carries values, without recommending when instruction should begin.
 
-**B.** The author explicitly calls the two strands—cultural knowledge and values—**“inséparables,”** and explains that teaching knowledge also conveys values.
+**B.** The author explicitly calls the two strands—cultural knowledge and values—*“inséparables,”* and explains that **teaching knowledge also conveys values**.
 
 **C.** This makes teacher training a requirement. The passage discusses the choices made when teaching, not the qualifications teachers need.
 
@@ -770,7 +770,7 @@ Cédric Klapisch’s new film contributes in its own way to this wave of well-be
 
 **C.** This focuses on the possibility of finding love in the film. The broader message is learning to love oneself, which also connects to the books.
 
-**D.** The passage foregrounds self-development books, meditation and learning to love oneself. These all point to working on oneself.
+**D.** The passage foregrounds self-development books, meditation and learning to love oneself. These all point to **working on oneself**.
 
 </details>
 
@@ -830,7 +830,7 @@ We are witnessing the emergence of a genuine geopolitics of sport, characterized
 
 **A.** This attributes criticism to a neutral description of athletes’ growing role in diplomacy. The author does not condemn their involvement.
 
-**B.** The passage neutrally lists three ways sport is connected to international events, diplomacy and foreign policy. That is a description of the relationship, not an argument for or against it.
+**B.** The passage neutrally lists three ways sport is connected to international events, diplomacy and foreign policy. That is **a description of the relationship, not an argument for or against it**.
 
 **C.** This suggests that the writer denounces the use of athletes’ images. The passage describes the use of sport in foreign policy without making that accusation.
 
@@ -894,7 +894,7 @@ For some time, the cult of “ageing well” has joined the cult of beauty ideal
 
 **B.** This equates ageing well with living longer. The passage examines social pressure, not evidence of increased life expectancy.
 
-**C.** The quoted description says the pressure is **discrète** (subtle), enters people’s thinking “gradually,” and “slips” into daily life. These phrases support a subtle, almost imperceptible spread.
+**C.** The quoted description says the pressure is *discrète* (subtle), enters people’s thinking “gradually,” and “slips” into daily life. These phrases support **a subtle, almost imperceptible spread**.
 
 **D.** This implies enthusiastic public support. The authors describe a demand that slips quietly into everyday life, not a craze people eagerly embrace.
 
@@ -952,13 +952,13 @@ In France, the state decided to introduce a simple label, the Nutri-Score, which
 
 **Answer: B**
 
-**A.** This conflicts with **facultative**: food companies can choose whether to display the label.
+**A.** This conflicts with *facultative*: food companies can choose whether to display the label.
 
-**B.** The passage contrasts confusing abbreviations and tables with a **“simple”** label that uses one letter and one colour to show nutritional quality. That makes label information easier to understand.
+**B.** The passage contrasts confusing abbreviations and tables with a *“simple”* label that uses one letter and one colour to show nutritional quality. **That makes label information easier to understand.**
 
 **C.** This confuses who introduced the system with who chooses to use it. The state decided to introduce it; manufacturers decide whether to participate.
 
-**D.** This reads **rayons** as a plan to reorganize shop aisles. The word simply indicates where shoppers may rarely see the label.
+**D.** This reads *rayons* as a plan to reorganize shop aisles. The word simply indicates where shoppers may rarely see the label.
 
 </details>
 
@@ -1019,7 +1019,7 @@ The CEO of SEB admitted that he no longer expected significant growth in Western
 
 **C.** This mistakes figures on prices and declining sales for financial oversight. The passage mentions no controls limiting the company.
 
-**D.** SEB struggled to compete when suppliers from emerging economies entered the market. The text connects that shift to lower-priced toasters and a fall in sales. That supports D.
+**D.** SEB struggled to compete when suppliers from emerging economies entered the market. The text connects that shift to **lower-priced toasters and a fall in sales**. That supports D.
 
 </details>
 
@@ -1077,9 +1077,9 @@ Fueled by fear of losing one’s job, presenteeism is difficult to detect, but p
 
 **A.** This generalizes to the whole world. The passage discusses a belief described as typically French and provides no worldwide evidence.
 
-**B.** Long hours can leave an employee exhausted, distracted and less effective. **B** describes what changes: how much useful work the employee can do.
+**B.** Long hours can leave an employee exhausted, distracted and less effective. B describes what changes: **how much useful work the employee can do**.
 
-**C.** This contradicts **difficile à repérer**, which means that the behavior is hard to detect.
+**C.** This contradicts *difficile à repérer*, which means that the behavior is hard to detect.
 
 **D.** This reverses the causal link. Fear of losing a job can lead to excessive hours; the passage does not say the habit destroys jobs.
 
@@ -1142,7 +1142,7 @@ Across the Channel, a young MP attracted the attention of the media and photogra
 
 **C.** This would require information about the products. The requested wording describes the treatment of the photograph itself.
 
-**D.** Her proposed decree requires the label “digitally retouched” on every altered photo, which is exactly D.
+**D.** Her proposed decree **requires the label “digitally retouched” on every altered photo**, which is exactly D.
 
 </details>
 
@@ -1200,9 +1200,9 @@ During the Easter holidays, the activity-centre staff will paint sea animals on 
 
 **A.** This reads the playful headline as a circus announcement. The actual activity involves drawing on children’s cheeks, not staging a show.
 
-**B.** Staff will draw sea animals directly on the children’s cheeks. That is face-painting.
+**B.** Staff will draw sea animals directly on the children’s cheeks. That is **face-painting**.
 
-**C.** This mistakes **poissons clowns** for visiting performers. Clownfish are among the sea creatures the staff will draw.
+**C.** This mistakes *poissons clowns* for visiting performers. Clownfish are among the sea creatures the staff will draw.
 
 **D.** This treats the animals as a destination for an outing. They are designs for face painting, and no zoo visit is announced.
 
@@ -1260,13 +1260,13 @@ Perhaps more than ever, many high-school students, university students and young
 
 **Answer: A**
 
-**A.** Follow the people in the sentence: the young visitors stop by for a chat; **ces personnes isolées** refers to the older people they visit. Regular contact between those two age groups is the link in **A**.
+**A.** Follow the people in the sentence: the young visitors stop by for a chat; *ces personnes isolées* refers to the older people they visit. **Regular contact between those two age groups** is the link in A.
 
 **B.** This turns the visitors’ student status into an academic purpose. The text describes conversations for companionship, not coursework.
 
-**C.** This suggests earning extra money. **Souvent bénévolement** means many of these visits are unpaid.
+**C.** This suggests earning extra money. *Souvent bénévolement* means many of these visits are unpaid.
 
-**D.** This assigns loneliness to the young visitors. **Ces personnes isolées** refers to the older people receiving their visits.
+**D.** This assigns loneliness to the young visitors. *Ces personnes isolées* refers to the older people receiving their visits.
 
 </details>
 
@@ -1325,9 +1325,9 @@ Modiano then sets out to solve the mystery of her disappearance, taking the read
 
 **Answer: B**
 
-**A.** This mistakes the quoted missing-person notice for a passage from Modiano’s novel. It appeared in the newspaper **Paris-soir**.
+**A.** This mistakes the quoted missing-person notice for a passage from Modiano’s novel. It appeared in the newspaper *Paris-soir*.
 
-**B.** The passage describes Modiano finding a missing-person notice and then investigating that disappearance; this is presented as the starting point for the novel.
+**B.** The passage describes Modiano finding a missing-person notice and then investigating that disappearance; this is presented as **the starting point for the novel**.
 
 **C.** This reads the author’s library visits as a description of his early career. They explain how he found material for this particular book.
 
@@ -1391,7 +1391,7 @@ It has to be said that this animal suits the times: minimal demands for maximum 
 
 **B.** This assumes emotional isolation motivates cat owners. The passage praises affection but gives no evidence of widespread loneliness.
 
-**C.** The contrast **“un minimum de contraintes pour un maximum de plaisir”** (minimal demands, maximum pleasure) presents the cat as an easy source of enjoyment.
+**C.** The contrast *“un minimum de contraintes pour un maximum de plaisir”* (minimal demands, maximum pleasure) presents the cat as **an easy source of enjoyment**.
 
 **D.** This suggests balancing demands and benefits. The wording deliberately contrasts a minimum of effort with a maximum of enjoyment.
 
@@ -1454,9 +1454,9 @@ Registration on the site www.festivalbd@paris.com.
 
 **A.** This assumes that the new releases can be read online. The website is mentioned for registration, while the discoveries are offered at the festival.
 
-**B.** The festival offers a chance to **rencontrer des auteurs**. In a comics festival, meeting the creators is the closest match to talking to comic artists (**B**).
+**B.** The festival offers a chance to *rencontrer des auteurs*. In a comics festival, **meeting the creators is the closest match to talking to comic artists** (B).
 
-**C.** This conflicts with **entrée gratuite**: signing up does not mean paying for admission.
+**C.** This conflicts with *entrée gratuite*: signing up does not mean paying for admission.
 
 **D.** This adds a guide and a reservation requirement. The notice says visitors can see an exhibition, not book a guided tour.
 
@@ -1514,7 +1514,7 @@ He also often uses it to start a discussion during a lesson. He asks students to
 
 **Answer: A**
 
-**A.** The teacher uses the phone to answer questions, prompt reflection, and help students research: these are learning activities, so it functions as a teaching aid.
+**A.** The teacher uses the phone to answer questions, prompt reflection, and help students research: these are learning activities, so **it functions as a teaching aid**.
 
 **B.** This claims the phone strengthens group bonds. The example is students researching answers independently, not a team-building activity.
 
@@ -1580,7 +1580,7 @@ Do you think it is a little crazy to go sailing with children? Clément, Marine,
 
 **B.** This adds swimming and eating fish. Marine describes seeing the coast and dolphins, not a swimming routine or meals.
 
-**C.** **“On déconnecte”** signals a break from everyday demands, while the ocean, wild coasts, and dolphins describe contact with the marine environment.
+**C.** *“On déconnecte”* signals **a break from everyday demands**, while the ocean, wild coasts, and dolphins describe contact with the marine environment.
 
 **D.** This infers peace and family reunions from the fact that the family travels together. Their own comments emphasize switching off and experiencing nature.
 
@@ -1640,9 +1640,9 @@ Adopted separately at birth, Indonesian twin sisters found each other 29 years l
 
 **B.** This changes a shared profession into a shared workplace. Both are teachers, but no common school is identified.
 
-**C.** They reunited in Sweden and lived only 40 km apart, so they shared the same country.
+**C.** They reunited in Sweden and lived only 40 km apart, so **they shared the same country**.
 
-**D.** This conflicts with **adoptées séparément à la naissance**: the girls were adopted separately, not by the same family.
+**D.** This conflicts with *adoptées séparément à la naissance*: the girls were adopted separately, not by the same family.
 
 </details>
 
@@ -1704,7 +1704,7 @@ Comparing the categories of most-visited sites between 2010 and 2011, we see tha
 
 **B.** This assumes employees struggle to find information. The study records the time spent online, not the difficulty of searches.
 
-**C.** The study separates personal browsing from work-related use and estimates the time lost at nearly a month a year. Its phrase **chute de productivité** describes less work getting done, which is **C**.
+**C.** The study separates personal browsing from work-related use and estimates the time lost at nearly a month a year. Its phrase *chute de productivité* describes **less work getting done**, which is C.
 
 **D.** This narrows the finding to communication between employees. The study measures overall productivity, not the effectiveness of their exchanges.
 
@@ -1760,7 +1760,7 @@ From December 30 to January 15, products in the bicycle and video-game sections 
 
 **Answer: A**
 
-**A.** The advertisement says 2 euros from each purchase will be given to the children’s association.
+**A.** The advertisement says **2 euros from each purchase will be given to the children’s association**.
 
 **B.** This invents new toy departments. The notice announces discounts in the bicycle and video-game sections, not new sections opening.
 
@@ -1820,7 +1820,7 @@ In May, the students in the première classes at Lycée Louise Michel are going 
 
 **Answer: A**
 
-**A.** They organize the event **“pour payer une partie de leur voyage”**—to pay for part of their trip.
+**A.** They organize the event *“pour payer une partie de leur voyage”*—**to pay for part of their trip**.
 
 **B.** This mistakes the gym for evidence of a sporting competition. Participants are judged on dishes, not athletic performance.
 
@@ -1884,7 +1884,7 @@ When you cook, plan to make large quantities so you can prepare several meals at
 
 **B.** This assumes the advice concerns easy recipes. It concerns how many portions to make, regardless of recipe complexity.
 
-**C.** The advice is to cook in bulk because **“c'est plus économique”** (it is more economical), and freeze portions to use later.
+**C.** The advice is to **cook in bulk** because *“c'est plus économique”* (it is more economical), and freeze portions to use later.
 
 **D.** This confuses avoiding the same meal twice in a row with inventing original dishes. The solution is to save portions for later.
 
@@ -1944,9 +1944,9 @@ The natural skincare product “Nuit sommeil” is designed for delicate skin. I
 
 **B.** This relies on the product’s natural origin. The advertised benefits concern sensitive skin, not hair care or herbal shampoo.
 
-**C.** This takes **sommeil** in the name literally. The product refreshes the appearance of the face; nothing indicates a drink or a sleep aid.
+**C.** This takes *sommeil* in the name literally. The product refreshes the appearance of the face; nothing indicates a drink or a sleep aid.
 
-**D.** The product is a **soin** (skincare treatment) for delicate skin that improves the appearance of the face.
+**D.** The product is a *soin* (**skincare treatment**) for delicate skin that improves the appearance of the face.
 
 </details>
 
@@ -2000,7 +2000,7 @@ Would you like a different kind of holiday experience? Don’t want to spend mon
 
 **Answer: A**
 
-**A.** One family stays in another family’s home, and the second family stays in theirs: that is a home exchange.
+**A.** One family stays in another family’s home, and the second family stays in theirs: that is **a home exchange**.
 
 **B.** This suggests paying a low rent. The two families swap homes instead of paying to rent accommodation.
 
@@ -2066,7 +2066,7 @@ Thank you for your trust.
 
 **A.** This conflicts with the instruction to go to the store’s service desk and show the email. The message is not a closure notice.
 
-**B.** **“Votre colis vous attend dans votre magasin”** means the parcel is there and ready to be collected.
+**B.** *“Votre colis vous attend dans votre magasin”* means **the parcel is there and ready to be collected**.
 
 **C.** This mistakes the document to show at the desk for an invoice. The customer is told to present this email, and no bill is mentioned.
 
@@ -2135,7 +2135,7 @@ Cannelle
 
 **B.** This makes Elke responsible for planning the celebration. Cannelle asks for help with the children during the day, not with organizing the party.
 
-**C.** Cannelle asks Elke **“pourrais-tu t'occuper d'eux en journée ?”**—could you take care of the children during the day?
+**C.** Cannelle asks Elke *“pourrais-tu t'occuper d'eux en journée ?”*—**could you take care of the children during the day?**
 
 **D.** This turns a later shared activity into a request. Everyone can dance after the children are asleep; Elke is not asked to prepare dances.
 
@@ -2197,7 +2197,7 @@ A camera to be won! Registration: www.clubImages.fr/Prix_PetitReporter
 
 **A.** This mistakes the camera for merchandise on sale. It is something entrants can win, not equipment offered at a reduced price.
 
-**B.** The notice asks people to submit a photo for a named prize, with a camera as the prize; that is a contest.
+**B.** The notice asks people to submit a photo for a named prize, with a camera as the prize; **that is a contest**.
 
 **C.** This treats the invitation to share photographs as a networking event. The notice asks for submissions but promises no meeting with professionals.
 
@@ -2265,11 +2265,11 @@ We hope to see lots of you there!
 
 **A.** This identifies performers rather than the audience. The invitation asks readers to come and listen, not to perform as artists.
 
-**B.** This puts the pupils in the audience. **Vos enfants** names the children whom the readers will hear singing and playing.
+**B.** This puts the pupils in the audience. *Vos enfants* names the children whom the readers will hear singing and playing.
 
 **C.** This mistakes the music teachers for the addressees. The teachers perform alongside the children; the invitation is directed to the people coming to hear them.
 
-**D.** The invitation says **venez écouter vos enfants et leurs professeurs**. Imagine receiving it: whose children would you be listening to? **D** identifies their families.
+**D.** The invitation says *venez écouter vos enfants et leurs professeurs*. Imagine receiving it: whose children would you be listening to? D identifies **their families**.
 
 </details>
 
@@ -2333,7 +2333,7 @@ Jean
 
 **C.** This takes the product name as evidence of a shop. The message concerns discussing an advertisement, not selling or buying juice.
 
-**D.** Jean says he is in a meeting in a numbered room about a product’s advertising, which fits a workplace or company setting.
+**D.** Jean says he is in a meeting in a numbered room about a product’s advertising, which fits **a workplace or company setting**.
 
 </details>
 
@@ -2388,11 +2388,11 @@ I’m hungry. Shall I buy a pizza, or will you make something?
 
 **Answer: C**
 
-**A.** This suggests thirst, whereas **j’ai faim** expresses hunger. Neither proposed solution is a drink.
+**A.** This suggests thirst, whereas *j’ai faim* expresses hunger. Neither proposed solution is a drink.
 
-**B.** This confuses the speaker with the recipient. **Tu prépares** asks whether the other person will cook; the speaker could also buy pizza.
+**B.** This confuses the speaker with the recipient. *Tu prépares* asks whether the other person will cook; the speaker could also buy pizza.
 
-**C.** **“J'ai faim”** (I’m hungry) tells us the person wants food, and the choices are between buying pizza and having someone prepare something.
+**C.** *“J'ai faim”* (I’m hungry) tells us **the person wants food**, and the choices are between buying pizza and having someone prepare something.
 
 **D.** This treats buying pizza as a wish to go out. Staying in and eating something prepared by the recipient would satisfy the same need.
 
@@ -2457,7 +2457,7 @@ The secretary
 
 **B.** This infers a new medical appointment from the missing certificate. The message requests the document, not a visit to a doctor.
 
-**C.** The secretary asks Mrs. Medina to send the missing medical certificate and ID photocopy.
+**C.** The secretary asks Mrs. Medina to **send the missing medical certificate and ID photocopy**.
 
 **D.** This assumes a fee is outstanding. The incomplete registration file lacks paperwork, and the secretary asks for no payment.
 

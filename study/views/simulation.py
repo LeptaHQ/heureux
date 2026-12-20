@@ -41,7 +41,7 @@ TASK_FORMATS = {
 }
 PICKER_STATUSES = {"new": "Sans séance", "done": "Déjà pratiqués"}
 MARKER_STATUSES = {"new": "Sans séance", "done": "Terminés", "not-done": "Non terminés", "retry": "À refaire"}
-LISTENING_STATUSES = {"new": "À commencer", "active": "En cours", "done": "Terminés", "retry": "À refaire"}
+COMPREHENSION_STATUSES = {"new": "À commencer", "active": "En cours", "done": "Terminés", "retry": "À refaire"}
 PICKER_ORDERS = {"recent": "Dernière séance", "least": "Moins pratiqués d’abord"}
 
 
@@ -140,8 +140,8 @@ def subject_picker_context(request, subjects, attempts, *, done_groups=None, ret
     }
 
 
-def listening_picker_context(request, tests):
-    selection = _picker_selection(request, LISTENING_STATUSES)
+def comprehension_picker_context(request, tests):
+    selection = _picker_selection(request, COMPREHENSION_STATUSES)
     status, order = selection["status"], selection["order"]
     needle = _fold(selection["query"])
     filtered = []

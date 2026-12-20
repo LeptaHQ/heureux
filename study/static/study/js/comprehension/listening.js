@@ -22,11 +22,65 @@
     schedule();
   }
 
+  function showCurrentQuestion() {
+    const map = document.querySelector(".co-map");
+    const current = map?.querySelector("[aria-current]");
+    if (current) map.scrollTop = current.offsetTop - (map.clientHeight - current.offsetHeight) / 2;
+  }
+
+  function saveReadingChoices() {
+    const error = form.querySelector("[role=alert]");
+    const current = document.querySelector(".co-map [aria-current]");
+    const progress = document.querySelector(".co-position--exam progress");
+    let saving = false;
+    let next;
+    async function save() {
+      if (saving) return;
+      saving = true;
+      error.hidden = true;
+      const body = new FormData(form);
+      body.set("action", "save");
+      try {
+        const response = await fetch(location.href, {
+          method: "POST", body, cache: "no-store", keepalive: true, signal: AbortSignal.timeout(5000)
+        });
+        if (response.redirected) {
+          location.replace(response.url);
+          return;
+        }
+        if (response.status !== 204) throw new Error();
+        if (!current.classList.contains("is-answered")) {
+          current.classList.add("is-answered");
+          current.setAttribute("aria-label", `Question ${current.value}, terminée`);
+          progress.value += 1;
+          progress.nextElementSibling.textContent = `${progress.value} / ${progress.max}`;
+        }
+      } catch {
+        error.textContent = "Réponse non enregistrée. Changez de question pour réessayer.";
+        error.hidden = false;
+      }
+      saving = false;
+      if (current.disabled) return;
+      // Navigation submits the latest choice too. Don't let an older save arrive after it.
+      if (next) form.requestSubmit(next);
+      else if (form.elements.choice.value !== body.get("choice")) save();
+    }
+    form.addEventListener("change", save);
+    form.addEventListener("submit", event => {
+      if (!saving) return;
+      event.preventDefault();
+      next = event.submitter;
+    });
+  }
+
+  showCurrentQuestion();
   const timer = document.querySelector(".co-position [data-remaining]");
   if (timer) {
-    const deadline = Date.now() + Number(timer.dataset.remaining) * 1000;
     const answerTimer = document.querySelector("[data-answer-seconds]");
-    const duration = Number(answerTimer.dataset.answerSeconds) * 1000;
+    // Loading the reading card shouldn't add time on each jump.
+    const received = !answerTimer && performance.getEntriesByType("navigation")[0]?.responseStart;
+    const deadline = (received ? performance.timeOrigin + received : Date.now()) + Number(timer.dataset.remaining) * 1000;
+    const duration = answerTimer ? Number(answerTimer.dataset.answerSeconds) * 1000 : 0;
     const key = `heureux:co-answer:${location.pathname}`;
     let answerDeadline = 0;
     let submitted = false;
@@ -43,11 +97,15 @@
       const left = Math.ceil(total / 1000);
       timer.textContent = `${String(Math.floor(left / 60)).padStart(2, "0")}:${String(left % 60).padStart(2, "0")}`;
       timer.classList.toggle("is-warning", left < 180);
-      answerTimer.textContent = `${Math.ceil(answer / 1000)} s`;
-      answerTimer.classList.toggle("is-warning", answer <= 5000);
+      if (answerTimer) {
+        answerTimer.textContent = `${Math.ceil(answer / 1000)} s`;
+        answerTimer.classList.toggle("is-warning", answer <= 5000);
+      }
       if (!total) {
+        submitted = true;
+        for (const control of form.elements) control.disabled = true;
         location.replace(timer.dataset.results);
-      } else if (!answer) {
+      } else if (answerTimer && !answer) {
         form.requestSubmit(form.querySelector('[value="timeout"]'));
       } else {
         // Playback can finish between two ticks of the exam clock.
@@ -59,23 +117,23 @@
       try { sessionStorage.setItem(key, answerDeadline); } catch {}
       tick();
     }, {once: true});
-    form.addEventListener("submit", () => {
-      submitted = true;
-      try { sessionStorage.removeItem(key); } catch {}
+    if (answerTimer) {
+      form.addEventListener("submit", () => {
+        submitted = true;
+        try { sessionStorage.removeItem(key); } catch {}
+      });
+    } else if (window.fetch) {
+      saveReadingChoices();
+    }
+    window.addEventListener("pageshow", event => {
+      if (event.persisted) location.reload();
+      else tick();
     });
-    window.addEventListener("pageshow", tick);
     document.addEventListener("visibilitychange", tick);
     tick();
     return;
   }
 
-  function showCurrentQuestion() {
-    const map = document.querySelector(".co-map");
-    const current = map?.querySelector("[aria-current]");
-    if (current) map.scrollTop = current.offsetTop - (map.clientHeight - current.offsetHeight) / 2;
-  }
-
-  showCurrentQuestion();
   const panel = document.getElementById("co-transcript");
   if (panel) {
     const transcript = panel.querySelector("[data-co-transcript]");

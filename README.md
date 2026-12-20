@@ -547,19 +547,37 @@ It keeps CO tests and cards shared with other sources. Run migrations before
 importing new notebooks. With no CE entries, the library shows **Aucun test
 disponible** rather than empty batches.
 
-To publish a reading test, add `ce/test_01.md` under `study/content/comprehension/`
+Tests 1–44 contain 39 reading cards each. To publish another test, add a
+notebook like `ce/test_01.md` under `study/content/comprehension/`
 and register its basename in `tests.json` with `mode: "ecrite"`, a stable slug
 such as `ce-test-1`, its catalogue number, `expected_question_count` (normally
-39) and `is_published`. Use the `READING_NOTEBOOK` fixture in
-`study/tests/test_comprehension.py` as the format example:
+39) and `is_published`. Keep the source Série number in the notebook header.
 
 - Write one Quick review row per question with the topic, French clues and a tip.
-- Order sections from Q39 down to Q1. Include the French document and English
-  translation, each followed by its numbered prompt, then bilingual choices
-  A–D, one answer and four explanations. The keyed explanation stands on its own.
+- Order sections from Q39 down to Q1. In the French disclosure, put
+  `![Document title](../../../static/study/images/ce/<id>.webp)` before
+  `**Question 39.** …`. Use a redesigned card, not a screenshot or a French
+  transcription. Identical cards can share a file. Give changed cards new
+  filenames and retain published files for saved attempts.
+- Follow with the English translation and numbered prompt, bilingual choices
+  A–D, one answer and four explanations. Keep the answer and rationale specific
+  to the test and question, even when the same document appears elsewhere.
+  The keyed explanation stands on its own. Bold direct quotes from the French
+  card in the explanations, for example **“Faites connaissance avec des gens
+  du monde entier”**. Don’t bold English paraphrases as if they were quotes.
+- Optional `test_NN.evidence.json` entries map question numbers to the exact
+  `card` filename, `answer` letter, image `height` and `rects` (x, y, width,
+  height in pixels on the 1320-pixel-wide card). Mark supporting phrases only;
+  omit ambiguous or unsupported evidence. Recheck coordinates when a card or
+  key changes. Highlights appear only in corrections and results.
 - Finish each section with **Vocabulary & useful expressions** and **Reading
-  strategies**. CE uses the transcribed text, not screenshots or voice files.
+  strategies**. Mark gaps and explain ambiguous choices without filling in
+  missing words. Keep private answer summaries and editorial notes out of the
+  published notebook.
 
+CE shares CO’s test tables, question navigation, history and corrections.
+The reading card and French prompt replace the player. Choose an answer or
+use **Voir la réponse** (no credit) to see the English translation and notes.
 Practice runs in ascending order and keeps each attempt’s original corrections.
 Quick review is unscored. Batches hold five tests and appear as tests become
 available. Separate 50-entry review decks in `ce/vocabulary/` are optional.
@@ -827,7 +845,7 @@ correction. Starting another practice keeps the previous one in **Historique**.
 Resume any unfinished practice from there, open a completed attempt’s corrections,
 or delete one session without changing bookmarks or manual completion.
 
-In practice and simulation, available audio starts two seconds after you open
+In practice and simulation, available audio starts one second after you open
 an unanswered question. Pressing Play first cancels the automatic start.
 If the browser blocks playback, tap Play. Autoplay never prepares a recording
 or opens a credit confirmation.
@@ -848,12 +866,25 @@ advance early with **Suivante**, but you can’t go back. **Terminer** opens
 the corrections and counts unanswered questions as zero. Practice and Quick
 review for that test become available again with practice progress unchanged.
 
-Listening simulations show the points for each original question number.
+**Pratique** and **Simulation** use the same weights for each original question number.
 Tests 1–7 use estimates based on the same scale shown in the recordings:
 Q1–4 earn 3 each, Q5–10 earn 9, Q11–19 earn 15, Q20–29 earn 21, Q30–35 earn
 26 and Q36–39 earn 33. Only correct answers earn points. The **Score indicatif**
 uses the questions saved with the attempt (699 points for all 39). It is not an
-official TCF score. The correct-answer count and percentage stay unweighted.
+official TCF score. **Pratique** shows the percentage of available points earned,
+rounded to the nearest whole percent, separately from the correct-answer count.
+Older practices missing answer records keep their original percentage without
+a point total or estimated level.
+**Simulation** keeps its percentage of correct answers.
+
+The CO table shows the latest completed practice, not the best score.
+For a full 39-question practice, the table, history and results also show an
+estimated level (≈) using the [TCF listening bands](https://www.france-education-international.fr/document/grilleniveauxtcf).
+The table colors all three values by weighted score: red below B1 (0–299),
+blue for B1 and lower B2 (300–449), and green from upper B2 (450–699).
+The 450 midpoint is a display choice, not a separate TCF level.
+Scores below 101 are shown as **A1 non atteint**. Shorter practices, including
+targeted retries, show the points available without a level or color.
 
 Apply migrations before running `import_content` to populate review topics.
 The one-time `0093_clean_listening_catalogue` migration permanently removes

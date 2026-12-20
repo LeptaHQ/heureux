@@ -29,7 +29,7 @@ from .comprehension import (
     comprehension_test_detail,
     comprehension_marker,
     comprehension_quick_review,
-    listening_session_delete,
+    comprehension_session_delete,
     listening_simulation,
 )
 from .dashboard import dashboard, expression_hub

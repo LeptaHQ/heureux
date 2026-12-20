@@ -281,6 +281,18 @@ urlpatterns = [
         name="comprehension_retry",
     ),
     path(
+        "comprehension/ecrite/tests/<slug:test_slug>/questions/<int:number>/marqueurs/",
+        views.comprehension_marker,
+        {"mode": "ecrite"},
+        name="comprehension_question_marker",
+    ),
+    path(
+        "comprehension/ecrite/tests/<slug:test_slug>/seances/supprimer/",
+        views.comprehension_session_delete,
+        {"mode": "ecrite"},
+        name="reading_session_delete",
+    ),
+    path(
         "comprehension/ecrite/tests/<slug:test_slug>/progression/",
         views.comprehension_test_completion,
         {"mode": "ecrite"},
@@ -385,7 +397,8 @@ urlpatterns = [
     ),
     path(
         "comprehension/orale/tests/<slug:test_slug>/seances/supprimer/",
-        views.listening_session_delete,
+        views.comprehension_session_delete,
+        {"mode": "orale"},
         name="listening_session_delete",
     ),
     path(

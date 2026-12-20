@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% load static %}
 {% block page_styles %}
-  <link rel="stylesheet" href="{% static 'study/css/listening.css' %}?v=31">
+  <link rel="stylesheet" href="{% static 'study/css/listening.css' %}?v=33">
 {% endblock %}
 {% block content %}
 <div class="ce-shell co{% if test_picker %} sim-page{% endif %}">
@@ -26,7 +26,7 @@
         <span>{{ test.title }}</span>
       {% endif %}
     {% else %}
-      <span>Compréhension orale</span>
+      <span>{{ mode_title }}</span>
     {% endif %}
     {% endif %}
   </nav>

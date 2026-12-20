@@ -37,33 +37,44 @@
   {% endif %}
   {% if show_steps %}{% include "study/comprehension/co/partials/steps.html" %}{% endif %}
   <div class="co-notebook">
-    {% include "study/comprehension/co/partials/transcript.html" %}
+    {% if listening %}
+      {% include "study/comprehension/co/partials/transcript.html" %}
+    {% else %}
+      <details>
+        <summary>Traduction anglaise</summary>
+        <div lang="en">
+          {{ question.passage_en|markdown_prose }}
+          <p><strong>Question {{ question.number }}.</strong> {{ question.prompt_en|markdown_inline }}</p>
+          {% for choice in choices %}<p><strong>{{ choice.letter }}.</strong> {{ choice.text_en|markdown_inline }}</p>{% endfor %}
+        </div>
+      </details>
+    {% endif %}
     <details>
-      <summary>{% if question.listening %}Autres choix et indices décisifs{% else %}Les autres choix{% endif %}</summary>
+      <summary>{% if notebook %}Autres choix et indices décisifs{% else %}Les autres choix{% endif %}</summary>
       <div lang="en">
-        {% if question.listening %}<h3 class="eyebrow" lang="fr">Les autres choix</h3>{% endif %}
+        {% if notebook %}<h3 class="eyebrow" lang="fr">Les autres choix</h3>{% endif %}
         {% for choice in choices %}
           {% if not choice.is_correct and choice.letter != selected_letter %}
             <p><strong>{{ choice.letter }}.</strong> {{ choice.rationale|markdown_inline }}</p>
           {% endif %}
         {% endfor %}
       </div>
-      {% if question.listening %}
+      {% if notebook %}
         <div>
           <h3 class="eyebrow">Indices décisifs</h3>
-          <p lang="fr">{{ question.listening.clues|markdown_inline }}</p>
-          <p lang="en">{{ question.listening.tip|markdown_inline }}</p>
+          <p lang="fr">{{ notebook.clues|markdown_inline }}</p>
+          <p lang="en">{{ notebook.tip|markdown_inline }}</p>
         </div>
       {% endif %}
     </details>
-    {% if question.listening %}
+    {% if notebook %}
       <details>
         <summary>Vocabulaire et expressions</summary>
-        <div lang="en">{{ question.listening.vocabulary|markdown }}</div>
+        <div lang="en">{{ notebook.vocabulary|markdown }}</div>
       </details>
       <details>
-        <summary>Astuces d’écoute</summary>
-        <div lang="en">{{ question.listening.strategies|markdown }}</div>
+        <summary>{{ listening|yesno:"Astuces d’écoute,Astuces de lecture" }}</summary>
+        <div lang="en">{{ notebook.strategies|markdown }}</div>
       </details>
     {% endif %}
   </div>

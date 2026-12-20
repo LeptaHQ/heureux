@@ -1,0 +1,20 @@
+{% load static study_markdown %}
+<div class="ce-document" lang="fr">
+  {% if question.reading.image %}
+    {% static question.reading.image as card_url %}
+    <a class="ce-reading-card" href="{{ card_url }}" target="_blank" rel="noopener" title="Agrandir le document (nouvel onglet)">
+      <img src="{{ card_url }}" alt="{% if review %}{{ question.reading.image_alt }}{% else %}Document de la question {{ question.number }}{% endif %}"{% if lazy %} loading="lazy"{% endif %}>
+      {% if review and question.reading.evidence %}
+        <svg viewBox="0 0 1320 {{ question.reading.evidence.height }}" aria-hidden="true">
+          {% for x, y, width, height in question.reading.evidence.rects %}
+            <rect x="{{ x }}" y="{{ y }}" width="{{ width }}" height="{{ height }}" rx="6"/>
+          {% endfor %}
+        </svg>
+      {% endif %}
+      <span class="sr-only">Agrandir le document (nouvel onglet)</span>
+    </a>
+  {% else %}
+    <div>{{ question.passage_fr|linebreaksbr }}</div>
+  {% endif %}
+  <p><strong>{{ question.prompt_fr|markdown_inline }}</strong></p>
+</div>

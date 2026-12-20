@@ -3,7 +3,7 @@
   class="comprehension-completion-check{% if target.explicitly_completed %} is-complete{% endif %}"
   method="post"
   {% if row_question %}
-  action="{% url 'study:comprehension_oral_question_marker' test.slug row_question.number %}"
+  action="{% url test.question_marker_route test.slug row_question.number %}"
   data-comprehension-question-completion="{{ row_question.pk }}"
   data-comprehension-parent="{{ test.pk }}"
   {% else %}
@@ -13,7 +13,7 @@
   {% endif %}
   {% if refresh %}data-comprehension-completion-refresh="true"{% endif %}>
   {% csrf_token %}
-  {% if test.mode == "orale" %}<input type="hidden" name="next" value="{{ request.get_full_path }}">{% endif %}
+  <input type="hidden" name="next" value="{{ request.get_full_path }}">
   <input
     type="hidden"
     name="completed"

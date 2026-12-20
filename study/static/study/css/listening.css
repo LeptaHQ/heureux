@@ -257,6 +257,26 @@
 .co .eo3-speed__button { min-height: 48px; }
 .co .eo3-speed__menu button { min-height: 40px; }
 .co-answer, .co-feedback { margin-top: 1rem; }
+.ce-document { min-width: 0; line-height: 1.5; }
+.ce-document p { margin: .9rem 0 0; font-size: 1.1rem; }
+.ce-reading-card {
+  display: block;
+  position: relative;
+  max-width: 46rem;
+  margin-inline: auto;
+  cursor: zoom-in;
+  isolation: isolate;
+}
+.ce-reading-card img { display: block; width: 100%; height: auto; }
+.ce-reading-card svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: #92efab;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
 .co-answer[aria-busy] button { cursor: progress; opacity: .65; }
 .co-answer[aria-busy] .is-pending { opacity: 1; outline: 2px solid currentColor; }
 .co-choices { display: grid; gap: .55rem; }

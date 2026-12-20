@@ -1,0 +1,16 @@
+{
+  "4": {"card": "562066451094fb68ec81.webp", "answer": "D", "height": 738, "rects": [[356, 230, 264, 53], [74, 295, 332, 53]]},
+  "6": {"card": "b06b4f09ebb3c89bf0a5.webp", "answer": "D", "height": 589, "rects": [[245, 341, 341, 53]]},
+  "8": {"card": "8c6e0077c5a1cbcb0731.webp", "answer": "C", "height": 686, "rects": [[74, 308, 829, 53]]},
+  "9": {"card": "8db1dad26178258cc62c.webp", "answer": "A", "height": 818, "rects": [[1110, 478, 44, 53], [74, 543, 909, 53]]},
+  "11": {"card": "54c894b791fd98c53cf0.webp", "answer": "B", "height": 352, "rects": [[332, 61, 167, 64], [74, 139, 383, 64]]},
+  "16": {"card": "6dc4b6d6a137f3cbe9b2.webp", "answer": "A", "height": 921, "rects": [[319, 738, 771, 53]]},
+  "17": {"card": "7d286b1515a7d96a201f.webp", "answer": "D", "height": 843, "rects": [[398, 139, 303, 64], [74, 217, 472, 64]]},
+  "18": {"card": "fc8db78c727b483e57bb.webp", "answer": "B", "height": 1104, "rects": [[234, 504, 822, 53]]},
+  "19": {"card": "2d8fbf1d99aad0c2ce11.webp", "answer": "B", "height": 699, "rects": [[336, 321, 883, 53], [74, 386, 69, 53]]},
+  "21": {"card": "7ed15f8c94ff4a986f3e.webp", "answer": "A", "height": 920, "rects": [[966, 477, 254, 53], [74, 542, 450, 53]]},
+  "26": {"card": "b7d027769283d465495e.webp", "answer": "C", "height": 1252, "rects": [[74, 425, 424, 53]]},
+  "29": {"card": "e2ba607fbdedf0cd0991.webp", "answer": "B", "height": 1213, "rects": [[390, 841, 803, 53], [74, 906, 339, 53]]},
+  "34": {"card": "9598d748d847de12252f.webp", "answer": "B", "height": 1083, "rects": [[952, 581, 216, 53], [74, 646, 335, 53]]},
+  "35": {"card": "8dcd95eca8f4df1cd105.webp", "answer": "D", "height": 855, "rects": [[444, 737, 784, 53]]}
+}

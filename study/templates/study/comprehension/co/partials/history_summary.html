@@ -1,6 +1,8 @@
 <time datetime="{{ attempt.started_at|date:'c' }}">{{ attempt.started_at|date:"j M Y · H:i" }}</time>
 <span>
-  {% if attempt.status == "completed" %}
+  {% if item.practice_score %}
+    {{ attempt.score }}/{{ attempt.total_questions }} · {% include "study/comprehension/co/partials/practice_score.html" with score=item.practice_score only %}
+  {% elif attempt.status == "completed" %}
     {{ attempt.score }}/{{ attempt.total_questions }} · {{ attempt.percentage }} %
   {% else %}
     {% if attempt.status == "in_progress" %}En cours{% else %}En pause{% endif %} · {{ attempt.answer_total }}/{{ attempt.total_questions }}

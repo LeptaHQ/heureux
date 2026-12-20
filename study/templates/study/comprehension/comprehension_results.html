@@ -1,12 +1,12 @@
 {% extends "base.html" %}
-{% load static study_markdown %}
+{% load static %}
 {% block page_styles %}
-  {% if test.mode == 'orale' %}<link rel="stylesheet" href="{% static 'study/css/listening.css' %}?v=31">{% endif %}
+  <link rel="stylesheet" href="{% static 'study/css/listening.css' %}?v=33">
 {% endblock %}
 {% block title %}Résultats · {{ test.title }} · {{ test.mode_title }} · Heureux{% endblock %}
 
 {% block content %}
-<div class="ce-shell ce-results{% if test.mode == 'orale' %} co{% endif %}">
+<div class="ce-shell ce-results co">
   <nav class="ce-breadcrumb" aria-label="Fil d’Ariane">
     {% if attempt.is_simulation %}
     <a href="{% url 'study:simulation' %}">Simulation</a>
@@ -38,9 +38,10 @@
     </div>
     <div class="ce-results-hero__copy">
       <h1>{{ test.title }}</h1>
-      <p>{% if attempt.is_simulation %}Simulation terminée{% elif is_error_practice %}Entraînement ciblé terminé{% else %}Tentative terminée{% endif %} · <b>{{ attempt.percentage }} %</b></p>
+      <p>{% if attempt.is_simulation %}Simulation terminée{% elif is_error_practice %}Entraînement ciblé terminé{% else %}Tentative terminée{% endif %} · <b>{{ percentage }} %</b></p>
       <div class="ce-results-hero__facts">
-        {% if attempt.is_simulation %}<span>Score indicatif : <b>{{ earned_points }}/{{ total_points }} pts</b></span>{% endif %}
+        {% if total_points %}<span>Score indicatif : <b>{{ earned_points }}/{{ total_points }} pts</b></span>{% endif %}
+        {% if estimated_level %}<span>Niveau estimé : <b>{{ estimated_level }}</b></span>{% endif %}
         <span class="is-correct"><b>{{ attempt.score }}</b> bonne{{ attempt.score|pluralize }} réponse{{ attempt.score|pluralize }}</span>
         <span class="is-wrong"><b>{{ wrong_count }}</b> à revoir{% if unanswered_count %}, dont {{ unanswered_count }} sans réponse{% elif revealed_count %}, dont {{ revealed_count }} réponse{{ revealed_count|pluralize }} consultée{{ revealed_count|pluralize }}{% endif %}</span>
         <span>Tentative du <b>{{ attempt.completed_at|date:"j M Y" }}</b></span>
@@ -73,7 +74,7 @@
           {% endif %}
           <form method="post" action="{% url test.start_route test.slug %}">
             {% csrf_token %}
-            <input type="hidden" name="action" value="{% if test.mode == 'orale' %}restart{% else %}continue{% endif %}">
+            <input type="hidden" name="action" value="restart">
             {% include "study/shared/partials/destination_link.html" with submit=True title="Refaire le test" description="Reprendre toutes les questions dans l’ordre." icon="reset" tone="simulation" only %}
           </form>
         {% endif %}
@@ -97,7 +98,6 @@
   <section class="ce-results-map" aria-labelledby="ce-results-map-title">
     <div class="ce-results-map__head">
       <div>
-        {% if test.mode != 'orale' %}<p class="eyebrow">Vue d’ensemble</p>{% endif %}
         <h2 id="ce-results-map-title">Réponses</h2>
       </div>
       <div class="ce-results-map__legend" aria-label="Résumé des réponses">
@@ -125,9 +125,7 @@
   <section class="ce-review-list" aria-labelledby="ce-review-title">
     <div class="ce-section-heading">
       <div>
-        {% if test.mode != 'orale' %}<p class="eyebrow">Question par question</p>{% endif %}
         <h2 id="ce-review-title">Correction détaillée</h2>
-        {% if test.mode != 'orale' %}<p>Ouvrez une question pour revoir le document, vos choix et les explications.</p>{% endif %}
       </div>
     </div>
 
@@ -135,80 +133,20 @@
       <details class="ce-review-item{% if item.answer.is_correct %} is-correct{% else %} is-wrong{% endif %}{% if item.is_to_study %} is-to-study{% endif %}" id="question-{{ item.question.number }}" data-question-study-row="{{ item.study_marker.question_id }}">
         <summary>
           <span class="ce-review-item__number">{{ item.question.number }}</span>
-          <span class="ce-review-item__prompt">{{ item.question.listening.title|default:item.question.prompt_fr }}{% if item.points %} · <small>{% if item.answer.is_correct %}{{ item.points }}{% else %}0{% endif %}/{{ item.points }} pts</small>{% endif %}</span>
+          <span class="ce-review-item__prompt">{{ item.notebook.title|default:item.question.prompt_fr }}{% if item.points %} · <small>{% if item.answer.is_correct %}{{ item.points }}{% else %}0{% endif %}/{{ item.points }} pts</small>{% endif %}</span>
           <span class="ce-review-item__status">
             <span class="question-study-badge">{{ test.bookmark_label|capfirst }}</span>
             {% if not item.answer %}Sans réponse{% elif item.answer.is_correct %}Correcte <b>{% include "study/shared/partials/ui_icon.html" with name="check" only %}</b>{% elif not item.selected_letter %}Consultée <b>{% include "study/shared/partials/ui_icon.html" with name="eye" only %}</b>{% else %}À revoir <b>{% include "study/shared/partials/ui_icon.html" with name="x" only %}</b>{% endif %}
           </span>
         </summary>
         <div class="ce-review-item__body">
-          {% if test.mode == "orale" %}
+          {% if listening %}
             {% include "study/comprehension/co/partials/recording.html" with question=item.question choices=item.choices listening_audio=item.listening_audio request=request only %}
-            {% include "study/comprehension/partials/comprehension_question_study_form.html" with csrf_token=csrf_token marker=item.study_marker next_url=request.get_full_path variant="quiz" only %}
-            {% include "study/comprehension/co/partials/correction.html" with question=item.question answer=item.answer selected_letter=item.selected_letter choices=item.choices correct_choice=item.correct_choice %}
           {% else %}
-          <div class="ce-review-item__actions">
-            {% include "study/comprehension/partials/comprehension_question_study_form.html" with csrf_token=csrf_token marker=item.study_marker next_url=request.get_full_path variant="review" show_text=True only %}
-          </div>
-          <div class="ce-review-item__passage">{{ item.question.passage_fr|linebreaksbr }}</div>
-          <div class="ce-review-item__choices">
-            {% for choice in item.choices %}
-              <div class="{% if choice.is_correct %}is-correct{% elif choice.letter == item.selected_letter %}is-wrong{% endif %}">
-                <span>{{ choice.letter }}</span>
-                <p>{{ choice.text_fr }}</p>
-                {% if choice.is_correct %}<b>Bonne réponse</b>{% elif choice.letter == item.selected_letter %}<b>Votre choix</b>{% endif %}
-              </div>
-            {% endfor %}
-          </div>
-
-          {% if item.question.correct_explanation %}
-            <details class="ce-rationales ce-rationales--explanation" open>
-              <summary><span aria-hidden="true">EN</span> Explication en anglais</summary>
-              <div>
-                <div class="ce-review-item__explanation">
-                  <h3>Explication</h3>
-                  <p>{{ item.question.correct_explanation|markdown_inline }}</p>
-                </div>
-              </div>
-            </details>
+            {% include "study/comprehension/ce/card.html" with question=item.question review=True lazy=True only %}
           {% endif %}
-
-          <details class="ce-rationales">
-            <summary>Voir les autres explications en anglais</summary>
-            <div>
-              {% for choice in item.choices %}
-                {% if not choice.is_correct and choice.rationale %}
-                  <article{% if choice.letter == item.selected_letter %} class="is-selected"{% endif %}>
-                    <span>{{ choice.letter }}</span>
-                    <p>{{ choice.rationale|markdown_inline }}</p>
-                  </article>
-                {% endif %}
-              {% endfor %}
-            </div>
-          </details>
-
-          <details class="ce-translation">
-            <summary><span aria-hidden="true">EN</span> Voir la traduction anglaise</summary>
-            <div class="ce-translation__body">
-              {% if item.question.passage_en %}
-                <section>
-                  <small>{{ test.source_label }}</small>
-                  <p>{{ item.question.passage_en|linebreaksbr }}</p>
-                </section>
-              {% endif %}
-              <section>
-                <small>Question</small>
-                <p><strong>{{ item.question.prompt_en }}</strong></p>
-                <ol class="ce-translation__choices">
-                  {% for choice in item.choices %}
-                    <li><span>{{ choice.letter }}</span>{{ choice.text_en }}</li>
-                  {% endfor %}
-                </ol>
-              </section>
-            </div>
-          </details>
-          {% include "study/comprehension/ce/notebook.html" with reading=item.question.reading only %}
-          {% endif %}
+          {% include "study/comprehension/partials/comprehension_question_study_form.html" with csrf_token=csrf_token marker=item.study_marker next_url=request.get_full_path variant="quiz" only %}
+          {% include "study/comprehension/co/partials/correction.html" with question=item.question notebook=item.notebook answer=item.answer selected_letter=item.selected_letter choices=item.choices correct_choice=item.correct_choice %}
         </div>
       </details>
     {% endfor %}

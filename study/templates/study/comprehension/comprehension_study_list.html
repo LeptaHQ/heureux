@@ -2,7 +2,7 @@
 {% block title %}Questions {{ bookmark.label }} · {{ mode_title }} · Heureux{% endblock %}
 
 {% block content %}
-<div class="ce-shell ce-study-library{% if mode == 'orale' %} co{% endif %}">
+<div class="ce-shell ce-study-library co">
   <nav class="ce-breadcrumb" aria-label="Fil d’Ariane">
     <a href="{% url 'study:dashboard' %}">Accueil</a>
     <span aria-hidden="true">›</span>
@@ -15,13 +15,8 @@
 
   <header class="ce-library-hero">
     <div class="ce-library-hero__copy">
-      {% if mode != "orale" %}<p class="eyebrow">{{ mode_title }}</p>{% endif %}
       <h1>Questions {{ bookmark.label }}</h1>
-      {% if mode == "orale" %}
-        {% if groups %}<p class="ce-study-library__intro">Retirer un test ne supprime pas vos marques individuelles.</p>{% endif %}
-      {% else %}
-        <p class="ce-study-library__intro">Les questions que vous marquez « À étudier » restent ici jusqu’à ce que vous les retiriez, quelle que soit votre réponse ou l’avancement du test.</p>
-      {% endif %}
+      {% if groups %}<p class="ce-study-library__intro">Retirer un test ne supprime pas vos marques individuelles.</p>{% endif %}
       <div class="ce-library-hero__actions">
         <a class="btn" href="{% url overview_route %}">Retour aux tests</a>
       </div>
@@ -44,7 +39,6 @@
         <section class="ce-study-library__group" aria-labelledby="study-group-{{ group.test.pk }}">
           <div class="ce-section-heading">
             <div>
-              {% if mode != "orale" %}<p class="eyebrow">Test {{ group.test.number|stringformat:"02d" }}</p>{% endif %}
               <h2 id="study-group-{{ group.test.pk }}">
                 {% if group.test_url %}
                   <a href="{{ group.test_url }}">{{ group.test.title }}</a>
@@ -62,16 +56,9 @@
           <div class="qlist ce-study-library__list">
             {% for item in group.items %}
               <article class="qrow ce-study-library__row{% if item.is_available %} comprehension-progress-row{% endif %} is-to-study" data-question-study-row="{{ item.question.pk }}">
-                {% if mode != "orale" %}<span class="qrow__num">{{ item.question.number }}</span>{% endif %}
                 <span class="qrow__text">
-                  {% if mode == 'orale' %}
-                    <strong>Question {{ item.question.number }}</strong>
-                  {% else %}
-                    <strong>{{ item.question.prompt_fr }}</strong>
-                    <small>{{ item.question.passage_fr|truncatechars:140 }}</small>
-                  {% endif %}
+                  <strong>Question {{ item.question.number }}</strong>
                   <span class="ce-study-library__meta">
-                    {% if mode != "orale" %}<span class="question-study-badge">{{ bookmark.label|capfirst }}</span>{% endif %}
                     <span>Marquée le {{ item.created_at|date:"j M Y" }}</span>
                     {% if not item.is_available %}<span class="ce-study-library__unavailable">Indisponible</span>{% endif %}
                   </span>
@@ -84,7 +71,7 @@
                 </span>
                 {% if item.is_available %}
                   <a class="comprehension-row-hit-area" href="{{ item.study_url }}">
-                    <span class="sr-only">Étudier la question {{ item.question.number }}{% if mode != 'orale' %} : {{ item.question.prompt_fr }}{% endif %}</span>
+                    <span class="sr-only">Étudier la question {{ item.question.number }}</span>
                   </a>
                 {% endif %}
               </article>

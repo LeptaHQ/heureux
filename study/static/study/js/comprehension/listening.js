@@ -8,7 +8,7 @@
     let pending;
     const schedule = () => {
       window.clearTimeout(pending);
-      if (!document.hidden) pending = window.setTimeout(() => play.click(), 2000);
+      if (!document.hidden) pending = window.setTimeout(() => play.click(), 1000);
     };
     const cancel = () => {
       window.clearTimeout(pending);
@@ -123,13 +123,16 @@
       const heading = page.querySelector(".co-sheet h1");
       const progress = document.querySelector(".co-position");
       const updated = page.querySelector(".co-position");
-      if (!feedback || !heading || (progress && !updated)) throw new Error();
+      const card = document.querySelector(".ce-document");
+      const reviewed = page.querySelector(".ce-document");
+      if (!feedback || !heading || (progress && !updated) || (card && !reviewed)) throw new Error();
 
       const correction = response.headers.get("Content-Location");
       if (correction || response.redirected) history.replaceState(history.state, "", correction || response.url);
       document.querySelector("[data-co-audio-stop]:enabled")?.click();
       document.title = page.title;
       document.querySelector(".co-sheet h1").replaceWith(heading);
+      if (card) card.replaceWith(reviewed);
       if (progress) {
         progress.replaceWith(updated);
         // The next unanswered question and completed-attempt URLs can change after a choice.

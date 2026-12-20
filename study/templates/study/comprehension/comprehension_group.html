@@ -2,7 +2,7 @@
 {% block title %}{{ group_label }} {{ group.number }} · {{ mode_label }} · Heureux{% endblock %}
 
 {% block content %}
-<div class="ce-shell ce-group-page{% if listening %} co{% endif %}">
+<div class="ce-shell ce-group-page co">
   <nav class="ce-breadcrumb" aria-label="Fil d’Ariane">
     <a href="{% url 'study:dashboard' %}">Accueil</a>
     <span aria-hidden="true">›</span>

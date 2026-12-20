@@ -1,0 +1,20 @@
+{% extends "study/comprehension/co/base.html" %}
+{% block title %}{{ mode_title }} · Heureux{% endblock %}
+{% block listening %}
+  <header class="co-heading">
+    <h1>{{ mode_title }}</h1>
+    <div class="co-actions">
+      {% if has_vocabulary %}<a class="btn" href="{% url vocabulary_route %}">Vocabulaire des tests</a>{% endif %}
+      <a class="btn" href="{{ study_list_url }}">
+        {% include "study/shared/partials/ui_icon.html" with name="bookmark" only %}
+        Questions {{ bookmark.label }} <span data-question-study-mode-count="{{ mode }}">{{ study_marked_count }}</span>
+      </a>
+    </div>
+  </header>
+  {% if groups %}
+    {% include "study/shared/partials/collection_view_toggle.html" %}
+    {% include "study/comprehension/partials/comprehension_batch_collection.html" with groups=groups batch_icon=listening|yesno:"headphones,book-open" %}
+  {% else %}
+    <p class="empty">Aucun test disponible.</p>
+  {% endif %}
+{% endblock %}

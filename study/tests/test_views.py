@@ -251,12 +251,8 @@ class PWATests(TestCase):
         comprehension_pages = (
             "comprehension/comprehension_group.html",
             "comprehension/co/base.html",
-            "comprehension/ce/comprehension_overview.html",
-            "comprehension/comprehension_question.html",
-            "comprehension/comprehension_question_study.html",
             "comprehension/comprehension_results.html",
             "comprehension/comprehension_study_list.html",
-            "comprehension/comprehension_test.html",
         )
         for path in comprehension_pages:
             with self.subTest(path=path):

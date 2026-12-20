@@ -1,0 +1,12 @@
+{
+  "4": {"card": "93e1b912408f57436712.webp", "answer": "D", "height": 911, "rects": [[461, 322, 696, 53], [74, 387, 244, 53]]},
+  "6": {"card": "f0cb1816397e9fe60c30.webp", "answer": "C", "height": 806, "rects": [[278, 466, 793, 53]]},
+  "7": {"card": "3be694fbf54dbfed19ea.webp", "answer": "B", "height": 695, "rects": [[74, 160, 705, 53], [74, 225, 181, 53]]},
+  "10": {"card": "14b69958b598b4bdd32b.webp", "answer": "C", "height": 374, "rects": [[948, 126, 199, 53], [74, 191, 257, 53]]},
+  "11": {"card": "11da03879a893a68a7b5.webp", "answer": "A", "height": 569, "rects": [[317, 256, 518, 53], [74, 321, 249, 53]]},
+  "13": {"card": "5f187b0e66f3090f833b.webp", "answer": "C", "height": 1078, "rects": [[1010, 386, 182, 53], [74, 451, 259, 53]]},
+  "15": {"card": "a1f7a23d2640f8cce044.webp", "answer": "C", "height": 791, "rects": [[457, 478, 300, 53]]},
+  "17": {"card": "e4deeeab1c5dc317d51f.webp", "answer": "B", "height": 688, "rects": [[74, 386, 468, 53]]},
+  "18": {"card": "e9ac839340a9a5fedc23.webp", "answer": "C", "height": 674, "rects": [[978, 166, 63, 53], [74, 231, 1114, 53]]},
+  "20": {"card": "6bb0c4253d84d4275b16.webp", "answer": "A", "height": 790, "rects": [[1026, 477, 70, 53], [74, 542, 364, 53]]}
+}

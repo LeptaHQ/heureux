@@ -1,0 +1,22 @@
+{
+  "3": {"card": "63d70a8ad02fd3369631.webp", "answer": "C", "height": 591, "rects": [[74, 303, 333, 59], [74, 375, 452, 59]]},
+  "5": {"card": "1d344b86271327d328e1.webp", "answer": "B", "height": 715, "rects": [[880, 375, 356, 53], [74, 440, 344, 53]]},
+  "6": {"card": "4935a673b584b197fe0b.webp", "answer": "B", "height": 806, "rects": [[754, 623, 200, 53], [74, 688, 404, 53]]},
+  "7": {"card": "312ddbfda1e67df0e0d0.webp", "answer": "D", "height": 787, "rects": [[339, 225, 394, 53]]},
+  "8": {"card": "c8352d66c0cf5d9e4c36.webp", "answer": "D", "height": 439, "rects": [[74, 126, 697, 53]]},
+  "9": {"card": "9b2d4eda320c565c1d59.webp", "answer": "D", "height": 439, "rects": [[683, 126, 133, 53], [74, 191, 158, 53]]},
+  "10": {"card": "3c25f1ecde814208603a.webp", "answer": "A", "height": 544, "rects": [[457, 231, 300, 53], [74, 296, 652, 53]]},
+  "11": {"card": "1539b84b4491ae94c7b5.webp", "answer": "A", "height": 596, "rects": [[901, 348, 334, 53]]},
+  "12": {"card": "3e1a9e6de029a7402fbc.webp", "answer": "D", "height": 948, "rects": [[548, 321, 576, 53]]},
+  "13": {"card": "22fa262a077fc13d9cbb.webp", "answer": "A", "height": 661, "rects": [[379, 413, 859, 53], [74, 478, 156, 53]]},
+  "14": {"card": "19c08888ce5b2b869ccc.webp", "answer": "C", "height": 791, "rects": [[74, 478, 248, 53], [74, 608, 429, 53]]},
+  "16": {"card": "353806e595e64dddff3f.webp", "answer": "A", "height": 695, "rects": [[349, 225, 391, 53], [74, 290, 118, 53]]},
+  "17": {"card": "e02c6ff51c38d2b9054f.webp", "answer": "B", "height": 948, "rects": [[498, 126, 242, 53], [74, 191, 111, 53]]},
+  "18": {"card": "e5d6cdba9b2a518c0c6f.webp", "answer": "D", "height": 1051, "rects": [[555, 516, 403, 53]]},
+  "19": {"card": "c322a0c81b22870a548f.webp", "answer": "C", "height": 504, "rects": [[74, 126, 290, 53]]},
+  "20": {"card": "479090cc01fa98eb5330.webp", "answer": "B", "height": 1116, "rects": [[109, 256, 599, 53], [74, 321, 158, 53], [826, 933, 398, 53]]},
+  "21": {"card": "1beee5cb492e7f8c4367.webp", "answer": "A", "height": 790, "rects": [[1026, 477, 70, 53], [74, 542, 364, 53]]},
+  "22": {"card": "4dacf76880b68d5bf5f0.webp", "answer": "D", "height": 1078, "rects": [[986, 321, 50, 53], [74, 386, 738, 53]]},
+  "23": {"card": "58a8d2b58254527b484d.webp", "answer": "A", "height": 634, "rects": [[74, 516, 958, 53]]},
+  "24": {"card": "c63fd7450554fd080e03.webp", "answer": "A", "height": 1170, "rects": [[271, 61, 514, 53], [420, 570, 502, 53]]}
+}

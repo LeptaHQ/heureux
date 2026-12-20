@@ -1414,9 +1414,6 @@ class ComprehensionAnswer(models.Model):
         if self.question_id and self.selected_choice_id:
             if self.selected_choice.question_id != self.question_id:
                 raise ValidationError("The choice does not belong to this question.")
-        if self.attempt_id and not self.selected_choice_id:
-            if self.attempt.test.mode != ComprehensionMode.ORALE:
-                raise ValidationError("A written answer requires a choice.")
 
     @property
     def selected_letter(self) -> str:

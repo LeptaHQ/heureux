@@ -10,7 +10,7 @@ Parameters:
   csrf_token — required because this partial is included with ``only``.
   marker    — payload built by _comprehension_study_marker() in the views.
   next_url  — same-origin path to return to when JavaScript is unavailable.
-  variant   — optional layout modifier ("row", "side", "quiz", "review", "list").
+  variant   — optional layout modifier ("row", "quiz", "list").
   show_text — render the visible action label beside the icon.
 {% endcomment %}
 <form
@@ -24,7 +24,7 @@ Parameters:
   data-bookmark-label="{{ marker.labels.label }}"
   data-bookmark-add="{{ marker.labels.add }}"
   data-bookmark-remove="{{ marker.labels.remove }}"
-  {% if parent_id %}data-retry-parent="listening-test:{{ parent_id }}"{% endif %}
+  {% if retry_parent %}data-retry-parent="{{ retry_parent }}"{% endif %}
   {% if variant == "list" %}data-question-study-refresh="true"{% endif %}>
   {% csrf_token %}
   <input type="hidden" name="next" value="{{ next_url }}">

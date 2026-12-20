@@ -863,7 +863,7 @@ class ListeningPageBudgetTests(QueryBudgetTestCase):
             self.assertIn("content_snapshot", attempt.get_deferred_fields())
             self.assertEqual([q["number"] for q in attempt.question_page if "choices" in q], [1])
 
-    def test_history_pages_are_bounded_and_do_not_determine_the_active_or_best_attempt(self):
+    def test_history_pages_are_bounded_and_do_not_determine_the_active_or_latest_attempt(self):
         self.client.post(reverse("study:comprehension_oral_start", args=[self.full.slug]))
         active = self.full.attempts.get()
         now = timezone.now()
@@ -894,10 +894,10 @@ class ListeningPageBudgetTests(QueryBudgetTestCase):
                 if url == detail:
                     self.assertEqual(test.active_attempt, active)
                     self.assertEqual(test.latest_attempt, short)
-                    self.assertEqual(test.best_attempt, history[0])
+                    self.assertNotIn(history[0], test.user_attempts)
                     if connection.vendor == "postgresql":
                         self.assertIn("content_snapshot", test.active_attempt.get_deferred_fields())
-                self.assertLessEqual(len(test.user_attempts), 3)
+                self.assertLessEqual(len(test.user_attempts), 2)
 
 
 class ComprehensionTestDetailScopeTests(TestCase):

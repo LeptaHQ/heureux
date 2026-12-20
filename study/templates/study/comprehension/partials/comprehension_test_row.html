@@ -50,16 +50,21 @@ by the written and oral comprehension pages.
       {% if test and not test.is_active or test and not test.is_published and test.is_accessible %}
         <span class="ce-group-test-row__progress-copy">
           {% if not test.is_active %}Archivé{% else %}Indisponible{% endif %}
-          {% if test.user_attempts %} · {{ test.completed_attempts|length }} tentative{{ test.completed_attempts|length|pluralize }}{% endif %}
         </span>
       {% elif test.active_simulation %}
         <span class="ce-group-test-row__progress-copy">Simulation · {{ test.active_simulation.current_question|stringformat:"02d" }}</span>
       {% elif test.resume_attempt %}
         <span class="ce-group-test-row__progress-copy">{{ test.active_answered_count }}/{{ test.attempt_question_count }}</span>
         <progress class="ce-group-test-row__progress" value="{{ test.active_answered_count }}" max="{{ test.attempt_question_count }}" aria-label="Progression : {{ test.active_answered_count }} sur {{ test.attempt_question_count }} questions"></progress>
-      {% elif test.best_attempt %}
-        <span class="ce-group-test-row__progress-copy">Meilleur score · <strong>{{ test.best_attempt.percentage }} %</strong></span>
-      {% elif not test.is_accessible or test.mode != "orale" %}
+      {% elif listening and test.practice_score %}
+        <span class="ce-group-test-row__progress-copy">
+          <strong{% if test.practice_score.band %} class="co-score--{{ test.practice_score.band }}"{% endif %}>
+            {% include "study/comprehension/co/partials/practice_score.html" with score=test.practice_score only %}
+          </strong>
+        </span>
+      {% elif test.latest_attempt %}
+        <span class="ce-group-test-row__progress-copy"><strong>{{ test.latest_attempt.percentage }} %</strong></span>
+      {% elif not test.is_accessible %}
         <span class="table-cell-empty" aria-label="Aucune donnée">—</span>
       {% endif %}
     </div>

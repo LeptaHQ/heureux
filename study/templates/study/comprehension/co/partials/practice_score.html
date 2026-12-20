@@ -1,0 +1,8 @@
+{{ score.percentage }} %
+{% if score.total %}· {{ score.earned }}/{{ score.total }}{% endif %}
+{% if score.level %}
+  · <span title="Niveau estimé">
+    <span class="sr-only">Niveau estimé : {{ score.level }}</span>
+    <span aria-hidden="true">{% if score.level == "A1 non atteint" %}&lt; A1{% else %}≈ {{ score.level }}{% endif %}</span>
+  </span>
+{% endif %}

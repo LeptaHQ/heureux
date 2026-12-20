@@ -72,7 +72,7 @@
       var resize = new ResizeObserver(function () {
         var bar = session.querySelector(".co-position--exam, [data-co-audio-reader]");
         root.style.setProperty("--co-nav-height", nav.offsetHeight + "px");
-        root.style.setProperty("--co-bar-height", bar.offsetHeight + "px");
+        root.style.setProperty("--co-bar-height", (bar ? bar.offsetHeight : 0) + "px");
       });
       resize.observe(nav);
       resize.observe(session);
@@ -92,7 +92,7 @@
   var paragraphSelector =
     ".tache-two-consigne p, .markdown-prose p, .markdown-prose li, .ee-source-doc p, .spine-text, " +
     ".arg__idea, .arg__part, [data-tache-two-question], .eo2-dialogue__boundary, .eo2-personal-boundary, " +
-    ".formulation-teaching dd, .ce-study-choice, .learn-content-section > p, .learn-key-points li, " +
+    ".formulation-teaching dd, .learn-content-section > p, .learn-key-points li, " +
     ".learn-example, .learn-mistake, .offline-document .arg > p";
   var pending = 0;
 

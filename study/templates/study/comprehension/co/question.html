@@ -1,8 +1,8 @@
 {% extends feedback_template|default:"study/comprehension/co/base.html" %}
 {% load static %}
-{% block title %}{% if answer and question.listening.title %}{{ question.listening.title }}{% else %}Question {{ question.number }}{% endif %} · {{ test.title }} · Compréhension orale · Heureux{% endblock %}
+{% block title %}{% if answer and notebook.title %}{{ notebook.title }}{% else %}Question {{ question.number }}{% endif %} · {{ test.title }} · {{ test.mode_title }} · Heureux{% endblock %}
 {% block listening %}
-  <div class="co-session"{% if attempt and not answer %} data-co-autoplay{% endif %}>
+  <div class="co-session"{% if listening and attempt and not answer %} data-co-autoplay{% endif %}>
     {% if simulation %}
       <div class="co-position co-position--exam">
         <div>
@@ -30,7 +30,7 @@
                class="{% if item.is_answered %}is-answered{% endif %}{% if item.is_to_study %} is-to-study{% endif %}"
                data-question-study-map="{{ item.question_id }}"
                data-question-study-base-label="Question {{ item.number }}{% if item.is_answered %}, terminée{% endif %}"
-               aria-label="Question {{ item.number }}{% if item.is_answered %}, terminée{% endif %}{% if item.is_to_study %}, à refaire{% endif %}"{% if item.is_current %} aria-current="step"{% endif %}>{{ item.number }}</a>
+               aria-label="Question {{ item.number }}{% if item.is_answered %}, terminée{% endif %}{% if item.is_to_study %}, {{ test.bookmark_label }}{% endif %}"{% if item.is_current %} aria-current="step"{% endif %}>{{ item.number }}</a>
           {% endfor %}
         </div>
       </nav>
@@ -38,20 +38,22 @@
     <article class="co-sheet" data-question-study-row="{{ study_marker.question_id }}">
       <header class="co-heading">
         <div>
-          {% if simulation %}
-            <p class="eyebrow">{{ position }} sur {{ total_questions }} · {{ question_points }} pts</p>
-          {% elif not attempt %}
-            <p class="eyebrow">Écoute libre · Sans score · {{ position }} sur {{ total_questions }}</p>
-          {% elif attempt.practice_mode == "errors" %}
-            <p class="eyebrow">À revoir · {{ position }} sur {{ total_questions }}</p>
+          {% if attempt %}
+            <p class="eyebrow">{% if attempt.practice_mode == "errors" %}À revoir · {% endif %}{{ position }} sur {{ total_questions }}{% if question_points %} · {{ question_points }} pts{% endif %}</p>
+          {% else %}
+            <p class="eyebrow">{{ listening|yesno:"Écoute libre,Lecture libre" }} · Sans score · {{ position }} sur {{ total_questions }}</p>
           {% endif %}
-          <h1 tabindex="-1">{% if answer and question.listening.title %}{{ question.listening.title }}{% else %}Question {{ question.number }}{% endif %}</h1>
+          <h1 tabindex="-1">{% if answer and notebook.title %}{{ notebook.title }}{% else %}Question {{ question.number }}{% endif %}</h1>
         </div>
         {% if not simulation and not feedback_template %}
           {% include "study/comprehension/partials/comprehension_question_study_form.html" with csrf_token=csrf_token marker=study_marker next_url=request.get_full_path variant="quiz" only %}
         {% endif %}
       </header>
-      {% if not feedback_template %}{% include "study/comprehension/co/partials/recording.html" with player_id="co-question-player" %}{% endif %}
+      {% if not listening %}
+        {% include "study/comprehension/ce/card.html" with question=question review=answer only %}
+      {% elif not feedback_template %}
+        {% include "study/comprehension/co/partials/recording.html" with player_id="co-question-player" %}
+      {% endif %}
       {% if simulation %}
         <form class="co-answer co-exam" method="post">
           {% csrf_token %}
@@ -92,14 +94,18 @@
               <button class="btn" type="submit" name="action" value="reveal">
                 {% include "study/shared/partials/ui_icon.html" with name="eye" only %} Voir la réponse
               </button>
-              <button class="btn hidden" type="button" aria-controls="co-transcript">
-                {% include "study/shared/partials/ui_icon.html" with name="file-text" only %} Voir la transcription
-              </button>
+              {% if listening %}
+                <button class="btn hidden" type="button" aria-controls="co-transcript">
+                  {% include "study/shared/partials/ui_icon.html" with name="file-text" only %} Voir la transcription
+                </button>
+              {% endif %}
             </div>
           </form>
-          <div class="co-notebook" id="co-transcript">
-            {% include "study/comprehension/co/partials/transcript.html" %}
-          </div>
+          {% if listening %}
+            <div class="co-notebook" id="co-transcript">
+              {% include "study/comprehension/co/partials/transcript.html" %}
+            </div>
+          {% endif %}
           {% include "study/comprehension/co/partials/steps.html" %}
         </div>
       {% endif %}
@@ -108,5 +114,5 @@
 {% endblock %}
 {% block scripts %}
   {{ block.super }}
-  <script src="{% static 'study/js/comprehension/listening.js' %}?v=7"></script>
+  <script src="{% static 'study/js/comprehension/listening.js' %}?v=9"></script>
 {% endblock %}

@@ -1,6 +1,6 @@
 {% extends "study/comprehension/co/base.html" %}
 {% load study_markdown study_retries %}
-{% block title %}{{ test.title }} · Compréhension orale · Heureux{% endblock %}
+{% block title %}{{ test.title }} · {{ test.mode_title }} · Heureux{% endblock %}
 {% block listening %}
   {% include "study/comprehension/partials/test_navigation.html" %}
   <header class="co-cover">
@@ -26,7 +26,7 @@
         {% endif %}
       </div>
       {% if not questions and not test.active_simulation %}
-        <p>Test archivé · Vos résultats sont conservés.</p>
+        <p>Test archivé · Vos résultats précédents restent consultables.</p>
       {% endif %}
     </div>
     {% if questions or test.active_simulation %}
@@ -37,17 +37,23 @@
           <form method="post" action="{% url test.start_route test.slug %}">
             {% csrf_token %}
             <button class="btn btn--sm co-practice-button" type="submit" name="action" value="restart">
-              {% include "study/shared/partials/ui_icon.html" with name="headphones" only %}
+              {% include "study/shared/partials/ui_icon.html" with name=listening|yesno:"headphones,play" only %}
               Nouvelle pratique
             </button>
           </form>
         {% endif %}
       </section>
-      <section aria-label="Simulation">
-        <a class="btn btn--sm co-simulation-button" href="{% url 'study:listening_simulation' %}?test={{ test.slug }}">
-          {% include "study/shared/partials/ui_icon.html" with name="clock" only %}
-          Simulation{% if test.active_simulation %} en cours{% endif %}
-        </a>
+      <section aria-label="{{ listening|yesno:'Simulation,Quick review' }}">
+        {% if listening %}
+          <a class="btn btn--sm co-simulation-button" href="{% url 'study:listening_simulation' %}?test={{ test.slug }}">
+            {% include "study/shared/partials/ui_icon.html" with name="clock" only %}
+            Simulation{% if test.active_simulation %} en cours{% endif %}
+          </a>
+        {% else %}
+          <a class="btn btn--sm" href="{% url test.review_route test.slug %}">
+            {% include "study/shared/partials/ui_icon.html" with name="book-open" only %} Quick review
+          </a>
+        {% endif %}
       </section>
       <div class="co-actions co-cover__status">
         {% comprehension_retry test %}
@@ -68,7 +74,7 @@
         <div class="co-actions">
           <a class="btn" href="{% url test.study_list_route %}">
             {% include "study/shared/partials/ui_icon.html" with name="bookmark" only %}
-            Questions à refaire <span data-question-study-test-count="{{ test.slug }}">{{ test.study_marked_count }}</span>
+            Questions {{ test.bookmark_label }} <span data-question-study-test-count="{{ test.slug }}">{{ test.study_marked_count }}</span>
           </a>
         </div>
       </div>
@@ -87,7 +93,7 @@
                       <a href="{% if test.active_attempt %}{% url test.question_route test.slug test.active_attempt.pk item.question.number %}{% else %}{% url test.study_route test.slug item.question.number %}{% endif %}"
                          aria-label="Question {{ item.question.number }}"
                          {% if item.question.topic %}aria-describedby="co-topic-{{ item.question.pk }}"{% endif %}>
-                        {% include "study/shared/partials/ui_icon.html" with name="headphones" only %}
+                        {% include "study/shared/partials/ui_icon.html" with name=listening|yesno:"headphones,book-open" only %}
                         <strong>{{ item.question.number|stringformat:"02d" }}</strong>
                         {% if item.question.topic %}
                           <span lang="en" id="co-topic-{{ item.question.pk }}">{{ item.question.topic|markdown_inline }}</span>
@@ -96,7 +102,7 @@
                     </th>
                     <td>
                       <div class="t1-table__actions">
-                        {% include "study/comprehension/partials/comprehension_question_study_form.html" with csrf_token=csrf_token marker=item.study_marker next_url=request.get_full_path variant="row" parent_id=test.pk only %}
+                        {% include "study/comprehension/partials/comprehension_question_study_form.html" with csrf_token=csrf_token marker=item.study_marker next_url=request.get_full_path variant="row" retry_parent=test.retry_key only %}
                         {% include "study/comprehension/partials/comprehension_completion_form.html" with row_question=item.question %}
                       </div>
                     </td>

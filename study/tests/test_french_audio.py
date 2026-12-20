@@ -1,3 +1,4 @@
+from array import array
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import replace
 from datetime import timedelta
@@ -58,6 +59,17 @@ def listening_mp3(source, *, seek_table=False):
             capture_output=True, check=True, timeout=30,
         )
         return clip.read_bytes()
+
+
+def listening_samples(audio):
+    with TemporaryDirectory() as folder:
+        clip = Path(folder) / "question.mp3"
+        clip.write_bytes(audio)
+        decoded = subprocess.run(
+            [imageio_ffmpeg.get_ffmpeg_exe(), "-v", "error", "-i", str(clip), "-f", "s16le", "pipe:1"],
+            capture_output=True, check=True, timeout=30,
+        )
+        return array("h", decoded.stdout)
 
 
 def working_listening_recording(test_slug, number):
@@ -738,18 +750,42 @@ class ListeningAudioTests(TestCase):
         self.assertTrue(self.study(1, 1).context["listening_audio"]["ready"])
         provider.assert_called_once()
 
-    @patch("study.audio.french.synthesize")
-    def test_playback_adds_two_silent_seconds_without_changing_the_saved_question(self, provider):
-        def decode(audio):
-            return subprocess.run(
-                [
-                    imageio_ffmpeg.get_ffmpeg_exe(), "-v", "error", "-f", "mp3", "-i", "pipe:0",
-                    "-f", "s16le", "pipe:1",
-                ],
-                input=audio, capture_output=True, check=True, timeout=30,
-            ).stdout
+    def test_playback_fades_the_last_word_before_the_silent_second(self):
+        for seek_table in (True, False):
+            with self.subTest(seek_table=seek_table):
+                original = listening_mp3("sine=frequency=641:duration=1", seek_table=seek_table)
+                before = listening_samples(original)
+                after = listening_samples(listening._with_end_pause(original))
+                end = max(i for i, sample in enumerate(before) if abs(sample) > 300)
+                peak = max(map(abs, before))
 
-        original = listening_mp3("sine=frequency=440:duration=1")
+                def relative_peak(ms_before_end):
+                    center = end - round(ms_before_end * 44.1)
+                    return max(map(abs, after[center - 44:center + 44])) / peak
+
+                # Re-encoding may change amplitude slightly, but must not shift the speech.
+                body = end - round(.020 * 44100)
+                self.assertLess(max(abs(a - b) for a, b in zip(before[:body], after[:body])), peak * .15)
+                self.assertGreater(relative_peak(15), .85)
+                self.assertAlmostEqual(relative_peak(7.5), .5, delta=.15)
+                self.assertLess(relative_peak(0), .05)
+                self.assertAlmostEqual((len(after) - len(before)) / 44100, 1, delta=.02)
+                self.assertFalse(any(after[len(before) + 1152:]))
+
+    def test_playback_keeps_the_pause_if_fading_is_unavailable(self):
+        original = listening_mp3("sine=frequency=440:duration=1.5", seek_table=True)
+        with patch("study.audio.listening._playback_copy", side_effect=OSError), self.assertLogs(
+            "study.audio.listening", level="WARNING",
+        ):
+            played = listening._with_end_pause(original)
+        before, after = listening_samples(original), listening_samples(played)
+        self.assertEqual(after[:len(before)], before)
+        self.assertAlmostEqual((len(after) - len(before)) / 44100, 1, delta=.02)
+        self.assertFalse(any(after[len(before) + 1152:]))
+
+    @patch("study.audio.french.synthesize")
+    def test_playback_keeps_ranges_consistent_without_changing_the_saved_question(self, provider):
+        original = listening_mp3("sine=frequency=440:duration=1", seek_table=True)
         provider.return_value = original, TIMING
         url = self.study(1, 1).context["listening_audio"]["prepare_url"]
         self.assertEqual(self.prepare(url).status_code, 200)
@@ -757,13 +793,11 @@ class ListeningAudioTests(TestCase):
             media = self.study(1, 1).context["listening_audio"]["url"]
             response = self.client.get(media)
             played = response.content
-            before, after = decode(original), decode(played)
-            self.assertTrue(after.startswith(before))
-            added = after[len(before):]
-            self.assertAlmostEqual(len(added) / (44100 * 2), 2, delta=.02)
-            self.assertFalse(any(added[1152 * 2:]))
-            self.assertEqual(self.client.head(media)["Content-Length"], str(len(played)))
-            tail = self.client.get(media, HTTP_RANGE=f"bytes={len(original)}-", HTTP_IF_RANGE=response["ETag"])
+            self.assertGreater(len(played), len(original))
+            with patch("study.audio.listening.subprocess.run") as ffmpeg:
+                self.assertEqual(self.client.head(media)["Content-Length"], str(len(played)))
+                tail = self.client.get(media, HTTP_RANGE=f"bytes={len(original)}-", HTTP_IF_RANGE=response["ETag"])
+                ffmpeg.assert_not_called()
             self.assertEqual(tail.status_code, 206)
             self.assertEqual(tail.content, played[len(original):])
             with patch("study.audio.listening.MAX_AUDIO_BYTES", len(original)):

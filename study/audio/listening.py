@@ -1,7 +1,16 @@
 """Prepare the published CO script and play the best saved take for each question."""
 
+from array import array
+from functools import lru_cache
 import hashlib
 import json
+import logging
+from pathlib import Path
+import subprocess
+from tempfile import TemporaryDirectory
+import wave
+
+import imageio_ffmpeg
 
 from django.conf import settings
 from django.contrib.postgres.expressions import ArraySubquery
@@ -22,8 +31,12 @@ from study.models import ComprehensionChoice, ComprehensionMode, ComprehensionQu
 
 PREFIX = "co/"
 MODEL_ID = "eleven_v3"
-END_PAUSE_FRAMES = round(2 * 44100 / 1152)  # Two seconds of MPEG-1 Layer III audio.
+SAMPLE_RATE = 44100
+FADE_SAMPLES = round(.015 * SAMPLE_RATE)
+END_PAUSE_SECONDS = 1
+END_PAUSE_FRAMES = round(END_PAUSE_SECONDS * SAMPLE_RATE / 1152)
 SCRIPT_FIELDS = ("turns", "prompt_voice_role", "spoken_choices", "spoken_choices_voice_role")
+logger = logging.getLogger(__name__)
 
 
 def published_questions():
@@ -112,8 +125,47 @@ def recordings(groups, *, with_timing=False):
     return takes
 
 
+@lru_cache(maxsize=8)
+def _playback_copy(audio):
+    """Reuse the same faded MP3 for metadata, byte ranges and replays."""
+    ffmpeg = [imageio_ffmpeg.get_ffmpeg_exe(), "-v", "error", "-xerror"]
+    with TemporaryDirectory() as folder:
+        # Seekable files let FFmpeg honour encoder padding and write an accurate seek table.
+        source = Path(folder) / "source.mp3"
+        decoded = Path(folder) / "speech.wav"
+        played = Path(folder) / "played.mp3"
+        source.write_bytes(audio)
+        subprocess.run(
+            [
+                *ffmpeg, "-f", "mp3", "-i", str(source), "-map", "0:a:0",
+                "-ar", str(SAMPLE_RATE), "-c:a", "pcm_s16le", str(decoded),
+            ],
+            capture_output=True, check=True, timeout=30,
+        )
+        with wave.open(str(decoded), "rb") as speech:
+            end = speech.getnframes()
+            channels = speech.getnchannels()
+            # Without gapless metadata the last MP3 frame can include up to 1152 silent samples.
+            speech.setpos(max(0, end - 1152))
+            tail = array("h", speech.readframes(1152))
+            for index, sample in enumerate(reversed(tail)):
+                if abs(sample) > 328:  # -40 dBFS, above the encoder's residual noise.
+                    end -= index // channels
+                    break
+        fade = min(end, FADE_SAMPLES)
+        subprocess.run(
+            [
+                *ffmpeg, "-i", str(decoded),
+                "-af", f"afade=t=out:ss={end - fade}:ns={fade}:curve=hsin,apad=pad_dur={END_PAUSE_SECONDS}",
+                "-map_metadata", "-1", "-c:a", "libmp3lame", "-b:a", "64k", str(played),
+            ],
+            capture_output=True, check=True, timeout=30,
+        )
+        return played.read_bytes()
+
+
 def _with_end_pause(audio):
-    """Append silence to the playback copy without re-encoding the speech."""
+    """Only process ElevenLabs' mp3_44100_64 format, never the saved take."""
     start = 0
     if audio.startswith(b"ID3"):
         # The four seven-bit ID3v2 size bytes exclude the ten-byte header.
@@ -121,17 +173,24 @@ def _with_end_pause(audio):
             start = (start << 7) | digit
         start += 10
 
-    # Only pad ElevenLabs' mp3_44100_64 format. A padded frame is 209 bytes;
-    # zero side information and data encode silence in the original channel mode.
     header = audio[start:start + 4]
     if len(audio) < start + 208 or header[:2] != b"\xff\xfb" or header[2] & 0xFC != 0x50:
         return audio
+    if len(audio) + 209 * END_PAUSE_FRAMES > MAX_AUDIO_BYTES:
+        return audio
+    try:
+        played = _playback_copy(audio)
+    except (OSError, RuntimeError, subprocess.SubprocessError, wave.Error, EOFError) as exc:
+        logger.warning("Unable to fade CO recording, keeping the end pause only (%s)", type(exc).__name__)
+    else:
+        if 0 < len(played) <= MAX_AUDIO_BYTES:
+            return played
+        logger.warning("Keeping the CO end pause only: invalid playback size %s", len(played))
+
+    # A simulation has only one play. Keep its pause even if FFmpeg is unavailable.
     mode = header[3] & 0xC0
     frame = bytes((0xFF, 0xFB, 0x52, mode)).ljust(209, b"\0")
     pause = frame * END_PAUSE_FRAMES
-    if len(audio) + len(pause) > MAX_AUDIO_BYTES:
-        return audio
-
     # WebKit trusts the frame and byte counts after the mono/stereo side information.
     tag = start + 4 + (17 if mode == 0xC0 else 32)
     if audio[tag:tag + 4] not in (b"Xing", b"Info"):

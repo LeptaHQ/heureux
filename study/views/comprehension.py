@@ -48,7 +48,6 @@ from study.review.progress import progress_summary
 from .simulation import listening_picker_context, saved_session_context
 
 COMPREHENSION_GROUP_SIZE = 5
-WRITTEN_GROUP_COUNT = 8
 LISTENING_SIMULATION_DURATION = timedelta(minutes=35)
 LISTENING_SIMULATION_POINTS = {
     number: points
@@ -79,6 +78,8 @@ COMPREHENSION_ROUTE_NAMES = {
         "group": "study:comprehension_group",
         "test": "study:comprehension_test",
         "study": "study:comprehension_question_study",
+        "review": "study:reading_quick_review",
+        "retry": "study:comprehension_retry",
         "start": "study:comprehension_start",
         "question": "study:comprehension_question",
         "results": "study:comprehension_results",
@@ -91,6 +92,8 @@ COMPREHENSION_ROUTE_NAMES = {
         "group": "study:comprehension_oral_group",
         "test": "study:comprehension_oral_test",
         "study": "study:comprehension_oral_question_study",
+        "review": "study:listening_quick_review",
+        "retry": "study:comprehension_oral_retry",
         "start": "study:comprehension_oral_start",
         "question": "study:comprehension_oral_question",
         "results": "study:comprehension_oral_results",
@@ -181,6 +184,10 @@ def _prepare_comprehension_test(test):
     test.group_route = routes["group"]
     test.detail_route = routes["test"]
     test.study_route = routes["study"]
+    test.review_route = routes["review"]
+    test.retry_route = routes["retry"]
+    retry_type = "reading-test" if test.mode == ComprehensionMode.ECRITE else "listening-test"
+    test.retry_key = subject_retry_key(retry_type, test.pk)
     test.start_route = routes["start"]
     test.question_route = routes["question"]
     test.results_route = routes["results"]
@@ -316,11 +323,12 @@ def _comprehension_test_cards(
         end = group_number * COMPREHENSION_GROUP_SIZE
         tests = tests.filter(number__range=(end - COMPREHENSION_GROUP_SIZE + 1, end))
     oral = mode == ComprehensionMode.ORALE
-    tests = tests.order_by("mode", "order", "number")
+    tests = tests.order_by("mode", "order", "number").annotate(
+        marked_for_retry=Exists(SubjectRetry.objects.filter(user=user, comprehension_test_id=OuterRef("pk"))),
+    )
     if oral:
         tests = tests.annotate(
             active_question_count=_related_count(ComprehensionQuestion.objects.filter(is_active=True), "test_id"),
-            marked_for_retry=Exists(SubjectRetry.objects.filter(user=user, comprehension_test_id=OuterRef("pk"))),
         )
         if slug and not simulations_only:
             tests = tests.annotate(study_marked_count=_related_count(_bookmarked_questions(user), "test_id"))
@@ -341,6 +349,10 @@ def _comprehension_test_cards(
             active_question_count=Count("questions", filter=Q(questions__is_active=True)),
             study_marked_count=Count("questions", filter=Q(questions__in=_bookmarked_questions(user))),
         ).prefetch_related(Prefetch("attempts", queryset=attempts, to_attr="user_attempts"))
+        if not slug and group_number is None:
+            tests = tests.annotate(has_vocabulary=Exists(Phrase.objects.filter(
+                is_active=True, tier=PhraseTier.COMPREHENSION, source_questions__test_id=OuterRef("pk"),
+            )))
     tests = list(tests)
     for test in tests:
         _prepare_comprehension_test(test)
@@ -414,10 +426,8 @@ def _comprehension_group_number(test_number):
     return ((test_number - 1) // COMPREHENSION_GROUP_SIZE) + 1
 
 
-def _comprehension_group_count(mode, tests):
-    if mode == ComprehensionMode.ECRITE:
-        return WRITTEN_GROUP_COUNT
-    return max((_comprehension_group_number(test.number) for test in tests), default=0)
+def _comprehension_group_count(tests):
+    return max((_comprehension_group_number(test.number) for test in tests if test.is_accessible), default=0)
 
 
 def _comprehension_groups(tests, group_numbers):
@@ -530,7 +540,7 @@ def _comprehension_question_snapshot(
         }
         for choice in choices
     ]
-    return {
+    snapshot = {
         "id": question.pk,
         "content_key": question.content_key,
         "number": question.number,
@@ -539,10 +549,14 @@ def _comprehension_question_snapshot(
         "prompt_fr": question.prompt_fr,
         "prompt_en": question.prompt_en,
         "correct_explanation": question.correct_explanation,
-        **({"listening": question.listening} if question.listening else {}),
         "choices": choices,
         "selected_letter": selected_choice.letter if selected_choice else "",
     }
+    if question.reading:
+        snapshot["reading"] = question.reading
+    elif question.listening:
+        snapshot["listening"] = question.listening
+    return snapshot
 
 
 def _build_comprehension_test_snapshot(test):
@@ -710,13 +724,13 @@ def _comprehension_overview_response(request, *, mode, template):
         {
             "groups": _comprehension_groups(
                 tests,
-                range(1, _comprehension_group_count(mode, tests) + 1),
+                range(1, _comprehension_group_count(tests) + 1),
             ),
             "listening": oral,
-            "default_collection_view": "table" if oral else "",
-            "has_vocabulary": oral and Phrase.objects.filter(
+            "default_collection_view": "table",
+            "has_vocabulary": Phrase.objects.filter(
                 is_active=True, tier=PhraseTier.COMPREHENSION, source_questions__test__in=published,
-            ).exists(),
+            ).exists() if oral else any(test.has_vocabulary for test in published),
             "published_count": len(published),
             "completed_count": sum(
                 test.explicitly_completed for test in published
@@ -855,25 +869,30 @@ def _test_navigation(test, tests, route):
 
 
 @require_GET
-def listening_quick_review(request, test_slug):
-    tests = _published_tests(ComprehensionMode.ORALE)
+def comprehension_quick_review(request, test_slug, mode):
+    tests = _published_tests(mode)
     test = next((item for item in tests if item.slug == test_slug), None)
     if test is None:
         raise Http404
+    oral = mode == ComprehensionMode.ORALE
     exams = {
         exam.test_id: exam for exam in _active_listening_simulations(request.user)
         if not _expire_listening_simulation(exam)
-    }
+    } if oral else {}
     exam = exams.get(test.pk)
     if exam:
         return redirect(_comprehension_question_url(exam, exam.current_question))
     available = ((item.slug, item.title) for item in tests if item.pk not in exams)
+    _prepare_comprehension_test(test)
+    notebook = "listening" if oral else "listening__reading"
     return render(request, "study/comprehension/co/quick_review.html", {
-        "test": _prepare_comprehension_test(test),
+        "test": test,
+        "listening": oral,
+        "clue_label": "Listen for" if oral else "Look for",
         "questions": test.questions.filter(is_active=True).only("test_id", "number").annotate(
-            topic=KT("listening__topic"), clues=KT("listening__clues"), tip=KT("listening__tip"),
+            topic=KT(f"{notebook}__topic"), clues=KT(f"{notebook}__clues"), tip=KT(f"{notebook}__tip"),
         ).order_by("number"),
-        **_test_navigation(test, available, "study:listening_quick_review"),
+        **_test_navigation(test, available, test.review_route),
     })
 
 
@@ -883,12 +902,14 @@ def _comprehension_group_detail_response(request, *, mode, group_number):
     tests = _comprehension_test_cards(
         request.user, mode=mode, published_only=mode == ComprehensionMode.ORALE, group_number=group_number,
     )
-    if mode == ComprehensionMode.ORALE:
-        # A gap before a later published batch still has five "À venir" slots.
-        if not tests and not _published_tests(mode).filter(number__gt=group_number * COMPREHENSION_GROUP_SIZE).exists():
+    if not any(test.is_accessible for test in tests):
+        # A gap before a later batch still has five "À venir" slots.
+        later = ComprehensionTest.objects.filter(mode=mode, number__gt=group_number * COMPREHENSION_GROUP_SIZE)
+        visible = Q(is_active=True, is_published=True)
+        if mode == ComprehensionMode.ECRITE:
+            visible |= Q(attempts__user=request.user) | Q(explicit_completions__user=request.user)
+        if not later.filter(visible).exists():
             raise Http404
-    elif group_number > WRITTEN_GROUP_COUNT:
-        raise Http404
 
     group = _comprehension_groups(tests, [group_number])[0]
     routes = COMPREHENSION_ROUTE_NAMES[mode]
@@ -897,6 +918,7 @@ def _comprehension_group_detail_response(request, *, mode, group_number):
         "study/comprehension/comprehension_group.html",
         {
             "group": group,
+            "default_collection_view": "table",
             "listening": mode == ComprehensionMode.ORALE,
             "overview_route": routes["overview"],
             "mode_label": f"Compréhension {mode.label.lower()}",
@@ -1040,8 +1062,7 @@ def comprehension_test_completion(
     test_slug,
     mode=ComprehensionMode.ECRITE,
 ):
-    if mode == ComprehensionMode.ORALE:
-        _lock_comprehension_user(request.user)
+    _lock_comprehension_user(request.user)
     attempts = ComprehensionAttempt.objects.filter(user=request.user, counts_for_progress=True)
     test = get_object_or_404(
         ComprehensionTest.objects.annotate(has_activity=Exists(attempts.filter(test_id=OuterRef("pk")))),
@@ -1065,7 +1086,7 @@ def comprehension_test_completion(
     action = request.POST.get("action", "")
     if (
         completed not in {"0", "1"} or action not in {"", "reset"}
-        or (action == "reset" and (completed != "0" or mode != ComprehensionMode.ORALE))
+        or (action == "reset" and completed != "0")
     ):
         if request.headers.get("X-Requested-With") == "fetch":
             return JsonResponse(
@@ -1130,9 +1151,9 @@ def _comprehension_safe_next(request):
 
 @require_POST
 @transaction.atomic
-def listening_marker(request, test_slug, number=None):
+def comprehension_marker(request, test_slug, mode, number=None):
     test = get_object_or_404(
-        ComprehensionTest, slug=test_slug, mode=ComprehensionMode.ORALE,
+        ComprehensionTest, slug=test_slug, mode=mode,
         is_active=True, is_published=True,
     )
     background = request.headers.get("X-Requested-With") == "fetch"
@@ -1156,7 +1177,7 @@ def listening_marker(request, test_slug, number=None):
         if background:
             bookmarks = _bookmarked_questions(request.user).filter(test=test)
             return JsonResponse({
-                "key": subject_retry_key("listening-test", test.pk),
+                "key": _prepare_comprehension_test(test).retry_key,
                 "retry": marked,
                 "test_slug": test.slug,
                 "mode": test.mode,
@@ -1215,15 +1236,14 @@ def comprehension_question_study_toggle(
             )
         return HttpResponseBadRequest("État d’étude invalide.")
 
-    if mode == ComprehensionMode.ORALE:
-        _lock_comprehension_user(request.user)
-        exception = {
-            "user": request.user, "question": question, "kind": ComprehensionQuestionOverride.Kind.RETRY,
-        }
-        if value == "0" and SubjectRetry.objects.filter(user=request.user, comprehension_test=question.test).exists():
-            ComprehensionQuestionOverride.objects.get_or_create(**exception)
-        else:
-            ComprehensionQuestionOverride.objects.filter(**exception).delete()
+    _lock_comprehension_user(request.user)
+    exception = {
+        "user": request.user, "question": question, "kind": ComprehensionQuestionOverride.Kind.RETRY,
+    }
+    if value == "0" and SubjectRetry.objects.filter(user=request.user, comprehension_test_id=question.test_id).exists():
+        ComprehensionQuestionOverride.objects.get_or_create(**exception)
+    else:
+        ComprehensionQuestionOverride.objects.filter(**exception).delete()
     if value == "1":
         ComprehensionQuestionStudy.objects.get_or_create(
             user=request.user,

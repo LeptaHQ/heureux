@@ -673,7 +673,7 @@ class Command(BaseCommand):
                 "prompt_fr": question_data.prompt_fr,
                 "prompt_en": question_data.prompt_en,
                 "correct_explanation": question_data.correct_explanation,
-                "listening": question_data.listening,
+                "listening": {"reading": question_data.reading} if question_data.reading else question_data.listening,
                 "is_active": True,
             }
             question = existing_questions.get(question_data.content_key)
@@ -765,7 +765,9 @@ class Command(BaseCommand):
     @staticmethod
     def _link_comprehension_vocabulary(vocabulary, *, retained=()):
         through_model = Phrase.source_questions.through
-        through_model.objects.exclude(phrase_id__in=retained).delete()
+        through_model.objects.filter(
+            comprehensionquestion__test__mode=ComprehensionMode.ECRITE,
+        ).exclude(phrase_id__in=retained).delete()
         if not vocabulary:
             return
 
@@ -1209,6 +1211,9 @@ class Command(BaseCommand):
             Phrase.objects.filter(
                 written
                 | Q(pk__in=prompt_sources.filter(theme__task__part__slug="ee").values("phrases"))
+                | Q(tier=PhraseTier.COMPREHENSION, source_prompts__isnull=False)
+                | Q(tier=PhraseTier.COMPREHENSION, vocabulary_theme__isnull=False)
+                | Q(source_questions__test__mode=ComprehensionMode.ORALE)
                 | Q(pk__in=surviving_themes.values("pk")),
             ).filter(
                 Q(pk__in=prompt_sources.exclude(theme__task__part__slug="ee").values("phrases"))

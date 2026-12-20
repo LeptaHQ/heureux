@@ -15,6 +15,7 @@ COMPREHENSION_ROUTES = {
     "comprehension_group",
     "comprehension_test",
     "comprehension_question_study",
+    "reading_quick_review",
     "comprehension_start",
     "comprehension_question",
     "comprehension_results",

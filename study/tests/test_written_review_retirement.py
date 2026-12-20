@@ -147,7 +147,7 @@ class WrittenReviewMigrationTests(TransactionTestCase):
         shared.source_prompts.add(ee_prompt, oral_prompt)
         comp = factories.make_phrase(tier=PhraseTier.COMPREHENSION)
         comp.source_prompts.add(ee_prompt)
-        comp.source_questions.add(factories.make_comprehension_test(question_count=1).questions.get())
+        comp.source_questions.add(factories.make_legacy_listening_question(self.legacy_apps).pk)
         ee2_card, legacy_card, shared_card, comp_card = [
             factories.make_phrase_card(user=user, phrase=phrase)
             for phrase in (ee2_phrase, written_only, shared, comp)

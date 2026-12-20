@@ -20,7 +20,9 @@ class Eo2VocabularyMigrationTests(TransactionTestCase):
         executor = MigrationExecutor(connection)
         latest = executor.loader.graph.leaf_nodes()
         self.addCleanup(lambda: MigrationExecutor(connection).migrate(latest))
-        executor.migrate([("study", "0088_writing_evaluation_queue")])
+        before = [("study", "0088_writing_evaluation_queue")]
+        executor.migrate(before)
+        self.legacy_apps = executor.loader.project_state(before).apps
 
     def test_only_eo2_theme_phrases_and_their_learning_records_are_removed(self):
         user = factories.make_user()
@@ -44,8 +46,8 @@ class Eo2VocabularyMigrationTests(TransactionTestCase):
         shared.source_prompts.add(prompt, other_prompt)
         listening = factories.make_phrase(tier=PhraseTier.THEME)
         listening.source_prompts.add(prompt)
-        question = factories.make_comprehension_test(question_count=1).questions.get()
-        listening.source_questions.add(question)
+        question = factories.make_legacy_listening_question(self.legacy_apps)
+        listening.source_questions.add(question.pk)
         cards = [
             factories.make_phrase_card(user=user, phrase=phrase)
             for phrase in (retired, direct, subject, shared, listening)
@@ -108,7 +110,7 @@ class Eo2VocabularyMigrationTests(TransactionTestCase):
         command = Command()
         retained = command._import_phrases([], {})
         command._link_comprehension_vocabulary([], retained=retained)
-        self.assertEqual(list(listening.source_questions.all()), [question])
+        self.assertEqual(list(listening.source_questions.values_list("pk", flat=True)), [question.pk])
         self.assertEqual(list(scoped_cards({
             "part": "eo", "task": other_task.slug, "kind": "theme_vocab",
         }, user=user)), [cards[3]])

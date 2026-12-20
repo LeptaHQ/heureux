@@ -5,13 +5,13 @@
   <header class="co-heading">
     <h1 lang="en">Quick review</h1>
     <a class="btn" href="{% url test.detail_route test.slug %}">
-      {% include "study/shared/partials/ui_icon.html" with name="headphones" only %} {{ test.title }}
+      {% include "study/shared/partials/ui_icon.html" with name=listening|yesno:"headphones,book-open" only %} {{ test.title }}
     </a>
   </header>
   {% include "study/comprehension/partials/test_navigation.html" %}
   <div class="co-review-layout">
     <table class="co-review" lang="en" aria-label="Quick review">
-      <thead><tr><th scope="col">Question</th><th scope="col">Listen for</th><th scope="col">Tip</th></tr></thead>
+      <thead><tr><th scope="col">Question</th><th scope="col">{{ clue_label }}</th><th scope="col">Tip</th></tr></thead>
       <tbody>
         {% for question in questions %}
           <tr id="q{{ question.number }}">
@@ -21,7 +21,7 @@
                 {% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}
               </a>
             </th>
-            <td><span aria-hidden="true">Listen for</span><div lang="fr">{{ question.clues|markdown_inline }}</div></td>
+            <td><span aria-hidden="true">{{ clue_label }}</span><div lang="fr">{{ question.clues|markdown_inline }}</div></td>
             <td><span aria-hidden="true">Tip</span>{{ question.tip|markdown_inline }}</td>
           </tr>
         {% empty %}

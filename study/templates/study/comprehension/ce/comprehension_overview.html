@@ -15,13 +15,14 @@
     <div class="ce-library-hero__copy">
       <h1>Compréhension écrite</h1>
       <div class="ce-library-hero__actions">
-        <a class="btn" href="{% url 'study:comprehension_vocabulary' %}">Vocabulaire des tests</a>
+        {% if has_vocabulary %}<a class="btn" href="{% url 'study:comprehension_vocabulary' %}">Vocabulaire des tests</a>{% endif %}
         <a class="btn btn--primary ce-library-hero__study" href="{{ study_list_url }}">
           Questions à étudier
           <span class="ce-library-hero__study-count" data-question-study-mode-count="ecrite">{{ study_marked_count }}</span>
         </a>
       </div>
     </div>
+    {% if groups %}
     <div class="ce-library-hero__metrics" aria-label="Progression en compréhension écrite">
       <div>
         <strong>{{ published_count }}</strong>
@@ -40,22 +41,19 @@
         <span>meilleur résultat</span>
       </div>
     </div>
+    {% endif %}
   </header>
 
   {% if groups %}
     {% include "study/shared/partials/collection_view_toggle.html" %}
+    {% include "study/comprehension/partials/comprehension_batch_collection.html" with groups=groups batch_icon="book-open" %}
+  {% else %}
+    <p class="empty">Aucun test disponible.</p>
   {% endif %}
-
-  <div class="ce-section-heading">
-    <h2>Batches</h2>
-    <p>{{ groups|length }} batches de 5 tests</p>
-  </div>
-
-  {% include "study/comprehension/partials/comprehension_batch_collection.html" with groups=groups batch_icon="book-open" %}
 </div>
 {% endblock %}
 
 {% block scripts %}
   {{ block.super }}
-  {% include "study/comprehension/partials/comprehension_progress_script.html" %}
+  {% include "study/comprehension/partials/comprehension_progress_script.html" with retries=True %}
 {% endblock %}

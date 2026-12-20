@@ -6,10 +6,10 @@ register = template.Library()
 
 
 @register.inclusion_tag("study/expression/partials/subject_retry_form.html", takes_context=True)
-def listening_retry(context, test):
+def comprehension_retry(context, test):
     return {
-        "retry_url": reverse("study:comprehension_oral_retry", args=[test.slug]),
-        "key": subject_retry_key("listening-test", test.pk),
+        "retry_url": reverse(test.retry_route, args=[test.slug]),
+        "key": test.retry_key,
         "marked": test.marked_for_retry,
         "marked_title": "Retirer des tests à refaire",
         "unmarked_title": "Garder dans les tests à refaire",

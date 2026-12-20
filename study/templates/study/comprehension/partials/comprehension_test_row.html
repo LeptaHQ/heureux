@@ -14,40 +14,38 @@ by the written and oral comprehension pages.
         <span class="subject-collection__arrow ce-group-test-row__arrow" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</span>
       {% endif %}
     </span>
-    {% if listening %}
-      <div class="ce-group-test-row__modes">
-        {% if test.active_simulation %}
-          <a class="icon-button co-simulation-button"
-             href="{% url 'study:listening_simulation' %}?test={{ test.slug }}"
-             title="Reprendre la simulation · Question {{ test.active_simulation.current_question }}"
-             aria-label="Reprendre la simulation : {{ test.title }}">
-            {% include "study/shared/partials/ui_icon.html" with name="play" only %}
-          </a>
-        {% elif test.is_accessible and test.active_question_count %}
-          <form method="post" action="{% url test.start_route test.slug %}">
-            {% csrf_token %}
-            <button class="icon-button co-practice-button" name="action" value="continue"
-                    title="Pratique · Réécoute et correction immédiate"
-                    aria-label="Pratique : {{ test.title }}{% if test.active_attempt %} · Continuer à la question {{ test.active_attempt.current_question }}{% endif %}">
-              {% include "study/shared/partials/ui_icon.html" with name="headphones" only %}
-            </button>
-          </form>
+    <div class="ce-group-test-row__modes">
+      {% if test.active_simulation %}
+        <a class="icon-button co-simulation-button"
+           href="{% url 'study:listening_simulation' %}?test={{ test.slug }}"
+           title="Reprendre la simulation · Question {{ test.active_simulation.current_question }}"
+           aria-label="Reprendre la simulation : {{ test.title }}">
+          {% include "study/shared/partials/ui_icon.html" with name="play" only %}
+        </a>
+      {% elif test.is_active and test.is_published and test.active_question_count %}
+        <form method="post" action="{% url test.start_route test.slug %}">
+          {% csrf_token %}
+          <button class="icon-button co-practice-button" name="action" value="continue"
+                  title="Pratique · {% if listening %}Réécoute et correction immédiate{% else %}Lecture et correction immédiate{% endif %}"
+                  aria-label="Pratique : {{ test.title }}{% if test.active_attempt %} · Continuer à la question {{ test.active_attempt.current_question }}{% endif %}">
+            {% include "study/shared/partials/ui_icon.html" with name=listening|yesno:"headphones,play" only %}
+          </button>
+        </form>
+        {% if listening %}
           <a class="icon-button co-simulation-button" href="{% url 'study:listening_simulation' %}?test={{ test.slug }}"
              title="Simulation · 35 min · Une écoute par question"
              aria-label="Simulation : {{ test.title }} · 35 min · Une écoute par question">
             {% include "study/shared/partials/ui_icon.html" with name="clock" only %}
           </a>
-        {% else %}
-          <span class="table-cell-empty">—</span>
         {% endif %}
-        {% if test.is_accessible and not test.active_simulation %}
-          <a class="icon-button" href="{% url 'study:listening_quick_review' test.slug %}"
-             title="Quick review" aria-label="Quick review · {{ test.title }}">
-            {% include "study/shared/partials/ui_icon.html" with name="book-open" only %}
-          </a>
-        {% endif %}
-      </div>
-    {% endif %}
+        <a class="icon-button" href="{% url test.review_route test.slug %}"
+           title="Quick review" aria-label="Quick review · {{ test.title }}">
+          {% include "study/shared/partials/ui_icon.html" with name="book-open" only %}
+        </a>
+      {% else %}
+        <span class="table-cell-empty">—</span>
+      {% endif %}
+    </div>
     <div class="ce-group-test-row__progress-cell">
       {% if test and not test.is_active or test and not test.is_published and test.is_accessible %}
         <span class="ce-group-test-row__progress-copy">
@@ -67,9 +65,9 @@ by the written and oral comprehension pages.
     </div>
     <div class="ce-group-test-row__actions">
       {% if test.is_accessible %}
-        {% if test.mode == "orale" %}
+        {% if test.is_active and test.is_published %}
           {% include "study/expression/partials/subject_status_reset_form.html" with reset_test=test subject_label=test.title return_to=request.get_full_path %}
-          {% listening_retry test %}
+          {% comprehension_retry test %}
         {% endif %}
         {% include "study/comprehension/partials/comprehension_completion_form.html" with test=test refresh=True %}
       {% endif %}

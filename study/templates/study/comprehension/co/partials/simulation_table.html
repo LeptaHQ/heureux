@@ -20,7 +20,7 @@
               <a href="{% url 'study:listening_simulation' %}?test={{ test.slug }}"><strong>{{ test.title }}</strong></a>
               <span class="t1-table__subject-date">{{ test.active_question_count }} question{{ test.active_question_count|pluralize }}</span>
             </div>
-            {% listening_retry test %}
+            {% comprehension_retry test %}
           </div>
         </td>
         <td class="co-test-sessions">

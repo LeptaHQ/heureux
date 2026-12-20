@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% load study_markdown %}
 {% block title %}Question {{ question.number }} · {{ test.title }} · {{ test.mode_title }} · Heureux{% endblock %}
 
 {% block content %}
@@ -45,7 +46,7 @@
               {% if question.passage_en %}
                 <section>
                   <small>{{ test.source_label }}</small>
-                  <p>{{ question.passage_en }}</p>
+                  <p>{{ question.passage_en|linebreaksbr }}</p>
                 </section>
               {% endif %}
             </div>
@@ -75,7 +76,7 @@
             {% if question.correct_explanation %}
               <section class="ce-study-english-explanation">
                 <small>Explication de la bonne réponse</small>
-                <p>{{ question.correct_explanation }}</p>
+                <p>{{ question.correct_explanation|markdown_inline }}</p>
               </section>
             {% endif %}
             {% for choice in choices %}
@@ -84,13 +85,14 @@
                   <span>{{ choice.letter }}</span>
                   <div>
                     {% if choice.text_en %}<strong>{{ choice.text_en }}</strong>{% endif %}
-                    {% if choice.rationale %}<p>{{ choice.rationale }}</p>{% endif %}
+                    {% if choice.rationale and not choice.is_correct %}<p>{{ choice.rationale|markdown_inline }}</p>{% endif %}
                   </div>
                 </article>
               {% endif %}
             {% endfor %}
           </div>
         </details>
+        {% include "study/comprehension/ce/notebook.html" with reading=question.reading only %}
       </section>
 
       <section class="card section-card ce-study-explanation">
@@ -116,6 +118,7 @@
         {% include "study/comprehension/partials/comprehension_question_study_form.html" with csrf_token=csrf_token marker=study_marker next_url=request.get_full_path variant="side" show_text=True only %}
         <a class="btn btn--block" href="{% url test.study_list_route %}">Questions à étudier</a>
         <a class="btn btn--block" href="{% url test.detail_route test.slug %}">Toutes les questions</a>
+        {% if question.reading %}<a class="btn btn--block" href="{% url test.review_route test.slug %}#q{{ question.number }}">Quick review</a>{% endif %}
       </div>
 
       <div class="card section-card ce-study-tip">

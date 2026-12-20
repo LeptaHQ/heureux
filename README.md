@@ -539,6 +539,31 @@ whether it receives sound. If the phone suspends audio, tap **Réactiver le son*
 If there is no input, try the same phrase without Bluetooth to isolate the headset route.
 The input label and signal indicator stay on the device.
 
+## Compréhension écrite
+
+Migration `0097_reset_reading_catalogue` permanently removes the old CE tests,
+attempts, markers, CE notes and CE-only vocabulary with its review history.
+It keeps CO tests and cards shared with other sources. Run migrations before
+importing new notebooks. With no CE entries, the library shows **Aucun test
+disponible** rather than empty batches.
+
+To publish a reading test, add `ce/test_01.md` under `study/content/comprehension/`
+and register its basename in `tests.json` with `mode: "ecrite"`, a stable slug
+such as `ce-test-1`, its catalogue number, `expected_question_count` (normally
+39) and `is_published`. Use the `READING_NOTEBOOK` fixture in
+`study/tests/test_comprehension.py` as the format example:
+
+- Write one Quick review row per question with the topic, French clues and a tip.
+- Order sections from Q39 down to Q1. Include the French document and English
+  translation, each followed by its numbered prompt, then bilingual choices
+  A–D, one answer and four explanations. The keyed explanation stands on its own.
+- Finish each section with **Vocabulary & useful expressions** and **Reading
+  strategies**. CE uses the transcribed text, not screenshots or voice files.
+
+Practice runs in ascending order and keeps each attempt’s original corrections.
+Quick review is unscored. Batches hold five tests and appear as tests become
+available. Separate 50-entry review decks in `ce/vocabulary/` are optional.
+
 ## Compréhension orale
 
 `study/content/comprehension/co/` contains the notebooks for Test 1 (Série 40),
@@ -1324,7 +1349,7 @@ Bundled content is scoped by skill and task:
 ```text
 study/content/
   comprehension/
-    ce/                       # Written tests and their vocabulary
+    ce/                       # Reading notebooks and optional vocabulary decks
     co/                       # Listening tests
     tests.json                # Shared test catalogue; source basenames stay stable
   expression/

@@ -67,6 +67,7 @@ from .browser_server import BrowserLiveServerThread
 from .course_fixtures import course_catalog, sectioned_course_lesson
 from .eo2_live_browser_tests import LiveConversationBrowserMixin
 from .formulation_browser_tests import FormulationBrowserTests
+from .test_comprehension import reading_test
 from .test_eo3_audio import AUDIO_SETTINGS
 
 
@@ -16268,7 +16269,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             exact=True,
         ).wait_for()
         batches = self.page.locator("[data-comprehension-batch-group]")
-        self.assertEqual(batches.count(), 8)
+        self.assertEqual(batches.count(), 1)
         self.assert_no_horizontal_overflow()
 
         first_batch = batches.first
@@ -16452,13 +16453,13 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
 
     def test_comprehension_batches_use_nested_tables_for_written_tests(self):
         self.disable_service_worker()
-        factories.make_comprehension_test(question_count=2)
+        Command()._import_comprehension_tests([reading_test()])
         self.page.set_viewport_size({"width": 1292, "height": 844})
 
         self.page.goto(self.live_server_url + reverse("study:comprehension_overview"))
         self.page.get_by_role("button", name="Tableau", exact=True).click()
         batches = self.page.locator("[data-comprehension-batch-group]")
-        self.assertEqual(batches.count(), 8)
+        self.assertEqual(batches.count(), 1)
         self.assertTrue(batches.evaluate_all(
             "groups => groups.every(group => !group.open)"
         ))
@@ -16476,6 +16477,15 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(first_row).to_be_visible()
         expect(first_batch.locator(".collection-table-header--tests")).not_to_be_visible()
         self.assert_no_horizontal_overflow()
+
+        first_row.get_by_role("button", name="À refaire").click()
+        expect(self.page.locator('[data-question-study-mode-count="ecrite"]').first).to_have_text("1")
+        first_row.get_by_role("link", name="Quick review").click()
+        self.page.get_by_role("link", name="39 · Library hours").click()
+        self.page.get_by_text("Vocabulaire et expressions", exact=True).click()
+        expect(self.page.get_by_role("cell", name="at noon", exact=True)).to_be_visible()
+        self.assert_no_horizontal_overflow()
+        self.assertFalse(ComprehensionTest.objects.get().attempts.exists())
 
     def test_listening_quiz_hides_topics_and_reveals_on_choice_or_request(self):
         test = next(t for t in content.load_comprehension_tests() if t.slug == "co-test-1")
@@ -17119,9 +17129,11 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                       const parts = [
                         '.ce-group-test-row__number',
                         '.progress-status',
-                        '[data-comprehension-completion-form] button',
                         '.ce-group-test-row__arrow',
                       ].map(rect);
+                      for (const control of row.querySelectorAll('button, .icon-button')) {
+                        parts.push(control.getBoundingClientRect());
+                      }
                       return {
                         labelClipped: label.scrollWidth > label.clientWidth,
                         inside: parts.every(

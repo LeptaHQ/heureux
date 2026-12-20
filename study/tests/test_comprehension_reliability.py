@@ -146,9 +146,11 @@ class ComprehensionReliabilityTests(TestCase):
 
         response = self.client.get(reverse("study:comprehension_overview"))
 
-        group = response.context["groups"][0]
-        self.assertEqual(group["tests"], [])
-        self.assertEqual(group["completed_count"], 0)
+        self.assertEqual(response.context["groups"], [])
+        self.assertContains(response, "Aucun test disponible.")
+        self.assertNotContains(response, "data-comprehension-batch-group")
+        self.assertNotContains(response, "Vocabulaire des tests")
+        self.assertEqual(self.client.get(reverse("study:comprehension_group", args=[1])).status_code, 404)
 
     def test_legacy_results_do_not_change_historical_totals(self):
         test = factories.make_comprehension_test(question_count=3)

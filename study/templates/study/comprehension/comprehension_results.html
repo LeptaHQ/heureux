@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% load static %}
+{% load static study_markdown %}
 {% block page_styles %}
   {% if test.mode == 'orale' %}<link rel="stylesheet" href="{% static 'study/css/listening.css' %}?v=31">{% endif %}
 {% endblock %}
@@ -150,7 +150,7 @@
           <div class="ce-review-item__actions">
             {% include "study/comprehension/partials/comprehension_question_study_form.html" with csrf_token=csrf_token marker=item.study_marker next_url=request.get_full_path variant="review" show_text=True only %}
           </div>
-          <div class="ce-review-item__passage">{{ item.question.passage_fr }}</div>
+          <div class="ce-review-item__passage">{{ item.question.passage_fr|linebreaksbr }}</div>
           <div class="ce-review-item__choices">
             {% for choice in item.choices %}
               <div class="{% if choice.is_correct %}is-correct{% elif choice.letter == item.selected_letter %}is-wrong{% endif %}">
@@ -167,7 +167,7 @@
               <div>
                 <div class="ce-review-item__explanation">
                   <h3>Explication</h3>
-                  <p>{{ item.question.correct_explanation }}</p>
+                  <p>{{ item.question.correct_explanation|markdown_inline }}</p>
                 </div>
               </div>
             </details>
@@ -180,7 +180,7 @@
                 {% if not choice.is_correct and choice.rationale %}
                   <article{% if choice.letter == item.selected_letter %} class="is-selected"{% endif %}>
                     <span>{{ choice.letter }}</span>
-                    <p>{{ choice.rationale }}</p>
+                    <p>{{ choice.rationale|markdown_inline }}</p>
                   </article>
                 {% endif %}
               {% endfor %}
@@ -193,7 +193,7 @@
               {% if item.question.passage_en %}
                 <section>
                   <small>{{ test.source_label }}</small>
-                  <p>{{ item.question.passage_en }}</p>
+                  <p>{{ item.question.passage_en|linebreaksbr }}</p>
                 </section>
               {% endif %}
               <section>
@@ -207,6 +207,7 @@
               </section>
             </div>
           </details>
+          {% include "study/comprehension/ce/notebook.html" with reading=item.question.reading only %}
           {% endif %}
         </div>
       </details>

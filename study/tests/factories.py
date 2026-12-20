@@ -138,6 +138,15 @@ def make_writing_sujet(
     )
 
 
+def make_legacy_listening_question(apps):
+    test = apps.get_model("study", "ComprehensionTest").objects.create(
+        slug="co-test-1", mode="orale", number=1, title="Test 1", expected_question_count=1, is_published=True,
+    )
+    return apps.get_model("study", "ComprehensionQuestion").objects.create(
+        test=test, content_key="co:co-test-1:q01", number=1, passage_fr="Bonjour.", prompt_fr="Que dit-il ?",
+    )
+
+
 def make_comprehension_test(
     *,
     number=1,

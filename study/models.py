@@ -1237,6 +1237,11 @@ class ComprehensionQuestion(models.Model):
     listening = models.JSONField(default=dict, blank=True)
     is_active = models.BooleanField(default=True, db_index=True)
 
+    @property
+    def reading(self):
+        # Notebook extras share the original JSON column; CE has no audio script.
+        return self.listening.get("reading", {})
+
     class Meta:
         ordering = ["test__order", "number"]
         constraints = [

@@ -954,6 +954,7 @@ class ComprehensionQuestionData:
     correct_explanation: str
     choices: Tuple[ComprehensionChoiceData, ...]
     listening: dict = field(default_factory=dict)
+    reading: dict = field(default_factory=dict)
 
 
 @dataclass(frozen=True)
@@ -3560,10 +3561,11 @@ def parse_ee_tache_three_responses(
     return responses
 
 
-def _ce_plain_text(value: str) -> str:
-    value = value.replace("\u00a0", " ").replace("**", "")
-    value = re.sub(r"\n---\s*$", "", value.strip())
-    return re.sub(r"\s+", " ", value).strip()
+def _reading_passage(text: str, number: int) -> Tuple[str, str]:
+    passage, marker, prompt = text.partition(f"**Question {number}.**")
+    if not marker or not passage.strip() or not prompt.strip() or "\n" in prompt.strip():
+        raise ValueError(f"Q{number} needs a reading passage and a numbered prompt in both languages")
+    return passage.strip(), prompt.strip()
 
 
 def _listening_passage(text: str, number: int, *, illustrated: bool) -> Tuple[str, str, str]:
@@ -3611,47 +3613,38 @@ def _assign_listening_voices(path: Path, questions: List[ComprehensionQuestionDa
             listening["spoken_choices_voice_role"] = cast["spoken_choices"]
 
 
-def _parse_listening_notebook(path: Path, slug: str) -> Tuple[ComprehensionQuestionData, ...]:
+def _parse_comprehension_source(
+    path: Path, *, slug: str, mode: str,
+) -> Tuple[ComprehensionQuestionData, ...]:
+    if mode not in {"ecrite", "orale"}:
+        raise ValueError(f"Invalid comprehension mode: {mode!r}")
+    oral = mode == "orale"
+    skill = "co" if oral else "ce"
+    strategies_heading = "### Listening strategies" if oral else "### Reading strategies"
     text = path.read_text(encoding="utf-8")
-    overview, *sections = re.split(r"(?m)^## Test \d+ · Q(\d+) — (.+)$", text)
-    clues = {
-        int(number): (topic, words, tip)
-        for number, topic, words, tip in re.findall(
-            r"(?m)^\| (\d+) · ([^|\n]+) \| ([^|\n]+) \| ([^|\n]+) \|$", overview
-        )
-    }
+    overview, *sections = re.split(r"(?m)^## Test (\d+) · Q(\d+) — (.+)$", text)
+    clues = {}
+    for number, topic, words, tip in re.findall(
+        r"(?m)^\| (\d+) · ([^|\n]+) \| ([^|\n]+) \| ([^|\n]+) \|$", overview
+    ):
+        if int(number) in clues or not all(value.strip() for value in (topic, words, tip)):
+            raise ValueError(f"{path.name} Q{number} needs one complete quick-review row")
+        clues[int(number)] = (topic, words, tip)
     questions = []
-    for index in range(0, len(sections), 3):
-        raw_number, title, block = sections[index:index + 3]
+    for index in range(0, len(sections), 4):
+        edition, raw_number, title, block = sections[index:index + 4]
         number = int(raw_number)
+        # The source series number can differ from the catalogue number.
+        if edition != sections[0]:
+            raise ValueError(f"{path.name} Q{number} belongs to a different test")
         if number not in clues or number != 39 - len(questions) or number < 1:
             raise ValueError(f"{path.name} needs numbered clues and questions descending from Q39")
         disclosures, _, learning = block.partition("### Vocabulary & useful expressions")
-        vocabulary, _, strategies = learning.partition("### Listening strategies")
+        vocabulary, _, strategies = learning.partition(strategies_heading)
         parts = re.findall(r"<summary>[^<]+</summary>\s*(.*?)\s*</details>", disclosures, re.S)
         if len(parts) != 3 or not vocabulary.strip() or not strategies.strip():
-            raise ValueError(f"{path.name} Q{number} has incomplete listening material")
+            raise ValueError(f"{path.name} Q{number} has incomplete notebook material")
         french, english, options = parts
-        media = {}
-        image = re.search(r"(?m)^!\[([^\]\n]+)\]\(([^)\n]+)\)$", disclosures)
-        if image:
-            if not (path.parent / image[2]).is_file():
-                raise ValueError(f"{path.name} Q{number} is missing its illustration")
-            media["image"] = f"study/images/{Path(image[2]).name}"
-            media["image_alt"] = image[1]
-        passage, prompt_fr, replies_fr = _listening_passage(french, number, illustrated=bool(image))
-        passage_en, prompt_en, replies_en = _listening_passage(english, number, illustrated=bool(image))
-
-        # Only speech before the numbered prompt belongs in the dialogue.
-        # An unnumbered « Question : » (Q23) is a speaker, not the exam prompt.
-        prefix, *segments = re.split(r"(?m)^\*\*([^*\n]+) :\*\* ", passage)
-        turns = [
-            {"speaker": speaker, "text": speech.strip()}
-            for speaker, speech in zip(segments[::2], segments[1::2])
-        ]
-        if prefix or any(not turn["text"] or "*" in turn["text"] for turn in turns):
-            raise ValueError(f"{path.name} Q{number} has an invalid French speaker turn")
-
         rows = re.findall(r"(?m)^\| ([A-D]) \| ([^|\n]+) \| ([^|\n]+) \|$", options)
         answers = re.findall(r"(?m)^\*\*Answer: ([A-D])\*\*$", options)
         explanations = re.findall(r"(?m)^\*\*([A-D])\.\*\* (.+)$", options)
@@ -3659,24 +3652,52 @@ def _parse_listening_notebook(path: Path, slug: str) -> Tuple[ComprehensionQuest
             [row[0] for row in rows] != list("ABCD")
             or [row[0] for row in explanations] != list("ABCD")
             or len(answers) != 1
+            or any(not value.strip() for row in rows + explanations for value in row[1:])
         ):
             raise ValueError(f"{path.name} Q{number} needs A–D, four explanations and one answer")
-        if replies_fr or replies_en:
-            if not replies_fr.startswith("**Propositions à l’oral") or not replies_en.startswith(
-                ("**Spoken replies", "**Spoken options")
-            ):
-                raise ValueError(f"{path.name} Q{number} only allows bilingual spoken replies after the prompt")
-            for column, replies in enumerate((replies_fr, replies_en), start=1):
-                if replies.split("\n\n")[1:] != [f"{row[0]}. {row[column]}" for row in rows]:
-                    raise ValueError(f"{path.name} Q{number} spoken replies do not match A–D")
-            media["spoken_choices"] = True
         rationales = dict(explanations)
         topic, words, tip = clues[number]
+        notebook = {
+            "title": f"Q{number} — {title}", "topic": topic, "clues": words, "tip": tip,
+            "vocabulary": vocabulary.strip(), "strategies": strategies.strip(),
+        }
+        if oral:
+            image = re.search(r"(?m)^!\[([^\]\n]+)\]\(([^)\n]+)\)$", disclosures)
+            if image:
+                if not (path.parent / image[2]).is_file():
+                    raise ValueError(f"{path.name} Q{number} is missing its illustration")
+                notebook["image"] = f"study/images/{Path(image[2]).name}"
+                notebook["image_alt"] = image[1]
+            passage, prompt_fr, replies_fr = _listening_passage(french, number, illustrated=bool(image))
+            passage_en, prompt_en, replies_en = _listening_passage(english, number, illustrated=bool(image))
+
+            # An unnumbered « Question : » (Q23) is a speaker, not the exam prompt.
+            prefix, *segments = re.split(r"(?m)^\*\*([^*\n]+) :\*\* ", passage)
+            turns = [
+                {"speaker": speaker, "text": speech.strip()}
+                for speaker, speech in zip(segments[::2], segments[1::2])
+            ]
+            if prefix or any(not turn["text"] or "*" in turn["text"] for turn in turns):
+                raise ValueError(f"{path.name} Q{number} has an invalid French speaker turn")
+            notebook["turns"] = turns
+            passage_fr = "\n\n".join(turn["text"] for turn in turns)
+            if replies_fr or replies_en:
+                if not replies_fr.startswith("**Propositions à l’oral") or not replies_en.startswith(
+                    ("**Spoken replies", "**Spoken options")
+                ):
+                    raise ValueError(f"{path.name} Q{number} only allows bilingual spoken replies after the prompt")
+                for column, replies in enumerate((replies_fr, replies_en), start=1):
+                    if replies.split("\n\n")[1:] != [f"{row[0]}. {row[column]}" for row in rows]:
+                        raise ValueError(f"{path.name} Q{number} spoken replies do not match A–D")
+                notebook["spoken_choices"] = True
+        else:
+            passage_fr, prompt_fr = _reading_passage(french, number)
+            passage_en, prompt_en = _reading_passage(english, number)
         questions.append(
             ComprehensionQuestionData(
-                content_key=f"co:{slug}:q{number:02d}",
+                content_key=f"{skill}:{slug}:q{number:02d}",
                 number=number,
-                passage_fr="\n\n".join(turn["text"] for turn in turns),
+                passage_fr=passage_fr,
                 passage_en=passage_en,
                 prompt_fr=prompt_fr,
                 prompt_en=prompt_en,
@@ -3691,181 +3712,16 @@ def _parse_listening_notebook(path: Path, slug: str) -> Tuple[ComprehensionQuest
                     )
                     for letter, fr, en in rows
                 ),
-                listening={
-                    **media,
-                    "title": f"Q{number} — {title}",
-                    "turns": turns,
-                    "topic": topic,
-                    "clues": words,
-                    "tip": tip,
-                    "vocabulary": vocabulary.strip(),
-                    "strategies": strategies.strip(),
-                },
+                listening=notebook if oral else {},
+                reading={} if oral else notebook,
             )
         )
     if not questions or len(clues) != len(questions):
-        raise ValueError(f"{path.name} listening clues and questions do not match")
-    _assign_listening_voices(path, questions)
+        raise ValueError(f"{path.name} notebook clues and questions do not match")
+    if oral:
+        _assign_listening_voices(path, questions)
     # The notebook is reviewed backwards; practice follows exam order.
     return tuple(reversed(questions))
-
-
-def _parse_comprehension_source(
-    path: Path,
-    *,
-    slug: str,
-    mode: str = "ecrite",
-    first_question_number: int = 1,
-    allow_missing_passage_translations: bool = False,
-) -> Tuple[ComprehensionQuestionData, ...]:
-    if mode not in {"ecrite", "orale"}:
-        raise ValueError(f"Invalid comprehension mode: {mode!r}")
-    if mode == "orale":
-        return _parse_listening_notebook(path, slug)
-    if first_question_number < 1:
-        raise ValueError("Comprehension question numbering must start above zero")
-
-    text = path.read_text(encoding="utf-8")
-    parts = re.split(
-        r"(?m)^## \*\*Q(\d+)\*\*\s*$",
-        text,
-    )[1:]
-    if not parts or len(parts) % 2:
-        raise ValueError(f"No valid comprehension questions in {path.name}")
-
-    questions: List[ComprehensionQuestionData] = []
-    for index in range(0, len(parts), 2):
-        number = int(parts[index])
-        block = parts[index + 1]
-        passage_match = re.search(
-            r"### \*\*(?:Passage|Dialogue)\*\*\s*```\s*\n(.*?)\n```",
-            block,
-            flags=re.DOTALL,
-        )
-        if not passage_match:
-            raise ValueError(f"{path.name} Q{number} has no passage")
-        passage = passage_match.group(1).strip()
-        translation_match = re.search(
-            r"\n\s*\((.+)\)\s*$",
-            passage,
-            flags=re.DOTALL,
-        )
-        if translation_match:
-            passage_fr = _ce_plain_text(passage[:translation_match.start()])
-            passage_en = _ce_plain_text(translation_match.group(1))
-        elif allow_missing_passage_translations:
-            passage_fr = _ce_plain_text(passage)
-            passage_en = ""
-        else:
-            raise ValueError(f"{path.name} Q{number} has no passage translation")
-
-        prompt_match = re.search(
-            r"(?m)^\|\s*\*\*Prompt\*\*\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*$",
-            block,
-        )
-        if not prompt_match:
-            raise ValueError(f"{path.name} Q{number} has no prompt row")
-
-        choice_rows = re.findall(
-            r"(?m)^\|\s*(\*\*)?([A-D])(?:\*\*)?\s*"
-            r"\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*$",
-            block,
-        )
-        if len(choice_rows) != 4:
-            raise ValueError(
-                f"{path.name} Q{number} must have four choices, "
-                f"found {len(choice_rows)}"
-            )
-        choice_letters = [letter for _marker, letter, _fr, _en in choice_rows]
-        if len(set(choice_letters)) != 4 or set(choice_letters) != set("ABCD"):
-            raise ValueError(
-                f"{path.name} Q{number} choices must use A, B, C and D exactly once"
-            )
-        bold_answers = [
-            letter for marker, letter, _text_fr, _text_en in choice_rows if marker
-        ]
-        heading_match = re.search(
-            r"### \*\*Correct Answer:\s*([A-D])\s*--.*?\*\*",
-            block,
-        )
-        if heading_match:
-            correct_letter = heading_match.group(1)
-            if bold_answers and bold_answers != [correct_letter]:
-                raise ValueError(
-                    f"{path.name} Q{number} has conflicting correct answers"
-                )
-        elif len(bold_answers) == 1:
-            correct_letter = bold_answers[0]
-        else:
-            raise ValueError(f"{path.name} Q{number} has no correct answer")
-
-        correct_explanation = ""
-        if heading_match:
-            explanation_end = re.search(
-                r"### \*\*Why the others are wrong\*\*",
-                block[heading_match.end():],
-            )
-            raw_explanation = block[heading_match.end():]
-            if explanation_end:
-                raw_explanation = raw_explanation[:explanation_end.start()]
-            correct_explanation = _ce_plain_text(raw_explanation)
-
-        rationales: Dict[str, str] = {}
-        why_match = re.search(
-            r"### \*\*Why the others are wrong\*\*(.*)$",
-            block,
-            flags=re.DOTALL,
-        )
-        if why_match:
-            rationale_parts = re.split(
-                r"(?m)^\*\*([A-D])\s*--.*?\*\*\s*",
-                why_match.group(1),
-            )[1:]
-            for rationale_index in range(0, len(rationale_parts), 2):
-                letter = rationale_parts[rationale_index]
-                rationale = rationale_parts[rationale_index + 1]
-                rationales[letter] = _ce_plain_text(rationale)
-
-        choices = tuple(
-            ComprehensionChoiceData(
-                letter=letter,
-                text_fr=_ce_plain_text(text_fr),
-                text_en=_ce_plain_text(text_en),
-                rationale=rationales.get(letter, ""),
-                is_correct=(letter == correct_letter),
-            )
-            for _marker, letter, text_fr, text_en in choice_rows
-        )
-        if sum(choice.is_correct for choice in choices) != 1:
-            raise ValueError(
-                f"{path.name} Q{number} must have exactly one correct choice"
-            )
-        questions.append(
-            ComprehensionQuestionData(
-                content_key=f"ce:{slug}:q{number:02d}",
-                number=number,
-                passage_fr=passage_fr,
-                passage_en=passage_en,
-                prompt_fr=_ce_plain_text(prompt_match.group(1)),
-                prompt_en=_ce_plain_text(prompt_match.group(2)),
-                correct_explanation=correct_explanation,
-                choices=choices,
-            )
-        )
-
-    question_numbers = [question.number for question in questions]
-    expected_numbers = list(
-        range(
-            first_question_number,
-            first_question_number + len(questions),
-        )
-    )
-    if question_numbers != expected_numbers:
-        raise ValueError(
-            f"{path.name} question numbers must be consecutive from "
-            f"Q{first_question_number}"
-        )
-    return tuple(questions)
 
 
 def load_comprehension_tests() -> List[ComprehensionTestData]:
@@ -3884,16 +3740,8 @@ def load_comprehension_tests() -> List[ComprehensionTestData]:
         if Path(source_name).name != source_name:
             raise ValueError(f"Invalid comprehension source path: {source_name!r}")
         path = COMPREHENSION_DIR / ("ce" if mode == "ecrite" else "co") / source_name
-        questions = _parse_comprehension_source(
-            path,
-            slug=item["slug"],
-            mode=mode,
-            first_question_number=int(item.get("first_question_number", 1)),
-            allow_missing_passage_translations=bool(
-                item.get("allow_missing_passage_translations", False)
-            ),
-        )
-        expected_count = int(item.get("expected_question_count", 36))
+        questions = _parse_comprehension_source(path, slug=item["slug"], mode=mode)
+        expected_count = int(item.get("expected_question_count", 39))
         is_published = bool(item.get("is_published", False))
         if is_published and len(questions) != expected_count:
             raise ValueError(
@@ -4558,7 +4406,7 @@ def _parse_storage_subject_vocabulary(
 def parse_comprehension_vocabulary(
     tests: Optional[List[ComprehensionTestData]] = None,
 ) -> List[ComprehensionVocabularyData]:
-    """Load one rich, source-linked vocabulary deck per comprehension test."""
+    """Load optional source-linked decks independently of notebook vocabulary."""
     if tests is None:
         tests = load_comprehension_tests()
 
@@ -4569,8 +4417,6 @@ def parse_comprehension_vocabulary(
     seen_ids: Dict[str, str] = {}
     vocabulary: List[ComprehensionVocabularyData] = []
     paths = sorted(COMPREHENSION_VOCABULARY_DIR.glob("*.json"))
-    if not paths:
-        raise ValueError("No comprehension-vocabulary JSON files found")
 
     expected_kinds = tuple(
         kind
@@ -4743,18 +4589,6 @@ def parse_comprehension_vocabulary(
                 )
             )
 
-    missing_tests = sorted(set(tests_by_slug) - set(seen_tests))
-    if missing_tests:
-        raise ValueError(
-            "Missing comprehension vocabulary for tests: "
-            + ", ".join(missing_tests)
-        )
-    expected_total = len(tests_by_slug) * COMPREHENSION_VOCABULARY_PER_TEST
-    if len(vocabulary) != expected_total:
-        raise ValueError(
-            f"Expected {expected_total} comprehension-vocabulary entries, "
-            f"got {len(vocabulary)}"
-        )
     return vocabulary
 
 

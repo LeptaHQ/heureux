@@ -7,6 +7,7 @@ import json
 import re
 import tempfile
 from collections import Counter
+from dataclasses import replace
 from html.parser import HTMLParser
 from pathlib import Path
 from unittest.mock import patch
@@ -16,6 +17,8 @@ from django.test import SimpleTestCase
 from django.urls import reverse
 
 from study.catalogue import loader as content
+
+from .test_comprehension import reading_test
 
 
 # Keep the corpus check limited to constructions audited as subjunctive.
@@ -568,73 +571,39 @@ class PhraseParserTests(SimpleTestCase):
 
 
 class ComprehensionVocabularyParserTests(SimpleTestCase):
-    @classmethod
-    def setUpClass(cls):
-        super().setUpClass()
-        cls.tests = content.load_comprehension_tests()
+    def test_empty_catalogue_and_reading_notebook_do_not_require_decks(self):
+        with tempfile.TemporaryDirectory() as directory:
+            with patch.object(content, "COMPREHENSION_VOCABULARY_DIR", Path(directory) / "vocabulary"):
+                self.assertEqual(content.parse_comprehension_vocabulary([]), [])
+                self.assertEqual(content.parse_comprehension_vocabulary([reading_test()]), [])
 
-    def test_bundled_bank_has_fifty_source_grounded_entries_per_test(self):
-        vocabulary = content.parse_comprehension_vocabulary(self.tests)
-        response_ids = {
-            phrase.phrase_id.casefold()
-            for phrase in content.parse_phrases(content.parse_responses())
-        }
-        subject_ids = {
-            phrase.phrase_id.casefold()
-            for phrase in content.parse_subject_vocabulary(
-                content.parse_responses()
-            )
-        }
-
-        self.assertEqual(len(vocabulary), 450)
-        self.assertEqual(
-            Counter(item.test_slug for item in vocabulary),
+    def test_optional_deck_still_requires_fifty_source_grounded_entries(self):
+        kinds = [kind for kind in content.COMPREHENSION_VOCABULARY_KINDS for _ in range(10)]
+        entries = [
             {
-                f"test-{number}": 50
-                for number in (1, 2, 3, 4, 5, 6, 7, 9, 10)
-            },
-        )
-        self.assertEqual(
-            Counter(item.phrase.category for item in vocabulary),
-            {
-                category: 90
-                for category in content.COMPREHENSION_VOCABULARY_CATEGORIES.values()
-            },
-        )
-        self.assertTrue(
-            all(item.phrase.tier == "comprehension" for item in vocabulary)
-        )
-        comprehension_ids = {
-            item.phrase.phrase_id.casefold() for item in vocabulary
-        }
-        self.assertEqual(len(comprehension_ids), 450)
-        self.assertTrue(comprehension_ids.isdisjoint(response_ids))
-        self.assertTrue(comprehension_ids.isdisjoint(subject_ids))
-
-    def test_parser_rejects_a_target_absent_from_its_cited_questions(self):
-        payload = json.loads(
-            (
-                content.COMPREHENSION_VOCABULARY_DIR / "test_01.json"
-            ).read_text(encoding="utf-8")
-        )
-        payload["entries"][0]["french"] = "terme totalement absent"
-        payload["entries"][0]["example"] = (
-            "Ce terme totalement absent ne vient pas de la source."
-        )
-
+                "id": f"CE01V{i:03d}", "kind": kind, "french": f"terme {i:02d}",
+                "english": f"term {i}", "example": f"Voici le terme {i:02d}.",
+                "usage": "En contexte.", "questions": [39],
+            }
+            for i, kind in enumerate(kinds, start=1)
+        ]
+        source = reading_test()
+        question = replace(source.questions[-1], passage_fr=" ".join(entry["example"] for entry in entries))
+        test = replace(source, questions=(question,))
+        payload = {"test_slug": test.slug, "mode": test.mode, "entries": entries}
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "test_01.json"
-            path.write_text(
-                json.dumps(payload, ensure_ascii=False),
-                encoding="utf-8",
-            )
-            with patch.object(
-                content,
-                "COMPREHENSION_VOCABULARY_DIR",
-                Path(directory),
-            ):
-                with self.assertRaisesRegex(
-                    ValueError,
-                    "french target is not present",
-                ):
-                    content.parse_comprehension_vocabulary([self.tests[0]])
+            with patch.object(content, "COMPREHENSION_VOCABULARY_DIR", Path(directory)):
+                path.write_text(json.dumps(payload), encoding="utf-8")
+                vocabulary = content.parse_comprehension_vocabulary([test])
+                self.assertEqual(len(vocabulary), 50)
+                self.assertEqual(
+                    Counter(item.phrase.category for item in vocabulary),
+                    {name: 10 for name in content.COMPREHENSION_VOCABULARY_CATEGORIES.values()},
+                )
+                with self.assertRaisesRegex(ValueError, "unknown test"):
+                    content.parse_comprehension_vocabulary([])
+                entries[0].update(french="terme absent", example="Voici le terme absent.")
+                path.write_text(json.dumps(payload), encoding="utf-8")
+                with self.assertRaisesRegex(ValueError, "french target is not present"):
+                    content.parse_comprehension_vocabulary([test])

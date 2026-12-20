@@ -269,6 +269,18 @@ urlpatterns = [
         name="comprehension_question_study_toggle",
     ),
     path(
+        "comprehension/ecrite/tests/<slug:test_slug>/quick-review/",
+        views.comprehension_quick_review,
+        {"mode": "ecrite"},
+        name="reading_quick_review",
+    ),
+    path(
+        "comprehension/ecrite/tests/<slug:test_slug>/a-refaire/",
+        views.comprehension_marker,
+        {"mode": "ecrite"},
+        name="comprehension_retry",
+    ),
+    path(
         "comprehension/ecrite/tests/<slug:test_slug>/progression/",
         views.comprehension_test_completion,
         {"mode": "ecrite"},
@@ -349,17 +361,20 @@ urlpatterns = [
     ),
     path(
         "comprehension/orale/tests/<slug:test_slug>/quick-review/",
-        views.listening_quick_review,
+        views.comprehension_quick_review,
+        {"mode": "orale"},
         name="listening_quick_review",
     ),
     path(
         "comprehension/orale/tests/<slug:test_slug>/a-refaire/",
-        views.listening_marker,
+        views.comprehension_marker,
+        {"mode": "orale"},
         name="comprehension_oral_retry",
     ),
     path(
         "comprehension/orale/tests/<slug:test_slug>/questions/<int:number>/marqueurs/",
-        views.listening_marker,
+        views.comprehension_marker,
+        {"mode": "orale"},
         name="comprehension_oral_question_marker",
     ),
     path(

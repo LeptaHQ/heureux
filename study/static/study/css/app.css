@@ -10186,7 +10186,7 @@ html:not([data-collection-view-mode="table"])
   }
   .collection-table--listening .ce-group-test-row { padding-inline: 0.3rem; }
   .collection-table--listening .ce-group-test-row__actions { gap: 0.1rem; }
-  .collection-table--listening .ce-group-test-row__arrow { display: none; }
+  .co .ce-group-test-row__arrow { display: none; }
 }
 .ce-study-index__hero {
   display: grid;
@@ -11018,6 +11018,10 @@ button.ce-choice:focus-visible .ce-choice__radio {
 .ce-rationales > div,
 .ce-translation__body {
   border-top: 1px solid var(--border);
+}
+.ce-rationales > .markdown-prose {
+  padding: 0.7rem 0.75rem;
+  overflow-wrap: anywhere;
 }
 .ce-rationales article {
   display: grid;

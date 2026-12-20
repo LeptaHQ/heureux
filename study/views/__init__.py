@@ -27,8 +27,8 @@ from .comprehension import (
     comprehension_study_list,
     comprehension_test_completion,
     comprehension_test_detail,
-    listening_marker,
-    listening_quick_review,
+    comprehension_marker,
+    comprehension_quick_review,
     listening_session_delete,
     listening_simulation,
 )

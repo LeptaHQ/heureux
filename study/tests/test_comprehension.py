@@ -17,7 +17,9 @@ from django.urls import reverse
 from study.catalogue import loader as content
 from study.management.commands.import_content import Command
 from study.models import (
+    Annotation,
     Card,
+    CardState,
     CardType,
     ComprehensionAnswer,
     ComprehensionAttempt,
@@ -25,33 +27,99 @@ from study.models import (
     ComprehensionChoice,
     ComprehensionMode,
     ComprehensionQuestion,
+    ComprehensionQuestionOverride,
     ComprehensionQuestionStudy,
     ComprehensionTest,
     ComprehensionTestCompletion,
     Phrase,
+    PhraseCategory,
     PhraseTier,
+    Rating,
+    ReviewLog,
+    ReviewSession,
 )
 from study.views.account import ACCOUNT_EXPORT_VERSION
 
 from . import factories
 
 
+READING_NOTEBOOK = """\
+## Test 1 · Quick review
+| Question | Look for | What to do with it |
+| --- | --- | --- |
+| 39 · Library hours | *dès mardi* | Check when the change starts. |
+
+## Test 1 · Q39 — La bibliothèque
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+Avis aux lecteurs.
+
+Dès mardi, la bibliothèque ouvrira à midi.
+
+**Question 39.** Quand les horaires changent-ils ?
+</details>
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+Notice to readers.
+
+Starting Tuesday, the library will open at noon.
+
+**Question 39.** When do the hours change?
+</details>
+<details markdown="1">
+<summary>Q39 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Lundi | Monday |
+| B | Mardi | Tuesday |
+| C | Jeudi | Thursday |
+| D | Vendredi | Friday |
+
+**Answer: B**
+
+**A.** Monday is too early.
+**B.** *Dès mardi* means starting Tuesday.
+**C.** Thursday is two days later.
+**D.** Friday is three days later.
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| *à midi* | at noon |
+
+### Reading strategies
+
+Separate the date from the opening time.
+"""
+
+
+def reading_test(source=READING_NOTEBOOK, count=1):
+    with tempfile.TemporaryDirectory() as directory:
+        root = Path(directory)
+        (root / "ce").mkdir()
+        (root / "ce/test_01.md").write_text(source, encoding="utf-8")
+        manifest = root / "tests.json"
+        manifest.write_text(json.dumps({"tests": [{
+            "slug": "ce-test-1", "mode": "ecrite", "number": 1, "source": "test_01.md",
+            "expected_question_count": count, "is_published": True,
+        }]}), encoding="utf-8")
+        with patch.object(content, "COMPREHENSION_DIR", root), patch.object(content, "COMPREHENSION_TESTS_PATH", manifest):
+            return content.load_comprehension_tests()[0]
+
+
 class ComprehensionContentTests(SimpleTestCase):
     def test_bundled_tests_are_complete_or_explicitly_unpublished(self):
-        tests = content.load_comprehension_tests()
+        tests = [test for test in content.load_comprehension_tests() if test.mode == "orale"]
 
         self.assertEqual(
             [test.slug for test in tests],
             [
-                "test-1",
-                "test-2",
-                "test-3",
-                "test-4",
-                "test-5",
-                "test-6",
-                "test-7",
-                "test-9",
-                "test-10",
                 "co-test-1",
                 "co-test-2",
                 "co-test-3",
@@ -99,11 +167,11 @@ class ComprehensionContentTests(SimpleTestCase):
         )
         self.assertEqual(
             [len(test.questions) for test in tests],
-            [39] * 52,
+            [39] * 43,
         )
         self.assertEqual(
             [test.is_published for test in tests],
-            [True] * 52,
+            [True] * 43,
         )
         self.assertEqual(
             {
@@ -122,9 +190,6 @@ class ComprehensionContentTests(SimpleTestCase):
             )
         )
         self.assertTrue(
-            all(not question.passage_en for question in tests[2].questions)
-        )
-        self.assertTrue(
             all(
                 len(question.choices) == 4
                 and sum(choice.is_correct for choice in question.choices) == 1
@@ -133,49 +198,34 @@ class ComprehensionContentTests(SimpleTestCase):
             )
         )
 
-    def test_missing_passage_translations_require_an_explicit_manifest_opt_in(self):
-        with self.assertRaisesRegex(
-            ValueError,
-            "Q1 has no passage translation",
+    def test_reading_notebook_keeps_bilingual_paragraphs_and_original_numbers_without_audio(self):
+        overview, section = READING_NOTEBOOK.split("\n\n", 1)
+        clue = overview.splitlines()[-1]
+        source = "\n\n".join((overview + "\n" + clue.replace("39", "38"), section, section.replace("39", "38")))
+        test = reading_test(source, count=2)
+        self.assertEqual([q.number for q in test.questions], [38, 39])
+        question = test.questions[-1]
+        self.assertEqual(question.content_key, "ce:ce-test-1:q39")
+        self.assertEqual(question.passage_fr, "Avis aux lecteurs.\n\nDès mardi, la bibliothèque ouvrira à midi.")
+        self.assertEqual(question.prompt_en, "When do the hours change?")
+        self.assertEqual(question.listening, {})
+        self.assertEqual(question.reading["topic"], "Library hours")
+        self.assertTrue(question.choices[1].is_correct)
+        self.assertEqual(question.correct_explanation, "*Dès mardi* means starting Tuesday.")
+
+    def test_reading_notebook_requires_matching_clues_and_complete_bilingual_questions(self):
+        for old, new, error in (
+            ("| 39 ·", "| 38 ·", "numbered clues"),
+            ("**Question 39.** When", "**Question 38.** When", "numbered prompt"),
+            ("| D |", "| C |", "A–D"),
+            ("**D.**", "**C.**", "four explanations"),
+            ("**Answer: B**", "", "one answer"),
+            ("### Reading strategies", "### Listening strategies", "incomplete notebook"),
         ):
-            content._parse_comprehension_source(
-                content.COMPREHENSION_DIR / "ce" / "test_03.md",
-                slug="test-3",
-            )
-
-    def test_complete_test_one_includes_its_final_question(self):
-        test = content.load_comprehension_tests()[0]
-        final_question = test.questions[-1]
-
-        self.assertEqual(final_question.number, 39)
-        self.assertEqual(
-            next(
-                choice.letter
-                for choice in final_question.choices
-                if choice.is_correct
-            ),
-            "D",
-        )
-        self.assertTrue(final_question.correct_explanation)
-
-    def test_parser_rejects_duplicate_choice_letters(self):
-        source = (content.COMPREHENSION_DIR / "ce" / "test_02.md").read_text(
-            encoding="utf-8"
-        )
-        malformed = source.replace(
-            "| D | Des voyages | Trips |",
-            "| C | Des voyages | Trips |",
-            1,
-        )
-        with tempfile.TemporaryDirectory() as directory:
-            path = Path(directory) / "duplicate-choice.md"
-            path.write_text(malformed, encoding="utf-8")
-
-            with self.assertRaisesRegex(
-                ValueError,
-                "A, B, C and D exactly once",
-            ):
-                content._parse_comprehension_source(path, slug="test")
+            with self.subTest(old=old), self.assertRaisesRegex(ValueError, error):
+                reading_test(READING_NOTEBOOK.replace(old, new))
+        with self.assertRaisesRegex(ValueError, "needs 39 questions"):
+            reading_test(count=39)
 
     def test_oral_audio_text_has_no_english_placeholders(self):
         english_markers = (
@@ -892,7 +942,7 @@ class ComprehensionContentTests(SimpleTestCase):
 
     def test_listening_cast_rejects_missing_speakers_and_misassigned_narration(self):
         source = content.COMPREHENSION_DIR / "co" / "test_04.md"
-        questions = content._parse_listening_notebook(source, "co-test-4")
+        questions = content._parse_comprehension_source(source, slug="co-test-4", mode="orale")
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / source.name
             for number, slot, role in ((6, "À l’accueil", None), (6, "spoken_choices", "E"), (9, "prompt", "F")):
@@ -917,7 +967,7 @@ class ComprehensionContentTests(SimpleTestCase):
                 with self.subTest(original=original):
                     path.write_text(source.replace(original, replacement), encoding="utf-8")
                     with self.assertRaisesRegex(ValueError, "Q2 spoken replies do not match"):
-                        content._parse_listening_notebook(path, "co-test-1")
+                        content._parse_comprehension_source(path, slug="co-test-1", mode="orale")
 
 
 class ListeningMigrationTests(TransactionTestCase):
@@ -956,11 +1006,11 @@ class ListeningMigrationTests(TransactionTestCase):
             for number in (1, 4, 5, 6, *range(8, 44))
         ]
         archived = factories.make_comprehension_test(mode=ComprehensionMode.ORALE, number=44)
-        tests = content.load_comprehension_tests()
+        tests = [test for test in content.load_comprehension_tests() if test.mode == "orale"]
         command = Command()
-        command._import_comprehension_tests([test for test in tests if test.mode != "orale" or test.number <= 3])
+        command._import_comprehension_tests([test for test in tests if test.number <= 3])
         new = ComprehensionTest.objects.get(slug="co-test-1")
-        written = ComprehensionTest.objects.get(slug="test-1")
+        written = factories.make_comprehension_test(question_count=1)
         for test in (old, new, written, archived):
             question = test.questions.get(number=1)
             attempt = attempts.create(
@@ -983,7 +1033,7 @@ class ListeningMigrationTests(TransactionTestCase):
         )
         ComprehensionAnswer.objects.create(attempt_id=active.pk, question_id=pinned[-1]["id"], is_correct=False)
 
-        MigrationExecutor(connection).migrate(latest)
+        MigrationExecutor(connection).migrate([("study", "0096_shared_expression_models")])
         self.assertEqual(
             set(ComprehensionTest.objects.filter(mode="orale").values_list("slug", flat=True)),
             {new.slug, "co-test-2", "co-test-3"},
@@ -1044,10 +1094,143 @@ class ListeningMigrationTests(TransactionTestCase):
         self.assertEqual(resumed.answers.get().question.number, 23)
 
 
+class ReadingMigrationTests(TransactionTestCase):
+    def test_reset_removes_only_reading_data_and_keeps_shared_progress(self):
+        executor = MigrationExecutor(connection)
+        latest = executor.loader.graph.leaf_nodes()
+        self.addCleanup(lambda: MigrationExecutor(connection).migrate(latest))
+        executor.migrate([("study", "0096_shared_expression_models")])
+        user = factories.make_user()
+        reading = factories.make_comprehension_test(question_count=1)
+        archived = factories.make_comprehension_test(number=2, question_count=1, is_published=False)
+        archived.is_active = False
+        archived.save(update_fields=["is_active"])
+        oral = factories.make_comprehension_test(question_count=1, mode=ComprehensionMode.ORALE)
+        for test in (reading, archived, oral):
+            question = test.questions.get()
+            factories.make_comprehension_attempt(user=user, test=test, answered_questions=1)
+            test.explicit_completions.create(user=user)
+            test.retry_markers.create(user=user)
+            ComprehensionQuestionStudy.objects.create(user=user, question=question)
+            ComprehensionQuestionOverride.objects.create(user=user, question=question, kind="completed")
+            Annotation.objects.create(
+                user=user, kind="note", body=test.slug, source_path=f"/comprehension/{test.mode}/tests/{test.slug}/",
+            )
+        category = PhraseCategory.objects.create(name="Reading", slug="reading", content_key="reading")
+        exclusive = factories.make_phrase(tier=PhraseTier.COMPREHENSION, category=category)
+        exclusive.source_questions.add(reading.questions.get())
+        orphan = factories.make_phrase(tier=PhraseTier.COMPREHENSION, category=category, is_active=False)
+        orphan.phrase_id = "CE02V001"
+        orphan.save(update_fields=["phrase_id"])
+        shared = factories.make_phrase(tier=PhraseTier.COMPREHENSION)
+        shared.source_questions.add(reading.questions.get(), oral.questions.get())
+        shared.phrase_id = "CE01V002"
+        shared.save(update_fields=["phrase_id"])
+        expression = factories.make_phrase(tier=PhraseTier.COMPREHENSION)
+        expression.source_questions.add(reading.questions.get())
+        expression.source_prompts.add(factories.make_response().prompts.get())
+        retired_card, kept_card = [
+            factories.make_phrase_card(user=user, phrase=phrase, reps=4) for phrase in (exclusive, shared)
+        ]
+        for card in (retired_card, kept_card):
+            ReviewLog.objects.create(
+                user=user, card=card, rating=Rating.GOOD, state_before=CardState.NEW, state_after=CardState.REVIEW,
+            )
+            Annotation.objects.create(
+                user=user, kind="highlight", source_key=f"phrase:{card.phrase.phrase_id}:catalog",
+                source_path="/revision/", quote="mot", start_offset=0, end_offset=3,
+            )
+        Annotation.objects.create(user=user, kind="note", source_path="/vocabulaire/categories/reading/?lot=1")
+        Annotation.objects.create(user=user, kind="note", source_path="/ce/tests/test-1/")
+        mixed = ReviewSession.objects.create(
+            user=user, scope={"kind": "revisit"}, current_card=kept_card, presentation_token="keep",
+            previous_card=retired_card, previous_review=retired_card.reviews.get(),
+            revisit_seen_card_ids=[str(retired_card.pk), kept_card.pk],
+        )
+        scoped = ReviewSession.objects.create(
+            user=factories.make_user(), scope={"test": reading.slug}, presentation_token="old",
+        )
+        orphan_card = factories.make_phrase_card(user=factories.make_user(), phrase=orphan)
+        revisit = ReviewSession.objects.create(
+            user=orphan_card.user, scope={"kind": "revisit"}, current_card=orphan_card,
+            presentation_token="retired", revisit_seen_card_ids=[orphan_card.pk],
+        )
+        deck = ReviewSession.objects.create(
+            user=factories.make_user(), scope={"kind": "vocab", "category": category.slug},
+        )
+        MigrationExecutor(connection).migrate(latest)
+
+        self.assertEqual(ComprehensionTest.objects.get(), oral)
+        self.assertEqual(ComprehensionAnswer.objects.get().attempt.test, oral)
+        self.assertEqual(ComprehensionTestCompletion.objects.get().test, oral)
+        self.assertEqual(ComprehensionQuestionStudy.objects.get().question.test, oral)
+        self.assertEqual(ComprehensionQuestionOverride.objects.get().question.test, oral)
+        self.assertEqual(user.subject_retries.get().comprehension_test, oral)
+        self.assertEqual(set(Phrase.objects.all()), {shared, expression})
+        self.assertFalse(PhraseCategory.objects.filter(pk=category.pk).exists())
+        self.assertEqual(Card.objects.get(), kept_card)
+        self.assertEqual(ReviewLog.objects.get().card, kept_card)
+        self.assertEqual(Annotation.objects.get(kind="note").body, oral.slug)
+        self.assertEqual(Annotation.objects.get(kind="highlight").source_key, f"phrase:{shared.phrase_id}:catalog")
+        mixed.refresh_from_db()
+        scoped.refresh_from_db()
+        revisit.refresh_from_db()
+        deck.refresh_from_db()
+        self.assertEqual((mixed.previous_card_id, mixed.previous_review_id), (None, None))
+        self.assertEqual((mixed.current_card, mixed.presentation_token, mixed.revisit_seen_card_ids),
+                         (kept_card, "keep", [kept_card.pk]))
+        self.assertEqual((scoped.scope, scoped.presentation_token), ({}, ""))
+        self.assertEqual((revisit.current_card_id, revisit.presentation_token, revisit.revisit_seen_card_ids),
+                         (None, "", []))
+        self.assertEqual(revisit.scope, {"kind": "revisit"})
+        self.assertEqual(deck.scope, {})
+
+        command = Command()
+        retained = command._import_phrases([], {})
+        command._link_comprehension_vocabulary([], retained=retained)
+        self.assertEqual(shared.source_questions.get().test, oral)
+        self.assertEqual(set(Phrase.objects.filter(is_active=True)), {shared, expression})
+        self.assertEqual(Card.objects.get().reps, 4)
+
+
 class ComprehensionImportTests(TestCase):
-    def test_import_publishes_the_complete_group_one_content(self):
+    def test_first_reading_notebook_has_unscored_review_and_pinned_corrections(self):
+        command = Command()
+        notebook = reading_test()
+        command._import_comprehension_tests([notebook])
+        self.client.force_login(factories.make_user())
+        test = ComprehensionTest.objects.get()
+        question = test.questions.get()
+        review = self.client.get(reverse("study:reading_quick_review", args=[test.slug]))
+        self.assertContains(review, "Library hours")
+        self.assertContains(review, "Look for")
+        self.assertNotContains(review, "Listen for")
+        study = self.client.get(reverse("study:comprehension_question_study", args=[test.slug, 39]))
+        self.assertContains(study, "Astuces de lecture")
+        self.assertFalse(test.attempts.exists())
+        page = self.client.post(reverse("study:comprehension_start", args=[test.slug]), follow=True)
+        self.assertContains(page, "Avis aux lecteurs.<br><br>Dès mardi")
+        self.assertNotContains(page, "Starting Tuesday")
+        self.assertNotContains(page, "at noon")
+        self.assertNotContains(page, "Separate the date")
+        self.assertNotContains(page, "data-co-audio-reader")
+        attempt = page.context["attempt"]
+        self.assertEqual(attempt.current_question, 39)
+        self.assertNotIn("listening", attempt.content_snapshot["questions"][0])
+        command._import_comprehension_tests([reading_test(READING_NOTEBOOK.replace("Separate the date", "Different tip"))])
+        url = reverse("study:comprehension_question", args=[test.slug, attempt.pk, 39])
+        self.client.post(url, {"choice": question.choices.get(letter="B").pk})
+        results = self.client.get(reverse("study:comprehension_results", args=[test.slug, attempt.pk]))
+        for response in (results, self.client.get(url + "?correction=1")):
+            self.assertContains(response, "Notice to readers.<br><br>Starting Tuesday")
+            self.assertContains(response, "<td><em>à midi</em></td>")
+            self.assertContains(response, "Separate the date")
+            self.assertContains(response, "<em>Dès mardi</em> means starting Tuesday.")
+            self.assertNotContains(response, "Different tip")
+
+    def test_import_publishes_the_complete_listening_catalogue(self):
         Command()._import_comprehension_tests(
-            content.load_comprehension_tests()
+            [test for test in content.load_comprehension_tests() if test.mode == "orale"]
         )
 
         self.assertEqual(
@@ -1062,15 +1245,6 @@ class ComprehensionImportTests(TestCase):
                 )
             ),
             [
-                ("ecrite", 1, True),
-                ("ecrite", 2, True),
-                ("ecrite", 3, True),
-                ("ecrite", 4, True),
-                ("ecrite", 5, True),
-                ("ecrite", 6, True),
-                ("ecrite", 7, True),
-                ("ecrite", 9, True),
-                ("ecrite", 10, True),
                 ("orale", 1, True),
                 ("orale", 2, True),
                 ("orale", 3, True),
@@ -1127,15 +1301,6 @@ class ComprehensionImportTests(TestCase):
                 )
             },
             {
-                ("ecrite", 1): 39,
-                ("ecrite", 2): 39,
-                ("ecrite", 3): 39,
-                ("ecrite", 4): 39,
-                ("ecrite", 5): 39,
-                ("ecrite", 6): 39,
-                ("ecrite", 7): 39,
-                ("ecrite", 9): 39,
-                ("ecrite", 10): 39,
                 ("orale", 1): 39,
                 ("orale", 2): 39,
                 ("orale", 3): 39,
@@ -1209,11 +1374,11 @@ class ComprehensionImportTests(TestCase):
         self.assertEqual(fresh.context["navigator"][0]["number"], 1)
 
     def test_import_is_idempotent_and_preserves_learner_answers(self):
-        tests = content.load_comprehension_tests()
+        tests = [reading_test()]
         command = Command()
         command._import_comprehension_tests(tests)
-        test = ComprehensionTest.objects.get(slug="test-1")
-        question = test.questions.get(number=1)
+        test = ComprehensionTest.objects.get(slug="ce-test-1")
+        question = test.questions.get(number=39)
         question_pk = question.pk
         user = factories.make_user("ce-import")
         attempt = factories.make_comprehension_attempt(user=user, test=test)
@@ -1307,8 +1472,15 @@ class ComprehensionImportTests(TestCase):
         )
 
     def test_vocabulary_import_links_sources_and_preserves_card_progress(self):
-        tests = content.load_comprehension_tests()
-        vocabulary = content.parse_comprehension_vocabulary(tests)
+        tests = [reading_test()]
+        vocabulary = [content.ComprehensionVocabularyData(
+            test_slug=tests[0].slug, question_numbers=(39,),
+            phrase=content.PhraseData(
+                phrase_id="CE01V001", tier="comprehension", category="Compréhension · Mots clés",
+                english_cue="at noon", expression="à midi", anchor="à midi", example="Elle ouvre à midi.",
+                note="Time", sources_raw="CE · Test 1 · Q39", sources=(), order=1,
+            ),
+        )]
         command = Command()
         command._import_phrases(
             [item.phrase for item in vocabulary],
@@ -1322,7 +1494,7 @@ class ComprehensionImportTests(TestCase):
                 tier=PhraseTier.COMPREHENSION,
                 is_active=True,
             ).count(),
-            450,
+            1,
         )
         first_item = vocabulary[0]
         first_phrase = Phrase.objects.get(
@@ -1353,7 +1525,7 @@ class ComprehensionImportTests(TestCase):
             user=user,
             phrase__tier=PhraseTier.COMPREHENSION,
         )
-        self.assertEqual(cards.count(), 450)
+        self.assertEqual(cards.count(), 1)
         self.assertEqual(
             set(cards.values_list("card_type", flat=True)),
             {CardType.PHRASE_PRODUCTION},
@@ -1373,6 +1545,13 @@ class ComprehensionImportTests(TestCase):
         card.refresh_from_db()
         self.assertEqual(card.reps, 7)
         self.assertEqual(card.interval_days, 18)
+
+        retained = command._import_phrases([], {})
+        command._link_comprehension_vocabulary([], retained=retained)
+        first_phrase.refresh_from_db()
+        self.assertFalse(first_phrase.is_active)
+        self.assertFalse(first_phrase.source_questions.exists())
+        self.assertEqual(Card.objects.get(pk=card.pk).reps, 7)
 
 
 class ComprehensionModelTests(TestCase):
@@ -1474,17 +1653,23 @@ class ComprehensionFlowTests(TestCase):
             reverse("study:comprehension_group", args=[1])
         )
 
-        self.assertContains(overview, "8 batches de 5 tests")
+        self.assertContains(overview, 'data-collection-view-mode="table"')
         self.assertContains(overview, "Batch 1")
         self.assertNotContains(overview, "Lot 1")
         self.assertNotContains(overview, "Groupe 1")
         self.assertContains(
             overview,
             "data-comprehension-batch-group=",
-            count=8,
+            count=1,
         )
         self.assertContains(overview, "data-subject-collection", count=1)
-        self.assertContains(overview, "data-t1-table-theme", count=8)
+        self.assertContains(overview, "data-t1-table-theme", count=1)
+        for page in (overview, group):
+            self.assertContains(page, "data-comprehension-reset-form", count=1)
+            self.assertContains(page, reverse("study:comprehension_start", args=[self.test.slug]))
+            self.assertContains(page, reverse("study:reading_quick_review", args=[self.test.slug]))
+            self.assertContains(page, reverse("study:comprehension_retry", args=[self.test.slug]))
+            self.assertNotContains(page, "Une écoute par question")
         self.assertEqual(len(overview.context["groups"][0]["slots"]), 5)
         self.assertContains(overview, self.test.title)
         self.assertContains(overview, "1/3")
@@ -1644,13 +1829,38 @@ class ComprehensionFlowTests(TestCase):
         self.assertEqual(wrong_mode.status_code, 404)
         self.assertEqual(foreign_history.status_code, 404)
 
-    def test_batch_outside_the_eight_batch_curriculum_is_not_found(self):
+    def test_written_batches_follow_available_tests_past_batch_eight(self):
         self.assertEqual(
             self.client.get(
                 reverse("study:comprehension_group", args=[9])
             ).status_code,
             404,
         )
+        factories.make_comprehension_test(number=41, question_count=1)
+        self.assertEqual(self.client.get(reverse("study:comprehension_group", args=[9])).status_code, 200)
+        self.assertContains(self.client.get(reverse("study:comprehension_overview")), "Batch 9")
+
+    def test_reset_keeps_reading_bookmarks_and_only_stops_the_current_learners_practice(self):
+        attempt = self.start()
+        other = factories.make_comprehension_attempt(user=self.other_user, test=self.test)
+        self.submit(attempt, 1, "A")
+        self.test.explicit_completions.create(user=self.user)
+        retry = reverse("study:comprehension_retry", args=[self.test.slug])
+        self.assertEqual(self.client.post(retry, {"retry": "1"}, HTTP_X_REQUESTED_WITH="fetch").json()["mode_marked_count"], 3)
+        toggle = reverse("study:comprehension_question_study_toggle", args=[self.test.slug, 2])
+        self.assertEqual(self.client.post(toggle, {"study": "0"}, HTTP_X_REQUESTED_WITH="fetch").json()["test_marked_count"], 2)
+        reset = reverse("study:comprehension_test_completion", args=[self.test.slug])
+        response = self.client.post(reset, {"completed": "0", "action": "reset"}, HTTP_X_REQUESTED_WITH="fetch")
+        self.assertEqual(response.json()["test"]["status"], "new")
+        attempt.refresh_from_db()
+        other.refresh_from_db()
+        self.assertEqual(attempt.status, ComprehensionAttemptStatus.ABANDONED)
+        self.assertFalse(attempt.counts_for_progress)
+        self.assertEqual(attempt.answers.count(), 1)
+        self.assertEqual(other.status, ComprehensionAttemptStatus.IN_PROGRESS)
+        overview = self.client.get(reverse("study:comprehension_overview"))
+        self.assertEqual(overview.context["study_marked_count"], 2)
+        self.assertEqual(overview.context["completed_count"], 0)
 
     def test_oral_library_groups_published_tests_in_fives_with_row_actions(self):
         oral = factories.make_comprehension_test(
@@ -1997,6 +2207,8 @@ class ComprehensionFlowTests(TestCase):
         self.assertContains(results, "2")
         self.assertContains(results, "sur 3")
         self.assertContains(results, "67")
+        self.assertNotContains(results, "Score indicatif")
+        self.assertNotContains(results, "Niveau estimé")
         self.assertContains(results, "Correction détaillée")
         self.assertContains(results, "Tentative terminée")
         self.assertContains(results, "J’ai terminé ce test")

@@ -492,7 +492,6 @@ html:has(.ce-exam) {
 [data-theme|="reader"] .co-picture { filter: grayscale(1); }
 [data-theme|="reader"] .co :is(.co-sheet, .ce-review-item__body) {
   --border: var(--text);
-  --border-strong: var(--text);
   --co-line: var(--text);
   background: var(--surface);
 }
@@ -505,20 +504,13 @@ html:has(.ce-exam) {
 [data-theme|="reader"] .co-notebook summary { font-size: 1.125rem; line-height: 1.35; }
 [data-theme|="reader"] .co .question-study--quiz .question-study__button { padding: 0; }
 [data-theme|="reader"] .co .question-study--quiz .question-study__icon { width: 2.1rem; height: 2.1rem; }
-[data-theme|="reader"] .co .question-study--quiz .question-study__icon,
-[data-theme|="reader"] .co :is(.eo3-audio__nav, .eo3-audio__restart),
-[data-theme|="reader"] .co .eo3-speed__menu button { border: 1px solid var(--border); }
-[data-theme|="reader"] .co-letter,
-[data-theme|="reader"] .co .eo3-speed__button,
-[data-theme|="reader"] .co .subject-audio-toggle[aria-pressed="false"]:not([aria-busy="true"])::before {
-  border: 1px solid var(--text);
-  background: var(--surface);
-  color: var(--text);
-}
 [data-theme|="reader"] .co-letter {
   width: 2em;
   height: 2em;
+  border: 1px solid var(--text);
   border-radius: 50%;
+  background: var(--surface);
+  color: var(--text);
   font-size: clamp(1.05rem, .85em, 1.25rem);
   line-height: 1;
 }
@@ -529,29 +521,8 @@ html:has(.ce-exam) {
   padding-inline: .5rem;
 }
 
-[data-theme|="reader"] .co .subject-audio-toggle::before { box-shadow: none; }
 [data-theme|="reader"] .co .subject-audio-toggle[aria-pressed="true"] { opacity: 1; }
 [data-theme|="reader"] .co .eo3-audio__restart:disabled { opacity: .55; }
-[data-theme|="reader"] .co .eo3-audio__seek {
-  appearance: none;
-  height: 44px;
-  margin: 0;
-  background: linear-gradient(var(--text) 0 0) center / 100% 2px no-repeat;
-}
-[data-theme|="reader"] .co .eo3-audio__seek::-webkit-slider-thumb {
-  appearance: none;
-  width: 1.25rem;
-  height: 1.25rem;
-  border-radius: 50%;
-  background: var(--text);
-}
-[data-theme|="reader"] .co .eo3-audio__seek::-moz-range-thumb {
-  width: 1.25rem;
-  height: 1.25rem;
-  border: 0;
-  border-radius: 50%;
-  background: var(--text);
-}
 
 /* Keep the question and all four answers clear of the speed menu. */
 [data-theme|="reader"] [data-co-audio-reader] :is(.eo3-audio__options, .eo3-speed) { display: contents; }
@@ -599,7 +570,9 @@ html:has(.ce-exam) {
 }
 @container (max-width: 25rem) {
   .co .eo3-audio__row { gap: 1px; padding-inline: .125rem; }
-  .co .eo3-audio__row :is(.eo3-audio__nav, [data-eo3-restart]) { width: 44px; height: 44px; }
+  [data-theme|="reader"] .co .eo3-audio__row { gap: .2rem; }
+  .co .eo3-audio__row :is(.eo3-audio__nav, [data-eo3-restart]),
+  [data-theme|="reader"] .co .eo3-audio__row :is(.subject-audio-toggle, .eo3-audio__restart) { width: 44px; height: 44px; }
   .co .eo3-speed__button { font-size: .8rem; padding-inline: .25rem; }
 }
 @container (max-width: 15rem) {

@@ -6918,6 +6918,37 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(self.page.locator("[data-subject-select]")).to_have_count(2)
         return first, middle, last
 
+    def test_reader_keeps_subject_and_test_navigation_flat(self):
+        self.page.set_viewport_size({"width": 930, "height": 1240})
+        task = factories.make_task(factories.make_part("ee"), "tache-2")
+        sujets = [factories.make_writing_sujet(task, order=n) for n in (1, 2, 3)]
+        tests = [factories.make_comprehension_test(number=n) for n in (1, 2, 3)]
+        black, white = "rgb(0, 0, 0)", "rgb(255, 255, 255)"
+        for path in (
+            reverse("study:writing_sujet_detail", args=["ee", task.slug, sujets[1].pk]),
+            reverse("study:comprehension_test", args=[tests[1].slug]),
+        ):
+            self.page.goto(self.live_server_url + path)
+            row = self.page.locator(".prompt-nav").first
+            picker = row.get_by_role("button")
+            for theme, ink, paper in (("reader", black, white), ("reader-dark", white, black)):
+                with self.subTest(path=path, theme=theme):
+                    self.page.evaluate("theme => document.documentElement.dataset.theme = theme", theme)
+                    self.assertGreaterEqual(row.evaluate(
+                        "el => el.getBoundingClientRect().top - el.previousElementSibling.getBoundingClientRect().bottom",
+                    ), 8)
+                    for control in (row.locator('[rel="prev"]'), picker, row.locator('[rel="next"]')):
+                        control.hover()
+                        expect(control).to_have_css("background-color", paper)
+                        expect(control).to_have_css("border-top", f"1px solid {ink}")
+                        expect(control).to_have_css("transform", "none")
+                        expect(control).to_have_css("box-shadow", "none")
+                    self.page.keyboard.press("Tab")
+                    for control in (picker, self.page.locator("main :is(.icon-button, .btn):visible").first):
+                        control.focus()
+                        expect(control).to_have_css("outline-style", "solid")
+                        expect(control).to_have_css("box-shadow", "none")
+
     def test_eo3_subject_picker_groups_subthemes_and_navigates_in_the_same_tab(self):
         first, middle, last = self.open_eo3_subject_picker()
         navigation = self.page.locator(".prompt-nav--subject").first

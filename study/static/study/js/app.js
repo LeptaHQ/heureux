@@ -109,6 +109,7 @@
   var soundPreference = "heureux.progressSounds";
   var ProgressAudio = window.AudioContext || window.webkitAudioContext;
   var progressAudio;
+  var progressBuffers = {};
   var soundsEnabled = false;
   var activeCues = new WeakMap();
 
@@ -131,23 +132,54 @@
     });
   }
 
+  function renderProgressSound(kind) {
+    var done = kind === "done";
+    var framesPerMs = 24;
+    var buffer = progressAudio.createBuffer(1, (done ? 300 : 160) * framesPerMs, framesPerMs * 1000);
+    var samples = buffer.getChannelData(0);
+
+    // The bright overtones of a soft mallet strike fade faster than its body.
+    function strike(at, duration, fromHz, toHz, level) {
+      var offset = at * framesPerMs;
+      var phase = 0;
+      for (var i = 0; i < duration * framesPerMs; i++) {
+        var ms = i / framesPerMs;
+        var pitch = toHz + (fromHz - toHz) * Math.exp(-ms / 12);
+        phase += 2 * Math.PI * pitch / buffer.sampleRate;
+        var decay = Math.pow(1 - ms / duration, 4);
+        var overtones = 0.25 * Math.sin(2.01 * phase) + 0.1 * Math.sin(3.98 * phase);
+        samples[offset + i] += level * (1 - Math.exp(-ms / 1.6)) * decay
+          * (Math.sin(phase) + decay * overtones);
+      }
+    }
+
+    if (done) {
+      // Pop with the fill, then add a soft major third as the check starts drawing.
+      strike(0, 150, 285, 440, 0.05);
+      strike(75, 225, 572, 587.33, 0.032);
+      strike(80, 165, 729, 739.99, 0.014);
+    } else {
+      // A brief brush of paper before the bookmark settles.
+      var fast = 0, slow = 0;
+      var brush = 90 * framesPerMs;
+      for (var i = 0; i < brush; i++) {
+        fast += 0.45 * (Math.random() * 2 - 1 - fast);
+        slow += 0.14 * (fast - slow);
+        var swell = Math.sin(Math.PI * i / brush);
+        samples[i] = 0.016 * (fast - slow) * swell * swell;
+      }
+      strike(54, 106, 392, 311, 0.038);
+    }
+    return buffer;
+  }
+
   function playProgressSound(kind) {
     if (!soundsEnabled || document.hidden || progressAudio.state !== "running") return;
-    var now = progressAudio.currentTime;
-    var notes = kind === "done" ? [523.25, 783.99] : [587.33, 440];
-    notes.forEach(function (frequency, index) {
-      var tone = progressAudio.createOscillator();
-      var volume = progressAudio.createGain();
-      var start = now + index * 0.085;
-      tone.frequency.value = frequency;
-      volume.gain.setValueAtTime(0, start);
-      volume.gain.linearRampToValueAtTime(0.06, start + 0.01);
-      volume.gain.exponentialRampToValueAtTime(0.0001, start + 0.24);
-      tone.connect(volume);
-      volume.connect(progressAudio.destination);
-      tone.start(start);
-      tone.stop(start + 0.25);
-    });
+    if (!progressBuffers[kind]) progressBuffers[kind] = renderProgressSound(kind);
+    var source = progressAudio.createBufferSource();
+    source.buffer = progressBuffers[kind];
+    source.connect(progressAudio.destination);
+    source.start();
   }
 
   // Unlock audio in the user gesture, but only play it once the save is confirmed.

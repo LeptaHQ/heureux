@@ -9009,11 +9009,13 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
 
     def _observe_progress_feedback(self):
         self.page.add_init_script("""
-          window.progressCues = {notes: [], motion: []};
-          const start = OscillatorNode.prototype.start;
-          OscillatorNode.prototype.start = function (...args) {
+          window.progressCues = {sounds: [], motion: []};
+          const start = AudioBufferSourceNode.prototype.start;
+          AudioBufferSourceNode.prototype.start = function (...args) {
             this.disconnect(); // Exercise Web Audio without sending sound to the speakers.
-            progressCues.notes.push(this.frequency.value);
+            const samples = this.buffer.getChannelData(0);
+            const energy = samples.reduce((sum, sample) => sum + sample * sample, 0);
+            progressCues.sounds.push({duration: this.buffer.duration, rms: Math.sqrt(energy / samples.length)});
             start.apply(this, args);
           };
           document.addEventListener("animationstart", event => {
@@ -9038,26 +9040,26 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         with self.page.expect_request(endpoint):
             done.press("Space")
         expect(done).to_be_checked()
-        self.assertEqual(self.page.evaluate("progressCues"), {"notes": [], "motion": []})
+        self.assertEqual(self.page.evaluate("progressCues"), {"sounds": [], "motion": []})
         pending.pop().fulfill(status=503, json={"error": "Réessayez."})
         expect(done).not_to_be_checked()
-        self.assertEqual(self.page.evaluate("progressCues"), {"notes": [], "motion": []})
+        self.assertEqual(self.page.evaluate("progressCues"), {"sounds": [], "motion": []})
         self.page.unroute(endpoint)
 
         self.click_subject_marker(done)
         self.page.wait_for_function("cue => progressCues.motion.includes(cue)", arg="circle")
-        low, high = self.page.evaluate("progressCues.notes")
-        self.assertLess(low, high)
+        self.assertEqual(self.page.evaluate("progressCues.sounds.length"), 1)
         self.click_subject_marker(retry)
         self.page.wait_for_function("cue => progressCues.motion.includes(cue)", arg="bookmark")
-        notes = self.page.evaluate("progressCues.notes")
-        self.assertEqual(len(notes), 4)
-        self.assertGreater(notes[2], notes[3])
+        complete, review = self.page.evaluate("progressCues.sounds")
+        self.assertGreater(review["rms"], 0)
+        self.assertLess(review["rms"], complete["rms"])
+        self.assertLess(review["duration"], complete["duration"])
 
         self.click_subject_marker(done)
         self.click_subject_marker(retry)
         self.assertEqual(self.page.evaluate("progressCues"), {
-            "notes": notes, "motion": ["circle", "bookmark"],
+            "sounds": [complete, review], "motion": ["circle", "bookmark"],
         })
 
     def test_progress_sound_preference_is_independent_of_reduced_motion(self):
@@ -9068,8 +9070,11 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.locator("#reveal").click()
         self.page.locator("[data-review-card]").press("r")
         expect(self.page.locator("#card-front")).to_be_visible()
-        high, low = self.page.evaluate("progressCues.notes")
-        self.assertGreater(high, low)
+        self.page.locator("#reveal").click()
+        self.page.locator("[data-review-card]").press("c")
+        self.page.wait_for_function("() => progressCues.sounds.length === 2")
+        review, correct = self.page.evaluate("progressCues.sounds")
+        self.assertLess(review["duration"], correct["duration"])
         self.assertEqual(self.page.evaluate("progressCues.motion"), [])
 
         self.page.get_by_role("button", name="Ouvrir le menu").click()
@@ -9082,7 +9087,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.goto(self.live_server_url + response_detail_url(self.first.response))
         self.click_subject_marker(self.page.locator("[data-subject-completion-form] button"))
         self.page.wait_for_function("cue => progressCues.motion.includes(cue)", arg="circle")
-        self.assertEqual(self.page.evaluate("progressCues.notes"), [])
+        self.assertEqual(self.page.evaluate("progressCues.sounds"), [])
 
     def test_subject_completion_checkbox_is_explicit_on_mobile(self):
         page_errors = []

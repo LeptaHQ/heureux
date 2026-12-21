@@ -37,9 +37,9 @@ In Q8, the screenshot says *perdue* and *L’idée est au bout de la rue*. The q
 
 The film discussion belongs at Q16, between Marc’s call and the DVD player. Q17 omits an unclear phrase before *bonjour* and leaves the customer’s unfinished phrase open. Q21 uses the surname from the question. Q22 keeps this test’s own choices, including the unexpected reference to film studios. In Q26, Test 9 Q25 and Test 17 Q26 clarify *résidais-tu*, *Montcalm* and *ça se fait en quelques jours*. Q29 retains *au bord* as printed.
 
-In Q31, the wording about cleaning up space, the forecast and *je simule* is reconstructed from context. Q34 uses *ce que j’appelle du sens* from the same interview in Test 3. Test 40 Q37 confirms the repeated phrase *l’appât du gain*.
+In Q31, the wording about cleaning up space, the forecast and *je simule* is reconstructed from context. Q34 uses *ce que j’appelle du sens* from the same interview in Test 3. Test 103 Q37 confirms the repeated phrase *l’appât du gain*.
 
-Test 40 Q38 helps restore the guest’s title, the passage about the founders and the question about *la longévité*. This screenshot says 138 countries, not 136 as in Test 40. In Q39, Test 40 confirms the bookshop’s name, *Eyrolles*, and *je ne serais pas rentrée* (“I wouldn’t have gone home”) for the printed *je ne saurais pas rentrer*.
+Test 103 Q38 helps restore the guest’s title, the passage about the founders and the question about *la longévité*. This screenshot says 138 countries, not 136 as in Test 103. In Q39, Test 103 confirms the bookshop’s name, *Eyrolles*, and *je ne serais pas rentrée* (“I wouldn’t have gone home”) for the printed *je ne saurais pas rentrer*.
 
 </details>
 

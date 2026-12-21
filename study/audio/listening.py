@@ -208,6 +208,10 @@ def _with_end_pause(audio):
     return bytes(result)
 
 
+def audio_disposition(test_number, question_number):
+    return f'inline; filename="test-{test_number:02d}-q{question_number}.mp3"'
+
+
 def recorded_audio(content_key, fingerprint):
     audio = recordings([PREFIX + content_key]).filter(pk=fingerprint).values_list("audio", flat=True).first()
     return _with_end_pause(bytes(audio)) if audio else None

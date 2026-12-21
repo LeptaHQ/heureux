@@ -38,6 +38,7 @@ THEMES_PATH = EO_TACHE_THREE_SOURCES_DIR / "themes.json"
 SECTIONS_PATH = CONTENT_DIR / "sections.json"
 COMPREHENSION_DIR = CONTENT_DIR / "comprehension"
 COMPREHENSION_TESTS_PATH = COMPREHENSION_DIR / "tests.json"
+FIRST_CUSTOM_TEST = 101
 EO_TACHE_ONE_TASK = ("eo", "tache-1")
 EO_TACHE_ONE_QUESTION_BANK_DIR = EO_CONTENT_DIR / "tache_1"
 QUESTION_BANK_PATH = EO_CONTENT_DIR / "tache_2" / "master_question_bank_1.json"
@@ -3786,7 +3787,7 @@ def load_comprehension_tests() -> List[ComprehensionTestData]:
         questions = _parse_comprehension_source(path, slug=item["slug"], mode=mode)
         expected_count = int(item.get("expected_question_count", 39))
         is_published = bool(item.get("is_published", False))
-        if is_published and len(questions) != expected_count:
+        if (is_published or int(item["number"]) >= FIRST_CUSTOM_TEST) and len(questions) != expected_count:
             raise ValueError(
                 f"Published {item['slug']} needs {expected_count} questions, "
                 f"found {len(questions)}"

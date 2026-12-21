@@ -2,7 +2,7 @@
 
 **Heureux | French transcripts, English translations, vocabulary, useful expressions & listening strategies**
 
-## Test 40 · Quick review
+## Test 1 · Quick review
 
 **Heureux · Test 1** — The source screenshots are labelled Série 40. Keep their question numbers when adding them to Heureux.
 
@@ -59,7 +59,7 @@ In Q16, Test 35’s *n’aient pas de jeu libre* helps explain the printed *n’
 
 </details>
 
-## Test 40 · Q39 — L’entretien d’évaluation
+## Test 1 · Q39 — L’entretien d’évaluation
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -137,7 +137,7 @@ Ah! I see we already have some questions.
 
 **Purpose signals:** *afin de*, *dans le but de*, *pour* (in order to). **Benefit signals:** *ça vous permettra de*, *vous pourrez ainsi* (this will enable you to; that way you’ll be able to).
 
-## Test 40 · Q38 — Un régime sans viande
+## Test 1 · Q38 — Un régime sans viande
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -215,7 +215,7 @@ So that’s a huge difference. And yet the study doesn’t conclude that we shou
 
 **A finding isn’t a recommendation.** *L’étude ne conclut pas qu’il faut…* means “The study does not conclude that we must…” The final qualification limits the recommendation; it doesn’t cancel the findings.
 
-## Test 40 · Q37 — Un New-Yorkais pas comme les autres
+## Test 1 · Q37 — Un New-Yorkais pas comme les autres
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -292,7 +292,7 @@ He buys only organic food and, very importantly for him, he likes his meat extre
 
 **Contrast signals:** *contrairement à* (unlike), *à la différence de* (unlike), *en revanche* (on the other hand), *mais en réalité* (but in reality). The second half may change only one part of the picture.
 
-## Test 40 · Q36 — La classe inversée
+## Test 1 · Q36 — La classe inversée
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -372,7 +372,7 @@ With this approach, teachers no longer have to repeat the same lesson from one c
 
 **Words worth checking:** *entièrement, uniquement, exclusivement, toujours, jamais, obligatoirement, tous*. They’re not automatically wrong. Ask whether the recording supports the full extent of the claim.
 
-## Test 40 · Q35 — Adapter la ville au changement climatique
+## Test 1 · Q35 — Adapter la ville au changement climatique
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -451,7 +451,7 @@ So what we’ve been doing for the past three years is involving people in the p
 
 **Question language:** *Sur quoi porte cette étude ?* — What is this study about? Compare *Il ne s’agit pas de supprimer le risque, mais d’en limiter les effets.* — The aim isn’t to eliminate the risk but to limit its effects.
 
-## Test 40 · Q34 — Les fleurs et les insectes
+## Test 1 · Q34 — Les fleurs et les insectes
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -530,7 +530,7 @@ To do this, the researchers played recordings of insects in flight to the plant.
 
 **Result signals:** *en conséquence, par conséquent, de ce fait, c’est pourquoi* (as a result; that’s why). *Passer de 16 à 20 %* means go from 16% to 20%. *Passer de… à…* gives the endpoints; the numbers tell you whether the change is an increase or a decrease.
 
-## Test 40 · Q33 — Voyager et découvrir d’autres cultures
+## Test 1 · Q33 — Voyager et découvrir d’autres cultures
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -600,7 +600,7 @@ To do this, the researchers played recordings of insects in flight to the plant.
 
 **Listen for whose view counts:** *selon…*, *d’après…*, *aux yeux de…*, *du point de vue de…* (according to; in the eyes of; from the standpoint of). *L’essor* is in a distractor here. In Q32, the same word helps unlock the answer.
 
-## Test 40 · Q32 — L’argent au sein du couple
+## Test 1 · Q32 — L’argent au sein du couple
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -681,7 +681,7 @@ But most people, well, not most, but more and more people manage their money sep
 
 **Cause signals:** *parce que, puisque, car, en raison de, grâce à, à cause de*. **Result signals:** *donc, alors, ainsi, c’est pourquoi, ce qui entraîne*. If you hear *À quoi est dû ce phénomène ?* or *Comment s’explique cette évolution ?*, go back to the cause.
 
-## Test 40 · Q31 — La première observation d’un trou noir
+## Test 1 · Q31 — La première observation d’un trou noir
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -761,7 +761,7 @@ And finding that black holes really do behave that way confirms the value of sci
 
 **Importance signals:** *et surtout…* (and above all…), *l’essentiel, c’est…* (the main thing is…), *ce qu’il faut retenir, c’est…* (what you need to remember is…). Listen for the idea the speaker singles out.
 
-## Test 40 · Q30 — Chris et l’enseignement à distance
+## Test 1 · Q30 — Chris et l’enseignement à distance
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -873,7 +873,7 @@ And finding that black holes really do behave that way confirms the value of sci
 
 **Watch the speaker change.** The interviewer suggests that having a teacher should make learning easier. Chris answers *Tout dépend du prof.* For a question about Chris’s decision, keep his response separate from the interviewer’s assumption.
 
-## Test 40 · Q29 — Deux projets pour un voyage à Gaspé
+## Test 1 · Q29 — Deux projets pour un voyage à Gaspé
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -962,7 +962,7 @@ And finding that black holes really do behave that way confirms the value of sci
 
 **Keep the places straight.** *Ici* in *le festival du cinéma ici* means where Pierre is now; *là-bas* means over there in Gaspé. *Visiter la région* means explore the area; *rendre visite à un ami* means visit a friend. *J’ai beaucoup d’amis là-bas* says who lives there, not what Jacques plans to do.
 
-## Test 40 · Q28 — Un couple sur un plateau de cinéma
+## Test 1 · Q28 — Un couple sur un plateau de cinéma
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1057,7 +1057,7 @@ And finding that black holes really do behave that way confirms the value of sci
 
 **Before versus after.** *J’avais des appréhensions, mais finalement, tout s’est bien passé.* — I was nervous beforehand, but in the end everything went well. A speaker can describe both a worry and a good outcome. Compare *Comment ça s’est passé ?* (Q30) and *Comment ça s’est déroulé ?* (Q29).
 
-## Test 40 · Q27 — Des cheveux contre la pollution marine
+## Test 1 · Q27 — Des cheveux contre la pollution marine
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1149,7 +1149,7 @@ Once made, these absorbent booms will be sold on to ports and groups of municipa
 
 **Follow the material, not just the sale.** The report moves from *les cheveux* to *sa collecte*, then to *une barrière anti-pollution* and *ces boudins*. The finished product traps oil, not fish. As in Q28, the passive matters: *seront revendus* says the booms will be sold, not that Thierry personally sells fishing nets.
 
-## Test 40 · Q26 — Le français, une langue vivante
+## Test 1 · Q26 — Le français, une langue vivante
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1241,7 +1241,7 @@ So it’s a language that’s changing very, very quickly. You can see it every 
 
 **Keep the relationship, not just the keyword.** Technology influences French; that doesn’t say how French is used in computing (A). English influences French; influence isn’t competition (B). Various institutions are tasked with guiding change; the speaker doesn’t specifically say the French state protects the language (D).
 
-## Test 40 · Q25 — Savoir ce qu’on mange
+## Test 1 · Q25 — Savoir ce qu’on mange
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1332,7 +1332,7 @@ So it’s a language that’s changing very, very quickly. You can see it every 
 
 **Recover after an interruption.** If you lose the thread after *mais encore faut-il…*, pick it up at *faisons ce qu’il faut pour que…* and listen for the result: *on n’ait pas à se poser la question*. The shopping locations in between can wait.
 
-## Test 40 · Q24 — Les vacances dans les Laurentides
+## Test 1 · Q24 — Les vacances dans les Laurentides
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1417,7 +1417,7 @@ So it’s a language that’s changing very, very quickly. You can see it every 
 
 **Don’t invent an opinion.** Summer doesn’t imply a fear of heat (A). The Vaillancourts are mentioned just before the refusal, but she says nothing about their personalities (B). Availability is a booking issue, not a judgment about comfort (D). Listen to the words after her reaction before deciding what prompted it.
 
-## Test 40 · Q23 — Deux parents aux fourneaux
+## Test 1 · Q23 — Deux parents aux fourneaux
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1505,7 +1505,7 @@ Well, they’d both had enough of seeing their little ones stuff themselves with
 
 **Follow the subject, especially after *voir*.** In *les parents voient les enfants manger des gâteaux*, the parents see and the children eat. Nobody creates cake recipes (A). A professional cook isn’t necessarily teaching cooking classes (B), and taking over a meal service tells you nothing about whether the food is organic (D).
 
-## Test 40 · Q22 — Une chanson pour Georges Brassens
+## Test 1 · Q22 — Une chanson pour Georges Brassens
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1590,7 +1590,7 @@ But I had written it, and I think that if one day I’d received a little note f
 
 **Who’s talking now?** As in Q29, keep track of whose idea you’re hearing. Here the voice doesn’t change, but the speaker imagines a note from Brassens. Inside the quote, *je* is Brassens and *vos chansons* are the teenager’s songs. *Si j’avais reçu… ça m’aurait intéressé* means “If I’d received… I’d have been interested.” The question asks about his original visit, not the reply he imagines.
 
-## Test 40 · Q21 — Corinne, toujours en déplacement
+## Test 1 · Q21 — Corinne, toujours en déplacement
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1695,7 +1695,7 @@ But I had written it, and I think that if one day I’d received a little note f
 
 **Watch for a change in the claim.** *Elle terminait très tard le soir* describes late finishes during one assignment. *Elle travaille la nuit* turns that into a regular work schedule. Compare *J’ai fini à 23 h hier* (I finished at 11 last night) with *Je travaille de nuit* (I work nights). Only the second tells you what shift I work.
 
-## Test 40 · Q20 — Les maths au quotidien
+## Test 1 · Q20 — Les maths au quotidien
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1785,7 +1785,7 @@ Very young children, for example, can learn to play shop again. Believe it or no
 
 **Sort the choices before listening.** A is about organising research, B about *when* to start, C about *how* to teach and D about *whom* to select. The opening word is already *comment*. The shopkeeper game confirms it: the children still learn maths, but now they learn it by giving change. As in Q36’s flipped classroom, ask yourself what the students actually do differently.
 
-## Test 40 · Q19 — Le directeur sera en retard
+## Test 1 · Q19 — Le directeur sera en retard
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1879,7 +1879,7 @@ Very young children, for example, can learn to play shop again. Believe it or no
 
 **Match the question to the right sentence.** *Que demande le directeur ?* points to *Il faut les prévenir…* If the question were *Pourquoi sera-t-il en retard ?*, you’d need the next sentence: *J’attends un appel très important…* The phone call explains the request; it isn’t the request itself.
 
-## Test 40 · Q18 — L’Alberta attire les jeunes Canadiens
+## Test 1 · Q18 — L’Alberta attire les jeunes Canadiens
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1968,7 +1968,7 @@ Not only is the population growing because people are moving there from elsewher
 
 **Check which way the cause runs.** In *Le boom économique… a attiré des gens*, the boom did the attracting. The report then explains why the population grows. It doesn’t establish the reverse claim that migration caused the boom. When the question is imprecise, stick to the choice you can support word for word.
 
-## Test 40 · Q17 — Oser négocier son salaire
+## Test 1 · Q17 — Oser négocier son salaire
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2062,7 +2062,7 @@ For instance, as early as the job interview, only 34% of women dare to negotiate
 
 **Listen past *mais*.** *L’écart se réduit un peu* means the gap gets a little smaller. *Mais il subsiste* means it’s still there. Compare *L’écart a disparu* — The gap has disappeared. If you stop at *se réduit*, you miss the difference between “smaller” and “gone.”
 
-## Test 40 · Q16 — Les enfants jouent moins dehors
+## Test 1 · Q16 — Les enfants jouent moins dehors
 
 <details lang="fr" markdown="1">
 <summary>Transcription française · passages reconstitués</summary>
@@ -2148,7 +2148,7 @@ For example, studies on rats found that rats that don’t move around, can’t p
 
 **Stop at the cause the speaker gives.** *Qu’est-ce qui explique les troubles du comportement ?* asks what the speaker links to the behavioural problems: too little outdoor play. *Pourquoi les enfants jouent-ils moins dehors ?* would ask a different question. A packed schedule, strict rules or screen time might come to mind, but the speaker doesn’t give any of those explanations.
 
-## Test 40 · Q15 — Laurent, un chef à la maison
+## Test 1 · Q15 — Laurent, un chef à la maison
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2240,7 +2240,7 @@ For example, studies on rats found that rats that don’t move around, can’t p
 
 **Don’t stitch together words from different sentences.** C sounds familiar because you’ve heard *préféré* and *chez nous*. But what did they like best? A restaurant. Why did they go home? One place was closed and the other was full. The conversation never says Laurent preferred staying in.
 
-## Test 40 · Q14 — Un coup de pouce pour se mettre à écrire
+## Test 1 · Q14 — Un coup de pouce pour se mettre à écrire
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2322,7 +2322,7 @@ This writing workshop, which you can easily slip into your bag, brings out the c
 
 **Skip the aside on a first listen.** In *Cet atelier d’écriture, qu’on peut facilement glisser dans son sac, amène la créativité…*, the bit about the bag just tells you the notebook is portable. If you lose the thread, pick it up again at *Il permet de…* The question asks what the notebook helps you do, not where you can carry it.
 
-## Test 40 · Q13 — Une annonce dans le train
+## Test 1 · Q13 — Une annonce dans le train
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2395,7 +2395,7 @@ This writing workshop, which you can easily slip into your bag, brings out the c
 
 **Separate the reason from the instruction.** In Q19, *il faut les prévenir* gave you the request and the phone call explained why. Here the order is reversed. *Pour votre sécurité* tells you why. *Merci d’indiquer…* tells you what to do. Don’t settle on D before you hear the verb.
 
-## Test 40 · Q12 — Le conseil de Mathieu : partir à l’étranger
+## Test 1 · Q12 — Le conseil de Mathieu : partir à l’étranger
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2481,7 +2481,7 @@ This writing workshop, which you can easily slip into your bag, brings out the c
 
 **Don’t stop at a perfect synonym.** D translates the last few words almost exactly. Check the question: *Que conseille Mathieu ?* The advice comes before *en plus*. If you were asked *Quel autre avantage Mathieu mentionne-t-il ?* — “What other advantage does Mathieu mention?” — D would be right.
 
-## Test 40 · Q11 — Loïc se décide à suivre une formation
+## Test 1 · Q11 — Loïc se décide à suivre une formation
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2565,7 +2565,7 @@ This writing workshop, which you can easily slip into your bag, brings out the c
 
 **Check both the person and the time.** *Qu’a fait Catherine ?* asks about her past. *Que va faire Loïc ?* asks about his plan. They’re talking about the same course, but only Catherine has taken it so far.
 
-## Test 40 · Q10 — Une voiture à vendre qui ne démarre pas
+## Test 1 · Q10 — Une voiture à vendre qui ne démarre pas
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2660,7 +2660,7 @@ This writing workshop, which you can easily slip into your bag, brings out the c
 
 **Give each number a job.** €800 is the price the buyer asks about, €300 is the repair cost, and €500 is what the seller will accept. If the question were *Combien coûte la réparation ?*, you’d need €300. For *Quel est le problème ?*, you only need the word *réparation* to help rule out *irréparable*.
 
-## Test 40 · Q9 — La proposition de Maxime : partir camper
+## Test 1 · Q9 — La proposition de Maxime : partir camper
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2757,7 +2757,7 @@ D. Why not? The kids will love it.
 
 **Don’t choose on the first two words.** *Bien sûr* sounds positive but leads to a hotel. *Pourquoi pas ?* contains *pas* but leads to an enthusiastic prediction. In a question with spoken choices, keep the letter and the last meaningful detail together.
 
-## Test 40 · Q8 — Qui va chercher Salva au collège ?
+## Test 1 · Q8 — Qui va chercher Salva au collège ?
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2854,7 +2854,7 @@ D. Yes, you’re right.
 
 **Predict the kind of reply.** In Q9, *Qu’est-ce que tu en penses ?* invited an opinion. Here, *Tu peux… ?* asks for a favour. Imagine the speaker hanging up after each reply. Only *j’y serai* makes it clear someone will be waiting for Salva.
 
-## Test 40 · Q7 — Un rendez-vous pour un poste de vendeuse
+## Test 1 · Q7 — Un rendez-vous pour un poste de vendeuse
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2949,7 +2949,7 @@ D. Silence! Stand up.
 
 **Whose turn is next?** The receptionist asks a question. The applicant answers it. Now you’re choosing the receptionist’s next line. Don’t answer *Est-ce que je peux vous aider ?* again. The applicant has already done that.
 
-## Test 40 · Q6 — Un repas chez Philippe
+## Test 1 · Q6 — Un repas chez Philippe
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -3045,7 +3045,7 @@ D. Yes, we’ll be able to go to a restaurant.
 
 **Keep the yes or no attached to the reason.** All four replies are about food. Remember them in pairs: A — no, already cooked; B — no, hungry; C — yes, already shopped; D — yes, eat out. If you only remember *repas*, *faim*, *courses* and *restaurant*, you lose the clue that separates the choices.
 
-## Test 40 · Q5 — Le bus pour le centre commercial
+## Test 1 · Q5 — Le bus pour le centre commercial
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -3136,7 +3136,7 @@ D. Yes, we want to give someone a dress as a gift.
 
 **Listen past *oui*.** In Q6, every option was about food. Here, three replies are about shopping, but the question is about transport. Keep one clue per letter: A — *arrêt*; B — *promotions*; C — *boutique*; D — *robe*. Which one tells you where to get off?
 
-## Test 40 · Q4 — À la recherche d’une jupe longue
+## Test 1 · Q4 — À la recherche d’une jupe longue
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -3236,7 +3236,7 @@ D. You’re open on Mondays.
 
 **Same opening, different scene.** Q7 also started with *Je peux vous aider ?* There it was *un poste de vendeuse*, a sales job. Here it’s *une jupe longue*, something to buy. Wait for what the visitor wants before predicting the reply.
 
-## Test 40 · Q3 — Le chemin de la gare
+## Test 1 · Q3 — Le chemin de la gare
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -3327,7 +3327,7 @@ D. Here are your tickets, ma’am.
 
 **Give each option a job.** A gives a direction, B a closing time, C a departure warning and D tickets. Just as in Q5, the reply that helps the traveller get there beats one that merely mentions the same topic.
 
-## Test 40 · Q2 — À quelle heure finit le cours de français ?
+## Test 1 · Q2 — À quelle heure finit le cours de français ?
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -3419,9 +3419,9 @@ D. In room B10.
 
 **Watch the unit.** A day belongs on a calendar, a room number on a door and a time on a clock. In Q3, *Elle ferme à 18h* gave a time when you needed directions. Here a clock time is exactly what you need.
 
-## Test 40 · Q1 — Bon anniversaire, maman !
+## Test 1 · Q1 — Bon anniversaire, maman !
 
-![Une petite fille et une femme assise sur un canapé tiennent un paquet entouré d’un ruban.](../../../static/study/images/test-40-q1.png)
+![Une petite fille et une femme assise sur un canapé tiennent un paquet entouré d’un ruban.](../../../static/study/images/test-01-q1.png)
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>

@@ -2918,7 +2918,7 @@ D. He’s from Japan.
 
 ## Test 35 · Q1 — Bon anniversaire, maman !
 
-![Une petite fille et une femme assise sur un canapé tiennent un paquet entouré d’un ruban.](../../../static/study/images/test-40-q1.png)
+![Une petite fille et une femme assise sur un canapé tiennent un paquet entouré d’un ruban.](../../../static/study/images/test-01-q1.png)
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>

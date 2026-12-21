@@ -441,37 +441,37 @@
       "is_published": true
     },
     {
-      "slug": "co-test-41",
+      "slug": "co-test-101",
       "mode": "orale",
-      "number": 41,
-      "title": "Test 41",
+      "number": 101,
+      "title": "Test 101 · Custom",
       "description": "Q1 à Q39",
       "expected_question_count": 39,
-      "order": 41,
-      "source": "test_41.md",
-      "is_published": true
+      "order": 101,
+      "source": "test_101.md",
+      "is_published": false
     },
     {
-      "slug": "co-test-42",
+      "slug": "co-test-102",
       "mode": "orale",
-      "number": 42,
-      "title": "Test 42",
+      "number": 102,
+      "title": "Test 102 · Custom",
       "description": "Q1 à Q39",
       "expected_question_count": 39,
-      "order": 42,
-      "source": "test_42.md",
-      "is_published": true
+      "order": 102,
+      "source": "test_102.md",
+      "is_published": false
     },
     {
-      "slug": "co-test-43",
+      "slug": "co-test-103",
       "mode": "orale",
-      "number": 43,
-      "title": "Test 43",
+      "number": 103,
+      "title": "Test 103 · Custom",
       "description": "Q1 à Q39",
       "expected_question_count": 39,
-      "order": 43,
-      "source": "test_43.md",
-      "is_published": true
+      "order": 103,
+      "source": "test_103.md",
+      "is_published": false
     },
     {
       "slug": "ce-test-1",
@@ -914,48 +914,48 @@
       "is_published": true
     },
     {
-      "slug": "ce-test-41",
+      "slug": "ce-test-101",
       "mode": "ecrite",
-      "number": 41,
-      "title": "Test 41",
+      "number": 101,
+      "title": "Test 101 · Custom",
       "description": "Q1 à Q39",
       "expected_question_count": 39,
-      "order": 41,
-      "source": "test_41.md",
-      "is_published": true
+      "order": 101,
+      "source": "test_101.md",
+      "is_published": false
     },
     {
-      "slug": "ce-test-42",
+      "slug": "ce-test-102",
       "mode": "ecrite",
-      "number": 42,
-      "title": "Test 42",
+      "number": 102,
+      "title": "Test 102 · Custom",
       "description": "Q1 à Q39",
       "expected_question_count": 39,
-      "order": 42,
-      "source": "test_42.md",
-      "is_published": true
+      "order": 102,
+      "source": "test_102.md",
+      "is_published": false
     },
     {
-      "slug": "ce-test-43",
+      "slug": "ce-test-103",
       "mode": "ecrite",
-      "number": 43,
-      "title": "Test 43",
+      "number": 103,
+      "title": "Test 103 · Custom",
       "description": "Q1 à Q39",
       "expected_question_count": 39,
-      "order": 43,
-      "source": "test_43.md",
-      "is_published": true
+      "order": 103,
+      "source": "test_103.md",
+      "is_published": false
     },
     {
-      "slug": "ce-test-44",
+      "slug": "ce-test-104",
       "mode": "ecrite",
-      "number": 44,
-      "title": "Test 44",
+      "number": 104,
+      "title": "Test 104 · Custom",
       "description": "Q1 à Q39",
       "expected_question_count": 39,
-      "order": 44,
-      "source": "test_44.md",
-      "is_published": true
+      "order": 104,
+      "source": "test_104.md",
+      "is_published": false
     }
   ]
 }

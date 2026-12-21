@@ -39,7 +39,7 @@ The Série 7 screen recording shows all 39 expanded transcripts but has no audio
 
 **Q20–Q23.** The fisherman’s *métier de marin*, *vous avez pris la suite* and *vous êtes d’ici* follow the parallel interviews in Test 9 Q12 and Q19. The date sounds awkward on the page (*dans les années 81*); the reading uses *en 81*. This card has *ça a rapporté* and *je ne suis vraiment pas attiré*. Q23 has *impasse Florimont* and *Georges Brassens*. The first two options differ from Test 7 Q22.
 
-**Q24–Q25.** Q24 C is incomplete on screen: *Des tarifs plus que la concurrence.* Test 41 Q23 supplies the missing word, *bas*. The practice option makes the comparison explicit with *ceux de*. Q25 uses the family name *Vaillancourt* from B for the transcript’s *vaillancours*.
+**Q24–Q25.** Q24 C is incomplete on screen: *Des tarifs plus que la concurrence.* Test 40 Q23 supplies the missing word, *bas*. The practice option makes the comparison explicit with *ceux de*. Q25 uses the family name *Vaillancourt* from B for the transcript’s *vaillancours*.
 
 **Q30–Q34.** Q30 shows *Ziloc Auto*, *Marion Carette* and *ziloc.com*. The founder’s interviews confirm *Zilok Auto* and *Marion Carrette*. Test 17 Q30 also has *Zilok.com* and confirms *locataires* under the cursor in B. In Q31 *sûre* agrees with the woman being addressed. Q32 reads *proposent* for *propose*. The exchange with Brigitte in Q32 and the change of speaker in Q33 are inferred. Q34 keeps the speaker’s uneven list of benefits, including *la facilité de rangement*.
 

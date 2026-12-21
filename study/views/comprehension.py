@@ -12,6 +12,7 @@ from django.contrib.auth import (
     get_user_model,
 )
 from django.contrib.postgres.expressions import ArraySubquery
+from django.core.exceptions import PermissionDenied
 from django.db import connections, transaction
 from django.db.models import Case, Count, Exists, OuterRef, Prefetch, Q, Subquery, Sum, When, prefetch_related_objects
 from django.db.models.fields.json import KT
@@ -41,13 +42,18 @@ from ..models import (
     PhraseTier,
     SubjectRetry,
 )
+from study.accounts.permissions import is_account_admin
+from study.accounts.services import acquire_study_data_lock
 from study.audio import listening
-from study.db.querysets import listening_attempt_page
+from study.catalogue.loader import FIRST_CUSTOM_TEST
+from study.db.querysets import custom_comprehension_tests, listening_attempt_page
 from study.expression.subject_retries import subject_retry_key
 from study.review.progress import progress_summary
 from .simulation import comprehension_picker_context, saved_session_context
 
 COMPREHENSION_GROUP_SIZE = 5
+VISIBLE_TEST = Q(number__lt=FIRST_CUSTOM_TEST) | Q(is_published=True)
+VISIBLE_RELATED_TEST = Q(test__number__lt=FIRST_CUSTOM_TEST) | Q(test__is_published=True)
 SIMULATION_MINUTES = {ComprehensionMode.ECRITE: 60, ComprehensionMode.ORALE: 35}
 COMPREHENSION_POINT_BANDS = (
     (1, 4, 3), (5, 10, 9), (11, 19, 15), (20, 29, 21), (30, 35, 26), (36, 39, 33),
@@ -138,7 +144,7 @@ def _question_is_marked(user):
 
 
 def _bookmarked_questions(user):
-    return ComprehensionQuestion.objects.filter(_question_is_marked(user))
+    return ComprehensionQuestion.objects.filter(VISIBLE_RELATED_TEST, _question_is_marked(user))
 
 
 def _incorrect_answers(user):
@@ -200,7 +206,7 @@ def _prepare_comprehension_test(test):
     routes = COMPREHENSION_ROUTE_NAMES[test.mode]
     test.group_number = (
         _comprehension_group_number(test.number)
-        if test.mode == ComprehensionMode.ECRITE else None
+        if test.mode == ComprehensionMode.ECRITE and test.number < FIRST_CUSTOM_TEST else None
     )
     test.group_label = COMPREHENSION_GROUP_LABELS[test.mode]
     test.group_label_lower = test.group_label.lower()
@@ -366,6 +372,7 @@ def _comprehension_test_cards(
         tests = tests.filter(is_active=True, is_published=True)
     else:
         tests = tests.filter(
+            VISIBLE_TEST,
             Q(is_active=True) | Q(explicitly_completed=True) | Exists(attempts.filter(test_id=OuterRef("pk")))
         )
     if mode:
@@ -441,6 +448,18 @@ def _comprehension_test_cards(
     return tests
 
 
+@require_POST
+@transaction.atomic
+def custom_tests_publication(request):
+    if not is_account_admin(request.user):
+        raise PermissionDenied
+    if request.POST.getlist("publish") not in (["0"], ["1"]):
+        return HttpResponseBadRequest("État de publication invalide.")
+    acquire_study_data_lock()
+    custom_comprehension_tests().update(is_published=request.POST["publish"] == "1")
+    return redirect(_comprehension_safe_next(request) or "study:comprehension_hub")
+
+
 @require_GET
 def comprehension_hub(request):
     oral_available = ComprehensionTest.objects.filter(
@@ -457,13 +476,9 @@ def _comprehension_group_number(test_number):
     return ((test_number - 1) // COMPREHENSION_GROUP_SIZE) + 1
 
 
-def _comprehension_group_count(tests):
-    return max((_comprehension_group_number(test.number) for test in tests if test.is_accessible), default=0)
-
-
-def _comprehension_groups(tests, group_numbers):
+def _comprehension_groups(tests):
     groups = []
-    for number in group_numbers:
+    for number in sorted({_comprehension_group_number(test.number) for test in tests if test.is_accessible}):
         start = ((number - 1) * COMPREHENSION_GROUP_SIZE) + 1
         end = start + COMPREHENSION_GROUP_SIZE - 1
         group_tests = [
@@ -496,12 +511,13 @@ def _comprehension_groups(tests, group_numbers):
             None,
         )
         tests_by_number = {test.number: test for test in group_tests}
+        custom = start >= FIRST_CUSTOM_TEST
         slots = [
             {
                 "number": test_number,
                 "test": tests_by_number.get(test_number),
             }
-            for test_number in range(start, end + 1)
+            for test_number in (sorted(tests_by_number) if custom else range(start, end + 1))
         ]
         if published:
             summary_count_text = (
@@ -534,9 +550,10 @@ def _comprehension_groups(tests, group_numbers):
         groups.append(
             {
                 "number": number,
-                "label": f"Batch {number}",
+                "label": "Custom" if custom else f"Batch {number}",
+                "custom": custom,
                 "start": start,
-                "end": end,
+                "end": max(tests_by_number) if custom else end,
                 "tests": group_tests,
                 "slots": slots,
                 "available_count": len(published),
@@ -747,7 +764,7 @@ def _comprehension_answer_snapshot(answer):
 def _comprehension_overview_response(request, *, mode):
     oral = mode == ComprehensionMode.ORALE
     tests = _comprehension_test_cards(request.user, mode=mode, published_only=oral)
-    counts = ComprehensionQuestion.objects.filter(test__mode=mode).aggregate(
+    counts = ComprehensionQuestion.objects.filter(VISIBLE_RELATED_TEST, test__mode=mode).aggregate(
         study_marked_count=Count("pk", filter=_question_is_marked(request.user)),
         error_count=Count("pk", filter=Q(pk__in=_incorrect_answers(request.user).values("question_id"))),
     )
@@ -764,10 +781,7 @@ def _comprehension_overview_response(request, *, mode):
             "mode_title": f"Compréhension {mode.label.lower()}",
             "bookmark": QUESTION_BOOKMARK_LABELS[mode],
             "vocabulary_route": COMPREHENSION_ROUTE_NAMES[mode]["vocabulary"],
-            "groups": _comprehension_groups(
-                tests,
-                range(1, _comprehension_group_count(tests) + 1),
-            ),
+            "groups": _comprehension_groups(tests),
             "listening": oral,
             "default_collection_view": "table",
             "has_vocabulary": any(test.has_vocabulary for test in published),
@@ -863,6 +877,7 @@ def comprehension_session_delete(request, test_slug, mode):
     _lock_comprehension_user(request.user)
     attempt = get_object_or_404(
         ComprehensionAttempt.objects.select_for_update().select_related("test").defer("content_snapshot"),
+        VISIBLE_RELATED_TEST,
         pk=attempt_id, user=request.user, test__slug=test_slug, test__mode=mode,
     )
     attempt.delete()
@@ -935,22 +950,15 @@ def _comprehension_group_detail_response(request, *, mode, group_number):
     tests = _comprehension_test_cards(
         request.user, mode=mode, published_only=mode == ComprehensionMode.ORALE, group_number=group_number,
     )
-    if not any(test.is_accessible for test in tests):
-        # A gap before a later batch still has five "À venir" slots.
-        later = ComprehensionTest.objects.filter(mode=mode, number__gt=group_number * COMPREHENSION_GROUP_SIZE)
-        visible = Q(is_active=True, is_published=True)
-        if mode == ComprehensionMode.ECRITE:
-            visible |= Q(attempts__user=request.user) | Q(explicit_completions__user=request.user)
-        if not later.filter(visible).exists():
-            raise Http404
-
-    group = _comprehension_groups(tests, [group_number])[0]
+    groups = _comprehension_groups(tests)
+    if not groups:
+        raise Http404
     routes = COMPREHENSION_ROUTE_NAMES[mode]
     return render(
         request,
         "study/comprehension/comprehension_group.html",
         {
-            "group": group,
+            "group": groups[0],
             "default_collection_view": "table",
             "listening": mode == ComprehensionMode.ORALE,
             "overview_route": routes["overview"],
@@ -1092,6 +1100,7 @@ def comprehension_test_completion(
     attempts = ComprehensionAttempt.objects.filter(user=request.user, counts_for_progress=True)
     test = get_object_or_404(
         ComprehensionTest.objects.annotate(has_activity=Exists(attempts.filter(test_id=OuterRef("pk")))),
+        VISIBLE_TEST,
         slug=test_slug,
         mode=mode,
     )
@@ -1246,6 +1255,7 @@ def comprehension_question_study_toggle(
     """
     question = get_object_or_404(
         ComprehensionQuestion.objects.select_related("test").only("number", "test__slug"),
+        VISIBLE_RELATED_TEST,
         test__slug=test_slug,
         test__mode=mode,
         number=number,
@@ -1310,7 +1320,7 @@ def comprehension_study_list(request, mode, errors=False):
     bookmark = QUESTION_BOOKMARK_LABELS[mode]
     if errors:
         questions = ComprehensionQuestion.objects.filter(
-            submitted_answers__in=_incorrect_answers(request.user),
+            VISIBLE_RELATED_TEST, submitted_answers__in=_incorrect_answers(request.user),
         ).annotate(error_count=Count("submitted_answers"), is_to_study=_question_is_marked(request.user))
     else:
         saved, retry = _question_bookmarks(request.user)
@@ -1702,7 +1712,7 @@ def comprehension_start(
 
 
 def _comprehension_attempt(request, test_slug, attempt_id, mode, *, lock=False, page_number=None):
-    attempts = ComprehensionAttempt.objects.select_related("test")
+    attempts = ComprehensionAttempt.objects.filter(VISIBLE_RELATED_TEST).select_related("test")
     if page_number is not None:
         attempts = listening_attempt_page(attempts, page_number).annotate(
             practice_mode=KT("content_snapshot__practice_mode"),
@@ -1749,6 +1759,7 @@ def _play_listening_simulation(attempt, question, recording):
         audio = listening.recorded_audio(question["content_key"], recording)
         if audio:
             response = HttpResponse(bytes(audio), content_type="audio/mpeg")
+            response["Content-Disposition"] = listening.audio_disposition(attempt.test.number, question["number"])
             response["Cache-Control"] = "private, no-store"
             return response
     parts = [question["passage_fr"], question["prompt_fr"]]

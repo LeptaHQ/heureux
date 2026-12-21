@@ -212,6 +212,7 @@ urlpatterns = [
         name="learn_lesson_start",
     ),
     path("comprehension/", views.comprehension_hub, name="comprehension_hub"),
+    path("comprehension/custom/", views.custom_tests_publication, name="custom_tests_publication"),
     path("expression/", views.expression_hub, name="expression"),
     path("simulation/", simulation.hub, name="simulation"),
     path("simulation/<expression_part:part_slug>/", simulation.track, name="simulation_track"),

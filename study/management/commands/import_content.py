@@ -19,6 +19,7 @@ from django.utils import timezone
 
 from study.catalogue import loader as content
 from study.catalogue.retirement import active_phrases, written_response_ids
+from study.db.querysets import custom_comprehension_tests
 from study.expression.ee.prompts import display_writing_prompt
 from study.expression.eo.tache_2.dialogues import load_tache_two_dialogues
 from study.accounts.services import (
@@ -577,6 +578,8 @@ class Command(BaseCommand):
         return mapping
 
     def _import_comprehension_tests(self, tests):
+        # The admin publishes both Custom banks together, independently of deployments.
+        publish_custom = custom_comprehension_tests().filter(is_published=True).exists()
         # Release oral numbers before inserting a different edition. Never
         # repoint an attempt, completion or study marker to a replacement.
         retired_ids = list(
@@ -619,7 +622,7 @@ class Command(BaseCommand):
                 "description": test_data.description,
                 "expected_question_count": test_data.expected_question_count,
                 "order": test_data.order,
-                "is_published": test_data.is_published,
+                "is_published": publish_custom if test_data.number >= content.FIRST_CUSTOM_TEST else test_data.is_published,
                 "is_active": True,
             }
             test = existing_tests.get(test_data.slug)

@@ -2770,7 +2770,7 @@ D. Thank you very much.
 
 ## Test 20 · Q1 — Un paquet avec un ruban
 
-![Une petite fille et une femme assise sur un canapé tiennent un paquet entouré d’un ruban.](../../../static/study/images/test-40-q1.png)
+![Une petite fille et une femme assise sur un canapé tiennent un paquet entouré d’un ruban.](../../../static/study/images/test-01-q1.png)
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>

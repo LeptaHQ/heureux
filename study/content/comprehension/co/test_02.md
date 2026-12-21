@@ -7,11 +7,11 @@ Listen once before opening the transcript. Pick A, B, C or D and try to name the
 <details markdown="1">
 <summary>About the practice readings</summary>
 
-In Q17 the reply to *Comment tu as trouvé ce stage ?* starts mid-sentence on the card. Test 42 Q17 supplies the missing words: *Par un ami de mon père* (“Through a friend of my father’s”).
+In Q17 the reply to *Comment tu as trouvé ce stage ?* starts mid-sentence on the card. Test 101 Q17 supplies the missing words: *Par un ami de mon père* (“Through a friend of my father’s”).
 
-In Q23, [France Inter’s report on the bike tracker](https://www.radiofrance.fr/franceinter/podcasts/l-esprit-d-initiative/geolocaliser-son-velo-en-cas-de-vol-5043996) identifies Alexandre Luternauer, Gabriel Marsili and the Autonomy trade show. In Q29, [the original programme](https://www.radiofrance.fr/franceinter/podcasts/les-savanturiers/le-rechauffement-climatique-peut-il-faire-apparaitre-de-nouveaux-virus-9264791) is *Les Savanturiers* with Fabienne Chauvière. Test 43 Q29 supplies the missing verb *ont foré*.
+In Q23, [France Inter’s report on the bike tracker](https://www.radiofrance.fr/franceinter/podcasts/l-esprit-d-initiative/geolocaliser-son-velo-en-cas-de-vol-5043996) identifies Alexandre Luternauer, Gabriel Marsili and the Autonomy trade show. In Q29, [the original programme](https://www.radiofrance.fr/franceinter/podcasts/les-savanturiers/le-rechauffement-climatique-peut-il-faire-apparaitre-de-nouveaux-virus-9264791) is *Les Savanturiers* with Fabienne Chauvière. Test 102 Q29 supplies the missing verb *ont foré*.
 
-In Q30, Test 43 Q30 clarifies *mon film*. Here the actor has a motorcycle accident; in the other version it’s a car accident.
+In Q30, Test 102 Q30 clarifies *mon film*. Here the actor has a motorcycle accident; in the other version it’s a car accident.
 
 </details>
 

@@ -4,6 +4,7 @@ from django.conf import settings
 
 from .accounts import github_copilot
 from .accounts.permissions import is_account_admin
+from .db.querysets import custom_comprehension_tests
 from .models import ReviewSession
 from .views.github_copilot import notice as copilot_notice
 from .views.helpers import active_task_for_request
@@ -223,12 +224,14 @@ def study_globals(request):
         return _empty_globals()
 
     task = _explicit_task(request)
+    account_admin = is_account_admin(request.user)
     return {
         "app_name": "Heureux",
         "annotation_task": task,
         "content_task": task,
         "active_nav_area": _active_nav_area(request),
-        "nav_is_account_admin": is_account_admin(request.user),
+        "nav_is_account_admin": account_admin,
+        "nav_custom_published": account_admin and custom_comprehension_tests().filter(is_published=True).exists(),
         "copilot_notice": copilot_notice(request),
         "nav_connect_github": (
             github_copilot.configuration() is not None and not github_copilot.active_link_id(request)

@@ -308,7 +308,7 @@ def _co_question(user, question_id, *, playback=False):
         raise Http404
     questions = listening.published_questions().select_related("test")
     if playback:
-        questions = questions.only("content_key", "test__mode")
+        questions = questions.only("content_key", "number", "test__mode", "test__number")
     question = get_object_or_404(questions, pk=question_id)
     if _active_comprehension_simulation(question.test, user):
         raise Http404
@@ -369,6 +369,7 @@ def co_audio(request, question_id, fingerprint):
     if not audio:
         raise Http404
     response = audio_response(request, audio, hashlib.sha256(audio).hexdigest())
+    response["Content-Disposition"] = listening.audio_disposition(question.test.number, question.number)
     response["Cache-Control"] = "private, no-store"
     return response
 

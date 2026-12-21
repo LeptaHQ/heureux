@@ -8,12 +8,14 @@ from datetime import timedelta
 from pathlib import Path
 from unittest.mock import patch
 
+from django.contrib.auth import get_user_model
 from django.core.exceptions import ValidationError
 from django.db import IntegrityError, connection, transaction
 from django.db.migrations.executor import MigrationExecutor
-from django.test import SimpleTestCase, TestCase, TransactionTestCase
+from django.test import SimpleTestCase, TestCase, TransactionTestCase, override_settings
 from django.urls import reverse
 
+from study.audio import listening
 from study.catalogue import loader as content
 from study.management.commands.import_content import Command
 from study.models import (
@@ -31,6 +33,8 @@ from study.models import (
     ComprehensionQuestionStudy,
     ComprehensionTest,
     ComprehensionTestCompletion,
+    EO3Narration,
+    FrenchNarration,
     Phrase,
     PhraseCategory,
     PhraseTier,
@@ -118,9 +122,9 @@ class ComprehensionContentTests(SimpleTestCase):
     def test_bundled_tests_are_complete_or_explicitly_unpublished(self):
         catalogue = content.load_comprehension_tests()
         reading = [test for test in catalogue if test.mode == "ecrite"]
-        self.assertEqual([test.slug for test in reading], [f"ce-test-{n}" for n in range(1, 45)])
+        self.assertEqual([test.slug for test in reading], [f"ce-test-{n}" for n in (*range(1, 41), 101, 102, 103, 104)])
         for test in reading:
-            self.assertTrue(test.is_published)
+            self.assertEqual(test.is_published, test.number <= 40)
             self.assertEqual([q.number for q in test.questions], list(range(1, 40)))
             for question in test.questions:
                 self.assertTrue(question.reading["image"].startswith("study/images/ce/"))
@@ -173,9 +177,9 @@ class ComprehensionContentTests(SimpleTestCase):
                 "co-test-38",
                 "co-test-39",
                 "co-test-40",
-                "co-test-41",
-                "co-test-42",
-                "co-test-43",
+                "co-test-101",
+                "co-test-102",
+                "co-test-103",
             ],
         )
         self.assertEqual(
@@ -184,7 +188,7 @@ class ComprehensionContentTests(SimpleTestCase):
         )
         self.assertEqual(
             [test.is_published for test in tests],
-            [True] * 43,
+            [True] * 40 + [False] * 3,
         )
         self.assertEqual(
             {
@@ -192,11 +196,11 @@ class ComprehensionContentTests(SimpleTestCase):
                 for test in tests
                 if test.mode == "orale"
             },
-            {f"co-test-{number}": list(range(1, 40)) for number in range(1, 44)},
+            {f"co-test-{number}": list(range(1, 40)) for number in (*range(1, 41), 101, 102, 103)},
         )
         self.assertTrue(
             all(
-                question.content_key.startswith("co:")
+                question.content_key == f"co:{test.slug}:q{question.number:02d}"
                 for test in tests
                 if test.mode == "orale"
                 for question in test.questions
@@ -306,10 +310,10 @@ class ComprehensionContentTests(SimpleTestCase):
             ("co-test-37", "BCBDBBAABACADACACCDDCCCBABDAADDBACABAAD"),
             ("co-test-38", "CCBACABBCBCDBBBADACACCACDACABCCCBAADBAA"),
             ("co-test-39", "BDCCBAAABBAABAABDCACACBACACDAAACCDDCABD"),
-            ("co-test-40", "BDBCCAADBCCCCBDCADBBACBDAACCADDDDCBDCAD"),
-            ("co-test-41", "ABADBACBADCBCCDADACDACBDCBBDDACABDACDDA"),
-            ("co-test-42", "ADCCDABBBAAADAADACCBCCBDBBCABACCDDACCCC"),
-            ("co-test-43", "AADDDABCBBAAABDABBABACADDCCDACBAADABACC"),
+            ("co-test-40", "ABADBACBADCBCCDADACDACBDCBBDDACABDACDDA"),
+            ("co-test-101", "ADCCDABBBAAADAADACCBCCBDBBCABACCDDACCCC"),
+            ("co-test-102", "AADDDABCBBAAABDABBABACADDCCDACBAADABACC"),
+            ("co-test-103", "BDBCCAADBCCCCBDCADBBACBDAACCADDDDCBDCAD"),
         ):
             self.assertEqual("".join(c.letter for q in notebooks[slug] for c in q.choices if c.is_correct), key)
             for question in notebooks[slug]:
@@ -758,60 +762,60 @@ class ComprehensionContentTests(SimpleTestCase):
 
         fortieth = notebooks["co-test-40"]
         self.assertEqual([q.number for q in fortieth if q.listening.get("image")], [1, 2])
-        self.assertNotEqual(fortieth[0].listening["image"], questions[1].listening["image"])
-        self.assertEqual([q.number for q in fortieth if q.listening.get("spoken_choices")], list(range(1, 12)))
-        self.assertEqual(fortieth[2].prompt_fr, seventeenth[2].prompt_fr)
-        self.assertEqual([c.text_fr for c in fortieth[2].choices], [c.text_fr for c in seventeenth[2].choices])
-        self.assertIn("l’assainissement", fortieth[28].passage_fr)
-        for question in (seventh[37], twenty_seventh[37], fortieth[37]):
-            self.assertIn("la longévité", question.prompt_fr)
-        for question in (seventh[38], eighteenth[38], thirty_seventh[38], fortieth[38]):
-            self.assertIn("librairie Eyrolles", question.passage_fr)
-            self.assertIn("je ne serais pas rentrée", question.passage_fr)
-
-        forty_first = notebooks["co-test-41"]
-        self.assertEqual([q.number for q in forty_first if q.listening.get("image")], [1, 2])
-        self.assertEqual(forty_first[1].listening["image"], twelfth[1].listening["image"])
-        self.assertEqual([q.number for q in forty_first if not q.prompt_fr], [1, 2])
-        self.assertEqual([q.number for q in forty_first if q.listening.get("spoken_choices")], list(range(1, 11)))
-        for question in (thirty_fourth[23], forty_first[22]):
+        self.assertEqual(fortieth[1].listening["image"], twelfth[1].listening["image"])
+        self.assertEqual([q.number for q in fortieth if not q.prompt_fr], [1, 2])
+        self.assertEqual([q.number for q in fortieth if q.listening.get("spoken_choices")], list(range(1, 11)))
+        for question in (thirty_fourth[23], fortieth[22]):
             self.assertIn("plus bas que", question.choices[2].text_fr)
-        for question in (eighth[26], forty_first[25]):
+        for question in (eighth[26], fortieth[25]):
             self.assertIn("logé, nourri, blanchi", question.passage_fr)
-        for question in (tenth[37], forty_first[38]):
+        for question in (tenth[37], fortieth[38]):
             self.assertIn("se créent d’un clic, se défont d’un clic", question.passage_fr)
 
-        forty_second = notebooks["co-test-42"]
-        self.assertEqual([q.number for q in forty_second if q.listening.get("image")], [1, 2])
-        self.assertEqual([q.number for q in forty_second if q.listening.get("spoken_choices")], list(range(1, 8)))
-        for question in (forty_second[2], forty_second[7]):
+        custom_101 = notebooks["co-test-101"]
+        self.assertEqual([q.number for q in custom_101 if q.listening.get("image")], [1, 2])
+        self.assertEqual([q.number for q in custom_101 if q.listening.get("spoken_choices")], list(range(1, 8)))
+        for question in (custom_101[2], custom_101[7]):
             self.assertEqual(question.listening["turns"][0]["speaker"], "Consigne")
-        for question in (second[16], forty_second[16]):
+        for question in (second[16], custom_101[16]):
             self.assertIn("Par un ami de mon père", question.passage_fr)
-        for question in (fourteenth[24], forty_second[24]):
+        for question in (fourteenth[24], custom_101[24]):
             self.assertIn("je déteste les conflits", question.passage_fr)
-        self.assertIn("difficile affectivement", forty_second[25].passage_fr)
-        for question in (fourteenth[29], forty_second[29]):
+        self.assertIn("difficile affectivement", custom_101[25].passage_fr)
+        for question in (fourteenth[29], custom_101[29]):
             self.assertIn("On souhaite leur donner", question.passage_fr)
         self.assertTrue(fourteenth[29].passage_fr.endswith("mais les convertir."))
-        self.assertTrue(forty_second[29].passage_fr.endswith("mais les aider à faire des choix."))
-        self.assertEqual(forty_second[38].choices[0].text_fr, sixteenth[38].choices[1].text_fr)
-        self.assertEqual(forty_second[38].choices[1].text_fr, sixteenth[38].choices[0].text_fr)
+        self.assertTrue(custom_101[29].passage_fr.endswith("mais les aider à faire des choix."))
+        self.assertEqual(custom_101[38].choices[0].text_fr, sixteenth[38].choices[1].text_fr)
+        self.assertEqual(custom_101[38].choices[1].text_fr, sixteenth[38].choices[0].text_fr)
 
-        forty_third = notebooks["co-test-43"]
-        self.assertEqual([q.number for q in forty_third if q.listening.get("image")], [1, 2])
-        self.assertEqual(forty_third[1].listening["image"], forty_second[1].listening["image"])
-        self.assertEqual([q.number for q in forty_third if q.listening.get("spoken_choices")], list(range(1, 9)))
-        for question in (forty_third[2], forty_third[8]):
+        custom_102 = notebooks["co-test-102"]
+        self.assertEqual([q.number for q in custom_102 if q.listening.get("image")], [1, 2])
+        self.assertEqual(custom_102[1].listening["image"], custom_101[1].listening["image"])
+        self.assertEqual([q.number for q in custom_102 if q.listening.get("spoken_choices")], list(range(1, 9)))
+        for question in (custom_102[2], custom_102[8]):
             self.assertEqual(question.listening["turns"][0]["speaker"], "Consigne")
-        self.assertIn("Viens chez moi", forty_third[17].passage_fr)
-        self.assertEqual(forty_third[17].choices[1].text_fr, "D’inviter son ami à passer chez elle.")
-        for notebook in (second, forty_third):
+        self.assertIn("Viens chez moi", custom_102[17].passage_fr)
+        self.assertEqual(custom_102[17].choices[1].text_fr, "D’inviter son ami à passer chez elle.")
+        for notebook in (second, custom_102):
             self.assertIn("Alexandre Luternauer et Gabriel Marsili", notebook[22].passage_fr)
             self.assertIn("Des chercheurs ont foré des glaciers", notebook[28].passage_fr)
             self.assertIn("mon film", notebook[29].passage_fr)
         self.assertIn("un accident de moto", second[29].passage_fr)
-        self.assertIn("un accident de voiture", forty_third[29].passage_fr)
+        self.assertIn("un accident de voiture", custom_102[29].passage_fr)
+
+        custom_103 = notebooks["co-test-103"]
+        self.assertEqual([q.number for q in custom_103 if q.listening.get("image")], [1, 2])
+        self.assertNotEqual(custom_103[0].listening["image"], questions[1].listening["image"])
+        self.assertEqual([q.number for q in custom_103 if q.listening.get("spoken_choices")], list(range(1, 12)))
+        self.assertEqual(custom_103[2].prompt_fr, seventeenth[2].prompt_fr)
+        self.assertEqual([c.text_fr for c in custom_103[2].choices], [c.text_fr for c in seventeenth[2].choices])
+        self.assertIn("l’assainissement", custom_103[28].passage_fr)
+        for question in (seventh[37], twenty_seventh[37], custom_103[37]):
+            self.assertIn("la longévité", question.prompt_fr)
+        for question in (seventh[38], eighteenth[38], thirty_seventh[38], custom_103[38]):
+            self.assertIn("librairie Eyrolles", question.passage_fr)
+            self.assertIn("je ne serais pas rentrée", question.passage_fr)
 
     def test_listening_voice_roles_follow_speakers_not_paragraphs(self):
         tests = {t.number: t.questions for t in content.load_comprehension_tests() if t.mode == "orale"}
@@ -932,26 +936,26 @@ class ComprehensionContentTests(SimpleTestCase):
         self.assertEqual(voices(39, 3), ([], "F", "M"))
         self.assertEqual(voices(39, 9), (["F", "M", "F"], "E", None))
         self.assertEqual(voices(39, 38), (["F", "M", "F"], "E", None))
-        self.assertEqual(voices(40, 1), ([], "E", "M"))
-        self.assertEqual(voices(40, 9), (["M"], "F", "M"))
-        self.assertEqual(voices(40, 11), ([], "M", "F"))
-        self.assertEqual(voices(40, 20), (["F", "M", "F2"], "E", None))
-        self.assertEqual(voices(41, 1), ([], None, "F"))
-        self.assertEqual(voices(41, 5), (["M"], "F", "M"))
-        self.assertEqual(voices(41, 10), ([], "F", "M"))
-        self.assertEqual(voices(41, 11), (["F"], "E", None))
-        self.assertEqual(voices(41, 26), (["M", "F", "M", "F", "M", "F"], "E", None))
-        self.assertEqual(voices(42, 1), ([], "E", "F"))
-        self.assertEqual(voices(42, 3), (["E"], "M", "F"))
-        self.assertEqual(voices(42, 7), ([], "F", "M"))
-        self.assertEqual(voices(42, 8), (["E", "M", "F"], "E", None))
-        self.assertEqual(voices(42, 23), (["M", "F", "M", "M2"], "E", None))
-        self.assertEqual(voices(43, 1), ([], "E", "M"))
-        self.assertEqual(voices(43, 3), (["E"], "F", "M"))
-        self.assertEqual(voices(43, 8), ([], "F", "M"))
-        self.assertEqual(voices(43, 9), (["E", "M", "F"], "E", None))
-        self.assertEqual(voices(43, 18), (["M", "F", "M"], "E", None))
-        self.assertEqual(voices(43, 29), (["M", "F", "M", "F", "M", "F"], "E", None))
+        self.assertEqual(voices(40, 1), ([], None, "F"))
+        self.assertEqual(voices(40, 5), (["M"], "F", "M"))
+        self.assertEqual(voices(40, 10), ([], "F", "M"))
+        self.assertEqual(voices(40, 11), (["F"], "E", None))
+        self.assertEqual(voices(40, 26), (["M", "F", "M", "F", "M", "F"], "E", None))
+        self.assertEqual(voices(101, 1), ([], "E", "F"))
+        self.assertEqual(voices(101, 3), (["E"], "M", "F"))
+        self.assertEqual(voices(101, 7), ([], "F", "M"))
+        self.assertEqual(voices(101, 8), (["E", "M", "F"], "E", None))
+        self.assertEqual(voices(101, 23), (["M", "F", "M", "M2"], "E", None))
+        self.assertEqual(voices(102, 1), ([], "E", "M"))
+        self.assertEqual(voices(102, 3), (["E"], "F", "M"))
+        self.assertEqual(voices(102, 8), ([], "F", "M"))
+        self.assertEqual(voices(102, 9), (["E", "M", "F"], "E", None))
+        self.assertEqual(voices(102, 18), (["M", "F", "M"], "E", None))
+        self.assertEqual(voices(102, 29), (["M", "F", "M", "F", "M", "F"], "E", None))
+        self.assertEqual(voices(103, 1), ([], "E", "M"))
+        self.assertEqual(voices(103, 9), (["M"], "F", "M"))
+        self.assertEqual(voices(103, 11), ([], "M", "F"))
+        self.assertEqual(voices(103, 20), (["F", "M", "F2"], "E", None))
 
     def test_listening_cast_rejects_missing_speakers_and_misassigned_narration(self):
         source = content.COMPREHENSION_DIR / "co" / "test_04.md"
@@ -984,6 +988,51 @@ class ComprehensionContentTests(SimpleTestCase):
 
 
 class ListeningMigrationTests(TransactionTestCase):
+    @override_settings(FRENCH_AUDIO_ENABLED=True, FRENCH_AUDIO_GENERATION_ENABLED=False)
+    def test_renumbering_keeps_the_original_recording_and_pinned_picture(self):
+        executor = MigrationExecutor(connection)
+        latest = executor.loader.graph.leaf_nodes()
+        self.addCleanup(lambda: MigrationExecutor(connection).migrate(latest))
+        executor.migrate([("study", "0098_writing_simulation_title")])
+        current = {t.number: t for t in content.load_comprehension_tests() if t.mode == "orale"}
+        previous = []
+        for old, new, image in ((40, 103, "40-q1-serie-43"), (41, 40, "41-q1")):
+            first = current[new].questions[0]
+            question = replace(
+                first, content_key=f"co:co-test-{old}:q01",
+                listening={**first.listening, "image": f"study/images/test-{image}.png"},
+            )
+            previous.append(replace(
+                current[new], slug=f"co-test-{old}", number=old, is_published=True, questions=(question,),
+            ))
+        Command()._import_comprehension_tests(previous)
+        for question in ComprehensionQuestion.objects.select_related("test"):
+            spec = listening.question_spec(question)
+            FrenchNarration.objects.create(pk=spec.fingerprint, target_group=spec.group, text=spec.text, status="ready")
+            EO3Narration.objects.create(pk=spec.fingerprint, group=spec.group, audio=question.test.slug.encode())
+        self.client.force_login(factories.make_user())
+        self.client.post(reverse("study:comprehension_oral_start", args=["co-test-40"]))
+        attempt = ComprehensionAttempt.objects.get()
+
+        MigrationExecutor(connection).migrate(latest)
+        Command()._import_comprehension_tests([current[40], current[103]])
+        attempt.refresh_from_db()
+        self.assertEqual(attempt.test.slug, "co-test-103")
+        self.assertFalse(attempt.test.is_published)
+        pinned = attempt.content_snapshot["questions"][0]
+        self.assertEqual(pinned["content_key"], "co:co-test-103:q01")
+        self.assertEqual(pinned["listening"]["image"], current[103].questions[0].listening["image"])
+        for new, original in ((40, b"co-test-41"), (103, b"co-test-40")):
+            question = ComprehensionQuestion.objects.get(content_key=f"co:co-test-{new}:q01")
+            player = listening.players([question])[question.pk]
+            self.assertEqual(player["fingerprint"], listening.question_spec(question).fingerprint)
+            if new == 103:
+                self.assertEqual(self.client.get(player["url"]).status_code, 404)
+                ComprehensionTest.objects.filter(pk=question.test_id).update(is_published=True)
+            audio = self.client.get(player["url"])
+            self.assertEqual(audio.content, original)
+            self.assertEqual(audio["Content-Disposition"], f'inline; filename="test-{new}-q1.mp3"')
+
     def test_merged_bookmarks_keep_individual_selections_opt_outs_and_completion(self):
         executor = MigrationExecutor(connection)
         latest = executor.loader.graph.leaf_nodes()
@@ -1089,9 +1138,9 @@ class ListeningMigrationTests(TransactionTestCase):
         self.assertEqual(ComprehensionTest.objects.get(slug="co-test-38").question_count, 39)
         self.assertEqual(ComprehensionTest.objects.get(slug="co-test-39").question_count, 39)
         self.assertEqual(ComprehensionTest.objects.get(slug="co-test-40").question_count, 39)
-        self.assertEqual(ComprehensionTest.objects.get(slug="co-test-41").question_count, 39)
-        self.assertEqual(ComprehensionTest.objects.get(slug="co-test-42").question_count, 39)
-        self.assertEqual(ComprehensionTest.objects.get(slug="co-test-43").question_count, 39)
+        self.assertEqual(ComprehensionTest.objects.get(slug="co-test-101").question_count, 39)
+        self.assertEqual(ComprehensionTest.objects.get(slug="co-test-102").question_count, 39)
+        self.assertEqual(ComprehensionTest.objects.get(slug="co-test-103").question_count, 39)
         self.assertEqual(phrase.source_questions.get().test, written)
         retained = {new.pk, written.pk}
         self.assertEqual(set(ComprehensionAnswer.objects.values_list("attempt__test_id", flat=True)), retained)
@@ -1207,6 +1256,48 @@ class ReadingMigrationTests(TransactionTestCase):
 
 
 class ComprehensionImportTests(TestCase):
+    def test_admin_publishes_both_custom_banks_together_and_import_preserves_the_choice(self):
+        tests = [t for t in content.load_comprehension_tests() if t.number >= 40]
+        command = Command()
+        command._import_comprehension_tests(tests)
+        learner = factories.make_user()
+        admin = get_user_model().objects.create_superuser(username="corn")
+        switch = reverse("study:custom_tests_publication")
+        reading = reverse("study:comprehension_overview")
+        listening_page = reverse("study:comprehension_oral_overview")
+        self.client.force_login(learner)
+        self.assertNotContains(self.client.get(reading), switch)
+        self.assertEqual(self.client.post(switch, {"publish": "1"}).status_code, 403)
+        for url in (reading, listening_page):
+            page = self.client.get(url)
+            self.assertContains(page, "Test 40")
+            self.assertNotContains(page, "Custom")
+
+        self.client.force_login(admin)
+        self.assertContains(self.client.get(reading), "Publier les tests Custom")
+        self.assertEqual(self.client.get(switch).status_code, 405)
+        self.assertEqual(self.client.post(switch, {"publish": "1"}).status_code, 302)
+        command._import_comprehension_tests(tests)
+        self.assertContains(self.client.get(reading), "Masquer les tests Custom")
+        self.client.force_login(learner)
+        for url, numbers in ((reading, [101, 102, 103, 104]), (listening_page, [101, 102, 103])):
+            groups = self.client.get(url).context["groups"]
+            self.assertEqual([group["label"] for group in groups], ["Batch 8", "Custom"])
+            self.assertEqual([slot["number"] for slot in groups[1]["slots"]], numbers)
+        self.client.post(reverse("study:comprehension_start", args=["ce-test-101"]))
+        attempt = ComprehensionAttempt.objects.get()
+        ComprehensionQuestionStudy.objects.create(user=learner, question=attempt.test.questions.first())
+
+        self.client.force_login(admin)
+        self.assertEqual(self.client.post(switch, {"publish": "0"}).status_code, 302)
+        self.client.force_login(learner)
+        self.assertEqual(list(ComprehensionTest.objects.filter(is_published=True).values_list("number", flat=True)), [40, 40])
+        self.assertNotContains(self.client.get(reading), "Test 101")
+        self.assertNotContains(self.client.get(reverse("study:comprehension_study_list")), "Test 101")
+        self.assertEqual(self.client.get(reverse("study:comprehension_test", args=["ce-test-101"])).status_code, 404)
+        self.assertEqual(self.client.get(reverse("study:offline_test", args=["co-test-101"])).status_code, 404)
+        self.assertTrue(ComprehensionAttempt.objects.filter(pk=attempt.pk).exists())
+
     def test_reading_card_evidence_is_only_sent_with_the_pinned_correction(self):
         notebook = next(t for t in content.load_comprehension_tests() if t.slug == "ce-test-1")
         Command()._import_comprehension_tests([replace(notebook, questions=notebook.questions[:1])])
@@ -1273,7 +1364,7 @@ class ComprehensionImportTests(TestCase):
             self.assertContains(response, "<em>Dès mardi</em> means starting Tuesday.")
             self.assertNotContains(response, "Different tip")
 
-    def test_import_publishes_the_complete_listening_catalogue(self):
+    def test_import_publishes_only_standard_listening_tests_by_default(self):
         Command()._import_comprehension_tests(
             [test for test in content.load_comprehension_tests() if test.mode == "orale"]
         )
@@ -1330,9 +1421,9 @@ class ComprehensionImportTests(TestCase):
                 ("orale", 38, True),
                 ("orale", 39, True),
                 ("orale", 40, True),
-                ("orale", 41, True),
-                ("orale", 42, True),
-                ("orale", 43, True),
+                ("orale", 101, False),
+                ("orale", 102, False),
+                ("orale", 103, False),
             ],
         )
         self.assertEqual(
@@ -1386,9 +1477,9 @@ class ComprehensionImportTests(TestCase):
                 ("orale", 38): 39,
                 ("orale", 39): 39,
                 ("orale", 40): 39,
-                ("orale", 41): 39,
-                ("orale", 42): 39,
-                ("orale", 43): 39,
+                ("orale", 101): 39,
+                ("orale", 102): 39,
+                ("orale", 103): 39,
             },
         )
 
@@ -2912,9 +3003,7 @@ class OralComprehensionFlowTests(TestCase):
         self.assertContains(third_page, reverse("study:comprehension_oral_start", args=["co-test-38"]))
         self.assertContains(third_page, reverse("study:comprehension_oral_start", args=["co-test-39"]))
         self.assertContains(third_page, reverse("study:comprehension_oral_start", args=["co-test-40"]))
-        self.assertContains(third_page, reverse("study:comprehension_oral_start", args=["co-test-41"]))
-        self.assertContains(third_page, reverse("study:comprehension_oral_start", args=["co-test-42"]))
-        self.assertContains(third_page, reverse("study:comprehension_oral_start", args=["co-test-43"]))
+        self.assertNotContains(third_page, "co-test-101")
         self.assertNotContains(third_page, draft.slug)
         response = self.client.post(start, {"action": "simulation"}, follow=True)
         exam = response.context["attempt"]

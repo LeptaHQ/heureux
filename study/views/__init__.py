@@ -13,6 +13,7 @@ from .account import (
     settings_view,
 )
 from .comprehension import (
+    custom_tests_publication,
     comprehension_group_detail,
     comprehension_hub,
     comprehension_oral_group_detail,

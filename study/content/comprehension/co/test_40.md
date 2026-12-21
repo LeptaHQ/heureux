@@ -1,51 +1,51 @@
 # TCF Canada · Compréhension orale · Test 40
 
-**39 of 39 reviewed** · Q1–Q39 · Série 43
+**39 of 39 reviewed** · Q1–Q39 · Série 6
 
-Start with the two pictures. In Q1, point to the person you think the voice is describing. In Q2, imagine what the doctor said a minute ago. Would that instruction still make sense now?
+Look at Q1 and Q2 before you listen. Where is the empty seat? Who still has an umbrella in his hand? Try saying one line for each of the people standing up.
 
-Try Q5 and Q9 together. Each time, the person who speaks first will also give the possible replies. Pause after the second voice. What does that person need before the conversation can move on?
+In Q4, Q6 and Q10, listen once without the first word of each reply. Everyone says *oui* or everyone says *désolé*. What do you need to hear next to find your way, book lunch or catch up with Yacine?
 
-Compare the phone calls in Q11 and Q15. In one, draw an arrow from the caller to the person they want to speak to. In the other, decide whether there’s a call to draw at all.
+Try Q15 and Q16 together. Draw two columns, “today” and “later.” Can you put the technician, the accountant, the biology test and the talk in the right places?
 
-Listen to Q13, Q28 and Q34 without looking at the choices. Finish “The idea is to…” for each one. Then try to explain how the bicycle, the scientists and the five jobs fit into those plans.
+For Q25, Q35 and Q37, notice how much one word can change a claim. How much fertilizer? How certain is the scientist? How much power does the mediator have? Try answering in plain English before you read the options.
 
 <details markdown="1">
 <summary>Check your answers · Q1–Q39</summary>
 
 | Questions | Answers in question order |
 | --- | --- |
-| 1–5 | B D B C C |
-| 6–10 | A A D B C |
-| 11–15 | C C C B D |
-| 16–20 | C A D B B |
-| 21–25 | A C B D A |
-| 26–30 | A C C A D |
-| 31–35 | D D D C B |
-| 36–39 | D C A D |
+| 1–5 | A B A D B |
+| 6–10 | A C B A D |
+| 11–15 | C B C C D |
+| 16–20 | A D A C D |
+| 21–25 | A C B D C |
+| 26–30 | B B D D A |
+| 31–35 | C A B D A |
+| 36–39 | C D D A |
 
 **Points shown on the cards:** Q1–4: 3 each; Q5–10: 9; Q11–19: 15; Q20–29: 21; Q30–35: 26; Q36–39: 33. Total: 699.
 
-In Q13 the bicycle gets people’s attention. In Q28 specialists are already involved, but the speaker wants everyone else to understand why the oceans matter. In Q34 the jobs are a **result** of the neighbourhood shop project. Listen for *grâce à ça*.
+Q6 gives no day for lunch. A is a direct answer about availability; D could work if the lunch were on a later date. In Q25 the key gives C, but the speaker says to use **less** chemical fertilizer, not that farmers will use **none**.
 
 </details>
 
 <details markdown="1">
 <summary>About the practice audio and source readings</summary>
 
-The Série 43 screen recording has a video track only. This is a reconstruction from the expanded French text, the green *Bonne réponse* rows and the accompanying explanations, not a transcription made by listening to the original speakers. The voices, punctuation and unmarked changes of speaker are editorial choices. Both illustrations show the scenes from the recording.
+The Série 6 screen recording has no audio track. The practice readings reconstruct the 39 expanded French transcripts. The voices, speaker changes and punctuation are editorial choices. The key follows the green rows marked *Correct* or identified by *Bonne réponse*. Q1 and Q2 start directly with the four spoken options. The instruction under each transcript is on the page, not part of the reading. Q3–Q10 have spoken replies. From Q11 on, listen to the passage and question, then read A–D.
 
-**Q1–Q3.** Q1 and Q2 both say *Regardez l’image* followed by the image number, then give four spoken options. Q2 shows the same check-up as Test 29 Q2 and Test 35 Q6, with a different illustration. In Q3, the text jumps from the customer’s request straight to B. There’s no separate reply labelled A. Test 17 Q3 has the same request in position A. We use it there and add the practice question *Quelle réplique répond à la demande formulée en A ?* so you can choose the assistant’s reply without inventing a missing line.
+**Q1–Q10.** Q1 shows a wider view of the bus scene from Test 27 Q2. Q2 reuses the restaurant picture from Test 12 Q2 but starts *Bravo au cuisinier*, as in Test 35 Q7. Neither picture here has Test 35’s spoken *Regardez l’image*. In Q5 Mr Moulin greets the doctor and reads the possible replies. Q6 leaves out a separate *Merci* after D, as in Tests 3 and 16 Q6. Q8 B says *en forêt*, not *en famille* as in Test 10 Q9.
 
-**Q4–Q11.** The numbers in the notebook identify the prompts. The expanded text for Q4 and Q5 starts directly with the exchange, without a question number. In Q5 and Q9, the first turn is separate, the customer’s whole turn is the prompt and the first speaker voices A–D. Q11 still has four spoken replies, including *Monsieur Posé* in D (Test 35 Q11 has *Posay*). From Q12 on, listen to the passage and the question, then read the choices.
+**Q13–Q18.** Q13 reads *ses patients* and *c’est elle* for *ces patients* and *c’est elles*, referring to Florence. In Q14 we keep the printed names *John Free* and *Al Free* and read *répéter* for *répétés* after *en observant*. Q15 has *notre stagiaire* as in Test 35 Q15. Q18 retains the card’s *ambassade de France de Montréal* and supplies *le vol* after *signaler*. The French office in Montréal is a consulate, as in the practice reading for Test 13 Q18. The dialogue isn’t travel advice.
 
-**Q12–Q18.** Test 15 Q12 supports *je parle avec mon responsable* for *je parle me responsable*. Here the friend says what Julien thought of the teacher. In Q13, *son vélo* suggests a reporter between two comments by the cyclist. Q14 keeps the speaker’s two false starts. Q16 follows the names printed here, *Le Guérec* and *George*. In Q17 B the word is *démission*, not *émission* as in Test 14 Q16. Q18 gives the woman the visitor’s lines, as the explanation and answer D indicate. Test 25 Q18 has a woman offering tours, different choices A and C, and answer B.
+**Q20–Q23.** In Q20 we use *Hélène Carrère d’Encausse* for the card’s two spellings, as in Tests 18 and 28 Q20. This question uses the plural *quels sont les problèmes*. In Q22 B, *Lui demander conseil* follows Test 34 Q23 for *Lui demande conseil*. The teen’s song and the imagined reply are separate. Q23 C clearly has *plus bas que la concurrence*, supplying the adjective missing from the Test 34 Q24 card.
 
-**Q19–Q26.** Q19 keeps *agente*, *chargée* and *démarrage en francisation*. Tests 10 Q20 and 36 Q19 use *démarchage* (outreach). In Q20 Brigitte is described as a 50-year-old mother. Test 25 Q20 says she has five children instead. Q24 keeps *elle fera moins de biberons*, understood as Sarah needing fewer bottle feeds, where Test 29 Q24 says *tu feras*. Q25 reports the speaker’s description of a right to happiness. In Q26 this version says **more than** 650 collection points and gives tables and benches as examples.
+**Q24–Q26.** In Q24 the [Académie Fratellini’s history](https://www.academie-fratellini.com/a-propos/histoire/) identifies the founders as Annie Fratellini and Pierre Étaix. The card spells his name *Pierre Etex*. We take the first *C’était obligatoire* as a question and the repetition as the reply. The claim about the first school in Europe is the speaker’s. In Q25, [UN report A/HRC/16/49](https://digitallibrary.un.org/record/704715) identifies Olivier De Schutter, printed as *Olivier Descuteurs*. A reads *espaces de terres cultivables* for *espaces se terres cultivables*. Q26’s short exchange about room, board and laundry is inferred from *Exactement*.
 
-**Q27–Q31.** In Q27 the broken phrase *très d’euh très longtemps* is read as *très… euh, très longtemps*. Q28 keeps *Marie Le Valois* and the unusual phrase *en énergie renouvelable et médicinale*. We understand this to mean renewable energy and medicine, as in Test 29 Q28. The figures are the speaker’s claims. Q29 explicitly says *l’assainissement*, which fits the next sentences about treating wastewater. Some other versions, including Test 29 Q29, say *le chauffage*. In Q30 we use the plural *tristes* with *nous*. In Q31 we drop a repeated *des* and read *détail* for *délai* in A, as in Tests 20 and 29 Q31. The percentages refer to what the HR managers said.
+**Q30–Q35.** In Q30, Test 26 Q30 supports *sans complexe* and *accolé* for *sont complexes* and *à Collet*. Test 11 Q33 and Test 16 Q32 support *canal de l’Ourcq* and *baignade* for Q32’s *canal de Lourdes* and *baignette*. In Q33, *grand maître* and *Aznavour* for *grand madre* and *Asnavot* are likely readings, as in Test 11 Q34. In Q34, Tests 25 Q33 and 27 Q34 support *Michèle Delaunay* and the change of voice for the forecast. Q35 reads *ministère canadien des Pêches et des Océans* for the mixed department names and *basées* to agree with *manchettes*, as in Test 27 Q35.
 
-**Q35–Q39.** Q35 keeps *Denis Tallédec* and *Cafés Culture* as printed. Q36 says *Le jeu, ça peut être pour maintenir l’aspect cognitif* and uses *se réadaptent* in C. Q37 is shorter than Test 30 Q37 and gives no salary figure. Q38 says 136 countries and asks about *la longévité*. In Q39 this card clearly reads *Eyrolles* and *je ne serais pas rentrée*, confirming the conditional used in Tests 18 and 37 Q39. We use *aidée* for the journalist and *à grands coups* for the expression printed in the singular. The instructions to continue after the test are not part of the question.
+**Q36–Q39.** In Q36 the guest starts several thoughts about memory. The pauses and the way *plus automatiques* goes with *les tâches* are our reading of a difficult sentence. Q37 keeps *FUB* without guessing what it stands for, as in Test 24 Q39. We read *compris ni entendus* in the plural. Q38 keeps the name *Gérard Nora* as printed. In Q39 we link *les rencontres qu’on est appelé à faire* and read *on cède à l’affect du moment* for *on s’aide à l’affect du moment*, following Test 10 Q38 for that phrase. This card specifically mentions a click, speed dating and *l’instantanéité*.
 
 </details>
 
@@ -56,69 +56,65 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | Question | Listen for | What to do with it |
 | --- | --- | --- |
-| 39 · Leaving the bookshop | *peut-être*, *je ne serais pas rentrée*, *faire des efforts*, *pas inné*, *il s’apprend*, *à l’impératif* | What did the journalist actually conclude, as opposed to what she imagines buying a book might have done? |
-| 38 · A worldwide network run locally | *pas pour but*, *certes*, *néanmoins*, *conseil d’administration*, *en contact*, *grande autonomie* | Who takes responsibility in each country, and what link do they keep with the Foundation? |
-| 37 · Taking a well-paid job | *une fortune*, *l’appât du gain*, *pourquoi*, *je m’étais endetté*, *pas du tout ma voie* | Why did the salary matter so much before he found out whether he liked the work? |
-| 36 · Games and growing older | *qualité de vie*, *complètement inactive*, *encore jouer*, *maintenir*, *vivacité d’esprit* | If a player can barely move around, what can a game still keep active? |
-| 35 · What disappears when a café closes? | *ne sont plus que*, *bassin d’emploi*, *en train de disparaître*, *non délocalisables*, *il faut allier* | Which problem does Denis Tallédec identify before he lists the interests that need balancing? |
-| 34 · A neighbourhood project | *premier objectif*, *monter l’épicerie*, *du coin*, *issue de*, *grâce à ça*, *emplois* | What was the original plan in Longchamp? What happened as a result? |
-| 33 · Politics without an election | *pas exclusivement*, *vous présenter*, *j’en fais*, *sans mandat*, *la société civile*, *à l’extérieur* | What does the interviewer mean by going into politics, and what does the guest already do? |
-| 32 · An unexpected use of “narcissistic” | *nous écouter*, *nous respecter*, *auto-exploitation*, *épuisement*, *sauvez votre peau*, *être narcissique, c’est* | Which everyday actions does he use to explain his surprising advice? |
-| 31 · Spelling and working life | *mise à l’écart*, *freiner*, *mais*, *moins de 30 ans*, *des reproches*, *deux fois plus nombreux* | Which figures come from HR managers, and who answers the question about being criticized? |
-| 30 · A doctor on smiling | *attire le regard*, *la relation sociale*, *heureux*, *triste*, *les décode*, *inné* | Does the question ask what a smile does between people, where it comes from or how the brain reads it? |
-| 29 · Neighbours in an eco-village | *je ne vous parle pas*, *plus écolo*, *côte à côte*, *ensemble*, *par exemple*, *leurs eaux grises* | Which description fits all 500 groups, and which details belong to the village of Le Plessis? |
-| 28 · An invitation from a sailor | *le très grand public*, *à côté*, *des scientifiques*, *mais*, *mobiliser tout le monde*, *faire prendre conscience* | What are specialists doing already, and who else does the sailor want to reach? |
-| 27 · Growing up writing stories | *jamais arrêté*, *tout petit garçon*, *puisque c’était ce que je faisais*, *le pommier*, *sauf moi* | When did he start writing, and when did he realize that made him a writer? |
-| 26 · Following a package through Collectibio | *ramener*, *points de collecte*, *pour en faire*, *tables*, *bancs*, *on peut se demander* | What goes into the boxes, and what comes out at the other end of the process? |
-| 25 · A change in expectations | *jadis*, *les devoirs*, *aujourd’hui*, *ses droits*, *une sorte de pression sociale*, *du coup* | What did people once feel obliged to be, and what are they now trying to learn? |
-| 24 · Julie checks in | *prendre de tes nouvelles*, *a bien grandi*, *n’a que trois mois*, *biberons*, *faire une sieste*, *mamie* | Whose age explains the difficult nights, the bottles and the daytime help? |
-| 23 · Why composers have other jobs | *un autre métier*, *parce que*, *suffisamment de rémunération*, *vivre correctement*, *deux ou trois pour cent* | What does the small percentage measure: audiences, talent or a way of making a living? |
-| 22 · A mountain weekend indoors | *splendide*, *mais*, *gâché parce qu’il a plu*, *on aurait pu*, *beaucoup de route* | What made Nathalie unpack the cards instead of her hiking gear? |
-| 21 · Comparing two days | *quel froid*, *au moins*, *à côté d’hier*, *toute la journée*, *j’aime mieux*, *ce froid sec* | Which day was wet? Which day would the speakers rather be out in? |
-| 20 · Brigitte’s hour on the bus | *soins gratuits*, *femmes isolées*, *faute de temps et de moyens*, *notre peau*, *je m’occupe de moi* | Who would miss out if the bus didn’t come, and what does it offer them? |
-| 19 · Reaching people who missed out | *agente de recrutement*, *depuis trois ans ou plus*, *faciliter*, *existent déjà*, *personnes isolées* | Who still needs a way into the classes, even though the classes already exist? |
-| 18 · Choosing a walking tour | *j’aimerais découvrir*, *nos promenades*, *la promenade gastronomie*, *devant la mairie*, *mon hôtel* | Whose hotel is nearby? Which theme does that same person ask for? |
-| 17 · A decision for local residents | *choisir*, *votre nouveau maire*, *pour qui voter*, *les programmes*, *réunions publiques* | What will listeners do next month, and what can they do now to prepare? |
-| 16 · Arriving after the host leaves | *chez vous*, *déjà partis*, *la voisine du deuxième étage*, *des draps*, *au frigo* | Where will the guests collect the keys, and who stocked the fridge? |
-| 15 · Waiting for David | *ne m’a pas téléphoné*, *j’ai attendu*, *toute la journée*, *peut-être*, *ce soir* | Has the phone rung without an answer, or is she still waiting for it to ring? |
-| 14 · Two plans for the summer | *deux mois*, *j’avais prévu*, *la décevoir*, *c’est décidé*, *à mon retour*, *le lui dire* | What had Carole planned to do with her sister before the assignment came up? |
-| 13 · A bicycle that stands out | *un ambassadeur*, *pas discret*, *justement*, *faire passer des messages*, *moins polluants* | Why might a bicycle that’s awkward for daily use be perfect for this trip? |
-| 12 · Fitting a course around work | *pas de cours le soir*, *sinon*, *à côté*, *mon responsable*, *que je m’absente* | What would the young man need his manager’s permission to do every week? |
-| 11 · Back at the office | *des appels pour moi*, *j’ai appelé*, *est passée*, *a téléphoné*, *veut vous voir*, *rendez-vous* | Draw an arrow for each phone call. Which one came in for the person asking? |
-| 10 · An invitation to swim | *si tu veux*, *je t’emmène*, *à la piscine*, *raquette*, *ballon*, *maillot*, *chaussures* | Which missing item could make you hesitate before you say yes? |
-| 9 · A diner who hasn’t decided | *vous avez choisi*, *non*, *vous me conseillez*, *le poisson*, *au fond*, *réserver* | Who still has to choose, and what kind of help would let her order? |
-| 8 · Something received | *qu’est-ce que*, *reçu*, *pour ton anniversaire*, *un ami*, *un ordre de mission*, *un téléphone portable* | Do you need to name a guest, a document or a present? |
-| 7 · A meeting on the calendar | *à quelle heure*, *14 h 30*, *avec*, *salle numéro 12*, *mercredi* | Which number belongs on a clock and which belongs on a door? |
-| 6 · A small favour | *vous pouvez*, *fermer*, *s’il vous plaît*, *bien sûr*, *très souvent* | Imagine you’re standing by the door. What would you say as you reach for the handle? |
-| 5 · Asking for relief | *qu’est-ce qu’il vous arrive*, *très mal à la gorge*, *quelque chose pour moi*, *prenez*, *votre facture* | What does *quelque chose* stand for once you know what hurts? |
-| 4 · Finding the exam room | *où*, *se passe*, *en juin*, *en salle 8*, *un oral* | Both *juin* and *salle 8* follow *en*. Which one could you put on a sign in the corridor? |
-| 3 · A dress in a particular size | *essayer*, *cette robe*, *en taille 42*, *la chercher*, *les soldes*, *les chèques* | In this adapted exercise, listen to A as the customer. Which reply gets her closer to trying the dress on? |
-| 2 · An examination in progress | *baissez*, *enlevez*, *installez-vous*, *respirez*, *bien fort* | What has the patient already done? What would help the doctor hear something now? |
-| 1 · Two men in a kitchen | *voici Pierre*, *il décore*, *il présente*, *il prépare*, *il prend* | Follow the open hand. Who is making the gesture, and who is busy cooking? |
+| 39 · Friendship online | *se créent*, *se défont*, *d’un clic*, *une précarité*, *l’affect du moment*, *à l’échelle d’une vie* | What can happen in a second? What does the speaker hope would last a lifetime? |
+| 38 · Restoring a historic building | *quasiment aucune trace*, *complètement disparu*, *pas d’autre choix*, *une œuvre moderne*, *le faux contamine le vrai* | Imagine a church window with no glass left. What would the expert put in the opening? |
+| 37 · A bank dispute | *saisir le médiateur*, *deux mois*, *rendre un avis*, *ce n’est qu’un avis*, *peu de clients* | Once the mediator has replied, can either side be made to follow that reply? |
+| 36 · Computers, robots and memory | *stimulé*, *amoindri*, *déléguer aux machines*, *tâches asservissantes*, *de temps*, *de concentration* | Which two possible effects does the interviewer suggest? What can the guest actually say happens to the work? |
+| 35 · A scientist and the headlines | *selon lui*, *dépasser*, *manchettes alarmistes*, *pas obligatoirement*, *la preuve*, *reste à faire* | Where does the report switch from public alarm to Denis Gilbert’s own view? What does he still want to know? |
+| 34 · An ageing population | *a vocation à grossir*, *s’équipent*, *la dépendance*, *un formidable gisement*, *à domicile*, *emplois de plus* | Which figures count people over sixty, and which figure counts the workers who’ll be needed? |
+| 33 · A singer’s tribute | *un long métrage*, *en quelques minutes*, *comme si*, *si j’étais*, *j’ai chanté*, *cette chanson d’Aznavour* | Which artist does he imagine playing, and whose music did he actually perform? |
+| 32 · Students by a Paris canal | *le 19e arrondissement*, *au bord du canal*, *on se baigne*, *fauchés*, *partir de Paris* | Where do the students go after work, and do they have to leave the city to get there? |
+| 31 · A stop in La Rochelle | *nos ancêtres*, *au XVIIe siècle*, *pour le Québec*, *une trace*, *des traces écrites* | Who made the sea crossing? What do the people visiting the port today hope to find? |
+| 30 · A competition on the Champ-de-Mars | *ce concours*, *élèves*, *la consigne*, *rêver*, *à la place*, *un aéroport vertical* | Who came up with the airport and the hanging garden? What were they asked to do? |
+| 29 · Finding work in Quebec | *la même erreur*, *plutôt que d’aller*, *moins de responsabilités*, *un secteur différent*, *ton bout de papier* | Which route does the teacher see people taking? Which one would he like them to try instead? |
+| 28 · How Léonard learned | *on imagine*, *aurait été formé*, *ça n’est pas le cas*, *à l’école de la nature*, *scrute* | Which picture of Léonard’s childhood does the speaker ask you to set aside? |
+| 27 · Young adults look ahead | *plutôt confiance*, *même si*, *les angoissent*, *8 sur 10*, *obtiendront*, *les principaux obstacles* | What are they worried about, and what do they still think will happen? |
+| 26 · Leaving the family home | *démunis*, *on invoque*, *on est bien*, *maman et papa prennent soin de tout*, *logé, nourri, blanchi* | What reasons do people give for staying, and what does the guest say daily life at home is like? |
+| 25 · Farming with less fuel | *très dépendant*, *moins gourmandes*, *recycler les déchets*, *les arbres*, *économiser les engrais chimiques* | What can trees and recycled waste do for the soil? How much does the speaker actually say farmers can do without? |
+| 24 · Getting into the circus | *jusqu’en 1974*, *obligatoire*, *mais eux*, *créer une école*, *pas issus des familles de cirque* | Imagine a child whose parents weren’t performers. What changed for that child in 1974? |
+| 23 · Choosing a holiday | *les motivations*, *les orienter*, *pas forcément pensé*, *après une discussion*, *sur mesure* | What does Isabelle find out before suggesting a trip? Which two prices does she compare? |
+| 22 · A teenager visits a songwriter | *j’avais écrit*, *une espèce de chanson*, *recopier*, *lui porter*, *si un jour j’avais reçu* | What was the teenager carrying on the way there? Which message did he only imagine receiving? |
+| 21 · Yesterday and today | *au moins*, *à côté d’hier*, *la pluie toute la journée*, *j’aime mieux*, *froid sec* | Which day was wet? What makes the cold more bearable this morning? |
+| 20 · French schools abroad | *étaient payants*, *devenus gratuits*, *ne le font plus*, *l’État seul*, *trop lourd*, *en fermer certains* | Who stopped paying, and who would have to cover the entire cost now? |
+| 19 · A traffic bulletin | *premier week-end*, *vacances scolaires*, *beaucoup de monde*, *sur les routes*, *toutes les deux heures* | What’s already happening on the roads, and what are drivers asked to do later? |
+| 18 · Trouble on the metro | *on m’a volé*, *mon sac*, *hier*, *un autre passeport*, *enregistrer votre déclaration* | What happened yesterday? What does the woman need as a result? |
+| 17 · Following up with HR | *a bien reçu*, *ma candidature*, *envoyé*, *il y a deux semaines*, *pas reçu de réponse* | Which documents went out, and what does the caller want to know about them? |
+| 16 · A change to Julie’s schedule | *annulé*, *à cause de la grippe*, *le faire*, *dans deux semaines*, *puisque tu es là*, *une conférence* | What will Julie be able to do today? What will she have to come back for? |
+| 15 · A visit to the accounts department | *cet après-midi*, *deux ordinateurs*, *en panne*, *en formation*, *elle revient lundi*, *notre stagiaire* | Which person is coming in today, and which one is away learning about software? |
+| 14 · Growing up with jazz | *grâce à mon père*, *chez mes parents*, *au milieu du salon*, *en observant*, *ses deux frères*, *répéter* | Where was the young John when he watched the musicians, and how was he related to them? |
+| 13 · Florence’s patients | *girafes*, *pandas*, *tigres*, *la seule vétérinaire*, *les aider*, *soigner*, *les parcs animaliers* | Who needs Florence’s help when they’re sick? What do her very different patients have in common? |
+| 12 · Winter carnival plans | *de jeunes enfants*, *voici la brochure*, *mais*, *s’inscrire vite*, *les places sont limitées*, *déjà* | After handing over the brochure, what does the employee want the visitor to do before it’s too late? |
+| 11 · Booking two seats | *réserver*, *deux places*, *pour le film*, *Neige éternelle*, *à vingt heures* | Which word tells you what kind of performance the tickets are for? |
+| 10 · Lunch at school | *au lycée*, *aujourd’hui*, *oui*, *chez moi*, *à la cantine* | All four replies start the same way. Which location makes the rest of the reply agree with *oui*? |
+| 9 · Sylvie’s departure | *quand*, *tu pars*, *mardi prochain*, *cinq jours*, *sur place*, *avec mes collègues* | Which detail belongs in a calendar under “departure” rather than “length of stay”? |
+| 8 · A bike ride | *dimanche*, *il fera*, *du vélo*, *on pourra*, *tout de suite*, *demain* | Is the speaker already heading out or making a plan for another day? |
+| 7 · Choosing a present | *vient d’avoir*, *quel cadeau*, *lui offrir*, *ce jouet*, *ses parents*, *bonne idée* | Has anyone suggested a particular gift yet? What could help the speaker decide? |
+| 6 · A lunch invitation | *réserve*, *pour deux*, *à midi*, *tu es d’accord*, *désolé*, *avec mes collègues*, *dans la soirée* | Which reply lets the speaker decide straight away whether to book a table for two? |
+| 5 · Mr Moulin’s appointment | *docteur*, *asseyez-vous*, *quel est le problème*, *j’ai mal au*, *il fait très chaud* | Who asks about the problem? What would that person need to know before examining Mr Moulin? |
+| 4 · Finding town hall | *je suis perdue*, *la mairie*, *ouvert*, *attendez*, *la première rue*, *à droite* | What could the woman do with the directions as soon as she hears them? |
+| 3 · A polite request | *vous pouvez*, *fermer*, *s’il vous plaît*, *bien sûr*, *très souvent* | What is the person asking you to do, and how would you let them know you’ll do it? |
+| 2 · Arriving at a restaurant | *bravo au cuisinier*, *une table*, *près de*, *un autre café*, *garder la monnaie* | What do the guest’s coat and umbrella tell you about the stage of the meal? |
+| 1 · A seat on the bus | *je peux*, *m’asseoir*, *ici*, *mon chien*, *le prochain bus*, *un ticket* | Follow the standing passenger’s hand. What could *ici* refer to? |
 
 </details>
 
-## Test 40 · Q39 — Au rayon du bonheur
+## Test 40 · Q39 — Les amitiés à l’heure du clic
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Journaliste :** Peut-être aurais-je dû, moi aussi, faire l’acquisition de l’un de ces nombreux manuels du bonheur proposés par la librairie Eyrolles. Cela m’aurait peut-être aidée à positiver, à voir les choses autrement, comme le prônent justement ces ouvrages. Ainsi, je ne serais pas rentrée avec la sensation un peu déprimante, je dois le dire, que pour être heureux, eh bien, il faut faire des efforts.
+**Intervenant :** Dans les relations d’amitié virtuelle, bien souvent, les liens se créent d’un clic, se défont d’un clic. Il y a une précarité de la relation humaine dans ces réseaux-là. Et puis même aussi dans les rencontres qu’on est appelé à faire sur le mode de l’instantanéité, dans le speed dating ou toute forme de speed meeting, qui fait qu’on cède à l’affect du moment pour décider si on maintient une relation ou pas. Et donc, tout le caractère durable et vertueux des amitiés à l’échelle d’une vie, on peut se poser la question de leur existence à l’avenir.
 
-**Journaliste :** Le bonheur n’est pas inné, nous disent les spécialistes, il s’apprend. Et donc, au rayon bonheur de la librairie — donc je ne l’invente pas, il y a bien une étiquette « bonheur » sur un rayon — les manuels proposent leur aide à grands coups d’exercices, de conseils rédigés généralement à l’impératif. On lit : « Ne vous souciez pas du regard des autres »…
-
-**Question 39.** Quelle conclusion la journaliste tire-t-elle de sa visite dans cette librairie ?
+**Question 39.** Que regrette l’intervenant dans ce type de relation ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Journalist:** Perhaps I should have bought one of the many guides to happiness on offer at the Eyrolles bookshop myself. It might have helped me look on the bright side, to see things differently, just as those books recommend. Then I wouldn’t have gone home with the slightly depressing feeling, I have to admit, that to be happy, well, you have to make an effort.
+**Speaker:** In online friendships, very often a single click makes a connection and a single click breaks it. Human relationships on those networks are precarious. And that’s true even of the encounters we’re expected to have in an instant, in speed dating or any kind of speed meeting, where we give in to how we feel at that moment to decide whether to keep a relationship going. So when you think of everything that’s lasting and good about friendships over a lifetime, you have to wonder whether they’ll still exist in the future.
 
-**Journalist:** Happiness isn’t something we’re born with, the experts tell us. It can be learned. And so, in the happiness section of the bookshop — I’m not making this up, there really is a shelf labelled “Happiness” — the guides offer to help with lots of exercises and advice, usually phrased as commands. Here’s one: “Don’t worry about what other people think of you”…
-
-**Question 39.** What conclusion does the journalist draw from her visit to this bookshop?
+**Question 39.** What does the speaker regret about this kind of relationship?
 
 </details>
 
@@ -127,20 +123,20 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | | Français | English |
 | --- | --- | --- |
-| A | Acheter des livres sur le bonheur rend heureux. | Buying books about happiness makes you happy. |
-| B | Chacun de nous est prédisposé au bonheur. | We’re all naturally predisposed to happiness. |
-| C | Des cours de bonheur s’imposent dès l’enfance. | Happiness classes are essential from childhood. |
-| D | L’accès au bonheur nécessite du travail. | Achieving happiness takes work. |
+| A | La fragilité de l’engagement. | How fragile the commitment is. |
+| B | La multiplicité des contacts. | The sheer number of contacts. |
+| C | La pauvreté des échanges. | How little substance the conversations have. |
+| D | L’absence du face-à-face. | The lack of face-to-face contact. |
 
-**Answer: D**
+**Answer: A**
 
-**A.** *Cela m’aurait peut-être aidée* means “It might have helped me.” She’s imagining what a purchase could have done, not reporting that buying a book made her happy.
+**A.** *Les liens se défont d’un clic* means you can break a tie with a single click. If a passing feeling decides whether you stay friends, **there’s very little holding you to that friendship over time**. That’s what he means by *précarité*.
 
-**B.** The experts say *le bonheur n’est pas inné*. They see happiness as something you learn rather than something you’re born with.
+**B.** *Bien souvent* tells you how often he sees this happen. He never says people have too many friends.
 
-**C.** *Il s’apprend* does suggest learning. The examples are exercises in books, though. Nobody specifies an age or requires children to take a class.
+**C.** He wonders whether the friendship will survive. He gives no example of what the friends say to each other.
 
-**D.** What strikes her is that *pour être heureux… il faut faire des efforts*. The guides are full of exercises and instructions telling readers what to practise. **She comes away thinking that being happy is something you have to work at.**
+**D.** His concern extends to speed dating, where the two people can be sitting right across from one another.
 
 </details>
 
@@ -148,47 +144,50 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | Français | English in context |
 | --- | --- |
-| faire l’acquisition de | to buy |
-| un manuel | a guide, a handbook |
-| positiver | to look on the bright side |
-| prôner | to advocate |
-| faire des efforts | to make an effort |
-| inné | inborn |
-| un rayon | a section or shelf in a shop |
-| à l’impératif | in the imperative, as a command |
-| se soucier du regard des autres | to worry about what others think |
+| un lien | a bond |
+| se défaire | to come apart |
+| d’un clic | with one click |
+| la précarité | insecurity, instability |
+| l’instantanéité | the immediacy of something |
+| l’affect du moment | how you feel in the moment |
+| maintenir une relation | to keep a relationship going |
+| à l’échelle d’une vie | over a lifetime |
 
 ### Listening strategies
 
-**Separate the imaginary purchase from the trip home.** Listen for *peut-être* twice. Then ask what impression she actually went home with. Her answer comes after *la sensation… que*.
+**Listen to the two verbs around *d’un clic*.** Say *se créent* and *se défont* with a tap of your finger after each. It takes exactly as long to end the friendship as to begin it.
 
-**Skip the aside once.** Join *au rayon bonheur de la librairie* straight to *les manuels proposent*. Now listen for the exercises and the command at the end. What do they ask the reader to do besides own the book?
+**Try the same idea away from a screen.** Two people meet briefly and decide on the spot whether to meet again. What bothers the speaker in both situations? Look for a word about how firmly people commit.
 
-## Test 40 · Q38 — La longévité des Alliances Françaises
+## Test 40 · Q38 — Quand il ne reste presque rien du décor
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Journaliste :** Bonjour Monsieur le Secrétaire général. Le réseau Alliance Française, présent dans 136 pays du monde, existe depuis plus de 130 ans. Comment expliquez-vous une telle vitalité ?
+**Journaliste :** Gérard Nora, vous vous occupez de la restauration de monuments historiques. Comment s’y prend-on lorsqu’il faut refaire des éléments dont il ne reste quasiment aucune trace ?
 
-**Secrétaire général :** Tout d’abord, cela tient à son mode de fonctionnement original. Hormis faire vivre ceux qui y travaillent, elle n’a pas pour but de faire des bénéfices. D’autre part, son principe, né du pari audacieux de ses fondateurs, est assez singulier. Le personnel des Alliances est principalement composé d’étrangers.
+**Gérard Nora :** Nécessité fait loi en la matière. Lorsqu’une peinture ou un vitrail, par exemple, ont complètement disparu dans une église, nous n’avons pas d’autre choix que de concevoir une œuvre moderne, selon les standards actuels.
 
-**Secrétaire général :** Des détachés, des expatriés nous rejoignent, certes, grâce à l’appui et au soutien du ministère des Affaires étrangères. Néanmoins, il n’existe aucune Alliance Française strictement française. Dans chaque pays, il y a un conseil d’administration à caractère local, parfaitement responsable, en contact avec la Fondation, mais dans une grande autonomie. Et ce, pour autant que les principes mêmes de l’Alliance Française dans le monde soient respectés.
+**Journaliste :** On ne fait pas un pastiche ou une imitation ?
 
-**Question 38.** D’après la personne interrogée, sur quoi repose la longévité des Alliances Françaises ?
+**Gérard Nora :** Ce serait la pire des choses à faire à un monument. On sait que le faux contamine le vrai, et aujourd’hui, il règne une suspicion sur certains monuments parce qu’on a voulu faire du faux à mauvais escient, sans avoir le talent de ceux qui créaient les originaux aux périodes antérieures.
+
+**Question 38.** Quelle solution l’expert juge-t-il préférable concernant les éléments architecturaux que le temps a détruits ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Interviewer:** Hello, Secretary General. The Alliance Française network operates in 136 countries and has been around for more than 130 years. How do you explain such staying power?
+**Interviewer:** Gérard Nora, you restore historic monuments. How do you go about remaking features that have left almost no trace?
 
-**Secretary General:** First, it comes down to the distinctive way it operates. Apart from providing a living for the people who work there, its aim isn’t to make a profit. Then there’s its rather unusual founding principle, which grew out of a bold gamble by its founders. Most of the people who work for the Alliances are from outside France.
+**Gérard Nora:** Necessity dictates what we do in cases like that. When a painting or a stained-glass window, for example, has completely disappeared from a church, we have no choice but to design a modern work to present-day standards.
 
-**Secretary General:** It’s true that staff on secondment and expatriates join us with the backing and support of the Ministry of Foreign Affairs. Even so, no Alliance Française is exclusively French. In each country a local board takes full responsibility and stays in touch with the Foundation, while enjoying considerable independence. That’s provided the principles of the Alliance Française worldwide are respected.
+**Interviewer:** You don’t make a pastiche or an imitation?
 
-**Question 38.** According to the interviewee, what accounts for the longevity of the Alliances Françaises?
+**Gérard Nora:** That would be the worst thing you could do to a monument. We know that a fake casts doubt on what’s genuine. Some monuments are under suspicion today because people made ill-judged imitations without the talent of those who created the originals in earlier times.
+
+**Question 38.** What does the expert think is the best way to deal with architectural features destroyed by the passage of time?
 
 </details>
 
@@ -197,20 +196,20 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | | Français | English |
 | --- | --- | --- |
-| A | Sur l’étroite collaboration avec les équipes locales. | Close cooperation with local teams. |
-| B | Sur la formation des employés expatriés. | Training expatriate employees. |
-| C | Sur la prédominance de bénévoles dans chaque pays. | Volunteers making up the majority in each country. |
-| D | Sur le montant élevé des bénéfices réalisés. | The large profits they make. |
+| A | Les remplacer par des copies de qualité. | Replace them with high-quality copies. |
+| B | Les rénover selon les techniques originales. | Restore them using the original techniques. |
+| C | Les reproduire avec des matériaux identiques. | Reproduce them using identical materials. |
+| D | Leur substituer des créations contemporaines. | Put contemporary works in their place. |
 
-**Answer: A**
+**Answer: D**
 
-**A.** Each country has a local board that takes responsibility for running things. It stays *en contact avec la Fondation* while making its own decisions. **The network works with people on the ground and trusts them to run their own branches.** That’s the model he credits with its staying power.
+**A.** He mentions the talent of the original artists to explain why imitation is risky. Even the suggestion of copying draws *la pire des choses*, “the worst thing.”
 
-**B.** He acknowledges that staff come from abroad with ministry support. He doesn’t mention a training programme, and *néanmoins* shifts the focus to the local boards.
+**B.** *Complètement disparu* means the original is gone. There’s no surviving pane of glass to renovate in his example.
 
-**C.** *Principalement composé d’étrangers* tells us where most staff come from, not whether they’re paid. Being from outside France doesn’t make someone a volunteer.
+**C.** A stained-glass window is his example of what’s missing. He never says the replacement has to use the same materials.
 
-**D.** *Elle n’a pas pour but de faire des bénéfices* explicitly rules out profit as a goal. Providing a living for staff is a different matter.
+**D.** When almost nothing survives, he says they have *pas d’autre choix que de concevoir une œuvre moderne*, **no choice but to design something new in today’s style**. That’s a contemporary work taking the place of the missing one.
 
 </details>
 
@@ -218,43 +217,42 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | Français | English in context |
 | --- | --- |
-| la vitalité | vigour, staying power here |
-| tenir à | to be due to |
-| hormis | apart from |
-| faire des bénéfices | to make a profit |
-| un pari audacieux | a bold gamble |
-| un détaché | a staff member on secondment |
-| néanmoins | nevertheless |
-| un conseil d’administration | a board of directors |
-| pour autant que | provided that |
+| s’y prendre | to go about something |
+| quasiment | almost |
+| nécessité fait loi | necessity dictates what must be done |
+| un vitrail | a stained-glass window |
+| concevoir | to design |
+| un pastiche | a work imitating an earlier style |
+| à mauvais escient | ill-advisedly |
+| substituer une chose à une autre | to put one thing in place of another |
 
 ### Listening strategies
 
-**Pair *certes* with *néanmoins*.** He grants that expatriates are involved, then tells you why that isn’t the whole story. Listen for the group named after *dans chaque pays*.
+**Finish the phrase *pas d’autre choix que de…*.** The verb and object that follow give his solution. Try saying them before the interviewer has time to suggest an alternative.
 
-**Hold two ideas together.** *En contact* means the branches aren’t isolated. *Grande autonomie* means they aren’t simply taking orders. Which arrangement allows both to be true?
+**Check which way the replacement goes.** In *leur substituer des créations*, *leur* points back to the lost features. What goes into the church now? The noun after *substituer*.
 
-## Test 40 · Q37 — Un poste à Londres
+## Test 40 · Q37 — Un différend avec sa banque
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Ancien salarié :** Je suis recruté chez JPMorgan à Londres pour bosser sur le pétrole en fusion-acquisition et c’était payé vraiment une fortune. Mais bon, j’y vais, l’appât du gain, malgré tout. Et l’appât du gain, pourquoi ? Parce que je m’étais endetté pour financer cette école de commerce.
+**Intervenant :** Effectivement, la loi de 2001 a fait obligation aux banques de désigner un médiateur qui est là pour justement tenter de régler les problèmes. Et la FUB a fait voter à l’époque que les modalités pour saisir le médiateur doivent être précisées dans le relevé de banque et dans le contrat. Donc, pour savoir comment saisir le médiateur, il faut lire le relevé de banque ou le contrat. Il doit y avoir toutes les précisions.
 
-**Ancien salarié :** Voilà. Je découvrais des trucs dans le prolongement de cette école de commerce et je me rendais compte, expérience après expérience, que ce n’était pas du tout ma voie.
+**Intervenant :** Le médiateur a deux mois pour rendre un avis. Ce n’est qu’un avis, entendons-nous bien. Et là, disons qu’il y a parfois un petit problème. C’est d’abord… peu de clients ont recours au médiateur, il faudrait être beaucoup plus, disons, nombreux. Et deuxièmement, ce sont parfois des renvoyeurs de balles, c’est-à-dire ceux qui s’adressent à eux ont le sentiment qu’ils n’ont pas été compris ni entendus.
 
-**Question 37.** Pourquoi l’intervenant a-t-il accepté de travailler chez JPMorgan ?
+**Question 37.** Quelles sont les limites du recours au médiateur lors d’un conflit avec sa banque ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Former employee:** I get hired by JPMorgan in London to work on mergers and acquisitions in the oil sector, and the pay was an absolute fortune. So, well, I take the job. The lure of the money, after all. And why was the money so tempting? Because I’d gone into debt to pay for business school.
+**Speaker:** That’s right. The 2001 law required banks to appoint a mediator whose job is to try to resolve problems. And at the time, the FUB got a provision passed requiring the procedure for contacting the mediator to be set out on the bank statement and in the contract. So to find out how to contact the mediator, read the statement or the contract. All the details should be there.
 
-**Former employee:** So there I was, discovering things that followed on from business school, and with every new experience I was realizing that this really wasn’t the path for me.
+**Speaker:** The mediator has two months to give an opinion. Let’s be clear, it’s only an opinion. And here, let’s say there’s sometimes a bit of a problem. First of all, few customers go to the mediator. There should be, well, many more. And secondly, sometimes mediators just pass the buck. In other words, the people who go to them feel they haven’t been understood or heard.
 
-**Question 37.** Why did the speaker agree to work at JPMorgan?
+**Question 37.** What are the limitations of going to a mediator in a dispute with your bank?
 
 </details>
 
@@ -263,20 +261,20 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | | Français | English |
 | --- | --- | --- |
-| A | Pour mettre en pratique ses connaissances. | To put his knowledge into practice. |
-| B | Pour opérer une reconversion professionnelle. | To change careers. |
-| C | Pour pouvoir rembourser son emprunt. | To be able to repay his loan. |
-| D | Pour vivre quelques années à l’étranger. | To live abroad for a few years. |
+| A | Le nombre de médiateurs est insuffisant pour répondre à la demande. | There aren’t enough mediators to meet demand. |
+| B | Les banques influencent les décisions prises par les médiateurs. | Banks influence the decisions mediators make. |
+| C | Les demandeurs trouvent que la procédure est trop longue et compliquée. | Applicants find the process too long and complicated. |
+| D | Quelle que soit la nature du litige, le médiateur n’a qu’un pouvoir consultatif. | Whatever the dispute, the mediator can only give advice. |
 
-**Answer: C**
+**Answer: D**
 
-**A.** The work did build on business school. He describes that as something he experienced **on the job**, not the reason he accepted it.
+**A.** Listen to the noun after *peu de*. It’s *clients*. He’d like more customers to use the service.
 
-**B.** He eventually realized this line of work wasn’t for him. That’s a later discovery, not a career change he was trying to make when he signed on.
+**B.** Banks appoint mediators. That tells you who gives them the job, not who tells them what to say in a dispute.
 
-**C.** He says the pay was a fortune, then asks himself why the money mattered. *Je m’étais endetté* means he’d borrowed to pay for business school. **A high salary would let him pay back what he owed for his studies.**
+**C.** Two months is the time allowed for a reply. The frustration he describes is feeling unheard, not waiting too long or struggling with the paperwork.
 
-**D.** London tells us where the job was. He never says he wanted to live abroad or how many years he intended to stay.
+**D.** He repeats *avis* and adds *ce n’est qu’un avis*, “it’s only an opinion.” **The mediator can recommend a solution but can’t impose it.** That’s what *un pouvoir consultatif* means in the process he describes.
 
 </details>
 
@@ -284,47 +282,42 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | Français | English in context |
 | --- | --- |
-| être recruté | to be hired |
-| bosser | to work, informally |
-| la fusion-acquisition | mergers and acquisitions |
-| une fortune | a huge amount of money |
-| l’appât du gain | the lure of money |
-| s’endetter | to go into debt |
-| une école de commerce | a business school |
-| ma voie | my path, the career for me |
-| rembourser un emprunt | to repay a loan |
+| faire obligation à quelqu’un de | to require someone to |
+| désigner | to appoint |
+| saisir le médiateur | to take a matter to the mediator |
+| un relevé de banque | a bank statement |
+| rendre un avis | to give an opinion |
+| entendons-nous bien | let’s be clear |
+| avoir recours à | to turn to |
+| un litige | a dispute |
 
 ### Listening strategies
 
-**Let him ask the question for you.** He repeats *l’appât du gain* and adds *pourquoi ?* Start listening for the answer just after *parce que*.
+**Hear the extra word on the second pass.** First you get *rendre un avis*. Then you get *ce n’est qu’un avis*. Say the second line as “It’s **only** an opinion.” What power does that little *que* rule out?
 
-**Put three events in order.** *Je m’étais endetté* takes you back to school. *J’y vais* is the decision. *Je me rendais compte* comes with experience. Which event could have motivated the decision?
+**Give each figure a job.** 2001 dates the law, two months sets a deadline and *peu* counts customers. None of those tells you how much authority a recommendation carries.
 
-## Test 40 · Q36 — Le plaisir de jouer à tout âge
+## Test 40 · Q36 — Ce qu’on confie aux machines
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Invité :** Il y a une qualité de vie qui n’est pas toujours excellente chez nos personnes âgées. Alors on se dit, quand la population du Québec joue à des jeux, pourquoi on n’utiliserait pas ces jeux-là pour améliorer leur qualité de vie ?
+**Journaliste :** Les nouveaux outils, aujourd’hui, que nous utilisons au quotidien, est-ce qu’ils ont stimulé de nouvelles intelligences ou est-ce qu’ils ont amoindri d’autres capacités ?
 
-**Journaliste :** Ça présente quand même des difficultés, le jeu, pour les personnes qui sont plus âgées. Quelquefois, ils ont des difficultés de divers ordres. Comment est-ce que vous essayez de prévenir le fait qu’ils ne puissent pas jouer pour une raison ou une autre ?
+**Intervenant :** Alors, on peut considérer qu’en effet les nouveaux outils numériques, par exemple ordinateurs, robots, font qu’on va déléguer aux machines certaines tâches asservissantes pour l’homme. On voit pour la mémoire, par exemple, le calcul mental. C’est un autre aspect, la mémoire. La mémoire, c’est le second… C’est que la mémoire est devenue plutôt externe. La mémoire étant externe… Et finalement, les tâches qui nécessitaient beaucoup de temps, de concentration, de labeur, plus automatiques, peuvent être déléguées aux machines. Donc il y a là un espace de nouveauté.
 
-**Invité :** On pourrait, à la limite, être une personne complètement inactive et pouvoir encore jouer. Le jeu, ça peut être pour maintenir l’aspect cognitif, maintenir la vivacité d’esprit et tout.
-
-**Question 36.** Quel est l’intérêt pour les personnes âgées de jouer ?
+**Question 36.** Qu’explique l’intervenant à propos des nouveaux outils numériques ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Guest:** Our older people don’t always have a great quality of life. So we think, with people in Quebec playing games, why not use those games to improve older people’s quality of life?
+**Interviewer:** Have the new tools we use every day now stimulated new kinds of intelligence, or have they weakened other abilities?
 
-**Interviewer:** Playing games does present difficulties for older people, though. Sometimes they have all sorts of difficulties. How do you try to make sure they don’t find themselves unable to play for one reason or another?
+**Guest:** Well, you could say that with new digital tools like computers and robots, we’re going to let machines do some of the drudge work for us. Take memory, for example, mental arithmetic. Memory is another aspect. Memory is the second… The thing is, memory has become largely external. With memory outside us… In the end, the more automatic tasks that took a lot of time, concentration and hard work can be handed over to machines. So that leaves room for something new.
 
-**Guest:** You could conceivably be completely inactive and still be able to play. Games can help keep your thinking skills sharp, keep you mentally alert and all that.
-
-**Question 36.** What benefit do older people get from playing games?
+**Question 36.** What does the guest explain about new digital tools?
 
 </details>
 
@@ -333,20 +326,20 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | | Français | English |
 | --- | --- | --- |
-| A | Elles réapprennent certains gestes. | They relearn certain movements. |
-| B | Elles rencontrent d’autres joueurs. | They meet other players. |
-| C | Elles se réadaptent à la communauté. | They readjust to life in the community. |
-| D | Elles stimulent leurs facultés cérébrales. | They stimulate their mental faculties. |
+| A | Ils améliorent les facultés d’attention. | They improve people’s ability to concentrate. |
+| B | Ils entravent la liberté de penser. | They restrict freedom of thought. |
+| C | Ils assurent les travaux fastidieux. | They do the tedious jobs. |
+| D | Ils diminuent les aptitudes cognitives. | They reduce people’s mental abilities. |
 
-**Answer: D**
+**Answer: C**
 
-**A.** The guest says even someone completely inactive could play. He doesn’t describe practising lost movements or recovering physical skills.
+**A.** *De concentration* describes what the work used to demand. It doesn’t tell us anyone’s attention span has improved.
 
-**B.** Games can be social, but the guest never says that players meet anyone new. He focuses on what happens in the player’s mind.
+**B.** He calls certain jobs *asservissantes* because they tie people down. The machines take over those jobs. He doesn’t say they control what we think.
 
-**C.** A better quality of life is the broad goal. There’s no mention of returning to community life after time away.
+**C.** He says people can *déléguer aux machines* jobs that take lots of time and effort, especially the repetitive ones. **The machines now do that tiresome work for us.** *Fastidieux* is the word for work like that.
 
-**D.** The guest says games help maintain *la vivacité d’esprit*, the ability to stay mentally sharp. **Playing keeps people thinking even when they’re physically inactive.** That’s what stimulating their mental faculties means.
+**D.** The interviewer asks whether some abilities have weakened. The guest says we store things externally, without saying we’ve lost the ability to remember.
 
 </details>
 
@@ -354,42 +347,38 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | Français | English in context |
 | --- | --- |
-| une personne âgée | an older person |
-| améliorer | to improve |
-| de divers ordres | of different kinds |
-| à la limite | conceivably, even in an extreme case |
-| maintenir | to maintain |
-| cognitif | related to thinking |
-| la vivacité d’esprit | mental alertness |
-| les facultés cérébrales | mental abilities |
+| au quotidien | day to day |
+| amoindrir | to weaken |
+| déléguer à | to hand over to |
+| une tâche asservissante | a task that ties you down |
+| le calcul mental | mental arithmetic |
+| le labeur | hard work |
+| fastidieux | tedious |
+| entraver | to hinder |
 
 ### Listening strategies
 
-**Wait for the second *maintenir*.** If *l’aspect cognitif* goes by too quickly, the guest gives you a second chance with the more familiar word *esprit*.
+**Separate the two voices.** Write down “smarter?” and “less capable?” for the opening question. Leave the question marks in place until you hear which claim the guest is actually prepared to make.
 
-**Finish the contrast.** “The body may be inactive, but the … can still be active.” Fill the gap before looking at the answers. Which choice names that ability?
+**Follow *déléguer* through the hesitations.** You hear it near the start, then *peuvent être déléguées* near the end. Who hands over the work? Who does it now? You can answer without sorting out every restart about memory.
 
-## Test 40 · Q35 — Les cafés et la vie nocturne
+## Test 40 · Q35 — Les zones mortes dans les océans
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Journaliste :** Dans les années 60, il y avait 200 000 bars en France. Aujourd’hui, ils ne sont plus que 36 000. Le secteur de la nuit emploie 230 000 personnes à Paris. Pour Denis Tallédec, directeur de la Fédération nationale des Cafés Culture, l’enjeu est donc de taille.
+**Journaliste :** Vingt pour cent du bassin arctique canadien est devenu corrosif pour certains de ses habitants. On s’inquiète beaucoup ainsi de l’élargissement de ces fameuses zones mortes dans les océans, là où l’oxygène et la vie se sont retirés. Elles sont particulièrement nombreuses le long de la troisième côte océanique canadienne, donc le long de la province de la Colombie-Britannique. Denis Gilbert est chercheur scientifique au ministère canadien des Pêches et des Océans. Selon lui, il faut savoir dépasser les simples manchettes alarmistes des journaux, basées souvent sur les cris d’alarme des environnementalistes. Le phénomène des zones mortes ou de l’hypoxie n’est pas nouveau et ce n’est pas obligatoirement une mauvaise chose. La preuve, en tout cas, reste à faire.
 
-**Denis Tallédec :** Ce bassin d’emploi est en train de disparaître en France. Ce sont des emplois non délocalisables et destinés à un public local. C’est une véritable économie liée à l’hôtellerie, à la restauration, à la filière boisson, mais aussi au secteur culturel. Il faut allier enjeux économiques, régulation de l’espace public, mais aussi ce qu’on pourrait appeler un droit à la fête.
-
-**Question 35.** Que dénonce Denis Tallédec ?
+**Question 35.** Quelle est la position du chercheur Denis Gilbert ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Reporter:** In the 1960s there were 200,000 bars in France. Today there are only 36,000 left. The nightlife industry employs 230,000 people in Paris. So for Denis Tallédec, director of the Fédération nationale des Cafés Culture, there’s a great deal at stake.
+**Reporter:** Twenty per cent of the Canadian Arctic basin has become corrosive to some of the creatures living there. There’s a great deal of concern about the spread of those much-discussed dead zones in the oceans, places where oxygen and life have disappeared. They’re particularly numerous along Canada’s third ocean coast, along the province of British Columbia. Denis Gilbert is a research scientist with Canada’s Department of Fisheries and Oceans. In his view, we need to look beyond alarmist newspaper headlines, often based on warnings from environmentalists. The phenomenon of dead zones, or hypoxia, is nothing new, and it isn’t necessarily a bad thing. In any case, that has yet to be proved.
 
-**Denis Tallédec:** This source of jobs is disappearing in France. These are jobs that can’t be moved abroad and that serve local people. It’s a whole economy tied to hotels, restaurants, the drinks industry and the cultural sector too. We need to balance economic concerns, the management of public space and also what you might call a right to go out and have fun.
-
-**Question 35.** What is Denis Tallédec speaking out against?
+**Question 35.** What is the researcher Denis Gilbert’s position?
 
 </details>
 
@@ -398,20 +387,20 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | | Français | English |
 | --- | --- | --- |
-| A | La difficulté d’ouvrir des lieux de fêtes dans l’espace urbain. | The difficulty of opening places to party in cities. |
-| B | La perte d’emplois liée à la disparition des cafés. | The loss of jobs as cafés disappear. |
-| C | Les politiques publiques dans le secteur culturel. | Public policy in the cultural sector. |
-| D | Les réglementations économiques de l’hôtellerie-restauration. | Economic regulations governing hotels and restaurants. |
+| A | Il considère que le phénomène doit être analysé. | He thinks the phenomenon needs to be examined. |
+| B | Il conteste les méthodes de collecte des données. | He challenges the way the data is collected. |
+| C | Il partage la vision catastrophiste des écologistes. | He shares the environmentalists’ view that the situation is disastrous. |
+| D | Il s’oppose aux décisions du gouvernement. | He opposes government decisions. |
 
-**Answer: B**
+**Answer: A**
 
-**A.** The figures tell us fewer bars remain. Nobody explains the steps involved in opening one or says getting permission has become harder.
+**A.** Gilbert says these zones aren’t necessarily a bad thing. *La preuve, en tout cas, reste à faire* means the case still has to be made. **He wants the phenomenon studied before anyone concludes that the spread of these zones is a disaster.**
 
-**B.** The reporter describes a steep fall in the number of bars. Tallédec immediately calls this a *bassin d’emploi* that’s disappearing. **When cafés close, the jobs they provide for local people disappear with them.** That’s the loss he’s concerned about.
+**B.** He questions the alarm raised in the press. He doesn’t describe how the scientists took their measurements.
 
-**C.** Culture is one of several areas that depend on nightlife. Tallédec doesn’t single out a cultural policy for criticism.
+**C.** The alarm belongs to the opening of the report. Gilbert’s own words, *pas obligatoirement une mauvaise chose*, leave the question open.
 
-**D.** Hotels and restaurants are part of the economy he describes. The regulation he mentions concerns public space, and he wants to balance it with other needs.
+**D.** The department is named because Gilbert works there. No policy decision comes up.
 
 </details>
 
@@ -419,42 +408,42 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | Français | English in context |
 | --- | --- |
-| ne… plus que | only … left |
-| le secteur de la nuit | the nightlife industry |
-| l’enjeu est de taille | a great deal is at stake |
-| un bassin d’emploi | a source of jobs here |
-| être en train de | to be in the process of |
-| non délocalisable | that can’t be moved abroad |
-| une filière | an industry, a sector |
-| allier | to combine or balance |
+| un bassin | a basin |
+| s’inquiéter de | to be concerned about |
+| l’élargissement | the spread, expansion |
+| une manchette | a headline |
+| dépasser | to look beyond here |
+| un cri d’alarme | a warning |
+| l’hypoxie | low oxygen levels |
+| rester à faire | to remain to be done |
 
 ### Listening strategies
 
-**Write units beside the figures.** The first two count bars in France. The third counts people working in nightlife in Paris. Why might the reporter move from counting businesses to counting people just before Tallédec speaks?
+**Change the name at the top of your notes.** Before *selon lui*, put “public concern.” After it, put “Gilbert.” If the question asks for his position, read only the second part back to yourself.
 
-**Catch the first sentence after his name.** *Est en train de disparaître* states what worries him now. *Il faut allier* comes later and introduces what he thinks should be done.
+**Keep *obligatoirement* in the sentence.** “It isn’t necessarily bad” is different from “It’s harmless.” Listen to the last sentence for what would settle the matter for him.
 
-## Test 40 · Q34 — Esprit paysan à Marseille
+## Test 40 · Q34 — Les plus de soixante ans et l’économie
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Intervenant :** Donc des… déjà, rapidement, Esprit paysan, c’est une jeune association de Marseille qui a tout juste cinq ans, avec comme premier objectif de monter l’épicerie paysanne de quartier, quartier de Longchamp. L’idée, c’était de travailler avec les producteurs du coin et de proposer toute l’alimentation quotidienne, mais issue de l’agriculture locale.
+**Journaliste :** Les plus de 60 ans, ils sont près d’un milliard sur la planète, 15 millions en France, et ce nombre a vocation à grossir. Aujourd’hui, les seniors, c’est 23 % de la population française, bientôt ce sera 30 %. Des seniors qui voyagent, qui consomment, qui s’équipent, des seniors dont la santé vacille aussi et qui entrent dans la dépendance. Un marché juteux pour les entreprises et un formidable gisement de croissance et d’emplois qui n’a pas échappé à Michèle Delaunay, la ministre déléguée aux personnes âgées.
 
-**Intervenant :** Donc c’est des fruits, légumes, pain, œufs, fromage, viande, lait, vin, farine, confiture et compagnie. Et grâce à ça, on a créé cinq emplois, qui représentent à peu près quatre équivalents temps plein.
+**Michèle Delaunay :** Dans le secteur de l’aide à domicile, on considère qu’il faut 220 000 emplois de plus d’ici 2020. Incroyable ! Aucun autre ministère ne peut proposer autant de champs de croissance.
 
-**Question 34.** Quel est le but de l’association Esprit paysan ?
+**Question 34.** Dans ce reportage, qu’apprend-on sur les seniors ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Speaker:** So, some… first, just briefly, Esprit paysan is a young association in Marseille, just five years old. Its first aim was to set up a neighbourhood farm shop in the Longchamp district. The idea was to work with local producers and offer all the foods people need every day, but sourced from local farms.
+**Reporter:** There are nearly a billion people over sixty worldwide, fifteen million in France, and that number is set to grow. Today older people make up 23% of the French population. Soon it’ll be 30%. Older people who travel, buy things and equip their homes, but also older people whose health is failing and who start to need help. It’s a lucrative market for businesses and a tremendous source of growth and jobs. That hasn’t escaped the notice of Michèle Delaunay, the junior minister responsible for older people.
 
-**Speaker:** So that’s fruit, vegetables, bread, eggs, cheese, meat, milk, wine, flour, jam and so on. And thanks to that we’ve created five jobs, the equivalent of roughly four full-time positions.
+**Michèle Delaunay:** In home care, we estimate we’ll need 220,000 additional jobs by 2020. Incredible! No other ministry can offer so many areas for growth.
 
-**Question 34.** What is the aim of the Esprit paysan association?
+**Question 34.** What does this report tell us about older people?
 
 </details>
 
@@ -463,20 +452,20 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | | Français | English |
 | --- | --- | --- |
-| A | Donner du travail à des chômeurs de la ville de Marseille. | To give jobs to unemployed people in Marseille. |
-| B | Faire adhérer des agriculteurs à une coopérative biologique. | To get farmers to join an organic cooperative. |
-| C | Installer un commerce de proximité avec des produits locaux. | To set up a neighbourhood shop selling local products. |
-| D | Livrer des paniers paysans au domicile des consommateurs. | To deliver farm produce boxes to people’s homes. |
+| A | Ils consomment plus que la jeune génération. | They consume more than the younger generation. |
+| B | Ils dépensent beaucoup pour leur santé. | They spend a lot on their health. |
+| C | Ils profitent peu des effets de la croissance. | They see little benefit from economic growth. |
+| D | Ils sont à l’origine de créations d’emplois. | Their needs lead to new jobs. |
 
-**Answer: C**
+**Answer: D**
 
-**A.** They did create five jobs. But *grâce à ça* tells us that was a result of the project. We’re not told the new employees were previously unemployed.
+**A.** We hear about travel and purchases, but the report never gives a figure for what younger people buy.
 
-**B.** They work with nearby farmers. That doesn’t tell us the farmers joined a cooperative or that their produce is certified organic.
+**B.** Failing health explains why some people need help at home. The speaker doesn’t say how much they pay for it.
 
-**C.** The speaker names the first goal: *monter l’épicerie… de quartier*, open a neighbourhood grocery shop. He then says the food would come from *les producteurs du coin*, nearby producers. **That gives us both halves of the plan: a local shop and locally grown or made food.**
+**C.** The reporter talks about the growth their needs can generate. We don’t hear how much of the benefit goes back to them.
 
-**D.** The long food list could fill a delivery box, but the speaker tells us where to buy those items: at a neighbourhood shop. No delivery service is mentioned.
+**D.** As more older people need help at home, someone has to provide it. The minister forecasts *220 000 emplois de plus*, **220,000 additional jobs in home care alone**. That’s how an ageing population can create work.
 
 </details>
 
@@ -484,50 +473,38 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | Français | English in context |
 | --- | --- |
-| tout juste | only, just |
-| monter une épicerie | to set up a grocery shop |
-| du coin | from the local area |
-| issu de | sourced from here |
-| et compagnie | and so on |
-| grâce à ça | thanks to that |
-| un équivalent temps plein | a full-time equivalent |
-| un commerce de proximité | a neighbourhood shop |
+| avoir vocation à | to be set to here |
+| s’équiper | to buy equipment |
+| vaciller | to falter |
+| la dépendance | needing help with daily life |
+| un marché juteux | a lucrative market |
+| un gisement de | a rich source of |
+| l’aide à domicile | home care |
+| d’ici | by |
 
 ### Listening strategies
 
-**Mark the two signposts.** After *premier objectif*, write down the place they wanted to open. After *grâce à ça*, note what it made possible. The question asks for only the first.
+**Listen for the noun after each number.** A billion people, fifteen million people, then two percentages of the population. The last big number has a different unit. Catch *emplois* before you try to write down all the zeros.
 
-**Replace the shopping list.** Say *les produits du coin* instead of repeating ten foods. Does your answer still explain both where the goods come from and where people buy them?
+**Put the forecast on its own timeline.** *D’ici 2020* is the deadline as the minister saw it then. The report gives an estimate of future needs, not a count of jobs already filled.
 
-## Test 40 · Q33 — Faire de la politique autrement
+## Test 40 · Q33 — Une chanson qui raconte tout un monde
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Journaliste :** On a de la difficulté à croire que vous n’ayez pas envie de faire de la politique.
+**Artiste :** C’est une des plus grandes chansons qui a été faite dans toute l’histoire de la chanson francophone. C’est un court métrage, c’est même un long métrage, en quelques minutes. Et d’arriver à dépeindre tout un univers où on comprend la complexité du personnage, où on peut le mettre dans un contexte social, on a même presque des parfums, on a tout dans cette chanson-là. Donc c’est… oui, c’est pour moi, c’est comme si j’avais chanté un grand maître. Si j’étais en classique, j’aurais joué Bach. J’ai chanté Aznavour, j’ai chanté cette chanson d’Aznavour.
 
-**Invitée :** Bon, j’espère qu’on va parler un peu de démocratie, mais la démocratie, ça ne s’exprime pas exclusivement par la politique électorale.
-
-**Journaliste :** Ça me surprend toujours quand je vous entends dire que vous n’avez pas l’intention de faire de la politique. Ce que vous avez à l’esprit, c’est de vous présenter pour…
-
-**Invitée :** Oui, c’est ça. Mais en fait, j’en fais, de la politique. Je fais de la politique internationale, mais sans mandat, ce qui d’ailleurs pose ses propres problèmes. Les gens pourraient dire : « Mais vous êtes qui, qui vous a donné un mandat ? » Mais je pense qu’on vit maintenant dans un monde où les gens qu’on appelle la société civile se sont de plus en plus organisés à l’extérieur des institutions formelles de la démocratie.
-
-**Question 33.** Dans quelle mesure cette femme fait-elle de la politique ?
+**Question 33.** De quoi parle cet artiste ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Interviewer:** It’s hard to believe you don’t want to go into politics.
+**Artist:** It’s one of the greatest songs ever written in the whole history of French-language song. It’s a short film, even a full-length film, in just a few minutes. And to be able to paint a whole world where you understand how complex the character is, where you can place them in their social setting… You can almost smell the scents. That song has everything. So it’s… yes, to me it’s like having sung the work of a great master. If I were a classical musician, I’d have played Bach. I sang Aznavour. I sang that song of Aznavour’s.
 
-**Guest:** Well, I hope we’ll talk a little about democracy, but electoral politics isn’t the only way to express democracy.
-
-**Interviewer:** It always surprises me when I hear you say you have no intention of going into politics. What you have in mind is running for…
-
-**Guest:** Yes, that’s it. But actually, I do engage in politics. I’m involved in international politics, but without an official mandate, which brings its own problems. People could say, “But who are you? Who gave you a mandate?” Still, I think we now live in a world where the people we call civil society have increasingly organized themselves outside the formal institutions of democracy.
-
-**Question 33.** In what way is this woman involved in politics?
+**Question 33.** What is this artist talking about?
 
 </details>
 
@@ -536,20 +513,20 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | | Français | English |
 | --- | --- | --- |
-| A | En communiquant dans les médias. | By speaking through the media. |
-| B | En critiquant le pouvoir en place. | By criticizing those in power. |
-| C | En représentant ses électeurs. | By representing her voters. |
-| D | En s’engageant comme citoyenne. | By getting involved as a citizen. |
+| A | De la particularité de sa voix. | What makes his voice distinctive. |
+| B | De la reprise d’une œuvre. | Performing a cover of an existing work. |
+| C | De sa nouvelle tournée. | His new tour. |
+| D | De son dernier rôle au cinéma. | His latest film role. |
 
-**Answer: D**
+**Answer: B**
 
-**A.** We hear her being interviewed, but she doesn’t describe media appearances as the way she carries out her political work.
+**A.** He admires the way the song brings a character to life. He never describes how his own voice sounds.
 
-**B.** The challenge “Who gave you a mandate?” is something she imagines others might say **to her**. She’s not accusing a government of wrongdoing.
+**B.** He says *j’ai chanté cette chanson d’Aznavour*: “I sang that song of Aznavour’s.” **He’s performing another artist’s song himself.** That new performance of an existing piece is *une reprise*.
 
-**C.** *Sans mandat* means she hasn’t been given an official role. She makes a point of distinguishing her work from standing for election and representing voters.
+**C.** *En quelques minutes* tells us how quickly the song creates a whole world, not how long he’s on the road.
 
-**D.** She says she already works on international issues *sans mandat*, without holding office. Then she describes people organizing through *la société civile*, outside electoral institutions. **That’s how she can take political action as a citizen without being elected.**
+**D.** He calls the song a whole film in a few minutes because the story is so vivid. The character is in the song.
 
 </details>
 
@@ -557,42 +534,38 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | Français | English in context |
 | --- | --- |
-| avoir de la difficulté à | to find it hard to |
-| la politique électorale | electoral politics |
-| se présenter | to stand for election here |
-| un mandat | an official mandate |
-| d’ailleurs | incidentally |
-| la société civile | civil society |
-| à l’extérieur de | outside |
-| s’engager | to get involved |
+| un court métrage | a short film |
+| un long métrage | a feature film |
+| dépeindre | to portray |
+| un personnage | a character |
+| un parfum | a scent |
+| comme si | as if |
+| une reprise | a cover version |
+| une tournée | a tour |
 
 ### Listening strategies
 
-**Listen for the correction *j’en fais*.** Put the noun back: *Je fais de la politique.* Once you know she’s active, listen for the limit she adds after *mais*.
+**Wait for the verb to change.** *J’aurais joué* means “I would have played.” *J’ai chanté* means “I sang.” Only the second tells you what was actually on his programme.
 
-**Give the quoted question a voice.** *Les gens pourraient dire* introduces an imagined objection. The person being challenged is the guest herself. What about her position invites that objection?
+**Try drawing the film he describes.** There’s a character, a social setting, even a smell. Now listen for what contains all those details: *dans cette chanson-là*.
 
-## Test 40 · Q32 — Un conseil provocateur
+## Test 40 · Q32 — Après le travail, au bord du canal
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Intervenant :** Et je me suis rendu compte que nous vivions dans un monde où nous ne nous autorisons pas à être nous-mêmes, à nous écouter, à nous respecter. Et c’est surtout cette manière dont nous sommes pris par une forme d’auto-exploitation qui emmène tant de gens jusqu’à l’épuisement, jusqu’au burn-out, qui m’a donné envie de dire juste : « Sauvez votre peau, devenez narcissique. »
+**Étudiant :** En fait, comme on habite tous le 19e arrondissement de Paris, le canal de l’Ourcq est devenu notre espace de baignade quotidienne. Après une journée de travail, généralement, on se retrouve au bord du canal, tous ensemble, et on se baigne. Aujourd’hui, on est entre 15 et 20 à se baigner régulièrement dans le canal de l’Ourcq. On est des jeunes étudiants fauchés, qui ont envie de s’amuser, qui n’ont pas forcément les moyens aussi de partir de Paris.
 
-**Intervenant :** Et je crois qu’en fait, être narcissique, c’est pouvoir s’écouter et se rencontrer, se respecter. Et je crois que ça, c’est vraiment aujourd’hui crucial, fondamental.
-
-**Question 32.** Que déplore cet homme à propos des individus dans le monde actuel ?
+**Question 32.** Que font les jeunes Parisiens dont parle ce reportage ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Speaker:** And I realized we were living in a world where we don’t let ourselves be who we are, listen to ourselves or respect ourselves. What really made me want to say simply “Save your own skin, become a narcissist” was the way we get caught up in exploiting ourselves, driving so many people to exhaustion, to burnout.
+**Student:** Well, since we all live in the 19th arrondissement of Paris, the Ourcq Canal has become our everyday swimming spot. After a day’s work we generally all meet up by the canal and go for a swim. These days there are between fifteen and twenty of us who regularly swim in the Ourcq Canal. We’re broke students who want to have fun and who can’t necessarily afford to get away from Paris either.
 
-**Speaker:** And I think that, really, being narcissistic means being able to listen to yourself, get to know yourself and respect yourself. And I think that’s really crucial today, absolutely fundamental.
-
-**Question 32.** What does this man deplore about people in today’s world?
+**Question 32.** What do the young Parisians in this report do?
 
 </details>
 
@@ -601,20 +574,20 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | | Français | English |
 | --- | --- | --- |
-| A | L’absence de formes d’altruisme. | The absence of acts of kindness towards others. |
-| B | La place accordée à l’apparence. | The importance attached to appearances. |
-| C | La superficialité des relations. | The superficial nature of relationships. |
-| D | Le manque d’estime de soi. | A lack of self-esteem. |
+| A | Ils nagent en plein air dans la capitale. | They swim outdoors in the capital. |
+| B | Ils s’amusent dans un parc d’attractions. | They have fun at an amusement park. |
+| C | Ils se retrouvent à la piscine municipale. | They meet at the public swimming pool. |
+| D | Ils sont en vacances au bord de la mer. | They’re on holiday by the sea. |
 
-**Answer: D**
+**Answer: A**
 
-**A.** *Altruisme* is concern for other people. Here the speaker keeps saying *nous-mêmes* and *nous respecter*. His concern is how we treat ourselves.
+**A.** The student puts the canal in their part of Paris, then says they meet on the bank and *on se baigne*, “we go for a swim.” **Swimming in the canal means they’re outdoors, right there in the capital.**
 
-**B.** “Narcissistic” might make you picture someone admiring their reflection. He gives it a different meaning: paying attention to your own needs and limits.
+**B.** *S’amuser* can mean having fun anywhere. He names the canal as their meeting place.
 
-**C.** *Se rencontrer* might sound like meeting other people. In his list, it sits between listening to **yourself** and respecting **yourself**. He’s not rating anyone’s friendships.
+**C.** *Baignade* tells you the activity, not the facility. They meet *au bord du canal*, by the canal.
 
-**D.** He says we don’t give ourselves permission to listen to or respect ourselves. We can even drive ourselves to exhaustion. **What he thinks we lack is a sense that we’re worth looking after.** That’s the link between *se respecter* and *l’estime de soi*.
+**D.** They get together after work. He explains why getting away from Paris can be beyond their budget.
 
 </details>
 
@@ -622,46 +595,38 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | Français | English in context |
 | --- | --- |
-| se rendre compte | to realize |
-| s’autoriser à | to allow oneself to |
-| s’écouter | to listen to oneself |
-| l’auto-exploitation | exploiting oneself |
-| l’épuisement | exhaustion |
-| sauver sa peau | to save one’s skin |
-| déplorer | to regret or deplore |
-| l’estime de soi | self-esteem |
+| un arrondissement | a city district |
+| la baignade | swimming, a dip |
+| au bord de | by the edge of |
+| se retrouver | to meet up |
+| se baigner | to go for a swim |
+| être fauché | to be broke |
+| avoir les moyens de | to be able to afford to |
+| en plein air | outdoors |
 
 ### Listening strategies
 
-**Wait for the speaker’s definition.** Cover *narcissique* and keep *c’est pouvoir…*. How would you describe someone who can listen to and respect themselves? Use that meaning when you uncover the word.
+**Track the two prepositions.** *Au bord du canal* puts them on the bank. *Dans le canal* puts them in the water. If you miss the first mention of *baignade*, you can still work out what they do.
 
-**Reverse the advice.** He recommends *se respecter*. The question asks what he regrets, so try “People don’t respect themselves enough.” Listen for that idea near the beginning.
+**Make the last sentence a budget question.** What can’t everyone afford? A trip out of Paris. Where would a free alternative have to be?
 
-## Test 40 · Q31 — L’orthographe au travail
+## Test 40 · Q31 — Une escale à La Rochelle
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Animatrice :** Donc, sans aller jusqu’au licenciement, Philippe, quelles sont les conséquences d’un mauvais niveau d’orthographe ?
+**Voyageur :** On fait un petit tour de France, c’est-à-dire qu’on est partis vers le sud et on s’est arrêtés à La Rochelle parce que nos ancêtres viennent de La Rochelle. Ils sont partis au XVIIe siècle pour le Québec, du port de La Rochelle, donc on est venus voir le port et essayer de trouver une trace de nos ancêtres. Ce qu’on a commencé par trouver, c’est que c’était plutôt compliqué d’avoir des traces écrites, surtout quand notre ancêtre n’était pas un capitaine de bateau ou quelque chose comme ça.
 
-**Philippe :** Alors, les responsables des ressources humaines interrogés par OpinionWay pour Bescherelle reconnaissent à 52 % que ça a déjà pu jouer dans la mise à l’écart d’un candidat au moment du recrutement, et ils sont 15 % à estimer que ça peut freiner la promotion d’un salarié.
-
-**Philippe :** Ce qui n’est pas, après tout, énorme pour l’ensemble de la population, mais ça prend de tout autres proportions si on s’intéresse aux plus jeunes, aux moins de 30 ans. Ce sont eux qui disent avoir le plus de mal avec leur orthographe. Quand on leur demande si leurs fautes ont suscité des reproches de la part de leurs collègues, de leur hiérarchie, de leurs clients, ils sont deux fois plus nombreux que le reste de la population à dire oui.
-
-**Question 31.** Qu’apprend-on sur le niveau d’orthographe dans le monde du travail ?
+**Question 31.** De quoi parle cet intervenant ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Host:** So, short of being fired, Philippe, what are the consequences of poor spelling?
+**Traveller:** We’re doing a little tour of France. We headed south and stopped in La Rochelle because our ancestors came from there. They left for Quebec in the seventeenth century from the port of La Rochelle, so we came to see the port and try to find some trace of our ancestors. The first thing we found was that it was quite hard to get written records, especially when your ancestor wasn’t a ship’s captain or anything like that.
 
-**Philippe:** Well, 52 per cent of the HR managers surveyed by OpinionWay for Bescherelle acknowledge that it may already have played a part in ruling out a job applicant, and 15 per cent think it can hold an employee back from getting promoted.
-
-**Philippe:** That’s not such a huge figure for the population as a whole, after all. But it’s a very different story when we look at younger people, those under 30. They’re the ones who say they struggle most with their spelling. Asked whether colleagues, managers or customers have criticized them for mistakes, they’re twice as likely as everyone else to say yes.
-
-**Question 31.** What do we learn about spelling skills in the workplace?
+**Question 31.** What is this speaker talking about?
 
 </details>
 
@@ -670,20 +635,20 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | | Français | English |
 | --- | --- | --- |
-| A | C’est un détail négligeable pour les recruteurs. | Recruiters consider them a trivial detail. |
-| B | Il est indépendant de la promotion professionnelle. | They’re unrelated to career advancement. |
-| C | Il est prévu de tester celui des futurs salariés. | There are plans to test future employees’ spelling. |
-| D | La question est préoccupante pour les plus jeunes. | They’re a particular concern for younger people. |
+| A | D’une compétition sportive. | A sporting competition. |
+| B | D’une croisière maritime. | A sea cruise. |
+| C | D’une histoire familiale. | A family history. |
+| D | D’une rencontre amoureuse. | A romantic encounter. |
 
-**Answer: D**
+**Answer: C**
 
-**A.** Just over half of the HR managers say spelling may already have helped rule out a candidate. Something that can cost you an interview is hardly a trivial detail.
+**A.** *Un petit tour de France* is a trip around France here. He explains where they stopped and why, with no mention of cyclists or racing.
 
-**B.** *Freiner la promotion* means holding back someone’s promotion. Even if only 15 per cent of the managers see a possible link, that’s different from no link at all.
+**B.** The ship belonged to the story of people leaving for Quebec centuries ago. The visitors today are looking for records at the port.
 
-**C.** The questions were part of a survey about spelling. Asking people about their experience isn’t an announcement of a new test for job applicants.
+**C.** *Nos ancêtres* means “our ancestors.” The visitors came to the port their relatives sailed from to look for *des traces écrites*, written records. **They’re piecing together their own family’s past.**
 
-**D.** People under 30 say they struggle most with spelling. They’re also **twice as likely as everyone else to say they’ve been criticized for mistakes**. Their own difficulties and the feedback they get explain why spelling is a particular concern for younger workers.
+**D.** The people he wants to learn about left in the seventeenth century. He doesn’t describe meeting a partner on this trip.
 
 </details>
 
@@ -691,51 +656,36 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | Français | English in context |
 | --- | --- |
-| un licenciement | a dismissal |
-| les ressources humaines | human resources |
-| jouer dans | to play a part in |
-| la mise à l’écart | being ruled out here |
-| freiner | to slow down or hinder |
-| avoir du mal avec | to struggle with |
-| des reproches | criticism |
-| la hiérarchie | one’s superiors |
-| préoccupant | worrying |
+| faire un tour | to take a trip |
+| s’arrêter à | to stop in |
+| un ancêtre | an ancestor |
+| partir pour | to leave for |
+| une trace écrite | a written record |
+| un capitaine de bateau | a ship’s captain |
 
 ### Listening strategies
 
-**Label the numbers with people.** Write “HR” beside both 52 and 15. They’re percentages of managers giving answers, not percentages of workers who lost jobs or promotions.
+**Keep *on* and *ils* apart.** *On s’est arrêtés* is what the visitors did. *Ils sont partis* takes you back centuries. Who does *ils* stand for?
 
-**Start a new line at *mais*.** Now it’s the under-30s speaking about themselves. Complete “Twice as likely to say yes to…” with the question about criticism, not the earlier question about recruitment.
+**Finish *parce que* before picturing the port.** La Rochelle is the stop. The reason for stopping there tells you what kind of story you’re hearing.
 
-## Test 40 · Q30 — Que dit un sourire ?
+## Test 40 · Q30 — La tour Eiffel vue par de jeunes architectes
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Journaliste :** Avoir un beau sourire est un atout majeur de notre bien-être et un élément important dans notre relation avec les autres. Nous en parlons avec le docteur Franck Amoyel. Bonjour.
+**Journaliste :** La vieille dame de fer dans tous ses états, ou comment les jeunes, sans complexe, se sont mesurés à cette forme unique qu’est la tour Eiffel. Pour ce concours organisé par la Fondation Eiffel, adressé aux élèves des écoles d’architecture, la consigne était de rêver : concevoir un édifice de très grande hauteur sur le Champ-de-Mars à Paris, à distance, accolé ou à la place de la tour Eiffel. Trois étudiants suppriment donc carrément la tour. À la place, ils y construisent un aéroport vertical ou creusent un puits de lumière avec de vastes plateaux. D’autres choisissent de la rendre habitable en comblant ses vides par des baies de couleur ou la dotent d’un jardin suspendu.
 
-**Dr Amoyel :** Bonjour.
-
-**Journaliste :** Comment, d’abord, définiriez-vous le sourire ?
-
-**Dr Amoyel :** C’est un atout extraordinaire qui produit une grande confiance, qui attire le regard des autres. En plus, il participe à la relation sociale. Vous savez, un sourire heureux nous rend heureux, un sourire triste nous… nous rend tristes, et toutes ces expressions de visage, finalement, pénètrent notre inconscient, et c’est notre cerveau qui les décode. Ce qu’il faut savoir aussi, c’est que le sourire, il est inné, il est déterminé génétiquement.
-
-**Question 30.** Quel est le rôle du sourire d’après ce docteur ?
+**Question 30.** De quoi traite ce reportage ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Journalist:** A nice smile is a great asset to our well-being and an important part of how we relate to others. We’re talking about it with Dr Franck Amoyel. Hello.
+**Reporter:** The old Iron Lady in all her guises, or how young people boldly took on the unique shape of the Eiffel Tower. For this competition organized by the Eiffel Foundation for architecture students, the brief was to dream: design a very tall building on the Champ-de-Mars in Paris, some distance from the Eiffel Tower, joined to it or in its place. Three students simply do away with the tower. In its place they build a vertical airport or dig out a light well with vast platforms. Others choose to make it liveable by filling in the gaps with coloured windows or give it a hanging garden.
 
-**Dr Amoyel:** Hello.
-
-**Journalist:** First of all, how would you define a smile?
-
-**Dr Amoyel:** It’s a tremendous asset that inspires a great deal of confidence and catches other people’s attention. It also plays a part in how we interact. You know, a happy smile makes us happy, a sad smile makes us… makes us sad, and all these facial expressions eventually reach our unconscious mind. It’s our brain that decodes them. What you should also know is that smiling is innate. It’s genetically determined.
-
-**Question 30.** According to the doctor, what role does smiling play?
+**Question 30.** What is this report about?
 
 </details>
 
@@ -744,20 +694,20 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | | Français | English |
 | --- | --- | --- |
-| A | Il aide à lutter efficacement contre la tristesse. | It helps us fight sadness effectively. |
-| B | Il est indispensable pour l’activité de notre cerveau. | It’s essential for our brains to function. |
-| C | Il montre les progrès dans l’apprentissage des émotions. | It shows progress in learning about emotions. |
-| D | Il permet d’entrer en relation avec les autres. | It helps us connect with others. |
+| A | D’un appel à projets imaginaires. | A call for imaginative designs. |
+| B | D’un examen de fin d’études. | A final exam. |
+| C | D’un nouveau plan d’urbanisme. | A new urban development plan. |
+| D | D’une rénovation d’un monument. | A renovation of a monument. |
 
-**Answer: D**
+**Answer: A**
 
-**A.** The doctor gives two examples. A happy smile can make us happy, but a **sad** smile can make us sad. He isn’t prescribing smiling as a cure for sadness.
+**A.** The foundation organized a competition for architecture students and *la consigne était de rêver*, “the brief was to dream.” **They were asking students to submit imaginary projects**, like a vertical airport in place of the Eiffel Tower.
 
-**B.** The brain decodes a smile. That tells you what the brain does with an expression, not that it can’t work without one.
+**B.** The entrants are students, but a foundation is running a competition. Nothing connects it to graduation.
 
-**C.** *Inné* means we’re born with it. The doctor describes smiling as genetically determined, not a milestone in learning to handle emotions.
+**C.** The alternatives put different buildings on the very same spot. Nobody announces that the city has adopted one of them.
 
-**D.** A smile *attire le regard des autres*, catching someone else’s attention. That person can even pick up the feeling behind it. **That’s how a smile can start a connection between two people**, what the doctor calls *la relation sociale*.
+**D.** The coloured windows might sound like a renovation. Other entrants remove the tower altogether. These are different responses to a design challenge.
 
 </details>
 
@@ -765,42 +715,46 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | Français | English in context |
 | --- | --- |
-| un atout | an asset, an advantage |
-| le bien-être | well-being |
-| attirer le regard | to catch someone’s eye |
-| rendre quelqu’un triste | to make someone sad |
-| l’inconscient | the unconscious mind |
-| décoder | to interpret, decode |
-| inné | inborn |
-| entrer en relation avec | to make contact with |
+| dans tous ses états | in all her guises here |
+| sans complexe | without being intimidated |
+| se mesurer à | to take on |
+| la consigne | the brief, instruction |
+| accolé à | attached to |
+| carrément | outright |
+| un puits de lumière | a light well |
+| doter de | to equip with |
 
 ### Listening strategies
 
-**Draw two faces.** Give the first one a smile. What does the second person notice and feel? This turns *la relation sociale* into an interaction you can picture.
+**Hear the brief before the buildings.** If you stop after *rêver*, would you expect a construction date or some wild ideas? Use that expectation when the reporter starts talking in the present tense.
 
-**Keep the two examples together.** Say *heureux, heureux* and then *triste, triste*. What stays the same is the feeling passing from one person to the other, not happiness.
+**Count the versions of the tower.** In one design it’s gone. In another people can live in it. Those two pictures can coexist on drawing boards, not on the same building site.
 
-## Test 40 · Q29 — La vie dans une oasis
+## Test 40 · Q29 — Un premier emploi au Québec
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Chroniqueuse :** Si demain vous viviez dans une oasis ? Je ne vous parle pas d’un lac avec des petits palmiers au milieu du désert, mais d’une communauté, une petite communauté en France, en ville ou à la campagne, où vos voisins seraient comme vous, décidés à vivre de façon plus écolo. C’est ça, les oasis : 500 petits groupes aujourd’hui, des familles qui vivent côte à côte, mais aussi ensemble. Et c’est peut-être avant-gardiste.
+**Enseignant :** Quand un Français s’aperçoit que ses compétences ne sont pas en adéquation avec le marché du travail québécois, il commet généralement la même erreur. Plutôt que d’aller chercher une autre expérience en se disant : « Ce n’est pas grave, je vais peut-être obtenir un poste avec moins de responsabilités, mais je vais chercher à développer de nouvelles compétences en occupant un nouvel emploi dans un secteur différent », il essaie de retourner à l’université et refaire un certificat.
 
-**Chroniqueuse :** Prenez par exemple, en Eure-et-Loir, l’éco-hameau du Plessis : 28 familles, soit 60 personnes, qui vivent dans des bâtiments bioclimatiques dont l’assainissement, pour faire simple, ne pollue pas. Ici, toutes ont renoncé à se brancher au tout-à-l’égout. Leurs eaux grises sont traitées dans des bassins plantés de roseaux qui dépolluent. C’est parfaitement légal et ça marche.
+**Journaliste :** Que conseillez-vous alors ?
 
-**Question 29.** Que recherchent les habitants de ces oasis ?
+**Enseignant :** En tant qu’enseignant à l’université, je lui dis : « Tu pourrais trouver un emploi demain matin si tu misais sur le développement de tes compétences plutôt que sur ton bout de papier. »
+
+**Question 29.** Que recommande cet universitaire pour trouver un travail au Québec ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Commentator:** What if you lived in an oasis tomorrow? I’m not talking about a lake with little palm trees in the middle of the desert. I mean a community, a small community in France, in town or in the country, where your neighbours would be just as determined as you to live a greener life. That’s what these oases are: 500 small groups today, families living side by side but also doing things together. And maybe they’re ahead of their time.
+**Lecturer:** When someone from France realizes their skills don’t match the Quebec job market, they generally make the same mistake. Instead of looking for a different experience and thinking, “It’s all right, I may get a position with less responsibility, but I’ll try to develop new skills by taking a new job in a different sector,” they try to go back to university and do another certificate.
 
-**Commentator:** Take the eco-village of Le Plessis in Eure-et-Loir, for example. Twenty-eight families, 60 people in all, live in buildings designed for the local climate with a wastewater treatment system that, put simply, doesn’t pollute. Here all the families have chosen not to connect to the mains sewer. Their grey water is treated in ponds planted with reeds that remove pollutants. It’s perfectly legal and it works.
+**Interviewer:** So what do you advise?
 
-**Question 29.** What are the people who live in these oases looking to do?
+**Lecturer:** As a university lecturer, I tell them, “You could find work tomorrow morning if you put your money on developing your skills rather than on that piece of paper.”
+
+**Question 29.** What does this academic recommend doing to find work in Quebec?
 
 </details>
 
@@ -809,20 +763,20 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | | Français | English |
 | --- | --- | --- |
-| A | Adopter un mode de vie collectif responsable. | Adopt a responsible way of living together. |
-| B | Construire un réseau d’assainissement des eaux. | Build a wastewater treatment network. |
-| C | Faire la promotion de logements écologiques. | Promote environmentally friendly housing. |
-| D | Mener une politique d’aménagement des villes. | Pursue an urban planning policy. |
+| A | De devenir entrepreneur en créant son entreprise. | Become an entrepreneur by starting a business. |
+| B | De s’informer sur les secteurs porteurs d’emplois. | Find out which sectors are hiring. |
+| C | De suivre une formation diplômante à l’université. | Take a university course leading to a qualification. |
+| D | D’élargir sa recherche d’emploi à d’autres domaines. | Widen the job search to include other fields. |
 
-**Answer: A**
+**Answer: D**
 
-**A.** The families want to live *de façon plus écolo*, with less impact on the environment. They also want to live *ensemble*, sharing more than a street address. **Together those clues describe a community choosing a more environmentally responsible way of life.**
+**A.** He talks about taking a position with perhaps less responsibility. He doesn’t suggest becoming your own boss.
 
-**B.** The reed beds are a real detail, but the speaker introduces Le Plessis as one example. The question asks what residents of all these communities want, not how one village treats water.
+**B.** *Un secteur différent* is a field outside the one you’ve been looking in. He doesn’t tell you to research which industries have the most openings.
 
-**C.** The people at Le Plessis **live** in homes designed for the local climate. The speaker doesn’t say they’re running a campaign to persuade others to build them.
+**C.** Going back for another certificate is the very habit he introduces with *la même erreur*. Even as a lecturer he calls it a piece of paper.
 
-**D.** The groups are made up of families and can be in the country as well as towns. No municipal planning policy is described.
+**D.** He suggests developing new skills *en occupant un nouvel emploi dans un secteur différent*, by taking a job in another sector. **To get that experience, you’d have to look beyond your usual field**, even if you start with less responsibility.
 
 </details>
 
@@ -830,47 +784,37 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | Français | English in context |
 | --- | --- |
-| une oasis | an oasis, here a green community |
-| à la campagne | in the countryside |
-| écolo | environmentally friendly |
-| côte à côte | side by side |
-| un hameau | a hamlet |
-| l’assainissement | wastewater treatment here |
-| le tout-à-l’égout | the mains sewer system |
-| les eaux grises | grey water |
-| un roseau | a reed |
+| s’apercevoir que | to realize that |
+| être en adéquation avec | to be a good match for |
+| un poste | a position |
+| occuper un emploi | to hold a job |
+| miser sur | to put your money on |
+| un bout de papier | a piece of paper |
+| élargir | to broaden |
 
 ### Listening strategies
 
-**Stop at *prenez par exemple*.** Before that phrase, sum up the idea in two words: *ensemble* and *écolo*. Keep both when you read the options.
+**Shorten the long sentence.** Temporarily skip the quotation: *Plutôt que d’aller chercher une autre expérience, il essaie de retourner à l’université.* Which action is the person taking instead of getting experience?
 
-**Walk back from the reeds.** Reeds clean the water. The village uses them instead of a sewer connection. What does that tell you about the choices these neighbours make together?
+**Now listen inside the quotation.** The words after *mais* tell you what could make a step down in responsibility worthwhile.
 
-## Test 40 · Q28 — La Semaine de la mer
+## Test 40 · Q28 — L’enfance de Léonard
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Présentateur :** La navigatrice Marie Le Valois est la porte-parole de la Semaine de la mer. Écoutons-la.
+**Intervenant :** Léonard reçoit une éducation relativement libre, comme l’était celle de la plupart des villageois de son âge. On imagine Léonard aujourd’hui comme un puits de science, une sorte de grand sage qui, très jeune, aurait été formé à la culture humaniste traditionnelle. Évidemment, ça n’est pas le cas. C’est un enfant qui s’est mis, en quelque sorte, à l’école de la nature, qui scrute, qui observe tout. Il est passionné par tout ce qui l’entoure et il s’aperçoit vite que le sens de l’observation est peut-être le meilleur des enseignements.
 
-**Marie Le Valois :** On a voulu mettre en place une Semaine de la mer pour le très grand public. À côté, les institutions membres de l’Alliance de la mer font intervenir des scientifiques et des professionnels qui travaillent sur des solutions d’avenir pour une meilleure gestion de la mer.
-
-**Marie Le Valois :** Mais il faut mobiliser tout le monde pour faire prendre conscience que les océans ne sont pas seulement l’endroit où on va passer ses vacances, mais participent aussi à la régulation du climat. Ils fournissent 70 % de l’oxygène qu’on respire, représentent un réservoir de solutions en énergie renouvelable et médicinale. Des ressources dont on ne connaît quasi rien, puisqu’on ne connaît qu’un pour cent de la biodiversité marine.
-
-**Question 28.** Que propose la navigatrice ?
+**Question 28.** Qu’est-ce que Léonard a de particulier ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Presenter:** Sailor Marie Le Valois is the spokesperson for Sea Week. Let’s hear from her.
+**Speaker:** Léonard has a fairly free upbringing, much like most villagers his age. These days we picture him as a fountain of knowledge, a great sage of sorts who supposedly received a traditional humanist education very early in life. Of course, that’s not what happened. This is a child who has, in a way, taken nature as his teacher, who looks closely at everything and observes it all. He’s fascinated by everything around him and quickly realizes that the ability to observe may be the best teacher of all.
 
-**Marie Le Valois:** We wanted to organize a Sea Week for the widest possible audience. Alongside that, the member institutions of the Alliance de la mer bring in scientists and professionals who are working on ways to manage the sea better in the future.
-
-**Marie Le Valois:** But we need to get everyone involved so people realize that the oceans aren’t just somewhere to spend a holiday. They also help regulate the climate. They supply 70 per cent of the oxygen we breathe and are a source of potential solutions in renewable energy and medicine. We know almost nothing about those resources, since we know only one per cent of marine biodiversity.
-
-**Question 28.** What does the sailor propose?
+**Question 28.** What’s unusual about Léonard?
 
 </details>
 
@@ -879,20 +823,20 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | | Français | English |
 | --- | --- | --- |
-| A | De collecter des dons. | Collecting donations. |
-| B | De développer la recherche. | Expanding research. |
-| C | De sensibiliser l’opinion. | Raising public awareness. |
-| D | D’explorer l’écosystème. | Exploring the ecosystem. |
+| A | Sa mémoire exceptionnelle. | His exceptional memory. |
+| B | Ses aptitudes au jardinage. | His gardening skills. |
+| C | Ses origines sociales modestes. | His humble social background. |
+| D | Son parcours d’apprentissage. | The way he learned. |
 
-**Answer: C**
+**Answer: D**
 
-**A.** *Mobiliser* can mean rallying support, but she goes on to explain what she wants people to understand. She doesn’t ask them to contribute money.
+**A.** *Un puits de science* describes someone who knows a great deal. The speaker doesn’t tell us how well Léonard remembers things.
 
-**B.** Scientists are already working on solutions. The sailor shifts away from their specialist work with *mais il faut mobiliser tout le monde*.
+**B.** Nature is his teacher because he watches what happens around him. We never see him planting or growing anything.
 
-**C.** She wants Sea Week to reach *le très grand public*, as many people as possible. She wants them to realize that oceans help regulate the climate as well as being holiday destinations. **Helping the public understand why the oceans matter is *sensibiliser l’opinion*.**
+**C.** The comparison with other village children tells us what they had in common. Their families’ incomes don’t come up.
 
-**D.** The small percentage she quotes illustrates how little we know. She doesn’t propose an expedition or ask listeners to go exploring.
+**D.** After *ça n’est pas le cas*, the speaker says Léonard went *à l’école de la nature*. **He learned by looking closely at the world around him** rather than through the formal schooling people imagine. That’s what makes his path unusual.
 
 </details>
 
@@ -900,47 +844,37 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | Français | English in context |
 | --- | --- |
-| une navigatrice | a sailor |
-| une porte-parole | a spokesperson |
-| mettre en place | to set up |
-| le grand public | the general public |
-| faire intervenir | to bring in, to involve |
-| mobiliser | to get people involved |
-| faire prendre conscience | to make people aware |
-| quasi rien | almost nothing |
-| sensibiliser l’opinion | to raise public awareness |
+| une éducation libre | a relaxed upbringing |
+| un puits de science | a fountain of knowledge |
+| un sage | a wise person |
+| en quelque sorte | in a way |
+| scruter | to examine closely |
+| ce qui l’entoure | what surrounds him |
+| un parcours d’apprentissage | a learning journey |
 
 ### Listening strategies
 
-**Name the audience twice.** First catch *le très grand public*. Listen for the everyday expression after *mais* that reaches the same people: *tout le monde*.
+**Give *on imagine* a question mark.** Follow it with *aurait été formé*, “supposedly was educated.” Wait to see whether the speaker confirms that story.
 
-**Turn the holiday example into a before and after.** Before Sea Week, someone thinks “The sea is where I go on holiday.” What else should that person understand afterwards? That change is the aim of the event.
+**Ask who teaches the class.** After *à l’école de la nature*, listen for what the child does. *Scrute* and *observe* explain the metaphor without naming a school or a teacher.
 
-## Test 40 · Q27 — L’écrivain et le pommier
+## Test 40 · Q27 — Un sondage sur l’avenir
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Journaliste :** À partir de là, vous n’allez jamais arrêter d’écrire ?
+**Journaliste :** Comment les jeunes Français envisagent-ils leur avenir ? La réponse est à lire dans le sondage publié aujourd’hui par le tout nouvel Observatoire des jeunes et des familles. 1 000 jeunes de 18 à 25 ans et 1 000 familles ont été interrogés. Première surprise, les jeunes ont plutôt confiance en l’avenir à 52 %, et même si les difficultés économiques les angoissent, 8 sur 10 estiment qu’ils obtiendront ce qu’ils veulent, mais les principaux obstacles seront le travail et le logement.
 
-**Écrivain :** Oui, je n’ai jamais arrêté d’écrire, et en même temps, je ne me rendais pas compte véritablement que j’étais écrivain. Moi, j’étais… j’étais absolument persuadé pendant très… euh, très longtemps que tout petit garçon et toute petite fille qui rentraient chez elle ou chez lui écrivaient des histoires, puisque c’était ce que je faisais.
-
-**Écrivain :** J’ai l’impression que je suis écrivain comme le pommier fait des pommes, quoi. Très, très naturel. Tout le monde avait compris que j’étais écrivain, sauf moi.
-
-**Question 27.** Qu’apprend-on au sujet de cet écrivain ?
+**Question 27.** Qu’apprend-on sur l’attitude des jeunes Français face à leur avenir ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Interviewer:** From that point on, you never stop writing?
+**Reporter:** How do young people in France see their future? The answer is in the survey published today by the brand-new Observatory for Young People and Families. A thousand people aged eighteen to twenty-five and a thousand families were interviewed. The first surprise is that 52% of the young people feel fairly confident about the future. Even though economic difficulties make them anxious, eight in ten think they’ll get what they want, but the main obstacles will be jobs and housing.
 
-**Writer:** That’s right, I never stopped writing. At the same time, I didn’t really realize I was a writer. I was… I was absolutely convinced for a very… uh, a very long time that every little boy and girl went home and wrote stories, because that’s what I did.
-
-**Writer:** I feel like I’m a writer the way an apple tree grows apples, you know. Very, very natural. Everyone had figured out I was a writer except me.
-
-**Question 27.** What do we learn about this writer?
+**Question 27.** What do we learn about young people in France and their attitude towards the future?
 
 </details>
 
@@ -949,20 +883,20 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | | Français | English |
 | --- | --- | --- |
-| A | Il a eu conscience de son talent tôt. | He recognized his talent early on. |
-| B | Il édite des œuvres pour la jeunesse. | He publishes works for young people. |
-| C | Il pratique son art depuis l’enfance. | He’s been practising his craft since childhood. |
-| D | Il rédige des manuels de jardinage. | He writes gardening manuals. |
+| A | Ils espèrent obtenir une allocation de l’État. | They hope to receive a government benefit. |
+| B | Ils voient leur futur de manière positive. | They have a positive outlook on their future. |
+| C | Ils comptent sur le soutien de leurs proches. | They’re counting on support from people close to them. |
+| D | Ils refusent d’habiter chez leurs parents. | They refuse to live with their parents. |
 
-**Answer: C**
+**Answer: B**
 
-**A.** *Tout le monde… sauf moi* is the catch. Other people recognized the writer in him before he did.
+**A.** *Obtiendront ce qu’ils veulent* means they’ll get what they want. The report doesn’t identify that as money from the government.
 
-**B.** The children in his story are the ones doing the writing. He doesn’t tell us the ages of his readers or say that he publishes books.
+**B.** *Plutôt confiance* means they feel fairly confident. Even with worries about jobs and housing, **eight out of ten still expect to achieve what they want**. That expectation is the optimistic part of the report.
 
-**C.** As a little boy he thought all children wrote stories when they got home, *puisque c’était ce que je faisais*, because that’s what he did. He says he never stopped. **He’s been writing since he was a child**, long before he thought of himself as a writer.
+**C.** Families took part in the survey. That tells us who answered questions, not who the young adults expect to help them.
 
-**D.** The apple tree is a comparison. Writing came as naturally to him as producing apples does to the tree. It’s not the subject of his books.
+**D.** Housing is named as a difficulty. The young people don’t say where they’re willing to live.
 
 </details>
 
@@ -970,54 +904,58 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | Français | English in context |
 | --- | --- |
-| à partir de là | from then on |
-| ne jamais arrêter de | never to stop doing |
-| se rendre compte de | to realize |
-| être persuadé | to be convinced |
-| puisque | since, because |
-| un pommier | an apple tree |
-| sauf moi | except me |
-| avoir conscience de | to be aware of |
+| envisager | to see, consider |
+| un sondage | a survey |
+| interroger | to interview |
+| avoir confiance en | to feel confident about |
+| angoisser | to make anxious |
+| estimer que | to think that |
+| le logement | housing |
+| compter sur | to count on |
 
 ### Listening strategies
 
-**Make two columns: doing and knowing.** Put *je n’ai jamais arrêté d’écrire* on one side and *je ne me rendais pas compte* on the other. Which came first, writing stories or recognizing himself as a writer?
+**Give each result its own sentence.** Just over half say they feel confident. Eight in ten think they’ll get what they want. They’re answering slightly different questions.
 
-**Listen for *comme* before the tree.** When a new object turns up after *comme*, ask what the two things have in common. Here the next words, *très, très naturel*, even explain the comparison.
+**Complete the thought after *même si*.** “Even though money worries them…” leaves you waiting. What do they believe despite that worry? Listen for the future tense in *obtiendront*.
 
-## Test 40 · Q26 — Que deviennent les emballages ?
+## Test 40 · Q26 — Le départ de la maison familiale
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Animatrice :** Une initiative vient de voir le jour. Elle s’appelle Collectibio.
+**Journaliste :** À peine a-t-on le temps de s’habituer à être parent que l’on doit préparer nos enfants à devenir autonomes, puis à partir. Ce moment où le jeune adulte quitte la maison est difficile, effectivement ?
 
-**Chroniqueur :** C’est un collectif de 13 marques bio qui a mis ce projet sur pied en partenariat avec des magasins spécialisés bio. Il y a des indépendants et des magasins en réseau. Au total, il y a quand même plus de 650 points de collecte implantés en France.
+**Invitée :** Ce moment est difficile tant pour le parent que pour l’enfant. Les adolescents qui ont attendu parfois très longtemps ce temps de liberté, eux-mêmes peuvent se retrouver démunis au moment de franchir la porte de la maison.
 
-**Chroniqueur :** En pratique, vous êtes invités à ramener vos emballages non recyclables en magasin pour les déposer dans des box pour que l’opérateur TerraCycle recycle ces déchets pour en faire des tables ou des bancs en plastique, par exemple.
+**Journaliste :** Aujourd’hui, les jeunes adultes vivent de plus en plus longtemps chez leurs parents.
 
-**Animatrice :** Alors, on peut même déposer des emballages de marques qui ne sont pas partenaires de cette opération ?
+**Invitée :** Tout à fait, on invoque des raisons économiques pour rester à la maison plus longtemps. Ceci est parfois lié aussi à une question d’immaturité. On est bien à la maison, maman et papa prennent soin de tout.
 
-**Chroniqueur :** Eh oui, absolument. Même s’il en a coûté 175 000 euros aux 13 pionniers pour rendre possible cette initiative. D’ailleurs, on peut se demander si ça n’aura pas un impact sur le prix des produits.
+**Journaliste :** C’est pratique quand même, logé, nourri, blanchi.
 
-**Question 26.** À quoi aboutit l’initiative Collectibio ?
+**Invitée :** Exactement.
+
+**Question 26.** Selon la personne interrogée, qu’est-ce qui retient les jeunes adultes chez leurs parents ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Host:** A new initiative has just launched. It’s called Collectibio.
+**Interviewer:** We’ve barely had time to get used to being parents before we have to prepare our children to become independent and then to leave. Is it really difficult when a young adult leaves home?
 
-**Columnist:** A group of 13 organic brands set up the project in partnership with specialist organic shops. There are independents and chain stores. Altogether there are more than 650 collection points across France, which is quite a number.
+**Guest:** It’s a difficult moment for both parent and child. Even teenagers who’ve sometimes waited a very long time for that freedom can find themselves at a loss as they walk out the front door.
 
-**Columnist:** In practice, you’re invited to take packaging that can’t normally be recycled back to a shop and drop it in collection boxes. The company TerraCycle can then recycle this waste to make things like plastic tables or benches.
+**Interviewer:** These days young adults are living with their parents longer and longer.
 
-**Host:** So you can even drop off packaging from brands that aren’t partners in the scheme?
+**Guest:** Absolutely. People cite financial reasons for staying home longer. Sometimes there’s also an element of immaturity. Life’s good at home. Mum and Dad take care of everything.
 
-**Columnist:** Yes, absolutely. Even though it cost the 13 original partners 175,000 euros to make this initiative possible. In fact, you have to wonder whether that might affect the price of the products.
+**Interviewer:** It’s pretty handy, after all, having a place to live, meals provided and your laundry done.
 
-**Question 26.** What does the Collectibio initiative result in?
+**Guest:** Exactly.
+
+**Question 26.** According to the guest, what keeps young adults living with their parents?
 
 </details>
 
@@ -1026,20 +964,20 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | | Français | English |
 | --- | --- | --- |
-| A | La création de meubles à partir du recyclage. | Making furniture from recycled material. |
-| B | La distribution d’emballages non polluants. | Distributing non-polluting packaging. |
-| C | La promotion des marques peu connues. | Promoting little-known brands. |
-| D | L’achat en gros d’aliments labellisés bio. | Buying certified organic food in bulk. |
+| A | La peur de faire de la peine à leur entourage familial. | The fear of upsetting their family. |
+| B | Le confort que leur procure leur structure familiale. | The comfort their family provides. |
+| C | Le plaisir de voir leur famille comme ils le souhaitent. | The pleasure of seeing their family whenever they want. |
+| D | L’obligation de soutenir financièrement leur famille. | The obligation to support their family financially. |
 
-**Answer: A**
+**Answer: B**
 
-**A.** Shoppers bring back packaging and TerraCycle turns that waste into *des tables ou des bancs en plastique*. **Tables and benches are both furniture.** That’s how the discarded packaging ends up as *des meubles*.
+**A.** Moving out can be hard for both sides. The guest never says the children stay to spare their parents’ feelings.
 
-**B.** The shoppers are bringing used packaging **back** to the shops. Nobody is handing out a new kind of wrapper.
+**B.** *Maman et papa prennent soin de tout* means Mum and Dad handle everything. The guest agrees that housing, meals and even laundry are taken care of. **Having all that done for them makes staying home comfortable.**
 
-**C.** The interviewer asks whether packaging from non-partners is accepted. Being outside the scheme says nothing about how well known a brand is, and there’s no advertising offer.
+**C.** *On est bien à la maison* is explained by what the parents do for them. There’s no discussion of how often they see each other.
 
-**D.** *Bio* describes the companies and shops. What visitors are asked to do there is drop off waste, not buy large quantities of food.
+**D.** Economic reasons are mentioned, but look at who’s providing for whom. The parents are taking care of the young adults.
 
 </details>
 
@@ -1047,43 +985,42 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | Français | English in context |
 | --- | --- |
-| voir le jour | to come into being |
-| mettre sur pied | to set up |
-| un point de collecte | a collection point |
-| ramener | to bring back |
-| un emballage | packaging, a wrapper |
-| déposer | to drop off |
-| pour en faire | to make … out of it |
-| un banc | a bench |
-| aboutir à | to result in |
+| à peine… que… | barely… before… |
+| devenir autonome | to become independent |
+| tant… que… | both… and… |
+| se retrouver démuni | to find oneself at a loss |
+| franchir la porte | to walk through the door |
+| invoquer | to cite |
+| logé, nourri, blanchi | given lodging, meals and laundry service |
+| retenir | to keep someone somewhere |
 
 ### Listening strategies
 
-**Follow *en* back to its source.** Pause at *pour en faire* and ask “Out of what?” Go back to *ces déchets*, then listen forward to the two things made from that waste.
+**Switch questions halfway through.** First they ask why leaving feels hard. Then they ask why staying is appealing. The exam question uses *retient*, so follow the second exchange.
 
-**Separate a result from a guess.** *À quoi aboutit… ?* asks what the scheme produces. The price comment starts with *on peut se demander*. It’s an open question, not a reported outcome.
+**Work backwards from *exactement*.** The guest’s last word endorses the interviewer’s list. Imagine doing all three things yourself tomorrow. What would you miss about home?
 
-## Test 40 · Q25 — Le droit au bonheur
+## Test 40 · Q25 — Les agronomes et l’énergie
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Intervenante :** Jadis, on mettait plus l’accent sur les devoirs de l’individu. Il fallait être un bon père, une bonne mère, et cetera. Et aujourd’hui, on met beaucoup plus l’accent sur ses droits. Et parmi ces droits, il y a le droit au bonheur.
+**Journaliste :** Les agronomes travaillent beaucoup sur l’agroécologie. Notre modèle est très dépendant du pétrole et du gaz pour les engrais, le transport des denrées, l’énergie pour l’irrigation. Et avec un pétrole qui devient plus rare et plus cher, il s’agit donc de trouver des techniques moins gourmandes, comme l’explique Olivier De Schutter, rapporteur spécial des Nations unies pour l’alimentation.
 
-**Intervenante :** Et donc ce droit d’ailleurs qui est inscrit dans la Constitution, dans la Déclaration des droits de l’homme, eh bien, crée petit à petit une… oui, une sorte de pression sociale. Ça, on l’observe depuis une dizaine d’années. Et c’est vrai que les gens veulent du coup apprendre à mieux vivre avec leurs émotions, qu’ils considèrent d’ailleurs parfois comme encombrantes.
+**Olivier De Schutter :** Dans beaucoup de zones qui ne sont pas encore développées selon les méthodes agro-industrielles de production, il faut effectivement mettre l’accent sur des pratiques agroécologiques qui, par exemple, permettent de recycler les déchets dans le champ pour fertiliser le champ ou qui permettent de combiner l’agroforesterie avec des cultures alimentaires pour économiser les engrais chimiques grâce à la fertilisation des sols par les arbres.
 
-**Question 25.** Quel changement de société est observé dans ce reportage ?
+**Question 25.** Quelle piste est envisagée pour améliorer la production agricole ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Speaker:** In the past we put more emphasis on people’s duties. You had to be a good father, a good mother and so on. Today we put much more emphasis on people’s rights. One of those is the right to happiness.
+**Reporter:** Agronomists are doing a lot of work on agroecology. Our model relies heavily on oil and gas for fertilizers, transporting food and powering irrigation. As oil gets scarcer and more expensive, the aim is to find less energy-hungry techniques, as Olivier De Schutter, the UN special rapporteur on food, explains.
 
-**Speaker:** And so this right, which, incidentally, is enshrined in the Constitution, in the Declaration of the Rights of Man, well, it gradually creates a… yes, a kind of social pressure. We’ve been seeing that for about ten years. And it’s true that, as a result, people want to learn to live more comfortably with their emotions, which they sometimes find get in the way.
+**Olivier De Schutter:** In many areas that haven’t yet been developed using industrial farming methods, we really do need to focus on agroecological practices. For instance, you can recycle waste in the field to fertilize it, or combine agroforestry with food crops to cut down on chemical fertilizers by letting trees enrich the soil.
 
-**Question 25.** What change in society does this report describe?
+**Question 25.** What approach is being considered to improve agricultural production?
 
 </details>
 
@@ -1092,20 +1029,20 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | | Français | English |
 | --- | --- | --- |
-| A | Les gens cherchent davantage à être heureux. | People are trying harder to be happy. |
-| B | Les gens deviennent de plus en plus égoïstes. | People are becoming more and more selfish. |
-| C | Les gens se préoccupent moins de leur famille. | People are less concerned about their families. |
-| D | Les gens sont peu demandeurs de sensations fortes. | People have little interest in thrills. |
+| A | Augmenter les espaces de terres cultivables. | Increase the area of land available for cultivation. |
+| B | Moderniser les machines de production agricole. | Modernize farm machinery. |
+| C | Privilégier une agriculture sans produit chimique. | Favour farming without chemicals. |
+| D | Utiliser des semences génétiquement modifiées. | Use genetically modified seeds. |
 
-**Answer: A**
+**Answer: C**
 
-**A.** The speaker says there’s more emphasis on a right to happiness. People now feel pressure to be happy and want to learn to handle their emotions better. **They’re making more of an effort to feel happy**, whether or not they’ve achieved it.
+**A.** He identifies places where farmers could try these methods. He doesn’t ask them to bring more land into production.
 
-**B.** Talking about individual rights might suggest self-interest. The speaker never says people are less willing to consider others.
+**B.** The introduction mentions the energy used for irrigation. The proposed changes concern what goes into the soil, not new equipment.
 
-**C.** Being a good parent illustrates what society used to emphasize. That shift in emphasis doesn’t tell us that parents now care less about their families.
+**C.** Recycled waste and trees can fertilize the soil, so farmers can *économiser les engrais chimiques*, **use less chemical fertilizer**. That’s why the key points to farming that moves away from chemicals. *Sans* goes further than the speaker does: he never says farmers use none at all.
 
-**D.** *Émotions encombrantes* are feelings people find difficult to live with. The speaker says nothing about whether they seek excitement.
+**D.** He’s talking about feeding crops through the soil. Nothing suggests changing the seeds themselves.
 
 </details>
 
@@ -1113,58 +1050,43 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | Français | English in context |
 | --- | --- |
-| jadis | in the past |
-| mettre l’accent sur | to put the emphasis on |
-| les devoirs | duties here |
-| un droit | a right |
-| petit à petit | gradually |
-| une dizaine d’années | about ten years |
-| du coup | as a result |
-| encombrant | burdensome, in the way |
+| un agronome | an agricultural scientist |
+| les engrais | fertilizers |
+| les denrées | food supplies |
+| moins gourmand en énergie | less energy-intensive |
+| mettre l’accent sur | to focus on |
+| un champ | a field |
+| l’agroforesterie | growing trees alongside crops or livestock |
+| économiser | to use less of, save |
+| le sol | the soil |
 
 ### Listening strategies
 
-**Draw a line between *jadis* and *aujourd’hui*.** Put the examples of good parents on the first side. On the other side, listen for the one right the speaker chooses to discuss.
+**Follow the two examples back to the field.** Where does the waste end up? What do the trees do? If both enrich the soil, what might the farmer now buy less of?
 
-**Notice *veulent apprendre*.** Wanting to learn something describes an effort, not a result. Compare “People are trying to be happier” with “People are happier.” Which can the report support?
+**Listen for a quantity, even without a number.** *Économiser de l’eau* means using less water, not going without it. Give *économiser les engrais* the same careful reading when you compare it with *sans*.
 
-## Test 40 · Q24 — Des nouvelles de Sarah
+## Test 40 · Q24 — Apprendre les métiers du cirque
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Mère de Sarah :** Allô ?
+**Journaliste :** Jusqu’en 1974, l’année où Annie Fratellini et Pierre Étaix ont créé la première école de cirque en Europe, il fallait être né dans une famille pour apprendre ce métier. C’était obligatoire ?
 
-**Julie :** Salut, c’est Julie. Ça va ? Je voulais prendre de tes nouvelles et aussi de Sarah.
+**Invité :** C’était obligatoire. Mais eux ont voulu justement créer une école pour permettre aux jeunes qui n’étaient pas issus des familles de cirque d’apprendre ce métier du cirque. Depuis, ça s’est énormément professionnalisé.
 
-**Mère de Sarah :** Ça va. Je suis fatiguée mais tout se passe bien. Sarah a bien grandi, elle est très mignonne, mais les nuits sont encore difficiles. Je ne dors pas beaucoup.
-
-**Julie :** Eh oui ! Elle n’a que trois mois. Il faut attendre encore un peu. Après, elle fera moins de biberons la nuit.
-
-**Mère de Sarah :** Ouais, heureusement ma mère vient souvent m’aider la journée. Ça me permet de faire une sieste et Sarah adore voir sa mamie qui lui chante plein de chansons.
-
-**Julie :** C’est génial. Je viendrai vous voir moi aussi.
-
-**Question 24.** De quoi parlent les deux amies ?
+**Question 24.** De quelle évolution du monde du cirque parlent les intervenants ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Sarah’s mother:** Hello?
+**Interviewer:** Until 1974, the year Annie Fratellini and Pierre Étaix set up the first circus school in Europe, you had to be born into a circus family to learn the trade. Was that a requirement?
 
-**Julie:** Hi, it’s Julie. How are you? I wanted to see how you’re doing, and how Sarah’s doing too.
+**Guest:** It was. But the very reason they wanted to set up a school was to allow young people who didn’t come from circus families to learn the circus trade. It’s become much more professional since then.
 
-**Sarah’s mother:** I’m okay. I’m tired, but everything’s going well. Sarah’s grown a lot. She’s very sweet, but the nights are still hard. I’m not getting much sleep.
-
-**Julie:** Well, yes! She’s only three months old. Give it a little more time. Then she’ll have fewer bottles at night.
-
-**Sarah’s mother:** Yeah, luckily my mum often comes to help during the day. That lets me take a nap, and Sarah loves seeing her gran, who sings her lots of songs.
-
-**Julie:** That’s great. I’ll come and see you both too.
-
-**Question 24.** What are the two friends talking about?
+**Question 24.** What change in the circus world are the speakers discussing?
 
 </details>
 
@@ -1173,20 +1095,20 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | | Français | English |
 | --- | --- | --- |
-| A | De conseils pour mieux dormir. | Tips for sleeping better. |
-| B | De difficultés à calmer les enfants. | Trouble soothing children. |
-| C | De la relation entre fille et mère. | The relationship between a daughter and her mother. |
-| D | Des premiers mois d’un bébé. | A baby’s first few months. |
+| A | La création de numéros innovants. | The creation of innovative acts. |
+| B | La renaissance des traditions oubliées. | The revival of forgotten traditions. |
+| C | L’introduction des animaux sauvages. | The introduction of wild animals. |
+| D | L’ouverture de formations artistiques. | The opening of training programmes in the arts. |
 
 **Answer: D**
 
-**A.** The mother does get a nap when her own mother visits. She’s describing how they manage, rather than asking Julie for ways to improve her sleep.
+**A.** The word *créer* comes up, but its object is *une école*. We don’t hear about a new act.
 
-**B.** The nights are difficult because there are still feeds. Neither friend describes Sarah crying or being hard to settle.
+**B.** Learning within the family was the old practice. The founders wanted to open up a new way in.
 
-**C.** The grandmother’s visits are one welcome part of the story. The friends spend much of the call catching up on Sarah’s growth, age and feeding.
+**C.** The newcomers in this story are young people from outside circus families. The speakers don’t describe any animals.
 
-**D.** Sarah has grown, she still needs bottles at night and her grandmother comes over so her tired mother can nap. Julie says *elle n’a que trois mois*. **All these details describe life with a three-month-old baby.**
+**D.** Young people once had to be born into a circus family to learn the trade. Fratellini and Étaix wanted to *créer une école*, set up a school, so others could learn too. **That opened up training in the circus arts to people from outside those families.**
 
 </details>
 
@@ -1194,42 +1116,41 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | Français | English in context |
 | --- | --- |
-| prendre de tes nouvelles | to find out how you’re doing |
-| grandir | to grow |
-| ne… que | only |
-| un biberon | a feeding bottle, a bottle feed |
-| la journée | during the day |
-| faire une sieste | to take a nap |
-| sa mamie | her gran |
-| plein de | lots of |
+| jusqu’en | until a given year |
+| il fallait | you had to |
+| un métier | a trade, profession |
+| être issu de | to come from |
+| permettre à quelqu’un de | to enable someone to |
+| se professionnaliser | to become more professional |
+| un numéro | a circus act |
 
 ### Listening strategies
 
-**Sketch three generations.** The speaker’s *ma mère* and Sarah’s *sa mamie* are the same person. Which one needs bottles, which one takes a nap and which one sings?
+**Use 1974 as a dividing line.** Before it, finish “To learn, you had to be born…” After it, finish “To learn, you could go to…” The difference is the change the question asks about.
 
-**Give the call a title.** Try a title that fits the very first update, *Sarah a bien grandi*, as well as the last one about songs. A title about sleep alone would leave both out.
+**Follow *pour permettre*.** Those words introduce what the founders wanted people to be able to do. Listen all the way past the long description of the young people to *d’apprendre*.
 
-## Test 40 · Q23 — Vivre de ses compositions
+## Test 40 · Q23 — L’agence d’Isabelle Olivier
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Intervenant :** Et donc les compositeurs ont un autre métier, c’est-à-dire qu’ils sont en même temps chef d’orchestre ou directeur de conservatoire ou enseignant ou chercheur ou directeur artistique parfois, parce que leur métier de compositeur ne leur permet pas de pouvoir avoir suffisamment de rémunération pour vivre correctement.
+**Journaliste :** Isabelle Olivier, en tant que directrice d’une agence de voyage, en quoi votre agence est-elle différente des autres ?
 
-**Intervenant :** Je pense qu’il y a à peu près que deux ou trois pour cent de compositeurs aujourd’hui qui vivent réellement de la musique. C’est vraiment très, très peu.
+**Isabelle Olivier :** Tout d’abord, je travaille toujours avec des gens qui garantissent le respect des partenaires locaux. Ensuite, je cherche à définir les motivations des personnes qui viennent me voir, afin de les orienter vers des formules auxquelles ils n’ont pas forcément pensé. En général, après une discussion avec ces personnes sur la destination souhaitée, ils s’aperçoivent qu’un séjour classique ne coûte pas moins cher qu’un séjour sur mesure.
 
-**Question 23.** Quelle difficulté les créateurs de musique rencontrent-ils ?
+**Question 23.** Que propose cette agence de voyage ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Speaker:** So composers have another job. In other words, they’re also conductors, heads of conservatories, teachers, researchers or sometimes artistic directors, because composing doesn’t bring in enough money for them to make a decent living.
+**Interviewer:** Isabelle Olivier, as the director of a travel agency, what would you say makes your agency different from the others?
 
-**Speaker:** I think only about two or three per cent of composers today actually make a living from music. That’s very, very few.
+**Isabelle Olivier:** First of all, I always work with people who make sure local partners are treated with respect. Then I try to find out what motivates the people who come to see me so I can point them towards packages they might not have thought of. Generally, once we’ve talked about where they’d like to go, they realize a standard holiday costs no less than a tailor-made one.
 
-**Question 23.** What difficulty do music creators face?
+**Question 23.** What does this travel agency offer?
 
 </details>
 
@@ -1238,20 +1159,20 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | | Français | English |
 | --- | --- | --- |
-| A | Leur public est en diminution. | Their audience is shrinking. |
-| B | Leur salaire est insuffisant. | They don’t earn enough. |
-| C | Leur savoir est peu transmis. | They rarely pass on their knowledge. |
-| D | Leur talent est dévalorisé. | Their talent is undervalued. |
+| A | Des circuits respectueux de l’environnement. | Environmentally friendly tours. |
+| B | Des formules adaptées à chaque client. | Packages tailored to each customer. |
+| C | Des tarifs plus bas que la concurrence. | Lower prices than the competition. |
+| D | Des voyages à caractère humanitaire. | Trips with a humanitarian purpose. |
 
 **Answer: B**
 
-**A.** The percentage counts composers who can live off music. It tells us nothing about how many people listen to them or how that number has changed.
+**A.** Listen for the people after *respect*: *les partenaires locaux*. She’s talking about how local partners are treated, not the environmental impact of the trip.
 
-**B.** Most composers also conduct, teach or do other work. The speaker explains why: composing alone doesn’t provide *suffisamment de rémunération pour vivre correctement*. **They need another job because their earnings from composing won’t cover a decent living.**
+**B.** Isabelle asks what each traveller wants, then suggests trips they might never have considered. *Un séjour sur mesure* is **a holiday put together to fit that particular customer**, just like clothes made to measure.
 
-**C.** Teaching is actually one of the other jobs he lists. He doesn’t say that composers struggle to pass on what they know.
+**C.** Her price comparison is between a standard trip and a custom one. She gives no price from a rival agency.
 
-**D.** Poor pay might feel like a lack of recognition, but the speaker talks about money to live on. He doesn’t tell us how people judge the quality of the music.
+**D.** Respecting local partners is part of how she works. She never says her customers travel to provide aid.
 
 </details>
 
@@ -1259,50 +1180,42 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | Français | English in context |
 | --- | --- |
-| un métier | an occupation |
-| en même temps | at the same time |
-| un chef d’orchestre | a conductor |
-| un conservatoire | a music school here |
-| la rémunération | pay, earnings |
-| suffisamment de | enough |
-| vivre de quelque chose | to make a living from something |
-| à peu près | roughly |
+| en quoi… ? | in what way…? |
+| les motivations | reasons for doing something |
+| orienter vers | to steer towards |
+| une formule | a package, an option |
+| pas forcément | not necessarily |
+| un séjour | a stay, a holiday |
+| sur mesure | tailor-made |
+| la concurrence | the competition |
 
 ### Listening strategies
 
-**Put the job list in brackets.** Try joining *les compositeurs ont un autre métier* directly to *parce que*. You can catch the explanation even if you miss a job title.
+**Play the customer.** Tell Isabelle what you’d like from your holiday. Why might the trip she suggests be different from the one she offered the previous customer?
 
-**Listen for the preposition after *vivre*.** *Vivre de la musique* means earning your living from music. *Vivre pour la musique* would tell you what you’re passionate about instead.
+**Name both sides of *moins cher que*.** Say “standard trip” before *que* and “custom trip” after it. Now check the negative *ne… pas*. Does a standard package necessarily save you money?
 
-## Test 40 · Q22 — Le week-end de Nathalie
+## Test 40 · Q22 — Devant chez Georges Brassens
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Ami :** Salut Nathalie. Alors, comment s’est passé ton week-end à la montagne ?
+**Intervenant :** Quand j’étais adolescent, j’avais écrit un long poème à Georges Brassens. J’avais fini de le recopier, enfin, c’était une espèce de chanson que j’avais fini de recopier dans le bistrot en face de l’impasse Florimont où il habitait. Et j’étais allé lui porter. Sauf qu’il n’habitait plus là depuis des années et que j’étais assez rassuré qu’il n’habite plus là parce que je ne sais pas ce que je lui aurais raconté.
 
-**Nathalie :** L’endroit est splendide, mais le séjour a été gâché parce qu’il a plu tout le temps. On n’a pas pu faire de randonnée comme prévu.
+**Intervenant :** Mais je l’avais écrite, et je me dis que si un jour j’avais reçu un petit mot de Brassens me disant : « J’ai lu vos chansons et j’aimerais bien vous en parler », ça m’aurait intéressé.
 
-**Ami :** Ah, c’est dommage ! Qu’est-ce que… qu’est-ce que vous avez fait, alors ?
-
-**Nathalie :** On a sorti les dominos et les cartes. On aurait pu faire ça chez nous, ça nous aurait coûté moins cher. On a fait beaucoup de route pour rester enfermés.
-
-**Question 22.** Que regrette Nathalie ?
+**Question 22.** Qu’aurait souhaité cette personne en allant chez Georges Brassens ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Friend:** Hi, Nathalie. So, how was your weekend in the mountains?
+**Speaker:** When I was a teenager, I’d written a long poem to Georges Brassens. I’d finished copying it out. Well, it was a sort of song, and I’d finished copying it out in the café opposite Impasse Florimont, where he lived. And I’d gone to take it to him. Except he hadn’t lived there for years, and I was quite relieved he wasn’t there anymore because I don’t know what I’d have said to him.
 
-**Nathalie:** The place is gorgeous, but the trip was ruined because it rained the whole time. We couldn’t go hiking as planned.
+**Speaker:** But I had written it, and I think that if one day I’d got a little note from Brassens saying, “I’ve read your songs and I’d love to talk to you about them,” I’d have been interested.
 
-**Friend:** Oh, what a shame! What did… what did you do, then?
-
-**Nathalie:** We got out the dominoes and the cards. We could have done that at home. It would have cost us less. We drove a long way just to be stuck indoors.
-
-**Question 22.** What is Nathalie disappointed about?
+**Question 22.** What was this person hoping to do when he went to Georges Brassens’s home?
 
 </details>
 
@@ -1311,20 +1224,20 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | | Français | English |
 | --- | --- | --- |
-| A | Elle a perdu aux jeux de société. | She lost at board games. |
-| B | Elle est restée près de chez elle. | She stayed close to home. |
-| C | La météo était très mauvaise. | The weather was very bad. |
-| D | Le logement était mal situé. | The accommodation was poorly located. |
+| A | Lui apporter un livre. | Bring him a book. |
+| B | Lui demander conseil. | Ask him for advice. |
+| C | Lui présenter son travail. | Show him his work. |
+| D | Lui proposer une interview. | Offer to interview him. |
 
 **Answer: C**
 
-**A.** She mentions dominoes and cards to explain how they passed the time indoors. We never find out who won.
+**A.** He did have something to deliver. He calls it a long poem, then a kind of song, rather than a book.
 
-**B.** *On aurait pu faire ça chez nous* means they **could have** done the same thing at home. In fact, she says they drove a long way.
+**B.** He’d have welcomed a conversation later, but he says he didn’t even know what he’d have said at the door. He mentions no request for guidance.
 
-**C.** Nathalie says the weekend was ruined *parce qu’il a plu tout le temps*, because it rained the whole time. **The rain kept them indoors instead of out hiking.** That’s what spoiled the trip for her.
+**C.** The teenager says *j’avais écrit* and then *j’étais allé lui porter*: he wrote a song and went to take it to Brassens. **He wanted the songwriter to see something he’d created himself.** The visit didn’t have to succeed for that to be his aim.
 
-**D.** She calls the place *splendide*. What stopped them from getting out was the constant rain, not where they were staying.
+**D.** In the imagined note it’s Brassens who suggests talking, and the subject is the teenager’s songs. There’s no plan to interview Brassens.
 
 </details>
 
@@ -1332,33 +1245,33 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | Français | English in context |
 | --- | --- |
-| comment s’est passé… ? | how did… go? |
-| un séjour | a stay |
-| gâcher | to spoil |
-| il a plu | it rained |
-| faire de la randonnée | to go hiking |
-| comme prévu | as planned |
-| on aurait pu | we could have |
-| rester enfermés | to be stuck indoors |
+| une espèce de | a sort of |
+| recopier | to copy out |
+| un bistrot | a café |
+| une impasse | a dead-end street |
+| lui porter | to take it to him |
+| sauf que | except that |
+| être rassuré | to be relieved |
+| un petit mot | a short note |
 
 ### Listening strategies
 
-**Listen for two turns in one sentence.** *Mais* takes you from the beautiful place to what went wrong. *Parce que* gives the reason it went wrong. Stop there and name it.
+**Follow the paper in each direction.** First the teenager walks towards the house with his own writing. Later he imagines a note coming back. *En allant chez* asks about the trip to the house.
 
-**Contrast *on a* with *on aurait*.** *On a sorti* and *on a fait* tell you what happened. *On aurait pu* introduces the cheaper weekend she can only imagine.
+**Listen for a change of noun.** *Un long poème* becomes *une espèce de chanson*. He’s finding a better description of the same piece. You don’t need to picture two deliveries.
 
-## Test 40 · Q21 — Deux matins bien différents
+## Test 40 · Q21 — Le temps de ce matin
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
 **Amie :** Quel froid ce matin !
 
-**Ami :** Oui, mais au moins, il y a du soleil.
+**Ami :** Oui, mais au moins il y a du soleil.
 
-**Amie :** C’est sûr. À côté d’hier, la pluie toute la journée, c’était l’horreur !
+**Amie :** C’est sûr, à côté d’hier, la pluie toute la journée, c’était l’horreur.
 
-**Ami :** Oui, tu as bien raison. J’aime mieux ce froid sec, tiens.
+**Ami :** Ah oui, j’aime mieux ce froid sec.
 
 **Question 21.** Quel temps fait-il aujourd’hui ?
 
@@ -1367,13 +1280,13 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Friend:** It’s so cold this morning!
+**First friend:** It’s so cold this morning!
 
-**Friend:** Yes, but at least it’s sunny.
+**Second friend:** Yes, but at least it’s sunny.
 
-**Friend:** That’s true. Compared with yesterday… All that rain the whole day, it was awful!
+**First friend:** That’s true. Compared with yesterday, when it rained all day… That was awful.
 
-**Friend:** Yes, you’re absolutely right. I much prefer this dry cold, actually.
+**Second friend:** Oh yes, I prefer this dry cold.
 
 **Question 21.** What’s the weather like today?
 
@@ -1391,13 +1304,13 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 **Answer: A**
 
-**A.** Yesterday it rained all day. Today it’s cold, but it’s dry and the sun is out. *J’aime mieux ce froid sec* tells us **the speakers prefer today’s weather**. Nicer doesn’t have to mean warmer.
+**A.** Yesterday it rained all day. This morning there’s sunshine and the cold is dry. *J’aime mieux* means “I prefer it.” **They think today’s weather is better, even though it’s still cold.**
 
-**B.** *Quel froid !* sounds like a complaint, but the day they describe as *l’horreur* is yesterday, when the rain never stopped.
+**B.** The first speaker complains about the cold, but *c’était l’horreur* is about yesterday’s rain.
 
-**C.** *La pluie toute la journée* belongs with *hier*. The word *sec* tells you it’s dry now.
+**C.** *Toute la journée* belongs to yesterday. Today’s cold is described as *sec*, dry.
 
-**D.** Sunshine is precisely the advantage they point out about this morning. Yesterday is remembered for the rain.
+**D.** The sun is the bright spot they point out about this morning, after a day of rain.
 
 </details>
 
@@ -1407,43 +1320,39 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 | --- | --- |
 | quel froid ! | it’s so cold! |
 | au moins | at least |
-| il y a du soleil | it’s sunny |
 | à côté de | compared with here |
 | c’était l’horreur | it was awful |
 | aimer mieux | to prefer |
 | un froid sec | dry cold |
+| il fait beau | the weather is nice |
 
 ### Listening strategies
 
-**Make a two-day forecast.** Start with *ce matin* and add a snowflake for cold and a sun for sunshine. Move to yesterday when you hear *hier*. Where does the rain go?
+**Put the weather on two days.** When you hear *hier*, move the rain to yesterday. At *ce froid sec*, come back to this morning. What’s left under “today”?
 
-**Use *mieux* to settle the comparison.** Repeat *J’aime mieux ce froid sec* as *Je préfère le temps d’aujourd’hui*. Now find the option that expresses the same judgement without *préférer*.
+**Don’t translate *plus beau* as “warmer.”** Imagine a freezing day with clear skies after a day of rain. Which one would these two choose for a walk?
 
-## Test 40 · Q20 — Un salon de beauté sur roues
+## Test 40 · Q20 — Les lycées français à l’étranger
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Présentatrice :** Le Grand Angle nous emmène ce matin à bord d’un bus transformé en salon de beauté. Il sillonne actuellement les communes rurales et les quartiers défavorisés de l’Île-de-France et de l’Oise. Il offre des soins gratuits aux femmes isolées ou en situation de précarité. Reportage de Yann Gallic à La Ferté-sous-Jouarre, en Seine-et-Marne.
+**Journaliste :** Hélène Carrère d’Encausse, votre article nous informe du danger qui menace l’existence et le développement des lycées français de l’étranger.
 
-**Yann Gallic :** Femme de ménage et mère de famille de 50 ans, Brigitte n’est pas une habituée des salons de beauté, faute de temps et de moyens. Mais aujourd’hui, elle va pouvoir prendre soin d’elle pendant une heure, confortablement installée devant un grand miroir entouré de lumières tamisées.
+**Hélène Carrère d’Encausse :** Oui, ces lycées étaient payants. Ils sont devenus gratuits en 2007. Cette décision, au départ généreuse, se retourne finalement contre les lycées, car les entreprises qui payaient ne le font plus. C’est l’État seul qui soutient les lycées, donc quand cela deviendra trop lourd pour l’État, il risque de vouloir en fermer certains.
 
-**Brigitte :** On a appris à se masser au niveau du visage, à nettoyer, à faire un gommage, juste à prendre soin de notre peau. À vrai dire, c’est la première fois que je m’occupe de moi, parce qu’entre le ménage et les enfants, on n’a pas trop le temps.
-
-**Question 20.** De quoi traite le reportage de Yann Gallic ?
+**Question 20.** Pour Hélène Carrère d’Encausse, quels sont les problèmes des lycées français de l’étranger ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Host:** This morning, Le Grand Angle takes us aboard a bus converted into a beauty salon. It’s travelling through rural towns and disadvantaged neighbourhoods in Île-de-France and the Oise area. It offers free treatments to women who are isolated or struggling to make ends meet. Yann Gallic reports from La Ferté-sous-Jouarre in Seine-et-Marne.
+**Interviewer:** Hélène Carrère d’Encausse, your article tells us about the threat to the survival and development of French high schools abroad.
 
-**Yann Gallic:** Brigitte, a 50-year-old cleaner and mother, doesn’t often go to beauty salons. She doesn’t have the time or the money. But today she’ll have an hour to take care of herself, sitting comfortably in front of a large mirror surrounded by soft lights.
+**Hélène Carrère d’Encausse:** Yes, these schools used to charge fees. They became free in 2007. What started as a generous decision is ultimately working against the schools because the companies that used to pay no longer do. The government alone supports the schools, so when that becomes too heavy a burden, it may want to close some of them.
 
-**Brigitte:** We learned how to massage our faces, cleanse and exfoliate, just how to look after our skin. To be honest, it’s the first time I’ve taken care of myself, because between the housework and the children there’s hardly any time.
-
-**Question 20.** What is Yann Gallic’s report about?
+**Question 20.** According to Hélène Carrère d’Encausse, what problems do French high schools abroad face?
 
 </details>
 
@@ -1452,20 +1361,20 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | | Français | English |
 | --- | --- | --- |
-| A | D’un projet de recrutement. | A recruitment project. |
-| B | D’une campagne d’action sociale. | A community outreach campaign. |
-| C | D’une formation professionnelle. | Vocational training. |
-| D | D’une opération publicitaire. | An advertising campaign. |
+| A | Le nombre d’élèves est en baisse. | Enrolment is falling. |
+| B | Les frais de scolarité sont élevés. | Tuition fees are high. |
+| C | Leurs programmes sont inadaptés. | Their curricula are unsuitable. |
+| D | Leurs financements sont fragilisés. | Their funding has become less secure. |
 
-**Answer: B**
+**Answer: D**
 
-**A.** *Femme de ménage* tells us what Brigitte already does for a living. She’s on the bus for a treatment, not a job interview.
+**A.** It’s the number of schools that might fall if some close. She gives no figures for pupils.
 
-**B.** Brigitte normally can’t spare the time or money for a salon. The bus goes to places where women like her may be isolated or struggling and offers treatments free of charge. **Taking a service directly to people who’d otherwise go without is the social support the report describes.**
+**B.** *Étaient payants* describes the past. She goes on to say the schools became free.
 
-**C.** *On a appris* does introduce a lesson. But Brigitte says *notre peau*, our own skin. She’s learning to look after herself, not training to treat customers.
+**C.** The change she dates to 2007 concerns who pays, not what students are taught.
 
-**D.** Free samples can be advertising. Here the reporter identifies the people the service is intended to help, and nobody mentions a brand or asks them to buy anything.
+**D.** Companies that used to pay have stopped. *L’État seul* means **there’s now just one source of money**. If the government can’t keep paying, some schools could close. That’s why she sees their funding as vulnerable.
 
 </details>
 
@@ -1473,42 +1382,38 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | Français | English in context |
 | --- | --- |
-| à bord de | aboard |
-| sillonner | to travel all over |
-| un quartier défavorisé | a disadvantaged neighbourhood |
-| des soins gratuits | free treatments |
-| en situation de précarité | in insecure circumstances |
-| faute de | for lack of |
-| des lumières tamisées | soft lighting |
-| faire un gommage | to exfoliate |
+| payant | fee-paying, not free |
+| au départ | at first |
+| se retourner contre | to backfire on |
+| ne plus faire quelque chose | to stop doing something |
+| soutenir | to support |
+| trop lourd | too much of a burden |
+| en fermer certains | to close some of them |
+| fragiliser | to make less secure |
 
 ### Listening strategies
 
-**Match a promise to a person.** The host says *gratuits*. The reporter says *faute de moyens*. Put those together to explain why this service makes a difference for Brigitte.
+**Replace *le* with a verb.** *Les entreprises qui payaient ne le font plus* becomes *les entreprises ne paient plus*. Say it once that way and it’s easier to hear what has changed.
 
-**Listen to the last pronouns.** *Se masser*, *notre peau*, *je m’occupe de moi*. Who is receiving the care in each case? That tells you what kind of learning happened on the bus.
+**Follow the cost after the fees disappear.** Free for a pupil doesn’t mean free to run. Who still has to pay the bills? What does the speaker fear that payer might do?
 
-## Test 40 · Q19 — Des cours de français au Québec
+## Test 40 · Q19 — Le premier week-end des vacances
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Agente de recrutement :** Mon rôle à moi ? Je suis agente de recrutement. En fait, je suis chargée du projet de démarrage en francisation. Ce projet vise à contacter les immigrants qui sont installés ici au Québec depuis trois ans ou plus et qui ont besoin de connaître la langue pour faciliter leur vie quotidienne.
+**Journaliste :** Bonjour à tous, voici des informations sur la circulation et les premiers problèmes ce matin sur les routes de France. Pour le premier week-end des vacances scolaires, il y a beaucoup de monde sur les routes, donc faites très attention quand vous êtes en voiture. Et n’oubliez pas de vous arrêter toutes les deux heures pour faire une pause.
 
-**Agente de recrutement :** Des programmes de cours de français existent déjà, mais nous, notre rôle, c’est de contacter les personnes isolées, par exemple les femmes qui, à cause des charges familiales, une grossesse ou les enfants à garder, n’ont pas eu l’occasion d’apprendre le français dès leur arrivée.
-
-**Question 19.** Quel est l’objectif de ce programme ?
+**Question 19.** Quelle information donne le journaliste ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Recruitment officer:** My role? I’m a recruitment officer. I’m actually in charge of a project to get people started learning French. It aims to reach immigrants who’ve been living here in Quebec for three years or more and who need to know the language to make everyday life easier.
+**Reporter:** Good morning, everyone. Here’s a traffic update and news of the first problems on French roads this morning. It’s the first weekend of the school holidays and there are lots of people on the roads, so be very careful when you’re driving. And remember to stop every two hours to take a break.
 
-**Recruitment officer:** French courses already exist, but our role is to reach people who are isolated. For instance, some women didn’t get the chance to learn French when they arrived because of family responsibilities, a pregnancy or children to look after.
-
-**Question 19.** What is the aim of this programme?
+**Question 19.** What information does the reporter give?
 
 </details>
 
@@ -1517,20 +1422,20 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | | Français | English |
 | --- | --- | --- |
-| A | Encourager la mobilité des étudiants. | To encourage students to move around. |
-| B | Favoriser l’intégration des étrangers. | To help people from other countries integrate. |
-| C | Mettre en relation des francophones. | To put French speakers in touch with one another. |
-| D | Offrir des emplois aux mères de famille. | To offer jobs to mothers. |
+| A | Les accidents sont importants. | The accidents are serious. |
+| B | Les arrêts sont interdits. | Stopping is forbidden. |
+| C | Les départs sont nombreux. | Lots of people are setting off. |
+| D | Les embouteillages sont finis. | The traffic jams are over. |
 
-**Answer: B**
+**Answer: C**
 
-**A.** The people she’s trying to reach have already lived in Quebec for at least three years. There’s no suggestion of sending them elsewhere to study.
+**A.** *Les premiers problèmes* is a general introduction. The reporter never mentions a crash or how serious one was.
 
-**B.** Some immigrants missed out on French classes when they arrived. The project reaches out to them so they can learn the language they need for everyday life. **Being able to take part in daily life where you’ve settled is what *l’intégration* means here.**
+**B.** *N’oubliez pas de vous arrêter* is a reminder to stop. The negative goes with “forget,” not “stop.”
 
-**C.** The officer does contact people, but they’re people who still **need to learn** French. She isn’t introducing French speakers to each other.
+**C.** The school holidays have just begun and there’s *beaucoup de monde sur les routes*, a lot of people on the roads. **It’s the holiday getaway: many people are setting off at once.**
 
-**D.** *Recrutement* sounds like hiring. Listen to what she recruits people for: language learning. Mothers are an example of people who couldn’t attend earlier.
+**D.** The bulletin describes busy roads this morning. There’s no announcement that traffic is moving freely again.
 
 </details>
 
@@ -1538,54 +1443,49 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | Français | English in context |
 | --- | --- |
-| être chargé de | to be in charge of |
-| la francisation | learning French for life in a French-speaking community |
-| viser à | to aim to |
-| être installé | to be settled |
-| la vie quotidienne | everyday life |
-| les charges familiales | family responsibilities |
-| garder les enfants | to look after the children |
-| dès leur arrivée | as soon as they arrived |
+| la circulation | traffic |
+| les vacances scolaires | the school holidays |
+| beaucoup de monde | lots of people |
+| faire attention | to be careful |
+| s’arrêter | to stop |
+| toutes les deux heures | every two hours |
+| un embouteillage | a traffic jam |
 
 ### Listening strategies
 
-**Wait for the second description of her job.** After *mais nous, notre rôle*, she explains the work in ordinary words. What action does she repeat from *ce projet vise à…*?
+**Stop at *donc*.** Before it, the reporter explains why drivers need to be careful. After it, you hear advice. The question asks for the news that prompted the advice.
 
-**Try the purpose test.** Finish “They contact people so that…” with the phrase following *pour faciliter*. That gives you the goal. Pregnancy and childcare explain why reaching people can be difficult.
+**Give *monde* a setting.** *Beaucoup de monde* in a shop means lots of customers. On the roads at the start of the holidays, who are all those people likely to be?
 
-## Test 40 · Q18 — Une promenade à Lille
+## Test 40 · Q18 — À la station Mont-Royal
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Visiteuse :** Bonjour, j’aimerais découvrir la ville de Lille.
+**Agent :** Madame ?
 
-**Employé :** Vous pouvez participer à nos promenades guidées avec des thèmes comme nature, architecture…
+**Voyageuse :** Bonjour, monsieur. On m’a volé mon sac hier dans le métro à la station Mont-Royal. Quelles sont les démarches à suivre pour obtenir un autre passeport rapidement ?
 
-**Visiteuse :** Oui, très bonne idée ! La promenade gastronomie, demain matin, c’est possible ?
+**Agent :** Eh bien, tout d’abord, nous allons enregistrer votre déclaration et ensuite, il vous faudra aller à l’ambassade de France de Montréal pour leur signaler le vol.
 
-**Employé :** Oui, rendez-vous à 10 h devant la mairie.
+**Voyageuse :** D’accord. Merci, monsieur.
 
-**Visiteuse :** Parfait, c’est près de mon hôtel. À demain !
-
-**Question 18.** Qu’est-ce qu’on apprend sur cette femme ?
+**Question 18.** Quel est le problème de cette femme ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Visitor:** Hello. I’d like to get to know Lille.
+**Officer:** Ma’am?
 
-**Staff member:** You can join one of our guided walks on themes like nature, architecture…
+**Traveller:** Hello, sir. Someone stole my bag yesterday on the metro at Mont-Royal station. What steps do I need to take to get another passport quickly?
 
-**Visitor:** Yes, that’s a great idea! Could I do the food walk tomorrow morning?
+**Officer:** Well, first we’ll take your statement and then you’ll have to go to the French embassy in Montreal to report the theft to them.
 
-**Staff member:** Yes, meet us outside city hall at ten.
+**Traveller:** All right. Thank you, sir.
 
-**Visitor:** Perfect, that’s near my hotel. See you tomorrow!
-
-**Question 18.** What do we learn about this woman?
+**Question 18.** What problem does this woman have?
 
 </details>
 
@@ -1594,20 +1494,20 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | | Français | English |
 | --- | --- | --- |
-| A | Elle veut organiser de l’aide. | She wants to organize some help. |
-| B | Elle propose des visites guidées. | She offers guided tours. |
-| C | Elle recherche un local. | She’s looking for premises. |
-| D | Elle s’intéresse à la gastronomie. | She’s interested in food and cooking. |
+| A | Elle a été victime d’un vol. | She’s been the victim of a theft. |
+| B | Elle a oublié son passeport. | She forgot her passport. |
+| C | Elle a perdu son sac à main. | She lost her handbag. |
+| D | Elle est tombée dans le métro. | She fell on the metro. |
 
-**Answer: D**
+**Answer: A**
 
-**A.** She’s asking about a way to explore Lille herself. There’s no one she’s arranging help for.
+**A.** *On m’a volé mon sac* means “Someone stole my bag.” **Another person took it from her**, so she’s the victim of *un vol*, a theft. The new passport is what she needs afterwards.
 
-**B.** *Nos promenades guidées* comes from the staff member. The woman is the visitor asking if she can join one tomorrow morning.
+**B.** She asks for *un autre passeport*, a replacement. She doesn’t say she left the original at home.
 
-**C.** *Un local* is a room or premises for an activity. She already knows where she’s staying and is pleased that the meeting point is nearby.
+**C.** *Mon sac* is the right object. The verb changes the story: *j’ai perdu* would mean she misplaced it, but she says someone took it.
 
-**D.** The visitor is offered several kinds of walk, including nature and architecture. She asks specifically for *la promenade gastronomie* tomorrow morning. **Choosing the walk devoted to local food tells us what interests her.**
+**D.** The station tells you where the bag was stolen. She doesn’t describe falling or hurting herself.
 
 </details>
 
@@ -1615,37 +1515,49 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | Français | English in context |
 | --- | --- |
-| découvrir une ville | to explore a city |
-| participer à | to take part in |
-| une promenade guidée | a guided walk |
-| la gastronomie | food and cooking |
-| devant la mairie | outside city hall |
-| près de | near |
-| un local | premises, a space for an activity |
+| on m’a volé… | someone stole my… |
+| un vol | a theft here |
+| les démarches à suivre | the steps to take |
+| obtenir | to obtain |
+| enregistrer une déclaration | to take a statement |
+| signaler | to report |
+| être victime de | to be the victim of |
 
 ### Listening strategies
 
-**Give *nos* and *mon* to different people.** The provider says “our walks.” The visitor says “my hotel.” Now replay the line about food and decide whose voice you hear.
+**Listen to who acts.** Compare *j’ai perdu mon sac* with *on m’a volé mon sac*. In the second sentence *on* did something and *m’* tells you who was affected.
 
-**Distinguish the list from the choice.** The first two themes are examples after *comme*. Wait for the visitor to pair a different theme with a time she can go.
+**Use *hier* to split the story.** Yesterday’s event comes before today’s request. If you hear the passport more clearly than the first line, replay just up to the name of the station.
 
-## Test 40 · Q17 — Le mois prochain à la mairie
+## Test 40 · Q17 — Un appel aux ressources humaines
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Journaliste :** Bonjour. Le mois prochain, vous allez choisir votre nouveau maire pour cinq ans. Vous ne savez pas pour qui voter ? Pour vous aider, vous pouvez lire les programmes des partis politiques. Vous pouvez aussi aller à des réunions publiques et écouter notre radio.
+**Candidat :** Allô ? Pourrais-je parler au directeur des ressources humaines ?
 
-**Question 17.** Qu’est-ce que ce journaliste annonce ?
+**Standardiste :** Le directeur est actuellement en réunion, mais je peux lui transmettre un message ?
+
+**Candidat :** Je souhaite savoir s’il a bien reçu ma candidature pour le poste d’ingénieur. Je lui ai envoyé mon CV et ma lettre de motivation il y a deux semaines et je n’ai pas reçu de réponse.
+
+**Standardiste :** Donnez-moi votre nom, s’il vous plaît, et je lui dirai de vous recontacter.
+
+**Question 17.** Quel est l’objet de cet appel ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Journalist:** Hello. Next month you’ll choose your new mayor for a five-year term. Not sure who to vote for? To help you decide, you can read the political parties’ platforms. You can also attend public meetings and listen to our radio station.
+**Applicant:** Hello? Could I speak to the human resources director?
 
-**Question 17.** What is the journalist announcing?
+**Receptionist:** The director is in a meeting at the moment, but can I pass on a message?
+
+**Applicant:** I’d like to know whether he received my application for the engineering position. I sent him my résumé and cover letter two weeks ago and I haven’t had a reply.
+
+**Receptionist:** Please give me your name and I’ll ask him to get back to you.
+
+**Question 17.** What’s the purpose of this call?
 
 </details>
 
@@ -1654,20 +1566,20 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | | Français | English |
 | --- | --- | --- |
-| A | Une élection. | An election. |
-| B | Une démission. | A resignation. |
-| C | Une formation. | A training course. |
-| D | Une manifestation. | A demonstration. |
+| A | Confirmer la date d’un entretien d’embauche. | Confirm the date of a job interview. |
+| B | Se renseigner sur les conditions de travail. | Ask about working conditions. |
+| C | S’informer sur une formation professionnelle. | Find out about vocational training. |
+| D | Vérifier si un courrier est bien arrivé. | Check that some correspondence has arrived. |
 
-**Answer: A**
+**Answer: D**
 
-**A.** Next month the listeners will *choisir votre nouveau maire*, choose their new mayor. The journalist asks who they’ll vote for. **Choosing a mayor by voting is an election**, even though he never uses the noun *élection*.
+**A.** *En réunion* describes what the director is doing now. No one has offered the caller an interview.
 
-**B.** A new mayor doesn’t mean the previous one quit. The announcement is about choosing the next one for a five-year term.
+**B.** The caller names the engineering post so the director can identify his application. Pay and hours never come up.
 
-**C.** The reporter suggests reading and listening to find out about the candidates. Those are ways to make up your mind, not lessons you sign up for.
+**C.** *Ma candidature* is for *le poste d’ingénieur*, a job. He’s not applying for a course.
 
-**D.** There are public meetings, but the journalist suggests attending them to decide how to vote. There’s no call to protest.
+**D.** He sent a résumé and cover letter two weeks ago and has heard nothing. *S’il a bien reçu ma candidature* means **he’s checking that his application actually reached the director**. That’s the correspondence in the answer.
 
 </details>
 
@@ -1675,54 +1587,53 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | Français | English in context |
 | --- | --- |
-| le mois prochain | next month |
-| un maire | a mayor |
-| pour cinq ans | for five years |
-| pour qui voter | who to vote for |
-| le programme d’un parti | a party’s platform |
-| une réunion publique | a public meeting |
-| une démission | a resignation |
-| une manifestation | a demonstration |
+| les ressources humaines | human resources |
+| être en réunion | to be in a meeting |
+| transmettre un message | to pass on a message |
+| une candidature | a job application |
+| une lettre de motivation | a cover letter |
+| recontacter | to get back to |
+| l’objet d’un appel | the purpose of a call |
 
 ### Listening strategies
 
-**Separate *vous allez* from *vous pouvez*.** The first announces what’s coming. The second introduces optional ways to prepare. Which verb comes right after *vous allez*?
+**Wait for *je souhaite savoir*.** The opening request tells you who he wants. The words after *savoir* tell you why he’s calling.
 
-**Make a noun out of the action.** Imagine a local headline for *les habitants vont voter pour choisir leur maire*. You can name the event without hearing its name on the radio.
+**Track the two uses of *reçu*.** Has the director received the application? Has the applicant received a reply? He knows the answer to only one of those questions.
 
-## Test 40 · Q16 — Les clés du séjour
+## Test 40 · Q16 — Le test de biologie de Julie
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**M. Le Guérec :** Allô ?
+**Camarade :** Tiens, Julie, qu’est-ce que tu fais là ?
 
-**Mme George :** Bonsoir Monsieur Le Guérec, c’est Madame George. J’appelle pour que l’on s’organise pour notre séjour chez vous.
+**Julie :** Je viens pour le test de biologie.
 
-**M. Le Guérec :** Bonsoir madame. Oui, alors nous serons déjà partis quand vous arriverez, donc on ne se verra pas. Mais les clés seront chez la voisine du deuxième étage. Je vous ai préparé des draps et des serviettes, et un petit repas froid vous attendra au frigo. Nous vous avons aussi laissé une liste d’activités à faire ici et des adresses pour sortir dîner.
+**Camarade :** Tu ne sais pas qu’il a été annulé ?
 
-**Mme George :** Merci beaucoup, c’est très clair.
+**Julie :** Non, j’étais absente au dernier cours. Pourquoi ce changement ?
 
-**M. Le Guérec :** De rien. Bon séjour !
+**Camarade :** À cause de la grippe. Il y a eu beaucoup d’absents cette semaine. Le prof préfère le faire dans deux semaines. Mais puisque tu es là, accompagne-moi en salle B14. Il y a une conférence intéressante.
 
-**Question 16.** Qui est Monsieur Le Guérec ?
+**Question 16.** Qu’apprend-on à propos du test de Julie ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Mr Le Guérec:** Hello?
+**Classmate:** Oh, Julie, what are you doing here?
 
-**Ms George:** Good evening, Mr Le Guérec. It’s Ms George. I’m calling to sort out the arrangements for our stay at your place.
+**Julie:** I’m here for the biology test.
 
-**Mr Le Guérec:** Good evening. Yes, well, we’ll already have left by the time you arrive, so we won’t see each other. But the neighbour on the second floor will have the keys. I’ve put out sheets and towels for you, and there’ll be a little cold meal waiting for you in the fridge. We’ve also left you a list of things to do here and some places to go out for dinner.
+**Classmate:** Didn’t you know it was cancelled?
 
-**Ms George:** Thanks very much. That’s all very clear.
+**Julie:** No, I missed the last class. Why the change?
 
-**Mr Le Guérec:** You’re welcome. Enjoy your stay!
+**Classmate:** Because of the flu. Lots of people have been away this week. The teacher would rather hold it in two weeks. But since you’re here, come with me to room B14. There’s an interesting talk on.
 
-**Question 16.** Who is Mr Le Guérec?
+**Question 16.** What do we learn about Julie’s test?
 
 </details>
 
@@ -1731,20 +1642,20 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | | Français | English |
 | --- | --- | --- |
-| A | Un employé d’agence de voyage. | A travel agency employee. |
-| B | Un patron de restaurant. | A restaurant owner. |
-| C | Un propriétaire d’appartement. | An apartment owner. |
-| D | Un réceptionniste d’hôtel. | A hotel receptionist. |
+| A | Il aura lieu plus tard dans le semestre. | It’ll take place later in the semester. |
+| B | Il évaluera le chapitre des maladies. | It’ll cover the chapter on diseases. |
+| C | Il se fera dans le grand amphithéâtre. | It’ll be held in the main lecture theatre. |
+| D | Il sera corrigé par un enseignant extérieur. | It’ll be marked by an outside teacher. |
 
-**Answer: C**
+**Answer: A**
 
-**A.** He does suggest things to do, but he’s also put out sheets and left food in his own fridge. He’s personally preparing the place where they’ll stay.
+**A.** Today’s test was cancelled, but *le prof préfère le faire dans deux semaines* means the teacher wants to give it in two weeks. **Julie will still take the test, just at a later date.**
 
-**B.** The meal in the fridge is a welcome gesture. For dinner out, he’s left a list of places the guests can try, not a booking at his restaurant.
+**B.** The flu explains why so many classmates are away. It isn’t announced as the topic of the test.
 
-**C.** Ms George calls it a stay *chez vous*, at his place. He’s leaving before the guests arrive, so he’s left their keys with a neighbour on the second floor and prepared the linen and fridge himself. **Those are arrangements for staying in his apartment while he’s away.**
+**C.** Room B14 is where the classmate is heading for a talk. He gives no room for the rescheduled test.
 
-**D.** Sheets and towels would fit a hotel too. What points away from a hotel is collecting keys from a neighbour because the host will be away, rather than checking in at reception.
+**D.** The teacher decides when to hold the test. Nobody discusses who’ll mark it.
 
 </details>
 
@@ -1752,46 +1663,58 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | Français | English in context |
 | --- | --- |
-| un séjour | a stay |
-| chez vous | at your place |
-| nous serons déjà partis | we’ll already have left |
-| la voisine | the neighbour |
-| des draps | sheets |
-| des serviettes | towels here |
-| le frigo | the fridge |
-| sortir dîner | to go out for dinner |
+| tiens | oh, well now |
+| annuler | to cancel |
+| être absent à un cours | to miss a class |
+| à cause de | because of |
+| la grippe | the flu |
+| dans deux semaines | two weeks from now |
+| puisque | since, given that |
+| avoir lieu | to take place |
 
 ### Listening strategies
 
-**Listen for *chez* twice.** Where will the guests sleep? Where are the keys? The answers name two different households in the same building.
+**Don’t stop at *annulé*.** Ask “Cancelled for good, or just today?” Replace *le* in *le faire* with *le test* and listen to the next three words.
 
-**Try the hotel interpretation.** It works for the linen. Now add *on ne se verra pas* and *la voisine*. Would a front desk normally send you upstairs to a neighbour for your key?
+**Start a fresh line at *mais puisque tu es là*.** That’s when the classmate suggests something else to do. Keep the room number with that new plan.
 
-## Test 40 · Q15 — Un anniversaire sans nouvelles
+## Test 40 · Q15 — Une visite au service comptabilité
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Ami :** Qu’est-ce qui t’arrive ? Tu as l’air triste.
+**Responsable :** François, souvenez-vous que l’informaticien passera cet après-midi au service comptabilité.
 
-**Femme :** David ne m’a pas téléphoné pour mon anniversaire. J’ai attendu son appel toute la journée.
+**François :** Oui, je sais. Pour les deux ordinateurs en panne.
 
-**Ami :** Oh, il va peut-être le faire ce soir. Ne t’inquiète pas.
+**Responsable :** Oui. Appelez la comptable pour vérifier qu’elle a bien noté le rendez-vous.
 
-**Question 15.** Qu’arrive-t-il à la femme ?
+**François :** Elle est en formation jusqu’à la fin de la semaine. Sur le nouveau logiciel de comptabilité, justement. Elle revient lundi.
+
+**Responsable :** Demandez à notre stagiaire d’être présent, alors.
+
+**François :** Je m’en occupe tout de suite.
+
+**Question 15.** Pourquoi l’informaticien vient-il ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Friend:** What’s wrong? You look sad.
+**Manager:** François, remember the IT technician is coming by the accounts department this afternoon.
 
-**Woman:** David didn’t call me for my birthday. I waited for his call all day.
+**François:** Yes, I know. For the two computers that aren’t working.
 
-**Friend:** Oh, maybe he’ll call tonight. Don’t worry.
+**Manager:** Yes. Call the accountant to make sure she’s noted the appointment.
 
-**Question 15.** What’s happened to the woman?
+**François:** She’s on a course until the end of the week. On the new accounting software, as it happens. She’ll be back on Monday.
+
+**Manager:** Ask our intern to be there, then.
+
+**François:** I’ll take care of it right away.
+
+**Question 15.** Why is the IT technician coming?
 
 </details>
 
@@ -1800,20 +1723,20 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | | Français | English |
 | --- | --- | --- |
-| A | Elle a cassé son téléphone. | She broke her phone. |
-| B | Elle a raté un appel important. | She missed an important call. |
-| C | Elle n’a pas été invitée à un anniversaire. | She wasn’t invited to a birthday party. |
-| D | Elle n’a pas eu l’appel espéré. | She didn’t get the call she was hoping for. |
+| A | Pour contrôler l’état des machines en service. | To check the condition of equipment in use. |
+| B | Pour donner une formation aux employés. | To train the employees. |
+| C | Pour mettre à jour toutes les applications. | To update all the applications. |
+| D | Pour réparer des équipements informatiques. | To repair computer equipment. |
 
 **Answer: D**
 
-**A.** She mentions the phone because she wanted to hear from David. She doesn’t report a problem with the device.
+**A.** They’ve already identified two machines that don’t work. This isn’t described as a routine inspection.
 
-**B.** *Rater un appel* means the call came in and you didn’t pick up. She says David hasn’t called, so there was nothing to miss.
+**B.** The accountant is away on a course. That’s why she can’t be there for this visit.
 
-**C.** Listen to *mon anniversaire*. It’s her own birthday, and she was waiting for a call, not an invitation.
+**C.** The new software is the subject of the accountant’s course. François says nothing about updating every application.
 
-**D.** *J’ai attendu son appel toute la journée* tells us how much she wanted David to phone for her birthday. **He hasn’t called, so the call she’d been looking forward to still hasn’t come.** Tonight is only a possibility.
+**D.** François says the visit is *pour les deux ordinateurs en panne*. *En panne* means the two computers have stopped working. **The technician is coming to get them working again.**
 
 </details>
 
@@ -1821,49 +1744,41 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | Français | English in context |
 | --- | --- |
-| avoir l’air triste | to look sad |
-| téléphoner à quelqu’un | to call someone |
-| attendre un appel | to wait for a call |
-| toute la journée | all day |
-| rater un appel | to miss a call |
-| l’appel espéré | the call she hoped for |
-| ne t’inquiète pas | don’t worry |
+| passer | to come by |
+| le service comptabilité | the accounts department |
+| en panne | out of order |
+| être en formation | to be on a training course |
+| un logiciel | software |
+| un stagiaire | an intern |
+| je m’en occupe | I’ll take care of it |
 
 ### Listening strategies
 
-**Give the two people separate timelines.** What does the woman know by the end of the day? What does her friend think might happen tonight? Circle *peut-être* on the second line.
+**Catch the short sentence starting with *pour*.** François leaves out *il vient* because they both know who he means. Put those words back and you’ve got a direct answer to *pourquoi*.
 
-**Change the subject of the negative.** Compare *David n’a pas appelé* with *Je n’ai pas répondu*. Only the second version would put a missed call on her screen.
+**Give the two people separate diaries.** The technician has an appointment this afternoon. The accountant has a course until the end of the week. Who can the intern stand in for?
 
-## Test 40 · Q14 — La décision de Carole
+## Test 40 · Q14 — Les débuts de John Free
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Collègue :** Alors Carole, tu vas accepter cette mission de deux mois en Asie ?
+**Animatrice :** Merci d’accueillir John Free. Il s’est fait connaître du public international dans les années 80. John, vous étiez un très jeune saxophoniste à l’époque.
 
-**Carole :** Je ne sais pas. J’avais prévu de passer l’été avec ma sœur. Elle a déjà tout organisé, je ne veux pas la décevoir.
+**John Free :** Oui. J’avais appris le piano et la trompette, puis finalement le saxophone grâce à mon père, Al Free. C’était un grand, une légende du jazz de Chicago. Chez mes parents, il y avait un piano au milieu du salon et j’ai grandi en observant mon père Al et ses deux frères répéter pour leur groupe.
 
-**Collègue :** Je comprends. Mais c’est un projet que tu ne peux pas refuser. Et dans quel… et dans quelques mois, il sera trop tard pour dire à ton res… à ton responsable que tu veux partir. Ta sœur va comprendre.
-
-**Carole :** Tu as raison. C’est décidé ! Et en plus, grâce à cette expérience, je pourrai changer de poste à mon retour. Je vais l’appeler ce soir pour le lui dire.
-
-**Question 14.** Pourquoi Carole va-t-elle appeler sa sœur ?
+**Question 14.** Comment John Free a-t-il eu envie de devenir musicien ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Colleague:** So, Carole, are you going to take that two-month assignment in Asia?
+**Host:** Please welcome John Free. He became known to international audiences in the eighties. John, you were a very young saxophonist back then.
 
-**Carole:** I don’t know. I’d planned to spend the summer with my sister. She’s already arranged everything. I don’t want to let her down.
+**John Free:** Yes. I’d learned piano and trumpet, then finally saxophone, thanks to my father, Al Free. He was one of the greats, a Chicago jazz legend. At my parents’ place there was a piano in the middle of the living room and I grew up watching my father Al and his two brothers rehearse for their band.
 
-**Colleague:** I understand. But this is a project you can’t turn down. And in a fe… in a few months it’ll be too late to tell your man… your manager you want to go. Your sister will understand.
-
-**Carole:** You’re right. That settles it! And with that experience I’ll be able to move to a different position when I get back. I’ll call her tonight to tell her.
-
-**Question 14.** Why is Carole going to call her sister?
+**Question 14.** What made John Free want to become a musician?
 
 </details>
 
@@ -1872,20 +1787,20 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | | Français | English |
 | --- | --- | --- |
-| A | Pour annoncer sa démission. | To announce that she’s resigning. |
-| B | Pour annuler leurs vacances. | To cancel their holiday together. |
-| C | Pour demander des conseils. | To ask for advice. |
-| D | Pour parler de son dernier voyage. | To talk about her most recent trip. |
+| A | En assistant à des concerts. | By going to concerts. |
+| B | En écoutant des disques. | By listening to records. |
+| C | En regardant jouer ses proches. | By watching people close to him play. |
+| D | En travaillant dans un club. | By working in a club. |
 
-**Answer: B**
+**Answer: C**
 
-**A.** *Changer de poste* means moving into a different position. Carole sees that as a future opportunity, not a decision to quit her job.
+**A.** He did see musicians playing live, but *répéter* means they were practising, not giving a concert.
 
-**B.** Carole was going to spend the summer with her sister, who has already made the arrangements. Now she’s decided to take the two-month assignment in Asia. **She has to tell her sister their summer plans are off.**
+**B.** He remembers a piano in the room and people playing in front of him. He doesn’t mention recordings.
 
-**C.** Her colleague has just helped her decide. *C’est décidé !* comes **before** she says she’ll phone her sister, so she’s calling to tell her, not to ask her.
+**C.** *J’ai grandi en observant mon père Al et ses deux frères répéter* means he grew up watching his dad and his two uncles rehearse. **The musicians who inspired him were members of his own family**, his *proches*.
 
-**D.** *À mon retour* sounds like a return, but *je pourrai* puts it in the future. Carole hasn’t left for Asia yet.
+**D.** Chicago jazz might make you picture a club. John puts the scene *au milieu du salon*, in the middle of the living room at home.
 
 </details>
 
@@ -1893,46 +1808,50 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | Français | English in context |
 | --- | --- |
-| une mission | a work assignment |
-| prévoir de | to plan to |
-| décevoir quelqu’un | to let someone down |
-| refuser | to turn down |
-| c’est décidé ! | that settles it! |
-| changer de poste | to move to another position |
-| à mon retour | when I get back |
-| le lui dire | to tell her about it |
+| accueillir | to welcome |
+| se faire connaître | to become known |
+| à l’époque | back then |
+| grâce à | thanks to |
+| le salon | the living room |
+| grandir | to grow up |
+| répéter | to rehearse |
+| ses proches | people close to someone |
 
 ### Listening strategies
 
-**Make two summer entries.** Put *ma sœur* under “original plan” and *l’Asie* under “new offer.” When Carole says *tu as raison*, cross out the one that won’t happen.
+**Listen past the instrument list.** Piano, trumpet and saxophone tell you what John learned. *Grâce à* introduces the person behind it. Keep listening for what John saw him do.
 
-**Unpack the last three words.** In *le lui dire*, *le* is the news and *lui* is the person getting it. Try saying the news in Carole’s voice: *Je pars en Asie, alors…*
+**Work out whose brothers they are.** *Mon père Al et ses deux frères* gives you three musicians. Say their relationship to John in your own words before looking for a single French noun that covers all three.
 
-## Test 40 · Q13 — Un tour de France à vélo solaire
+## Test 40 · Q13 — Les patients de Florence
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Cycliste :** Je me lance dans un tour de France à vélo solaire pour aller découvrir des solutions durables pour réduire concrètement notre impact environnemental.
+**Journaliste :** Ses patients sont des girafes, des pandas ou des tigres. S’ils sont malades, c’est elle que l’on appelle. Florence est la seule vétérinaire en France capable de tous les aider. Florence, pourquoi avoir choisi de vous occuper de ces animaux en particulier ?
 
-**Journaliste :** Et son vélo solaire est avant tout un ambassadeur. Parce que pour les déplacements de tous les jours, c’est un peu moins pratique : 30 kilos et 2 mètres de long.
+**Florence :** Toute petite, j’apprenais les noms des animaux africains et je rêvais de soigner des lions.
 
-**Cycliste :** C’est un vélo qui n’est absolument pas discret, mais justement, c’est l’objectif aussi. C’est de faire passer des messages, d’attirer l’attention sur ces nouvelles formes de mobilité, sur le fait que chacun, à notre niveau, on peut changer les choses, changer nos modes de déplacement pour des modes de déplacement qui soient moins polluants, moins impactants.
+**Journaliste :** Ce rêve est devenu réalité. Dans quels endroits travaillez-vous ?
 
-**Question 13.** Quel but ce cycliste poursuit-il ?
+**Florence :** J’interviens dans les zoos, les cirques ou les parcs animaliers.
+
+**Question 13.** Quelle est la particularité de Florence ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Cyclist:** I’m setting off on a tour of France on a solar-powered bike to find sustainable ways we can actually reduce our impact on the environment.
+**Interviewer:** Her patients are giraffes, pandas and tigers. When they’re sick, she’s the one people call. Florence is the only vet in France who can help all of them. Florence, why did you choose to look after these animals in particular?
 
-**Reporter:** And his solar-powered bike is first and foremost an ambassador. For everyday journeys it’s a little less practical: it weighs 30 kilos and it’s two metres long.
+**Florence:** As a little girl I used to learn the names of African animals and dream of treating lions.
 
-**Cyclist:** It’s a bike you absolutely can’t miss, but that’s part of the point. It’s about getting a message across, drawing attention to these new ways of getting around and to the fact that we can each make a difference in our own way. We can switch to ways of travelling that cause less pollution and have less of an impact.
+**Interviewer:** That dream came true. Where do you work?
 
-**Question 13.** What is this cyclist trying to achieve?
+**Florence:** I’m called out to zoos, circuses and wildlife parks.
+
+**Question 13.** What’s special about Florence?
 
 </details>
 
@@ -1941,20 +1860,20 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | | Français | English |
 | --- | --- | --- |
-| A | Explorer de nouveaux pays. | To explore new countries. |
-| B | Réaliser un défi sportif. | To take on a sporting challenge. |
-| C | Sensibiliser à l’écologie. | To raise environmental awareness. |
-| D | Soutenir une association. | To support an association. |
+| A | Elle accueille chez elle des lions malades. | She takes sick lions into her home. |
+| B | Elle est la plus jeune vétérinaire de France. | She’s the youngest vet in France. |
+| C | Elle sait soigner les animaux sauvages. | She knows how to treat wild animals. |
+| D | Elle travaille dans des endroits dangereux. | She works in dangerous places. |
 
 **Answer: C**
 
-**A.** It’s a tour **of France**. What he hopes to discover on the way is *des solutions durables*, practical ideas for reducing environmental harm.
+**A.** She dreamed of treating lions. When asked where she works, she lists places she goes to, not her home.
 
-**B.** Riding such a heavy bike sounds challenging, but he gives its size as a reason people notice it. There’s no race, time to beat or sporting record.
+**B.** *Toute petite* takes us back to her childhood dream. It doesn’t compare her age with that of other vets.
 
-**C.** The bike is so unusual that people look at it. The cyclist wants to use that attention to *faire passer des messages*: **he wants people to realize they can change how they travel and cause less pollution.** That’s what raising environmental awareness means here.
+**C.** When giraffes, pandas or tigers are sick, people call Florence. The interviewer says she can help all of them. **Her special skill is treating wild animals**, which explains why zoos and wildlife parks need her.
 
-**D.** The reporter calls the bike an *ambassadeur* because it carries a message. No particular organization is named as the beneficiary of the ride.
+**D.** A tiger can sound frightening, but the speaker names the places to explain where her patients live. Nobody describes working conditions as dangerous.
 
 </details>
 
@@ -1962,58 +1881,58 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | Français | English in context |
 | --- | --- |
-| se lancer dans | to embark on |
-| un vélo solaire | a solar-powered bicycle |
-| durable | sustainable |
-| un déplacement | a journey |
-| pas discret | hard to miss |
-| justement | that’s precisely the point here |
-| faire passer un message | to get a message across |
-| sensibiliser à | to raise awareness of |
+| un vétérinaire, une vétérinaire | a vet |
+| s’occuper de | to look after |
+| toute petite | as a little girl |
+| rêver de | to dream of |
+| soigner | to treat, care for |
+| devenir réalité | to come true |
+| intervenir | to go in to help |
+| un parc animalier | a wildlife park |
 
 ### Listening strategies
 
-**Listen for the switch from *je* to *son*.** The cyclist states his plan. The reporter describes his bike from the outside. When the cyclist takes over again, listen for his explanation of the odd design.
+**Turn the list into a category.** You don’t need to remember every species. What word could describe a giraffe, a panda and a tiger, but would sound odd for a pet hamster?
 
-**Test the word *justement*.** Imagine saying “But everyone will stare!” His answer is “Exactly!” What does he hope those people will think about afterwards?
+**Listen to the words after *la seule*.** Being the only vet *capable de tous les aider* is about ability. Now look for the answer that uses *savoir* followed by an action.
 
-## Test 40 · Q12 — Une formation en informatique
+## Test 40 · Q12 — Le carnaval d’hiver
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Amie :** Tu t’es renseigné sur la formation en informatique ?
+**Visiteuse :** Je voudrais des informations sur le carnaval d’hiver, s’il vous plaît.
 
-**Jeune homme :** Oui, j’ai appelé ce matin.
+**Employé :** Oui, madame.
 
-**Amie :** Et alors, tu penses t’inscrire ?
+**Visiteuse :** Que proposez-vous pour de jeunes enfants ?
 
-**Jeune homme :** Je ne sais pas encore. Le centre de formation ne propose pas de cours le soir. Sinon, les tarifs sont raisonnables.
+**Employé :** Il y a des animations, des défilés, un concours de sculptures sur neige. En réalité, beaucoup de choses à faire.
 
-**Amie :** D’après ce que Julien m’a dit, le prof est très bien. C’est important.
+**Visiteuse :** D’accord.
 
-**Jeune homme :** Oui. En plus, c’est à côté du bureau. Le test d’entrée a lieu la semaine prochaine. Il faut que je parle avec mon responsable. J’espère qu’il sera d’accord pour que je m’absente quatre heures par semaine.
+**Employé :** Voici la brochure avec toutes les informations, mais il faut s’inscrire vite à certaines activités. Les places sont limitées et il y a déjà beaucoup de participants.
 
-**Question 12.** Pour quelle raison le jeune homme hésite-t-il à s’inscrire ?
+**Question 12.** Quel conseil donne-t-on à cette personne ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Friend:** Did you find out about the computer course?
+**Visitor:** I’d like some information about the winter carnival, please.
 
-**Young man:** Yes, I called this morning.
+**Staff member:** Certainly, ma’am.
 
-**Friend:** So, do you think you’ll sign up?
+**Visitor:** What do you have for young children?
 
-**Young man:** I’m not sure yet. The training centre doesn’t offer evening classes. Apart from that, the fees are reasonable.
+**Staff member:** There are activities, parades, a snow sculpture competition. Really, there’s lots to do.
 
-**Friend:** From what Julien told me, the teacher’s very good. That matters.
+**Visitor:** All right.
 
-**Young man:** Yes. And it’s right next to the office. The entrance test is next week. I need to talk to my manager. I hope he’ll agree to let me take four hours off each week.
+**Staff member:** Here’s the brochure with all the information, but you need to sign up quickly for some activities. Places are limited and lots of people have already signed up.
 
-**Question 12.** Why is the young man hesitating to sign up?
+**Question 12.** What advice is this person given?
 
 </details>
 
@@ -2022,20 +1941,20 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | | Français | English |
 | --- | --- | --- |
-| A | Le test de niveau est difficile. | The placement test is difficult. |
-| B | L’école est loin de son bureau. | The school is far from his office. |
-| C | Les cours ont lieu en journée. | The classes take place during the day. |
-| D | Les tarifs sont chers pour lui. | The fees are too high for him. |
+| A | D’acheter le programme. | Buy the programme. |
+| B | De réserver rapidement. | Book quickly. |
+| C | De venir en famille. | Come with the family. |
+| D | D’être déguisé. | Wear a costume. |
 
-**Answer: C**
+**Answer: B**
 
-**A.** He tells us **when** the test takes place, next week. We don’t hear what’s on it or whether he finds it hard.
+**A.** *Voici la brochure* is what the employee says while offering information. There’s no suggestion that she should buy it.
 
-**B.** *À côté du bureau* puts it right next door. He even introduces that as another point in its favour.
+**B.** *Il faut s’inscrire vite* means “you need to sign up quickly.” Places are limited and many are already taken, so **she should book soon to avoid missing out** on the activities she wants.
 
-**C.** There are no evening classes. He’d have to ask his manager for four hours off every week to attend. **That means the classes run during his working day, and he doesn’t yet know if he can get the time off.**
+**C.** The visitor herself brings up young children. The employee describes what’s on offer for them rather than telling her whom to bring.
 
-**D.** He calls the fees *raisonnables*, reasonable. The word *sinon* takes us from the drawback to something he’s happy with.
+**D.** Parades might make you think of costumes. The employee doesn’t tell visitors what to wear.
 
 </details>
 
@@ -2043,54 +1962,38 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 
 | Français | English in context |
 | --- | --- |
-| se renseigner sur | to find out about |
-| une formation en informatique | a computer course |
-| s’inscrire | to sign up |
-| le soir | in the evening |
-| sinon | apart from that here |
-| les tarifs | the fees |
-| un responsable | a manager |
-| s’absenter | to take time away |
+| une animation | an organized activity |
+| un défilé | a parade |
+| un concours | a competition |
+| une sculpture sur neige | a snow sculpture |
+| il faut | you need to |
+| s’inscrire à | to sign up for |
+| les places sont limitées | places are limited |
+| déjà | already |
 
 ### Listening strategies
 
-**Put a pause after *je ne sais pas encore*.** The next sentence gives his first reservation. Try explaining it without using *soir*: when would he have to attend instead?
+**Listen for the moment information becomes advice.** *Il y a* starts a list of things to do. *Il faut* introduces what the visitor needs to do. Which one answers *quel conseil*?
 
-**Keep the two time references separate.** *La semaine prochaine* is a single date for the test. *Par semaine* repeats. Which one would require an ongoing arrangement at work?
+**Give *déjà* some weight.** If many people have signed up already and there are only a few places, would you read the brochure at your leisure or book today?
 
-## Test 40 · Q11 — Les messages de Martine
+## Test 40 · Q11 — Deux places pour ce soir
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Question 11.** Martine, est-ce qu’il y a eu des appels pour moi ?
+**Cliente :** Bonjour, je voudrais réserver deux places pour le film « Neige éternelle » à vingt heures.
 
-**Propositions à l’oral :**
-
-A. Le fax est en panne, j’ai appelé le réparateur.
-
-B. Madame Marcos est passée prendre le dossier Mali.
-
-C. Monsieur Dupont a téléphoné et veut vous voir.
-
-D. Vous avez rendez-vous avec Monsieur Posé.
+**Question 11.** Où va la femme ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Question 11.** Martine, did I get any calls?
+**Customer:** Hello, I’d like to book two tickets for the film “Eternal Snow” at eight this evening.
 
-**Spoken replies:**
-
-A. The fax machine is broken. I called the repair technician.
-
-B. Ms Marcos came by to pick up the Mali file.
-
-C. Mr Dupont called and wants to see you.
-
-D. You have an appointment with Mr Posé.
+**Question 11.** Where is the woman going?
 
 </details>
 
@@ -2099,20 +2002,20 @@ D. You have an appointment with Mr Posé.
 
 | | Français | English |
 | --- | --- | --- |
-| A | Le fax est en panne, j’ai appelé le réparateur. | The fax machine is broken. I called the repair technician. |
-| B | Madame Marcos est passée prendre le dossier Mali. | Ms Marcos came by to pick up the Mali file. |
-| C | Monsieur Dupont a téléphoné et veut vous voir. | Mr Dupont called and wants to see you. |
-| D | Vous avez rendez-vous avec Monsieur Posé. | You have an appointment with Mr Posé. |
+| A | À l’opéra. | To the opera. |
+| B | Au cabaret. | To a cabaret. |
+| C | Au cinéma. | To the cinema. |
+| D | Au théâtre. | To the theatre. |
 
 **Answer: C**
 
-**A.** There was a phone call, but *j’ai appelé* means Martine placed it. Her colleague wants to know who called **him**.
+**A.** You could reserve two seats at the opera, but she doesn’t ask for an opera performance.
 
-**B.** *Est passée prendre* tells you she came to the office in person. There’s no message by phone.
+**B.** An evening show could start at eight. The time alone won’t tell you which venue she means.
 
-**C.** The man asks Martine about calls *pour moi*, for him. **Mr Dupont is the one who phoned, and *veut vous voir* tells us he wanted to see the man asking.** Martine has an incoming message for him.
+**C.** She asks for *deux places pour le film*, two tickets for a film. **A film is what you go to see at the cinema.** *Neige éternelle* is its title.
 
-**D.** An appointment might have been made by phone, but Martine only mentions the booking. She doesn’t report a call from Mr Posé.
+**D.** For a play you’d expect *une pièce*. The woman tells us the type of show just before giving its title.
 
 </details>
 
@@ -2120,54 +2023,52 @@ D. You have an appointment with Mr Posé.
 
 | Français | English in context |
 | --- | --- |
-| il y a eu | there was, there were |
-| un appel | a phone call |
-| être en panne | to be out of order |
-| appeler quelqu’un | to call someone |
-| passer prendre | to stop by to pick up |
-| un dossier | a file |
-| téléphoner | to phone |
-| avoir rendez-vous | to have an appointment |
+| je voudrais | I’d like |
+| réserver | to book |
+| une place | a seat or ticket |
+| un film | a movie |
+| la neige | snow |
+| à vingt heures | at 8 p.m. |
 
 ### Listening strategies
 
-**Track the subject, not just the phone word.** Compare *j’ai appelé* with *Monsieur Dupont a téléphoné*. Who picked up the phone to make each call?
+**Put a blank after *pour*.** “Two tickets for ___.” Listen for the first noun in the gap, before you try to work out the title.
 
-**Translate the change of viewpoint.** The man says *pour moi*. In Martine’s reply, that same man becomes *vous*. Listen for what the caller wants from *vous*.
+**Sort the three details.** *Deux* tells you how many, *vingt heures* tells you when and *le film* tells you what. Which one lets you answer *où*?
 
-## Test 40 · Q10 — Une sortie cet après-midi
+## Test 40 · Q10 — Le repas de Yacine
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Question 10.** Si tu veux, je t’emmène à la piscine cet après-midi. Qu’est-ce que tu en penses ?
+**Question 10.** Bonjour Yacine, tu manges au lycée aujourd’hui ?
 
 **Propositions à l’oral :**
 
-A. J’ai cassé ma raquette.
+A. Oui, j’adore les légumes.
 
-B. J’ai oublié mon ballon.
+B. Oui, je peux dîner avec toi.
 
-C. J’ai perdu mon maillot.
+C. Oui, je préfère manger chez moi.
 
-D. J’ai trouvé mes chaussures.
+D. Oui, je vais à la cantine.
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Question 10.** I can take you to the pool this afternoon if you like. What do you think?
+**Question 10.** Hi Yacine, are you eating at school today?
 
 **Spoken replies:**
 
-A. I’ve broken my racket.
+A. Yes, I love vegetables.
 
-B. I forgot my ball.
+B. Yes, I can have dinner with you.
 
-C. I’ve lost my swimsuit.
+C. Yes, I prefer to eat at home.
 
-D. I’ve found my shoes.
+D. Yes, I’m going to the school cafeteria.
 
 </details>
 
@@ -2176,20 +2077,20 @@ D. I’ve found my shoes.
 
 | | Français | English |
 | --- | --- | --- |
-| A | J’ai cassé ma raquette. | I’ve broken my racket. |
-| B | J’ai oublié mon ballon. | I forgot my ball. |
-| C | J’ai perdu mon maillot. | I’ve lost my swimsuit. |
-| D | J’ai trouvé mes chaussures. | I’ve found my shoes. |
+| A | Oui, j’adore les légumes. | Yes, I love vegetables. |
+| B | Oui, je peux dîner avec toi. | Yes, I can have dinner with you. |
+| C | Oui, je préfère manger chez moi. | Yes, I prefer to eat at home. |
+| D | Oui, je vais à la cantine. | Yes, I’m going to the school cafeteria. |
 
-**Answer: C**
+**Answer: D**
 
-**A.** That’s a good reason to turn down a game of tennis. You won’t need a racket to swim.
+**A.** That tells us what Yacine likes to eat. He could eat vegetables at home or at school.
 
-**B.** A ball could be useful for a game in the water, but the invitation is simply to go to the pool. Nobody’s proposed a ball game.
+**B.** That accepts an invitation to share dinner. Nobody has asked him to eat with them.
 
-**C.** The invitation is to *la piscine*, so *mon maillot* means “my swimsuit.” **Losing the very thing you’d wear to swim explains why you might not be able to go.** It’s an indirect answer to the invitation.
+**C.** *Chez moi* puts him at home. After *oui*, you expect him to confirm that he’s eating at school today.
 
-**D.** That solves a problem with getting dressed or going out. It doesn’t say anything specific about being ready to swim.
+**D.** *Tu manges au lycée ?* asks whether Yacine will eat at school. *La cantine* is the school cafeteria, so **going there for lunch confirms that he’s staying at school to eat.**
 
 </details>
 
@@ -2197,58 +2098,52 @@ D. I’ve found my shoes.
 
 | Français | English in context |
 | --- | --- |
-| si tu veux | if you like |
-| emmener quelqu’un | to take someone along |
-| la piscine | the swimming pool |
-| qu’est-ce que tu en penses ? | what do you think of that? |
-| casser | to break |
-| oublier | to forget |
-| perdre | to lose |
-| un maillot de bain | a swimsuit |
+| un lycée | a high school |
+| manger au lycée | to eat at school |
+| les légumes | vegetables |
+| dîner | to have dinner |
+| chez moi | at my place |
+| la cantine | the school cafeteria |
 
 ### Listening strategies
 
-**Pack for the outing.** Pause at *piscine*. Name one thing you’d put in your bag. Listen for its short name, *maillot*, without *de bain*.
+**Cover the four yeses.** Repeat only the rest of each reply. Which line could you use to tell a friend where to find Yacine at lunchtime?
 
-**Supply an unspoken *mais*.** Try *J’aimerais bien, mais…* before each reply. Which one explains a problem with this particular invitation?
+**Swap one phrase in the question.** If you heard *Tu manges chez toi ?*, which location would now make sense? Listen for the difference between a meal and the place you have it.
 
-## Test 40 · Q9 — À la carte
+## Test 40 · Q9 — Les vacances de Sylvie
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Serveur :** Vous avez choisi ?
-
-**Question 9.** Non. Qu’est-ce que vous me conseillez ?
+**Question 9.** Salut Sylvie, ça va ? T’as l’air fatiguée. Quand est-ce que tu pars en vacances ?
 
 **Propositions à l’oral :**
 
-A. C’est au fond, à droite.
+A. J’ai mon vol mardi prochain.
 
-B. Le poisson est très bon.
+B. Je reste cinq jours sur place.
 
-C. Nous allons fermer.
+C. Je vais visiter l’Italie.
 
-D. Vous pouvez réserver.
+D. Je voyage avec mes collègues.
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Waiter:** Have you decided?
-
-**Question 9.** No. What do you recommend?
+**Question 9.** Hi Sylvie, how are you? You look tired. When are you leaving for your holiday?
 
 **Spoken replies:**
 
-A. It’s at the back, on the right.
+A. My flight is next Tuesday.
 
-B. The fish is very good.
+B. I’m staying there for five days.
 
-C. We’re about to close.
+C. I’m going to visit Italy.
 
-D. You can make a reservation.
+D. I’m travelling with my colleagues.
 
 </details>
 
@@ -2257,20 +2152,20 @@ D. You can make a reservation.
 
 | | Français | English |
 | --- | --- | --- |
-| A | C’est au fond, à droite. | It’s at the back, on the right. |
-| B | Le poisson est très bon. | The fish is very good. |
-| C | Nous allons fermer. | We’re about to close. |
-| D | Vous pouvez réserver. | You can make a reservation. |
+| A | J’ai mon vol mardi prochain. | My flight is next Tuesday. |
+| B | Je reste cinq jours sur place. | I’m staying there for five days. |
+| C | Je vais visiter l’Italie. | I’m going to visit Italy. |
+| D | Je voyage avec mes collègues. | I’m travelling with my colleagues. |
 
-**Answer: B**
+**Answer: A**
 
-**A.** *Au fond, à droite* would help someone find the washroom or a table. The customer wants help choosing, not directions.
+**A.** *Quand est-ce que tu pars ?* asks when she leaves. **Her flight is next Tuesday, so *mardi prochain* gives the departure day** even though she never repeats *je pars*.
 
-**B.** The diner hasn’t picked a dish and asks *Qu’est-ce que vous me conseillez ?* By naming the fish and saying it’s very good, **the waiter is recommending something she can order**.
+**B.** *Cinq jours* tells you how long she’ll be there. You’d still have no idea which day she leaves.
 
-**C.** That might hurry her along. It gives her no reason to choose one dish over another.
+**C.** That’s a destination. It would answer *Où est-ce que tu vas ?*
 
-**D.** Booking a table comes before sitting down to choose a meal. The waiter has already asked whether she’s decided.
+**D.** This tells you who’s coming along. The question you’d need for that is *Avec qui ?*
 
 </details>
 
@@ -2278,53 +2173,53 @@ D. You can make a reservation.
 
 | Français | English in context |
 | --- | --- |
-| choisir | to choose |
-| vous avez choisi ? | have you decided? |
-| conseiller quelque chose | to recommend something |
-| le poisson | fish |
-| au fond | at the back |
-| nous allons fermer | we’re about to close |
-| réserver | to book |
+| avoir l’air | to look, seem |
+| fatiguée | tired |
+| quand est-ce que… ? | when…? |
+| partir en vacances | to go away on holiday |
+| un vol | a flight |
+| mardi prochain | next Tuesday |
+| sur place | there, at the destination |
 
 ### Listening strategies
 
-**Hear the two voices before A.** The first asks whether the second has chosen. The second says no and asks a question back. Now it’s the first person’s turn again.
+**Wait for the question after the greeting.** You hear *ça va ?* first, but Sylvie’s friend goes on to ask for a specific detail. Catch *quand* and the verb that follows it.
 
-**Try a longer version.** Say *Je vous conseille le poisson, il est très bon.* Drop the first half. You can still hear a recommendation in the waiter’s opinion.
+**Try putting each time expression on a ticket.** A departure field needs a day. “Five days” might fit an itinerary, but could you use it to know when to be at the airport?
 
-## Test 40 · Q8 — Le cadeau d’anniversaire
+## Test 40 · Q8 — Une proposition pour dimanche
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Question 8.** Qu’est-ce que tu as reçu pour ton anniversaire ?
+**Question 8.** Dimanche, il fera beau. J’aimerais bien faire un peu de sport. Tu veux faire du vélo avec moi ?
 
 **Propositions à l’oral :**
 
-A. Un ami pour le déjeuner.
+A. Attends, je prends mes lunettes de soleil.
 
-B. Un certificat médical.
+B. Bonne idée, on pourra aller en forêt.
 
-C. Un ordre de mission.
+C. C’est d’accord, j’arrive tout de suite.
 
-D. Un téléphone portable.
+D. Quel dommage ! Demain c’est fermé !
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Question 8.** What did you get for your birthday?
+**Question 8.** It’ll be nice on Sunday. I’d like to get some exercise. Do you want to go cycling with me?
 
 **Spoken replies:**
 
-A. A friend over for lunch.
+A. Hang on, I’ll get my sunglasses.
 
-B. A medical certificate.
+B. Good idea, we could go to the forest.
 
-C. A work travel authorization.
+C. All right, I’m coming right now.
 
-D. A mobile phone.
+D. What a shame! It’s closed tomorrow!
 
 </details>
 
@@ -2333,20 +2228,20 @@ D. A mobile phone.
 
 | | Français | English |
 | --- | --- | --- |
-| A | Un ami pour le déjeuner. | A friend over for lunch. |
-| B | Un certificat médical. | A medical certificate. |
-| C | Un ordre de mission. | A work travel authorization. |
-| D | Un téléphone portable. | A mobile phone. |
+| A | Attends, je prends mes lunettes de soleil. | Hang on, I’ll get my sunglasses. |
+| B | Bonne idée, on pourra aller en forêt. | Good idea, we could go to the forest. |
+| C | C’est d’accord, j’arrive tout de suite. | All right, I’m coming right now. |
+| D | Quel dommage ! Demain c’est fermé ! | What a shame! It’s closed tomorrow! |
 
-**Answer: D**
+**Answer: B**
 
-**A.** You can *recevoir un ami* in the sense of having a friend over. That would tell us **who** came to lunch, rather than **what** you got as a gift.
+**A.** The sunshine fits, but *attends, je prends…* sounds like someone getting ready to leave right now.
 
-**B.** You might receive one from a doctor after an appointment. There’s no medical reason in the question, just a birthday.
+**B.** The invitation is to go cycling on Sunday. *Bonne idée* accepts it, and *on pourra aller en forêt* means “we could go to the forest.” **The friend suggests a place for their ride and keeps it in the future**, just as the invitation does.
 
-**C.** An employer might issue an *ordre de mission* before a business trip. That’s paperwork for a job.
+**C.** *C’est d’accord* sounds promising. Then *tout de suite* moves the meeting to right now, although the invitation is for Sunday.
 
-**D.** *Pour ton anniversaire* tells you how to understand *reçu*: someone gave you a present. **A mobile phone is something you might unwrap and name when a friend asks what you got.**
+**D.** The invitation is to go cycling. No particular venue with opening hours has been mentioned.
 
 </details>
 
@@ -2354,53 +2249,54 @@ D. A mobile phone.
 
 | Français | English in context |
 | --- | --- |
-| recevoir | to receive or to host |
-| tu as reçu | you got |
-| un anniversaire | a birthday here |
-| recevoir un ami | to have a friend over |
-| un certificat médical | a medical certificate |
-| un ordre de mission | an official work assignment or travel order |
-| un téléphone portable | a mobile phone |
+| il fera beau | the weather will be nice |
+| faire du vélo | to go cycling |
+| attends | hang on |
+| des lunettes de soleil | sunglasses |
+| on pourra | we’ll be able to |
+| en forêt | in the woods |
+| tout de suite | right away |
+| quel dommage ! | what a shame! |
 
 ### Listening strategies
 
-**Try two questions with *recevoir*.** *Qui as-tu reçu à déjeuner ?* calls for a guest. *Qu’est-ce que tu as reçu pour ton anniversaire ?* calls for a gift. Hear the difference at the beginning and the end.
+**Pair the two future forms.** Say *il fera beau* and *on pourra aller…* together. The first makes a prediction and the second builds a plan around it.
 
-**Let the occasion narrow the list.** A document can arrive in the mail just as easily as a phone. Picture someone handing it to you and saying *Joyeux anniversaire !*
+**Hear the end of the yes.** Both *bonne idée* and *c’est d’accord* can accept an invitation. Which ending leaves the bikes in the garage until Sunday?
 
-## Test 40 · Q7 — L’heure de la réunion
+## Test 40 · Q7 — Les cinq ans de mon neveu
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Question 7.** À quelle heure est la réunion ?
+**Question 7.** Mon neveu vient d’avoir cinq ans. Quel cadeau est-ce que je peux lui offrir ?
 
 **Propositions à l’oral :**
 
-A. À 14 h 30.
+A. Ce jouet est beaucoup trop cher.
 
-B. Avec le directeur.
+B. C’est un très joli prénom.
 
-C. Dans la salle numéro 12.
+C. Pose la question à ses parents.
 
-D. Pour mercredi.
+D. Pourquoi pas, c’est une bonne idée.
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Question 7.** What time is the meeting?
+**Question 7.** My nephew just turned five. What can I give him as a present?
 
 **Spoken replies:**
 
-A. At 2:30 p.m.
+A. That toy is far too expensive.
 
-B. With the director.
+B. That’s a very nice first name.
 
-C. In room 12.
+C. Ask his parents.
 
-D. For Wednesday.
+D. Why not? That’s a good idea.
 
 </details>
 
@@ -2409,20 +2305,20 @@ D. For Wednesday.
 
 | | Français | English |
 | --- | --- | --- |
-| A | À 14 h 30. | At 2:30 p.m. |
-| B | Avec le directeur. | With the director. |
-| C | Dans la salle numéro 12. | In room 12. |
-| D | Pour mercredi. | For Wednesday. |
+| A | Ce jouet est beaucoup trop cher. | That toy is far too expensive. |
+| B | C’est un très joli prénom. | That’s a very nice first name. |
+| C | Pose la question à ses parents. | Ask his parents. |
+| D | Pourquoi pas, c’est une bonne idée. | Why not? That’s a good idea. |
 
-**Answer: A**
+**Answer: C**
 
-**A.** *À quelle heure* asks for a time on the clock. **In *quatorze heures trente*, fourteen is the hour and thirty is the number of minutes past it.** That puts the meeting at 2:30 p.m.
+**A.** *Ce jouet* assumes there’s a particular toy to discuss. All we know so far is the child’s age.
 
-**B.** *Avec* introduces the person attending. Knowing who will be there doesn’t tell you when to arrive.
+**B.** *Mon neveu* tells you how the child is related to the speaker. We haven’t heard his name.
 
-**C.** Twelve could be an hour, but the words *salle numéro* make it a room number.
+**C.** *Quel cadeau… ?* means the speaker hasn’t picked a present yet. **Asking the boy’s parents is a practical way to find out what he’d like.** The reply gives useful advice without naming a toy.
 
-**D.** Wednesday gives you the day. You still need an hour to know whether to turn up in the morning or the afternoon.
+**D.** You could say that after someone proposes a specific present. Here they’re still asking you for ideas.
 
 </details>
 
@@ -2430,26 +2326,259 @@ D. For Wednesday.
 
 | Français | English in context |
 | --- | --- |
-| à quelle heure ? | at what time? |
-| une réunion | a meeting |
-| quatorze heures trente | 2:30 p.m. |
-| avec qui ? | with whom? |
-| le directeur | the director |
-| la salle numéro douze | room twelve |
-| mercredi | Wednesday |
+| un neveu | a nephew |
+| venir de faire quelque chose | to have just done something |
+| avoir cinq ans | to be five years old |
+| offrir un cadeau | to give a present |
+| un jouet | a toy |
+| un prénom | a first name |
+| poser la question à | to ask someone the question |
 
 ### Listening strategies
 
-**Fill in a calendar entry.** Put Wednesday under “day,” the director under “people” and room 12 under “place.” What’s left for “start time”?
+**Check what *ce* or *c’* would point to.** Could you point to the toy, repeat the name or describe the idea after hearing just the opening? Don’t supply a missing suggestion yourself.
 
-**Listen on both sides of a number.** *Numéro* comes before *douze*. *Heures* comes after *quatorze*. Those neighbours tell you what the number measures.
+**Trace the two pronouns.** *Lui* is the child who’ll get the present. *Ses* points to that same child in *ses parents*. Who probably knows him well enough to help?
 
-## Test 40 · Q6 — La porte
+## Test 40 · Q6 — Une table pour deux à midi
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Question 6.** Vous pouvez fermer la porte, s’il vous plaît ?
+**Question 6.** J’ai trouvé un nouveau restaurant. On réserve une table pour deux à midi ? Tu es d’accord ?
+
+**Propositions à l’oral :**
+
+A. Désolé, je mange avec mes collègues.
+
+B. Désolé, je ne peux pas t’aider.
+
+C. Désolé, je préfère le menu à 18 euros.
+
+D. Désolé, je te réponds dans la soirée.
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Question 6.** I’ve found a new restaurant. Shall we book a table for two at noon? Does that work for you?
+
+**Spoken replies:**
+
+A. Sorry, I’m eating with my colleagues.
+
+B. Sorry, I can’t help you.
+
+C. Sorry, I prefer the €18 set menu.
+
+D. Sorry, I’ll get back to you this evening.
+
+</details>
+
+<details markdown="1">
+<summary>Q6 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Désolé, je mange avec mes collègues. | Sorry, I’m eating with my colleagues. |
+| B | Désolé, je ne peux pas t’aider. | Sorry, I can’t help you. |
+| C | Désolé, je préfère le menu à 18 euros. | Sorry, I prefer the €18 set menu. |
+| D | Désolé, je te réponds dans la soirée. | Sorry, I’ll get back to you this evening. |
+
+**Answer: A**
+
+**A.** The speaker wants to know whether to book lunch for the two of them. *Je mange avec mes collègues* means **the friend already has lunch plans with other people**. That’s a clear reason to say no to the booking.
+
+**B.** The speaker wants company at lunch, not help with a task.
+
+**C.** They’re deciding whether to meet, not which menu to order. No one has suggested a different price.
+
+**D.** That might work for lunch on a later date, but no later day is mentioned. It leaves the invitation unanswered for now.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| on réserve… ? | shall we book…? |
+| une table pour deux | a table for two |
+| à midi | at noon |
+| tu es d’accord ? | does that work for you? |
+| un collègue | a colleague |
+| un menu | a set meal here |
+| dans la soirée | sometime this evening |
+
+### Listening strategies
+
+**Skip *désolé* on the second listen.** All four people sound apologetic. What does each one say immediately afterwards? Listen for an existing plan that conflicts with lunch.
+
+**Imagine the restaurant is on the other line.** Do you book for two or not? A reply can settle that question without ever using the word *non*.
+
+## Test 40 · Q5 — La consultation de M. Moulin
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**M. Moulin :** Bonjour, docteur.
+
+**Question 5.** Bonjour, monsieur Moulin. Asseyez-vous. Quel est le problème ?
+
+**Propositions à l’oral :**
+
+A. Il fait très chaud.
+
+B. J’ai mal au ventre.
+
+C. Je cherche mes clés.
+
+D. Mon téléphone est cassé.
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Mr Moulin:** Hello, doctor.
+
+**Question 5.** Hello, Mr Moulin. Have a seat. What’s the problem?
+
+**Spoken replies:**
+
+A. It’s very hot.
+
+B. I have a stomach ache.
+
+C. I’m looking for my keys.
+
+D. My phone is broken.
+
+</details>
+
+<details markdown="1">
+<summary>Q5 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Il fait très chaud. | It’s very hot. |
+| B | J’ai mal au ventre. | I have a stomach ache. |
+| C | Je cherche mes clés. | I’m looking for my keys. |
+| D | Mon téléphone est cassé. | My phone is broken. |
+
+**Answer: B**
+
+**A.** *Il fait chaud* describes the temperature around you. If Mr Moulin felt hot himself, you’d expect *j’ai chaud*.
+
+**B.** Mr Moulin greets a doctor, who asks what’s wrong. *J’ai mal au ventre* tells the doctor **he’s in pain and it’s his stomach that hurts**. That’s a symptom the doctor can investigate.
+
+**C.** Mislaid keys are a problem, but finding them wouldn’t explain why Mr Moulin has come to see a doctor.
+
+**D.** That would tell a repair technician what to look at. It doesn’t give the doctor a reason for the visit.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| un docteur | a doctor |
+| asseyez-vous | have a seat |
+| quel est le problème ? | what’s wrong? |
+| j’ai mal à… | my… hurts |
+| le ventre | the stomach, belly |
+| il fait chaud | it’s hot out |
+| être cassé | to be broken |
+
+### Listening strategies
+
+**Keep the greeting.** Without *docteur*, a broken phone and missing keys could both answer “What’s the problem?” That one word tells you which kind of trouble matters here.
+
+**Try pointing as you listen.** *J’ai mal au dos* would make you point to your back. *J’ai mal à la tête* would make you point to your head. Where would you point for *au ventre*?
+
+## Test 40 · Q4 — À la recherche de la mairie
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Question 4.** Excusez-moi, je suis perdue. Je veux aller à la mairie.
+
+**Propositions à l’oral :**
+
+A. Oui, allez-y ! C’est ouvert maintenant.
+
+B. Oui, attendez, elle va bientôt arriver.
+
+C. Oui, cherchez dans la bibliothèque.
+
+D. Oui, prenez la première rue à droite.
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+**Question 4.** Excuse me, I’m lost. I want to get to town hall.
+
+**Spoken replies:**
+
+A. Yes, go ahead! It’s open now.
+
+B. Yes, wait, she’ll be here soon.
+
+C. Yes, look in the library.
+
+D. Yes, take the first street on the right.
+
+</details>
+
+<details markdown="1">
+<summary>Q4 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Oui, allez-y ! C’est ouvert maintenant. | Yes, go ahead! It’s open now. |
+| B | Oui, attendez, elle va bientôt arriver. | Yes, wait, she’ll be here soon. |
+| C | Oui, cherchez dans la bibliothèque. | Yes, look in the library. |
+| D | Oui, prenez la première rue à droite. | Yes, take the first street on the right. |
+
+**Answer: D**
+
+**A.** The building may be open, but *allez-y* leaves her with the same problem: she doesn’t know which way to go.
+
+**B.** This would make sense if the woman were waiting for someone. *La mairie* is a building she’s trying to reach.
+
+**C.** That tells her where to search inside a building. She needs a route to town hall.
+
+**D.** *Je suis perdue* means “I’m lost.” She knows her destination but needs directions. **Taking the first street on the right gives her the next turn to make** on the way to town hall.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| excusez-moi | excuse me |
+| être perdu | to be lost |
+| la mairie | town hall |
+| allez-y | go ahead |
+| attendez | wait |
+| une bibliothèque | a library |
+| prendre la première rue | to take the first street |
+| à droite | on the right |
+
+### Listening strategies
+
+**Supply the unspoken question.** She never says *Comment y aller ?* But once you put “I’m lost” next to “I want to go to town hall,” what would you ask a passer-by?
+
+**Trace the reply with a finger.** Can you draw a turn on an imaginary map? Listen for the street number in the sequence and the direction, not just a verb that means “go.”
+
+## Test 40 · Q3 — Une demande à la porte
+
+<details lang="fr" markdown="1">
+<summary>Transcription française</summary>
+
+**Question 3.** Vous pouvez fermer la porte, s’il vous plaît ?
 
 **Propositions à l’oral :**
 
@@ -2466,7 +2595,7 @@ D. Merci bien.
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Question 6.** Could you close the door, please?
+**Question 3.** Could you close the door, please?
 
 **Spoken replies:**
 
@@ -2481,7 +2610,7 @@ D. Thanks very much.
 </details>
 
 <details markdown="1">
-<summary>Q6 · Choices & answer</summary>
+<summary>Q3 · Choices & answer</summary>
 
 | | Français | English |
 | --- | --- | --- |
@@ -2492,13 +2621,13 @@ D. Thanks very much.
 
 **Answer: A**
 
-**A.** *Vous pouvez… s’il vous plaît ?* is a polite way to ask someone to do something. **By saying *Bien sûr*, you agree to close the door.** It’s like saying “Of course I will.”
+**A.** *Vous pouvez fermer la porte, s’il vous plaît ?* is a polite request to close the door. **Saying *bien sûr*, “of course,” lets the person know you’re happy to do it.**
 
-**B.** You could agree this way if someone said the door was open. Here they want you to do something about it.
+**B.** You could agree that the door is open. The speaker is asking you to do something about it.
 
-**C.** That answers a question about a habit, such as “Do you often close it?” This is one request, right now.
+**C.** That tells someone how frequently you close the door. They want it closed now.
 
-**D.** This is what the person who asked might say once the door is shut. You’re listening for the other person’s reply first.
+**D.** That’s what the person who asked might say once you’ve shut the door. It doesn’t tell them whether you’ll do it.
 
 </details>
 
@@ -2507,287 +2636,54 @@ D. Thanks very much.
 | Français | English in context |
 | --- | --- |
 | vous pouvez… ? | could you…? |
-| fermer la porte | to close the door |
+| fermer | to close |
+| une porte | a door |
 | s’il vous plaît | please |
 | bien sûr | of course |
 | c’est vrai | that’s true |
-| très souvent | very often |
-| merci bien | thanks very much |
+| souvent | often |
 
 ### Listening strategies
 
-**Listen beyond *pouvez*.** A verb like *fermer* plus *s’il vous plaît* turns a question about ability into a favour. Try hearing it as *Fermez la porte, s’il vous plaît.*
+**Try the line with a gesture.** Imagine someone pointing at an open door as they say *vous pouvez… ?* They aren’t testing your ability to close it. What could you say as you reach for the handle?
 
-**Give the exchange a third line.** Say the request, then *Bien sûr*, then *Merci bien*. Notice how the last line works perfectly once you’ve changed speakers again.
+**Put the thanks in the right place.** Play three turns: request, acceptance, thanks. Which turn are you being asked to supply?
 
-## Test 40 · Q5 — Un mal de gorge
+## Test 40 · Q2 — À l’entrée du restaurant
+
+![Un homme en manteau tient un parapluie et fait face à un serveur. Des tables sont dressées derrière eux.](../../../static/study/images/test-12-q2.png)
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Pharmacien :** Bonjour madame, qu’est-ce qu’il vous arrive ?
-
-**Question 5.** Bonjour, j’ai très mal à la gorge. Est-ce que vous avez quelque chose pour moi ?
+**Question 2.**
 
 **Propositions à l’oral :**
 
-A. Oui, c’est plus difficile.
+A. Bravo au cuisinier. C’est délicieux.
 
-B. Oui, je suis malade aussi.
+B. Je voudrais une table près de la fenêtre.
 
-C. Oui, prenez ce médicament.
+C. Un autre café, s’il vous plaît.
 
-D. Oui, voici votre facture.
+D. Vous pouvez garder la monnaie.
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Pharmacist:** Hello, ma’am. What seems to be the matter?
-
-**Question 5.** Hello, I’ve got a really sore throat. Have you got anything for me?
-
-**Spoken replies:**
-
-A. Yes, it’s more difficult.
-
-B. Yes, I’m sick too.
-
-C. Yes, take this medicine.
-
-D. Yes, here’s your bill.
-
-</details>
-
-<details markdown="1">
-<summary>Q5 · Choices & answer</summary>
-
-| | Français | English |
-| --- | --- | --- |
-| A | Oui, c’est plus difficile. | Yes, it’s more difficult. |
-| B | Oui, je suis malade aussi. | Yes, I’m sick too. |
-| C | Oui, prenez ce médicament. | Yes, take this medicine. |
-| D | Oui, voici votre facture. | Yes, here’s your bill. |
-
-**Answer: C**
-
-**A.** *Plus difficile* compares two levels of difficulty. The woman hasn’t asked how hard something is to do.
-
-**B.** The reply picks up on the illness, but *je… aussi* turns the conversation back to the speaker. The woman still needs something for her throat.
-
-**C.** The woman says her throat really hurts. When she asks for *quelque chose pour moi*, she means something to ease the pain. **Offering her medicine answers that request**, even though she never uses the word *médicament* herself.
-
-**D.** A bill is certainly something you can hand someone. It’s what the customer would ask for when paying, not what she needs to relieve a sore throat.
-
-</details>
-
-### Vocabulary & useful expressions
-
-| Français | English in context |
-| --- | --- |
-| qu’est-ce qu’il vous arrive ? | what’s the matter? |
-| avoir mal à | to have a pain in |
-| la gorge | the throat |
-| quelque chose pour moi | something for me |
-| prenez | take |
-| un médicament | medicine |
-| une facture | a bill |
-
-### Listening strategies
-
-**Complete the vague request.** After *quelque chose*, silently add *pour la gorge*. Try the four replies against that more precise request.
-
-**Keep track of the counter.** The person asking what’s wrong will speak again after the customer. Which reply sounds like that person handing over something useful?
-
-## Test 40 · Q4 — L’examen d’anglais
-
-<details lang="fr" markdown="1">
-<summary>Transcription française</summary>
-
-**Question 4.** Où se passe l’examen d’anglais ?
-
-**Propositions à l’oral :**
-
-A. C’est difficile.
-
-B. C’est en juin.
-
-C. C’est en salle 8.
-
-D. C’est un oral.
-
-</details>
-
-<details lang="en" markdown="1">
-<summary>English translation</summary>
-
-**Question 4.** Where is the English exam taking place?
-
-**Spoken replies:**
-
-A. It’s difficult.
-
-B. It’s in June.
-
-C. It’s in room 8.
-
-D. It’s an oral exam.
-
-</details>
-
-<details markdown="1">
-<summary>Q4 · Choices & answer</summary>
-
-| | Français | English |
-| --- | --- | --- |
-| A | C’est difficile. | It’s difficult. |
-| B | C’est en juin. | It’s in June. |
-| C | C’est en salle 8. | It’s in room 8. |
-| D | C’est un oral. | It’s an oral exam. |
-
-**Answer: C**
-
-**A.** That’s an opinion about the exam. It might answer *C’est comment ?* but you’d still be looking for the room.
-
-**B.** *En juin* tells you which month to mark on your calendar. The first word was *où*, not *quand*.
-
-**C.** *Où se passe l’examen ?* asks where the exam takes place. **A *salle* is a room, so *en salle 8* tells you exactly which door to look for.**
-
-**D.** *Un oral* tells you you’ll be speaking rather than writing. Either kind of exam needs a room.
-
-</details>
-
-### Vocabulary & useful expressions
-
-| Français | English in context |
-| --- | --- |
-| où | where |
-| se passer | to take place |
-| un examen d’anglais | an English exam |
-| en juin | in June |
-| en salle 8 | in room 8 |
-| un oral | an oral exam |
-| un écrit | a written exam |
-
-### Listening strategies
-
-**Answer before the options.** Pause after *où* and picture a map of the school. Now listen for a place you could point to on it.
-
-**Swap a single word.** Ask *Quand se passe l’examen ?* instead. The answer about June suddenly works. Play the original again to hear which question you actually got.
-
-## Test 40 · Q3 — Une robe à essayer
-
-<details lang="fr" markdown="1">
-<summary>Transcription française · consigne adaptée</summary>
-
-**Question 3.** Quelle réplique répond à la demande formulée en A ?
-
-**Propositions à l’oral :**
-
-A. Excusez-moi, je voudrais essayer cette robe. Vous l’avez en taille 42 ?
-
-B. Oui, je vais la chercher.
-
-C. Oui, les soldes ont commencé.
-
-D. Oui, nous acceptons les chèques.
-
-</details>
-
-<details lang="en" markdown="1">
-<summary>English translation · adapted prompt</summary>
-
-**Question 3.** Which reply answers the request in A?
+**Question 2.**
 
 **Spoken options:**
 
-A. Excuse me, I’d like to try on this dress. Do you have it in size 42?
+A. Compliments to the chef. It’s delicious.
 
-B. Yes, I’ll go and get it.
+B. I’d like a table by the window.
 
-C. Yes, the sales have started.
+C. Another coffee, please.
 
-D. Yes, we accept cheques.
-
-</details>
-
-<details markdown="1">
-<summary>Q3 · Choices & answer</summary>
-
-| | Français | English |
-| --- | --- | --- |
-| A | Excusez-moi, je voudrais essayer cette robe. Vous l’avez en taille 42 ? | Excuse me, I’d like to try on this dress. Do you have it in size 42? |
-| B | Oui, je vais la chercher. | Yes, I’ll go and get it. |
-| C | Oui, les soldes ont commencé. | Yes, the sales have started. |
-| D | Oui, nous acceptons les chèques. | Yes, we accept cheques. |
-
-**Answer: B**
-
-**A.** That’s the shopper speaking. She’s just asked about the size. The practice question asks you to find the assistant’s answer.
-
-**B.** The shopper wants to try on a particular dress in size 42. *Oui* confirms the shop has it, and *la* in *je vais la chercher* refers to the dress. **The assistant will fetch the size she needs so she can try it on.**
-
-**C.** A sale would change what the dress costs. It wouldn’t tell her whether there’s one in her size.
-
-**D.** That tells her how she can pay. She hasn’t even tried the dress on yet.
-
-</details>
-
-### Vocabulary & useful expressions
-
-| Français | English in context |
-| --- | --- |
-| je voudrais | I’d like |
-| essayer | to try on here |
-| une robe | a dress |
-| vous l’avez en… ? | do you have it in…? |
-| en taille 42 | in size 42 |
-| aller chercher | to go and get |
-| les soldes | the sales |
-| accepter les chèques | to accept cheques |
-
-### Listening strategies
-
-**Follow the dress through the little words.** First it’s *cette robe*, then *l’* in *vous l’avez*, then *la* in *la chercher*. Say the exchange with *cette robe* in all three places.
-
-**Skip the three yeses.** Listen for what comes after each *oui*. Sort those words into three stages of shopping: finding the item, checking the price and paying.
-
-## Test 40 · Q2 — Chez le médecin
-
-![Un médecin pose son stéthoscope sur le dos d’un patient assis sur une table d’examen, le torse nu.](../../../static/study/images/test-40-q2.png)
-
-<details lang="fr" markdown="1">
-<summary>Transcription française</summary>
-
-**Question 2.** Regardez l’image 2.
-
-**Propositions à l’oral :**
-
-A. Baissez les bras.
-
-B. Enlevez votre pull.
-
-C. Installez-vous.
-
-D. Respirez bien fort.
-
-</details>
-
-<details lang="en" markdown="1">
-<summary>English translation</summary>
-
-**Question 2.** Look at picture 2.
-
-**Spoken options:**
-
-A. Lower your arms.
-
-B. Take off your sweater.
-
-C. Make yourself comfortable.
-
-D. Take a deep breath.
+D. You can keep the change.
 
 </details>
 
@@ -2796,20 +2692,20 @@ D. Take a deep breath.
 
 | | Français | English |
 | --- | --- | --- |
-| A | Baissez les bras. | Lower your arms. |
-| B | Enlevez votre pull. | Take off your sweater. |
-| C | Installez-vous. | Make yourself comfortable. |
-| D | Respirez bien fort. | Take a deep breath. |
+| A | Bravo au cuisinier. C’est délicieux. | Compliments to the chef. It’s delicious. |
+| B | Je voudrais une table près de la fenêtre. | I’d like a table by the window. |
+| C | Un autre café, s’il vous plaît. | Another coffee, please. |
+| D | Vous pouvez garder la monnaie. | You can keep the change. |
 
-**Answer: D**
+**Answer: B**
 
-**A.** The patient’s arms are already down by the sides of the body. There’s no raised arm blocking the examination.
+**A.** You’d say this after tasting the food. The man is still standing in his coat with his umbrella.
 
-**B.** The back is already bare. This instruction would have made sense before the doctor placed the stethoscope there.
+**B.** The guest is still wearing his coat and holding his umbrella as he faces the waiter. He looks as if he’s just arrived. *Je voudrais une table près de la fenêtre* is **a request for a table by the window**, just what he might say before the waiter seats him.
 
-**C.** The patient has already taken a seat on the examination table. The doctor has moved on to listening.
+**C.** *Un autre* means he’s already had at least one. There’s no cup in front of him or other sign of a coffee break.
 
-**D.** The doctor is holding a stethoscope against the patient’s back to listen to the lungs. **Breathing in and out deeply makes those sounds easier to hear.** That’s why the doctor would say *Respirez bien fort* now.
+**D.** This belongs at payment time. We don’t see a bill, cash or a handover of money.
 
 </details>
 
@@ -2817,55 +2713,55 @@ D. Take a deep breath.
 
 | Français | English in context |
 | --- | --- |
-| baisser les bras | to lower your arms here |
-| enlever | to take off |
-| un pull | a sweater |
-| s’installer | to get settled |
-| respirer | to breathe |
-| bien fort | nice and deeply here |
-| un stéthoscope | a stethoscope |
+| bravo au cuisinier | compliments to the chef |
+| délicieux | delicious |
+| je voudrais | I’d like |
+| près de | near, by |
+| une fenêtre | a window |
+| un autre | another |
+| garder la monnaie | to keep the change |
 
 ### Listening strategies
 
-**Put the instructions in order.** Imagine entering the room in a sweater. Which two instructions might you hear before the stethoscope even touches your back?
+**Act out the meal in order.** Ask for a table, taste the food, order another coffee, pay. At which point are you most likely to be facing a waiter with an umbrella still in your hand?
 
-**Listen for the action before the ending.** *Baissez*, *enlevez*, *installez* and *respirez* all end in the same sound. Try to identify each action before you hear the final *-ez*.
+**Listen for words that assume something already happened.** *Délicieux* needs a taste, *autre* needs a first cup and *la monnaie* needs a payment. What could the guest ask for without any of those?
 
-## Test 40 · Q1 — Dans les cuisines du restaurant
+## Test 40 · Q1 — Une place dans le bus
 
-![Dans une cuisine, un homme en costume tend la main vers un cuisinier en toque qui travaille devant les fourneaux.](../../../static/study/images/test-40-q1-serie-43.png)
+![Dans un véhicule de transport en commun, une dame debout tend la main vers le siège libre à côté d’une passagère assise.](../../../static/study/images/test-40-q1.png)
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
 
-**Question 1.** Regardez l’image 1.
+**Question 1.**
 
 **Propositions à l’oral :**
 
-A. Voici Pierre, il décore le restaurant.
+A. Je peux m’asseoir ici ?
 
-B. Voici Pierre, il présente le chef.
+B. Mon chien peut venir avec moi ?
 
-C. Voici Pierre, il prépare le plat.
+C. Quand passe le prochain bus ?
 
-D. Voici Pierre, il prend les commandes.
+D. Vous me donnez un ticket ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-**Question 1.** Look at picture 1.
+**Question 1.**
 
 **Spoken options:**
 
-A. Here’s Pierre. He’s decorating the restaurant.
+A. May I sit here?
 
-B. Here’s Pierre. He’s introducing the chef.
+B. Can my dog come with me?
 
-C. Here’s Pierre. He’s preparing the dish.
+C. When does the next bus come?
 
-D. Here’s Pierre. He’s taking orders.
+D. Can I have a ticket?
 
 </details>
 
@@ -2874,20 +2770,20 @@ D. Here’s Pierre. He’s taking orders.
 
 | | Français | English |
 | --- | --- | --- |
-| A | Voici Pierre, il décore le restaurant. | Here’s Pierre. He’s decorating the restaurant. |
-| B | Voici Pierre, il présente le chef. | Here’s Pierre. He’s introducing the chef. |
-| C | Voici Pierre, il prépare le plat. | Here’s Pierre. He’s preparing the dish. |
-| D | Voici Pierre, il prend les commandes. | Here’s Pierre. He’s taking orders. |
+| A | Je peux m’asseoir ici ? | May I sit here? |
+| B | Mon chien peut venir avec moi ? | Can my dog come with me? |
+| C | Quand passe le prochain bus ? | When does the next bus come? |
+| D | Vous me donnez un ticket ? | Can I have a ticket? |
 
-**Answer: B**
+**Answer: A**
 
-**A.** There are pans on the wall, but Pierre isn’t putting anything up. His open hand points towards a person.
+**A.** The standing woman points to the empty seat beside another passenger. *M’asseoir* means “sit down” and *ici* means “here.” **She’s asking the person beside that seat if she may take it.**
 
-**B.** Pierre is the man in the suit. He faces us and holds out his hand towards the man in the tall chef’s hat, as if to say “Meet our chef.” **That gesture is how you introduce someone:** *il présente le chef*.
+**B.** You hear *peut* again, but the one who needs permission is now a dog. No dog is visible.
 
-**C.** Someone certainly is cooking. Look at whose hands are busy at the stove: they belong to the man in the chef’s hat, not Pierre.
+**C.** This is the sort of thing you’d ask at a stop. The women are already among the seats inside the vehicle.
 
-**D.** A waiter might wear a suit, but there’s no diner telling Pierre what to bring. He’s drawing our attention to his colleague.
+**D.** The woman is gesturing towards a seat beside another passenger. There’s no sign of a ticket changing hands.
 
 </details>
 
@@ -2895,16 +2791,16 @@ D. Here’s Pierre. He’s taking orders.
 
 | Français | English in context |
 | --- | --- |
-| voici | here is, here’s |
-| décorer | to decorate |
-| présenter quelqu’un | to introduce someone |
-| le chef | the head chef here |
-| une toque | a chef’s hat |
-| préparer un plat | to prepare a dish |
-| prendre les commandes | to take orders |
+| je peux… ? | may I…? |
+| s’asseoir | to sit down |
+| ici | here |
+| venir avec moi | to come with me |
+| quand passe… ? | when does… come by? |
+| le prochain bus | the next bus |
+| un ticket | a ticket |
 
 ### Listening strategies
 
-**Keep one finger on Pierre.** Every sentence starts with the same name. When you hear *il*, keep looking at the man in the suit, even when the next word makes you think of the cook.
+**Let the pointing hand translate *ici*.** Imagine the woman saying only “Here?” Follow her gesture to see what she means. Now listen for the action that fits that spot.
 
-**Act out the verbs.** Mime stirring a pan, jotting down an order and introducing a friend. Which movement leaves your palm open towards the other person?
+**Compare *je peux* with *mon chien peut*.** *Peux* and *peut* sound alike. Listen just before the verb to find out who would be doing the action.

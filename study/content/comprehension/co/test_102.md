@@ -1,4 +1,4 @@
-# TCF Canada · Compréhension orale · Test 43
+# TCF Canada · Compréhension orale · Test 102
 
 **39 of 39 reviewed** · Q1–Q39 · Série 42
 
@@ -49,7 +49,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 </details>
 
-## Test 43 · Quick review
+## Test 102 · Quick review
 
 <details markdown="1">
 <summary>Review the listening clues by question</summary>
@@ -98,7 +98,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 </details>
 
-## Test 43 · Q39 — Quand les recruteurs se mettent au jeu
+## Test 102 · Q39 — Quand les recruteurs se mettent au jeu
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -169,7 +169,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Try the comparison without the game.** Finish “At work, when things change suddenly, they need someone who can…” Which ending comes from the speaker’s comparison with a job rather than from the rules of the game?
 
-## Test 43 · Q38 — Jeanne et les ciseaux
+## Test 102 · Q38 — Jeanne et les ciseaux
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -247,7 +247,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Collect the different words for that skill.** Jeanne says *être plus malin*. The guest talks about *un pouvoir d’adaptation* and staying alert. What would you call someone who can usually find a way round a problem?
 
-## Test 43 · Q37 — Les faits divers à la une
+## Test 102 · Q37 — Les faits divers à la une
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -318,7 +318,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Let the speaker explain his own wordplay.** *Diversion*, *divertir* and *détourner* sound related. Wait for *non pas… mais…*. He rejects the idea of entertaining people and tells you what the news distracts them from instead.
 
-## Test 43 · Q36 — Jacques Ferrier imagine la ville de demain
+## Test 102 · Q36 — Jacques Ferrier imagine la ville de demain
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -389,7 +389,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Count the three *il faut* phrases.** Change how we see the city. Stop drawing it on a grid. Design it differently. What single recommendation would cover all three?
 
-## Test 43 · Q35 — Les zones mortes dans les océans
+## Test 102 · Q35 — Les zones mortes dans les océans
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -450,7 +450,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Keep *obligatoirement* in the sentence.** “It isn’t necessarily bad” is different from “It’s harmless.” Listen to the last sentence for what would settle the matter for him.
 
-## Test 43 · Q34 — Les congés et les horaires au Canada
+## Test 102 · Q34 — Les congés et les horaires au Canada
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -521,7 +521,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Start a fresh line at *jours fériés*.** Eight and eleven belong together. When the percentage comes, listen back for the noun just before *sont payées*. Which hours earn that extra pay?
 
-## Test 43 · Q33 — Le temps d’une marche
+## Test 102 · Q33 — Le temps d’une marche
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -587,7 +587,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Picture the walk without adding a landscape.** If you imagined a forest, try the passage again on a quiet street. Would her point about uninterrupted time still work?
 
-## Test 43 · Q32 — Après le travail, au bord du canal
+## Test 102 · Q32 — Après le travail, au bord du canal
 
 <details lang="fr" markdown="1">
 <summary>Transcription française · fin reconstituée</summary>
@@ -648,7 +648,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Make the last sentence a budget question.** What can’t everyone afford? A trip out of Paris. Where would a free alternative have to be?
 
-## Test 43 · Q31 — La première observation d’un trou noir
+## Test 102 · Q31 — La première observation d’un trou noir
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -717,7 +717,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Match the noun to the verb.** The guest says *une confirmation*. Say it back as *cela confirme…* and finish the sentence with the older idea he’s just mentioned.
 
-## Test 43 · Q30 — Le premier film derrière la caméra
+## Test 102 · Q30 — Le premier film derrière la caméra
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -791,7 +791,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Listen for the two things he tells himself.** Compare *je le ferai demain* with *j’aurais pu mourir*. Which thought explains the delay, and which one finally gets him moving?
 
-## Test 43 · Q29 — Ce que renferme la glace
+## Test 102 · Q29 — Ce que renferme la glace
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -873,7 +873,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Compare the two scenarios.** After *dans le meilleur des cas*, what would we lose? After *dans le pire des cas*, what might get out? Keep *pourrait* in your own summary even if the closest choice leaves it out.
 
-## Test 43 · Q28 — Un premier emploi au Québec
+## Test 102 · Q28 — Un premier emploi au Québec
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -941,7 +941,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Now listen inside the quotation.** The words after *mais* tell you what could make a step down in responsibility worthwhile.
 
-## Test 43 · Q27 — Avant le lancement d’un produit
+## Test 102 · Q27 — Avant le lancement d’un produit
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1005,7 +1005,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Listen for the shift in time.** *Après deux ans* looks back. *Nous allons* and *vous devrez* point forward. Decide whether the speaker is looking back at finished work or preparing people for what’s next.
 
-## Test 43 · Q26 — Comment se démarquer en entretien
+## Test 102 · Q26 — Comment se démarquer en entretien
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1079,7 +1079,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Listen for the difference between *à l’aise* and *désinvolte*.** Both might sound like “relaxed” in English. The words *mais sans* (“but without”) draw the line: look comfortable, but don’t look like you couldn’t care less. That contrast tells you the advice is about **attitude**.
 
-## Test 43 · Q25 — Les Français et les courts séjours
+## Test 102 · Q25 — Les Français et les courts séjours
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1148,7 +1148,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Give *moins* and *plus* a partner.** Ask *Combien de temps ?* (How long?) → *moins longtemps*. Then ask *À quelle fréquence ?* (How often?) → *plus souvent*. Imagine swapping one two-week holiday for several weekend trips. You go away more often, but each trip is shorter.
 
-## Test 43 · Q24 — Le bilan de Gérard
+## Test 102 · Q24 — Le bilan de Gérard
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1218,7 +1218,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Watch the meaning of *foyer*.** It can mean a home. Gérard already has a house, so ask yourself who he would have liked to share it with. That gives the expression its meaning here.
 
-## Test 43 · Q23 — Retrouver un vélo volé
+## Test 102 · Q23 — Retrouver un vélo volé
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1288,7 +1288,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Wait for the explanation after *tracker*.** *Cette innovation qui permet de…* is a promise that the next verb will tell you the invention’s job. Catch the verb and the thing it acts on together.
 
-## Test 43 · Q22 — Un week-end à la montagne sous la pluie
+## Test 102 · Q22 — Un week-end à la montagne sous la pluie
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1361,7 +1361,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Separate what happened from what might have happened.** *On a sorti les dominos* is what they did. *On aurait pu faire ça chez nous* is Nathalie imagining a cheaper alternative. Don’t turn “could have” into “did.”
 
-## Test 43 · Q21 — Un documentaire en Gaspésie
+## Test 102 · Q21 — Un documentaire en Gaspésie
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1438,7 +1438,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Keep the plans at different stages.** *Est parti* is a departure that’s already happened. *J’aimerais bien* and *je lui demanderai si…* describe a wish and a next step. The second trip is still a possibility.
 
-## Test 43 · Q20 — Donner vie aux vieilles photos
+## Test 102 · Q20 — Donner vie aux vieilles photos
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1504,7 +1504,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Listen for three versions of the same promise.** First comes *donner vie*, then people *s’animent*, then the picture is *animée*. If the site name goes by too quickly, those three clues still tell you what it does.
 
-## Test 43 · Q19 — Donner un coup de main en classe
+## Test 102 · Q19 — Donner un coup de main en classe
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1569,7 +1569,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Listen for *aussi*.** You’d expect the pupil who gets help to benefit. What makes the discovery worth mentioning is the other pupil. Say who that is before you look at the choices.
 
-## Test 43 · Q18 — Le rendez-vous avec Julie
+## Test 102 · Q18 — Le rendez-vous avec Julie
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1639,7 +1639,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Listen for what goes in the diary.** Put down a person, a place and a time. Now underline the words Julie actually used. What did you fill in yourself from the student’s explanation?
 
-## Test 43 · Q17 — Derrière chaque champion
+## Test 102 · Q17 — Derrière chaque champion
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1709,7 +1709,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Ask what *ça* stands for.** Just before *ça permet de…*, you hear a list of things teammates do. Just after it, you hear what becomes possible as a result. Which side explains how to help someone improve?
 
-## Test 43 · Q16 — Les macaronis à sa façon
+## Test 102 · Q16 — Les macaronis à sa façon
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1779,7 +1779,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Let him finish the thought about *al dente*.** At first you hear what other people recommend. Wait for *n’y connaissent rien* before you decide what the cook himself thinks.
 
-## Test 43 · Q15 — Quelques minutes pour un sondage
+## Test 102 · Q15 — Quelques minutes pour un sondage
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1872,7 +1872,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Try a different interviewee.** Someone else could read about football on the bus. If the survey would still work, neither cinema nor the metro can be its main subject.
 
-## Test 43 · Q14 — Une annonce dans le train
+## Test 102 · Q14 — Une annonce dans le train
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1937,7 +1937,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Give *sur* a moment.** A phone number might make you expect a call. Where does the number go? Imagine writing it on a tag, then fastening it to the suitcase.
 
-## Test 43 · Q13 — Le dossier Sanofi
+## Test 102 · Q13 — Le dossier Sanofi
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2018,7 +2018,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Try removing the last negative.** Suppose Sophie had said *la femme de ménage est déjà passée*. Would she still sound so relieved? Think about the one thing a cleaner might have taken away.
 
-## Test 43 · Q12 — Que voir ce soir ?
+## Test 102 · Q12 — Que voir ce soir ?
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2094,7 +2094,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Give *il* a noun.** Try *le film passe* and *le film n’est pas encore sorti*. The same word fits both phrases, even though nobody actually says *film*.
 
-## Test 43 · Q11 — Léo dans sa nouvelle maison
+## Test 102 · Q11 — Léo dans sa nouvelle maison
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2171,7 +2171,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Keep listening after *travailler*.** “I can’t work” is broad. The words after *et* give you a specific part of the job you can match to a choice.
 
-## Test 43 · Q10 — Après l’examen d’histoire
+## Test 102 · Q10 — Après l’examen d’histoire
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2244,7 +2244,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Put events on a short timeline.** Weekend activities first, exam next, result still to come. The question asks what she fears, so which part of the timeline is still uncertain?
 
-## Test 43 · Q9 — Un appel de M. Didier
+## Test 102 · Q9 — Un appel de M. Didier
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2313,7 +2313,7 @@ The Série 42 screen recording has no audio track. The practice readings follow 
 
 **Put a plus sign on your order form.** *Ajouter* gives you the sign and *supplémentaires* confirms it. You don’t need to know how many computers he originally ordered.
 
-## Test 43 · Q8 — Avant de sortir dans le froid
+## Test 102 · Q8 — Avant de sortir dans le froid
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2390,7 +2390,7 @@ D. I’m looking for my scarf.
 
 **Hear the whole verb.** *Il* and *ils* sound alike on their own. Listen for *il neige* (“it’s snowing”) or *ils sont* (“they are”). Which one lets you put *les gants* back in?
 
-## Test 43 · Q7 — Les vacances de Noël
+## Test 102 · Q7 — Les vacances de Noël
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2467,7 +2467,7 @@ D. Great! I know that city well.
 
 **Keep three details in mind.** Try “ski, Christmas, together.” Test *demain*, *neige* and *tout seul* against that little list. Which one fits without adding a new plan?
 
-## Test 43 · Q6 — Un roman policier
+## Test 102 · Q6 — Un roman policier
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2544,7 +2544,7 @@ D. My sister gave it to me.
 
 **Listen for the job behind the verb.** *Écrire* is what an *auteur* does. Try the same trick with *chanter* and *un chanteur* so you’re ready for a reply that changes the word.
 
-## Test 43 · Q5 — Un projet de métier
+## Test 102 · Q5 — Un projet de métier
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2620,7 +2620,7 @@ D. I dream of being a musician.
 
 **Don’t pick a verb just because the tense matches.** *J’aurai* is in the future. *Je rêve* is in the present. You can have a dream **now** about a job you’ll do **later**.
 
-## Test 43 · Q4 — Le dîner est prêt
+## Test 102 · Q4 — Le dîner est prêt
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2697,7 +2697,7 @@ D. I made fries.
 
 **Change the person you’re picturing.** What might you ask the person who ate dinner? What would you ask the cook? Notice how *mangé* and *cuisiné* call for different replies.
 
-## Test 43 · Q3 — La semaine de Stéphane
+## Test 102 · Q3 — La semaine de Stéphane
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2777,9 +2777,9 @@ D. Me, Monday to Friday.
 
 **Count across the week.** A reply can give you two endpoints instead of a number. Tap once for each day from *lundi* through *vendredi*, including both.
 
-## Test 43 · Q2 — À table avec une amie
+## Test 102 · Q2 — À table avec une amie
 
-![Deux femmes consultent la carte à une table de restaurant. Celle de droite montre un plat du doigt.](../../../static/study/images/test-42-q2.png)
+![Deux femmes consultent la carte à une table de restaurant. Celle de droite montre un plat du doigt.](../../../static/study/images/test-101-q2.png)
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2855,9 +2855,9 @@ D. Can you see where I live on this map?
 
 **Catch the food before the place name.** *À la québécoise* can sound like a clue about where they are. Say it after *bœuf*. Now it tells you what kind of dish they’re reading about.
 
-## Test 43 · Q1 — Au comptoir de la boulangerie
+## Test 102 · Q1 — Au comptoir de la boulangerie
 
-![Une boulangère emballe du pain. Devant la caisse, un client s’apprête à payer près du terminal de paiement.](../../../static/study/images/test-43-q1.png)
+![Une boulangère emballe du pain. Devant la caisse, un client s’apprête à payer près du terminal de paiement.](../../../static/study/images/test-102-q1.png)
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>

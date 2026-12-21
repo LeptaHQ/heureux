@@ -192,6 +192,14 @@
               Créer un compte
               {% include "study/shared/partials/ui_icon.html" with name="pen-line" only %}
             </a>
+            <form method="post" action="{% url 'study:custom_tests_publication' %}">
+              {% csrf_token %}
+              <input type="hidden" name="next" value="{% if test.overview_route %}{% url test.overview_route %}{% elif group.custom %}{% url overview_route %}{% else %}{{ request.get_full_path }}{% endif %}">
+              <button type="submit" name="publish" value="{{ nav_custom_published|yesno:'0,1' }}">
+                <span>{{ nav_custom_published|yesno:"Masquer,Publier" }} les tests Custom</span>
+                {% include "study/shared/partials/ui_icon.html" with name=nav_custom_published|yesno:"eye-off,eye" only %}
+              </button>
+            </form>
             {% endif %}
             {% include "study/shared/partials/display_controls.html" with show_reader_settings=True only %}
             <button type="button" data-progress-sounds aria-pressed="true" hidden>

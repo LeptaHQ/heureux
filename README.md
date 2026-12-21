@@ -550,7 +550,13 @@ It keeps CO tests and cards shared with other sources. Run migrations before
 importing new notebooks. With no CE entries, the library shows **Aucun test
 disponible** rather than empty batches.
 
-Tests 1–44 contain 39 reading cards each. To publish another test, add a
+CE and CO each have 40 standard tests. **Custom** tests start at 101 and
+are hidden by default. In the account menu, the administrator can select
+**Publier les tests Custom** or **Masquer les tests Custom** for both modes.
+Content imports preserve that choice.
+
+CE Tests 1–40 and 101–104 contain 39 reading cards each. Tests 101–104 use
+Séries 41–44 respectively. To add another test, create a
 notebook like `ce/test_01.md` under `study/content/comprehension/`
 and register its basename in `tests.json` with `mode: "ecrite"`, a stable slug
 such as `ce-test-1`, its catalogue number, `expected_question_count` (normally
@@ -607,8 +613,9 @@ Test 22 (Série 19), Test 23 (Série 18), Test 24 (Série 17), Test 25 (Série 1
 Test 26 (Série 15), Test 27 (Série 14), Test 28 (Série 13), Test 29 (Série 12),
 Test 30 (Série 11), Test 31 (Série 10), Test 32 (Série 9), Test 33 (Série 8),
 Test 34 (Série 7), Test 35 (Série 5), Test 36 (Série 4), Test 37 (Série 3),
-Test 38 (Série 2), Test 39 (Série 1), Test 40 (Série 43), Test 41 (Série 6),
-Test 42 (Série 41) and Test 43 (Série 42).
+Test 38 (Série 2), Test 39 (Série 1), Test 40 (Série 6) and Tests 101–103
+(Séries 41–43 respectively).
+MP3 filenames use the test and question numbers, e.g. `test-101-q1.mp3`.
 All notebooks run from Q39 to Q1 for review.
 Heureux presents questions, results and bookmarks from Q1 to Q39.
 Keep the original numbers, quick-review rows, numbered prompts, four
@@ -622,15 +629,15 @@ unavailable, Play uses the device voice. Both support speed, pause, restart
 and stop. Speaker labels are displayed but not read aloud. Keep
 editorial notes and fragments after the question out of both transcripts.
 
-For spoken options (Tests 1, 3, 11, 16, 22, 23, 27, 28, 31, 36 and 38 Q1–Q9; Test 2 Q1–Q6 and Q8; Tests 4, 6, 8, 15, 17, 19, 24, 39 and 43 Q1–Q8;
-Tests 5, 20 and 30 Q1–Q6; Tests 7, 13, 14, 21, 26, 34, 37 and 42 Q1–Q7; Tests 9, 10, 12, 18, 25, 29, 32, 33 and 41 Q1–Q10;
-Tests 35 and 40 Q1–Q11), the gold button reads A–D in order.
+For spoken options (Tests 1, 3, 11, 16, 22, 23, 27, 28, 31, 36 and 38 Q1–Q9; Test 2 Q1–Q6 and Q8; Tests 4, 6, 8, 15, 17, 19, 24, 39 and 102 Q1–Q8;
+Tests 5, 20 and 30 Q1–Q6; Tests 7, 13, 14, 21, 26, 34, 37 and 101 Q1–Q7; Tests 9, 10, 12, 18, 25, 29, 32, 33 and 40 Q1–Q10;
+Tests 35 and 103 Q1–Q11), the gold button reads A–D in order.
 The importer checks both languages against the choices table,
 then uses that table alone for playback and correction. Only the letters
 appear on the buttons until correction. The 105 picture questions share
 74 full-colour practice illustrations in `study/static/study/images/`.
 These cover Q1 in Tests 1, 7, 14, 21 and 25, Q1–Q3 in Tests 2, 6,
-8, 28 and 38, Q1, Q2 and Q5 in Test 3, Q1–Q2 in Tests 9, 12, 16, 17, 22, 23, 26, 29, 30, 34, 36, 37, 39, 40, 41, 42 and 43, Q1–Q4 in Tests 10, 18, 24, 27 and 31,
+8, 28 and 38, Q1, Q2 and Q5 in Test 3, Q1–Q2 in Tests 9, 12, 16, 17, 22, 23, 26, 29, 30, 34, 36, 37, 39, 40, 101, 102 and 103, Q1–Q4 in Tests 10, 18, 24, 27 and 31,
 Q1–Q5 in Tests 15 and 33 and Q1–Q8 in Test 35. Test 15 Q3 reuses the winter scene from Test 3 Q2.
 Test 11 Q1 and Test 13 Q2 reuse the market scene from Test 6 Q2.
 Test 13 Q1 reuses the gym reception desk from Test 2 Q1.
@@ -653,23 +660,21 @@ Test 24 Q1, the airport question has no spoken prompt and longer choices C and D
 Test 38 opens with a new post office drawing. Q2 and Q3 reuse the winter
 scene from Test 3 Q2 and the restaurant from Test 12 Q2.
 Test 39 reuses Test 3 Q1’s office and adds a luggage counter in Q2.
-Test 40 Q1 shows Pierre introducing the chef, not washing dishes as in Test 7.
-Its image uses the `-serie-43` suffix because `test-40-q1.png` is the
-birthday picture from Série 40 (Test 1), also used in Tests 20 and 35.
-Q2 shows the same examination as Test 29 Q2. Both start with *Regardez l’image*.
-Test 41 Q1 shows a wider view of the bus from Test 27 Q2. Q2 reuses
+Test 40 Q1 shows a wider view of the bus from Test 27 Q2. Q2 reuses
 the restaurant from Test 12 Q2.
-Test 42 opens with two people sharing an umbrella and two diners looking
+Test 101 opens with two people sharing an umbrella and two diners looking
 at menus. Q3 and Q8 include the narrator’s instructions. Q8 has written
 choices despite the four-proposition label below the transcript.
-Test 43 opens at a bakery. Q2 reuses the restaurant picture from Test 42
+Test 102 opens at a bakery. Q2 reuses the restaurant picture from Test 101
 with different spoken options. The narrator gives instructions in Q3
 and Q9; written choices start at Q9.
+Test 103 Q1 shows Pierre introducing the chef, not washing dishes as in Test 7.
+Q2 shows the same examination as Test 29 Q2. Both start with *Regardez l’image*.
 For Test 4 Q1 and Test 5 Q1–Q4, the scenes are based on the spoken choices
 and answer key because the source did not include the pictures.
 Test 2 Q2–Q3, Test 3 Q1–Q2, Test 15 Q3–Q5, Test 17 Q1–Q2, Test 18 Q1 and Q3,
 Test 19 Q1, Test 23 Q2, Test 26 Q1, Test 27 Q4, Test 31 Q1–Q4, Test 33 Q1–Q5,
-Tests 34–37 Q1–Q2, Test 38 Q1–Q3 and Tests 39 and 41 Q1–Q2 have no spoken prompt, so only A–D play.
+Tests 34–37 Q1–Q2, Test 38 Q1–Q3 and Tests 39 and 40 Q1–Q2 have no spoken prompt, so only A–D play.
 Test 22 Q1 plays the instructions followed directly by A–D. Q3 and Q10
 also keep the narrator’s instructions separate from the conversation.
 Test 9 Q34 uses choices written for the car-sound passage because the
@@ -760,23 +765,23 @@ where the source repeated B as C. Q31 gives a percentage of the bill,
 which none of the choices mentions; the notes explain why C is closest.
 Test 39 Q19 has 50 applicants, not 150 as in Test 30 Q20. Q38 confirms
 *projets miniers* (mining projects) in Test 28 Q38’s report on the Plan Nord.
-Test 40 Q3 follows Test 17 Q3’s adapted prompt because the request has
-no letter on the card. Q38 restores the question about *longévité* in
-Tests 7 and 27. Q39 confirms *Eyrolles* and *je ne serais pas rentrée*
-in Tests 7, 18 and 37.
-Test 41 Q23 confirms *plus bas* in Test 34 Q24. Q26 restores *logé,
+Test 40 Q23 confirms *plus bas* in Test 34 Q24. Q26 restores *logé,
 nourri, blanchi* in Test 8 Q27 and Q39 restores the two clicks in
-Test 10 Q38. In Test 41 Q25, the key gives C, but *économiser les engrais
+Test 10 Q38. In Test 40 Q25, the key gives C, but *économiser les engrais
 chimiques* means using less chemical fertilizer, not necessarily none.
-Test 42 Q17 restores *par un ami de mon père* in Test 2 Q17. Q25 and Q30
+Test 101 Q17 restores *par un ami de mon père* in Test 2 Q17. Q25 and Q30
 clarify *je déteste les conflits* and *on souhaite leur donner* in Test 14.
 Q39 swaps A and B compared with Tests 11, 16 and 23; C is still correct.
-Test 43 Q18 keeps the keyed B but corrects the direction of the visit:
+Test 102 Q18 keeps the keyed B but corrects the direction of the visit:
 Julie says *Viens chez moi*. The notebook preserves the printed B and its
 translation. Q29 and Q30 restore *ont foré* and *mon film* in Test 2.
 The actor describes a motorcycle accident in Test 2 and a car accident
-in Test 43. France Inter’s programme listings clarify the names in
+in Test 102. France Inter’s programme listings clarify the names in
 Q23 and Q29 of both tests.
+Test 103 Q3 follows Test 17 Q3’s adapted prompt because the request has
+no letter on the card. Q38 restores the question about *longévité* in
+Tests 7 and 27. Q39 confirms *Eyrolles* and *je ne serais pas rentrée*
+in Tests 7, 18 and 37.
 Keep personal answer annotations out of the shared notebooks.
 
 Each `test_NN.voices.json` beside a CO notebook assigns French voice roles

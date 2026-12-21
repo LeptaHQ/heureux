@@ -3,7 +3,8 @@
 from django.db import connections
 from django.db.models import Case, Func, JSONField, Value, When
 
-from study.models import ComprehensionAttemptStatus, WritingSujet
+from study.catalogue.loader import FIRST_CUSTOM_TEST
+from study.models import ComprehensionAttemptStatus, ComprehensionTest, WritingSujet
 
 _RESPONSE_PRESENTATION_FIELDS = (
     "prompt",
@@ -32,6 +33,10 @@ def lean_prompt_rows(queryset, *, with_response=False):
 def lean_phrase_rows(queryset):
     """Exclude import provenance from learner-facing phrase rows."""
     return queryset.defer("sources_raw")
+
+
+def custom_comprehension_tests():
+    return ComprehensionTest.objects.filter(is_active=True, number__gte=FIRST_CUSTOM_TEST)
 
 
 def listening_attempt_page(queryset, number=None):

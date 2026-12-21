@@ -1,14 +1,14 @@
 # TCF Canada · Compréhension écrite · Test 28
 
-**39 of 39 reviewed** · Q1–Q39 · Série 43
+**39 of 39 reviewed** · Q1–Q39 · Série 09
 
-Read Q1 and Q9 as if both notes had come through your door. Each mentions a celebration, but would you turn up at both? Look for what the writers want you to do.
+Plan a visit using Q3, Q7 and Q10. Could you shop on September 1, walk in the garden at 7 p.m. in May or see Madame Rico at her usual time? Find the end of each date range before deciding.
 
-Compare the two travel agencies in Q4 and Q11. What do you get to choose for yourself? What would you learn to do in Lyon?
+Imagine you’ve sent an application. Read Q17 and Q21 together. In one case, how will you hear back? In the other, what can you arrange now, and what decision hasn’t been made yet?
 
-In Q21 and Q25, finish this sentence twice: “They use ___ so that ___.” Which blank holds the cheese or the profit? Which holds the real purpose?
+Compare Q9 and Q26. One writer misses the taste of familiar fruit. The other describes a food that’s gaining ground. Which words would you need before you could say that nearly everyone eats it?
 
-In Q33 and Q38, separate the claim being reported from the reaction to it. Does the writer think the figures are wrong? Does the study agree with Hockett or with the usual explanation?
+Try guiding a visitor through Q33, Q36 and Q39. Where are the artists showing their work? What might someone who knows Cézanne’s landscapes discover? What about a reader who knows only one poem by Éluard?
 
 ## Test 28 · Quick review
 
@@ -17,69 +17,67 @@ In Q33 and Q38, separate the claim being reported from the reaction to it. Does 
 
 | Question | Look for | What to do with it |
 | --- | --- | --- |
-| 39 · Virtual reality and heritage | *les musées sont survisités*, *de nouveaux accès à l’histoire*, *outre qu’elles*, *la protection du patrimoine*, *séduisent le public* | What problems does the article identify, and what benefits does it actually attribute to the technology? Check which proposed effect is supported rather than merely possible. |
-| 38 · Farming and the sounds of speech | *semble confirmer*, *fait débat*, *culturels et non biologiques*, *contredit l’hypothèse bien ancrée* | The study supports Hockett. Which two ideas do other linguists have to reconsider if he’s right? |
-| 37 · Who decides what to search for? | *avant même que*, *quelques lettres*, *conditionner nos attentes*, *les intérêts commerciaux*, *plutôt que*, *notre curiosité*, *dépasser ses attentes* | Start typing a question and imagine seeing a suggestion before you finish. Whose priorities could that suggestion serve? What might you never think to ask? |
-| 36 · A children’s television series | *l’absence de décor*, *Le scénario est sacrément mince*, *Le secret de Pocoyo ?*, *d’expressions et de postures*, *les personnages ne parlent pas*, *cette gestuelle très expressive* | Which details concern the setting, the plot and the performance? Locate where the critic explicitly explains why the series works before comparing the options. |
-| 35 · A view of French cuisine | *au même titre que*, *même s’ils préfèrent secrètement les sushis*, *soutenir mordicus*, *la fierté de l’Homo hexagonus* | What attitude connects the examples? Follow what remains true despite the concessions, and distinguish the writer’s judgment from any ranking of cultural traditions. |
-| 34 · Borrowing words without fearing English | *se détendre*, *adopter des mots d’argot ou étrangers*, *une rivale*, *pas une ennemie*, *aucune contradiction* | Which changes does the writer welcome into French? How do English borrowings from French support the argument for letting language move in both directions? |
-| 33 · How far can a jobs forecast go? | *risqueraient*, *pourraient*, *Qu’en est-il en réalité*, *Mais elle en a créé de nouveaux*, *Cependant*, *personne ne peut anticiper*, *encore moins mesurer* | Which numbers come from the study? What does the writer accept about changes that have already happened, and what is still impossible to measure? |
-| 32 · An appliance manufacturer | *technologiquement simples*, *moins polluants et faciles à réparer*, *complètement démontables*, *une forte conscience sociale*, *des conditions de travail et des salaires corrects* | Which different commitments does the company make? Compare what it promises about its products with what it promises about the people making them. |
-| 31 · Woodworking for a new purpose | *au départ*, *en réutilisant des rebuts de bois*, *a pris un tournant*, *des habitats démontables*, *des publics précaires*, *son cœur d’activité*, *Toits & Cie* | What did the members make for more than ten years? What will they build now, and who is supposed to live in it? |
-| 30 · Driving across European borders | *sans forcément connaître*, *ce qu’il faut savoir*, *selon les législations*, *alors que*, *quant au*, *il varie* | A tourist crosses a border by car. Why might the writer give that driver two sets of figures? Look for the purpose behind the comparisons. |
-| 29 · Self-help in September | *développement personnel*, *introductions à la méditation*, *cette vague de bien-être*, *apprendre à s’aimer* | What do the books in the Métro and the film have in common? Look beyond the film’s promise of romance. |
-| 28 · Who gets the cinema screen? | *s’inquiètent*, *de plus en plus de séances*, *à eux de financer*, *la numérisation des salles*, *d’un mauvais œil*, *autre chose que leurs films*, *le week-end* | Who pays for much of the new equipment? Picture an opera taking a Saturday slot. What else could have been shown on that screen? |
-| 27 · A documentary about André Gorz | *ni alarmiste*, *une renaissance*, *émancipation sociale*, *même si*, *selon lui*, *des possibilités*, *qui n’ont jamais existé avant* | Can someone take the ecological emergency seriously and still see new possibilities? Find what Gorz thinks makes those possibilities real. |
-| 26 · A craft seen from the inside | *réhabiliter*, *on s’imagine*, *ironise Ludovic*, *c’est tout le contraire*, *on s’éclate*, *devraient*, *un non-sens* | Whose picture of the job includes a bloodstained apron? What words would Ludovic himself put under a photo of his working day? |
-| 25 · What is a business for? | *pour seule finalité*, *des trois P*, *néanmoins*, *inverse ce discours*, *deviennent un moyen*, *l’objectif, c’est le bien commun* | Imagine two businesses that both turn a profit and treat people well. In each one, what is a tool and what is the final goal? |
-| 24 · How free online maps make money | *gratuits pour les internautes*, *cachent un véritable business*, *de grandes sociétés rémunèrent*, *pour être bien placées*, *ne perçoivent pas immédiatement*, *liens sponsorisés* | You look up a hotel for free. Who might have paid for the hotel to appear so prominently? Why could you mistake a paid listing for a helpful recommendation? |
-| 23 · Cooling buildings in a heatwave | *une seule solution*, *s’insurge contre cette facilité*, *n’est pas de condamner*, *mais celle-ci*, *des tensions sur le réseau électrique*, *avant de l’installer* | Who says there’s only one solution? What does the magazine want readers to consider before they switch on a new cooling system? |
-| 22 · From a memory to a picture | *coiffés d’un casque spécial*, *les participants doivent*, *se remémorer une histoire personnelle*, *sont analysées*, *des émotions de chacun* | What can only the person wearing the headset supply? Who or what processes the information afterwards? |
-| 21 · Taking cheese around the world | *provoquer des rencontres*, *en faisant goûter*, *simplement un moyen*, *faire connaissance avec les habitants*, *peuvent faire réagir* | Imagine offering someone a cheese with a powerful smell. What might happen just after the first bite? Why would the journalists welcome that reaction? |
-| 20 · A review of Normandie nue | *résolument léger*, *tout en ayant du fond*, *cocasse et insolite*, *la crise des éleveurs*, *en caricaturant gentiment* | What makes the story funny? What does the mayor hope people will pay attention to once he has their interest? |
-| 19 · How digital tools affect thinking | *reste génétiquement constant*, *s’adapte culturellement*, *notre rapport à la mémoire a changé*, *plusieurs tâches à la fois*, *interrompu fréquemment*, *par conséquent*, *s’en trouvent ralentis* | What remains unchanged, and what adapts? Trace the three distractions to their effects on learning and information processing. |
-| 18 · Giving children a reason to write | *de façon concrète*, *dénuées de sens*, *cantonnés à des cahiers*, *partager leurs productions*, *argumenter leurs choix* | Who sees work left in a schoolbag? What reason to write carefully appears when other people can read it? |
-| 17 · A summer blood donation drive | *tous les samedis*, *donner votre sang*, *pour les malades et les blessés*, *un camion spécialisé*, *devant la mairie*, *nous avons besoin de vous* | What is the visitor asked to give? Who benefits, and where will the donation actually take place? |
-| 16 · The appeal of Nantes | *grâce à son dynamisme culturel*, *son renouveau*, *le goût du risque*, *une vraie boîte à idées*, *toujours en quête de nouvelles manières* | What does the writer credit for the city’s appeal? When the writer calls Nantes a box full of ideas, what are people doing with those ideas? |
-| 15 · The condition for leaving Paris | *rêvent d’une maison*, *un jardin potager*, *30 %*, *seraient prêts à partir*, *s’ils pouvaient pratiquer*, *une activité professionnelle qui leur plaît*, *ils partiraient sans hésiter* | Which things make the countryside attractive? What condition must be met before the potential movers will actually leave? |
-| 14 · An evening at the bookshop | *les librairies*, *au programme*, *des dégustations de desserts*, *voir sur grand écran*, *les princes et princesses* | What could you do with a spoon? What could you do from a seat facing the screen? |
-| 13 · Everyday Europe in photographs | *vous mangez italien*, *apprenez le suédois*, *partagez vos images*, *l’Europe fait partie de votre vie*, *participez au concours*, *à gagner* | Which action enters the competition? Which activities are examples of subjects for a picture, and which are possible prizes? |
-| 12 · Actors wanted for filming | *des acteurs sportifs*, *entre 18 et 45 ans*, *chanteur et danseur*, *le tournage*, *à Limoges*, *envoyez votre CV* | Which word identifies the production being made? Which skills merely describe the people the casting team needs? |
-| 11 · A day in Lyon | *un stage*, *découvrir la ville autrement*, *travailler la photographie*, *en même temps*, *avec un guide*, *la lumière naturelle* | What would you be doing with your camera as the guide took you round the city? Which word in the advert sums up that change from an ordinary tour? |
+| 39 · Poems brought to the screen | *treize jeunes cinéastes*, *quelques vers de Paul Éluard*, *leur vision originale*, *dans la suite des programmes*, *met en lumière l’œuvre*, *la notoriété est souvent*, *réduite au seul* | What might a viewer know about Éluard before watching? Read *hélas* as a clue to what the critic wishes more people knew. |
+| 38 · From the daily news to constant alerts | *une, voire deux fois par jour*, *maintenant*, *chaque seconde*, *de l’autre bout du globe*, *mais aussi*, *dompter ce vertige* | What does the writer compare directly: the number of outlets or how often news arrives? Which choice comes closest without matching that distinction exactly? |
+| 37 · Why mining companies are keen to replant | *jouent très bien le jeu*, *il serait bien naïf*, *devenus philanthropes*, *a prouvé*, *de gains financiers supplémentaires*, *qui motive* | Which claim does the journalist treat as proven? Which would it be naïve to believe? How could the same plants help both the land and the companies’ finances? |
+| 36 · Cézanne at the Musée d’Orsay | *surtout pour ses paysages*, *une partie méconnue*, *le visage de son épouse*, *géométrisation des formes*, *le pinceau cruel*, *se représente* | What do visitors probably know already? Picture the paintings of Cézanne’s wife, his parents and himself. What do they show about the way he painted people? |
+| 35 · The language of environmental politics | *très factuel*, *pratico-pratique*, *un langage neutre et rassurant*, *mais il faut pouvoir parler*, *qui nous fait vibrer*, *pas seulement de ses aspects matériels* | Which words might an environmental specialist use today? What would the speaker like to hear as well? Check which of those two voices the question is asking about. |
+| 34 · A guide among the rocks | *dans les Alpes*, *gravures rupestres*, *l’acoustique d’un cirque rocheux*, *les vibrations du sol*, *les plis grandioses de l’écorce terrestre* | Where could visitors hear the guide’s voice echo off the rocks and then lie down on the very ground she’s describing? |
+| 33 · Art in an old hospital | *avant fermeture*, *investi par des artistes*, *accueillir des visiteurs*, *la culture est à sa place partout* | Why invite visitors into a hospital about to close? What can this unusual setting show about where art belongs? |
+| 32 · Parents and video games | *les risques d’excès*, *une position d’accompagnement*, *avec leur enfant*, *afin de faciliter les échanges*, *de vous les montrer*, *jouer avec lui* | A child starts a favourite game. What does the doctor suggest the parent say next? Who gets to show whom how it works? |
+| 31 · How Paul Bocuse made his name | *n’était pas le plus créatif*, *du culot*, *un véritable talent de meneur*, *sa personnalité*, *ont fait mouche*, *faisant affluer les clients* | Who was impressed first, the press or the diners? Trace how the chef’s presence and way with words became restaurant bookings. |
+| 30 · Specialist support within a middle school | *une classe intégrée*, *une équipe de professionnels*, *ne suivent pas une formation classique*, *durant quatre ans*, *certaines activités* | Who supports the pupils during their four years? Which parts of school life can they share with other pupils even though their course is different? |
+| 29 · Planning a nuclear phase-out | *doit être posée préalablement*, *à condition d’y être préparée*, *une partie importante*, *Dans le cas contraire* | What needs to be settled before the plants close? How much of the transition might the wood sector handle, and under what condition? |
+| 28 · At the sweet stall | *de couleurs différentes*, *connaissent nos comportements*, *elles exploitent*, *notre préférence innée pour le sucre*, *en profitent* | What makes families buy more sweets? Which verbs show how the writer feels about what food companies do with such knowledge? |
+| 27 · A collection called Renaissance | *un retour aux sources*, *la nouvelle collection*, *une ligne plus urbaine*, *des coupes près du corps*, *des tenues*, *affronter l’hiver* | What might *collection* mean in a museum? How does its meaning change when men and women start choosing things to wear? |
+| 26 · Eating seaweed in France | *Longtemps délaissées*, *peu à peu*, *leur consommation est en progression*, *restera sans doute limitée* | Could people be eating more seaweed than before even if it never becomes an everyday food? Which phrase supports each idea? |
+| 25 · A guide to vocational training | *peu d’intérêt*, *encourager les élèves à choisir cette voie*, *plutôt que celle des études longues*, *la formation en apprentissage* | Who will use the guide, and whose decision is it meant to influence? What are the two paths open to the students? |
+| 24 · When a playful appearance hides deeper problems | *ludique*, *les publications*, *uniquement*, *côté poussiéreux*, *en changeant l’apparence*, *la réussite sera assurée*, *sans autre questionnement*, *l’échec de la pédagogie traditionnelle* | Which promise appears in the product descriptions? What does the author fear people will stop investigating if a new appearance is treated as the whole solution? |
+| 23 · Parents and teenagers’ phones | *le désir de mainmise des parents*, *lâchent prise*, *reste à la maison*, *arrange donc les parents* | What would the teenager like more of? Why might a parent be happy for the teenager to chat with friends by phone? |
+| 22 · Cycle lanes and emergency access | *sans nier*, *une seule file au lieu de deux*, *congestion*, *en cas d’urgence* | The official accepts that cycle lanes are useful. What worries him if a vehicle has to get through traffic quickly? |
+| 21 · A reply about a job enquiry | *suite à votre message électronique*, *Votre formation universitaire*, *M. Martin*, *accepte de vous recevoir pour un entretien*, *envisager ensemble quelques dates*, *Secrétariat du service culturel* | Who wrote the message, and whose decision is she passing on? What can Ms Bertrand now arrange, and what has she not yet been offered? |
+| 20 · Memory and everyday habits | *mémorisation à court terme*, *notre santé cognitive*, *notre mode de vie*, *en sollicitant nos fonctions mentales*, *un apprentissage permanent* | What ability is mentioned in the opening lines? How could learning, exercise and social contact all help with the same problem? |
+| 19 · The story behind Dora Bruder | *il tombe sur une annonce*, *dans Paris-soir*, *On recherche une jeune fille*, *Modiano va alors* | Who printed the words in quotation marks? Follow *alors* to see what Modiano did with what he found. |
+| 18 · Who can get help with rent | *les étudiants qui habitent seuls*, *les personnes qui ne gagnent pas beaucoup d’argent*, *à payer leur loyer*, *les frais d’électricité et de gaz*, *Pour savoir si* | Imagine advising a student living alone and a worker on a small wage. Which monthly payment might the association help them both make? How can they check whether they qualify? |
+| 17 · Hearing back about a master’s application | *votre appel téléphonique*, *une adresse électronique*, *la réponse vous sera communiquée*, *uniquement par courriel*, *pour toute autre information* | Maud has already called and will send in a dossier. Once that’s done, where should she look for a decision addressed specifically to her? |
+| 16 · A historian’s reading habits | *depuis l’adolescence*, *Durant plus de cinq ans*, *des livres de grammaire*, *j’ai cessé de lire autre chose*, *je continue à consommer*, *que de romans* | What used to fill this reader’s shelves? Which books took over for more than five years, and which does he still read more often than novels? |
+| 15 · Reading options in Paris libraries | *très attachés au papier*, *afin de faire connaître*, *1 100 liseuses*, *en libre accès*, *l’ensemble des bibliothèques de prêt* | If you’re curious about digital books but don’t own a device, where could you try reading one? Does the fact that the devices are available tell you which format people prefer? |
+| 14 · The adoption centre’s priority | *notre propre désir d’enfant*, *l’intérêt de l’enfant prime*, *je ne suis pas là pour*, *mais pour trouver des parents*, *les enfants orphelins ou abandonnés* | “Find a child for the adults” or “find parents for a child”? Which way round does the director put it, and whose needs come first? |
+| 13 · A musician on the radio | *faire découvrir aux autres*, *pourquoi on les aime*, *envie d’en savoir plus* | What does the musician hope listeners will want to do after hearing his show? |
+| 12 · A survey about organic food | *7 Français sur 10*, *les deux tiers*, *la santé*, *l’argument prioritaire*, *devant les considérations écologiques* | Which number tells you how many people buy organic food? Which one introduces their main reason, and what comes second? |
+| 11 · Music on Wednesdays | *Vous pratiquez un instrument de musique*, *entre 17 et 25 ans*, *Venez jouer ensemble*, *tous les mercredis*, *nos animateurs* | Suppose you’re 19 and already play the guitar at home. What could you do at the centre on Wednesday that you can’t do on your own? |
 | 10 · Reaching Ms Rico | *Lundi 20 juin*, *absente de son bureau*, *aujourd’hui, lundi*, *la contacter demain*, *à partir de 14 heures* | If you read this on Monday morning, which day should you mark on your calendar? What’s the earliest time you can get in touch that day? |
-| 9 · A late night in the building | *nos 40 ans ce soir*, *la musique trop fort*, *sinon*, *venez nous voir*, *les invités partiront* | Who would be more interested in the time the guests will leave than in the time the party starts? |
-| 8 · Parcels before the holidays | *vos colis*, *les transporter*, *en mode express* | Replace *les* with the noun it refers to. What is the service offering to move? |
-| 7 · A shop called Amina | *gérante*, *nouvelle boutique*, *spécialisée dans la décoration*, *vous attend* | Which word tells you how long this shop has been around? What does Anne expect customers to do now? |
-| 6 · A biology exam | *examen de biologie*, *juin*, *à 15 h 30*, *en salle 454* | Try adding this exam to a calendar. Which box can’t you fill in precisely enough to save the appointment? |
-| 5 · A new place in town | *samedi prochain*, *ouverture*, *une médiathèque*, *des livres et des jeux de société*, *inscription gratuite* | After reading the notice, what could a family sign up for? What does the family get access to? |
-| 4 · Planning a holiday | *tout prévoir*, *quelle destination vous intéresse*, *nous organiserons*, *pour vous*, *visites guidées* | Who decides where to go? Who takes care of the details once that decision is made? |
-| 3 · The laundromat in Nancy | *depuis lundi*, *le centre-ville*, *avec plus de machines à laver*, *toujours ouverte*, *par carte* | Sort the details under “what changed,” “what stayed the same” and “what we’re simply told.” Where do the hours belong? |
-| 2 · Anne’s classified ad | *perdu*, *chat noir*, *3 mois*, *pattes blanches*, *appeler Anne* | What has already happened to the cat? Imagine you recognize it in the street. Why would Anne want you to call? |
-| 1 · An end-of-year invitation | *comme chaque année*, *votre entreprise*, *pour toute l’équipe*, *un restaurant*, *dès 21 heures* | Who sent the invitation, and who is included in *toute l’équipe*? Would the answer change if the restaurant offered a different activity? |
+| 9 · What happened to the flavour? | *le manque de saveur*, *ce que je mange*, *des pêches et des abricots*, *ce qu’ils vendent*, *des différentes personnes concernées* | What do the viewer, the farmers and the cooks all have a stake in? Which subject would still fit if the list of interviewees disappeared? |
+| 8 · A weekend offer for readers | *tarif exceptionnel*, *une nuit*, *dîner*, *petit-déjeuner*, *70 €*, *lors de votre réservation* | What does the price include between the evening and the next morning? What do you need to do when you book? |
+| 7 · An evening walk in the park | *du 1er septembre au 31 mars*, *18 h 30*, *du 1er avril au 30 juin*, *20 h 30*, *22 h 30* | Suppose you arrive at 7 p.m. Which date ranges still allow a walk? Which of the four months falls in one of those ranges? |
+| 6 · A noticeboard for temporary jobs | *à la disposition de ses élèves*, *un service de petites annonces*, *trouver un travail temporaire*, *garde d’enfants*, *cours de langue* | Who has access to the listings? What might that person earn money doing? |
+| 5 · Four countries in Elsa’s message | *du Canada*, *un étudiant mexicain*, *ma langue*, *l’Espagne me manque beaucoup*, *une formation en Italie* | Which country is linked to Elsa’s homesickness rather than her present address, her friend or a future course? |
+| 4 · News from the Tournier family | *Louisa est arrivée*, *avec un peu d’avance*, *le 14 mars*, *pour le plus grand bonheur de sa famille*, *venir lui dire bonjour* | Why might a family say someone has arrived a little early and invite everyone to meet her at home? |
+| 3 · A notice to customers | *actuellement en vacances*, *jusqu’au dimanche 1er septembre*, *à partir du 2*, *comme tous les lundis* | Imagine arriving on the last Saturday in August. Would the shop be open? What will be back to normal on Monday? |
+| 2 · New to the university | *ne restez pas seuls*, *discuter avec des étudiants français*, *groupes de conversation*, *ensemble*, *tout est gratuit* | If you went to just one activity, who else would be there? How would that help with the problem in the headline? |
+| 1 · A seaside listing | *euros/mois*, *location deux pièces*, *cuisine*, *vue sur mer* | What could you rent by the month that has two rooms and a kitchen? The sea is what you see from it. |
 
 </details>
 
-## Test 28 · Q39 — La réalité virtuelle et les musées
+## Test 28 · Q39 — Paul Éluard vu par de jeunes cinéastes
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![La réalité virtuelle et les musées](../../../static/study/images/ce/3669bcaca3c6aec9bb98.webp)
+![Paul Éluard vu par de jeunes cinéastes](../../../static/study/images/ce/10e4e6dd1594f85bd1f7.webp)
 
-**Question 39.** Selon cet article, quel est l’un des intérêts de la réalité virtuelle ?
+**Question 39.** Selon cette critique, quel est l’apport de ce dernier ensemble de courts-métrages ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-What if technology were to reinvent access to heritage and tourism? Tourism increases the risks of damage to sites and monuments, as well as pollution, particularly that caused by air travel.
+Thirteen young filmmakers completing their training at some of the most prestigious animation schools have worked on a few lines of poetry by Paul Éluard, offering their own original interpretations of his poetic world.
 
-“Not to mention that museums receive too many visitors, which harms the visitor experience. These problems are becoming critical,” notes Fabien Barati, a virtual-reality specialist.
+Following programmes of short films devoted to Prévert and Apollinaire, this new collection in the series *En sortant de l’école* shines a light on the work of a poet associated with the Surrealists whose fame is, sadly, often limited to a single poem, the indispensable *Liberté*. His delicate touch, in matters of love and in flights of fancy alike, proves a wonderful source of inspiration for young filmmakers.
 
-By transporting us through time and space, virtual reality opens up new ways to explore history and make discoveries. Museums and tourist sites are starting to adopt these technologies which, besides helping to protect heritage, appeal to the public.
-
-**Question 39.** According to this article, what is one benefit of virtual reality?
+**Question 39.** According to this review, what does this latest collection of short films contribute?
 
 </details>
 
@@ -88,20 +86,20 @@ By transporting us through time and space, virtual reality opens up new ways to 
 
 | | Français | English |
 | --- | --- | --- |
-| A | Abréger la durée des circuits de visite. | Shorten the time spent on tours. |
-| B | Améliorer l’attractivité des musées. | Make museums more attractive. |
-| C | Faciliter l’accès à des œuvres fragiles. | Make fragile works of art easier to access. |
-| D | Multiplier le nombre d’entrées sur site. | Increase the number of on-site admissions. |
+| A | Il constitue une création artistique novatrice. | It is an innovative artistic creation. |
+| B | Il établit des ponts avec d’autres auteurs. | It builds bridges with other authors. |
+| C | Il fait connaître les travaux d’un écrivain. | It introduces people to a writer’s work. |
+| D | Il ouvre la voie à de prochaines réalisations. | It paves the way for future productions. |
 
-**Answer: B**
+**Answer: C**
 
-**A.** The article says virtual reality transports people through time and space, meaning that it offers immersive access to history and discovery. It does not say that tours become shorter or that visitors save time. Historical time travel is not a statement about visit duration.
+**A.** *Leur vision originale* praises the individual filmmakers’ interpretations. The format itself was already used for other poets. The review goes on to say what the collection as a whole does for audiences.
 
-**B.** The decisive clue is *séduisent le public*: the technologies appeal to people. Museums are adopting them to offer new ways of discovering history. **An experience that appeals to the public makes a museum more attractive, which is exactly the benefit described in B.** The sentence also mentions heritage protection, but the question asks for one benefit, not an exhaustive summary.
+**B.** Prévert and Apollinaire were the subjects of earlier programmes. Following them in a series isn’t the same as drawing connections between their writing and Éluard’s.
 
-**C.** Heritage protection is explicitly mentioned, so this option is related to the topic. However, the article does not identify fragile works of art or say that virtual reality makes those particular works accessible. That specific access benefit cannot be inferred merely from a general statement about protecting sites and monuments.
+**C.** The critic regrets that people often know Éluard only for *Liberté*. The films *mettent en lumière* his wider body of work by interpreting other lines of his poetry. **They introduce viewers to more of his writing**, which is what *faire connaître les travaux d’un écrivain* means.
 
-**D.** The passage begins by warning that museums are *survisités*, and it makes no promise of extra on-site admissions. Virtual access need not involve entering a physical site. Public appeal is a qualitative benefit here, not evidence that the number of people entering the building will multiply.
+**D.** The poetry inspires the filmmakers making these shorts. *Dans la suite des programmes* looks back to earlier instalments, not ahead to new films that this collection might make possible.
 
 </details>
 
@@ -109,45 +107,50 @@ By transporting us through time and space, virtual reality opens up new ways to 
 
 | Français | English in context |
 | --- | --- |
-| réinventer | to reinvent |
-| le patrimoine | heritage |
-| la détérioration | damage, deterioration |
-| notamment | particularly, notably |
-| sans compter que | not to mention that |
-| survisité | visited by too many people |
-| nuire à | to harm, to detract from |
-| constater | to observe, to note |
-| outre que | besides the fact that |
-| contribuer à | to contribute to, to help with |
-| séduire le public | to appeal to the public |
-| l’attractivité | attractiveness, appeal |
-| un circuit de visite | a sightseeing route, a tour itinerary |
-| une entrée sur site | an on-site admission |
+| un cinéaste | a filmmaker |
+| achever | to finish |
+| plancher sur | to work hard on |
+| un vers | a line of poetry |
+| un court-métrage | a short film |
+| un florilège | a selection, anthology |
+| mettre en lumière | to highlight, bring to light |
+| une œuvre | a work or body of work |
+| la notoriété | fame, public recognition |
+| être réduit à | to be reduced to |
+| incontournable | essential, not to be missed |
+| s’avérer | to prove to be |
+| un combustible | fuel, a source of inspiration here |
+| un apport | a contribution |
 
 ### Reading strategies
 
-**Map the problems and the stated benefits.** List the opening problems, then separate the two benefits in the final sentence using *outre qu’elles*. Test each option against an actual stated benefit; a plausible way to solve a problem is not automatically something the article claims.
+**Find what the collection does.** Set aside the long introduction beginning *S’inscrivant*. Read *ce nouveau florilège … met en lumière…* and supply its object. Whose work comes into view?
 
-**Distinguish appeal from measurable attendance.** Translate *séduisent le public* without adding a number. Compare that meaning with options about shorter tours or more admissions, and demand separate evidence for any claim about duration or visitor totals.
+**Sort the names by instalment.** Write Prévert and Apollinaire under “earlier programmes”. Put the poet whose lines the thirteen filmmakers chose under “this programme”. Does the critic compare the writers or introduce one of them?
 
-## Test 28 · Q38 — L’agriculture a-t-elle changé notre façon de parler ?
+## Test 28 · Q38 — Les nouvelles du monde sur notre téléphone
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![L’agriculture a-t-elle changé notre façon de parler ?](../../../static/study/images/ce/cb44a5b2a801506590f6.webp)
+![Les nouvelles du monde sur notre téléphone](../../../static/study/images/ce/8c39c6f435eb479da71f.webp)
 
-**Question 38.** Pourquoi cette étude est-elle critiquée ?
+**Question 38.** Que constate ce journaliste ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-The sounds [v] and [f], produced by bringing the lower lip toward the upper teeth, are thought to have appeared after agriculture was invented in the Neolithic period. A recent study seems to confirm a theory proposed 50 years ago by linguist Charles Hockett: agricultural practices and diet influence how people produce sounds. The study is debated in the scientific community. In linguistics, language change is usually explained through cultural rather than biological changes. Furthermore, this research contradicts the long-established hypothesis that the phonetic diversity of human language has existed since our species appeared.
-*Based on franceculture.fr.*
+An era unimaginable to a child today: a time when parents had no Internet and their children had no mobile phones. Even the best-informed parents checked the world news once, perhaps twice, a day.
 
-**Question 38.** Why is this study criticized?
+Now we know the world is in bad shape all the time. Every second, a piece of bad news from the other side of the globe lands on our smartphone.
+
+In just a few years we’ve crossed over into a new world. A bigger one, vast even, woven out of unlikely encounters and wonderful opportunities, but also crowded with hostile territories and aggressive online tribes.
+
+Our new life is tremendously exciting, dizzyingly so. But that’s precisely why it’s up to us to get that dizziness under control.
+
+**Question 38.** What does this journalist observe?
 
 </details>
 
@@ -156,20 +159,20 @@ The sounds [v] and [f], produced by bringing the lower lip toward the upper teet
 
 | | Français | English |
 | --- | --- | --- |
-| A | Elle plagie la doctrine d’un célèbre linguiste. | It plagiarizes a famous linguist’s theory. |
-| B | Elle remet en cause les théories habituelles. | It challenges established theories. |
-| C | Elle soutient des hypothèses indémontrables. | It supports unprovable hypotheses. |
-| D | Elle utilise des outils scientifiques peu fiables. | It uses unreliable scientific tools. |
+| A | La dégradation des relations sociales à cause d’Internet. | Social relationships are deteriorating because of the Internet. |
+| B | La multiplication des sources d’information. | The number of sources of information has grown. |
+| C | La nocivité des écrans sur le développement des enfants. | Screens harm children’s development. |
+| D | La recrudescence d’informations mensongères. | False information is on the rise. |
 
 **Answer: B**
 
-**A.** This mistakes testing an earlier theory for plagiarism. The passage names Hockett and says the new study appears to confirm his theory.
+**A.** The writer mentions aggressive online groups, but also *rencontres improbables* and *opportunités fabuleuses*. That mixed picture doesn’t support a general claim that relationships have deteriorated.
 
-**B.** Linguists usually explain changes in speech through culture rather than biology. They also tend to think humans have had the full range of sounds from the start. If farming and diet helped bring about [v] and [f] only much later, **both of those established ideas would need another look**. That’s why the study is controversial.
+**B.** Parents used to check the news *une, voire deux fois par jour*. Now reports from all over the world reach a phone *chaque seconde*. **The direct observation is that news reaches us far more often and from far away.** B is the closest available answer because it suggests a wider supply of information. It goes a step further, though: one outlet could send many alerts, so frequency alone doesn’t prove there are more sources.
 
-**C.** This confuses a disputed hypothesis with an untestable one. The disagreement concerns the explanation of language change, not whether evidence can be gathered.
+**C.** The child in the opening is asked to imagine life before the Internet. The writer makes no claim about how screens affect a child’s development.
 
-**D.** This blames unreliable tools, but the passage discusses theories of sound production without questioning the instruments used.
+**D.** *Une mauvaise nouvelle* is bad news, something upsetting. *Une information mensongère* is false information. The writer says the reports are often distressing, not that they’re untrue.
 
 </details>
 
@@ -177,40 +180,45 @@ The sounds [v] and [f], produced by bringing the lower lip toward the upper teet
 
 | Français | English in context |
 | --- | --- |
-| faire débat | to be debated |
-| bien ancré | firmly established |
-| évolution langagière | language change |
-| on a coutume d’expliquer | it is customary to explain |
-| seraient apparus | are thought to have emerged |
-| selon laquelle | according to which |
-| en outre | furthermore |
-| contredire une hypothèse | to contradict a hypothesis |
+| la progéniture | offspring, children |
+| être au fait | to be well informed |
+| voire | or even |
+| une nouvelle | a piece of news |
+| basculer dans | to shift into |
+| tissé de | woven out of |
+| une contrée | a region, a land |
+| il tient à nous de | it’s up to us to |
+| dompter | to tame, bring under control |
+| la recrudescence | a renewed increase |
+| mensonger | false, deceitful |
 
 ### Reading strategies
 
-**Put two dates on a timeline.** Mark the appearance of our species, then the invention of agriculture. Would a sound that developed at the second point fit a theory that puts the full range of sounds at the first?
+**Name the unit being counted.** “Twice a day” and “every second” answer *à quelle fréquence ?* What would the writer have to count to answer *combien de sources ?*
 
-**Read *en effet* and *en outre* as a pair.** The first introduces the usual explanation for language change. The second adds a long-standing belief about sounds. Both belong under the heading *fait débat*.
+**Try two headlines.** A storm has caused damage. Someone invented a story about a storm. Which is *une mauvaise nouvelle* and which is *une information mensongère*?
 
-## Test 28 · Q37 — Quand le moteur de recherche devance la curiosité
+## Test 28 · Q37 — Les motivations des compagnies minières
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Quand le moteur de recherche devance la curiosité](../../../static/study/images/ce/fd3216d0113db60936c1.webp)
+![Les motivations des compagnies minières](../../../static/study/images/ce/425adb0df9a9c25b8504.webp)
 
-**Question 37.** Que dénonce la personne interviewée à propos des moteurs de recherche Internet ?
+**Question 37.** Sur quel point porte le scepticisme du journaliste ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-Internet platforms adjust what they offer to our expectations almost in real time. Yet an expectation takes time to form. Here the process is short-circuited: before I’ve even had time to expect anything, a suggestion comes my way, based on what machines have calculated I ought to expect! We type a few letters and the search engine is already telling us what we want to know.
+Following a chemical accident at a mine, the authorities decided to require mining companies to fund research programmes and replant the land they had mined. And the companies are certainly cooperating enthusiastically.
 
-One danger is that our expectations may be shaped to suit commercial interests rather than springing from our own curiosity. The very point of curiosity is to try to go beyond what we expect. To seek out the odd, the surprising, the things that don’t fit the pattern.
+Since it would be very naïve to think their executives had suddenly become philanthropists, we have to look elsewhere for the reason behind this interest. It turns out that a scientist, Anthony Van der Hent, has shown that certain “super plants” can extract commercially valuable metals from the soil.
 
-**Question 37.** What does the interviewee criticize about internet search engines?
+So what makes these companies so keen is the prospect of combining the restoration of industrial sites with the assurance of additional financial gains.
+
+**Question 37.** What is the journalist sceptical about?
 
 </details>
 
@@ -219,20 +227,20 @@ One danger is that our expectations may be shaped to suit commercial interests r
 
 | | Français | English |
 | --- | --- | --- |
-| A | Ils étouffent le libre-arbitre. | They stifle freedom of choice. |
-| B | Ils livrent des informations douteuses. | They supply unreliable information. |
-| C | Ils multiplient les résultats. | They multiply the number of results. |
-| D | Ils sont envahis d’annonces publicitaires. | They’re flooded with advertisements. |
+| A | La capacité des plantes à nettoyer les sols. | The plants’ ability to clean up the soil. |
+| B | La rentabilité d’un nouveau système d’extraction. | The profitability of a new extraction system. |
+| C | Le résultat des recherches de M. Van der Hent. | The findings of Mr Van der Hent’s research. |
+| D | Les préoccupations écologistes des industriels. | The industrialists’ concern for the environment. |
 
-**Answer: A**
+**Answer: D**
 
-**A.** After only *quelques lettres*, the engine suggests what you want to know. If commercial interests shape those suggestions, they can steer the question before your curiosity has a chance to guide it. **That loss of freedom to decide for yourself** is what *étouffer le libre-arbitre* means here.
+**A.** The journalist accepts that plants can extract metals and help restore industrial land. The doubts concern the people doing the replanting, not the plants’ ability.
 
-**B.** A suggestion could be factually accurate and still steer you away from your own idea. The criticism concerns who directs the search, not whether the information is true.
+**B.** The prospect of *gains financiers supplémentaires* is the journalist’s explanation for the companies’ enthusiasm. The writer relies on that prospect rather than questioning it.
 
-**C.** *Quelques lettres* measures how little you have typed when the engine intervenes. Nothing tells us how many results the search produces.
+**C.** The reporting verb is *a prouvé*, “has demonstrated”. The journalist presents the findings as evidence, not as a claim to be disputed.
 
-**D.** *Intérêts commerciaux* identifies whose priorities might shape suggestions. The interviewee never says that visible ads fill the page. A suggestion alone could influence a search.
+**D.** *Il serait bien naïf* targets the idea that the executives have suddenly become selfless. The plants offer a way to make money. **The journalist doubts that concern for the environment is what really motivates the companies**, even though restoring the land can help it.
 
 </details>
 
@@ -240,43 +248,44 @@ One danger is that our expectations may be shaped to suit commercial interests r
 
 | Français | English in context |
 | --- | --- |
-| en temps réel | in real time |
-| une attente | an expectation |
-| un court-circuit | a short circuit, a process cut short |
-| avant même que | even before |
-| taper | to type |
-| un moteur de recherche | a search engine |
-| conditionner | to shape, influence |
-| être aligné sur | to be aligned with |
-| susciter | to prompt, give rise to |
-| étouffer | to stifle |
-| le libre arbitre | free will, freedom of choice |
+| les pouvoirs publics | the authorities |
+| un site minier | a mining site |
+| les surfaces exploitées | the land that has been mined |
+| jouer le jeu | to cooperate, play along |
+| un dirigeant | an executive |
+| un philanthrope | a philanthropist |
+| avoir la faculté de | to be capable of |
+| exploitable | commercially usable |
+| allier… à… | to combine… with… |
+| la rentabilité | profitability |
 
 ### Reading strategies
 
-**Reverse the order of events.** Normally you decide what to ask, then the engine responds. What changes if the proposal arrives *avant même que* you have formed a question?
+**Finish the phrase “it would be naïve to think…”.** Copy only the words governed by *de penser que*. Are they about executives, a scientist, or a species of plant? That tells you where the scepticism falls.
 
-**Read on both sides of *plutôt que*.** Put commercial interests on one side and your own curiosity on the other. Which one does the speaker want to guide your search?
+**Separate action from motive.** The land really is being replanted. Ask first what the law requires, then why the companies might cooperate so eagerly. Can a useful environmental result coexist with a financial motive?
 
-## Test 28 · Q36 — La série Pocoyo
+## Test 28 · Q36 — Les visages peints par Cézanne
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![La série Pocoyo](../../../static/study/images/ce/e9a5ae6b836cd68f8d32.webp)
+![Les visages peints par Cézanne](../../../static/study/images/ce/7e8eef6de46824f8f126.webp)
 
-**Question 36.** Quelle est l’origine du succès de cette série pour enfants ?
+**Question 36.** Que souligne cette exposition sur Paul Cézanne ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-Right away, the lack of scenery is striking. No greenery, no sun, not even a horizon to distinguish the ground from the sky. Nothing but white. Nothing, then, to distract from what matters: little Pocoyo, dressed in blue from head to toe, and his equally brightly coloured friends—a pink female elephant carrying a blue schoolbag and a yellow duck wearing a green hat… Cheerful Pocoyo, who is the same age as his audience (two to three), is forever discovering the world around him. A butterfly only has to flutter around him and, after gazing at the strange creature, the little gang chases after it and waits for it to land before approaching on tiptoe. The storyline is extremely thin, yet it makes for seven heartwarming minutes. Pocoyo’s secret? A wide range of expressions and poses that are all the more subtle because the characters do not speak—only a voice-over comments, calls out and offers praise. These highly expressive gestures are also delicately enhanced by music and sound effects. For although this British-Spanish series embraces visual minimalism, it is nevertheless very carefully crafted.
+Cézanne is best known for his landscapes, but for the first time the Musée d’Orsay is showing a little-known part of the artist’s work. There, visitors will come face to face with his wife, the only subject the painter studied as extensively as Mont Sainte-Victoire.
 
-Marc Belpois, “Pocoyo, the Toddler’s Awakening”, Télérama. [The credit is in small print: the reading of the author’s name and article title is uncertain.]
+In version after version, Hortense Fiquet becomes the subject of experiments in visual form, in how to stage a scene and in how to break forms down into geometric shapes. But Cézanne could also wield a cruel brush. From his earliest days as a painter, his depictions of his father and mother show them looking tormented. At 27 he paints himself looking sinister, his eyes bloodshot.
 
-**Question 36.** What accounts for the success of this children’s series?
+Towards the end of his life, Cézanne chooses unnamed people from the countryside as his subjects. At that point his paintings are simply another kind of landscape.
+
+**Question 36.** What does this exhibition about Paul Cézanne highlight?
 
 </details>
 
@@ -285,20 +294,20 @@ Marc Belpois, “Pocoyo, the Toddler’s Awakening”, Télérama. [The credit i
 
 | | Français | English |
 | --- | --- | --- |
-| A | Des dialogues expressifs. | Expressive dialogue. |
-| B | La simplicité du scénario. | The simplicity of the storyline. |
-| C | Un graphisme épuré. | Uncluttered visuals. |
-| D | Une pantomime subtile. | Subtle mime. |
+| A | L’influence de ses contemporains. | The influence of his contemporaries. |
+| B | La singularité de ses portraits. | What makes his portraits distinctive. |
+| C | Son engouement pour la nature. | His enthusiasm for nature. |
+| D | Son travail post-impressionniste. | His Post-Impressionist work. |
 
-**Answer: D**
+**Answer: B**
 
-**A.** The critic explicitly says *les personnages ne parlent pas*. A voice-over comments on the action, but that is not dialogue between the characters. The expressiveness comes from their faces, poses and gestures rather than spoken exchanges.
+**A.** The people named or described are the subjects of the paintings. The text shows how Cézanne portrayed them, not how other artists of his time influenced his work.
 
-**B.** The plot is indeed very simple, but *Le scénario est sacrément mince, il donne pourtant lieu à sept minutes attendrissantes* presents the touching result despite the thin storyline. This is a concession, not the critic’s explanation of success. The next sentence identifies the real strength.
+**B.** Cézanne studies his wife’s face as intently as a mountain, experiments with geometric shapes and even paints himself with bloodshot eyes. **The exhibition shows his very particular way of painting people.** The faces supply the idea of *portraits* even though the passage never uses that word.
 
-**C.** The white background and *minimalisme graphique* make this a plausible distractor: they are genuine features of the series. However, describing the visual style is not the same as naming the reason for success. The critic’s explicit explanation after *Le secret de Pocoyo ?* concerns the characters’ expressions and poses, not the lack of scenery.
+**C.** Landscapes are what visitors already know him for. Even at the end, when the writer calls the paintings “another kind of landscape,” the subjects are still people from the countryside.
 
-**D.** How do you know what a character feels if they never speak? The critic answers *Le secret de Pocoyo ?* with *une large palette d’expressions et de postures*. **The characters tell the story through small changes in their faces and the way they move.** Acting without words is *pantomime*, and those fine details make it *subtile*.
+**D.** The examples range from Cézanne’s early work to his final years. What links them is his treatment of faces and figures. The writer never discusses what makes a painting Post-Impressionist.
 
 </details>
 
@@ -306,44 +315,47 @@ Marc Belpois, “Pocoyo, the Toddler’s Awakening”, Télérama. [The credit i
 
 | Français | English in context |
 | --- | --- |
-| d’emblée | right away, from the outset |
-| un marmot | a little child (informal) |
-| pétant | bright, vivid (of a colour) |
-| n’avoir de cesse de | to keep doing something tirelessly |
-| virevolter | to flutter or flit around |
-| à pas feutrés | with soft, quiet steps |
-| donner lieu à | to lead to, to produce |
-| attendrissant | heartwarming, endearing |
-| d’autant plus… que | all the more… because |
-| une voix off | a voice-over |
-| la gestuelle | gestures and body language |
-| un bruitage | a sound effect |
-| n’en être pas moins | to be nevertheless |
-| une pantomime | mime, expressive acting without speech |
+| un paysage | a landscape, a landscape painting |
+| méconnu | little known, often overlooked |
+| l’œuvre de l’artiste | the artist’s body of work |
+| un motif | a subject in a painting |
+| au fil des versions | from one version to the next |
+| une recherche plastique | an exploration of visual form |
+| la mise en scène | the staging or arrangement of a scene |
+| avoir le pinceau cruel | to paint people unflatteringly |
+| tourmenté | troubled, tormented |
+| patibulaire | sinister-looking |
+| le regard injecté de sang | bloodshot eyes |
+| des anonymes | people whose names aren’t given |
+| la singularité | a distinctive quality, uniqueness |
 
 ### Reading strategies
 
-**Anchor your answer in the explicit evaluation.** Box *Le secret de Pocoyo ?* and read the next sentence before looking at the options. Restate its explanation in a short English phrase, then match the meaning rather than a word repeated elsewhere in the description.
+**Fold the first sentence at *mais*.** Put what the public knows on one side and what the museum wants to reveal on the other. Where do the landscapes belong?
 
-**Separate concessions from causes.** Mark *pourtant* and *Car si* as signals that a positive judgment is being maintained despite another feature. Put the thin plot and minimal artwork in a “conceded features” column; do not automatically promote either one into the stated reason for success.
+**Make a list of sitters.** Start with Hortense and finish with *des anonymes*. What kind of painting could include every person on your list?
 
-## Test 28 · Q35 — La cuisine française
+## Test 28 · Q35 — Quelle place pour la beauté dans le discours écologique ?
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![La cuisine française](../../../static/study/images/ce/762f148cb405f9861e8e.webp)
+![Quelle place pour la beauté dans le discours écologique ?](../../../static/study/images/ce/8ca55d77db3ebea91358.webp)
 
-**Question 35.** Que révèle le texte à propos de la cuisine française ?
+**Question 35.** Selon l’intervenant, qu’est-ce qui caractérise le discours écologique actuel ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-Cuisine, on the same footing as Louis XVI-period armchairs, Yves Saint-Laurent dresses or Truffaut’s films, is one of the most famous and most respected aspects of French culture… and French nationalism. Even if chefs sometimes rest on their laurels, even if some French men and women cannot cook an egg properly, even if they secretly prefer sushi, they will tend to defend French cuisine tooth and nail. This instinct applies just as much to devotees of three-star dining as to fans of bistro food. What does it matter? French cuisine is the pride of “Homo hexagonus”—a humorous name for the French, referring to France’s roughly hexagonal outline.
+The way people talk about the environment today is very factual, very down-to-earth, as though we didn’t dare speak of the beauty we actually need in order to flourish. Perhaps that’s one reason green politics doesn’t attract all that much support.
 
-**Question 35.** What does the text reveal about French cuisine?
+If you’re not sensitive to the earth and to plants, you become a technician of ecology. You use neutral, reassuring language made up of terms like “environment” and “sustainable development”.
+
+But we need to be able to talk about the particular beauty of nature that enchants us and stirs our emotions. We need to draw nourishment from its splendour and its mystery, not just from its material, practical and biological aspects.
+
+**Question 35.** According to the speaker, what characterizes the way people talk about the environment today?
 
 </details>
 
@@ -352,20 +364,20 @@ Cuisine, on the same footing as Louis XVI-period armchairs, Yves Saint-Laurent d
 
 | | Français | English |
 | --- | --- | --- |
-| A | Elle est l’expression d’un nationalisme assumé. | It expresses an openly embraced nationalism. |
-| B | Elle est le premier élément du patrimoine culturel. | It is the foremost element of the cultural heritage. |
-| C | Elle est revisitée différemment selon les chefs. | It is reinterpreted differently by different chefs. |
-| D | Elle est un témoignage vivant de son époque. | It is a living reflection of its era. |
+| A | Il apaise les tensions de la société. | It eases tensions in society. |
+| B | Il insiste sur le point de vue matériel. | It emphasizes the material side of things. |
+| C | Il propose des programmes utopiques. | It proposes utopian programmes. |
+| D | Il traite les problèmes liés aux sols. | It deals with problems affecting soil. |
 
-**Answer: A**
+**Answer: B**
 
-**A.** The text explicitly connects cuisine with *nationalisme français* and ends by calling it *la fierté de l’Homo hexagonus*. The revealing example is that people defend it even when they privately prefer sushi. **Their loyalty makes cuisine a proudly defended national emblem, not simply a personal food preference.** That is the openly embraced nationalism described in A; the passage does not need to claim hostility towards other countries.
+**A.** *Rassurant* describes the tone of the language. Describing the words as reassuring doesn’t tell us whether they actually ease tensions in society.
 
-**B.** The opening says *au même titre que* and *l’un des aspects*: cuisine stands alongside furniture, fashion and cinema as one important cultural element. Calling it the foremost element would impose a hierarchy that the writer does not establish.
+**B.** The speaker calls the current approach *factuel* and *pratico-pratique*. The final list spells out what gets the attention: material, practical and biological aspects. **The speaker thinks today’s discussion dwells on concrete facts and practical concerns**, leaving too little room for beauty.
 
-**C.** The only comment about chefs is that they sometimes rest on their laurels. There is no comparison of their recipes or individual reinterpretations. The contrast between three-star dining and bistro food shows how widely the same attachment is shared, not how chefs reinvent cuisine.
+**C.** A *programme utopique* imagines an ideal world. Here the complaint is almost the reverse: the language is so practical that it leaves out what moves us.
 
-**D.** Louis XVI furniture and Truffaut’s films are examples of respected French culture, not evidence that today’s cuisine reflects its historical moment. The passage describes people’s attachment to cuisine; it does not connect particular dishes or cooking styles with the characteristics of an era.
+**D.** *La terre* appears beside plants in a sentence about feeling a connection to nature. The speaker never describes a particular soil problem or how to treat it.
 
 </details>
 
@@ -373,45 +385,41 @@ Cuisine, on the same footing as Louis XVI-period armchairs, Yves Saint-Laurent d
 
 | Français | English in context |
 | --- | --- |
-| au même titre que | on the same footing as |
-| un fauteuil | an armchair |
-| l’un des aspects | one of the aspects |
-| s’endormir sur ses lauriers | to rest on one’s laurels |
-| cuire | to cook |
-| avoir tendance à | to tend to |
-| soutenir mordicus | to defend tooth and nail |
-| un adepte | a devotee, an enthusiast |
-| la restauration 3 étoiles | three-star dining |
-| qu’importe | what does it matter |
-| la fierté | pride |
-| Homo hexagonus | a humorous name for the French, referring to France’s hexagonal outline |
-| assumé | openly embraced, acknowledged without embarrassment |
+| le discours | the way people talk about a subject |
+| factuel | factual |
+| pratico-pratique | very practical, down-to-earth |
+| oser | to dare |
+| s’épanouir | to flourish |
+| rallier | to win people over |
+| les végétaux | plants |
+| le développement durable | sustainable development |
+| faire vibrer quelqu’un | to stir someone’s emotions |
+| se nourrir de | to draw nourishment from |
+| pas seulement | not only |
 
 ### Reading strategies
 
-**Rebuild the concession as a contrast.** Put each *même si* clause under “despite this”, then put *ils auront tendance à soutenir mordicus la cuisine française* under “still true”. Ask what kind of attachment survives all three objections.
+**Separate *est* from *il faut*.** Make one heading for what the speaker hears now and another for what they want to hear. Which heading does *actuel* in the question point you towards?
 
-**Check the strength of a proposed summary.** Circle *au même titre que* and *l’un des aspects*. When an option introduces a ranking such as *le premier*, look for an actual comparison establishing that ranking instead of treating praise as proof of first place.
+**Read the list after *pas seulement*.** The speaker wants to add beauty and mystery to something already there. Which three adjectives name the existing emphasis?
 
-## Test 28 · Q34 — Laisser respirer la langue française
+## Test 28 · Q34 — Une guide pleine de verve dans les Alpes
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Laisser respirer la langue française](../../../static/study/images/ce/1906cb55015e950bb607.webp)
+![Une guide pleine de verve dans les Alpes](../../../static/study/images/ce/a78930c609732374cf4d.webp)
 
-**Question 34.** Selon ce journaliste, comment la langue française pourrait-elle évoluer ?
+**Question 34.** Où exerce la personne décrite ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-French does not need to defend itself. Above all, it needs to relax. Let’s love it and let it wander, take in slang and foreign words. Let it breathe and find inspiration wherever it wants. Let’s just try to be… cool with it!
+I don’t know her first name, but there’s someone in the Alps with a wonderfully lively turn of phrase. She peppers her tour of the rock engravings, the oldest of which date from the Neolithic period, with fresh perspectives on the prehistoric beginnings of capitalism and male domination. She might sing, provided you don’t applaud, so you can experience the acoustics of a natural amphitheatre of rock. She’ll also invite you to lie down and close your eyes to feel the vibrations of the uranium-rich ground. In short, she’ll guide the tiny creatures that you are through the magnificent folds of the Earth’s crust.
 
-Using that word, I can already imagine the indignation of people who see English as an adversary. To us, English may be a rival, but it is certainly not an enemy. It has borrowed our “rendez-vous”, “savoir-faire”, “déshabillé”, “bureau de change” and “maître d’hôtel”. There is no contradiction between encouraging the use of English on the one hand and actively promoting the French-speaking world on the other.
-
-**Question 34.** According to this journalist, how could French develop?
+**Question 34.** Where does the person described work?
 
 </details>
 
@@ -420,20 +428,20 @@ Using that word, I can already imagine the indignation of people who see English
 
 | | Français | English |
 | --- | --- | --- |
-| A | En diversifiant sa politique linguistique. | By diversifying its language policy. |
-| B | En modernisant son enseignement. | By modernizing the way it is taught. |
-| C | En s’enrichissant de tous types d’apports. | By enriching itself with contributions of all kinds. |
-| D | En valorisant les particularités régionales. | By promoting regional characteristics. |
+| A | Dans un centre de relaxation. | In a relaxation centre. |
+| B | Dans un laboratoire. | In a laboratory. |
+| C | Dans un musée archéologique. | In an archaeology museum. |
+| D | Dans un parc naturel. | In a nature park. |
 
-**Answer: C**
+**Answer: D**
 
-**A.** A deliberate policy in support of French is mentioned at the end, but the writer does not outline different policy measures. The proposed change in the language itself is its openness to new words.
+**A.** Lying down and closing your eyes sounds relaxing, but the guide gives a purpose: to feel the ground vibrating. It’s part of exploring the site.
 
-**B.** Nothing concerns lessons, classroom materials or teaching methods. Encouraging the use of English is not a proposal to modernize French teaching.
+**B.** Uranium is mentioned to describe the ground. Nobody collects a sample or runs a laboratory experiment.
 
-**C.** The invitation to *adopter des mots d’argot ou étrangers* gives two different sources of new vocabulary. **French can grow by taking in contributions from outside a narrow standard**, rather than treating borrowing as a threat. C captures that openness.
+**C.** The Neolithic engravings make a museum tempting. But the group also hears the acoustics of a rocky hollow and moves through the landscape itself.
 
-**D.** Regional varieties could be one kind of linguistic contribution, but the text does not single them out. It explicitly names slang and foreign words, so a region-specific policy is narrower than the writer’s argument.
+**D.** The Alpine setting, rock formations and ground beneath the visitors all point outdoors. **A nature park best fits a tour through the landscape itself**, even though the text doesn’t name a park.
 
 </details>
 
@@ -441,41 +449,41 @@ Using that word, I can already imagine the indignation of people who see English
 
 | Français | English in context |
 | --- | --- |
-| se défendre | to defend oneself |
-| se détendre | to relax |
-| flâner | to wander |
-| l’argot | slang |
-| une rivale | a rival |
-| emprunter | to borrow |
-| un apport | a contribution |
-| volontariste | deliberate and proactive |
-| la francophonie | the French-speaking world |
+| la verve | lively, expressive speech |
+| émailler quelque chose de | to intersperse something with |
+| une gravure rupestre | a rock engraving |
+| les prémices | the beginnings |
+| à condition que | provided that |
+| un cirque rocheux | a natural amphitheatre of rock |
+| s’allonger | to lie down |
+| percevoir | to sense |
+| l’écorce terrestre | the Earth’s crust |
 
 ### Reading strategies
 
-**Follow the verbs after *laissons-la*.** List what French is allowed to do: wander, adopt, breathe and take inspiration. Match those actions to openness, not to a classroom reform.
+**Follow the purpose clauses.** Read on from *pour vous permettre* and *pour percevoir*. What does each unusual instruction help the visitors experience?
 
-**Check the direction of the borrowing.** In *Elle nous a emprunté*, identify *elle* as English and *nous* as French speakers. The example shows languages already exchange words; it is not an argument for keeping them sealed off.
+**Test the setting with two senses.** Could you both hear the sound she demonstrates and feel the ground she describes in the place you’ve chosen?
 
-## Test 28 · Q33 — Peut-on prévoir les effets de la robotisation ?
+## Test 28 · Q33 — Des artistes dans l’ancien hôpital du Mans
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Peut-on prévoir les effets de la robotisation ?](../../../static/study/images/ce/f451cf7b2032c9cae099.webp)
+![Des artistes dans l’ancien hôpital du Mans](../../../static/study/images/ce/ab6c85b2c9d4ab10d390.webp)
 
-**Question 33.** Quelle est la position de l’auteur au sujet de cette étude ?
+**Question 33.** Que cherche à faire le collectif « Espace provisoire » ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-Opinion column
+A fine stroke of the artist’s brush… before the doors close!
 
-A recent study warns of the risks the digital revolution poses to jobs: four jobs in ten could be automated within twenty years. Three million jobs could be lost. What’s the reality? There’s no doubt the digital revolution has already led to the loss of many jobs. But it has created new ones too. A new generation of machines will certainly change the employment landscape. Yet the truth is that nobody can predict where technology will be in ten or twenty years, much less measure its impact on employment.
+The old psychiatric hospital in Le Mans, built in 1828 and listed as a historic monument since 2004, has seen the arrival of a curious band of people. Slated for demolition and renovation, the building has been taken over by artists. It was a wonderful opportunity for the community arts group Espace provisoire to fill the rooms and give them a second life. Some sixty artists have occupied more than 1,000 square metres: musicians, painters, sculptors, photographers… all ready to welcome visitors and anyone who’s curious. The unspoken aim is to prove that culture belongs everywhere.
 
-**Question 33.** What is the author’s position on this study?
+**Question 33.** What is the group Espace provisoire trying to do?
 
 </details>
 
@@ -484,20 +492,20 @@ A recent study warns of the risks the digital revolution poses to jobs: four job
 
 | | Français | English |
 | --- | --- | --- |
-| A | Il critique la méthodologie utilisée. | The author criticizes the methodology used. |
-| B | Il discute la pertinence des exemples. | The author discusses how relevant the examples are. |
-| C | Il nuance les prévisions alarmistes. | The author qualifies the alarming forecasts. |
-| D | Il rectifie les statistiques présentées. | The author corrects the statistics presented. |
+| A | Convertir les lieux en maison de la culture. | Turn the premises into a cultural centre. |
+| B | Diffuser l’art dans des endroits inattendus. | Bring art to unexpected places. |
+| C | Ouvrir un centre de formation artistique. | Open an arts training centre. |
+| D | Rénover les anciens locaux en les décorant. | Renovate the old premises by decorating them. |
 
-**Answer: C**
+**Answer: B**
 
-**A.** The writer questions how far ahead anyone can predict, not the way this study collected or analysed its data. The study’s procedures aren’t described.
+**A.** *Avant fermeture* puts the event just before the building closes. Giving rooms a brief second life doesn’t mean the group plans to turn the hospital into a permanent cultural centre.
 
-**B.** Four in ten and three million are forecasts. The writer doesn’t examine individual cases or ask whether particular examples are representative.
+**B.** The aim is to prove that *la culture est à sa place partout*. An old psychiatric hospital is hardly the first place you’d expect to meet painters and musicians. **By inviting visitors there, the group shows that art can reach people in unexpected settings.**
 
-**C.** The author accepts that jobs have disappeared but adds *elle en a créé de nouveaux aussi*. Then *personne ne peut anticiper* challenges certainty about the next twenty years. **The writer puts the alarming forecasts in perspective without denying that automation will change work.**
+**C.** The artists are ready to welcome *des visiteurs, des curieux*. The people coming in are an audience, not students enrolling in an arts course.
 
-**D.** To *rectifier* the figures, the author would have to show what was wrong with the numbers or give corrected ones. Instead, the author asks whether anyone can predict job losses that far ahead.
+**D.** The building was already *promis à la destruction et à la rénovation*. That’s what’s due to happen to the hospital. The collective is using the rooms for art before then, not taking on the renovation.
 
 </details>
 
@@ -505,45 +513,46 @@ A recent study warns of the risks the digital revolution poses to jobs: four job
 
 | Français | English in context |
 | --- | --- |
-| alerter sur | to warn about |
-| faire peser un risque sur | to put at risk |
-| un poste | a job, position |
-| d’ici vingt ans | within twenty years |
-| qu’en est-il en réalité ? | what’s the reality? |
-| à n’en pas douter | without a doubt |
-| la suppression d’emplois | job losses |
-| à l’horizon de | looking ahead to |
-| encore moins | much less |
-| nuancer | to qualify, put in perspective |
-| une prévision | a forecast |
+| la fermeture | closure |
+| classé | listed, officially protected |
+| de drôles de | unusual, curious |
+| promis à | destined for |
+| investir un lieu | to take over a place |
+| un collectif | a group, a collective |
+| provisoire | temporary |
+| redonner une seconde vie à | to breathe new life into |
+| un curieux | a curious onlooker |
+| non avoué | unspoken |
+| être à sa place | to belong |
+| diffuser | to spread, bring to a wider audience |
 
 ### Reading strategies
 
-**Mark the change of speaker.** Treat the first two sentences as the study’s warning. Read *Qu’en est-il en réalité ?* as the moment the author begins evaluating it.
+**Give the building and the artists separate verbs.** For the hospital, finish “It is due to…” For the artists, finish “They are ready to…” Which sentence describes something the collective itself plans to do?
 
-**Make two time columns.** Under “already,” list both job losses and job creation. Under “in twenty years,” distinguish a general expectation of change from a precise prediction of losses.
+**Test the word *partout*.** Imagine the same artists welcoming visitors at a familiar gallery. Would that example make the point “culture belongs everywhere” as vividly as the old hospital does?
 
-## Test 28 · Q32 — Les appareils Kippit
+## Test 28 · Q32 — Les parents face aux jeux vidéo de leurs enfants
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Les appareils Kippit](../../../static/study/images/ce/4bd48b00147db10283e4.webp)
+![Les parents face aux jeux vidéo de leurs enfants](../../../static/study/images/ce/188ea80a7d4902d5c5c0.webp)
 
-**Question 32.** Quels sont les engagements pris par l’entreprise Kippit ?
+**Question 32.** Que préconise le médecin aux parents ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-Shocked by cases of consumers trapped by planned obsolescence, the founders of Kippit are starting to make technologically simple household appliances so that they cause less pollution and are easy to repair.
+At the start of adolescence, around the age of 11 or 12, children long for independence. At this stage, screens play an important part in helping them fit in socially, but there’s also a growing risk of overuse.
 
-The founders are launching their range with a simple item, the kettle, and then want to move on to a multifunction toaster and a washing machine. Kippit products are designed to be completely dismantled; diagrams are supplied, along with help obtaining spare parts and repairing your appliance if necessary.
+“Parents need to stop telling children what to do and start guiding them.” To make it easier to talk to each other, Dr Huerre recommends that parents join their child in exploring the games the child enjoys and how they navigate the web.
 
-Besides being run by supporters of the circular economy, the company also has a strong social conscience, providing decent working conditions and pay for those involved in manufacturing.
+“Instead of being afraid of video games, ask your child to show them to you and don’t hesitate to play along. Some games are a real visual and aesthetic delight,” he advises.
 
-**Question 32.** What commitments has Kippit made?
+**Question 32.** What does the doctor recommend to parents?
 
 </details>
 
@@ -552,20 +561,20 @@ Besides being run by supporters of the circular economy, the company also has a 
 
 | | Français | English |
 | --- | --- | --- |
-| A | Adopter une approche durable et éthique. | Adopt a sustainable and ethical approach. |
-| B | Être à la pointe de l’innovation et du progrès. | Be at the forefront of innovation and progress. |
-| C | Insérer et former des personnes sans emploi. | Help unemployed people enter the workforce and provide them with training. |
-| D | Offrir des produits insolites et à bas prix. | Offer unusual, low-priced products. |
+| A | De participer à l’exploration du monde numérique. | Join in exploring the digital world. |
+| B | De restreindre le temps consacré aux jeux vidéo. | Limit the time spent playing video games. |
+| C | De sélectionner des contenus adaptés aux enfants. | Select child-appropriate content. |
+| D | De surveiller la navigation des jeunes sur la toile. | Monitor young people’s web browsing. |
 
 **Answer: A**
 
-**A.** The decisive clues cover two different responsibilities: *moins polluants et faciles à réparer* describes the environmental commitment, while *des conditions de travail et des salaires corrects* describes the treatment of workers. **Repairable, less-polluting products support sustainability; decent conditions and pay support ethical manufacturing.** A combines both commitments rather than explaining only one paragraph.
+**A.** A child shows a parent a favourite game and the parent joins in. Now they have something they can talk about. This is what the doctor means by *accompagnement*: **exploring the child’s digital world together**.
 
-**B.** The appliances are deliberately *technologiquement simples*. A multifunction toaster is mentioned, but the reason for the design choices is lower pollution and easier repair, not a promise to lead technological progress. Making a new product does not by itself establish a cutting-edge innovation policy.
+**B.** The risk of overuse explains why parents might worry. The doctor’s advice begins with asking the child to show them a game. He never tells them to shorten playing time.
 
-**C.** The company promises decent conditions for people involved in manufacturing. The passage does not identify them as unemployed recruits or describe any training or employment-integration programme. A social conscience is broader than this particular, unsupported commitment.
+**C.** In *les jeux qui l’intéressent*, the games are ones the child already likes. The parent is invited to discover those games, not to draw up a list of approved ones.
 
-**D.** The range begins with familiar household products: a kettle, a toaster and a washing machine. Nothing describes them as unusual, and no price claim is made. Technological simplicity and repairability cannot be converted into a promise of low purchase prices.
+**D.** The web is mentioned, but notice *afin de faciliter les échanges*. The point is to make conversation easier. Letting a child show you around is different from monitoring where they go.
 
 </details>
 
@@ -573,48 +582,46 @@ Besides being run by supporters of the circular economy, the company also has a 
 
 | Français | English in context |
 | --- | --- |
-| l’obsolescence programmée | planned obsolescence |
-| piégé | trapped |
-| lancer la fabrication | to start manufacturing |
-| un appareil électroménager | a household appliance |
-| une gamme | a product range |
-| une bouilloire | a kettle |
-| un grille-pain multifonction | a multifunction toaster |
-| un lave-linge | a washing machine |
-| démontable | able to be taken apart |
-| une pièce de rechange | a spare part |
-| l’économie circulaire | the circular economy |
-| une conscience sociale | a social conscience |
-| des conditions de travail | working conditions |
-| des salaires corrects | decent pay |
+| aspirer à l’autonomie | to long for independence |
+| l’intégration sociale | fitting in socially |
+| les risques d’excès se profilent | the risk of overuse is emerging |
+| une position de prescription | a role in which you tell others what to do |
+| l’accompagnement | supportive guidance |
+| circuler sur la toile | to find one’s way around the web |
+| faciliter les échanges | to make conversation easier |
+| au lieu de | instead of |
+| n’hésitez pas à | feel free to, don’t hesitate to |
+| préconiser | to recommend |
+| restreindre | to limit |
+| surveiller | to monitor, keep an eye on |
 
 ### Reading strategies
 
-**Build a two-column evidence map.** Write “products” above one column and “workers” above the other. Place the repair and pollution details in the first and the working-condition details in the second; then test whether an option accounts for both.
+**Rewrite the advice as a conversation.** Try “Show me how you play” beside “I’ll check what you play.” Which invitation could naturally be followed by *jouer avec lui*?
 
-**Check purposes instead of product associations.** Underline the purpose introduced by *pour qu’ils soient*. Before choosing an option about innovation or price, ask whether that purpose actually mentions either one; a product name or a simple design is not enough.
+**Separate the risk from the advice.** Underline the actions after *demandez-lui* and *n’hésitez pas*. Does either one set a time limit?
 
-## Test 28 · Q31 — Le tournant de Bois & Cie
+## Test 28 · Q31 — Ce qui a fait le succès de Paul Bocuse
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Le tournant de Bois & Cie](../../../static/study/images/ce/53761fe95478c41bae45.webp)
+![Ce qui a fait le succès de Paul Bocuse](../../../static/study/images/ce/610b94b95bdc58dd81d8.webp)
 
-**Question 31.** Quelle décision cette association a-t-elle prise ?
+**Question 31.** D’après ce journaliste, quelle a été la clé du succès de Paul Bocuse ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-Bois & Cie was originally conceived as a workshop for sharing woodworking skills. For more than a decade, enthusiasts got together to make furniture and other objects by reusing scrap wood.
+Paul Bocuse was neither the most creative nor the most technically accomplished of that exceptional generation of chefs that produced internationally renowned cooks. But he had vision, nerve and a real gift for leadership.
 
-A few years ago, the association changed direction: it would build wooden homes that could be taken apart, for people in precarious circumstances. Bois & Cie employs people on contracts designed to help them enter the workforce. It has found that difficulty finding work often goes hand in hand with difficulty finding somewhere to live.
+To give chefs a more imposing presence, he popularized the famous white “master chef” jacket with the chef’s name embroidered across the chest, along with an oversized chef’s hat reminiscent of a pharaoh’s headdress.
 
-The association then decided to make building homes its main activity and launched the Toits & Cie project.
+From the very beginning, his personality and his way with words were a hit with the press. Journalists wrote one flattering profile after another, bringing customers flocking to his restaurant.
 
-**Question 31.** What decision did this association make?
+**Question 31.** According to this journalist, what was the key to Paul Bocuse’s success?
 
 </details>
 
@@ -623,20 +630,20 @@ The association then decided to make building homes its main activity and launch
 
 | | Français | English |
 | --- | --- | --- |
-| A | Abandonner le travail du bois. | To stop working with wood. |
-| B | Aider les plus démunis à se loger. | To help those most in need find housing. |
-| C | Bâtir des locaux commerciaux. | To build commercial premises. |
-| D | Développer l’activité de recyclage. | To expand its recycling activities. |
+| A | Sa connaissance des médias. | His knowledge of the media. |
+| B | Ses méthodes ancestrales. | His use of age-old methods. |
+| C | Ses recettes originales. | His original recipes. |
+| D | Son charisme incroyable. | His extraordinary charisma. |
 
-**Answer: B**
+**Answer: D**
 
-**A.** The new homes are still made *en bois*. The association changed what it makes, not the material it works with.
+**A.** The press helped bring in customers, but the sentence tells us why journalists liked him: his personality and wit. We’re never told he had special knowledge of how the media worked.
 
-**B.** *Des habitats démontables* are homes that can be taken apart. The phrase *pour des publics précaires* tells you who will live in them: people in difficult circumstances. **The group is using its woodworking skills to help people in need find a place to live.**
+**B.** The reference to the pharaohs is about the shape of his enormous hat. It tells us nothing about using ancient cooking techniques.
 
-**C.** *Habitats*, *un toit* and *habitations* all point to places for people to live. None suggests a shop or an office.
+**C.** The journalist starts by denying that Bocuse was the most creative chef of his generation. No signature recipe is offered to explain the crowds.
 
-**D.** Reusing scrap wood was part of the old furniture workshop. The decision after *a pris un tournant* concerns housing, not an increase in recycling.
+**D.** Bocuse had *du culot* and a gift for leading people. His personality and memorable turns of phrase won over journalists, whose profiles brought in diners. **His ability to make an impression on people** is what *charisme* captures.
 
 </details>
 
@@ -644,41 +651,46 @@ The association then decided to make building homes its main activity and launch
 
 | Français | English in context |
 | --- | --- |
-| le savoir-faire | practical skills, know-how |
-| une décennie | a decade |
-| un rebut | scrap, discarded material |
-| prendre un tournant | to change direction |
-| démontable | able to be taken apart |
-| des publics précaires | people in insecure circumstances |
-| trouver un toit | to find somewhere to live |
-| le cœur d’activité | the main line of work |
-| des locaux commerciaux | business premises |
+| voir éclore | to see the emergence of |
+| de renommée internationale | internationally renowned |
+| avoir du culot | to have nerve |
+| un meneur | a leader |
+| histoire de | just to, with the idea of |
+| brodé | embroidered |
+| une toque | a chef’s hat |
+| démesuré | oversized |
+| le sens de la formule | a way with words |
+| faire mouche | to hit the mark |
+| un portrait flatteur | a flattering profile |
+| affluer | to flock in |
 
 ### Reading strategies
 
-**Put a divider at *a pris un tournant*.** Sketch what the workshop made on either side of that phrase. Which material would you use in both sketches?
+**Read the contrast as a shortlist.** Cross out the two superlatives after *n’était pas*. Circle the three qualities after *mais*. What sort of person do those qualities describe?
 
-**Give *un toit* its everyday meaning.** If someone says *je cherche un toit*, are they shopping for roofing materials or looking for a place to live? Which word in the last sentence confirms it?
+**Walk backwards from the diners.** What brought them in? The profiles. Why were the profiles so positive? Find the subjects of *ont fait mouche*. Those words take you one step closer to the cause.
 
-## Test 28 · Q30 — Sur les routes d’Europe
+## Test 28 · Q30 — Une classe adaptée aux troubles du langage
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Sur les routes d’Europe](../../../static/study/images/ce/75da46a90f6b6c53828d.webp)
+![Une classe adaptée aux troubles du langage](../../../static/study/images/ce/facd578dd8d21ea88b1c.webp)
 
-**Question 30.** Que fait l’auteur de cet article ?
+**Question 30.** Que peuvent faire ces jeunes grâce à ce projet ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-Many tourists drive around Europe in summer without necessarily knowing the rules in force in each country. What they need to know is that the differences between national laws can be considerable.
+There are ten of them, and they all have a “dys” condition, such as dyslexia or dysphasia. Aged 11 to 13, these children with language difficulties have been attending an integrated class at Petite-Lande middle school since the start of the school year, with a team of specialists supporting them.
 
-Whereas the motorway speed limit is 130 km/h in France, it’s only 120 km/h in Belgium, Spain or Portugal. As for the permitted blood alcohol level, it ranges from 0.8 g/l in Ireland to zero in the Czech Republic.
+“The children don’t follow a standard programme. Over four years they’ll learn basic academic skills, gain independence in daily life and choose a career direction through work placements.”
 
-**Question 30.** What does the author of this article do?
+At the school they can mix with young people their own age and share in some activities and projects, such as physical education classes and outings.
+
+**Question 30.** What does this project enable these young people to do?
 
 </details>
 
@@ -687,20 +699,20 @@ Whereas the motorway speed limit is 130 km/h in France, it’s only 120 km/h in 
 
 | | Français | English |
 | --- | --- | --- |
-| A | Il commente une loi. | He comments on a law. |
-| B | Il donne un conseil. | He gives advice. |
-| C | Il formule une plainte. | He makes a complaint. |
-| D | Il raconte une anecdote. | He tells a short story about an incident. |
+| A | Guérir de leurs troubles du langage. | Recover from their language disorders. |
+| B | Intégrer une classe traditionnelle. | Join a regular class. |
+| C | Préparer leur entrée au collège. | Prepare to start middle school. |
+| D | Profiter d’un encadrement spécifique. | Benefit from specialist support. |
 
-**Answer: B**
+**Answer: D**
 
-**A.** *Législations* makes this tempting. But the author doesn’t discuss the merits of any one law. He compares several countries’ rules to show why a traveller needs to check them.
+**A.** The aims are academic skills, independence and career guidance. Those are educational goals, not a promise to cure a language disorder.
 
-**B.** Some tourists drive abroad without knowing the local rules. *Ce qu’il faut savoir* introduces what they need to keep in mind: the same speed may be allowed on one side of a border but not on the other. **The advice is to check the rules in each country rather than assume they’re the same as at home.** It’s implied by the examples, not phrased as a direct command.
+**B.** *Classe intégrée* means the group is part of the school. They share some activities with other pupils but explicitly *ne suivent pas une formation classique*.
 
-**C.** The author points out a gap in some tourists’ knowledge, but he doesn’t complain about their behaviour or say the differences between countries are unfair.
+**C.** *Depuis la rentrée au collège Petite-Lande* places them at the school already. Their placements help prepare for a future career, not for admission to this school.
 
-**D.** There’s no particular driver and no account of something that happened on a trip. The examples compare national rules rather than telling a story.
+**D.** A team of professionals works with the group on a programme different from the usual one. **The pupils receive support tailored to their needs while attending school with their peers.**
 
 </details>
 
@@ -708,44 +720,44 @@ Whereas the motorway speed limit is 130 km/h in France, it’s only 120 km/h in 
 
 | Français | English in context |
 | --- | --- |
-| parcourir | to travel around |
-| sans forcément | without necessarily |
-| en vigueur | in force |
-| ce qu’il faut savoir | what you need to know |
-| notable | considerable, significant |
-| la législation | legislation, the law |
-| alors que | whereas |
-| une autoroute | a motorway |
-| quant à | as for |
-| le taux d’alcoolémie | blood alcohol level |
-| un conseil | a piece of advice |
-| formuler une plainte | to make a complaint |
-| une anecdote | a brief account of an incident |
+| la rentrée | the start of the school year |
+| un trouble du langage | a language disorder |
+| un collège | a middle school, lower secondary school |
+| une classe intégrée | an integrated class |
+| acquérir | to acquire |
+| l’autonomie | independence |
+| au quotidien | in everyday life |
+| un stage en entreprise | a work placement |
+| une sortie | a school outing |
+| un encadrement spécifique | specialized guidance and support |
 
 ### Reading strategies
 
-**Give both examples one heading.** Cover the figures. What claim still links motorway speeds and alcohol limits? The author’s reason for including both is more important here than any one number.
+**Draw the school around the class.** Inside one building, draw a separate classroom and a shared sports hall. Which details fit in each space? Does sharing one activity imply the pupils share every lesson?
 
-**Turn the examples into a travel tip.** Imagine a friend about to drive from France to Belgium. Start with “Before you cross the border, remember to…” Does that sentence help the driver or pass judgement on a law?
+**Read the goals as verbs.** List what follows *ils vont*: acquire basic skills, become more independent and choose a direction. Which answer describes the support that makes those goals possible?
 
-## Test 28 · Q29 — Le bien-être à la rentrée
+## Test 28 · Q29 — Avant de fermer les centrales
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Le bien-être à la rentrée](../../../static/study/images/ce/380189bec132c2c7f34a.webp)
+![Avant de fermer les centrales](../../../static/study/images/ce/07570fb73814173e9cb0.webp)
 
-**Question 29.** Quelle tendance est dans l’air du temps ?
+**Question 29.** Quelle est l’idée développée par l’auteur ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-Be yourself—or, if you aren’t, become yourself! In September, the start of the new term brings the covers of self-help books and introductions to meditation into view in the Paris Métro corridors and bookshop windows. They are meant to make it easier for holidaymakers to return to the office.
-Cédric Klapisch’s new film contributes in its own way to this wave of well-being against a grey backdrop. You will see your monotonous life unfold, rescued by the promise of a great happiness encountered at the last moment. The film’s main reference remains psychoanalysis. Serenity lies at the end of the journey, with this secret: learning to love yourself so that you can love someone else.
+Phasing out nuclear power cannot be undertaken for ideological and political reasons alone. The question of what energy sources will take its place must be addressed beforehand, particularly in the case of the wood sector.
 
-**Question 29.** What is the current trend?
+Provided it is prepared for the task, that sector probably has the capacity to handle a substantial part of the energy transition as nuclear power plants are gradually shut down.
+
+Otherwise, contrary to popular belief, moving away from nuclear power could amount to trading one problem for another.
+
+**Question 29.** What idea does the author develop?
 
 </details>
 
@@ -754,20 +766,20 @@ Cédric Klapisch’s new film contributes in its own way to this wave of well-be
 
 | | Français | English |
 | --- | --- | --- |
-| A | Commencer une thérapie. | Starting therapy. |
-| B | Multiplier les passe-temps. | Taking up more hobbies. |
-| C | Rechercher l’âme sœur. | Looking for a soulmate. |
-| D | Travailler sur soi-même. | Working on oneself. |
+| A | Le recours à l’énergie nucléaire sera toujours indispensable. | Nuclear power will always be indispensable. |
+| B | Le développement d’autres énergies que le nucléaire est superflu. | Developing energy sources other than nuclear power is unnecessary. |
+| C | Le renoncement au nucléaire doit être mûrement planifié. | Phasing out nuclear power must be carefully planned. |
+| D | L’exploitation des forêts pour pallier entièrement le nucléaire. | Using forests to replace nuclear power entirely. |
 
-**Answer: D**
+**Answer: C**
 
-**A.** Psychoanalysis is a reference point for the film. The wider trend also includes meditation and self-help books, neither of which requires starting therapy.
+**A.** *Uniquement* limits the objection: political and ideological reasons **alone** won’t do. The author goes on to consider a gradual shutdown, not to insist that nuclear power will always be necessary.
 
-**B.** The books and the film aim to make returning to work easier. They aren’t encouraging people to fill their free time with more and more activities.
+**B.** The writer wants the question of replacement sources addressed *préalablement*. It would make little sense to insist on doing that first if alternatives were unnecessary.
 
-**C.** Loving someone else is the hoped-for outcome in the film. The step the film recommends first is *apprendre à s’aimer*, which also connects to the self-help books.
+**C.** The question of replacement energy *doit être posée préalablement*, before plants close. Even the wood sector can help only *à condition d’y être préparée*. **The author wants a carefully planned transition so that solving one problem doesn’t create another.**
 
-**D.** The books promise *développement personnel*, and the film’s message is *apprendre à s’aimer*. Both turn the reader’s or viewer’s attention inward. **The common trend is working on yourself**, whether through meditation or learning to like who you are.
+**D.** *Une partie importante* means a substantial share. Even that contribution depends on preparation. *Entièrement* turns one possible part of the solution into a complete replacement.
 
 </details>
 
@@ -775,42 +787,44 @@ Cédric Klapisch’s new film contributes in its own way to this wave of well-be
 
 | Français | English in context |
 | --- | --- |
-| la rentrée | the return to school/work after summer |
-| faire passer la pilule | to make something unpleasant easier to accept |
-| sérénité | serenity |
-| au bout du chemin | at the end of the journey |
-| les vitrines des libraires | bookshop windows |
-| sur fond de grisaille | against a gloomy backdrop |
-| in extremis | at the very last moment |
-| apprendre à s’aimer | to learn to love oneself |
+| l’abandon de | giving up, phasing out |
+| entreprendre | to undertake |
+| uniquement | solely |
+| la substitution | replacement |
+| préalablement | beforehand |
+| la filière bois | the wood sector |
+| à condition de | provided that |
+| vraisemblablement | probably |
+| une centrale nucléaire | a nuclear power plant |
+| dans le cas contraire | otherwise |
+| s’apparenter à | to be akin to |
+| mûrement planifié | carefully planned |
 
 ### Reading strategies
 
-**Read *cette vague* backwards.** Cover the rest of the film description. Which titles would you expect to see in the bookshop windows from the opening paragraph? They give the wave its name.
+**Unpack *dans le cas contraire*.** Try “if the wood sector isn’t prepared” in its place. What does the writer fear will happen then? Notice that the warning depends on a condition.
 
-**Track the two uses of *aimer*.** In *s’aimer*, the affection turns back on the person. In *aimer quelqu’un d’autre*, it reaches someone else. Which step does the writer put first?
+**Keep the size of the claim intact.** Put *une partie importante* beside *entièrement*. Suppose wood could supply half of what was needed. Which of those expressions could still be true?
 
-## Test 28 · Q28 — Quand le cinéma programme du sport et de l’opéra
+## Test 28 · Q28 — Les bonbons et les choix des consommateurs
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Quand le cinéma programme du sport et de l’opéra](../../../static/study/images/ce/f6d57f9d59bddd12c266.webp)
+![Les bonbons et les choix des consommateurs](../../../static/study/images/ce/59b03f5d812b92ec4fce.webp)
 
-**Question 28.** À quel problème sont confrontés les distributeurs indépendants ?
+**Question 28.** Que dénonce l’auteur de cet article ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-Independent distributors are worried that cinemas are devoting more and more screenings to live performances (operas and ballets) or sport.
+Have you ever watched families filling little bags of sweets at a confectionery stall? An American researcher has shown that they buy more sweets when the sweets come in different colours.
 
-These distributors are the most vulnerable link in the film industry. They take risks when releasing films, and it falls to them to pay for most of the conversion of cinemas to digital projection.
+Many similar observations show that food companies know how we behave and how we make some of our decisions. For example, they exploit the natural preference for sugar that we have at every age. They know that in some families children and young people are taught too little about nutrition, and they take advantage of that.
 
-So they take a dim view of multiplexes using digital equipment to show things other than their films, especially at weekends, at times when films are barred from television to protect cinema attendance.
-
-**Question 28.** What problem do independent distributors face?
+**Question 28.** What does the writer of this article condemn?
 
 </details>
 
@@ -819,20 +833,20 @@ So they take a dim view of multiplexes using digital equipment to show things ot
 
 | | Français | English |
 | --- | --- | --- |
-| A | La diffusion grandissante d’œuvres non cinématographiques. | The growing number of screenings of non-film content. |
-| B | La forte concurrence des vidéos à la demande à la télévision. | The intense competition from video on demand on television. |
-| C | Le désintérêt croissant du public pour les productions indépendantes. | The public’s growing lack of interest in independent productions. |
-| D | Les nombreux échecs des projections proposées le week-end. | The many failed weekend screenings. |
+| A | La manipulation des clients par les industriels. | The way manufacturers manipulate customers. |
+| B | L’attitude imprévisible des consommateurs. | The unpredictable behaviour of consumers. |
+| C | L’uniformisation des saveurs et des goûts. | Flavours and tastes becoming more and more alike. |
+| D | L’utilisation abusive des produits de synthèse. | The excessive use of synthetic ingredients. |
 
 **Answer: A**
 
-**A.** *De plus en plus de séances* means more and more screening slots. What’s filling them? Operas, ballets and sporting events. **Cinemas are increasingly using their screens for things other than films**, even at weekends when the distributors particularly want their films shown.
+**A.** The colour example shows how a change in what shoppers see can affect how much they buy. Companies exploit our taste for sugar (*elles exploitent*) and take advantage of gaps in nutrition education (*en profitent*). **The criticism is that companies use that knowledge to steer customers’ choices.**
 
-**B.** The television reference is to a restriction on broadcasting films meant to protect cinemas. The competing programmes in the article are shown inside the cinemas, not on demand at home.
+**B.** If customers were unpredictable, it would be hard to take advantage of their habits. The example shows a pattern: put different colours on offer and families tend to buy more.
 
-**C.** The cinemas are changing what they schedule. Nothing measures whether audiences have lost interest in independent films.
+**C.** A shared preference for sugar is described as *innée*, something we’re born with. The writer doesn’t say manufacturers have made everyone’s tastes alike or that all the sweets taste the same.
 
-**D.** The concern is what gets a weekend slot, not how many screenings have flopped. There are no attendance figures or reports of failure.
+**D.** Different colours might make you think of artificial colouring, but the study looks at how much people buy. It never identifies what gives the sweets their colours or how much of it is used.
 
 </details>
 
@@ -840,43 +854,46 @@ So they take a dim view of multiplexes using digital equipment to show things ot
 
 | Français | English in context |
 | --- | --- |
-| une séance | a screening, time slot |
-| le spectacle vivant | live performance |
-| un maillon | a link in a chain |
-| la sortie d’un film | a film’s release |
-| c’est à eux de | it falls to them to |
-| la numérisation | the switch to digital technology |
-| voir d’un mauvais œil | to take a dim view of |
-| être interdit d’antenne | to be barred from broadcast |
-| être confronté à | to face |
+| être en train de | to be in the middle of doing something |
+| un sachet de bonbons | a small bag of sweets |
+| un stand de confiserie | a sweet stall |
+| en acheter plus | to buy more of them |
+| une entreprise agroalimentaire | a food company |
+| prendre une décision | to make a decision |
+| exploiter | to exploit, use to one’s advantage |
+| une préférence innée | an inborn preference |
+| défaillant | inadequate, falling short |
+| en profiter | to take advantage of it |
+| dénoncer | to speak out against, condemn |
+| un produit de synthèse | a synthetic product |
 
 ### Reading strategies
 
-**Turn examples into a category.** What do an opera, a ballet and a match have in common when you see them at a cinema? Now match *de plus en plus* to a word in the options.
+**Track the two uses of *elles*.** Who buys more sweets in the first paragraph? Who takes advantage of a preference for sugar in the second?
 
-**Keep the two screens apart.** Write “cinema” over *opéras, ballets* and “TV” over *interdit d’antenne*. Which screen is showing something the distributors object to?
+**Listen for a change in tone.** Compare *connaissent* with *exploitent* and *en profitent*. Which verbs would you need to explain why the question says *dénonce*?
 
-## Test 28 · Q27 — André Gorz dans Lettre à G
+## Test 28 · Q27 — La Renaissance en hiver
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![André Gorz dans Lettre à G](../../../static/study/images/ce/994531c913cc215566f6.webp)
+![La Renaissance en hiver](../../../static/study/images/ce/c114d77a3dd129e68b65.webp)
 
-**Question 27.** Dans cet article, qu’apprend-on sur André Gorz ?
+**Question 27.** D’où est tiré ce texte ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-Letter to G, a fascinating documentary
+Renaissance: a word rich in meaning in so many ways
 
-The four young directors of this documentary about philosopher and journalist André Gorz decided to make the film after coming across his ideas almost by chance. Neither didactic nor austere nor alarmist, the film broadens our horizons and comes at just the right time to remind us that political ecology can offer a fresh start. It introduces this unconventional writer while giving a clear account of his vision of social emancipation at a time of ecological emergency.
+Historically, it marks the transition to a vibrant, creative new era. A return to our roots, and humanist artists fired by the idea of a new age full of hope and faith in humankind. These different interpretations have inspired the new collection. Renaissance also means fresh energy, a new burst of vitality.
 
-Even though the situation today is serious, in his view the sum of our psychological and scientific knowledge opens up “opportunities for emancipation, development and a richer life that have never existed before.”
+With a more urban look, this line offers men and women close-fitting cuts and lively colours. They’ll find outfits that suit them, ready to face winter with a smile and a little imagination.
 
-**Question 27.** What does this article tell us about André Gorz?
+**Question 27.** Where does this text come from?
 
 </details>
 
@@ -885,20 +902,20 @@ Even though the situation today is serious, in his view the sum of our psycholog
 
 | | Français | English |
 | --- | --- | --- |
-| A | Il dissocie environnement et questions sociales. | He treats the environment and social issues as separate matters. |
-| B | Il envisage avec optimisme les futurs possibles. | He takes an optimistic view of possible futures. |
-| C | Il reste sceptique envers les scientifiques. | He remains sceptical about scientists. |
-| D | Il s’associe à l’écriture d’un documentaire. | He helps write a documentary. |
+| A | D’un catalogue de styliste. | A fashion designer’s catalogue. |
+| B | D’un dictionnaire philosophique. | A dictionary of philosophy. |
+| C | D’un manuel d’histoire de l’art. | An art history textbook. |
+| D | D’une présentation de musée. | An introduction to a museum. |
 
-**Answer: B**
+**Answer: A**
 
-**A.** The review puts his *projet d’émancipation sociale* in the context of *l’urgence écologique*. His project brings the two concerns together.
+**A.** The last line invites men and women to imagine wearing the new collection this winter. *Coupes près du corps* describes how the clothes fit and *couleurs toniques* how they look. **This is a designer presenting a clothing range to potential customers.**
 
-**B.** After acknowledging a serious situation, Gorz sees opportunities to improve life *qui n’ont jamais existé avant*. **He believes knowledge makes better futures possible.** Optimism here is hope about what can be done, not denial of the emergency.
+**B.** The opening explores different meanings of *Renaissance*, but those meanings are inspiration for a product. A dictionary wouldn’t normally tell readers what outfits they’ll find for winter.
 
-**C.** Scientific knowledge is part of what he credits with opening up possibilities. The article offers no sign that he distrusts scientists.
+**C.** The humanist artists supply a theme. The writer quickly leaves them behind to describe what men and women can wear today rather than teaching us about a period of art.
 
-**D.** The four young filmmakers discovered Gorz’s ideas and made a film *consacré au* philosophe, about him. Being the subject of their film doesn’t make him one of its writers.
+**D.** A museum can have a *collection*, too. But *des tenues à leurs mesures* are outfits to fit the readers themselves, not exhibits for them to look at.
 
 </details>
 
@@ -906,43 +923,41 @@ Even though the situation today is serious, in his view the sum of our psycholog
 
 | Français | English in context |
 | --- | --- |
-| consacré à | devoted to |
-| par hasard | by chance |
-| austère | severe, austere |
-| arriver à point nommé | to come at just the right moment |
-| une renaissance | a rebirth, fresh start |
-| atypique | unconventional |
-| même si | even though |
-| selon lui | in his view |
-| l’enrichissement de la vie | making life richer |
+| à de nombreux égards | in many respects |
+| effervescent | buzzing with energy |
+| un retour aux sources | a return to one’s roots |
+| un regain de vitalité | a fresh burst of energy |
+| une ligne | a clothing range |
+| une coupe | a cut, a style |
+| près du corps | close-fitting |
+| une tenue | an outfit |
+| affronter | to face, brave |
 
 ### Reading strategies
 
-**Separate the critic from the thinker.** *Passionnant* tells you what the reviewer thinks of the film. Find *selon lui* to locate the claim attributed to Gorz.
+**Read the ending before deciding on a genre.** Cover the opening about history and ask what someone could actually take home from this *collection*. Then put the history back in as a possible design theme.
 
-**Finish the concession.** Read “Even though the situation is serious…” aloud and supply the rest. Is the main clause about a limit or an opportunity?
+**Test the sense of *coupe*.** Read the words immediately on either side of *près du corps*. Would a cup or a trophy fit the reference to bodies, colours and outfits as well as a cut of clothing?
 
-## Test 28 · Q26 — Ludovic défend son métier de charcutier
+## Test 28 · Q26 — Les algues dans l’assiette
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Ludovic défend son métier de charcutier](../../../static/study/images/ce/163710b43db614dfcf5c.webp)
+![Les algues dans l’assiette](../../../static/study/images/ce/2e50ea368da0c394ecc7.webp)
 
-**Question 26.** Quel message cet homme veut-il transmettre ?
+**Question 26.** Quelle place occupent les algues en France ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-He wants to restore the reputation of charcuterie.
+Long overlooked, seaweed seems to be gradually winning consumers over
 
-The trade, of course, but also the food itself. “People imagine a big fellow in a bloodstained apron working in the cold,” Ludovic says wryly. “It’s quite the opposite! We work with fine ingredients in modern preparation kitchens. We have a great time cooking and never get bored. When it’s natural, charcuterie is an excellent food. Nutritionists should show a bit of judgement.”
+These sea vegetables sometimes have a poor reputation because they’re confused with the green algae that pollute the coast. Yet although seaweed isn’t part of our food culture yet, consumption is increasing. “Are Westerners ready to make it an everyday food?” asks Dr Arnaud Cocaul. It’s far from certain. “Despite its nutritional benefits, consumption will probably remain limited,” the nutritionist believes.
 
-Another of this purist’s preoccupations is the distinction between trades. “How can anyone claim to be a butcher, a charcuterie specialist and a caterer all at once? It makes no sense!”
-
-**Question 26.** What message does this man want to get across?
+**Question 26.** What place does seaweed have in France?
 
 </details>
 
@@ -951,20 +966,20 @@ Another of this purist’s preoccupations is the distinction between trades. “
 
 | | Français | English |
 | --- | --- | --- |
-| A | L’avenir de son travail est menacé par l’industrie agroalimentaire. | The food industry threatens the future of his work. |
-| B | La qualité des produits charcutiers est reconnue par les médecins. | Doctors recognize the quality of charcuterie products. |
-| C | Le passage d’un métier de bouche à un autre se fait facilement. | It’s easy to move from one culinary trade to another. |
-| D | L’image attachée à sa profession est stéréotypée et peu valorisante. | The image of his profession is stereotyped and unflattering. |
+| A | Elles font partie de la gastronomie régionale. | It is part of regional cuisine. |
+| B | Les gens en mangent plus que par le passé. | People eat more of it than they used to. |
+| C | Les médecins conseillent leur usage en cuisine. | Doctors recommend using it in cooking. |
+| D | Leur culture augmente rapidement sur les côtes. | Seaweed farming is increasing rapidly along the coasts. |
 
-**Answer: D**
+**Answer: B**
 
-**A.** Ludovic wants to change how people see his trade. He doesn’t blame industrial food producers or predict that his job will disappear.
+**A.** *Ne font pas encore partie de notre univers culturel alimentaire* presents seaweed as unfamiliar in the diet. The article doesn’t identify a region where it’s a traditional ingredient.
 
-**B.** He praises the food himself. *Les nutritionnistes devraient* expresses what he thinks nutritionists should do, not an endorsement doctors have given.
+**B.** The key phrase is *leur consommation est en progression*. It’s the amount eaten that’s going up. **People are eating more seaweed than before.** The nutritionist can still expect consumption to remain modest: a small amount can grow and still be small.
 
-**C.** He calls the claim to practise three trades at once *un non-sens*. He insists on the differences between them rather than describing easy career changes.
+**C.** The doctor acknowledges *leurs bienfaits nutritionnels*. That’s a statement about nutritional benefits. His prediction about how much people will eat isn’t advice to start cooking with seaweed.
 
-**D.** *On s’imagine* introduces the grim picture of a man in a stained apron. Ludovic replies *c’est tout le contraire*: he describes fine ingredients, modern kitchens and the pleasure of cooking. **He wants to challenge an unflattering stereotype of his work.**
+**D.** The coast comes up because of pollution by green algae. What’s increasing is *leur consommation*, not the area of seaweed farms or the speed at which they’re expanding.
 
 </details>
 
@@ -972,45 +987,42 @@ Another of this purist’s preoccupations is the distinction between trades. “
 
 | Français | English in context |
 | --- | --- |
-| réhabiliter | to restore the reputation of |
-| la charcuterie | prepared meats and the craft of making them |
-| un tablier | an apron |
-| ironiser | to say wryly |
-| s’éclater | to have a great time |
-| faire preuve de discernement | to show good judgement |
-| un métier de bouche | a culinary trade |
-| un traiteur | a caterer |
-| peu valorisant | unflattering |
+| les algues | seaweed, algae |
+| délaissé | neglected, overlooked |
+| peu à peu | gradually |
+| séduire | to win over |
+| le littoral | the coast |
+| être mal considéré | to have a poor reputation |
+| pourtant | yet |
+| être en progression | to be increasing |
+| un produit courant | an everyday product |
+| malgré | despite |
+| un bienfait | a benefit |
+| sans doute | probably |
 
 ### Reading strategies
 
-**Give the two uses of *on* different speakers.** Try “people imagine” for the first and “we have fun” for the second. Which picture reflects the worker’s own experience?
+**Put the verbs on a timeline.** Use “long neglected” for *longtemps délaissées*, “rising now” for *est en progression* and “probably still limited later” for *restera*. Which phrase describes an observed change?
 
-**Replace *devraient* with *font*.** Would “nutritionists do show judgement” be the same claim? Use that difference to check whether professional approval has already been given.
+**Try a tiny menu change.** Imagine eating seaweed twice a year instead of once. Would you be eating more? Would it be an everyday food? That’s the difference between a trend and a habit.
 
-## Test 28 · Q25 — Le profit et le bien commun
+## Test 28 · Q25 — Un guide pour faire connaître les métiers
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Le profit et le bien commun](../../../static/study/images/ce/fde456ef7132d56fae12.webp)
+![Un guide pour faire connaître les métiers](../../../static/study/images/ce/fa8c2b6c724e98453a68.webp)
 
-**Question 25.** Comment les entreprises humanistes se distinguent-elles des autres entreprises ?
+**Question 25.** Quel est l’objectif de ce guide ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-The traditional view of business is that its sole aim is profit.
+In response to the lack of interest in vocational training in Montreal, five school committees decided to launch a project to encourage students to choose this path rather than a longer course of study. They created a regional planning and teaching guide, a tool teachers will use to introduce students to the different careers open to them through apprenticeships. “Within ten years, 30% of labour needs will call for vocational skills. Not university degrees!” pointed out Antonio Bernardelli, one of the main people behind the project.
 
-However, the way people talk about it is changing. We now hear about the three Ps: performance in terms of profit, people and the planet. This is certainly progress. It means that a business has to act responsibly towards society and the environment to make a profit. Nevertheless, profit is still the ultimate goal.
-
-A “humanist” business turns that argument around. It brings people together to serve the common good. The company’s profits, which remain necessary, become a means to an end, and the end is the common good.
-
-To achieve it, a humanist business relies on trust between people, quality products and service, and little or even no environmental impact.
-
-**Question 25.** How do humanist businesses differ from others?
+**Question 25.** What is the purpose of this guide?
 
 </details>
 
@@ -1019,20 +1031,20 @@ To achieve it, a humanist business relies on trust between people, quality produ
 
 | | Français | English |
 | --- | --- | --- |
-| A | Par l’abolition des relations hiérarchiques classiques. | By doing away with traditional hierarchies. |
-| B | Par la mise en place d’une charte écologique commune. | By adopting a shared environmental charter. |
-| C | Par la primauté de l’intérêt collectif sur les bénéfices. | By putting the common good ahead of profits. |
-| D | Par la répartition équitable des profits entre salariés. | By distributing profits fairly among employees. |
+| A | Faire la promotion de l’apprentissage d’un métier auprès des jeunes. | To encourage young people to learn a trade. |
+| B | Former les professeurs à de nouvelles méthodes d’enseignement. | To train teachers in new teaching methods. |
+| C | Présenter les opportunités de stage en entreprise dans la région. | To present work placement opportunities at local companies. |
+| D | Proposer aux étudiants des stratégies de recherche d’emploi. | To suggest job-search strategies to students. |
 
-**Answer: C**
+**Answer: A**
 
-**A.** Trust between people can exist even when one is the other’s manager. The article never says the hierarchy disappears.
+**A.** Follow *encourager les élèves à choisir cette voie* back to *la formation professionnelle*. Teachers will show students what careers an apprenticeship can lead to. **The aim is to get young people interested in learning a trade.**
 
-**B.** The writer wants a low environmental impact but doesn’t describe a formal charter. The earlier three-P model also takes the planet into account.
+**B.** Teachers will use the guide, but the people meant to discover new possibilities are *les élèves*. The project isn’t about changing the way teachers teach.
 
-**C.** *Les bénéfices… deviennent un moyen* makes profit a tool, while *l’objectif, c’est le bien commun* identifies the goal. **A humanist business still needs profits, but makes them serve the common good rather than the other way around.**
+**C.** *Régional* tells you the scope of the guide. It describes career paths through training, not specific companies offering internships in the region.
 
-**D.** The article explains what profits are for, not who receives a share. There’s no rule for dividing them among employees.
+**D.** The students are deciding what to study. The figure about future labour needs explains why that decision matters, not how to find vacancies or prepare a job application.
 
 </details>
 
@@ -1040,44 +1052,44 @@ To achieve it, a humanist business relies on trust between people, quality produ
 
 | Français | English in context |
 | --- | --- |
-| une finalité | an ultimate aim |
-| désormais | from now on, nowadays |
-| certes | admittedly, certainly |
-| néanmoins | nevertheless |
-| inverser | to reverse |
-| le bien commun | the common good |
-| les bénéfices | profits |
-| un moyen | a means, a tool |
-| voire | or even |
-| la primauté de… sur… | the priority of … over … |
+| suite à | in response to |
+| porter de l’intérêt à | to show interest in |
+| la formation professionnelle | vocational training |
+| une voie | a path, an option |
+| plutôt que | rather than |
+| un enseignant | a teacher |
+| faire connaître | to introduce, make known |
+| l’apprentissage | apprenticeship, learning |
+| la main-d’œuvre | the workforce, labour |
+| une compétence | a skill |
+| un métier | a trade, an occupation |
+| un stage | a work placement |
 
 ### Reading strategies
 
-**Reverse the sentence yourself.** Complete “Act responsibly to make a profit,” then “Make a profit to…” Which expression belongs at the end of the second sentence?
+**Replace both pointers.** Read *cette voie* as “vocational training” and *celle des études longues* as “the path of longer studies.” Which comes after *encourager les élèves à choisir*?
 
-**Don’t stop at the three Ps.** Find the goal that survives *néanmoins*. Now underline what changes after *inverse ce discours*. That change is what *se distinguent* asks for.
+**Pass the guide from hand to hand.** The committees create it, teachers use it, and students learn about careers. At which step is someone being asked to make a different choice?
 
-## Test 28 · Q24 — Qui paie pour figurer sur les cartes en ligne ?
+## Test 28 · Q24 — Le « ludique » suffit-il à faire apprendre ?
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Qui paie pour figurer sur les cartes en ligne ?](../../../static/study/images/ce/a81d285d8a4ec797a071.webp)
+![Le « ludique » suffit-il à faire apprendre ?](../../../static/study/images/ce/436d28872c3faf4ebfc5.webp)
 
-**Question 24.** Qu’apprend-on sur les services de localisation sur Internet ?
+**Question 24.** Que reproche l’auteur du texte à la mode du ludique ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-Locating a butcher, finding a hotel, planning a route, seeing your house by satellite… Maps are springing up all over the web, and internet users are hooked.
+In education, “fun” is all the rage.
 
-More than 13 million people in France regularly visit online mapping sites. And that’s not counting the phenomenal success of satellite pictures posted online.
+No new piece of computer equipment is described without using this miraculous adjective. With nothing better to offer, the publications emphasize how “fun” and neutral the equipment is. This implies that children’s difficulties stem solely from the old-fashioned way exercises are presented and the boredom they cause. Change the appearance, and interest will follow and success will be guaranteed. Remedial education risks being seen merely as modernizing teaching methods, without any further examination of why traditional teaching has failed.
 
-These services are free for internet users, but there’s a real business behind them. Large companies pay the mapping sites to feature prominently on the maps. This works all the better because users don’t immediately recognize these sponsored links as advertising. They see them as a service instead.
-
-**Question 24.** What do we learn about online mapping services?
+**Question 24.** What does the author criticize about the trend for making learning fun?
 
 </details>
 
@@ -1086,20 +1098,20 @@ These services are free for internet users, but there’s a real business behind
 
 | | Français | English |
 | --- | --- | --- |
-| A | Ce sont des réseaux de commerçants qui les ont créés. | Networks of shopkeepers created them. |
-| B | Ils sont financés discrètement par des entreprises. | Companies fund them in a way users may not notice. |
-| C | Les prestations qu’ils proposent sont payantes. | Users have to pay for the services they offer. |
-| D | Leur maintenance est assurée par des bénévoles. | Volunteers maintain them. |
+| A | Elle demande des connaissances techniques poussées. | It requires advanced technical knowledge. |
+| B | Elle empêche les jeunes utilisateurs de se concentrer. | It prevents young users from concentrating. |
+| C | Elle masque les problèmes pédagogiques essentiels. | It conceals the essential educational problems. |
+| D | Elle sert sans succès d’argument commercial. | It is used unsuccessfully as a selling point. |
 
-**Answer: B**
+**Answer: C**
 
-**A.** The butcher is an example of a business you can look up. Being listed on a map doesn’t tell us who created the website.
+**A.** The criticism isn’t that children lack technical skills. The text questions the educational claims made about the equipment.
 
-**B.** *De grandes sociétés rémunèrent les sites* means companies pay the sites. In return, their listings stand out on the map. Users may see a helpful link without realizing it’s an ad. **Businesses pay for visibility in a way that isn’t obvious to the people using the map.**
+**B.** Boredom is part of the explanation given in the product descriptions for learning difficulties. The author never says playful equipment itself prevents concentration.
 
-**C.** The article calls the services *gratuits pour les internautes*. It’s the company that wants a prominent listing, not the person looking for directions, that pays.
+**C.** The final warning is *sans autre questionnement sur l’échec de la pédagogie traditionnelle*. **Treating a more entertaining appearance as a complete solution can hide the underlying reasons teaching has failed.** That is the essential problem C describes.
 
-**D.** Free access for users tells you nothing about the people who keep the site running. The passage explains advertising revenue, not who does the maintenance.
+**D.** The author does identify a selling point, but doesn’t say it fails commercially. *Sans succès* adds a claim about sales or persuasion that the passage doesn’t make.
 
 </details>
 
@@ -1107,44 +1119,39 @@ These services are free for internet users, but there’s a real business behind
 
 | Français | English in context |
 | --- | --- |
-| localiser | to locate |
-| un itinéraire | a route |
-| fleurir | to spring up, proliferate |
-| un internaute | an internet user |
-| être accro à | to be hooked on |
-| rémunérer | to pay |
-| être bien placé | to be prominently positioned |
-| un lien sponsorisé | a sponsored link |
-| percevoir comme | to recognize as |
-| un bénévole | a volunteer |
+| ludique | playful, game-like, fun |
+| la mode est à | the trend is for |
+| une publication | a publication |
+| sous-entendre | to imply |
+| poussiéreux | old-fashioned, stale |
+| susciter l’intérêt | to spark interest |
+| la rééducation | remedial education here |
+| un questionnement | an examination, questioning |
+| masquer | to conceal |
 
 ### Reading strategies
 
-**Draw the payment arrow.** Put *de grandes sociétés* at the tail and *les sites de localisation* at the head. Where do *les internautes* fit if they aren’t at either end?
+**Give the sales pitch a speaker.** Put quotation marks around “change the appearance and success is guaranteed”. Who would say that enthusiastically, and who is criticizing that promise?
 
-**Look at the same link twice.** First read it as someone who needs a hotel, then as the hotel owner who paid for placement. How can the same link look like both a service and an advertisement?
+**Underline what follows *sans*.** Read the last sentence with “without examining why traditional teaching failed”. Which answer names the investigation that a superficial solution might prevent?
 
-## Test 28 · Q23 — Face à la canicule, faut-il climatiser ?
+## Test 28 · Q23 — Les parents, les ados et le smartphone
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Face à la canicule, faut-il climatiser ?](../../../static/study/images/ce/05957d61f550a380e621.webp)
+![Les parents, les ados et le smartphone](../../../static/study/images/ce/a56259d9653095286c9f.webp)
 
-**Question 23.** Que reproche la revue Durable à la climatisation ?
+**Question 23.** Quel constat fait l’auteur à propos des smartphones ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-The deadly heatwave that claimed the lives of so many older people in Europe posed a new public health challenge. “There’s only one solution: air conditioning,” people said at the time.
+The smartphone helps sustain an increasingly widespread unhealthy bond: parents’ desire to keep a hold over teenagers. The upheaval of adolescence confronts parents with their teenage daughter’s desire for independence and forces them to let go of their former position as parents. This means loosening their grip and trusting their child. Yet more and more parents want their teenager to stay at home. So the smartphone, which lets teenagers stay in touch with their friends, suits the parents.
 
-Durable, a magazine that champions sustainable development, objects to this easy answer.
-
-“The point isn’t to condemn air conditioning on principle, especially in hospitals and care homes for older people. But it puts a strain on the electricity grid. So before installing it, it would be worth considering other effective methods, such as water circulation systems or sophisticated adjustable blinds that make use of the breeze and sunlight, and so on.”
-
-**Question 23.** What objection does the magazine Durable raise to air conditioning?
+**Question 23.** What observation does the author make about smartphones?
 
 </details>
 
@@ -1153,20 +1160,20 @@ Durable, a magazine that champions sustainable development, objects to this easy
 
 | | Français | English |
 | --- | --- | --- |
-| A | Elle est simple à mettre en place, mais aussi très coûteuse. | It’s easy to install but also very expensive. |
-| B | Elle est source d’infection pour des patients déjà fragiles. | It’s a source of infection for already vulnerable patients. |
-| C | Elle entraîne une trop grande consommation d’énergie. | It uses too much energy. |
-| D | Elle concurrence des modes naturels de rafraîchissement de l’air. | It competes with natural ways of cooling the air. |
+| A | Ils éloignent les jeunes du monde des adultes. | They distance young people from the adult world. |
+| B | Ils entraînent des comportements types addictifs. | They lead to addictive patterns of behaviour. |
+| C | Ils ont tendance à couper les adolescents du réel. | They tend to cut teenagers off from reality. |
+| D | Ils peuvent être utilisés comme outils de contrôle. | They can be used as tools of control. |
 
-**Answer: C**
+**Answer: D**
 
-**A.** *Cette facilité* means the temptation to settle for an easy answer. It tells us neither how difficult installation is nor what it costs.
+**A.** The author describes parents trying to keep a hold over their children. The phone helps them maintain that hold rather than pushing teenagers further from the adults in their lives.
 
-**B.** The magazine mentions hospitals and care homes as places where it would hesitate to rule out air conditioning. It doesn’t report infections there.
+**B.** *Pathologique* describes the bond between parents and teenagers. It’s the parents’ desire for control that worries the author. We aren’t told that teenagers can’t stop using their phones.
 
-**C.** The important words are *crée des tensions sur le réseau électrique*. **The demand for electricity is heavy enough to strain the grid.** That is the magazine’s objection to relying on air conditioning.
+**C.** Staying at home isn’t the same as losing touch with reality. In the example, the phone keeps teenagers connected to people they know, *ses copains*.
 
-**D.** The water systems and blinds come after *donc*. They’re alternatives worth considering because of the strain on the grid, not the problem the magazine identifies.
+**D.** The phrase *le désir de mainmise des parents* means parents want to keep control. A teenager with a phone can stay in touch with friends without going out. **That gives parents a way to encourage their child to stay at home**, which is the kind of control the author describes.
 
 </details>
 
@@ -1174,43 +1181,42 @@ Durable, a magazine that champions sustainable development, objects to this easy
 
 | Français | English in context |
 | --- | --- |
-| une canicule | a heatwave |
-| les personnes du troisième âge | older people |
-| un défi sanitaire | a public health challenge |
-| un chantre de | a champion of |
-| s’insurger contre | to speak out against |
-| par principe | on principle |
-| le réseau électrique | the electricity grid |
-| un store orientable | an adjustable blind |
-| reprocher quelque chose à | to criticize … for something |
+| l’entretien d’un lien | maintaining a bond |
+| répandu | widespread |
+| la mainmise sur | control over |
+| l’autonomie | independence |
+| faire le deuil de | to come to terms with losing |
+| lâcher prise | to let go |
+| faire confiance à | to trust |
+| un ado | a teenager |
+| rester en lien avec | to stay in touch with |
+| un copain | a friend |
+| arranger quelqu’un | to suit someone |
+| un outil | a tool |
 
 ### Reading strategies
 
-**Label the two voices.** Write “people at the time” over *une seule solution* and “magazine” over *le but n’est pas*. Which voice does the question name?
+**Give the two desires an owner.** Write *mainmise* next to “parents” and *autonomie* next to “teenager.” Which desire does staying at home serve in the author’s example?
 
-**Read only from *mais* to *donc*.** That short stretch contains the objection. The examples after *donc* are what the writer suggests doing about it.
+**Read the last sentence twice.** First skip the clause between commas: *Le smartphone arrange donc les parents*. Now put it back. How does being able to chat with friends make staying in easier?
 
-## Test 28 · Q22 — Peindre à partir d’un souvenir
+## Test 28 · Q22 — Les pistes cyclables et les secours
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Peindre à partir d’un souvenir](../../../static/study/images/ce/7c9a0a967b6cf68b44e6.webp)
+![Les pistes cyclables et les secours](../../../static/study/images/ce/0009e41606d4377a05af.webp)
 
-**Question 22.** Quel est le rôle des participants à cette expérience ?
+**Question 22.** Que reproche le préfet de police au projet de la maire de Paris ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-In Belgium, a creative technology studio invites the public to try a new kind of artistic experiment. Wearing a special headset, participants have to recall a personal story for thirty to sixty seconds.
+The way is clear for the mayor of Paris, but not without obstacles. Determined to roll out 700 km of new cycle lanes in Paris by 2020, she has no intention of letting the police prefect put a spoke in her wheel. The prefect, however, is sounding the alarm because the city’s plan jeopardizes his services’ ability to respond to a major crisis in certain parts of the capital. While acknowledging the clear benefits of a cycle lane, he believes reducing motor traffic from two lanes to one on certain streets will cause worrying congestion in an emergency.
 
-The resulting data take the form of algorithms and are analysed by a system that measures emotions, allowing the data to be given shape and colour.
-
-In this way, virtual paintings are created from each person’s emotions. And since every story is unique, so is every work of art!
-
-**Question 22.** What is the participants’ role in this experiment?
+**Question 22.** What is the police prefect’s criticism of the Paris mayor’s plan?
 
 </details>
 
@@ -1219,20 +1225,20 @@ In this way, virtual paintings are created from each person’s emotions. And si
 
 | | Français | English |
 | --- | --- | --- |
-| A | Effectuer un calcul. | To perform a calculation. |
-| B | Évoquer un fait divers. | To recount a news incident. |
-| C | Fournir un support. | To provide a medium to work on. |
-| D | Sélectionner un souvenir. | To choose a memory. |
+| A | Il néglige les commerces dans les rues piétonnes. | It neglects shops on pedestrian streets. |
+| B | Il rend difficile l’accès aux secteurs touristiques. | It makes tourist districts hard to reach. |
+| C | Il répond peu aux besoins en pistes cyclables des habitants. | It does little to meet residents’ needs for cycle lanes. |
+| D | Il risque d’entraver la circulation des véhicules de secours. | It could impede the movement of emergency vehicles. |
 
 **Answer: D**
 
-**A.** The algorithms appear after the person has recalled the story. The system handles the analysis; participants aren’t asked to do any maths.
+**A.** The prefect discusses traffic lanes on roads used by cars, not businesses in pedestrian areas.
 
-**B.** *Un fait divers* is a news item such as a local incident. *Une histoire personnelle* calls for something from the participant’s own life.
+**B.** Certain areas are mentioned without identifying them as tourist destinations. The concern is emergency response.
 
-**C.** The headset is something participants wear. The instructions don’t ask them to bring equipment, a canvas or another surface for the artwork.
+**C.** He acknowledges the value of cycling infrastructure and does not call for more of it.
 
-**D.** After *doivent*, the instruction is *se remémorer une histoire personnelle*. **Participants pick an experience of their own and bring it back to mind.** That’s the memory the system will work from.
+**D.** Two traffic lanes would become one. The resulting **queues could keep responders from reaching incidents quickly**, which explains the prefect’s concern about crisis response.
 
 </details>
 
@@ -1240,42 +1246,49 @@ In this way, virtual paintings are created from each person’s emotions. And si
 
 | Français | English in context |
 | --- | --- |
-| se livrer à | to take part in |
-| inédit | new, unlike anything before |
-| coiffé d’un casque | wearing a headset |
-| se remémorer | to recall |
-| une mesure | a measurement |
-| donner forme à | to give shape to |
-| une œuvre | a work of art |
-| un souvenir | a memory |
+| une embûche | an obstacle |
+| mettre en péril | jeopardize |
+| entraver | impede |
+| aboutir à | to lead to, result in |
+| mettre des bâtons dans les roues de quelqu’un | put obstacles in someone’s way |
+| tirer la sonnette d’alarme | sound the alarm |
+| une file | a lane of traffic |
+| les véhicules de secours | emergency vehicles |
 
 ### Reading strategies
 
-**Pause after *doivent*.** Underline the infinitive that follows it. That’s the instruction for the person, before the equipment takes over.
+**Translate the two road expressions twice.** Imagine sticks in wheels and an alarm bell, then read them as “obstruct” and “warn.” Who thinks someone is getting in the way, and who is raising a warning?
 
-**Check the time window.** What does the visitor do for thirty to sixty seconds? Leave the later production of the picture outside that interval.
+**Read the sentence as a forecast.** Pair *aboutira* with *risque de*. Has an ambulance already been delayed, or is the prefect describing a possible consequence of the plan?
 
-## Test 28 · Q21 — Du roquefort autour du monde
+## Test 28 · Q21 — Une réponse du service culturel
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Du roquefort autour du monde](../../../static/study/images/ce/402eae77d67c7aa9868b.webp)
+![Une réponse du service culturel](../../../static/study/images/ce/6f8865aed0e7555189a6.webp)
 
-**Question 21.** Quel était l’objectif de Mathieu et Élodie ?
+**Question 21.** Quel est le but de ce message ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-Two journalists, Mathieu Lagouanère and Élodie Calas, travelled around the world with an unusual idea: to meet people by getting them to try Roquefort, a traditional cheese made in their region.
+Dear Ms Bertrand,
 
-“The Roquefort was simply a way to get to know the locals. Its most distinctive features, the patches of mould and the smell, can really get a reaction,” Mathieu explains.
+I’m writing in response to your email of April 13 about job posting No. 23.
 
-The Roquefort company supplied them with the cheese. They wrote about their adventures on a travel blog.
+We find your university education and experience particularly interesting.
 
-**Question 21.** What were Mathieu and Élodie trying to do?
+Mr Martin, cultural attaché at the French embassy, has agreed to meet you for an interview at the consulate in New York to discuss employment opportunities with you.
+
+I’m available to go over some possible dates with you.
+
+Laetitia Xavel
+Cultural Affairs Office
+
+**Question 21.** What is the purpose of this message?
 
 </details>
 
@@ -1284,20 +1297,20 @@ The Roquefort company supplied them with the cheese. They wrote about their adve
 
 | | Français | English |
 | --- | --- | --- |
-| A | Découvrir des recettes locales. | Discover local recipes. |
-| B | Entrer en contact avec les gens. | Make contact with people. |
-| C | Réaliser une opération publicitaire. | Run an advertising campaign. |
-| D | Vendre des spécialités françaises. | Sell French specialities. |
+| A | Annoncer la signature d’un accord de coopération. | To announce the signing of a cooperation agreement. |
+| B | Communiquer une offre de stage de fin d’études. | To pass on an offer of an internship at the end of a degree. |
+| C | Faire part de la réponse d’un responsable. | To relay an official’s response. |
+| D | Informer sur le profil d’un poste disponible. | To describe the requirements of a vacant position. |
 
-**Answer: B**
+**Answer: C**
 
-**A.** The food travels in the other direction: the journalists bring a cheese from home for local people to try. They don’t ask anyone to show them how to make a local dish.
+**A.** Look at what Mr Martin agrees to do: meet Ms Bertrand for an interview. There’s no agreement between institutions and nothing to sign.
 
-**B.** Mathieu calls the cheese *simplement un moyen*, just a means to an end. Its smell or appearance can prompt a comment, giving strangers something to talk about. **Getting to know the people they met was the goal.**
+**B.** The reference to university concerns Ms Bertrand’s education. Her enquiry was about an *offre d’emploi*, and the reply mentions employment opportunities, not a student placement.
 
-**C.** A company supplied the cheese and the journalists kept a blog. Those details might suggest publicity, but Mathieu says why they offered tastings: to get to know local people. No advertising agreement is mentioned.
+**C.** Laetitia Xavel writes from the *Secrétariat du service culturel* to say that Mr Martin *accepte de vous recevoir pour un entretien*. **She’s passing on the cultural attaché’s response:** he has agreed to an interview, not yet offered a job.
 
-**D.** *Faire goûter* means to give someone a taste. Neither a price nor a sale appears in the account.
+**D.** *Votre formation universitaire et votre expérience* describe Ms Bertrand’s background. The office praises her qualifications without listing the duties or requirements of the position.
 
 </details>
 
@@ -1305,43 +1318,45 @@ The Roquefort company supplied them with the cheese. They wrote about their adve
 
 | Français | English in context |
 | --- | --- |
-| faire un tour du monde | to travel around the world |
-| provoquer des rencontres | to create opportunities to meet people |
-| faire goûter quelque chose à quelqu’un | to give someone something to taste |
-| un moyen de | a way of, a means of |
-| faire connaissance avec | to get to know |
-| une tache de moisissure | a patch of mould |
-| faire réagir | to get a reaction |
-| fournir quelque chose à quelqu’un | to supply someone with something |
-| entrer en contact avec | to make contact with |
+| suite à | in response to |
+| au sujet de | about |
+| une offre d’emploi | a job posting |
+| la formation universitaire | university education |
+| un attaché culturel | a cultural attaché |
+| recevoir quelqu’un | to meet someone |
+| un entretien | an interview |
+| être à la disposition de | to be available to assist |
+| envisager quelques dates | to consider some possible dates |
+| faire part de | to pass on or share |
+| un poste disponible | a vacant position |
 
 ### Reading strategies
 
-**Ask “how?” and “why?” separately.** Use the phrase beginning *en faisant* to answer “How did they do it?” Then use *un moyen de* to find out what they wanted to achieve.
+**Give each person one verb.** Ms Bertrand wrote, Mr Martin agreed and Laetitia Xavel is now writing back. Complete “Mr Martin agreed to ___” before deciding what news the message brings.
 
-**Test the publicity theory.** Cover the last two sentences about the company and the blog. With only the journalists’ idea and Mathieu’s own words left, what purpose is stated twice?
+**Check who *votre* describes.** Try saying “your education and experience” to the applicant. If this were a description of the vacancy instead, what would you expect to learn about the work itself?
 
-## Test 28 · Q20 — Une comédie sur la crise des éleveurs
+## Test 28 · Q20 — Garder l’esprit actif après la soixantaine
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Une comédie sur la crise des éleveurs](../../../static/study/images/ce/95e33bcd6a4aebc850cd.webp)
+![Garder l’esprit actif après la soixantaine](../../../static/study/images/ce/2191c4a6e3a6d14306b4.webp)
 
-**Question 20.** Quelle est l’opinion du journaliste sur le film « Normandie nue » ?
+**Question 20.** Quel est l’objectif des conseils donnés dans cet article ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-There’s something rare about *Normandie nue*: this film is decidedly light-hearted yet has real substance.
+Slower processing of information, a decline in attention and in our short-term memory…
 
-Through an amusing and unusual storyline about an American artist who wants to photograph farmers in the nude, *Normandie nue* tackles the crisis facing livestock farmers with great humanity. Much of this comes through the village mayor, who sees the photographer’s arrival as a chance to bring his cause to the world’s attention.
+As we get older, the ageing of the brain seems inevitable. Yet our cognitive health also depends on how we live.
 
-A little clumsy at times, this comedy gets laughs by gently poking fun at the media, artists and trendy, well-off Parisians longing for a bit of greenery.
+That’s why it’s vital after sixty to stay active, physically by exercising regularly and intellectually by using our mental faculties through lifelong learning. To do this, it’s essential to keep up a rich social life with plenty of interaction and to get involved in community activities or sports, for example.
 
-**Question 20.** What does the journalist think of the film *Normandie nue*?
+**Question 20.** What is the purpose of the advice in this article?
 
 </details>
 
@@ -1350,20 +1365,20 @@ A little clumsy at times, this comedy gets laughs by gently poking fun at the me
 
 | | Français | English |
 | --- | --- | --- |
-| A | Il est facile de s’identifier aux personnages. | It’s easy to identify with the characters. |
-| B | Les lieux de tournage sont authentiques. | The filming locations are authentic. |
-| C | On y dresse un portrait juste de la société. | It paints an accurate picture of society. |
-| D | Son humour fait passer un message sérieux. | Its humour gets a serious message across. |
+| A | Améliorer des capacités physiques. | To improve physical abilities. |
+| B | Découvrir de nouveaux types de sports. | To discover new kinds of sport. |
+| C | Développer le cercle de ses relations sociales. | To broaden one’s social circle. |
+| D | Maintenir les performances de la mémoire. | To keep one’s memory working well. |
 
 **Answer: D**
 
-**A.** The mayor gives the farmers’ cause a human face, but the reviewer doesn’t say that viewers see themselves in the characters.
+**A.** Exercise is one recommendation, but the opening problem is slower thinking and weaker recall. The article isn’t about becoming stronger or faster.
 
-**B.** The village is the setting for the story. There’s no assessment of the real places used for filming.
+**B.** *Une pratique sportive régulière* calls for regular exercise. It says nothing about trying unfamiliar sports.
 
-**C.** *Caricaturant* means exaggerating traits for comic effect. The review praises the film’s humanity, not its accuracy as a portrait of society.
+**C.** *Garder une vie sociale riche* means maintaining contact with others, not necessarily making more friends. Contact is one way to stay mentally engaged.
 
-**D.** The photographer’s unusual plan makes people laugh and gives the mayor a way to publicize the farmers’ crisis. **The comedy carries a serious point.** That’s *léger, tout en ayant du fond*.
+**D.** The opening names declining *mémorisation à court terme*. The advice then shows how habits can support cognitive health. **Preserving memory is the goal that links the problem to the advice.**
 
 </details>
 
@@ -1371,41 +1386,43 @@ A little clumsy at times, this comedy gets laughs by gently poking fun at the me
 
 | Français | English in context |
 | --- | --- |
-| résolument | decidedly |
-| avoir du fond | to have substance |
-| un fil conducteur | a connecting thread |
-| cocasse | comical |
-| insolite | out of the ordinary |
-| un éleveur | a livestock farmer |
-| faire valoir sa cause | to make one’s case |
-| en mal de | longing for |
-| la verdure | greenery |
+| un ralentissement | a slowing down |
+| le traitement de l’information | information processing |
+| à court terme | short-term |
+| le vieillissement | ageing |
+| le mode de vie | lifestyle |
+| primordial | essential |
+| solliciter ses fonctions mentales | to put one’s mental faculties to use |
+| un apprentissage permanent | lifelong learning |
+| une activité associative | a community or club activity |
 
 ### Reading strategies
 
-**Keep both parts of the verdict.** Find an answer that accounts for the light tone and the substance. Either half on its own loses the reviewer’s main point.
+**Supply the missing question.** After the first line, ask “What can we do about this?” Read the rest as an answer to that problem.
 
-**Separate the two aims.** The photographer wants a picture; the mayor wants an audience for a cause. How does the first help the second?
+**Try a substitution.** If a book club replaced a sports group, what purpose would still make sense? Look for the goal that survives the swap.
 
-## Test 28 · Q19 — Le numérique, la mémoire et l’attention
+## Test 28 · Q19 — Une annonce à l’origine de Dora Bruder
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Le numérique, la mémoire et l’attention](../../../static/study/images/ce/79f6d236341443b1a59c.webp)
+![Une annonce à l’origine de Dora Bruder](../../../static/study/images/ce/beb49359bc35f93c576a.webp)
 
-**Question 19.** Qu’explique ce texte au sujet des outils numériques ?
+**Question 19.** Que fait le journaliste dans cet extrait ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-Research into the brain and digital technology is still in its early stages. Although the brain remains genetically unchanged, it adapts culturally to the innovations of the time. Since we began using connected devices, for example, our relationship with memory has changed.
+Published in 1997, Dora Bruder is considered one of Patrick Modiano’s finest novels. The writer likes to delve into the history of the capital and visits many libraries. One day, he comes across a notice published on December 31, 1941, in Paris-soir:
 
-Three factors disrupt concentration: trying to do several tasks at once, being bombarded with information, and being frequently interrupted by notifications. As a result, learning, absorbing information and the ability to move from one task to the next are slowed down.
+“A young girl, Dora Bruder, age 15, 1.55 m tall, oval face, gray-brown eyes, gray sports coat, is missing. Please send any information to Mr. and Mrs. Bruder, 41 boulevard Ornano, Paris.”
 
-**Question 19.** What does this text explain about digital tools?
+Modiano then sets out to solve the mystery of her disappearance, taking the reader through the streets of the 18th arrondissement.
+
+**Question 19.** What does the journalist do in this excerpt?
 
 </details>
 
@@ -1414,20 +1431,20 @@ Three factors disrupt concentration: trying to do several tasks at once, being b
 
 | | Français | English |
 | --- | --- | --- |
-| A | Ils améliorent l’efficacité au travail. | They improve efficiency at work. |
-| B | Ils dérèglent les rythmes biologiques. | They disrupt biological rhythms. |
-| C | Ils fluidifient les relations sociales. | They make social interactions smoother. |
-| D | Ils modifient les aptitudes mentales. | They change mental abilities. |
+| A | Il cite un extrait d’une œuvre de Modiano. | He quotes an excerpt from a work by Modiano. |
+| B | Il explique l’idée de départ d’un livre de Modiano. | He explains the starting point for a book by Modiano. |
+| C | Il présente le métier de Modiano à ses débuts. | He describes Modiano’s profession at the beginning of his career. |
+| D | Il raconte la rencontre entre Modiano et sa femme. | He tells how Modiano met his wife. |
 
-**Answer: D**
+**Answer: B**
 
-**A.** The stated effects include disrupted concentration and slower learning. That is not an improvement in working efficiency.
+**A.** Look just before the quotation: *une annonce parue… dans Paris-soir*. The journalist identifies the words as a newspaper notice from 1941, not an extract from the 1997 novel.
 
-**B.** The writer discusses memory, attention and learning, not sleep cycles or other biological rhythms.
+**B.** Modiano finds a notice about a missing girl. *Alors* connects that discovery to his decision to investigate her disappearance. **That’s how the journalist explains what gave Modiano the idea for the book.**
 
-**C.** Being connected doesn’t establish better relationships. No interaction between friends or colleagues is evaluated.
+**C.** The visits to libraries explain how Modiano finds material. There’s no account of his first job or the start of his career.
 
-**D.** *Notre rapport à la mémoire a changé* is followed by changes to concentration and learning. **Digital habits affect how mental abilities are used and how effectively they function.** D summarizes those changes without claiming that the brain’s genes have changed.
+**D.** The only couple named together is *M. et Mme Bruder*, the people to contact about Dora. The journalist never introduces Modiano’s wife.
 
 </details>
 
@@ -1435,45 +1452,40 @@ Three factors disrupt concentration: trying to do several tasks at once, being b
 
 | Français | English in context |
 | --- | --- |
-| n’en être qu’à ses débuts | to still be in the early stages |
-| le numérique | digital technology |
-| un objet connecté | a connected device |
-| quant à | as for |
-| une tâche | a task |
-| être bombardé de | to be bombarded with |
-| l’assimilation | absorbing, taking in |
-| enchaîner les tâches | to move from one task to the next |
-| ralentir | to slow down |
+| tomber sur | come across |
+| lever un mystère | solve a mystery |
+| disparition | disappearance |
+| fouiller l’histoire de la capitale | to delve into the capital’s history |
+| une annonce parue | a notice published |
+| on recherche… | … is being sought |
+| s’attacher à | to set about, devote oneself to |
 
 ### Reading strategies
 
-**Build the cause-and-effect chain.** Write multitasking, information overload and interruptions on the left. Link them to concentration, then to slower learning on the right. Which answer covers that chain?
+**Put 1941 and 1997 on separate lines.** Label the earlier date with the newspaper and the later one with the book. Which of the two could have supplied material for the other?
 
-**Read *si* as a contrast here.** Replace it with “although” and compare *génétiquement constant* with *s’adapte culturellement*. What can change without a genetic change?
+**Step outside the quotation marks.** Read only the sentences immediately before and after the notice. Together they tell you what the journalist is explaining about the novel, even if you skip Dora’s description.
 
-## Test 28 · Q18 — Écrire pour être lu dès le primaire
+## Test 28 · Q18 — L’allocation logement
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Écrire pour être lu dès le primaire](../../../static/study/images/ce/58b400a19d120d7d849a.webp)
+![L’allocation logement](../../../static/study/images/ce/1505cad3f747bebe25b9.webp)
 
-**Question 18.** D’après cet article, qu’apporte l’utilisation de Twitter aux élèves ?
+**Question 18.** À qui s’adresse ce message ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-TEACHING
+Our association can help students living on their own and people who don’t earn much money pay their rent. This assistance can cover up to 75% of your rent and entitles you to a discount on electricity and gas bills. There are several ways to find out whether you qualify:
 
-Twitter from primary school onwards, to give children a taste for writing, reading and spelling. A primary school teacher explains:
+1. Meet with one of our association’s advisers, who will start an application with you.
+2. Fill out the housing benefit questionnaire on our website.
 
-“I’ve been using Twitter in my classroom for a year. The pupils’ work is getting more and more interesting. Thanks to Twitter I can explore concepts in greater depth in a practical way.
-
-School activities seem artificial, out of context and even meaningless. Why try to master writing? The children don’t even think about it because their work is confined to notebooks that are themselves shut away in cubbies or schoolbags. They don’t get the chance to share their work, compare it with others’ or defend their choices.”
-
-**Question 18.** According to this article, what do pupils gain from using Twitter?
+**Question 18.** Who is this message for?
 
 </details>
 
@@ -1482,20 +1494,20 @@ School activities seem artificial, out of context and even meaningless. Why try 
 
 | | Français | English |
 | --- | --- | --- |
-| A | Ils apprennent à se servir correctement des réseaux sociaux. | They learn how to use social media properly. |
-| B | Ils communiquent plus facilement avec l’instituteur. | They communicate more easily with the teacher. |
-| C | Ils comprennent mieux l’intérêt des apprentissages proposés. | They understand better why the things they’re being taught are useful. |
-| D | Ils sont plus attentifs après un moment de détente. | They’re more attentive after a relaxing break. |
+| A | Aux familles qui ont des factures élevées. | Families with high bills. |
+| B | Aux jeunes qui veulent vivre en colocation. | Young people who want to share a home. |
+| C | Aux locataires qui ont de faibles revenus. | Tenants on low incomes. |
+| D | Aux personnes qui achètent un logement. | People buying a home. |
 
 **Answer: C**
 
-**A.** Twitter is the tool. The opening goal is to develop a taste for writing, reading and spelling, not to teach social media etiquette.
+**A.** A reduction in electricity and gas bills is something the association offers. The message never says that the bills must be unusually high or that applicants must have a family.
 
-**B.** The teacher mentions pupils sharing and comparing their work. There’s nothing about getting in touch with the teacher more easily.
+**B.** *Les étudiants qui habitent seuls* are students living alone. *En colocation* would mean sharing the accommodation, and there’s no invitation to find a roommate.
 
-**C.** School activities can seem *dénuées de sens* if the work stays in a notebook. Twitter makes it possible to *partager leurs productions*. **Having actual readers gives children a reason to care about writing clearly and explaining their choices.**
+**C.** To *payer leur loyer* is to pay rent, which makes these people *locataires*. The phrase *ne gagnent pas beaucoup d’argent* tells us they earn little. **The message reaches out to low-income tenants**, as well as students living alone.
 
-**D.** The teacher uses Twitter as part of the lesson, not as a break. There’s no comparison of attention before and after a rest.
+**D.** *Logement* can mean any home, but *75 % de votre loyer* tells us exactly what this help covers. It’s a share of the rent, not money towards buying property.
 
 </details>
 
@@ -1503,47 +1515,56 @@ School activities seem artificial, out of context and even meaningless. Why try 
 
 | Français | English in context |
 | --- | --- |
-| donner le goût de | to give someone a taste for |
-| un instituteur | a primary school teacher |
-| approfondir | to explore in greater depth |
-| dénué de sens | meaningless |
-| être cantonné à | to be confined to |
-| un casier | a cubby or locker |
-| un cartable | a schoolbag |
-| confronter | to compare side by side |
-| argumenter ses choix | to give reasons for one’s choices |
+| habiter seul | to live on one’s own |
+| gagner peu | to earn little |
+| payer son loyer | to pay one’s rent |
+| les frais d’électricité | electricity costs |
+| une aide | financial assistance here |
+| ouvrir un dossier | to start an application file |
+| remplir | to fill out |
+| l’allocation logement | housing benefit |
+| la colocation | shared accommodation |
+| un locataire | a tenant |
+| les revenus | income |
 
 ### Reading strategies
 
-**Answer the teacher’s *pourquoi*.** Imagine writing a note no one will ever read. Now give it a real reader. What new purpose do spelling and careful wording serve?
+**Turn two actions into descriptions.** What do you call someone who pays rent? How would you describe the income of someone who earns little? Combine the two answers into one phrase.
 
-**Reverse the last sentence.** It describes the problem with notebooks. Change *ils n’ont pas l’occasion* to *ils ont l’occasion* to see what publishing the work makes possible.
+**Put the percentage in its place.** Read *jusqu’à 75 % de votre loyer* as the answer to “How much help?” Now go back to *peut aider* for the answer to “Help whom?”
 
-## Test 28 · Q17 — Un don de sang devant la mairie
+## Test 28 · Q17 — Le dossier de Maud Lenay
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Un don de sang devant la mairie](../../../static/study/images/ce/6eb2b8391fc460adf31c.webp)
+![Le dossier de Maud Lenay](../../../static/study/images/ce/36fea395de70ea3d3277.webp)
 
-**Question 17.** Que propose cette annonce ?
+**Question 17.** Que devra faire Mademoiselle Lenay pour savoir si sa candidature est retenue ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-Save lives
+From: Philippe Tassi
+To: Maud Lenay
+Subject: Applying for a master’s program.
+Attachment: Dossier d’inscription.pdf
 
-Every Saturday during the summer, you can give blood to help sick and injured people.
+Dear Ms Lenay,
 
-Where?
+Following your phone call about the master’s program in communication, I’m writing to let you know that the next application period runs from May 25 to June 30. Please return the attached application package to us with:
+– a photocopy of your most recent diploma;
+– a résumé and a letter of motivation.
 
-In a specially equipped vehicle parked in front of the town hall.
+Don’t forget to provide an email address: you’ll be notified of the decision by email only. For all other information, please visit www.univ.fr.
 
-We need you!
+Kind regards,
+Philippe Tassi,
+Head of the master’s program
 
-**Question 17.** What does this notice invite people to do?
+**Question 17.** What must Ms Lenay do to find out whether her application has been accepted?
 
 </details>
 
@@ -1552,20 +1573,20 @@ We need you!
 
 | | Français | English |
 | --- | --- | --- |
-| A | D’aider des malades. | Help sick people. |
-| B | De faire un don. | Make a donation. |
-| C | De s’informer à la mairie. | Get information at the town hall. |
-| D | De travailler l’été. | Work during the summer. |
+| A | Consulter sa boîte de réception de courriels. | Check her email inbox. |
+| B | Écrire au responsable de la formation choisie. | Write to the head of her chosen program. |
+| C | S’informer sur le site internet www.univ.fr. | Look for information on www.univ.fr. |
+| D | Téléphoner au département communication. | Call the communication department. |
 
-**Answer: B**
+**Answer: A**
 
-**A.** Giving blood does help patients. But *pour les malades* tells you who benefits. The question asks what the reader can actually do, and the notice names a more specific action.
+**A.** *La réponse vous sera communiquée uniquement par courriel* means the decision will come to her by email and no other way. **She should check the inbox for the address she gave on her application.**
 
-**B.** *Donner votre sang* specifies what the reader contributes. **Giving blood is making a donation**, so B names the concrete action the notice proposes; the donation need not be money.
+**B.** She has to send in a letter of motivation as part of her application. That’s different from writing to the program head afterwards to ask for the result.
 
-**C.** *Devant la mairie* locates the donation vehicle. Readers aren’t told to go inside the town hall for information.
+**C.** The website is for *toute autre information*. *Autre* excludes the one piece of information just discussed: the decision on her own application.
 
-**D.** *Pendant l’été* tells us when donations are possible. There is no job offer, employer or request to work.
+**D.** *Suite à votre appel téléphonique* refers to a call Maud has already made about the program. It isn’t an instruction to phone again for the decision.
 
 </details>
 
@@ -1573,40 +1594,41 @@ We need you!
 
 | Français | English in context |
 | --- | --- |
-| sauver des vies | to save lives |
-| donner son sang | to give blood |
-| un malade | a sick person, patient |
-| un blessé | an injured person |
-| un camion spécialisé | a specially equipped vehicle |
-| garé | parked |
-| une mairie | a town hall |
-| un don | a donation |
+| l’expéditeur | the sender |
+| le destinataire | the recipient |
+| une pièce jointe | an attachment |
+| suite à | following |
+| un dossier d’inscription | an application package |
+| retourner un document | to send a document back |
+| une lettre de motivation | a letter explaining why you’re applying |
+| uniquement | only |
+| un courriel | an email |
+| une candidature retenue | a successful application |
+| la boîte de réception | the inbox |
 
 ### Reading strategies
 
-**Fill in “give what, to help whom?”.** Put blood in the first gap and sick or injured people in the second. Which answer names the giving itself rather than its purpose?
+**Sort the actions by time.** Put the phone call, the application and the reply in order. Which one does *pour savoir si sa candidature est retenue* ask you to follow?
 
-**Treat the location as a map pin.** Place the vehicle outside the town hall and Saturday on a calendar. Neither detail changes the activity into getting information or working.
+**Give each channel a job.** Write “email for ___” and “website for ___”. Fill the blanks using *uniquement* and *autre* so the two jobs don’t overlap.
 
-## Test 28 · Q16 — Nantes, une ville pleine d’idées
+## Test 28 · Q16 — Les lectures d’un historien
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Nantes, une ville pleine d’idées](../../../static/study/images/ce/7223882bf2063e0d6212.webp)
+![Les lectures d’un historien](../../../static/study/images/ce/f384b8e2b1e34ca9b3d9.webp)
 
-**Question 16.** Qu’est-ce qui attire les gens à Nantes ?
+**Question 16.** Que nous apprend l’auteur de ce texte ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-The city of Nantes has plenty of appeal thanks to its lively cultural scene. Its revival, which began more than two decades ago, has been exceptional. It has regained its taste for risk, a touch of madness and a little innocence.
+I trained as a historian and have been an avid reader of literature and comics since my teens. Around the age of forty I went through a strange phase. I took to reading grammar books about foreign languages, and for more than five years I read nothing else. That phase has eased off a little now, but I still devour far more books on the grammar of rare languages from faraway places than I do novels.
 
-Nantes, the bourgeois city of the dukes of Brittany, is a real treasure trove of ideas, always looking for new ways for people to live together. No wonder it has one of the highest growth rates among France’s major cities.
-
-**Question 16.** What attracts people to Nantes?
+**Question 16.** What does the author tell us about himself?
 
 </details>
 
@@ -1615,20 +1637,20 @@ Nantes, the bourgeois city of the dukes of Brittany, is a real treasure trove of
 
 | | Français | English |
 | --- | --- | --- |
-| A | Sa position géographique. | Its geographical location. |
-| B | Ses traditions régionales. | Its regional traditions. |
-| C | Son ambiance créative. | Its creative atmosphere. |
-| D | Son économie stable. | Its stable economy. |
+| A | Il a appris plusieurs langues avec des manuels. | He learned several languages from textbooks. |
+| B | Il a enseigné les langues anciennes au lycée. | He taught ancient languages in high school. |
+| C | Il est passionné d’ouvrages sur les langues. | He’s passionate about books on languages. |
+| D | Il va publier dans une revue sur les langues. | He’s going to publish an article in a journal about languages. |
 
 **Answer: C**
 
-**A.** Brittany comes up in the title of the dukes. The article never credits Nantes’s location with making the city attractive.
+**A.** He tells us what he read, not what he learned to speak. Reading grammars of several languages doesn’t establish that he learned those languages.
 
-**B.** A regional tradition would be something handed down. The writer stresses the search for *nouvelles manières* of living together instead.
+**B.** *Historien de formation* tells us what he trained in. He never mentions teaching, and languages described as *rares et lointaines* aren’t necessarily ancient.
 
-**C.** *Une vraie boîte à idées* is a place bursting with ideas. Nantes has regained its taste for risk and keeps looking for new ways of living together. **It’s this creative atmosphere that draws people to Nantes.**
+**C.** After taking up *des livres de grammaire*, he says *j’ai cessé de lire autre chose*. He read nothing else for over five years and still reads more grammars than novels. **That lasting enthusiasm is a passion for books about languages.**
 
-**D.** The last sentence mentions rapid growth. Growth is not the same thing as economic stability, and it’s presented as the result of the city’s appeal, not the cause.
+**D.** The author describes himself as a *consommateur* of books, someone who reads a lot of them. He announces no plans to write for a journal.
 
 </details>
 
@@ -1636,42 +1658,41 @@ Nantes, the bourgeois city of the dukes of Brittany, is a real treasure trove of
 
 | Français | English in context |
 | --- | --- |
-| avoir de quoi séduire | to have plenty of appeal |
-| grâce à | thanks to |
-| le renouveau | revival |
-| une décennie | a decade |
-| un grain de folie | a touch of madness |
-| être en quête de | to be in search of |
-| le vivre ensemble | living together in society |
-| attirer | to attract |
+| historien de formation | trained as a historian |
+| un gros consommateur de | someone who consumes a lot of |
+| une bande dessinée | a comic or graphic novel |
+| traverser une crise | to go through a crisis |
+| se mettre à | to start doing something |
+| cesser de | to stop doing something |
+| une langue étrangère | a foreign language |
+| lointain | faraway |
+| un roman | a novel |
+| un ouvrage | a book or work |
+| un manuel | a textbook |
 
 ### Reading strategies
 
-**Follow the praise after *grâce à*.** Name the quality that first makes Nantes attractive. Find a metaphor in the second paragraph that illustrates that same quality.
+**Check what he actually did.** Say *je me suis mis à lire* and *j’ai cessé de lire*. What activity do both phrases describe? Do you ever hear him say *j’ai appris à parler*?
 
-**Lift out the historical aside.** Read *Nantes … est une vraie boîte à idées* without the words between commas. Which description now carries the main point?
+**Compare “only” with “more than”.** Make a shelf for those five years and one for *aujourd’hui*. On which shelf could you put a few novels without contradicting him?
 
-## Test 28 · Q15 — Quitter Paris pour la campagne
+## Test 28 · Q15 — Les nouveaux supports de lecture à Paris
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Quitter Paris pour la campagne](../../../static/study/images/ce/afd67ca0a50b439fe66d.webp)
+![Les nouveaux supports de lecture à Paris](../../../static/study/images/ce/8fa0b02462aa158531c1.webp)
 
-**Question 15.** Selon cet article, à quelle condition les gens quitteraient la ville ?
+**Question 15.** Qu’apprend-on dans ce texte ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-What if we moved to the countryside?
+People in France love to read but are still very attached to print. So, to introduce readers to new ways of reading, 1,100 e-readers are available in Paris libraries, and tablets are also available for people to use freely. The devices are distributed throughout the city’s lending libraries, with 2 to 50 per branch depending on how busy it is.
 
-Many city dwellers dream of a house and a vegetable garden. More and more regions and towns are organizing efforts to attract these prospective movers and their families. A fair on the subject is taking place in Paris today. According to a survey, 30% of residents of the Paris metropolitan area would be ready to leave. If they could do work they enjoyed, they would leave without hesitation.
-
-Adapted from www.franceinfo.fr
-
-**Question 15.** According to this article, on what condition would people leave the city?
+**Question 15.** What do we learn from this text?
 
 </details>
 
@@ -1680,20 +1701,20 @@ Adapted from www.franceinfo.fr
 
 | | Français | English |
 | --- | --- | --- |
-| A | Avoir un logement spacieux. | Having a spacious home. |
-| B | Exercer un travail satisfaisant. | Doing satisfying work. |
-| C | Modifier le rythme quotidien. | Changing their daily pace of life. |
-| D | Vivre près de la nature. | Living close to nature. |
+| A | La mairie de Paris va essayer de s’opposer aux livres électroniques. | Paris City Hall will try to oppose the use of e-books. |
+| B | Les bibliothèques risquent de fermer à cause des livres électroniques. | Libraries are at risk of closing because of e-books. |
+| C | Les Français préfèrent les livres électroniques aux livres traditionnels. | French people prefer e-books to traditional books. |
+| D | Les Parisiens peuvent accéder facilement à des livres électroniques. | People in Paris have easy access to e-books. |
 
-**Answer: B**
+**Answer: D**
 
-**A.** The house and garden are things people dream about. The condition introduced by *si* concerns their professional life, not the size of a home.
+**A.** The purpose is *de faire connaître* new reading formats, to introduce them to people. Providing devices in libraries encourages digital reading rather than opposing it.
 
-**B.** *S’ils pouvaient pratiquer une activité professionnelle qui leur plaît* gives the condition directly. **They would leave if they could find work they enjoyed**, which is what *un travail satisfaisant* means here.
+**B.** *La fréquentation* helps determine how many devices each branch gets. It doesn’t say that visits are falling or that any branch might close.
 
-**C.** A move might change daily life, but the article doesn’t make a new routine the requirement for leaving.
+**C.** The readers are still *très attachés au papier*. Giving them a chance to try another format doesn’t mean they already prefer it.
 
-**D.** A house with a vegetable garden explains why the countryside appeals to them. It’s the job, though, that would turn that dream into a decision to move.
+**D.** Paris libraries have *1 100 liseuses* available and offer tablets *en libre accès*. With devices across the city’s lending libraries, **Parisians can easily try electronic books without owning an e-reader.**
 
 </details>
 
@@ -1701,40 +1722,43 @@ Adapted from www.franceinfo.fr
 
 | Français | English in context |
 | --- | --- |
-| la campagne | the countryside |
-| un jardin potager | a vegetable garden |
-| un candidat au départ | a prospective mover |
-| un salon | a fair, exhibition |
-| un sondage | a survey |
-| une agglomération | a metropolitan area |
-| une activité professionnelle | work, an occupation |
-| sans hésiter | without hesitation |
+| être attaché à | to be fond of or attached to |
+| le papier | print in this context |
+| afin de | in order to |
+| faire connaître | to introduce or make known |
+| un support de lecture | a reading medium |
+| une liseuse | an e-reader |
+| une tablette | a tablet |
+| en libre accès | freely available to use |
+| répartir | to distribute |
+| une bibliothèque de prêt | a lending library |
+| la fréquentation | how many people visit |
 
 ### Reading strategies
 
-**Complete an if–then sentence.** Read “If they could ___, they would leave.” Fill the blank with the clause after *s’ils*, not the dream in the first sentence.
+**Keep two subjects separate.** Finish “French readers still like ___” and “Paris libraries now offer ___”. Can both statements be true at once?
 
-**Keep wishes separate from a deciding condition.** Draw a house and garden under “appeal”. Put enjoyable work under “condition”. Which column does *à quelle condition* ask about?
+**Put a noun beside each number.** What are the 1,100 items? What varies from 2 to 50 per branch? Check that neither number is a count of people who prefer one format.
 
-## Test 28 · Q14 — Une soirée autour du livre de jeunesse
+## Test 28 · Q14 — À la Maison de l’adoption
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Une soirée autour du livre de jeunesse](../../../static/study/images/ce/c084e5eba5ea91899d88.webp)
+![À la Maison de l’adoption](../../../static/study/images/ce/e881059bd74f8dd8d844.webp)
 
-**Question 14.** Que pourra-t-on faire aux soirées du livre de jeunesse ?
+**Question 14.** Quel est l’objectif de cet établissement ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-Next Monday, bookshops in France are holding an evening devoted to children’s books.
+Just walking through the door of the adoption centre is already a step forward. You find yourself among other prospective adoptive parents. That’s when you realize that the child’s best interests come before your own wish to have a child.
 
-The programme includes activities for children and dessert tastings. Visitors will also be able to see the princes and princesses of the cinema on the big screen.
+“As someone who represents child protection services,” says the director, “I’m not here to find you a child at all costs. I’m here to find parents for every child who has been orphaned or abandoned.”
 
-**Question 14.** What will people be able to do at the children’s book evenings?
+**Question 14.** What is this centre’s aim?
 
 </details>
 
@@ -1743,20 +1767,20 @@ The programme includes activities for children and dessert tastings. Visitors wi
 
 | | Français | English |
 | --- | --- | --- |
-| A | Écouter des chansons. | Listen to songs. |
-| B | Gagner des cadeaux. | Win gifts. |
-| C | Goûter des recettes. | Sample dishes made from recipes. |
-| D | Jouer dans un film. | Act in a film. |
+| A | Aider les couples en mal d’enfant. | To help couples who long for a child. |
+| B | Défendre les droits des enfants. | To defend children’s rights. |
+| C | Donner une famille aux enfants. | To give children a family. |
+| D | Fournir un hébergement aux enfants. | To provide children with accommodation. |
 
 **Answer: C**
 
-**A.** The activities for children aren’t specified. Nothing in the programme identifies music or a singer.
+**A.** The adults’ wish to have a child is real, but the director explicitly rejects making it her mission to find them a child *coûte que coûte*, at any cost.
 
-**B.** An invitation to taste desserts is not a prize draw. There’s no contest or mention of gifts.
+**B.** Protecting children is the director’s broader field of work. She then names a much more specific task for this centre, rather than describing a campaign to defend rights.
 
-**C.** *Des dégustations de desserts* means visitors get to taste desserts. *Goûter des recettes* uses “recipes” to mean **the finished dishes people can sample**.
+**C.** After *mais*, the director says her job is to *trouver des parents à tous les enfants orphelins ou abandonnés*. **Finding parents for those children means giving them a family.** That’s how she puts the children’s interests first.
 
-**D.** *Voir sur grand écran* puts visitors in the audience. They’ll watch the characters, not play them in a film.
+**D.** *Maison* is part of the centre’s name. The director is looking for people to become parents, not simply a place where the children can stay.
 
 </details>
 
@@ -1764,42 +1788,40 @@ The programme includes activities for children and dessert tastings. Visitors wi
 
 | Français | English in context |
 | --- | --- |
-| une librairie | a bookshop |
-| le livre de jeunesse | children’s literature |
-| au programme | on the programme |
-| une dégustation | a tasting |
-| sur grand écran | on the big screen |
-| goûter | to taste, sample |
-| une recette | a recipe |
-| jouer dans un film | to act in a film |
+| franchir une étape | to take a step forward |
+| un candidat à l’adoption | a prospective adoptive parent |
+| au-delà de | beyond |
+| le désir d’enfant | the wish to have a child |
+| primer | to take priority |
+| la protection de l’enfance | child protection |
+| coûte que coûte | at all costs |
+| orphelin | orphaned |
+| abandonné | abandoned |
+| un hébergement | accommodation |
 
 ### Reading strategies
 
-**Turn the noun into a verb.** Say *une dégustation de desserts* as *on peut goûter des desserts*. Which choice uses the same action?
+**Complete the director’s two sentences.** Say “I’m not here to ___” and “I’m here to ___”. Keep *pas* with the first purpose and *mais* with the one she accepts.
 
-**Decide who’s on screen.** Put the princes and princesses on one side and the visitors on the other. Who does *on* refer to in *on pourra aussi voir*?
+**Look for the beneficiary.** In *vous trouver un enfant*, who is *vous*? In *trouver des parents à tous les enfants*, who comes after *à*? Notice how the person being helped changes.
 
-## Test 28 · Q13 — Des photos de l’Europe au quotidien
+## Test 28 · Q13 — Du jazz et du blues à la radio
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Des photos de l’Europe au quotidien](../../../static/study/images/ce/85158473b8dbccd27aa0.webp)
+![Du jazz et du blues à la radio](../../../static/study/images/ce/1389fb8a27db2374b9b0.webp)
 
-**Question 13.** Que propose ce concours ?
+**Question 13.** Pour quelle raison cet homme fait-il de la radio ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-Do you eat Italian food, dance flamenco or learn Swedish?
+I’m not a journalist, but when you love something, you want to introduce other people to it. My jazz and blues programme has been running for seven years! Above all, it’s a way to bring people into your world, to the things you love, to help them understand why you love them and make them want to know more. So I found radio as a medium and I enjoy it, but I’m just a musician and presenter.
 
-Share pictures showing how Europe is part of your life. Enter the “Windows on Europe” competition. Prizes include a stay in Brussels or a cooking workshop.
-
-Adapted from cotesdarmor.fr
-
-**Question 13.** What does this competition ask people to do?
+**Question 13.** Why does this man work in radio?
 
 </details>
 
@@ -1808,20 +1830,20 @@ Adapted from cotesdarmor.fr
 
 | | Français | English |
 | --- | --- | --- |
-| A | De découvrir une langue. | Discover a language. |
-| B | De faire un spectacle. | Put on a show. |
-| C | D’envoyer des photos. | Send in photographs. |
-| D | D’inventer une recette. | Invent a recipe. |
+| A | C’est son mode de communication favori. | It is his favourite means of communication. |
+| B | Il a entamé une formation de journaliste. | He has started training as a journalist. |
+| C | Il peut partager sa passion avec un public. | He can share his passion with an audience. |
+| D | Pour répondre aux attentes de son public. | To meet his audience’s expectations. |
 
 **Answer: C**
 
-**A.** Learning Swedish is one example of Europe being part of someone’s daily life. It isn’t the competition activity.
+**A.** He enjoys radio but does not rank it above other media. It is his means, not his stated purpose.
 
-**B.** Flamenco could provide the subject of a picture. The notice doesn’t ask people to perform on stage.
+**B.** He describes himself as a musician-presenter and gives no account of journalism training.
 
-**C.** *Partagez vos images* tells people how to contribute to the competition. **They should submit photographs showing Europe in their everyday lives.** C gives that requested action.
+**C.** His show lets listeners discover jazz and blues and understand his enthusiasm. His aim is to **spark their curiosity about music he loves**.
 
-**D.** Italian food is an example and the cooking workshop is a prize. Neither requires entrants to invent a recipe.
+**D.** He wants to create interest, not respond to requests listeners have already made.
 
 </details>
 
@@ -1829,38 +1851,41 @@ Adapted from cotesdarmor.fr
 
 | Français | English in context |
 | --- | --- |
-| faire partie de | to be part of |
-| partager | to share |
-| une image | a picture |
-| une fenêtre | a window |
-| participer à | to take part in |
-| à gagner | to be won |
-| un séjour | a stay |
-| un atelier cuisine | a cooking workshop |
+| faire découvrir | introduce someone to |
+| avant tout | above all |
+| un vecteur | a medium |
+| donner envie de | to make someone want to |
+| être consacré à | be devoted to |
+| en savoir plus | find out more |
+| ne… que | be only, be just |
 
 ### Reading strategies
 
-**Make three boxes.** Put food, dance and Swedish under “picture subjects”; *partagez vos images* under “entry”; Brussels and cooking under “prizes”. Answer from the middle box.
+**Replace *les* with the full phrase.** In *pourquoi on les aime*, try *les choses qu’on aime*. Who already has that enthusiasm, and who is being invited to discover it?
 
-**Read the instruction without the examples.** Start at *partagez* and stop before *à gagner*. What must you send, rather than learn, cook or win?
+**Test the superlative in *favori*.** Compare “I like radio” with “I like radio best.” Which one can you build from *j’aime ça* without adding a comparison with other media?
 
-## Test 28 · Q12 — Un tournage à Limoges
+## Test 28 · Q12 — Pourquoi acheter des produits bio ?
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Un tournage à Limoges](../../../static/study/images/ce/08b1bf3e9e78be9c866d.webp)
+![Pourquoi acheter des produits bio ?](../../../static/study/images/ce/18b7642fce8c15af4d3c.webp)
 
-**Question 12.** Quelle activité est proposée dans cette annonce ?
+**Question 12.** D’après ce texte pourquoi les Français consomment-ils des produits bio ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-We’re looking for athletic actors aged eighteen to forty-five. Experience as a singer and dancer is desirable. Filming will take place in Limoges. If you’re interested, send your CV to casting@art.com.
+According to a survey, seven in ten French people say they regularly buy organic food. In order of preference, they buy fruit and vegetables, milk and dairy products, eggs, groceries and finally meat. For two thirds of those surveyed, health is the top consideration, ahead of environmental concerns.
 
-**Question 12.** What activity does this notice offer?
+The surge in sales of organic products owes much to supermarkets’ interest in this profitable market and also to the growth of specialist retailers.
+
+This enthusiasm among French consumers should reassure anyone who was worried about finding buyers for organic produce after so many farms switched to organic production.
+
+**Question 12.** According to the text, why do French people consume organic products?
 
 </details>
 
@@ -1869,20 +1894,20 @@ We’re looking for athletic actors aged eighteen to forty-five. Experience as a
 
 | | Français | English |
 | --- | --- | --- |
-| A | Écrire une pièce. | Write a play. |
-| B | Jouer dans un film. | Act in a film. |
-| C | Organiser un concert. | Organize a concert. |
-| D | Participer à une course. | Take part in a race. |
+| A | Pour éviter de tomber malades. | To avoid getting sick. |
+| B | Pour profiter de tarifs avantageux. | To take advantage of low prices. |
+| C | Pour protéger l’environnement. | To protect the environment. |
+| D | Pour soutenir les paysans locaux. | To support local farmers. |
 
-**Answer: B**
+**Answer: A**
 
-**A.** The notice recruits performers, not a playwright. No writing task or script submission is mentioned.
+**A.** For two thirds of respondents, *la santé est l’argument prioritaire*: health comes first. **Avoiding illness is the health-related motive in the choices.** The survey tells us why people buy these foods, not whether eating them actually prevents illness.
 
-**B.** The recruiters need *acteurs*, and *le tournage* means filming. **They are offering acting work in a filmed production**, not a sporting event or concert.
+**B.** *Ce marché qui rapporte* means the market is profitable for retailers. It doesn’t mean shoppers get a discount.
 
-**C.** Singing and dancing are desirable experience for the actors. Those skills don’t turn the recruitment into concert organization.
+**C.** Environmental concerns really are mentioned. The deciding word is *devant*: health ranks ahead of them, so they aren’t the top reason reported.
 
-**D.** *Sportifs* describes the actors’ fitness. It doesn’t say that applicants will enter a race.
+**D.** Farmers may be reassured that there’s demand for their produce. That’s a consequence of the purchases, not evidence that shoppers set out to support local farms.
 
 </details>
 
@@ -1890,44 +1915,46 @@ We’re looking for athletic actors aged eighteen to forty-five. Experience as a
 
 | Français | English in context |
 | --- | --- |
-| un acteur | an actor |
-| sportif | athletic, physically fit |
-| souhaité | desirable, preferred |
-| un tournage | filming, a shoot |
-| se faire à | to take place in |
-| être intéressé | to be interested |
-| un CV | a résumé, CV |
-| jouer dans | to act in |
+| un sondage | a survey |
+| les produits bio | organic products |
+| par ordre de préférence | in order of preference |
+| les deux tiers | two thirds |
+| prioritaire | most important |
+| devant | ahead of |
+| un bond | a sharp rise |
+| une grande surface | a large supermarket |
+| une enseigne | a retail chain or brand |
+| un débouché | a market for a product |
+| une filière | a sector or industry |
 
 ### Reading strategies
 
-**Circle the production word.** Use *tournage* to identify a screen production before considering the skills in the second sentence.
+**Give each figure a question.** Read *7 sur 10* as the answer to “How many buy it?” and *les deux tiers* as the start of “What matters most to them?” Which one do you need?
 
-**Split the advertisement into role and requirements.** Write “actor” under role, then age, fitness, singing and dancing under requirements. Which answer describes the role rather than one requirement?
+**Keep the people apart.** Consumers care about one thing, shops about another, and producers about finding buyers. Whose reason is the question asking for?
 
-## Test 28 · Q11 — Lyon à travers l’objectif
+## Test 28 · Q11 — Les mercredis à la Maison de la jeunesse
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Lyon à travers l’objectif](../../../static/study/images/ce/dcfc77abc45813542b37.webp)
+![Les mercredis à la Maison de la jeunesse](../../../static/study/images/ce/3c176e842f7be0481c30.webp)
 
-**Question 11.** Que propose cette agence ?
+**Question 11.** Que peuvent faire les jeunes dans ce centre culturel ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-No more blurry holiday memories! Spend a weekend in Lyon to get some practice. Once you’re there, a new specialist agency offers a workshop that lets you discover the city in a different way.
+Do you play a musical instrument?
+Are you between 17 and 25?
+Come and play together at the youth and cultural centre!
 
-The aim is to spend a day working on your photography while exploring the city’s historic monuments with a guide.
+Meet every Wednesday between 3 and 7 p.m.
+Our activity leaders will supervise the sessions.
 
-All day long you’ll get tips from a professional who shows you Lyon’s hidden corners and explains how to use natural light.
-
-Based on www.directmatin.fr
-
-**Question 11.** What does this agency offer?
+**Question 11.** What can young people do at this cultural centre?
 
 </details>
 
@@ -1936,20 +1963,20 @@ Based on www.directmatin.fr
 
 | | Français | English |
 | --- | --- | --- |
-| A | D’apprendre à s’orienter dans la ville. | A chance to learn to find your way around the city. |
-| B | De se former au métier de guide. | Training to become a guide. |
-| C | De visiter des expositions photo. | Visits to photography exhibitions. |
-| D | De voir Lyon d’une façon différente. | A different way to see Lyon. |
+| A | Apprendre à jouer d’un instrument de musique. | Learn to play a musical instrument. |
+| B | Faire de la musique avec d’autres personnes. | Make music with other people. |
+| C | Organiser des concerts de musique gratuits. | Organize free concerts. |
+| D | Rencontrer des professionnels de la musique. | Meet professional musicians. |
 
-**Answer: D**
+**Answer: B**
 
-**A.** The guide shows visitors hidden places. The skill visitors practise is using light for a photograph, not finding a route on their own.
+**A.** The centre asks *Vous pratiquez un instrument de musique ?* It’s inviting people who already play, rather than offering to teach them an instrument from scratch.
 
-**B.** *Avec un guide* means a guide accompanies you. That person is already doing the job; you aren’t training to take it over.
+**B.** In *Venez jouer ensemble*, the instrument tells us that *jouer* means playing music. *Ensemble* adds the part that matters: **the young musicians get to play with other people.**
 
-**C.** The visitors will be taking their own pictures of the monuments. Looking at other people’s photographs in a gallery would be a different activity.
+**C.** The Wednesday times tell players when to meet. There’s no mention of an audience, admission prices or a concert for them to organize.
 
-**D.** You **explore Lyon’s monuments while learning to photograph them**. That combination is what makes the visit different. The advert’s *découvrir la ville autrement* means the same as *voir Lyon d’une façon différente*.
+**D.** *Nos animateurs* are the centre’s activity leaders. Their role is to supervise the group, and the notice doesn’t describe them as professional musicians.
 
 </details>
 
@@ -1957,21 +1984,21 @@ Based on www.directmatin.fr
 
 | Français | English in context |
 | --- | --- |
-| flou | blurry, out of focus |
-| s’entraîner | to practise |
-| sur place | once there |
-| un stage | a short course or workshop |
-| autrement | in a different way |
-| l’objectif | the aim, also a camera lens |
-| en même temps | at the same time |
-| profiter des conseils de | to benefit from someone’s advice |
-| la lumière naturelle | natural light |
+| pratiquer un instrument | to play an instrument |
+| avoir entre 17 et 25 ans | to be between 17 and 25 years old |
+| venez | come |
+| jouer ensemble | to play together |
+| la jeunesse | young people |
+| tous les mercredis | every Wednesday |
+| l’encadrement | supervision |
+| un animateur | an activity leader |
+| faire de la musique | to make music |
 
 ### Reading strategies
 
-**Join the activities with “while”.** Complete “I’ll be practising … while visiting …”. Keep both halves when you describe the day to a friend.
+**Answer the opening questions.** Say “Yes, I play guitar” and “Yes, I’m 19.” What does that tell you about the skills you bring with you before the session starts?
 
-**Use the second meaning of *objectif* carefully.** The heading introduces what you’ll achieve in a day. Look beyond that word to see what you’ll actually point a lens at.
+**Leave out one word.** Compare *Venez jouer* with *Venez jouer ensemble*. What extra promise does the second invitation make to a musician who usually plays alone?
 
 ## Test 28 · Q10 — Un mot du bureau de Mme Rico
 
@@ -1980,7 +2007,7 @@ Based on www.directmatin.fr
 
 ![Un mot du bureau de Mme Rico](../../../static/study/images/ce/86b94314e2fcfaae6199.webp)
 
-**Question 10.** Quand peut-on contacter Mme Rico ?
+**Question 10.** Quand Madame Rico sera-t-elle disponible ?
 
 </details>
 
@@ -1995,7 +2022,7 @@ To make an appointment, you can contact her tomorrow from 2 p.m. onwards.
 
 Thank you for your understanding.
 
-**Question 10.** When can you contact Ms Rico?
+**Question 10.** When will Ms Rico be available?
 
 </details>
 
@@ -2006,7 +2033,7 @@ Thank you for your understanding.
 | --- | --- | --- |
 | A | Dans la journée. | Later today. |
 | B | Le lendemain. | The following day. |
-| C | Le soir même. | That same evening. |
+| C | Le soi-même. | That same evening. |
 | D | Vendredi matin. | Friday morning. |
 
 **Answer: B**
@@ -2015,7 +2042,7 @@ Thank you for your understanding.
 
 **B.** The notice is dated Monday and says *la contacter demain à partir de 14 heures*. **Tomorrow is Tuesday, from 2 p.m. onwards.** Tuesday is *le lendemain*, the day after the notice.
 
-**C.** *Le soir même* would mean that very evening. Even a call late on Monday would still be *aujourd’hui*, not *demain*.
+**C.** The likely meaning is *le soir même*, that very evening. Even a call late on Monday would still be *aujourd’hui*, not *demain*.
 
 **D.** The day after Monday is Tuesday, not Friday. And *14 heures* is in the afternoon, not the morning.
 
@@ -2041,27 +2068,25 @@ Thank you for your understanding.
 
 **Check two possible calls.** Try Monday at 3 p.m. and Tuesday at 1 p.m. One has the right hour but the wrong day, and one is too early. How could you fix the second call?
 
-## Test 28 · Q9 — Un message d’Anne et Patrick
+## Test 28 · Q9 — Un documentaire et le goût des fruits
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Un message d’Anne et Patrick](../../../static/study/images/ce/93a2c4b5d3464ff6e852.webp)
+![Un documentaire et le goût des fruits](../../../static/study/images/ce/86be17585c355b735fe7.webp)
 
-**Question 9.** Pour quelle raison Anne et Patrick ont-ils écrit ce message ?
+**Question 9.** Quel est le thème du documentaire ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-We’re celebrating our 40th birthdays tonight. We’ll try not to play the music too loudly. If we do, please feel free to come and tell us! The guests will leave around 2 a.m.
+What can I say about this documentary when I’ve spent so many years lamenting how little flavour there is in what I eat? I remember how good peaches and apricots used to taste!
 
-Thank you.
+I understand most farmers better now. They wouldn’t eat what they sell. It’s crazy! I appreciated hearing the views of the different people involved: farmers, consumers, teachers and cooks.
 
-Anne and Patrick.
-
-**Question 9.** Why did Anne and Patrick write this message?
+**Question 9.** What is the documentary about?
 
 </details>
 
@@ -2070,20 +2095,20 @@ Anne and Patrick.
 
 | | Français | English |
 | --- | --- | --- |
-| A | Pour inviter des amis à leur anniversaire. | To invite friends to their birthday party. |
-| B | Pour organiser une réunion entre locataires. | To organize a meeting of tenants. |
-| C | Pour prévenir leurs voisins de leur fête. | To let their neighbours know about their party. |
-| D | Pour trouver des musiciens pour la soirée. | To find musicians for the evening. |
+| A | L’alimentation. | Food and what we eat. |
+| B | L’éducation. | Education. |
+| C | La cuisine. | Cooking. |
+| D | Le commerce. | Trade. |
 
-**Answer: C**
+**Answer: A**
 
-**A.** *Venez nous voir* sounds like an invitation until you read *sinon*. Come and see them **if the music gets too loud**, not to join the party.
+**A.** The viewer remembers how fruit used to taste and wonders why farmers wouldn’t eat what they sell. **Both observations concern the food people eat and its quality.** *L’alimentation* includes the whole subject, from the grower to the consumer.
 
-**B.** The note is about a birthday celebration. It never asks residents to gather to discuss the building.
+**B.** Teachers are among those interviewed. The viewer doesn’t say the film examines schools or how people learn.
 
-**C.** The hosts promise to keep the volume down, invite complaints if necessary and say when the guests will leave. **Those details give neighbours advance warning of possible noise and how long it might last.**
+**C.** Cooks have a point of view, but no recipe or way of preparing a dish is described. The taste of a fresh peach matters before anyone cooks it.
 
-**D.** The concern is how loudly to play music, not who will perform it. No musicians are being recruited.
+**D.** The surprising thing about the farmers isn’t the price or the sale. It’s the contrast between what they sell and what they themselves would **eat**.
 
 </details>
 
@@ -2091,39 +2116,46 @@ Anne and Patrick.
 
 | Français | English in context |
 | --- | --- |
-| célébrer ses 40 ans | to celebrate one’s 40th birthday |
-| essayer de | to try to |
-| mettre la musique trop fort | to play the music too loudly |
-| sinon | otherwise, if that doesn’t work |
-| n’hésitez pas | don’t hesitate, feel free |
-| vers | around, approximately |
-| prévenir | to let someone know in advance |
-| un locataire | a tenant |
+| pleurer sur | to lament |
+| depuis tant d’années | for so many years |
+| le manque de saveur | the lack of flavour |
+| une pêche | a peach |
+| un abricot | an apricot |
+| un agriculteur | a farmer |
+| ils ne mangeraient pas | they wouldn’t eat |
+| un point de vue | a perspective |
+| un consommateur | a consumer |
+| l’alimentation | food, diet |
 
 ### Reading strategies
 
-**Expand *sinon*.** Replace it with *si la musique est trop forte*. Why might the people next door want to visit the hosts in those circumstances?
+**Cover the list of occupations.** Read only the remarks about fruit and what the farmers would eat. Choose a heading broad enough for both remarks before looking at the professions again.
 
-**Check whose plans the time serves.** An invitation normally tells you when to arrive. Ask why someone trying to sleep would want to know when the guests will leave instead.
+**Test the narrower food word.** For *la cuisine*, try to name a dish or a technique the viewer discusses. If you can only name foods and their taste, what broader word do you need?
 
-## Test 28 · Q8 — Des colis avant les fêtes
+## Test 28 · Q8 — Le week-end du goût
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Des colis avant les fêtes](../../../static/study/images/ce/5c798575fc3fd3a0d480.webp)
+![Le week-end du goût](../../../static/study/images/ce/17603555323c6b9401fa.webp)
 
-**Question 8.** À quoi sert ce service ?
+**Question 8.** Que propose cette publicité ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-Christmas is coming!
-To make sure your parcels arrive before the holidays, we offer express delivery. Ask one of our advisers for information or go directly to the counter.
+A special rate for readers of Direct Montpellier
 
-**Question 8.** What is this service for?
+A weekend of good food!
+
+Treat yourself to an overnight stay with dinner and breakfast for €70.
+
+Important: when you book, use the promotional code “DIRECT” to get this offer.
+
+**Question 8.** What does this advertisement offer?
 
 </details>
 
@@ -2132,20 +2164,20 @@ To make sure your parcels arrive before the holidays, we offer express delivery.
 
 | | Français | English |
 | --- | --- | --- |
-| A | À acheter des cadeaux. | To buy gifts. |
-| B | À envoyer des paquets. | To send parcels. |
-| C | À louer des camions. | To rent trucks. |
-| D | À réserver des billets. | To book tickets. |
+| A | Un court séjour touristique. | A short getaway. |
+| B | Une leçon de cuisine. | A cooking lesson. |
+| C | Une participation à un concours. | Entry in a competition. |
+| D | Une réduction pour le train. | A discount on train travel. |
 
-**Answer: B**
+**Answer: A**
 
-**A.** Christmas explains the deadline, but the service does not sell gifts.
+**A.** *Une nuit* is what you book. Dinner and breakfast are included, so you arrive one day and leave the next. **The €70 buys a short overnight stay.**
 
-**B.** *Colis* and *paquets* are two words for parcels. The company offers to *les transporter*, to carry them to their destination. **That’s what you need when you want to send a parcel.**
+**B.** The meals are included for you to eat. The advert doesn’t offer to teach you how to prepare them.
 
-**C.** Transport is provided for the parcels. Customers are not offered trucks to rent.
+**C.** *DIRECT* is a code you use when booking to get the rate. You don’t have to win a prize.
 
-**D.** The counter provides information about shipping; it is not advertised as a ticket office.
+**D.** *Tarif exceptionnel* does signal a special price. Read what the €70 covers: accommodation and meals, with no train ticket mentioned.
 
 </details>
 
@@ -2153,36 +2185,44 @@ To make sure your parcels arrive before the holidays, we offer express delivery.
 
 | Français | English in context |
 | --- | --- |
-| un colis, un paquet | a parcel, a package |
-| envoyer | to send |
-| en mode express | by express service |
-| un guichet | a service counter |
-| avant les fêtes | before the holidays |
-| se renseigner | to ask for information |
+| un tarif | a rate, price |
+| réservé à | available only to |
+| un lecteur | a reader |
+| s’offrir | to treat oneself to |
+| une nuit | an overnight stay here |
+| le dîner | dinner |
+| le petit-déjeuner | breakfast |
+| lors de | at the time of |
+| un court séjour | a short stay |
 
 ### Reading strategies
 
-**Trace *les* back to the parcels.** Replace *les transporter* with *transporter vos colis*. You’ve now named the service in three words.
+**Stop at *avec*.** What is the advert selling just before *avec*? Treat what comes after it as the extras included in the price.
 
-**Use the deadline.** Why offer express delivery just before the holidays? The date explains the speed, not what the sender is buying.
+**Identify the purpose of the code.** Read *lors de votre réservation* and *pour bénéficier de cette offre* together. Do you use the code to enter a draw or to secure a particular rate?
 
-## Test 28 · Q7 — Anne présente Amina
+## Test 28 · Q7 — Les horaires du jardin de la Fontaine
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Anne présente Amina](../../../static/study/images/ce/f93d7f3f1d30d83a92d4.webp)
+![Les horaires du jardin de la Fontaine](../../../static/study/images/ce/386ad8956ab16f3f0f0e.webp)
 
-**Question 7.** De quoi parle l’annonce ?
+**Question 7.** Quand peut-on se promener dans le parc après 18 h 30 ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-Anne, the manager of Amina, a new home décor shop, looks forward to showing you a wide range of products and specialist books.
+Jardin de la Fontaine
+Opening and closing times
 
-**Question 7.** What is this announcement about?
+September 1 to March 31: 7:30 a.m. – 6:30 p.m.
+April 1 to June 30: 7:30 a.m. – 8:30 p.m.
+July 1 to August 31: 7 a.m. – 10:30 p.m.
+
+**Question 7.** When can you take a walk in the park after 6:30 p.m.?
 
 </details>
 
@@ -2191,83 +2231,20 @@ Anne, the manager of Amina, a new home décor shop, looks forward to showing you
 
 | | Français | English |
 | --- | --- | --- |
-| A | De la fermeture d’un magasin. | A shop closing. |
-| B | De l’anniversaire d’un magasin. | A shop’s anniversary. |
-| C | De la transformation d’un magasin. | A shop being transformed. |
-| D | De l’ouverture d’un magasin. | A shop opening. |
+| A | En décembre. | In December. |
+| B | En février. | In February. |
+| C | En mai. | In May. |
+| D | En mars. | In March. |
 
-**Answer: D**
+**Answer: C**
 
-**A.** Anne *vous attend*: she’s ready to welcome customers. There’s no closing date or farewell.
+**A.** December falls between September and March. The gates close at 6:30 p.m. then, just as the time in the question begins.
 
-**B.** An anniversary would mark time already spent in business. The notice introduces Amina as *nouvelle*, with no mention of years of trading.
+**B.** February is still part of the period that ends on March 31. There’s no evening opening beyond 6:30 p.m. yet.
 
-**C.** *Décoration* is what the shop specializes in. It doesn’t mean workers are redecorating the shop itself.
+**C.** May falls between April 1 and June 30. During that period the garden closes at *20 h 30*, or 8:30 p.m. **You can still walk there after 6:30 in May.**
 
-**D.** Amina is a *nouvelle boutique*, and the manager is inviting people to come and see what it sells. **Welcoming people to a new shop announces its opening**, even without a specific opening date.
-
-</details>
-
-### Vocabulary & useful expressions
-
-| Français | English in context |
-| --- | --- |
-| une gérante | a manager |
-| une boutique | a shop |
-| spécialisé dans | specializing in |
-| la décoration | home décor here |
-| attendre quelqu’un | to wait for or expect someone |
-| proposer | to offer |
-| la fermeture | closure |
-| l’ouverture | opening |
-
-### Reading strategies
-
-**Take out the descriptions.** Read *Anne vous attend*. Then put *gérante d’Amina* back in. Why would a manager be waiting for you?
-
-**Check what *nouvelle* describes.** Move it next to the other nouns in your mind. Is it the manager, a book or the shop that’s new?
-
-## Test 28 · Q6 — Un avis d’examen
-
-<details lang="fr" markdown="1">
-<summary>Document et question</summary>
-
-![Un avis d’examen](../../../static/study/images/ce/66b8af8b39bd5319241f.webp)
-
-**Question 6.** Quelle information manque au sujet de cet examen ?
-
-</details>
-
-<details lang="en" markdown="1">
-<summary>English translation</summary>
-
-Biology exam
-
-…… June, at 3:30 p.m. in room 454.
-
-**Question 6.** What information is missing about this exam?
-
-</details>
-
-<details markdown="1">
-<summary>Q6 · Choices & answer</summary>
-
-| | Français | English |
-| --- | --- | --- |
-| A | La date. | The date. |
-| B | La matière. | The subject. |
-| C | Le lieu. | The location. |
-| D | L’heure. | The time. |
-
-**Answer: A**
-
-**A.** *Juin* gives the month, but you still can’t tell which day to turn up. **There is no exact date.** Neither of the numbers that follow is a day of the month.
-
-**B.** In *examen de biologie*, the word after *de* tells you what students will be tested on.
-
-**C.** *En salle 454* gives the room. You know where to go once you know the day.
-
-**D.** *À 15 h 30* is a precise time in the 24-hour clock: half past three in the afternoon.
+**D.** *Au 31 mars* includes the last day of March. You have to wait until April 1 for the later closing time.
 
 </details>
 
@@ -2275,28 +2252,29 @@ Biology exam
 
 | Français | English in context |
 | --- | --- |
-| un examen | an exam |
-| la biologie | biology |
-| juin | June |
-| en salle | in room |
-| manquer | to be missing |
-| la matière | the school subject |
-| le lieu | the location |
+| un jardin | a garden |
+| l’ouverture | opening time |
+| la fermeture | closing time |
+| du… au… | from… to… |
+| se promener | to take a walk |
+| après | after |
+| en mai | in May |
+| le 1er avril | April 1 |
 
 ### Reading strategies
 
-**Give each number a job.** The *h* joins the hour and minutes. *Salle* introduces a room number. Is there another number beside *juin*?
+**Try a time just past the limit.** Pick 7 p.m. instead of 6:30. Look only at the closing times. Which schedules would let you in for a walk?
 
-**Turn *manque* into a checklist.** Tick off the subject, room and starting time as you find them. Now try to complete “The exam is on the … of June.”
+**Follow the dates across New Year.** Trace September, December, January, February and March in order. Which of the choices is left outside that stretch?
 
-## Test 28 · Q5 — Une nouveauté dans la ville
+## Test 28 · Q6 — Les petites annonces du centre culturel
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Une nouveauté dans la ville](../../../static/study/images/ce/1bf80e88e273aad170f7.webp)
+![Les petites annonces du centre culturel](../../../static/study/images/ce/98c7faf3c610bd935365.webp)
 
-**Question 5.** Quel est le but de ce message ?
+**Question 6.** À qui ce service est-il utile ?
 
 </details>
 
@@ -2305,14 +2283,74 @@ Biology exam
 
 New!
 
-A multimedia library is opening in our town next Saturday!
+The cultural centre is making a classified ads service available to its students to help them find temporary work (babysitting, language lessons, etc.).
 
-It offers books and board games for the whole family, whatever your age!
+**Question 6.** Who is this service useful for?
 
-Register for free on the website
-www.culturepourlafamille.com
+</details>
 
-**Question 5.** What is the purpose of this message?
+<details markdown="1">
+<summary>Q6 · Choices & answer</summary>
+
+| | Français | English |
+| --- | --- | --- |
+| A | Au personnel. | Staff. |
+| B | Aux étudiants. | Students. |
+| C | Aux parents. | Parents. |
+| D | Aux professeurs. | Teachers. |
+
+**Answer: B**
+
+**A.** The centre provides the listings, but its employees aren’t named as the people looking for work.
+
+**B.** The phrase *à la disposition de ses élèves* tells you who gets to use the service. **The centre’s learners are the students in B.**
+
+**C.** Parents might hire a babysitter. The notice addresses people who want to find that kind of work.
+
+**D.** *Cours de langue* is an example of work a student might take on. It doesn’t restrict the service to teachers.
+
+</details>
+
+### Vocabulary & useful expressions
+
+| Français | English in context |
+| --- | --- |
+| mettre à la disposition de | to make available to |
+| un élève | a student or pupil |
+| les petites annonces | classified ads |
+| un travail temporaire | a temporary job |
+| la garde d’enfants | childcare |
+| un cours de langue | a language lesson |
+
+### Reading strategies
+
+**Find the person after *de*.** Read the expression as a frame: *mettre à la disposition de qui ?* Fill the gap before looking at the options.
+
+**Cover the parentheses.** Read the main sentence alone to identify the users. Then put the examples back to see what the service offers them.
+
+## Test 28 · Q5 — Les quatre pays du message d’Elsa
+
+<details lang="fr" markdown="1">
+<summary>Document et question</summary>
+
+![Les quatre pays du message d’Elsa](../../../static/study/images/ce/2304a11d27e0039ba641.webp)
+
+**Question 5.** Quelle est la nationalité d’Elsa ?
+
+</details>
+
+<details lang="en" markdown="1">
+<summary>English translation</summary>
+
+Hi Paul,
+
+I’m writing to you from Canada. I’ve met a Mexican student. I’m happy to speak my own language with him because I really miss Spain! In June we’re taking a course together in Italy. I’ll call you soon.
+
+Kisses,
+
+Elsa
+
+**Question 5.** What nationality is Elsa?
 
 </details>
 
@@ -2321,20 +2359,20 @@ www.culturepourlafamille.com
 
 | | Français | English |
 | --- | --- | --- |
-| A | Annoncer une fête. | To announce a party. |
-| B | Donner des conseils. | To give advice. |
-| C | Offrir des emplois. | To offer jobs. |
-| D | Présenter un service. | To introduce a service. |
+| A | Canadienne | Canadian. |
+| B | Espagnole | Spanish. |
+| C | Italienne | Italian. |
+| D | Mexicaine | Mexican. |
 
-**Answer: D**
+**Answer: B**
 
-**A.** Saturday is the date the library opens. There’s no programme for an opening party, and the board games are part of what the library offers.
+**A.** *Je t’écris du Canada* tells us where she is writing from. Someone visiting or studying in Canada could say the same thing.
 
-**B.** The website tells you where to register. That practical detail doesn’t make the notice a list of recommendations about what to read or play.
+**B.** Elsa is pleased to speak *ma langue* with a Mexican student because *l’Espagne me manque beaucoup*. **She links speaking her own language with missing Spain.** Together those clues point to Spanish as the intended nationality.
 
-**C.** *Inscription gratuite* is for families who want to use the library. No position, qualifications or application for work are mentioned.
+**C.** Italy is where the two students will take a course in June. That future destination doesn’t identify her background.
 
-**D.** The notice names a new *médiathèque*, tells families what they can find there and explains how to sign up. **It’s introducing a service residents can use: access to books and board games.**
+**D.** *Mexicain* describes *un étudiant*, the person Elsa met. They share a language, but the nationality attached to him isn’t automatically hers.
 
 </details>
 
@@ -2342,49 +2380,40 @@ www.culturepourlafamille.com
 
 | Français | English in context |
 | --- | --- |
-| le but | the purpose |
-| samedi prochain | next Saturday |
-| une ouverture | an opening |
-| une médiathèque | a multimedia library |
-| un espace | a place, space |
-| proposer | to offer |
-| un jeu de société | a board game |
-| pour tous les âges | for all ages |
-| une inscription | registration |
-| gratuit | free of charge |
-| un conseil | a piece of advice |
-| un emploi | a job |
+| je t’écris de | I’m writing to you from |
+| rencontrer | to meet |
+| être content de | to be glad to |
+| ma langue | my own language |
+| l’Espagne me manque | I miss Spain |
+| suivre une formation | to take a course |
+| ensemble | together |
+| bises | love, kisses |
 
 ### Reading strategies
 
-**Read past the date.** Stop after *samedi prochain*. Several events could happen that day. Which noun tells you what’s actually beginning?
+**Give every country a job.** Mark Canada “writing from”, Mexico “student” and Italy “course”. What emotion attaches Elsa to the remaining country?
 
-**Identify the reader’s role.** Would you register as a guest, a job applicant or a library user? Use *pour toute la famille* and *inscription gratuite* together.
+**Turn *manquer* around in English.** In *l’Espagne me manque*, it’s Elsa who feels the absence. Start the English version with “I miss…” and finish it with the place.
 
-## Test 28 · Q4 — L’agence La Cabane
+## Test 28 · Q4 — Une nouvelle de la famille Tournier
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![L’agence La Cabane](../../../static/study/images/ce/73a0d60942a2c5082400.webp)
+![Une nouvelle de la famille Tournier](../../../static/study/images/ce/e87b5436b905a1a23cf1.webp)
 
-**Question 4.** Quelle est la spécialité de cette agence ?
+**Question 4.** Qu’est-ce que ce message annonce ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-Love travelling but don’t like planning everything?
+Louisa arrived a little early on March 14, much to her family’s delight.
 
-La Cabane will organize your holiday!
+You can come and say hello to her at 3, rue des Bleuets in Laval, at the home of Agnès and Éric Tournier.
 
-Tell us where you’d like to go and we’ll arrange the trip for you: plane or train tickets, hotels, guided tours and more.
-
-For more information, contact us at:
-www.lacabane.fr
-
-**Question 4.** What does this agency specialize in?
+**Question 4.** What does this message announce?
 
 </details>
 
@@ -2393,20 +2422,20 @@ www.lacabane.fr
 
 | | Français | English |
 | --- | --- | --- |
-| A | Des destinations inhabituelles. | Unusual destinations. |
-| B | Des promotions sur des billets. | Discounts on tickets. |
-| C | Des séjours en hôtel de luxe. | Stays in luxury hotels. |
-| D | Des voyages personnalisés. | Tailor-made trips. |
+| A | Une naissance. | A birth. |
+| B | Une exposition. | An exhibition. |
+| C | Un anniversaire. | A birthday. |
+| D | Un mariage. | A wedding. |
 
-**Answer: D**
+**Answer: A**
 
-**A.** The destination is whichever one *vous intéresse*, interests you. It could be somewhere very popular. There’s no promise of unusual places.
+**A.** The family is delighted that Louisa *est arrivée avec un peu d’avance*, and visitors can come and meet her at home. **They’re announcing a baby’s birth** by saying she arrived a little before her due date.
 
-**B.** The agency can arrange tickets. *Billets* tells you what it can book, not whether the fare is reduced.
+**B.** The invitation is to say hello to *her*, not to come and see a collection of objects or pictures.
 
-**C.** Hotels are one part of the arrangements. Nothing specifies a particular standard of hotel, let alone luxury accommodation.
+**C.** March 14 is the day Louisa arrived. Nobody is celebrating a year since an earlier event or telling us how old she is.
 
-**D.** First you tell La Cabane where you want to go. Then *nous organiserons le voyage pour vous* promises that the agency will arrange transport, accommodation and visits around that choice. **The starting point is your preference, so the trip is tailored to you.**
+**D.** Agnès and Éric are named to tell visitors whose home to go to. The announcement is about Louisa, not a ceremony for the couple.
 
 </details>
 
@@ -2414,46 +2443,40 @@ www.lacabane.fr
 
 | Français | English in context |
 | --- | --- |
-| prévoir | to plan ahead |
-| organiser | to arrange |
-| les vacances | holidays |
-| dites-nous | tell us |
-| une destination | a destination |
-| un billet d’avion | a plane ticket |
-| une visite guidée | a guided tour |
-| une spécialité | a speciality |
-| inhabituel | unusual |
-| une promotion | a special offer |
-| un séjour | a stay |
-| personnalisé | tailor-made |
+| arriver | to arrive, be born here |
+| avec un peu d’avance | a little early |
+| pour le plus grand bonheur de | much to the delight of |
+| lui dire bonjour | to say hello to her |
+| chez | at someone’s home |
+| une naissance | a birth |
+| un anniversaire | a birthday, anniversary |
+| un mariage | a wedding |
 
 ### Reading strategies
 
-**Follow *vous* and *nous*.** Read the sentence once as the customer and once as the agent. Which person supplies the idea, and which person makes the bookings?
+**Find the person behind *lui*.** Who arrived on March 14, and who will visitors meet? If you name the same person twice, what is the news about?
 
-**Check the description attached to each noun.** Point to *billets* and *hôtels*. Is there any word beside them that means “cheap” or “luxurious”? Don’t let the familiar noun carry an extra promise.
+**Ask what “early” means here.** Imagine the family had circled March 20 on a calendar. What might they have been expecting that happened six days sooner?
 
-## Test 28 · Q3 — Des nouvelles de Linge.54
+## Test 28 · Q3 — Un message à la clientèle
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Des nouvelles de Linge.54](../../../static/study/images/ce/83b8226550adf546de8e.webp)
+![Un message à la clientèle](../../../static/study/images/ce/f51e8383f42afa9826c7.webp)
 
-**Question 3.** Que se passe-t-il à la laverie Linge.54 ?
+**Question 3.** Qu’apprend-on sur le magasin ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-Since Monday, the Linge.54 self-service laundry has been back in downtown Nancy, with more washing machines for the convenience of its customers.
+We’d like to let our customers know that we’re away on holiday until Sunday, September 1. We look forward to welcoming you back from the 2nd. The shop will open at 11 a.m. as it does every Monday.
 
-It’s still open Tuesday through Sunday from 7 a.m. to 9 p.m.
+Have a wonderful holiday, everyone!
 
-Payment is by card.
-
-**Question 3.** What’s happening at the Linge.54 laundromat?
+**Question 3.** What do we learn about the shop?
 
 </details>
 
@@ -2462,20 +2485,20 @@ Payment is by card.
 
 | | Français | English |
 | --- | --- | --- |
-| A | Elle a déménagé dans la banlieue de la ville. | It has moved to the suburbs. |
-| B | On a installé de nouvelles machines. | New machines have been installed. |
-| C | Plusieurs types de paiement sont possibles. | Several payment methods are available. |
-| D | Ses horaires d’ouverture ont changé. | Its opening hours have changed. |
+| A | Il va avoir de nouveaux horaires. | It will have new opening hours. |
+| B | Il va changer de propriétaire. | It will change owners. |
+| C | Il va déménager en septembre. | It will move in September. |
+| D | Il va fermer pendant l’été. | It will close during the summer. |
 
-**Answer: B**
+**Answer: D**
 
-**A.** *Le centre-ville de Nancy a retrouvé la laverie* means the laundry is back in the city centre. *La banlieue* would put it outside the centre.
+**A.** *Comme tous les lundis* means “as on every Monday”. Opening at 11 is the usual routine, not a new timetable.
 
-**B.** *Avec plus de machines à laver* compares the laundry now with the way it was before. **Customers have more washers to use because additional machines have been installed.**
+**B.** The same *nous* announces the holiday and looks forward to welcoming customers back. There’s no news of a sale or a new owner.
 
-**C.** *Par carte* names just one way to pay. You’d need another method, such as cash, to support *plusieurs types*.
+**C.** September is when customers can come back. The notice gives no new address and says nothing about moving.
 
-**D.** Here *toujours ouverte* means “still open” at the stated times. The hours are a reminder, not an announcement of a new schedule.
+**D.** The staff are *actuellement en vacances* and won’t welcome customers back until September 2. **The shop is closed for a summer break.** The option describes the closure, even though the notice says it’s already underway.
 
 </details>
 
@@ -2483,44 +2506,46 @@ Payment is by card.
 
 | Français | English in context |
 | --- | --- |
-| depuis lundi | since Monday |
-| le centre-ville | downtown, the city centre |
-| retrouver | to have back here |
-| une laverie automatique | a self-service laundry |
-| plus de | more |
-| une machine à laver | a washing machine |
-| un usager | a user, customer |
-| toujours | still here |
-| par carte | by card |
-| déménager | to move premises |
-| la banlieue | the suburbs |
-| les horaires d’ouverture | opening hours |
+| la clientèle | customers as a group |
+| actuellement | currently |
+| être en vacances | to be on holiday |
+| jusqu’à | until |
+| à partir de | starting from |
+| retrouver | to see again |
+| comme tous les lundis | as on every Monday |
+| les horaires | opening hours |
+| fermer | to close |
 
 ### Reading strategies
 
-**Circle the comparison.** Read *plus de machines* and ask “more than when?” Then look for a similar comparison about payments or hours. Can you find one?
+**Place the two dates on a calendar.** Mark the last day of the break and the first day you can shop again. What does that tell you about the last week of August?
 
-**Test the meaning of *toujours*.** Try both “always open” and “still open.” Which makes sense for a business that closes at 9 p.m. and isn’t open on Mondays?
+**Test what is new.** Read *comme tous les lundis* aloud. Would those words make sense if the shop were announcing a change to its usual opening time?
 
-## Test 28 · Q2 — La petite annonce d’Anne
+## Test 28 · Q2 — Une association pour les étudiants internationaux
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![La petite annonce d’Anne](../../../static/study/images/ce/fc1667f02a4facd16fc1.webp)
+![Une association pour les étudiants internationaux](../../../static/study/images/ce/bbe658d82bd6f5e9e665.webp)
 
-**Question 2.** Que dit la petite annonce ?
+**Question 2.** Que propose cette association ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-Lost: black cat, three months old, with white paws.
+INTERNATIONAL STUDENTS: DON’T STAY ON YOUR OWN!
 
-Call Anne on 04 20 48 54 99.
+Join the university association to:
+• Chat with French students;
+• Take part in conversation groups;
+• Do things together: sport, shopping, sightseeing, outings…
 
-**Question 2.** What does the classified ad say?
+AND IT’S ALL FREE!
+
+**Question 2.** What does this association offer?
 
 </details>
 
@@ -2529,20 +2554,20 @@ Call Anne on 04 20 48 54 99.
 
 | | Français | English |
 | --- | --- | --- |
-| A | Anne achète un chat. | Anne is buying a cat. |
-| B | Anne cherche un chat. | Anne is looking for a cat. |
-| C | Anne donne un chat. | Anne is giving a cat away. |
-| D | Anne vend un chat. | Anne is selling a cat. |
+| A | Des cours particuliers. | Private lessons. |
+| B | Des jobs pendant le week-end. | Weekend jobs. |
+| C | Des rencontres entre jeunes. | Opportunities for young people to meet. |
+| D | Des voyages à l’étranger. | Trips abroad. |
 
-**Answer: B**
+**Answer: C**
 
-**A.** Someone looking to buy might describe the cat they want. But *perdu* tells us this particular cat has gone missing.
+**A.** *Groupes de conversation* means people talking in groups. No teacher or one-to-one lesson is offered.
 
-**B.** *Perdu* means “lost.” The colour, age and white paws help someone recognize the missing cat and call Anne. **She’s looking for the cat so she can get it back.**
+**B.** The notice lists activities students can enjoy together. It doesn’t mention an employer, wages or working at weekends.
 
-**C.** *Donner un chat* would mean finding it a new home. Anne wants news of a cat that’s missing, not someone to adopt it.
+**C.** The headline says *ne restez pas seuls*. The association puts international students in touch with French students to chat, play sports and go out together. **It gives young people a way to meet one another.**
 
-**D.** The number after *au* tells you how to reach Anne. It’s a telephone number, not a price or an invitation to buy.
+**D.** *Internationaux* describes the students, not the outings. The notice gives no destination abroad.
 
 </details>
 
@@ -2550,48 +2575,39 @@ Call Anne on 04 20 48 54 99.
 
 | Français | English in context |
 | --- | --- |
-| une petite annonce | a classified ad |
-| perdu | lost, missing |
-| un chat | a cat |
-| noir | black |
-| un mois | a month |
-| une patte | a paw |
-| blanche | white |
-| appeler quelqu’un au… | to call someone on… |
-| acheter | to buy |
-| chercher | to look for |
-| donner | to give away |
-| vendre | to sell |
+| rester seul | to stay on one’s own |
+| s’inscrire | to sign up |
+| discuter avec | to chat with |
+| participer à | to take part in |
+| ensemble | together |
+| une sortie | an outing |
+| gratuit | free of charge |
+| un cours particulier | a private lesson |
+| une rencontre | a meeting, an opportunity to meet |
 
 ### Reading strategies
 
-**Restore the missing words.** A short ad often drops the subject and verb. Expand *Perdu chat noir* to *J’ai perdu mon chat noir*. What would you want a neighbour to do?
+**Answer the headline.** Finish “I won’t be alone because…”. Which idea works for a conversation group, a shopping trip and a sports activity alike?
 
-**Change just the first word.** Read the same description after *À vendre*, then after *À donner*. Why do the age and colour alone never tell you the purpose of the ad?
+**Check who or what is international.** Put your finger on the noun next to *internationaux*. Does that adjective tell you anything about where the group goes?
 
-## Test 28 · Q1 — Le dîner de fin d’année
+## Test 28 · Q1 — Une annonce en bord de mer
 
 <details lang="fr" markdown="1">
 <summary>Document et question</summary>
 
-![Le dîner de fin d’année](../../../static/study/images/ce/f8728dc3f735caa65852.webp)
+![Une annonce en bord de mer](../../../static/study/images/ce/f74271e442bb6cd25315.webp)
 
-**Question 1.** Qu’est-ce qui est organisé ?
+**Question 1.** Que présente cette annonce ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-As it does every year, your company invites you to its end-of-year dinner.
+€500 per month: two-room rental with a kitchen and a sea view.
 
-It’s a chance for the whole team to spend some enjoyable time together!
-
-On the programme: a meal at a local restaurant with karaoke, starting at 9 p.m.
-
-We hope lots of you can come!
-
-**Question 1.** What’s being organized?
+**Question 1.** What does this ad describe?
 
 </details>
 
@@ -2600,20 +2616,20 @@ We hope lots of you can come!
 
 | | Français | English |
 | --- | --- | --- |
-| A | Un concert en plein air. | An outdoor concert. |
-| B | Une fête d’anniversaire. | A birthday party. |
-| C | Une réunion avec des amis. | A get-together with friends. |
-| D | Une soirée entre collègues. | An evening with colleagues. |
+| A | Un appartement. | An apartment. |
+| B | Un restaurant. | A restaurant. |
+| C | Un voyage. | A trip. |
+| D | Une voiture. | A car. |
 
-**Answer: D**
+**Answer: A**
 
-**A.** Karaoke gives the guests a chance to sing at a restaurant. The invitation never mentions an outdoor venue or a concert.
+**A.** *Deux pièces* gives the room count, *cuisine* adds a kitchen and *500 euros/mois* gives the monthly rent. **The ad is offering an apartment to rent.**
 
-**B.** *Comme chaque année* tells you how often the event happens. *De fin d’année* tells you what it celebrates: the end of the year, not someone’s birthday.
+**B.** A kitchen is listed as part of the premises, not as a place offering food or a menu.
 
-**C.** The guests may well be friends, but that’s not why they’ve been invited. They’re all members of the same team at work.
+**C.** The sea is what the occupant can see. No route, travel dates or transport are offered.
 
-**D.** *Votre entreprise* is your employer, and the invitation goes to *toute l’équipe*, the whole team. Dinner starts at 9 p.m. **The people spending the evening together are colleagues.**
+**D.** A car can be rented, but a two-room layout with a kitchen is not a vehicle specification.
 
 </details>
 
@@ -2621,20 +2637,15 @@ We hope lots of you can come!
 
 | Français | English in context |
 | --- | --- |
-| comme chaque année | as every year |
-| une entreprise | a company |
-| inviter quelqu’un à | to invite someone to |
-| un dîner de fin d’année | an end-of-year dinner |
-| une équipe | a team |
-| c’est l’occasion de | it’s a chance to |
-| passer un moment ensemble | to spend time together |
-| une animation | entertainment at an event |
-| dès | starting at |
-| en plein air | outdoors |
-| entre collègues | among co-workers |
+| une location | a rental |
+| un deux-pièces | a two-room apartment |
+| une vue sur mer | a sea view |
+| par mois | per month |
+| une pièce | a room |
+| une annonce | a classified ad |
 
 ### Reading strategies
 
-**Fill in the invitation.** Write “From ___, to ___, for ___.” Find a different phrase for each blank. Which two blanks tell you how the guests know each other?
+**Give *pièces* two meanings.** Try “coins” and “rooms” in *deux pièces, cuisine*. Which one belongs in a list of features alongside a kitchen?
 
-**Try changing the entertainment.** Replace *karaoké* with a board game. Which description of the evening still fits the invitation?
+**Cover *vue sur mer*.** Could the same listing end with *vue sur jardin* instead? If the thing being advertised stays the same, the view is a feature rather than the destination of a trip.

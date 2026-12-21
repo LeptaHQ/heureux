@@ -1,4 +1,4 @@
-# TCF Canada · Compréhension orale · Test 42
+# TCF Canada · Compréhension orale · Test 101
 
 **39 of 39 reviewed** · Q1–Q39 · Série 41
 
@@ -39,17 +39,17 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Q11–Q18.** The change of speaker before *Je l’ai déjà vu* in Q11 follows Test 39 Q12. Q12 calls the file *Sanevie* both times, rather than *Sanofi* in Test 2 Q12 or *Sainte-Novie* in Test 29 Q13. Q14 says *Bouley*, not Test 2 Q14’s *Bollet*. Q15 has *Bonne idée !* as in Test 12 Q16. Q16 keeps *Bamboleo* and the number *0800 345 321*. In Q17, *Par un ami de mon père* fills in the beginning of the last reply missing in Test 2 Q17. Q18 A includes *et expérimentée*, as in Test 2 Q18 but not Test 26 Q18.
 
-**Q20–Q24.** In Q20, Test 9 Q19 and Test 34 Q20 support *métier de marin* and *vous avez pris la suite* for *métier marin* and *vous étiez la suite*. We read *en 81* for *dans les années 81*. Here the interviewer goes straight from *C’est vrai ?* to *Et pourtant…* Q21 keeps the speaker’s digression about food deliveries. Q22 has *formation en ligne* in the singular. In Q23 the reporter turns from Chantal to her supervisor. In Q24 Julie says *tu feras moins de biberons*, as in Test 29 Q24, rather than *elle fera* as in Test 40 Q24. Here Grandma clearly sings *to Sarah* (*qui lui chante*).
+**Q20–Q24.** In Q20, Test 9 Q19 and Test 34 Q20 support *métier de marin* and *vous avez pris la suite* for *métier marin* and *vous étiez la suite*. We read *en 81* for *dans les années 81*. Here the interviewer goes straight from *C’est vrai ?* to *Et pourtant…* Q21 keeps the speaker’s digression about food deliveries. Q22 has *formation en ligne* in the singular. In Q23 the reporter turns from Chantal to her supervisor. In Q24 Julie says *tu feras moins de biberons*, as in Test 29 Q24, rather than *elle fera* as in Test 103 Q24. Here Grandma clearly sings *to Sarah* (*qui lui chante*).
 
-**Q25–Q28.** In Q25 the author breaks off after *le pouvoir n’est pas un truc…* and starts again with *ne sert absolument à rien si ce n’est à perdre son temps*. This version completes the thought left unfinished in Test 14 Q25: *mais je déteste les conflits*. Q26 says *difficile affectivement* and *le logement et le linge blanchi*, where Test 41 Q26 has *difficile, effectivement* and *logé, nourri, blanchi*. We take *À dire quand même* to mean *C’est-à-dire, quand même*. In Q27 we read the repeated *et* and *j’ai* once each. In Q28 we treat *comment définir la malbouffe ?* as an aside, drop *mais* before *sont omniprésents* and keep the conversational *quand qu’on fait*.
+**Q25–Q28.** In Q25 the author breaks off after *le pouvoir n’est pas un truc…* and starts again with *ne sert absolument à rien si ce n’est à perdre son temps*. This version completes the thought left unfinished in Test 14 Q25: *mais je déteste les conflits*. Q26 says *difficile affectivement* and *le logement et le linge blanchi*, where Test 40 Q26 has *difficile, effectivement* and *logé, nourri, blanchi*. We take *À dire quand même* to mean *C’est-à-dire, quand même*. In Q27 we read the repeated *et* and *j’ai* once each. In Q28 we treat *comment définir la malbouffe ?* as an aside, drop *mais* before *sont omniprésents* and keep the conversational *quand qu’on fait*.
 
-**Q29–Q34.** In Q29 *Virginie* and *Oui* mark the handover, as in Test 4 Q29. Q30 clarifies *On souhaite leur donner* in Test 14 Q30. The endings differ: here the aim is to *les aider à faire des choix*, while Test 14 says *les convertir*. We understand the awkward *du CO2 en tant qu’individu* to mean a person’s emissions. The estimate is the speaker’s. Q31 uses plural agreements for the travellers, as in Test 41 Q31. In Q32 we read *déconnecté de* for *déconnecté avec*, say the repeated *en* and *le* once each and take *toutes…* as a false start before *Le matin*. Q34 has *leurs portables* rather than Test 24 Q34’s *leur portable*.
+**Q29–Q34.** In Q29 *Virginie* and *Oui* mark the handover, as in Test 4 Q29. Q30 clarifies *On souhaite leur donner* in Test 14 Q30. The endings differ: here the aim is to *les aider à faire des choix*, while Test 14 says *les convertir*. We understand the awkward *du CO2 en tant qu’individu* to mean a person’s emissions. The estimate is the speaker’s. Q31 uses plural agreements for the travellers, as in Test 40 Q31. In Q32 we read *déconnecté de* for *déconnecté avec*, say the repeated *en* and *le* once each and take *toutes…* as a false start before *Le matin*. Q34 has *leurs portables* rather than Test 24 Q34’s *leur portable*.
 
 **Q36–Q39.** In Q36 we read *auquel je me branche* for *que auquel… je me branche*. In Q37 we treat the first *plus* in *plus… plus responsable* as a hesitation. A reads *à prix imbattables*, plural, unlike Test 14 Q37. In Q38 we take *Oh oui, vous avez raison* as the journalist’s reply. The clause starting *mais surtout qu’il faut aider* is tangled. We’ve recast it as a sentence about supporting libraries and giving them an adequate budget. The exact wording is uncertain. In Q39 the card says *aura*, not *aurait* as in Tests 11 and 16 Q39. A and B are also reversed here. The health claims are reported as the speaker presents them.
 
 </details>
 
-## Test 42 · Quick review
+## Test 101 · Quick review
 
 <details markdown="1">
 <summary>Review the listening clues by question</summary>
@@ -98,7 +98,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 </details>
 
-## Test 42 · Q39 — La gentillesse et la santé
+## Test 101 · Q39 — La gentillesse et la santé
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -160,7 +160,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Translate the behaviour, not the chemistry.** Imagine someone greeting a new colleague kindly. Which of *amabilité*, *gentillesse* and *chaleureux* could you use to describe that welcome? You can leave *sérotonine* out of your answer.
 
-## Test 42 · Q38 — Les bibliothèques publiques au Québec
+## Test 101 · Q38 — Les bibliothèques publiques au Québec
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -225,7 +225,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Listen for *à* and *au*.** *À Québec* introduces a city example. *Au Québec* in the question takes you back to the whole province. Which observation works across different towns?
 
-## Test 42 · Q37 — Deux mois avec les mêmes bottines
+## Test 101 · Q37 — Deux mois avec les mêmes bottines
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -295,7 +295,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Don’t stop at the percentage.** Listen past *ou bien* for the second possible ending. Picture someone else walking out of the shop in those same boots.
 
-## Test 42 · Q36 — Le fleuve de Sylvie Drapeau
+## Test 101 · Q36 — Le fleuve de Sylvie Drapeau
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -360,7 +360,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Reverse the usual address.** In *elle habite près du fleuve*, the woman lives somewhere. In *il l’habite*, the river is the subject. Where does it live now?
 
-## Test 42 · Q35 — Le geste d’écrire
+## Test 101 · Q35 — Le geste d’écrire
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -425,7 +425,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Listen to the body language in the words.** *Le geste* near the beginning and *physiquement* at the end belong together. What would her hand be doing if you could see her?
 
-## Test 42 · Q34 — Les téléphones en réunion
+## Test 101 · Q34 — Les téléphones en réunion
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -486,7 +486,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Try the school comparison backwards.** Are the adults showing the children how to behave, or does the speaker think the adults could manage something children already do?
 
-## Test 42 · Q33 — Le personnage et la personne
+## Test 101 · Q33 — Le personnage et la personne
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -547,7 +547,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Finish the childhood sentence yourself.** Pause at *je rêvais de*. If you filled the gap with “becoming an actress,” play on and see what she actually lists.
 
-## Test 42 · Q32 — Un pantalon le matin, un pull le soir
+## Test 101 · Q32 — Un pantalon le matin, un pull le soir
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -613,7 +613,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Ask who feels the desire.** *Désirabilité* is a big word. Wait for *j’ai envie de* and picture what the speaker wants to take home. It’s a much easier way into the same idea.
 
-## Test 42 · Q31 — Une escale à La Rochelle
+## Test 101 · Q31 — Une escale à La Rochelle
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -674,7 +674,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Listen for the reason to stop.** If you missed the first *nos ancêtres*, the same phrase comes back after *trouver une trace*. The two phrases explain why this port matters to these particular travellers.
 
-## Test 42 · Q30 — Au moment de faire ses achats
+## Test 101 · Q30 — Au moment de faire ses achats
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -735,7 +735,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Wait for *mais aussi*.** The speaker uses *non seulement* twice. Each time, listen to what gets added: how does the company go beyond choosing producers or simply telling shoppers there’s a problem?
 
-## Test 42 · Q29 — Du télésiège à la plage
+## Test 101 · Q29 — Du télésiège à la plage
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -800,7 +800,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Use *donc* to check your map.** You’ll hear the beach before the chairlift in that last sentence. Which place is the starting point and which is the destination?
 
-## Test 42 · Q28 — Une boisson pour se faire plaisir
+## Test 101 · Q28 — Une boisson pour se faire plaisir
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -862,7 +862,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Listen to the neighbour of *accessible*.** If the next word were *bon marché*, you’d have a clue about price. What does *disponible* tell you instead?
 
-## Test 42 · Q27 — Le pommier et l’écrivain
+## Test 101 · Q27 — Le pommier et l’écrivain
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -927,7 +927,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Say the comparison without the tree.** What does an apple tree do without having to think about it? Now put the little boy in its place and supply his everyday activity.
 
-## Test 42 · Q26 — Le moment de quitter ses parents
+## Test 101 · Q26 — Le moment de quitter ses parents
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1009,7 +1009,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Put a name on the laundry basket.** Whose clothes are being washed? Who’s doing the work? Try the same two questions with the financial support in the last option.
 
-## Test 42 · Q25 — Le chemin choisi par un auteur
+## Test 101 · Q25 — Le chemin choisi par un auteur
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1075,7 +1075,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Try removing *s’il le faut*.** “I love to fight” sounds quite different on its own. Put the condition back and see how he can value gentleness and still defend something important.
 
-## Test 42 · Q24 — Julie prend des nouvelles de Sarah
+## Test 101 · Q24 — Julie prend des nouvelles de Sarah
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1152,7 +1152,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Test your topic against the whole call.** It should cover the first news about Sarah, what happens at night and why Grandma comes over during the day.
 
-## Test 42 · Q23 — Chantal aux commandes
+## Test 101 · Q23 — Chantal aux commandes
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1225,7 +1225,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Put *rapidement* beside *toute sa vie*.** How could both fit the same person? Replay the little phrase before the second one and listen for the difference between an impression and a fact.
 
-## Test 42 · Q22 — Le français selon Sylvie
+## Test 101 · Q22 — Le français selon Sylvie
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1290,7 +1290,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Sketch the bridge.** Put a different community at each end. What can someone who learns French do across that bridge? Hold that picture while reading the long answers.
 
-## Test 42 · Q21 — La cuisine en famille
+## Test 101 · Q21 — La cuisine en famille
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1351,7 +1351,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Give her last list a little time.** She repeats *ce* three times. Hear how the idea grows from something enjoyable for one person into something that connects several people.
 
-## Test 42 · Q20 — Les débuts d’un pêcheur
+## Test 101 · Q20 — Les débuts d’un pêcheur
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1436,7 +1436,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Hear the missing *ne*.** *J’avais pas le choix* and *il y a pas grand-chose* both carry a negative. What do they tell you about his freedom to choose?
 
-## Test 42 · Q19 — Un commerce rue Saint-Jacques
+## Test 101 · Q19 — Un commerce rue Saint-Jacques
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1508,7 +1508,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Watch the last few steps.** At *jusqu’au magasin*, imagine standing outside the store. At *en face*, turn around. Which side of the street do you need?
 
-## Test 42 · Q18 — La croissance de l’Alberta
+## Test 101 · Q18 — La croissance de l’Alberta
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1569,7 +1569,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Count twice.** Picture one couple arriving from another province. Now picture them having a baby in Alberta. Which words in the report account for each addition?
 
-## Test 42 · Q17 — Un stage dans les transports
+## Test 101 · Q17 — Un stage dans les transports
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1654,7 +1654,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Pair a task with a taste.** She names the work and her friend names something she loves. You need one clue from each voice to see why the job suits her.
 
-## Test 42 · Q16 — Un appel à Radio Samba
+## Test 101 · Q16 — Un appel à Radio Samba
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1715,7 +1715,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Turn *pour* into an arrow.** Start at “call the station,” then trace the arrow back to *pour gagner…*. What does the host promise at the other end?
 
-## Test 42 · Q15 — Le départ en retraite de Nathalie
+## Test 101 · Q15 — Le départ en retraite de Nathalie
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1788,7 +1788,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Listen for the idea that gets a yes.** *Quelque chose* leaves the plan wide open. Go back one sentence from *Pourquoi pas !* to hear the concrete suggestion.
 
-## Test 42 · Q14 — À la recherche de la pharmacie Bouley
+## Test 101 · Q14 — À la recherche de la pharmacie Bouley
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1861,7 +1861,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Give each number a label.** Five years since what happened to Mr Bouley? Twenty years of what for the passerby? Neither figure dates the change of business exactly.
 
-## Test 42 · Q13 — Les bonbons de grand-mère
+## Test 101 · Q13 — Les bonbons de grand-mère
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -1938,7 +1938,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Unpack *en*.** Think *il y a encore des bonbons*. Then shorten it to *il y en a encore*. Listen for that same little word when you read *il en reste*.
 
-## Test 42 · Q12 — Le dossier Sanevie
+## Test 101 · Q12 — Le dossier Sanevie
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2019,7 +2019,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Change the last verb.** *Où a-t-elle posé le dossier ?* and *Où trouve-t-elle le dossier ?* would have different answers. Ask yourself why the cleaner’s schedule matters to the second one.
 
-## Test 42 · Q11 — Une sortie ce soir
+## Test 101 · Q11 — Une sortie ce soir
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2095,7 +2095,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Play with *déjà* and *pas encore*.** You could say *Je ne l’ai pas encore vu* about a film you could see tonight. Who or what is the subject in *Il n’est pas encore sorti*?
 
-## Test 42 · Q10 — Léo vient de déménager
+## Test 101 · Q10 — Léo vient de déménager
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2172,7 +2172,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Finish his sentence.** Pause at *je ne peux pas*. Listen for both verbs that follow. The second gives you an example of what the first means in his job.
 
-## Test 42 · Q9 — Laura après l’examen
+## Test 101 · Q9 — Laura après l’examen
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2245,7 +2245,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Put the events in order.** A busy weekend left no time to study, then came the exam. Imagine the next thing Laura expects to see on a piece of paper.
 
-## Test 42 · Q8 — La livraison de monsieur Didier
+## Test 101 · Q8 — La livraison de monsieur Didier
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2314,7 +2314,7 @@ The Série 41 screen recording has no audio track. These practice readings follo
 
 **Try changing just the verb.** Compare *ajouter deux ordinateurs* with *renvoyer deux ordinateurs*. The goods are the same, but which way would they be travelling?
 
-## Test 42 · Q7 — Les vacances de Noël
+## Test 101 · Q7 — Les vacances de Noël
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2391,7 +2391,7 @@ D. Great! I know that city well.
 
 **Make a tiny itinerary.** Say when, with whom and doing what. Leave the destination blank. Which reply fills in a place nobody has mentioned?
 
-## Test 42 · Q6 — Un roman policier
+## Test 101 · Q6 — Un roman policier
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2467,7 +2467,7 @@ D. My sister gave it to me.
 
 **Practise a word pair.** When you hear *a écrit*, try to supply the job title before the options start. Do the same with *a chanté* and *un chanteur*.
 
-## Test 42 · Q5 — Un été au Japon
+## Test 101 · Q5 — Un été au Japon
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2543,7 +2543,7 @@ D. What a great idea!
 
 **Hear Q4 and Q5 back to back.** The ending is identical. Can you spot the friend who urges caution and the one who’s delighted with the plan?
 
-## Test 42 · Q4 — La biologie après le bac
+## Test 101 · Q4 — La biologie après le bac
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2619,7 +2619,7 @@ D. You have to listen.
 
 **Try two kinds of advice.** A friend could say “Go for it!” or “Give it some thought.” You don’t need a definite yes or no for a reply to be useful.
 
-## Test 42 · Q3 — Le match d’hier
+## Test 101 · Q3 — Le match d’hier
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2699,9 +2699,9 @@ D. We can watch it together.
 
 **Find the judgement.** Say *Les deux équipes ont joué*, then put *très bien* back in. Those two little words turn a bare fact into an opinion.
 
-## Test 42 · Q2 — À table, la carte à la main
+## Test 101 · Q2 — À table, la carte à la main
 
-![Deux femmes sont assises à une table de restaurant. Elles regardent les cartes et l’une d’elles montre du doigt un plat sur la sienne.](../../../static/study/images/test-42-q2.png)
+![Deux femmes sont assises à une table de restaurant. Elles regardent les cartes et l’une d’elles montre du doigt un plat sur la sienne.](../../../static/study/images/test-101-q2.png)
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>
@@ -2777,9 +2777,9 @@ D. Have you decided?
 
 **Supply what’s missing after *choisi*.** In a restaurant, nobody needs to add *ce que vous allez manger*. The menus tell you what the choice is about.
 
-## Test 42 · Q1 — Sous le même parapluie
+## Test 101 · Q1 — Sous le même parapluie
 
-![Deux personnes en manteau marchent sous le même parapluie. On voit des gouttes sur la toile et des reflets sur les pavés mouillés.](../../../static/study/images/test-42-q1.png)
+![Deux personnes en manteau marchent sous le même parapluie. On voit des gouttes sur la toile et des reflets sur les pavés mouillés.](../../../static/study/images/test-101-q1.png)
 
 <details lang="fr" markdown="1">
 <summary>Transcription française</summary>

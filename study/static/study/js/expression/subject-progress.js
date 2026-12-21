@@ -139,6 +139,8 @@
       var checked = Array.from(matchingForms(id)).some(function (item) {
         return item.querySelector('[aria-checked="true"]') !== null;
       });
+      var feedback = window.HeureuxProgressFeedback?.(form);
+      var cue;
       showError("");
       setPending(id, true);
       updateChecks(id, body.get("completed") === "1");
@@ -161,6 +163,7 @@
             throw new Error("La réponse du serveur est inattendue.");
           }
           updatePage(data, row, focus.current());
+          if (data.completed && !checked) cue = feedback?.("done");
           if (data.highlights_reset) {
             document.dispatchEvent(new CustomEvent("heureux:highlights-hidden", {
               detail: { ids: data.hidden_highlight_ids }
@@ -176,7 +179,7 @@
         .finally(function () {
           setPending(id, false);
           focus.restore();
-          pickerSave(false);
+          if (picker) Promise.resolve(cue).then(function () { pickerSave(false); });
         });
     });
   }

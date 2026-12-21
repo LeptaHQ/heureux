@@ -1,12 +1,16 @@
 from datetime import timedelta
 from unittest.mock import ANY, patch
 
+from django.core.exceptions import ValidationError
 from django.test import TestCase, override_settings
 from django.urls import reverse
 from django.utils import timezone
 
 from study.catalogue import registry as catalogue
-from study.models import WritingSimulationAttempt, WritingSimulationAttemptStatus, WritingSimulationEvaluationStatus
+from study.models import (
+    WritingSimulationAttempt, WritingSimulationAttemptStatus, WritingSimulationEvaluationStatus,
+    WrittenResponseCompletion,
+)
 from study.simulation import evaluation, writing_evaluation
 from study.views import writing_simulation
 
@@ -51,6 +55,7 @@ class EE3SimulationTests(TestCase):
         setup = self.client.get(reverse("study:ee3_simulation", query={"sujet_id": self.prompt.pk}))
         self.assertContains(setup, self.valid.sujet)
         self.assertEqual(setup.context["documents"], (self.valid.document1, self.valid.document2))
+        self.assertContains(setup, '<details class="ee1-source-documents" open>')
         self.assertFalse(WritingSimulationAttempt.objects.filter(user=self.user).exists())
         attempt, url = self.start()
         self.assertEqual(attempt.deadline_at - attempt.started_at, timedelta(minutes=30))
@@ -105,6 +110,70 @@ class EE3SimulationTests(TestCase):
         self.assertEqual(self.client.get(reverse("study:export_account")).json()["writing_simulation_attempts"][0]["position_body"], position)
 
     @override_settings(GROQ_API_KEY="fixture-groq-key")
+    def test_optional_title_counts_only_toward_the_total_and_survives_draft_conflicts(self):
+        attempt, url = self.start()
+        timer = reverse("study:ee3_simulation_timer", args=[attempt.pk])
+        draft = {
+            "title": "Lire autrement", "body": " ".join(["texte"] * 60), "position_body": " ".join(["avis"] * 118),
+        }
+        self.client.post(url, {
+            **draft, "title": "", "action": "save", "draft_revision": self.client.get(url).context["draft_revision"],
+        })
+        revision = self.client.get(url).context["draft_revision"]
+        self.assertRedirects(self.client.post(timer, {
+            **draft, "timer_minutes": "7", "timer_seconds": "30", "draft_revision": revision,
+        }), url)
+        page = self.client.get(url)
+        self.assertEqual(page.context["word_count"], 180)
+        conflict = self.client.post(url, {**draft, "title": "Autre titre", "action": "save", "draft_revision": revision})
+        self.assertContains(conflict, "Autre titre", status_code=409)
+        attempt.refresh_from_db()
+        self.assertEqual(attempt.title, draft["title"])
+
+        submission = {
+            **draft, "action": "submit", "draft_revision": page.context["draft_revision"], "evaluation_consent": "groq",
+        }
+        with patch.object(writing_simulation.evaluations, "wake") as wake, self.captureOnCommitCallbacks(execute=True):
+            rejected = self.client.post(url, {**submission, "title": "Lire autrement demain"})
+            self.assertContains(rejected, "entre 120 et 180 mots, titre compris", status_code=400)
+            self.assertContains(rejected, "Lire autrement demain", status_code=400)
+            self.assertRedirects(self.client.post(url, submission), url)
+        wake.assert_called_once_with("groq")
+        attempt.refresh_from_db()
+        self.assertEqual(attempt.word_count, 180)
+        result = self.client.get(url)
+        self.assertEqual(result.context["response_copy"], "\n\n".join(draft.values()))
+        self.assertContains(result, "Synthèse neutre · 60 / 40–60 mots")
+        exported = self.client.get(reverse("study:export_account")).json()["writing_simulation_attempts"][0]
+        self.assertEqual((exported["sujet"], exported["title"]), (self.valid.content_key, draft["title"]))
+        job, _ = writing_simulation._claim_evaluation(copilot=False)
+        with (
+            patch.object(writing_evaluation, "score", return_value={"score": 12}) as score,
+            patch("study.views.writing_simulation.connections.close_all"),
+        ):
+            job.run()
+        self.assertEqual(score.call_args.kwargs["title"], draft["title"])
+        self.assertEqual(score.call_args.kwargs["response"], draft["body"])
+        attempt.title = "Autre titre"
+        with self.assertRaises(ValidationError):
+            attempt.save()
+
+    @patch("study.views.writing_simulation.MAX_BODY_LENGTH", 14)
+    def test_older_forms_preserve_the_title_and_count_it_toward_the_save_limit(self):
+        attempt, url = self.start()
+        attempt.title = "Titre"
+        attempt.save(update_fields=["title"])
+        timer = reverse("study:ee3_simulation_timer", args=[attempt.pk])
+        draft = {"body": "Texte", "position_body": "Avis", "draft_revision": self.client.get(url).context["draft_revision"]}
+        for endpoint, fields in ((url, {"action": "save"}), (timer, {"timer_minutes": "3", "timer_seconds": "0"})):
+            with self.subTest(endpoint=endpoint):
+                response = self.client.post(endpoint, {**draft, **fields, "body": "Texte!"})
+                self.assertContains(response, "trop longue", status_code=400)
+        self.assertRedirects(self.client.post(url, {**draft, "action": "save"}), url + "?saved=1")
+        attempt.refresh_from_db()
+        self.assertEqual((attempt.title, attempt.body, attempt.position_body), ("Titre", "Texte", "Avis"))
+
+    @override_settings(GROQ_API_KEY="fixture-groq-key")
     def test_overtime_saves_both_sections_without_automatically_grading(self):
         attempt, url = self.start()
         WritingSimulationAttempt.objects.filter(pk=attempt.pk).update(deadline_at=timezone.now() - timedelta(seconds=1))
@@ -137,7 +206,7 @@ class EE3SimulationTests(TestCase):
         }), url)
         attempt.refresh_from_db()
         timer = reverse("study:ee3_simulation_timer", args=[attempt.pk])
-        draft = {"body": "  Mon autre synthèse.\n\n<texte>  ", "position_body": "\nMon autre avis.\n "}
+        draft = {"title": "Autre titre", "body": "  Mon autre synthèse.\n\n<texte>  ", "position_body": "\nMon autre avis.\n "}
 
         for endpoint, extra in (
             (url, {"action": "save"}),
@@ -177,6 +246,13 @@ class EE3SimulationTests(TestCase):
         self.assertContains(bilan, 'name="retry" value="0"', count=1)
         self.assertContains(bilan, retry)
         self.assertNotContains(bilan, 'data-writing-sujet-completion-form')
+        completion = reverse("study:subject_completion", args=["ee", "tache-3", other.response_id])
+        self.assertContains(bilan, completion)
+        self.assertFalse(WrittenResponseCompletion.objects.filter(user=self.user).exists())
+        marked = self.client.post(completion, {"completed": "1"}, HTTP_X_REQUESTED_WITH="fetch")
+        self.assertTrue(marked.json()["completed"])
+        self.assertContains(self.client.get(attempt_url), 'title="Sujet terminé"', count=1)
+        self.assertContains(self.client.get(picker_url, {"deduplicate": "0"}), 'title="Sujet terminé"', count=2)
 
         self.client.post(self.start_url, {"sujet_id": other.pk})
         picker = self.client.get(picker_url, {"etat": "retry"})
@@ -193,6 +269,34 @@ class EE3SimulationTests(TestCase):
         delete = reverse("study:ee3_simulation_delete", query=query)
         self.assertEqual(older.context["delete_url"], delete)
         self.assertRedirects(self.client.post(delete, {"simulation": attempt.pk}), older_url)
+
+    def test_retired_publication_keeps_private_history_and_frozen_documents(self):
+        attempt, url = self.start()
+        self.prompt.is_active = False
+        self.prompt.save(update_fields=["is_active"])
+        selected = reverse("study:ee3_simulation", query={"sujet_id": self.prompt.pk})
+        history = reverse("study:ee3_simulation", fragment="lv-saved-title")
+        picker = reverse("study:ee3_subject_picker")
+        self.assertContains(self.client.get(picker), f'href="{history}"')
+        self.assertRedirects(self.client.get(selected), history)
+        self.assertEqual(self.client.post(self.start_url, {"sujet_id": self.prompt.pk}).status_code, 404)
+        saved = self.client.get(history)
+        self.assertContains(saved, url)
+        self.assertContains(saved, self.valid.sujet)
+        self.assertContains(saved, 'id="lv-start" disabled')
+        attempt_page = self.client.get(url)
+        self.assertEqual(attempt_page.context["documents"], [self.valid.document1, self.valid.document2])
+        self.client.post(url, {
+            "action": "abandon", "body": "", "position_body": "", "draft_revision": attempt_page.context["draft_revision"],
+        })
+        result = self.client.get(url)
+        self.assertNotContains(result, "Étudier ce sujet")
+        self.assertNotContains(result, "Progression du sujet")
+        self.client.force_login(factories.make_user("ee3-another-owner"))
+        self.assertNotContains(self.client.get(picker), f'href="{history}"')
+        self.assertEqual(self.client.get(selected).status_code, 404)
+        self.assertEqual(self.client.get(url).status_code, 404)
+        self.assertNotContains(self.client.get(history), self.valid.sujet)
 
     def test_corrected_copy_keeps_synthesis_and_opinion_separate(self):
         attempt, _ = self.start()
@@ -212,6 +316,54 @@ class EE3SimulationTests(TestCase):
         incomplete = self.client.patch(endpoint, {"provider": "groq", "parts": ["Une seule partie."]},
                                        content_type="application/json")
         self.assertEqual(incomplete.status_code, 400)
+
+    def test_grading_keeps_the_title_separate_in_evidence_proposals_and_personal_edits(self):
+        attempt, _ = self.start()
+        title = "La lectur"
+        synthesis = " ".join(["synthèse"] * 60)
+        position = " ".join(["avis"] * 118)
+        inputs = dict(
+            task_number=3, subject=self.valid.sujet, documents=attempt.snapshot["documents"],
+            title=title, response=synthesis, position=position, word_count=180, word_min=120, word_max=180,
+        )
+        report = {
+            "score": 12, "scoreRange": {"min": 11, "max": 13}, "gradeEvidenceIds": ["E1"],
+            "taskCompliance": [{"item": "Titre", "status": "Met", "evidenceId": "E1", "evidence": "Présent."}],
+            "criteria": {
+                key: {"rating": "Adequate", "evidenceIds": ["E2"], "evidence": "Clair."}
+                for key in ("linguistic", "pragmatic", "sociolinguistic")
+            },
+            "corrections": [{"before": "lectur", "after": "lecture", "type": "Orthographe", "why": "Il manque un e."}],
+            "improvedTitle": "La lecture", "improvedResponse": synthesis, "improvedPosition": position,
+        }
+        with patch.object(evaluation, "request_report", return_value=report) as request:
+            accepted = writing_evaluation.score(**inputs)
+            _, packet, schema = request.call_args.args
+            self.assertIn(self.valid.sujet, packet["instruction"])
+            self.assertEqual(packet["title"]["text"], title)
+            self.assertEqual(packet["sections"]["synthesis"]["wordCount"], 60)
+            self.assertIn("improvedTitle", schema["required"])
+            self.assertEqual(accepted["gradeEvidence"], [title])
+            self.assertEqual(accepted["improvedParts"], ["La lecture", synthesis, position])
+            self.assertEqual(accepted["improvedWordCount"], 180)
+            self.assertIn("proposalTarget", accepted)
+            request.return_value = {**report, "improvedTitle": "La lecture aujourd’hui"}
+            fallback = writing_evaluation.score(**inputs)
+            self.assertNotIn("proposalTarget", fallback)
+            self.assertEqual(fallback["improvedParts"], accepted["improvedParts"])
+
+        WritingSimulationAttempt.objects.filter(pk=attempt.pk).update(
+            status=WritingSimulationAttemptStatus.SUBMITTED, title=title, body=synthesis, position_body=position,
+            evaluation_status=WritingSimulationEvaluationStatus.READY, evaluation=accepted,
+        )
+        endpoint = reverse("study:ee3_simulation_evaluate", args=[attempt.pk])
+        edit = {"provider": "groq", "parts": ["Mon titre", synthesis, position]}
+        missing_title = self.client.patch(endpoint, {**edit, "parts": [synthesis, position]}, content_type="application/json")
+        self.assertEqual(missing_title.status_code, 400)
+        saved = self.client.patch(endpoint, edit, content_type="application/json")
+        self.assertEqual(saved.json()["proposalEdit"]["parts"], edit["parts"])
+        attempt.refresh_from_db()
+        self.assertEqual(attempt.title, title)
 
     def test_grading_cannot_cite_documents_and_checks_both_proposal_lengths(self):
         synthesis = "Les deux auteurs comparent les avantages de la lecture."

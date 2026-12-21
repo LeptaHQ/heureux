@@ -3286,6 +3286,7 @@ def response_detail(request, part_slug, task_slug, prompt_id):
     ee_source_month = None
     ee_equivalent_subjects = []
     ee_source_warnings = []
+    ee3_simulation_url = ""
     ee_subject_instruction = ""
     ee_subject_copy_text = ""
     ee_response_copy_text = ""
@@ -3323,6 +3324,10 @@ def response_detail(request, part_slug, task_slug, prompt_id):
             raise RuntimeError("EE Tâche 3 content is not synchronized")
         ee_source_month, source = source_row
         ee_combination_label = source.combinaison
+        if task.available and task.part.available and source.has_usable_documents:
+            ee3_simulation_url = routing.subject_selection_url(
+                reverse("study:ee3_simulation", query={"sujet_id": selected_prompt.pk}), request,
+            )
         source_documents_html = content_module._ee_tache_three_documents_html(
             (source.document1, source.document2)
         )
@@ -3395,7 +3400,7 @@ def response_detail(request, part_slug, task_slug, prompt_id):
             "subject_hints": subject_hints,
             "eo3_simulation_available": is_eo3 and live_conversation.available_to(request.user, task),
             "ee_response": ee_response,
-            "ee3_simulation_available": ee_response and task.available and task.part.available and source.has_usable_documents,
+            "ee3_simulation_url": ee3_simulation_url,
             "ee_combination_label": ee_combination_label,
             "ee_source_month": ee_source_month,
             "ee_equivalent_subjects": ee_equivalent_subjects,

@@ -85,6 +85,8 @@
     const focus = directory.saveFocus(form);
     const body = new FormData(form);
     const checked = body.get(done ? "value" : "retry") === "1";
+    const feedback = window.HeureuxProgressFeedback?.(form);
+    let cue;
     if (inPicker) pickerSave(true);
     for (const item of children) item.querySelector("button").disabled = true;
     for (const item of matching) {
@@ -116,6 +118,7 @@
       if (data.marked_ids) {
         document.dispatchEvent(new CustomEvent("heureux:question-bookmarks", {detail: data}));
       }
+      if (checked) cue = feedback?.(done ? "done" : "review");
     } catch {
       for (const item of matching) mark(item, done, !checked);
       message(failure);
@@ -132,7 +135,10 @@
         directory.retry(rows, checked, focus.current());
       }
       focus.restore();
-      if (inPicker) pickerSave(false, saved);
+      if (inPicker) {
+        if (cue) await cue;
+        pickerSave(false, saved);
+      }
     }
   });
 })();

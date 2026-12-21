@@ -168,6 +168,7 @@
     if (form.dataset.pending === "true") return;
 
     var csrf = form.querySelector("input[name='csrfmiddlewaretoken']");
+    var feedback = window.HeureuxProgressFeedback?.(form);
     showError("");
     setPending(form, true);
     fetch(form.action, {
@@ -188,6 +189,7 @@
         } else {
           updateFormulation(data);
         }
+        if (data.completed === true) feedback?.("done");
       })
       .catch(function (error) {
         showError(

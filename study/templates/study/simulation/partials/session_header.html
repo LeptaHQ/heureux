@@ -33,9 +33,11 @@
         {% endif %}
         {% if session_markers %}
           <div class="lv-heading-markers" role="group" aria-label="Progression du sujet">
-            {% subject_retry response_id=session_markers.response_id sujet_id=session_markers.sujet_id label=session_debrief_prompt %}
-            {% if session_markers.completion_sujet %}
-              {% include "study/expression/ee/partials/writing_sujet_completion_form.html" with sujet=session_markers.completion_sujet completed=session_markers.completion_sujet.explicitly_completed subject_label=session_debrief_prompt part=task.part %}
+            {% subject_retry response_id=session_markers.response_id sujet_id=session_markers.sujet_id label=session_marker_label %}
+            {% if session_markers.response_id %}
+              {% include "study/expression/partials/subject_completion_form.html" with response_id=session_markers.response_id progress=session_markers subject_label=session_marker_label part=task.part %}
+            {% elif session_markers.completion_sujet %}
+              {% include "study/expression/ee/partials/writing_sujet_completion_form.html" with sujet=session_markers.completion_sujet completed=session_markers.completion_sujet.explicitly_completed subject_label=session_marker_label part=task.part %}
             {% endif %}
           </div>
         {% endif %}

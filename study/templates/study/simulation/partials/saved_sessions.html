@@ -5,7 +5,7 @@
       {% for item in saved_sessions %}
         <li>
           {% block session_info %}
-            <a href="{{ item.url }}">{{ item.created_at|date:"j M Y · H:i" }}</a>
+            <a href="{{ item.url }}">{% if item.subject %}{{ item.subject }} · {% endif %}{{ item.created_at|date:"j M Y · H:i" }}</a>
             <span>{{ item.summary }}</span>
           {% endblock %}
           <form method="post" action="{{ delete_url }}"

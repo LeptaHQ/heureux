@@ -1235,33 +1235,63 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
 
     @override_settings(GROQ_API_KEY="")
     def test_comparison_studio_counts_and_preserves_each_section(self):
-        task = factories.make_task(factories.make_part("ee"), "tache-3")
-        theme = factories.make_theme("ee3-browser", task=task)
-        prompt = factories.make_response(theme=theme).prompts.get()
-        source = next(source for _, source in catalogue.ee_tache_three_sources_by_key().values() if source.has_usable_documents)
-        prompt.content_key, prompt.text = source.content_key, source.sujet
-        prompt.save(update_fields=["content_key", "text"])
+        _, task = self._import_ee_tache_three_content()
+        self.page.goto(self.live_server_url + reverse("study:task_detail", args=["ee", task.slug]))
+        self.page.locator(".task-nav").get_by_role("link", name="Simulation").click()
+        expect(self.page).to_have_url(self.live_server_url + reverse("study:ee3_subject_picker"))
+        self.page.get_by_role("button", name="Dédupliquer", exact=True).click()
+        expect(self.page).to_have_url(self.live_server_url + reverse("study:ee3_subject_picker", query={"deduplicate": "0"}))
+        self.page.locator("[data-simulation-picker-results] tbody tr").first.get_by_role("link").click()
+        prompt = Prompt.objects.get(pk=parse_qs(urlsplit(self.page.url).query)["sujet_id"][0])
+        _, source = catalogue.ee_tache_three_sources_by_key()[prompt.content_key]
+        sources = self.page.locator(".ee-source-doc")
+        expect(sources).to_have_count(2)
+        expect(sources.first).to_contain_text(source.document1)
+        expect(sources.last).to_contain_text(source.document2)
+        self.page.set_viewport_size({"width": 1280, "height": 900})
+        self.assertAlmostEqual(sources.first.bounding_box()["y"], sources.last.bounding_box()["y"], delta=1)
         self.page.set_viewport_size({"width": 320, "height": 900})
-        self.page.goto(self.live_server_url + reverse("study:ee3_subject_picker"))
-        self.page.get_by_role("link", name=f"Pratiquer : {prompt.text}").click()
+        self.assertGreater(sources.last.bounding_box()["y"], sources.first.bounding_box()["y"])
+        self.assert_no_horizontal_overflow()
         self.page.get_by_role("button", name="Démarrer", exact=True).click()
         expect(self.page.get_by_role("heading", name="Document 1")).to_be_visible()
         expect(self.page.get_by_role("heading", name="Document 2")).to_be_visible()
+        title = self.page.get_by_role("textbox", name="Titre (facultatif)")
+        title.fill("Regards croisés")
         synthesis = " ".join(["Résumé"] * 40)
         opinion = " ".join(["Exemple"] * 80)
         self.page.get_by_role("textbox", name="Synthèse neutre").fill(synthesis)
         self.page.get_by_role("textbox", name="Point de vue argumenté").fill(opinion)
         expect(self.page.locator("#writing-body-word-status")).to_contain_text("40 mots")
         expect(self.page.locator("#writing-position-word-status")).to_contain_text("80 mots")
-        expect(self.page.locator("[data-writing-word-count-display]")).to_have_text("120")
+        expect(self.page.locator("[data-writing-word-count-display]")).to_have_text("122")
         self.assert_no_horizontal_overflow()
         self.page.get_by_role("button", name="Enregistrer le brouillon").click()
+        expect(title).to_have_value("Regards croisés")
         expect(self.page.get_by_role("textbox", name="Synthèse neutre")).to_have_value(synthesis)
         expect(self.page.get_by_role("textbox", name="Point de vue argumenté")).to_have_value(opinion)
         self.page.get_by_role("button", name="Remettre la réponse").click()
+        expect(self.page.locator("#lv-transcript")).to_contain_text("Regards croisés")
         expect(self.page.get_by_role("heading", name="Synthèse neutre · 40 / 40–60 mots")).to_be_visible()
         expect(self.page.get_by_role("heading", name="Point de vue argumenté · 80 / 80–120 mots")).to_be_visible()
         self.assert_no_horizontal_overflow()
+        done = self.page.locator(".lv-heading-actions").get_by_role("checkbox")
+        self.click_subject_marker(done)
+        expect(done).to_be_checked()
+        self.page.get_by_role("link", name="Nouvelle simulation").click()
+        expect(self.page.locator("[data-simulation-picker-results] tbody tr").first.get_by_role("checkbox")).to_be_checked()
+        self.page.get_by_role("link", name="Séances enregistrées").click()
+        self.assert_no_horizontal_overflow()
+        self.page.locator(".lv-saved li a").click()
+        expect(self.page.locator("#lv-transcript")).to_contain_text("Regards croisés")
+        self.page.get_by_role("link", name="Étudier ce sujet").click()
+        expect(self.page).to_have_url(self.live_server_url + prompt_detail_url(prompt) + "?deduplicate=0")
+        expect(self.page.locator("[data-subject-completion-form]").get_by_role("checkbox")).to_be_checked()
+        self.assert_no_horizontal_overflow()
+        self.page.get_by_role("link", name="Lancer la simulation écrite").click()
+        expect(self.page).to_have_url(self.live_server_url + reverse("study:ee3_simulation", query={
+            "sujet_id": prompt.pk, "deduplicate": "0",
+        }))
 
     @override_settings(
         EE1_EVALUATION_PROVIDER="groq", GEMINI_API_KEY="fixture-gemini-key", GROQ_API_KEY="fixture-groq-key",
@@ -8976,6 +9006,83 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 self.assert_no_horizontal_overflow()
         phrase.refresh_from_db()
         self.assertTrue(phrase.is_active)
+
+    def _observe_progress_feedback(self):
+        self.page.add_init_script("""
+          window.progressCues = {notes: [], motion: []};
+          const start = OscillatorNode.prototype.start;
+          OscillatorNode.prototype.start = function (...args) {
+            this.disconnect(); // Exercise Web Audio without sending sound to the speakers.
+            progressCues.notes.push(this.frequency.value);
+            start.apply(this, args);
+          };
+          document.addEventListener("animationstart", event => {
+            if (event.pseudoElement === "::before" && event.target.matches('[role="checkbox"]')) {
+              progressCues.motion.push("circle");
+            } else if (event.target.matches('[data-icon="bookmark"]')) {
+              progressCues.motion.push("bookmark");
+            } else if (event.target.id === "progress") {
+              progressCues.motion.push("grade");
+            }
+          });
+        """)
+
+    def test_subject_feedback_waits_for_saved_marks_and_distinguishes_review(self):
+        self._observe_progress_feedback()
+        self.page.goto(self.live_server_url + response_detail_url(self.first.response))
+        done = self.page.locator("[data-subject-completion-form] button")
+        retry = self.page.locator("[data-subject-retry-key] button")
+        pending = []
+        endpoint = done.evaluate("button => button.form.action")
+        self.page.route(endpoint, lambda route: pending.append(route))
+        with self.page.expect_request(endpoint):
+            done.press("Space")
+        expect(done).to_be_checked()
+        self.assertEqual(self.page.evaluate("progressCues"), {"notes": [], "motion": []})
+        pending.pop().fulfill(status=503, json={"error": "Réessayez."})
+        expect(done).not_to_be_checked()
+        self.assertEqual(self.page.evaluate("progressCues"), {"notes": [], "motion": []})
+        self.page.unroute(endpoint)
+
+        self.click_subject_marker(done)
+        self.page.wait_for_function("cue => progressCues.motion.includes(cue)", arg="circle")
+        low, high = self.page.evaluate("progressCues.notes")
+        self.assertLess(low, high)
+        self.click_subject_marker(retry)
+        self.page.wait_for_function("cue => progressCues.motion.includes(cue)", arg="bookmark")
+        notes = self.page.evaluate("progressCues.notes")
+        self.assertEqual(len(notes), 4)
+        self.assertGreater(notes[2], notes[3])
+
+        self.click_subject_marker(done)
+        self.click_subject_marker(retry)
+        self.assertEqual(self.page.evaluate("progressCues"), {
+            "notes": notes, "motion": ["circle", "bookmark"],
+        })
+
+    def test_progress_sound_preference_is_independent_of_reduced_motion(self):
+        self._observe_progress_feedback()
+        self.page.emulate_media(reduced_motion="reduce")
+        self.page.goto(self.live_server_url + reverse("study:review") + "?kind=spine&reset=1")
+        self.page.locator("#card-front .prompt-text").wait_for()
+        self.page.locator("#reveal").click()
+        self.page.locator("[data-review-card]").press("r")
+        expect(self.page.locator("#card-front")).to_be_visible()
+        high, low = self.page.evaluate("progressCues.notes")
+        self.assertGreater(high, low)
+        self.assertEqual(self.page.evaluate("progressCues.motion"), [])
+
+        self.page.get_by_role("button", name="Ouvrir le menu").click()
+        self.page.locator("[data-nav-more] summary").click()
+        sounds = self.page.get_by_role("button", name="Sons de progression")
+        expect(sounds).to_have_attribute("aria-pressed", "true")
+        sounds.click()
+        expect(sounds).to_have_attribute("aria-pressed", "false")
+        self.page.emulate_media(reduced_motion="no-preference")
+        self.page.goto(self.live_server_url + response_detail_url(self.first.response))
+        self.click_subject_marker(self.page.locator("[data-subject-completion-form] button"))
+        self.page.wait_for_function("cue => progressCues.motion.includes(cue)", arg="circle")
+        self.assertEqual(self.page.evaluate("progressCues.notes"), [])
 
     def test_subject_completion_checkbox_is_explicit_on_mobile(self):
         page_errors = []

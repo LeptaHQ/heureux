@@ -1335,7 +1335,9 @@ h2 { font-size: 1.3rem; letter-spacing: -0.01em; }
 .nav__install {
   color: var(--primary) !important;
 }
-.nav__install[hidden] { display: none; }
+.nav__menu button[hidden],
+[data-progress-sounds][aria-pressed="true"] .sound-off,
+[data-progress-sounds][aria-pressed="false"] .sound-on { display: none; }
 
 .nav__toggle { display: none; }
 
@@ -3289,8 +3291,8 @@ button.eo2-dialogue__number:disabled { color: var(--text-soft); cursor: default;
 .question-bank-questions li.is-complete .memory-question-check button,
 .subject-completion-check.is-complete button,
 .comprehension-completion-check.is-complete button {
-  --icon-check-color: var(--solid-ink);
-  color: var(--solid-ink);
+  --icon-check-color: var(--surface);
+  color: var(--surface);
   box-shadow: none;
 }
 .question-bank-questions li.is-complete .memory-question-check button::before,
@@ -5535,7 +5537,7 @@ html:not([data-collection-view-mode="table"])
 }
 .annotation-action[aria-pressed="true"] .annotation-action__icon--done {
   background: var(--success);
-  color: var(--solid-ink);
+  color: var(--surface);
 }
 .annotation-action__icon--delete {
   background: var(--accent-soft);
@@ -10969,8 +10971,14 @@ button.home-destination {
   font-variant-numeric: tabular-nums;
 }
 .ee1-timer.is-warning { border-color: var(--danger, #b42318); color: var(--danger, #b42318); }
-.ee1-source-documents { margin-block: .75rem; }
+.ee1-source-documents { min-width: 0; }
 .ee1-source-documents summary { cursor: pointer; font-weight: 650; }
+.ee1-source-documents .ee-source-docs {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
+  margin-top: .55rem;
+  overflow-wrap: anywhere;
+}
+.ee1-session .lv-glance dd { white-space: normal; }
 .ee1-writing-editor__parts { display: grid; min-width: 0; gap: .75rem; }
 .ee1-writing-form {
   padding: clamp(1rem, 2.3vw, 1.35rem);
@@ -11001,6 +11009,11 @@ button.home-destination {
   color: var(--text-faint);
   opacity: 1;
 }
+.ee1-session .ee1-writing-editor__input textarea[rows="1"] {
+  min-height: 0;
+  padding-block: .55rem;
+}
+.ee1-writing-editor__parts textarea[rows="8"] { min-height: 0; }
 .ee1-writing-field textarea:hover {
   border-color: color-mix(in srgb, var(--tone-oral) 45%, var(--border-strong));
 }
@@ -14242,7 +14255,7 @@ html[data-collection-view-mode="table"]
     gap: 0.35rem;
   }
   .task-nav--ee-t3 {
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-columns: repeat(4, auto);
     gap: 0.35rem;
   }
 }
@@ -14380,6 +14393,53 @@ html[data-collection-view-mode="table"]
   cursor: wait;
   opacity: 0.62;
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Optimistic marks stay tinted until the server confirms them. */
+  .subject-completion-check.is-complete button[aria-busy="true"] {
+    --icon-check-color: var(--success);
+  }
+  .subject-completion-check.is-complete button[aria-busy="true"]::before {
+    background: var(--success-soft);
+  }
+  .subject-retry .icon-button[aria-busy="true"] {
+    --bookmark-fill: color-mix(in srgb, currentColor 20%, transparent);
+  }
+  [data-progress-cue] button:disabled { opacity: 1; }
+  [data-progress-cue="done"] button[aria-checked="true"]::before,
+  [data-progress-cue="done"] .annotation-action__icon--done {
+    --cue-fill: radial-gradient(closest-side, var(--success) 98%, transparent);
+    animation: progress-fill 340ms ease-out;
+    transition: none;
+  }
+  [data-progress-cue="done"] svg { animation: progress-check 340ms ease-out; }
+  [data-progress-cue="review"] svg { animation: progress-bookmark 340ms ease-out; }
+  .flashcard-deck__progress-fill[data-progress-cue] {
+    --cue-color: var(--success);
+    animation: progress-grade 340ms ease-in;
+  }
+  .flashcard-deck__progress-fill[data-progress-cue="review"] { --cue-color: var(--again); }
+
+  @keyframes progress-fill {
+    from { background: var(--cue-fill) center / 0 0 no-repeat var(--success-soft); }
+    60%, to { background: var(--cue-fill) center / 108% 108% no-repeat var(--success-soft); }
+    60% { transform: scale(1.13); }
+  }
+  @keyframes progress-check {
+    0%, 22% { clip-path: inset(0 100% 0 0); transform: scale(0.75); }
+    72% { clip-path: inset(0); transform: scale(1.2); }
+    to { clip-path: inset(0); }
+  }
+  @keyframes progress-bookmark {
+    from { clip-path: inset(100% 0 0); transform: translateY(2px) scale(0.85); }
+    58% { clip-path: inset(0); transform: translateY(-1px) scale(1.18); }
+    to { clip-path: inset(0); }
+  }
+  @keyframes progress-grade {
+    0%, 40% { background-color: var(--cue-color); }
+  }
+}
+
 .subject-table-row:has(.subject-table-row-link:focus-visible) {
   outline: 0;
   box-shadow: inset var(--card-focus-ring);
@@ -16258,7 +16318,8 @@ input::file-selector-button,
   border-radius: var(--radius-action) !important;
 }
 
-:is(button, a, input):is(.btn--icon, .icon-button) {
+:is(button, a, input):is(.btn--icon, .icon-button),
+button[role="checkbox"] {
   border-radius: 50% !important;
 }
 

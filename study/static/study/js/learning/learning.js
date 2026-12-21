@@ -321,6 +321,7 @@
         if (form.dataset.pending === "true") return;
         var card = form.closest("[data-learning-lesson]");
         var button = form.querySelector("[data-learning-card-check]");
+        var feedback = window.HeureuxProgressFeedback?.(form);
         var restoreFocus = document.activeElement === button;
         var csrf = form.querySelector("input[name='csrfmiddlewaretoken']");
         form.dataset.pending = "true";
@@ -340,6 +341,7 @@
           .then(readProgress)
           .then(function (data) {
             renderCardProgress(card, form, data);
+            if (data.completed) feedback?.("done");
           })
           .catch(function (error) {
             showProgressError(error.message);
@@ -486,6 +488,7 @@
     form.addEventListener("submit", function (event) {
       event.preventDefault();
       if (pending) return;
+      var feedback = window.HeureuxProgressFeedback?.(form);
       pending = true;
       button.disabled = true;
       if (status) status.textContent = "";
@@ -502,7 +505,10 @@
       })
         .then(preserveAuthentication)
         .then(readProgress)
-        .then(render)
+        .then(function (data) {
+          render(data);
+          feedback?.(data.completed ? "done" : "review");
+        })
         .catch(function (error) {
           if (status) status.textContent = error.message;
         })

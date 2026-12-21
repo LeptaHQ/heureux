@@ -95,8 +95,8 @@
       ? report.improvedParts : report.improvedResponse ? [report.improvedResponse] : []);
     const proposal = proposalParts.flatMap((part, index) => {
       const nodes = renderPart(part, edit?.renderedParts?.[index]);
-      if (proposalParts.length === 2) {
-        nodes.unshift(text(document.createElement("h3"), index ? "Point de vue argumenté" : "Synthèse neutre"));
+      if (proposalParts.length > 1 && editFields[index]) {
+        nodes.unshift(text(document.createElement("h3"), editFields[index].labels[0].textContent));
       }
       return nodes;
     });

@@ -25,7 +25,7 @@
             {% for part in response_parts %}
               <div class="ee1-writing-editor__input">
                 <label for="writing-proposal-{{ forloop.counter }}">{% if response_parts|length == 1 %}Votre version{% else %}{{ part.label }}{% endif %}</label>
-                <textarea id="writing-proposal-{{ forloop.counter }}" rows="6" lang="fr" spellcheck="false"
+                <textarea id="writing-proposal-{{ forloop.counter }}" rows="{% if part.optional %}1{% else %}6{% endif %}" lang="fr" spellcheck="false"
                           maxlength="{{ max_body_length }}" required></textarea>
               </div>
             {% endfor %}

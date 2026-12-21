@@ -14,7 +14,7 @@ from uuid import UUID
 
 from django.conf import settings
 from django.db import DatabaseError, InterfaceError, connections, transaction
-from django.db.models import Count, Exists, Max, OuterRef, Q
+from django.db.models import Count, Exists, F, Max, OuterRef, Q
 from django.http import Http404, HttpResponseBadRequest, JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
@@ -39,6 +39,7 @@ from study.models import (
     WritingSimulationAttemptStatus,
     WritingSimulationEvaluationStatus,
     WritingSujetCompletion,
+    WrittenResponseCompletion,
 )
 from study.navigation.routing import subject_selection_url
 from study.review.progress import writing_sujet_progress_by_id
@@ -323,7 +324,13 @@ def subject_picker(request, spec):
         "response_id" if comparison else "progress_sujet_id": entry.group,
     })
     page_rows = context["page"].object_list
-    if not comparison and page_rows:
+    if comparison and page_rows:
+        completed = set(WrittenResponseCompletion.objects.filter(
+            user=request.user, response_id__in={row["response_id"] for row in page_rows},
+        ).values_list("response_id", flat=True))
+        for row in page_rows:
+            row["explicitly_completed"] = row["response_id"] in completed
+    elif page_rows:
         visible = subjects.only("prompt", "slug").in_bulk([row["subject_id"] for row in page_rows])
         for row in page_rows:
             if row["subject_id"] in visible:
@@ -345,10 +352,10 @@ def subject_picker(request, spec):
         "tone": "sim-tone--ee",
         "icon": "pen-line",
         "results_id": f"ee{spec.number}-topic-results",
-        "writing_progress": not comparison,
+        "writing_progress": True,
         "retry_markers": True,
         "show_practice_summary": True,
-        "history_url": _saved_sessions_url(request, spec) if spec.number == 2 and attempts else "",
+        "history_url": _saved_sessions_url(request, spec) if spec.number in (2, 3) and attempts else "",
     }
     return render_subject_picker(request, context)
 
@@ -358,6 +365,7 @@ def _setup_context(request, spec, task):
     selected_sujet = None
     category = {}
     prompt, documents = "", ()
+    subject_field = "prompt_id" if spec.number == 3 else "sujet_id"
     attempts = WritingSimulationAttempt.objects.filter(user=request.user, task=task)
     if selected_sujet_id:
         selected_id = _subject_id(selected_sujet_id)
@@ -368,7 +376,7 @@ def _setup_context(request, spec, task):
             subjects = subjects.only("prompt", "category", "category_label")
         selected_sujet = subjects.filter(pk=selected_id).first()
         if spec.number in (2, 3) and selected_sujet is None:
-            if spec.number == 2 and selected_id and attempts.filter(sujet_id=selected_id).exists():
+            if selected_id and attempts.filter(**{subject_field: selected_id}).exists():
                 return None
             raise Http404
         if selected_sujet:
@@ -382,8 +390,9 @@ def _setup_context(request, spec, task):
             else:
                 prompt = selected_sujet.prompt
     if selected_sujet:
-        field = "prompt_id" if spec.number == 3 else "sujet_id"
-        attempts = attempts.filter(**{field: selected_sujet.pk})
+        attempts = attempts.filter(**{subject_field: selected_sujet.pk})
+    elif spec.number == 3:
+        attempts = attempts.annotate(saved_prompt=F("snapshot__prompt"))
     attempts = (
         attempts.only("status", "started_at", "evaluation_status")
         .annotate(has_saved_report=Q(evaluation__reports__has_any_keys=list(_WRITING_LABELS)))
@@ -398,6 +407,7 @@ def _setup_context(request, spec, task):
             summary = "Bilan disponible" if has_report else "Sans bilan"
         return {
             "id": item.pk,
+            "subject": getattr(item, "saved_prompt", ""),
             "created_at": item.started_at,
             "url": _attempt_url(request, spec, item.pk),
             "summary": summary,
@@ -410,6 +420,8 @@ def _setup_context(request, spec, task):
         **_writing_navigation(request, spec, task, selected_sujet.pk if selected_sujet else None, **category),
         "task": task,
         "documents": documents,
+        "documents_expanded": True,
+        "start_disabled": spec.number == 3 and not selected_sujet and not _subjects(task, spec).exists(),
         "session_subject_label": category.get("label", ""),
         **saved_session_context(request, attempts, saved_row),
         "selected_sujet_id": selected_sujet_id,
@@ -491,7 +503,7 @@ def _response_parts(attempt, spec):
     else:
         labels, placeholders, fields = (spec.response_label,), (spec.response_placeholder,), ("body",)
         limits = ((word_min, word_max),)
-    return [
+    parts = [
         {
             "field": field, "id": "writing-body" if field == "body" else "writing-position",
             "label": label, "placeholder": placeholder, "text": getattr(attempt, field),
@@ -499,18 +511,29 @@ def _response_parts(attempt, spec):
         }
         for field, label, placeholder, (minimum, maximum) in zip(fields, labels, placeholders, limits)
     ]
+    if spec.number == 3:
+        parts.insert(0, {
+            "field": "title", "id": "writing-title", "label": "Titre", "optional": True,
+            "text": attempt.title, "count": _ee_word_count(attempt.title),
+        })
+    return parts
 
 
 def _draft_fields(request, spec):
     body = _single_post_value(request, "body")
     fields = {"body": body}
     if spec.number == 3:
+        if "title" in request.POST:
+            fields["title"] = _single_post_value(request, "title").strip()
         fields["position_body"] = _single_post_value(request, "position_body")
     return fields
 
 
 def _draft_revision(attempt):
-    text = json.dumps([attempt.body, attempt.position_body], ensure_ascii=True)
+    fields = [attempt.body, attempt.position_body]
+    if attempt.title:
+        fields.append(attempt.title)
+    text = json.dumps(fields, ensure_ascii=True)
     return hashlib.sha256(text.encode()).hexdigest()
 
 
@@ -522,12 +545,16 @@ def _apply_draft(attempt, draft, submitted_revision):
     return revision, conflict
 
 
+def _draft_too_long(attempt):
+    return len(attempt.title) + len(attempt.body) + len(attempt.position_body) > MAX_BODY_LENGTH
+
+
 def _has_response(attempt):
     return bool(attempt.body.strip() or attempt.position_body.strip())
 
 
 def _word_count(attempt):
-    return _ee_word_count(attempt.body) + _ee_word_count(attempt.position_body)
+    return _ee_word_count(attempt.title) + _ee_word_count(attempt.body) + _ee_word_count(attempt.position_body)
 
 
 def _attempt_navigation(request, attempt, spec):
@@ -597,12 +624,10 @@ def update_timer(request, spec, attempt_id):
     if not 0 <= minutes <= 1440 or not 0 <= seconds <= 59:
         return HttpResponseBadRequest("Durée invalide.")
     try:
-        draft = _draft_fields(request, spec) if "body" in request.POST or "position_body" in request.POST else {}
+        draft = _draft_fields(request, spec) if {"title", "body", "position_body"} & request.POST.keys() else {}
         submitted_revision = _single_post_value(request, "draft_revision") if draft else ""
     except ValueError as exc:
         return HttpResponseBadRequest(str(exc))
-    if sum(map(len, draft.values())) > MAX_BODY_LENGTH:
-        return HttpResponseBadRequest("Votre réponse est trop longue pour être enregistrée.")
 
     attempt = get_object_or_404(
         _owned_attempts(request, spec).select_for_update(of=("self",)).select_related("task__part"),
@@ -614,6 +639,8 @@ def update_timer(request, spec, attempt_id):
     fields = list(draft)
     if draft:
         revision, conflict = _apply_draft(attempt, draft, submitted_revision)
+        if _draft_too_long(attempt):
+            return HttpResponseBadRequest("Votre réponse est trop longue pour être enregistrée.")
         if conflict:
             return _render_draft_conflict(request, attempt, spec, revision)
         attempt.last_saved_at = now
@@ -639,7 +666,8 @@ def _finished_attempt_response(request, attempt, spec, draft):
     if context["session_saved"]:
         context.update(session_saved=False, session_notice="Une réponse est déjà enregistrée pour cette séance.")
     context["unsaved_parts"] = [
-        {**part, "text": draft[part["field"]]} for part in context["response_parts"] if part["field"] in draft
+        {**part, "text": draft[part["field"]]} for part in _response_parts(attempt, spec)
+        if part["field"] in draft and (not part.get("optional") or draft[part["field"]])
     ]
     return render(request, "study/simulation/writing_simulation_result.html", context, status=409)
 
@@ -649,13 +677,15 @@ def _result_subject_markers(request, attempt, spec):
     if not subject_id:
         return None
     subjects = _subjects(attempt.task, spec)
-    key = subjects.filter(pk=subject_id).values_list(
-        "response_id" if spec.number == 3 else "slug", flat=True,
-    ).first()
+    if spec.number == 3:
+        return subjects.filter(pk=subject_id).annotate(
+            explicitly_completed=Exists(WrittenResponseCompletion.objects.filter(
+                user=request.user, response_id=OuterRef("response_id"),
+            )),
+        ).values("response_id", "explicitly_completed").first()
+    key = subjects.filter(pk=subject_id).values_list("slug", flat=True).first()
     if key is None:
         return None
-    if spec.number == 3:
-        return {"response_id": key}
     slug = content_module.ee_writing_canonical_slug_by_slug(spec.number).get(key, key)
     canonical = subjects.filter(slug=slug).only("id").annotate(
         explicitly_completed=Exists(WritingSujetCompletion.objects.filter(user=request.user, sujet_id=OuterRef("pk"))),
@@ -674,7 +704,7 @@ def _result_context(request, attempt, spec):
     subject_url = ""
     if attempt.sujet_id and (spec.number != 2 or markers):
         subject_url = reverse("study:writing_sujet_detail", args=["ee", attempt.task.slug, attempt.sujet_id])
-    elif attempt.prompt_id:
+    elif attempt.prompt_id and markers:
         subject_url = reverse("study:response_detail", args=["ee", attempt.task.slug, attempt.prompt_id])
     prompt = attempt.snapshot.get("prompt", "")
     context = _session_context(
@@ -690,13 +720,14 @@ def _result_context(request, attempt, spec):
         WritingSimulationEvaluationStatus.READY,
         WritingSimulationEvaluationStatus.UNAVAILABLE,
     ) or bool(_evaluation_reports(attempt))
-    response_parts = _response_parts(attempt, spec)
+    response_parts = [part for part in _response_parts(attempt, spec) if not part.get("optional") or part["text"]]
     context.update({
         **_attempt_navigation(request, attempt, spec),
         "attempt": attempt,
         "task": attempt.task,
         "session_is_debrief": True,
         "session_markers": markers,
+        "session_marker_label": prompt if spec.number == 3 else context["session_debrief_prompt"],
         "session_saved": submitted,
         "session_notice": "Cette session a été abandonnée et reste privée dans votre historique."
         if attempt.status == WritingSimulationAttemptStatus.ABANDONED else "",
@@ -817,12 +848,12 @@ def attempt(request, spec, attempt_id):
         if attempt.status != WritingSimulationAttemptStatus.ACTIVE:
             return _finished_attempt_response(request, attempt, spec, draft)
         # Older timers sent no revision. Accept their drafts only if they cannot overwrite a saved one.
-        if action == "expire" and not submitted_revision and not (attempt.body or attempt.position_body):
+        if action == "expire" and not submitted_revision and not (attempt.title or attempt.body or attempt.position_body):
             submitted_revision = _draft_revision(attempt)
         revision, conflict = _apply_draft(attempt, draft, submitted_revision)
         if conflict:
             return _render_draft_conflict(request, attempt, spec, revision)
-        if sum(map(len, draft.values())) > MAX_BODY_LENGTH:
+        if _draft_too_long(attempt):
             return render(
                 request,
                 "study/simulation/writing_simulation_attempt.html",
@@ -856,14 +887,19 @@ def attempt(request, spec, attempt_id):
             error = f"Rédigez {spec.response_label.lower()} avant de le remettre."
         else:
             for part in _response_parts(attempt, spec):
-                if not part["min"] <= part["count"] <= part["max"]:
+                if not part.get("optional") and not part["min"] <= part["count"] <= part["max"]:
                     error = f"{part['label']} doit compter entre {part['min']} et {part['max']} mots."
                     break
+        word_count = _word_count(attempt)
+        if spec.number == 3 and not error:
+            minimum, maximum = _attempt_limits(attempt, spec)
+            if not minimum <= word_count <= maximum:
+                error = f"Votre production doit compter entre {minimum} et {maximum} mots, titre compris."
         if not error:
             _freeze_legacy_ee2_limits(attempt, spec)
             attempt.status = WritingSimulationAttemptStatus.SUBMITTED
             attempt.submitted_at = now
-            attempt.word_count = _word_count(attempt)
+            attempt.word_count = word_count
             fields.extend(_FINISHED_FIELDS)
             provider, link_id = _automatic_evaluation_for(request, spec)
             if (
@@ -959,7 +995,7 @@ def _report_with_proposal(attempt, spec, provider):
         report and report.get("corrections") and "proposalFromCorrections" not in report
         and not (report.get("improvedResponse") or report.get("improvedParts"))
     ):
-        fields = {"body", "position_body"} if spec.number == 3 else {"body"}
+        fields = {"title", "body", "position_body"} if spec.number == 3 else {"body"}
         deferred = fields & attempt.get_deferred_fields()
         if deferred:
             try:
@@ -968,6 +1004,7 @@ def _report_with_proposal(attempt, spec, provider):
                 raise Http404 from exc
         proposal = writing_evaluation.proposal_from_corrections(
             report["corrections"], attempt.body,
+            title=attempt.title if spec.number == 3 else "",
             position=attempt.position_body if spec.number == 3 else None,
         )
         report = {**report, **proposal}
@@ -1148,7 +1185,7 @@ def run_evaluation(attempt_id, started_at, spec, provider=None, *, copilot_link_
             attempt = (
                 WritingSimulationAttempt.objects.filter(**claim)
                 .only(
-                    "snapshot", "body", "position_body", "word_count", "user_id",
+                    "snapshot", "title", "body", "position_body", "word_count", "user_id",
                     "evaluation_status", "evaluation_started_at", "evaluation_lease_until",
                 )
                 .first()
@@ -1167,6 +1204,8 @@ def run_evaluation(attempt_id, started_at, spec, provider=None, *, copilot_link_
             word_min, word_max = _attempt_limits(attempt, spec)
             with timed_phase(timings, "grading"):
                 options = {}
+                if spec.number == 3 and attempt.title:
+                    options["title"] = attempt.title
                 if provider in copilot_runtime.MODELS:
                     options["request_report"] = copilot_runtime.linked_report_transport(
                         attempt.user_id, provider, copilot_link_id, timings=timings,
@@ -1244,7 +1283,7 @@ def _save_proposal_edit(request, spec, attempts, attempt_id):
         if not _valid_evaluation_provider(spec, provider):
             raise ValueError
         if (
-            not isinstance(parts, list) or len(parts) != (2 if spec.number == 3 else 1)
+            not isinstance(parts, list) or len(parts) not in ((2, 3) if spec.number == 3 else (1,))
             or any(not isinstance(part, str) or not part.strip() or "\0" in part for part in parts)
         ):
             raise ValueError
@@ -1256,7 +1295,9 @@ def _save_proposal_edit(request, spec, attempts, attempt_id):
         return JsonResponse({"error": "La proposition est trop longue pour être enregistrée."}, status=400)
 
     with transaction.atomic():
-        attempt = get_object_or_404(attempts.select_for_update(of=("self",)), pk=attempt_id)
+        attempt = get_object_or_404(attempts.select_for_update(of=("self",)).only(*_EVALUATION_FIELDS, "title"), pk=attempt_id)
+        if spec.number == 3 and len(parts) != (3 if attempt.title else 2):
+            return JsonResponse({"error": invalid}, status=400)
         report = (
             _report_with_proposal(attempt, spec, provider)
             if attempt.status == WritingSimulationAttemptStatus.SUBMITTED else None

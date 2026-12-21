@@ -22,6 +22,9 @@
     <a class="{% if request.resolver_match.url_name == 'task_browse' or request.resolver_match.url_name == 'writing_sujet_detail' or request.resolver_match.url_name == 'writing_sujet_edit' or request.resolver_match.url_name == 'theme_detail' or request.resolver_match.url_name == 'response_detail' %}is-active{% endif %}"
        href="{% subject_url 'study:task_browse' part.slug task.slug %}">Sujets</a>
     <a class="{% if tache %}is-active{% endif %}" href="{{ formulation_url }}">Formulations</a>
+    {% if task.slug == 'tache-3' and task.available and part.available %}
+      <a href="{% subject_url 'study:ee3_subject_picker' %}">Simulation</a>
+    {% endif %}
   {% elif part.slug == 'eo' and task.slug == 'tache-2' %}
     <a class="{% if request.resolver_match.url_name == 'task_browse' or request.resolver_match.url_name == 'task_subject_batch' or request.resolver_match.url_name == 'task_subject_detail' %}is-active{% endif %}"
        href="{% subject_url 'study:task_browse' part.slug task.slug %}">Sujets</a>

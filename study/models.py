@@ -510,6 +510,7 @@ class WritingSimulationAttempt(models.Model):
         related_name="writing_simulation_attempts",
     )
     snapshot = models.JSONField(default=dict)
+    title = models.TextField(blank=True, default="", db_default="")
     body = models.TextField(blank=True)
     position_body = models.TextField(blank=True, default="")
     status = models.CharField(
@@ -567,6 +568,7 @@ class WritingSimulationAttempt(models.Model):
                 )
             if original.status != WritingSimulationAttemptStatus.ACTIVE:
                 immutable_after_final = (
+                    "title",
                     "body",
                     "position_body",
                     "status",

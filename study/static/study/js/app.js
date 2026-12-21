@@ -104,6 +104,91 @@
     }
   }, true);
 
+  /* ---------- Saved progress ---------- */
+  var soundToggle = document.querySelector("[data-progress-sounds]");
+  var soundPreference = "heureux.progressSounds";
+  var ProgressAudio = window.AudioContext || window.webkitAudioContext;
+  var progressAudio;
+  var soundsEnabled = false;
+  var activeCues = new WeakMap();
+
+  function setProgressSounds(enabled) {
+    soundsEnabled = enabled;
+    soundToggle.setAttribute("aria-pressed", String(enabled));
+  }
+
+  if (soundToggle && ProgressAudio) {
+    var preference;
+    try { preference = localStorage.getItem(soundPreference); } catch (e) {}
+    setProgressSounds(preference !== "off");
+    soundToggle.hidden = false;
+    soundToggle.addEventListener("click", function () {
+      setProgressSounds(!soundsEnabled);
+      try { localStorage.setItem(soundPreference, soundsEnabled ? "on" : "off"); } catch (e) {}
+    });
+    window.addEventListener("storage", function (event) {
+      if (event.key === soundPreference) setProgressSounds(event.newValue !== "off");
+    });
+  }
+
+  function playProgressSound(kind) {
+    if (!soundsEnabled || document.hidden || progressAudio.state !== "running") return;
+    var now = progressAudio.currentTime;
+    var notes = kind === "done" ? [523.25, 783.99] : [587.33, 440];
+    notes.forEach(function (frequency, index) {
+      var tone = progressAudio.createOscillator();
+      var volume = progressAudio.createGain();
+      var start = now + index * 0.085;
+      tone.frequency.value = frequency;
+      volume.gain.setValueAtTime(0, start);
+      volume.gain.linearRampToValueAtTime(0.06, start + 0.01);
+      volume.gain.exponentialRampToValueAtTime(0.0001, start + 0.24);
+      tone.connect(volume);
+      volume.connect(progressAudio.destination);
+      tone.start(start);
+      tone.stop(start + 0.25);
+    });
+  }
+
+  // Unlock audio in the user gesture, but only play it once the save is confirmed.
+  function prepareProgressFeedback(target) {
+    var audioReady;
+    if (target) {
+      activeCues.delete(target);
+      delete target.dataset.progressCue;
+    }
+    if (soundsEnabled) {
+      try {
+        if (!progressAudio || progressAudio.state === "closed") progressAudio = new ProgressAudio();
+        audioReady = progressAudio.state === "running"
+          ? Promise.resolve() : progressAudio.resume().catch(function () {});
+      } catch (e) {}
+    }
+    return function confirm(kind) {
+      if (!target || document.hidden) return;
+      var motion = target.isConnected && !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (!motion && !audioReady) return;
+      if (motion) target.dataset.progressCue = kind;
+      activeCues.set(target, confirm);
+      if (audioReady) {
+        audioReady.then(function () {
+          if (activeCues.get(target) === confirm) playProgressSound(kind);
+        }).catch(function () {});
+      }
+      // Only pages about to replace the control need to wait for the cue.
+      return new Promise(function (resolve) {
+        window.setTimeout(function () {
+          if (activeCues.get(target) === confirm) {
+            delete target.dataset.progressCue;
+            activeCues.delete(target);
+          }
+          resolve();
+        }, 380);
+      });
+    };
+  }
+  window.HeureuxProgressFeedback = prepareProgressFeedback;
+
   /* ---------- Collection view toggle ---------- */
   (function () {
     var toggles = Array.from(
@@ -1898,13 +1983,16 @@
 
     function runToggle(form, action) {
       var id = form.dataset.annotationId;
+      var feedback = action !== "pin" && prepareProgressFeedback(form);
       setButtonBusy(form, true);
       mutate(function () {
         return postForm(form).then(function (data) {
           if (action === "study") {
             handleStudy(id, data.study_later);
+            if (data.study_later) feedback("review");
           } else if (action === "complete") {
             handleComplete(id, data.completed);
+            if (data.completed) feedback("done");
           }
           return data;
         });
@@ -2564,6 +2652,7 @@
   }
 
   function submitGrade(action, cardId, token, elapsed, canRetry) {
+    var feedback = prepareProgressFeedback(progressEl);
     var body = params({
       card_id: cardId,
       action: action,
@@ -2586,6 +2675,7 @@
         sumElapsed += elapsed;
         busy = false;
         handleState(data);
+        feedback(action === "revisit" ? "review" : "done");
       })
       .catch(function (error) {
         if (error.status === 409) {

@@ -129,20 +129,24 @@
       if (form.dataset.pending === "true") return;
 
       var testId = form.dataset.comprehensionTestId || form.dataset.comprehensionParent;
-      var forms = matchingForms(testId, form.dataset.comprehensionQuestionCompletion);
+      var questionId = form.dataset.comprehensionQuestionCompletion;
+      var forms = matchingForms(testId, questionId);
       if (Array.from(forms).some(item => item.dataset.pending === "true")) return;
+      var feedback = window.HeureuxProgressFeedback?.(form);
       clearError();
       setPending(forms, true);
 
       submitForm(form, completionError)
         .then(function (data) {
           updatePage(data);
+          var matches = questionId ? String(data.question_id) === questionId : String(data.test_id) === testId;
+          var cue = data.completed === true && matches && feedback?.("done");
           if (form.dataset.comprehensionCompletionRefresh === "true") {
             var batch = form.closest("[data-comprehension-batch-group]");
             if (batch && batch.id) {
               history.replaceState(history.state, "", "#" + batch.id);
             }
-            window.location.reload();
+            return Promise.resolve(cue).then(function () { window.location.reload(); });
           }
         })
         .catch(function (error) {
@@ -267,12 +271,14 @@
       if (form.dataset.pending === "true") return;
 
       var questionId = form.dataset.questionStudyQuestion;
+      var feedback = window.HeureuxProgressFeedback?.(form);
       clearError();
       setPending(questionId, true);
 
       submitForm(form, studyError)
         .then(function (data) {
           updatePage(data);
+          if (data.is_to_study === true && String(data.question_id) === questionId) feedback?.("review");
           if (
             !data.is_to_study
             && form.dataset.questionStudyRefresh === "true"

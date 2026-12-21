@@ -562,8 +562,9 @@ def export_account(request):
         {
             "id": item.pk,
             "task": item.task.slug if item.task else "",
-            "sujet": item.sujet.slug if item.sujet else item.snapshot.get("sujet_slug", ""),
+            "sujet": item.sujet.slug if item.sujet else item.snapshot.get("sujet_slug", item.snapshot.get("prompt_key", "")),
             "snapshot": item.snapshot,
+            **({"title": item.title} if item.title else {}),
             "body": item.body,
             **({"position_body": item.position_body} if "documents" in item.snapshot else {}),
             "status": item.status,

@@ -7,6 +7,8 @@
         <p id="writing-prompt-text" data-read-aloud-text lang="fr" {% speech_attrs session_debrief_prompt private=False %}>{{ session_debrief_prompt|linebreaksbr }}</p>
         {% include "study/audio/partials/read_aloud_button.html" with label="Lire la consigne en français" compact=True button_class="icon-button" target="writing-prompt-text" annotation_exclude=True only %}
       </div>
+    {% elif simulation.number == 3 and session_step == "reading" %}
+      <p id="lv-subject-prompt">{% if start_disabled %}Aucun sujet avec deux documents sources n’est disponible.{% else %}Le sujet sera tiré au sort au démarrage.{% endif %}</p>
     {% else %}
       <p id="lv-subject-prompt" lang="fr">{{ session_debrief_prompt|default:"Aucun sujet sélectionné."|linebreaksbr }}</p>
     {% endif %}

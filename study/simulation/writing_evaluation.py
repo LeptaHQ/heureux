@@ -12,7 +12,9 @@ from django.conf import settings
 from django.utils.text import normalize_newlines
 from django.views.decorators.debug import sensitive_variables
 
-from study.catalogue.loader import EE_TACHE_THREE_SECTION_LIMITS, _ee_word_count, load_ee_ai_examiner_prompt
+from study.catalogue.loader import (
+    EE_TACHE_THREE_SECTION_LIMITS, _ee_word_count, ee_tache_three_instruction, load_ee_ai_examiner_prompt,
+)
 
 from . import copilot_runtime, evaluation
 from .evidence import number_passages
@@ -211,24 +213,36 @@ def _normalise_for_match(value):
     return " ".join(value.split())
 
 
-def _proposal(report, word_min, word_max, *, split):
+def _original_parts(response, position, title):
+    parts = [response]
+    if position is not None:
+        parts.append(position)
+        if title:
+            parts.insert(0, title)
+    return list(map(normalize_newlines, parts))
+
+
+def _proposal(report, word_min, word_max, *, split, titled):
     if not isinstance(report, dict):
         raise ValueError
     parts = [_text(report.get("improvedResponse"), 3000, empty=True)]
     if split:
         parts.append(_text(report.get("improvedPosition"), 3000, empty=True))
+        if titled:
+            parts.insert(0, _text(report.get("improvedTitle"), 3000))
     return _proposal_from_parts(parts, word_min, word_max)
 
 
 def _proposal_from_parts(parts, word_min, word_max):
     counts = [_ee_word_count(part) for part in parts]
     total = sum(counts)
-    split = len(parts) == 2
+    split = len(parts) > 1
+    # A supplied title counts toward the total but neither section.
     if any(parts) and (
         any(len(part) > 3000 for part in parts) or not word_min <= total <= word_max
         or (split and not all(
             minimum <= count <= maximum
-            for count, (minimum, maximum) in zip(counts, EE_TACHE_THREE_SECTION_LIMITS)
+            for count, (minimum, maximum) in zip(counts[-2:], EE_TACHE_THREE_SECTION_LIMITS)
         ))
     ):
         raise ValueError
@@ -351,12 +365,10 @@ def _apply_local_edits(parts, changes, *, source=None):
 
 
 @sensitive_variables()
-def proposal_from_corrections(corrections, response, *, position=None):
+def proposal_from_corrections(corrections, response, *, position=None, title=""):
     if not isinstance(corrections, list):
         return {}
-    originals = [normalize_newlines(response)]
-    if position is not None:
-        originals.append(normalize_newlines(position))
+    originals = _original_parts(response, position, title)
     revised = _apply_local_edits(originals, corrections)
     if revised == originals:
         return {}
@@ -378,6 +390,7 @@ def ground(
     word_min,
     word_max,
     position=None,
+    title="",
 ):
     """Validate provider claims and discard any ungrounded optional detail."""
     if not isinstance(report, dict):
@@ -402,7 +415,7 @@ def ground(
             omit(section)
             return ""
 
-    sections = (response,) if position is None else (response, position)
+    sections = _original_parts(response, position, title)
 
     def excerpt(value, limit, *, empty=False):
         quote = _text(value, limit, empty=empty)
@@ -535,7 +548,6 @@ def ground(
     for field, limit in (("strengths", 8), ("verbFeedback", 3)):
         result[field] = checked_items(field, report.get(field), limit, read_note, records=True)
 
-    correction_sources = tuple(map(normalize_newlines, sections))
     correction_starts = {}
 
     def read_correction(item):
@@ -549,7 +561,7 @@ def ground(
             "type": _text(item.get("type"), 80),
             "why": _text(item.get("why"), 500),
         }
-        for index, source in enumerate(correction_sources):
+        for index, source in enumerate(sections):
             key = index, before
             start = source.find(before, correction_starts.get(key, 0))
             if start != -1:
@@ -580,7 +592,7 @@ def ground(
                 raise ValueError
             entry["replacement"] = replacement
         if decision in _REFINEMENTS:
-            matches = _matching_spans(_span_pattern(normalize_newlines(entry["quote"])), correction_sources)
+            matches = _matching_spans(_span_pattern(normalize_newlines(entry["quote"])), sections)
             if len(matches) != 1:
                 raise ValueError
             index, (start, end) = matches[0]
@@ -605,7 +617,7 @@ def ground(
     result["upgrades"] = checked_items("upgrades", report.get("upgrades", []), 8, lambda value: _text(value, 500))
     result["priorities"] = checked_items("priorities", report.get("priorities"), 3, lambda value: _text(value, 500))
     try:
-        result.update(_proposal(report, word_min, word_max, split=position is not None))
+        result.update(_proposal(report, word_min, word_max, split=position is not None, titled=bool(title)))
     except ValueError:
         omit("improvedResponse")
         result.update(improvedResponse="", improvedWordCount=0)
@@ -654,16 +666,16 @@ def _proposal_is_usable(result, report, subject, originals, documents):
         checked_draft = _draft_for_fidelity(draft, date_quotes, response, subject)
     except ValueError:
         return False
-    if len(originals) == 2:
-        position = originals[1]
-        synthesis, opinion = result["improvedParts"]
+    if len(originals) > 1:
+        response, position = originals[-2:]
+        synthesis, opinion = result["improvedParts"][-2:]
+        if len(originals) == 3 and not faithful_rewrite(originals[0], result["improvedParts"][0], reference=subject):
+            return False
         reference = "\n".join(documents)
         return (
             faithful_rewrite(response, synthesis, reference=reference, reference_only=True)
             and faithful_rewrite(position, opinion, reference=reference)
-            and _applies_corrections(
-                f"{response}\n\n{position}", result["improvedResponse"], result["corrections"],
-            )
+            and _applies_corrections("\n\n".join(originals), draft, result["corrections"])
         )
     kept = response
     for entry in result["relevance"]:
@@ -718,6 +730,7 @@ def score(
     word_max,
     provider=None,
     position=None,
+    title="",
     documents=(),
     request_report=None,
     timings=None,
@@ -734,6 +747,12 @@ def score(
             or documents[0].strip() == documents[1].strip()
         ):
             raise evaluation.EvaluationError(422, "Ce bilan exige deux documents sources distincts.")
+        packet["instruction"] = ee_tache_three_instruction(subject)
+        if title:
+            packet["title"] = {
+                "text": title, "wordCount": _ee_word_count(title),
+                "passages": [part for part in number_passages(title, evidence) if part["id"] is not None],
+            }
         sections = {}
         for key, text, (minimum, maximum) in zip(
             ("synthesis", "position"), (response, position), EE_TACHE_THREE_SECTION_LIMITS,
@@ -743,19 +762,22 @@ def score(
                 "passages": [part for part in number_passages(text, evidence) if part["id"] is not None],
             }
         packet.update(documents=list(documents), sections=sections)
-        schema = _EE3_SCHEMA
+        schema = _object(**_EE3_SCHEMA["properties"], improvedTitle={"type": "string"}) if title else _EE3_SCHEMA
         task_guidance = (
-            "Identify each document's position and the main contrast before reading the learner's synthesis. "
+            "Identify each document's position and how the two views differ or complement each other. "
+            "Do not invent an opposition. A title is optional and counts only toward the total, not either section. "
             "Limit the synthesis to the sources; the learner's position may go beyond them. In taskCompliance, "
             "assess fidelity to document 1 and document 2 separately, then neutrality, clear separation, "
             "and the support for the learner's position. Use the actual section counts. Diagnose missing "
             "parts without inventing evidence. Use a Develop edit only for the learner's position, not the synthesis."
         )
         proposal_fields = (
-            "improvedResponse: [Neutral synthesis of both documents, including any key contrast the learner missed]. "
+            "improvedResponse: [Neutral synthesis of both documents, showing how their ideas relate]. "
             "improvedPosition: [Learner's position developed with a concrete reason or clearly hypothetical example]. "
-            "Keep each section within its own limits. Use only the documents for the synthesis."
+            "Keep the title out of both sections. Respect the section limits and the total. Use only the documents for the synthesis."
         )
+        if title:
+            proposal_fields += " improvedTitle: [Keep or correct the learner's title without adding facts]."
         proposal_facts = (
             "Use facts from the learner or task; make new examples or arrangements explicitly hypothetical or proposed. "
             "Preserve reliable facts, names, signature and intent where compatible with the task. "
@@ -901,12 +923,11 @@ def score(
             word_min=word_min,
             word_max=word_max,
             position=position,
+            title=title,
         )
     except ReportError as exc:
         raise UnverifiedReport(exc, len(evidence)) from None
-    originals = [normalize_newlines(response)]
-    if position is not None:
-        originals.append(normalize_newlines(position))
+    originals = _original_parts(response, position, title)
     usable = _proposal_is_usable(result, report, subject, originals, documents)
     if not usable and result["improvedResponse"]:
         repaired = _proposal_with_edits(result, originals, result["corrections"], word_min, word_max)
@@ -921,7 +942,7 @@ def score(
         if "improvedResponse" not in result["omittedSections"]:
             result["omittedSections"].append("improvedResponse")
         result["omitted"] = True
-        result.update(proposal_from_corrections(result["corrections"], response, position=position))
+        result.update(proposal_from_corrections(result["corrections"], response, position=position, title=title))
     suggested = _proposal_with_suggestions(result, originals, word_min, word_max)
     if suggested and (
         "proposalTarget" not in result

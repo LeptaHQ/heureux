@@ -1449,6 +1449,7 @@
       var card = button.closest("[data-study-card]");
       var field = button.dataset.studyFlag;
       var next = button.getAttribute("aria-pressed") !== "true";
+      var feedback = window.HeureuxProgressFeedback?.(button.form);
       var formData = new FormData();
       formData.set(field, next ? "1" : "0");
       setCardPending(card, true);
@@ -1468,6 +1469,7 @@
           }
           var pressed = Boolean(payload[field]);
           setFlagState(button, pressed);
+          if (pressed) feedback?.(field === "completed" ? "done" : "review");
           if (!done.classList.contains("hidden")) showDone();
           showToast(
             pressed

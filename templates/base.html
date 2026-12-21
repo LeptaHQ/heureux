@@ -194,6 +194,14 @@
             </a>
             {% endif %}
             {% include "study/shared/partials/display_controls.html" with show_reader_settings=True only %}
+            <button type="button" data-progress-sounds aria-pressed="true" hidden>
+              <span>Sons de progression</span>
+              <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 9v6h4l6 5V4L7 9Z"></path>
+                <path class="sound-on" d="M16 9a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12"></path>
+                <path class="sound-off" d="m17 10 4 4m0-4-4 4"></path>
+              </svg>
+            </button>
             {% if offline_shell %}
             <a href="{% url 'study:dashboard' %}" data-offline-retry>
               Réessayer en ligne
@@ -492,10 +500,10 @@
   <script src="{% static 'study/js/expression/eo/tache_3/eo3-audio.js' %}?v=37"></script>
   <script src="{% static 'study/js/expression/eo/tache_3/eo3-cached-reader.js' %}?v=9"></script>
   <script src="{% static 'study/js/review/flashcards.js' %}?v=7"></script>
-  <script src="{% static 'study/js/app.js' %}?v=88"></script>
+  <script src="{% static 'study/js/app.js' %}?v=89"></script>
   <script src="{% static 'study/js/reader.js' %}?v=9"></script>
   <script src="{% static 'study/js/notes/selection-toolbar.js' %}?v=25"></script>
-  <script src="{% static 'study/js/notes/annotations.js' %}?v=47"></script>
+  <script src="{% static 'study/js/notes/annotations.js' %}?v=48"></script>
   <script src="{% static 'study/js/expression/eo/tache_2/eo2-question-languages.js' %}?v=2"></script>
   <script src="{% static 'study/js/expression/eo/tache_3/eo3-response-languages.js' %}?v=1"></script>
   {% block scripts %}{% endblock %}

@@ -103,10 +103,13 @@ above **Réglages**.
 EO2 and EO3 use one speaking simulator. EO3 opens the selected question and
 allows 4 min 30 of speaking without preparation. All three EE tasks use one
 private writing simulator with frozen prompts, draft saving and task-specific
-limits. EE3 also freezes both source documents and checks its two sections
-separately: a 40–60-word synthesis and an 80–120-word supported opinion.
+limits. **Expression → EE → Tâche 3 → Simulation** opens the EE3 picker directly.
+Read both documents before starting the timer. EE3 freezes them and checks
+the neutral synthesis (40–60 words) and supported opinion (80–120) separately.
+An optional title counts toward the 120–180-word total, not either section.
 Subjects with missing, invalid or duplicate source documents remain available
-for study but cannot start an EE3 simulation.
+for study but cannot start an EE3 simulation. **Séances enregistrées** in the
+picker still opens private drafts and bilans when a publication is retired.
 Studios use the subject pages’ breadcrumb, theme back link and previous/next
 subject picker. The arrows open another subject’s studio without starting it.
 The existing **Dédupliquer** control is on by default in subject lists and
@@ -116,7 +119,7 @@ The shared stage bar stays above the studio title. In writing, **Consigne →
 Rédaction → Bilan** marks the current stage without skipping ahead. Each
 writing stage uses the same collapsible **Sujet** card; its bilan adds the
 session status and metrics. The writing bilan’s heading also offers **À refaire**
-and, for EE1/EE2, **Terminé**, using the same subject markers as the picker
+and **Terminé**, using the same subject markers as the picker
 without changing or rerunning the bilan. Oral bilans use the same subject card
 with transcript metrics.
 Icon-only actions have accessible labels; task titles, limits and timers remain

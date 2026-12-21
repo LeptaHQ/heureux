@@ -45,12 +45,12 @@
           <div class="ee1-writing-editor__parts">
           {% for part in response_parts %}
           <div class="ee1-writing-editor__input">
-            <label for="{{ part.id }}">{{ part.label }}</label>
+            <label for="{{ part.id }}">{{ part.label }}{% if part.optional %} (facultatif){% endif %}</label>
             <textarea
               id="{{ part.id }}"
               name="{{ part.field }}"
               class="ee1-writing-textarea"
-              rows="{% if documents %}8{% else %}18{% endif %}"
+              rows="{% if part.optional %}1{% elif documents %}8{% else %}18{% endif %}"
               lang="fr"
               wrap="soft"
               autocomplete="off"
@@ -61,14 +61,18 @@
               data-gramm_editor="false"
               data-enable-grammarly="false"
               data-writing-word-input
+              {% if not part.optional %}
               data-word-min="{{ part.min }}"
               data-word-max="{{ part.max }}"
-              maxlength="{{ max_body_length }}"
               aria-describedby="{{ part.id }}-word-status writing-tools-note"
-              placeholder="{{ part.placeholder }}">{{ part.text }}</textarea>
+              placeholder="{{ part.placeholder }}"
+              {% endif %}
+              maxlength="{{ max_body_length }}">{{ part.text }}</textarea>
+            {% if not part.optional %}
             <p id="{{ part.id }}-word-status" class="muted{% if error %} auth-error{% endif %}" data-writing-word-status aria-live="polite">
               {{ part.count }} mots · objectif {{ part.min }}–{{ part.max }}
             </p>
+            {% endif %}
           </div>
           {% endfor %}
           </div>
@@ -77,7 +81,7 @@
             <div class="ee1-writing-tools__count">
               <span class="muted">Compteur de mots</span>
               <strong data-writing-word-count-display>{{ word_count }}</strong>
-              <span class="muted">sur {{ word_max }} maximum</span>
+              <span class="muted">{% if documents %}{{ word_min }}–{{ word_max }} mots, titre compris{% else %}sur {{ word_max }} maximum{% endif %}</span>
             </div>
             <p id="writing-tools-note" class="ee1-writing-tools__note">
               Pas de correction automatique ni de correcteur intégré.

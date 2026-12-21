@@ -335,6 +335,7 @@
 
     var button = form.querySelector("button");
     if (!button || form.dataset.pending === "true") return;
+    var feedback = window.HeureuxProgressFeedback?.(form);
     clearError();
     form.dataset.pending = "true";
     button.setAttribute("aria-busy", "true");
@@ -359,6 +360,7 @@
           updateQuestion(form, data.completed);
           updateMemory(data.memory);
           updateSection(data.section);
+          if (data.completed === true) feedback?.("done");
         })
         .catch(function (error) {
           showError(

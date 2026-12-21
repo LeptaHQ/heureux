@@ -61,7 +61,7 @@
 
     async function read(id) {
       const record = await get(id);
-      if (!record) throw new Error("Téléchargement incomplet. Mettez le thème à jour.");
+      if (!record) throw new Error("Téléchargement incomplet. Mettez vos téléchargements à jour.");
       return crypto.subtle.decrypt(cipher(id, record.iv), key, record.bytes);
     }
 
@@ -101,10 +101,14 @@
       if (session === key) index = next;
     }
 
-    function savePacks(packs, tracks = index.media, options) {
+    function mediaUrls(pack) {
+      return pack.tracks.concat(pack.images || []);
+    }
+
+    function savePacks(packs, files = index.media, options) {
       const media = {};
       for (const pack of Object.values(packs)) {
-        for (const url of pack.tracks) media[url] = tracks[url];
+        for (const url of mediaUrls(pack)) media[url] = files[url];
       }
       return commit({ ...index, packs: packs, media: media }, options);
     }
@@ -165,21 +169,20 @@
       sync(enabled) {
         return commit({ ...index, sync: enabled });
       },
-      async save(data, withAudio, loadAudio, signal) {
+      async save(data, withAudio, loadMedia, signal) {
         const previous = header;
         const media = { ...index.media };
         const staged = [];
         try {
-          // Stage one encrypted track at a time, without replacing the previous
-          // theme or exposing an incomplete download in the library.
-          for (const [number, url] of data.tracks.entries()) {
+          // Stage encrypted files one at a time. Publish only complete downloads.
+          for (const url of mediaUrls(data)) {
             if (media[url]) continue;
             const id = crypto.randomUUID();
-            const bytes = await loadAudio(url, number);
-            const encrypted = await seal(id, bytes);
+            const blob = await loadMedia(url);
+            const encrypted = await seal(id, await blob.arrayBuffer());
             await change(previous, store => store.put(encrypted, id), signal);
             staged.push(id);
-            media[url] = { id: id, size: encrypted.bytes.byteLength };
+            media[url] = { id: id, size: encrypted.bytes.byteLength, type: blob.type };
           }
           const id = index.packs[data.url]?.id || crypto.randomUUID();
           const file = { id: id, data: await seal(id, encode(data.items)) };
@@ -187,10 +190,10 @@
           const pack = {
             id: id, url: data.url, task: data.task, label: data.label, size: file.data.bytes.byteLength,
             paths: data.items.map(item => item.url), tracks: data.tracks,
+            images: data.images, testUrl: data.testUrl, questionCount: data.questionCount,
             supportsAudio: data.supportsAudio, withAudio: withAudio
           };
           await savePacks({ ...index.packs, [data.url]: pack }, media, { file: file, signal: signal });
-          return staged.length;
         } catch (error) {
           if (staged.length) await write(db, store => staged.forEach(id => store.delete(id)));
           throw error;
@@ -199,9 +202,9 @@
       async pages(id) {
         return decode(await read(id));
       },
-      async audio(url) {
-        const bytes = await read(index.media[url].id);
-        return new Blob([bytes], { type: "audio/mpeg" });
+      async media(url) {
+        const file = index.media[url];
+        return new Blob([await read(file.id)], { type: file.type || "audio/mpeg" });
       },
       remove(url) {
         const packs = { ...index.packs };

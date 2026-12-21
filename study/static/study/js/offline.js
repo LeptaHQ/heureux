@@ -12,6 +12,7 @@
   const connection = window.HeureuxConnection;
   const libraryPath = root.dataset.offlineLibrary;
   const expressionPath = document.querySelector('[data-nav-tone="expression"]').pathname;
+  const comprehensionPath = document.querySelector('[data-nav-tone="comprehension"]').pathname;
   const routes = new Map();
   const directories = main.querySelectorAll("[data-offline-directory]");
   main.querySelectorAll("[data-offline-route]").forEach(panel => {
@@ -29,7 +30,7 @@
   const reading = find("reading");
   const page = find("page");
   const script = new URL(document.currentScript.src);
-  const audioLimit = 8 * 1024 * 1024;
+  const mediaLimit = 8 * 1024 * 1024;
   let activePanel;
   let account;
   let store;
@@ -48,7 +49,7 @@
 
   function report(error) {
     if (error.name === "QuotaExceededError") {
-      message("Espace insuffisant. Retirez des audios ou des thèmes, puis réessayez.");
+      message("Espace insuffisant. Libérez de la place, puis réessayez.");
     } else {
       message(error.constructor === Error ? error.message : "Action impossible. Rouvrez la bibliothèque et réessayez.");
     }
@@ -113,6 +114,11 @@
     return available.filter(entry => store.index.packs[entry.url]);
   }
 
+  function itemCount(pack) {
+    if (pack.testUrl) return pack.questionCount + (pack.questionCount === 1 ? " question" : " questions");
+    return pack.paths.length + (pack.paths.length === 1 ? " fiche" : " fiches");
+  }
+
   function themeRow(entry) {
     const row = document.createElement("div");
     row.className = "offline-entry";
@@ -121,9 +127,9 @@
       const open = button(pack.label, () => navigate({ id: pack.id }));
       open.className = "offline-open";
       const status = document.createElement("small");
-      const bytes = pack.tracks.reduce((sum, url) => sum + store.index.media[url].size, pack.size);
+      const bytes = pack.tracks.concat(pack.images || []).reduce((sum, url) => sum + store.index.media[url].size, pack.size);
       const audio = pack.tracks.length;
-      status.textContent = pack.paths.length + (pack.paths.length === 1 ? " fiche" : " fiches") +
+      status.textContent = itemCount(pack) +
         (audio ? " · " + audio + (audio === 1 ? " audio" : " audios") : "") + " · " + size(bytes);
       open.append(status);
       row.append(open);
@@ -145,7 +151,7 @@
     const saved = Object.values(index.packs);
     const media = Object.values(index.media);
     const total = saved.concat(media).reduce((sum, file) => sum + file.size, 0);
-    find("size").textContent = saved.length ? saved.length + (saved.length === 1 ? " thème" : " thèmes") +
+    find("size").textContent = saved.length ? saved.length + (saved.length === 1 ? " téléchargement" : " téléchargements") +
       " · " + size(total) : "Aucun téléchargement";
     find("downloads").hidden = !available.length;
     find("audio-option").parentElement.hidden = !available.some(entry => entry.supportsAudio);
@@ -153,7 +159,7 @@
     const updates = savedEntries();
     find("update").hidden = !updates.length;
     find("add-audio").hidden = !updates.some(entry => entry.supportsAudio);
-    find("remove-audio").hidden = !media.length;
+    find("remove-audio").hidden = !saved.some(pack => pack.tracks.length);
     const tasks = find("tasks");
     const expanded = new Set(Array.from(tasks.querySelectorAll("details[open]"), el => el.dataset.task));
     const groups = new Map();
@@ -177,7 +183,8 @@
       group.append(summary);
       const published = entries.filter(entry => byUrl.has(entry.url));
       if (published.length > 1) {
-        group.append(button("Télécharger cette tâche", () => download(published, find("audio-option").checked)));
+        const label = published[0].testUrl ? "Télécharger tous les tests" : "Télécharger cette tâche";
+        group.append(button(label, () => download(published, find("audio-option").checked)));
       }
       entries.forEach(entry => group.append(themeRow(entry)));
       tasks.append(group);
@@ -222,22 +229,23 @@
     return response;
   }
 
-  async function fetchAudio(url, signal) {
-    const track = await fetchFile(url, "audio/", signal);
-    const length = Number(track.headers.get("Content-Length"));
-    if (length > audioLimit) throw new Error("Enregistrement trop volumineux.");
-    const bytes = await track.arrayBuffer();
-    if (!bytes.byteLength || bytes.byteLength > audioLimit || (length && length !== bytes.byteLength)) {
-      throw new Error("Audio incomplet. Mettez le thème à jour.");
+  async function fetchMedia(url, image, signal) {
+    const file = await fetchFile(url, image ? "image/" : "audio/", signal);
+    const length = Number(file.headers.get("Content-Length"));
+    if (length > mediaLimit) throw new Error("Fichier trop volumineux.");
+    const blob = await file.blob();
+    if (image && !["image/webp", "image/png"].includes(blob.type)) throw new Error("Format d’image non pris en charge.");
+    if (!blob.size || blob.size > mediaLimit || (length && length !== blob.size)) {
+      throw new Error("Fichier incomplet. Relancez le téléchargement.");
     }
-    return bytes;
+    return blob;
   }
 
   async function download(entries, audio) {
     if (downloading || !entries.length || !store?.index) return;
     if (!connection.online) {
       connection.notify(audio ? "Connectez-vous à Internet pour télécharger les audios disponibles." :
-        "Une connexion Internet est nécessaire pour télécharger des sujets.");
+        "Une connexion Internet est nécessaire pour télécharger des thèmes ou des tests.");
       return;
     }
     const job = new AbortController();
@@ -251,7 +259,7 @@
         throw new Error("Mettez l’application à jour ou rechargez-la avant de télécharger.");
       }
       if (navigator.storage?.persist) navigator.storage.persist().catch(() => {});
-      let files = 0;
+      let addedAudio = false;
       for (const [number, entry] of entries.entries()) {
         const caption = (number + 1) + "/" + entries.length + " · " + entry.label;
         message(caption);
@@ -261,18 +269,21 @@
         if (data.account !== account || data.url !== entry.url || localStorage.getItem(accountKey) !== account) {
           throw new Error("Le compte a changé. Rouvrez la bibliothèque.");
         }
-        files += await store.save(data, include, function (url, index) {
-          message(caption + " · Audio " + (index + 1) + "/" + data.tracks.length);
-          return fetchAudio(url, job.signal);
+        await store.save(data, include, function (url) {
+          const image = data.images?.includes(url);
+          const files = image ? data.images : data.tracks;
+          if (!image) addedAudio = true;
+          message(caption + (image ? " · Image " : " · Audio ") + (files.indexOf(url) + 1) + "/" + files.length);
+          return fetchMedia(url, image, job.signal);
         }, job.signal);
         if (job.signal.aborted) return;
       }
-      message("Téléchargement terminé." + (audio && !files ? " Aucun nouvel audio disponible." : ""));
+      message("Téléchargement terminé." + (audio && !addedAudio ? " Aucun nouvel audio disponible." : ""));
     } catch (error) {
       if (downloading === job && !job.signal.aborted) report(error);
     } finally {
       if (downloading === job) {
-        if (job.signal.aborted) message("Téléchargement arrêté. Les thèmes déjà enregistrés restent disponibles.");
+        if (job.signal.aborted) message("Téléchargement arrêté. Les fichiers déjà enregistrés restent disponibles.");
         downloading = null;
         shelf.inert = false;
         find("cancel").hidden = true;
@@ -292,21 +303,26 @@
     document.dispatchEvent(new CustomEvent("heureux:reading-page"));
     page.querySelectorAll("audio").forEach(audio => audio.pause());
     page.replaceChildren();
+    page.classList.remove("ce-shell", "co");
+    document.documentElement.removeAttribute("data-co-listening");
     find("counter").textContent = "";
     find("online").hidden = find("get-audio").hidden = find("context").hidden = true;
     blobs.splice(0).forEach(url => URL.revokeObjectURL(url));
   }
 
   function positions() {
-    return items.map((item, index) => index).filter(index => !find("deduplicate").checked || !items[index].duplicate);
+    const deduplicate = find("deduplicate").checked;
+    return items.flatMap((item, index) => item.review || (deduplicate && item.duplicate) ? [] : [index]);
   }
 
   function showContents() {
     const list = find("contents");
     list.replaceChildren();
+    find("review").hidden = !items.some(item => item.review);
     find("deduplicate").parentElement.hidden = !items.some(item => item.duplicate);
     for (const index of positions()) {
       const row = document.createElement("li");
+      if (items[index].number) row.value = items[index].number;
       const open = button(items[index].title, () => navigate({ id: current.id, index: index }));
       open.className = "offline-open";
       open.append(find("icons").content.querySelector('[data-icon="arrow-right"]').cloneNode(true));
@@ -314,6 +330,14 @@
       list.append(row);
     }
     theme.hidden = false;
+  }
+
+  async function mediaUrl(url, token) {
+    const blob = await store.media(url);
+    if (token !== generation) return;
+    const local = URL.createObjectURL(blob);
+    blobs.push(local);
+    return local;
   }
 
   async function showPage(index) {
@@ -326,27 +350,43 @@
     const fragment = document.createElement("template");
     // Only authenticated, encrypted fragments from the dedicated read-only template.
     fragment.innerHTML = item.html;
-    for (const audio of fragment.content.querySelectorAll("[data-offline-audio]")) {
-      const url = audio.dataset.offlineAudio;
-      if (!pack.tracks.includes(url) || !store.index.media[url]) {
-        audio.closest("[data-eo3-player]").remove();
-        continue;
-      }
-      try {
-        const blob = await store.audio(url);
-        if (token !== generation) return;
-        audio.src = URL.createObjectURL(blob);
-        blobs.push(audio.src);
-      } catch (error) {
-        if (token !== generation) return;
-        audio.closest("[data-eo3-player]").remove();
-        message("Audio illisible. Retirez les audios, puis téléchargez-les à nouveau.");
+    const image = fragment.content.querySelector(".ce-reading-card img, .co-picture");
+    if (image) {
+      const src = await mediaUrl(image.getAttribute("src"), token);
+      if (token !== generation) return;
+      const correction = fragment.content.querySelector("[data-offline-correction]").content;
+      for (const img of [image, ...correction.querySelectorAll(".ce-reading-card img")]) {
+        img.src = src;
+        if (img.closest("a")) img.closest("a").href = src;
       }
     }
+    for (const audio of fragment.content.querySelectorAll("[data-offline-audio]")) {
+      const url = audio.dataset.offlineAudio;
+      if (pack.tracks.includes(url)) {
+        try {
+          const src = await mediaUrl(url, token);
+          if (token !== generation) return;
+          audio.src = src;
+          continue;
+        } catch (error) {
+          if (token !== generation) return;
+          message("Audio illisible. Retirez les audios, puis téléchargez-les à nouveau.");
+        }
+      }
+      const fallback = fragment.content.querySelector("[data-offline-voice]");
+      audio.closest("[data-eo3-player]").replaceWith(fallback ? fallback.content : "");
+    }
     position = index;
+    if (pack.testUrl) page.classList.add("ce-shell", "co");
+    if (fragment.content.querySelector("[data-co-audio-reader]")) document.documentElement.setAttribute("data-co-listening", "");
+    find("navigation").hidden = Boolean(item.review);
+    find("navigation").setAttribute("aria-label", pack.testUrl ? "Navigation entre les questions" : "Navigation entre les sujets");
+    find("prev").setAttribute("aria-label", pack.testUrl ? "Question précédente" : "Sujet précédent");
+    find("next").setAttribute("aria-label", pack.testUrl ? "Question suivante" : "Sujet suivant");
     find("prev").disabled = offset === 0;
     find("next").disabled = offset === visible.length - 1;
-    find("counter").textContent = (offset + 1) + " / " + visible.length;
+    find("counter").textContent = item.review ? "" : (offset + 1) + " / " + visible.length;
+    if (item.review) title.textContent += " · " + item.title;
     page.append(fragment.content);
     reading.hidden = false;
     updatePageActions();
@@ -364,15 +404,50 @@
     const url = items[position].url;
     find("online").hidden = !url || !connection.online;
     find("online").href = url;
-    find("get-audio").hidden = !url || !current.supportsAudio || connection.online ||
+    find("get-audio").hidden = !url || !current.supportsAudio || items[position].review || connection.online ||
       Boolean(page.querySelector("[data-offline-audio]"));
   }
+
+  page.addEventListener("click", function (event) {
+    const button = event.target.closest(".co-answer button");
+    if (!button) return;
+    const template = find("correction");
+    const result = template.content;
+    const choice = result.querySelector(`[data-choice="${button.value}"]`);
+    if (choice) {
+      const letter = choice.querySelector(".co-letter").textContent;
+      const correct = result.querySelector(".is-correct .co-letter").textContent;
+      const verdict = result.querySelector(".co-verdict");
+      verdict.querySelector("strong").replaceChildren(choice.querySelector("svg").cloneNode(true),
+        (letter === correct ? "" : "Votre choix : " + letter + " · ") + "Bonne réponse : " + correct);
+      if (letter !== correct) {
+        choice.classList.add("is-wrong");
+        choice.querySelector(".co-wrong").hidden = false;
+        const reason = result.querySelector(`[data-reason="${button.value}"]`);
+        reason.className = "co-why";
+        reason.lang = "en";
+        const label = reason.querySelector("strong");
+        label.lang = "fr";
+        label.textContent = "Pourquoi pas " + letter + " ?";
+        verdict.after(reason);
+      }
+    }
+    page.querySelector("[data-co-audio-stop]:enabled")?.click();
+    const reviewed = result.querySelector(".ce-document");
+    if (reviewed) page.querySelector(".ce-document").replaceWith(reviewed);
+    page.querySelector(".co-pending").replaceWith(result);
+    const heading = page.querySelector(".co-heading h2");
+    if (template.dataset.offlineCorrection) heading.textContent = template.dataset.offlineCorrection;
+    heading.focus({ preventScroll: true });
+    if (heading.getBoundingClientRect().top < 0) heading.scrollIntoView();
+  });
 
   // Download URLs use the same part and task segments as the study pages.
   // Deriving the directory here also works for themes saved before this shell.
   function directoryFor(pack) {
-    return Array.from(directories).find(panel =>
-      pack.url.startsWith(panel.dataset.offlineRoute.replace(expressionPath, libraryPath))
+    return Array.from(directories).find(panel => pack.testUrl
+      ? pack.testUrl.startsWith(panel.dataset.offlineRoute)
+      : pack.url.startsWith(panel.dataset.offlineRoute.replace(expressionPath, libraryPath))
     );
   }
 
@@ -382,6 +457,7 @@
 
   function destination(pack, index) {
     if (pack.paths[index]) return pack.paths[index];
+    if (pack.testUrl) return pack.testUrl;
     const directory = directoryFor(pack);
     return directory ? directory.dataset.offlineDirectory + "?theme=" + themeSlug(pack) : libraryPath;
   }
@@ -400,7 +476,8 @@
       }
       return { route: path };
     }
-    const pack = packs.find(entry => entry.paths.includes(path));
+    const pack = packs.find(entry => entry.testUrl === path || entry.paths.includes(path));
+    if (pack?.testUrl === path) return { id: pack.id };
     if (pack) return { id: pack.id, index: pack.paths.indexOf(path) };
     return undefined;
   }
@@ -411,8 +488,9 @@
     if (catalogue) return null;
     const state = resolve(new URL(location.href));
     if (state !== undefined) return state;
-    // Keep a direct subject URL until the protected index can resolve it.
-    if (store?.exists && !store.index && location.pathname.startsWith(expressionPath)) {
+    // Keep a direct study URL until the protected index can resolve it.
+    if (store?.exists && !store.index && (location.pathname.startsWith(expressionPath) ||
+        location.pathname.startsWith(comprehensionPath))) {
       return { route: location.pathname };
     }
     connection.notify("Cette page n’est pas téléchargée. Ouvrez-la avec une connexion Internet.");
@@ -424,20 +502,21 @@
       link.classList.toggle("is-active", link.pathname === path);
     });
     const themes = panel.querySelector("[data-offline-themes]");
+    const template = panel.querySelector("template") || main.querySelector("[data-offline-destination]");
     themes.replaceChildren();
     for (const pack of Object.values(store?.index?.packs || {})) {
       if (directoryFor(pack) !== panel) continue;
-      const link = main.querySelector("[data-offline-destination]").content.firstElementChild.cloneNode(true);
+      const link = template.content.firstElementChild.cloneNode(true);
       link.href = destination(pack);
       link.querySelector("strong").textContent = pack.label;
-      link.querySelector(".home-destination__copy span").textContent =
-        pack.paths.length + (pack.paths.length === 1 ? " fiche" : " fiches");
+      link.querySelector(".home-destination__copy span").textContent = itemCount(pack);
       themes.append(link);
     }
     if (!themes.childElementCount) {
       const hint = document.createElement("p");
       hint.className = "muted";
-      hint.textContent = "Aucun thème de cette tâche n’est téléchargé sur cet appareil.";
+      hint.textContent = path.startsWith(comprehensionPath) ? "Aucun test téléchargé sur cet appareil." :
+        "Aucun thème de cette tâche n’est téléchargé sur cet appareil.";
       themes.append(hint);
     }
   }
@@ -465,7 +544,8 @@
       if (active) link.setAttribute("aria-current", "page");
       else link.removeAttribute("aria-current");
     });
-    document.title = (area === "home" ? "Accueil" : area === "expression" ? "Expression" : "Mes téléchargements") + " · Heureux";
+    const labels = { home: "Accueil", expression: "Expression", comprehension: "Compréhension" };
+    document.title = (labels[area] || "Mes téléchargements") + " · Heureux";
   }
 
   async function navigate(state, mode = "push") {
@@ -492,6 +572,8 @@
           current = pack;
         }
         title.textContent = pack.label;
+        find("area").textContent = pack.testUrl ? "Compréhension" : "Expression";
+        find("area").href = pack.testUrl ? comprehensionPath : expressionPath;
         find("task-link").textContent = pack.task;
         find("task-link").href = directoryFor(pack)?.dataset.offlineDirectory || libraryPath;
         find("context").hidden = false;
@@ -526,7 +608,8 @@
       }
       if (generation !== token) return;
       if (catalogue) path = libraryPath;
-      setArea(path === "/" ? "home" : path.startsWith(expressionPath) ? "expression" : "");
+      setArea(path === "/" ? "home" : path.startsWith(expressionPath) ? "expression" :
+        path.startsWith(comprehensionPath) ? "comprehension" : "");
       if (mode === "push") history.pushState({ offline: state }, "", path);
       if (mode === "replace") history.replaceState({ offline: state }, "", state?.route === location.pathname ? location.href : path);
       heading.tabIndex = -1;
@@ -694,6 +777,7 @@
   resumeButtons.forEach(button => { button.onclick = () => navigate(lastPage()); });
   find("home").onclick = () => navigate(null, "replace");
   find("list").onclick = () => navigate({ id: current.id }, "replace");
+  find("review").onclick = () => navigate({ id: current.id, index: items.findIndex(item => item.review) });
   find("get-audio").onclick = () => connection.notify(
     "Cet audio n’est pas téléchargé. Une connexion Internet est nécessaire pour le récupérer ou le créer avec ElevenLabs."
   );
@@ -704,22 +788,21 @@
   find("deduplicate").onchange = showContents;
   find("prev").onclick = () => turn(-1);
   find("next").onclick = () => turn(1);
-  if (!catalogue) {
-    document.addEventListener("click", function (event) {
-      const link = event.target.closest("a[href]");
-      if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey ||
-          event.shiftKey || event.altKey || link.origin !== location.origin || connection.online) return;
-      if (link.hasAttribute("data-offline-retry") && navigator.onLine) return;
-      if (link.getAttribute("href").startsWith("#")) return;
-      event.preventDefault();
-      const state = resolve(new URL(link.href));
-      if (state === undefined || link.hasAttribute("data-offline-retry")) {
-        connection.notify("Cet espace nécessite une connexion Internet.");
-      } else {
-        navigate(state);
-      }
-    }, true);
-  }
+  document.addEventListener("click", function (event) {
+    const link = event.target.closest("a[href]");
+    if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey ||
+        event.shiftKey || event.altKey || link.origin !== location.origin || link.protocol === "blob:") return;
+    if ((catalogue || connection.online) && !link.closest("[data-offline-page] .co-review")) return;
+    if (link.hasAttribute("data-offline-retry") && navigator.onLine) return;
+    if (link.getAttribute("href").startsWith("#")) return;
+    event.preventDefault();
+    const state = resolve(new URL(link.href));
+    if (state === undefined || link.hasAttribute("data-offline-retry")) {
+      connection.notify("Cet espace nécessite une connexion Internet.");
+    } else {
+      navigate(state);
+    }
+  }, true);
   window.addEventListener("popstate", () => navigate(initialState(), "back"));
   window.addEventListener("pagehide", release);
   window.addEventListener("pageshow", event => {

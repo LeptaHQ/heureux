@@ -5,21 +5,20 @@
   const player = document.querySelector("[data-co-autoplay] [data-co-audio-reader]");
   const play = player?.querySelector('[data-co-audio-target][aria-pressed="false"]:enabled');
   if (play && !player.hasAttribute("data-co-prepare")) {
-    let pending;
-    const schedule = () => {
-      window.clearTimeout(pending);
-      if (!document.hidden) pending = window.setTimeout(() => play.click(), 1000);
+    const start = () => {
+      if (document.hidden) document.addEventListener("visibilitychange", start, {once: true});
+      else play.click();
     };
     const cancel = () => {
-      window.clearTimeout(pending);
-      document.removeEventListener("visibilitychange", schedule);
+      document.removeEventListener("DOMContentLoaded", start);
+      document.removeEventListener("visibilitychange", start);
     };
     play.addEventListener("click", cancel, {once: true});
     form.addEventListener("submit", cancel, {once: true});
     document.addEventListener("heureux:speech-start", cancel, {once: true});
     window.addEventListener("pagehide", cancel, {once: true});
-    document.addEventListener("visibilitychange", schedule);
-    schedule();
+    // Player navigation can start playback at the saved speed before this handler.
+    document.addEventListener("DOMContentLoaded", start, {once: true});
   }
 
   function showCurrentQuestion() {

@@ -2013,9 +2013,9 @@
       message = "Une connexion Internet est nécessaire pour obtenir un nouvel audio.";
     } else if (control.matches("[data-translation-fallback], [data-translation-deepl]")) {
       message = "Une connexion Internet est nécessaire pour ouvrir ce traducteur.";
-    } else if (!localShell && control.matches("a[href]") && control.origin === location.origin &&
+    } else if (!localShell && control.matches("a[href]") && control.protocol !== "blob:" && control.origin === location.origin &&
                control.pathname !== location.pathname && control.pathname !== "/" &&
-               control.pathname !== badge.pathname && !control.pathname.startsWith("/expression/")) {
+               control.pathname !== badge.pathname && !/^\/(expression|comprehension)\//.test(control.pathname)) {
       message = "Cet espace nécessite une connexion Internet.";
     } else {
       return;

@@ -1,5 +1,4 @@
 {% extends "study/comprehension/co/base.html" %}
-{% load study_markdown %}
 {% block title %}Quick review · {{ test.title }} · Heureux{% endblock %}
 {% block listening %}
   <header class="co-heading">
@@ -9,26 +8,6 @@
     </a>
   </header>
   {% include "study/comprehension/partials/test_navigation.html" %}
-  <div class="co-review-layout">
-    <table class="co-review" lang="en" aria-label="Quick review">
-      <thead><tr><th scope="col">Question</th><th scope="col">{{ clue_label }}</th><th scope="col">Tip</th></tr></thead>
-      <tbody>
-        {% for question in questions %}
-          <tr id="q{{ question.number }}">
-            <th scope="row">
-              <a href="{% url test.study_route test.slug question.number %}?review=1">
-                <span>{{ question.number }} · {{ question.topic|markdown_inline }}</span>
-                {% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}
-              </a>
-            </th>
-            <td><span aria-hidden="true">{{ clue_label }}</span><div lang="fr">{{ question.clues|markdown_inline }}</div></td>
-            <td><span aria-hidden="true">Tip</span>{{ question.tip|markdown_inline }}</td>
-          </tr>
-        {% empty %}
-          <tr><td colspan="3" lang="fr">Aucune question disponible.</td></tr>
-        {% endfor %}
-      </tbody>
-    </table>
-  </div>
+  {% include "study/comprehension/co/partials/quick_review.html" %}
   {% include "study/comprehension/partials/test_navigation.html" with bottom=True %}
 {% endblock %}

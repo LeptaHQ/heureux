@@ -9,7 +9,6 @@
   if (!content && !listening && !library) return;
 
   var nav = document.querySelector("header.nav");
-  var session = listening && listening.querySelector(".co-session");
   var interactive = "a, button, input, select, textarea, label, summary, nav, .nav, .co-position--exam, [contenteditable], " +
     "[role='button'], [role='dialog'], [role='toolbar'], [data-eo3-player], [data-narrator], .user-highlight";
   var overlay = "dialog[open], [data-nav-more][open], [data-eo3-speed-toggle][aria-expanded='true'], " +
@@ -66,9 +65,10 @@
     turn(event.key === "PageDown" ? 1 : -1);
   });
 
-  if (listening) {
+  if (listening || library) {
+    var session = library || listening.querySelector(".co-session");
     if (session) {
-      // Preparing a recording replaces the player, not the surrounding session.
+      // The player can change when a recording is prepared or a download is opened.
       var resize = new ResizeObserver(function () {
         var bar = session.querySelector(".co-position--exam, [data-co-audio-reader]");
         root.style.setProperty("--co-nav-height", nav.offsetHeight + "px");
@@ -84,7 +84,7 @@
         event.target.scrollIntoView({ block: "nearest" });
       }
     }, true);
-    return;
+    if (!library) return;
   }
 
   var positionKey;
@@ -156,10 +156,11 @@
   if (library) {
     document.addEventListener("heureux:reading-page", function (event) {
       save();
-      tap = content = paragraphs = null;
+      tap = content = listening = paragraphs = null;
       if (!event.detail) return;
+      listening = library.querySelector(".co");
       content = library.querySelector(".detail-grid > .answer-columns");
-      track(main.dataset.offlineUnlocked, "offline:" + event.detail.path);
+      if (content) track(main.dataset.offlineUnlocked, "offline:" + event.detail.path);
       window.scrollTo(0, 0);
       requestAnimationFrame(resume);
     });

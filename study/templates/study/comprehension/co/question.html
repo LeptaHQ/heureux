@@ -24,7 +24,9 @@
           <strong>Questions</strong>
           <progress value="{{ answered_count }}" max="{{ total_questions }}" aria-label="Questions terminées"></progress>
           <span>{{ answered_count }} / {{ total_questions }}</span>
-          <a class="co-exit" href="{% url test.detail_route test.slug %}">Retour au test</a>
+          <a class="co-exit link-with-icon" href="{% url test.detail_route test.slug %}">
+            {% include "study/shared/partials/ui_icon.html" with name="arrow-left" only %} Retour au test
+          </a>
         </div>
         {% endif %}
         <div class="co-map">
@@ -90,25 +92,7 @@
         <div class="co-pending">
           <form method="post" class="co-answer">
             {% csrf_token %}
-            <div class="co-choices{% if question.listening.spoken_choices %} co-choices--spoken{% endif %}" role="group" aria-label="Choisir une réponse pour la valider">
-              {% for choice in choices %}
-                <button class="co-choice" type="submit" name="choice" value="{{ choice.id }}">
-                  <span class="co-letter">{{ choice.letter }}</span>
-                  {% if not question.listening.spoken_choices %}<span>{{ choice.text_fr }}</span>{% endif %}
-                </button>
-              {% endfor %}
-            </div>
-            <p class="ce-answer-error" role="alert"{% if not answer_error %} hidden{% endif %}>{{ answer_error }}</p>
-            <div class="co-reveal">
-              <button class="btn" type="submit" name="action" value="reveal">
-                {% include "study/shared/partials/ui_icon.html" with name="eye" only %} Voir la réponse
-              </button>
-              {% if listening %}
-                <button class="btn hidden" type="button" aria-controls="co-transcript">
-                  {% include "study/shared/partials/ui_icon.html" with name="file-text" only %} Voir la transcription
-                </button>
-              {% endif %}
-            </div>
+            {% include "study/comprehension/co/partials/answer_controls.html" %}
           </form>
           {% if listening %}
             <div class="co-notebook" id="co-transcript">
@@ -123,5 +107,5 @@
 {% endblock %}
 {% block scripts %}
   {{ block.super }}
-  <script src="{% static 'study/js/comprehension/listening.js' %}?v=11"></script>
+  <script src="{% static 'study/js/comprehension/listening.js' %}?v=12"></script>
 {% endblock %}

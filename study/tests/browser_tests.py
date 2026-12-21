@@ -606,6 +606,52 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(self.page).to_have_url(self.live_server_url + "/")
         expect(self.page.locator(".home-page")).to_be_visible()
 
+    def test_offline_reading_keeps_documents_private_and_reveals_evidence_without_a_score(self):
+        test = next(t for t in content.load_comprehension_tests() if t.slug == "ce-test-1")
+        Command()._import_comprehension_tests([replace(test, questions=test.questions[:2], expected_question_count=2)])
+        self.open_offline_library()
+        self.page.get_by_role("button", name="Télécharger Test 1", exact=True).click()
+        expect(self.page.locator(".offline-entry .offline-open")).to_contain_text("2 questions", timeout=20000)
+        self.assertFalse(self.page.evaluate("""async () => {
+          for (const name of await caches.keys()) {
+            const requests = await (await caches.open(name)).keys();
+            if (requests.some(r => r.url.includes("/images/ce/") || r.url.includes("/hors-ligne/"))) return true;
+          }
+          return false;
+        }"""))
+        self.page.evaluate("localStorage.setItem('theme', 'reader-dark')")
+        self.context.set_offline(True)
+        self.context.clear_cookies()
+        self.page.goto(self.live_server_url + "/")
+        self.page.locator('[data-home-destination="comprehension"]').tap()
+        self.page.locator(".comprehension-hub .home-destination--ce").tap()
+        self.page.locator("[data-offline-themes] a").tap()
+        contents = self.page.locator("[data-offline-contents] button")
+        expect(contents).to_have_count(2)
+        contents.first.tap()
+        card = self.page.locator(".ce-reading-card")
+        expect(card).to_have_attribute("href", re.compile("^blob:"))
+        expect(card.locator("img")).not_to_have_js_property("naturalWidth", 0)
+        expect(card.locator("svg")).to_have_count(0)
+        expect(self.page.locator(".co-feedback")).to_have_count(0)
+        self.page.locator("button.co-choice").first.tap()
+        expect(card.locator("svg")).to_be_visible()
+        expect(self.page.locator(".co-verdict")).to_contain_text("Votre choix : A · Bonne réponse : D")
+        expect(self.page.locator(".co-why")).to_contain_text("Pourquoi pas A ?")
+        self.page.get_by_role("button", name="Question suivante").tap()
+        self.page.get_by_role("button", name="Voir la réponse").tap()
+        expect(self.page.locator(".co-verdict")).to_contain_text("Réponse consultée · A")
+        self.page.get_by_role("button", name="Sommaire").tap()
+        self.page.get_by_role("button", name="Quick review").tap()
+        expect(self.page.locator(".co-review tbody tr")).to_have_count(2)
+        self.page.locator(".co-review a").last.tap()
+        expect(self.page.locator("[data-offline-counter]")).to_have_text("2 / 2")
+        self.page.reload()
+        self.page.locator("button.co-choice").first.tap()
+        expect(self.page.locator(".co-verdict > strong")).to_have_text("Bonne réponse : A")
+        self.assert_no_horizontal_overflow()
+        self.assertFalse(self.user.comprehension_attempts.exists())
+
     def test_offline_local_code_is_optional_and_lock_revokes_remembered_access(self):
         sujet = factories.make_writing_sujet()
         self.open_offline_library(protected=True)
@@ -6114,7 +6160,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         choices.get_by_role("button", name="Liseuse sombre").tap()
         expect(selected).to_have_accessible_name("Liseuse sombre")
         expect(selected.locator('[data-icon="book-moon"]')).to_be_visible()
-        expect(selected).not_to_have_css("box-shadow", "none")
+        expect(selected).to_have_css("box-shadow", "none")
+        expect(selected).to_have_css("background-color", "rgb(255, 255, 255)")
         expect(self.page.get_by_role("button", name="Réglages de lecture")).to_be_visible()
         self.assertTrue(self.page.locator(".display-controls [aria-pressed]").evaluate_all("""buttons =>
           buttons.every(button => {
@@ -16414,10 +16461,11 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         )
         correct_choice.focus()
         correct_choice.press("Enter")
-        self.page.get_by_role("link", name="Voir mes résultats").wait_for()
+        results = self.page.get_by_role("link", name="Voir mes résultats")
+        expect(results.locator('[data-icon="eye"]')).to_be_visible()
         self.assert_no_horizontal_overflow()
 
-        self.page.get_by_role("link", name="Voir mes résultats").click()
+        results.click()
         self.page.get_by_role("heading", name="Correction détaillée").wait_for()
         self.page.get_by_text("Tentative terminée").wait_for()
         results_checkbox = self.page.locator(
@@ -16516,6 +16564,33 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             image = card.locator("img").bounding_box()
             self.assertEqual(image, card.locator("svg").bounding_box())
             self.assert_no_horizontal_overflow()
+        self.page.get_by_role("link", name="Retour au test").click()
+        self.page.locator(".co-cover").get_by_role("button", name="Continuer").click()
+        expect(self.page.locator("h1")).to_have_text("Question 2")
+        self.assertEqual(self.user.comprehension_attempts.get().answered_count, 1)
+
+    def test_reading_header_resumes_the_last_paused_practice_but_not_reset_history(self):
+        test = factories.make_comprehension_test()
+        for count in (1, 2):
+            latest = factories.make_comprehension_attempt(
+                user=self.user, test=test, answered_questions=count, status=ComprehensionAttemptStatus.ABANDONED,
+            )
+        factories.make_comprehension_attempt(
+            user=self.user, test=test, answered_questions=3, status=ComprehensionAttemptStatus.COMPLETED,
+        )
+        detail = self.live_server_url + reverse("study:comprehension_test", args=[test.slug])
+        self.page.goto(detail)
+        cover = self.page.locator(".co-cover")
+        cover.get_by_role("button", name="Continuer").click()
+        expect(self.page).to_have_url(self.live_server_url + reverse(
+            "study:comprehension_question", args=[test.slug, latest.pk, 3],
+        ))
+        self.page.goto(self.live_server_url + reverse("study:comprehension_overview"))
+        batch = self.page.locator("[data-comprehension-batch-group]").first
+        batch.locator(":scope > summary").click()
+        batch.get_by_role("button", name="Remettre ce test à commencer").click()
+        batch.get_by_role("link", name="Découvrir le test").click()
+        expect(cover.get_by_role("button", name="Nouvelle pratique")).to_be_visible()
 
     def test_reading_simulation_keeps_one_clock_and_saves_the_current_answer_at_zero(self):
         fixture = next(t for t in content.load_comprehension_tests() if t.slug == "ce-test-1")
@@ -16812,6 +16887,9 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.reload()
         expect(self.page.locator(".ce-results-hero")).to_contain_text("Simulation terminée")
         expect(self.page.locator(".ce-results-hero")).to_contain_text("39 sans réponse")
+        expect(self.page.locator(".ce-results-hero .home-destination").first).to_have_attribute(
+            "href", reverse("study:listening_simulation"),
+        )
         self.page.get_by_role("link", name="Refaire la simulation").click()
         expect(self.page).to_have_url(setup)
         expect(self.page.locator(".lv-saved li")).to_have_count(1)
@@ -16822,15 +16900,15 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         **AUDIO_SETTINGS, FRENCH_AUDIO_ENABLED=True, FRENCH_AUDIO_GENERATION_ENABLED=True,
         FRENCH_AUDIO_CHARACTER_BUDGET=10000,
     )
-    def test_listening_test_header_starts_a_new_practice_beside_simulation(self):
+    def test_listening_test_header_continues_the_current_practice_beside_simulation(self):
         fixture = next(t for t in content.load_comprehension_tests() if t.slug == "co-test-1")
         Command()._import_comprehension_tests([fixture])
         test = ComprehensionTest.objects.get(slug=fixture.slug)
-        factories.make_comprehension_attempt(user=self.user, test=test, answered_questions=2)
+        attempt = factories.make_comprehension_attempt(user=self.user, test=test, answered_questions=2)
         self.page.set_viewport_size({"width": 1280, "height": 844})
         self.page.goto(self.live_server_url + reverse("study:comprehension_oral_test", args=[test.slug]))
         cover = self.page.locator(".co-cover")
-        practice = cover.get_by_role("button", name="Nouvelle pratique")
+        practice = cover.get_by_role("button", name="Continuer")
         simulation = cover.get_by_role("link", name="Simulation")
         expect(simulation).to_have_attribute("href", reverse("study:listening_simulation", query={"test": test.slug}))
         expect(cover.get_by_label("Recommencer l’entraînement")).to_have_count(0)
@@ -16851,7 +16929,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             self.assertAlmostEqual(status["x"] + status["width"], header["x"] + header["width"], delta=1)
             self.assert_no_horizontal_overflow()
         practice.click()
-        expect(self.page.locator("h1")).to_have_text("Question 1")
+        expect(self.page.locator("h1")).to_have_text("Question 3")
+        self.assertEqual(test.attempts.get(), attempt)
 
     def test_listening_test_skips_empty_highlight_fetch_but_restores_a_new_selection(self):
         test = factories.make_comprehension_test(mode=ComprehensionMode.ORALE)
@@ -16868,9 +16947,12 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
 
     def test_listening_history_resumes_and_confirms_deletion_of_one_practice(self):
         test = factories.make_comprehension_test(mode=ComprehensionMode.ORALE, question_count=39)
-        first = factories.make_comprehension_attempt(user=self.user, test=test, answered_questions=2)
+        first = factories.make_comprehension_attempt(
+            user=self.user, test=test, answered_questions=2, status=ComprehensionAttemptStatus.ABANDONED,
+        )
+        factories.make_comprehension_attempt(user=self.user, test=test)
         self.page.goto(self.live_server_url + reverse("study:comprehension_oral_test", args=[test.slug]))
-        self.page.get_by_role("button", name="Nouvelle pratique").click()
+        self.page.locator(".co-cover").get_by_role("button", name="Continuer").click()
         expect(self.page.locator("h1")).to_have_text("Question 1")
         self.page.get_by_role("link", name="Retour au test").click()
         sessions = self.page.locator(".lv-saved li")
@@ -18306,6 +18388,52 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             Annotation.objects.filter(pk=int(visible_id)).exists()
         )
 
+    def test_comprehension_lists_pair_tables_by_test_and_keep_errors_when_unmarked(self):
+        Command()._import_comprehension_tests([
+            replace(test, questions=test.questions[:1], expected_question_count=1)
+            for test in content.load_comprehension_tests() if test.number in (1, 2)
+        ])
+        for test in ComprehensionTest.objects.all():
+            question = test.questions.get()
+            attempt = test.attempts.create(user=self.user, status=ComprehensionAttemptStatus.COMPLETED, total_questions=1)
+            attempt.answers.create(
+                question=question, selected_choice=question.choices.filter(is_correct=False).first(), is_correct=False,
+            )
+            ComprehensionQuestionStudy.objects.create(user=self.user, question=question)
+
+        for route, label, theme in (
+            ("comprehension", "Questions à étudier", "reader"),
+            ("comprehension_oral", "Questions à refaire", "reader-dark"),
+        ):
+            with self.subTest(route=route):
+                self.page.evaluate("theme => localStorage.setItem('theme', theme)", theme)
+                self.page.goto(self.live_server_url + reverse(f"study:{route}_overview"))
+                tables = self.page.locator(".co-index-grid table")
+                for link in (label, "Mes erreurs"):
+                    self.page.get_by_role("link", name=link).click()
+                    back = self.page.get_by_role("link", name="Retour aux tests")
+                    expect(back.locator('[data-icon="arrow-left"]')).to_be_visible()
+                    expect(tables).to_have_count(2)
+                    expect(tables.locator("caption h2")).to_have_text(["Test 1", "Test 2"])
+                    expect(tables.locator("tbody th a[aria-describedby]")).to_have_count(2)
+                    for width in (1280, 320):
+                        self.page.set_viewport_size({"width": width, "height": 844})
+                        self.assert_no_horizontal_overflow()
+                        self.assertLess(tables.first.locator("caption").bounding_box()["height"], 56)
+                        left, right = tables.first.bounding_box(), tables.last.bounding_box()
+                        if width == 1280:
+                            self.assertAlmostEqual(left["y"], right["y"], delta=1)
+                            self.assertLess(left["x"] + left["width"], right["x"])
+                        else:
+                            self.assertGreater(right["y"], left["y"] + left["height"])
+                marker = tables.first.get_by_role("button")
+                self.click_subject_marker(marker)
+                expect(marker).to_have_attribute("aria-pressed", "false")
+                expect(tables).to_have_count(2)
+                self.page.get_by_role("link", name=label).click()
+                expect(tables).to_have_count(1)
+                expect(tables.locator("caption h2")).to_have_text("Test 2")
+
     def test_written_question_study_marker_syncs_across_surfaces(self):
         self.disable_service_worker()
         test = factories.make_comprehension_test(number=1, question_count=3)
@@ -18481,6 +18609,9 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(self.page.locator(".co-verdict")).to_contain_text("Bonne réponse : A")
         self.page.get_by_role("link", name="Voir mes résultats").click()
         self.page.get_by_role("heading", name=test.title).wait_for()
+        expect(self.page.locator(".ce-results-hero .home-destination").first).to_have_attribute(
+            "href", reverse("study:comprehension_oral_overview"),
+        )
         self.assertIn(
             "is-to-study",
             self.page.locator(

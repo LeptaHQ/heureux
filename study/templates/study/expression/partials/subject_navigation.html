@@ -18,7 +18,10 @@ use their label as-is. Labels and actions default to the subject wording.
   </div>
 
   {% if return_link %}
-  <a class="btn" href="{{ return_link.url }}">{{ return_link.label }}</a>
+  <a class="btn" href="{{ return_link.url }}">
+    {% include "study/shared/partials/ui_icon.html" with name=return_link.icon|default:"arrow-left" only %}
+    {{ return_link.label }}
+  </a>
   {% elif choices %}
   <div class="prompt-nav__picker">
     <label class="sr-only" for="prompt-select-{% if bottom %}bottom{% else %}top{% endif %}">{{ picker_label|default:"Choisir un sujet dans ce thème" }}</label>

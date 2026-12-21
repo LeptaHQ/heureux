@@ -1,6 +1,6 @@
 <section class="offline-library" data-offline-library="{% url 'study:offline_library' %}" hidden aria-labelledby="offline-title">
   <nav class="task-context" aria-label="Fil d’Ariane" data-offline-context hidden>
-    <a href="{% url 'study:expression' %}">Expression</a>
+    <a data-offline-area></a>
     <span aria-hidden="true">›</span>
     <a data-offline-task-link></a>
     <span data-offline-contents-link>
@@ -52,9 +52,9 @@
       </div>
       <div class="offline-row" data-offline-downloads>
         <button class="btn btn--primary" data-offline-all type="button">
-          {% include "study/shared/partials/ui_icon.html" with name="download" only %} Télécharger tous les sujets
+          {% include "study/shared/partials/ui_icon.html" with name="download" only %} Tout télécharger
         </button>
-        <label><input type="checkbox" data-offline-audio-option> Inclure les audios disponibles (EE2, EO3)</label>
+        <label><input type="checkbox" data-offline-audio-option> Inclure les audios disponibles</label>
       </div>
       <details data-offline-storage>
         <summary>Gérer le stockage</summary>
@@ -75,12 +75,15 @@
       <button class="btn" type="button" data-offline-home>
         {% include "study/shared/partials/ui_icon.html" with name="arrow-left" only %} Mes téléchargements
       </button>
+      <button class="btn" type="button" data-offline-review hidden>
+        {% include "study/shared/partials/ui_icon.html" with name="book-open" only %} Quick review
+      </button>
       <label><input type="checkbox" checked data-offline-deduplicate> Dédupliquer</label>
     </div>
     <ol class="card offline-contents" data-offline-contents></ol>
   </div>
   <div data-offline-reading hidden>
-    <nav class="prompt-nav prompt-nav--subject" aria-label="Navigation entre les sujets">
+    <nav class="prompt-nav prompt-nav--subject" data-offline-navigation aria-label="Navigation entre les sujets">
       <button class="prompt-nav__link prompt-nav__link--previous" type="button" aria-label="Sujet précédent" data-offline-prev>
         {% include "study/shared/partials/ui_icon.html" with name="arrow-left" only %}
       </button>

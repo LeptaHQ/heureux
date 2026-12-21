@@ -1,8 +1,12 @@
 {% extends "base.html" %}
-{% block title %}Questions {{ bookmark.label }} · {{ mode_title }} · Heureux{% endblock %}
+{% load static %}
+{% block page_styles %}
+  <link rel="stylesheet" href="{% static 'study/css/listening.css' %}?v=35">
+{% endblock %}
+{% block title %}{{ list_title }} · {{ mode_title }} · Heureux{% endblock %}
 
 {% block content %}
-<div class="ce-shell ce-study-library co">
+<div class="ce-shell co">
   <nav class="ce-breadcrumb" aria-label="Fil d’Ariane">
     <a href="{% url 'study:dashboard' %}">Accueil</a>
     <span aria-hidden="true">›</span>
@@ -10,82 +14,95 @@
     <span aria-hidden="true">›</span>
     <a href="{% url overview_route %}">{{ mode_title }}</a>
     <span aria-hidden="true">›</span>
-    <span>Questions {{ bookmark.label }}</span>
+    <span aria-current="page">{{ list_title }}</span>
   </nav>
 
-  <header class="ce-library-hero">
-    <div class="ce-library-hero__copy">
-      <h1>Questions {{ bookmark.label }}</h1>
-      {% if groups %}<p class="ce-study-library__intro">Retirer un test ne supprime pas vos marques individuelles.</p>{% endif %}
-      <div class="ce-library-hero__actions">
-        <a class="btn" href="{% url overview_route %}">Retour aux tests</a>
-      </div>
+  <header class="co-heading">
+    <div>
+      <h1>{{ list_title }}</h1>
+      <small class="muted">
+        {% if errors %}
+          {{ error_count }} question{{ error_count|pluralize }}
+        {% else %}
+          <span data-question-study-mode-count="{{ mode }}">{{ marked_count }}</span> question{{ marked_count|pluralize }}
+        {% endif %}
+        · {{ groups|length }} test{{ groups|length|pluralize }}
+      </small>
     </div>
-    <div class="ce-library-hero__metrics" aria-label="Questions marquées {{ bookmark.label }}">
-      <div>
-        <strong data-question-study-mode-count="{{ mode }}">{{ marked_count }}</strong>
-        <span>questions {{ bookmark.label }}</span>
-      </div>
-      <div>
-        <strong>{{ groups|length }}</strong>
-        <span>test{{ groups|length|pluralize }} concerné{{ groups|length|pluralize }}</span>
-      </div>
+    <div class="co-actions">
+      <a class="btn" href="{% url other_list_route %}">
+        {% if errors %}
+          {% include "study/shared/partials/ui_icon.html" with name="bookmark" only %} Questions {{ bookmark.label }}
+        {% else %}
+          {% include "study/shared/partials/ui_icon.html" with name="target" only %} Mes erreurs
+        {% endif %}
+      </a>
+      {% if groups %}
+        <a class="btn" href="{% url overview_route %}">
+          {% include "study/shared/partials/ui_icon.html" with name="arrow-left" only %} Retour aux tests
+        </a>
+      {% endif %}
     </div>
   </header>
 
   {% if groups %}
-    <div class="ce-study-library__groups">
+    <div class="co-index-grid ce-study-library">
       {% for group in groups %}
-        <section class="ce-study-library__group" aria-labelledby="study-group-{{ group.test.pk }}">
-          <div class="ce-section-heading">
-            <div>
+        <table class="co-index" aria-labelledby="study-group-{{ group.test.pk }}">
+          <caption>
+            <div class="co-heading">
               <h2 id="study-group-{{ group.test.pk }}">
                 {% if group.test_url %}
-                  <a href="{{ group.test_url }}">{{ group.test.title }}</a>
+                  <a href="{{ group.test_url }}">{{ group.test.title }} {% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</a>
                 {% else %}
                   {{ group.test.title }}
                 {% endif %}
               </h2>
+              <small class="muted">{{ group.items|length }} question{{ group.items|length|pluralize }}</small>
             </div>
-            <p>{{ group.items|length }} question{{ group.items|length|pluralize }}</p>
-          </div>
-          {% if not group.is_available %}
-            <p class="ce-archive-notice">Ce test n’est plus disponible. Vos marques sont conservées, mais ces questions ne peuvent pas être ouvertes.</p>
-          {% endif %}
-
-          <div class="qlist ce-study-library__list">
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Question</th>
+              <th scope="col">{% if errors %}Erreurs{% else %}Ajout{% endif %}</th>
+              <th scope="col">{{ bookmark.label|capfirst }}</th>
+            </tr>
+          </thead>
+          <tbody>
             {% for item in group.items %}
-              <article class="qrow ce-study-library__row{% if item.is_available %} comprehension-progress-row{% endif %} is-to-study" data-question-study-row="{{ item.question.pk }}">
-                <span class="qrow__text">
-                  <strong>Question {{ item.question.number }}</strong>
-                  <span class="ce-study-library__meta">
-                    <span>Marquée le {{ item.created_at|date:"j M Y" }}</span>
-                    {% if not item.is_available %}<span class="ce-study-library__unavailable">Indisponible</span>{% endif %}
-                  </span>
-                </span>
-                <span class="qrow__meta qrow__meta--state">
-                  {% include "study/comprehension/partials/comprehension_question_study_form.html" with csrf_token=csrf_token marker=item.study_marker next_url=request.get_full_path variant="list" show_text=True only %}
-                  {% if item.is_available %}
-                    <span class="ce-study-question-row__open" aria-hidden="true">Étudier {% include "study/shared/partials/ui_icon.html" with name="arrow-right" only %}</span>
+              <tr class="co-track ce-study-library__row{% if item.is_to_study %} is-to-study{% endif %}" data-question-study-row="{{ item.question.pk }}">
+                {% include "study/comprehension/co/partials/index_question.html" with item=item listening=listening list_test=group.test only %}
+                <td>
+                  {% if errors %}
+                    {{ item.question.error_count }}
+                  {% else %}
+                    <time datetime="{{ item.question.bookmarked_at|date:'Y-m-d' }}">{{ item.question.bookmarked_at|date:"j M Y" }}</time>
                   {% endif %}
-                </span>
-                {% if item.is_available %}
-                  <a class="comprehension-row-hit-area" href="{{ item.study_url }}">
-                    <span class="sr-only">Étudier la question {{ item.question.number }}</span>
-                  </a>
-                {% endif %}
-              </article>
+                </td>
+                <td>
+                  <div class="t1-table__actions">
+                    {% include "study/comprehension/partials/comprehension_question_study_form.html" with csrf_token=csrf_token marker=item.study_marker next_url=request.get_full_path variant=errors|yesno:"row,list" only %}
+                  </div>
+                </td>
+              </tr>
             {% endfor %}
-          </div>
-        </section>
+          </tbody>
+        </table>
       {% endfor %}
     </div>
   {% else %}
     <div class="done-state done-state--plain">
       <div class="done-state__icon done-state__icon--success">{% include "study/shared/partials/ui_icon.html" with name="check" only %}</div>
-      <h2>Aucune question {{ bookmark.label }}</h2>
-      <p>Sur une question, choisissez « {{ bookmark.add }} » : elle apparaîtra ici pour vos révisions.</p>
-      <a class="btn btn--primary" href="{% url overview_route %}">Ouvrir les tests de {{ mode_title|lower }}</a>
+      {% if errors %}
+        <h2>Aucune erreur pour le moment</h2>
+        <p>Chaque question apparaît ici dès votre première réponse incorrecte.</p>
+      {% else %}
+        <h2>Aucune question {{ bookmark.label }}</h2>
+        <p>Sur une question, choisissez « {{ bookmark.add }} » : elle apparaîtra ici pour vos révisions.</p>
+      {% endif %}
+      <a class="btn btn--primary" href="{% url overview_route %}">
+        {% include "study/shared/partials/ui_icon.html" with name="arrow-left" only %} Ouvrir les tests de {{ mode_title|lower }}
+      </a>
     </div>
   {% endif %}
 </div>

@@ -1,0 +1,30 @@
+<div class="co-session">
+  <article class="co-sheet">
+    <header class="co-heading">
+      <h2 tabindex="-1">Question {{ question.number }}</h2>
+      <span class="eyebrow">Sans score</span>
+    </header>
+    {% if listening %}
+      {% include "study/comprehension/co/partials/recording.html" with player_id="co-question-player" %}
+      {% if listening_audio %}
+        <template data-offline-voice>
+          {% include "study/audio/partials/timed_player.html" with device=question choices=choices player_id="co-question-player" only %}
+        </template>
+      {% endif %}
+    {% else %}
+      {% include "study/comprehension/ce/card.html" with question=question only %}
+    {% endif %}
+    <div class="co-pending">
+      <div class="co-answer">{% include "study/comprehension/co/partials/answer_controls.html" with offline=True %}</div>
+      {% if listening %}
+        <div class="co-notebook">{% include "study/comprehension/co/partials/transcript.html" %}</div>
+      {% endif %}
+    </div>
+    <template data-offline-correction="{{ notebook.title }}">
+      {% if question.reading.image %}
+        {% include "study/comprehension/ce/card.html" with question=question review=True only %}
+      {% endif %}
+      {% include "study/comprehension/co/partials/correction.html" with offline=True %}
+    </template>
+  </article>
+</div>

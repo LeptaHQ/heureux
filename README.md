@@ -820,7 +820,8 @@ before each new recording. Different tests can run in parallel. Stopping,
 leaving the page or encountering an error stops further requests. A request
 already sent can still be billed.
 Check uncertain charges before restarting; the next click checks the cache
-again. Recordings are saved on Heureux, not as an offline download.
+again. This button saves recordings on Heureux. To keep a local copy, include
+available audio when downloading the test under **Hors ligne**.
 Once every recording is up to date, a headphones icon with a check mark
 replaces the button. **Audios prêts** is a status, not a playback control.
 Open a question to listen. When preparation is unavailable or a simulation
@@ -840,6 +841,11 @@ individual questions. Removing the test keeps questions you bookmarked yourself.
 Neither action affects scores. **Remettre à commencer** ends the current practice
 attempt and clears practice progress and completion, keeping results and bookmarks.
 
+In both CE and CO, **Mes erreurs** lists each question once under its test,
+with the number of incorrect choices across saved practices and completed
+simulations. Skips and revealed answers do not count. Answering correctly
+later or removing a bookmark does not erase an earlier mistake.
+
 Listening practice and review default to **1.25×**. Learners can adjust the
 speed from the player’s speed menu. In practice and free listening,
 **Voir la transcription** expands **Transcription et traduction** without
@@ -851,15 +857,15 @@ ElevenLabs dialogue request. Older recordings without timestamps use estimated
 timing; they are not regenerated. Device voices without word boundaries
 always highlight the current sentence.
 
-**Pratique** starts or resumes an untimed attempt with replay and immediate
-correction. Starting another practice keeps the previous one in **Historique**.
-Resume any unfinished practice from there, open a completed attempt’s corrections,
+On CE and CO test pages, **Continuer** resumes the most recently updated
+unfinished practice. After a reset or when none remains, **Nouvelle pratique**
+starts an untimed attempt with immediate correction.
+From **Historique**, resume any unfinished practice, open a completed attempt’s corrections,
 or delete one session without changing bookmarks or manual completion.
 
-In practice and simulation, available audio starts one second after you open
-an unanswered question. Pressing Play first cancels the automatic start.
-If the browser blocks playback, tap Play. Autoplay never prepares a recording
-or opens a credit confirmation.
+In CO practice and simulation, available audio starts as soon as an unanswered
+question is visible. If the browser blocks playback, tap Play. Autoplay never
+prepares a recording or opens a credit confirmation.
 
 **Simulation** opens the selected test in **Simulation → Compréhension orale**,
 with a separate history. Only **Démarrer** starts the clock. The
@@ -1190,15 +1196,18 @@ On a shared device, choose **Protéger par un code local** and use a code
 different from your account PIN. If you already have a local code, you can
 enter it once and tick **Ouvrir sans code** to keep your existing downloads.
 
-Download a theme, a task or all six expression tasks. Each copy includes the
-current responses and any available Pistes, translations and writing formulation vocabulary.
-**Inclure les audios disponibles** adds existing EE2 and EO3 recordings without
-generating new audio or spending credits. Wait for **Téléchargement terminé**
-before disconnecting. An interrupted update keeps the previous copy of each
-unfinished theme.
+Download an expression theme or task, a CE or CO test, or use **Tout télécharger**.
+Expression copies include current responses and any available Pistes, translations
+and writing formulation vocabulary. Comprehension tests include the questions,
+images, corrections and **Quick review**. You can try answers offline without
+recording a score or changing **Mes erreurs**. **Inclure les audios disponibles**
+adds existing EE2, EO3 and CO recordings without spending credits. For missing
+CO recordings, a local French voice can read the question and spoken choices.
+Wait for **Téléchargement terminé** before disconnecting. An interrupted update
+keeps the previous copy of each unfinished download.
 
 Open Heureux as usual in the same browser or installed app. Follow
-**Expression** to a downloaded theme, open a saved subject link or choose
+**Expression** to a downloaded theme or **Compréhension** to a test, or choose
 **Reprendre** on the home page. No account sign-in is needed offline. Saved
 audio plays locally. Editing, saving notes or highlights, updating progress,
 simulations and getting new ElevenLabs audio need a connection. **Gérer le
@@ -1206,7 +1215,7 @@ stockage** lets you refresh downloads manually or automatically, remove audio
 or erase local copies without changing the account.
 
 The service worker caches only the public app shell and static assets. Each
-account’s index, pages and audio are encrypted separately in IndexedDB. The
+account’s index, pages, images and audio are encrypted separately in IndexedDB. The
 browser derives the library key from the local code (never sent to the server)
 or an account-specific value obtained during online activation. For automatic
 access, a non-exportable device key wraps the library key. Locking, signing

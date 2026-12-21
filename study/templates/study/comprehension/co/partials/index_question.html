@@ -1,0 +1,16 @@
+{% load study_markdown %}
+<th scope="row">
+  {% if item.study_url %}
+    <a href="{{ item.study_url }}"
+       aria-label="{% if list_test %}Étudier la question {{ item.question.number }} · {{ list_test.title }}{% else %}Question {{ item.question.number }}{% endif %}"
+       {% if item.question.topic %}aria-describedby="co-topic-{{ item.question.pk }}"{% endif %}>
+      {% include "study/shared/partials/ui_icon.html" with name=listening|yesno:"headphones,book-open" only %}
+      <strong>{{ item.question.number|stringformat:"02d" }}</strong>
+      {% if item.question.topic %}
+        <span lang="en" id="co-topic-{{ item.question.pk }}">{{ item.question.topic|markdown_inline }}</span>
+      {% endif %}
+    </a>
+  {% else %}
+    <span class="muted">Question {{ item.question.number }} · Indisponible</span>
+  {% endif %}
+</th>

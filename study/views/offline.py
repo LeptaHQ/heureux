@@ -1,4 +1,4 @@
-"""Read-only expression downloads. Never serialize the signed-in page or prepare audio."""
+"""Read-only study downloads. Never serialize the signed-in page or prepare audio."""
 
 import json
 
@@ -7,10 +7,13 @@ from django.contrib.auth.decorators import login_required
 from django.http import Http404, HttpResponse, JsonResponse
 from django.shortcuts import get_object_or_404, render
 from django.template.loader import get_template
+from django.templatetags.static import static
 from django.urls import reverse
+from django.utils import timezone
 from django.utils.crypto import salted_hmac
 from django.views.decorators.http import require_GET, require_safe
 
+from study.audio import listening
 from study.catalogue import loader, registry
 from study.db.querysets import published_writing_sujets
 from study.expression.ee import audio as writing_audio
@@ -30,9 +33,16 @@ from study.expression.eo.tache_3.languages import language_presentation
 from study.expression.eo.tache_3.prompt_notes import prompt_note_for_response
 from study.expression.eo.tache_3.responses import annotation_arguments, reviewed_model
 from study.expression.personalization import effective_response
-from study.models import PersonalQuestionResponse, PersonalTaskResponse, PersonalWritingResponse, Prompt, Task
+from study.models import (
+    ComprehensionMode, ComprehensionTest, PersonalQuestionResponse, PersonalTaskResponse,
+    PersonalWritingResponse, Prompt, Task,
+)
 from study.navigation.routing import prompt_detail_url, subject_representatives
 
+from .comprehension import (
+    COMPREHENSION_ROUTE_NAMES, _active_simulations, _prepare_comprehension_test,
+    _simulation_deadline, _test_questions,
+)
 from .dashboard import expression_paths
 from .library import _memory_sections
 
@@ -46,6 +56,11 @@ def shell(request):
         path["tasks"] = [{"task": task} for task in path["part"].tasks]
     return HttpResponse(get_template("offline.html").render({
         "offline_shell": True, "active_nav_area": "home", "paths": paths,
+        "comprehension": [
+            {"url": reverse(COMPREHENSION_ROUTE_NAMES[mode]["overview"]),
+             "title": f"Compréhension {label.lower()}", "listening": mode == ComprehensionMode.ORALE}
+            for mode, label in ComprehensionMode.choices
+        ],
     }))
 
 
@@ -88,6 +103,26 @@ def _entry(task, slug, label):
     }
 
 
+def _tests(user):
+    now = timezone.now()
+    locked = [
+        exam.test_id for exam in _active_simulations(user).select_related("test")
+        if _simulation_deadline(exam, exam.test.mode) > now
+    ]
+    return ComprehensionTest.objects.filter(
+        is_active=True, is_published=True, questions__is_active=True,
+    ).exclude(pk__in=locked).distinct()
+
+
+def _test_entry(test):
+    return {
+        "task": f"Compréhension {test.get_mode_display().lower()}", "label": test.title,
+        "url": reverse("study:offline_test", args=[test.slug]),
+        "testUrl": reverse(COMPREHENSION_ROUTE_NAMES[test.mode]["test"], args=[test.slug]),
+        "supportsAudio": test.mode == ComprehensionMode.ORALE and settings.FRENCH_AUDIO_ENABLED,
+    }
+
+
 @login_required
 @require_GET
 def library(request):
@@ -95,6 +130,7 @@ def library(request):
         _entry(task, slug, name)
         for task in _tasks() for slug, name in _themes(task).items()
     ]
+    catalogue.extend(_test_entry(test) for test in _tests(request.user))
     return render(request, "study/offline/library.html", {"offline_catalogue": catalogue})
 
 
@@ -108,6 +144,57 @@ def authorize_device(request):
         algorithm="sha256",
     ).hexdigest()
     return JsonResponse({"account": str(request.user.pk), "input": device_input})
+
+
+def _download(user, entry, items, tracks, **extra):
+    return JsonResponse({
+        **entry, "account": str(user.pk), "items": items, "tracks": list(tracks), **extra,
+    }, json_dumps_params={"ensure_ascii": False, "separators": (",", ":")})
+
+
+@login_required
+@require_GET
+def comprehension_test(request, test_slug):
+    test = _prepare_comprehension_test(get_object_or_404(_tests(request.user), slug=test_slug))
+    entry = _test_entry(test)
+    oral = test.mode == ComprehensionMode.ORALE
+    questions = list(_test_questions(test))
+    if not questions:
+        raise Http404
+    audio = entry["supportsAudio"] and request.GET.get("audio") == "1"
+    players = listening.players(questions) if audio else {}
+    template = get_template("study/offline/question.html")
+    items, tracks, images, review = [], [], {}, []
+    for question in questions:
+        choices = list(question.choices.all())
+        correct = next((choice for choice in choices if choice.is_correct), None)
+        if not correct:
+            raise Http404
+        notebook = question.listening if oral else question.reading
+        if notebook.get("image"):
+            images[static(notebook["image"])] = None
+        if notebook.get("topic"):
+            review.append({"number": question.number, **notebook})
+        player = players.get(question.pk, {})
+        if player.get("ready"):
+            tracks.append(player["url"])
+            player["offline_url"] = player["url"]
+        items.append({
+            "url": reverse(test.study_route, args=[test.slug, question.number]),
+            "title": notebook.get("topic") or f"Question {question.number}", "number": question.number,
+            "html": template.render({
+                "question": question, "choices": choices, "correct_choice": correct, "notebook": notebook,
+                "listening": oral, "listening_audio": player if player.get("ready") else None,
+            }),
+        })
+    if review:
+        items.append({
+            "url": reverse(test.review_route, args=[test.slug]), "title": "Quick review", "review": True,
+            "html": get_template("study/comprehension/co/partials/quick_review.html").render({
+                "test": test, "questions": review, "clue_label": "Listen for" if oral else "Look for",
+            }),
+        })
+    return _download(request.user, entry, items, tracks, images=list(images), questionCount=len(questions))
 
 
 def _interview(user, task):
@@ -292,6 +379,4 @@ def theme(request, part_slug, task_slug, theme_slug):
             # No request context: shared partials must not issue speech grants.
             "html": template.render(page),
         })
-    return JsonResponse({
-        **entry, "account": str(request.user.pk), "items": items, "tracks": list(tracks),
-    }, json_dumps_params={"ensure_ascii": False, "separators": (",", ":")})
+    return _download(request.user, entry, items, tracks)

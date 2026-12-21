@@ -15,7 +15,7 @@
   var devicePlayback = null;
   var ExamAudio = window.AudioContext || window.webkitAudioContext;
 
-  document.querySelectorAll("[data-co-audio-reader]").forEach(function (player) {
+  function initializeListening(player) {
     if (player.hasAttribute("data-co-played")) return;
     if (player.querySelector(selector)) return;
     var restart = player.querySelector("[data-eo3-restart]");
@@ -25,7 +25,7 @@
       return;
     }
     player.querySelector("[data-eo3-toggle]").disabled = false;
-  });
+  }
 
   async function playOnce(player, button, autoplay) {
     button.disabled = true;
@@ -506,6 +506,7 @@
     var players = [];
     if (root.matches && root.matches(selector)) players.push(root);
     if (root.querySelectorAll) {
+      root.querySelectorAll("[data-co-audio-reader]").forEach(initializeListening);
       players = players.concat(Array.from(root.querySelectorAll(selector)));
     }
     players.forEach(function (audio) {

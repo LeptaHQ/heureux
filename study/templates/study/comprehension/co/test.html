@@ -1,5 +1,5 @@
 {% extends "study/comprehension/co/base.html" %}
-{% load study_markdown study_retries %}
+{% load study_retries %}
 {% block title %}{{ test.title }} · {{ test.mode_title }} · Heureux{% endblock %}
 {% block listening %}
   {% include "study/comprehension/partials/test_navigation.html" %}
@@ -36,9 +36,13 @@
         {% else %}
           <form method="post" action="{% url test.start_route test.slug %}">
             {% csrf_token %}
-            <button class="btn btn--sm co-practice-button" type="submit" name="action" value="restart">
+            {% if test.unfinished_id and test.unfinished_id != test.active_attempt.pk %}
+              <input type="hidden" name="action" value="resume">
+              <input type="hidden" name="attempt_id" value="{{ test.unfinished_id }}">
+            {% endif %}
+            <button class="btn btn--sm co-practice-button" type="submit">
               {% include "study/shared/partials/ui_icon.html" with name=listening|yesno:"headphones,play" only %}
-              Nouvelle pratique
+              {{ test.unfinished_id|yesno:"Continuer,Nouvelle pratique" }}
             </button>
           </form>
         {% endif %}
@@ -75,6 +79,9 @@
             {% include "study/shared/partials/ui_icon.html" with name="bookmark" only %}
             Questions {{ test.bookmark_label }} <span data-question-study-test-count="{{ test.slug }}">{{ test.study_marked_count }}</span>
           </a>
+          <a class="btn" href="{% url test.error_list_route %}">
+            {% include "study/shared/partials/ui_icon.html" with name="target" only %} Mes erreurs
+          </a>
         </div>
       </div>
       <div class="co-index-grid">
@@ -88,17 +95,7 @@
               <tbody>
                 {% for item in column %}
                   <tr data-question-study-row="{{ item.question.pk }}" class="co-track{% if item.is_to_study %} is-to-study{% endif %}">
-                    <th scope="row">
-                      <a href="{% if test.active_attempt %}{% url test.question_route test.slug test.active_attempt.pk item.question.number %}{% else %}{% url test.study_route test.slug item.question.number %}{% endif %}"
-                         aria-label="Question {{ item.question.number }}"
-                         {% if item.question.topic %}aria-describedby="co-topic-{{ item.question.pk }}"{% endif %}>
-                        {% include "study/shared/partials/ui_icon.html" with name=listening|yesno:"headphones,book-open" only %}
-                        <strong>{{ item.question.number|stringformat:"02d" }}</strong>
-                        {% if item.question.topic %}
-                          <span lang="en" id="co-topic-{{ item.question.pk }}">{{ item.question.topic|markdown_inline }}</span>
-                        {% endif %}
-                      </a>
-                    </th>
+                    {% include "study/comprehension/co/partials/index_question.html" with item=item listening=listening only %}
                     <td>
                       <div class="t1-table__actions">
                         {% include "study/comprehension/partials/comprehension_question_study_form.html" with csrf_token=csrf_token marker=item.study_marker next_url=request.get_full_path variant="row" retry_parent=test.retry_key only %}

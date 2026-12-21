@@ -2,13 +2,13 @@
 <section class="co-feedback" aria-label="Correction">
   <div class="co-choices">
     {% for choice in choices %}
-      <div class="co-choice{% if choice.is_correct %} is-correct{% elif choice.letter == selected_letter %} is-wrong{% endif %}">
+      <div class="co-choice{% if choice.is_correct %} is-correct{% elif choice.letter == selected_letter %} is-wrong{% endif %}"{% if offline %} data-choice="{{ choice.id }}"{% endif %}>
         <span class="co-letter">{{ choice.letter }}</span>
         <span>{{ choice.text_fr }}</span>
         {% if choice.is_correct %}
           <span class="co-right">{% include "study/shared/partials/ui_icon.html" with name="check" only %}<span class="sr-only">Bonne réponse</span></span>
-        {% elif choice.letter == selected_letter %}
-          <span class="co-wrong">{% include "study/shared/partials/ui_icon.html" with name="x" only %}<span class="sr-only">Votre choix</span></span>
+        {% elif choice.letter == selected_letter or offline %}
+          <span class="co-wrong"{% if offline %} hidden{% endif %}>{% include "study/shared/partials/ui_icon.html" with name="x" only %}<span class="sr-only">Votre choix</span></span>
         {% endif %}
       </div>
     {% endfor %}
@@ -55,7 +55,7 @@
         {% if notebook %}<h3 class="eyebrow" lang="fr">Les autres choix</h3>{% endif %}
         {% for choice in choices %}
           {% if not choice.is_correct and choice.letter != selected_letter %}
-            <p><strong>{{ choice.letter }}.</strong> {{ choice.rationale|markdown_inline }}</p>
+            <p{% if offline %} data-reason="{{ choice.id }}"{% endif %}><strong>{{ choice.letter }}.</strong> {{ choice.rationale|markdown_inline }}</p>
           {% endif %}
         {% endfor %}
       </div>

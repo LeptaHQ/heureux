@@ -556,12 +556,15 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
                             "img => img.decode().then(() => img.naturalWidth > 0)"
                         ))
                     self.page.locator('[data-co-audio-target="dialogue"]').click()
-                    expected = [question.passage_fr, question.prompt_fr]
-                    if question.listening.get("spoken_choices"):
-                        expected.extend(f"{choice.letter}. {choice.text_fr}" for choice in question.choices)
-                    self.assertEqual(self.finish_listening(), " ".join(" ".join(expected).split()))
+                    self.assert_spoken_question(question)
                     expect(self.page.locator("[data-co-audio-target]")).to_have_count(1)
         self.assert_no_general_audio_requests()
+
+    def assert_spoken_question(self, question):
+        expected = [question.passage_fr, question.prompt_fr]
+        if question.listening.get("spoken_choices"):
+            expected.extend(f"{choice.letter}. {choice.text_fr}" for choice in question.choices)
+        self.assertEqual(self.finish_listening(), " ".join(" ".join(expected).split()))
 
     def finish_listening(self):
         return self.page.evaluate("""() => {
@@ -572,7 +575,7 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
             return __spoken.splice(0).map(item => item.text).join(" ");
         }""")
 
-    def test_listening_practice_autoplays_unanswered_questions_unless_already_started(self):
+    def test_listening_practice_autoplays_unanswered_questions_as_soon_as_visible(self):
         from study.models import ComprehensionMode
 
         test = factories.make_comprehension_test(mode=ComprehensionMode.ORALE)
@@ -582,9 +585,6 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.page.goto(self.live_server_url + first.url)
         play = self.page.locator("[data-co-audio-target]")
         expect(self.page.get_by_role("timer")).to_have_count(0)
-        self.page.clock.run_for(999)
-        self.assertEqual(self.page.evaluate("__spoken.length"), 0)
-        self.page.clock.run_for(1)
         expect(play).to_have_attribute("aria-pressed", "true")
         expect(self.page.locator("[data-co-transcript]")).to_have_js_property("open", False)
         self.assertEqual(self.page.evaluate("__spoken[0].rate"), 1.25)
@@ -595,15 +595,19 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         expect(play).to_have_attribute("aria-pressed", "true")
         self.finish_listening()
         self.page.locator("button.co-choice").first.click()
+        self.page.add_init_script("Object.defineProperty(document, 'hidden', {configurable: true, value: true})")
+        show = "delete document.hidden; document.dispatchEvent(new Event('visibilitychange'))"
         self.page.get_by_role("link", name="Question suivante : Q2").click()
         self.assertTrue(test.attempts.get().answers.get().is_correct)
-        play.click()
-        self.page.clock.run_for(2500)
+        self.assertEqual(self.page.evaluate("__spoken.length"), 0)
+        self.page.evaluate(show)
         expect(play).to_have_attribute("aria-pressed", "true")
+        self.page.clock.run_for(2500)
         self.assertEqual(self.page.evaluate("__spoken.length"), 1)
         self.page.get_by_role("link", name="Passer").click()
         self.page.get_by_role("button", name="Voir la réponse").click()
         expect(self.page.locator(".co-feedback")).to_be_visible()
+        self.page.evaluate(show)
         self.page.clock.run_for(2500)
         self.assertEqual(self.page.evaluate("__spoken.length"), 0)
 
@@ -655,9 +659,6 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         initial = int(exam.get_attribute("data-remaining"))
         clock = exam.bounding_box()
         self.assertGreaterEqual(answer.bounding_box()["y"], clock["y"] + clock["height"])
-        self.page.clock.run_for(999)
-        expect(play).to_be_enabled()
-        self.page.clock.run_for(1)
         expect(play).to_have_attribute("aria-pressed", "true")
         self.page.evaluate("__utterances.at(-1).onend()")
         self.page.clock.run_for(16000)
@@ -665,7 +666,7 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.finish_listening()
         self.page.clock.run_for(6000)
         expect(answer).to_have_text("4 s")
-        minutes, seconds = divmod(initial - 23, 60)
+        minutes, seconds = divmod(initial - 22, 60)
         expect(exam).to_have_text(f"{minutes:02d}:{seconds:02d}")
         self.page.reload()
         expect(play).to_be_disabled()
@@ -674,7 +675,6 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.page.clock.run_for(1000)
         expect(self.page.locator("h1")).to_have_text("Question 2")
         expect(answer).to_have_text("10 s")
-        self.page.clock.run_for(1000)
         expect(play).to_have_attribute("aria-pressed", "true")
         self.finish_listening()
         self.page.get_by_role("radio").first.check()
@@ -691,7 +691,6 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.page.clock.install()
         self.page.goto(self.live_server_url + first.url)
         play = self.page.locator("[data-co-audio-target]")
-        self.page.clock.fast_forward(1000)
         expect(play).to_have_attribute("aria-pressed", "true")
         self.page.evaluate("__utterances.at(-1).onerror({error: 'not-allowed'})")
         self.page.clock.fast_forward(16000)
@@ -891,7 +890,9 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.page.reload()
         expect(audio).to_have_count(1)
         self.assertEqual(audio.evaluate("a => a.playbackRate"), 1.25)
-        self.page.clock.run_for(1000)
+        if audio.evaluate("a => a.paused"):
+            expect(player.get_by_role("status")).to_have_text("Touchez lecture pour écouter.")
+            play.click()
         expect(play).to_have_attribute("aria-pressed", "true")
         expect(dialog).to_be_hidden()
         expect(self.page.locator("h1")).to_have_text("Question 1")
@@ -907,7 +908,6 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         expect(player.locator("button")).to_have_count(1)
         expect(player).not_to_have_attribute("data-co-prepare", re.compile(".+"))
         expect(player.locator("audio, [data-co-audio-text], [data-eo3-prepare]")).to_have_count(0)
-        self.page.clock.run_for(1000)
         expect(play).to_have_attribute("aria-pressed", "true")
         expect(play).to_be_disabled()
         self.assertEqual(self.page.evaluate("__spoken.length"), 0)
@@ -1073,8 +1073,7 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         first = self.client.get(toggle.get_attribute("data-eo3-series-url")).json()["missing"][0]
         self.client.post(first["prepare_url"], {"confirm_cost": True, "pin": AUDIO_PIN}, content_type="application/json")
         ComprehensionQuestion.objects.filter(test__slug="co-test-1", number=1).update(prompt_fr="Observez la photo.")
-        practice = self.client.post(reverse("study:comprehension_oral_start", args=["co-test-1"]))
-        self.page.goto(self.live_server_url + practice.url)
+        self.page.get_by_role("button", name="Nouvelle pratique").click()
         player = self.page.locator("[data-co-audio-reader]")
         expect(player.locator("[data-eo3-saved-version]")).to_contain_text("surlignage approximatif")
         self.page.get_by_role("button", name="Voir la transcription").click()
@@ -1249,7 +1248,6 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         for width in (1280, 390, 320):
             self.page.set_viewport_size({"width": width, "height": 844})
             self.assertTrue(self.page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
-        play.click()
         expect(play).to_have_attribute("aria-pressed", "true")
         expect(play).to_be_disabled()
         expect(self.page.locator("[data-narrator]")).to_be_hidden()
@@ -1263,14 +1261,14 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.page.get_by_role("radio", name="C", exact=True).check()
         self.page.get_by_role("button", name="Suivante").click()
         expect(self.page.locator("h1")).to_have_text("Question 2")
+        expect(play).to_have_attribute("aria-pressed", "true")
+        self.assertEqual(self.finish_listening(), " ".join(f"{c.letter}. {c.text_fr}" for c in test.questions[1].choices))
         self.page.get_by_role("link", name="Compréhension orale", exact=True).click()
         row.get_by_role("link", name="Reprendre · Q2").click()
         expect(self.page.locator("h1")).to_have_text("Question 2")
-        expect(play).to_be_enabled()
+        expect(play).to_be_disabled()
+        expect(player.get_by_role("status")).to_have_text("Écoute utilisée")
         expect(self.page.locator(".co-feedback")).to_have_count(0)
-        play.click()
-        expect(play).to_have_attribute("aria-pressed", "true")
-        self.assertEqual(self.finish_listening(), " ".join(f"{c.letter}. {c.text_fr}" for c in test.questions[1].choices))
         self.page.get_by_role("button", name="Terminer").click()
         expect(self.page.locator(".ce-results-hero")).to_contain_text("Simulation terminée")
         expect(self.page.locator(".ce-results-hero")).to_contain_text("38 sans réponse")
@@ -1685,17 +1683,72 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         expect(self.page.locator("[data-audio-pin-dialog]")).to_be_visible()
         provider.assert_not_called()
 
-    def test_offline_audio_update_keeps_the_previous_theme_on_failure_then_plays_locally(self):
-        task = factories.make_task(factories.make_part("ee"), "tache-2")
-        first = factories.make_writing_sujet(task, order=1)
+    def open_offline_library(self):
         cookies = self.context.cookies()
         self.context.close()
         self.context = self.browser.new_context(service_workers="allow")
         self.context.add_cookies(cookies)
+        self.context.add_init_script(LOCAL_SPEECH)
         self.page = self.context.new_page()
         self.page.on("pageerror", lambda error: self.errors.append(str(error)))
         self.page.goto(self.live_server_url + reverse("study:offline_library"))
         self.page.locator("[data-offline-personal]").click()
+
+    @override_settings(FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=10000)
+    @patch("study.audio.french.synthesize")
+    def test_offline_listening_plays_saved_audio_then_keeps_the_picture_and_device_voice(self, provider):
+        from study.catalogue import loader as content
+        from study.management.commands.import_content import Command
+
+        test = next(t for t in content.load_comprehension_tests() if t.slug == "co-test-1")
+        Command()._import_comprehension_tests([replace(test, questions=test.questions[:2], expected_question_count=2)])
+        take = working_listening_recording(test.slug, 1)
+        take.status = "ready"
+        take.save(update_fields=["status"])
+        EO3Narration.objects.create(
+            pk=take.pk, group=take.target_group, voice_id=take.voice_id, model_id=take.model_id,
+            audio=listening_mp3("anullsrc=r=44100:cl=mono:d=5"),
+        )
+        self.open_offline_library()
+        self.page.locator("[data-offline-audio-option]").check()
+        self.page.locator("[data-offline-all]").click()
+        row = self.page.locator(".offline-entry .offline-open")
+        expect(row).to_contain_text("2 questions · 1 audio", timeout=20000)
+        self.page.evaluate("localStorage.setItem('theme', 'reader')")
+        self.context.set_offline(True)
+        self.page.goto(self.live_server_url + reverse("study:comprehension_oral_question_study", args=[test.slug, 1]))
+        picture = self.page.locator(".co-picture")
+        expect(picture).to_have_attribute("src", re.compile("^blob:"))
+        expect(picture).not_to_have_js_property("naturalWidth", 0)
+        audio = self.page.locator("[data-offline-audio]")
+        expect(audio).to_have_attribute("src", re.compile("^blob:"))
+        play = self.page.locator("[data-co-audio-target]")
+        play.click()
+        expect(audio).not_to_have_js_property("currentTime", 0)
+        self.page.get_by_role("button", name="Voir la réponse").click()
+        expect(audio).to_have_js_property("paused", True)
+        expect(self.page.locator(".co-feedback [data-co-transcript]")).to_be_visible()
+        self.page.get_by_role("button", name="Sommaire").click()
+        self.page.locator("[data-offline-home]").click()
+        self.page.locator("[data-offline-storage] summary").click()
+        self.page.locator("[data-offline-remove-audio]").click()
+        self.page.locator("[data-confirm-accept]").click()
+        expect(row).not_to_contain_text("audio")
+        self.page.get_by_role("button", name="Reprendre").click()
+        expect(picture).not_to_have_js_property("naturalWidth", 0)
+        expect(audio).to_have_count(0)
+        play.click()
+        self.assert_spoken_question(test.questions[0])
+        self.page.get_by_role("button", name="Question suivante").click()
+        play.click()
+        self.assert_spoken_question(test.questions[1])
+        provider.assert_not_called()
+        self.assertFalse(FrenchNarrationBudget.objects.exists())
+
+    def test_offline_audio_update_keeps_the_previous_theme_on_failure_then_plays_locally(self):
+        task = factories.make_task(factories.make_part("ee"), "tache-2")
+        first = factories.make_writing_sujet(task, order=1)
+        self.open_offline_library()
         self.page.locator("[data-offline-all]").click()
         row = self.page.locator(".offline-entry .offline-open")
         expect(row).to_contain_text("1 fiche", timeout=20000)

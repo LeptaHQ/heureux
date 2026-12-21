@@ -1,0 +1,21 @@
+{% with action_type=offline|yesno:"button,submit" %}
+<div class="co-choices{% if question.listening.spoken_choices %} co-choices--spoken{% endif %}" role="group" aria-label="Choisir une réponse pour la valider">
+  {% for choice in choices %}
+    <button class="co-choice" type="{{ action_type }}" name="choice" value="{{ choice.id }}">
+      <span class="co-letter">{{ choice.letter }}</span>
+      {% if not question.listening.spoken_choices %}<span>{{ choice.text_fr }}</span>{% endif %}
+    </button>
+  {% endfor %}
+</div>
+{% if not offline %}<p class="ce-answer-error" role="alert"{% if not answer_error %} hidden{% endif %}>{{ answer_error }}</p>{% endif %}
+<div class="co-reveal">
+  <button class="btn" type="{{ action_type }}" name="action" value="reveal">
+    {% include "study/shared/partials/ui_icon.html" with name="eye" only %} Voir la réponse
+  </button>
+  {% if listening and not offline %}
+    <button class="btn hidden" type="button" aria-controls="co-transcript">
+      {% include "study/shared/partials/ui_icon.html" with name="file-text" only %} Voir la transcription
+    </button>
+  {% endif %}
+</div>
+{% endwith %}

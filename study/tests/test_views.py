@@ -279,29 +279,55 @@ class PWATests(TestCase):
         library = reverse("study:offline_library")
         device = reverse("study:offline_device")
         theme = reverse("study:offline_theme", args=["ee", "tache-1", sujet.category])
-        for url in (library, device, theme):
+        test = reverse("study:offline_test", args=[factories.make_comprehension_test().slug])
+        for url in (library, device, theme, test):
             self.assertRedirects(self.client.get(url), reverse("study:login") + "?next=" + url)
 
         self.client.force_login(factories.make_user("offline-reader"))
-        for url in (library, device, theme):
+        for url in (library, device, theme, test):
             response = self.client.get(url)
             self.assertEqual(response.status_code, 200)
             self.assertIn("private", response["Cache-Control"])
             self.assertIn("no-store", response["Cache-Control"])
             self.assertEqual(self.client.post(url).status_code, 405)
         self.assertContains(self.client.get(library), theme)
+        self.assertContains(self.client.get(library), test)
+        self.assertNotContains(self.client.get(reverse("offline")), test)
         device_input = self.client.get(device).json()["input"]
         self.assertNotContains(self.client.get(library), device_input)
         self.assertNotContains(self.client.get(reverse("offline")), device_input)
         self.client.force_login(factories.make_user("another-reader"))
         self.assertNotEqual(self.client.get(device).json()["input"], device_input)
         self.assertNotContains(self.client.get(reverse("offline")), "data-reader-account")
-        for url in (library, reverse("offline")):
-            self.assertIn("media-src 'self' blob:", self.client.get(url)["Content-Security-Policy"])
-        self.assertNotIn("media-src 'self' blob:", self.client.get("/")["Content-Security-Policy"])
+        for directive in ("media-src 'self' blob:", "img-src 'self' blob:"):
+            for url in (library, reverse("offline")):
+                self.assertIn(directive, self.client.get(url)["Content-Security-Policy"])
+            self.assertNotIn(directive, self.client.get("/")["Content-Security-Policy"])
         sujet.is_active = False
         sujet.save(update_fields=["is_active"])
         self.assertEqual(self.client.get(theme).status_code, 404)
+
+    def test_offline_tests_exclude_drafts_retired_questions_and_the_learners_live_exam(self):
+        self.client.force_login(factories.make_user("offline-listener"))
+        test = factories.make_comprehension_test(mode=ComprehensionMode.ORALE)
+        draft = factories.make_comprehension_test(is_published=False)
+        test.questions.filter(number=2).update(is_active=False)
+        library = reverse("study:offline_library")
+        url = reverse("study:offline_test", args=[test.slug])
+        unpublished = reverse("study:offline_test", args=[draft.slug])
+        self.assertNotContains(self.client.get(library), unpublished)
+        self.assertEqual(self.client.get(unpublished).status_code, 404)
+        pack = self.client.get(url, {"audio": "1"}).json()
+        self.assertEqual([item["number"] for item in pack["items"]], [1, 3])
+        self.assertEqual(pack["tracks"], [])
+        self.assertFalse(test.attempts.exists())
+
+        self.client.post(reverse("study:comprehension_oral_start", args=[test.slug]), {"action": "simulation"})
+        self.assertNotContains(self.client.get(library), url)
+        self.assertEqual(self.client.get(url).status_code, 404)
+        self.client.force_login(factories.make_user("other-listener"))
+        self.assertContains(self.client.get(library), url)
+        self.assertEqual(self.client.get(url).status_code, 200)
 
 
 class SmokeTests(TestCase):

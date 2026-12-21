@@ -9,6 +9,10 @@
         {% include "study/shared/partials/ui_icon.html" with name="bookmark" only %}
         Questions {{ bookmark.label }} <span data-question-study-mode-count="{{ mode }}">{{ study_marked_count }}</span>
       </a>
+      <a class="btn" href="{{ error_list_url }}">
+        {% include "study/shared/partials/ui_icon.html" with name="target" only %}
+        Mes erreurs <span>{{ error_count }}</span>
+      </a>
     </div>
   </header>
   {% if groups %}

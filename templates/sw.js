@@ -1,20 +1,21 @@
 {% load static %}/* Heureux service worker — offline app shell. */
-var CACHE = "heureux-v380";
+var CACHE = "heureux-v381";
 var SHELL = [
   "{% url 'offline' %}",
-  "{% static 'study/css/app.css' %}?v=372",
+  "{% static 'study/css/app.css' %}?v=373",
+  "{% static 'study/css/listening.css' %}?v=35",
   "{% static 'study/js/theme-init.js' %}?v=12",
   "{% static 'study/js/audio/speech.js' %}?v=7",
   "{% static 'study/js/audio/audio-pin.js' %}?v=17",
   "{% static 'study/js/audio/narration.js' %}?v=15",
   "{% static 'study/js/expression/eo/tache_3/audio-preparation.js' %}?v=13",
-  "{% static 'study/js/expression/eo/tache_3/eo3-audio.js' %}?v=36",
+  "{% static 'study/js/expression/eo/tache_3/eo3-audio.js' %}?v=37",
   "{% static 'study/js/expression/eo/tache_3/eo3-cached-reader.js' %}?v=9",
   "{% static 'study/js/review/flashcards.js' %}?v=7",
-  "{% static 'study/js/app.js' %}?v=87",
-  "{% static 'study/js/reader.js' %}?v=8",
-  "{% static 'study/js/offline-store.js' %}?v=2",
-  "{% static 'study/js/offline.js' %}?v=3",
+  "{% static 'study/js/app.js' %}?v=88",
+  "{% static 'study/js/reader.js' %}?v=9",
+  "{% static 'study/js/offline-store.js' %}?v=3",
+  "{% static 'study/js/offline.js' %}?v=4",
   "{% static 'study/js/notes/selection-toolbar.js' %}?v=25",
   "{% static 'study/js/notes/annotations.js' %}?v=47",
   "{% static 'study/js/expression/eo/tache_2/eo2-question-languages.js' %}?v=2",
@@ -84,6 +85,8 @@ self.addEventListener("fetch", function (event) {
 
   // Cache-first for versioned static assets.
   if (url.pathname.indexOf("/static/") === 0) {
+    // Explicit downloads belong to the encrypted library, not the shared shell.
+    if (req.cache === "no-store") return;
     event.respondWith(
       caches.match(req).then(function (hit) {
         return hit || fetch(req).then(function (res) {

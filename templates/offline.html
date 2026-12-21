@@ -4,6 +4,21 @@
   <div data-offline-route="{% url 'study:dashboard' %}" hidden>
     {% include "study/dashboard/dashboard.html" with base_template="fragment.html" offline_shell=True only %}
   </div>
+  <div data-offline-route="{% url 'study:comprehension_hub' %}" hidden>
+    {% include "study/comprehension/comprehension_hub.html" with base_template="fragment.html" oral_available=True only %}
+  </div>
+  {% for mode in comprehension %}
+    <div data-offline-route="{{ mode.url }}" data-offline-directory="{{ mode.url }}" hidden>
+      <nav class="task-context" aria-label="Fil d’Ariane">
+        <a href="{% url 'study:comprehension_hub' %}">Compréhension</a>
+      </nav>
+      <h1>{{ mode.title }}</h1>
+      <div class="home-destinations area-section" data-offline-themes></div>
+      <template>
+        {% include "study/shared/partials/destination_link.html" with url="#" icon=mode.listening|yesno:"headphones,book-open" tone="comprehension" only %}
+      </template>
+    </div>
+  {% endfor %}
   <div data-offline-route="{% url 'study:expression' %}" hidden>
     {% include "study/expression/expression_hub.html" with base_template="fragment.html" paths=paths only %}
   </div>
@@ -34,7 +49,7 @@
   </template>
   <section data-offline-empty hidden>
     <h1>Mes téléchargements</h1>
-    <p>Téléchargez un thème quand vous aurez accès à Internet pour le retrouver ici.</p>
+    <p>Connectez-vous à Internet pour télécharger des thèmes ou des tests.</p>
     <a class="btn" href="{% url 'study:dashboard' %}">{% include "study/shared/partials/ui_icon.html" with name="arrow-left" only %} Accueil</a>
   </section>
   {{ block.super }}

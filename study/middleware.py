@@ -106,6 +106,7 @@ class SecurityHeadersMiddleware:
         policy = settings.GEMINI_LIVE_CONTENT_SECURITY_POLICY if live else settings.CONTENT_SECURITY_POLICY
         if page in ("offline", "study:offline_library"):
             policy = policy.replace("media-src 'self'", "media-src 'self' blob:")
+            policy = policy.replace("img-src 'self'", "img-src 'self' blob:")
         response.setdefault("Content-Security-Policy", policy)
         response.setdefault(
             "Permissions-Policy",

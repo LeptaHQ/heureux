@@ -179,6 +179,7 @@ urlpatterns = [
     path("", views.dashboard, name="dashboard"),
     path("hors-ligne/", offline.library, name="offline_library"),
     path("hors-ligne/appareil/", offline.authorize_device, name="offline_device"),
+    path("hors-ligne/tests/<slug:test_slug>/", offline.comprehension_test, name="offline_test"),
     path(
         "hors-ligne/<expression_part:part_slug>/<slug:task_slug>/<slug:theme_slug>/",
         offline.theme, name="offline_theme",
@@ -242,7 +243,14 @@ urlpatterns = [
     path(
         "comprehension/ecrite/a-etudier/",
         views.comprehension_study_list,
+        {"mode": "ecrite"},
         name="comprehension_study_list",
+    ),
+    path(
+        "comprehension/ecrite/mes-erreurs/",
+        views.comprehension_study_list,
+        {"mode": "ecrite", "errors": True},
+        name="comprehension_error_list",
     ),
     path(
         "comprehension/ecrite/tests/<slug:test_slug>/vocabulaire/",
@@ -344,8 +352,15 @@ urlpatterns = [
     ),
     path(
         "comprehension/orale/a-etudier/",
-        views.comprehension_oral_study_list,
+        views.comprehension_study_list,
+        {"mode": "orale"},
         name="comprehension_oral_study_list",
+    ),
+    path(
+        "comprehension/orale/mes-erreurs/",
+        views.comprehension_study_list,
+        {"mode": "orale", "errors": True},
+        name="comprehension_oral_error_list",
     ),
     path(
         "comprehension/orale/tests/<slug:test_slug>/vocabulaire/",

@@ -17,7 +17,6 @@ from .comprehension import (
     comprehension_hub,
     comprehension_oral_group_detail,
     comprehension_oral_overview,
-    comprehension_oral_study_list,
     comprehension_overview,
     comprehension_question,
     comprehension_question_study,

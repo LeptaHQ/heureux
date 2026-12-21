@@ -4251,6 +4251,72 @@ class ComprehensionStudyListTests(TestCase):
             question=test.questions.get(number=number),
         )
 
+    def miss(self, attempt, number):
+        question = attempt.test.questions.get(number=number)
+        attempt.answers.create(question=question, selected_choice=question.choices.get(letter="B"), is_correct=False)
+
+    def test_errors_keep_each_missed_question_once_across_tests_and_resets(self):
+        first = factories.make_comprehension_attempt(user=self.user, test=self.first)
+        self.miss(first, 3)
+        self.miss(first, 1)
+        self.client.post(reverse("study:comprehension_test_completion", args=[self.first.slug]), {
+            "completed": "0", "action": "reset",
+        })
+        retry = factories.make_comprehension_attempt(user=self.user, test=self.first, answered_questions=1)
+        retry.answers.create(question=self.first.questions.get(number=2), is_correct=False)
+        self.miss(retry, 3)
+        self.miss(factories.make_comprehension_attempt(user=self.user, test=self.second), 1)
+        self.miss(factories.make_comprehension_attempt(user=self.other_user, test=self.second), 2)
+        self.miss(factories.make_comprehension_attempt(user=self.user, test=self.oral), 2)
+        self.mark(self.first, 3)
+
+        url = reverse("study:comprehension_error_list")
+        overview = self.client.get(reverse("study:comprehension_overview"))
+        self.assertContains(overview, url)
+        self.assertEqual(overview.context["error_count"], 3)
+        self.assertEqual(overview.context["study_marked_count"], 1)
+        with self.assertNumQueries(3):
+            listing = self.client.get(url)
+        self.assertEqual(listing.context["error_count"], 3)
+        self.assertContains(listing, 'class="co-index"', count=2)
+        groups = listing.context["groups"]
+        self.assertEqual([group["test"] for group in groups], [self.first, self.second])
+        self.assertEqual(
+            [(item["question"].number, item["question"].error_count, item["is_to_study"])
+             for group in groups for item in group["items"]],
+            [(1, 1, False), (3, 2, True), (1, 1, False)],
+        )
+        self.assertNotContains(listing, "Passage français")
+        self.assertEqual(self.client.get(reverse("study:comprehension_study_list")).context["marked_count"], 1)
+        oral = self.client.get(reverse("study:comprehension_oral_error_list"))
+        self.assertEqual(oral.context["error_count"], 1)
+        self.assertContains(oral, reverse("study:comprehension_oral_question_study", args=[self.oral.slug, 2]))
+
+    def test_simulation_errors_and_topics_are_hidden_until_the_exam_ends(self):
+        question = self.mark(self.first, 1).question
+        question.listening = {"reading": {"topic": "Open house"}}
+        question.save(update_fields=["listening"])
+        exam = self.first.attempts.create(user=self.user, is_simulation=True, counts_for_progress=False)
+        self.miss(exam, 1)
+        url = reverse("study:comprehension_error_list")
+        self.assertContains(self.client.get(url), "Aucune erreur pour le moment")
+        self.assertEqual(self.client.get(reverse("study:comprehension_overview")).context["error_count"], 0)
+        self.assertNotContains(self.client.get(reverse("study:comprehension_study_list")), "Open house")
+
+        exam.status = ComprehensionAttemptStatus.COMPLETED
+        exam.save(update_fields=["status"])
+        listing = self.client.get(url)
+        self.assertContains(listing, "Open house")
+        self.assertEqual(listing.context["error_count"], 1)
+        question.is_active = False
+        question.save(update_fields=["is_active"])
+        archived = self.client.get(url)
+        self.assertContains(archived, "Indisponible")
+        self.assertNotContains(archived, "Open house")
+        self.assertNotContains(archived, 'href="%s"' % reverse(
+            "study:comprehension_question_study", args=[self.first.slug, 1],
+        ))
+
     def test_empty_state_links_back_to_the_mode_overview(self):
         response = self.client.get(reverse("study:comprehension_study_list"))
 
@@ -4271,6 +4337,7 @@ class ComprehensionStudyListTests(TestCase):
         response = self.client.get(reverse("study:comprehension_study_list"))
         groups = response.context["groups"]
 
+        self.assertContains(response, 'class="co-index"', count=2)
         self.assertEqual(response.context["marked_count"], 3)
         self.assertEqual(
             [group["test"].slug for group in groups],

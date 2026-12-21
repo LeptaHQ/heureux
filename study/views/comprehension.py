@@ -94,6 +94,7 @@ COMPREHENSION_ROUTE_NAMES = {
         "completion": "study:comprehension_test_completion",
         "study_toggle": "study:comprehension_question_study_toggle",
         "study_list": "study:comprehension_study_list",
+        "error_list": "study:comprehension_error_list",
     },
     ComprehensionMode.ORALE: {
         "overview": "study:comprehension_oral_overview",
@@ -112,6 +113,7 @@ COMPREHENSION_ROUTE_NAMES = {
         "completion": "study:comprehension_oral_test_completion",
         "study_toggle": "study:comprehension_oral_question_study_toggle",
         "study_list": "study:comprehension_oral_study_list",
+        "error_list": "study:comprehension_oral_error_list",
     },
 }
 
@@ -137,6 +139,16 @@ def _question_is_marked(user):
 
 def _bookmarked_questions(user):
     return ComprehensionQuestion.objects.filter(_question_is_marked(user))
+
+
+def _incorrect_answers(user):
+    # Include practice history after a reset, but never grade a live simulation.
+    attempts = ComprehensionAttempt.objects.filter(
+        Q(is_simulation=False) | Q(status=ComprehensionAttemptStatus.COMPLETED), user=user,
+    )
+    return ComprehensionAnswer.objects.filter(
+        attempt__in=attempts, is_correct=False, selected_choice__isnull=False,
+    )
 
 
 def _comprehension_study_marked_ids(user, question_ids):
@@ -208,6 +220,7 @@ def _prepare_comprehension_test(test):
     test.results_route = routes["results"]
     test.completion_route = routes["completion"]
     test.study_list_route = routes["study_list"]
+    test.error_list_route = routes["error_list"]
     test.bookmark_label = QUESTION_BOOKMARK_LABELS[test.mode]["label"]
     test.mode_title = f"Compréhension {test.get_mode_display().lower()}"
     return test
@@ -295,7 +308,11 @@ def _comprehension_card_rows(tests, attempts, *, detail, simulations_only, oral)
         Coalesce("completed_at", "started_at").desc(), "-pk",
     )
     if detail:
-        tests = tests.annotate(has_live_attempt=Exists(attempts.filter(test_id=OuterRef("pk"), status=active)))
+        unfinished = practice.filter(status__in=(active, ComprehensionAttemptStatus.ABANDONED))
+        tests = tests.annotate(
+            has_live_attempt=Exists(attempts.filter(test_id=OuterRef("pk"), status=active)),
+            unfinished_id=Subquery(unfinished.order_by("-updated_at", "-pk").values("pk")[:1]),
+        )
     tests = list(tests.annotate(
         has_practice=Exists(practice),
         latest_id=Subquery(finished.values("pk")[:1]),
@@ -573,8 +590,8 @@ def _comprehension_question_snapshot(
     return snapshot
 
 
-def _build_comprehension_test_snapshot(test):
-    questions = (
+def _test_questions(test):
+    return (
         test.questions.filter(is_active=True)
         .prefetch_related(
             Prefetch(
@@ -584,10 +601,13 @@ def _build_comprehension_test_snapshot(test):
         )
         .order_by("number")
     )
+
+
+def _build_comprehension_test_snapshot(test):
     return {
         "questions": [
             _comprehension_question_snapshot(question)
-            for question in questions
+            for question in _test_questions(test)
         ]
     }
 
@@ -727,6 +747,10 @@ def _comprehension_answer_snapshot(answer):
 def _comprehension_overview_response(request, *, mode):
     oral = mode == ComprehensionMode.ORALE
     tests = _comprehension_test_cards(request.user, mode=mode, published_only=oral)
+    counts = ComprehensionQuestion.objects.filter(test__mode=mode).aggregate(
+        study_marked_count=Count("pk", filter=_question_is_marked(request.user)),
+        error_count=Count("pk", filter=Q(pk__in=_incorrect_answers(request.user).values("question_id"))),
+    )
     published = [
         test
         for test in tests
@@ -751,13 +775,9 @@ def _comprehension_overview_response(request, *, mode):
             "completed_count": sum(
                 test.explicitly_completed for test in published
             ),
-            "study_marked_count": _comprehension_study_mode_count(
-                request.user,
-                mode,
-            ),
-            "study_list_url": reverse(
-                COMPREHENSION_ROUTE_NAMES[mode]["study_list"]
-            ),
+            **counts,
+            "study_list_url": reverse(COMPREHENSION_ROUTE_NAMES[mode]["study_list"]),
+            "error_list_url": reverse(COMPREHENSION_ROUTE_NAMES[mode]["error_list"]),
         },
     )
 
@@ -958,6 +978,10 @@ def comprehension_oral_group_detail(request, group_number):
     )
 
 
+def _question_topic(mode):
+    return KT("listening__topic" if mode == ComprehensionMode.ORALE else "listening__reading__topic")
+
+
 def _comprehension_index(test, user):
     pinned = None
     if test.active_attempt:
@@ -970,7 +994,7 @@ def _comprehension_index(test, user):
     if prepare and pinned is not None:
         visible |= Q(is_active=True)
     rows = test.questions.filter(visible).annotate(
-        topic=KT("listening__topic" if oral else "listening__reading__topic"),
+        topic=_question_topic(test.mode),
         is_to_study=_question_is_marked(user),
         completion_overridden=Exists(ComprehensionQuestionOverride.objects.filter(
             user=user, question_id=OuterRef("pk"), kind=ComprehensionQuestionOverride.Kind.COMPLETED,
@@ -985,6 +1009,23 @@ def _comprehension_index(test, user):
     for question in questions:
         question.explicitly_completed = test.explicitly_completed != question.completion_overridden
     return questions, audio_state
+
+
+def _question_index_item(test, question, *, marked, available=True, attempt=None):
+    url = ""
+    if attempt:
+        url = reverse(test.question_route, args=[test.slug, attempt.pk, question.number])
+    elif available:
+        url = _comprehension_study_url(test.mode, test.slug, question.number)
+    return {
+        "question": question,
+        "is_available": available,
+        "study_url": url,
+        "is_to_study": marked,
+        "study_marker": _comprehension_study_marker(
+            mode=test.mode, test_slug=test.slug, question_id=question.pk, number=question.number, is_to_study=marked,
+        ),
+    }
 
 
 @require_GET
@@ -1014,17 +1055,7 @@ def comprehension_test_detail(
     if test.is_active and test.is_published and not test.active_simulation:
         question_list, audio_state = _comprehension_index(test, request.user)
         questions = [
-            {
-                "question": question,
-                "is_to_study": question.is_to_study,
-                "study_marker": _comprehension_study_marker(
-                    mode=mode,
-                    test_slug=test.slug,
-                    question_id=question.pk,
-                    number=question.number,
-                    is_to_study=question.is_to_study,
-                ),
-            }
+            _question_index_item(test, question, marked=question.is_to_study, attempt=test.active_attempt)
             for question in question_list
         ]
     midpoint = (len(questions) + 1) // 2
@@ -1273,88 +1304,50 @@ def comprehension_question_study_toggle(
     )
 
 
-def _comprehension_study_list_response(request, *, mode):
-    """Render the mode-scoped library of bookmarked questions."""
-    saved, retry = _question_bookmarks(request.user)
-    questions = (
-        _bookmarked_questions(request.user).filter(test__mode=mode)
-        .annotate(bookmarked_at=Coalesce(Subquery(saved.values("created_at")), Subquery(retry.values("created_at"))))
-        .select_related("test")
-        .order_by("test__order", "test__number", "number", "id")
-    )
-    questions = questions.only("test", "number", "is_active")
+@require_GET
+def comprehension_study_list(request, mode, errors=False):
+    routes = COMPREHENSION_ROUTE_NAMES[mode]
+    bookmark = QUESTION_BOOKMARK_LABELS[mode]
+    if errors:
+        questions = ComprehensionQuestion.objects.filter(
+            submitted_answers__in=_incorrect_answers(request.user),
+        ).annotate(error_count=Count("submitted_answers"), is_to_study=_question_is_marked(request.user))
+    else:
+        saved, retry = _question_bookmarks(request.user)
+        questions = _bookmarked_questions(request.user).annotate(
+            bookmarked_at=Coalesce(Subquery(saved.values("created_at")), Subquery(retry.values("created_at"))),
+        )
+    exams = _active_simulations(request.user).filter(test_id=OuterRef("test_id"))
+    questions = questions.filter(test__mode=mode).select_related("test").only("test", "number", "is_active").annotate(
+        topic=Case(When(~Exists(exams), then=_question_topic(mode))),
+    ).order_by("test__order", "test__number", "test_id", "number")
     groups = []
-    current = None
     for question in questions:
         test = question.test
-        is_available = (
-            test.is_active and test.is_published and question.is_active
-        )
-        if current is None or current["test"].pk != test.pk:
-            current = {
-                "test": _prepare_comprehension_test(test),
-                "is_available": test.is_active and test.is_published,
-                "test_url": (
-                    reverse(
-                        COMPREHENSION_ROUTE_NAMES[mode]["test"],
-                        args=[test.slug],
-                    )
-                    if test.is_active and test.is_published
-                    else ""
-                ),
+        available = test.is_active and test.is_published
+        if not groups or groups[-1]["test"] != test:
+            groups.append({
+                "test": test,
+                "is_available": available,
+                "test_url": reverse(routes["test"], args=[test.slug]) if available else "",
                 "items": [],
-            }
-            groups.append(current)
-        current["items"].append(
-            {
-                "question": question,
-                "created_at": question.bookmarked_at,
-                "is_available": is_available,
-                "study_url": (
-                    _comprehension_study_url(mode, test.slug, question.number)
-                    if is_available
-                    else ""
-                ),
-                "study_marker": _comprehension_study_marker(
-                    mode=mode,
-                    test_slug=test.slug,
-                    question_id=question.pk,
-                    number=question.number,
-                    is_to_study=True,
-                ),
-            }
-        )
+            })
+        groups[-1]["items"].append(_question_index_item(
+            test, question, marked=not errors or question.is_to_study, available=available and question.is_active,
+        ))
 
-    return render(
-        request,
-        "study/comprehension/comprehension_study_list.html",
-        {
-            "mode": mode,
-            "bookmark": QUESTION_BOOKMARK_LABELS[mode],
-            "mode_title": (
-                f"Compréhension {ComprehensionMode(mode).label.lower()}"
-            ),
-            "overview_route": COMPREHENSION_ROUTE_NAMES[mode]["overview"],
-            "groups": groups,
-            "marked_count": sum(len(group["items"]) for group in groups),
-        },
-    )
-
-
-@require_GET
-def comprehension_study_list(request):
-    return _comprehension_study_list_response(
-        request,
-        mode=ComprehensionMode.ECRITE,
-    )
-
-
-@require_GET
-def comprehension_oral_study_list(request):
-    return _comprehension_study_list_response(
-        request,
-        mode=ComprehensionMode.ORALE,
-    )
+    return render(request, "study/comprehension/comprehension_study_list.html", {
+        "mode": mode,
+        "mode_title": f"Compréhension {ComprehensionMode(mode).label.lower()}",
+        "listening": mode == ComprehensionMode.ORALE,
+        "bookmark": bookmark,
+        "errors": errors,
+        "list_title": "Mes erreurs" if errors else f"Questions {bookmark['label']}",
+        "overview_route": routes["overview"],
+        "other_list_route": routes["study_list" if errors else "error_list"],
+        "groups": groups,
+        "error_count" if errors else "marked_count": len(questions),
+    })
 
 
 def _wants_feedback(request):
@@ -1389,7 +1382,7 @@ def _comprehension_question_response(request, context):
             "label": "Quick review",
         }
     elif attempt and attempt.status == ComprehensionAttemptStatus.COMPLETED:
-        context["return_link"] = {"url": _comprehension_results_url(attempt), "label": "Voir mes résultats"}
+        context["return_link"] = {"url": _comprehension_results_url(attempt), "label": "Voir mes résultats", "icon": "eye"}
     elif not attempt and not context["next_number"]:
         context["return_link"] = {"url": _comprehension_test_url(test), "label": "Retour au test"}
 

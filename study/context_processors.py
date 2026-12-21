@@ -12,6 +12,8 @@ from .views.helpers import active_task_for_request
 COMPREHENSION_ROUTES = {
     "comprehension_hub",
     "comprehension_overview",
+    "comprehension_study_list",
+    "comprehension_error_list",
     "comprehension_group",
     "comprehension_test",
     "comprehension_question_study",
@@ -20,6 +22,8 @@ COMPREHENSION_ROUTES = {
     "comprehension_question",
     "comprehension_results",
     "comprehension_oral_overview",
+    "comprehension_oral_study_list",
+    "comprehension_oral_error_list",
     "comprehension_oral_test",
     "comprehension_oral_question_study",
     "listening_quick_review",

@@ -621,6 +621,8 @@
   --card-focus-ring: 0 0 0 4px var(--primary-soft);
   --maxw: 1080px;
 }
+/* Subject pages keep a comfortable reading column beside their sidebar. */
+html:has(.detail-grid) { --maxw: 1280px; }
 
 [data-theme="dark"] {
   --bg: #071226;

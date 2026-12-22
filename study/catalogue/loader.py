@@ -2522,9 +2522,11 @@ class EeTacheThreeCombinaison:
     document2_missing: bool
     documents_identical: bool
     document1_invalid: bool
+    source_note: str = ""
 
     @property
     def has_usable_documents(self) -> bool:
+        """A replacement text does not clear a publication's original defect."""
         first, second = self.document1.strip(), self.document2.strip()
         return bool(
             first and second and first != second
@@ -2539,6 +2541,7 @@ class EeTacheThreeCombinaison:
                 self.document2_missing,
                 self.documents_identical,
                 self.document1_invalid,
+                self.source_note,
             )
         )
 
@@ -2683,12 +2686,21 @@ def load_ee_tache_three_months(
             seen_content_keys.add(content_key)
             heading = essay["heading"]
             flags = subject.get("flags") or {}
-            deduced_theme = str(flags.get("deduced_theme") or "").strip()
-            sujet = (
-                (subject.get("sujet") or "").strip()
-                or (deduced_theme[:1].upper() + deduced_theme[1:])
-                or heading
-            )
+            sujet = (subject.get("sujet") or "").strip()
+            if not sujet.endswith("?"):
+                raise ValueError(f"{content_key}: expected a question for the subject")
+            if essay["sujet"] != sujet:
+                raise ValueError(f"{content_key}: the response and subject questions differ")
+            document1 = (subject.get("document1") or "").strip()
+            document2 = (subject.get("document2") or "").strip()
+            if not document1 or not document2 or document1 == document2:
+                raise ValueError(f"{content_key}: expected two distinct practice documents")
+            source_note = (subject.get("source_note") or "").strip()
+            if not source_note and any(
+                flags.get(key)
+                for key in ("document2_missing", "documents_identical", "document1_invalid")
+            ):
+                raise ValueError(f"{content_key}: a replacement document needs a source note")
             combinaisons.append(
                 EeTacheThreeCombinaison(
                     content_key=content_key,
@@ -2696,14 +2708,15 @@ def load_ee_tache_three_months(
                     position=position,
                     sujet=sujet,
                     heading=heading,
-                    document1=(subject.get("document1") or "").strip(),
-                    document2=(subject.get("document2") or "").strip(),
+                    document1=document1,
+                    document2=document2,
                     synthese=essay["synthese"],
                     point_de_vue=essay["point_de_vue"],
                     title_missing=bool(flags.get("title_missing")),
                     document2_missing=bool(flags.get("document2_missing")),
                     documents_identical=bool(flags.get("documents_identical")),
                     document1_invalid=bool(flags.get("document1_invalid")),
+                    source_note=source_note,
                 )
             )
         months.append(
@@ -3477,6 +3490,28 @@ def _ee_tache_three_documents_html(documents: Tuple[str, ...]) -> str:
     return "".join(blocks)
 
 
+def _ee_tache_three_body(source: EeTacheThreeCombinaison) -> str:
+    return "\n\n".join((
+        source.sujet,
+        source.document1,
+        source.document2,
+        ee_tache_three_answer_text(source.heading, source.synthese, source.point_de_vue),
+    ))
+
+
+def _ee_tache_three_prompt_model(source: EeTacheThreeCombinaison) -> dict:
+    # Equivalent publications can paraphrase or reverse the two documents.
+    return {
+        "reformulation": source.heading,
+        "position": source.synthese,
+        "position_claire": source.point_de_vue,
+        "arguments": [],
+        "nuance": "",
+        "conclusion": "",
+        "body": _ee_tache_three_body(source),
+    }
+
+
 def parse_ee_tache_three_responses(
     months: Optional[Tuple[EeTacheThreeMonth, ...]] = None,
 ) -> List[ResponseData]:
@@ -3522,13 +3557,7 @@ def parse_ee_tache_three_responses(
         _validate_ee_tache_three_answer(
             heading, synthese, point_de_vue, location=canonical_key,
         )
-        body_parts = [
-            canonical.sujet,
-            canonical.document1,
-            canonical.document2,
-            ee_tache_three_answer_text(heading, synthese, point_de_vue),
-        ]
-        body = "\n\n".join(part for part in body_parts if part)
+        body = _ee_tache_three_body(canonical)
         responses.append(
             ResponseData(
                 content_key=canonical_key,
@@ -3554,6 +3583,10 @@ def parse_ee_tache_three_responses(
                         text=member.sujet,
                         family=family,
                         is_canonical=(member.content_key == canonical_key),
+                        model_content=(
+                            _ee_tache_three_prompt_model(member)
+                            if member.content_key != canonical_key else {}
+                        ),
                     )
                     for member in members_by_canonical[canonical_key]
                 ],

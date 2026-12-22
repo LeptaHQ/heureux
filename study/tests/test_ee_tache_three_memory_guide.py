@@ -70,7 +70,7 @@ class EeTacheThreeMemoryGuideTests(SimpleTestCase):
             "De plus",
             "Cela permet de",
             "Par exemple",
-            "Même si",
+            "Cependant",
             "En conclusion",
         ):
             with self.subTest(phrase=phrase):
@@ -89,7 +89,9 @@ class EeTacheThreeMemoryGuideTests(SimpleTestCase):
             "Le titre dépend du support",
             "il n’est pas obligatoire dans tous les cas",
             "Ces conseils ne garantissent pas une note",
-            "B2 / NCLC 7–8",
+            "NCLC 7 solide",
+            "De plus… Cependant… En conclusion…",
+            "In addition… However… In conclusion…",
             "5 minutes",
             "12 minutes",
             "3 minutes",
@@ -118,7 +120,7 @@ class EeTacheThreeMemoryGuideTests(SimpleTestCase):
             "Même si c’est utile",
             "Malgré + nom",
             "À condition que + subjonctif",
-            "à condition que les règles soient claires",
+            "à condition que les enfants puissent les faire seuls",
             "à condition de + infinitif",
             "Vérifiez qui fait l’action",
             "Seulement si + indicatif",
@@ -188,6 +190,7 @@ class EeTacheThreeMemoryGuideTests(SimpleTestCase):
             "Pour ma part",
             "Tout d’abord",
             "De plus",
+            "Nuance. Cependant,",
             "En conclusion",
             "document manque ou est inutilisable",
         ):

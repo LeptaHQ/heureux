@@ -1,0 +1,1 @@
+{% if ee_position_blocks %}<p class="spine-text ee-position-outline">{% for block in ee_position_blocks %}<span class="ee-position-block" role="group" aria-label="{{ block.label }}" data-outline-label="{{ block.label }}">{{ block.text }}{{ block.separator }}</span>{% endfor %}</p>{% else %}<p class="spine-text">{{ response_content.position_claire|linebreaksbr }}</p>{% endif %}

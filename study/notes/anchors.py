@@ -1,11 +1,11 @@
-"""Carry EO2 selections across edits without reusing anchors on changed text."""
+"""Carry EO2 and EE3 selections across edits without reusing anchors on changed text."""
 
 from contextlib import contextmanager
 from difflib import SequenceMatcher
+from functools import cache
 from html.parser import HTMLParser
 import re
 from types import SimpleNamespace
-from urllib.parse import parse_qs, urlsplit
 
 from django.db import IntegrityError, transaction
 from django.db.models import Q
@@ -23,10 +23,12 @@ from study.expression.eo.tache_2.dialogues import dialogue_response, published_d
 
 
 _EE_TACHE_THREE_POSITION_PATTERN = re.compile(
-    r"(?P<stance>Pour ma part,.*?)(?=\s+Tout d’abord,)"
-    r"\s+(?P<argument_1>Tout d’abord,.*?)(?=\s+De plus,)"
-    r"\s+(?P<argument_2>De plus,.*?)(?=\s+En conclusion,)"
-    r"\s+(?P<conclusion>En conclusion,.*)"
+    r"(?P<stance>Pour ma part,.*?\s+)"
+    r"(?P<argument_1>Tout d[’']abord,.*?\s+)"
+    r"(?P<argument_2>De plus,.*?\s+)"
+    r"(?P<nuance>(?:Cependant|Toutefois|Néanmoins|En revanche),.*?\s+)?"
+    r"(?P<conclusion>En conclusion,.*)",
+    re.DOTALL,
 )
 
 
@@ -34,18 +36,16 @@ def ee_tache_three_position_blocks(text):
     match = _EE_TACHE_THREE_POSITION_PATTERN.fullmatch(text)
     if not match:
         return ()
-    return tuple(
-        {
-            "label": label,
-            "text": match.group(group),
-        }
-        for label, group in (
-            ("Position", "stance"),
-            ("Argument 1", "argument_1"),
-            ("Argument 2", "argument_2"),
-            ("Conclusion", "conclusion"),
-        )
-    )
+    blocks = []
+    for label, value in zip(
+        ("Position", "Argument 1", "Argument 2", "Nuance", "Conclusion"),
+        match.groups(),
+    ):
+        if value:
+            # Keep personal line breaks in the annotation text, outside the labels.
+            block = value.rstrip()
+            blocks.append({"label": label, "text": block, "separator": value[len(block):]})
+    return tuple(blocks)
 
 
 class QuestionText(HTMLParser):
@@ -178,20 +178,6 @@ def _ee_tache_three_root_context(prompt, content):
     if source_row is None:
         raise RuntimeError("EE Tâche 3 content is not synchronized")
     _month, source = source_row
-    warnings = []
-    if source.document1_invalid:
-        warnings.append(
-            "Le premier document est invalide dans la source et a été "
-            "retiré ; la réponse s’appuie uniquement sur le document valide."
-        )
-    if source.document2_missing:
-        warnings.append(
-            "La source publique ne fournit pas de deuxième document."
-        )
-    if source.documents_identical:
-        warnings.append(
-            "La source publique a publié deux documents identiques."
-        )
     copy_text = ""
     if content.position or content.position_claire:
         copy_text = content_module.ee_tache_three_answer_text(
@@ -207,7 +193,7 @@ def _ee_tache_three_root_context(prompt, content):
         "can_edit_response": False,
         "ee_annotation_key": variant_annotation_key(prompt, content),
         "ee_annotation_legacy_keys": "",
-        "ee_source_warnings": warnings,
+        "ee_source_note": source.source_note,
         "source_documents_html": content_module._ee_tache_three_documents_html(
             (source.document1, source.document2)
         ),
@@ -227,119 +213,10 @@ def _render_ee_tache_three_root(prompt, content):
     )
 
 
-def _render_response_review_root(prompt, content, surface, prompts, subject_progress):
-    aliases = [item for item in prompts if item.pk != prompt.pk]
-    context = {
-        "kind": "spine",
-        "kind_label": "Réponse argumentée",
-        "theme": prompt.theme,
-        "family": prompt.family,
-        "family_label": prompt.family.name,
-        "prompt": prompt.text,
-        "canonical_prompt": prompt,
-        "aliases": aliases,
-        "response": prompt.response,
-        "response_content": content,
-        "arguments": content.arguments,
-        "detail_url": prompt_detail_url(prompt),
-        "subject_progress": subject_progress,
-        "tache_two_subject": False,
-    }
-    return AnnotationRootText(
-        '<div data-annotation-root>'
-        + render_to_string(f"study/review/partials/card_{surface}.html", context)
-        + "</div>"
-    )
-
-
-def _annotation_surface(annotation, legacy_key):
-    if annotation.source_key == legacy_key:
-        return "detail"
-    for surface in ("front", "back"):
-        if annotation.source_key == f"{legacy_key}:{surface}":
-            return surface
-    return None
-
-
-def _legacy_prompt_order(
-    annotation,
-    prompts,
-    selected_prompt,
-    detail_paths,
-    *,
-    surface,
-):
-    by_id = {prompt.pk: prompt for prompt in prompts}
-    parts = urlsplit(annotation.source_path)
-    query_prompt = None
-    values = parse_qs(parts.query).get("prompt", ())
-    if values:
-        try:
-            query_prompt = by_id.get(int(values[-1]))
-        except ValueError:
-            pass
-    review_prompt = None
-    if surface != "detail" and query_prompt is None:
-        theme_values = parse_qs(parts.query).get("theme", ())
-        family_values = parse_qs(parts.query).get("family", ())
-        review_prompt = next(
-            (
-                prompt
-                for prompt in sorted(
-                    prompts,
-                    key=lambda item: (
-                        item.theme.order,
-                        item.number,
-                        item.pk,
-                    ),
-                )
-                if (
-                    not theme_values
-                    or prompt.theme.slug == theme_values[-1]
-                )
-                and (
-                    not family_values
-                    or prompt.family.slug == family_values[-1]
-                )
-            ),
-            None,
-        )
-    path_prompt = next(
-        (
-            prompt
-            for prompt in prompts
-            if parts.path == detail_paths[prompt.pk]
-        ),
-        None,
-    )
-    preferred = []
-    if query_prompt is not None:
-        preferred.append(query_prompt)
-    if review_prompt is not None:
-        preferred.append(review_prompt)
-    if path_prompt is not None and not path_prompt.is_canonical:
-        preferred.append(path_prompt)
-    if surface == "detail" and selected_prompt is not None:
-        preferred.append(by_id.get(selected_prompt.pk))
-    if path_prompt is not None:
-        preferred.append(path_prompt)
-    preferred.extend(
-        sorted(
-            prompts,
-            key=lambda prompt: (
-                not prompt.is_canonical,
-                prompt.number,
-                prompt.pk,
-            ),
-        )
-    )
-    result = []
-    seen = set()
-    for prompt in preferred:
-        if prompt is not None and prompt.pk not in seen:
-            result.append(prompt)
-            seen.add(prompt.pk)
-    return result
+def _unchanged_matching_blocks(old, new):
+    if old.text == new.text:
+        return [(0, 0, len(old.units))]
+    return SequenceMatcher(None, old.units, new.units, autojunk=False).get_matching_blocks()
 
 
 def _project_unchanged_annotation(
@@ -349,6 +226,7 @@ def _project_unchanged_annotation(
     *,
     validate_context=False,
     recover_shifted=False,
+    matching_blocks=_unchanged_matching_blocks,
 ):
     start, end = annotation.start_offset, annotation.end_offset
     if start is None or end is None:
@@ -362,8 +240,8 @@ def _project_unchanged_annotation(
         after = _find_contextual_anchor(annotation, new)
         if len(before) != 1 or len(after) != 1:
             return None
-        start, end, _score = before[0]
-        expected = after[0][:2]
+        start, end = before[0]
+        expected = after[0]
     if validate_context and (
         annotation.prefix
         and not old.slice(0, start).endswith(annotation.prefix)
@@ -371,14 +249,9 @@ def _project_unchanged_annotation(
         and not old.slice(end, len(old.units)).startswith(annotation.suffix)
     ):
         return None
-    for block in SequenceMatcher(
-        None,
-        old.units,
-        new.units,
-        autojunk=False,
-    ).get_matching_blocks():
-        if block.a <= start and end <= block.a + block.size:
-            new_start = block.b + start - block.a
+    for old_start, new_offset, size in matching_blocks(old, new):
+        if old_start <= start and end <= old_start + size:
+            new_start = new_offset + start - old_start
             new_end = new_start + end - start
             if expected is not None and expected != (new_start, new_end):
                 return None
@@ -392,13 +265,6 @@ def _find_contextual_anchor(annotation, rendered):
     if not quote:
         return []
 
-    def normalized(value):
-        return re.sub(
-            r"(?:À commencer|En cours|Terminé)",
-            "<progress>",
-            value,
-        )
-
     matches = []
     offset = 0
     while True:
@@ -407,261 +273,83 @@ def _find_contextual_anchor(annotation, rendered):
             break
         start = byte_offset // 2
         end = start + len(quote) // 2
-        prefix_matches = bool(
-            annotation.prefix
-            and normalized(rendered.slice(0, start)).endswith(
-                normalized(annotation.prefix)
-            )
-        )
-        suffix_matches = bool(
-            annotation.suffix
-            and normalized(rendered.slice(end, len(rendered.units))).startswith(
-                normalized(annotation.suffix)
-            )
-        )
-        score = int(prefix_matches) + int(suffix_matches)
         if (
-            not annotation.prefix
-            and not annotation.suffix
-            or score
+            annotation.prefix and rendered.slice(0, start).endswith(annotation.prefix)
+            or annotation.suffix and rendered.slice(end, len(rendered.units)).startswith(annotation.suffix)
         ):
-            matches.append((start, end, score))
+            matches.append((start, end))
         offset = byte_offset + 2
     return matches
 
 
 @contextmanager
-def preserve_ee_tache_three_highlights(response, user, *, selected_prompt=None):
+def preserve_ee_tache_three_highlights(response, user):
     """Carry EE3 anchors that remain inside unchanged rendered text."""
     with transaction.atomic():
-        prompts = list(
-            response.prompts.filter(
+        by_path = {
+            prompt_detail_url(prompt): prompt
+            for prompt in response.prompts.filter(
                 is_active=True,
                 theme__is_active=True,
-            ).select_related(
-                "theme__task__part",
-                "family",
-                "response",
-            )
-        )
-        before = {
-            prompt.pk: effective_response(response, user, prompt=prompt)
-            for prompt in prompts
+            ).select_related("theme__task__part", "response")
         }
-        old_keys = {
-            prompt.pk: variant_annotation_key(prompt, before[prompt.pk])
-            for prompt in prompts
-        }
-        detail_paths = {
-            prompt.pk: prompt_detail_url(prompt)
-            for prompt in prompts
-        }
-        detail_filter = Q(pk__in=[])
-        for path in detail_paths.values():
-            detail_filter |= Q(source_path=path) | Q(
-                source_path__startswith=f"{path}?"
-            )
-        review_paths = {
-            reverse("study:review"),
-            reverse("study:part_review", args=["ee"]),
-            reverse("study:task_review", args=["ee", "tache-3"]),
-        }
-        review_filter = Q(pk__in=[])
-        for path in review_paths:
-            review_filter |= Q(source_path=path) | Q(
-                source_path__startswith=f"{path}?"
-            )
-        detail_keys = set(old_keys.values())
-        review_keys = {
-            f"{key}:{surface}"
-            for key in old_keys.values()
-            for surface in ("front", "back")
-        }
-        include_legacy = (
-            bool(before)
-            and not next(iter(before.values())).is_personal
-        )
-        legacy_key = f"response:{response.content_key}"
-        if include_legacy:
-            detail_keys.add(legacy_key)
-            review_keys.update(
-                f"{legacy_key}:{surface}"
-                for surface in ("front", "back")
-            )
-        annotations = list(
-            Annotation.objects.select_for_update()
-            .filter(
-                (
-                    detail_filter & Q(source_key__in=detail_keys)
-                    | review_filter & Q(source_key__in=review_keys)
-                ),
-                user=user,
-                kind=AnnotationKind.HIGHLIGHT,
-                start_offset__isnull=False,
-                end_offset__isnull=False,
-            )
-            .order_by("pk")
-        )
-        yield
-        if not annotations:
-            return
-        after = {
-            prompt.pk: effective_response(response, user, prompt=prompt)
-            for prompt in prompts
-        }
-        from study.review.progress import subject_progress_by_response
+        detail_filter = Q(source_path__in=by_path)
+        for path in by_path:
+            detail_filter |= Q(source_path__startswith=f"{path}?")
+        highlights = Annotation.objects.select_for_update().filter(
+            detail_filter,
+            user=user,
+            kind=AnnotationKind.HIGHLIGHT,
+            start_offset__isnull=False,
+            end_offset__isnull=False,
+        ).order_by("pk")
 
-        progress = subject_progress_by_response(user, {response.pk})[response.pk]
-        rendered = {
-            prompt.pk: {
-                "detail": (
-                    _render_ee_tache_three_root(prompt, before[prompt.pk]),
-                    _render_ee_tache_three_root(prompt, after[prompt.pk]),
-                ),
-                **{
-                    surface: (
-                        _render_response_review_root(
-                            prompt,
-                            before[prompt.pk],
-                            surface,
-                            prompts,
-                            progress,
-                        ),
-                        _render_response_review_root(
-                            prompt,
-                            after[prompt.pk],
-                            surface,
-                            prompts,
-                            progress,
-                        ),
-                    )
-                    for surface in ("front", "back")
+        @cache
+        def before(prompt):
+            content = effective_response(response, user, prompt=prompt)
+            return content, variant_annotation_key(prompt, content)
+
+        affected = []
+        for annotation in highlights:
+            prompt = by_path[annotation.source_path.partition("?")[0]]
+            content, key = before(prompt)
+            legacy = not content.is_personal and annotation.source_key == f"response:{response.content_key}"
+            if legacy or annotation.source_key == key:
+                affected.append((annotation, prompt, legacy))
+        yield
+
+        @cache
+        def rendered(prompt):
+            current = effective_response(response, user, prompt=prompt)
+            return (
+                _render_ee_tache_three_root(prompt, before(prompt)[0]),
+                _render_ee_tache_three_root(prompt, current),
+                variant_annotation_key(prompt, current),
+            )
+
+        # A save may move many highlights on the same publication.
+        matching_blocks = cache(_unchanged_matching_blocks)
+        for annotation, prompt, legacy in affected:
+            old, new, new_key = rendered(prompt)
+            offsets = _project_unchanged_annotation(
+                annotation, old, new,
+                validate_context=legacy,
+                recover_shifted=not legacy,
+                matching_blocks=matching_blocks,
+            )
+            if offsets is None:
+                continue
+            start, end = offsets
+            _move_anchor(
+                annotation,
+                {
+                    "source_key": new_key,
+                    "start_offset": start,
+                    "end_offset": end,
+                    "prefix": new.slice(max(0, start - 160), start),
+                    "suffix": new.slice(end, end + 160),
                 },
-            }
-            for prompt in prompts
-        }
-        for prompt in prompts:
-            new_key = variant_annotation_key(prompt, after[prompt.pk])
-            for surface in ("detail", "front", "back"):
-                suffix = "" if surface == "detail" else f":{surface}"
-                old, new = rendered[prompt.pk][surface]
-                candidates = [
-                    annotation
-                    for annotation in annotations
-                    if annotation.source_key == old_keys[prompt.pk] + suffix
-                ]
-                for annotation in candidates:
-                    if surface == "front":
-                        _move_anchor(
-                            annotation,
-                            {"source_key": new_key + suffix},
-                        )
-                        continue
-                    offsets = _project_unchanged_annotation(
-                        annotation,
-                        old,
-                        new,
-                        recover_shifted=surface == "detail",
-                    )
-                    if offsets is None:
-                        continue
-                    start, end = offsets
-                    _move_anchor(
-                        annotation,
-                        {
-                            "source_key": new_key + suffix,
-                            "start_offset": start,
-                            "end_offset": end,
-                            "prefix": new.slice(max(0, start - 160), start),
-                            "suffix": new.slice(end, end + 160),
-                        },
-                    )
-        if include_legacy:
-            for annotation in annotations:
-                surface = _annotation_surface(annotation, legacy_key)
-                if surface is None:
-                    continue
-                suffix = "" if surface == "detail" else f":{surface}"
-                prompt_order = _legacy_prompt_order(
-                    annotation,
-                    prompts,
-                    selected_prompt,
-                    detail_paths,
-                    surface=surface,
-                )
-                if surface == "front":
-                    matches = [
-                        (score, prompt, start, end)
-                        for prompt in prompt_order
-                        for start, end, score in _find_contextual_anchor(
-                            annotation,
-                            rendered[prompt.pk][surface][0],
-                        )
-                    ]
-                    if not matches:
-                        continue
-                    best_score = max(item[0] for item in matches)
-                    best = [item for item in matches if item[0] == best_score]
-                    query_values = parse_qs(
-                        urlsplit(annotation.source_path).query
-                    ).get("prompt", ())
-                    explicit_prompt_id = None
-                    if query_values:
-                        try:
-                            explicit_prompt_id = int(query_values[-1])
-                        except ValueError:
-                            pass
-                    chosen = next(
-                        (
-                            item
-                            for item in best
-                            if item[1].pk == explicit_prompt_id
-                        ),
-                        best[0] if len(best) == 1 else None,
-                    )
-                    if chosen is None:
-                        continue
-                    _score, prompt, start, end = chosen
-                    new = rendered[prompt.pk][surface][1]
-                    _move_anchor(
-                        annotation,
-                        {
-                            "source_key": variant_annotation_key(
-                                prompt,
-                                after[prompt.pk],
-                            ) + suffix,
-                            "start_offset": start,
-                            "end_offset": end,
-                            "prefix": new.slice(max(0, start - 160), start),
-                            "suffix": new.slice(end, end + 160),
-                        },
-                    )
-                    continue
-                for prompt in prompt_order:
-                    old, new = rendered[prompt.pk][surface]
-                    offsets = _project_unchanged_annotation(
-                        annotation,
-                        old,
-                        new,
-                        validate_context=True,
-                    )
-                    if offsets is None:
-                        continue
-                    start, end = offsets
-                    _move_anchor(
-                        annotation,
-                        {
-                            "source_key": variant_annotation_key(
-                                prompt,
-                                after[prompt.pk],
-                            ) + suffix,
-                            "start_offset": start,
-                            "end_offset": end,
-                            "prefix": new.slice(max(0, start - 160), start),
-                            "suffix": new.slice(end, end + 160),
-                        },
-                    )
-                    break
+            )
 
 
 def _render_questions(prompt, content, surface, prompts, *, dialogue=None):

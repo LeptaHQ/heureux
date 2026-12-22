@@ -1191,6 +1191,7 @@ class EeTacheThreePageTests(TestCase):
             "Par exemple, un élève pressé peut gagner du temps. "
             "De plus, elle peut soutenir les projets scolaires. "
             "Par exemple, les recettes peuvent financer des livres. "
+            "Cependant, les boissons sucrées ne doivent pas remplacer l’eau. "
             "En conclusion, cette mesure est utile si elle reste encadrée."
         )
 
@@ -1202,34 +1203,34 @@ class EeTacheThreePageTests(TestCase):
                 "Position",
                 "Argument 1",
                 "Argument 2",
+                "Nuance",
                 "Conclusion",
             ],
         )
         self.assertEqual(" ".join(block["text"] for block in blocks), text)
         self.assertEqual(
             [block["text"].split(",", 1)[0] for block in blocks],
-            ["Pour ma part", "Tout d’abord", "De plus", "En conclusion"],
+            ["Pour ma part", "Tout d’abord", "De plus", "Cependant", "En conclusion"],
         )
         self.assertEqual(
             sum(block["text"].count("Par exemple,") for block in blocks),
             2,
         )
 
-    def test_position_outline_accepts_one_example_for_two_developed_arguments(self):
+    def test_personal_outline_preserves_line_breaks_without_inventing_a_nuance(self):
         text = (
-            "Pour ma part, voici mon avis. "
-            "Tout d’abord, voici un argument. "
-            "Par exemple, voici un cas concret. "
-            "De plus, voici un second argument développé par sa conséquence. "
+            "Pour ma part, voici mon avis.\n\n"
+            "Tout d'abord, voici un argument.\n"
+            "Par exemple, voici un cas concret.\n"
+            "De plus, voici un second argument développé par sa conséquence.\n"
             "En conclusion, voici mon bilan."
         )
         blocks = ee_tache_three_position_blocks(text)
-        self.assertEqual(len(blocks), 4)
-        self.assertEqual(" ".join(block["text"] for block in blocks), text)
         self.assertEqual(
-            sum(block["text"].count("Par exemple,") for block in blocks),
-            1,
+            [block["label"] for block in blocks],
+            ["Position", "Argument 1", "Argument 2", "Conclusion"],
         )
+        self.assertEqual("".join(block["text"] + block["separator"] for block in blocks), text)
 
     @classmethod
     def setUpTestData(cls):
@@ -1350,6 +1351,26 @@ class EeTacheThreePageTests(TestCase):
         pack = self.client.get(reverse("study:offline_theme", args=["ee", self.task.slug, prompt.theme.slug])).json()
         item = next(item for item in pack["items"] if item["url"] == detail_url)
         self.assertIn("Réponse modèle", item["html"])
+        self.assertIn('data-outline-label="Nuance"', item["html"])
+
+    def test_reversed_documents_keep_their_own_synthesis_in_the_editor_and_offline(self):
+        prompt = Prompt.objects.get(content_key="ee-tache3:mai:combinaison-4")
+        self.assertEqual(prompt.response.content_key, "ee-tache3:avril:combinaison-17")
+        url = reverse("study:edit_response", args=["ee", self.task.slug, prompt.pk])
+        form = self.client.get(url).context["form"]
+        answer = {
+            field: form[field].value()
+            for field in ("reformulation", "position", "position_claire")
+        }
+        self.assertIn("Le premier craint que l’État s’endette", answer["position"])
+        self.assertIn("le second estime que ces compétitions", answer["position"])
+        self.assertEqual(answer["position_claire"], prompt.response.position_claire)
+        detail_url = prompt_detail_url(prompt)
+        self.assertRedirects(self.client.post(url, answer), detail_url)
+        self.assertFalse(PersonalResponse.objects.filter(user=self.user).exists())
+        pack = self.client.get(reverse("study:offline_theme", args=["ee", self.task.slug, prompt.theme.slug])).json()
+        item = next(item for item in pack["items"] if item["url"] == detail_url)
+        self.assertIn(answer["position"], item["html"])
 
     def test_written_response_can_be_personalized_from_its_edit_button(self):
         prompt = self._first_prompt()
@@ -1703,173 +1724,75 @@ class EeTacheThreePageTests(TestCase):
             variant_annotation_key(selected, current),
         )
 
-    def test_review_highlights_follow_an_ee3_response_edit(self):
-        from study.notes.anchors import _render_response_review_root
-        from study.review.progress import subject_progress_by_response
+    def test_personal_save_reuses_the_text_diff_for_detail_highlights(self):
+        from study.notes import anchors
 
-        response = Response.objects.filter(
-            theme__task=self.task,
-            prompts__is_canonical=True,
-        ).first()
-        prompt = response.prompts.get(is_canonical=True)
-        content = effective_response(response, self.user, prompt=prompt)
-        progress = subject_progress_by_response(
-            self.user,
-            {response.pk},
-        )[response.pk]
-        prompts = list(response.prompts.filter(is_active=True).select_related(
-            "theme__task__part",
-            "family",
-            "response",
-        ))
-        review_path = reverse("study:part_review", args=["ee"]) + (
-            f"?part=ee&task=tache-3&kind=spine"
-            f"&response={response.pk}&prompt={prompt.pk}"
-        )
+        prompt = self._first_prompt()
+        detail_url = prompt_detail_url(prompt)
+        edit_url = reverse("study:edit_response", args=["ee", "tache-3", prompt.pk])
+        content = effective_response(prompt.response, self.user, prompt=prompt)
         old_key = variant_annotation_key(prompt, content)
-        front = Annotation.objects.create(
-            user=self.user,
-            task=self.task,
-            kind=AnnotationKind.HIGHLIGHT,
-            source_path=review_path,
-            source_key=f"{old_key}:front",
-            quote=prompt.text,
-            start_offset=0,
-            end_offset=len(prompt.text),
-        )
-        rendered = _render_response_review_root(
-            prompt,
-            content,
-            "back",
-            prompts,
-            progress,
-        )
-        quote = content.position[:20]
-        encoded_quote = quote.encode("utf-16-le")
-        start = rendered.text.index(encoded_quote) // 2
-        back = Annotation.objects.create(
-            user=self.user,
-            task=self.task,
-            kind=AnnotationKind.HIGHLIGHT,
-            source_path=review_path,
-            source_key=f"{old_key}:back",
-            quote=quote,
-            start_offset=start,
-            end_offset=start + len(encoded_quote) // 2,
-            prefix=rendered.slice(max(0, start - 160), start),
-            suffix=rendered.slice(
-                start + len(encoded_quote) // 2,
-                start + len(encoded_quote) // 2 + 160,
-            ),
-        )
-        legacy_quote = content.position[21:41]
-        encoded_legacy_quote = legacy_quote.encode("utf-16-le")
-        legacy_start = rendered.text.index(encoded_legacy_quote) // 2
-        legacy_back = Annotation.objects.create(
-            user=self.user,
-            task=self.task,
-            kind=AnnotationKind.HIGHLIGHT,
-            source_path=review_path,
-            source_key=f"response:{response.content_key}:back",
-            quote=legacy_quote,
-            start_offset=legacy_start,
-            end_offset=legacy_start + len(encoded_legacy_quote) // 2,
-            prefix=rendered.slice(max(0, legacy_start - 160), legacy_start),
-            suffix=rendered.slice(
-                legacy_start + len(encoded_legacy_quote) // 2,
-                legacy_start + len(encoded_legacy_quote) // 2 + 160,
-            ),
-        )
+        old = anchors._render_ee_tache_three_root(prompt, content)
+        highlights = []
+        for quote in ("Documents sources", content.position[-35:], content.position_claire[-35:]):
+            encoded = quote.encode("utf-16-le")
+            start = old.text.index(encoded) // 2
+            highlights.append(Annotation.objects.create(
+                user=self.user,
+                task=self.task,
+                kind=AnnotationKind.HIGHLIGHT,
+                source_path=f"{detail_url}?deduplicate=0",
+                source_key=old_key,
+                quote=quote,
+                start_offset=start,
+                end_offset=start + len(encoded) // 2,
+            ))
 
-        self.client.post(
-            reverse(
-                "study:edit_response",
-                args=[self.task.part.slug, self.task.slug, prompt.pk],
-            ),
-            {
-                "reformulation": "Titre personnel pour la révision",
-                "position": content.position,
-                "position_claire": content.position_claire,
+        _, rest_of_synthesis = content.position.split(" ", 1)
+        synthesis_start = highlights[1].start_offset
+        with (
+            patch.object(anchors, "SequenceMatcher", wraps=anchors.SequenceMatcher) as matcher,
+            patch.object(
+                anchors, "_render_ee_tache_three_root",
+                wraps=anchors._render_ee_tache_three_root,
+            ) as render_detail,
+        ):
+            saved = self.client.post(edit_url, {
+                "reformulation": content.reformulation,
+                "position": f"Globalement, {rest_of_synthesis}",
+                "position_claire": "Je préfère une autre proposition.",
                 "action": "save",
-            },
-        )
+            })
 
-        current = effective_response(response, self.user, prompt=prompt)
+        self.assertRedirects(saved, f"{detail_url}?saved=1", fetch_redirect_response=False)
+        self.assertEqual(matcher.call_count, 1)
+        self.assertEqual(render_detail.call_count, 2)
+        current = effective_response(prompt.response, self.user, prompt=prompt)
         new_key = variant_annotation_key(prompt, current)
-        front.refresh_from_db()
-        back.refresh_from_db()
-        legacy_back.refresh_from_db()
-        self.assertEqual(front.source_key, f"{new_key}:front")
-        self.assertEqual(back.source_key, f"{new_key}:back")
-        self.assertEqual(legacy_back.source_key, f"{new_key}:back")
+        new = anchors._render_ee_tache_three_root(prompt, current)
+        for highlight in highlights[:2]:
+            highlight.refresh_from_db()
+            self.assertEqual(highlight.source_key, new_key)
+            self.assertEqual(new.slice(highlight.start_offset, highlight.end_offset), highlight.quote)
+        self.assertNotEqual(highlights[1].start_offset, synthesis_start)
+        highlights[-1].refresh_from_db()
+        self.assertEqual(highlights[-1].source_key, old_key)
 
-    def test_queryless_legacy_review_highlight_keeps_its_alias(self):
-        from study.notes.anchors import _render_response_review_root
-        from study.review.progress import subject_progress_by_response
-
-        response = Response.objects.filter(
-            theme__task=self.task,
-            prompts__is_canonical=True,
-        ).filter(
-            prompts__is_canonical=False,
-        ).distinct().first()
-        canonical = response.prompts.get(is_canonical=True)
-        alias = response.prompts.filter(is_canonical=False).first()
-        content = effective_response(response, self.user, prompt=alias)
-        progress = subject_progress_by_response(
-            self.user,
-            {response.pk},
-        )[response.pk]
-        prompts = list(response.prompts.filter(is_active=True).select_related(
-            "theme__task__part",
-            "family",
-            "response",
-        ))
-        rendered = _render_response_review_root(
-            alias,
-            content,
-            "front",
-            prompts,
-            progress,
-        )
-        quote = alias.text
-        encoded_quote = quote.encode("utf-16-le")
-        start = rendered.text.index(encoded_quote) // 2
-        legacy = Annotation.objects.create(
-            user=self.user,
-            task=self.task,
-            kind=AnnotationKind.HIGHLIGHT,
-            source_path=reverse("study:review"),
-            source_key=f"response:{response.content_key}:front",
-            quote=quote,
-            start_offset=start,
-            end_offset=start + len(encoded_quote) // 2,
-            prefix=rendered.slice(max(0, start - 160), start),
-            suffix=rendered.slice(
-                start + len(encoded_quote) // 2,
-                start + len(encoded_quote) // 2 + 160,
-            ),
-        )
-
-        self.client.post(
-            reverse(
-                "study:edit_response",
-                args=[self.task.part.slug, self.task.slug, canonical.pk],
-            ),
-            {
-                "reformulation": "Titre personnel depuis le sujet canonique",
-                "position": content.position,
-                "position_claire": content.position_claire,
-                "action": "save",
-            },
-        )
-
-        current = effective_response(response, self.user, prompt=alias)
-        legacy.refresh_from_db()
-        self.assertEqual(
-            legacy.source_key,
-            f"{variant_annotation_key(alias, current)}:front",
-        )
+    def test_save_without_detail_highlights_skips_annotation_rendering(self):
+        prompt = self._first_prompt()
+        content = effective_response(prompt.response, self.user, prompt=prompt)
+        with patch("study.notes.anchors._render_ee_tache_three_root") as render_detail:
+            saved = self.client.post(
+                reverse("study:edit_response", args=["ee", "tache-3", prompt.pk]),
+                {
+                    "reformulation": "Un nouveau titre",
+                    "position": content.position,
+                    "position_claire": content.position_claire,
+                    "action": "save",
+                },
+            )
+        self.assertEqual(saved.status_code, 302)
+        render_detail.assert_not_called()
 
     def test_audited_paraphrases_share_links_response_and_progress(self):
         payload = json.loads(
@@ -2269,37 +2192,26 @@ class EeTacheThreePageTests(TestCase):
         self.assertNotContains(month_page, "Combinaison")
         self.assertNotContains(detail, "Combinaison")
 
-    def test_subject_copy_preserves_every_published_source_defect(self):
+    def test_subject_copy_includes_the_adapted_documents_and_the_source_note(self):
         sources = [
             source
             for month in self.months
             for source in month.combinaisons
         ]
-        unusable = [
-            source
-            for source in sources
-            if (
-                source.document1_invalid
-                or source.document2_missing
-                or source.documents_identical
-            )
-        ]
-        self.assertEqual(len(unusable), 4)
-
-        for source in unusable:
+        adapted = [source for source in sources if source.source_note]
+        self.assertEqual(len(adapted), 8)
+        for source in adapted:
             prompt = Prompt.objects.get(content_key=source.content_key)
             with self.subTest(content_key=source.content_key):
                 response = self.client.get(prompt_detail_url(prompt))
 
                 self.assertEqual(response.status_code, 200)
-                self.assertNotContains(
-                    response,
-                    "AI Examiner Prompt",
-                )
-                self.assertIn(
-                    "Source note :",
-                    response.context["ee_subject_copy_text"],
-                )
+                self.assertContains(response, source.source_note)
+                copied = response.context["ee_subject_copy_text"]
+                self.assertIn(source.document1, copied)
+                self.assertIn(source.document2, copied)
+                self.assertIn(f"Source note :\n{source.source_note}", copied)
+                self.assertNotIn(source.source_note, response.context["ee_response_copy_text"])
 
         title_only = next(
             source
@@ -2373,26 +2285,25 @@ class EeTacheThreePageTests(TestCase):
             fetch_redirect_response=False,
         )
 
-    def test_source_defect_warning_is_visible_on_the_subject(self):
+    def test_reconstructed_uniform_document_is_labelled_and_not_used_in_a_simulation(self):
         prompt = Prompt.objects.get(
             content_key="ee-tache3:decembre:combinaison-10"
         )
         response = self.client.get(prompt_detail_url(prompt))
 
-        self.assertContains(
-            response,
-            "premier document est invalide dans la source et a été retiré",
-        )
+        self.assertContains(response, "Document 1 reconstitué pour l’entraînement")
         self.assertNotContains(
             response,
             "Vous avez étudié dans une université à l'étranger pendant six mois",
         )
-        self.assertNotIn("Document 1", response.context["source_documents_html"])
+        self.assertIn("Document 1", response.context["source_documents_html"])
         self.assertIn("Document 2", response.context["source_documents_html"])
-        self.assertIn(
-            "(document retiré : contenu invalide dans la source publiée)",
-            response.context["ee_subject_copy_text"],
-        )
+        self.assertNotContains(response, "Lancer la simulation écrite")
+        pack = self.client.get(reverse(
+            "study:offline_theme", args=["ee", self.task.slug, prompt.theme.slug],
+        )).json()
+        item = next(item for item in pack["items"] if item["url"] == prompt_detail_url(prompt))
+        self.assertIn(response.context["ee_source_note"], item["html"])
 
     def test_removed_practice_and_legacy_memory_routes(self):
         overview = self.client.get(

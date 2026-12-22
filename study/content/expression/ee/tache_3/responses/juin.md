@@ -4,7 +4,7 @@
 
 ## Combinaison 1
 
-**Sujet :** Photo sur le CV : pour ou contre ?
+**Sujet :** Faut-il mettre une photo sur son CV ?
 
 ### La photo sur le CV : l’équité avant l’apparence
 
@@ -12,53 +12,53 @@
 
 Les deux documents abordent la photo sur le CV. Le premier propose de l’interdire pour limiter les discriminations et rappelle que les recruteurs regardent surtout l’expérience et les diplômes. En revanche, le second rapporte que certains employeurs la trouvent utile pour se souvenir des candidats. D’autres la jugent pertinente pour les postes d’accueil.
 
-**Partie 2 — Point de vue personnel (94 mots)**
+**Partie 2 — Point de vue personnel (105 mots)**
 
-Pour ma part, je préfère les CV sans photo, même pour les métiers en contact avec le public. Tout d’abord, une photo peut influencer le choix du recruteur. Sans elle, il peut se concentrer sur les diplômes et l’expérience de chaque candidat. De plus, une photo ne montre pas comment une personne accueille un client. Par exemple, pour choisir un réceptionniste, un hôtel peut demander à chaque candidat de répondre à la plainte d’un voyageur. En conclusion, je recommande un CV sans photo et un exercice pratique pour que chacun puisse montrer ses compétences.
+Pour ma part, je préfère envoyer un CV sans photo pour que le recruteur s’intéresse d’abord à mes compétences. Tout d’abord, on limite ainsi les préjugés. Un candidat qui paraît très jeune peut déjà avoir dix ans d’expérience. De plus, une photo ne montre pas comment on accueille un client. Par exemple, pour choisir un réceptionniste, un hôtel peut demander aux candidats de répondre à la plainte d’un voyageur. Cependant, je comprends qu’après plusieurs entretiens, une photo puisse aider à se souvenir d’un candidat. En conclusion, j’enverrais mon CV sans photo. Pour se souvenir de chaque candidat, le recruteur peut noter ses réponses pendant l’entretien.
 
-**Total : 155 mots (titre compris)**
+**Total : 166 mots (titre compris)**
 
 ---
 
 ## Combinaison 2
 
-**Sujet :** Vie en colocation entre adultes.
+**Sujet :** À quelles conditions la colocation entre adultes est-elle avantageuse ?
 
-### La colocation entre adultes : un équilibre à construire
+### Colocation entre adultes : des règles à fixer dès le départ
 
-**Partie 1 — Synthèse (51 mots)**
+**Partie 1 — Synthèse (52 mots)**
 
-Un seul document est disponible sur la colocation entre adultes, car le second manque dans la source. Le texte publié explique que la vie commune exige des règles sur le bruit, les invités et la vaisselle. Il insiste sur le respect mutuel, l’organisation et le dialogue pour résoudre les difficultés quotidiennes.
+Les deux documents abordent la colocation entre adultes. Le premier recommande de fixer des règles et de discuter des problèmes de bruit, de visites ou de ménage. De son côté, le second souligne que le partage du loyer et des charges permet de vivre dans un logement plus spacieux à moindre coût.
 
-**Partie 2 — Point de vue personnel (96 mots)**
+**Partie 2 — Point de vue personnel (105 mots)**
 
-Pour ma part, je pense qu’une colocation réussie repose sur des règles simples et une bonne communication. Tout d’abord, partager les tâches dès le départ évite les malentendus. Par exemple, trois colocataires peuvent essayer un calendrier de ménage pendant un mois, puis échanger les jours qui ne leur conviennent pas. De plus, parler de ses habitudes permet de mieux respecter le repos des autres. Quand on sait qu’un colocataire se lève tôt, on évite d’inviter des amis tard le soir. En conclusion, je conseille de répartir les tâches ensemble et de respecter les horaires de chacun.
+Pour ma part, je trouve la colocation avantageuse, à condition que les règles soient claires dès le départ. Tout d’abord, le partage du loyer permet de vivre plus confortablement. Par exemple, pour le prix d’un studio, je peux louer une chambre dans une maison avec jardin. De plus, fixer des horaires évite les disputes. Comme je pars plus tôt, j’utilise la salle de bains en premier. Cependant, si je travaille de nuit, la musique de mon colocataire risque de me réveiller en pleine journée. En conclusion, avant d’emménager, je proposerais de fixer des règles sur le bruit et de les revoir si nos horaires changent.
 
-**Total : 155 mots (titre compris)**
+**Total : 167 mots (titre compris)**
 
 ---
 
 ## Combinaison 3
 
-**Sujet :** L'aide aux personnes pauvres.
+**Sujet :** Les dons en hiver suffisent-ils pour aider les personnes sans abri ?
 
-### Aider les plus pauvres : de l’urgence à l’autonomie
+### Aider les sans-abri : des dons utiles, mais pas suffisants
 
-**Partie 1 — Synthèse (53 mots)**
+**Partie 1 — Synthèse (58 mots)**
 
-Un seul document est disponible sur l’aide aux personnes pauvres, car le second manque dans la source. Le témoignage publié raconte que son auteur donne chaque hiver un peu de temps et d’argent aux personnes sans abri ou aux associations. Il présente ce geste ponctuel et saisonnier comme une solidarité accessible à tous.
+Les deux documents abordent l’aide aux personnes sans abri. Le premier présente les dons de temps ou d’argent en hiver comme un geste de solidarité accessible à tous. En revanche, le second estime que ces dons soulagent surtout la conscience du donateur. Il préfère aider toute l’année les personnes sans abri à retrouver un logement et un emploi.
 
-**Partie 2 — Point de vue personnel (95 mots)**
+**Partie 2 — Point de vue personnel (103 mots)**
 
-Pour ma part, je trouve important d’aider les personnes sans abri en hiver, mais aussi le reste de l’année. Tout d’abord, un petit don peut répondre à un besoin urgent. Une personne qui a froid a besoin d’un repas chaud et d’un abri le soir même. De plus, donner régulièrement de son temps peut aider quelqu’un à retrouver son autonomie. Par exemple, un bénévole peut aider une personne à lire son courrier chaque semaine, puis lui apprendre à répondre seule. En conclusion, je préfère associer des dons ponctuels à un soutien régulier, même après l’hiver.
+Pour ma part, je pense que les dons en hiver sont utiles, mais qu’ils ne suffisent pas. Tout d’abord, ils répondent à un besoin urgent. Par exemple, une association peut payer une nuit d’hôtel à une famille qui dort dans la rue. De plus, un suivi régulier aide cette famille à trouver un logement durable. Un bénévole peut l’accompagner aux visites et l’aider à préparer son dossier. Cependant, tout le monde n’a pas la possibilité de faire du bénévolat chaque semaine. En conclusion, je soutiendrais toute l’année les associations qui proposent un hébergement et un suivi, en donnant du temps ou de l’argent.
 
-**Total : 156 mots (titre compris)**
+**Total : 170 mots (titre compris)**
 
 ---
 
 ## Combinaison 13
 
-**Sujet :** Travail : Pour ou contre ?
+**Sujet :** Quelle place le travail doit-il occuper dans notre vie ?
 
 ### Le travail : s’accomplir sans sacrifier sa vie
 
@@ -66,17 +66,17 @@ Pour ma part, je trouve important d’aider les personnes sans abri en hiver, ma
 
 Les deux documents abordent la place du travail dans la vie. Le premier dénonce la fatigue et le manque de temps pour les proches, puis propose de travailler moins. En revanche, le second souligne que l’emploi construit l’identité, crée des relations et nourrit le sentiment d’être utile.
 
-**Partie 2 — Point de vue personnel (93 mots)**
+**Partie 2 — Point de vue personnel (102 mots)**
 
-Pour ma part, je pense que le travail est important, mais qu’il faut aussi garder du temps pour ses proches. Tout d’abord, travailler en équipe permet de se sentir utile. Quand j’aide un collègue à résoudre un problème, je vois ce que je peux apporter aux autres. De plus, des horaires raisonnables facilitent la vie de famille. Par exemple, une entreprise pourrait répartir les tâches sur quatre jours pour que les parents puissent passer le mercredi avec leurs enfants. En conclusion, je tiens autant à ma vie professionnelle qu’aux moments passés en famille.
+Pour ma part, je pense que le travail doit avoir une place importante dans notre vie, sans prendre celle de nos proches. Tout d’abord, il nous donne le sentiment d’être utiles. Par exemple, après des semaines d’efforts, quel plaisir pour un professeur de voir un élève lire seul son premier livre ! De plus, on y noue des amitiés, car on partage chaque jour des repas, des réussites et parfois des difficultés. Cependant, si on passe toutes ses soirées au bureau, on ne voit presque plus ses enfants. En conclusion, j’accepterais de travailler un peu moins pour passer davantage de temps en famille.
 
-**Total : 147 mots (titre compris)**
+**Total : 156 mots (titre compris)**
 
 ---
 
 ## Combinaison 14
 
-**Sujet :** Faut-il faire ses courses dans des petits magasins ou dans des supermarchés ?
+**Sujet :** Où faire ses courses : dans les commerces de proximité ou au supermarché ?
 
 ### Petits commerces ou supermarchés : concilier proximité et praticité
 
@@ -84,10 +84,10 @@ Pour ma part, je pense que le travail est important, mais qu’il faut aussi gar
 
 Les deux documents abordent les lieux où faire ses courses. Le premier valorise la variété, le stationnement et les promotions des supermarchés. En revanche, le second défend les commerces de quartier pour soutenir l’économie locale, obtenir des produits frais de qualité et renforcer la convivialité entre voisins.
 
-**Partie 2 — Point de vue personnel (89 mots)**
+**Partie 2 — Point de vue personnel (98 mots)**
 
-Pour ma part, je préfère faire mes courses dans mon quartier, mais je vais aussi au supermarché. Tout d’abord, acheter chez les petits commerçants les aide à garder leur magasin ouvert. Cela permet aux habitants de faire leurs courses à pied et de rencontrer leurs voisins. De plus, les promotions au supermarché permettent de faire des économies. Par exemple, quand ma lessive est à moitié prix, j’en achète assez pour plusieurs mois. En conclusion, le plus important pour moi est de soutenir les commerces locaux sans dépasser mon budget.
+Pour ma part, je privilégie les commerces de quartier sans renoncer aux supermarchés. Tout d’abord, faire mes courses près de chez moi me fait gagner du temps. Je peux passer à la boulangerie en rentrant du travail. De plus, mes achats contribuent à maintenir des emplois dans le quartier. Par exemple, grâce aux clients qui viennent chaque matin, le boulanger peut continuer à payer son apprenti. Cependant, pour une famille nombreuse, les promotions du supermarché peuvent faire une vraie différence. En conclusion, j’achèterais le pain et les légumes dans mon quartier et les produits en promotion au supermarché.
 
-**Total : 144 mots (titre compris)**
+**Total : 153 mots (titre compris)**
 
 ---

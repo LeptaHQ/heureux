@@ -5,6 +5,7 @@ import re
 from django.test import SimpleTestCase
 
 from study.catalogue import loader as content
+from study.notes.anchors import ee_tache_three_position_blocks
 
 
 class EeTacheThreeSkeletonTests(SimpleTestCase):
@@ -47,6 +48,7 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
     first_argument_marker = "Tout d’abord,"
     concrete_support_marker = "Par exemple,"
     second_argument_marker = "De plus,"
+    nuance_marker = "Cependant,"
     conclusion_marker = "En conclusion,"
     support_pattern = re.compile(
         r"[.!?:]\s+\S"
@@ -74,6 +76,7 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
             text.find(self.stance_marker),
             text.find(self.first_argument_marker),
             text.find(self.second_argument_marker),
+            text.find(self.nuance_marker),
             text.find(self.conclusion_marker),
         )
         self.assertTrue(all(offset >= 0 for offset in offsets), text)
@@ -85,11 +88,18 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
         self.assertGreaterEqual(content._ee_word_count(second_argument), 8, text)
         self.assertRegex(first_argument, self.support_pattern, text)
         self.assertRegex(second_argument, self.support_pattern, text)
+        blocks = ee_tache_three_position_blocks(text)
+        self.assertEqual(
+            [block["label"] for block in blocks],
+            ["Position", "Argument 1", "Argument 2", "Nuance", "Conclusion"],
+        )
+        self.assertEqual("".join(block["text"] + block["separator"] for block in blocks), text)
         for marker in (
             self.stance_marker,
             self.first_argument_marker,
             self.concrete_support_marker,
             self.second_argument_marker,
+            self.nuance_marker,
             self.conclusion_marker,
         ):
             self.assertEqual(text.count(marker), 1, text)
@@ -179,11 +189,11 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
             source["ee-tache3:avril:combinaison-4"].point_de_vue,
         )
         self.assertIn(
-            "répartir les tâches sur quatre jours",
+            "si on passe toutes ses soirées au bureau",
             source["ee-tache3:mai:combinaison-3"].point_de_vue,
         )
         self.assertIn(
-            "consulter un professionnel si leur enfant n’arrive plus à s’arrêter",
+            "je consulterais un professionnel si la situation ne s’améliorait pas",
             source["ee-tache3:mai:combinaison-3-bis"].point_de_vue,
         )
         self.assertNotIn(
@@ -199,7 +209,7 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
             source["ee-tache3:novembre:combinaison-10"].point_de_vue,
         )
         self.assertIn(
-            "Le texte exploitable constate",
+            "des adolescents trouvent l’uniforme trop chaud",
             source["ee-tache3:decembre:combinaison-10"].synthese,
         )
 
@@ -224,46 +234,45 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
         effective = self.response_by_key
         flight = effective["ee-tache3:janvier:combinaison-19"].position_claire
         self.assertIn("les frais de bagage peuvent augmenter la facture", flight)
-        self.assertIn("avec une valise, un aller-retour à bas prix", flight)
+        self.assertIn("Avec une valise, un aller-retour à bas prix", flight)
         self.assertIn("peut coûter plus cher qu’un billet classique", flight)
-        self.assertIn("la sécurité soit garantie quel que soit le tarif", flight)
+        self.assertIn("à condition que la sécurité soit garantie", flight)
+        self.assertIn("je comparerais les prix, bagages compris", flight)
         self.assertNotIn("meilleures garanties de sécurité", flight)
         devices = effective["ee-tache3:aout:combinaison-13"].position_claire
-        self.assertIn("des mises à jour régulières corrigent certaines failles", devices)
-        self.assertIn("une caméra dont le fabricant assure les mises à jour", devices)
+        self.assertIn("Des mises à jour régulières corrigent certaines failles, mais pas toutes", devices)
+        self.assertIn("je limiterais l’accès à mes données", devices)
         street_art = effective["ee-tache3:novembre:combinaison-10"].position_claire
-        self.assertIn("apporter des clients aux commerces voisins", street_art)
-        self.assertIn("une promenade autour de fresques autorisées", street_art)
-        self.assertIn("près des cafés et des boutiques", street_art)
+        self.assertIn("faire connaître leur travail", street_art)
+        self.assertIn("une visite guidée des fresques avec les artistes du quartier", street_art)
+        self.assertIn("après consultation des habitants", street_art)
 
-    def test_complete_source_pairs_use_the_flexible_synthesis_frame(self):
+    def test_homework_answers_distinguish_revision_from_equal_access_to_help(self):
+        revision = self.response_by_key["ee-tache3:mars:combinaison-6"].position_claire
+        self.assertIn("à condition que les enfants puissent les faire seuls en quinze minutes", revision)
+        self.assertIn("fermer son cahier et les écrire de mémoire", revision)
+        self.assertIn("les exercices difficiles pour la classe", revision)
+        access = self.response_by_key["ee-tache3:juillet:combinaison-9"].position_claire
+        self.assertIn("apprendre deux vers chaque soir", access)
+        self.assertIn("les vers qu’il oublie", access)
+        self.assertIn("une étude gratuite après la classe", access)
+
+    def test_every_practice_question_has_two_texts_and_a_comparison(self):
         for source in self.sources:
-            if (
-                source.document2_missing
-                or source.documents_identical
-                or source.document1_invalid
-            ):
-                continue
             with self.subTest(key=source.content_key):
+                self.assertTrue(source.sujet.endswith(" ?"))
+                self.assertTrue(source.document1 and source.document2)
+                self.assertNotEqual(source.document1, source.document2)
                 self.assert_synthesis_frame(source.synthese)
 
     def test_complete_effective_pairs_use_the_flexible_synthesis_frame(self):
-        defective_keys = {
-            source.content_key
-            for source in self.sources
-            if (
-                source.document2_missing
-                or source.documents_identical
-                or source.document1_invalid
-            )
-        }
         for response in self.responses:
-            if response.content_key in defective_keys:
-                continue
             with self.subTest(key=response.content_key):
                 self.assert_synthesis_frame(response.position)
+                for prompt in response.prompts:
+                    self.assertEqual(prompt.text, self.source_by_key[prompt.content_key].sujet)
 
-    def test_defective_sources_are_described_instead_of_completed(self):
+    def test_repaired_pairs_are_labelled_and_excluded_from_simulations(self):
         defective = {
             source.content_key: source
             for source in self.sources
@@ -282,14 +291,7 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
                 "ee-tache3:decembre:combinaison-10",
             },
         )
-        self.assertIn(
-            "documents publiés sont identiques",
-            defective["ee-tache3:mai:combinaison-3-bis"].synthese,
-        )
-        for key in (
-            "ee-tache3:juin:combinaison-2",
-            "ee-tache3:juin:combinaison-3",
-            "ee-tache3:decembre:combinaison-10",
-        ):
+        for key, source in defective.items():
             with self.subTest(key=key):
-                self.assertIn("Un seul document", defective[key].synthese)
+                self.assertIn("entraînement", source.source_note)
+                self.assertFalse(source.has_usable_documents)

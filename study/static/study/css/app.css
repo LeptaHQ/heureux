@@ -2534,12 +2534,6 @@ h2 { font-size: 1.3rem; letter-spacing: -0.01em; }
   margin-bottom: 0.15rem;
 }
 .ee-subject-consigne .tache-two-consigne__actions .icon-button { width: 36px; height: 36px; }
-.ee-subject-consigne .ee-subject-consigne__subject {
-  margin-top: 0.22rem;
-  color: var(--text);
-  font-size: 0.92rem;
-  line-height: 1.4;
-}
 .tache-two-question-section {
   margin-top: 0.4rem;
 }
@@ -7056,6 +7050,7 @@ html[data-collection-view-mode="table"]
 }
 .ee-position-block::before {
   content: attr(data-outline-label);
+  content: attr(data-outline-label) / "";
   display: block;
   margin-bottom: 0.18rem;
   color: var(--subject-accent, var(--primary));

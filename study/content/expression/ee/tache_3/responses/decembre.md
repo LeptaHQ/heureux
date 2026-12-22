@@ -4,7 +4,7 @@
 
 ## Combinaison 1
 
-**Sujet :** Que pensez-vous des maisons de retraite?
+**Sujet :** Vaut-il mieux vieillir auprès de sa famille ou en maison de retraite ?
 
 ### Les maisons de retraite : accompagner sans rompre les liens
 
@@ -12,17 +12,17 @@
 
 Les deux documents abordent la prise en charge des personnes âgées. Le premier décrit une société où les familles accueillent leurs proches devenus dépendants plutôt que de les confier à des inconnus. En revanche, le second affirme que les maisons de retraite réduisent l’isolement, assurent des soins adaptés et rassurent les familles, malgré leur coût.
 
-**Partie 2 — Point de vue personnel (96 mots)**
+**Partie 2 — Point de vue personnel (100 mots)**
 
-Pour ma part, si le prix reste abordable, une maison de retraite peut aider la famille sans la remplacer. Tout d’abord, un suivi régulier permet de repérer rapidement un problème de santé. Une infirmière qui connaît bien un résident remarque plus facilement un changement dans ses habitudes. De plus, une résidence proche de la famille facilite les visites. Par exemple, si la résidence est près de mon bureau, je peux déjeuner avec ma mère après sa partie de cartes. En conclusion, le plus important est de choisir selon les soins nécessaires, la distance et le budget.
+Pour ma part, je préfère une maison de retraite proche de la famille lorsque les soins deviennent difficiles à assurer à domicile. Tout d’abord, le personnel peut repérer rapidement un problème. Par exemple, une aide-soignante qui voit une résidente perdre l’appétit plusieurs jours de suite peut prévenir l’infirmière. De plus, les activités communes rompent l’isolement. Une partie de cartes permet de discuter avec ses voisins même les jours sans visite. Cependant, une place coûte parfois plus cher que la pension de la personne. En conclusion, je choisirais un établissement proche, à condition que le prix reste abordable pour la famille.
 
-**Total : 160 mots (titre compris)**
+**Total : 164 mots (titre compris)**
 
 ---
 
 ## Combinaison 2
 
-**Sujet :** Les cours de langue en ligne.
+**Sujet :** Peut-on apprendre une langue efficacement en ligne ?
 
 ### Les langues en ligne : flexibilité et encadrement
 
@@ -30,17 +30,17 @@ Pour ma part, si le prix reste abordable, une maison de retraite peut aider la f
 
 Les deux documents abordent les cours de langue en ligne. Le premier apprécie leur disponibilité, la liberté d’organiser son horaire et les économies de déplacement. En revanche, le second rappelle qu’ils nécessitent une connexion fiable, un équipement adapté, beaucoup d’autonomie et une motivation durable pour ne pas abandonner.
 
-**Partie 2 — Point de vue personnel (93 mots)**
+**Partie 2 — Point de vue personnel (104 mots)**
 
-Pour ma part, je recommande les cours de langue en ligne si on a une bonne connexion et un professeur disponible. Tout d’abord, chacun peut choisir ses horaires. Même après une longue journée de travail, on peut revoir une leçon chez soi sans se déplacer. De plus, les conseils du professeur aident à garder confiance quand on fait des erreurs. Par exemple, après avoir répété son exposé avec lui en vidéo, une élève ose le présenter en français. En conclusion, je souhaite que les cours en ligne associent travail personnel et échanges réguliers.
+Pour ma part, les cours de langue en ligne sont efficaces, à condition que les élèves puissent parler régulièrement avec un professeur. Tout d’abord, on peut étudier à son rythme. Par exemple, je peux revoir une vidéo en français jusqu’à ce que je comprenne le dialogue sans sous-titres. De plus, les conseils d’un professeur m’encouragent à continuer. Quand il me montre comment placer mes lèvres, j’arrive enfin à prononcer le « u » de « rue ». Cependant, si la connexion se coupe souvent, il devient difficile de suivre une conversation. En conclusion, je recommande d’alterner les exercices et les échanges en direct si la connexion le permet.
 
-**Total : 148 mots (titre compris)**
+**Total : 159 mots (titre compris)**
 
 ---
 
 ## Combinaison 3
 
-**Sujet :** Les animaux de compagnie au travail.
+**Sujet :** Faut-il autoriser les animaux de compagnie au travail ?
 
 ### Les animaux au bureau : le bien-être sous conditions
 
@@ -48,17 +48,17 @@ Pour ma part, je recommande les cours de langue en ligne si on a une bonne conne
 
 Les deux documents abordent la présence d’animaux de compagnie au travail. Le premier estime qu’elle réduit le stress, améliore l’ambiance entre collègues et renforce la motivation. En revanche, le second redoute les allergies, les comportements imprévisibles et les distractions, qui peuvent nuire au confort des salariés et à leur productivité.
 
-**Partie 2 — Point de vue personnel (95 mots)**
+**Partie 2 — Point de vue personnel (98 mots)**
 
-Pour ma part, je préfère que les animaux restent à la maison quand plusieurs collègues partagent le même bureau. Tout d’abord, le bruit peut empêcher les employés de se concentrer. Quand un chien aboie pendant une réunion, on peut perdre le fil de la discussion. De plus, les personnes allergiques doivent pouvoir travailler avec leurs collègues. Par exemple, un employé ne devrait pas avoir à s’isoler dans une autre pièce parce qu’un collègue amène son chat. En conclusion, même si les animaux aident certaines personnes à se détendre, le bureau doit rester agréable pour tous.
+Pour ma part, je suis favorable à la présence d’un chien au bureau, à condition que toute l’équipe soit d’accord. Tout d’abord, il facilite les rencontres. Par exemple, deux collègues qui se croisent sans se parler peuvent faire connaissance en le promenant pendant la pause. De plus, sa présence peut aider à se détendre. Après un appel difficile, passer quelques minutes à jouer avec lui permet de penser à autre chose. Cependant, même un chien très calme peut provoquer une réaction chez une personne allergique. En conclusion, je renoncerais à l’amener si sa présence gênait un seul collègue.
 
-**Total : 153 mots (titre compris)**
+**Total : 156 mots (titre compris)**
 
 ---
 
 ## Combinaison 4
 
-**Sujet :** Les publicités
+**Sujet :** Faut-il mieux encadrer la publicité ?
 
 ### La publicité : informer sans envahir
 
@@ -66,17 +66,17 @@ Pour ma part, je préfère que les animaux restent à la maison quand plusieurs 
 
 Les deux documents abordent la publicité. Le premier souligne qu’elle fait connaître les produits, annonce des promotions, permet de comparer les prix et finance certains services gratuits. En revanche, le second dénonce son omniprésence, les interruptions agaçantes et le gaspillage de papier, puis demande une réglementation qui la rende plus discrète.
 
-**Partie 2 — Point de vue personnel (97 mots)**
+**Partie 2 — Point de vue personnel (103 mots)**
 
-Pour ma part, je trouve la publicité utile si je peux choisir quand la consulter. Tout d’abord, elle permet de faire des économies. On peut comparer les promotions avant de faire ses courses. De plus, limiter la quantité de publicités envoyées par la poste évite de gaspiller du papier. Par exemple, un supermarché pourrait publier ses offres sur son site et envoyer son catalogue uniquement sur demande. Cela permettrait aux clients de profiter des promotions sans recevoir de courrier inutile. En conclusion, je préfère chercher les offres qui m’intéressent plutôt que de les recevoir toutes chez moi.
+Pour ma part, je suis favorable à des règles plus strictes pour la publicité. Tout d’abord, on éviterait les interruptions en pleine émission. Par exemple, les chaînes pourraient diffuser les annonces entre deux reportages pour que les téléspectateurs ne perdent pas le fil. De plus, limiter la quantité de publicités distribuées réduit le gaspillage, car beaucoup de prospectus finissent à la poubelle sans être lus. Cependant, certaines familles comptent sur ces prospectus pour repérer les promotions et comparer les prix. En conclusion, je limiterais les interruptions et je réserverais les prospectus aux personnes qui les demandent. Cela permettrait d’informer le public sans l’envahir.
 
-**Total : 153 mots (titre compris)**
+**Total : 159 mots (titre compris)**
 
 ---
 
 ## Combinaison 5
 
-**Sujet :** Rôle de la télévision dans l’éducation des enfants.
+**Sujet :** Quel rôle la télévision peut-elle jouer dans l’éducation des enfants ?
 
 ### La télévision éducative : un outil à encadrer
 
@@ -84,17 +84,17 @@ Pour ma part, je trouve la publicité utile si je peux choisir quand la consulte
 
 Les deux documents abordent le rôle éducatif de la télévision. Le premier souligne qu’elle rend l’information et la culture accessibles à tous et sensibilise le public aux enjeux sociaux. En revanche, le second met en garde contre les stéréotypes et le temps pris sur la lecture, le sport ou les échanges avec les autres.
 
-**Partie 2 — Point de vue personnel (94 mots)**
+**Partie 2 — Point de vue personnel (98 mots)**
 
-Pour ma part, je trouve la télévision utile si les parents prennent le temps de discuter avec leurs enfants. Tout d’abord, les images permettent de mieux comprendre ce qu’on apprend à l’école. Il est parfois plus facile de suivre une expérience à l’écran que de lire une longue explication. De plus, les discussions en famille aident à remettre en question certains clichés. Par exemple, après un dessin animé, un parent peut demander pourquoi seuls les garçons jouent au football. En conclusion, je préfère les émissions qui donnent envie d’apprendre et de poser des questions.
+Pour ma part, je pense que la télévision peut aider les enfants à apprendre, à condition qu’un adulte puisse en discuter avec eux. Tout d’abord, les images permettent de mieux comprendre une leçon. Par exemple, un enfant peut voir comment une chenille se transforme en papillon. De plus, les enfants enrichissent leur vocabulaire. En racontant cette transformation à leurs parents, ils réutilisent des mots comme « chenille » et « chrysalide ». Cependant, s’ils regardent plusieurs émissions de suite, ils ont moins de temps pour jouer. En conclusion, je choisirais une émission courte et je prendrais le temps d’en parler avec eux.
 
-**Total : 155 mots (titre compris)**
+**Total : 159 mots (titre compris)**
 
 ---
 
 ## Combinaison 6
 
-**Sujet :** Vie en colocation entre adultes.
+**Sujet :** La colocation entre adultes : pour ou contre ?
 
 ### La colocation entre adultes : partager avec des règles claires
 
@@ -102,17 +102,17 @@ Pour ma part, je trouve la télévision utile si les parents prennent le temps d
 
 Les deux documents abordent la colocation entre adultes. Le premier valorise les repas et les jeux partagés, la répartition des tâches ménagères et l’ouverture aux autres. En revanche, le second souligne la perte de soirées calmes, les invités que l’on n’a pas choisis et les tours de ménage qu’il faut respecter.
 
-**Partie 2 — Point de vue personnel (98 mots)**
+**Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, j’aime la colocation à condition que chacun puisse aussi passer du temps seul. Tout d’abord, partager un logement aide à se sentir moins seul quand on arrive dans une nouvelle ville. Les repas du soir permettent de faire connaissance et de nouer des amitiés. De plus, la vie à plusieurs apprend à respecter les besoins des autres. Par exemple, avant d’inviter des amis, je peux demander à ma colocataire si elle a besoin de calme pour étudier. En conclusion, une bonne colocation permet de profiter de la compagnie des autres tout en gardant son intimité.
+Pour ma part, je recommande la colocation aux adultes qui s’installent dans une nouvelle ville, à condition que chacun respecte l’intimité des autres. Tout d’abord, elle permet de faire des rencontres. Par exemple, mon colocataire pourrait m’inviter à jouer au football avec ses amis, ce qui m’aiderait à m’intégrer. De plus, on peut s’entraider au quotidien. Quand je travaille tard, mon colocataire prépare le dîner et je fais la vaisselle en rentrant. Cependant, certains soirs, après une longue journée, on a envie de rester seul au calme. En conclusion, je choisirais une colocation où chacun aurait sa propre chambre et pourrait s’isoler quand il le souhaite.
 
-**Total : 158 mots (titre compris)**
+**Total : 166 mots (titre compris)**
 
 ---
 
 ## Combinaison 7
 
-**Sujet :** Les animaux de compagnie pour les enfants : pour ou contre ?
+**Sujet :** Faut-il offrir un animal de compagnie à un enfant ?
 
 ### Un animal pour un enfant : un engagement familial
 
@@ -120,17 +120,17 @@ Pour ma part, j’aime la colocation à condition que chacun puisse aussi passer
 
 Les deux documents abordent l’adoption d’un animal de compagnie pour un enfant. Le premier met en avant la compagnie, la confiance en soi, l’autonomie et l’apprentissage du respect d’un être vivant. De son côté, le second rappelle qu’un animal coûte cher, exige des soins pendant de longues années et ne saurait devenir un jouet abandonné.
 
-**Partie 2 — Point de vue personnel (95 mots)**
+**Partie 2 — Point de vue personnel (102 mots)**
 
-Pour ma part, je suis pour l’adoption d’un animal si la famille a le temps et les moyens de s’en occuper. Tout d’abord, un animal aide l’enfant à devenir responsable. Il faut penser à le nourrir chaque jour, même quand on préfère aller jouer. De plus, sa présence permet à l’enfant de se sentir moins seul. Par exemple, après un déménagement, un enfant retrouve son chien en rentrant de l’école, même s’il n’a pas encore d’amis. En conclusion, un animal peut aider l’enfant à grandir, mais toute la famille doit s’engager à en prendre soin.
+Pour ma part, je suis favorable à l’adoption d’un animal, à condition que les parents puissent aussi s’en occuper. Tout d’abord, nourrir et brosser un animal développe le sens des responsabilités, car ces gestes restent nécessaires même quand l’enfant préfère jouer. De plus, un animal peut tenir compagnie à un enfant. Par exemple, après un déménagement, l’enfant peut jouer avec son chien en attendant de se faire de nouveaux amis. Cependant, si l’enfant se lasse, il faudra toujours sortir le chien et payer le vétérinaire. En conclusion, je n’offrirais un animal que si toute la famille était prête à en prendre soin.
 
-**Total : 158 mots (titre compris)**
+**Total : 165 mots (titre compris)**
 
 ---
 
 ## Combinaison 8
 
-**Sujet :** La lecture pour les enfants.
+**Sujet :** Faut-il obliger les enfants à lire ?
 
 ### La lecture des enfants : transmettre le plaisir sans forcer
 
@@ -138,17 +138,17 @@ Pour ma part, je suis pour l’adoption d’un animal si la famille a le temps e
 
 Les deux documents abordent la lecture chez les enfants. Le premier refuse de l’imposer et veut laisser l’enfant choisir ses lectures et le moment de lire. De son côté, le second valorise une pratique régulière qui développe le langage, l’écoute, la concentration et la complicité avec les parents.
 
-**Partie 2 — Point de vue personnel (92 mots)**
+**Partie 2 — Point de vue personnel (102 mots)**
 
-Pour ma part, je pense qu’il faut donner aux enfants le goût de lire sans les forcer. Tout d’abord, un enfant qui choisit son livre a plus envie de le terminer. Quand l’histoire l’intéresse, il fait l’effort de comprendre les mots nouveaux. De plus, lire ensemble permet de passer un bon moment en famille. Par exemple, un père peut lire une bande dessinée avec sa fille pendant dix minutes, puis la laisser jouer son personnage préféré. En conclusion, je préfère quelques minutes de lecture par plaisir à une heure de lecture obligatoire.
+Pour ma part, je préfère donner aux enfants le goût de lire plutôt que de les obliger à finir un livre. Tout d’abord, un enfant lit plus volontiers une histoire qu’il a choisie. S’il aime les enquêtes, il voudra savoir qui a volé le trésor. De plus, lire ensemble facilite la compréhension. Par exemple, un parent peut lire une BD avec son enfant pendant dix minutes, puis lui expliquer les mots difficiles. Cependant, devant un rayon rempli de livres, un enfant peut avoir du mal à choisir. En conclusion, je lui proposerais quelques livres et je le laisserais décider par lequel commencer.
 
-**Total : 149 mots (titre compris)**
+**Total : 159 mots (titre compris)**
 
 ---
 
 ## Combinaison 9
 
-**Sujet :** Les Vêtements de marque pour les enfants
+**Sujet :** Faut-il acheter des vêtements de marque aux enfants et aux adolescents ?
 
 ### Les vêtements de marque : l’expression face au bon sens
 
@@ -156,35 +156,35 @@ Pour ma part, je pense qu’il faut donner aux enfants le goût de lire sans les
 
 Les deux documents abordent les vêtements de marque pour les enfants. Le premier y voit un moyen d’exprimer sa personnalité et d’appartenir à un groupe, notamment pendant l’adolescence. En revanche, le second rappelle que les enfants grandissent vite, portent leurs habits très peu de temps et les abîment en jouant dehors.
 
-**Partie 2 — Point de vue personnel (90 mots)**
+**Partie 2 — Point de vue personnel (100 mots)**
 
-Pour ma part, je ne pense pas qu’il soit nécessaire d’acheter des vêtements de marque aux enfants. Tout d’abord, il vaut mieux choisir un vêtement solide que de payer pour un logo. Un pantalon qui résiste bien aux lavages peut servir à plusieurs enfants de la famille. De plus, on peut exprimer ses goûts sans dépenser beaucoup d’argent. Par exemple, un adolescent peut acheter sa veste préférée d’occasion et la porter avec un simple tee-shirt. En conclusion, je choisirais des vêtements solides qui plaisent aux enfants sans dépasser mon budget.
+Pour ma part, j’achèterais parfois un vêtement de marque à mon enfant, à condition qu’il puisse le porter longtemps. Tout d’abord, le laisser choisir lui permet d’exprimer ses goûts. Par exemple, il peut porter le maillot de son équipe préférée. De plus, c’est l’occasion de lui apprendre à gérer un budget. Avec la même somme, il peut acheter ce maillot ou deux tee-shirts sans marque. Cependant, un logo ne garantit pas la qualité. Un pantalon de marque peut se déchirer dès la première chute. En conclusion, je tiendrais compte de ses goûts, mais je vérifierais surtout la solidité du vêtement.
 
-**Total : 150 mots (titre compris)**
+**Total : 160 mots (titre compris)**
 
 ---
 
 ## Combinaison 10
 
-**Sujet :** L'uniforme scolaire
+**Sujet :** Faut-il imposer l’uniforme dans les écoles du Québec ?
 
 ### L’uniforme au Québec : confort et expression personnelle
 
-**Partie 1 — Synthèse (50 mots)**
+**Partie 1 — Synthèse (49 mots)**
 
-Un seul document traite réellement de l’uniforme scolaire, car le premier document invalide a été retiré de la source. Le texte exploitable constate que certaines écoles publiques québécoises imposent l’uniforme, mais que des adolescents le jugent inconfortable, trop chaud et peu esthétique, et regrettent qu’il limite l’expression de leur personnalité.
+Les deux documents abordent le port de l’uniforme scolaire au Québec. Le premier estime qu’une tenue commune réduit la pression des marques et facilite la préparation du matin. En revanche, le second rapporte que des adolescents trouvent l’uniforme trop chaud, peu confortable et incompatible avec l’expression de leur personnalité.
 
-**Partie 2 — Point de vue personnel (88 mots)**
+**Partie 2 — Point de vue personnel (93 mots)**
 
-Pour ma part, j’accepte l’uniforme scolaire si les élèves participent au choix de leur tenue. Tout d’abord, les vêtements doivent être adaptés à la saison. Quand on a trop chaud, on a du mal à se concentrer en classe. De plus, les élèves doivent pouvoir exprimer leurs goûts, quel que soit leur budget. Par exemple, l’école peut proposer des polos de plusieurs couleurs au même prix et laisser chaque élève choisir le sien. En conclusion, je préfère un uniforme confortable qui laisse un peu de liberté à chacun.
+Pour ma part, je suis contre l’uniforme obligatoire dans les écoles du Québec. Tout d’abord, chacun doit pouvoir adapter sa tenue à la température. Par exemple, en juin, un élève peut avoir trop chaud dans la chemise imposée par l’école. De plus, choisir ses vêtements permet d’exprimer ses goûts. Un adolescent passionné de musique peut porter le tee-shirt de son groupe préféré. Cependant, je comprends que les familles souhaitent réduire la pression des marques. En conclusion, je proposerais une règle simple, comme éviter les grands logos, tout en laissant chacun choisir sa tenue.
 
-**Total : 145 mots (titre compris)**
+**Total : 149 mots (titre compris)**
 
 ---
 
 ## Combinaison 11
 
-**Sujet :** Les caméras de surveillance
+**Sujet :** Faut-il installer des caméras de surveillance à l’école ?
 
 ### Les caméras à l’école : sécuriser sans surveiller partout
 
@@ -192,17 +192,17 @@ Pour ma part, j’accepte l’uniforme scolaire si les élèves participent au c
 
 Les deux documents abordent les caméras de surveillance à l’école. Le premier affirme qu’elles découragent la violence et rassurent les parents comme les enseignants, malgré les réserves de certains élèves. En revanche, le second doute de leur efficacité face aux zones non filmées et préfère renforcer le règlement ainsi que le dialogue.
 
-**Partie 2 — Point de vue personnel (93 mots)**
+**Partie 2 — Point de vue personnel (104 mots)**
 
-Pour ma part, je préfère renforcer la présence des adultes à l’école plutôt que d’installer des caméras partout. Tout d’abord, une caméra montre ce qui s’est passé, tandis qu’un adulte peut intervenir à temps. Par exemple, un surveillant qui entend des menaces peut séparer les élèves avant qu’une dispute tourne à la bagarre. De plus, les élèves ont besoin de se sentir libres pendant la pause. Certains hésitent à parler ou à jouer quand ils se savent filmés. En conclusion, les caméras peuvent aider les adultes, mais elles ne doivent pas les remplacer.
+Pour ma part, je suis favorable aux caméras à l’entrée de l’école, à condition que seuls les responsables puissent consulter les images. Tout d’abord, une caméra peut décourager les vols, car celui qui s’empare d’un vélo sait qu’il risque d’être reconnu. De plus, les images permettent de vérifier les témoignages. Par exemple, après une bagarre au portail, le directeur peut distinguer les élèves qui se battaient de ceux qui les séparaient. Cependant, des élèves filmés toute la journée auraient l’impression d’être constamment surveillés. En conclusion, je placerais des caméras à l’entrée pour aider les surveillants, mais pas dans les classes ni dans les couloirs.
 
-**Total : 153 mots (titre compris)**
+**Total : 164 mots (titre compris)**
 
 ---
 
 ## Combinaison 12
 
-**Sujet :** Utilisation Des Nouvelles Technologies Dans Les Écoles : Pour Ou Contre ?
+**Sujet :** Les outils numériques ont-ils leur place à l’école ?
 
 ### Les technologies à l’école : des outils, non des remplaçants
 
@@ -210,71 +210,71 @@ Pour ma part, je préfère renforcer la présence des adultes à l’école plut
 
 Les deux documents abordent les nouvelles technologies à l’école. Le premier souligne qu’elles donnent accès à de nombreuses ressources et stimulent l’engagement, la créativité ainsi que l’autonomie. En revanche, le second craint une dépendance aux écrans et un recul des interactions humaines, puis défend le contact direct et les méthodes traditionnelles.
 
-**Partie 2 — Point de vue personnel (94 mots)**
+**Partie 2 — Point de vue personnel (103 mots)**
 
-Pour ma part, je pense que le numérique est utile à l’école si le professeur guide les élèves. Tout d’abord, les exercices sur tablette permettent à chacun d’avancer à son rythme. Ainsi, un élève peut revoir une explication pendant que les autres passent à l’exercice suivant. De plus, le professeur peut apprendre aux élèves à vérifier les informations sur Internet. Par exemple, ils peuvent comparer deux articles en classe et expliquer pourquoi l’un leur semble plus fiable que l’autre. En conclusion, les écrans peuvent aider les élèves à progresser seuls et à réfléchir ensemble.
+Pour ma part, je suis favorable aux outils numériques à l’école, à condition que les élèves puissent aussi échanger avec leur professeur. Tout d’abord, les exercices sur tablette permettent de travailler à son rythme. Ainsi, un élève peut refaire une activité pendant que ses camarades passent à la suivante. De plus, une animation facilite la compréhension. Par exemple, on peut suivre le trajet d’une goutte d’eau de la mer aux nuages. Cependant, un élève peut cocher la bonne réponse au hasard sans savoir comment se forment les nuages. En conclusion, après l’exercice sur tablette, je demanderais à chacun d’expliquer sa réponse à l’oral.
 
-**Total : 154 mots (titre compris)**
+**Total : 163 mots (titre compris)**
 
 ---
 
 ## Combinaison 13
 
-**Sujet :** Les produits faits maison : pour ou contre ?
+**Sujet :** Les produits faits maison sont-ils plus sûrs ?
 
-### Les produits faits maison : naturels, mais pas sans précautions
+### Fait maison ne veut pas dire plus sûr
 
 **Partie 1 — Synthèse (50 mots)**
 
 Les deux documents abordent les produits faits maison. Le premier souligne qu’on choisit les ingrédients et qu’on réduit les emballages. De son côté, le second reconnaît les économies, mais rappelle que la préparation prend du temps et que le manque d’hygiène ou une mauvaise conservation peuvent nuire à la santé.
 
-**Partie 2 — Point de vue personnel (86 mots)**
+**Partie 2 — Point de vue personnel (104 mots)**
 
-Pour ma part, j’aime fabriquer certains produits chez moi, mais un produit naturel n’est pas forcément sans danger. Tout d’abord, choisir les ingrédients permet d’éviter ceux qui irritent notre peau. Par exemple, je peux préparer un savon sans le parfum qui me gêne. De plus, un produit mal conservé peut présenter un risque pour la santé. Il vaut mieux acheter sa crème que de la préparer sans savoir comment la conserver. En conclusion, je recommande de fabriquer seulement les produits qu’on sait préparer et conserver correctement.
+Pour ma part, je ne crois pas qu’un produit soit plus sûr simplement parce qu’il est fait maison. Tout d’abord, il est facile de se tromper dans les quantités. Par exemple, un parfum naturel trop concentré dans un savon peut irriter la peau. De plus, la conservation pose problème. Quand on prépare une crème chez soi, on ne sait pas toujours combien de temps elle restera utilisable. Cependant, préparer son savon permet d’éviter un parfum auquel on est allergique. En conclusion, je recommande de s’en tenir aux préparations simples. Pour une crème, je vérifierais les ingrédients et la date de péremption avant de l’acheter.
 
-**Total : 145 mots (titre compris)**
+**Total : 162 mots (titre compris)**
 
 ---
 
 ## Combinaison 14
 
-**Sujet :** La télévision pour les enfants
+**Sujet :** Quelle place donner à la télévision dans la vie des enfants ?
 
 ### La télévision des enfants : accompagner et limiter
 
-**Partie 1 — Synthèse (50 mots)**
+**Partie 1 — Synthèse (49 mots)**
 
-Les deux documents abordent la télévision pour les enfants. Le premier valorise les programmes jeunesse de qualité lorsque les parents choisissent les contenus et limitent le temps d’écran. De son côté, le second craint qu’un visionnage passif freine l’imagination en remplaçant des activités essentielles comme le jeu et la lecture.
+Les deux documents abordent la télévision pour les enfants. Le premier valorise les programmes jeunesse de qualité lorsque les parents aident à les choisir et conviennent d’une durée avec leurs enfants. De son côté, le second craint qu’un visionnage passif freine l’imagination en remplaçant le jeu et la lecture.
 
-**Partie 2 — Point de vue personnel (94 mots)**
+**Partie 2 — Point de vue personnel (107 mots)**
 
-Pour ma part, je trouve la télévision utile aux enfants si les parents regardent certaines émissions avec eux. Tout d’abord, choisir un programme ensemble aide l’enfant à exprimer ses goûts. Il apprend à expliquer pourquoi il préfère une histoire à une autre. De plus, cette histoire peut servir de point de départ à un jeu. Par exemple, après un dessin animé, les parents peuvent éteindre la télévision et proposer aux enfants de jouer une autre fin. En conclusion, une courte émission peut donner aux enfants envie de discuter et de faire travailler leur imagination.
+Pour ma part, je suis favorable aux émissions pour enfants, à condition qu’elles leur laissent le temps de jouer et de lire. Tout d’abord, elles peuvent donner envie de lire. Par exemple, un enfant qui a aimé le premier épisode d’un dessin animé peut chercher la bande dessinée pour connaître la suite. De plus, elles stimulent parfois l’imagination. Après une émission de bricolage, il peut transformer une boîte à chaussures en théâtre de marionnettes. Cependant, quand les épisodes s’enchaînent, il risque de rester devant l’écran au lieu de réaliser son projet. En conclusion, je choisirais une émission avec lui, puis je lui proposerais une activité sans écran.
 
-**Total : 151 mots (titre compris)**
+**Total : 163 mots (titre compris)**
 
 ---
 
 ## Combinaison 15
 
-**Sujet :** Vivre chez ses parents, pour ou contre ?
+**Sujet :** Vivre chez ses parents à l’âge adulte : une bonne idée ?
 
 ### Vivre chez ses parents : un soutien vers l’autonomie
 
-**Partie 1 — Synthèse (57 mots)**
+**Partie 1 — Synthèse (55 mots)**
 
-Les deux documents abordent la vie des jeunes chez leurs parents. Le premier souligne les économies de loyer, le confort et la stabilité que cette solution offre pendant les études. En revanche, le second évoque la perte de liberté et d’intimité, notamment à travers le témoignage d’un jeune rentré chez ses parents après avoir perdu son emploi.
+Les deux documents abordent la vie des jeunes adultes chez leurs parents. Le premier souligne les économies et le soutien familial pendant les études. En revanche, le second rapporte le témoignage d’un jeune rentré chez ses parents après avoir perdu son emploi. Il regrette son manque d’intimité et pense qu’on devient autonome en vivant seul.
 
-**Partie 2 — Point de vue personnel (93 mots)**
+**Partie 2 — Point de vue personnel (109 mots)**
 
-Pour ma part, je trouve normal de vivre chez ses parents si cela permet de préparer son départ. Tout d’abord, l’argent économisé sur le loyer peut servir à s’installer chez soi. Par exemple, après avoir retrouvé un emploi, un jeune peut mettre de l’argent de côté pour acheter ses premiers meubles. De plus, on peut apprendre à se débrouiller même en famille. En faisant les courses et en préparant les repas, on prend de bonnes habitudes avant de vivre seul. En conclusion, je soutiens cette solution lorsqu’elle aide le jeune à devenir autonome.
+Pour ma part, je pense que vivre chez ses parents est une bonne idée, à condition que cette étape prépare à l’autonomie. Tout d’abord, on peut mettre de l’argent de côté. Par exemple, un jeune peut économiser chaque mois ce qu’il aurait payé en loyer pour financer sa formation. De plus, on peut apprendre à gérer un budget. En faisant les courses pour toute la famille, on apprend à prévoir les dépenses de la semaine. Cependant, si les parents continuent à tout faire, leur enfant risque de rester dépendant. En conclusion, je suis favorable à cet arrangement si chacun participe aux tâches et si le jeune prépare son départ.
 
-**Total : 158 mots (titre compris)**
+**Total : 172 mots (titre compris)**
 
 ---
 
 ## Combinaison 16
 
-**Sujet :** Le grossissement des villes
+**Sujet :** La croissance des villes menace-t-elle l’environnement ?
 
 ### La croissance urbaine : densifier sans détruire
 
@@ -282,17 +282,17 @@ Pour ma part, je trouve normal de vivre chez ses parents si cela permet de prép
 
 Les deux documents abordent l’impact environnemental de l’expansion des villes. Le premier dénonce la déforestation et la disparition d’espaces verts capables de retenir le carbone, remplacés par des bâtiments et des routes. En revanche, le second rappelle qu’un citadin consomme moins d’énergie qu’un habitant rural, ce qui nuance l’idée que les villes seraient systématiquement antiécologiques.
 
-**Partie 2 — Point de vue personnel (97 mots)**
+**Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, je pense qu’une ville peut grandir sans sacrifier ses espaces verts. Tout d’abord, construire des logements près des transports en commun permet de limiter les trajets en voiture. Quand le métro est à deux pas de chez soi, on l’utilise plus facilement pour aller travailler. De plus, il vaut mieux construire sur des terrains déjà bétonnés que de couper des arbres. Par exemple, la mairie peut construire des logements et aménager un jardin sur un ancien parking. En conclusion, je préfère des quartiers bien desservis où il reste de la place pour la nature.
+Pour ma part, je pense que la croissance des villes ne menace pas forcément l’environnement, à condition que les espaces verts soient préservés. Tout d’abord, rapprocher les logements des commerces réduit les trajets en voiture. On peut aller à pied à la boulangerie ou à la pharmacie. De plus, on peut construire sans détruire les forêts voisines. Par exemple, une ville pourrait transformer un ancien parking près du métro en logements. Cependant, à force de construire entre les immeubles, on risque aussi de supprimer les derniers jardins du quartier. En conclusion, je construirais sur les anciens parkings plutôt que de sacrifier les jardins et les bois.
 
-**Total : 158 mots (titre compris)**
+**Total : 167 mots (titre compris)**
 
 ---
 
 ## Combinaison 17
 
-**Sujet :** La Restauration Rapide
+**Sujet :** Restauration rapide : quels effets sur la santé et l’environnement ?
 
 ### La restauration rapide : pratique, mais à consommer avec mesure
 
@@ -300,17 +300,17 @@ Pour ma part, je pense qu’une ville peut grandir sans sacrifier ses espaces ve
 
 Les deux documents abordent la restauration rapide. Le premier affirme que l’offre peut être variée, équilibrée et conforme aux règles d’hygiène, le client restant responsable de son menu. En revanche, le second dénonce des repas trop caloriques et répétitifs, accompagnés de boissons sucrées, ainsi qu’une importante production de déchets plastiques.
 
-**Partie 2 — Point de vue personnel (98 mots)**
+**Partie 2 — Point de vue personnel (108 mots)**
 
-Pour ma part, je mange volontiers dans un fast-food si je peux choisir un repas équilibré et limiter les déchets. Tout d’abord, indiquer la composition des plats aide les clients à mieux choisir. Quand on connaît la quantité de sel et de sucre, on peut comparer les menus avant de commander. De plus, on peut servir les clients rapidement avec moins d’emballages. Par exemple, pour les repas sur place, un restaurant peut remplacer les gobelets en plastique par des verres lavables. En conclusion, je préfère les restaurants qui m’aident à mieux manger et qui produisent moins de déchets.
+Pour ma part, la restauration rapide peut nuire à la santé et à l’environnement si elle devient une habitude. Tout d’abord, les menus peuvent contenir beaucoup de sucre sans qu’on s’en rende compte. Par exemple, quand le soda est servi à volonté, on peut remplir son verre plusieurs fois pendant le repas. De plus, un seul repas produit beaucoup de déchets, car on jette souvent le gobelet, le couvercle et la boîte après quelques minutes. Cependant, certaines enseignes indiquent la quantité de sucre dans chaque boisson et proposent de la vaisselle réutilisable. En conclusion, j’irais rarement dans ces restaurants et je mangerais sur place pour éviter les emballages.
 
-**Total : 157 mots (titre compris)**
+**Total : 167 mots (titre compris)**
 
 ---
 
 ## Combinaison 18
 
-**Sujet :** Les Jeux Vidéo, Pour ou Contre ?
+**Sujet :** Quels effets les jeux vidéo ont-ils sur les adultes et les enfants ?
 
 ### Les jeux vidéo : des bénéfices dans un cadre clair
 
@@ -318,17 +318,17 @@ Pour ma part, je mange volontiers dans un fast-food si je peux choisir un repas 
 
 Les deux documents abordent les effets des jeux vidéo. Le premier attribue à certains jeux une amélioration de l’analyse, de la prise de décision et des réflexes chez les adultes. De son côté, le second associe une pratique intensive chez les enfants au stress, à la nervosité, à la violence et à de moins bons résultats scolaires.
 
-**Partie 2 — Point de vue personnel (90 mots)**
+**Partie 2 — Point de vue personnel (105 mots)**
 
-Pour ma part, je trouve les jeux vidéo utiles si on limite le temps passé devant l’écran. Tout d’abord, certains jeux apprennent à résoudre des problèmes. Par exemple, pour sortir d’un labyrinthe, on doit retenir les chemins déjà essayés et en chercher d’autres. De plus, jouer trop longtemps peut nuire aux résultats scolaires. Un enfant qui se couche tard pour finir une partie risque de manquer de concentration en classe. En conclusion, je conseille aux parents de choisir des jeux qui font réfléchir et de fixer une heure pour arrêter.
+Pour ma part, les jeux vidéo peuvent être utiles aux adultes comme aux enfants, à condition que les parties restent courtes. Tout d’abord, les jeux de stratégie aident les adultes à anticiper. Par exemple, dans un jeu de construction, si on dépense tout le budget en routes, on ne peut plus bâtir d’hôpital. De plus, chez l’enfant, les jeux de course font travailler les réflexes, car il faut réagir vite pour éviter un obstacle. Cependant, un enfant qui joue tard le soir risque d’avoir du mal à se concentrer en classe le lendemain. En conclusion, je limiterais le temps de jeu en fonction de l’âge.
 
-**Total : 156 mots (titre compris)**
+**Total : 171 mots (titre compris)**
 
 ---
 
 ## Combinaison 19
 
-**Sujet :** La réduction du temps de travail
+**Sujet :** Faut-il réduire le temps de travail ?
 
 ### Réduire le temps de travail : mieux travailler autrement
 
@@ -336,10 +336,10 @@ Pour ma part, je trouve les jeux vidéo utiles si on limite le temps passé deva
 
 Les deux documents abordent la réduction du temps de travail. Le premier la présente comme favorable à l’équilibre personnel, à la santé, à la satisfaction et parfois à la productivité des salariés. De son côté, le second ajoute qu’elle réduit l’absentéisme et fidélise le personnel si l’organisation et les processus sont adaptés pour maintenir l’efficacité.
 
-**Partie 2 — Point de vue personnel (97 mots)**
+**Partie 2 — Point de vue personnel (104 mots)**
 
-Pour ma part, je suis favorable à une semaine de travail plus courte si l’entreprise revoit les tâches de chacun. Tout d’abord, plus de temps libre permet de mieux se reposer. Quand on revient au travail moins fatigué, on se concentre mieux et on fait moins d’erreurs. De plus, sans une meilleure organisation, on risque de faire des heures supplémentaires. Par exemple, un magasin pourrait raccourcir les réunions pendant un mois, puis vérifier si les vendeurs terminent à l’heure. En conclusion, une semaine plus courte n’a de sens que si les employés gagnent vraiment du temps libre.
+Pour ma part, je suis favorable à une semaine de travail plus courte, à condition que la charge de travail diminue aussi. Tout d’abord, les salariés ont plus de temps pour leurs proches. Par exemple, en terminant à seize heures, un père pourrait aller chercher ses enfants à l’école. De plus, le repos favorise la concentration, car un employé moins fatigué repère plus facilement une erreur sur une facture. Cependant, faire le même travail en moins d’heures risque d’augmenter le stress. Un essai permettrait de repérer les tâches à redistribuer. En conclusion, je réduirais les horaires progressivement, en adaptant les objectifs de chaque équipe.
 
-**Total : 160 mots (titre compris)**
+**Total : 167 mots (titre compris)**
 
 ---

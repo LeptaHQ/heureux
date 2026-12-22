@@ -4,25 +4,25 @@
 
 ## Combinaison 1
 
-**Sujet :** Les maisons de retraite, pour ou contre ?
+**Sujet :** Maison de retraite ou maintien à domicile : que choisir ?
 
 ### Les maisons de retraite : un accompagnement sous conditions
 
-**Partie 1 — Synthèse (57 mots)**
+**Partie 1 — Synthèse (47 mots)**
 
-Les deux documents abordent les maisons de retraite. Le premier les considère comme une solution adaptée aux personnes âgées, grâce aux soins et à l’encadrement professionnels, et aux activités favorisant leur vie sociale et réduisant l’isolement. En revanche, le second souligne l’éloignement familial, le manque de personnel et des conditions parfois difficiles. Il préfère l’aide à domicile.
+Les deux documents abordent les maisons de retraite. Le premier les juge adaptées aux personnes âgées grâce aux soins et aux activités qui réduisent la solitude. En revanche, le second déplore l’éloignement familial, le manque de personnel et des conditions parfois difficiles. Il préfère l’aide à domicile.
 
-**Partie 2 — Point de vue personnel (88 mots)**
+**Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, je suis pour les maisons de retraite si les personnes âgées choisissent elles-mêmes d’y vivre. Tout d’abord, la présence de soignants jour et nuit rassure les résidents. Ils savent qu’en cas de problème, quelqu’un pourra les aider rapidement. De plus, on peut se faire des amis sans perdre le contact avec sa famille. Par exemple, une résidente peut jardiner avec ses voisins et inviter ses petits-enfants à récolter les tomates. En conclusion, je choisirais une résidence où l’on se sent en sécurité et bien entouré.
+Pour ma part, je choisirais une maison de retraite pour mon père s’il avait besoin de soins jour et nuit et s’il était d’accord. Tout d’abord, le personnel peut intervenir rapidement. Par exemple, si mon père fait un malaise en pleine nuit, il peut appeler l’infirmière de garde. De plus, les activités communes réduisent la solitude. En retrouvant les mêmes personnes chaque jeudi à la chorale, il peut nouer des amitiés. Cependant, s’il pouvait encore vivre seul, je préférerais une aide à domicile pour qu’il garde ses habitudes. En conclusion, je choisirais avec lui la solution la mieux adaptée à ses besoins et à ses souhaits.
 
-**Total : 153 mots (titre compris)**
+**Total : 161 mots (titre compris)**
 
 ---
 
 ## Combinaison 2
 
-**Sujet :** La restauration rapide
+**Sujet :** La restauration rapide est-elle mauvaise pour la santé ?
 
 ### La restauration rapide : un choix à limiter
 
@@ -30,17 +30,17 @@ Pour ma part, je suis pour les maisons de retraite si les personnes âgées choi
 
 Les deux documents abordent la restauration rapide. Le premier affirme que certains établissements proposent des plats variés et équilibrés, respectent les normes d’hygiène et laissent le client composer son menu. En revanche, le second alerte sur les problèmes de santé graves, parfois irréversibles, qu’une consommation fréquente peut favoriser, notamment l’obésité.
 
-**Partie 2 — Point de vue personnel (98 mots)**
+**Partie 2 — Point de vue personnel (103 mots)**
 
-Pour ma part, bien que la restauration rapide puisse dépanner, je préfère ne pas en faire une habitude. Tout d’abord, manger trop souvent des plats riches en gras et en sucre risque de nuire à la santé. À la longue, on peut prendre du poids sans s’en rendre compte. De plus, on peut faire des choix plus équilibrés, même quand on est pressé. Par exemple, avec mon sandwich, je peux choisir une salade et de l’eau plutôt que des frites et un soda. En conclusion, je conseille de varier les repas et de limiter les visites au fast-food.
+Pour ma part, je pense que la restauration rapide peut nuire à la santé quand elle devient une habitude, bien qu’elle puisse dépanner. Tout d’abord, on consomme parfois trop de sel sans le savoir. À la longue, l’excès de sel peut faire monter la tension. De plus, les formules poussent parfois à manger plus que nécessaire. Par exemple, pour un euro de plus, on accepte une grande portion de frites même si on a peu faim. Cependant, on peut aussi choisir un sandwich aux légumes et de l’eau. En conclusion, je réserverais ces repas aux journées chargées et je choisirais de petites portions.
 
-**Total : 155 mots (titre compris)**
+**Total : 160 mots (titre compris)**
 
 ---
 
 ## Combinaison 3
 
-**Sujet :** Faire ses courses alimentaires chez les producteurs locaux ou au supermarché
+**Sujet :** Faut-il acheter ses aliments chez les producteurs locaux ou au supermarché ?
 
 ### Producteurs locaux ou supermarché : des achats complémentaires
 
@@ -48,17 +48,17 @@ Pour ma part, bien que la restauration rapide puisse dépanner, je préfère ne 
 
 Les deux documents abordent le choix du lieu où faire ses courses. Le premier explique que Jean achète ses aliments à la ferme pour leur qualité, même s’ils coûtent plus cher. En revanche, le second indique que Camille préfère le supermarché pour la variété des produits et les prix abordables.
 
-**Partie 2 — Point de vue personnel (92 mots)**
+**Partie 2 — Point de vue personnel (104 mots)**
 
-Pour ma part, je trouve que les achats à la ferme et au supermarché se complètent bien. Tout d’abord, acheter à la ferme permet de savoir d’où viennent les aliments. Je peux demander au producteur comment il cultive ses légumes et quand il les a récoltés. De plus, au supermarché, le choix entre plusieurs marques m’aide à faire des économies. Par exemple, je compare les prix au kilo pour trouver le paquet de riz le plus avantageux. En conclusion, je combine les deux pour manger des produits frais sans dépasser mon budget.
+Pour ma part, je pense que les achats à la ferme et au supermarché peuvent se compléter. Tout d’abord, à la ferme, je sais d’où viennent mes aliments. Je peux demander au producteur quand il a cueilli ses fraises et comment il les cultive. De plus, au supermarché, il est plus facile de respecter mon budget. Par exemple, je peux comparer le prix au kilo de plusieurs marques de riz. Cependant, si la ferme est loin, je dois aussi tenir compte du temps et du prix du trajet. En conclusion, j’achèterais les fruits de saison chez un producteur voisin et le reste au supermarché.
 
-**Total : 149 mots (titre compris)**
+**Total : 161 mots (titre compris)**
 
 ---
 
 ## Combinaison 4
 
-**Sujet :** La chasse aux animaux : pour ou contre ?
+**Sujet :** La chasse : pour ou contre ?
 
 ### La chasse : une pratique strictement encadrée
 
@@ -66,35 +66,35 @@ Pour ma part, je trouve que les achats à la ferme et au supermarché se complè
 
 Les deux documents abordent la chasse aux animaux. Le premier juge le plaisir de tuer incompatible avec l’amour de la nature. De son côté, le second rappelle que les gens chassent pour différentes raisons, notamment pour se nourrir, protéger leurs biens, gérer les populations animales ou se divertir.
 
-**Partie 2 — Point de vue personnel (88 mots)**
+**Partie 2 — Point de vue personnel (94 mots)**
 
-Pour ma part, je suis contre la chasse pour le plaisir, mais je comprends qu’elle soit parfois nécessaire. Tout d’abord, on peut profiter de la nature sans faire souffrir les animaux. Les observer permet de découvrir leurs habitudes tout en les laissant vivre. De plus, on peut souvent limiter les dégâts sans tuer les animaux. Par exemple, si les cerfs détruisent les jeunes arbres, un parc pourrait installer des clôtures avant d’envisager la chasse. En conclusion, je n’accepte la chasse que si les autres solutions ne suffisent pas.
+Pour ma part, je suis contre la chasse de loisir. Tout d’abord, on peut profiter de la nature sans blesser les animaux. Par exemple, je peux suivre les traces d’un cerf pendant des heures pour le photographier. De plus, les promeneurs se sentent plus en sécurité dans une forêt où la chasse est interdite. Ils peuvent y marcher en famille sans craindre les tirs. Cependant, si des sangliers détruisent les récoltes malgré les clôtures, il faut aussi protéger les agriculteurs. En conclusion, je réserverais la chasse aux cas où des spécialistes la jugent indispensable.
 
-**Total : 142 mots (titre compris)**
+**Total : 148 mots (titre compris)**
 
 ---
 
 ## Combinaison 8
 
-**Sujet :** La Restauration Rapide.
+**Sujet :** Restauration rapide : quels effets sur la santé et l’environnement ?
 
-### La restauration rapide : pratique, mais coûteuse pour la santé
+### Restauration rapide : des risques pour la santé et la planète
 
-**Partie 1 — Synthèse (53 mots)**
+**Partie 1 — Synthèse (50 mots)**
 
-Les deux documents abordent la restauration rapide. Le premier met en avant des menus variés, des plats équilibrés, une hygiène rigoureuse et la liberté de choix du client. En revanche, le second dénonce des repas trop caloriques et des boissons sucrées, nocifs pour la santé, ainsi que des emballages plastiques nuisibles à l’environnement.
+Les deux documents abordent la restauration rapide. Le premier souligne la variété des menus, le respect des règles d’hygiène et la liberté du client de composer un repas équilibré. En revanche, le second critique les repas trop caloriques et les boissons sucrées, ainsi que les déchets plastiques liés aux emballages.
 
-**Partie 2 — Point de vue personnel (98 mots)**
+**Partie 2 — Point de vue personnel (108 mots)**
 
-Pour ma part, je mange volontiers dans un fast-food si je peux choisir un repas équilibré et limiter les déchets. Tout d’abord, indiquer la composition des plats aide les clients à mieux choisir. Quand on connaît la quantité de sel et de sucre, on peut comparer les menus avant de commander. De plus, on peut servir les clients rapidement avec moins d’emballages. Par exemple, pour les repas sur place, un restaurant peut remplacer les gobelets en plastique par des verres lavables. En conclusion, je préfère les restaurants qui m’aident à mieux manger et qui produisent moins de déchets.
+Pour ma part, la restauration rapide peut nuire à la santé et à l’environnement si elle devient une habitude. Tout d’abord, les menus peuvent contenir beaucoup de sucre sans qu’on s’en rende compte. Par exemple, quand le soda est servi à volonté, on peut remplir son verre plusieurs fois pendant le repas. De plus, un seul repas produit beaucoup de déchets, car on jette souvent le gobelet, le couvercle et la boîte après quelques minutes. Cependant, certaines enseignes indiquent la quantité de sucre dans chaque boisson et proposent de la vaisselle réutilisable. En conclusion, j’irais rarement dans ces restaurants et je mangerais sur place pour éviter les emballages.
 
-**Total : 160 mots (titre compris)**
+**Total : 168 mots (titre compris)**
 
 ---
 
 ## Combinaison 9
 
-**Sujet :** les vêtements de grande marque
+**Sujet :** Faut-il acheter des vêtements de marque aux enfants et aux adolescents ?
 
 ### Les vêtements de marque : s’exprimer sans subir
 
@@ -102,17 +102,17 @@ Pour ma part, je mange volontiers dans un fast-food si je peux choisir un repas 
 
 Les deux documents abordent les vêtements de grande marque. Le premier les présente comme un moyen pour les jeunes d’exprimer leur personnalité et d’appartenir à un groupe. En revanche, le second rappelle que les enfants grandissent vite et abîment facilement leurs habits, qui deviennent rapidement trop petits, sales ou troués.
 
-**Partie 2 — Point de vue personnel (90 mots)**
+**Partie 2 — Point de vue personnel (100 mots)**
 
-Pour ma part, je ne pense pas qu’il soit nécessaire d’acheter des vêtements de marque aux enfants. Tout d’abord, il vaut mieux choisir un vêtement solide que de payer pour un logo. Un pantalon qui résiste bien aux lavages peut servir à plusieurs enfants de la famille. De plus, on peut exprimer ses goûts sans dépenser beaucoup d’argent. Par exemple, un adolescent peut acheter sa veste préférée d’occasion et la porter avec un simple tee-shirt. En conclusion, je choisirais des vêtements solides qui plaisent aux enfants sans dépasser mon budget.
+Pour ma part, j’achèterais parfois un vêtement de marque à mon enfant, à condition qu’il puisse le porter longtemps. Tout d’abord, le laisser choisir lui permet d’exprimer ses goûts. Par exemple, il peut porter le maillot de son équipe préférée. De plus, c’est l’occasion de lui apprendre à gérer un budget. Avec la même somme, il peut acheter ce maillot ou deux tee-shirts sans marque. Cependant, un logo ne garantit pas la qualité. Un pantalon de marque peut se déchirer dès la première chute. En conclusion, je tiendrais compte de ses goûts, mais je vérifierais surtout la solidité du vêtement.
 
-**Total : 147 mots (titre compris)**
+**Total : 157 mots (titre compris)**
 
 ---
 
 ## Combinaison 10
 
-**Sujet :** La réduction du temps de travail
+**Sujet :** Faut-il réduire le temps de travail ?
 
 ### Réduire le temps de travail : une transition à organiser
 
@@ -120,17 +120,17 @@ Pour ma part, je ne pense pas qu’il soit nécessaire d’acheter des vêtement
 
 Les deux documents abordent la réduction du temps de travail. Le premier souligne ses effets positifs sur la vie familiale, la santé, la satisfaction et la productivité des salariés. De son côté, le second ajoute que les entreprises peuvent réduire l’absentéisme, mais doivent adapter efficacement leur organisation pour maintenir leurs activités.
 
-**Partie 2 — Point de vue personnel (97 mots)**
+**Partie 2 — Point de vue personnel (104 mots)**
 
-Pour ma part, je suis favorable à une semaine de travail plus courte si l’entreprise revoit les tâches de chacun. Tout d’abord, plus de temps libre permet de mieux se reposer. Quand on revient au travail moins fatigué, on se concentre mieux et on fait moins d’erreurs. De plus, sans une meilleure organisation, on risque de faire des heures supplémentaires. Par exemple, un magasin pourrait raccourcir les réunions pendant un mois, puis vérifier si les vendeurs terminent à l’heure. En conclusion, une semaine plus courte n’a de sens que si les employés gagnent vraiment du temps libre.
+Pour ma part, je suis favorable à une semaine de travail plus courte, à condition que la charge de travail diminue aussi. Tout d’abord, les salariés ont plus de temps pour leurs proches. Par exemple, en terminant à seize heures, un père pourrait aller chercher ses enfants à l’école. De plus, le repos favorise la concentration, car un employé moins fatigué repère plus facilement une erreur sur une facture. Cependant, faire le même travail en moins d’heures risque d’augmenter le stress. Un essai permettrait de repérer les tâches à redistribuer. En conclusion, je réduirais les horaires progressivement, en adaptant les objectifs de chaque équipe.
 
-**Total : 157 mots (titre compris)**
+**Total : 164 mots (titre compris)**
 
 ---
 
 ## Combinaison 11
 
-**Sujet :** Les Caméras De Surveillance À L’école : Pour Ou Contre ?
+**Sujet :** Faut-il installer des caméras de surveillance à l’école ?
 
 ### Les caméras à l’école : sécurité et vie privée
 
@@ -138,17 +138,17 @@ Pour ma part, je suis favorable à une semaine de travail plus courte si l’ent
 
 Les deux documents abordent les caméras de surveillance à l’école. Le premier estime qu’elles préviennent la violence et rassurent la communauté scolaire, malgré des inquiétudes concernant la vie privée. En revanche, le second les juge faciles à contourner et préfère renforcer la communication, la discipline et l’explication des règles.
 
-**Partie 2 — Point de vue personnel (93 mots)**
+**Partie 2 — Point de vue personnel (104 mots)**
 
-Pour ma part, je préfère renforcer la présence des adultes à l’école plutôt que d’installer des caméras partout. Tout d’abord, une caméra montre ce qui s’est passé, tandis qu’un adulte peut intervenir à temps. Par exemple, un surveillant qui entend des menaces peut séparer les élèves avant qu’une dispute tourne à la bagarre. De plus, les élèves ont besoin de se sentir libres pendant la pause. Certains hésitent à parler ou à jouer quand ils se savent filmés. En conclusion, les caméras peuvent aider les adultes, mais elles ne doivent pas les remplacer.
+Pour ma part, je suis favorable aux caméras à l’entrée de l’école, à condition que seuls les responsables puissent consulter les images. Tout d’abord, une caméra peut décourager les vols, car celui qui s’empare d’un vélo sait qu’il risque d’être reconnu. De plus, les images permettent de vérifier les témoignages. Par exemple, après une bagarre au portail, le directeur peut distinguer les élèves qui se battaient de ceux qui les séparaient. Cependant, des élèves filmés toute la journée auraient l’impression d’être constamment surveillés. En conclusion, je placerais des caméras à l’entrée pour aider les surveillants, mais pas dans les classes ni dans les couloirs.
 
-**Total : 150 mots (titre compris)**
+**Total : 161 mots (titre compris)**
 
 ---
 
 ## Combinaison 12
 
-**Sujet :** L’art Urbain : Pour Ou Contre ?
+**Sujet :** L’art urbain embellit-il nos villes ?
 
 ### L’art urbain : créer sans dégrader
 
@@ -156,17 +156,17 @@ Pour ma part, je préfère renforcer la présence des adultes à l’école plut
 
 Les deux documents abordent l’art urbain. Le premier valorise la curiosité, les rencontres avec des artistes et la transformation colorée des espaces publics, qui enrichit la ville. En revanche, le second assimile certains graffitis à du vandalisme, à une pollution visuelle et à une dégradation des biens communs.
 
-**Partie 2 — Point de vue personnel (88 mots)**
+**Partie 2 — Point de vue personnel (103 mots)**
 
-Pour ma part, je suis pour l’art urbain, à condition que les artistes aient l’autorisation de peindre. Tout d’abord, l’art dans la rue est accessible à tous. Même les personnes qui vont rarement au musée peuvent découvrir des œuvres en allant au travail. De plus, une peinture peut rendre un quartier plus accueillant. Par exemple, avec l’accord de la mairie, des jeunes peuvent peindre un paysage sur le mur gris de la gare. En conclusion, j’aime cet art qui embellit nos rues et dont chacun peut profiter gratuitement.
+Pour ma part, je trouve que l’art urbain embellit nos villes, à condition que les artistes aient l’accord des propriétaires. Tout d’abord, une fresque peut transformer un lieu peu accueillant. Par exemple, les enfants qui traversent un tunnel gris pour aller à l’école pourraient y découvrir des animaux marins peints sur les murs. De plus, l’art devient accessible à tous. Même les passants qui ne vont jamais au musée peuvent découvrir le travail d’un artiste du quartier. Cependant, une peinture réalisée sans autorisation peut dénaturer une façade ancienne. En conclusion, j’encouragerais les fresques sur les murs choisis avec les habitants et les propriétaires.
 
-**Total : 141 mots (titre compris)**
+**Total : 156 mots (titre compris)**
 
 ---
 
 ## Combinaison 13
 
-**Sujet :** Les objets connectés
+**Sujet :** Objets connectés : leurs avantages justifient-ils les risques ?
 
 ### Les objets connectés : utiles, mais vulnérables
 
@@ -174,17 +174,17 @@ Pour ma part, je suis pour l’art urbain, à condition que les artistes aient l
 
 Les deux documents abordent les objets connectés. Le premier souligne leur utilité pour contrôler la maison, suivre son activité physique ou respecter un traitement médical. De son côté, le second alerte sur les failles de sécurité qui permettraient à des pirates de surveiller un logement, de préparer un cambriolage ou de contrôler une voiture.
 
-**Partie 2 — Point de vue personnel (98 mots)**
+**Partie 2 — Point de vue personnel (109 mots)**
 
-Pour ma part, je préfère les objets connectés qui ne partagent que les données nécessaires, avec mon accord. Tout d’abord, ils aident les personnes âgées à rester autonomes. Une montre peut leur rappeler de prendre leurs médicaments sans qu’un proche ait besoin de les appeler. De plus, des mises à jour régulières corrigent certaines failles de sécurité. Par exemple, une famille pourrait choisir une caméra dont le fabricant assure les mises à jour. Un inconnu aurait alors moins de chances d’accéder aux images. En conclusion, je choisis des appareils qui me simplifient la vie et protègent mes données.
+Pour ma part, je pense que les avantages des objets connectés justifient les risques, à condition que nous puissions choisir les données à partager. Tout d’abord, ils favorisent l’autonomie. Par exemple, une montre peut rappeler à une personne âgée de prendre son médicament sans attendre l’appel de ses enfants. De plus, une caméra permet de vérifier qui sonne à la porte. On peut ainsi répondre au livreur depuis son bureau. Cependant, une caméra mal protégée peut aussi exposer notre vie privée. Des mises à jour régulières corrigent certaines failles, mais pas toutes. En conclusion, je choisirais des appareils régulièrement mis à jour et je limiterais l’accès à mes données.
 
-**Total : 158 mots (titre compris)**
+**Total : 169 mots (titre compris)**
 
 ---
 
 ## Combinaison 14
 
-**Sujet :** L'accès gratuit aux musées : avantage ou inconvénient ?
+**Sujet :** Faut-il rendre l’entrée des musées gratuite pour tous ?
 
 ### La gratuité des musées : ouvrir sans fragiliser
 
@@ -192,17 +192,17 @@ Pour ma part, je préfère les objets connectés qui ne partagent que les donné
 
 Les deux documents abordent l’accès gratuit aux musées. Le premier craint que les salles soient trop remplies et que les musées manquent d’argent pour entretenir les collections. Il préfère des tarifs réduits. En revanche, le second défend la gratuité pour que chacun puisse découvrir les œuvres et enrichir ses connaissances.
 
-**Partie 2 — Point de vue personnel (97 mots)**
+**Partie 2 — Point de vue personnel (108 mots)**
 
-Pour ma part, je suis favorable à un dimanche gratuit par mois au musée, à condition que la ville couvre les frais. Tout d’abord, le prix des billets peut décourager les familles nombreuses. Quand l’entrée est gratuite, les parents peuvent emmener tous leurs enfants, même avec un petit budget. De plus, on profite mieux de la visite quand les salles ne sont pas trop pleines. Par exemple, le musée peut proposer une heure d’entrée à chaque famille au moment de la réservation. En conclusion, je suis pour une journée gratuite sur réservation, avec l’aide de la ville.
+Pour ma part, je suis favorable à des heures d’entrée gratuite pour tous, à condition que la ville finance l’entretien des collections. Tout d’abord, la gratuité rend les visites accessibles aux familles modestes. Par exemple, des parents qui hésitent à payer quatre entrées peuvent enfin emmener leurs deux enfants au musée. De plus, on peut revenir plusieurs fois. Au lieu de tout voir en une journée, on prend le temps d’observer quelques tableaux. Cependant, si tout le monde arrive à la même heure, on distingue à peine les œuvres derrière la foule. En conclusion, je proposerais plusieurs créneaux gratuits sur réservation, avec le soutien financier de la ville.
 
-**Total : 154 mots (titre compris)**
+**Total : 165 mots (titre compris)**
 
 ---
 
 ## Combinaison 15
 
-**Sujet :** La Restauration Rapide.
+**Sujet :** Restauration rapide : peut-on manger équilibré ?
 
 ### La restauration rapide : liberté et responsabilité
 
@@ -210,17 +210,17 @@ Pour ma part, je suis favorable à un dimanche gratuit par mois au musée, à co
 
 Les deux documents abordent la restauration rapide. Le premier la rejette en raison d’ingrédients inconnus, d’une qualité jugée faible et des risques de maladie. En revanche, le second la défend : les menus peuvent être équilibrés, le client reste responsable de sa consommation et les normes d’hygiène sont respectées.
 
-**Partie 2 — Point de vue personnel (89 mots)**
+**Partie 2 — Point de vue personnel (91 mots)**
 
-Pour ma part, je pense qu’on peut manger équilibré dans un fast-food si le restaurant facilite ce choix. Tout d’abord, il faut savoir ce qu’on mange. Quand les ingrédients sont indiqués sur le menu, on peut comparer les plats avant de commander. De plus, le prix influence beaucoup notre choix. Par exemple, si je pouvais remplacer les frites par une salade sans payer plus cher, je le ferais plus souvent. En conclusion, je préfère les restaurants qui indiquent les ingrédients et proposent des repas équilibrés à des prix abordables.
+Pour ma part, je pense qu’on peut manger équilibré dans un fast-food, à condition de pouvoir composer son menu. Tout d’abord, on peut choisir un accompagnement moins gras. Par exemple, je peux demander une salade à la place des frites. De plus, certains restaurants affichent les ingrédients et les calories. On peut donc comparer les menus avant de commander. Cependant, si la salade coûtait plus cher que les frites, certains clients y renonceraient. En conclusion, je proposerais les deux accompagnements au même prix pour que chacun puisse choisir selon ses besoins.
 
-**Total : 143 mots (titre compris)**
+**Total : 145 mots (titre compris)**
 
 ---
 
 ## Combinaison 16
 
-**Sujet :** Influence de la publicité sur les enfants : pour ou contre ?
+**Sujet :** La publicité influence-t-elle les choix des enfants ?
 
 ### La publicité destinée aux enfants : protéger et éduquer
 
@@ -228,17 +228,17 @@ Pour ma part, je pense qu’on peut manger équilibré dans un fast-food si le r
 
 Les deux documents abordent l’influence de la publicité sur les enfants. Le premier explique que les publicités pour les jouets et certains aliments orientent leurs demandes. De son côté, le second précise que les enfants comprennent mal ces messages, mais que leur éducation, la société et la culture influencent davantage leurs choix.
 
-**Partie 2 — Point de vue personnel (92 mots)**
+**Partie 2 — Point de vue personnel (105 mots)**
 
-Pour ma part, je pense qu’il faut limiter la publicité destinée aux enfants. Tout d’abord, savoir qu’une publicité cherche à vendre un produit ne suffit pas toujours. À force de voir le même jouet, un enfant peut croire qu’il en a besoin. De plus, les parents peuvent lui apprendre à vérifier les promesses des marques. Par exemple, après une publicité pour des céréales, ils peuvent regarder ensemble la quantité de sucre indiquée sur la boîte. En conclusion, limiter la publicité me paraît utile si on apprend aussi aux enfants à la comprendre.
+Pour ma part, je pense que la publicité influence les enfants, même lorsqu’ils savent qu’elle sert à vendre. Tout d’abord, elle leur donne envie d’imiter leurs héros. Par exemple, un enfant peut réclamer les céréales que mange son joueur de football préféré dans une publicité. De plus, la répétition rend la marque familière. Au magasin, il reconnaît aussitôt la boîte et la choisit sans comparer les produits. Cependant, il peut changer d’avis si ses parents lui expliquent que le sportif est payé pour vanter ces céréales. En conclusion, je limiterais les publicités destinées aux enfants tout en leur expliquant comment elles cherchent à les convaincre.
 
-**Total : 152 mots (titre compris)**
+**Total : 165 mots (titre compris)**
 
 ---
 
 ## Combinaison 17
 
-**Sujet :** La vie à la campagne ou en ville
+**Sujet :** Vaut-il mieux vivre en ville ou à la campagne ?
 
 ### Ville ou campagne : un choix selon ses priorités
 
@@ -246,17 +246,17 @@ Pour ma part, je pense qu’il faut limiter la publicité destinée aux enfants.
 
 Les deux documents abordent la vie en ville et à la campagne. Le premier apprécie la proximité des commerces, des loisirs et des lieux culturels en milieu urbain. En revanche, le second privilégie la nature, la tranquillité, les rencontres à domicile et des logements plus spacieux à un prix abordable en zone rurale.
 
-**Partie 2 — Point de vue personnel (93 mots)**
+**Partie 2 — Point de vue personnel (96 mots)**
 
-Pour ma part, je préfère vivre à la campagne si je peux rejoindre la ville facilement. Tout d’abord, le calme me permet de me détendre après une longue journée. Je peux me promener en pleine nature sans avoir à prendre la voiture. De plus, pour le même loyer, on a souvent plus de place qu’en ville. Par exemple, à vingt minutes du centre-ville, une famille peut louer une maison avec un jardin plutôt qu’un petit appartement. En conclusion, je choisirais la campagne pour le calme et l’espace, sans renoncer aux sorties en ville.
+Pour ma part, je choisirais la campagne, à condition qu’il y ait une gare près de chez moi. Tout d’abord, je profiterais du calme. Après une journée dans un bureau bruyant, je pourrais lire dans mon jardin sans entendre la circulation. De plus, pour le même loyer, j’aurais plus de place. Par exemple, chacun de mes enfants aurait sa propre chambre. Cependant, si je dois acheter une voiture pour aller travailler, mes dépenses risquent d’augmenter. En conclusion, je chercherais une maison près d’une gare pour profiter de la campagne sans renoncer aux avantages de la ville.
 
-**Total : 154 mots (titre compris)**
+**Total : 157 mots (titre compris)**
 
 ---
 
 ## Combinaison 18
 
-**Sujet :** Diplôme ou expérience pour l’emploi des jeunes ?
+**Sujet :** Pour trouver un premier emploi, faut-il un diplôme ou de l’expérience ?
 
 ### Diplôme et expérience : deux forces complémentaires
 
@@ -264,17 +264,17 @@ Pour ma part, je préfère vivre à la campagne si je peux rejoindre la ville fa
 
 Les deux documents abordent le rôle du diplôme dans la recherche d’un emploi. Le premier souhaite que les employeurs reconnaissent davantage les diplômes des jeunes, souvent au chômage. En revanche, le second rapporte que certains chefs d’entreprise préfèrent l’expérience pratique et pensent que l’université peut freiner la créativité.
 
-**Partie 2 — Point de vue personnel (94 mots)**
+**Partie 2 — Point de vue personnel (103 mots)**
 
-Pour ma part, je pense que le diplôme et l’expérience se complètent quand on cherche son premier emploi. Tout d’abord, un diplôme peut aider à obtenir un entretien. Quand on n’a jamais travaillé, il donne à l’employeur une idée de ce qu’on a appris. De plus, un stage permet de montrer ce qu’on sait faire. Par exemple, un étudiant en informatique peut présenter au recruteur le site qu’il a créé pour une boutique. En conclusion, je conseille aux jeunes de faire un stage pour terminer leurs études avec un diplôme et une première expérience.
+Pour ma part, je pense que le diplôme et l’expérience doivent se compléter plutôt que de s’opposer. Tout d’abord, les études donnent des bases solides. Par exemple, en informatique, on apprend à organiser les données pour retrouver rapidement une information. De plus, un stage permet de montrer ce qu’on sait faire. Lors d’un entretien, un étudiant peut présenter l’outil qu’il a créé pour aider un libraire à retrouver un livre. Cependant, certains candidats ont acquis les mêmes compétences en travaillant seuls, sans passer par l’université. En conclusion, je privilégie les études accompagnées d’un stage, sans écarter les autodidactes qui peuvent montrer leurs réalisations.
 
-**Total : 148 mots (titre compris)**
+**Total : 157 mots (titre compris)**
 
 ---
 
 ## Combinaison 19
 
-**Sujet :** La sieste au travail.
+**Sujet :** La sieste au travail : pour ou contre ?
 
 ### La sieste au travail : du repos sans obligation
 
@@ -282,10 +282,10 @@ Pour ma part, je pense que le diplôme et l’expérience se complètent quand o
 
 Les deux documents abordent la sieste au travail. Le premier affirme qu’une courte pause améliore la concentration, l’humeur, la santé et la productivité, tout en réduisant les accidents. De son côté, le second souligne les contraintes financières et logistiques des entreprises ainsi que le malaise possible de certains salariés face à cette pratique.
 
-**Partie 2 — Point de vue personnel (92 mots)**
+**Partie 2 — Point de vue personnel (107 mots)**
 
-Pour ma part, je suis pour une courte sieste au travail si chacun reste libre de la faire ou non. Tout d’abord, quelques minutes de repos peuvent aider à retrouver sa concentration. Quand on est moins fatigué, on repère plus facilement ses erreurs avant de rendre son travail. De plus, l’entreprise n’a pas forcément besoin d’aménager une nouvelle salle. Par exemple, une petite équipe peut utiliser une salle de réunion libre à l’heure du déjeuner. En conclusion, je soutiens cette idée si les employés ont le choix et disposent d’un endroit calme.
+Pour ma part, je suis favorable à une courte sieste au travail, à condition que chacun soit libre de la faire ou non. Tout d’abord, elle peut aider à retrouver sa concentration. Par exemple, après quinze minutes de repos, je repère plus facilement les erreurs dans un rapport que je dois relire. De plus, elle peut améliorer l’humeur, car on répond souvent avec plus de patience aux clients quand on est reposé. Cependant, une petite entreprise n’a pas toujours de salle libre et certains collègues préfèrent marcher pour se détendre. En conclusion, si les locaux le permettaient, je réserverais un endroit calme à ceux qui souhaitent dormir.
 
-**Total : 153 mots (titre compris)**
+**Total : 168 mots (titre compris)**
 
 ---

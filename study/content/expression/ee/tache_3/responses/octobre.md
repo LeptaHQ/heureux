@@ -4,7 +4,7 @@
 
 ## Combinaison 1
 
-**Sujet :** Les publicités : Pour ou contre ?
+**Sujet :** Faut-il mieux encadrer la publicité ?
 
 ### La publicité : informer sans envahir
 
@@ -12,17 +12,17 @@
 
 Les deux documents abordent la publicité. Le premier la juge indispensable pour faire connaître les produits, signaler les promotions, comparer les prix et financer certains services gratuits. En revanche, le second dénonce son omniprésence, les interruptions de programmes et le gaspillage de papier qu’elle entraîne, et demande une réglementation plus stricte.
 
-**Partie 2 — Point de vue personnel (97 mots)**
+**Partie 2 — Point de vue personnel (103 mots)**
 
-Pour ma part, je trouve la publicité utile si je peux choisir quand la consulter. Tout d’abord, elle permet de faire des économies. On peut comparer les promotions avant de faire ses courses. De plus, limiter la quantité de publicités envoyées par la poste évite de gaspiller du papier. Par exemple, un supermarché pourrait publier ses offres sur son site et envoyer son catalogue uniquement sur demande. Cela permettrait aux clients de profiter des promotions sans recevoir de courrier inutile. En conclusion, je préfère chercher les offres qui m’intéressent plutôt que de les recevoir toutes chez moi.
+Pour ma part, je suis favorable à des règles plus strictes pour la publicité. Tout d’abord, on éviterait les interruptions en pleine émission. Par exemple, les chaînes pourraient diffuser les annonces entre deux reportages pour que les téléspectateurs ne perdent pas le fil. De plus, limiter la quantité de publicités distribuées réduit le gaspillage, car beaucoup de prospectus finissent à la poubelle sans être lus. Cependant, certaines familles comptent sur ces prospectus pour repérer les promotions et comparer les prix. En conclusion, je limiterais les interruptions et je réserverais les prospectus aux personnes qui les demandent. Cela permettrait d’informer le public sans l’envahir.
 
-**Total : 153 mots (titre compris)**
+**Total : 159 mots (titre compris)**
 
 ---
 
 ## Combinaison 2
 
-**Sujet :** Les Vols à Bas Prix
+**Sujet :** Les vols à bas prix : une bonne affaire ?
 
 ### Les vols à bas prix : économiser sous conditions
 
@@ -30,17 +30,17 @@ Pour ma part, je trouve la publicité utile si je peux choisir quand la consulte
 
 Les deux documents abordent les compagnies aériennes à bas prix. Le premier apprécie leurs tarifs avantageux, parfois inférieurs à ceux du train ou de la voiture, malgré l’absence de services à bord. Il les déconseille pour les longs trajets. En revanche, le second critique l’inconfort et les conditions de travail. Il s’inquiète de la sécurité des avions vieillissants.
 
-**Partie 2 — Point de vue personnel (96 mots)**
+**Partie 2 — Point de vue personnel (108 mots)**
 
-Pour ma part, je choisirais un vol à bas prix pour un trajet court si les normes de sécurité sont respectées. Tout d’abord, j’accepte un peu moins de confort pour payer moins cher. Je peux passer deux heures sans repas à bord. De plus, il vaut mieux comparer les prix, car les frais de bagage peuvent augmenter la facture. Par exemple, avec une valise, un aller-retour à bas prix vers l’Espagne peut coûter plus cher qu’un billet classique. En conclusion, je veux économiser, mais il faut que la sécurité soit garantie quel que soit le tarif.
+Pour ma part, je pense qu’un vol à bas prix est une bonne affaire pour un trajet court, à condition que la sécurité soit garantie. Tout d’abord, ces tarifs rendent les voyages accessibles aux petits budgets. Un étudiant peut ainsi rentrer voir sa famille plus souvent. De plus, on peut éviter de payer des services inutiles. Par exemple, pour une heure de vol, je me passe facilement d’un repas à bord. Cependant, les frais de bagage peuvent augmenter la facture. Avec une valise, un aller-retour à bas prix vers l’Espagne peut coûter plus cher qu’un billet classique. En conclusion, avant de réserver, je comparerais les prix, bagages compris.
 
-**Total : 162 mots (titre compris)**
+**Total : 174 mots (titre compris)**
 
 ---
 
 ## Combinaison 3
 
-**Sujet :** Les cours de langue en ligne.
+**Sujet :** Peut-on apprendre une langue efficacement en ligne ?
 
 ### Les langues en ligne : flexibilité et accompagnement
 
@@ -48,17 +48,17 @@ Pour ma part, je choisirais un vol à bas prix pour un trajet court si les norme
 
 Les deux documents abordent les cours de langue en ligne. Le premier apprécie leur flexibilité, leur accès depuis tout lieu et les économies de transport. En revanche, le second rappelle qu’une connexion fiable, un équipement adapté, de l’autonomie et une forte motivation sont nécessaires pour éviter le découragement et l’abandon.
 
-**Partie 2 — Point de vue personnel (93 mots)**
+**Partie 2 — Point de vue personnel (104 mots)**
 
-Pour ma part, je recommande les cours de langue en ligne si on a une bonne connexion et un professeur disponible. Tout d’abord, chacun peut choisir ses horaires. Même après une longue journée de travail, on peut revoir une leçon chez soi sans se déplacer. De plus, les conseils du professeur aident à garder confiance quand on fait des erreurs. Par exemple, après avoir répété son exposé avec lui en vidéo, une élève ose le présenter en français. En conclusion, je souhaite que les cours en ligne associent travail personnel et échanges réguliers.
+Pour ma part, les cours de langue en ligne sont efficaces, à condition que les élèves puissent parler régulièrement avec un professeur. Tout d’abord, on peut étudier à son rythme. Par exemple, je peux revoir une vidéo en français jusqu’à ce que je comprenne le dialogue sans sous-titres. De plus, les conseils d’un professeur m’encouragent à continuer. Quand il me montre comment placer mes lèvres, j’arrive enfin à prononcer le « u » de « rue ». Cependant, si la connexion se coupe souvent, il devient difficile de suivre une conversation. En conclusion, je recommande d’alterner les exercices et les échanges en direct si la connexion le permet.
 
-**Total : 150 mots (titre compris)**
+**Total : 161 mots (titre compris)**
 
 ---
 
 ## Combinaison 4
 
-**Sujet :** Que pensez-vous des maisons de retraite?
+**Sujet :** Vaut-il mieux vieillir auprès de sa famille ou en maison de retraite ?
 
 ### Les maisons de retraite : accompagner sans rompre les liens
 
@@ -66,10 +66,10 @@ Pour ma part, je recommande les cours de langue en ligne si on a une bonne conne
 
 Les deux documents abordent la prise en charge des personnes âgées. Le premier préfère la vie avec les jeunes générations et trouve étrange de confier un proche à des personnes inconnues. En revanche, le second affirme que les maisons de retraite réduisent l’isolement, assurent des soins adaptés et rassurent les familles, malgré leur coût.
 
-**Partie 2 — Point de vue personnel (96 mots)**
+**Partie 2 — Point de vue personnel (100 mots)**
 
-Pour ma part, si le prix reste abordable, une maison de retraite peut aider la famille sans la remplacer. Tout d’abord, un suivi régulier permet de repérer rapidement un problème de santé. Une infirmière qui connaît bien un résident remarque plus facilement un changement dans ses habitudes. De plus, une résidence proche de la famille facilite les visites. Par exemple, si la résidence est près de mon bureau, je peux déjeuner avec ma mère après sa partie de cartes. En conclusion, le plus important est de choisir selon les soins nécessaires, la distance et le budget.
+Pour ma part, je préfère une maison de retraite proche de la famille lorsque les soins deviennent difficiles à assurer à domicile. Tout d’abord, le personnel peut repérer rapidement un problème. Par exemple, une aide-soignante qui voit une résidente perdre l’appétit plusieurs jours de suite peut prévenir l’infirmière. De plus, les activités communes rompent l’isolement. Une partie de cartes permet de discuter avec ses voisins même les jours sans visite. Cependant, une place coûte parfois plus cher que la pension de la personne. En conclusion, je choisirais un établissement proche, à condition que le prix reste abordable pour la famille.
 
-**Total : 159 mots (titre compris)**
+**Total : 163 mots (titre compris)**
 
 ---

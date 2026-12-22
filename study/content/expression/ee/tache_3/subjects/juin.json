@@ -9,13 +9,13 @@
   "epreuve": "Expression écrite — Tâche 3",
   "annee": 2025,
   "recupere_le": "2026-07-22",
-  "contenu": "sujets (prompts) et documents sources uniquement — sans réponses ni corrections",
+  "contenu": "questions reformulées et documents d’entraînement — adaptations signalées dans source_note ; les indicateurs de flags décrivent la publication d’origine",
   "count": 5,
   "sujets": [
     {
       "id": 320,
       "combinaison": "Combinaison 1",
-      "sujet": "Photo sur le CV : pour ou contre ?",
+      "sujet": "Faut-il mettre une photo sur son CV ?",
       "document1": "Aujourd’hui, certains candidats mettent une photo sur leur CV, d’autres non. Il faudrait interdire les photos sur les CV pour éviter les discriminations et les injustices. Selon une étude menée par des spécialistes de l’emploi, cette pratique est inutile. L’étude révèle que les employeurs prêtent plus attention à l’expérience professionnelle (32%) et aux diplômes (15%) qu’à l’apparence physique. Seulement 2% des employeurs commencent la lecture d’un CV par la photo. C’est une statistique surprenante, surtout quand on connaît l’importance que certaines personnes accordent à leur apparence physique.",
       "document2": "La question de la photo sur le CV divise les employeurs. Pour certains, la photo permet de mieux se représenter la personne avant de la rencontrer. De plus, une photo peut aider à se souvenir d’un candidat lorsqu’un grand nombre de CV sont reçus. Pour d’autres, cela dépend du poste : pour des métiers d’accueil, par exemple, il peut être pertinent d’inclure une photo. Cependant, elle doit toujours être professionnelle pour donner une impression positive.",
       "flags": {
@@ -28,33 +28,35 @@
     {
       "id": 321,
       "combinaison": "Combinaison 2",
-      "sujet": "Vie en colocation entre adultes.",
+      "sujet": "À quelles conditions la colocation entre adultes est-elle avantageuse ?",
       "document1": "Vivre avec d’autres personnes demande d’avoir une bonne entente et de respecter certaines règles. Il n’est pas toujours possible d’écouter sa musique préférée à volume élevé, d’inviter tous ses amis pour faire la fête ou de laisser de la vaisselle sale dans la cuisine. Chaque individu a des habitudes susceptibles d’irriter les autres. C’est pourquoi il est essentiel d’établir des règles de vie en communauté et de les respecter mutuellement. Il est important de communiquer avec ses colocataires chaque fois qu’un problème survient. L’organisation et la discussion sont les clés d’une colocation réussie.",
-      "document2": "",
+      "document2": "Avec mon salaire, je ne pourrais louer qu’un petit studio. En partageant le loyer et les charges avec deux autres adultes, je vis dans un grand appartement en centre-ville et je dépense moins chaque mois. Bien sûr, nous utilisons tous la même cuisine et la même salle de bains. Mais j’ai ma propre chambre et je profite d’un salon assez grand pour recevoir mes amis.",
       "flags": {
         "title_missing": false,
         "document2_missing": true,
         "documents_identical": false,
         "deduced_theme": null
-      }
+      },
+      "source_note": "Le document 2 manquait dans la source. Cette version d’entraînement est adaptée de TCF Canada Formation (juin 2025, série 2)."
     },
     {
       "id": 322,
       "combinaison": "Combinaison 3",
-      "sujet": "L'aide aux personnes pauvres.",
+      "sujet": "Les dons en hiver suffisent-ils pour aider les personnes sans abri ?",
       "document1": "Tous les ans, en hiver, je donne un peu de mon temps et de mon argent pour aider les personnes qui vivent dans la rue et ont froid. Pour moi, c’est important de se soucier de ceux qui sont dans le besoin. Je trouve très important de donner quelques dollars à ces personnes ou aux associations qui peuvent les aider. Et puis, cette action me donne l’impression d’être utile, au moins une fois dans l’année ! C’est un geste de solidarité qui est à la portée de tout le monde.",
-      "document2": "",
+      "document2": "Pierre, 65 ans : À mon avis, donner quelques dollars en hiver sert surtout à se donner bonne conscience. Une fois le froid passé, la personne qui dormait dehors a toujours besoin d’un toit. Je préfère donc être bénévole toute l’année dans une association de quartier. Nous aidons les personnes sans abri à trouver un logement et un emploi pour qu’elles puissent à nouveau vivre de façon autonome.",
       "flags": {
         "title_missing": false,
         "document2_missing": true,
         "documents_identical": false,
         "deduced_theme": null
-      }
+      },
+      "source_note": "Le document 2 manquait dans la source. Cette version d’entraînement est adaptée de TCF Canada Formation (juin 2025, série 1)."
     },
     {
       "id": 712,
       "combinaison": "Combinaison 13",
-      "sujet": "Travail : Pour ou contre ?",
+      "sujet": "Quelle place le travail doit-il occuper dans notre vie ?",
       "document1": "Le travail est au centre de notre vie. Dès l’enfance, on entend souvent la question : « Qu’est-ce que tu veux faire quand tu seras grand ? » Le travail devrait être synonyme de réussite et de satisfaction, mais il est trop souvent synonyme de fatigue et d’emprisonnement. Aujourd’hui, beaucoup pensent que l’on ne passe pas assez de temps avec sa famille, ses amis. Il est urgent de revoir la place occupée par le travail dans notre société. Certains pensent que travailler moins permettrait d’avoir plus de temps libre pour mieux vivre.",
       "document2": "Certaines personnes ont décidé d’arrêter de travailler pour changer de mode de vie. Pourtant, aujourd’hui, travailler, c’est exister. La question : « Qu’est-ce que tu fais dans la vie ? » revient souvent lors d’une première rencontre. Elle prouve que l’emploi fait partie de notre identité. D’après le spécialiste Jean-Daniel Remond, la vie en entreprise est très importante. Les contacts quotidiens, les réseaux, les amitiés, l’impression d’être utile, mais aussi les difficultés, tout cela contribue à construire notre personnalité et notre identité.",
       "flags": {
@@ -67,7 +69,7 @@
     {
       "id": 722,
       "combinaison": "Combinaison 14",
-      "sujet": "Faut-il faire ses courses dans des petits magasins ou dans des supermarchés ?",
+      "sujet": "Où faire ses courses : dans les commerces de proximité ou au supermarché ?",
       "document1": "Le supermarché est très pratique ; on y trouve une grande variété de produits, tous à portée de main. Vous pouvez garer votre voiture dans le parking et faire le tour des rayons pour acheter tout ce dont vous avez besoin : fruits, légumes, fromages, viandes, boissons... De plus, les supermarchés offrent plusieurs marques pour un même produit, tout en proposant régulièrement des promotions et des remises.",
       "document2": "ASSOCIATION POUR LA SAUVEGARDE DES PETITS COMMERCES Le défi « Février sans supermarché » a été créé pour limiter la superpuissance des supermarchés et, par conséquent, permettre aux petits commerces de survivre et de réaliser des chiffres d'affaires plus conséquents. Ce défi consiste à boycotter les supermarchés pendant une durée d'un mois, en faisant toutes ses courses dans les épiceries de quartier. Le client aura tout à gagner : il bénéficiera non seulement de produits frais de meilleure qualité, mais aura également l'opportunité de papoter avec les voisins.",
       "flags": {

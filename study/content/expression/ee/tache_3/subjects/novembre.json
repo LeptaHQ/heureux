@@ -9,13 +9,13 @@
   "epreuve": "Expression écrite — Tâche 3",
   "annee": 2025,
   "recupere_le": "2026-07-22",
-  "contenu": "sujets (prompts) et documents sources uniquement — sans réponses ni corrections",
+  "contenu": "questions reformulées et documents d’entraînement — adaptations signalées dans source_note ; les indicateurs de flags décrivent la publication d’origine",
   "count": 12,
   "sujets": [
     {
       "id": 341,
       "combinaison": "Combinaison 1",
-      "sujet": "Les jeux vidéo : Pour ou contre ?",
+      "sujet": "Quels effets les jeux vidéo ont-ils sur les adultes et les enfants ?",
       "document1": "Des études ont montré que certaines zones du cerveau de l’adulte peuvent être développées en jouant aux jeux vidéo. Ainsi, il peut être intéressant de jouer aux jeux vidéo, car ils permettent, par exemple, d’améliorer la capacité d’analyse, la capacité à faire des choix et la rapidité de réaction. C’est une bonne nouvelle, car la répartition des joueurs par âge montre que 83 % des joueurs sont des adultes. Cependant, il convient de rester prudent, car certains jeux vidéo ne favorisent pas ce type d’amélioration sur le cerveau.",
       "document2": "Pendant trois ans, des enfants âgés de 8 à 17 ans ont participé à une étude sur les jeux vidéo. Les résultats de cette étude montrent que les enfants qui jouent beaucoup aux jeux vidéo sont plus violents, plus nerveux et plus stressés que ceux qui ne jouent pas ou peu. Ceux qui jouent beaucoup ont également moins de bons résultats à l’école. Il est donc conseillé aux parents d’être vigilants et de limiter l’usage de ces jeux par leurs enfants.",
       "flags": {
@@ -28,7 +28,7 @@
     {
       "id": 342,
       "combinaison": "Combinaison 2",
-      "sujet": "Les bureaux électriques",
+      "sujet": "Les bureaux réglables en hauteur améliorent-ils le bien-être au travail ?",
       "document1": "Dans notre entreprise, nous avons installé des bureaux électriques qui montent et qui descendent. Ainsi, les collaborateurs peuvent choisir de travailler debout ou assis selon leurs envies. Et ça marche ! Cela a un impact positif sur la qualité de vie au travail : nos employés se disent plus productifs mais aussi plus efficaces, lors de négociations au téléphone par exemple. Cela a également amélioré le climat social dans l’entreprise : les employés se déplacent désormais plus souvent pour poser des questions à leurs collègues plutôt que d’envoyer un mail.",
       "document2": "Les gens passent de plus en plus de temps au travail et les entreprises recherchent toujours plus de productivité et d’efficacité : faire toujours mieux et travailler encore plus. Ainsi, les entreprises inventent de nouvelles astuces pour nous convaincre que le travail, c’est la santé. Pour moi, peu importe la manière dont je suis assis derrière mon ordinateur ! Ce que je veux pour ma santé, c’est faire mon travail sur mon temps de travail sans être obligé de faire des heures supplémentaires.",
       "flags": {
@@ -41,7 +41,7 @@
     {
       "id": 343,
       "combinaison": "Combinaison 3",
-      "sujet": "Les distributeurs de boissons dans les lycées : Pour ou contre ?",
+      "sujet": "Faut-il interdire les distributeurs automatiques au lycée ?",
       "document1": "De plus en plus de collèges et lycées décident d’interdire les distributeurs automatiques de snacks et de boissons sucrées à l’intérieur des établissements. L’objectif est de protéger la santé des élèves. En effet, le pourcentage d’adolescents obèses est en augmentation et l’école doit avoir un rôle éducatif pour lutter contre ce phénomène. Une canette de soda de 33 centilitres, par exemple, contient 7 ou 8 morceaux de sucre. Or les jeunes doivent comprendre que ces produits sucrés sont mauvais pour leur santé. Ainsi, il est urgent d’interdire tous ces distributeurs qui les invitent à consommer des bonbons et des sodas entre les cours. D’après ecolesdifferentes.free.fr",
       "document2": "L’interdiction des distributeurs automatiques de snacks et de boissons dans les établissements scolaires ne plaît pas à tout le monde. Les industriels qui commercialisent ces produits expliquent que la présence de ces machines a de nombreux effets positifs. Les boissons chaudes, par exemple, permettent aux élèves de se réchauffer pendant les pauses en hiver. De plus, comme ces machines se trouvent à l’intérieur des lycées, les élèves ne sortent pas de l’établissement pour acheter quelque chose à manger. Ils peuvent ainsi rester concentrés sur leurs cours. Enfin, pour ceux qui n’ont pas la possibilité de prendre un petit déjeuner chez eux, ces distributeurs sont très pratiques et utiles. D’après institutdanone.org",
       "flags": {
@@ -54,7 +54,7 @@
     {
       "id": 344,
       "combinaison": "Combinaison 4",
-      "sujet": "La sieste au travail : Pour ou contre ?",
+      "sujet": "Les entreprises devraient-elles aménager des espaces de sieste ?",
       "document1": "D’après le site : “siestepourtous.com”, une micro-sieste permettrait d’augmenter la productivité et la créativité des travailleurs de 35 %, ce qui est un avantage considérable pour l’employé et l’employeur. Aussi, la sieste au travail permettrait d’augmenter la mémoire et donc la concentration. Un salarié reposé ne penserait plus à dormir et serait davantage disponible pour ses missions. Grâce à la sieste au bureau, le stress et les risques cardiaques diminueraient.",
       "document2": "Bien que les effets positifs d’une power nap aient été scientifiquement prouvés, il existe encore des personnes qui s’y opposent et y voient des inconvénients. La sieste au travail est assez difficile en termes de faisabilité. En effet, ce n’est pas dans les moyens de toutes les entreprises de mettre en place des lits et des salles dédiées à cette pratique. Lorsqu’une entreprise veut mettre en place un temps de repos dans son organisation, elle n’est pas tout à fait libre de faire selon son bon vouloir. L’entreprise devra se conformer à certaines règles : la mise à disposition d’un local dédié et de matériel employés lors de la sieste (prévention des situations de harcèlement), l’égalité de traitement entre salariés, l’établissement d’une charte gérant les salariés, etc.",
       "flags": {
@@ -67,7 +67,7 @@
     {
       "id": 345,
       "combinaison": "Combinaison 5",
-      "sujet": "La chasse aux animaux : pour ou contre ?",
+      "sujet": "La chasse : pour ou contre ?",
       "document1": "“Je suis de ceux qui n’arrivent pas à comprendre comment l’on peut prendre du plaisir à tuer des animaux. Je suis de ceux qui n’arrivent pas à comprendre comment on peut prétendre aimer la nature alors qu’on la détruit.” Gala, 29 ans",
       "document2": "“Les gens chassent pour différentes raisons : la subsistance, le commerce, la conservation et l’aménagement de la faune, la protection de la propriété, l’exercice, le loisir et le prestige.” David, journaliste de la FRM",
       "flags": {
@@ -80,7 +80,7 @@
     {
       "id": 346,
       "combinaison": "Combinaison 6",
-      "sujet": "La Restauration Rapide.",
+      "sujet": "Restauration rapide : quels effets sur la santé et l’environnement ?",
       "document1": "Les restaurants rapides se distinguent par leur engagement à proposer une variété de plats équilibrés, respectant strictement les normes d’hygiène. En laissant aux clients la liberté de composer leur propre menu, ces établissements les responsabilisent dans leurs choix alimentaires, tout en satisfaisant leurs préférences gustatives.",
       "document2": "Les spécialistes affirment que manger régulièrement dans des restaurants de fast-food, qui proposent de la restauration rapide, est dangereux pour la santé. La nourriture servie est souvent la même : frites, hamburgers et boissons sucrées. Ces aliments contiennent une grande quantité de calories, bien trop pour un seul repas. De plus, la plupart des produits dans ces restaurants sont emballés dans du plastique. Par conséquent, manger dans un fast-food augmente la production de déchets plastiques, ce qui est nuisible pour l’environnement",
       "flags": {
@@ -93,7 +93,7 @@
     {
       "id": 347,
       "combinaison": "Combinaison 7",
-      "sujet": "Faire ses courses alimentaires chez les producteurs locaux ou au supermarché",
+      "sujet": "Faut-il acheter ses aliments chez les producteurs locaux ou au supermarché ?",
       "document1": "Jean qui vit à la campagne favorise l’achat des produits alimentaires directement à la ferme pour la bonne qualité, quitte à payer un peu plus cher.",
       "document2": "Camille qui vit dans la ville préfère faire ses courses au supermarché pour la variété qu’il propose et pour les prix abordables.",
       "flags": {
@@ -106,7 +106,7 @@
     {
       "id": 348,
       "combinaison": "Combinaison 8",
-      "sujet": "Les maisons de retraite, pour ou contre ?",
+      "sujet": "Vaut-il mieux vieillir auprès de sa famille ou en maison de retraite ?",
       "document1": "J’habite dans un pays où il y a très peu de maisons de retraite. Ici, quand une personne âgée ne peut plus être autonome, elle habite avec les générations plus jeunes, et dans l’ensemble, cela ne pose pas de problèmes majeurs. Il nous paraît étrange de confier nos parents ou grands-parents à des personnes qu’ils ne connaissent pas.",
       "document2": "Beaucoup de gens critiquent les maisons de retraite, pourtant c’est une bonne solution d’accueil pour les personnes âgées ! D’abord, pour lutter contre l’isolement puisqu’elles sont entourées de personnes de leur âge à la maison de retraite. Ensuite, pour les soins et les services médicaux offerts dans ce type d’établissement. Enfin, parce que c’est pratique et rassurant pour leurs enfants et petits-enfants. Malheureusement, ce type de logement reste encore trop cher pour certains.",
       "flags": {
@@ -119,7 +119,7 @@
     {
       "id": 349,
       "combinaison": "Combinaison 9",
-      "sujet": "La restauration rapide",
+      "sujet": "Restauration rapide : peut-on manger équilibré ?",
       "document1": "Je suis tout à fait contre les chaînes de restauration rapide car on ne connaît pas les ingrédients qui sont utilisés dans les plats. Je pense que, dans ce genre de restaurants, la nourriture n’est pas de bonne qualité. La consommation de ce type d’aliments peut causer des maladies, comme cela a été montré dans le film documentaire américain « Supersize Me ». C’est vrai qu’il est très facile de manger des hamburgers, des sandwichs ou des frites parce que c’est très bon marché et rapide. Mais à mon avis, il est nécessaire de faire d’autres choix pour être en bonne santé. Marie",
       "document2": "Je suis favorable à la restauration rapide. Je travaille pour une chaîne de restaurants très connue et, selon moi, il est possible d’y manger de façon équilibrée. Les menus proposent des plats complets : il y a des légumes, des salades, du pain, de la viande… C’est le client qui est responsable de ce qu’il consomme. S’il choisit deux sandwichs et beaucoup de ketchup, ce n’est pas un repas sain. De plus, les restaurants sont très propres car il y a beaucoup de normes d’hygiène à respecter, et ce sont aussi des lieux pratiques : il est facile d’y venir avec des enfants ou un groupe d’amis.",
       "flags": {
@@ -132,7 +132,7 @@
     {
       "id": 350,
       "combinaison": "Combinaison 10",
-      "sujet": "L'art urbain : Pour ou contre ?",
+      "sujet": "Art urbain : où s’arrête la création et où commence le vandalisme ?",
       "document1": "Dans les grandes villes, il y a de plus en plus de peintures et de dessins sur les murs des maisons, des écoles et même des églises. Cet art urbain permet à la culture d’avoir une place dans l’espace public. Selon certains maires, il est important que les villes aident les artistes en leur proposant des espaces où ils sont autorisés à peindre. De plus, ces graffitis attirent les touristes qui peuvent participer à des visites thématiques sur cet art. Ils peuvent ainsi découvrir des lieux moins connus du grand public.",
       "document2": "Certaines villes dépensent chaque année une somme d’argent importante pour lutter contre les peintures de rue. Ces dessins sur les murs, sur les bancs ou dans les stations de métro sont difficiles à enlever. Il est parfois nécessaire de faire appel à des équipes de nettoyage spécialisées. Pour certains habitants, ces peintures donnent une mauvaise image de leurs quartiers. Elles provoquent aussi la colère des propriétaires des murs qui sont parfois obligés de les nettoyer eux-mêmes. Cependant, malgré les interdictions des mairies et les amendes, les graffitis continuent d’apparaître sur les murs des villes.",
       "flags": {
@@ -145,7 +145,7 @@
     {
       "id": 351,
       "combinaison": "Combinaison 11",
-      "sujet": "La gratuité des musées : Pour ou contre ?",
+      "sujet": "Musées : gratuité pour tous ou tarifs réduits pour certains publics ?",
       "document1": "La gratuité est l’une des valeurs fondatrices du musée, elle fait référence à l’idéal de partage de la culture. Tous les professionnels de la culture sont d’accord pour aller vers une démocratisation culturelle et donc réduire les obstacles à la visite d’un musée. À la différence du théâtre ou de l’opéra, il y a une tradition de gratuité depuis la création des musées : un dimanche par mois, l’entrée dans les musées nationaux est gratuite pour tout le monde. Cette mesure a pour objectif d’attirer de nouveaux visiteurs. En effet, le musée est avant tout un lieu d’éducation qui doit accueillir le plus grand nombre. (D’après https://www.ouest-france.fr)",
       "document2": "La gratuité totale dans les musées est une fausse bonne idée car elle fait croire au public que la culture est gratuite. Or les musées ont besoin d’un financement pour entretenir et développer leurs collections. Par contre, la mise en place de prix réduits pour des publics choisis est une solution plus adaptée. Pour que ce dispositif soit efficace, il faut accompagner les catégories de visiteurs auxquelles s’adressent les réductions, comme par exemple organiser des visites pour les adolescents ou les personnes à mobilité réduite. Ouvrir les portes du musée ne suffit pas : il faut créer une relation active entre le musée et ses publics grâce à des activités spécifiques. (D’après https://www.lesechos.fr)",
       "flags": {
@@ -158,7 +158,7 @@
     {
       "id": 352,
       "combinaison": "Combinaison 12",
-      "sujet": "Les objets connectés",
+      "sujet": "Objets connectés : leurs avantages justifient-ils les risques ?",
       "document1": "Les objets connectés facilitent notre vie quotidienne. Ce sont des objets ou des équipements pilotés à distance à l’aide d’un téléphone portable ou par Internet, comme le système de chauffage ou la fermeture des portes. De plus, avec une montre ou un bracelet connecté, toutes nos activités peuvent être analysées. Un logiciel va mesurer le nombre de nos pas pour nous inciter à faire davantage d’exercice. Un domaine où l’on comprend mieux leur utilité est celui de la surveillance de la santé. Certains objets agissent comme un carnet de santé, toujours prêts à vous rappeler un rendez-vous chez le médecin ou des médicaments à prendre.",
       "document2": "Il y aurait 50 milliards d’objets connectés dans le monde : l’alarme, le téléviseur, la caméra de surveillance, les volets, le détecteur de fumée, etc. Face à cette évolution, la question de la sécurité se pose. En effet, un pirate informatique peut prendre le contrôle d’un objet connecté en quelques minutes. Ou encore, un cambrioleur pourrait vérifier grâce aux caméras de surveillance connectées d’une habitation si les occupants sont absents. Il est aussi possible d’entrer dans le système connecté d’une voiture et d’en prendre les commandes à distance.",
       "flags": {

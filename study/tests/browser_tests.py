@@ -2349,11 +2349,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                     detail_head.bounding_box()["height"],
                     120 if width <= 390 else 90,
                 )
-                expect(
-                    self.page.locator(".ee-subject-consigne__summary")
-                ).to_have_text(
-                    "120–180 mots · Partie 1 : synthèse neutre (40–60) · "
-                    "Partie 2 : point de vue justifié (80–120)"
+                expect(self.page.locator(".ee-subject-consigne p")).to_have_text(
+                    content.ee_tache_three_instruction(canonical.text), use_inner_text=True,
                 )
                 ordered_components = self.page.locator(
                     ".tache-two-consigne, "
@@ -2376,7 +2373,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 expect(response_card.locator(".ee-response-part")).to_have_count(2)
                 expect(
                     response_card.locator("[data-outline-label]")
-                ).to_have_count(4)
+                ).to_have_count(5)
+                expect(response_card.get_by_role("group", name="Nuance")).to_contain_text("Cependant,")
                 self.assertEqual(
                     response_card.locator("[data-outline-label]").evaluate_all(
                         "nodes => nodes.map(node => node.dataset.outlineLabel)"
@@ -2385,6 +2383,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                         "Position",
                         "Argument 1",
                         "Argument 2",
+                        "Nuance",
                         "Conclusion",
                     ],
                 )

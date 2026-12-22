@@ -4,7 +4,7 @@
 
 ## Combinaison 1
 
-**Sujet :** La Chasse aux Animaux : Pour ou Contre ?
+**Sujet :** La chasse : pour ou contre ?
 
 ### La chasse : protéger la nature sous conditions
 
@@ -12,17 +12,17 @@
 
 Les deux documents abordent la chasse aux animaux. Le premier juge le plaisir de tuer incompatible avec l’amour de la nature. De son côté, le second rappelle que les gens chassent pour différentes raisons, notamment pour se nourrir, protéger leurs biens, gérer les populations animales ou se divertir.
 
-**Partie 2 — Point de vue personnel (88 mots)**
+**Partie 2 — Point de vue personnel (94 mots)**
 
-Pour ma part, je suis contre la chasse pour le plaisir, mais je comprends qu’elle soit parfois nécessaire. Tout d’abord, on peut profiter de la nature sans faire souffrir les animaux. Les observer permet de découvrir leurs habitudes tout en les laissant vivre. De plus, on peut souvent limiter les dégâts sans tuer les animaux. Par exemple, si les cerfs détruisent les jeunes arbres, un parc pourrait installer des clôtures avant d’envisager la chasse. En conclusion, je n’accepte la chasse que si les autres solutions ne suffisent pas.
+Pour ma part, je suis contre la chasse de loisir. Tout d’abord, on peut profiter de la nature sans blesser les animaux. Par exemple, je peux suivre les traces d’un cerf pendant des heures pour le photographier. De plus, les promeneurs se sentent plus en sécurité dans une forêt où la chasse est interdite. Ils peuvent y marcher en famille sans craindre les tirs. Cependant, si des sangliers détruisent les récoltes malgré les clôtures, il faut aussi protéger les agriculteurs. En conclusion, je réserverais la chasse aux cas où des spécialistes la jugent indispensable.
 
-**Total : 143 mots (titre compris)**
+**Total : 149 mots (titre compris)**
 
 ---
 
 ## Combinaison 2
 
-**Sujet :** Les Produits Faits Maison : Pour Ou Contre ?
+**Sujet :** Fabriquer soi-même ses produits bio : une bonne idée ?
 
 ### Les produits faits maison : la prudence avant tout
 
@@ -30,35 +30,35 @@ Pour ma part, je suis contre la chasse pour le plaisir, mais je comprends qu’e
 
 Les deux documents abordent les produits biologiques faits maison. Le premier vante le contrôle des ingrédients, la personnalisation, les économies à long terme et la réduction des emballages plastiques. En revanche, le second alerte sur le temps, le coût initial et les risques d’une mauvaise formule ou conservation, notamment l’irritation et la contamination.
 
-**Partie 2 — Point de vue personnel (89 mots)**
+**Partie 2 — Point de vue personnel (98 mots)**
 
-Pour ma part, j’aime préparer certains produits à la maison si la recette est simple. Tout d’abord, réutiliser les mêmes flacons permet de faire des économies et de réduire les déchets. Si on achète les ingrédients en vrac, on évite aussi les emballages inutiles. De plus, il faut tenir compte du temps de préparation. Par exemple, si je dois passer tout mon samedi à chercher les ingrédients d’un shampoing, je préfère l’acheter tout fait. En conclusion, je choisis les produits que je peux fabriquer rapidement en réutilisant mes flacons.
+Pour ma part, je trouve utile de préparer soi-même des produits d’entretien bio quand la recette est simple. Tout d’abord, réutiliser le même flacon réduit les déchets. Chaque fois que je le remplis, c’est une bouteille en plastique de moins à jeter. De plus, je peux choisir les ingrédients qui me conviennent. Par exemple, je prépare un nettoyant sans parfum pour ma table, car les odeurs fortes me dérangent. Cependant, même un ingrédient naturel peut irriter la peau si on en met trop. En conclusion, je m’en tiens aux produits que je sais préparer et conserver sans risque.
 
-**Total : 150 mots (titre compris)**
+**Total : 159 mots (titre compris)**
 
 ---
 
 ## Combinaison 3
 
-**Sujet :** Livraison de repas au bureau : pour ou contre ?
+**Sujet :** Gagne-t-on vraiment du temps en se faisant livrer son repas au bureau ?
 
-### La livraison au bureau : préserver la vraie pause
+### La livraison au bureau : un gain de temps sous conditions
 
 **Partie 1 — Synthèse (56 mots)**
 
 Les deux documents abordent la livraison de repas au bureau. Le premier souligne le gain de temps, la diversité des plats et la disponibilité du service à toute heure. En revanche, le second déplore les retards stressants et le fait de déjeuner sans quitter son poste, qui prive les salariés d’une pause et accroît leur fatigue.
 
-**Partie 2 — Point de vue personnel (99 mots)**
+**Partie 2 — Point de vue personnel (105 mots)**
 
-Pour ma part, je trouve la livraison de repas pratique au bureau si elle nous laisse une vraie pause. Tout d’abord, en commandant à l’avance, chacun peut choisir un plat qui lui plaît. On évite ainsi de passer une partie de la pause à chercher un restaurant qui convienne à tous. De plus, déjeuner ensemble permet de mieux connaître ses collègues. Par exemple, au lieu de rester devant nos écrans, nous pouvons manger sur la terrasse et parler de nos vacances. En conclusion, je préfère commander à l’avance pour profiter du repas et de la compagnie de mes collègues.
+Pour ma part, je pense que la livraison au bureau fait gagner du temps, à condition que le repas arrive au début de la pause. Tout d’abord, on évite le trajet. Par exemple, si le restaurant se trouve à dix minutes à pied, on gagne vingt minutes sur l’aller-retour. De plus, le restaurant prépare les plats pendant qu’on travaille. Après une réunion, on peut donc discuter entre collègues au lieu d’attendre son repas. Cependant, si le livreur a une demi-heure de retard, on perd tout le temps gagné sur le trajet. En conclusion, je réserverais la livraison aux jours où je peux décaler ma pause.
 
-**Total : 163 mots (titre compris)**
+**Total : 171 mots (titre compris)**
 
 ---
 
 ## Combinaison 4
 
-**Sujet :** Caméras de surveillance : pour ou contre ?
+**Sujet :** Faut-il installer des caméras de surveillance dans les lieux publics ?
 
 ### La vidéosurveillance : une sécurité à encadrer
 
@@ -66,17 +66,17 @@ Pour ma part, je trouve la livraison de repas pratique au bureau si elle nous la
 
 Les deux documents abordent la vidéosurveillance. Le premier souligne qu’elle rassure une majorité de Français dans les rues, les magasins et les transports, mais pas au travail. En revanche, le second la juge coûteuse, peu efficace contre les délits et lourde à gérer puisqu’il faut du personnel pour examiner les images.
 
-**Partie 2 — Point de vue personnel (95 mots)**
+**Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, je limiterais les caméras aux lieux publics où les vols sont fréquents. Tout d’abord, les images aident à comprendre ce qui s’est passé, car les témoins ne voient pas tout. Par exemple, après un vol dans une gare, la police peut vérifier qui a pris la valise d’un voyageur. De plus, il faut protéger la vie privée des passants. Seuls les enquêteurs devraient avoir accès aux images et il faudrait les effacer après quelques jours. En conclusion, les caméras doivent aider la police sans servir à surveiller tout le monde en permanence.
+Pour ma part, je suis favorable aux caméras dans les lieux publics comme les gares, à condition que seuls les agents autorisés puissent consulter les images. Tout d’abord, les images permettent de vérifier les témoignages. Après une chute, on peut voir si le voyageur a trébuché ou si quelqu’un l’a poussé. De plus, elles aident les agents à réagir rapidement. Par exemple, en voyant un quai bondé sur son écran, un agent peut demander à ses collègues d’en limiter l’accès. Cependant, sans personnel sur place, une caméra ne peut pas protéger les voyageurs. En conclusion, je m’en servirais pour aider les agents, pas pour les remplacer.
 
-**Total : 152 mots (titre compris)**
+**Total : 163 mots (titre compris)**
 
 ---
 
 ## Combinaison 5
 
-**Sujet :** Les jeux vidéo
+**Sujet :** Les jeux vidéo : quels bénéfices et quels risques ?
 
 ### Les jeux vidéo : des bénéfices sous contrôle
 
@@ -84,17 +84,17 @@ Pour ma part, je limiterais les caméras aux lieux publics où les vols sont fr�
 
 Les deux documents abordent les effets des jeux vidéo. Le premier indique qu’ils peuvent améliorer la rapidité de réaction des adultes, mais évoque aussi la violence et l’addiction. De son côté, le second relie l’usage excessif chez les 8-17 ans au stress, à l’agressivité et à des difficultés scolaires, et recommande un encadrement parental.
 
-**Partie 2 — Point de vue personnel (92 mots)**
+**Partie 2 — Point de vue personnel (103 mots)**
 
-Pour ma part, je suis pour les jeux vidéo en équipe, avec des horaires adaptés à l’âge des joueurs. Tout d’abord, jouer ensemble apprend à communiquer. Par exemple, dans un jeu de football, les joueurs doivent se parler pour décider qui défend et qui attaque. De plus, fixer une heure de fin permet de garder du temps pour les études. Il est plus facile de quitter la partie quand ses amis savent à quelle heure on doit arrêter. En conclusion, le jeu peut renforcer l’esprit d’équipe sans prendre la place des devoirs.
+Pour ma part, je pense que les jeux vidéo sont utiles, à condition que les jeunes gardent du temps pour leurs autres activités. Tout d’abord, les jeux en équipe apprennent à communiquer. Par exemple, dans une course de rallye, un joueur annonce les virages pour que son partenaire puisse freiner à temps. De plus, le joueur qui conduit développe ses réflexes, car il doit réagir en quelques secondes lorsqu’un obstacle apparaît. Cependant, en enchaînant les parties le soir, on risque de manquer de sommeil et de concentration en classe. En conclusion, je fixerais avec les jeunes une heure à laquelle éteindre la console.
 
-**Total : 153 mots (titre compris)**
+**Total : 164 mots (titre compris)**
 
 ---
 
 ## Combinaison 6
 
-**Sujet :** Le bien-être au travail.
+**Sujet :** Les bureaux réglables en hauteur améliorent-ils le bien-être au travail ?
 
 ### Le bien-être au travail : au-delà du mobilier
 
@@ -102,35 +102,35 @@ Pour ma part, je suis pour les jeux vidéo en équipe, avec des horaires adapté
 
 Les deux documents abordent le bien-être au travail. Le premier rapporte que les bureaux réglables rendent les employés plus productifs, plus efficaces au téléphone et plus à l’aise avec leurs collègues. En revanche, le second craint que les entreprises utilisent ces aménagements pour obtenir davantage d’heures et réclame le respect du temps de travail.
 
-**Partie 2 — Point de vue personnel (91 mots)**
+**Partie 2 — Point de vue personnel (107 mots)**
 
-Pour ma part, j’apprécie les bureaux réglables, mais le confort ne justifie pas des journées plus longues. Tout d’abord, changer de position peut aider à réduire les douleurs au dos. Grâce à un bureau réglable, on peut travailler debout après plusieurs heures sur sa chaise. De plus, il faut respecter les horaires pour que chacun ait le temps de se reposer. Par exemple, un responsable peut reporter au lendemain une réunion qui obligerait son équipe à rester tard le soir. En conclusion, un bon bureau ne remplace pas des horaires raisonnables.
+Pour ma part, je pense que les bureaux réglables améliorent le bien-être au travail, à condition que les employés puissent toujours prendre de vraies pauses. Tout d’abord, chacun peut ajuster la hauteur du bureau à sa taille. On évite ainsi de travailler les épaules relevées. De plus, on peut changer de position sans interrompre son travail. Par exemple, après une longue réunion, je peux relever mon bureau et répondre à mes courriels debout. Cependant, ce gain de confort ne justifie pas de demander aux salariés de travailler plus longtemps. En conclusion, je proposerais ces bureaux pour limiter la fatigue, sans modifier les horaires ni raccourcir les pauses.
 
-**Total : 152 mots (titre compris)**
+**Total : 168 mots (titre compris)**
 
 ---
 
 ## Combinaison 7
 
-**Sujet :** Égalité Homme/Femme en Milieu de Travail
+**Sujet :** Femmes et hommes ont-ils les mêmes chances au travail ?
 
-### L’égalité professionnelle : les compétences avant le sexe
+### L’égalité professionnelle : les compétences avant les préjugés
 
 **Partie 1 — Synthèse (51 mots)**
 
 Les deux documents abordent l’égalité professionnelle. Le premier indique qu’au Québec, les femmes peuvent accéder aux métiers longtemps réservés aux hommes, notamment à la direction. En revanche, le second constate que certains métiers restent très féminisés et affirme que les femmes devraient s’occuper des enfants plutôt que d’exercer des métiers d’hommes.
 
-**Partie 2 — Point de vue personnel (95 mots)**
+**Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, je pense qu’il faut choisir une personne pour ses compétences, quel que soit son sexe. Tout d’abord, une femme peut diriger une équipe aussi bien qu’un homme. Pour choisir entre deux candidats, je regarderais les projets que chacun a menés. De plus, les deux parents doivent pouvoir poursuivre leur carrière après la naissance d’un enfant. Par exemple, une entreprise peut offrir le même congé aux mères et aux pères pour qu’ils partagent les responsabilités familiales. En conclusion, je défends l’égalité des chances au travail et le partage des tâches à la maison.
+Pour ma part, je pense que les femmes n’ont pas encore les mêmes chances que les hommes au travail. Tout d’abord, les préjugés peuvent freiner leur embauche. Par exemple, un garagiste peut refuser d’embaucher une mécanicienne expérimentée parce qu’il préfère travailler avec des hommes. De plus, des horaires rigides peuvent freiner la carrière des femmes. Une mère qui doit récupérer ses enfants à seize heures risque de manquer une formation prévue à dix-sept heures. Cependant, ce problème peut aussi toucher les pères qui s’occupent de leurs enfants. En conclusion, je souhaite que les employeurs évaluent les compétences et adaptent les horaires aux besoins des deux parents.
 
-**Total : 153 mots (titre compris)**
+**Total : 164 mots (titre compris)**
 
 ---
 
 ## Combinaison 8
 
-**Sujet :** La gratuité des transports en commun : pour ou contre ?
+**Sujet :** Les transports en commun devraient-ils être gratuits ?
 
 ### Les transports gratuits : un réseau fiable d’abord
 
@@ -138,35 +138,35 @@ Pour ma part, je pense qu’il faut choisir une personne pour ses compétences, 
 
 Les deux documents abordent la gratuité des transports publics. Le premier lui attribue une baisse du trafic et de la pollution ainsi qu’un regain d’activité des commerces du centre-ville. En revanche, le second la juge coûteuse, préfère mieux desservir les quartiers éloignés et estime que payer son billet incite à respecter les équipements.
 
-**Partie 2 — Point de vue personnel (89 mots)**
+**Partie 2 — Point de vue personnel (104 mots)**
 
-Pour ma part, je suis favorable à la gratuité des transports, à condition que les bus passent assez souvent. Tout d’abord, voyager gratuitement aide les familles à faire des économies. Pour une famille de cinq personnes, le prix des billets peut vite limiter les sorties. De plus, la gratuité ne justifie pas une réduction du service. Par exemple, si on supprime le dernier bus, un employé qui finit tard risque de devoir rentrer en taxi. En conclusion, je soutiens la gratuité lorsqu’elle s’accompagne d’un service régulier, même le soir.
+Pour ma part, je suis favorable à la gratuité des transports, à condition que les bus desservent aussi les quartiers éloignés. Tout d’abord, la gratuité allège les dépenses des familles. Les parents n’ont plus à payer un abonnement pour chacun de leurs enfants. De plus, certains automobilistes seraient prêts à laisser leur voiture chez eux. Par exemple, pour aller au centre-ville, je prendrais le bus gratuit plutôt que de payer le stationnement. Cependant, si le dernier bus passe à dix-huit heures, sa gratuité n’aide pas ceux qui terminent plus tard. En conclusion, je soutiens la gratuité lorsqu’elle s’accompagne de bus fréquents, même le soir.
 
-**Total : 149 mots (titre compris)**
+**Total : 164 mots (titre compris)**
 
 ---
 
 ## Combinaison 9
 
-**Sujet :** Les Devoirs à la Maison.
+**Sujet :** Les devoirs à la maison profitent-ils à tous les élèves ?
 
-### Les devoirs à la maison : utiles sans inégalités
+### Les devoirs : à chacun l’aide dont il a besoin
 
-**Partie 1 — Synthèse (51 mots)**
+**Partie 1 — Synthèse (52 mots)**
 
-Les deux documents abordent les devoirs à la maison. Le premier estime qu’ils permettent aux élèves de gagner en autonomie et favorisent l’implication des parents dans leur scolarité. En revanche, le second conteste leur efficacité et dénonce les inégalités entre les élèves selon le soutien dont ils bénéficient à la maison.
+Les deux documents abordent les devoirs à la maison. Le premier estime qu’ils permettent aux élèves de gagner en autonomie et associent les parents à leur scolarité. En revanche, le second demande leur suppression, car il conteste leur efficacité et dénonce les inégalités entre les élèves aidés chez eux et les autres.
 
-**Partie 2 — Point de vue personnel (93 mots)**
+**Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, je suis pour des devoirs courts que chaque enfant peut faire sans l’aide de ses parents. Tout d’abord, faire ses devoirs seul apprend à s’organiser. L’enfant choisit le moment de relire sa leçon et vérifie ce qu’il a retenu. De plus, commencer les exercices difficiles en classe réduit les inégalités. Par exemple, avant de donner un problème à faire à la maison, le professeur peut expliquer la première étape à tous. En conclusion, les devoirs doivent aider les enfants à devenir autonomes sans obliger les parents à remplacer le professeur.
+Pour ma part, je pense que les devoirs peuvent profiter à tous, à condition que chacun puisse obtenir de l’aide. Tout d’abord, les élèves apprennent à s’organiser. Par exemple, pour réciter un poème le vendredi, un élève peut apprendre deux vers chaque soir. De plus, chacun peut travailler ses points faibles. Celui qui connaît déjà le texte peut soigner sa prononciation, tandis qu’un autre révise les vers qu’il oublie. Cependant, tous les enfants n’ont pas quelqu’un à la maison pour leur expliquer les mots difficiles. En conclusion, je garderais les devoirs, mais je proposerais une étude gratuite après la classe à ceux qui en ont besoin.
 
-**Total : 152 mots (titre compris)**
+**Total : 167 mots (titre compris)**
 
 ---
 
 ## Combinaison 10
 
-**Sujet :** Les écoles privées ou publiques ?
+**Sujet :** École publique ou école privée : laquelle choisir ?
 
 ### Écoles privées ou publiques : garantir les mêmes chances
 
@@ -174,17 +174,17 @@ Pour ma part, je suis pour des devoirs courts que chaque enfant peut faire sans 
 
 Les deux documents abordent les écoles privées et publiques. Le premier explique le succès des écoles privées par leur réputation, l’encadrement et la présence des professeurs, plutôt que par les résultats. En revanche, le second dénonce des frais qui excluent les familles modestes, limitent la mixité sociale et reproduisent les inégalités.
 
-**Partie 2 — Point de vue personnel (91 mots)**
+**Partie 2 — Point de vue personnel (107 mots)**
 
-Pour ma part, je préfère l’école publique, car il faut que tous les enfants aient les mêmes chances. Tout d’abord, une école publique bien financée peut aider les élèves en difficulté. Ils peuvent ainsi revoir leurs leçons avec un professeur sans payer de cours privés. De plus, la mixité sociale permet de mieux comprendre les autres. Par exemple, en préparant un reportage sur leurs quartiers, les élèves découvrent comment vivent leurs camarades. En conclusion, je défends une école où les enfants apprennent ensemble, quels que soient les revenus de leurs parents.
+Pour ma part, je préfère l’école publique, car il faut que tous les enfants aient les mêmes chances. Tout d’abord, une école publique bien financée peut aider les élèves en difficulté. Ils peuvent ainsi revoir leurs leçons avec un professeur sans payer de cours privés. De plus, la mixité sociale aide les élèves à tenir compte des moyens de chacun. Par exemple, pour inclure un camarade sans ordinateur, le groupe peut préparer son exposé à la bibliothèque. Cependant, le suivi proposé dans le privé peut rassurer certains parents. En conclusion, je choisirais l’école publique, à condition que chaque élève puisse y recevoir l’aide dont il a besoin.
 
-**Total : 150 mots (titre compris)**
+**Total : 166 mots (titre compris)**
 
 ---
 
 ## Combinaison 11
 
-**Sujet :** les produits faits maison : pour ou contre ?
+**Sujet :** Fabriquer soi-même ses produits bio : une bonne idée ?
 
 ### Le fait maison : écologique, mais pas sans vigilance
 
@@ -192,17 +192,17 @@ Pour ma part, je préfère l’école publique, car il faut que tous les enfants
 
 Les deux documents abordent les produits biologiques faits maison. Le premier valorise le contrôle des ingrédients, les économies, la créativité et la réduction des emballages. En revanche, le second souligne le temps de préparation, le coût initial et les risques d’irritation ou de contamination liés aux erreurs de formulation et de conservation.
 
-**Partie 2 — Point de vue personnel (89 mots)**
+**Partie 2 — Point de vue personnel (98 mots)**
 
-Pour ma part, j’aime préparer certains produits à la maison si la recette est simple. Tout d’abord, réutiliser les mêmes flacons permet de faire des économies et de réduire les déchets. Si on achète les ingrédients en vrac, on évite aussi les emballages inutiles. De plus, il faut tenir compte du temps de préparation. Par exemple, si je dois passer tout mon samedi à chercher les ingrédients d’un shampoing, je préfère l’acheter tout fait. En conclusion, je choisis les produits que je peux fabriquer rapidement en réutilisant mes flacons.
+Pour ma part, je trouve utile de préparer soi-même des produits d’entretien bio quand la recette est simple. Tout d’abord, réutiliser le même flacon réduit les déchets. Chaque fois que je le remplis, c’est une bouteille en plastique de moins à jeter. De plus, je peux choisir les ingrédients qui me conviennent. Par exemple, je prépare un nettoyant sans parfum pour ma table, car les odeurs fortes me dérangent. Cependant, même un ingrédient naturel peut irriter la peau si on en met trop. En conclusion, je m’en tiens aux produits que je sais préparer et conserver sans risque.
 
-**Total : 149 mots (titre compris)**
+**Total : 158 mots (titre compris)**
 
 ---
 
 ## Combinaison 12
 
-**Sujet :** Utilisation Des Nouvelles Technologies Dans Les Écoles : Pour Ou Contre ?
+**Sujet :** Les outils numériques ont-ils leur place à l’école ?
 
 ### Le numérique à l’école : un outil, non un substitut
 
@@ -210,17 +210,17 @@ Pour ma part, j’aime préparer certains produits à la maison si la recette es
 
 Les deux documents abordent le numérique à l’école. Le premier présente les tablettes et les ordinateurs comme des outils qui stimulent l’engagement, la créativité et l’autonomie grâce à l’accès aux ressources. En revanche, le second craint la dépendance aux écrans et la baisse des échanges directs avec les enseignants.
 
-**Partie 2 — Point de vue personnel (94 mots)**
+**Partie 2 — Point de vue personnel (103 mots)**
 
-Pour ma part, je pense que le numérique est utile à l’école si le professeur guide les élèves. Tout d’abord, les exercices sur tablette permettent à chacun d’avancer à son rythme. Ainsi, un élève peut revoir une explication pendant que les autres passent à l’exercice suivant. De plus, le professeur peut apprendre aux élèves à vérifier les informations sur Internet. Par exemple, ils peuvent comparer deux articles en classe et expliquer pourquoi l’un leur semble plus fiable que l’autre. En conclusion, les écrans peuvent aider les élèves à progresser seuls et à réfléchir ensemble.
+Pour ma part, je suis favorable aux outils numériques à l’école, à condition que les élèves puissent aussi échanger avec leur professeur. Tout d’abord, les exercices sur tablette permettent de travailler à son rythme. Ainsi, un élève peut refaire une activité pendant que ses camarades passent à la suivante. De plus, une animation facilite la compréhension. Par exemple, on peut suivre le trajet d’une goutte d’eau de la mer aux nuages. Cependant, un élève peut cocher la bonne réponse au hasard sans savoir comment se forment les nuages. En conclusion, après l’exercice sur tablette, je demanderais à chacun d’expliquer sa réponse à l’oral.
 
-**Total : 152 mots (titre compris)**
+**Total : 161 mots (titre compris)**
 
 ---
 
 ## Combinaison 13
 
-**Sujet :** Caméras de surveillance : pour ou contre ?
+**Sujet :** Faut-il installer des caméras de surveillance dans les lieux publics ?
 
 ### Les caméras en ville : sécurité et vie privée
 
@@ -228,17 +228,17 @@ Pour ma part, je pense que le numérique est utile à l’école si le professeu
 
 Les deux documents abordent les caméras de surveillance en ville. Le premier rapporte que la majorité des citoyens interrogés accepte d’être filmée dans l’espace public pour se sentir plus en sécurité, mais refuse la surveillance au travail. En revanche, le second juge ce dispositif coûteux, peu dissuasif et très exigeant en personnel.
 
-**Partie 2 — Point de vue personnel (95 mots)**
+**Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, je limiterais les caméras aux lieux publics où les vols sont fréquents. Tout d’abord, les images aident à comprendre ce qui s’est passé, car les témoins ne voient pas tout. Par exemple, après un vol dans une gare, la police peut vérifier qui a pris la valise d’un voyageur. De plus, il faut protéger la vie privée des passants. Seuls les enquêteurs devraient avoir accès aux images et il faudrait les effacer après quelques jours. En conclusion, les caméras doivent aider la police sans servir à surveiller tout le monde en permanence.
+Pour ma part, je suis favorable aux caméras dans les lieux publics comme les gares, à condition que seuls les agents autorisés puissent consulter les images. Tout d’abord, les images permettent de vérifier les témoignages. Après une chute, on peut voir si le voyageur a trébuché ou si quelqu’un l’a poussé. De plus, elles aident les agents à réagir rapidement. Par exemple, en voyant un quai bondé sur son écran, un agent peut demander à ses collègues d’en limiter l’accès. Cependant, sans personnel sur place, une caméra ne peut pas protéger les voyageurs. En conclusion, je m’en servirais pour aider les agents, pas pour les remplacer.
 
-**Total : 155 mots (titre compris)**
+**Total : 166 mots (titre compris)**
 
 ---
 
 ## Combinaison 14
 
-**Sujet :** Les Vêtements de Grandes Marques
+**Sujet :** Faut-il acheter des vêtements de marque aux enfants et aux adolescents ?
 
 ### Les vêtements de marque : un plaisir à modérer
 
@@ -246,17 +246,17 @@ Pour ma part, je limiterais les caméras aux lieux publics où les vols sont fr�
 
 Les deux documents abordent les vêtements de marque chez les enfants et les adolescents. Le premier les présente comme un moyen d’exprimer sa personnalité et d’appartenir à un groupe. En revanche, le second rappelle qu’ils deviennent vite trop petits, sales ou troués à cause de la croissance et des jeux dehors.
 
-**Partie 2 — Point de vue personnel (90 mots)**
+**Partie 2 — Point de vue personnel (100 mots)**
 
-Pour ma part, je ne pense pas qu’il soit nécessaire d’acheter des vêtements de marque aux enfants. Tout d’abord, il vaut mieux choisir un vêtement solide que de payer pour un logo. Un pantalon qui résiste bien aux lavages peut servir à plusieurs enfants de la famille. De plus, on peut exprimer ses goûts sans dépenser beaucoup d’argent. Par exemple, un adolescent peut acheter sa veste préférée d’occasion et la porter avec un simple tee-shirt. En conclusion, je choisirais des vêtements solides qui plaisent aux enfants sans dépasser mon budget.
+Pour ma part, j’achèterais parfois un vêtement de marque à mon enfant, à condition qu’il puisse le porter longtemps. Tout d’abord, le laisser choisir lui permet d’exprimer ses goûts. Par exemple, il peut porter le maillot de son équipe préférée. De plus, c’est l’occasion de lui apprendre à gérer un budget. Avec la même somme, il peut acheter ce maillot ou deux tee-shirts sans marque. Cependant, un logo ne garantit pas la qualité. Un pantalon de marque peut se déchirer dès la première chute. En conclusion, je tiendrais compte de ses goûts, mais je vérifierais surtout la solidité du vêtement.
 
-**Total : 149 mots (titre compris)**
+**Total : 159 mots (titre compris)**
 
 ---
 
 ## Combinaison 15
 
-**Sujet :** La Réduction Du Temps De Travail
+**Sujet :** Faut-il réduire le temps de travail ?
 
 ### Réduire le temps de travail : mieux organiser pour mieux vivre
 
@@ -264,17 +264,17 @@ Pour ma part, je ne pense pas qu’il soit nécessaire d’acheter des vêtement
 
 Les deux documents abordent la réduction du temps de travail. Le premier souligne un meilleur équilibre de vie, moins de stress et une productivité accrue chez les salariés. De son côté, le second ajoute que les entreprises peuvent réduire l’absentéisme et fidéliser leurs équipes, à condition d’adapter leur organisation pour maintenir leurs services.
 
-**Partie 2 — Point de vue personnel (97 mots)**
+**Partie 2 — Point de vue personnel (104 mots)**
 
-Pour ma part, je suis favorable à une semaine de travail plus courte si l’entreprise revoit les tâches de chacun. Tout d’abord, plus de temps libre permet de mieux se reposer. Quand on revient au travail moins fatigué, on se concentre mieux et on fait moins d’erreurs. De plus, sans une meilleure organisation, on risque de faire des heures supplémentaires. Par exemple, un magasin pourrait raccourcir les réunions pendant un mois, puis vérifier si les vendeurs terminent à l’heure. En conclusion, une semaine plus courte n’a de sens que si les employés gagnent vraiment du temps libre.
+Pour ma part, je suis favorable à une semaine de travail plus courte, à condition que la charge de travail diminue aussi. Tout d’abord, les salariés ont plus de temps pour leurs proches. Par exemple, en terminant à seize heures, un père pourrait aller chercher ses enfants à l’école. De plus, le repos favorise la concentration, car un employé moins fatigué repère plus facilement une erreur sur une facture. Cependant, faire le même travail en moins d’heures risque d’augmenter le stress. Un essai permettrait de repérer les tâches à redistribuer. En conclusion, je réduirais les horaires progressivement, en adaptant les objectifs de chaque équipe.
 
-**Total : 160 mots (titre compris)**
+**Total : 167 mots (titre compris)**
 
 ---
 
 ## Combinaison 41
 
-**Sujet :** Cuisinier amateur ou cuisinier professionnel ?
+**Sujet :** Peut-on devenir cuisinier professionnel en apprenant seul ?
 
 ### Cuisinier amateur ou professionnel : le savoir-faire décisif
 
@@ -282,17 +282,17 @@ Pour ma part, je suis favorable à une semaine de travail plus courte si l’ent
 
 Les deux documents abordent la formation des cuisiniers. Le premier juge la formation et l’expérience indispensables, même quand on réussit ses recettes. De son côté, le second présente des cuisiniers formés en ligne qui se sont fait connaître sur les réseaux sociaux. Il cite aussi une amatrice devenue professionnelle, puis auteure de livres de cuisine.
 
-**Partie 2 — Point de vue personnel (89 mots)**
+**Partie 2 — Point de vue personnel (102 mots)**
 
-Pour ma part, je pense qu’un amateur peut devenir professionnel, mais le succès sur Internet ne suffit pas. Tout d’abord, il faut qu’il connaisse les règles d’hygiène. Un plat peut être délicieux et rendre un client malade si les aliments sont mal conservés. De plus, travailler dans un restaurant demande de l’organisation. Par exemple, pendant un stage, on apprend à préparer plusieurs plats pour que tous les clients d’une table soient servis ensemble. En conclusion, la passion est un bon début, mais c’est la pratique qui prépare au métier.
+Pour ma part, je pense qu’on peut commencer seul, mais qu’un stage est nécessaire pour devenir cuisinier professionnel. Tout d’abord, on peut s’exercer à son rythme. Par exemple, si mon gâteau est trop sec, je réduis le temps de cuisson au prochain essai. De plus, les vidéos permettent d’apprendre des gestes précis. Je peux revoir au ralenti comment un chef découpe un poisson. Cependant, il faut aussi qu’un cuisinier sache servir vingt clients à la fois, ce qu’on apprend difficilement chez soi. En conclusion, je compléterais ma formation en ligne par un stage dans un restaurant pour apprendre à gérer les commandes.
 
-**Total : 151 mots (titre compris)**
+**Total : 164 mots (titre compris)**
 
 ---
 
 ## Combinaison 42
 
-**Sujet :** Vivre en colocation
+**Sujet :** La colocation : pour ou contre ?
 
 ### La colocation : partager avec des règles claires
 
@@ -300,17 +300,17 @@ Pour ma part, je pense qu’un amateur peut devenir professionnel, mais le succ�
 
 Les deux documents abordent la vie en colocation. Le premier met en avant le partage des dépenses, la convivialité et les échanges entre personnes de différents horizons. En revanche, le second souligne le manque d’intimité, les conflits de personnalité et les désaccords concernant les tâches ménagères ou les responsabilités communes.
 
-**Partie 2 — Point de vue personnel (91 mots)**
+**Partie 2 — Point de vue personnel (102 mots)**
 
-Pour ma part, je recommande la colocation à ceux qui souhaitent faire des économies et partager leur quotidien. Tout d’abord, partager le loyer permet de vivre près de son travail sans dépasser son budget. On dépense ainsi moins d’argent dans les transports. De plus, les colocataires peuvent s’entraider, à condition que chacun fasse sa part. Par exemple, celui qui rentre tôt peut préparer le dîner et l’autre peut faire la vaisselle après le repas. En conclusion, ce que j’apprécie dans la colocation, c’est de pouvoir partager les dépenses et les tâches.
+Pour ma part, je recommande la colocation, à condition que chacun puisse se reposer au calme. Tout d’abord, partager le loyer et les factures réduit les dépenses. Sans colocataire, je n’aurais pas les moyens d’habiter près de mon travail. De plus, quand on arrive dans une nouvelle ville, on se sent moins seul. Par exemple, un colocataire peut nous présenter ses amis et nous faire découvrir le quartier. Cependant, les visites tardives peuvent créer des tensions quand l’un des colocataires se lève tôt. En conclusion, je conseille de vivre en colocation et de s’entendre dès le départ sur les horaires des visites.
 
-**Total : 148 mots (titre compris)**
+**Total : 159 mots (titre compris)**
 
 ---
 
 ## Combinaison 43
 
-**Sujet :** Le travail : favorable ou défavorable ?
+**Sujet :** Quelle place le travail doit-il occuper dans notre vie ?
 
 ### Le travail : s’accomplir sans s’épuiser
 
@@ -318,17 +318,17 @@ Pour ma part, je recommande la colocation à ceux qui souhaitent faire des écon
 
 Les deux documents abordent la place du travail dans la vie. Le premier déplore qu’il soit souvent associé à la fatigue et qu’il laisse trop peu de temps aux proches, d’où l’idée de travailler moins. En revanche, le second souligne qu’il construit l’identité, multiplie les contacts et donne le sentiment d’être utile.
 
-**Partie 2 — Point de vue personnel (93 mots)**
+**Partie 2 — Point de vue personnel (102 mots)**
 
-Pour ma part, je pense que le travail est important, mais qu’il faut aussi garder du temps pour ses proches. Tout d’abord, travailler en équipe permet de se sentir utile. Quand j’aide un collègue à résoudre un problème, je vois ce que je peux apporter aux autres. De plus, des horaires raisonnables facilitent la vie de famille. Par exemple, une entreprise pourrait répartir les tâches sur quatre jours pour que les parents puissent passer le mercredi avec leurs enfants. En conclusion, je tiens autant à ma vie professionnelle qu’aux moments passés en famille.
+Pour ma part, je pense que le travail doit avoir une place importante dans notre vie, sans prendre celle de nos proches. Tout d’abord, il nous donne le sentiment d’être utiles. Par exemple, après des semaines d’efforts, quel plaisir pour un professeur de voir un élève lire seul son premier livre ! De plus, on y noue des amitiés, car on partage chaque jour des repas, des réussites et parfois des difficultés. Cependant, si on passe toutes ses soirées au bureau, on ne voit presque plus ses enfants. En conclusion, j’accepterais de travailler un peu moins pour passer davantage de temps en famille.
 
-**Total : 150 mots (titre compris)**
+**Total : 159 mots (titre compris)**
 
 ---
 
 ## Combinaison 44
 
-**Sujet :** Les Relations Amicales au Travail
+**Sujet :** Peut-on être ami avec ses collègues ?
 
 ### L’amitié au travail : convivialité sans favoritisme
 
@@ -336,10 +336,10 @@ Pour ma part, je pense que le travail est important, mais qu’il faut aussi gar
 
 Les deux documents abordent les relations amicales au travail. Le premier affirme qu’elles améliorent l’ambiance, la communication, la coopération et la résolution des problèmes. En revanche, le second avertit que des liens trop exclusifs peuvent provoquer des tensions, exclure certains collègues et compromettre la hiérarchie, le professionnalisme ou la productivité.
 
-**Partie 2 — Point de vue personnel (93 mots)**
+**Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, je trouve normal de se faire des amis au travail, à condition de rester juste avec tout le monde. Tout d’abord, la confiance facilite l’entraide. Quand j’ai un doute, j’ose demander conseil à un collègue que je connais bien. De plus, les règles doivent être les mêmes pour tous. Sinon, certains collègues risquent de se sentir exclus. Par exemple, une responsable peut choisir la personne la plus qualifiée pour un projet, même si son amie est aussi intéressée. En conclusion, je suis pour l’amitié au travail, mais contre le favoritisme.
+Pour ma part, on peut être ami avec ses collègues, à condition que tout le monde soit traité de la même façon. Tout d’abord, la confiance facilite l’entraide, car on ose demander une explication ou signaler une erreur avant qu’elle ait des conséquences. De plus, on se sent soutenu dans les moments difficiles. Par exemple, après un entretien décevant, je peux me confier à un ami qui connaît mon travail. Cependant, il faut expliquer pourquoi on confie un projet à un ami. Sinon, les collègues risquent de croire qu’on l’a favorisé. En conclusion, je choisirais mes amis selon mes affinités, mais mes collaborateurs selon leurs compétences.
 
-**Total : 149 mots (titre compris)**
+**Total : 162 mots (titre compris)**
 
 ---

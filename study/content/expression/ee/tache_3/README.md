@@ -6,7 +6,7 @@ Ce dossier regroupe les **sujets sources** et l'ensemble des **réponses modèle
 
 ## Contenu
 
-**Sources (sujets + documents, sans corrections)**
+**Questions et documents d’entraînement (adaptations signalées)**
 - `sujets-documents-2025.md` — document lisible : tous les sujets, mois par mois.
 - `sujets-documents-2025.json` — index structuré complet (tous les mois).
 - `subjects/<mois>.json` — un fichier par mois (même convention que `tache_2/subjects/`).
@@ -23,19 +23,17 @@ Ce dossier regroupe les **sujets sources** et l'ensemble des **réponses modèle
   titre ne reçoit jamais automatiquement celui du modèle.
 - Les modèles suivent un squelette stable : « Les deux documents abordent…
   Le premier… De son côté / En revanche, le second… » selon la relation réelle,
-  puis « Pour ma part… Tout d’abord… De plus… En conclusion… ». Chacun des deux
-  arguments reçoit un appui immédiat : exemple, explication, conséquence,
-  condition, comparaison ou preuve brève. Dans les modèles, un seul « Par exemple… »
-  illustre l’un des deux arguments, pas forcément le second. Les formulations
-  ne remplacent pas l’analyse : un document absent, dupliqué ou hors sujet est
-  signalé honnêtement, sans argument inventé.
+  puis « Pour ma part… Tout d’abord… De plus… Cependant… En conclusion… ».
+  Un seul « Par exemple… » illustre l’un des deux arguments, pas forcément
+  le second. L’autre reçoit lui aussi un appui concret. La nuance précise
+  une limite dont la conclusion tient compte.
 - Les champs existants `heading` / `reformulation` portent le titre. Le chargeur valide
   40–60 / 80–120 mots séparément, puis 120–180 mots pour le texte complet.
   Les totaux des fichiers mensuels incluent eux aussi leur titre.
-- L’affichage du titre et du total reste hors du bloc d’annotation existant :
-  les offsets des documents, de la synthèse et du point de vue ne changent pas.
-  Aucun identifiant, regroupement, texte personnel, calendrier de révision,
-  achèvement, note, surlignage ou instantané historique n’est réécrit.
+- Le titre et le total restent hors du texte annotable. Les repères de la
+  deuxième partie ne s’ajoutent ni au texte copié ni au décompte des mots.
+  Les sujets gardent leurs identifiants et leurs regroupements ; les réponses
+  personnelles ne sont pas remplacées par les nouveaux modèles.
 - `ai_examiner_prompt.md` — prompt d’évaluation propre à la Tâche 3, disponible
   depuis la vue d’ensemble avant de fournir le sujet et ses deux documents.
 - Les formulations constituent le parcours principal pour apprendre à construire
@@ -60,8 +58,7 @@ Ce dossier regroupe les **sujets sources** et l'ensemble des **réponses modèle
   effectif ; `source_key` en conserve la provenance canonique. `english` et
   `example_english` traduisent séparément la formulation et son exemple.
 - Les fiches distinguent documents opposés et complémentaires, synthèse neutre
-  et avis personnel, exemple plausible et fait démontré. Elles signalent les
-  documents absents, dupliqués ou hors sujet sans inventer de preuve. Les bénéfices
+  et avis personnel, exemple plausible et fait démontré. Les bénéfices
   de santé enseignés restent prudents ; les citations de modèles ne sont pas des
   prescriptions médicales. Connaître ces formulations ne garantit aucun score.
 
@@ -70,7 +67,7 @@ Ce dossier regroupe les **sujets sources** et l'ensemble des **réponses modèle
 1. Lire les deux documents et noter leur relation réelle ; sélectionner leur
    thème commun et leurs idées centrales sans ajouter son avis.
 2. Choisir une position claire et deux raisons distinctes. Donner à chaque raison
-   un appui immédiat : explication, conséquence, condition ou exemple concret.
+   un appui immédiat, puis noter une limite et la façon d’en tenir compte.
 3. Compléter quelques formulations utiles en respectant les indications de
    grammaire. Vérifier les accords, les référents et le choix entre indicatif,
    subjonctif et infinitif ; supprimer les emplacements avant de terminer.
@@ -85,28 +82,32 @@ Ce dossier regroupe les **sujets sources** et l'ensemble des **réponses modèle
 
 Les Parties 2 visent le **NCLC 7**, sans garantir un résultat à l'épreuve.
 Pour préparer un sujet, retenir deux idées en quelques mots, puis expliquer
-chacune : **position → raison 1 + appui → raison 2 + appui → conclusion**.
+chacune : **position → argument 1 + appui → argument 2 + appui → nuance → conclusion**.
 Un exemple concret suffit. Pour l’autre raison, expliquer pourquoi elle compte
-ou ce qu’elle change dans la vie quotidienne. Une condition peut constituer
-le second point si son utilité est expliquée.
+ou ce qu’elle change dans la vie quotidienne. La condition posée dès le départ
+(« à condition que les enfants puissent les faire seuls ») appelle le subjonctif.
+Elle ne remplace pas la nuance : même un devoir court peut bloquer un enfant
+si personne ne peut lui expliquer une notion nouvelle.
 
 Pour les devoirs à la maison, par exemple, les documents de mars invitent à
-parler de **révision et de repos** ; ceux de juillet, d’**autonomie et d’égalité
-des chances**. On peut reprendre les mêmes connecteurs, mais pas le même
-raisonnement sans relire les deux documents.
+parler de **révision et de repos** : l’enfant ferme son cahier et écrit trois
+mots de mémoire. En juillet, la question porte sur **l’autonomie et l’égalité
+des chances** : un élève répartit l’apprentissage d’un poème sur plusieurs
+soirs, mais il peut avoir besoin d’aide pour comprendre certains mots.
 
 Les publications équivalentes partagent le point de vue du sujet canonique.
-Dans les fichiers mensuels, la synthèse respecte l’ordre des
-documents de chaque publication, même s’il est inversé. Les citations et
+Le titre et la synthèse affichés et copiés sont ceux de la publication
+sélectionnée, même quand l’ordre des documents est inversé (avril C17 et
+mai C4, par exemple). Les citations et
 traductions des fiches suivent les réponses effectives. Pour s’entraîner, viser
-environ 90 à 100 mots pour l’avis et vérifier aussi le total **titre compris**.
+environ 100 mots pour l’avis et vérifier aussi le total **titre compris**.
 
 ### Format, chargement et identités stables
 
 Le JSON version 1 contient `version`, `source_response_count`, `categories` et
-`entries`. `study/ee_formulations.py` expose des dataclasses immuables
+`entries`. `study/expression/ee/formulations/catalogue.py` expose des dataclasses immuables
 `FormulationCategory`, `FormulationEntry` et `FormulationCatalog`, un chargeur
-non mis en cache `load_ee_formulations(path=FORMULATIONS_PATH)` et un accès
+non mis en cache `load_ee_formulations(tache=3)` et un accès
 processus `get_ee_formulations()` avec `cache_clear()`. Le module n'accède ni
 à l'ORM ni aux données des apprenants.
 
@@ -146,7 +147,7 @@ surlignages n'est ajoutée.
 *Février 2025 : aucune page publiée sur la source.*
 
 Après regroupement des republications (`equivalent_groups.json`), l'application expose
-**78 réponses distinctes** pour **138 sujets datés**, accompagnées des **152
+**78 points de vue distincts** pour **138 sujets datés**, accompagnés des **152
 formulations**.
 
 | Mois | Sujets/Réponses |
@@ -170,7 +171,7 @@ formulations**.
 {
   "id": 281,
   "combinaison": "Combinaison 1",
-  "sujet": "titre-débat",
+  "sujet": "Faut-il installer des distributeurs de boissons dans les lycées ?",
   "document1": "texte du document 1",
   "document2": "texte du document 2",
   "flags": {
@@ -183,26 +184,35 @@ formulations**.
 }
 ```
 
-Chaque sujet de Tâche 3 comprend normalement un **titre-débat** et **deux documents**.
+Chaque sujet d’entraînement comprend une **question** et **deux documents distincts**.
+Le champ `sujet` correspond exactement à la question du fichier de réponses ;
+il ne s’agit pas du titre donné à la réponse par le candidat.
 Leurs positions peuvent être opposées, complémentaires ou nuancées. Le champ
 `opinion` (pour/contre) de la source, peu fiable, n'est pas repris : la relation
 entre les textes ressort de leur contenu.
 
-## Notes sur la source (voir `flags`)
+## Notes sur la source (`flags` et `source_note`)
+
+Les indicateurs `flags` décrivent la publication d’origine. Les adaptations
+d’entraînement ne sont pas des transcriptions officielles. Pour chaque texte
+complété ou corrigé, `source_note` en précise l’origine dans le sujet et sa
+copie ; les liens figurent dans `sujets-documents-2025.md`. La note ne fait
+pas partie de la réponse. Une simulation enregistre la note avec ses deux
+documents, sans modifier les séances antérieures.
 
 - **Titre absent** (documents présents) : Avril — Combinaisons 9, 11, 12, 13. Un
   `deduced_theme` est fourni, déduit des documents (éditorial), signalé comme tel.
-- **Deuxième document absent** : Juin — Combinaisons 2, 3.
-- **Documents identiques** (doublon source) : Mai — Combinaison 3.
-- **Premier document hors sujet** (`document1_invalid`) : Décembre — Combinaison 10. La
-  source a dupliqué à la place du premier document la consigne d'écriture de Tâche 2
-  de la même combinaison. Ce texte hors sujet est omis ; la réponse modèle s'appuie
-  uniquement sur le document réellement valide.
-- **Coquilles de la source conservées verbatim** (aucune correction du texte source) :
-  Mai — Combinaison 6 (« je mange mos gras » pour « moins gras ») ; Décembre —
-  Combinaison 16 (« la déforestation, qui augmente le végétaux qui retiennent le
-  carbone », phrase incohérente dans la source). Les réponses modèles évitent de
-  reprendre ces formulations défectueuses.
+- **Deuxième document absent** : juin C2 et C3, textes adaptés d’après
+  TCF Canada Formation sur la colocation et l’aide aux personnes sans abri.
+- **Documents identiques** : mai C3-bis, second texte sur les jeux vidéo
+  adapté d’après TCF CAD.
+- **Premier document hors sujet** : décembre C10, consigne de Tâche 2
+  remplacée par un témoignage sur l’uniforme d’après Formation TCF Canada.
+- Ces quatre sujets restent exclus des simulations chronométrées. Les
+  **134 autres publications** restent admissibles. Parmi elles, mai C1 et
+  décembre C16 comportent des passages complétés d’après TCFCA, mai C6
+  corrige « moins gras » et décembre C15 développe des notes incomplètes
+  sur la vie chez les parents à l’âge adulte.
 - **Numéro de combinaison dupliqué** : Mai publie **deux** panneaux « Combinaison 3 ».
   Le second reçoit le suffixe `-bis` (`ee-tache3:mai:combinaison-3-bis`) pour rester
   identifiable ; la même convention vaut pour les Tâches 1 et 2.
@@ -215,8 +225,8 @@ entre les textes ressort de leur contenu.
 - `equivalent_groups.json` — **35 groupes** couvrant **95 sujets** que la source a
   republiés à l'identique ou paraphrasés ; les 138 sujets datés se ramènent donc à **78 réponses
   distinctes**. Pour la Tâche 3, l'identité d'un sujet est celle de ses **deux
-  documents** : le titre est éditorial et varie d'un mois à l'autre (« Vivre en
-  colocation » / « Vivre En Colocation : Pour Ou Contre ? »). La comparaison des
+  documents**. Même si les titres d’origine différaient, les publications
+  équivalentes partagent la même question d’entraînement. La comparaison des
   documents est **insensible à leur ordre** (la source les intervertit parfois) et
   tolère une dérive typographique auditée (similarité ≥ 0,93). Les paraphrases plus
   importantes exigent un champ `audit` avec justification et empreintes SHA-256
@@ -224,15 +234,14 @@ entre les textes ressort de leur contenu.
   ces empreintes et exige une nouvelle revue. Le membre `canonical`
   est toujours le plus ancien du groupe. Mêmes règles de validation que l'Expression
   orale Tâche 2.
-- `responses/<mois>.md` fournit directement le titre, la synthèse et le point
-  de vue du sujet canonique. Il n’y a pas de deuxième banque de réponses.
+- `responses/<mois>.md` fournit le titre et la synthèse de chaque publication
+  ainsi que le point de vue commun au groupe. Il n’y a pas de deuxième banque
+  de réponses.
 
-L'audit d'équivalence de septembre 2026 porte sur les 138 sujets et leurs 276
-champs documentaires, dont deux vides. Il ajoute trois groupes (restauration rapide
-et obésité, bureaux réglables, objets connectés) et étend trois groupes (caméras
+L'audit d'équivalence de septembre 2026 portait sur les 138 sujets et leurs 276
+champs documentaires, dont deux alors vides. Il a ajouté trois groupes (restauration rapide
+et obésité, bureaux réglables, objets connectés) et étendu trois groupes (caméras
 à l'école, réduction du temps de travail, restauration rapide et déchets plastiques).
-Les 180 fiches supplémentaires devenues alias utilisent le
-mécanisme existant de rapprochement des calendriers de révision.
 
 Seules les paires complètes sont comparées : les sujets de livraison de repas
 qui partagent un seul document restent indépendants. Les variantes dont les
@@ -244,6 +253,9 @@ Chargement et validation : `load_ee_subject_themes(3)` et
 `load_ee_equivalent_groups(3)` dans `study/catalogue/loader.py`.
 
 ## Conformité au texte source (audit 2026-09)
+
+Les deux audits ci-dessous décrivent l’état **avant** la reformulation des
+questions et les adaptations d’entraînement détaillées plus haut.
 
 Les 138 sujets ont été re-scrapés puis comparés champ par champ à la source. Neuf
 champs avaient été paraphrasés lors de la collecte initiale et ont été **remplacés par
@@ -271,8 +283,9 @@ mensuels ; cinq champs qui avaient dérivé ont été réalignés lors de l'audi
 
 ## Fidélité des réponses modèles (audit 2026-09, seconde passe)
 
-Les 138 réponses ont été relues face à leurs documents sources. **Aucun texte source
-n'a été modifié** ; seules les réponses et leurs comptes de mots ont été corrigés.
+Lors de cette seconde passe, la relecture des 138 réponses portait sur la fidélité
+aux textes alors disponibles et sur les comptes de mots. Les entrées ci-dessous
+décrivent les corrections de septembre, avant les adaptations d’entraînement.
 
 | Réponse | Correction |
 |---|---|
@@ -294,7 +307,7 @@ n'a été modifié** ; seules les réponses et leurs comptes de mots ont été c
 | Décembre — C10 | `document1_invalid` : nouveau titre neutre et synthèse honnête fondée sur le seul document valide. |
 | Décembre — C14 | `la qualité de programmes jeunesse qui deviennent bénéfiques` → `des programmes jeunesse de qualité, qui deviennent bénéfiques`. |
 
-Étiquettes de comptes recalculées avec `study.content_loader._ee_word_count` : les
+Étiquettes de comptes recalculées avec `study.catalogue.loader._ee_word_count` : les
 138 blocs respectent 40–60 / 80–120 / 120–180 mots. Trois étiquettes `Total` (ou
 `Partie 2`) antérieures étaient fausses d'un ou deux mots (Janvier C10, Août C15,
 Novembre C8) et ont été corrigées **sans toucher à la prose**.

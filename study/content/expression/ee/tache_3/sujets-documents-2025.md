@@ -1,12 +1,12 @@
 # Expression écrite — Tâche 3 — Sujets & Documents 2025
 
-> **Sujets (prompts) et documents sources uniquement — sans réponses ni corrections.**
+> **Questions d’entraînement et documents, sans réponses modèles.**
 >
 > Récupéré le 2026-07-22.
 
 **138 sujets** répartis sur 11 mois. *(Février 2025 : aucune page publiée sur la source.)*
 
-Chaque sujet de Tâche 3 comprend un **titre-débat** et **deux documents** exprimant des points de vue opposés. Le champ « opinion » (pour/contre) de la source étant peu fiable, il n’est pas repris ici : la position de chaque document ressort de son texte.
+Chaque sujet de Tâche 3 comprend une **question reformulée pour l’entraînement** et **deux documents** dont les points de vue peuvent s’opposer ou se compléter. Le champ « opinion » (pour/contre) de la source étant peu fiable, il n’est pas repris ici : la position de chaque document ressort de son texte.
 
 ## Sommaire
 
@@ -25,8 +25,7 @@ Chaque sujet de Tâche 3 comprend un **titre-débat** et **deux documents** expr
 ## Notes sur la source
 
 - **Titre absent** dans la source (documents présents) : Avril 2025 — Combinaisons 9, 11, 12 et 13. Un thème déduit des documents est indiqué, clairement signalé comme éditorial.
-- **Deuxième document absent** dans la source : Juin 2025 — Combinaisons 2 et 3.
-- **Documents identiques** (doublon dans la source) : Mai 2025 — Combinaison 3.
+- Les passages complétés ou corrigés sont signalés sous chaque question avec un lien vers le texte de comparaison. Les adaptations ne sont pas des transcriptions officielles.
 - La numérotation des combinaisons reprend celle de la source (elle peut comporter des sauts).
 
 ---
@@ -37,7 +36,7 @@ Chaque sujet de Tâche 3 comprend un **titre-débat** et **deux documents** expr
 
 ### Janvier 2025 — Combinaison 1
 
-**Sujet :** L’utilisation Des Distributeurs Automatiques Au Sein Des Établissements Scolaires, Pour ou Contre ?
+**Sujet :** Faut-il installer des distributeurs de boissons dans les lycées ?
 
 **Document 1**
 
@@ -51,7 +50,7 @@ Je suis contre l’installation de distributeurs de boissons dans les lycées. M
 
 ### Janvier 2025 — Combinaison 2
 
-**Sujet :** Cuisinier amateur ou cuisinier professionnel ?
+**Sujet :** Peut-on devenir cuisinier professionnel en apprenant seul ?
 
 **Document 1**
 
@@ -65,7 +64,7 @@ Il parle des cuisiniers qui ont appris le métier de cuisinier sur internet et q
 
 ### Janvier 2025 — Combinaison 3
 
-**Sujet :** Vivre En Colocation : Pour Ou Contre ?
+**Sujet :** La colocation : pour ou contre ?
 
 **Document 1**
 
@@ -79,7 +78,7 @@ La colocation peut cependant présenter des défis. Les différences de personna
 
 ### Janvier 2025 — Combinaison 4
 
-**Sujet :** L’aide aux personnes pauvres
+**Sujet :** Comment aider les personnes en situation de précarité ?
 
 **Document 1**
 
@@ -93,7 +92,7 @@ Paul, 63 ans : Pour aider les personnes vivant dans la précarité, on doit s’
 
 ### Janvier 2025 — Combinaison 5
 
-**Sujet :** Le Livre Papier ou Le Livre Numérique ?
+**Sujet :** Livre papier ou livre numérique : lequel choisir ?
 
 **Document 1**
 
@@ -107,7 +106,7 @@ Le livre numérique remplacera-t-il le livre papier ? « Non », répondront la 
 
 ### Janvier 2025 — Combinaison 6
 
-**Sujet :** L’Utilisation du Plastique, Pour ou Contre
+**Sujet :** Faut-il renoncer au plastique ?
 
 **Document 1**
 
@@ -121,7 +120,7 @@ Amicha s’oppose fermement à l’utilisation du plastique, mettant en avant so
 
 ### Janvier 2025 — Combinaison 7
 
-**Sujet :** Rôle de la télévision dans l’éducation des enfants.
+**Sujet :** Quel rôle la télévision peut-elle jouer dans l’éducation des enfants ?
 
 **Document 1**
 
@@ -135,7 +134,7 @@ La télévision peut également présenter certains inconvénients. Les émissio
 
 ### Janvier 2025 — Combinaison 8
 
-**Sujet :** Livraison des repas au bureau : pour ou contre ?
+**Sujet :** Se faire livrer son déjeuner au bureau : pour ou contre ?
 
 **Document 1**
 
@@ -149,7 +148,7 @@ La livraison de repas plaît de plus en plus aux consommateurs qui n’ont pas l
 
 ### Janvier 2025 — Combinaison 9
 
-**Sujet :** Les cours de langues en ligne
+**Sujet :** Peut-on apprendre une langue efficacement en ligne ?
 
 **Document 1**
 
@@ -163,7 +162,7 @@ Cela semble facile d’apprendre une langue en ligne, mais ce n’est pas possib
 
 ### Janvier 2025 — Combinaison 10
 
-**Sujet :** L'impact du plastique : entre pollution et utilité
+**Sujet :** Faut-il réserver le plastique aux usages indispensables ?
 
 **Document 1**
 
@@ -177,7 +176,7 @@ Le plastique est un matériau indispensable dans le domaine de la santé. Il per
 
 ### Janvier 2025 — Combinaison 12
 
-**Sujet :** Manger à l’Extérieur ou Chez Soi ?
+**Sujet :** Vaut-il mieux manger au restaurant ou chez soi ?
 
 **Document 1**
 
@@ -191,7 +190,7 @@ Laura, mère de famille de 45 ans, déclare : « Dîner au restaurant est un lux
 
 ### Janvier 2025 — Combinaison 16
 
-**Sujet :** L’aide aux personnes pauvres
+**Sujet :** Aide aux plus démunis : faut-il privilégier les dons ou le bénévolat ?
 
 **Document 1**
 
@@ -205,7 +204,7 @@ Pierre, 65 ans : Plutôt que de donner de l’argent à des personnes pauvres, i
 
 ### Janvier 2025 — Combinaison 17
 
-**Sujet :** Les interdictions de circulation en zones urbaines : avantages et défis
+**Sujet :** Faut-il interdire les voitures en centre-ville ?
 
 **Document 1**
 
@@ -219,7 +218,7 @@ Beaucoup de villes se lancent dans des projets d’interdiction de voitures en z
 
 ### Janvier 2025 — Combinaison 18
 
-**Sujet :** Menus sans viande à la cantine scolaire
+**Sujet :** Faut-il proposer des menus sans viande à la cantine scolaire ?
 
 **Document 1**
 
@@ -233,7 +232,7 @@ La décision de supprimer la viande dans les cantines ne plaît pas à tout le m
 
 ### Janvier 2025 — Combinaison 19
 
-**Sujet :** Les Vols à Bas Prix
+**Sujet :** Les vols à bas prix : une bonne affaire ?
 
 **Document 1**
 
@@ -251,7 +250,7 @@ Récemment, j’ai pris la décision de ne plus voyager avec les compagnies aér
 
 ### Mars 2025 — Combinaison 1
 
-**Sujet :** Les Vêtements de Grandes Marques
+**Sujet :** Faut-il acheter des vêtements de marque aux enfants et aux adolescents ?
 
 **Document 1**
 
@@ -265,7 +264,7 @@ Les enfants grandissent très vite et les vêtements sont portés pendant une co
 
 ### Mars 2025 — Combinaison 2
 
-**Sujet :** Les animaux de compagnie pour les enfants, pour ou contre ?
+**Sujet :** Faut-il offrir un animal de compagnie à un enfant ?
 
 **Document 1**
 
@@ -279,7 +278,7 @@ Beaucoup d’enfants demandent, un jour ou l’autre, un animal à leurs parent
 
 ### Mars 2025 — Combinaison 3
 
-**Sujet :** La lecture pour les enfants.
+**Sujet :** Faut-il obliger les enfants à lire ?
 
 **Document 1**
 
@@ -293,7 +292,7 @@ L’amour de la lecture se transmet de génération en génération bien que, ce
 
 ### Mars 2025 — Combinaison 4
 
-**Sujet :** Les Produits Faits Maison : Pour Ou Contre ?
+**Sujet :** Fabriquer soi-même ses produits bio : une bonne idée ?
 
 **Document 1**
 
@@ -307,7 +306,7 @@ Cependant, la fabrication de produits biologiques à domicile comporte des risqu
 
 ### Mars 2025 — Combinaison 5
 
-**Sujet :** Les Écoles Privées Ou Publiques ?
+**Sujet :** École publique ou école privée : laquelle choisir ?
 
 **Document 1**
 
@@ -321,7 +320,7 @@ Dans les collèges privés, il y a peu d’élèves de milieux sociaux défavori
 
 ### Mars 2025 — Combinaison 6
 
-**Sujet :** Les Devoirs à la Maison.
+**Sujet :** Les devoirs à la maison : pour ou contre ?
 
 **Document 1**
 
@@ -335,7 +334,7 @@ J’enseigne à l’école primaire et je ne donne pas de devoirs à la maison. 
 
 ### Mars 2025 — Combinaison 7
 
-**Sujet :** Utilisation des nouvelles technologies dans les écoles : pour ou contre ?
+**Sujet :** Les outils numériques ont-ils leur place à l’école ?
 
 **Document 1**
 
@@ -349,7 +348,7 @@ Sara : Je suis sceptique quant à l’usage intensif des technologies dans l’e
 
 ### Mars 2025 — Combinaison 8
 
-**Sujet :** Les Vols à Bas Prix
+**Sujet :** Les vols à bas prix : une bonne affaire ?
 
 **Document 1**
 
@@ -363,7 +362,7 @@ Récemment, j’ai pris la décision de ne plus voyager avec les compagnies aér
 
 ### Mars 2025 — Combinaison 9
 
-**Sujet :** Faut-il faire ses courses dans des petits magasins ou dans des supermarchés ?
+**Sujet :** Où faire ses courses : dans les commerces de proximité ou au supermarché ?
 
 **Document 1**
 
@@ -377,7 +376,7 @@ ASSOCIATION POUR LA SAUVEGARDE DES PETITS COMMERCES Le défi « Février sans su
 
 ### Mars 2025 — Combinaison 10
 
-**Sujet :** La sévérité des parents envers les enfants
+**Sujet :** Les parents doivent-ils être stricts avec leurs enfants ?
 
 **Document 1**
 
@@ -391,7 +390,7 @@ Les parents ont parfois peur d’être trop sévères avec leurs enfants. Ils cr
 
 ### Mars 2025 — Combinaison 11
 
-**Sujet :** L’utilisation des distributeurs automatiques au sein des établissements scolaires, pour ou contre ?
+**Sujet :** Faut-il installer des distributeurs de boissons dans les lycées ?
 
 **Document 1**
 
@@ -405,7 +404,7 @@ Je suis contre l’installation de distributeurs de boissons dans les lycées. M
 
 ### Mars 2025 — Combinaison 12
 
-**Sujet :** Cuisinier amateur ou cuisinier professionnel ?
+**Sujet :** Peut-on devenir cuisinier professionnel en apprenant seul ?
 
 **Document 1**
 
@@ -419,7 +418,7 @@ Il parle des cuisiniers qui ont appris le métier de cuisinier sur internet et q
 
 ### Mars 2025 — Combinaison 13
 
-**Sujet :** Vivre En Colocation : Pour Ou Contre ?
+**Sujet :** La colocation : pour ou contre ?
 
 **Document 1**
 
@@ -433,7 +432,7 @@ La colocation peut cependant présenter des défis. Les différences de personna
 
 ### Mars 2025 — Combinaison 14
 
-**Sujet :** L’aide aux personnes pauvres
+**Sujet :** Aide aux plus démunis : faut-il privilégier les dons ou le bénévolat ?
 
 **Document 1**
 
@@ -451,7 +450,7 @@ Pierre, 65 ans : Plutôt que de donner de l’argent à des personnes pauvres, i
 
 ### Avril 2025 — Combinaison 1
 
-**Sujet :** Caméras de surveillance : pour ou contre ?
+**Sujet :** Faut-il installer des caméras de surveillance dans les lieux publics ?
 
 **Document 1**
 
@@ -465,7 +464,7 @@ Certaines enquêtes montrent que la vidéosurveillance coûte cher et que ses r�
 
 ### Avril 2025 — Combinaison 2
 
-**Sujet :** livraison des repas au bureau : pour ou contre ?
+**Sujet :** La livraison de repas au bureau permet-elle de faire une vraie pause ?
 
 **Document 1**
 
@@ -479,7 +478,7 @@ Cette pratique révèle souvent des inconvénients à cause de sa notoriété mo
 
 ### Avril 2025 — Combinaison 3
 
-**Sujet :** les produits faits maison : pour ou contre ?
+**Sujet :** Fabriquer soi-même ses produits bio : une bonne idée ?
 
 **Document 1**
 
@@ -493,7 +492,7 @@ Cependant, la fabrication de produits biologiques à domicile comporte des risqu
 
 ### Avril 2025 — Combinaison 4
 
-**Sujet :** La chasse aux animaux : pour ou contre ?
+**Sujet :** La chasse : pour ou contre ?
 
 **Document 1**
 
@@ -507,7 +506,7 @@ Je suis de ceux qui n’arrivent pas à comprendre comment l’on peut prendre d
 
 ### Avril 2025 — Combinaison 5
 
-**Sujet :** Le Travail : Favorable Ou Défavorable ?
+**Sujet :** Le travail favorise-t-il l’épanouissement personnel ?
 
 **Document 1**
 
@@ -521,7 +520,7 @@ Opinion 2 : Laura, sociologue « Le travail, dans sa forme actuelle, peut avoir 
 
 ### Avril 2025 — Combinaison 6
 
-**Sujet :** Le travail des étudiants pendant les vacances : pour ou contre ?
+**Sujet :** Les étudiants devraient-ils travailler pendant les vacances ?
 
 **Document 1**
 
@@ -535,7 +534,7 @@ Opinion 2 : Élise, une psychologue pour adolescents « Je suis contre l’idée
 
 ### Avril 2025 — Combinaison 7
 
-**Sujet :** Égalité Homme/Femme En Milieu De Travail.
+**Sujet :** Femmes et hommes ont-ils les mêmes chances au travail ?
 
 **Document 1**
 
@@ -549,7 +548,7 @@ Malgré les efforts pour imposer la parité à tous les postes dans les entrepri
 
 ### Avril 2025 — Combinaison 8
 
-**Sujet :** Les caméras de surveillance à l’école : pour ou contre ?
+**Sujet :** Faut-il installer des caméras de surveillance à l’école ?
 
 **Document 1**
 
@@ -563,7 +562,7 @@ Je suis opposé à l’installation des caméras de surveillance dans nos école
 
 ### Avril 2025 — Combinaison 9
 
-**Sujet :** *[Titre absent dans la source.]*
+**Sujet :** Faut-il acheter des vêtements de marque aux enfants et aux adolescents ?
 
 *Thème déduit des documents (éditorial) : les vêtements de marque chez les enfants et les adolescents.*
 
@@ -579,7 +578,7 @@ Les enfants grandissent très vite et les vêtements sont portés pendant une co
 
 ### Avril 2025 — Combinaison 10
 
-**Sujet :** La Réduction Du Temps De Travail
+**Sujet :** Faut-il réduire le temps de travail ?
 
 **Document 1**
 
@@ -593,7 +592,7 @@ La réduction du temps de travail peut bénéficier aux entreprises en diminuant
 
 ### Avril 2025 — Combinaison 11
 
-**Sujet :** *[Titre absent dans la source.]*
+**Sujet :** Quels effets les jeux vidéo ont-ils sur les adultes et les enfants ?
 
 *Thème déduit des documents (éditorial) : les effets des jeux vidéo (sur le cerveau et le comportement des enfants).*
 
@@ -609,7 +608,7 @@ Pendant trois ans, des enfants âgés de 8 à 17 ans ont participé à une étud
 
 ### Avril 2025 — Combinaison 12
 
-**Sujet :** *[Titre absent dans la source.]*
+**Sujet :** L’uniforme à l’école : pour ou contre ?
 
 *Thème déduit des documents (éditorial) : le port de l'uniforme scolaire.*
 
@@ -625,7 +624,7 @@ Le port de l’uniforme développe un sentiment d’appartenance à son établis
 
 ### Avril 2025 — Combinaison 13
 
-**Sujet :** *[Titre absent dans la source.]*
+**Sujet :** La restauration rapide est-elle mauvaise pour la santé ?
 
 *Thème déduit des documents (éditorial) : la restauration rapide et la santé.*
 
@@ -641,7 +640,7 @@ La restauration rapide est néfaste à la santé, elle cause des problèmes irr�
 
 ### Avril 2025 — Combinaison 14
 
-**Sujet :** Vivre en colocation : bonne ou mauvaise idée ?
+**Sujet :** La colocation facilite-t-elle la vie quotidienne ?
 
 **Document 1**
 
@@ -669,7 +668,7 @@ Alain : Je suis d’accord avec la consommation de viande, car elle est une sour
 
 ### Avril 2025 — Combinaison 16
 
-**Sujet :** Le végétarisme en Europe
+**Sujet :** Le végétarisme en Europe : quels avantages et quelles limites ?
 
 **Document 1**
 
@@ -683,7 +682,7 @@ Le végétarisme n’est pas adapté à tous. Certaines personnes ont besoin de 
 
 ### Avril 2025 — Combinaison 17
 
-**Sujet :** L'organisation des événements sportifs
+**Sujet :** Accueillir un grand événement sportif : une chance pour le pays hôte ?
 
 **Document 1**
 
@@ -697,7 +696,7 @@ Il faut dire que ces grands événements sportifs représentent des dépenses co
 
 ### Avril 2025 — Combinaison 18
 
-**Sujet :** l’interdiction des voitures dans les centres-villes
+**Sujet :** Faut-il interdire les voitures en centre-ville ?
 
 **Document 1**
 
@@ -711,7 +710,7 @@ Beaucoup de villes se lancent dans des projets d’interdiction de voitures en z
 
 ### Avril 2025 — Combinaison 19
 
-**Sujet :** Menus sans viande à la cantine scolaire
+**Sujet :** Faut-il proposer des menus sans viande à la cantine scolaire ?
 
 **Document 1**
 
@@ -725,7 +724,7 @@ La décision de supprimer la viande dans les cantines ne plaît pas à tout le m
 
 ### Avril 2025 — Combinaison 20
 
-**Sujet :** Les Vols à Bas Prix
+**Sujet :** Les vols à bas prix : une bonne affaire ?
 
 **Document 1**
 
@@ -743,7 +742,9 @@ Récemment, j’ai pris la décision de ne plus voyager avec les compagnies aér
 
 ### Mai 2025 — Combinaison 1
 
-**Sujet :** Les Jeux Vidéo : Pour ou contre ?
+**Sujet :** Les jeux vidéo sont-ils bénéfiques pour les enfants ?
+
+> [Fin du document 2 adaptée pour l’entraînement d’après TCFCA.](https://www.tcfca.com/se-preparer/sujets/expression-ecrite-tache-3-les-jeux-video-benefiques-ou-nefastes-pour-les-jeunes/)
 
 **Document 1**
 
@@ -751,13 +752,13 @@ Les enfants, jusqu’à l’âge de l’adolescence, jouent d’une manière ré
 
 **Document 2**
 
-On parle tout le temps des effets négatifs des jeux vidéo, mais ces derniers peuvent également avoir quelques avantages pour le fonctionnement du cerveau et pour la santé d’une manière générale. Si on prend, par exemple, leur rapport pour le cerveau, les jeux vidéo permettent d’améliorer plusieurs fonctions cognitives telles que l’amélioration de la concentration, de la création et de la capacité d’analyse. Ceci peut paraître évident, dans la mesure où lorsqu’on y joue, on doit toujours trouver.
+On parle tout le temps des effets négatifs des jeux vidéo, mais ces derniers peuvent également avoir quelques avantages pour le fonctionnement du cerveau et pour la santé d’une manière générale. Si on prend, par exemple, leur rapport pour le cerveau, les jeux vidéo permettent d’améliorer plusieurs fonctions cognitives telles que l’amélioration de la concentration, de la création et de la capacité d’analyse. Dans un jeu d’action, la situation change constamment. Le joueur doit observer ce qui se passe, comparer les solutions possibles et choisir rapidement celle qui lui permettra d’avancer.
 
 ---
 
 ### Mai 2025 — Combinaison 2
 
-**Sujet :** Les parcs zoologiques : Pour ou contre ?
+**Sujet :** Les parcs zoologiques protègent-ils les animaux ?
 
 **Document 1**
 
@@ -771,7 +772,7 @@ Le texte affirme que les zoos ont beaucoup d’avantages, même pour les animaux
 
 ### Mai 2025 — Combinaison 3
 
-**Sujet :** Le travail : Favorable ou défavorable ?
+**Sujet :** Quelle place le travail doit-il occuper dans notre vie ?
 
 **Document 1**
 
@@ -785,7 +786,9 @@ Certaines personnes ont décidé d’arrêter de travailler pour changer de mode
 
 ### Mai 2025 — Combinaison 3
 
-**Sujet :** Jeux Vidéo : Pour Ou Contre ?
+**Sujet :** Jeux vidéo : quand faut-il s’inquiéter ?
+
+> [Document 2 adapté pour l’entraînement d’après TCF CAD (juin 2026, série 13). La publication de mai répétait le document 1.](https://tcfcad.com/sujets-ecrite/juin-2026)
 
 **Document 1**
 
@@ -793,15 +796,13 @@ Les jeux vidéo, sur console ou sur ordinateur, chez soi ou en salle, seul, avec
 
 **Document 2**
 
-Les jeux vidéo, sur console ou sur ordinateur, chez soi ou en salle, seul, avec des amis ou en ligne avec des inconnus, peuvent provoquer une dépendance chez certaines personnes. On parle d’addiction quand le jeu vidéo devient le principal (ou l’unique) centre d’intérêt, à la place d’autres activités (relationnelle, professionnelle, scolaire, loisirs, sport…). Cette dépendance est particulièrement préoccupante lors de l’adolescence, période importante où les jeux vidéo peuvent avoir un impact négatif sur les résultats scolaires.
-
-*[Note : la source reprend le même texte pour les deux documents.]*
+On oublie souvent les efforts de concentration que demandent certains jeux vidéo. Prenons les jeux de course : pour améliorer son temps, il faut mémoriser le circuit, repérer les virages difficiles et freiner au bon moment. Le joueur exerce ainsi sa mémoire et apprend à être plus précis dans ses gestes. Il existe aussi des jeux conçus pour les personnes âgées qui souhaitent entretenir leur mémoire.
 
 ---
 
 ### Mai 2025 — Combinaison 4
 
-**Sujet :** L'organisation des événements sportifs
+**Sujet :** Accueillir un grand événement sportif : une chance pour le pays hôte ?
 
 **Document 1**
 
@@ -815,7 +816,7 @@ L’État devrait organiser de grands événements sportifs comme les Jeux Olymp
 
 ### Mai 2025 — Combinaison 5
 
-**Sujet :** Le végétarisme en Europe
+**Sujet :** Le végétarisme est-il toujours meilleur pour l’environnement ?
 
 **Document 1**
 
@@ -829,11 +830,13 @@ D'après les conclusions d'une étude scientifique, une alimentation végétarie
 
 ### Mai 2025 — Combinaison 6
 
-**Sujet :** La consommation de viande
+**Sujet :** Faut-il manger moins de viande ?
+
+> [Coquille du document 1 corrigée d’après TCF Canada Formation (mai 2025).](https://tcfcanadaformation.com/preparation/expression-ecrite/sujets/2025/mai)
 
 **Document 1**
 
-Quentin, 45 ans : Est-ce bien nécessaire de consommer de la viande tous les jours? Je me suis longtemps posé la question et, finalement, j'ai décidé de limiter ma consommation de viande et de poisson. J'en mange donc occasionnellement, quand je suis invité chez des amis ou quand je vais au restaurant. Je n'en cuisine jamais à la maison. Je pense que c'est une bonne solution : j'ai une alimentation plus équilibrée qu'avant, c'est donc bon pour ma santé car je mange mos gras. J'imagine que c'est aussi mieux pour la planète.
+Quentin, 45 ans : Est-ce bien nécessaire de consommer de la viande tous les jours? Je me suis longtemps posé la question et, finalement, j'ai décidé de limiter ma consommation de viande et de poisson. J'en mange donc occasionnellement, quand je suis invité chez des amis ou quand je vais au restaurant. Je n'en cuisine jamais à la maison. Je pense que c'est une bonne solution : j'ai une alimentation plus équilibrée qu'avant, c'est donc bon pour ma santé car je mange moins gras. J'imagine que c'est aussi mieux pour la planète.
 
 **Document 2**
 
@@ -843,7 +846,7 @@ Vanessa, 24 ans : Manger moins de viande, c'est un débat d'actualité ! En ce q
 
 ### Mai 2025 — Combinaison 7
 
-**Sujet :** La colocation : Pour ou contre ?
+**Sujet :** La colocation entre adultes : pour ou contre ?
 
 **Document 1**
 
@@ -861,7 +864,7 @@ Il peut être difficile de vivre en colocation quand, certains soirs, vous aimer
 
 ### Juin 2025 — Combinaison 1
 
-**Sujet :** Photo sur le CV : pour ou contre ?
+**Sujet :** Faut-il mettre une photo sur son CV ?
 
 **Document 1**
 
@@ -875,7 +878,9 @@ La question de la photo sur le CV divise les employeurs. Pour certains, la photo
 
 ### Juin 2025 — Combinaison 2
 
-**Sujet :** Vie en colocation entre adultes.
+**Sujet :** À quelles conditions la colocation entre adultes est-elle avantageuse ?
+
+> [Le document 2 manquait dans la source. Cette version d’entraînement est adaptée de TCF Canada Formation (juin 2025, série 2).](https://tcfcanadaformation.com/preparation/expression-ecrite/sujets/2025/juin)
 
 **Document 1**
 
@@ -883,13 +888,15 @@ Vivre avec d’autres personnes demande d’avoir une bonne entente et de respec
 
 **Document 2**
 
-*[Deuxième document absent dans la source.]*
+Avec mon salaire, je ne pourrais louer qu’un petit studio. En partageant le loyer et les charges avec deux autres adultes, je vis dans un grand appartement en centre-ville et je dépense moins chaque mois. Bien sûr, nous utilisons tous la même cuisine et la même salle de bains. Mais j’ai ma propre chambre et je profite d’un salon assez grand pour recevoir mes amis.
 
 ---
 
 ### Juin 2025 — Combinaison 3
 
-**Sujet :** L'aide aux personnes pauvres.
+**Sujet :** Les dons en hiver suffisent-ils pour aider les personnes sans abri ?
+
+> [Le document 2 manquait dans la source. Cette version d’entraînement est adaptée de TCF Canada Formation (juin 2025, série 1).](https://tcfcanadaformation.com/preparation/expression-ecrite/sujets/2025/juin)
 
 **Document 1**
 
@@ -897,13 +904,13 @@ Tous les ans, en hiver, je donne un peu de mon temps et de mon argent pour aider
 
 **Document 2**
 
-*[Deuxième document absent dans la source.]*
+Pierre, 65 ans : À mon avis, donner quelques dollars en hiver sert surtout à se donner bonne conscience. Une fois le froid passé, la personne qui dormait dehors a toujours besoin d’un toit. Je préfère donc être bénévole toute l’année dans une association de quartier. Nous aidons les personnes sans abri à trouver un logement et un emploi pour qu’elles puissent à nouveau vivre de façon autonome.
 
 ---
 
 ### Juin 2025 — Combinaison 13
 
-**Sujet :** Travail : Pour ou contre ?
+**Sujet :** Quelle place le travail doit-il occuper dans notre vie ?
 
 **Document 1**
 
@@ -917,7 +924,7 @@ Certaines personnes ont décidé d’arrêter de travailler pour changer de mode
 
 ### Juin 2025 — Combinaison 14
 
-**Sujet :** Faut-il faire ses courses dans des petits magasins ou dans des supermarchés ?
+**Sujet :** Où faire ses courses : dans les commerces de proximité ou au supermarché ?
 
 **Document 1**
 
@@ -935,7 +942,7 @@ ASSOCIATION POUR LA SAUVEGARDE DES PETITS COMMERCES Le défi « Février sans su
 
 ### Juillet 2025 — Combinaison 1
 
-**Sujet :** La Chasse aux Animaux : Pour ou Contre ?
+**Sujet :** La chasse : pour ou contre ?
 
 **Document 1**
 
@@ -949,7 +956,7 @@ ASSOCIATION POUR LA SAUVEGARDE DES PETITS COMMERCES Le défi « Février sans su
 
 ### Juillet 2025 — Combinaison 2
 
-**Sujet :** Les Produits Faits Maison : Pour Ou Contre ?
+**Sujet :** Fabriquer soi-même ses produits bio : une bonne idée ?
 
 **Document 1**
 
@@ -963,7 +970,7 @@ Cependant, la fabrication de produits biologiques à domicile comporte des risqu
 
 ### Juillet 2025 — Combinaison 3
 
-**Sujet :** Livraison de repas au bureau : pour ou contre ?
+**Sujet :** Gagne-t-on vraiment du temps en se faisant livrer son repas au bureau ?
 
 **Document 1**
 
@@ -977,7 +984,7 @@ Cette pratique révèle souvent des inconvénients à cause de sa notoriété mo
 
 ### Juillet 2025 — Combinaison 4
 
-**Sujet :** Caméras de surveillance : pour ou contre ?
+**Sujet :** Faut-il installer des caméras de surveillance dans les lieux publics ?
 
 **Document 1**
 
@@ -991,7 +998,7 @@ Certaines enquêtes montrent que la vidéosurveillance coûte cher et que ses r�
 
 ### Juillet 2025 — Combinaison 5
 
-**Sujet :** Les jeux vidéo
+**Sujet :** Les jeux vidéo : quels bénéfices et quels risques ?
 
 **Document 1**
 
@@ -1005,7 +1012,7 @@ Vu les chiffres d’affaires de plus en plus importants qu’ils réalisent, les
 
 ### Juillet 2025 — Combinaison 6
 
-**Sujet :** Le bien-être au travail.
+**Sujet :** Les bureaux réglables en hauteur améliorent-ils le bien-être au travail ?
 
 **Document 1**
 
@@ -1019,7 +1026,7 @@ De nos jours, les entreprises veulent toujours plus de productivité et d’effi
 
 ### Juillet 2025 — Combinaison 7
 
-**Sujet :** Égalité Homme/Femme en Milieu de Travail
+**Sujet :** Femmes et hommes ont-ils les mêmes chances au travail ?
 
 **Document 1**
 
@@ -1033,7 +1040,7 @@ Malgré les efforts pour imposer la parité à tous les postes dans les entrepri
 
 ### Juillet 2025 — Combinaison 8
 
-**Sujet :** La gratuité des transports en commun : pour ou contre ?
+**Sujet :** Les transports en commun devraient-ils être gratuits ?
 
 **Document 1**
 
@@ -1047,7 +1054,7 @@ L’idée n’est pas bonne. D’une part, cela coûterait cher aux villes. Or, 
 
 ### Juillet 2025 — Combinaison 9
 
-**Sujet :** Les Devoirs à la Maison.
+**Sujet :** Les devoirs à la maison profitent-ils à tous les élèves ?
 
 **Document 1**
 
@@ -1061,7 +1068,7 @@ Nous protestons depuis longtemps contre les devoirs à la maison pour plusieurs 
 
 ### Juillet 2025 — Combinaison 10
 
-**Sujet :** Les écoles privées ou publiques ?
+**Sujet :** École publique ou école privée : laquelle choisir ?
 
 **Document 1**
 
@@ -1075,7 +1082,7 @@ Dans les collèges privés, il y a peu d’élèves de milieux sociaux défavori
 
 ### Juillet 2025 — Combinaison 11
 
-**Sujet :** les produits faits maison : pour ou contre ?
+**Sujet :** Fabriquer soi-même ses produits bio : une bonne idée ?
 
 **Document 1**
 
@@ -1089,7 +1096,7 @@ Cependant, la fabrication de produits biologiques à domicile comporte des risqu
 
 ### Juillet 2025 — Combinaison 12
 
-**Sujet :** Utilisation Des Nouvelles Technologies Dans Les Écoles : Pour Ou Contre ?
+**Sujet :** Les outils numériques ont-ils leur place à l’école ?
 
 **Document 1**
 
@@ -1103,7 +1110,7 @@ Sara : Je suis sceptique quant à l’usage intensif des technologies dans l’e
 
 ### Juillet 2025 — Combinaison 13
 
-**Sujet :** Caméras de surveillance : pour ou contre ?
+**Sujet :** Faut-il installer des caméras de surveillance dans les lieux publics ?
 
 **Document 1**
 
@@ -1117,7 +1124,7 @@ Certaines enquêtes montrent que la vidéosurveillance coûte cher et que ses r�
 
 ### Juillet 2025 — Combinaison 14
 
-**Sujet :** Les Vêtements de Grandes Marques
+**Sujet :** Faut-il acheter des vêtements de marque aux enfants et aux adolescents ?
 
 **Document 1**
 
@@ -1131,7 +1138,7 @@ Les enfants grandissent très vite et les vêtements sont portés pendant une
 
 ### Juillet 2025 — Combinaison 15
 
-**Sujet :** La Réduction Du Temps De Travail
+**Sujet :** Faut-il réduire le temps de travail ?
 
 **Document 1**
 
@@ -1145,7 +1152,7 @@ La réduction du temps de travail peut bénéficier aux entreprises en diminuant
 
 ### Juillet 2025 — Combinaison 41
 
-**Sujet :** Cuisinier amateur ou cuisinier professionnel ?
+**Sujet :** Peut-on devenir cuisinier professionnel en apprenant seul ?
 
 **Document 1**
 
@@ -1159,7 +1166,7 @@ Il parle des cuisiniers qui ont appris le métier de cuisinier sur internet et q
 
 ### Juillet 2025 — Combinaison 42
 
-**Sujet :** Vivre en colocation
+**Sujet :** La colocation : pour ou contre ?
 
 **Document 1**
 
@@ -1173,7 +1180,7 @@ La colocation peut cependant présenter des défis. Les différences de personna
 
 ### Juillet 2025 — Combinaison 43
 
-**Sujet :** Le travail : favorable ou défavorable ?
+**Sujet :** Quelle place le travail doit-il occuper dans notre vie ?
 
 **Document 1**
 
@@ -1187,7 +1194,7 @@ Certaines personnes ont décidé d’arrêter de travailler pour changer de mode
 
 ### Juillet 2025 — Combinaison 44
 
-**Sujet :** Les Relations Amicales au Travail
+**Sujet :** Peut-on être ami avec ses collègues ?
 
 **Document 1**
 
@@ -1205,7 +1212,7 @@ Il est important de trouver un équilibre entre amitié et professionnalisme au 
 
 ### Août 2025 — Combinaison 1
 
-**Sujet :** Les maisons de retraite, pour ou contre ?
+**Sujet :** Maison de retraite ou maintien à domicile : que choisir ?
 
 **Document 1**
 
@@ -1219,7 +1226,7 @@ Les maisons de retraite peuvent priver les personnes âgées de la présence de 
 
 ### Août 2025 — Combinaison 2
 
-**Sujet :** La restauration rapide
+**Sujet :** La restauration rapide est-elle mauvaise pour la santé ?
 
 **Document 1**
 
@@ -1233,7 +1240,7 @@ La consommation fréquente de restauration rapide peut avoir des effets néfaste
 
 ### Août 2025 — Combinaison 3
 
-**Sujet :** Faire ses courses alimentaires chez les producteurs locaux ou au supermarché
+**Sujet :** Faut-il acheter ses aliments chez les producteurs locaux ou au supermarché ?
 
 **Document 1**
 
@@ -1247,7 +1254,7 @@ Camille qui vit dans la ville préfère faire ses courses au supermarché pour l
 
 ### Août 2025 — Combinaison 4
 
-**Sujet :** La chasse aux animaux : pour ou contre ?
+**Sujet :** La chasse : pour ou contre ?
 
 **Document 1**
 
@@ -1261,7 +1268,7 @@ Camille qui vit dans la ville préfère faire ses courses au supermarché pour l
 
 ### Août 2025 — Combinaison 8
 
-**Sujet :** La Restauration Rapide.
+**Sujet :** Restauration rapide : quels effets sur la santé et l’environnement ?
 
 **Document 1**
 
@@ -1275,7 +1282,7 @@ Les spécialistes affirment que manger régulièrement dans des restaurants de f
 
 ### Août 2025 — Combinaison 9
 
-**Sujet :** les vêtements de grande marque
+**Sujet :** Faut-il acheter des vêtements de marque aux enfants et aux adolescents ?
 
 **Document 1**
 
@@ -1289,7 +1296,7 @@ Les enfants grandissent très vite et les vêtements sont portés pendant une co
 
 ### Août 2025 — Combinaison 10
 
-**Sujet :** La réduction du temps de travail
+**Sujet :** Faut-il réduire le temps de travail ?
 
 **Document 1**
 
@@ -1303,7 +1310,7 @@ Réduire les heures de travail peut aider les entreprises en réduisant l’abse
 
 ### Août 2025 — Combinaison 11
 
-**Sujet :** Les Caméras De Surveillance À L’école : Pour Ou Contre ?
+**Sujet :** Faut-il installer des caméras de surveillance à l’école ?
 
 **Document 1**
 
@@ -1317,7 +1324,7 @@ Je suis opposé à l’installation des caméras de surveillance dans nos école
 
 ### Août 2025 — Combinaison 12
 
-**Sujet :** L’art Urbain : Pour Ou Contre ?
+**Sujet :** L’art urbain embellit-il nos villes ?
 
 **Document 1**
 
@@ -1331,7 +1338,7 @@ Mais à une plus large échelle, cela n’est pas aussi évident. Les graffitis 
 
 ### Août 2025 — Combinaison 13
 
-**Sujet :** Les objets connectés
+**Sujet :** Objets connectés : leurs avantages justifient-ils les risques ?
 
 **Document 1**
 
@@ -1345,7 +1352,7 @@ On estime qu’il y aurait 50 milliards d’objets intelligents dans le monde, t
 
 ### Août 2025 — Combinaison 14
 
-**Sujet :** L'accès gratuit aux musées : avantage ou inconvénient ?
+**Sujet :** Faut-il rendre l’entrée des musées gratuite pour tous ?
 
 **Document 1**
 
@@ -1359,7 +1366,7 @@ Rendre les musées gratuits est une excellente initiative, car cela permet à to
 
 ### Août 2025 — Combinaison 15
 
-**Sujet :** La Restauration Rapide.
+**Sujet :** Restauration rapide : peut-on manger équilibré ?
 
 **Document 1**
 
@@ -1373,7 +1380,7 @@ Je suis favorable à la restauration rapide. Je travaille pour une chaîne de re
 
 ### Août 2025 — Combinaison 16
 
-**Sujet :** Influence de la publicité sur les enfants : pour ou contre ?
+**Sujet :** La publicité influence-t-elle les choix des enfants ?
 
 **Document 1**
 
@@ -1387,7 +1394,7 @@ Un travail de recherche paru dans une revue scientifique montre que les enfants 
 
 ### Août 2025 — Combinaison 17
 
-**Sujet :** La vie à la campagne ou en ville
+**Sujet :** Vaut-il mieux vivre en ville ou à la campagne ?
 
 **Document 1**
 
@@ -1401,7 +1408,7 @@ J’ai décidé de m’installer à la campagne parce que je voulais profiter du
 
 ### Août 2025 — Combinaison 18
 
-**Sujet :** Diplôme ou expérience pour l’emploi des jeunes ?
+**Sujet :** Pour trouver un premier emploi, faut-il un diplôme ou de l’expérience ?
 
 **Document 1**
 
@@ -1415,7 +1422,7 @@ On parle souvent de dirigeants célèbres qui ont réussi sans suivre de cursus 
 
 ### Août 2025 — Combinaison 19
 
-**Sujet :** La sieste au travail.
+**Sujet :** La sieste au travail : pour ou contre ?
 
 **Document 1**
 
@@ -1433,7 +1440,7 @@ Même si la sieste au travail présente de nombreux bénéfices, il n’est pas 
 
 ### Septembre 2025 — Combinaison 1
 
-**Sujet :** Le travail : Favorable ou Défavorable ?
+**Sujet :** Quelle place le travail doit-il occuper dans notre vie ?
 
 **Document 1**
 
@@ -1447,7 +1454,7 @@ Certaines personnes ont décidé d’arrêter de travailler pour changer de mode
 
 ### Septembre 2025 — Combinaison 2
 
-**Sujet :** Vivre en colocation
+**Sujet :** La colocation : pour ou contre ?
 
 **Document 1**
 
@@ -1461,7 +1468,7 @@ La colocation peut cependant présenter des défis. Les différences de personna
 
 ### Septembre 2025 — Combinaison 3
 
-**Sujet :** Cuisinier Amateur Ou Cuisinier Professionnel ?
+**Sujet :** Peut-on devenir cuisinier professionnel en apprenant seul ?
 
 **Document 1**
 
@@ -1475,7 +1482,7 @@ Il parle des cuisiniers qui ont appris le métier de cuisinier sur internet et q
 
 ### Septembre 2025 — Combinaison 4
 
-**Sujet :** Les relations amicales au travail
+**Sujet :** Peut-on être ami avec ses collègues ?
 
 **Document 1**
 
@@ -1489,7 +1496,7 @@ Il est important de trouver un équilibre entre amitié et professionnalisme au 
 
 ### Septembre 2025 — Combinaison 5
 
-**Sujet :** Le travail des étudiants pendant les vacances : Pour ou contre ?
+**Sujet :** Les étudiants devraient-ils travailler pendant les vacances ?
 
 **Document 1**
 
@@ -1503,7 +1510,7 @@ Opinion 2 : Élise, une psychologue pour adolescents “Je suis contre l’idée
 
 ### Septembre 2025 — Combinaison 7
 
-**Sujet :** Égalité Homme/Femme en Milieu de Travail
+**Sujet :** Femmes et hommes ont-ils les mêmes chances au travail ?
 
 **Document 1**
 
@@ -1521,7 +1528,7 @@ Malgré les efforts pour imposer la parité à tous les postes dans les entrepri
 
 ### Octobre 2025 — Combinaison 1
 
-**Sujet :** Les publicités : Pour ou contre ?
+**Sujet :** Faut-il mieux encadrer la publicité ?
 
 **Document 1**
 
@@ -1535,7 +1542,7 @@ La publicité est présente partout dans notre vie de tous les jours : journaux,
 
 ### Octobre 2025 — Combinaison 2
 
-**Sujet :** Les Vols à Bas Prix
+**Sujet :** Les vols à bas prix : une bonne affaire ?
 
 **Document 1**
 
@@ -1549,7 +1556,7 @@ Récemment, j’ai pris la décision de ne plus voyager avec les compagnies aér
 
 ### Octobre 2025 — Combinaison 3
 
-**Sujet :** Les cours de langue en ligne.
+**Sujet :** Peut-on apprendre une langue efficacement en ligne ?
 
 **Document 1**
 
@@ -1563,7 +1570,7 @@ Cela semble facile d’apprendre une langue en ligne mais ce n’est pas possibl
 
 ### Octobre 2025 — Combinaison 4
 
-**Sujet :** Que pensez-vous des maisons de retraite?
+**Sujet :** Vaut-il mieux vieillir auprès de sa famille ou en maison de retraite ?
 
 **Document 1**
 
@@ -1581,7 +1588,7 @@ Beaucoup de gens critiquent les maisons de retraite, pourtant c’est une bonne 
 
 ### Novembre 2025 — Combinaison 1
 
-**Sujet :** Les jeux vidéo : Pour ou contre ?
+**Sujet :** Quels effets les jeux vidéo ont-ils sur les adultes et les enfants ?
 
 **Document 1**
 
@@ -1595,7 +1602,7 @@ Pendant trois ans, des enfants âgés de 8 à 17 ans ont participé à une étud
 
 ### Novembre 2025 — Combinaison 2
 
-**Sujet :** Les bureaux électriques
+**Sujet :** Les bureaux réglables en hauteur améliorent-ils le bien-être au travail ?
 
 **Document 1**
 
@@ -1609,7 +1616,7 @@ Les gens passent de plus en plus de temps au travail et les entreprises recherch
 
 ### Novembre 2025 — Combinaison 3
 
-**Sujet :** Les distributeurs de boissons dans les lycées : Pour ou contre ?
+**Sujet :** Faut-il interdire les distributeurs automatiques au lycée ?
 
 **Document 1**
 
@@ -1623,7 +1630,7 @@ L’interdiction des distributeurs automatiques de snacks et de boissons dans le
 
 ### Novembre 2025 — Combinaison 4
 
-**Sujet :** La sieste au travail : Pour ou contre ?
+**Sujet :** Les entreprises devraient-elles aménager des espaces de sieste ?
 
 **Document 1**
 
@@ -1637,7 +1644,7 @@ Bien que les effets positifs d’une power nap aient été scientifiquement prou
 
 ### Novembre 2025 — Combinaison 5
 
-**Sujet :** La chasse aux animaux : pour ou contre ?
+**Sujet :** La chasse : pour ou contre ?
 
 **Document 1**
 
@@ -1651,7 +1658,7 @@ Bien que les effets positifs d’une power nap aient été scientifiquement prou
 
 ### Novembre 2025 — Combinaison 6
 
-**Sujet :** La Restauration Rapide.
+**Sujet :** Restauration rapide : quels effets sur la santé et l’environnement ?
 
 **Document 1**
 
@@ -1665,7 +1672,7 @@ Les spécialistes affirment que manger régulièrement dans des restaurants de f
 
 ### Novembre 2025 — Combinaison 7
 
-**Sujet :** Faire ses courses alimentaires chez les producteurs locaux ou au supermarché
+**Sujet :** Faut-il acheter ses aliments chez les producteurs locaux ou au supermarché ?
 
 **Document 1**
 
@@ -1679,7 +1686,7 @@ Camille qui vit dans la ville préfère faire ses courses au supermarché pour l
 
 ### Novembre 2025 — Combinaison 8
 
-**Sujet :** Les maisons de retraite, pour ou contre ?
+**Sujet :** Vaut-il mieux vieillir auprès de sa famille ou en maison de retraite ?
 
 **Document 1**
 
@@ -1693,7 +1700,7 @@ Beaucoup de gens critiquent les maisons de retraite, pourtant c’est une bonne 
 
 ### Novembre 2025 — Combinaison 9
 
-**Sujet :** La restauration rapide
+**Sujet :** Restauration rapide : peut-on manger équilibré ?
 
 **Document 1**
 
@@ -1707,7 +1714,7 @@ Je suis favorable à la restauration rapide. Je travaille pour une chaîne de re
 
 ### Novembre 2025 — Combinaison 10
 
-**Sujet :** L'art urbain : Pour ou contre ?
+**Sujet :** Art urbain : où s’arrête la création et où commence le vandalisme ?
 
 **Document 1**
 
@@ -1721,7 +1728,7 @@ Certaines villes dépensent chaque année une somme d’argent importante pour l
 
 ### Novembre 2025 — Combinaison 11
 
-**Sujet :** La gratuité des musées : Pour ou contre ?
+**Sujet :** Musées : gratuité pour tous ou tarifs réduits pour certains publics ?
 
 **Document 1**
 
@@ -1735,7 +1742,7 @@ La gratuité totale dans les musées est une fausse bonne idée car elle fait cr
 
 ### Novembre 2025 — Combinaison 12
 
-**Sujet :** Les objets connectés
+**Sujet :** Objets connectés : leurs avantages justifient-ils les risques ?
 
 **Document 1**
 
@@ -1753,7 +1760,7 @@ Il y aurait 50 milliards d’objets connectés dans le monde : l’alarme, le t�
 
 ### Décembre 2025 — Combinaison 1
 
-**Sujet :** Que pensez-vous des maisons de retraite?
+**Sujet :** Vaut-il mieux vieillir auprès de sa famille ou en maison de retraite ?
 
 **Document 1**
 
@@ -1767,7 +1774,7 @@ Beaucoup de gens critiquent les maisons de retraite, pourtant c’est une bonne 
 
 ### Décembre 2025 — Combinaison 2
 
-**Sujet :** Les cours de langue en ligne.
+**Sujet :** Peut-on apprendre une langue efficacement en ligne ?
 
 **Document 1**
 
@@ -1781,7 +1788,7 @@ Cela semble facile d’apprendre une langue en ligne mais ce n’est pas possibl
 
 ### Décembre 2025 — Combinaison 3
 
-**Sujet :** Les animaux de compagnie au travail.
+**Sujet :** Faut-il autoriser les animaux de compagnie au travail ?
 
 **Document 1**
 
@@ -1795,7 +1802,7 @@ Venir au bureau avec son animal de compagnie, c’est à la mode. L’intérêt 
 
 ### Décembre 2025 — Combinaison 4
 
-**Sujet :** Les publicités
+**Sujet :** Faut-il mieux encadrer la publicité ?
 
 **Document 1**
 
@@ -1809,7 +1816,7 @@ La publicité est présente partout dans notre vie de tous les jours : journaux,
 
 ### Décembre 2025 — Combinaison 5
 
-**Sujet :** Rôle de la télévision dans l’éducation des enfants.
+**Sujet :** Quel rôle la télévision peut-elle jouer dans l’éducation des enfants ?
 
 **Document 1**
 
@@ -1823,7 +1830,7 @@ La télévision peut également présenter certains inconvénients. Les émissio
 
 ### Décembre 2025 — Combinaison 6
 
-**Sujet :** Vie en colocation entre adultes.
+**Sujet :** La colocation entre adultes : pour ou contre ?
 
 **Document 1**
 
@@ -1837,7 +1844,7 @@ Il peut être difficile de vivre en colocation quand, certains soirs, vous aimer
 
 ### Décembre 2025 — Combinaison 7
 
-**Sujet :** Les animaux de compagnie pour les enfants : pour ou contre ?
+**Sujet :** Faut-il offrir un animal de compagnie à un enfant ?
 
 **Document 1**
 
@@ -1851,7 +1858,7 @@ Beaucoup d’enfants demandent, un jour ou l’autre, un animal à leurs parents
 
 ### Décembre 2025 — Combinaison 8
 
-**Sujet :** La lecture pour les enfants.
+**Sujet :** Faut-il obliger les enfants à lire ?
 
 **Document 1**
 
@@ -1865,7 +1872,7 @@ L’amour de la lecture se transmet de génération en génération bien que, ce
 
 ### Décembre 2025 — Combinaison 9
 
-**Sujet :** Les Vêtements de marque pour les enfants
+**Sujet :** Faut-il acheter des vêtements de marque aux enfants et aux adolescents ?
 
 **Document 1**
 
@@ -1879,12 +1886,13 @@ Les enfants grandissent très vite et les vêtements sont portés pendant une co
 
 ### Décembre 2025 — Combinaison 10
 
-**Sujet :** L'uniforme scolaire
+**Sujet :** Faut-il imposer l’uniforme dans les écoles du Québec ?
 
-> **Anomalie de la source :** le premier document publié reprend une consigne
-> de Tâche 2 sans rapport avec l'uniforme. Ce contenu invalide a été retiré.
+> [Document 1 reconstitué pour l’entraînement d’après Formation TCF Canada (juillet 2026, série 4). Le texte publié en décembre était hors sujet.](https://formationtcfcanada.com/sujets-tcf-canada/juillet-2026/ee-juillet-2026-c4-t3)
 
 **Document 1**
+
+Je suis pour l’uniforme à l’école. Le matin, les enfants savent déjà ce qu’ils vont mettre et les parents ne perdent plus de temps à discuter du choix des vêtements. Surtout, quand toute la classe porte la même tenue, les élèves comparent moins les marques. Les familles qui ne peuvent pas acheter le dernier pantalon à la mode ont une dépense de moins à prévoir.
 
 **Document 2**
 
@@ -1894,7 +1902,7 @@ Au Québec, l'uniforme scolaire n'est plus réservé uniquement aux écoles priv
 
 ### Décembre 2025 — Combinaison 11
 
-**Sujet :** Les caméras de surveillance
+**Sujet :** Faut-il installer des caméras de surveillance à l’école ?
 
 **Document 1**
 
@@ -1908,7 +1916,7 @@ Je suis contre la présence de caméras de surveillance dans nos écoles de Mont
 
 ### Décembre 2025 — Combinaison 12
 
-**Sujet :** Utilisation Des Nouvelles Technologies Dans Les Écoles : Pour Ou Contre ?
+**Sujet :** Les outils numériques ont-ils leur place à l’école ?
 
 **Document 1**
 
@@ -1922,7 +1930,7 @@ Sara : Je suis sceptique quant à l’usage intensif des technologies dans l’e
 
 ### Décembre 2025 — Combinaison 13
 
-**Sujet :** Les produits faits maison : pour ou contre ?
+**Sujet :** Les produits faits maison sont-ils plus sûrs ?
 
 **Document 1**
 
@@ -1936,7 +1944,7 @@ Vous préférez fabriquer vous-même votre savon au lieu de l’acheter ? Attent
 
 ### Décembre 2025 — Combinaison 14
 
-**Sujet :** La télévision pour les enfants
+**Sujet :** Quelle place donner à la télévision dans la vie des enfants ?
 
 **Document 1**
 
@@ -1950,25 +1958,29 @@ Les enfants sont fascinés par la télévision et beaucoup de parents laissent l
 
 ### Décembre 2025 — Combinaison 15
 
-**Sujet :** Vivre chez ses parents, pour ou contre ?
+**Sujet :** Vivre chez ses parents à l’âge adulte : une bonne idée ?
+
+> [Documents reformulés pour l’entraînement à partir des notes incomplètes de décembre et de la série 12 de Formation TCF Canada (janvier 2026).](https://formationtcfcanada.com/sujets-tcf-canada/janvier-2026/ee-janvier-2026-c12-t3)
 
 **Document 1**
 
-Les avantages : penser à l’avenir, avoir les vêtements propres, être en confort surtout que l’argent n’est pas tjrs suffisant, vivre avec ses parents pendant la période des études permet aux jeunes d’économiser les frais de logement, des plats faits maison et une certaine stabilité psychique, tous les adolescents qui vivent avec leurs parents leur permettent d’économiser leur argent pour des projets de vie (ils ne payent ni le loyer ni la nourriture) (pour ne pas payer le loyer qui coûte cher, le ménage est fait, les vêtements sont propres).
+Pendant mes études, rester chez mes parents m’a permis de mettre de l’argent de côté. Si j’avais dû louer une chambre et payer tous mes repas, je n’aurais rien pu économiser pour mes projets. J’apprécie aussi le confort de la maison. Après une journée de cours, je retrouve ma famille autour d’un bon repas et je peux parler de ce qui me préoccupe.
 
 **Document 2**
 
-Les inconvénients : manque de liberté, vivre seuls leur permet d’être indépendants, les adolescents qui vivent avec leurs parents s’ennuient car leurs parents décident à leur place et sont toujours dépendants des parents […] un avis d’un certain monsieur qui a 25 ans et il a perdu son job, donc il était dans l’obligation de rentrer vivre avec ses parents, et maintenant il a perdu son espace d’intimité… contre la vie des jeunes avec leurs parents, un témoignage d’un jeune qui considère revenir chez ses parents, c’est revenir en arrière.
+J’ai 25 ans et je suis retourné vivre chez mes parents après avoir perdu mon emploi. Chez moi, je décidais quand sortir et qui inviter. Maintenant, mes parents veulent savoir à quelle heure je rentre et je n’ai plus la même intimité. J’ai l’impression de faire un pas en arrière. Pour moi, c’est en vivant seul qu’on apprend à gérer son argent et à s’occuper de son logement.
 
 ---
 
 ### Décembre 2025 — Combinaison 16
 
-**Sujet :** Le grossissement des villes
+**Sujet :** La croissance des villes menace-t-elle l’environnement ?
+
+> [Passage incomplet du document 1 reformulé d’après TCFCA.](https://www.tcfca.com/se-preparer/sujets/expression-ecrite-tache-3-le-grossissement-des-villes/)
 
 **Document 1**
 
-De nos jours, les villes grossissent toujours plus. Malheureusement, ce phénomène a un impact fort sur l’environnement. Car plus une ville grossit, plus elle a des effets négatifs sur la nature et donc, ensuite, sur l’homme. L’effet négatif le plus visible est la déforestation, qui augmente le végétaux qui retiennent le carbone. Donc, quand on les supprime pour construire des bâtiments ou des rues, on supprime des espaces verts capables de retenir des millions de tonnes de carbone.
+De nos jours, les villes grossissent toujours plus. Malheureusement, ce phénomène a un impact fort sur l’environnement. Car plus une ville grossit, plus elle a des effets négatifs sur la nature et donc, ensuite, sur l’homme. La déforestation en est un exemple. Les arbres absorbent et stockent du carbone. En supprimant des forêts pour construire des immeubles et des routes, on réduit la capacité de ces espaces à retenir le carbone.
 
 **Document 2**
 
@@ -1978,7 +1990,7 @@ Plus de la moitié de l’humanité vit en ville (huit habitants sur dix dans le
 
 ### Décembre 2025 — Combinaison 17
 
-**Sujet :** La Restauration Rapide
+**Sujet :** Restauration rapide : quels effets sur la santé et l’environnement ?
 
 **Document 1**
 
@@ -1992,7 +2004,7 @@ Les spécialistes affirment que manger régulièrement dans des restaurants de f
 
 ### Décembre 2025 — Combinaison 18
 
-**Sujet :** Les Jeux Vidéo, Pour ou Contre ?
+**Sujet :** Quels effets les jeux vidéo ont-ils sur les adultes et les enfants ?
 
 **Document 1**
 
@@ -2006,7 +2018,7 @@ Pendant trois ans, des enfants âgés de 8 à 17 ans ont participé à une étud
 
 ### Décembre 2025 — Combinaison 19
 
-**Sujet :** La réduction du temps de travail
+**Sujet :** Faut-il réduire le temps de travail ?
 
 **Document 1**
 

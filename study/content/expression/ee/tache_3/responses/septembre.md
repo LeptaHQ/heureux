@@ -4,7 +4,7 @@
 
 ## Combinaison 1
 
-**Sujet :** Le travail : Favorable ou Défavorable ?
+**Sujet :** Quelle place le travail doit-il occuper dans notre vie ?
 
 ### Le travail : s’épanouir sans sacrifier sa vie privée
 
@@ -12,17 +12,17 @@
 
 Les deux documents abordent la place du travail dans la vie. Le premier déplore la fatigue, le sentiment d’être prisonnier et le peu de temps accordé aux proches, puis préconise de travailler moins. En revanche, le second explique que l’emploi façonne l’identité par les relations professionnelles, le sentiment d’utilité et les expériences en entreprise.
 
-**Partie 2 — Point de vue personnel (93 mots)**
+**Partie 2 — Point de vue personnel (102 mots)**
 
-Pour ma part, je pense que le travail est important, mais qu’il faut aussi garder du temps pour ses proches. Tout d’abord, travailler en équipe permet de se sentir utile. Quand j’aide un collègue à résoudre un problème, je vois ce que je peux apporter aux autres. De plus, des horaires raisonnables facilitent la vie de famille. Par exemple, une entreprise pourrait répartir les tâches sur quatre jours pour que les parents puissent passer le mercredi avec leurs enfants. En conclusion, je tiens autant à ma vie professionnelle qu’aux moments passés en famille.
+Pour ma part, je pense que le travail doit avoir une place importante dans notre vie, sans prendre celle de nos proches. Tout d’abord, il nous donne le sentiment d’être utiles. Par exemple, après des semaines d’efforts, quel plaisir pour un professeur de voir un élève lire seul son premier livre ! De plus, on y noue des amitiés, car on partage chaque jour des repas, des réussites et parfois des difficultés. Cependant, si on passe toutes ses soirées au bureau, on ne voit presque plus ses enfants. En conclusion, j’accepterais de travailler un peu moins pour passer davantage de temps en famille.
 
-**Total : 155 mots (titre compris)**
+**Total : 164 mots (titre compris)**
 
 ---
 
 ## Combinaison 2
 
-**Sujet :** Vivre en colocation
+**Sujet :** La colocation : pour ou contre ?
 
 ### La colocation : une solution enrichissante sous conditions
 
@@ -30,17 +30,17 @@ Pour ma part, je pense que le travail est important, mais qu’il faut aussi gar
 
 Les deux documents abordent la vie en colocation. Le premier met en avant les économies, les rencontres et les échanges entre personnes d’horizons différents. En revanche, le second prévient que les habitudes, le partage des tâches et le manque d’intimité peuvent créer des tensions. Il recommande donc des règles claires.
 
-**Partie 2 — Point de vue personnel (91 mots)**
+**Partie 2 — Point de vue personnel (102 mots)**
 
-Pour ma part, je recommande la colocation à ceux qui souhaitent faire des économies et partager leur quotidien. Tout d’abord, partager le loyer permet de vivre près de son travail sans dépasser son budget. On dépense ainsi moins d’argent dans les transports. De plus, les colocataires peuvent s’entraider, à condition que chacun fasse sa part. Par exemple, celui qui rentre tôt peut préparer le dîner et l’autre peut faire la vaisselle après le repas. En conclusion, ce que j’apprécie dans la colocation, c’est de pouvoir partager les dépenses et les tâches.
+Pour ma part, je recommande la colocation, à condition que chacun puisse se reposer au calme. Tout d’abord, partager le loyer et les factures réduit les dépenses. Sans colocataire, je n’aurais pas les moyens d’habiter près de mon travail. De plus, quand on arrive dans une nouvelle ville, on se sent moins seul. Par exemple, un colocataire peut nous présenter ses amis et nous faire découvrir le quartier. Cependant, les visites tardives peuvent créer des tensions quand l’un des colocataires se lève tôt. En conclusion, je conseille de vivre en colocation et de s’entendre dès le départ sur les horaires des visites.
 
-**Total : 148 mots (titre compris)**
+**Total : 159 mots (titre compris)**
 
 ---
 
 ## Combinaison 3
 
-**Sujet :** Cuisinier Amateur Ou Cuisinier Professionnel ?
+**Sujet :** Peut-on devenir cuisinier professionnel en apprenant seul ?
 
 ### Cuisinier amateur ou professionnel : la compétence avant le statut
 
@@ -48,17 +48,17 @@ Pour ma part, je recommande la colocation à ceux qui souhaitent faire des écon
 
 Les deux documents abordent la formation des cuisiniers. Le premier juge la formation et l’expérience indispensables, même quand on réussit ses recettes. De son côté, le second présente des cuisiniers formés en ligne qui se sont fait connaître sur les réseaux sociaux. Il cite aussi une amatrice devenue professionnelle, puis auteure de livres de cuisine.
 
-**Partie 2 — Point de vue personnel (89 mots)**
+**Partie 2 — Point de vue personnel (102 mots)**
 
-Pour ma part, je pense qu’un amateur peut devenir professionnel, mais le succès sur Internet ne suffit pas. Tout d’abord, il faut qu’il connaisse les règles d’hygiène. Un plat peut être délicieux et rendre un client malade si les aliments sont mal conservés. De plus, travailler dans un restaurant demande de l’organisation. Par exemple, pendant un stage, on apprend à préparer plusieurs plats pour que tous les clients d’une table soient servis ensemble. En conclusion, la passion est un bon début, mais c’est la pratique qui prépare au métier.
+Pour ma part, je pense qu’on peut commencer seul, mais qu’un stage est nécessaire pour devenir cuisinier professionnel. Tout d’abord, on peut s’exercer à son rythme. Par exemple, si mon gâteau est trop sec, je réduis le temps de cuisson au prochain essai. De plus, les vidéos permettent d’apprendre des gestes précis. Je peux revoir au ralenti comment un chef découpe un poisson. Cependant, il faut aussi qu’un cuisinier sache servir vingt clients à la fois, ce qu’on apprend difficilement chez soi. En conclusion, je compléterais ma formation en ligne par un stage dans un restaurant pour apprendre à gérer les commandes.
 
-**Total : 153 mots (titre compris)**
+**Total : 166 mots (titre compris)**
 
 ---
 
 ## Combinaison 4
 
-**Sujet :** Les relations amicales au travail
+**Sujet :** Peut-on être ami avec ses collègues ?
 
 ### L’amitié au travail : un atout à encadrer
 
@@ -66,17 +66,17 @@ Pour ma part, je pense qu’un amateur peut devenir professionnel, mais le succ�
 
 Les deux documents abordent les relations amicales au travail. Le premier met en avant une ambiance positive, une meilleure communication et une collaboration plus efficace entre collègues. De son côté, le second avertit que des liens trop étroits ou exclusifs peuvent créer des conflits, nuire à la cohésion et compromettre le professionnalisme.
 
-**Partie 2 — Point de vue personnel (93 mots)**
+**Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, je trouve normal de se faire des amis au travail, à condition de rester juste avec tout le monde. Tout d’abord, la confiance facilite l’entraide. Quand j’ai un doute, j’ose demander conseil à un collègue que je connais bien. De plus, les règles doivent être les mêmes pour tous. Sinon, certains collègues risquent de se sentir exclus. Par exemple, une responsable peut choisir la personne la plus qualifiée pour un projet, même si son amie est aussi intéressée. En conclusion, je suis pour l’amitié au travail, mais contre le favoritisme.
+Pour ma part, on peut être ami avec ses collègues, à condition que tout le monde soit traité de la même façon. Tout d’abord, la confiance facilite l’entraide, car on ose demander une explication ou signaler une erreur avant qu’elle ait des conséquences. De plus, on se sent soutenu dans les moments difficiles. Par exemple, après un entretien décevant, je peux me confier à un ami qui connaît mon travail. Cependant, il faut expliquer pourquoi on confie un projet à un ami. Sinon, les collègues risquent de croire qu’on l’a favorisé. En conclusion, je choisirais mes amis selon mes affinités, mais mes collaborateurs selon leurs compétences.
 
-**Total : 152 mots (titre compris)**
+**Total : 165 mots (titre compris)**
 
 ---
 
 ## Combinaison 5
 
-**Sujet :** Le travail des étudiants pendant les vacances : Pour ou contre ?
+**Sujet :** Les étudiants devraient-ils travailler pendant les vacances ?
 
 ### Travailler pendant les vacances : apprendre sans s’épuiser
 
@@ -84,17 +84,17 @@ Pour ma part, je trouve normal de se faire des amis au travail, à condition de 
 
 Les deux documents abordent le travail des étudiants pendant les vacances. Le premier y voit un moyen d’acquérir des compétences, de gagner de l’argent et d’enrichir son CV. En revanche, le second estime que ce temps doit permettre aux jeunes de se reposer, d’explorer leurs centres d’intérêt et de profiter de leurs proches.
 
-**Partie 2 — Point de vue personnel (86 mots)**
+**Partie 2 — Point de vue personnel (97 mots)**
 
-Pour ma part, je trouve utile de travailler pendant une partie des vacances. Tout d’abord, un étudiant apprend à travailler en équipe. Par exemple, dans une boulangerie, il doit préparer les commandes à temps pour que ses collègues puissent servir les clients. De plus, il peut mettre de l’argent de côté pour ses études. Quelques semaines de travail peuvent suffire pour payer ses livres tout en lui laissant du temps libre. En conclusion, je recommande un emploi de courte durée pour gagner de l’expérience sans s’épuiser.
+Pour ma part, je conseille aux étudiants de travailler pendant les vacances, à condition qu’ils puissent aussi se reposer. Tout d’abord, ils acquièrent une première expérience. Par exemple, dans une librairie, ils apprennent à conseiller un client et à passer une commande. De plus, ils gagnent leur propre argent. Un étudiant peut ainsi acheter ses manuels sans demander d’aide à ses parents. Cependant, s’il travaille jusqu’à la veille de la rentrée, il risque de reprendre les cours déjà fatigué. En conclusion, je recommande un emploi d’été qui laisse au moins une semaine de repos avant la rentrée.
 
-**Total : 146 mots (titre compris)**
+**Total : 157 mots (titre compris)**
 
 ---
 
 ## Combinaison 7
 
-**Sujet :** Égalité Homme/Femme en Milieu de Travail
+**Sujet :** Femmes et hommes ont-ils les mêmes chances au travail ?
 
 ### L’égalité professionnelle : les compétences avant les stéréotypes
 
@@ -102,10 +102,10 @@ Pour ma part, je trouve utile de travailler pendant une partie des vacances. Tou
 
 Les deux documents abordent l’égalité entre les femmes et les hommes au travail. Le premier constate qu’au Québec, les femmes peuvent exercer des métiers longtemps réservés aux hommes et occuper des postes de direction. En revanche, le second relève que certains secteurs restent féminisés et défend une répartition traditionnelle des rôles familiaux et professionnels.
 
-**Partie 2 — Point de vue personnel (95 mots)**
+**Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, je pense qu’il faut choisir une personne pour ses compétences, quel que soit son sexe. Tout d’abord, une femme peut diriger une équipe aussi bien qu’un homme. Pour choisir entre deux candidats, je regarderais les projets que chacun a menés. De plus, les deux parents doivent pouvoir poursuivre leur carrière après la naissance d’un enfant. Par exemple, une entreprise peut offrir le même congé aux mères et aux pères pour qu’ils partagent les responsabilités familiales. En conclusion, je défends l’égalité des chances au travail et le partage des tâches à la maison.
+Pour ma part, je pense que les femmes n’ont pas encore les mêmes chances que les hommes au travail. Tout d’abord, les préjugés peuvent freiner leur embauche. Par exemple, un garagiste peut refuser d’embaucher une mécanicienne expérimentée parce qu’il préfère travailler avec des hommes. De plus, des horaires rigides peuvent freiner la carrière des femmes. Une mère qui doit récupérer ses enfants à seize heures risque de manquer une formation prévue à dix-sept heures. Cependant, ce problème peut aussi toucher les pères qui s’occupent de leurs enfants. En conclusion, je souhaite que les employeurs évaluent les compétences et adaptent les horaires aux besoins des deux parents.
 
-**Total : 156 mots (titre compris)**
+**Total : 167 mots (titre compris)**
 
 ---

@@ -104,11 +104,12 @@ EO2 and EO3 use one speaking simulator. EO3 opens the selected question and
 allows 4 min 30 of speaking without preparation. All three EE tasks use one
 private writing simulator with frozen prompts, draft saving and task-specific
 limits. **Expression → EE → Tâche 3 → Simulation** opens the EE3 picker directly.
-Read both documents before starting the timer. EE3 freezes them and checks
+Read both documents before starting the timer. EE3 freezes them with any source note and checks
 the neutral synthesis (40–60 words) and supported opinion (80–120) separately.
 An optional title counts toward the 120–180-word total, not either section.
-Subjects with missing, invalid or duplicate source documents remain available
-for study but cannot start an EE3 simulation. **Séances enregistrées** in the
+Subjects originally published with missing, invalid or duplicate documents have
+labelled practice versions for study, but cannot start an EE3 simulation.
+**Séances enregistrées** in the
 picker still opens private drafts and bilans when a publication is retired.
 Studios use the subject pages’ breadcrumb, theme back link and previous/next
 subject picker. The arrows open another subject’s studio without starting it.
@@ -1368,18 +1369,18 @@ arguments, examples, consequences and conclusions.
 
 The catalogue root uses two progress tables: one for writing functions and one for
 themes. Each top-level row expands in place to reveal its individual lessons and
-completion controls. EE3 theme rows also expose their vocabulary reference. A lesson opens one
+completion controls. A lesson opens one
 focused page containing only that formulation, its English meaning, usage and
 grammar guidance, every distinct relevant model excerpt found in the effective
 corpus, and a transfer exercise for applying it to a different prompt. Search,
 whole-subdivision browsing and opt-in recall
 practice remain available as separate views.
 
-The EE3 synthesis subdivision includes a response-grounded reference for reporting
-verbs such as `mettre en avant`, `indiquer` and `mettre en garde contre`. Every
-EE3 theme has a substantial response-grounded vocabulary reference (at least 24
-entries) organized into notions, collocations, benefits, risks, conditions,
-solutions and argument mechanisms. Every EE1 theme also exposes a concise
+The EE3 synthesis lessons include reporting verbs such as `mettre en avant`,
+`indiquer` and `mettre en garde contre`. The theme references group expressions
+by what they help you explain, such as a benefit, risk, condition or solution.
+They are part of Formulations, not vocabulary decks or scheduled reviews.
+Every EE1 theme also exposes a concise
 response-grounded vocabulary reference with common words and phrases, English
 meanings, French usage guidance and verbatim examples from its model responses.
 Every entry includes an English meaning and all distinct useful complete-sentence
@@ -1449,9 +1450,10 @@ changing a learning target requires a new identifier. Removed EE1 and EE3
 vocabulary collection URLs return 404; there is no legacy vocabulary interface.
 
 The retired EE1 and EE3 vocabulary source files, parsers, imports and page renderers
-are deleted. Existing database rows are deactivated and excluded without a
-data-deletion migration, so cards, schedules, reviews and annotations remain intact.
-Phrases still owned by another active task remain available there.
+are deleted. Migration `0083_retire_written_review` removes written response cards
+and writing-only vocabulary and cards. It preserves explicit subject completions,
+private answers, notes and phrases shared with other tasks. Formulation lessons
+and their language references do not create flashcards.
 
 EO Tâche 3 vocabulary is also retired: its navigation, themed collections,
 subject-side vocabulary and vocabulary practice are no longer available.
@@ -1463,8 +1465,12 @@ load its themed banks or provision retired vocabulary cards. Other tasks keep th
 existing vocabulary features.
 
 Each EE and EO task has shared models. EE1 and EE2 have one model per canonical
-subject in `study/content/expression/ee/tache_<n>/responses/`. EE3 uses the
-canonical monthly answer, and EO1 uses `study/content/expression/eo/tache_1/presentation.md`.
+subject in `study/content/expression/ee/tache_<n>/responses/`. Equivalent EE3
+publications share an opinion and progress, but each title and synthesis follows
+the selected month's documents in their published order. The opinion outline
+shows a position, two supported reasons, a qualification and a conclusion.
+The labels are not part of the copied answer.
+EO1 uses `study/content/expression/eo/tache_1/presentation.md`.
 Migration `0096` adopts the reviewed answers once and removes the old writing
 version controls. Later edits are private; imports never publish them.
 

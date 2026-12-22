@@ -7,6 +7,7 @@ from dataclasses import replace
 
 from django.test import SimpleTestCase, TestCase
 from django.utils import timezone
+from django.utils.html import escape
 
 from study.catalogue import loader as content
 from study.management.commands.import_content import Command
@@ -31,7 +32,7 @@ from .test_ee_tache_three_memory_translations import AnnotationRootText
 
 
 SOURCE_TITLE_DIGEST = (
-    "a2781705f5f1d8c041109e00d0acfa65cd9e568c5c9a353e63ad7ff88d4b11c1"
+    "da6acb7c799fe3b44ba735800a3154580a042d472bfeb1298376266f646cf780"
 )
 
 
@@ -166,37 +167,34 @@ class EeTacheThreeTitlePageTests(TestCase):
         return parser.roots[keys[0]]
 
     def test_title_is_in_the_answer_and_copy_including_for_an_equivalent_subject(self):
+        sources = {
+            row.content_key: row
+            for month in self.months
+            for row in month.combinaisons
+        }
         for key in (
             self.prompt.content_key,
             self.prompt.response.prompts.filter(is_canonical=False).first().content_key,
+            "ee-tache3:mai:combinaison-4",
             "ee-tache3:janvier:combinaison-4",
         ):
             with self.subTest(key=key):
                 prompt = Prompt.objects.get(content_key=key)
                 page = self.client.get(prompt_detail_url(prompt))
                 self.assertEqual(page.status_code, 200)
-                row = prompt.response
-                answer = "\n\n".join((row.reformulation, row.position, row.position_claire))
+                row = sources[key]
+                answer = "\n\n".join((row.heading, row.synthese, row.point_de_vue))
                 self.assertEqual(self.copied_answer(page), answer)
                 self.assertContains(
-                    page, f'<h2 class="spine-text">{row.reformulation}</h2>', html=True,
+                    page, f'<h2 class="spine-text">{row.heading}</h2>', html=True,
                 )
                 self.assertContains(page, 'aria-label="Réponse complète"', count=1)
                 self.assertContains(page, '<div class="spine-label">Réponse modèle</div>', html=True)
                 self.assertContains(page, 'class="detail-head detail-head--compact"')
-                self.assertContains(
-                    page,
-                    '<p class="ee-subject-consigne__summary">'
-                    '120–180 mots · Partie 1 : synthèse neutre (40–60) · '
-                    'Partie 2 : point de vue justifié (80–120)</p>',
-                    html=True,
-                )
-                self.assertContains(
-                    page,
-                    f'<p class="ee-subject-consigne__subject"><strong>Sujet :</strong> '
-                    f'{prompt.text}</p>',
-                    html=True,
-                )
+                instruction = escape(content.ee_tache_three_instruction(prompt.text))
+                instruction_html = "<br>".join(instruction.splitlines())
+                self.assertContains(page, f"<p>{instruction_html}</p>", html=True)
+                self.assertNotContains(page, "120–180 mots · Partie 1")
                 rendered = page.content.decode()
                 self.assertLess(
                     rendered.index('class="detail-head detail-head--compact"'),
@@ -218,6 +216,7 @@ class EeTacheThreeTitlePageTests(TestCase):
                     "Position",
                     "Argument 1",
                     "Argument 2",
+                    "Nuance",
                     "Conclusion",
                 ):
                     self.assertContains(

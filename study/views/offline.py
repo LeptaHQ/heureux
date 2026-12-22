@@ -38,6 +38,7 @@ from study.models import (
     PersonalWritingResponse, Prompt, Task,
 )
 from study.navigation.routing import prompt_detail_url, subject_representatives
+from study.notes.anchors import ee_tache_three_position_blocks
 
 from .comprehension import (
     COMPREHENSION_ROUTE_NAMES, _active_simulations, _prepare_comprehension_test,
@@ -301,7 +302,11 @@ def _responses(user, task, slug, audio):
             source = registry.ee_tache_three_sources_by_key().get(prompt.content_key)
             if source is None:
                 raise Http404
-            page.update(prompt=loader.ee_tache_three_instruction(prompt.text), comparison=source[1])
+            page.update(
+                prompt=loader.ee_tache_three_instruction(prompt.text),
+                comparison=source[1],
+                ee_position_blocks=ee_tache_three_position_blocks(value.position_claire),
+            )
         elif eo3:
             model = reviewed_model(response, prompt)
             arguments = annotation_arguments(prompt, value)

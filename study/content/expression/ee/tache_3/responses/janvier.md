@@ -4,7 +4,7 @@
 
 ## Combinaison 1
 
-**Sujet :** L’utilisation Des Distributeurs Automatiques Au Sein Des Établissements Scolaires, Pour ou Contre ?
+**Sujet :** Faut-il installer des distributeurs de boissons dans les lycées ?
 
 ### Distributeurs scolaires : la santé d’abord
 
@@ -12,17 +12,17 @@
 
 Les deux documents abordent l’installation de distributeurs automatiques dans les lycées. Le premier les trouve pratiques et souligne qu’ils peuvent proposer des boissons saines et financer des projets scolaires. En revanche, le second s’y oppose : trop de boissons sucrées favorisent l’obésité et d’autres problèmes de santé.
 
-**Partie 2 — Point de vue personnel (95 mots)**
+**Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, je suis favorable aux distributeurs au lycée, à condition que l’école choisisse des boissons peu sucrées. Tout d’abord, ils permettent aux élèves de boire pendant une courte pause sans quitter l’établissement. C’est pratique quand il y a trop de monde à la cafétéria. De plus, l’argent des ventes peut servir à toute l’école. Par exemple, un lycée peut utiliser une partie des bénéfices pour installer une fontaine à eau près du gymnase. En conclusion, ces machines ont leur place au lycée si elles proposent des boissons saines et financent des projets utiles.
+Pour ma part, je suis favorable aux distributeurs de boissons au lycée, à condition que les élèves puissent y acheter de l’eau à petit prix. Tout d’abord, ces machines permettent de boire pendant une courte pause sans quitter l’établissement. C’est pratique quand il y a la queue à la cafétéria. De plus, les bénéfices peuvent financer des projets scolaires. Par exemple, le lycée pourrait payer le transport de toute une classe pour une sortie au théâtre. Cependant, si les sodas coûtent moins cher que l’eau, les élèves risquent de les préférer. En conclusion, j’installerais ces distributeurs, mais je ferais de l’eau la boisson la moins chère.
 
-**Total : 146 mots (titre compris)**
+**Total : 157 mots (titre compris)**
 
 ---
 
 ## Combinaison 2
 
-**Sujet :** Cuisinier amateur ou cuisinier professionnel ?
+**Sujet :** Peut-on devenir cuisinier professionnel en apprenant seul ?
 
 ### En cuisine, le talent se forme
 
@@ -30,17 +30,17 @@ Pour ma part, je suis favorable aux distributeurs au lycée, à condition que l�
 
 Les deux documents abordent la formation des cuisiniers. Le premier estime que la réussite de recettes ne suffit pas et que la formation et l’expérience sont nécessaires. De son côté, le second présente des cuisiniers autodidactes formés en ligne qui ont connu le succès sur les réseaux sociaux. Il cite aussi une amatrice devenue professionnelle, puis auteure.
 
-**Partie 2 — Point de vue personnel (89 mots)**
+**Partie 2 — Point de vue personnel (102 mots)**
 
-Pour ma part, je pense qu’un amateur peut devenir professionnel, mais le succès sur Internet ne suffit pas. Tout d’abord, il faut qu’il connaisse les règles d’hygiène. Un plat peut être délicieux et rendre un client malade si les aliments sont mal conservés. De plus, travailler dans un restaurant demande de l’organisation. Par exemple, pendant un stage, on apprend à préparer plusieurs plats pour que tous les clients d’une table soient servis ensemble. En conclusion, la passion est un bon début, mais c’est la pratique qui prépare au métier.
+Pour ma part, je pense qu’on peut commencer seul, mais qu’un stage est nécessaire pour devenir cuisinier professionnel. Tout d’abord, on peut s’exercer à son rythme. Par exemple, si mon gâteau est trop sec, je réduis le temps de cuisson au prochain essai. De plus, les vidéos permettent d’apprendre des gestes précis. Je peux revoir au ralenti comment un chef découpe un poisson. Cependant, il faut aussi qu’un cuisinier sache servir vingt clients à la fois, ce qu’on apprend difficilement chez soi. En conclusion, je compléterais ma formation en ligne par un stage dans un restaurant pour apprendre à gérer les commandes.
 
-**Total : 152 mots (titre compris)**
+**Total : 165 mots (titre compris)**
 
 ---
 
 ## Combinaison 3
 
-**Sujet :** Vivre En Colocation : Pour Ou Contre ?
+**Sujet :** La colocation : pour ou contre ?
 
 ### La colocation, un équilibre à construire
 
@@ -48,17 +48,17 @@ Pour ma part, je pense qu’un amateur peut devenir professionnel, mais le succ�
 
 Les deux documents abordent la colocation sous des angles opposés. Le premier souligne ses avantages : réduction des dépenses de logement, rencontres et échanges culturels entre colocataires. En revanche, le second met en garde contre les tensions liées aux personnalités, au partage des tâches et au manque d’intimité, et recommande des règles claires.
 
-**Partie 2 — Point de vue personnel (91 mots)**
+**Partie 2 — Point de vue personnel (102 mots)**
 
-Pour ma part, je recommande la colocation à ceux qui souhaitent faire des économies et partager leur quotidien. Tout d’abord, partager le loyer permet de vivre près de son travail sans dépasser son budget. On dépense ainsi moins d’argent dans les transports. De plus, les colocataires peuvent s’entraider, à condition que chacun fasse sa part. Par exemple, celui qui rentre tôt peut préparer le dîner et l’autre peut faire la vaisselle après le repas. En conclusion, ce que j’apprécie dans la colocation, c’est de pouvoir partager les dépenses et les tâches.
+Pour ma part, je recommande la colocation, à condition que chacun puisse se reposer au calme. Tout d’abord, partager le loyer et les factures réduit les dépenses. Sans colocataire, je n’aurais pas les moyens d’habiter près de mon travail. De plus, quand on arrive dans une nouvelle ville, on se sent moins seul. Par exemple, un colocataire peut nous présenter ses amis et nous faire découvrir le quartier. Cependant, les visites tardives peuvent créer des tensions quand l’un des colocataires se lève tôt. En conclusion, je conseille de vivre en colocation et de s’entendre dès le départ sur les horaires des visites.
 
-**Total : 149 mots (titre compris)**
+**Total : 160 mots (titre compris)**
 
 ---
 
 ## Combinaison 4
 
-**Sujet :** L’aide aux personnes pauvres
+**Sujet :** Comment aider les personnes en situation de précarité ?
 
 ### Aider les plus pauvres : urgence et autonomie
 
@@ -66,17 +66,17 @@ Pour ma part, je recommande la colocation à ceux qui souhaitent faire des écon
 
 Les deux documents abordent l’aide aux personnes pauvres. Le premier présente le don de temps ou d’argent comme un devoir de solidarité, surtout en hiver. De son côté, le second privilégie le bénévolat associatif pour aider les personnes sans abri à retrouver leur autonomie grâce à un logement et à un emploi.
 
-**Partie 2 — Point de vue personnel (92 mots)**
+**Partie 2 — Point de vue personnel (105 mots)**
 
-Pour ma part, je pense qu’il faut aider les personnes sans abri dans l’urgence et dans la durée. Tout d’abord, elles ont besoin d’un endroit sûr pour dormir. Après une nuit au chaud, il est plus facile de reprendre ses recherches de logement. De plus, un bénévole peut les aider dans leurs démarches. Par exemple, il peut accompagner une personne à la mairie pour l’aider à remplir une demande de logement. En conclusion, je soutiens les associations qui offrent un abri pour la nuit et une aide pour trouver un logement stable.
+Pour ma part, je soutiens les associations qui nourrissent les personnes sans abri et les aident à retrouver un emploi. Tout d’abord, elles peuvent agir sans attendre. Grâce aux dons, elles servent un repas chaud à quelqu’un qui n’a rien mangé depuis la veille. De plus, leurs bénévoles peuvent préparer les candidats à un entretien. Par exemple, en jouant le rôle du recruteur, un bénévole aide la personne à présenter son expérience. Cependant, il est difficile de se présenter à un entretien quand on ne sait pas où dormir. En conclusion, je donnerais la priorité aux repas et à l’hébergement, sans négliger la recherche d’emploi.
 
-**Total : 151 mots (titre compris)**
+**Total : 164 mots (titre compris)**
 
 ---
 
 ## Combinaison 5
 
-**Sujet :** Le Livre Papier ou Le Livre Numérique ?
+**Sujet :** Livre papier ou livre numérique : lequel choisir ?
 
 ### Papier et numérique : lire à sa façon
 
@@ -84,17 +84,17 @@ Pour ma part, je pense qu’il faut aider les personnes sans abri dans l’urgen
 
 Les deux documents abordent le choix entre le livre numérique et le livre papier. Le premier apprécie les économies de papier et d’argent ainsi que la possibilité d’agrandir les lettres. De son côté, le second évoque le plaisir d’offrir ou de prêter un livre et les difficultés de certains lecteurs avec l’informatique.
 
-**Partie 2 — Point de vue personnel (90 mots)**
+**Partie 2 — Point de vue personnel (102 mots)**
 
-Pour ma part, je pense que le livre numérique et le livre papier se complètent. Tout d’abord, la liseuse permet de lire plus facilement quand on a des problèmes de vue. Il suffit d’agrandir les lettres pour continuer à lire son roman. De plus, un livre papier peut avoir une valeur personnelle. Par exemple, quand je relis un livre offert par ma grand-mère, je retrouve le petit mot qu’elle a écrit pour moi. En conclusion, je souhaite qu’on puisse profiter du numérique sans perdre le plaisir d’offrir un livre papier.
+Pour ma part, je pense que le livre papier et le livre numérique se complètent. Tout d’abord, la liseuse permet d’agrandir les caractères. Ma grand-mère peut ainsi lire un roman qu’elle a du mal à déchiffrer sur papier. De plus, un livre imprimé se prête facilement. Par exemple, je peux passer mon roman préféré à un ami sans qu’il ait besoin d’une liseuse. Cependant, l’achat d’une liseuse peut coûter cher à quelqu’un qui ne lit que deux ou trois livres par an. En conclusion, je choisirais la liseuse pour lire tous les jours et le papier pour les livres que j’aime prêter.
 
-**Total : 149 mots (titre compris)**
+**Total : 161 mots (titre compris)**
 
 ---
 
 ## Combinaison 6
 
-**Sujet :** L’Utilisation du Plastique, Pour ou Contre
+**Sujet :** Faut-il renoncer au plastique ?
 
 ### Le plastique : réduire sans compromettre les usages essentiels
 
@@ -102,17 +102,17 @@ Pour ma part, je pense que le livre numérique et le livre papier se complètent
 
 Les deux documents abordent l’utilisation du plastique. Le premier défend un usage limité et responsable du plastique dans l’alimentation et la médecine, tout en recommandant le recyclage. En revanche, le second milite pour son abandon en raison de la pollution des océans et des dégâts irréversibles causés aux écosystèmes. Il signale aussi des risques pour la santé publique.
 
-**Partie 2 — Point de vue personnel (88 mots)**
+**Partie 2 — Point de vue personnel (104 mots)**
 
-Pour ma part, je préfère réduire l’utilisation du plastique plutôt que de l’interdire partout. Tout d’abord, on peut éviter beaucoup de déchets en utilisant plusieurs fois le même emballage. Par exemple, au supermarché, on peut remplir sa bouteille de lessive au lieu d’en acheter une nouvelle. De plus, une interdiction totale risque de poser des problèmes dans les hôpitaux. Certains emballages en plastique protègent les instruments contre les microbes jusqu’au moment des soins. En conclusion, je supprimerais les emballages inutiles, mais je garderais ceux qui protègent les patients.
+Pour ma part, je suis favorable à la réduction du plastique, à condition qu’on puisse le remplacer sans danger. Tout d’abord, réutiliser les mêmes sacs réduit les déchets. Depuis que j’emporte mon panier au marché, je ne jette plus de sacs en rentrant. De plus, on fait des économies. Par exemple, au lieu d’acheter une bouteille d’eau chaque midi, je remplis ma gourde au bureau. Cependant, certains emballages médicaux protègent le matériel contre la contamination. Les supprimer sans solution aussi sûre pourrait exposer les patients à des infections. En conclusion, je remplacerais les objets jetables du quotidien, mais je garderais les emballages médicaux indispensables.
 
-**Total : 154 mots (titre compris)**
+**Total : 170 mots (titre compris)**
 
 ---
 
 ## Combinaison 7
 
-**Sujet :** Rôle de la télévision dans l’éducation des enfants.
+**Sujet :** Quel rôle la télévision peut-elle jouer dans l’éducation des enfants ?
 
 ### La télévision et les enfants : un outil à encadrer
 
@@ -120,35 +120,35 @@ Pour ma part, je préfère réduire l’utilisation du plastique plutôt que de 
 
 Les deux documents abordent le rôle éducatif de la télévision. Le premier souligne qu’elle rend l’information et la culture accessibles à tous et sensibilise le public aux enjeux sociaux. En revanche, le second met en garde contre les stéréotypes et le temps pris sur la lecture, le sport ou les échanges avec les autres.
 
-**Partie 2 — Point de vue personnel (94 mots)**
+**Partie 2 — Point de vue personnel (98 mots)**
 
-Pour ma part, je trouve la télévision utile si les parents prennent le temps de discuter avec leurs enfants. Tout d’abord, les images permettent de mieux comprendre ce qu’on apprend à l’école. Il est parfois plus facile de suivre une expérience à l’écran que de lire une longue explication. De plus, les discussions en famille aident à remettre en question certains clichés. Par exemple, après un dessin animé, un parent peut demander pourquoi seuls les garçons jouent au football. En conclusion, je préfère les émissions qui donnent envie d’apprendre et de poser des questions.
+Pour ma part, je pense que la télévision peut aider les enfants à apprendre, à condition qu’un adulte puisse en discuter avec eux. Tout d’abord, les images permettent de mieux comprendre une leçon. Par exemple, un enfant peut voir comment une chenille se transforme en papillon. De plus, les enfants enrichissent leur vocabulaire. En racontant cette transformation à leurs parents, ils réutilisent des mots comme « chenille » et « chrysalide ». Cependant, s’ils regardent plusieurs émissions de suite, ils ont moins de temps pour jouer. En conclusion, je choisirais une émission courte et je prendrais le temps d’en parler avec eux.
 
-**Total : 157 mots (titre compris)**
+**Total : 161 mots (titre compris)**
 
 ---
 
 ## Combinaison 8
 
-**Sujet :** Livraison des repas au bureau : pour ou contre ?
+**Sujet :** Se faire livrer son déjeuner au bureau : pour ou contre ?
 
-### La livraison au bureau : pratique, mais sans sacrifier la pause
+### La livraison au bureau : pratique, mais pas devant l’écran
 
 **Partie 1 — Synthèse (48 mots)**
 
 Les deux documents abordent la livraison de repas au bureau. Le premier apprécie le temps gagné, le choix entre plusieurs restaurants et le service disponible à toute heure. En revanche, le second dénonce la pollution des véhicules de livraison et l’isolement social lié à ce mode de consommation.
 
-**Partie 2 — Point de vue personnel (92 mots)**
+**Partie 2 — Point de vue personnel (100 mots)**
 
-Pour ma part, je trouve la livraison au bureau pratique quand on commande à plusieurs. Tout d’abord, on gagne du temps pendant la pause de midi. Au lieu de faire la queue au restaurant, on peut sortir prendre l’air et déjeuner tranquillement. De plus, une commande groupée permet de limiter les déplacements des livreurs. Par exemple, cinq collègues peuvent choisir des plats différents dans le même restaurant et demander une seule livraison. En conclusion, je préfère commander à plusieurs pour limiter les trajets et profiter d’une vraie pause loin de mon écran.
+Pour ma part, je suis favorable à la livraison au bureau, à condition que l’équipe prenne une vraie pause pour déjeuner. Tout d’abord, on gagne du temps, car on évite le trajet jusqu’au restaurant. On peut ainsi déjeuner sans se presser. De plus, en commandant ensemble dans le même restaurant, on partage les frais. Par exemple, une livraison à huit euros ne coûte que deux euros par personne si on est quatre. Cependant, si chacun mange devant son ordinateur, on perd l’occasion de discuter entre collègues. En conclusion, je commanderais avec mes collègues, puis nous mangerions ensemble loin des écrans.
 
-**Total : 150 mots (titre compris)**
+**Total : 157 mots (titre compris)**
 
 ---
 
 ## Combinaison 9
 
-**Sujet :** Les cours de langues en ligne
+**Sujet :** Peut-on apprendre une langue efficacement en ligne ?
 
 ### Langues en ligne : apprendre sans s’isoler
 
@@ -156,35 +156,35 @@ Pour ma part, je trouve la livraison au bureau pratique quand on commande à plu
 
 Les deux documents abordent l’apprentissage des langues en ligne. Le premier souligne ses avantages : cours disponibles en permanence, liberté d’organisation, absence de déplacement et économies. De son côté, le second rappelle qu’une bonne connexion, un équipement adapté et une grande autonomie sont nécessaires, sans quoi l’apprenant risque de se décourager et d’abandonner.
 
-**Partie 2 — Point de vue personnel (93 mots)**
+**Partie 2 — Point de vue personnel (104 mots)**
 
-Pour ma part, je recommande les cours de langue en ligne si on a une bonne connexion et un professeur disponible. Tout d’abord, chacun peut choisir ses horaires. Même après une longue journée de travail, on peut revoir une leçon chez soi sans se déplacer. De plus, les conseils du professeur aident à garder confiance quand on fait des erreurs. Par exemple, après avoir répété son exposé avec lui en vidéo, une élève ose le présenter en français. En conclusion, je souhaite que les cours en ligne associent travail personnel et échanges réguliers.
+Pour ma part, les cours de langue en ligne sont efficaces, à condition que les élèves puissent parler régulièrement avec un professeur. Tout d’abord, on peut étudier à son rythme. Par exemple, je peux revoir une vidéo en français jusqu’à ce que je comprenne le dialogue sans sous-titres. De plus, les conseils d’un professeur m’encouragent à continuer. Quand il me montre comment placer mes lèvres, j’arrive enfin à prononcer le « u » de « rue ». Cependant, si la connexion se coupe souvent, il devient difficile de suivre une conversation. En conclusion, je recommande d’alterner les exercices et les échanges en direct si la connexion le permet.
 
-**Total : 151 mots (titre compris)**
+**Total : 162 mots (titre compris)**
 
 ---
 
 ## Combinaison 10
 
-**Sujet :** L'impact du plastique : entre pollution et utilité
+**Sujet :** Faut-il réserver le plastique aux usages indispensables ?
 
 ### Le plastique, à réserver à l’essentiel
 
-**Partie 1 — Synthèse (56 mots)**
+**Partie 1 — Synthèse (54 mots)**
 
-Les deux documents abordent l'usage du plastique. Le premier dénonce la pollution des océans, où les déchets menacent la faune marine et peuvent remonter dans la chaîne alimentaire. En revanche, le second souligne son utilité médicale : des dispositifs comme les seringues, les cathéters et les pansements aident à prévenir les infections et à sauver des vies.
+Les deux documents abordent l’usage du plastique. Le premier dénonce la pollution des océans, où les déchets menacent la faune marine et peuvent remonter dans la chaîne alimentaire. En revanche, le second souligne son utilité médicale : des dispositifs comme les seringues et les pansements aident à prévenir les infections et à sauver des vies.
 
-**Partie 2 — Point de vue personnel (99 mots)**
+**Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, il faut que nous réduisions les déchets en plastique sans mettre la santé des patients en danger. Tout d’abord, le matériel médical à usage unique aide à éviter les infections. Par exemple, le personnel utilise une seringue neuve pour chaque patient afin de ne pas transmettre de microbes. De plus, moins on utilise d’emballages, moins on risque d’en retrouver dans les océans. Grâce à la vente en vrac, on réutilise ses propres contenants au lieu de jeter un emballage à chaque achat. En conclusion, gardons le plastique indispensable aux soins et réduisons les emballages du quotidien.
+Pour ma part, il faut que le plastique soit réservé aux usages sans alternative fiable. Tout d’abord, on peut réduire les déchets à la source. En achetant mon riz en vrac, je remplis toujours le même bocal au lieu de jeter un sachet par semaine. De plus, le plastique reste utile pour certains soins. Par exemple, une seringue stérile à usage unique limite le risque de transmettre une infection. Cependant, tous les objets en plastique d’un hôpital ne sont pas indispensables. À la cafétéria, des tasses lavables peuvent remplacer les gobelets jetables. En conclusion, je garderais le plastique pour les soins, pas pour les emballages superflus.
 
-**Total : 161 mots (titre compris)**
+**Total : 166 mots (titre compris)**
 
 ---
 
 ## Combinaison 12
 
-**Sujet :** Manger à l’Extérieur ou Chez Soi ?
+**Sujet :** Vaut-il mieux manger au restaurant ou chez soi ?
 
 ### Manger dehors ou chez soi : plaisir et maîtrise
 
@@ -192,17 +192,17 @@ Pour ma part, il faut que nous réduisions les déchets en plastique sans mettre
 
 Les deux documents abordent le choix entre manger au restaurant et chez soi. Le premier valorise la souplesse et la convivialité des sorties entre amis. En revanche, le second souligne que les repas maison coûtent moins cher aux familles et permettent de mieux contrôler ce que l’on mange.
 
-**Partie 2 — Point de vue personnel (92 mots)**
+**Partie 2 — Point de vue personnel (93 mots)**
 
-Pour ma part, je préfère manger chez moi au quotidien, sans renoncer aux sorties entre amis. Tout d’abord, préparer plusieurs repas à la fois me permet de faire des économies. Par exemple, pour le prix d’un déjeuner au restaurant, je peux préparer mes repas de midi pour trois jours. De plus, à la maison, je sais ce que je mets dans mon assiette. Je peux donc choisir la quantité de sel, de sucre et de matières grasses. En conclusion, je cuisine pour mieux manger et je réserve le restaurant aux occasions spéciales.
+Pour ma part, je préfère manger chez moi au quotidien et réserver le restaurant aux occasions particulières. Tout d’abord, cuisiner revient souvent moins cher. Par exemple, avec un poulet rôti, je peux préparer le dîner et les sandwichs du lendemain. De plus, je choisis les ingrédients. Je peux ainsi préparer une sauce moins salée que celle du restaurant. Cependant, quand je reçois dix amis, je passe parfois plus de temps en cuisine qu’avec eux. En conclusion, je cuisinerais en semaine, sans renoncer au plaisir de fêter un anniversaire au restaurant avec mes amis.
 
-**Total : 148 mots (titre compris)**
+**Total : 149 mots (titre compris)**
 
 ---
 
 ## Combinaison 16
 
-**Sujet :** L’aide aux personnes pauvres
+**Sujet :** Aide aux plus démunis : faut-il privilégier les dons ou le bénévolat ?
 
 ### Aider aujourd’hui, accompagner dans la durée
 
@@ -210,17 +210,17 @@ Pour ma part, je préfère manger chez moi au quotidien, sans renoncer aux sorti
 
 Les deux documents abordent l’aide aux personnes dans le besoin. Le premier défend le don ponctuel d’argent ou de temps, surtout en hiver, comme un geste accessible à tous. En revanche, le second juge les dons d’argent inutiles et préfère aider les personnes sans abri à trouver un emploi et un logement grâce au bénévolat.
 
-**Partie 2 — Point de vue personnel (92 mots)**
+**Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, je pense qu’un don d’argent est utile, mais qu’il ne remplace pas le bénévolat. Tout d’abord, un don permet de répondre à un besoin immédiat. Par exemple, une personne qui cherche du travail peut acheter un billet de bus pour se rendre à un entretien. De plus, un bénévole peut l’aider à trouver un emploi. En préparant l’entretien avec elle, il lui donne l’occasion de s’entraîner et de prendre confiance. En conclusion, il faut que les dons et le bénévolat se complètent pour aider chacun à retrouver son autonomie.
+Pour ma part, je pense que le bénévolat régulier est le meilleur moyen d’aider une personne à retrouver son autonomie. Tout d’abord, il faut du temps pour qu’une personne se sente en confiance. Après plusieurs rencontres, elle ose dire qu’elle risque de perdre son logement. De plus, on peut l’accompagner dans ses démarches. Par exemple, un bénévole peut l’aider à remplir une demande de logement, puis à fournir les justificatifs manquants. Cependant, quand une famille n’a plus de quoi manger, un don peut financer ses courses dès le soir même. En conclusion, je privilégierais le bénévolat régulier et je garderais les dons d’argent pour les urgences.
 
-**Total : 153 mots (titre compris)**
+**Total : 167 mots (titre compris)**
 
 ---
 
 ## Combinaison 17
 
-**Sujet :** Les interdictions de circulation en zones urbaines : avantages et défis
+**Sujet :** Faut-il interdire les voitures en centre-ville ?
 
 ### Moins de voitures, davantage d’alternatives
 
@@ -228,17 +228,17 @@ Pour ma part, je pense qu’un don d’argent est utile, mais qu’il ne remplac
 
 Les deux documents abordent l’interdiction des voitures en zone urbaine. Le premier cite Oslo, où cette mesure doit réduire les accidents, la dépendance au pétrole et la pollution de l’air. De son côté, le second avertit que la transition nécessite des stationnements, des transports en commun et des autorisations adaptées à certains métiers.
 
-**Partie 2 — Point de vue personnel (96 mots)**
+**Partie 2 — Point de vue personnel (98 mots)**
 
-Pour ma part, je suis favorable aux rues sans voitures, à condition de prévoir d’autres moyens de transport. Tout d’abord, réduire la circulation améliore la qualité de l’air. Quand moins de voitures passent devant les écoles, les enfants respirent moins de gaz d’échappement. De plus, sans autre solution, certains habitants auront du mal à se rendre au travail. Par exemple, la ville peut prévoir plus de bus et autoriser l’accès aux livreurs, aux policiers et aux services d’urgence. En conclusion, avant de fermer une rue aux voitures, il faut que les habitants puissent se déplacer autrement.
+Pour ma part, je suis favorable à l’interdiction des voitures en centre-ville, à condition que les habitants puissent s’y rendre en bus. Tout d’abord, réduire la circulation améliore la qualité de l’air. Les piétons respirent ainsi moins de gaz d’échappement. De plus, les trajets à pied deviennent plus sûrs. Par exemple, devant l’école, les enfants peuvent rejoindre leurs parents sans passer entre les voitures. Cependant, il faut laisser l’accès aux livreurs, aux policiers et aux services d’urgence. En conclusion, avant de fermer le centre aux voitures, il faut que la ville prévoie des bus et des autorisations spéciales.
 
-**Total : 154 mots (titre compris)**
+**Total : 156 mots (titre compris)**
 
 ---
 
 ## Combinaison 18
 
-**Sujet :** Menus sans viande à la cantine scolaire
+**Sujet :** Faut-il proposer des menus sans viande à la cantine scolaire ?
 
 ### À la cantine, varier les protéines
 
@@ -246,17 +246,17 @@ Pour ma part, je suis favorable aux rues sans voitures, à condition de prévoir
 
 Les deux documents abordent les menus sans viande à la cantine scolaire. Le premier soutient cette mesure pour des raisons de santé et de coût, et indique qu’elle plaît globalement aux familles. En revanche, le second souligne que supprimer la viande pénalise les producteurs et les enfants qui en mangent rarement chez eux. Beaucoup d’élèves la préfèrent au soja.
 
-**Partie 2 — Point de vue personnel (92 mots)**
+**Partie 2 — Point de vue personnel (100 mots)**
 
-Pour ma part, je suis favorable à deux repas sans viande par semaine, à condition qu’ils soient équilibrés. Tout d’abord, les enfants découvrent d’autres sources de protéines. Par exemple, la cantine peut proposer un curry de lentilles avec du riz et des légumes. De plus, servir de la viande les autres jours permet de soutenir les éleveurs locaux. Grâce aux commandes régulières de la cantine, ils savent quelle quantité ils pourront vendre. En conclusion, je préfère varier les menus pour bien nourrir les enfants tout en soutenant les producteurs de la région.
+Pour ma part, je suis favorable à deux repas sans viande par semaine, à condition qu’ils soient équilibrés. Tout d’abord, les enfants découvrent d’autres sources de protéines. Dans un couscous, ils peuvent goûter des pois chiches à la place du poulet. De plus, les repas sans viande peuvent coûter moins cher. Par exemple, la cantine pourrait remplacer le bœuf par des lentilles et proposer un fruit frais avec les économies réalisées. Cependant, certains enfants mangent rarement de la viande chez eux et comptent sur la cantine pour en avoir. En conclusion, je varierais les menus sans supprimer complètement la viande.
 
-**Total : 157 mots (titre compris)**
+**Total : 165 mots (titre compris)**
 
 ---
 
 ## Combinaison 19
 
-**Sujet :** Les Vols à Bas Prix
+**Sujet :** Les vols à bas prix : une bonne affaire ?
 
 ### Voyager moins cher, sans négliger la sécurité
 
@@ -264,10 +264,10 @@ Pour ma part, je suis favorable à deux repas sans viande par semaine, à condit
 
 Les deux documents abordent les compagnies aériennes à bas prix. Le premier apprécie leurs tarifs avantageux, parfois inférieurs à ceux du train ou de la voiture, malgré l’absence de services à bord. Il les déconseille pour les longs trajets. En revanche, le second critique l’inconfort et les conditions de travail. Il s’inquiète de la sécurité des avions vieillissants.
 
-**Partie 2 — Point de vue personnel (96 mots)**
+**Partie 2 — Point de vue personnel (108 mots)**
 
-Pour ma part, je choisirais un vol à bas prix pour un trajet court si les normes de sécurité sont respectées. Tout d’abord, j’accepte un peu moins de confort pour payer moins cher. Je peux passer deux heures sans repas à bord. De plus, il vaut mieux comparer les prix, car les frais de bagage peuvent augmenter la facture. Par exemple, avec une valise, un aller-retour à bas prix vers l’Espagne peut coûter plus cher qu’un billet classique. En conclusion, je veux économiser, mais il faut que la sécurité soit garantie quel que soit le tarif.
+Pour ma part, je pense qu’un vol à bas prix est une bonne affaire pour un trajet court, à condition que la sécurité soit garantie. Tout d’abord, ces tarifs rendent les voyages accessibles aux petits budgets. Un étudiant peut ainsi rentrer voir sa famille plus souvent. De plus, on peut éviter de payer des services inutiles. Par exemple, pour une heure de vol, je me passe facilement d’un repas à bord. Cependant, les frais de bagage peuvent augmenter la facture. Avec une valise, un aller-retour à bas prix vers l’Espagne peut coûter plus cher qu’un billet classique. En conclusion, avant de réserver, je comparerais les prix, bagages compris.
 
-**Total : 161 mots (titre compris)**
+**Total : 173 mots (titre compris)**
 
 ---

@@ -142,7 +142,7 @@ JUSTIFIED_LANGUAGE_INFLECTIONS = {
     (
         "reporting",
         "souligner",
-        "Le premier souligne qu’elle rend l’information et la culture accessibles à tous et sensibilise le public aux enjeux sociaux.",
+        "Le premier souligne la variété des menus, le respect des règles d’hygiène et la liberté du client de composer un repas équilibré.",
     ): "souligne",
     (
         "reporting",
@@ -157,7 +157,7 @@ JUSTIFIED_LANGUAGE_INFLECTIONS = {
     (
         "reporting",
         "ajouter",
-        "De son côté, le second ajoute une baisse de l’absentéisme et une meilleure fidélisation des salariés, tout en exigeant une organisation efficace de l’entreprise.",
+        "De son côté, le second ajoute que les entreprises pourraient réduire l’absentéisme et fidéliser leurs salariés, à condition de bien s’organiser.",
     ): "ajoute",
     (
         "reporting",
@@ -243,15 +243,27 @@ class EeFormulationsContentTests(SimpleTestCase):
                     self.assertGreaterEqual(len(entry.example.split()), 8)
                     self.assertTrue(entry.example.endswith((".", "!", "?")))
 
+    def test_reused_model_excerpts_keep_the_same_translation(self):
+        translations = {}
+        for entry in self.catalog.entries:
+            for example in entry.examples:
+                key = (example.source_key, example.source_field, example.french)
+                with self.subTest(slug=entry.slug, source=example.source_key):
+                    self.assertEqual(example.english, translations.setdefault(key, example.english))
+
     def test_grammar_examples_demonstrate_the_named_construction(self):
         by_slug = {entry.slug: entry for entry in self.catalog.entries}
         markers = {
+            "synthese-contraste-fidele": r"\ble premier .+\. en revanche, le second ",
+            "avis-favorable-condition": r"^pour ma part, je suis favorable .+, à condition qu(?:e |['’])",
             "avis-priorite-normative": "il faut que",
-            "concession-bien-que": "bien que",
+            "concession-bien-que": r"\bbien qu(?:e |['’])",
             "concession-malgre-nom": "malgré",
             "concession-sans-renoncer": "sans renoncer",
+            "concession-limite-concrete": r"^cependant, .+ en conclusion, ",
             "condition-subjonctif": r"à condition qu(?:e |['’])",
-            "condition-si-present": " si ",
+            "condition-si-present": r"\bs(?:i |['’]ils?\b)",
+            "consequence-ainsi": r"\bainsi\b",
         }
         for slug, marker in markers.items():
             for example in by_slug[slug].examples:
@@ -270,7 +282,6 @@ class EeFormulationsContentTests(SimpleTestCase):
             "avis-position-claire",
             "avis-favorable-condition",
             "opposition-reelle",
-            "concession-bien-que",
             "condition-subjonctif",
             "argument-premiere-raison",
             "argument-deuxieme-raison",
@@ -278,6 +289,7 @@ class EeFormulationsContentTests(SimpleTestCase):
             "exemple-acteur-action",
             "exemple-hypothetique",
             "consequence-ainsi",
+            "concession-limite-concrete",
             "conclusion-position-condition",
         ])
 
@@ -535,18 +547,22 @@ class EeFormulationsContentTests(SimpleTestCase):
             },
         )
 
-    def test_source_defects_have_explicit_provenance(self):
+    def test_repaired_pairs_teach_the_comparison_and_nuance_instead_of_source_defects(self):
         by_slug = {entry.slug: entry for entry in self.catalog.entries}
         self.assertEqual(
-            by_slug["synthese-document-absent"].source_key,
+            by_slug["synthese-recommandations"].source_key,
             "ee-tache3:juin:combinaison-2",
         )
         self.assertEqual(
-            by_slug["synthese-doublon-source"].source_key,
+            by_slug["concession-limite-concrete"].source_key,
+            "ee-tache3:juillet:combinaison-9",
+        )
+        self.assertIn(
             "ee-tache3:mai:combinaison-3-bis",
+            {example.source_key for example in by_slug["concession-limite-concrete"].examples},
         )
         self.assertEqual(
-            by_slug["synthese-texte-hors-sujet"].source_key,
+            by_slug["synthese-parole-rapportee"].source_key,
             "ee-tache3:decembre:combinaison-10",
         )
         self.assertEqual(

@@ -44,6 +44,18 @@ class EE3SimulationTests(TestCase):
         attempt = WritingSimulationAttempt.objects.get(user=self.user)
         return attempt, reverse("study:ee3_simulation_attempt", args=[attempt.pk])
 
+    def test_document_adaptation_note_stays_with_the_frozen_pair(self):
+        source = next(
+            source for _, source in catalogue.ee_tache_three_sources_by_key().values()
+            if source.has_usable_documents and source.source_note
+        )
+        self.prompt = self.make_prompt(self.prompt.theme, source)
+        setup = self.client.get(reverse("study:ee3_simulation", query={"sujet_id": self.prompt.pk}))
+        self.assertContains(setup, source.source_note)
+        attempt, url = self.start()
+        self.assertEqual(attempt.snapshot["source_note"], source.source_note)
+        self.assertContains(self.client.get(url), source.source_note)
+
     @override_settings(EE3_SIMULATION_MINUTES=30, GROQ_API_KEY="fixture-groq-key")
     def test_selected_sources_and_each_section_are_frozen_submitted_and_graded(self):
         picker = self.client.get(reverse("study:ee3_subject_picker"))

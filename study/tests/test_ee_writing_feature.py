@@ -343,7 +343,7 @@ class EeTacheThreeUnifiedResponseTests(SimpleTestCase):
                     120,
                 )
 
-    def test_source_defects_are_exposed_without_inventing_a_second_view(self):
+    def test_adapted_pairs_support_the_model_without_erasing_the_original_defect(self):
         responses = {
             response.content_key: response
             for response in content.parse_ee_tache_three_responses()
@@ -355,17 +355,16 @@ class EeTacheThreeUnifiedResponseTests(SimpleTestCase):
         }
 
         self.assertIn(
-            "Les deux documents publiés sont identiques",
+            "améliorer la concentration, la mémoire et la précision des gestes",
             responses["ee-tache3:mai:combinaison-3-bis"].position,
         )
         self.assertIn(
-            "Un seul document traite réellement",
+            "une tenue commune réduit la pression des marques",
             responses["ee-tache3:decembre:combinaison-10"].position,
         )
         self.assertEqual(
             prompts["ee-tache3:avril:combinaison-11"].text,
-            "Les effets des jeux vidéo (sur le cerveau et le comportement "
-            "des enfants)",
+            "Quels effets les jeux vidéo ont-ils sur les adultes et les enfants ?",
         )
         invalid = next(
             combinaison
@@ -375,7 +374,8 @@ class EeTacheThreeUnifiedResponseTests(SimpleTestCase):
             == "ee-tache3:decembre:combinaison-10"
         )
         self.assertTrue(invalid.document1_invalid)
-        self.assertEqual(invalid.document1, "")
+        self.assertIn("les élèves comparent moins les marques", invalid.document1)
+        self.assertIn("hors sujet", invalid.source_note)
 
 
 

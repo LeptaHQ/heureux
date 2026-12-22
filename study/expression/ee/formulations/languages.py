@@ -127,8 +127,8 @@ REPORTING_LANGUAGE = (
     _item(
         "souligner",
         "to emphasize",
-        "Le premier souligne qu’elle rend l’information et la culture accessibles à tous et sensibilise le public aux enjeux sociaux.",
-        _source("janvier", "7", "position"),
+        "Le premier souligne la variété des menus, le respect des règles d’hygiène et la liberté du client de composer un repas équilibré.",
+        _source("aout", "8", "position"),
     ),
     _item(
         "indiquer",
@@ -145,7 +145,7 @@ REPORTING_LANGUAGE = (
     _item(
         "ajouter",
         "to add",
-        "De son côté, le second ajoute une baisse de l’absentéisme et une meilleure fidélisation des salariés, tout en exigeant une organisation efficace de l’entreprise.",
+        "De son côté, le second ajoute que les entreprises pourraient réduire l’absentéisme et fidéliser leurs salariés, à condition de bien s’organiser.",
         _source("avril", "10", "position"),
     ),
     _item(

@@ -3285,7 +3285,7 @@ def response_detail(request, part_slug, task_slug, prompt_id):
     ee_combination_label = ""
     ee_source_month = None
     ee_equivalent_subjects = []
-    ee_source_warnings = []
+    ee_source_note = ""
     ee3_simulation_url = ""
     ee_subject_instruction = ""
     ee_subject_copy_text = ""
@@ -3331,39 +3331,16 @@ def response_detail(request, part_slug, task_slug, prompt_id):
         source_documents_html = content_module._ee_tache_three_documents_html(
             (source.document1, source.document2)
         )
-        if source.document1_invalid:
-            ee_source_warnings.append(
-                "Le premier document est invalide dans la source et a été "
-                "retiré ; la réponse s’appuie uniquement sur le document valide."
-            )
-        if source.document2_missing:
-            ee_source_warnings.append(
-                "La source publique ne fournit pas de deuxième document."
-            )
-        if source.documents_identical:
-            ee_source_warnings.append(
-                "La source publique a publié deux documents identiques."
-            )
+        ee_source_note = source.source_note
         ee_subject_instruction = content_module.ee_tache_three_instruction(
             selected_prompt.text
         )
-        copied_document1 = (
-            source.document1
-            if source.document1
-            else "(document retiré : contenu invalide dans la source publiée)"
-        )
-        copied_document2 = (
-            source.document2
-            if source.document2
-            else "(document non fourni par la source publiée)"
-        )
-        source_note = " ".join(ee_source_warnings)
         ee_subject_copy_text = content_module.ee_exam_subject_packet(
             3,
             selected_prompt.text,
-            document1=copied_document1,
-            document2=copied_document2,
-            source_note=source_note,
+            document1=source.document1,
+            document2=source.document2,
+            source_note=ee_source_note,
         )
         for prompt in prompts:
             if prompt.pk == selected_prompt.pk:
@@ -3404,7 +3381,7 @@ def response_detail(request, part_slug, task_slug, prompt_id):
             "ee_combination_label": ee_combination_label,
             "ee_source_month": ee_source_month,
             "ee_equivalent_subjects": ee_equivalent_subjects,
-            "ee_source_warnings": ee_source_warnings,
+            "ee_source_note": ee_source_note,
             "ee_subject_instruction": ee_subject_instruction,
             "ee_subject_copy_text": ee_subject_copy_text,
             "ee_response_copy_text": ee_response_copy_text,
@@ -3641,11 +3618,7 @@ def edit_response(request, part_slug, task_slug, prompt_id):
         if is_writing_tache_three:
             defaults.update(arguments=[], nuance="", conclusion="")
         highlight_context = (
-            preserve_ee_tache_three_highlights(
-                response,
-                request.user,
-                selected_prompt=selected_prompt,
-            )
+            preserve_ee_tache_three_highlights(response, request.user)
             if is_writing_tache_three
             else preserve_eo3_response_annotations(response, request.user)
         )

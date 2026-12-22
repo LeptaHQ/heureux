@@ -1,7 +1,7 @@
 {% load study_markdown study_links study_speech %}<div class="answer-columns" data-annotation-root data-annotation-source-key="{{ ee_annotation_key }}"{% if ee_annotation_legacy_keys %} data-annotation-legacy-source-keys="{{ ee_annotation_legacy_keys }}"{% endif %}>
-      {% for warning in ee_source_warnings %}
-        <div class="notice">{{ warning }}</div>
-      {% endfor %}
+      {% if ee_source_note %}
+        <div class="notice">{{ ee_source_note }}</div>
+      {% endif %}
       {% if source_documents_html %}
         <section class="card section-card section-card--ee-documents">
           <div class="spine-label">Documents sources</div>
@@ -36,7 +36,6 @@
       {% if response_content.position_claire %}
         <section class="ee-response-part section-card--ee-point-de-vue">
           <div class="spine-label">Partie 2 — Point de vue personnel <span class="spine-count">· {{ response_content.position_claire|french_wordcount }} mots</span></div>
-          {% if ee_position_blocks %}<p class="spine-text ee-position-outline">{% for block in ee_position_blocks %}<span class="ee-position-block" data-outline-label="{{ block.label }}">{{ block.text }}{% if not forloop.last %} {% endif %}</span>{% endfor %}</p>{% else %}<p class="spine-text">{{ response_content.position_claire }}</p>{% endif %}
-        </section>
+          {% include "study/expression/ee/tache_3/partials/point_de_vue.html" %}        </section>
       {% endif %}</div></section>{% endif %}
       </div>

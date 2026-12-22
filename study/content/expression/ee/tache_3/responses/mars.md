@@ -12,11 +12,11 @@
 
 Les deux documents abordent les vêtements de marque chez les jeunes. Le premier les présente comme un moyen d’exprimer sa personnalité et son appartenance à un groupe. En revanche, le second rappelle que les enfants grandissent vite et abîment facilement leurs habits en jouant, ce qui limite leur durée d’usage.
 
-**Partie 2 — Point de vue personnel (100 mots)**
+**Partie 2 — Point de vue personnel (104 mots)**
 
-Pour ma part, j’achèterais parfois un vêtement de marque à mon enfant, à condition qu’il puisse le porter longtemps. Tout d’abord, le laisser choisir lui permet d’exprimer ses goûts. Par exemple, il peut porter le maillot de son équipe préférée. De plus, c’est l’occasion de lui apprendre à gérer un budget. Avec la même somme, il peut acheter ce maillot ou deux tee-shirts sans marque. Cependant, un logo ne garantit pas la qualité. Un pantalon de marque peut se déchirer dès la première chute. En conclusion, je tiendrais compte de ses goûts, mais je vérifierais surtout la solidité du vêtement.
+Pour ma part, j’achèterais parfois un vêtement de marque à mon enfant, à condition qu’il puisse le porter longtemps. Tout d’abord, le laisser choisir lui permet d’exprimer ses goûts. Par exemple, il peut porter le maillot de son équipe préférée. De plus, l’enfant apprend à gérer son budget. Pour la même somme, il peut acheter un maillot de marque ou deux tee-shirts sans marque. Cependant, payer ce maillot deux fois plus cher ne veut pas dire qu’il résistera mieux aux lavages. En conclusion, je tiendrais compte de ses goûts, mais je vérifierais la solidité du tissu avant de payer plus cher pour une marque.
 
-**Total : 157 mots (titre compris)**
+**Total : 161 mots (titre compris)**
 
 ---
 
@@ -48,11 +48,11 @@ Pour ma part, je suis favorable à l’adoption d’un animal, à condition que 
 
 Les deux documents abordent la lecture chez les enfants. Le premier refuse de l’imposer et veut laisser l’enfant choisir ses lectures et le moment de lire. De son côté, le second valorise une pratique régulière qui développe le langage, l’écoute, la concentration et la complicité avec les parents.
 
-**Partie 2 — Point de vue personnel (102 mots)**
+**Partie 2 — Point de vue personnel (109 mots)**
 
-Pour ma part, je préfère donner aux enfants le goût de lire plutôt que de les obliger à finir un livre. Tout d’abord, un enfant lit plus volontiers une histoire qu’il a choisie. S’il aime les enquêtes, il voudra savoir qui a volé le trésor. De plus, lire ensemble facilite la compréhension. Par exemple, un parent peut lire une BD avec son enfant pendant dix minutes, puis lui expliquer les mots difficiles. Cependant, devant un rayon rempli de livres, un enfant peut avoir du mal à choisir. En conclusion, je lui proposerais quelques livres et je le laisserais décider par lequel commencer.
+Pour ma part, je préfère donner aux enfants le goût de lire plutôt que de les obliger à finir un livre. Tout d’abord, un enfant lit plus volontiers une histoire qu’il a choisie. S’il aime les enquêtes, il voudra savoir qui a volé le trésor. De plus, lire ensemble facilite la compréhension. Par exemple, un parent peut lire un roman policier avec son enfant pendant dix minutes, puis l’aider à repérer les indices. Cependant, si on ne prévoit jamais de moment pour lire, le livre risque de rester sur l’étagère. En conclusion, je laisserais l’enfant choisir son livre, mais je réserverais dix minutes chaque soir pour lire avec lui.
 
-**Total : 157 mots (titre compris)**
+**Total : 164 mots (titre compris)**
 
 ---
 
@@ -66,11 +66,11 @@ Pour ma part, je préfère donner aux enfants le goût de lire plutôt que de le
 
 Les deux documents abordent les produits biologiques faits maison. Le premier valorise le contrôle des ingrédients, les économies, la créativité et la réduction des emballages. En revanche, le second souligne le temps de préparation, le coût initial et les risques d’irritation ou de contamination liés aux erreurs de formulation et de conservation.
 
-**Partie 2 — Point de vue personnel (98 mots)**
+**Partie 2 — Point de vue personnel (108 mots)**
 
-Pour ma part, je trouve utile de préparer soi-même des produits d’entretien bio quand la recette est simple. Tout d’abord, réutiliser le même flacon réduit les déchets. Chaque fois que je le remplis, c’est une bouteille en plastique de moins à jeter. De plus, je peux choisir les ingrédients qui me conviennent. Par exemple, je prépare un nettoyant sans parfum pour ma table, car les odeurs fortes me dérangent. Cependant, même un ingrédient naturel peut irriter la peau si on en met trop. En conclusion, je m’en tiens aux produits que je sais préparer et conserver sans risque.
+Pour ma part, je trouve utile de préparer soi-même des produits d’entretien bio quand la recette est simple. Tout d’abord, réutiliser le même flacon réduit les déchets. Chaque fois que je le remplis, c’est une bouteille en plastique de moins à jeter. De plus, je peux choisir les ingrédients qui me conviennent. Par exemple, je prépare un nettoyant sans parfum pour ma table, car les odeurs fortes me dérangent. Cependant, même un nettoyant naturel sans parfum peut irriter la peau si je me trompe dans les quantités. En conclusion, je prépare mon nettoyant seulement si la recette précise les quantités et la durée de conservation. Sinon, je l’achète.
 
-**Total : 159 mots (titre compris)**
+**Total : 169 mots (titre compris)**
 
 ---
 
@@ -84,11 +84,11 @@ Pour ma part, je trouve utile de préparer soi-même des produits d’entretien 
 
 Les deux documents abordent les écoles privées et publiques. Le premier explique le succès du privé par sa réputation, son encadrement et ses classes socialement homogènes. En revanche, le second dénonce des frais qui excluent les familles défavorisées, limitent la mixité sociale et reproduisent les inégalités.
 
-**Partie 2 — Point de vue personnel (107 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je préfère l’école publique, car il faut que tous les enfants aient les mêmes chances. Tout d’abord, une école publique bien financée peut aider les élèves en difficulté. Ils peuvent ainsi revoir leurs leçons avec un professeur sans payer de cours privés. De plus, la mixité sociale aide les élèves à tenir compte des moyens de chacun. Par exemple, pour inclure un camarade sans ordinateur, le groupe peut préparer son exposé à la bibliothèque. Cependant, le suivi proposé dans le privé peut rassurer certains parents. En conclusion, je choisirais l’école publique, à condition que chaque élève puisse y recevoir l’aide dont il a besoin.
+Pour ma part, je préfère l’école publique, car il faut que tous les enfants aient les mêmes chances. Tout d’abord, une école publique bien financée peut aider les élèves en difficulté. Ils peuvent ainsi revoir leurs leçons avec un professeur sans payer de cours privés. De plus, la mixité sociale aide les élèves à tenir compte des moyens de chacun. Par exemple, pour inclure un camarade sans ordinateur, le groupe peut préparer son exposé à la bibliothèque. Cependant, l’entraide ne remplace pas le suivi que certains parents recherchent dans le privé. En conclusion, je choisirais l’école publique, à condition que chaque élève puisse y recevoir l’aide dont il a besoin.
 
-**Total : 162 mots (titre compris)**
+**Total : 165 mots (titre compris)**
 
 ---
 
@@ -102,11 +102,11 @@ Pour ma part, je préfère l’école publique, car il faut que tous les enfants
 
 Les deux documents abordent les devoirs à la maison. Le premier estime qu’ils développent l’autonomie et renforcent le lien familial, mais qu’ils devraient être limités à quinze minutes par soir. En revanche, le second souligne qu’ils peuvent provoquer du stress et de la fatigue et renforcer les inégalités entre les élèves. Il considère que l’autonomie s’acquiert plutôt à l’école.
 
-**Partie 2 — Point de vue personnel (109 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je trouve les devoirs utiles à condition que les enfants puissent les faire seuls en quinze minutes. Tout d’abord, une courte révision aide à retenir ce qu’on a appris en classe. Par exemple, un enfant peut relire trois mots difficiles, fermer son cahier et les écrire de mémoire. De plus, il apprend à s’organiser. En révisant un quart d’heure après le goûter, il garde le reste de la soirée pour jouer. Cependant, face à un exercice nouveau, il risque de rester bloqué si ses parents ne peuvent pas l’aider. En conclusion, je garderais les révisions simples pour la maison et les exercices difficiles pour la classe.
+Pour ma part, je trouve les devoirs utiles à condition que les enfants puissent les faire seuls en quinze minutes. Tout d’abord, une courte révision aide à retenir ce qu’on a appris en classe. Par exemple, un enfant peut relire trois mots difficiles, fermer son cahier et les écrire de mémoire. De plus, il apprend à s’organiser. En révisant un quart d’heure après le goûter, il garde le reste de la soirée pour jouer. Cependant, seul face à un exercice nouveau, il risque de passer ces quinze minutes sans savoir par où commencer. En conclusion, je garderais les révisions simples pour la maison et les exercices difficiles pour la classe.
 
-**Total : 177 mots (titre compris)**
+**Total : 178 mots (titre compris)**
 
 ---
 
@@ -120,11 +120,11 @@ Pour ma part, je trouve les devoirs utiles à condition que les enfants puissent
 
 Les deux documents abordent l’usage des technologies à l’école. Le premier soutient leur utilisation en soulignant leur rôle dans la préparation des élèves à l’avenir ainsi que leurs effets sur l’engagement, la créativité et l’autonomie. En revanche, le second met en garde contre un usage intensif, qui pourrait favoriser une dépendance aux écrans et réduire les interactions humaines.
 
-**Partie 2 — Point de vue personnel (103 mots)**
+**Partie 2 — Point de vue personnel (104 mots)**
 
-Pour ma part, je suis favorable aux outils numériques à l’école, à condition que les élèves puissent aussi échanger avec leur professeur. Tout d’abord, les exercices sur tablette permettent de travailler à son rythme. Ainsi, un élève peut refaire une activité pendant que ses camarades passent à la suivante. De plus, une animation facilite la compréhension. Par exemple, on peut suivre le trajet d’une goutte d’eau de la mer aux nuages. Cependant, un élève peut cocher la bonne réponse au hasard sans savoir comment se forment les nuages. En conclusion, après l’exercice sur tablette, je demanderais à chacun d’expliquer sa réponse à l’oral.
+Pour ma part, je suis favorable aux outils numériques à l’école, à condition que les élèves puissent aussi échanger avec leur professeur. Tout d’abord, les exercices sur tablette permettent à chacun d’avancer à son rythme. Ainsi, pendant une dictée, un élève peut réécouter une phrase sans faire attendre les autres. De plus, la correction est immédiate. Par exemple, l’application peut signaler à l’élève qu’il a écrit « a » au lieu de « à ». Cependant, l’élève peut ajouter l’accent sans comprendre pourquoi. En conclusion, je garderais la dictée sur tablette. Le professeur pourrait ensuite expliquer la règle et demander à l’élève de l’appliquer dans une autre phrase.
 
-**Total : 169 mots (titre compris)**
+**Total : 170 mots (titre compris)**
 
 ---
 
@@ -156,11 +156,11 @@ Pour ma part, je pense qu’un vol à bas prix est une bonne affaire pour un tra
 
 Les deux documents abordent les lieux où faire ses courses. Le premier apprécie le choix, le stationnement et les promotions des supermarchés. En revanche, le second propose de les boycotter pendant un mois pour soutenir les petits commerces. Il promet des produits frais et des échanges avec les voisins.
 
-**Partie 2 — Point de vue personnel (98 mots)**
+**Partie 2 — Point de vue personnel (104 mots)**
 
-Pour ma part, je privilégie les commerces de quartier sans renoncer aux supermarchés. Tout d’abord, faire mes courses près de chez moi me fait gagner du temps. Je peux passer à la boulangerie en rentrant du travail. De plus, mes achats contribuent à maintenir des emplois dans le quartier. Par exemple, grâce aux clients qui viennent chaque matin, le boulanger peut continuer à payer son apprenti. Cependant, pour une famille nombreuse, les promotions du supermarché peuvent faire une vraie différence. En conclusion, j’achèterais le pain et les légumes dans mon quartier et les produits en promotion au supermarché.
+Pour ma part, je privilégie les commerces de quartier sans renoncer aux supermarchés. Tout d’abord, faire mes courses près de chez moi me fait gagner du temps. Je peux passer à la boulangerie en rentrant du travail. De plus, mes achats contribuent à maintenir des emplois dans le quartier. Par exemple, grâce aux clients qui viennent chaque matin, le boulanger peut continuer à payer son apprenti. Cependant, pour une famille qui achète trois baguettes par jour, même une petite différence de prix compte. En conclusion, à prix égal, je choisirais le boulanger du quartier. Pour les grosses courses, je profiterais des promotions du supermarché.
 
-**Total : 154 mots (titre compris)**
+**Total : 160 mots (titre compris)**
 
 ---
 
@@ -174,11 +174,11 @@ Pour ma part, je privilégie les commerces de quartier sans renoncer aux superma
 
 Les deux documents abordent l’autorité des parents. Le premier rapporte le témoignage d’une jeune femme de presque 22 ans que ses parents surveillent encore quand elle sort. De son côté, le second évoque les risques d’un excès d’autorité, mais rappelle que tout accepter ne prépare pas les enfants à respecter les règles de la vie en société.
 
-**Partie 2 — Point de vue personnel (100 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je pense que l’autorité des parents est nécessaire, mais qu’elle doit évoluer avec l’âge. Tout d’abord, les règles apprennent aux enfants à respecter les autres. Par exemple, un enfant accepte plus facilement de baisser la musique si on lui explique que sa sœur dort. De plus, un adolescent gagne en autonomie, car il apprend à organiser son trajet pour rentrer à l’heure convenue. Cependant, une fois majeur, il devrait pouvoir sortir sans recevoir un appel toutes les dix minutes. En conclusion, le plus important est d’expliquer les règles et de laisser progressivement plus de liberté aux enfants.
+Pour ma part, je pense que l’autorité des parents est nécessaire, mais qu’elle doit évoluer avec l’âge. Tout d’abord, les règles apprennent aux enfants à respecter les autres. Par exemple, un enfant accepte plus facilement de baisser la musique si on lui explique que sa sœur dort. De plus, convenir ensemble d’une heure de retour responsabilise l’adolescent, car il doit prévoir quel bus prendre pour rentrer à temps. Cependant, si ses parents l’appellent toutes les dix minutes pour savoir où il est, ils ne lui laissent guère d’autonomie. En conclusion, le plus important est d’expliquer les règles, puis de les assouplir quand le jeune montre qu’on peut lui faire confiance.
 
-**Total : 162 mots (titre compris)**
+**Total : 172 mots (titre compris)**
 
 ---
 
@@ -192,11 +192,11 @@ Pour ma part, je pense que l’autorité des parents est nécessaire, mais qu’
 
 Les deux documents abordent les distributeurs de boissons à l’école. Le premier les présente comme un service pratique qui peut offrir des choix sains et financer des projets scolaires. En revanche, le second craint que les boissons trop sucrées favorisent l’obésité et le diabète chez les élèves.
 
-**Partie 2 — Point de vue personnel (106 mots)**
+**Partie 2 — Point de vue personnel (109 mots)**
 
-Pour ma part, je suis favorable aux distributeurs de boissons au lycée, à condition que les élèves puissent y acheter de l’eau à petit prix. Tout d’abord, ces machines permettent de boire pendant une courte pause sans quitter l’établissement. C’est pratique quand il y a la queue à la cafétéria. De plus, les bénéfices peuvent financer des projets scolaires. Par exemple, le lycée pourrait payer le transport de toute une classe pour une sortie au théâtre. Cependant, si les sodas coûtent moins cher que l’eau, les élèves risquent de les préférer. En conclusion, j’installerais ces distributeurs, mais je ferais de l’eau la boisson la moins chère.
+Pour ma part, je suis favorable aux distributeurs de boissons au lycée, à condition que les élèves puissent y acheter de l’eau et des boissons peu sucrées à des prix abordables. Tout d’abord, ces machines permettent d’acheter à boire pendant une courte pause sans quitter l’établissement, même lorsque la cafétéria est fermée. De plus, les bénéfices peuvent financer des sorties scolaires. Par exemple, le lycée pourrait payer le car pour aller au théâtre. Cependant, si le lycée compte sur la vente de sodas pour payer le car, il risque d’encourager la consommation de boissons trop sucrées. En conclusion, j’installerais des distributeurs sans sodas, quitte à financer moins de sorties.
 
-**Total : 160 mots (titre compris)**
+**Total : 163 mots (titre compris)**
 
 ---
 
@@ -210,11 +210,11 @@ Pour ma part, je suis favorable aux distributeurs de boissons au lycée, à cond
 
 Les deux documents abordent la formation des cuisiniers. Le premier juge la formation et l’expérience indispensables, même quand on réussit ses recettes. De son côté, le second présente des cuisiniers formés en ligne qui se sont fait connaître sur les réseaux sociaux. Il cite aussi une amatrice devenue professionnelle, puis auteure de livres de cuisine.
 
-**Partie 2 — Point de vue personnel (102 mots)**
+**Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, je pense qu’on peut commencer seul, mais qu’un stage est nécessaire pour devenir cuisinier professionnel. Tout d’abord, on peut s’exercer à son rythme. Par exemple, si mon gâteau est trop sec, je réduis le temps de cuisson au prochain essai. De plus, les vidéos permettent d’apprendre des gestes précis. Je peux revoir au ralenti comment un chef découpe un poisson. Cependant, il faut aussi qu’un cuisinier sache servir vingt clients à la fois, ce qu’on apprend difficilement chez soi. En conclusion, je compléterais ma formation en ligne par un stage dans un restaurant pour apprendre à gérer les commandes.
+Pour ma part, je pense qu’on peut commencer seul, mais qu’un stage est nécessaire pour devenir cuisinier professionnel. Tout d’abord, on peut s’exercer à son rythme. Par exemple, si mon poisson est trop sec, je réduis le temps de cuisson au prochain essai. De plus, les vidéos permettent d’apprendre des gestes précis. Je peux revoir au ralenti comment un chef découpe un poisson. Cependant, au restaurant, il faut qu’un cuisinier puisse servir dix filets de poisson à la fois sans en rater la cuisson. En conclusion, je compléterais ma formation en ligne par un stage en cuisine pour apprendre à gérer les commandes en plein service.
 
-**Total : 166 mots (titre compris)**
+**Total : 170 mots (titre compris)**
 
 ---
 
@@ -228,11 +228,11 @@ Pour ma part, je pense qu’on peut commencer seul, mais qu’un stage est néce
 
 Les deux documents abordent la vie en colocation. Le premier valorise les économies, le lien social et les échanges entre personnes d’horizons variés. En revanche, le second souligne les conflits liés aux habitudes, aux tâches ménagères et au manque d’intimité, tout en recommandant des règles communes.
 
-**Partie 2 — Point de vue personnel (102 mots)**
+**Partie 2 — Point de vue personnel (105 mots)**
 
-Pour ma part, je recommande la colocation, à condition que chacun puisse se reposer au calme. Tout d’abord, partager le loyer et les factures réduit les dépenses. Sans colocataire, je n’aurais pas les moyens d’habiter près de mon travail. De plus, quand on arrive dans une nouvelle ville, on se sent moins seul. Par exemple, un colocataire peut nous présenter ses amis et nous faire découvrir le quartier. Cependant, les visites tardives peuvent créer des tensions quand l’un des colocataires se lève tôt. En conclusion, je conseille de vivre en colocation et de s’entendre dès le départ sur les horaires des visites.
+Pour ma part, je recommande la colocation, à condition que chacun puisse se reposer au calme. Tout d’abord, partager le loyer et les factures réduit les dépenses. Sans colocataire, je n’aurais pas les moyens d’habiter près de mon travail. De plus, on se sent moins seul quand on arrive dans une nouvelle ville. Par exemple, mon colocataire peut m’inviter à dîner avec ses amis. Cependant, si ces dîners se prolongent jusqu’à minuit dans notre salon, j’ai du mal à me lever à six heures le lendemain. En conclusion, je conseille de vivre en colocation et de s’entendre dès le départ sur les horaires des visites.
 
-**Total : 155 mots (titre compris)**
+**Total : 158 mots (titre compris)**
 
 ---
 
@@ -246,10 +246,10 @@ Pour ma part, je recommande la colocation, à condition que chacun puisse se rep
 
 Les deux documents abordent l’aide aux personnes dans le besoin. Le premier défend le don ponctuel d’argent ou de temps, surtout en hiver, comme un geste accessible à tous. En revanche, le second juge les dons d’argent inutiles et préfère aider les personnes sans abri à trouver un emploi et un logement grâce au bénévolat.
 
-**Partie 2 — Point de vue personnel (106 mots)**
+**Partie 2 — Point de vue personnel (108 mots)**
 
-Pour ma part, je pense que le bénévolat régulier est le meilleur moyen d’aider une personne à retrouver son autonomie. Tout d’abord, il faut du temps pour qu’une personne se sente en confiance. Après plusieurs rencontres, elle ose dire qu’elle risque de perdre son logement. De plus, on peut l’accompagner dans ses démarches. Par exemple, un bénévole peut l’aider à remplir une demande de logement, puis à fournir les justificatifs manquants. Cependant, quand une famille n’a plus de quoi manger, un don peut financer ses courses dès le soir même. En conclusion, je privilégierais le bénévolat régulier et je garderais les dons d’argent pour les urgences.
+Pour ma part, je pense que le bénévolat régulier est le meilleur moyen d’aider une personne à retrouver son autonomie. Tout d’abord, il faut du temps pour qu’une personne se sente en confiance. Après plusieurs rencontres, elle ose dire qu’elle risque de perdre son logement. De plus, on peut l’accompagner dans ses démarches. Par exemple, un bénévole peut l’aider à remplir une demande de logement, puis à fournir les justificatifs manquants. Cependant, si cette personne se retrouve à la rue en attendant une réponse, un don peut financer une nuit à l’hôtel. En conclusion, je privilégierais le bénévolat régulier et je garderais les dons d’argent pour les urgences.
 
-**Total : 168 mots (titre compris)**
+**Total : 170 mots (titre compris)**
 
 ---

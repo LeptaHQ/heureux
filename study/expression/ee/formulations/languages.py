@@ -232,7 +232,7 @@ THEME_LANGUAGE = MappingProxyType({
         (
             "adapter les exercices au niveau de l’élève",
             "to tailor exercises to the pupil’s level",
-            "Le numérique permet d’adapter les exercices au niveau de l’élève.",
+            "Le professeur peut adapter les exercices au niveau de l’élève en lui proposant une dictée plus courte.",
             _source("mars", "7", "position_claire"),
         ),
         (
@@ -245,7 +245,7 @@ THEME_LANGUAGE = MappingProxyType({
             "préserver le lien humain",
             "to preserve human connection",
             _example(
-                "Un travail collectif avec un professeur permet de préserver le lien humain entre les élèves.",
+                "Pour préserver le lien humain, le professeur discute avec les élèves des erreurs signalées par la tablette.",
                 _source("mars", "7", "position_claire"),
             ),
             _example(
@@ -258,7 +258,7 @@ THEME_LANGUAGE = MappingProxyType({
             "financer du matériel scolaire",
             "to fund school equipment",
             _example(
-                "Les recettes des distributeurs peuvent financer du matériel scolaire utile à tous.",
+                "Les recettes des distributeurs peuvent financer du matériel scolaire, comme des calculatrices à prêter aux élèves.",
                 _source("janvier", "1", "position"),
                 _source("janvier", "1", "position_claire"),
             ),
@@ -270,7 +270,7 @@ THEME_LANGUAGE = MappingProxyType({
         (
             "consolider les apprentissages",
             "to reinforce learning",
-            "Dix minutes de révision régulière peuvent consolider les apprentissages.",
+            "Pour consolider les apprentissages, l’enfant relit trois mots, ferme son cahier et les écrit de mémoire.",
             _source("mars", "6", "position_claire"),
             _source("juillet", "9", "position_claire"),
         ),
@@ -324,14 +324,14 @@ THEME_LANGUAGE = MappingProxyType({
         (
             "des devoirs réalisables sans aide parentale",
             "homework pupils can do without parental help",
-            "L’enseignant doit proposer des devoirs réalisables sans aide parentale.",
+            "Pour donner des devoirs réalisables sans aide parentale, le professeur explique les mots difficiles du poème en classe.",
             _source("mars", "6", "position_claire"),
             _source("juillet", "9", "position_claire"),
         ),
         (
             "un usage limité et guidé",
             "limited and guided use",
-            "Un usage limité et guidé du numérique protège le lien humain.",
+            "Une courte dictée sur tablette suivie d’une correction en classe illustre un usage limité et guidé du numérique.",
             _source("mars", "7", "position_claire"),
         ),
         (
@@ -344,7 +344,7 @@ THEME_LANGUAGE = MappingProxyType({
             "un contenu strictement contrôlé",
             "strictly controlled contents",
             _example(
-                "Un contenu strictement contrôlé rend les distributeurs compatibles avec la santé des jeunes.",
+                "Le lycée peut exiger un contenu strictement contrôlé : de l’eau et des boissons peu sucrées, sans sodas.",
                 _source("janvier", "1", "position_claire"),
             ),
             _example(
@@ -362,7 +362,7 @@ THEME_LANGUAGE = MappingProxyType({
         (
             "alterner outils numériques, livres et échanges directs",
             "to alternate digital tools, books and direct discussion",
-            "Une classe peut alterner outils numériques, livres et échanges directs selon l’objectif.",
+            "Pour alterner outils numériques, livres et échanges directs, on peut écouter la dictée sur tablette, consulter un dictionnaire et discuter des erreurs en classe.",
             _source("mars", "7", "position_claire"),
         ),
         # Reusable mechanisms

@@ -48,11 +48,11 @@ Pour ma part, je pense qu’un vol à bas prix est une bonne affaire pour un tra
 
 Les deux documents abordent les cours de langue en ligne. Le premier apprécie leur flexibilité, leur accès depuis tout lieu et les économies de transport. En revanche, le second rappelle qu’une connexion fiable, un équipement adapté, de l’autonomie et une forte motivation sont nécessaires pour éviter le découragement et l’abandon.
 
-**Partie 2 — Point de vue personnel (104 mots)**
+**Partie 2 — Point de vue personnel (109 mots)**
 
-Pour ma part, les cours de langue en ligne sont efficaces, à condition que les élèves puissent parler régulièrement avec un professeur. Tout d’abord, on peut étudier à son rythme. Par exemple, je peux revoir une vidéo en français jusqu’à ce que je comprenne le dialogue sans sous-titres. De plus, les conseils d’un professeur m’encouragent à continuer. Quand il me montre comment placer mes lèvres, j’arrive enfin à prononcer le « u » de « rue ». Cependant, si la connexion se coupe souvent, il devient difficile de suivre une conversation. En conclusion, je recommande d’alterner les exercices et les échanges en direct si la connexion le permet.
+Pour ma part, je trouve les cours de langue en ligne efficaces, à condition que les élèves puissent parler régulièrement avec un professeur. Tout d’abord, on peut étudier à son rythme. Par exemple, je peux revoir une vidéo en français jusqu’à ce que je comprenne le dialogue sans sous-titres. De plus, les conseils d’un professeur m’encouragent à continuer. Quand il me montre comment placer mes lèvres, j’arrive enfin à prononcer le « u » de « rue ». Cependant, si la connexion est mauvaise, le professeur distingue mal « rue » de « roue ». En conclusion, je recommande d’échanger avec le professeur après les exercices et de lui envoyer un enregistrement si le son se coupe.
 
-**Total : 161 mots (titre compris)**
+**Total : 166 mots (titre compris)**
 
 ---
 
@@ -66,10 +66,10 @@ Pour ma part, les cours de langue en ligne sont efficaces, à condition que les 
 
 Les deux documents abordent la prise en charge des personnes âgées. Le premier préfère la vie avec les jeunes générations et trouve étrange de confier un proche à des personnes inconnues. En revanche, le second affirme que les maisons de retraite réduisent l’isolement, assurent des soins adaptés et rassurent les familles, malgré leur coût.
 
-**Partie 2 — Point de vue personnel (100 mots)**
+**Partie 2 — Point de vue personnel (109 mots)**
 
-Pour ma part, je préfère une maison de retraite proche de la famille lorsque les soins deviennent difficiles à assurer à domicile. Tout d’abord, le personnel peut repérer rapidement un problème. Par exemple, une aide-soignante qui voit une résidente perdre l’appétit plusieurs jours de suite peut prévenir l’infirmière. De plus, les activités communes rompent l’isolement. Une partie de cartes permet de discuter avec ses voisins même les jours sans visite. Cependant, une place coûte parfois plus cher que la pension de la personne. En conclusion, je choisirais un établissement proche, à condition que le prix reste abordable pour la famille.
+Pour ma part, je préfère une maison de retraite proche de la famille lorsque les soins deviennent difficiles à assurer à domicile. Tout d’abord, le personnel peut repérer rapidement un problème. Par exemple, une aide-soignante qui voit une résidente perdre l’appétit plusieurs jours de suite peut prévenir l’infirmière. De plus, les activités communes rompent l’isolement. Une partie de cartes permet de discuter avec ses voisins même les jours sans visite. Cependant, ces soins et ces activités ont un coût. La pension de la personne ne suffit pas toujours à payer le séjour. En conclusion, je choisirais un établissement proche, à condition que le prix reste abordable pour la famille.
 
-**Total : 163 mots (titre compris)**
+**Total : 172 mots (titre compris)**
 
 ---

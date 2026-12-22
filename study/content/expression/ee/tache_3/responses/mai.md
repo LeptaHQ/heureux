@@ -12,11 +12,11 @@
 
 Les deux documents abordent les effets des jeux vidéo chez les enfants. Le premier associe les jeux violents à des comportements agressifs, malgré la vigilance des parents. En revanche, le second souligne que les jeux vidéo peuvent améliorer la concentration, la créativité et la capacité d’analyse.
 
-**Partie 2 — Point de vue personnel (107 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je pense que les jeux vidéo peuvent être bénéfiques, à condition que les parents choisissent des jeux adaptés à l’âge de leurs enfants. Tout d’abord, un jeu de construction apprend à résoudre des problèmes. Par exemple, si son pont s’écroule, l’enfant peut rapprocher les piliers et faire un nouvel essai. De plus, ce type de jeu stimule l’imagination. En effet, avec les mêmes pièces, on peut construire un château ou inventer une ville flottante. Cependant, certains jeux récompensent surtout la violence, ce qui me paraît peu adapté aux plus jeunes. En conclusion, je privilégierais les jeux où l’enfant doit réfléchir et créer pour avancer.
+Pour ma part, je pense que les jeux vidéo peuvent être bénéfiques, à condition que les parents choisissent des jeux adaptés à l’âge de leurs enfants. Tout d’abord, un jeu de construction apprend à résoudre des problèmes. Par exemple, si son pont s’écroule, l’enfant peut rapprocher les piliers et faire un nouvel essai. De plus, ce type de jeu stimule l’imagination. En effet, avec les mêmes pièces, on peut construire un château ou inventer une ville flottante. Cependant, tous les jeux ne récompensent pas la créativité. Dans certains, l’enfant gagne des points en frappant ses adversaires. En conclusion, je privilégierais les jeux où l’enfant doit réfléchir et créer pour avancer.
 
-**Total : 163 mots (titre compris)**
+**Total : 166 mots (titre compris)**
 
 ---
 
@@ -30,11 +30,11 @@ Pour ma part, je pense que les jeux vidéo peuvent être bénéfiques, à condit
 
 Les deux documents abordent les parcs zoologiques. Le premier compare les zoos à des prisons et estime que les animaux sauvages devraient vivre en liberté dans leur milieu naturel. En revanche, le second souligne que les soins et la reproduction en captivité peuvent aider à sauver des espèces menacées.
 
-**Partie 2 — Point de vue personnel (101 mots)**
+**Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, je pense que les zoos peuvent contribuer à la protection des espèces menacées. Tout d’abord, les zoos disposent de vétérinaires capables de soigner les animaux blessés. Un aigle peut ainsi retrouver l’usage de son aile avant d’être relâché. De plus, les zoos favorisent la reproduction des espèces menacées. Par exemple, un parc qui n’abrite qu’une femelle panda peut accueillir un mâle venu d’un autre zoo. Cependant, élever des animaux en captivité ne suffit pas si leur forêt continue de disparaître. En conclusion, je soutiens les parcs qui offrent assez d’espace aux animaux et protègent aussi leur milieu naturel.
+Pour ma part, je pense que les zoos peuvent contribuer à la protection des espèces menacées. Tout d’abord, les zoos disposent de vétérinaires capables de soigner les animaux blessés. Un aigle peut ainsi retrouver l’usage de son aile avant d’être relâché. De plus, les zoos favorisent la reproduction des espèces menacées. Par exemple, un parc qui n’abrite qu’une femelle panda peut accueillir un mâle venu d’un autre zoo. Cependant, la naissance d’un petit panda ne garantit pas qu’il pourra vivre en liberté si sa forêt continue de disparaître. En conclusion, je soutiens les parcs qui offrent assez d’espace aux animaux et protègent aussi leur milieu naturel.
 
-**Total : 156 mots (titre compris)**
+**Total : 161 mots (titre compris)**
 
 ---
 
@@ -84,11 +84,11 @@ Pour ma part, je m’inquiète quand un jeune continue à jouer malgré les prob
 
 Les deux documents abordent l’organisation de grandes compétitions sportives. Le premier craint que l’État s’endette et préfère consacrer l’argent public à la santé et à l’éducation. En revanche, le second estime que ces compétitions font connaître la culture du pays, créent des emplois et permettent de moderniser les installations.
 
-**Partie 2 — Point de vue personnel (97 mots)**
+**Partie 2 — Point de vue personnel (105 mots)**
 
-Pour ma part, je suis favorable aux grandes compétitions sportives, à condition que les habitants puissent ensuite profiter des installations. Tout d’abord, rénover un stade est utile, car les clubs du quartier peuvent y organiser leurs matchs après la compétition. De plus, les visiteurs font travailler les entreprises locales. Par exemple, un hôtel pourrait embaucher deux jeunes pour accueillir les supporters étrangers. Cependant, construire un stade neuf risque de priver les écoles de l’argent nécessaire à leurs travaux. En conclusion, je préférerais rénover les installations existantes plutôt que de financer un nouveau stade au détriment des écoles.
+Pour ma part, je suis favorable aux grandes compétitions sportives, à condition que les habitants puissent ensuite profiter des installations. Tout d’abord, rénover un stade est utile, car les clubs du quartier peuvent y organiser leurs matchs après la compétition. De plus, les visiteurs font travailler les entreprises locales. Par exemple, un hôtel pourrait embaucher deux jeunes pour accueillir les supporters étrangers. Cependant, quelques emplois temporaires ne justifient pas la construction d’un stade si la ville risque de manquer d’argent pour rénover ses écoles. En conclusion, je préférerais accueillir la compétition dans un stade rénové plutôt que d’en construire un neuf au détriment des écoles.
 
-**Total : 153 mots (titre compris)**
+**Total : 161 mots (titre compris)**
 
 ---
 
@@ -102,11 +102,11 @@ Pour ma part, je suis favorable aux grandes compétitions sportives, à conditio
 
 Les deux documents abordent l’impact écologique du végétarisme. Le premier met en avant la protection animale et relie l’élevage à une part importante des émissions de carbone. En revanche, le second cite une étude selon laquelle la production et le transport de certains végétaux peuvent être plus polluants que ceux de la viande.
 
-**Partie 2 — Point de vue personnel (109 mots)**
+**Partie 2 — Point de vue personnel (104 mots)**
 
-Pour ma part, je pense que manger moins de viande peut être bon pour l’environnement, mais que tout dépend des aliments choisis. Tout d’abord, remplacer le bœuf par des lentilles peut réduire les émissions de gaz à effet de serre, car les vaches produisent du méthane. De plus, certains légumes demandent peu d’énergie pour pousser. Par exemple, en été, on peut cultiver des tomates en plein air sans chauffer une serre. Cependant, si ces tomates viennent de loin par avion, leur transport risque d’annuler une partie de ces économies d’énergie. En conclusion, je privilégierais les produits locaux de saison plutôt que de me fier à la seule mention « végétarien ».
+Pour ma part, je pense que manger moins de viande peut être bon pour l’environnement, mais que tout dépend des aliments choisis. Tout d’abord, remplacer le bœuf par des lentilles peut réduire les émissions de gaz à effet de serre, car les vaches produisent du méthane. De plus, cultiver des légumes de saison permet d’économiser de l’énergie. Par exemple, en été, les tomates poussent en plein air. Cependant, en hiver, le chauffage des serres et le transport de ces mêmes tomates risquent d’augmenter les émissions. En conclusion, je privilégierais les produits locaux de saison plutôt que de me fier à la seule mention « végétarien ».
 
-**Total : 169 mots (titre compris)**
+**Total : 164 mots (titre compris)**
 
 ---
 
@@ -120,11 +120,11 @@ Pour ma part, je pense que manger moins de viande peut être bon pour l’enviro
 
 Les deux documents abordent la consommation de viande. Le premier présente un homme qui mange moins de viande pour sa santé et pense aussi protéger la planète. En revanche, le second rapporte qu’une jeune femme trouve les repas végétariens difficiles à préparer et s’est sentie fatiguée en mangeant moins de viande.
 
-**Partie 2 — Point de vue personnel (102 mots)**
+**Partie 2 — Point de vue personnel (105 mots)**
 
-Pour ma part, je suis favorable à une réduction progressive de la consommation de viande, à condition que les repas restent équilibrés. Tout d’abord, on varie ses sources de protéines. Par exemple, dans une sauce pour les pâtes, on peut remplacer une partie du bœuf par des lentilles. De plus, on fait des économies, car les lentilles coûtent généralement moins cher que la viande hachée. Cependant, supprimer la viande sans savoir par quoi la remplacer risque de déséquilibrer les repas. En conclusion, je commencerais par adapter un plat par semaine, le temps de trouver des recettes qui plaisent à toute la famille.
+Pour ma part, je suis favorable à une réduction progressive de la consommation de viande, à condition que les repas restent équilibrés. Tout d’abord, on varie ses sources de protéines. Par exemple, dans une sauce pour les pâtes, on peut remplacer une partie du bœuf par des lentilles. De plus, on fait des économies, car les lentilles coûtent généralement moins cher que la viande hachée. Cependant, il est plus facile de remplacer la viande dans une sauce que de prévoir des repas équilibrés pour toute la semaine. En conclusion, je commencerais par un plat sans viande par semaine, le temps d’apprendre à varier les menus.
 
-**Total : 159 mots (titre compris)**
+**Total : 162 mots (titre compris)**
 
 ---
 

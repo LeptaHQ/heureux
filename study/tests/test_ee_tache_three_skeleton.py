@@ -255,7 +255,35 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
         access = self.response_by_key["ee-tache3:juillet:combinaison-9"].position_claire
         self.assertIn("apprendre deux vers chaque soir", access)
         self.assertIn("les vers qu’il oublie", access)
+        self.assertIn("réciter un poème sans le comprendre", access)
         self.assertIn("une étude gratuite après la classe", access)
+
+    def opinion_blocks(self, key):
+        opinion = self.response_by_key[key].position_claire
+        return {
+            block["label"]: block["text"]
+            for block in ee_tache_three_position_blocks(opinion)
+        }
+
+    def test_tablet_feedback_and_its_limit_concern_the_same_dictation(self):
+        blocks = self.opinion_blocks("ee-tache3:mars:combinaison-7")
+        self.assertIn("réécouter une phrase", blocks["Argument 1"])
+        self.assertIn("« a » au lieu de « à »", blocks["Argument 2"])
+        self.assertIn("ajouter l’accent sans comprendre", blocks["Nuance"])
+        self.assertIn("je garderais la dictée sur tablette", blocks["Conclusion"])
+        self.assertIn("expliquer la règle", blocks["Conclusion"])
+        self.assertIn("l’appliquer dans une autre phrase", blocks["Conclusion"])
+        self.assertNotIn("nuages", " ".join(blocks.values()))
+
+    def test_drinks_model_weighs_school_funding_against_sugar_consumption(self):
+        blocks = self.opinion_blocks("ee-tache3:janvier:combinaison-1")
+        self.assertIn(
+            "puissent y acheter de l’eau et des boissons peu sucrées à des prix abordables",
+            blocks["Position"],
+        )
+        self.assertIn("payer le car", blocks["Argument 2"])
+        self.assertIn("vente de sodas pour payer le car", blocks["Nuance"])
+        self.assertIn("sans sodas", blocks["Conclusion"])
 
     def test_every_practice_question_has_two_texts_and_a_comparison(self):
         for source in self.sources:

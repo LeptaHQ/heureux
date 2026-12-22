@@ -14,7 +14,7 @@ Les deux documents abordent les maisons de retraite. Le premier les juge adapté
 
 **Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, je choisirais une maison de retraite pour mon père s’il avait besoin de soins jour et nuit et s’il était d’accord. Tout d’abord, le personnel peut intervenir rapidement. Par exemple, si mon père fait un malaise en pleine nuit, il peut appeler l’infirmière de garde. De plus, les activités communes réduisent la solitude. En retrouvant les mêmes personnes chaque jeudi à la chorale, il peut nouer des amitiés. Cependant, s’il pouvait encore vivre seul, je préférerais une aide à domicile pour qu’il garde ses habitudes. En conclusion, je choisirais avec lui la solution la mieux adaptée à ses besoins et à ses souhaits.
+Pour ma part, je choisirais une maison de retraite pour mon père s’il avait besoin de soins jour et nuit et s’il était d’accord. Tout d’abord, le personnel peut intervenir rapidement. Par exemple, si mon père fait un malaise en pleine nuit, il peut appeler l’infirmière de garde. De plus, les activités communes réduisent la solitude. En retrouvant les mêmes personnes chaque jeudi à la chorale, il peut nouer des amitiés. Cependant, si l’établissement était loin de chez nous, les activités ne remplaceraient pas nos visites. En conclusion, je choisirais avec lui un établissement proche de chez nous si les soins à domicile ne suffisaient plus.
 
 **Total : 161 mots (titre compris)**
 
@@ -30,11 +30,11 @@ Pour ma part, je choisirais une maison de retraite pour mon père s’il avait b
 
 Les deux documents abordent la restauration rapide. Le premier affirme que certains établissements proposent des plats variés et équilibrés, respectent les normes d’hygiène et laissent le client composer son menu. En revanche, le second alerte sur les problèmes de santé graves, parfois irréversibles, qu’une consommation fréquente peut favoriser, notamment l’obésité.
 
-**Partie 2 — Point de vue personnel (103 mots)**
+**Partie 2 — Point de vue personnel (108 mots)**
 
-Pour ma part, je pense que la restauration rapide peut nuire à la santé quand elle devient une habitude, bien qu’elle puisse dépanner. Tout d’abord, on consomme parfois trop de sel sans le savoir. À la longue, l’excès de sel peut faire monter la tension. De plus, les formules poussent parfois à manger plus que nécessaire. Par exemple, pour un euro de plus, on accepte une grande portion de frites même si on a peu faim. Cependant, on peut aussi choisir un sandwich aux légumes et de l’eau. En conclusion, je réserverais ces repas aux journées chargées et je choisirais de petites portions.
+Pour ma part, je pense que la restauration rapide peut nuire à la santé quand elle devient une habitude, bien qu’elle puisse dépanner. Tout d’abord, on consomme parfois trop de sel sans le savoir. À la longue, l’excès de sel peut faire monter la tension. De plus, les formules poussent parfois à manger plus que nécessaire. Par exemple, pour un euro de plus, on accepte une grande portion de frites même si on a peu faim. Cependant, on peut refuser cette offre et demander une petite portion de frites sans sel. En conclusion, je réserverais ces repas aux journées chargées et je choisirais de petites portions peu salées.
 
-**Total : 160 mots (titre compris)**
+**Total : 165 mots (titre compris)**
 
 ---
 
@@ -48,11 +48,11 @@ Pour ma part, je pense que la restauration rapide peut nuire à la santé quand 
 
 Les deux documents abordent le choix du lieu où faire ses courses. Le premier explique que Jean achète ses aliments à la ferme pour leur qualité, même s’ils coûtent plus cher. En revanche, le second indique que Camille préfère le supermarché pour la variété des produits et les prix abordables.
 
-**Partie 2 — Point de vue personnel (104 mots)**
+**Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, je pense que les achats à la ferme et au supermarché peuvent se compléter. Tout d’abord, à la ferme, je sais d’où viennent mes aliments. Je peux demander au producteur quand il a cueilli ses fraises et comment il les cultive. De plus, au supermarché, il est plus facile de respecter mon budget. Par exemple, je peux comparer le prix au kilo de plusieurs marques de riz. Cependant, si la ferme est loin, je dois aussi tenir compte du temps et du prix du trajet. En conclusion, j’achèterais les fruits de saison chez un producteur voisin et le reste au supermarché.
+Pour ma part, je pense que les achats à la ferme et au supermarché peuvent se compléter. Tout d’abord, au supermarché, il est plus facile de respecter mon budget. Par exemple, je peux comparer le prix au kilo de plusieurs marques de riz. De plus, à la ferme, je sais d’où viennent mes aliments. Je peux demander au producteur quand il a cueilli ses fraises et comment il les cultive. Cependant, si la ferme est à trente kilomètres, je dois aussi tenir compte du temps et du prix du trajet. En conclusion, j’achèterais les fruits de saison chez un producteur voisin et le reste au supermarché.
 
-**Total : 161 mots (titre compris)**
+**Total : 163 mots (titre compris)**
 
 ---
 
@@ -66,11 +66,11 @@ Pour ma part, je pense que les achats à la ferme et au supermarché peuvent se 
 
 Les deux documents abordent la chasse aux animaux. Le premier juge le plaisir de tuer incompatible avec l’amour de la nature. De son côté, le second rappelle que les gens chassent pour différentes raisons, notamment pour se nourrir, protéger leurs biens, gérer les populations animales ou se divertir.
 
-**Partie 2 — Point de vue personnel (94 mots)**
+**Partie 2 — Point de vue personnel (103 mots)**
 
-Pour ma part, je suis contre la chasse de loisir. Tout d’abord, on peut profiter de la nature sans blesser les animaux. Par exemple, je peux suivre les traces d’un cerf pendant des heures pour le photographier. De plus, les promeneurs se sentent plus en sécurité dans une forêt où la chasse est interdite. Ils peuvent y marcher en famille sans craindre les tirs. Cependant, si des sangliers détruisent les récoltes malgré les clôtures, il faut aussi protéger les agriculteurs. En conclusion, je réserverais la chasse aux cas où des spécialistes la jugent indispensable.
+Pour ma part, je suis contre la chasse de loisir. Tout d’abord, on peut profiter de la nature sans blesser les animaux. Par exemple, je peux suivre les traces d’un cerf pendant des heures pour le photographier. De plus, les promeneurs se sentent plus en sécurité dans une forêt où la chasse est interdite. Ils peuvent y marcher en famille sans craindre les tirs. Cependant, interdire toute forme de chasse pose problème quand des sangliers continuent à détruire les récoltes malgré les clôtures. En conclusion, je n’autoriserais la chasse que si des spécialistes confirmaient qu’il n’existe pas d’autre moyen de protéger les cultures.
 
-**Total : 148 mots (titre compris)**
+**Total : 157 mots (titre compris)**
 
 ---
 
@@ -86,7 +86,7 @@ Les deux documents abordent la restauration rapide. Le premier souligne la vari�
 
 **Partie 2 — Point de vue personnel (108 mots)**
 
-Pour ma part, la restauration rapide peut nuire à la santé et à l’environnement si elle devient une habitude. Tout d’abord, les menus peuvent contenir beaucoup de sucre sans qu’on s’en rende compte. Par exemple, quand le soda est servi à volonté, on peut remplir son verre plusieurs fois pendant le repas. De plus, un seul repas produit beaucoup de déchets, car on jette souvent le gobelet, le couvercle et la boîte après quelques minutes. Cependant, certaines enseignes indiquent la quantité de sucre dans chaque boisson et proposent de la vaisselle réutilisable. En conclusion, j’irais rarement dans ces restaurants et je mangerais sur place pour éviter les emballages.
+Pour ma part, je pense que la restauration rapide peut nuire à la santé et à l’environnement si elle devient une habitude. Tout d’abord, les menus peuvent contenir beaucoup de sucre sans qu’on s’en rende compte. Par exemple, quand le soda est servi à volonté, on peut remplir son verre plusieurs fois pendant le repas. De plus, ces repas produisent beaucoup de déchets, car on jette le gobelet, le couvercle et la boîte après quelques minutes. Cependant, certaines enseignes affichent la teneur en sucre des boissons et proposent de la vaisselle réutilisable sur place. En conclusion, j’y mangerais sur place et je choisirais de l’eau plutôt qu’un soda.
 
 **Total : 168 mots (titre compris)**
 
@@ -102,11 +102,11 @@ Pour ma part, la restauration rapide peut nuire à la santé et à l’environne
 
 Les deux documents abordent les vêtements de grande marque. Le premier les présente comme un moyen pour les jeunes d’exprimer leur personnalité et d’appartenir à un groupe. En revanche, le second rappelle que les enfants grandissent vite et abîment facilement leurs habits, qui deviennent rapidement trop petits, sales ou troués.
 
-**Partie 2 — Point de vue personnel (100 mots)**
+**Partie 2 — Point de vue personnel (104 mots)**
 
-Pour ma part, j’achèterais parfois un vêtement de marque à mon enfant, à condition qu’il puisse le porter longtemps. Tout d’abord, le laisser choisir lui permet d’exprimer ses goûts. Par exemple, il peut porter le maillot de son équipe préférée. De plus, c’est l’occasion de lui apprendre à gérer un budget. Avec la même somme, il peut acheter ce maillot ou deux tee-shirts sans marque. Cependant, un logo ne garantit pas la qualité. Un pantalon de marque peut se déchirer dès la première chute. En conclusion, je tiendrais compte de ses goûts, mais je vérifierais surtout la solidité du vêtement.
+Pour ma part, j’achèterais parfois un vêtement de marque à mon enfant, à condition qu’il puisse le porter longtemps. Tout d’abord, le laisser choisir lui permet d’exprimer ses goûts. Par exemple, il peut porter le maillot de son équipe préférée. De plus, l’enfant apprend à gérer son budget. Pour la même somme, il peut acheter un maillot de marque ou deux tee-shirts sans marque. Cependant, payer ce maillot deux fois plus cher ne veut pas dire qu’il résistera mieux aux lavages. En conclusion, je tiendrais compte de ses goûts, mais je vérifierais la solidité du tissu avant de payer plus cher pour une marque.
 
-**Total : 157 mots (titre compris)**
+**Total : 161 mots (titre compris)**
 
 ---
 
@@ -120,11 +120,11 @@ Pour ma part, j’achèterais parfois un vêtement de marque à mon enfant, à c
 
 Les deux documents abordent la réduction du temps de travail. Le premier souligne ses effets positifs sur la vie familiale, la santé, la satisfaction et la productivité des salariés. De son côté, le second ajoute que les entreprises peuvent réduire l’absentéisme, mais doivent adapter efficacement leur organisation pour maintenir leurs activités.
 
-**Partie 2 — Point de vue personnel (104 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je suis favorable à une semaine de travail plus courte, à condition que la charge de travail diminue aussi. Tout d’abord, les salariés ont plus de temps pour leurs proches. Par exemple, en terminant à seize heures, un père pourrait aller chercher ses enfants à l’école. De plus, le repos favorise la concentration, car un employé moins fatigué repère plus facilement une erreur sur une facture. Cependant, faire le même travail en moins d’heures risque d’augmenter le stress. Un essai permettrait de repérer les tâches à redistribuer. En conclusion, je réduirais les horaires progressivement, en adaptant les objectifs de chaque équipe.
+Pour ma part, je suis favorable à une semaine de travail plus courte, à condition que la charge de travail diminue aussi. Tout d’abord, les salariés ont plus de temps pour leurs proches. Par exemple, en terminant à seize heures, un père pourrait aller chercher ses enfants à l’école. De plus, le repos favorise la concentration, car un employé moins fatigué repère plus facilement une erreur sur une facture. Cependant, s’il doit vérifier autant de factures en moins de temps, il risque de laisser passer des erreurs. Un essai permettrait de repérer les tâches à redistribuer. En conclusion, je réduirais les horaires progressivement, en adaptant les objectifs de chaque équipe.
 
-**Total : 164 mots (titre compris)**
+**Total : 170 mots (titre compris)**
 
 ---
 
@@ -138,11 +138,11 @@ Pour ma part, je suis favorable à une semaine de travail plus courte, à condit
 
 Les deux documents abordent les caméras de surveillance à l’école. Le premier estime qu’elles préviennent la violence et rassurent la communauté scolaire, malgré des inquiétudes concernant la vie privée. En revanche, le second les juge faciles à contourner et préfère renforcer la communication, la discipline et l’explication des règles.
 
-**Partie 2 — Point de vue personnel (104 mots)**
+**Partie 2 — Point de vue personnel (109 mots)**
 
-Pour ma part, je suis favorable aux caméras à l’entrée de l’école, à condition que seuls les responsables puissent consulter les images. Tout d’abord, une caméra peut décourager les vols, car celui qui s’empare d’un vélo sait qu’il risque d’être reconnu. De plus, les images permettent de vérifier les témoignages. Par exemple, après une bagarre au portail, le directeur peut distinguer les élèves qui se battaient de ceux qui les séparaient. Cependant, des élèves filmés toute la journée auraient l’impression d’être constamment surveillés. En conclusion, je placerais des caméras à l’entrée pour aider les surveillants, mais pas dans les classes ni dans les couloirs.
+Pour ma part, je suis favorable aux caméras à l’entrée de l’école, à condition que seuls les responsables puissent consulter les images. Tout d’abord, une caméra peut décourager les vols, car celui qui s’empare d’un vélo sait qu’il risque d’être reconnu. De plus, les images permettent de vérifier les témoignages. Par exemple, après une bagarre au portail, le directeur peut distinguer les élèves qui se battaient de ceux qui les séparaient. Cependant, les images ne montrent pas toujours ce qui a déclenché la bagarre. En conclusion, je me servirais des caméras pour aider les surveillants à comprendre ce qui s’est passé, pas pour remplacer le dialogue avec les élèves.
 
-**Total : 161 mots (titre compris)**
+**Total : 166 mots (titre compris)**
 
 ---
 
@@ -156,11 +156,11 @@ Pour ma part, je suis favorable aux caméras à l’entrée de l’école, à co
 
 Les deux documents abordent l’art urbain. Le premier valorise la curiosité, les rencontres avec des artistes et la transformation colorée des espaces publics, qui enrichit la ville. En revanche, le second assimile certains graffitis à du vandalisme, à une pollution visuelle et à une dégradation des biens communs.
 
-**Partie 2 — Point de vue personnel (103 mots)**
+**Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, je trouve que l’art urbain embellit nos villes, à condition que les artistes aient l’accord des propriétaires. Tout d’abord, une fresque peut transformer un lieu peu accueillant. Par exemple, les enfants qui traversent un tunnel gris pour aller à l’école pourraient y découvrir des animaux marins peints sur les murs. De plus, l’art devient accessible à tous. Même les passants qui ne vont jamais au musée peuvent découvrir le travail d’un artiste du quartier. Cependant, une peinture réalisée sans autorisation peut dénaturer une façade ancienne. En conclusion, j’encouragerais les fresques sur les murs choisis avec les habitants et les propriétaires.
+Pour ma part, je trouve que l’art urbain embellit nos villes, à condition que les artistes aient l’accord des propriétaires. Tout d’abord, une fresque peut transformer un lieu peu accueillant. Par exemple, les enfants qui traversent un tunnel gris pour aller à l’école pourraient y découvrir des animaux marins peints sur les murs. De plus, l’art devient accessible à tous. Même les passants qui ne vont jamais au musée peuvent découvrir le travail d’un artiste du quartier. Cependant, une fresque qui embellit un tunnel peut dénaturer la façade d’une maison ancienne. En conclusion, j’encouragerais les fresques sur les murs choisis avec les habitants et les propriétaires.
 
-**Total : 156 mots (titre compris)**
+**Total : 159 mots (titre compris)**
 
 ---
 
@@ -210,11 +210,11 @@ Pour ma part, je suis favorable à des heures d’entrée gratuite pour tous, à
 
 Les deux documents abordent la restauration rapide. Le premier la rejette en raison d’ingrédients inconnus, d’une qualité jugée faible et des risques de maladie. En revanche, le second la défend : les menus peuvent être équilibrés, le client reste responsable de sa consommation et les normes d’hygiène sont respectées.
 
-**Partie 2 — Point de vue personnel (91 mots)**
+**Partie 2 — Point de vue personnel (94 mots)**
 
-Pour ma part, je pense qu’on peut manger équilibré dans un fast-food, à condition de pouvoir composer son menu. Tout d’abord, on peut choisir un accompagnement moins gras. Par exemple, je peux demander une salade à la place des frites. De plus, certains restaurants affichent les ingrédients et les calories. On peut donc comparer les menus avant de commander. Cependant, si la salade coûtait plus cher que les frites, certains clients y renonceraient. En conclusion, je proposerais les deux accompagnements au même prix pour que chacun puisse choisir selon ses besoins.
+Pour ma part, je pense qu’on peut manger équilibré dans un fast-food, à condition de pouvoir composer son menu. Tout d’abord, on peut choisir un accompagnement moins gras. Par exemple, je peux demander une salade à la place des frites. De plus, certains restaurants affichent la quantité de sel dans leurs sauces. Je peux ainsi choisir la moins salée pour ma salade. Cependant, si la salade coûtait plus cher que les frites, certains clients y renonceraient. En conclusion, je proposerais les deux accompagnements au même prix pour que chacun puisse choisir selon ses besoins.
 
-**Total : 145 mots (titre compris)**
+**Total : 148 mots (titre compris)**
 
 ---
 
@@ -246,11 +246,11 @@ Pour ma part, je pense que la publicité influence les enfants, même lorsqu’i
 
 Les deux documents abordent la vie en ville et à la campagne. Le premier apprécie la proximité des commerces, des loisirs et des lieux culturels en milieu urbain. En revanche, le second privilégie la nature, la tranquillité, les rencontres à domicile et des logements plus spacieux à un prix abordable en zone rurale.
 
-**Partie 2 — Point de vue personnel (96 mots)**
+**Partie 2 — Point de vue personnel (103 mots)**
 
-Pour ma part, je choisirais la campagne, à condition qu’il y ait une gare près de chez moi. Tout d’abord, je profiterais du calme. Après une journée dans un bureau bruyant, je pourrais lire dans mon jardin sans entendre la circulation. De plus, pour le même loyer, j’aurais plus de place. Par exemple, chacun de mes enfants aurait sa propre chambre. Cependant, si je dois acheter une voiture pour aller travailler, mes dépenses risquent d’augmenter. En conclusion, je chercherais une maison près d’une gare pour profiter de la campagne sans renoncer aux avantages de la ville.
+Pour ma part, je choisirais la campagne, à condition qu’il y ait une gare près de chez moi. Tout d’abord, je profiterais du calme. Après une journée dans un bureau bruyant, je pourrais lire dans mon jardin sans entendre la circulation. De plus, pour le même loyer, j’aurais plus de place. Par exemple, chacun de mes enfants aurait sa propre chambre. Cependant, à loyer égal, si je dois acheter une voiture pour aller travailler, la vie à la campagne me revient plus cher. En conclusion, je chercherais une maison près d’une gare pour profiter du calme sans renoncer à mon emploi en ville.
 
-**Total : 157 mots (titre compris)**
+**Total : 164 mots (titre compris)**
 
 ---
 
@@ -282,10 +282,10 @@ Pour ma part, je pense que le diplôme et l’expérience doivent se compléter 
 
 Les deux documents abordent la sieste au travail. Le premier affirme qu’une courte pause améliore la concentration, l’humeur, la santé et la productivité, tout en réduisant les accidents. De son côté, le second souligne les contraintes financières et logistiques des entreprises ainsi que le malaise possible de certains salariés face à cette pratique.
 
-**Partie 2 — Point de vue personnel (107 mots)**
+**Partie 2 — Point de vue personnel (108 mots)**
 
-Pour ma part, je suis favorable à une courte sieste au travail, à condition que chacun soit libre de la faire ou non. Tout d’abord, elle peut aider à retrouver sa concentration. Par exemple, après quinze minutes de repos, je repère plus facilement les erreurs dans un rapport que je dois relire. De plus, elle peut améliorer l’humeur, car on répond souvent avec plus de patience aux clients quand on est reposé. Cependant, une petite entreprise n’a pas toujours de salle libre et certains collègues préfèrent marcher pour se détendre. En conclusion, si les locaux le permettaient, je réserverais un endroit calme à ceux qui souhaitent dormir.
+Pour ma part, je suis favorable à une courte sieste au travail, à condition que chacun soit libre de la faire ou non. Tout d’abord, elle peut aider à retrouver sa concentration. Par exemple, après quinze minutes de repos, je repère plus facilement les erreurs dans un rapport que je dois relire. De plus, elle peut améliorer l’humeur, car on répond souvent avec plus de patience aux clients quand on est reposé. Cependant, dans une petite équipe, si tout le monde se repose en même temps, qui répond aux clients ? En conclusion, si je dirigeais cette équipe, je proposerais aux volontaires de se reposer à tour de rôle.
 
-**Total : 168 mots (titre compris)**
+**Total : 169 mots (titre compris)**
 
 ---

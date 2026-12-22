@@ -260,7 +260,7 @@ class EeFormulationsContentTests(SimpleTestCase):
             "concession-bien-que": r"\bbien qu(?:e |['’])",
             "concession-malgre-nom": "malgré",
             "concession-sans-renoncer": "sans renoncer",
-            "concession-limite-concrete": r"^cependant, .+ en conclusion, ",
+            "concession-limite-concrete": r"^de plus, .+ cependant, .+ en conclusion, ",
             "condition-subjonctif": r"à condition qu(?:e |['’])",
             "condition-si-present": r"\bs(?:i |['’]ils?\b)",
             "consequence-ainsi": r"\bainsi\b",
@@ -269,6 +269,22 @@ class EeFormulationsContentTests(SimpleTestCase):
             for example in by_slug[slug].examples:
                 with self.subTest(slug=slug, source=example.source_key):
                     self.assertRegex(example.french.casefold(), marker)
+
+    def test_nuance_lesson_shows_the_argument_and_decision_in_both_languages(self):
+        lesson = next(
+            entry for entry in self.catalog.entries
+            if entry.slug == "concession-limite-concrete"
+        )
+        sources = {example.source_key for example in lesson.examples}
+        self.assertIn("ee-tache3:mars:combinaison-7", sources)
+        self.assertIn("ee-tache3:janvier:combinaison-1", sources)
+        for example in lesson.examples:
+            with self.subTest(source=example.source_key):
+                opinion = self.responses[example.source_key].position_claire
+                self.assertEqual(example.french, opinion[opinion.index("De plus, "):])
+                self.assertRegex(
+                    example.english, r"^In addition, .+ However, .+ In conclusion, ",
+                )
 
     def test_essentials_cover_the_function_pipeline(self):
         essential = [entry for entry in self.catalog.entries if entry.essential]

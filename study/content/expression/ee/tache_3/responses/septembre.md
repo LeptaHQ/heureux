@@ -30,11 +30,11 @@ Pour ma part, je pense que le travail doit avoir une place importante dans notre
 
 Les deux documents abordent la vie en colocation. Le premier met en avant les économies, les rencontres et les échanges entre personnes d’horizons différents. En revanche, le second prévient que les habitudes, le partage des tâches et le manque d’intimité peuvent créer des tensions. Il recommande donc des règles claires.
 
-**Partie 2 — Point de vue personnel (102 mots)**
+**Partie 2 — Point de vue personnel (105 mots)**
 
-Pour ma part, je recommande la colocation, à condition que chacun puisse se reposer au calme. Tout d’abord, partager le loyer et les factures réduit les dépenses. Sans colocataire, je n’aurais pas les moyens d’habiter près de mon travail. De plus, quand on arrive dans une nouvelle ville, on se sent moins seul. Par exemple, un colocataire peut nous présenter ses amis et nous faire découvrir le quartier. Cependant, les visites tardives peuvent créer des tensions quand l’un des colocataires se lève tôt. En conclusion, je conseille de vivre en colocation et de s’entendre dès le départ sur les horaires des visites.
+Pour ma part, je recommande la colocation, à condition que chacun puisse se reposer au calme. Tout d’abord, partager le loyer et les factures réduit les dépenses. Sans colocataire, je n’aurais pas les moyens d’habiter près de mon travail. De plus, on se sent moins seul quand on arrive dans une nouvelle ville. Par exemple, mon colocataire peut m’inviter à dîner avec ses amis. Cependant, si ces dîners se prolongent jusqu’à minuit dans notre salon, j’ai du mal à me lever à six heures le lendemain. En conclusion, je conseille de vivre en colocation et de s’entendre dès le départ sur les horaires des visites.
 
-**Total : 159 mots (titre compris)**
+**Total : 162 mots (titre compris)**
 
 ---
 
@@ -48,11 +48,11 @@ Pour ma part, je recommande la colocation, à condition que chacun puisse se rep
 
 Les deux documents abordent la formation des cuisiniers. Le premier juge la formation et l’expérience indispensables, même quand on réussit ses recettes. De son côté, le second présente des cuisiniers formés en ligne qui se sont fait connaître sur les réseaux sociaux. Il cite aussi une amatrice devenue professionnelle, puis auteure de livres de cuisine.
 
-**Partie 2 — Point de vue personnel (102 mots)**
+**Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, je pense qu’on peut commencer seul, mais qu’un stage est nécessaire pour devenir cuisinier professionnel. Tout d’abord, on peut s’exercer à son rythme. Par exemple, si mon gâteau est trop sec, je réduis le temps de cuisson au prochain essai. De plus, les vidéos permettent d’apprendre des gestes précis. Je peux revoir au ralenti comment un chef découpe un poisson. Cependant, il faut aussi qu’un cuisinier sache servir vingt clients à la fois, ce qu’on apprend difficilement chez soi. En conclusion, je compléterais ma formation en ligne par un stage dans un restaurant pour apprendre à gérer les commandes.
+Pour ma part, je pense qu’on peut commencer seul, mais qu’un stage est nécessaire pour devenir cuisinier professionnel. Tout d’abord, on peut s’exercer à son rythme. Par exemple, si mon poisson est trop sec, je réduis le temps de cuisson au prochain essai. De plus, les vidéos permettent d’apprendre des gestes précis. Je peux revoir au ralenti comment un chef découpe un poisson. Cependant, au restaurant, il faut qu’un cuisinier puisse servir dix filets de poisson à la fois sans en rater la cuisson. En conclusion, je compléterais ma formation en ligne par un stage en cuisine pour apprendre à gérer les commandes en plein service.
 
-**Total : 166 mots (titre compris)**
+**Total : 170 mots (titre compris)**
 
 ---
 
@@ -66,11 +66,11 @@ Pour ma part, je pense qu’on peut commencer seul, mais qu’un stage est néce
 
 Les deux documents abordent les relations amicales au travail. Le premier met en avant une ambiance positive, une meilleure communication et une collaboration plus efficace entre collègues. De son côté, le second avertit que des liens trop étroits ou exclusifs peuvent créer des conflits, nuire à la cohésion et compromettre le professionnalisme.
 
-**Partie 2 — Point de vue personnel (106 mots)**
+**Partie 2 — Point de vue personnel (107 mots)**
 
-Pour ma part, on peut être ami avec ses collègues, à condition que tout le monde soit traité de la même façon. Tout d’abord, la confiance facilite l’entraide, car on ose demander une explication ou signaler une erreur avant qu’elle ait des conséquences. De plus, on se sent soutenu dans les moments difficiles. Par exemple, après un entretien décevant, je peux me confier à un ami qui connaît mon travail. Cependant, il faut expliquer pourquoi on confie un projet à un ami. Sinon, les collègues risquent de croire qu’on l’a favorisé. En conclusion, je choisirais mes amis selon mes affinités, mais mes collaborateurs selon leurs compétences.
+Pour ma part, je pense qu’on peut être ami avec ses collègues, à condition que chacun soit traité de la même façon. Tout d’abord, la confiance facilite l’entraide, car on ose signaler à un ami une erreur dans un devis avant qu’il ne l’envoie au client. De plus, un ami connaît mes points forts. Par exemple, si c’est mon chef, il peut m’encourager à diriger un projet. Cependant, s’il me confie ce projet, il faut expliquer son choix à l’équipe. Sinon, mes collègues risquent de croire qu’il me favorise. En conclusion, je tiens à ces amitiés, mais les projets doivent être attribués selon les compétences de chacun.
 
-**Total : 165 mots (titre compris)**
+**Total : 166 mots (titre compris)**
 
 ---
 
@@ -104,7 +104,7 @@ Les deux documents abordent l’égalité entre les femmes et les hommes au trav
 
 **Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, je pense que les femmes n’ont pas encore les mêmes chances que les hommes au travail. Tout d’abord, les préjugés peuvent freiner leur embauche. Par exemple, un garagiste peut refuser d’embaucher une mécanicienne expérimentée parce qu’il préfère travailler avec des hommes. De plus, des horaires rigides peuvent freiner la carrière des femmes. Une mère qui doit récupérer ses enfants à seize heures risque de manquer une formation prévue à dix-sept heures. Cependant, ce problème peut aussi toucher les pères qui s’occupent de leurs enfants. En conclusion, je souhaite que les employeurs évaluent les compétences et adaptent les horaires aux besoins des deux parents.
+Pour ma part, je pense que les femmes n’ont pas encore les mêmes chances que les hommes au travail. Tout d’abord, les préjugés peuvent freiner leur embauche. Par exemple, un garagiste peut refuser d’embaucher une mécanicienne expérimentée parce qu’il préfère travailler avec des hommes. De plus, les responsabilités familiales peuvent freiner une carrière. Une mère qui va chercher ses enfants à seize heures risque de manquer une formation prévue à cette heure-là. Cependant, les parents peuvent se relayer si leurs horaires le permettent. En conclusion, je souhaite que les employeurs recrutent selon les compétences et accordent la même souplesse aux deux parents pour aménager leurs horaires.
 
 **Total : 167 mots (titre compris)**
 

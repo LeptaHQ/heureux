@@ -30,11 +30,11 @@ Pour ma part, je suis favorable aux caméras dans les lieux publics comme les ga
 
 Les deux documents abordent la livraison des repas au bureau. Le premier valorise le temps et l’énergie économisés pendant les journées chargées. En revanche, le second prévient que les retards augmentent le stress et que manger sans quitter son poste prive les salariés d’une vraie pause, ce qui aggrave leur fatigue.
 
-**Partie 2 — Point de vue personnel (103 mots)**
+**Partie 2 — Point de vue personnel (108 mots)**
 
-Pour ma part, je pense que la livraison permet de faire une vraie pause, à condition qu’on puisse quitter son poste. Tout d’abord, commander à l’avance évite de perdre du temps. Après une réunion, on peut déjeuner sans faire la queue au restaurant. De plus, on peut profiter du temps gagné pour se retrouver entre collègues. Par exemple, mon équipe et moi pouvons emporter nos repas au parc et discuter loin des écrans. Cependant, si le livreur arrive en retard, on risque de manger en quelques minutes. En conclusion, je prévoirais une livraison avant la pause pour pouvoir déjeuner tranquillement avec mes collègues.
+Pour ma part, je pense que la livraison permet de faire une vraie pause, à condition qu’on puisse quitter son poste. Tout d’abord, commander à l’avance évite de perdre du temps. Après une réunion, on peut déjeuner sans faire la queue au restaurant. De plus, on peut profiter du temps gagné pour se retrouver entre collègues. Par exemple, mon équipe et moi pouvons emporter nos repas au parc et discuter loin des écrans. Cependant, si la réunion continue pendant le repas, personne ne fait de vraie pause. En conclusion, je ferais livrer les repas au bureau, mais je réserverais une demi-heure sans réunion pour déjeuner avec mes collègues.
 
-**Total : 163 mots (titre compris)**
+**Total : 168 mots (titre compris)**
 
 ---
 
@@ -48,11 +48,11 @@ Pour ma part, je pense que la livraison permet de faire une vraie pause, à cond
 
 Les deux documents abordent les produits faits maison. Le premier met en avant le contrôle des ingrédients, les économies, la créativité et la réutilisation des emballages. En revanche, le second souligne le temps de préparation, le coût initial et les risques d’irritation ou de contamination dus aux erreurs de formulation et de conservation.
 
-**Partie 2 — Point de vue personnel (98 mots)**
+**Partie 2 — Point de vue personnel (108 mots)**
 
-Pour ma part, je trouve utile de préparer soi-même des produits d’entretien bio quand la recette est simple. Tout d’abord, réutiliser le même flacon réduit les déchets. Chaque fois que je le remplis, c’est une bouteille en plastique de moins à jeter. De plus, je peux choisir les ingrédients qui me conviennent. Par exemple, je prépare un nettoyant sans parfum pour ma table, car les odeurs fortes me dérangent. Cependant, même un ingrédient naturel peut irriter la peau si on en met trop. En conclusion, je m’en tiens aux produits que je sais préparer et conserver sans risque.
+Pour ma part, je trouve utile de préparer soi-même des produits d’entretien bio quand la recette est simple. Tout d’abord, réutiliser le même flacon réduit les déchets. Chaque fois que je le remplis, c’est une bouteille en plastique de moins à jeter. De plus, je peux choisir les ingrédients qui me conviennent. Par exemple, je prépare un nettoyant sans parfum pour ma table, car les odeurs fortes me dérangent. Cependant, même un nettoyant naturel sans parfum peut irriter la peau si je me trompe dans les quantités. En conclusion, je prépare mon nettoyant seulement si la recette précise les quantités et la durée de conservation. Sinon, je l’achète.
 
-**Total : 158 mots (titre compris)**
+**Total : 168 mots (titre compris)**
 
 ---
 
@@ -66,11 +66,11 @@ Pour ma part, je trouve utile de préparer soi-même des produits d’entretien 
 
 Les deux documents abordent la chasse aux animaux. Le premier juge le plaisir de tuer incompatible avec l’amour de la nature. De son côté, le second rappelle que les gens chassent pour différentes raisons, notamment pour se nourrir, protéger leurs biens, gérer les populations animales ou se divertir.
 
-**Partie 2 — Point de vue personnel (94 mots)**
+**Partie 2 — Point de vue personnel (103 mots)**
 
-Pour ma part, je suis contre la chasse de loisir. Tout d’abord, on peut profiter de la nature sans blesser les animaux. Par exemple, je peux suivre les traces d’un cerf pendant des heures pour le photographier. De plus, les promeneurs se sentent plus en sécurité dans une forêt où la chasse est interdite. Ils peuvent y marcher en famille sans craindre les tirs. Cependant, si des sangliers détruisent les récoltes malgré les clôtures, il faut aussi protéger les agriculteurs. En conclusion, je réserverais la chasse aux cas où des spécialistes la jugent indispensable.
+Pour ma part, je suis contre la chasse de loisir. Tout d’abord, on peut profiter de la nature sans blesser les animaux. Par exemple, je peux suivre les traces d’un cerf pendant des heures pour le photographier. De plus, les promeneurs se sentent plus en sécurité dans une forêt où la chasse est interdite. Ils peuvent y marcher en famille sans craindre les tirs. Cependant, interdire toute forme de chasse pose problème quand des sangliers continuent à détruire les récoltes malgré les clôtures. En conclusion, je n’autoriserais la chasse que si des spécialistes confirmaient qu’il n’existe pas d’autre moyen de protéger les cultures.
 
-**Total : 149 mots (titre compris)**
+**Total : 158 mots (titre compris)**
 
 ---
 
@@ -122,7 +122,7 @@ Les deux documents abordent l’égalité entre les femmes et les hommes au trav
 
 **Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, je pense que les femmes n’ont pas encore les mêmes chances que les hommes au travail. Tout d’abord, les préjugés peuvent freiner leur embauche. Par exemple, un garagiste peut refuser d’embaucher une mécanicienne expérimentée parce qu’il préfère travailler avec des hommes. De plus, des horaires rigides peuvent freiner la carrière des femmes. Une mère qui doit récupérer ses enfants à seize heures risque de manquer une formation prévue à dix-sept heures. Cependant, ce problème peut aussi toucher les pères qui s’occupent de leurs enfants. En conclusion, je souhaite que les employeurs évaluent les compétences et adaptent les horaires aux besoins des deux parents.
+Pour ma part, je pense que les femmes n’ont pas encore les mêmes chances que les hommes au travail. Tout d’abord, les préjugés peuvent freiner leur embauche. Par exemple, un garagiste peut refuser d’embaucher une mécanicienne expérimentée parce qu’il préfère travailler avec des hommes. De plus, les responsabilités familiales peuvent freiner une carrière. Une mère qui va chercher ses enfants à seize heures risque de manquer une formation prévue à cette heure-là. Cependant, les parents peuvent se relayer si leurs horaires le permettent. En conclusion, je souhaite que les employeurs recrutent selon les compétences et accordent la même souplesse aux deux parents pour aménager leurs horaires.
 
 **Total : 165 mots (titre compris)**
 
@@ -138,11 +138,11 @@ Pour ma part, je pense que les femmes n’ont pas encore les mêmes chances que 
 
 Les deux documents abordent les caméras de surveillance à l’école. Le premier estime qu’elles dissuadent la violence et rassurent la communauté scolaire, même si certains élèves y voient une atteinte à leur vie privée. En revanche, le second juge leurs résultats peu convaincants et préfère prévenir les conflits grâce au dialogue et à des règles expliquées.
 
-**Partie 2 — Point de vue personnel (104 mots)**
+**Partie 2 — Point de vue personnel (109 mots)**
 
-Pour ma part, je suis favorable aux caméras à l’entrée de l’école, à condition que seuls les responsables puissent consulter les images. Tout d’abord, une caméra peut décourager les vols, car celui qui s’empare d’un vélo sait qu’il risque d’être reconnu. De plus, les images permettent de vérifier les témoignages. Par exemple, après une bagarre au portail, le directeur peut distinguer les élèves qui se battaient de ceux qui les séparaient. Cependant, des élèves filmés toute la journée auraient l’impression d’être constamment surveillés. En conclusion, je placerais des caméras à l’entrée pour aider les surveillants, mais pas dans les classes ni dans les couloirs.
+Pour ma part, je suis favorable aux caméras à l’entrée de l’école, à condition que seuls les responsables puissent consulter les images. Tout d’abord, une caméra peut décourager les vols, car celui qui s’empare d’un vélo sait qu’il risque d’être reconnu. De plus, les images permettent de vérifier les témoignages. Par exemple, après une bagarre au portail, le directeur peut distinguer les élèves qui se battaient de ceux qui les séparaient. Cependant, les images ne montrent pas toujours ce qui a déclenché la bagarre. En conclusion, je me servirais des caméras pour aider les surveillants à comprendre ce qui s’est passé, pas pour remplacer le dialogue avec les élèves.
 
-**Total : 168 mots (titre compris)**
+**Total : 173 mots (titre compris)**
 
 ---
 
@@ -156,11 +156,11 @@ Pour ma part, je suis favorable aux caméras à l’entrée de l’école, à co
 
 Les deux documents abordent les vêtements de marque chez les jeunes. Le premier les présente comme un moyen d’exprimer sa personnalité et son appartenance à un groupe. En revanche, le second rappelle que les enfants grandissent vite et abîment facilement leurs habits en jouant, ce qui limite leur durée d’usage.
 
-**Partie 2 — Point de vue personnel (100 mots)**
+**Partie 2 — Point de vue personnel (104 mots)**
 
-Pour ma part, j’achèterais parfois un vêtement de marque à mon enfant, à condition qu’il puisse le porter longtemps. Tout d’abord, le laisser choisir lui permet d’exprimer ses goûts. Par exemple, il peut porter le maillot de son équipe préférée. De plus, c’est l’occasion de lui apprendre à gérer un budget. Avec la même somme, il peut acheter ce maillot ou deux tee-shirts sans marque. Cependant, un logo ne garantit pas la qualité. Un pantalon de marque peut se déchirer dès la première chute. En conclusion, je tiendrais compte de ses goûts, mais je vérifierais surtout la solidité du vêtement.
+Pour ma part, j’achèterais parfois un vêtement de marque à mon enfant, à condition qu’il puisse le porter longtemps. Tout d’abord, le laisser choisir lui permet d’exprimer ses goûts. Par exemple, il peut porter le maillot de son équipe préférée. De plus, l’enfant apprend à gérer son budget. Pour la même somme, il peut acheter un maillot de marque ou deux tee-shirts sans marque. Cependant, payer ce maillot deux fois plus cher ne veut pas dire qu’il résistera mieux aux lavages. En conclusion, je tiendrais compte de ses goûts, mais je vérifierais la solidité du tissu avant de payer plus cher pour une marque.
 
-**Total : 160 mots (titre compris)**
+**Total : 164 mots (titre compris)**
 
 ---
 
@@ -174,11 +174,11 @@ Pour ma part, j’achèterais parfois un vêtement de marque à mon enfant, à c
 
 Les deux documents abordent la réduction du temps de travail. Le premier souligne que les salariés auraient plus de temps pour leurs proches et seraient moins stressés et plus productifs. De son côté, le second ajoute que les entreprises pourraient réduire l’absentéisme et fidéliser leurs salariés, à condition de bien s’organiser.
 
-**Partie 2 — Point de vue personnel (104 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je suis favorable à une semaine de travail plus courte, à condition que la charge de travail diminue aussi. Tout d’abord, les salariés ont plus de temps pour leurs proches. Par exemple, en terminant à seize heures, un père pourrait aller chercher ses enfants à l’école. De plus, le repos favorise la concentration, car un employé moins fatigué repère plus facilement une erreur sur une facture. Cependant, faire le même travail en moins d’heures risque d’augmenter le stress. Un essai permettrait de repérer les tâches à redistribuer. En conclusion, je réduirais les horaires progressivement, en adaptant les objectifs de chaque équipe.
+Pour ma part, je suis favorable à une semaine de travail plus courte, à condition que la charge de travail diminue aussi. Tout d’abord, les salariés ont plus de temps pour leurs proches. Par exemple, en terminant à seize heures, un père pourrait aller chercher ses enfants à l’école. De plus, le repos favorise la concentration, car un employé moins fatigué repère plus facilement une erreur sur une facture. Cependant, s’il doit vérifier autant de factures en moins de temps, il risque de laisser passer des erreurs. Un essai permettrait de repérer les tâches à redistribuer. En conclusion, je réduirais les horaires progressivement, en adaptant les objectifs de chaque équipe.
 
-**Total : 164 mots (titre compris)**
+**Total : 170 mots (titre compris)**
 
 ---
 
@@ -192,11 +192,11 @@ Pour ma part, je suis favorable à une semaine de travail plus courte, à condit
 
 Les deux documents abordent les effets des jeux vidéo. Le premier indique que certains jeux peuvent aider les adultes à analyser une situation et à réagir plus vite. De son côté, le second associe le jeu excessif chez les enfants au stress, à la violence et aux difficultés scolaires. Il conseille aux parents de fixer des limites.
 
-**Partie 2 — Point de vue personnel (105 mots)**
+**Partie 2 — Point de vue personnel (107 mots)**
 
-Pour ma part, les jeux vidéo peuvent être utiles aux adultes comme aux enfants, à condition que les parties restent courtes. Tout d’abord, les jeux de stratégie aident les adultes à anticiper. Par exemple, dans un jeu de construction, si on dépense tout le budget en routes, on ne peut plus bâtir d’hôpital. De plus, chez l’enfant, les jeux de course font travailler les réflexes, car il faut réagir vite pour éviter un obstacle. Cependant, un enfant qui joue tard le soir risque d’avoir du mal à se concentrer en classe le lendemain. En conclusion, je limiterais le temps de jeu en fonction de l’âge.
+Pour ma part, je pense que les jeux vidéo peuvent être utiles aux adultes comme aux enfants, à condition que les parties restent courtes. Tout d’abord, les jeux de stratégie aident les adultes à anticiper. Par exemple, dans un jeu de construction, si on dépense tout le budget en routes, on ne peut plus bâtir d’hôpital. De plus, chez l’enfant, les jeux de course font travailler les réflexes, car il faut réagir vite pour éviter un obstacle. Cependant, si l’enfant enchaîne les courses, il risque de négliger ses devoirs. En conclusion, je conseillerais des parties courtes à tout âge et, pour les enfants, seulement après les devoirs.
 
-**Total : 168 mots (titre compris)**
+**Total : 170 mots (titre compris)**
 
 ---
 
@@ -210,11 +210,11 @@ Pour ma part, les jeux vidéo peuvent être utiles aux adultes comme aux enfants
 
 Les deux documents abordent le port de l’uniforme scolaire. Le premier estime qu’il limite l’expression personnelle des élèves par leurs vêtements. En revanche, le second considère qu’il renforce le sentiment d’appartenance, réduit les différences visibles entre classes sociales et allège les dépenses des familles.
 
-**Partie 2 — Point de vue personnel (99 mots)**
+**Partie 2 — Point de vue personnel (107 mots)**
 
-Pour ma part, je suis favorable à l’uniforme scolaire, à condition que toutes les familles puissent l’acheter à un prix raisonnable. Tout d’abord, une tenue commune réduit la pression des marques. Par exemple, un élève n’a plus à réclamer le même pull coûteux que ses camarades. De plus, l’uniforme facilite les sorties scolaires. Dans un musée très fréquenté, le professeur repère ses élèves à la couleur de leur pull. Cependant, certains jeunes aiment exprimer leur personnalité à travers leurs vêtements. En conclusion, je proposerais une tenue simple et peu coûteuse, avec des accessoires au choix, mais sans marque visible.
+Pour ma part, je suis favorable à l’uniforme scolaire, à condition que toutes les familles puissent l’acheter à un prix raisonnable. Tout d’abord, une tenue commune réduit la pression des marques. Par exemple, un élève n’a plus à réclamer le même pull coûteux que ses camarades. De plus, l’uniforme facilite les sorties scolaires. Dans un musée très fréquenté, le professeur repère ses élèves à la couleur de leur pull. Cependant, porter le même pull que ses camarades tous les jours laisse peu de place aux goûts de chacun. En conclusion, je proposerais une tenue simple et peu coûteuse, avec des accessoires au choix, mais sans marque visible.
 
-**Total : 150 mots (titre compris)**
+**Total : 158 mots (titre compris)**
 
 ---
 
@@ -228,11 +228,11 @@ Pour ma part, je suis favorable à l’uniforme scolaire, à condition que toute
 
 Les deux documents abordent la restauration rapide et la santé. Le premier affirme que les enseignes proposent des repas variés, respectent les normes d’hygiène et laissent au client la responsabilité de composer son menu. En revanche, le second juge cette alimentation néfaste et l’associe à des problèmes irréversibles, notamment à l’obésité.
 
-**Partie 2 — Point de vue personnel (103 mots)**
+**Partie 2 — Point de vue personnel (108 mots)**
 
-Pour ma part, je pense que la restauration rapide peut nuire à la santé quand elle devient une habitude, bien qu’elle puisse dépanner. Tout d’abord, on consomme parfois trop de sel sans le savoir. À la longue, l’excès de sel peut faire monter la tension. De plus, les formules poussent parfois à manger plus que nécessaire. Par exemple, pour un euro de plus, on accepte une grande portion de frites même si on a peu faim. Cependant, on peut aussi choisir un sandwich aux légumes et de l’eau. En conclusion, je réserverais ces repas aux journées chargées et je choisirais de petites portions.
+Pour ma part, je pense que la restauration rapide peut nuire à la santé quand elle devient une habitude, bien qu’elle puisse dépanner. Tout d’abord, on consomme parfois trop de sel sans le savoir. À la longue, l’excès de sel peut faire monter la tension. De plus, les formules poussent parfois à manger plus que nécessaire. Par exemple, pour un euro de plus, on accepte une grande portion de frites même si on a peu faim. Cependant, on peut refuser cette offre et demander une petite portion de frites sans sel. En conclusion, je réserverais ces repas aux journées chargées et je choisirais de petites portions peu salées.
 
-**Total : 162 mots (titre compris)**
+**Total : 167 mots (titre compris)**
 
 ---
 
@@ -282,11 +282,11 @@ Pour ma part, je pense qu’on peut continuer à manger de la viande, mais moins
 
 Les deux documents abordent le végétarisme en Europe. Le premier met en avant la prévention de certaines maladies, la réduction de la pollution et le respect des animaux. En revanche, le second souligne les risques de carences, le poids des traditions et les connaissances nécessaires pour préparer des repas équilibrés.
 
-**Partie 2 — Point de vue personnel (96 mots)**
+**Partie 2 — Point de vue personnel (104 mots)**
 
-Pour ma part, je pense que le végétarisme est un bon choix, à condition que les repas restent équilibrés. Tout d’abord, on peut manger plus de légumineuses, qui sont riches en fibres. Par exemple, dans un hachis parmentier, on peut remplacer le bœuf par des lentilles. De plus, ce choix permet de mieux respecter la vie animale, car on réduit la demande de viande. Cependant, retirer la viande de son assiette sans la remplacer risque de provoquer des carences. En conclusion, je me renseignerais sur les sources de fer et de protéines avant de devenir végétarien.
+Pour ma part, je pense que le végétarisme est un bon choix, à condition que les repas restent équilibrés. Tout d’abord, on peut manger plus de légumineuses, qui sont riches en fibres. Par exemple, dans un hachis parmentier, on peut remplacer le bœuf par des lentilles. De plus, ce choix permet de mieux respecter la vie animale, car on réduit la demande de viande. Cependant, si on se contente de supprimer la viande sans la remplacer, on risque de manquer de fer et de protéines. En conclusion, avant de devenir végétarien, j’apprendrais à préparer plusieurs plats équilibrés à base de lentilles ou de haricots.
 
-**Total : 154 mots (titre compris)**
+**Total : 162 mots (titre compris)**
 
 ---
 
@@ -300,11 +300,11 @@ Pour ma part, je pense que le végétarisme est un bon choix, à condition que l
 
 Les deux documents abordent l’organisation de grandes compétitions sportives. Le premier estime qu’elles font connaître la culture du pays, créent des emplois et permettent de moderniser les installations. En revanche, le second craint que l’État s’endette et préfère consacrer l’argent public à la santé et à l’éducation.
 
-**Partie 2 — Point de vue personnel (97 mots)**
+**Partie 2 — Point de vue personnel (105 mots)**
 
-Pour ma part, je suis favorable aux grandes compétitions sportives, à condition que les habitants puissent ensuite profiter des installations. Tout d’abord, rénover un stade est utile, car les clubs du quartier peuvent y organiser leurs matchs après la compétition. De plus, les visiteurs font travailler les entreprises locales. Par exemple, un hôtel pourrait embaucher deux jeunes pour accueillir les supporters étrangers. Cependant, construire un stade neuf risque de priver les écoles de l’argent nécessaire à leurs travaux. En conclusion, je préférerais rénover les installations existantes plutôt que de financer un nouveau stade au détriment des écoles.
+Pour ma part, je suis favorable aux grandes compétitions sportives, à condition que les habitants puissent ensuite profiter des installations. Tout d’abord, rénover un stade est utile, car les clubs du quartier peuvent y organiser leurs matchs après la compétition. De plus, les visiteurs font travailler les entreprises locales. Par exemple, un hôtel pourrait embaucher deux jeunes pour accueillir les supporters étrangers. Cependant, quelques emplois temporaires ne justifient pas la construction d’un stade si la ville risque de manquer d’argent pour rénover ses écoles. En conclusion, je préférerais accueillir la compétition dans un stade rénové plutôt que d’en construire un neuf au détriment des écoles.
 
-**Total : 152 mots (titre compris)**
+**Total : 160 mots (titre compris)**
 
 ---
 
@@ -318,11 +318,11 @@ Pour ma part, je suis favorable aux grandes compétitions sportives, à conditio
 
 Les deux documents abordent l’interdiction des voitures en ville. Le premier annonce moins d’accidents, de dépendance au pétrole et de pollution. De son côté, le second reconnaît ces bénéfices, mais exige des transports en commun, des stationnements périphériques et des autorisations pour les services essentiels.
 
-**Partie 2 — Point de vue personnel (98 mots)**
+**Partie 2 — Point de vue personnel (105 mots)**
 
-Pour ma part, je suis favorable à l’interdiction des voitures en centre-ville, à condition que les habitants puissent s’y rendre en bus. Tout d’abord, réduire la circulation améliore la qualité de l’air. Les piétons respirent ainsi moins de gaz d’échappement. De plus, les trajets à pied deviennent plus sûrs. Par exemple, devant l’école, les enfants peuvent rejoindre leurs parents sans passer entre les voitures. Cependant, il faut laisser l’accès aux livreurs, aux policiers et aux services d’urgence. En conclusion, avant de fermer le centre aux voitures, il faut que la ville prévoie des bus et des autorisations spéciales.
+Pour ma part, je suis favorable à l’interdiction des voitures en centre-ville, à condition que les habitants puissent s’y rendre en bus. Tout d’abord, réduire la circulation améliore la qualité de l’air. Les piétons respirent ainsi moins de gaz d’échappement. De plus, les trajets à pied deviennent plus sûrs. Par exemple, devant l’école, les enfants peuvent rejoindre leurs parents sans passer entre les voitures. Cependant, en cas d’accident, une ambulance doit pouvoir s’arrêter devant cette même école. En conclusion, avant de fermer le centre aux voitures, il faut que la ville prévoie des bus et garantisse l’accès aux livreurs, aux policiers et aux services d’urgence.
 
-**Total : 152 mots (titre compris)**
+**Total : 159 mots (titre compris)**
 
 ---
 
@@ -336,11 +336,11 @@ Pour ma part, je suis favorable à l’interdiction des voitures en centre-ville
 
 Les deux documents abordent les menus sans viande à la cantine scolaire. Le premier soutient cette mesure pour des raisons de santé et de coût, et indique qu’elle plaît globalement aux familles. En revanche, le second craint de priver certains enfants de viande et de pénaliser les éleveurs locaux. Il rappelle que beaucoup d’élèves préfèrent le bœuf au soja.
 
-**Partie 2 — Point de vue personnel (100 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je suis favorable à deux repas sans viande par semaine, à condition qu’ils soient équilibrés. Tout d’abord, les enfants découvrent d’autres sources de protéines. Dans un couscous, ils peuvent goûter des pois chiches à la place du poulet. De plus, les repas sans viande peuvent coûter moins cher. Par exemple, la cantine pourrait remplacer le bœuf par des lentilles et proposer un fruit frais avec les économies réalisées. Cependant, certains enfants mangent rarement de la viande chez eux et comptent sur la cantine pour en avoir. En conclusion, je varierais les menus sans supprimer complètement la viande.
+Pour ma part, je suis favorable à deux repas sans viande par semaine, à condition qu’ils soient équilibrés. Tout d’abord, les enfants découvrent d’autres sources de protéines. Dans un couscous, ils peuvent goûter des pois chiches à la place du poulet. De plus, les repas sans viande peuvent coûter moins cher. Par exemple, la cantine pourrait remplacer le bœuf par des lentilles et proposer un fruit frais avec les économies réalisées. Cependant, faire des économies ne justifie pas de supprimer complètement la viande. Certains enfants n’en mangent qu’à la cantine. En conclusion, je proposerais deux repas végétariens par semaine et je garderais de la viande au menu les autres jours.
 
-**Total : 166 mots (titre compris)**
+**Total : 176 mots (titre compris)**
 
 ---
 

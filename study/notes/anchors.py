@@ -24,8 +24,8 @@ from study.expression.eo.tache_2.dialogues import dialogue_response, published_d
 
 _EE_TACHE_THREE_POSITION_PATTERN = re.compile(
     r"(?P<stance>Pour ma part,.*?\s+)"
-    r"(?P<argument_1>Tout d[’']abord,.*?\s+)"
-    r"(?P<argument_2>De plus,.*?\s+)"
+    r"(?P<argument_1>(?:Tout d[’']abord,|En effet,(?!.*Tout d[’']abord,)).*?\s+)"
+    r"(?P<argument_2>De plus,.*?\s+)?"
     r"(?P<nuance>(?:Cependant|Toutefois|Néanmoins|En revanche),.*?\s+)?"
     r"(?P<conclusion>En conclusion,.*)",
     re.DOTALL,
@@ -37,8 +37,9 @@ def ee_tache_three_position_blocks(text):
     if not match:
         return ()
     blocks = []
+    first_label = "Argument 1" if match["argument_2"] else "Argument"
     for label, value in zip(
-        ("Position", "Argument 1", "Argument 2", "Nuance", "Conclusion"),
+        ("Position", first_label, "Argument 2", "Nuance", "Conclusion"),
         match.groups(),
     ):
         if value:

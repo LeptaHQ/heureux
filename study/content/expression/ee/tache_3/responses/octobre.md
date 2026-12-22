@@ -32,7 +32,7 @@ Les deux documents abordent les compagnies aériennes à bas prix. Le premier ap
 
 **Partie 2 — Point de vue personnel (108 mots)**
 
-Pour ma part, je pense qu’un vol à bas prix est une bonne affaire pour un trajet court, à condition que la sécurité soit garantie. Tout d’abord, ces tarifs rendent les voyages accessibles aux petits budgets. Un étudiant peut ainsi rentrer voir sa famille plus souvent. De plus, on peut éviter de payer des services inutiles. Par exemple, pour une heure de vol, je me passe facilement d’un repas à bord. Cependant, les frais de bagage peuvent augmenter la facture. Avec une valise, un aller-retour à bas prix vers l’Espagne peut coûter plus cher qu’un billet classique. En conclusion, avant de réserver, je comparerais les prix, bagages compris.
+Pour ma part, je pense qu’un vol à bas prix est une bonne affaire, à condition que le prix final reste intéressant. Tout d’abord, ces tarifs permettent de voyager plus souvent. Par exemple, un étudiant peut rentrer voir sa famille deux fois par an au lieu d’une. De plus, on ne paie pas de services inutiles. Pour une heure de vol, je n’ai pas besoin d’un repas à bord. Cependant, le prix affiché n’est pas toujours celui qu’on paie. Un billet à trente euros peut en coûter cent avec une valise. En conclusion, avant de réserver, je tiendrais compte du prix du billet et des frais de bagage.
 
 **Total : 174 mots (titre compris)**
 
@@ -48,11 +48,11 @@ Pour ma part, je pense qu’un vol à bas prix est une bonne affaire pour un tra
 
 Les deux documents abordent les cours de langue en ligne. Le premier apprécie leur flexibilité, leur accès depuis tout lieu et les économies de transport. En revanche, le second rappelle qu’une connexion fiable, un équipement adapté, de l’autonomie et une forte motivation sont nécessaires pour éviter le découragement et l’abandon.
 
-**Partie 2 — Point de vue personnel (109 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je trouve les cours de langue en ligne efficaces, à condition que les élèves puissent parler régulièrement avec un professeur. Tout d’abord, on peut étudier à son rythme. Par exemple, je peux revoir une vidéo en français jusqu’à ce que je comprenne le dialogue sans sous-titres. De plus, les conseils d’un professeur m’encouragent à continuer. Quand il me montre comment placer mes lèvres, j’arrive enfin à prononcer le « u » de « rue ». Cependant, si la connexion est mauvaise, le professeur distingue mal « rue » de « roue ». En conclusion, je recommande d’échanger avec le professeur après les exercices et de lui envoyer un enregistrement si le son se coupe.
+Pour ma part, je pense qu’on peut apprendre une langue en ligne, à condition que les élèves puissent parler régulièrement avec un professeur. Tout d’abord, on étudie quand on veut. Par exemple, une infirmière qui travaille la nuit peut suivre sa leçon l’après-midi. De plus, on avance à son rythme. Quand je ne comprends pas un dialogue, je peux réécouter la vidéo plusieurs fois. Cependant, si on fait seulement des exercices, on apprend des mots sans oser parler. Le jour où il faut répondre au téléphone, on reste bloqué. En conclusion, je ferais mes exercices en ligne pendant la semaine et je parlerais avec un professeur par vidéo le samedi.
 
-**Total : 166 mots (titre compris)**
+**Total : 167 mots (titre compris)**
 
 ---
 
@@ -60,15 +60,15 @@ Pour ma part, je trouve les cours de langue en ligne efficaces, à condition que
 
 **Sujet :** Vaut-il mieux vieillir auprès de sa famille ou en maison de retraite ?
 
-### Les maisons de retraite : accompagner sans rompre les liens
+### Les maisons de retraite : des soins à un prix abordable
 
 **Partie 1 — Synthèse (54 mots)**
 
 Les deux documents abordent la prise en charge des personnes âgées. Le premier préfère la vie avec les jeunes générations et trouve étrange de confier un proche à des personnes inconnues. En revanche, le second affirme que les maisons de retraite réduisent l’isolement, assurent des soins adaptés et rassurent les familles, malgré leur coût.
 
-**Partie 2 — Point de vue personnel (109 mots)**
+**Partie 2 — Point de vue personnel (108 mots)**
 
-Pour ma part, je préfère une maison de retraite proche de la famille lorsque les soins deviennent difficiles à assurer à domicile. Tout d’abord, le personnel peut repérer rapidement un problème. Par exemple, une aide-soignante qui voit une résidente perdre l’appétit plusieurs jours de suite peut prévenir l’infirmière. De plus, les activités communes rompent l’isolement. Une partie de cartes permet de discuter avec ses voisins même les jours sans visite. Cependant, ces soins et ces activités ont un coût. La pension de la personne ne suffit pas toujours à payer le séjour. En conclusion, je choisirais un établissement proche, à condition que le prix reste abordable pour la famille.
+Pour ma part, je préfère la maison de retraite pour une personne dépendante, à condition que le prix reste abordable. Tout d’abord, elle y reçoit de l’aide à toute heure. Par exemple, si elle tombe pendant que ses enfants sont au travail, une aide-soignante peut la relever. De plus, elle rencontre des personnes de son âge. Jouer aux cartes ensemble l’aide à se sentir moins seule. Cependant, si sa pension ne suffit pas, ses enfants doivent payer la différence chaque mois. Toutes les familles n’en ont pas les moyens. En conclusion, je comparerais les prix et les aides. Si c’était trop cher, je choisirais une aide à domicile.
 
 **Total : 172 mots (titre compris)**
 

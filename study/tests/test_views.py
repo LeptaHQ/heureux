@@ -1232,6 +1232,32 @@ class EeTacheThreePageTests(TestCase):
         )
         self.assertEqual("".join(block["text"] + block["separator"] for block in blocks), text)
 
+    def test_outline_accepts_one_developed_argument_followed_by_a_nuance(self):
+        text = (
+            "Pour ma part, voici mon avis. En effet, voici ma seule raison. "
+            "Par exemple, voici un cas concret. Cependant, voici une limite. "
+            "En conclusion, voici mon bilan."
+        )
+        blocks = ee_tache_three_position_blocks(text)
+        self.assertEqual(
+            [block["label"] for block in blocks],
+            ["Position", "Argument", "Nuance", "Conclusion"],
+        )
+        self.assertEqual("".join(block["text"] + block["separator"] for block in blocks), text)
+
+    def test_outline_keeps_an_explained_position_before_two_arguments(self):
+        text = (
+            "Pour ma part, voici mon avis. En effet, le sujet est important. "
+            "Tout d’abord, voici un argument. De plus, en voici un autre. "
+            "En conclusion, voici mon bilan."
+        )
+        blocks = ee_tache_three_position_blocks(text)
+        self.assertEqual(
+            [block["label"] for block in blocks],
+            ["Position", "Argument 1", "Argument 2", "Conclusion"],
+        )
+        self.assertIn("En effet,", blocks[0]["text"])
+
     @classmethod
     def setUpTestData(cls):
         command = Command()

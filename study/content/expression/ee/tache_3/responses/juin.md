@@ -30,11 +30,11 @@ Pour ma part, je préfère envoyer un CV sans photo pour que le recruteur s’in
 
 Les deux documents abordent la colocation entre adultes. Le premier recommande de fixer des règles et de discuter des problèmes de bruit, de visites ou de ménage. De son côté, le second souligne que le partage du loyer et des charges permet de vivre dans un logement plus spacieux à moindre coût.
 
-**Partie 2 — Point de vue personnel (108 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je trouve la colocation avantageuse, à condition que les règles soient claires dès le départ. Tout d’abord, le partage du loyer permet de vivre plus confortablement. Par exemple, pour le prix d’un studio, je peux louer une chambre dans une maison avec jardin. De plus, des règles claires protègent le sommeil de chacun. Comme je me lève tôt, mon colocataire écoute sa musique au casque après vingt-deux heures. Cependant, si je commence à travailler de nuit, sa musique risque de me réveiller en pleine journée. En conclusion, avant d’emménager, je proposerais de fixer des heures de calme et de les revoir si nos horaires changent.
+Pour ma part, je pense que la colocation est avantageuse, à condition que les règles soient claires et que chacun ait sa propre chambre. Tout d’abord, des règles claires évitent les conflits. Par exemple, si nous décidons que chacun lave sa vaisselle après le repas, personne n’a à nettoyer la cuisine à la place des autres. De plus, une chambre à soi permet de se reposer. Quand mes colocataires reçoivent des amis dans le salon, je peux fermer ma porte et lire au calme. En conclusion, si ces deux conditions sont réunies, je choisirais la colocation. Pour le prix d’un studio, je pourrais vivre dans un grand appartement en centre-ville.
 
-**Total : 170 mots (titre compris)**
+**Total : 172 mots (titre compris)**
 
 ---
 
@@ -50,7 +50,7 @@ Les deux documents abordent l’aide aux personnes sans abri. Le premier présen
 
 **Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je pense que les dons en hiver sont utiles, mais qu’ils ne suffisent pas. Tout d’abord, ils répondent à un besoin urgent. Par exemple, une association peut payer une nuit d’hôtel à une famille qui dort dans la rue. De plus, un suivi régulier aide cette famille à trouver un logement durable. Un bénévole peut l’accompagner aux visites et l’aider à préparer son dossier. Cependant, entre le dépôt du dossier et la remise des clés, plusieurs mois peuvent passer. La famille a encore besoin d’un toit pendant ce temps. En conclusion, je donnerais toute l’année aux associations qui hébergent les familles en attendant qu’elles trouvent un logement.
+Pour ma part, je pense que les dons en hiver sont utiles, mais qu’ils ne suffisent pas. Tout d’abord, ils répondent à un besoin urgent. Par exemple, une association peut payer une nuit d’hôtel à une famille qui dort dans la rue. De plus, ils permettent d’acheter des couvertures et des repas chauds quand il fait froid. Cependant, au printemps, les dons diminuent et cette famille n’a toujours pas de logement. Pour trouver un appartement et un emploi, elle a besoin d’aide pendant plusieurs mois. En conclusion, je préférerais donner une petite somme chaque mois plutôt qu’une grosse somme en décembre. Ainsi, les associations pourraient aider les familles toute l’année.
 
 **Total : 177 mots (titre compris)**
 
@@ -84,10 +84,10 @@ Pour ma part, je pense que le travail doit avoir une place importante dans notre
 
 Les deux documents abordent les lieux où faire ses courses. Le premier valorise la variété, le stationnement et les promotions des supermarchés. En revanche, le second défend les commerces de quartier pour soutenir l’économie locale, obtenir des produits frais de qualité et renforcer la convivialité entre voisins.
 
-**Partie 2 — Point de vue personnel (104 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je privilégie les commerces de quartier sans renoncer aux supermarchés. Tout d’abord, faire mes courses près de chez moi me fait gagner du temps. Je peux passer à la boulangerie en rentrant du travail. De plus, mes achats contribuent à maintenir des emplois dans le quartier. Par exemple, grâce aux clients qui viennent chaque matin, le boulanger peut continuer à payer son apprenti. Cependant, pour une famille qui achète trois baguettes par jour, même une petite différence de prix compte. En conclusion, à prix égal, je choisirais le boulanger du quartier. Pour les grosses courses, je profiterais des promotions du supermarché.
+Pour ma part, je préfère les commerces de proximité, à condition que leurs prix restent raisonnables. Tout d’abord, je gagne du temps. Par exemple, je peux acheter mon pain et mes légumes en rentrant à pied du travail. De plus, ces magasins font vivre le quartier. On y parle avec ses voisins, et les commerçants peuvent garder leurs employés. Cependant, certains produits y coûtent plus cher. Pour une famille de cinq personnes, payer un euro de plus pour chaque produit représente une grosse somme à la fin du mois. En conclusion, j’achèterais les produits frais dans mon quartier et j’irais au supermarché une fois par mois pour profiter des promotions.
 
-**Total : 159 mots (titre compris)**
+**Total : 165 mots (titre compris)**
 
 ---

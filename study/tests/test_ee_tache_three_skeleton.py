@@ -1,4 +1,4 @@
-"""Fixed structure for every EE Tâche 3 model answer."""
+"""Shared structure for every EE Tâche 3 model answer."""
 
 import re
 
@@ -46,6 +46,7 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
     )
     stance_marker = "Pour ma part,"
     first_argument_marker = "Tout d’abord,"
+    single_argument_marker = "En effet,"
     concrete_support_marker = "Par exemple,"
     second_argument_marker = "De plus,"
     nuance_marker = "Cependant,"
@@ -53,7 +54,7 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
     support_pattern = re.compile(
         r"[.!?:]\s+\S"
         r"|[,;]\s*(?:car|parce que|puisque|ce qui|afin de|de sorte que|si|à condition que|alors qu)\b"
-        r"|\blorsque\b",
+        r"|\b(?:lorsque|quand|comme)\b|,\s+et\b",
         re.IGNORECASE,
     )
 
@@ -71,38 +72,35 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
         cls.response_by_key = {row.content_key: row for row in cls.responses}
 
     def assert_opinion_skeleton(self, text):
-        self.assertTrue(text.startswith(self.stance_marker), text)
-        offsets = (
-            text.find(self.stance_marker),
-            text.find(self.first_argument_marker),
-            text.find(self.second_argument_marker),
-            text.find(self.nuance_marker),
-            text.find(self.conclusion_marker),
-        )
-        self.assertTrue(all(offset >= 0 for offset in offsets), text)
-        self.assertEqual(offsets, tuple(sorted(offsets)), text)
-        self.assertIn(self.concrete_support_marker, text[offsets[1]:offsets[3]])
-        first_argument = text[offsets[1]:offsets[2]]
-        second_argument = text[offsets[2]:offsets[3]]
-        self.assertGreaterEqual(content._ee_word_count(first_argument), 8, text)
-        self.assertGreaterEqual(content._ee_word_count(second_argument), 8, text)
-        self.assertRegex(first_argument, self.support_pattern, text)
-        self.assertRegex(second_argument, self.support_pattern, text)
         blocks = ee_tache_three_position_blocks(text)
-        self.assertEqual(
-            [block["label"] for block in blocks],
-            ["Position", "Argument 1", "Argument 2", "Nuance", "Conclusion"],
+        parts = {block["label"]: block["text"] for block in blocks}
+        self.assertIn(
+            list(parts),
+            (
+                ["Position", "Argument 1", "Argument 2", "Nuance", "Conclusion"],
+                ["Position", "Argument 1", "Argument 2", "Conclusion"],
+                ["Position", "Argument", "Nuance", "Conclusion"],
+            ),
+            text,
         )
         self.assertEqual("".join(block["text"] + block["separator"] for block in blocks), text)
-        for marker in (
-            self.stance_marker,
-            self.first_argument_marker,
-            self.concrete_support_marker,
-            self.second_argument_marker,
-            self.nuance_marker,
-            self.conclusion_marker,
-        ):
-            self.assertEqual(text.count(marker), 1, text)
+        markers = {
+            "Position": self.stance_marker,
+            "Argument": self.single_argument_marker,
+            "Argument 1": self.first_argument_marker,
+            "Argument 2": self.second_argument_marker,
+            "Nuance": self.nuance_marker,
+            "Conclusion": self.conclusion_marker,
+        }
+        for label, part in parts.items():
+            self.assertTrue(part.startswith(markers[label]), text)
+            self.assertEqual(text.count(markers[label]), 1, text)
+            if label.startswith("Argument"):
+                self.assertGreaterEqual(content._ee_word_count(part), 8, text)
+                self.assertRegex(part, self.support_pattern, text)
+            else:
+                self.assertNotIn(self.concrete_support_marker, part, text)
+        self.assertEqual(text.count(self.concrete_support_marker), 1, text)
         self.assertNotRegex(text, r"\b(?:Argument [12]|Stance)\b")
 
     def assert_synthesis_frame(self, text):
@@ -173,16 +171,8 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
             effective["ee-tache3:janvier:combinaison-2"].position_claire,
         )
         self.assertIn(
-            "aux livreurs, aux policiers et aux services d’urgence",
+            "un accès pour les livreurs et les secours",
             effective["ee-tache3:janvier:combinaison-17"].position_claire,
-        )
-        self.assertIn(
-            "un aller-retour à bas prix vers l’Espagne",
-            effective["ee-tache3:janvier:combinaison-19"].position_claire,
-        )
-        self.assertIn(
-            "boire pendant une courte pause sans quitter l’établissement",
-            effective["ee-tache3:janvier:combinaison-1"].position_claire,
         )
         self.assertNotIn(
             "De plus, certaines populations trop nombreuses peuvent toutefois",
@@ -233,15 +223,14 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
     def test_rewritten_examples_support_the_developed_argument(self):
         effective = self.response_by_key
         flight = effective["ee-tache3:janvier:combinaison-19"].position_claire
-        self.assertIn("les frais de bagage peuvent augmenter la facture", flight)
-        self.assertIn("Avec une valise, un aller-retour à bas prix", flight)
-        self.assertIn("peut coûter plus cher qu’un billet classique", flight)
-        self.assertIn("à condition que la sécurité soit garantie", flight)
-        self.assertIn("je comparerais les prix, bagages compris", flight)
+        self.assertIn("à condition que le prix final reste intéressant", flight)
+        self.assertIn("Un billet à trente euros peut en coûter cent avec une valise", flight)
+        self.assertIn("du prix du billet et des frais de bagage", flight)
         self.assertNotIn("meilleures garanties de sécurité", flight)
         devices = effective["ee-tache3:aout:combinaison-13"].position_claire
-        self.assertIn("Des mises à jour régulières corrigent certaines failles, mais pas toutes", devices)
-        self.assertIn("je limiterais l’accès à mes données", devices)
+        self.assertIn("à condition que ces appareils soient bien protégés", devices)
+        self.assertIn("si un cambrioleur pirate la caméra", devices)
+        self.assertIn("toutes les mises à jour", devices)
         street_art = effective["ee-tache3:novembre:combinaison-10"].position_claire
         self.assertIn("faire connaître leur travail", street_art)
         self.assertIn("une visite guidée des fresques avec les artistes du quartier", street_art)
@@ -249,14 +238,14 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
 
     def test_homework_answers_distinguish_revision_from_equal_access_to_help(self):
         revision = self.response_by_key["ee-tache3:mars:combinaison-6"].position_claire
-        self.assertIn("à condition que les enfants puissent les faire seuls en quinze minutes", revision)
+        self.assertIn("à condition qu’ils ne durent pas plus de quinze minutes", revision)
         self.assertIn("fermer son cahier et les écrire de mémoire", revision)
-        self.assertIn("les exercices difficiles pour la classe", revision)
+        self.assertIn("un enfant est fatigué", revision)
+        self.assertIn("les exercices nouveaux pour la classe", revision)
         access = self.response_by_key["ee-tache3:juillet:combinaison-9"].position_claire
-        self.assertIn("apprendre deux vers chaque soir", access)
-        self.assertIn("les vers qu’il oublie", access)
-        self.assertIn("réciter un poème sans le comprendre", access)
-        self.assertIn("une étude gratuite après la classe", access)
+        self.assertIn("à condition que chacun puisse les faire seul et rapidement", access)
+        self.assertIn("tous les élèves n’ont pas les mêmes chances", access)
+        self.assertIn("les exercices difficiles pour la classe", access)
 
     def opinion_blocks(self, key):
         opinion = self.response_by_key[key].position_claire
@@ -265,25 +254,21 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
             for block in ee_tache_three_position_blocks(opinion)
         }
 
-    def test_tablet_feedback_and_its_limit_concern_the_same_dictation(self):
+    def test_tablet_nuance_explains_the_condition_in_the_position(self):
         blocks = self.opinion_blocks("ee-tache3:mars:combinaison-7")
-        self.assertIn("réécouter une phrase", blocks["Argument 1"])
-        self.assertIn("« a » au lieu de « à »", blocks["Argument 2"])
-        self.assertIn("ajouter l’accent sans comprendre", blocks["Nuance"])
-        self.assertIn("je garderais la dictée sur tablette", blocks["Conclusion"])
-        self.assertIn("expliquer la règle", blocks["Conclusion"])
-        self.assertIn("l’appliquer dans une autre phrase", blocks["Conclusion"])
-        self.assertNotIn("nuages", " ".join(blocks.values()))
+        self.assertIn("échanger avec leur professeur", blocks["Position"])
+        self.assertIn("personne ne lui explique ses erreurs", blocks["Nuance"])
+        self.assertIn("le professeur expliquerait toujours la leçon", blocks["Conclusion"])
 
-    def test_drinks_model_weighs_school_funding_against_sugar_consumption(self):
+    def test_drinks_nuance_explains_why_water_must_be_affordable(self):
         blocks = self.opinion_blocks("ee-tache3:janvier:combinaison-1")
         self.assertIn(
             "puissent y acheter de l’eau et des boissons peu sucrées à des prix abordables",
             blocks["Position"],
         )
-        self.assertIn("payer le car", blocks["Argument 2"])
-        self.assertIn("vente de sodas pour payer le car", blocks["Nuance"])
+        self.assertIn("si l’eau coûte plus cher que le soda", blocks["Nuance"])
         self.assertIn("sans sodas", blocks["Conclusion"])
+        self.assertIn("je vendrais l’eau à petit prix", blocks["Conclusion"])
 
     def test_every_practice_question_has_two_texts_and_a_comparison(self):
         for source in self.sources:

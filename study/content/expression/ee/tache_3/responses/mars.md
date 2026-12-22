@@ -12,11 +12,11 @@
 
 Les deux documents abordent les vêtements de marque chez les jeunes. Le premier les présente comme un moyen d’exprimer sa personnalité et son appartenance à un groupe. En revanche, le second rappelle que les enfants grandissent vite et abîment facilement leurs habits en jouant, ce qui limite leur durée d’usage.
 
-**Partie 2 — Point de vue personnel (104 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, j’achèterais parfois un vêtement de marque à mon enfant, à condition qu’il puisse le porter longtemps. Tout d’abord, le laisser choisir lui permet d’exprimer ses goûts. Par exemple, il peut porter le maillot de son équipe préférée. De plus, l’enfant apprend à gérer son budget. Pour la même somme, il peut acheter un maillot de marque ou deux tee-shirts sans marque. Cependant, payer ce maillot deux fois plus cher ne veut pas dire qu’il résistera mieux aux lavages. En conclusion, je tiendrais compte de ses goûts, mais je vérifierais la solidité du tissu avant de payer plus cher pour une marque.
+Pour ma part, j’achèterais parfois un vêtement de marque à mon enfant, à condition qu’il puisse le porter longtemps. Tout d’abord, les vêtements permettent aux jeunes d’exprimer leurs goûts. Par exemple, un adolescent passionné de football est fier de porter le maillot de son équipe. De plus, une marque peut l’aider à se sentir accepté, surtout quand il arrive dans un nouveau collège. Cependant, les enfants grandissent vite. Si un pantalon à cent euros est trop petit au bout de six mois, les parents ont dépensé beaucoup d’argent pour rien. En conclusion, j’achèterais un manteau de marque un peu grand, mais je choisirais des pantalons moins chers pour jouer dehors.
 
-**Total : 161 mots (titre compris)**
+**Total : 167 mots (titre compris)**
 
 ---
 
@@ -66,11 +66,11 @@ Pour ma part, je préfère donner aux enfants le goût de lire plutôt que de le
 
 Les deux documents abordent les produits biologiques faits maison. Le premier valorise le contrôle des ingrédients, les économies, la créativité et la réduction des emballages. En revanche, le second souligne le temps de préparation, le coût initial et les risques d’irritation ou de contamination liés aux erreurs de formulation et de conservation.
 
-**Partie 2 — Point de vue personnel (108 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je trouve utile de préparer soi-même des produits d’entretien bio quand la recette est simple. Tout d’abord, réutiliser le même flacon réduit les déchets. Chaque fois que je le remplis, c’est une bouteille en plastique de moins à jeter. De plus, je peux choisir les ingrédients qui me conviennent. Par exemple, je prépare un nettoyant sans parfum pour ma table, car les odeurs fortes me dérangent. Cependant, même un nettoyant naturel sans parfum peut irriter la peau si je me trompe dans les quantités. En conclusion, je prépare mon nettoyant seulement si la recette précise les quantités et la durée de conservation. Sinon, je l’achète.
+Pour ma part, je trouve utile de fabriquer certains produits soi-même, à condition que la recette soit simple et fiable. Tout d’abord, on réduit ses déchets. Par exemple, je remplis toujours le même flacon de nettoyant au lieu d’acheter une bouteille chaque mois. De plus, on choisit les ingrédients. Une personne qui ne supporte pas les parfums peut préparer un produit sans odeur. Cependant, un produit naturel n’est pas toujours sans danger. Si on se trompe dans les quantités ou si on le conserve trop longtemps, il peut irriter la peau. En conclusion, je fabriquerais un nettoyant pour la cuisine, mais j’achèterais les crèmes, qui sont plus difficiles à conserver.
 
-**Total : 169 mots (titre compris)**
+**Total : 171 mots (titre compris)**
 
 ---
 
@@ -86,7 +86,7 @@ Les deux documents abordent les écoles privées et publiques. Le premier expliq
 
 **Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je préfère l’école publique, car il faut que tous les enfants aient les mêmes chances. Tout d’abord, une école publique bien financée peut aider les élèves en difficulté. Ils peuvent ainsi revoir leurs leçons avec un professeur sans payer de cours privés. De plus, la mixité sociale aide les élèves à tenir compte des moyens de chacun. Par exemple, pour inclure un camarade sans ordinateur, le groupe peut préparer son exposé à la bibliothèque. Cependant, l’entraide ne remplace pas le suivi que certains parents recherchent dans le privé. En conclusion, je choisirais l’école publique, à condition que chaque élève puisse y recevoir l’aide dont il a besoin.
+Pour ma part, je choisirais l’école publique, à condition que chaque élève y reçoive l’aide dont il a besoin. Tout d’abord, elle est gratuite et ouverte à tous. Une famille modeste peut donc y inscrire ses enfants sans payer de frais. De plus, les élèves y rencontrent des camarades de milieux différents. Par exemple, en préparant un exposé avec un camarade qui n’a pas d’ordinateur, on comprend que tout le monde n’a pas les mêmes moyens. Cependant, avec trente-cinq élèves par classe, un professeur a du mal à aider chacun. En conclusion, je défendrais l’école publique, mais avec des classes moins nombreuses, pour que tous les élèves soient bien suivis.
 
 **Total : 165 mots (titre compris)**
 
@@ -96,17 +96,17 @@ Pour ma part, je préfère l’école publique, car il faut que tous les enfants
 
 **Sujet :** Les devoirs à la maison : pour ou contre ?
 
-### Les devoirs à la maison : utiles sans créer d’inégalités
+### Les devoirs à la maison : utiles s’ils restent courts
 
 **Partie 1 — Synthèse (59 mots)**
 
 Les deux documents abordent les devoirs à la maison. Le premier estime qu’ils développent l’autonomie et renforcent le lien familial, mais qu’ils devraient être limités à quinze minutes par soir. En revanche, le second souligne qu’ils peuvent provoquer du stress et de la fatigue et renforcer les inégalités entre les élèves. Il considère que l’autonomie s’acquiert plutôt à l’école.
 
-**Partie 2 — Point de vue personnel (110 mots)**
+**Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, je trouve les devoirs utiles à condition que les enfants puissent les faire seuls en quinze minutes. Tout d’abord, une courte révision aide à retenir ce qu’on a appris en classe. Par exemple, un enfant peut relire trois mots difficiles, fermer son cahier et les écrire de mémoire. De plus, il apprend à s’organiser. En révisant un quart d’heure après le goûter, il garde le reste de la soirée pour jouer. Cependant, seul face à un exercice nouveau, il risque de passer ces quinze minutes sans savoir par où commencer. En conclusion, je garderais les révisions simples pour la maison et les exercices difficiles pour la classe.
+Pour ma part, je suis favorable aux devoirs à la maison, à condition qu’ils ne durent pas plus de quinze minutes. Tout d’abord, une courte révision aide à retenir la leçon. Par exemple, un enfant peut relire trois mots difficiles, fermer son cahier et les écrire de mémoire. De plus, l’enfant devient plus autonome, car il travaille sans l’aide de ses parents. Cependant, après une longue journée d’école, un enfant est fatigué. Si les devoirs durent une heure, il s’énerve et il n’a plus le temps de jouer. En conclusion, je donnerais une courte révision chaque soir et je garderais les exercices nouveaux pour la classe.
 
-**Total : 178 mots (titre compris)**
+**Total : 174 mots (titre compris)**
 
 ---
 
@@ -120,11 +120,11 @@ Pour ma part, je trouve les devoirs utiles à condition que les enfants puissent
 
 Les deux documents abordent l’usage des technologies à l’école. Le premier soutient leur utilisation en soulignant leur rôle dans la préparation des élèves à l’avenir ainsi que leurs effets sur l’engagement, la créativité et l’autonomie. En revanche, le second met en garde contre un usage intensif, qui pourrait favoriser une dépendance aux écrans et réduire les interactions humaines.
 
-**Partie 2 — Point de vue personnel (104 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je suis favorable aux outils numériques à l’école, à condition que les élèves puissent aussi échanger avec leur professeur. Tout d’abord, les exercices sur tablette permettent à chacun d’avancer à son rythme. Ainsi, pendant une dictée, un élève peut réécouter une phrase sans faire attendre les autres. De plus, la correction est immédiate. Par exemple, l’application peut signaler à l’élève qu’il a écrit « a » au lieu de « à ». Cependant, l’élève peut ajouter l’accent sans comprendre pourquoi. En conclusion, je garderais la dictée sur tablette. Le professeur pourrait ensuite expliquer la règle et demander à l’élève de l’appliquer dans une autre phrase.
+Pour ma part, je suis favorable aux outils numériques à l’école, à condition que les élèves puissent aussi échanger avec leur professeur. Tout d’abord, ils permettent à chacun d’avancer à son rythme. Par exemple, pendant une dictée sur tablette, un élève peut réécouter une phrase sans faire attendre les autres. De plus, ils préparent les élèves à leur futur métier. Savoir utiliser Excel est utile dans un bureau. Cependant, une tablette ne voit pas qu’un élève est perdu. S’il travaille toujours seul devant son écran, personne ne lui explique ses erreurs. En conclusion, j’utiliserais les tablettes pour certains exercices, mais le professeur expliquerait toujours la leçon à toute la classe.
 
-**Total : 170 mots (titre compris)**
+**Total : 176 mots (titre compris)**
 
 ---
 
@@ -140,7 +140,7 @@ Les deux documents abordent les compagnies aériennes à bas prix. Le premier ap
 
 **Partie 2 — Point de vue personnel (108 mots)**
 
-Pour ma part, je pense qu’un vol à bas prix est une bonne affaire pour un trajet court, à condition que la sécurité soit garantie. Tout d’abord, ces tarifs rendent les voyages accessibles aux petits budgets. Un étudiant peut ainsi rentrer voir sa famille plus souvent. De plus, on peut éviter de payer des services inutiles. Par exemple, pour une heure de vol, je me passe facilement d’un repas à bord. Cependant, les frais de bagage peuvent augmenter la facture. Avec une valise, un aller-retour à bas prix vers l’Espagne peut coûter plus cher qu’un billet classique. En conclusion, avant de réserver, je comparerais les prix, bagages compris.
+Pour ma part, je pense qu’un vol à bas prix est une bonne affaire, à condition que le prix final reste intéressant. Tout d’abord, ces tarifs permettent de voyager plus souvent. Par exemple, un étudiant peut rentrer voir sa famille deux fois par an au lieu d’une. De plus, on ne paie pas de services inutiles. Pour une heure de vol, je n’ai pas besoin d’un repas à bord. Cependant, le prix affiché n’est pas toujours celui qu’on paie. Un billet à trente euros peut en coûter cent avec une valise. En conclusion, avant de réserver, je tiendrais compte du prix du billet et des frais de bagage.
 
 **Total : 174 mots (titre compris)**
 
@@ -156,11 +156,11 @@ Pour ma part, je pense qu’un vol à bas prix est une bonne affaire pour un tra
 
 Les deux documents abordent les lieux où faire ses courses. Le premier apprécie le choix, le stationnement et les promotions des supermarchés. En revanche, le second propose de les boycotter pendant un mois pour soutenir les petits commerces. Il promet des produits frais et des échanges avec les voisins.
 
-**Partie 2 — Point de vue personnel (104 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je privilégie les commerces de quartier sans renoncer aux supermarchés. Tout d’abord, faire mes courses près de chez moi me fait gagner du temps. Je peux passer à la boulangerie en rentrant du travail. De plus, mes achats contribuent à maintenir des emplois dans le quartier. Par exemple, grâce aux clients qui viennent chaque matin, le boulanger peut continuer à payer son apprenti. Cependant, pour une famille qui achète trois baguettes par jour, même une petite différence de prix compte. En conclusion, à prix égal, je choisirais le boulanger du quartier. Pour les grosses courses, je profiterais des promotions du supermarché.
+Pour ma part, je préfère les commerces de proximité, à condition que leurs prix restent raisonnables. Tout d’abord, je gagne du temps. Par exemple, je peux acheter mon pain et mes légumes en rentrant à pied du travail. De plus, ces magasins font vivre le quartier. On y parle avec ses voisins, et les commerçants peuvent garder leurs employés. Cependant, certains produits y coûtent plus cher. Pour une famille de cinq personnes, payer un euro de plus pour chaque produit représente une grosse somme à la fin du mois. En conclusion, j’achèterais les produits frais dans mon quartier et j’irais au supermarché une fois par mois pour profiter des promotions.
 
-**Total : 160 mots (titre compris)**
+**Total : 166 mots (titre compris)**
 
 ---
 
@@ -192,11 +192,11 @@ Pour ma part, je pense que l’autorité des parents est nécessaire, mais qu’
 
 Les deux documents abordent les distributeurs de boissons à l’école. Le premier les présente comme un service pratique qui peut offrir des choix sains et financer des projets scolaires. En revanche, le second craint que les boissons trop sucrées favorisent l’obésité et le diabète chez les élèves.
 
-**Partie 2 — Point de vue personnel (109 mots)**
+**Partie 2 — Point de vue personnel (108 mots)**
 
-Pour ma part, je suis favorable aux distributeurs de boissons au lycée, à condition que les élèves puissent y acheter de l’eau et des boissons peu sucrées à des prix abordables. Tout d’abord, ces machines permettent d’acheter à boire pendant une courte pause sans quitter l’établissement, même lorsque la cafétéria est fermée. De plus, les bénéfices peuvent financer des sorties scolaires. Par exemple, le lycée pourrait payer le car pour aller au théâtre. Cependant, si le lycée compte sur la vente de sodas pour payer le car, il risque d’encourager la consommation de boissons trop sucrées. En conclusion, j’installerais des distributeurs sans sodas, quitte à financer moins de sorties.
+Pour ma part, je suis favorable aux distributeurs de boissons au lycée, à condition que les élèves puissent y acheter de l’eau et des boissons peu sucrées à des prix abordables. Tout d’abord, ils sont pratiques. Par exemple, un élève peut acheter une bouteille d’eau après le sport, même si la cafétéria est fermée. De plus, ils rapportent de l’argent au lycée. Avec cet argent, il peut réparer la salle de sport. Cependant, si l’eau coûte plus cher que le soda, beaucoup d’élèves choisiront le soda. Or, trop de sucre peut favoriser le diabète. En conclusion, j’installerais des distributeurs sans sodas et je vendrais l’eau à petit prix.
 
-**Total : 163 mots (titre compris)**
+**Total : 162 mots (titre compris)**
 
 ---
 
@@ -210,11 +210,11 @@ Pour ma part, je suis favorable aux distributeurs de boissons au lycée, à cond
 
 Les deux documents abordent la formation des cuisiniers. Le premier juge la formation et l’expérience indispensables, même quand on réussit ses recettes. De son côté, le second présente des cuisiniers formés en ligne qui se sont fait connaître sur les réseaux sociaux. Il cite aussi une amatrice devenue professionnelle, puis auteure de livres de cuisine.
 
-**Partie 2 — Point de vue personnel (106 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je pense qu’on peut commencer seul, mais qu’un stage est nécessaire pour devenir cuisinier professionnel. Tout d’abord, on peut s’exercer à son rythme. Par exemple, si mon poisson est trop sec, je réduis le temps de cuisson au prochain essai. De plus, les vidéos permettent d’apprendre des gestes précis. Je peux revoir au ralenti comment un chef découpe un poisson. Cependant, au restaurant, il faut qu’un cuisinier puisse servir dix filets de poisson à la fois sans en rater la cuisson. En conclusion, je compléterais ma formation en ligne par un stage en cuisine pour apprendre à gérer les commandes en plein service.
+Pour ma part, je pense qu’on peut devenir cuisinier professionnel en apprenant seul, à condition qu’on fasse un stage dans un restaurant. Tout d’abord, on trouve facilement des leçons sur Internet. Par exemple, on peut revoir une vidéo plusieurs fois pour apprendre à découper un poisson. De plus, on progresse en s’entraînant chez soi. Si le poisson est trop sec, on réduit le temps de cuisson la fois suivante. Cependant, préparer un dîner pour quatre amis est plus facile que de servir cinquante clients. Au restaurant, il faut cuire plusieurs plats en même temps. En conclusion, je commencerais seul, puis je ferais un stage pour apprendre à travailler en équipe.
 
-**Total : 170 mots (titre compris)**
+**Total : 174 mots (titre compris)**
 
 ---
 

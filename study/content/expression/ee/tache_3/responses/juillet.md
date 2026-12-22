@@ -30,11 +30,11 @@ Pour ma part, je suis contre la chasse de loisir. Tout d’abord, on peut profit
 
 Les deux documents abordent les produits biologiques faits maison. Le premier vante le contrôle des ingrédients, la personnalisation, les économies à long terme et la réduction des emballages plastiques. En revanche, le second alerte sur le temps, le coût initial et les risques d’une mauvaise formule ou conservation, notamment l’irritation et la contamination.
 
-**Partie 2 — Point de vue personnel (108 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je trouve utile de préparer soi-même des produits d’entretien bio quand la recette est simple. Tout d’abord, réutiliser le même flacon réduit les déchets. Chaque fois que je le remplis, c’est une bouteille en plastique de moins à jeter. De plus, je peux choisir les ingrédients qui me conviennent. Par exemple, je prépare un nettoyant sans parfum pour ma table, car les odeurs fortes me dérangent. Cependant, même un nettoyant naturel sans parfum peut irriter la peau si je me trompe dans les quantités. En conclusion, je prépare mon nettoyant seulement si la recette précise les quantités et la durée de conservation. Sinon, je l’achète.
+Pour ma part, je trouve utile de fabriquer certains produits soi-même, à condition que la recette soit simple et fiable. Tout d’abord, on réduit ses déchets. Par exemple, je remplis toujours le même flacon de nettoyant au lieu d’acheter une bouteille chaque mois. De plus, on choisit les ingrédients. Une personne qui ne supporte pas les parfums peut préparer un produit sans odeur. Cependant, un produit naturel n’est pas toujours sans danger. Si on se trompe dans les quantités ou si on le conserve trop longtemps, il peut irriter la peau. En conclusion, je fabriquerais un nettoyant pour la cuisine, mais j’achèterais les crèmes, qui sont plus difficiles à conserver.
 
-**Total : 169 mots (titre compris)**
+**Total : 171 mots (titre compris)**
 
 ---
 
@@ -48,11 +48,11 @@ Pour ma part, je trouve utile de préparer soi-même des produits d’entretien 
 
 Les deux documents abordent la livraison de repas au bureau. Le premier souligne le gain de temps, la diversité des plats et la disponibilité du service à toute heure. En revanche, le second déplore les retards stressants et le fait de déjeuner sans quitter son poste, qui prive les salariés d’une pause et accroît leur fatigue.
 
-**Partie 2 — Point de vue personnel (105 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je pense que la livraison au bureau fait gagner du temps, à condition que le repas arrive au début de la pause. Tout d’abord, on évite le trajet. Par exemple, si le restaurant se trouve à dix minutes à pied, on gagne vingt minutes sur l’aller-retour. De plus, le restaurant prépare les plats pendant qu’on travaille. Après une réunion, on peut donc discuter entre collègues au lieu d’attendre son repas. Cependant, si le livreur a une demi-heure de retard, on perd tout le temps gagné sur le trajet. En conclusion, je réserverais la livraison aux jours où je peux décaler ma pause.
+Pour ma part, je pense que la livraison au bureau fait gagner du temps, à condition que le repas arrive au début de la pause. En effet, on évite le trajet et la queue. Par exemple, si le restaurant se trouve à dix minutes à pied, on gagne déjà vingt minutes sur l’aller-retour. On peut donc manger tranquillement et se reposer un peu. Cependant, les livreurs ont beaucoup de commandes à midi. Si le repas arrive avec trente minutes de retard, on perd plus de temps qu’en allant au restaurant. En conclusion, je commanderais dès onze heures. Les jours où j’ai une réunion juste après la pause, j’apporterais mon repas.
 
-**Total : 171 mots (titre compris)**
+**Total : 176 mots (titre compris)**
 
 ---
 
@@ -66,11 +66,11 @@ Pour ma part, je pense que la livraison au bureau fait gagner du temps, à condi
 
 Les deux documents abordent la vidéosurveillance. Le premier souligne qu’elle rassure une majorité de Français dans les rues, les magasins et les transports, mais pas au travail. En revanche, le second la juge coûteuse, peu efficace contre les délits et lourde à gérer puisqu’il faut du personnel pour examiner les images.
 
-**Partie 2 — Point de vue personnel (106 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je suis favorable aux caméras dans les lieux publics comme les gares, à condition que seuls les agents autorisés puissent consulter les images. Tout d’abord, les images permettent de vérifier les témoignages. Après une chute, on peut voir si le voyageur a trébuché ou si quelqu’un l’a poussé. De plus, elles aident les agents à réagir rapidement. Par exemple, en voyant un quai bondé sur son écran, un agent peut demander à ses collègues d’en limiter l’accès. Cependant, sans personnel sur place, une caméra ne peut pas protéger les voyageurs. En conclusion, je m’en servirais pour aider les agents, pas pour les remplacer.
+Pour ma part, je suis favorable aux caméras dans les lieux publics, à condition qu’il y ait assez d’agents pour intervenir. Tout d’abord, elles rassurent les habitants. Par exemple, une personne qui attend seule son train le soir se sent plus en sécurité si le quai est surveillé. De plus, elles aident la police à retrouver un voleur. Après un vol de sac, les images peuvent montrer son visage. Cependant, une caméra peut filmer une agression, mais elle ne peut pas l’arrêter. Si aucun agent n’est à proximité, la victime reste seule. En conclusion, je me servirais des caméras dans les gares pour aider les agents, pas pour les remplacer.
 
-**Total : 163 mots (titre compris)**
+**Total : 167 mots (titre compris)**
 
 ---
 
@@ -120,11 +120,11 @@ Pour ma part, je pense que les bureaux réglables améliorent le bien-être au t
 
 Les deux documents abordent l’égalité professionnelle. Le premier indique qu’au Québec, les femmes peuvent accéder aux métiers longtemps réservés aux hommes, notamment à la direction. En revanche, le second constate que certains métiers restent très féminisés et affirme que les femmes devraient s’occuper des enfants plutôt que d’exercer des métiers d’hommes.
 
-**Partie 2 — Point de vue personnel (106 mots)**
+**Partie 2 — Point de vue personnel (104 mots)**
 
-Pour ma part, je pense que les femmes n’ont pas encore les mêmes chances que les hommes au travail. Tout d’abord, les préjugés peuvent freiner leur embauche. Par exemple, un garagiste peut refuser d’embaucher une mécanicienne expérimentée parce qu’il préfère travailler avec des hommes. De plus, les responsabilités familiales peuvent freiner une carrière. Une mère qui va chercher ses enfants à seize heures risque de manquer une formation prévue à cette heure-là. Cependant, les parents peuvent se relayer si leurs horaires le permettent. En conclusion, je souhaite que les employeurs recrutent selon les compétences et accordent la même souplesse aux deux parents pour aménager leurs horaires.
+Pour ma part, je pense que les femmes n’ont pas encore les mêmes chances que les hommes au travail. Tout d’abord, les préjugés peuvent freiner leur embauche. Par exemple, un garagiste peut refuser une mécanicienne expérimentée parce qu’il pense que c’est un métier d’homme. De plus, elles s’occupent souvent davantage des enfants. Une mère qui part à seize heures pour chercher ses enfants peut manquer une réunion importante, puis une promotion. En conclusion, je souhaite que les entreprises recrutent selon les compétences et proposent des horaires souples aux pères comme aux mères. Ainsi, les femmes ne seraient plus les seules à adapter leur carrière.
 
-**Total : 164 mots (titre compris)**
+**Total : 162 mots (titre compris)**
 
 ---
 
@@ -150,17 +150,17 @@ Pour ma part, je suis favorable à la gratuité des transports, à condition que
 
 **Sujet :** Les devoirs à la maison profitent-ils à tous les élèves ?
 
-### Les devoirs : à chacun l’aide dont il a besoin
+### Les devoirs à la maison : courts et faciles à faire seul
 
 **Partie 1 — Synthèse (52 mots)**
 
 Les deux documents abordent les devoirs à la maison. Le premier estime qu’ils permettent aux élèves de gagner en autonomie et associent les parents à leur scolarité. En revanche, le second demande leur suppression, car il conteste leur efficacité et dénonce les inégalités entre les élèves aidés chez eux et les autres.
 
-**Partie 2 — Point de vue personnel (110 mots)**
+**Partie 2 — Point de vue personnel (107 mots)**
 
-Pour ma part, je pense que les devoirs peuvent profiter à tous, à condition que chacun puisse obtenir de l’aide. Tout d’abord, les élèves apprennent à s’organiser. Par exemple, pour réciter un poème le vendredi, un élève peut apprendre deux vers chaque soir. De plus, chacun peut travailler ses points faibles. Un élève soigne sa prononciation, tandis qu’un autre révise les vers qu’il oublie. Cependant, on peut réciter un poème sans le comprendre. À la maison, certains élèves n’ont personne pour leur expliquer ces vers. En conclusion, je garderais les devoirs, mais je proposerais une étude gratuite après la classe pour que chacun puisse poser ses questions à un professeur.
+Pour ma part, je pense que les devoirs peuvent profiter à tous les élèves, à condition que chacun puisse les faire seul et rapidement. Tout d’abord, ils permettent de revoir la leçon. Par exemple, un élève peut réciter la table de sept pendant dix minutes. De plus, ils aident les parents à suivre leur enfant. En regardant son cahier, ils voient ce qu’il n’a pas compris. Cependant, si l’exercice est trop difficile, tous les élèves n’ont pas les mêmes chances. Certains parents peuvent l’expliquer, mais d’autres rentrent tard. En conclusion, je donnerais une courte révision à la maison et je garderais les exercices difficiles pour la classe.
 
-**Total : 171 mots (titre compris)**
+**Total : 170 mots (titre compris)**
 
 ---
 
@@ -176,7 +176,7 @@ Les deux documents abordent les écoles privées et publiques. Le premier expliq
 
 **Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je préfère l’école publique, car il faut que tous les enfants aient les mêmes chances. Tout d’abord, une école publique bien financée peut aider les élèves en difficulté. Ils peuvent ainsi revoir leurs leçons avec un professeur sans payer de cours privés. De plus, la mixité sociale aide les élèves à tenir compte des moyens de chacun. Par exemple, pour inclure un camarade sans ordinateur, le groupe peut préparer son exposé à la bibliothèque. Cependant, l’entraide ne remplace pas le suivi que certains parents recherchent dans le privé. En conclusion, je choisirais l’école publique, à condition que chaque élève puisse y recevoir l’aide dont il a besoin.
+Pour ma part, je choisirais l’école publique, à condition que chaque élève y reçoive l’aide dont il a besoin. Tout d’abord, elle est gratuite et ouverte à tous. Une famille modeste peut donc y inscrire ses enfants sans payer de frais. De plus, les élèves y rencontrent des camarades de milieux différents. Par exemple, en préparant un exposé avec un camarade qui n’a pas d’ordinateur, on comprend que tout le monde n’a pas les mêmes moyens. Cependant, avec trente-cinq élèves par classe, un professeur a du mal à aider chacun. En conclusion, je défendrais l’école publique, mais avec des classes moins nombreuses, pour que tous les élèves soient bien suivis.
 
 **Total : 169 mots (titre compris)**
 
@@ -192,11 +192,11 @@ Pour ma part, je préfère l’école publique, car il faut que tous les enfants
 
 Les deux documents abordent les produits biologiques faits maison. Le premier valorise le contrôle des ingrédients, les économies, la créativité et la réduction des emballages. En revanche, le second souligne le temps de préparation, le coût initial et les risques d’irritation ou de contamination liés aux erreurs de formulation et de conservation.
 
-**Partie 2 — Point de vue personnel (108 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je trouve utile de préparer soi-même des produits d’entretien bio quand la recette est simple. Tout d’abord, réutiliser le même flacon réduit les déchets. Chaque fois que je le remplis, c’est une bouteille en plastique de moins à jeter. De plus, je peux choisir les ingrédients qui me conviennent. Par exemple, je prépare un nettoyant sans parfum pour ma table, car les odeurs fortes me dérangent. Cependant, même un nettoyant naturel sans parfum peut irriter la peau si je me trompe dans les quantités. En conclusion, je prépare mon nettoyant seulement si la recette précise les quantités et la durée de conservation. Sinon, je l’achète.
+Pour ma part, je trouve utile de fabriquer certains produits soi-même, à condition que la recette soit simple et fiable. Tout d’abord, on réduit ses déchets. Par exemple, je remplis toujours le même flacon de nettoyant au lieu d’acheter une bouteille chaque mois. De plus, on choisit les ingrédients. Une personne qui ne supporte pas les parfums peut préparer un produit sans odeur. Cependant, un produit naturel n’est pas toujours sans danger. Si on se trompe dans les quantités ou si on le conserve trop longtemps, il peut irriter la peau. En conclusion, je fabriquerais un nettoyant pour la cuisine, mais j’achèterais les crèmes, qui sont plus difficiles à conserver.
 
-**Total : 168 mots (titre compris)**
+**Total : 170 mots (titre compris)**
 
 ---
 
@@ -210,11 +210,11 @@ Pour ma part, je trouve utile de préparer soi-même des produits d’entretien 
 
 Les deux documents abordent le numérique à l’école. Le premier présente les tablettes et les ordinateurs comme des outils qui stimulent l’engagement, la créativité et l’autonomie grâce à l’accès aux ressources. En revanche, le second craint la dépendance aux écrans et la baisse des échanges directs avec les enseignants.
 
-**Partie 2 — Point de vue personnel (104 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je suis favorable aux outils numériques à l’école, à condition que les élèves puissent aussi échanger avec leur professeur. Tout d’abord, les exercices sur tablette permettent à chacun d’avancer à son rythme. Ainsi, pendant une dictée, un élève peut réécouter une phrase sans faire attendre les autres. De plus, la correction est immédiate. Par exemple, l’application peut signaler à l’élève qu’il a écrit « a » au lieu de « à ». Cependant, l’élève peut ajouter l’accent sans comprendre pourquoi. En conclusion, je garderais la dictée sur tablette. Le professeur pourrait ensuite expliquer la règle et demander à l’élève de l’appliquer dans une autre phrase.
+Pour ma part, je suis favorable aux outils numériques à l’école, à condition que les élèves puissent aussi échanger avec leur professeur. Tout d’abord, ils permettent à chacun d’avancer à son rythme. Par exemple, pendant une dictée sur tablette, un élève peut réécouter une phrase sans faire attendre les autres. De plus, ils préparent les élèves à leur futur métier. Savoir utiliser Excel est utile dans un bureau. Cependant, une tablette ne voit pas qu’un élève est perdu. S’il travaille toujours seul devant son écran, personne ne lui explique ses erreurs. En conclusion, j’utiliserais les tablettes pour certains exercices, mais le professeur expliquerait toujours la leçon à toute la classe.
 
-**Total : 162 mots (titre compris)**
+**Total : 168 mots (titre compris)**
 
 ---
 
@@ -222,17 +222,17 @@ Pour ma part, je suis favorable aux outils numériques à l’école, à conditi
 
 **Sujet :** Faut-il installer des caméras de surveillance dans les lieux publics ?
 
-### Les caméras en ville : sécurité et vie privée
+### Les caméras en ville : aider les agents, pas les remplacer
 
 **Partie 1 — Synthèse (52 mots)**
 
 Les deux documents abordent les caméras de surveillance en ville. Le premier rapporte que la majorité des citoyens interrogés accepte d’être filmée dans l’espace public pour se sentir plus en sécurité, mais refuse la surveillance au travail. En revanche, le second juge ce dispositif coûteux, peu dissuasif et très exigeant en personnel.
 
-**Partie 2 — Point de vue personnel (106 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je suis favorable aux caméras dans les lieux publics comme les gares, à condition que seuls les agents autorisés puissent consulter les images. Tout d’abord, les images permettent de vérifier les témoignages. Après une chute, on peut voir si le voyageur a trébuché ou si quelqu’un l’a poussé. De plus, elles aident les agents à réagir rapidement. Par exemple, en voyant un quai bondé sur son écran, un agent peut demander à ses collègues d’en limiter l’accès. Cependant, sans personnel sur place, une caméra ne peut pas protéger les voyageurs. En conclusion, je m’en servirais pour aider les agents, pas pour les remplacer.
+Pour ma part, je suis favorable aux caméras dans les lieux publics, à condition qu’il y ait assez d’agents pour intervenir. Tout d’abord, elles rassurent les habitants. Par exemple, une personne qui attend seule son train le soir se sent plus en sécurité si le quai est surveillé. De plus, elles aident la police à retrouver un voleur. Après un vol de sac, les images peuvent montrer son visage. Cependant, une caméra peut filmer une agression, mais elle ne peut pas l’arrêter. Si aucun agent n’est à proximité, la victime reste seule. En conclusion, je me servirais des caméras dans les gares pour aider les agents, pas pour les remplacer.
 
-**Total : 166 mots (titre compris)**
+**Total : 172 mots (titre compris)**
 
 ---
 
@@ -246,11 +246,11 @@ Pour ma part, je suis favorable aux caméras dans les lieux publics comme les ga
 
 Les deux documents abordent les vêtements de marque chez les enfants et les adolescents. Le premier les présente comme un moyen d’exprimer sa personnalité et d’appartenir à un groupe. En revanche, le second rappelle qu’ils deviennent vite trop petits, sales ou troués à cause de la croissance et des jeux dehors.
 
-**Partie 2 — Point de vue personnel (104 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, j’achèterais parfois un vêtement de marque à mon enfant, à condition qu’il puisse le porter longtemps. Tout d’abord, le laisser choisir lui permet d’exprimer ses goûts. Par exemple, il peut porter le maillot de son équipe préférée. De plus, l’enfant apprend à gérer son budget. Pour la même somme, il peut acheter un maillot de marque ou deux tee-shirts sans marque. Cependant, payer ce maillot deux fois plus cher ne veut pas dire qu’il résistera mieux aux lavages. En conclusion, je tiendrais compte de ses goûts, mais je vérifierais la solidité du tissu avant de payer plus cher pour une marque.
+Pour ma part, j’achèterais parfois un vêtement de marque à mon enfant, à condition qu’il puisse le porter longtemps. Tout d’abord, les vêtements permettent aux jeunes d’exprimer leurs goûts. Par exemple, un adolescent passionné de football est fier de porter le maillot de son équipe. De plus, une marque peut l’aider à se sentir accepté, surtout quand il arrive dans un nouveau collège. Cependant, les enfants grandissent vite. Si un pantalon à cent euros est trop petit au bout de six mois, les parents ont dépensé beaucoup d’argent pour rien. En conclusion, j’achèterais un manteau de marque un peu grand, mais je choisirais des pantalons moins chers pour jouer dehors.
 
-**Total : 163 mots (titre compris)**
+**Total : 169 mots (titre compris)**
 
 ---
 
@@ -282,11 +282,11 @@ Pour ma part, je suis favorable à une semaine de travail plus courte, à condit
 
 Les deux documents abordent la formation des cuisiniers. Le premier juge la formation et l’expérience indispensables, même quand on réussit ses recettes. De son côté, le second présente des cuisiniers formés en ligne qui se sont fait connaître sur les réseaux sociaux. Il cite aussi une amatrice devenue professionnelle, puis auteure de livres de cuisine.
 
-**Partie 2 — Point de vue personnel (106 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je pense qu’on peut commencer seul, mais qu’un stage est nécessaire pour devenir cuisinier professionnel. Tout d’abord, on peut s’exercer à son rythme. Par exemple, si mon poisson est trop sec, je réduis le temps de cuisson au prochain essai. De plus, les vidéos permettent d’apprendre des gestes précis. Je peux revoir au ralenti comment un chef découpe un poisson. Cependant, au restaurant, il faut qu’un cuisinier puisse servir dix filets de poisson à la fois sans en rater la cuisson. En conclusion, je compléterais ma formation en ligne par un stage en cuisine pour apprendre à gérer les commandes en plein service.
+Pour ma part, je pense qu’on peut devenir cuisinier professionnel en apprenant seul, à condition qu’on fasse un stage dans un restaurant. Tout d’abord, on trouve facilement des leçons sur Internet. Par exemple, on peut revoir une vidéo plusieurs fois pour apprendre à découper un poisson. De plus, on progresse en s’entraînant chez soi. Si le poisson est trop sec, on réduit le temps de cuisson la fois suivante. Cependant, préparer un dîner pour quatre amis est plus facile que de servir cinquante clients. Au restaurant, il faut cuire plusieurs plats en même temps. En conclusion, je commencerais seul, puis je ferais un stage pour apprendre à travailler en équipe.
 
-**Total : 168 mots (titre compris)**
+**Total : 172 mots (titre compris)**
 
 ---
 

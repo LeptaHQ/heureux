@@ -48,11 +48,11 @@ Pour ma part, je recommande la colocation, à condition que chacun puisse se rep
 
 Les deux documents abordent la formation des cuisiniers. Le premier juge la formation et l’expérience indispensables, même quand on réussit ses recettes. De son côté, le second présente des cuisiniers formés en ligne qui se sont fait connaître sur les réseaux sociaux. Il cite aussi une amatrice devenue professionnelle, puis auteure de livres de cuisine.
 
-**Partie 2 — Point de vue personnel (106 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je pense qu’on peut commencer seul, mais qu’un stage est nécessaire pour devenir cuisinier professionnel. Tout d’abord, on peut s’exercer à son rythme. Par exemple, si mon poisson est trop sec, je réduis le temps de cuisson au prochain essai. De plus, les vidéos permettent d’apprendre des gestes précis. Je peux revoir au ralenti comment un chef découpe un poisson. Cependant, au restaurant, il faut qu’un cuisinier puisse servir dix filets de poisson à la fois sans en rater la cuisson. En conclusion, je compléterais ma formation en ligne par un stage en cuisine pour apprendre à gérer les commandes en plein service.
+Pour ma part, je pense qu’on peut devenir cuisinier professionnel en apprenant seul, à condition qu’on fasse un stage dans un restaurant. Tout d’abord, on trouve facilement des leçons sur Internet. Par exemple, on peut revoir une vidéo plusieurs fois pour apprendre à découper un poisson. De plus, on progresse en s’entraînant chez soi. Si le poisson est trop sec, on réduit le temps de cuisson la fois suivante. Cependant, préparer un dîner pour quatre amis est plus facile que de servir cinquante clients. Au restaurant, il faut cuire plusieurs plats en même temps. En conclusion, je commencerais seul, puis je ferais un stage pour apprendre à travailler en équipe.
 
-**Total : 170 mots (titre compris)**
+**Total : 174 mots (titre compris)**
 
 ---
 
@@ -102,10 +102,10 @@ Pour ma part, je conseille aux étudiants de travailler pendant les vacances, à
 
 Les deux documents abordent l’égalité entre les femmes et les hommes au travail. Le premier constate qu’au Québec, les femmes peuvent exercer des métiers longtemps réservés aux hommes et occuper des postes de direction. En revanche, le second relève que certains secteurs restent féminisés et défend une répartition traditionnelle des rôles familiaux et professionnels.
 
-**Partie 2 — Point de vue personnel (106 mots)**
+**Partie 2 — Point de vue personnel (104 mots)**
 
-Pour ma part, je pense que les femmes n’ont pas encore les mêmes chances que les hommes au travail. Tout d’abord, les préjugés peuvent freiner leur embauche. Par exemple, un garagiste peut refuser d’embaucher une mécanicienne expérimentée parce qu’il préfère travailler avec des hommes. De plus, les responsabilités familiales peuvent freiner une carrière. Une mère qui va chercher ses enfants à seize heures risque de manquer une formation prévue à cette heure-là. Cependant, les parents peuvent se relayer si leurs horaires le permettent. En conclusion, je souhaite que les employeurs recrutent selon les compétences et accordent la même souplesse aux deux parents pour aménager leurs horaires.
+Pour ma part, je pense que les femmes n’ont pas encore les mêmes chances que les hommes au travail. Tout d’abord, les préjugés peuvent freiner leur embauche. Par exemple, un garagiste peut refuser une mécanicienne expérimentée parce qu’il pense que c’est un métier d’homme. De plus, elles s’occupent souvent davantage des enfants. Une mère qui part à seize heures pour chercher ses enfants peut manquer une réunion importante, puis une promotion. En conclusion, je souhaite que les entreprises recrutent selon les compétences et proposent des horaires souples aux pères comme aux mères. Ainsi, les femmes ne seraient plus les seules à adapter leur carrière.
 
-**Total : 167 mots (titre compris)**
+**Total : 165 mots (titre compris)**
 
 ---

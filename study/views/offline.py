@@ -303,7 +303,6 @@ def _responses(user, task, slug, audio):
             if source is None:
                 raise Http404
             page.update(
-                prompt=loader.ee_tache_three_instruction(prompt.text),
                 comparison=source[1],
                 ee_position_blocks=ee_tache_three_position_blocks(value.position_claire),
             )

@@ -2350,7 +2350,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                     120 if width <= 390 else 90,
                 )
                 expect(self.page.locator(".ee-subject-consigne p")).to_have_text(
-                    content.ee_tache_three_instruction(canonical.text), use_inner_text=True,
+                    canonical.text, use_inner_text=True,
                 )
                 ordered_components = self.page.locator(
                     ".tache-two-consigne, "

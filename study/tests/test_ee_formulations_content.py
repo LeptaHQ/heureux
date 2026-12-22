@@ -256,7 +256,7 @@ class EeFormulationsContentTests(SimpleTestCase):
         markers = {
             "synthese-contraste-fidele": r"\ble premier .+\. en revanche, le second ",
             "avis-favorable-condition": r"^pour ma part, je suis favorable .+, à condition qu(?:e |['’])",
-            "avis-priorite-normative": "il faut que",
+            "avis-priorite-normative": r"\bil faut qu(?:e |['’])",
             "concession-bien-que": r"\bbien qu(?:e |['’])",
             "concession-malgre-nom": "malgré",
             "concession-sans-renoncer": "sans renoncer",

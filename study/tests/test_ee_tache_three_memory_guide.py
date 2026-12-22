@@ -123,7 +123,7 @@ class EeTacheThreeMemoryGuideTests(SimpleTestCase):
             "Même si c’est utile",
             "Malgré + nom",
             "À condition que + subjonctif",
-            "à condition que les enfants puissent les faire seuls",
+            "à condition que chacun puisse les faire seul",
             "à condition de + infinitif",
             "Vérifiez qui fait l’action",
             "Seulement si + indicatif",

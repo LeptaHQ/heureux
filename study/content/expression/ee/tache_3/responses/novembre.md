@@ -102,11 +102,11 @@ Pour ma part, je suis contre la chasse de loisir. Tout d’abord, on peut profit
 
 Les deux documents abordent la restauration rapide. Le premier valorise la variété des menus, le respect des normes d’hygiène et la liberté laissée aux clients dans leurs choix alimentaires. En revanche, le second dénonce des repas trop caloriques accompagnés de boissons sucrées, ainsi que les nombreux emballages plastiques nuisibles à l’environnement.
 
-**Partie 2 — Point de vue personnel (108 mots)**
+**Partie 2 — Point de vue personnel (105 mots)**
 
-Pour ma part, je pense que la restauration rapide peut nuire à la santé et à l’environnement si elle devient une habitude. Tout d’abord, les menus peuvent contenir beaucoup de sucre sans qu’on s’en rende compte. Par exemple, quand le soda est servi à volonté, on peut remplir son verre plusieurs fois pendant le repas. De plus, ces repas produisent beaucoup de déchets, car on jette le gobelet, le couvercle et la boîte après quelques minutes. Cependant, certaines enseignes affichent la teneur en sucre des boissons et proposent de la vaisselle réutilisable sur place. En conclusion, j’y mangerais sur place et je choisirais de l’eau plutôt qu’un soda.
+Pour ma part, je pense que la restauration rapide nuit à la santé et à l’environnement quand elle devient une habitude. Tout d’abord, un menu contient souvent trop de calories. Par exemple, un hamburger avec des frites et un soda peut apporter la moitié des calories de la journée. De plus, chaque repas produit beaucoup de déchets. La boîte et le gobelet finissent à la poubelle après le repas. Cependant, tout dépend de la fréquence. Un hamburger de temps en temps ne rend pas malade et produit peu de déchets. En conclusion, j’irais au fast-food une fois par mois et je cuisinerais les autres jours.
 
-**Total : 164 mots (titre compris)**
+**Total : 161 mots (titre compris)**
 
 ---
 
@@ -120,11 +120,11 @@ Pour ma part, je pense que la restauration rapide peut nuire à la santé et à 
 
 Les deux documents abordent le choix du lieu où faire ses courses alimentaires. Le premier valorise l’achat à la ferme pour la qualité des aliments, même s’ils coûtent davantage. En revanche, le second préfère la diversité et les prix abordables du supermarché, mieux adaptés à sa vie en ville et à son budget.
 
-**Partie 2 — Point de vue personnel (106 mots)**
+**Partie 2 — Point de vue personnel (108 mots)**
 
-Pour ma part, je pense que les achats à la ferme et au supermarché peuvent se compléter. Tout d’abord, au supermarché, il est plus facile de respecter mon budget. Par exemple, je peux comparer le prix au kilo de plusieurs marques de riz. De plus, à la ferme, je sais d’où viennent mes aliments. Je peux demander au producteur quand il a cueilli ses fraises et comment il les cultive. Cependant, si la ferme est à trente kilomètres, je dois aussi tenir compte du temps et du prix du trajet. En conclusion, j’achèterais les fruits de saison chez un producteur voisin et le reste au supermarché.
+Pour ma part, je préfère acheter mes fruits et légumes chez les producteurs locaux, à condition que la ferme soit près de chez moi. Tout d’abord, les produits sont plus frais. Par exemple, des fraises cueillies le matin ont souvent plus de goût que des fraises transportées pendant plusieurs jours. De plus, je sais d’où viennent mes aliments. Je peux demander au producteur comment il cultive ses légumes. Cependant, si la ferme est à trente kilomètres, je dois payer l’essence et passer une heure sur la route pour quelques légumes. En conclusion, j’achèterais les fruits et légumes de saison chez un producteur voisin et le reste au supermarché.
 
-**Total : 164 mots (titre compris)**
+**Total : 166 mots (titre compris)**
 
 ---
 
@@ -138,11 +138,11 @@ Pour ma part, je pense que les achats à la ferme et au supermarché peuvent se 
 
 Les deux documents abordent la prise en charge des personnes âgées. Le premier décrit une société où les familles accueillent leurs proches devenus dépendants plutôt que de les confier à des inconnus. En revanche, le second affirme que les maisons de retraite réduisent l’isolement, assurent des soins adaptés et rassurent les familles, malgré leur coût.
 
-**Partie 2 — Point de vue personnel (109 mots)**
+**Partie 2 — Point de vue personnel (108 mots)**
 
-Pour ma part, je préfère une maison de retraite proche de la famille lorsque les soins deviennent difficiles à assurer à domicile. Tout d’abord, le personnel peut repérer rapidement un problème. Par exemple, une aide-soignante qui voit une résidente perdre l’appétit plusieurs jours de suite peut prévenir l’infirmière. De plus, les activités communes rompent l’isolement. Une partie de cartes permet de discuter avec ses voisins même les jours sans visite. Cependant, ces soins et ces activités ont un coût. La pension de la personne ne suffit pas toujours à payer le séjour. En conclusion, je choisirais un établissement proche, à condition que le prix reste abordable pour la famille.
+Pour ma part, je préfère la maison de retraite pour une personne dépendante, à condition que le prix reste abordable. Tout d’abord, elle y reçoit de l’aide à toute heure. Par exemple, si elle tombe pendant que ses enfants sont au travail, une aide-soignante peut la relever. De plus, elle rencontre des personnes de son âge. Jouer aux cartes ensemble l’aide à se sentir moins seule. Cependant, si sa pension ne suffit pas, ses enfants doivent payer la différence chaque mois. Toutes les familles n’en ont pas les moyens. En conclusion, je comparerais les prix et les aides. Si c’était trop cher, je choisirais une aide à domicile.
 
-**Total : 170 mots (titre compris)**
+**Total : 169 mots (titre compris)**
 
 ---
 
@@ -156,11 +156,11 @@ Pour ma part, je préfère une maison de retraite proche de la famille lorsque l
 
 Les deux documents abordent la restauration rapide. Le premier critique la qualité incertaine des ingrédients et les risques sanitaires, malgré des prix bas et un service rapide. En revanche, le second affirme que les menus peuvent être équilibrés, que les normes d’hygiène sont strictes et que chaque consommateur reste responsable de ses choix.
 
-**Partie 2 — Point de vue personnel (94 mots)**
+**Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, je pense qu’on peut manger équilibré dans un fast-food, à condition de pouvoir composer son menu. Tout d’abord, on peut choisir un accompagnement moins gras. Par exemple, je peux demander une salade à la place des frites. De plus, certains restaurants affichent la quantité de sel dans leurs sauces. Je peux ainsi choisir la moins salée pour ma salade. Cependant, si la salade coûtait plus cher que les frites, certains clients y renonceraient. En conclusion, je proposerais les deux accompagnements au même prix pour que chacun puisse choisir selon ses besoins.
+Pour ma part, je pense qu’on peut manger équilibré dans un fast-food, à condition que le client choisisse bien son menu. Tout d’abord, ces restaurants proposent aussi des plats plus légers. Par exemple, on peut remplacer les frites par une salade et le soda par de l’eau. De plus, certains restaurants affichent les calories de chaque plat. On peut donc comparer deux sandwichs avant de commander. Cependant, si on prend toujours la formule la moins chère, avec des frites et un soda, le repas est trop gras et trop sucré. En conclusion, je mangerais au fast-food de temps en temps, mais je composerais mon menu moi-même.
 
-**Total : 152 mots (titre compris)**
+**Total : 164 mots (titre compris)**
 
 ---
 
@@ -210,10 +210,10 @@ Pour ma part, je préfère réserver les tarifs réduits aux personnes qui ont d
 
 Les deux documents abordent les objets connectés. Le premier souligne qu’ils simplifient le quotidien, encouragent l’activité physique et facilitent le suivi des rendez-vous ou des traitements médicaux. De son côté, le second alerte sur le piratage, qui peut exposer une habitation, compromettre la vie privée ou permettre la prise de contrôle d’un véhicule.
 
-**Partie 2 — Point de vue personnel (109 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je pense que les avantages des objets connectés justifient les risques, à condition que nous puissions choisir les données à partager. Tout d’abord, ils favorisent l’autonomie. Par exemple, une montre peut rappeler à une personne âgée de prendre son médicament sans attendre l’appel de ses enfants. De plus, une caméra permet de vérifier qui sonne à la porte. On peut ainsi répondre au livreur depuis son bureau. Cependant, une caméra mal protégée peut aussi exposer notre vie privée. Des mises à jour régulières corrigent certaines failles, mais pas toutes. En conclusion, je choisirais des appareils régulièrement mis à jour et je limiterais l’accès à mes données.
+Pour ma part, je pense que les avantages des objets connectés justifient les risques, à condition que ces appareils soient bien protégés. Tout d’abord, ils peuvent nous aider à prendre soin de notre santé. Par exemple, une montre connectée rappelle à une personne âgée l’heure de son médicament. De plus, ils facilitent la vie quotidienne. Je peux baisser le chauffage depuis mon bureau si j’ai oublié de le faire en partant. Cependant, si un cambrioleur pirate la caméra de mon salon, il peut savoir quand la maison est vide. En conclusion, j’utiliserais ces objets avec un mot de passe difficile à deviner et je ferais toutes les mises à jour.
 
-**Total : 168 mots (titre compris)**
+**Total : 169 mots (titre compris)**
 
 ---

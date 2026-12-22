@@ -26,13 +26,14 @@ from study.models import (
 )
 from study.expression.eo.history import snapshot
 from study.navigation.routing import prompt_detail_url
+from study.notes.anchors import ee_tache_three_position_blocks
 
 from . import factories
 from .test_ee_tache_three_memory_translations import AnnotationRootText
 
 
 SOURCE_TITLE_DIGEST = (
-    "da6acb7c799fe3b44ba735800a3154580a042d472bfeb1298376266f646cf780"
+    "5b312d686013812d11ccf17b244ecd4a4ad89d13a1bc8679b8bc7fc8969c2f6f"
 )
 
 
@@ -191,9 +192,7 @@ class EeTacheThreeTitlePageTests(TestCase):
                 self.assertContains(page, 'aria-label="Réponse complète"', count=1)
                 self.assertContains(page, '<div class="spine-label">Réponse modèle</div>', html=True)
                 self.assertContains(page, 'class="detail-head detail-head--compact"')
-                instruction = escape(content.ee_tache_three_instruction(prompt.text))
-                instruction_html = "<br>".join(instruction.splitlines())
-                self.assertContains(page, f"<p>{instruction_html}</p>", html=True)
+                self.assertContains(page, f"<p>{escape(prompt.text)}</p>", html=True)
                 self.assertNotContains(page, "120–180 mots · Partie 1")
                 rendered = page.content.decode()
                 self.assertLess(
@@ -213,11 +212,8 @@ class EeTacheThreeTitlePageTests(TestCase):
                     rendered.index("section-card--ee-response"),
                 )
                 for label in (
-                    "Position",
-                    "Argument 1",
-                    "Argument 2",
-                    "Nuance",
-                    "Conclusion",
+                    block["label"]
+                    for block in ee_tache_three_position_blocks(row.point_de_vue)
                 ):
                     self.assertContains(
                         page,

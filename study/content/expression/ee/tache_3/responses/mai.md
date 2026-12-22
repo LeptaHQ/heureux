@@ -30,11 +30,11 @@ Pour ma part, je pense que les jeux vidéo peuvent être bénéfiques, à condit
 
 Les deux documents abordent les parcs zoologiques. Le premier compare les zoos à des prisons et estime que les animaux sauvages devraient vivre en liberté dans leur milieu naturel. En revanche, le second souligne que les soins et la reproduction en captivité peuvent aider à sauver des espèces menacées.
 
-**Partie 2 — Point de vue personnel (106 mots)**
+**Partie 2 — Point de vue personnel (107 mots)**
 
-Pour ma part, je pense que les zoos peuvent contribuer à la protection des espèces menacées. Tout d’abord, les zoos disposent de vétérinaires capables de soigner les animaux blessés. Un aigle peut ainsi retrouver l’usage de son aile avant d’être relâché. De plus, les zoos favorisent la reproduction des espèces menacées. Par exemple, un parc qui n’abrite qu’une femelle panda peut accueillir un mâle venu d’un autre zoo. Cependant, la naissance d’un petit panda ne garantit pas qu’il pourra vivre en liberté si sa forêt continue de disparaître. En conclusion, je soutiens les parcs qui offrent assez d’espace aux animaux et protègent aussi leur milieu naturel.
+Pour ma part, je pense que les zoos peuvent protéger les animaux, à condition qu’ils leur offrent assez d’espace et un climat adapté. Tout d’abord, les animaux y sont soignés. Par exemple, un vétérinaire peut soigner l’aile d’un aigle blessé avant de le remettre en liberté. De plus, les zoos favorisent la reproduction des espèces menacées. Grâce à ces naissances, certaines espèces ont plus de chances de survivre. Cependant, un ours polaire enfermé dans un petit espace où il fait quinze degrés souffre, même s’il est bien nourri. En conclusion, je soutiendrais seulement les zoos qui protègent des espèces menacées et respectent les besoins de chaque animal.
 
-**Total : 161 mots (titre compris)**
+**Total : 162 mots (titre compris)**
 
 ---
 
@@ -84,11 +84,11 @@ Pour ma part, je m’inquiète quand un jeune continue à jouer malgré les prob
 
 Les deux documents abordent l’organisation de grandes compétitions sportives. Le premier craint que l’État s’endette et préfère consacrer l’argent public à la santé et à l’éducation. En revanche, le second estime que ces compétitions font connaître la culture du pays, créent des emplois et permettent de moderniser les installations.
 
-**Partie 2 — Point de vue personnel (105 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je suis favorable aux grandes compétitions sportives, à condition que les habitants puissent ensuite profiter des installations. Tout d’abord, rénover un stade est utile, car les clubs du quartier peuvent y organiser leurs matchs après la compétition. De plus, les visiteurs font travailler les entreprises locales. Par exemple, un hôtel pourrait embaucher deux jeunes pour accueillir les supporters étrangers. Cependant, quelques emplois temporaires ne justifient pas la construction d’un stade si la ville risque de manquer d’argent pour rénover ses écoles. En conclusion, je préférerais accueillir la compétition dans un stade rénové plutôt que d’en construire un neuf au détriment des écoles.
+Pour ma part, je suis favorable aux grandes compétitions sportives, à condition que les installations servent ensuite aux habitants. Tout d’abord, ces événements créent des emplois. Par exemple, les hôtels et les restaurants embauchent des jeunes pour accueillir les supporters. De plus, ils permettent de moderniser la ville. Une ligne de métro construite pour la compétition facilite ensuite les trajets des habitants. Cependant, un stade neuf qui reste vide après la compétition coûte très cher. Avec cet argent, l’État aurait pu rénover des écoles ou des hôpitaux. En conclusion, je préférerais rénover les stades existants, pour que les clubs de la ville puissent les utiliser après le départ des supporters.
 
-**Total : 161 mots (titre compris)**
+**Total : 166 mots (titre compris)**
 
 ---
 
@@ -120,11 +120,11 @@ Pour ma part, je pense que manger moins de viande peut être bon pour l’enviro
 
 Les deux documents abordent la consommation de viande. Le premier présente un homme qui mange moins de viande pour sa santé et pense aussi protéger la planète. En revanche, le second rapporte qu’une jeune femme trouve les repas végétariens difficiles à préparer et s’est sentie fatiguée en mangeant moins de viande.
 
-**Partie 2 — Point de vue personnel (105 mots)**
+**Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, je suis favorable à une réduction progressive de la consommation de viande, à condition que les repas restent équilibrés. Tout d’abord, on varie ses sources de protéines. Par exemple, dans une sauce pour les pâtes, on peut remplacer une partie du bœuf par des lentilles. De plus, on fait des économies, car les lentilles coûtent généralement moins cher que la viande hachée. Cependant, il est plus facile de remplacer la viande dans une sauce que de prévoir des repas équilibrés pour toute la semaine. En conclusion, je commencerais par un plat sans viande par semaine, le temps d’apprendre à varier les menus.
+Pour ma part, je pense qu’il faut manger moins de viande, à condition que les repas restent équilibrés. Tout d’abord, c’est souvent meilleur pour la santé. Par exemple, en remplaçant les saucisses par des lentilles deux fois par semaine, on mange moins gras. De plus, c’est mieux pour la planète, car l’élevage demande beaucoup d’eau et de terres. Cependant, si on supprime la viande sans la remplacer, on peut manquer de fer et se sentir fatigué. Une assiette de pâtes au beurre ne suffit pas. En conclusion, je réduirais ma consommation petit à petit, le temps d’apprendre à cuisiner des œufs, du poisson ou des lentilles.
 
-**Total : 162 mots (titre compris)**
+**Total : 163 mots (titre compris)**
 
 ---
 
@@ -138,10 +138,10 @@ Pour ma part, je suis favorable à une réduction progressive de la consommation
 
 Les deux documents abordent la vie en colocation. Le premier valorise les échanges, le partage des tâches, l’entraide et l’ouverture à d’autres habitudes. En revanche, le second souligne le manque de calme, les invités imposés et les conflits ménagers, qui nécessitent de la diplomatie.
 
-**Partie 2 — Point de vue personnel (106 mots)**
+**Partie 2 — Point de vue personnel (109 mots)**
 
-Pour ma part, je recommande la colocation aux adultes qui s’installent dans une nouvelle ville, à condition que chacun respecte l’intimité des autres. Tout d’abord, elle permet de faire des rencontres. Par exemple, mon colocataire pourrait m’inviter à jouer au football avec ses amis, ce qui m’aiderait à m’intégrer. De plus, on peut s’entraider au quotidien. Quand je travaille tard, mon colocataire prépare le dîner et je fais la vaisselle en rentrant. Cependant, certains soirs, après une longue journée, on a envie de rester seul au calme. En conclusion, je choisirais une colocation où chacun aurait sa propre chambre et pourrait s’isoler quand il le souhaite.
+Pour ma part, je recommande la colocation entre adultes, à condition que chacun respecte l’intimité des autres. Tout d’abord, elle permet de faire des rencontres. Par exemple, mon colocataire peut m’inviter à jouer au football avec ses amis. De plus, on peut s’entraider au quotidien. Quand je travaille tard, il prépare le dîner et je fais la vaisselle en rentrant. Cependant, après une longue journée, on a parfois besoin d’être seul. Si mon colocataire reçoit des amis tous les soirs, je n’ai plus l’impression d’être chez moi. En conclusion, je choisirais une colocation où chacun a sa propre chambre, et nous déciderions ensemble des soirs où inviter des amis.
 
-**Total : 159 mots (titre compris)**
+**Total : 162 mots (titre compris)**
 
 ---

@@ -21,12 +21,13 @@ Ce dossier regroupe les **sujets sources** et l'ensemble des **réponses modèle
   sans être ajouté au sous-total de la synthèse. Les 138 textes sont des
   contributions autonomes, pas des courriers ; une version personnelle sans
   titre ne reçoit jamais automatiquement celui du modèle.
-- Les modèles suivent un squelette stable : « Les deux documents abordent…
+- Les modèles suivent les mêmes repères : « Les deux documents abordent…
   Le premier… De son côté / En revanche, le second… » selon la relation réelle,
   puis « Pour ma part… Tout d’abord… De plus… Cependant… En conclusion… ».
-  Un seul « Par exemple… » illustre l’un des deux arguments, pas forcément
-  le second. L’autre reçoit lui aussi un appui concret. La nuance montre une
-  limite dans la situation décrite ; la conclusion répond à cette difficulté.
+  La plupart ont deux arguments et une nuance. Selon le sujet, on peut se passer
+  de nuance ou développer une seule raison (« En effet… ») suivie d’une nuance.
+  Un seul « Par exemple… » illustre l’un des arguments. La nuance précise la
+  position, jamais un détail de l’exemple ; la conclusion en tient compte.
 - Les champs existants `heading` / `reformulation` portent le titre. Le chargeur valide
   40–60 / 80–120 mots séparément, puis 120–180 mots pour le texte complet.
   Les totaux des fichiers mensuels incluent eux aussi leur titre.
@@ -66,8 +67,8 @@ Ce dossier regroupe les **sujets sources** et l'ensemble des **réponses modèle
 
 1. Lire les deux documents et noter leur relation réelle ; sélectionner leur
    thème commun et leurs idées centrales sans ajouter son avis.
-2. Choisir une position claire et deux raisons distinctes. Donner à chaque raison
-   un appui immédiat, puis noter une limite et la façon d’en tenir compte.
+2. Choisir une position claire et une ou deux raisons distinctes. Donner à chaque
+   raison un appui immédiat, puis noter une nuance si elle est utile.
 3. Compléter quelques formulations utiles en respectant les indications de
    grammaire. Vérifier les accords, les référents et le choix entre indicatif,
    subjonctif et infinitif ; supprimer les emplacements avant de terminer.
@@ -81,22 +82,28 @@ Ce dossier regroupe les **sujets sources** et l'ensemble des **réponses modèle
 ### Points de vue : clarté et développement
 
 Les Parties 2 visent le **NCLC 7**, sans garantir un résultat à l'épreuve.
-Pour préparer un sujet, retenir deux idées en quelques mots, puis expliquer
-chacune : **position → argument 1 + appui → argument 2 + appui → nuance → conclusion**.
-Un exemple concret suffit. Pour l’autre raison, expliquer pourquoi elle compte
-ou ce qu’elle change dans la vie quotidienne. La condition posée dès le départ
-(« à condition que les enfants puissent les faire seuls ») appelle le subjonctif.
-Elle ne remplace pas la nuance : même un devoir court peut bloquer un enfant
-si personne ne peut lui expliquer une notion nouvelle.
+Pour préparer un sujet, retenir une ou deux idées en quelques mots, puis les
+expliquer. Le plan le plus courant est
+**position → argument 1 + appui → argument 2 + appui → nuance → conclusion**.
+L’argument 2 ou la nuance peut manquer, pas les deux. Un exemple concret suffit.
+Pour l’autre raison, expliquer pourquoi elle compte ou ce qu’elle change dans la
+vie quotidienne.
+
+La condition posée dès le départ (« à condition que chacun puisse les faire seul »)
+appelle le subjonctif. La nuance y revient et montre ce qui se passe quand cette
+condition n’est pas remplie. Elle ne doit pas chercher un défaut à l’exemple.
 
 Pour les devoirs à la maison, par exemple, les documents de mars invitent à
-parler de **révision et de repos** : l’enfant ferme son cahier et écrit trois
-mots de mémoire. En juillet, la question porte sur **l’autonomie et l’égalité
-des chances** : un élève répartit l’apprentissage d’un poème sur plusieurs
-soirs, mais il peut avoir besoin d’aide pour comprendre certains vers.
-La fiche `concession-limite-concrete` cite le deuxième argument avec son
-appui, la nuance et la conclusion pour rendre ce lien visible dans les deux
-langues.
+parler de **révision et de repos** : quinze minutes suffisent, car un enfant est
+fatigué après l’école. En juillet, la question porte sur **l’autonomie et
+l’égalité des chances** : les devoirs doivent pouvoir se faire seul, car certains
+parents peuvent aider et d’autres rentrent tard. La fiche
+`concession-limite-concrete` cite le deuxième argument avec son appui, la nuance
+et la conclusion pour rendre ce lien visible dans les deux langues.
+
+Rédiger d’abord l’idée complète en anglais, vérifier qu’elle est vraie, utile et
+liée au sujet, puis la traduire avec les formulations déjà apprises. Réutiliser
+les mêmes constructions d’un sujet à l’autre facilite la mémorisation.
 
 Les publications équivalentes partagent le point de vue du sujet canonique.
 Le titre et la synthèse affichés et copiés sont ceux de la publication

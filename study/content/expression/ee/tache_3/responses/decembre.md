@@ -6,15 +6,15 @@
 
 **Sujet :** Vaut-il mieux vieillir auprès de sa famille ou en maison de retraite ?
 
-### Les maisons de retraite : accompagner sans rompre les liens
+### Les maisons de retraite : des soins à un prix abordable
 
 **Partie 1 — Synthèse (55 mots)**
 
 Les deux documents abordent la prise en charge des personnes âgées. Le premier décrit une société où les familles accueillent leurs proches devenus dépendants plutôt que de les confier à des inconnus. En revanche, le second affirme que les maisons de retraite réduisent l’isolement, assurent des soins adaptés et rassurent les familles, malgré leur coût.
 
-**Partie 2 — Point de vue personnel (109 mots)**
+**Partie 2 — Point de vue personnel (108 mots)**
 
-Pour ma part, je préfère une maison de retraite proche de la famille lorsque les soins deviennent difficiles à assurer à domicile. Tout d’abord, le personnel peut repérer rapidement un problème. Par exemple, une aide-soignante qui voit une résidente perdre l’appétit plusieurs jours de suite peut prévenir l’infirmière. De plus, les activités communes rompent l’isolement. Une partie de cartes permet de discuter avec ses voisins même les jours sans visite. Cependant, ces soins et ces activités ont un coût. La pension de la personne ne suffit pas toujours à payer le séjour. En conclusion, je choisirais un établissement proche, à condition que le prix reste abordable pour la famille.
+Pour ma part, je préfère la maison de retraite pour une personne dépendante, à condition que le prix reste abordable. Tout d’abord, elle y reçoit de l’aide à toute heure. Par exemple, si elle tombe pendant que ses enfants sont au travail, une aide-soignante peut la relever. De plus, elle rencontre des personnes de son âge. Jouer aux cartes ensemble l’aide à se sentir moins seule. Cependant, si sa pension ne suffit pas, ses enfants doivent payer la différence chaque mois. Toutes les familles n’en ont pas les moyens. En conclusion, je comparerais les prix et les aides. Si c’était trop cher, je choisirais une aide à domicile.
 
 **Total : 173 mots (titre compris)**
 
@@ -30,11 +30,11 @@ Pour ma part, je préfère une maison de retraite proche de la famille lorsque l
 
 Les deux documents abordent les cours de langue en ligne. Le premier apprécie leur disponibilité, la liberté d’organiser son horaire et les économies de déplacement. En revanche, le second rappelle qu’ils nécessitent une connexion fiable, un équipement adapté, beaucoup d’autonomie et une motivation durable pour ne pas abandonner.
 
-**Partie 2 — Point de vue personnel (109 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je trouve les cours de langue en ligne efficaces, à condition que les élèves puissent parler régulièrement avec un professeur. Tout d’abord, on peut étudier à son rythme. Par exemple, je peux revoir une vidéo en français jusqu’à ce que je comprenne le dialogue sans sous-titres. De plus, les conseils d’un professeur m’encouragent à continuer. Quand il me montre comment placer mes lèvres, j’arrive enfin à prononcer le « u » de « rue ». Cependant, si la connexion est mauvaise, le professeur distingue mal « rue » de « roue ». En conclusion, je recommande d’échanger avec le professeur après les exercices et de lui envoyer un enregistrement si le son se coupe.
+Pour ma part, je pense qu’on peut apprendre une langue en ligne, à condition que les élèves puissent parler régulièrement avec un professeur. Tout d’abord, on étudie quand on veut. Par exemple, une infirmière qui travaille la nuit peut suivre sa leçon l’après-midi. De plus, on avance à son rythme. Quand je ne comprends pas un dialogue, je peux réécouter la vidéo plusieurs fois. Cependant, si on fait seulement des exercices, on apprend des mots sans oser parler. Le jour où il faut répondre au téléphone, on reste bloqué. En conclusion, je ferais mes exercices en ligne pendant la semaine et je parlerais avec un professeur par vidéo le samedi.
 
-**Total : 164 mots (titre compris)**
+**Total : 165 mots (titre compris)**
 
 ---
 
@@ -84,11 +84,11 @@ Pour ma part, je suis favorable à des règles plus strictes pour la publicité.
 
 Les deux documents abordent le rôle éducatif de la télévision. Le premier souligne qu’elle rend l’information et la culture accessibles à tous et sensibilise le public aux enjeux sociaux. En revanche, le second met en garde contre les stéréotypes et le temps pris sur la lecture, le sport ou les échanges avec les autres.
 
-**Partie 2 — Point de vue personnel (106 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je pense que la télévision peut aider les enfants à apprendre, à condition qu’un adulte puisse en discuter avec eux. Tout d’abord, les images permettent de mieux comprendre une leçon. Par exemple, un enfant peut voir comment une chenille se transforme en papillon. De plus, les enfants enrichissent leur vocabulaire. En racontant cette transformation à leurs parents, ils réutilisent des mots comme « chenille » et « chrysalide ». Cependant, si les émissions s’enchaînent, on prend rarement le temps de discuter de ce qu’on vient de voir. En conclusion, je choisirais une émission courte, puis j’éteindrais la télévision pour que l’enfant me raconte ce qu’il a retenu.
+Pour ma part, je pense que la télévision peut aider les enfants à apprendre, à condition qu’un adulte puisse en discuter avec eux. Tout d’abord, les images rendent certaines leçons plus claires. Par exemple, un enfant comprend mieux comment une chenille devient un papillon quand il le voit. De plus, les émissions enrichissent son vocabulaire. Après un reportage sur les volcans, il connaît le mot « éruption ». Cependant, un enfant seul devant l’écran peut croire tout ce qu’il voit. Si une émission montre toujours les filles à la cuisine, il faut qu’un adulte lui explique que c’est un stéréotype. En conclusion, je choisirais une émission éducative, puis j’en parlerais avec l’enfant.
 
-**Total : 167 mots (titre compris)**
+**Total : 171 mots (titre compris)**
 
 ---
 
@@ -102,11 +102,11 @@ Pour ma part, je pense que la télévision peut aider les enfants à apprendre, 
 
 Les deux documents abordent la colocation entre adultes. Le premier valorise les repas et les jeux partagés, la répartition des tâches ménagères et l’ouverture aux autres. En revanche, le second souligne la perte de soirées calmes, les invités que l’on n’a pas choisis et les tours de ménage qu’il faut respecter.
 
-**Partie 2 — Point de vue personnel (106 mots)**
+**Partie 2 — Point de vue personnel (109 mots)**
 
-Pour ma part, je recommande la colocation aux adultes qui s’installent dans une nouvelle ville, à condition que chacun respecte l’intimité des autres. Tout d’abord, elle permet de faire des rencontres. Par exemple, mon colocataire pourrait m’inviter à jouer au football avec ses amis, ce qui m’aiderait à m’intégrer. De plus, on peut s’entraider au quotidien. Quand je travaille tard, mon colocataire prépare le dîner et je fais la vaisselle en rentrant. Cependant, certains soirs, après une longue journée, on a envie de rester seul au calme. En conclusion, je choisirais une colocation où chacun aurait sa propre chambre et pourrait s’isoler quand il le souhaite.
+Pour ma part, je recommande la colocation entre adultes, à condition que chacun respecte l’intimité des autres. Tout d’abord, elle permet de faire des rencontres. Par exemple, mon colocataire peut m’inviter à jouer au football avec ses amis. De plus, on peut s’entraider au quotidien. Quand je travaille tard, il prépare le dîner et je fais la vaisselle en rentrant. Cependant, après une longue journée, on a parfois besoin d’être seul. Si mon colocataire reçoit des amis tous les soirs, je n’ai plus l’impression d’être chez moi. En conclusion, je choisirais une colocation où chacun a sa propre chambre, et nous déciderions ensemble des soirs où inviter des amis.
 
-**Total : 166 mots (titre compris)**
+**Total : 169 mots (titre compris)**
 
 ---
 
@@ -156,11 +156,11 @@ Pour ma part, je préfère donner aux enfants le goût de lire plutôt que de le
 
 Les deux documents abordent les vêtements de marque pour les enfants. Le premier y voit un moyen d’exprimer sa personnalité et d’appartenir à un groupe, notamment pendant l’adolescence. En revanche, le second rappelle que les enfants grandissent vite, portent leurs habits très peu de temps et les abîment en jouant dehors.
 
-**Partie 2 — Point de vue personnel (104 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, j’achèterais parfois un vêtement de marque à mon enfant, à condition qu’il puisse le porter longtemps. Tout d’abord, le laisser choisir lui permet d’exprimer ses goûts. Par exemple, il peut porter le maillot de son équipe préférée. De plus, l’enfant apprend à gérer son budget. Pour la même somme, il peut acheter un maillot de marque ou deux tee-shirts sans marque. Cependant, payer ce maillot deux fois plus cher ne veut pas dire qu’il résistera mieux aux lavages. En conclusion, je tiendrais compte de ses goûts, mais je vérifierais la solidité du tissu avant de payer plus cher pour une marque.
+Pour ma part, j’achèterais parfois un vêtement de marque à mon enfant, à condition qu’il puisse le porter longtemps. Tout d’abord, les vêtements permettent aux jeunes d’exprimer leurs goûts. Par exemple, un adolescent passionné de football est fier de porter le maillot de son équipe. De plus, une marque peut l’aider à se sentir accepté, surtout quand il arrive dans un nouveau collège. Cependant, les enfants grandissent vite. Si un pantalon à cent euros est trop petit au bout de six mois, les parents ont dépensé beaucoup d’argent pour rien. En conclusion, j’achèterais un manteau de marque un peu grand, mais je choisirais des pantalons moins chers pour jouer dehors.
 
-**Total : 164 mots (titre compris)**
+**Total : 170 mots (titre compris)**
 
 ---
 
@@ -174,11 +174,11 @@ Pour ma part, j’achèterais parfois un vêtement de marque à mon enfant, à c
 
 Les deux documents abordent le port de l’uniforme scolaire au Québec. Le premier estime qu’une tenue commune réduit la pression des marques et facilite la préparation du matin. En revanche, le second rapporte que des adolescents trouvent l’uniforme trop chaud, peu confortable et incompatible avec l’expression de leur personnalité.
 
-**Partie 2 — Point de vue personnel (101 mots)**
+**Partie 2 — Point de vue personnel (108 mots)**
 
-Pour ma part, je suis contre l’uniforme obligatoire dans les écoles du Québec. Tout d’abord, chacun doit pouvoir adapter sa tenue à la température. Par exemple, en juin, un élève peut avoir trop chaud dans la chemise imposée par l’école. De plus, choisir ses vêtements permet d’exprimer ses goûts. Un adolescent passionné de musique peut porter le tee-shirt de son groupe préféré. Cependant, si ses amis portent tous le même tee-shirt de marque, il peut se sentir obligé de l’acheter, même s’il coûte cher. En conclusion, je laisserais chacun choisir sa tenue, mais je proposerais d’éviter les grands logos de marques.
+Pour ma part, je suis contre l’uniforme obligatoire dans les écoles du Québec. Tout d’abord, il n’est pas toujours confortable. Par exemple, quand il fait trente degrés en juin, un élève est mieux en tee-shirt que dans une chemise à manches longues. De plus, les adolescents ont besoin d’exprimer leur personnalité. Une élève passionnée de musique aime porter le tee-shirt de son groupe préféré. Cependant, cette liberté peut aussi créer des inégalités. Quand les élèves comparent leurs marques, ceux dont les parents ont moins d’argent risquent de se sentir exclus. En conclusion, je laisserais les élèves choisir leurs vêtements, mais j’interdirais les marques visibles pour limiter ces comparaisons.
 
-**Total : 157 mots (titre compris)**
+**Total : 164 mots (titre compris)**
 
 ---
 
@@ -194,7 +194,7 @@ Les deux documents abordent les caméras de surveillance à l’école. Le premi
 
 **Partie 2 — Point de vue personnel (109 mots)**
 
-Pour ma part, je suis favorable aux caméras à l’entrée de l’école, à condition que seuls les responsables puissent consulter les images. Tout d’abord, une caméra peut décourager les vols, car celui qui s’empare d’un vélo sait qu’il risque d’être reconnu. De plus, les images permettent de vérifier les témoignages. Par exemple, après une bagarre au portail, le directeur peut distinguer les élèves qui se battaient de ceux qui les séparaient. Cependant, les images ne montrent pas toujours ce qui a déclenché la bagarre. En conclusion, je me servirais des caméras pour aider les surveillants à comprendre ce qui s’est passé, pas pour remplacer le dialogue avec les élèves.
+Pour ma part, je suis favorable aux caméras à l’école, à condition qu’elles respectent la vie privée des élèves. Tout d’abord, elles peuvent décourager les vols. Par exemple, un élève hésite davantage à prendre le vélo d’un camarade s’il sait qu’il est filmé. De plus, elles aident à comprendre ce qui s’est passé. Après une bagarre au portail, le directeur peut voir qui a donné des coups et qui a essayé de séparer les autres. Cependant, si on filme aussi la cour, les élèves se sentent surveillés même quand ils discutent entre amis. En conclusion, j’installerais des caméras seulement aux entrées, et seul le directeur pourrait regarder les images.
 
 **Total : 169 mots (titre compris)**
 
@@ -210,11 +210,11 @@ Pour ma part, je suis favorable aux caméras à l’entrée de l’école, à co
 
 Les deux documents abordent les nouvelles technologies à l’école. Le premier souligne qu’elles donnent accès à de nombreuses ressources et stimulent l’engagement, la créativité ainsi que l’autonomie. En revanche, le second craint une dépendance aux écrans et un recul des interactions humaines, puis défend le contact direct et les méthodes traditionnelles.
 
-**Partie 2 — Point de vue personnel (104 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je suis favorable aux outils numériques à l’école, à condition que les élèves puissent aussi échanger avec leur professeur. Tout d’abord, les exercices sur tablette permettent à chacun d’avancer à son rythme. Ainsi, pendant une dictée, un élève peut réécouter une phrase sans faire attendre les autres. De plus, la correction est immédiate. Par exemple, l’application peut signaler à l’élève qu’il a écrit « a » au lieu de « à ». Cependant, l’élève peut ajouter l’accent sans comprendre pourquoi. En conclusion, je garderais la dictée sur tablette. Le professeur pourrait ensuite expliquer la règle et demander à l’élève de l’appliquer dans une autre phrase.
+Pour ma part, je suis favorable aux outils numériques à l’école, à condition que les élèves puissent aussi échanger avec leur professeur. Tout d’abord, ils permettent à chacun d’avancer à son rythme. Par exemple, pendant une dictée sur tablette, un élève peut réécouter une phrase sans faire attendre les autres. De plus, ils préparent les élèves à leur futur métier. Savoir utiliser Excel est utile dans un bureau. Cependant, une tablette ne voit pas qu’un élève est perdu. S’il travaille toujours seul devant son écran, personne ne lui explique ses erreurs. En conclusion, j’utiliserais les tablettes pour certains exercices, mais le professeur expliquerait toujours la leçon à toute la classe.
 
-**Total : 164 mots (titre compris)**
+**Total : 170 mots (titre compris)**
 
 ---
 
@@ -228,11 +228,11 @@ Pour ma part, je suis favorable aux outils numériques à l’école, à conditi
 
 Les deux documents abordent les produits faits maison. Le premier souligne qu’on choisit les ingrédients et qu’on réduit les emballages. De son côté, le second reconnaît les économies, mais rappelle que la préparation prend du temps et que le manque d’hygiène ou une mauvaise conservation peuvent nuire à la santé.
 
-**Partie 2 — Point de vue personnel (106 mots)**
+**Partie 2 — Point de vue personnel (108 mots)**
 
-Pour ma part, je ne crois pas qu’un produit soit plus sûr simplement parce qu’il est fait maison. Tout d’abord, il est facile de se tromper dans les quantités. Par exemple, un parfum naturel trop concentré dans une crème peut irriter la peau. De plus, la conservation pose problème. Si je prépare un pot entier, comment savoir si je peux encore utiliser cette crème un mois plus tard ? Cependant, en préparant ma crème moi-même, je peux éviter un parfum auquel je suis allergique. En conclusion, je recommande de s’en tenir à une crème sans parfum dont le fabricant précise la composition et la durée de conservation.
+Pour ma part, je ne pense pas que les produits faits maison soient plus sûrs que ceux du commerce. Tout d’abord, il est facile de se tromper dans les quantités. Par exemple, si on met trop de parfum naturel dans une crème, elle peut irriter la peau. De plus, ces produits se conservent moins bien. Sans date sur le pot, on ne sait pas si on peut encore utiliser la crème un mois plus tard. Cependant, le fait maison a un avantage pour les personnes allergiques, car elles contrôlent tous les ingrédients. En conclusion, je préparerais moi-même un simple nettoyant, mais j’achèterais mes crèmes en vérifiant leur composition.
 
-**Total : 164 mots (titre compris)**
+**Total : 166 mots (titre compris)**
 
 ---
 
@@ -246,11 +246,11 @@ Pour ma part, je ne crois pas qu’un produit soit plus sûr simplement parce qu
 
 Les deux documents abordent la télévision pour les enfants. Le premier valorise les programmes jeunesse de qualité lorsque les parents aident à les choisir et conviennent d’une durée avec leurs enfants. De son côté, le second craint qu’un visionnage passif freine l’imagination en remplaçant le jeu et la lecture.
 
-**Partie 2 — Point de vue personnel (107 mots)**
+**Partie 2 — Point de vue personnel (109 mots)**
 
-Pour ma part, je suis favorable aux émissions pour enfants, à condition qu’elles leur laissent le temps de jouer et de lire. Tout d’abord, elles peuvent donner envie de lire. Par exemple, un enfant qui a aimé le premier épisode d’un dessin animé peut chercher la bande dessinée pour connaître la suite. De plus, elles stimulent parfois l’imagination. Après une émission de bricolage, il peut transformer une boîte à chaussures en théâtre de marionnettes. Cependant, quand les épisodes s’enchaînent, il risque de rester devant l’écran au lieu de réaliser son projet. En conclusion, je choisirais une émission avec lui, puis je lui proposerais une activité sans écran.
+Pour ma part, je suis favorable à la télévision pour les enfants, à condition qu’elle leur laisse le temps de jouer et de lire. Tout d’abord, elle leur fait découvrir de nouveaux sujets. Par exemple, après un documentaire sur les dauphins, un enfant peut avoir envie d’emprunter un livre sur la mer. De plus, c’est un moment à partager. En regardant un dessin animé avec lui, ses parents découvrent ce qu’il aime. Cependant, s’il passe trois heures par jour devant l’écran, il n’a plus le temps d’inventer ses propres histoires. En conclusion, je choisirais avec lui une seule émission par jour, puis j’éteindrais la télévision pour qu’il puisse jouer.
 
-**Total : 163 mots (titre compris)**
+**Total : 165 mots (titre compris)**
 
 ---
 
@@ -266,7 +266,7 @@ Les deux documents abordent la vie des jeunes adultes chez leurs parents. Le pre
 
 **Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je pense que vivre chez ses parents est une bonne idée, à condition que cette étape prépare à l’autonomie. Tout d’abord, on peut mettre de l’argent de côté. Par exemple, un jeune peut économiser chaque mois ce qu’il aurait payé en loyer pour financer sa formation. De plus, le jeune apprend à gérer un budget. En faisant les courses pour la famille, il prévoit les dépenses de la semaine. Cependant, si ses parents font la liste et paient tout, le jeune apprend peu à gérer son argent. En conclusion, cette solution me paraît utile si le jeune gère une partie du budget familial et prépare son départ.
+Pour ma part, je pense que vivre chez ses parents est une bonne idée, à condition qu’on apprenne aussi à être autonome. Tout d’abord, on peut mettre de l’argent de côté. Par exemple, un jeune qui ne paie pas de loyer peut économiser pour son futur appartement. De plus, la famille apporte un soutien. Quand on a perdu son emploi, il est plus facile d’en parler autour d’un repas que de rester seul. Cependant, si nos parents paient toutes les factures et lavent notre linge, on n’apprend pas à vivre seul. En conclusion, je resterais chez mes parents un an ou deux, mais je participerais aux dépenses et au ménage.
 
 **Total : 173 mots (titre compris)**
 
@@ -300,11 +300,11 @@ Pour ma part, je pense que la croissance des villes ne menace pas forcément l�
 
 Les deux documents abordent la restauration rapide. Le premier affirme que l’offre peut être variée, équilibrée et conforme aux règles d’hygiène, le client restant responsable de son menu. En revanche, le second dénonce des repas trop caloriques et répétitifs, accompagnés de boissons sucrées, ainsi qu’une importante production de déchets plastiques.
 
-**Partie 2 — Point de vue personnel (108 mots)**
+**Partie 2 — Point de vue personnel (105 mots)**
 
-Pour ma part, je pense que la restauration rapide peut nuire à la santé et à l’environnement si elle devient une habitude. Tout d’abord, les menus peuvent contenir beaucoup de sucre sans qu’on s’en rende compte. Par exemple, quand le soda est servi à volonté, on peut remplir son verre plusieurs fois pendant le repas. De plus, ces repas produisent beaucoup de déchets, car on jette le gobelet, le couvercle et la boîte après quelques minutes. Cependant, certaines enseignes affichent la teneur en sucre des boissons et proposent de la vaisselle réutilisable sur place. En conclusion, j’y mangerais sur place et je choisirais de l’eau plutôt qu’un soda.
+Pour ma part, je pense que la restauration rapide nuit à la santé et à l’environnement quand elle devient une habitude. Tout d’abord, un menu contient souvent trop de calories. Par exemple, un hamburger avec des frites et un soda peut apporter la moitié des calories de la journée. De plus, chaque repas produit beaucoup de déchets. La boîte et le gobelet finissent à la poubelle après le repas. Cependant, tout dépend de la fréquence. Un hamburger de temps en temps ne rend pas malade et produit peu de déchets. En conclusion, j’irais au fast-food une fois par mois et je cuisinerais les autres jours.
 
-**Total : 167 mots (titre compris)**
+**Total : 164 mots (titre compris)**
 
 ---
 

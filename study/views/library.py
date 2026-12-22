@@ -3287,7 +3287,6 @@ def response_detail(request, part_slug, task_slug, prompt_id):
     ee_equivalent_subjects = []
     ee_source_note = ""
     ee3_simulation_url = ""
-    ee_subject_instruction = ""
     ee_subject_copy_text = ""
     ee_response_copy_text = ""
     ee_position_blocks = ()
@@ -3332,9 +3331,6 @@ def response_detail(request, part_slug, task_slug, prompt_id):
             (source.document1, source.document2)
         )
         ee_source_note = source.source_note
-        ee_subject_instruction = content_module.ee_tache_three_instruction(
-            selected_prompt.text
-        )
         ee_subject_copy_text = content_module.ee_exam_subject_packet(
             3,
             selected_prompt.text,
@@ -3382,7 +3378,6 @@ def response_detail(request, part_slug, task_slug, prompt_id):
             "ee_source_month": ee_source_month,
             "ee_equivalent_subjects": ee_equivalent_subjects,
             "ee_source_note": ee_source_note,
-            "ee_subject_instruction": ee_subject_instruction,
             "ee_subject_copy_text": ee_subject_copy_text,
             "ee_response_copy_text": ee_response_copy_text,
             "ee_position_blocks": ee_position_blocks,

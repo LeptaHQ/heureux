@@ -50,6 +50,7 @@ _SUBJUNCTIVE_TRIGGER_RE = re.compile(
             rf"\b(?:éviter|évite|évitent|éviterait|éviteraient)"
             rf"(?:\s+[a-zà-ÿ]+){{0,3}}\s+{_QUE}",
             rf"\bavant(?:\s+même)?\s+{_QUE}",
+            rf"\bjusqu['’]à\s+ce\s+{_QUE}",
             rf"\bil\s+(?:faut|faudrait|suffit|suffirait)"
             rf"(?:\s+[a-zà-ÿ]+){{0,3}}\s+{_QUE}",
             rf"\bil\s+(?:vaut|vaudrait)(?:\s+[a-zà-ÿ]+){{0,2}}"

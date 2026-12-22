@@ -12,11 +12,11 @@
 
 Les deux documents abordent les maisons de retraite. Le premier les juge adaptées aux personnes âgées grâce aux soins et aux activités qui réduisent la solitude. En revanche, le second déplore l’éloignement familial, le manque de personnel et des conditions parfois difficiles. Il préfère l’aide à domicile.
 
-**Partie 2 — Point de vue personnel (106 mots)**
+**Partie 2 — Point de vue personnel (108 mots)**
 
-Pour ma part, je choisirais une maison de retraite pour mon père s’il avait besoin de soins jour et nuit et s’il était d’accord. Tout d’abord, le personnel peut intervenir rapidement. Par exemple, si mon père fait un malaise en pleine nuit, il peut appeler l’infirmière de garde. De plus, les activités communes réduisent la solitude. En retrouvant les mêmes personnes chaque jeudi à la chorale, il peut nouer des amitiés. Cependant, si l’établissement était loin de chez nous, les activités ne remplaceraient pas nos visites. En conclusion, je choisirais avec lui un établissement proche de chez nous si les soins à domicile ne suffisaient plus.
+Pour ma part, je choisirais une maison de retraite pour un parent dépendant, à condition qu’elle soit proche de la famille. Tout d’abord, le personnel peut intervenir rapidement. Par exemple, si mon père fait un malaise la nuit, une infirmière peut l’aider tout de suite. De plus, il se sent moins seul. Il peut jouer aux cartes avec d’autres résidents au lieu de rester seul devant la télévision. Cependant, si l’établissement se trouve à deux heures de route, nous viendrons moins souvent et il risque de se sentir abandonné. En conclusion, je choisirais une maison de retraite près de chez nous, pour pouvoir lui rendre visite chaque semaine.
 
-**Total : 161 mots (titre compris)**
+**Total : 163 mots (titre compris)**
 
 ---
 
@@ -30,11 +30,11 @@ Pour ma part, je choisirais une maison de retraite pour mon père s’il avait b
 
 Les deux documents abordent la restauration rapide. Le premier affirme que certains établissements proposent des plats variés et équilibrés, respectent les normes d’hygiène et laissent le client composer son menu. En revanche, le second alerte sur les problèmes de santé graves, parfois irréversibles, qu’une consommation fréquente peut favoriser, notamment l’obésité.
 
-**Partie 2 — Point de vue personnel (108 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je pense que la restauration rapide peut nuire à la santé quand elle devient une habitude, bien qu’elle puisse dépanner. Tout d’abord, on consomme parfois trop de sel sans le savoir. À la longue, l’excès de sel peut faire monter la tension. De plus, les formules poussent parfois à manger plus que nécessaire. Par exemple, pour un euro de plus, on accepte une grande portion de frites même si on a peu faim. Cependant, on peut refuser cette offre et demander une petite portion de frites sans sel. En conclusion, je réserverais ces repas aux journées chargées et je choisirais de petites portions peu salées.
+Pour ma part, bien que la restauration rapide soit pratique, je pense qu’elle nuit à la santé quand on en mange souvent. Tout d’abord, les plats sont souvent très salés, et trop de sel peut faire monter la tension. De plus, les formules poussent à manger plus que nécessaire. Par exemple, pour un euro de plus, on prend une grande portion de frites sans avoir vraiment faim. Cependant, manger un hamburger de temps en temps ne rend pas malade. Le problème commence quand ces repas remplacent les légumes et les plats faits maison. En conclusion, j’irais au fast-food une ou deux fois par mois et je cuisinerais les autres jours.
 
-**Total : 165 mots (titre compris)**
+**Total : 167 mots (titre compris)**
 
 ---
 
@@ -48,11 +48,11 @@ Pour ma part, je pense que la restauration rapide peut nuire à la santé quand 
 
 Les deux documents abordent le choix du lieu où faire ses courses. Le premier explique que Jean achète ses aliments à la ferme pour leur qualité, même s’ils coûtent plus cher. En revanche, le second indique que Camille préfère le supermarché pour la variété des produits et les prix abordables.
 
-**Partie 2 — Point de vue personnel (106 mots)**
+**Partie 2 — Point de vue personnel (108 mots)**
 
-Pour ma part, je pense que les achats à la ferme et au supermarché peuvent se compléter. Tout d’abord, au supermarché, il est plus facile de respecter mon budget. Par exemple, je peux comparer le prix au kilo de plusieurs marques de riz. De plus, à la ferme, je sais d’où viennent mes aliments. Je peux demander au producteur quand il a cueilli ses fraises et comment il les cultive. Cependant, si la ferme est à trente kilomètres, je dois aussi tenir compte du temps et du prix du trajet. En conclusion, j’achèterais les fruits de saison chez un producteur voisin et le reste au supermarché.
+Pour ma part, je préfère acheter mes fruits et légumes chez les producteurs locaux, à condition que la ferme soit près de chez moi. Tout d’abord, les produits sont plus frais. Par exemple, des fraises cueillies le matin ont souvent plus de goût que des fraises transportées pendant plusieurs jours. De plus, je sais d’où viennent mes aliments. Je peux demander au producteur comment il cultive ses légumes. Cependant, si la ferme est à trente kilomètres, je dois payer l’essence et passer une heure sur la route pour quelques légumes. En conclusion, j’achèterais les fruits et légumes de saison chez un producteur voisin et le reste au supermarché.
 
-**Total : 163 mots (titre compris)**
+**Total : 165 mots (titre compris)**
 
 ---
 
@@ -84,11 +84,11 @@ Pour ma part, je suis contre la chasse de loisir. Tout d’abord, on peut profit
 
 Les deux documents abordent la restauration rapide. Le premier souligne la variété des menus, le respect des règles d’hygiène et la liberté du client de composer un repas équilibré. En revanche, le second critique les repas trop caloriques et les boissons sucrées, ainsi que les déchets plastiques liés aux emballages.
 
-**Partie 2 — Point de vue personnel (108 mots)**
+**Partie 2 — Point de vue personnel (105 mots)**
 
-Pour ma part, je pense que la restauration rapide peut nuire à la santé et à l’environnement si elle devient une habitude. Tout d’abord, les menus peuvent contenir beaucoup de sucre sans qu’on s’en rende compte. Par exemple, quand le soda est servi à volonté, on peut remplir son verre plusieurs fois pendant le repas. De plus, ces repas produisent beaucoup de déchets, car on jette le gobelet, le couvercle et la boîte après quelques minutes. Cependant, certaines enseignes affichent la teneur en sucre des boissons et proposent de la vaisselle réutilisable sur place. En conclusion, j’y mangerais sur place et je choisirais de l’eau plutôt qu’un soda.
+Pour ma part, je pense que la restauration rapide nuit à la santé et à l’environnement quand elle devient une habitude. Tout d’abord, un menu contient souvent trop de calories. Par exemple, un hamburger avec des frites et un soda peut apporter la moitié des calories de la journée. De plus, chaque repas produit beaucoup de déchets. La boîte et le gobelet finissent à la poubelle après le repas. Cependant, tout dépend de la fréquence. Un hamburger de temps en temps ne rend pas malade et produit peu de déchets. En conclusion, j’irais au fast-food une fois par mois et je cuisinerais les autres jours.
 
-**Total : 168 mots (titre compris)**
+**Total : 165 mots (titre compris)**
 
 ---
 
@@ -102,11 +102,11 @@ Pour ma part, je pense que la restauration rapide peut nuire à la santé et à 
 
 Les deux documents abordent les vêtements de grande marque. Le premier les présente comme un moyen pour les jeunes d’exprimer leur personnalité et d’appartenir à un groupe. En revanche, le second rappelle que les enfants grandissent vite et abîment facilement leurs habits, qui deviennent rapidement trop petits, sales ou troués.
 
-**Partie 2 — Point de vue personnel (104 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, j’achèterais parfois un vêtement de marque à mon enfant, à condition qu’il puisse le porter longtemps. Tout d’abord, le laisser choisir lui permet d’exprimer ses goûts. Par exemple, il peut porter le maillot de son équipe préférée. De plus, l’enfant apprend à gérer son budget. Pour la même somme, il peut acheter un maillot de marque ou deux tee-shirts sans marque. Cependant, payer ce maillot deux fois plus cher ne veut pas dire qu’il résistera mieux aux lavages. En conclusion, je tiendrais compte de ses goûts, mais je vérifierais la solidité du tissu avant de payer plus cher pour une marque.
+Pour ma part, j’achèterais parfois un vêtement de marque à mon enfant, à condition qu’il puisse le porter longtemps. Tout d’abord, les vêtements permettent aux jeunes d’exprimer leurs goûts. Par exemple, un adolescent passionné de football est fier de porter le maillot de son équipe. De plus, une marque peut l’aider à se sentir accepté, surtout quand il arrive dans un nouveau collège. Cependant, les enfants grandissent vite. Si un pantalon à cent euros est trop petit au bout de six mois, les parents ont dépensé beaucoup d’argent pour rien. En conclusion, j’achèterais un manteau de marque un peu grand, mais je choisirais des pantalons moins chers pour jouer dehors.
 
-**Total : 161 mots (titre compris)**
+**Total : 167 mots (titre compris)**
 
 ---
 
@@ -140,7 +140,7 @@ Les deux documents abordent les caméras de surveillance à l’école. Le premi
 
 **Partie 2 — Point de vue personnel (109 mots)**
 
-Pour ma part, je suis favorable aux caméras à l’entrée de l’école, à condition que seuls les responsables puissent consulter les images. Tout d’abord, une caméra peut décourager les vols, car celui qui s’empare d’un vélo sait qu’il risque d’être reconnu. De plus, les images permettent de vérifier les témoignages. Par exemple, après une bagarre au portail, le directeur peut distinguer les élèves qui se battaient de ceux qui les séparaient. Cependant, les images ne montrent pas toujours ce qui a déclenché la bagarre. En conclusion, je me servirais des caméras pour aider les surveillants à comprendre ce qui s’est passé, pas pour remplacer le dialogue avec les élèves.
+Pour ma part, je suis favorable aux caméras à l’école, à condition qu’elles respectent la vie privée des élèves. Tout d’abord, elles peuvent décourager les vols. Par exemple, un élève hésite davantage à prendre le vélo d’un camarade s’il sait qu’il est filmé. De plus, elles aident à comprendre ce qui s’est passé. Après une bagarre au portail, le directeur peut voir qui a donné des coups et qui a essayé de séparer les autres. Cependant, si on filme aussi la cour, les élèves se sentent surveillés même quand ils discutent entre amis. En conclusion, j’installerais des caméras seulement aux entrées, et seul le directeur pourrait regarder les images.
 
 **Total : 166 mots (titre compris)**
 
@@ -156,11 +156,11 @@ Pour ma part, je suis favorable aux caméras à l’entrée de l’école, à co
 
 Les deux documents abordent l’art urbain. Le premier valorise la curiosité, les rencontres avec des artistes et la transformation colorée des espaces publics, qui enrichit la ville. En revanche, le second assimile certains graffitis à du vandalisme, à une pollution visuelle et à une dégradation des biens communs.
 
-**Partie 2 — Point de vue personnel (106 mots)**
+**Partie 2 — Point de vue personnel (108 mots)**
 
-Pour ma part, je trouve que l’art urbain embellit nos villes, à condition que les artistes aient l’accord des propriétaires. Tout d’abord, une fresque peut transformer un lieu peu accueillant. Par exemple, les enfants qui traversent un tunnel gris pour aller à l’école pourraient y découvrir des animaux marins peints sur les murs. De plus, l’art devient accessible à tous. Même les passants qui ne vont jamais au musée peuvent découvrir le travail d’un artiste du quartier. Cependant, une fresque qui embellit un tunnel peut dénaturer la façade d’une maison ancienne. En conclusion, j’encouragerais les fresques sur les murs choisis avec les habitants et les propriétaires.
+Pour ma part, je trouve que l’art urbain embellit nos villes, à condition que les artistes aient l’accord des propriétaires. Tout d’abord, une fresque peut transformer un lieu triste. Par exemple, un tunnel gris devient plus agréable quand ses murs sont couverts d’animaux marins. De plus, l’art devient accessible à tous. Même les passants qui ne vont jamais au musée peuvent découvrir un artiste du quartier. Cependant, un dessin fait sans autorisation peut aussi dégrader un lieu. Si un commerçant trouve un graffiti sur sa façade, il doit payer pour la faire nettoyer. En conclusion, j’encouragerais les fresques sur des murs choisis avec les propriétaires et les habitants.
 
-**Total : 159 mots (titre compris)**
+**Total : 161 mots (titre compris)**
 
 ---
 
@@ -174,11 +174,11 @@ Pour ma part, je trouve que l’art urbain embellit nos villes, à condition que
 
 Les deux documents abordent les objets connectés. Le premier souligne leur utilité pour contrôler la maison, suivre son activité physique ou respecter un traitement médical. De son côté, le second alerte sur les failles de sécurité qui permettraient à des pirates de surveiller un logement, de préparer un cambriolage ou de contrôler une voiture.
 
-**Partie 2 — Point de vue personnel (109 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je pense que les avantages des objets connectés justifient les risques, à condition que nous puissions choisir les données à partager. Tout d’abord, ils favorisent l’autonomie. Par exemple, une montre peut rappeler à une personne âgée de prendre son médicament sans attendre l’appel de ses enfants. De plus, une caméra permet de vérifier qui sonne à la porte. On peut ainsi répondre au livreur depuis son bureau. Cependant, une caméra mal protégée peut aussi exposer notre vie privée. Des mises à jour régulières corrigent certaines failles, mais pas toutes. En conclusion, je choisirais des appareils régulièrement mis à jour et je limiterais l’accès à mes données.
+Pour ma part, je pense que les avantages des objets connectés justifient les risques, à condition que ces appareils soient bien protégés. Tout d’abord, ils peuvent nous aider à prendre soin de notre santé. Par exemple, une montre connectée rappelle à une personne âgée l’heure de son médicament. De plus, ils facilitent la vie quotidienne. Je peux baisser le chauffage depuis mon bureau si j’ai oublié de le faire en partant. Cependant, si un cambrioleur pirate la caméra de mon salon, il peut savoir quand la maison est vide. En conclusion, j’utiliserais ces objets avec un mot de passe difficile à deviner et je ferais toutes les mises à jour.
 
-**Total : 169 mots (titre compris)**
+**Total : 170 mots (titre compris)**
 
 ---
 
@@ -192,11 +192,11 @@ Pour ma part, je pense que les avantages des objets connectés justifient les ri
 
 Les deux documents abordent l’accès gratuit aux musées. Le premier craint que les salles soient trop remplies et que les musées manquent d’argent pour entretenir les collections. Il préfère des tarifs réduits. En revanche, le second défend la gratuité pour que chacun puisse découvrir les œuvres et enrichir ses connaissances.
 
-**Partie 2 — Point de vue personnel (108 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je suis favorable à des heures d’entrée gratuite pour tous, à condition que la ville finance l’entretien des collections. Tout d’abord, la gratuité rend les visites accessibles aux familles modestes. Par exemple, des parents qui hésitent à payer quatre entrées peuvent enfin emmener leurs deux enfants au musée. De plus, on peut revenir plusieurs fois. Au lieu de tout voir en une journée, on prend le temps d’observer quelques tableaux. Cependant, si tout le monde arrive à la même heure, on distingue à peine les œuvres derrière la foule. En conclusion, je proposerais plusieurs créneaux gratuits sur réservation, avec le soutien financier de la ville.
+Pour ma part, je suis favorable à la gratuité des musées, à condition que la ville finance leur entretien. Tout d’abord, elle permet à tous d’accéder à la culture. Par exemple, des parents qui ne peuvent pas payer quatre billets peuvent emmener leurs enfants voir une exposition. De plus, on peut revenir plusieurs fois. On peut découvrir une salle à chaque visite au lieu de tout voir en une journée. Cependant, sans l’argent des billets, un musée peut avoir du mal à restaurer ses tableaux et à payer ses gardiens. En conclusion, je rendrais l’entrée gratuite si la ville remplaçait cet argent. Sinon, je proposerais un jour gratuit par semaine.
 
-**Total : 165 mots (titre compris)**
+**Total : 167 mots (titre compris)**
 
 ---
 
@@ -210,11 +210,11 @@ Pour ma part, je suis favorable à des heures d’entrée gratuite pour tous, à
 
 Les deux documents abordent la restauration rapide. Le premier la rejette en raison d’ingrédients inconnus, d’une qualité jugée faible et des risques de maladie. En revanche, le second la défend : les menus peuvent être équilibrés, le client reste responsable de sa consommation et les normes d’hygiène sont respectées.
 
-**Partie 2 — Point de vue personnel (94 mots)**
+**Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, je pense qu’on peut manger équilibré dans un fast-food, à condition de pouvoir composer son menu. Tout d’abord, on peut choisir un accompagnement moins gras. Par exemple, je peux demander une salade à la place des frites. De plus, certains restaurants affichent la quantité de sel dans leurs sauces. Je peux ainsi choisir la moins salée pour ma salade. Cependant, si la salade coûtait plus cher que les frites, certains clients y renonceraient. En conclusion, je proposerais les deux accompagnements au même prix pour que chacun puisse choisir selon ses besoins.
+Pour ma part, je pense qu’on peut manger équilibré dans un fast-food, à condition que le client choisisse bien son menu. Tout d’abord, ces restaurants proposent aussi des plats plus légers. Par exemple, on peut remplacer les frites par une salade et le soda par de l’eau. De plus, certains restaurants affichent les calories de chaque plat. On peut donc comparer deux sandwichs avant de commander. Cependant, si on prend toujours la formule la moins chère, avec des frites et un soda, le repas est trop gras et trop sucré. En conclusion, je mangerais au fast-food de temps en temps, mais je composerais mon menu moi-même.
 
-**Total : 148 mots (titre compris)**
+**Total : 160 mots (titre compris)**
 
 ---
 
@@ -228,11 +228,11 @@ Pour ma part, je pense qu’on peut manger équilibré dans un fast-food, à con
 
 Les deux documents abordent l’influence de la publicité sur les enfants. Le premier explique que les publicités pour les jouets et certains aliments orientent leurs demandes. De son côté, le second précise que les enfants comprennent mal ces messages, mais que leur éducation, la société et la culture influencent davantage leurs choix.
 
-**Partie 2 — Point de vue personnel (105 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je pense que la publicité influence les enfants, même lorsqu’ils savent qu’elle sert à vendre. Tout d’abord, elle leur donne envie d’imiter leurs héros. Par exemple, un enfant peut réclamer les céréales que mange son joueur de football préféré dans une publicité. De plus, la répétition rend la marque familière. Au magasin, il reconnaît aussitôt la boîte et la choisit sans comparer les produits. Cependant, il peut changer d’avis si ses parents lui expliquent que le sportif est payé pour vanter ces céréales. En conclusion, je limiterais les publicités destinées aux enfants tout en leur expliquant comment elles cherchent à les convaincre.
+Pour ma part, je pense que la publicité influence les enfants, même lorsqu’ils savent qu’elle sert à vendre. Tout d’abord, elle leur donne envie d’imiter leurs héros. Par exemple, un enfant peut réclamer des céréales très sucrées parce que son joueur de football préféré en mange dans une publicité. De plus, la répétition rend la marque familière. Au supermarché, il reconnaît la boîte et la demande sans regarder les autres. Cependant, les parents ont aussi beaucoup d’influence. S’ils lui expliquent que le joueur est payé, l’enfant apprend à se méfier de la publicité. En conclusion, je limiterais les publicités destinées aux enfants et j’apprendrais aux plus jeunes à les critiquer.
 
-**Total : 165 mots (titre compris)**
+**Total : 170 mots (titre compris)**
 
 ---
 
@@ -246,11 +246,11 @@ Pour ma part, je pense que la publicité influence les enfants, même lorsqu’i
 
 Les deux documents abordent la vie en ville et à la campagne. Le premier apprécie la proximité des commerces, des loisirs et des lieux culturels en milieu urbain. En revanche, le second privilégie la nature, la tranquillité, les rencontres à domicile et des logements plus spacieux à un prix abordable en zone rurale.
 
-**Partie 2 — Point de vue personnel (103 mots)**
+**Partie 2 — Point de vue personnel (109 mots)**
 
-Pour ma part, je choisirais la campagne, à condition qu’il y ait une gare près de chez moi. Tout d’abord, je profiterais du calme. Après une journée dans un bureau bruyant, je pourrais lire dans mon jardin sans entendre la circulation. De plus, pour le même loyer, j’aurais plus de place. Par exemple, chacun de mes enfants aurait sa propre chambre. Cependant, à loyer égal, si je dois acheter une voiture pour aller travailler, la vie à la campagne me revient plus cher. En conclusion, je chercherais une maison près d’une gare pour profiter du calme sans renoncer à mon emploi en ville.
+Pour ma part, je choisirais la campagne, à condition qu’il y ait une gare près de chez moi. Tout d’abord, je profiterais du calme. Après une journée dans un bureau bruyant, je pourrais lire dans mon jardin sans entendre la circulation. De plus, les loyers sont moins élevés. Par exemple, pour le prix d’un petit appartement en ville, je pourrais louer une maison où chacun de mes enfants aurait sa chambre. Cependant, sans train, je devrais conduire une heure matin et soir. J’aurais alors moins de temps pour profiter de mon jardin. En conclusion, je chercherais une maison près d’une gare pour vivre au calme et travailler en ville.
 
-**Total : 164 mots (titre compris)**
+**Total : 170 mots (titre compris)**
 
 ---
 
@@ -264,11 +264,11 @@ Pour ma part, je choisirais la campagne, à condition qu’il y ait une gare pr�
 
 Les deux documents abordent le rôle du diplôme dans la recherche d’un emploi. Le premier souhaite que les employeurs reconnaissent davantage les diplômes des jeunes, souvent au chômage. En revanche, le second rapporte que certains chefs d’entreprise préfèrent l’expérience pratique et pensent que l’université peut freiner la créativité.
 
-**Partie 2 — Point de vue personnel (103 mots)**
+**Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, je pense que le diplôme et l’expérience doivent se compléter plutôt que de s’opposer. Tout d’abord, les études donnent des bases solides. Par exemple, en informatique, on apprend à organiser les données pour retrouver rapidement une information. De plus, un stage permet de montrer ce qu’on sait faire. Lors d’un entretien, un étudiant peut présenter l’outil qu’il a créé pour aider un libraire à retrouver un livre. Cependant, certains candidats ont acquis les mêmes compétences en travaillant seuls, sans passer par l’université. En conclusion, je privilégie les études accompagnées d’un stage, sans écarter les autodidactes qui peuvent montrer leurs réalisations.
+Pour ma part, je pense qu’un diplôme aide à trouver un premier emploi, à condition que l’étudiant ait aussi fait un stage. Tout d’abord, le diplôme prouve nos connaissances. Par exemple, une entreprise confie plus facilement ses comptes à un jeune qui a étudié la comptabilité. De plus, il est obligatoire pour certains métiers, comme celui d’infirmier. Cependant, beaucoup de jeunes diplômés restent sans emploi parce qu’ils manquent d’expérience. Entre deux candidats qui ont le même diplôme, le recruteur choisit souvent celui qui a déjà travaillé. En conclusion, le diplôme et l’expérience se complètent. Je conseillerais donc aux jeunes de choisir une formation avec un stage.
 
-**Total : 157 mots (titre compris)**
+**Total : 160 mots (titre compris)**
 
 ---
 
@@ -282,10 +282,10 @@ Pour ma part, je pense que le diplôme et l’expérience doivent se compléter 
 
 Les deux documents abordent la sieste au travail. Le premier affirme qu’une courte pause améliore la concentration, l’humeur, la santé et la productivité, tout en réduisant les accidents. De son côté, le second souligne les contraintes financières et logistiques des entreprises ainsi que le malaise possible de certains salariés face à cette pratique.
 
-**Partie 2 — Point de vue personnel (108 mots)**
+**Partie 2 — Point de vue personnel (109 mots)**
 
-Pour ma part, je suis favorable à une courte sieste au travail, à condition que chacun soit libre de la faire ou non. Tout d’abord, elle peut aider à retrouver sa concentration. Par exemple, après quinze minutes de repos, je repère plus facilement les erreurs dans un rapport que je dois relire. De plus, elle peut améliorer l’humeur, car on répond souvent avec plus de patience aux clients quand on est reposé. Cependant, dans une petite équipe, si tout le monde se repose en même temps, qui répond aux clients ? En conclusion, si je dirigeais cette équipe, je proposerais aux volontaires de se reposer à tour de rôle.
+Pour ma part, je suis favorable à la sieste au travail, à condition qu’elle soit courte et bien organisée. Tout d’abord, elle aide à retrouver sa concentration. Par exemple, après quinze minutes de repos, un comptable repère plus facilement une erreur dans une facture. De plus, elle améliore l’humeur. Quand on est reposé, on répond plus calmement à un client mécontent. Cependant, la sieste ne doit pas gêner le travail des autres. Dans une petite équipe, si trois employés se reposent en même temps, le quatrième doit répondre seul à tous les clients. En conclusion, je proposerais une sieste de quinze minutes, à tour de rôle et sans obligation.
 
-**Total : 169 mots (titre compris)**
+**Total : 170 mots (titre compris)**
 
 ---

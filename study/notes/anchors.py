@@ -194,7 +194,6 @@ def _ee_tache_three_root_context(prompt, content):
         "can_edit_response": False,
         "ee_annotation_key": variant_annotation_key(prompt, content),
         "ee_annotation_legacy_keys": "",
-        "ee_source_note": source.source_note,
         "source_documents_html": content_module._ee_tache_three_documents_html(
             (source.document1, source.document2)
         ),

@@ -364,7 +364,7 @@ def _setup_context(request, spec, task):
     selected_sujet_id = request.GET.get("sujet_id", "")
     selected_sujet = None
     category = {}
-    prompt, documents, source_note = "", (), ""
+    prompt, documents = "", ()
     subject_field = "prompt_id" if spec.number == 3 else "sujet_id"
     attempts = WritingSimulationAttempt.objects.filter(user=request.user, task=task)
     if selected_sujet_id:
@@ -387,7 +387,6 @@ def _setup_context(request, spec, task):
             if spec.number == 3:
                 _, source = catalogue.ee_tache_three_sources_by_key()[selected_sujet.content_key]
                 prompt, documents = selected_sujet.text, (source.document1, source.document2)
-                source_note = source.source_note
             else:
                 prompt = selected_sujet.prompt
     if selected_sujet:
@@ -421,7 +420,6 @@ def _setup_context(request, spec, task):
         **_writing_navigation(request, spec, task, selected_sujet.pk if selected_sujet else None, **category),
         "task": task,
         "documents": documents,
-        "source_note": source_note,
         "documents_expanded": True,
         "start_disabled": spec.number == 3 and not selected_sujet and not _subjects(task, spec).exists(),
         "session_subject_label": category.get("label", ""),
@@ -471,7 +469,6 @@ def start(request, spec):
             "category": sujet.theme.slug,
             "category_label": sujet.theme.display_name,
             "documents": [source.document1, source.document2],
-            "source_note": source.source_note,
         }
     else:
         identity = {"sujet": sujet}
@@ -599,7 +596,6 @@ def _attempt_context(request, attempt, spec, *, error="", now=None, revision=Non
             "word_count": _word_count(attempt),
             "response_parts": _response_parts(attempt, spec),
             "documents": attempt.snapshot.get("documents", ()),
-            "source_note": attempt.snapshot.get("source_note", ""),
             "documents_expanded": True,
             "word_min": word_min,
             "word_max": word_max,
@@ -753,7 +749,6 @@ def _result_context(request, attempt, spec):
         "response_copy": "\n\n".join(part["text"] for part in response_parts if part["text"].strip()),
         "max_body_length": MAX_BODY_LENGTH,
         "documents": attempt.snapshot.get("documents", ()),
-        "source_note": attempt.snapshot.get("source_note", ""),
     })
     if can_assess and provider in _evaluation_reports(attempt):
         context["saved_evaluation"] = _evaluation_payload(attempt, spec, provider)

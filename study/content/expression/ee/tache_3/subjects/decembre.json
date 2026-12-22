@@ -9,7 +9,7 @@
   "epreuve": "Expression écrite — Tâche 3",
   "annee": 2025,
   "recupere_le": "2026-07-22",
-  "contenu": "questions reformulées et documents d’entraînement — adaptations signalées dans source_note ; les indicateurs de flags décrivent la publication d’origine",
+  "contenu": "questions reformulées et documents d’entraînement ; les indicateurs de flags décrivent la publication d’origine",
   "count": 19,
   "sujets": [
     {
@@ -141,8 +141,7 @@
         "documents_identical": false,
         "document1_invalid": true,
         "deduced_theme": null
-      },
-      "source_note": "Document 1 reconstitué pour l’entraînement d’après Formation TCF Canada (juillet 2026, série 4). Le texte publié en décembre était hors sujet."
+      }
     },
     {
       "id": 505,
@@ -207,8 +206,7 @@
         "document2_missing": false,
         "documents_identical": false,
         "deduced_theme": null
-      },
-      "source_note": "Documents reformulés pour l’entraînement à partir des notes incomplètes de décembre et de la série 12 de Formation TCF Canada (janvier 2026)."
+      }
     },
     {
       "id": 510,
@@ -221,8 +219,7 @@
         "document2_missing": false,
         "documents_identical": false,
         "deduced_theme": null
-      },
-      "source_note": "Passage incomplet du document 1 reformulé d’après TCFCA."
+      }
     },
     {
       "id": 511,

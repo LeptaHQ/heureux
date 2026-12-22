@@ -156,11 +156,11 @@ Pour ma part, je suis favorable à la gratuité des transports, à condition que
 
 Les deux documents abordent les devoirs à la maison. Le premier estime qu’ils permettent aux élèves de gagner en autonomie et associent les parents à leur scolarité. En revanche, le second demande leur suppression, car il conteste leur efficacité et dénonce les inégalités entre les élèves aidés chez eux et les autres.
 
-**Partie 2 — Point de vue personnel (107 mots)**
+**Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je pense que les devoirs peuvent profiter à tous les élèves, à condition que chacun puisse les faire seul et rapidement. Tout d’abord, ils permettent de revoir la leçon. Par exemple, un élève peut réciter la table de sept pendant dix minutes. De plus, ils aident les parents à suivre leur enfant. En regardant son cahier, ils voient ce qu’il n’a pas compris. Cependant, si l’exercice est trop difficile, tous les élèves n’ont pas les mêmes chances. Certains parents peuvent l’expliquer, mais d’autres rentrent tard. En conclusion, je donnerais une courte révision à la maison et je garderais les exercices difficiles pour la classe.
+Pour ma part, je pense que les devoirs sont utiles à tous, à condition que les élèves puissent les faire seuls en quelques minutes. Tout d’abord, une courte révision aide à retenir la leçon. Par exemple, un élève peut fermer son cahier pour conjuguer de mémoire le verbe « aller » au présent. De plus, il gagne en autonomie. En rouvrant son cahier, il peut repérer et corriger ses erreurs sans aide. Cependant, si deux élèves bloquent sur le même exercice, l’un peut demander de l’aide à ses parents, tandis que l’autre doit attendre le lendemain. En conclusion, je garderais les exercices difficiles pour la classe, où chacun peut obtenir de l’aide.
 
-**Total : 170 mots (titre compris)**
+**Total : 173 mots (titre compris)**
 
 ---
 
@@ -174,11 +174,11 @@ Pour ma part, je pense que les devoirs peuvent profiter à tous les élèves, à
 
 Les deux documents abordent les écoles privées et publiques. Le premier explique le succès des écoles privées par leur réputation, l’encadrement et la présence des professeurs, plutôt que par les résultats. En revanche, le second dénonce des frais qui excluent les familles modestes, limitent la mixité sociale et reproduisent les inégalités.
 
-**Partie 2 — Point de vue personnel (110 mots)**
+**Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, je choisirais l’école publique, à condition que chaque élève y reçoive l’aide dont il a besoin. Tout d’abord, elle est gratuite et ouverte à tous. Une famille modeste peut donc y inscrire ses enfants sans payer de frais. De plus, les élèves y rencontrent des camarades de milieux différents. Par exemple, en préparant un exposé avec un camarade qui n’a pas d’ordinateur, on comprend que tout le monde n’a pas les mêmes moyens. Cependant, avec trente-cinq élèves par classe, un professeur a du mal à aider chacun. En conclusion, je défendrais l’école publique, mais avec des classes moins nombreuses, pour que tous les élèves soient bien suivis.
+Pour ma part, je choisirais l’école publique, à condition qu’elle propose un soutien aux élèves en difficulté. Tout d’abord, contrairement à l’école privée, elle ne demande pas de frais de scolarité. Par exemple, les parents peuvent consacrer l’argent économisé aux activités sportives de leurs enfants. De plus, l’école publique réunit des enfants de milieux différents. En travaillant sur les mêmes projets, ils apprennent à se connaître. Cependant, je comprends les parents qui préfèrent le privé. Ils veulent surtout que leur enfant soit bien suivi. En conclusion, je chercherais une école publique qui offre du soutien en petits groupes pour que chaque élève puisse poser ses questions.
 
-**Total : 169 mots (titre compris)**
+**Total : 165 mots (titre compris)**
 
 ---
 
@@ -212,7 +212,7 @@ Les deux documents abordent le numérique à l’école. Le premier présente le
 
 **Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je suis favorable aux outils numériques à l’école, à condition que les élèves puissent aussi échanger avec leur professeur. Tout d’abord, ils permettent à chacun d’avancer à son rythme. Par exemple, pendant une dictée sur tablette, un élève peut réécouter une phrase sans faire attendre les autres. De plus, ils préparent les élèves à leur futur métier. Savoir utiliser Excel est utile dans un bureau. Cependant, une tablette ne voit pas qu’un élève est perdu. S’il travaille toujours seul devant son écran, personne ne lui explique ses erreurs. En conclusion, j’utiliserais les tablettes pour certains exercices, mais le professeur expliquerait toujours la leçon à toute la classe.
+Pour ma part, je suis favorable aux outils numériques à l’école, à condition que les élèves puissent aussi échanger avec leur professeur. Tout d’abord, ils permettent à chacun d’avancer à son rythme. Par exemple, pendant une dictée sur tablette, un élève peut réécouter une phrase au casque sans faire attendre les autres. De plus, ces outils encouragent la créativité. Pour présenter un roman, les élèves peuvent filmer une interview imaginaire du personnage principal. Cependant, si les élèves passent tout le cours devant un écran, ils ont moins de temps pour poser des questions. En conclusion, le numérique a sa place à l’école quand il complète les échanges avec le professeur.
 
 **Total : 168 mots (titre compris)**
 

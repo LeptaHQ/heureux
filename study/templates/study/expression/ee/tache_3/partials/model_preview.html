@@ -1,0 +1,32 @@
+{% load study_links %}
+<dialog class="form-dialog methodology-dialog" id="ee3-model" aria-labelledby="ee3-model-title">
+  <header class="form-dialog__header">
+    <div class="form-dialog__heading">
+      <h2 id="ee3-model-title">Réponse modèle</h2>
+    </div>
+    <button class="icon-button form-dialog__close" type="button" aria-label="Fermer" title="Fermer" data-dialog-close autofocus>
+      {% include "study/shared/partials/ui_icon.html" with name="x" only %}
+    </button>
+  </header>
+  <div class="methodology-dialog__body" tabindex="0">
+    {% with response_content=ee_model_preview.response_content ee_position_blocks=ee_model_preview.ee_position_blocks %}
+      <h3 class="mt-0">{{ response_content.reformulation }}</h3>
+      <div class="spine-label">Partie 1 — Synthèse</div>
+      <p class="spine-text">{{ response_content.position }}</p>
+      <div class="spine-label">Partie 2 — Point de vue personnel</div>
+      {% include "study/expression/ee/tache_3/partials/point_de_vue.html" %}
+    {% endwith %}
+  </div>
+  {% if has_personal_response %}
+    <form method="post" class="form-dialog__actions" action="{% subject_url 'study:edit_response' part.slug task.slug selected_prompt.pk %}"
+          data-confirm="Utiliser la réponse modèle à la place de votre réponse pour ce sujet et ses éventuelles variantes ? Les modifications non enregistrées seront perdues."
+          data-confirm-label="Rétablir le modèle" data-confirm-tone="safe">
+      {% csrf_token %}
+      <input type="hidden" name="action" value="reset">
+      <button class="btn btn--sm" type="submit">
+        {% include "study/shared/partials/ui_icon.html" with name="reset" icon_class="btn__icon" only %}
+        Rétablir le modèle
+      </button>
+    </form>
+  {% endif %}
+</dialog>

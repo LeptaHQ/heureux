@@ -104,11 +104,11 @@ EO2 and EO3 use one speaking simulator. EO3 opens the selected question and
 allows 4 min 30 of speaking without preparation. All three EE tasks use one
 private writing simulator with frozen prompts, draft saving and task-specific
 limits. **Expression → EE → Tâche 3 → Simulation** opens the EE3 picker directly.
-Read both documents before starting the timer. EE3 freezes them with any source note and checks
+Read both documents before starting the timer. EE3 freezes the pair and checks
 the neutral synthesis (40–60 words) and supported opinion (80–120) separately.
 An optional title counts toward the 120–180-word total, not either section.
 Subjects originally published with missing, invalid or duplicate documents have
-labelled practice versions for study, but cannot start an EE3 simulation.
+practice versions for study, but cannot start an EE3 simulation.
 **Séances enregistrées** in the
 picker still opens private drafts and bilans when a publication is retired.
 Studios use the subject pages’ breadcrumb, theme back link and previous/next
@@ -1468,8 +1468,10 @@ Each EE and EO task has shared models. EE1 and EE2 have one model per canonical
 subject in `study/content/expression/ee/tache_<n>/responses/`. Equivalent EE3
 publications share an opinion and progress, but each title and synthesis follows
 the selected month's documents in their published order. The opinion outline
-shows a position, two supported reasons, a qualification and a conclusion.
-The labels are not part of the copied answer.
+shows a position, one or two supported reasons, a qualification where needed
+and a conclusion. The labels are not part of the copied answer. Use the book
+button to preview the selected publication’s model without changing a draft.
+Confirm **Rétablir le modèle** to deactivate the personal version for the group.
 EO1 uses `study/content/expression/eo/tache_1/presentation.md`.
 Migration `0096` adopts the reviewed answers once and removes the old writing
 version controls. Later edits are private; imports never publish them.

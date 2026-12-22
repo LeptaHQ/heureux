@@ -1074,7 +1074,8 @@ class VocabularyRetirementTests(TestCase):
 
     def test_subject_no_longer_offers_vocabulary_and_search_omits_retired_phrase(self):
         response = self.client.get(reverse("study:response_detail", args=["ee", "tache-3", self.prompt.pk]))
-        self.assertContains(response, "Explorer les formulations")
+        self.assertNotContains(response, 'id="subject-vocabulary"')
+        self.assertNotContains(response, "Explorer les formulations")
         self.assertNotContains(response, "Vocabulaire de ce sujet")
         self.assertNotContains(response, "Pratiquer les vocabs")
         response = self.client.get(reverse("study:search"), {"q": self.phrase.expression})

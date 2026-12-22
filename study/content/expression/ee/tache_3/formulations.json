@@ -948,8 +948,8 @@
           "source_field": "position_claire"
         },
         {
-          "french": "Pour ma part, je pense que les devoirs peuvent profiter à tous les élèves, à condition que chacun puisse les faire seul et rapidement.",
-          "english": "For my part, I think homework can benefit all pupils, provided everyone can do it alone and quickly.",
+          "french": "Pour ma part, je pense que les devoirs sont utiles à tous, à condition que les élèves puissent les faire seuls en quelques minutes.",
+          "english": "For my part, I think homework is useful for everyone, provided pupils can do it on their own in a few minutes.",
           "source_key": "ee-tache3:juillet:combinaison-9",
           "source_field": "position_claire"
         },
@@ -1000,7 +1000,7 @@
       "usage": "A specific condition makes your position precise without making it indecisive. If you add a nuance later, use it to explain why this condition matters, rather than raising an unrelated problem.",
       "grammar": "Combine « Favorable à » with the appropriate article: au projet, à la mesure, aux aides. « À condition que » requires the subjonctif (subjunctive): soit, aient, puissent.",
       "example": "Pour ma part, je suis favorable aux devoirs à la maison, à condition qu’ils ne durent pas plus de quinze minutes.",
-      "example_english": "For my part, I am in favour of homework, provided it does not last more than fifteen minutes.",
+      "example_english": "For my part, I am in favour of homework, provided it takes no more than fifteen minutes.",
       "source_key": "ee-tache3:mars:combinaison-6",
       "transfer_prompt": "Support free museum entry on the condition that funding is secured.",
       "essential": true,
@@ -1008,7 +1008,7 @@
       "examples": [
         {
           "french": "Pour ma part, je suis favorable aux devoirs à la maison, à condition qu’ils ne durent pas plus de quinze minutes.",
-          "english": "For my part, I am in favour of homework, provided it does not last more than fifteen minutes.",
+          "english": "For my part, I am in favour of homework, provided it takes no more than fifteen minutes.",
           "source_key": "ee-tache3:mars:combinaison-6",
           "source_field": "position_claire"
         },
@@ -1026,7 +1026,7 @@
         },
         {
           "french": "Pour ma part, je suis favorable aux distributeurs de boissons au lycée, à condition que les élèves puissent y acheter de l’eau et des boissons peu sucrées à des prix abordables.",
-          "english": "For my part, I am in favour of drinks vending machines in secondary schools, provided students can buy water and low-sugar drinks from them at affordable prices.",
+          "english": "For my part, I am in favour of drinks machines at school, provided pupils can buy water and low-sugar drinks at affordable prices.",
           "source_key": "ee-tache3:janvier:combinaison-1",
           "source_field": "position_claire"
         },
@@ -1056,7 +1056,7 @@
         },
         {
           "french": "Pour ma part, je suis favorable aux outils numériques à l’école, à condition que les élèves puissent aussi échanger avec leur professeur.",
-          "english": "For my part, I am in favour of digital tools at school, provided pupils can also interact with their teacher.",
+          "english": "For my part, I am in favour of digital tools at school, provided pupils can also talk to their teacher.",
           "source_key": "ee-tache3:mars:combinaison-7",
           "source_field": "position_claire"
         },
@@ -1097,8 +1097,8 @@
           "source_field": "position_claire"
         },
         {
-          "french": "Pour ma part, je suis favorable à l’uniforme scolaire, à condition que son prix reste raisonnable.",
-          "english": "For my part, I am in favour of school uniforms, provided their price remains reasonable.",
+          "french": "Pour ma part, je suis favorable à l’uniforme scolaire, à condition que les élèves puissent garder leur propre style.",
+          "english": "For my part, I am in favour of school uniforms, provided pupils can keep their own style.",
           "source_key": "ee-tache3:avril:combinaison-12",
           "source_field": "position_claire"
         },
@@ -1468,7 +1468,7 @@
       "usage": "Choose a condition that can be checked, rather than a vague phrase such as « si tout va bien » (if all goes well). You can then come back to it after « Cependant » and show what happens when it is not met.",
       "grammar": "After « à condition que », use the subjunctive: « que chacun puisse », « que chacun fasse », « que le prix reste ». Before a vowel, write « à condition qu’on » or « à condition qu’ils ».",
       "example": "Pour ma part, je suis favorable aux devoirs à la maison, à condition qu’ils ne durent pas plus de quinze minutes.",
-      "example_english": "For my part, I am in favour of homework, provided it does not last more than fifteen minutes.",
+      "example_english": "For my part, I am in favour of homework, provided it takes no more than fifteen minutes.",
       "source_key": "ee-tache3:mars:combinaison-6",
       "transfer_prompt": "Make your support for online courses conditional on regular guidance.",
       "essential": true,
@@ -1476,19 +1476,19 @@
       "examples": [
         {
           "french": "Pour ma part, je suis favorable aux devoirs à la maison, à condition qu’ils ne durent pas plus de quinze minutes.",
-          "english": "For my part, I am in favour of homework, provided it does not last more than fifteen minutes.",
+          "english": "For my part, I am in favour of homework, provided it takes no more than fifteen minutes.",
           "source_key": "ee-tache3:mars:combinaison-6",
           "source_field": "position_claire"
         },
         {
-          "french": "Pour ma part, je pense que les devoirs peuvent profiter à tous les élèves, à condition que chacun puisse les faire seul et rapidement.",
-          "english": "For my part, I think homework can benefit all pupils, provided everyone can do it alone and quickly.",
+          "french": "Pour ma part, je pense que les devoirs sont utiles à tous, à condition que les élèves puissent les faire seuls en quelques minutes.",
+          "english": "For my part, I think homework is useful for everyone, provided pupils can do it on their own in a few minutes.",
           "source_key": "ee-tache3:juillet:combinaison-9",
           "source_field": "position_claire"
         },
         {
-          "french": "Pour ma part, je choisirais l’école publique, à condition que chaque élève y reçoive l’aide dont il a besoin.",
-          "english": "For my part, I would choose state school, provided every pupil receives the help they need there.",
+          "french": "Pour ma part, je choisirais l’école publique, à condition qu’elle propose un soutien aux élèves en difficulté.",
+          "english": "For my part, I would choose a state school, provided it offers support to pupils who are struggling.",
           "source_key": "ee-tache3:mars:combinaison-5",
           "source_field": "position_claire"
         },
@@ -1518,7 +1518,7 @@
         },
         {
           "french": "Pour ma part, je suis favorable aux distributeurs de boissons au lycée, à condition que les élèves puissent y acheter de l’eau et des boissons peu sucrées à des prix abordables.",
-          "english": "For my part, I am in favour of drinks vending machines in secondary schools, provided students can buy water and low-sugar drinks from them at affordable prices.",
+          "english": "For my part, I am in favour of drinks machines at school, provided pupils can buy water and low-sugar drinks at affordable prices.",
           "source_key": "ee-tache3:janvier:combinaison-1",
           "source_field": "position_claire"
         },
@@ -1578,7 +1578,7 @@
         },
         {
           "french": "Pour ma part, je suis favorable aux outils numériques à l’école, à condition que les élèves puissent aussi échanger avec leur professeur.",
-          "english": "For my part, I am in favour of digital tools at school, provided pupils can also interact with their teacher.",
+          "english": "For my part, I am in favour of digital tools at school, provided pupils can also talk to their teacher.",
           "source_key": "ee-tache3:mars:combinaison-7",
           "source_field": "position_claire"
         },
@@ -1625,8 +1625,8 @@
           "source_field": "position_claire"
         },
         {
-          "french": "Pour ma part, je suis favorable à l’uniforme scolaire, à condition que son prix reste raisonnable.",
-          "english": "For my part, I am in favour of school uniforms, provided their price remains reasonable.",
+          "french": "Pour ma part, je suis favorable à l’uniforme scolaire, à condition que les élèves puissent garder leur propre style.",
+          "english": "For my part, I am in favour of school uniforms, provided pupils can keep their own style.",
           "source_key": "ee-tache3:avril:combinaison-12",
           "source_field": "position_claire"
         },
@@ -1721,8 +1721,8 @@
           "source_field": "position_claire"
         },
         {
-          "french": "Pour ma part, je garderais les distributeurs au lycée, à condition que les élèves puissent y trouver des aliments peu sucrés.",
-          "english": "For my part, I would keep vending machines in high schools, provided students could find low-sugar foods in them.",
+          "french": "Pour ma part, je garderais les distributeurs au lycée, à condition qu’ils proposent des collations équilibrées.",
+          "english": "For my part, I would keep vending machines at school, provided they offer balanced snacks.",
           "source_key": "ee-tache3:novembre:combinaison-3",
           "source_field": "position_claire"
         },
@@ -1798,14 +1798,14 @@
           "source_field": "position_claire"
         },
         {
-          "french": "Cependant, si l’eau coûte plus cher que le soda, beaucoup d’élèves choisiront le soda. Or, trop de sucre peut favoriser le diabète.",
-          "english": "However, if water costs more than fizzy drinks, many students will choose the fizzy drink. Yet too much sugar can contribute to diabetes.",
+          "french": "Cependant, si l’eau coûte plus cher que le soda, on encourage les élèves à choisir la boisson la plus sucrée.",
+          "english": "However, if water costs more than fizzy drinks, pupils have an incentive to choose the sweeter drink.",
           "source_key": "ee-tache3:janvier:combinaison-1",
           "source_field": "position_claire"
         },
         {
-          "french": "Cependant, après une longue journée d’école, un enfant est fatigué. Si les devoirs durent une heure, il s’énerve et il n’a plus le temps de jouer.",
-          "english": "However, after a long day at school, a child is tired. If homework takes an hour, the child gets annoyed and has no time left to play.",
+          "french": "Cependant, après une longue journée d’école, un enfant est fatigué. Si les devoirs durent une heure, il a du mal à se concentrer.",
+          "english": "However, after a long day at school, children are tired. If homework lasts an hour, they struggle to concentrate.",
           "source_key": "ee-tache3:mars:combinaison-6",
           "source_field": "position_claire"
         },
@@ -1910,8 +1910,8 @@
           "source_field": "position_claire"
         },
         {
-          "french": "En conclusion, je défendrais l’école publique, mais avec des classes moins nombreuses, pour que tous les élèves soient bien suivis.",
-          "english": "In conclusion, I would support state schools, but with smaller classes, so that all pupils are properly supported.",
+          "french": "En conclusion, je chercherais une école publique qui offre du soutien en petits groupes pour que chaque élève puisse poser ses questions.",
+          "english": "In conclusion, I would look for a state school offering small-group support so that each pupil can ask questions.",
           "source_key": "ee-tache3:mars:combinaison-5",
           "source_field": "position_claire"
         },
@@ -1980,26 +1980,26 @@
           "source_field": "position_claire"
         },
         {
-          "french": "Tout d’abord, ils sont pratiques. Par exemple, un élève peut acheter une bouteille d’eau après le sport, même si la cafétéria est fermée.",
-          "english": "First of all, they are convenient. For example, a student can buy a bottle of water after sport, even if the cafeteria is closed.",
+          "french": "Tout d’abord, ils font gagner du temps. Par exemple, entre deux cours, un élève peut acheter de l’eau sans faire la queue à la cafétéria.",
+          "english": "First of all, they save time. For example, between classes, a pupil can buy water without queuing at the cafeteria.",
           "source_key": "ee-tache3:janvier:combinaison-1",
           "source_field": "position_claire"
         },
         {
           "french": "Tout d’abord, une courte révision aide à retenir la leçon. Par exemple, un enfant peut relire trois mots difficiles, fermer son cahier et les écrire de mémoire.",
-          "english": "First of all, a short revision session helps pupils remember the lesson. For example, a child can reread three difficult words, close their exercise book and write them from memory.",
+          "english": "First of all, a short review helps children remember the lesson. For example, a child can reread three difficult words, close their exercise book and write them from memory.",
           "source_key": "ee-tache3:mars:combinaison-6",
           "source_field": "position_claire"
         },
         {
-          "french": "Tout d’abord, ils permettent à chacun d’avancer à son rythme. Par exemple, pendant une dictée sur tablette, un élève peut réécouter une phrase sans faire attendre les autres.",
-          "english": "First of all, they allow everyone to progress at their own pace. For example, during a dictation on a tablet, a pupil can listen to a sentence again without making the others wait.",
+          "french": "Tout d’abord, ils permettent à chacun d’avancer à son rythme. Par exemple, pendant une dictée sur tablette, un élève peut réécouter une phrase au casque sans faire attendre les autres.",
+          "english": "First of all, they let everyone work at their own pace. For example, during a dictation on a tablet, a pupil can replay a sentence through headphones without keeping the others waiting.",
           "source_key": "ee-tache3:mars:combinaison-7",
           "source_field": "position_claire"
         },
         {
-          "french": "Tout d’abord, il rend les différences entre les élèves moins visibles. Par exemple, un élève ne peut plus se moquer d’un camarade parce que son pull n’est pas de marque.",
-          "english": "First of all, it makes the differences between pupils less visible. For example, a pupil can no longer make fun of a classmate because their jumper is not branded.",
+          "french": "Tout d’abord, porter le même polo peut réduire la pression liée aux marques. Par exemple, à la rentrée, un enfant ne se sent plus obligé de porter un tee-shirt coûteux pour être accepté par ses camarades.",
+          "english": "First of all, wearing the same polo shirt can reduce the pressure to wear brand names. For example, at the start of the school year, a child no longer feels they have to wear an expensive T-shirt to fit in with their classmates.",
           "source_key": "ee-tache3:avril:combinaison-12",
           "source_field": "position_claire"
         },
@@ -2142,8 +2142,8 @@
           "source_field": "position_claire"
         },
         {
-          "french": "Tout d’abord, ils permettent de revoir la leçon. Par exemple, un élève peut réciter la table de sept pendant dix minutes.",
-          "english": "First of all, it allows pupils to go over the lesson. For example, a pupil can recite the seven times table for ten minutes.",
+          "french": "Tout d’abord, une courte révision aide à retenir la leçon. Par exemple, un élève peut fermer son cahier pour conjuguer de mémoire le verbe « aller » au présent.",
+          "english": "First of all, a short review helps pupils remember the lesson. For example, a pupil can close their exercise book to conjugate the verb « aller » in the present tense from memory.",
           "source_key": "ee-tache3:juillet:combinaison-9",
           "source_field": "position_claire"
         },
@@ -2189,26 +2189,26 @@
           "source_field": "position_claire"
         },
         {
-          "french": "De plus, ils aident les parents à suivre leur enfant. En regardant son cahier, ils voient ce qu’il n’a pas compris.",
-          "english": "In addition, it helps parents keep track of their child’s progress. By looking at their child’s exercise book, they see what the child has not understood.",
+          "french": "De plus, il gagne en autonomie. En rouvrant son cahier, il peut repérer et corriger ses erreurs sans aide.",
+          "english": "In addition, the pupil becomes more independent. By opening their exercise book again, they can spot and correct their mistakes without help.",
           "source_key": "ee-tache3:juillet:combinaison-9",
           "source_field": "position_claire"
         },
         {
-          "french": "De plus, les élèves restent dans l’établissement. Ils n’ont donc pas à traverser une rue fréquentée pour aller à la boulangerie.",
-          "english": "In addition, students stay on school grounds. They do not have to cross a busy road to get to the bakery.",
+          "french": "De plus, le lycée peut montrer l’exemple. À quoi bon conseiller aux élèves de limiter le sucre si on leur vend des sodas à chaque pause ?",
+          "english": "In addition, schools can put their own nutrition advice into practice. There is little point in telling pupils to limit their sugar intake if the school sells them fizzy drinks at every break.",
           "source_key": "ee-tache3:novembre:combinaison-3",
           "source_field": "position_claire"
         },
         {
-          "french": "De plus, les élèves y rencontrent des camarades de milieux différents. Par exemple, en préparant un exposé avec un camarade qui n’a pas d’ordinateur, on comprend que tout le monde n’a pas les mêmes moyens.",
-          "english": "In addition, pupils meet classmates from different backgrounds there. For example, when preparing a presentation with a classmate who does not have a computer, you realise that not everyone has the same means.",
+          "french": "De plus, l’école publique réunit des enfants de milieux différents. En travaillant sur les mêmes projets, ils apprennent à se connaître.",
+          "english": "In addition, state schools bring together children from different backgrounds. Working on the same projects helps them get to know one another.",
           "source_key": "ee-tache3:mars:combinaison-5",
           "source_field": "position_claire"
         },
         {
-          "french": "De plus, l’enfant devient plus autonome, car il travaille sans l’aide de ses parents.",
-          "english": "In addition, the child becomes more independent, because they work without their parents’ help.",
+          "french": "De plus, l’enfant gagne en autonomie, car il apprend à vérifier son travail sans attendre ses parents.",
+          "english": "In addition, children become more independent because they learn to check their work without waiting for their parents.",
           "source_key": "ee-tache3:mars:combinaison-6",
           "source_field": "position_claire"
         },
@@ -2381,8 +2381,8 @@
           "source_field": "position_claire"
         },
         {
-          "french": "De plus, ils préparent les élèves à leur futur métier. Savoir utiliser Excel est utile dans un bureau.",
-          "english": "In addition, they prepare pupils for their future jobs. Knowing how to use Excel is useful in an office.",
+          "french": "De plus, ces outils encouragent la créativité. Pour présenter un roman, les élèves peuvent filmer une interview imaginaire du personnage principal.",
+          "english": "In addition, these tools encourage creativity. To present a novel, pupils can film an imaginary interview with the main character.",
           "source_key": "ee-tache3:mars:combinaison-7",
           "source_field": "position_claire"
         }
@@ -2396,16 +2396,16 @@
       "english": "[argument], because [concrete mechanism with a conjugated verb].",
       "usage": "Answer « pourquoi ? » (why?) rather than repeating the benefit. Show how the proposed cause leads to the result.",
       "grammar": "« Car » connects two clauses. Follow it with a subject and a conjugated verb, not just a noun.",
-      "example": "De plus, l’enfant devient plus autonome, car il travaille sans l’aide de ses parents.",
-      "example_english": "In addition, the child becomes more independent, because they work without their parents’ help.",
+      "example": "De plus, l’enfant gagne en autonomie, car il apprend à vérifier son travail sans attendre ses parents.",
+      "example_english": "In addition, children become more independent because they learn to check their work without waiting for their parents.",
       "source_key": "ee-tache3:mars:combinaison-6",
       "transfer_prompt": "Explain why a work placement makes it easier to enter the workforce.",
       "essential": true,
       "themes": [],
       "examples": [
         {
-          "french": "De plus, l’enfant devient plus autonome, car il travaille sans l’aide de ses parents.",
-          "english": "In addition, the child becomes more independent, because they work without their parents’ help.",
+          "french": "De plus, l’enfant gagne en autonomie, car il apprend à vérifier son travail sans attendre ses parents.",
+          "english": "In addition, children become more independent because they learn to check their work without waiting for their parents.",
           "source_key": "ee-tache3:mars:combinaison-6",
           "source_field": "position_claire"
         },
@@ -2538,7 +2538,7 @@
       "usage": "Choose a short scenario that makes the argument concrete. You may speak for yourself (« je peux »), but do not present an invented scene as a study or a statistic.",
       "grammar": "Use « Peut » + infinitive. « Pour » + infinitive gives the purpose of the same person's action.",
       "example": "Tout d’abord, une courte révision aide à retenir la leçon. Par exemple, un enfant peut relire trois mots difficiles, fermer son cahier et les écrire de mémoire.",
-      "example_english": "First of all, a short revision session helps pupils remember the lesson. For example, a child can reread three difficult words, close their exercise book and write them from memory.",
+      "example_english": "First of all, a short review helps children remember the lesson. For example, a child can reread three difficult words, close their exercise book and write them from memory.",
       "source_key": "ee-tache3:mars:combinaison-6",
       "transfer_prompt": "Illustrate how a library could help a person with a visual impairment read.",
       "essential": true,
@@ -2546,19 +2546,19 @@
       "examples": [
         {
           "french": "Tout d’abord, une courte révision aide à retenir la leçon. Par exemple, un enfant peut relire trois mots difficiles, fermer son cahier et les écrire de mémoire.",
-          "english": "First of all, a short revision session helps pupils remember the lesson. For example, a child can reread three difficult words, close their exercise book and write them from memory.",
+          "english": "First of all, a short review helps children remember the lesson. For example, a child can reread three difficult words, close their exercise book and write them from memory.",
           "source_key": "ee-tache3:mars:combinaison-6",
           "source_field": "position_claire"
         },
         {
-          "french": "Tout d’abord, ils permettent de revoir la leçon. Par exemple, un élève peut réciter la table de sept pendant dix minutes.",
-          "english": "First of all, it allows pupils to go over the lesson. For example, a pupil can recite the seven times table for ten minutes.",
+          "french": "Tout d’abord, une courte révision aide à retenir la leçon. Par exemple, un élève peut fermer son cahier pour conjuguer de mémoire le verbe « aller » au présent.",
+          "english": "First of all, a short review helps pupils remember the lesson. For example, a pupil can close their exercise book to conjugate the verb « aller » in the present tense from memory.",
           "source_key": "ee-tache3:juillet:combinaison-9",
           "source_field": "position_claire"
         },
         {
-          "french": "Tout d’abord, ils sont pratiques. Par exemple, un élève peut acheter une bouteille d’eau après le sport, même si la cafétéria est fermée.",
-          "english": "First of all, they are convenient. For example, a student can buy a bottle of water after sport, even if the cafeteria is closed.",
+          "french": "Tout d’abord, ils font gagner du temps. Par exemple, entre deux cours, un élève peut acheter de l’eau sans faire la queue à la cafétéria.",
+          "english": "First of all, they save time. For example, between classes, a pupil can buy water without queuing at the cafeteria.",
           "source_key": "ee-tache3:janvier:combinaison-1",
           "source_field": "position_claire"
         },
@@ -2705,12 +2705,6 @@
           "source_field": "position_claire"
         },
         {
-          "french": "Tout d’abord, ils permettent de revoir la leçon. Par exemple, un élève peut réciter la table de sept pendant dix minutes.",
-          "english": "First of all, it allows pupils to go over the lesson. For example, a pupil can recite the seven times table for ten minutes.",
-          "source_key": "ee-tache3:juillet:combinaison-9",
-          "source_field": "position_claire"
-        },
-        {
           "french": "Tout d’abord, elle aide à retrouver sa concentration. Par exemple, après quinze minutes de repos, un comptable repère plus facilement une erreur dans une facture.",
           "english": "First of all, a nap helps you regain your concentration. For example, after a fifteen-minute rest, an accountant finds it easier to spot a mistake in an invoice.",
           "source_key": "ee-tache3:aout:combinaison-19",
@@ -2846,8 +2840,8 @@
           "source_field": "position_claire"
         },
         {
-          "french": "Cependant, cette liberté peut aussi créer des inégalités. Quand les élèves comparent leurs marques, ceux dont les parents ont moins d’argent risquent de se sentir exclus.",
-          "english": "However, this freedom can also create inequalities. When pupils compare brands, those whose parents have less money may feel left out.",
+          "french": "Cependant, quand les élèves comparent les marques, ceux qui n’ont pas les moyens de se les offrir risquent de se sentir exclus.",
+          "english": "However, when pupils compare brands, those who cannot afford them may feel left out.",
           "source_key": "ee-tache3:decembre:combinaison-10",
           "source_field": "position_claire"
         },
@@ -2911,36 +2905,36 @@
       "label": "Qualify your position before concluding",
       "french": "De plus, [deuxième raison et appui]. Cependant, [limite de votre position]. En conclusion, [choix qui en tient compte].",
       "english": "In addition, [second reason and supporting detail]. However, [limit of your position]. In conclusion, [decision that takes it into account].",
-      "usage": "Use « Cependant » to qualify your position, not to criticise your example. If you opened with a condition, explain here why it matters. You support homework that pupils can do alone. When an exercise is too difficult, some parents can explain it, but others get home late. The conclusion then follows: short revision at home, difficult exercises in class. Not every answer needs a nuance. Two well-supported reasons can be enough.",
-      "grammar": "Put a comma after « Cependant ». Use « si » + present for a problem that could really happen: « si l’exercice est trop difficile ». Use the conditional for the choice you would make: « je donnerais », « je garderais ».",
-      "example": "De plus, ils aident les parents à suivre leur enfant. En regardant son cahier, ils voient ce qu’il n’a pas compris. Cependant, si l’exercice est trop difficile, tous les élèves n’ont pas les mêmes chances. Certains parents peuvent l’expliquer, mais d’autres rentrent tard. En conclusion, je donnerais une courte révision à la maison et je garderais les exercices difficiles pour la classe.",
-      "example_english": "In addition, it helps parents keep track of their child’s progress. By looking at their child’s exercise book, they see what the child has not understood. However, if the exercise is too difficult, not all pupils have the same chances. Some parents can explain it, but others get home late. In conclusion, I would set a short piece of revision for home and keep difficult exercises for class.",
+      "usage": "Use « Cependant » to explain why the condition in your opening matters. Pupils can check a short review on their own. If they need someone to explain the exercise, not everyone has that help at home. Keeping difficult exercises for class gives everyone a chance to ask for help.",
+      "grammar": "Use « tandis que » to contrast the two pupils’ situations. Use the conditional to propose a solution: « je garderais ».",
+      "example": "De plus, il gagne en autonomie. En rouvrant son cahier, il peut repérer et corriger ses erreurs sans aide. Cependant, si deux élèves bloquent sur le même exercice, l’un peut demander de l’aide à ses parents, tandis que l’autre doit attendre le lendemain. En conclusion, je garderais les exercices difficiles pour la classe, où chacun peut obtenir de l’aide.",
+      "example_english": "In addition, the pupil becomes more independent. By opening their exercise book again, they can spot and correct their mistakes without help. However, if two pupils get stuck on the same exercise, one can ask their parents for help while the other has to wait until the next day. In conclusion, I would save difficult exercises for class, where everyone can get help.",
       "source_key": "ee-tache3:juillet:combinaison-9",
       "transfer_prompt": "You support online classes because pupils can study at home. Two children share the only computer in the house and their lessons start at the same time. Explain the difficulty and suggest how the school could help them both attend.",
       "essential": true,
       "themes": [],
       "examples": [
         {
-          "french": "De plus, ils aident les parents à suivre leur enfant. En regardant son cahier, ils voient ce qu’il n’a pas compris. Cependant, si l’exercice est trop difficile, tous les élèves n’ont pas les mêmes chances. Certains parents peuvent l’expliquer, mais d’autres rentrent tard. En conclusion, je donnerais une courte révision à la maison et je garderais les exercices difficiles pour la classe.",
-          "english": "In addition, it helps parents keep track of their child’s progress. By looking at their child’s exercise book, they see what the child has not understood. However, if the exercise is too difficult, not all pupils have the same chances. Some parents can explain it, but others get home late. In conclusion, I would set a short piece of revision for home and keep difficult exercises for class.",
+          "french": "De plus, il gagne en autonomie. En rouvrant son cahier, il peut repérer et corriger ses erreurs sans aide. Cependant, si deux élèves bloquent sur le même exercice, l’un peut demander de l’aide à ses parents, tandis que l’autre doit attendre le lendemain. En conclusion, je garderais les exercices difficiles pour la classe, où chacun peut obtenir de l’aide.",
+          "english": "In addition, the pupil becomes more independent. By opening their exercise book again, they can spot and correct their mistakes without help. However, if two pupils get stuck on the same exercise, one can ask their parents for help while the other has to wait until the next day. In conclusion, I would save difficult exercises for class, where everyone can get help.",
           "source_key": "ee-tache3:juillet:combinaison-9",
           "source_field": "position_claire"
         },
         {
-          "french": "De plus, l’enfant devient plus autonome, car il travaille sans l’aide de ses parents. Cependant, après une longue journée d’école, un enfant est fatigué. Si les devoirs durent une heure, il s’énerve et il n’a plus le temps de jouer. En conclusion, je donnerais une courte révision chaque soir et je garderais les exercices nouveaux pour la classe.",
-          "english": "In addition, the child becomes more independent, because they work without their parents’ help. However, after a long day at school, a child is tired. If homework takes an hour, the child gets annoyed and has no time left to play. In conclusion, I would set a short piece of revision each evening and keep new exercises for class.",
+          "french": "De plus, l’enfant gagne en autonomie, car il apprend à vérifier son travail sans attendre ses parents. Cependant, après une longue journée d’école, un enfant est fatigué. Si les devoirs durent une heure, il a du mal à se concentrer. En conclusion, je donnerais une courte révision à la maison et je garderais les exercices nouveaux pour la classe.",
+          "english": "In addition, children become more independent because they learn to check their work without waiting for their parents. However, after a long day at school, children are tired. If homework lasts an hour, they struggle to concentrate. In conclusion, I would set a short review for homework and keep new exercises for class.",
           "source_key": "ee-tache3:mars:combinaison-6",
           "source_field": "position_claire"
         },
         {
-          "french": "De plus, ils préparent les élèves à leur futur métier. Savoir utiliser Excel est utile dans un bureau. Cependant, une tablette ne voit pas qu’un élève est perdu. S’il travaille toujours seul devant son écran, personne ne lui explique ses erreurs. En conclusion, j’utiliserais les tablettes pour certains exercices, mais le professeur expliquerait toujours la leçon à toute la classe.",
-          "english": "In addition, they prepare pupils for their future jobs. Knowing how to use Excel is useful in an office. However, a tablet does not notice that a pupil is lost. If they always work alone in front of their screen, nobody explains their mistakes to them. In conclusion, I would use tablets for certain exercises, but the teacher would always explain the lesson to the whole class.",
+          "french": "De plus, ces outils encouragent la créativité. Pour présenter un roman, les élèves peuvent filmer une interview imaginaire du personnage principal. Cependant, si les élèves passent tout le cours devant un écran, ils ont moins de temps pour poser des questions. En conclusion, le numérique a sa place à l’école quand il complète les échanges avec le professeur.",
+          "english": "In addition, these tools encourage creativity. To present a novel, pupils can film an imaginary interview with the main character. However, if pupils spend the entire lesson looking at a screen, they have less time to ask questions. In conclusion, digital tools have a place in school as a complement to discussions with the teacher.",
           "source_key": "ee-tache3:mars:combinaison-7",
           "source_field": "position_claire"
         },
         {
-          "french": "De plus, ils rapportent de l’argent au lycée. Avec cet argent, il peut réparer la salle de sport. Cependant, si l’eau coûte plus cher que le soda, beaucoup d’élèves choisiront le soda. Or, trop de sucre peut favoriser le diabète. En conclusion, j’installerais des distributeurs sans sodas et je vendrais l’eau à petit prix.",
-          "english": "In addition, they bring in money for the school. With this money, it can repair the gym. However, if water costs more than fizzy drinks, many students will choose the fizzy drink. Yet too much sugar can contribute to diabetes. In conclusion, I would install vending machines without fizzy drinks and sell water at a low price.",
+          "french": "De plus, une partie des recettes pourrait financer du matériel scolaire, comme des calculatrices à prêter aux élèves. Cependant, si l’eau coûte plus cher que le soda, on encourage les élèves à choisir la boisson la plus sucrée. En conclusion, je choisirais des distributeurs sans sodas, avec de l’eau à petit prix.",
+          "english": "In addition, some of the proceeds could pay for school equipment, such as calculators for pupils to borrow. However, if water costs more than fizzy drinks, pupils have an incentive to choose the sweeter drink. In conclusion, I would choose machines with affordable water and no fizzy drinks.",
           "source_key": "ee-tache3:janvier:combinaison-1",
           "source_field": "position_claire"
         },
@@ -2951,8 +2945,8 @@
           "source_field": "position_claire"
         },
         {
-          "french": "De plus, les adolescents ont besoin d’exprimer leur personnalité. Une élève passionnée de musique aime porter le tee-shirt de son groupe préféré. Cependant, cette liberté peut aussi créer des inégalités. Quand les élèves comparent leurs marques, ceux dont les parents ont moins d’argent risquent de se sentir exclus. En conclusion, je laisserais les élèves choisir leurs vêtements, mais j’interdirais les marques visibles pour limiter ces comparaisons.",
-          "english": "In addition, teenagers need to express their personality. A pupil who loves music likes to wear a T-shirt of her favourite band. However, this freedom can also create inequalities. When pupils compare brands, those whose parents have less money may feel left out. In conclusion, I would let pupils choose their clothes, but I would ban visible brand names to limit these comparisons.",
+          "french": "De plus, les vêtements permettent aux jeunes d’exprimer leurs goûts. Le tee-shirt d’un groupe de musique peut même lancer une conversation entre deux élèves. Cependant, quand les élèves comparent les marques, ceux qui n’ont pas les moyens de se les offrir risquent de se sentir exclus. En conclusion, je laisserais les élèves choisir leur tenue, mais je leur demanderais d’éviter les grands logos de marques.",
+          "english": "In addition, clothes help teenagers show what they like. Wearing a favourite band's T-shirt can even start a conversation between two pupils. However, when pupils compare brands, those who cannot afford them may feel left out. In conclusion, I would let pupils choose what to wear but ask them to avoid large brand logos.",
           "source_key": "ee-tache3:decembre:combinaison-10",
           "source_field": "position_claire"
         },
@@ -3002,16 +2996,16 @@
       "english": "In conclusion, I would choose [solution], but [answer to the limitation].",
       "usage": "Restate your choice and say what you would do about the limitation you raised. Do not repeat your opening word for word or introduce a third reason.",
       "grammar": "Use the conditional on both sides of « mais »: « je resterais chez mes parents, mais je participerais aux dépenses ».",
-      "example": "En conclusion, je défendrais l’école publique, mais avec des classes moins nombreuses, pour que tous les élèves soient bien suivis.",
-      "example_english": "In conclusion, I would support state schools, but with smaller classes, so that all pupils are properly supported.",
+      "example": "En conclusion, je chercherais une école publique qui offre du soutien en petits groupes pour que chaque élève puisse poser ses questions.",
+      "example_english": "In conclusion, I would look for a state school offering small-group support so that each pupil can ask questions.",
       "source_key": "ee-tache3:mars:combinaison-5",
       "transfer_prompt": "Conclude an answer supporting screens at school. Your concern was that students can get distracted when no one supervises them.",
       "essential": true,
       "themes": [],
       "examples": [
         {
-          "french": "En conclusion, je défendrais l’école publique, mais avec des classes moins nombreuses, pour que tous les élèves soient bien suivis.",
-          "english": "In conclusion, I would support state schools, but with smaller classes, so that all pupils are properly supported.",
+          "french": "En conclusion, je chercherais une école publique qui offre du soutien en petits groupes pour que chaque élève puisse poser ses questions.",
+          "english": "In conclusion, I would look for a state school offering small-group support so that each pupil can ask questions.",
           "source_key": "ee-tache3:mars:combinaison-5",
           "source_field": "position_claire"
         },
@@ -3022,14 +3016,14 @@
           "source_field": "position_claire"
         },
         {
-          "french": "En conclusion, j’utiliserais les tablettes pour certains exercices, mais le professeur expliquerait toujours la leçon à toute la classe.",
-          "english": "In conclusion, I would use tablets for certain exercises, but the teacher would always explain the lesson to the whole class.",
+          "french": "En conclusion, le numérique a sa place à l’école quand il complète les échanges avec le professeur.",
+          "english": "In conclusion, digital tools have a place in school as a complement to discussions with the teacher.",
           "source_key": "ee-tache3:mars:combinaison-7",
           "source_field": "position_claire"
         },
         {
-          "french": "En conclusion, je laisserais les élèves choisir leurs vêtements, mais j’interdirais les marques visibles pour limiter ces comparaisons.",
-          "english": "In conclusion, I would let pupils choose their clothes, but I would ban visible brand names to limit these comparisons.",
+          "french": "En conclusion, je laisserais les élèves choisir leur tenue, mais je leur demanderais d’éviter les grands logos de marques.",
+          "english": "In conclusion, I would let pupils choose what to wear but ask them to avoid large brand logos.",
           "source_key": "ee-tache3:decembre:combinaison-10",
           "source_field": "position_claire"
         },
@@ -3142,8 +3136,8 @@
       "english": "Quick access to [useful resource] helps students to [necessary activity].",
       "usage": "Explain which need the service meets, and make sure what it provides is suitable for students.",
       "grammar": "Use « Aider quelqu'un à » + infinitive. Choose an appropriate resource, rather than assuming any product on sale will meet the need.",
-      "example": "Tout d’abord, ces machines dépannent les élèves qui ont sauté le petit déjeuner. Par exemple, ils peuvent acheter une pomme et un yaourt à la récréation.",
-      "example_english": "First of all, these machines help pupils who skipped breakfast. For example, they can buy an apple and a yoghurt at break time.",
+      "example": "Tout d’abord, ces machines dépannent les élèves qui ont sauté le petit déjeuner. Par exemple, ils peuvent acheter une banane ou un petit sandwich à la récréation au lieu de rester le ventre vide jusqu’à midi.",
+      "example_english": "First of all, these machines help pupils who have missed breakfast. For example, they can buy a banana or a small sandwich at break time instead of going hungry until lunch.",
       "source_key": "ee-tache3:novembre:combinaison-3",
       "transfer_prompt": "Explain the benefit of drinking-water fountains near sports halls.",
       "essential": false,
@@ -3152,8 +3146,8 @@
       ],
       "examples": [
         {
-          "french": "Tout d’abord, ces machines dépannent les élèves qui ont sauté le petit déjeuner. Par exemple, ils peuvent acheter une pomme et un yaourt à la récréation.",
-          "english": "First of all, these machines help pupils who skipped breakfast. For example, they can buy an apple and a yoghurt at break time.",
+          "french": "Tout d’abord, ces machines dépannent les élèves qui ont sauté le petit déjeuner. Par exemple, ils peuvent acheter une banane ou un petit sandwich à la récréation au lieu de rester le ventre vide jusqu’à midi.",
+          "english": "First of all, these machines help pupils who have missed breakfast. For example, they can buy a banana or a small sandwich at break time instead of going hungry until lunch.",
           "source_key": "ee-tache3:novembre:combinaison-3",
           "source_field": "position_claire"
         }
@@ -3165,10 +3159,10 @@
       "label": "Provide equal access to resources",
       "french": "Une école publique bien financée permet à chaque élève de bénéficier de [moyen pédagogique].",
       "english": "A well-funded public school enables every student to benefit from [educational resource].",
-      "usage": "Connect funding to specific resources rather than making a vague claim about quality.",
+      "usage": "Say what the school should fund and how pupils would benefit. Small-group support gives each child time to ask questions.",
       "grammar": "Use « Permettre à quelqu'un de » + infinitive, and « bénéficier de » + noun.",
-      "example": "Cependant, avec trente-cinq élèves par classe, un professeur a du mal à aider chacun. En conclusion, je défendrais l’école publique, mais avec des classes moins nombreuses, pour que tous les élèves soient bien suivis.",
-      "example_english": "However, with thirty-five pupils per class, a teacher struggles to help each one. In conclusion, I would support state schools, but with smaller classes, so that all pupils are properly supported.",
+      "example": "Cependant, je comprends les parents qui préfèrent le privé. Ils veulent surtout que leur enfant soit bien suivi. En conclusion, je chercherais une école publique qui offre du soutien en petits groupes pour que chaque élève puisse poser ses questions.",
+      "example_english": "However, I understand why some parents prefer private schools. Above all, they want their child to get individual attention. In conclusion, I would look for a state school offering small-group support so that each pupil can ask questions.",
       "source_key": "ee-tache3:mars:combinaison-5",
       "transfer_prompt": "Argue for funding a school library in a low-income neighbourhood.",
       "essential": false,
@@ -3177,8 +3171,8 @@
       ],
       "examples": [
         {
-          "french": "Cependant, avec trente-cinq élèves par classe, un professeur a du mal à aider chacun. En conclusion, je défendrais l’école publique, mais avec des classes moins nombreuses, pour que tous les élèves soient bien suivis.",
-          "english": "However, with thirty-five pupils per class, a teacher struggles to help each one. In conclusion, I would support state schools, but with smaller classes, so that all pupils are properly supported.",
+          "french": "Cependant, je comprends les parents qui préfèrent le privé. Ils veulent surtout que leur enfant soit bien suivi. En conclusion, je chercherais une école publique qui offre du soutien en petits groupes pour que chaque élève puisse poser ses questions.",
+          "english": "However, I understand why some parents prefer private schools. Above all, they want their child to get individual attention. In conclusion, I would look for a state school offering small-group support so that each pupil can ask questions.",
           "source_key": "ee-tache3:mars:combinaison-5",
           "source_field": "position_claire"
         }
@@ -3190,10 +3184,10 @@
       "label": "Explain the value of review",
       "french": "Une courte révision aide les élèves à retenir [leçon] sans les fatiguer.",
       "english": "A short review helps students remember [the lesson] without tiring them out.",
-      "usage": "Name a task a child can do alone in a few minutes, such as reviewing three words or a times table.",
+      "usage": "Name a task a child can do alone in a few minutes, such as reviewing three words or conjugating a verb from memory.",
       "grammar": "Use « aider quelqu’un à » + infinitive and « sans » + infinitive. « Les » refers to « les élèves ».",
-      "example": "Tout d’abord, une courte révision aide à retenir la leçon. Par exemple, un enfant peut relire trois mots difficiles, fermer son cahier et les écrire de mémoire. De plus, l’enfant devient plus autonome, car il travaille sans l’aide de ses parents.",
-      "example_english": "First of all, a short revision session helps pupils remember the lesson. For example, a child can reread three difficult words, close their exercise book and write them from memory. In addition, the child becomes more independent, because they work without their parents’ help.",
+      "example": "Tout d’abord, une courte révision aide à retenir la leçon. Par exemple, un enfant peut relire trois mots difficiles, fermer son cahier et les écrire de mémoire. De plus, l’enfant gagne en autonomie, car il apprend à vérifier son travail sans attendre ses parents.",
+      "example_english": "First of all, a short review helps children remember the lesson. For example, a child can reread three difficult words, close their exercise book and write them from memory. In addition, children become more independent because they learn to check their work without waiting for their parents.",
       "source_key": "ee-tache3:mars:combinaison-6",
       "transfer_prompt": "Suggest a short vocabulary review after a language class and explain its value.",
       "essential": false,
@@ -3202,14 +3196,14 @@
       ],
       "examples": [
         {
-          "french": "Tout d’abord, une courte révision aide à retenir la leçon. Par exemple, un enfant peut relire trois mots difficiles, fermer son cahier et les écrire de mémoire. De plus, l’enfant devient plus autonome, car il travaille sans l’aide de ses parents.",
-          "english": "First of all, a short revision session helps pupils remember the lesson. For example, a child can reread three difficult words, close their exercise book and write them from memory. In addition, the child becomes more independent, because they work without their parents’ help.",
+          "french": "Tout d’abord, une courte révision aide à retenir la leçon. Par exemple, un enfant peut relire trois mots difficiles, fermer son cahier et les écrire de mémoire. De plus, l’enfant gagne en autonomie, car il apprend à vérifier son travail sans attendre ses parents.",
+          "english": "First of all, a short review helps children remember the lesson. For example, a child can reread three difficult words, close their exercise book and write them from memory. In addition, children become more independent because they learn to check their work without waiting for their parents.",
           "source_key": "ee-tache3:mars:combinaison-6",
           "source_field": "position_claire"
         },
         {
-          "french": "Tout d’abord, ils permettent de revoir la leçon. Par exemple, un élève peut réciter la table de sept pendant dix minutes.",
-          "english": "First of all, it allows pupils to go over the lesson. For example, a pupil can recite the seven times table for ten minutes.",
+          "french": "Tout d’abord, une courte révision aide à retenir la leçon. Par exemple, un élève peut fermer son cahier pour conjuguer de mémoire le verbe « aller » au présent.",
+          "english": "First of all, a short review helps pupils remember the lesson. For example, a pupil can close their exercise book to conjugate the verb « aller » in the present tense from memory.",
           "source_key": "ee-tache3:juillet:combinaison-9",
           "source_field": "position_claire"
         }
@@ -3223,8 +3217,8 @@
       "english": "Exercises adapted to the student's level allow them to progress at their own pace.",
       "usage": "Show how a tool can help without claiming that a screen automatically improves teaching.",
       "grammar": "« Lui » refers to the student. The plural verb « permettent » agrees with « exercices », not with the nearby singular noun élève.",
-      "example": "Tout d’abord, ils permettent à chacun d’avancer à son rythme. Par exemple, pendant une dictée sur tablette, un élève peut réécouter une phrase sans faire attendre les autres.",
-      "example_english": "First of all, they allow everyone to progress at their own pace. For example, during a dictation on a tablet, a pupil can listen to a sentence again without making the others wait.",
+      "example": "Tout d’abord, ils permettent à chacun d’avancer à son rythme. Par exemple, pendant une dictée sur tablette, un élève peut réécouter une phrase au casque sans faire attendre les autres.",
+      "example_english": "First of all, they let everyone work at their own pace. For example, during a dictation on a tablet, a pupil can replay a sentence through headphones without keeping the others waiting.",
       "source_key": "ee-tache3:mars:combinaison-7",
       "transfer_prompt": "Explain the benefit of offering two difficulty levels in a reading workshop.",
       "essential": false,
@@ -3233,8 +3227,8 @@
       ],
       "examples": [
         {
-          "french": "Tout d’abord, ils permettent à chacun d’avancer à son rythme. Par exemple, pendant une dictée sur tablette, un élève peut réécouter une phrase sans faire attendre les autres.",
-          "english": "First of all, they allow everyone to progress at their own pace. For example, during a dictation on a tablet, a pupil can listen to a sentence again without making the others wait.",
+          "french": "Tout d’abord, ils permettent à chacun d’avancer à son rythme. Par exemple, pendant une dictée sur tablette, un élève peut réécouter une phrase au casque sans faire attendre les autres.",
+          "english": "First of all, they let everyone work at their own pace. For example, during a dictation on a tablet, a pupil can replay a sentence through headphones without keeping the others waiting.",
           "source_key": "ee-tache3:mars:combinaison-7",
           "source_field": "position_claire"
         }
@@ -3244,12 +3238,12 @@
       "slug": "ecole-uniforme-inclusion",
       "category": "education",
       "label": "Reduce visible social comparisons",
-      "french": "Une tenue commune peut réduire la comparaison des marques, à condition de rester abordable.",
-      "english": "A shared uniform can reduce brand comparisons, provided it remains affordable.",
-      "usage": "Connect the rule to reducing visible inequalities while acknowledging the cost to families.",
-      "grammar": "« À condition de » + infinitive works here because the uniform is what must remain affordable. Do not claim that a uniform removes every inequality.",
-      "example": "Pour ma part, je suis favorable à l’uniforme scolaire, à condition que son prix reste raisonnable. Tout d’abord, il rend les différences entre les élèves moins visibles. Par exemple, un élève ne peut plus se moquer d’un camarade parce que son pull n’est pas de marque.",
-      "example_english": "For my part, I am in favour of school uniforms, provided their price remains reasonable. First of all, it makes the differences between pupils less visible. For example, a pupil can no longer make fun of a classmate because their jumper is not branded.",
+      "french": "Porter [un vêtement commun] peut réduire la pression liée aux marques sans obliger tout le monde à s’habiller de la même façon.",
+      "english": "Wearing [one item in common] can reduce the pressure to wear brand names without making everyone dress alike.",
+      "usage": "Explain why a pupil might want an expensive T-shirt just to fit in. Then say which part of the outfit the school should choose and which parts pupils can choose.",
+      "grammar": "Use « peut réduire » rather than promising to end all comparisons. After « à condition que », use the subjunctive: « que les élèves puissent ».",
+      "example": "Pour ma part, je suis favorable à l’uniforme scolaire, à condition que les élèves puissent garder leur propre style. Tout d’abord, porter le même polo peut réduire la pression liée aux marques. Par exemple, à la rentrée, un enfant ne se sent plus obligé de porter un tee-shirt coûteux pour être accepté par ses camarades.",
+      "example_english": "For my part, I am in favour of school uniforms, provided pupils can keep their own style. First of all, wearing the same polo shirt can reduce the pressure to wear brand names. For example, at the start of the school year, a child no longer feels they have to wear an expensive T-shirt to fit in with their classmates.",
       "source_key": "ee-tache3:avril:combinaison-12",
       "transfer_prompt": "Suggest clothing for school trips that would not put families under financial pressure.",
       "essential": false,
@@ -3258,14 +3252,20 @@
       ],
       "examples": [
         {
-          "french": "Pour ma part, je suis favorable à l’uniforme scolaire, à condition que son prix reste raisonnable. Tout d’abord, il rend les différences entre les élèves moins visibles. Par exemple, un élève ne peut plus se moquer d’un camarade parce que son pull n’est pas de marque.",
-          "english": "For my part, I am in favour of school uniforms, provided their price remains reasonable. First of all, it makes the differences between pupils less visible. For example, a pupil can no longer make fun of a classmate because their jumper is not branded.",
+          "french": "Pour ma part, je suis favorable à l’uniforme scolaire, à condition que les élèves puissent garder leur propre style. Tout d’abord, porter le même polo peut réduire la pression liée aux marques. Par exemple, à la rentrée, un enfant ne se sent plus obligé de porter un tee-shirt coûteux pour être accepté par ses camarades.",
+          "english": "For my part, I am in favour of school uniforms, provided pupils can keep their own style. First of all, wearing the same polo shirt can reduce the pressure to wear brand names. For example, at the start of the school year, a child no longer feels they have to wear an expensive T-shirt to fit in with their classmates.",
           "source_key": "ee-tache3:avril:combinaison-12",
           "source_field": "position_claire"
         },
         {
-          "french": "Cependant, cette liberté peut aussi créer des inégalités. Quand les élèves comparent leurs marques, ceux dont les parents ont moins d’argent risquent de se sentir exclus.",
-          "english": "However, this freedom can also create inequalities. When pupils compare brands, those whose parents have less money may feel left out.",
+          "french": "Cependant, il n’est pas nécessaire d’imposer toute la tenue. Un jean brodé ou une jupe colorée permettent à chacun d’exprimer sa personnalité. En conclusion, je rendrais le polo obligatoire et je laisserais les élèves choisir le reste.",
+          "english": "However, there is no need to dictate the entire outfit. Embroidered jeans or a colourful skirt let pupils express their personality. In conclusion, I would make the polo shirt compulsory and let pupils choose the rest.",
+          "source_key": "ee-tache3:avril:combinaison-12",
+          "source_field": "position_claire"
+        },
+        {
+          "french": "Cependant, quand les élèves comparent les marques, ceux qui n’ont pas les moyens de se les offrir risquent de se sentir exclus.",
+          "english": "However, when pupils compare brands, those who cannot afford them may feel left out.",
           "source_key": "ee-tache3:decembre:combinaison-10",
           "source_field": "position_claire"
         }
@@ -3275,12 +3275,12 @@
       "slug": "ecole-aide-sans-parents",
       "category": "education",
       "label": "Address a hidden inequality",
-      "french": "Si [exercice] est trop difficile, tous les élèves n’ont pas les mêmes chances.",
-      "english": "If [exercise] is too difficult, not all students have the same chances.",
-      "usage": "Some parents can explain an exercise, but others are working or cannot help. Say what the school should do about it.",
-      "grammar": "« Tous les élèves n’ont pas » means that not all of them have it. « Aucun élève n’a » would mean that none of them do.",
-      "example": "Cependant, si l’exercice est trop difficile, tous les élèves n’ont pas les mêmes chances. Certains parents peuvent l’expliquer, mais d’autres rentrent tard. En conclusion, je donnerais une courte révision à la maison et je garderais les exercices difficiles pour la classe.",
-      "example_english": "However, if the exercise is too difficult, not all pupils have the same chances. Some parents can explain it, but others get home late. In conclusion, I would set a short piece of revision for home and keep difficult exercises for class.",
+      "french": "Face à [même difficulté], l’un peut [obtenir de l’aide], tandis que l’autre doit [attendre].",
+      "english": "Faced with [the same difficulty], one pupil can [get help], while the other has to [wait].",
+      "usage": "Compare two pupils facing the same task. Show how having someone available to help changes what each can do that evening.",
+      "grammar": "Use « l’un … tandis que l’autre … » to contrast two people in the same situation. Each verb is singular.",
+      "example": "Cependant, si deux élèves bloquent sur le même exercice, l’un peut demander de l’aide à ses parents, tandis que l’autre doit attendre le lendemain.",
+      "example_english": "However, if two pupils get stuck on the same exercise, one can ask their parents for help while the other has to wait until the next day.",
       "source_key": "ee-tache3:juillet:combinaison-9",
       "transfer_prompt": "Adapt this argument to a school project that would normally require parents' help.",
       "essential": false,
@@ -3289,8 +3289,8 @@
       ],
       "examples": [
         {
-          "french": "Cependant, si l’exercice est trop difficile, tous les élèves n’ont pas les mêmes chances. Certains parents peuvent l’expliquer, mais d’autres rentrent tard. En conclusion, je donnerais une courte révision à la maison et je garderais les exercices difficiles pour la classe.",
-          "english": "However, if the exercise is too difficult, not all pupils have the same chances. Some parents can explain it, but others get home late. In conclusion, I would set a short piece of revision for home and keep difficult exercises for class.",
+          "french": "Cependant, si deux élèves bloquent sur le même exercice, l’un peut demander de l’aide à ses parents, tandis que l’autre doit attendre le lendemain.",
+          "english": "However, if two pupils get stuck on the same exercise, one can ask their parents for help while the other has to wait until the next day.",
           "source_key": "ee-tache3:juillet:combinaison-9",
           "source_field": "position_claire"
         }
@@ -3304,8 +3304,8 @@
       "english": "Part of the proceeds can fund [a group project].",
       "usage": "Say what the money will fund, rather than treating revenue as an end in itself.",
       "grammar": "In « une partie des recettes », the subject is headed by « une partie », so use « peut ». With « les bénéfices », use « peuvent ».",
-      "example": "De plus, ils rapportent de l’argent au lycée. Avec cet argent, il peut réparer la salle de sport.",
-      "example_english": "In addition, they bring in money for the school. With this money, it can repair the gym.",
+      "example": "De plus, une partie des recettes pourrait financer du matériel scolaire, comme des calculatrices à prêter aux élèves.",
+      "example_english": "In addition, some of the proceeds could pay for school equipment, such as calculators for pupils to borrow.",
       "source_key": "ee-tache3:janvier:combinaison-1",
       "transfer_prompt": "Explain how a school could use the proceeds from an end-of-year fair.",
       "essential": false,
@@ -3314,8 +3314,8 @@
       ],
       "examples": [
         {
-          "french": "De plus, ils rapportent de l’argent au lycée. Avec cet argent, il peut réparer la salle de sport.",
-          "english": "In addition, they bring in money for the school. With this money, it can repair the gym.",
+          "french": "De plus, une partie des recettes pourrait financer du matériel scolaire, comme des calculatrices à prêter aux élèves.",
+          "english": "In addition, some of the proceeds could pay for school equipment, such as calculators for pupils to borrow.",
           "source_key": "ee-tache3:janvier:combinaison-1",
           "source_field": "position_claire"
         }
@@ -3329,8 +3329,8 @@
       "english": "A shared rule should leave several choices to respect everyone's comfort and needs.",
       "usage": "Distinguish a consistent policy from total uniformity, then give a concrete example of the choice it allows.",
       "grammar": "« Laisser » takes a direct object here. « chacun » is singular. In a document summary, do not add an argument that the source does not make.",
-      "example": "En conclusion, je laisserais les élèves choisir leurs vêtements, mais j’interdirais les marques visibles pour limiter ces comparaisons.",
-      "example_english": "In conclusion, I would let pupils choose their clothes, but I would ban visible brand names to limit these comparisons.",
+      "example": "Cependant, quand les élèves comparent les marques, ceux qui n’ont pas les moyens de se les offrir risquent de se sentir exclus. En conclusion, je laisserais les élèves choisir leur tenue, mais je leur demanderais d’éviter les grands logos de marques.",
+      "example_english": "However, when pupils compare brands, those who cannot afford them may feel left out. In conclusion, I would let pupils choose what to wear but ask them to avoid large brand logos.",
       "source_key": "ee-tache3:decembre:combinaison-10",
       "transfer_prompt": "Suggest a clothing policy that allows for hot weather and different physical needs.",
       "essential": false,
@@ -3339,8 +3339,8 @@
       ],
       "examples": [
         {
-          "french": "En conclusion, je laisserais les élèves choisir leurs vêtements, mais j’interdirais les marques visibles pour limiter ces comparaisons.",
-          "english": "In conclusion, I would let pupils choose their clothes, but I would ban visible brand names to limit these comparisons.",
+          "french": "Cependant, quand les élèves comparent les marques, ceux qui n’ont pas les moyens de se les offrir risquent de se sentir exclus. En conclusion, je laisserais les élèves choisir leur tenue, mais je leur demanderais d’éviter les grands logos de marques.",
+          "english": "However, when pupils compare brands, those who cannot afford them may feel left out. In conclusion, I would let pupils choose what to wear but ask them to avoid large brand logos.",
           "source_key": "ee-tache3:decembre:combinaison-10",
           "source_field": "position_claire"
         }
@@ -3352,10 +3352,10 @@
       "label": "Learn to live with others",
       "french": "La mixité sociale développe l'ouverture d'esprit en réunissant des élèves de milieux différents.",
       "english": "Social diversity develops open-mindedness by bringing together students from different backgrounds.",
-      "usage": "Explain the educational value of meeting people from different backgrounds, rather than judging success only by a school's reputation.",
+      "usage": "Show how children from different backgrounds get to know each other through a shared activity.",
       "grammar": "« En réunissant » is a gérondif: it explains how the effect is achieved. « Différents » agrees with the masculine plural noun « milieux ».",
-      "example": "De plus, les élèves y rencontrent des camarades de milieux différents. Par exemple, en préparant un exposé avec un camarade qui n’a pas d’ordinateur, on comprend que tout le monde n’a pas les mêmes moyens.",
-      "example_english": "In addition, pupils meet classmates from different backgrounds there. For example, when preparing a presentation with a classmate who does not have a computer, you realise that not everyone has the same means.",
+      "example": "De plus, l’école publique réunit des enfants de milieux différents. En travaillant sur les mêmes projets, ils apprennent à se connaître.",
+      "example_english": "In addition, state schools bring together children from different backgrounds. Working on the same projects helps them get to know one another.",
       "source_key": "ee-tache3:mars:combinaison-5",
       "transfer_prompt": "Argue for a joint project between two secondary schools in different neighbourhoods.",
       "essential": false,
@@ -3364,8 +3364,8 @@
       ],
       "examples": [
         {
-          "french": "De plus, les élèves y rencontrent des camarades de milieux différents. Par exemple, en préparant un exposé avec un camarade qui n’a pas d’ordinateur, on comprend que tout le monde n’a pas les mêmes moyens.",
-          "english": "In addition, pupils meet classmates from different backgrounds there. For example, when preparing a presentation with a classmate who does not have a computer, you realise that not everyone has the same means.",
+          "french": "De plus, l’école publique réunit des enfants de milieux différents. En travaillant sur les mêmes projets, ils apprennent à se connaître.",
+          "english": "In addition, state schools bring together children from different backgrounds. Working on the same projects helps them get to know one another.",
           "source_key": "ee-tache3:mars:combinaison-5",
           "source_field": "position_claire"
         }
@@ -3379,8 +3379,8 @@
       "english": "Limiting the amount of homework protects rest and leaves time for family activities.",
       "usage": "Present rest as part of a balanced life, not as a refusal to learn.",
       "grammar": "The infinitive phrase « limiter la quantité » acts as a singular subject, so the verbs are singular: préserve, laisse.",
-      "example": "Cependant, après une longue journée d’école, un enfant est fatigué. Si les devoirs durent une heure, il s’énerve et il n’a plus le temps de jouer. En conclusion, je donnerais une courte révision chaque soir et je garderais les exercices nouveaux pour la classe.",
-      "example_english": "However, after a long day at school, a child is tired. If homework takes an hour, the child gets annoyed and has no time left to play. In conclusion, I would set a short piece of revision each evening and keep new exercises for class.",
+      "example": "Cependant, après une longue journée d’école, un enfant est fatigué. Si les devoirs durent une heure, il a du mal à se concentrer. En conclusion, je donnerais une courte révision à la maison et je garderais les exercices nouveaux pour la classe.",
+      "example_english": "However, after a long day at school, children are tired. If homework lasts an hour, they struggle to concentrate. In conclusion, I would set a short review for homework and keep new exercises for class.",
       "source_key": "ee-tache3:mars:combinaison-6",
       "transfer_prompt": "Suggest a balance between exam preparation and sport.",
       "essential": false,
@@ -3389,8 +3389,8 @@
       ],
       "examples": [
         {
-          "french": "Cependant, après une longue journée d’école, un enfant est fatigué. Si les devoirs durent une heure, il s’énerve et il n’a plus le temps de jouer. En conclusion, je donnerais une courte révision chaque soir et je garderais les exercices nouveaux pour la classe.",
-          "english": "However, after a long day at school, a child is tired. If homework takes an hour, the child gets annoyed and has no time left to play. In conclusion, I would set a short piece of revision each evening and keep new exercises for class.",
+          "french": "Cependant, après une longue journée d’école, un enfant est fatigué. Si les devoirs durent une heure, il a du mal à se concentrer. En conclusion, je donnerais une courte révision à la maison et je garderais les exercices nouveaux pour la classe.",
+          "english": "However, after a long day at school, children are tired. If homework lasts an hour, they struggle to concentrate. In conclusion, I would set a short review for homework and keep new exercises for class.",
           "source_key": "ee-tache3:mars:combinaison-6",
           "source_field": "position_claire"
         }

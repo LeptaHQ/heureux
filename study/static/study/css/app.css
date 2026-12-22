@@ -8828,6 +8828,7 @@ summary.settings-row__head:hover strong { color: var(--primary); }
   justify-content: space-between;
   gap: 1rem;
 }
+.response-edit__head > .icon-button { flex: none; }
 .response-edit__prompt {
   max-width: 980px;
   margin-bottom: 1.2rem;
@@ -8944,7 +8945,9 @@ summary.settings-row__head:hover strong { color: var(--primary); }
   gap: 0.65rem;
   flex-wrap: wrap;
 }
-.response-edit__actions .btn,
+.response-edit__actions--compact { align-items: center; }
+.response-edit__actions--compact .icon-button { width: 42px; height: 42px; }
+.response-edit__actions:not(.response-edit__actions--compact) .btn,
 .response-edit__reset .btn {
   min-height: 48px;
 }
@@ -13023,7 +13026,7 @@ button.home-destination {
   }
   .auth-page { padding: 1.6rem 0; }
   .auth-panel { padding: 1.3rem; }
-  .response-edit__head { flex-direction: column; }
+  .response-edit__head:not(:has(> .icon-button)) { flex-direction: column; }
   .response-edit__head .btn { width: 100%; }
   .response-edit__section-head {
     align-items: stretch;
@@ -13033,11 +13036,11 @@ button.home-destination {
   .response-edit-question { padding: 0.8rem; }
   .response-edit-question__remove span { display: none; }
   .response-edit__argument { padding-inline: 0.75rem; }
-  .response-edit__actions {
+  .response-edit__actions:not(.response-edit__actions--compact) {
     display: grid;
     grid-template-columns: 1fr;
   }
-  .response-edit__actions .btn { width: 100%; }
+  .response-edit__actions:not(.response-edit__actions--compact) .btn { width: 100%; }
   .pwa-update {
     align-items: stretch;
     flex-direction: column;

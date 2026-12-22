@@ -48,11 +48,11 @@ Pour ma part, je pense que les bureaux réglables améliorent le bien-être au t
 
 Les deux documents abordent l’interdiction des distributeurs automatiques au lycée. Le premier la juge urgente, car l’obésité des adolescents augmente et l’école a un rôle éducatif. En revanche, le second rapporte l’avis des industriels : ces machines permettent aux élèves de se réchauffer, de rester dans l’établissement et de manger s’ils ont sauté le petit déjeuner.
 
-**Partie 2 — Point de vue personnel (107 mots)**
+**Partie 2 — Point de vue personnel (100 mots)**
 
-Pour ma part, je garderais les distributeurs au lycée, à condition que les élèves puissent y trouver des aliments peu sucrés. Tout d’abord, ces machines dépannent les élèves qui ont sauté le petit déjeuner. Par exemple, ils peuvent acheter une pomme et un yaourt à la récréation. De plus, les élèves restent dans l’établissement. Ils n’ont donc pas à traverser une rue fréquentée pour aller à la boulangerie. Cependant, rester au lycée ne garantit pas qu’ils mangent mieux si le distributeur propose surtout des bonbons et des sodas. En conclusion, je garderais les distributeurs, mais je remplacerais les sucreries par des fruits, des yaourts et de l’eau.
+Pour ma part, je garderais les distributeurs au lycée, à condition qu’ils proposent des collations équilibrées. Tout d’abord, ces machines dépannent les élèves qui ont sauté le petit déjeuner. Par exemple, ils peuvent acheter une banane ou un petit sandwich à la récréation au lieu de rester le ventre vide jusqu’à midi. De plus, le lycée peut montrer l’exemple. À quoi bon conseiller aux élèves de limiter le sucre si on leur vend des sodas à chaque pause ? En conclusion, au lieu de supprimer les distributeurs, je remplacerais les produits sucrés par des fruits, des yaourts nature et de l’eau.
 
-**Total : 169 mots (titre compris)**
+**Total : 162 mots (titre compris)**
 
 ---
 

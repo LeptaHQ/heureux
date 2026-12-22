@@ -565,7 +565,6 @@ def _ee_tache_three_subject_context(user, task, *, deduplicate=False):
                     "equivalent_count": (
                         response_occurrence_counts[prompt.response_id] - 1
                     ),
-                    "has_source_issue": combinaison.has_source_issue,
                     "document_count": sum(
                         bool(document.strip())
                         for document in (
@@ -3108,6 +3107,14 @@ def _subject_vocabulary_context(response, task_scope, user, *, prompt=None):
     }
 
 
+def _ee3_model_preview(prompt):
+    model = effective_response(prompt.response, None, prompt=prompt, model_only=True)
+    return {
+        "response_content": model,
+        "ee_position_blocks": ee_tache_three_position_blocks(model.position_claire),
+    }
+
+
 def response_detail(request, part_slug, task_slug, prompt_id):
     task = _route_task(part_slug, task_slug, request=request)
     selected_prompt = get_object_or_404(
@@ -3285,7 +3292,7 @@ def response_detail(request, part_slug, task_slug, prompt_id):
     ee_combination_label = ""
     ee_source_month = None
     ee_equivalent_subjects = []
-    ee_source_note = ""
+    ee_model_preview = None
     ee3_simulation_url = ""
     ee_subject_copy_text = ""
     ee_response_copy_text = ""
@@ -3303,7 +3310,9 @@ def response_detail(request, part_slug, task_slug, prompt_id):
             selected_prompt,
             response_content,
         )
-        if not response_content.is_personal:
+        if response_content.is_personal:
+            ee_model_preview = _ee3_model_preview(selected_prompt)
+        else:
             ee_annotation_legacy_keys = json.dumps(
                 [f"response:{response.content_key}"]
             )
@@ -3330,13 +3339,11 @@ def response_detail(request, part_slug, task_slug, prompt_id):
         source_documents_html = content_module._ee_tache_three_documents_html(
             (source.document1, source.document2)
         )
-        ee_source_note = source.source_note
         ee_subject_copy_text = content_module.ee_exam_subject_packet(
             3,
             selected_prompt.text,
             document1=source.document1,
             document2=source.document2,
-            source_note=ee_source_note,
         )
         for prompt in prompts:
             if prompt.pk == selected_prompt.pk:
@@ -3377,7 +3384,7 @@ def response_detail(request, part_slug, task_slug, prompt_id):
             "ee_combination_label": ee_combination_label,
             "ee_source_month": ee_source_month,
             "ee_equivalent_subjects": ee_equivalent_subjects,
-            "ee_source_note": ee_source_note,
+            "ee_model_preview": ee_model_preview,
             "ee_subject_copy_text": ee_subject_copy_text,
             "ee_response_copy_text": ee_response_copy_text,
             "ee_position_blocks": ee_position_blocks,
@@ -3456,22 +3463,20 @@ def edit_response(request, part_slug, task_slug, prompt_id):
     ).first()
     has_personal_response = preferred_personal(response, request.user) is not None
     detail_url = prompt_detail_url(selected_prompt)
-    allowed_actions = (
-        {"save"}
-        if is_writing_tache_three
-        else {"save", "reset"}
-    )
     if (
         request.method == "POST"
-        and request.POST.get("action", "save") not in allowed_actions
+        and request.POST.get("action", "save") not in {"save", "reset"}
     ):
         return HttpResponseBadRequest("Action invalide.")
     if request.method == "POST" and request.POST.get("action") == "reset":
-        highlight_context = (
-            preserve_tache_two_highlights(response, request.user)
-            if is_tache_two
-            else preserve_eo3_response_annotations(response, request.user)
-        )
+        if is_writing_tache_three:
+            if not has_personal_response:
+                return redirect(routing.subject_selection_url(detail_url, request))
+            highlight_context = preserve_ee_tache_three_highlights(response, request.user)
+        elif is_tache_two:
+            highlight_context = preserve_tache_two_highlights(response, request.user)
+        else:
+            highlight_context = preserve_eo3_response_annotations(response, request.user)
         with highlight_context:
             if personal is not None:
                 if not is_eo3:
@@ -3649,6 +3654,7 @@ def edit_response(request, part_slug, task_slug, prompt_id):
             "form": form,
             "argument_fields": argument_fields,
             "is_writing_tache_three": is_writing_tache_three,
+            "ee_model_preview": _ee3_model_preview(selected_prompt) if is_writing_tache_three else None,
             "single_response_eo3": is_eo3,
             "has_personal_response": has_personal_response,
             "detail_url": routing.subject_selection_url(detail_url, request),

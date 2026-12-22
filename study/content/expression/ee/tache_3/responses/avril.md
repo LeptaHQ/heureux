@@ -204,17 +204,17 @@ Pour ma part, je pense que les jeux vidéo peuvent être utiles aux adultes comm
 
 **Sujet :** L’uniforme à l’école : pour ou contre ?
 
-### L’uniforme scolaire : l’égalité à un prix raisonnable
+### Un même polo, chacun son style
 
-**Partie 1 — Synthèse (44 mots)**
+**Partie 1 — Synthèse (51 mots)**
 
-Les deux documents abordent le port de l’uniforme scolaire. Le premier estime qu’il limite l’expression personnelle des élèves par leurs vêtements. En revanche, le second considère qu’il renforce le sentiment d’appartenance, réduit les différences visibles entre classes sociales et allège les dépenses des familles.
+Les deux documents abordent le port de l’uniforme scolaire. Le premier estime qu’il empêche les jeunes d’exprimer leur personnalité à travers leurs vêtements. En revanche, le second souligne qu’il renforce le sentiment d’appartenance à l’école, réduit les discriminations liées à la tenue vestimentaire et permet aux familles de faire des économies.
 
 **Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je suis favorable à l’uniforme scolaire, à condition que son prix reste raisonnable. Tout d’abord, il rend les différences entre les élèves moins visibles. Par exemple, un élève ne peut plus se moquer d’un camarade parce que son pull n’est pas de marque. De plus, il crée un sentiment d’appartenance. Lors d’un tournoi, porter les mêmes couleurs donne l’impression de former une équipe. Cependant, si l’uniforme coûte cher, il crée une nouvelle inégalité. Une famille qui a trois enfants doit acheter plusieurs tenues, puis les remplacer quand ils grandissent. En conclusion, je choisirais un uniforme simple, et l’école aiderait les familles qui ne peuvent pas le payer.
+Pour ma part, je suis favorable à l’uniforme scolaire, à condition que les élèves puissent garder leur propre style. Tout d’abord, porter le même polo peut réduire la pression liée aux marques. Par exemple, à la rentrée, un enfant ne se sent plus obligé de porter un tee-shirt coûteux pour être accepté par ses camarades. De plus, lors d’un tournoi, les élèves se sentent unis quand ils portent les couleurs de leur école. Cependant, il n’est pas nécessaire d’imposer toute la tenue. Un jean brodé ou une jupe colorée permettent à chacun d’exprimer sa personnalité. En conclusion, je rendrais le polo obligatoire et je laisserais les élèves choisir le reste.
 
-**Total : 161 mots (titre compris)**
+**Total : 167 mots (titre compris)**
 
 ---
 

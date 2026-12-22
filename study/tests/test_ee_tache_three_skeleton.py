@@ -242,10 +242,16 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
         self.assertIn("fermer son cahier et les écrire de mémoire", revision)
         self.assertIn("un enfant est fatigué", revision)
         self.assertIn("les exercices nouveaux pour la classe", revision)
-        access = self.response_by_key["ee-tache3:juillet:combinaison-9"].position_claire
-        self.assertIn("à condition que chacun puisse les faire seul et rapidement", access)
-        self.assertIn("tous les élèves n’ont pas les mêmes chances", access)
-        self.assertIn("les exercices difficiles pour la classe", access)
+        access = self.opinion_blocks("ee-tache3:juillet:combinaison-9")
+        self.assertIn(
+            "les devoirs sont utiles à tous, à condition que les élèves puissent "
+            "les faire seuls en quelques minutes",
+            access["Position"],
+        )
+        self.assertIn("conjuguer de mémoire", access["Argument 1"])
+        self.assertIn("repérer et corriger ses erreurs sans aide", access["Argument 2"])
+        self.assertIn("tandis que l’autre doit attendre le lendemain", access["Nuance"])
+        self.assertIn("les exercices difficiles pour la classe", access["Conclusion"])
 
     def opinion_blocks(self, key):
         opinion = self.response_by_key[key].position_claire
@@ -257,8 +263,8 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
     def test_tablet_nuance_explains_the_condition_in_the_position(self):
         blocks = self.opinion_blocks("ee-tache3:mars:combinaison-7")
         self.assertIn("échanger avec leur professeur", blocks["Position"])
-        self.assertIn("personne ne lui explique ses erreurs", blocks["Nuance"])
-        self.assertIn("le professeur expliquerait toujours la leçon", blocks["Conclusion"])
+        self.assertIn("moins de temps pour poser des questions", blocks["Nuance"])
+        self.assertIn("complète les échanges avec le professeur", blocks["Conclusion"])
 
     def test_drinks_nuance_explains_why_water_must_be_affordable(self):
         blocks = self.opinion_blocks("ee-tache3:janvier:combinaison-1")
@@ -268,7 +274,7 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
         )
         self.assertIn("si l’eau coûte plus cher que le soda", blocks["Nuance"])
         self.assertIn("sans sodas", blocks["Conclusion"])
-        self.assertIn("je vendrais l’eau à petit prix", blocks["Conclusion"])
+        self.assertIn("de l’eau à petit prix", blocks["Conclusion"])
 
     def test_every_practice_question_has_two_texts_and_a_comparison(self):
         for source in self.sources:
@@ -285,7 +291,7 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
                 for prompt in response.prompts:
                     self.assertEqual(prompt.text, self.source_by_key[prompt.content_key].sujet)
 
-    def test_repaired_pairs_are_labelled_and_excluded_from_simulations(self):
+    def test_repaired_pairs_are_excluded_from_simulations(self):
         defective = {
             source.content_key: source
             for source in self.sources
@@ -306,5 +312,4 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
         )
         for key, source in defective.items():
             with self.subTest(key=key):
-                self.assertIn("entraînement", source.source_note)
                 self.assertFalse(source.has_usable_documents)

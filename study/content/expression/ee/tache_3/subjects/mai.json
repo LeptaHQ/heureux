@@ -9,7 +9,7 @@
   "epreuve": "Expression écrite — Tâche 3",
   "annee": 2025,
   "recupere_le": "2026-07-22",
-  "contenu": "questions reformulées et documents d’entraînement — adaptations signalées dans source_note ; les indicateurs de flags décrivent la publication d’origine",
+  "contenu": "questions reformulées et documents d’entraînement ; les indicateurs de flags décrivent la publication d’origine",
   "count": 8,
   "sujets": [
     {
@@ -23,8 +23,7 @@
         "document2_missing": false,
         "documents_identical": false,
         "deduced_theme": null
-      },
-      "source_note": "Fin du document 2 adaptée pour l’entraînement d’après TCFCA."
+      }
     },
     {
       "id": 324,
@@ -63,8 +62,7 @@
         "document2_missing": false,
         "documents_identical": true,
         "deduced_theme": null
-      },
-      "source_note": "Document 2 adapté pour l’entraînement d’après TCF CAD (juin 2026, série 13). La publication de mai répétait le document 1."
+      }
     },
     {
       "id": 667,
@@ -103,8 +101,7 @@
         "document2_missing": false,
         "documents_identical": false,
         "deduced_theme": null
-      },
-      "source_note": "Coquille du document 1 corrigée d’après TCF Canada Formation (mai 2025)."
+      }
     },
     {
       "id": 670,

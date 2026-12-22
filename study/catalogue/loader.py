@@ -1109,7 +1109,6 @@ def ee_exam_subject_packet(
     *,
     document1: str = "",
     document2: str = "",
-    source_note: str = "",
 ) -> str:
     """Format one exact written-expression subject for copying or evaluation."""
     subject = subject.strip()
@@ -1141,8 +1140,6 @@ def ee_exam_subject_packet(
                 f"Document 2 :\n{document2}",
             ]
         )
-        if source_note.strip():
-            sections.append(f"Source note :\n{source_note.strip()}")
     return "\n\n".join(sections)
 
 
@@ -2522,7 +2519,6 @@ class EeTacheThreeCombinaison:
     document2_missing: bool
     documents_identical: bool
     document1_invalid: bool
-    source_note: str = ""
 
     @property
     def has_usable_documents(self) -> bool:
@@ -2531,18 +2527,6 @@ class EeTacheThreeCombinaison:
         return bool(
             first and second and first != second
             and not (self.document1_invalid or self.document2_missing or self.documents_identical)
-        )
-
-    @property
-    def has_source_issue(self) -> bool:
-        return any(
-            (
-                self.title_missing,
-                self.document2_missing,
-                self.documents_identical,
-                self.document1_invalid,
-                self.source_note,
-            )
         )
 
 
@@ -2695,12 +2679,6 @@ def load_ee_tache_three_months(
             document2 = (subject.get("document2") or "").strip()
             if not document1 or not document2 or document1 == document2:
                 raise ValueError(f"{content_key}: expected two distinct practice documents")
-            source_note = (subject.get("source_note") or "").strip()
-            if not source_note and any(
-                flags.get(key)
-                for key in ("document2_missing", "documents_identical", "document1_invalid")
-            ):
-                raise ValueError(f"{content_key}: a replacement document needs a source note")
             combinaisons.append(
                 EeTacheThreeCombinaison(
                     content_key=content_key,
@@ -2716,7 +2694,6 @@ def load_ee_tache_three_months(
                     document2_missing=bool(flags.get("document2_missing")),
                     documents_identical=bool(flags.get("documents_identical")),
                     document1_invalid=bool(flags.get("document1_invalid")),
-                    source_note=source_note,
                 )
             )
         months.append(

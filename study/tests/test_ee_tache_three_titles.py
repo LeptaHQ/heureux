@@ -33,7 +33,7 @@ from .test_ee_tache_three_memory_translations import AnnotationRootText
 
 
 SOURCE_TITLE_DIGEST = (
-    "5b312d686013812d11ccf17b244ecd4a4ad89d13a1bc8679b8bc7fc8969c2f6f"
+    "3711a94be5902bd16959edf7562a7339db6479a0994bce397295cbfe61d0e518"
 )
 
 
@@ -275,7 +275,8 @@ class EeTacheThreeTitlePageTests(TestCase):
                 ) if part)
                 self.assertEqual(self.copied_answer(page), expected)
                 self.assertContains(page, f"Total : {content._ee_word_count(expected)} mots")
-                self.assertNotContains(page, self.prompt.response.reformulation)
+                self.assertNotIn(self.prompt.response.reformulation, self.copied_answer(page))
+                self.assertNotIn(self.prompt.response.reformulation, self.annotation_text(page))
                 if heading:
                     self.assertContains(page, "Mon titre &lt;personnel&gt;")
                 else:

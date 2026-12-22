@@ -2633,6 +2633,33 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             2,
         )
 
+    def test_ee3_model_preview_preserves_draft_and_restores_only_on_confirmation(self):
+        self._import_ee_tache_three_content()
+        prompt = Prompt.objects.get(content_key="ee-tache3:mai:combinaison-4")
+        self.page.goto(self.live_server_url + prompt_detail_url(prompt))
+        self.page.locator("[data-response-edit]").click()
+        title = self.page.locator("[name='reformulation']")
+        title.fill("Mon titre")
+        preview = self.page.get_by_role("button", name="Voir la réponse modèle")
+        preview.click()
+        dialog = self.page.locator("#ee3-model")
+        expect(dialog).to_contain_text(prompt.model_content["position"])
+        dialog.locator("[data-dialog-close]").click()
+        expect(title).to_have_value("Mon titre")
+        self.page.get_by_role("button", name="Enregistrer ma réponse").click()
+        heading = self.page.locator(".ee-response-card__head h2")
+        expect(heading).to_have_text("Mon titre")
+        preview.click()
+        restore = dialog.get_by_role("button", name="Rétablir le modèle")
+        restore.click()
+        self.page.locator("[data-confirm-cancel]").click()
+        expect(dialog).to_be_visible()
+        expect(heading).to_have_text("Mon titre")
+        restore.click()
+        self.page.locator("[data-confirm-accept]").click()
+        expect(heading).to_have_text(prompt.model_content["reformulation"])
+        expect(preview).to_have_count(0)
+
     def test_ee3_memory_bookmarks_open_the_single_formulations_feature(self):
         self._import_ee_tache_three_content()
         paths = [reverse("study:task_memories", args=["ee", "tache-3"])] + [

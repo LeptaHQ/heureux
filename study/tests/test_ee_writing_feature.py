@@ -376,7 +376,7 @@ class EeTacheThreeUnifiedResponseTests(SimpleTestCase):
         )
         self.assertTrue(invalid.document1_invalid)
         self.assertIn("les élèves comparent moins les marques", invalid.document1)
-        self.assertIn("hors sujet", invalid.source_note)
+        self.assertFalse(invalid.has_usable_documents)
 
 
 

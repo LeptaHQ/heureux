@@ -6,7 +6,7 @@ Ce dossier regroupe les **sujets sources** et l'ensemble des **réponses modèle
 
 ## Contenu
 
-**Questions et documents d’entraînement (adaptations signalées)**
+**Questions et documents d’entraînement**
 - `sujets-documents-2025.md` — document lisible : tous les sujets, mois par mois.
 - `sujets-documents-2025.json` — index structuré complet (tous les mois).
 - `subjects/<mois>.json` — un fichier par mois (même convention que `tache_2/subjects/`).
@@ -89,15 +89,17 @@ L’argument 2 ou la nuance peut manquer, pas les deux. Un exemple concret suffi
 Pour l’autre raison, expliquer pourquoi elle compte ou ce qu’elle change dans la
 vie quotidienne.
 
-La condition posée dès le départ (« à condition que chacun puisse les faire seul »)
+La condition posée dès le départ (« à condition que les élèves puissent les faire
+seuls en quelques minutes »)
 appelle le subjonctif. La nuance y revient et montre ce qui se passe quand cette
 condition n’est pas remplie. Elle ne doit pas chercher un défaut à l’exemple.
 
 Pour les devoirs à la maison, par exemple, les documents de mars invitent à
 parler de **révision et de repos** : quinze minutes suffisent, car un enfant est
 fatigué après l’école. En juillet, la question porte sur **l’autonomie et
-l’égalité des chances** : les devoirs doivent pouvoir se faire seul, car certains
-parents peuvent aider et d’autres rentrent tard. La fiche
+l’égalité des chances** : l’élève peut vérifier seul la conjugaison d’un verbe
+dans son cahier. En revanche, si l’exercice demande l’aide d’un adulte, certains
+élèves doivent attendre le lendemain. Mieux vaut donc le faire en classe. La fiche
 `concession-limite-concrete` cite le deuxième argument avec son appui, la nuance
 et la conclusion pour rendre ce lien visible dans les deux langues.
 
@@ -201,27 +203,28 @@ Leurs positions peuvent être opposées, complémentaires ou nuancées. Le champ
 `opinion` (pour/contre) de la source, peu fiable, n'est pas repris : la relation
 entre les textes ressort de leur contenu.
 
-## Notes sur la source (`flags` et `source_note`)
+## Sources des documents d’entraînement
 
-Les indicateurs `flags` décrivent la publication d’origine. Les adaptations
-d’entraînement ne sont pas des transcriptions officielles. Pour chaque texte
-complété ou corrigé, `source_note` en précise l’origine dans le sujet et sa
-copie ; les liens figurent dans `sujets-documents-2025.md`. La note ne fait
-pas partie de la réponse. Une simulation enregistre la note avec ses deux
-documents, sans modifier les séances antérieures.
+Les indicateurs `flags` décrivent la publication d’origine. Les références
+éditoriales restent ici, hors des sujets, des copies et des simulations.
 
 - **Titre absent** (documents présents) : Avril — Combinaisons 9, 11, 12, 13. Un
   `deduced_theme` est fourni, déduit des documents (éditorial), signalé comme tel.
 - **Deuxième document absent** : juin C2 et C3, textes adaptés d’après
-  TCF Canada Formation sur la colocation et l’aide aux personnes sans abri.
+  [TCF Canada Formation](https://tcfcanadaformation.com/preparation/expression-ecrite/sujets/2025/juin)
+  sur la colocation et l’aide aux personnes sans abri.
 - **Documents identiques** : mai C3-bis, second texte sur les jeux vidéo
-  adapté d’après TCF CAD.
+  adapté d’après [TCF CAD](https://tcfcad.com/sujets-ecrite/juin-2026).
 - **Premier document hors sujet** : décembre C10, consigne de Tâche 2
-  remplacée par un témoignage sur l’uniforme d’après Formation TCF Canada.
+  remplacée par un témoignage sur l’uniforme d’après
+  [Formation TCF Canada](https://formationtcfcanada.com/sujets-tcf-canada/juillet-2026/ee-juillet-2026-c4-t3).
 - Ces quatre sujets restent exclus des simulations chronométrées. Les
-  **134 autres publications** restent admissibles. Parmi elles, mai C1 et
-  décembre C16 comportent des passages complétés d’après TCFCA, mai C6
-  corrige « moins gras » et décembre C15 développe des notes incomplètes
+  **134 autres publications** restent admissibles. Parmi elles,
+  [mai C1](https://www.tcfca.com/se-preparer/sujets/expression-ecrite-tache-3-les-jeux-video-benefiques-ou-nefastes-pour-les-jeunes/)
+  et [décembre C16](https://www.tcfca.com/se-preparer/sujets/expression-ecrite-tache-3-le-grossissement-des-villes/)
+  comportent des passages complétés d’après TCFCA,
+  [mai C6](https://tcfcanadaformation.com/preparation/expression-ecrite/sujets/2025/mai)
+  corrige « moins gras » et [décembre C15](https://formationtcfcanada.com/sujets-tcf-canada/janvier-2026/ee-janvier-2026-c12-t3) développe des notes incomplètes
   sur la vie chez les parents à l’âge adulte.
 - **Numéro de combinaison dupliqué** : Mai publie **deux** panneaux « Combinaison 3 ».
   Le second reçoit le suffixe `-bis` (`ee-tache3:mai:combinaison-3-bis`) pour rester

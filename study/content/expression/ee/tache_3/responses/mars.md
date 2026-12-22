@@ -84,11 +84,11 @@ Pour ma part, je trouve utile de fabriquer certains produits soi-même, à condi
 
 Les deux documents abordent les écoles privées et publiques. Le premier explique le succès du privé par sa réputation, son encadrement et ses classes socialement homogènes. En revanche, le second dénonce des frais qui excluent les familles défavorisées, limitent la mixité sociale et reproduisent les inégalités.
 
-**Partie 2 — Point de vue personnel (110 mots)**
+**Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, je choisirais l’école publique, à condition que chaque élève y reçoive l’aide dont il a besoin. Tout d’abord, elle est gratuite et ouverte à tous. Une famille modeste peut donc y inscrire ses enfants sans payer de frais. De plus, les élèves y rencontrent des camarades de milieux différents. Par exemple, en préparant un exposé avec un camarade qui n’a pas d’ordinateur, on comprend que tout le monde n’a pas les mêmes moyens. Cependant, avec trente-cinq élèves par classe, un professeur a du mal à aider chacun. En conclusion, je défendrais l’école publique, mais avec des classes moins nombreuses, pour que tous les élèves soient bien suivis.
+Pour ma part, je choisirais l’école publique, à condition qu’elle propose un soutien aux élèves en difficulté. Tout d’abord, contrairement à l’école privée, elle ne demande pas de frais de scolarité. Par exemple, les parents peuvent consacrer l’argent économisé aux activités sportives de leurs enfants. De plus, l’école publique réunit des enfants de milieux différents. En travaillant sur les mêmes projets, ils apprennent à se connaître. Cependant, je comprends les parents qui préfèrent le privé. Ils veulent surtout que leur enfant soit bien suivi. En conclusion, je chercherais une école publique qui offre du soutien en petits groupes pour que chaque élève puisse poser ses questions.
 
-**Total : 165 mots (titre compris)**
+**Total : 161 mots (titre compris)**
 
 ---
 
@@ -102,11 +102,11 @@ Pour ma part, je choisirais l’école publique, à condition que chaque élève
 
 Les deux documents abordent les devoirs à la maison. Le premier estime qu’ils développent l’autonomie et renforcent le lien familial, mais qu’ils devraient être limités à quinze minutes par soir. En revanche, le second souligne qu’ils peuvent provoquer du stress et de la fatigue et renforcer les inégalités entre les élèves. Il considère que l’autonomie s’acquiert plutôt à l’école.
 
-**Partie 2 — Point de vue personnel (106 mots)**
+**Partie 2 — Point de vue personnel (107 mots)**
 
-Pour ma part, je suis favorable aux devoirs à la maison, à condition qu’ils ne durent pas plus de quinze minutes. Tout d’abord, une courte révision aide à retenir la leçon. Par exemple, un enfant peut relire trois mots difficiles, fermer son cahier et les écrire de mémoire. De plus, l’enfant devient plus autonome, car il travaille sans l’aide de ses parents. Cependant, après une longue journée d’école, un enfant est fatigué. Si les devoirs durent une heure, il s’énerve et il n’a plus le temps de jouer. En conclusion, je donnerais une courte révision chaque soir et je garderais les exercices nouveaux pour la classe.
+Pour ma part, je suis favorable aux devoirs à la maison, à condition qu’ils ne durent pas plus de quinze minutes. Tout d’abord, une courte révision aide à retenir la leçon. Par exemple, un enfant peut relire trois mots difficiles, fermer son cahier et les écrire de mémoire. De plus, l’enfant gagne en autonomie, car il apprend à vérifier son travail sans attendre ses parents. Cependant, après une longue journée d’école, un enfant est fatigué. Si les devoirs durent une heure, il a du mal à se concentrer. En conclusion, je donnerais une courte révision à la maison et je garderais les exercices nouveaux pour la classe.
 
-**Total : 174 mots (titre compris)**
+**Total : 175 mots (titre compris)**
 
 ---
 
@@ -122,7 +122,7 @@ Les deux documents abordent l’usage des technologies à l’école. Le premier
 
 **Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je suis favorable aux outils numériques à l’école, à condition que les élèves puissent aussi échanger avec leur professeur. Tout d’abord, ils permettent à chacun d’avancer à son rythme. Par exemple, pendant une dictée sur tablette, un élève peut réécouter une phrase sans faire attendre les autres. De plus, ils préparent les élèves à leur futur métier. Savoir utiliser Excel est utile dans un bureau. Cependant, une tablette ne voit pas qu’un élève est perdu. S’il travaille toujours seul devant son écran, personne ne lui explique ses erreurs. En conclusion, j’utiliserais les tablettes pour certains exercices, mais le professeur expliquerait toujours la leçon à toute la classe.
+Pour ma part, je suis favorable aux outils numériques à l’école, à condition que les élèves puissent aussi échanger avec leur professeur. Tout d’abord, ils permettent à chacun d’avancer à son rythme. Par exemple, pendant une dictée sur tablette, un élève peut réécouter une phrase au casque sans faire attendre les autres. De plus, ces outils encouragent la créativité. Pour présenter un roman, les élèves peuvent filmer une interview imaginaire du personnage principal. Cependant, si les élèves passent tout le cours devant un écran, ils ont moins de temps pour poser des questions. En conclusion, le numérique a sa place à l’école quand il complète les échanges avec le professeur.
 
 **Total : 176 mots (titre compris)**
 
@@ -194,7 +194,7 @@ Les deux documents abordent les distributeurs de boissons à l’école. Le prem
 
 **Partie 2 — Point de vue personnel (108 mots)**
 
-Pour ma part, je suis favorable aux distributeurs de boissons au lycée, à condition que les élèves puissent y acheter de l’eau et des boissons peu sucrées à des prix abordables. Tout d’abord, ils sont pratiques. Par exemple, un élève peut acheter une bouteille d’eau après le sport, même si la cafétéria est fermée. De plus, ils rapportent de l’argent au lycée. Avec cet argent, il peut réparer la salle de sport. Cependant, si l’eau coûte plus cher que le soda, beaucoup d’élèves choisiront le soda. Or, trop de sucre peut favoriser le diabète. En conclusion, j’installerais des distributeurs sans sodas et je vendrais l’eau à petit prix.
+Pour ma part, je suis favorable aux distributeurs de boissons au lycée, à condition que les élèves puissent y acheter de l’eau et des boissons peu sucrées à des prix abordables. Tout d’abord, ils font gagner du temps. Par exemple, entre deux cours, un élève peut acheter de l’eau sans faire la queue à la cafétéria. De plus, une partie des recettes pourrait financer du matériel scolaire, comme des calculatrices à prêter aux élèves. Cependant, si l’eau coûte plus cher que le soda, on encourage les élèves à choisir la boisson la plus sucrée. En conclusion, je choisirais des distributeurs sans sodas, avec de l’eau à petit prix.
 
 **Total : 162 mots (titre compris)**
 

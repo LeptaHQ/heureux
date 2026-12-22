@@ -1,7 +1,6 @@
 {% if documents %}
   <details class="ee1-source-documents"{% if expanded %} open{% endif %}>
     <summary>Documents sources</summary>
-    {% if source_note %}<p class="muted">{{ source_note }}</p>{% endif %}
     <div class="ee-source-docs" lang="fr">
       {% for document in documents %}
         <article class="ee-source-doc">

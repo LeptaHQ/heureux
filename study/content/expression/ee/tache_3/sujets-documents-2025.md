@@ -744,8 +744,6 @@ Récemment, j’ai pris la décision de ne plus voyager avec les compagnies aér
 
 **Sujet :** Les jeux vidéo sont-ils bénéfiques pour les enfants ?
 
-> [Fin du document 2 adaptée pour l’entraînement d’après TCFCA.](https://www.tcfca.com/se-preparer/sujets/expression-ecrite-tache-3-les-jeux-video-benefiques-ou-nefastes-pour-les-jeunes/)
-
 **Document 1**
 
 Les enfants, jusqu’à l’âge de l’adolescence, jouent d’une manière régulière aux jeux vidéo et à force, ils peuvent développer des pensées négatives et des comportements agressifs. En effet, une étude récente, menée sur des enfants âgés de 9 à 18 ans jouant fréquemment aux jeux vidéo, a révélé que le fait de jouer à des jeux de violence augmente considérablement un comportement agressif. Et selon Diego Gentil, ce phénomène est inévitable, quel que soit le degré de vigilance des parents !
@@ -788,8 +786,6 @@ Certaines personnes ont décidé d’arrêter de travailler pour changer de mode
 
 **Sujet :** Jeux vidéo : quand faut-il s’inquiéter ?
 
-> [Document 2 adapté pour l’entraînement d’après TCF CAD (juin 2026, série 13). La publication de mai répétait le document 1.](https://tcfcad.com/sujets-ecrite/juin-2026)
-
 **Document 1**
 
 Les jeux vidéo, sur console ou sur ordinateur, chez soi ou en salle, seul, avec des amis ou en ligne avec des inconnus, peuvent provoquer une dépendance chez certaines personnes. On parle d’addiction quand le jeu vidéo devient le principal (ou l’unique) centre d’intérêt, à la place d’autres activités (relationnelle, professionnelle, scolaire, loisirs, sport…). Cette dépendance est particulièrement préoccupante lors de l’adolescence, période importante où les jeux vidéo peuvent avoir un impact négatif sur les résultats scolaires.
@@ -831,8 +827,6 @@ D'après les conclusions d'une étude scientifique, une alimentation végétarie
 ### Mai 2025 — Combinaison 6
 
 **Sujet :** Faut-il manger moins de viande ?
-
-> [Coquille du document 1 corrigée d’après TCF Canada Formation (mai 2025).](https://tcfcanadaformation.com/preparation/expression-ecrite/sujets/2025/mai)
 
 **Document 1**
 
@@ -880,8 +874,6 @@ La question de la photo sur le CV divise les employeurs. Pour certains, la photo
 
 **Sujet :** À quelles conditions la colocation entre adultes est-elle avantageuse ?
 
-> [Le document 2 manquait dans la source. Cette version d’entraînement est adaptée de TCF Canada Formation (juin 2025, série 2).](https://tcfcanadaformation.com/preparation/expression-ecrite/sujets/2025/juin)
-
 **Document 1**
 
 Vivre avec d’autres personnes demande d’avoir une bonne entente et de respecter certaines règles. Il n’est pas toujours possible d’écouter sa musique préférée à volume élevé, d’inviter tous ses amis pour faire la fête ou de laisser de la vaisselle sale dans la cuisine. Chaque individu a des habitudes susceptibles d’irriter les autres. C’est pourquoi il est essentiel d’établir des règles de vie en communauté et de les respecter mutuellement. Il est important de communiquer avec ses colocataires chaque fois qu’un problème survient. L’organisation et la discussion sont les clés d’une colocation réussie.
@@ -895,8 +887,6 @@ Avec mon salaire, je ne pourrais louer qu’un petit studio. En partageant le lo
 ### Juin 2025 — Combinaison 3
 
 **Sujet :** Les dons en hiver suffisent-ils pour aider les personnes sans abri ?
-
-> [Le document 2 manquait dans la source. Cette version d’entraînement est adaptée de TCF Canada Formation (juin 2025, série 1).](https://tcfcanadaformation.com/preparation/expression-ecrite/sujets/2025/juin)
 
 **Document 1**
 
@@ -1888,8 +1878,6 @@ Les enfants grandissent très vite et les vêtements sont portés pendant une co
 
 **Sujet :** Faut-il imposer l’uniforme dans les écoles du Québec ?
 
-> [Document 1 reconstitué pour l’entraînement d’après Formation TCF Canada (juillet 2026, série 4). Le texte publié en décembre était hors sujet.](https://formationtcfcanada.com/sujets-tcf-canada/juillet-2026/ee-juillet-2026-c4-t3)
-
 **Document 1**
 
 Je suis pour l’uniforme à l’école. Le matin, les enfants savent déjà ce qu’ils vont mettre et les parents ne perdent plus de temps à discuter du choix des vêtements. Surtout, quand toute la classe porte la même tenue, les élèves comparent moins les marques. Les familles qui ne peuvent pas acheter le dernier pantalon à la mode ont une dépense de moins à prévoir.
@@ -1960,8 +1948,6 @@ Les enfants sont fascinés par la télévision et beaucoup de parents laissent l
 
 **Sujet :** Vivre chez ses parents à l’âge adulte : une bonne idée ?
 
-> [Documents reformulés pour l’entraînement à partir des notes incomplètes de décembre et de la série 12 de Formation TCF Canada (janvier 2026).](https://formationtcfcanada.com/sujets-tcf-canada/janvier-2026/ee-janvier-2026-c12-t3)
-
 **Document 1**
 
 Pendant mes études, rester chez mes parents m’a permis de mettre de l’argent de côté. Si j’avais dû louer une chambre et payer tous mes repas, je n’aurais rien pu économiser pour mes projets. J’apprécie aussi le confort de la maison. Après une journée de cours, je retrouve ma famille autour d’un bon repas et je peux parler de ce qui me préoccupe.
@@ -1975,8 +1961,6 @@ J’ai 25 ans et je suis retourné vivre chez mes parents après avoir perdu mon
 ### Décembre 2025 — Combinaison 16
 
 **Sujet :** La croissance des villes menace-t-elle l’environnement ?
-
-> [Passage incomplet du document 1 reformulé d’après TCFCA.](https://www.tcfca.com/se-preparer/sujets/expression-ecrite-tache-3-le-grossissement-des-villes/)
 
 **Document 1**
 

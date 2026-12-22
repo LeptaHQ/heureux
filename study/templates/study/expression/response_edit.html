@@ -16,7 +16,9 @@
       {% endif %}
     </p>
   </div>
-  <a class="btn" href="{{ detail_url }}">Retour à la fiche</a>
+  <a class="icon-button" href="{{ detail_url }}" aria-label="Retour à la fiche" title="Retour à la fiche">
+    {% include "study/shared/partials/ui_icon.html" with name="arrow-left" only %}
+  </a>
 </div>
 
 <section class="card card--pad response-edit__prompt" aria-labelledby="immutable-prompt">
@@ -135,14 +137,19 @@
     {% endif %}
   {% endif %}
 
-  <div class="response-edit__actions">
-    <a class="btn" href="{{ detail_url }}">Annuler</a>
-    <button class="btn btn--primary" type="submit" name="action" value="save">
-      {% if is_tache_two %}Enregistrer mes questions et ma note{% elif single_response_eo3 %}Enregistrer la réponse{% elif is_writing_tache_three %}Enregistrer ma réponse{% else %}Enregistrer ma version{% endif %}
+  <div class="response-edit__actions response-edit__actions--compact">
+    {% if ee_model_preview %}{% include "study/expression/ee/tache_3/partials/model_preview_button.html" %}{% endif %}
+    <a class="btn btn--icon" href="{{ detail_url }}" aria-label="Annuler" title="Annuler">
+      {% include "study/shared/partials/ui_icon.html" with name="x" icon_class="btn__icon" only %}
+    </a>
+    <button class="btn btn--primary btn--icon" type="submit" name="action" value="save" title="Enregistrer">
+      {% include "study/shared/partials/ui_icon.html" with name="save" icon_class="btn__icon" only %}
+      <span class="sr-only">{% if is_tache_two %}Enregistrer mes questions et ma note{% elif single_response_eo3 %}Enregistrer la réponse{% elif is_writing_tache_three %}Enregistrer ma réponse{% else %}Enregistrer ma version{% endif %}</span>
     </button>
   </div>
 </form>
 
+{% if ee_model_preview %}{% include "study/expression/ee/tache_3/partials/model_preview.html" %}{% endif %}
 {% if has_personal_response and not is_writing_tache_three %}
   <section class="card card--pad danger-zone response-edit__reset">
     <h2 class="mt-0">{% if is_tache_two %}Revenir aux questions d'origine{% else %}Rétablir le texte modèle{% endif %}</h2>

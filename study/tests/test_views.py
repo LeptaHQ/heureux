@@ -1545,10 +1545,22 @@ class EeTacheThreePageTests(TestCase):
             hidden_legacy.source_key,
             f"response:{prompt.response.content_key}",
         )
-        rejected_reset = self.client.post(edit_url, {"action": "reset"})
-        self.assertEqual(rejected_reset.status_code, 400)
+        self.assertContains(personalized, 'data-dialog-open="ee3-model"', count=1)
+        self.assertContains(self.client.get(edit_url), 'data-dialog-open="ee3-model"', count=1)
+        preview = alias_detail.context["ee_model_preview"]["response_content"]
+        self.assertEqual(preview.position, alias.model_content["position"])
+        self.assertEqual(
+            alias_detail.context["ee_response_copy_text"],
+            personalized.context["ee_response_copy_text"],
+        )
+        reset = self.client.post(edit_url + "?deduplicate=0", {"action": "reset"})
+        self.assertRedirects(reset, detail_url + "?reset=1&deduplicate=0")
         personal.refresh_from_db()
-        self.assertTrue(personal.is_active)
+        self.assertFalse(personal.is_active)
+        self.assertEqual(personal.reformulation, edited_payload["reformulation"])
+        restored = self.client.get(prompt_detail_url(alias))
+        self.assertEqual(restored.context["response_content"], preview)
+        self.assertNotContains(restored, 'data-dialog-open="ee3-model"')
 
     def test_written_response_trims_parts_and_total_to_official_maxima(self):
         prompt = self._first_prompt()
@@ -2218,43 +2230,18 @@ class EeTacheThreePageTests(TestCase):
         self.assertNotContains(month_page, "Combinaison")
         self.assertNotContains(detail, "Combinaison")
 
-    def test_subject_copy_includes_the_adapted_documents_and_the_source_note(self):
-        sources = [
-            source
-            for month in self.months
-            for source in month.combinaisons
-        ]
-        adapted = [source for source in sources if source.source_note]
-        self.assertEqual(len(adapted), 8)
-        for source in adapted:
-            prompt = Prompt.objects.get(content_key=source.content_key)
-            with self.subTest(content_key=source.content_key):
-                response = self.client.get(prompt_detail_url(prompt))
-
-                self.assertEqual(response.status_code, 200)
-                self.assertContains(response, source.source_note)
-                copied = response.context["ee_subject_copy_text"]
-                self.assertIn(source.document1, copied)
-                self.assertIn(source.document2, copied)
-                self.assertIn(f"Source note :\n{source.source_note}", copied)
-                self.assertNotIn(source.source_note, response.context["ee_response_copy_text"])
-
-        title_only = next(
-            source
-            for source in sources
-            if (
-                source.title_missing
-                and not source.document1_invalid
-                and not source.document2_missing
-                and not source.documents_identical
-            )
-        )
-        prompt = Prompt.objects.get(content_key=title_only.content_key)
-        response = self.client.get(prompt_detail_url(prompt))
-        self.assertNotIn(
-            "Source note :",
-            response.context["ee_subject_copy_text"],
-        )
+    def test_subject_copy_ends_with_both_practice_documents_without_editorial_notes(self):
+        for month in self.months:
+            for source in month.combinaisons:
+                if source.has_usable_documents:
+                    continue
+                with self.subTest(content_key=source.content_key):
+                    prompt = Prompt.objects.get(content_key=source.content_key)
+                    response = self.client.get(prompt_detail_url(prompt))
+                    copied = response.context["ee_subject_copy_text"]
+                    self.assertTrue(copied.endswith(
+                        f"Document 1 :\n{source.document1}\n\nDocument 2 :\n{source.document2}"
+                    ))
 
     def test_family_page_redirects_to_its_theme(self):
         prompt = self._first_prompt()
@@ -2311,13 +2298,13 @@ class EeTacheThreePageTests(TestCase):
             fetch_redirect_response=False,
         )
 
-    def test_reconstructed_uniform_document_is_labelled_and_not_used_in_a_simulation(self):
+    def test_uniform_practice_documents_have_no_editorial_notice_or_simulation(self):
         prompt = Prompt.objects.get(
             content_key="ee-tache3:decembre:combinaison-10"
         )
         response = self.client.get(prompt_detail_url(prompt))
 
-        self.assertContains(response, "Document 1 reconstitué pour l’entraînement")
+        self.assertNotContains(response, "reconstitué pour l’entraînement")
         self.assertNotContains(
             response,
             "Vous avez étudié dans une université à l'étranger pendant six mois",
@@ -2329,7 +2316,8 @@ class EeTacheThreePageTests(TestCase):
             "study:offline_theme", args=["ee", self.task.slug, prompt.theme.slug],
         )).json()
         item = next(item for item in pack["items"] if item["url"] == prompt_detail_url(prompt))
-        self.assertIn(response.context["ee_source_note"], item["html"])
+        self.assertNotIn("reconstitué pour l’entraînement", item["html"])
+        self.assertIn("les élèves comparent moins les marques", item["html"])
 
     def test_removed_practice_and_legacy_memory_routes(self):
         overview = self.client.get(

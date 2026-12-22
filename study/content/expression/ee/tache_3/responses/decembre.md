@@ -174,11 +174,11 @@ Pour ma part, j’achèterais parfois un vêtement de marque à mon enfant, à c
 
 Les deux documents abordent le port de l’uniforme scolaire au Québec. Le premier estime qu’une tenue commune réduit la pression des marques et facilite la préparation du matin. En revanche, le second rapporte que des adolescents trouvent l’uniforme trop chaud, peu confortable et incompatible avec l’expression de leur personnalité.
 
-**Partie 2 — Point de vue personnel (108 mots)**
+**Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, je suis contre l’uniforme obligatoire dans les écoles du Québec. Tout d’abord, il n’est pas toujours confortable. Par exemple, quand il fait trente degrés en juin, un élève est mieux en tee-shirt que dans une chemise à manches longues. De plus, les adolescents ont besoin d’exprimer leur personnalité. Une élève passionnée de musique aime porter le tee-shirt de son groupe préféré. Cependant, cette liberté peut aussi créer des inégalités. Quand les élèves comparent leurs marques, ceux dont les parents ont moins d’argent risquent de se sentir exclus. En conclusion, je laisserais les élèves choisir leurs vêtements, mais j’interdirais les marques visibles pour limiter ces comparaisons.
+Pour ma part, je suis contre l’uniforme obligatoire dans les écoles du Québec. Tout d’abord, une tenue imposée n’est pas toujours confortable. Par exemple, en juin, quand il fait chaud, un élève peut se sentir mieux en short qu’en pantalon d’uniforme. De plus, les vêtements permettent aux jeunes d’exprimer leurs goûts. Le tee-shirt d’un groupe de musique peut même lancer une conversation entre deux élèves. Cependant, quand les élèves comparent les marques, ceux qui n’ont pas les moyens de se les offrir risquent de se sentir exclus. En conclusion, je laisserais les élèves choisir leur tenue, mais je leur demanderais d’éviter les grands logos de marques.
 
-**Total : 164 mots (titre compris)**
+**Total : 162 mots (titre compris)**
 
 ---
 
@@ -212,7 +212,7 @@ Les deux documents abordent les nouvelles technologies à l’école. Le premier
 
 **Partie 2 — Point de vue personnel (110 mots)**
 
-Pour ma part, je suis favorable aux outils numériques à l’école, à condition que les élèves puissent aussi échanger avec leur professeur. Tout d’abord, ils permettent à chacun d’avancer à son rythme. Par exemple, pendant une dictée sur tablette, un élève peut réécouter une phrase sans faire attendre les autres. De plus, ils préparent les élèves à leur futur métier. Savoir utiliser Excel est utile dans un bureau. Cependant, une tablette ne voit pas qu’un élève est perdu. S’il travaille toujours seul devant son écran, personne ne lui explique ses erreurs. En conclusion, j’utiliserais les tablettes pour certains exercices, mais le professeur expliquerait toujours la leçon à toute la classe.
+Pour ma part, je suis favorable aux outils numériques à l’école, à condition que les élèves puissent aussi échanger avec leur professeur. Tout d’abord, ils permettent à chacun d’avancer à son rythme. Par exemple, pendant une dictée sur tablette, un élève peut réécouter une phrase au casque sans faire attendre les autres. De plus, ces outils encouragent la créativité. Pour présenter un roman, les élèves peuvent filmer une interview imaginaire du personnage principal. Cependant, si les élèves passent tout le cours devant un écran, ils ont moins de temps pour poser des questions. En conclusion, le numérique a sa place à l’école quand il complète les échanges avec le professeur.
 
 **Total : 170 mots (titre compris)**
 

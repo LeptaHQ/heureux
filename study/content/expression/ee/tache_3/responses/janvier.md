@@ -14,7 +14,7 @@ Les deux documents abordent l’installation de distributeurs automatiques dans 
 
 **Partie 2 — Point de vue personnel (108 mots)**
 
-Pour ma part, je suis favorable aux distributeurs de boissons au lycée, à condition que les élèves puissent y acheter de l’eau et des boissons peu sucrées à des prix abordables. Tout d’abord, ils sont pratiques. Par exemple, un élève peut acheter une bouteille d’eau après le sport, même si la cafétéria est fermée. De plus, ils rapportent de l’argent au lycée. Avec cet argent, il peut réparer la salle de sport. Cependant, si l’eau coûte plus cher que le soda, beaucoup d’élèves choisiront le soda. Or, trop de sucre peut favoriser le diabète. En conclusion, j’installerais des distributeurs sans sodas et je vendrais l’eau à petit prix.
+Pour ma part, je suis favorable aux distributeurs de boissons au lycée, à condition que les élèves puissent y acheter de l’eau et des boissons peu sucrées à des prix abordables. Tout d’abord, ils font gagner du temps. Par exemple, entre deux cours, un élève peut acheter de l’eau sans faire la queue à la cafétéria. De plus, une partie des recettes pourrait financer du matériel scolaire, comme des calculatrices à prêter aux élèves. Cependant, si l’eau coûte plus cher que le soda, on encourage les élèves à choisir la boisson la plus sucrée. En conclusion, je choisirais des distributeurs sans sodas, avec de l’eau à petit prix.
 
 **Total : 159 mots (titre compris)**
 
@@ -88,7 +88,7 @@ Les deux documents abordent le choix entre le livre numérique et le livre papie
 
 Pour ma part, sans renoncer au livre papier, je choisirais le livre numérique pour la vie de tous les jours. Tout d’abord, il est pratique. Par exemple, je peux emporter dix romans en vacances sans alourdir mon sac. De plus, il facilite la lecture pour certaines personnes. Ma grand-mère, qui voit mal, peut agrandir les lettres et lire sans se fatiguer. Cependant, un livre papier garde une valeur que l’écran n’a pas. On peut l’offrir avec un petit mot à l’intérieur, pour qu’il devienne un beau souvenir. En conclusion, je lirais sur ma liseuse en voyage, mais j’achèterais en papier les livres que je veux offrir ou garder.
 
-**Total : 168 mots (titre compris)**
+**Total : 169 mots (titre compris)**
 
 ---
 

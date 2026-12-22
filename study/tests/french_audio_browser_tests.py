@@ -29,7 +29,7 @@ from . import factories
 from .browser_server import BrowserLiveServerThread
 from .test_french_audio import SETTINGS, listening_mp3, working_listening_recording
 from .test_eo3_audio import AUDIO, AUDIO_PIN, TIMING, timed_upstream, upstream
-from .test_saved_audio import saved_writing_take
+from .test_saved_audio import ee3_audio_prompt, saved_writing_take
 from .test_voice_previews import PUBLIC_CLIPS
 
 
@@ -1852,6 +1852,45 @@ class FrenchAudioBrowserTests(StaticLiveServerTestCase):
         self.page.set_viewport_size({"width": 930, "height": 1240})
         self.assertGreater(progress.bounding_box()["y"], answer.bounding_box()["y"])
         self.assertGreater(text.evaluate(font_size), original_size)
+
+    @override_settings(FRENCH_AUDIO_GENERATION_ENABLED=True, FRENCH_AUDIO_CHARACTER_BUDGET=10000)
+    @patch("study.audio.french.synthesize")
+    def test_ee3_reading_skips_documents_and_follows_the_title_and_both_parts(self, provider):
+        prompt = ee3_audio_prompt()
+        path = prompt_detail_url(prompt)
+        model = prompt.model_content
+        fields = [prompt.text, model["reformulation"], model["position"], model["position_claire"]]
+        text = "\n\n".join(fields)
+        starts = [index * 0.01 for index in range(len(text))]
+        provider.return_value = AUDIO, word_timings(text, list(text), starts, [t + 0.01 for t in starts])
+        player = self.client.get(path).context["ee3_audio"]
+        reply = self.client.post(player["prepare_url"], {
+            "pin": AUDIO_PIN, "confirm_cost": True,
+        }, content_type="application/json")
+        self.assertEqual(reply.status_code, 200, reply.content)
+        self.cached_audio(provider.call_args.args[0], 20)
+        self.page.goto(self.live_server_url + path)
+        answer = self.page.locator("#ee3-response-player-text")
+        expect(answer.locator("[data-read-aloud-text]")).to_have_attribute("data-read-aloud-value", text)
+        player = self.page.locator("#ee3-response-player")
+        player.locator("[data-eo3-toggle]").click()
+        self.page.wait_for_function("() => document.querySelector('#ee3-response-player audio').currentTime > 0")
+        audio = player.locator("audio")
+        for index, selector in enumerate((
+            "[data-eo3-read-prompt]", ".ee-response-card__head h2",
+            ".section-card--ee-synthese p", ".section-card--ee-point-de-vue p",
+        )):
+            with self.subTest(selector=selector):
+                time = starts[text.index(fields[index])] + 0.02
+                audio.evaluate("(a, t) => { a.pause(); a.currentTime = t; }", time)
+                self.page.wait_for_function("""selector => {
+                    const range = [...CSS.highlights.get('eo3-reading')][0];
+                    return range && document.querySelector(selector).contains(range.startContainer);
+                }""", arg=selector, timeout=3000)
+        self.page.locator("[data-eo3-series-toggle]").click()
+        self.page.wait_for_function("() => document.querySelector('[data-eo3-series-audio]').currentTime > 0")
+        expect(self.page.locator("[data-eo3-series-title]")).to_have_attribute("href", self.live_server_url + path)
+        provider.assert_called_once()
 
     def test_ee2_reader_follows_whole_sentences_across_formatting_and_seeks(self):
         task = factories.make_task(factories.make_part("ee"), "tache-2")

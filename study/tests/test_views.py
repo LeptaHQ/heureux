@@ -65,7 +65,6 @@ from study.navigation.routing import (
     subject_selection_url,
     theme_detail_url,
 )
-from study.notes.anchors import ee_tache_three_position_blocks
 
 from . import factories
 from .vocabulary_assertions import assert_vocabulary_lot_tables
@@ -1184,80 +1183,6 @@ class SmokeTests(TestCase):
 
 
 class EeTacheThreePageTests(TestCase):
-    def test_position_outline_preserves_connectors_and_full_answer_text(self):
-        text = (
-            "Pour ma part, je suis favorable à cette mesure. "
-            "Tout d’abord, elle répond à un besoin concret. "
-            "Par exemple, un élève pressé peut gagner du temps. "
-            "De plus, elle peut soutenir les projets scolaires. "
-            "Par exemple, les recettes peuvent financer des livres. "
-            "Cependant, les boissons sucrées ne doivent pas remplacer l’eau. "
-            "En conclusion, cette mesure est utile si elle reste encadrée."
-        )
-
-        blocks = ee_tache_three_position_blocks(text)
-
-        self.assertEqual(
-            [block["label"] for block in blocks],
-            [
-                "Position",
-                "Argument 1",
-                "Argument 2",
-                "Nuance",
-                "Conclusion",
-            ],
-        )
-        self.assertEqual(" ".join(block["text"] for block in blocks), text)
-        self.assertEqual(
-            [block["text"].split(",", 1)[0] for block in blocks],
-            ["Pour ma part", "Tout d’abord", "De plus", "Cependant", "En conclusion"],
-        )
-        self.assertEqual(
-            sum(block["text"].count("Par exemple,") for block in blocks),
-            2,
-        )
-
-    def test_personal_outline_preserves_line_breaks_without_inventing_a_nuance(self):
-        text = (
-            "Pour ma part, voici mon avis.\n\n"
-            "Tout d'abord, voici un argument.\n"
-            "Par exemple, voici un cas concret.\n"
-            "De plus, voici un second argument développé par sa conséquence.\n"
-            "En conclusion, voici mon bilan."
-        )
-        blocks = ee_tache_three_position_blocks(text)
-        self.assertEqual(
-            [block["label"] for block in blocks],
-            ["Position", "Argument 1", "Argument 2", "Conclusion"],
-        )
-        self.assertEqual("".join(block["text"] + block["separator"] for block in blocks), text)
-
-    def test_outline_accepts_one_developed_argument_followed_by_a_nuance(self):
-        text = (
-            "Pour ma part, voici mon avis. En effet, voici ma seule raison. "
-            "Par exemple, voici un cas concret. Cependant, voici une limite. "
-            "En conclusion, voici mon bilan."
-        )
-        blocks = ee_tache_three_position_blocks(text)
-        self.assertEqual(
-            [block["label"] for block in blocks],
-            ["Position", "Argument", "Nuance", "Conclusion"],
-        )
-        self.assertEqual("".join(block["text"] + block["separator"] for block in blocks), text)
-
-    def test_outline_keeps_an_explained_position_before_two_arguments(self):
-        text = (
-            "Pour ma part, voici mon avis. En effet, le sujet est important. "
-            "Tout d’abord, voici un argument. De plus, en voici un autre. "
-            "En conclusion, voici mon bilan."
-        )
-        blocks = ee_tache_three_position_blocks(text)
-        self.assertEqual(
-            [block["label"] for block in blocks],
-            ["Position", "Argument 1", "Argument 2", "Conclusion"],
-        )
-        self.assertIn("En effet,", blocks[0]["text"])
-
     @classmethod
     def setUpTestData(cls):
         command = Command()
@@ -1377,7 +1302,8 @@ class EeTacheThreePageTests(TestCase):
         pack = self.client.get(reverse("study:offline_theme", args=["ee", self.task.slug, prompt.theme.slug])).json()
         item = next(item for item in pack["items"] if item["url"] == detail_url)
         self.assertIn("Réponse modèle", item["html"])
-        self.assertIn('data-outline-label="Nuance"', item["html"])
+        self.assertNotIn("data-outline-label", item["html"])
+        self.assertInHTML(f'<p class="spine-text">{escape(prompt.response.position_claire)}</p>', item["html"])
 
     def test_reversed_documents_keep_their_own_synthesis_in_the_editor_and_offline(self):
         prompt = Prompt.objects.get(content_key="ee-tache3:mai:combinaison-4")
@@ -1463,7 +1389,7 @@ class EeTacheThreePageTests(TestCase):
         saved = self.client.post(edit_url, payload)
         self.assertRedirects(
             saved,
-            f"{detail_url}?saved=1",
+            detail_url,
             fetch_redirect_response=False,
         )
         personal = PersonalResponse.objects.get(
@@ -1477,7 +1403,8 @@ class EeTacheThreePageTests(TestCase):
         self.assertEqual(personal.nuance, "")
         self.assertEqual(personal.conclusion, "")
 
-        personalized = self.client.get(detail_url)
+        personalized = self.client.get(saved.url)
+        self.assertNotContains(personalized, "Réponse enregistrée.")
         personal_annotation_key = variant_annotation_key(
             prompt,
             personalized.context["response_content"],
@@ -1538,7 +1465,7 @@ class EeTacheThreePageTests(TestCase):
         }
         self.assertRedirects(
             self.client.post(edit_url, edited_payload),
-            detail_url + "?saved=1",
+            detail_url,
         )
         hidden_legacy.refresh_from_db()
         self.assertEqual(
@@ -1547,14 +1474,19 @@ class EeTacheThreePageTests(TestCase):
         )
         self.assertContains(personalized, 'data-dialog-open="ee3-model"', count=1)
         self.assertContains(self.client.get(edit_url), 'data-dialog-open="ee3-model"', count=1)
-        preview = alias_detail.context["ee_model_preview"]["response_content"]
+        preview = alias_detail.context["ee_model_preview"]
         self.assertEqual(preview.position, alias.model_content["position"])
+        self.assertNotContains(alias_detail, "data-outline-label")
+        self.assertContains(
+            alias_detail, f'<p class="spine-text">{escape(preview.position_claire)}</p>', html=True,
+        )
         self.assertEqual(
             alias_detail.context["ee_response_copy_text"],
             personalized.context["ee_response_copy_text"],
         )
-        reset = self.client.post(edit_url + "?deduplicate=0", {"action": "reset"})
-        self.assertRedirects(reset, detail_url + "?reset=1&deduplicate=0")
+        reset = self.client.post(edit_url + "?deduplicate=0", {"action": "reset"}, follow=True)
+        self.assertRedirects(reset, detail_url + "?deduplicate=0")
+        self.assertNotContains(reset, "La réponse d'origine est de nouveau utilisée.")
         personal.refresh_from_db()
         self.assertFalse(personal.is_active)
         self.assertEqual(personal.reformulation, edited_payload["reformulation"])
@@ -1802,7 +1734,7 @@ class EeTacheThreePageTests(TestCase):
                 "action": "save",
             })
 
-        self.assertRedirects(saved, f"{detail_url}?saved=1", fetch_redirect_response=False)
+        self.assertRedirects(saved, detail_url, fetch_redirect_response=False)
         self.assertEqual(matcher.call_count, 1)
         self.assertEqual(render_detail.call_count, 2)
         current = effective_response(prompt.response, self.user, prompt=prompt)

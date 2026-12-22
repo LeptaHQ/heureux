@@ -4,9 +4,11 @@
 
 {% block content %}
 {% include "study/expression/partials/task_nav.html" %}
-{% if personal_saved %}<div class="notice">{% if ee_response or single_response_eo3 %}Réponse enregistrée.{% else %}Votre version personnelle a été enregistrée et sera utilisée pendant les révisions.{% endif %}</div>{% endif %}
-{% if personal_reset %}<div class="notice">La réponse d'origine est de nouveau utilisée.</div>{% endif %}
-{% if not ee_response %}{% include "study/expression/partials/prompt_navigation.html" %}{% endif %}
+{% if not ee_response %}
+  {% if personal_saved %}<div class="notice">{% if single_response_eo3 %}Réponse enregistrée.{% else %}Votre version personnelle a été enregistrée et sera utilisée pendant les révisions.{% endif %}</div>{% endif %}
+  {% if personal_reset %}<div class="notice">La réponse d'origine est de nouveau utilisée.</div>{% endif %}
+  {% include "study/expression/partials/prompt_navigation.html" %}
+{% endif %}
 <div class="detail-head{% if ee_response %} detail-head--compact{% endif %}">
   {% if single_response_eo3 %}<div class="section-card__head">{% endif %}
   <p class="eyebrow">
@@ -42,10 +44,15 @@
 
 {% if eo3_audio %}{% if previous_prompt %}{% subject_url 'study:response_detail' previous_prompt.theme.task.part.slug previous_prompt.theme.task.slug previous_prompt.pk as eo3_previous_url %}{% endif %}{% if next_prompt %}{% subject_url 'study:response_detail' next_prompt.theme.task.part.slug next_prompt.theme.task.slug next_prompt.pk as eo3_next_url %}{% endif %}{% include "study/audio/partials/timed_player.html" with audio=eo3_audio player_id="eo3-response-player" previous_url=eo3_previous_url next_url=eo3_next_url only %}{% endif %}
 
-<div class="detail-grid"{% if ee_response %} style="--subject-accent: {{ task.color }};"{% endif %}>
+<div class="detail-grid"{% if ee_response %} style="--subject-accent: {{ task.color }};" data-ee2-audio-scope{% endif %}>
   <div class="answer-columns"{% if eo3_language %} data-eo3-language data-eo3-language-ready="{{ eo3_language.ready|yesno:'true,false' }}" data-eo3-language-total="{{ eo3_language.total }}" data-eo3-language-error="{{ eo3_language.error|yesno:'true,false' }}"{% if eo3_language.annotation_key %} data-annotation-english-source-key="{{ eo3_language.annotation_key }}"{% endif %} data-read-aloud-text data-read-aloud-value="{{ eo3_response_copy_text }}"{% endif %}{% if not ee_response %} data-annotation-root data-annotation-source-key="{% if oral_annotation_key %}{{ oral_annotation_key }}{% else %}response:{{ response.content_key }}{% endif %}"{% if oral_legacy_annotation_keys %} data-annotation-legacy-source-keys="{{ oral_legacy_annotation_keys }}"{% endif %}{% endif %}>
     {% if ee_response %}
-      {% include "study/expression/ee/partials/ee_subject_consigne.html" with title_id="ee-tache-three-subject-title" subject_text=selected_prompt.text subject_source_id="ee-tache-three-subject-content" simulation_url=ee3_simulation_url only %}
+      {% include "study/expression/ee/partials/ee_subject_consigne.html" with title_id="ee-tache-three-subject-title" subject_text=selected_prompt.text subject_source_id="ee-tache-three-subject-content" simulation_url=ee3_simulation_url timed=True only %}
+      {% if ee3_audio %}
+        {% if previous_prompt %}{% subject_url 'study:response_detail' part.slug task.slug previous_prompt.pk as previous_url %}{% endif %}
+        {% if next_prompt %}{% subject_url 'study:response_detail' part.slug task.slug next_prompt.pk as next_url %}{% endif %}
+        {% include "study/audio/partials/timed_player.html" with audio=ee3_audio player_id="ee3-response-player" previous_url=previous_url next_url=next_url only %}
+      {% endif %}
 
       {# Keep the nested response-card tags adjacent so historical annotation whitespace offsets remain unchanged. #}
       {% include "study/expression/ee/tache_3/partials/ee_tache_three_annotation_root.html" %}
@@ -118,7 +125,7 @@
   <div class="detail-side subject-hints-column">
   {% endif %}
   <aside class="detail-side" data-annotation-root data-annotation-source-key="subject-sidebar:{% if oral_annotation_key %}{{ selected_prompt.content_key }}{% else %}{{ response.content_key }}{% endif %}">
-{% include "study/expression/partials/subject_progress_card.html" with subject_label=selected_prompt.text practice_url=response_review_url practice_label="Pratiquer cette réponse" compact_audio_control=structured_eo3 cached_playlist_url=eo3_cached_playlist_url allow_status_reset=structured_eo3 %}
+{% include "study/expression/partials/subject_progress_card.html" with subject_label=selected_prompt.text practice_url=response_review_url practice_label="Pratiquer cette réponse" compact_audio_control=structured_eo3 allow_status_reset=structured_eo3 %}
     {% if ee_response and ee_equivalent_subjects %}
       <div class="card section-card response-sidebar-card response-sidebar-card--aliases" id="equivalent-subjects">
         <div class="spine-label">Sujets équivalents</div>

@@ -4,7 +4,12 @@ import json
 import hashlib
 import re
 from dataclasses import replace
+from datetime import timedelta
+from importlib import import_module
+from types import SimpleNamespace
 
+from django.apps import apps
+from django.db import connection
 from django.test import SimpleTestCase, TestCase
 from django.utils import timezone
 from django.utils.html import escape
@@ -24,9 +29,9 @@ from study.models import (
     ReviewLog,
     ReviewSession,
 )
-from study.expression.eo.history import snapshot
+from study.expression.eo.history import snapshot, variant_annotation_key
+from study.expression.personalization import effective_response
 from study.navigation.routing import prompt_detail_url
-from study.notes.anchors import ee_tache_three_position_blocks
 
 from . import factories
 from .test_ee_tache_three_memory_translations import AnnotationRootText
@@ -192,7 +197,7 @@ class EeTacheThreeTitlePageTests(TestCase):
                 self.assertContains(page, 'aria-label="Réponse complète"', count=1)
                 self.assertContains(page, '<div class="spine-label">Réponse modèle</div>', html=True)
                 self.assertContains(page, 'class="detail-head detail-head--compact"')
-                self.assertContains(page, f"<p>{escape(prompt.text)}</p>", html=True)
+                self.assertContains(page, f"<p data-eo3-read-prompt>{escape(prompt.text)}</p>", html=True)
                 self.assertNotContains(page, "120–180 mots · Partie 1")
                 rendered = page.content.decode()
                 self.assertLess(
@@ -211,15 +216,10 @@ class EeTacheThreeTitlePageTests(TestCase):
                     rendered.index("section-card--ee-documents"),
                     rendered.index("section-card--ee-response"),
                 )
-                for label in (
-                    block["label"]
-                    for block in ee_tache_three_position_blocks(row.point_de_vue)
-                ):
-                    self.assertContains(
-                        page,
-                        f'data-outline-label="{label}"',
-                        count=1,
-                    )
+                self.assertNotContains(page, "data-outline-label")
+                self.assertContains(
+                    page, f'<p class="spine-text">{escape(row.point_de_vue)}</p>', html=True, count=1,
+                )
                 self.assertNotContains(page, '<p class="reform">')
                 self.assertContains(
                     page, f"Total : {content._ee_word_count(answer)} mots, titre compris",
@@ -274,6 +274,9 @@ class EeTacheThreeTitlePageTests(TestCase):
                     heading, personal.position, personal.position_claire,
                 ) if part)
                 self.assertEqual(self.copied_answer(page), expected)
+                self.assertContains(
+                    page, f'<p class="spine-text">{escape(personal.position_claire)}</p>', html=True,
+                )
                 self.assertContains(page, f"Total : {content._ee_word_count(expected)} mots")
                 self.assertNotIn(self.prompt.response.reformulation, self.copied_answer(page))
                 self.assertNotIn(self.prompt.response.reformulation, self.annotation_text(page))
@@ -282,6 +285,90 @@ class EeTacheThreeTitlePageTests(TestCase):
                 else:
                     self.assertNotContains(page, "titre compris")
                 self.assertEqual(PersonalResponse.objects.values().get(pk=personal.pk), before)
+
+    def test_ee3_reset_publishes_only_the_selected_answers_and_clears_all_existing_overrides(self):
+        migration = import_module("study.migrations.0100_publish_ee3_education_and_health")
+        author = factories.make_user("corn")
+        author.is_staff = author.is_superuser = True
+        author.save()
+        self.client.force_login(author)
+        school = Prompt.objects.get(content_key="ee-tache3:juillet:combinaison-10")
+        meal = Prompt.objects.get(content_key="ee-tache3:janvier:combinaison-12")
+        outside = Prompt.objects.get(content_key="ee-tache3:mai:combinaison-4")
+
+        def edit(user, prompt, title):
+            return PersonalResponse.objects.create(
+                user=user, response=prompt.response, source_prompt=prompt,
+                reformulation=title, position=prompt.response.position,
+                position_claire=prompt.response.position_claire + " Voilà mon choix.",
+            )
+
+        school_edit = edit(author, school, "Mon école")
+        meal_edit = edit(author, meal, "Mon repas")
+        other = edit(self.user, school, "Ma version privée")
+        outside_edit = edit(author, outside, "Un autre thème")
+        for saved in (school_edit, other, outside_edit):
+            snapshot(saved, "personal")
+        OralStateSnapshot.objects.update(created_at=migration.REQUESTED_AT)
+        PersonalResponse.objects.update(updated_at=migration.REQUESTED_AT)
+        later = edit(author, self.prompt, "Une modification ultérieure")
+        PersonalResponse.objects.filter(pk=later.pk).update(updated_at=migration.REQUESTED_AT + timedelta(seconds=1))
+        mark = Annotation.objects.create(
+            user=author, task=self.task, kind=AnnotationKind.HIGHLIGHT, source_path=prompt_detail_url(school),
+            source_key=variant_annotation_key(school, effective_response(school.response, author, prompt=school)),
+            quote="mon choix", start_offset=10, end_offset=19,
+        )
+        migration.publish_answers(apps, SimpleNamespace(connection=connection))
+        rows = self.command._import_responses(self.responses, self.themes, self.families)
+        self.command._import_prompts(self.responses, rows, self.themes, self.families)
+
+        self.assertCountEqual(PersonalResponse.objects.all(), [later])
+        self.assertFalse(OralStateSnapshot.objects.filter(kind="personal").exists())
+        self.assertEqual(
+            self.client.get(prompt_detail_url(outside)).context["response_content"],
+            effective_response(outside.response, None, prompt=outside),
+        )
+        self.assertTrue(self.client.get(prompt_detail_url(self.prompt)).context["response_content"].is_personal)
+        for saved, prompt in ((school_edit, school), (school_edit, school.response.canonical_prompt), (meal_edit, meal)):
+            with self.subTest(key=prompt.content_key):
+                page = self.client.get(prompt_detail_url(prompt))
+                self.assertContains(page, "Réponse modèle")
+                self.assertNotContains(page, "Ma réponse")
+                self.assertEqual(self.copied_answer(page), "\n\n".join((
+                    saved.reformulation, saved.position, saved.position_claire,
+                )))
+                self.assertFalse(page.context["response_content"].is_personal)
+        mark.refresh_from_db()
+        self.assertEqual(mark.source_key, self.client.get(prompt_detail_url(school)).context["ee_annotation_key"])
+        self.client.force_login(self.user)
+        self.assertEqual(self.client.get(prompt_detail_url(meal)).context["response_content"].reformulation, "Mon repas")
+        shared = self.client.get(prompt_detail_url(school))
+        self.assertEqual(shared.context["response_content"].reformulation, "Mon école")
+        self.assertNotContains(shared, "Ma réponse")
+        self.assertNotContains(shared, "Ma version privée")
+
+        # An actual change to the bundled subject must still reach the model.
+        original = next(row for row in self.responses if row.content_key == meal.response.content_key)
+        revised = replace(original, reformulation="Un nouveau titre", body_hash="new-source-revision")
+        self.command._import_responses([revised], self.themes, self.families)
+        meal.response.refresh_from_db()
+        self.assertEqual(meal.response.reformulation, revised.reformulation)
+
+    def test_reset_without_an_author_copy_removes_inactive_ee3_drafts_but_not_other_tasks(self):
+        migration = import_module("study.migrations.0100_publish_ee3_education_and_health")
+        oral = factories.make_response()
+        for response in (self.prompt.response, oral):
+            saved = PersonalResponse.objects.create(
+                user=self.user, response=response, position="Mon brouillon", is_active=response == oral,
+            )
+            snapshot(saved, "personal")
+        PersonalResponse.objects.update(updated_at=migration.REQUESTED_AT)
+        OralStateSnapshot.objects.update(created_at=migration.REQUESTED_AT)
+
+        migration.publish_answers(apps, SimpleNamespace(connection=connection))
+
+        self.assertEqual(PersonalResponse.objects.get().response, oral)
+        self.assertEqual(OralStateSnapshot.objects.get().response, oral)
 
     def test_reimport_preserves_identity_private_state_and_historical_snapshots(self):
         response = self.prompt.response

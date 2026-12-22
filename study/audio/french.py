@@ -31,6 +31,8 @@ MAX_SOURCES = 32
 GRANT_AGE = 3600
 SALT = "study.french-audio.source.v1"
 EE2_NARRATION_PREFIX = "ee/tache-2/"
+EE3_NARRATION_PREFIX = "ee/tache-3/"
+WRITING_NARRATION_PREFIXES = (EE2_NARRATION_PREFIX, EE3_NARRATION_PREFIX)
 RECORDING_LEASE = timedelta(seconds=45)
 logger = logging.getLogger(__name__)
 
@@ -169,7 +171,7 @@ def has_saved_recording(recording, *, current_only=False, voice_id=None):
         return saved_narration(NarrationSource(
             recording.target_group, recording.text, recording.owner_id,
         ), current_only=current_only, voice_id=voice_id,
-            require_journal=recording.target_group.startswith(EE2_NARRATION_PREFIX),
+            require_journal=recording.target_group.startswith(WRITING_NARRATION_PREFIXES),
         ) is not None
     return saved_speech(
         recording.text, recording.owner_id or recording.requested_by_id, recording.owner_id,
@@ -231,9 +233,9 @@ def generate_prepared(fingerprint, *, pin=None, actor=None, refresh=False, voice
             spec = listening.question_spec(question) if question else None
             if spec is None or spec.text != recording.text:
                 raise NarrationError("La question a changé. Rechargez la page.")
-        elif recording.target_group.startswith(EE2_NARRATION_PREFIX):
+        elif recording.target_group.startswith(WRITING_NARRATION_PREFIXES):
             if not settings.FRENCH_AUDIO_ENABLED or not on_demand:
-                raise NarrationError("La préparation audio pour la tâche 2 est désactivée.")
+                raise NarrationError("La préparation audio pour l’expression écrite est désactivée.")
             # The preparation view has authorized this exact saved text and owner.
             spec = text_narration_spec(recording.target_group, recording.text, recording.owner_id, voice_id=voice_id)
         elif on_demand:

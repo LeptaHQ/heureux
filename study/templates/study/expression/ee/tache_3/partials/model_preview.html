@@ -9,7 +9,7 @@
     </button>
   </header>
   <div class="methodology-dialog__body" tabindex="0">
-    {% with response_content=ee_model_preview.response_content ee_position_blocks=ee_model_preview.ee_position_blocks %}
+    {% with response_content=ee_model_preview %}
       <h3 class="mt-0">{{ response_content.reformulation }}</h3>
       <div class="spine-label">Partie 1 — Synthèse</div>
       <p class="spine-text">{{ response_content.position }}</p>

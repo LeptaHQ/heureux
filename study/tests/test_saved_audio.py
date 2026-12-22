@@ -7,7 +7,7 @@ from django.core.management import call_command
 from django.test import TestCase, override_settings
 from django.urls import reverse
 
-from study.catalogue import registry as catalogue
+from study.catalogue import loader, registry as catalogue
 from study.expression.ee.audio import narration_group, narration_text, response_sources
 from study.expression.ee.responses import writing_model_versions
 from study.expression.eo.tache_3.audio import (
@@ -15,6 +15,7 @@ from study.expression.eo.tache_3.audio import (
     text_narration_spec,
 )
 from study.audio.french import enqueue, generate_prepared, source_grant, speech_spec
+from study.management.commands.import_content import Command
 from study.models import (
     Annotation, AnnotationKind, EO3Narration, FrenchNarration, FrenchNarrationBudget, PersonalResponse, PersonalWritingResponse,
     Prompt,
@@ -309,6 +310,92 @@ class SavedSubjectAudioTests(TestCase):
         old = self.take("Une ancienne intervention.")
         FrenchNarration.objects.filter(pk=old.fingerprint).update(target_group="eo/tache-3/other")
         self.assertFalse(narration_presentation(self.model)["ready"])
+
+
+def ee3_audio_prompt():
+    command = Command()
+    months = loader.load_ee_tache_three_months()
+    tasks = command._import_sections(loader.load_sections())
+    themes = command._import_themes(loader.ee_tache_three_themes(months), tasks)
+    families = command._import_families(loader.ee_tache_three_families(months))
+    responses = loader.parse_ee_tache_three_responses(months)
+    rows = command._import_responses(responses, themes, families)
+    command._import_prompts(responses, rows, themes, families)
+    return Prompt.objects.get(content_key="ee-tache3:mai:combinaison-4")
+
+
+@override_settings(**{**ON_DEMAND_SETTINGS, "FRENCH_AUDIO_ENABLED": True, "EO3_AUDIO_ENABLED": False})
+class SavedEE3AudioTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        cls.prompt = ee3_audio_prompt()
+        cls.user = factories.make_user()
+
+    def setUp(self):
+        self.client.force_login(self.user)
+        self.url = prompt_detail_url(self.prompt)
+
+    @patch("study.audio.french.synthesize", return_value=(AUDIO, TIMING))
+    def test_reads_only_the_selected_publication_and_answer_online_and_offline(self, provider):
+        page = self.client.get(self.url, {"deduplicate": "0"})
+        expected = self.prompt.text + "\n\n" + page.context["ee_response_copy_text"]
+        self.assertEqual(page.context["ee3_reading_text"], expected)
+        self.assertIn(self.prompt.model_content["position"], expected)
+        self.assertNotIn(self.prompt.response.position, expected)
+        self.assertContains(page, 'id="ee3-response-player"')
+        self.assertContains(page, "data-eo3-read-prompt")
+        player = page.context["ee3_audio"]
+        payload = {"pin": AUDIO_PIN, "confirm_cost": True, "text": "Ne pas lire les documents."}
+        reply = self.client.post(player["prepare_url"], payload, content_type="application/json")
+        self.assertEqual(reply.status_code, 200, reply.content)
+        spec = provider.call_args.args[0]
+        self.assertEqual(spec.text, expected)
+        provider.assert_called_once_with(spec, timing=True)
+        ready = self.client.get(self.url).context["ee3_audio"]
+        self.assertTrue(ready["timing"])
+        self.assertTrue(ready["download_name"].startswith("heureux-ee3-"))
+        self.assertEqual(self.client.get(ready["url"]).content, AUDIO)
+        playlist = self.client.get(page.context["cached_playlist_url"]).json()
+        self.assertEqual(playlist["tracks"][0]["source_url"], self.url + "?deduplicate=0")
+        self.assertEqual(playlist["tracks"][0]["audio_url"], ready["url"])
+        grouped = self.client.get(reverse("study:ee3_audio_playlist", args=[self.prompt.pk])).json()
+        self.assertEqual(grouped["tracks"][0]["source_url"], self.url)
+        self.assertLess(grouped["total_subjects"], playlist["total_subjects"])
+        offline = reverse("study:offline_theme", args=["ee", "tache-3", self.prompt.theme.slug])
+        pack = self.client.get(offline, {"audio": "1"}).json()
+        self.assertEqual(pack["tracks"], [ready["url"]])
+        item = next(item for item in pack["items"] if item["url"] == self.url)
+        self.assertIn('id="ee3-response-player-text"', item["html"])
+        self.assertIn(ready["url"], item["html"])
+        provider.assert_called_once()
+
+    @patch("study.audio.french.synthesize", return_value=(AUDIO, TIMING))
+    def test_private_reading_requires_consent_and_stays_owner_only(self, provider):
+        personal = PersonalResponse.objects.create(
+            response=self.prompt.response, user=self.user,
+            position="Ma synthèse.", position_claire="Mon avis.",
+        )
+        page = self.client.get(self.url)
+        player = page.context["ee3_audio"]
+        self.assertTrue(player["private"])
+        self.assertContains(page, "data-timed-private")
+        payload = {"pin": AUDIO_PIN, "confirm_cost": True}
+        reply = self.client.post(player["prepare_url"], payload, content_type="application/json")
+        self.assertEqual(reply.status_code, 403)
+        provider.assert_not_called()
+        payload["consent"] = True
+        reply = self.client.post(player["prepare_url"], payload, content_type="application/json")
+        self.assertEqual(reply.status_code, 200, reply.content)
+        self.assertEqual(provider.call_args.args[0].text, self.prompt.text + "\n\nMa synthèse.\n\nMon avis.")
+        ready = self.client.get(self.url).context["ee3_audio"]
+        self.assertEqual(self.client.get(ready["url"])["Cache-Control"], "private, no-store")
+        personal.position_claire = "Avis modifié."
+        personal.save()
+        self.assertEqual(self.client.post(player["prepare_url"], payload, content_type="application/json").status_code, 409)
+        self.client.force_login(factories.make_user())
+        self.assertEqual(self.client.get(ready["url"]).status_code, 404)
+        self.assertEqual(self.client.get(page.context["cached_playlist_url"]).json()["tracks"], [])
+        provider.assert_called_once()
 
 
 @override_settings(**{**ON_DEMAND_SETTINGS, "FRENCH_AUDIO_ENABLED": True, "EO3_AUDIO_ENABLED": False})

@@ -935,7 +935,7 @@ navigation or another reader. French sources exclude English aids and UI labels.
 The voice is AI-generated, not a human recording or pronunciation assessment.
 Unavailable EO3 recordings show only a faint play icon, without an empty
 narration card. Prepared recordings use a play/pause icon alongside completion.
-New EO3 and EE2 recordings include word timestamps for read-along highlighting in browsers
+New EO3, EE2 and EE3 recordings include word timestamps for read-along highlighting in browsers
 with the CSS Custom Highlight API. Highlighting follows playback and seeking
 without altering the response text or annotations. Existing recordings are reused
 unchanged; those without timestamps still play normally. On narrow screens the
@@ -960,7 +960,7 @@ EE2_SIMULATION_MINUTES=18
 EE3_SIMULATION_MINUTES=30
 ```
 
-The configured voice is the default for new recordings. The EE2 and EO3 picker
+The configured voice is the default for new recordings. The EE2, EE3 and EO3 picker
 uses the bundled Heureux collection in `study/audio/heureux_voices.py`; update
 that list to reflect changes to the shared collection. Voices without stable
 public previews remain selectable. To use a different collection, set
@@ -1063,13 +1063,17 @@ An equivalent publication shares the canonical recording only if its consigne
 matches. Older response-only recordings are not used for full readings. The
 confirmation dialog requires approval before sending a personal response to ElevenLabs.
 
-The EO3 and EE2 progress rows also offer **cached-only continuous reading** (`≫`).
+**EE3 reads the consigne, then the response** (title, synthesis and opinion).
+The two source documents stay on screen but are not read. Each publication uses
+its own wording, and recording a personal response requires the same approval as EE2.
+
+The EO3, EE2 and EE3 progress rows also offer **cached-only continuous reading** (`≫`).
 It starts at the current sujet, stays within the current theme and follows the
 same publication order/deduplication as the sujet navigation. Missing, empty
 or unavailable recordings are skipped. Saved sujet recordings remain playable
 after voice changes and response edits. Earlier-text versions are labelled;
 private takes remain accessible only to their owner. When a personal answer has
-no recording, continuous reading can play the recorded EE2 or EO3 model.
+no recording, continuous reading can play the recorded model.
 One reusable audio element advances without reloading the page, with a now-playing
 source link, pause, next and stop controls. Playback speed is adjustable from
 0.5× to 2× (default 0.85×), retaining the chosen speed across tracks. The optional
@@ -1084,7 +1088,7 @@ generation PIN. Playback does not mark subjects complete.
 notes, selected text and written comprehension use `SpeechSynthesis`, with French
 voice selection, pause/resume, restart and speed controls. They do not look up or
 prepare ElevenLabs recordings, even when saved audio or provider credentials exist.
-Only the dedicated CO, EO3 and EE2 audio players use ElevenLabs recordings. Starting another
+Only the dedicated CO, EO3, EE2 and EE3 audio players use ElevenLabs recordings. Starting another
 reader, changing a flashcard or leaving the page stops the previous reading.
 
 The retained server-side audio service accepts only user-bound, signed, server-rendered French source
@@ -1094,7 +1098,7 @@ cross-account grants, over 32 sources, and over 10,000 combined characters.
 This signed-source queue is limited to 3 pending and 10 new requests per
 account per 24 hours, with 100 pending/working requests globally.
 
-CO, EO3 and EE2 have no daily recording cap. Different recordings can be
+CO, EO3, EE2 and EE3 have no daily recording cap. Different recordings can be
 prepared in parallel, subject to ElevenLabs’ limits. Heureux reserves
 characters in a short database transaction before each paid call. A second
 request for the same recording is blocked while its 45-second lease is active.
@@ -1186,7 +1190,7 @@ to adjust text size and line spacing. The same appearance, layout and reading
 controls work offline. Listening choices, transcripts, explanations and Quick
 review follow those settings. The speed options open below the player controls
 without covering the question, and both simulation clocks stay in view.
-Timed EE2 and EO3 recordings can
+Timed EE2, EE3 and EO3 recordings can
 highlight a word or a whole sentence at a time, using the existing recording.
 On subject and lesson pages, listening tests, Quick review and corrections,
 tap the right or left edge to move one screen forward or back, or use Page Down
@@ -1210,7 +1214,7 @@ Expression copies include current responses and any available Pistes, translatio
 and writing formulation vocabulary. Comprehension tests include the questions,
 images, corrections and **Quick review**. You can try answers offline without
 recording a score or changing **Mes erreurs**. **Inclure les audios disponibles**
-adds existing EE2, EO3 and CO recordings without spending credits. For missing
+adds existing EE2, EE3, EO3 and CO recordings without spending credits. For missing
 CO recordings, a local French voice can read the question and spoken choices.
 Wait for **Téléchargement terminé** before disconnecting. An interrupted update
 keeps the previous copy of each unfinished download.
@@ -1467,9 +1471,8 @@ existing vocabulary features.
 Each EE and EO task has shared models. EE1 and EE2 have one model per canonical
 subject in `study/content/expression/ee/tache_<n>/responses/`. Equivalent EE3
 publications share an opinion and progress, but each title and synthesis follows
-the selected month's documents in their published order. The opinion outline
-shows a position, one or two supported reasons, a qualification where needed
-and a conclusion. The labels are not part of the copied answer. Use the book
+the selected month's documents in their published order. Partie 2 appears as
+one paragraph without labels for the individual arguments. Use the book
 button to preview the selected publication’s model without changing a draft.
 Confirm **Rétablir le modèle** to deactivate the personal version for the group.
 EO1 uses `study/content/expression/eo/tache_1/presentation.md`.

@@ -31,10 +31,17 @@ Ce dossier regroupe les **sujets sources** et l'ensemble des **réponses modèle
 - Les champs existants `heading` / `reformulation` portent le titre. Le chargeur valide
   40–60 / 80–120 mots séparément, puis 120–180 mots pour le texte complet.
   Les totaux des fichiers mensuels incluent eux aussi leur titre.
-- Le titre et le total restent hors du texte annotable. Les repères de la
-  deuxième partie ne s’ajoutent ni au texte copié ni au décompte des mots.
-  Les sujets gardent leurs identifiants et leurs regroupements ; les réponses
-  personnelles ne sont pas remplacées par les nouveaux modèles.
+- Le titre et le total restent hors du texte annotable. Le point de vue
+  personnel s’affiche en un seul paragraphe, sans intertitres.
+  Les sujets gardent leurs identifiants et leurs regroupements.
+- Pour **École & éducation** et **Santé & alimentation**, la migration `0100`
+  publie les réponses retenues comme modèles communs aux sujets équivalents.
+  Elle supprime ensuite, pour tous les thèmes de la tâche 3 écrite, les versions
+  personnelles et leur historique antérieurs à la demande de réinitialisation.
+  Les modifications ultérieures restent privées. Un import conserve les modèles
+  publiés tant que le texte source du sujet canonique ne change pas.
+- La lecture audio enchaîne la consigne, le titre, la synthèse et le point de
+  vue personnel. Les deux documents restent visibles mais ne sont pas lus.
 - `ai_examiner_prompt.md` — prompt d’évaluation propre à la Tâche 3, disponible
   depuis la vue d’ensemble avant de fournir le sujet et ses deux documents.
 - Les formulations constituent le parcours principal pour apprendre à construire

@@ -843,6 +843,10 @@ class Command(BaseCommand):
         oral_sources = Response.objects.in_bulk(oral_members, field_name="content_key")
         self._oral_pending_keys = set()
         self._oral_revisions = {}
+        published = dict(ContentImportState.objects.filter(
+            pk__startswith="ee3:",
+        ).values_list("pk", "fingerprint"))
+        self._published_ee3_ids = set()
         response_sources = {}
         new_responses = []
         changed_responses = []
@@ -905,6 +909,15 @@ class Command(BaseCommand):
                 "semantic_rationale": data.semantic_rationale,
                 "semantic_owner_id": None,
             }
+            # Keep a published EE3 answer through unrelated imports. A new
+            # bundled edition of this subject supersedes it normally.
+            if obj is not None and (marker := f"ee3:{obj.pk}") in published:
+                if published[marker] == data.body_hash:
+                    self._published_ee3_ids.add(obj.pk)
+                    for field in ("reformulation", "position", "position_claire", "body", "body_hash"):
+                        del values[field]
+                else:
+                    ContentImportState.objects.filter(pk=marker).delete()
             if data.semantic_group:
                 revision = hashlib.sha256(json.dumps(
                     [data.content_key, sorted(prompt.content_key for prompt in data.prompts)]
@@ -1021,6 +1034,7 @@ class Command(BaseCommand):
         )
         new_prompts = []
         changed_prompts = []
+        published_ee3_ids = getattr(self, "_published_ee3_ids", set())
         renumbered_ids = set()
         prompt_fields = [
             "theme",
@@ -1041,7 +1055,7 @@ class Command(BaseCommand):
                 "text": prompt.text,
                 "is_canonical": prompt.is_canonical,
                 "is_active": True,
-                "model_content": prompt.model_content,
+                "model_content": {} if response.pk in published_ee3_ids else prompt.model_content,
             }
             obj = existing_prompts.get(prompt.content_key)
             if obj is None:

@@ -1,6 +1,6 @@
 {% load study_markdown %}
 <article class="detail-grid offline-document">
-  <div class="answer-columns"{% if writing %} data-ee2-audio-scope{% endif %}>
+  <div class="answer-columns"{% if writing or comparison %} data-ee2-audio-scope{% endif %}>
     {% if prompt %}
       <section class="tache-two-consigne">
         <span class="tache-two-consigne__icon" aria-hidden="true">{% include "study/shared/partials/ui_icon.html" with name="file-text" only %}</span>
@@ -54,6 +54,7 @@
         <p class="muted">Pas encore de réponse pour ce sujet.</p>
       {% endfor %}
     {% elif comparison %}
+      {% if audio %}{% include "study/audio/partials/timed_player.html" with audio=audio player_id="ee3-response-player" only %}{% endif %}
       <section class="card section-card">
         <h2 class="spine-label">Documents sources</h2>
         <div class="ee-source-doc">
@@ -63,9 +64,9 @@
           <p>{{ comparison.document2|linebreaksbr }}</p>
         </div>
       </section>
-      <section class="card section-card">
+      <section class="card section-card" id="ee3-response-player-text" data-timed-response-parts>
         <h2 class="spine-label">{% if response_content.is_personal %}Ma réponse{% else %}Réponse modèle{% endif %}</h2>
-        {% if response_content.reformulation %}<h3>{{ response_content.reformulation }}</h3>{% endif %}
+        {% if response_content.reformulation %}<h3 class="spine-text">{{ response_content.reformulation }}</h3>{% endif %}
         {% if response_content.position %}
           <h3 class="spine-label">Synthèse</h3>
           <p class="spine-text">{{ response_content.position|linebreaksbr }}</p>

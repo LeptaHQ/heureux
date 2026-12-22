@@ -71,7 +71,6 @@ from ..models import (
 )
 from study.navigation import routing
 from study.notes.anchors import (
-    ee_tache_three_position_blocks,
     preserve_ee_tache_three_highlights,
     preserve_tache_two_highlights,
 )
@@ -88,7 +87,7 @@ from study.expression.ee.formulations.catalogue import CONTENT_KEY_PREFIXES, get
 from study.expression.ee.formulations.progress import (
     LANGUAGE_CONTENT_KEY_PREFIXES, formulation_progress,
 )
-from study.expression.ee.audio import response_players, response_sources
+from study.expression.ee.audio import response_players, response_sources, tache_three_source
 from study.expression.ee.prompts import display_writing_prompt
 from study.expression.overview import (
     expression_overview_summaries, writing_occurrence_progress,
@@ -3108,11 +3107,7 @@ def _subject_vocabulary_context(response, task_scope, user, *, prompt=None):
 
 
 def _ee3_model_preview(prompt):
-    model = effective_response(prompt.response, None, prompt=prompt, model_only=True)
-    return {
-        "response_content": model,
-        "ee_position_blocks": ee_tache_three_position_blocks(model.position_claire),
-    }
+    return effective_response(prompt.response, None, prompt=prompt, model_only=True)
 
 
 def response_detail(request, part_slug, task_slug, prompt_id):
@@ -3296,7 +3291,9 @@ def response_detail(request, part_slug, task_slug, prompt_id):
     ee3_simulation_url = ""
     ee_subject_copy_text = ""
     ee_response_copy_text = ""
-    ee_position_blocks = ()
+    ee3_audio = None
+    ee3_reading_text = ""
+    ee3_playlist_url = ""
     ee_annotation_key = ""
     ee_annotation_legacy_keys = ""
     source_documents_html = response.body_html
@@ -3322,9 +3319,13 @@ def response_detail(request, part_slug, task_slug, prompt_id):
                 response_content.position,
                 response_content.position_claire,
             )
-        ee_position_blocks = ee_tache_three_position_blocks(
-            response_content.position_claire
-        )
+            reading = tache_three_source(selected_prompt, response_content, request.user.pk)
+            ee3_reading_text = reading.text
+            ee3_audio = response_players({"response": reading}).get("response")
+        if settings.FRENCH_AUDIO_ENABLED:
+            ee3_playlist_url = routing.subject_selection_url(
+                reverse("study:ee3_audio_playlist", args=[selected_prompt.pk]), request,
+            )
         source_row = _ee_tache_three_sources_by_key().get(
             selected_prompt.content_key
         )
@@ -3387,7 +3388,9 @@ def response_detail(request, part_slug, task_slug, prompt_id):
             "ee_model_preview": ee_model_preview,
             "ee_subject_copy_text": ee_subject_copy_text,
             "ee_response_copy_text": ee_response_copy_text,
-            "ee_position_blocks": ee_position_blocks,
+            "ee3_audio": ee3_audio,
+            "ee3_reading_text": ee3_reading_text,
+            "cached_playlist_url": ee3_playlist_url or oral_context.get("eo3_cached_playlist_url", ""),
             "ee_annotation_key": ee_annotation_key,
             "ee_annotation_legacy_keys": ee_annotation_legacy_keys,
             "source_documents_html": source_documents_html,
@@ -3487,7 +3490,9 @@ def edit_response(request, part_slug, task_slug, prompt_id):
                     user=request.user, response=response, is_active=False,
                     source_prompt=selected_prompt,
                 )
-        return redirect(routing.subject_selection_url(f"{detail_url}?reset=1", request))
+        if not is_writing_tache_three:
+            detail_url += "?reset=1"
+        return redirect(routing.subject_selection_url(detail_url, request))
 
     if is_tache_two:
         response_content = effective_response(response, request.user, prompt=selected_prompt)
@@ -3630,7 +3635,9 @@ def edit_response(request, part_slug, task_slug, prompt_id):
                 source_prompt=selected_prompt,
                 snapshot_previous=not is_eo3,
             )
-        return redirect(routing.subject_selection_url(f"{detail_url}?saved=1" if saved else detail_url, request))
+        if saved and not is_writing_tache_three:
+            detail_url += "?saved=1"
+        return redirect(routing.subject_selection_url(detail_url, request))
 
     argument_fields = []
     for order in form.argument_orders:

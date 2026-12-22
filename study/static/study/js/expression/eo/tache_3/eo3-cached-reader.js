@@ -186,13 +186,20 @@
       throw new Error("La liste des enregistrements est invalide.");
     }
     var previous = data.start_position - 1;
-    var writing = toggle.dataset.eo3SeriesUrl.startsWith("/expression/ecrite/tache-2/");
-    var mediaPath = listening ? /^\/comprehension\/orale\/audio\/\d+\/[a-f0-9]{64}\/$/ : writing
-      ? /^\/expression\/ecrite\/tache-2\/audio\/\d+\/[a-z0-9_-]+\/[a-f0-9]{64}\/$/
-      : /^\/expression\/orale\/tache-3\/audio\/[a-z0-9_-]+\/[a-f0-9]{64}\/$/i;
-    var subjectPath = listening ? /^\/comprehension\/orale\/tests\/[\w-]+\/questions\/\d+\/$/ : writing
-      ? /^\/expression\/ecrite\/tache-2\/sujets\/messages\/\d+\/$/
-      : /^\/expression\/orale\/tache-3\/sujets\/\d+\/$/;
+    var mediaPath, subjectPath;
+    if (listening) {
+      mediaPath = /^\/comprehension\/orale\/audio\/\d+\/[a-f0-9]{64}\/$/;
+      subjectPath = /^\/comprehension\/orale\/tests\/[\w-]+\/questions\/\d+\/$/;
+    } else if (toggle.dataset.eo3SeriesUrl.startsWith("/expression/ecrite/tache-2/")) {
+      mediaPath = /^\/expression\/ecrite\/tache-2\/audio\/\d+\/[a-z0-9_-]+\/[a-f0-9]{64}\/$/;
+      subjectPath = /^\/expression\/ecrite\/tache-2\/sujets\/messages\/\d+\/$/;
+    } else if (toggle.dataset.eo3SeriesUrl.startsWith("/expression/ecrite/tache-3/")) {
+      mediaPath = /^\/expression\/ecrite\/tache-3\/audio\/\d+\/[a-z0-9_-]+\/[a-f0-9]{64}\/$/;
+      subjectPath = /^\/expression\/ecrite\/tache-3\/sujets\/\d+\/$/;
+    } else {
+      mediaPath = /^\/expression\/orale\/tache-3\/audio\/[a-z0-9_-]+\/[a-f0-9]{64}\/$/i;
+      subjectPath = /^\/expression\/orale\/tache-3\/sujets\/\d+\/$/;
+    }
     return data.tracks.map(function (track) {
       if (!Number.isInteger(track.position) || track.position <= previous ||
           track.position > data.total_subjects || typeof track.title !== "string" ||

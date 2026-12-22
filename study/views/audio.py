@@ -31,7 +31,7 @@ from study.expression.eo.tache_3.audio import (
 from ..models import EO3Narration, FrenchNarration, PersonalWritingResponse, Prompt
 from study.expression.eo.history import preferred_personals
 from study.expression.personalization import effective_response
-from study.navigation.routing import prompt_detail_url, subject_selection_url
+from study.navigation.routing import prompt_detail_url, subject_representatives, subject_selection_url
 from study.expression.eo.tache_3.responses import reviewed_model
 from study.audio.french import (
     RecordingBusy, SpeechError, accessible_recordings, enqueue, expire_recordings, generate_prepared,
@@ -56,6 +56,33 @@ def _ee2_subjects():
         task__slug="tache-2", task__is_active=True,
         task__part__slug="ee", task__part__is_active=True,
     )
+
+
+def _ee3_subjects():
+    if not settings.FRENCH_AUDIO_ENABLED:
+        raise Http404
+    return Prompt.objects.filter(
+        is_active=True, response__is_active=True, theme__is_active=True,
+        theme__task__slug="tache-3", theme__task__is_active=True,
+        theme__task__part__slug="ee", theme__task__part__is_active=True,
+    )
+
+
+def _ee3_audio_sources(prompts, user):
+    personal = preferred_personals(
+        {prompt.response_id: prompt.response for prompt in prompts}.values(), user,
+    )
+    result = {}
+    for prompt in prompts:
+        sources = {}
+        own = personal[prompt.response_id]
+        if own is not None:
+            content = effective_response(prompt.response, user, prompt=prompt, personal=own)
+            sources["personal"] = writing_audio.tache_three_source(prompt, content, user.pk)
+        model = effective_response(prompt.response, None, prompt=prompt, model_only=True)
+        sources["model"] = writing_audio.tache_three_source(prompt, model, user.pk)
+        result[prompt.pk] = sources
+    return result
 
 
 def _ee2_audio_sources(sujets, canonical_slugs, user):
@@ -96,6 +123,33 @@ def ee2_audio_playlist(request, sujet_id):
     )
     remaining = items[start - 1:]
     sources = _ee2_audio_sources(remaining, canonical, request.user)
+    return _writing_playlist(request, selected.category_label, remaining, start, sources)
+
+
+@login_required
+@require_GET
+def ee3_audio_playlist(request, prompt_id):
+    subjects = _ee3_subjects()
+    selected = get_object_or_404(subjects.only("theme_id"), pk=prompt_id)
+    prompts = list(subjects.filter(theme_id=selected.theme_id).select_related(
+        "theme__task__part", "response",
+    ).prefetch_related("response__arguments").order_by("number", "pk"))
+    selected = next((prompt for prompt in prompts if prompt.pk == prompt_id), None)
+    if selected is None:
+        return _audio_json({"message": "Les sujets ont changé. Rechargez la page."}, 409)
+    if request.GET.get("deduplicate", "1") == "1":
+        representatives = subject_representatives(prompts, key=lambda prompt: prompt.response_id)
+        # Start with the publication on screen, even when it is an alias.
+        representatives[selected.response_id] = selected
+        prompts = list(representatives.values())
+    start = prompts.index(selected) + 1
+    remaining = prompts[start - 1:]
+    return _writing_playlist(
+        request, selected.theme.display_name, remaining, start, _ee3_audio_sources(remaining, request.user),
+    )
+
+
+def _writing_playlist(request, theme, remaining, start, sources):
     ready = saved_narrations(
         [source for group in sources.values() for source in group.values()], require_journal=True,
     )
@@ -105,13 +159,14 @@ def ee2_audio_playlist(request, sujet_id):
         for position, item in enumerate(remaining, start)
     ]
     return _audio_json({
-        "theme": selected.category_label,
+        "theme": theme,
         "start_position": start,
-        "total_subjects": len(items),
+        "total_subjects": start - 1 + len(remaining),
         "tracks": [
             {
-                "position": position, "title": item.prompt,
+                "position": position, "title": item.text if isinstance(item, Prompt) else item.prompt,
                 "source_url": subject_selection_url(
+                    prompt_detail_url(item) if isinstance(item, Prompt) else
                     reverse("study:writing_sujet_detail", args=["ee", "tache-2", item.pk]), request,
                 ),
                 "audio_url": writing_audio.recording_url(source, ready[source].recording.pk),
@@ -378,14 +433,18 @@ def co_audio(request, question_id, fingerprint):
 @require_POST
 @sensitive_post_parameters("pin")
 @sensitive_variables("data")
-def ee2_audio_prepare(request, sujet_id, track, fingerprint):
-    sujet = get_object_or_404(_ee2_subjects().defer("versions"), pk=sujet_id)
+def writing_audio_prepare(request, sujet_id, track, fingerprint, tache=2):
+    subjects = _ee3_subjects().select_related("response") if tache == 3 else _ee2_subjects().defer("versions")
+    sujet = get_object_or_404(subjects, pk=sujet_id)
     try:
         data = _confirmed_preparation(request)
     except (ValueError, UnicodeDecodeError):
         return _audio_json({"message": "Confirmez explicitement le coût de préparation de cet unique extrait."}, 400)
-    group = writing_audio.narration_group(sujet_id, track)
-    sources = _ee2_audio_sources([sujet], ee_writing_canonical_slug_by_slug(2), request.user).get(sujet.pk, {})
+    group = writing_audio.narration_group(sujet_id, track, tache=tache)
+    if tache == 3:
+        sources = _ee3_audio_sources([sujet], request.user)[sujet.pk]
+    else:
+        sources = _ee2_audio_sources([sujet], ee_writing_canonical_slug_by_slug(2), request.user).get(sujet.pk, {})
     source = next((source for source in sources.values() if source.group == group), None)
     if source is None:
         raise Http404
@@ -596,9 +655,10 @@ def french_audio(request, fingerprint):
 
 @login_required
 @require_safe
-def ee2_audio(request, sujet_id, track, fingerprint):
-    get_object_or_404(_ee2_subjects().only("pk"), pk=sujet_id)
-    group = writing_audio.narration_group(sujet_id, track)
+def writing_recording(request, sujet_id, track, fingerprint, tache=2):
+    subjects = _ee3_subjects() if tache == 3 else _ee2_subjects()
+    get_object_or_404(subjects.only("pk"), pk=sujet_id)
+    group = writing_audio.narration_group(sujet_id, track, tache=tache)
     recording = get_object_or_404(
         saved_recordings([group], [request.user.pk]).filter(
             saved_text__isnull=False, saved_owner_id__isnull=not writing_audio.private_track(track),

@@ -5,7 +5,6 @@ from django.test import SimpleTestCase
 from django.utils.html import strip_tags
 
 from study.catalogue.loader import parse_ee_tache_three_responses
-from study.notes.anchors import ee_tache_three_position_blocks
 
 
 class _GuideMarkup(HTMLParser):
@@ -193,7 +192,7 @@ class EeTacheThreeMemoryGuideTests(SimpleTestCase):
             "Pour ma part",
             "Tout d’abord",
             "De plus",
-            "Nuance. Cependant,",
+            "Cependant,",
             "En conclusion",
             "document manque ou est inutilisable",
         ):
@@ -204,9 +203,7 @@ class EeTacheThreeMemoryGuideTests(SimpleTestCase):
             response for response in parse_ee_tache_three_responses()
             if response.content_key == "ee-tache3:mars:combinaison-6"
         )
-        for block in ee_tache_three_position_blocks(homework.position_claire):
-            with self.subTest(section=block["label"]):
-                self.assertIn(block["text"], text)
+        self.assertIn(homework.position_claire, text)
 
     def test_each_section_has_a_unique_accessible_heading(self):
         heading_ids = {

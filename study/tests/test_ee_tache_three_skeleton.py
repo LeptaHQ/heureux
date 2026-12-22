@@ -5,7 +5,18 @@ import re
 from django.test import SimpleTestCase
 
 from study.catalogue import loader as content
-from study.notes.anchors import ee_tache_three_position_blocks
+
+
+def opinion_parts(text):
+    match = re.fullmatch(
+        r"(Pour ma part,.*?)\s+((?:Tout d’abord,|En effet,(?!.*Tout d’abord,)).*?)\s+"
+        r"(?:(De plus,.*?)\s+)?(?:(Cependant,.*?)\s+)?(En conclusion,.*)",
+        text,
+    )
+    if not match:
+        return {}
+    labels = ("Position", "Argument 1" if match[3] else "Argument", "Argument 2", "Nuance", "Conclusion")
+    return {label: part for label, part in zip(labels, match.groups()) if part}
 
 
 class EeTacheThreeSkeletonTests(SimpleTestCase):
@@ -72,8 +83,7 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
         cls.response_by_key = {row.content_key: row for row in cls.responses}
 
     def assert_opinion_skeleton(self, text):
-        blocks = ee_tache_three_position_blocks(text)
-        parts = {block["label"]: block["text"] for block in blocks}
+        parts = opinion_parts(text)
         self.assertIn(
             list(parts),
             (
@@ -83,7 +93,7 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
             ),
             text,
         )
-        self.assertEqual("".join(block["text"] + block["separator"] for block in blocks), text)
+        self.assertEqual(" ".join(parts.values()), text)
         markers = {
             "Position": self.stance_marker,
             "Argument": self.single_argument_marker,
@@ -254,11 +264,19 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
         self.assertIn("les exercices difficiles pour la classe", access["Conclusion"])
 
     def opinion_blocks(self, key):
-        opinion = self.response_by_key[key].position_claire
-        return {
-            block["label"]: block["text"]
-            for block in ee_tache_three_position_blocks(opinion)
-        }
+        return opinion_parts(self.response_by_key[key].position_claire)
+
+    def test_uniform_answers_require_only_the_polo_for_different_reasons(self):
+        for key, concern in (
+            ("ee-tache3:avril:combinaison-12", "exprimer sa personnalité"),
+            ("ee-tache3:decembre:combinaison-10", "trop chaud"),
+        ):
+            with self.subTest(key=key):
+                blocks = self.opinion_blocks(key)
+                self.assertIn("je suis favorable à l’uniforme", blocks["Position"])
+                self.assertIn(concern, blocks["Nuance"])
+                self.assertIn("je rendrais le polo obligatoire", blocks["Conclusion"])
+                self.assertIn("choisir le reste", blocks["Conclusion"])
 
     def test_tablet_nuance_explains_the_condition_in_the_position(self):
         blocks = self.opinion_blocks("ee-tache3:mars:combinaison-7")

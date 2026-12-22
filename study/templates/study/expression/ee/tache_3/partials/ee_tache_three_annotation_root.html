@@ -8,7 +8,7 @@
       {% endif %}
 
       {% if ee_response_copy_text %}
-        <section class="card section-card section-card--ee-response" aria-label="Réponse complète" data-read-aloud-scope><header class="ee-response-card__head" data-annotation-exclude>
+        <section class="card section-card section-card--ee-response" aria-label="Réponse complète" data-read-aloud-scope id="ee3-response-player-text" data-timed-response-parts><header class="ee-response-card__head" data-annotation-exclude>
             <div class="spine-label">{% if response_content.is_personal %}Ma réponse{% else %}Réponse modèle{% endif %}</div>
             <div class="ee-response-card__title-row">
               <div>
@@ -16,7 +16,7 @@
                 <p class="muted">Total : {{ ee_response_copy_text|french_wordcount }} mots{% if response_content.reformulation %}, titre compris{% endif %} · 120–180 mots</p>
               </div>
               <div class="writing-response-controls">
-                {% include "study/audio/partials/read_aloud_button.html" with label="Lire cette réponse en français" compact=True only %}
+                {% include "study/audio/partials/read_aloud_button.html" with label="Lire la consigne et la réponse avec la voix de l’appareil" compact=True only %}
                 {% if ee_model_preview %}{% include "study/expression/ee/tache_3/partials/model_preview_button.html" %}{% endif %}
                 {% if can_edit_response %}
                   <a class="icon-button" href="{% subject_url 'study:edit_response' part.slug task.slug selected_prompt.pk %}" data-response-edit aria-label="Modifier la réponse" title="Modifier">
@@ -26,7 +26,7 @@
                 {% include "study/expression/partials/response_copy_button.html" with source_id="ee-tache-three-response-content" label_hidden=True only %}
               </div>
             </div>
-          </header><div class="ee-response-card__parts" data-read-aloud-text data-read-aloud-value="{{ ee_response_copy_text }}" {% speech_attrs ee_response_copy_text private=response_content.is_personal %} lang="fr">{% if response_content.position %}<section class="ee-response-part section-card--ee-synthese">
+          </header><div class="ee-response-card__parts" data-read-aloud-text data-read-aloud-value="{{ ee3_reading_text }}" {% speech_attrs ee3_reading_text private=response_content.is_personal %} lang="fr">{% if response_content.position %}<section class="ee-response-part section-card--ee-synthese">
           <div class="spine-label">Partie 1 — Synthèse <span class="spine-count">· {{ response_content.position|french_wordcount }} mots</span></div>
           <p class="spine-text">{{ response_content.position }}</p>
         </section>

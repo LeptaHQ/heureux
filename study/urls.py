@@ -107,11 +107,23 @@ urlpatterns = [
     ),
     path(
         "expression/ecrite/tache-2/audio/<int:sujet_id>/<slug:track>/<str:fingerprint>/preparer/",
-        audio.ee2_audio_prepare, name="ee2_audio_prepare",
+        audio.writing_audio_prepare, name="ee2_audio_prepare",
     ),
     path(
         "expression/ecrite/tache-2/audio/<int:sujet_id>/<slug:track>/<str:fingerprint>/",
-        audio.ee2_audio, name="ee2_audio",
+        audio.writing_recording, name="ee2_audio",
+    ),
+    path(
+        "expression/ecrite/tache-3/sujets/<int:prompt_id>/audios-enregistres/",
+        audio.ee3_audio_playlist, name="ee3_audio_playlist",
+    ),
+    path(
+        "expression/ecrite/tache-3/audio/<int:sujet_id>/<slug:track>/<str:fingerprint>/preparer/",
+        audio.writing_audio_prepare, {"tache": 3}, name="ee3_audio_prepare",
+    ),
+    path(
+        "expression/ecrite/tache-3/audio/<int:sujet_id>/<slug:track>/<str:fingerprint>/",
+        audio.writing_recording, {"tache": 3}, name="ee3_audio",
     ),
     path(
         "expression/orale/tache-3/sujets/<int:prompt_id>/audios-enregistres/",

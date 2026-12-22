@@ -244,7 +244,9 @@
     var walker = document.createTreeWalker(element, flags, {
       acceptNode: function (node) {
         var host = node.nodeType === 1 ? node : node.parentElement;
-        if (host.closest("[data-annotation-exclude], .sr-only, [aria-hidden='true'], script, style"))
+        // A spoken title can sit inside a header excluded from saved annotations.
+        var excluded = host.closest("[data-annotation-exclude], .sr-only, [aria-hidden='true'], script, style");
+        if (excluded && element.contains(excluded))
           return NodeFilter.FILTER_REJECT;
         if (node.nodeType === 1 && !node.matches("br, p, li, th, td, h1, h2, h3, h4, h5, h6, blockquote"))
           return NodeFilter.FILTER_SKIP;
@@ -375,6 +377,9 @@
     var subject = writing ? player.closest("[data-ee2-audio-scope]") : scope;
     var prompt = subject && subject.querySelector("[data-eo3-read-prompt]");
     var fields = !scope ? [] : (writing || transcript) ? [scope] : Array.from(scope.querySelectorAll("[data-response-field]"));
+    if (writing && scope && scope.hasAttribute("data-timed-response-parts")) {
+      fields = Array.from(scope.querySelectorAll(".spine-text"));
+    }
     var entries = [];
     var estimated = false;
     if (transcript) {

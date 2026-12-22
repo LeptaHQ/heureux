@@ -2294,7 +2294,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
               const selectors = [
                 ".ee-source-docs p",
                 ".section-card--ee-synthese .spine-text",
-                '[data-outline-label="Argument 1"]',
+                ".section-card--ee-point-de-vue .spine-text",
               ];
               const anchors = selectors.map(selector => {
                 const value = root.querySelector(selector).textContent.trim();
@@ -2371,22 +2371,10 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 response_card = self.page.locator(".section-card--ee-response")
                 expect(response_card.locator(".ee-response-card__head .spine-label")).to_have_text("Réponse modèle")
                 expect(response_card.locator(".ee-response-part")).to_have_count(2)
-                expect(
-                    response_card.locator("[data-outline-label]")
-                ).to_have_count(5)
-                expect(response_card.get_by_role("group", name="Nuance")).to_contain_text("Cependant,")
-                self.assertEqual(
-                    response_card.locator("[data-outline-label]").evaluate_all(
-                        "nodes => nodes.map(node => node.dataset.outlineLabel)"
-                    ),
-                    [
-                        "Position",
-                        "Argument 1",
-                        "Argument 2",
-                        "Nuance",
-                        "Conclusion",
-                    ],
-                )
+                expect(response_card.locator("[data-outline-label]")).to_have_count(0)
+                opinion = response_card.locator(".section-card--ee-point-de-vue p")
+                expect(opinion).to_have_count(1)
+                expect(opinion).to_have_text(response.position_claire)
                 expect(root.locator("mark.user-highlight")).to_have_count(3)
                 self.assertEqual(
                     root.locator("mark.user-highlight").all_text_contents(),
@@ -2514,7 +2502,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         prompt = Prompt.objects.get(content_key=months[0].combinaisons[0].content_key)
         self.page.goto(self.live_server_url + prompt_detail_url(prompt))
         root = self.page.locator(
-            ".section-card--ee-response [data-outline-label='Position']"
+            ".section-card--ee-response .section-card--ee-point-de-vue .spine-text"
         )
         progress_status = self.page.locator(
             f'[data-subject-progress-status="{prompt.response_id}"]'

@@ -22,33 +22,6 @@ from study.navigation.routing import TACHE_TWO_PROMPT_KEY, prompt_detail_url
 from study.expression.eo.tache_2.dialogues import dialogue_response, published_dialogue, question_presentation
 
 
-_EE_TACHE_THREE_POSITION_PATTERN = re.compile(
-    r"(?P<stance>Pour ma part,.*?\s+)"
-    r"(?P<argument_1>(?:Tout d[’']abord,|En effet,(?!.*Tout d[’']abord,)).*?\s+)"
-    r"(?P<argument_2>De plus,.*?\s+)?"
-    r"(?P<nuance>(?:Cependant|Toutefois|Néanmoins|En revanche),.*?\s+)?"
-    r"(?P<conclusion>En conclusion,.*)",
-    re.DOTALL,
-)
-
-
-def ee_tache_three_position_blocks(text):
-    match = _EE_TACHE_THREE_POSITION_PATTERN.fullmatch(text)
-    if not match:
-        return ()
-    blocks = []
-    first_label = "Argument 1" if match["argument_2"] else "Argument"
-    for label, value in zip(
-        ("Position", first_label, "Argument 2", "Nuance", "Conclusion"),
-        match.groups(),
-    ):
-        if value:
-            # Keep personal line breaks in the annotation text, outside the labels.
-            block = value.rstrip()
-            blocks.append({"label": label, "text": block, "separator": value[len(block):]})
-    return tuple(blocks)
-
-
 class QuestionText(HTMLParser):
     """Read the actual template's text offsets in browser UTF-16 units."""
 
@@ -198,9 +171,6 @@ def _ee_tache_three_root_context(prompt, content):
             (source.document1, source.document2)
         ),
         "ee_response_copy_text": copy_text,
-        "ee_position_blocks": ee_tache_three_position_blocks(
-            content.position_claire
-        ),
     }
 
 

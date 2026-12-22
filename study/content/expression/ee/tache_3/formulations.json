@@ -2840,8 +2840,8 @@
           "source_field": "position_claire"
         },
         {
-          "french": "Cependant, quand les élèves comparent les marques, ceux qui n’ont pas les moyens de se les offrir risquent de se sentir exclus.",
-          "english": "However, when pupils compare brands, those who cannot afford them may feel left out.",
+          "french": "Cependant, en juin, les élèves risquent d’avoir trop chaud si l’école impose aussi un pantalon long.",
+          "english": "However, in June, pupils may get too hot if the school also requires them to wear long trousers.",
           "source_key": "ee-tache3:decembre:combinaison-10",
           "source_field": "position_claire"
         },
@@ -2945,8 +2945,8 @@
           "source_field": "position_claire"
         },
         {
-          "french": "De plus, les vêtements permettent aux jeunes d’exprimer leurs goûts. Le tee-shirt d’un groupe de musique peut même lancer une conversation entre deux élèves. Cependant, quand les élèves comparent les marques, ceux qui n’ont pas les moyens de se les offrir risquent de se sentir exclus. En conclusion, je laisserais les élèves choisir leur tenue, mais je leur demanderais d’éviter les grands logos de marques.",
-          "english": "In addition, clothes help teenagers show what they like. Wearing a favourite band's T-shirt can even start a conversation between two pupils. However, when pupils compare brands, those who cannot afford them may feel left out. In conclusion, I would let pupils choose what to wear but ask them to avoid large brand logos.",
+          "french": "De plus, les élèves gagnent du temps le matin, car ils savent déjà quel haut porter. Cependant, en juin, les élèves risquent d’avoir trop chaud si l’école impose aussi un pantalon long. En conclusion, je rendrais le polo obligatoire, mais je laisserais chacun choisir le reste de sa tenue.",
+          "english": "In addition, pupils save time in the morning because they already know which top to wear. However, in June, pupils may get too hot if the school also requires them to wear long trousers. In conclusion, I would make the polo shirt compulsory but let each pupil choose the rest of their outfit.",
           "source_key": "ee-tache3:decembre:combinaison-10",
           "source_field": "position_claire"
         },
@@ -3022,8 +3022,8 @@
           "source_field": "position_claire"
         },
         {
-          "french": "En conclusion, je laisserais les élèves choisir leur tenue, mais je leur demanderais d’éviter les grands logos de marques.",
-          "english": "In conclusion, I would let pupils choose what to wear but ask them to avoid large brand logos.",
+          "french": "En conclusion, je rendrais le polo obligatoire, mais je laisserais chacun choisir le reste de sa tenue.",
+          "english": "In conclusion, I would make the polo shirt compulsory but let each pupil choose the rest of their outfit.",
           "source_key": "ee-tache3:decembre:combinaison-10",
           "source_field": "position_claire"
         },
@@ -3264,8 +3264,8 @@
           "source_field": "position_claire"
         },
         {
-          "french": "Cependant, quand les élèves comparent les marques, ceux qui n’ont pas les moyens de se les offrir risquent de se sentir exclus.",
-          "english": "However, when pupils compare brands, those who cannot afford them may feel left out.",
+          "french": "Tout d’abord, porter le même polo peut réduire la pression liée aux marques. Par exemple, un élève ne se sent plus obligé de porter le même tee-shirt de marque que ses amis.",
+          "english": "First of all, wearing the same polo shirt can reduce the pressure to wear brand names. For example, a pupil no longer feels they have to wear the same brand-name T-shirt as their friends.",
           "source_key": "ee-tache3:decembre:combinaison-10",
           "source_field": "position_claire"
         }
@@ -3328,9 +3328,9 @@
       "french": "Une règle commune doit laisser plusieurs choix pour respecter le confort et les besoins de chacun.",
       "english": "A shared rule should leave several choices to respect everyone's comfort and needs.",
       "usage": "Distinguish a consistent policy from total uniformity, then give a concrete example of the choice it allows.",
-      "grammar": "« Laisser » takes a direct object here. « chacun » is singular. In a document summary, do not add an argument that the source does not make.",
-      "example": "Cependant, quand les élèves comparent les marques, ceux qui n’ont pas les moyens de se les offrir risquent de se sentir exclus. En conclusion, je laisserais les élèves choisir leur tenue, mais je leur demanderais d’éviter les grands logos de marques.",
-      "example_english": "However, when pupils compare brands, those who cannot afford them may feel left out. In conclusion, I would let pupils choose what to wear but ask them to avoid large brand logos.",
+      "grammar": "Use « rendre » + noun + adjective for the rule (« rendre le polo obligatoire ») and « laisser » + person + infinitive for the choice (« laisser chacun choisir »).",
+      "example": "Cependant, en juin, les élèves risquent d’avoir trop chaud si l’école impose aussi un pantalon long. En conclusion, je rendrais le polo obligatoire, mais je laisserais chacun choisir le reste de sa tenue.",
+      "example_english": "However, in June, pupils may get too hot if the school also requires them to wear long trousers. In conclusion, I would make the polo shirt compulsory but let each pupil choose the rest of their outfit.",
       "source_key": "ee-tache3:decembre:combinaison-10",
       "transfer_prompt": "Suggest a clothing policy that allows for hot weather and different physical needs.",
       "essential": false,
@@ -3339,8 +3339,8 @@
       ],
       "examples": [
         {
-          "french": "Cependant, quand les élèves comparent les marques, ceux qui n’ont pas les moyens de se les offrir risquent de se sentir exclus. En conclusion, je laisserais les élèves choisir leur tenue, mais je leur demanderais d’éviter les grands logos de marques.",
-          "english": "However, when pupils compare brands, those who cannot afford them may feel left out. In conclusion, I would let pupils choose what to wear but ask them to avoid large brand logos.",
+          "french": "Cependant, en juin, les élèves risquent d’avoir trop chaud si l’école impose aussi un pantalon long. En conclusion, je rendrais le polo obligatoire, mais je laisserais chacun choisir le reste de sa tenue.",
+          "english": "However, in June, pupils may get too hot if the school also requires them to wear long trousers. In conclusion, I would make the polo shirt compulsory but let each pupil choose the rest of their outfit.",
           "source_key": "ee-tache3:decembre:combinaison-10",
           "source_field": "position_claire"
         }

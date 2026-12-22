@@ -38,7 +38,6 @@ from study.models import (
     PersonalWritingResponse, Prompt, Task,
 )
 from study.navigation.routing import prompt_detail_url, subject_representatives
-from study.notes.anchors import ee_tache_three_position_blocks
 
 from .comprehension import (
     COMPREHENSION_ROUTE_NAMES, _active_simulations, _prepare_comprehension_test,
@@ -98,7 +97,7 @@ def _entry(task, slug, label):
         "task": task.short_label, "label": label,
         "url": reverse("study:offline_theme", args=[task.part.slug, task.slug, slug]),
         "supportsAudio": (
-            (task.part.slug == "ee" and task.slug == "tache-2" and settings.FRENCH_AUDIO_ENABLED)
+            (task.part.slug == "ee" and task.slug in ("tache-2", "tache-3") and settings.FRENCH_AUDIO_ENABLED)
             or (task.part.slug == "eo" and task.slug == "tache-3" and settings.EO3_AUDIO_ENABLED)
         ),
     }
@@ -302,10 +301,10 @@ def _responses(user, task, slug, audio):
             source = registry.ee_tache_three_sources_by_key().get(prompt.content_key)
             if source is None:
                 raise Http404
-            page.update(
-                comparison=source[1],
-                ee_position_blocks=ee_tache_three_position_blocks(value.position_claire),
-            )
+            page["comparison"] = source[1]
+            if audio:
+                track = writing_audio.tache_three_source(prompt, value, user.pk)
+                tracks.setdefault(track, []).append(page)
         elif eo3:
             model = reviewed_model(response, prompt)
             arguments = annotation_arguments(prompt, value)
@@ -332,7 +331,7 @@ def _responses(user, task, slug, audio):
             )
         pages.append(page)
     if tracks:
-        for track, player in _recordings(tracks, public_sources=public):
+        for track, player in _recordings(tracks, writing=task.part.slug == "ee", public_sources=public):
             for page in tracks[track]:
                 page["audio"] = player
     return pages

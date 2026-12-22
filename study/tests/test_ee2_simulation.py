@@ -244,7 +244,7 @@ class EE2SimulationTests(TestCase):
         newest, stale = "Mon brouillon déjà enregistré.", "Mes changements dans un autre onglet."
         self.assertRedirects(self.client.post(url, {
             "action": "save", "body": newest, "draft_revision": old_revision,
-        }), url + "?saved=1")
+        }), url)
 
         rejected = self.client.post(timer, {
             "timer_minutes": "7", "timer_seconds": "30", "body": stale, "draft_revision": old_revision,

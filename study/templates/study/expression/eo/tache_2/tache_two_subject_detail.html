@@ -4,8 +4,6 @@
 
 {% block content %}
 {% include "study/expression/partials/task_nav.html" with compact=True %}
-{% if personal_saved %}<div class="notice">Votre version personnelle a été enregistrée et sera utilisée pendant les révisions.</div>{% endif %}
-{% if personal_reset %}<div class="notice">Les questions modèles sont de nouveau utilisées.</div>{% endif %}
 
 <article class="tache-two-subject-detail" style="--subject-accent: {{ task.color }};">
   <header class="tache-two-subject-detail__hero">

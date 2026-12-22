@@ -186,7 +186,7 @@ class GitHubCopilotTests(TestCase):
             with self.captureOnCommitCallbacks(execute=True):
                 for action in ("save", "expire"):
                     self.assertRedirects(
-                        self.client.post(page, {**data, "action": action}), page + "?saved=1",
+                        self.client.post(page, {**data, "action": action}), page,
                         fetch_redirect_response=False,
                     )
                 invalid = self.client.post(page, {**data, "action": "submit", "body": "Bonjour."})

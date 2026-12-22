@@ -174,11 +174,11 @@ Pour ma part, j’achèterais parfois un vêtement de marque à mon enfant, à c
 
 Les deux documents abordent le port de l’uniforme scolaire au Québec. Le premier estime qu’une tenue commune réduit la pression des marques et facilite la préparation du matin. En revanche, le second rapporte que des adolescents trouvent l’uniforme trop chaud, peu confortable et incompatible avec l’expression de leur personnalité.
 
-**Partie 2 — Point de vue personnel (108 mots)**
+**Partie 2 — Point de vue personnel (106 mots)**
 
-Pour ma part, je suis favorable à l’uniforme scolaire au Québec, à condition que les élèves puissent adapter leur tenue à leurs goûts et à la saison. Tout d’abord, porter le même polo peut réduire la pression liée aux marques. Par exemple, un élève ne se sent plus obligé de porter le même tee-shirt de marque que ses amis. De plus, les élèves gagnent du temps le matin, car ils savent déjà quel haut porter. Cependant, en juin, les élèves risquent d’avoir trop chaud si l’école impose aussi un pantalon long. En conclusion, je rendrais le polo obligatoire, mais je laisserais chacun choisir le reste de sa tenue.
+Pour ma part, je suis contre l’uniforme obligatoire dans les écoles du Québec. Tout d’abord, une tenue imposée n’est pas toujours confortable. Par exemple, en juin, quand il fait chaud, un élève peut se sentir mieux en short qu’en pantalon d’uniforme. De plus, les vêtements permettent aux jeunes d’exprimer leurs goûts. Le tee-shirt d’un groupe de musique peut même lancer une conversation entre deux élèves. Cependant, quand les élèves comparent les marques, ceux qui n’ont pas les moyens de se les offrir risquent de se sentir exclus. En conclusion, je laisserais les élèves choisir leur tenue, mais je leur demanderais d’éviter les grands logos de marques.
 
-**Total : 164 mots (titre compris)**
+**Total : 162 mots (titre compris)**
 
 ---
 

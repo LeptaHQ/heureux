@@ -4,11 +4,7 @@
 
 {% block content %}
 {% include "study/expression/partials/task_nav.html" %}
-{% if not ee_response %}
-  {% if personal_saved %}<div class="notice">{% if single_response_eo3 %}Réponse enregistrée.{% else %}Votre version personnelle a été enregistrée et sera utilisée pendant les révisions.{% endif %}</div>{% endif %}
-  {% if personal_reset %}<div class="notice">La réponse d'origine est de nouveau utilisée.</div>{% endif %}
-  {% include "study/expression/partials/prompt_navigation.html" %}
-{% endif %}
+{% if not ee_response %}{% include "study/expression/partials/prompt_navigation.html" %}{% endif %}
 <div class="detail-head{% if ee_response %} detail-head--compact{% endif %}">
   {% if single_response_eo3 %}<div class="section-card__head">{% endif %}
   <p class="eyebrow">

@@ -1471,8 +1471,8 @@ existing vocabulary features.
 Each EE and EO task has shared models. EE1 and EE2 have one model per canonical
 subject in `study/content/expression/ee/tache_<n>/responses/`. Equivalent EE3
 publications share an opinion and progress, but each title and synthesis follows
-the selected month's documents in their published order. Partie 2 appears as
-one paragraph without labels for the individual arguments. Use the book
+the selected month's documents in their published order. EE3 keeps the line
+breaks entered by the writer without adding argument labels. Use the book
 button to preview the selected publication’s model without changing a draft.
 Confirm **Rétablir le modèle** to deactivate the personal version for the group.
 EO1 uses `study/content/expression/eo/tache_1/presentation.md`.

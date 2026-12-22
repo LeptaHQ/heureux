@@ -13,6 +13,7 @@ from datetime import datetime, timedelta
 from uuid import UUID
 
 from django.conf import settings
+from django.contrib import messages
 from django.db import DatabaseError, InterfaceError, connections, transaction
 from django.db.models import Count, Exists, F, Max, OuterRef, Q
 from django.http import Http404, HttpResponseBadRequest, JsonResponse
@@ -196,9 +197,9 @@ def _subject_id(value):
     return int(value) if 0 < len(value) <= 18 and value.isascii() and value.isdecimal() else None
 
 
-def _attempt_url(request, spec, attempt_id, *, saved=False):
+def _attempt_url(request, spec, attempt_id):
     return subject_selection_url(
-        reverse(spec.route_names["attempt"], args=[attempt_id], query={"saved": 1} if saved else None),
+        reverse(spec.route_names["attempt"], args=[attempt_id]),
         request,
     )
 
@@ -872,7 +873,8 @@ def attempt(request, spec, attempt_id):
         fields = [*draft, "last_saved_at"]
         if action in {"save", "expire"}:
             attempt.save(update_fields=fields)
-            return redirect(_attempt_url(request, spec, attempt.pk, saved=True))
+            messages.success(request, "Brouillon enregistré.")
+            return redirect(_attempt_url(request, spec, attempt.pk))
 
         if action == "abandon":
             _freeze_legacy_ee2_limits(attempt, spec)

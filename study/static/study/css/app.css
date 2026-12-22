@@ -2857,9 +2857,6 @@ button.eo2-dialogue__number:disabled { color: var(--text-soft); cursor: default;
   display: grid;
   gap: 1rem;
 }
-.eo1-response-page .notice {
-  margin: 0;
-}
 .eo1-response-form {
   max-width: none;
   gap: 1rem;
@@ -7030,6 +7027,11 @@ html[data-collection-view-mode="table"]
   display: grid;
   gap: 1rem;
 }
+[data-timed-response-parts] .spine-text,
+#ee3-model .methodology-dialog__body :is(h3, .spine-text) {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
 .ee-response-part + .ee-response-part {
   padding-top: 1rem;
   border-top: 1px solid var(--border);
@@ -9634,6 +9636,30 @@ html[data-input-mode="pen"] .selection-translate__shortcut { display: none; }
   font-weight: 700;
   text-align: center;
   transform: translateX(-50%);
+}
+.response-toast {
+  left: auto;
+  right: max(1rem, env(safe-area-inset-right));
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  box-shadow: var(--shadow-sm);
+  pointer-events: none;
+  transform: none;
+  animation: response-toast 2.2s ease-in-out forwards;
+}
+@keyframes response-toast {
+  0%, 100% { opacity: 0; transform: translateX(calc(100% + 1rem)); }
+  10%, 90% { opacity: 1; transform: none; }
+  100% { visibility: hidden; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .response-toast {
+    animation: response-toast-hide 0s 2s forwards;
+  }
+  @keyframes response-toast-hide {
+    to { visibility: hidden; }
+  }
 }
 .prompt-copy-toast.is-error {
   border-color: color-mix(in srgb, var(--accent) 35%, var(--border));

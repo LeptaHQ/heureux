@@ -2621,6 +2621,34 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             2,
         )
 
+    def test_ee3_preserves_typed_paragraphs_and_confirms_the_save_once(self):
+        self._import_ee_tache_three_content()
+        prompt = Prompt.objects.get(content_key="ee-tache3:aout:combinaison-1")
+        prompt.response.position_claire = "Première idée.\n\nDeuxième idée."
+        prompt.response.save(update_fields=["position_claire"])
+        self.page.goto(self.live_server_url + prompt_detail_url(prompt))
+        self.page.locator("[data-response-edit]").click()
+        synthesis = "Le premier document présente un avantage.\nLe second le nuance."
+        opinion = "Pour ma part, je suis d’accord.\n\nVoici pourquoi.\nUn exemple."
+        self.page.locator("[name='position']").fill(synthesis)
+        self.page.locator("[name='position_claire']").fill(opinion)
+        self.page.get_by_role("button", name="Enregistrer ma réponse").click()
+
+        toast = self.page.locator(".response-toast")
+        expect(toast).to_be_visible()
+        expect(toast).to_have_text("Réponse enregistrée.")
+        expect(toast).to_have_css("position", "fixed")
+        self.assertEqual(self.page.locator(".section-card--ee-synthese p").inner_text(), synthesis)
+        self.assertEqual(self.page.locator(".section-card--ee-point-de-vue p").inner_text(), opinion)
+        expect(toast).to_be_hidden(timeout=4000)
+        self.page.reload()
+        expect(toast).to_have_count(0)
+        self.page.get_by_role("button", name="Voir la réponse modèle").click()
+        self.assertEqual(self.page.locator("#ee3-model p").last.inner_text(), prompt.response.position_claire)
+        self.page.locator("#ee3-model [data-dialog-close]").click()
+        self.page.locator("[data-response-edit]").click()
+        expect(self.page.locator("[name='position_claire']")).to_have_value(opinion)
+
     def test_ee3_model_preview_preserves_draft_and_restores_only_on_confirmation(self):
         self._import_ee_tache_three_content()
         prompt = Prompt.objects.get(content_key="ee-tache3:mai:combinaison-4")
@@ -8535,9 +8563,8 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             name="Enregistrer mes questions et ma note",
             exact=True,
         ).click()
-        self.page.wait_for_url(
-            self.live_server_url + subject_path + "?saved=1"
-        )
+        self.page.wait_for_url(self.live_server_url + subject_path)
+        expect(self.page.locator(".response-toast")).to_have_text("Questions enregistrées.")
         self.assertEqual(
             self.page.locator("[data-tache-two-question]").count(),
             9,

@@ -176,7 +176,7 @@ class PersonalResponseTests(TestCase):
 
         self.assertRedirects(
             result,
-            response_detail_url(self.response) + "?saved=1",
+            response_detail_url(self.response),
             fetch_redirect_response=False,
         )
         personal = PersonalResponse.objects.get(
@@ -231,7 +231,7 @@ class PersonalResponseTests(TestCase):
 
         self.assertRedirects(
             result,
-            response_detail_url(self.response) + "?reset=1",
+            response_detail_url(self.response),
             fetch_redirect_response=False,
         )
         self.assertFalse(
@@ -411,7 +411,7 @@ class TacheTwoPersonalResponseTests(TestCase):
 
         self.assertRedirects(
             result,
-            self.detail_url + "?saved=1",
+            self.detail_url,
             fetch_redirect_response=False,
         )
         personal = PersonalResponse.objects.get(
@@ -437,6 +437,7 @@ class TacheTwoPersonalResponseTests(TestCase):
             + f"?kind=spine&response={self.response.pk}"
         ).json()
         self.assertContains(owner_detail, "Version personnelle")
+        self.assertContains(owner_detail, "Questions enregistrées.")
         self.assertContains(owner_detail, "Quel est votre budget personnel ?")
         self.assertNotContains(owner_detail, "Samedi matin me conviendrait.")
         self.assertEqual(
@@ -482,7 +483,7 @@ class TacheTwoPersonalResponseTests(TestCase):
 
         self.assertRedirects(
             result,
-            self.detail_url + "?reset=1",
+            self.detail_url,
             fetch_redirect_response=False,
         )
         self.assertFalse(

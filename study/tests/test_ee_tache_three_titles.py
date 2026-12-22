@@ -22,6 +22,7 @@ from study.models import (
     Card,
     CardState,
     CardType,
+    ContentImportState,
     OralStateSnapshot,
     PersonalResponse,
     Prompt,
@@ -369,6 +370,54 @@ class EeTacheThreeTitlePageTests(TestCase):
 
         self.assertEqual(PersonalResponse.objects.get().response, oral)
         self.assertEqual(OralStateSnapshot.objects.get().response, oral)
+
+    def test_uniform_revert_keeps_the_already_published_answer_and_later_private_edits(self):
+        migration = import_module("study.migrations.0101_restore_ee3_quebec_uniform")
+        prompt = Prompt.objects.get(content_key=migration.SUBJECT)
+        response = prompt.response
+        response.position_claire = "L’avis déjà publié."
+        response.save(update_fields=["position_claire"])
+        ContentImportState.objects.create(pk=f"ee3:{response.pk}", fingerprint=migration.REWRITE)
+        author = factories.make_user("corn")
+        author.is_staff = author.is_superuser = True
+        author.save()
+        later = PersonalResponse.objects.create(
+            user=author, response=response, position="Ma synthèse.", position_claire="Mon brouillon suivant.",
+        )
+        PersonalResponse.objects.filter(pk=later.pk).update(updated_at=migration.REQUESTED_AT + timedelta(seconds=1))
+
+        migration.restore_uniform(apps, SimpleNamespace(connection=connection))
+        self.command._import_responses(self.responses, self.themes, self.families)
+
+        page = self.client.get(prompt_detail_url(prompt))
+        self.assertEqual(page.context["response_content"].position_claire, response.position_claire)
+        self.assertTrue(PersonalResponse.objects.filter(pk=later.pk).exists())
+
+    def test_uniform_revert_publishes_a_newly_saved_answer_verbatim_only_for_this_subject(self):
+        migration = import_module("study.migrations.0101_restore_ee3_quebec_uniform")
+        prompt = Prompt.objects.get(content_key=migration.SUBJECT)
+        author = factories.make_user("corn")
+        author.is_staff = author.is_superuser = True
+        author.save()
+        saved = PersonalResponse.objects.create(
+            user=author, response=prompt.response, reformulation="Mon titre", position="Ma synthèse.",
+            position_claire="Mon avis, sans réécriture.",
+        )
+        other = PersonalResponse.objects.create(user=self.user, response=prompt.response, position="Privé")
+        unrelated = PersonalResponse.objects.create(user=author, response=self.prompt.response, position="Autre sujet")
+        PersonalResponse.objects.update(updated_at=migration.REQUESTED_AT)
+
+        migration.restore_uniform(apps, SimpleNamespace(connection=connection))
+        rows = self.command._import_responses(self.responses, self.themes, self.families)
+        self.command._import_prompts(self.responses, rows, self.themes, self.families)
+
+        self.assertCountEqual(PersonalResponse.objects.all(), [other, unrelated])
+        self.client.force_login(author)
+        page = self.client.get(prompt_detail_url(prompt))
+        self.assertFalse(page.context["response_content"].is_personal)
+        self.assertEqual(self.copied_answer(page), "\n\n".join((
+            saved.reformulation, saved.position, saved.position_claire,
+        )))
 
     def test_reimport_preserves_identity_private_state_and_historical_snapshots(self):
         response = self.prompt.response

@@ -1404,7 +1404,8 @@ class EeTacheThreePageTests(TestCase):
         self.assertEqual(personal.conclusion, "")
 
         personalized = self.client.get(saved.url)
-        self.assertNotContains(personalized, "Réponse enregistrée.")
+        self.assertContains(personalized, "Réponse enregistrée.")
+        self.assertNotContains(personalized, 'class="notice"')
         personal_annotation_key = variant_annotation_key(
             prompt,
             personalized.context["response_content"],
@@ -1486,7 +1487,8 @@ class EeTacheThreePageTests(TestCase):
         )
         reset = self.client.post(edit_url + "?deduplicate=0", {"action": "reset"}, follow=True)
         self.assertRedirects(reset, detail_url + "?deduplicate=0")
-        self.assertNotContains(reset, "La réponse d'origine est de nouveau utilisée.")
+        self.assertContains(reset, "Modèle rétabli.")
+        self.assertNotContains(reset, 'class="notice"')
         personal.refresh_from_db()
         self.assertFalse(personal.is_active)
         self.assertEqual(personal.reformulation, edited_payload["reformulation"])

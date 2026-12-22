@@ -2093,7 +2093,7 @@ class EoTacheOneResponseViewTests(TestCase):
 
         self.assertRedirects(
             response,
-            f"{self.url}?saved=1",
+            self.url,
             fetch_redirect_response=False,
         )
         personal = PersonalTaskResponse.objects.get(user=self.user)
@@ -2104,11 +2104,12 @@ class EoTacheOneResponseViewTests(TestCase):
             "Je travaille chez Microsoft.",
         )
 
-        page = self.client.get(f"{self.url}?saved=1")
+        page = self.client.get(response.url)
 
         self.assertFalse(page.context["editing"])
         self.assertEqual(page.context["word_count"], _ee_word_count(personal.body))
-        self.assertContains(page, "Votre réponse a été enregistrée.")
+        self.assertContains(page, "Réponse enregistrée.")
+        self.assertNotContains(self.client.get(response.url), "Réponse enregistrée.")
         self.assertContains(
             page,
             "<p>Je m’appelle Cornelius, j’ai vingt-six ans.</p>",
@@ -2353,16 +2354,16 @@ class EoTacheOneResponseViewTests(TestCase):
 
         self.assertRedirects(
             response,
-            f"{self.url}?deleted=1",
+            self.url,
             fetch_redirect_response=False,
         )
         self.assertFalse(
             PersonalTaskResponse.objects.filter(user=self.user).exists()
         )
-        page = self.client.get(f"{self.url}?deleted=1")
+        page = self.client.get(response.url)
         self.assertFalse(page.context["editing"])
         self.assertEqual(page.context["body_value"], catalogue.eo_tache_one_model())
-        self.assertContains(page, "Votre réponse a été supprimée.")
+        self.assertContains(page, "Modèle rétabli.")
 
     def test_unknown_actions_and_methods_are_rejected(self):
         self.assertEqual(

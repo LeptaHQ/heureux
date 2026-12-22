@@ -33,7 +33,6 @@
 
     {% if error %}<div class="auth-error" role="alert">{{ error }}</div>{% endif %}
     {% if draft_conflict %}<a class="btn" href="{% subject_url route_names.attempt attempt.pk %}">Recharger le brouillon enregistré</a>{% endif %}
-    {% if request.GET.saved and not error %}<div class="notice" role="status">Brouillon enregistré.</div>{% endif %}
 
     <form id="writing-form" method="post" class="ee1-writing-form" data-writing-form data-ee1-form>
       {% csrf_token %}

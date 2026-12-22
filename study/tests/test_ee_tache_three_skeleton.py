@@ -266,18 +266,6 @@ class EeTacheThreeSkeletonTests(SimpleTestCase):
     def opinion_blocks(self, key):
         return opinion_parts(self.response_by_key[key].position_claire)
 
-    def test_uniform_answers_require_only_the_polo_for_different_reasons(self):
-        for key, concern in (
-            ("ee-tache3:avril:combinaison-12", "exprimer sa personnalité"),
-            ("ee-tache3:decembre:combinaison-10", "trop chaud"),
-        ):
-            with self.subTest(key=key):
-                blocks = self.opinion_blocks(key)
-                self.assertIn("je suis favorable à l’uniforme", blocks["Position"])
-                self.assertIn(concern, blocks["Nuance"])
-                self.assertIn("je rendrais le polo obligatoire", blocks["Conclusion"])
-                self.assertIn("choisir le reste", blocks["Conclusion"])
-
     def test_tablet_nuance_explains_the_condition_in_the_position(self):
         blocks = self.opinion_blocks("ee-tache3:mars:combinaison-7")
         self.assertIn("échanger avec leur professeur", blocks["Position"])

@@ -6,6 +6,7 @@ import json
 import unicodedata
 
 from django.conf import settings
+from django.contrib import messages
 from django.db import transaction
 from django.db.models import Count, Exists, F, OuterRef, Prefetch, Q, Value, Window
 from django.db.models.functions import RowNumber, TruncDate
@@ -2398,8 +2399,6 @@ def task_subject_detail(
             "subject_annotation_key": subject_annotation_key,
             "response": response,
             "subject_progress": subject_progress,
-            "personal_saved": request.GET.get("saved") == "1",
-            "personal_reset": request.GET.get("reset") == "1",
             **oral_context,
         },
     )
@@ -2621,7 +2620,8 @@ def eo_tache_one_response(request):
                 user=request.user,
                 task=task,
             ).delete()
-            return redirect(f"{page_url}?deleted=1")
+            messages.success(request, "Modèle rétabli.")
+            return redirect(page_url)
         if action != "save":
             return HttpResponseBadRequest("Action invalide.")
         body_value = (
@@ -2637,6 +2637,7 @@ def eo_tache_one_response(request):
         elif cleaned == model:
             if personal is not None:
                 personal.delete()
+                messages.success(request, "Modèle rétabli.")
             return redirect(page_url)
         else:
             PersonalTaskResponse.objects.update_or_create(
@@ -2644,7 +2645,8 @@ def eo_tache_one_response(request):
                 task=task,
                 defaults={"body": cleaned},
             )
-            return redirect(f"{page_url}?saved=1")
+            messages.success(request, "Réponse enregistrée.")
+            return redirect(page_url)
         editing = True
 
     word_count = content_module._ee_word_count(body_value)
@@ -2666,8 +2668,6 @@ def eo_tache_one_response(request):
             "speaking_words_per_minute": (
                 EO_TACHE_ONE_SPEAKING_WORDS_PER_MINUTE
             ),
-            "response_saved": request.GET.get("saved") == "1",
-            "response_deleted": request.GET.get("deleted") == "1",
         },
     )
 
@@ -3418,8 +3418,6 @@ def response_detail(request, part_slug, task_slug, prompt_id):
                 }
                 else {}
             ),
-            "personal_saved": request.GET.get("saved") == "1",
-            "personal_reset": request.GET.get("reset") == "1",
             **oral_context,
         },
     )
@@ -3490,8 +3488,7 @@ def edit_response(request, part_slug, task_slug, prompt_id):
                     user=request.user, response=response, is_active=False,
                     source_prompt=selected_prompt,
                 )
-        if not is_writing_tache_three:
-            detail_url += "?reset=1"
+        messages.success(request, "Modèle rétabli.")
         return redirect(routing.subject_selection_url(detail_url, request))
 
     if is_tache_two:
@@ -3572,7 +3569,9 @@ def edit_response(request, part_slug, task_slug, prompt_id):
                         ),
                     }, source_prompt=selected_prompt,
                 )
-            return redirect(routing.subject_selection_url(f"{detail_url}?saved=1" if saved else detail_url, request))
+            if saved or has_personal_response:
+                messages.success(request, "Questions enregistrées." if saved else "Modèle rétabli.")
+            return redirect(routing.subject_selection_url(detail_url, request))
         return render(
             request,
             "study/expression/response_edit.html",
@@ -3635,8 +3634,8 @@ def edit_response(request, part_slug, task_slug, prompt_id):
                 source_prompt=selected_prompt,
                 snapshot_previous=not is_eo3,
             )
-        if saved and not is_writing_tache_three:
-            detail_url += "?saved=1"
+        if saved or has_personal_response:
+            messages.success(request, "Réponse enregistrée." if saved else "Modèle rétabli.")
         return redirect(routing.subject_selection_url(detail_url, request))
 
     argument_fields = []
@@ -3816,7 +3815,6 @@ def writing_sujet_detail(request, part_slug, task_slug, sujet_id):
             "total": total,
             "sujet_choices": sujet_choices,
             "theme_navigation": theme_navigation,
-            "personal_reset": request.GET.get("reset") == "1",
         },
     )
 
@@ -3927,7 +3925,7 @@ def writing_sujet_edit(request, part_slug, task_slug, sujet_id):
                     target_key=f"writing-sujet:{canonical.pk}:model-1",
                 )
                 personal.delete()
-                detail_url += "?reset=1"
+                messages.success(request, "Modèle rétabli.")
             return redirect(routing.subject_selection_url(detail_url, request))
         if not cleaned:
             error = "Votre message ne peut pas être vide."
@@ -3939,7 +3937,8 @@ def writing_sujet_edit(request, part_slug, task_slug, sujet_id):
             PersonalWritingResponse.objects.update_or_create(
                 user=request.user, sujet=canonical, defaults={"body": cleaned},
             )
-            return redirect(routing.subject_selection_url(f"{detail_url}?saved=1", request))
+            messages.success(request, "Réponse enregistrée.")
+            return redirect(routing.subject_selection_url(detail_url, request))
 
     source = _ee_writing_sources_by_slug(tache).get(sujet.slug)
     minimum, maximum = content_module.EE_WRITING_PRACTICE_WORD_LIMITS[tache]

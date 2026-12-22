@@ -31,8 +31,8 @@ Ce dossier regroupe les **sujets sources** et l'ensemble des **réponses modèle
 - Les champs existants `heading` / `reformulation` portent le titre. Le chargeur valide
   40–60 / 80–120 mots séparément, puis 120–180 mots pour le texte complet.
   Les totaux des fichiers mensuels incluent eux aussi leur titre.
-- Le titre et le total restent hors du texte annotable. Le point de vue
-  personnel s’affiche en un seul paragraphe, sans intertitres.
+- Le titre et le total restent hors du texte annotable. La réponse conserve
+  les sauts de ligne de l’auteur, sans ajouter d’intertitres.
   Les sujets gardent leurs identifiants et leurs regroupements.
 - Pour **École & éducation** et **Santé & alimentation**, la migration `0100`
   publie les réponses retenues comme modèles communs aux sujets équivalents.

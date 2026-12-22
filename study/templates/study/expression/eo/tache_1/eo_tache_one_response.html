@@ -22,9 +22,6 @@
   {% endif %}
 </header>
 
-{% if response_saved %}<div class="notice" role="status">Votre réponse a été enregistrée.</div>{% endif %}
-{% if response_deleted %}<div class="notice" role="status">Votre réponse a été supprimée.</div>{% endif %}
-
 {% if editing %}
   <form method="post" action="{% url 'study:eo_tache_one_response' %}" class="response-edit eo1-response-form" novalidate>
     {% csrf_token %}

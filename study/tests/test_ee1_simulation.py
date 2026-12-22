@@ -441,7 +441,7 @@ class EE1SimulationTests(TestCase):
             self._attempt_url(attempt),
             {"action": "save", "body": draft, "evaluation_consent": "groq", "draft_revision": self._revision(attempt)},
         )
-        self.assertRedirects(response, self._attempt_url(attempt) + "?saved=1")
+        self.assertRedirects(response, self._attempt_url(attempt))
 
         attempt.refresh_from_db()
         attempt.deadline_at = timezone.now() - timedelta(seconds=12)
@@ -483,7 +483,7 @@ class EE1SimulationTests(TestCase):
         url = self._attempt_url(attempt) + "?deduplicate=0"
         draft = "Mon brouillon enregistré."
         response = self.client.post(url, {"action": "expire", "body": draft})
-        self.assertRedirects(response, self._attempt_url(attempt) + "?saved=1&deduplicate=0")
+        self.assertRedirects(response, url)
         stale = self.client.post(url, {"action": "expire", "body": "Le brouillon de l’ancien onglet."})
         self.assertContains(stale, f'href="{url}">Recharger le brouillon enregistré', status_code=409)
         attempt.refresh_from_db()

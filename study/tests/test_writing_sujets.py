@@ -512,7 +512,7 @@ class WritingSujetViewTests(TestCase):
 
         self.assertRedirects(
             result,
-            self._detail_url(self.multi) + "?saved=1&deduplicate=0",
+            self._detail_url(self.multi) + "?deduplicate=0",
             fetch_redirect_response=False,
         )
         personal = PersonalWritingResponse.objects.get(
@@ -765,7 +765,7 @@ class WritingSujetViewTests(TestCase):
 
         self.assertRedirects(
             result,
-            self._detail_url(self.multi) + "?reset=1",
+            self._detail_url(self.multi),
             fetch_redirect_response=False,
         )
         self.assertFalse(

@@ -179,7 +179,10 @@ class EE3SimulationTests(TestCase):
             with self.subTest(endpoint=endpoint):
                 response = self.client.post(endpoint, {**draft, **fields, "body": "Texte!"})
                 self.assertContains(response, "trop longue", status_code=400)
-        self.assertRedirects(self.client.post(url, {**draft, "action": "save"}), url + "?saved=1")
+        saved = self.client.post(url, {**draft, "action": "save"}, follow=True)
+        self.assertRedirects(saved, url)
+        self.assertContains(saved, "Brouillon enregistré.")
+        self.assertNotContains(saved, 'class="notice"')
         attempt.refresh_from_db()
         self.assertEqual((attempt.title, attempt.body, attempt.position_body), ("Titre", "Texte", "Avis"))
 
@@ -194,7 +197,7 @@ class EE3SimulationTests(TestCase):
                 "position_body": "Je défends cette idée.",
                 "evaluation_consent": "groq",
                 "draft_revision": revision,
-            }), url + "?saved=1")
+            }), url)
         wake.assert_not_called()
         attempt.refresh_from_db()
         self.assertEqual(attempt.status, WritingSimulationAttemptStatus.ACTIVE)

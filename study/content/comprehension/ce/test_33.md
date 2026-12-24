@@ -48,7 +48,7 @@ Try Q27, Q34 and Q35 together. What bothers the filmgoer, what disappoints the b
 | 11 · A fair for young jobseekers | *entre 16 et 25 ans*, *travailler rapidement*, *rencontrer des chefs d’entreprise*, *les formations existantes* | Who can visitors talk to, and what can they find out? Does the notice say anyone can sign up on the spot? |
 | 10 · News from Karim | *une étape en ville*, *la randonnée se passe bien*, *nous marchons beaucoup*, *c’est fatigant*, *la région est magnifique* | If you were Karim’s parents, what would you learn about his day? Does he ask you to tell him anything in return? |
 | 9 · Monday’s meeting | *nous commanderons*, *peux-tu en informer*, *services concernés* | Who will order lunch, and what is Ahmed personally asked to do? Find the verb that follows *Peux-tu*. |
-| 8 · A garden in a photograph | *Grand jeu*, *Envoyer une photo*, *trois gagnants* | What does everyone submit, and what do only three people receive? That difference tells you what kind of offer this is. |
+| 8 · A garden in a photograph | *Grand jeu*, *Envoyez une photo*, *trois gagnants* | What does everyone submit, and what do only three people receive? That difference tells you what kind of offer this is. |
 | 7 · Mr Damier’s good news | *l’heureux gagnant*, *venir chercher*, *votre prix* | Does *prix* mean a cost or a prize here? Try each meaning after “come and collect.” |
 | 6 · A school visit to Branféré | *classes du primaire*, *les élèves y apprennent*, *respecter la nature* | Who comes to the centre, and what should they understand better by the end of the visit? |
 | 5 · Aboard the Tip Top | *bateau*, *courants marins*, *départ de la jetée*, *marée* | What kind of outing starts at a pier and has to fit the tides? The price and group size are booking details. |
@@ -61,10 +61,14 @@ Try Q27, Q34 and Q35 together. What bothers the filmgoer, what disappoints the b
 
 ## Test 33 · Q39 — La mission scientifique de La Boudeuse
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La mission scientifique de La Boudeuse](../../../static/study/images/ce/40d642709a4a90f26241.webp)
+Le trois-mâts d’exploration La Boudeuse va ==reprendre le large== pour une nouvelle mission à caractère scientifique.
+
+Le voilier va ==mettre le cap== en septembre prochain sur ==l’Amérique du Sud et ses grands fleuves==. Il se consacrera « ==aux études scientifiques et humaines== concernant ==la biosphère==, le réchauffement climatique et le développement durable », selon la « lettre de mission » adressée à son commandant, signée du ministre d’État aux Transports et à l’Écologie.
+
+Cette « lettre de mission » de la République assigne à l’équipage un audacieux programme concernant la protection de l’environnement.
 
 **Question 39.** Selon l’article, que va faire l’équipage du voilier La Boudeuse ?
 
@@ -91,7 +95,7 @@ This “mission letter” from the French Republic gives the crew an ambitious p
 | A | Former des scientifiques à la prévention des risques écologiques. | Train scientists to prevent environmental risks. |
 | B | Innover dans les moyens de lutter contre les pollutions fluviales. | Develop new ways to combat river pollution. |
 | C | Observer l’écosystème dans une région de grands fleuves. | Observe the ecosystem in a region of great rivers. |
-| D | Préserver le gouvernement français lors d’une rencontre. | Safeguard the French government at a meeting. |
+| D | Représenter le gouvernement français lors d’une rencontre. | Represent the French government at a meeting. |
 
 **Answer: C**
 
@@ -101,7 +105,7 @@ This “mission letter” from the French Republic gives the crew an ambitious p
 
 **C.** The vessel is bound for South America’s *grands fleuves*. Its studies include *la biosphère*, the living world. **Observing the ecosystem there matches both the destination and the scientific task.**
 
-**D.** The government assigns the mission by letter. There is no meeting where the crew must protect the government, or even represent it if *préserver* is a slip for *représenter*.
+**D.** The government sends the crew a letter assigning a scientific mission. It doesn’t ask the crew to represent France at a meeting.
 
 </details>
 
@@ -128,10 +132,12 @@ This “mission letter” from the French Republic gives the crew an ambitious p
 
 ## Test 33 · Q38 — La chasse aux bonnes affaires
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La chasse aux bonnes affaires](../../../static/study/images/ce/f1dda5af197b4d7dfff6.webp)
+PRIX BAS TOUTE L’ANNÉE
+
+Des voyages aux loisirs en passant par les voitures, ==plus question de rater la bonne affaire==. Voilà pourquoi ==les fins de série==, ==les promotions==, ==les soldes== ne se sont jamais aussi bien portés. On achète surtout des vêtements, ==jusqu’à 14 articles== pour un montant moyen de 186 euros, même si on doit ==dépenser moins le reste de l’année==. Le gouvernement l’a bien compris : il vient d’octroyer deux semaines supplémentaires de soldes, à la convenance des commerçants, en dehors des mois de juillet et janvier, afin de redonner un peu de tonus aux ventes.
 
 **Question 38.** Quel est le thème de cet article ?
 
@@ -164,7 +170,7 @@ From travel and leisure to cars, nobody wants to miss out on a bargain any more.
 
 **B.** The article explains why people buy when prices are low, not how they place their orders. Neither websites nor online purchases appear.
 
-**C.** People look for bargains, buy several items when prices are reduced and may cut back later. **That’s a strategy for deciding when and how much to buy.** The extra sale weeks are a government response to this pattern, not a separate main theme.
+**C.** Shoppers look for *les promotions* and *les soldes*, buy several items at a discount and may *dépenser moins le reste de l’année*. **These are strategies for deciding when to buy and how much to spend.**
 
 **D.** Retailers are being allowed to choose extra sale dates. Changing when existing shops offer discounts is not the same as introducing a new type of shop.
 
@@ -193,10 +199,10 @@ From travel and leisure to cars, nobody wants to miss out on a bargain any more.
 
 ## Test 33 · Q37 — Les effets d’une scolarisation précoce
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les effets d’une scolarisation précoce](../../../static/study/images/ce/2f1818d842540d8ad57b.webp)
+Une scolarisation précoce permet une meilleure adaptation à l’univers scolaire et peut donc être le gage d’une réussite scolaire ultérieure. « La scolarisation ==avant 3 ans==, écrit Agnès Florin (professeur de psychologie), trouve des justifications dans les résultats de plusieurs recherches, ==au moins pour== les enfants des milieux défavorisés et sur ==certains aspects== de leur développement cognitif et langagier. Par ailleurs, l’entrée précoce à l’école permet d’éviter l’apparition de troubles ou de perturbations et joue donc ==un rôle préventif==. On trouve en effet de nombreux exemples de jeunes enfants dont ==on a pu détecter== certains problèmes psychologiques ou physiologiques ==grâce à leur entrée à l’école==. »
 
 **Question 37.** Selon l’auteur, que permet la scolarité précoce des enfants ?
 
@@ -256,10 +262,12 @@ Starting school early helps children adjust better to the school environment and
 
 ## Test 33 · Q36 — La lettre d’Annie Ernaux
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La lettre d’Annie Ernaux](../../../static/study/images/ce/388d4ad26d593e03ea09.webp)
+Dans leur nouvelle collection, les éditions Nil invitent des auteurs à se livrer à un exercice épistolaire intime en écrivant une lettre pour dire l’indicible. Le modèle est celui que Kafka rédigea à l’intention de son père et qu’il préféra ranger dans un tiroir tant l’accusation portée était peu amène.
+
+Avec L’Autre fille, missive adressée à sa sœur aînée, morte avant sa naissance, Annie Ernaux inaugure brillamment le concept, fidèle à son écriture tranchante et analytique. Rejetant le terme d’autofiction, l’écrivaine se dit fascinée par la réalité, partant à la recherche d’une vérité sur ==une mort== que ses parents lui ont ==toujours cachée==. En demandant à des auteurs de ==se libérer d’un vieux tourment==, la collection souhaite réhabiliter un genre littéraire oublié.
 
 **Question 36.** À quel résultat la participation à cette collection conduit-elle Annie Ernaux ?
 
@@ -283,7 +291,7 @@ With *The Other Daughter*, a letter to her older sister, who died before she was
 | --- | --- | --- |
 | A | À s’acquitter d’un engagement moral. | Fulfil a moral obligation. |
 | B | À s’affranchir d’une histoire ancienne. | Free herself from a story rooted in the past. |
-| C | À se justifier d’une action peu culpabilité. | Justify an act… (the ending about guilt is garbled). |
+| C | À se défaire d’un sentiment de culpabilité. | Free herself from a feeling of guilt. |
 | D | À se justifier d’une action peu glorieuse. | Justify a discreditable act. |
 
 **Answer: B**
@@ -292,7 +300,7 @@ With *The Other Daughter*, a letter to her older sister, who died before she was
 
 **B.** Ernaux writes to the sister who died before she was born, confronting a death her parents kept secret. The series invites writers to *se libérer d’un vieux tourment*. **Writing gives her a way to free herself from the hold of that old family story.** That is the sense of *s’affranchir*.
 
-**C.** The wording breaks down after *action*. Even if *culpabilité* is meant to suggest guilt, suffering because of a family secret doesn’t imply feeling responsible for it. Ernaux is seeking the facts, not defending an action.
+**C.** Trying to understand a death her parents kept secret doesn’t mean Ernaux feels responsible for it. The letter is a search for the truth, not a confession.
 
 **D.** Her parents concealed the death. The passage attributes no shameful conduct to Ernaux herself.
 
@@ -319,10 +327,10 @@ With *The Other Daughter*, a letter to her older sister, who died before she was
 
 ## Test 33 · Q35 — Un roman sans intrigue ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un roman sans intrigue ?](../../../static/study/images/ce/53d9bf05c98c6a04ab1a.webp)
+L’ambition de cet auteur : ==changer l’art d’écrire==, rien de moins. Mais cela est dit sans emphase, d’un ton dubitatif, fataliste presque : « ==Changer l’art d’écrire==, chaque écrivain le fait à sa façon. Je voudrais le faire de façon absolue, radicale, ==en abolissant totalement les histoires, l’intrigue==, bien qu’il y ait toujours, en fait, des sortes de ==micro-narrations== dans mes livres. J’ai l’idée qu’il est encore trop tôt pour savoir ce que j’ai apporté ou pas. Cela dit, lorsque vous écrivez, vous êtes tellement occupé à essayer de résoudre les problèmes techniques qui se posent à chaque instant que vous n’avez pas le temps d’avoir beaucoup d’idées générales. »
 
 **Question 35.** De quelle manière cet auteur veut-il réaliser son ambition ?
 
@@ -343,7 +351,7 @@ This author’s ambition is nothing less than to change the art of writing. But 
 | | Français | English |
 | --- | --- | --- |
 | A | En abandonnant les codes traditionnels du roman. | By abandoning the traditional conventions of the novel. |
-| B | En cherchant des sources d’inscription méditée. | By looking for sources of “carefully considered inscription” (unclear wording). |
+| B | En cherchant des sources d’inspiration inédites. | By looking for new sources of inspiration. |
 | C | En proposant de nouveaux concepts universels. | By proposing new universal concepts. |
 | D | En se jouant des difficultés liées à l’écriture. | By overcoming the difficulties of writing with ease. |
 
@@ -351,7 +359,7 @@ This author’s ambition is nothing less than to change the art of writing. But 
 
 **A.** *En abolissant totalement les histoires, l’intrigue* gives the method: the author wants to write without stories or a plot. **That means abandoning two familiar conventions of the novel.** The tiny narratives that still appear are a concession, not the ambition.
 
-**B.** The phrase *sources d’inscription méditée* is unclear. Even if it is a slip for “new sources of inspiration”, the writer is trying to remove stories, not find new material to tell them.
+**B.** The writer wants to do away with stories and plots, not find fresh material for them.
 
 **C.** The author says technical problems leave little time even for *idées générales*. There’s no proposal for a set of universal ideas.
 
@@ -380,10 +388,12 @@ This author’s ambition is nothing less than to change the art of writing. But 
 
 ## Test 33 · Q34 — Une intrigue sans surprise
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une intrigue sans surprise](../../../static/study/images/ce/0c195614ebd4c22ac2c7.webp)
+« Le Fait du Roi »
+
+C’est l’histoire d’un homme qui prend l’identité d’un autre, mort, en se glissant dans sa peau, dans sa vie, dans sa maison… Rien ne sert de ==raconter l’intrigue== de ce roman tant elle est ==simple et sans surprise==. L’écriture de l’auteur reste ==cependant== toujours aussi ==piquante et agréable== à lire. Le héros principal, quant à lui, est dépeint avec ==une certaine profondeur==.
 
 **Question 34.** Sur quel point porte la critique négative faite à ce livre ?
 
@@ -443,10 +453,12 @@ This is the story of a man who takes on the identity of another man, now dead, s
 
 ## Test 33 · Q33 — Des artistes dans l’ancien hôpital du Mans
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des artistes dans l’ancien hôpital du Mans](../../../static/study/images/ce/95ec01be4cf2d83f0a94.webp)
+C’est un joli coup de peinture… ==avant fermeture== !
+
+Le vieil hôpital psychiatrique du Mans, construit en 1828 et classé aux Monuments historiques depuis 2004, a vu l’arrivée de drôles de troupes. Promis à la destruction et à la rénovation, le bâtiment a été ==investi par des artistes==. L’occasion était belle pour le collectif associatif « Espace provisoire » d’envahir les salles et de leur redonner une seconde vie. Plus de 1 000 m² ont été occupés par une soixantaine d’artistes : musiciens, sculpteurs, photographes…, tous prêts à ==accueillir des visiteurs==, des curieux. L’objectif, non avoué, est de prouver que ==la culture est à sa place partout==.
 
 **Question 33.** Que cherche à faire le collectif « Espace provisoire » ?
 
@@ -510,10 +522,10 @@ The old psychiatric hospital in Le Mans, built in 1828 and listed as a historic 
 
 ## Test 33 · Q32 — Le dessin, refuge du petit Christian
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le dessin, refuge du petit Christian](../../../static/study/images/ce/f7be33be4a9c5b6bd89f.webp)
+Christian Hacker, dessinateur né en 1967 à Strasbourg, est devenu « Butch » très tôt, et pas seulement parce que dans la cour de récréation il était ==le portrait craché== du caporal du même nom, l’un des héros de la célèbre bande dessinée « Les Tuniques Bleues »… C’est aussi grâce au dessin que « le petit Christian » ==se protégeait==. « ==Je me coupais du monde==, ça m’arrangeait bien, car je fuyais le sport, j’avais la terreur de ==devenir un souffre-douleur==. Le dessin m’a donné une stature ==au sein de la classe== et m’a aidé à survivre… » Doué, il puisse dans ses lectures d’enfant de quoi développer de don : « J’étais tellement emballé par les BD que je lisais que j’essayais de ==perpétuer le plaisir== en reproduisant les ambiances de Tartine, Picsou ou Lucky Luke ».
 
 **Question 32.** Comment s’explique l’engouement de Christian Hincker pour le dessin ?
 
@@ -573,10 +585,10 @@ Christian Hacker, a cartoonist born in Strasbourg in 1967, became “Butch” ve
 
 ## Test 33 · Q31 — Les élèves s’initient à la voile
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les élèves s’initient à la voile](../../../static/study/images/ce/56727ad55d914cf43aad.webp)
+L’opération « Voile à l’école » ==permet chaque année à des centaines d’enfants d’apprendre à faire du bateau== pendant l’école. Au départ, ==la voile fait peur==. ==Pour rassurer== les élèves débutants, les leçons sont très progressives. Les enseignants reçoivent des cahiers avec des explications et des informations techniques. Ils peuvent ainsi développer en classe un programme de prévention pour identifier et ==éviter les dangers==.
 
 **Question 31.** Quel est le but de l’opération « Voile à l’école » ?
 
@@ -636,10 +648,12 @@ Every year, the “Sailing at School” programme gives hundreds of children the
 
 ## Test 33 · Q30 — La garantie des loyers étudiants
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La garantie des loyers étudiants](../../../static/study/images/ce/b814c59c2befb8d894f9.webp)
+Trouver un logement dans une ville étudiante est un parcours du combattant pour un grand nombre d’inscrits dans l’enseignement supérieur. La barrière est parfois infranchissable. Non seulement ==les loyers sont élevés==, mais ==la sélection des candidats== par les propriétaires est très dure, souvent basée sur ==le niveau de revenus des garants==.
+
+==Pour lever ce frein==, la caution locative étudiante (CLE) vient d’être généralisée à l’ensemble du territoire national après avoir été expérimentée dans quatre régions pendant un an. Avec ces dispositifs, c’est ==l’État qui se porte garant== du versement des loyers des étudiants ==en cas de non-paiement==.
 
 **Question 30.** Quel est le principal obstacle à l’accès au logement des étudiants selon cette analyse ?
 
@@ -662,7 +676,7 @@ To remove this obstacle, the student rent guarantee scheme (CLE) has just been r
 | | Français | English |
 | --- | --- | --- |
 | A | La méfiance des propriétaires. | Landlords’ lack of confidence in prospective tenants. |
-| B | La rareté dans offres de logement. | A shortage of properties to rent. |
+| B | La rareté des offres de logement. | A shortage of properties to rent. |
 | C | L’absence de l’engagement de l’État. | A lack of government involvement. |
 | D | Le montant de la caution exigée. | The size of the deposit required. |
 
@@ -702,10 +716,12 @@ To remove this obstacle, the student rent guarantee scheme (CLE) has just been r
 
 ## Test 33 · Q29 — Le partage des données scientifiques
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le partage des données scientifiques](../../../static/study/images/ce/970a17d5176bb1c8392c.webp)
+« ==Pendant des millénaires==, les chercheurs du monde entier ont ==jalousement gardé== leurs données. Essentiellement parce qu’ils pensaient que le contrôle de l’information donnait le pouvoir », déclare le conservateur en paléontologie au musée d’Histoire naturelle de Londres.
+
+==Les mentalités ont changé== depuis quelques années à partir du moment où les savants ont pris conscience des bénéfices du ==travail collaboratif== et du ==partage de l’information==. Cependant ==vouloir échanger== entre chercheurs et parvenir à le faire correctement sont deux choses très différentes, c’est ce que constatent les invités d’une conférence internationale sur la biodiversité qui se tient dans la capitale britannique.
 
 **Question 29.** Que souhaitent actuellement les chercheurs ?
 
@@ -767,10 +783,10 @@ Attitudes have changed in recent years, since scientists realized the benefits o
 
 ## Test 33 · Q28 — Ce qu’on attend d’un professeur
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce qu’on attend d’un professeur](../../../static/study/images/ce/61e10def879fec8a57fa.webp)
+L’institution scolaire devra sans cesse être défendue, ne serait-ce que parce que la « société civile » n’aura de cesse de vouloir assujettir l’école à ses demandes particulières. Il faut sans cesse rappeler, par exemple, que ==les règles de l’école ne sont pas celles de la maison==. Car l’enfant n’y est plus seulement un enfant, il y est un élève. À l’école, on ne se préoccupe plus du confort et de l’affection pour l’enfant. On s’adresse à ==l’intelligence de l’élève==. Le rapport maître/élève n’est d’ailleurs pas un rapport affectif : ==on ne demande pas à un professeur d’être sympathique==. ==On lui demande d’être exigeant et juste==.
 
 **Question 28.** Quelle est l’opinion de l’auteur ?
 
@@ -791,7 +807,7 @@ Schools will need to be defended continually, if only because “civil society�
 | | Français | English |
 | --- | --- | --- |
 | A | L’ambiance de l’école doit être calquée sur le modèle familial. | The atmosphere at school should be modelled on family life. |
-| B | L’autorité du professeur doit-être récompensée par sa gentillesse. | A teacher’s authority should be rewarded by their kindness (awkward wording). |
+| B | L’autorité du professeur doit être compensée par sa gentillesse. | A teacher should balance authority with kindness. |
 | C | L’épanouissement de l’enfant doit primer sur sa réussite. | A child’s personal fulfilment should take precedence over academic success. |
 | D | L’impartialité doit être l’une des qualités principales d’un maître. | Impartiality should be one of a teacher’s main qualities. |
 
@@ -799,7 +815,7 @@ Schools will need to be defended continually, if only because “civil society�
 
 **A.** The author explicitly distinguishes the rules at school from those at home. Copying the family model would erase the very distinction the author defends.
 
-**B.** The wording about rewarding authority is odd. Even if the intended idea is that teachers should balance authority with kindness, the author says being likeable isn’t what teachers are asked to do.
+**B.** The author says a teacher isn’t expected to be likeable. The quality that matters is treating each pupil fairly, not balancing authority with kindness.
 
 **C.** The writer stresses addressing the pupil’s intelligence rather than seeking to provide comfort. There’s no claim that personal fulfilment should come before success in school.
 
@@ -830,10 +846,10 @@ Schools will need to be defended continually, if only because “civil society�
 
 ## Test 33 · Q27 — Un film sur les échanges Erasmus
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un film sur les échanges Erasmus](../../../static/study/images/ce/d575345cde45bdff543f.webp)
+==D’abord== surpris par la naïveté du film, puis ==sceptique face aux clichés habituels== et gentillets de ce genre de longs métrages potaches, on se laisse ==progressivement== porter par la réalisation décalée du cinéaste et par l’interprétation savoureuse de la distribution. S’il manque parfois de rythme et s’il a un peu vieilli, ce film n’en demeure pas moins réussi dans sa capacité à savoir capter l’esprit bohème et bon enfant des échanges Erasmus ! Après, ça n’est bien sûr pas le chef-d’œuvre de l’année, mais il est tellement rare aujourd’hui de voir un film français proposer quelque chose d’assez original et drôle sans se départir d’une certaine simplicité et d’une réelle justesse, qu’on ne peut que saluer le travail du réalisateur et de sa sympathique équipe.
 
 **Question 27.** Quelle critique négative ce spectateur émet-il sur ce film ?
 
@@ -891,10 +907,16 @@ At first surprised by the film’s naïveté, then sceptical about the usual rat
 
 ## Test 33 · Q26 — Les grandes écoles après les scandales financiers
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les grandes écoles après les scandales financiers](../../../static/study/images/ce/9c053d4f5bbd55466697.webp)
+Futur manager, soyez gentil !
+
+Depuis les scandales des traders, les grandes écoles ont été mises au banc des accusés : ce qu’elles transmettaient ==se limitait à du savoir technique==, directement exploitable par les entreprises. Myopie sociale et absence d’esprit critique menaçaient les futurs managers du monde économique.
+
+==L’éthique== est ==maintenant== à la mode dans toutes les grandes écoles de management. Il n’y est question que de « ==social business== » ou de « ==développement durable== ».
+
+À côté des activités associatives traditionnelles, ==les actions humanitaires== ont fleuri et de plus en plus d’étudiants s’y investissent chaque année. Désormais, un étudiant doit avoir fait du soutien scolaire en banlieue ou monté du microcrédit en Afrique.
 
 **Question 26.** D’après ce texte, quelle est la nouvelle orientation des grandes écoles ?
 
@@ -920,7 +942,7 @@ Alongside traditional student society activities, humanitarian projects have spr
 
 | | Français | English |
 | --- | --- | --- |
-| A | Créer des partenaires avec le milieu associatif. | Creating partnerships with non-profit organizations. |
+| A | Créer des partenariats avec le milieu associatif. | Creating partnerships with non-profit organizations. |
 | B | Former des jeunes défavorisés au management. | Training disadvantaged young people in management. |
 | C | Intégrer des valeurs sociales et environnementales. | Incorporating social and environmental values. |
 | D | Préparer des techniciens aux dangers de la finance. | Preparing technicians for the risks of the financial sector. |
@@ -960,10 +982,12 @@ Alongside traditional student society activities, humanitarian projects have spr
 
 ## Test 33 · Q25 — Le code entre au programme
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le code entre au programme](../../../static/study/images/ce/965f14ab44387701208c.webp)
+L’éducation nationale française ==vient d’inscrire== aux programmes scolaires une initiation à la programmation informatique, appelée « code ». Le but n’est pas de faire de tous les enfants des informaticiens, mais il est clair que se limiter à être uniquement ==un utilisateur passif== constituera par la suite un handicap professionnel.
+
+==Le chantier est immense==, car il faut introduire cette nouvelle matière ==sans compter sur suffisamment de professeurs formés== pour cela. En effet, la vitesse à laquelle les technologies numériques ont changé a été bien supérieure à celle de l’évolution de ==la formation des équipes pédagogiques==.
 
 **Question 25.** Qu’apprend-on au sujet de l’enseignement du code à l’école ?
 
@@ -1024,10 +1048,16 @@ The undertaking is enormous: schools have to introduce this new subject without 
 
 ## Test 33 · Q24 — La pêche et la protection des océans en Australie
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La pêche et la protection des océans en Australie](../../../static/study/images/ce/8ef93cbc26e6cd159bdd.webp)
+==Fixer des limites strictes à la pêche==, c’est l’action que va mener l’Australie ==afin de protéger== la vie aquatique.
+
+« Il est temps que la planète franchisse une nouvelle étape dans la protection des océans », a déclaré le ministre australien de l’Environnement.
+
+==La création d’un réseau de parcs naturels== aura un impact sur le secteur de la pêche commerciale qui recevra 79,2 millions d’euros ==en contrepartie==.
+
+La fondation australienne pour la protection de l’environnement a qualifié cette annonce d’« historique », mais elle a souligné que plusieurs zones ==restaient menacées== par l’exploitation humaine des ressources naturelles.
 
 **Question 24.** Que projette le gouvernement australien ?
 
@@ -1066,7 +1096,7 @@ The Australian environmental protection foundation called the announcement “hi
 
 **C.** Limits might eventually need enforcement, but the announcement describes the parks. It never specifies inspectors, patrols or checks.
 
-**D.** Read *recevoir* (“receive”) together with *en contrepartie* (“in compensation”). The fishing industry will receive compensation for the impact of the parks. A tax would be money collected from sales, not a payment to the industry.
+**D.** Read *recevra* (“will receive”) together with *en contrepartie* (“in compensation”). The fishing industry will receive compensation for the impact of the parks. A tax would be money collected from sales, not a payment to the industry.
 
 </details>
 
@@ -1093,10 +1123,12 @@ The Australian environmental protection foundation called the announcement “hi
 
 ## Test 33 · Q23 — Un trottoir pour les utilisateurs de portables
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un trottoir pour les utilisateurs de portables](../../../static/study/images/ce/0bb5267c13d845c78f1e.webp)
+La ville chinoise de Chongqing vient d’inaugurer des voies réservées ==aux « accros » du portable== sur les trottoirs. Les piétons sont en effet nombreux à ==ne prêter aucune attention== à leur entourage, ==au risque de== provoquer des accidents. Un parcours délimité par des lignes blanches peintes au sol invite ceux qui ne quittent pas des yeux leur écran à les emprunter.
+
+L’idée de ce marquage ==n’est pas d’encourager== l’usage des portables, ==mais d’inciter chacun à réfléchir à la place== qu’il leur donne dans son quotidien et à ==faire attention aux autres==.
 
 **Question 23.** Quel est l’objectif de cette initiative concernant les portables ?
 
@@ -1158,10 +1190,12 @@ The point of these markings isn’t to encourage mobile phone use. It’s to pro
 
 ## Test 33 · Q22 — Une discothèque écologique à Londres
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une discothèque écologique à Londres](../../../static/study/images/ce/09888e769f0d9a053f7c.webp)
+==Avant de pouvoir entrer, il faut jurer par écrit== que l’on s’engage à ==participer à la lutte contre le réchauffement de la planète==.
+
+Bar Surya est devenue la première boîte de nuit écologique. Située à Londres, elle ne propose que des boissons biologiques et offre ==une entrée gratuite== aux clients qui peuvent prouver qu’ils sont venus à pied, à vélo, en bus ou en métro. En outre, un système d’énergie recyclable utilise ==les mouvements des pieds== des danseurs pour fournir une partie de l’électricité. L’objectif affiché est de ==sensibiliser les jeunes== au développement durable. Une bonne idée marketing qui devrait inspirer d’autres initiatives du même type…
 
 **Question 22.** Quelle est l’originalité de la discothèque dont il est question ?
 
@@ -1184,7 +1218,7 @@ Bar Surya has become the first eco-friendly nightclub. Located in London, it ser
 | | Français | English |
 | --- | --- | --- |
 | A | Elle s’adresse exclusivement à une clientèle soucieuse des questions d’environnement. | It caters exclusively to customers concerned about environmental issues. |
-| B | Elle travaille à la réduction des accidents de la route due à l’alcool. | It works to reduce alcohol-related road accidents. |
+| B | Elle travaille à la réduction des accidents de la route dus à l’alcool. | It works to reduce alcohol-related road accidents. |
 | C | Le coût du billet d’entrée varie en fonction de l’énergie produite par les danseurs. | The admission price varies with the energy the dancers produce. |
 | D | Les jeunes doivent consommer sur place les produits du commerce équitable. | Young people have to consume fair-trade products on the premises. |
 
@@ -1223,10 +1257,12 @@ Bar Surya has become the first eco-friendly nightclub. Located in London, it ser
 
 ## Test 33 · Q21 — Des artistes au chevet des enfants
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des artistes au chevet des enfants](../../../static/study/images/ce/702f120a7a093b009b1e.webp)
+Le rire pour soulager les enfants à l’hôpital
+
+Les « docteurs rêves » apportent joie et mieux-être aux enfants hospitalisés. Pour que le petit malade puisse ==oublier un peu ses souffrances== et ==retrouver le sourire==, de gentils « docteurs » viennent à sa rencontre. Ils visitent les jeunes enfants, vêtus d’une blouse blanche, stéthoscope autour du cou, ==comme de vrais médecins==. On les appelle les « docteurs 6 rêves ». C’est en ==artistes professionnels== spécialement formés qu’ils interviennent dit dans les hôpitaux pédiatriques tout en travaillant en synergie avec l’équipe médicale. ==Les enfants s’échappent un instant==, grâce à eux, du monde hospitalier.
 
 **Question 21.** Quelle est la fonction des « docteurs rêves » ?
 
@@ -1288,10 +1324,10 @@ The “dream doctors” bring joy and a sense of well-being to children in hospi
 
 ## Test 33 · Q20 — Le projet de Stéphanie, restauratrice de meubles
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le projet de Stéphanie, restauratrice de meubles](../../../static/study/images/ce/089fe4e578d2efea4d5d.webp)
+Elle a 27 ans et a trouvé sa vocation : ==restauratrice de meubles==. Stéphanie reçoit, à ce titre, le prix du jeune artisan d’art : « ==La dotation va me permettre== d’==ouvrir mon atelier==. ==J’ai déjà trouvé le lieu==, dans un village entre Narbonne et Carcassonne. » Son compagnon y a créé une menuiserie. Stéphanie a déjà touché à tout, au fil de sa formation, dont un BTS en alternance, ==obtenu== dans son Auvergne natale. Nos vœux de réussite !
 
 **Question 20.** Quel projet cette personne veut-elle réaliser ?
 
@@ -1350,10 +1386,14 @@ She’s 27 and has found her calling: restoring furniture. Stéphanie is receivi
 
 ## Test 33 · Q19 — Le choix du retour à la terre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le choix du retour à la terre](../../../static/study/images/ce/284fcef560b4e0edaefa.webp)
+LA NÉO-RURALITÉ EST DEVENUE UN PHÉNOMÈNE DE SOCIÉTÉ.
+
+Cette dénomination date des années 70 : c’est « ==le retour à la terre== ».
+
+Alors que la désertification des campagnes se poursuit, ==un mouvement de population inverse== s’opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de mai 68. Issues de toutes les classes sociales, elles ==ne recherchent pas spécialement le confort==. Elles veulent ==avant tout vivre une expérience==, ce qui les différencie de la population locale et ne facilite pas ==leur intégration==.
 
 **Question 19.** Que veulent les néo-ruraux ?
 
@@ -1415,10 +1455,14 @@ As the countryside continues to empty out, some people are moving in the opposit
 
 ## Test 33 · Q18 — Le prix des places pour Sète–Tours
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Le prix des places pour Sète–Tours](../../../static/study/images/ce/f306f5919da178fcf684.webp)
+MATCH SÈTE - TOURS
+Mercredi 12 novembre
+• Achat des billets aux ==points de vente habituels== : ==15 €==
+• Réduction pour les étudiants et les détenteurs de carte « Famille nombreuse ».
+• Vente aux guichets du stade, ==le soir même== : ==20 €==.
 
 **Question 18.** À quelle condition l’acheteur a-t-il un meilleur prix ?
 
@@ -1478,10 +1522,12 @@ Wednesday, November 12
 
 ## Test 33 · Q17 — Décrocher un premier job d’été
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Décrocher un premier job d’été](../../../static/study/images/ce/c4dac95ca238a0d87258.webp)
+Job d’été, la première expérience
+
+Quand une entreprise fait appel ==pour la première fois== à un jeune, elle n’a pas d’attente vis-à-vis de ses compétences professionnelles, c’est donc sur ==son comportement== que vont se porter ses critères d’évaluation. Même saisonnier, il faut ==montrer qu’on a vraiment envie de décrocher un job==. Les jeunes ==sans expérience== ont tout intérêt à parler de leur passion et à ==démontrer leur motivation==. Pour un employeur, c’est ce qui reste souvent le critère le plus important.
 
 **Question 17.** Selon l’article, que faut-il faire pour trouver un job d’été ?
 
@@ -1542,10 +1588,10 @@ When a company takes on a young person for the first time, it doesn’t have exp
 
 ## Test 33 · Q16 — Une seconde vie pour les bouteilles
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une seconde vie pour les bouteilles](../../../static/study/images/ce/56eb1e08aba9cc16939f.webp)
+Une collégienne de 13 ans a remporté un prix grâce à son idée d’entreprise. Soucieuse de l’environnement, la jeune fille a imaginé un service qui encourage la récupération de bouteilles en plastique. Son concept est simple : le consommateur ==échange des bouteilles== en plastique vides ==contre un objet recyclé==. Par exemple, avec une bouteille en plastique, il peut commander ==un stylo==, ==avec 47 bouteilles== il peut avoir un t-shirt et ==pour 65 bouteilles== il a la possibilité d’acheter une couverture.
 
 **Question 16.** Que propose la jeune fille pour les bouteilles en plastique vides ?
 
@@ -1578,7 +1624,7 @@ A 13-year-old middle school student has won an award for her business idea. Conc
 
 **C.** A T-shirt is one possible reward, but the scheme also offers a pen and a blanket. *Échanger contre* tells us what customers get, not what the very bottles they hand in will be made into.
 
-**D.** One bottle buys a pen, 47 buy a T-shirt and 65 buy a blanket. **The bottles take the place of money in these transactions.** The different quantities work just like different prices.
+**D.** A pen costs one bottle, a T-shirt *47 bouteilles* and a blanket *65 bouteilles*. The quantities work like prices: **customers pay with empty bottles instead of money**.
 
 </details>
 
@@ -1604,10 +1650,12 @@ A 13-year-old middle school student has won an award for her business idea. Conc
 
 ## Test 33 · Q15 — Les enfants et les langues étrangères
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les enfants et les langues étrangères](../../../static/study/images/ce/c43a66929c90bf741c9a.webp)
+COMMENT APPRENDRE UNE LANGUE ÉTRANGÈRE
+
+Existe-t-il un âge critique au-delà duquel on ne peut plus jamais atteindre le niveau d’un locuteur natif ? Ce sujet fait l’objet de nombreux débats. ==Plus on est jeune==, ==plus on a d’appétit pour découvrir le monde==. L’apprentissage d’une langue, quelle qu’elle soit, ==est donc plus simple==. Mais il y a également ==une composante sociale==. On se comporte avec l’enfant d’une manière bien particulière, que l’on ne peut reproduire avec un adolescent ou un adulte.
 
 **Question 15.** D’après cet extrait, qu’est-ce qui favorise chez les enfants l’apprentissage d’une langue étrangère ?
 
@@ -1668,10 +1716,12 @@ Is there a critical age beyond which you can never reach the level of a native s
 
 ## Test 33 · Q14 — Les Français en vacances cet été
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les Français en vacances cet été](../../../static/study/images/ce/81cdff83a260c06826af.webp)
+==Les vacanciers français== ont trouvé cet été ==le bonheur chez eux==, avec une nette préférence pour ==les côtes ensoleillées==, ==tandis que les étrangers== européens ou non, qui n’avaient pas choisi la France l’an dernier, sont revenus.
+
+Globalement, la fréquentation touristique a légèrement progressé, selon des données statistiques recueillies. La montagne a connu une belle saison aussi : des taux de réservation dans les résidences de tourisme ==en hausse de 9 %== en Savoie et Haute-Savoie, dans les Alpes.
 
 **Question 14.** Où les Français ont-ils préféré passer leurs vacances d’été ?
 
@@ -1731,10 +1781,12 @@ Overall, tourist numbers rose slightly, according to the statistics collected. T
 
 ## Test 33 · Q13 — Autonomie et aide au quotidien
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Autonomie et aide au quotidien](../../../static/study/images/ce/a6225e39be1aa65dd6f3.webp)
+Ne dites plus dépendance, dites autonomie
+
+==Les mots changent==, ==le problème demeure==. Ce problème est celui d’une population qui vit de plus en plus longtemps, grâce aux progrès de la médecine ==mais== dont les dernières années ==nécessitent très souvent une assistance à domicile== ou un hébergement ==en maison de retraite médicalisée==.
 
 **Question 13.** Selon ce texte, quelle difficulté rencontrent les personnes âgées ?
 
@@ -1756,14 +1808,14 @@ The words change, but the problem remains. It’s the problem of a population th
 
 | | Français | English |
 | --- | --- | --- |
-| A | Elles ont besoin d’accompagnante. | They need someone to assist them. |
+| A | Elles ont besoin d’accompagnement. | They need someone to assist them. |
 | B | Elles ont peur de quitter leur logement. | They’re afraid of leaving their homes. |
 | C | Elles souffrent de grande solitude. | They suffer from great loneliness. |
 | D | Elles suivent des traitements coûteux. | They undergo expensive treatments. |
 
 **Answer: A**
 
-**A.** *Une assistance à domicile* is help in one’s own home. A *maison de retraite médicalisée* provides care in a different setting. **In both cases older people need someone to help them.** That’s the intended sense of *accompagnante* here; the passage doesn’t specify the helper’s gender.
+**A.** *Une assistance à domicile* is help in one’s own home. A *maison de retraite médicalisée* provides care in a different setting. **In both cases older people need someone to help them.**
 
 **B.** Staying at home is one possibility. The article never says that fear prevents anyone from moving.
 
@@ -1795,12 +1847,12 @@ The words change, but the problem remains. It’s the problem of a population th
 
 ## Test 33 · Q12 — Les destinations des touristes européens
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les destinations des touristes européens](../../../static/study/images/ce/814e6b45ebf26bad0182.webp)
+Un récent sondage a révélé que le tourisme ==intercontinental== des Européens commence à ==s’essouffler==. Désormais, on connaît bien nos voisins, ==on veut donc voir autre chose==. Les touristes n’ont pas l’impression de ==changer d’air== s’ils ne quittent pas l’Union. On assiste à ==un développement du tourisme de longue distance==, par exemple vers ==l’Afrique du Sud==.
 
-**Question 12.** Selon les dernières études des Européens…
+**Question 12.** Selon les dernières études, les Européens…
 
 </details>
 
@@ -1820,7 +1872,7 @@ A recent survey found that Europeans’ intercontinental travel is beginning to 
 | --- | --- | --- |
 | A | Voyagent plutôt dans l’Union européenne. | Tend to travel within the European Union. |
 | B | Visitent de préférence leurs pays d’origine. | Prefer to visit their countries of origin. |
-| C | Découvrent les pays e leurs voisins. | Explore their neighbours’ countries. |
+| C | Découvrent les pays de leurs voisins. | Explore their neighbours’ countries. |
 | D | S’aventurent dans les pays lointains. | Venture to distant countries. |
 
 **Answer: D**
@@ -1858,10 +1910,12 @@ A recent survey found that Europeans’ intercontinental travel is beginning to 
 
 ## Test 33 · Q11 — Le Salon de l’entreprise
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Le Salon de l’entreprise](../../../static/study/images/ce/65b822e1aec5a7673400.webp)
+Vous avez ==entre 16 et 25 ans== et vous souhaitez ==travailler rapidement== ?
+
+Venez ==rencontrer des chefs d’entreprise== et connaître ==les formations existantes== au Salon de l’entreprise, du 3 au 9 avril prochain.
 
 **Question 11.** Qu’est-ce qu’on peut faire dans ce salon ?
 
@@ -1921,10 +1975,15 @@ Come and meet business owners and find out what training is available at the Bus
 
 ## Test 33 · Q10 — Karim écrit pendant une randonnée
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Karim écrit pendant une randonnée](../../../static/study/images/ce/c9b19c0a0aacc3580533.webp)
+Chers parents,
+
+Je profite d’==une étape en ville== pour vous envoyer un courriel. ==La randonnée se passe bien==, ==nous marchons beaucoup== avec les moniteurs. ==C’est fatigant==, mais ==la région est magnifique==.
+
+Bisous, à bientôt.
+Karim
 
 **Question 10.** Pourquoi est-ce que Karim écrit à ses parents ?
 
@@ -1988,10 +2047,13 @@ Karim
 
 ## Test 33 · Q9 — La réunion de lundi
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![La réunion de lundi](../../../static/study/images/ce/a381d8899e0df086d05e.webp)
+Bonjour Ahmed,
+Ce message pour te rappeler la réunion de lundi. ==Nous commanderons== des paniers-repas pour le midi car la séance peut durer longtemps : les dossiers à traiter sont nombreux. ==Peux-tu en informer les personnes des services concernés== ?
+Merci d’avance. À lundi,
+Pierre
 
 **Question 9.** Que demande Pierre à Ahmed ?
 
@@ -2051,10 +2113,14 @@ Pierre
 
 ## Test 33 · Q8 — Le grand jeu de Jardimarché
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Le grand jeu de Jardimarché](../../../static/study/images/ce/9a48d184c89d89d43687.webp)
+==GRAND JEU== JARDIMARCHÉ
+
+Vous pensez avoir le plus beau jardin ? ==Envoyez une photo== à grandjeu@jardimarche.com.
+
+==Trois gagnants recevront un chèque de 500 euros== valable dans tous nos magasins.
 
 **Question 8.** Que propose Jardimarché ?
 
@@ -2075,14 +2141,14 @@ Think you have the most beautiful garden? Send a photo to grandjeu@jardimarche.c
 
 | | Français | English |
 | --- | --- | --- |
-| A | D’acheter des plates à bon prix. | To buy plants at a good price (probable meaning). |
+| A | D’acheter des plantes à bon prix. | To buy plants at a good price. |
 | B | De faire des courses en ligne. | To shop online. |
 | C | De participer à un concours. | To enter a contest. |
 | D | De recevoir des outils gratuits. | To receive free tools. |
 
 **Answer: C**
 
-**A.** Even reading *plates* as *plantes*, nothing is priced or offered at a discount. The €500 is the value of a prize.
+**A.** Nothing is priced or offered at a discount. The €500 is the value of a prize.
 
 **B.** The email address tells people where to send a photograph, not where to place an order.
 
@@ -2106,16 +2172,18 @@ Think you have the most beautiful garden? Send a photo to grandjeu@jardimarche.c
 
 ### Reading strategies
 
-**Check what the email carries.** Picture attaching the file requested after *envoyer*. Would it be a garden photo or a shopping order? An email address doesn’t by itself mean the shop sells online.
+**Check what the email carries.** Picture attaching the file requested after *envoyez*. Would it be a garden photo or a shopping order? An email address doesn’t by itself mean the shop sells online.
 
 **Ask where the €500 can be used.** Read *dans tous nos magasins* with *valable*. Does that phrase name an item people will receive, or tell them where they can spend the reward?
 
 ## Test 33 · Q7 — Un message pour Monsieur Damier
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Un message pour Monsieur Damier](../../../static/study/images/ce/725218eb9fd2e9d00d7f.webp)
+Cher Monsieur Damier,
+Nous avons le plaisir de vous annoncer que vous êtes ==l’heureux gagnant== de notre grand jeu de l’été. Vous pouvez dès maintenant ==venir chercher votre prix== dans votre magasin préféré où nos soldes d’automne ont déjà commencé !
+Bien cordialement
 
 **Question 7.** Que va recevoir Monsieur Damier ?
 
@@ -2173,12 +2241,12 @@ Kind regards
 
 ## Test 33 · Q6 — Les classes à Branféré
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les classes à Branféré](../../../static/study/images/ce/bd75f19b1a8b5d84db87.webp)
+Le centre de Branféré a ouvert ses portes au printemps dernier dans un parc de Bretagne. Des ==classes du primaire== y sont invitées. ==Les élèves y apprennent==, pendant quelques jours, ==à connaître et respecter la nature==.
 
-**Question 6.** Qu’apprenant sur le centre de Branfere ?
+**Question 6.** Qu’apprend-on sur le centre de Branféré ?
 
 </details>
 
@@ -2232,10 +2300,13 @@ The Branféré centre opened last spring in a park in Brittany. Primary-school c
 
 ## Test 33 · Q5 — À bord du Tip Top
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![À bord du Tip Top](../../../static/study/images/ce/64124b7b85f19b71de09.webp)
+À bord du Tip Top, le plus grand ==bateau== du bassin d’Arcachon, laissez-vous guider pour ==2 h 30== de promenade au gré des vents et des ==courants marins==.
+==Départ de la jetée== Thiers tous les jours en juillet et août, en fonction des horaires de la ==marée==.
+Renseignez-vous la veille.
+Prix : 25 euros par personne. 28 passagers maximums par croisière.
 
 **Question 5.** Que propose ce document ?
 
@@ -2261,7 +2332,7 @@ Price: €25 per person, maximum 28 passengers per cruise.
 | A | La visite d’un bateau. | A tour of a boat. |
 | B | Une promenade en mer. | A trip on the water. |
 | C | Une promenade en ville. | A walk around town. |
-| D | La visite de la part Arcachon. | A tour of Arcachon harbour (probable meaning). |
+| D | La visite du port d’Arcachon. | A tour of Arcachon harbour. |
 
 **Answer: B**
 
@@ -2271,7 +2342,7 @@ Price: €25 per person, maximum 28 passengers per cruise.
 
 **C.** The description refers to passengers and currents, not a walking route through streets.
 
-**D.** Even if the unclear *part Arcachon* means *port d’Arcachon*, the pier is a starting point. The notice doesn’t say the passengers are going to tour the harbour.
+**D.** The pier is the starting point. The notice doesn’t say the boat takes passengers on a tour of the harbour.
 
 </details>
 
@@ -2295,10 +2366,14 @@ Price: €25 per person, maximum 28 passengers per cruise.
 
 ## Test 33 · Q4 — Où se garer pendant les travaux ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Où se garer pendant les travaux ?](../../../static/study/images/ce/9fec9e97ad18b147a591.webp)
+LA MAIRIE VOUS INFORME
+
+Pendant les travaux, il est ==interdit de stationner devant l’entrée du supermarché==.
+
+==Merci d’utiliser le parking derrière la poste==.
 
 **Question 4.** Où pouvez-vous laisser votre voiture pendant les travaux ?
 
@@ -2362,10 +2437,10 @@ Please use the car park behind the post office.
 
 ## Test 33 · Q3 — Le message de Cyprien
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le message de Cyprien](../../../static/study/images/ce/079c1abcdb70b0c2474f.webp)
+==Je suis arrivée chez moi==. Je t’appelle demain pour aller voir le film. Je t’embrasse, Cyprien.
 
 **Question 3.** Où est Cyprien ?
 
@@ -2421,10 +2496,16 @@ I’ve arrived home. I’ll call you tomorrow so we can arrange to go and see th
 
 ## Test 33 · Q2 — Une soirée sur France 5
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="ticket">
 <summary>Document et question</summary>
 
-![Une soirée sur France 5](../../../static/study/images/ce/64457fe00e5d80c6f1f7.webp)
+==France 5==
+
+19 h 55 SÉRIE DOCUMENTAIRE → Bonjour la Bretagne
+20 h 35 MAGAZINES → La grande libraire
+Présentation : François Bunel
+==21 h 35== DOCUMENTAIRES → ==Arman==, ==portrait d’un peintre et d’un sculpteur==
+23 h 55 SÉRIE DOCUMENTAIRE → J’irai dormir chez vous « Maroc »
 
 **Question 2.** À quelle heure est-ce qu’on peut voir une émission sur l’art ?
 
@@ -2488,10 +2569,13 @@ Presented by François Bunel
 
 ## Test 33 · Q1 — Un mot de Patrick à sa mère
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un mot de Patrick à sa mère](../../../static/study/images/ce/25cd3c5be6d6b190c7c0.webp)
+Maman,
+==je fais mes devoirs de mathématiques== chez Louise. Je rentre à 21 heures.
+Bises et à ce soir.
+Patrick
 
 **Question 1.** Qu’est-ce que Patrick fait chez Louise ?
 

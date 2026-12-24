@@ -61,10 +61,14 @@ Compare Q31 and Q34. What changes when someone weighs a decision in another lang
 
 ## Test 15 · Q39 — Les contradictions de l’esprit français
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les contradictions de l’esprit français](../../../static/study/images/ce/0abdbf4fbb1460ae6c92.webp)
+==Panache et arrogance==, élégance et futilité, ==galanterie et gauloiserie== : s’il existe, et à condition que cette notion ait encore un sens à l’ère de la mondialisation, l’esprit français ==tire son essence particulière du fragile équilibre entre ces oppositions==.
+
+Amateur de grands principes, du coup de sang et de bons mots, c’est l’esprit français. Quoi que nous en disions, il nous obsède. Que nous exaltions le génie national ou l’exception culturelle, ==les racines ou l’universel==, le particularisme local ou l’intérêt général, il ne s’agit toujours, au fond, que de lui.
+
+La mondialisation ==va-t-elle le dissoudre==, et nous renvoyer au triste rang de pays ordinaire ?
 
 **Question 39.** Selon l’auteur, qu’est-ce que l’esprit français ?
 
@@ -130,10 +134,16 @@ Will globalization dissolve it and reduce us to the sorry status of an ordinary 
 
 ## Test 15 · Q38 — Monter une entreprise en famille
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Monter une entreprise en famille](../../../static/study/images/ce/3e73028bf516bf415659.webp)
+Travailler avec son mari ou son petit ami, sa sœur ou sa mère n’est pas une punition pour tout le monde ! Pour certains, c’est même la condition du bien-être professionnel.
+
+Si cette idée évoquait ==jadis== une petite entreprise conservatrice, transmise « ==de père en fils== », ==aujourd’hui==, travailler en famille relève de réalités très différentes. Critères retenus : confiance, valeurs et goûts communs ; ==et surtout==, besoin de ==réaliser ses projets plutôt que ceux des autres==.
+
+Depuis toujours, la majorité des entreprises en France, toutes tailles confondues, sont familiales ; et de plus en plus de créations sont le fait de femmes. Ce sont d’ailleurs des entreprises où l’on vit mieux et qui durent plus longtemps que les autres.
+
+==Aujourd’hui==, la création d’une entreprise est plus souvent motivée par le désir d’==assurer un travail à ses enfants== ou d’échapper à des structures jugées déshumanisantes.
 
 **Question 38.** Que permet la structure d’entreprise présentée ?
 
@@ -199,10 +209,14 @@ Today people are more often motivated to start a business by the desire to provi
 
 ## Test 15 · Q37 — Les motivations des compagnies minières
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les motivations des compagnies minières](../../../static/study/images/ce/8a6b51052f0bfb7d3f92.webp)
+Suite à un accident chimique sur un site minier, les pouvoirs publics ont décidé d’obliger les sociétés minières à financer des programmes de recherche et à replanter les surfaces exploitées. Et de fait, les compagnies minières ==jouent très bien le jeu==.
+
+Comme ==il serait bien naïf== de penser que leurs dirigeants soient tout à coup ==devenus philanthropes==, il faut chercher la raison de cet intérêt ailleurs. Il se trouve qu’un scientifique, Anthony Van der Hent, ==a prouvé== que des « super-plants » avaient la faculté d’extraire du sol des métaux économiquement exploitables.
+
+C’est donc la possibilité d’allier la régénération de sites industriels à des assurances ==de gains financiers supplémentaires qui motive== tant les industriels.
 
 **Question 37.** Sur quel point porte le scepticisme du journaliste ?
 
@@ -266,10 +280,14 @@ So what makes these companies so keen is the prospect of combining the restorati
 
 ## Test 15 · Q36 — À la recherche d’héroïnes de jeux vidéo
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![À la recherche d’héroïnes de jeux vidéo](../../../static/study/images/ce/07f4656d95d5fe47129e.webp)
+Sexistes, les jeux vidéo ? Peut-être que oui, peut-être que non. En tout cas, à parcourir les allées de la Paris Games Week, l’œil avisé aura lui-même ==bien du mal à trouver un personnage principal féminin== de jeu vidéo.
+
+Il y a bien ==la célébrissime Lara Croft== du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus presque sur mesure pour plaire à un certain nombre de joueurs masculins. Pour le reste, circulez, ==il n’y a presque rien d’autre== à voir, si l’on balaye d’un coup de manette de jeu, au mieux, ==les princesses à sauver==, au pire les call-girls de mafioso.
+
+Pourtant, l’industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.
 
 **Question 36.** Quel constat est dressé sur les jeux vidéo ?
 
@@ -300,7 +318,7 @@ Yet in recent years the video game industry has become aware of the potential ma
 
 **Answer: A**
 
-**A.** The writer can name one famous female lead but finds few others. **Women are almost absent as main characters.** *Quasi-absence* allows for the exception and for women in secondary roles.
+**A.** The writer finds it hard to spot *un personnage principal féminin*, a female lead. Lara Croft is one, but *il n’y a presque rien d’autre* means there’s almost no one else. **The complaint is that very few games have a heroine**, not that there are no women in games.
 
 **B.** A reference to mobsters doesn’t amount to a claim that games continually incite violence. The writer is examining who gets the central role.
 
@@ -333,10 +351,14 @@ Yet in recent years the video game industry has become aware of the potential ma
 
 ## Test 15 · Q35 — Le petit écran et la vente des livres
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le petit écran et la vente des livres](../../../static/study/images/ce/d2c928a547ac22c6117a.webp)
+Si la télévision est souvent critiquée pour sa distribution d’informations un peu floues, elle est aussi ==un remarquable éveilleur d’intérêt==, quand, en plus d’un embryon de connaissances, elle donne le goût de le développer.
+
+Il en est ainsi par exemple de la lecture, dont elle est la plupart du temps un incomparable ==promoteur==. ==Contrairement à trop d’idées reçues==, ==la concurrence est très rare== entre le petit écran et le livre, ne serait-ce que parce que leurs clientèles respectives sont différentes.
+
+Ceux qui aiment lire ne sacrifient pas ce vice impuni à l’uniformité des habituels spectacles télévisés. ==Au contraire==, après chaque émission littéraire, ==les chiffres de la vente des livres== évoqués, ou ayant inspiré le spectacle, comblent toujours d’aise les éditeurs.
 
 **Question 35.** Que soutient l’auteur de ce texte concernant la télévision ?
 
@@ -400,10 +422,14 @@ People who love reading don’t give up that “vice that goes unpunished” for
 
 ## Test 15 · Q34 — L’ordre des mots et celui des gestes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’ordre des mots et celui des gestes](../../../static/study/images/ce/8644626eb333154008a6.webp)
+Des chercheurs ==mettent en doute== l’idée répandue que la langue que nous parlons influence notre façon de penser. Ils présentent une recherche sur l’ordre des mots dans la phrase : sujet, verbe, objet pour certaines langues ; sujet, objet et verbe pour d’autres.
+
+Leurs 40 sujets, locuteurs d’anglais, d’espagnol, de mandarin, de turc, ont décrit des séquences vidéo ==dans leur langue d’abord==, ==puis en utilisant des gestes==.
+
+Si ==les descriptions verbales diffèrent== dans l’ordre des mots selon la langue, les descriptions faites avec les mains reprenaient ==toutes le même ordre== (==sujet, objet, verbe==), suivant celui des langues des signes inventées par des locuteurs sourds.
 
 **Question 34.** Quel est le résultat de l’article présenté par ce texte ?
 
@@ -414,7 +440,7 @@ People who love reading don’t give up that “vice that goes unpunished” for
 
 Researchers question the widespread idea that the language we speak influences how we think. They present a study of word order in sentences: subject, verb, object in some languages; subject, object, verb in others.
 
-Their 40 participants, speakers of English, Spanish, Mandarin and [possibly Turkish], described video clips first in their own language and then using gestures.
+Their 40 participants, speakers of English, Spanish, Mandarin and Turkish, described video clips first in their own language and then using gestures.
 
 Although word order in the spoken descriptions varied by language, the descriptions made with the hands all followed the same order (subject, object, verb), just like the sign languages devised by deaf signers in the study’s comparison.
 
@@ -467,10 +493,16 @@ Although word order in the spoken descriptions varied by language, the descripti
 
 ## Test 15 · Q33 — La reconnaissance de l’épuisement professionnel
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La reconnaissance de l’épuisement professionnel](../../../static/study/images/ce/70aae7019d69508334fa.webp)
+En France, entre 200 000 et 500 000 cas de troubles psychiques sont liés au monde du travail. L’apparition de nouvelles méthodes de travail, plus intenses et contraignantes, serait à l’origine de l’augmentation [des cas de syndrome d’épuisement professionnel] : c’est le mal du siècle et pourtant, ==il n’est pas encore reconnu==.
+
+Les salariés, prisonniers de l’idéologie ambiante, ==s’imaginent== trop souvent, quand ils craquent, qu’un collègue plus solide qu’eux aurait été capable de résister. ==Mais cela s’avère faux== la plupart du temps.
+
+==Une reconnaissance de la maladie obligerait== les entreprises à réfléchir à leur fonctionnement et ==représenterait== une réelle mesure d’utilité publique.
+
+D’après capital.fr.
 
 **Question 33.** Quel constat est dressé à propos de ce syndrome ?
 
@@ -536,10 +568,12 @@ Adapted from capital.fr.
 
 ## Test 15 · Q32 — Pourquoi ajouter des conservateurs ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Pourquoi ajouter des conservateurs ?](../../../static/study/images/ce/c166dea044d8c181c1f5.webp)
+Les additifs et conservateurs, ces poudres de perlimpinpin, rendent appétissant un produit médiocre ==afin de mieux le vendre==. C’est le cas des colorants si la préparation est terne, des exhausteurs de goût de type glutamate si elle est fade, des agents de texture si elle est sans consistance, ou des arômes si elle est insipide ou a carrément mauvais goût.
+
+==On vous dit que== les conservateurs ou antioxydants (sorbates, nitrites, sulfites…) servent à vous protéger de possibles intoxications bactériennes, ==mais ils servent surtout== à ==prolonger les dates limites== de consommation, afin de laisser plus de temps aux industriels et aux supermarchés pour ==commercialiser== leur marchandise.
 
 **Question 32.** Que critique cet article ?
 
@@ -602,10 +636,10 @@ You’re told that preservatives or antioxidants (sorbates, nitrites, sulphites 
 
 ## Test 15 · Q31 — Décider dans une autre langue
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Décider dans une autre langue](../../../static/study/images/ce/412557930b1d7769bb22.webp)
+« Il faut te le dire en quelle langue ? » Cette question, que des milliers de mères posent à leur enfant lorsqu’elles veulent se faire écouter, est en fait très sensée (comme tout ce que disent les mères). Des travaux scientifiques récents ont en effet démontré une réalité étonnante : nous réfléchissons et prenons des décisions différemment lorsque nous traitons l’information dans une autre langue que notre langue maternelle. Nous comprenons ==tout aussi bien== l’idée ou le problème, mais, lorsque nous utilisons une autre langue, le résultat est ==plus réfléchi, moins dicté par les émotions==, ==plus orienté vers l’utilité==.
 
 **Question 31.** Que permet l’utilisation d’une langue autre que la langue maternelle ?
 
@@ -663,10 +697,14 @@ You’re told that preservatives or antioxidants (sorbates, nitrites, sulphites 
 
 ## Test 15 · Q30 — Une classe adaptée aux troubles du langage
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une classe adaptée aux troubles du langage](../../../static/study/images/ce/9c14b548df6c4960716e.webp)
+Ils sont dix et ils sont « dys ». Comme dyslexiques, dysphasiques… Âgés de 11 à 13 ans, ces enfants souffrant de troubles du langage sont accueillis depuis la rentrée au collège Petite-Lande dans ==une classe intégrée==, entourés d’==une équipe de professionnels==.
+
+« Les enfants ==ne suivent pas une formation classique==, mais, ==durant quatre ans==, ils vont donc acquérir les bases scolaires, de l’autonomie au quotidien, et choisir une orientation professionnelle grâce à des stages en entreprise. »
+
+Au sein du collège, ils peuvent fréquenter des jeunes de leur âge, participer à ==certaines activités== et projets en commun (cours de sport, sorties…).
 
 **Question 30.** Que peuvent faire ces jeunes grâce à ce projet ?
 
@@ -703,7 +741,7 @@ At the school they can mix with young people their own age and share in some act
 
 **C.** *Depuis la rentrée au collège Petite-Lande* places them at the school already. Their placements help prepare for a future career, not for admission to this school.
 
-**D.** A team of professionals works with the group on a programme different from the usual one. **The pupils receive support tailored to their needs while attending school with their peers.**
+**D.** The pupils *ne suivent pas une formation classique*, so their programme differs from the standard one. *Une équipe de professionnels* works with them in the school. **They receive specialized support while learning alongside their peers.**
 
 </details>
 
@@ -730,10 +768,14 @@ At the school they can mix with young people their own age and share in some act
 
 ## Test 15 · Q29 — Le chat, le tchat et le clavardage
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le chat, le tchat et le clavardage](../../../static/study/images/ce/477b672030c4eacf4326.webp)
+Aux débuts d’Internet, je me souviens d’avoir lu, éberluée, dans un magazine féminin « Mon mari était absent, il passait tout son temps sur le chat », et j’en étais à tenter de visualiser ce triste état de fait lorsque je compris ==ma méprise== : avoir confondu ==le chat, le félidé==, avec ==le chat, la discussion sur Internet==.
+
+Depuis ce jour, aucun progrès sur ==cette équivoque== terrible de la langue, alors que l’usage informatique du mot souris démultiplie les sources de confusions.
+
+Le bon sens voudrait que la phonétique l’emporte et ==que l’on écrive « tchat== ». Au lieu de cette solution évidente, le Petit Larousse a laissé entrer en 2004 dans le dictionnaire le monstrueux mot-valise « clavardage ».
 
 **Question 29.** Qu’est-ce qui dérange l’auteur de ce texte ?
 
@@ -797,10 +839,14 @@ Common sense would suggest letting pronunciation decide and writing “tchat”.
 
 ## Test 15 · Q28 — Des réunions sans déplacement
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des réunions sans déplacement](../../../static/study/images/ce/301f91631d6ec4e43c4c.webp)
+Écologiques par nature, ==les solutions que nous proposons== représentent un atout certain pour lutter contre les émissions de gaz à effet de serre. ==Audioconférence, visioconférence et messagerie vous évitent des déplacements== inutiles, tout en vous permettant de contribuer à la préservation de la planète.
+
+En effet, une étude environnementale a calculé qu’==en remplaçant== 20 % des ==voyages d’affaires== par des visioconférences, on économiserait 22 millions de tonnes de CO₂ par an.
+
+Ensemble, agissons pour un monde plus vert !
 
 **Question 28.** Que propose cette entreprise ?
 
@@ -831,7 +877,7 @@ Together, let’s take action for a greener world!
 
 **Answer: A**
 
-**A.** A conference call lets people speak, a video meeting lets them see one another and messaging lets them write. **All three help people communicate at a distance.** Reduced travel is the selling point.
+**A.** *Audioconférence, visioconférence et messagerie* let people talk, see one another or write to one another from different places. **They’re communication tools.** Avoiding business trips is the benefit, not the product.
 
 **B.** *Remplacer… les voyages* means replacing journeys with something else. The company is helping customers avoid trips, not arranging them.
 
@@ -861,14 +907,18 @@ Together, let’s take action for a greener world!
 
 **Read *remplacer* in the right direction.** In *remplacer X par Y*, X is what you give up and Y is what you use instead. If the meeting used to require a flight, which side is the product on?
 
-## Test 15 · Q27 — Les voyages de Marguerite Barankiste
+## Test 15 · Q27 — Les voyages de Marguerite Barankitse
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les voyages de Marguerite Barankiste](../../../static/study/images/ce/27d867ab60001149ff4d.webp)
+L’espoir des enfants
 
-**Question 27.** Pourquoi Marguerite Barankiste voyage-t-elle ?
+Marguerite Barankitse est un exemple pour toutes les Burundaises. Pour sauver les enfants de la guerre, elle se bat chaque jour. Ses actions ont ==d’abord été financées== par des organismes allemands. ==Puis==, ==la renommée mondiale== de la fondatrice est devenue le carburant de l’association.
+
+Aujourd’hui, ==elle voyage== à travers le monde pour parler de son pays et de ses enfants, ==dans l’espoir d’obtenir des subventions==. Désormais, ==l’aide extérieure== soutient la plupart des projets. Elle a ainsi ouvert deux centres pour enfants et un hôpital. Le travail de cette humanitaire débordante d’énergie a été couronné par de nombreux prix.
+
+**Question 27.** Pourquoi Marguerite Barankitse voyage-t-elle ?
 
 </details>
 
@@ -877,11 +927,11 @@ Together, let’s take action for a greener world!
 
 Hope for the children
 
-Marguerite Barankiste is a role model for all Burundian women. She fights every day to save children from war. At first, German organizations funded her work. Then the founder’s worldwide reputation became the driving force behind the association.
+Marguerite Barankitse is a role model for all Burundian women. She fights every day to save children from war. At first, German organizations funded her work. Then the founder’s worldwide reputation became the driving force behind the association.
 
 Today she travels the world to speak about her country and its children in the hope of securing grants. Outside aid now supports most of the projects. With that help she has opened two children’s centres and a hospital. This tireless humanitarian worker has received many awards for her work.
 
-**Question 27.** Why does Marguerite Barankiste travel?
+**Question 27.** Why does Marguerite Barankitse travel?
 
 </details>
 
@@ -929,10 +979,14 @@ Today she travels the world to speak about her country and its children in the h
 
 ## Test 15 · Q26 — Pourquoi les écoles s’intéressent à la RSE
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Pourquoi les écoles s’intéressent à la RSE](../../../static/study/images/ce/36d3e8c9019e82775287.webp)
+L’éthique, nouveau critère d’attractivité.
+
+Diversité, handicap, éthique, développement durable… Autant de grands enjeux sociétaux englobés sous le terme de « responsabilité sociale de l’entreprise » (RSE). Suivant sa définition, la « RSE » repose sur trois piliers : les problématiques sociales, environnementales et économiques. En amont du marché du travail, les écoles n’échappent pas à ces obligations.
+
+La RSE couvre les actions en faveur des lycéens ==issus de zones défavorisées==, grâce à ==un tutorat== proposé en classe de première et de terminale. Elle couvre aussi ==le champ humanitaire==. Ses enjeux sont finalement proches ==des questions chères à la jeunesse==. ==On comprend pourquoi== les écoles, bien conscientes de l’attractivité exercée par la RSE, multiplient les initiatives dans le domaine.
 
 **Question 26.** Comment le texte justifie-t-il l’attrait qu’exerce la RSE auprès des écoles ?
 
@@ -996,10 +1050,18 @@ CSR includes measures to help high school students from disadvantaged areas thro
 
 ## Test 15 · Q25 — Une facture du mois dernier
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Une facture du mois dernier](../../../static/study/images/ce/4531aa91e6c88a74c1d3.webp)
+Monsieur,
+
+Le règlement de votre facture ==du mois dernier ne nous est pas encore parvenu==. Peut-être avez-vous effectué ce paiement ==très récemment== ? Dans ce cas, nous vous en remercions et nous vous prions de ==ne pas tenir compte== de ce courrier.
+
+S’il s’agit d’==un simple oubli==, adressez-nous votre règlement à l’aide ==du coupon-réponse==. Pour toute autre raison, contactez rapidement votre conseiller clientèle. Il vous renseignera sur votre facture ainsi que sur les moyens de paiement.
+
+Nous vous prions d’agréer, Monsieur, nos sincères salutations.
+
+Le responsable clientèle
 
 **Question 25.** Que contient ce courrier ?
 
@@ -1034,7 +1096,7 @@ The Customer Relations Manager
 
 **Answer: A**
 
-**A.** The company refers to last month’s bill and hasn’t received the money yet. **It’s following up on an existing balance.** The instruction to ignore the letter if payment has just been sent makes sense for a reminder.
+**A.** *Ne nous est pas encore parvenu* means “hasn’t reached us yet.” It refers to last month’s payment. The instruction to ignore the letter if you’ve just paid confirms that **this is a reminder about an unpaid bill**.
 
 **B.** The bill already exists. This letter refers back to it and offers a reply slip; *rapidement* describes contacting an adviser, not a new bill’s due date.
 
@@ -1064,12 +1126,16 @@ The Customer Relations Manager
 
 **Read the branches separately.** Make three short lines: “already paid”, “forgot”, “other reason”. Add the instruction for each. What single problem prompted all three instructions?
 
-## Test 15 · Q24 — Un dîner à « La Maison de compagne »
+## Test 15 · Q24 — Un dîner à « La Maison de campagne »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un dîner à « La Maison de compagne »](../../../static/study/images/ce/6ed469004c46807f259e.webp)
+La Maison de campagne :
+
+Ce restaurant offre à sa clientèle un bel espace articulé en trois salles : cuisine, salle à manger et salon, décorées dans ==un joli style provençal==. On choisit même sa bouteille de vin à la cave, comme à la maison !
+
+==Malheureusement==, ==bien que== les plats proposés soient élaborés à partir ==de produits frais== sélectionnés au marché, la cuisine reste une cuisine ==vue et revue==, ==tellement prévisible== qu’il vaudra mieux choisir un restaurant en ville plutôt que se perdre dans cette campagne-là.
 
 **Question 24.** Sur quel point porte la critique négative faite à ce restaurant ?
 
@@ -1078,7 +1144,7 @@ The Customer Relations Manager
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-La Maison de compagne:
+La Maison de campagne:
 
 This restaurant offers diners a lovely space divided into three rooms: a kitchen, a dining room and a sitting room, all decorated in a pretty Provençal style. You even choose your own bottle of wine in the cellar, just like at home!
 
@@ -1132,10 +1198,14 @@ Unfortunately, though the dishes are made from fresh ingredients selected at the
 
 ## Test 15 · Q23 — Une seconde vie pour les pièces automobiles
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une seconde vie pour les pièces automobiles](../../../static/study/images/ce/ddea623128f0e9b369c9.webp)
+Réparer un véhicule endommagé avec des pièces d’occasion recyclées, c’est désormais possible. Depuis le printemps dernier, l’expert d’une compagnie d’assurances peut en effet proposer à un assuré ==des pièces de réemploi==.
+
+Ces pièces, issues de véhicules hors d’usage, accidentés ou arrivés en fin de vie, sont ==démontées, contrôlées et revendues== à des réparateurs par des recycleurs agréés.
+
+Cette disposition est ==une alternative au neuf== et répond à de nouvelles attentes. La récupération de pièces valides permet ainsi de prolonger leur longévité ainsi que celle d’autres véhicules avec ==un bénéfice économique==, environnemental et social.
 
 **Question 23.** Quel avantage présente l’utilisation de pièces recyclées ?
 
@@ -1198,10 +1268,14 @@ This arrangement offers an alternative to buying new and meets changing expectat
 
 ## Test 15 · Q22 — Les adolescents et les musées
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les adolescents et les musées](../../../static/study/images/ce/e51ff183d528906ed1f4.webp)
+L’enfant fréquente le musée ==par obligation==, avec ses parents ou son instituteur. L’adulte le vit par plaisir. Entre les deux, rien. Chez l’ado, la perspective de franchir ses portes, ==même gratuitement==, provoque la nausée. Il préfère le spectacle d’une toile de cinéma ou le plongeon dans la toile du cyberespace.
+
+Les jeunes deviennent aujourd’hui pour les musées une cible prioritaire. Mais les inciter à venir n’est pas facile.
+
+==La culture Internet== a bouleversé ==leur relation au savoir==. Les musées ne peuvent plus s’accrocher aux réseaux traditionnels de la transmission des connaissances. Le temps est venu de ==réfléchir à de nouvelles approches adaptées à ce public==.
 
 **Question 22.** Que suggère l’auteur pour attirer le jeune public au musée ?
 
@@ -1264,10 +1338,20 @@ Internet culture has transformed their relationship with knowledge. Museums can 
 
 ## Test 15 · Q21 — La demande de remboursement d’André Cellier
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![La demande de remboursement d’André Cellier](../../../static/study/images/ce/820bb8e1cb31d733fdd4.webp)
+Paris, le 13 mars
+
+Madame, Monsieur,
+
+Ce courrier fait suite à mon achat d’un téléphone le 5 mars dernier. ==Après réflexion==, ==je souhaiterais le rendre==, car j’ai finalement décidé d’acheter un appareil avec messagerie intégrée.
+
+==Ainsi==, je vous prie de bien vouloir ==me restituer la somme de 80 euros==, correspondant à la somme ==versée le 5 mars== par chèque.
+
+Dans l’attente de votre réponse, je vous transmets, Madame, Monsieur, mes meilleures salutations.
+
+André Cellier
 
 **Question 21.** Quel est l’objet de la lettre de monsieur Cellier ?
 
@@ -1337,10 +1421,14 @@ André Cellier
 
 ## Test 15 · Q20 — La valeur du nom d’un grand chef
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La valeur du nom d’un grand chef](../../../static/study/images/ce/ab834981bb81c526a9d7.webp)
+==Le jour viendra== où un fonds de pension ou un groupe alimentaire mondial investira dans l’entreprise d’un cuisinier reconnu pour orchestrer son développement international.
+
+Bien sûr, on ne peut qu’avoir de la nostalgie pour les temps héroïques où une bande de copains inventait les codes de la nouvelle cuisine.
+
+==Aujourd’hui==, n’importe quel jeune cuisinier est prêt à ==payer très cher== pour le privilège d’un stage de six mois chez un « grand chef ». Il ==rentabilisera== vite cet investissement en s’autoproclamant « ==élève de==… », car ==les marques des grands chefs== ne cessent de prendre de la valeur.
 
 **Question 20.** Qu’apprend-on sur les grands chefs ?
 
@@ -1403,10 +1491,12 @@ Today any young cook is willing to pay a great deal for the privilege of a six-m
 
 ## Test 15 · Q19 — Un inspecteur en Nouvelle-Angleterre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un inspecteur en Nouvelle-Angleterre](../../../static/study/images/ce/c246821abb1db576dbc4.webp)
+L’action du film se situe en Nouvelle-Angleterre, à la fin du XVIIIe siècle. ==Un jeune inspecteur de police ne jure que par la science et la logique== et ne rate jamais une occasion de le faire savoir.
+
+==Pour le mettre à l’épreuve==, ses supérieurs l’envoient dans un petit village de fermiers d’origine hollandaise, théâtre de ==plusieurs meurtres étranges==.
 
 **Question 19.** Quel est le sujet du film présenté ?
 
@@ -1466,10 +1556,16 @@ To put him to the test, his superiors send him to a small village of farmers of 
 
 ## Test 15 · Q18 — Ce que les enfants aiment manger
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce que les enfants aiment manger](../../../static/study/images/ce/8d2372407553f8b48c01.webp)
+On demande rarement aux enfants ce qu’ils préfèrent manger.
+
+« Beaucoup d’aliments pour enfants sont ==testés par des adultes== », explique le délégué régional du projet « DisMoiGoût ». Leur avis intéresse pourtant ceux qui cherchent à développer des gammes de produits dédiés aux petits.
+
+L’école agroalimentaire nantaise a ainsi entrepris de ==sonder les goûts des bambins== et leur perception des aliments. ==Objectif : cerner plus subtilement leur profil alimentaire==.
+
+Les résultats de cette étude devraient permettre, ==à terme==, d’élaborer des produits bons pour leur santé, c’est-à-dire conformes aux recommandations du Programme national de nutrition, mais aussi bons pour leur goût.
 
 **Question 18.** Quelle est la vocation du projet « DisMoiGoût » ?
 
@@ -1534,10 +1630,14 @@ The findings should eventually make it possible to develop products that are goo
 
 ## Test 15 · Q17 — La draisienne de Jacques Blosseville
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La draisienne de Jacques Blosseville](../../../static/study/images/ce/df3e759e629805dda8ec.webp)
+Draisienne du XXIe siècle
+
+À 88 ans, Jacques Blosseville est le participant le plus âgé de la 110e édition du concours Lépine, qui récompense les inventeurs. Il a choisi de transformer la draisienne, ==un vélo sans pédale== pour enfant inventé au début du XIXe siècle.
+
+« Il y a trois ans, j’ai commencé à ==me déplacer avec peine==. On m’a proposé ==une canne==, puis un ==fauteuil roulant==, mais ça ne me convenait pas… La draisienne vous permet de ==ne pas avoir à supporter votre poids== », explique le concurrent.
 
 **Question 17.** Dans quel but Jacques Blosseville a-t-il modernisé la draisienne ?
 
@@ -1600,10 +1700,16 @@ At 88, Jacques Blosseville is the oldest entrant in the 110th Lépine competitio
 
 ## Test 15 · Q16 — Le déjeuner de Léa avec des voisins
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Le déjeuner de Léa avec des voisins](../../../static/study/images/ce/696188a7062926f1576f.webp)
+Chère Andréa,
+
+Hier, j’ai déjeuné ==avec des célibataires de mon quartier==. C’était à 12 h 30 au restaurant corse près de l’église. On était 7 : on a bien mangé et bien ri.
+
+C’est vraiment une bonne idée ==pour se faire des amis== : ==tu t’inscris sur le site MIAMI== et tu consultes ==les propositions de rendez-vous== dans ton quartier. ==Tu devrais essayer==, c’est génial.
+
+Léa.
 
 **Question 16.** Qu’est-ce que Léa souhaite faire découvrir à son amie ?
 
@@ -1667,10 +1773,19 @@ Léa.
 
 ## Test 15 · Q15 — L’itinéraire de Mathilde au Maroc
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![L’itinéraire de Mathilde au Maroc](../../../static/study/images/ce/9be79e1c260027478733.webp)
+Cher Paul,
+
+Je suis désolée de t’avoir laissé sans nouvelles. ==Je pensais t’écrire de Fès==, mais notre séjour ne s’est pas déroulé comme nous l’espérions.
+
+Nous avons passé trois nuits supplémentaires à Tanger à cause d’un problème technique sur une de nos lignes touristiques.
+
+Nous avons aussi ==annulé le rendez-vous prévu aujourd’hui== avec notre client de Casablanca, car ==nous avons dû nous rendre à Marrakech== pour régler les frais occasionnés par cet incident. ==Nous rentrons demain à Paris==.
+
+Bises,
+Mathilde
 
 **Question 15.** Dans quelle ville se trouve Mathilde d’après cette lettre ?
 
@@ -1710,7 +1825,7 @@ Mathilde
 
 **B.** *Je pensais t’écrire de Fès* was her intention. *Mais* immediately warns that the trip didn’t go to plan.
 
-**C.** They had to go to Marrakesh to settle the costs, and they won’t return to Paris until tomorrow. **Marrakesh is the last place she says they actually went.** That makes it the best inference for her present location.
+**C.** *Je pensais t’écrire de Fès* describes a plan. *Nous avons dû nous rendre à Marrakech* tells you where they actually went. Since they won’t return home until tomorrow, **Marrakesh is the most likely location now**.
 
 **D.** *Nous avons passé trois nuits supplémentaires* describes an earlier delay. It happened before the trip to settle the bill.
 
@@ -1738,10 +1853,14 @@ Mathilde
 
 ## Test 15 · Q14 — Le Festival Sourd Métrage
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Le Festival Sourd Métrage](../../../static/study/images/ce/9c351bbee8e152409797.webp)
+Le Festival Sourd Métrage est ==accessible à tous== : traduction en langue des signes et films sous-titrés.
+
+Ce festival de courts métrages présente ==des réalisateurs sourds==. Tous les regards sont permis : fictions, documentaires, films d’animation… ==Tous les publics== sont accueillis.
+
+Pendant trois jours, un espace « rencontre » est créé entre des écoles européennes accueillant de jeunes sourds, entre un public sourd et non-sourd ainsi qu’entre le regard du jeune sourd ==derrière la caméra== et ==des professionnels de l’image==.
 
 **Question 14.** Quelle est la particularité de ce festival de cinéma ?
 
@@ -1803,10 +1922,22 @@ For three days the festival provides a meeting place for European schools servin
 
 ## Test 15 · Q13 — Les travaux du 20 juin
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Les travaux du 20 juin](../../../static/study/images/ce/a66297da91b29b47b15c.webp)
+Objet : Entretien de vos locaux
+
+Monsieur le Directeur,
+
+Conformément au devis (en pièce jointe) ==qui a reçu votre accord==, notre équipe interviendra le 20 juin prochain pour effectuer les opérations nécessaires dans l’aile droite du bâtiment principal de votre société.
+
+Le chantier nécessite l’utilisation d’un ==produit à risque== et d’==un appareillage bruyant==. Pour la sécurité et le confort de votre personnel, ==il serait préférable que les services== du bâtiment concerné ==soient suspendus la journée du 20==.
+
+Merci par avance de me faire part de votre avis sur ce point.
+
+Cordialement,
+Jacques Legendre
+Chef du service d’entretien
 
 **Question 13.** Que demande Jacques Legendre au directeur ?
 
@@ -1877,10 +2008,17 @@ Head of Maintenance
 
 ## Test 15 · Q12 — Le mot de Pierre pour l’anniversaire de Théo
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le mot de Pierre pour l’anniversaire de Théo](../../../static/study/images/ce/96cdb94168e43e9fbe38.webp)
+Chère Marie,
+
+Je t’écris rapidement ce mot ==pour te prévenir== que ==je ne pourrai, hélas, pas être parmi vous== pour l’anniversaire de Théo. ==Je suis vraiment déçu== ! Je pars ==pour des raisons professionnelles== au Japon, à des milliers de kilomètres de toi !
+
+Je serai ==de retour== dans trois semaines et j’espère sincèrement que l’on pourra se voir alors, avec Théo. Nous pourrions également inviter Fred. Tu me manques.
+
+Je t’embrasse,
+Pierre
 
 **Question 12.** Qu’est-ce que Pierre envoie à Marie ?
 
@@ -1945,10 +2083,10 @@ Pierre
 
 ## Test 15 · Q11 — Les horaires des conseillers téléphoniques
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Les horaires des conseillers téléphoniques](../../../static/study/images/ce/a509fa356293da54b2a8.webp)
+Le Centre de Relations Client, c’est un numéro de téléphone ==pour parler avec des conseillers du lundi au vendredi de 8 h à 22 h==, ==le samedi de 8 h à 18 h==, et aussi pour accéder à ==un serveur vocal 7 jours sur 7 et 24 heures sur 24==.
 
 **Question 11.** Que faut-il faire pour joindre un conseiller ?
 
@@ -2006,10 +2144,15 @@ The Customer Relations Centre provides a phone number you can call to speak to a
 
 ## Test 15 · Q10 — Une nouvelle règle sur les portables au lycée
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Une nouvelle règle sur les portables au lycée](../../../static/study/images/ce/f78b98a51768bd7e4438.webp)
+Information importante
+
+==À cause de l’augmentation du nombre de vols== de téléphones portables, ==vous ne pouvez plus les utiliser à l’intérieur du lycée==.
+
+Merci de votre compréhension.
+Le directeur de l’établissement.
 
 **Question 10.** Que dit ce texte sur l’utilisation des téléphones portables ?
 
@@ -2072,10 +2215,14 @@ The school principal.
 
 ## Test 15 · Q9 — Un repas devant l’immeuble
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un repas devant l’immeuble](../../../static/study/images/ce/cdd0877635ca4553d7fe.webp)
+Rendez-vous samedi pour ==un repas de quartier devant notre immeuble==.
+
+==Apportez vos chaises== (il y aura des tables ==sur place==), à boire et ==un plat salé ou sucré==.
+
+Mireille et Pierre (3e étage à gauche) organisent l’événement et peuvent répondre à vos questions.
 
 **Question 9.** Qu’est-ce qui est organisé ?
 
@@ -2136,10 +2283,22 @@ Mireille and Pierre (third floor, on the left) are organizing the event and can 
 
 ## Test 15 · Q8 — Les journaux du soir sur France 2
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="ticket">
 <summary>Document et question</summary>
 
-![Les journaux du soir sur France 2](../../../static/study/images/ce/9fa74a54247de2591d43.webp)
+France 2 – soirée
+
+==20 h 00 Journal télévisé==
+==20 h 40 Météo==
+==20 h 55 Mission estivale==
+
+Jeu. Première émission de l’été, avec un coureur automobile, un pilote moto, un animateur de télévision. L’équipe jouera au profit d’une association qui aide au développement des villages fleuris historiques.
+
+==22 h 35 Plus d’humour==
+
+Ce magazine divertissant rend compte de la création humoristique actuelle, passée ou future, dans tous les domaines (cinéma, télévision, publicité, édition, etc.).
+
+==0 h 40 Journal de la nuit==
 
 **Question 8.** D’après ce programme, quand peut-on regarder les informations ?
 
@@ -2209,10 +2368,14 @@ This entertaining magazine programme looks at comedy past, present and future in
 
 ## Test 15 · Q7 — La journée sans voiture au bureau
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![La journée sans voiture au bureau](../../../static/study/images/ce/c540a91fb90aacbe75bf.webp)
+==Chers tous==,
+
+Demain, c’est ==la journée sans voiture==, alors faites un geste pour la nature et ==venez donc au bureau== à pied, à vélo, en rollers, en bus, en tram, à cheval… !
+
+==Paul, Services généreux==
 
 **Question 7.** À qui s’adresse Paul ?
 
@@ -2274,10 +2437,15 @@ Paul, “Generous Services”
 
 ## Test 15 · Q6 — Paul reporte sa visite à Fred
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Paul reporte sa visite à Fred](../../../static/study/images/ce/1d1e77d0b8b724a81f52.webp)
+Fred,
+
+==Je ne pourrai pas venir== comme prévu, mais cela sera une prochaine fois… ==J’ai beaucoup de travail en ce moment==. Peut-être ==dans quinze jours== ? ==J’aurai du temps libre== !
+
+À bientôt !
+Paul
 
 **Question 6.** Qu’apprend-on sur Paul ?
 
@@ -2339,10 +2507,13 @@ Paul
 
 ## Test 15 · Q5 — Un billet pour la Fête de la musique
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Un billet pour la Fête de la musique](../../../static/study/images/ce/85d2367615cb2c1ffaae.webp)
+FÊTE DE LA MUSIQUE
+À PARIS LE 21 JUIN
+
+==Billet unique==, 2,5 €, utilisable ==sans limite du 21 juin à 20 heures au 22 juin à 7 heures==.
 
 **Question 5.** Ce billet est utilisable…
 
@@ -2376,7 +2547,7 @@ One ticket, €2.50, valid for unlimited use from 8 p.m. on 21 June until 7 a.m.
 
 **B.** The dates are the 21st and the very next day, the 22nd. There’s no week of travel between them.
 
-**C.** From 8 p.m. to midnight is four hours. Midnight to 7 a.m. adds seven more. **The eleven hours form a single overnight period.**
+**C.** *Du 21 juin à 20 heures* is 8 p.m. on June 21. *Au 22 juin à 7 heures* is 7 a.m. the next morning. The dates change at midnight, but **the ticket covers just one night**.
 
 **D.** *Juin* names the month of the festival. The precise starting and finishing times restrict use to a small part of that month.
 
@@ -2402,10 +2573,15 @@ One ticket, €2.50, valid for unlimited use from 8 p.m. on 21 June until 7 a.m.
 
 ## Test 15 · Q4 — La photocopieuse en panne
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![La photocopieuse en panne](../../../static/study/images/ce/afc2648f7aa8e7f36093.webp)
+Prière de ne pas toucher à la photocopieuse
+
+Le réparateur arrive demain à la première heure. ==En attendant==, ==donnez vos documents à ma secrétaire qui les photocopiera au bureau de la comptable==.
+
+Merci,
+Le directeur.
 
 **Question 4.** Qui va faire les photocopies pendant que la photocopieuse est en réparation ?
 
@@ -2467,10 +2643,19 @@ The director.
 
 ## Test 15 · Q3 — L’arrivée de M. Lefort à Lyon
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![L’arrivée de M. Lefort à Lyon](../../../static/study/images/ce/9fd6b9b73b91fdb60693.webp)
+De : Société BALY INFORMATIQUE
+À : Monsieur Lefort
+Objet : Printemps des conférences – Lyon
+
+Monsieur,
+
+==Une voiture de notre société va vous attendre à votre arrivée== à l’aéroport (porte F) ==pour vous conduire== au Palais des Congrès.
+
+Cordialement,
+Mme Deor
 
 **Question 3.** Comment est-ce que M. Lefort va aller au Palais des Congrès ?
 
@@ -2536,10 +2721,12 @@ Ms Deor
 
 ## Test 15 · Q2 — La maison que cherche Laetitia
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![La maison que cherche Laetitia](../../../static/study/images/ce/73af630b0c566a0d04b0.webp)
+Urgent ! ==Cherche maison à louer== pour vacances d’été dans le centre-ville.
+
+Laetitia : 07 08 09 80 90
 
 **Question 2.** Qu’est-ce que Laetitia veut faire ?
 
@@ -2598,10 +2785,12 @@ Laetitia: 07 08 09 80 90
 
 ## Test 15 · Q1 — Les horaires du service consulaire
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Les horaires du service consulaire](../../../static/study/images/ce/eea1ca77efc6b55978ff.webp)
+Heures d’ouverture du service consulaire :
+
+Le service consulaire est ==ouvert au public== les lundis, mercredis et jeudis de 8 h 30 à 14 h et ==les mardis et vendredis de 14 h 30 à 18 h==.
 
 **Question 1.** Quand le service est-il fermé au public ?
 

@@ -59,10 +59,10 @@ Read Q33 and Q39 together. What happens when someone else supplies the activity 
 
 ## Test 4 · Q39 — Le téléphone et l’imagination du romancier
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le téléphone et l’imagination du romancier](../../../static/study/images/ce/0ef7dd2d28bb9a06e135.webp)
+J’ai la naïveté de penser qu’un peu d’imagination n’est pas totalement absurde lorsqu’on écrit des romans. Or, à mon sens, l’imagination est le fruit de deux choses fondamentales : l’ennui, à qui on donne trop souvent un mauvais rôle, et l’observation, qui n’est pas seulement un terme médical. Il s’avère que le téléphone intelligent, ce charmant objet, si nécessaire, si vital, fait peu à peu disparaître ces deux activités de fainéants du cerveau humain que sont ==l’ennui et l’observation==. Pourquoi s’ennuyer quand on peut regarder des vidéos de chaton ou des notifications Facebook de la plus haute importance ==dans une salle d’attente== ? En somme, grâce à ce téléphone intelligent, vous pouvez regarder ==en permanence== le résultat de l’imagination brillante des autres (==au détriment de la vôtre==).
 
 **Question 39.** Quelle est l’attitude de l’auteur vis-à-vis du téléphone intelligent ?
 
@@ -120,10 +120,10 @@ I’m naïve enough to think that a little imagination isn’t entirely absurd w
 
 ## Test 4 · Q38 — La cravate au bureau
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La cravate au bureau](../../../static/study/images/ce/3852c8af25932a77be55.webp)
+Inexorablement, la cravate perd de sa superbe. Un abandon progressif constaté par Serge Carreira, maître de conférences à Sciences Po Paris et spécialiste du luxe et de la mode : on l’impose de moins en moins de manière systématique à tout le monde au sein d’une entreprise. Toutefois, il existe des secteurs qui ==résistent à la tendance==. Dans le monde de la finance, dans la haute administration, la cravate reste quelque chose de statutaire, estime Serge Carreira. C’est ==un symbole d’autorité et de respect vis-à-vis de ses interlocuteurs==, ==de ses clients==... Un formalisme qui n’est pas toujours très bien compris par les principaux intéressés : Josselin travaille pour une banque d’entreprise, il n’est pas en contact avec les clients et ==pourtant== il doit se plier à la règle.
 
 **Question 38.** Pourquoi certains continuent-ils à porter la cravate au travail ?
 
@@ -181,10 +181,14 @@ Inevitably, the tie is losing its former prestige. Serge Carreira, a lecturer at
 
 ## Test 4 · Q37 — Le projet de l’université de Nantes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le projet de l’université de Nantes](../../../static/study/images/ce/1332e9cd141614c2b334.webp)
+L’avenir est dans la formation de la jeunesse, dans l’innovation, dans la recherche. Pour prendre pleinement ses responsabilités, l’université de Nantes propose un nouveau modèle universitaire en France, décloisonné, qui rassemble les acteurs de l’enseignement supérieur et de la recherche (grandes écoles, organismes de recherche, centre hospitalier universitaire...).
+
+Ce nouveau modèle remet au centre des préoccupations la question de ==l’accès== à un enseignement supérieur qualitatif ==pour le plus grand nombre==. Il a l’ambition de créer les conditions de réussite et d’épanouissement pour ==tous ses étudiants== et de permettre des innovations majeures.
+
+Au travers de ce projet de nouvelle université, le président et son équipe défendent une vision innovante et proposent un nouveau modèle qui conjugue exigence et main tendue, ==excellence et lien social==.
 
 **Question 37.** Quel est l’objectif de cette université ?
 
@@ -246,10 +250,10 @@ Through this new university project, the president and his team champion an inno
 
 ## Test 4 · Q36 — À la recherche d’héroïnes dans les jeux vidéo
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![À la recherche d’héroïnes dans les jeux vidéo](../../../static/study/images/ce/9d26e53a7dc049e28346.webp)
+Sexistes, les jeux vidéos ? Peut-être que oui, peut être que non. En tout cas, à parcourir les allées de la Paris Games Week, l’œil avisé aura lui-même ==bien du mal à trouver un personnage principal féminin== de jeu vidéo. Il y a bien la célébrissime Lara Croft du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus ==presque== sur mesure pour plaire à un certain nombre de joueurs masculins. Pour le reste, circulez, il n’y a - ==presque== - rien d’autre à voir, si l’on balaye d’un coup de manette de jeu, au mieux, ==les princesses à sauver==, au pire les call-girls de mafioso. Pourtant, l’industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.
 
 **Question 36.** Quel constat est dressé sur les jeux vidéo ?
 
@@ -307,10 +311,10 @@ Are video games sexist? Maybe yes, maybe no. In any case, even a sharp-eyed visi
 
 ## Test 4 · Q35 — Quand les salariés recommandent un candidat
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quand les salariés recommandent un candidat](../../../static/study/images/ce/f8b02e08ab29f2844850.webp)
+Plutôt que de multiplier les tests et les mises en situation, certaines entreprises choisissent de déléguer la responsabilité du recrutement... à leurs - salariés ! « Personnellement, je suis très favorable à la cooptation, affirme ce responsable. Si vous avez ==un bon élément== dans votre équipe, vous avez une excellente chance qu’il vous amène ==un autre bon élément==, ça permet de ==limiter les risques==. » Signe des temps, la cooptation » est aujourd’hui acceptée et revendiquée par tous. Dans certaines entreprises, elle est même encouragée par ==une prime== : 4 000 euros sont versés à tout employé ayant recommandé un candidat recruté à son tour.
 
 **Question 35.** En adoptant la cooptation pour le recrutement, que recherchent les entreprises ?
 
@@ -368,10 +372,12 @@ Rather than multiplying tests and simulated exercises, some companies choose to 
 
 ## Test 4 · Q34 — Les métiers du bâtiment face à la demande écologique
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les métiers du bâtiment face à la demande écologique](../../../static/study/images/ce/1d136653564a6926c55f.webp)
+SUR LE CHEMIN DE LA BIO-CONSTRUCTION
+
+Depuis quelque temps, la conscience écologique s’est considérablement aiguisée. Les particuliers ont même ==une idée précise== de ce qu’ils veulent comme habitat. En conséquence, les projets de logements 100 % écologiques deviennent l’obsession de tous les cabinets d’architectes : construction basse consommation, rénovation énergétique, maison passive... ==Il s’agit maintenant== d’adapter l’offre du marché et d’==élargir les domaines de compétences== des professionnels, notamment au sein des ==entreprises de construction==. D’autant plus que, selon un grand nombre de spécialistes, la construction bio quand elle est mise en œuvre - représente un gain pour tout le monde, pour le promoteur comme pour l’acheteur.
 
 **Question 34.** Selon l’auteur, quel est le défi de la bio-construction ?
 
@@ -431,10 +437,12 @@ Environmental awareness has sharpened considerably in recent times. Individuals 
 
 ## Test 4 · Q33 — De quoi nourrir l’imagination des enfants ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![De quoi nourrir l’imagination des enfants ?](../../../static/study/images/ce/18d47d920d995a4f2b36.webp)
+Il est important d’alimenter l’imagination des enfants. Dans cette perspective, ==les matériaux les moins finis== sont plus intéressants que les jouets sophistiqués, car ils laissent à l’enfant l’espace nécessaire pour tenter de ==les transformer== et pour développer ses capacités créatives. Il importe également de tenir compte du caractère de chaque enfant. Certains sont entreprenants, d’autres plus contemplatifs. Cela ne signifie pas qu’ils ont un monde intérieur moins riche, mais que leur créativité s’exprime davantage dans ==la rêverie== que dans l’action.
+
+Alimenter l’imagination des enfants, c’est leur ménager ==des moments d’ennui== où ils auront à se remplir de leur inspiration.
 
 **Question 33.** Selon cet article, que faut-il faire pour stimuler l’imagination des enfants ?
 
@@ -494,10 +502,10 @@ Nurturing children’s imaginations means making room for moments of boredom tha
 
 ## Test 4 · Q32 — Les parents face aux jeux vidéo de leurs enfants
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les parents face aux jeux vidéo de leurs enfants](../../../static/study/images/ce/c7104d2297c74a5f3a90.webp)
+Au début de l’adolescence, vers 11-12 ans, les enfants aspirent à l’autonomie. C’est à cette période que les écrans jouent un rôle important au niveau de leur intégration sociale mais aussi que les risques d’excès se profilent. « Les parents doivent abandonner leur position de prescription et passer à ==une position d’accompagnement== ». Le docteur Huerre leur recommande donc d’explorer ==avec leur enfant== les jeux qui l’intéressent et la manière qu’il a de circuler sur la toile, afin de faciliter les échanges. « Au lieu d’avoir peur des jeux vidéo, demandez-lui ==de vous les montrer== et n’hésitez pas à ==jouer avec lui==. Certains procurent un réel plaisir visuel et esthétique » conseille-t-il.
 
 **Question 32.** Que préconise le médecin aux parents ?
 
@@ -555,12 +563,12 @@ At the start of adolescence, around age 11 or 12, children long for independence
 
 ## Test 4 · Q31 — Décider dans une autre langue
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Décider dans une autre langue](../../../static/study/images/ce/5aa14bbcbe57177e3297.webp)
+"Il faut te le dire en quelle langue ?" Cette question, que des milliers de mères posent à leur enfant lorsqu’elles veulent se faire écouter, est en fait très sensée (comme tout ce que disent les mères). Des travaux scientifiques récents ont en effet démontré une réalité étonnante nous réfléchissons et prenons des décisions différemment lorsque nous traitons l’information dans une autre langue que notre langue maternelle. Nous comprenons ==tout aussi bien== l’idée ou le problème mais, lorsque nous utilisons une autre langue, le résultat est ==plus réfléchi, moins dicté par les émotions==, ==plus orienté vers l’utilité==.
 
-**Question 31.** Que permet l’utilisation d’une langue autre que la maternelle ?
+**Question 31.** Que permet l’utilisation d’une langue autre que la langue maternelle ?
 
 </details>
 
@@ -616,10 +624,10 @@ At the start of adolescence, around age 11 or 12, children long for independence
 
 ## Test 4 · Q30 — La confiance en soi d’une matière à l’autre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La confiance en soi d’une matière à l’autre](../../../static/study/images/ce/23a8c33aedd106a2c7e9.webp)
+Les recherches actuelles sur la motivation indiquent que la confiance en ses capacités permet d’agir efficacement et joue un rôle crucial dans l’engagement et les performances d’un élève. Cette confiance peut varier d’un domaine à l’autre ainsi que ==d’une matière scolaire à l’autre==. Tout comme on peut se sentir très à l’aise avec des instruments de musique mais maladroit sur un terrain de basket, on peut se sentir très compétent en français mais peu brillant en mathématiques. Les recherches ont montré que les élèves confiants en leurs capacités dans une matière ==choisissent de préférence== des activités présentant pour eux ==un défi== et leur donnant l’occasion de développer leurs habiletés. ==Inversement==, ils ont tendance à se désintéresser des activités dans lesquelles ils se sentent peu efficaces.
 
 **Question 30.** Comment réagissent les élèves qui sont à l’aise dans certaines disciplines ?
 
@@ -669,8 +677,6 @@ Current research on motivation indicates that confidence in one’s abilities en
 | de préférence | by preference |
 | avoir tendance à | to tend to |
 
-*Spelling note:* Read the printed “on peut se sentira” as *on peut se sentir*.
-
 ### Reading strategies
 
 **Translate the basketball example into school subjects.** The musician can feel awkward on court without losing any musical skill. Use that comparison to check a claim about mastering every subject.
@@ -679,10 +685,14 @@ Current research on motivation indicates that confidence in one’s abilities en
 
 ## Test 4 · Q29 — Du livre à l’écran, un cerveau qui évolue
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Du livre à l’écran, un cerveau qui évolue](../../../static/study/images/ce/6c6e582eca83cacc96e7.webp)
+- En tant que philosophe, que répondez-vous à ceux qui s’inquiètent de voir évoluer les jeunes dans l’univers virtuel des nouvelles technologies?
+
+- Rendez-vous compte que la culture est à la portée de chacun ! Quel progrès ! On sait que ==les nouvelles technologies n’activent pas les mêmes régions du cerveau que les livres==. Cet organe évolue, de la même façon qu’il avait déjà révélé des capacités nouvelles lorsqu’on est passé ==de l’oral à l’écrit==. Que faisaient nos neurones avant l’invention de l’écriture ? ==Les facultés cognitives ne sont pas stables== chez l’homme, c’est très intéressant.
+
+C’est ma réponse aux vieux grognons qui accusent les jeunes de ne plus avoir de mémoire. Ils jugent avec les facultés cognitives qui sont les leurs, sans admettre que ==le cerveau évolue==.
 
 **Question 29.** Quel est l’avis de ce philosophe concernant les nouvelles technologies ?
 
@@ -744,10 +754,12 @@ That’s my answer to the old grouches who accuse young people of no longer havi
 
 ## Test 4 · Q28 — Les femmes sur les sommets de l’Himalaya
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les femmes sur les sommets de l’Himalaya](../../../static/study/images/ce/c9cabd60fc4e3e429a5d.webp)
+L’alpinisme reste une affaire de mâles : les femmes sont très minoritaires en haute montagne et se cantonnent souvent au rôle de ==second de cordée==. Mais au royaume de la testostérone, de la puissance physique et de l’héroïsation, une génération de femmes alpinistes est ==en train de bouleverser la donne==.
+
+En Himalaya, une des performances les plus importantes est l’ascension du Nanga Parbat par Elisabeth Revol. Si son exploit a été éclipsé par une tragédie à la descente, elle n’en reste pas moins ==la première femme== à avoir gravi un tel sommet en hiver et en style alpin. Le message est limpide : les femmes ont ==leur place dans l’élite== de l’himalayisme.
 
 **Question 28.** Selon cet article, quelle est la situation des alpinistes femmes ?
 
@@ -799,8 +811,6 @@ In the Himalayas, one of the most significant achievements is Elisabeth Revol’
 | elle n’en reste pas moins | she is nonetheless |
 | le message est limpide | the point is perfectly clear |
 
-*Spelling note:* The stray “me” after *souvent* is printed on the card; read *se cantonnent souvent au rôle de…*.
-
 ### Reading strategies
 
 **Read past *si son exploit a été éclipsé*.** Here *si* introduces something the writer concedes. Say “Even though…” and give the main emphasis to what follows *elle n’en reste pas moins*.
@@ -809,10 +819,10 @@ In the Himalayas, one of the most significant achievements is Elisabeth Revol’
 
 ## Test 4 · Q27 — Neuf milliards de personnes à nourrir en bio ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Neuf milliards de personnes à nourrir en bio ?](../../../static/study/images/ce/999ac1800388597f505b.webp)
+Pourrait-on nourrir les 9 milliards d’humains que comptera la Terre en 2050 uniquement par l’agriculture biologique ? ==Oui, répondent certains chercheurs==. Mais selon eux, la tâche sera difficile car pour se défaire des pesticides, des engrais de synthèse et des OGM, il faudrait absolument diminuer la consommation de viande et le gaspillage alimentaire. Et ==même à ces conditions==, il resterait encore des obstacles au « tout bio ». Alors, agriculture biologique ou conventionnelle ? ==Les incertitudes scientifiques demeurent== quant à leurs réels impacts sur les rendements et les prédictions sur ce sujet sont ==encore floues==.
 
 **Question 27.** Sur quoi insiste l’auteur de ce texte ?
 
@@ -870,10 +880,12 @@ Could the nine billion people who will inhabit Earth in 2050 be fed solely by or
 
 ## Test 4 · Q26 — Sur les traces de Brassens à Sète
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Sur les traces de Brassens à Sète](../../../static/study/images/ce/13c2868eeb969c9f3d1b.webp)
+Supplique pour trouver Brassens au Cimetière marin !
+
+Non, malgré sa chanson bien connue, Georges Brassens ==n’est pas enterré au Cimetière marin==. Il repose sous un pin, ==au cimetière Le Py==. Cela a été dit, écrit des centaines de fois, mais visiblement, les touristes ont du mal à enregistrer l’information. « Au Cimetière marin, nous avons une cinquantaine de personnes toutes les demi-journées qui viennent voir les tombes des hommes célèbres. Et sur ce nombre, ==les trois-quarts== nous demandent ==où se trouve la tombe== de Brassens », dit Michel Cappettat, conservateur des cimetières sétois.
 
 **Question 26.** Que décrit Michel Cappettat ?
 
@@ -925,8 +937,6 @@ No, despite his famous song, Georges Brassens isn’t buried at the Cimetière m
 | toutes les demi-journées | every half-day |
 | les trois-quarts | three quarters |
 
-*Spelling note:* Read the printed “sous on pin” as *sous un pin*.
-
 ### Reading strategies
 
 **Let *non* answer the title.** Turn the heading into “Is Brassens buried here?” Now read just the first two sentences. The song explains an expectation, while the second sentence gives a location.
@@ -935,10 +945,10 @@ No, despite his famous song, Georges Brassens isn’t buried at the Cimetière m
 
 ## Test 4 · Q25 — Une enfance vagabonde au Havre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="book">
 <summary>Document et question</summary>
 
-![Une enfance vagabonde au Havre](../../../static/study/images/ce/304125614c73fbb5b070.webp)
+Je suis un Parisien de Paris. J’y suis né, en 1840, sous le bon roi Louis-Philippe, dans un milieu d’affaires où l’on affichait un dédain méprisant pour les arts. Mais ma jeunesse s’est écoulée au Havre, où mon père s’était installé, vers 1845, pour suivre ses intérêts de plus près, et cette jeunesse a été essentiellement vagabonde. J’étais ==un indiscipliné de naissance== ; ==on n’a jamais pu me plier==, ==même dans ma petite enfance==, ==à une règle==. C’est chez moi que j’ai appris le peu que je sais.
 
 **Question 25.** Comment cet homme décrit-il l’enfant qu’il était ?
 
@@ -988,8 +998,6 @@ I’m a Parisian born and bred. I was born there in 1840, under good King Louis-
 | de naissance | by nature |
 | le peu que je sais | what little I know |
 
-*Spelling note:* Read the printed “j’aia appris” as *j’ai appris*.
-
 ### Reading strategies
 
 **Give the business people their own voice.** Replace *on* in *où l’on affichait* with “people in those circles.” Does that sentence tell you what the child himself thought of art?
@@ -998,10 +1006,10 @@ I’m a Parisian born and bred. I was born there in 1840, under good King Louis-
 
 ## Test 4 · Q24 — Les farfadets de la haute atmosphère
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les farfadets de la haute atmosphère](../../../static/study/images/ce/30e2c871356e76f41b25.webp)
+On les appelle « farfadets » ou encore « sylphes rouges». Les spécialistes les rangent parmi les phénomènes lumineux éphémères. Et ==ces apparitions== trompent leur monde. On les prenait, ==à tort==, pour des lueurs émises par des ovnis. Or, selon les recherches menées par une équipe de jeunes diplômés, ==ces lueurs proviendraient d’orages== grondant dans la haute atmosphère entre 50 et 120 kilomètres d’altitude. Ceux-ci engendreraient, l’espace de ==quelques millisecondes==, des phénomènes de fluorescence optique « dansant » dans l’espace.
 
 **Question 24.** À quoi fait référence le terme de « farfadets » extrait ?
 
@@ -1059,10 +1067,12 @@ They are called “sprites” or “red sprites.” Specialists classify them as
 
 ## Test 4 · Q23 — Pourquoi ce médecin a quitté la recherche
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="book">
 <summary>Document et question</summary>
 
-![Pourquoi ce médecin a quitté la recherche](../../../static/study/images/ce/927b920bd8ad91c0141e.webp)
+Un jour, en réfléchissant aux raisons qui m’avaient éloigné d’une carrière universitaire pourtant bien partie afin de me consacrer à mon travail de médecin praticien, j’ai compris que mon choix tenait en partie au fait que l’==on riait beaucoup plus au contact des êtres humains== plongés dans la vie qu’au contact des chercheurs. ==Comme un animal== qui migre vers le sud en hiver, j’avais suivi le soleil de cette vibration qui fabrique ==du bonheur, du lien==, de la santé.
+
+Je ne l’ai jamais regretté.
 
 **Question 23.** Qu’est-ce qui a guidé l’auteur dans ses choix professionnels ?
 
@@ -1114,8 +1124,6 @@ I have never regretted it.
 | au contact de | in the company of |
 | ne jamais regretter | never to regret |
 
-*Language note:* The comparison reads more naturally as *qu’au contact des chercheurs*.
-
 ### Reading strategies
 
 **Read around the long opening clause.** Join *un jour* straight to *j’ai compris que*. When you restore the middle, you’ll know which job he left and which one he chose.
@@ -1124,10 +1132,10 @@ I have never regretted it.
 
 ## Test 4 · Q22 — Une seconde chance pour les croissants de l’hôtel
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une seconde chance pour les croissants de l’hôtel](../../../static/study/images/ce/efaeb34a51bdc6c055a2.webp)
+Ce matin, les collègues de Barbara auront peut-être la chance d’avoir des croissants en arrivant au bureau. Cette jeune cadre ==passe régulièrement chercher== des viennoiseries dans un hôtel situé à côté de son lieu de travail. L’hôtel participe à une opération actuellement en vogue en France. Le principe ? Par le biais d’une application mobile, l’utilisateur peut accéder à plus de 1500 enseignes dans trente villes en France qui cèdent leurs ==produits invendus== au moins à moitié prix. On peut même connaître ==l’heure de collecte== fixée par le commerçant de son choix. L’application, qui aurait déjà « sauvé » 65 000 repas, satisfait les acheteurs qui bénéficient des promotions et les commerçants qui n’ont plus à regretter de ==devoir jeter== des produits faits à la main avec d’excellentes matières premières.
 
 **Question 22.** Que permet l’application ?
 
@@ -1185,10 +1193,10 @@ This morning Barbara’s colleagues may be lucky enough to have croissants waiti
 
 ## Test 4 · Q21 — L’heure d’hiver et le sommeil
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’heure d’hiver et le sommeil](../../../static/study/images/ce/8886be384d290ac5efa5.webp)
+Le passage à l’heure d’hiver est beaucoup mieux vécu que celui à l’heure d’été parce qu’il donne l’occasion de dormir une heure supplémentaire et qu’il se déroule pendant une période de vacances scolaires. Mais s’il donne l’occasion de ==se lever plus tard==, il amène logiquement à ==se coucher plus tard si l’on veut respecter son rythme==. De ce fait, ce sont ceux dont l’organisme est naturellement réglé qui sont ==le plus gênés==.
 
 **Question 21.** Que dit-on du passage à l’heure d’hiver ?
 
@@ -1246,10 +1254,12 @@ The switch to winter time is much easier to handle than the switch to summer tim
 
 ## Test 4 · Q20 — Les internautes et l’herbier du Muséum
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les internautes et l’herbier du Muséum](../../../static/study/images/ce/53b9bb55182f4fc7cd42.webp)
+Quelle est la principale ressource qui manque aux chercheurs ? Le temps.
+
+« Informatiser les données de l’herbier du Muséum d’histoire naturelle aurait pris cinq cents ans à un chercheur », explique Marc Pignal, botaniste au Muséum. Le Muséum a donc trouvé une alternative : ==une plate-forme== sur laquelle ==les internautes sont invités à retranscrire les informations== répertoriées ==sur les étiquettes des plantes== et que l’apprenti botaniste, après avoir ouvert un compte, retrouve sur ==une photo d’une page de l’herbier national==.
 
 **Question 20.** Qu’a décidé de faire en ligne le Muséum d’histoire naturelle ?
 
@@ -1278,7 +1288,7 @@ What main resource do researchers lack? Time.
 
 **Answer: A**
 
-**A.** The platform invites Internet users to read the photographed labels and type in the information. **Each person adds a little to the same collection of data.** That’s what makes the site collaborative.
+**A.** *Les internautes sont invités à retranscrire les informations* means that people online are asked to type up what they read on the photographed labels. **Many people build one shared database**, which is what makes the site collaborative.
 
 **B.** This implies gathering new survey responses, not copying existing labels.
 
@@ -1301,8 +1311,6 @@ What main resource do researchers lack? Time.
 | une étiquette | a label |
 | un apprenti botaniste | a budding botanist |
 
-*Language note:* Standard phrasing would be *aurait pris cinq cents ans à un chercheur*.
-
 ### Reading strategies
 
 **Make the five hundred years a workload.** Put “one researcher” beside that figure. Now replace one researcher with hundreds of internet users. What problem would sharing the same job solve?
@@ -1311,10 +1319,12 @@ What main resource do researchers lack? Time.
 
 ## Test 4 · Q19 — La peur de se tromper devant un QCM
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La peur de se tromper devant un QCM](../../../static/study/images/ce/671835db3a1346b50a93.webp)
+La peur de se tromper est excessivement élevée chez les jeunes Français. En témoigne leur comportement face aux QCM : alors qu’ils maîtrisent les connaissances mieux que la moyenne des candidats de toutes nationalités, ils préfèrent ==ne rien répondre== plutôt que risquer de mal répondre.
+
+C’est bien que l’erreur est ==trop peu valorisée== dans leur formation et même considérée comme un drame. Il faudrait leur rappeler combien les génies, les savants mais aussi les artistes se sont trompés. Leur faire découvrir tout ce qu’ils ont compris en ==se penchant sur leurs erreurs==, tout ce qu’ils n’auraient ==jamais compris== s’ils ne s’étaient pas trompés.
 
 **Question 19.** Dans cet article, que dit-on sur l’erreur ?
 
@@ -1374,10 +1384,12 @@ This clearly shows that mistakes are not valued enough in their education and ar
 
 ## Test 4 · Q18 — Le concours d’été du supermarché
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Le concours d’été du supermarché](../../../static/study/images/ce/646b210c983b261fee07.webp)
+Pendant tout l’été, votre supermarché organise ==un concours gratuit pour gagner== des milliers d’articles livres, places de spectacles pour enfants, dîners au restaurant, entrées pour activités en plein air.
+
+==Complétez votre bulletin== et ==envoyez-le== à : special.ete@monsupermarche.com
 
 **Question 18.** Qu’est-ce que ce supermarché propose à ses clients ?
 
@@ -1437,10 +1449,10 @@ Complete your entry form and send it to: special.ete@monsupermarche.com
 
 ## Test 4 · Q17 — Les frais de port des produits de beauté
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les frais de port des produits de beauté](../../../static/study/images/ce/263ecfeb4f5f6027e206.webp)
+Par correspondance les produits de beauté sont souvent moins chers, car vous pouvez bénéficier de cadeaux gratuits. Attention, toutefois : vérifiez toujours que ==le montant du cadeau== ou de la réduction est ==supérieur aux frais de port== exigés. ==Sinon==, votre achat risque de vous coûter plus cher que vous ne le pensiez. Certains laboratoires ont des offres particulièrement intéressantes (jusqu’à 50% de réduction ou 2 produits pour le prix d’un, ce qui revient au même !) De plus, ==à partir d’un certain montant== d’achats vous ne payez pas de frais de port : alors, pensez à grouper vos achats avec des amis !
 
 **Question 17.** Pourquoi faut-il se méfier en achetant des produits beauté par correspondance ?
 
@@ -1498,10 +1510,10 @@ By mail order, beauty products are often cheaper because you can get free gifts.
 
 ## Test 4 · Q16 — Une réunion entre syndicats et responsables
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une réunion entre syndicats et responsables](../../../static/study/images/ce/beea6ed05692498db4e6.webp)
+Tout le personnel est vivement invité à participer à la réunion du vendredi 4 mai à 10h entre les délégués syndicaux et les différents responsables du service. Plusieurs points seront abordés pour tenter de ==désamorcer les tensions== qui, depuis quelques jours, gênent la bonne marche de l’entreprise, ==à savoir== : la non-prise en compte de ==la pénibilité du travail==, ==les problèmes croissants de sécurité==. Un terrain d’entente doit être trouvé rapidement.
 
 **Question 16.** Quel est l’objectif de cette réunion ?
 
@@ -1559,10 +1571,12 @@ All staff are strongly encouraged to attend the meeting on Friday, May 4 at 10 a
 
 ## Test 4 · Q15 — Des tablettes sur les bancs de l’Assemblée
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des tablettes sur les bancs de l’Assemblée](../../../static/study/images/ce/fd414bd67ebdcec04177.webp)
+Une page se tourne ou plutôt ne se tournera plus pour les députés. Des tablettes numériques remplacent désormais ==les épaisses liasses de papier==.
+
+Depuis leur arrivée en juin, beaucoup de nouveaux députés se sont émus de la quantité de papier utilisée pendant l’examen des textes, avec des ==amendements systématiquement imprimés==. Avec environ ==52000 paquets== utilisés ==chaque année==, l’Assemblée est gourmande en feuilles, même si ce chiffre a déjà énormément diminué depuis 5 ans avec la dématérialisation de certains travaux.
 
 **Question 15.** Pourquoi les députés utilisent-ils des tablettes ?
 
@@ -1597,7 +1611,7 @@ Since arriving in June, many new members have been dismayed at the amount of pap
 
 **C.** This focuses on examination speed when the problem is routine printing.
 
-**D.** Every amendment used to be printed, using thousands of packs of paper each year. Reading those amendments on tablets replaces the printed copies. **The saving is in paper.**
+**D.** The amendments were *systématiquement imprimés*: every one was printed. Reading them on tablets replaces those stacks of printouts. **The change saves paper.**
 
 </details>
 
@@ -1622,10 +1636,12 @@ Since arriving in June, many new members have been dismayed at the amount of pap
 
 ## Test 4 · Q14 — Les beignets à la crème sous le soleil
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les beignets à la crème sous le soleil](../../../static/study/images/ce/7ff7b26adc3630cedafa.webp)
+Ah ! Le bel été ! Para ==trente-cinq degrés à l’ombre==, les enfants réclament le goûter après la baignade et coup de chance, le vendeur de beignets se profile à l’horizon. Résultat : ==visite aux urgences car les beignets à la crème== avaient passé ==la journée au soleil==. Des histoires comme celle-là circulent dans toutes les associations de consommateurs.
+
+La direction générale de la répression des fraudes dresse tout de même un bilan encourageant. Peu d’endroits publics échappent aux vérifications et les escroqueries ont diminué. Mais tout de même, en matière d’hygiène le bon sens du consommateur doit prévaloir et lui permettre de prévenir tout incident.
 
 **Question 14.** L’anecdote racontée dans cet article dénonce :
 
@@ -1677,8 +1693,6 @@ The national anti-fraud directorate nevertheless reports encouraging results. Fe
 | dresser un bilan | to report on the situation |
 | le bon sens | common sense |
 
-*Spelling note:* Read the printed “Para trente-cinq degrés” as *Par trente-cinq degrés*.
-
 ### Reading strategies
 
 **Give *coup de chance* a second reading.** Finding the seller initially sounds lucky. Read *résultat* and ask what makes the earlier phrase sound ironic now.
@@ -1687,10 +1701,10 @@ The national anti-fraud directorate nevertheless reports encouraging results. Fe
 
 ## Test 4 · Q13 — La robe qui n’est jamais arrivée
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![La robe qui n’est jamais arrivée](../../../static/study/images/ce/8a49d9fc50cdd6cd07cc.webp)
+Bonjour, j’ai commandé une robe (réf. 35100) sur votre site « mamode.com » il y a deux mois. Je devais la recevoir ==le 5 octobre==. Or nous sommes ==le 5 novembre== et, malgré mes nombreuses réclamations, je ne l’ai ==toujours pas reçue==. ==Je vous demande de me rembourser== le plus rapidement possible. Un geste commercial sous la forme d’un cadeau serait bienvenu. Merci.
 
 **Question 13.** Que veut la cliente ?
 
@@ -1711,7 +1725,7 @@ Hello, I ordered a dress (reference 35100) on your website “mamode.com” two 
 | | Français | English |
 | --- | --- | --- |
 | A | Annuler son achat. | To cancel her purchase. |
-| B | Echanger son article. | To exchange her item. |
+| B | Échanger son article. | To exchange her item. |
 | C | Obtenir une réduction. | To obtain a discount. |
 | D | Rendre le vêtement. | To return the garment. |
 
@@ -1748,10 +1762,10 @@ Hello, I ordered a dress (reference 35100) on your website “mamode.com” two 
 
 ## Test 4 · Q12 — Le chocolat et les rayons du soleil
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le chocolat et les rayons du soleil](../../../static/study/images/ce/ed8cf11f2805cf7c6be9.webp)
+On savait déjà que le chocolat était bon pour la tension. Les scientifiques affirment maintenant qu’« une consommation de chocolat ==pourrait être== une stratégie efficace de protection contre les rayons du soleil ». Pour cela, il n’est ==pas nécessaire== de recouvrir son corps de cacao: d’après les chercheurs, il suffirait de ==consommer trois carrés par jour== pour bénéficier des bienfaits du chocolat. Cela n’empêche pas de se protéger avec ==de la crème solaire== et d’avoir une bonne alimentation.
 
 **Question 12.** Que conseillent ces chercheurs pour se protéger du soleil ?
 
@@ -1801,8 +1815,6 @@ It was already known that chocolate was good for blood pressure. Scientists now 
 | il suffirait de | it would be enough to |
 | cela n’empêche pas de | that doesn’t rule out |
 
-*Spelling note:* Read the printed “ila suffirait” as *il suffirait*.
-
 ### Reading strategies
 
 **Connect *pour cela* to the nearest claim.** The opening mentions blood pressure, then the subject changes. Which proposed benefit is the next sentence trying to explain?
@@ -1811,10 +1823,16 @@ It was already known that chocolate was good for blood pressure. Scientists now 
 
 ## Test 4 · Q11 — La semaine du cinéma à l’université
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![La semaine du cinéma à l’université](../../../static/study/images/ce/807fa40f4ca7ed50f738.webp)
+Le département d’études anglo-américaines, en collaboration avec l’université de Houston, organise la semaine du cinéma.
+
+Les étudiant(e)s intéressé(e)s peuvent ==faire un exposé sur un film au choix==.
+
+==Le meilleur exposé sera publié== dans le journal de l’université partenaire.
+
+Inscrivez-vous au secrétariat.
 
 **Question 11.** Que faut-il faire pour participer à la semaine du cinéma ?
 
@@ -1877,10 +1895,16 @@ Register at the department office.
 
 ## Test 4 · Q10 — Un rendez-vous pour parler de Guillaume
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Un rendez-vous pour parler de Guillaume](../../../static/study/images/ce/b2d8c8b1a96c68ef3a39.webp)
+Madame,
+
+==Suite à votre appel téléphonique==, je vous informe que ==nous pourrons nous rencontrer mardi prochain== afin de parler des problèmes scolaires de Guillaume. ==J’aurai les informations== concernant les autres matières.
+
+Cordialement,
+
+Madame Fernand, Professeur principal.
 
 **Question 10.** Quelle est l’information contenue dans la lettre du professeur ?
 
@@ -1943,10 +1967,16 @@ Ms. Fernand, homeroom teacher.
 
 ## Test 4 · Q9 — Jean prolonge son séjour à Montélimar
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Jean prolonge son séjour à Montélimar](../../../static/study/images/ce/2f2aa5d8ea60018ceb6a.webp)
+De : Jean.Roussel@epicesexotiques.com
+
+À : georges.Rouault@epicesexotiques.com
+
+Georges, ==je reste à Montélimar== une semaine de plus parce que ==les ventes sur les marchés== sont très bonnes. Est-ce que ==tu peux rencontrer== les gens des magasins Biotopia ==à ma place== ? Appelle-moi si tu as besoin.
+
+Jean
 
 **Question 9.** Que va faire Jean Roussel ?
 
@@ -2009,10 +2039,12 @@ Jean
 
 ## Test 4 · Q8 — Les parents à la fête du club de théâtre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Les parents à la fête du club de théâtre](../../../static/study/images/ce/eb3ef7e7675214a270cb.webp)
+Pour la fête de fin d’année, les enfants du club de théâtre vous offrent un spectacle musical extraordinaire et très drôle !
+
+Participez à la fête : ==venez avec des gâteaux, des boissons== et votre bonne humeur !
 
 **Question 8.** Que peuvent apporter les parents ?
 
@@ -2071,10 +2103,12 @@ Join the party: bring cakes, drinks and your good spirits!
 
 ## Test 4 · Q7 — Un appel aux reporters de la ville
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un appel aux reporters de la ville](../../../static/study/images/ce/4ce38270d654d63b1ed5.webp)
+Devenez reporter pour ==le mensuel de notre ville== !
+
+==Envoyez-nous votre article== sur les thèmes suivants : vie du quartier, sport, cuisine, poésie... ==S’il est sélectionné==, il sera ==publié le mois prochain==. Notre contact : publications@nanterre.fr
 
 **Question 7.** Qui a écrit cette proposition ?
 
@@ -2133,10 +2167,20 @@ Send us your article on the following subjects: neighborhood life, sport, cookin
 
 ## Test 4 · Q6 — Un coup de main pour les vingt ans de mariage
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un coup de main pour les vingt ans de mariage](../../../static/study/images/ce/984e5c0415f42e6e0b0c.webp)
+De : cannelle@lilo.com
+
+À : Elke@mail.com
+
+Salut Elke,
+
+C’est bientôt la fête de nos 20 ans de mariage ! Beaucoup d’invités viendront ==avec leurs enfants==. Comme tu adores ==les petits==, ==pourrais-tu t’occuper d’eux en journée== ? ==Quand ils seront couchés==, nous pourrons danser tous ensemble !
+
+Merci, bisous.
+
+Cannelle
 
 **Question 6.** Que demande Cannelle à son amie ?
 
@@ -2145,7 +2189,7 @@ Send us your article on the following subjects: neighborhood life, sport, cookin
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-From: cannelle@lilo.coma
+From: cannelle@lilo.com
 
 To: Elke@mail.com
 
@@ -2166,14 +2210,14 @@ Cannelle
 
 | | Français | English |
 | --- | --- | --- |
-| A | Décrire aux invités. | Describe something to the guests. |
+| A | D’écrire aux invités. | Write to the guests. |
 | B | D’organiser la fête. | Organize the party. |
 | C | De garder des enfants. | Look after children. |
 | D | De préparer des danses. | Prepare dances. |
 
 **Answer: C**
 
-**A.** This asks for a description to guests, whereas the request concerns their children.
+**A.** Cannelle mentions the guests because they’re bringing their children. She never asks Elke to write to them.
 
 **B.** This expands a single daytime task into responsibility for the whole event.
 
@@ -2195,8 +2239,6 @@ Cannelle
 | pourrais-tu… ? | could you…? |
 | tous ensemble | all together |
 
-*Source note:* The card prints “Décrire aux invités” (literally, “describe to the guests”), not “D’écrire aux invités” (“write to the guests”).
-
 ### Reading strategies
 
 **Try answering with *oui, je peux*.** Complete the reply using the verb after *pourrais-tu*. Notice how much smaller that job is than organizing the whole anniversary.
@@ -2205,10 +2247,14 @@ Cannelle
 
 ## Test 4 · Q5 — À la rencontre des producteurs de la région
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![À la rencontre des producteurs de la région](../../../static/study/images/ce/8a4781f6be4275403708.webp)
+Salon gastronomique le 17 mars.
+
+Venez à la rencontre des agriculteurs, producteurs et ==chefs de votre région== ! Vous pourrez discuter avec eux et ==goûter leurs délicieux produits== : ==pommes, fromages==, beurre, miel, etc. !
+
+Participez au ==concours de la meilleure recette== !
 
 **Question 5.** Qu’est-ce qu’on peut faire dans ce salon ?
 
@@ -2269,10 +2315,14 @@ Enter the best recipe competition!
 
 ## Test 4 · Q4 — Une consigne dans la chambre d’hôtel
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une consigne dans la chambre d’hôtel](../../../static/study/images/ce/8c164ef3f6f3e2618df9.webp)
+==Prière de n’emporter ni les draps de bain==, ni les objets appartenant au ==bar de la chambre==.
+
+Nous vous remercions de votre compréhension.
+
+==La direction de l’hôtel==
 
 **Question 4.** À qui est destinée cette annonce ?
 
@@ -2303,7 +2353,7 @@ Hotel management
 
 **Answer: A**
 
-**A.** The management asks readers not to take the bath towels or objects from the room’s minibar away with them. Who uses those things and then checks out? **The hotel guests.**
+**A.** *La direction de l’hôtel* signs the notice, so that’s who wrote it. The people being asked to leave the bath towels and minibar items in the room are the ones staying there: **the hotel guests**.
 
 **B.** This would call for housekeeping instructions rather than a request not to take amenities away.
 
@@ -2333,10 +2383,16 @@ Hotel management
 
 ## Test 4 · Q3 — Le mot de Claudia pour la sortie de l’école
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le mot de Claudia pour la sortie de l’école](../../../static/study/images/ce/e2a626fb7402a4cebceb.webp)
+Jean, n’oublie pas d’==aller chercher les enfants à l’école== !
+
+Je suis en rendez-vous jusqu’à 17h.
+
+Bisous,
+
+Claudia
 
 **Question 3.** Que doit faire Jean ?
 
@@ -2364,7 +2420,7 @@ Claudia
 | --- | --- | --- |
 | A | Aller à une réunion. | Attend a meeting. |
 | B | Déjeuner avec Claudia. | Have lunch with Claudia. |
-| C | S’occupper des enfants. | Take care of the children. |
+| C | S’occuper des enfants. | Take care of the children. |
 | D | Téléphoner à l’école. | Phone the school. |
 
 **Answer: C**
@@ -2391,8 +2447,6 @@ Claudia
 | à l’école | at school |
 | bisous | kisses, an affectionate sign-off |
 
-*Spelling note:* The standard form of the verb in C is *s’occuper*.
-
 ### Reading strategies
 
 **Turn the reminder into a direct command.** Remove *n’oublie pas de* and say *va chercher les enfants*. The negative belongs to forgetting, not to picking them up.
@@ -2401,10 +2455,16 @@ Claudia
 
 ## Test 4 · Q2 — Laura attend Mathilde devant le stade
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Laura attend Mathilde devant le stade](../../../static/study/images/ce/3ebcb5cb205a6b528e23.webp)
+Nouveau message
+
+Mathilde,
+
+Je t’attends ==devant l’entrée du stade== rue Victor Hugo. ==Fais vite, le match va commencer== !
+
+Laura
 
 **Question 2.** Pourquoi est-ce que Laura attend Mathilde ?
 
@@ -2467,10 +2527,14 @@ Laura
 
 ## Test 4 · Q1 — Un logement chez une personne âgée
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un logement chez une personne âgée](../../../static/study/images/ce/84a4afa3d050148c599b.webp)
+Vous êtes étudiant, ==vous cherchez un logement==, et vous aimez aider les autres ?
+
+Pourquoi ne pas ==vivre chez une personne âgée pendant vos études== ?
+
+Plus d’informations sur jeunes.gouv.fr.
 
 **Question 1.** Que propose le site jeunes.gouv.fr ?
 

@@ -44,7 +44,7 @@ Read Q28 and Q39 twice. First find both explanations. Then look at *surtout* in 
 | 13 · A room across generations | *faire se rencontrer*, *des retraités*, *une chambre*, *accueillir un jeune* | Who has a spare room and who needs one? Put the two people under the same roof. |
 | 12 · A car show ranking | *les plus laids*, *pas belle*, *plus large que haut* | What do the three comments judge? A low price comes up once, but what runs through the whole list? |
 | 11 · Sarah’s message for Daniel | *la semaine prochaine*, *un courriel demain*, *pour confirmer* | Put the meeting and the confirmation on separate calendar entries. Which one belongs to tomorrow? |
-| 10 · A European youth card | *pendant un mois maximum*, *gratuitement*, *visiter plus de quinze pays* | The transport word is missing. What can you still establish from the length of the offer and the number of countries? |
+| 10 · A European youth card | *pendant un mois maximum*, *prendre le train gratuitement*, *visiter plus de quinze pays* | What is free, for how long, and where can students go? |
 | 9 · Parcels before the holidays | *vos colis*, *les transporter*, *en mode express* | Replace *les* with the noun it refers to. What is the service offering to move? |
 | 8 · Martine’s dress | *sur un forum*, *je suis allée sur le site*, *je la portais* | Where did Martine read other people’s opinions, and where did she actually buy the dress? |
 | 7 · Feeling nervous about flying | *vous avez peur*, *des stages*, *peuvent vous aider* | The statistic tells you how common the fear is. Which words name what Airplus offers to help? |
@@ -59,10 +59,10 @@ Read Q28 and Q39 twice. First find both explanations. Then look at *surtout* in 
 
 ## Test 1 · Q39 — Les activités après l’école
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les activités après l’école](../../../static/study/images/ce/60bfc4c77fe707ccec3d.webp)
+Aujourd’hui, de nombreux enfants cumulent les activités en dehors des cours. Selon une étude, l’origine de cette tendance serait liée aux mutations sociales contemporaines. Ainsi, recourir à de telles activités serait un moyen pour les parents de pallier l’absence des mères — de plus en plus souvent actives — et de développer les compétences des enfants pour les armer face à la compétitivité du marché du travail. Cependant, coûteuses en temps et en énergie, ces activités empiètent sur le quotidien de la maison et ==épuisent les enfants==. ==Elles n’en apparaissent pas moins aux parents comme des marqueurs de leur bonne parentalité==. Un phénomène qui s’entretient par l’expansion constante de l’offre ainsi que par la surenchère qui s’instaure entre les foyers.
 
 **Question 39.** Que veulent faire les parents ?
 
@@ -119,10 +119,10 @@ Today, many children take part in numerous activities outside school. According 
 
 ## Test 1 · Q38 — Le franglais dans les colonnes du magazine
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le franglais dans les colonnes du magazine](../../../static/study/images/ce/e6e463cbbe3a431ec5ff.webp)
+À Julien, qui nous interroge sur l’emploi du franglais dans notre magazine, nous pouvons assurer que nous ==cherchons à éviter les anglicismes==, ==sans toutefois pouvoir les éradiquer==. Les réactions de nos lecteurs nous confortent dans notre vigilance, mais nous considérons aussi qu’il est important de s’exprimer dans un ==langage commun==. Or, ==dans ce langage commun, des mots étrangers ont trouvé leur place==. ==Pour être compris de tous==, il est parfois plus logique de parler de ==check-list== que d’une liste d’actions à cocher... Et, en comparaison à bien d’autres publications, la présence de si peu d’anglicismes dans nos colonnes devrait réjouir […]
 
 **Question 38.** Quel est leur point de vue ?
 
@@ -131,7 +131,7 @@ Today, many children take part in numerous activities outside school. According 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-In response to Julien, who asks about the use of Franglais in our magazine, we can assure him that we try to avoid anglicisms, although we cannot eliminate them completely. Our readers’ reactions reinforce our vigilance, but we also believe it is important to use a shared language. Some foreign words have found their place in that common language. To be understood by everyone, it is sometimes more logical to say “check-list” than “a list of actions to check off.” Compared with many other publications, the very small number of anglicisms in our pages should please [the source ends with “???”].
+In response to Julien, who asks about the use of Franglais in our magazine, we can assure him that we try to avoid anglicisms, although we cannot eliminate them completely. Our readers’ reactions reinforce our vigilance, but we also believe it is important to use a shared language. Some foreign words have found their place in that common language. To be understood by everyone, it is sometimes more logical to say “check-list” than “a list of actions to check off.” Compared with many other publications, the very small number of anglicisms in our pages should please […].
 
 **Question 38.** What is their point of view?
 
@@ -176,14 +176,13 @@ In response to Julien, who asks about the use of Franglais in our magazine, we c
 
 **Follow *or*.** Here it means “now, the thing is…” It introduces the fact that some foreign words are already part of the language readers use.
 
-**Language note:** Standard usage is *nous confortent dans notre vigilance*. The final question marks are in the original.
-
 ## Test 1 · Q37 — À l’heure où les animaux viennent boire
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="book">
 <summary>Document et question</summary>
 
-![À l’heure où les animaux viennent boire](../../../static/study/images/ce/00d3b2f51d8706602270.webp)
+Maintenant elles étaient là. Non plus en éveil, en méfiance, et rassemblées sous l’influence de la crainte par troupes, hardes, files et bandes, selon la race, la tribu, la famille, mais confondues et mêlées au sein d’==une sécurité ineffable== dans la trêve de l’eau, ==en paix== avec la brousse, elles-mêmes et l’aurore. À la distance où je me trouvais, il n’était pas possible de distinguer l’inflexion des mouvements, ou l’harmonie des couleurs, mais cette distance ne m’empêchait pas de voir que les bêtes se comptaient par centaines et centaines, que ==toutes les espèces voisinaient==, et que cet instant de leur vie ==ne connaissait pas la peur ou la hâte==. Gazelles, antilopes, girafes, gnous, zèbres, rhinocéros, buffles, éléphants : les animaux s’arrêtaient ou se déplaçaient ==au pas du loisir==, au gré de la soif, au goût du hasard.
+Joseph Kessel, Le Lion.
 
 **Question 37.** Quelle phrase résume cet extrait ?
 
@@ -240,10 +239,11 @@ Now they were there. No longer alert and wary, gathered in groups, herds, lines 
 
 ## Test 1 · Q36 — Deux transitions à mener de front
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Deux transitions à mener de front](../../../static/study/images/ce/093c7cd94e53fbc02007.webp)
+Dans l’intérêt de leurs peuples, les gouvernements doivent répondre à la fois à des enjeux de court et de long terme. Cet exercice est si difficile que l’on peut comprendre qu’une certaine cacophonie règne au niveau politique. Pourtant, face aux périls, le mot « ==ensemble== » est une arme souvent victorieuse. Les stratégies de développement durable ont ainsi ==plus de chances de succès si elles sont harmonisées==. Pour commencer, cherchons à ==nous rapprocher==, en tant qu’Européens, pour ==mener de front== la transition économique et la transition environnementale, afin de mettre un bémol au dérèglement climatique et à la perte de biodiversité.
+— Hubert Reeves
 
 **Question 36.** Quel point de vue défend l'auteur ?
 
@@ -299,10 +299,11 @@ For the good of their people, governments must address both short- and long-term
 
 ## Test 1 · Q35 — Des coupures de courant cet hiver ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des coupures de courant cet hiver ?](../../../static/study/images/ce/5e4342d031b7af858981.webp)
+Un cabinet de conseil en énergie annonce que ==des coupures de courant sont à prévoir== cet hiver dans l’Hexagone. ==En effet==, l’Allemagne, qui ==approvisionne la France== en électricité, ==ne sera plus capable de faire face à la demande en raison de== la fermeture de certains de ses réacteurs nucléaires. Le gouvernement pourrait appeler au civisme des Français, leur demandant de modérer la consommation électrique des foyers, qui atteint des pics quotidiens autour de 19 h. Pourtant, la France possède l’un des plus grands parcs nucléaires du monde, mais elle exporte la quasi-totalité de l’énergie produite.
+D’après www.gro.fr
 
 **Question 35.** Pourquoi ces risques ?
 
@@ -358,10 +359,10 @@ An energy consultancy says power cuts are expected in mainland France this winte
 
 ## Test 1 · Q34 — Une visite dans les Alpes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une visite dans les Alpes](../../../static/study/images/ce/02a79e321a31b56cf4ee.webp)
+Je ne connais pas son prénom mais il y a, ==dans les Alpes==, une personne à la verve savoureuse. Elle émaille la visite des ==gravures rupestres==, dont les plus anciennes datent du Néolithique, de remises en perspective sur les prémices préhistoriques du capitalisme et de la domination masculine. Elle chantera peut-être, à condition que vous ne l’applaudissiez pas, pour vous permettre de ressentir l’acoustique d’==un cirque rocheux==. Elle vous proposera aussi de vous allonger et de fermer les yeux pour percevoir ==les vibrations du sol==, riche en uranium. Bref, elle guidera les êtres minuscules que vous êtes à travers les plis grandioses de l’écorce terrestre.
 
 **Question 34.** Où se trouve cette personne ?
 
@@ -394,7 +395,7 @@ I don’t know her first name, but in the Alps there is a person with a wonderfu
 
 **C.** The prehistoric engravings are encountered among the rocks themselves. The acoustic demonstration takes place in a natural cirque, not a museum gallery.
 
-**D.** The guide leads visitors through the Alps, among rock engravings and geological formations. The rocky cirque and the ground beneath their feet **place the visit in a natural landscape**.
+**D.** *Dans les Alpes* places the tour in the mountains. Visitors hear the echoes of *un cirque rocheux* and feel the ground vibrate. **A nature park best fits a tour of the landscape itself**, although the text doesn’t name a park.
 
 </details>
 
@@ -418,10 +419,11 @@ I don’t know her first name, but in the Alps there is a person with a wonderfu
 
 ## Test 1 · Q33 — La reconnaissance de l’épuisement professionnel
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La reconnaissance de l’épuisement professionnel](../../../static/study/images/ce/5316de123f7de52c83bc.webp)
+En France, entre 200 000 et 500 000 cas de troubles psychiques sont liés au monde du travail. L’apparition de nouvelles méthodes de travail, plus intenses et contraignantes, serait à l’origine de l’augmentation des cas de syndrome d’épuisement professionnel : c’est le mal du siècle et pourtant, il ==n’est pas encore reconnu==. Les salariés, prisonniers de l’idéologie ambiante, s’imaginent trop souvent, quand ils craquent, qu’un collègue plus solide qu’eux aurait été capable de résister. Mais cela s’avère faux la plupart du temps. ==Une reconnaissance de la maladie obligerait== les entreprises à réfléchir à leur fonctionnement et ==représenterait== une réelle mesure d’utilité publique.
+D’après capital.fr.
 
 **Question 33.** Quel constat est dressé sur ce syndrome ?
 
@@ -478,10 +480,10 @@ In France, between 200,000 and 500,000 cases of mental-health disorders are link
 
 ## Test 1 · Q32 — Enseigner à l’ère du numérique
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Enseigner à l’ère du numérique](../../../static/study/images/ce/fe4c213a6db4d90da718.webp)
+Le numérique bouleverse profondément l’enseignement, mais, d’après le philosophe Marcel Gauchet, on aura plus que jamais besoin de professeurs et d’écoles. Excellent moyen de stimuler la curiosité, le numérique pousse à chercher, à creuser encore. Surtout, il enseigne une chose essentielle : personne ne sait et, nulle part, il n’existe de détenteur ultime du savoir. Ainsi, les élèves sont de plus en plus en contact avec des ==sources hétéroclites== et cela constitue un changement majeur en termes pédagogiques. L’enseignant est alors celui qui va expliquer qu’==il existe plusieurs versions d’une même chose== et que savoir, c’est ==se confronter à l’incertitude et non réciter== bêtement des connaissances.
 
 **Question 32.** Quel sera le rôle de l'enseignant ?
 
@@ -508,7 +510,7 @@ Digital technology is profoundly changing education, but, according to philosoph
 
 **Answer: A**
 
-**A.** The teacher shows students how different accounts can coexist and why knowledge requires facing uncertainty. **Learning to evaluate those accounts develops critical thinking.**
+**A.** When sources give *plusieurs versions* of an event, pupils have to weigh those accounts rather than simply recite one. **Learning to judge what to believe is critical thinking.**
 
 **B.** Different versions come from different sources. The teacher is not asked to organize debates among students.
 
@@ -537,10 +539,10 @@ Digital technology is profoundly changing education, but, according to philosoph
 
 ## Test 1 · Q31 — Qui paie le photographe ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Qui paie le photographe ?](../../../static/study/images/ce/8fe0b83c316661779a19.webp)
+Il ne viendrait à personne l’idée d’entrer dans un cinéma ou un théâtre ==sans payer sa place==, ni à ces industries de ne pas rémunérer leurs auteurs. De nombreux festivals ou lieux dédiés à la photographie se targuent ==pourtant== de la gratuité de leurs expositions. D’autant plus que, dans la majorité des cas, il est admis qu’==aucun budget ni aucun droit d’auteur ne soient prévus pour le photographe==. Même si le motif initial de rendre la photographie accessible à tous est plus que légitime, ce qui choquerait pour tout autre secteur ou corps de métier n’offusque personne dès lors qu’il s’agit du photographe, ==pourtant== producteur de la matière première de ces activités.
 
 **Question 31.** Que constate l'auteur ?
 
@@ -567,7 +569,7 @@ No one would think of entering a cinema or theater without paying, and those ind
 
 **Answer: A**
 
-**A.** Cinema and theater pay authors, yet photographers often receive neither a budget nor royalties for exhibitions. The author uses that contrast to show **how little value photography receives compared with other arts**.
+**A.** *Pourtant* signals a contrast. Paying authors for films and plays seems normal, yet photographers may get *aucun droit d’auteur*, no royalties at all. **The writer sees photography as less valued than the other arts.**
 
 **B.** The author refers to many photography festivals and venues. Their payment practices, not a shortage of events, are the problem.
 
@@ -596,10 +598,10 @@ No one would think of entering a cinema or theater without paying, and those ind
 
 ## Test 1 · Q30 — La Saint-Laurent en Guadeloupe
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La Saint-Laurent en Guadeloupe](../../../static/study/images/ce/3d64525775a2756c1fd8.webp)
+Chaque année, le 10 août, les habitants de l’île de la Guadeloupe se retrouvent à Pointe-à-Pitre pour célébrer Saint Laurent, leur patron. Après une grande messe donnée à l’église de Saint Laurent, une procession de cuisinières vêtues de leurs plus beaux madras sillonne la ville avant de ==convier la population== à ==un grand festin== composé des ==meilleurs plats créoles==. Située dans le village du Gosier, à proximité de Pointe-à-Pitre, l’Auberge de la Vieille Tour, construite autour d’un moulin à vent du XVIIIe siècle, sera un lieu de séjour idéal pour assister à cette manifestation haute en couleur et pour ==goûter au vrai parfum des Antilles==.
 
 **Question 30.** La célébration...
 
@@ -656,10 +658,11 @@ Every year on August 10, the people of Guadeloupe gather in Pointe-à-Pitre to c
 
 ## Test 1 · Q29 — Deux façons de cultiver
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Deux façons de cultiver](../../../static/study/images/ce/15c246b377019caae94d.webp)
+Deux mondes s’affrontent : ceux de l’ancienne agriculture et de la nouvelle. Le productivisme soutenu par la chimie a fait progresser comme jamais les rendements agricoles, nourri la planète et abaissé le prix des denrées. Mais il a fait son temps. Les tenants du passé, dont on peut comprendre les motivations, tant les agriculteurs travaillent sous la pression éreintante de la compétitivité, soutiennent qu’il n’existe pas d’autre solution. Notre enquête montre le contraire : l’alliance de la technologie et de l’écologie pour remplacer des substances nocives par une panoplie de ==techniques inédites== offre ==une alternative== originale, crédible et soutenable à la dispersion incontrôlée de ==composants chimiques== nuisibles à tous. C’est la voie de la sagesse autant que de la modernité.
+D’après Libération.fr.
 
 **Question 29.** Quel espoir exprime le journaliste ?
 
@@ -716,10 +719,10 @@ Two worlds are clashing: the old agriculture and the new. Intensive farming back
 
 ## Test 1 · Q28 — La désillusion des jeunes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La désillusion des jeunes](../../../static/study/images/ce/42f2c8a0a590b6569399.webp)
+La désillusion de la jeunesse française d’aujourd’hui est un fait préoccupant. Elle est ==surtout due à la crise internationale==, qui réduit les ==offres d’emploi==, fait pression sur les salaires et raréfie les possibilités de promotion. Mais on peut ==également== l’attribuer à un conflit de générations larvé : il oppose la classe d’âge des « baby-boomers », devenus aujourd’hui « papy boomers » triomphants tout au long de leurs parcours, à celle de leurs enfants et maintenant de leurs petits-enfants.
 
 **Question 28.** D'où provient la désillusion des jeunes en France ?
 
@@ -775,10 +778,10 @@ The disillusionment of young people in France today is worrying. It is mainly ca
 
 ## Test 1 · Q27 — Les rez-de-chaussée de Montreuil
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les rez-de-chaussée de Montreuil](../../../static/study/images/ce/140c3ecd727965d534a2.webp)
+La ville de Montreuil impose de nouvelles règles aux projets immobiliers du centre-ville pour promouvoir l’installation de commerces et d’ateliers d’artistes sur les axes centraux de la ville. Cette solution favorise la ==mixité des usages==. En effet, la construction de logements est plus rentable que celle de locaux commerciaux ou artistiques, ce qui incite les promoteurs à ne construire que ce type de biens. Refusant de créer une ==ville-dortoir== et décidée à préserver l’identité artistique de la ville, la municipalité entend ==soutenir l’installation== de ces activités ==en rez-de-chaussée==.
 
 **Question 27.** Quel est l'objectif de cette politique ?
 
@@ -834,10 +837,10 @@ The city of Montreuil is imposing new rules on downtown real-estate projects to 
 
 ## Test 1 · Q26 — Deux parents, deux méthodes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Deux parents, deux méthodes](../../../static/study/images/ce/4896dc60b7e16d230ce4.webp)
+Dans les familles, il y a des conflits entre les parents, tout simplement parce que chacun a son style éducatif, ses valeurs, son expérience et sa culture familiale. Chacun a ses idées sur le rôle d’un père, d’une mère, la place d’un enfant... Et quand chacun veut les mettre en application, il se heurte à celles de l’autre et ça crée des disputes dans le couple. C’est inévitable, tout à fait normal et il n’y a pas à s’en inquiéter. On peut parfaitement éduquer son enfant ==sans être d’accord sur tout==, ==à une condition== : ==que les parents s’entendent sur les valeurs fondamentales== qu’ils veulent lui donner et qu’ils respectent les méthodes éducatives de l’autre même s’ils ne les approuvent pas.
 
 **Question 26.** Que doivent faire les parents en matière d’éducation ?
 
@@ -893,10 +896,10 @@ In families, parents have conflicts simply because each has their own parenting 
 
 ## Test 1 · Q25 — Le Comité de la charte et les donateurs
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le Comité de la charte et les donateurs](../../../static/study/images/ce/50bdae47ad0d038db7f3.webp)
+Le problème des grandes associations caritatives, c’est qu’elles n’ont pas de relation de proximité avec le public. Le Comité de la charte rétablit ce lien et ==redonne confiance== aux donateurs grâce à une charte de déontologie et à la nomination d’un censeur auprès de chaque organisation membre. Le système fonctionne comme un label : il faut se soumettre à ses contraintes. Pour donner confiance, il faut effectuer un travail pédagogique ==à destination des donateurs== et ==leur donner des informations sur les moyens dont disposent les associations== : elles fonctionnent bien entendu, avec des bénévoles, mais également avec ==des salariés==, et ceux-ci doivent être correctement rémunérés pour fournir un travail de qualité.
 
 **Question 25.** Quel est l'objectif du Comité ?
 
@@ -905,7 +908,7 @@ In families, parents have conflicts simply because each has their own parenting 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-The problem with large charitable organizations is that they do not have a close relationship with the public. The Comité de la charte restores this link and rebuilds donors’ confidence through a code of ethics and the appointment of an auditor for each member organization. The system works like a label: organizations must comply with its requirements. To build trust, educational work is needed [words missing] donors, and they must be told what resources the charities have. These organizations rely on volunteers, of course, but also on [words missing], who must be paid properly to do quality work.
+The problem with large charitable organizations is that they do not have a close relationship with the public. The Comité de la charte restores this link and rebuilds donors’ confidence through a code of ethics and the appointment of an auditor for each member organization. The system works like a label: organizations must comply with its requirements. To build trust, charities need to explain to donors what resources they have. These organizations rely on volunteers, of course, but also on paid employees, who must be paid properly to do quality work.
 
 **Question 25.** What is the Committee’s aim?
 
@@ -929,7 +932,7 @@ The problem with large charitable organizations is that they do not have a close
 
 **C.** The educational effort concerns what donors need to understand, not a training course for charity managers.
 
-**D.** The Committee wants to **restore donors’ trust by explaining what resources charities use** and why some work must be paid for. Its code of ethics and oversight support that transparency.
+**D.** The committee *redonne confiance*, restores trust, by giving donors information about *les moyens* the charities use. Explaining why some work has to be paid for is one example. **The aim is to tell donors more clearly how their money is used.**
 
 </details>
 
@@ -947,16 +950,16 @@ The problem with large charitable organizations is that they do not have a close
 
 ### Reading strategies
 
-**Read around the gaps.** Cover the printed question marks. Can you still tell who needs information from *aux donateurs* and *leur donner des informations*?
+**Follow the pronoun.** Who does *leur* refer to in *leur donner des informations*? What do those people need to know before they can trust a charity?
 
 **Follow the money.** Why mention both volunteers and people who must be paid? Think of a donor asking where a contribution goes.
 
 ## Test 1 · Q24 — La réouverture de la crèche Tanger
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La réouverture de la crèche Tanger](../../../static/study/images/ce/75b44be4d4957ad8fead.webp)
+La crèche Tanger a rouvert ses portes. Après un an de travaux, la crèche municipale Tanger accueille à nouveau depuis mai dernier des enfants de 3 mois à 3 ans. Elle a été complètement réaménagée et ses ==capacités d’accueil ont été augmentées==. Elle reçoit ==à présent 52 enfants==. Un passage permet aux « grands » d’accéder directement au jardin dont le revêtement au sol a été changé. Les enfants ont à leur disposition un nouveau toboggan et un double banc en forme de crocodile.
 
 **Question 24.** Pourquoi la crèche était-elle en travaux ?
 
@@ -989,7 +992,7 @@ The problem with large charitable organizations is that they do not have a close
 
 **C.** A slide and a bench are playground equipment, not evidence of a new arts program.
 
-**D.** The text states that capacity increased and that the center now receives 52 children. The renovation therefore **made more places available**.
+**D.** The key words are *capacités d’accueil* and *augmentées*: the nursery can take more children than before. *À présent 52 enfants* gives the new total. **The work created more places.**
 
 </details>
 
@@ -1010,14 +1013,12 @@ The problem with large charitable organizations is that they do not have a close
 
 **Don’t treat the total as the increase.** *À présent 52* tells you how many children attend now. It doesn’t mean the nursery added 52 places.
 
-**Language note:** The standard passive form is *ses capacités d’accueil ont été augmentées*.
-
 ## Test 1 · Q23 — Mell quitte la scène
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Mell quitte la scène](../../../static/study/images/ce/58a8d2b58254527b484d.webp)
+Hier soir, lors du dernier concert du festival de jazz organisé par la ville de Nancy, une chanteuse lorraine, Mell, a ==enthousiasmé== le public lors de la première partie. À tel point que le groupe prévu ensuite a dû décaler son horaire. En effet, lorsque la chanteuse a quitté la scène, la salle, noire de monde, ==s’est mise à hurler afin de l’empêcher de partir==.
 
 **Question 23.** Comment le public a-t-il réagi ?
 
@@ -1044,7 +1045,7 @@ Last night, at the final concert of the jazz festival organized by the city of N
 
 **Answer: A**
 
-**A.** The packed hall shouted to keep Mell onstage when she tried to leave. The strength of that reaction shows **enthusiastic acclaim**.
+**A.** *S’est mise à hurler* means the crowd started shouting. Why? *Afin de l’empêcher de partir* means they wanted Mell to stay on stage. **They were cheering her as loudly as they could**, not shouting in protest.
 
 **B.** The audience wanted the singer to continue performing, not to cancel the concert.
 
@@ -1073,10 +1074,10 @@ Last night, at the final concert of the jazz festival organized by the city of N
 
 ## Test 1 · Q22 — Quand un souvenir devient un tableau
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quand un souvenir devient un tableau](../../../static/study/images/ce/db977ebb0a3780fe3ccb.webp)
+En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : coiffés d’un casque spécial, ==les participants doivent se remémorer une histoire personnelle== durant ==trente à soixante secondes==. Des données ressortent alors sous forme d’algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur. Ainsi, des peintures virtuelles sont créées à partir des émotions de chacun. Et comme chaque histoire est unique, chaque œuvre l’est aussi !
 
 **Question 22.** Quel est le rôle des participants ?
 
@@ -1109,7 +1110,7 @@ In Belgium, a creative technology studio is offering the public a new kind of ar
 
 **C.** Participants wear a headset, but the text does not ask them to supply any equipment or artistic medium.
 
-**D.** Participants recall a personal story for thirty to sixty seconds. **Choosing that episode from their own lives** is their contribution to the artwork.
+**D.** *Se remémorer une histoire personnelle* means to bring an episode from your own life to mind. **The participant chooses a memory and recalls it.** The equipment then turns the emotional response into an image.
 
 </details>
 
@@ -1132,10 +1133,10 @@ In Belgium, a creative technology studio is offering the public a new kind of ar
 
 ## Test 1 · Q21 — Garder l’esprit actif après soixante ans
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Garder l’esprit actif après soixante ans](../../../static/study/images/ce/bcb237b7eaa1e177d525.webp)
+Ralentissement du traitement de l’information, baisse de l’attention et de notre ==mémorisation à court terme==... Avec l’âge, le vieillissement du cerveau semble inévitable. ==Pourtant==, notre santé cognitive dépend aussi de notre mode de vie. Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement en sollicitant nos ==fonctions mentales== par un apprentissage permanent. Pour cela, il est essentiel de garder une vie sociale riche d’interactions avec les autres et également de cultiver des activités, associatives ou sportives, par exemple.
 
 **Question 21.** Quel est l'objectif des conseils ?
 
@@ -1192,10 +1193,10 @@ Slower information processing, reduced attention and poorer short-term memory…
 
 ## Test 1 · Q20 — Un hôtel au bord de la plage
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un hôtel au bord de la plage](../../../static/study/images/ce/e16ba4d3254d42157864.webp)
+Situé au cœur d’un jardin tropical et en bordure d’une grande plage de sable fin, le Coralia est un hôtel-club de dernière génération, confortable et convivial. Complet et bien équipé, il satisfera les familles comme les sportifs. ==Vous pourrez pratiquer== tous les sports nautiques et vous détendre dans nos ==salles de musculation et de fitness==. Son magnifique restaurant vous accueillera jusque très tard dans la nuit. L’un des rares hôtels de la région à proposer une animation 100 % francophone.
 
 **Question 20.** Que propose cet hôtel ?
 
@@ -1224,7 +1225,7 @@ Set in the heart of a tropical garden and beside a large beach of fine sand, the
 
 **A.** The hotel welcomes families, but that does not imply a supervised club for children.
 
-**B.** *“Salles de musculation et de fitness”* directly describes **a dedicated area for exercise and fitness**.
+**B.** *Musculation* is strength training. The hotel has *salles de musculation et de fitness*, rooms set aside for working out. Together they make up **a fitness area**.
 
 **C.** A restaurant is available. There is no statement that the room price includes every meal.
 
@@ -1251,10 +1252,20 @@ Set in the heart of a tropical garden and beside a large beach of fine sand, the
 
 ## Test 1 · Q19 — Deux classes sous deux ciels
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Deux classes sous deux ciels](../../../static/study/images/ce/951312e68adeb5c8aed1.webp)
+Recherche de partenaire pour un projet collaboratif par Internet.
+Pour inscrire votre classe à ce projet, communiquez directement avec la personne responsable ou suivez la consigne indiquée, selon le cas.
+
+Comparaison des constellations entre les hémisphères ==nord et sud==
+Sandrine Grun
+sandrine.grun@collegerenoir.fr
+France
+astronomie/sciences de l’espace
+
+Un ==groupe d’élèves== participant à un atelier d’astronomie avec leur professeur de sciences physiques souhaiterait ==comparer les constellations des hémisphères nord et sud== et étudier leurs histoires. Ces élèves recherchent un ==groupe d’élèves== situé dans l’hémisphère sud, parlant français. Ils voudraient commencer le projet entre élèves à la rentrée de septembre. Mais le travail entre professeurs pourrait commencer avant.
+Source : http://prof-inet.cslaval.qc.ca/
 
 **Question 19.** En quoi consiste le projet ?
 
@@ -1289,7 +1300,7 @@ Source: http://prof-inet.cslaval.qc.ca/
 
 **A.** The students seek partners to collaborate with, not opponents in a competition.
 
-**B.** The students want to compare constellations in the two hemispheres and study their histories. This is **a joint study of celestial objects**.
+**B.** The pupils want to *comparer les constellations* in the northern and southern skies. Constellations are patterns of stars, so **comparing what each group can see is a joint astronomy project**.
 
 **C.** Teachers may prepare the work earlier, but the two student groups carry out the project. It is not teacher training.
 
@@ -1316,10 +1327,10 @@ Source: http://prof-inet.cslaval.qc.ca/
 
 ## Test 1 · Q18 — Les cours le matin, le sport l’après-midi
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les cours le matin, le sport l’après-midi](../../../static/study/images/ce/f9ee9fc1620c07bf66d3.webp)
+L’expérience « cours le matin, sport l’après-midi », qui a commencé à la rentrée, concerne 7000 élèves, dans 120 lycées. Les parents affirment que « la santé de leur enfant a peu varié par rapport à l’an dernier ». Ils semblent avoir meilleur appétit et « ==ils parlent plus de leurs activités avec leurs parents== ». Il n’y a ==pas d’influence== sur la concentration ou ==les résultats scolaires==.
 
 **Question 18.** Quels sont les effets de cette expérience ?
 
@@ -1376,10 +1387,10 @@ The “classes in the morning, sports in the afternoon” experiment, which bega
 
 ## Test 1 · Q17 — Acheter ses médicaments sur Internet
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Acheter ses médicaments sur Internet](../../../static/study/images/ce/da7936a8db7a11b2f764.webp)
+Internet est entré dans les habitudes de consommation, et aucun secteur ne semble pouvoir échapper à cette pratique sauf peut-être le milieu pharmaceutique. Aujourd’hui, ==les trois quarts des Français déclarent ne pas être prêts à acheter un médicament sur Internet==. Car le médicament n’est pas une simple marchandise, et la personne qui entre dans une pharmacie n’y cherche pas seulement un remède, mais ==un accompagnement== et une assurance à la fois de sécurité et de santé.
 
 **Question 17.** Qu'apprend-on sur l'achat de médicaments en ligne ?
 
@@ -1436,10 +1447,11 @@ The internet has become part of people’s shopping habits, and no sector seems 
 
 ## Test 1 · Q16 — Les vacances de Pamela
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Les vacances de Pamela](../../../static/study/images/ce/2979fe20a200c2adde2c.webp)
+Chère Sarah, je suis de retour à la montagne. Les vacances étaient géniales : cette année, nous avons pris le train jusqu’à La Rochelle, puis nous avons pris un bateau ==jusqu’à l’île de Ré==. ==Nous y avons passé toute la semaine==. On s’est déplacé à vélo, on a pêché et ramassé des coquillages. C’était magnifique. Je t’embrasse.
+Pamela.
 
 **Question 16.** Où a-t-elle passé ses vacances ?
 
@@ -1494,10 +1506,13 @@ Dear Sarah, I’m back in the mountains. The holiday was wonderful: this year we
 
 ## Test 1 · Q15 — Le théâtre vient aux élèves
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Le théâtre vient aux élèves](../../../static/study/images/ce/b47bda0293b15e8a2a77.webp)
+Parce que c’est important de rendre curieux et de faire rire, le théâtre Aktéon met en place toute l’année des séances scolaires sur demande.
+Au jour et à l’heure que vous souhaitez, vous pouvez assister avec votre classe à ==un spectacle privé dans votre établissement== ! De nombreux collégiens et lycéens en ont profité l’an dernier.
+==Après le spectacle==, l’équipe artistique propose d’échanger sur la pièce avec les élèves. Des rencontres toujours… parfois drôles !
+Source : brochure.
 
 **Question 15.** Que propose cette annonce ?
 
@@ -1555,10 +1570,10 @@ Source: brochure.
 
 ## Test 1 · Q14 — Le tarif des cours de natation
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le tarif des cours de natation](../../../static/study/images/ce/f52f60d5b2231b1cfe1d.webp)
+Plusieurs types de cours de natation proposés dans les piscines de la ville pour enfants et adultes toute l’année sauf pendant les vacances scolaires. Il n’y a pas besoin de réserver. ==Les tarifs dépendent== des activités mais ils ==comprennent systématiquement le coût de l’entrée à la piscine et au sauna==. Après les cours, vous pourrez nager librement.
 
 **Question 14.** Qu'apprend-on sur les cours ?
 
@@ -1587,7 +1602,7 @@ Several types of swimming lessons are offered at the city’s pools for children
 
 **A.** The notice explicitly says there is no need to book.
 
-**B.** The fees *“comprennent systématiquement”* admission to the pool and sauna. **Sauna access is included in every lesson price.**
+**B.** *Comprennent systématiquement* means “always include.” The lesson prices may vary, but *au sauna* is part of what every price covers. **Everyone who pays for a lesson gets sauna access.**
 
 **C.** School holidays are the stated exception to the year-round schedule.
 
@@ -1614,10 +1629,10 @@ Several types of swimming lessons are offered at the city’s pools for children
 
 ## Test 1 · Q13 — L’association Lien
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’association Lien](../../../static/study/images/ce/29e4fc5671a63e841dfe.webp)
+Qu’ils soient étudiants ou salariés, de nombreux jeunes sont confrontés à des problèmes de logement. Pendant ce temps, ==des retraités== vivent dans une maison devenue trop grande pour eux, souvent seuls. ==Faire se rencontrer ces générations==, c’est l’objectif de l’association Lien qui recherche ==des retraités== qui ont chez eux ==une chambre== pour ==accueillir un jeune== entre 18 et 25 ans. En contrepartie, le jeune peut effectuer…
 
 **Question 13.** Quel est l'objectif de l'association Lien ?
 
@@ -1672,10 +1687,15 @@ Whether they are students or employees, many young people face housing problems.
 
 ## Test 1 · Q12 — Le classement du salon automobile
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le classement du salon automobile](../../../static/study/images/ce/b89b910f17f36ca8de26.webp)
+Un salon automobile est un lieu de rêve mais pas le salon de cette année-là.
+Voici mon classement des modèles ==les plus laids== :
+1. La V210 : ==un aspirateur sur quatre roues==.
+2. La Tata Aria : pas chère mais ==pas belle== non plus.
+3. Le cabriolet Aurus : ==plus large que haut==.
+Vivement l’année prochaine !
 
 **Question 12.** Quel est le problème de ces voitures ?
 
@@ -1708,7 +1728,7 @@ I can’t wait for next year!
 
 **A.** The writer gives no paint colors or color preferences.
 
-**B.** Calling the cars ugly, likening one to a vacuum cleaner and comparing width with height all **criticize their shape and appearance**.
+**B.** *Plus large que haut* means “wider than it is tall.” That’s a complaint about the car’s proportions. Put it together with *pas belle* and you can see that **the criticism is about the cars’ shape**.
 
 **C.** One car is expressly described as inexpensive. The objection is that it is still unattractive.
 
@@ -1734,14 +1754,15 @@ I can’t wait for next year!
 
 **Picture the last car.** Draw something wider than it is tall. Are you judging its shape, its selling price or its performance?
 
-**Language note:** The standard phrase is *un lieu de rêve* (a dream location).
-
 ## Test 1 · Q11 — Le message de Sarah à Daniel
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le message de Sarah à Daniel](../../../static/study/images/ce/b4e5e62467d6a946fea3.webp)
+Message
+Daniel,
+Monsieur Dubois a appelé pendant votre déjeuner. Il ne peut pas venir au rendez-vous vendredi. Il préfère vous voir ==la semaine prochaine== pour discuter du dossier. ==Vous devez lui envoyer un courriel demain avant 17h00 pour confirmer==.
+Sarah.
 
 **Question 11.** Que doit faire Daniel demain ?
 
@@ -1773,7 +1794,7 @@ Sarah.
 
 **A.** Lunch was when Daniel missed the call, not a proposed meal with Mr. Dubois.
 
-**B.** Daniel must send *“un courriel demain”* **before 5 p.m. to confirm**. That is the instruction attached to tomorrow.
+**B.** The meeting is *la semaine prochaine*, next week. But *vous devez lui envoyer un courriel demain avant 17h00* tells Daniel what to do tomorrow: **email Mr Dubois before 5 p.m. to confirm the appointment**.
 
 **C.** The file is the subject of the future discussion, not something the message tells Daniel to send.
 
@@ -1800,10 +1821,10 @@ Sarah.
 
 ## Test 1 · Q10 — La Carte Jeunes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La Carte Jeunes](../../../static/study/images/ce/64c2ba1d8305da810418.webp)
+==L’Union européenne== va offrir une « Carte Jeunes » aux étudiants du continent qui ont vingt ans cette année. ==Pendant un mois maximum==, les jeunes pourront ==prendre le train gratuitement== pour ==visiter plus de quinze pays==.
 
 **Question 10.** Qu'est-ce qui est proposé aux jeunes Européens ?
 
@@ -1812,7 +1833,7 @@ Sarah.
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-The European Union is going to offer a “Youth Card” to students on the continent who turn twenty this year. For up to one month, young people will be able to travel [mode of transport not specified] for free and visit more than fifteen countries.
+The European Union is going to offer a “Youth Card” to students on the continent who turn twenty this year. For up to one month, young people will be able to travel by train for free and visit more than fifteen countries.
 
 **Question 10.** What is being offered to young Europeans?
 
@@ -1832,7 +1853,7 @@ The European Union is going to offer a “Youth Card” to students on the conti
 
 **A.** The card is described in terms of countries visited. Museum admission is never mentioned.
 
-**B.** Visiting more than fifteen countries establishes that **the Youth Card is a travel offer** even though the source omits the transport noun.
+**B.** *Prendre le train gratuitement* tells us students can travel by train for free. They can use the card to visit more than fifteen countries, so **the offer is for travel around Europe**.
 
 **C.** *“Pendant un mois maximum”* sets a limit on the travel benefit; it does not grant a month off.
 
@@ -1852,16 +1873,18 @@ The European Union is going to offer a “Youth Card” to students on the conti
 
 ### Reading strategies
 
-**Leave the blank empty.** You can read “free of charge,” “one month” and “more than fifteen countries” without knowing which vehicle was named.
+**Match each number to its noun.** The month tells you how long the offer lasts. What does *plus de quinze pays* tell you about where students can go?
 
 **Ask what the card makes possible.** The age tells you who qualifies. The words after *pour* tell you what that person can do.
 
 ## Test 1 · Q9 — Des colis avant les fêtes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Des colis avant les fêtes](../../../static/study/images/ce/d922da667949d3658a18.webp)
+Noël approche
+Pour que ==vos colis== arrivent avant les fêtes, nous vous proposons de ==les transporter en mode express==.
+Renseignez-vous auprès de nos conseillers ou rendez-vous directement au guichet.
 
 **Question 9.** À quoi sert ce service ?
 
@@ -1891,7 +1914,7 @@ To make sure your parcels arrive before the holidays, we offer express delivery.
 
 **A.** Christmas explains the deadline, but the service does not sell gifts.
 
-**B.** The notice promises express transport of *“vos colis”* so they arrive before the holidays. **The service sends parcels.**
+**B.** *Vos colis* means “your parcels.” In *les transporter*, it’s those parcels that the company promises to move quickly. **The service sends packages**, and *en mode express* tells you how fast.
 
 **C.** Transport is provided for the parcels. Customers are not offered trucks to rent.
 
@@ -1917,10 +1940,11 @@ To make sure your parcels arrive before the holidays, we offer express delivery.
 
 ## Test 1 · Q8 — La robe de Martine
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![La robe de Martine](../../../static/study/images/ce/2be1e47379d3df7d0d10.webp)
+Martine
+Je ne connaissais pas www.lamode.com mais ==sur un forum==, j’ai lu des avis positifs. Alors, ==je suis allée sur le site== et ==j’ai trouvé une jolie robe== pas chère du tout. ==Je l’ai commandée== et ==je la portais== 5 jours après. Je suis ravie.
 
 **Question 8.** Qu'explique cette personne ?
 
@@ -1948,7 +1972,7 @@ I didn’t know www.lamode.com, but I read positive reviews on a forum. So I wen
 
 **Answer: A**
 
-**A.** Martine recounts reading reviews, visiting the website, choosing a dress and ordering it. The sequence explains **how she bought an item online**.
+**A.** Martine first reads other people’s opinions *sur un forum*. Then *je suis allée sur le site* takes us to the website where she chooses and orders her dress. She’s explaining **how she bought something online**, step by step.
 
 **B.** The dress was inexpensive, but Martine herself wore it. She was not looking for a gift.
 
@@ -1973,16 +1997,15 @@ I didn’t know www.lamode.com, but I read positive reviews on a forum. So I wen
 
 **Retell the purchase in order.** Other customers write reviews. Martine visits the site, places her order and wears the dress. Which part is her own experience?
 
-**Follow the little pronouns.** In *je l’ai commandé* and *je la portais*, the object is still *la robe*. The printed agreement doesn’t change the story.
-
-**Language note:** With *la robe* as the preceding direct object, standard written French uses *je l’ai commandée*.
+**Follow the pronouns.** In *je l’ai commandée* and *je la portais*, both *l’* and *la* stand for *la robe*. What did Martine do between finding the dress and wearing it?
 
 ## Test 1 · Q7 — Airplus et la peur de l’avion
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Airplus et la peur de l’avion](../../../static/study/images/ce/414619926ab0564776f0.webp)
+==Vous avez peur== en avion ?
+Vous n’êtes pas le seul ! Les statistiques montrent qu’un quart des passagers sont inquiets quand ils prennent l’avion ! L’avion n’est pas un jeu ! ==Des stages peuvent vous aider à monter dans un avion sans avoir peur== ! Pour en savoir plus, contactez Airplus au 09 48 36 22 11.
 
 **Question 7.** Que propose Airplus ?
 
@@ -2003,7 +2026,7 @@ Are you afraid of flying? You’re not alone! Statistics show that a quarter of 
 | | Français | English |
 | --- | --- | --- |
 | A | Des avions. | Planes. |
-| B | Des yeux. | Eyes. *(The wording is unusual here.)* |
+| B | Des jeux. | Games. |
 | C | Des stages. | Courses or training sessions. |
 | D | Des statistiques. | Statistics. |
 
@@ -2011,7 +2034,7 @@ Are you afraid of flying? You’re not alone! Statistics show that a quarter of 
 
 **A.** Planes are what the passengers fear, not products Airplus offers in this advertisement.
 
-**B.** The phrase *“pas un jeu”* means “not a game.” The printed option *yeux* means “eyes” and has nothing to do with the service.
+**B.** Read the whole sentence: *L’avion n’est pas un jeu* means flying is **not a game**. It stresses that the fear is serious. Airplus offers training, not games.
 
 **C.** *“Des stages peuvent vous aider”* names the training sessions that Airplus offers to **help people board a plane without fear**.
 
@@ -2038,10 +2061,12 @@ Are you afraid of flying? You’re not alone! Statistics show that a quarter of 
 
 ## Test 1 · Q6 — Couleurs d’automne
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Couleurs d’automne](../../../static/study/images/ce/222b8f16e966fad94740.webp)
+Couleurs d’automne
+Vous avez des idées pour ==proposer des plats originaux== en choisissant des ==produits de saison==, une décoration et des couleurs qui rappellent l’automne ?
+==Inscrivez-vous au Parcours des chefs== en remplissant le formulaire joint.
 
 **Question 6.** Qu'est-ce qui est organisé ?
 
@@ -2098,10 +2123,10 @@ Do you have ideas for creating original dishes using seasonal ingredients, decor
 
 ## Test 1 · Q5 — La naissance d’Adrien
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![La naissance d’Adrien](../../../static/study/images/ce/94df7a3de4feb7bd2368.webp)
+==Sophie et ses parents== sont très heureux de ==vous annoncer la naissance== d’Adrien, le 7 mai dernier.
 
 **Question 5.** Qui écrit ce message ?
 
@@ -2130,7 +2155,7 @@ Sophie and her parents are very happy to announce the birth of Adrien, on May 7.
 
 **A.** The announcement names Sophie and her parents, not a group of Adrien’s friends.
 
-**B.** *“Sophie et ses parents”* are **the people announcing Adrien’s birth**. Their shared family announcement identifies the writers.
+**B.** Who is making the announcement? *Sophie et ses parents* are the ones sharing the news of Adrien’s birth. **The message comes from Adrien’s family**, not from the baby himself.
 
 **C.** This is a personal birth announcement, not a medical notice from the doctors who attended the birth.
 
@@ -2157,10 +2182,12 @@ Sophie and her parents are very happy to announce the birth of Adrien, on May 7.
 
 ## Test 1 · Q4 — La soirée cinéma de Martine
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![La soirée cinéma de Martine](../../../static/study/images/ce/dfbf4666c89da3c533fd.webp)
+Bonjour Sophie,
+==Je ne pourrai pas venir== à notre soirée cinéma. ==Ma fille est malade, je dois rester à la maison==. ==Si tu veux==, Kevin est disponible. Je peux lui donner ma place.
+Martine.
 
 **Question 4.** Pourquoi Martine envoie un message à Sophie ?
 
@@ -2191,7 +2218,7 @@ Martine.
 
 **A.** The existing plan is a movie night, not dinner.
 
-**B.** Martine’s daughter is sick, so Martine must stay home. She is explaining **the problem that prevents her from attending movie night**.
+**B.** *Je ne pourrai pas venir* means “I won’t be able to come.” Martine then explains why: *ma fille est malade*. **Her daughter’s illness is what keeps her from coming to movie night.**
 
 **C.** Staying home to care for her daughter does not amount to inviting Sophie over.
 
@@ -2218,10 +2245,13 @@ Martine.
 
 ## Test 1 · Q3 — Un message du secrétariat médical
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un message du secrétariat médical](../../../static/study/images/ce/04c785d8215faba86dea.webp)
+Nouveau message
+Monsieur,
+==Le docteur Perez vous attend jeudi à 9 h==. Merci d’==arriver 15 minutes avant== avec la liste des médicaments que vous prenez. Si vous ne pouvez pas venir, merci de prendre contact avec nous.
+Le secrétariat médical.
 
 **Question 3.** Quel est le but de ce message ?
 
@@ -2257,7 +2287,7 @@ The medical office.
 
 **C.** The patient must bring a list of current medicines. The office is not advertising products.
 
-**D.** The doctor’s name, appointment time and instructions to arrive early all serve to **remind the recipient of an existing appointment**.
+**D.** The doctor already expects the patient on Thursday at nine: *vous attend jeudi à 9 h*. Asking the patient to arrive 15 minutes early only makes sense if the time is already set. **It’s a reminder of an existing appointment.**
 
 </details>
 
@@ -2280,10 +2310,11 @@ The medical office.
 
 ## Test 1 · Q2 — Les cours de Lingua Mobile
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Les cours de Lingua Mobile](../../../static/study/images/ce/e4a64ddc4bea7357bcf1.webp)
+Apprenez une langue étrangère sans aller en classe !
+L’école Lingua Mobile vous offre plusieurs solutions modernes : vous pouvez ==suivre vos cours par Internet==, ==depuis chez vous ou de votre bureau==.
 
 **Question 2.** Quelle est la spécialité de Lingua Mobile ?
 
@@ -2310,7 +2341,7 @@ Learn a foreign language without going to class! Lingua Mobile offers several mo
 
 **Answer: A**
 
-**A.** *“Par Internet,”* *“depuis chez vous”* and *“de votre bureau”* establish that **the lessons can be taken remotely**.
+**A.** *Par Internet* tells you how the classes take place. *Depuis chez vous* and *de votre bureau* tell you where you can take them. You don’t have to go to a classroom, so **these are distance lessons**.
 
 **B.** The advertisement describes how classes are delivered, not the teachers’ qualifications or years of experience.
 
@@ -2334,16 +2365,19 @@ Learn a foreign language without going to class! Lingua Mobile offers several mo
 
 **Compare the two locations.** Home and the office are alternatives. What lets students take the same class in either place?
 
-**Read through the typo.** The standard phrase is *aller en classe*. The next line about the Internet explains how learners avoid that trip.
-
-**Language note:** The standard expression is *aller en classe*.
+**Separate the school’s name from its offer.** What does *sans aller en classe* let you rule out before you even read the choices?
 
 ## Test 1 · Q1 — Les rencontres de Deux Rives
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Les rencontres de Deux Rives](../../../static/study/images/ce/f9a77d9c6c2c9cae9728.webp)
+RENCONTRES INTERCULTURELLES — ASSOCIATION DEUX RIVES
+27–28 novembre
+==Faites connaissance avec des gens du monde entier== et ==découvrez d’autres cultures== !
+Au programme : musique, repas, expositions…
+15 € – 10 € (moins de 25 ans)
+Inscrivez-vous avant le 15 novembre. Venez nombreux !
 
 **Question 1.** Que propose cette association ?
 
@@ -2379,7 +2413,7 @@ Meet people from all over the world and discover other cultures! The program inc
 
 **C.** Meals are on the program, but eating together is not the same as taking cooking lessons.
 
-**D.** *“Faites connaissance avec des gens du monde entier”* directly invites participants to **meet people from other countries**.
+**D.** *“Faites connaissance avec des gens du monde entier”* invites you to **meet people from other countries**. That’s what the event offers. The music and meals are what you’ll do together.
 
 </details>
 

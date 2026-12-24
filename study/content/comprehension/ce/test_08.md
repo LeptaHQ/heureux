@@ -61,10 +61,14 @@ In Q31 and Q35, try giving the people in the text a choice. Who decides how to d
 
 ## Test 8 · Q39 — Peut-on gérer les savoirs ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Peut-on gérer les savoirs ?](../../../static/study/images/ce/f8adc1a0dc5b2fe1a4f2.webp)
+L’expression « management des savoirs » ==peut paraître paradoxale==. Tout d’abord, les savoirs, comparativement aux ressources matérielles, semblent ==moins contrôlables== parce que plus évanescents. Comment en effet parvenir à gérer une chose ==aussi insaisissable que le savoir== ?
+
+Ensuite, le management évoque des règles et procédés organisationnels alors que les savoirs sont plutôt en position de force et, en tout état de cause, refuseraient d’être dirigés et contraints dans ==des règles standard==.
+
+==Pourtant==, il est de plus en plus communément admis que les savoirs doivent être gérés comme les ressources matérielles : c’est même là que réside désormais la clé [de la] ==compétitivité des entreprises==.
 
 **Question 39.** Quelle est la particularité de l’expression « management des savoirs » ?
 
@@ -128,10 +132,14 @@ Yet it is increasingly accepted that knowledge must be managed like material res
 
 ## Test 8 · Q38 — Roméo et Juliette, de l’aveu à l’espoir
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Roméo et Juliette, de l’aveu à l’espoir](../../../static/study/images/ce/90c767b925909f9b9663.webp)
+==Ça pourrait être une tragédie==, avec les meilleurs ingrédients du genre : rencontres hasardeuses de personnages abîmés par ==un lourd passé==, malheurs successifs et révélations inattendues…
+
+==Sauf qu’entre== le jeune pompier Roméo et l’infirmière Juliette, victime de la cruauté de son compagnon, le chemin tracé par Agnès Ledig dans son roman Pars avec lui est plein de pudeur, riche de personnages ordinaires, mais surprenants, vrais, mais imprévisibles, dans une France provinciale qu’on décrit trop peu.
+
+Il y a chez eux une envie de dire, ==d’avouer ce qui fut trop longtemps caché==. Ainsi l’histoire se fait-elle ==peu à peu libération et rédemption==. Avec un art direct et familier de conteuse, l’auteure offre à ses personnages un espoir, ==un bonheur encore possible==.
 
 **Question 38.** D’après la critique, quel est l’atout principal du roman d’Agnès Ledig ?
 
@@ -195,10 +203,12 @@ They feel a desire to speak, to admit what has been hidden for too long. Little 
 
 ## Test 8 · Q37 — Bouvines et l’image que la France se fait d’elle-même
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Bouvines et l’image que la France se fait d’elle-même](../../../static/study/images/ce/21dc566f039204f255ed.webp)
+La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand, est l’un des actes fondateurs de la dynastie capétienne et l’un des épisodes les plus célèbres du « ==roman national== » français. Du XIIIe siècle à nos jours, elle a été à l’origine ==de multiples légendes== que le spécialiste du monde médiéval, Dominique Barthélemy, ==confronte à la réalité des faits==.
+
+À l’issue d’une enquête approfondie, il décrit un affrontement ==plus modeste et moins épique== que celui construit et enrichi ==au gré des nécessités politiques==. ==Ainsi==, il nous invite à poursuivre la réflexion sur ==l’idée que les Français se font d’eux-mêmes==.
 
 **Question 37.** Selon l’article, que fait Dominique Barthélemy ?
 
@@ -259,10 +269,14 @@ After an in-depth investigation, he describes a more modest and less epic confro
 
 ## Test 8 · Q36 — Le travail à l’heure des robots
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le travail à l’heure des robots](../../../static/study/images/ce/7bd7515b6494ab848991.webp)
+Les champs de mise en œuvre des robots sont légion : production, services, gestion des données, vie urbaine, sécurité, loisirs, domotique… Leur arrivée donne lieu à des transformations inédites et à des problématiques nouvelles, ==souvent mythifiées==.
+
+Un univers professionnel où tout serait régi par des robots ? Voilà qui est encore ==loin de la réalité==.
+
+Si l’automatisation a fait disparaître des emplois, ==elle en a aussi créé d’autres==. ==Surtout==, elle a bouleversé ==le fonctionnement de l’entreprise==, faisant peser une forte pression sur les salariés, tenus de ==maintenir la continuité de la production== dans des processus toujours plus complexes.
 
 **Question 36.** Quelle est la conséquence de la robotisation dans le monde professionnel ?
 
@@ -325,10 +339,14 @@ Although automation has eliminated jobs, it has also created others. Above all, 
 
 ## Test 8 · Q35 — Partir par choix ou par obligation
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Partir par choix ou par obligation](../../../static/study/images/ce/15427c334a5fe4a58ab7.webp)
+Que pensent les Français de la mobilité territoriale ?
+
+Si la mobilité n’est ==ni bonne, ni mauvaise en soi==, elle peut être perçue de manière radicalement différente en fonction des circonstances dans lesquelles elle se réalise et surtout au fait ==d’être choisie ou non==.
+
+Des mobilités personnelles, professionnelles et spatiales, ==voulues et recherchées==, peuvent être ==un facteur d’épanouissement== individuel et professionnel pour certains groupes favorisés, alors qu’elles peuvent être ==un facteur de précarité== pour les groupes défavorisés, notamment ==si elles sont subies==.
 
 **Question 35.** Quand une mobilité territoriale est-elle bien vécue ?
 
@@ -392,10 +410,16 @@ Changes in personal life, work or location that people want and actively seek ca
 
 ## Test 8 · Q34 — Les métiers du bâtiment face à l’habitat écologique
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les métiers du bâtiment face à l’habitat écologique](../../../static/study/images/ce/78e35cd5f131b886485a.webp)
+SUR LE CHEMIN DE LA BIO-CONSTRUCTION
+
+Depuis quelque temps, ==la conscience écologique== s’est considérablement aiguisée. Les particuliers ont même ==une idée précise== de ce qu’ils veulent comme habitat.
+
+En conséquence, les projets de logement 100 % écologiques deviennent l’obsession de tous les cabinets d’architectes : construction basse consommation, rénovation énergétique, maison passive…
+
+Il s’agit maintenant d’==adapter l’offre du marché== et d’==élargir les domaines de compétences== des professionnels, notamment ==au sein des entreprises de construction==. D’autant plus que, selon un grand nombre de spécialistes, la construction…
 
 **Question 34.** Selon l’auteur, quel est le défi principal dans le développement de la bioconstruction ?
 
@@ -461,10 +485,14 @@ The task now is to adapt what the market offers and broaden professionals’ ski
 
 ## Test 8 · Q33 — Quand les arbres gardent leurs distances
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quand les arbres gardent leurs distances](../../../static/study/images/ce/e0aa05a848f5ce1cf5d9.webp)
+C’est un étonnant phénomène, appelé ==couronne de timidité== : le feuillage de certains arbres n’entre jamais en contact avec celui des autres, créant des frontières entre les feuilles, des chemins de lumière.
+
+Dans certaines forêts, en observant les cimes des arbres, ==un labyrinthe de lumière== se dessine entre les feuillages, ==comme si les arbres== laissaient volontairement ==une barrière polie== d’une trentaine de centimètres pour éviter d’entrer en contact.
+
+Cet espace laisserait filtrer la lumière, essentielle à la photosynthèse et à la survie des sous-bois, et permettait également d’éviter des contagions, qu’il s’agisse de maladies ou d’insectes non volants. Une même espèce d’arbres ==s’entendait donc pour créer== un environnement propice à ==la survie du groupe== dans son ensemble.
 
 **Question 33.** Que constate l’auteur du texte sur les arbres ?
 
@@ -527,10 +555,12 @@ This space is thought to let through the light essential for photosynthesis and 
 
 ## Test 8 · Q32 — Un théâtre qui fait parler le public
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un théâtre qui fait parler le public](../../../static/study/images/ce/530d04718ef969a63c20.webp)
+Depuis un an, l’association du Théâtre de la Poudrerie, située à Sevran, à quelques kilomètres de Paris, organise ==des représentations gratuites à domicile== d’une pièce inédite. Pour cela, l’association a convié une auteure professionnelle à venir en résidence pour l’écrire. Elle a recueilli ==le témoignage== d’une trentaine d’habitantes sur le thème du pouvoir féminin, puis écrit son texte à partir de cette matière première.
+
+==L’enjeu pour cette association== est que les spectateurs ==s’approprient la pièce== : quand il y a un phénomène d’identification, ==la parole se libère== lors de ==la rencontre qui suit== la représentation. Ce phénomène est amplifié par ce cadre intimiste qui favorise le rapprochement des spectateurs et des comédiens.
 
 **Question 32.** Quel objectif poursuit cette association avec ce projet ?
 
@@ -592,10 +622,14 @@ The association’s aim is for audience members to make the play their own: when
 
 ## Test 8 · Q31 — Dire pourquoi, laisser choisir comment
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Dire pourquoi, laisser choisir comment](../../../static/study/images/ce/1adf7abcca0d447aa77e.webp)
+Là où ==leurs prédécesseurs== rêvaient d’un contrat à durée indéterminée, les Milléniaux (génération née entre 1980 et 2000) sont ==en quête d’expériences diversifiées==. Beaucoup ont déjà connu le chômage et ont conscience de l’obsolescence de leurs compétences et de leur diplôme, d’où leur sentiment de n’avoir rien à perdre.
+
+L’heure n’est plus à ==la relation de subordination==, mais à ==la coopération==. Au quotidien, il y a de quoi déconcentrer les managers… Un Millénial accepte qu’on lui explique ==le sens du travail==, ==mais pas la manière de le faire==.
+
+Face à ces collaborateurs qui font rimer le bien-être professionnel avec connexion, confiance, autonomie et flexibilité, il faut en finir avec le syndrome de la hiérarchie pyramidale.
 
 **Question 31.** Qu’apprend-on sur les Milléniaux dans le monde du travail ?
 
@@ -626,7 +660,7 @@ When working with employees who associate well-being at work with connectedness,
 
 **Answer: A**
 
-**A.** A manager can explain the purpose of a job but can’t expect to dictate every step. **Replacing top-down instructions with cooperation changes who makes decisions at work.**
+**A.** Contrast *la relation de subordination*, taking orders, with *la coopération*, working together. Managers can explain the goal without dictating every step. **That changes how authority works between managers and staff.**
 
 **B.** Wanting control over how to do a job is compatible with taking responsibility. The text says nothing about refusing senior posts.
 
@@ -658,10 +692,14 @@ When working with employees who associate well-being at work with connectedness,
 
 ## Test 8 · Q30 — Six violons à l’épreuve de l’oreille
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Six violons à l’épreuve de l’oreille](../../../static/study/images/ce/cc7e3e1001bd58bbb7dd.webp)
+Depuis plus de deux siècles, les violons fabriqués par le célèbre artisan Antonio Stradivari ==sont réputés== pour la supériorité de leur sonorité.
+
+Des spécialistes ==ont voulu le vérifier== par une petite expérience : ils ont demandé à des participants de ==fermer les yeux== et d’écouter des musiciens jouer sur des violons : ==trois étaient modernes== et trois avaient été ==fabriqués par Stradivari==.
+
+Que les participants aient ou non une expérience dans le domaine musical, tous ont préféré ==la sonorité des premiers==.
 
 **Question 30.** À quelle conclusion aboutit cette expérience ?
 
@@ -724,10 +762,14 @@ Whether or not the participants had any musical experience, they all preferred t
 
 ## Test 8 · Q29 — Quand les marchandises font les courses
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="book">
 <summary>Document et question</summary>
 
-![Quand les marchandises font les courses](../../../static/study/images/ce/0371b195270eb4110551.webp)
+Les gens empilaient les objets dans les chariots de métal, ==avec frénésie==. Ils avaient des visages sérieux, contractés, et leurs paupières battaient de façon anormalement lente. Les femmes tendaient les mains vers les étals. On aurait dit que les gens ==ne savaient plus ce qu’ils faisaient==.
+
+Comment l’auraient-ils su ? ==Ce n’étaient pas eux== qui saisissaient la marchandise. C’est ==la marchandise qui se collait d’elle-même== à leurs mains ; elle entrait directement dans les caddies.
+
+La nourriture n’était plus que des formes, et des couleurs rouge, blanche, verte, orange. ==Les yeux avaient faim== de sphères et de pyramides, faim de plastiques lisses et de capsules de fer-blanc.
 
 **Question 29.** Dans cet extrait, qu’apprend-on sur les acheteurs ?
 
@@ -790,10 +832,12 @@ Food was nothing but shapes and colours: red, white, green, orange. Their eyes h
 
 ## Test 8 · Q28 — Ce que le labour intensif enlève au sol
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce que le labour intensif enlève au sol](../../../static/study/images/ce/d8be6e00ba621c8ee5f6.webp)
+Initiée dans les années 1960, la bataille contre les mauvaises herbes n’a jamais cessé. Depuis, les sols, en plus d’être ==labourés à outrance==, sont ==aspergés de pesticides== qui se propagent sur les terres et dans les eaux voisines…
+
+Claude Bourguignon, ingénieur agricole, milite depuis plus de vingt ans pour tenter de ==convaincre les agriculteurs que== le labourage intensif et les pesticides causent ==la perte de la matière organique== terrestre. Présente sur ==la couche supérieure== de la terre, elle est composée de microbes, d’insectes et de champignons et elle fournit ==des nutriments== qui sont essentiels pour les sols.
 
 **Question 28.** Quel est l’objectif de Claude Bourguignon ?
 
@@ -855,10 +899,14 @@ Claude Bourguignon, an agricultural engineer, has been campaigning for more than
 
 ## Test 8 · Q27 — Le prix d’un rôle dramatique
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le prix d’un rôle dramatique](../../../static/study/images/ce/9af666f575f6075df09a.webp)
+C’est vrai qu’une forme d’intensité a marqué ma filmographie. Je suis assez ==épuisée par le fait de jouer des drames==. Cela traverse ==le corps==, ==le champ émotionnel==, ==ça abîme==. C’est pour ça que j’essaie de ne pas faire plus d’==un ou deux films par an==.
+
+Cette intensité est projetée sur moi, mais moi, j’aime aussi l’oisiveté, parfois la futilité et, avant tout, que ce soit vivant. J’aime ce qui est fou.
+
+Il y a une idée trop sage de ce que doit être une actrice qui circule et qui rend les actrices ==moins libres dans leur jeu== que les acteurs.
 
 **Question 27.** Qu’est-ce qui est difficile pour cette comédienne ?
 
@@ -921,10 +969,16 @@ There’s an overly conventional idea going around of what an actress should be,
 
 ## Test 8 · Q26 — Quand Toulouse laisse pousser l’herbe
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quand Toulouse laisse pousser l’herbe](../../../static/study/images/ce/1a48e202728220149a31.webp)
+Dans l’ensemble des espaces verts de la ville de Toulouse, ==les pelouses tondues régulièrement== laissent place à 150 hectares de ==prairies urbaines==, plus sauvages.
+
+« En coupant l’herbe, on stoppe le cycle des végétaux. Or si on ne la coupe qu’==une fois par an==, c’est bon pour l’écosystème et ça permet l’intégration de nouvelles espèces », explique la conseillère municipale en charge des espaces verts.
+
+Seul inconvénient, le résultat est nettement moins esthétique.
+
+« ==Au début==, c’était mal compris car ==les gens pensaient que c’était sale==, reconnaît l’élue. Mais aujourd’hui, on voit des petites fleurs réapparaître et ==je ne reçois plus de courriers== ».
 
 **Question 26.** Pourquoi les gens écrivaient-ils à la mairie à propos des espaces verts ?
 
@@ -959,7 +1013,7 @@ The only drawback is that the result looks considerably less attractive.
 
 **A.** Flowers are reappearing *aujourd’hui*, now that the letters have stopped. They’re a later development, not a request in the earlier letters.
 
-**B.** Residents saw long grass and thought the grounds looked dirty. **They mistook a deliberate change in mowing for a failure to look after the parks.**
+**B.** *Les gens pensaient que c’était sale* explains the complaints: residents thought the parks looked dirty. The city was mowing less often on purpose, but **residents took the long grass as a sign of neglect**.
 
 **C.** New species are the councillor’s ecological reason for mowing less. It’s not what concerned residents initially complained about.
 
@@ -989,10 +1043,12 @@ The only drawback is that the result looks considerably less attractive.
 
 ## Test 8 · Q25 — Un an dans une base martienne à Hawaï
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un an dans une base martienne à Hawaï](../../../static/study/images/ce/d92def9c3d53f9b24dc8.webp)
+Avec la technologie actuelle, il faut six à neuf mois pour un vol de la Terre à Mars. Pour connaître les effets de ==l’isolement spatial de longue durée==, six volontaires ==ont joué les astronautes== dans ==un dôme de 90 m²== installé ==sur un volcan à Hawaï== et qui ==faisait office de base martienne==.
+
+Ils en sont ressortis dimanche, épuisés, mais heureux de respirer l’air frais et de converser avec d’autres humains. Pendant un an, ils sont restés ensemble ==en milieu fermé== (avec quelques rares sorties en combinaison spatiale), ont mangé une nourriture déshydratée et effectué des expériences pour améliorer les systèmes autonomes.
 
 **Question 25.** À quoi ont participé ces six personnes ?
 
@@ -1053,10 +1109,14 @@ They came out on Sunday, exhausted but happy to breathe fresh air and talk to ot
 
 ## Test 8 · Q24 — Préparer sa retraite en dépensant moins
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Préparer sa retraite en dépensant moins](../../../static/study/images/ce/e077ffdeee16761ceb5c.webp)
+Les économistes ne sont pas tous d’accord sur les effets du vieillissement de la population sur la consommation. ==Certains annoncent une chute possible==, dans les années à venir, de la consommation des baby-boomers (la génération de ceux qui sont nés dans les années 50 et 60).
+
+Cette réflexion s’appuie sur le fait que les baby-boomers n’ont ==pas assez épargné== pour leur retraite. Par ailleurs, ==des baisses significatives== des pensions de retraite sont probables d’ici quelques années puisque les pays industrialisés sont en train de réformer leurs systèmes de retraite.
+
+==S’ils prennent conscience== de l’ampleur des effets de ces réformes sur leur futur niveau de vie, les baby-boomers ==pourraient limiter leur consommation== pour se constituer une épargne pour leurs vieux jours.
 
 **Question 24.** Qu’explique l’auteur sur les baby-boomers ?
 
@@ -1119,10 +1179,16 @@ If baby boomers realize how much these reforms could affect their future standar
 
 ## Test 8 · Q23 — Des moustiques de taille XXL
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des moustiques de taille XXL](../../../static/study/images/ce/eb10b5112a5b1dd84972.webp)
+Le « Moustique urbain », c’est son nom, qui hibernait depuis octobre, ==s’est réveillé plus tôt==. Et une fois d’attaque, les mâles sont immédiatement allés féconder les femelles, qui se sont mises à ==pondre frénétiquement==.
+
+Là où l’on ne rit plus, c’est quand on sait que ==les larves se nourrissent de matières organiques== contenues dans ==les eaux stagnantes usées== qui leur servent de nurseries et que, ==plus il fait chaud, plus il y a de quoi profiter==.
+
+==Ce qui donne des moustiques de taille XXL== qui, sans que les scientifiques sachent pourquoi, délaissent les oiseaux pour s’attaquer de préférence aux humains.
+
+Il ne nous reste plus qu’à courir acheter du répulsif !
 
 **Question 23.** Pourquoi les moustiques sont-ils plus gros que d’habitude ?
 
@@ -1187,10 +1253,16 @@ All we can do now is rush out and buy some repellent!
 
 ## Test 8 · Q22 — Ce que l’on veut savoir de son assiette
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce que l’on veut savoir de son assiette](../../../static/study/images/ce/b0ca93f7096f47a9a3dc.webp)
+Les consommateurs du passé acceptaient de manger de la viande en se souvenant que derrière il y avait un animal.
+
+Aujourd’hui, on achète du poisson, mais on ne veut pas voir ==les yeux et les arêtes==.
+
+On veut ==un bifteck anonyme==. Si l’on nous dit que derrière le steak il y avait une génisse de 18 mois, ==ça nous coupe l’appétit==.
+
+Il s’agit de la consommation d’une viande qui n’a plus aucune référence à l’animal. En fait, ==on ne veut pas savoir== ce que l’on mange, ==bien qu’en même temps==, on veuille ==être sûr== de ce que l’on mange.
 
 **Question 22.** Quel est le paradoxe évoqué à propos des consommateurs ?
 
@@ -1254,10 +1326,14 @@ This is about eating meat that bears no remaining reference to the animal. In fa
 
 ## Test 8 · Q21 — Le choix du retour à la terre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le choix du retour à la terre](../../../static/study/images/ce/1db105f36d5a54c45fe6.webp)
+LA NÉO-RURALITÉ EST DEVENUE UN PHÉNOMÈNE DE SOCIÉTÉ.
+
+Cette dénomination date des années 70 : c’est « ==le retour à la terre== ».
+
+Alors que la désertification des campagnes se poursuit, ==un mouvement de population inverse== s’opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de mai 68. Issues de toutes les classes sociales, elles ==ne recherchent pas spécialement le confort==. Elles veulent ==avant tout vivre une expérience==, ce qui les différencie de la population locale et ne facilite pas ==leur intégration==.
 
 **Question 21.** Que veulent les néo-ruraux ?
 
@@ -1319,10 +1395,12 @@ As the countryside continues to empty out, some people are moving in the opposit
 
 ## Test 8 · Q20 — La première place de l’anglais en question
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La première place de l’anglais en question](../../../static/study/images/ce/5678eae8b7656607238a.webp)
+L’anglais est arrivé, au vingtième siècle, ==à la première place== du palmarès des langues internationales. Près de la moitié de l’humanité est concernée par cette langue, car elle est quasi obligatoire dans de nombreux secteurs d’activité.
+
+==Pourtant==, cette situation a des limites et ==l’anglais devra faire face à la progression d’autres langues dans les années à venir==. Les raisons sont la montée en puissance économique et industrielle de grands pays émergents, le développement d’échanges régionaux et ceux entre pays voisins.
 
 **Question 20.** Que dit-on de la langue anglaise dans ce texte ?
 
@@ -1383,10 +1461,18 @@ Yet there are limits to this situation, and English will have to contend with th
 
 ## Test 8 · Q19 — Quand faut-il célébrer un but ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quand faut-il célébrer un but ?](../../../static/study/images/ce/5aa69986ec4967ec8439.webp)
+La Ligue de Football Professionnel vient d’annoncer que l’assistance vidéo sera prochainement introduite en première ligue. Mais la polémique demeure sur sa nécessité.
+
+« Quand il y aura un but dans un stade, ==les gens devront attendre== », s’inquiète un ancien défenseur de première ligue.
+
+Pour lui, « on oublie l’essence même du football, qui est ==la joie, la folie==. On ne va même plus ==profiter des buts== ».
+
+Généralement, ==un arrêt de jeu== ne doit pas dépasser ==30 secondes==, or « actuellement on est ==souvent à 50 secondes== parce que le système n’est pas encore tout à fait performant ».
+
+D’après : capital.fr
 
 **Question 19.** Quelle est la conséquence de l’assistance vidéo dans le football ?
 
@@ -1427,7 +1513,7 @@ Adapted from capital.fr
 
 **C.** *Pas encore tout à fait performant* describes the video system. There’s no judgment about whether referees can be trusted.
 
-**D.** A goal usually brings instant joy. Having to wait interrupts that reaction. **The delay takes away the freedom to celebrate on the spur of the moment.**
+**D.** A goal usually brings instant joy. But *les gens devront attendre* means fans will have to wait, sometimes nearly a minute. **Having to pause before cheering takes the spontaneity out of the match.**
 
 </details>
 
@@ -1453,10 +1539,12 @@ Adapted from capital.fr
 
 ## Test 8 · Q18 — Pourquoi tant de nouvelles versions au cinéma ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Pourquoi tant de nouvelles versions au cinéma ?](../../../static/study/images/ce/2358375d310ed1c40bbf.webp)
+Ces dernières années, les nouvelles versions de films à succès se sont multipliées et ce mouvement ne semble pas près de s’arrêter, ==comme si== l’industrie cinématographique ==ne parvenait plus à inventer== de nouvelles histoires, de nouveaux concepts qui pourraient éveiller la curiosité d’un large public.
+
+==Pourtant==, de nouvelles idées, de nouvelles sensibilités, il y en aura toujours, encore faut-il qu’elles trouvent ==un relais financier== pour voir le jour. Et l’industrie cinématographique ==hésite à investir== dans du « neuf », alors elle se tourne vers ==les valeurs sûres== des succès passés.
 
 **Question 18.** Quelle constatation ce journaliste fait-il sur le cinéma contemporain ?
 
@@ -1517,10 +1605,14 @@ Yet there will always be new ideas and fresh perspectives. The catch is that the
 
 ## Test 8 · Q17 — Aix-en-Provence au fil des rues
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Aix-en-Provence au fil des rues](../../../static/study/images/ce/0873b279ca7883b7509f.webp)
+Avec une histoire de plus de deux millénaires et une économie prospère, Aix-en-Provence ==rompt avec l’image de cité endormie== que donne son labyrinthe de ruelles colorées. ==L’activité des commerçants==, galeristes, aubergistes et autres passants offre un rythme singulier aux journées provençales, démontrant ==l’énergie créative== de sa population cosmopolite.
+
+En plus d’un patrimoine important, la ville accueille l’élite de la danse contemporaine ; ==70 000 étudiants== fréquentent les trois universités de la ville et ==des centaines d’entreprises== occupent le pôle d’activité.
+
+==Ce dynamisme== n’a rien à envier à Marseille, située à quelques kilomètres, et promet des heures heureuses à Aix.
 
 **Question 17.** Selon ce texte, quelle est la particularité d’Aix-en-Provence ?
 
@@ -1551,7 +1643,7 @@ In terms of vitality, Aix can hold its own against Marseille, just a few kilomet
 
 **Answer: A**
 
-**A.** From busy traders in the streets to thousands of students and hundreds of companies, each example adds activity. **The town looks sleepy but is full of life.**
+**A.** *Rompt avec l’image* tells you the old picture of a *cité endormie*, a sleepy town, is about to be challenged. Busy shops, creative businesses and 70,000 students show **how lively the town really is**.
 
 **B.** A long history and a rich heritage are mentioned. The examples that follow concern present-day work, study and contemporary dance, not customs passed down.
 
@@ -1583,10 +1675,20 @@ In terms of vitality, Aix can hold its own against Marseille, just a few kilomet
 
 ## Test 8 · Q16 — Un rendez-vous avec les professeurs
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Un rendez-vous avec les professeurs](../../../static/study/images/ce/7b33752d55382ab0f818.webp)
+Cher Monsieur Argon,
+
+==Nous vous rappelons== que la réunion des parents d’élèves se tiendra vendredi prochain. Elle sera suivie d’==entretiens individuels== entre parents et professeurs, qui permettront de ==faire le point== sur la progression de votre enfant. La rencontre avec les professeurs ==est obligatoire== avant les vacances d’hiver.
+
+Nous vous remercions de nous ==confirmer votre présence== en remplissant le formulaire ci-joint.
+
+S’il ne vous est pas possible de vous déplacer ce vendredi, merci d’y préciser vos disponibilités afin de ==fixer un autre rendez-vous==.
+
+Cordialement,
+
+L’équipe pédagogique
 
 **Question 16.** Pourquoi l’équipe pédagogique envoie ce courrier ?
 
@@ -1655,10 +1757,14 @@ The teaching team
 
 ## Test 8 · Q15 — Qui choisit la colocation ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Qui choisit la colocation ?](../../../static/study/images/ce/3f5274385f9f2f60d38a.webp)
+Le profil du colocataire a évolué. En France, ==les actifs== sont désormais ==plus nombreux que les étudiants== à opter pour ce type d’habitat, selon une récente étude du site Appartager.com, premier site de colocation dans le monde. ==Leur part atteint 46 %==, dépassant celle des étudiants (40 %).
+
+Les raisons d’un tel succès ? « ==Pour beaucoup de salariés==, la colocation est devenue un véritable mode de vie, ==qui séduit de plus en plus==, tout en restant une alternative ==moins onéreuse== que de vivre dans un logement seul et d’en payer le loyer, surtout en temps de crise », précise l’étude.
+
+D’après bfmbusiness.bfmtv.com
 
 **Question 15.** Qu’explique cet article ?
 
@@ -1721,10 +1827,16 @@ Adapted from bfmbusiness.bfmtv.com
 
 ## Test 8 · Q14 — Le marché de Noël à Rouen
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Le marché de Noël à Rouen](../../../static/study/images/ce/3f398262944b95761587.webp)
+==À L’OCCASION DE NOËL==, L’ASSOCIATION TOUS SOLIDAIRES ==ORGANISE UN GRAND MARCHÉ== LE 23 DÉCEMBRE.
+
+Vous y trouverez ==des idées cadeaux== : ==biscuits, chocolat, jouets== et plein d’autres articles.
+
+Rendez-vous de 12 h à 19 h ==devant l’école de musique== de Rouen.
+
+VENEZ NOMBREUX !
 
 **Question 14.** Qu’est-ce que cette association propose ?
 
@@ -1787,10 +1899,14 @@ WE HOPE TO SEE LOTS OF YOU THERE!
 
 ## Test 8 · Q13 — Une deuxième vie pour les portables
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une deuxième vie pour les portables](../../../static/study/images/ce/af0b61d7fc411f14e828.webp)
+Notre entreprise vous propose une formule simple : rendez-vous sur notre site Internet où nous ==évaluons la valeur== de votre téléphone portable.
+
+Si l’estimation du prix de votre téléphone vous convient, ==vous nous l’envoyez== par la poste et, ==en échange==, vous recevez la somme correspondante.
+
+50 000 téléphones ==ont ainsi été repris== au prix moyen de 58 euros. Ceux qui fonctionnent bien sont ==remis sur le marché==, en France et ailleurs. La preuve qu’==une deuxième vie== est possible.
 
 **Question 13.** Que fait cette entreprise avec les portables ?
 
@@ -1852,10 +1968,12 @@ We’ve taken back 50,000 phones this way at an average price of €58. Those in
 
 ## Test 8 · Q12 — Deux euros pour une association
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Deux euros pour une association](../../../static/study/images/ce/7f8c3ad664b678f802fb.webp)
+==Du 30 décembre au 15 janvier==, dans les magasins Jouons à tous les âges, les produits des rayons vélos et jeux vidéo sont ==à −50 %==.
+
+==Pour chaque achat==, ==2 euros seront donnés à Apprendre mieux à l’école==, ==une association== qui s’occupe d’enfants ==de 6 à 15 ans==.
 
 **Question 12.** Qu’est-ce que cette publicité annonce ?
 
@@ -1914,10 +2032,14 @@ For each purchase, €2 will be donated to Apprendre mieux à l’école, an ass
 
 ## Test 8 · Q11 — Des bouteilles pour faire des vélos
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Des bouteilles pour faire des vélos](../../../static/study/images/ce/b440e08f35011d0e05fd.webp)
+==Ne jetez plus== vos ==bouteilles en plastique== à la poubelle, ==donnez-les à votre ville== et elle va ==en faire des bicyclettes== !
+
+Avec dix millions de bouteilles, on peut faire 1 bicyclette !
+
+==Renseignez-vous== sur le site internet de votre mairie !
 
 **Question 11.** Qu’est-ce que cette annonce propose ?
 
@@ -1978,10 +2100,14 @@ Find out more on your town hall’s website!
 
 ## Test 8 · Q10 — Un repas devant l’immeuble
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un repas devant l’immeuble](../../../static/study/images/ce/cdd0877635ca4553d7fe.webp)
+Rendez-vous samedi pour ==un repas de quartier devant notre immeuble==.
+
+==Apportez vos chaises== (il y aura des tables ==sur place==), à boire et ==un plat salé ou sucré==.
+
+Mireille et Pierre (3e étage à gauche) organisent l’événement et peuvent répondre à vos questions.
 
 **Question 10.** Qu’est-ce qui est organisé ?
 
@@ -2042,10 +2168,16 @@ Mireille and Pierre (third floor, on the left) are organizing the event and can 
 
 ## Test 8 · Q9 — Un coup de pouce aux élèves du quartier
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un coup de pouce aux élèves du quartier](../../../static/study/images/ce/bbe91a6a784218221d82.webp)
+Vous avez ==une expérience dans l’éducation== ?
+
+Vous avez ==du temps libre==, et vous avez envie d’==aider des élèves en difficulté== ?
+
+==Offrez vos services== de ==soutien scolaire== dans notre association de quartier !
+
+Écrivez-nous à avotreservice@mandarine.fr
 
 **Question 9.** Qu’est-ce que cette annonce propose ?
 
@@ -2108,10 +2240,12 @@ Write to us at avotreservice@mandarine.fr.
 
 ## Test 8 · Q8 — Les Français et leurs animaux
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les Français et leurs animaux](../../../static/study/images/ce/473870d895ebf29c4753.webp)
+La France est le pays d’Europe où il y a ==le plus d’animaux par habitant==.
+
+==Chien, chat, poisson==, cheval ou même serpent, les Français adorent ==s’occuper d’eux==, ==les nourrir==, les sortir et ==vivre à leurs côtés==.
 
 **Question 8.** Qu’apprend-on sur les Français et les animaux ?
 
@@ -2170,10 +2304,16 @@ Dogs, cats, fish, horses or even snakes: French people love looking after them, 
 
 ## Test 8 · Q7 — Une nuit à l’abri pour les campeurs
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Une nuit à l’abri pour les campeurs](../../../static/study/images/ce/3a865194fab24c1552c9.webp)
+CHERS CLIENTS DU CAMPING DES COUZIGUETTES,
+
+La météo annonce des ==pluies et des vents très forts== dans la nuit de samedi à dimanche.
+
+==La mairie conseille aux campeurs de passer la nuit dans le gymnase== de la ville.
+
+Pour plus d’informations, prenez contact avec nous au 03 45 85 74 38 ou venez nous voir à l’accueil.
 
 **Question 7.** Qu’est-ce que les campeurs doivent faire ?
 
@@ -2208,7 +2348,7 @@ For more information, contact us on 03 45 85 74 38 or come and see us at recepti
 
 **A.** The number comes after *pour plus d’informations*. It’s for enquiries, with no requirement to book a place.
 
-**B.** The town recommends spending the night inside the gym because of high winds and rain. **The building offers campers shelter from the storm.**
+**B.** The forecast warns of *vents très forts*, very strong winds. The town advises campers to *passer la nuit dans le gymnase*, spend the night in the gym. **Sleeping inside protects them from the storm.**
 
 **C.** A gym can host sporting events, but here the only activity proposed is *passer la nuit*.
 
@@ -2236,10 +2376,12 @@ For more information, contact us on 03 45 85 74 38 or come and see us at recepti
 
 ## Test 8 · Q6 — Les petites annonces du centre culturel
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Les petites annonces du centre culturel](../../../static/study/images/ce/c58bdb0176a83d9e7bdf.webp)
+Nouveau !
+
+Le Centre culturel met ==à la disposition de ses élèves== un ==service de petites annonces== pour trouver un travail temporaire (garde d’enfants, cours de langue…).
 
 **Question 6.** À qui ce service est-il utile ?
 
@@ -2297,10 +2439,16 @@ The cultural centre is making a classified ads service available to its students
 
 ## Test 8 · Q5 — Le salon des saveurs de la région
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Le salon des saveurs de la région](../../../static/study/images/ce/d9901784850578707db7.webp)
+==Salon gastronomique== le 17 mars.
+
+Venez à la rencontre des agriculteurs, producteurs et ==chefs de votre région== !
+
+Vous pourrez discuter avec eux et ==goûter leurs délicieux produits== : ==pommes, fromages, beurre, miel==, etc. !
+
+Participez au ==concours de la meilleure recette== !
 
 **Question 5.** Qu’est-ce qu’on peut faire dans ce salon ?
 
@@ -2363,10 +2511,16 @@ Enter the competition for the best recipe!
 
 ## Test 8 · Q4 — Une invitation chez Caroline
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Une invitation chez Caroline](../../../static/study/images/ce/1e135e346628dcdc8511.webp)
+Salut Lisa,
+
+Je n’ai pas oublié ma promesse de l’été dernier. Tu peux venir passer quelques jours de vacances ==chez moi, à Paris==, ==au mois d’août==. ==Donne-moi vite une réponse==.
+
+Je t’embrasse, ton amie Caroline.
+
+P.S. : ==appelle-moi sur mon portable==.
 
 **Question 4.** Que doit faire Lisa pour prévenir Caroline de son arrivée ?
 
@@ -2429,10 +2583,18 @@ P.S. Call me on my mobile.
 
 ## Test 8 · Q3 — Les formules de La bonne fourchette
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="menu">
 <summary>Document et question</summary>
 
-![Les formules de La bonne fourchette](../../../static/study/images/ce/b761756a218b7674cde8.webp)
+Restaurant La bonne fourchette
+
+FORMULE LÉGÈRE — 9 € : salade au choix.
+
+FORMULE EXPRESS — 12,50 € : plat du jour.
+
+==FORMULE DÉJEUNER — 16 €== (==1/2 eau minérale et café compris==) : entrée + plat du jour ou plat du jour + dessert.
+
+FORMULE PLAISIR — 20 € : entrée + plat du jour + dessert.
 
 **Question 3.** Combien coûte la formule avec boisson ?
 
@@ -2471,7 +2633,7 @@ TREAT SET MENU — €20: starter + dish of the day + dessert.
 
 **B.** The express menu lists the dish of the day alone. The note about coffee belongs to the next heading.
 
-**C.** The words *eau minérale et café compris* sit just below *formule déjeuner*. **Its €16 price includes drinks with either choice of courses.**
+**C.** Look for the drinks first. *Eau minérale et café compris* means mineral water and coffee are included. They’re part of the *formule déjeuner*, so **€16 is the price of the meal that includes drinks**.
 
 **D.** The €20 meal has three courses. An extra course doesn’t tell you a drink is included.
 
@@ -2497,10 +2659,18 @@ TREAT SET MENU — €20: starter + dish of the day + dessert.
 
 ## Test 8 · Q2 — Le bon de commande de Mado
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="ticket">
 <summary>Document et question</summary>
 
-![Le bon de commande de Mado](../../../static/study/images/ce/0a86673933965f0b924a.webp)
+Mado — BON DE COMMANDE
+
+Article · Quantité · Prix unitaire en euro · Montant en euro
+
+==Robe 100 % bio== · 1 · 65 · 65
+
+==Jupe enfant== · 1 · 23 · 23
+
+Montant total des articles : 88
 
 **Question 2.** Qu’est-ce que le client a acheté ?
 
@@ -2565,10 +2735,10 @@ Total for all items: 88
 
 ## Test 8 · Q1 — À la fermeture de la bibliothèque
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![À la fermeture de la bibliothèque](../../../static/study/images/ce/f6509ceabbf8b44d721c.webp)
+« La bibliothèque ==ferme ses portes à 19 h 00==. Merci de ==quitter la salle de lecture avant 18 h 50==. »
 
 **Question 1.** Quelle information est communiquée ?
 

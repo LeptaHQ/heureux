@@ -61,10 +61,14 @@ Compare Q35, Q37 and Q39. What do people already know about Cézanne? What did t
 
 ## Test 32 · Q39 — Pluie d’enfer, du texte à la scène
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Pluie d’enfer, du texte à la scène](../../../static/study/images/ce/725538ae2c24f6bf8a4d.webp)
+Pluie d’enfer
+
+Pièce de théâtre de K. Huff. Un face-à-face entre deux flics, deux hommes forts, durs mais terriblement humains, dont les destins vont basculer. Ce qui ==fait courir les foules==, ce sont les deux acteurs : O. Marchal et B. Wolkowitch.
+
+La pièce est ==habilement stylisée==, ne joue jamais les effets réalistes : plateau noir, pluie monotone en fond sonore qui s’inscrit dans l’atmosphère d’un monde [violent]. Sans doute ==cette tension== fait-elle la force de Pluie d’enfer et son intense pouvoir d’attraction. ==Cependant==, ==l’interprétation sur scène n’atteint jamais== la présence fascinante des deux personnages fictifs de l’œuvre dramatique.
 
 **Question 39.** Pour ce journaliste, quel est le point négatif de cette pièce ?
 
@@ -75,7 +79,7 @@ Compare Q35, Q37 and Q39. What do people already know about Cézanne? What did t
 
 Pluie d’enfer
 
-A play by K. Huff. Two cops face each other, two strong, tough but intensely human men whose lives are about to be turned upside down. The two actors, O. Marchai and B. Wolkowitch, are what draw the crowds.
+A play by K. Huff. Two cops face each other, two strong, tough but intensely human men whose lives are about to be turned upside down. The two actors, O. Marchal and B. Wolkowitch, are what draw the crowds.
 
 The production is skilfully stylized and never goes for realistic effects: a black stage and the steady sound of rain in the background, in keeping with the atmosphere of a [violent] world. That tension is probably what gives Pluie d’enfer its strength and its powerful appeal. Yet the performances on stage never quite capture the compelling presence of the two fictional characters as written.
 
@@ -127,10 +131,12 @@ The production is skilfully stylized and never goes for realistic effects: a bla
 
 ## Test 32 · Q38 — Deux époques de la vie littéraire au Québec
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Deux époques de la vie littéraire au Québec](../../../static/study/images/ce/78d7564db2360efea570.webp)
+C’est au milieu des populations françaises du Canada que s’est développée, au dix-neuvième siècle, la littérature québécoise. Une littérature porte nécessairement l’empreinte de l’esprit qui l’a faite : l’esprit canadien-français est évidemment à base de qualités françaises. Cependant, notre esprit a visiblement subi l’influence des conditions nouvelles de vie, historiques, géographiques et sociales.
+
+Bien que ==pendant deux siècles==, les besognes utilitaires aient absorbé ==toutes nos énergies aux dépens de la culture de l’esprit==, ==aujourd’hui== une conscience plus nette de nos déficiences, ==une ambition plus vive== d’accroître notre vie intellectuelle et artistique, un souci plus grand des pouvoirs publics de coopérer avec les initiatives privées ==ont déterminé des progrès==, promesses d’un meilleur avenir.
 
 **Question 38.** Selon ce spécialiste, qu’est-ce qui caractérise la littérature québécoise contemporaine ?
 
@@ -190,10 +196,14 @@ For two centuries, practical tasks took up all our energy at the expense of inte
 
 ## Test 32 · Q37 — Informer et diffuser à l’ère du numérique
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Informer et diffuser à l’ère du numérique](../../../static/study/images/ce/5c11963186f757884fd3.webp)
+Quand j’ai ouvert ce blog il y a bientôt trois ans, ==je lisais partout== sur Internet que le journalisme professionnel était mort dès lors que chacun pouvait devenir journaliste, au sens de diffuseur d’informations.
+
+Ce point de vue, ==à mon sens erroné==, tend à disparaître. Il disparaît à mesure que ==se dessine== sur Internet ==la différence== entre faits et opinions, ==entre travail professionnel et amateur==, entre capacité à ==aller chercher l’information== et simple possibilité technique de ==la diffuser==.
+
+Tout le monde n’est pas devenu journaliste avec Internet, ==en revanche==, nous sommes de plus en plus nombreux à accéder au statut de membres actifs du système médiatique.
 
 **Question 37.** Quelle est l’opinion de cette personne sur l’évolution du métier de journaliste ?
 
@@ -258,10 +268,14 @@ The Internet hasn’t turned everyone into a journalist. On the other hand, more
 
 ## Test 32 · Q36 — Les motivations des compagnies minières
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les motivations des compagnies minières](../../../static/study/images/ce/004f297519f3d97f4659.webp)
+Suite à un accident chimique sur un site minier, les pouvoirs publics ont décidé d’obliger les sociétés minières à financer des programmes de recherche et à replanter les surfaces exploitées. Et de fait, les compagnies minières ==jouent très bien le jeu==.
+
+Comme ==il serait bien naïf== de penser que leurs dirigeants soient tout à coup ==devenus philanthropes==, il faut chercher la raison de cet intérêt ailleurs. Il se trouve qu’un scientifique, Anthony Van der Hent, ==a prouvé== que des « super-plantes » avaient la faculté d’extraire du sol des métaux économiquement exploitables.
+
+C’est donc la possibilité d’allier la régénération de sites industriels à des assurances ==de gains financiers supplémentaires qui motivent== tant les industriels.
 
 **Question 36.** Sur quel point porte le scepticisme du journaliste ?
 
@@ -325,10 +339,14 @@ So what makes these companies so keen is the prospect of combining the restorati
 
 ## Test 32 · Q35 — Les visages peints par Cézanne
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les visages peints par Cézanne](../../../static/study/images/ce/2a34e3be50c092ac90fd.webp)
+On connaît Cézanne ==surtout pour ses paysages==, mais le Musée d’Orsay montre, pour la première fois, ==une partie méconnue== de l’œuvre de l’artisan. On y croisera ainsi ==le visage de son épouse==, seul motif autant étudié par le peintre que la montagne Sainte-Victoire.
+
+Au fil des versions, Hortense Fiquet devient l’objet d’une recherche plastique, de mise en scène et de ==géométrisation des formes==. Mais Cézanne peut aussi avoir ==le pinceau cruel==. Dès ses débuts, les figures de son père et de sa mère sont tourmentées. Lui-même ==se représente== à 27 ans, patibulaire, et le regard injecté de sang.
+
+À la fin de sa vie, Cézanne choisit des anonymes du monde rural. Ses tableaux ne sont alors qu’une autre forme de paysage.
 
 **Question 35.** Que souligne cette exposition sur Paul Cézanne ?
 
@@ -395,10 +413,16 @@ Towards the end of his life, Cézanne chooses unnamed people from the countrysid
 
 ## Test 32 · Q34 — L’apprentissage en Europe
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’apprentissage en Europe](../../../static/study/images/ce/2901577734e658dbd6fb.webp)
+L’apprentissage en Europe
+
+==À l’heure actuelle==, l’utilisation des nouvelles technologies de l’information et de la communication (TIC) dans les salles de classe est rare. Les établissements travaillent encore selon ==un modèle ancien de l’éducation==.
+
+Cela signifie que les établissements n’ont pas pu se détacher d’une structure trop rigide : ils fondent leurs ressources d’enseignement sur des manuels, ont peu recours aux connaissances mises à leur portée grâce à la mondialisation et travaillent au sein d’espaces d’apprentissage très spécifiques.
+
+Les établissements appliquent toujours une philosophie plus caractéristique du XIXe siècle (industriel) que du XXIe siècle (informationnel). L’enseignement se caractérise actuellement par ==des établissements du XIXe siècle== dans lesquels ==des enseignants du XXe siècle== travaillent auprès d’==étudiants du XXIe siècle==.
 
 **Question 34.** Que présente l’auteur de l’article ?
 
@@ -437,7 +461,7 @@ Schools still follow a philosophy more typical of the industrial 19th century th
 
 **C.** Textbooks and digital resources do come up. But listing those resources wouldn’t explain why the writer goes on to compare the outlook of schools, teachers and students across three centuries.
 
-**D.** The article connects classroom habits with the shift from an industrial society to an information society. **The point of the three centuries is that schools haven’t kept pace with the world their students live in.** The reliance on textbooks is one example of that wider problem.
+**D.** *Un modèle ancien* describes the school system, while *étudiants du XXIe siècle* describes the pupils it serves today. The contrast raises a question: has school kept pace with society? **The writer is analysing today’s education system in its social setting.**
 
 </details>
 
@@ -468,10 +492,14 @@ Schools still follow a philosophy more typical of the industrial 19th century th
 
 ## Test 32 · Q33 — La reconnaissance de l’épuisement professionnel
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La reconnaissance de l’épuisement professionnel](../../../static/study/images/ce/c6f83e5fec7ee5777247.webp)
+En France, entre 200 000 et 500 000 cas de troubles psychiques sont liés au monde du travail. L’apparition de nouvelles méthodes de travail, plus intenses et contraignantes, serait à l’origine de l’augmentation des cas de syndrome d’épuisement professionnel : c’est le mal du siècle et pourtant, ==il n’est pas encore reconnu==.
+
+Les salariés, prisonniers de l’idéologie ambiante, ==s’imaginent== trop souvent, quand ils craquent, qu’==un collègue plus solide== qu’eux aurait été capable de résister. ==Mais cela s’avère faux== la plupart du temps.
+
+==Une reconnaissance de la maladie obligerait les entreprises== à réfléchir à leur fonctionnement et représenterait une réelle mesure d’utilité publique.
 
 **Question 33.** Quel constat est dressé à propos de ce syndrome ?
 
@@ -537,10 +565,10 @@ Recognizing the illness would force companies to rethink how they operate and wo
 
 ## Test 32 · Q32 — La candidature de l’Islande
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La candidature de l’Islande](../../../static/study/images/ce/bf1993a52423337b7f5f.webp)
+La Commission européenne s’était penchée sur la demande d’adhésion à l’Union de l’Islande moins de deux semaines après la requête, preuve que le pays possédait des atouts indéniables. Jusqu’alors, l’Islande avait été ==peu disposée== à entrer dans l’Union. ==Toutefois==, suite à ==l’effondrement== de ses principaux établissements financiers et à la chute du cours de la couronne, la monnaie islandaise, le pays avait vu dans cette adhésion et dans l’adoption de l’euro ==un moyen de stabiliser son économie==. Pour le président de l’Union, cette volonté d’intégrer l’espace européen renforçait la crédibilité du projet communautaire de l’ancien continent. L’Islande avait fini par retirer sa demande suite à un changement de gouvernement et pour éviter des sujets épineux comme les quotas de pêche.
 
 **Question 32.** Selon cet article, pourquoi l’Islande avait-elle souhaité entrer dans l’Union Européenne ?
 
@@ -598,10 +626,10 @@ The European Commission had considered Iceland’s application to join the Union
 
 ## Test 32 · Q31 — Décider dans une autre langue
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Décider dans une autre langue](../../../static/study/images/ce/fdcb87b902f5c8a90193.webp)
+« Il faut te le dire en quelle langue ? » Cette question, que des milliers de mères posent à leur enfant lorsqu’elles veulent se faire écouter, est en fait très sensée (comme tout ce que disent les mères). Des travaux scientifiques récents ont en effet démontré une réalité étonnante : nous réfléchissons et prenons des décisions différemment lorsque nous traitons l’information dans une autre langue que notre langue maternelle. Nous comprenons ==tout aussi bien== l’idée ou le problème, mais, lorsque nous utilisons une autre langue, le résultat est ==plus réfléchi, moins dicté par les émotions==, ==plus orienté vers l’utilité==.
 
 **Question 31.** Que permet l’utilisation d’une langue autre que la langue maternelle ?
 
@@ -659,10 +687,10 @@ The European Commission had considered Iceland’s application to join the Union
 
 ## Test 32 · Q30 — La Saint-Laurent en Guadeloupe
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La Saint-Laurent en Guadeloupe](../../../static/study/images/ce/0c611242714f4cfc32d3.webp)
+Chaque année, le 10 août, les cordons bleus de l’île de la Guadeloupe se retrouvent à Pointe-à-Pitre pour célébrer Saint Laurent, leur patron. Après une grande messe donnée à l’église de Saint-Pierre-et-Saint-Paul, une procession de cuisinières vêtues de leurs plus beaux madras sillonne la ville avant de ==convier la population== à ==un grand festin== composé des ==meilleurs plats créoles==. Située dans le village du Gosier, à proximité de Pointe-à-Pitre, l’Auberge de la Vieille Tour, construite autour d’un moulin à vent du XVIIe siècle, sera un lieu de séjour idéal pour assister à cette manifestation haute en couleur et pour goûter au vrai parfum des Antilles.
 
 **Question 30.** La fête de Saint Laurent à Pointe-à-Pitre :
 
@@ -720,10 +748,14 @@ Every year on August 10, Guadeloupe’s expert cooks gather in Pointe-à-Pitre t
 
 ## Test 32 · Q29 — Les visiteurs de Lascaux
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les visiteurs de Lascaux](../../../static/study/images/ce/59b86255a8f1ab3d9094.webp)
+L’émotion des aborigènes.
+
+Lorsque les aborigènes Ngarinyin, venus pour la première fois en Europe en 1997 pour une série d’expositions et de conférences sur l’histoire de l’Océanie, entrèrent à Lascaux, ils ==fondirent en larmes== en tombant en arrêt devant les dessins préhistoriques.
+
+==L’espace d’un instant==, ==ils avaient cru que leur territoire sacré, peint en Australie, les avait suivis== jusqu’en France… C’est l’une des anecdotes que raconte l’archéologue Jean-Pierre Mohen dans son livre Art et préhistoire.
 
 **Question 29.** Pourquoi les aborigènes ont-ils pleuré en voyant les peintures de Lascaux ?
 
@@ -784,10 +816,12 @@ For a moment, they had thought that their sacred land, as depicted in Australia,
 
 ## Test 32 · Q28 — Qui peut encore se soigner ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Qui peut encore se soigner ?](../../../static/study/images/ce/c68eba28ec9c64eeae14.webp)
+Un Français sur quatre renonce à se soigner ==faute de moyens==. Beaucoup d’hôpitaux diminuent leur personnel et facturent plus cher leurs services aux malades. Le prix des médicaments a doublé en 20 ans. ==Les inégalités face aux soins== s’aggravent.
+
+==C’est pourquoi nous demandons au gouvernement== de mettre en place le remboursement à 100 % des dépenses médicales, de faciliter l’installation des jeunes médecins dans les zones qui en manquent, de développer la prévention des maladies et de multiplier les centres médicaux avec des ==consultations gratuites== ! La santé ne peut pas être un commerce.
 
 **Question 28.** Qu’est-ce qui indigne l’auteur de cet article ?
 
@@ -847,10 +881,12 @@ That’s why we’re asking the government to reimburse medical expenses in full
 
 ## Test 32 · Q27 — Les habitudes du ministre de l’Écologie
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les habitudes du ministre de l’Écologie](../../../static/study/images/ce/ef42d3d837b707bbda8a.webp)
+Dans une interview, le ministre de l’Écologie proposait ces quelques conseils, mis en pratique par lui-même au quotidien, afin de mieux contribuer au respect de l’environnement :
+
+« Ma famille et moi-même avons d’abord installé ==des économiseurs== sur ==tous les robinets de la maison==. ==D’autre part==, nous faisons très attention à ne consommer que des ==produits de saison== afin de réduire au maximum les ==emballages inutiles== que produisent les techniques de congélation et de mise en conserve des aliments. Bref, nous essayons d’appliquer tous ces petits gestes qui doivent devenir de vrais réflexes. »
 
 **Question 27.** Quelle pratique, entre autres, le ministre de l’Écologie cherche-t-il à limiter ?
 
@@ -910,10 +946,14 @@ In an interview, the environment minister offered a few tips he follows himself 
 
 ## Test 32 · Q26 — Les petits à la table des grands chefs
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les petits à la table des grands chefs](../../../static/study/images/ce/8a6200c1d625b6bef708.webp)
+Fini le poulet-purée !
+
+Rictus inquiet du garçon de salle, regard accusateur des voisins de table… Oser se présenter au restaurant avec un enfant en bas âge déclenche bien souvent la fâcheuse impression d’être persona non grata. Heureusement les choses changent. ==La clientèle rajeunit== et l’univers de la gastronomie se renouvelle.
+
+Les grands chefs, dérangés par l’idée d’une cuisine pour enfant, ont pris l’initiative de concocter un menu destiné aux gastronomes en culottes courtes. ==Comme si== ces derniers ne pouvaient apprécier autre chose que du blanc de volaille ou des carottes râpées ! Ils ont préféré adapter ==la taille des assiettes plutôt que== de simplifier leur contenu afin d’==éduquer les papilles== des bambins.
 
 **Question 26.** Que font les grands chefs pour les enfants ?
 
@@ -975,10 +1015,14 @@ Top chefs, bothered by the very idea of separate cooking for children, have come
 
 ## Test 32 · Q25 — Un musée face aux pyramides
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un musée face aux pyramides](../../../static/study/images/ce/ebf202cd22b818c25f3c.webp)
+Près du Nil, le futur musée égyptien.
+
+En 2002, l’Égypte lance un appel d’offres pour la construction du Grand Musée. Des architectes de renommée mondiale proposent leurs projets. C’est celui de Shih-Fu Peng, un jeune architecte inconnu, qui est choisi sur une idée simple : construire un énorme bâtiment face aux pyramides ==détruirait l’harmonie== du plateau de Gizeh, ==il faut donc== bâtir ==cinquante mètres en contrebas==.
+
+Ainsi ne verra-t-on jamais le musée au même niveau que les pyramides. En revanche, il sera toujours possible de voir celles-ci depuis des galeries et ses salles, dans ==un panorama inviolé==.
 
 **Question 25.** Pourquoi Shih-Fu Peng a-t-il été choisi pour construire le musée ?
 
@@ -1039,10 +1083,21 @@ That way, the museum will never be seen at the same level as the pyramids. Visit
 
 ## Test 32 · Q24 — Une journée portes ouvertes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une journée portes ouvertes](../../../static/study/images/ce/0b54f41c4bc93b9e9fb1.webp)
+Journée ==Portes Ouvertes== à Polytech Tours.
+
+Venez rencontrer les étudiants, enseignants et associations de Polytech Tours.
+
+Le samedi 12 février, de 9 h à 16 h
+Sans interruption
+
+→ Espaces d’information présents sur les trois sites de l’école.
+→ Présentation des études et des ==métiers d’ingénieur== par les responsables des spécialités ==sur chaque site==.
+→ Visites guidées des salles de travaux pratiques, des centres de documentation, des laboratoires de recherche et de langues.
+→ Démonstrations de ==projets réalisés dans nos cursus==.
+→ Présentation des associations étudiantes.
 
 **Question 24.** Quel est l’objectif de cette journée ?
 
@@ -1055,10 +1110,10 @@ That way, the museum will never be seen at the same level as the pyramids. Visit
 
 Come and meet the students, teachers and student societies at the school.
 
-Saturday, February 12, from 9 to 10 a.m., with no break.
+Saturday, February 12, from 9 a.m. to 4 p.m., with no break.
 
 → Information stands at all three of the school’s sites.
-→ On each site, the heads of the different specializations will introduce different paths and careers in engineering.
+→ On each site, the heads of the different specializations will introduce engineering courses and careers.
 → Guided tours of the practical teaching rooms, resource centres, research laboratories and language labs.
 → Demonstrations of projects completed as part of our programmes.
 → An introduction to the student societies.
@@ -1112,10 +1167,12 @@ Saturday, February 12, from 9 to 10 a.m., with no break.
 
 ## Test 32 · Q23 — Alain Gautier revient sur sa défaite
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Alain Gautier revient sur sa défaite](../../../static/study/images/ce/38c0e4752e055e3793b6.webp)
+Savoir opter pour la bonne route n’est pas tout. L’ultime clé pour gagner la course de la Route du Rhum, c’est ==la connaissance de soi== et tout particulièrement de ==ses rythmes de sommeil==. C’est un des aspects les plus méconnus de la voile de compétition. Mais c’est sur ==la faculté de récupération== que peut se jouer un podium.
+
+Ainsi, Alain Gautier reconnaît avoir perdu la dernière Route du Rhum parce qu’il n’a pas su, ==dès les premiers jours== de la course, gérer correctement ses phases de repos. « ==À la fin==, j’ai manqué de lucidité et j’ai commis des erreurs », avoue-t-il après sa défaite.
 
 **Question 23.** Quel conseil donne le journaliste pour remporter la course ?
 
@@ -1175,10 +1232,16 @@ Alain Gautier, for example, admits that he lost the last Route du Rhum because, 
 
 ## Test 32 · Q22 — Une lettre à Monsieur Lereux
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Une lettre à Monsieur Lereux](../../../static/study/images/ce/78fa94e232ff87984708.webp)
+Monsieur Lereux,
+
+J’ai l’honneur de vous informer que ==votre nom a été sélectionné== pour « Magasins en fête » !
+
+Dès à présent, rendez-vous dans votre magasin, ==un bulletin de participation== vous sera remis en caisse ==à partir de 25 euros d’achat== !
+
+C’est ==la dernière étape==, alors n’attendez plus, ==venez remplir ce bulletin== et gagnez un voyage de rêve, ou bien l’un de nos nombreux autres cadeaux !
 
 **Question 22.** Pourquoi Monsieur Lereux doit-il se rendre en magasin ?
 
@@ -1207,7 +1270,7 @@ This is the final stage, so don’t wait any longer. Come and fill in the form f
 | A | Pour bénéficier d’une promotion. | To take advantage of a special offer. |
 | B | Pour participer à la finale d’un jeu. | To take part in the final round of a competition. |
 | C | Pour recevoir un coupon de voyage. | To receive a travel voucher. |
-| D | Pour tenir un chèque cadeau. | To hold a gift voucher. |
+| D | Pour retirer un chèque cadeau. | To collect a gift voucher. |
 
 **Answer: B**
 
@@ -1244,10 +1307,14 @@ This is the final stage, so don’t wait any longer. Come and fill in the form f
 
 ## Test 32 · Q21 — Du roquefort autour du monde
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Du roquefort autour du monde](../../../static/study/images/ce/f5b7f1317022b711d81b.webp)
+Mathieu Lagouanère et Élodie Calas, deux journalistes, ont fait un tour du monde avec une idée originale : ==provoquer des rencontres en faisant goûter== le roquefort, un fromage traditionnel fabriqué dans leur région.
+
+« Le roquefort était ==simplement un moyen== de ==faire connaissance avec les habitants==. Ses principales caractéristiques, les taches de moisissure et l’odeur, ==peuvent faire réagir== », explique Mathieu.
+
+La société Roquefort leur a fourni les fromages. Ils ont raconté leurs aventures dans un blog de voyage.
 
 **Question 21.** Quel était l’objectif de Mathieu et Élodie ?
 
@@ -1310,10 +1377,12 @@ The Roquefort company supplied them with the cheese. They wrote about their adve
 
 ## Test 32 · Q20 — Une drôle de surprise dans le fromage
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une drôle de surprise dans le fromage](../../../static/study/images/ce/753544a80fb62c176d57.webp)
+==Plus de peur que de mal== pour ce petit garçon, près de Lorient, qui, dimanche soir, mangeait une part de fromage.
+
+« Papa, le fromage, il est dur !!! » Dimanche, Youenn, 4 ans, mange une portion individuelle de fromage dans la maison familiale. Ses parents, occupés dans la pièce d’à côté, ==l’entendent tousser==. « ==Comme s’il voulait vomir== », raconte Yann, son père. ==En fait==, l’enfant est en train de ==recracher==… ==un bout de plastique== qui aurait pu l’étouffer.
 
 **Question 20.** Qu’est-il arrivé à Youenn ?
 
@@ -1373,10 +1442,14 @@ A little boy near Lorient had more of a scare than an injury while eating a piec
 
 ## Test 32 · Q19 — Une annonce de la bibliothèque universitaire
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une annonce de la bibliothèque universitaire](../../../static/study/images/ce/df009c1c39f8bf616b82.webp)
+Le saviez-vous ?
+
+Une jambe cassée ? Une grosse fièvre ? Vous êtes ==dans l’incapacité de venir== à la bibliothèque universitaire. ==Si vous avez== une connexion internet efficace, vous pouvez ==choisir en ligne les ouvrages== qui vous intéressent et ==les recevoir chez vous== !
+
+Conditions et modalités sur www.buparisdescartes.fr
 
 **Question 19.** Que propose cette annonce ?
 
@@ -1437,10 +1510,14 @@ For terms and details, visit www.buparisdescartes.fr
 
 ## Test 32 · Q18 — Les écrans à la maison
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les écrans à la maison](../../../static/study/images/ce/e6027092468cf7098c03.webp)
+La télévision, les jeux vidéo, les ordinateurs ont envahi les foyers. Alors, certains parents craignent le risque d’addiction pour leurs enfants. Quel est ==le quota d’heures== quotidien devant les écrans à ne pas dépasser ?
+
+Pour les psychologues, ==le critère== à prendre en compte est celui de ==l’exclusivité==. Si les jeux vidéo et internet sont ==l’unique source== de relation et de distraction pour un adolescent, alors il faut s’inquiéter et agir.
+
+Réguler la consommation d’images, c’est le travail des parents qui doivent faire des écrans ==des objets d’échange familial et non un refuge individuel==.
 
 **Question 18.** Que devraient faire les parents concernant les jeux vidéo et internet ?
 
@@ -1465,7 +1542,7 @@ It’s up to parents to manage screen use. They should make screens something th
 | | Français | English |
 | --- | --- | --- |
 | A | Donner à ces activités une fonction éducative. | Give these activities an educational purpose. |
-| B | Faire de ces boîtiers des moments de partage. | Make using these devices a shared experience. |
+| B | Faire de ces loisirs des moments de partage. | Turn these pastimes into shared experiences. |
 | C | Fixer des plages horaires pour jouer en ligne. | Set time slots for playing online. |
 | D | S’informer auprès des professionnels de santé. | Seek advice from health professionals. |
 
@@ -1503,10 +1580,12 @@ It’s up to parents to manage screen use. They should make screens something th
 
 ## Test 32 · Q17 — Des gants pour les jours de grand froid
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Des gants pour les jours de grand froid](../../../static/study/images/ce/740283431c6d9a073cb3.webp)
+En hiver et à l’extérieur, pour piloter n’importe quel appareil à écran tactile, il faut ==enlever ses gants==, au risque d’attraper des engelures par les temps de grand froid.
+
+Plus de risque de se geler les mains désormais avec ce modèle de gants en chevreau doublé de soie. ==Les perforations au niveau de l’index== permettent ==un meilleur contact== avec l’écran tactile. On pourra être à la pointe de la technologie et de la mode. Mais être à la page a un prix, la paire de gants est plus chère que l’appareil à écran tactile : ==370 euros==.
 
 **Question 17.** Quelle est la particularité de ces gants ?
 
@@ -1566,10 +1645,12 @@ Now, with these silk-lined kidskin gloves, there’s no more risk of freezing yo
 
 ## Test 32 · Q16 — La promesse de Fibris
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La promesse de Fibris](../../../static/study/images/ce/35f05c2bb1318ff1eece.webp)
+==Bien se vêtir==, ce n’est pas seulement succomber au dernier cri de la mode, c’est également prendre conscience que les conditions de production du textile sont une menace pour notre écosystème. Saviez-vous par exemple que ==le coton== est très gourmand en pesticides ?
+
+==Chez Fibris==, vous ne trouverez que de la ==fibre naturelle==, ==sans adjonction de produits chimiques==, issue de cultures biologiques pour ==des habits== au confort incomparable.
 
 **Question 16.** Quel genre de produits vend la société Fibris ?
 
@@ -1629,10 +1710,12 @@ At Fibris you’ll find only natural fibres from organic crops, with no added ch
 
 ## Test 32 · Q15 — Après une longue pause sportive
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Après une longue pause sportive](../../../static/study/images/ce/eb80a98234513e12f39c.webp)
+Il faut savoir que toute personne qui n’a pas pratiqué d’activité physique pendant un certain temps doit accepter de ==repartir de zéro==. Même si ==la maîtrise du geste== peut revenir rapidement, le corps, lui, mettra plus de temps avant de pouvoir faire face aux efforts demandés… D’autant plus qu’entre-temps il aura vieilli.
+
+Une période d’environ trois mois, avec ==des entraînements réguliers et progressifs==, est indispensable ==dans un premier temps==. ==Ensuite==, le « nouveau sportif » pourra se lancer des défis pour améliorer ses performances.
 
 **Question 15.** Quel conseil donne l’auteur au « nouveau sportif » ?
 
@@ -1691,10 +1774,10 @@ A period of about three months of regular training, with the effort increasing g
 
 ## Test 32 · Q14 — La carte Scène+ à Paris
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La carte Scène+ à Paris](../../../static/study/images/ce/9517b2e3f8c3ae120ebc.webp)
+Après les cartes de cinéma illimitées, la carte Scène+ ! Paris est la première ville à tester cette formule : ==des places à tarifs réduits== à utiliser quand on veut, dans ==quarante théâtres== environ, ==pour aller voir plus de 150 pièces==. On achète la carte, valable ==un mois ou un semestre== et on peut aller dans les petites scènes de théâtre parisiennes qui accueillent surtout ==des comédies populaires== plutôt que des pièces classiques.
 
 **Question 14.** Que peut-on faire avec la carte Scène+ ?
 
@@ -1753,10 +1836,20 @@ After unlimited cinema passes, here comes the Scène+ card! Paris is the first c
 
 ## Test 32 · Q13 — La candidature de Sélim Néri
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![La candidature de Sélim Néri](../../../static/study/images/ce/22b4651baede86563070.webp)
+Monsieur,
+
+==Titulaire d’une licence== en informatique de l’université du Maroc, ==je souhaiterais poursuivre== un cursus à Paris XII dans le cadre d’==un master 1== d’informatique.
+
+==Intégrer votre université== devrait me permettre d’atteindre le niveau d’expertise que je souhaite acquérir dans un métier qui est pour moi une vraie passion.
+
+Vous trouverez, ci-joint, ==mon dossier de candidature== complet.
+
+En espérant que ma candidature saura retenir votre attention, je vous prie de croire, Monsieur, à l’expression de ma salutation distinguée.
+
+Sélim Néri
 
 **Question 13.** Qui est Sélim Néri ?
 
@@ -1827,10 +1920,14 @@ Sélim Néri
 
 ## Test 32 · Q12 — Le plaisir du ski lent
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le plaisir du ski lent](../../../static/study/images/ce/f432132ff235a00f9f72.webp)
+Le « ski lent » privilégie le plaisir.
+
+Le plaisir du ski, ce n’est ==plus seulement la vitesse== et la performance. Certains skieurs cherchent avant tout à ==prendre leur temps==, à vivre ==une nouvelle expérience== : le ski lent répond à ces souhaits.
+
+Ainsi, des stations proposent des ==zones tranquilles==, où la vitesse est interdite. On descend ==sans se presser==, on soigne son style, ==sans nécessairement être débutant==. Une discipline qui séduit et qui demande peu d’entraînement.
 
 **Question 12.** Que propose-t-on aux skieurs dans ce texte ?
 
@@ -1894,10 +1991,10 @@ Some resorts now offer quiet areas where speeding is forbidden. You ski down wit
 
 ## Test 32 · Q11 — Une offre pour les voyageurs
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une offre pour les voyageurs](../../../static/study/images/ce/5d9929844bdcfaa91e5a.webp)
+Un voyage à prix raisonnable en ==train de nuit==, en ==couchettes 6 places==. De centre-ville à centre-ville, ==vous arrivez plus tôt==, vos fins de semaine durent plus longtemps. Boissons chaudes et gâteaux vous sont offerts ==au réveil==.
 
 **Question 11.** Le présent message propose…
 
@@ -1954,10 +2051,14 @@ An affordable journey by night train in a six-berth compartment. Travelling from
 
 ## Test 32 · Q10 — La réunion du samedi
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![La réunion du samedi](../../../static/study/images/ce/0942ab5ce4461ca3444c.webp)
+==Chers collègues==,
+
+Nous vous informons que ==la réunion parents-professeurs== des classes de seconde prévue pour ce samedi est reportée au samedi prochain à midi. ==Votre présence est obligatoire==.
+
+==La direction du lycée==
 
 **Question 10.** À qui est adressé ce message ?
 
@@ -2020,10 +2121,14 @@ The high school administration
 
 ## Test 32 · Q9 — L’ordre du jour du mercredi 12
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![L’ordre du jour du mercredi 12](../../../static/study/images/ce/2fe98b3492510b609c68.webp)
+Objet : ==réunion de service==
+
+Notre prochaine ==réunion de service== aura lieu mercredi 12 octobre à 13 h en salle 3. ==Nous discuterons== des nouveaux produits et ==de l’organisation de la fête== pour le ==départ à la retraite== de Mme Fournival.
+
+E. Frachon.
 
 **Question 9.** Que va-t-il se passer le mercredi 12 ?
 
@@ -2083,10 +2188,12 @@ E. Frachon
 
 ## Test 32 · Q8 — La cuisine de Jean-Émile
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![La cuisine de Jean-Émile](../../../static/study/images/ce/5340180e4b2d3c716ae5.webp)
+La cuisine de Jean-Émile
+
+Jean-Émile Nodier, ==chef depuis 10 ans==, propose : ==DES COURS DE CUISINE À DOMICILE== pour ==une à quatre personnes==. ==Apprenez à cuisiner== des recettes de qualité.
 
 **Question 8.** Qu’est-ce que cette annonce propose ?
 
@@ -2145,10 +2252,12 @@ Jean-Émile Nodier, a chef for ten years, offers COOKING LESSONS IN YOUR HOME fo
 
 ## Test 32 · Q7 — Une soirée irlandaise avec l’association des Bretons
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une soirée irlandaise avec l’association des Bretons](../../../static/study/images/ce/d41516c9bf0b5b043206.webp)
+L’association des Bretons ==vous offre== une « ==Soirée musicale irlandaise== », vendredi 10 novembre à 20 h 30.
+
+==À la fin du spectacle==, ==une vente de boissons== sera organisée et vous pourrez ==goûter== des spécialités d’Irlande.
 
 **Question 7.** Qu’est-ce que propose cette association ?
 
@@ -2208,10 +2317,14 @@ At the end of the show, drinks will be on sale and you’ll be able to sample Ir
 
 ## Test 32 · Q6 — Un mot de la directrice aux parents
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un mot de la directrice aux parents](../../../static/study/images/ce/a6d5409571ebed7a2675.webp)
+Chers parents,
+
+La fête annuelle de notre école se déroulera cette année le samedi 12 juin. Pour que cette journée soit réussie, nous faisons une fois encore ==appel à votre participation==. Nous avons ==besoin d’adultes== pour ==animer les stands== et ==surveiller les jeux==. Faites-nous part de ==vos disponibilités==.
+
+La directrice
 
 **Question 6.** Que demande la directrice de l’école ?
 
@@ -2248,7 +2361,7 @@ The principal
 
 **C.** The tasks are already chosen. *Faites-nous part de vos disponibilités* asks when parents are free, not what activities they suggest.
 
-**D.** The school needs adults to run stalls and watch over the games. The principal asks parents to say when they can help. **She’s looking for people willing to give their time: volunteers.**
+**D.** The school needs adults to *animer les stands* and *surveiller les jeux*. Asking parents for *vos disponibilités*, the times they can help, means **the school is looking for volunteers**.
 
 </details>
 
@@ -2272,10 +2385,16 @@ The principal
 
 ## Test 32 · Q5 — Un mot de Ludovic à Antoine
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un mot de Ludovic à Antoine](../../../static/study/images/ce/bb60f2377364dc4a8950.webp)
+Antoine,
+
+S’il te plaît, ==viens dans mon bureau après la réunion==.
+
+Merci,
+
+Ludovic
 
 **Question 5.** Que doit faire Antoine ?
 
@@ -2337,10 +2456,10 @@ Ludovic
 
 ## Test 32 · Q4 — Un rappel pour Karim
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un rappel pour Karim](../../../static/study/images/ce/2dcec9a5ab6d23c5d47e.webp)
+Karim, ==pense à appeler ta sœur== pour ==avoir de ses nouvelles==.
 
 **Question 4.** Que doit faire Karim ?
 
@@ -2395,10 +2514,18 @@ Karim, remember to call your sister to see how she’s doing.
 
 ## Test 32 · Q3 — La réponse du service clientèle
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![La réponse du service clientèle](../../../static/study/images/ce/5967ee72917f2f60ea6f.webp)
+Madame,
+
+==Suite à votre courrier du 17 juin dernier==, ==je vous envoie le catalogue de nos produits==.
+
+Très cordialement,
+
+Sophie Leloux
+
+Service clientèle
 
 **Question 3.** Pourquoi est-ce que Sophie Leloux écrit cette lettre ?
 
@@ -2463,10 +2590,14 @@ Customer Service
 
 ## Test 32 · Q2 — La Table, le restaurant d’entreprise
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![La Table, le restaurant d’entreprise](../../../static/study/images/ce/a4fb2379c3d51e3e7898.webp)
+La Table « votre ==restaurant d’entreprise== »
+
+OUVERT DU LUNDI AU VENDREDI
+==SERVICE DE 12 H À 14 H==
+FERMETURE : SAMEDI/DIMANCHE
 
 **Question 2.** Que peut-on faire dans ce lieu ?
 
@@ -2526,10 +2657,12 @@ CLOSED: SATURDAY AND SUNDAY
 
 ## Test 32 · Q1 — Les horaires du service consulaire
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Les horaires du service consulaire](../../../static/study/images/ce/9b4da1f03196c98ded16.webp)
+Heures d’ouverture du service consulaire :
+
+Le service consulaire est ==ouvert au public== les lundis, mercredis et jeudis de 8 h à 14 h et ==les mardis et vendredis de 14 h 30 à 18 h==.
 
 **Question 1.** Quand le service est-il fermé au public ?
 

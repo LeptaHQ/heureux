@@ -61,10 +61,12 @@ Read Q29, Q31 and Q33 with “change without throwing everything away” in mind
 
 ## Test 30 · Q39 — Paul Éluard vu par de jeunes cinéastes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Paul Éluard vu par de jeunes cinéastes](../../../static/study/images/ce/10e4e6dd1594f85bd1f7.webp)
+==Treize jeunes cinéastes==, achevant leur formation dans les plus prestigieuses écoles d’animation, ont planché sur ==quelques vers de Paul Éluard==, livrant ==leur vision originale== de son univers poétique.
+
+S’inscrivant ==dans la suite des programmes== de courts-métrages dédiés à Prévert et Apollinaire, ==ce nouveau florilège== de la série « En sortant de l’école » ==met en lumière l’œuvre== d’un « apparenté surréaliste » dont la notoriété est souvent, hélas, réduite au seul – et incontournable – poème « ==Liberté== »… ==Sa délicatesse==, en amour comme en fantaisie, s’avère un combustible merveilleux pour de jeunes cinéastes.
 
 **Question 39.** Selon cette critique, quel est l’apport de ce dernier ensemble de courts-métrages ?
 
@@ -128,10 +130,12 @@ Following programmes of short films devoted to Prévert and Apollinaire, this ne
 
 ## Test 30 · Q38 — Une place en crèche pour retrouver un emploi
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une place en crèche pour retrouver un emploi](../../../static/study/images/ce/47c6e42bb4305d23461e.webp)
+Mara Maudet, à son arrivée en France, constate que la politique d’insertion des foyers démunis et celle dédiée à la petite enfance sont déconnectées l’une de l’autre. Pour cette Brésilienne, « ==un parent sans emploi== doit être ==prioritaire== pour obtenir une place en crèche ». Tout le contraire des critères actuels.
+
+Elle crée alors l’IEPC (Institut d’éducation et des pratiques citoyennes) et constitue un réseau de crèches associatives dont le principe est qu’==en échange d’une place== pour son enfant sur une plage horaire de 13 heures, le parent célibataire — le plus souvent des mères — ==s’engage à trouver un emploi dans les mois suivants==. Il bénéficie alors, dans les locaux de la crèche, d’==un accompagnement professionnel personnalisé==.
 
 **Question 38.** Quel est l’objectif de l’IEPC ?
 
@@ -196,10 +200,14 @@ She sets up the IEPC (Institute for Education and Civic Practices) and builds a 
 
 ## Test 30 · Q37 — Le projet de l’université de Nantes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le projet de l’université de Nantes](../../../static/study/images/ce/4cb93c62c91c2dd6a24f.webp)
+L’avenir est dans la formation de la jeunesse, dans l’innovation, dans la recherche. Pour prendre pleinement ses responsabilités, l’université de Nantes propose un nouveau modèle universitaire en France, décloisonné, qui rassemble les acteurs de l’enseignement supérieur et de la recherche (grandes écoles, organismes de recherche, centre hospitalier universitaire...).
+
+Ce nouveau modèle remet au centre des préoccupations la question de ==l’accès== à un enseignement supérieur qualitatif ==pour le plus grand nombre==. Il a l’ambition de créer les conditions de réussite et d’épanouissement pour ==tous ses étudiants== et de permettre des innovations majeures.
+
+Au travers de ce projet de nouvelle université, le président et son équipe défendent une vision innovante et proposent un nouveau modèle qui conjugue exigence et main tendue, ==excellence et lien social==.
 
 **Question 37.** Quel est l’objectif de cette université ?
 
@@ -261,10 +269,12 @@ Through this new university project, the president and his team champion an inno
 
 ## Test 30 · Q36 — Écouter Françoise Hardy avec attention
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Écouter Françoise Hardy avec attention](../../../static/study/images/ce/b1657fb070d1767d318b.webp)
+Un vingt-sixième album de Françoise Hardy, « La pluie sans parapluie », est forcément un événement. On sait que le public qui achète encore des disques passe volontiers à la caisse, pour montrer sa fidélité, ou simplement son envie de vibrer avec cette voix unique et si familière, avec laquelle elle semble d’ailleurs plus en confiance que jamais. Elle module, appuie, interprète, joue avec souplesse de son phrasé, alors que les aficionados se contenteraient juste de ce grain unique et révéré.
+
+C’est un album pour ==ceux qui ont le temps==, qui ne consomment pas la musique en tant qu’application sonore de la vie actuelle. ==Il faut se retrancher== pour ==en saisir la saveur== et la goûter. Un disque comme autrefois, avec ==un son soigné et de l’émotion==. Mais surtout ==une élégance== comme on n’en fait plus.
 
 **Question 36.** Selon le journaliste, quel type de public pourrait s’intéresser au dernier album de F. Hardy ?
 
@@ -325,10 +335,10 @@ This is an album for people who take their time, who do not consume music merely
 
 ## Test 30 · Q35 — La semaine de quatre jours à l’école
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La semaine de quatre jours à l’école](../../../static/study/images/ce/6f1e7519eda3935c2186.webp)
+Très controversée, la semaine de quatre jours à l’école est dénoncée dans un rapport parlementaire. Les députés proposent de revenir à la semaine de quatre journées et demie et de réduire la période des vacances estivales. La mission parlementaire livre des conclusions sévères à l’encontre du rythme scolaire actuel, qui serait « aberrant » et « délirant » pour les écoliers. Selon un député, on peut dire, a posteriori, que c’est une erreur, « ==on a privilégié le rythme des parents et des enseignants au détriment de celui des enfants== », dit-il. En France, la scolarisation annuelle est de 144 jours, contre une moyenne de 180 pour les pays développés. « Il faut lisser le temps scolaire », estime une experte.
 
 **Question 35.** Que reprochent les députés à la semaine de quatre jours ?
 
@@ -350,7 +360,7 @@ The four-day school week, which is highly controversial, is criticized in a parl
 | --- | --- | --- |
 | A | De laisser trop de temps à l’oisiveté. | It leaves too much time for idleness. |
 | B | De s’écarter du modèle éducatif légal. | It departs from the legal educational model. |
-| C | De satisfaire avant tous les adultes. | It primarily suits adults. |
+| C | De satisfaire avant tout les adultes. | It primarily suits adults. |
 | D | D’être à l’origine de l’échec scolaire. | It causes academic failure. |
 
 **Answer: C**
@@ -359,7 +369,7 @@ The four-day school week, which is highly controversial, is criticized in a parl
 
 **B.** This assumes a legal requirement. The figure of 180 days is an international average, not a law France is said to violate.
 
-**C.** The MP’s quoted criticism is that the schedule **prioritized parents’ and teachers’ rhythms “at the expense of” children**. That directly supports C.
+**C.** *On a privilégié* tells you whose needs came first: the parents’ and teachers’. *Au détriment de celui des enfants* means the children’s rhythm suffered as a result. **The criticism is that the timetable suits adults first.**
 
 **D.** This turns criticism of the timetable into a causal claim about school failure. The report cites no such effect on achievement.
 
@@ -386,10 +396,13 @@ The four-day school week, which is highly controversial, is criticized in a parl
 
 ## Test 30 · Q34 — Une intrigue sans surprise
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une intrigue sans surprise](../../../static/study/images/ce/affcffdaf721f765d4b0.webp)
+« Le fait du roi »
+Un roman d’A. Thonon
+
+C’est l’histoire d’un homme qui prend l’identité d’un autre, mort, en se glissant dans sa peau, dans sa vie, dans sa maison… Rien ne sert de ==raconter l’intrigue== de ce roman tant elle est ==simple et sans surprise==. L’écriture de l’auteur reste ==cependant== toujours aussi ==piquante et agréable== à lire. Le héros principal, quant à lui, est dépeint avec ==une certaine profondeur==.
 
 **Question 34.** Sur quel point porte la critique négative faite à ce livre ?
 
@@ -450,10 +463,12 @@ This is the story of a man who takes on the identity of another man, now dead, s
 
 ## Test 30 · Q33 — Comprendre les régularités de l’orthographe
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Comprendre les régularités de l’orthographe](../../../static/study/images/ce/5807e5075d85badfdedf.webp)
+Les anomalies ne doivent pas masquer le degré de cohérence qui fonde le code graphique. S’il y a plusieurs graphies pour un même son, ==leur distribution n’est pas aléatoire== : le choix est souvent corrélé à des critères de position ou à des correspondances morphologiques. Les lettres muettes, à l’occasion, soulignent les flexions ou les dérivations. ==Certaines== consonnes doubles sont clairement interprétables. De plus, ==certaines== graphies étymologiques ne sont pas dépourvues de toute signification. Et bien d’autres observations iraient dans le même sens.
+
+Dès lors, pourquoi renoncer à enseigner ==ce noyau intelligible== de notre écriture ? L’orthographe, dans ses fondements, peut faire l’objet d’==un apprentissage raisonné==. Une pédagogie ==fondée sur la réflexion== est plus valorisante qu’une acquisition basée sur le « par cœur » et la répétition, en même temps qu’elle assure des connaissances plus solides. En outre, elle permet de mieux cerner, par contraste, les zones d’ombre et les bizarreries : la perception des exceptions sera d’autant plus aisée qu’on aura pris conscience ==des régularités==.
 
 **Question 33.** Que pense l’auteur de l’orthographe française ?
 
@@ -515,10 +530,12 @@ Why, then, give up teaching this understandable core of our writing system? The 
 
 ## Test 30 · Q32 — Apprendre un usage responsable des réseaux sociaux
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Apprendre un usage responsable des réseaux sociaux](../../../static/study/images/ce/0144140c6144cfec5f87.webp)
+Facebook et Twitter sont omniprésents au collège.
+
+Nous pourrions détourner les yeux en prétendant qu’ils n’ont rien à voir avec les compétences et savoirs acquis à l’école. Mais ces messageries instantanées doivent être prises au sérieux par les enseignants, au sens où elles ne sont ==pas une mode mais un mode de communication== qui conditionne ==les relations sociales==. Les réseaux sociaux appartiennent déjà à la cité et seront partie prenante de notre vie demain. Ainsi, des pétitions se signent sur Internet, les renseignements sur autrui se prennent aussi sur la Toile. Il s’agit alors pour l’enseignant d’apprendre aux jeunes ==des comportements responsables dans l’usage des modes de communication== tels que Facebook et autres Twitter.
 
 **Question 32.** Que pense l’auteur des réseaux sociaux ?
 
@@ -578,12 +595,14 @@ We could look away and pretend they have nothing to do with the knowledge and sk
 
 ## Test 30 · Q31 — Laisser respirer la langue française
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Laisser respirer la langue française](../../../static/study/images/ce/1906cb55015e950bb607.webp)
+La langue française n’a pas besoin de se défendre. Elle a surtout besoin de ==se détendre==. Aimons-la et laissons-la flâner, ==adopter des mots d’argot ou étrangers==. Laissons-la respirer et s’inspirer comme elle veut. Avec elle, essayons juste d’être… cool !
 
-**Question 31.** Selon ce journaliste, comment la langue française pourrait-elle évolue ?
+En utilisant ce mot, j’imagine déjà l’indignation de ceux qui considèrent l’anglais comme un adversaire. Pour nous, la langue anglaise est peut-être ==une rivale==, mais sûrement ==pas une ennemie==. Elle nous a emprunté nos « rendez-vous », notre « savoir-faire », « déshabillé », « bureau de change », « maître d’hôtel ». Il n’y a ==aucune contradiction== entre, d’une part, encourager la pratique de l’anglais et, d’autre part, adopter une stratégie volontariste en faveur de la francophonie.
+
+**Question 31.** Selon ce journaliste, comment la langue française pourrait-elle évoluer ?
 
 </details>
 
@@ -642,10 +661,12 @@ Using that word, I can already imagine the indignation of people who see English
 
 ## Test 30 · Q30 — L’amour à la retraite au théâtre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’amour à la retraite au théâtre](../../../static/study/images/ce/08e21becb3427316dd65.webp)
+==L’amour à la retraite== au théâtre du Splendide
+
+Claire Nadeau, très drôle, et Gérard Rinaldi, très inattendu dans le rôle d’==un petit retraité== maltraité par sa femme, jouent « Après l’amour ». Cette comédie, créée il y a dix ans, est reprise au Splendide. L’auteur met en scène ==un couple de petites gens== qui sont passés à côté de belles choses. ==Leur amour est à la retraite==. Le paradoxe, c’est qu’on rit beaucoup des mésaventures de Jeanne et Henri dans ==cette comédie grinçante==.
 
 **Question 30.** Quel est le sujet de la pièce ?
 
@@ -705,10 +726,12 @@ Claire Nadeau, who is very funny, and Gérard Rinaldi, surprisingly cast as an u
 
 ## Test 30 · Q29 — Une autre voie pour l’agriculture
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une autre voie pour l’agriculture](../../../static/study/images/ce/b603aef14e42ec44c639.webp)
+Deux mondes s’affrontent : ceux de l’ancienne agriculture et de la nouvelle. Le productivisme soutenu par la chimie a fait progresser comme jamais ==les rendements agricoles==, nourri la planète et abaissé le prix des denrées. ==Mais il a fait son temps==. Les tenants du passé, dont on peut comprendre les motivations, tant les agriculteurs travaillent sous la pression éreintante de la compétitivité, soutiennent qu’il n’existe pas d’autre solution.
+
+==Notre enquête montre le contraire== : ==l’alliance de la technologie et de l’écologie== pour remplacer des substances nocives par ==une panoplie de techniques inédites== offre ==une alternative originale==, crédible et soutenable à la dispersion incontrôlée de composants chimiques nuisibles à tous. C’est la voie de la sagesse autant que de la modernité.
 
 **Question 29.** Que défend le journaliste ?
 
@@ -769,10 +792,12 @@ Our investigation shows the opposite: combining technology and ecology to replac
 
 ## Test 30 · Q28 — Le succès de l’huile de palme
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le succès de l’huile de palme](../../../static/study/images/ce/06f73e7c1ab0aca1ffa9.webp)
+L’huile de palme est l’huile la plus produite au monde. ==Un tiers== de nos produits de consommation courante en contiennent. Or, on lui reproche beaucoup de choses. Elle serait responsable du cholestérol.
+
+Autre problème, environnemental cette fois : ==la culture du palmier à huile étant très rentable==, ==les surfaces de plantation ne cessent d’augmenter==, souvent en lieu et place des forêts. Il existe pourtant d’autres huiles qui peuvent la remplacer, mais c’est une solution ==plus onéreuse pour les industriels== du secteur agro-alimentaire.
 
 **Question 28.** Pourquoi l’huile de palme est-elle produite massivement ?
 
@@ -833,10 +858,14 @@ Then there’s an environmental problem: growing oil palms is so profitable that
 
 ## Test 30 · Q27 — La Renaissance en hiver
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La Renaissance en hiver](../../../static/study/images/ce/55b136a3ac048b27ee93.webp)
+Renaissance : un mot porteur de sens à de nombreux égards
+
+Historiquement, elle symbolise le passage vers une nouvelle ère, créatrice, effervescente. ==Un retour aux sources== et des artistes humanistes nourris par l’idée de temps nouveaux faits d’espoir et de confiance en l’homme. Ces multiples lectures ont été source d’inspiration pour ==la nouvelle collection==. C’est aussi l’énergie nouvelle, un regain de vitalité.
+
+Avec ==une ligne plus urbaine==, hommes et femmes trouveront dans ==des coupes près du corps== aux ==couleurs toniques des tenues== à leurs mesures pour ==affronter l’hiver== avec sourire et imagination.
 
 **Question 27.** D’où est tiré ce texte ?
 
@@ -899,10 +928,14 @@ With a more urban look, this line offers men and women close-fitting cuts and li
 
 ## Test 30 · Q26 — Ludovic défend son métier de charcutier
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ludovic défend son métier de charcutier](../../../static/study/images/ce/163710b43db614dfcf5c.webp)
+Il veut ==réhabiliter== la charcuterie.
+
+Le métier, bien sûr, mais aussi le produit. « ==On s’imagine== un gros bonhomme avec un tablier taché de sang travaillant dans le froid, ==ironise Ludovic==. ==C’est tout le contraire== ! On travaille avec des matières nobles, dans des labos modernes. ==On s’éclate== en cuisinant, on ne s’ennuie jamais. Quand elle est naturelle, la charcuterie est un excellent aliment, les nutritionnistes ==devraient== faire preuve de discernement. »
+
+Autre obsession de ce puriste : la frontière des métiers. « Comment peut-on se prétendre à la fois boucher, charcutier et traiteur ? C’est ==un non-sens== ! »
 
 **Question 26.** Quel message cet homme veut-il transmettre ?
 
@@ -965,10 +998,12 @@ Another of this purist’s preoccupations is the distinction between trades. “
 
 ## Test 30 · Q25 — Contribuer à Au cœur de l’histoire
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Contribuer à Au cœur de l’histoire](../../../static/study/images/ce/e661280e2c2ddd313546.webp)
+Au cœur de l’histoire
+
+Revisiter l’histoire de France à la lumière de la société contemporaine, c’est le concept du nouveau magazine proposé par la chaîne de télévision France 5. Les citoyens sont invités à interagir avec la présentatrice et ses invités en communiquant ==leurs propres témoignages et documents==. L’émission se décline en deux temps, avec un documentaire suivi d’un débat en public entre témoins anonymes et acteurs de l’Histoire. Ce débat est ==construit en amont== grâce à des récits d’internautes ==sur le site de l’émission==. Tous ceux qui le souhaitent peuvent ==poster sur la Toile== vidéos, photos et anecdotes personnelles afin de croiser la petite et la grande Histoire.
 
 **Question 25.** De quelle façon peut-on contribuer à cette nouvelle émission ?
 
@@ -1028,10 +1063,10 @@ Looking back at French history in the light of contemporary society is the idea 
 
 ## Test 30 · Q24 — Le déclin des insectes volants
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le déclin des insectes volants](../../../static/study/images/ce/6fe849e28ccd2179ced1.webp)
+La population d’insectes volants, essentiels aux écosystèmes, a diminué de plus de 75 % en près de trente ans en Allemagne ==sans que les scientifiques== ne parviennent à en déterminer la cause ==avec certitude==. Les chercheurs, qui ont mené leur étude dans des zones protégées en Allemagne depuis 1989, ==suspectent les pesticides agricoles== d’être responsables de ce phénomène préoccupant. Selon leurs conclusions publiées dans la revue Plos One, ce fort déclin a été observé ==quels que soient les changements météorologiques==, le type d’exploitation des sols ou les caractéristiques de l’habitat.
 
 **Question 24.** À quoi serait due la baisse du nombre d’insectes ?
 
@@ -1089,10 +1124,10 @@ The population of flying insects, which are essential to ecosystems, has fallen 
 
 ## Test 30 · Q23 — Une technique pour éclaircir l’iris
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une technique pour éclaircir l’iris](../../../static/study/images/ce/5b8651a204b9c8a2accc.webp)
+Il est désormais possible de modifier la couleur des yeux. Une technique laser, expérimentée en laboratoire, ==détruit à vie les pigments de l’iris== pour l’éclaircir. La séance se déroule ==dans le cabinet du spécialiste== et en ==20 secondes==, les yeux du patient passent d’une couleur à l’autre. Mais, comme le laser décolore l’iris, ==seuls les yeux marron== peuvent espérer passer à une couleur plus claire.
 
 **Question 23.** Qu’apprend-on sur cette technique laser ?
 
@@ -1150,10 +1185,10 @@ It is now possible to change eye colour. A laser technique tested in a laborator
 
 ## Test 30 · Q22 — Une très grande salle de jeux en réseau
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une très grande salle de jeux en réseau](../../../static/study/images/ce/97804e9f2c1fe721dc67.webp)
+Près de ==500 écrans== alignés sur ==deux étages== et ==1 200 m²== : ==la plus grande salle de jeux vidéo en réseau d’Europe== a ouvert ses portes au public à Paris. Baignée dans une ambiance bleu métal et noire, cette salle de jeux a l’ambition de devenir à la fois un « stade numérique » où les professionnels et amateurs de jeux vidéo pourront s’affronter à l’occasion de joutes virtuelles et une « école de jeux » pour les débutants. ==Une quinzaine d’animateurs== sont constamment présents dans la salle pour guider et initier les joueurs et animer des tournois.
 
 **Question 22.** En quoi cette salle de jeux est-elle un événement ?
 
@@ -1211,10 +1246,13 @@ Nearly 500 screens across two floors and 1,200 square metres: Europe’s largest
 
 ## Test 30 · Q21 — ADEM recrute des télévendeurs confirmés
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![ADEM recrute des télévendeurs confirmés](../../../static/study/images/ce/8cdb596cf2436b30ea96.webp)
+VOUS CHERCHEZ UN ==CONTRAT À DURÉE INDÉTERMINÉE== AVEC UN ==SALAIRE MOTIVANT ET FIXE== ?
+
+Dans le cadre du lancement d’une cellule de télévente, la société ADEM recrute ==12 télévendeurs confirmés==. Si vous êtes un commercial, si vous êtes ==dynamique et motivé==, contactez-nous :
+recrutement@ademtel.fr
 
 **Question 21.** La société ADEM recherche des télévendeurs…
 
@@ -1275,10 +1313,14 @@ recrutement@ademtel.fr
 
 ## Test 30 · Q20 — Du roquefort autour du monde
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Du roquefort autour du monde](../../../static/study/images/ce/f5b7f1317022b711d81b.webp)
+Mathieu Lagouanère et Élodie Calas, deux journalistes, ont fait un tour du monde avec une idée originale : ==provoquer des rencontres en faisant goûter== le roquefort, un fromage traditionnel fabriqué dans leur région.
+
+« Le roquefort était ==simplement un moyen== de ==faire connaissance avec les habitants==. Ses principales caractéristiques, les taches de moisissure et l’odeur, ==peuvent faire réagir== », explique Mathieu.
+
+La société Roquefort leur a fourni les fromages. Ils ont raconté leurs aventures dans un blog de voyage.
 
 **Question 20.** Quel était l’objectif de Mathieu et Élodie ?
 
@@ -1341,10 +1383,14 @@ The Roquefort company supplied them with the cheese. They wrote about their adve
 
 ## Test 30 · Q19 — Une annonce à l’origine de Dora Bruder
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une annonce à l’origine de Dora Bruder](../../../static/study/images/ce/beb49359bc35f93c576a.webp)
+Dora Bruder, publié en 1997, est considéré comme l’un des meilleurs romans de Patrick Modiano. L’écrivain aime fouiller l’histoire de la capitale et fréquente de nombreuses bibliothèques. Un jour, ==il tombe sur une annonce== parue le 31 décembre 1941 ==dans Paris-soir== :
+
+« ==On recherche une jeune fille==, Dora Bruder, 15 ans, 1 m 55, visage ovale, yeux gris marron, manteau sport gris. Adresser toute indication à M. et Mme Bruder, 41, boulevard Ornano, Paris. »
+
+==Modiano va alors== s’attacher à lever le mystère de cette disparition en entraînant le lecteur dans les rues du 18e arrondissement.
 
 **Question 19.** Que fait le journaliste dans cet extrait ?
 
@@ -1405,10 +1451,12 @@ Modiano then sets out to solve the mystery of her disappearance, taking the read
 
 ## Test 30 · Q18 — Un Paris méconnu à découvrir ensemble
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un Paris méconnu à découvrir ensemble](../../../static/study/images/ce/8555d3d6bb39d2091ec6.webp)
+==Partez à la découverte== d’==un Paris méconnu==, celui des ==passages secrets==, des ==curiosités historiques==, des panoramas étonnants, et même des beautés naturelles en pleine ville. Redressez le dos, levez la tête, admirez le ciel, les toits et l’horizon !
+
+Petits et grands, femmes et hommes, sportifs et paresseux, bébés en poussette, handicapés en fauteuil… venez nous rejoindre ! ==Vous êtes tous invités== ce dimanche à une matinée en famille, entre amis, ou même seuls aux côtés d’inconnus qui ne demandent qu’à faire connaissance. ==Rendez-vous place de la Bastille== à 7 h 30 min.
 
 **Question 18.** Quel événement est annoncé ?
 
@@ -1468,10 +1516,12 @@ Young and old, women and men, sporty people and those who prefer taking it easy,
 
 ## Test 30 · Q17 — Un coup de cœur pour Le Dirigeable
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un coup de cœur pour Le Dirigeable](../../../static/study/images/ce/9a1a6a8c89298941f608.webp)
+==Coup de cœur==
+
+LE DIRIGEABLE : La carte varie mais ==la qualité et le raffinement== des plats se maintiennent. Les sauces sont ==merveilleusement travaillées==, les produits de qualité, et les nappes toujours impeccablement blanches. C’est très étonnant de trouver une table ==si délicieuse== dans un quartier aussi éloigné du centre-ville ; malgré cela, la réservation pour le soir est à conseiller. ==Y aller et y retourner==, même en jeans et baskets.
 
 **Question 17.** Ce guide présente une critique…
 
@@ -1530,10 +1580,12 @@ LE DIRIGEABLE: The menu changes, but the quality and sophistication of the dishe
 
 ## Test 30 · Q16 — Des gants pour utiliser un écran tactile
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Des gants pour utiliser un écran tactile](../../../static/study/images/ce/212ced1bb59992845ac9.webp)
+En hiver et à l’extérieur, pour piloter n’importe quel appareil à écran tactile, il faut ==enlever ses gants==, au risque d’attraper des engelures par les temps de grand froid. Plus de risque de ==se geler les mains== désormais avec ce modèle de gants en chevreau doublé de soie. ==Les perforations au niveau de l’index== permettent ==un meilleur contact avec l’écran tactile==.
+
+On pourra être à la pointe de la technologie et de la mode. Mais être à la page a un prix : la paire de gants est plus chère que l’appareil à écran tactile, ==370 euros==.
 
 **Question 16.** Quelle est la particularité de ces gants ?
 
@@ -1593,10 +1645,12 @@ You can stay at the cutting edge of both technology and fashion. But keeping up 
 
 ## Test 30 · Q15 — Partir à l’étranger pour trouver un emploi
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Partir à l’étranger pour trouver un emploi](../../../static/study/images/ce/65e2305a2e36da6f3e99.webp)
+« Avec un master commerce en poche, je ne pensais pas qu’il serait à ce point difficile de trouver ==mon premier emploi==. Et pourtant. Quel chemin semé d’embûches ! Tout le monde me disait : “Ne t’inquiète pas, dans deux ou trois mois tu auras trouvé !” ==Sept mois plus tard==, ==toujours rien en vue==. À 26 ans, je me retrouve sans emploi, toujours chez mes parents. L’avenir ? Je le vois ailleurs, je prépare activement ==mon départ pour l’Angleterre==. »
+
+Amandine n’est pas une exception chez les jeunes. Les diplômes ne suffisent plus à assurer une situation stable en France et beaucoup de jeunes décident de ==partir à l’étranger pour obtenir un emploi==.
 
 **Question 15.** De quoi est-il question dans cet article ?
 
@@ -1655,10 +1709,10 @@ Amandine’s experience is not unusual among young people. Qualifications no lon
 
 ## Test 30 · Q14 — Des jumelles réunies en Suède
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des jumelles réunies en Suède](../../../static/study/images/ce/e8438a12a148f037fbcd.webp)
+==Adoptées séparément== à la naissance, des jumelles indonésiennes se sont retrouvées 29 ans plus tard ==en Suède==. Elles habitaient ==à 40 km l’une de l’autre== mais ne le savaient pas. Leurs parents adoptifs avaient été informés de leur lien de parenté mais avaient arrêté leurs recherches. C’est un message posté sur Facebook par l’une des jumelles qui a permis leur rencontre. Elles sont ==l’une et l’autre enseignantes== !
 
 **Question 14.** Qu’est-ce que ces jumelles ont en commun ?
 
@@ -1689,7 +1743,7 @@ Adopted separately at birth, Indonesian twin sisters found each other 29 years l
 
 **B.** This changes a shared profession into a shared workplace. Both are teachers, but no common school is identified.
 
-**C.** They reunited in Sweden and lived only 40 km apart, so **they shared the same country**.
+**C.** The twins met again *en Suède*, in Sweden. They discovered they had been living *à 40 km l’une de l’autre*, only 40 km apart. **The shared detail is that both live in Sweden**, despite being adopted separately.
 
 **D.** This conflicts with *adoptées séparément à la naissance*: the girls were adopted separately, not by the same family.
 
@@ -1715,10 +1769,12 @@ Adopted separately at birth, Indonesian twin sisters found each other 29 years l
 
 ## Test 30 · Q13 — Des photos de l’Europe au quotidien
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Des photos de l’Europe au quotidien](../../../static/study/images/ce/7435771942fb5db31e95.webp)
+==VOUS MANGEZ ITALIEN==, DANSEZ LE FLAMENCO OU ==APPRENEZ LE SUÉDOIS== ?
+
+==Partagez vos images== qui montrent que ==l’Europe fait partie de votre vie==. ==Participez au concours== « Fenêtres sur l’Europe ». ==À gagner== : un séjour à Bruxelles ou un atelier cuisine.
 
 **Question 13.** Que propose ce concours ?
 
@@ -1778,10 +1834,12 @@ Share pictures showing how Europe is part of your life. Enter the “Windows on 
 
 ## Test 30 · Q12 — Des agents pour protéger les voyageurs
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Des agents pour protéger les voyageurs](../../../static/study/images/ce/35c448c12a3b828857d0.webp)
+La Compagnie des transports urbains recrute des héros comme vous et moi ! Vous pourrez ==protéger==, ==assister==, ==sécuriser les voyageurs et les agents== de l’entreprise et ==intervenir en cas de besoin==.
+
+Votre sens de l’observation et vos qualités relationnelles sont vos meilleurs atouts pour réussir dans votre mission. Âgé(e) de 21 à 35 ans, vous mesurez au moins 1 m 75 pour les hommes et 1 m 65 pour les femmes, vous êtes en excellente condition physique. Vous remplissez les conditions d’obtention d’un ==port d’armes==. Salaire mensuel : 1 650 euros brut, en poste après formation.
 
 **Question 12.** Quel type de métier est proposé ?
 
@@ -1841,10 +1899,10 @@ Your powers of observation and people skills will be your greatest assets in car
 
 ## Test 30 · Q11 — L’application Marché facile
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![L’application Marché facile](../../../static/study/images/ce/9c332b749e3bf5add761.webp)
+Marché facile est une application pour téléphone portable qui ==vous conseille les bons fruits et légumes de saison== dans les supermarchés. Elle donne aussi des informations sur ==le fromage, la viande et le poisson==.
 
 **Question 11.** À quoi sert cette application ?
 
@@ -1900,12 +1958,16 @@ Marché facile is a mobile phone app that recommends good seasonal fruit and veg
 
 ## Test 30 · Q10 — Une invitation pour la nouvelle année
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Une invitation pour la nouvelle année](../../../static/study/images/ce/56e5111013c6049f6636.webp)
+Chers amis,
 
-**Question 10.** Pourquoi Céline et Radha invitent-ils des amis ?
+Nous aimerions vous avoir à ==notre soirée pour fêter la nouvelle année==. Soyez là pour ==21 h 00== en ==tenue décontractée==, nous sommes entre amis.
+
+Céline et Redha
+
+**Question 10.** Pourquoi Céline et Redha invitent-ils des amis ?
 
 </details>
 
@@ -1963,10 +2025,16 @@ Céline and Redha
 
 ## Test 30 · Q9 — Portes ouvertes au Studio Céline
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Portes ouvertes au Studio Céline](../../../static/study/images/ce/384f2d4f45454c92e82c.webp)
+Studio Céline
+
+L’école de danse « Studio Céline » ==ouvre ses portes au public== le 16 septembre.
+
+C’est ==GRATUIT== : ==venez essayer nos cours toute la journée==.
+
+Au programme : ==salsa==, ==tango==, danse moderne et un goûter (boissons et gâteaux) !
 
 **Question 9.** Qu’est-ce que cette école de danse propose ?
 
@@ -2032,10 +2100,10 @@ On the programme: salsa, tango, modern dance and an afternoon snack with drinks 
 
 ## Test 30 · Q8 — Le départ à la retraite de Jean-Louis
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Le départ à la retraite de Jean-Louis](../../../static/study/images/ce/566841957c8c33b197d4.webp)
+==Pour fêter la retraite de Jean-Louis== après 15 ans ==dans l’entreprise==, nous vous proposons de nous retrouver autour d’un verre à 18 heures en salle 6.
 
 **Question 8.** Que célèbre-t-on ?
 
@@ -2091,10 +2159,16 @@ To celebrate Jean-Louis’s retirement after 15 years with the company, we sugge
 
 ## Test 30 · Q7 — Les horaires du Jardin de la Fontaine
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Les horaires du Jardin de la Fontaine](../../../static/study/images/ce/b8073c386bba9c6ca3ae.webp)
+Jardin de la Fontaine
+
+Ouverture – Fermeture
+
+==Du 1er septembre au 31 mars== : 7 h 30 – ==18 h 30==.
+==Du 1er avril au 30 juin== : 7 h 30 – ==20 h 30==.
+Du 1er juillet au 31 août : 7 h 00 – 22 h 30.
 
 **Question 7.** Quand peut-on se promener dans le parc après 18 h 30 ?
 
@@ -2157,10 +2231,12 @@ July 1 to August 31: 7 a.m.–10:30 p.m.
 
 ## Test 30 · Q6 — Une pause déjeuner à L’Esquinade
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une pause déjeuner à L’Esquinade](../../../static/study/images/ce/749458451f3f9df57ccf.webp)
+Le restaurant « L’Esquinade » a réussi son pari : introduire l’atmosphère espagnole ==dans ses plats==.
+
+Si vous voulez ==goûter à l’Espagne== contemporaine pour votre pause déjeuner, cet endroit est pour vous ! ==Tapas==, cœurs de canard, ==jambon serrano== et foie gras s’y rencontrent dans une ambiance chaleureuse, nous faisant voyager ==entre le sud-ouest de la France et l’Espagne==.
 
 **Question 6.** Que propose ce restaurant ?
 
@@ -2220,10 +2296,12 @@ If you fancy a taste of modern Spain on your lunch break, this is the place for 
 
 ## Test 30 · Q5 — Un avis d’examen
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Un avis d’examen](../../../static/study/images/ce/bdce33b8085cb0de88f5.webp)
+Examen de biologie
+
+==Juin== à ==15 h 30== en ==salle 454==.
 
 **Question 5.** Quelle information manque au sujet de cet examen ?
 
@@ -2282,10 +2360,12 @@ June, at 3:30 p.m. in room 454.
 
 ## Test 30 · Q4 — Le tarif de la visite du château
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Le tarif de la visite du château](../../../static/study/images/ce/8d3983cc030d83bc3091.webp)
+VISITE DU CHÂTEAU
+
+==Gratuit== pour les ==moins de 12 ans==.
 
 **Question 4.** Quelle est l’information affichée sur ce panneau ?
 
@@ -2343,10 +2423,22 @@ Free for children under 12.
 
 ## Test 30 · Q3 — Les nouvelles coordonnées de Sato
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Les nouvelles coordonnées de Sato](../../../static/study/images/ce/b6651cfbc3797b19b7e1.webp)
+De : satoltcourriel.fr
+À : clients
+Objet : ==Nouvelles coordonnées==
+
+Madame, Monsieur,
+
+Voici les ==nouvelles coordonnées== de l’entreprise SATO. ==Merci d’écrire maintenant au== :
+==10, rue Lalou==
+==34110 Frontignan==
+
+Entreprise Sato
+www.sato.fr
+Tél. : 01 43 82 67 42
 
 **Question 3.** Quelle information a changé ?
 
@@ -2415,10 +2507,17 @@ Tel.: 01 43 82 67 42
 
 ## Test 30 · Q2 — À la carte chez Evangélina
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="menu">
 <summary>Document et question</summary>
 
-![À la carte chez Evangélina](../../../static/study/images/ce/f4820750e30002ef739d.webp)
+Evangélina
+
+==Choux==
+==Paris-Brest==
+==Éclairs au café==
+==Tartes aux pommes==
+
+==Sur place== ou à emporter. Faites votre choix !
 
 **Question 2.** Que peut-on acheter à Evangélina ?
 
@@ -2484,10 +2583,14 @@ Eat in or take away. Take your pick!
 
 ## Test 30 · Q1 — Jean arrive au bureau
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Jean arrive au bureau](../../../static/study/images/ce/bd179a97cfee3f202c30.webp)
+Je suis ==dans le métro==. J’arrive dans 20 minutes ==au bureau==.
+
+Commencez ==la réunion de travail sans moi==. Merci.
+
+Jean
 
 **Question 1.** Pour qui est ce message de Jean ?
 

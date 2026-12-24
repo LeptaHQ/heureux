@@ -38,7 +38,7 @@ Imagine a scientist gives you two short videos for Q22 and Q39. In one, someone 
 | 21 · André Cellier’s letter | *ainsi*, *me restituer*, *la somme de 80 euros* | Who paid the €80 the first time? Which way does the writer want that money to go now? |
 | 20 · The story behind Dora Bruder | *il tombe sur une annonce*, *dans Paris-soir*, *On recherche une jeune fille*, *Modiano va alors* | Who printed the words in quotation marks? Follow *alors* to see what Modiano did with what he found. |
 | 19 · The appeal of golden fries | *dans les règles de l’art*, *moelleuses dedans*, *croquantes dehors*, *il faut*, *en deux temps*, *on n’en a toujours pas trouvé l’origine* | What could a cook do differently after reading this? Could a historian be equally sure where the dish was invented? |
-| 18 · A night at the theatre | *tous les ingrédients*, *une écriture sensible*, *d’excellents acteurs*, *une belle salle*, *une ombre à ce tableau*, *la langueur excessive* | Imagine the critic giving three compliments and then pausing. Which one thing stops this from being an unqualified recommendation? |
+| 18 · A night at the theatre | *tous les ingrédients*, *une écriture sensible*, *d’excellents acteurs*, *une belle salle*, *une ombre à ce tableau*, *la longueur excessive* | Imagine the critic listing the play’s strengths and then pausing. Which one thing stops this from being an unqualified recommendation? |
 | 17 · A June fair in Strasbourg | *venez visiter*, *LE SALON DE L’AGRICULTURE*, *Ateliers pour les adultes*, *balades avec des animaux*, *Stands de nourriture*, *Tarif spécial* | What could an adult visit without going on an animal outing or buying food? Name the event that contains those activities. |
 | 16 · A prize with conditions | *vous avez gagné*, *vous pouvez l’utiliser*, *pour acheter*, *attention*, *vous ne pouvez pas*, *la donner*, *si vous la perdez* | What can the winner do at the checkout? Which two actions does the same negative phrase rule out? |
 | 15 · Crossing the road with a phone | *les piétons qui traversent*, *tout en regardant leur téléphone*, *une amende*, *concentrés sur leur écran* | Who can be fined, and what are they doing at the moment they cross? |
@@ -61,10 +61,14 @@ Imagine a scientist gives you two short videos for Q22 and Q39. In one, someone 
 
 ## Test 17 · Q39 — Que ressent-on face à un robot en difficulté ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Que ressent-on face à un robot en difficulté ?](../../../static/study/images/ce/b99404761fafd0239a6b.webp)
+Peu à peu, les robots entrent dans notre vie de tous les jours, que ce soit sous forme de jouets pour enfants, pour faire le ménage, pour ==tenir compagnie== aux personnes souffrant d’isolement ou pour combattre certaines pathologies.
+
+Cette problématique a interpellé des scientifiques qui se sont interrogés sur ==la perception== que nous avions des robots. ==Peut-on s’y attacher== et en faire des compagnons ? Ou les considérons-nous comme ==de vulgaires objets== ?
+
+Leur étude, plaçant ==robots puis humains en difficulté==, montre que ces machines ==ne nous laissent pas insensibles==, mais l’émotion semble malgré tout ==plus intense== lorsqu’un humain rencontre un obstacle.
 
 **Question 39.** Que cherchent à faire ces scientifiques ?
 
@@ -128,10 +132,14 @@ Their study put first robots and then humans in difficult situations. It shows t
 
 ## Test 17 · Q38 — Accidents et maladies au travail
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Accidents et maladies au travail](../../../static/study/images/ce/5e58b7f14c49f87f34d9.webp)
+Le recul est considérable : ==les accidents de travail ont diminué== de plus de 7 % cette année. Cette chute est due en partie aux campagnes médicales menées auprès du public. Mais elle révèle aussi une situation économique, avec ==la baisse d’activité==, notamment dans les secteurs industriels – bâtiment et travaux publics.
+
+Mais ==si les accidents sont moins nombreux==, ==les maladies professionnelles==, elles, ==ne cessent de progresser==, avec ==une hausse de 5 %== en 2009.
+
+Et les troubles des muscles et des os sont particulièrement concernés : leur fréquence a ainsi augmenté de plus de 7 % en un an. En cause, le stress, mais aussi les activités physiques ==à répétition==.
 
 **Question 38.** Qu’apprend-on sur les accidents du travail ?
 
@@ -195,10 +203,14 @@ Muscle and bone disorders are particularly affected: their frequency has risen b
 
 ## Test 17 · Q37 — Éliane Viennot et l’écriture inclusive
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Éliane Viennot et l’écriture inclusive](../../../static/study/images/ce/1068122cbd44fc7f9e2b.webp)
+Défenseur·e·s et détracteur·e·s de l’écriture inclusive, qui consiste à féminiser les mots en plaçant entre des points la terminaison du féminin, ==s’écharpent== sur cet épineux sujet.
+
+==Pour Éliane Viennot==, il est important de défendre l’écriture inclusive qui, en remaniant l’orthographe, vise à ==combattre les stéréotypes sexistes==. Selon elle, ==la langue structure notre représentation du monde==. Apprendre aux plus jeunes que ==le masculin l’emporte sur le féminin== ==ne peut guère contribuer à forger des consciences égalitaristes==.
+
+Elle rappelle de surcroît que la langue française a longtemps été plus égalitaire qu’elle ne l’est aujourd’hui : il y a eu ==une masculinisation délibérée== du langage à partir du XVIIe siècle. Ceux qui se piquaient alors de définir le bon usage en ont profité pour renforcer l’ordre masculin.
 
 **Question 37.** Que pense Éliane Viennot de l’écriture inclusive ?
 
@@ -262,10 +274,12 @@ She adds that French was for a long time more egalitarian than it is today. Star
 
 ## Test 17 · Q36 — Ce que les reporters rapportent à leurs lecteurs
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce que les reporters rapportent à leurs lecteurs](../../../static/study/images/ce/82d5a1ed24448c35f75e.webp)
+Il est rare que les journalistes de notre mensuel ou moi-même rentrions de reportage en renonçant à rédiger un article. La plupart du temps, les découvertes que nous faisons sont comme ==de grands bols d’air== : elles ==annihilent tout défaitisme==, font disparaître la fatalité ambiante et ==ouvrent de nouveaux horizons==.
+
+Nous rencontrons des hommes et des femmes qui nous expliquent leurs envies, leurs rêves, leur utopie, et comment ils s’y prennent pour, ==à leur échelle==, faire évoluer le monde. C’est simple, c’est lent, c’est « proprement humain ». Il est tellement jouissif de pouvoir se dire que nous allons pouvoir partager tous ces « ==petits riens== » avec nos abonnés !
 
 **Question 36.** Quel parti pris les journalistes de ce mensuel ont-ils ?
 
@@ -326,10 +340,14 @@ We meet men and women who tell us about their hopes, their dreams, their vision 
 
 ## Test 17 · Q35 — Comment parler de la beauté de la nature ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Comment parler de la beauté de la nature ?](../../../static/study/images/ce/0a3537353b4a7f6b1d09.webp)
+Le discours écologique actuel est ==très factuel==, « ==pratico-pratique== », comme si on n’osait pas parler de cette beauté dont nous avons pourtant besoin pour nous épanouir. C’est peut-être l’une des raisons pour lesquelles l’écologie politique ne rallie pas tant que ça.
+
+Si on n’est pas sensible à la terre, aux végétaux, on devient ==un technicien de l’écologie==, on emploie ==un langage neutre== et rassurant, fait « d’environnement » et de « développement durable ».
+
+==Mais il faut pouvoir parler== de la beauté spécifique de la nature qui nous enchante, qui nous fait vibrer. Nous avons besoin de nous nourrir de ==sa splendeur==, de son mystère, et ==pas seulement de ses aspects matériels, pratiques, biologiques==.
 
 **Question 35.** Selon l’intervenant, qu’est-ce qui caractérise le discours écologique actuel ?
 
@@ -392,10 +410,14 @@ But we need to be able to talk about the distinctive beauty of nature that encha
 
 ## Test 17 · Q34 — Les microagressions sur les campus
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les microagressions sur les campus](../../../static/study/images/ce/fd7b5573b784b1ced9a4.webp)
+Un nouveau mot se banalise sur les campus américains : « microagression ». Qualifiant les blessures subtiles qui affectent les individus exposés à une forme de dévalorisation ==par le langage==, il alimente le débat sur ==la liberté d’expression==.
+
+Forgé dans les années 1990, le terme a été développé à partir de 2007 par Derald Wing Sue qui le définit ainsi : des insultes ou attitudes intentionnelles ou non qui communiquent des messages hostiles ou méprisants ==envers des personnes== sur la seule base de leur appartenance à ==un groupe marginalisé==.
+
+Des universités ont mis en place des mécanismes de ==prévention== et de dénonciation de ces microagressions, ==mais certains redoutent== que l’excès de précaution ne vienne ==tuer le débat d’idées==.
 
 **Question 34.** Qu’apprend-on sur les microagressions ?
 
@@ -459,10 +481,16 @@ Some universities have set up ways to prevent and report these microaggressions,
 
 ## Test 17 · Q33 — Les réactions à un nouveau mode d’évaluation
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les réactions à un nouveau mode d’évaluation](../../../static/study/images/ce/6d5b79942838be66e6d3.webp)
+Dans les écoles, le ==mode d’évaluation classique== est en passe d’être remplacé par une évaluation par compétence. Cette évaluation comporte des dizaines d’items, considérés comme « acquis », « pas acquis » ou « ==en cours d’acquisition== » par l’enseignant.
+
+Cependant, certains enseignants déplorent « le jargon » de certains items qui manquent de précision. Ils pensent qu’il est très difficile d’évaluer des compétences sur le savoir-être et que cela n’a aucun intérêt. En outre, le système demande trois fois plus de temps en correction.
+
+D’autres professeurs reconnaissent néanmoins que certains élèves se sentent plus encouragés et valorisés. Ils progressent, car ils savent après chaque évaluation quelle est la compétence à retravailler, car cela est ==plus précis qu’une note==.
+
+==La suppression du mode traditionnel== d’évaluation suscite ==des réactions fortes==, aussi bien chez les parents et les enseignants que chez les simples citoyens : réactions qui traduisent à la fois le sentiment de ==ne plus comprendre== les objectifs de l’école, de ==ne plus maîtriser== les attentes de l’institution envers les enfants.
 
 **Question 33.** Pourquoi ce changement est-il difficile à accepter ?
 
@@ -471,9 +499,9 @@ Some universities have set up ways to prevent and report these microaggressions,
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-In schools, the traditional assessment method is about to be replaced by an assessment with dozens of items that the teacher classifies as “mastered,” “not mastered” or “in the process of being mastered.”
+In schools, the traditional assessment method is about to be replaced by a skills-based assessment with dozens of items that the teacher classifies as “mastered,” “not mastered” or “in the process of being mastered.”
 
-Some items, however, lack precision. Some teachers think assessing interpersonal and behavioural skills is very difficult and serves no purpose. In addition, marking takes three times as long under this system.
+Some teachers, however, object to the jargon in certain vaguely worded items. Some teachers think assessing interpersonal and behavioural skills is very difficult and serves no purpose. In addition, marking takes three times as long under this system.
 
 Other teachers find that some pupils feel more encouraged and valued. They make progress because after each assessment they know which skill they need to work on again. That’s more precise than a mark.
 
@@ -528,10 +556,12 @@ Doing away with the traditional form of assessment provokes strong reactions amo
 
 ## Test 17 · Q32 — Quand le travail saisonnier fait prendre la route
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quand le travail saisonnier fait prendre la route](../../../static/study/images/ce/4d534b932b831822ce4f.webp)
+Les néo-nomades ont souvent moins de 30 ans et vivent dans leur camion ou d’anciens cars scolaires transformés en caravane ou camping-car. Ces nouveaux voyageurs intermittents vont d’un lieu à l’autre, ==au gré des impératifs== de leur travail, ==souvent saisonnier== et forment une population hétérogène.
+
+Ils résolvent la difficulté d’==accéder à un logement== lorsque l’on n’a ==pas de travail permanent== en se posant en marge de notre paysage contemporain : aux abords des routes secondaires, dans la périphérie des villes, le long des rails, sur des friches ou des terrains privés. Les néo-nomades forment ==de fait== une entité structurée au cœur de notre société individualiste.
 
 **Question 32.** Selon le journaliste, quelle est l’origine du néo-nomadisme ?
 
@@ -592,10 +622,14 @@ They deal with the difficulty of finding housing without a permanent job by sett
 
 ## Test 17 · Q31 — Le tournant de Bois & Cie
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le tournant de Bois & Cie](../../../static/study/images/ce/c4f105bd274287b009f9.webp)
+L’association Bois & Cie est pensée ==au départ== comme un atelier de partage de savoir-faire autour du bois. Pendant plus d’une décennie, des passionnés se réunissaient pour fabriquer meubles et autres objets ==en réutilisant des rebuts de bois==.
+
+Il y a quelques années, l’association ==a pris un tournant== : créer ==des habitats démontables en bois pour des publics précaires==. En effet, Bois & Cie accueille des salariés en contrat d’insertion et constate que les difficultés à s’insérer professionnellement et à trouver un toit sont liées.
+
+L’association décide alors de faire de la construction d’habitations ==son cœur d’activité== et lance le projet ==Toits & Cie==.
 
 **Question 31.** Quelle décision cette association a-t-elle prise ?
 
@@ -606,7 +640,7 @@ They deal with the difficulty of finding housing without a permanent job by sett
 
 Bois & Cie was originally conceived as a workshop for sharing woodworking skills. For more than a decade, enthusiasts got together to make furniture and other objects by reusing scrap wood.
 
-A few years ago, the association changed direction: it would build wooden homes that could be taken apart, for people in precarious circumstances. Bois & Cie employs people on contracts […] Finding work and finding a roof over one’s head are connected.
+A few years ago, the association changed direction: it would build wooden homes that could be taken apart, for people in precarious circumstances. Bois & Cie employs people on contracts designed to help them enter the workforce. It has found that difficulty finding work often goes hand in hand with difficulty finding somewhere to live.
 
 The association then decided to make building homes its main activity and launched the Toits & Cie project.
 
@@ -654,14 +688,16 @@ The association then decided to make building homes its main activity and launch
 
 **Put a divider at *a pris un tournant*.** Sketch what the workshop made on either side of that phrase. Which material would you use in both sketches?
 
-**Read around the broken sentence.** Join the clear words after the colon to *la construction d’habitations* at the end. Do they point to the same project without filling in the missing words?
+**Follow the change of direction.** Compare the activity after *au départ* with the one described as *son cœur d’activité*. What does the association now build, and for whom?
 
 ## Test 17 · Q30 — En voiture d’un pays à l’autre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![En voiture d’un pays à l’autre](../../../static/study/images/ce/75da46a90f6b6c53828d.webp)
+Parcourir les routes d’Europe l’été, beaucoup de touristes le font ==sans forcément connaître les règles en vigueur== dans chacun des pays. ==Ce qu’il faut savoir==, c’est qu’il existe ==des différences== qui peuvent être notables selon les législations.
+
+==Alors que== la vitesse maximale sur autoroute est de 130 km/h en France, elle n’est que de 120 km/h en Belgique, en Espagne ou au Portugal. Quant au taux d’alcoolémie toléré, ==il varie== de 0,8 g/l en Irlande à zéro en République tchèque.
 
 **Question 30.** Que fait l’auteur de cet article ?
 
@@ -722,10 +758,11 @@ While the motorway speed limit is 130 km/h in France, it’s only 120 km/h in Be
 
 ## Test 17 · Q29 — Le bien-être à la rentrée
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le bien-être à la rentrée](../../../static/study/images/ce/ab2302ac74d75fea683c.webp)
+Soyez vous-même, ou sinon, devenez-le ! La rentrée de septembre voit s’afficher dans les couloirs du métro parisien et les vitrines des libraires les couvertures de livres de ==développement personnel== et autres ==introductions à la méditation==, destinés à faire passer la pilule du retour au bureau des corps vacanciers.
+Le nouveau film de Cédric Klapisch participe à sa manière à ==cette vague de bien-être== sur fond de grisaille. Vous y verrez défiler votre vie monotone, heureusement suspendue à la promesse d’un grand bonheur croisé in extremis. La référence principale du film reste la psychanalyse. La sérénité est au bout du chemin, avec son secret : ==apprendre à s’aimer== pour aimer quelqu’un d’autre.
 
 **Question 29.** Quelle tendance est dans l’air du temps ?
 
@@ -784,10 +821,14 @@ Cédric Klapisch’s new film contributes in its own way to this wave of well-be
 
 ## Test 17 · Q28 — Quand le cinéma programme du sport et de l’opéra
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quand le cinéma programme du sport et de l’opéra](../../../static/study/images/ce/f6d57f9d59bddd12c266.webp)
+Les distributeurs indépendants ==s’inquiètent== de voir les salles de cinéma offrir ==de plus en plus de séances== au spectacle vivant (opéras, ballets) ou au sport.
+
+Ces distributeurs sont le maillon le plus fragile du paysage cinématographique : ils prennent des risques sur la sortie des films et c’est ==à eux de financer== la majeure partie de ==la numérisation des salles==.
+
+Ils voient donc ==d’un mauvais œil== que l’équipement numérique des grands complexes serve à passer ==autre chose que leurs films==, surtout quand les séances ont lieu ==le week-end==, à l’heure où, pour préserver la salle, le cinéma est interdit d’antenne à la télévision.
 
 **Question 28.** Qu’apprend-on sur les distributeurs indépendants ?
 
@@ -818,7 +859,7 @@ So they take a dim view of multiplexes using digital equipment to show things ot
 
 **Answer: A**
 
-**A.** The choice leaves the problem unnamed, but the passage spells it out. **Distributors pay for much of the digital equipment, then find cinemas using it for opera or sport instead of their films.** The loss of valuable weekend slots makes that especially frustrating.
+**A.** *À eux de financer* tells you who pays for digital equipment: the distributors. Yet cinemas can then screen *autre chose que leurs films*, such as opera or sport, even at weekends. **Distributors pay for equipment that can take screening time away from their own films.**
 
 **B.** The television reference is to a restriction on broadcasting films meant to protect cinemas. The competing programmes in the article are shown inside the cinemas, not on demand at home.
 
@@ -850,10 +891,14 @@ So they take a dim view of multiplexes using digital equipment to show things ot
 
 ## Test 17 · Q27 — André Gorz dans Lettre à G
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![André Gorz dans Lettre à G](../../../static/study/images/ce/3560b3d422ec59b2778c.webp)
+Lettre à G, un documentaire passionnant
+
+Les 4 jeunes réalisateurs de ce documentaire consacré au philosophe-journaliste André Gorz ont décidé de tourner ce film, après avoir découvert sa pensée presque par hasard. Ni pédagogique, ni austère, ==ni alarmiste==, c’est une œuvre qui ouvre l’horizon et arrive à point nommé pour nous rappeler que l’écologie politique peut être ==une renaissance==. Elle propose, en même temps qu’une découverte de cet auteur atypique, une lecture claire de son projet d’==émancipation sociale== à l’heure de l’urgence écologique.
+
+Car ==même si== le contexte actuel est grave, la somme des connaissances psychologiques et scientifiques favorise, ==selon lui==, « ==des possibilités== d’émancipation, de développement et d’enrichissement de la vie ==qui n’ont jamais existé avant== ».
 
 **Question 27.** Dans cet article, qu’apprend-on sur André Gorz ?
 
@@ -916,10 +961,14 @@ Even though the situation today is serious, in his view the sum of our psycholog
 
 ## Test 17 · Q26 — Ludovic défend son métier de charcutier
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ludovic défend son métier de charcutier](../../../static/study/images/ce/d47da90d58e502119d40.webp)
+Il veut ==réhabiliter== la charcuterie.
+
+Le métier, bien sûr, mais aussi le produit. « ==On s’imagine== un gros bonhomme avec un tablier taché de sang travaillant dans le froid, ==ironise Ludovic==. ==C’est tout le contraire== ! ==On s’éclate== en cuisinant, on ne s’ennuie jamais. Quand elle est naturelle, la charcuterie est un excellent aliment, les nutritionnistes ==devraient== faire preuve de discernement. »
+
+Autre obsession de puriste : la frontière des métiers. « Comment peut-on se prétendre à la fois boucher, charcutier et traiteur ? C’est ==un non-sens== ! »
 
 **Question 26.** Quel message cet homme veut-il transmettre ?
 
@@ -982,10 +1031,16 @@ Another of this purist’s preoccupations is the distinction between trades. “
 
 ## Test 17 · Q25 — Le profit et le bien commun
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le profit et le bien commun](../../../static/study/images/ce/94ba759b2a21ad3e9d6c.webp)
+La vision traditionnelle de l’entreprise implique d’avoir ==pour seule finalité== le profit.
+
+Toutefois, le discours change. On parle désormais ==des trois P== : performance du profit, des personnes et de la planète, ce qui constitue certes un progrès et signifie que l’entreprise doit être responsable socialement et environnementalement pour faire du profit. ==Néanmoins==, la finalité reste toujours le profit.
+
+L’entreprise « humaniste » ==inverse ce discours== en s’appuyant sur un regroupement de personnes au service du bien commun. ==Les bénéfices== de l’entreprise qui demeurent nécessaires ==deviennent un moyen== et ==l’objectif, c’est le bien commun==.
+
+Pour l’atteindre, l’entreprise humaniste est construite sur des relations de confiance interpersonnelles, sur des produits et un service de qualité ainsi que sur un impact environnemental faible, voire nul.
 
 **Question 25.** Comment les entreprises humanistes se distinguent-elles des autres ?
 
@@ -1051,10 +1106,14 @@ To achieve it, a humanist business relies on trust between people, quality produ
 
 ## Test 17 · Q24 — Ce que cachent les cartes en ligne
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce que cachent les cartes en ligne](../../../static/study/images/ce/3e4e0cbeb035aa4fdb49.webp)
+Localiser un boucher, trouver un hôtel, calculer son itinéraire, observer sa maison par satellite… Les cartes fleurissent sur le web et les internautes y sont accros.
+
+Plus de 13 millions de Français consultent régulièrement des sites de localisation sur Internet. Sans oublier le succès phénoménal des photos-satellites mises en ligne.
+
+Ces services ==gratuits pour les internautes cachent un véritable business==. De grandes sociétés ==rémunèrent les sites== de localisation ==pour être bien placées== sur les cartes. C’est d’autant plus efficace que les utilisateurs ne perçoivent pas immédiatement ces ==liens sponsorisés== comme une publicité, mais ==comme un service==.
 
 **Question 24.** Qu’apprend-on sur les services de localisation sur internet ?
 
@@ -1117,10 +1176,14 @@ Behind these services, free to users, there’s a real business. Large companies
 
 ## Test 17 · Q23 — Face à la canicule, faut-il climatiser ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Face à la canicule, faut-il climatiser ?](../../../static/study/images/ce/2b3a9701fc26480ed15a.webp)
+L’épisode meurtrier de canicule, qui a entraîné la mort d’un si grand nombre de personnes du troisième âge en Europe, a imposé un nouveau défi sanitaire. « ==Une seule solution==, la climatisation », a-t-on entendu à cette occasion.
+
+La revue Durable, chantre du développement durable, ==s’insurge contre cette facilité==.
+
+« Le but ==n’est pas de condamner== la climatisation par principe, notamment dans les hôpitaux et les foyers de personnes âgées, ==mais celle-ci crée des tensions sur le réseau électrique== ; donc, ==avant de l’installer==, il serait bon de considérer d’autres moyens efficaces tels que systèmes de circulation d’eau, appareillage sophistiqué de stores orientables jouant avec la brise et le rayonnement, etc. »
 
 **Question 23.** Que reproche la revue Durable à la climatisation ?
 
@@ -1183,10 +1246,14 @@ Durable, a magazine that champions sustainable development, objects to this easy
 
 ## Test 17 · Q22 — Peindre à partir d’un souvenir
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Peindre à partir d’un souvenir](../../../static/study/images/ce/4dacf76880b68d5bf5f0.webp)
+En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : ==coiffés d’un casque spécial==, ==les participants doivent se remémorer une histoire personnelle== durant trente à soixante secondes.
+
+Des données ressortent alors sous forme d’algorithmes et ==sont analysées== par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur.
+
+Ainsi, des peintures virtuelles sont créées à partir ==des émotions de chacun==. Et comme chaque histoire est unique, chaque œuvre l’est aussi !
 
 **Question 22.** Quel est le rôle des participants dans cette expérience ?
 
@@ -1248,10 +1315,17 @@ In this way, virtual paintings are created from each person’s emotions. And si
 
 ## Test 17 · Q21 — Le courrier d’André Cellier
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Le courrier d’André Cellier](../../../static/study/images/ce/55f24c10b0665904790e.webp)
+Madame, Monsieur,
+
+Ce courrier fait suite à mon achat d’un téléphone le 5 mars dernier. Après réflexion, je souhaiterais le rendre, car j’ai finalement décidé d’acheter un appareil avec messagerie intégrée.
+
+==Ainsi==, je vous prie de bien vouloir ==me restituer la somme de 80 euros==, correspondant à la somme versée le 5 mars par chèque.
+
+Dans l’attente de votre réponse, je vous transmets, Madame, Monsieur, mes meilleures salutations.
+André Cellier
 
 **Question 21.** Quel est l’objet de la lettre de Monsieur Cellier ?
 
@@ -1314,10 +1388,14 @@ André Cellier
 
 ## Test 17 · Q20 — Une annonce à l’origine de Dora Bruder
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une annonce à l’origine de Dora Bruder](../../../static/study/images/ce/9fe4048c67923fdb8e00.webp)
+Dora Bruder, publié en 1997, est considéré comme l’un des meilleurs romans de Patrick Modiano. L’écrivain aime fouiller l’histoire de la capitale et fréquente de nombreuses bibliothèques. Un jour, ==il tombe sur une annonce== parue le 31 décembre 1941 ==dans Paris-soir== :
+
+« ==On recherche une jeune fille==, Dora Bruder, 15 ans, 1 m 55, visage ovale, yeux gris marron, manteau sport gris. Adresser toute indication à M. et Mme Bruder, 41, boulevard Ornano, Paris. »
+
+==Modiano va alors== s’attacher à lever le mystère de cette disparition en entraînant le lecteur dans les rues du 18e arrondissement.
 
 **Question 20.** Que fait le journaliste dans cet extrait ?
 
@@ -1378,10 +1456,12 @@ Modiano then sets out to solve the mystery of her disappearance, taking the read
 
 ## Test 17 · Q19 — Pour des frites dorées et croquantes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Pour des frites dorées et croquantes](../../../static/study/images/ce/c3fbd4eb46327ad5183e.webp)
+Des études de marché récentes montrent que les frites signent leur grand retour. Leur cote de popularité ne se dément pas, mais elles doivent être préparées ==dans les règles de l’art== : pour des frites dorées, ==moelleuses dedans, croquantes dehors==, ==il faut== les cuire, puis les frire ==en deux temps==.
+
+Si la Belgique et la France s’en disputent la paternité, ==on n’en a toujours pas trouvé l’origine==. Avec le bond spectaculaire du burger dont elles sont l’accompagnement idéal, les frites sont fortement consommées au restaurant.
 
 **Question 19.** Que révèle cet article sur les frites ?
 
@@ -1441,10 +1521,16 @@ Although Belgium and France both claim to have invented them, their origins have
 
 ## Test 17 · Q18 — Une critique de L’Anniversaire
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une critique de L’Anniversaire](../../../static/study/images/ce/dba9e9e78ad7e23df89d.webp)
+« L’anniversaire », pièce de théâtre de Harold Pinter.
+
+Meg et son mari tiennent un hôtel avec pour seul client Stanley. Arrivent deux nouveaux clients dont la présence trouble Stanley…
+
+==Tous les ingrédients== sont là pour en faire un succès : ==une écriture sensible==, ==d’excellents acteurs==, ==une belle salle==, une mise en scène originale.
+
+==Une ombre à ce tableau== : ==la longueur excessive de la pièce==…
 
 **Question 18.** Sur quel point porte la critique négative de cette pièce ?
 
@@ -1459,7 +1545,7 @@ Meg and her husband run a hotel with just one guest, Stanley. Two new guests arr
 
 All the ingredients for success are there: sensitive writing, excellent actors, a beautiful theatre and imaginative staging.
 
-One cloud on the horizon: the play drags on far too much…
+One cloud on the horizon: the play is far too long…
 
 **Question 18.** What aspect of this play does the reviewer criticize?
 
@@ -1479,7 +1565,7 @@ One cloud on the horizon: the play drags on far too much…
 
 **A.** The reviewer calls the actors *excellents*. Stanley’s unease is part of the plot, not a complaint about the acting.
 
-**B.** The only reservation comes after *une ombre à ce tableau*. The image reads *langueur excessive*, suggesting a performance that drags. **B is the intended match: it feels too long.** Strictly, *langueur* describes sluggishness; *longueur* would mean length.
+**B.** *Une ombre à ce tableau* signals the one thing the reviewer dislikes. *La longueur excessive de la pièce* means **the play lasts too long**. That’s a criticism of its duration.
 
 **C.** *Une écriture sensible* praises the sensitivity of the writing. It’s on the list of reasons the play could succeed.
 
@@ -1497,7 +1583,6 @@ One cloud on the horizon: the play drags on far too much…
 | une écriture sensible | sensitive writing |
 | la mise en scène | the staging, direction |
 | une ombre au tableau | a drawback, a cloud on the horizon |
-| la langueur | sluggishness, lack of energy |
 | la longueur | length |
 | une représentation | a performance |
 
@@ -1505,14 +1590,21 @@ One cloud on the horizon: the play drags on far too much…
 
 **Separate the plot from the verdict.** Stop after the two guests arrive. From *tous les ingrédients* onwards, mark each judgement with a plus or a minus.
 
-**Check a near-spelling against the alternatives.** Compare *langueur* and *longueur*. If the final word is awkward, eliminate the three options that refer to features the reviewer explicitly praises.
+**Separate praise from criticism.** Which features does the reviewer praise before *une ombre à ce tableau*? What comes after that phrase?
 
 ## Test 17 · Q17 — Le Salon de l’agriculture à Strasbourg
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Le Salon de l’agriculture à Strasbourg](../../../static/study/images/ce/531b8ebe96ff481be2db.webp)
+DU 4 AU 26 JUIN
+==venez visiter==
+==LE SALON DE L’AGRICULTURE== À STRASBOURG
+• ==Ateliers pour les adultes==, ==balades avec des animaux== pour les enfants.
+• ==Stands de nourriture== et boissons sur place.
+• ==Tarif spécial== pour les groupes et enfants de moins de 12 ans.
+
+Informations sur salon agriculture-strasbourg.fr
 
 **Question 17.** Qu’est-ce que cette annonce propose ?
 
@@ -1576,10 +1668,14 @@ Information at salon agriculture-strasbourg.fr
 
 ## Test 17 · Q16 — Une carte cadeau de 50 euros
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Une carte cadeau de 50 euros](../../../static/study/images/ce/9990a2a8d5f8a33ae52c.webp)
+Félicitations !
+
+==Vous avez gagné== une carte cadeau de 50 €. ==Vous pouvez l’utiliser pour acheter== tous nos produits de beauté.
+
+==Attention==, ==vous ne pouvez pas== l’échanger contre de l’argent ou ==la donner== à une autre personne. ==Si vous la perdez==, vous n’êtes pas remboursé.
 
 **Question 16.** Qu’est-ce qu’on peut faire avec cette carte ?
 
@@ -1641,10 +1737,10 @@ Please note that you can’t exchange it for cash or give it to someone else. If
 
 ## Test 17 · Q15 — Traverser la rue les yeux sur son téléphone
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Traverser la rue les yeux sur son téléphone](../../../static/study/images/ce/43854284a27fb1fd4ad0.webp)
+En Sardaigne (Italie), ==les piétons qui traversent tout en regardant leur téléphone== peuvent recevoir ==une amende==. Cette mesure fait suite à une augmentation du nombre d’accidents entre des véhicules et des piétons inattentifs. En effet, ils n’attendent pas les voitures parce qu’ils sont ==concentrés sur leur écran== au lieu de regarder autour d’eux.
 
 **Question 15.** Quel est le sujet de cet article ?
 
@@ -1702,10 +1798,12 @@ In Sardinia, Italy, pedestrians who cross the road while looking at their phones
 
 ## Test 17 · Q14 — Une soirée autour du livre de jeunesse
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une soirée autour du livre de jeunesse](../../../static/study/images/ce/c084e5eba5ea91899d88.webp)
+Lundi prochain, en France, ==les librairies== organisent une soirée du livre de jeunesse.
+
+==Au programme==, des activités pour enfants et ==des dégustations de desserts==. On pourra aussi ==voir sur grand écran les princes et princesses== du cinéma.
 
 **Question 14.** Que pourra-t-on faire aux soirées du livre ?
 
@@ -1765,10 +1863,12 @@ The programme includes activities for children and dessert tastings. Visitors wi
 
 ## Test 17 · Q13 — Les plantes d’intérieur au banc d’essai
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les plantes d’intérieur au banc d’essai](../../../static/study/images/ce/7af42d8058687f131798.webp)
+Des chercheurs français viennent d’==évaluer la capacité== de certaines plantes d’intérieur à ==purifier l’air de la maison==.
+
+==Pour vérifier== l’action « nettoyage de l’air » de certaines plantes d’intérieur, ==des tests== ont été menés dans le cadre d’un programme appelé Phytair. Lancé il y a quelques années, ce programme de recherche est destiné à ==en apprendre plus== sur les différentes plantes connues pour ==leurs bénéfices sur l’air intérieur== des bâtiments.
 
 **Question 13.** Quel est le but de cette recherche sur les plantes d’intérieur ?
 
@@ -1828,10 +1928,16 @@ To check the “air-cleaning” action of some houseplants, tests were carried o
 
 ## Test 17 · Q12 — De Paris à Toronto en juillet
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![De Paris à Toronto en juillet](../../../static/study/images/ce/b2ddb36cc4b44b083592.webp)
+Vous êtes ==une famille parisienne== et vous voulez passer vos vacances au Canada ?
+
+==Venez chez nous à Toronto== en juillet et ==nous irons chez vous== en France ==au même moment== !
+
+Notre maison est agréable. Il y a ==quatre chambres==, un jardin et une piscine.
+
+Pour plus d’informations, contactez-nous à l’adresse beaulieu.toronto@mail.ca.
 
 **Question 12.** Qu’est-ce que la famille Beaulieu veut faire avec sa maison en juillet ?
 
@@ -1896,10 +2002,10 @@ For more information, contact us at beaulieu.toronto@mail.ca.
 
 ## Test 17 · Q11 — Marché facile au supermarché
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Marché facile au supermarché](../../../static/study/images/ce/91bd9bb446f1b7a44051.webp)
+Marché facile est une application pour téléphone portable qui ==vous conseille les bons fruits et légumes de saison== dans les supermarchés. Elle donne aussi des informations sur ==le fromage, la viande et le poisson==.
 
 **Question 11.** À quoi sert cette application ?
 
@@ -1957,10 +2063,12 @@ Marché facile is a mobile phone app that recommends good seasonal fruit and veg
 
 ## Test 17 · Q10 — Les Galeries Lafayette et le Louvre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les Galeries Lafayette et le Louvre](../../../static/study/images/ce/3c25f1ecde814208603a.webp)
+LE SAVIEZ-VOUS ?
+
+Les Galeries Lafayette sont aujourd’hui ==le site le plus visité à Paris après le musée du Louvre== ! ==Vous pouvez y trouver== des vêtements à la mode, des objets pour la maison ou encore ==des articles de cuisine==.
 
 **Question 10.** Qu’est-ce qu’on apprend sur ce magasin ?
 
@@ -2020,10 +2128,10 @@ Today, Galeries Lafayette is the most visited place in Paris after the Louvre Mu
 
 ## Test 17 · Q9 — Les promesses de « Nuit sommeil »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Les promesses de « Nuit sommeil »](../../../static/study/images/ce/9b2d4eda320c565c1d59.webp)
+Le ==soin== d’origine naturelle « Nuit sommeil » est étudié pour ==les peaux fragiles==. Il corrige les ==signes de fatigue== et ==réveille votre visage==. Votre peau est parfaite, même en plein hiver.
 
 **Question 9.** Qu’est-ce que « Nuit Sommeil » ?
 
@@ -2080,10 +2188,16 @@ The natural skincare product “Nuit sommeil” is designed for delicate skin. I
 
 ## Test 17 · Q8 — Une semaine en Italie pour deux
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Une semaine en Italie pour deux](../../../static/study/images/ce/8f72aa797aab052203ee.webp)
+Madame Chanmont,
+
+==Vous avez participé== à notre concours et ==vous avez gagné== un séjour d’une semaine ==tout compris== (transport, hébergement, restauration) pour deux personnes en Italie !
+
+==Prenez contact par courriel== avec ==notre service clientèle== pour avoir toutes les informations.
+
+Le service commercial.
 
 **Question 8.** Que doit faire Madame Chammont ?
 
@@ -2147,10 +2261,10 @@ The sales department.
 
 ## Test 17 · Q7 — Un cinéma au cœur de la ville
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un cinéma au cœur de la ville](../../../static/study/images/ce/c5e34d514c79c18a3ace.webp)
+==Un cinéma historique en centre-ville==, c’est exceptionnel ! La famille propriétaire de ==ce monument== n’a pas changé depuis son ouverture ==en 1911==. Dans ses ==sept salles==, vous trouverez des films internationaux et des événements de qualité ==chaque semaine==.
 
 **Question 7.** Qu’est-ce qu’on apprend sur ce cinéma ?
 
@@ -2208,10 +2322,16 @@ A historic cinema right in the city centre is quite something! The same family h
 
 ## Test 17 · Q6 — Des nouvelles de Camille à Montpellier
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Des nouvelles de Camille à Montpellier](../../../static/study/images/ce/1699f84040394ddd4b70.webp)
+Salut Éric !
+
+==J’ai fini les cours== et je suis ==maintenant à Montpellier==. ==Je suis serveuse dans un restaurant depuis une semaine==. C’est fatigant, mais j’apprends beaucoup !
+
+==Je serai à Paris à la fin des vacances== d’été pour te voir avec les copains.
+
+Camille.
 
 **Question 6.** Qu’est-ce que Camille explique ?
 
@@ -2275,10 +2395,16 @@ Camille.
 
 ## Test 17 · Q5 — Le salon des saveurs de la région
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Le salon des saveurs de la région](../../../static/study/images/ce/d9901784850578707db7.webp)
+==Salon gastronomique== le 17 mars.
+
+Venez à la rencontre des agriculteurs, producteurs et ==chefs de votre région== !
+
+Vous pourrez discuter avec eux et ==goûter leurs délicieux produits== : ==pommes, fromages, beurre, miel==, etc. !
+
+Participez au ==concours de la meilleure recette== !
 
 **Question 5.** Qu’est-ce qu’on peut faire dans ce salon ?
 
@@ -2341,10 +2467,12 @@ Enter the competition for the best recipe!
 
 ## Test 17 · Q4 — Des conseils pour repeindre son appartement
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Des conseils pour repeindre son appartement](../../../static/study/images/ce/24ff6914c2dc9e1bb347.webp)
+Vous souhaitez ==repeindre l’intérieur== de votre appartement ?
+
+==Suivez nos conseils== pour réussir et avoir ==un résultat professionnel==. Sur Créadéco.com, nous vous accompagnons aussi pour ==le choix de la couleur de la peinture== de ==votre cuisine ou votre salon==.
 
 **Question 4.** Qu’est-ce que ce site internet propose ?
 
@@ -2404,10 +2532,25 @@ Follow our advice to do the job well and get professional results. At Créadéco
 
 ## Test 17 · Q3 — Le menu de La bonne fourchette
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="menu">
 <summary>Document et question</summary>
 
-![Le menu de La bonne fourchette](../../../static/study/images/ce/75d54d4b5ae67f32952f.webp)
+Restaurant
+La bonne fourchette
+
+Formule légère
+Salade au choix — 9 €
+
+Formule express
+Plat du jour — 12,50 €
+
+==Formule déjeuner — 16 €==
+(==1/2 eau minérale et café compris==)
+Entrée + plat du jour
+Plat du jour + dessert
+
+Formule plaisir — 20 €
+Entrée + plat du jour + dessert
 
 **Question 3.** Combien coûte la formule avec boisson ?
 
@@ -2453,7 +2596,7 @@ Starter + dish of the day + dessert
 
 **B.** The express meal lists the dish of the day alone. The water and coffee appear below the next heading.
 
-**C.** *Compris* means included in the price. **The water and coffee** are listed directly under *Formule déjeuner*, on the €16 offer.
+**C.** *Compris* means “included.” Find *eau minérale et café compris*, then look at the price of that same menu, *Formule déjeuner*. **The €16 meal includes both water and coffee.**
 
 **D.** The €20 meal adds a third course. It lists a starter, a main and dessert, but makes no promise about drinks.
 
@@ -2479,10 +2622,16 @@ Starter + dish of the day + dessert
 
 ## Test 17 · Q2 — Une sortie scolaire à la mer
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Une sortie scolaire à la mer](../../../static/study/images/ce/1e0c307b704b8405d695.webp)
+Chers parents,
+
+Les classes de notre école passeront la journée de vendredi à la mer. ==Le pique-nique de midi== (==sandwichs et boisson==) ==sera fourni par la cantine==.
+
+==Il va faire très chaud, alors pensez aux casquettes==. Les manteaux et les pulls sont ==inutiles==.
+
+La directrice
 
 **Question 2.** Qu’est-ce que les parents doivent donner aux enfants ?
 
@@ -2547,10 +2696,20 @@ The principal
 
 ## Test 17 · Q1 — Des nouvelles de l’île d’Arz
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Des nouvelles de l’île d’Arz](../../../static/study/images/ce/55ed2916e3c8cb28a5dc.webp)
+==Chère Mamie==,
+
+==Cet été==, ==j’ai pris le bateau== pour l’île d’Arz, ==en Bretagne==.
+
+==J’y ai fait du camping==, j’ai profité des belles plages et j’ai mangé des crêpes bretonnes délicieuses !
+
+==J’ai rencontré== Benjamin et ses copains. ==Nous avons fait du vélo== ensemble, c’était super !
+
+Je t’embrasse !
+
+Laura
 
 **Question 1.** Quel est le but de cette lettre ?
 

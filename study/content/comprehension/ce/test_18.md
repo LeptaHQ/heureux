@@ -29,11 +29,11 @@ Try reading Q27 and Q38 aloud in two voices. How would the advertiser say *susci
 | 30 · Learning to interpret what’s on screen | *éducation à l’image*, *malgré*, *seules quelques-unes*, *en boucle*, *éclairer le public*, *savoir choisir et interpréter* | If so much information is available, why do we keep seeing the same few images? What would the writer teach viewers to do for themselves? |
 | 29 · The decline of insects | *en déclin*, *servent de nourriture*, *si les modes de production alimentaire*, *ne changent pas*, *sur la voie de l’extinction* | Read the condition before the forecast. What would people need to change to prevent the predicted loss? |
 | 28 · Who gets into elite schools | *on a cru*, *entretenir la reproduction des élites*, *écarter insidieusement*, *origine sociale*, *il existe une alternative* | What did people once believe about the exams? What problem are the two proposals meant to solve? |
-| 27 · Advertising in the Lyon metro | *se faire racoler*, *j’ai été sidéré*, *pour être fier de lui*, *il se félicite*, *plus d’impact*, *accaparer toujours plus notre attention* | Which words belong to the advertiser? Which ones tell you what it feels like to be the passenger looking at the screen? |
+| 27 · Advertising in the Lyon metro | *se faire racoler*, *j’ai été sidéré*, *peut être fier de lui*, *il se félicite*, *plus d’impact*, *accaparer toujours plus notre attention* | Which words belong to the advertiser? Which ones tell you what it feels like to be the passenger looking at the screen? |
 | 26 · Two ways of parenting | *sans être d’accord sur tout*, *à une condition*, *valeurs fondamentales* | What must the parents agree on, and where can they still do things differently? |
 | 25 · A dog at school | *à part entière*, *une présence apaisante*, *tisser un lien*, *au lieu d’être sur leur téléphone*, *ils dialoguent*, *des copains* | What do the pupils spend less time doing when Naya is around? Which small changes show how they relate to her? |
 | 24 · An appeal to save a château | *un champignon ronge des édifices*, *une campagne de restauration*, *en sollicitant les internautes*, *à partir de 15 €*, *les contributeurs*, *pourront recevoir* | What is damaging the château? Which way does the money flow, and which way do the tickets and invitations go? |
-| 23 · The size of urban mosquitoes | *s’est réveillé plus tôt*, *pondre frénétiquement*, *les larves se nourrissent*, *les eaux stagnantes usées*, *plus il fait chaud*, *des moustiques de tailles XXL* | Which stage of the insect’s life involves feeding? What link does the writer actually state between heat and large mosquitoes, and what must you infer? |
+| 23 · The size of urban mosquitoes | *s’est réveillé plus tôt*, *pondre frénétiquement*, *les larves se nourrissent*, *les eaux stagnantes usées*, *plus il fait chaud*, *des moustiques de taille XXL* | Which stage of the insect’s life involves feeding? What link does the writer actually state between heat and large mosquitoes, and what must you infer? |
 | 22 · Changing expectations at campsites | *de plus en plus*, *plus fortunés*, *les tentes meublées*, *classés 3 à 5 étoiles*, *existaient peu auparavant*, *ce n’est plus vrai* | What would a family used to a hotel find at a campsite today? Were these options once rare, or did they not exist at all? |
 | 21 · The appeal of Nantes | *grâce à son dynamisme culturel*, *son renouveau*, *le goût du risque*, *une vraie boîte à idées*, *toujours en quête de nouvelles manières* | What does the writer credit for the city’s appeal? When the writer calls Nantes a box full of ideas, what are people doing with those ideas? |
 | 20 · A summer programme for curious children | *les grandes vacances*, *se détendre*, *curieux de tout*, *des ateliers scientifiques*, *des centres de vacances* | What two things does the writer say children need or enjoy? How does the offer answer both at once? |
@@ -61,10 +61,14 @@ Try reading Q27 and Q38 aloud in two voices. How would the advertiser say *susci
 
 ## Test 18 · Q39 — Ce que cherchent les touristes aujourd’hui
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce que cherchent les touristes aujourd’hui](../../../static/study/images/ce/217407f1249185de1830.webp)
+De nombreuses destinations prisées des touristes s’inquiètent des foules sans cesse plus denses qui viennent les envahir. Dégradation et usure des sites, exclusion des populations locales : ==la manne financière== apportée par ces hordes de visiteurs ne suffit plus à calmer les mécontents et la sensibilité croissante au gâchis énergétique allonge l’acte d’accusation.
+
+Le tourisme de masse ==avait accompagné== et symbolisé la démocratisation des loisirs et le rapprochement des peuples. Il se trouve ==désormais== dans une impasse après avoir pris la forme de monstrueuses migrations dont le principe ==n’est plus de découvrir== et de s’ouvrir, ==mais de se désennuyer==.
+
+Le voyage n’est plus le lent cheminement de ceux qui ==cherchaient à apprendre==, mais l’expression d’==une quête de sens== désespérée de populations culturellement désorientées.
 
 **Question 39.** Selon l’article, que recherchent ceux qui font du tourisme ?
 
@@ -128,10 +132,12 @@ Travel is no longer the slow journey of people eager to learn. Instead, it expre
 
 ## Test 18 · Q38 — Quand un romancier lit son propre livre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quand un romancier lit son propre livre](../../../static/study/images/ce/a397f0216f7e32dd5888.webp)
+Il est incroyable que la perspective d’avoir à lire son propre livre en public n’ait jamais fait renoncer un écrivain à l’écrire. Rien n’est extravagant comme ces émissions littéraires où ils sont régulièrement requis de ==sacrifier à ce rituel== qui suppose tout de même une habitude, ==une habileté== pour ne pas dire une technique, qui ne sont ==pas données à tous les romanciers==.
+
+La plupart n’osent pas refuser, ==en quoi ils ont tort==. Pour les convaincre de renoncer à ce dernier avatar de leur vanité, il suffirait de les emmener, un soir, ==écouter des comédiens== lira leur livre. Le principe : si l’on est lucide et de bonne foi, ==on ne se remet pas== d’une telle épreuve.
 
 **Question 38.** Que pense cet écrivain de la lecture publique d’un roman par son auteur ?
 
@@ -162,7 +168,7 @@ Most don’t dare refuse, and they’re wrong about that. To persuade them to gi
 
 **A.** This is a close alternative. The writer explicitly mentions *une habileté* and *une technique*, then praises actors by implication. But that need for skill is the reason for the criticism. It stops short of saying that a novelist must have acting talent.
 
-**B.** **B is the recorded answer.** The writer says novelists are wrong to agree to read aloud and imagines how painful it would be to hear an actor read the very same book better. The implication is that **an author’s own delivery can make good writing sound worse than it is**. The damage is to how the writing comes across, not to the words on the page.
+**B.** Reading aloud takes skills *pas données à tous les romanciers*, not every novelist has. Hearing an actor read the same book better would expose the difference. **A poor reading by the author can make good writing sound worse than it is.**
 
 **C.** The author calls these literary programmes extravagant in the sense of absurd. The fact that readings are a regular feature on television is no endorsement of the format.
 
@@ -192,10 +198,14 @@ Most don’t dare refuse, and they’re wrong about that. To persuade them to gi
 
 ## Test 18 · Q37 — Éliane Viennot et l’écriture inclusive
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Éliane Viennot et l’écriture inclusive](../../../static/study/images/ce/b66cfed15e6c1f023c98.webp)
+Défenseur-e-s et détracteur-e-s de l’écriture inclusive, qui consiste à féminiser les mots en plaçant entre des points la terminaison du féminin, ==s’écharpent== sur cet épineux sujet.
+
+==Pour Éliane Viennot==, il est important de défendre l’écriture inclusive qui, en remaniant l’orthographe, vise à ==combattre les stéréotypes sexistes==. Selon elle, ==la langue structure notre représentation du monde==. Apprendre aux plus jeunes que ==le masculin l’emporte sur le féminin== ==ne peut guère contribuer à forger des consciences égalitaristes==.
+
+Elle rappelle de surcroît que la langue française a longtemps été ==plus égalitaire== qu’elle ne l’est aujourd’hui : il y a eu une masculinisation délibérée du langage ==à partir du XVIIe siècle==. Ceux qui se piquaient alors de définir le bon usage en ont profité pour renforcer l’ordre masculin.
 
 **Question 37.** Que pense Éliane Viennot de l’écriture inclusive ?
 
@@ -221,7 +231,7 @@ She also points out that for a long time French was more egalitarian than it is 
 | --- | --- | --- |
 | A | Elle favorise l’évolution des mentalités. | It helps change attitudes. |
 | B | Elle incarne une première historique. | It represents a historical first. |
-| C | Elle permet de moderniser la lexique. | It makes it possible to modernize vocabulary. |
+| C | Elle permet de moderniser le lexique. | It makes it possible to modernize vocabulary. |
 | D | Elle reflète les clivages de la société. | It reflects divisions in society. |
 
 **Answer: A**
@@ -258,10 +268,12 @@ She also points out that for a long time French was more egalitarian than it is 
 
 ## Test 18 · Q36 — Ce que les reporters rapportent à leurs lecteurs
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce que les reporters rapportent à leurs lecteurs](../../../static/study/images/ce/82d5a1ed24448c35f75e.webp)
+Il est rare que les journalistes de notre mensuel ou moi-même rentrions de reportage en renonçant à rédiger un article. La plupart du temps, les découvertes que nous faisons sont comme ==de grands bols d’air== : elles ==annihilent tout défaitisme==, font disparaître la fatalité ambiante et ==ouvrent de nouveaux horizons==.
+
+Nous rencontrons des hommes et des femmes qui nous expliquent leurs envies, leurs rêves, leur utopie, et comment ils s’y prennent pour, ==à leur échelle==, faire évoluer le monde. C’est simple, c’est lent, c’est « proprement humain ». Il est tellement jouissif de pouvoir se dire que nous allons pouvoir partager tous ces « ==petits riens== » avec nos abonnés !
 
 **Question 36.** Quel est le parti pris de ces journalistes ?
 
@@ -322,10 +334,15 @@ We meet men and women who tell us about their hopes, their dreams, their vision 
 
 ## Test 18 · Q35 — Partir par choix ou par obligation
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Partir par choix ou par obligation](../../../static/study/images/ce/2cbfbdcb4af2d6d7da68.webp)
+Que pensent les Français de la mobilité territoriale ?
+
+Si la mobilité n’est ==ni bonne, ni mauvaise en soi==, elle peut être perçue de manière radicalement différente en fonction des circonstances dans lesquelles elle se réalise et surtout du fait ==d’être choisie ou non==.
+
+Des mobilités personnelles, professionnelles et spatiales, ==voulues et recherchées==, peuvent être ==un facteur d’épanouissement== individuel et professionnel pour certains groupes favorisés, alors qu’elles peuvent être ==un facteur de précarité== pour les groupes défavorisés, notamment ==si elles sont subies==.
+D’après theconversation.com
 
 **Question 35.** Quand une mobilité territoriale est-elle vécue ?
 
@@ -390,10 +407,14 @@ Changes in personal life, work or location that people want and actively seek ca
 
 ## Test 18 · Q34 — Les microagressions sur les campus
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les microagressions sur les campus](../../../static/study/images/ce/fc50faebf3d4b9d0af01.webp)
+Un nouveau mot se banalise sur les campus américains : « microagression ». Qualifiant les blessures subtiles qui affectent les individus exposés à une forme de dévalorisation ==par le langage==, il alimente le débat sur ==la liberté d’expression==.
+
+Forgé dans les années 1970, le terme a été développé à partir de 2007 par Derald Wing Sue qui le définit ainsi : des insultes ou attitudes intentionnelles ou non qui communiquent des messages hostiles ou méprisants ==envers des personnes== sur la seule base de leur appartenance à ==un groupe marginalisé==.
+
+Des universités ont mis en place des mécanismes de ==prévention== et de dénonciation de ces microagressions ==mais certains redoutent== que l’excès de précaution ne vienne ==tuer le débat d’idées==.
 
 **Question 34.** Qu’apprend-on sur les microagressions ?
 
@@ -420,7 +441,7 @@ Some universities have set up ways to prevent and report these microaggressions,
 | A | Ce sont des blessures corporelles superficielles. | They are minor physical injuries. |
 | B | Elles sont commises par des groupes minoritaires. | They are committed by minority groups. |
 | C | Les autorités universitaires s’en préoccupent peu. | University authorities pay little attention to them. |
-| D | Lutter contre elle peut nuire à certaines libertés. | Fighting them can harm certain freedoms. |
+| D | Lutter contre elles peut nuire à certaines libertés. | Fighting them can harm certain freedoms. |
 
 **Answer: D**
 
@@ -457,10 +478,12 @@ Some universities have set up ways to prevent and report these microaggressions,
 
 ## Test 18 · Q33 — Quand le travail saisonnier fait prendre la route
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quand le travail saisonnier fait prendre la route](../../../static/study/images/ce/326da1e6ce13a5996875.webp)
+Les néo-nomades ont souvent moins de 30 ans et vivent dans leur camion ou d’anciens cars scolaires transformés en caravane ou camping-car. Ces nouveaux voyageurs intermittents vont d’un lieu à l’autre, ==au gré des impératifs== de leur travail, ==souvent saisonnier== et forment une population hétérogène.
+
+Ils résolvent la difficulté d’==accéder à un logement== lorsque l’on n’a ==pas de travail permanent== en se posant en marge de notre paysage contemporain : aux abords des routes secondaires, dans la périphérie des villes, le long des rails, sur des friches ou des terrains privés. Les néo-nomades forment ==de fait== une entité structurée au cœur de notre société individualiste.
 
 **Question 33.** Selon le journaliste, quelle est l’origine du néo-nomadisme ?
 
@@ -521,10 +544,12 @@ They deal with the difficulty of finding housing without a permanent job by sett
 
 ## Test 18 · Q32 — Un théâtre qui fait parler le public
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un théâtre qui fait parler le public](../../../static/study/images/ce/530d04718ef969a63c20.webp)
+Depuis un an, l’association du Théâtre de la Poudrerie, située à Sevran, à quelques kilomètres de Paris, organise ==des représentations gratuites à domicile== d’une pièce inédite. Pour cela, l’association a convié une auteure professionnelle à venir en résidence pour l’écrire. Elle a recueilli ==le témoignage== d’une trentaine d’habitantes sur le thème du pouvoir féminin, puis écrit son texte à partir de cette matière première.
+
+==L’enjeu pour cette association== est que les spectateurs ==s’approprient la pièce== : quand il y a un phénomène d’identification, ==la parole se libère== lors de ==la rencontre qui suit== la représentation. Ce phénomène est amplifié par ce cadre intimiste qui favorise le rapprochement des spectateurs et des comédiens.
 
 **Question 32.** Quel objectif poursuit cette association avec ce projet ?
 
@@ -586,10 +611,12 @@ The association’s aim is for audience members to make the play their own: when
 
 ## Test 18 · Q31 — Les Millennials au travail
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les Millennials au travail](../../../static/study/images/ce/81e0945f17fca89ce126.webp)
+Là où leurs prédécesseurs rêvaient d’un contrat à durée indéterminée, les Millennials (génération née entre 1980 et 2000) sont ==en quête d’expériences diversifiées==. Beaucoup ont déjà connu le chômage et ont conscience de l’obsolescence de leurs compétences et de leur diplôme, d’où leur sentiment de n’avoir rien à perdre.
+L’heure n’est plus à la relation de ==subordination==, mais à la ==coopération==. Au quotidien, il y a de quoi déconcerter les managers… Un Millénial accepte qu’on lui explique ==le sens du travail== mais ==pas la manière de le faire==. Face à ces collaborateurs qui font rimer bien-être professionnel avec connexion, confiance, autonomie et flexibilité, il faut en finir avec le syndrome de la ==hiérarchie pyramidale==.
+D’après lesechos.fr
 
 **Question 31.** Qu’apprend-on sur les Millennials dans le monde du travail ?
 
@@ -648,10 +675,15 @@ The time for subordination is over; the time for cooperation has arrived. In eve
 
 ## Test 18 · Q30 — Apprendre à lire les images
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Apprendre à lire les images](../../../static/study/images/ce/d3a1d663dd32c52be3df.webp)
+À l’ère de l’écran généralisé, les images ont pris une place déterminante dans notre culture visuelle. En quelques années, elles ont connu une double évolution : d’une part, leur multiplication industrielle ; d’autre part, leur cumul et leur circulation planétaire grâce à Internet.
+
+Cette réalité pose des questions de plus en plus importantes en termes d’==éducation à l’image== et plus généralement aux médias. En effet, ==malgré== un nombre presque illimité d’informations disponibles, ==seules quelques-unes== nous sont diffusées ==en boucle==.
+
+Il est donc absolument nécessaire de développer des médias relais et d’==éclairer le public== par ==une pédagogie== visant à ==savoir choisir et interpréter== les médias et leurs images.
+D’après sciences humaines.com
 
 **Question 30.** Quel problème évoque le journaliste ?
 
@@ -714,10 +746,13 @@ It’s therefore essential to develop media outlets that can pass information on
 
 ## Test 18 · Q29 — Le déclin des insectes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le déclin des insectes](../../../static/study/images/ce/47513b2725525be81f53.webp)
+Plus de 40 % des espèces d’insectes sont ==en déclin== et un tiers sont menacés. Leur taux de mortalité est huit fois plus rapide que celui des mammifères. À ce rythme, s’inquiètent les scientifiques, les insectes pourraient disparaître d’ici un siècle. Cette prévision est préoccupante car ils sont essentiels au bon fonctionnement de tous les écosystèmes. Ils pollinisent les plantes, recyclent les nutriments et ==servent de nourriture== aux autres animaux.
+
+Leur disparition « aura des conséquences catastrophiques à la fois pour les écosystèmes de la planète et pour la survie de l’humanité ». « ==Si les modes de production alimentaire ne changent pas==, les insectes dans leur ensemble s’engageront ==sur la voie de l’extinction== dans quelques décennies », écrivent les chercheurs.
+D’après lemonde.fr
 
 **Question 29.** D’après l’article, qu’est-ce qui est à l’origine de la disparition des insectes ?
 
@@ -776,10 +811,14 @@ Their disappearance “will have catastrophic consequences both for the planet�
 
 ## Test 18 · Q28 — Les concours et l’égalité des chances
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les concours et l’égalité des chances](../../../static/study/images/ce/5c7a4ffaba5ad2631983.webp)
+Supprimer les concours des grandes écoles ? Changer nos élites ? Le débat a ouvert grand la porte aux envies de bousculer la formation de la jeunesse.
+
+Pendant longtemps, ==on a cru== que les concours étaient d’indépassables garants de l’idéal républicain d’égalité. On a mis beaucoup de temps à se rendre compte qu’ils pouvaient ==entretenir la reproduction des élites== ou ==écarter insidieusement une partie des jeunes==, en fonction de leur ==origine sociale==, voire ethnique.
+
+De ce constat certains déduisent qu’il faut introduire des discriminations positives au sein des concours existants. Mais ==il existe une alternative== pour répondre rapidement à cette nécessité de démocratisation : reconnaître d’autres compétences dans les processus de sélection comme l’esprit d’entraide, de solidarité et de coopération.
 
 **Question 28.** Qu’apprend-on sur les concours ?
 
@@ -842,10 +881,14 @@ Some conclude that affirmative action should be introduced into existing exams. 
 
 ## Test 18 · Q27 — Des écrans sur les quais du métro lyonnais
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des écrans sur les quais du métro lyonnais](../../../static/study/images/ce/a78740562ae764ccfab5.webp)
+Prendre le métro à Lyon est devenu compliqué pour celui qui ne veut pas ==se faire racoler==. En découvrant l’écran publicitaire géant installé à la station Bellecour, ==j’ai été sidéré==.
+
+Le publicitaire, qui a reçu la bénédiction des élus pour installer cet écran géant et près de cent écrans de télévision de 2 m² sur les quais, ==peut être fier de lui==. ==Il se félicite== d’ailleurs, sur son site Internet, de « susciter encore plus d’émotion ».
+
+Générer des sentiments, de la peur ou de la joie, c’est s’assurer que le message publicitaire aura ==plus d’impact==. Il pourra alors vendre plus cher aux marques le droit d’==accaparer toujours plus notre attention==.
 
 **Question 27.** Quelle est l’attitude de l’auteur vis-à-vis de cette campagne publicitaire ?
 
@@ -909,10 +952,12 @@ Arousing feelings, whether fear or joy, is a way to make sure an advertising mes
 
 ## Test 18 · Q26 — Deux parents, deux méthodes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Deux parents, deux méthodes](../../../static/study/images/ce/9d2be5fa88e3715879cb.webp)
+Dans les familles, il y a des conflits entre les parents, tout simplement parce que chacun a son style éducatif, ses valeurs, son expérience et sa culture familiale. Chacun a ses idées sur le rôle d’un père, d’une mère, la place d’un enfant… Et quand chacun veut les mettre en application, il se heurte à celles de l’autre et ça crée des disputes dans le couple. C’est inévitable, tout à fait normal et il n’y a pas à s’en inquiéter.
+
+On peut parfaitement éduquer son enfant ==sans être d’accord sur tout==, ==à une condition== : que les parents s’entendent sur ==les valeurs fondamentales== qu’ils veulent lui donner et qu’ils respectent les méthodes éducatives de l’autre même s’ils ne les approuvent pas.
 
 **Question 26.** Selon l’article, que doivent faire les parents en matière d’éducation ?
 
@@ -970,10 +1015,12 @@ Parents can raise a child without agreeing on everything, provided that they agr
 
 ## Test 18 · Q25 — Naya au lycée agricole de Valdoie
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Naya au lycée agricole de Valdoie](../../../static/study/images/ce/6b031b0003fc6e14dfb2.webp)
+Naya a rejoint le lycée agricole de Valdoie en janvier. Cette chienne, appartenant au documentaire de l’établissement, est l’un des seuls animaux de compagnie présents en France en milieu scolaire. Si elle est dans les locaux du lycée, ce n’est pas par hasard : l’établissement a décidé de l’associer ==à part entière== à son projet pédagogique.
+
+« Elle apporte ==une présence apaisante== et permet aux élèves de ==tisser un lien==, ==au lieu d’être sur leur téléphone== portable, ==ils dialoguent== beaucoup avec elle. » D’autre part, Naya s’est fait ==des copains== pour se promener, pour jouer, pour être câlinée, pour causer… et tous respectent son sommeil. C’est une belle carrière qui se dessine pour Naya, nous en sommes très heureux et nous souhaitons qu’elle apporte beaucoup de satisfaction aux élèves… et à ses maîtres.
 
 **Question 25.** Quel est l’intérêt de la présence de NAYA ?
 
@@ -1033,10 +1080,14 @@ Naya joined the agricultural high school in Valdoie in January. This dog, who be
 
 ## Test 18 · Q24 — Un appel pour sauver le château de la Bussière
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un appel pour sauver le château de la Bussière](../../../static/study/images/ce/f43fa44ac9b784ca9893.webp)
+Le château de la Bussière est une demeure du 17e siècle, située dans le Loiret. Surnommé le « château des Pêcheurs », il possède des collections d’objets rares sur la pêche. Sans oublier un superbe parc. Aujourd’hui, ce monument est confronté à un fléau : ==un champignon ronge des édifices==.
+
+Les propriétaires ont déjà lancé ==une campagne de restauration== mais le champignon s’attaque aussi à d’autres parties du domaine.
+
+Les maîtres des lieux souhaitent que le bâtiment retrouve son éclat ==en sollicitant les internautes==. ==À partir de 15 €==, ==les contributeurs pourront recevoir== des entrées gratuites, l’inscription de leur nom sur une plaque dans le château ou bien encore un dîner avec les propriétaires.
 
 **Question 24.** D’après l’article, à quoi les internautes sont-ils encouragés ?
 
@@ -1098,10 +1149,14 @@ The owners are appealing to internet users to help restore the building to its f
 
 ## Test 18 · Q23 — Des moustiques de taille XXL
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des moustiques de taille XXL](../../../static/study/images/ce/b8d9a260b5caba162c63.webp)
+Le « moustique urbain », c’est son nom, qui hivernait depuis octobre, s’est réveillé plus tôt. Et une fois d’attaque, les mâles sont immédiatement allés féconder les femelles, qui se sont mises à pondre frénétiquement.
+
+Là où l’on ne rit plus, c’est quand on sait que ==les larves se nourrissent de matières organiques== contenues dans les eaux stagnantes usées qui leur servent de nurseries et que, ==plus il fait chaud, plus il y a des moustiques de taille XXL== qui, sans que les scientifiques sachent pourquoi, délaissent les oiseaux pour s’attaquer de préférence aux humains.
+
+Il ne nous reste plus qu’à courir acheter du répulsif !
 
 **Question 23.** Pourquoi les moustiques sont-ils plus gros que d’habitude ?
 
@@ -1136,7 +1191,7 @@ All we can do now is rush out and buy repellent!
 
 **B.** *Pondre frénétiquement* describes laying eggs at a frantic pace. That hardly suggests a drop in egg laying, and it doesn’t explain the size of each insect.
 
-**C.** **C is the recorded answer and the best fit by elimination.** The larvae feed on organic matter, and the passage goes on to mention more XXL mosquitoes in hot weather. The key assumes plentiful feeding helped them grow. This version never actually says the larvae ate more than usual.
+**C.** *Les larves se nourrissent* tells us that the larvae feed on organic matter. The key assumes **a plentiful food supply helped them grow larger**. The passage links hot weather to more XXL mosquitoes, but it never says the larvae ate more than usual. C is an inference, not a proven cause.
 
 **D.** The mosquito woke up *plus tôt*, earlier than usual. That points away from a longer winter rest.
 
@@ -1163,10 +1218,12 @@ All we can do now is rush out and buy repellent!
 
 ## Test 18 · Q22 — Le camping change de standing
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le camping change de standing](../../../static/study/images/ce/8ee82db024e5431fdcb2.webp)
+En quelques années, le camping est devenu le premier mode d’hébergement touristique, devant les hôtels, les résidences et les villages de vacances. « Les familles qui louaient des villas ou partaient à l’hôtel choisissent ==de plus en plus== ce type de séjour en plein air et tout compris », déclare un expert.
+
+Ces nouveaux adeptes du camping, souvent ==plus fortunés==, se tournent vers ==les tentes meublées==, chalets et mobil-homes ==classés 3 à 5 étoiles== qui ==existaient peu auparavant==. Il y a quelques années, certains avaient honte de dire : « Je suis allé au camping. » Aujourd’hui, ==ce n’est plus vrai==.
 
 **Question 22.** Que constate l’expert à propos du camping ?
 
@@ -1195,7 +1252,7 @@ These new camping enthusiasts, who are often better off, are turning to furnishe
 
 **Answer: A**
 
-**A.** Furnished tents, chalets and three- to five-star mobile homes used to be rare. Now they attract families accustomed to villas and hotels. **Campers have access to much more comfortable accommodation than before.**
+**A.** *Les tentes meublées* are furnished tents. They and other well-equipped options *existaient peu auparavant*, used to be rare. **Campers can now stay in much more comfort than before.**
 
 **B.** *En plein air* means outdoors. It doesn’t tell us how much energy these sites use or what impact they have on the environment.
 
@@ -1226,10 +1283,12 @@ These new camping enthusiasts, who are often better off, are turning to furnishe
 
 ## Test 18 · Q21 — Nantes, une ville pleine d’idées
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Nantes, une ville pleine d’idées](../../../static/study/images/ce/7223882bf2063e0d6212.webp)
+La ville de Nantes a de quoi séduire ==grâce à son dynamisme culturel==. ==Son renouveau==, débuté il y a plus de deux décennies, est exceptionnel. Elle a retrouvé ==le goût du risque==, un grain de folie et un peu de naïveté.
+
+Nantes, la bourgeoise cité des ducs de Bretagne, est ==une vraie boîte à idées==, ==toujours en quête de nouvelles manières== de conjuguer le « vivre ensemble ». Pas étonnant qu’elle connaisse une des plus fortes croissances des métropoles de France.
 
 **Question 21.** Qu’est-ce qui attire les gens à Nantes ?
 
@@ -1289,10 +1348,14 @@ Nantes, the bourgeois city of the dukes of Brittany, is a real treasure trove of
 
 ## Test 18 · Q20 — Des vacances pour les enfants curieux
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des vacances pour les enfants curieux](../../../static/study/images/ce/edcf771a57f5d9adbfec.webp)
+Les jours rallongent, la température monte, les arbres sont en fleurs, bref… l’été approche, et ==les grandes vacances== aussi.
+
+Mais savez-vous déjà comment vos enfants vont passer ces deux mois ? Ils ont un besoin vital de ==se détendre== et ils sont ==curieux de tout==.
+
+De votre côté, vous cherchez des solutions pratiques et des vacances intelligentes et sûres. Nous vous proposons ==des ateliers scientifiques== passionnants dans ==des centres de vacances== rigoureusement sélectionnés. Alors, appelez-nous vite !
 
 **Question 20.** Qu’offrent ces centres de vacances ?
 
@@ -1354,10 +1417,12 @@ For your part, you want practical solutions and a safe, stimulating holiday. We 
 
 ## Test 18 · Q19 — Le grand retour des frites
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le grand retour des frites](../../../static/study/images/ce/761864a2c9f4ee1cf12a.webp)
+Des études de marché récentes montrent que les frites signent leur grand retour. Leur cote de popularité ne se dément pas, mais elles doivent être préparées ==dans les règles de l’art== : pour des frites dorées, ==moelleuses dedans==, ==croquantes dehors==, ==il faut les cuire puis les frire en deux temps==.
+
+Si la Belgique et la France s’en disputent la paternité, ==on n’en a toujours pas trouvé l’origine==. Avec le bond spectaculaire du burger dont elles sont l’accompagnement idéal, les frites sont fortement consommées au restaurant.
 
 **Question 19.** Que révèle cet article sur les frites ?
 
@@ -1417,10 +1482,14 @@ Although Belgium and France both claim to have invented them, their origins have
 
 ## Test 18 · Q18 — Un entretien sans dossier préalable
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un entretien sans dossier préalable](../../../static/study/images/ce/63fd397bd7472b8fe2a5.webp)
+Pour trouver des personnalités sortant du lot à fort potentiel d’évolution, un cabinet de recrutement organise des ==entretiens individuels sans consulter au préalable le dossier des candidats==. Confrontés à une étude de cas, une discussion d’idées ou un questionnaire croisé, ils peuvent ==se démarquer== grâce à leur savoir-être ou à un talent particulier.
+
+Les entretiens n’ont pas pour enjeu de poste précis ; ils visent à constituer ==une réserve de talents==, dans laquelle il sera possible de puiser.
+
+Un cadre ayant testé ce système voit le recrutement différemment : « On se retrouve en position ==d’égal à égal== ».
 
 **Question 18.** Quelle est la méthode de recrutement retenue par le cabinet ?
 
@@ -1482,10 +1551,13 @@ An executive who tried the system sees recruitment differently: “You find your
 
 ## Test 18 · Q17 — Les enfants du programme Eco-mômes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les enfants du programme Eco-mômes](../../../static/study/images/ce/3cce65b4e1e5461f1e1f.webp)
+La région a décidé de sensibiliser les enfants du territoire au développement durable, grâce au programme Eco-mômes sur l’environnement lancé avec les centres de loisirs.
+
+Pendant toute l’année scolaire, les enfants vont participer à ==des projets créatifs==, en réalisant une exposition sur ==les économies d’eau==, ==en apprenant à cuisiner sans trop jeter==… et en faisant ==une chasse au gaspillage d’eau== dans les centres de loisirs ! Le but final est de leur apporter les connaissances et l’autonomie nécessaires à tout éco-citoyen.
+D’après Est Ensemble
 
 **Question 17.** Que vont faire les enfants qui participent à ce programme ?
 
@@ -1515,7 +1587,7 @@ Throughout the school year the children will work on creative projects. They’l
 
 **Answer: A**
 
-**A.** Cooking with less waste and spotting wasted water are things the children can do themselves. **They’re learning practical habits that protect the environment.**
+**A.** Cooking *sans trop jeter*, without throwing too much away, and spotting wasted water are things children can do themselves. **They’re learning practical ways to protect the environment.**
 
 **B.** This mixes up two projects. The exhibition is about water, and the food activity is cooking with less waste. The passage never mentions drawing posters.
 
@@ -1546,10 +1618,12 @@ Throughout the school year the children will work on creative projects. They’l
 
 ## Test 18 · Q16 — La collection du musée Cantini
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La collection du musée Cantini](../../../static/study/images/ce/68e4996fdfe53d386415.webp)
+Cette maison a été achetée en 1709 par la famille de Montgrand qui l’a conservée jusqu’en 1801. Jules Cantini, entrepreneur qui a construit de nombreux bâtiments civils et religieux à Marseille, en a été le dernier propriétaire.
+
+==En 1916==, ==il a fait don== de sa collection et de sa maison à la ville de Marseille ==afin d’en faire un musée== consacré à ==l’art de son époque==, ==le modernisme==. Y sont réunis ==des tableaux== d’artistes adeptes de ce mouvement.
 
 **Question 16.** Que peut-on voir au musée Cantini de Marseille ?
 
@@ -1609,10 +1683,14 @@ In 1916, he donated his collection and his house to the city of Marseille to tur
 
 ## Test 18 · Q15 — Faire reconnaître son expérience
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Faire reconnaître son expérience](../../../static/study/images/ce/ec654bf5ff9294806b05.webp)
+Trouver le bon diplôme
+
+La validation des acquis de l’expérience est un dispositif qui permet d’obtenir un diplôme après ==trois années d’activité==. L’activité exercée doit être ==en rapport avec== le diplôme demandé et ==le bénévolat== dans la vie associative ==est pris en compte==.
+
+On peut valider son expérience ==quel que soit le niveau d’étude== et il est possible de bénéficier d’==un congé spécial== pour présenter son dossier. Malheureusement, l’employeur peut le repousser pour raison de service.
 
 **Question 15.** Pour obtenir un diplôme, il faut avoir à son acquis…
 
@@ -1674,10 +1752,14 @@ People can have their experience recognized regardless of their level of educati
 
 ## Test 18 · Q14 — Un tour de France en miniature
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Un tour de France en miniature](../../../static/study/images/ce/7ede5402855fe48f539f.webp)
+VOUS VOULEZ FAIRE LE TOUR DE FRANCE ==EN UN APRÈS-MIDI== ?
+
+Venez au parc FRANCE MINI ! ==Vous y verrez des bâtiments== de toute la France, en plus petite. Vous pourrez passer ==de la Tour Eiffel au Mont Saint-Michel en quelques minutes==.
+
+==Entrée== : adulte, 7 € et enfant à partir de 6 ans, 5 €
 
 **Question 14.** Qu’est-ce qu’on peut faire dans ce parc ?
 
@@ -1710,7 +1792,7 @@ Admission: adults €7, children aged six and over €5.
 
 **A.** The two prices come after *entrée*. They tell us the cost of getting in, not the price of anything in a gift shop.
 
-**B.** The park shows buildings from across France in miniature. It names the Eiffel Tower and Mont Saint-Michel, so **visitors can see models of famous landmarks** in one place.
+**B.** *De la Tour Eiffel au Mont Saint-Michel* names landmarks far apart in real life. Here you can see them *en quelques minutes* because the park has miniature versions. **Visitors can discover famous monuments in one place.**
 
 **C.** *Le tour de France* may bring a cycling race to mind. Here it’s a tour of the country’s sights, and the notice never mentions bicycles.
 
@@ -1738,10 +1820,12 @@ Admission: adults €7, children aged six and over €5.
 
 ## Test 18 · Q13 — Deux euros pour une association
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Deux euros pour une association](../../../static/study/images/ce/7f8c3ad664b678f802fb.webp)
+==Du 30 décembre au 15 janvier==, dans les magasins Jouons à tous les âges, les produits des rayons vélos et jeux vidéo sont ==à −50 %==.
+
+==Pour chaque achat==, ==2 euros seront donnés à Apprendre mieux à l’école==, ==une association== qui s’occupe d’enfants ==de 6 à 15 ans==.
 
 **Question 13.** Qu’est-ce que cette publicité annonce ?
 
@@ -1800,10 +1884,12 @@ For each purchase, €2 will be donated to Apprendre mieux à l’école, an ass
 
 ## Test 18 · Q12 — Les promotions chez Devigne
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les promotions chez Devigne](../../../static/study/images/ce/976e24d7c6813ba897fb.webp)
+Depuis le début de l’année, l’enseigne Devigne a multiplié ==les offres promotionnelles==. Au rayon frais, toutes ses plus grandes marques — Dania, Actoveet — ==ont été bradées==. Même tendance pour les boissons, avec des offres du type « ==trois paquets pour le prix de deux== ».
+
+Résultat : cette année, ==25 % des ventes== de Devigne se feront grâce à ces soldes. Franck Ribaud, le patron de Devigne, a donc l’intention de prolonger cette stratégie. Mieux vaut, dit-il, ==diminuer les prix== que fermer les usines.
 
 **Question 12.** Quelle stratégie commerciale est utilisée par les magasins ?
 
@@ -1863,10 +1949,12 @@ The result: this year, 25% of Devigne’s sales will come from these discounts. 
 
 ## Test 18 · Q11 — Un stage de tennis au printemps
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un stage de tennis au printemps](../../../static/study/images/ce/7f88e1baa18f1670bfad.webp)
+Notre association sportive organise un stage « enfants » pendant les vacances de printemps.
+
+==Nous cherchons un animateur/une animatrice== avec un bon niveau en tennis ==pour entraîner les enfants==.
 
 **Question 11.** Qu’est-ce que cette annonce propose ?
 
@@ -1925,10 +2013,10 @@ We’re looking for an activity leader with good tennis skills to coach the chil
 
 ## Test 18 · Q10 — L’application Marché facile
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![L’application Marché facile](../../../static/study/images/ce/9c332b749e3bf5add761.webp)
+Marché facile est une application pour téléphone portable qui ==vous conseille les bons fruits et légumes de saison== dans les supermarchés. Elle donne aussi des informations sur ==le fromage, la viande et le poisson==.
 
 **Question 10.** À quoi sert cette application ?
 
@@ -1984,10 +2072,12 @@ Marché facile is a mobile phone app that recommends good seasonal fruit and veg
 
 ## Test 18 · Q9 — Les Galeries Lafayette et le Louvre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les Galeries Lafayette et le Louvre](../../../static/study/images/ce/3c25f1ecde814208603a.webp)
+LE SAVIEZ-VOUS ?
+
+Les Galeries Lafayette sont aujourd’hui ==le site le plus visité à Paris après le musée du Louvre== ! ==Vous pouvez y trouver== des vêtements à la mode, des objets pour la maison ou encore ==des articles de cuisine==.
 
 **Question 9.** Qu’est-ce qu’on apprend sur ce grand magasin ?
 
@@ -2047,10 +2137,12 @@ Today, Galeries Lafayette is the most visited place in Paris after the Louvre Mu
 
 ## Test 18 · Q8 — Les Français et leurs animaux
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les Français et leurs animaux](../../../static/study/images/ce/473870d895ebf29c4753.webp)
+La France est le pays d’Europe où il y a ==le plus d’animaux par habitant==.
+
+==Chien, chat, poisson==, cheval ou même serpent, les Français adorent ==s’occuper d’eux==, ==les nourrir==, les sortir et ==vivre à leurs côtés==.
 
 **Question 8.** Qu’apprend-on sur les Français et les animaux ?
 
@@ -2109,10 +2201,10 @@ Dogs, cats, fish, horses or even snakes: French people love looking after them, 
 
 ## Test 18 · Q7 — Un cinéma historique au centre-ville
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un cinéma historique au centre-ville](../../../static/study/images/ce/c5e34d514c79c18a3ace.webp)
+==Un cinéma historique en centre-ville==, c’est exceptionnel ! ==La famille propriétaire== de ce monument n’a pas changé ==depuis son ouverture en 1911==. Dans ses sept salles, vous trouverez ==des films internationaux== et des événements de qualité chaque semaine.
 
 **Question 7.** Qu’est-ce qu’on apprend sur ce cinéma ?
 
@@ -2135,7 +2227,7 @@ A historic cinema in the city centre is something special! The same family has o
 | A | C’est un bâtiment ancien. | It’s an old building. |
 | B | Il se trouve en banlieue. | It’s in the suburbs. |
 | C | On peut y rencontrer des acteurs. | You can meet actors there. |
-| D | Ses fils sont en noir et blanc. | Its films are in black and white. |
+| D | Ses films sont en noir et blanc. | Its films are in black and white. |
 
 **Answer: A**
 
@@ -2145,7 +2237,7 @@ A historic cinema in the city centre is something special! The same family has o
 
 **C.** The cinema hosts events, but *événements de qualité* doesn’t specify any appearances by actors.
 
-**D.** Even reading the printed *fils* as *films*, this doesn’t follow. The movies are described as international. The date 1911 belongs to the building, not the films on this week’s programme.
+**D.** The films are described as international, not black and white. The date 1911 tells you when the cinema opened, not when this week’s films were made.
 
 </details>
 
@@ -2169,10 +2261,14 @@ A historic cinema in the city centre is something special! The same family has o
 
 ## Test 18 · Q6 — Les nouvelles de Camille
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Les nouvelles de Camille](../../../static/study/images/ce/98a30b82f65d89656684.webp)
+Salut Éric !
+
+==J’ai fini les cours== et je suis ==maintenant à Montpellier==. ==Je suis serveuse dans un restaurant depuis une semaine==. C’est fatigant, mais j’apprends beaucoup ! ==Je serai à Paris== à la fin des vacances d’été pour te voir avec les copains.
+
+Camille.
 
 **Question 6.** Qu’est-ce que Camille explique ?
 
@@ -2233,10 +2329,14 @@ Camille.
 
 ## Test 18 · Q5 — Dix kilomètres au parc de Vincennes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Dix kilomètres au parc de Vincennes](../../../static/study/images/ce/b220b07d8a5b40c9e1d4.webp)
+SAMEDI 29 JUIN, ==VENEZ COURIR 10 KM POUR AIDER L’ASSOCIATION== « TOUS ENSEMBLE POUR LA PAIX ».
+
+==RENDEZ-VOUS À 10 H==, AU PARC DE VINCENNES
+
+AMBIANCE SYMPATHIQUE ET ==REPAS OFFERT POUR LES SPORTIFS==, VENEZ NOMBREUX !
 
 **Question 5.** Qu’est-ce que cette annonce propose ?
 
@@ -2298,10 +2398,18 @@ A friendly atmosphere and a free meal for participants. We hope lots of you will
 
 ## Test 18 · Q4 — Le concert du collège S. Veil
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Le concert du collège S. Veil](../../../static/study/images/ce/13e939e38aa04d2ea817.webp)
+COLLÈGE S. VEIL — CONCERT CHANT ET MUSIQUE POUR TOUS
+
+Le 20 mai à 20 h 00, ==venez écouter vos enfants et leurs professeurs de musique chanter et jouer== de leurs instruments.
+
+Entrée : minimum 6 €.
+
+L’argent des entrées financera une visite de l’opéra pour les classes du collège.
+
+VENEZ NOMBREUX
 
 **Question 4.** Qui est invité ?
 
@@ -2314,7 +2422,7 @@ S. Veil Middle School — A singing and music concert for everyone
 
 On May 20 at 8:00 p.m., come and listen to your children and their music teachers sing and play their instruments.
 
-Admission: [unclear “8”] minimum €6.
+Admission: minimum €6.
 
 The ticket money will fund a visit to the opera house for the school’s classes.
 
@@ -2366,10 +2474,10 @@ We hope to see lots of you there!
 
 ## Test 18 · Q3 — Un logement de trois pièces à louer
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un logement de trois pièces à louer](../../../static/study/images/ce/2a3b349580dc35594442.webp)
+• ==À louer== : logement très lumineux de ==trois pièces== avec ==une cuisine équipée==, ==parfait pour des parents avec enfants==. Situé ==au deuxième étage== d’un bel ==immeuble== avec ascenseur, dans un quartier calme. Proche des commerces, 10 minutes ==à pied de l’université==.
 
 **Question 3.** Qu’est-ce qu’on peut louer ?
 
@@ -2426,10 +2534,13 @@ We hope to see lots of you there!
 
 ## Test 18 · Q2 — La visite au musée des Beaux-Arts
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![La visite au musée des Beaux-Arts](../../../static/study/images/ce/06da84e1df9dde8284c1.webp)
+Visite du Musée des Beaux-Arts vendredi prochain.
+
+Merci de ==donner deux tickets de métro à votre enfant==.
+Le professeur.
 
 **Question 2.** Qu’est-ce que les parents payent pour cette activité ?
 
@@ -2488,10 +2599,12 @@ The teacher.
 
 ## Test 18 · Q1 — Les transports de jour et de nuit
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Les transports de jour et de nuit](../../../static/study/images/ce/dbab4c93a79414ca958b.webp)
+La société des transports T2C offre plusieurs moyens de transport publics : trente-quatre stations de tramway, de train et de métro ==en journée==, ==23 lignes de bus==, ==dont une de nuit==.
+
+==Plus de renseignements== sur notre site www.t2c.fr
 
 **Question 1.** Quel transport circule après 23 h ?
 

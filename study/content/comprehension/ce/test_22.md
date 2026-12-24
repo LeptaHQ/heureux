@@ -61,10 +61,12 @@ Finally, try Q30 and Q39 together. What made journalists want to write about a c
 
 ## Test 22 · Q39 — Paul Éluard vu par de jeunes cinéastes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Paul Éluard vu par de jeunes cinéastes](../../../static/study/images/ce/1976cf5b8dd7fbb2d7ea.webp)
+==Treize jeunes cinéastes==, achevant leur formation dans les plus prestigieuses écoles d’animation, ont planché sur ==quelques vers de Paul Éluard==, livrant ==leur vision originale== de son univers poétique.
+
+S’inscrivant ==dans la suite des programmes== de courts-métrages dédiés à Prévert et Apollinaire, ==ce nouveau florilège== de la série « En sortant de l’école » ==met en lumière l’œuvre== d’un « apparenté surréaliste » au seul – et incontournable – poème « Liberté »… ==Sa délicatesse==, en amour comme en fantaisie, s’avère un combustible merveilleux pour de jeunes cinéastes.
 
 **Question 39.** Selon cette critique, quel est l’apport de ce dernier ensemble de courts-métrages ?
 
@@ -128,10 +130,14 @@ Following programmes of short films devoted to Prévert and Apollinaire, this ne
 
 ## Test 22 · Q38 — La lumière dans les bureaux
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La lumière dans les bureaux](../../../static/study/images/ce/64f1e09b5b4307b00e0c.webp)
+Le stress, la fatigue, les troubles du sommeil : voilà ce qui menace notre organisme à la suite d’==une exposition excessive== à une lumière artificielle. ==Au contraire==, ==la lumière naturelle== influence notre comportement et régit nos processus physiologiques, notre efficacité au quotidien, nos humeurs, jouant donc un rôle fondamental sur notre métabolisme.
+
+Ainsi, par une diminution des effets de fatigue, de stress et par ==un accroissement de la concentration==, nous sommes alors plus réceptifs et attentifs aux différents stimuli que notre organisme pourra plus facilement assimiler.
+
+==En entreprise==, ==un aménagement adéquat des bureaux==, de préférence dans un environnement préservant au maximum ==la lumière naturelle==, est donc ==un atout pour nos performances== journalières.
 
 **Question 38.** Sur quoi insiste l’auteur de cet article ?
 
@@ -199,10 +205,14 @@ At work, a suitable office layout, preferably one that makes the most of natural
 
 ## Test 22 · Q37 — L’université de Nantes ouvre ses portes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’université de Nantes ouvre ses portes](../../../static/study/images/ce/8c536edb45b6ff5fdf58.webp)
+L’avenir est dans la formation de la jeunesse, dans l’innovation, dans la recherche. Pour prendre pleinement ses responsabilités, l’université de Nantes propose ==un nouveau modèle universitaire== en France, décloisonné, qui rassemble les acteurs de l’enseignement supérieur et de la recherche (grandes écoles, organismes de recherche, centre hospitalier universitaire…).
+
+Ce nouveau modèle remet ==au centre des préoccupations== la question de ==l’accès== à un enseignement supérieur qualitatif ==pour le plus grand nombre==. Il a l’ambition de créer les conditions de réussite et d’épanouissement ==pour tous ses étudiants== et de permettre des innovations majeures.
+
+Au travers de ce projet de nouvelle université, le président et son équipe défendent une vision innovante et proposent un nouveau modèle qui conjugue ==exigence et main tendue==, excellence et lien social.
 
 **Question 37.** Quel est l’objectif de cette université ?
 
@@ -211,9 +221,9 @@ At work, a suitable office layout, preferably one that makes the most of natural
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-The future lies in educating young people, in innovation and in research. To take full responsibility for its part, the University of Nantes is proposing a new university model in France […] research organizations, a university hospital…
+The future lies in educating young people, in innovation and in research. To take full responsibility for its part, the University of Nantes is proposing a new model in France that breaks down barriers between higher education and research institutions, bringing together specialist colleges, research organizations and a university hospital.
 
-This new model puts the question of access to higher education leading to qualifications for as many people as possible back at the centre of attention. It aims to create conditions in which all its students can succeed and flourish and to make major innovations possible.
+This new model puts the question of access to high-quality higher education for as many people as possible back at the centre of attention. It aims to create conditions in which all its students can succeed and flourish and to make major innovations possible.
 
 Through this project for a new university, the president and his team champion an innovative vision and propose a new model that pairs high expectations with a helping hand, excellence with social ties.
 
@@ -259,16 +269,18 @@ Through this project for a new university, the president and his team champion a
 
 ### Reading strategies
 
-**Look beyond the list of institutions.** The broken sentence mentions a university hospital and research bodies. What phrase tells you whom the change is meant to help?
+**Look beyond the list of institutions.** The opening paragraph mentions a university hospital and research bodies. What phrase tells you whom the change is meant to help?
 
 **Test what’s new.** Underline each use of *nouveau* and find its noun. Does the writer describe new subjects, new machines or a new way to organize the university?
 
 ## Test 22 · Q36 — Le grand oral et les chances de réussite
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le grand oral et les chances de réussite](../../../static/study/images/ce/0c9ca44177b9b8e29810.webp)
+Instaurer un grand oral pour réformer le baccalauréat est un nouveau défi à relever pour le système éducatif français. L’oral a autant d’importance que l’écrit. Il a ses règles propres et ses ==méthodes d’apprentissage== : selon moi, une quinzaine d’heures suffit avec douze élèves pour arriver à parler debout devant les autres de façon argumentée.
+
+==Bien loin d’être== un discriminant social, l’oral peut être une formidable opportunité de réussite ==pour tous les élèves==, ==à condition qu’il s’agisse== bien d’une épreuve orale et non d’un écrit transposé à l’oral. Contrairement aux idées reçues, je pense que l’oral ne demande quasiment pas de prérequis ni un quelconque ==talent de naissance== venu d’une fée — y compris sociale — qui se serait penchée sur le berceau.
 
 **Question 36.** Selon l’auteur, quel est l’intérêt d’une épreuve orale au baccalauréat ?
 
@@ -331,10 +343,14 @@ Far from putting people at a disadvantage because of their social background, sp
 
 ## Test 22 · Q35 — Partir par choix ou par obligation
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Partir par choix ou par obligation](../../../static/study/images/ce/63fa0492922cb14ba435.webp)
+Que pensent les Français de la mobilité territoriale ?
+
+Si la mobilité n’est ==ni bonne, ni mauvaise en soi==, elle peut être perçue de manière radicalement différente en fonction des circonstances dans lesquelles elle se réalise et surtout du fait ==d’être choisie ou non==.
+
+Des mobilités personnelles, professionnelles et spatiales, ==voulues et recherchées==, peuvent être ==un facteur d’épanouissement== individuel et professionnel pour certains groupes favorisés, alors qu’elles peuvent être ==un facteur de précarité== pour les groupes défavorisés, notamment ==si elles sont subies==.
 
 **Question 35.** Quand une mobilité territoriale est-elle bien vécue ?
 
@@ -398,10 +414,14 @@ Changes in personal life, work or location that people want and actively seek ca
 
 ## Test 22 · Q34 — Une exposition à raconter soi-même
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une exposition à raconter soi-même](../../../static/study/images/ce/248e799efcaa93217c5f.webp)
+Une exposition de l’Institut d’Art Contemporain de Villeurbanne est consacrée à l’Américain Jimi Durham et à la Brésilienne Maria Telisa. Depuis vingt ans, ils parcourent, au fil de leurs déplacements, le territoire méditerranéen et sont réunis au sein de cette exposition ==à la forme inédite==.
+
+Le parcours se veut ==éloigné de tout didactisme==, laissant ==assez d’espace au spectateur== pour ==construire son propre récit== autour d’une mer connue pour être le berceau fertile des civilisations.
+
+Dans un jeu de matières, de couleurs et d’objets, tous tangibles, Durham et Telisa tentent de décrypter une certaine pensée historique et mythologique, notamment ==en déjouant les codes classiques== utilisés dans les musées.
 
 **Question 34.** Qu’est-ce qui fait la singularité de cette exposition ?
 
@@ -466,10 +486,12 @@ Playing with materials, colours and objects, all tangible, Durham and Telisa try
 
 ## Test 22 · Q33 — Quand le travail saisonnier fait prendre la route
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quand le travail saisonnier fait prendre la route](../../../static/study/images/ce/00218dc36188a040212a.webp)
+Les néo-nomades ont souvent moins de 30 ans et vivent dans leur camion ou d’anciens cars scolaires transformés en caravane ou camping-car. Ces nouveaux voyageurs intermittents vont d’un lieu à l’autre, ==au gré des impératifs== de leur travail, ==souvent saisonnier== et forment une population hétérogène.
+
+Ils résolvent la difficulté d’==accéder à un logement== lorsque l’on n’a ==pas de travail permanent== en se posant en marge de notre paysage contemporain : aux abords des routes secondaires, dans la périphérie des villes, le long des rails, sur des friches ou des terrains privés. Les néo-nomades forment ==de fait== une entité structurée au cœur de notre société individualiste.
 
 **Question 33.** Selon le journaliste, quelle est l’origine du néo-nomadisme ?
 
@@ -530,10 +552,14 @@ They deal with the difficulty of finding housing without a permanent job by sett
 
 ## Test 22 · Q32 — Le professeur face aux sources numériques
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le professeur face aux sources numériques](../../../static/study/images/ce/fe9e1c923c394ba8a015.webp)
+Le numérique bouleverse profondément l’enseignement, mais, d’après le philosophe Marcel Gauchet, on aura plus que jamais besoin de professeurs et d’écoles. Excellent moyen de stimuler la curiosité, le numérique pousse à chercher, à creuser encore. Surtout, il enseigne une chose essentielle : personne ne sait et, nulle part, il n’existe de ==détenteur ultime du savoir==.
+
+Ainsi, les élèves sont de plus en plus en contact avec des ==sources hétéroclites== et cela constitue un changement majeur en termes pédagogiques.
+
+L’enseignant est alors celui qui va expliquer qu’il existe ==plusieurs versions d’une même chose== et que savoir, c’est ==se confronter à l’incertitude== et non [réciter] bêtement des connaissances.
 
 **Question 32.** Selon Marcel Gauchet, quel va être le rôle de l’enseignant auprès des élèves ?
 
@@ -597,10 +623,12 @@ The teacher’s role then is to explain that there are several versions of the s
 
 ## Test 22 · Q31 — Quel avenir pour les séries en ligne ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quel avenir pour les séries en ligne ?](../../../static/study/images/ce/65eb33d97f29bf7929da.webp)
+==Deux petites saisons== et puis s’en vont. Sur les plates-formes de streaming par abonnement, les séries ont beau être reines, elles n’en sont pas moins soumises à rude concurrence. Et leur durée de vie peut se révéler bien plus courte que sur les chaînes traditionnelles.
+
+Cette stratégie ==ne doit rien au hasard==. Dans leur objectif de conquête ==de nouveaux abonnés==, les plates-formes accordent en effet ==plus de vertus à la nouveauté qu’à la longévité==. ==Quitte à décevoir== certains fans qui payent un service de streaming spécialisé dont le baromètre de satisfaction devrait en théorie [être] plus important que celui de l’audimat.
 
 **Question 31.** D’après l’article, que privilégient les plates-formes de streaming ?
 
@@ -661,10 +689,14 @@ This strategy is no accident. In their drive to win new subscribers, platforms s
 
 ## Test 22 · Q30 — Paul Bocuse et son succès auprès du public
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Paul Bocuse et son succès auprès du public](../../../static/study/images/ce/13f086a880bb2f580841.webp)
+Paul Bocuse ==n’était pas le plus créatif==, ni le meilleur technicien de cette génération de chefs d’exception qui a vu éclore des cuisiniers de renommée internationale. ==Mais il avait== une vision, ==du culot== et ==un véritable talent de meneur==.
+
+Histoire de donner une stature plus imposante aux cuisiniers, il a lancé la mode de la fameuse veste blanche « grand chef », avec le nom brodé sur la poitrine et le port de la toque démesurée qui évoque la coiffe des pharaons.
+
+Dès ses débuts, ==sa personnalité== et son sens de la formule ==ont fait mouche== auprès de la presse, qui a publié de nombreux portraits flatteurs, ==faisant affluer les clients== dans son restaurant.
 
 **Question 30.** D’après ce journaliste, quelle a été la clé du succès de Paul Bocuse ?
 
@@ -729,10 +761,14 @@ From the very start, his personality and way with words won over the press. Jour
 
 ## Test 22 · Q29 — Quand les marchandises font les courses
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="book">
 <summary>Document et question</summary>
 
-![Quand les marchandises font les courses](../../../static/study/images/ce/cc597c35235a7c823680.webp)
+Les gens empilaient les objets dans les chariots de métal, ==avec frénésie==. Ils avaient des visages sérieux, contractés, et leurs paupières battaient de façon anormalement lente. Les femmes tendaient les mains vers les étals. On aurait dit que les gens ==ne savaient plus ce qu’ils faisaient==.
+
+Comment l’auraient-ils su ? ==Ce n’étaient pas eux== qui saisissaient la marchandise. C’est ==la marchandise qui se collait d’elle-même== à leurs mains ; elle entrait directement dans les caddies.
+
+La nourriture n’était plus que des formes, et des couleurs rouge, blanche, verte, orange. ==Les yeux avaient faim== des sphères et de pyramides, faim de plastiques lisses et de capsules de fer-blanc.
 
 **Question 29.** Dans cet extrait, qu’apprend-on sur les acheteurs ?
 
@@ -795,10 +831,14 @@ Food was nothing but shapes and colours: red, white, green, orange. Their eyes h
 
 ## Test 22 · Q28 — Quand les bruits humains gagnent l’océan
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quand les bruits humains gagnent l’océan](../../../static/study/images/ce/d4a90ed2f77dfd110b12.webp)
+La sonorité naturelle qui berce l’océan depuis des millions d’années a presque disparu, éclipsée par ==les bruits artificiels== générés depuis la 1re guerre industrielle. Le bioacousticien Michel André alerte sur ==cette nuisance invisible== qui ==menace la vie marine== : ==la cacophonie== engendrée par les activités humaines.
+
+À la différence de la lumière qui ne pénètre qu’à quelques mètres sous l’eau et n’est d’aucune utilité pour transmettre des informations sur de longues distances, le son, lui, se propage ==à des centaines de kilomètres==.
+
+Heureusement, le bruit, ==dès qu’on le coupe==, n’a plus aucun effet. Si nous travaillons sur des méthodes pour éliminer ces sons produits par les êtres humains, la nuisance pourrait être diminuée.
 
 **Question 28.** De quoi est-il question dans cet article ?
 
@@ -862,10 +902,15 @@ Fortunately, the writer says, noise has no further effect once it is switched of
 
 ## Test 22 · Q27 — À Rome, une brigade veille sur le parmesan
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![À Rome, une brigade veille sur le parmesan](../../../static/study/images/ce/3ba31a0d5449a49f8781.webp)
+DIRECTION L’ITALIE POUR DÉCOUVRIR LA BRIGADE DES FROMAGES
+
+Un département entier de policiers situé à Rome ==traque les imitations alimentaires== et notamment celles du plus célèbre des fromages italiens, ==le parmesan==. Ils ont, en effet, fort à faire avec des meules de parmesan AOP (==appellation d’origine protégée==) qui peuvent valoir ==plusieurs milliers d’euros==.
+
+==Le parmesan== représente 900 ans de tradition concentrés entre les mains de 350 fabricants dans le nord de la péninsule, ==un savoir fièrement défendu== par cette brigade.
+D’après Asso-France.net.
 
 **Question 27.** Quel est l’objectif de cette brigade spéciale ?
 
@@ -930,10 +975,14 @@ Adapted from what appears to be Asso-France.net [credit indistinct].
 
 ## Test 22 · Q26 — La nouvelle formation des futurs managers
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La nouvelle formation des futurs managers](../../../static/study/images/ce/d4b77fd694c74c5bb1b9.webp)
+Futur manager, soyez gentil !
+
+Depuis les scandales des traders, les grandes écoles ont été mises au banc des accusés : ce qu’elles transmettaient ==se limitait à du savoir technique==, directement exploitable par les entreprises. Myopie sociale et absence d’esprit critique menaçaient les futurs managers du monde économique.
+
+==L’éthique== est maintenant à la mode dans toutes les grandes écoles de management. Il n’y est question que de « ==social business== » ou de « ==développement durable== ». À côté des activités associatives traditionnelles, les ==actions humanitaires== ont fleuri et de plus en plus d’étudiants s’y investissent chaque année. ==Désormais==, un étudiant doit avoir fait du soutien scolaire en banlieue ou monté du microcrédit en Afrique.
 
 **Question 26.** D’après ce texte, quelle est la nouvelle orientation des grandes écoles ?
 
@@ -997,10 +1046,25 @@ Ethics is now in fashion at all the top management schools. All anyone talks abo
 
 ## Test 22 · Q25 — La musique du septième étage
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![La musique du septième étage](../../../static/study/images/ce/f36fc230419a81ee3189.webp)
+Mario LENO
+Avenue d’Italie
+764986 Paris
+
+==Société immobilière==
+30 boulevard Raspail
+756000 PARIS
+
+Paris, le 26 janvier
+
+Je vous écris pour vous faire part des nuisances sonores provoquées par ==les locataires du 7e étage==. Ils écoutent de la musique jusque tard dans la nuit à un volume qui ne me permet pas de dormir dans de bonnes conditions. ==Je leur ai demandé plusieurs fois== de baisser le son et de faire attention à l’heure, mais ==ils ne m’ont pas écouté==.
+
+==Je vous demande== de bien vouloir ==agir== afin qu’ils changent de comportement au plus vite.
+
+Cordialement,
+Mario Leno
 
 **Question 25.** Quel est l’objet de ce courriel ?
 
@@ -1075,10 +1139,13 @@ Mario Leno
 
 ## Test 22 · Q24 — Les grandes surfaces face au gaspillage
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les grandes surfaces face au gaspillage](../../../static/study/images/ce/0b889a4cd31f24d5d42c.webp)
+Certaines grandes surfaces ont désigné un coach antigaspi au sein du personnel, ==ont cassé les prix== des produits à date de péremption proche, ==ont réduit le nombre d’articles en rayon== et ==ont proposé les fruits et légumes en vrac==. ==Ces mesures ont permis de réduire les pertes alimentaires de 22 %== en trois mois !
+
+Les solutions pour lutter contre le gaspillage en grande distribution existent donc bel et bien. Des initiatives similaires, dont les résultats devraient paraître prochainement, sont en cours dans d’autres secteurs (industries agroalimentaires, producteurs, etc.).
+D’après Alternatives économiques
 
 **Question 24.** Selon cet article, quel type d’action faut-il poursuivre ?
 
@@ -1141,10 +1208,12 @@ Adapted from Alternatives économiques.
 
 ## Test 22 · Q23 — Le camping change de standing
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le camping change de standing](../../../static/study/images/ce/8ee82db024e5431fdcb2.webp)
+En quelques années, le camping est devenu le premier mode d’hébergement touristique, devant les hôtels, les résidences et les villages de vacances. « Les familles qui louaient des villas ou partaient à l’hôtel choisissent ==de plus en plus== ce type de séjour en plein air et tout compris », déclare un expert.
+
+Ces nouveaux adeptes du camping, souvent ==plus fortunés==, se tournent vers ==les tentes meublées==, chalets et mobil-homes ==classés 3 à 5 étoiles== qui ==existaient peu auparavant==. Il y a quelques années, certains avaient honte de dire : « Je suis allé au camping. » Aujourd’hui, ==ce n’est plus vrai==.
 
 **Question 23.** Que constate l’expert à propos du camping ?
 
@@ -1173,7 +1242,7 @@ These new camping enthusiasts, who are often better off, are turning to furnishe
 
 **Answer: A**
 
-**A.** Furnished tents, chalets and three- to five-star mobile homes used to be rare. Now they attract families accustomed to villas and hotels. **Campers have access to much more comfortable accommodation than before.**
+**A.** *Les tentes meublées* are furnished tents. They and other well-equipped options *existaient peu auparavant*, used to be rare. **Campers can now stay in much more comfort than before.**
 
 **B.** *En plein air* means outdoors. It doesn’t tell us how much energy these sites use or what impact they have on the environment.
 
@@ -1204,10 +1273,12 @@ These new camping enthusiasts, who are often better off, are turning to furnishe
 
 ## Test 22 · Q22 — Les photos retouchées dans la publicité
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les photos retouchées dans la publicité](../../../static/study/images/ce/8882201e4a329ce92756.webp)
+Outre-Manche, une jeune députée a attiré l’attention des médias et photographes en proposant un décret qui ==imposerait la mention== « ==retouchée numériquement== » sur ==toutes les photos corrigées==. Le parti libéral démocratique a d’ailleurs approuvé cette proposition.
+
+« ==Je ne veux pas interdire== aux publicitaires de recourir à des mannequins plus beaux que la femme de tous les jours, mais il y a une différence entre choisir la beauté et retoucher cette beauté pour atteindre des proportions impossibles en ce qui concerne, par exemple, la taille des jambes », s’insurge la députée.
 
 **Question 22.** Que propose cette députée à propos des publicités mettant en scène des femmes ?
 
@@ -1267,10 +1338,11 @@ Across the Channel, a young MP attracted the attention of the media and photogra
 
 ## Test 22 · Q21 — Des animaux marins pour les vacances de Pâques
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Des animaux marins pour les vacances de Pâques](../../../static/study/images/ce/cf3f5fe2bea5362c1fd3.webp)
+Envie de ==faire le clown== ?
+Pendant les vacances de Pâques, l’équipe d’animateurs du centre de loisirs ==dessinera chaque jour sur les joues des enfants== des animaux marins : hippocampes, phoques, manchots, ==poissons-clowns==...
 
 **Question 21.** Quelle activité proposera-t-on aux enfants pendant les vacances de Pâques ?
 
@@ -1329,10 +1401,13 @@ During the Easter holidays, the activity-centre staff will paint sea animals on 
 
 ## Test 22 · Q20 — Gaby et Isa dans « Parents mode d’emploi »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Gaby et Isa dans « Parents mode d’emploi »](../../../static/study/images/ce/cb5d3d303239bcd7d0d7.webp)
+Parents mode d’emploi
+Série télévisée – du lundi au vendredi à 20 h 40
+
+Nous découvrons ==le quotidien== de Gaby et Isa, les personnages principaux, ==quadragénaires== d’aujourd’hui, qui cherchent un mode d’emploi pour être ==de bons parents== ! Ils essaient de contrôler la situation et seraient même prêts à nous donner des conseils, ==mais== comme tous les parents, ils font ==de grosses erreurs==… ==Ce qui nous amuse et nous fait rire==, pour notre plus grand plaisir !
 
 **Question 20.** Quel est l’objectif de cette série télévisée ?
 
@@ -1393,10 +1468,14 @@ We follow the everyday lives of Gaby and Isa, the two main characters, a modern 
 
 ## Test 22 · Q19 — Une comédie sur la crise des éleveurs
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une comédie sur la crise des éleveurs](../../../static/study/images/ce/41347b8c8e15ff22a6ad.webp)
+Il y a quelque chose de rare dans « Normandie nue » : ce film est ==résolument léger, tout en ayant du fond==.
+
+À travers une histoire qui sert de fil conducteur ==cocasse et insolite== — celle d’un artiste américain qui veut photographier des paysans dévêtus —, « Normandie nue » aborde ==la crise des éleveurs== avec beaucoup d’humanité, notamment grâce au maire du village qui voit dans la venue du photographe l’occasion de ==faire valoir sa cause== aux yeux de la planète.
+
+Parfois un peu maladroite, cette comédie […] et les bobos parisiens en mal de verdure.
 
 **Question 19.** Quelle est l’opinion du journaliste sur le film « Normandie nue » ?
 
@@ -1422,7 +1501,7 @@ A little clumsy at times, this comedy […] and trendy, well-off Parisians longi
 | --- | --- | --- |
 | A | Il est facile de s’identifier aux personnages. | It’s easy to identify with the characters. |
 | B | Les lieux de tournage sont identiques. | The filming locations are identical. |
-| C | On y adresse un portrait juste de la société. | It paints an accurate picture of society. |
+| C | On y dresse un portrait juste de la société. | It paints an accurate picture of society. |
 | D | Son humour fait passer un message sérieux. | Its humour gets a serious message across. |
 
 **Answer: D**
@@ -1459,10 +1538,14 @@ A little clumsy at times, this comedy […] and trendy, well-off Parisians longi
 
 ## Test 22 · Q18 — Ce que la lecture apporte au quotidien
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce que la lecture apporte au quotidien](../../../static/study/images/ce/9d0f06eef730931e7667.webp)
+Parcourir un roman ==n’est pas qu’une distraction==. Votre cerveau a besoin de stimulation pour garder ses pleines capacités. Certaines études montrent d’ailleurs que cela diminue le risque de déclenchement de la maladie d’Alzheimer.
+
+Ce passe-temps offre aussi ==un remède au stress==, car lire vous ==éloigne de vos soucis== et ==détend==. C’est d’ailleurs souvent un agréable prélude au sommeil.
+
+Évidemment, lire accroît aussi votre vocabulaire, votre orthographe et votre culture générale : ==des atouts qui font la différence dans votre vie professionnelle==. Cela permet aussi de ==renforcer vos capacités== d’analyse, de mémorisation et de concentration, tout comme votre capacité à reconnaître les émotions des autres.
 
 **Question 18.** Que démontre l’auteur de cet article à propos de la lecture ?
 
@@ -1529,10 +1612,14 @@ Of course, reading also builds your vocabulary, improves your spelling and broad
 
 ## Test 22 · Q17 — Le sport après les cours et le regard des autres
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le sport après les cours et le regard des autres](../../../static/study/images/ce/7f1732f54f0f26fe97de.webp)
+Le sport arrive largement en tête des nombreuses activités extrascolaires proposées aux 12-16 ans.
+
+Les parents se font ==une obligation sociale== d’inscrire leurs enfants à ces activités et de ==montrer aux autres== qu’ils sont de « ==bons parents== » qui veillent à l’épanouissement global de leurs enfants.
+
+==Ils leur permettent ainsi== de se divertir, de se dépenser, et de s’initier à un sport individuel ou collectif. C’est également l’occasion pour les enfants de découvrir et d’accepter ==leurs propres limites==.
 
 **Question 17.** Qu’est-ce qui incite les parents à inscrire leurs enfants à des activités sportives ?
 
@@ -1596,10 +1683,10 @@ In doing so, they give their children a chance to have fun, burn off energy and 
 
 ## Test 22 · Q16 — Une invitation dans le Haut-Rhin
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une invitation dans le Haut-Rhin](../../../static/study/images/ce/351589f1c4e2501883cb.webp)
+Venez découvrir la beauté du Haut-Rhin grâce à Marie-Dominique qui ==vous reçoit dans sa chaleureuse famille pour une ou deux nuits à petits prix==. Elle ==vous fait goûter== les spécialités de cette région, par exemple les fromages ou les charcuteries faites maison.
 
 **Question 16.** De quoi le texte fait-il la publicité ?
 
@@ -1658,10 +1745,17 @@ Come and discover the beauty of the Haut-Rhin with Marie-Dominique, who welcomes
 
 ## Test 22 · Q15 — La ligne 25 cette semaine
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![La ligne 25 cette semaine](../../../static/study/images/ce/59986acf3f8132a273da.webp)
+INFORMATION VOYAGEURS
+
+==Les bus de la ligne n° 25 ne circulent pas cette semaine à cause de réparations sur les routes==.
+
+Les métros et tramways fonctionnent normalement. Pour plus d’informations, présentez-vous aux guichets.
+
+Merci pour votre compréhension.
+Les transports du Nord
 
 **Question 15.** Qu’est-ce qui est annoncé ?
 
@@ -1726,10 +1820,14 @@ Les transports du Nord
 
 ## Test 22 · Q14 — Un courrier de Télécom bleu
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Un courrier de Télécom bleu](../../../static/study/images/ce/da6720c57a582eaa9c5c.webp)
+Madame,
+
+Nous vous informons que ==vous pouvez consulter==, ==sur notre site internet==, ==votre facture de téléphone du mois de juin==. ==Son montant== est de 25 dollars. Nous vous remercions de votre confiance.
+
+Le responsable commercial de Télécom bleu.
 
 **Question 14.** Que peut faire la personne qui reçoit cette lettre ?
 
@@ -1791,10 +1889,10 @@ The Sales Manager, Télécom bleu
 
 ## Test 22 · Q13 — Une chambre près de Marseille
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une chambre près de Marseille](../../../static/study/images/ce/f107bdf5310899e2b2ca.webp)
+==Nous vivons== dans une grande maison ==à 15 minutes du centre== de Marseille. ==Nos enfants ont quitté la maison== et nous souhaitons ==louer une chambre== à un(e) étudiant(e) pour ==150 dollars par mois==. Si vous êtes intéressé(e), écrivez-nous à « alouer@maintnet.com ».
 
 **Question 13.** Qu’est-ce qui est proposé dans cette annonce ?
 
@@ -1851,10 +1949,12 @@ We live in a large house 15 minutes from central Marseille. Our children have mo
 
 ## Test 22 · Q12 — Le rendez-vous « Avenir jeunesse »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le rendez-vous « Avenir jeunesse »](../../../static/study/images/ce/5dab7a4670dfbbcc8651.webp)
+La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir jeunesse ». Comme tous les ans, ==son objectif== a été de ==favoriser la rencontre== entre ==les entreprises qui recrutent== et les élèves.
+
+==Ces derniers== ont pu se renseigner sur les différents secteurs d’activité et ==déposer leur candidature== pour ==les postes== qui les intéressent. Des ateliers conseil étaient animés par des professionnels.
 
 **Question 12.** Quel était le but de l’évènement « Avenir jeunesse » ?
 
@@ -1915,10 +2015,14 @@ The students were able to learn about different industries and apply for positio
 
 ## Test 22 · Q11 — Un mot d’Anne pour Pierre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un mot d’Anne pour Pierre](../../../static/study/images/ce/4a731243f89817c2d864.webp)
+Pierre,
+
+Ce soir, je rentre tard. ==Peux-tu acheter du pain et du fromage== pour le dîner ?
+
+Anne
 
 **Question 11.** Que doit faire Pierre ?
 
@@ -1981,10 +2085,12 @@ Anne
 
 ## Test 22 · Q10 — Un documentaire et le goût des fruits
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un documentaire et le goût des fruits](../../../static/study/images/ce/86be17585c355b735fe7.webp)
+Que puis-je dire de ce documentaire, moi qui pleure depuis tant d’années sur ==le manque de saveur de ce que je mange== ? Je me rappelle ==du bon goût des pêches et des abricots== !
+
+Je comprends mieux la majorité des agriculteurs : ==ils ne mangeraient pas ce qu’ils vendent==, c’est fou ! J’ai apprécié d’avoir le point de vue des différentes personnes concernées : ==agriculteurs, consommateurs, enseignants, cuisiniers==.
 
 **Question 10.** Quel est le thème du documentaire ?
 
@@ -2013,7 +2119,7 @@ I understand most farmers better now. They wouldn’t eat what they sell. It’s
 
 **Answer: A**
 
-**A.** The viewer remembers how fruit used to taste and wonders why farmers wouldn’t eat what they sell. **Both observations concern the food people eat and its quality.** *L’alimentation* includes the whole subject, from the grower to the consumer.
+**A.** The viewer complains about *le manque de saveur de ce que je mange*, how little flavour food has, then wonders why farmers wouldn’t eat what they sell. **Both comments are about the food we eat and its quality.** That’s the topic covered by *l’alimentation*.
 
 **B.** Teachers are among those interviewed. The viewer doesn’t say the film examines schools or how people learn.
 
@@ -2046,10 +2152,12 @@ I understand most farmers better now. They wouldn’t eat what they sell. It’s
 
 ## Test 22 · Q9 — Les Français et leurs animaux
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les Français et leurs animaux](../../../static/study/images/ce/473870d895ebf29c4753.webp)
+La France est le pays d’Europe où il y a ==le plus d’animaux par habitant==.
+
+==Chien, chat, poisson==, cheval ou même serpent, les Français adorent ==s’occuper d’eux==, ==les nourrir==, les sortir et ==vivre à leurs côtés==.
 
 **Question 9.** Qu’apprend-on sur les Français et les animaux ?
 
@@ -2074,7 +2182,7 @@ Dogs, cats, fish, horses or even snakes: French people love looking after them, 
 | A | Ils aiment en voir dans la nature. | They like to see them in the wild. |
 | B | Ils les regardent à la télévision. | They watch them on television. |
 | C | Ils sont nombreux à en avoir. | Many people have them. |
-| D | Ils vont les voir dans des zones. | They go to see them in certain areas. |
+| D | Ils vont les voir dans des zoos. | They go to see them in zoos. |
 
 **Answer: C**
 
@@ -2084,7 +2192,7 @@ Dogs, cats, fish, horses or even snakes: French people love looking after them, 
 
 **C.** France has a high number of animals *par habitant*, and the writer describes sharing daily life with them. **The picture is of widespread pet ownership.**
 
-**D.** The option says *des zones*, without saying which areas. The passage describes sharing everyday life with animals, not travelling somewhere to see them.
+**D.** The passage describes sharing everyday life with animals, not travelling to a zoo to see them.
 
 </details>
 
@@ -2108,10 +2216,16 @@ Dogs, cats, fish, horses or even snakes: French people love looking after them, 
 
 ## Test 22 · Q8 — Une commande à retirer à La Poste
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Une commande à retirer à La Poste](../../../static/study/images/ce/3c03031c24cc1f052a9c.webp)
+Monsieur Giannorsi,
+
+Nous vous informons que ==votre commande est arrivée à La Poste==.
+
+Vous pouvez ==venir la retirer du lundi au vendredi==, de 8 h à 18 h. N’oubliez pas de prendre ==votre pièce d’identité==.
+
+Nous vous remercions pour votre commande chez Culture et Compagnie !
 
 **Question 8.** Qu’est-ce que M. Giannorsi doit faire ?
 
@@ -2175,10 +2289,12 @@ Thank you for ordering from Culture et Compagnie!
 
 ## Test 22 · Q7 — Un appel aux reporters de la ville
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un appel aux reporters de la ville](../../../static/study/images/ce/4ce38270d654d63b1ed5.webp)
+Devenez reporter pour ==le mensuel de notre ville== !
+
+==Envoyez-nous votre article== sur les thèmes suivants : vie du quartier, sport, cuisine, poésie... ==S’il est sélectionné==, il sera ==publié le mois prochain==. Notre contact : publications@nanterre.fr
 
 **Question 7.** Qui a écrit cette proposition ?
 
@@ -2237,10 +2353,11 @@ Send us your article on the following subjects: neighbourhood life, sport, cooki
 
 ## Test 22 · Q6 — Airplus et la peur de l’avion
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Airplus et la peur de l’avion](../../../static/study/images/ce/414619926ab0564776f0.webp)
+==Vous avez peur== en avion ?
+Vous n’êtes pas le seul ! Les statistiques montrent qu’un quart des passagers sont inquiets quand ils prennent l’avion ! L’avion n’est pas un jeu ! ==Des stages peuvent vous aider== à monter dans un avion sans avoir peur ! Pour en savoir plus, contactez Airplus au 09 48 36 22 11.
 
 **Question 6.** Que propose la société Airplus ?
 
@@ -2298,10 +2415,13 @@ Are you afraid of flying? You’re not alone! Statistics show that a quarter of 
 
 ## Test 22 · Q5 — Ariane demande un rendez-vous à Françoise
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Ariane demande un rendez-vous à Françoise](../../../static/study/images/ce/1c4c91cc22237a8097ba.webp)
+==Françoise==,
+==Pouvons-nous nous rencontrer dans ton bureau== demain matin ?
+
+Ariance.
 
 **Question 5.** Pourquoi Ariane écrit-elle ce message ?
 
@@ -2361,10 +2481,15 @@ Ariance.
 
 ## Test 22 · Q4 — Les préparatifs de l’anniversaire d’Emma
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Les préparatifs de l’anniversaire d’Emma](../../../static/study/images/ce/02e612ead0e468ffa5fd.webp)
+Bonjour Jean-Eudes,
+
+C’est mon anniversaire samedi et j’ai encore beaucoup de choses à faire. ==Tu pourrais m’aider== s’il te plaît ? ==Il faut décorer la salle du restaurant== et je sais que tu as toujours ==de bonnes idées== ! En plus, c’est ==à cinq minutes de ton appartement==.
+
+Merci d’avance.
+Emma
 
 **Question 4.** Qu’est-ce qu’Emma demande à Jean-Eudes ?
 
@@ -2428,10 +2553,12 @@ Emma
 
 ## Test 22 · Q3 — Les conseils de « Vie pratique »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Les conseils de « Vie pratique »](../../../static/study/images/ce/7adcf40080c5e6249024.webp)
+Vie pratique
+
+==Consommez== cinq fruits et légumes ==par jour==, ==limitez la quantité== de viande rouge, de beurre, de sucre et de sel et ==buvez au moins huit verres== d’eau ==par jour== ! ==Vous ferez le plein d’énergie== !
 
 **Question 3.** Que permet le conseil de « Vie pratique » ?
 
@@ -2492,10 +2619,14 @@ Eat five portions of fruit and vegetables a day, limit how much red meat, butter
 
 ## Test 22 · Q2 — Le Rhinocéros à Versailles
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="ticket">
 <summary>Document et question</summary>
 
-![Le Rhinocéros à Versailles](../../../static/study/images/ce/b8fbf320de30e5728815.webp)
+==PIÈCE DE THÉÂTRE==
+
+==Le Rhinocéros==
+
+19 h 00, salle des fêtes de Versailles
 
 **Question 2.** Que présente l’affiche ?
 
@@ -2555,10 +2686,15 @@ The Rhinoceros
 
 ## Test 22 · Q1 — L’avis de recherche de Stéphanie
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![L’avis de recherche de Stéphanie](../../../static/study/images/ce/e8a7cc4c0c92113ffe42.webp)
+==Perdu
+Chat gris avec un collier jaune==
+==Appelez Stéphanie==.
+06 42 45 24 11
+06 35 13 43 11
+06 35 13 43 11
 
 **Question 1.** Qu’est-ce que Stéphanie cherche ?
 

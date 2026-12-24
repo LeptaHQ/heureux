@@ -29,7 +29,7 @@ Read Q30 and Q39 for two different kinds of evidence. Which word shows a scienti
 | 30 · The glow of swell sharks | *bleu et vert*, *pourrait aider*, *s’identifier* | What might one shark be able to tell about another? Keep *pourrait* in the answer: this is a hypothesis. |
 | 29 · The decline of insects | *si les modes de production alimentaire*, *ne changent pas*, *extinction* | Read the condition before the forecast. What would people need to change to prevent the predicted loss? |
 | 28 · Teachers and parents weigh their options | *n’a pas fait l’unanimité*, *sacrifier une journée de salaire*, *pas être assez nombreux*, *une autre forme d’action*, *hebdomadaire* | What would people have to give up for the first proposal? What would the second ask them to do each week? |
-| 27 · A smaller autumn book season | *le chiffre d’affaire des libraires*, *l’an dernier*, *cette année*, *524 nouveaux romans*, *la plus modeste en nombre de titres* | What went badly for booksellers last year? How does this year’s publishing list compare with earlier ones? |
+| 27 · A smaller autumn book season | *le chiffre d’affaires des libraires*, *l’an dernier*, *cette année*, *524 nouveaux romans*, *la plus modeste en nombre de titres* | What went badly for booksellers last year? How does this year’s publishing list compare with earlier ones? |
 | 26 · Sharing instead of owning | *mouvement de fond*, *un effet de la crise*, *non*, *une nouvelle façon* | What explanation does the interviewer suggest? Read past *Non* for the sociologist’s own view. |
 | 25 · Sorting waste at school and at home | *ambassadeurs du tri*, *les parents*, *rappeler à l’ordre* | Who learned the habit at school? Now picture who reminds whom to sort the rubbish at home. |
 | 24 · Reading food labels | *les obscurs tableaux*, *affichage simple*, *une lettre et une couleur*, *utilisation facultative* | What can shoppers tell at a glance? Keep that benefit separate from whether manufacturers have to use the label. |
@@ -61,10 +61,14 @@ Read Q30 and Q39 for two different kinds of evidence. Which word shows a scienti
 
 ## Test 101 · Q39 — Traduire et écrire
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Traduire et écrire](../../../static/study/images/ce/d772ae2fe9b1977c7edd.webp)
+– Vous avez traduit J.K. Rowling, Ta-Nehisi Coates, William T. Vollmann… Dans quelle mesure, cela influe-t-il sur votre écriture ?
+
+– ==On aurait tort de croire== que la traduction ne permet pas l’invention.
+
+Les deux ne sont pas du tout antinomiques. Traduire induit un autre genre de contrainte, vous force à chaque phrase à ==inventer des stratagèmes== pour coller à l’esprit de l’auteur, tout en restant compréhensible par le lecteur. La traduction est une lecture poussée à l’extrême et ==elle influe fatalement sur mon style==. ==Je suis une éponge== influencée par ce qu’elle transcrit. En revanche, je ne veux pas écrire et traduire en même temps car ==je suis trop parasité==.
 
 **Question 39.** Qu’explique cet auteur et traducteur au sujet de la traduction ?
 
@@ -132,10 +136,10 @@ The two are by no means incompatible. Translating imposes a different kind of co
 
 ## Test 101 · Q38 — Les personnages des livres jeunesse
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="book">
 <summary>Document et question</summary>
 
-![Les personnages des livres jeunesse](../../../static/study/images/ce/bc598d1849de6b0390a2.webp)
+Depuis toute petite, je me suis habituée à m’identifier à ==des personnages qui ne me ressemblent pas==. Je n’avais pas le choix, c’est ce que proposent encore en grande majorité les livres jeunesse. C’est aussi ==cette absence== qui m’a poussée à écrire plutôt qu’à lire. Et quand on pointe du doigt ces manquements, on est taxé de communautarisme. On nous accuse de refuser de nous identifier à des personnages qui ne nous ressemblent pas. ==Or c’est ce qu’on fait depuis toujours==. La littérature jeunesse n’est pas universaliste, elle se contente juste de nous proposer ==un certain visage comme universel==. Il en va de la responsabilité de la littérature de contrecarrer ces imaginaires qui ==cristallisent les stéréotypes==.
 
 **Question 38.** Qu’est-ce que cette autrice souhaite voir émerger dans la littérature ?
 
@@ -199,10 +203,14 @@ Ever since I was a little girl, I’ve grown used to identifying with characters
 
 ## Test 101 · Q37 — Les mini-forêts d’Akira Miyawaki
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les mini-forêts d’Akira Miyawaki](../../../static/study/images/ce/db3cff69d04b5e387137.webp)
+Les mini-forêts d’Akira Miyawaki.
+
+Si nous donnions à nos villes un bol d’air frais en y plantant des forêts ? Désireux de ==redonner vie aux forêts naturelles de son pays==, le botaniste japonais Akira Miyawaki a conçu une méthode pour ==faire pousser une forêt native en un temps record== sur ==des terrains urbanisés ou dégradés== par l’homme.
+
+Les ingrédients de son succès ? La sélection d’un grand nombre d’==essences autochtones== qui existaient avant l’intervention de l’homme sur le site de plantation et la densité de plantation. Les forêts Miyawaki doivent cependant rester fermées au public pour éviter piétinement et tassement des sols. Et elles sont réservées aux espaces éloignés des habitations, les essences locales étant souvent allergisantes.
 
 **Question 37.** Quel est l’objectif de ce botaniste ?
 
@@ -270,10 +278,10 @@ The secrets of his success? Choosing a wide variety of native tree species that 
 
 ## Test 101 · Q36 — Mécaniques du complotisme
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Mécaniques du complotisme](../../../static/study/images/ce/b26f4a17664c42da26e9.webp)
+De nombreuses théories du complot circulent sur Internet. ==Plutôt que== de purement les contredire, la première saison de « Mécaniques du complotisme » — nouveau podcast de France Culture — ==en décortique l’origine et les ramifications==. Le présentateur, Roman Bornstein, nous explique : « Nous avons voulu autopsier un délire collectif et montrer qu’il ne s’agissait pas simplement de délires d’adolescents passionnés d’informatique dans une cave. Le complotisme n’est jamais innocent et son histoire explique beaucoup de notre époque ». En s’appuyant sur un site Internet de surveillance des théories du complot, il raconte ==leur propagation==, dans un discours efficace, mené à la manière d’un roman d’espionnage.
 
 **Question 36.** Quel est le but de cette émission sur les théories du complot ?
 
@@ -329,10 +337,12 @@ Many conspiracy theories circulate online. Rather than simply refuting them, the
 
 ## Test 101 · Q35 — Le marquage des emballages en plastique
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le marquage des emballages en plastique](../../../static/study/images/ce/6f4c54c678fb6d0ae40a.webp)
+Omniprésent dans notre société, le plastique est de plus en plus pointé du doigt, accusé d’être ==un danger pour l’environnement mais aussi pour la santé==.
+
+Il existe différentes catégories de plastique, ==plus ou moins toxiques==, toutes employées dans l’industrie agroalimentaire : bouteilles d’eau, pots de yaourt, plats préparés… Heureusement, on peut savoir ==laquelle on a entre les mains== grâce à un système de marquage présent sur chaque emballage. En effet, en regardant le contenant de plus près, on trouvera ==un pictogramme== indiquant à quelle sorte de plastique on a affaire.
 
 **Question 35.** Pourquoi est-il intéressant de pouvoir identifier les différents types de plastique ?
 
@@ -398,10 +408,14 @@ There are different types of plastic, some more toxic than others, all used in t
 
 ## Test 101 · Q34 — La démocratie au fil des siècles
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La démocratie au fil des siècles](../../../static/study/images/ce/5a1e32d34dd7e6f56e43.webp)
+La démocratie semble, dans son principe, une façon séduisante d’organiser le pouvoir dans une société. Le peuple se gouverne lui-même ou par ses représentants et chacun, étant à la fois gouverné et gouvernant, apprend à tenir compte de l’intérêt général aussi bien que de ses intérêts individuels.
+
+Un tel apprentissage n’a pas été facile : il a fallu ==beaucoup d’approximations et d’échecs== avant de parvenir aux démocraties actuelles. Face aux difficultés, ces constructions complexes et fragiles se sont montrées incroyablement résilientes, peut-être parce que leur légitimité s’enracine au plus profond des « passions du cœur de l’homme ».
+
+« ==Structurellement inachevée== », la démocratie surprend par sa capacité à se transformer tout en restant fidèle à son ambition première. En dépit des critiques et des attaques, elle a su évoluer ==au gré des siècles== et affronte ==aujourd’hui de nouveaux défis==. Polymorphe, elle diffère également selon les pays, chaque expérience nationale ou régionale étant le fruit d’une histoire qui dépend avant tout des peuples qui l’écrivent.
 
 **Question 34.** Quelle est l’idée principale de cet article ?
 
@@ -463,10 +477,10 @@ This learning process has not been easy: it took many tentative attempts and fai
 
 ## Test 101 · Q33 — Ce qu’une faute d’orthographe fait penser
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce qu’une faute d’orthographe fait penser](../../../static/study/images/ce/76bd8b73316792a4269a.webp)
+Le linguiste Alain Rey explique le sentiment de honte à l’idée de faire une faute par le fait qu’avoir une bonne orthographe fait partie ==des comportements attendus== : la mauvaise orthographe est devenue problématique à partir du moment où tout le monde est allé à l’école. On peut tolérer une orthographe incertaine ==dans les lettres privées== ou dans les SMS, mais une faute ==dans le milieu professionnel== a plus de conséquences : on risque de donner une mauvaise image de soi et donc d’==être mal jugé==.
 
 **Question 33.** Comment Alain Rey explique-t-il l’importance d’avoir une bonne orthographe ?
 
@@ -528,10 +542,14 @@ Linguist Alain Rey explains that people feel ashamed at the thought of making a 
 
 ## Test 101 · Q32 — Le mentorat entre générations
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le mentorat entre générations](../../../static/study/images/ce/39e4708bcbf1206fcee6.webp)
+Dans le monde de l’entreprise, les jeunes et les seniors éprouvent des sentiments analogues d’éviction et de dévalorisation.
+
+Pourtant, des actions de mentorat, menées par des seniors pour ==guider les jeunes== sur le marché du travail ou lors de la création de leur entreprise, existent depuis de nombreuses années. Plus étonnant, est apparu récemment le mentorat renversé, où ==les jeunes habitués aux outils numériques initient les seniors== à leur usage. Les seniors y gagnent ==de nouvelles compétences==, et les jeunes ==élargissent leur réseau==.
+
+En période de crise, cette coopération peut constituer un moyen de désamorcer les tensions sociales. Favoriser les échanges intergénérationnels, c’est contribuer à établir des relations où chacun prend conscience qu’il peut ==apporter quelque chose à l’autre==.
 
 **Question 32.** Quel est l’intérêt des mentorats décrits ?
 
@@ -597,10 +615,12 @@ In times of crisis, this cooperation can help defuse social tensions. Encouragin
 
 ## Test 101 · Q31 — Les Millennials au travail
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les Millennials au travail](../../../static/study/images/ce/1b8bb10526a7ce0e9e00.webp)
+Là où leurs prédécesseurs rêvaient d’un contrat à durée indéterminée, les Millennials (génération née entre 1980 et 2000) sont en quête d’expériences diversifiées. Beaucoup ont déjà connu le chômage et ont conscience de l’obsolescence de leurs compétences et de leur diplôme, d’où leur sentiment de n’avoir rien à perdre.
+L’heure n’est plus à la relation de ==subordination==, mais à la ==coopération==. Au quotidien, il y a de quoi déconcerter les managers... Un Millennial accepte qu’on lui explique ==le sens du travail== mais ==pas la manière== de le faire. Face à ces collaborateurs qui font rimer bien-être professionnel avec connexion, confiance, autonomie et flexibilité, il faut en finir avec le syndrome de la ==hiérarchie pyramidale==.
+D’après lesechos.fr
 
 **Question 31.** Qu’apprend-on sur les Millennials dans le monde du travail ?
 
@@ -657,12 +677,13 @@ The time for subordination is over; the time for cooperation has arrived. In eve
 
 **Picture giving the employee instructions.** Would they welcome an explanation of why the job matters? What about a list prescribing exactly how to do it?
 
-## Test 101 · Q30 — La lumière des requins-houles
+## Test 101 · Q30 — La lumière des requins-houle
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La lumière des requins-houles](../../../static/study/images/ce/f14b7d73e45a831f4140.webp)
+LES REQUINS N’ONT PAS FINI DE NOUS SURPRENDRE !
+Tapis dans les fonds océaniques d’Amérique du Nord, les requins-houle possèdent une peau marron ou grisâtre à deux tons, l’un foncé et l’autre clair. Une équipe de chercheurs américains a découvert une molécule fabriquée exclusivement dans les zones claires de leur peau : elle absorbe la lumière bleue — la seule à subsister à une telle profondeur — pour émettre du vert. Les requins se parent alors, dans le noir des profondeurs, de ==motifs vert fluorescent== auxquels ils sont particulièrement sensibles. « Comme ==leur vision se limite précisément aux couleurs bleu et vert==, ce phénomène ==pourrait aider les individus à s’identifier== », présume Jason Crawford, de l’université de Yale.
 
 **Question 30.** Quelle hypothèse font les chercheurs sur les requins-houle ?
 
@@ -720,10 +741,11 @@ Lurking in the ocean depths off North America, swell sharks have brownish or gra
 
 ## Test 101 · Q29 — Le déclin des insectes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le déclin des insectes](../../../static/study/images/ce/4f23ac4c8fcc181323b7.webp)
+Plus de 40 % des espèces d’insectes sont en déclin et un tiers sont menacées. Leur taux de mortalité est huit fois plus rapide que celui des mammifères. À ce rythme, s’inquiètent les scientifiques, les insectes pourraient disparaître d’ici un siècle. Cette prévision est préoccupante car ils sont essentiels au bon fonctionnement de tous les écosystèmes. Ils pollinisent les plantes, recyclent les nutriments et servent de nourriture aux autres animaux. Leur disparition « aura des conséquences catastrophiques à la fois pour les écosystèmes de la planète et pour la survie de l’humanité ». « ==Si les modes de production alimentaire ne changent pas==, les insectes dans leur ensemble s’engageront sur la voie de l’==extinction== dans quelques décennies », écrivent les chercheurs.
+D’après lemonde.fr
 
 **Question 29.** D’après l’article, qu’est-ce qui est à l’origine de la disparition des insectes ?
 
@@ -780,10 +802,12 @@ More than 40% of insect species are in decline and a third are threatened. Their
 
 ## Test 101 · Q28 — Une journée de grève ou des rencontres le jeudi ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une journée de grève ou des rencontres le jeudi ?](../../../static/study/images/ce/25ea01df566a6eb40fe8.webp)
+Au sein du groupe des 16 — un rassemblement regroupant syndicats enseignants et représentants de parents d’élèves — l’idée d’==une journée de grève n’a pas fait l’unanimité==. Même si la dernière mobilisation a été bonne, les enseignants regardent désormais à deux fois dans leur portefeuille, avant de ==sacrifier une journée de salaire==. « On a la crainte de ne ==pas être assez nombreux== », reconnaît le co-secrétaire général du Syndicat national des enseignements du second degré.
+
+Résultat, ==une autre forme d’action est à l’étude== comme « Les jeudis de l’éducation » : un rendez-vous ==hebdomadaire== qui associerait familles et enseignants autour d’une réflexion sur le devenir de l’école.
 
 **Question 28.** Sur quoi les avis de ces acteurs de l’éducation diffèrent-ils ?
 
@@ -846,10 +870,12 @@ As a result, another form of action is under consideration, such as “Education
 
 ## Test 101 · Q27 — Une rentrée littéraire plus modeste
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une rentrée littéraire plus modeste](../../../static/study/images/ce/2e9b5df0c25b56c6f985.webp)
+Prenant acte des bilans économiques moroses qui se succèdent, et plus particulièrement d’un résultat catastrophique pour ==le chiffre d’affaires des libraires l’an dernier== - au point que l’on a même entendu un éditeur suggérer de mettre fin à cette authentique institution qu’est la rentrée littéraire en France… -, l’édition a décidé, ==cette année==, d’opter pour la sobriété : ==524 nouveaux romans== paraîtront entre la mi-août et octobre parmi lesquels 336 romans français et 188 romans traduits.
+
+On est certes encore loin de la diète, et même de la simple frugalité, mais il s’agit tout de même de la rentrée française ==la plus modeste en nombre de titres depuis vingt ans==.
 
 **Question 27.** Quelle est la particularité de la nouvelle rentrée littéraire ?
 
@@ -904,16 +930,18 @@ Admittedly, this is hardly a starvation diet, or even particularly frugal. Even 
 
 ### Reading strategies
 
-**Pair each year with a noun.** Last year has *chiffre d’affaire*; this year has *titres*. Which is about money, and which is about a count?
+**Pair each year with a noun.** Last year has *chiffre d’affaires*; this year has *titres*. Which is about money, and which is about a count?
 
 **Ignore the diet for a moment.** After *mais*, find the unit of comparison and the length of the comparison period. Now explain why even 524 can count as modest.
 
 ## Test 101 · Q26 — La consommation collaborative
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La consommation collaborative](../../../static/study/images/ce/1835dae6b139d1687543.webp)
+LE PARTAGE, UN NOUVEAU MODE DE CONSOMMATION
+La consommation collaborative, basée sur l’échange, le partage, la location plutôt que la possession, n’est plus l’apanage de pionniers engagés. « Nous faisons face à ==un mouvement de fond==, analyse le sociologue Erwan Lecoeur. Partager n’est pas nouveau. Mais cet acte, longtemps le fait d’une minorité, est récupéré par des acteurs intermédiaires : entreprises, grandes associations, institutions. Par exemple, les parkings-relais se multiplient pour favoriser le covoiturage. De telles initiatives légitiment ces pratiques. » Faut-il y voir ==un effet de la crise== ? « ==Non==, répond cet observateur, la consommation collaborative vient juste conforter ==une nouvelle façon== d’appréhender la consommation. »
+D’après lemonde.fr
 
 **Question 26.** Que constate Erwan Lecoeur sur la consommation collaborative ?
 
@@ -971,10 +999,12 @@ Collaborative consumption, based on exchange, sharing, and renting rather than o
 
 ## Test 101 · Q25 — Le tri de la cantine à la maison
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le tri de la cantine à la maison](../../../static/study/images/ce/37fc89c0766121eb4bce.webp)
+Le son aigu des petites voix résonne au rythme des couverts.
+
+Chaque midi, les enfants de l’école maternelle Rochechouart à Paris s’asseyent autour des tables du restaurant scolaire avec une nouvelle habitude : trier leurs déchets à l’issue du déjeuner. Pour instaurer ce nouveau geste, les enfants ont appris ce qu’étaient les biodéchets. Ils deviennent ainsi des ==ambassadeurs du tri==. ==Les parents== risquent désormais de ==se faire rappeler à l’ordre== s’ils ne trient pas leurs déchets à la maison. Plus on vieillit, plus il est difficile de changer ses habitudes, d’où l’intérêt de commencer dès le plus jeune âge.
 
 **Question 25.** Que constate-t-on quand les enfants très jeunes apprennent à trier leurs déchets ?
 
@@ -1034,10 +1064,11 @@ Every lunchtime, the children at Rochechouart preschool in Paris sit down at the
 
 ## Test 101 · Q24 — Le Nutri-Score dans les rayons
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le Nutri-Score dans les rayons](../../../static/study/images/ce/bf80c5f54ec48cd7dda4.webp)
+C’est le défi quotidien du consommateur soucieux de son alimentation. Comment déchiffrer ce qui se cache derrière les sigles et ==les obscurs tableaux== des étiquettes ?
+En France, l’État a bien décidé la mise en place d’un ==affichage simple==, le Nutri-score, qui, avec ==une lettre et une couleur==, informe le consommateur sur la qualité nutritionnelle d’un produit. Mais vous le verrez peu dans les rayons : son ==utilisation facultative== est basée sur le volontariat de l’industrie agroalimentaire.
 
 **Question 24.** Qu’apprend-on sur l’affichage du Nutri-Score ?
 
@@ -1096,10 +1127,10 @@ In France, the state decided to introduce a simple label, the Nutri-Score, which
 
 ## Test 101 · Q23 — Les nuits trop éclairées
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les nuits trop éclairées](../../../static/study/images/ce/3aa5419010b588ae6e77.webp)
+En dix ans, ==le nombre de sources lumineuses sur la voie publique== — panneaux publicitaires, lampadaires — ==a progressé en France de 30 %==. Première conséquence de cette consommation électrique : 50 % de la population ==ne peut plus voir les étoiles==. Seconde conséquence : ==la disparition des papillons, moustiques et autres insectes==, qui tournent jusqu’à épuisement la nuit sous les lampadaires ou meurent grillés.
 
 **Question 23.** Que déplore l’auteur du texte ?
 
@@ -1156,10 +1187,11 @@ In ten years, the number of light sources in public spaces in France—advertisi
 
 ## Test 101 · Q22 — Quand le temps passé au bureau s’allonge
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quand le temps passé au bureau s’allonge](../../../static/study/images/ce/eb5699771790c3a8a67f.webp)
+Faire des horaires à rallonge, venir travailler même malade... Depuis quelques années, le présentéisme — une présence excessive au travail — s’étend dans les entreprises. En cause : une idée typiquement française selon laquelle la valeur de son travail dépend du nombre d’heures qu’on y passe.
+Favorisé par ==la crainte de perdre son emploi==, le présentéisme est un phénomène ==difficile à repérer==, mais qui représente un vrai danger pour les salariés et les entreprises. Contrairement à ce que l’on croit souvent, un salarié ==trop présent== risque d’être ==moins efficace==, car ==il s’épuisera avec des horaires trop importants==, ==perdra sa concentration== et ==sera démotivé==.
 
 **Question 22.** Qu’apprend-on sur le présentéisme ?
 
@@ -1189,7 +1221,7 @@ Fueled by fear of losing one’s job, presenteeism is difficult to detect, but p
 
 **A.** This generalizes to the whole world. The passage discusses a belief described as typically French and provides no worldwide evidence.
 
-**B.** Long hours can leave an employee exhausted, distracted and less effective. B describes what changes: **how much useful work the employee can do**.
+**B.** A tired employee *perdra sa concentration* and will be *moins efficace*. Losing focus means getting less useful work done, even after hours at the office. **That’s a drop in productivity.**
 
 **C.** This contradicts *difficile à repérer*, which means that the behavior is hard to detect.
 
@@ -1218,10 +1250,12 @@ Fueled by fear of losing one’s job, presenteeism is difficult to detect, but p
 
 ## Test 101 · Q21 — Lyon fait une place à la cuisine végétarienne
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Lyon fait une place à la cuisine végétarienne](../../../static/study/images/ce/ef0933154ceda49f5b34.webp)
+C’est une tendance qui a envahi Lyon ces derniers mois. ==Dorénavant==, les végétariens (voire végétaliens) peuvent sortir dans des restaurants et commander ==des plats originaux et goûteux==. ==Terminé== le remplacement des viandes par une poêlée de légumes sans âme.
+
+« Maintenant, un végétarien peut vraiment manger à Lyon qui a longtemps été une ville viandante ! Il existe ==de véritables alternatives aux plats carnés== » assure Stéphanie Iguna, spécialiste des tendances en matière de nourriture à Lyon. Le point d’orgue de cette évolution réside probablement dans le succès du restaurant Culina Hortus, qui a ouvert il y a un peu plus d’un an. Ce restaurant gastronomique végétarien ==pourrait concourir== à l’obtention d’une étoile sans rougir. Un grand pas dans une ville qui ne jure historiquement que par ==la cochonnaille==.
 
 **Question 21.** Que constate l’auteur concernant la nouvelle tendance de la restauration lyonnaise ?
 
@@ -1283,10 +1317,12 @@ It’s a trend that’s swept through Lyon in recent months. Vegetarians and eve
 
 ## Test 101 · Q20 — La viande de laboratoire d’Eat Just
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La viande de laboratoire d’Eat Just](../../../static/study/images/ce/68b945780dfa01dfee35.webp)
+C’est dans un restaurant singapourien que de la viande artificielle, élaborée en laboratoire par l’entreprise Eat Just, a été servie pour la première fois. ==Pour Eat Just==, cette première « nous rapproche d’un monde où la majorité de la viande que nous mangerons ne nécessitera ==aucune destruction de forêt==, ==ni aucun déplacement d’habitat d’animal==. » La consommation de viande mondiale devrait augmenter sensiblement dans les années à venir et, selon Eat Just, la viande artificielle pourrait répondre à une partie de la demande.
+
+==Le coût très élevé== de la production de viande artificielle est cependant vu comme ==un frein== à sa démocratisation.
 
 **Question 20.** Quel argument l’entreprise Eat Just met-elle en avant pour promouvoir la viande artificielle ?
 
@@ -1352,10 +1388,10 @@ However, the very high cost of producing lab-grown meat is seen as an obstacle t
 
 ## Test 101 · Q19 — Les seniors dans les entreprises françaises
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les seniors dans les entreprises françaises](../../../static/study/images/ce/f0982dc9412d26830d90.webp)
+La société vieillit, les employés aussi… mais dans les entreprises, on semble toujours aussi défavorable à cette évolution. Les seniors restent mal aimés, ==victimes de stéréotypes== toujours solides : ils sont ==contre les changements, notamment technologiques==, et ==par conséquent moins productifs==. Pour bon nombre d’employeurs, l’âge est avant tout ==perçu comme un handicap==. La France se place en tête des pays les plus méfiants vis-à-vis de ses travailleurs âgés, selon une étude publiée par une autorité administrative.
 
 **Question 19.** De quel préjugé sont victimes les seniors dans les entreprises françaises ?
 
@@ -1419,10 +1455,14 @@ Society is getting older, and so are employees… but companies seem just as opp
 
 ## Test 101 · Q18 — Un Paris méconnu à découvrir ensemble
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un Paris méconnu à découvrir ensemble](../../../static/study/images/ce/3196757dd78e0d1b124f.webp)
+==Partez à la découverte== d’==un Paris méconnu==, celui des ==passages secrets==, des ==curiosités historiques==, des panoramas étonnants, et même des beautés naturelles en pleine ville.
+
+Redressez le dos, levez la tête, admirez le ciel, les toits et l’horizon ! Petits et grands, femmes et hommes, sportifs et paresseux, bébés en poussette, handicapés en fauteuil… venez nous rejoindre ! ==Vous êtes tous invités== ce dimanche à une matinée en famille, entre amis, ou même seuls aux côtés d’inconnus qui ne demandent qu’à faire connaissance.
+
+==Rendez-vous place de la Bastille== à 7 heures 30.
 
 **Question 18.** Quel événement est annoncé ?
 
@@ -1484,10 +1524,14 @@ Meet at Place de la Bastille at 7:30 a.m.
 
 ## Test 101 · Q17 — L’intelligence artificielle dans les entreprises
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’intelligence artificielle dans les entreprises](../../../static/study/images/ce/86aa177327acc4529154.webp)
+Les termes « intelligence artificielle » entraînent généralement des inquiétudes. ==Pourtant==, une étude menée auprès de 14 078 salariés, dans onze pays différents et dans plusieurs secteurs d’activités (santé, transports, énergie…), tente de prouver que l’intelligence artificielle ==pourrait augmenter de 10 %== en moyenne ==les effectifs== des entreprises ==ayant investi== dans cette technologie.
+
+De plus, elle donnerait lieu à un changement radical de modèle et ouvrirait la possibilité pour les entreprises d’inventer des services et de s’ouvrir à ==de nouvelles opportunités==.
+
+D’après lefigaro.fr.
 
 **Question 17.** Selon cet article, quelle est l’une des possibilités offertes par l’intelligence artificielle ?
 
@@ -1551,10 +1595,22 @@ It could also bring about a radical change in business models and give companies
 
 ## Test 101 · Q16 — Des forums pour choisir sa voie
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Des forums pour choisir sa voie](../../../static/study/images/ce/66e539be02f6d6e1ad6c.webp)
+LE VAL D’OISE C’EST NOUS
+
+LE MAGAZINE DU CONSEIL GÉNÉRAL
+
+FORUMS DES COLLÉGIENS POUR UNE ORIENTATION RÉUSSIE
+
+C’EST QUOI ?
+
+Pour des collégiens se destinant à des ==filières professionnelles==, une information de qualité est gage d’==une orientation pertinente==. Cela vise autant une approche ==du métier envisagé== qu’une bonne connaissance des ==filières==.
+
+Chaque année, quatre forums accueillant quelque 8 000 collégiens sont organisés dans cette perspective. Ils s’inscrivent dans des dispositifs mis en place ou soutenus par le Conseil Général dans le domaine des actions éducatives.
+
+Les élèves préparent ces rendez-vous avec leurs professeurs ou ==les conseillers d’orientation== pour tirer le meilleur profit de ==rencontres avec des professionnels==.
 
 **Question 16.** Que permettent ces forums aux collégiens ?
 
@@ -1624,10 +1680,13 @@ Pupils prepare for these events with their teachers or guidance counsellors so t
 
 ## Test 101 · Q15 — Cédric Klapisch et les clichés parisiens
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Cédric Klapisch et les clichés parisiens](../../../static/study/images/ce/f171f6584ee56c0034dc.webp)
+Cédric Klapisch
+vient de réaliser Paris, un film construit sur des stéréotypes de la capitale française.
+
+« ==Je n’ai pas voulu éviter ces stéréotypes==. ==J’ai tenu à montrer== Notre-Dame, la tour Eiffel, la rue de Rivoli. Tous ces lieux qui font des cartes postales dès qu’on y installe une caméra. Et je m’amuse avec ça. Quand je filme la tour Eiffel ou un personnage en boulangère, autre cliché s’il en est, je suis ==dans le stéréotype, mais également dans le réel==. Si je vais au bord de la mer et que je vois le soleil se coucher sur la ligne d’horizon, je ne vais pas tourner le dos ==uniquement pour être original==. »
 
 **Question 15.** Quelle idée défend le réalisateur à propos des stéréotypes ?
 
@@ -1694,10 +1753,12 @@ has just directed Paris, a film built around stereotypical images of the French 
 
 ## Test 101 · Q14 — Pourquoi parler tout seul ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Pourquoi parler tout seul ?](../../../static/study/images/ce/227d300a25ea82f39bdd.webp)
+Il nous est tous arrivé de parler à voix haute ==alors que nous sommes seuls==. Mais pourquoi nous mettons-nous à nous exprimer ainsi et ne nous contentons-nous pas de penser silencieusement dans notre tête ?
+
+À l’oral, tout ne peut pas être dit ==en même temps==, contrairement à ce qui se passe dans la tête, où les pensées viennent ==simultanément== et peuvent s’exclure les unes les autres. À l’oral, il faut ==choisir les mots==, énoncer les choses ==dans l’ordre==, les mettre à plat ==pour organiser notre réflexion==, comme l’explique le psychologue Sébastien Dupont.
 
 **Question 14.** D’après ce psychologue, pourquoi se parle-t-on à voix haute ?
 
@@ -1757,10 +1818,11 @@ When we speak, we can’t say everything at once, unlike what happens in our hea
 
 ## Test 101 · Q13 — La bibliothèque pendant les travaux
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![La bibliothèque pendant les travaux](../../../static/study/images/ce/36ecb4b936186a184f59.webp)
+Attention : la bibliothèque sera ==fermée l’après-midi== pour un mois pendant les travaux. Les réservations de livres sont possibles en ligne sur labiblio.fr. Vous pouvez venir sur place ==seulement== pour chercher ou déposer vos livres ==entre 9 h et 12 h 30==. Les inscriptions ne seront pas possibles.
+La direction
 
 **Question 13.** Qu’est-ce qui est annoncé ?
 
@@ -1788,7 +1850,7 @@ Management
 
 **Answer: A**
 
-**A.** Afternoon closure and the 9 a.m. to 12:30 p.m. collection window announce **a temporary change in opening hours**.
+**A.** The library will be *fermée l’après-midi*, closed in the afternoons. You can still return or collect books *entre 9 h et 12 h 30*. **The opening hours are changing temporarily**, not disappearing altogether.
 
 **B.** The notice gives no prices or change in fees.
 
@@ -1817,10 +1879,14 @@ Management
 
 ## Test 101 · Q12 — Des appareils de cuisine à gagner
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Des appareils de cuisine à gagner](../../../static/study/images/ce/881035634302ca5437c2.webp)
+CuisineAZ.com vous propose de ==gagner des appareils de cuisine== qui facilitent la vie !
+
+N’hésitez pas, ==allez sur notre site==, c’est gratuit !
+
+==Bonne chance== !
 
 **Question 12.** Qu’est-ce que cette annonce propose ?
 
@@ -1881,10 +1947,12 @@ Good luck!
 
 ## Test 101 · Q11 — Le rendez-vous « Avenir jeunesse »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le rendez-vous « Avenir jeunesse »](../../../static/study/images/ce/5dab7a4670dfbbcc8651.webp)
+La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir jeunesse ». Comme tous les ans, ==son objectif== a été de ==favoriser la rencontre== entre ==les entreprises qui recrutent== et les élèves.
+
+==Ces derniers== ont pu se renseigner sur les différents secteurs d’activité et ==déposer leur candidature== pour ==les postes== qui les intéressent. Des ateliers conseil étaient animés par des professionnels.
 
 **Question 11.** Quel était le but de l’événement « Avenir jeunesse » ?
 
@@ -1945,10 +2013,19 @@ The students were able to learn about different industries and apply for positio
 
 ## Test 101 · Q10 — Un rendez-vous à la résidence universitaire
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un rendez-vous à la résidence universitaire](../../../static/study/images/ce/e58faa49ae3dd2b66d5f.webp)
+Nouveau Message
+À : belveau@mail.fr
+
+Monsieur Belveau,
+
+==Vous quittez l’appartement que vous louez== dans notre résidence universitaire ==samedi prochain==. Pouvez-vous passer samedi après-midi à mon bureau pour ==rendre votre clé== et ==signer un document== ?
+
+Cordialement,
+Marc Drevet
+Agent immobilier
 
 **Question 10.** Pourquoi Monsieur Belveau reçoit-il ce message ?
 
@@ -2016,10 +2093,21 @@ Real estate agent
 
 ## Test 101 · Q9 — Le dossier de M. Lambera
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le dossier de M. Lambera](../../../static/study/images/ce/56dacb2f9d928c8060b6.webp)
+Nouveau message
+
+De : René Duroc
+À : Louise Armand
+Objet : M. Lambera
+Message : Salut Louise !
+
+==J’ai bien reçu ton mot==. ==Pas de problème==, on pourra ==vérifier ensemble le dossier== de M. Lambera ==avant ton rendez-vous== avec le directeur. ==On en reparlera== à midi à la cantine.
+
+Cordialement,
+
+René Duroc.
 
 **Question 9.** Pourquoi est-ce que René Duroc écrit à Louise ?
 
@@ -2089,10 +2177,24 @@ René Duroc.
 
 ## Test 101 · Q8 — La convocation de madame Charnet
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![La convocation de madame Charnet](../../../static/study/images/ce/ca698e89d1ca201d6b61.webp)
+Madame Charnet,
+
+Je vous prie de bien vouloir ==vous présenter== au lieu, à la date et à l’heure indiqués ci-dessous.
+Merci de ==vous munir de cette convocation== et d’==une pièce d’identité== qui vous seront demandées ==au début de l’épreuve==.
+
+Lycée Balzac,
+5, boulevard Heurteloup,
+37 000 Tours.
+==Certificat de langue française==
+Salle 301.
+Lundi 25 mai à 8 h 30.
+==Durée 1 h 30==.
+
+Mme Soubrov
+Recteur de l’académie Orléans-Tours.
 
 **Question 8.** Pourquoi madame Charnet est-elle convoquée ?
 
@@ -2163,10 +2265,14 @@ Head of the Orléans-Tours education authority
 
 ## Test 101 · Q7 — La carte de Michel
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![La carte de Michel](../../../static/study/images/ce/85a68c14fae4e93ff004.webp)
+Félicitations !
+C’est ==bientôt votre anniversaire== !
+Venez vite ==retirer votre surprise== dans notre boutique.
+À très bientôt.
+Votre coiffeur Michel
 
 **Question 7.** Que fait Michel dans cette carte ?
 
@@ -2228,10 +2334,12 @@ Michel, your hairdresser
 
 ## Test 101 · Q6 — Le rendez-vous de Marc et Sophie
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le rendez-vous de Marc et Sophie](../../../static/study/images/ce/86a2f1864d8a422a49a0.webp)
+Sophie,
+Viens me chercher ==au stade== à 16 h ==après mon match de foot==. J’ai fini mes devoirs, on peut aller au cinéma.
+Marc
 
 **Question 6.** Que fait Marc jusqu’à 16 h ?
 
@@ -2290,10 +2398,18 @@ Marc
 
 ## Test 101 · Q5 — Un mot pour Monsieur Duhamel
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un mot pour Monsieur Duhamel](../../../static/study/images/ce/791d0d77146f40645f46.webp)
+Bonjour Monsieur Duhamel,
+
+J’ai un rendez-vous ==chez le docteur== demain matin et Madame Belmont est en congés. ==Vous serez seul au magasin==. ==Les prix sont marqués== et tout est rangé. N’oubliez pas : ==pas de paiement par chèque ou à crédit== !
+
+En cas de problème, ==appelez-moi==.
+
+À demain après-midi,
+
+Laetitia Villerette
 
 **Question 5.** À qui est-ce Laetitia Villerette écrit ?
 
@@ -2364,10 +2480,16 @@ Laetitia Villerette
 
 ## Test 101 · Q4 — Les résolutions de Pauline
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Les résolutions de Pauline](../../../static/study/images/ce/473ecf3fe2224c562e25.webp)
+Cher Adrien,
+
+Je te souhaite une bonne et heureuse année. Moi, c’est décidé, cette année, j’essaye de ==changer mes habitudes== : ==du sport tous les jours==, ==plus de fruits et légumes==, ==moins de viande==. Mon problème, c’est le portable. Le soir, je n’arrive pas à l’éteindre donc ==je ne dors pas assez== et je suis fatiguée le lendemain.
+
+Amitiés et à bientôt,
+
+Pauline
 
 **Question 4.** Qu’est-ce que Pauline explique à Adrien ?
 
@@ -2437,10 +2559,16 @@ Pauline
 
 ## Test 101 · Q3 — Des gâteaux pour une fête de famille
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Des gâteaux pour une fête de famille](../../../static/study/images/ce/32147570b31bdca50fb3.webp)
+Pour vos fêtes de famille pensez à commander vos gâteaux pour votre repas !
+
+Vous pouvez ==trouver et compléter le bon de commande en ligne==.
+
+==Pour toute question==, consultez notre site bondesserts.com ou ==appelez-nous==.
+
+==Nous vous enverrons un SMS quand votre commande sera prête==.
 
 **Question 3.** Comment est-ce qu’on peut passer commande ?
 
@@ -2510,10 +2638,14 @@ We’ll send you a text when your order is ready.
 
 ## Test 101 · Q2 — Les 25 ans de Vincent
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Les 25 ans de Vincent](../../../static/study/images/ce/edbb236726321fe01b7b.webp)
+Julien, ==j’organise une fête pour mes 25 ans samedi à 20 heures== chez moi.
+
+Viens avec ta petite amie.
+
+Vincent
 
 **Question 2.** Que propose Vincent ?
 
@@ -2579,10 +2711,12 @@ Vincent
 
 ## Test 101 · Q1 — La traversée du parc
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![La traversée du parc](../../../static/study/images/ce/71df7a0c8d4aa13f4b20.webp)
+ATTENTION
+
+Traversée du parc ==interdite aux voitures==, ==aux vélomoteurs== et ==aux bicyclettes==.
 
 **Question 1.** Comment peut-on se promener dans ce parc ?
 

@@ -3624,37 +3624,6 @@ def _assign_listening_voices(path: Path, questions: List[ComprehensionQuestionDa
             listening["spoken_choices_voice_role"] = cast["spoken_choices"]
 
 
-def _assign_reading_evidence(path: Path, questions: List[ComprehensionQuestionData]) -> None:
-    evidence_path = path.with_suffix(".evidence.json")
-    if not evidence_path.exists():
-        return
-    entries = json.loads(evidence_path.read_text(encoding="utf-8"), object_pairs_hook=_unique_json_fields)
-    if not isinstance(entries, dict) or not entries.keys() <= {str(q.number) for q in questions}:
-        raise ValueError(f"{evidence_path.name} must refer to notebook questions")
-    for question in questions:
-        number = str(question.number)
-        if number not in entries:
-            continue
-        entry = entries[number]
-        image = question.reading.get("image")
-        answer = next(choice.letter for choice in question.choices if choice.is_correct)
-        if not isinstance(entry, dict) or not image or entry.get("card") != Path(image).name or entry.get("answer") != answer:
-            raise ValueError(f"{evidence_path.name} Q{number} does not match the card and answer")
-        height, rects = entry.get("height"), entry.get("rects")
-        if not (
-            type(height) is int and height > 0 and isinstance(rects, list) and rects
-            and all(
-                isinstance(rect, list) and len(rect) == 4
-                and all(type(value) is int for value in rect)
-                and 0 <= rect[0] < rect[0] + rect[2] <= 1320
-                and 0 <= rect[1] < rect[1] + rect[3] <= height
-                for rect in rects
-            )
-        ):
-            raise ValueError(f"{evidence_path.name} Q{number} needs valid evidence rectangles")
-        question.reading["evidence"] = {"height": height, "rects": rects}
-
-
 def _parse_comprehension_source(
     path: Path, *, slug: str, mode: str,
 ) -> Tuple[ComprehensionQuestionData, ...]:
@@ -3735,16 +3704,15 @@ def _parse_comprehension_source(
         else:
             passage_fr, prompt_fr = _reading_passage(french, number)
             passage_en, prompt_en = _reading_passage(english, number)
-            if passage_fr.startswith("!["):
-                image = re.fullmatch(
-                    r"!\[([^\]\n]+)\]\(\.\./\.\./\.\./static/(study/images/ce/[\w-]+\.webp)\)",
-                    passage_fr,
-                )
-                if not image or not (path.parent / "../../../static" / image[2]).is_file():
-                    raise ValueError(f"{path.name} Q{number} needs one valid reading card")
-                notebook["image"] = image[2]
-                notebook["image_alt"] = image[1]
-                passage_fr = ""
+            layout = re.search(r'<details lang="fr"[^>]* data-layout="([^"]*)"', disclosures)
+            if not layout or layout[1] not in {"article", "book", "letter", "message", "notice", "poster", "ticket", "menu"}:
+                raise ValueError(f"{path.name} Q{number} needs a reading layout")
+            parts = passage_fr.split("==")
+            if len(parts) < 3 or len(parts) % 2 == 0 or not all(part.strip() for part in parts[1::2]):
+                raise ValueError(f"{path.name} Q{number} needs paired, nonempty evidence markers")
+            notebook["layout"] = layout[1]
+            notebook["evidence"] = [[part, i % 2 == 1] for i, part in enumerate(parts) if part]
+            passage_fr = "".join(parts)
         questions.append(
             ComprehensionQuestionData(
                 content_key=f"{skill}:{slug}:q{number:02d}",
@@ -3772,8 +3740,6 @@ def _parse_comprehension_source(
         raise ValueError(f"{path.name} notebook clues and questions do not match")
     if oral:
         _assign_listening_voices(path, questions)
-    else:
-        _assign_reading_evidence(path, questions)
     # The notebook is reviewed backwards; practice follows exam order.
     return tuple(reversed(questions))
 

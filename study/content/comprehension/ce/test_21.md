@@ -61,10 +61,12 @@ For Q35 and Q38, be a careful referee. Can two choices both have some support? C
 
 ## Test 21 · Q39 — La connaissance nourrit-elle la créativité ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La connaissance nourrit-elle la créativité ?](../../../static/study/images/ce/11d03e52da87e6ad8666.webp)
+==La créativité instinctive==, qui serait naturelle, est souvent opposée à la créativité plus rationalisée, cérébrale, éduquée, notamment en musique. Les musiciens ont tendance à surestimer ==la première==, avec l’idée que ==moins on en sait==, ==mieux c’est==. Comme si la connaissance risquait de mettre des œillères et d’enfermer la créativité dans un cadre, à la manière d’un adulte qui s’autoriserait moins à imaginer des choses fantaisistes qu’un enfant.
+
+==Ce n’est pas impossible, mais== la créativité est la capacité du cerveau à faire des associations mentales originales et cohérentes. ==Une éducation musicale==, associée à l’intelligence, ==peut faciliter ces associations== puisqu’elle nourrit le cerveau d’expériences, notamment esthétiques pour les artistes, et ==d’idées que l’on peut ensuite lier==.
 
 **Question 39.** Que souligne ce journaliste à propos du processus de création musicale ?
 
@@ -126,10 +128,12 @@ That is not impossible, but creativity is the brain’s ability to form original
 
 ## Test 21 · Q38 — La qualité plutôt que la quantité au déjeuner
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La qualité plutôt que la quantité au déjeuner](../../../static/study/images/ce/9f7ab0955e569b7b3316.webp)
+Les études le montrent : ==loin de disparaître==, la pause-déjeuner reste ==un moment sacré== pour une très grande majorité du personnel. Et pas seulement pour se restaurer et recharger ses batteries.
+
+Cette coupure rituelle est aussi l’occasion de partager un moment avec ses collègues, d’échanger, de ==nouer des liens== de convivialité. Immuable, la pause-déjeuner connaît pourtant depuis quelques années ==d’importantes mutations==. La crise économique a évidemment eu ses effets, en pesant sur le budget du consommateur. Mais les bouleversements vont au-delà de ces aspects purement financiers et s’étendent au domaine alimentaire. Autrefois prépondérant, ==le souci de quantité== a laissé la place à ==la sélection, gage== selon les consommateurs ==de plus de qualité==. Dans les restaurants d’entreprises, les salariés vont privilégier une offre ==moins large mais mieux choisie==.
 
 **Question 38.** Qu’apprend-on sur la pause-déjeuner au travail ?
 
@@ -191,10 +195,10 @@ This daily ritual is also a chance to spend time with colleagues, talk and build
 
 ## Test 21 · Q37 — La quiétude des animaux au point d’eau
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="book">
 <summary>Document et question</summary>
 
-![La quiétude des animaux au point d’eau](../../../static/study/images/ce/056c91ba3551181319cf.webp)
+Maintenant elles étaient là. Non plus en éveil, en méfiance, et rassemblées sous l’influence de la crainte par troupes, hardes, files et bandes, selon la race, la tribu, la famille, mais confondues et mêlées au sein d’==une sécurité ineffable== dans la trêve de l’eau, ==en paix== avec la brousse, elles-mêmes et l’aurore. À la distance où je me trouvais, il n’était pas possible de distinguer l’inflexion des mouvements, ou l’harmonie des couleurs, mais cette distance ne m’empêchait pas de voir que les bêtes se comptaient par centaines et centaines, que toutes les espèces voisinaient, et que cet instant de leur vie ==ne connaissait pas la peur ou la hâte==. Gazelles, antilopes, girafes, gnous, zèbres, rhinocéros, buffles, éléphants — les animaux s’arrêtaient ou se déplaçaient ==au pas du loisir==. Au gré de la soif, au goût du hasard.
 
 **Question 37.** Quelle phrase résume exactement cet extrait de roman ?
 
@@ -203,7 +207,7 @@ This daily ritual is also a chance to spend time with colleagues, talk and build
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-Now they were there. No longer alert and wary, grouped by fear into troops, herds, lines [unclear word in the source] and bands according to species, tribe and family, but mingling together in an indescribable sense of safety during the truce at the water, at peace with the bush, themselves and the dawn. From where I stood, I couldn’t make out the nuances of their movements or the harmony of their colours. Yet the distance didn’t prevent me from seeing that there were hundreds upon hundreds of animals, that all the species were side by side, and that this moment of their lives knew neither fear nor haste. Gazelles, antelopes, giraffes, wildebeest, zebras, rhinoceroses, buffaloes, elephants—the animals stopped or moved at a leisurely pace. As thirst prompted them, as chance took them.
+Now they were there. No longer alert and wary, grouped by fear into troops, herds, lines and bands according to species, tribe and family, but mingling together in an indescribable sense of safety during the truce at the water, at peace with the bush, themselves and the dawn. From where I stood, I couldn’t make out the nuances of their movements or the harmony of their colours. Yet the distance didn’t prevent me from seeing that there were hundreds upon hundreds of animals, that all the species were side by side, and that this moment of their lives knew neither fear nor haste. Gazelles, antelopes, giraffes, wildebeest, zebras, rhinoceroses, buffaloes, elephants—the animals stopped or moved at a leisurely pace. As thirst prompted them, as chance took them.
 
 **Question 37.** Which sentence exactly summarizes this extract from a novel?
 
@@ -254,10 +258,10 @@ Now they were there. No longer alert and wary, grouped by fear into troops, herd
 
 ## Test 21 · Q36 — Un avertissement sur les écrans pour les tout-petits
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un avertissement sur les écrans pour les tout-petits](../../../static/study/images/ce/658e1f5818d94601707e.webp)
+Le Sénat a adopté ==une proposition de loi== visant à ==lutter contre l’exposition précoce== des enfants aux écrans. Elle prévoit qu’==un message avertissant== des dangers des écrans chez les enfants de ==moins de 3 ans== devra apparaître ==sur les emballages== des outils et jeux numériques. Cette initiative salutaire n’a rien d’un gadget : de nombreux psychologues et pédopsychiatres considèrent que l’exposition aux écrans avant 3 ans peut être nocive pour ==un cerveau en construction==, notamment parce qu’elle ==parasite l’interaction avec autrui==. Verra-t-on bientôt un autocollant « à utiliser avec modération » sur les consoles de jeu et les tablettes ?
 
 **Question 36.** D’après cet article, quel est l’objectif de cette loi ?
 
@@ -317,10 +321,12 @@ The Senate has passed a bill aimed at combating children’s early exposure to s
 
 ## Test 21 · Q35 — Des appareils conçus pour durer moins longtemps
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des appareils conçus pour durer moins longtemps](../../../static/study/images/ce/0a2b273dc4cc7ec43ca7.webp)
+« Un produit qui ==ne s’userait pas== serait une tragédie pour les affaires », lisait-on dans une ancienne revue américaine. Des années plus tard, le concept d’obsolescence programmée n’a pas pris une ride ! Il s’agit pour les fabricants de ==réduire volontairement la durée de vie== ou d’emploi d’un produit afin d’en augmenter le ==taux de remplacement==. Ici se cache le cœur de la course à la consommation.
+
+Le bilan écologique est également sans appel : les matières que contiennent nos appareils finissent en grande partie en ==déchets incinérés ou enfouis==. L’exemple du téléphone portable en dit long : dans un rapport, une sénatrice souligne que « la conception des téléphones est délibérément défavorable au réemploi et au recyclage ».
 
 **Question 35.** Que constate ce journaliste à propos des articles proposés par les fabricants ?
 
@@ -381,10 +387,12 @@ The environmental verdict is equally clear: much of the material in our devices 
 
 ## Test 21 · Q34 — Des baskets pour prendre le métro à Berlin
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des baskets pour prendre le métro à Berlin](../../../static/study/images/ce/608febe77c1373a4a97f.webp)
+Souvent critiquée pour la qualité de son service, la société berlinoise des transports en commun ==a fait parler d’elle==, en proposant ==500 paires== de « ==chaussures-billets== » aux couleurs des banquettes du métro berlinois. Vendues 180 euros, ces baskets incluent un abonnement annuel métro – bus – tram (==hors trains de banlieue==), contre 761 euros pour un forfait classique.
+
+Les consommateurs séduits par ce concept commercial qui permet de voyager presque gratuitement sur une partie du réseau ont formé ==une longue file d’attente==. Certains ont même tenté de revendre en ligne leur paire « collector », à un tarif de base quintuplé.
 
 **Question 34.** Quel est l’objectif de la société berlinoise des transports ?
 
@@ -409,7 +417,7 @@ Shoppers drawn to this marketing idea, which lets them travel almost free on par
 | A | Attirer l’attention grâce à un coup de publicité. | Attract attention with a publicity stunt. |
 | B | Concurrencer les autres moyens de locomotion. | Compete with other means of transport. |
 | C | Multiplier le nombre de souscriptions par Internet. | Increase the number of passes bought online. |
-| D | Permettre de voyager extramuros à moindre frais. | Allow people to travel outside the city more cheaply. |
+| D | Permettre de voyager extramuros à moindres frais. | Allow people to travel outside the city more cheaply. |
 
 **Answer: A**
 
@@ -447,10 +455,12 @@ Shoppers drawn to this marketing idea, which lets them travel almost free on par
 
 ## Test 21 · Q33 — Transformer le stress en énergie
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Transformer le stress en énergie](../../../static/study/images/ce/e2be38802f9c01ebef78.webp)
+Le stress est ==l’ennemi numéro 1== du bien-être. Quand il prend le dessus, ==on perd sa motivation== et on manque continuellement d’énergie.
+
+Les médecins sont formels : le stress est souvent à l’origine de dysfonctionnements physiques. C’est aussi une cause directe du vieillissement prématuré. Une personne stressée ==se replie sur elle-même== et renonce progressivement à profiter de certaines de ses capacités mentales. Voici comment ==canaliser ce stress== pour ==le transformer en énergie positive== : ==apprendre à bien respirer==, ne plus gaspiller ses forces à réfléchir aux actions du passé, changer les mauvaises habitudes et finalement ==savoir se ménager== au quotidien.
 
 **Question 33.** Qu’apprend-on sur le stress dans cet article ?
 
@@ -511,10 +521,12 @@ Doctors are clear: stress often causes physical problems. It is also a direct ca
 
 ## Test 21 · Q32 — Un théâtre qui fait parler le public
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un théâtre qui fait parler le public](../../../static/study/images/ce/530d04718ef969a63c20.webp)
+Depuis un an, l’association du Théâtre de la Poudrerie, située à Sevran, à quelques kilomètres de Paris, organise ==des représentations gratuites à domicile== d’une pièce inédite. Pour cela, l’association a convié une auteure professionnelle à venir en résidence pour l’écrire. Elle a recueilli ==le témoignage== d’une trentaine d’habitantes sur le thème du pouvoir féminin, puis écrit son texte à partir de cette matière première.
+
+==L’enjeu pour cette association== est que les spectateurs ==s’approprient la pièce== : quand il y a un phénomène d’identification, ==la parole se libère== lors de ==la rencontre qui suit== la représentation. Ce phénomène est amplifié par ce cadre intimiste qui favorise le rapprochement des spectateurs et des comédiens.
 
 **Question 32.** Quel objectif poursuit cette association avec ce projet ?
 
@@ -536,7 +548,7 @@ The association’s aim is for audience members to make the play their own: when
 
 | | Français | English |
 | --- | --- | --- |
-| A | Encourager la dialogue avec le public. | Encourage conversation with the audience. |
+| A | Encourager le dialogue avec le public. | Encourage conversation with the audience. |
 | B | Former des acteurs en banlieue. | Train actors in the suburbs. |
 | C | Réaliser une œuvre à plusieurs mains. | Create a work written by several people together. |
 | D | Sensibiliser à l’égalité des sexes. | Raise awareness of gender equality. |
@@ -576,10 +588,10 @@ The association’s aim is for audience members to make the play their own: when
 
 ## Test 21 · Q31 — Décider dans une autre langue
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Décider dans une autre langue](../../../static/study/images/ce/fdcb87b902f5c8a90193.webp)
+« Il faut te le dire en quelle langue ? » Cette question, que des milliers de mères posent à leur enfant lorsqu’elles veulent se faire écouter, est en fait très sensée (comme tout ce que disent les mères). Des travaux scientifiques récents ont en effet démontré une réalité étonnante : nous réfléchissons et prenons des décisions différemment lorsque nous traitons l’information dans une autre langue que notre langue maternelle. Nous comprenons ==tout aussi bien== l’idée ou le problème, mais, lorsque nous utilisons une autre langue, le résultat est ==plus réfléchi, moins dicté par les émotions==, ==plus orienté vers l’utilité==.
 
 **Question 31.** Que permet l’utilisation d’une langue autre que la langue maternelle ?
 
@@ -637,10 +649,12 @@ The association’s aim is for audience members to make the play their own: when
 
 ## Test 21 · Q30 — Une autre voie pour l’agriculture
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une autre voie pour l’agriculture](../../../static/study/images/ce/9cf655602626f7733910.webp)
+Deux mondes s’affrontent : ceux de l’ancienne agriculture et de la nouvelle. Le productivisme soutenu par la chimie a fait progresser comme jamais ==les rendements agricoles==, nourri la planète et abaissé le prix des denrées. ==Mais il a fait son temps==. Les tenants du passé, dont on peut comprendre les motivations, tant les agriculteurs travaillent sous la pression éreintante de la compétitivité, soutiennent qu’il n’existe pas d’autre solution.
+
+==Notre enquête montre le contraire== : ==l’alliance de la technologie et de l’écologie== pour remplacer des substances nocives par ==une panoplie de techniques inédites== offre ==une alternative originale==, crédible et soutenable à la dispersion incontrôlée de composants chimiques nuisibles à tous. C’est la voie de la sagesse autant que de la modernité.
 
 **Question 30.** Que défend le journaliste ?
 
@@ -701,10 +715,12 @@ Our investigation shows the opposite: combining technology and ecology to replac
 
 ## Test 21 · Q29 — Le déclin des insectes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le déclin des insectes](../../../static/study/images/ce/5a3f7865968773940a2f.webp)
+Plus de 40 % des espèces d’insectes sont ==en déclin== et un tiers sont menacées. Leur taux de mortalité est huit fois plus rapide que celui des mammifères. À ce rythme, s’inquiètent les scientifiques, les insectes pourraient disparaître d’ici un siècle. Cette prévision est préoccupante car ils sont essentiels au bon fonctionnement de tous les écosystèmes. Ils pollinisent les plantes, recyclent les nutriments et ==servent de nourriture== aux autres animaux.
+
+Leur disparition « aura des conséquences catastrophiques à la fois pour les écosystèmes de la planète et pour la survie de l’humanité ». « ==Si les modes de production alimentaire ne changent pas==, les insectes dans leur ensemble s’engageront ==sur la voie de l’extinction== dans quelques décennies », écrivent les chercheurs.
 
 **Question 29.** D’après l’article, qu’est-ce qui est à l’origine de la disparition des insectes ?
 
@@ -762,10 +778,14 @@ Their disappearance “will have catastrophic consequences both for the planet�
 
 ## Test 21 · Q28 — L’analphabétisme et le droit à l’éducation
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’analphabétisme et le droit à l’éducation](../../../static/study/images/ce/ae487a81bdc8b0b91259.webp)
+Les conséquences de l’analphabétisme sont profondes, au point qu’elles peuvent mettre la vie en danger. Elles s’enracinent dans ==le refus== d’un droit humain fondamental : le droit à l’éducation.
+
+À l’échelle de la société, ==dénier le droit à l’éducation== c’est ==hypothéquer le progrès démocratique et social== – et par conséquent, la paix et la sécurité internationales.
+
+En empêchant les enfants de se développer pleinement, l’analphabétisme sème d’embûches leur chemin vers l’âge adulte et rend encore plus difficile leur compréhension ==du monde dans sa diversité== aussi bien que ==des valeurs de paix et d’égalité== entre les personnes. L’analphabétisme prive également l’individu d’autres joies, comme celles de la culture et de l’art en général.
 
 **Question 28.** Selon ce texte, que favorise le respect du droit à l’éducation ?
 
@@ -833,10 +853,14 @@ By preventing children from developing fully, illiteracy puts obstacles in their
 
 ## Test 21 · Q27 — Les ondes et la téléphonie mobile à Paris
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les ondes et la téléphonie mobile à Paris](../../../static/study/images/ce/0ec7b74bffc18614359c.webp)
+Paris veut ==réduire de 30 % l’exposition== aux ondes des ==antennes-relais== pour devenir la métropole la plus protectrice d’Europe.
+
+Maîtriser l’exposition des Parisiens aux ondes, ==tout en continuant== à faire de Paris une capitale numérique, c’est le double objectif de la nouvelle charte de téléphonie mobile que la maire soumettra fin mars au Conseil de Paris.
+
+Il s’agit de trouver ==un équilibre== entre préoccupations de ==santé publique== et ==bonne qualité du service== de téléphonie mobile.
 
 **Question 27.** Quel est l’objectif de la ville de Paris ?
 
@@ -899,10 +923,10 @@ It’s a matter of striking a balance between public health concerns and good mo
 
 ## Test 21 · Q26 — Une planète nourrie par l’agriculture biologique
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une planète nourrie par l’agriculture biologique](../../../static/study/images/ce/c0a61cb9e7325fd3bc84.webp)
+Les bénéfices du bio pour la santé et pour l’environnement sont aujourd’hui prouvés. Mais pour ==ses détracteurs==, ce type de production ==ne serait pas viable==, faute de rendements suffisants pour subvenir aux besoins d’une planète à la démographie galopante. ==Une idée répandue que réfutent== des chercheurs européens qui affirment qu’il est possible de nourrir plus de 9 milliards d’êtres humains en 2050 avec ==100 % d’agriculture biologique==, ==à deux conditions== : ==réduire le gaspillage alimentaire== et ==limiter la consommation== de produits d’origine animale. Un défi de taille, alors que le bio ne représente que ==1 % de la surface agricole utile== dans le monde.
 
 **Question 26.** De quel défi est-il question dans cet article ?
 
@@ -962,10 +986,12 @@ The benefits of organic food for health and the environment are now established,
 
 ## Test 21 · Q25 — Choisir les bons arbres contre la pollution
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Choisir les bons arbres contre la pollution](../../../static/study/images/ce/377b03b154506a6bcc68.webp)
+Les villes se montrent soucieuses d’améliorer leur qualité de l’air. Une solution : la plantation d’arbres. En effet, les arbres ==filtrent les particules== contenues dans l’atmosphère. Mais la plantation d’arbres ==doit être réfléchie==. Il est pertinent de mettre des arbres le long des axes de circulation pour protéger les habitations des polluants, mais aussi dans les zones piétonnes.
+
+==Le choix des arbres a aussi son importance==. Les espèces d’arbres plantées il y a 50 ans ==ne répondent pas aux besoins d’aujourd’hui== car elles forment ==un couvercle== retenant au sol la pollution. ==En revanche==, les arbres ==aux feuilles poilues== sont, eux, efficaces.
 
 **Question 25.** À quelle condition les arbres peuvent-ils vraiment combattre la pollution urbaine ?
 
@@ -1026,10 +1052,10 @@ The choice of trees also matters. Species planted fifty years ago don’t meet t
 
 ## Test 21 · Q24 — Le français dans les instances sportives
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le français dans les instances sportives](../../../static/study/images/ce/a2b4ca9072cf68548797.webp)
+La charte des Jeux olympiques est sans ambiguïté : ==les deux langues officielles== du Comité international olympique sont le français et l’anglais. ==Une étude== permettant d’identifier la place et le statut de la langue française dans les organisations sportives internationales a été lancée en 2008 : les francophones sont ==présents== dans les instances des fédérations sportives internationales ==mais en nombre insuffisant aux postes de décision==, les documents officiels étant ==rarement rédigés en français==. Priorité a donc été accordée à l’aide à la traduction des textes et à la mobilisation des francophones dans leur ensemble, afin qu’ils s’entraident ==à accéder aux postes décisionnels==.
 
 **Question 24.** À quel constat a abouti l’enquête sur la place de la francophonie dans le mouvement sportif ?
 
@@ -1087,10 +1113,10 @@ The Olympic Charter is unambiguous: the International Olympic Committee’s two 
 
 ## Test 21 · Q23 — Conserver l’église Sainte-Madeleine
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Conserver l’église Sainte-Madeleine](../../../static/study/images/ce/1f292ed665870184f86c.webp)
+Elle ==devait être démolie== et un nouveau lieu de culte reconstruit à l’arrière de l’église actuelle, le long du boulevard. Le projet, qui prévoyait la restructuration complète de l’îlot avec la création de logements sociaux, ==ne verra finalement pas le jour==. La Ville et le diocèse ont pris la décision de ==conserver l’église== Sainte-Madeleine considérant avec certains experts que sa démolition aurait causé ==la perte regrettable== d’un élément important du ==patrimoine nantais==. ==Des travaux d’urgence== vont être réalisés avant le lancement d’==un véritable programme de restauration== et de mise en valeur du bâtiment.
 
 **Question 23.** Selon cet article, quelle décision a été prise ?
 
@@ -1149,10 +1175,12 @@ It was to be demolished and a new place of worship built behind the present chur
 
 ## Test 21 · Q22 — Le « ludique » suffit-il à faire apprendre ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le « ludique » suffit-il à faire apprendre ?](../../../static/study/images/ce/428f6bce543de4105e98.webp)
+Dans le monde de l’éducation, la mode est au « ==ludique== »
+
+Pas une description d’un nouveau matériel informatique [sans] l’utilisation de cet adjectif miraculeux. N’ayant rien de mieux à offrir, ==les publicitaires== insistent sur le côté « ==ludique== » et neutre de leur matériel, sous-entendant ainsi que les difficultés des enfants sont liées ==uniquement== au ==côté poussiéreux== de la présentation d’exercices et à l’ennui qu’ils suscitent. ==En changeant l’apparence==, on suscitera l’intérêt et ==la réussite sera assurée==. La rééducation risque d’être perçue comme la modernisation de la pédagogie ==sans autre questionnement sur l’échec de la pédagogie traditionnelle==.
 
 **Question 22.** Que reproche l’auteur du texte à la mode du ludique ?
 
@@ -1213,10 +1241,10 @@ No new piece of computer equipment is described without using this miraculous ad
 
 ## Test 21 · Q21 — Du roquefort pour faire connaissance
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Du roquefort pour faire connaissance](../../../static/study/images/ce/8e71f4cd06cccb9748d8.webp)
+Mathieu Laguanère et Élodie Calas, deux journalistes, ont fait ==un tour du monde== avec une idée originale : ==provoquer des rencontres en faisant goûter== le roquefort, un fromage traditionnel, fabriqué dans leur région. « Le roquefort était simplement ==un moyen de faire connaissance avec les habitants==. Ses principales caractéristiques, les taches de moisissure et l’odeur, ==peuvent faire réagir== », explique Mathieu. La société Roquefort leur a fourni les fromages. Ils ont raconté leurs aventures dans ==un blog de voyage==.
 
 **Question 21.** Quel était l’objectif de Mathieu et Élodie ?
 
@@ -1274,10 +1302,14 @@ Mathieu Laguanère and Élodie Calas, two journalists, travelled around the worl
 
 ## Test 21 · Q20 — Une comédie sur la crise des éleveurs
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une comédie sur la crise des éleveurs](../../../static/study/images/ce/95e33bcd6a4aebc850cd.webp)
+Il y a quelque chose de rare dans « Normandie nue » : ce film est ==résolument léger, tout en ayant du fond==.
+
+À travers une histoire qui sert de fil conducteur ==cocasse et insolite== — celle d’un artiste américain qui veut photographier des paysans dévêtus —, « Normandie nue » aborde ==la crise des éleveurs== avec beaucoup d’humanité, notamment grâce au maire du village qui voit dans la venue du photographe l’occasion de faire valoir sa cause aux yeux de la planète.
+
+Parfois un peu maladroite, cette comédie amuse ==en caricaturant gentiment== les médias, les artistes et les bobos parisiens en mal de verdure.
 
 **Question 20.** Quelle est l’opinion du journaliste sur le film « Normandie nue » ?
 
@@ -1340,10 +1372,12 @@ A little clumsy at times, this comedy gets laughs by gently poking fun at the me
 
 ## Test 21 · Q19 — Le numérique, la mémoire et l’attention
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le numérique, la mémoire et l’attention](../../../static/study/images/ce/79f6d236341443b1a59c.webp)
+Les recherches sur le cerveau et le numérique n’en sont qu’à leurs débuts. Si le cerveau ==reste génétiquement constant==, il ==s’adapte culturellement== aux innovations de l’époque. Ainsi, depuis que nous utilisons les objets connectés, ==notre rapport à la mémoire a changé==.
+
+Quant à la concentration, trois facteurs perturbent son fonctionnement : le fait de tenter de faire ==plusieurs tâches à la fois==, celui d’être bombardé d’informations, et enfin celui d’être ==interrompu fréquemment== par des notifications. ==Par conséquent==, les apprentissages, l’assimilation des informations et la capacité d’enchaîner les tâches ==s’en trouvent ralentis==.
 
 **Question 19.** Qu’explique ce texte au sujet des outils numériques ?
 
@@ -1404,10 +1438,16 @@ Three factors disrupt concentration: trying to do several tasks at once, being b
 
 ## Test 21 · Q18 — Écrire pour être lu dès le primaire
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Écrire pour être lu dès le primaire](../../../static/study/images/ce/5d650ea6a2706f463168.webp)
+PÉDAGOGIE
+
+Twitter dès l’école primaire, pour donner le goût d’écrire, de lire et de l’orthographe. Un instituteur raconte :
+
+« J’utilise Twitter dans ma classe depuis un an. Les productions d’élèves sont de plus en plus intéressantes. Grâce à Twitter, je peux approfondir les notions ==de façon concrète==.
+
+Les activités scolaires paraissent artificielles, hors contexte voire ==dénuées de sens==. Pourquoi essayer de maîtriser l’écriture ? Les enfants n’y songent même pas car leurs travaux sont ==cantonnés à des cahiers==, eux-mêmes enfermés dans des casiers ou des cartables. Ils n’ont pas l’occasion de ==partager leurs productions==, de les confronter, d’==argumenter leurs choix==. »
 
 **Question 18.** D’après cet article, qu’apporte l’utilisation de Twitter aux élèves ?
 
@@ -1472,10 +1512,12 @@ School activities seem artificial, out of context and even meaningless. Why try 
 
 ## Test 21 · Q17 — Nantes, une ville pleine d’idées
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Nantes, une ville pleine d’idées](../../../static/study/images/ce/7223882bf2063e0d6212.webp)
+La ville de Nantes a de quoi séduire ==grâce à son dynamisme culturel==. ==Son renouveau==, débuté il y a plus de deux décennies, est exceptionnel. Elle a retrouvé ==le goût du risque==, un grain de folie et un peu de naïveté.
+
+Nantes, la bourgeoise cité des ducs de Bretagne, est ==une vraie boîte à idées==, ==toujours en quête de nouvelles manières== de conjuguer le « vivre ensemble ». Pas étonnant qu’elle connaisse une des plus fortes croissances des métropoles de France.
 
 **Question 17.** Qu’est-ce qui attire les gens à Nantes ?
 
@@ -1535,10 +1577,12 @@ Nantes, the bourgeois city of the dukes of Brittany, is a real treasure trove of
 
 ## Test 21 · Q16 — Quitter Paris pour la campagne
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quitter Paris pour la campagne](../../../static/study/images/ce/11d59dfe72d20b1249f0.webp)
+Et si on partait vivre à la campagne ?
+
+Beaucoup d’habitants de la ville ==rêvent d’une maison==, d’==un jardin potager==. Et justement, de plus en plus de régions et de villes s’organisent pour attirer ces candidats et leur famille au départ. Un salon est organisé sur cette question aujourd’hui à Paris. Selon un sondage, ==30 %== des habitants de l’agglomération parisienne ==seraient prêts à partir==. ==S’ils pouvaient pratiquer une activité professionnelle qui leur plaît==, ==ils partiraient sans hésiter==.
 
 **Question 16.** Selon cet article, à quelle condition les Parisiens quitteraient la ville ?
 
@@ -1598,10 +1642,12 @@ Many city dwellers dream of a house and a vegetable garden. More and more region
 
 ## Test 21 · Q15 — Une soirée autour du livre de jeunesse
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une soirée autour du livre de jeunesse](../../../static/study/images/ce/c084e5eba5ea91899d88.webp)
+Lundi prochain, en France, ==les librairies== organisent une soirée du livre de jeunesse.
+
+==Au programme==, des activités pour enfants et ==des dégustations de desserts==. On pourra aussi ==voir sur grand écran les princes et princesses== du cinéma.
 
 **Question 15.** Que pourra-t-on faire aux soirées du livre de jeunesse ?
 
@@ -1661,10 +1707,12 @@ The programme includes activities for children and dessert tastings. Visitors wi
 
 ## Test 21 · Q14 — Des photos de l’Europe au quotidien
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Des photos de l’Europe au quotidien](../../../static/study/images/ce/3d4588cdc7a6bc04ae8b.webp)
+==VOUS MANGEZ ITALIEN==, DANSEZ LE FLAMENCO OU ==APPRENEZ LE SUÉDOIS== ?
+
+==Partagez vos images== qui montrent que ==l’Europe fait partie de votre vie==. ==Participez au concours== « Fenêtres sur l’Europe ». ==À gagner== : un séjour à Bruxelles ou un atelier cuisine.
 
 **Question 14.** Que propose ce concours ?
 
@@ -1724,10 +1772,10 @@ Share pictures showing how Europe is part of your life. Enter the “Windows on 
 
 ## Test 21 · Q13 — Un tournage à Limoges
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un tournage à Limoges](../../../static/study/images/ce/6c563b82963f6e961942.webp)
+Nous cherchons ==des acteurs sportifs entre 18 et 45 ans==. Expérience comme ==chanteur et danseur== souhaitée. ==Le tournage== se fera ==à Limoges==. Si vous êtes intéressé(e), ==envoyez votre CV== à casting@art.com.
 
 **Question 13.** Quelle activité est proposée dans cette annonce ?
 
@@ -1785,10 +1833,16 @@ We’re looking for athletic actors aged eighteen to forty-five. Experience as a
 
 ## Test 21 · Q12 — Un don de sang devant la mairie
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Un don de sang devant la mairie](../../../static/study/images/ce/2d66af876c93b4e16764.webp)
+SAUVEZ DES VIES
+
+Tous les samedis pendant l’été, vous pouvez ==donner votre sang pour les malades et les blessés==.
+
+Dans un camion spécialisé garé devant la mairie.
+
+NOUS AVONS BESOIN DE VOUS !
 
 **Question 12.** Que propose cette annonce ?
 
@@ -1852,10 +1906,12 @@ WE NEED YOU!
 
 ## Test 21 · Q11 — Montréal entre deux continents
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Montréal entre deux continents](../../../static/study/images/ce/f8633b45b57935d20e27.webp)
+Montréal, ==la plus grande ville du Québec==, figure en tête de liste des métropoles francophones.
+
+Partons à la découverte de ce morceau ==du Vieux Continent== intégré ==au Nouveau Monde== ! On le décrit comme la cité ==la plus européenne d’Amérique== mais, surtout, comme ==la plus américaine des francophones==. Et c’est d’abord ==cet aspect-là== qui surprend les Européens tout juste arrivés dans cette ville pleine d’énergie et de caractère.
 
 **Question 11.** Pourquoi cette ville est-elle particulière ?
 
@@ -1914,10 +1970,10 @@ Let’s discover this piece of the Old World within the New World! It’s descri
 
 ## Test 21 · Q10 — L’application Marché facile
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![L’application Marché facile](../../../static/study/images/ce/91bd9bb446f1b7a44051.webp)
+Marché facile est une application pour téléphone portable qui ==vous conseille les bons fruits et légumes de saison== dans les supermarchés. Elle donne aussi des informations sur ==le fromage, la viande et le poisson==.
 
 **Question 10.** À quoi sert cette application ?
 
@@ -1973,10 +2029,16 @@ Marché facile is a mobile phone app that recommends good seasonal fruit and veg
 
 ## Test 21 · Q9 — Un coup de pouce aux élèves du quartier
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un coup de pouce aux élèves du quartier](../../../static/study/images/ce/e72fb1e5ecf7146cd946.webp)
+Vous avez ==une expérience dans l’éducation== ?
+
+Vous avez ==du temps libre==, et vous avez envie d’==aider des élèves en difficulté== ?
+
+==Offrez vos services== de ==soutien scolaire== dans notre association de quartier !
+
+Écrivez-nous à avotreservice@mandarine.fr
 
 **Question 9.** Qu’est-ce que cette annonce propose ?
 
@@ -2039,10 +2101,16 @@ Write to us at avotreservice@mandarine.fr.
 
 ## Test 21 · Q8 — Une semaine en Italie pour deux
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Une semaine en Italie pour deux](../../../static/study/images/ce/8f72aa797aab052203ee.webp)
+Madame Chanmont,
+
+==Vous avez participé== à notre concours et ==vous avez gagné== un séjour d’une semaine ==tout compris== (transport, hébergement, restauration) pour deux personnes en Italie !
+
+==Prenez contact par courriel== avec ==notre service clientèle== pour avoir toutes les informations.
+
+Le service commercial.
 
 **Question 8.** Que doit faire madame Chanmont ?
 
@@ -2106,10 +2174,16 @@ The sales department.
 
 ## Test 21 · Q7 — Un rendez-vous aux Mimosas
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un rendez-vous aux Mimosas](../../../static/study/images/ce/f18f62df5e6fea6cd36b.webp)
+==Chers professeurs==,
+Chers étudiants,
+
+==Venez rencontrer les nouveaux étudiants== de la semaine ! ==Ce mardi==, de 8 h 30 à 10 h 30. ==Rendez-vous salle « Les Mimosas== ».
+
+J. Lebon, directrice
+École de langues ABC.
 
 **Question 7.** Pourquoi Madame Lebon écrit-elle cette annonce ?
 
@@ -2172,10 +2246,20 @@ ABC Language School.
 
 ## Test 21 · Q6 — Un service à rendre à Cannelle
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un service à rendre à Cannelle](../../../static/study/images/ce/8b649cb984c47e76ba24.webp)
+De : cannelle@lilo.com
+
+À : Elke@mail.com
+
+Salut Elke,
+
+C’est bientôt la fête de nos 20 ans de mariage ! Beaucoup d’invités viendront ==avec leurs enfants==. Comme ==tu adores les petits==, ==pourrais-tu t’occuper d’eux en journée== ? ==Quand ils seront couchés==, nous pourrons danser tous ensemble !
+
+Merci, bisous.
+
+Cannelle
 
 **Question 6.** Que demande Cannelle à son amie ?
 
@@ -2243,10 +2327,14 @@ Cannelle
 
 ## Test 21 · Q5 — Dix kilomètres au parc de Vincennes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Dix kilomètres au parc de Vincennes](../../../static/study/images/ce/336dea2fc0ffccf512c5.webp)
+SAMEDI 29 JUIN, ==VENEZ COURIR 10 KM POUR AIDER L’ASSOCIATION== « TOUS ENSEMBLE POUR LA PAIX ».
+
+==RENDEZ-VOUS À 10 H==, AU PARC DE VINCENNES.
+
+AMBIANCE SYMPATHIQUE ET ==REPAS OFFERT POUR LES SPORTIFS==, VENEZ NOMBREUX !
 
 **Question 5.** Qu’est-ce que cette annonce propose ?
 
@@ -2308,10 +2396,16 @@ A friendly atmosphere and a free meal for participants. We hope lots of you will
 
 ## Test 21 · Q4 — Le prix du « Petit Reporter »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Le prix du « Petit Reporter »](../../../static/study/images/ce/184ce7f48698176c6ea7.webp)
+IMAGES
+
+Vous êtes passionné de photographie et vous voulez partager vos créations ?
+
+==Inscrivez-vous au prix== du « Petit Reporter » : ==envoyez une photo== sur ==le thème de l’amitié== au club « Images » !
+
+==Un appareil photo à gagner== ! Inscription : www.clubImages.fr/PrixPetitReporter
 
 **Question 4.** Que propose le club « Images » ?
 
@@ -2374,10 +2468,14 @@ A camera to be won! Registration: www.clubImages.fr/PrixPetitReporter
 
 ## Test 21 · Q3 — Le travail d’été de Simon
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le travail d’été de Simon](../../../static/study/images/ce/5482267bd01fa5c88eda.webp)
+Salut Anthony,
+
+Je t’annonce une bonne nouvelle : ==j’ai trouvé un poste de vendeur pour cet été==. ==C’est dans une boutique du centre-ville de Bordeaux==. C’est un peu loin de la maison mais ==en voiture== j’y serai en 20 minutes. ==On fêtera ça samedi== !
+
+Simon
 
 **Question 3.** Qu’est-ce que Simon va faire ?
 
@@ -2439,10 +2537,12 @@ Simon
 
 ## Test 21 · Q2 — Les transports de jour et de nuit
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Les transports de jour et de nuit](../../../static/study/images/ce/15abcecd7864228c98a7.webp)
+La société des transports T2C offre plusieurs moyens de transport publics : trente-quatre stations de tramway, de train et de métro ==en journée==, ==23 lignes de bus==, ==dont une de nuit==.
+
+==Plus de renseignements== sur notre site www.t2c.fr
 
 **Question 2.** Quel transport circule après 22 h ?
 
@@ -2501,10 +2601,12 @@ More information on our website: www.t2c.fr
 
 ## Test 21 · Q1 — Un petit livre à fabriquer en famille
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un petit livre à fabriquer en famille](../../../static/study/images/ce/8167b6cb00229c421f5f.webp)
+La bibliothèque de Chatou ==vous invite== à passer ==un moment parent-enfant== mercredi prochain.
+
+==Venez avec votre enfant écrire une histoire avec des dessins==. À la fin de la journée, nous imprimerons ces histoires et vous pourrez ==repartir avec un petit livre== !
 
 **Question 1.** Qu’est-ce que la bibliothèque de Chatou organise ?
 
@@ -2527,7 +2629,7 @@ Come with your child to write and illustrate a story. At the end of the day, we�
 | | Français | English |
 | --- | --- | --- |
 | A | La décoration de ses salles. | Decorating its rooms. |
-| B | La lecture d’une romane jeunesse. | A reading of a children’s novel. |
+| B | La lecture d’un roman jeunesse. | A reading of a children’s novel. |
 | C | Une activité à faire en famille. | An activity for families to do together. |
 | D | Une rencontre avec un auteur. | A meeting with an author. |
 
@@ -2535,7 +2637,7 @@ Come with your child to write and illustrate a story. At the end of the day, we�
 
 **A.** The drawings belong to the stories the families create. They aren’t decorations for the library’s rooms.
 
-**B.** The notice says *écrire une histoire*: participants will write, not listen to a reading. The printed *une romane jeunesse* is awkward; it appears to mean *un roman jeunesse*.
+**B.** *Écrire une histoire* means writing a story. The parents and children create their own book rather than listening to someone read a novel.
 
 **C.** *Un moment parent-enfant* and *venez avec votre enfant* identify the participants. **A parent and child will make a story together**, so this is a family activity rather than an event for children alone.
 

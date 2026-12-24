@@ -61,10 +61,12 @@ Try writing a headline for Q25, Q35 and Q38. Could you defend every word of it? 
 
 ## Test 38 · Q39 — Paul Éluard vu par de jeunes cinéastes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Paul Éluard vu par de jeunes cinéastes](../../../static/study/images/ce/10e4e6dd1594f85bd1f7.webp)
+==Treize jeunes cinéastes==, achevant leur formation dans les plus prestigieuses écoles d’animation, ont planché sur ==quelques vers de Paul Éluard==, livrant ==leur vision originale== de son univers poétique.
+
+S’inscrivant ==dans la suite des programmes== de courts-métrages dédiés à Prévert et Apollinaire, ce nouveau florilège de la série « En sortant de l’école » ==met en lumière l’œuvre== d’un « apparenté surréaliste » dont la notoriété est souvent, hélas, réduite au seul – et incontournable – poème « ==Liberté== »… ==Sa délicatesse==, en amour comme en fantaisie, s’avère un combustible merveilleux pour de jeunes cinéastes.
 
 **Question 39.** Selon cette critique, quel est l’apport de ce dernier ensemble de courts-métrages ?
 
@@ -128,10 +130,16 @@ Following programmes of short films devoted to Prévert and Apollinaire, this ne
 
 ## Test 38 · Q38 — Les nouvelles du monde sur notre téléphone
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les nouvelles du monde sur notre téléphone](../../../static/study/images/ce/8c39c6f435eb479da71f.webp)
+Une époque inimaginable pour un enfant d’aujourd’hui : ce temps où les parents n’avaient pas Internet et leur progéniture, pas de portable. Les parents les plus au fait s’informaient sur le monde ==une, voire deux fois par jour==.
+
+==Maintenant== nous savons qu’il va mal tout le temps. ==Chaque seconde==, une mauvaise nouvelle tombe ==de l’autre bout du globe== dans notre smartphone.
+
+En quelques années, nous avons basculé dans un nouveau monde. Plus grand, immense même, tissé de rencontres improbables et d’opportunités fabuleuses, ==mais aussi== surpeuplé de contrées hostiles et de tribus numériques agressives.
+
+Notre nouvelle vie est absolument excitante, vertigineuse même. Mais, justement, il tient à nous de ==dompter ce vertige==.
 
 **Question 38.** Que constate ce journaliste ?
 
@@ -198,10 +206,10 @@ Our new life is tremendously exciting, dizzyingly so. But that’s precisely why
 
 ## Test 38 · Q37 — Les robots dans l’entreprise
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les robots dans l’entreprise](../../../static/study/images/ce/6b0c1b0ea26fed5cdaea.webp)
+Les champs de mise en œuvre des robots sont légion : production, services, gestion des données, vie urbaine, sécurité, loisirs, domotique… Leur arrivée donne lieu à des transformations inédites et à des problématiques nouvelles, souvent mythifiées. Un univers professionnel où tout serait régi par des robots ? Voilà qui est encore loin de la réalité. Si l’==automatisation== a fait disparaître des emplois, ==elle en a aussi créé d’autres==. ==Surtout==, elle ==a bouleversé le fonctionnement de l’entreprise==, faisant peser une forte pression sur les salariés, tenus de maintenir la continuité de la production dans des ==processus toujours plus complexes==.
 
 **Question 37.** Qu’a permis l’informatisation ?
 
@@ -259,10 +267,14 @@ Robots are being used in many areas: production, services, data management, urba
 
 ## Test 38 · Q36 — Les visages peints par Cézanne
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les visages peints par Cézanne](../../../static/study/images/ce/7e8eef6de46824f8f126.webp)
+On connaît Cézanne ==surtout pour ses paysages==, mais le Musée d’Orsay montre, pour la première fois, ==une partie méconnue== de l’œuvre de l’artiste. On y croisera ainsi ==le visage de son épouse==, seul motif autant étudié par le peintre que la montagne Sainte-Victoire.
+
+Au fil des versions, Hortense Fiquet devient l’objet d’une recherche plastique, de mise en scène et de ==géométrisation des formes==. Mais Cézanne peut aussi avoir ==le pinceau cruel==. Dès ses débuts, les figures de son père et de sa mère sont tourmentées. Lui-même ==se représente== à 27 ans, patibulaire, et le regard injecté de sang.
+
+À la fin de sa vie, Cézanne choisit des anonymes du monde rural. Ses tableaux ne sont alors qu’une autre forme de paysage.
 
 **Question 36.** Que souligne cette exposition sur Cézanne ?
 
@@ -295,7 +307,7 @@ Towards the end of his life, Cézanne chooses unnamed people from the countrysid
 
 **A.** Hortense Fiquet and the painter’s parents appear as subjects. There is no discussion of how other artists of his time influenced him.
 
-**B.** The exhibition turns from the familiar landscapes to faces. Cézanne experiments with geometric forms in paintings of his wife and portrays even himself with a harsh, bloodshot stare. Those examples reveal **what is distinctive about his portraits**.
+**B.** The exhibition moves from the familiar landscapes to *une partie méconnue*, a less familiar side of Cézanne’s work. The geometric treatment of his wife’s face and his unsparing self-portrait show **what makes his portraits distinctive**.
 
 **C.** Landscapes are the part of Cézanne’s work the public already knows. Even the closing comparison to a landscape describes paintings of people from the countryside.
 
@@ -329,10 +341,12 @@ Towards the end of his life, Cézanne chooses unnamed people from the countrysid
 
 ## Test 38 · Q35 — Des appareils conçus pour durer moins longtemps
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des appareils conçus pour durer moins longtemps](../../../static/study/images/ce/0a2b273dc4cc7ec43ca7.webp)
+« Un produit qui ==ne s’userait pas== serait une tragédie pour les affaires », lisait-on dans une ancienne revue américaine. Des années plus tard, le concept d’obsolescence programmée n’a pas pris une ride ! Il s’agit pour les fabricants de ==réduire volontairement la durée de vie== ou d’emploi d’un produit afin d’en augmenter le ==taux de remplacement==. Ici se cache le cœur de la course à la consommation.
+
+Le bilan écologique est également sans appel : les matières que contiennent nos appareils finissent en grande partie en ==déchets incinérés ou enfouis==. L’exemple du téléphone portable en dit long : dans un rapport, une sénatrice souligne que « la conception des téléphones est délibérément défavorable au réemploi et au recyclage ».
 
 **Question 35.** Que constate ce journaliste à propos des articles proposés par les fabricants ?
 
@@ -393,10 +407,14 @@ The environmental verdict is equally clear: much of the material in our devices 
 
 ## Test 38 · Q34 — La démocratie au fil des siècles
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La démocratie au fil des siècles](../../../static/study/images/ce/e2b585e675c12471cbb3.webp)
+La démocratie semble, dans son principe, une façon séduisante d’organiser le pouvoir dans une société. Le peuple se gouverne lui-même ou par ses représentants et chacun, étant à la fois gouverné et gouvernant, apprend à tenir compte de l’intérêt général aussi bien que de ses intérêts individuels.
+
+Un tel apprentissage n’a pas été facile : il a fallu ==beaucoup d’approximations et d’échecs== avant de parvenir aux démocraties actuelles. Face aux difficultés, ces constructions complexes et fragiles se sont montrées incroyablement résilientes, peut-être parce que leur légitimité s’enracine au plus profond des « passions du cœur de l’homme ».
+
+« ==Structurellement inachevée== », la démocratie surprend par sa capacité à se transformer tout en restant fidèle à son ambition première. En dépit des critiques et des attaques, elle a su évoluer ==au gré des siècles== et affronte ==aujourd’hui de nouveaux défis==. Polymorphe, elle diffère également selon les pays, chaque expérience nationale ou régionale étant le fruit d’une histoire qui dépend avant tout des peuples qui l’écrivent.
 
 **Question 34.** Quelle est l’idée principale de cet article ?
 
@@ -458,10 +476,12 @@ This learning process has not been easy: it took many tentative attempts and fai
 
 ## Test 38 · Q33 — Transformer le stress en énergie
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Transformer le stress en énergie](../../../static/study/images/ce/0f3287ddc9f79fd2ffa9.webp)
+Le stress est ==l’ennemi numéro 1== du bien-être. Quand il prend le dessus, ==on perd sa motivation== et on manque continuellement d’énergie.
+
+Les médecins sont formels : le stress est souvent à l’origine de dysfonctionnements physiques. C’est aussi une cause directe du vieillissement prématuré. Une personne stressée ==se replie sur elle-même== et renonce progressivement à profiter de certaines de ses capacités mentales. Voici comment ==canaliser ce stress== pour ==le transformer en énergie positive== : ==apprendre à bien respirer==, ne plus gaspiller ses forces à réfléchir aux actions du passé, changer les mauvaises habitudes et finalement ==savoir se ménager== au quotidien.
 
 **Question 33.** Qu’apprend-on sur le stress dans cet article ?
 
@@ -522,10 +542,12 @@ Doctors are clear: stress often causes physical problems. It is also a direct ca
 
 ## Test 38 · Q32 — Pourquoi ajouter des conservateurs ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Pourquoi ajouter des conservateurs ?](../../../static/study/images/ce/3266337e91b4623a0015.webp)
+Les additifs et conservateurs, ces poudres de perlimpinpin, rendent appétissant un produit médiocre ==afin de mieux le vendre==. C’est le cas des colorants si la préparation est terne, des exhausteurs de goût de type glutamate si elle est fade, des agents de texture si elle est sans consistance, ou des arômes si elle est insipide ou a carrément mauvais goût.
+
+==On vous dit que== les conservateurs ou antioxydants (sorbates, nitrites, sulfites…) servent à vous protéger de possibles intoxications bactériennes, ==mais ils servent surtout== à ==prolonger les dates limites== de consommation, afin de laisser plus de temps aux industriels et aux supermarchés pour ==commercialiser== leur marchandise.
 
 **Question 32.** Que dénonce l’auteur de l’article ?
 
@@ -588,10 +610,14 @@ You’re told that preservatives or antioxidants (sorbates, nitrites, sulphites 
 
 ## Test 38 · Q31 — La déforestation et ses conséquences
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La déforestation et ses conséquences](../../../static/study/images/ce/0a3210d6b7a9bfe706f2.webp)
+Quarante terrains de football. C’est la superficie que les forêts perdent chaque minute à travers le monde. ==La destruction de la forêt tropicale provoque== chaque année plus de rejets ==dans l’atmosphère que l’ensemble du secteur des transports==.
+
+L’imaginaire collectif rendrait volontiers le commerce du bois principal responsable de la déforestation, alors qu’il n’en est rien. L’acteur majeur de ce phénomène est l’agriculture, ==responsable à 80 %== des déboisements dans les zones tropicales. Le marché illégal du bois a aussi sa part de responsabilité. Il est un facteur déclenchant, et s’alimente des autres activités.
+
+Quelque 1,6 milliard d’habitants ==dépendent directement des forêts==, et contribuent pourtant à sa raréfaction, voire à sa disparition.
 
 **Question 31.** Selon cet article, sur quoi la déforestation a-t-elle un impact ?
 
@@ -658,10 +684,12 @@ Some 1.6 billion people depend directly on forests, yet they also contribute to 
 
 ## Test 38 · Q30 — Le colis et les vingt euros
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Le colis et les vingt euros](../../../static/study/images/ce/6206dfe23955dbd8cfc4.webp)
+Chère Madame,
+Je vous remercie de votre commande, mais ==votre règlement ne couvre pas totalement le montant de votre achat==. Plutôt que de vous faire supporter des frais supplémentaires, je vous expédie votre colis dès aujourd’hui et ==je vous demande de me faire parvenir un chèque de 20 euros==, à réception.
+Bien sincèrement.
 
 **Question 30.** Quel est l’objet de ce courriel ?
 
@@ -720,10 +748,14 @@ Yours sincerely.
 
 ## Test 38 · Q29 — Le styliste et la valeur du « non »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le styliste et la valeur du « non »](../../../static/study/images/ce/3ff8ac378f5ce7d53f02.webp)
+J’ai beau être un styliste très reconnu, je ne dirai jamais que j’ai créé la robe parfaite ! Je n’aime pas la perfection, ni les gens parfaits. Je hais que l’on me dise : « ==Oui, tout va très bien== ! », alors qu’il y a des problèmes.
+
+Quand je suis arrivé à Paris, le mot que j’ai le plus entendu était « non ». J’aime vivre avec ce « non » car j’ai peur de la perfection. Elle est synonyme de fin puisque c’est ==le doute et l’insatisfaction== qui font ==revenir à l’atelier== et tout recommencer, ==tout améliorer==. Le « non » ne cache pas la réalité, et ==cela stimule==.
+
+D’après Madame Figaro
 
 **Question 29.** Comment doit être considérée la critique ?
 
@@ -787,10 +819,12 @@ Adapted from Madame Figaro
 
 ## Test 38 · Q28 — Les échanges dans une classe virtuelle
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les échanges dans une classe virtuelle](../../../static/study/images/ce/a18d986da29ffc2e43d1.webp)
+Serge Ravet est catégorique : « Demain, on étudiera dans un autre monde, un monde virtuel », affirme le directeur de l’Institut européen de l’e-learning, convaincu que les nouvelles technologies vont « révolutionner la manière d’apprendre et d’enseigner ».
+
+Avec l’e-learning (ou formation en ligne), l’étudiant devient effectivement ==acteur de sa formation==. Grâce aux ==outils de communication== – messagerie instantanée, tchat, visioconférence – et de collaboration – wikis, forums –, il peut entretenir une relation nouvelle avec ses professeurs. « Curieusement, la distance physique peut être un avantage car la technologie ==facilite les interactions==, signale Serge Ravet. Il est souvent ==moins intimidant== d’interpeller un prof derrière son écran qu’==en amphithéâtre== ! »
 
 **Question 28.** Que constate-t-on au sujet des élèves qui suivent des cours en ligne ?
 
@@ -851,10 +885,14 @@ With e-learning, or online education, students do indeed take an active role in 
 
 ## Test 38 · Q27 — Pourquoi interdire une publicité pour un yaourt ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Pourquoi interdire une publicité pour un yaourt ?](../../../static/study/images/ce/d1a0ef2a141b1a057646.webp)
+Les publicités vantant les vertus supposées des produits alimentaires sur la santé seront soumises à des règles strictes. Les allégations liées à la santé se multiplient et sont de nature à ==tromper le public==, car des aliments sont présentés comme des antidotes.
+
+Ainsi, une marque de yaourts ==suggère les effets antibactériens== de son produit en montrant un enfant qui remet à la bouche ==son gâteau tombé dans le sable==.
+
+==Ce spot a été interdit d’antenne==. Il serait criminel de ==laisser croire que l’aliment immunise l’enfant== alors qu’il vient d’un endroit qui pullule de bactéries.
 
 **Question 27.** Pourquoi la publicité a-t-elle été interdite ?
 
@@ -919,10 +957,12 @@ The commercial was banned from the airwaves. It would be criminal to let viewers
 
 ## Test 38 · Q26 — Faut-il toujours sourire au travail ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Faut-il toujours sourire au travail ?](../../../static/study/images/ce/4f2fbb37f8138e9ce6b1.webp)
+Le lieu de travail doit-il être un espace où il faut ==en permanence== être souriant et heureux ? L’idée qu’il est essentiel de constamment se présenter ==sous son meilleur jour== est depuis longtemps ancrée dans les mentalités. Pour cette raison, les employeurs cherchent souvent comment faire pour stimuler le moral de leurs employés.
+
+Il vient ==pourtant== d’être prouvé que cela était ==contre-productif== : s’autoriser à ne pas toujours être aimable peut mener les employés à faire ==moins d’erreurs== et à améliorer leurs capacités de communication.
 
 **Question 26.** Quelle idée est remise en question par cet auteur ?
 
@@ -983,10 +1023,10 @@ Yet this has just been shown to be counterproductive: allowing themselves not to
 
 ## Test 38 · Q25 — Le déclin des insectes volants
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le déclin des insectes volants](../../../static/study/images/ce/51e390145b9e8505d250.webp)
+La population d’insectes volants, essentiels aux écosystèmes, a diminué de plus de 75 % en près de trente ans en Allemagne ==sans que les scientifiques== ne parviennent à en déterminer la cause ==avec certitude==. Les chercheurs, qui ont mené leur étude dans des zones protégées en Allemagne depuis 1989, ==suspectent les pesticides agricoles== d’être responsables de ce phénomène préoccupant. Selon leurs conclusions publiées dans la revue Plos One, ce fort déclin a été observé ==quels que soient les changements météorologiques==, le type d’exploitation des sols ou les caractéristiques de l’habitat.
 
 **Question 25.** Quelle est la cause de la disparition des abeilles ?
 
@@ -1045,10 +1085,14 @@ The population of flying insects, which are essential to ecosystems, has fallen 
 
 ## Test 38 · Q24 — Étonnants Voyageurs, au-delà des frontières
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Étonnants Voyageurs, au-delà des frontières](../../../static/study/images/ce/043f9f47b39b2f9e0863.webp)
+Le festival Étonnants Voyageurs de Saint-Malo ouvrira ses portes vendredi 27 mai.
+
+Comme chaque année, ce rendez-vous soutenu par de nombreux sponsors réunit des écrivains du voyage. En revanche, la thématique qui, jusqu’à présent, était de rigueur, ==a été abandonnée== cette année.
+
+==Pas de pays à l’honneur, mais le monde==, car si l’identité propre à tout groupe humain n’est pas contestée, ==les frontières posent problème==. Quelle légitimité y a-t-il en effet à mettre en valeur un pays, alors que l’une des revendications de ces écrivains qui ont fondé le collectif « Pour une littérature voyageuse » est d’être ==citoyen du monde== ? C’est donc le rapport à la route qui est questionné cette année, ==sans souci de localisation précise==.
 
 **Question 24.** Pourquoi le festival Étonnants Voyageurs a-t-il cessé de mettre un pays à l’honneur ?
 
@@ -1111,10 +1155,14 @@ No single country is being honoured. Instead, the focus is on the world, because
 
 ## Test 38 · Q23 — Le déjeuner devant l’écran
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le déjeuner devant l’écran](../../../static/study/images/ce/9b360aec3be1617d9f58.webp)
+Un salarié qui avale un sandwich devant l’écran ==en guise de pause déjeuner== offre à son employeur 128 heures de ==travail non rémunéré==, soit seize jours pleins, ont calculé des chercheurs britanniques.
+
+Interrogés sur leurs motivations, ces salariés expliquent ==se sentir trop coupables== de s’arrêter de travailler. En ces temps de compétition exacerbée entre les salariés, ce ==serait interprété comme un manque d’efficacité==. Un médecin rappelle pourtant que « faire des pauses régulières, se lever et marcher aide à s’aérer l’esprit » pendant sa journée de travail. « Prendre une pause déjeuner prépare à une après-midi productive », poursuit-il.
+
+D’après lexpress.fr
 
 **Question 23.** Pour quelle raison les salariés acceptent-ils de faire des heures supplémentaires ?
 
@@ -1177,10 +1225,12 @@ Adapted from lexpress.fr
 
 ## Test 38 · Q22 — L’expérience de Greta Taubert
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’expérience de Greta Taubert](../../../static/study/images/ce/b3665a7902132ae81915.webp)
+==Pendant un an==, la journaliste allemande Greta Taubert a décidé de quitter la société de consommation ==sans quitter son appartement berlinois==. Pendant cette expérience, elle a bu, mangé, s’est habillée ==sans payer== : elle a échangé jupes et pantalons avec ses voisines, planté des légumes dans un jardin collectif. Pour ses vacances, elle est allée chez des amis en faisant de l’auto-stop.
+
+« ==Aujourd’hui==, ==je suis contente de ne plus== vivre aussi radicalement, ==c’était difficile==, mais je cherche à intégrer dans mon quotidien ce que j’ai appris », explique-t-elle.
 
 **Question 22.** Selon ce texte, vivre en autarcie, est-ce possible ?
 
@@ -1241,10 +1291,15 @@ German journalist Greta Taubert decided to opt out of consumer society for a yea
 
 ## Test 38 · Q21 — Gaby et Isa dans « Parents mode d’emploi »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Gaby et Isa dans « Parents mode d’emploi »](../../../static/study/images/ce/4c57b1f6d55633c74d54.webp)
+Parents mode d’emploi
+Série télévisée – du lundi au vendredi à 20 h 40
+
+Nous découvrons ==le quotidien== de Gaby et Isa, les personnages principaux, ==quadragénaires== d’aujourd’hui, qui cherchent un mode d’emploi pour être ==de bons parents== ! Ils essaient de contrôler la situation et seraient même prêts à nous donner des conseils, ==mais== comme tous les parents, ==ils font de grosses erreurs==… ce qui ==nous amuse et nous fait rire==, pour notre plus grand plaisir !
+
+D’après www.elephant-groupe.com
 
 **Question 21.** Quel est l’objectif de cette série télévisée ?
 
@@ -1307,10 +1362,12 @@ Adapted from www.elephant-groupe.com
 
 ## Test 38 · Q20 — Pour des frites dorées et croquantes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Pour des frites dorées et croquantes](../../../static/study/images/ce/1eff2b2655197272cf30.webp)
+Des études de marché récentes montrent que les frites signent leur grand retour. Leur cote de popularité ne se dément pas, mais elles doivent être préparées ==dans les règles de l’art== : pour des frites dorées, ==moelleuses dedans==, ==croustillantes dehors==, ==il faut les cuire deux fois, puis les frire en deux temps==.
+
+Si la Belgique et la France s’en disputent la paternité, ==on n’en a toujours pas trouvé l’origine==. Avec le bond spectaculaire du burger dont elles sont l’accompagnement idéal, les frites sont fortement consommées au restaurant.
 
 **Question 20.** Que révèle cet article sur les frites ?
 
@@ -1370,10 +1427,14 @@ Although Belgium and France both claim to have invented them, their origins have
 
 ## Test 38 · Q19 — Le tunnel imaginaire de la SNCF
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le tunnel imaginaire de la SNCF](../../../static/study/images/ce/aa65e9eba39c18afe7ff.webp)
+Le projet de tunnel sous l’Atlantique « Transatlantic » faisait croire à un train fantôme dans ==un faux tunnel==, mais ==une vraie campagne== de communication.
+
+Tout le monde en a parlé : des affiches partout en France présentaient ce projet de tunnel qui mettrait New York à 8 heures de train de Paris. ==La plaisanterie== a bien fonctionné. Mais qui se cachait donc derrière ce projet ?
+
+Aujourd’hui, le publicitaire et son client, la SNCF, avouent tout en révélant qu’« ==on ne peut pas aller partout en train== ». C’est pourquoi « voyages SNCF » ==vend aussi== « de l’avion et des séjours », à New York notamment. En attendant, les deux plaisantins en ont fait rêver plus d’un.
 
 **Question 19.** Quel était le but de la SNCF en lançant cette campagne publicitaire ?
 
@@ -1436,10 +1497,14 @@ Now the advertiser and its client, the French rail company SNCF, are coming clea
 
 ## Test 38 · Q18 — Ce que les enfants aiment manger
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce que les enfants aiment manger](../../../static/study/images/ce/033631a52646078e6979.webp)
+« Beaucoup d’aliments pour enfants sont ==testés par des adultes== », explique le délégué régional du projet « DisMoiGoût ». Leur avis intéresse pourtant ceux qui cherchent à développer des gammes de produits dédiés aux petits.
+
+L’école agroalimentaire nantaise a ainsi entrepris de ==sonder les goûts des bambins== et leur perception des aliments. ==Objectif== : ==cerner plus subtilement leur profil alimentaire==.
+
+Les résultats de cette étude devraient permettre, ==à terme==, d’élaborer des produits bons pour leur santé, c’est-à-dire conformes aux recommandations du Programme national de nutrition, mais aussi bons pour leur goût.
 
 **Question 18.** Quelle est la vocation du projet « DisMoiGoût » ?
 
@@ -1502,10 +1567,14 @@ The findings should eventually make it possible to develop products that are goo
 
 ## Test 38 · Q17 — Le sport après les cours et le regard des autres
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le sport après les cours et le regard des autres](../../../static/study/images/ce/7f1732f54f0f26fe97de.webp)
+Le sport arrive largement en tête des nombreuses activités extrascolaires proposées aux 12-16 ans.
+
+Les parents se font ==une obligation sociale== d’inscrire leurs enfants à ces activités et de ==montrer aux autres== qu’ils sont de « ==bons parents== » qui veillent à l’épanouissement global de leurs enfants.
+
+==Ils leur permettent ainsi== de se divertir, de se dépenser, et de s’initier à un sport individuel ou collectif. C’est également l’occasion pour les enfants de découvrir et d’accepter ==leurs propres limites==.
 
 **Question 17.** Qu’est-ce qui incite les parents à inscrire leurs enfants à des activités sportives ?
 
@@ -1569,10 +1638,14 @@ In doing so, they give their children a chance to have fun, burn off energy and 
 
 ## Test 38 · Q16 — Une sortie en forêt après le coucher du soleil
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une sortie en forêt après le coucher du soleil](../../../static/study/images/ce/43ed092e57c65b795130.webp)
+NATURE +
+
+Vous êtes-vous déjà promené en forêt ==après le coucher du soleil== ? C’est un moyen unique de redécouvrir la forêt autrement, d’écouter les oiseaux et le bruit des animaux, de reconnaître les arbres et les plantes ==par le toucher==. Vous serez accompagné d’==un guide== spécialiste de la région. Nature+ vous propose ==une promenade à pied ou à cheval==.
+
+Il faut prévoir un vêtement chaud et ==une lampe de poche==. Vous pouvez réserver en ligne dès à présent.
 
 **Question 16.** Que propose Nature+ ?
 
@@ -1634,10 +1707,17 @@ You’ll need to bring something warm to wear and a flashlight. You can book onl
 
 ## Test 38 · Q15 — Deux journées sur les conférences internationales
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Deux journées sur les conférences internationales](../../../static/study/images/ce/82aff7a632aa70090567.webp)
+Chers collègues,
+
+Nous vous invitons à une rencontre sur le thème « Organisation et conduite de conférences internationales » ==les 3 et 4 mai== prochains. De nombreux spécialistes interviendront lors d’==ateliers en petits groupes==. ==Ce stage== n’est pas obligatoire mais il est ==fortement recommandé== aux collègues du service des relations internationales.
+
+Vous obtiendrez ==le programme== sur simple demande auprès de Madame Dupré.
+
+Cordialement,
+La direction.
 
 **Question 15.** Quelle possibilité offre le programme Erasmus ?
 
@@ -1703,10 +1783,12 @@ Management.
 
 ## Test 38 · Q14 — Les mineurs dans les centres de bronzage
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les mineurs dans les centres de bronzage](../../../static/study/images/ce/7e45fc50792386dd1f65.webp)
+La loi interdit de mettre à disposition ==des mineurs== des appareils de bronzage. Nous avons envoyé trois jeunes filles, âgées de quinze ans, dans ==vingt-cinq solariums== (centres de bronzage). Elles disaient qu’elles souhaitaient faire des séances de bronzage.
+
+Le bilan de leurs visites est affligeant : ==un seul centre a refusé== en expliquant que les bancs solaires sont interdits aux mineurs. ==Vingt-deux== n’ont même pas demandé l’âge de ces jeunes filles et étaient prêts à les accepter. Deux se sont renseignés sur leur âge, ajoutant que si leurs mères étaient d’accord, il n’y avait pas de problème. Or ==l’interdiction est totale==, même en cas d’accord parental.
 
 **Question 14.** Qu’apprend-on dans cet article ?
 
@@ -1737,7 +1819,7 @@ The results of their visits are appalling. Only one salon refused, explaining th
 
 **A.** Turning a fifteen-year-old away is precisely what the law requires. The author criticizes salons for being willing to admit the girls, not for excluding them unfairly.
 
-**B.** The ban applies to all minors, even with a parent’s consent. Of 25 salons, 22 were ready to accept the girls without checking their age and two would accept them with permission. **Only one applied the rule correctly**, so the overwhelming majority of those visited failed the test.
+**B.** *L’interdiction est totale*: minors can’t use the tanning beds even with parental permission. Yet *un seul centre a refusé*, just one of the 25 salons refused. **Most of the salons visited failed to enforce the law.**
 
 **C.** The three girls were sent to ask for sessions as part of an investigation. Their request tells us nothing about what girls generally know about the law.
 
@@ -1767,10 +1849,22 @@ The results of their visits are appalling. Only one salon refused, explaining th
 
 ## Test 38 · Q13 — Les travaux du 20 juin
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Les travaux du 20 juin](../../../static/study/images/ce/5ffc2f0eeabe4add6bd3.webp)
+Message :
+
+Monsieur le Directeur,
+
+Conformément au devis (en pièce jointe) ==qui a reçu votre accord==, notre équipe interviendra le 20 juin prochain pour effectuer les opérations nécessaires dans l’aile droite du bâtiment principal de votre société.
+
+Le chantier nécessite l’utilisation de ==produits à risque== et d’==un appareillage bruyant==. Pour la sécurité et le confort de votre personnel, ==il serait préférable== que les services du bâtiment concerné ==soient suspendus la journée du 20==.
+
+Merci par avance de me faire part de votre avis sur ce point.
+
+Cordialement,
+Jacques Legendre
+Chef du service d’entretien
 
 **Question 13.** Que demande Jacques Legendre au directeur ?
 
@@ -1841,10 +1935,10 @@ Head of Maintenance
 
 ## Test 38 · Q12 — Le chocolat et les rayons du soleil
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le chocolat et les rayons du soleil](../../../static/study/images/ce/6958945ffe553b6d5e52.webp)
+On savait déjà que le chocolat était bon pour la tension. Les scientifiques affirment maintenant qu’« une consommation de chocolat ==pourrait être== une stratégie efficace de protection contre les rayons du soleil ». Pour cela, il n’est ==pas nécessaire== de recouvrir son corps de cacao : d’après les chercheurs, ==il suffirait de consommer trois carrés par jour== pour bénéficier des bienfaits du chocolat. Cela n’empêche pas de se protéger avec de ==la crème solaire== et d’avoir une bonne alimentation.
 
 **Question 12.** Que conseillent ces chercheurs ?
 
@@ -1902,10 +1996,10 @@ It was already known that chocolate was good for blood pressure. Scientists now 
 
 ## Test 38 · Q11 — Le concours gastronomique du lycée Louise Michel
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Le concours gastronomique du lycée Louise Michel](../../../static/study/images/ce/5d499506b18ecf67ab0b.webp)
+Au mois de mai, les élèves des classes de première du lycée Louise Michel partent une semaine en Angleterre. ==Pour payer une partie de leur voyage==, ils organisent samedi prochain un concours gastronomique ==dans le gymnase==. Venez ==voter pour le meilleur plat== ! Entrée : ==5 euros par personne==.
 
 **Question 11.** Qu’est-ce que les élèves de première veulent faire ?
 
@@ -1962,10 +2056,10 @@ In May, the second-to-last-year students at Lycée Louise Michel are going to En
 
 ## Test 38 · Q10 — Plusieurs repas en une seule fois
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Plusieurs repas en une seule fois](../../../static/study/images/ce/434ca34bfd8f3088b458.webp)
+Quand vous cuisinez, prévoyez ==de grandes quantités== et préparez ainsi ==plusieurs repas en une fois==, ==c’est plus économique==. Pour ne pas manger le même plat deux fois de suite, ==congelez-en une partie== pour un autre jour.
 
 **Question 10.** Que propose ce livre ?
 
@@ -2022,10 +2116,16 @@ When you cook, plan to make large quantities so you can prepare several meals at
 
 ## Test 38 · Q9 — Portes ouvertes au Studio Céline
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Portes ouvertes au Studio Céline](../../../static/study/images/ce/384f2d4f45454c92e82c.webp)
+Studio Céline
+
+L’école de danse « Studio Céline » ==ouvre ses portes au public== le 16 septembre.
+
+C’est ==GRATUIT== : ==venez essayer nos cours toute la journée==.
+
+Au programme : ==salsa==, ==tango==, danse moderne et un goûter (boissons et gâteaux) !
 
 **Question 9.** Que propose ce centre ?
 
@@ -2091,10 +2191,17 @@ On the programme: salsa, tango, modern dance and an afternoon snack with drinks 
 
 ## Test 38 · Q8 — Une offre du centre de français
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Une offre du centre de français](../../../static/study/images/ce/5eed0e01847b31a4f8ba.webp)
+Chers étudiants,
+
+Nous avons le plaisir de vous informer que notre centre vous offre ==moins 10 % sur le prix== de ses cours de français. Vous pouvez bénéficier de cette offre spéciale pour ==un stage d’une ou plusieurs semaines de juin à septembre==.
+
+Vous trouverez le calendrier et le programme des formations sur notre site : www.coursdefrancais.org
+
+Cordialement,
+La responsable des cours
 
 **Question 8.** Que propose cette annonce ?
 
@@ -2160,10 +2267,14 @@ The course coordinator
 
 ## Test 38 · Q7 — Sept jours pour venir chercher un colis
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Sept jours pour venir chercher un colis](../../../static/study/images/ce/fd0e02aaf8c7bad739c9.webp)
+Bonjour,
+
+==Votre colis vous attend dans votre magasin pendant sept jours==. Allez ==à l’accueil== où vous présenterez ==ce courriel==. ==Si vous n’avez pas le temps== de passer, vous pouvez demander ==un envoi à domicile== sur www.envoyez-moi.com
+
+Merci pour votre confiance.
 
 **Question 7.** Quelle information donne ce message ?
 
@@ -2226,10 +2337,20 @@ Thank you for your trust.
 
 ## Test 38 · Q6 — Un service à rendre à Cannelle
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un service à rendre à Cannelle](../../../static/study/images/ce/b94b3318a0a178ee5435.webp)
+De : cannelle@lilo.com
+
+À : Elke@mail.com
+
+Salut Elke,
+
+C’est bientôt la fête de nos 20 ans de mariage ! Beaucoup d’invités viendront ==avec leurs enfants==. Comme ==tu adores les petits==, ==pourrais-tu t’occuper d’eux en journée== ? ==Quand ils seront couchés==, nous pourrons danser tous ensemble !
+
+Merci, bisous.
+
+Cannelle
 
 **Question 6.** Que demande Cannelle à son amie ?
 
@@ -2297,10 +2418,16 @@ Cannelle
 
 ## Test 38 · Q5 — Le salon des saveurs de la région
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Le salon des saveurs de la région](../../../static/study/images/ce/0632841839f0ba740010.webp)
+==Salon gastronomique== le 17 mars.
+
+Venez à la rencontre des agriculteurs, producteurs et ==chefs de votre région== !
+
+Vous pourrez discuter avec eux et ==goûter leurs délicieux produits== : ==pommes, fromages, beurre, miel==, etc. !
+
+Participez au ==concours de la meilleure recette== !
 
 **Question 5.** Qu’est-ce qu’on peut faire dans ce salon ?
 
@@ -2363,10 +2490,12 @@ Enter the competition for the best recipe!
 
 ## Test 38 · Q4 — Des cartes postales du monde entier
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des cartes postales du monde entier](../../../static/study/images/ce/6dd13299311fc127edcb.webp)
+Des élèves français ont envoyé un message sur Internet afin de recevoir des cartes postales ==du monde entier==. Ils ont reçu 8 000 réponses.
+
+L’instituteur explique : « ==En classe==, les élèves cherchent ==d’où viennent les cartes== et ils découvrent ==des capitales et des pays==. »
 
 **Question 4.** Qu’est-ce que ces élèves font avec les cartes postales ?
 
@@ -2425,10 +2554,16 @@ Their teacher explains: “In class, the pupils work out where the cards come fr
 
 ## Test 38 · Q3 — Le mot de Claudia pour la sortie de l’école
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le mot de Claudia pour la sortie de l’école](../../../static/study/images/ce/1dc4d4d6f040406fe27e.webp)
+Jean, n’oublie pas d’==aller chercher les enfants à l’école== !
+
+J’ai rendez-vous jusqu’à 17 h.
+
+Bisous,
+
+Claudia
 
 **Question 3.** Que doit faire Jean ?
 
@@ -2483,8 +2618,6 @@ Claudia
 | à l’école | at school |
 | bisous | kisses, an affectionate sign-off |
 
-*Spelling note:* The standard form of the verb in C is *s’occuper*.
-
 ### Reading strategies
 
 **Turn the reminder into a direct command.** Remove *n’oublie pas de* and say *va chercher les enfants*. The negative belongs to forgetting, not to picking them up.
@@ -2493,10 +2626,16 @@ Claudia
 
 ## Test 38 · Q2 — Laura attend Mathilde devant le stade
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Laura attend Mathilde devant le stade](../../../static/study/images/ce/3ebcb5cb205a6b528e23.webp)
+Nouveau message
+
+Mathilde,
+
+Je t’attends ==devant l’entrée du stade== rue Victor Hugo. ==Fais vite==, ==le match va commencer== !
+
+Laura
 
 **Question 2.** Pourquoi Laura attend-elle Mathilde ?
 
@@ -2559,10 +2698,20 @@ Laura
 
 ## Test 38 · Q1 — Un samedi soir chez Bastien
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un samedi soir chez Bastien](../../../static/study/images/ce/b1e0dce87ecc2cc109df.webp)
+Objet : Nouveau message
+
+Message :
+
+Salut Justine,
+
+Est-ce que tu es ==libre samedi== ? ==J’organise une soirée pour mes 25 ans==. Ce sera ==chez moi à partir de 20 h==. Il y aura de la musique et on pourra danser.
+
+Bastien
+
+PS : Est-ce que tu pourrais ==apporter un gâteau== ?
 
 **Question 1.** À quoi Delphine invite-t-elle Antoine ?
 

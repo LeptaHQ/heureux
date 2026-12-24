@@ -357,7 +357,13 @@
       const correction = fragment.content.querySelector("[data-offline-correction]").content;
       for (const img of [image, ...correction.querySelectorAll(".ce-reading-card img")]) {
         img.src = src;
-        if (img.closest("a")) img.closest("a").href = src;
+        const link = img.closest("a.ce-reading-card");
+        if (link) {
+          link.removeAttribute("target");
+          link.href = src;
+          link.title = "Agrandir le document";
+          link.setAttribute("aria-label", link.title);
+        }
       }
     }
     for (const audio of fragment.content.querySelectorAll("[data-offline-audio]")) {
@@ -433,8 +439,11 @@
       }
     }
     page.querySelector("[data-co-audio-stop]:enabled")?.click();
-    const reviewed = result.querySelector(".ce-document");
-    if (reviewed) page.querySelector(".ce-document").replaceWith(reviewed);
+    const reviewed = result.querySelector(".ce-reading-card");
+    if (reviewed) {
+      page.querySelector(".ce-reading-card").replaceWith(reviewed);
+      result.querySelector(".ce-document").remove();
+    }
     page.querySelector(".co-pending").replaceWith(result);
     const heading = page.querySelector(".co-heading h2");
     if (template.dataset.offlineCorrection) heading.textContent = template.dataset.offlineCorrection;

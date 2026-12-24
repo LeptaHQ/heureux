@@ -30,7 +30,7 @@ In Q26, Q27 and Q38, try finishing two sentences: “The writer says…” and �
 | 29 · A varied guest list | *la variété des invités*, *Prix Nobel*, *grand maître des échecs*, *Cette diversité*, *l’éclectisme des sujets*, *ces personnalités* | There are two lists. Which one has the writer just finished when the words *cette diversité* appear? |
 | 28 · At the sweet stall | *de couleurs différentes*, *connaissent nos comportements*, *elles exploitent*, *notre préférence innée pour le sucre*, *en profitent* | What makes families buy more sweets? Which verbs show how the writer feels about what food companies do with such knowledge? |
 | 27 · Plastic in the North Pacific | *multipliée par cent*, *un milieu favorable*, *se multiplier*, *certaines espèces*, *pourraient*, *déséquilibrer l’écosystème* | One insect is thriving. Does a larger population of one species necessarily mean a greater variety of species in the ocean? |
-| 26 · A forecast for the gas market | *les réserves mondiales*, *plus importantes que prévues*, *un excédent massif*, *l’essor de la production*, *une chute de la demande* | What was larger than expected? Follow production and demand separately to see why a surplus is possible. |
+| 26 · A forecast for the gas market | *les réserves mondiales*, *plus importantes que prévu*, *un excédent massif*, *l’essor de la production*, *une chute de la demande* | What was larger than expected? Follow production and demand separately to see why a surplus is possible. |
 | 25 · A student’s rent | *600 $ par mois*, *mon père me donne 500*, *les fins de mois sont difficiles*, *mais*, *vient d’être accepté* | Could her father’s contribution alone cover the rent? What has just changed that could make next month easier? |
 | 24 · What gave humans an advantage? | *ni crocs, ni griffes*, *d’une part*, *la puissance de son cerveau*, *d’autre part*, *faire groupe*, *ces tendances sociales* | The question gives you the first advantage. What do people do together that a person on their own can’t do? |
 | 23 · A poet’s wish for the Louvre | *un cri de victoire*, *l’arrogance et les préjugés*, *en 1909*, *le Louvre devrait recueillir*, *le vœu du poète est enfin comblé*, *jusqu’alors confinées* | What did Apollinaire want in 1909? Which works have moved out of storage, and what old assumption did that move challenge? |
@@ -61,10 +61,14 @@ In Q26, Q27 and Q38, try finishing two sentences: “The writer says…” and �
 
 ## Test 36 · Q39 — La mission scientifique de La Boudeuse
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La mission scientifique de La Boudeuse](../../../static/study/images/ce/ea5c32517da59940eaf0.webp)
+Le trois-mâts d’exploration La Boudeuse va ==reprendre le large== pour une nouvelle mission à caractère scientifique.
+
+Le voilier va ==mettre le cap== en septembre prochain sur ==l’Amérique du Sud et ses grands fleuves==. Il se consacrera « ==aux études scientifiques et humaines== concernant ==la biosphère==, le réchauffement climatique et le développement durable », selon la « lettre de mission » adressée à son commandant, signée du ministre d’État aux Transports et à l’Écologie.
+
+Cette « lettre de mission » de la République assigne à l’équipage un audacieux programme concernant la protection de l’environnement.
 
 **Question 39.** Que va faire l’équipage ?
 
@@ -128,10 +132,12 @@ This “mission letter” from the French Republic gives the crew an ambitious p
 
 ## Test 36 · Q38 — Quand un romancier lit son propre livre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quand un romancier lit son propre livre](../../../static/study/images/ce/6352d1669be985c8e312.webp)
+Il est incroyable que la perspective d’avoir à lire son propre livre en public n’ait jamais fait renoncer un écrivain à l’écrire. Rien n’est extravagant comme ces émissions littéraires où ils sont régulièrement requis de ==sacrifier à ce rituel== qui suppose tout de même une habitude, ==une habileté== pour ne pas dire une technique, qui ne sont ==pas données à tous les romanciers==.
+
+La plupart n’osent pas refuser, ==en quoi ils ont tort==. Pour les convaincre de renoncer à ce dernier avatar de leur vanité, il suffirait de les emmener, un soir, ==écouter des comédiens== lire leur livre. En principe, si l’on est lucide et de bonne foi, ==on ne se remet pas== d’une telle épreuve.
 
 **Question 38.** Que pense cet écrivain de cette pratique ?
 
@@ -192,10 +198,12 @@ Most don’t dare refuse, and they’re wrong about that. To persuade them to gi
 
 ## Test 36 · Q37 — Les qualités du Bon Usage
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les qualités du Bon Usage](../../../static/study/images/ce/6398b43ca29a9cf6aef2.webp)
+Le Bon Usage est un gros livre, parce que son auteur ==n’a voulu éluder aucune des chausse-trapes== de cette langue française dont Colette disait : « C’est une langue bien difficile que le français. À peine écrit-on depuis quarante-cinq ans qu’on commence à s’en apercevoir. »
+
+J’avais craint, jadis, que la masse même du volume n’en rebutât plus d’un. Appréhension vaine : l’ouvrage s’est étoffé ==à chaque réédition==, la typographie (tout en restant d’une parfaite lisibilité) se présente dans une composition beaucoup plus serrée, et le succès du livre va croissant, à mesure que le lecteur a davantage le sentiment qu’il est aimablement conduit par la main grâce surtout à ==un index infiniment précieux==, et que les explications qu’on lui propose ne sont ==pas de sommaires ukases==, mais le reflet patient, probe jusqu’à l’aveu ==d’incertitudes==, d’une actualité aussi mouvante que la vie.
 
 **Question 37.** Quelle est sa plus grande qualité selon l’extrait ?
 
@@ -260,10 +268,14 @@ I used to fear that the sheer bulk of the volume would put a good many people of
 
 ## Test 36 · Q36 — Quelle place pour la beauté dans le discours écologique ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quelle place pour la beauté dans le discours écologique ?](../../../static/study/images/ce/96d59d81bf8d3b393f77.webp)
+Le discours écologique actuel est ==très factuel==, « ==pratico-pratique== », comme si on n’osait pas parler de cette beauté dont nous avons pourtant besoin pour nous épanouir. C’est peut-être l’une des raisons pour lesquelles l’écologie politique ne rallie pas tant que ça.
+
+Si on n’est pas sensible à la terre, aux végétaux, on devient un technicien de l’écologie, on emploie ==un langage neutre et rassurant==, fait d’« environnement » et de « développement durable ».
+
+==Mais il faut pouvoir parler== de la beauté spécifique de la nature qui nous enchante, ==qui nous fait vibrer==. Nous avons besoin de nous nourrir de sa splendeur, de son mystère, et ==pas seulement de ses aspects matériels==, pratiques, biologiques.
 
 **Question 36.** Selon l’intervenant, qu’est-ce qui caractérise le discours écologique actuel ?
 
@@ -328,10 +340,14 @@ But we need to be able to talk about the particular beauty of nature that enchan
 
 ## Test 36 · Q35 — Quand les salariés recommandent un candidat
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quand les salariés recommandent un candidat](../../../static/study/images/ce/ff0af372fc4d993acf53.webp)
+Plutôt que de multiplier les tests et les mises en situation, certaines entreprises choisissent de déléguer la responsabilité du recrutement… à leurs salariés !
+
+« Personnellement, je suis très favorable à la cooptation, affirme ce responsable. Si vous avez ==un bon élément== dans votre équipe, vous avez une excellente chance qu’il vous amène ==un autre bon élément==, ça permet de ==limiter les risques==. »
+
+Signe des temps, la « cooptation » est aujourd’hui acceptée et revendiquée par tous. Dans certaines entreprises, elle est même encouragée par ==une prime== : 4 000 euros sont versés à tout employé ayant recommandé un candidat recruté à son tour.
 
 **Question 35.** Que recherchent les entreprises avec la cooptation ?
 
@@ -393,10 +409,12 @@ A sign of the times, referrals are now accepted and openly championed by everyon
 
 ## Test 36 · Q34 — Quand la lumière transforme un monument
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quand la lumière transforme un monument](../../../static/study/images/ce/8701d209a5c69a67a514.webp)
+L’éclairage événementiel est une discipline artistique récente qui consiste à créer des décors et des ambiances par ==un jeu de lumières== projetées sur des monuments et des sites remarquables.
+
+L’intérêt de cet art est double : il permet, ==sans toucher au site== qui accueille l’événement, de ==modifier littéralement l’aspect== d’une façade ou d’un intérieur et de ==personnaliser un lieu== en rapport avec ==le thème abordé==. Ainsi une grande ville comme Paris peut façonner ses monuments et ses bâtiments publics grâce aux éclairages conçus et réalisés par de véritables artistes.
 
 **Question 34.** Quel est l’atout principal de cette discipline ?
 
@@ -425,7 +443,7 @@ The appeal of this art is twofold: without touching the site hosting the event, 
 
 **Answer: A**
 
-**A.** Projected light can change a building’s appearance and adapt it to a theme. A familiar façade can become the setting for a particular event even though nobody touches the stone. **That new look and atmosphere give the existing place a new dimension.**
+**A.** *Un jeu de lumières* can change a building’s appearance *sans toucher au site*, without physically altering it. **Light gives the same place a new look and atmosphere** suited to the event.
 
 **B.** *Sans toucher au site* means there’s no physical work on the building. Creating a backdrop with light doesn’t repair the structure.
 
@@ -459,10 +477,14 @@ The appeal of this art is twofold: without touching the site hosting the event, 
 
 ## Test 36 · Q33 — La réforme des rythmes scolaires
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La réforme des rythmes scolaires](../../../static/study/images/ce/6ddad15034b09a514997.webp)
+Plancher sur la réforme des rythmes scolaires, comme le fera la « conférence » installée aujourd’hui par le ministre de l’Éducation, c’est ==prendre en compte== toute une série de paramètres qui n’ont rien à voir, ou si peu, avec l’école primaire.
+
+C’est s’intéresser aux évolutions de la famille et à la multiplication des ==horaires de travail== dits « atypiques ». C’est examiner, du point de vue des ==collectivités locales==, les conséquences financières et pratiques (transport scolaire, cantine, centres de loisirs) de tout changement éventuel dans l’organisation de la semaine. C’est encore recueillir l’avis des experts de la circulation routière et entendre les préoccupations des ==professionnels du tourisme==…
+
+Autant dire que ==l’intérêt de l’enfant== se trouve plus ou moins ==sacrifié sur l’autel du compromis==.
 
 **Question 33.** Quel constat dresse le journaliste ?
 
@@ -527,10 +549,15 @@ In other words, the child’s best interests end up being more or less sacrifice
 
 ## Test 36 · Q32 — La souffrance familiale sur scène
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La souffrance familiale sur scène](../../../static/study/images/ce/e180f89a5e51b2af3cef.webp)
+Théâtre
+Joël Pommerat nous offre un très court spectacle dont à la fois la pureté formelle et le sens nous ont conquis. Le matériau en est constitué par une série de rencontres, auxquelles lui-même et son équipe assistèrent, entre des travailleurs sociaux et des femmes d’origine simple, vivant en cité, et en proie à des problèmes familiaux.
+
+De ces confidences relatives aux tensions qu’elles connaissent dans leurs rapports, soit avec leurs parents, soit avec leurs enfants, Pommerat a tiré une suite de brèves séquences qui composent une tragédie intense de la souffrance familiale, et particulièrement de la souffrance de la femme.
+
+Son regard sur la détresse humaine est d’une bienveillance et d’une tendresse infinies. Il ne nous livre ==aucun message moral== et ==à peine un message social== ; ==il fait simplement appel à notre sensibilité==.
 
 **Question 32.** Dans quel objectif a-t-il créé son spectacle ?
 
@@ -593,10 +620,12 @@ His view of human distress is infinitely kind and tender. He does not offer a mo
 
 ## Test 36 · Q31 — Qui remplace le guichetier ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Qui remplace le guichetier ?](../../../static/study/images/ce/a25ebf73503ab255af58.webp)
+On s’est habitué depuis belle lurette à ne plus rencontrer de poinçonneurs dans le métro ni de pompistes dans les stations-service. Mais la liste des professions en voie de disparition ne cesse de s’allonger. Caissières dans les supermarchés, guichetiers dans les banques, hôtesses dans les cinémas… Tous remplacés par des machines ? Pas si simple.
+
+Comme l’analyse Thibaut Carpentier, directeur du cabinet de conseil Obstand, la tentation industrielle de réduire les frais de personnel est grande mais cette logique ==se heurte à celle des consommateurs== qui ==ont du mal à se passer d’une personne humaine==. D’ailleurs, toutes les entreprises concernées l’ont bien compris : pas de suppression de postes mais des redéploiements avec élargissement des compétences.
 
 **Question 31.** Quel obstacle rencontre l’automatisation des services ?
 
@@ -658,10 +687,12 @@ As Thibaut Carpentier, director of the consultancy Obstand, explains, companies 
 
 ## Test 36 · Q30 — En voiture d’un pays à l’autre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![En voiture d’un pays à l’autre](../../../static/study/images/ce/75da46a90f6b6c53828d.webp)
+Parcourir les routes d’Europe l’été, beaucoup de touristes le font ==sans forcément connaître les règles en vigueur== dans chacun des pays. ==Ce qu’il faut savoir==, c’est qu’il existe ==des différences== qui peuvent être notables selon les législations.
+
+==Alors que== la vitesse maximale sur autoroute est de 130 km/h en France, elle n’est que de 120 km/h en Belgique, en Espagne ou au Portugal. Quant au taux d’alcoolémie toléré, ==il varie== de 0,8 g/l en Irlande à zéro en République tchèque.
 
 **Question 30.** Que fait l’auteur de cet article ?
 
@@ -722,10 +753,12 @@ While the motorway speed limit is 130 km/h in France, it’s only 120 km/h in Be
 
 ## Test 36 · Q29 — Les invités du Parlement européen
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les invités du Parlement européen](../../../static/study/images/ce/cf7bd7e2c15291598ea0.webp)
+L’étendue et ==la variété des invités== reçus par le Parlement européen ne cessent d’étonner. ==Prix Nobel==, stars de série télé, ==grand maître des échecs==… ==Cette diversité== n’a d’égale que ==l’éclectisme des sujets== préparés et débattus au sein de l’hémicycle : la situation dans des pays en guerre, les relations entre pays, les changements climatiques…
+
+Bien évidemment, ==ces personnalités== connues et reconnues ne sont pas choisies pour les paillettes et le strass qu’elles peuvent, parfois, véhiculer, mais parce qu’elles ont une expertise reconnue ou un message à délivrer.
 
 **Question 29.** À quoi réfère le terme « diversité » dans le texte ?
 
@@ -787,10 +820,12 @@ Of course, these well-known and respected figures are chosen not for the glitz a
 
 ## Test 36 · Q28 — Les bonbons et les choix des consommateurs
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les bonbons et les choix des consommateurs](../../../static/study/images/ce/59b03f5d812b92ec4fce.webp)
+Avez-vous déjà observé des familles en train de remplir des sachets de bonbons sur un stand de confiserie ? Un chercheur américain a montré qu’elles en achètent plus quand les bonbons sont ==de couleurs différentes==.
+
+De nombreuses observations similaires prouvent que les entreprises agroalimentaires ==connaissent nos comportements== et la manière dont nous prenons certaines de nos décisions. Par exemple, ==elles exploitent notre préférence innée pour le sucre==, à tous les âges. Elles savent que l’éducation nutritionnelle des enfants et des jeunes est défaillante dans certaines familles et ==en profitent==.
 
 **Question 28.** Que dénonce l’auteur de cet article ?
 
@@ -854,10 +889,14 @@ Many similar observations show that food companies know how we behave and how we
 
 ## Test 36 · Q27 — Les déchets flottants du Pacifique
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les déchets flottants du Pacifique](../../../static/study/images/ce/d9da004de9ee443461bf.webp)
+Une étude récente révèle que la concentration de déchets plastiques flottant à la surface du Pacifique nord a été ==multipliée par cent== en quarante ans.
+
+Ce constat, émis par les pêcheurs en haute mer, est alarmant, car cette pollution a des conséquences écologiques. La gigantesque plaque de déchets flottant sur l’océan Pacifique, épaisse par endroits de plusieurs dizaines de mètres, constitue ==un milieu favorable== à la reproduction d’une espèce d’araignée d’eau. Cet insecte est en train de ==se multiplier== dans le Pacifique nord.
+
+Si la densité des plastiques continue à augmenter, ==certaines espèces pourraient== continuer à ==se multiplier==, risquant de ==déséquilibrer l’écosystème== du Pacifique.
 
 **Question 27.** Quel danger représentent ces déchets ?
 
@@ -921,10 +960,12 @@ If the concentration of plastic keeps rising, certain species could continue to 
 
 ## Test 36 · Q26 — Les réserves de gaz et les prévisions
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les réserves de gaz et les prévisions](../../../static/study/images/ce/819190af75ba54866dcb.webp)
+Le rapport de l’Agence internationale de l’énergie se concentre sur les données de la dernière conférence climatique. Il contient une information intéressante : d’après l’agence, ==les réserves mondiales== de gaz sont ==plus importantes que prévu==.
+
+Le marché mondial serait même sous la menace d’==un excédent massif==, en raison de ==l’essor de la production== américaine et d’==une chute de la demande== liée à la crise.
 
 **Question 26.** Qu’a révélé le rapport ?
 
@@ -959,7 +1000,7 @@ The world market could even face a massive surplus because of the boom in US pro
 
 **C.** It’s American *production* that is booming. The report gives no comparison of US needs with those of other countries or with an earlier period.
 
-**D.** The agency finds that global reserves are *plus importantes que prévues*: **there’s more gas than expected**. It also reports rising US output and a possible surplus. D is the closest choice because it points to greater availability. It’s imprecise: a higher estimate than forecast doesn’t prove the reserves themselves grew over time.
+**D.** The agency finds that global reserves are *plus importantes que prévu*: **there’s more gas than expected**. It also reports rising US output and a possible surplus. D is the closest choice because it points to greater availability. It’s imprecise: a higher estimate than forecast doesn’t prove the reserves themselves grew over time.
 
 </details>
 
@@ -987,10 +1028,12 @@ The world market could even face a massive surplus because of the boom in US pro
 
 ## Test 36 · Q25 — Le budget de Maud
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le budget de Maud](../../../static/study/images/ce/6ac9c979d1a41b4d0e5f.webp)
+Le témoignage de Maud est très représentatif de la vie étudiante actuelle :
+
+« J’ai cherché un logement près de la fac. J’ai trouvé un studio à ==600 $ par mois==. ==Mon père me donne 500== par mois. Je dois travailler comme surveillante dans un lycée. ==Les fins de mois sont difficiles==, ==mais== mon ==dossier== d’allocation logement ==vient d’être accepté==. Finalement ? J’ai de la chance ! »
 
 **Question 25.** Pourquoi Maud pense-t-elle avoir de la chance ?
 
@@ -1053,10 +1096,12 @@ Maud’s account is very typical of student life today:
 
 ## Test 36 · Q24 — Les deux forces de l’espèce humaine
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les deux forces de l’espèce humaine](../../../static/study/images/ce/64281112d11f8b324b37.webp)
+Quelles sont les forces dont disposa l’Homme pour conquérir l’hégémonie sur la planète ?
+
+L’Homme est dépourvu de moyens physiques, il n’a ==ni crocs, ni griffes==, ni armure ; il est chétif, fragile et vulnérable. Mais, ==d’une part==, il prime tous autres compagnons de vie par ==la puissance de son cerveau== ; ==d’autre part==, il est attiré par ses semblables, ==il tend à faire groupe== avec les autres individus de son espèce, et ce sont ==ces tendances sociales== qui, multipliant l’Homme par lui-même, lui ont donné le moyen d’atteindre à de si prodigieux résultats dans le domaine du savoir comme dans celui du pouvoir.
 
 **Question 24.** Qu’est-ce qui a permis à l’espèce humaine de conquérir le monde, à part son intelligence ?
 
@@ -1120,10 +1165,14 @@ Humans lack physical defences. They have no fangs, claws or armour; they are fra
 
 ## Test 36 · Q23 — Le vœu de Guillaume Apollinaire
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le vœu de Guillaume Apollinaire](../../../static/study/images/ce/225782066a9132c98231.webp)
+Les arts premiers au musée !
+
+Si cette reconnaissance sonne comme ==un cri de victoire==, c’est qu’il marque l’issue d’un combat idéaliste qui n’a fait d’autres victimes que ==l’arrogance et les préjugés==. Le signal en fut donné par Guillaume Apollinaire ==en 1909== : « ==le Louvre devrait recueillir== certains chefs-d’œuvre exotiques dont l’aspect n’est pas moins émouvant que celui des beaux spécimens de la statuaire occidentale ».
+
+Près d’un siècle plus tard, ==le vœu du poète est enfin comblé== : plus d’une centaine de sculptures primitives d’Afrique, d’Asie, d’Océanie et des Amériques, ==jusqu’alors confinées== dans des réserves ethnographiques, prennent place dans le temple de l’Art, jusqu’alors réservé à l’Europe et à ses sources.
 
 **Question 23.** Cet événement est présenté comme…
 
@@ -1186,10 +1235,12 @@ Nearly a century later, the poet’s wish has finally been fulfilled. More than 
 
 ## Test 36 · Q22 — Le téléphone qui arrange les parents
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le téléphone qui arrange les parents](../../../static/study/images/ce/04f45b8468d8544b6867.webp)
+Le smartphone participe à l’entretien d’un lien pathologique de plus en plus répandu, ==le désir de mainmise== des parents sur les adolescents. La crise d’adolescence confronte les parents au besoin ==d’autonomie de l’adolescent==, et les oblige à faire le deuil de leur position de parent. Cela suppose qu’ils ==lâchent prise== et fassent confiance à leur enfant.
+
+Mais de plus en plus de parents souhaitent que leur ado ==reste à la maison==. Le smartphone, qui permet de rester en lien ==avec ses copains==, ==arrange donc les parents==.
 
 **Question 22.** Quel est le constat de l’auteur sur les smartphones ?
 
@@ -1251,10 +1302,12 @@ But more and more parents want their teenager to stay at home. A smartphone lets
 
 ## Test 36 · Q21 — De nouveaux sièges sur les boulevards parisiens
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![De nouveaux sièges sur les boulevards parisiens](../../../static/study/images/ce/501d553146ebb123668d.webp)
+Les bons vieux bancs verts sur les trottoirs parisiens ont de la concurrence. ==Depuis le mois de décembre==, sur certains boulevards, un nouveau mobilier urbain a fait son apparition, avec ==12 modèles== de banquettes, chaises et tabourets. ==Pour la première fois==, la Ville de Paris ==recueille l’avis des usagers et des riverains==.
+
+Le traditionnel banc en fonte et bois a-t-il encore de l’avenir au milieu de ce mobilier futuriste ?
 
 **Question 21.** Quelle est l’originalité de ce projet ?
 
@@ -1317,10 +1370,17 @@ Does the traditional cast-iron and wooden bench still have a future among all th
 
 ## Test 36 · Q20 — Une lettre d’Elisa à Valérie et Serge
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Une lettre d’Elisa à Valérie et Serge](../../../static/study/images/ce/c841a2db13a4c9d03338.webp)
+Chers Valérie et Serge,
+
+==Que vos projets== immobiliers voient enfin le jour ==avec cette année qui débute== ! ==Qu’elle vous apporte== la joie de déménager à Nancy comme vous le souhaitez, mais aussi, à tous les niveaux, réussite et ==beaucoup de bonheur== !
+
+J’espère que nous aurons le temps de nous voir plus souvent et de partir à nouveau en vacances ensemble. ==Notre séjour en Corse== reste un merveilleux souvenir pour moi.
+
+Je vous embrasse,
+Elisa
 
 **Question 20.** Quel est le but de cette lettre ?
 
@@ -1387,10 +1447,18 @@ Elisa
 
 ## Test 36 · Q19 — Une demande de confirmation pour jeudi
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Une demande de confirmation pour jeudi](../../../static/study/images/ce/aa389f578efc2d4e6eca.webp)
+Madame Mansion,
+
+Suite à ==notre conversation téléphonique== pour le travail de secrétaire, nous aimerions vous rencontrer ==jeudi prochain== à 10 h 00 dans nos bureaux. ==Il faudra apporter== une photocopie de votre carte d’identité et de vos diplômes.
+
+==Merci de nous rappeler pour confirmer==.
+
+Cordialement,
+Mathieu Leroux
+Directeur du service des ressources humaines
 
 **Question 19.** Que doit faire Mme Mansion ?
 
@@ -1457,10 +1525,12 @@ Director of Human Resources
 
 ## Test 36 · Q18 — Un livre pour les futurs étudiants
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un livre pour les futurs étudiants](../../../static/study/images/ce/7f6a7960904b8680f2d3.webp)
+La question de ==l’orientation== est fondamentale et se pose inévitablement au moment de commencer des études universitaires. Comment ==faire le bon choix== ? Sur quelles bases ? ==Quel parcours== sera le mieux adapté à la personnalité scolaire et psychologique ? Aux capacités de l’étudiant ?
+
+Un livre, édité par le magazine L’Étudiant, propose ==une démarche progressive== qui aide à définir un projet ==en fonction des goûts== et d’==un objectif professionnel==.
 
 **Question 18.** Que peut-on trouver dans ce livre ?
 
@@ -1522,10 +1592,14 @@ A book published by the magazine L’Étudiant offers a step-by-step approach to
 
 ## Test 36 · Q17 — Les enfants et l’apprentissage des langues
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les enfants et l’apprentissage des langues](../../../static/study/images/ce/f8e54d8265a13d56705b.webp)
+COMMENT APPRENDRE UNE LANGUE ÉTRANGÈRE
+
+Existe-t-il ==un âge critique== au-delà duquel on ne peut plus jamais atteindre le niveau d’un locuteur natif ? Ce sujet fait l’objet de nombreux débats. ==Plus on est jeune==, plus on a ==d’appétit pour découvrir le monde==. L’apprentissage d’une langue, quelle qu’elle soit, est ==donc plus simple==.
+
+Mais il y a également ==une composante sociale==. On se comporte avec l’enfant d’une manière bien particulière, que l’on ne peut reproduire avec un adolescent ou un adulte.
 
 **Question 17.** Qu’est-ce qui favorise l’apprentissage chez les enfants ?
 
@@ -1589,10 +1663,12 @@ But there’s also a social dimension. We behave towards a child in a very parti
 
 ## Test 36 · Q16 — Des loisirs sportifs adaptés à chacun
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des loisirs sportifs adaptés à chacun](../../../static/study/images/ce/3836d01ce20f2961335e.webp)
+Pour permettre à tous ==un accès égal au sport==, la maison départementale des personnes handicapées offre d’accompagner ceux qui sont ==en situation de handicap== dans leurs projets de loisirs sportifs.
+
+Ce service propose une aide dans ==le choix d’une activité==, ==une recherche de clubs== capables de les accueillir et ==si besoin==, un accompagnement dans le premier contact avec l’association. Il s’agit de partir des besoins, des envies et des possibilités de la personne, pour construire ==avec elle== son projet sportif adapté.
 
 **Question 16.** Que propose la maison départementale ?
 
@@ -1654,10 +1730,14 @@ The service offers help choosing an activity, looks for clubs that can accommoda
 
 ## Test 36 · Q15 — Le rendez-vous du lundi après la classe
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le rendez-vous du lundi après la classe](../../../static/study/images/ce/a739f92ec1a87679f96e.webp)
+Pour ou contre les devoirs ?
+
+Une école donne sa réponse en accueillant ==chaque lundi==, ==de 17 à 18 heures==, les élèves qui peuvent ==revenir en classe faire leurs devoirs avec leur enseignant==… et leurs parents. Ainsi, un dialogue s’instaure entre enseignants, parents et élèves. Le directeur relève un autre avantage : ==les devoirs sont bien faits==.
+
+Mais les devoirs alourdissent des journées déjà longues. Avec six heures de cours, quatre jours par semaine, l’écolier français décroche la première place sur le podium de la fatigue.
 
 **Question 15.** Que propose cette école ?
 
@@ -1721,10 +1801,12 @@ But homework adds to an already long day. With six hours of classes a day, four 
 
 ## Test 36 · Q14 — Partir à l’étranger pour trouver un emploi
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Partir à l’étranger pour trouver un emploi](../../../static/study/images/ce/3770599ab7b86d8406a0.webp)
+« Avec un master commerce en poche, je ne pensais pas qu’il serait à ce point difficile de trouver ==mon premier emploi==. Et pourtant. Quel chemin semé d’embûches ! Tout le monde me disait : “Ne t’inquiète pas, dans deux ou trois mois tu auras trouvé !” ==Sept mois plus tard==, ==toujours rien en vue==. À 26 ans, je me retrouve sans emploi, toujours chez mes parents. L’avenir ? Je le vois ailleurs, je prépare activement ==mon départ pour l’Angleterre==. »
+
+Amandine n’est pas une exception chez les jeunes. Les diplômes ne suffisent plus à assurer une situation stable en France et beaucoup de jeunes décident de ==partir à l’étranger pour obtenir un emploi==.
 
 **Question 14.** De quoi est-il question dans cet article ?
 
@@ -1783,10 +1865,10 @@ Amandine’s experience is not unusual among young people. Qualifications no lon
 
 ## Test 36 · Q13 — Des jumelles réunies en Suède
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des jumelles réunies en Suède](../../../static/study/images/ce/e8438a12a148f037fbcd.webp)
+==Adoptées séparément== à la naissance, des jumelles indonésiennes se sont retrouvées 29 ans plus tard ==en Suède==. Elles habitaient ==à 40 km l’une de l’autre== mais ne le savaient pas. Leurs parents adoptifs avaient été informés de leur lien de parenté mais avaient arrêté leurs recherches. C’est un message posté sur Facebook par l’une des jumelles qui a permis leur rencontre. Elles sont ==l’une et l’autre enseignantes== !
 
 **Question 13.** Qu’est-ce que ces jumelles ont en commun ?
 
@@ -1843,10 +1925,10 @@ Adopted separately at birth, Indonesian twin sisters found each other 29 years l
 
 ## Test 36 · Q12 — Le chocolat et les rayons du soleil
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le chocolat et les rayons du soleil](../../../static/study/images/ce/6958945ffe553b6d5e52.webp)
+On savait déjà que le chocolat était bon pour la tension. Les scientifiques affirment maintenant qu’« une consommation de chocolat ==pourrait être== une stratégie efficace de protection contre les rayons du soleil ». Pour cela, il n’est ==pas nécessaire== de recouvrir son corps de cacao : d’après les chercheurs, il suffirait de ==consommer trois carrés par jour== pour bénéficier des bienfaits du chocolat. Cela n’empêche pas de se protéger avec ==de la crème solaire== et d’avoir une bonne alimentation.
 
 **Question 12.** Que conseillent ces chercheurs ?
 
@@ -1904,10 +1986,14 @@ It was already known that chocolate was good for blood pressure. Scientists now 
 
 ## Test 36 · Q11 — Portes ouvertes à l’école Jean Monnet
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Portes ouvertes à l’école Jean Monnet](../../../static/study/images/ce/df2f68e16a79d64d6511.webp)
+L’école Jean Monnet organise sa « ==Journée portes ouvertes== » samedi prochain, de 9 h 00 à 16 h 00. Tous ==les parents d’élèves== sont invités.
+
+Ce sera l’occasion de ==rencontrer les professeurs== et ==l’équipe administrative== qui se tiennent prêts à ==répondre à vos questions==.
+
+La direction de l’école J. Monnet
 
 **Question 11.** Que pourront faire les parents ?
 
@@ -1969,10 +2055,14 @@ The management of J. Monnet School
 
 ## Test 36 · Q10 — Le concours « Europe en images »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Le concours « Europe en images »](../../../static/study/images/ce/3fc63b150d5b1f76e12f.webp)
+Vous mangez italien, dansez le flamenco ou apprenez le suédois ?
+
+==Partagez vos prises de vue== (==portraits, paysages==, etc.) qui montrent que l’Europe fait partie de votre vie. Participez au concours « ==Europe en images== ».
+
+==À GAGNER== : un séjour à Bruxelles ou un atelier cuisine.
 
 **Question 10.** Que propose ce concours ?
 
@@ -2035,10 +2125,12 @@ Prizes: a stay in Brussels or a cooking workshop.
 
 ## Test 36 · Q9 — Un documentaire et le goût des fruits
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un documentaire et le goût des fruits](../../../static/study/images/ce/efb3a1ad56632e37546c.webp)
+Que puis-je dire de ce documentaire, moi qui pleure depuis tant d’années sur ==le manque de saveur de ce que je mange== ? Je me rappelle ==du bon goût des pêches et des abricots== !
+
+Je comprends mieux la majorité des agriculteurs : ==ils ne mangeraient pas ce qu’ils vendent==, c’est fou ! J’ai apprécié d’avoir le point de vue des différentes personnes concernées : ==agriculteurs, consommateurs, enseignants, cuisiniers==.
 
 **Question 9.** Quel est le thème du documentaire ?
 
@@ -2067,7 +2159,7 @@ I understand most farmers better now. They wouldn’t eat what they sell. It’s
 
 **Answer: A**
 
-**A.** The viewer remembers how fruit used to taste and wonders why farmers wouldn’t eat what they sell. **Both observations concern the food people eat and its quality.** *L’alimentation* includes the whole subject, from the grower to the consumer.
+**A.** The viewer complains about *le manque de saveur de ce que je mange*, how little flavour food has, then wonders why farmers wouldn’t eat what they sell. **Both comments are about the food we eat and its quality.** That’s the topic covered by *l’alimentation*.
 
 **B.** Teachers are among those interviewed. The viewer doesn’t say the film examines schools or how people learn.
 
@@ -2100,10 +2192,16 @@ I understand most farmers better now. They wouldn’t eat what they sell. It’s
 
 ## Test 36 · Q8 — Un mot du directeur de l’école Ferrandi
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Un mot du directeur de l’école Ferrandi](../../../static/study/images/ce/f0883573c4f121b80c54.webp)
+ÉCOLE FERRANDI
+
+Les parents peuvent ==venir chercher== leurs enfants ==après les cours== du matin et du soir ==sauf si== les enfants mangent à l’école ou s’ils font des activités ==après la classe==.
+
+==Tous les enfants doivent avoir quitté== l’école ==à 18 h==.
+
+P. Guignoux
 
 **Question 8.** De quoi parle le directeur ?
 
@@ -2166,10 +2264,12 @@ P. Guignoux
 
 ## Test 36 · Q7 — Le week-end de Lali et Samira
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le week-end de Lali et Samira](../../../static/study/images/ce/b655e2ef07d5faa246f7.webp)
+Salut Samira.
+==La fête du cinéma== commence samedi prochain, ça t’intéresse ? Viens chez moi après le travail ==vendredi==, on choisira ==ce qu’on ira voir== samedi ou dimanche. Réponds-moi vite !
+Lali
 
 **Question 7.** Que veut faire Lali ?
 
@@ -2226,10 +2326,15 @@ Lali
 
 ## Test 36 · Q6 — Les conseils de Sam à Héloïse
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Les conseils de Sam à Héloïse](../../../static/study/images/ce/345d15af8e1853f0987c.webp)
+À Héloïse
+
+Héloïse, ==quand tu viendras chez moi==, ==pense à prendre des vêtements chauds==. À la montagne, ==en hiver==, il fait très froid ! ==Je t’ai envoyé== les horaires du bus par SMS. ==Appelle-moi== ce soir quand tu rentres du travail. Vivement les vacances !
+
+Bises
+Sam
 
 **Question 6.** Que doit faire Héloïse ?
 
@@ -2293,10 +2398,10 @@ Sam
 
 ## Test 36 · Q5 — Un casting pour un film sur la famille
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un casting pour un film sur la famille](../../../static/study/images/ce/d8fd9e6277873c26854d.webp)
+Une société de production ==RECHERCHE==, pour ==faire de la FIGURATION== dans un film sur le thème parents/enfants, ==de jeunes mères== confrontées à l’éducation de leurs enfants.
 
 **Question 5.** Que recherche la société de production ?
 
@@ -2352,10 +2457,16 @@ A production company is LOOKING FOR young mothers facing the challenges of raisi
 
 ## Test 36 · Q4 — Le week-end de Marthe et de Djamel
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="ticket">
 <summary>Document et question</summary>
 
-![Le week-end de Marthe et de Djamel](../../../static/study/images/ce/045b74caf4ebc97c218c.webp)
+==SAMEDI==
+==Marthe== : ==12 h–13 h== : ==Cours de natation==
+Djamel : 11 h–13 h : Révision avec Claire.
+
+==DIMANCHE==
+==Marthe== : 8 h–9 h : ==Course avec Claire==
+Djamel : 14 h–18 h : Répétition avec…
 
 **Question 4.** Que fait Marthe le samedi à 12 h ?
 
@@ -2420,10 +2531,13 @@ Djamel: 2–6 p.m.: Rehearsal with…
 
 ## Test 36 · Q3 — Le programme de Lucie après sa réunion
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le programme de Lucie après sa réunion](../../../static/study/images/ce/d43ace62b06ec37bdb40.webp)
+J’ai une réunion jusqu’à 19 h 30. Tu peux ==réserver nos places au cinéma pour un film après 20 h== ?
+
+Merci
+Lucie
 
 **Question 3.** Que veut faire Lucie après 19 h 30 ?
 
@@ -2484,10 +2598,13 @@ Lucie
 
 ## Test 36 · Q2 — Le message de Sandra
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le message de Sandra](../../../static/study/images/ce/d08bb15382ff03376cf5.webp)
+Désolée, ==je ne viens pas== aux cours de français et ==je ne peux pas== travailler à la bibliothèque avec toi ==aujourd’hui==. ==Je suis malade et je reste à la maison==.
+
+À bientôt,
+Sandra
 
 **Question 2.** Qu’est-ce que Sandra fait ?
 
@@ -2549,10 +2666,14 @@ Sandra
 
 ## Test 36 · Q1 — L’arrivée d’Adrien
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![L’arrivée d’Adrien](../../../static/study/images/ce/3420d4c3ca1cf3e50153.webp)
+Chers amis,
+
+Nous sommes heureux de vous annoncer ==l’arrivée d’un nouveau membre== dans ==notre famille==. ==Il se nomme== Adrien et ==a vu le jour le 1er septembre au matin==.
+
+Bien à vous.
 
 **Question 1.** De quel évènement s’agit-il ?
 

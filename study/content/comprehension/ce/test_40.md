@@ -61,12 +61,15 @@ For Q31 and Q38, imagine a free exhibition of ancient graffiti. Whose work goes 
 
 ## Test 40 · Q39 — Jean-Claude Siméon et ses dictionnaires
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="book">
 <summary>Document et question</summary>
 
-![Jean-Claude Siméon et ses dictionnaires](../../../static/study/images/ce/a542e47a66b8dd2e909d.webp)
+Depuis l’adolescence, je fréquente assidûment les dictionnaires.
 
-**Question 39.** Pour Jean-Claude Siméon aime-t-il les dictionnaires ?
+Chaque fois que ==je bute sur un mot==, que je suis dans le flou culturel, ils m’apportent la réponse et ==ouvrent de nouveaux horizons à ma curiosité en me renvoyant souvent à d’autres ouvrages==. J’en possède une centaine et chacun est une bibliothèque à lui seul. Tous sont autant de béquilles de ma culture. Par exemple, quand vous cherchez le mot juste, rien de tel qu’un dictionnaire des synonymes ! On ouvre un dictionnaire pour se renseigner sur une question précise ==comme on lirait la notice== d’un produit pharmaceutique destiné à soigner ceci ou cela. C’est le self-service de la pensée !
+Jean-Claude Siméon, éditeur
+
+**Question 39.** Pourquoi Jean-Claude Siméon aime-t-il les dictionnaires ?
 
 </details>
 
@@ -129,10 +132,15 @@ Jean-Claude Siméon, publisher
 
 ## Test 40 · Q38 — Des traces sur les murs gallo-romains
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des traces sur les murs gallo-romains](../../../static/study/images/ce/1b7c0f0c3e922b32652a.webp)
+Les tagueurs (1) pourront en prendre de la graine. ==Ils n’ont rien inventé==. Universelle, l’envie de laisser une trace de son passage ou d’apostropher l’autre à travers les siècles. Alix Barbet, fondatrice du Centre d’étude des peintures murales gallo-romaines, en apporte une preuve éclatante en explorant les tags (2) d’il y a… ==deux mille ans==.
+
+Ces témoignages fragiles constituent, selon l’auteur, ==un matériau archéologique== d’autant plus exceptionnel qu’ils sont « tout ce qui nous reste de l’humeur, de l’écriture et du langage quotidien, ==des petites gens== pour la plupart, et qui contrebalance la vision que l’on pourrait avoir de la culture gallo-romaine dans les provinces à travers ==les documents officiels== qui nous sont parvenus. »
+
+(1) Tagueur : personne qui dessine des tags, graffiteur.
+(2) Tag : signature codée formant un dessin d’intention décorative sur une surface (mur, voiture de métro…) ; graffiti.
 
 **Question 38.** Que dit cet article ?
 
@@ -200,10 +208,14 @@ The author sees these fragile traces as exceptional archaeological evidence beca
 
 ## Test 40 · Q37 — Deux écoles face à la bioéthique
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Deux écoles face à la bioéthique](../../../static/study/images/ce/3489b4303d773d569e85.webp)
+La bioéthique fait l’objet d’une polémique qui confronte deux écoles.
+
+==Pour la première==, composée de chercheurs et de rationalistes, le progrès scientifique ne saurait être limité. La recherche entraînera l’éradication des maladies génétiques et permettra même de les prévoir. On en viendra à un eugénisme contrôlé qui améliorera l’espèce humaine et les dépenses de santé publique ==seront allégées==.
+
+==La seconde école==, des philosophes ou des ecclésiastiques, affirme ==ses craintes== en ce qui concerne la pratique d’un eugénisme scientifique : il permettra la sélection efficace des embryons et ouvrira de plus en plus largement ==ses critères de choix== à ==des exigences non pathologiques==. Pour eux, il est impossible de déterminer les tares inconciliables avec l’humain, puisque certains individus en ont fait l’origine même de leur génie.
 
 **Question 37.** Sur quoi portent les réserves des partisans de la seconde école ?
 
@@ -227,7 +239,7 @@ The second group, philosophers or members of the clergy, voices fears about the 
 
 | | Français | English |
 | --- | --- | --- |
-| A | Le coût social élevé de prise en charge des maladies génétiques. | The high cost to society of caring for people with genetic diseases. |
+| A | Le coût social élevé de la prise en charge des maladies génétiques. | The high cost to society of caring for people with genetic diseases. |
 | B | Le développement de traitements curatifs de pathologies génétiques. | The development of treatments to cure genetic disorders. |
 | C | Le mode de financement de la recherche génétique fondamentale. | The way basic research in genetics is funded. |
 | D | Les dérives induites par l’amélioration du patrimoine génétique. | The abuses that could result from attempts to improve the gene pool. |
@@ -272,10 +284,12 @@ The second group, philosophers or members of the clergy, voices fears about the 
 
 ## Test 40 · Q36 — Le retour de Joseph Many
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le retour de Joseph Many](../../../static/study/images/ce/e84f0b1e4889e1d4371b.webp)
+Ceux qui l’ont vu cet été aux Francofolies n’en sont pas revenus. Trente ans après ses débuts, le chanteur Joseph Many a subjugué l’assistance. ==Il lui a fallu du temps== pour ==se convaincre== que monter sur scène pour y pousser la chansonnette était ==encore de son âge==.
+
+Les ritournelles des années 1970 l’avaient propulsé à son époque sur le devant de la scène, avec l’image d’un artiste terriblement proche de ==la jeunesse d’alors==. Puis sa brillante carrière d’écrivain l’avait convaincu de se consacrer à l’écriture, ==jusqu’à ce que l’inspiration musicale revienne==. Preuve en est son nouvel album. Une ode à la vie, à l’amour, aux femmes. Les atmosphères sont délicieuses. Au fil des ballades, on redevient, pour quelques minutes, adolescent.
 
 **Question 36.** Pourquoi Joseph Many a-t-il tardé à revenir sur scène ?
 
@@ -337,10 +351,20 @@ The catchy tunes of the 1970s had thrust him into the spotlight as an artist who
 
 ## Test 40 · Q35 — Qui doit économiser l’électricité en Bretagne ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Qui doit économiser l’électricité en Bretagne ?](../../../static/study/images/ce/efeb7ebad5e3b5a68829.webp)
+Bonjour,
+
+Vous parlez dans votre article du risque de coupure générale d’électricité pour la Bretagne du fait d’une surconsommation. Or, cette région ne possède pas de source de production locale, ce qui implique une dépendance vis-à-vis du réseau et des lignes à haute tension ! La pression est forte à chaque épisode de grand froid…
+
+==Le risque est réel==, cependant ==les Bretons se serrent la ceinture== ! La Bretagne s’est toujours montrée en avance dans l’action, comme un village d’irréductibles Gaulois entouré par les Romains !
+
+==Ce qui est agaçant==, c’est que, pendant qu’ils ==jettent la pierre aux particuliers==, les médias ne dénoncent pas ==l’absence d’efforts== des milieux industriels ! C’est même écœurant de le constater, ils ne subissent ==aucune restriction== à ce jour !
+
+Qui consomme réellement plus ?
+
+André, fidèle lecteur
 
 **Question 35.** Quelle est la réaction dont ce lecteur fait part ?
 
@@ -381,7 +405,7 @@ André, a regular reader
 
 **B.** *Les Bretons se serrent la ceinture* means people in Brittany are already cutting back. André wants that effort recognized. He doesn’t ask for cheaper electricity.
 
-**C.** *Jeter la pierre à* means to blame. In his view, households are cutting back while industry faces no restrictions. **He’s angry that the media blame private consumers but spare industry.**
+**C.** *Jettent la pierre aux particuliers* means “blame individual consumers.” Yet households are cutting back while industry faces *aucune restriction*, no restrictions at all. **The writer is angry because the media blame households but let industry off the hook.**
 
 **D.** André acknowledges the risk of a power cut. But he doesn’t blame it on mismanagement. What he calls *agaçant* is how differently the media treat households and industry.
 
@@ -409,10 +433,12 @@ André, a regular reader
 
 ## Test 40 · Q34 — Paris en 2100, entre projets et fantaisie
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Paris en 2100, entre projets et fantaisie](../../../static/study/images/ce/49151445d36f4dcf277c.webp)
+Quel visage Paris pourrait-il prendre en 2100 ? C’est ce que le collectif d’architectes « Et alors » a imaginé au travers de vingt cartes postales géantes, exposées à Paris. Ce qui donne un résultat surprenant, ==parfois utopique, parfois réaliste==.
+
+Ainsi l’idée d’une centrale hydrothermique pour ==chauffer et refroidir tout un quartier==, ==projet de la Compagnie Parisienne du Chauffage Urbain==. Des potagers « partagés » au pied des immeubles en plein centre-ville, cela ressemble plus à ==un clin d’œil malicieux==… Le vélo a également la part belle : ==les architectes imaginent== des voies rapides sur les toits de Paris, au milieu de toitures végétalisées et de jardins.
 
 **Question 34.** Quel projet est présenté comme réalisable ?
 
@@ -476,10 +502,10 @@ Take the idea of a hydrothermal plant to heat and cool an entire neighbourhood, 
 
 ## Test 40 · Q33 — Le paradoxe des crédits carbone
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le paradoxe des crédits carbone](../../../static/study/images/ce/5247ecaaf52a57123db1.webp)
+Des taxes « vertes » ou taxes carbone sont envisagées pour faire face aux financements nécessaires d’énergies non polluantes. Les mécanismes prévus dans le protocole de Kyoto concernent notamment un crédit carbone qui représente un volume d’émission de gaz à effet de serre (GES) évité et des permis d’émission négociables. Le crédit carbone est doté d’une valeur marchande et s’échange entre pays industrialisés. Un pays ==n’arrivant pas à atteindre son objectif== de réduction des GES ==pourrait acheter des crédits carbone== à un autre qui aurait dépassé son objectif. Ce système a été parfois qualifié de « ==permis à polluer== », car un pays riche pourrait « acheter » le droit de polluer à un autre ==ayant réellement réduit ses émissions==.
 
 **Question 33.** Quel est le paradoxe de la taxe carbone ?
 
@@ -539,10 +565,12 @@ Take the idea of a hydrothermal plant to heat and cool an entire neighbourhood, 
 
 ## Test 40 · Q32 — Les représentations du Théâtre de la Poudrerie
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les représentations du Théâtre de la Poudrerie](../../../static/study/images/ce/03aecdbdce1296f58a76.webp)
+Depuis un an, l’association du Théâtre de la Poudrerie, située à Sevran, à quelques kilomètres de Paris, organise ==des représentations gratuites à domicile== d’une pièce inédite. Pour cela, l’association a convié une auteure professionnelle à venir en résidence pour l’écrire. Elle a recueilli ==le témoignage== d’une trentaine d’habitantes sur le thème du pouvoir féminin, puis écrit son texte à partir de cette matière première.
+
+==L’enjeu pour cette association== est que les spectateurs ==s’approprient la pièce== : quand il y a un phénomène d’identification, ==la parole se libère== lors de ==la rencontre qui suit== la représentation. Ce phénomène est amplifié par ce cadre intimiste qui favorise le rapprochement des spectateurs et des comédiens.
 
 **Question 32.** Quel objectif poursuit cette association avec ce projet ?
 
@@ -604,10 +632,14 @@ The association’s aim is for audience members to make the play their own: when
 
 ## Test 40 · Q31 — Qui paie le photographe ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Qui paie le photographe ?](../../../static/study/images/ce/50373c56b37c9cf3a2ee.webp)
+Il ne viendrait à personne l’idée d’entrer dans un cinéma ou un théâtre ==sans payer sa place==, ni à ces industries de ne pas ==rémunérer leurs auteurs==.
+
+==De nombreux festivals== ou lieux dédiés à la photographie se targuent pourtant de la gratuité de leurs expositions. D’autant plus que, dans la majorité des cas, il est admis qu’==aucun budget ni aucun droit d’auteur== ne soient prévus pour le photographe.
+
+Même si le motif initial de rendre la photographie accessible à tous est plus que légitime, ce qui choquerait pour tout autre secteur ou corps de métier ==n’offusque personne== dès lors qu’il s’agit du photographe, pourtant producteur de la matière première de ces activités.
 
 **Question 31.** Que constate l’auteur de l’article ?
 
@@ -673,10 +705,14 @@ The original aim of making photography accessible to everyone is entirely legiti
 
 ## Test 40 · Q30 — La confiance en soi d’une matière à l’autre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La confiance en soi d’une matière à l’autre](../../../static/study/images/ce/8e2b2a81cbca450dbe59.webp)
+Les recherches actuelles sur la motivation indiquent que la confiance en ses capacités permet d’agir efficacement et joue un rôle crucial dans l’engagement et les performances d’un élève. Cette confiance peut varier d’un domaine à l’autre ainsi que ==d’une matière scolaire à l’autre==.
+
+Tout comme on peut se sentir très à l’aise avec des instruments de musique, mais maladroit sur un terrain de basket, on peut se sentir ==très compétent en français==, mais peu brillant en mathématiques.
+
+Les recherches ont montré que les élèves confiants en leurs capacités ==dans une matière== choisissent de préférence des activités présentant pour eux ==un défi== et leur donnant l’occasion de ==développer leurs habiletés==. ==Inversement==, ils ont tendance à se désintéresser des activités dans lesquelles ils se sentent peu efficaces.
 
 **Question 30.** Comment réagissent les élèves qui sont confiants dans certaines disciplines ?
 
@@ -742,10 +778,18 @@ Research has shown that pupils who feel confident in a subject prefer to choose 
 
 ## Test 40 · Q29 — Un courrier du service recrutement
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Un courrier du service recrutement](../../../static/study/images/ce/43370319607efd33409e.webp)
+Monsieur,
+
+Nous avons ==bien reçu== votre offre de collaboration. ==Nous allons l’étudier dans les prochains jours==.
+
+Sans nouvelles de notre part ==d’ici trois semaines==, vous pourrez considérer que votre candidature ==n’aura pas été retenue==. Néanmoins, et ==sauf avis contraire== de votre part, nous la conserverons au cas où de nouvelles opportunités se présentent.
+
+Nous tenons à vous remercier de l’intérêt que vous avez porté à notre société.
+Sincères salutations,
+Le Service Recrutement
 
 **Question 29.** Qu’apprend le destinataire de ce courrier ?
 
@@ -816,10 +860,10 @@ The Recruitment Department
 
 ## Test 40 · Q28 — William Forsythe et le ballet
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![William Forsythe et le ballet](../../../static/study/images/ce/eecae203d8d7f5ef7c17.webp)
+L’inverse de George Balanchine, maître du ballet russe qui gagna New York pour réviser ses classiques, William Forsythe ==quitta les États-Unis== pour jouer les électrons libres de la scène chorégraphique européenne. ==À la tête du Ballet de Francfort==, William Forsythe s’attache ==depuis quinze ans== à décomposer le ballet, ses codes et ses rites. Son écriture flirte avec le virtuel — le chorégraphe n’hésitant pas à utiliser des logiciels pour composer ses pièces de danse — autant qu’avec le théâtre, dont les textes répondant aux préoccupations des interprètes. Il nous revient avec un travail visionnaire autour du corps en mouvement. Réinventant les pointes ou déconstruisant la ligne du buste. Il n’est jamais vraiment là où on l’attend. ==Paris, qui le suit depuis une décennie== lui passe beaucoup de choses, ==sauf une : son absence==. ==Le voici donc sur la scène==.
 
 **Question 28.** Ses œuvres sont représentées…
 
@@ -882,10 +926,12 @@ Unlike George Balanchine, the master of Russian ballet who went to New York to r
 
 ## Test 40 · Q27 — Les supports choisis par les enseignants
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les supports choisis par les enseignants](../../../static/study/images/ce/aee3c1423a73e10ff594.webp)
+Une enquête réalisée auprès de professeurs révèle que le manuel scolaire numérique est préféré pour ==l’étude d’images==, de photos, de cartes… ==Au contraire==, ==le papier== est privilégié pour la réalisation d’exercices, l’étude de textes et ==les évaluations==. Les professeurs choisissent ainsi l’outil ==le mieux adapté à leurs besoins==.
+
+Par ailleurs, les enseignants voient le manuel numérique comme un moyen de capter l’attention des élèves et d’améliorer ==la participation== en classe.
 
 **Question 27.** Quelle information donne cette enquête sur les pratiques des enseignants ?
 
@@ -947,10 +993,20 @@ Teachers also see digital textbooks as a way to capture pupils’ attention and 
 
 ## Test 40 · Q26 — Journée portes ouvertes à Polytech Tours
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Journée portes ouvertes à Polytech Tours](../../../static/study/images/ce/7fab2181002d6b84c6bd.webp)
+Journée « ==Portes Ouvertes== » à Polytech’Tours
+
+Venez rencontrer les étudiants, enseignants et associations de Polytech’Tours.
+
+Le samedi 12 février, de 9 h à 16 h, sans interruption.
+
+→ Espaces d’information présents sur les trois sites de l’école.
+→ ==Présentation des études== et des ==métiers d’ingénieur== par les responsables des spécialités ==sur chaque site==.
+→ Visites guidées des salles de travaux pratiques, des centres de documentation, des laboratoires de recherche et de langues.
+→ Démonstration des ==projets réalisés dans nos cursus==.
+→ Présentation des associations étudiantes.
 
 **Question 26.** Quel est l’objectif de cette journée ?
 
@@ -1020,10 +1076,10 @@ Saturday, February 12, from 9 a.m. to 4 p.m., with no break.
 
 ## Test 40 · Q25 — Quelques conseils aux sportifs
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quelques conseils aux sportifs](../../../static/study/images/ce/8f71fd3b81a4fbfb2854.webp)
+Le sport est ==avant tout un loisir== et doit le rester. Pour chacun, quelle que soit sa pratique, pour que celle-ci reste toujours agréable, une règle de base : ==se préparer==. Avant tout, assurez-vous que vous êtes apte à faire du sport. Les interdictions sont essentiellement liées à l’âge ou à des pathologies préexistantes. L’entraînement doit être régulier. Il faut ==progresser lentement== dans la durée et dans l’intensité. C’est la meilleure garantie pour ==ne pas souffrir== en faisant du sport, à condition aussi de savoir s’échauffer ==avant chaque séance==. Il va sans dire que le matériel doit être bien ==adapté à votre taille== et à votre niveau sportif.
 
 **Question 25.** Quel titre convient le mieux à cet article ?
 
@@ -1052,7 +1108,7 @@ Sport is above all a leisure activity and should remain one. Whatever sport you 
 
 **A.** No particular high-risk sports are named or compared. *Quelle que soit sa pratique* makes the advice general: the reader should prepare appropriately whatever activity they do.
 
-**B.** The article begins by wanting sport to remain enjoyable, then explains how to avoid suffering while doing it. **“Pain-free sport” expresses the shared purpose of the recommendations: prepare, progress gradually, warm up and use suitable equipment.** It is the best summary of the article, not a promise that exercise can never cause pain.
+**B.** Sport should be *avant tout un loisir*, a pleasure first. Preparing, building up slowly and using suitable equipment all help you *ne pas souffrir*. **“Pain-free sport” sums up the purpose of all the advice.**
 
 **C.** Age and existing health conditions are mentioned as reasons to check whether an activity is suitable. However, the article mainly gives preventive advice; it is not an account of injuries or a warning that sport itself is dangerous.
 
@@ -1086,10 +1142,16 @@ Sport is above all a leisure activity and should remain one. Whatever sport you 
 
 ## Test 40 · Q24 — Un chirurgien devenu romancier
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un chirurgien devenu romancier](../../../static/study/images/ce/39146d050349ecea3de1.webp)
+Il change le clavier de ses deux ordinateurs ==tous les six mois==. Les touches cèdent sous ses mains qui, telles des araignées possédées, tissent ==roman après roman==.
+
+En vingt ans, il a écrit ==près de mille cent titres==. C’est ==un touche-à-tout== : il pond ==aussi bien== de la littérature pour herboristes que de la pharmacopée policière.
+
+Cet ancien chirurgien a abandonné le festin sanglant des blocs opératoires pour les joies de la graphomanie.
+
+« Je me suis lassé de la médecine. Mais j’écris mes romans avec toute ==la passion que j’avais pour la chirurgie== », explique-t-il.
 
 **Question 24.** Quelle est la particularité de cet écrivain ?
 
@@ -1155,10 +1217,15 @@ This former surgeon gave up the bloody feast of the operating theatre for the jo
 
 ## Test 40 · Q23 — Le courrier de Géraldine à propos de sa thèse
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Le courrier de Géraldine à propos de sa thèse](../../../static/study/images/ce/9e866e61592eca66340e.webp)
+Madame,
+
+Je vous remercie pour les fiches de lecture que vous m’avez envoyées pour ==enrichir ma thèse==. À première vue, elles viennent à point appuyer le concept de ma troisième partie. Cependant, des événements d’ordre privé ==ayant perturbé mon emploi du temps==, ==je ne serai pas en mesure d’achever mes lectures avant notre prochain rendez-vous==. Dans ces conditions, je pense qu’il est ==préférable de le reporter==. Je vous demande de bien vouloir m’excuser pour ce contretemps. J’espère reprendre contact avec vous très prochainement pour enfin pouvoir échanger avec vous mes impressions sur ces lectures.
+
+Cordialement,
+Géraldine Dupont
 
 **Question 23.** Qu’annonce Géraldine dans son message ?
 
@@ -1194,7 +1261,7 @@ Géraldine Dupont
 
 **B.** The notes are intended to support part of her thesis, but she has not even finished the associated reading. Nothing announces that revisions to the thesis are complete.
 
-**C.** Personal circumstances have disrupted her schedule, so she cannot finish the reading before the appointment. These readings contribute to her thesis. **She is therefore reporting a delay in her research, and asking to postpone the meeting as a consequence.**
+**C.** *Je ne serai pas en mesure* means “I won’t be able to.” Géraldine can’t finish the reading for her thesis in time. **Her research has fallen behind**, which is why she asks to postpone the meeting.
 
 **D.** She proposes postponing the existing appointment but gives no replacement date. *Très prochainement* expresses a hope to make contact soon, not a confirmed date for their next meeting.
 
@@ -1225,10 +1292,12 @@ Géraldine Dupont
 
 ## Test 40 · Q22 — La place de l’innovation dans notre quotidien
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La place de l’innovation dans notre quotidien](../../../static/study/images/ce/0833314e5090a07bc94b.webp)
+Dans un monde rationnel, l’innovation technologique ==devrait découler d’un besoin== et y apporter une solution.
+
+Depuis quelques décennies, nous observons l’inverse, aussi bien dans le monde professionnel que dans celui de la vie privée. Nous nous voyons proposer un nouveau type de produit à la technologie révolutionnaire, nous lui trouvons ==avec jubilation== une place dans notre vie, puis ==nous en devenons souvent prisonniers==. De cette manière, ce que nous appelons le progrès devient incontrôlable et nous en devenons ==les suiveurs inconscients==. Mon propos n’est certainement pas de condamner ni le progrès ni la consommation, mais de faire un plaidoyer pour que nous en soyons ==les maîtres et non les esclaves==.
 
 **Question 22.** Quelle est l’idée de ce texte ?
 
@@ -1292,10 +1361,12 @@ For several decades, we have been seeing the reverse, both at work and in privat
 
 ## Test 40 · Q21 — Le CENTQUATRE ouvre ses portes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le CENTQUATRE ouvre ses portes](../../../static/study/images/ce/69292d45af39fb85eda7.webp)
+Le CENTQUATRE a ouvert ses portes
+
+Samedi dernier, voisins et passants, artistes et curieux, professionnels et amateurs, ==ont été invités== à pénétrer dans le nouvel ==établissement artistique== de la ville de Paris : le CENTQUATRE. Ce lieu de ==résidence et de création artistiques==, ==unique au monde==, ==s’étend sur== près de 40 000 m² entre le 104 rue d’Aubervilliers et le 5, rue Curial à Paris (19°).
 
 **Question 21.** D’après cette annonce, à quoi sert le CENTQUATRE ?
 
@@ -1359,10 +1430,10 @@ Last Saturday, neighbours and passers-by, artists and curious visitors, professi
 
 ## Test 40 · Q20 — Le futur Plan Climat
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Le futur Plan Climat](../../../static/study/images/ce/8e8c5e096f902b1a2073.webp)
+Pour lutter efficacement contre le changement climatique, il est essentiel de trouver des réponses technologiques à notre consommation d’énergie. ==Néanmoins==, il est également nécessaire de ==concilier== mesures environnementales et activités économiques. Si nous ne respectons pas ce point, nous n’atteindrons pas nos objectifs. Ainsi, le futur Plan Climat devra être mis en place ==en concertation== avec ==les habitants== mais également avec ==les entreprises== implantées dans la région, afin que ==chacun ait un objectif à atteindre== dans la lutte contre le changement climatique.
 
 **Question 20.** Que faudrait-il faire pour lutter efficacement contre le changement climatique ?
 
@@ -1424,10 +1495,14 @@ To tackle climate change effectively, it is essential to find technological solu
 
 ## Test 40 · Q19 — Le choix du retour à la terre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le choix du retour à la terre](../../../static/study/images/ce/0d442d56ed4ec0202236.webp)
+LA NÉO-RURALITÉ EST DEVENUE UN PHÉNOMÈNE DE SOCIÉTÉ.
+
+Cette dénomination date des années 70 : c’est « ==le retour à la terre== ».
+
+Alors que la désertification des campagnes se poursuit, ==un mouvement de population inverse== s’opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de mai 68. Issues de toutes les classes sociales, elles ==ne recherchent pas spécialement le confort==. Elles veulent ==avant tout vivre une expérience==, ce qui les différencie de la population locale et ne facilite pas ==leur intégration==.
 
 **Question 19.** Que veulent les néo-ruraux ?
 
@@ -1489,10 +1564,13 @@ As the countryside continues to empty out, some people are moving in the opposit
 
 ## Test 40 · Q18 — Gaby et Isa dans « Parents mode d’emploi »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Gaby et Isa dans « Parents mode d’emploi »](../../../static/study/images/ce/5aec2872c3f9530c32df.webp)
+Parents mode d’emploi
+Série télévisée – Du lundi au vendredi à 20 h 40
+
+Nous découvrons ==le quotidien== de Gaby et Isa, les personnages principaux, ==quadragénaires== d’aujourd’hui, qui cherchent un mode d’emploi pour être ==de bons parents== ! Ils essayent de contrôler la situation et seraient même prêts à nous donner des conseils, ==mais== comme tous les parents, ils font ==de grosses erreurs==… ==ce qui nous amuse et nous fait rire==, pour notre plus grand plaisir !
 
 **Question 18.** Quel est l’objectif de cette série télévisée ?
 
@@ -1553,10 +1631,12 @@ We follow the everyday lives of Gaby and Isa, the two main characters, a modern 
 
 ## Test 40 · Q17 — Décrocher son premier job d’été
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Décrocher son premier job d’été](../../../static/study/images/ce/c4dac95ca238a0d87258.webp)
+Job d’été, la première expérience
+
+Quand une entreprise fait appel ==pour la première fois== à un jeune, elle n’a pas d’attente vis-à-vis de ses compétences professionnelles, c’est donc sur ==son comportement== que vont se porter ses critères d’évaluation. Même saisonnier, il faut ==montrer qu’on a vraiment envie de décrocher un job==. Les jeunes ==sans expérience== ont tout intérêt à parler de leur passion et à ==démontrer leur motivation==. Pour un employeur, c’est ce qui reste souvent le critère le plus important.
 
 **Question 17.** Selon l’article, que faut-il faire pour trouver un job d’été ?
 
@@ -1617,10 +1697,14 @@ When a company takes on a young person for the first time, it has no particular 
 
 ## Test 40 · Q16 — L’intelligence artificielle dans les entreprises
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’intelligence artificielle dans les entreprises](../../../static/study/images/ce/86aa177327acc4529154.webp)
+Les termes « intelligence artificielle » entraînent généralement des inquiétudes. ==Pourtant==, une étude menée auprès de 14 078 salariés, dans onze pays différents et dans plusieurs secteurs d’activités (santé, transports, énergie…), tente de prouver que l’intelligence artificielle ==pourrait augmenter de 10 %== en moyenne ==les effectifs== des entreprises ==ayant investi== dans cette technologie.
+
+De plus, elle donnerait lieu à un changement radical de modèle et ouvrirait la possibilité pour les entreprises d’inventer des services et de s’ouvrir à ==de nouvelles opportunités==.
+
+D’après lefigaro.fr.
 
 **Question 16.** Selon cet article, quelle est l’une des possibilités offertes par l’intelligence artificielle ?
 
@@ -1684,10 +1768,15 @@ It could also bring about a radical change in business models and give companies
 
 ## Test 40 · Q15 — Un courrier de l’entreprise Labayle et Chandon
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Un courrier de l’entreprise Labayle et Chandon](../../../static/study/images/ce/8bb59174bc2e2dbc4c84.webp)
+Cher confrère,
+
+==Ci-joint notre catalogue de boissons pour cette année==. En espérant que vous pourrez satisfaire ==votre clientèle==, nous vous remercions pour ==vos futurs achats==.
+
+Avec nos salutations les plus cordiales,
+Entreprise Labayle et Chandon.
 
 **Question 15.** Quel est l’objet de ce courrier ?
 
@@ -1751,10 +1840,15 @@ Labayle and Chandon
 
 ## Test 40 · Q14 — Une annonce de Julie près de Paris
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une annonce de Julie près de Paris](../../../static/study/images/ce/4887631b9fbb0e9ff4ba.webp)
+Location temporaire. ==Chambre individuelle de 20 m²== dans un ==appartement de 65 m²== proche de Paris. Meublé tout confort (lave-linge, lave-vaisselle, écran plat/DVD).
+
+==Colocation== pour l’été ==du 1er juillet au 31 août seulement==. Quartier calme et transports à proximité (métro, bus, RER). 550 € toutes charges comprises (eau, électricité, chauffage, Internet).
+
+Personne sérieuse et garanties demandées !
+Contacter Julie au 06 76 34 39 01.
 
 **Question 14.** Que veut Julie ?
 
@@ -1820,10 +1914,17 @@ Contact Julie on 06 76 34 39 01.
 
 ## Test 40 · Q13 — Une réponse du service clients de PX
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Une réponse du service clients de PX](../../../static/study/images/ce/ced29814ce2637bbc4af.webp)
+Madame Pierre,
+
+==Nous avons bien reçu votre demande de documentation concernant nos services de téléphonie==.
+
+==Un conseiller prendra contact== avec vous très prochainement au numéro de téléphone que vous nous avez communiqué. Nous vous remercions de votre confiance.
+
+Cordialement,
+Service clients, PX
 
 **Question 13.** Pourquoi Madame Pierre a-t-elle contacté la société PX ?
 
@@ -1891,10 +1992,12 @@ PX Customer Service
 
 ## Test 40 · Q12 — De nouvelles chaises à l’école
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![De nouvelles chaises à l’école](../../../static/study/images/ce/697e86d4c9cb3fc67442.webp)
+Les petits Allemands ont de la chance. Depuis quelques années, leurs établissements, de la maternelle au lycée, ont de nouvelles chaises aux formes arrondies et colorées. Ces chaises, pensées pour les besoins des écoliers, répondent à ==une nouvelle philosophie de l’enseignement==.
+
+Avant, il fallait ==rester immobile== et écouter. Aujourd’hui les psychologues pensent qu’il faut ==laisser les écoliers bouger==, en particulier les très jeunes enfants, car ==le mouvement aide à la concentration==. Il renforce ==également== la construction musculaire.
 
 **Question 12.** Pourquoi a-t-on remplacé le mobilier dans les écoles allemandes ?
 
@@ -1957,10 +2060,12 @@ Children used to have to sit still and listen. Today psychologists think pupils,
 
 ## Test 40 · Q11 — Avant une épreuve
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Avant une épreuve](../../../static/study/images/ce/9761bfd7662e4302f206.webp)
+Nous sommes tous, ==peu ou prou==, sujets au trac. C’est une réaction à la fois physique et mentale, une paralysie qui nous saisit sans nous prévenir. Le trac n’est autre que le résultat de notre désir de bien faire, ==mais== il est possible de ==le surmonter==.
+
+==Inutile== d’absorber des substances plus ou moins efficaces. ==Il suffit de bien respirer==, de visualiser la scène idéale et de se reposer avant l’épreuve.
 
 **Question 11.** Selon cet article, est-il possible de lutter contre le trac ?
 
@@ -2024,10 +2129,14 @@ There’s no need to take substances of varying effectiveness. All you need to d
 
 ## Test 40 · Q10 — La réunion du samedi
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![La réunion du samedi](../../../static/study/images/ce/68491f013a117f275044.webp)
+==Chers collègues==,
+
+Nous vous informons que ==la réunion parents-professeurs== des classes de seconde prévue pour ce samedi est reportée au samedi prochain à midi. ==Votre présence est obligatoire==.
+
+==La direction du lycée==
 
 **Question 10.** À qui est adressé ce message ?
 
@@ -2090,10 +2199,14 @@ The high school administration
 
 ## Test 40 · Q9 — Une note du bureau du personnel
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Une note du bureau du personnel](../../../static/study/images/ce/44091a866ed84d224b53.webp)
+ATTENTION
+
+Date limite des ==demandes de congés== pour les vacances d’été : les faire parvenir à Mme Létourneau, bureau du personnel, 2e étage, avant le 20 avril, dernier délai.
+
+==Le Bureau du personnel==.
 
 **Question 9.** À qui s’adresse ce message ?
 
@@ -2157,10 +2270,12 @@ The Personnel Office
 
 ## Test 40 · Q8 — Mimiquette et Théophilou
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Mimiquette et Théophilou](../../../static/study/images/ce/2bd5c8d776400e810a9b.webp)
+==Vous voulez rire== ?
+
+Découvrez Mimiquette et Théophilou, des personnages de bande dessinée que tous les petits adorent ==parce qu’ils sont gais==, aiment ==inventer des jeux== et mettent souvent ==leurs parents en colère== : comme tous les enfants !
 
 **Question 8.** Comment sont les personnages Mimiquette et Théophilou ?
 
@@ -2220,10 +2335,17 @@ Meet Mimiquette and Théophilou, two comic-strip characters young children love 
 
 ## Test 40 · Q7 — Un message de M. Valmont
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un message de M. Valmont](../../../static/study/images/ce/d39af21c329204c99ef9.webp)
+À l’attention des élèves de 5e B
+
+==Le cours de mathématiques== aura ==exceptionnellement== lieu ==à 15 heures ce jour==, dans ==la salle habituelle==.
+
+Merci de votre compréhension.
+
+Le professeur,
+M. Valmont
 
 **Question 7.** Pourquoi M. Valmont a-t-il écrit ce message ?
 
@@ -2290,10 +2412,12 @@ Mr Valmont
 
 ## Test 40 · Q6 — Le week-end de Lali et Samira
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le week-end de Lali et Samira](../../../static/study/images/ce/b655e2ef07d5faa246f7.webp)
+Salut Samira.
+==La fête du cinéma== commence samedi prochain, ça t’intéresse ? Viens chez moi après le travail ==vendredi==, on choisira ==ce qu’on ira voir== samedi ou dimanche. Réponds-moi vite !
+Lali
 
 **Question 6.** Que veut faire Lali ?
 
@@ -2350,10 +2474,14 @@ Lali
 
 ## Test 40 · Q5 — Ariane demande un rendez-vous à Françoise
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Ariane demande un rendez-vous à Françoise](../../../static/study/images/ce/a1e328f346e3b4b63757.webp)
+==Françoise==,
+
+==Pouvons-nous nous rencontrer dans ton bureau== demain matin ?
+
+Ariane.
 
 **Question 5.** Pourquoi Ariane écrit-elle ce message ?
 
@@ -2414,10 +2542,12 @@ Ariane.
 
 ## Test 40 · Q4 — Un été dans le quartier du musée
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un été dans le quartier du musée](../../../static/study/images/ce/ff9228a5b60d4b51f3c6.webp)
+==Musique jazz et brésilienne== durant tout l’été dans le quartier du Musée d’Art Moderne !
+
+Chaque jeudi et vendredi de 17 h à 19 h, ==profitez d’un été musical== sur les nombreuses terrasses de notre beau quartier.
 
 **Question 4.** Qu’est-ce qu’on peut faire dans ce quartier ?
 
@@ -2479,10 +2609,12 @@ Every Thursday and Friday from 5 to 7 p.m., enjoy a summer of music on the many 
 
 ## Test 40 · Q3 — Le message de Pierre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le message de Pierre](../../../static/study/images/ce/2950971065e84c79c17d.webp)
+Désolé de te le dire si tard !
+==Je ne peux pas venir ce soir==.
+Pierre
 
 **Question 3.** Pourquoi Pierre a-t-il écrit ce message ?
 
@@ -2541,10 +2673,17 @@ Pierre
 
 ## Test 40 · Q2 — Une association pour les étudiants internationaux
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Une association pour les étudiants internationaux](../../../static/study/images/ce/8b40532efac8c86e93e2.webp)
+ÉTUDIANTS INTERNATIONAUX : ==NE RESTEZ PAS SEULS== !
+
+Inscrivez-vous dans l’association de l’Université pour :
+• ==discuter avec des étudiants français== ;
+• participer à des ==groupes de conversation== ;
+• faire des activités ==ensemble== : sport, shopping, visite, sorties…
+
+ET ==TOUT EST GRATUIT== !
 
 **Question 2.** Que propose cette association ?
 
@@ -2610,10 +2749,14 @@ AND IT’S ALL FREE!
 
 ## Test 40 · Q1 — À la porte de l’infirmière
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![À la porte de l’infirmière](../../../static/study/images/ce/ecfbbf8dd927c2ae73b8.webp)
+INFIRMERIE
+
+Je suis en consultation.
+
+==Revenez dans quelques minutes==.
 
 **Question 1.** Que faire pour rencontrer l’infirmière ?
 

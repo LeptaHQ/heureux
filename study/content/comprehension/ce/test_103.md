@@ -61,10 +61,14 @@ In Q33 and Q38, separate the claim being reported from the reaction to it. Does 
 
 ## Test 103 · Q39 — La réalité virtuelle et les musées
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La réalité virtuelle et les musées](../../../static/study/images/ce/3669bcaca3c6aec9bb98.webp)
+Et si la technologie réinventait l’accès au patrimoine et au tourisme ? Le tourisme augmente les risques de détérioration des sites et des monuments ainsi que la pollution, liée au transport aérien notamment.
+
+« Sans compter que ==les musées sont survisités==, ce qui nuit à l’expérience des visiteurs. Ces problèmes deviennent critiques », constate Fabien Barati, spécialiste en réalité virtuelle.
+
+En transportant dans le temps et dans l’espace, le virtuel ouvre ==de nouveaux accès à l’histoire==, à la découverte. Musées et sites touristiques commencent à adopter ces technologies qui, ==outre qu’elles== contribuent à ==la protection du patrimoine==, ==séduisent le public==.
 
 **Question 39.** Selon cet article, quel est l’un des intérêts de la réalité virtuelle ?
 
@@ -132,10 +136,11 @@ By transporting us through time and space, virtual reality opens up new ways to 
 
 ## Test 103 · Q38 — L’agriculture a-t-elle changé notre façon de parler ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’agriculture a-t-elle changé notre façon de parler ?](../../../static/study/images/ce/cb44a5b2a801506590f6.webp)
+Les sons [v] et [f] produits avec la lèvre inférieure qui va vers les dents supérieures seraient apparus suite à l’invention de l’agriculture au néolithique. Une étude récente semble confirmer la théorie élaborée il y a 50 ans par le linguiste Charles Hockett selon laquelle ==les pratiques agricoles et l’alimentation influencent la manière dont on produit les sons==. Cette étude fait débat dans la communauté scientifique. En effet, en linguistique, ==on a coutume d’expliquer les évolutions langagières par des changements culturels et non biologiques==. En outre, cette recherche ==contredit l’hypothèse bien ancrée== selon laquelle ==la diversité phonétique du langage humain existe depuis l’apparition de notre espèce==.
+D’après franceculture.fr
 
 **Question 38.** Pourquoi cette étude est-elle critiquée ?
 
@@ -165,7 +170,7 @@ The sounds [v] and [f], produced by bringing the lower lip toward the upper teet
 
 **A.** This mistakes testing an earlier theory for plagiarism. The passage names Hockett and says the new study appears to confirm his theory.
 
-**B.** Linguists usually explain changes in speech through culture rather than biology. They also tend to think humans have had the full range of sounds from the start. If farming and diet helped bring about [v] and [f] only much later, **both of those established ideas would need another look**. That’s why the study is controversial.
+**B.** Linguists usually explain changes in speech as *culturels et non biologiques*. If changes in diet made new sounds possible, biology played a part and those sounds weren’t always available. **The study challenges two established ideas at once.**
 
 **C.** This confuses a disputed hypothesis with an untestable one. The disagreement concerns the explanation of language change, not whether evidence can be gathered.
 
@@ -194,10 +199,12 @@ The sounds [v] and [f], produced by bringing the lower lip toward the upper teet
 
 ## Test 103 · Q37 — Quand le moteur de recherche devance la curiosité
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quand le moteur de recherche devance la curiosité](../../../static/study/images/ce/fd3216d0113db60936c1.webp)
+Les plateformes Internet, presque en temps réel, ajustent ce qui est offert à nos attentes. Or, une attente, c’est quelque chose qui ne vient pas tout de suite. Là, il y a un court-circuit : ==avant même que== je puisse attendre quelque chose, une proposition vient à moi, en fonction de ce que des machines ont calculé de ce qui devrait être mon attente ! On tape ==quelques lettres== et le moteur de recherche nous dit déjà ce qu’on veut savoir.
+
+L’un des dangers est de ==conditionner nos attentes== pour qu’elles soient alignées sur ==les intérêts commerciaux plutôt que== suscitées par ==notre curiosité==. La curiosité consiste justement à essayer de ==dépasser ses attentes==. Aller vers le bizarre, l’étonnant, le non-aligné.
 
 **Question 37.** Que dénonce la personne interviewée à propos des moteurs de recherche Internet ?
 
@@ -260,10 +267,12 @@ One danger is that our expectations may be shaped to suit commercial interests r
 
 ## Test 103 · Q36 — La série Pocoyo
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La série Pocoyo](../../../static/study/images/ce/e9a5ae6b836cd68f8d32.webp)
+D’emblée, on est frappé par ==l’absence de décor==. Ni verdure, ni soleil, pas même une ligne d’horizon pour distinguer le sol du ciel. Que du blanc. Rien, donc, pour distraire de l’essentiel : le marmot Pocoyo, vêtu de bleu de la tête aux pieds, et ses amis aux couleurs tout aussi pétantes – une éléphante rose portant un cartable bleu, un canard jaune coiffé d’un chapeau vert… L’enjoué Pocoyo, qui a l’âge (2-3 ans) de son public, n’a de cesse de découvrir le monde qui l’entoure. Qu’un papillon virevolte autour de lui et, après avoir contemplé l’étrange créature, la petite bande lui court après, attend qu’il se pose pour s’en approcher à pas feutrés. ==Le scénario est sacrément mince==, il donne pourtant lieu à sept minutes attendrissantes. ==Le secret de Pocoyo== ? ==Une large palette d’expressions et de postures== d’autant plus subtiles que ==les personnages ne parlent pas== – seule une voix off commente, interpelle, félicite. Ajoutons que ==cette gestuelle très expressive== est finement valorisée par les musiques et les bruitages. Car si cette série britannico-espagnole cultive un minimalisme graphique, elle n’en est pas moins très soignée.
+
+Marc Belpois, « Pocoyo, l’éveil du marmot », Télérama. [Crédit en petits caractères : lecture du nom et du titre incertaine.]
 
 **Question 36.** Quelle est l’origine du succès de cette série pour enfants ?
 
@@ -329,10 +338,10 @@ Marc Belpois, “Pocoyo, the Toddler’s Awakening”, Télérama. [The credit i
 
 ## Test 103 · Q35 — La cuisine française
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La cuisine française](../../../static/study/images/ce/762f148cb405f9861e8e.webp)
+La cuisine est, ==au même titre que== les fauteuils de l’époque Louis XVI, les robes d’Yves Saint-Laurent ou le cinéma de Truffaut, l’un des aspects les plus fameux et les plus respectés de la culture… et du ==nationalisme français==. Même si les chefs s’endorment parfois sur leurs lauriers, même si des Français et des Françaises ne savent pas cuire correctement un œuf, ==même s’ils préfèrent secrètement les sushis==, ils auront tendance à ==soutenir mordicus== la cuisine française. Réflexe qui concerne aussi bien l’adepte de la restauration 3 étoiles ou de la cuisine de « bistrot ». Qu’importe. La cuisine française est ==la fierté de l’Homo hexagonus==.
 
 **Question 35.** Que révèle le texte à propos de la cuisine française ?
 
@@ -395,10 +404,12 @@ Cuisine, on the same footing as Louis XVI-period armchairs, Yves Saint-Laurent d
 
 ## Test 103 · Q34 — Laisser respirer la langue française
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Laisser respirer la langue française](../../../static/study/images/ce/1906cb55015e950bb607.webp)
+La langue française n’a pas besoin de se défendre. Elle a surtout besoin de ==se détendre==. Aimons-la et laissons-la flâner, ==adopter des mots d’argot ou étrangers==. Laissons-la respirer et s’inspirer comme elle veut. Avec elle, essayons juste d’être… cool !
+
+En utilisant ce mot, j’imagine déjà l’indignation de ceux qui considèrent l’anglais comme un adversaire. Pour nous, la langue anglaise est peut-être ==une rivale==, mais sûrement ==pas une ennemie==. Elle nous a emprunté nos « rendez-vous », notre « savoir-faire », « déshabillé », « bureau de change », « maître d’hôtel ». Il n’y a ==aucune contradiction== entre, d’une part, encourager la pratique de l’anglais et, d’autre part, adopter une stratégie volontariste en faveur de la francophonie.
 
 **Question 34.** Selon ce journaliste, comment la langue française pourrait-elle évoluer ?
 
@@ -459,10 +470,12 @@ Using that word, I can already imagine the indignation of people who see English
 
 ## Test 103 · Q33 — Peut-on prévoir les effets de la robotisation ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Peut-on prévoir les effets de la robotisation ?](../../../static/study/images/ce/f451cf7b2032c9cae099.webp)
+Chronique
+
+Une étude récente alerte sur les risques que la révolution digitale fait peser sur les emplois : quatre postes sur dix ==risqueraient== d’être robotisés d’ici vingt ans. Trois millions d’emplois ==pourraient== être détruits. ==Qu’en est-il en réalité== ? À n’en pas douter, la révolution numérique a déjà conduit à la suppression de nombreux emplois. ==Mais elle en a créé de nouveaux aussi==. Le paysage de l’emploi sera certainement impacté par une nouvelle génération de machines. ==Cependant==, la vérité est que ==personne ne peut anticiper== l’avenir technologique à l’horizon de dix ou vingt ans et ==encore moins mesurer== ses conséquences sur l’emploi.
 
 **Question 33.** Quelle est la position de l’auteur au sujet de cette étude ?
 
@@ -525,10 +538,14 @@ A recent study warns of the risks the digital revolution poses to jobs: four job
 
 ## Test 103 · Q32 — Les appareils Kippit
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les appareils Kippit](../../../static/study/images/ce/4bd48b00147db10283e4.webp)
+Choqués par les cas des consommateurs piégés par l’obsolescence programmée, les fondateurs de la société Kippit lancent la fabrication d’appareils électroménagers ==technologiquement simples== pour qu’ils soient ==moins polluants et faciles à réparer==.
+
+Les fondateurs ouvrent leur gamme avec un article simple : la bouilloire et veulent ensuite continuer avec le grille-pain multifonction et le lave-linge. Les articles Kippit sont conçus pour être ==complètement démontables==, les plans sont fournis avec de l’aide pour obtenir des pièces de rechange et réparer son appareil si besoin.
+
+Cette entreprise, en plus d’être celle de partisans de l’économie circulaire, a aussi ==une forte conscience sociale==, avec ==des conditions de travail et des salaires corrects== pour ceux qui sont impliqués dans la fabrication.
 
 **Question 32.** Quels sont les engagements pris par l’entreprise Kippit ?
 
@@ -596,10 +613,14 @@ Besides being run by supporters of the circular economy, the company also has a 
 
 ## Test 103 · Q31 — Le tournant de Bois & Cie
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le tournant de Bois & Cie](../../../static/study/images/ce/53761fe95478c41bae45.webp)
+L’association Bois & Cie est pensée ==au départ== comme un atelier de partage de savoir-faire autour du bois. Pendant plus d’une décennie, des passionnés se réunissaient pour fabriquer meubles et autres objets ==en réutilisant des rebuts de bois==.
+
+Il y a quelques années, l’association ==a pris un tournant== : créer ==des habitats démontables== en bois ==pour des publics précaires==. En effet, Bois & Cie accueille des salariés en contrat d’insertion et constate que les difficultés à s’insérer professionnellement et à trouver un toit sont liées.
+
+L’association décide alors de faire de la construction d’habitations ==son cœur d’activité== et lance le projet ==Toits & Cie==.
 
 **Question 31.** Quelle décision cette association a-t-elle prise ?
 
@@ -662,10 +683,12 @@ The association then decided to make building homes its main activity and launch
 
 ## Test 103 · Q30 — Sur les routes d’Europe
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Sur les routes d’Europe](../../../static/study/images/ce/75da46a90f6b6c53828d.webp)
+Parcourir les routes d’Europe l’été, beaucoup de touristes le font ==sans forcément connaître== les règles en vigueur dans chacun des pays. ==Ce qu’il faut savoir==, c’est qu’il existe des différences qui peuvent être notables ==selon les législations==.
+
+==Alors que== la vitesse maximale sur autoroute est de 130 km/h en France, elle n’est que de 120 km/h en Belgique, en Espagne ou au Portugal. ==Quant au== taux d’alcoolémie toléré, ==il varie== de 0,8 g/l en Irlande à zéro en République tchèque.
 
 **Question 30.** Que fait l’auteur de cet article ?
 
@@ -730,10 +753,11 @@ Whereas the motorway speed limit is 130 km/h in France, it’s only 120 km/h in 
 
 ## Test 103 · Q29 — Le bien-être à la rentrée
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le bien-être à la rentrée](../../../static/study/images/ce/380189bec132c2c7f34a.webp)
+Soyez vous-mêmes, ou sinon, devenez-le ! La rentrée de septembre voit s’afficher dans les couloirs du métro parisien et les vitrines des libraires les couvertures de livres de ==développement personnel== et autres ==introductions à la méditation==, destinés à faire passer la pilule du retour au bureau des corps vacanciers.
+Le nouveau film de Cédric Klapisch participe à sa manière à ==cette vague de bien-être== sur fond de grisaille. Vous y verrez défiler votre vie monotone, heureusement suspendue à la promesse d’un grand bonheur croisé in extremis. La référence principale du film reste la psychanalyse. La sérénité est au bout du chemin, avec son secret : ==apprendre à s’aimer== pour aimer quelqu’un d’autre.
 
 **Question 29.** Quelle tendance est dans l’air du temps ?
 
@@ -792,10 +816,14 @@ Cédric Klapisch’s new film contributes in its own way to this wave of well-be
 
 ## Test 103 · Q28 — Quand le cinéma programme du sport et de l’opéra
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quand le cinéma programme du sport et de l’opéra](../../../static/study/images/ce/f6d57f9d59bddd12c266.webp)
+Les distributeurs indépendants ==s’inquiètent== de voir les salles de cinéma offrir ==de plus en plus de séances== au spectacle vivant (opéras, ballets) ou au sport.
+
+Ces distributeurs sont le maillon le plus fragile du paysage cinématographique : ils prennent des risques sur la sortie des films et c’est ==à eux de financer== la majeure partie de ==la numérisation des salles==.
+
+Ils voient donc ==d’un mauvais œil== que l’équipement numérique des grands complexes serve à passer ==autre chose que leurs films==, surtout quand les séances ont lieu ==le week-end==, à l’heure où, pour préserver la salle, le cinéma est interdit d’antenne à la télévision.
 
 **Question 28.** À quel problème sont confrontés les distributeurs indépendants ?
 
@@ -858,10 +886,14 @@ So they take a dim view of multiplexes using digital equipment to show things ot
 
 ## Test 103 · Q27 — André Gorz dans Lettre à G
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![André Gorz dans Lettre à G](../../../static/study/images/ce/994531c913cc215566f6.webp)
+Lettre à G, un documentaire passionnant
+
+Les 4 jeunes réalisateurs de ce documentaire consacré au philosophe-journaliste André Gorz ont décidé de tourner ce film, après avoir découvert sa pensée presque par hasard. Ni pédagogique, ni austère, ==ni alarmiste==, c’est une œuvre qui ouvre l’horizon et arrive à point nommé pour nous rappeler que l’écologie politique peut être ==une renaissance==. Elle propose, en même temps qu’une découverte de cet auteur atypique, une lecture claire de son projet d’==émancipation sociale== à l’heure de l’urgence écologique.
+
+Car ==même si== le contexte actuel est grave, la somme des connaissances psychologiques et scientifiques favorise, ==selon lui==, « ==des possibilités== d’émancipation, de développement et d’enrichissement de la vie ==qui n’ont jamais existé avant== ».
 
 **Question 27.** Dans cet article, qu’apprend-on sur André Gorz ?
 
@@ -924,10 +956,14 @@ Even though the situation today is serious, in his view the sum of our psycholog
 
 ## Test 103 · Q26 — Ludovic défend son métier de charcutier
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ludovic défend son métier de charcutier](../../../static/study/images/ce/163710b43db614dfcf5c.webp)
+Il veut ==réhabiliter== la charcuterie.
+
+Le métier, bien sûr, mais aussi le produit. « ==On s’imagine== un gros bonhomme avec un tablier taché de sang travaillant dans le froid, ==ironise Ludovic==. ==C’est tout le contraire== ! On travaille avec des matières nobles, dans des labos modernes. ==On s’éclate== en cuisinant, on ne s’ennuie jamais. Quand elle est naturelle, la charcuterie est un excellent aliment, les nutritionnistes ==devraient== faire preuve de discernement. »
+
+Autre obsession de ce puriste : la frontière des métiers. « Comment peut-on se prétendre à la fois boucher, charcutier et traiteur ? C’est ==un non-sens== ! »
 
 **Question 26.** Quel message cet homme veut-il transmettre ?
 
@@ -990,10 +1026,16 @@ Another of this purist’s preoccupations is the distinction between trades. “
 
 ## Test 103 · Q25 — Le profit et le bien commun
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le profit et le bien commun](../../../static/study/images/ce/fde456ef7132d56fae12.webp)
+La vision traditionnelle de l’entreprise implique d’avoir ==pour seule finalité== le profit.
+
+Toutefois, le discours change. On parle désormais ==des trois P== : performance du profit, des personnes et de la planète, ce qui constitue certes un progrès et signifie que l’entreprise doit être responsable socialement et environnementalement pour faire du profit. ==Néanmoins==, la finalité reste toujours le profit.
+
+L’entreprise « humaniste » ==inverse ce discours== en s’appuyant sur un regroupement de personnes au service du bien commun. ==Les bénéfices== de l’entreprise qui demeurent nécessaires ==deviennent un moyen== et ==l’objectif, c’est le bien commun==.
+
+Pour l’atteindre, l’entreprise humaniste est construite sur des relations de confiance interpersonnelles, sur des produits et un service de qualité ainsi que sur un impact environnemental faible, voire nul.
 
 **Question 25.** Comment les entreprises humanistes se distinguent-elles des autres entreprises ?
 
@@ -1059,10 +1101,14 @@ To achieve it, a humanist business relies on trust between people, quality produ
 
 ## Test 103 · Q24 — Qui paie pour figurer sur les cartes en ligne ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Qui paie pour figurer sur les cartes en ligne ?](../../../static/study/images/ce/a81d285d8a4ec797a071.webp)
+Localiser un boucher, trouver un hôtel, calculer son itinéraire, observer sa maison par satellite… Les cartes fleurissent sur le web et les internautes y sont accros.
+
+Plus de 13 millions de Français consultent régulièrement des sites de localisation sur Internet. Sans oublier le succès phénoménal des photos-satellite mises en ligne.
+
+Ces services ==gratuits pour les internautes cachent un véritable business==. ==De grandes sociétés rémunèrent les sites== de localisation ==pour être bien placées== sur les cartes. C’est d’autant plus efficace que les utilisateurs ==ne perçoivent pas immédiatement== ces ==liens sponsorisés== comme une publicité, mais comme un service.
 
 **Question 24.** Qu’apprend-on sur les services de localisation sur Internet ?
 
@@ -1126,10 +1172,14 @@ These services are free for internet users, but there’s a real business behind
 
 ## Test 103 · Q23 — Face à la canicule, faut-il climatiser ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Face à la canicule, faut-il climatiser ?](../../../static/study/images/ce/05957d61f550a380e621.webp)
+L’épisode meurtrier de canicule, qui a entraîné la mort d’un si grand nombre de personnes du troisième âge en Europe, a imposé un nouveau défi sanitaire. « ==Une seule solution==, la climatisation », a-t-on entendu à cette occasion.
+
+La revue Durable, chantre du développement durable, ==s’insurge contre cette facilité==.
+
+« Le but ==n’est pas de condamner== la climatisation par principe, notamment dans les hôpitaux et les foyers de personnes âgées, ==mais celle-ci crée des tensions sur le réseau électrique== ; donc, ==avant de l’installer==, il serait bon de considérer d’autres moyens efficaces tels que systèmes de circulation d’eau, appareillage sophistiqué de stores orientables jouant avec la brise et le rayonnement, etc. »
 
 **Question 23.** Que reproche la revue Durable à la climatisation ?
 
@@ -1192,10 +1242,14 @@ Durable, a magazine that champions sustainable development, objects to this easy
 
 ## Test 103 · Q22 — Peindre à partir d’un souvenir
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Peindre à partir d’un souvenir](../../../static/study/images/ce/7c9a0a967b6cf68b44e6.webp)
+En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : ==coiffés d’un casque spécial==, ==les participants doivent se remémorer une histoire personnelle== durant trente à soixante secondes.
+
+Des données ressortent alors sous forme d’algorithmes et ==sont analysées== par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur.
+
+Ainsi, des peintures virtuelles sont créées à partir ==des émotions de chacun==. Et comme chaque histoire est unique, chaque œuvre l’est aussi !
 
 **Question 22.** Quel est le rôle des participants à cette expérience ?
 
@@ -1257,10 +1311,14 @@ In this way, virtual paintings are created from each person’s emotions. And si
 
 ## Test 103 · Q21 — Du roquefort autour du monde
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Du roquefort autour du monde](../../../static/study/images/ce/402eae77d67c7aa9868b.webp)
+Mathieu Lagouanère et Élodie Calas, deux journalistes, ont fait un tour du monde avec une idée originale : ==provoquer des rencontres en faisant goûter== le roquefort, un fromage traditionnel fabriqué dans leur région.
+
+« Le roquefort était ==simplement un moyen== de ==faire connaissance avec les habitants==. Ses principales caractéristiques, les taches de moisissure et l’odeur, ==peuvent faire réagir== », explique Mathieu.
+
+La société Roquefort leur a fourni les fromages. Ils ont raconté leurs aventures dans un blog de voyage.
 
 **Question 21.** Quel était l’objectif de Mathieu et Élodie ?
 
@@ -1323,10 +1381,14 @@ The Roquefort company supplied them with the cheese. They wrote about their adve
 
 ## Test 103 · Q20 — Une comédie sur la crise des éleveurs
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une comédie sur la crise des éleveurs](../../../static/study/images/ce/95e33bcd6a4aebc850cd.webp)
+Il y a quelque chose de rare dans « Normandie nue » : ce film est ==résolument léger, tout en ayant du fond==.
+
+À travers une histoire qui sert de fil conducteur ==cocasse et insolite== — celle d’un artiste américain qui veut photographier des paysans dévêtus —, « Normandie nue » aborde ==la crise des éleveurs== avec beaucoup d’humanité, notamment grâce au maire du village qui voit dans la venue du photographe l’occasion de faire valoir sa cause aux yeux de la planète.
+
+Parfois un peu maladroite, cette comédie amuse ==en caricaturant gentiment== les médias, les artistes et les bobos parisiens en mal de verdure.
 
 **Question 20.** Quelle est l’opinion du journaliste sur le film « Normandie nue » ?
 
@@ -1389,10 +1451,12 @@ A little clumsy at times, this comedy gets laughs by gently poking fun at the me
 
 ## Test 103 · Q19 — Le numérique, la mémoire et l’attention
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le numérique, la mémoire et l’attention](../../../static/study/images/ce/79f6d236341443b1a59c.webp)
+Les recherches sur le cerveau et le numérique n’en sont qu’à leurs débuts. Si le cerveau ==reste génétiquement constant==, il ==s’adapte culturellement== aux innovations de l’époque. Ainsi, depuis que nous utilisons les objets connectés, ==notre rapport à la mémoire a changé==.
+
+Quant à la concentration, trois facteurs perturbent son fonctionnement : le fait de tenter de faire ==plusieurs tâches à la fois==, celui d’être bombardé d’informations, et enfin celui d’être ==interrompu fréquemment== par des notifications. ==Par conséquent==, les apprentissages, l’assimilation des informations et la capacité d’enchaîner les tâches ==s’en trouvent ralentis==.
 
 **Question 19.** Qu’explique ce texte au sujet des outils numériques ?
 
@@ -1453,10 +1517,16 @@ Three factors disrupt concentration: trying to do several tasks at once, being b
 
 ## Test 103 · Q18 — Écrire pour être lu dès le primaire
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Écrire pour être lu dès le primaire](../../../static/study/images/ce/58b400a19d120d7d849a.webp)
+PÉDAGOGIE
+
+Twitter dès l’école primaire, pour donner le goût d’écrire, de lire et de l’orthographe. Un instituteur raconte :
+
+« J’utilise Twitter dans ma classe depuis un an. Les productions d’élèves sont de plus en plus intéressantes. Grâce à Twitter, je peux approfondir les notions ==de façon concrète==.
+
+Les activités scolaires paraissent artificielles, hors contexte voire ==dénuées de sens==. Pourquoi essayer de maîtriser l’écriture ? Les enfants n’y songent même pas car leurs travaux sont ==cantonnés à des cahiers==, eux-mêmes enfermés dans des casiers ou des cartables. Ils n’ont pas l’occasion de ==partager leurs productions==, de les confronter, d’==argumenter leurs choix==. »
 
 **Question 18.** D’après cet article, qu’apporte l’utilisation de Twitter aux élèves ?
 
@@ -1521,10 +1591,18 @@ School activities seem artificial, out of context and even meaningless. Why try 
 
 ## Test 103 · Q17 — Un don de sang devant la mairie
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Un don de sang devant la mairie](../../../static/study/images/ce/6eb2b8391fc460adf31c.webp)
+Sauvez des vies
+
+Tous les samedis pendant l’été, vous pouvez ==donner votre sang pour les malades et les blessés==.
+
+Où ?
+
+Dans un camion spécialisé garé devant la mairie.
+
+Nous avons besoin de vous !
 
 **Question 17.** Que propose cette annonce ?
 
@@ -1590,10 +1668,12 @@ We need you!
 
 ## Test 103 · Q16 — Nantes, une ville pleine d’idées
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Nantes, une ville pleine d’idées](../../../static/study/images/ce/7223882bf2063e0d6212.webp)
+La ville de Nantes a de quoi séduire ==grâce à son dynamisme culturel==. ==Son renouveau==, débuté il y a plus de deux décennies, est exceptionnel. Elle a retrouvé ==le goût du risque==, un grain de folie et un peu de naïveté.
+
+Nantes, la bourgeoise cité des ducs de Bretagne, est ==une vraie boîte à idées==, ==toujours en quête de nouvelles manières== de conjuguer le « vivre ensemble ». Pas étonnant qu’elle connaisse une des plus fortes croissances des métropoles de France.
 
 **Question 16.** Qu’est-ce qui attire les gens à Nantes ?
 
@@ -1653,10 +1733,14 @@ Nantes, the bourgeois city of the dukes of Brittany, is a real treasure trove of
 
 ## Test 103 · Q15 — Quitter Paris pour la campagne
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quitter Paris pour la campagne](../../../static/study/images/ce/afd67ca0a50b439fe66d.webp)
+Et si on partait vivre à la campagne ?
+
+Beaucoup d’habitants de la ville ==rêvent d’une maison==, d’==un jardin potager==. Et justement, de plus en plus de régions et de villes s’organisent pour attirer ces candidats et leur famille au départ. Un salon est organisé sur cette question aujourd’hui à Paris. Selon un sondage, ==30 %== des habitants de l’agglomération parisienne ==seraient prêts à partir==. ==S’ils pouvaient pratiquer une activité professionnelle qui leur plaît==, ==ils partiraient sans hésiter==.
+
+D’après www.franceinfo.fr
 
 **Question 15.** Selon cet article, à quelle condition les gens quitteraient la ville ?
 
@@ -1718,10 +1802,12 @@ Adapted from www.franceinfo.fr
 
 ## Test 103 · Q14 — Une soirée autour du livre de jeunesse
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une soirée autour du livre de jeunesse](../../../static/study/images/ce/c084e5eba5ea91899d88.webp)
+Lundi prochain, en France, ==les librairies== organisent une soirée du livre de jeunesse.
+
+==Au programme==, des activités pour enfants et ==des dégustations de desserts==. On pourra aussi ==voir sur grand écran les princes et princesses== du cinéma.
 
 **Question 14.** Que pourra-t-on faire aux soirées du livre de jeunesse ?
 
@@ -1781,10 +1867,14 @@ The programme includes activities for children and dessert tastings. Visitors wi
 
 ## Test 103 · Q13 — Des photos de l’Europe au quotidien
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Des photos de l’Europe au quotidien](../../../static/study/images/ce/85158473b8dbccd27aa0.webp)
+==Vous mangez italien==, dansez le flamenco ou ==apprenez le suédois== ?
+
+==Partagez vos images== qui montrent que ==l’Europe fait partie de votre vie==. ==Participez au concours== « Fenêtres sur l’Europe ». ==À gagner== : un séjour à Bruxelles ou un atelier cuisine.
+
+D’après cotesdarmor.fr
 
 **Question 13.** Que propose ce concours ?
 
@@ -1846,10 +1936,10 @@ Adapted from cotesdarmor.fr
 
 ## Test 103 · Q12 — Un tournage à Limoges
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un tournage à Limoges](../../../static/study/images/ce/08b1bf3e9e78be9c866d.webp)
+Nous cherchons ==des acteurs sportifs entre 18 et 45 ans==. Expérience comme ==chanteur et danseur== souhaitée. ==Le tournage== se fera ==à Limoges==. Si vous êtes intéressé(e), ==envoyez votre CV== à casting@art.com.
 
 **Question 12.** Quelle activité est proposée dans cette annonce ?
 
@@ -1907,10 +1997,16 @@ We’re looking for athletic actors aged eighteen to forty-five. Experience as a
 
 ## Test 103 · Q11 — Lyon à travers l’objectif
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Lyon à travers l’objectif](../../../static/study/images/ce/dcfc77abc45813542b37.webp)
+Fini les souvenirs de voyages trop flous. Pour s’entraîner, direction Lyon pour un week-end. Sur place, une jeune agence spécialisée vous propose ==un stage== pour ==découvrir la ville autrement==.
+
+L’objectif : sur une journée, ==travailler la photographie== et découvrir ==en même temps avec un guide== les monuments historiques de la ville.
+
+Vous profitez toute la journée des conseils d’un professionnel qui vous montre les endroits secrets de Lyon. Il vous explique comment utiliser ==la lumière naturelle==.
+
+Inspiré de www.directmatin.fr
 
 **Question 11.** Que propose cette agence ?
 
@@ -1975,10 +2071,16 @@ Based on www.directmatin.fr
 
 ## Test 103 · Q10 — Un mot du bureau de Mme Rico
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un mot du bureau de Mme Rico](../../../static/study/images/ce/86b94314e2fcfaae6199.webp)
+==Lundi 20 juin==
+
+Mme Rico sera ==absente de son bureau== exceptionnellement ==aujourd’hui, lundi==.
+
+Pour avoir un rendez-vous, vous pourrez ==la contacter demain à partir de 14 heures==.
+
+Merci de votre compréhension.
 
 **Question 10.** Quand peut-on contacter Mme Rico ?
 
@@ -2043,10 +2145,14 @@ Thank you for your understanding.
 
 ## Test 103 · Q9 — Un message d’Anne et Patrick
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un message d’Anne et Patrick](../../../static/study/images/ce/93a2c4b5d3464ff6e852.webp)
+Nous célébrons ==nos 40 ans ce soir== : nous essaierons de ne pas mettre ==la musique trop fort==, ==sinon== n’hésitez pas et ==venez nous voir== ! ==Les invités partiront== vers 2 h du matin.
+
+Merci.
+
+Anne et Patrick.
 
 **Question 9.** Pour quelle raison Anne et Patrick ont-ils écrit ce message ?
 
@@ -2081,7 +2187,7 @@ Anne and Patrick.
 
 **B.** The note is about a birthday celebration. It never asks residents to gather to discuss the building.
 
-**C.** The hosts promise to keep the volume down, invite complaints if necessary and say when the guests will leave. **Those details give neighbours advance warning of possible noise and how long it might last.**
+**C.** *Nos 40 ans ce soir* tells the neighbours a party is coming. The hosts mention the music and when guests will leave so people know how long any noise might last. **They’re warning the neighbours about the party in advance.**
 
 **D.** The concern is how loudly to play music, not who will perform it. No musicians are being recruited.
 
@@ -2108,10 +2214,12 @@ Anne and Patrick.
 
 ## Test 103 · Q8 — Des colis avant les fêtes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Des colis avant les fêtes](../../../static/study/images/ce/5c798575fc3fd3a0d480.webp)
+Noël approche !
+Pour que ==vos colis== arrivent avant les fêtes, nous vous proposons de ==les transporter en mode express==.
+Renseignez-vous auprès de nos conseillers ou rendez-vous directement au guichet.
 
 **Question 8.** À quoi sert ce service ?
 
@@ -2168,10 +2276,10 @@ To make sure your parcels arrive before the holidays, we offer express delivery.
 
 ## Test 103 · Q7 — Anne présente Amina
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Anne présente Amina](../../../static/study/images/ce/f93d7f3f1d30d83a92d4.webp)
+Anne, ==gérante== d’Amina, ==nouvelle boutique spécialisée dans la décoration==, ==vous attend== pour vous proposer de nombreux produits et livres spécialisés.
 
 **Question 7.** De quoi parle l’annonce ?
 
@@ -2229,10 +2337,12 @@ Anne, the manager of Amina, a new home décor shop, looks forward to showing you
 
 ## Test 103 · Q6 — Un avis d’examen
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Un avis d’examen](../../../static/study/images/ce/66b8af8b39bd5319241f.webp)
+Examen de biologie
+
+…… ==juin== à ==15 h 30== en ==salle 454==.
 
 **Question 6.** Quelle information manque au sujet de cet examen ?
 
@@ -2291,10 +2401,17 @@ Biology exam
 
 ## Test 103 · Q5 — Une nouveauté dans la ville
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Une nouveauté dans la ville](../../../static/study/images/ce/1bf80e88e273aad170f7.webp)
+Nouveau !
+
+==Samedi prochain==, ==ouverture== dans notre ville d’==une médiathèque== !
+
+Cet espace propose ==des livres et des jeux de société== pour toute la famille et pour tous les âges !
+
+==Inscription gratuite== sur le site Internet
+www.culturepourlafamille.com
 
 **Question 5.** Quel est le but de ce message ?
 
@@ -2363,10 +2480,17 @@ www.culturepourlafamille.com
 
 ## Test 103 · Q4 — L’agence La Cabane
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![L’agence La Cabane](../../../static/study/images/ce/73a0d60942a2c5082400.webp)
+Vous adorez voyager, mais vous n’aimez pas ==tout prévoir== ?
+
+La Cabane organise vos vacances !
+
+Dites-nous ==quelle destination vous intéresse== et ==nous organiserons le voyage pour vous== : billets d’avion ou de train, hôtels, ==visites guidées==, etc.
+
+Pour plus d’informations, contactez-nous sur :
+www.lacabane.fr
 
 **Question 4.** Quelle est la spécialité de cette agence ?
 
@@ -2435,10 +2559,14 @@ www.lacabane.fr
 
 ## Test 103 · Q3 — Des nouvelles de Linge.54
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Des nouvelles de Linge.54](../../../static/study/images/ce/83b8226550adf546de8e.webp)
+==Depuis lundi==, ==le centre-ville== de Nancy a retrouvé la laverie automatique Linge.54, ==avec plus de machines à laver== pour le confort de ses usagers.
+
+Elle est ==toujours ouverte== du mardi au dimanche de 7 h à 21 h.
+
+Le paiement se fait ==par carte==.
 
 **Question 3.** Que se passe-t-il à la laverie Linge.54 ?
 
@@ -2504,10 +2632,12 @@ Payment is by card.
 
 ## Test 103 · Q2 — La petite annonce d’Anne
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![La petite annonce d’Anne](../../../static/study/images/ce/fc1667f02a4facd16fc1.webp)
+==Perdu chat noir==, 3 mois, pattes blanches.
+
+==Appeler Anne== au 04 20 48 54 99.
 
 **Question 2.** Que dit la petite annonce ?
 
@@ -2571,10 +2701,16 @@ Call Anne on 04 20 48 54 99.
 
 ## Test 103 · Q1 — Le dîner de fin d’année
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Le dîner de fin d’année](../../../static/study/images/ce/f8728dc3f735caa65852.webp)
+==Comme chaque année==, ==votre entreprise== vous invite au dîner de fin d’année.
+
+==Pour toute l’équipe==, c’est l’occasion de passer ensemble un moment agréable !
+
+Au programme : repas dans ==un restaurant== de la région avec une animation karaoké, ==dès 21 heures==.
+
+Venez nombreux !
 
 **Question 1.** Qu’est-ce qui est organisé ?
 

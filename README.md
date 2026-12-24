@@ -556,7 +556,7 @@ are hidden by default. In the account menu, the administrator can select
 **Publier les tests Custom** or **Masquer les tests Custom** for both modes.
 Content imports preserve that choice.
 
-CE Tests 1–40 and 101–104 contain 39 reading cards each. Tests 101–104 use
+CE Tests 1–40 and 101–104 contain 39 reading passages each. Tests 101–104 use
 Séries 41–44 respectively. To add another test, create a
 notebook like `ce/test_01.md` under `study/content/comprehension/`
 and register its basename in `tests.json` with `mode: "ecrite"`, a stable slug
@@ -564,30 +564,32 @@ such as `ce-test-1`, its catalogue number, `expected_question_count` (normally
 39) and `is_published`. Keep the source Série number in the notebook header.
 
 - Write one Quick review row per question with the topic, French clues and a tip.
-- Order sections from Q39 down to Q1. In the French disclosure, put
-  `![Document title](../../../static/study/images/ce/<id>.webp)` before
-  `**Question 39.** …`. Use a redesigned card, not a screenshot or a French
-  transcription. Identical cards can share a file. Give changed cards new
-  filenames and retain published files for saved attempts.
+- Order sections from Q39 down to Q1. Use `<details lang="fr" markdown="1" data-layout="notice">`
+  for the French disclosure. Choose `article`, `book`, `letter`, `message`,
+  `notice`, `poster`, `ticket` or `menu` to suit the document. Put the original
+  French text, with its line and paragraph breaks, before `**Question 39.** …`.
+- Mark all phrases needed to justify the answer with paired `==` markers,
+  including any negation, condition or comparison that changes the meaning.
+  For example, `==Dès mardi==, la bibliothèque ouvrira à midi.` answers
+  “When do the hours change?” Highlight only what the text supports.
+  The reader shows the highlights in corrections and results, not during the test.
 - Follow with the English translation and numbered prompt, bilingual choices
   A–D, one answer and four explanations. Keep the answer and rationale specific
   to the test and question, even when the same document appears elsewhere.
-  The keyed explanation stands on its own. Italicize French quotes in all four
-  explanations and bold the decisive English reasoning, for example:
+  The keyed explanation stands on its own: explain the French clue in plain
+  English and show why it leads to that choice. Italicize French quotes in all
+  four explanations and bold the decisive English reasoning, for example:
   *“Faites connaissance avec des gens du monde entier”* directly invites
   participants to **meet people from other countries**.
-- Optional `test_NN.evidence.json` entries map question numbers to the exact
-  `card` filename, `answer` letter, image `height` and `rects` (x, y, width,
-  height in pixels on the 1320-pixel-wide card). Mark supporting phrases only;
-  omit ambiguous or unsupported evidence. Recheck coordinates when a card or
-  key changes. Highlights appear only in corrections and results.
 - Finish each section with **Vocabulary & useful expressions** and **Reading
   strategies**. Mark gaps and explain ambiguous choices without filling in
   missing words. Keep private answer summaries and editorial notes out of the
   published notebook.
 
 CE shares CO’s test tables, question navigation, history and corrections.
-The reading card and French prompt replace the player. Choose an answer or
+The selectable French passage and prompt replace the player. Click the passage
+or its magnifier to enlarge or reduce it in place. Keep published image files
+for earlier saved attempts that still refer to them. Choose an answer or
 use **Voir la réponse** (no credit) to see the English translation and notes.
 Practice runs in ascending order and keeps each attempt’s original corrections.
 Quick review is unscored. Batches hold five tests and appear as tests become

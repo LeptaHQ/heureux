@@ -10,7 +10,7 @@
 
   var nav = document.querySelector("header.nav");
   var interactive = "a, button, input, select, textarea, label, summary, nav, .nav, .co-position--exam, [contenteditable], " +
-    "[role='button'], [role='dialog'], [role='toolbar'], [data-eo3-player], [data-narrator], .user-highlight";
+    "[role='button'], [role='dialog'], [role='toolbar'], [data-eo3-player], [data-narrator], .user-highlight, .ce-reading-card";
   var overlay = "dialog[open], [data-nav-more][open], [data-eo3-speed-toggle][aria-expanded='true'], " +
     "[data-selection-translate]:not(.hidden), [data-translation-panel]:not(.hidden), [data-note-panel]:not(.hidden)";
   var tap = null;
@@ -66,6 +66,17 @@
   });
 
   if (listening || library) {
+    main.addEventListener("click", function (event) {
+      var target = event.target.closest(".ce-zoom, .ce-reading-card");
+      if (!target) return;
+      event.preventDefault();
+      if (!target.matches(".ce-zoom") && !window.getSelection().isCollapsed) return;
+      var button = target.closest(".ce-document").querySelector(".ce-zoom") || target;
+      var enlarged = button.getAttribute("aria-pressed") === "true";
+      button.setAttribute("aria-pressed", String(!enlarged));
+      button.title = enlarged ? "Agrandir le document" : "Réduire le document";
+    });
+
     var session = library || listening.querySelector(".co-session");
     if (session) {
       // The player can change when a recording is prepared or a download is opened.

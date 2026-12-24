@@ -61,10 +61,12 @@ Try guiding a visitor through Q33, Q36 and Q39. Where are the artists showing th
 
 ## Test 28 · Q39 — Paul Éluard vu par de jeunes cinéastes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Paul Éluard vu par de jeunes cinéastes](../../../static/study/images/ce/10e4e6dd1594f85bd1f7.webp)
+==Treize jeunes cinéastes==, achevant leur formation dans les plus prestigieuses écoles d’animation, ont planché sur ==quelques vers de Paul Éluard==, livrant ==leur vision originale== de son univers poétique.
+
+S’inscrivant ==dans la suite des programmes== de courts-métrages dédiés à Prévert et Apollinaire, ce nouveau florilège de la série « En sortant de l’école » ==met en lumière l’œuvre== d’un « apparenté surréaliste » dont ==la notoriété est souvent==, hélas, ==réduite au seul== – et incontournable – poème « ==Liberté== »… Sa délicatesse, en amour comme en fantaisie, s’avère un combustible merveilleux pour de jeunes cinéastes.
 
 **Question 39.** Selon cette critique, quel est l’apport de ce dernier ensemble de courts-métrages ?
 
@@ -130,10 +132,16 @@ Following programmes of short films devoted to Prévert and Apollinaire, this ne
 
 ## Test 28 · Q38 — Les nouvelles du monde sur notre téléphone
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les nouvelles du monde sur notre téléphone](../../../static/study/images/ce/8c39c6f435eb479da71f.webp)
+Une époque inimaginable pour un enfant d’aujourd’hui : ce temps où les parents n’avaient pas Internet et leur progéniture, pas de portable. Les parents les plus au fait s’informaient sur le monde ==une, voire deux fois par jour==.
+
+==Maintenant== nous savons qu’il va mal tout le temps. ==Chaque seconde==, une mauvaise nouvelle tombe ==de l’autre bout du globe== dans notre smartphone.
+
+En quelques années, nous avons basculé dans un nouveau monde. Plus grand, immense même, tissé de rencontres improbables et d’opportunités fabuleuses, ==mais aussi== surpeuplé de contrées hostiles et de tribus numériques agressives.
+
+Notre nouvelle vie est absolument excitante, vertigineuse même. Mais, justement, il tient à nous de ==dompter ce vertige==.
 
 **Question 38.** Que constate ce journaliste ?
 
@@ -200,10 +208,14 @@ Our new life is tremendously exciting, dizzyingly so. But that’s precisely why
 
 ## Test 28 · Q37 — Les motivations des compagnies minières
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les motivations des compagnies minières](../../../static/study/images/ce/425adb0df9a9c25b8504.webp)
+Suite à un accident chimique sur un site minier, les pouvoirs publics ont décidé d’obliger les sociétés minières à financer des programmes de recherche et à replanter les surfaces exploitées. Et de fait, les compagnies minières ==jouent très bien le jeu==.
+
+Comme ==il serait bien naïf== de penser que leurs dirigeants soient tout à coup ==devenus philanthropes==, il faut chercher la raison de cet intérêt ailleurs. Il se trouve qu’un scientifique, Anthony Van der Hent, ==a prouvé== que des « super-plants » avaient la faculté d’extraire du sol des métaux économiquement exploitables.
+
+C’est donc la possibilité d’allier la régénération de sites industriels à des assurances ==de gains financiers supplémentaires qui motive== tant les industriels.
 
 **Question 37.** Sur quel point porte le scepticisme du journaliste ?
 
@@ -267,10 +279,14 @@ So what makes these companies so keen is the prospect of combining the restorati
 
 ## Test 28 · Q36 — Les visages peints par Cézanne
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les visages peints par Cézanne](../../../static/study/images/ce/7e8eef6de46824f8f126.webp)
+On connaît Cézanne ==surtout pour ses paysages==, mais le Musée d’Orsay montre, pour la première fois, ==une partie méconnue== de l’œuvre de l’artiste. On y croisera ainsi ==le visage de son épouse==, seul motif autant étudié par le peintre que la montagne Sainte-Victoire.
+
+Au fil des versions, Hortense Fiquet devient l’objet d’une recherche plastique, de mise en scène et de ==géométrisation des formes==. Mais Cézanne peut aussi avoir ==le pinceau cruel==. Dès ses débuts, les figures de son père et de sa mère sont tourmentées. Lui-même ==se représente== à 27 ans, patibulaire, et le regard injecté de sang.
+
+À la fin de sa vie, Cézanne choisit des anonymes du monde rural. Ses tableaux ne sont alors qu’une autre forme de paysage.
 
 **Question 36.** Que souligne cette exposition sur Paul Cézanne ?
 
@@ -337,10 +353,14 @@ Towards the end of his life, Cézanne chooses unnamed people from the countrysid
 
 ## Test 28 · Q35 — Quelle place pour la beauté dans le discours écologique ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quelle place pour la beauté dans le discours écologique ?](../../../static/study/images/ce/8ca55d77db3ebea91358.webp)
+Le discours écologique actuel est ==très factuel==, « ==pratico-pratique== », comme si on n’osait pas parler de cette beauté dont nous avons pourtant besoin pour nous épanouir. C’est peut-être l’une des raisons pour lesquelles l’écologie politique ne rallie pas tant que ça.
+
+Si on n’est pas sensible à la terre, aux végétaux, on devient un technicien de l’écologie, on emploie ==un langage neutre et rassurant==, fait d’« environnement » et de « développement durable ».
+
+==Mais il faut pouvoir parler== de la beauté spécifique de la nature qui nous enchante, ==qui nous fait vibrer==. Nous avons besoin de nous nourrir de sa splendeur, de son mystère, et ==pas seulement de ses aspects matériels==, pratiques, biologiques.
 
 **Question 35.** Selon l’intervenant, qu’est-ce qui caractérise le discours écologique actuel ?
 
@@ -405,10 +425,10 @@ But we need to be able to talk about the particular beauty of nature that enchan
 
 ## Test 28 · Q34 — Une guide pleine de verve dans les Alpes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une guide pleine de verve dans les Alpes](../../../static/study/images/ce/a78930c609732374cf4d.webp)
+Je ne connais pas son prénom, mais il y a, ==dans les Alpes==, une personne à la verve savoureuse. Elle émaille la visite des ==gravures rupestres==, dont les plus anciennes datent du Néolithique, de remises en perspective sur les prémices préhistoriques du capitalisme et de la domination masculine. Elle chantera peut-être, à condition que vous ne l’applaudissiez pas, pour vous permettre de ressentir ==l’acoustique d’un cirque rocheux==. Elle vous proposera aussi de vous allonger et de fermer les yeux pour percevoir ==les vibrations du sol==, riche en uranium. Bref, elle guidera les êtres minuscules que vous êtes à travers ==les plis grandioses de l’écorce terrestre==.
 
 **Question 34.** Où exerce la personne décrite ?
 
@@ -441,7 +461,7 @@ I don’t know her first name, but there’s someone in the Alps with a wonderfu
 
 **C.** The Neolithic engravings make a museum tempting. But the group also hears the acoustics of a rocky hollow and moves through the landscape itself.
 
-**D.** The Alpine setting, rock formations and ground beneath the visitors all point outdoors. **A nature park best fits a tour through the landscape itself**, even though the text doesn’t name a park.
+**D.** *Dans les Alpes* places the group in the mountains. Visitors listen to echoes in *un cirque rocheux* and feel the ground vibrate. **A nature park best fits a tour through the landscape itself**, although the text doesn’t name a park.
 
 </details>
 
@@ -467,10 +487,12 @@ I don’t know her first name, but there’s someone in the Alps with a wonderfu
 
 ## Test 28 · Q33 — Des artistes dans l’ancien hôpital du Mans
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des artistes dans l’ancien hôpital du Mans](../../../static/study/images/ce/ab6c85b2c9d4ab10d390.webp)
+C’est un joli coup de peinture… ==avant fermeture== !
+
+Le vieil hôpital psychiatrique du Mans, construit en 1828 est classé aux Monuments historiques depuis 2004, a vu l’arrivée de drôles de troupes. Promis à la destruction et à la rénovation, le bâtiment a été ==investi par des artistes==. L’occasion était belle pour le collectif associatif « Espace provisoire » d’envahir les salles et de leur redonner une seconde vie. Plus de 1 000 m² ont été occupés par une soixantaine d’artistes : musiciens, peintres, sculpteurs, photographes…, tous prêts à ==accueillir des visiteurs==, des curieux. L’objectif, non avoué, est de prouver que ==la culture est à sa place partout==.
 
 **Question 33.** Que cherche à faire le collectif « Espace provisoire » ?
 
@@ -534,10 +556,14 @@ The old psychiatric hospital in Le Mans, built in 1828 and listed as a historic 
 
 ## Test 28 · Q32 — Les parents face aux jeux vidéo de leurs enfants
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les parents face aux jeux vidéo de leurs enfants](../../../static/study/images/ce/188ea80a7d4902d5c5c0.webp)
+Au début de l’adolescence, vers 11-12 ans, les enfants aspirent à l’autonomie. C’est à cette période que les écrans jouent un rôle important au niveau de leur intégration sociale mais aussi que ==les risques d’excès== se profilent.
+
+« Les parents doivent abandonner leur position de prescription et passer à ==une position d’accompagnement==. » Le docteur Huerre leur recommande donc d’explorer ==avec leur enfant== les jeux qui l’intéressent et la manière qu’il a de circuler sur la toile, ==afin de faciliter les échanges==.
+
+« Au lieu d’avoir peur des jeux vidéo, demandez-lui ==de vous les montrer== et n’hésitez pas à ==jouer avec lui==. Certains procurent un réel plaisir visuel et esthétique », conseille-t-il.
 
 **Question 32.** Que préconise le médecin aux parents ?
 
@@ -603,10 +629,14 @@ At the start of adolescence, around the age of 11 or 12, children long for indep
 
 ## Test 28 · Q31 — Ce qui a fait le succès de Paul Bocuse
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce qui a fait le succès de Paul Bocuse](../../../static/study/images/ce/610b94b95bdc58dd81d8.webp)
+Paul Bocuse ==n’était pas le plus créatif== ni le meilleur technicien de cette génération de chefs d’exception qui a vu éclore des cuisiniers de renommée internationale. Mais il avait une vision, ==du culot== et ==un véritable talent de meneur==.
+
+Histoire de donner une stature plus imposante aux cuisiniers, il a lancé la mode de la fameuse veste blanche « grand chef », avec le nom brodé sur la poitrine et le port de la toque démesurée qui évoque la coiffe des pharaons.
+
+Dès ses débuts, ==sa personnalité== et son sens de la formule ==ont fait mouche== auprès de la presse, qui a publié de nombreux portraits flatteurs, ==faisant affluer les clients== dans son restaurant.
 
 **Question 31.** D’après ce journaliste, quelle a été la clé du succès de Paul Bocuse ?
 
@@ -672,10 +702,14 @@ From the very beginning, his personality and his way with words were a hit with 
 
 ## Test 28 · Q30 — Une classe adaptée aux troubles du langage
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une classe adaptée aux troubles du langage](../../../static/study/images/ce/facd578dd8d21ea88b1c.webp)
+Ils sont dix et ils sont « dys ». Comme dyslexiques, dysphasiques… Âgés de 11 à 13 ans, ces enfants souffrant de troubles du langage sont accueillis depuis la rentrée au collège Petite-Lande dans ==une classe intégrée==, entourés d’==une équipe de professionnels==.
+
+« Les enfants ==ne suivent pas une formation classique==, mais, ==durant quatre ans==, ils vont donc acquérir les bases scolaires, de l’autonomie au quotidien, et choisir une orientation professionnelle grâce à des stages en entreprise. »
+
+Au sein du collège, ils peuvent fréquenter des jeunes de leur âge, participer à ==certaines activités== et projets en commun (cours de sport, sorties…).
 
 **Question 30.** Que peuvent faire ces jeunes grâce à ce projet ?
 
@@ -712,7 +746,7 @@ At the school they can mix with young people their own age and share in some act
 
 **C.** *Depuis la rentrée au collège Petite-Lande* places them at the school already. Their placements help prepare for a future career, not for admission to this school.
 
-**D.** A team of professionals works with the group on a programme different from the usual one. **The pupils receive support tailored to their needs while attending school with their peers.**
+**D.** The pupils *ne suivent pas une formation classique*, so their programme differs from the standard one. *Une équipe de professionnels* works with them in the school. **They receive specialized support while learning alongside their peers.**
 
 </details>
 
@@ -739,10 +773,14 @@ At the school they can mix with young people their own age and share in some act
 
 ## Test 28 · Q29 — Avant de fermer les centrales
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Avant de fermer les centrales](../../../static/study/images/ce/07570fb73814173e9cb0.webp)
+L’abandon de l’énergie nucléaire ne peut s’entreprendre sur la base de motivations uniquement idéologiques et politiques. La question de la substitution des énergies ==doit être posée préalablement== et particulièrement pour la filière bois.
+
+Cette dernière, ==à condition d’y être préparée==, a vraisemblablement les moyens d’assurer ==une partie importante== de la transition énergétique au moment de l’arrêt progressif des centrales nucléaires.
+
+==Dans le cas contraire==, la sortie du nucléaire pourrait s’apparenter, contrairement à l’idée communément admise, à un mal pour un mal.
 
 **Question 29.** Quelle est l’idée développée par l’auteur ?
 
@@ -808,10 +846,12 @@ Otherwise, contrary to popular belief, moving away from nuclear power could amou
 
 ## Test 28 · Q28 — Les bonbons et les choix des consommateurs
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les bonbons et les choix des consommateurs](../../../static/study/images/ce/59b03f5d812b92ec4fce.webp)
+Avez-vous déjà observé des familles en train de remplir des sachets de bonbons sur un stand de confiserie ? Un chercheur américain a montré qu’elles en achètent plus quand les bonbons sont ==de couleurs différentes==.
+
+De nombreuses observations similaires prouvent que les entreprises agroalimentaires ==connaissent nos comportements== et la manière dont nous prenons certaines de nos décisions. Par exemple, ==elles exploitent notre préférence innée pour le sucre==, à tous les âges. Elles savent que l’éducation nutritionnelle des enfants et des jeunes est défaillante dans certaines familles et ==en profitent==.
 
 **Question 28.** Que dénonce l’auteur de cet article ?
 
@@ -875,10 +915,14 @@ Many similar observations show that food companies know how we behave and how we
 
 ## Test 28 · Q27 — La Renaissance en hiver
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La Renaissance en hiver](../../../static/study/images/ce/c114d77a3dd129e68b65.webp)
+Renaissance : un mot porteur de sens à de nombreux égards
+
+Historiquement, elle symbolise le passage vers une ère nouvelle, créatrice, effervescente. ==Un retour aux sources== et des artistes humanistes nourris par l’idée de temps nouveaux faits d’espoir et de confiance en l’homme. Ces multiples lectures ont été source d’inspiration pour ==la nouvelle collection==. C’est aussi l’énergie nouvelle, un regain de vitalité.
+
+Avec ==une ligne plus urbaine==, hommes et femmes trouveront dans ==des coupes près du corps== aux ==couleurs toniques des tenues== à leurs mesures pour ==affronter l’hiver== avec sourire et imagination.
 
 **Question 27.** D’où est tiré ce texte ?
 
@@ -941,10 +985,12 @@ With a more urban look, this line offers men and women close-fitting cuts and li
 
 ## Test 28 · Q26 — Les algues dans l’assiette
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les algues dans l’assiette](../../../static/study/images/ce/2e50ea368da0c394ecc7.webp)
+==Longtemps délaissées==, les algues semblent ==peu à peu== séduire les consommateurs
+
+En raison de leur confusion avec les algues vertes qui polluent le littoral, ces légumes de mer sont parfois mal considérés. Pourtant, si les algues ne font pas encore partie de notre univers culturel alimentaire, ==leur consommation est en progression==. « Les Occidentaux sont-ils prêts à en faire un produit courant ? » questionne le docteur Arnaud Cocaul. Pas sûr. « Malgré leurs bienfaits nutritionnels, leur consommation ==restera sans doute limitée== », estime ce nutritionniste.
 
 **Question 26.** Quelle place occupent les algues en France ?
 
@@ -1008,10 +1054,10 @@ These sea vegetables sometimes have a poor reputation because they’re confused
 
 ## Test 28 · Q25 — Un guide pour faire connaître les métiers
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un guide pour faire connaître les métiers](../../../static/study/images/ce/fa8c2b6c724e98453a68.webp)
+Suite au ==peu d’intérêt== porté à ==la formation professionnelle== à Montréal, cinq comités scolaires ont décidé de lancer un projet pour ==encourager les élèves à choisir cette voie plutôt que celle des études longues==. Ils ont ainsi créé un guide organisationnel et pédagogique régional, un outil qui servira aux enseignants à faire connaître aux élèves les différentes possibilités de carrière dans ==la formation en apprentissage==. « D’ici dix ans, 30 % des besoins de main-d’œuvre vont exiger des compétences professionnelles. Pas des diplômes universitaires ! », a rappelé Antonio Bernardelli, l’un des principaux créateurs du projet.
 
 **Question 25.** Quel est l’objectif de ce guide ?
 
@@ -1073,10 +1119,12 @@ In response to the lack of interest in vocational training in Montreal, five sch
 
 ## Test 28 · Q24 — Le « ludique » suffit-il à faire apprendre ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le « ludique » suffit-il à faire apprendre ?](../../../static/study/images/ce/436d28872c3faf4ebfc5.webp)
+Dans le monde de l’éducation, la mode est au « ==ludique== »
+
+Pas une description d’un nouveau matériel informatique sans l’utilisation de cet adjectif miraculeux. N’ayant rien de mieux à offrir, ==les publications== insistent sur le côté « ==ludique== » et neutre de leur matériel, sous-entendant ainsi que les difficultés des enfants sont liées ==uniquement== au ==côté poussiéreux== de la présentation d’exercices et à l’ennui qu’ils suscitent. ==En changeant l’apparence==, on suscitera l’intérêt et ==la réussite sera assurée==. La rééducation risque d’être perçue comme la modernisation de la pédagogie ==sans autre questionnement sur l’échec de la pédagogie traditionnelle==.
 
 **Question 24.** Que reproche l’auteur du texte à la mode du ludique ?
 
@@ -1137,10 +1185,10 @@ No new piece of computer equipment is described without using this miraculous ad
 
 ## Test 28 · Q23 — Les parents, les ados et le smartphone
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les parents, les ados et le smartphone](../../../static/study/images/ce/a56259d9653095286c9f.webp)
+Le smartphone participe à l’entretien d’un lien pathologique de plus en plus répandu, ==le désir de mainmise des parents== sur les adolescents. La crise d’adolescence confronte les parents au désir d’autonomie de l’adolescente et les oblige à faire le deuil de leur position de parent. Cela suppose qu’ils ==lâchent prise== et fassent confiance à leur enfant. Mais de plus en plus de parents souhaitent que leur ado ==reste à la maison==. Le smartphone, qui permet de rester en lien avec ses copains, ==arrange donc les parents==.
 
 **Question 23.** Quel constat fait l’auteur à propos des smartphones ?
 
@@ -1202,10 +1250,10 @@ The smartphone helps sustain an increasingly widespread unhealthy bond: parents�
 
 ## Test 28 · Q22 — Les pistes cyclables et les secours
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les pistes cyclables et les secours](../../../static/study/images/ce/0009e41606d4377a05af.webp)
+La voie est libre pour la maire de Paris, mais pas sans embûches. Décidée à déployer 700 km de nouvelles pistes cyclables à Paris d’ici 2020, elle n’entend pas laisser le préfet de police lui mettre des bâtons dans les roues. Or, le préfet tire la sonnette d’alarme, car le projet municipal met en péril la capacité d’intervention de ses services en cas de crise majeure dans certains secteurs de la capitale. ==Sans nier== l’intérêt certain d’une piste cyclable, il estime que restreindre la circulation automobile à ==une seule file au lieu de deux== dans certaines rues aboutira à des phénomènes de ==congestion== inquiétants ==en cas d’urgence==.
 
 **Question 22.** Que reproche le préfet de police au projet de la maire de Paris ?
 
@@ -1238,7 +1286,7 @@ The way is clear for the mayor of Paris, but not without obstacles. Determined t
 
 **C.** He acknowledges the value of cycling infrastructure and does not call for more of it.
 
-**D.** Two traffic lanes would become one. The resulting **queues could keep responders from reaching incidents quickly**, which explains the prefect’s concern about crisis response.
+**D.** *Une seule file au lieu de deux* means traffic will have one lane instead of two. If that lane backs up, there’s no clear way through *en cas d’urgence*. **The prefect worries that emergency vehicles could get stuck.**
 
 </details>
 
@@ -1263,10 +1311,21 @@ The way is clear for the mayor of Paris, but not without obstacles. Determined t
 
 ## Test 28 · Q21 — Une réponse du service culturel
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Une réponse du service culturel](../../../static/study/images/ce/6f8865aed0e7555189a6.webp)
+Madame Bertrand,
+
+Je vous écris ==suite à votre message électronique== du 13 avril dernier au sujet de l’offre d’emploi n° 23.
+
+==Votre formation universitaire== et votre expérience nous semblent particulièrement intéressantes.
+
+==M. Martin==, attaché culturel de l’ambassade de France, ==accepte de vous recevoir pour un entretien== au consulat de New York pour discuter avec vous des possibilités d’emploi.
+
+Je suis à votre disposition pour ==envisager ensemble quelques dates==.
+
+Laetitia Xavel
+==Secrétariat du service culturel==
 
 **Question 21.** Quel est le but de ce message ?
 
@@ -1338,10 +1397,14 @@ Cultural Affairs Office
 
 ## Test 28 · Q20 — Garder l’esprit actif après la soixantaine
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Garder l’esprit actif après la soixantaine](../../../static/study/images/ce/2191c4a6e3a6d14306b4.webp)
+Ralentissement du traitement de l’information, baisse de l’attention et de notre ==mémorisation à court terme==…
+
+Avec l’âge, le vieillissement du cerveau semble inévitable. Pourtant, ==notre santé cognitive== dépend aussi de ==notre mode de vie==.
+
+Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement ==en sollicitant nos fonctions mentales== par ==un apprentissage permanent==. Pour cela, il est essentiel de garder une vie sociale riche d’interactions avec les autres et également de cultiver des activités, associatives ou sportives, par exemple.
 
 **Question 20.** Quel est l’objectif des conseils donnés dans cet article ?
 
@@ -1404,10 +1467,14 @@ That’s why it’s vital after sixty to stay active, physically by exercising r
 
 ## Test 28 · Q19 — Une annonce à l’origine de Dora Bruder
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une annonce à l’origine de Dora Bruder](../../../static/study/images/ce/beb49359bc35f93c576a.webp)
+Dora Bruder, publié en 1997, est considéré comme l’un des meilleurs romans de Patrick Modiano. L’écrivain aime fouiller l’histoire de la capitale et fréquente de nombreuses bibliothèques. Un jour, ==il tombe sur une annonce== parue le 31 décembre 1941 ==dans Paris-soir== :
+
+« ==On recherche une jeune fille==, Dora Bruder, 15 ans, 1 m 55, visage ovale, yeux gris marron, manteau sport gris. Adresser toute indication à M. et Mme Bruder, 41, boulevard Ornano, Paris. »
+
+==Modiano va alors== s’attacher à lever le mystère de cette disparition en entraînant le lecteur dans les rues du 18e arrondissement.
 
 **Question 19.** Que fait le journaliste dans cet extrait ?
 
@@ -1468,10 +1535,13 @@ Modiano then sets out to solve the mystery of her disappearance, taking the read
 
 ## Test 28 · Q18 — L’allocation logement
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![L’allocation logement](../../../static/study/images/ce/1505cad3f747bebe25b9.webp)
+Notre association peut aider ==les étudiants qui habitent seuls== et ==les personnes qui ne gagnent pas beaucoup d’argent à payer leur loyer==. Cette aide peut-aller jusqu’à 75 % de votre loyer et vous permet d’obtenir une réduction sur ==les frais d’électricité et de gaz==. ==Pour savoir si== vous pouvez recevoir cette aide, plusieurs solutions s’offrent à vous :
+
+1. Vous rencontrez un des conseillers de notre association qui ouvrira un dossier de demande avec vous.
+2. Vous remplissez le questionnaire allocation logement sur notre site internet.
 
 **Question 18.** À qui s’adresse ce message ?
 
@@ -1535,10 +1605,25 @@ Our association can help students living on their own and people who don’t ear
 
 ## Test 28 · Q17 — Le dossier de Maud Lenay
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le dossier de Maud Lenay](../../../static/study/images/ce/36fea395de70ea3d3277.webp)
+Expéditeur : Philippe Tassi
+Destinataire : Maud Lenay
+Objet : Inscription en master.
+Pièce jointe : Dossier d’inscription.pdf
+
+Mademoiselle Lenay,
+
+Suite à ==votre appel téléphonique== concernant le master en communication, je vous informe que les prochaines inscriptions auront lieu du 25 mai au 30 juin. Vous trouverez en pièce jointe le dossier d’inscription à nous retourner avec :
+– la photocopie de votre dernier diplôme ;
+– un CV et une lettre de motivation.
+
+N’oubliez pas d’indiquer ==une adresse électronique== : ==la réponse vous sera communiquée uniquement par courriel==. Consultez le site internet www.univ.fr ==pour toute autre information==.
+
+Cordialement,
+Philippe Tassi,
+Responsable du master
 
 **Question 17.** Que devra faire Mademoiselle Lenay pour savoir si sa candidature est retenue ?
 
@@ -1614,10 +1699,10 @@ Head of the master’s program
 
 ## Test 28 · Q16 — Les lectures d’un historien
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les lectures d’un historien](../../../static/study/images/ce/f384b8e2b1e34ca9b3d9.webp)
+Historien de formation, gros consommateur de littérature et de bandes dessinées ==depuis l’adolescence==, j’ai traversé une drôle de crise vers l’âge de quarante ans. ==Durant plus de cinq ans==, je me suis mis à lire ==des livres de grammaire== de langues étrangères et ==j’ai cessé de lire autre chose==. Aujourd’hui la crise est un peu passée, mais ==je continue à consommer== beaucoup plus de grammaire de langues rares et lointaines ==que de romans==.
 
 **Question 16.** Que nous apprend l’auteur de ce texte ?
 
@@ -1678,10 +1763,10 @@ I trained as a historian and have been an avid reader of literature and comics s
 
 ## Test 28 · Q15 — Les nouveaux supports de lecture à Paris
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les nouveaux supports de lecture à Paris](../../../static/study/images/ce/8fa0b02462aa158531c1.webp)
+Les Français aiment lire, mais restent encore ==très attachés au papier==. C’est pourquoi, ==afin de faire connaître== les nouveaux supports de lecture, ==1 100 liseuses== sont disponibles dans les bibliothèques de Paris, et des tablettes sont aussi proposées ==en libre accès==. Elles sont réparties dans ==l’ensemble des bibliothèques de prêt== de la ville : de 2 à 50 selon la fréquentation de l’établissement.
 
 **Question 15.** Qu’apprend-on dans ce texte ?
 
@@ -1742,10 +1827,12 @@ People in France love to read but are still very attached to print. So, to intro
 
 ## Test 28 · Q14 — À la Maison de l’adoption
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![À la Maison de l’adoption](../../../static/study/images/ce/e881059bd74f8dd8d844.webp)
+Pousser la porte de la Maison de l’adoption, c’est déjà franchir une étape. On se retrouve au milieu d’autres candidats à l’adoption. Et là, on comprend qu’au-delà de ==notre propre désir d’enfant==, ==l’intérêt de l’enfant prime==.
+
+« Moi, en tant que représentante de la protection de l’enfance, dit la directrice, ==je ne suis pas là pour== vous trouver un enfant coûte que coûte, ==mais pour trouver des parents à tous les enfants orphelins ou abandonnés==. »
 
 **Question 14.** Quel est l’objectif de cet établissement ?
 
@@ -1807,10 +1894,10 @@ Just walking through the door of the adoption centre is already a step forward. 
 
 ## Test 28 · Q13 — Du jazz et du blues à la radio
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Du jazz et du blues à la radio](../../../static/study/images/ce/1389fb8a27db2374b9b0.webp)
+Je ne suis pas journaliste, mais quand on aime quelque chose, on veut le ==faire découvrir aux autres==. Mon émission consacrée au jazz et au blues existe depuis sept ans ! C’est avant tout une façon d’amener les gens sur son terrain, sur les choses qu’on aime et de leur faire comprendre ==pourquoi on les aime==, leur donner ==envie d’en savoir plus==. Et voilà, j’ai trouvé la radio comme vecteur et j’aime ça, mais je ne suis qu’un simple musicien-animateur.
 
 **Question 13.** Pour quelle raison cet homme fait-il de la radio ?
 
@@ -1841,7 +1928,7 @@ I’m not a journalist, but when you love something, you want to introduce other
 
 **B.** He describes himself as a musician-presenter and gives no account of journalism training.
 
-**C.** His show lets listeners discover jazz and blues and understand his enthusiasm. His aim is to **spark their curiosity about music he loves**.
+**C.** *Faire découvrir aux autres* means introducing other people to something. He wants listeners to hear jazz and blues and understand *pourquoi on les aime*, why people love them. **The show lets him share his passion with an audience.**
 
 **D.** He wants to create interest, not respond to requests listeners have already made.
 
@@ -1867,10 +1954,14 @@ I’m not a journalist, but when you love something, you want to introduce other
 
 ## Test 28 · Q12 — Pourquoi acheter des produits bio ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Pourquoi acheter des produits bio ?](../../../static/study/images/ce/18b7642fce8c15af4d3c.webp)
+Selon les résultats d’un sondage, ==7 Français sur 10== déclarent acheter régulièrement des produits bio. Avec, par ordre de préférence, les fruits et légumes, le lait et les produits laitiers, les œufs, l’épicerie puis la viande. Pour ==les deux tiers== des personnes interrogées, ==la santé est l’argument prioritaire==, ==devant les considérations écologiques==.
+
+Ce bond de la vente des produits bio doit beaucoup à l’intérêt des grandes surfaces pour ce marché qui rapporte, mais aussi au développement des enseignes spécialisées.
+
+Cet appétit des Français a de quoi rassurer tous ceux qui pouvaient s’inquiéter des débouchés de la filière bio, suite aux nombreuses reconversions agricoles.
 
 **Question 12.** D’après ce texte pourquoi les Français consomment-ils des produits bio ?
 
@@ -1935,10 +2026,15 @@ This enthusiasm among French consumers should reassure anyone who was worried ab
 
 ## Test 28 · Q11 — Les mercredis à la Maison de la jeunesse
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Les mercredis à la Maison de la jeunesse](../../../static/study/images/ce/3c176e842f7be0481c30.webp)
+==Vous pratiquez un instrument de musique== ?
+Vous avez ==entre 17 et 25 ans== ?
+==Venez jouer ensemble== à la Maison de la jeunesse et de la culture !
+
+Rendez-vous ==tous les mercredis==, entre 15 h et 19 h.
+Encadrement par ==nos animateurs==.
 
 **Question 11.** Que peuvent faire les jeunes dans ce centre culturel ?
 
@@ -2002,10 +2098,16 @@ Our activity leaders will supervise the sessions.
 
 ## Test 28 · Q10 — Un mot du bureau de Mme Rico
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un mot du bureau de Mme Rico](../../../static/study/images/ce/86b94314e2fcfaae6199.webp)
+==Lundi 20 juin==
+
+Mme Rico sera ==absente de son bureau== exceptionnellement ==aujourd’hui, lundi==.
+
+Pour avoir un rendez-vous, vous pourrez ==la contacter demain à partir de 14 heures==.
+
+Merci de votre compréhension.
 
 **Question 10.** Quand Madame Rico sera-t-elle disponible ?
 
@@ -2033,7 +2135,7 @@ Thank you for your understanding.
 | --- | --- | --- |
 | A | Dans la journée. | Later today. |
 | B | Le lendemain. | The following day. |
-| C | Le soi-même. | That same evening. |
+| C | Le soir même. | That same evening. |
 | D | Vendredi matin. | Friday morning. |
 
 **Answer: B**
@@ -2042,7 +2144,7 @@ Thank you for your understanding.
 
 **B.** The notice is dated Monday and says *la contacter demain à partir de 14 heures*. **Tomorrow is Tuesday, from 2 p.m. onwards.** Tuesday is *le lendemain*, the day after the notice.
 
-**C.** The likely meaning is *le soir même*, that very evening. Even a call late on Monday would still be *aujourd’hui*, not *demain*.
+**C.** *Le soir même* means that very evening. Even a call late on Monday would still be *aujourd’hui*, not *demain*.
 
 **D.** The day after Monday is Tuesday, not Friday. And *14 heures* is in the afternoon, not the morning.
 
@@ -2070,10 +2172,12 @@ Thank you for your understanding.
 
 ## Test 28 · Q9 — Un documentaire et le goût des fruits
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un documentaire et le goût des fruits](../../../static/study/images/ce/86be17585c355b735fe7.webp)
+Que puis-je dire de ce documentaire, moi qui pleure depuis tant d’années sur ==le manque de saveur de ce que je mange== ? Je me rappelle ==du bon goût des pêches et des abricots== !
+
+Je comprends mieux la majorité des agriculteurs : ==ils ne mangeraient pas ce qu’ils vendent==, c’est fou ! J’ai apprécié d’avoir le point de vue des différentes personnes concernées : ==agriculteurs, consommateurs, enseignants, cuisiniers==.
 
 **Question 9.** Quel est le thème du documentaire ?
 
@@ -2102,7 +2206,7 @@ I understand most farmers better now. They wouldn’t eat what they sell. It’s
 
 **Answer: A**
 
-**A.** The viewer remembers how fruit used to taste and wonders why farmers wouldn’t eat what they sell. **Both observations concern the food people eat and its quality.** *L’alimentation* includes the whole subject, from the grower to the consumer.
+**A.** The viewer complains about *le manque de saveur de ce que je mange*, how little flavour food has, then wonders why farmers wouldn’t eat what they sell. **Both comments are about the food we eat and its quality.** That’s the topic covered by *l’alimentation*.
 
 **B.** Teachers are among those interviewed. The viewer doesn’t say the film examines schools or how people learn.
 
@@ -2135,10 +2239,16 @@ I understand most farmers better now. They wouldn’t eat what they sell. It’s
 
 ## Test 28 · Q8 — Le week-end du goût
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Le week-end du goût](../../../static/study/images/ce/17603555323c6b9401fa.webp)
+==Tarif exceptionnel== réservé aux lecteurs du Direct Montpellier
+
+Week-end du goût !
+
+Offrez-vous ==une nuit== avec ==dîner== + ==petit-déjeuner== pour ==70 €==.
+
+Important : ==lors de votre réservation==, utilisez le code de promotion « DIRECT » pour bénéficier de cette offre.
 
 **Question 8.** Que propose cette publicité ?
 
@@ -2203,10 +2313,15 @@ Important: when you book, use the promotional code “DIRECT” to get this offe
 
 ## Test 28 · Q7 — Les horaires du jardin de la Fontaine
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Les horaires du jardin de la Fontaine](../../../static/study/images/ce/386ad8956ab16f3f0f0e.webp)
+Jardin de la Fontaine
+Ouverture – Fermeture
+
+==Du 1er septembre au 31 mars== : 7 h 30 – ==18 h 30==
+==Du 1er avril au 30 juin== : 7 h 30 – ==20 h 30==
+Du 1er juillet au 31 août : 7 h 00 – ==22 h 30==
 
 **Question 7.** Quand peut-on se promener dans le parc après 18 h 30 ?
 
@@ -2269,10 +2384,12 @@ July 1 to August 31: 7 a.m. – 10:30 p.m.
 
 ## Test 28 · Q6 — Les petites annonces du centre culturel
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Les petites annonces du centre culturel](../../../static/study/images/ce/98c7faf3c610bd935365.webp)
+Nouveau !
+
+Le Centre culturel met ==à la disposition de ses élèves== un ==service de petites annonces== pour trouver un travail temporaire (garde d’enfants, cours de langue…).
 
 **Question 6.** À qui ce service est-il utile ?
 
@@ -2330,10 +2447,16 @@ The cultural centre is making a classified ads service available to its students
 
 ## Test 28 · Q5 — Les quatre pays du message d’Elsa
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Les quatre pays du message d’Elsa](../../../static/study/images/ce/2304a11d27e0039ba641.webp)
+Salut Paul,
+
+Je t’écris ==du Canada==. J’ai rencontré ==un étudiant mexicain==. Je suis contente de parler ==ma langue== avec lui, car ==l’Espagne me manque beaucoup== ! En juin, nous suivons ensemble ==une formation en Italie==. Je t’appelle bientôt.
+
+Bisous,
+
+Elsa
 
 **Question 5.** Quelle est la nationalité d’Elsa ?
 
@@ -2397,10 +2520,13 @@ Elsa
 
 ## Test 28 · Q4 — Une nouvelle de la famille Tournier
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Une nouvelle de la famille Tournier](../../../static/study/images/ce/e87b5436b905a1a23cf1.webp)
+==Louisa est arrivée avec un peu d’avance== le 14 mars, ==pour le plus grand bonheur de sa famille==.
+
+Vous pouvez venir lui dire bonjour au 3, rue des Bleuets à Laval.
+Chez Agnès et Éric Tournier.
 
 **Question 4.** Qu’est-ce que ce message annonce ?
 
@@ -2460,10 +2586,12 @@ You can come and say hello to her at 3, rue des Bleuets in Laval, at the home of
 
 ## Test 28 · Q3 — Un message à la clientèle
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un message à la clientèle](../../../static/study/images/ce/f51e8383f42afa9826c7.webp)
+Nous informons notre aimable clientèle que nous sommes ==actuellement en vacances jusqu’au dimanche 1er septembre==. Nous aurons le plaisir de vous retrouver ==à partir du 2==. Le magasin ouvrira ==comme tous les lundis== à 11 h.
+
+Bonnes vacances à tous !
 
 **Question 3.** Qu’apprend-on sur le magasin ?
 
@@ -2524,10 +2652,17 @@ Have a wonderful holiday, everyone!
 
 ## Test 28 · Q2 — Une association pour les étudiants internationaux
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Une association pour les étudiants internationaux](../../../static/study/images/ce/bbe658d82bd6f5e9e665.webp)
+ÉTUDIANTS INTERNATIONAUX : ==NE RESTEZ PAS SEULS== !
+
+Inscrivez-vous dans l’association de l’Université pour :
+• ==Discuter avec des étudiants français== ;
+• Participer à des ==groupes de conversation== ;
+• Faire des activités ==ensemble== : sport, shopping, visites, sorties…
+
+ET ==TOUT EST GRATUIT== !
 
 **Question 2.** Que propose cette association ?
 
@@ -2593,10 +2728,10 @@ AND IT’S ALL FREE!
 
 ## Test 28 · Q1 — Une annonce en bord de mer
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une annonce en bord de mer](../../../static/study/images/ce/f74271e442bb6cd25315.webp)
+==500 euros/mois== : ==location deux pièces==, ==cuisine==, vue sur mer.
 
 **Question 1.** Que présente cette annonce ?
 

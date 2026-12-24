@@ -61,10 +61,14 @@ In Q30, six violins have already been played. In Q39, a school experiment has on
 
 ## Test 12 · Q39 — Les jeux vidéo et le retour à l’école
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les jeux vidéo et le retour à l’école](../../../static/study/images/ce/46ce2d53e5017e994256.webp)
+Les jeux vidéo sont souvent la hantise des parents craignant qu’ils éloignent leurs enfants de la vie réelle et notamment de la scolarité. ==À contre-courant==, une expérience qui vise à utiliser ces jeux ==pour ramener à l’école les « décrocheurs scolaires== » vient de commencer à Bordeaux.
+
+Le choix des jeux vidéo est une idée intéressante, parce qu’elle inscrit l’école dans l’univers de jeunes qui ont souvent l’impression que cette dernière se situe sur ==une planète à laquelle ils n’ont pas accès==.
+
+==Pour autant==, en matière de décrochage scolaire, il n’y a pas de gadget miracle : un outil ==n’est efficace que s’il== s’inscrit dans le cadre d’une prise en charge des causes profondes du décrochage de chaque élève.
 
 **Question 39.** Qu’exprime l’auteur de cet article à propos des jeux vidéo à l’école ?
 
@@ -131,10 +135,14 @@ Even so, when it comes to dropping out of school, there’s no magic gadget. A t
 
 ## Test 12 · Q38 — Roméo et Juliette face à leur passé
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Roméo et Juliette face à leur passé](../../../static/study/images/ce/08c6d312b132f05c8aef.webp)
+==Ça pourrait être une tragédie==, avec les meilleurs ingrédients du genre : rencontres hasardeuses de personnages abîmés par ==un lourd passé==, malheurs successifs et révélations inattendues…
+
+==Sauf qu’entre== le jeune pompier Roméo et l’infirmière Juliette victime de la cruauté de son compagnon, le chemin tracé par Agnès Ledig dans son roman Pars avec lui est plein de pudeur, riche de personnages ordinaires, mais surprenants, vrais, mais imprévisibles, dans une France provinciale qu’on décrit trop peu.
+
+Il y a chez eux une envie de dire, ==d’avouer ce qui fut trop longtemps caché==. Ainsi l’histoire se fait-elle ==peu à peu libération== et rédemption. Avec un art direct et familier de conteuse, l’auteure offre à ses personnages un espoir, ==un bonheur encore possible==.
 
 **Question 38.** D’après la critique, quel est l’atout principal du roman d’Agnès Ledig ?
 
@@ -201,10 +209,14 @@ They long to speak out, to admit what’s been hidden for too long. And so, litt
 
 ## Test 12 · Q37 — Deux écoles face à la bioéthique
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Deux écoles face à la bioéthique](../../../static/study/images/ce/aa2c82d154fc2d7179de.webp)
+La bioéthique fait l’objet d’une polémique qui confronte deux écoles.
+
+==Pour la première==, composée de chercheurs et de rationalistes, le progrès scientifique ne saurait être limité. La recherche entraînera l’éradication des maladies génétiques et permettra même de les prévoir. On en viendra à un eugénisme contrôlé qui améliorera l’espèce humaine et les dépenses de santé publique ==seront allégées==.
+
+==La seconde école==, des philosophes ou des ecclésiastiques, affirme ==ses craintes== en ce qui concerne la pratique d’un eugénisme scientifique : il permettra la sélection efficace des embryons et ouvrira de plus en plus largement ==ses critères de choix== à ==des exigences non pathologiques==. Pour eux, il est impossible de déterminer les tares inconciliables avec l’humain, puisque certains individus en ont fait l’origine même de leur génie.
 
 **Question 37.** Sur quoi portent les réserves des partisans de la seconde école ?
 
@@ -228,7 +240,7 @@ The second group, philosophers or members of the clergy, voices fears about the 
 
 | | Français | English |
 | --- | --- | --- |
-| A | Le coût social élevé de prise en charge des maladies génétiques. | The high cost to society of caring for people with genetic diseases. |
+| A | Le coût social élevé de la prise en charge des maladies génétiques. | The high cost to society of caring for people with genetic diseases. |
 | B | Le développement de traitements curatifs de pathologies génétiques. | The development of treatments to cure genetic disorders. |
 | C | Le mode de financement de la recherche génétique fondamentale. | The way basic research in genetics is funded. |
 | D | Les dérives induites par l’amélioration du patrimoine génétique. | The abuses that could result from attempts to improve the gene pool. |
@@ -273,10 +285,14 @@ The second group, philosophers or members of the clergy, voices fears about the 
 
 ## Test 12 · Q36 — Les dernières pages du « Secret de l’étrangleur »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les dernières pages du « Secret de l’étrangleur »](../../../static/study/images/ce/0c0aa1f8fad4e563e70f.webp)
+Côté (BD)
+
+Adaptée d’un polar de Pierre Siniac, la bande dessinée « Le secret de l’étrangleur » de Jacques Tardi est un succès : sa version ==en feuilleton==, cet été, sous la forme de ==cinq journaux==, tirés à 50 000 exemplaires chacun, avait intrigué ==les premiers lecteurs==, âgés de 15 à 35 ans.
+
+L’album, déjà vendu à 130 000 exemplaires, est remarquable par ==son originalité==. En effet, il faut ==découper les dernières pages== du livre pour en connaître la fin sachant que ==plusieurs dénouements sont==…
 
 **Question 36.** Quelle est la particularité de cette œuvre ?
 
@@ -313,7 +329,7 @@ The collected volume, which has already sold 130,000 copies, stands out for its 
 
 **C.** The reader has to do something to the last pages of the book to discover the ending. That’s quite different from having to wait for another publication.
 
-**D.** The image cuts off after *plusieurs dénouements sont…*, but the crucial noun is already there. A *dénouement* is how a story or mystery is resolved. **Several resolutions mean the author imagined more than one way for the story to end.**
+**D.** The extract stops at *plusieurs dénouements sont…*, but the crucial noun is already there. A *dénouement* is how a story or mystery is resolved. **Several resolutions mean the author imagined more than one way for the story to end.**
 
 </details>
 
@@ -343,10 +359,14 @@ The collected volume, which has already sold 130,000 copies, stands out for its 
 
 ## Test 12 · Q35 — La place des classiques à l’école
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La place des classiques à l’école](../../../static/study/images/ce/a9f1c3fe01288d1f77ab.webp)
+Je suis persuadée que ==tous les enfants== possèdent en eux la volonté de mettre en route leur imaginaire qui les pousse naturellement vers la littérature. Mais si elle n’est pas stimulée, cette force peut s’éteindre.
+
+C’est la mission de l’école que de ==sensibiliser les élèves aux grands textes classiques==. Malheureusement, elle y a renoncé. Trop souvent, les enseignants ont tendance à penser qu’ils sont ==réservés à l’élite==.
+
+Alors qu’==au contraire==, l’école devrait donner un accès à la haute culture aux élèves qui arrivent avec ==un bagage moins fourni== que les autres.
 
 **Question 35.** Selon l’auteur de ce texte, quelle ambition devraient avoir les enseignants ?
 
@@ -377,7 +397,7 @@ On the contrary, schools should give pupils who start out with less cultural bac
 
 **Answer: A**
 
-**A.** Some teachers treat the classics as if only an elite could tackle them. The writer wants schools to introduce those very texts to pupils who’ve had less exposure to them. **A work’s reputation for being difficult shouldn’t keep it out of the classroom.**
+**A.** Some teachers treat the classics as *réservés à l’élite*, only for a privileged few. *Au contraire* reverses that idea: pupils with less exposure especially need an introduction to those works. **Teachers should tackle challenging books with their pupils.**
 
 **B.** The opening links imagination with an interest in literature. The school’s specific task is to help pupils appreciate existing texts, not to have them write their own.
 
@@ -413,10 +433,12 @@ On the contrary, schools should give pupils who start out with less cultural bac
 
 ## Test 12 · Q34 — Le cerveau des tout-petits
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le cerveau des tout-petits](../../../static/study/images/ce/755e5ad62f21438988dc.webp)
+De plus en plus de scientifiques s’intéressent au fonctionnement du cerveau des tout-petits. En effet, comprendre le développement normal du cerveau permettra d’aider les bébés touchés par des troubles. Au-delà, ==l’ambition est de découvrir== les racines de l’intelligence humaine : pourquoi l’homme, à la différence des autres espèces animales, peut parler, compter et même envoyer des fusées dans l’espace.
+
+==Pendant longtemps==, ces capacités uniques ont été attribuées à la taille de notre encéphale. Une idée finalement ==battue en brèche== : le cerveau du bébé est ==bien moins gros== que le nôtre ou que celui de nombreux animaux. ==Et pourtant==, les tout-petits apprennent beaucoup de choses, ==bien plus vite== et bien plus facilement que n’importe quel animal ou même que les adultes.
 
 **Question 34.** Qu’apprend-on sur le cerveau humain ?
 
@@ -451,7 +473,7 @@ For a long time, these unique abilities were attributed to the size of our brain
 
 **C.** The phrase *bien moins gros* tells us how big a baby’s brain is compared with an adult’s. To show that development slows, we’d need to know how fast the same brain develops at different ages.
 
-**D.** Scientists still hope to discover what accounts for human abilities, and the example of babies undermines the old explanation. **We know something remarkable about how quickly babies learn, but we still don’t fully understand why.**
+**D.** The old theory is *battue en brèche*, undermined. Babies learn *bien plus vite* despite having smaller brains, so size alone can’t explain their abilities. **How the brain makes that learning possible is still a mystery.**
 
 </details>
 
@@ -481,10 +503,16 @@ For a long time, these unique abilities were attributed to the size of our brain
 
 ## Test 12 · Q33 — L’apprentissage en Europe
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’apprentissage en Europe](../../../static/study/images/ce/2901577734e658dbd6fb.webp)
+L’apprentissage en Europe
+
+==À l’heure actuelle==, l’utilisation des nouvelles technologies de l’information et de la communication (TIC) dans les salles de classe est rare. Les établissements travaillent encore selon ==un modèle ancien de l’éducation==.
+
+Cela signifie que les établissements n’ont pas pu se détacher d’une structure trop rigide : ils fondent leurs ressources d’enseignement sur des manuels, ont peu recours aux connaissances mises à leur portée grâce à la mondialisation et travaillent au sein d’espaces d’apprentissage très spécifiques.
+
+Les établissements appliquent toujours une philosophie plus caractéristique du XIXe siècle (industriel) que du XXIe siècle (informationnel). L’enseignement se caractérise actuellement par ==des établissements du XIXe siècle== dans lesquels ==des enseignants du XXe siècle== travaillent auprès d’==étudiants du XXIe siècle==.
 
 **Question 33.** Que présente l’auteur de l’article ?
 
@@ -523,7 +551,7 @@ Schools still follow a philosophy more typical of the industrial 19th century th
 
 **C.** Textbooks and digital resources do come up. But listing those resources wouldn’t explain why the writer goes on to compare the outlook of schools, teachers and students across three centuries.
 
-**D.** The article connects classroom habits with the shift from an industrial society to an information society. **The point of the three centuries is that schools haven’t kept pace with the world their students live in.** The reliance on textbooks is one example of that wider problem.
+**D.** *Un modèle ancien* describes the school system, while *étudiants du XXIe siècle* describes the pupils it serves today. The contrast raises a question: has school kept pace with society? **The writer is analysing today’s education system in its social setting.**
 
 </details>
 
@@ -554,10 +582,16 @@ Schools still follow a philosophy more typical of the industrial 19th century th
 
 ## Test 12 · Q32 — Les jeunes et la fidélité à l’entreprise
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les jeunes et la fidélité à l’entreprise](../../../static/study/images/ce/7d12613d947fb321790d.webp)
+Désormais c’est soi, son plaisir et les relations avec son environnement qui comptent. Tel est le nouveau schéma de pensée des jeunes vis-à-vis de la société et de l’entreprise en particulier.
+
+Un jeune a appris à d’abord ==miser sur lui==. Ce n’est qu’en accumulant des compétences et des expériences qu’il pense pouvoir tirer son épingle du jeu. L’entreprise peut espérer le séduire en lui proposant un vrai métier et une stratégie d’accroissement de ses compétences, mais il sera de toute façon difficile de compter sur sa fidélité : le jour où vous ne lui proposez plus d’==évoluer rapidement==, il n’hésitera pas à vérifier ==si l’herbe n’est pas plus verte chez le voisin==.
+
+Il a l’image de l’entreprise qui dans un contexte économique difficile ne s’engage plus envers le salarié. Il s’approprie cette logique de rentabilité et d’efficacité en la retournant à son avantage. Désormais il ne compte plus sur une entreprise pour mener sa carrière.
+
+Son objectif sera de développer ses compétences ==en multipliant ses expériences== afin de se valoriser sur le marché du travail. ==Profitant de toutes les opportunités==, il quittera une entreprise ==sans aucun remords==.
 
 **Question 32.** Quel est le comportement des jeunes dans le monde de l’entreprise ?
 
@@ -628,10 +662,14 @@ His aim will be to develop his skills by gaining a wide range of experience so h
 
 ## Test 12 · Q31 — Le déménagement possible du festival Rock Werchter
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le déménagement possible du festival Rock Werchter](../../../static/study/images/ce/e7f42e353e790f0efe83.webp)
+Les organisateurs du festival Rock Werchter ==envisagent de le déplacer== dans la région de Limbourg. Cette perspective inquiète le maire de la ville de Rotselaar, où le festival se tient depuis 1975.
+
+« La question d’un déménagement pèse sur la plaine du festival, comme un nuage sombre, a affirmé le maire. Toutes les personnes impliquées dans le festival ==s’interrogent sur leur avenir==. C’est très ennuyeux pour ==les professionnels du spectacle de la région== qui s’investissent depuis des années et qui ==risquent d’être renvoyés==. J’espère que la clarté sera faite rapidement.
+
+Moi-même, je ne vois pas pourquoi le festival devrait déménager, cela se passe très bien ici. Il est même prévu de réviser le plan d’aménagement du territoire pour permettre d’accueillir ==plus de podiums et plus de monde==. »
 
 **Question 31.** Qu’est-ce qui inquiète le maire dans le projet d’évolution du festival ?
 
@@ -698,10 +736,14 @@ The organizers of the Rock Werchter festival are considering moving it to the Li
 
 ## Test 12 · Q30 — À l’écoute de six violons, les yeux fermés
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![À l’écoute de six violons, les yeux fermés](../../../static/study/images/ce/9ed36edd2a0c2156c752.webp)
+Depuis plus de deux siècles, les violons fabriqués par le célèbre artisan Antonio Stradivari ==sont réputés== pour la supériorité de leur sonorité.
+
+Des spécialistes ont voulu ==le vérifier== par une petite expérience : ils ont demandé à des participants de ==fermer les yeux== et d’écouter des musiciens jouer sur des violons ; ==trois étaient modernes== et trois avaient été fabriqués par Stradivari.
+
+Que les participants aient ou non une expérience dans le domaine musical, ==tous ont préféré la sonorité des premiers==.
 
 **Question 30.** À quelle conclusion aboutit cette expérience ?
 
@@ -767,10 +809,16 @@ Whether or not the participants had any musical experience, they all preferred t
 
 ## Test 12 · Q29 — L’association « Savoir-faire et expérience »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’association « Savoir-faire et expérience »](../../../static/study/images/ce/1a80ecea7685a858dc96.webp)
+L’association « Savoir-faire et expérience » a huit ans.
+
+Sa philosophie : une personne handicapée ==n’est pas forcément== une personne en fauteuil roulant. Et, de la même manière qu’il y a de nombreuses formes de handicap, il existe ==une multitude de métiers== et de postes qui peuvent leur correspondre.
+
+C’est pourquoi cette association souhaite ==modifier la vision commune== du handicap et encourager les entreprises à s’engager dans cette voie.
+
+C’est ==dans ce but== qu’elle œuvre pour l’ouverture la plus large possible des dispositifs de formation professionnelle aux handicapés. Pour qu’enfin, on regarde ==le savoir-faire et l’expérience avant le handicap==.
 
 **Question 29.** Quelle est la mission de l’association Savoir-faire et expérience ?
 
@@ -839,10 +887,14 @@ To that end, it works to give people with disabilities the widest possible acces
 
 ## Test 12 · Q28 — L’analphabétisme et le droit à l’éducation
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’analphabétisme et le droit à l’éducation](../../../static/study/images/ce/19ab3cf58e1ab3ffcbf9.webp)
+Les conséquences de l’analphabétisme sont profondes, au point qu’elles peuvent mettre la vie en danger. Elles s’enracinent dans ==le refus== d’un droit humain fondamental : le droit à l’éducation.
+
+À l’échelle de la société, ==dénier le droit à l’éducation== c’est ==hypothéquer le progrès démocratique et social== – et par conséquent, la paix et la sécurité internationales.
+
+En empêchant les enfants de se développer pleinement, l’analphabétisme sème d’embûches leur chemin vers l’âge adulte et rend encore plus difficile leur compréhension ==du monde dans sa diversité== aussi bien que ==des valeurs de paix et d’égalité== entre les personnes. L’analphabétisme prive également l’individu d’autres joies, comme celles de la culture et de l’art en général.
 
 **Question 28.** Selon ce texte, que favorise le respect du droit à l’éducation ?
 
@@ -910,10 +962,14 @@ By preventing children from developing fully, illiteracy puts obstacles in their
 
 ## Test 12 · Q27 — Les technologies vertes et l’effet rebond
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les technologies vertes et l’effet rebond](../../../static/study/images/ce/a84dc48d75cddfa2d796.webp)
+Selon plusieurs scientifiques, les nouvelles solutions « écologiques », comme la voiture électrique, tendent en fait à accroître l’activité économique et ne pourront pas préserver notre modèle de développement.
+
+Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, le problème des technologies ==dites « vertes== » est principalement dû à ==l’effet rebond==, ==c’est-à-dire l’augmentation de l’activité globale== qu’entraîne toute découverte ou amélioration technologique.
+
+Ainsi, une véritable approche écologique devrait obligatoirement comporter ==une part de sobriété==, grâce à laquelle le progrès technique servirait ==une réduction de la consommation==.
 
 **Question 27.** Que pense l’auteur des nouvelles solutions écologiques ?
 
@@ -981,10 +1037,16 @@ A genuinely green approach would therefore have to include a degree of restraint
 
 ## Test 12 · Q26 — « Tisseuses de rêves », un voyage hors des montagnes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![« Tisseuses de rêves », un voyage hors des montagnes](../../../static/study/images/ce/a6d35616a62b52219c80.webp)
+FILM DOCUMENTAIRE
+
+« TISSEUSES DE RÊVES »
+
+Mères, filles, grand-mères, une poignée de femmes berbères travaillent dur aux tâches domestiques comme à la fabrication de tapis traditionnels. Dans une économie autarcique, elles restent ==sans autonomie financière==, ni reconnaissance de leur talent. Elles veulent farouchement ==s’arracher à leur condition== et offrir études et avenir à leurs enfants.
+
+D’Essaouira sur la côte atlantique, leur parviennent les nouvelles de femmes, ==semblables à elles==, qui ==ont créé des coopératives== de production d’huile d’Argan et changé leurs vies. Taaborth et Erkia partent en exploratrices et éblouies, rapportent à leurs sœurs les images de ce premier voyage hors de leurs montagnes et ==un espoir==.
 
 **Question 26.** De quoi traite le documentaire sur les femmes berbères ?
 
@@ -1054,10 +1116,18 @@ From Essaouira on the Atlantic coast, news reaches them of women like themselves
 
 ## Test 12 · Q25 — Les hypermarchés ont 50 ans
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les hypermarchés ont 50 ans](../../../static/study/images/ce/ca5c630d417eb05a5ef1.webp)
+LES HYPERMARCHÉS ONT 50 ANS
+
+Souvenir d’un internaute.
+
+L’ébahissement, tout d’abord en découvrant ==ces magasins géants==, ensuite la sensation d’être sans points de repère, la tendance à acheter à tort et à travers. Et l’euphorie, en analysant à la maison le résultat des emplettes, convaincu d’avoir gagné le gros lot, avant de regarder la facture…
+
+Le lendemain, on fait ses emplettes ==chez les commerçants habituels==, où, bien sûr, on est accueilli avec des « Bonjour, M. X. comment va le fiston ? », ou « Dites donc, une superbe bavette, ça vous tente ? ».
+
+Aujourd’hui, ni bonjour, ni merci, on vous passe devant à la caisse, on achète des produits sans savoir ce qu’ils contiennent… Et quand on ressort dans la rue, on remarque : « T’as vu, ==le boucher a fermé==. »
 
 **Question 25.** Quel est le constat de l’auteur ?
 
@@ -1094,7 +1164,7 @@ Nowadays, no hello, no thank you. People cut in front of you at the checkout, yo
 
 **A.** One shopper gets carried away and then looks at the bill. That’s a moment of surprise after one shopping trip, not a comparison of household spending over time.
 
-**B.** Earlier, a familiar shopkeeper offers a particular cut of meat. At the end, after a description of shopping in big stores, the butcher’s shop has gone. **The writer uses that one closure to suggest that big stores are displacing neighbourhood shops.** The story implies a cause; it doesn’t prove why this particular butcher closed.
+**B.** The writer contrasts *ces magasins géants* with familiar local traders. The closing words, *le boucher a fermé*, tell us the butcher has shut down. **The story suggests that big stores are pushing neighbourhood shops out**, without proving why that particular shop closed.
 
 **C.** The shopper feels like a jackpot winner *avant de regarder la facture*. The timing makes the joke work: that feeling may not last once the bill is in view. No prices from competing shops are compared.
 
@@ -1131,10 +1201,14 @@ Nowadays, no hello, no thank you. People cut in front of you at the checkout, yo
 
 ## Test 12 · Q24 — Une seconde vie pour les bâtiments
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une seconde vie pour les bâtiments](../../../static/study/images/ce/c1bfa08ac157dbc13a54.webp)
+Une usine textile ==transformée en== musée, un moulin ==converti en== chambres d’hôtes, une gare ==devenue== centrale de production d’énergie… Certains architectes ne manquent pas d’imagination.
+
+Et il leur en faut, car leur objectif n’est ==pas simplement== de rénover des bâtiments usés par le temps, mais d’imaginer de nouveaux projets ==à partir de ce qui reste== et qui est volontairement ==laissé en l’état==.
+
+À leurs yeux, c’est une façon de conserver l’histoire et de garder des traces de bâtiments qui étaient destinés à disparaître.
 
 **Question 24.** En quoi le travail de ces architectes est-il original ?
 
@@ -1198,10 +1272,14 @@ In their eyes, this is a way to preserve history and keep traces of buildings th
 
 ## Test 12 · Q23 — Avant de changer de métier
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Avant de changer de métier](../../../static/study/images/ce/27be6e89ed94d6a48bcd.webp)
+Changer de métier : évitez les aléas !
+
+Changer de métier ne doit pas être une décision prise ==à la légère==. Il est important de prendre le temps de déterminer avec précision les raisons qui vous poussent à vouloir faire ce choix. Il est essentiel de bien s’orienter pour la recherche d’un nouveau travail, surtout si vous êtes ==dans le flou== par rapport à vos envies.
+
+==Faire le point sur vos compétences== vous permettra de déterminer ==vers quels secteurs== vous pouvez vous diriger. Avoir conscience de ==vos compétences== sera également un plus au moment de ==vous vendre== à un employeur potentiel.
 
 **Question 23.** Que conseille cet article à ceux qui désirent changer de métier ?
 
@@ -1265,10 +1343,12 @@ Taking stock of your skills will help you work out which fields you could go int
 
 ## Test 12 · Q22 — Le téléphone qui arrange les parents
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le téléphone qui arrange les parents](../../../static/study/images/ce/8825a43d2034bb5f0775.webp)
+Le smartphone participe à l’entretien d’un lien pathologique de plus en plus répandu, ==le désir de mainmise== des parents sur les adolescents. La crise d’adolescence confronte les parents ==au désir d’autonomie== de l’adolescent, et les oblige à faire le deuil de leur position de parent. Cela suppose qu’ils ==lâchent prise== et fassent confiance à leur enfant.
+
+Mais de plus en plus de parents souhaitent que leur ado ==reste à la maison==. Le smartphone, qui permet de rester en lien ==avec ses copains==, ==arrange donc les parents==.
 
 **Question 22.** Quel constat fait l’auteur à propos des smartphones ?
 
@@ -1330,10 +1410,12 @@ But more and more parents want their teenager to stay at home. A smartphone lets
 
 ## Test 12 · Q21 — De nouveaux sièges sur les boulevards parisiens
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![De nouveaux sièges sur les boulevards parisiens](../../../static/study/images/ce/501d553146ebb123668d.webp)
+Les bons vieux bancs verts sur les trottoirs parisiens ont de la concurrence. ==Depuis le mois de décembre==, sur certains boulevards, un nouveau mobilier urbain a fait son apparition, avec ==12 modèles== de banquettes, chaises et tabourets. ==Pour la première fois==, la Ville de Paris ==recueille l’avis des usagers et des riverains==.
+
+Le traditionnel banc en fonte et bois a-t-il encore de l’avenir au milieu de ce mobilier futuriste ?
 
 **Question 21.** Quelle est l’originalité de ce projet ?
 
@@ -1395,10 +1477,14 @@ Does the traditional cast-iron and wooden bench still have a future among all th
 
 ## Test 12 · Q20 — Une annonce à l’origine de Dora Bruder
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une annonce à l’origine de Dora Bruder](../../../static/study/images/ce/b01bb8653d6b318a0235.webp)
+Dora Bruder, publié en 1997, est considéré comme l’un des meilleurs romans de Patrick Modiano. L’écrivain aime fouiller l’histoire de la capitale et fréquente de nombreuses bibliothèques. Un jour, ==il tombe sur une annonce== parue le 31 décembre 1941 ==dans Paris-soir== :
+
+« ==On recherche une jeune fille==, Dora Bruder, 15 ans – 1 m 55, visage ovale, yeux gris marron, manteau sport gris. Adresser toute indication à M. et Mme Bruder, 41, boulevard Ornano, Paris. »
+
+==Modiano va alors== s’attacher à lever le mystère de cette disparition en entraînant le lecteur dans les rues du 18e arrondissement.
 
 **Question 20.** Que fait le journaliste dans cet extrait ?
 
@@ -1431,7 +1517,7 @@ Modiano then sets out to solve the mystery of her disappearance, taking the read
 
 **A.** This mistakes the quoted missing-person notice for a passage from Modiano’s novel. It appeared in the newspaper *Paris-soir*.
 
-**B.** The passage describes Modiano finding a missing-person notice and then investigating that disappearance; this is presented as **the starting point for the novel**.
+**B.** *Il tombe sur une annonce* means Modiano came across a notice by chance. It was about a missing girl, and he then began investigating her disappearance. **That chance discovery gave him the idea for the book.**
 
 **C.** This reads the author’s library visits as a description of his early career. They explain how he found material for this particular book.
 
@@ -1459,10 +1545,10 @@ Modiano then sets out to solve the mystery of her disappearance, taking the read
 
 ## Test 12 · Q19 — Les sculptures de César au Centre Pompidou
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Les sculptures de César au Centre Pompidou](../../../static/study/images/ce/c322a0c81b22870a548f.webp)
+L’exposition des sculptures de César ==s’est terminée hier==. ==Pour la première fois==, les visiteurs ==ont pu voir une centaine d’œuvres== de l’artiste, exposées ==pendant 3 semaines== dans un large espace, au dernier étage du Centre Pompidou.
 
 **Question 19.** Qu’est-ce qu’on apprend sur cette exposition ?
 
@@ -1493,7 +1579,7 @@ The exhibition of César’s sculptures ended yesterday. For the first time, vis
 
 **B.** The report identifies its location on the top floor. It gives no next venue or tour dates.
 
-**C.** *S’est terminée* means “ended” and *hier* places that ending before today. **The three-week exhibition is already over.**
+**C.** *S’est terminée hier* means “ended yesterday.” The three weeks tell you how long it ran, but *hier* tells you **the exhibition is already over**.
 
 **D.** The exhibition ended yesterday. The three weeks are the time it was open, not extra time added to the run.
 
@@ -1519,10 +1605,16 @@ The exhibition of César’s sculptures ended yesterday. For the first time, vis
 
 ## Test 12 · Q18 — Les bienfaits du bavardage
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les bienfaits du bavardage](../../../static/study/images/ce/b7634f4a750163fd299c.webp)
+Pipelettes, soyez fières de l’être !
+
+D’après les psychologues, ce charmant défaut n’en est finalement pas un. S’il irrite parfois notre conjoint, le bavardage peut ==libérer les tensions== et s’avérer aussi efficace qu’une thérapie.
+
+==Papoter== avec sa voisine de table, la gardienne de l’immeuble ou sa coiffeuse, parler de tout et de rien, du beau temps qui s’en va et des vacances qui sont loin, ou encore des dernières tendances de la mode, cela n’a l’air de rien, mais c’est essentiel ! Ces bavardages nous permettent de ==nous évader du quotidien== et d’établir le contact avec les autres.
+
+D’autre part, quand les confidences se font plus sérieuses, ==formuler nos soucis== ou nos contrariétés nous aide à ==les relativiser== : ==cela soulage==.
 
 **Question 18.** D’après ce texte, dans quelle mesure le bavardage est-il positif ?
 
@@ -1589,10 +1681,12 @@ And when we start sharing more serious things, putting our worries or frustratio
 
 ## Test 12 · Q17 — L’intelligence artificielle dans les entreprises
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’intelligence artificielle dans les entreprises](../../../static/study/images/ce/bb84e367ebf810f2d50b.webp)
+Les termes « intelligence artificielle » entraînent généralement des inquiétudes. ==Pourtant==, une étude menée auprès de 14 078 salariés, dans onze pays différents et dans plusieurs secteurs d’activités (santé, transports, énergie…), tente de prouver que l’intelligence artificielle ==pourrait augmenter de 10 %== en moyenne ==les effectifs== des entreprises ==ayant investi== dans cette technologie.
+
+De plus, elle donnerait lieu à un changement radical de modèle et ouvrirait la possibilité pour les entreprises d’inventer des services et de s’ouvrir à ==de nouvelles opportunités==.
 
 **Question 17.** Selon cet article, quelle est l’une des possibilités offertes par l’intelligence artificielle ?
 
@@ -1654,10 +1748,12 @@ It could also bring about a radical change in business models and give companies
 
 ## Test 12 · Q16 — Imaginer le Paris de demain
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Imaginer le Paris de demain](../../../static/study/images/ce/b99a68190eec73acc8fa.webp)
+La Ville de Paris lance un concours mondial de créations urbaines innovantes. ==Ouvert à tous==, professionnel ou citoyen, du moment qu’==un architecte est associé== au projet, le concours a pour objectif d’==imaginer le Paris de demain== en innovant.
+
+« Faire autrement, explique l’adjoint en charge de l’urbanisme, c’est utiliser la matière de manière responsable pour consommer moins de matières premières, choisir de bons matériaux, tendre vers le zéro déchet, produire ==en co-construction== la ville ==avec les citoyens== en s’inspirant ==des idées qu’ils proposent== ».
 
 **Question 16.** Que propose la mairie de Paris au public ?
 
@@ -1718,10 +1814,14 @@ The City of Paris is launching a worldwide competition for innovative urban desi
 
 ## Test 12 · Q15 — Le rendez-vous de Sarah et Amélie
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le rendez-vous de Sarah et Amélie](../../../static/study/images/ce/c2554803561928832ff1.webp)
+Amélie,
+
+==Pour le concert== ce soir, ==on se retrouve== à 19 h 30 ==devant le bar== rue Daunou. Il y a un grand restaurant ==à côté==, ==tout près du théâtre== de l’Odéon. Le concert ==commence à 20 h 30==.
+
+Sarah
 
 **Question 15.** Que vont faire les deux femmes ce soir ?
 
@@ -1783,10 +1883,15 @@ Sarah
 
 ## Test 12 · Q14 — Un courrier de l’entreprise Labayle et Chandon
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Un courrier de l’entreprise Labayle et Chandon](../../../static/study/images/ce/d2de95f3a9334cfd699b.webp)
+Cher confrère,
+
+==Ci-joint notre catalogue de boissons pour cette année==. En espérant que vous pourrez satisfaire ==votre clientèle==, nous vous remercions pour ==vos futurs achats==.
+
+Avec nos salutations les plus cordiales,
+Entreprise Labayle et Chandon.
 
 **Question 14.** Quel est l’objet de ce courrier ?
 
@@ -1850,10 +1955,14 @@ Labayle and Chandon
 
 ## Test 12 · Q13 — Pourquoi acheter des produits bio ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Pourquoi acheter des produits bio ?](../../../static/study/images/ce/18b7642fce8c15af4d3c.webp)
+Selon les résultats d’un sondage, ==7 Français sur 10== déclarent acheter régulièrement des produits bio. Avec, par ordre de préférence, les fruits et légumes, le lait et les produits laitiers, les œufs, l’épicerie puis la viande. Pour ==les deux tiers== des personnes interrogées, ==la santé est l’argument prioritaire==, ==devant les considérations écologiques==.
+
+Ce bond de la vente des produits bio doit beaucoup à l’intérêt des grandes surfaces pour ce marché qui rapporte, mais aussi au développement des enseignes spécialisées.
+
+Cet appétit des Français a de quoi rassurer tous ceux qui pouvaient s’inquiéter des débouchés de la filière bio, suite aux nombreuses reconversions agricoles.
 
 **Question 13.** D’après ce texte pourquoi les Français consomment-ils des produits bio ?
 
@@ -1918,10 +2027,14 @@ This enthusiasm among French consumers should reassure anyone who was worried ab
 
 ## Test 12 · Q12 — Une nuit à la station-service de Pontivy
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une nuit à la station-service de Pontivy](../../../static/study/images/ce/4ee4182f5171739226dc.webp)
+Plus d’essence à la station-service : un exemple de ce que peuvent créer les réseaux sociaux.
+
+Samedi soir, dans une station-service de Pontivy, ==le prix de l’essence a chuté== à la pompe, passant ==de 1,267 € à 1 €==. Cette baisse de prix était due à un problème informatique survenu au moment de la fermeture, lorsque les pompes sont devenues automatisées.
+
+Les clients ==se sont passés le mot== via le bouche-à-oreille, les SMS et l’utilisation de Facebook. Pendant la nuit, ==une file d’attente== s’est constituée devant la pompe. Au matin, ==le réservoir de la station était vide==.
 
 **Question 12.** Que s’est passé pour les habitants de Pontivy ?
 
@@ -1984,10 +2097,16 @@ The news spread among customers by word of mouth, text message and Facebook. Dur
 
 ## Test 12 · Q11 — Une commande pour les bureaux
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une commande pour les bureaux](../../../static/study/images/ce/af6b57490fd232654796.webp)
+À l’==attention== de tous les services :
+
+==Nous préparons== une commande pour tous les bureaux.
+
+==Merci de nous faire une liste== : ==crayons==, stylos, gommes, etc.
+
+==Attention== ! La commande d’encre et de papier d’imprimante ==est terminée==.
 
 **Question 11.** Que doivent faire les employés du service ?
 
@@ -2053,10 +2172,12 @@ Please note! The order for printer ink and paper is closed.
 
 ## Test 12 · Q10 — Le Salon de l’entreprise
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Le Salon de l’entreprise](../../../static/study/images/ce/6df5c723e23b1e51d043.webp)
+Vous avez ==entre 16 et 25 ans== et vous souhaitez ==travailler rapidement== ?
+
+Venez ==rencontrer des chefs d’entreprise== et connaitre ==les formations existantes== au Salon de l’entreprise, du 3 au 9 avril prochain.
 
 **Question 10.** Qu’est-ce qu’on peut faire dans ce salon ?
 
@@ -2116,10 +2237,14 @@ Come and meet business owners and find out what training is available at the Bus
 
 ## Test 12 · Q9 — Le plus beau jardin
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Le plus beau jardin](../../../static/study/images/ce/944b88ff234b1a5fe337.webp)
+• GRAND JEU JARDIMARCHÉ •
+
+Vous pensez avoir ==le plus beau jardin== ? ==Envoyez une photo== à grandjeu@jardimarche.com.
+
+==Trois gagnants== recevront un chèque de 500 euros valable dans tous nos magasins.
 
 **Question 9.** Que propose Jardimarché ?
 
@@ -2149,7 +2274,7 @@ Think you have the most beautiful garden? Send a photo to grandjeu@jardimarche.c
 
 **A.** The email address is for sending a photograph, not placing an order.
 
-**B.** Anyone who thinks their garden stands out can submit a photograph, but only three people win. **That distinction between entrants and winners identifies a contest.**
+**B.** *Envoyez une photo* tells people how to enter. Only *trois gagnants*, three winners, will be chosen for the best garden. **It’s an invitation to enter a contest.**
 
 **C.** The reward is a store voucher; no gardening equipment is promised.
 
@@ -2177,10 +2302,18 @@ Think you have the most beautiful garden? Send a photo to grandjeu@jardimarche.c
 
 ## Test 12 · Q8 — Une marche pour l’emploi
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Une marche pour l’emploi](../../../static/study/images/ce/28b152d8745e2ef7df7a.webp)
+==GRANDE MARCHE POUR DÉFENDRE NOS EMPLOIS==
+
+MARDI 12 JUIN
+
+==VENEZ NOMBREUX==
+
+==DÉPART PLACE DES NATIONS== DEVANT LE CENTRE DES CONGRÈS À 10 H.
+
+ARRIVÉE PRÉVUE ==VERS MIDI== DEVANT LA MAISON DES ENTREPRISES. BOULEVARD DES PLATANES.
 
 **Question 8.** Qu’annonce cette affiche ?
 
@@ -2219,7 +2352,7 @@ ARRIVAL EXPECTED AROUND NOON OUTSIDE THE MAISON DES ENTREPRISES, BOULEVARD DES P
 
 **B.** They meet *devant* the convention centre, outside it. The programme is a walk to another location, not a talk inside.
 
-**C.** The purpose follows *pour*: *défendre nos emplois*. **People are being asked to demonstrate together to protect their jobs.**
+**C.** *Grande marche* tells you people will march together. *Pour défendre nos emplois* tells you why: to protect their jobs. **It’s a public demonstration for workers’ rights.**
 
 **D.** A start and a finish can suggest a race, but the poster gives a cause to support, not a distance to run or a prize to win.
 
@@ -2246,10 +2379,12 @@ ARRIVAL EXPECTED AROUND NOON OUTSIDE THE MAISON DES ENTREPRISES, BOULEVARD DES P
 
 ## Test 12 · Q7 — Mimiquette et Théophilou
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Mimiquette et Théophilou](../../../static/study/images/ce/2bd5c8d776400e810a9b.webp)
+==Vous voulez rire== ?
+
+Découvrez Mimiquette et Théophilou, des personnages de bande dessinée que tous les petits adorent ==parce qu’ils sont gais==, aiment ==inventer des jeux== et mettent souvent ==leurs parents en colère== : comme tous les enfants !
 
 **Question 7.** Comment sont les personnages de Mimiquette et Théophilou ?
 
@@ -2309,10 +2444,12 @@ Meet Mimiquette and Théophilou, two comic-strip characters young children love 
 
 ## Test 12 · Q6 — L’invitation de l’école du Centre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![L’invitation de l’école du Centre](../../../static/study/images/ce/e75a39c16a6f9a704426.webp)
+==Chers parents==,
+
+Les élèves de l’école du Centre sont heureux de ==vous inviter à voir la pièce== « ==Vive les vacances== » ==qu’ils ont écrite== et ==qu’ils joueront pour vous== le vendredi 9 mars à 19 heures.
 
 **Question 6.** Qu’est-ce qu’on propose aux parents ?
 
@@ -2370,10 +2507,12 @@ The pupils of the École du Centre are delighted to invite you to see the play �
 
 ## Test 12 · Q5 — Le week-end de Lali et Samira
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le week-end de Lali et Samira](../../../static/study/images/ce/7ea272a1798bbd58e0cd.webp)
+Salut Samira.
+==La fête du cinéma== commence samedi prochain, ça t’intéresse ? Viens chez moi après le travail ==vendredi==, on choisira ==ce qu’on ira voir== samedi ou dimanche. Réponds-moi vite !
+Lali
 
 **Question 5.** Que veut faire Lali ?
 
@@ -2430,10 +2569,10 @@ Lali
 
 ## Test 12 · Q4 — Le prochain projet de Pascale Rocard
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le prochain projet de Pascale Rocard](../../../static/study/images/ce/de0e505e7963b489214e.webp)
+==La comédienne franco-suisse== Pascale Rocard ==part tourner un film à Paris==. Actrice et réalisatrice à succès, elle est aussi peintre et photographe. ==Mère de deux enfants==, ==elle vit en Suisse==.
 
 **Question 4.** Que va faire Pascale Rocard ?
 
@@ -2489,10 +2628,12 @@ French-Swiss actress Pascale Rocard is heading to Paris to shoot a film. A succe
 
 ## Test 12 · Q3 — Des cours pour les salariés
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Des cours pour les salariés](../../../static/study/images/ce/1be2348a47e8c480fdf3.webp)
+Vous souhaitez ==améliorer votre niveau== en langue étrangère ?
+
+Le Conseil de l’Europe ==offre à ses salariés des formations== dans les langues des pays de l’Union européenne. ==Inscrivez-vous== dès maintenant pour ==les cours d’italien et d’allemand==.
 
 **Question 3.** Qu’est-ce que le Conseil de l’Europe propose à ses employés ?
 
@@ -2551,10 +2692,17 @@ The Council of Europe offers its employees training in the languages of European
 
 ## Test 12 · Q2 — Une association pour les étudiants internationaux
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Une association pour les étudiants internationaux](../../../static/study/images/ce/433f91f59f0efae5144c.webp)
+ÉTUDIANTS INTERNATIONAUX : ==NE RESTEZ PAS SEULS== !
+
+Inscrivez-vous dans l’association de l’Université pour :
+• ==Discuter avec des étudiants français== ;
+• Participer à des ==groupes de conversation== ;
+• Faire des activités ==ensemble== : sport, shopping, visite, sorties…
+
+ET ==TOUT EST GRATUIT== !
 
 **Question 2.** Que propose cette association ?
 
@@ -2620,10 +2768,16 @@ AND IT’S ALL FREE!
 
 ## Test 12 · Q1 — La recette de mamie
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![La recette de mamie](../../../static/study/images/ce/6f3b8b5218ca79189b1e.webp)
+La recette de mamie !
+
+==Sur la pâte==, mettre ==des pommes== coupées en morceaux avec ==du sucre==.
+Ajouter un peu de beurre.
+Faire cuire ==au four== 30 minutes.
+
+==La tarte est prête== !
 
 **Question 1.** Qu’est-ce qu’on fait avec cette recette ?
 

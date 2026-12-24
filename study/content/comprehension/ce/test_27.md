@@ -61,10 +61,13 @@ In Q27 and Q39, picture sending a message to a friend and looking up a word. Wha
 
 ## Test 27 · Q39 — Jean-Claude Simon et ses dictionnaires
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="book">
 <summary>Document et question</summary>
 
-![Jean-Claude Simon et ses dictionnaires](../../../static/study/images/ce/d17693323e30dc5ffc56.webp)
+Depuis l’adolescence, je fréquente assidûment les dictionnaires.
+
+Chaque fois que ==je bute sur un mot==, que je suis dans le flou culturel, ils m’apportent la réponse et ==ouvrent de nouveaux horizons à ma curiosité en me renvoyant souvent à d’autres ouvrages==. J’en possède une centaine et chacun est une bibliothèque à lui seul. Tous sont autant de béquilles de ma culture. Par exemple, quand vous cherchez le mot juste, rien de tel qu’un dictionnaire des synonymes ! On ouvre un dictionnaire pour se renseigner sur une question précise ==comme on lirait la notice== d’un produit pharmaceutique destiné à soigner ceci ou cela. C’est le self-service de la pensée !
+Jean-Claude Simon, éditeur
 
 **Question 39.** Pourquoi Jean-Claude Simon aime-t-il les dictionnaires ?
 
@@ -129,10 +132,10 @@ Jean-Claude Simon, publisher
 
 ## Test 27 · Q38 — Apprendre ou préparer le contrôle ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Apprendre ou préparer le contrôle ?](../../../static/study/images/ce/34b17b4b0ea4a1344bb5.webp)
+Le contrôle, en toute matière, aboutit à pervertir l’action… Dès qu’une action est soumise à un contrôle, le but profond de celui qui agit ==n’est plus l’action==, mais ==la prévision du contrôle==, la mise en échec des moyens de contrôle. Le contrôle des études n’est qu’un cas particulier et une démonstration éclatante de cette observation très générale. Le diplôme donne à la société un fantôme de garantie et aux diplômés des fantômes de droits. Le diplômé passe officiellement pour détenir un savoir : il garde toute sa vie ce brevet d’==une science momentanée==. C’est pour accéder au diplôme qu’on a vu se substituer à la lecture des auteurs, l’usage des résumés, des manuels, des recueils de questions et de ==réponses toutes faites== et d’autres abominations.
 
 **Question 38.** Que soutient l’auteur de ce texte à propos du contrôle ?
 
@@ -194,10 +197,12 @@ In any field, monitoring ends up distorting the activity itself… As soon as an
 
 ## Test 27 · Q37 — La lettre d’Annie Ernaux
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La lettre d’Annie Ernaux](../../../static/study/images/ce/1710d32232f0294810ca.webp)
+Dans leur nouvelle collection, les éditions Nil invitent des auteurs à se livrer à un exercice épistolaire intime en écrivant une lettre pour dire l’indicible. Le modèle est celui que Kafka rédigea à l’intention de son père et qu’il préféra ranger dans un tiroir tant l’accusation portée était peu amène.
+
+Avec L’Autre fille, missive adressée à sa sœur aînée, morte avant sa naissance, Annie Ernaux inaugure brillamment le concept, fidèle à son écriture tranchante et analytique. Rejetant le terme d’autofiction, l’écrivaine se dit fascinée par la réalité, partant à la recherche d’une vérité sur ==une mort== que ses parents lui ont ==toujours cachée==. En demandant à des auteurs de ==se libérer d’un vieux tourment==, la collection souhaite réhabiliter un genre littéraire oublié.
 
 **Question 37.** À quel résultat la participation à cette collection conduit-elle Annie Ernaux ?
 
@@ -257,10 +262,14 @@ With *The Other Daughter*, a letter to her older sister, who died before she was
 
 ## Test 27 · Q36 — Dans le bureau de mon grand-père
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="book">
 <summary>Document et question</summary>
 
-![Dans le bureau de mon grand-père](../../../static/study/images/ce/5d53565f43f0080c64da.webp)
+J’ai commencé ma vie comme je la finirai sans doute : au milieu des livres. ==Dans le bureau de mon grand-père==, il y en avait partout ; défense était faite de les épousseter sauf une fois l’an, avant la rentrée d’octobre.
+
+==Je ne savais pas encore lire== que, déjà, je les révérais. ==Je les touchais en cachette pour honorer mes mains de leur poussière==, mais je ne savais trop qu’en faire.
+
+Mon grand-père maniait ces objets culturels avec une dextérité d’officiant. ==Je l’ai vu mille fois== se lever d’un air absent, faire le tour de sa table, traverser la pièce en deux enjambées, prendre un volume sans hésiter, le feuilleter en regagnant son fauteuil puis, à peine assis, l’ouvrir d’un coup sec à la bonne page.
 
 **Question 36.** Que fait l’écrivain dans cet extrait ?
 
@@ -291,7 +300,7 @@ My grandfather handled these objects of culture with the deftness of a priest pe
 
 **Answer: A**
 
-**A.** The narrator goes back to a time before he could read. He remembers the dust on his hands and can still trace his grandfather’s steps to the shelf and back. **He’s bringing a familiar childhood scene in his grandfather’s study back to life.**
+**A.** *Je ne savais pas encore lire* takes us back to early childhood. The dust on the narrator’s hands and the grandfather’s familiar movements by the bookshelf make the scene vivid. **He’s reliving a childhood memory in the family study.**
 
 **B.** There’s a ban, but read the verb after *défense était faite de*: *les épousseter* means “to dust them”. The rule concerns cleaning the books, not children entering the room.
 
@@ -325,10 +334,10 @@ My grandfather handled these objects of culture with the deftness of a priest pe
 
 ## Test 27 · Q35 — Le romancier et l’intellectuel
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le romancier et l’intellectuel](../../../static/study/images/ce/be38f74832131db10312.webp)
+Il me semble pertinent de ne pas confondre, même si le fait d’être un intellectuel renvoie banalement à une certaine aptitude au maniement des idées, les intellectuels avec les catégories proches. Les écrivains, notamment les romanciers, ne constituent pas naturellement des « intellectuels » dans la mesure où précisément le genre romanesque, pour être parfaitement réussi, à toujours exiger une distance par rapport à l’univers théorique. ==La qualité fondamentale de la fiction== est l’imagination, alors que ==le brassage d’idées et de concepts s’oppose à la liberté et à l’imprévisibilité du roman==. Ainsi, si dans telle ou telle œuvre de fiction un auteur peut apparaître plus « intellectuel » que romancier, c’est parce que ==le second a capitulé devant le premier== ou n’est jamais parvenu à s’en libérer. Cela ne fait pas forcément de mauvais livres, mais empêche qu’ils soient à mon sens de grands romans. Ils font penser, mais je ne suis pas persuadé qu’ils ==fassent rêver le lecteur==.
 
 **Question 35.** Quelle est la thèse défendue par cet auteur ?
 
@@ -390,10 +399,12 @@ It seems worth taking care not to confuse intellectuals with people in closely r
 
 ## Test 27 · Q34 — Le regard porté sur les pères seuls
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le regard porté sur les pères seuls](../../../static/study/images/ce/c1c64c7ecf381239d375.webp)
+Le terme « famille monoparentale » évoque le plus souvent les mères qui élèvent seules leurs enfants, éludant la réalité des pères confrontés à cette situation. Le développement de la garde alternée a conduit les pères à faire face à des situations auxquelles ils n’étaient pas forcément préparés. De même que les femmes qui élèvent seules leurs enfants sont parfois démunies par l’absence du père, notamment pour exercer leur autorité, certains hommes ont du mal à trouver leur juste place.
+
+Ces hommes font encore l’objet d’==un regard particulier de la société==. ==Contrairement aux mères==, ils doivent très souvent ==justifier leur statut==. ==On considère encore== qu’un enfant, dans les premières années de sa vie, ne peut grandir correctement qu’en présence d’une figure maternelle.
 
 **Question 34.** Quelle est l’idée abordée par le texte sur les familles monoparentales ?
 
@@ -456,10 +467,10 @@ Society still looks at these men differently. Unlike mothers, they very often ha
 
 ## Test 27 · Q33 — Ce qu’une faute d’orthographe fait penser
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce qu’une faute d’orthographe fait penser](../../../static/study/images/ce/76bd8b73316792a4269a.webp)
+Le linguiste Alain Rey explique le sentiment de honte à l’idée de faire une faute par le fait qu’avoir une bonne orthographe fait partie ==des comportements attendus== : la mauvaise orthographe est devenue problématique à partir du moment où tout le monde est allé à l’école. On peut tolérer une orthographe incertaine ==dans les lettres privées== ou dans les SMS, mais une faute ==dans le milieu professionnel== a plus de conséquences : on risque de donner une mauvaise image de soi et donc d’==être mal jugé==.
 
 **Question 33.** Comment Alain Rey explique-t-il l’importance d’avoir une bonne orthographe ?
 
@@ -521,10 +532,12 @@ Linguist Alain Rey explains that people feel ashamed at the thought of making a 
 
 ## Test 27 · Q32 — Van Gogh à travers ses lettres
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Van Gogh à travers ses lettres](../../../static/study/images/ce/8b59f4c344598b8926fd.webp)
+Vincent Van Gogh, un illuminé miséreux à l’oreille coupée et méconnu de son vivant ?
+
+==Ce mythe tenace== s’est construit autour du peintre à partir d’une histoire romancée. Or une étude approfondie de l’ensemble de la correspondance de Vincent Van Gogh – échangée essentiellement avec son frère Théo, mais aussi avec Gauguin – donne ==une impression beaucoup plus nuancée==. Van Gogh n’était pas si pauvre, il n’était pas si fou et il a bénéficié d’==une certaine notoriété de son vivant==, même si ce n’était ==pas auprès du grand public==. Forte personnalité, dans ses lettres il savait raconter merveilleusement et de façon captivante ce qui l’occupait et pourquoi il peignait un sujet de telle ou telle manière.
 
 **Question 32.** Que révèle la correspondance de Van Gogh ?
 
@@ -588,10 +601,12 @@ This persistent myth grew up around the painter on the basis of a fictionalized 
 
 ## Test 27 · Q31 — Les randonnées d’Adeline et de Jérôme
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les randonnées d’Adeline et de Jérôme](../../../static/study/images/ce/448c9c2869a03d566bed.webp)
+Le partage d’expérience d’Adeline et de Jérôme
+
+Adeline et Jérôme ont créé Pyrénées-randonnées, qui propose un ensemble d’itinéraires dans ces montagnes, accompagnés de ==leurs photos personnelles== et du tracé sur la carte. Animé depuis ==Bordeaux où ils étudient==, le blog est étoffé ==à chacune de leurs vacances==. On y trouve aussi des informations sur la météo, l’équipement nécessaire, comment s’orienter… Un blog destiné à partager, échanger, faire des rencontres… souvent virtuelles. Et ==se faire plaisir==.
 
 **Question 31.** Qui sont Adeline et Jérôme ?
 
@@ -654,10 +669,12 @@ Adeline and Jérôme have created Pyrénées-randonnées, which offers a collect
 
 ## Test 27 · Q30 — Le colis et les vingt euros
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Le colis et les vingt euros](../../../static/study/images/ce/48757cda42a27317d350.webp)
+Chère Madame,
+Je vous remercie de votre commande, mais ==votre règlement ne couvre pas totalement le montant de votre achat==. Plutôt que de vous faire supporter des frais supplémentaires, je vous expédie votre colis dès aujourd’hui et ==je vous demande de me faire parvenir un chèque de 20 euros==, à réception.
+Bien sincèrement.
 
 **Question 30.** Quel est l’objet de cette lettre ?
 
@@ -682,7 +699,7 @@ Yours sincerely.
 | A | Demander à une cliente de payer l’intégralité de sa commande. | Ask a customer to pay for her order in full. |
 | B | Prévenir une cliente que sa commande sera livrée en retard. | Warn a customer that her order will arrive late. |
 | C | Confirmer à une cliente que sa commande a bien été expédiée. | Confirm to a customer that her order has been shipped. |
-| D | Prévenir un client qu’elle devra payer 20 euros de frais d’envoi. | Tell a customer she will have to pay €20 in shipping charges. |
+| D | Prévenir une cliente qu’elle devra payer 20 euros de frais d’envoi. | Tell a customer she will have to pay €20 in shipping charges. |
 
 **Answer: A**
 
@@ -716,10 +733,10 @@ Yours sincerely.
 
 ## Test 27 · Q29 — Le label du patrimoine européen
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le label du patrimoine européen](../../../static/study/images/ce/897aab9430b3adc7120b.webp)
+L’Europe s’est dotée de son propre Label du patrimoine décerné à de hauts lieux de l’histoire et de la culture du Vieux Continent, ==en complément de== la célèbre liste mondiale établie par l’UNESCO. Un accord est intervenu lors d’une réunion des ministres de la Culture de l’Union européenne. Ce label incitera un plus grand nombre de personnes à réfléchir à la dimension européenne de ==notre histoire commune==. Le tourisme et l’économie devraient ==également en tirer parti==. Le label sera accordé en fonction non de qualités architecturales ou esthétiques, mais de ==la valeur symbolique européenne des lieux== et de leur dimension pédagogique.
 
 **Question 29.** D’après l’article, à quoi servira le label du patrimoine européen ?
 
@@ -781,10 +798,10 @@ Europe has established its own Heritage Label, awarded to major sites in the his
 
 ## Test 27 · Q28 — Le souvenir de Marilyn Monroe
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le souvenir de Marilyn Monroe](../../../static/study/images/ce/5cfa8cbfdf4be8b68315.webp)
+Marilyn Monroe était une grande actrice et aussi une vraie énigme. Ce qui est frappant, c’est que ==tout le monde l’aime==. Il y a toujours, toutes générations confondues, une tendresse, une compréhension, un attachement ==à son égard==. Son souvenir reste vif. Elle voulait que ce soit toujours mieux, toujours plus intense. Elle était en quête d’absolu, ce qui se traduisait à l’écran par ==un don de soi total==. ==Elle ne comptait pas==. Et Marilyn Monroe continue de hanter les consciences ==parce qu’elle a donné plus que d’autres==.
 
 **Question 28.** Selon l’auteur, qu’est-ce qui explique la passion du public pour l’actrice Marilyn Monroe ?
 
@@ -793,8 +810,7 @@ Europe has established its own Heritage Label, awarded to major sites in the his
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-Marilyn Monroe
-was a great actress and also a real enigma. What’s striking is that everyone loves her. Across all generations, people still feel tenderness, understanding and affection for her. Her memory remains vivid. She always wanted it to be better, more intense. She was in search of perfection, and it showed on screen in the way she gave herself completely. She held nothing back. And Marilyn Monroe still haunts people’s thoughts because she gave more than others did.
+Marilyn Monroe was a great actress and also a real enigma. What’s striking is that everyone loves her. Across all generations, people still feel tenderness, understanding and affection for her. Her memory remains vivid. She always wanted it to be better, more intense. She was in search of perfection, and it showed on screen in the way she gave herself completely. She held nothing back. And Marilyn Monroe still haunts people’s thoughts because she gave more than others did.
 
 **Question 28.** According to the author, what explains the public’s passion for the actress Marilyn Monroe?
 
@@ -846,10 +862,12 @@ was a great actress and also a real enigma. What’s striking is that everyone l
 
 ## Test 27 · Q27 — Un monde sans attente
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un monde sans attente](../../../static/study/images/ce/0a78d08602cf57a86cd2.webp)
+En écrivant à la main, chacun trouve sa manière de tracer son rythme et choisit son moment et ses mots. Le monde de la communication par textos, lui, est celui d’une communication homogène.
+
+Avec la numérisation des échanges, on ne connaît plus ==l’attente d’une lettre== ou d’une carte postale. Rendez-vous avec un ami : un SMS pour prévenir qu’on arrive ==dans cinq minutes==, un autre ==dès qu’on est arrivé==, un autre ==si on est en retard==. Bienvenue dans ==un monde sans attente==, où ==tous les vides doivent être comblés==.
 
 **Question 27.** Qu’apprend-on sur la communication numérique ?
 
@@ -914,10 +932,10 @@ Now that we communicate digitally, we no longer know what it’s like to wait fo
 
 ## Test 27 · Q26 — Les allers-retours des périurbains
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les allers-retours des périurbains](../../../static/study/images/ce/afbe8ec1930507ca2a8c.webp)
+Selon une analyse approfondie réalisée par l’agence d’urbanisation de la région d’Angers, la périurbanisation gagne du terrain. Ce terme un peu technique désigne l’installation à la campagne de personnes qui ==travaillent en zone urbaine et y reviennent pour différentes activités et services==. L’agence mène actuellement une étude sociologique pour mieux comprendre ce qui pousse les habitants à ==s’éloigner des métropoles==. Leurs motivations correspondant souvent au désir d’accéder à la propriété ou de trouver un logement adapté lorsque la famille s’agrandit.
 
 **Question 26.** Quelle est l’une des caractéristiques des périurbains ?
 
@@ -978,10 +996,12 @@ According to an in-depth analysis by the urban development agency for the Angers
 
 ## Test 27 · Q25 — Changer de métier en temps de crise
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Changer de métier en temps de crise](../../../static/study/images/ce/5e27d577dd494be4273f.webp)
+Les salariés européens seraient 74 % à ==songer à se reconvertir== et seuls 8 % se déclarent satisfaits de leur carrière. La crise économique actuelle, ==loin de décourager== les aspirants au changement, semble même ==précipiter les réorientations professionnelles volontaires==.
+
+Ce mouvement est à la fois individuel et social. Certes, l’individu, majeur et responsable, demeure l’acteur principal de sa reconversion. Mais la société, à tant valoriser le changement personnel, transforme le changement professionnel en expérience sociale. L’idée qu’==une autre vie est possible== est admise dans tous les niveaux de la société.
 
 **Question 25.** Quel phénomène associé à la crise économique est décrit dans ce texte ?
 
@@ -1044,10 +1064,12 @@ This trend is both individual and social. Admittedly, the individual, as a respo
 
 ## Test 27 · Q24 — Le covoiturage change de public
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le covoiturage change de public](../../../static/study/images/ce/40c5bc9d92795f81c3ab.webp)
+On réserve trop facilement le covoiturage aux ==étudiants sans un sou==. ==Les clichés== sont tenaces. ==Pourtant==, le temps de la petite annonce papier accrochée près de la machine à café est bel et bien terminé, les nouveaux moyens de communication ont changé les choses.
+
+L’organisation d’un trajet entre plusieurs personnes qui se rendent dans la même direction est devenue ==si simple et si efficace== avec ==les sites spécialisés== que le covoiturage est en train d’==élargir son public== et de gagner son statut de mode de transport ==à part entière==.
 
 **Question 24.** Quel développement connaît le covoiturage ?
 
@@ -1108,10 +1130,14 @@ Specialized websites have made it so easy and efficient for people heading in th
 
 ## Test 27 · Q23 — Avant de changer de métier
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Avant de changer de métier](../../../static/study/images/ce/3173b6e517597d0f7366.webp)
+Changer de métier : évitez les aléas !
+
+Changer de métier ne doit pas être une décision prise ==à la légère==. Il est important de prendre le temps de déterminer avec précision les raisons qui vous poussent à vouloir faire ce choix. Il est essentiel de bien s’orienter pour la recherche d’un nouveau travail, surtout si vous êtes ==dans le flou== par rapport à vos envies.
+
+==Faire le point sur vos compétences== vous permettra de déterminer ==vers quels secteurs== vous pouvez vous diriger. Avoir conscience de ==vos compétences== sera également un plus au moment de ==vous vendre== à un employeur potentiel.
 
 **Question 23.** Que conseille cet article à ceux qui désirent changer de métier ?
 
@@ -1175,10 +1201,12 @@ Taking stock of your skills will help you work out which fields you could go int
 
 ## Test 27 · Q22 — Pourquoi ce médecin a quitté la recherche
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Pourquoi ce médecin a quitté la recherche](../../../static/study/images/ce/be0e3de77a23e91a5b2c.webp)
+Un jour, en réfléchissant aux raisons qui m’avaient éloigné d’une carrière universitaire pourtant bien partie afin de me consacrer à mon travail de médecin praticien, j’ai compris que mon choix tenait en partie au fait que l’==on riait beaucoup plus au contact des êtres humains== plongés dans la vie qu’au contact des chercheurs. ==Comme un animal== qui migre vers le sud en hiver, j’avais suivi le soleil de cette vibration qui fabrique ==du bonheur, du lien==, de la santé.
+
+Je ne l’ai jamais regretté.
 
 **Question 22.** Qu’est-ce qui a guidé l’auteur dans ses choix professionnels ?
 
@@ -1230,8 +1258,6 @@ I have never regretted it.
 | au contact de | in the company of |
 | ne jamais regretter | never to regret |
 
-*Language note:* The comparison reads more naturally as *qu’au contact des chercheurs*.
-
 ### Reading strategies
 
 **Read around the long opening clause.** Join *un jour* straight to *j’ai compris que*. When you restore the middle, you’ll know which job he left and which one he chose.
@@ -1240,10 +1266,12 @@ I have never regretted it.
 
 ## Test 27 · Q21 — De nouveaux sièges sur les boulevards parisiens
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![De nouveaux sièges sur les boulevards parisiens](../../../static/study/images/ce/501d553146ebb123668d.webp)
+Les bons vieux bancs verts sur les trottoirs parisiens ont de la concurrence. ==Depuis le mois de décembre==, sur certains boulevards, un nouveau mobilier urbain a fait son apparition, avec ==12 modèles== de banquettes, chaises et tabourets. ==Pour la première fois==, la Ville de Paris ==recueille l’avis des usagers et des riverains==.
+
+Le traditionnel banc en fonte et bois a-t-il encore de l’avenir au milieu de ce mobilier futuriste ?
 
 **Question 21.** Quelle est l’originalité de ce projet de mobilier urbain ?
 
@@ -1306,10 +1334,14 @@ Does the traditional cast-iron and wooden bench still have a future among all th
 
 ## Test 27 · Q20 — Le prix des places pour Sète–Tours
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Le prix des places pour Sète–Tours](../../../static/study/images/ce/47a8622177e10b9af3c1.webp)
+MATCH SÈTE - TOURS
+Mercredi 12 novembre
+• Achats des billets aux ==points de vente habituels== : ==15 €==
+• Réduction pour les étudiants et les détenteurs de carte « Famille nombreuse ».
+• Vente aux guichets du stade, ==le soir même== : ==20 €==.
 
 **Question 20.** À quelle condition l’acheteur a-t-il un prix réduit ?
 
@@ -1340,7 +1372,7 @@ Wednesday, November 12
 
 **Answer: A**
 
-**A.** The usual outlets charge €15, whereas waiting until match night at the stadium costs €20. **Buying beforehand is the option that captures the €5 saving.**
+**A.** *Le soir même* means “on the night itself.” That’s when a ticket costs €20 at the stadium. The usual outlets sell it for €15 beforehand, so **buying in advance saves €5**.
 
 **B.** The notice covers one fixture only, with no multi-match package.
 
@@ -1369,10 +1401,16 @@ Wednesday, November 12
 
 ## Test 27 · Q19 — Les bienfaits du bavardage
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les bienfaits du bavardage](../../../static/study/images/ce/b7634f4a750163fd299c.webp)
+Pipelettes, soyez fières de l’être !
+
+D’après les psychologues, ce charmant défaut n’en est finalement pas un. S’il irrite parfois notre conjoint, le bavardage peut ==libérer les tensions== et s’avérer aussi efficace qu’une thérapie.
+
+==Papoter== avec sa voisine de table, la gardienne de l’immeuble ou sa coiffeuse, parler de tout et de rien, du beau temps qui s’en va et des vacances qui sont loin, ou encore des dernières tendances de la mode, cela n’a l’air de rien, mais c’est essentiel ! Ces bavardages nous permettent de ==nous évader du quotidien== et d’établir le contact avec les autres.
+
+D’autre part, quand les confidences se font plus sérieuses, ==formuler nos soucis== ou nos contrariétés nous aide à ==les relativiser== : ==cela soulage==.
 
 **Question 19.** D’après ce texte, dans quelle mesure le bavardage est-il positif ?
 
@@ -1439,10 +1477,10 @@ And when we start sharing more serious things, putting our worries or frustratio
 
 ## Test 27 · Q18 — Les cours le matin, le sport l’après-midi
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les cours le matin, le sport l’après-midi](../../../static/study/images/ce/1057e8183d4e407339ee.webp)
+L’expérience « cours le matin, sport l’après-midi », qui a commencé à la rentrée, concerne 7000 élèves, dans 120 lycées. Les parents affirment que « la santé de leur enfant a peu varié par rapport à l’an dernier ». Ils semblent avoir meilleur appétit et « ==ils parlent plus de leurs activités avec leurs parents== ». Cependant, il n’y a ==pas d’influence== sur la ponctualité, la concentration ou les résultats scolaires.
 
 **Question 18.** Quels sont les effets de cette expérience ?
 
@@ -1499,10 +1537,10 @@ The “classes in the morning, sports in the afternoon” experiment, which bega
 
 ## Test 27 · Q17 — L’achat d’un téléphone portable
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’achat d’un téléphone portable](../../../static/study/images/ce/2a98358ba51809bf098e.webp)
+Dans le secteur de la téléphonie mobile, il est indispensable d’avoir des boutiques. On tel possède déjà un petit réseau dans les grandes surfaces. En effet, malgré le développement d’internet, ==70 % des ventes== se font dans les magasins. Le téléphone mobile étant un objet technique, les clients ont besoin d’avoir ==quelqu’un en face d’eux== qui les rassure, ==qui leur explique le fonctionnement de l’appareil==. Le portable est devenu un objet complexe. Les utilisateurs se sentent ==plus en confiance== lorsqu’on peut leur apporter une aide ==au moment de l’achat==.
 
 **Question 17.** D’après ce document, pourquoi les clients préfèrent-ils acheter leur téléphone en magasin ?
 
@@ -1563,10 +1601,12 @@ In the mobile phone business, having shops is essential. On tel already has a sm
 
 ## Test 27 · Q16 — Une seconde vie pour les déchets
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une seconde vie pour les déchets](../../../static/study/images/ce/db37f6237fb6776a1f57.webp)
+« L’art et ses modes de production contribuent à sensibiliser les gens au développement durable », commente Élise Morin, créatrice de l’œuvre Waste Landscape composé ==de vieux CD==.
+
+« ==Le recyclage==, ça ne se passe pas que dans la poubelle », intervient le photographe Joachim Romain, dont le travail est centré sur ==les affiches promotionnelles==. « ==Les déchets sont partout==, on ne peut pas y échapper, on est envahi. Alors, ==pourquoi ne pas m’en servir== pour aller plus loin ? Pour montrer aux gens qu’à un moment, ces questions sur l’environnement vont arriver chez eux ».
 
 **Question 16.** Que proposent ces artistes ?
 
@@ -1597,7 +1637,7 @@ In the mobile phone business, having shops is essential. On tel already has a sm
 
 **A.** The clue is *composé de vieux CD*. The discs are the physical material of a work of art; no one needs to play them.
 
-**B.** Morin builds with old discs. Romain asks what he could do with the waste around him. **Both see a new use for objects that would otherwise be discarded.**
+**B.** Morin makes art with *de vieux CD*, old discs. Romain looks at waste and asks *pourquoi ne pas m’en servir*, “why not use it?” **Both give discarded objects a second use.**
 
 **C.** Raising awareness about the environment is an aim of their art. Neither artist says they want to enter political life.
 
@@ -1626,10 +1666,10 @@ In the mobile phone business, having shops is essential. On tel already has a sm
 
 ## Test 27 · Q15 — Les consignes des parents sur internet
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les consignes des parents sur internet](../../../static/study/images/ce/166f9ea9d84621be46d1.webp)
+==Plus de 95 %== des enfants français ==disent avoir reçu== les consignes parentales de base destinée à encadrer leur navigation sur internet : ne pas se rendre seul à un rendez-vous avec un inconnu, ne pas répondre aux messages de gens qu’ils ne connaissent pas, ne pas dévoiler d’informations privées, comme son nom, son adresse, celle de son école, etc. ==Mais, dans la réalité==, ==plus d’un enfant sur deux a le sentiment de pouvoir faire ce qu’il veut== sur internet ==sans que ses parents le sachent==.
 
 **Question 15.** D’après ce texte, comment la plupart des enfants se comportent-ils avec internet ?
 
@@ -1690,10 +1730,14 @@ More than 95% of French children say their parents have given them basic rules f
 
 ## Test 27 · Q14 — Le temps passé à surfer au bureau
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le temps passé à surfer au bureau](../../../static/study/images/ce/8870c8ca5839d2d9cf8c.webp)
+Selon une étude, les salariés passent chaque jour en moyenne une heure et demie à surfer au bureau et consacrent un peu plus d’une demi-heure à un ==usage professionnel==, contre ==53 minutes à des fins personnelles==. L’étude chiffre cette « ==chute de productivité== » à 12,4%.
+
+Concrètement, l’utilisation personnelle d’Internet au travail coûterait 26 jours par an à l’entreprise, soit ==près d’un mois de travail== !
+
+En comparant les catégories de sites les plus consultés entre 2010 et 2011, on remarque que les sites de jeux en ligne gagnent 5%, tandis que la vidéo progresse, elle, de 13%.
 
 **Question 14.** Qu’apprend-on sur les salariés qui utilisent Internet ?
 
@@ -1754,10 +1798,18 @@ Comparing the categories of most-visited sites between 2010 and 2011, we see tha
 
 ## Test 27 · Q13 — Le classement du salon automobile
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le classement du salon automobile](../../../static/study/images/ce/69ced1cae7ada21015a5.webp)
+Un salon automobile est un lieu de rêve, mais pas le salon de cette année.
+
+Voici mon classement des ==modèles les plus laids== :
+
+1. La V210 : un aspirateur sur quatre roues.
+2. La Tata Aria : pas chère, mais ==pas belle== non plus.
+3. Le cabriolet Aurus : ==plus large que haut==.
+
+Vivement l’année prochaine !
 
 **Question 13.** Quel est le problème de ces voitures ?
 
@@ -1820,10 +1872,12 @@ I can’t wait for next year!
 
 ## Test 27 · Q12 — De nouvelles chaises à l’école
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![De nouvelles chaises à l’école](../../../static/study/images/ce/0f7166062ac1ee32f4b1.webp)
+Les petits Allemands ont de la chance. Depuis quelques années, leurs établissements, de la maternelle au lycée, ont de nouvelles chaises aux formes arrondies et colorées. Ces chaises, pensées pour les besoins des écoliers, répondent à ==une nouvelle philosophie de l’enseignement==.
+
+Avant, il fallait ==rester immobile== et écouter ; aujourd’hui les psychologues pensent qu’il faut ==laisser les écoliers bouger==, en particulier les très jeunes enfants, car ==le mouvement aide à la concentration==. Il renforce ==également== la construction musculaire.
 
 **Question 12.** Pourquoi a-t-on remplacé le mobilier dans les écoles allemandes ?
 
@@ -1886,10 +1940,14 @@ Children used to have to sit still and listen. Today psychologists think pupils,
 
 ## Test 27 · Q11 — Un mot d’Anne pour Pierre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un mot d’Anne pour Pierre](../../../static/study/images/ce/4a731243f89817c2d864.webp)
+Pierre,
+
+Ce soir, je rentre tard. ==Peux-tu acheter du pain et du fromage== pour le dîner ?
+
+Anne
 
 **Question 11.** Que doit faire Pierre ?
 
@@ -1952,10 +2010,14 @@ Anne
 
 ## Test 27 · Q10 — La réunion du samedi
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![La réunion du samedi](../../../static/study/images/ce/0942ab5ce4461ca3444c.webp)
+==Chers collègues==,
+
+Nous vous informons que ==la réunion parents-professeurs== des classes de seconde prévue pour ce samedi est reportée au samedi prochain à midi. ==Votre présence est obligatoire==.
+
+==La direction du lycée==
 
 **Question 10.** À qui est adressé ce message ?
 
@@ -2018,10 +2080,10 @@ The high school administration
 
 ## Test 27 · Q9 — La Carte Jeunes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La Carte Jeunes](../../../static/study/images/ce/850096ad9bd4a9061b6d.webp)
+L’Union européenne va offrir une « carte jeune » aux étudiants du continent qui ont vingt ans cette année. ==Pendant un mois maximum==, les jeunes pourront ==prendre le train gratuitement== pour ==visiter plus de quinze pays==.
 
 **Question 9.** Qu’est-ce qui est proposé aux jeunes Européens ?
 
@@ -2077,10 +2139,17 @@ The European Union is going to offer a “Youth Card” to students on the conti
 
 ## Test 27 · Q8 — Une offre du centre de français
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Une offre du centre de français](../../../static/study/images/ce/2058747513fe4889cef2.webp)
+Chers étudiants,
+
+Nous avons le plaisir de vous informer que notre centre vous offre ==moins 10 % sur le prix== de ses cours de français. Vous pouvez bénéficier de cette offre spéciale pour ==un stage d’une ou plusieurs semaines de juin à septembre==.
+
+Vous trouverez le calendrier et le programme des formations sur notre site : www.coursdefrançais.org
+
+Cordialement,
+La responsable des cours
 
 **Question 8.** Dans ce message, que propose-t-on aux étudiants ?
 
@@ -2146,10 +2215,15 @@ The course coordinator
 
 ## Test 27 · Q7 — En route pour l’anniversaire de Raphael
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![En route pour l’anniversaire de Raphael](../../../static/study/images/ce/f035ca57e62dc560481b.webp)
+Adèle,
+
+N’oublie pas l’anniversaire de Raphael ! ==On pourrait partir vers 19 h== et ==aller ensemble chez lui== : ==où est-ce qu’on se retrouve== ? ==Si tu ne peux pas venir== finalement, appelle-moi !
+
+Bonne journée,
+Camille
 
 **Question 7.** Pourquoi est-ce que Camille écrit ce message à Adèle ?
 
@@ -2213,10 +2287,16 @@ Camille
 
 ## Test 27 · Q6 — Un mot des Garnier aux voisins
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un mot des Garnier aux voisins](../../../static/study/images/ce/e6eb879536f29367ca5a.webp)
+==Nous avons prévu quelques réparations dans l’appartement à la fin de la semaine==.
+
+Veuillez nous excuser pour ==le bruit==.
+
+M. et Mme Garnier
+7, avenue du Général Leclerc
+Appt. 307
 
 **Question 6.** Qu’est-ce que M. et Mme Garnier annoncent à leurs voisins ?
 
@@ -2230,7 +2310,7 @@ We’ve arranged for some repairs to the apartment at the end of the week.
 Please excuse the noise.
 
 Mr and Mrs Garnier
-7 janvier du Général Leclerc
+7, avenue du Général Leclerc
 Apt. 307
 
 **Question 6.** What are Mr and Mrs Garnier telling their neighbours?
@@ -2280,10 +2360,19 @@ Apt. 307
 
 ## Test 27 · Q5 — L’arrivée de M. Lefort à Lyon
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![L’arrivée de M. Lefort à Lyon](../../../static/study/images/ce/92049eeb83736fa28129.webp)
+De : Société BALY INFORMATIQUE
+À : Monsieur Lefort
+Objet : Printemps des conférences – Lyon
+
+Monsieur,
+
+==Une voiture de notre société va nous attendre à votre arrivée== à l’aéroport (porte F) ==pour vous conduire== au Palais des Congrès.
+
+Cordialement,
+Mme Deor
 
 **Question 5.** Comment est-ce que M. Lefort va aller au Palais des Congrès ?
 
@@ -2349,10 +2438,14 @@ Ms Deor
 
 ## Test 27 · Q4 — La réunion de Jean en salle 20
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![La réunion de Jean en salle 20](../../../static/study/images/ce/8641567449a9643b64b5.webp)
+Pascal,
+
+==nous sommes en réunion== sur ==la publicité du jus de fruit== Koj. C’est en salle 20.
+
+Jean
 
 **Question 4.** Où est Jean ?
 
@@ -2389,7 +2482,7 @@ Jean
 
 **C.** This takes the product name as evidence of a shop. The message concerns discussing an advertisement, not selling or buying juice.
 
-**D.** Jean says he is in a meeting in a numbered room about a product’s advertising, which fits **a workplace or company setting**.
+**D.** *Nous sommes en réunion* means “we’re in a meeting.” The subject is *la publicité du jus de fruit*, an advertising campaign for a product. **A company is the setting that fits both details.**
 
 </details>
 
@@ -2412,10 +2505,16 @@ Jean
 
 ## Test 27 · Q3 — Un samedi au club des enfants
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Un samedi au club des enfants](../../../static/study/images/ce/fddfbf23b41020c63073.webp)
+AU CLUB DES ENFANTS
+==CINÉ-GOÛTER==
+
+SAMEDI 16 HEURES – SALLE DES JOUETS
+
+« ==L’HISTOIRE SANS FIN== »
+(DE W. PETERSEN) – ==1 H 35==
 
 **Question 3.** Que propose le club des enfants samedi ?
 
@@ -2479,10 +2578,12 @@ SATURDAY AT 4 P.M. – TOY ROOM
 
 ## Test 27 · Q2 — Travaux dans une station de métro
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Travaux dans une station de métro](../../../static/study/images/ce/00aab7296be347b321a7.webp)
+ATTENTION !
+
+==Du 10 avril au 15 septembre==, ==les ascenseurs== de votre station de métro ==sont en réparation==. Pour faciliter vos déplacements, les installations changent. Pendant les travaux, ==prenez l’escalier à droite des guichets==.
 
 **Question 2.** Qu’est-ce qui est fermé du 10 avril au 15 septembre ?
 
@@ -2542,10 +2643,11 @@ From April 10 to September 15, the elevators at your metro station are being rep
 
 ## Test 27 · Q1 — Le coup de téléphone de M. Redon
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le coup de téléphone de M. Redon](../../../static/study/images/ce/89001797ae23e97d589c.webp)
+Paul,
+M. Redon a téléphoné. Il ==ne vient pas aujourd’hui car il a la grippe==.
 
 **Question 1.** Pourquoi est-ce que M. Redon annule son rendez-vous ?
 

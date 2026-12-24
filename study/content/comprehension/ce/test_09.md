@@ -61,10 +61,16 @@ Try Q30 and Q35 with two columns: “What we know” and “What might explain i
 
 ## Test 9 · Q39 — Les nouvelles du monde sur notre téléphone
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les nouvelles du monde sur notre téléphone](../../../static/study/images/ce/8c39c6f435eb479da71f.webp)
+Une époque inimaginable pour un enfant d’aujourd’hui : ce temps où les parents n’avaient pas Internet et leur progéniture, pas de portable. Les parents les plus au fait s’informaient sur le monde ==une, voire deux fois par jour==.
+
+==Maintenant== nous savons qu’il va mal tout le temps. ==Chaque seconde==, une mauvaise nouvelle tombe ==de l’autre bout du globe== dans notre smartphone.
+
+En quelques années, nous avons basculé dans un nouveau monde. Plus grand, immense même, tissé de rencontres improbables et d’opportunités fabuleuses, ==mais aussi== surpeuplé de contrées hostiles et de tribus numériques agressives.
+
+Notre nouvelle vie est absolument excitante, vertigineuse même. Mais, justement, il tient à nous de ==dompter ce vertige==.
 
 **Question 39.** Que constate ce journaliste ?
 
@@ -131,10 +137,14 @@ Our new life is tremendously exciting, dizzyingly so. But that’s precisely why
 
 ## Test 9 · Q38 — Le parcours de Roméo et Juliette dans « Pars avec lui »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le parcours de Roméo et Juliette dans « Pars avec lui »](../../../static/study/images/ce/08c6d312b132f05c8aef.webp)
+==Ça pourrait être== une tragédie, avec les meilleurs ingrédients du genre : rencontres hasardeuses de personnages abîmés par ==un lourd passé==, malheurs successifs et révélations inattendues…
+
+Sauf qu’entre le jeune pompier Roméo et l’infirmière Juliette victime de la cruauté de son compagnon, le chemin tracé par Agnès Ledig dans son roman Pars avec lui est plein de pudeur, riche de personnages ordinaires, mais surprenants, vrais, mais imprévisibles, dans une France provinciale qu’on décrit trop peu.
+
+Il y a chez eux une envie de dire, ==d’avouer== ce qui fut trop longtemps caché. Ainsi l’histoire se fait-elle ==peu à peu libération et rédemption==. Avec un art direct et familier de conteuse, l’auteure offre à ses personnages un espoir, ==un bonheur encore possible==.
 
 **Question 38.** D’après la critique, quel est l’atout principal du roman d’Agnès Ledig ?
 
@@ -198,10 +208,14 @@ They long to speak out, to admit what’s been hidden for too long. Little by li
 
 ## Test 9 · Q37 — Le projet de l’université de Nantes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le projet de l’université de Nantes](../../../static/study/images/ce/9f57b75654421eb1ac01.webp)
+L’avenir est dans la formation de la jeunesse, dans l’innovation, dans la recherche. Pour prendre pleinement ses responsabilités, l’université de Nantes propose un nouveau modèle universitaire en France, décloisonné, qui rassemble les acteurs de l’enseignement supérieur et de la recherche (grandes écoles, organismes de recherche, centre hospitalier universitaire...).
+
+Ce nouveau modèle remet au centre des préoccupations la question de ==l’accès== à un enseignement supérieur qualitatif ==pour le plus grand nombre==. Il a l’ambition de créer les conditions de réussite et d’épanouissement pour ==tous ses étudiants== et de permettre des innovations majeures.
+
+Au travers de ce projet de nouvelle université, le président et son équipe défendent une vision innovante et proposent un nouveau modèle qui conjugue exigence et main tendue, ==excellence et lien social==.
 
 **Question 37.** Quel est l’objectif de cette université ?
 
@@ -263,10 +277,14 @@ Through this new university project, the president and his team champion an inno
 
 ## Test 9 · Q36 — Dans le bureau de mon grand-père
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="book">
 <summary>Document et question</summary>
 
-![Dans le bureau de mon grand-père](../../../static/study/images/ce/0e4ad694ae7a1d2c5468.webp)
+J’ai commencé ma vie comme je la finirai sans doute : au milieu des livres. ==Dans le bureau de mon grand-père==, il y en avait partout ; défense était faite de les épousseter sauf une fois l’an, avant la rentrée d’octobre.
+
+==Je ne savais pas encore lire== que, déjà, je les révérais. ==Je les touchais en cachette pour honorer mes mains de leur poussière==, mais je ne savais trop qu’en faire.
+
+Mon grand-père maniait ces objets culturels avec une dextérité d’officiant. ==Je l’ai vu mille fois== se lever d’un air absent, faire le tour de sa table, traverser la pièce en deux enjambées, prendre un volume sans hésiter, le feuilleter en regagnant son fauteuil puis, à peine assis, l’ouvrir d’un coup sec à la bonne page.
 
 **Question 36.** Que fait l’écrivain dans cet extrait ?
 
@@ -297,7 +315,7 @@ My grandfather handled these objects of culture with the deftness of a priest pe
 
 **Answer: A**
 
-**A.** The narrator goes back to a time before he could read. He remembers the dust on his hands and can still trace his grandfather’s steps to the shelf and back. **He’s bringing a familiar childhood scene in his grandfather’s study back to life.**
+**A.** *Je ne savais pas encore lire* takes us back to early childhood. The dust on the narrator’s hands and the grandfather’s familiar movements by the bookshelf make the scene vivid. **He’s reliving a childhood memory in the family study.**
 
 **B.** There’s a ban, but read the verb after *défense était faite de*: *les épousseter* means “to dust them”. The rule concerns cleaning the books, not children entering the room.
 
@@ -331,10 +349,16 @@ My grandfather handled these objects of culture with the deftness of a priest pe
 
 ## Test 9 · Q35 — La génération Y face à la précarité
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La génération Y face à la précarité](../../../static/study/images/ce/2e2acc430f01e3651759.webp)
+La génération Y, ce sont les 20-30 ans qui ont grandi avec les nouvelles technologies. Phénomène de société, ils sont ultra-connectés et surfent sur les réseaux sociaux, disposant de compétences que ne détenaient pas leurs aînés.
+
+Une autre caractéristique les rassemble, la précarité au travail : 25 % des jeunes sont au chômage, d’autres ont des emplois temporaires. Conséquence : ==on les présente== comme sans illusions, peu impliqués au travail, individualistes et réfractaires à l’autorité.
+
+==Pourtant==, cette précarité ==aurait du bon== : elle ==pousserait== la génération Y à ==se prendre en charge== plus que ses aînés, ==en créant ses propres entreprises==.
+
+==Cependant==, des sociologues ont montré qu’il est très difficile de distinguer l’effet d’âge de l’effet période économique sur les attitudes au travail.
 
 **Question 35.** D’après ce texte, de quelle qualité serait dotée la génération Y ?
 
@@ -400,10 +424,16 @@ However, sociologists have shown that it’s very difficult to tell how much peo
 
 ## Test 9 · Q34 — L’apprentissage en Europe
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’apprentissage en Europe](../../../static/study/images/ce/4fde45dd6155e0516cf9.webp)
+L’apprentissage en Europe
+
+==À l’heure actuelle==, l’utilisation des nouvelles technologies de l’information et de la communication (TIC) dans les salles de classe est rare. Les établissements travaillent encore selon ==un modèle ancien de l’éducation==.
+
+Cela signifie que les établissements n’ont pas pu se détacher d’une structure trop rigide : ils fondent leurs ressources d’enseignement sur des manuels, ont peu recours aux connaissances mises à leur portée grâce à la mondialisation et travaillent au sein d’espaces d’apprentissage très spécifiques.
+
+Les établissements appliquent toujours une philosophie plus caractéristique du XIXe siècle (industriel) que du XXIe siècle (informationnel). L’enseignement se caractérise actuellement par ==des établissements du XIXe siècle== dans lesquels ==des enseignants du XXe siècle== travaillent auprès d’==étudiants du XXIe siècle==.
 
 **Question 34.** Que présente l’auteur de l’article ?
 
@@ -442,7 +472,7 @@ Schools still follow a philosophy more typical of the industrial 19th century th
 
 **C.** Textbooks and technology are both mentioned, so this is a tempting choice. But they are examples of a rigid school system. A list of resources wouldn’t explain why the writer also compares institutions, teachers and students across three centuries.
 
-**D.** The closing image puts 19th-century schools, 20th-century teachers and 21st-century students in one room. **The writer is examining how an older school system fits the society and learners of today.** The examples about technology and textbooks help explain that mismatch.
+**D.** The ending puts *des enseignants du XXe siècle*, 20th-century teachers, in 19th-century schools with 21st-century pupils. It’s a vivid way of asking whether *un modèle ancien*, an old school system, still fits today’s world. **The writer is examining how schools have kept pace with changes in society.**
 
 </details>
 
@@ -469,10 +499,12 @@ Schools still follow a philosophy more typical of the industrial 19th century th
 
 ## Test 9 · Q33 — La gratuité des transports en commun
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La gratuité des transports en commun](../../../static/study/images/ce/02e4254e58633661d851.webp)
+Certains économistes spécialisés dans la politique en matière de mobilité estiment que la gratuité des transports en commun n’est pas souhaitable. Pour eux, la question de savoir ==qui va les financer== est ==un peu simpliste== :
+
+« La gratuité existe déjà dans notre pays. Il y a une quinzaine de réseaux en dehors de l’Île-de-France qui le font déjà totalement. Le problème actuel est celui des ressources. ==En effet==, les réseaux des grandes métropoles ne sont pas formatés pour pouvoir ==absorber ce supplément de fréquentation==. Et donc de ce point de vue, il n’est pas possible de se poser la question de la gratuité, avant de savoir ==quelle offre== sera proposée aux usagers qui voyagent sur le réseau. »
 
 **Question 33.** D’après ces spécialistes, quel est le fond du problème de la gratuité des transports ?
 
@@ -535,10 +567,10 @@ Some economists who specialize in transport policy think making public transport
 
 ## Test 9 · Q32 — Les parents face aux jeux vidéo de leurs enfants
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les parents face aux jeux vidéo de leurs enfants](../../../static/study/images/ce/c7104d2297c74a5f3a90.webp)
+Au début de l’adolescence, vers 11-12 ans, les enfants aspirent à l’autonomie. C’est à cette période que les écrans jouent un rôle important au niveau de leur intégration sociale mais aussi que les risques d’excès se profilent. « Les parents doivent abandonner leur position de prescription et passer à ==une position d’accompagnement== ». Le docteur Huerre leur recommande donc d’explorer ==avec leur enfant== les jeux qui l’intéressent et la manière qu’il a de circuler sur la toile, afin de faciliter les échanges. « Au lieu d’avoir peur des jeux vidéo, demandez-lui ==de vous les montrer== et n’hésitez pas à ==jouer avec lui==. Certains procurent un réel plaisir visuel et esthétique » conseille-t-il.
 
 **Question 32.** Que préconise le médecin aux parents ?
 
@@ -596,10 +628,14 @@ At the start of adolescence, around age 11 or 12, children long for independence
 
 ## Test 9 · Q31 — Qui paie le photographe ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Qui paie le photographe ?](../../../static/study/images/ce/50373c56b37c9cf3a2ee.webp)
+Il ne viendrait à personne l’idée d’entrer dans un cinéma ou un théâtre ==sans payer sa place==, ni à ces industries de ne pas rémunérer leurs auteurs.
+
+De nombreux festivals ou lieux dédiés à la photographie se targuent ==pourtant== de la gratuité de leurs expositions. D’autant plus que, dans la majorité des cas, il est admis qu’==aucun budget ni aucun droit d’auteur== ne soient prévus pour le photographe.
+
+Même si le motif initial de rendre la photographie accessible à tous est plus que légitime, ce qui choquerait pour tout autre secteur ou corps de métier n’offusque personne dès lors qu’il s’agit du photographe, ==pourtant== producteur de la matière première de ces activités.
 
 **Question 31.** Que constate l’auteur de l’article ?
 
@@ -659,10 +695,14 @@ The original aim of making photography accessible to everyone is entirely legiti
 
 ## Test 9 · Q30 — Ce que révèle une étude sur le sommeil
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce que révèle une étude sur le sommeil](../../../static/study/images/ce/81121a8ec3542824e4de.webp)
+Ne pas assez dormir plusieurs nuits de suite perturbe, tout le monde s’en rend compte. Ce qui est moins visible, c’est comment cela affecte notre santé. (…)
+
+Des scientifiques ont montré que ==le manque de sommeil modifiait l’intensité de l’activité de plus de 700 gènes==, parmi eux ==ceux liés au stress et à la lutte contre les maladies==.
+
+Mais ==ils ne peuvent encore dire== si ces modifications des gènes sont une réponse de court terme et sans danger à un sommeil de mauvaise qualité, un signe d’adaptation du corps à la privation de sommeil, ou ==un danger potentiel pour la santé==.
 
 **Question 30.** Qu’est-ce que les scientifiques ont découvert concernant le manque de sommeil ?
 
@@ -727,10 +767,14 @@ But they can’t yet say whether these changes in gene activity are a harmless s
 
 ## Test 9 · Q29 — Du livre à l’écran, un cerveau qui évolue
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Du livre à l’écran, un cerveau qui évolue](../../../static/study/images/ce/6c6e582eca83cacc96e7.webp)
+- En tant que philosophe, que répondez-vous à ceux qui s’inquiètent de voir évoluer les jeunes dans l’univers virtuel des nouvelles technologies?
+
+- Rendez-vous compte que la culture est à la portée de chacun ! Quel progrès ! On sait que ==les nouvelles technologies n’activent pas les mêmes régions du cerveau que les livres==. Cet organe évolue, de la même façon qu’il avait déjà révélé des capacités nouvelles lorsqu’on est passé ==de l’oral à l’écrit==. Que faisaient nos neurones avant l’invention de l’écriture ? ==Les facultés cognitives ne sont pas stables== chez l’homme, c’est très intéressant.
+
+C’est ma réponse aux vieux grognons qui accusent les jeunes de ne plus avoir de mémoire. Ils jugent avec les facultés cognitives qui sont les leurs, sans admettre que ==le cerveau évolue==.
 
 **Question 29.** Quel est l’avis de ce philosophe concernant les nouvelles technologies ?
 
@@ -792,10 +836,12 @@ That’s my answer to the old grouches who accuse young people of no longer havi
 
 ## Test 9 · Q28 — Le dernier article de Kelly H.
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le dernier article de Kelly H.](../../../static/study/images/ce/5406baecc4cd923a5db9.webp)
+Elle écrivait récemment ==sa dernière chronique==, lancée comme un appel à la résistance. « Je m’en vais et je pense que vous devriez me rejoindre… » La journaliste Kelly H. annonçait trois choses : qu’==elle démissionnait== après une longue carrière dans un prestigieux quotidien, qu’elle devenait ==professeure de mathématiques== et qu’elle créait ==une fondation== pour encourager d’anciens entrepreneurs à devenir enseignant. « Vous avez eu une carrière à succès. ==Maintenant== faites quelque chose de plus important ! ==Enseignez== ! »
+
+En tant que journaliste, elle avait effectué des enquêtes sur la vie des cadres supérieurs en ridiculisant le plus souvent l’engouement pour les concepts managériaux en vogue et en soulignant les crises existentielles des cadres.
 
 **Question 28.** Quelle est la nouvelle priorité de Kelly H ?
 
@@ -857,10 +903,14 @@ As a journalist, she had investigated the lives of senior executives, usually po
 
 ## Test 9 · Q27 — Des écrans sur les quais du métro lyonnais
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des écrans sur les quais du métro lyonnais](../../../static/study/images/ce/e81503fcf36de98bde2c.webp)
+Prendre le métro à Lyon est devenu compliqué pour celui qui ne veut pas ==se faire racoler==. En découvrant l’écran publicitaire géant installé à la station Bellecour, ==j’ai été sidéré==.
+
+Le publicitaire, qui a reçu la bénédiction des élus pour installer cet écran géant et près de cent écrans de télévision de 2 m² sur les quais, ==peut être fier de lui==. ==Il se félicite== d’ailleurs, sur son site Internet, de « susciter encore plus d’émotion ».
+
+Générer des sentiments, de la peur ou de la joie, c’est s’assurer que le message publicitaire aura ==plus d’impact==. Il pourra alors vendre plus cher aux marques le droit d’==accaparer toujours plus notre attention==.
 
 **Question 27.** Quelle est l’attitude de l’auteur vis-à-vis de cette campagne publicitaire ?
 
@@ -924,10 +974,14 @@ Arousing feelings, whether fear or joy, is a way to make sure an advertising mes
 
 ## Test 9 · Q26 — Les technologies vertes et l’effet rebond
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les technologies vertes et l’effet rebond](../../../static/study/images/ce/5da7ab4066476019ba95.webp)
+Selon plusieurs scientifiques, les nouvelles solutions « écologiques », comme la voiture électrique, tendent en fait à accroître l’activité économique et ne pourront pas préserver notre modèle de développement.
+
+Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, le problème des technologies ==dites « vertes== » est principalement dû à ==l’effet rebond==, ==c’est-à-dire l’augmentation de l’activité globale== qu’entraîne toute découverte ou amélioration technologique.
+
+Ainsi, une véritable approche écologique devrait obligatoirement comporter ==une part de sobriété==, grâce à laquelle le progrès technique servirait ==une réduction de la consommation==.
 
 **Question 26.** Que pense l’auteur des nouvelles solutions écologiques ?
 
@@ -992,10 +1046,16 @@ A genuinely green approach would therefore have to include some restraint in how
 
 ## Test 9 · Q25 — Comment attirer de nouveaux enseignants ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Comment attirer de nouveaux enseignants ?](../../../static/study/images/ce/da67898ae902fefb314c.webp)
+Le ministère de l’Éducation nationale prépare une ==campagne promotionnelle== afin de revaloriser le métier d’enseignant.
+
+En effet, s’il a supprimé des milliers de postes ces dernières années, il peine cependant à embaucher des professeurs. La présidente de la première organisation syndicale enseignante du pays ne décolère pas.
+
+« Le ministère prend le problème ==à l’envers==. Ce n’est pas en faisant de la communication que nous rendrons le métier d’enseignant attractif, proteste la syndicaliste. Comment donner envie aux étudiants de devenir enseignant quand on leur supprime ==leur formation== ? »
+
+==Pour elle==, l’attractivité du métier passe aussi par ==une revalorisation de la paie==. Or, le gouvernement a annoncé ==un gel des salaires== dans la Fonction publique.
 
 **Question 25.** Comment rendre le métier d’enseignant plus attirant ?
 
@@ -1061,10 +1121,14 @@ In her view, making teaching attractive also means raising teachers’ pay. Yet 
 
 ## Test 9 · Q24 — Les monnaies locales en France
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les monnaies locales en France](../../../static/study/images/ce/cbcbb9f87c4f965f70f1.webp)
+Plus de trente monnaies locales circulent en France, la plupart sont créées et pilotées par des groupes de citoyens. En version papier ou exclusivement numériques, elles dessinent une nouvelle carte économique des villes, fondée sur le développement local des entreprises et la promotion ==des circuits courts==.
+
+Ces nouveaux moyens de paiement ==complémentaires de l’euro== se veulent aussi des outils de réappropriation de l’économie locale par les habitants.
+
+Si leurs effets sur l’environnement sont ==moins mesurables== que les impacts économiques et sociaux, les monnaies locales restent des outils intéressants pour encourager l’adoption de ==comportements plus écologiques==. Elles ==orientent ainsi le consommateur== vers des acteurs économiques ==plus respectueux de la planète==.
 
 **Question 24.** Selon cet article, quel intérêt présentent les monnaies locales ?
 
@@ -1128,10 +1192,20 @@ Although their environmental effects are harder to measure than their economic a
 
 ## Test 9 · Q23 — La navigation au large d’Ouessant
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La navigation au large d’Ouessant](../../../static/study/images/ce/f570b2efc6330e4ca0f6.webp)
+Marins au long cours depuis le XVIIIe siècle, les hommes d’Ouessant embarquaient dans la navigation marchande ou la Royale. Et les femmes, restées seules sur l’île, labouraient la terre.
+
+« Qui voit Ouessant voit son sang », prétend le dicton marin.
+
+La légende populaire a doté d’une sinistre réputation cette « île d’épouvante », qui faisait trembler les capitaines tant les tempêtes y sont violentes, ==les eaux traîtresses== et les écueils sournois.
+
+Pour protéger les côtes, ==furent institués les fameux rails== au large d’Ouessant.
+
+Édifiée au début des années 80, ==la tour-radar== assure ==la surveillance== de ==ces autoroutes maritimes==.
+
+Et fort heureusement, la carte des naufrages a perdu de son actualité.
 
 **Question 23.** À quelle évolution le texte fait-il référence ?
 
@@ -1201,10 +1275,14 @@ Fortunately, the map of shipwrecks is no longer quite so relevant.
 
 ## Test 9 · Q22 — Les loups de Yellowstone
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les loups de Yellowstone](../../../static/study/images/ce/e832372ca31ddb57b25e.webp)
+La décision du gouvernement d’abattre 40 loups a fait grincer les dents d’un grand nombre d’organisations non gouvernementales. L’espèce est en effet sur la liste rouge des animaux en voie d’extinction de l’Office National de la Chasse et de la Faune Sauvage.
+
+Selon une étude scientifique récente, ==la disparition du loup== dans le parc de Yellowstone aux États-Unis ==a perturbé== tout un écosystème. Certaines espèces consommatrices d’arbres et d’arbustes que le canidé chassait ==ont proliféré== au point de ==menacer la végétation==.
+
+De surcroît, le loup aurait d’autres bienfaits : prédateur opportuniste, il cible ==les proies les plus fragiles== ou en mauvaise santé favorisant ainsi la vigueur des espèces qu’il traque.
 
 **Question 22.** Qu’apprend-on sur les loups ?
 
@@ -1237,7 +1315,7 @@ What’s more, wolves may have other benefits. As opportunistic predators, they 
 
 **A.** The article says wolves disappeared from a park. It doesn’t say their habitat was shrinking or explain their disappearance by a loss of land.
 
-**B.** Once the wolves disappeared, the animals they hunted multiplied and ate enough to threaten the vegetation. **By keeping those animals in check, wolves help plants and other species survive together.** That’s how a predator can help protect biodiversity.
+**B.** After *la disparition du loup*, the animals wolves used to hunt *ont proliféré*, multiplied, and began to threaten the vegetation. **By keeping those animals in check, wolves help other species survive.** That’s how they protect biodiversity.
 
 **C.** We hear why some groups oppose killing wolves, but there’s no comparison between how dangerous people think wolves are and how dangerous they really are.
 
@@ -1268,10 +1346,14 @@ What’s more, wolves may have other benefits. As opportunistic predators, they 
 
 ## Test 9 · Q21 — La voix de la poupée Théo
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La voix de la poupée Théo](../../../static/study/images/ce/7f1b78f7dbd4223a7994.webp)
+Théo, ==la poupée== « inter-affective ».
+
+Théo a ==deux ans==. Il mesure 52 cm et communique spontanément avec sa maman. Lancé par Berchet, ==ce robot== est bourré d’électronique et de capteurs pour interagir avec l’enfant.
+
+Ainsi, Théo dort lorsqu’il fait nuit, se réveille au lever du jour, réclame à manger ou à boire et même à aller au pot. ==Sa voix numérisée== est ==d’un naturel confondant==. Surtout, il s’adapte aux capacités de jeux de chaque enfant : plus il manifestera son désir de jouer, plus le jouet sera réactif.
 
 **Question 21.** La voix numérisée de Théo est d’un « naturel confondant », ce qui signifie qu’elle :
 
@@ -1335,10 +1417,18 @@ Théo sleeps when it’s dark, wakes at daybreak, asks for food or a drink and e
 
 ## Test 9 · Q20 — Une réservation aux Barques
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Une réservation aux Barques](../../../static/study/images/ce/f3e5ca9b1328d8334493.webp)
+De : Camping « Les Barques »
+À : Madame Baril
+Objet : Réservation
+Madame,
+Suite à votre demande, nous vous informons que nous avons un ==emplacement disponible== pour la semaine du 10 au 17 août.
+==Merci de confirmer rapidement votre venue==.
+Je vous rappelle que les réservations se font ==uniquement par Internet==.
+Cordialement,
+La direction du camping « Les Barques »
 
 **Question 20.** Que doit faire madame Baril ?
 
@@ -1403,10 +1493,21 @@ The management of Les Barques campsite
 
 ## Test 9 · Q19 — Deux classes sous deux ciels
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Deux classes sous deux ciels](../../../static/study/images/ce/bb9561153b75ffc3b0f9.webp)
+Recherche de partenaire pour un projet collaboratif par Internet.
+
+Pour inscrire votre classe à ce projet, communiquez directement avec la personne responsable ou suivez la consigne indiquée, selon le cas.
+
+Titre : Comparaison des constellations entre les hémisphères ==nord et sud==
+
+Personne responsable : Sandrine Grun
+Adresse électronique : sandrine.grun@collegerenoir.fr
+Pays d’origine : France
+Domaine concerné : astronomie/sciences de l’espace
+
+Description : un ==groupe d’élèves== participant à un atelier d’astronomie avec leur professeur de sciences physiques souhaiterait ==comparer les constellations== des hémisphères ==nord et sud== et étudier leurs histoires. Ces élèves recherchent un ==groupe d’élèves== situé dans l’hémisphère sud, parlant français. Ils voudraient commencer le projet entre élèves à la rentrée de septembre. Mais le travail entre professeurs pourrait commencer avant.
 
 **Question 19.** En quoi consiste le projet décrit dans cette annonce ?
 
@@ -1471,10 +1572,16 @@ Description: A group of students taking part in an astronomy workshop with their
 
 ## Test 9 · Q18 — Les consignes de tri des cartons
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Les consignes de tri des cartons](../../../static/study/images/ce/42bf37e2ace902ba2079.webp)
+RAPPEL
+
+Pour un tri efficace des ordures, ==ne jeter dans les poubelles jaunes que les petits cartons== tels que paquets de céréales ou de produits laitiers.
+
+Les couvercles de ces poubelles ont ==un trou de la taille des cartons== et ne peuvent pas être ouverts complètement, afin d’éviter le mélange des ordures.
+
+==Les gros cartons== vont avec ==les ordures ménagères==. Les poubelles sont vidées tous les mardis.
 
 **Question 18.** À quoi faut-il faire attention en triant les déchets ?
 
@@ -1540,10 +1647,14 @@ Large boxes go with household waste. The bins are emptied every Tuesday.
 
 ## Test 9 · Q17 — La presse à écouter dans les transports
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![La presse à écouter dans les transports](../../../static/study/images/ce/e8230c2ef7ed8e660f5c.webp)
+Vous n’avez plus le courage d’==ouvrir un magazine==, vous ne prenez plus le temps de lire, votre ==emploi du temps== est surchargé, vous passez du temps ==dans les transports==…
+
+Alors, retrouvez le plaisir de la lecture différemment. Socrate Éditions transforme ==la presse écrite en presse audio== et garantit la qualité de la lecture ==grâce à des comédiens==. Vous suivez ainsi ==l’actualité== et vous continuez à vous informer.
+
+Retrouvez nos offres sur notre site Internet.
 
 **Question 17.** Que propose cet éditeur ?
 
@@ -1606,10 +1717,14 @@ Find our offers on our website.
 
 ## Test 9 · Q16 — La place du raisin bio français
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La place du raisin bio français](../../../static/study/images/ce/bbfcb3ef01b1d67d0750.webp)
+C’est en France que ==se tient le salon== du raisin biologique. Avec 600 professionnels venus de quarante pays, c’est le salon bio ==le plus important en Europe==.
+
+==Pourtant==, si l’Europe produit la plus grande part de raisin bio, avec ==88 % des surfaces== biologiques dans le monde, ==la France n’est pas championne== en la matière !
+
+L’année dernière, l’agriculture biologique concernait ==seulement 4 %== de la production française… On parle toujours plus du bio qu’on ne le consomme.
 
 **Question 16.** Quelle est la situation du marché français dans la culture du raisin biologique ?
 
@@ -1673,10 +1788,12 @@ Last year, organic farming accounted for just 4% of French production… We stil
 
 ## Test 9 · Q15 — Une croisière avec Clément et Marine
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une croisière avec Clément et Marine](../../../static/study/images/ce/a1f7a23d2640f8cce044.webp)
+Vous pensez qu’il est un peu fou de partir en bateau avec des enfants? Clément, Marine et leurs deux filles de six et deux ans devraient vous inspirer. Tous les quatre ou à plusieurs familles, ils maintiennent le rythme d’une croisière par an.
+
+« Des vacances où ==on déconnecte== à l’instant même où on pose le pied ==sur le pont== », dit Clément. « Une vie ==en contact permanent avec la nature==, l’océan, les côtes sauvages, ==les dauphins== ...» rajoute Marine.
 
 **Question 15.** Selon Marine et Clément, que permettent des vacances en bateau ?
 
@@ -1735,10 +1852,18 @@ Do you think it is a little crazy to go sailing with children? Clément, Marine,
 
 ## Test 9 · Q14 — Les préparatifs de la fête chez Romuald
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Les préparatifs de la fête chez Romuald](../../../static/study/images/ce/dbddd9a16cc26e4fb659.webp)
+Martine,
+
+C’est d’accord, nous pouvons faire une fête ==chez moi== samedi prochain. Il y aura 15 personnes. C’est dommage, ==Ali ne peut pas venir==, il est parti à la montagne.
+
+==Est-ce que tu peux acheter les boissons== ? ==Je m’occupe des desserts==. Viens ==vers 19 heures==, les autres arriveront à partir de 20 heures.
+
+Merci, à samedi.
+
+Romuald,
 
 **Question 14.** Que doit faire Martine ?
 
@@ -1805,10 +1930,18 @@ Romuald
 
 ## Test 9 · Q13 — Le classement du salon automobile
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le classement du salon automobile](../../../static/study/images/ce/69ced1cae7ada21015a5.webp)
+Un salon automobile est un lieu de rêve, mais pas le salon de cette année.
+
+Voici mon classement des ==modèles les plus laids== :
+
+1. La V210 : un aspirateur sur quatre roues.
+2. La Tata Aria : pas chère, mais ==pas belle== non plus.
+3. Le cabriolet Aurus : ==plus large que haut==.
+
+Vivement l’année prochaine !
 
 **Question 13.** Quel est le problème de ces voitures ?
 
@@ -1871,10 +2004,12 @@ I can’t wait for next year!
 
 ## Test 9 · Q12 — Le rendez-vous « Avenir Jeunesse »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le rendez-vous « Avenir Jeunesse »](../../../static/study/images/ce/3f87124e8333083a9f02.webp)
+La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir Jeunesse ». Comme tous les ans, ==son objectif== a été de ==favoriser la rencontre== entre ==les entreprises qui recrutent== et les élèves.
+
+==Ces derniers== ont pu se renseigner sur les différents secteurs d’activité et ==déposer leur candidature== pour ==les postes== qui les intéressent. Des ateliers conseil étaient animés par des professionnels.
 
 **Question 12.** Quel était le but de l’événement « Avenir Jeunesse » ?
 
@@ -1935,10 +2070,17 @@ The students were able to learn about different industries and apply for positio
 
 ## Test 9 · Q11 — Des travaux à la résidence Les Lilas
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Des travaux à la résidence Les Lilas](../../../static/study/images/ce/29657d73dcbc26967813.webp)
+Aux habitants de la résidence
+Les Lilas
+
+Le gestionnaire de la résidence rappelle aux habitants que ==les travaux prévus dans le logement de Madame BERTRAND commenceront le 15 avril==.
+
+==Afin que== les ouvriers de l’entreprise puissent travailler facilement, il vous est demandé de garer vos voitures sur l’aire de stationnement installée ==de l’autre côté de la rue pendant la durée des travaux==. Vous ne devez en aucun cas laisser vos véhicules devant l’entrée de la résidence.
+
+Nous vous remercions de votre compréhension.
 
 **Question 11.** Qu’annonce ce courrier aux habitants de la résidence ?
 
@@ -2003,10 +2145,14 @@ Thank you for your understanding.
 
 ## Test 9 · Q10 — Portes ouvertes à l’école Jean Monnet
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Portes ouvertes à l’école Jean Monnet](../../../static/study/images/ce/93e836c503685e89806d.webp)
+L’école Jean Monnet organise sa « ==Journée portes ouvertes== » samedi prochain, de 9 h 00 à 16 h 00. Tous ==les parents d’élèves== sont invités.
+
+Ce sera l’occasion de ==rencontrer les professeurs== et ==l’équipe administrative== qui se tient prête à ==répondre à vos questions==.
+
+La direction de l’école J. Monnet
 
 **Question 10.** Que pourront faire les parents pendant cette journée ?
 
@@ -2068,10 +2214,21 @@ The management of J. Monnet School
 
 ## Test 9 · Q9 — Le dossier de M. Lambera
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le dossier de M. Lambera](../../../static/study/images/ce/c29b29f7e17a588e286c.webp)
+De : René Duroc
+À : Louise Armand
+Objet : M. Lambera
+Message :
+
+Salut Louise !
+
+==J’ai bien reçu ton mot==, ==pas de problème==. On pourra ==vérifier ensemble le dossier== de M. Lambera ==avant ton rendez-vous== avec le directeur. ==On en reparlera== à midi à la cantine.
+
+Cordialement,
+
+René Duroc.
 
 **Question 9.** Pourquoi est-ce que René Duroc écrit à Louise ?
 
@@ -2141,10 +2298,12 @@ René Duroc.
 
 ## Test 9 · Q8 — Un appel aux reporters de la ville
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un appel aux reporters de la ville](../../../static/study/images/ce/4ce38270d654d63b1ed5.webp)
+Devenez reporter pour ==le mensuel de notre ville== !
+
+==Envoyez-nous votre article== sur les thèmes suivants : vie du quartier, sport, cuisine, poésie... ==S’il est sélectionné==, il sera ==publié le mois prochain==. Notre contact : publications@nanterre.fr
 
 **Question 8.** Qui a écrit cette proposition ?
 
@@ -2203,10 +2362,12 @@ Send us your article on the following subjects: neighborhood life, sport, cookin
 
 ## Test 9 · Q7 — Une soirée irlandaise avec l’association des Bretons
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une soirée irlandaise avec l’association des Bretons](../../../static/study/images/ce/ba86f122896cb355650a.webp)
+L’association des Bretons ==vous offre== une « ==Soirée musicale irlandaise== », vendredi 10 novembre à 20 h 30.
+
+==À la fin du spectacle==, ==une vente de boissons== sera organisée et vous pourrez ==goûter== des spécialités d’Irlande.
 
 **Question 7.** Qu’est-ce que propose cette association ?
 
@@ -2266,10 +2427,12 @@ At the end of the show, drinks will be on sale and you’ll be able to sample Ir
 
 ## Test 9 · Q6 — Le week-end de Lali et Samira
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le week-end de Lali et Samira](../../../static/study/images/ce/b06b4f09ebb3c89bf0a5.webp)
+Salut Samira,
+==La fête du cinéma== commence samedi prochain, ça t’intéresse ? Viens chez moi après le travail ==vendredi==, on choisira ==ce qu’on ira voir== samedi ou dimanche. Réponds-moi vite !
+Lali
 
 **Question 6.** Que veut faire Lali ?
 
@@ -2326,10 +2489,16 @@ Lali
 
 ## Test 9 · Q5 — Les quatre pays du message d’Elsa
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Les quatre pays du message d’Elsa](../../../static/study/images/ce/2304a11d27e0039ba641.webp)
+Salut Paul,
+
+Je t’écris ==du Canada==. J’ai rencontré ==un étudiant mexicain==. Je suis contente de parler ==ma langue== avec lui, car ==l’Espagne me manque beaucoup== ! En juin, nous suivons ensemble ==une formation en Italie==. Je t’appelle bientôt.
+
+Bisous,
+
+Elsa
 
 **Question 5.** Quelle est la nationalité d’Elsa ?
 
@@ -2393,10 +2562,16 @@ Elsa
 
 ## Test 9 · Q4 — Des fleurs pour le départ de Caroline
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Des fleurs pour le départ de Caroline](../../../static/study/images/ce/2ab5d3ea652035b1544f.webp)
+Salut à tous,
+
+Caroline ==déménage dans deux semaines== à Genève. ==Elle organise== une fête pour son départ. ==Vous êtes d’accord pour lui offrir un bouquet de fleurs== ?
+
+J’attends votre réponse,
+
+Patrice
 
 **Question 4.** Que propose Patrice ?
 
@@ -2460,10 +2635,14 @@ Patrice
 
 ## Test 9 · Q3 — Le cours d’anglais de M. Rutherford
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le cours d’anglais de M. Rutherford](../../../static/study/images/ce/18f2ccdbee7f56d198f2.webp)
+Chers élèves,
+
+Attention ! ==À partir de la semaine prochaine==, les cours d’anglais ==du mardi et du jeudi== avec M. Rutherford ==ne commenceront plus à 10 h 30, mais à 12 h 30==.
+
+M. Rutherford vous attendra dans ==la même salle==.
 
 **Question 3.** Qu’est-ce qui est annoncé ?
 
@@ -2526,10 +2705,14 @@ Mr Rutherford will be waiting for you in the same room.
 
 ## Test 9 · Q2 — Un logement chez une personne âgée
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un logement chez une personne âgée](../../../static/study/images/ce/84a4afa3d050148c599b.webp)
+Vous êtes étudiant, ==vous cherchez un logement==, et vous aimez aider les autres ?
+
+Pourquoi ne pas ==vivre chez une personne âgée pendant vos études== ?
+
+Plus d’informations sur jeunes.gouv.fr.
 
 **Question 2.** Que propose le site jeunes.gouv.fr ?
 
@@ -2590,10 +2773,20 @@ More information at jeunes.gouv.fr.
 
 ## Test 9 · Q1 — Une invitation de Bastien
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Une invitation de Bastien](../../../static/study/images/ce/60a9759cf6a6540da075.webp)
+Salut Justine,
+
+Est-ce que ==tu es libre samedi== ?
+
+J’organise ==une soirée pour mes 25 ans==.
+
+Ce sera ==chez moi à partir de 20 h==. Il y aura de la musique et on pourra danser !
+
+Bastien
+
+PS : Est-ce que tu pourrais ==apporter un gâteau== ?
 
 **Question 1.** Où est invitée Justine ?
 

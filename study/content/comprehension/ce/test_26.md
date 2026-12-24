@@ -61,12 +61,17 @@ In Q31 and Q37, someone expects one thing and gets another. What do companies ho
 
 ## Test 26 · Q39 — Novecento, un pianiste en pleine mer
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Novecento, un pianiste en pleine mer](../../../static/study/images/ce/d24793b0016abb8f4572.webp)
+NOVECENTO
+D’Alessandro Baricco
 
-**Question 39.** Qu’elle est selon le texte, la qualité principale de ce spectacle ?
+Découvrez la vie de Lemon Novecento, ==un pianiste extraordinaire== abandonné à sa naissance ==sur un paquebot== qui fait la liaison entre l’Europe et l’Amérique. Il passera son existence à jouer pour les voyageurs, se nourrissant de leurs récits et de sa musique, ==sans trouver le courage== de descendre à terre.
+
+Porté par l’écriture riche, fluide et musicale du texte de Baricco, ==le comédien principal nous entraîne avec une étonnante facilité== dans un extraordinaire voyage où résonnent les notes de jazz. (…)
+
+**Question 39.** Quelle est, selon le texte, la qualité principale de ce spectacle ?
 
 </details>
 
@@ -90,7 +95,7 @@ Carried along by Baricco’s rich, flowing, musical prose, the lead actor takes 
 | | Français | English |
 | --- | --- | --- |
 | A | L’aisance de l’acteur qui tient le rôle principal. | The ease with which the lead actor plays his part. |
-| B | La finesse de l’humour présente dans la pièce. | The subtlety of the play’s humour. |
+| B | La finesse de l’humour présent dans la pièce. | The subtlety of the play’s humour. |
 | C | Le mystère qui entoure le personnage. | The mystery surrounding the character. |
 | D | Le talent de l’ensemble des musiciens. | The talent of all the musicians. |
 
@@ -130,10 +135,14 @@ Carried along by Baricco’s rich, flowing, musical prose, the lead actor takes 
 
 ## Test 26 · Q38 — Accidents et maladies au travail
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Accidents et maladies au travail](../../../static/study/images/ce/5e58b7f14c49f87f34d9.webp)
+Le recul est considérable : ==les accidents de travail ont diminué== de plus de 7 % cette année. Cette chute est due en partie aux campagnes médicales menées auprès du public. Mais elle révèle aussi une situation économique, avec ==la baisse d’activité==, notamment dans les secteurs industriels – bâtiment et travaux publics.
+
+Mais ==si les accidents sont moins nombreux==, ==les maladies professionnelles==, elles, ==ne cessent de progresser==, avec ==une hausse de 5 %== en 2009.
+
+Et les troubles des muscles et des os sont particulièrement concernés : leur fréquence a ainsi augmenté de plus de 7 % en un an. En cause, le stress, mais aussi les activités physiques ==à répétition==.
 
 **Question 38.** Qu’apprend-on sur les accidents du travail ?
 
@@ -197,10 +206,10 @@ Muscle and bone disorders are particularly affected: their frequency has risen b
 
 ## Test 26 · Q37 — À quel âge décide-t-on de son avenir ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![À quel âge décide-t-on de son avenir ?](../../../static/study/images/ce/61ab8713036471cb64dd.webp)
+Depuis plusieurs années, à la fin de l’année scolaire et universitaire, au moment où des centaines de millions de jeunes, du collège à l’université, passent des examens et doivent faire des choix pour la poursuite de leurs études ou pour leur futur métier, des débats agitent le secteur de l’orientation qui est en pleine mutation. Il semble y avoir un paradoxe entre ==la pratique d’une orientation précoce== qui va ==figer très tôt== les destins socio-professionnels de beaucoup de jeunes et ==les discours== portés par la Commission européenne et relayés par les pouvoirs publics, sur la nécessité d’une éducation et d’une orientation ==tout au long de la vie==.
 
 **Question 37.** Que souligne ce texte ?
 
@@ -262,10 +271,13 @@ For several years now, debate has stirred the rapidly changing field of educatio
 
 ## Test 26 · Q36 — Face aux périls, agir ensemble
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Face aux périls, agir ensemble](../../../static/study/images/ce/57fcc47ea5563920c52a.webp)
+Dans l’intérêt de leurs peuples, les gouvernements doivent répondre à la fois à des enjeux ==de court et de long terme==. Cet exercice est si difficile que l’on peut comprendre qu’==une certaine cacophonie== règne au niveau politique.
+
+==Pourtant==, face aux périls, le mot « ==ensemble== » est une arme souvent victorieuse. Les stratégies de développement durable des pays ont ainsi plus de chance de succès ==si elles s’harmonisent==. Pour commencer, cherchons à nous rapprocher entre Européens, pour ==mener de front== transition économique et transition environnementale, afin de mettre un bémol au dérèglement climatique et à la perte de biodiversité.
+Hubert Reeves
 
 **Question 36.** Quel point de vue défend l’auteur ?
 
@@ -327,10 +339,14 @@ Hubert Reeves
 
 ## Test 26 · Q35 — Quelle place pour la beauté dans le discours écologique ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quelle place pour la beauté dans le discours écologique ?](../../../static/study/images/ce/1dc534e2888340176fa5.webp)
+Le discours écologique actuel est ==très factuel==, « ==pratico-pratique== », comme si on n’osait pas parler de cette beauté dont nous avons pourtant besoin pour nous épanouir. C’est peut-être l’une des raisons pour lesquelles l’écologie politique ne rallie pas tant que ça.
+
+Si on n’est pas sensible à la terre, aux végétaux, on devient un technicien de l’écologie. On emploie ==un langage neutre et rassurant==, fait d’« environnement » et de « développement durable ».
+
+==Mais il faut pouvoir parler== de la beauté spécifique de la nature qui nous enchante, ==qui nous fait vibrer==. Nous avons besoin de nous nourrir de sa splendeur, de son mystère, et ==pas seulement de ses aspects matériels==, pratiques, biologiques.
 
 **Question 35.** Selon l’intervenant, qu’est-ce qui caractérise le discours écologique actuel ?
 
@@ -395,10 +411,14 @@ But we need to be able to talk about the particular beauty of nature that enchan
 
 ## Test 26 · Q34 — La démocratie au fil des siècles
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La démocratie au fil des siècles](../../../static/study/images/ce/46248db54d633f033541.webp)
+La démocratie semble, dans son principe, une façon séduisante d’organiser le pouvoir dans une société. Le peuple se gouverne lui-même ou par ses représentants et chacun, étant à la fois gouverné et gouvernant, apprend à tenir compte de l’intérêt général aussi bien que de ses intérêts individuels.
+
+Un tel apprentissage n’a pas été facile : il a fallu ==beaucoup d’approximations et d’échecs== avant de parvenir aux démocraties actuelles. Face aux difficultés, ces constructions complexes et fragiles se sont montrées incroyablement résilientes, peut-être parce que leur légitimité s’enracine au plus profond des « passions du cœur de l’homme ».
+
+« ==Structurellement inachevée== », la démocratie surprend par sa capacité à se transformer tout en restant fidèle à son ambition première. En dépit des critiques et des attaques, elle a su évoluer ==au gré des siècles== et affronte ==aujourd’hui de nouveaux défis==. Polymorphe, elle diffère également selon les pays, chaque expérience nationale ou régionale étant le fruit d’une histoire qui dépend avant tout des peuples qui l’écrivent.
 
 **Question 34.** Quelle est l’idée principale de cet article ?
 
@@ -460,10 +480,10 @@ This learning process has not been easy: it took many tentative attempts and fai
 
 ## Test 26 · Q33 — Le paradoxe des crédits carbone
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le paradoxe des crédits carbone](../../../static/study/images/ce/4f6448c5cc9497b1cb03.webp)
+Des taxes « vertes » ou taxes carbone sont envisagées pour faire face aux financements nécessaires d’énergies non polluantes. Les mécanismes prévus dans le protocole de Kyoto concernent notamment un crédit carbone qui représente un volume d’émission de gaz à effet de serre (GES) évité et des permis d’émission négociables. Le crédit carbone est doté d’une valeur marchande et s’échange entre pays industrialisés. Un pays ==n’arrivant pas à atteindre son objectif== de réduction des GES ==pourrait acheter des crédits carbone== à un autre qui aurait dépassé son objectif. Ce système a été parfois qualifié de « ==permis à polluer== », car un pays riche pourrait « acheter » le droit de polluer à un autre ==ayant réellement réduit ses émissions==.
 
 **Question 33.** Quel est le paradoxe de la taxe carbone ?
 
@@ -523,10 +543,10 @@ This learning process has not been easy: it took many tentative attempts and fai
 
 ## Test 26 · Q32 — Pourquoi les festivals se multiplient
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Pourquoi les festivals se multiplient](../../../static/study/images/ce/e4811af23e01a24c1688.webp)
+Cette année encore, les adeptes de la culture ne savent plus où donner de la tête et du porte-monnaie. ==En nombre sans cesse croissant== – notamment depuis que ==les collectivités territoriales== (régions, départements…) ont compris le parti qu’elles pouvaient tirer de ==leur investissement en matière de communication== – ==les festivals de musique foisonnent== et les indicateurs sont au beau fixe, avec des rendez-vous emblématiques comme les Francofolies de La Rochelle et les Vieilles Charrues. L’année dernière, ils assuraient avoir battu des ==records de fréquentation==.
 
 **Question 32.** Dans cet article, qu’apprend-on sur les festivals ?
 
@@ -584,10 +604,12 @@ Once again this year, culture lovers hardly know where to turn or what to spend 
 
 ## Test 26 · Q31 — Qui remplace le guichetier ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Qui remplace le guichetier ?](../../../static/study/images/ce/7db5bfe3a08afb2649c5.webp)
+On s’est habitué depuis belle lurette à ne plus rencontrer de poinçonneurs dans le métro ni de pompistes dans les stations-service. Mais la liste des professions en voie de disparition ne cesse de s’allonger. Caissières dans les supermarchés, guichetiers dans les banques, hôtesses dans les cinémas… Tous remplacés par des machines ? Pas si simple.
+
+Comme l’analyse Thibaut Carpentier, directeur du cabinet de conseil Obstand, la tentation industrielle de réduire les frais de personnel est grande mais cette logique ==se heurte à celle des consommateurs== qui ==ont du mal à se passer d’une présence humaine==. D’ailleurs, toutes les entreprises concernées l’ont bien compris : pas de suppression de postes mais des redéploiements avec élargissement des compétences.
 
 **Question 31.** Quel obstacle rencontre l’automatisation des services ?
 
@@ -649,10 +671,10 @@ As Thibaut Carpentier, director of the consultancy Obstand, explains, companies 
 
 ## Test 26 · Q30 — Les médias à la conquête du public
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les médias à la conquête du public](../../../static/study/images/ce/191ff84b5ce1e1c39e9e.webp)
+Diversification de l’offre, quête de nouveaux modèles économiques, redéfinition du métier de journaliste […]. L’espace médiatique français s’est profondément reconfiguré […]. ==À l’image des autres pays européens==, la France est désormais marquée par une situation d’==hyper-concurrence== entre supports et entreprises médiatiques. L’entrée dans cette ère s’est déclinée ==en trois temps== : la multiplication des titres de la presse magazine depuis le milieu des années 1970 a été suivie par la libéralisation du secteur de l’audiovisuel dans les années 1980 puis par l’expansion d’Internet et des services de téléphone mobile au milieu des années 1990. La surabondance de l’offre médiatique intensifie ==la compétition pour la conquête des publics et des revenus publicitaires==.
 
 **Question 30.** Quel est le thème principal de cet article ?
 
@@ -714,10 +736,10 @@ A wider range of offerings, a search for new business models, a redefinition of 
 
 ## Test 26 · Q29 — Des vedettes qui ont toujours vingt ans
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des vedettes qui ont toujours vingt ans](../../../static/study/images/ce/9e1397513a741c02b859.webp)
+La retouche de photo a toujours existé, mais ==cela prenait du temps== et la marge de manœuvre était limitée. Aujourd’hui retoucher, c’est « ==aussi banal que de manger de la salade== », constate la directrice d’un magazine féminin. « On a beau demander les photos avant retouches, ==trop souvent== on n’y a pas accès », regrette-t-elle. Le lecteur aimerait-il qu’on lui mente ? Il s’est habitué en tout cas à ce que certaines stars comme Vanessa Paradis aient 20 ans… ==depuis vingt ans==…
 
 **Question 29.** Qu’exprime le journaliste à propos des photos dans la presse féminine ?
 
@@ -778,10 +800,10 @@ Photo retouching has always existed, but it used to take time and there was only
 
 ## Test 26 · Q28 — Les espèces rayées du registre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les espèces rayées du registre](../../../static/study/images/ce/0b33e302f2bc6c67c676.webp)
+À cause de l’homme, 56 400 espèces marines ont disparu subitement. ==Rayées d’un trait de plume== ! Il s’agit en réalité d’un travail de recensement et de tri accompli par les scientifiques en charge du registre mondial des espèces marines. D’ores et déjà, l’existence de 120 000 espèces a été validée. Mais de très nombreuses autres, prétendues uniques, sont en réalité ==déjà connues et nommées==. Ainsi une modeste éponge s’est-elle vu attribuer ==56 identités différentes== ! Redondances, confusions dans l’orthographe des noms latins et erreurs diverses sont ainsi à l’origine de ==la suppression sur la liste== de 56 400 espèces.
 
 **Question 28.** Qu’est-ce qui est à l’origine de la disparition de certaines espèces marines ?
 
@@ -843,10 +865,14 @@ Because of humans, 56,400 marine species have suddenly disappeared. Struck out w
 
 ## Test 26 · Q27 — Les voyages de Marguerite Barankitse
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les voyages de Marguerite Barankitse](../../../static/study/images/ce/960bf200e1d77ce657ed.webp)
+L’espoir des enfants
+
+Marguerite Barankitse est un exemple pour toutes les Burundaises. Pour sauver les enfants de la guerre, elle se bat chaque jour. Ses actions ont ==d’abord été financées== par des organismes allemands. ==Puis==, ==la renommée mondiale== de la fondatrice est devenue le carburant de l’association.
+
+Aujourd’hui, ==elle voyage== à travers le monde pour parler de son pays et de ses enfants, ==dans l’espoir d’obtenir des subventions==. Désormais, ==l’aide extérieure== soutient la plupart des projets. Elle a ==ainsi== ouvert deux centres pour enfants et un hôpital. Le travail de cette humanitaire débordante d’énergie a été couronné par de nombreux prix.
 
 **Question 27.** Quel est le but des déplacements à l’étranger de M. Barankitse ?
 
@@ -909,10 +935,14 @@ Today she travels the world to speak about her country and its children in the h
 
 ## Test 26 · Q26 — Ludovic défend son métier de charcutier
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ludovic défend son métier de charcutier](../../../static/study/images/ce/163710b43db614dfcf5c.webp)
+Il veut ==réhabiliter== la charcuterie.
+
+Le métier, bien sûr, mais aussi le produit. « ==On s’imagine== un gros bonhomme avec un tablier taché de sang travaillant dans le froid, ==ironise Ludovic==. ==C’est tout le contraire== ! On travaille avec des matières nobles, dans des labos modernes. ==On s’éclate== en cuisinant, on ne s’ennuie jamais. Quand elle est naturelle, la charcuterie est un excellent aliment, les nutritionnistes ==devraient== faire preuve de discernement. »
+
+Autre obsession de ce puriste : la frontière des métiers. « Comment peut-on se prétendre à la fois boucher, charcutier et traiteur ? C’est ==un non-sens== ! »
 
 **Question 26.** Quel message cet homme veut-il transmettre ?
 
@@ -976,10 +1006,13 @@ Another of this purist’s preoccupations is the distinction between trades. “
 
 ## Test 26 · Q25 — Au cœur de l’Histoire
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Au cœur de l’Histoire](../../../static/study/images/ce/97a91b7e29d2ef502287.webp)
+Au cœur de l’Histoire
+
+Revisiter l’histoire de France à la lumière de la société contemporaine, c’est le concept du nouveau magazine proposé par la chaîne de télévision France 5. Les citoyens sont invités à interagir avec la présentatrice et ses invités en communiquant leurs propres témoignages et documents. L’émission se décline en deux temps, avec un documentaire suivi d’un débat en public entre témoins anonymes et acteurs de l’Histoire. Ce débat est construit ==en amont== grâce à ==des récits d’internautes sur le site de l’émission==. Tous ceux qui le souhaitent peuvent ==poster sur la Toile== vidéos, photos et anecdotes personnelles afin de croiser la petite et la grande Histoire.
+D’après Direct Matin
 
 **Question 25.** De quelle façon peut-on contribuer à cette nouvelle émission ?
 
@@ -1044,10 +1077,10 @@ Adapted from Direct Matin
 
 ## Test 26 · Q24 — Le Comité de la Charte et les donateurs
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le Comité de la Charte et les donateurs](../../../static/study/images/ce/ae49c86e95f487b326cb.webp)
+Le problème des grandes associations caritatives, c’est qu’elles n’ont pas de relation de proximité avec le public. Le Comité de la Charte rétablit ce lien et ==redonne confiance aux donateurs== grâce à une charte de déontologie et à la nomination d’un censeur auprès de chaque organisation membre. Le système fonctionne comme un label : il faut se soumettre à ses contraintes. Pour redonner confiance, il faut effectuer un travail pédagogique ==à destination des donateurs== et leur donner des informations sur ==les moyens dont disposent les associations== : elles fonctionnent, bien entendu, avec des bénévoles, mais également avec des salariés et ceux-ci doivent être ==correctement rémunérés== pour fournir un travail de qualité.
 
 **Question 24.** Quel est l’objectif du Comité de la Charte ?
 
@@ -1068,7 +1101,7 @@ The problem with large charities is that they lack close ties with the public. T
 | | Français | English |
 | --- | --- | --- |
 | A | Rationaliser la gestion des associations. | To streamline the way charities are run. |
-| B | Élargir le recrutement à de nouveaux bénévoles. | To recruit more volunteers. |
+| B | Élargir le recrutement de nouveaux bénévoles. | To recruit more volunteers. |
 | C | Former les responsables des associations. | To train the people who run charities. |
 | D | Mieux communiquer sur l’utilisation des fonds. | To explain more clearly how funds are used. |
 
@@ -1109,10 +1142,10 @@ The problem with large charities is that they lack close ties with the public. T
 
 ## Test 26 · Q23 — Les récoltes face à la chaleur
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les récoltes face à la chaleur](../../../static/study/images/ce/146bef07b1065b1fd496.webp)
+Selon les chercheurs spécialisés en climatologie, ==d’ici 2100==, les températures minimales de la saison des cultures, dans les régions tropicales et subtropicales, seront plus élevées que tous les maxima enregistrés jusqu’à présent, ==ce qui réduira de 20 % à 40 % les récoltes affectées par la chaleur==. Ce constat ne tient même pas compte de la diminution des quantités d’eau qui seront disponibles. Nous devons repenser le système agricole dans son ensemble, pas seulement en recourant à de nouvelles variétés (mieux adaptées à la chaleur et à la sécheresse), mais aussi en ne reconnaissant qu’une grande partie de la population, aujourd’hui employée dans le secteur agricole, ==devra changer d’activité==.
 
 **Question 23.** Que prédisent les spécialistes ?
 
@@ -1173,12 +1206,18 @@ According to climate researchers, by 2100 the lowest temperatures during the gro
 
 ## Test 26 · Q22 — Des moustiques de taille XXL
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des moustiques de taille XXL](../../../static/study/images/ce/b3321a8a2b7cfc59657f.webp)
+Le « moustique urbain », c’est son nom, qui hibernait depuis octobre, ==s’est réveillé plus tôt==. Et une fois d’attaque, les mâles sont immédiatement allés féconder les femelles, qui se sont mises à ==pondre frénétiquement==.
 
-**Question 22.** Pourquoi les moustiques sont-ils plus gros que l’habitube ?
+Là où l’on ne rit plus, c’est quand on sait que ==les larves se nourrissent de matières organiques== contenues dans ==les eaux stagnantes usées== qui leur servent de nurseries et que, ==plus il fait chaud, plus il y a de quoi profiter==.
+
+==Ce qui donne des moustiques de taille XXL== qui, sans que les scientifiques sachent pourquoi, délaissent les oiseaux pour s’attaquer de préférence aux humains.
+
+Il ne nous reste plus qu’à courir acheter du répulsif !
+
+**Question 22.** Pourquoi les moustiques sont-ils plus gros que d’habitude ?
 
 </details>
 
@@ -1215,7 +1254,7 @@ All we can do now is rush out and buy some repellent!
 
 **C.** Heat means more food for the larvae. The next sentence begins *Ce qui donne des moustiques de taille XXL*. **The writer links abundant feeding as larvae to larger adults.**
 
-**D.** October tells us when hibernation began. Even allowing for the garbled wording about waking up, nothing says the insects slept longer or grew larger in their sleep.
+**D.** *S’est réveillé plus tôt* means the mosquito woke up earlier. Nothing suggests it spent longer in hibernation.
 
 </details>
 
@@ -1241,10 +1280,14 @@ All we can do now is rush out and buy some repellent!
 
 ## Test 26 · Q21 — Le choix du retour à la terre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le choix du retour à la terre](../../../static/study/images/ce/1db105f36d5a54c45fe6.webp)
+LA NÉO-RURALITÉ EST DEVENUE UN PHÉNOMÈNE DE SOCIÉTÉ.
+
+Cette dénomination date des années 70 : c’est « ==le retour à la terre== ».
+
+Alors que la désertification des campagnes se poursuit, ==un mouvement de population inverse== s’opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de mai 68. Issues de toutes les classes sociales, elles ==ne recherchent pas spécialement le confort==. Elles veulent ==avant tout vivre une expérience==, ce qui les différencie de la population locale et ne facilite pas ==leur intégration==.
 
 **Question 21.** Que veulent les néo-ruraux ?
 
@@ -1306,10 +1349,12 @@ As the countryside continues to empty out, some people are moving in the opposit
 
 ## Test 26 · Q20 — Une drôle de surprise dans le fromage
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une drôle de surprise dans le fromage](../../../static/study/images/ce/753544a80fb62c176d57.webp)
+==Plus de peur que de mal== pour ce petit garçon, près de Lorient, qui, dimanche soir, mangeait une part de fromage.
+
+« Papa, le fromage, il est dur !!! » Dimanche, Youenn, 4 ans, mange une portion individuelle de fromage dans la maison familiale. Ses parents, occupés dans la pièce d’à côté, ==l’entendent tousser==. « ==Comme s’il voulait vomir== », raconte Yann, son père. ==En fait==, l’enfant est en train de ==recracher==… ==un bout de plastique== qui aurait pu l’étouffer.
 
 **Question 20.** Qu’est-il arrivé à Youenn ?
 
@@ -1340,7 +1385,7 @@ A little boy near Lorient had more of a scare than an injury while eating a piec
 
 **A.** *Recracher* describes something coming out of his mouth, not being swallowed. It was a piece of plastic, not spoiled cheese.
 
-**B.** The last line finally identifies the hard object. **Youenn came across a piece of plastic in his portion of cheese** and spat it out.
+**B.** *En fait* introduces the explanation for the coughing. What Youenn spits out is *un bout de plastique*, a piece of plastic. **He found a foreign object in his cheese.**
 
 **C.** *Comme s’il voulait vomir* is what the cough sounded like to his father. *En fait* gives a different explanation for the sound.
 
@@ -1369,10 +1414,12 @@ A little boy near Lorient had more of a scare than an injury while eating a piec
 
 ## Test 26 · Q19 — Le diamant d’Espelette
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le diamant d’Espelette](../../../static/study/images/ce/ad6aed7ed49e85f22281.webp)
+Le Diamant d’Espelette
+
+Le piment d’Espelette, qui célèbre actuellement sa fête, est probablement aujourd’hui le produit le plus emblématique du Pays basque. Il a pourtant failli devenir un produit banal, c’est-à-dire le contraire absolu de ce qu’il est vraiment. Au début des années 90, on trouvait en effet et on produisait ==du piment, dit d’Espelette==, ==en Afrique du Nord==, en Corse, en Espagne. Bref, partout où on aime ce goût puissant et peu piquant qui fait sa légitime réputation. Or les Basques n’aiment pas ==se faire voler leurs traditions==. Ils ont donc obtenu en juin 2000 ==l’appellation d’origine contrôlée== (AOC) ==interdisant tout plagiat==. Aujourd’hui le diamant rouge d’Espelette est particulièrement apprécié de certains grands chefs qui l’utilisent pour faire « exploser » les saveurs.
 
 **Question 19.** L’appellation d’origine contrôlée accordée au piment d’Espelette permet aux Basques…
 
@@ -1435,10 +1482,13 @@ The Espelette pepper, whose festival is now under way, is probably the most icon
 
 ## Test 26 · Q18 — Une aide de l’association
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une aide de l’association](../../../static/study/images/ce/61c0789b4f93719dcd46.webp)
+Notre association peut aider ==les étudiants qui habitent seuls== et les personnes qui ==ne gagnent pas beaucoup d’argent== à ==payer leur loyer==. Cette aide peut aller ==jusqu’à 75 % de votre loyer== et vous permet d’obtenir ==une réduction== sur les frais d’électricité et de gaz. Pour savoir si vous pouvez recevoir cette aide, plusieurs solutions s’offrent à vous :
+
+1. vous rencontrez un des conseillers de votre association qui ouvrira un dossier de demande avec vous ;
+2. vous remplissez le questionnaire allocation logement sur notre site internet.
 
 **Question 18.** À qui s’adresse ce message ?
 
@@ -1502,10 +1552,15 @@ Our association can help students who live alone and people who don’t earn muc
 
 ## Test 26 · Q17 — Un poste au service comptabilité
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un poste au service comptabilité](../../../static/study/images/ce/0648a4b67b906e431727.webp)
+Société recherche un collaborateur/une collaboratrice trilingue français-anglais-espagnol.
+
+Excellente connaissance des ==logiciels de bureautique==, ==aisance au téléphone==, bonne orthographe, ==bonne capacité rédactionnelle==, ==notions de comptabilité==, sens de l’organisation, goût du travail en équipe sont demandés pour devenir ==l’assistant/assistante du responsable== de notre département comptabilité.
+Expérience souhaitée.
+
+Envoyer lettre + CV à proconseil@leweb.com.
 
 **Question 17.** En quoi consiste l’emploi proposé ?
 
@@ -1570,10 +1625,10 @@ Send a letter and résumé to proconseil@leweb.com.
 
 ## Test 26 · Q16 — Une route intelligente en Bretagne
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une route intelligente en Bretagne](../../../static/study/images/ce/e12b290264aef227957a.webp)
+Dans le cadre d’un projet européen, une partie de la route nationale 12, en Bretagne, sera bientôt équipée de 200 boîtiers capables de ==détecter tout problème de trafic== (ralentissement, bouchon, accident ou animal sur la route). Ces boîtiers transmettront rapidement ces informations ==à une centrale==. Celle-ci, à son tour, ==les enverra vers 300 voitures-tests==. Objectif : expérimenter la première route intelligente. Plus sûre ==grâce à l’information en temps réel== des automobilistes.
 
 **Question 16.** Quelle solution est proposée pour augmenter la sécurité routière ?
 
@@ -1633,10 +1688,12 @@ As part of a European project, a section of the N12 highway in Brittany will soo
 
 ## Test 26 · Q15 — Le premier emploi d’Amandine
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le premier emploi d’Amandine](../../../static/study/images/ce/9c5f5e6466e2c86a20f7.webp)
+« Avec ==un Master Commerce en poche==, je ne pensais pas qu’il serait à ce point difficile de trouver mon premier emploi. Et pourtant… quel chemin semé d’embûches ! Tout le monde me disait : “Ne t’inquiète pas, dans deux ou trois mois tu auras trouvé !” ==Sept mois plus tard==, toujours rien en vue. À 26 ans, je me retrouve sans emploi, toujours chez mes parents. L’avenir ? Je le vois ailleurs, je prépare activement ==mon départ pour l’Angleterre==. »
+
+Amandine ==n’est pas une exception== chez les jeunes. Les diplômes ne suffisent plus à assurer une situation stable en France et beaucoup de jeunes ==décident de partir à l’étranger pour obtenir un emploi==.
 
 **Question 15.** De quoi est-il question dans cet article ?
 
@@ -1698,10 +1755,12 @@ Amandine is no exception among young people. Qualifications alone are no longer 
 
 ## Test 26 · Q14 — Une soirée autour du livre de jeunesse
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une soirée autour du livre de jeunesse](../../../static/study/images/ce/9fa5c6d23193f1e04135.webp)
+Lundi prochain, en France, ==les libraires== organisent une soirée du livre de jeunesse.
+
+==Au programme==, des activités pour enfants et ==des dégustations de desserts==. On pourra aussi ==voir sur grand écran les princes et princesses== du cinéma.
 
 **Question 14.** Que pourra-t-on faire aux soirées du livre de jeunesse ?
 
@@ -1761,10 +1820,14 @@ The programme includes activities for children and dessert tastings. Visitors wi
 
 ## Test 26 · Q13 — La conférence d’Étienne Borel
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![La conférence d’Étienne Borel](../../../static/study/images/ce/def3b65fd25614531659.webp)
+Évènement :
+
+Notre association organisera LE LUNDI 21 MARS à 20 h 30 au centre culturel des Augustus à Varennes, une conférence publique suivie d’un débat sur ==la crise financière==.
+
+L’intervenant sera Monsieur Étienne Borel, ==enfant du pays== et ==professeur à l’université de Paris 5==. Il est l’auteur de ==plusieurs ouvrages sur la finance==. L’entrée sera libre et gratuite. Diffusez l’information autour de vous, à vos proches et à vos amis. Venez nombreux.
 
 **Question 13.** Pourquoi l’association a-t-elle choisi cet intervenant ?
 
@@ -1828,10 +1891,12 @@ The speaker will be Mr Étienne Borel, a local native and a professor at Paris 5
 
 ## Test 26 · Q12 — Le rendez-vous « Avenir jeunesse »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le rendez-vous « Avenir jeunesse »](../../../static/study/images/ce/5dab7a4670dfbbcc8651.webp)
+La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir jeunesse ». Comme tous les ans, ==son objectif== a été de ==favoriser la rencontre== entre ==les entreprises qui recrutent== et les élèves.
+
+==Ces derniers== ont pu se renseigner sur les différents secteurs d’activité et ==déposer leur candidature== pour ==les postes== qui les intéressent. Des ateliers conseil étaient animés par des professionnels.
 
 **Question 12.** Quel était le but de l’événement « Avenir jeunesse » ?
 
@@ -1892,10 +1957,14 @@ The students were able to learn about different industries and apply for positio
 
 ## Test 26 · Q11 — En montagne l’hiver
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![En montagne l’hiver](../../../static/study/images/ce/23d1f792585d4c21ac2d.webp)
+==Les bons réflexes de sécurité== à la montagne en hiver :
+==Évitez de partir seul==.
+==Étudiez votre itinéraire== avec l’aide d’un professionnel de la montagne.
+Consultez l’état du manteau neigeux auprès du service des pistes de votre station.
+==Consultez la météo==.
 
 **Question 11.** À quoi sert ce document ?
 
@@ -1959,10 +2028,16 @@ Check the weather forecast.
 
 ## Test 26 · Q10 — Un rendez-vous à la résidence universitaire
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Un rendez-vous à la résidence universitaire](../../../static/study/images/ce/dab73ae2f2ae110fe432.webp)
+Monsieur Belveau,
+
+==Vous quittez l’appartement que vous louez== dans notre résidence universitaire ==samedi prochain==. Pouvez-vous passer samedi après-midi à mon bureau pour ==rendre votre clé== et ==signer un document== ?
+
+Cordialement,
+Mars Drevet
+Agent immobilier
 
 **Question 10.** Pourquoi Monsieur Belveau reçoit-il ce message ?
 
@@ -2027,10 +2102,21 @@ Real estate agent
 
 ## Test 26 · Q9 — Le dossier de M. Lambera
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le dossier de M. Lambera](../../../static/study/images/ce/b0cfc2f05f785784328e.webp)
+De : René Duroc
+À : Louise Armand
+Objet : M. Lambera
+Message :
+
+Salut Louise !
+
+==J’ai bien reçu ton mot==, ==pas de problème==. On pourra ==vérifier ensemble le dossier== de M. Lambera ==avant ton rendez-vous== avec le directeur. ==On en reparlera== à midi à la cantine.
+
+Cordialement,
+
+René Duroc.
 
 **Question 9.** Pourquoi est-ce que René Duroc écrit à Louise ?
 
@@ -2100,10 +2186,24 @@ René Duroc.
 
 ## Test 26 · Q8 — La convocation de madame Charnet
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![La convocation de madame Charnet](../../../static/study/images/ce/28f160063e5e3a62466f.webp)
+Madame Charnet,
+
+Je vous prie de bien vouloir ==vous présenter== au lieu, à la date et à l’heure indiqués ci-dessous.
+Merci de ==vous munir de cette convocation== et d’==une pièce d’identité== qui vous seront demandées ==au début de l’épreuve==.
+
+Lycée Balzac,
+5, boulevard Heurteloup,
+37 000 Tours.
+==Certificat de langue française==
+Salle 301.
+Lundi 25 mai à 8 h 30.
+==Durée 1 h 30==.
+
+Mme Soubrov
+Recteur de l’académie Orléans-Tours.
 
 **Question 8.** Pourquoi madame Charnet est-elle convoquée ?
 
@@ -2174,10 +2274,14 @@ Head of the Orléans-Tours education authority
 
 ## Test 26 · Q7 — La carte de Michel
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![La carte de Michel](../../../static/study/images/ce/a0331762032ffd49f358.webp)
+Félicitations !
+C’est ==bientôt votre anniversaire== !
+Venez vite ==retirer votre surprise== dans notre boutique.
+À très bientôt.
+Votre coiffeur Michel
 
 **Question 7.** Que fait Michel dans cette carte ?
 
@@ -2239,10 +2343,12 @@ Michel, your hairdresser
 
 ## Test 26 · Q6 — Le rendez-vous de Marc et Sophie
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le rendez-vous de Marc et Sophie](../../../static/study/images/ce/9bcebd95eda37d1a8574.webp)
+Sophie,
+Viens me chercher ==au stade== à 16 h ==après mon match de foot==. J’ai fini mes devoirs, on peut aller au cinéma.
+Marc
 
 **Question 6.** Que fait Marc jusqu’à 16 h ?
 
@@ -2301,10 +2407,11 @@ Marc
 
 ## Test 26 · Q5 — Une visite au château
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Une visite au château](../../../static/study/images/ce/3b586281959426d7d62b.webp)
+VISITE DU CHÂTEAU
+==Gratuit pour les moins de 12 ans==
 
 **Question 5.** Quelle est l’information affichée sur ce panneau ?
 
@@ -2361,10 +2468,10 @@ Free for children under 12
 
 ## Test 26 · Q4 — Des glaces à la plage
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des glaces à la plage](../../../static/study/images/ce/b3f6073fd533849558c4.webp)
+Tous les étés, nous allons à la mer avec mon père et ma mère. Ma sœur et moi regardons ==les gens qui achètent== des glaces sur la plage. Nos parents ==voudraient bien aussi== manger des glaces ==mais== ils ==payent déjà cher== pour ==la location== et ==on ne peut plus dépenser beaucoup==.
 
 **Question 4.** Que savons-nous sur les parents ?
 
@@ -2422,10 +2529,10 @@ Every summer we go to the seaside with Mum and Dad. My sister and I watch people
 
 ## Test 26 · Q3 — Le message de Cyprien
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le message de Cyprien](../../../static/study/images/ce/ce1b90b83f8929e19c9e.webp)
+==Je suis bien arrivé chez moi==. Je t’appelle demain pour aller voir le film. Je t’embrasse, Cyprien.
 
 **Question 3.** Où est Cyprien ?
 
@@ -2481,10 +2588,12 @@ I’ve made it home safely. I’ll call you tomorrow so we can arrange to go and
 
 ## Test 26 · Q2 — L’annonce d’E comme Enfants
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![L’annonce d’E comme Enfants](../../../static/study/images/ce/4bcfd4862cf3bec58d82.webp)
+L’association E comme Enfants ==recherche des étudiants pour garder des enfants==, ==le soir== et ==le week-end==.
+01 47 61 19 90
+www.e-enfant.com
 
 **Question 2.** Que propose l’annonce ?
 
@@ -2543,10 +2652,10 @@ www.e-enfant.com
 
 ## Test 26 · Q1 — À la fermeture de la bibliothèque
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![À la fermeture de la bibliothèque](../../../static/study/images/ce/846c6a04ef47e3f29cf7.webp)
+La bibliothèque ==ferme ses portes à 19 h 00==. Merci de ==quitter la salle de lecture avant 18 h 50==.
 
 **Question 1.** Quelle information est communiquée au public ?
 

@@ -56,12 +56,12 @@ READING_NOTEBOOK = """\
 
 ## Test 1 · Q39 — La bibliothèque
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Transcription française</summary>
 
 Avis aux lecteurs.
 
-Dès mardi, la bibliothèque ouvrira à midi.
+==Dès mardi==, la bibliothèque ouvrira à midi.
 
 **Question 39.** Quand les horaires changent-ils ?
 </details>
@@ -127,11 +127,15 @@ class ComprehensionContentTests(SimpleTestCase):
             self.assertEqual(test.is_published, test.number <= 40)
             self.assertEqual([q.number for q in test.questions], list(range(1, 40)))
             for question in test.questions:
-                self.assertTrue(question.reading["image"].startswith("study/images/ce/"))
+                self.assertNotIn("image", question.reading)
+                self.assertTrue(question.passage_fr)
                 self.assertTrue(question.passage_en)
-                self.assertFalse(question.passage_fr or question.listening)
+                self.assertFalse(question.listening)
+                evidence = question.reading["evidence"]
+                self.assertEqual("".join(text for text, _ in evidence), question.passage_fr)
+                self.assertTrue(any(marked for _, marked in evidence), question.content_key)
+                self.assertTrue(any(not marked and text.strip() for text, marked in evidence), question.content_key)
                 self.assertRegex(question.correct_explanation, r"\*\*[^*]+\*\*", question.content_key)
-        self.assertNotIn("evidence", reading[5].questions[29].reading)
         tests = [test for test in catalogue if test.mode == "orale"]
 
         self.assertEqual(
@@ -227,12 +231,21 @@ class ComprehensionContentTests(SimpleTestCase):
         self.assertEqual(question.prompt_en, "When do the hours change?")
         self.assertEqual(question.listening, {})
         self.assertEqual(question.reading["topic"], "Library hours")
+        self.assertEqual(question.reading["layout"], "notice")
+        self.assertEqual(question.reading["evidence"], [
+            ["Avis aux lecteurs.\n\n", False], ["Dès mardi", True], [", la bibliothèque ouvrira à midi.", False],
+        ])
         self.assertTrue(question.choices[1].is_correct)
         self.assertEqual(question.correct_explanation, "*Dès mardi* means starting Tuesday.")
 
     def test_reading_notebook_requires_matching_clues_and_complete_bilingual_questions(self):
         for old, new, error in (
             ("| 39 ·", "| 38 ·", "numbered clues"),
+            ('data-layout="notice"', "", "reading layout"),
+            ('data-layout="notice"', 'data-layout="unknown"', "reading layout"),
+            ("==Dès mardi==", "Dès mardi", "evidence markers"),
+            ("==Dès mardi==", "==Dès mardi", "evidence markers"),
+            ("==Dès mardi==", "== ==Dès mardi", "evidence markers"),
             ("**Question 39.** When", "**Question 38.** When", "numbered prompt"),
             ("| D |", "| C |", "A–D"),
             ("**D.**", "**C.**", "four explanations"),
@@ -1306,9 +1319,10 @@ class ComprehensionImportTests(TestCase):
         question = test.questions.get()
         start = self.client.post(reverse("study:comprehension_start", args=[test.slug]))
         before = self.client.get(start.url)
-        self.assertContains(before, question.reading["image"])
-        self.assertNotContains(before, 'viewBox="0 0 1320 ')
-        self.assertNotContains(before, "Faites connaissance")
+        self.assertContains(before, "ce-reading-card--poster")
+        self.assertContains(before, "Faites connaissance avec des gens du monde entier")
+        self.assertNotContains(before, "<mark>")
+        self.assertNotContains(before, "meet people from other countries")
         self.assertNotContains(before, "data-co-audio-reader")
         self.assertNotContains(before, "transcription")
         question.listening["reading"].pop("evidence")
@@ -1321,7 +1335,8 @@ class ComprehensionImportTests(TestCase):
         answer.full_clean()
         results = self.client.get(reverse("study:comprehension_results", args=[test.slug, attempt.pk]))
         for page in (feedback, results, self.client.get(feedback["Content-Location"])):
-            self.assertContains(page, 'viewBox="0 0 1320 ')
+            self.assertContains(page, "<mark>Faites connaissance avec des gens du monde entier</mark>")
+            self.assertContains(page, "<mark>découvrez d’autres cultures</mark>")
             self.assertContains(page, "<em>“Faites connaissance avec des gens du monde entier”</em>")
             self.assertContains(page, "<strong>meet people from other countries</strong>")
             self.assertContains(page, "Traduction anglaise")
@@ -2815,10 +2830,10 @@ class ReadingSimulationTests(TestCase):
         self.assertRedirects(self.client.post(second, {"target": 1}), first)
         revisited = self.client.get(first + "?correction=1")
         self.assertContains(revisited, f'value="{wrong.pk}" checked')
-        self.assertContains(revisited, question.reading["image"])
+        self.assertContains(revisited, "Faites connaissance avec des gens du monde entier")
         self.assertEqual(revisited.context["answered_count"], 1)
-        for text in ("data-answer-seconds", "data-co-audio-reader", "Voir la réponse", "Faites connaissance",
-                     "Traduction anglaise", 'viewBox="0 0 1320 ', "Astuces de lecture", "Bonne réponse"):
+        for text in ("data-answer-seconds", "data-co-audio-reader", "Voir la réponse", "<mark>",
+                     "Traduction anglaise", "meet people from other countries", "Astuces de lecture", "Bonne réponse"):
             self.assertNotContains(revisited, text)
         self.assertRedirects(self.client.post(first, {"choice": correct.pk, "target": 39}), last)
         self.assertEqual(exam.answers.get().selected_choice, correct)

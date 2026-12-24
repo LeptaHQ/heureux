@@ -61,10 +61,12 @@ In Q39, underline the decision in one colour and the reason for it in another. W
 
 ## Test 102 · Q39 — Un autre avenir pour la mode suédoise
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un autre avenir pour la mode suédoise](../../../static/study/images/ce/4dd8c1dc0af4666c1074.webp)
+Le conseil suédois de la mode a annoncé ==ne plus vouloir cautionner== les pratiques particulièrement polluantes de l’industrie textile et a donc décidé ==de ne plus organiser de semaine de la mode cette année dans sa forme traditionnelle==.
+
+L’industrie suédoise de la mode étant en pleine expansion, il lui semble crucial d’==encourager le développement de marques== qui façonneront respectueusement le monde de demain. Il s’agit de cette façon de s’adapter aux nouvelles demandes, d’atteindre des ==objectifs écologiques== et d’instaurer de nouveaux modèles de développement durable au sein de cette industrie.
 
 **Question 39.** Qu’a décidé le conseil suédois de la mode ?
 
@@ -126,10 +128,10 @@ With Sweden’s fashion industry booming, the council feels it is crucial to enc
 
 ## Test 102 · Q38 — Le trouble affectif saisonnier
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le trouble affectif saisonnier](../../../static/study/images/ce/a09d761297472e11c386.webp)
+==Des jours plus courts== et les variations de ==l’intensité du rayonnement solaire peuvent déclencher== un déséquilibre biochimique ==dans le cerveau== : le Trouble affectif saisonnier (TAS) est un rendez-vous peu agréable qui attend de nombreuses personnes dès le début de ==la saison froide==. Parmi les symptômes les plus fréquents, on retrouve la perte d’énergie et le manque d’initiative, la somnolence et l’insomnie, l’évitement des situations sociales et la diminution d’intérêt pour les passions habituelles. Pour le prévenir et essayer de le traiter, il existe des solutions pratiques et efficaces : vous pouvez tester la méditation, qui améliore la concentration, intensifier la consommation de fibres et de protéines, qui entretiennent une humeur égale, ou prendre des compléments et des vitamines, qui augmentent le taux de sérotonine.
 
 **Question 38.** Quelle est la cause profonde du trouble affectif saisonnier ?
 
@@ -193,10 +195,14 @@ Shorter days and changes in the intensity of sunlight can trigger a biochemical 
 
 ## Test 102 · Q37 — L’individualisme selon François de Singly
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’individualisme selon François de Singly](../../../static/study/images/ce/b722938fb42c1d115c90.webp)
+L’individualisme a souvent ==mauvaise presse== dans les discours actuels. On a tendance à lui imputer tous les maux de nos sociétés : égoïsme, compétition, exclusion, communautarisme, voire déliquescence morale… ==Erreur==, explique le sociologue François de Singly dans un petit essai percutant. On assimile l’individualisme à ces réactions adolescentes du type « j’ai bien le droit de faire ce que je veux », alors qu’il est ==tout le contraire==.
+
+==Fruit d’une pensée élaborée depuis la Renaissance==, l’individualisme est ==un projet de société== dans lequel chacun devrait trouver les meilleures conditions de ==son épanouissement==.
+
+D’après scienceshumaines.com
 
 **Question 37.** Qu’explique François de Singly à propos de l’individualisme ?
 
@@ -260,10 +266,14 @@ Adapted from scienceshumaines.com
 
 ## Test 102 · Q36 — Les Gaulois étaient-ils vraiment des bagarreurs ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les Gaulois étaient-ils vraiment des bagarreurs ?](../../../static/study/images/ce/1ff6f708b8e28b06cb7e.webp)
+Les Gaulois étaient un peuple celte qui vivait sur le territoire aujourd’hui appelé France. Que sait-on d’eux ?
+
+« C’étaient d’excellents forgerons qui savaient fabriquer des armes solides, explique Joseph Le Gall, archéologue. Mais ce n’était ==pas qu’un peuple de valeureux guerriers==, c’étaient des paysans qui pratiquaient l’élevage, cultivaient la terre : une activité humaine, ==pacifique par nature==. S’ils sont cultivateurs, les Gaulois sont aussi ==habiles commerçants==. Ils sont encore excellents artisans : les outils, poteries ou bijoux retrouvés lors de fouilles archéologiques révèlent un peuple qui aime les belles choses. »
+
+Qu’en est-il alors de cette ==réputation de bagarreurs== qu’on leur prête facilement ? « Il y a des conflits au temps des Gaulois, dit Joseph Le Gall, ==comme à toutes les époques==. »
 
 **Question 36.** Que remet en cause cet article à propos des Gaulois ?
 
@@ -327,10 +337,14 @@ So what about the reputation for picking fights that people so readily give them
 
 ## Test 102 · Q35 — Les dernières pages du « Secret de l’étrangleur »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les dernières pages du « Secret de l’étrangleur »](../../../static/study/images/ce/0468ed0315aee31c2dd0.webp)
+Côté BD
+
+Adaptée d’un polar de Pierre Siniac, la bande dessinée « Le secret de l’étrangleur » de Jacques Tardi est un succès : sa version ==en feuilleton==, cet été, sous la forme de ==cinq journaux==, tirés à 50 000 exemplaires chacun, avait intrigué ==les premiers lecteurs==, âgés de 15 à 35 ans.
+
+L’album, déjà vendu à 130 000 exemplaires, est remarquable par ==son originalité==. En effet, il faut ==découper les dernières pages== du livre pour en connaître la fin sachant que ==plusieurs dénouements sont possibles==.
 
 **Question 35.** Quelle est la particularité de cette BD ?
 
@@ -397,10 +411,10 @@ The collected volume, which has already sold 130,000 copies, stands out for its 
 
 ## Test 102 · Q34 — Les batteries des voitures électriques
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les batteries des voitures électriques](../../../static/study/images/ce/1163ed94e847585fd7c7.webp)
+La fabrication d’un véhicule électrique consomme ==deux fois plus d’énergie== que celle d’un véhicule thermique à cause des métaux rares utilisés pour la batterie : ==pas très « vert== » pour un véhicule présenté comme propre. Selon Florence Lefebvre-Joud, experte scientifique dans le domaine, ==des marges d’amélioration== existent pour ces batteries même si le matériau miracle n’existe pas. Elle mentionne, entre autres, l’énorme diminution des quantités de métaux rares, comme le cobalt, dans ==certains alliages== et les méthodes performantes de ==recyclage de batteries==. Il faut encore que les modèles économiques de ces procédés se mettent en place.
 
 **Question 34.** Qu’explique cet article à propos des batteries de voiture électrique ?
 
@@ -464,10 +478,10 @@ Manufacturing an electric vehicle uses twice as much energy as making a vehicle 
 
 ## Test 102 · Q33 — L’association Pionnières
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’association Pionnières](../../../static/study/images/ce/ce5e0fe2f1ef806270b8.webp)
+L’incubateur d’entreprises, c’est un réseau, une équipe, un calendrier et un hébergement qui permettent de lancer son projet et de ==créer son entreprise==. Or dans ce secteur très inégalitaire, le constat est sans appel : il y a 50 % de femmes dans les conseils d’administration des grandes firmes. On retrouve… 5 % de femmes dans ==les incubateurs d’entreprises innovantes== ! Cherchez l’erreur… ==Avec Pionnières==, le taux est monté à 20 % dans la capitale. C’est pourquoi sa fondatrice revendique haut et fort la nécessité de faire bouger les lignes et briser le plafond de verre. Un des grands enjeux de ==l’accompagnement des femmes qui innovent== est de stimuler leur ambition pour qu’elles aillent ==au devant des financeurs==. Car le nerf de la guerre est là !
 
 **Question 33.** Quel est le but de l’association Pionnières ?
 
@@ -533,10 +547,10 @@ A business incubator provides a network, a team, a timetable and premises to hel
 
 ## Test 102 · Q32 — Une autre langue, un autre regard
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une autre langue, un autre regard](../../../static/study/images/ce/5304b2fa18750f5d52c0.webp)
+Mon souci a toujours été d’inciter mes étudiants à ne pas s’enfermer dans une seule vision du monde. Parce que finalement chacun vit dans sa ==prison==. C’est à la fin de mon livre : « Il faut parler deux langues au moins pour savoir qu’on en parle une, que c’est une langue que l’on parle ». J’ai toujours dit à mes étudiants que le monde ne se limitait pas à notre manière de vivre. Accepter de n’exister qu’avec une langue, qu’avec une culture, c’est ==se priver de liberté==. En choisissant d’étudier une autre langue, on se donne une chance inouïe : tout d’un coup, on voit apparaître ==cette prison== dans laquelle on vivait ==sans forcément s’en rendre compte==.
 
 **Question 32.** Qu’explique cette personne sur l’apprentissage d’une langue étrangère ?
 
@@ -595,10 +609,14 @@ I have always wanted to encourage my students not to shut themselves inside a si
 
 ## Test 102 · Q31 — Les démarches de santé en ligne
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les démarches de santé en ligne](../../../static/study/images/ce/93600fd6bea3febb8593.webp)
+La dématérialisation de toutes les démarches administratives de santé est présentée comme allant de soi et n’ayant d’autre inconvénient que de générer un nouveau « handicap » chez les personnes âgées ou socialement démunies.
+
+==Pour moi==, des ateliers au numérique sont utiles, ==mais il faudrait plutôt== que l’accueil du public continue d’être assuré par des agents ==aux guichets ou par téléphone==, afin que l’on obtienne des réponses à nos interrogations.
+
+Je remarque que ==le contact en chair et en os== facilite grandement ==la résolution des problèmes==. Il est de plus toujours plaisant de rencontrer ses semblables.
 
 **Question 31.** Que constate l’auteur au sujet des démarches administratives dématérialisées ?
 
@@ -666,10 +684,14 @@ I’ve noticed that dealing with someone in person makes it much easier to solve
 
 ## Test 102 · Q30 — Une autre voie pour l’agriculture
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une autre voie pour l’agriculture](../../../static/study/images/ce/fe861b403a5e0bafa527.webp)
+Deux mondes s’affrontent : ceux de l’ancienne agriculture et de la nouvelle. Le productivisme soutenu par la chimie a fait progresser comme jamais ==les rendements agricoles==, nourri la planète et abaissé le prix des denrées. ==Mais il a fait son temps==. Les tenants du passé, dont on peut comprendre les motivations, tant les agriculteurs travaillent sous la pression éreintante de la compétitivité, soutiennent qu’il n’existe pas d’autre solution.
+
+==Notre enquête montre le contraire== : ==l’alliance de la technologie et de l’écologie== pour remplacer des substances nocives par ==une panoplie de techniques inédites== offre ==une alternative originale==, crédible et soutenable à la dispersion incontrôlée de composants chimiques nuisibles à tous. C’est la voie de la sagesse autant que de la modernité.
+
+D’après Libération.fr
 
 **Question 30.** Que défend le journaliste ?
 
@@ -732,10 +754,14 @@ Adapted from Libération.fr
 
 ## Test 102 · Q29 — Qui s’inscrit en médecine ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Qui s’inscrit en médecine ?](../../../static/study/images/ce/9577536e484b1a5aa72d.webp)
+Minoritaires au sein des filières scientifiques universitaires et dans les écoles d’ingénieurs, les filles sont de plus en plus nombreuses à suivre des études de médecine. Elles représentent désormais près de 70 % des inscrits en première année. Attirance pour le secteur sanitaire et social, plus grande motivation et maturité sont des raisons invoquées pour expliquer cette forte féminisation de la profession.
+
+Mais ==l’origine de l’élève en médecine a peu changé== : ==40 % de ces étudiants ont des parents cadres supérieurs ou exerçant une profession libérale== – ==contre 30 % à l’université==. Des chiffres stables qui en font une des formations ==les plus clivées socialement==, derrière les classes préparatoires aux grandes écoles.
+
+D’après lemonde.fr
 
 **Question 29.** Que constate le journaliste à propos des études de médecine ?
 
@@ -768,7 +794,7 @@ Adapted from lemonde.fr
 
 **A.** The opening compares the proportion of women in different fields. It doesn’t compare the total number of applicants or which field is more popular.
 
-**B.** The same occupational backgrounds account for 40% of medical students but only 30% of university students overall. **Some social groups are overrepresented in medicine.** That’s the divide the writer identifies.
+**B.** The comparison is about the students’ parents. Children of senior managers and self-employed professionals make up 40% of medical students, *contre 30 % à l’université*, compared with 30% of university students overall. **These families are more strongly represented in medicine than in higher education generally.**
 
 **C.** There may be students from different backgrounds, but *les plus clivées socialement* stresses an enduring imbalance. Broad diversity isn’t the journalist’s conclusion.
 
@@ -797,10 +823,10 @@ Adapted from lemonde.fr
 
 ## Test 102 · Q28 — Les rez-de-chaussée de Montreuil
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les rez-de-chaussée de Montreuil](../../../static/study/images/ce/140c3ecd727965d534a2.webp)
+La ville de Montreuil impose de nouvelles règles aux projets immobiliers du centre-ville pour promouvoir l’installation de commerces et d’ateliers d’artistes sur les axes centraux de la ville. Cette solution favorise ==la mixité des usages==. En effet, la construction de logements est plus rentable que celle de locaux commerciaux ou artistiques, ce qui incite les promoteurs à ne construire que ce type de biens. Refusant de créer une ==ville-dortoir== et décidée à préserver l’identité artistique de la ville, la municipalité entend ==soutenir l’installation== de ces activités ==en rez-de-chaussée==.
 
 **Question 28.** Quel est l’objectif de la politique urbaine de Montreuil ?
 
@@ -856,10 +882,14 @@ The city of Montreuil is imposing new rules on downtown real-estate projects to 
 
 ## Test 102 · Q27 — Le choix d’une prothèse
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le choix d’une prothèse](../../../static/study/images/ce/e3a76c0280aa5719b2bf.webp)
+Quand on choisit une voiture, ==on compare== les prix et les performances avant de faire son choix. Mais quand il s’agit d’une prothèse de hanche ou de sein, on prend ==ce que le spécialiste impose==. On ne se sent souvent ni le droit, ni le courage, ni la capacité de vérifier si le matériel proposé est le plus adapté ou si le médecin est sous influence des fabricants. Ce qui explique ==cette confiance totale== accordée au médecin.
+
+Cet abandon du patient à son médecin ou à l’hôpital exige donc ==en retour une éthique et un professionnalisme sans faille== de l’univers médical qui doit notamment ==se protéger du marketing== très agressif des fabricants du matériel.
+
+D’après Le Soir
 
 **Question 27.** Que souligne l’article au sujet des prothèses ?
 
@@ -925,10 +955,16 @@ When patients put themselves in the hands of a doctor or hospital like this, the
 
 ## Test 102 · Q26 — Les nouvelles activités des musées
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les nouvelles activités des musées](../../../static/study/images/ce/4bd6da2275a14323238f.webp)
+Les musées deviennent des marques.
+
+Aujourd’hui, on va au musée pour ==boire un café== ou ==acheter un cadeau==. Cette mue vers ce que certains critiques d’art nomment « le musée hypermoderne » date de la fin des années 80.
+
+==Musées et galeries d’art== ont désormais […] à répondre aux ==attentes variées== d’==un public hétérogène== […].
+
+Pour Nick Prior, sociologue de la culture à l’université d’Édimbourg, « les conservateurs et directeurs de musée les plus innovants […] d’expériences artistiques. […] le développement massif de l’éducation supérieure et la globalisation du marché de l’art ».
 
 **Question 26.** Vers quelle évolution tendent les musées et les galeries d’art ?
 
@@ -999,10 +1035,14 @@ According to Nick Prior, a sociologist of culture at the University of Edinburgh
 
 ## Test 102 · Q25 — Malick Sidibé et les visages de « Mali Twist »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Malick Sidibé et les visages de « Mali Twist »](../../../static/study/images/ce/c5373312ffff79f13512.webp)
+La rétrospective Mali Twist montre comment, par sa diversité et son éclat, l’œuvre de Malick Sidibé s’inscrit dans le champ contemporain de la photographie. Tour à tour reporter et portraitiste, Malick Sidibé a construit, depuis l’ouverture de son studio à Bamako en 1962, un ensemble photographique en noir et blanc exceptionnel.
+
+Mali Twist révèle ==son regard attentif== et son talent pour ==mettre en lumière le meilleur de chacun==, ==sa singularité==. Malick Sidibé a fait de la photographie ==un art de l’échange==. S’il a eu pour règle d’or d’==embellir ses modèles==, il témoigne aussi de ==la joie de vivre== de la jeunesse bamakoise, peu après l’indépendance du Mali.
+
+Entre visages anonymes et corps en mouvement, poseurs élégants et flâneurs, Mali Twist offre plus de 250 photographies.
 
 **Question 25.** Sur quoi repose le travail photographique de Malick Sidibé ?
 
@@ -1069,10 +1109,12 @@ From anonymous faces and bodies in motion to elegantly posed figures and people 
 
 ## Test 102 · Q24 — Le tri de la cantine à la maison
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le tri de la cantine à la maison](../../../static/study/images/ce/37fc89c0766121eb4bce.webp)
+Le son aigu des petites voix résonne au rythme des couverts.
+
+Chaque midi, les enfants de l’école maternelle Rochechouart à Paris s’asseyent autour des tables du restaurant scolaire avec une nouvelle habitude : trier leurs déchets à l’issue du déjeuner. Pour instaurer ce nouveau geste, les enfants ont appris ce qu’étaient les biodéchets. Ils deviennent ainsi des ==ambassadeurs du tri==. ==Les parents== risquent désormais de ==se faire rappeler à l’ordre== s’ils ne trient pas leurs déchets à la maison. Plus on vieillit, plus il est difficile de changer ses habitudes, d’où l’intérêt de commencer dès le plus jeune âge.
 
 **Question 24.** Que constate-t-on quand les enfants très jeunes apprennent à trier leurs déchets ?
 
@@ -1132,10 +1174,10 @@ Every lunchtime, the children at Rochechouart preschool in Paris sit down at the
 
 ## Test 102 · Q23 — Ce que l’on apprend de l’échec
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce que l’on apprend de l’échec](../../../static/study/images/ce/c231febe9854d27e0ef5.webp)
+L’échec est inhérent à l’aventure humaine. Ceux qui prétendent n’avoir jamais trébuché sont souvent des arrogants auxquels il manque une épreuve du réel et une certaine humanité. Or, avoir été confrontés à l’échec peut nous rendre ==plus combatifs ou plus sages==. Elle peut être une occasion de mieux entendre notre désir profond, de nous rendre disponibles pour ==de nouvelles voies==, plus libres de nous tromper et de progresser. Il y a une corrélation entre ==les échecs dont on a su tirer les leçons== et ==la réussite à long terme==, sociale et humaine. Lorsque l’on a connu des épreuves, ==on apprécie mieux son bonheur==.
 
 **Question 23.** Comment l’échec est-il analysé par l’auteur ?
 
@@ -1199,10 +1241,10 @@ Failure is part of being human. People who claim never to have stumbled are ofte
 
 ## Test 102 · Q22 — Les amitiés dans la cour de récréation
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les amitiés dans la cour de récréation](../../../static/study/images/ce/b95faf4aa248c0ba9997.webp)
+La majorité des enfants ==tissent des liens== avec des enfants qui ==leur ressemblent le plus==. Ces ressemblances sont celles qui distinguent et hiérarchisent le plus évidemment la cour de récréation. Être ==du même âge== et avoir ==les mêmes caractères physiques== apparaissent comme les deux principales conditions nécessaires à ==la formation des liens affectifs== enfantins. Sans l’une d’elles, pas d’amitié et a fortiori pas de meilleure amitié possible. Elles constituent les premières modalités à partir desquelles les enfants peuvent ensuite élire et sélectionner leurs copains ou « amis préférés » selon différents critères d’évaluation et de jugements.
 
 **Question 22.** Qu’explique ce texte sur les liens d’amitié entre enfants ?
 
@@ -1265,10 +1307,20 @@ Most children form bonds with the children who are most like them. These similar
 
 ## Test 102 · Q21 — La demande de remboursement d’André Cellier
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![La demande de remboursement d’André Cellier](../../../static/study/images/ce/820bb8e1cb31d733fdd4.webp)
+Paris, le 13 mars
+
+Madame, Monsieur,
+
+Ce courrier fait suite à mon achat d’un téléphone le 5 mars dernier. ==Après réflexion==, ==je souhaiterais le rendre==, car j’ai finalement décidé d’acheter un appareil avec messagerie intégrée.
+
+==Ainsi==, je vous prie de bien vouloir ==me restituer la somme de 80 euros==, correspondant à la somme ==versée le 5 mars== par chèque.
+
+Dans l’attente de votre réponse, je vous transmets, Madame, Monsieur, mes meilleures salutations.
+
+André Cellier
 
 **Question 21.** Quel est l’objet de la lettre de monsieur Cellier ?
 
@@ -1338,10 +1390,12 @@ André Cellier
 
 ## Test 102 · Q20 — Lyon fait une place à la cuisine végétarienne
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Lyon fait une place à la cuisine végétarienne](../../../static/study/images/ce/ef0933154ceda49f5b34.webp)
+C’est une tendance qui a envahi Lyon ces derniers mois. ==Dorénavant==, les végétariens (voire végétaliens) peuvent sortir dans des restaurants et commander ==des plats originaux et goûteux==. ==Terminé== le remplacement des viandes par une poêlée de légumes sans âme.
+
+« Maintenant, un végétarien peut vraiment manger à Lyon qui a longtemps été une ville viandante ! Il existe ==de véritables alternatives aux plats carnés== » assure Stéphanie Iguna, spécialiste des tendances en matière de nourriture à Lyon. Le point d’orgue de cette évolution réside probablement dans le succès du restaurant Culina Hortus, qui a ouvert il y a un peu plus d’un an. Ce restaurant gastronomique végétarien ==pourrait concourir== à l’obtention d’une étoile sans rougir. Un grand pas dans une ville qui ne jure historiquement que par ==la cochonnaille==.
 
 **Question 20.** Que constate l’auteur concernant la nouvelle tendance de la restauration lyonnaise ?
 
@@ -1403,10 +1457,10 @@ It’s a trend that’s swept through Lyon in recent months. Vegetarians and eve
 
 ## Test 102 · Q19 — Clermont-Ferrand, ville apprenante
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Clermont-Ferrand, ville apprenante](../../../static/study/images/ce/51706d8007867ad30f88.webp)
+La ville de Clermont-Ferrand fait maintenant partie des « villes apprenantes » de l’UNESCO. Cette organisation apporte son aide aux projets pour une ==éducation de qualité tout au long de la vie==. Clermont-Ferrand devient ainsi la première cité française de cette association mondiale réunissant ==177 autres villes==, situées dans 41 pays, qui partagent leur expérience sur ce type d’apprentissage.
 
 **Question 19.** Quel est le but des « villes apprenantes » ?
 
@@ -1461,10 +1515,17 @@ The city of Clermont-Ferrand is now part of UNESCO’s “Learning Cities.” Th
 
 ## Test 102 · Q18 — Une lettre aux locataires
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Une lettre aux locataires](../../../static/study/images/ce/e25915a68081ebe447d1.webp)
+Gérante du service locations
+Agence Immo Paris
+Tél. : 01 48 55 21 36
+
+Chers locataires,
+Comme chaque année, nous vous demandons de bien vouloir ==nous adresser votre nouvelle attestation== d’assurance responsabilité civile locataire pour l’année à venir. Ce document nous permettra de mettre à jour votre dossier. Si toutefois vous nous l’avez ==déjà adressée==, merci de ne pas tenir compte de ce courrier. Vous remerciant par avance, nous vous prions d’accepter nos sincères salutations.
+
+Aline Vaquet
 
 **Question 18.** Quel est l’objet de cette lettre ?
 
@@ -1527,10 +1588,17 @@ Aline Vaquet
 
 ## Test 102 · Q17 — Le Salon de l’agriculture à Strasbourg
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Le Salon de l’agriculture à Strasbourg](../../../static/study/images/ce/127444536609e2b93685.webp)
+DU 4 AU 26 JUIN
+==venez visiter==
+==LE SALON DE L’AGRICULTURE== À STRASBOURG
+• ==Ateliers pour les adultes==, ==balades avec des animaux== pour les enfants.
+• ==Stands de nourriture== et boissons sur place.
+• ==Tarif spécial== pour les groupes et enfants de moins de 12 ans.
+
+Informations sur salon-agriculture-strasbourg.fr
 
 **Question 17.** Qu’est-ce que cette annonce propose ?
 
@@ -1594,10 +1662,12 @@ Information at salon-agriculture-strasbourg.fr
 
 ## Test 102 · Q16 — Paris fait appel aux habitants
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Paris fait appel aux habitants](../../../static/study/images/ce/6dc4b6d6a137f3cbe9b2.webp)
+La Ville de Paris lance un concours mondial de créations urbaines innovantes. Ouvert à tous, professionnel ou citoyen, du moment qu’un architecte est associé au projet, le concours a pour objectif d’imaginer le Paris de demain en innovant.
+
+« Faire autrement, explique l’adjoint en charge de l’urbanisme, c’est utiliser plus de matière grise pour consommer moins de matière première, sélectionner les bons matériaux, tendre vers le zéro déchet, produire localement, ==co-construire la ville avec les citoyens== en s’inspirant des ==idées des riverains==. »
 
 **Question 16.** Que propose la mairie de Paris au public ?
 
@@ -1654,10 +1724,12 @@ The City of Paris is launching a worldwide competition for innovative urban desi
 
 ## Test 102 · Q15 — Le Grand Culturo
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Le Grand Culturo](../../../static/study/images/ce/8dd426707ec13ec6ea48.webp)
+LA TROISIÈME ÉDITION DU GRAND CULTURO AURA LIEU LE PREMIER DIMANCHE DE MAI.
+
+Le Grand Culturo c’est ==l’échange entre particuliers== de livres, de bandes dessinées, de disques, de DVD, de petits objets design, de jeux vidéo, d’affiches, de tableaux ou d’instruments de musique... ==Les échanges== se font ==sans intermédiaire== et ==sans argent==. Un rendez-vous culturel ouvert à tous et entièrement gratuit.
 
 **Question 15.** Que peut-on faire à cet événement ?
 
@@ -1715,10 +1787,11 @@ The Grand Culturo is an exchange between individuals of books, comic books, reco
 
 ## Test 102 · Q14 — La bibliothèque pendant les travaux
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![La bibliothèque pendant les travaux](../../../static/study/images/ce/36ecb4b936186a184f59.webp)
+Attention : la bibliothèque sera ==fermée l’après-midi== pour un mois pendant les travaux. Les réservations de livres sont possibles en ligne sur labiblio.fr. Vous pouvez venir sur place ==seulement== pour chercher ou déposer vos livres ==entre 9 h et 12 h 30==. Les inscriptions ne seront pas possibles.
+La direction
 
 **Question 14.** Qu’est-ce qui est annoncé ?
 
@@ -1746,7 +1819,7 @@ Management
 
 **Answer: A**
 
-**A.** Afternoon closure and the 9 a.m. to 12:30 p.m. collection window announce **a temporary change in opening hours**.
+**A.** The library will be *fermée l’après-midi*, closed in the afternoons. You can still return or collect books *entre 9 h et 12 h 30*. **The opening hours are changing temporarily**, not disappearing altogether.
 
 **B.** The notice gives no prices or change in fees.
 
@@ -1775,10 +1848,10 @@ Management
 
 ## Test 102 · Q13 — La banque écologique de José
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La banque écologique de José](../../../static/study/images/ce/952db3e4b00b9c70ae58.webp)
+Un projet surprenant : José, 13 ans, a gagné le Prix du Climat l’an dernier. Il a imaginé une banque écologique dans son pays. Si chaque mois, un enfant ==ramasse== une certaine quantité de ==déchets== (==plastique, carton==...), on lui donne une monnaie qu’il peut ==échanger contre== de l’==argent réel==.
 
 **Question 13.** De quoi parle cet article ?
 
@@ -1834,10 +1907,12 @@ A surprising project: José, 13, won the Climate Prize last year. He came up wit
 
 ## Test 102 · Q12 — Une annonce à la mairie de Rouen
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une annonce à la mairie de Rouen](../../../static/study/images/ce/985783949638f04efc85.webp)
+Vous travaillez à la mairie de Rouen, vous êtes musicien et ==vous jouez d’un instrument depuis plusieurs années== ?
+
+==Rejoignez l’orchestre== des ==agents de la ville== de Rouen ! ==Les répétitions== reprennent en septembre (à la fin des congés d’été) et ont lieu ==les jeudis== entre 12 h et 13 h 30 au conservatoire de la ville.
 
 **Question 12.** Qu’est-ce qui est proposé aux agents de la mairie ?
 
@@ -1899,10 +1974,12 @@ Join the orchestra for City of Rouen employees! Rehearsals start up again in Sep
 
 ## Test 102 · Q11 — Le rendez-vous « Avenir jeunesse »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le rendez-vous « Avenir jeunesse »](../../../static/study/images/ce/5dab7a4670dfbbcc8651.webp)
+La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir jeunesse ». Comme tous les ans, ==son objectif== a été de ==favoriser la rencontre== entre ==les entreprises qui recrutent== et les élèves.
+
+==Ces derniers== ont pu se renseigner sur les différents secteurs d’activité et ==déposer leur candidature== pour ==les postes== qui les intéressent. Des ateliers conseil étaient animés par des professionnels.
 
 **Question 11.** Quel était le but de l’événement « Avenir jeunesse » ?
 
@@ -1963,10 +2040,19 @@ The students were able to learn about different industries and apply for positio
 
 ## Test 102 · Q10 — Un rendez-vous à la résidence universitaire
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un rendez-vous à la résidence universitaire](../../../static/study/images/ce/e58faa49ae3dd2b66d5f.webp)
+Nouveau Message
+À : belveau@mail.fr
+
+Monsieur Belveau,
+
+==Vous quittez l’appartement que vous louez== dans notre résidence universitaire ==samedi prochain==. Pouvez-vous passer samedi après-midi à mon bureau pour ==rendre votre clé== et ==signer un document== ?
+
+Cordialement,
+Marc Drevet
+Agent immobilier
 
 **Question 10.** Pourquoi Monsieur Belveau reçoit-il ce message ?
 
@@ -2034,10 +2120,21 @@ Real estate agent
 
 ## Test 102 · Q9 — Le dossier de M. Lambera
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le dossier de M. Lambera](../../../static/study/images/ce/56dacb2f9d928c8060b6.webp)
+Nouveau message
+
+De : René Duroc
+À : Louise Armand
+Objet : M. Lambera
+Message : Salut Louise !
+
+==J’ai bien reçu ton mot==. ==Pas de problème==, on pourra ==vérifier ensemble le dossier== de M. Lambera ==avant ton rendez-vous== avec le directeur. ==On en reparlera== à midi à la cantine.
+
+Cordialement,
+
+René Duroc.
 
 **Question 9.** Pourquoi est-ce que René Duroc écrit à Louise ?
 
@@ -2107,10 +2204,19 @@ René Duroc.
 
 ## Test 102 · Q8 — La convocation de madame Charnet
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![La convocation de madame Charnet](../../../static/study/images/ce/260715c79ff42d4c472f.webp)
+[…] au lieu, à la date et à l’heure indiqués ci-dessous.
+Merci de ==vous munir de cette convocation== et d’==une pièce d’identité== qui vous seront demandées ==au début de l’épreuve==.
+
+Lycée Balzac,
+5, boulevard Heurteloup,
+37 000 Tours.
+==Certificat de langue française==
+Salle 301.
+Lundi 25 mai à 8 h 30.
+==Durée 1 h 30==.
 
 **Question 8.** Pourquoi madame Charnet est-elle convoquée ?
 
@@ -2176,10 +2282,14 @@ Duration: 1 hour 30 minutes
 
 ## Test 102 · Q7 — La carte de Michel
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![La carte de Michel](../../../static/study/images/ce/85a68c14fae4e93ff004.webp)
+Félicitations !
+C’est ==bientôt votre anniversaire== !
+Venez vite ==retirer votre surprise== dans notre boutique.
+À très bientôt.
+Votre coiffeur Michel
 
 **Question 7.** Que fait Michel dans cette carte ?
 
@@ -2241,10 +2351,12 @@ Michel, your hairdresser
 
 ## Test 102 · Q6 — Le rendez-vous de Marc et Sophie
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le rendez-vous de Marc et Sophie](../../../static/study/images/ce/86a2f1864d8a422a49a0.webp)
+Sophie,
+Viens me chercher ==au stade== à 16 h ==après mon match de foot==. J’ai fini mes devoirs, on peut aller au cinéma.
+Marc
 
 **Question 6.** Que fait Marc jusqu’à 16 h ?
 
@@ -2303,10 +2415,12 @@ Marc
 
 ## Test 102 · Q5 — Le français en action
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Le français en action](../../../static/study/images/ce/bfdaebdb6bf943b8b149.webp)
+Vous voulez ==apprendre le français== et vous amuser ?
+
+L’association « Le français en action » ==enseigne la langue de façon différente==. ==Vous jouerez au théâtre== comme de vrais acteurs et vous ferez très vite ==des progrès== !
 
 **Question 5.** Qu’est-ce que cette association propose ?
 
@@ -2370,10 +2484,10 @@ The association “Le français en action” teaches the language in a different
 
 ## Test 102 · Q4 — Les rues de Grenoble
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les rues de Grenoble](../../../static/study/images/ce/9d1ebcdceb419c34ebd5.webp)
+Grenoble est la première ville d’Europe qui ==a interdit la publicité dans ses rues==. La mairie a deux projets ==pour la remplacer== : ==planter des arbres== ou laisser ==des lieux d’expression libre==, pour des informations culturelles par exemple.
 
 **Question 4.** Qu’est-ce que la mairie de Grenoble veut faire ?
 
@@ -2435,10 +2549,16 @@ Grenoble is the first city in Europe to ban advertising on its streets. The city
 
 ## Test 102 · Q3 — Un bonjour de Corse
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un bonjour de Corse](../../../static/study/images/ce/ca9b1706897d137ca241.webp)
+Salut Julie,
+
+Un bonjour amical des belles plages de Corse où ==Anne et moi passons d’excellentes vacances== ! Nous pensons à ==toi qui travailles pendant que nous sommes au soleil== ! J’espère que tout va bien ==au bureau==.
+
+À bientôt.
+
+Tom
 
 **Question 3.** Qu’est-ce que Tom écrit à Julie ?
 
@@ -2506,10 +2626,14 @@ Tom
 
 ## Test 102 · Q2 — Le message de Naïla
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le message de Naïla](../../../static/study/images/ce/46dcd67c68879fbf5979.webp)
+Salut tout le monde !
+
+==Mon téléphone est cassé== depuis ce matin. J’ai commandé ==un nouveau portable==, mais je dois ==attendre une semaine== avant de le recevoir ! Vous pouvez ==m’écrire ici en attendant== :-(
+
+Naïla
 
 **Question 2.** Pourquoi est-ce que Naïla a écrit ce message ?
 
@@ -2574,10 +2698,16 @@ Naïla
 
 ## Test 102 · Q1 — Le dossier d’inscription de madame Medina
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le dossier d’inscription de madame Medina](../../../static/study/images/ce/543514f65eaa2774f315.webp)
+Bonjour madame Medina,
+
+Sauf erreur, ==nous n’avons pas reçu le certificat médical== et ==la photocopie de votre carte d’identité== pour compléter votre dossier d’inscription au club de judo.
+
+==Merci de nous les envoyer== rapidement, par courrier ou par mail.
+
+La secrétaire
 
 **Question 1.** Qu’est-ce que madame Medina doit faire ?
 

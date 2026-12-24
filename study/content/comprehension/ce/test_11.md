@@ -61,10 +61,14 @@ In Q30 and Q34, write down what people used to believe. Now look at what the lis
 
 ## Test 11 · Q39 — Les agriculteurs face aux critiques
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les agriculteurs face aux critiques](../../../static/study/images/ce/1b90b51571d7cade0e00.webp)
+De plus en plus d’agriculteurs sont la cible d’accusations sévères de la part de leur voisinage ou d’organisations de défense des animaux. La plupart reconnaissent que ==la critique est légitime== et que leurs modes d’exploitation ==sont perfectibles==.
+
+Mais ils sont mis en cause ==de manière massive et généralisée==, ce qui revient à contester ==en bloc== leurs façons de travailler, leur utilité sociale et leur existence.
+
+Les jeunes comme les vieux, les prospères comme les plus fragiles, ceux qui ont choisi l’agriculture biologique comme ceux qui sont restés en conventionnel : ==tous disent souffrir==, à des degrés divers, de ==ce discrédit== qui s’ajoute à leurs difficultés habituelles, financières notamment.
 
 **Question 39.** Que répondent les agriculteurs face aux critiques ?
 
@@ -97,7 +101,7 @@ Young and old, the well-off and the more vulnerable, those who have chosen organ
 
 **A.** Both organic and conventional farmers describe the same distress. They aren’t all arguing in favour of the same traditional methods.
 
-**B.** Most farmers accept that practices can improve. What hurts is the leap from particular faults to dismissing their whole contribution to society. **They feel judged as a group without being understood as individuals.**
+**B.** Farmers accept that *la critique est légitime*, criticism is fair. What hurts is being dismissed *en bloc*, as a whole group. **They feel people judge them without understanding what they actually do.**
 
 **C.** *La plupart reconnaissent que la critique est légitime* rules out blanket rejection. They object to how sweeping the accusations become, not to every criticism.
 
@@ -128,10 +132,14 @@ Young and old, the well-off and the more vulnerable, those who have chosen organ
 
 ## Test 11 · Q38 — La mission scientifique de La Boudeuse
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La mission scientifique de La Boudeuse](../../../static/study/images/ce/7f0a882d7e305c9cffb5.webp)
+Le trois-mâts d’exploration La Boudeuse va ==reprendre le large== pour une nouvelle mission à caractère scientifique.
+
+Le voilier va ==mettre le cap== en septembre prochain sur ==l’Amérique du Sud et ses grands fleuves==. Il se consacrera « ==aux études scientifiques et humaines== concernant ==la biosphère==, le réchauffement climatique et le développement durable », selon la « lettre de mission » adressée à son commandant, signée du ministre d’État aux Transports et à l’Écologie.
+
+Cette « lettre de mission » de la République assigne à l’équipage un audacieux programme concernant la protection de l’environnement.
 
 **Question 38.** Selon l’article, que va faire l’équipage du voilier La Boudeuse ?
 
@@ -195,10 +203,14 @@ This “mission letter” from the French Republic gives the crew an ambitious p
 
 ## Test 11 · Q37 — Bouvines dans l’imaginaire français
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Bouvines dans l’imaginaire français](../../../static/study/images/ce/4fc3a73d1bfcdffd51b3.webp)
+La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand, est l’un des actes fondateurs de la dynastie capétienne et l’un des épisodes les plus célèbres du « ==roman national== » français.
+
+Du XIIIe siècle à nos jours, elle a été à l’origine ==de multiples légendes== que le spécialiste du monde médiéval, Dominique Barthélemy, ==confronte à la réalité des faits==.
+
+À l’issue d’une enquête approfondie, il décrit un affrontement plus modeste et ==moins épique== que celui construit et enrichi ==au gré des nécessités politiques==. Ainsi, il nous invite à poursuivre la réflexion sur ==l’idée que les Français se font d’eux-mêmes==.
 
 **Question 37.** Selon l’article, que fait Dominique Barthélemy ?
 
@@ -261,10 +273,14 @@ After a thorough investigation, he describes a smaller and less heroic clash tha
 
 ## Test 11 · Q36 — À la recherche d’héroïnes de jeux vidéo
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![À la recherche d’héroïnes de jeux vidéo](../../../static/study/images/ce/07f4656d95d5fe47129e.webp)
+Sexistes, les jeux vidéo ? Peut-être que oui, peut-être que non. En tout cas, à parcourir les allées de la Paris Games Week, l’œil avisé aura lui-même ==bien du mal à trouver un personnage principal féminin== de jeu vidéo.
+
+Il y a bien ==la célébrissime Lara Croft== du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus presque sur mesure pour plaire à un certain nombre de joueurs masculins. Pour le reste, circulez, ==il n’y a presque rien d’autre== à voir, si l’on balaye d’un coup de manette de jeu, au mieux, ==les princesses à sauver==, au pire les call-girls de mafioso.
+
+Pourtant, l’industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.
 
 **Question 36.** Quel constat est dressé sur les jeux vidéo ?
 
@@ -295,7 +311,7 @@ Yet in recent years the video game industry has become aware of the potential ma
 
 **Answer: A**
 
-**A.** The writer can name one famous female lead but finds few others. **Women are almost absent as main characters.** *Quasi-absence* allows for the exception and for women in secondary roles.
+**A.** The writer finds it hard to spot *un personnage principal féminin*, a female lead. Lara Croft is one, but *il n’y a presque rien d’autre* means there’s almost no one else. **The complaint is that very few games have a heroine**, not that there are no women in games.
 
 **B.** A reference to mobsters doesn’t amount to a claim that games continually incite violence. The writer is examining who gets the central role.
 
@@ -328,10 +344,12 @@ Yet in recent years the video game industry has become aware of the potential ma
 
 ## Test 11 · Q35 — Le quotidien déjà dépassé au kiosque
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le quotidien déjà dépassé au kiosque](../../../static/study/images/ce/e817c9d61a59506ba84c.webp)
+Il faut se rendre à l’évidence : ==le « jour== » n’est plus l’unité de temps d’un journal. Un quotidien papier ==ne peut pas rivaliser== avec la vitesse à laquelle les sites web, les blogs, les réseaux sociaux, les journaux en ligne, les radios et télés, les « news » des grands serveurs diffusent les nouvelles du jour.
+
+Aussi, ==au moment où il est en kiosques==, se condamne-t-il à apparaître comme « ==le journal de la veille== » — perdant progressivement ses lecteurs qui, bombardés de scoops tous azimuts, sont déçus de n’y trouver que ==ce qu’ils savent déjà==.
 
 **Question 35.** Quelle est la position de l’auteur de l’article ?
 
@@ -366,7 +384,7 @@ So by the time it reaches the newsstands, it’s doomed to look like “yesterda
 
 **C.** A well-written, accurate story can still be old news. The author never judges the reporting or writing to be mediocre.
 
-**D.** A reader already knows the headlines when the paper goes on sale. **The author questions what a traditional print daily still offers for up-to-the-minute news.** D is broader than the passage: radio and television actually appear among the faster competitors.
+**D.** A daily reaching the newsstand can already be *le journal de la veille*, yesterday’s paper. Why pay to read *ce qu’ils savent déjà*, what readers already know? **The author doubts the value of print for fresh news.** The choice is broader than the example: radio and TV are among print’s faster rivals.
 
 </details>
 
@@ -393,10 +411,12 @@ So by the time it reaches the newsstands, it’s doomed to look like “yesterda
 
 ## Test 11 · Q34 — Ce que le cerveau des bébés révèle
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce que le cerveau des bébés révèle](../../../static/study/images/ce/755e5ad62f21438988dc.webp)
+De plus en plus de scientifiques s’intéressent au fonctionnement du cerveau des tout-petits. En effet, comprendre le développement normal du cerveau permettra d’aider les bébés touchés par des troubles. Au-delà, ==l’ambition est de découvrir les racines de l’intelligence humaine== : pourquoi l’homme, à la différence des autres espèces animales, peut parler, compter et même envoyer des fusées dans l’espace.
+
+Pendant longtemps, ces capacités uniques ont été ==attribuées à la taille== de notre encéphale. ==Une idée finalement battue en brèche== : le cerveau du bébé est bien moins gros que le nôtre ou que celui de nombreux animaux. ==Et pourtant==, les tout-petits apprennent beaucoup de choses, bien plus vite et bien plus facilement que n’importe quel animal ou même que les adultes.
 
 **Question 34.** Qu’apprend-on sur le cerveau humain ?
 
@@ -457,10 +477,16 @@ For a long time, these unique abilities were attributed to the size of our brain
 
 ## Test 11 · Q33 — Erasmus+ vu par les enseignants
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Erasmus+ vu par les enseignants](../../../static/study/images/ce/1fa9c73e3925b6d162eb.webp)
+« Le programme de mobilité Erasmus ==n’est plus réservé aux étudiants== », explique Sophie Roque, enseignante.
+
+Peu répandu, le programme Erasmus+ pour les enseignants bénéficie depuis quelques années d’un grand appel d’air. La demande progresse, et l’offre de mobilité aussi. Le système éducatif finlandais et les formations en anglais attirent beaucoup.
+
+Si le programme Erasmus+ pour les enseignants semble ==très apprécié== de ceux qui y participent, il souffre ==néanmoins== d’==un vrai déficit de notoriété==. On le découvre souvent ==par hasard== ou à la faveur d’une rencontre.
+
+Franck Le Cars, délégué académique, confirme que ==le bouche-à-oreille== entre enseignants est le meilleur moyen de développer le dispositif. Il souligne également que ces mobilités à l’étranger restent complexes à mettre en œuvre car très chronophages.
 
 **Question 33.** Qu’apprend-on sur le programme Erasmus+ ?
 
@@ -526,10 +552,14 @@ Franck Le Cars, an education authority representative, confirms that word of mou
 
 ## Test 11 · Q32 — Le professeur face aux sources numériques
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le professeur face aux sources numériques](../../../static/study/images/ce/4044d6ebe9f703a56bb1.webp)
+Le numérique bouleverse profondément l’enseignement, mais, d’après le philosophe Marcel Gauchet, on aura plus que jamais besoin de professeurs et d’écoles. Excellent moyen de stimuler la curiosité, le numérique pousse à chercher, à creuser encore. Surtout, il enseigne une chose essentielle : personne ne sait et, nulle part, il n’existe de détenteur ultime du savoir.
+
+Ainsi, les élèves sont de plus en plus en contact avec des ==sources hétéroclites== et cela constitue un changement majeur en termes pédagogiques.
+
+L’enseignant est alors celui qui va expliquer qu’il existe ==plusieurs versions d’une même chose== et que savoir, c’est ==se confronter à l’incertitude== et ==non réciter bêtement== des connaissances.
 
 **Question 32.** Selon Marcel Gauchet, quel va être le rôle de l’enseignant auprès des élèves ?
 
@@ -593,10 +623,14 @@ The teacher’s role then is to explain that there are several versions of the s
 
 ## Test 11 · Q31 — Forêts tropicales et rejets dans l’air
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Forêts tropicales et rejets dans l’air](../../../static/study/images/ce/769d7c2e92203a123fa5.webp)
+Quarante terrains de football. C’est la superficie que les forêts ==perdent chaque minute== à travers le monde. La destruction de la forêt tropicale ==provoque chaque année plus de rejet dans l’atmosphère== que l’ensemble ==du secteur des transports==.
+
+L’imaginaire collectif rendrait volontiers le commerce du bois principal responsable de la déforestation, alors qu’il n’en est rien. L’acteur majeur de ce phénomène est l’agriculture, ==responsable à 80 %== des déboisements dans les zones tropicales. Le marché illégal du bois a aussi sa part de responsabilité. Il est un facteur déclenchant, et s’alimente des autres activités.
+
+Quelque 1,6 milliard d’habitants dépendent directement des forêts, et contribuent pourtant à sa raréfaction, voire à sa disparition.
 
 **Question 31.** Selon cet article, sur quoi la déforestation a-t-elle un impact ?
 
@@ -660,10 +694,14 @@ Some 1.6 billion people depend directly on forests, yet they also contribute to 
 
 ## Test 11 · Q30 — Six violons à l’épreuve de l’écoute
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Six violons à l’épreuve de l’écoute](../../../static/study/images/ce/068d00a360154eaad8dd.webp)
+Depuis plus de deux siècles, les violons fabriqués par le célèbre artisan Antonio Stradivari sont ==réputés pour la supériorité== de leur sonorité.
+
+Des spécialistes ont voulu le vérifier par une petite expérience. Ils ont demandé à des participants de ==fermer les yeux== et d’écouter des musiciens jouer sur des violons : ==trois étaient modernes== et ==trois avaient été fabriqués par Stradivari==.
+
+Que les participants aient ou non une expérience dans le domaine musical, tous ont préféré ==la sonorité des premiers==.
 
 **Question 30.** À quelle conclusion aboutit cette expérience ?
 
@@ -726,10 +764,14 @@ Whether or not the participants had any musical experience, they all preferred t
 
 ## Test 11 · Q29 — Les arbres et le temps des politiques
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les arbres et le temps des politiques](../../../static/study/images/ce/e498cb33b97523f13ed7.webp)
+Dans les villes françaises, les arbres ont poussé tout l’hiver ! Insatiables capteurs de CO2, ils sont surtout ==de puissants climatiseurs==. Devant l’urgence, il faudrait en planter partout, dans les moindres interstices. ==Et vite==.
+
+Depuis des années, l’Organisation Mondiale de la Santé recommande un verdissement maximum des villes, insistant sur l’action de la nature quant à la réduction potentielle de l’exposition à la pollution de l’air, au bruit et à la chaleur excessive.
+
+Mais sur le terrain, la mise en œuvre de tels programmes ==ne coule pas de source==. ==Le temps des politiques n’est pas le temps de l’arbre==. Pour qu’il rende pleinement les services qu’on attend de lui, il lui faut ==des dizaines d’années==, un accès à l’eau, de l’espace, des congénères, un environnement écologique…
 
 **Question 29.** Que pense ce journaliste de l’arborisation des villes ?
 
@@ -792,10 +834,12 @@ But in practice, putting such programmes into effect is anything but straightfor
 
 ## Test 11 · Q28 — Ce que le labour intensif fait aux sols
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce que le labour intensif fait aux sols](../../../static/study/images/ce/d8be6e00ba621c8ee5f6.webp)
+Initiée dans les années 1960, la bataille contre les mauvaises herbes n’a jamais cessé. Depuis, les sols, en plus d’être ==labourés à outrance==, sont aspergés de pesticides qui se propagent sur les terres et dans les eaux voisines…
+
+Claude Bourguignon, ingénieur agricole, ==milite depuis plus de vingt ans== pour tenter de ==convaincre les agriculteurs que== le labourage intensif et les pesticides ==causent la perte== de ==la matière organique terrestre==. Présente sur la couche supérieure de la terre, elle est composée de microbes, d’insectes et de champignons et elle fournit des nutriments qui sont essentiels pour les sols.
 
 **Question 28.** Quel est l’objectif de Claude Bourguignon ?
 
@@ -857,10 +901,14 @@ Claude Bourguignon, an agricultural engineer, has campaigned for more than twent
 
 ## Test 11 · Q27 — Les ondes et la téléphonie mobile à Paris
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les ondes et la téléphonie mobile à Paris](../../../static/study/images/ce/0ec7b74bffc18614359c.webp)
+Paris veut ==réduire de 30 % l’exposition== aux ondes des ==antennes-relais== pour devenir la métropole la plus protectrice d’Europe.
+
+Maîtriser l’exposition des Parisiens aux ondes, ==tout en continuant== à faire de Paris une capitale numérique, c’est le double objectif de la nouvelle charte de téléphonie mobile que la maire soumettra fin mars au Conseil de Paris.
+
+Il s’agit de trouver ==un équilibre== entre préoccupations de ==santé publique== et ==bonne qualité du service== de téléphonie mobile.
 
 **Question 27.** Quel est l’objectif de la ville de Paris ?
 
@@ -923,10 +971,14 @@ It’s a matter of striking a balance between public health concerns and good mo
 
 ## Test 11 · Q26 — Qui façonne le français de demain ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Qui façonne le français de demain ?](../../../static/study/images/ce/654482c5ed2f1c4253b9.webp)
+C’est un fait majeur dans l’histoire du français : la France est devenue ==minoritaire en nombre de locuteurs== dans le monde francophone. Ce qui vaut mieux que de faire partie des 2 000 langues qui, par les hasards de l’histoire et des rapports de force, risquent d’avoir disparu d’ici à la fin du siècle.
+
+En revanche, nous allons devoir abandonner certaines de nos postures traditionnelles. Et ce pour une raison simple : le français ne dépend ==pas seulement d’une élite intellectuelle==, écrivains, enseignants ou académiciens, ==mais surtout de ses locuteurs==.
+
+Aussi la langue va-t-elle nécessairement s’ouvrir davantage. Il semble acquis en tout cas que l’origine de la norme va se déplacer ==des rives de la Seine au vaste monde==, sachant qu’il s’agit là d’==un enrichissement== et non d’une perte.
 
 **Question 26.** Comment l’auteur voit-il l’évolution du français ?
 
@@ -990,10 +1042,14 @@ So the language will inevitably become more open. At any rate, it seems clear th
 
 ## Test 11 · Q25 — Un projet immobilier aux portes de Paris
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un projet immobilier aux portes de Paris](../../../static/study/images/ce/93b925c0aa475f926f29.webp)
+Programme d’exception
+
+« C’est un endroit ==calme comme un village==. La mairie n’est qu’à 200 mètres et, autour, ==tous les commerces et services== dont on peut rêver sont accessibles, ==sans avoir besoin d’emprunter sa voiture==. Inutile d’aller bien loin pour une promenade puisque ==le parc Étienne est à proximité de la résidence==. Qui croirait que nous sommes à ==quelques minutes seulement de Paris== ? »
+
+C’est ainsi que l’architecte décrit le lieu où il va construire deux bâtiments modernes cette année.
 
 **Question 25.** Quelle sera la particularité de ce projet immobilier ?
 
@@ -1055,10 +1111,14 @@ That’s how the architect describes the site where he’ll put up two modern bu
 
 ## Test 11 · Q24 — Payer en monnaie locale
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Payer en monnaie locale](../../../static/study/images/ce/03237a9ec66a6e935b98.webp)
+Plus de trente monnaies locales circulent en France, la plupart sont créées et pilotées par des groupes de citoyens. En version papier ou exclusivement numériques, elles dessinent une nouvelle carte économique des villes, fondée sur le développement local des entreprises et ==la promotion des circuits courts==.
+
+Ces nouveaux moyens de paiement ==complémentaires de l’euro== se veulent aussi des outils de réappropriation de l’économie locale par les habitants.
+
+Si leurs effets sur l’environnement sont ==moins mesurables== que les impacts économiques et sociaux, les monnaies locales restent des outils intéressants pour encourager l’adoption de ==comportements plus écologiques==. Elles orientent ainsi le consommateur vers des acteurs économiques ==plus respectueux de la planète==.
 
 **Question 24.** Selon cet article, quel intérêt présentent les monnaies locales ?
 
@@ -1091,7 +1151,7 @@ Although their environmental effects are harder to measure than their economic a
 
 **A.** *Exclusivement numériques* describes the form some currencies take. Being digital doesn’t mean they compete against the digital market.
 
-**B.** Follow the shopper in the last line: these currencies direct spending towards more environmentally responsible businesses. **They can help protect the environment by influencing what people buy and from whom.**
+**B.** *La promotion des circuits courts* encourages people to buy through shorter supply chains. The passage also links these currencies to *comportements plus écologiques*, greener shopping habits. **They help protect the environment by influencing where people spend their money.**
 
 **C.** Residents get more influence over their local economy. *Réappropriation* refers to that control, not to money being put aside in savings.
 
@@ -1121,10 +1181,16 @@ Although their environmental effects are harder to measure than their economic a
 
 ## Test 11 · Q23 — Un chirurgien devenu romancier
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un chirurgien devenu romancier](../../../static/study/images/ce/7f33d3ec7d5d64005b14.webp)
+Il change le clavier de ses deux ordinateurs ==tous les six mois==. Les touches cèdent sous ses mains qui, telles des araignées possédées, tissent ==roman après roman==.
+
+En vingt ans, il a écrit ==près de mille cent titres==. C’est ==un touche-à-tout== : il pond ==aussi bien== de la littérature pour herboristes que de la pharmacopée policière.
+
+Cet ancien chirurgien a abandonné le festin sanglant des blocs opératoires pour les joies de la graphomanie.
+
+« Je me suis lassé de la médecine. Mais j’écris mes romans avec toute ==la passion que j’avais pour la chirurgie== », explique-t-il.
 
 **Question 23.** Quelle est la particularité de cet écrivain ?
 
@@ -1190,10 +1256,14 @@ This former surgeon gave up the bloody feast of the operating theatre for the jo
 
 ## Test 11 · Q22 — Peindre à partir d’un souvenir
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Peindre à partir d’un souvenir](../../../static/study/images/ce/4dacf76880b68d5bf5f0.webp)
+En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : ==coiffés d’un casque spécial==, ==les participants doivent se remémorer une histoire personnelle== durant trente à soixante secondes.
+
+Des données ressortent alors sous forme d’algorithmes et ==sont analysées== par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur.
+
+Ainsi, des peintures virtuelles sont créées à partir ==des émotions de chacun==. Et comme chaque histoire est unique, chaque œuvre l’est aussi !
 
 **Question 22.** Quel est le rôle des participants à cette expérience ?
 
@@ -1255,10 +1325,14 @@ In this way, virtual paintings are created from each person’s emotions. And si
 
 ## Test 11 · Q21 — Garder l’esprit actif après la soixantaine
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Garder l’esprit actif après la soixantaine](../../../static/study/images/ce/7ed6c7f7d68fa0a9346c.webp)
+Ralentissement du traitement de l’information, baisse de l’attention et de notre ==mémorisation à court terme==…
+
+Avec l’âge, le vieillissement du cerveau semble inévitable. Pourtant, ==notre santé cognitive== dépend aussi de ==notre mode de vie==.
+
+Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement ==en sollicitant nos fonctions mentales== par ==un apprentissage permanent==. Pour cela, il est essentiel de garder une vie sociale riche d’interactions avec les autres et également de cultiver des activités associatives ou sportives par exemple.
 
 **Question 21.** Quel est l’objectif des conseils donnés dans cet article ?
 
@@ -1321,10 +1395,14 @@ That’s why it’s vital after sixty to stay active, physically by exercising r
 
 ## Test 11 · Q20 — Les cueillettes solidaires de Renouer
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les cueillettes solidaires de Renouer](../../../static/study/images/ce/7e2f822cc2c44804e394.webp)
+En Provence et sur la Côte d’Azur, les campagnes sont jalonnées d’oliviers, d’orangers et autres pruniers dont les fruits ==ne sont jamais ramassés==. À Grasse, l’association d’insertion Renouer a eu l’excellente idée de valoriser ces denrées pour s’auto-financer.
+
+Depuis 2012, la structure intervient dans ==les vergers de particuliers== via des cueillettes dites solidaires. « Nous répertorions ==des parcelles laissées en friche== et nous proposons ==aux propriétaires== de ramasser les fruits ==à leur place== », précise Sophie Allain, bénévole qui coordonne l’opération.
+
+Tous les ans, l’action mobilise entre 10 et 15 employés en insertion ainsi que des citoyens séduits par la dimension à la fois sociale et écologique de l’initiative.
 
 **Question 20.** Quelle est l’activité de cette association ?
 
@@ -1387,10 +1465,14 @@ Every year, the project involves 10 to 15 employees in a work integration progra
 
 ## Test 11 · Q19 — Une comédie sur la crise des éleveurs
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une comédie sur la crise des éleveurs](../../../static/study/images/ce/95e33bcd6a4aebc850cd.webp)
+Il y a quelque chose de rare dans « Normandie nue » : ce film est ==résolument léger, tout en ayant du fond==.
+
+À travers une histoire qui sert de fil conducteur ==cocasse et insolite== — celle d’un artiste américain qui veut photographier des paysans dévêtus —, « Normandie nue » aborde ==la crise des éleveurs== avec beaucoup d’humanité, notamment grâce au maire du village qui voit dans la venue du photographe l’occasion de faire valoir sa cause aux yeux de la planète.
+
+Parfois un peu maladroite, cette comédie amuse ==en caricaturant gentiment== les médias, les artistes et les bobos parisiens en mal de verdure.
 
 **Question 19.** Quelle est l’opinion du journaliste sur le film « Normandie nue » ?
 
@@ -1453,10 +1535,18 @@ A little clumsy at times, this comedy gets laughs by gently poking fun at the me
 
 ## Test 11 · Q18 — Vers une réforme du congé parental
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Vers une réforme du congé parental](../../../static/study/images/ce/633397922e890010680c.webp)
+Congé parental
+
+Il est question de changer les règles du congé parental, aide versée aux parents ==interrompant leur activité== après la naissance d’un enfant jusqu’à ses trois ans.
+
+En effet, une étude souligne que l’extension de la mesure aux familles de deux enfants a fait chuter l’activité générale des mères de deux enfants et que le chômage ou ==les emplois précaires== sont plus fréquents chez celles qui ==se sont arrêtées de travailler==.
+
+L’idée serait de doubler le montant de cette aide en limitant sa durée à ==un an au lieu de trois==.
+
+Autre proposition : à partir du troisième enfant, les employeurs seraient incités à garantir aux salariées ==une reprise d’activité== dans des conditions fixées à l’avance.
 
 **Question 18.** Quel serait l’objectif d’une réforme du congé parental ?
 
@@ -1493,7 +1583,7 @@ Another proposal: from the third child on, employers would be encouraged to guar
 
 **A.** The amount of the benefit would double, but the payment period would fall from three years to one. It’s the money, not the time, that would increase.
 
-**B.** The study links time away from work to unemployment and insecure jobs. A shorter break and advance guarantees both address that risk. **The aim is to help mothers get back into work.**
+**B.** Mothers who stop working risk unemployment or *emplois précaires*, insecure jobs. Shortening the break and guaranteeing *une reprise d’activité*, a return to work, both address that risk. **The aim is to help mothers get back into employment.**
 
 **C.** Employers do have a role in one proposal. Look at what they would guarantee: *une reprise d’activité*. Their involvement is a means to that end.
 
@@ -1523,10 +1613,12 @@ Another proposal: from the third child on, employers would be encouraged to guar
 
 ## Test 11 · Q17 — Le sommeil selon un spécialiste montréalais
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le sommeil selon un spécialiste montréalais](../../../static/study/images/ce/13c65c0631ae86d5c64a.webp)
+Selon le docteur Michel L., spécialiste du sommeil à l’hôpital de l’Hôtel-Dieu à Montréal, « on ne sait pas encore ==à quoi sert exactement le sommeil== ».
+
+==Mais on sait au moins== que dormir permet au cerveau et au corps de ==fonctionner de manière optimale== : le sommeil répond à ==un besoin de récupération== physique et intellectuelle. À signaler que le sommeil de début de nuit est ==plus réparateur==.
 
 **Question 17.** Quel titre correspond le mieux à cet article ?
 
@@ -1586,10 +1678,22 @@ But we do at least know that sleeping allows the brain and body to function at t
 
 ## Test 11 · Q16 — Des forums pour choisir sa voie
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Des forums pour choisir sa voie](../../../static/study/images/ce/3d38981b5b453ecff709.webp)
+LE VAL D’OISE C’EST NOUS
+
+LE MAGAZINE DU CONSEIL GÉNÉRAL
+
+FORUMS DES COLLÉGIENS POUR UNE ORIENTATION RÉUSSIE
+
+C’EST QUOI ?
+
+Pour des collégiens se destinant à des ==filières professionnelles==, une information de qualité est gage d’==une orientation pertinente==. Cela vise autant une approche ==du métier envisagé== qu’une bonne connaissance des ==filières==.
+
+Chaque année, quatre forums accueillant quelque 8 000 collégiens sont organisés dans cette perspective. Ils s’inscrivent dans des dispositifs mis en place ou soutenus par le Conseil Général dans le domaine des actions éducatives.
+
+Les élèves préparent ces rendez-vous avec leurs professeurs ou ==les conseillers d’orientation== pour tirer le meilleur profit de ==rencontres avec des professionnels==.
 
 **Question 16.** Que permettent ces forums aux collégiens ?
 
@@ -1659,10 +1763,12 @@ Pupils prepare for these events with their teachers or guidance counsellors so t
 
 ## Test 11 · Q15 — Témoignage d’une urgentiste
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Témoignage d’une urgentiste](../../../static/study/images/ce/fcd82ba14859fd52b3b3.webp)
+Au service des urgences de l’hôpital, nous recevons beaucoup de gens ==très angoissés==, à qui il arrive des choses très traumatisantes. ==Quel que soit leur état==, ==la gentillesse== est sans conteste la meilleure façon de leur répondre.
+
+Il me serait impossible de gérer le stress et l’agressivité auxquels je suis sans cesse exposée sans adopter ce parti pris ==calme et souriant==. ==La gentillesse== est la réponse idéale, et même ==une compétence indispensable== pour les médecins que nous sommes.
 
 **Question 15.** Selon ce texte, que doit faire un urgentiste ?
 
@@ -1722,10 +1828,12 @@ I couldn’t cope with the stress and aggression I constantly face without delib
 
 ## Test 11 · Q14 — Les Français en vacances cet été
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les Français en vacances cet été](../../../static/study/images/ce/30c2a013aa36d2c56a51.webp)
+==Les vacanciers français== ont trouvé cet été ==le bonheur chez eux==, avec une nette préférence pour ==les côtes ensoleillées==, ==tandis que les étrangers== européens ou non, qui n’avaient pas choisi la France l’an dernier, sont revenus.
+
+Globalement, la fréquentation touristique a légèrement progressé, selon des données statistiques recueillies. La montagne a connu une belle saison aussi avec des taux de réservation dans les résidences de tourisme ==en hausse de 4 %== en Savoie et Haute-Savoie, dans les Alpes.
 
 **Question 14.** Où les Français ont-ils préféré passer leurs vacances d’été ?
 
@@ -1785,10 +1893,14 @@ Overall, tourist numbers rose slightly, according to the statistics collected. T
 
 ## Test 11 · Q13 — Un mot pour Pierre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un mot pour Pierre](../../../static/study/images/ce/acd6d5e42f09a51cc791.webp)
+Pierre, ==je suis sorti pour une urgence==. ==Tu peux m’attendre== au café au coin de la rue, c’est le plus sympa du quartier. Je serai ==de retour à la maison vers 19 h==. Désolé.
+
+Dominique
+
+PS : ==Mon téléphone est cassé== !
 
 **Question 13.** Qu’est-ce que Dominique explique à Pierre ?
 
@@ -1827,7 +1939,7 @@ P.S. My phone is broken!
 
 **C.** The postscript reports a broken phone. It never says Dominique intends to buy another one or that this was the reason for going out.
 
-**D.** Dominique apologizes, suggests somewhere Pierre can wait and gives an approximate return time. **He won’t be home as soon as Pierre expected.**
+**D.** *Tu peux m’attendre* tells Pierre he’ll need to wait. Dominique had to go out for an emergency and expects to be home *vers 19 h*, around seven. **He’s warning Pierre that he’ll be home late.**
 
 </details>
 
@@ -1852,10 +1964,14 @@ P.S. My phone is broken!
 
 ## Test 11 · Q12 — Des appareils de cuisine à gagner
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Des appareils de cuisine à gagner](../../../static/study/images/ce/a2fe5850a4097f738af9.webp)
+CuisineAZ.com vous propose de ==gagner des appareils de cuisine== qui facilitent la vie !
+
+N’hésitez pas, ==allez sur notre site==, c’est gratuit !
+
+==Bonne chance== !
 
 **Question 12.** Qu’est-ce que cette annonce propose ?
 
@@ -1916,10 +2032,12 @@ Good luck!
 
 ## Test 11 · Q11 — Mon chien quand il fait chaud
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Mon chien quand il fait chaud](../../../static/study/images/ce/d3b7d13ccfa027cf5ce3.webp)
+JE M’OCCUPE DE MON CHIEN
+
+Les chiens, comme les humains, n’aiment pas ==lorsqu’il fait très chaud==. Il faut alors ==les rafraîchir==, ==par exemple leur donner à boire== ou les doucher, et préférer ==les promenades du matin ou du soir==.
 
 **Question 11.** Qu’est-ce que cet article conseille pour les chiens ?
 
@@ -1954,7 +2072,7 @@ Dogs, like people, don’t like it when it’s very hot. When it is, you need to
 
 **C.** The article says *when* to walk them, in the morning or evening. It doesn’t say to increase the number of walks.
 
-**D.** A drink and a shower cool a dog down; an early or late walk avoids the hotter hours. **All three suggestions help protect dogs from heat.**
+**D.** *Les rafraîchir* means “cool them down.” Water and a shower do that directly, while morning or evening walks avoid the hottest hours. **All three tips help protect dogs from the heat.**
 
 </details>
 
@@ -1979,10 +2097,16 @@ Dogs, like people, don’t like it when it’s very hot. When it is, you need to
 
 ## Test 11 · Q10 — Une semaine de cuisine régionale
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une semaine de cuisine régionale](../../../static/study/images/ce/5cc4024fad6657b7c473.webp)
+Semaine du 6 au 10 septembre :
+
+Le ==restaurant universitaire== vous propose des ==recettes régionales variées au tarif normal==.
+
+Rendez-vous de 11 h 15 à 13 h dans la salle du premier étage.
+
+Bon appétit !
 
 **Question 10.** Que propose le restaurant du 6 au 10 septembre ?
 
@@ -2017,7 +2141,7 @@ Enjoy your meal!
 
 **A.** *Recettes* can mean written recipes. Here the invitation to a dining room and *Bon appétit !* make it clear that people will eat the dishes.
 
-**B.** *Variées* describes the regional dishes. **Diners will have different regional menus to try during the week.**
+**B.** *Recettes régionales variées* means a variety of regional dishes. The price stays the same, *au tarif normal*, so **what changes is the menu**.
 
 **C.** The notice directs diners to a particular room for lunch. It doesn’t mention collecting food to take away.
 
@@ -2045,10 +2169,16 @@ Enjoy your meal!
 
 ## Test 11 · Q9 — Le rendez-vous de Madame Grange
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le rendez-vous de Madame Grange](../../../static/study/images/ce/26ed240a449983468716.webp)
+Bonjour Madame Grange,
+
+==Je vous confirme== notre rendez-vous de demain. Je viendrai ==vous chercher à l’aéroport==. Nous irons ==ensuite== manger au restaurant. ==Enfin==, nous rencontrerons les responsables de l’entreprise ==à 14 h pour signer le contrat==.
+
+À demain,
+
+Madame Dire
 
 **Question 9.** Pourquoi est-ce que Madame Dire écrit à Madame Grange ?
 
@@ -2085,7 +2215,7 @@ Ms. Dire
 
 **B.** The only item named for the business meeting is a contract to sign. There’s no product description or demonstration.
 
-**C.** The pickup, meal and 2 p.m. signing are all activities the two women will share. **Ms. Dire is setting out tomorrow’s work schedule.**
+**C.** *Ensuite* and *enfin* put the airport pickup, meal and meeting in order. *À 14 h pour signer le contrat* gives the time and purpose of the business appointment. **Ms Dire is organizing their working day.**
 
 **D.** The airport is only where the women meet. The note starts with the pickup, not with arrangements for flights or travel to the airport.
 
@@ -2111,10 +2241,12 @@ Ms. Dire
 
 ## Test 11 · Q8 — La fête du club de théâtre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![La fête du club de théâtre](../../../static/study/images/ce/cbec5b8e0712e07c8850.webp)
+Pour la fête de fin d’année, les enfants du club de théâtre vous offrent un spectacle musical extraordinaire et très drôle !
+
+Participez à la fête : ==venez avec des gâteaux, des boissons== et votre bonne humeur !
 
 **Question 8.** Que peuvent apporter les parents ?
 
@@ -2174,10 +2306,18 @@ Join in the celebration: bring cakes, drinks and your good spirits!
 
 ## Test 11 · Q7 — Une marche pour l’emploi
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Une marche pour l’emploi](../../../static/study/images/ce/6f4810656878af1b776c.webp)
+==GRANDE MARCHE POUR DÉFENDRE NOS EMPLOIS==
+
+MARDI 12 JUIN
+
+==VENEZ NOMBREUX== !
+
+==DÉPART PLACE DES NATIONS==, DEVANT LE CENTRE DES CONGRÈS À 10 H.
+
+ARRIVÉE [PRÉVUE] ==VERS MIDI== DEVANT LA MAISON DES ENTREPRISES, BOULEVARD DES PLATANES.
 
 **Question 7.** Qu’annonce cette affiche ?
 
@@ -2218,7 +2358,7 @@ ARRIVAL EXPECTED AROUND NOON OUTSIDE THE MAISON DES ENTREPRISES, BOULEVARD DES P
 
 **C.** They meet *devant* the convention centre, outside it. The programme is a walk to another location, not a talk inside.
 
-**D.** The purpose follows *pour*: *défendre nos emplois*. **People are being asked to demonstrate together to protect their jobs.**
+**D.** *Grande marche* tells you people will march together. *Pour défendre nos emplois* tells you why: to protect their jobs. **It’s a public demonstration for workers’ rights.**
 
 </details>
 
@@ -2243,10 +2383,16 @@ ARRIVAL EXPECTED AROUND NOON OUTSIDE THE MAISON DES ENTREPRISES, BOULEVARD DES P
 
 ## Test 11 · Q6 — Vendredi soir chez Zoreilles
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Vendredi soir chez Zoreilles](../../../static/study/images/ce/adcede8b1f69197b979d.webp)
+Chère Corinne,
+
+À partir de la semaine prochaine, ==le magasin Zoreilles n’ouvrira plus== le samedi matin. C’est dommage. ==Par contre==, il ouvrira le vendredi ==jusqu’à 22 heures==.
+
+C’est parfait pour nous ! Est-ce que tu veux ==y faire un tour avec moi== vendredi prochain ?
+
+Nathalie.
 
 **Question 6.** Que veut faire Nathalie avec Corinne ?
 
@@ -2309,10 +2455,16 @@ Nathalie.
 
 ## Test 11 · Q5 — Un mot de Ludovic à Antoine
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un mot de Ludovic à Antoine](../../../static/study/images/ce/7b13c423070bbd5da5dc.webp)
+Antoine,
+
+S’il te plaît, ==viens dans mon bureau après la réunion==.
+
+Merci,
+
+Ludovic
 
 **Question 5.** Que doit faire Antoine ?
 
@@ -2374,10 +2526,16 @@ Ludovic
 
 ## Test 11 · Q4 — Le grand jeu du magasin
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Le grand jeu du magasin](../../../static/study/images/ce/54be01bbfd76300ad308.webp)
+==PARTICIPEZ== À NOTRE GRAND JEU !
+
+==REMPLISSEZ UN FORMULAIRE À L’ACCUEIL DU MAGASIN==.
+
+==10 CLIENTS== SERONT SÉLECTIONNÉS. ILS GAGNERONT UN SUPER CADEAU POUR LEUR CUISINE !
+
+==LISTE DES CADEAUX== DISPONIBLE SUR WWW.GRANDJEU.FR
 
 **Question 4.** Que faut-il faire pour participer à ce jeu ?
 
@@ -2438,10 +2596,20 @@ LIST OF PRIZES AVAILABLE AT WWW.GRANDJEU.FR
 
 ## Test 11 · Q3 — La réponse du service clientèle
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![La réponse du service clientèle](../../../static/study/images/ce/0f669435d29af4325ae8.webp)
+Lyon, le 22 juin 2011
+
+Madame,
+
+==Suite à votre courrier== du 17 juin dernier, ==je vous envoie le catalogue de nos produits==.
+
+Très cordialement,
+
+Sophie Leloux
+
+Service clientèle
 
 **Question 3.** Pourquoi est-ce que Sophie Leloux écrit cette lettre ?
 
@@ -2508,10 +2676,12 @@ Customer Service
 
 ## Test 11 · Q2 — Une annonce du musée
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une annonce du musée](../../../static/study/images/ce/e6ceb518fd430e0f28d2.webp)
+Le musée ==cherche un guide==. Vous aimez ==la peinture, la sculpture== et vous êtes ==disponible le week-end entre 14 h et 20 h==.
+
+Pour plus d’informations, allez sur notre site Internet. Si vous êtes intéressé(e), ==envoyez votre CV== à direction@musee.maville.com.
 
 **Question 2.** Qu’est-ce que cette annonce propose ?
 
@@ -2570,10 +2740,18 @@ For more information, visit our website. If you’re interested, send your résu
 
 ## Test 11 · Q1 — Les nouvelles d’Antoine depuis Montréal
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Les nouvelles d’Antoine depuis Montréal](../../../static/study/images/ce/924144116729a55b4109.webp)
+Salut Hamza,
+
+Ça y est ! J’ai commencé ==mon tour du monde== ! ==Je viens d’arriver== à Montréal, il fait très beau et ==l’hôtel est génial== ! ==Je pars aux États-Unis jeudi== !
+
+J’espère que tout va bien ==au bureau==.
+
+Bises.
+
+Antoine
 
 **Question 1.** De quoi parle ce message ?
 

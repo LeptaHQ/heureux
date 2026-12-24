@@ -61,10 +61,12 @@ Read Q30 and Q35 as two parts of the same story. Why is it so hard to turn off a
 
 ## Test 14 · Q39 — Ce que la révolution numérique change dans nos facultés
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce que la révolution numérique change dans nos facultés](../../../static/study/images/ce/f74a70184839731ae9da.webp)
+La révolution numérique aura, selon le philosophe Michel Serres, des effets au moins aussi considérables qu’en leur temps l’invention de l’écriture, puis celle de l’imprimerie. Les notions de temps et d’espace en sont transformées et les façons d’accéder à la connaissance profondément modifiées.
+
+À cet égard, chaque grande rupture dans l’histoire de l’humanité conduit à ==priver l’homme de facultés== (« ==il perd== »), mais chaque révolution lui en apporte de nouvelles (« ==il gagne== »). Pour chaque perte d’==une part de mémoire== et de capacité de traitement de l’information liée à la diffusion des technologies numériques, l’homme gagne ==une possibilité nouvelle de mise en relation== (entre les individus et entre les savoirs) ainsi qu’==une faculté décuplée== d’invention et de création.
 
 **Question 39.** Sur quoi Michel Serres attire-t-il l’attention ?
 
@@ -129,10 +131,14 @@ In this respect, every major break with the past in human history deprives us of
 
 ## Test 14 · Q38 — Roméo et Juliette dans « Pars avec lui »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Roméo et Juliette dans « Pars avec lui »](../../../static/study/images/ce/08c6d312b132f05c8aef.webp)
+==Ça pourrait être une tragédie==, avec les meilleurs ingrédients du genre : rencontres hasardeuses de personnages abîmés par ==un lourd passé==, malheurs successifs et révélations inattendues…
+
+==Sauf qu’entre== le jeune pompier Roméo et l’infirmière Juliette victime de la cruauté de son compagnon, le chemin tracé par Agnès Ledig dans son roman Pars avec lui est plein de pudeur, riche de personnages ordinaires, mais surprenants, vrais, mais imprévisibles, dans une France provinciale qu’on décrit trop peu.
+
+Il y a chez eux une envie de dire, ==d’avouer ce qui fut trop longtemps caché==. Ainsi l’histoire se fait-elle ==peu à peu libération== et rédemption. Avec un art direct et familier de conteuse, l’auteure offre à ses personnages un espoir, ==un bonheur encore possible==.
 
 **Question 38.** D’après la critique, quel est l’atout principal du roman d’Agnès Ledig ?
 
@@ -198,10 +204,12 @@ They long to speak out, to admit what’s been hidden for too long. Little by li
 
 ## Test 14 · Q37 — Éliane Viennot et l’écriture inclusive
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Éliane Viennot et l’écriture inclusive](../../../static/study/images/ce/8e47946e8d46aa15b83b.webp)
+Défenseur et détracteur de l’écriture inclusive, qui consiste à féminiser les mots en plaçant entre des points la terminaison du féminin, s’écharpent sur cet épineux sujet.
+
+==Pour Éliane Viennot==, il est important de défendre l’écriture inclusive qui, en remaniant l’orthographe, ==vise à combattre les stéréotypes sexistes==. Selon elle, ==la langue structure notre représentation du monde==. Apprendre aux plus jeunes que ==le masculin l’emporte sur le féminin== ==ne peut guère contribuer à forger des consciences égalitaristes==. Elle rappelle de surcroît que la langue française a longtemps été ==plus égalitaire== qu’elle ne l’est aujourd’hui : il y a eu une masculinisation délibérée du langage à partir du XVIIe siècle. Ceux qui se piquaient alors de définir le bon usage en ont profité pour renforcer l’ordre masculin.
 
 **Question 37.** Que pense Éliane Viennot de l’écriture inclusive ?
 
@@ -230,7 +238,7 @@ Supporters and opponents of inclusive writing, which involves making words femin
 
 **Answer: A**
 
-**A.** Viennot thinks the rules children learn about language influence what they see as normal. If one gender always takes priority in grammar, what does that suggest about equality? **She supports changing the spelling because she thinks it can help change attitudes towards women and men.**
+**A.** Viennot says *la langue structure notre représentation du monde*: language shapes how we see the world. If grammar teaches children that the masculine always takes priority, changing that rule could help **change attitudes towards women and men**.
 
 **B.** She says French used to be more egalitarian. She doesn’t say these dots were used then, but she doesn’t present a more equal treatment of the genders as unprecedented either.
 
@@ -267,10 +275,12 @@ Supporters and opponents of inclusive writing, which involves making words femin
 
 ## Test 14 · Q36 — Les « petits riens » d’un mensuel
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les « petits riens » d’un mensuel](../../../static/study/images/ce/720a554de228c0f20a39.webp)
+Il est rare que les journalistes de notre mensuel ou moi-même rentrions de reportage en renonçant à rédiger un article. La plupart du temps, les découvertes que nous faisons sont comme ==de grands bols d’air== : elles ==annihilent tout défaitisme==, font disparaître la fatalité ambiante et ==ouvrent de nouveaux horizons==.
+
+Nous rencontrons des hommes et des femmes qui nous expliquent leurs envies, leurs rêves, leur utopie, et comment ils s’y prennent pour, ==à leur échelle==, ==faire évoluer le monde==. C’est simple, c’est lent, c’est « proprement humain ». Il est tellement jouissif de pouvoir se dire que nous allons pouvoir partager tous ces « petits riens » ==avec nos abonnés== !
 
 **Question 36.** Quel est le parti pris de ces journalistes ?
 
@@ -301,7 +311,7 @@ We meet men and women who tell us about their hopes, their dreams, their vision 
 
 **A.** They go out reporting, but there’s no race to be first. What interests them is how people make changes that can be very slow.
 
-**B.** The people they meet are taking small steps to improve the world. That makes the reporters feel that change is possible, and they can’t wait to pass those discoveries on. **They choose stories that give readers grounds for hope.**
+**B.** The reports *annihilent tout défaitisme*, dispel the feeling that nothing can be done. Seeing ordinary people improve the world in small ways makes the journalists eager to share those discoveries. **They want to tell stories that give readers hope.**
 
 **C.** The *petits riens* are small efforts that might easily go unnoticed. *Jouissif* describes the pleasure of sharing them. It doesn’t mean the efforts are funny.
 
@@ -335,10 +345,12 @@ We meet men and women who tell us about their hopes, their dreams, their vision 
 
 ## Test 14 · Q35 — Le quotidien à l’heure des nouvelles en continu
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le quotidien à l’heure des nouvelles en continu](../../../static/study/images/ce/7602bde99d667be87e4c.webp)
+Il faut se rendre à l’évidence : ==le « jour== » n’est plus l’unité de temps d’un journal. ==Un quotidien papier ne peut pas rivaliser avec la vitesse== à laquelle les sites, les blogs, les réseaux sociaux, les journaux en ligne, les radios et télés, les « news » des grands serveurs diffusent les nouvelles du jour.
+
+Aussi, ==au moment où il est en kiosques==, se condamne-t-il à apparaître comme « ==le journal de la veille== », perdant progressivement ses lecteurs qui, bombardés de scoops tous azimuts, sont déçus de n’y trouver que ==ce qu’ils savent déjà==.
 
 **Question 35.** Quelle est la position de l’auteur de l’article ?
 
@@ -373,7 +385,7 @@ So by the time it reaches the newsstands, it’s doomed to look like “yesterda
 
 **C.** A perfectly written article could still be old news by the time it reaches the shops. The criticism concerns the delay in publication, not the standard of the journalism.
 
-**D.** Why buy a daily to learn what happened today if you heard it all earlier? **The writer questions what a printed daily still offers as a source of fresh news.** D is the closest choice, though broader than the passage: radio and TV are actually among the faster sources.
+**D.** *Au moment où il est en kiosques* means “by the time it’s on sale.” By then, readers may know all the news already. **The writer questions the usefulness of a printed daily for fresh news.** The choice says “traditional media,” but radio and TV are actually among the faster sources.
 
 </details>
 
@@ -403,10 +415,12 @@ So by the time it reaches the newsstands, it’s doomed to look like “yesterda
 
 ## Test 14 · Q34 — Ce qu’apprennent les tout-petits
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce qu’apprennent les tout-petits](../../../static/study/images/ce/755e5ad62f21438988dc.webp)
+De plus en plus de scientifiques s’intéressent au fonctionnement du cerveau des tout-petits. En effet, comprendre le développement normal du cerveau permettra d’aider les bébés touchés par des troubles. Au-delà, ==l’ambition est de découvrir les racines de l’intelligence humaine== : pourquoi l’homme, à la différence des autres espèces animales, peut parler, compter et même envoyer des fusées dans l’espace.
+
+==Pendant longtemps==, ces capacités uniques ont été attribuées à la taille de notre encéphale. Une idée finalement ==battue en brèche== : le cerveau du bébé est ==bien moins gros== que le nôtre ou que celui de nombreux animaux. Et pourtant, les tout-petits apprennent beaucoup de choses, ==bien plus vite== et bien plus facilement que n’importe quel animal ou même que les adultes.
 
 **Question 34.** Qu’apprend-on sur le cerveau humain ?
 
@@ -441,7 +455,7 @@ For a long time, these unique abilities were attributed to the size of our brain
 
 **C.** The baby’s brain is described as small. To show that its growth had slowed, we’d need to know how quickly it grew at two different stages. No such comparison appears.
 
-**D.** The researchers still hope to discover what makes human abilities possible. The baby example shows why their old explanation falls short. **We know what babies can do, but we don’t yet fully understand how their brains make it possible.**
+**D.** *L’ambition est de découvrir* means the scientists are still looking for an explanation. Babies have smaller brains yet learn faster, which undermines the old theory about size. **We know what babies can do, but not exactly how their brains do it.**
 
 </details>
 
@@ -471,10 +485,14 @@ For a long time, these unique abilities were attributed to the size of our brain
 
 ## Test 14 · Q33 — Le plaisir de lire et la compréhension
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le plaisir de lire et la compréhension](../../../static/study/images/ce/19102dcca46c7d73f351.webp)
+Le désintérêt pour la lecture chez un grand nombre d’enfants peut être expliqué par plusieurs facteurs. Tout d’abord, beaucoup d’enfants abandonnent la lecture lorsqu’ils réalisent que d’autres élèves sont ==plus avancés qu’eux==. De plus, lorsqu’on demande à l’enfant ==non seulement de lire, mais aussi de comprendre==, il peut perdre son intérêt. En général, l’absence de compréhension est associée à ==un manque de plaisir==.
+
+Selon certains psychologues, les enfants ont du mal à comprendre parce qu’ils ont ==des lacunes en culture générale==. Cependant, la culture générale s’acquiert ==justement en lisant==. Cela crée un cercle vicieux difficile à briser.
+
+==Pour sortir de ce cercle vicieux==, les psychologues recommandent de mettre à la disposition des enfants des livres adaptés à leur niveau de compréhension et à leurs centres d’intérêt. De plus, il est important de proposer des méthodes d’enseignement de la lecture qui encouragent l’interaction entre les élèves et qui renforcent la confiance en soi. Enfin, il est important que les parents et les enseignants encouragent la lecture chez les enfants en leur offrant des livres adaptés à leur âge et à leur niveau de compréhension.
 
 **Question 33.** Selon ce texte, quelle est l’une des raisons qui découragent les enfants de lire ?
 
@@ -541,10 +559,14 @@ To break out of this vicious circle, psychologists recommend making books availa
 
 ## Test 14 · Q32 — Le mentorat entre générations
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le mentorat entre générations](../../../static/study/images/ce/3e2c01bc03fbb89b6646.webp)
+Dans le monde de l’entreprise, les jeunes et les seniors éprouvent des sentiments analogues d’éviction et de dévalorisation.
+
+Pourtant, des actions de mentorat, menées par des seniors pour ==guider les jeunes== sur le marché du travail ou lors de la création de leur entreprise, existent depuis de nombreuses années. Plus étonnant, est apparu récemment le mentorat renversé, où ==les jeunes habitués aux outils numériques initient les seniors== à leur usage. Les seniors y gagnent ==de nouvelles compétences==, et les jeunes ==élargissent leur réseau==.
+
+En période de crise, cette coopération peut constituer un moyen de désamorcer les tensions sociales. Favoriser les échanges intergénérationnels, c’est contribuer à établir des relations où chacun prend conscience qu’il peut ==apporter quelque chose à l’autre==.
 
 **Question 32.** Quel est l’intérêt des mentorats décrits ?
 
@@ -610,10 +632,14 @@ In times of crisis, this cooperation can help defuse social tensions. Encouragin
 
 ## Test 14 · Q31 — La déforestation et ses conséquences
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La déforestation et ses conséquences](../../../static/study/images/ce/769d7c2e92203a123fa5.webp)
+Quarante terrains de football. C’est la superficie que les forêts perdent chaque minute à travers le monde. ==La destruction de la forêt tropicale provoque== chaque année plus de rejet ==dans l’atmosphère que l’ensemble du secteur des transports==.
+
+L’imaginaire collectif rendrait volontiers le commerce du bois principal responsable de la déforestation, alors qu’il n’en est rien. L’acteur majeur de ce phénomène est l’agriculture, ==responsable à 80 %== des déboisements dans les zones tropicales. Le marché illégal du bois a aussi sa part de responsabilité. Il est un facteur déclenchant, et s’alimente des autres activités.
+
+Quelque 1,6 milliard d’habitants ==dépendent directement des forêts==, et contribuent pourtant à sa raréfaction, voire à sa disparition.
 
 **Question 31.** Selon cet article, sur quoi la déforestation a-t-elle un impact ?
 
@@ -680,10 +706,14 @@ Some 1.6 billion people depend directly on forests, yet they also contribute to 
 
 ## Test 14 · Q30 — Le pouvoir du direct sur les téléspectateurs
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le pouvoir du direct sur les téléspectateurs](../../../static/study/images/ce/2a9b69c1a3f69eacd733.webp)
+Les chaînes d’information en continu nous montrent la vie ==en temps réel==, ==comme si nous y étions==. Les informations y sont plus vraies que nature, elles palpitent et nous prennent aux tripes, analyse le journaliste Hubert Huertas.
+
+Avec le direct, nous pouvons imaginer qu’==il peut toujours se passer quelque chose==. C’est ==plus fort que le différé== et plus fort que la fiction : nous sommes dans le concret, en contact avec le monde, et cela devient addictif, ajoute Virginie Spies, spécialiste des médias.
+
+À cela s’ajoute une impression d’insécurité. Le direct présente dans ces moments ==un côté hypnotique== et ==tient le téléspectateur en haleine==.
 
 **Question 30.** Qu’explique cet article à propos des chaînes d’informations en continu ?
 
@@ -707,14 +737,14 @@ On top of that comes a feeling of insecurity. At moments like these, live covera
 
 | | Français | English |
 | --- | --- | --- |
-| A | Elles captivent l’instantanéité. | They captivate viewers through the immediacy of live coverage. |
+| A | Elles captivent par l’instantanéité. | They captivate viewers through the immediacy of live coverage. |
 | B | Elles exigent un sens du discernement. | They require viewers to exercise good judgement. |
 | C | Elles modifient le rapport au temps. | They change how people experience time. |
 | D | Elles nourrissent une curiosité naissante. | They feed a budding curiosity. |
 
 **Answer: A**
 
-**A.** You feel as if you’re there, and something could happen the instant you look away. That’s why it’s hard to stop watching. **The immediacy of live news holds viewers’ attention.** The printed A seems to be missing a word: read *Elles captivent par l’instantanéité*.
+**A.** *En temps réel* means you’re watching events as they happen. Because something could happen at any moment, you don’t want to look away. **It’s the immediacy of live coverage that keeps viewers watching.**
 
 **B.** Good judgement would help viewers assess the news, but neither commentator discusses how to check a report. They describe how watching it feels.
 
@@ -750,10 +780,12 @@ On top of that comes a feeling of insecurity. At moments like these, live covera
 
 ## Test 14 · Q29 — Van Gogh à travers ses lettres
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Van Gogh à travers ses lettres](../../../static/study/images/ce/6a9393164ee730f66b0c.webp)
+Vincent Van Gogh (1853-1890), un fou génial et sans le sou, s’est coupé l’oreille ; il n’a pas été reconnu de son vivant. Voilà à peu près l’image qu’on se fait du célèbre peintre néerlandais, du moins ==à en croire les livres==, les films et les anecdotes dont il est le héros. Un mythe difficile à effacer s’est construit autour du peintre à partir d’==une histoire romancée==.
+
+==Or une étude approfondie== de l’ensemble de la correspondance de Vincent Van Gogh – échangée essentiellement avec son frère Théo, mais aussi avec Gauguin – donne une impression ==beaucoup plus nuancée==. Van Gogh n’était pas si pauvre, il n’était pas si fou et il a bénéficié d’==une certaine notoriété== de son vivant, ==même si ce n’était pas auprès du grand public==. Forte personnalité, dans ses lettres il savait raconter merveilleusement et de façon captivante ce qui l’occupait et pourquoi il peignait un sujet de telle ou telle manière.
 
 **Question 29.** Qu’explique ce texte sur Vincent Van Gogh ?
 
@@ -786,7 +818,7 @@ Yet a close study of all Vincent Van Gogh’s correspondence, mainly with his br
 
 **B.** Van Gogh wrote about why he painted a particular way. Explaining a decision in a letter is different from making that decision because of something Théo or Gauguin wrote back.
 
-**C.** The familiar story says he went unrecognized. The letters reveal that some people did know his work, even if the general public didn’t. They also let us hear him explain his choices. **His own words give us a fuller picture of the person behind the legend.**
+**C.** *Une histoire romancée* is a romanticized version of events. His letters give a picture that is *beaucoup plus nuancée*: some people knew his work even if the wider public didn’t. **His own writing helps us understand the person behind the legend.**
 
 **D.** *Conforter* means to strengthen or confirm. The letters actually qualify several claims: he wasn’t as poor as people imagine, and he did enjoy some recognition. The portrait changes.
 
@@ -818,10 +850,12 @@ Yet a close study of all Vincent Van Gogh’s correspondence, mainly with his br
 
 ## Test 14 · Q28 — Kelly H. quitte le journalisme
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Kelly H. quitte le journalisme](../../../static/study/images/ce/f74a365b5c0557dcee1a.webp)
+Elle écrivait récemment ==sa dernière chronique==, lancée comme un appel à la résistance. « Je m’en vais et je pense que vous devriez me rejoindre… » La journaliste Kelly H. annonçait trois choses : qu’elle démissionnait après une longue carrière dans un prestigieux quotidien, ==qu’elle devenait professeure de mathématiques== et ==qu’elle créait une fondation== pour encourager d’anciens entrepreneurs à devenir enseignants. « Vous avez eu une carrière à succès. ==Maintenant==, faites quelque chose de plus important ! ==Enseignez== ! »
+
+==En tant que journaliste==, elle avait effectué des enquêtes sur la vie des cadres supérieurs en ridiculisant le plus souvent l’engouement pour les concepts managériaux en vogue et en soulignant les crises existentielles des cadres.
 
 **Question 28.** Quelle est la nouvelle priorité de Kelly H. ?
 
@@ -886,10 +920,12 @@ As a journalist, she had investigated the lives of senior executives, usually po
 
 ## Test 14 · Q27 — Un monde sans attente
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un monde sans attente](../../../static/study/images/ce/e32f2bdbfc67ad024853.webp)
+En écrivant à la main, chacun trouve sa manière de tracer son rythme et choisit son moment et ses mots. Le monde de la communication par textos, lui, est celui d’une communication homogène.
+
+Avec la numérisation des échanges, on ne connaît plus ==l’attente d’une lettre== ou d’une carte postale. Rendez-vous avec un ami : un SMS pour prévenir qu’on arrive ==dans cinq minutes==, un autre ==dès qu’on est arrivé==, un autre ==si on est en retard==. Bienvenue dans ==un monde sans attente==, où ==tous les vides doivent être comblés==.
 
 **Question 27.** Qu’apprend-on sur la communication numérique ?
 
@@ -924,7 +960,7 @@ Now that we communicate digitally, we no longer know what it’s like to wait fo
 
 **C.** Look at what follows *on ne connaît plus*: it’s *l’attente*, the experience of waiting. The writer doesn’t say letters are no longer sent or the postal service has ended.
 
-**D.** The opening line about handwriting is garbled in the source. The clear examples that follow all tell us when someone sends a text. None describes a change in the hand movements used to form letters.
+**D.** Handwriting is the starting point for a comparison. Each text message tells the other person *when* to expect someone, not how the sender forms letters.
 
 </details>
 
@@ -954,10 +990,14 @@ Now that we communicate digitally, we no longer know what it’s like to wait fo
 
 ## Test 14 · Q26 — Malick Sidibé et les visages de « Mali Twist »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Malick Sidibé et les visages de « Mali Twist »](../../../static/study/images/ce/c5373312ffff79f13512.webp)
+La rétrospective Mali Twist montre comment, par sa diversité et son éclat, l’œuvre de Malick Sidibé s’inscrit dans le champ contemporain de la photographie. Tour à tour reporter et portraitiste, Malick Sidibé a construit, depuis l’ouverture de son studio à Bamako en 1962, un ensemble photographique en noir et blanc exceptionnel.
+
+Mali Twist révèle ==son regard attentif== et son talent pour ==mettre en lumière le meilleur de chacun==, ==sa singularité==. Malick Sidibé a fait de la photographie ==un art de l’échange==. S’il a eu pour règle d’or d’==embellir ses modèles==, il témoigne aussi de ==la joie de vivre== de la jeunesse bamakoise, peu après l’indépendance du Mali.
+
+Entre visages anonymes et corps en mouvement, poseurs élégants et flâneurs, Mali Twist offre plus de 250 photographies.
 
 **Question 26.** Sur quoi repose le travail photographique de Malick Sidibé ?
 
@@ -1024,10 +1064,12 @@ From anonymous faces and bodies in motion to elegantly posed figures and people 
 
 ## Test 14 · Q25 — L’intelligence artificielle dans le recrutement
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’intelligence artificielle dans le recrutement](../../../static/study/images/ce/2960978f12e8056db9bb.webp)
+Comment ==recruter la bonne personne==, baby-sitter ou collaborateur ? Si le bouche-à-oreille ou les tests constituent des méthodes largement répandues, difficile pour autant d’être sûr à 100 % que la personne choisie soit vraiment la bonne. C’est pourquoi, pour une somme modique, une entreprise californienne, Predictim, ==promet une analyse complète== de ==la personnalité des candidats== via les réseaux sociaux : grâce à un algorithme, ==toutes leurs publications== sont étudiées en seulement quelques secondes.
+
+==Cependant==, l’usage de l’intelligence artificielle pour la sélection de candidats a rapidement montré ses limites. L’entreprise Amazon, par exemple, a dû renoncer à son logiciel de recrutement, car celui-ci ==avait tendance à privilégier les hommes==.
 
 **Question 25.** Que devrait permettre l’intelligence artificielle dans le monde professionnel ?
 
@@ -1092,10 +1134,16 @@ However, the use of artificial intelligence to select candidates soon showed its
 
 ## Test 14 · Q24 — La pêche et la protection des océans en Australie
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La pêche et la protection des océans en Australie](../../../static/study/images/ce/c63fd7450554fd080e03.webp)
+==Fixer des limites strictes à la pêche==, c’est l’action que va mener l’Australie ==afin de protéger== la vie aquatique.
+
+« Il est temps que la planète franchisse une nouvelle étape dans la protection des océans », a déclaré le ministre australien de l’Environnement.
+
+==La création d’un réseau de parcs naturels== aura un impact sur le secteur de la pêche commerciale qui devrait recevoir 79,2 millions d’euros ==en contrepartie==.
+
+La fondation australienne pour la protection de l’environnement a qualifié cette annonce d’« historique », mais elle a souligné que plusieurs zones ==restaient menacées== par l’exploitation humaine des ressources naturelles.
 
 **Question 24.** Que projette le gouvernement australien ?
 
@@ -1161,10 +1209,10 @@ The Australian environmental protection foundation called the announcement “hi
 
 ## Test 14 · Q23 — Mell quitte la scène
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Mell quitte la scène](../../../static/study/images/ce/58a8d2b58254527b484d.webp)
+Hier soir, lors du dernier concert du festival de jazz organisé par la ville de Nancy, une chanteuse lorraine, Mell, a ==enthousiasmé le public== lors de la première partie. À tel point que le groupe prévu ensuite a dû décaler son horaire. En effet, lorsque la chanteuse a quitté la scène, la salle, noire de monde, ==s’est mise à hurler afin de l’empêcher de partir==.
 
 **Question 23.** Comment le public a-t-il réagi lors du concert de Mell ?
 
@@ -1220,10 +1268,14 @@ Last night, at the final concert of the jazz festival organized by the city of N
 
 ## Test 14 · Q22 — Peindre à partir d’un souvenir
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Peindre à partir d’un souvenir](../../../static/study/images/ce/4dacf76880b68d5bf5f0.webp)
+En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : ==coiffés d’un casque spécial==, ==les participants doivent se remémorer une histoire personnelle== durant trente à soixante secondes.
+
+Des données ressortent alors sous forme d’algorithmes et ==sont analysées== par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur.
+
+Ainsi, des peintures virtuelles sont créées à partir ==des émotions de chacun==. Et comme chaque histoire est unique, chaque œuvre l’est aussi !
 
 **Question 22.** Quel est le rôle des participants à cette expérience ?
 
@@ -1285,10 +1337,11 @@ In this way, virtual paintings are created from each person’s emotions. And si
 
 ## Test 14 · Q21 — Un brin de causette entre générations
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un brin de causette entre générations](../../../static/study/images/ce/1beee5cb492e7f8c4367.webp)
+SOCIÉTÉ
+Plus que jamais peut-être, des lycéens, étudiants, jeunes travailleurs sont nombreux à consacrer une partie de leur activité, souvent bénévolement, ==aux plus âgés==. Tout au long de la semaine, ils passent ==faire un brin de causette==, histoire de ==tenir compagnie à ces personnes isolées==, délaissées par leur famille. ==Rencontrer des jeunes== n’est-il pas le plus sûr moyen de conserver un semblant de la vie sociale ?
 
 **Question 21.** Pourquoi certains jeunes consacrent-ils du temps aux personnes âgées ?
 
@@ -1347,10 +1400,12 @@ Perhaps more than ever, many high-school students, university students and young
 
 ## Test 14 · Q20 — L’assiette à l’heure des réseaux sociaux
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’assiette à l’heure des réseaux sociaux](../../../static/study/images/ce/479090cc01fa98eb5330.webp)
+À l’ère des réseaux sociaux, il n’y a pas une table où les convives ne ==dégainent leur smartphone== pour « ==poster » immédiatement leur assiette==. ==Peu importe qu’elle refroidisse==, que ce soit bon ou pas. Sur la toile, la cuisine est devenue l’univers le plus plébiscité avec le voyage.
+
+Et même si la vue des mets est un avant-goût du plaisir, réduire la cuisine à une galerie de ==natures mortes==, aussi belles soient-elles, n’est pas sans interroger. « Pour moi, la bonne cuisine, c’est quand on soulève le couvercle, que ça fume, que ça sent bon et qu’on peut ==se resservir== », disait le grand cuisinier Paul Bocuse. Pour les réseaux sociaux, c’est un plat qui ==en met plein la vue== et qu’on vous sert sur ==écran plat==.
 
 **Question 20.** Qu’apprend-on dans cet article ?
 
@@ -1412,10 +1467,10 @@ And even if the sight of food gives us a foretaste of the pleasure to come, redu
 
 ## Test 14 · Q19 — Les sculptures de César au Centre Pompidou
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Les sculptures de César au Centre Pompidou](../../../static/study/images/ce/c322a0c81b22870a548f.webp)
+L’exposition des sculptures de César ==s’est terminée hier==. ==Pour la première fois==, les visiteurs ==ont pu voir une centaine d’œuvres== de l’artiste, exposées ==pendant 3 semaines== dans un large espace, au dernier étage du Centre Pompidou.
 
 **Question 19.** Qu’apprend-on dans cet article ?
 
@@ -1446,7 +1501,7 @@ The exhibition of César’s sculptures ended yesterday. For the first time, vis
 
 **B.** The report identifies its location on the top floor. It gives no next venue or tour dates.
 
-**C.** *S’est terminée* means “ended” and *hier* places that ending before today. **The three-week exhibition is already over.**
+**C.** *S’est terminée hier* means “ended yesterday.” The three weeks tell you how long it ran, but *hier* tells you **the exhibition is already over**.
 
 **D.** *Ont pu voir* means visitors were able to see the sculptures. Being able to enter doesn’t mean they entered free of charge.
 
@@ -1472,10 +1527,12 @@ The exhibition of César’s sculptures ended yesterday. For the first time, vis
 
 ## Test 14 · Q18 — L’art urbain face au temps
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’art urbain face au temps](../../../static/study/images/ce/e5d6cdba9b2a518c0c6f.webp)
+Lors des premiers pas de l’art urbain (connu aussi sous le nom de street art), il y a plus de cinquante ans, personne ne portait vraiment intérêt à cette expression artistique ==éphémère==. Les tags étaient ==destinés à disparaître==, mais avec le temps, cela a changé : ==désormais== on va jusqu’à découper les murs pour les vendre aux enchères et ==en garder une trace==, car ==la conservation== des œuvres d’art urbain dans l’espace public pose de sérieux défis.
+
+Il faut ==les protéger== des agressions du temps, de la température, des dégradations humaines. On peut mettre ==une protection en plexiglas==, mais un jour le mur finira aussi peut-être par tomber.
 
 **Question 18.** Qu’explique l’auteur à propos des œuvres d’art urbain ?
 
@@ -1537,10 +1594,14 @@ The works need protection from the ravages of time, temperature and damage cause
 
 ## Test 14 · Q17 — Le « ministre des poubelles » de Kinshasa
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le « ministre des poubelles » de Kinshasa](../../../static/study/images/ce/e02c6ff51c38d2b9054f.webp)
+Dans les quartiers populaires de Kinshasa, il ==crée des tableaux en relief à partir des déchets== trouvés dans la ville.
+
+Certains le prennent pour un fou, d’autres pour un génie. Yeux perçants, mains agiles, jambes déformées par la polio, Emmanuel Botalatala est appelé le « ministre des poubelles ». ==Ce poste n’est pas officiel==, c’est ==son nom d’artiste==.
+
+==Le documentaire== qui lui est consacré présente le rôle qu’un artiste et sa vision peuvent jouer dans une capitale en pleine mutation.
 
 **Question 17.** De quoi est-il question dans cet article ?
 
@@ -1604,10 +1665,15 @@ The documentary about him shows the role an artist and his vision can play in a 
 
 ## Test 14 · Q16 — Un message du service client
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un message du service client](../../../static/study/images/ce/353806e595e64dddff3f.webp)
+Cher client,
+
+==Votre achat en ligne est validé==. Vous pourrez aller ==dans un bureau de poste chercher votre commande dans deux à trois jours==. N’oubliez pas votre carte d’identité et ==votre reçu==.
+
+Merci d’avoir choisi notre site.
+Le service client.
 
 **Question 16.** Qu’est-ce que ce message annonce ?
 
@@ -1672,10 +1738,12 @@ Customer service
 
 ## Test 14 · Q15 — Des tablettes sur les bancs de l’Assemblée
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des tablettes sur les bancs de l’Assemblée](../../../static/study/images/ce/f0561aa035985a1b85e1.webp)
+Une page se tourne ou plutôt ne se tournera plus pour les députés. Des tablettes numériques remplacent désormais ==les épaisses liasses de papier==.
+
+Depuis leur arrivée en juin, beaucoup de nouveaux députés se sont émus de la quantité de papier utilisée pendant l’examen des textes, avec des ==amendements systématiquement imprimés==. Avec environ ==52000 paquets== utilisés ==chaque année==, l’Assemblée est gourmande en feuilles, même si ce chiffre a déjà énormément diminué depuis 5 ans avec la dématérialisation de certains travaux.
 
 **Question 15.** Pourquoi les députés utilisent-ils des tablettes numériques ?
 
@@ -1710,7 +1778,7 @@ Since arriving in June, many new members have been dismayed at the amount of pap
 
 **C.** The amendments appear because every one is printed. We’re never told that members take too long to read them.
 
-**D.** Every amendment used to be printed, using thousands of packs of paper each year. Reading those amendments on tablets replaces the printed copies. **The saving is in paper.**
+**D.** The amendments were *systématiquement imprimés*: every one was printed. Reading them on tablets replaces those stacks of printouts. **The change saves paper.**
 
 </details>
 
@@ -1735,10 +1803,12 @@ Since arriving in June, many new members have been dismayed at the amount of pap
 
 ## Test 14 · Q14 — Un dimanche à la foire de Nantes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un dimanche à la foire de Nantes](../../../static/study/images/ce/19c08888ce5b2b869ccc.webp)
+La foire internationale de Nantes ==va fermer ses portes== dimanche. L’occasion de ne rien manquer de ce rendez-vous populaire. La foire, c’est une ambiance à part, où se mélangent ==trois grands univers== : maison, loisirs et gastronomie.
+
+==Cette année==, la foire emmène le visiteur ==au pays du soleil levant==, avec une très belle expo consacrée aux ==traditions japonaises== et aussi de nombreuses animations en lien avec ce pays d’Asie.
 
 **Question 14.** Quelle information ce texte donne-t-il sur la foire de Nantes ?
 
@@ -1800,10 +1870,13 @@ This year the fair takes visitors to the Land of the Rising Sun, with a beautifu
 
 ## Test 14 · Q13 — Clément et Pierre préparent le 4L Trophy
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Clément et Pierre préparent le 4L Trophy](../../../static/study/images/ce/22fa262a077fc13d9cbb.webp)
+Clément et Pierre vont participer au tour automobile 4L Trophy au Maroc. Ils ==vont apporter== 40 kg de matériel et 10 kg de nourriture ==à une école==.
+
+Les deux amis ==recherchent des solutions pour payer leur voyage==. Vous voulez ==les aider== ?
+c&p@4Ltrophy.fr
 
 **Question 13.** De quoi Clément et Pierre ont-ils besoin ?
 
@@ -1865,10 +1938,14 @@ c&p@4Ltrophy.fr
 
 ## Test 14 · Q12 — Lyon à travers l’objectif
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Lyon à travers l’objectif](../../../static/study/images/ce/3e1a9e6de029a7402fbc.webp)
+Finis les souvenirs de voyages trop flous. Pour s’entrainer, direction Lyon pour le week-end. Sur place, une jeune agence spécialisée vous propose ==un stage== pour ==découvrir la ville autrement==.
+
+L’objectif : sur une journée, ==travailler la photographie== et découvrir ==en même temps avec un guide== les monuments historiques de la ville.
+
+Vous profitez toute la journée des conseils d’un professionnel qui vous montre les endroits secrets de Lyon. Il vous explique comment utiliser ==la lumière naturelle==.
 
 **Question 12.** Que propose cette agence ?
 
@@ -1931,10 +2008,12 @@ All day long you’ll get tips from a professional who shows you Lyon’s hidden
 
 ## Test 14 · Q11 — La Maison de la bicyclette à Perpignan
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La Maison de la bicyclette à Perpignan](../../../static/study/images/ce/1539b84b4491ae94c7b5.webp)
+À Perpignan, le vélo est bien pratique. La « Maison de la bicyclette » ==encourage ce type de transport==.
+
+Elle a ouvert ==un atelier== où les personnes ==parlent de vélos== et peuvent ==les réparer gratuitement==. Il y a aujourd’hui ==800 personnes== dans l’association.
 
 **Question 11.** Pourquoi est-ce que les gens vont à la « maison de la bicyclette » ?
 
@@ -1995,10 +2074,12 @@ It has opened a workshop where people talk about bikes and can repair them free 
 
 ## Test 14 · Q10 — Les Galeries Lafayette et le Louvre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les Galeries Lafayette et le Louvre](../../../static/study/images/ce/3c25f1ecde814208603a.webp)
+LE SAVIEZ-VOUS ?
+
+Les Galeries Lafayette sont aujourd’hui ==le site le plus visité à Paris après le musée du Louvre== ! ==Vous pouvez y trouver== des vêtements à la mode, des objets pour la maison ou encore ==des articles de cuisine==.
 
 **Question 10.** Qu’est-ce qu’on apprend sur ce grand magasin ?
 
@@ -2058,10 +2139,10 @@ Today, Galeries Lafayette is the most visited place in Paris after the Louvre Mu
 
 ## Test 14 · Q9 — Les promesses de « Nuit sommeil »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Les promesses de « Nuit sommeil »](../../../static/study/images/ce/9b2d4eda320c565c1d59.webp)
+Le soin d’origine naturelle « Nuit sommeil » est étudié pour ==les peaux fragiles==. Il corrige les ==signes de fatigue== et ==réveille votre visage==. Votre peau est parfaite, même en plein hiver.
 
 **Question 9.** Qu’est-ce que « Nuit Sommeil » ?
 
@@ -2118,10 +2199,10 @@ The natural skincare product “Nuit sommeil” is designed for delicate skin. I
 
 ## Test 14 · Q8 — Du jazz à la bibliothèque
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Du jazz à la bibliothèque](../../../static/study/images/ce/c8352d66c0cf5d9e4c36.webp)
+==Votre bibliothèque== vous invite à ==venir écouter une sélection de CD à l’occasion du festival== de musique « Le printemps du Jazz » qui commence ==le mois prochain== dans tout le département.
 
 **Question 8.** Que propose la bibliothèque ?
 
@@ -2180,10 +2261,17 @@ Your library invites you to come and listen to a selection of CDs to mark the �
 
 ## Test 14 · Q7 — Les poubelles de l’immeuble
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Les poubelles de l’immeuble](../../../static/study/images/ce/312ddbfda1e67df0e0d0.webp)
+==Chers locataires==,
+
+La société « Ville propre » nous demande de ==faire plus attention== quand on jette nos déchets.
+
+==Il faut séparer== le plastique et le carton et les mettre dans les ==poubelles jaunes==. Vous pouvez jeter ==les autres déchets== dans les ==poubelles grises==.
+
+Merci,
+Votre gardien.
 
 **Question 7.** Pourquoi est-ce que le concierge écrit aux locataires ?
 
@@ -2250,10 +2338,16 @@ Your caretaker
 
 ## Test 14 · Q6 — En route pour l’école
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![En route pour l’école](../../../static/study/images/ce/4935a673b584b197fe0b.webp)
+ASSOCIATION En route pour l’école
+
+Pour 92 euros, aidez des enfants à aller à l’école !
+
+Pour beaucoup d’entre eux, ==le collège est très loin== : ils se lèvent très tôt et rentrent tard. ==Avec une bicyclette==, ils pourraient ==y aller== plus facilement.
+
+==Faites un don== à notre association ==pour leur offrir une bicyclette== !
 
 **Question 6.** Qu’est-ce que cette association voudrait faire ?
 
@@ -2316,10 +2410,17 @@ Make a donation to our association so we can give them a bicycle!
 
 ## Test 14 · Q5 — La photocopieuse en panne
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![La photocopieuse en panne](../../../static/study/images/ce/1d344b86271327d328e1.webp)
+Prière de ne pas toucher à la photocopieuse
+
+==Le réparateur== arrive ==demain à la première heure==.
+
+==En attendant==, donnez vos documents à ==ma secrétaire qui les photocopiera au bureau de la comptable==.
+
+Merci
+Le directeur.
 
 **Question 5.** Qui va faire les photocopies pendant que la photocopieuse est en réparation ?
 
@@ -2385,10 +2486,14 @@ The director
 
 ## Test 14 · Q4 — Une consigne dans la chambre d’hôtel
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une consigne dans la chambre d’hôtel](../../../static/study/images/ce/3ef9b7d5a7dbe58c1ebb.webp)
+==Prière de n’emporter ni les draps de bain==, ni les objets appartenant au ==bar de la chambre==.
+
+Nous vous remercions de votre compréhension.
+
+==La direction de l’hôtel==
 
 **Question 4.** À qui est destinée cette annonce ?
 
@@ -2419,7 +2524,7 @@ Hotel management
 
 **Answer: A**
 
-**A.** The management asks readers not to take the bath towels or objects from the room’s minibar away with them. Who uses those things and then checks out? **The hotel guests.**
+**A.** *La direction de l’hôtel* signs the notice, so that’s who wrote it. The people being asked to leave the bath towels and minibar items in the room are the ones staying there: **the hotel guests**.
 
 **B.** A note to the cleaning staff might ask for fresh towels. Here the reader is asked to leave the towels in the room when they go.
 
@@ -2449,10 +2554,17 @@ Hotel management
 
 ## Test 14 · Q3 — À la carte chez Évangélisa
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="menu">
 <summary>Document et question</summary>
 
-![À la carte chez Évangélisa](../../../static/study/images/ce/63d70a8ad02fd3369631.webp)
+Évangélisa
+
+==Choux==
+==Paris-Brest==
+==Éclairs au café==
+==Tartes aux pommes==
+
+==Sur place== ou emporter. Faites votre choix !
 
 **Question 3.** Que peut-on acheter à Evangélina ?
 
@@ -2518,10 +2630,12 @@ Eat in or take away. Take your pick!
 
 ## Test 14 · Q2 — Trois avis enthousiastes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Trois avis enthousiastes](../../../static/study/images/ce/1750479f7d744e02f6a3.webp)
+« DRÔLE ET TRÈS BEAU ! »
+« ==DES ACTEURS MAGNIFIQUES== ! »
+« ==À VOIR ABSOLUMENT== ! »
 
 **Question 2.** De quoi parle la critique ?
 
@@ -2581,10 +2695,15 @@ Eat in or take away. Take your pick!
 
 ## Test 14 · Q1 — Un message d’Alina et Paul
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un message d’Alina et Paul](../../../static/study/images/ce/a5bffacebc3d13d7fbb4.webp)
+Chers amis,
+
+Nous sommes heureux de vous annoncer ==l’arrivée d’un nouveau membre== dans ==notre famille==. ==Il se nomme== Adnen et ==a vu le jour le 1er septembre au matin==.
+
+Bien à vous,
+Alina et Paul
 
 **Question 1.** De quel événement s’agit-il ?
 

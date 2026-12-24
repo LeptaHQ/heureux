@@ -51,7 +51,7 @@ Imagine a child saying “Six is double five” in Q38 and a spectator saying �
 | 8 · A neighbour’s complaint | *vos enfants*, *en panne*, *les boutons*, *je suis obligé*, *les 5 étages à pied* | What do the children do? What stops working, and how does that change the writer’s trip home? |
 | 7 · A march through town | *GRANDE MARCHE*, *POUR DÉFENDRE NOS EMPLOIS*, *VENEZ NOMBREUX*, *DÉPART PLACE DES NATIONS*, *VERS MIDI* | Why are people being asked to walk together? Which places are simply landmarks on the route? |
 | 6 · At the Paris fair | *moins de trente ans*, *avec ou sans diplôme*, *des milliers d’offres*, *300 métiers*, *signent un contrat de travail* | What could a young visitor leave the fair with? Use the last line to work out what the thousands of offers are for. |
-| 5 · While the copier is out of service | *en attendant*, *donnez vos documents*, *à ma secrétaire*, *qui les photocopies*, *au bureau de la comptable* | Whose hands do the documents go into? Whose office will that person use? Are those two answers the same? |
+| 5 · While the copier is out of service | *en attendant*, *donnez vos documents*, *à ma secrétaire*, *qui les photocopie*, *au bureau de la comptable* | Whose hands do the documents go into? Whose office will that person use? Are those two answers the same? |
 | 4 · A hotel room notice | *prière de n’emporter*, *les draps de bain*, *au bar de la chambre*, *la direction de l’hôtel* | Who signed the notice, and who might be packing a suitcase in a room with these towels and a minibar? |
 | 3 · Everyday advice | *cinq fruits et légumes*, *par jour*, *limitez la quantité*, *au moins huit verres d’eau* | Try giving all three instructions a single heading. What do choosing foods, limiting salt and drinking water have in common? |
 | 2 · A cinema invitation | *le dernier film de Doillon*, *lundi à 20 h 00*, *la place*, *quatre euros seulement* | If Lucas accepts, what could he budget for one seat? Could he tell a friend the name of the film or where it’s showing? |
@@ -61,10 +61,12 @@ Imagine a child saying “Six is double five” in Q38 and a spectator saying �
 
 ## Test 23 · Q39 — Le football vu des tribunes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le football vu des tribunes](../../../static/study/images/ce/7dd48c24b648942f343a.webp)
+C’est un fait : le football en France ne fait pas déplacer grand monde. Certains s’en étonnent ; or c’est l’inverse qui devrait étonner. Au fond, quel intérêt y est-il à aller au stade ? Pour de véritables supporters, c’est le désir de manifester son amour à une équipe soutenue, de se fondre dans une masse plus ou moins chaleureuse et grégaire. ==Mais pour les autres== ?
+
+En fait, d’un point de vue strictement footballistique, on ne voit pas. Les tribunes font ressentir le drôle de paradoxe de se trouver ==très près de l’événement==, plus près qu’on ne l’a jamais été au point d’entendre les joueurs s’exclamer contre une décision arbitrale, tout en se sentant complètement ==à l’écart de l’action==, orphelin des ==plans serrés== et des ==ralentis== étoffés de ==commentaires== parfois éclaircissants.
 
 **Question 39.** Selon cet article, qu’est-ce qui explique la baisse de fréquentation des stades ?
 
@@ -128,10 +130,18 @@ If it’s strictly the football you’re interested in, it’s hard to see the a
 
 ## Test 23 · Q38 — Stella Baruk et les mots des maths
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Stella Baruk et les mots des maths](../../../static/study/images/ce/fde3424dc6e8d4764668.webp)
+Stella Baruk est une fée des chiffres
+
+Une magicienne aux pouvoirs d’autant plus étonnants qu’ils donnent vie à la matière la plus redoutée – ou la plus détestée – par beaucoup d’entre nous : les mathématiques. Haut fait de cette enseignante : l’invention d’une méthode simple qui donne aux enfants le goût de cette discipline réputée austère et leur permet de réussir.
+
+Principe de base : si les maths, comme tout savoir, font appel à une langue spécifique, il faut aider les enfants qui n’entendent pas ce que dit le prof ou entendent autre chose – sans comprendre souvent ==l’énoncé du problème== – à entrer dans ==le sens de cette langue==, en multipliant les ponts avec ==le langage ordinaire==.
+
+Comme tout scientifique, c’est sur le terrain que lui vient une révélation. « J’avais préparé un cours que je pensais très bien. À la fin, un élève m’a fait cette remarque qui m’a sidérée : “6 est ==le double de 5== parce que le 6, tu comprends, ==il double le 5==. ==Il lui passe juste devant==.” Comment avait-il pu entendre cela ? »
+
+De cet incident naît une démarche patiente, exigeante et iconoclaste. Stella Baruk cerne l’inefficacité de nos méthodes et construit la sienne, fondée sur les mots, la langue, le sens, une vraie compréhension des opérations et des nombres, car les mathématiques sont un langage spécifique. C’est l’incapacité à le comprendre qui fonde les raisons plausibles et logiques des erreurs des élèves.
 
 **Question 38.** Quelle est la solution à l’échec en mathématiques selon Stella Baruk ?
 
@@ -200,10 +210,12 @@ That incident gave rise to a patient, demanding approach that challenges convent
 
 ## Test 23 · Q37 — Un projet commercial dans le Val-d’Oise
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un projet commercial dans le Val-d’Oise](../../../static/study/images/ce/21586922719194ec7f0d.webp)
+Dans le Val-d’Oise, une grande entreprise immobilière envisage de bâtir un complexe commercial sur des terres agricoles parmi ==les plus fertiles== de la région parisienne. Ce serait ainsi ==80 hectares== de champs qui disparaîtraient ==sous le béton== pour laisser place à un grand temple de la consommation : locaux destinés à la culture (salle de spectacle, etc.), aux loisirs (manèges, etc.) et aux magasins en tout genre.
+
+L’==ouvrage pharaonique== ne devra son succès qu’à ==son gigantisme== : les promoteurs expliquent en effet qu’ils pensent attirer les clients du fait que ce centre commercial sera ==encore plus grand== que ses cousins… Ce n’est pas avec ce genre de raisonnement que le rythme d’==artificialisation des terres== va baisser, ni que la France diminuera ses émissions de CO2.
 
 **Question 37.** Que déplore l’auteur ?
 
@@ -266,10 +278,12 @@ This colossal project will owe its success to sheer size alone. The developers s
 
 ## Test 23 · Q36 — Un ancien élève raconte l’école
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un ancien élève raconte l’école](../../../static/study/images/ce/b5a4ee1b15c9b66f99af.webp)
+Histoires d’école – Bernard Martin
+
+Longtemps, l’auteur de ce livre fut un objet de stupeur pour sa famille : ==incapable d’apprendre l’alphabet==, détestant les majuscules, les noms propres et les listes de vocabulaire à retenir. « D’où venait mon ânerie ? », se demande-t-il dans cet ouvrage qui en réconfortera plus d’un. Car ce ==romancier== jubilatoire fut un mauvais élève, terrassé par l’école. Il fut aussi ==professeur de français==, histoire de contredire le destin. Ce récit est à la fois un manuel de pédagogie et un recueil de souvenirs. Un beau témoignage à offrir à tous ceux qui n’ont pas la science infuse. À tout le monde, donc.
 
 **Question 36.** Selon l’auteur de cette critique, en quoi ce livre est-il réjouissant ?
 
@@ -304,7 +318,7 @@ For a long time, the author of this book astonished his family: he could not lea
 
 **C.** The phrase *science infuse* concerns knowledge acquired without study, not a school science curriculum.
 
-**D.** Someone once defeated by the alphabet became both a novelist and a teacher of French. That reversal explains why **readers who struggled at school might find the book heartening**.
+**D.** A child once *incapable d’apprendre l’alphabet* grew up to be a *romancier* and a *professeur de français*. **The book traces the unlikely path from struggling at school to writing novels and teaching French.**
 
 </details>
 
@@ -328,10 +342,14 @@ For a long time, the author of this book astonished his family: he could not lea
 
 ## Test 23 · Q35 — À la recherche d’héroïnes de jeux vidéo
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![À la recherche d’héroïnes de jeux vidéo](../../../static/study/images/ce/9a7ba4351a19b1f4faed.webp)
+Sexistes, les jeux vidéo ? ==Peut-être que oui==, peut-être que non. En tout cas, à parcourir les allées de la Paris Games Week, l’œil avisé aura lui-même ==bien du mal à trouver un personnage principal féminin== de jeu vidéo.
+
+Il y a bien la célébrissime Lara Croft du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus presque sur mesure pour plaire à un certain nombre de joueurs masculins. Pour le reste, circulez, ==il n’y a – presque – rien d’autre== à voir, si l’on balaie d’un coup de manette de jeu, au mieux, ==les princesses à sauver==, au pire les call-girls de mafioso.
+
+Pourtant, l’industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.
 
 **Question 35.** Quel constat est dressé sur les jeux vidéo ?
 
@@ -362,7 +380,7 @@ Yet in recent years the video game industry has become aware of the potential ma
 
 **Answer: A**
 
-**A.** The writer can name one famous female lead but finds few others. **Women are almost absent as main characters.** *Quasi-absence* allows for the exception and for women in secondary roles.
+**A.** The writer finds it hard to spot *un personnage principal féminin*, a female lead. Lara Croft is one, but *il n’y a presque rien d’autre* means there’s almost no one else. **The complaint is that very few games have a heroine**, not that there are no women in games.
 
 **B.** A reference to mobsters doesn’t amount to a claim that games continually incite violence. The writer is examining who gets the central role.
 
@@ -395,10 +413,12 @@ Yet in recent years the video game industry has become aware of the potential ma
 
 ## Test 23 · Q34 — La menace de coupures de courant
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La menace de coupures de courant](../../../static/study/images/ce/0e999680ac7ae6ec7747.webp)
+Un cabinet de conseil en énergie annonce que des coupures de courant sont à prévoir cet hiver dans l’Hexagone. ==En effet==, l’Allemagne, qui ==approvisionne la France== en électricité, ==ne sera plus capable== de faire face à la demande ==en raison de la fermeture== de certains de ses réacteurs nucléaires.
+
+Le gouvernement ==pourrait appeler== au « civisme » des Français, leur demandant de modérer la consommation électrique des foyers, qui atteignent des pics quotidiens ==autour de 19 h==. Pourtant, la France possède l’un des plus grands parcs nucléaires du monde, mais elle exporte la quasi-totalité de l’énergie produite.
 
 **Question 34.** Pourquoi y a-t-il des risques de coupures de courant ?
 
@@ -460,10 +480,14 @@ The government might appeal to people’s sense of civic responsibility and ask 
 
 ## Test 23 · Q33 — Quand les salariés recommandent un candidat
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quand les salariés recommandent un candidat](../../../static/study/images/ce/91871d023bfb9bf069c7.webp)
+Plutôt que de multiplier les tests et les mises en situation, certaines entreprises choisissent de déléguer la responsabilité du recrutement… à leurs salariés !
+
+« Personnellement, je suis très favorable à la cooptation, affirme ce responsable. Si vous avez ==un bon élément== dans votre équipe, vous avez une excellente chance qu’il vous amène ==un autre bon élément==, ça permet de ==limiter les risques==. »
+
+Signe des temps, la « cooptation » est aujourd’hui acceptée et revendiquée par tous. Dans certaines entreprises, elle est même encouragée par ==une prime== : 4 000 euros sont versés à tout employé ayant recommandé un candidat recruté à son tour.
 
 **Question 33.** En adoptant la cooptation pour le recrutement, que recherchent les entreprises ?
 
@@ -525,10 +549,14 @@ A sign of the times, referrals are now accepted and openly championed by everyon
 
 ## Test 23 · Q32 — Une expérience dans la grotte d’Altamira
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une expérience dans la grotte d’Altamira](../../../static/study/images/ce/563c04a361d66cd94a06.webp)
+Après avoir été fermée au public pendant douze ans, la grotte préhistorique d’Altamira, située en Espagne, doit rouvrir ses portes mais ==de manière expérimentale==.
+
+Il s’agit d’une expérience réservée à ==un groupe de cinq personnes tirées au hasard== parmi les visiteurs du musée du site, qui vont pouvoir contempler les peintures rupestres originales.
+
+Cette expérience se déroulera ==une fois par semaine== pendant huit mois afin de permettre à une équipe de scientifiques d’==évaluer l’impact== des visites sur l’ensemble du site et de donner son avis sur ==une réouverture complète==.
 
 **Question 32.** Qu’évoque-t-on dans cet article ?
 
@@ -565,7 +593,7 @@ The visits will take place once a week for eight months so that a team of scient
 
 **C.** Look at what the scientists will examine: the impact of visits *sur l’ensemble du site*. They’re studying what visitors might do to the cave, not what the cave might do to visitors.
 
-**D.** Only five randomly chosen visitors can go in each week. Scientists will assess the effects before recommending whether to open the cave fully. **The restrictions control access while the site is being protected.**
+**D.** *Un groupe de cinq personnes*, chosen at random, can visit only *une fois par semaine*. Scientists will measure the effect before any wider reopening. **Access is being tightly controlled to protect the cave.**
 
 </details>
 
@@ -592,10 +620,14 @@ The visits will take place once a week for eight months so that a team of scient
 
 ## Test 23 · Q31 — Les « ex-vieux » et leurs écrans
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les « ex-vieux » et leurs écrans](../../../static/study/images/ce/14b9728a5c7bffd8e9d5.webp)
+Le jeunisme n’est certes pas un concept nouveau.
+
+Il y a toujours eu des adultes pour croire qu’ils pouvaient jouer en douce dans la cour des « jeunes ». On s’en moquait alors et ils ne trompaient personne, à commencer par eux-mêmes. ==La nouvelle donne== est différente : les intéressés ne cherchent même pas à « ==faire jeune== ». Ils le sont. Sans effort apparent ni ridicule particulier.
+
+==Finies==, les demandes humbles et ringardes aux enfants d’Internet, pour se faire expliquer telle ou telle subtilité du web. Tout va bien, merci, les ex-vieux ==ont appris== à se servir de leurs joujoux technos, ==tous seuls comme des grands== ! Ils se tiennent d’ailleurs parfois aussi mal que des ados, envoyant ==des SMS à table== ou bondissant à la moindre sonnerie.
 
 **Question 31.** Dans quel sens évoluent les adultes d’après le texte ?
 
@@ -660,10 +692,14 @@ Gone are those sheepish, hopelessly uncool requests for the internet generation 
 
 ## Test 23 · Q30 — La confiance en soi d’une matière à l’autre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La confiance en soi d’une matière à l’autre](../../../static/study/images/ce/8e2b2a81cbca450dbe59.webp)
+Les recherches actuelles sur la motivation indiquent que la confiance en ses capacités permet d’agir efficacement et joue un rôle crucial dans l’engagement et les performances d’un élève. Cette confiance peut varier d’un domaine à l’autre ainsi que ==d’une matière scolaire à l’autre==.
+
+Tout comme on peut se sentir très à l’aise avec des instruments de musique, mais maladroit sur un terrain de basket, on peut se sentir ==très compétent en français==, mais peu brillant en mathématiques.
+
+Les recherches ont montré que les élèves confiants en leurs capacités ==dans une matière== choisissent de préférence des activités présentant pour eux ==un défi== et leur donnant l’occasion de ==développer leurs habiletés==. ==Inversement==, ils ont tendance à se désintéresser des activités dans lesquelles ils se sentent peu efficaces.
 
 **Question 30.** Comment réagissent les élèves qui sont à l’aise dans certaines disciplines ?
 
@@ -729,10 +765,12 @@ Research has shown that pupils who feel confident in a subject prefer to choose 
 
 ## Test 23 · Q29 — Ce que cache la caméra cachée
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce que cache la caméra cachée](../../../static/study/images/ce/3636936aba77040897eb.webp)
+Durant les investigations journalistiques, le recours à la caméra cachée est de plus en plus fréquent. Mais souvent, son utilisation n’est aussi qu’==un cache-misère==, un moyen de ==compenser l’absence d’informations== dans les reportages, de remplir le vide par ==des scènes un peu spectaculaires==. C’est une manière pour certains aussi de ==faire des économies==.
+
+Par ailleurs, cette pratique pose ==une autre question== : celle du statut de la personne filmée ==à son insu==. La filmer en caméra cachée, n’est-ce pas supposer qu’elle a quelque chose à se reprocher avant d’avoir commencé à parler ?
 
 **Question 29.** D’après ce texte, pourquoi les journalistes utilisent-ils des caméras cachées ?
 
@@ -796,10 +834,14 @@ This practice raises another question as well: where does it leave the person be
 
 ## Test 23 · Q28 — Les dragons de la place de l’Hôtel de Ville
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les dragons de la place de l’Hôtel de Ville](../../../static/study/images/ce/4fc2672e238ff188b1e8.webp)
+DRAGONS CHINOIS À PARIS
+
+C’est avec enthousiasme que le départ des festivités pour célébrer ==le Nouvel An chinois== a été donné ==hier à 14 h 30== sur la place de l’Hôtel de Ville devant une foule joyeuse, éclairée par de petites lumières rouges. Les dragons et les tigres ont commencé ==leurs danses== rythmées par ==les tambours==.
+
+Si vous avez manqué ==ce défilé coloré==, vous pourrez toujours vous rattraper aujourd’hui, car il y en a un autre de prévu à 11 h 30 ==au métro Belleville==.
 
 **Question 28.** Qu’a-t-on pu voir place de l’Hôtel de Ville ?
 
@@ -862,10 +904,14 @@ If you missed this colourful parade, you can still make up for it today: another
 
 ## Test 23 · Q27 — Les déchets flottants du Pacifique
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les déchets flottants du Pacifique](../../../static/study/images/ce/d9da004de9ee443461bf.webp)
+Une étude récente révèle que la concentration de déchets plastiques flottant à la surface du Pacifique nord a été ==multipliée par cent== en quarante ans.
+
+Ce constat, émis par les pêcheurs en haute mer, est alarmant, car cette pollution a des conséquences écologiques. La gigantesque plaque de déchets flottant sur l’océan Pacifique, épaisse par endroits de plusieurs dizaines de mètres, constitue ==un milieu favorable== à la reproduction d’une espèce d’araignée d’eau. Cet insecte est en train de ==se multiplier== dans le Pacifique nord.
+
+Si la densité des plastiques continue à augmenter, ==certaines espèces pourraient== continuer à ==se multiplier==, risquant de ==déséquilibrer l’écosystème== du Pacifique.
 
 **Question 27.** Quel danger représentent ces déchets plastiques ?
 
@@ -929,10 +975,14 @@ If the concentration of plastic keeps rising, certain species could continue to 
 
 ## Test 23 · Q26 — Le défi de nourrir la planète
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le défi de nourrir la planète](../../../static/study/images/ce/7ec4fe882e543965a2c1.webp)
+Les bénéfices du bio pour la santé et pour l’environnement sont aujourd’hui prouvés. Mais pour ==ses détracteurs==, ce type de production ne serait pas viable, faute de rendements suffisants pour subvenir aux besoins d’une planète à la démographie galopante.
+
+Une idée répandue ==que réfutent== des chercheurs européens qui affirment qu’il est possible de nourrir plus de 9 milliards d’êtres humains en 2050 avec ==100 % d’agriculture biologique==, ==à deux conditions== : réduire le gaspillage alimentaire et limiter la consommation de produits d’origine animale.
+
+Un défi de taille, alors que le bio ==ne représente que 1 %== de la surface agricole utile dans le monde.
 
 **Question 26.** De quel défi est-il question ?
 
@@ -997,10 +1047,16 @@ That’s a huge challenge, given that organic farming accounts for just 1% of th
 
 ## Test 23 · Q25 — Les grandes écoles après les scandales financiers
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les grandes écoles après les scandales financiers](../../../static/study/images/ce/6f71f60db8320b086bf2.webp)
+Futur manager, soyez gentil !
+
+Depuis les scandales des traders, les grandes écoles ont été mises au banc des accusés : ce qu’elles transmettaient ==se limitait à du savoir technique==, directement exploitable par les entreprises. Myopie sociale et absence d’esprit critique menaçaient les futurs managers du monde économique.
+
+==L’éthique== est ==maintenant== à la mode dans toutes les grandes écoles de management. Il n’y est question que de « ==social business== » ou de « ==développement durable== ».
+
+À côté des activités associatives traditionnelles, ==les actions humanitaires== ont fleuri et de plus en plus d’étudiants s’y investissent chaque année. Désormais, un étudiant doit avoir fait du soutien scolaire en banlieue ou monté du microcrédit en Afrique.
 
 **Question 25.** D’après ce texte, quelle est la nouvelle orientation des grandes écoles ?
 
@@ -1029,7 +1085,7 @@ Alongside traditional student society activities, humanitarian projects have spr
 | A | Créer des partenariats avec le milieu associatif. | Creating partnerships with non-profit organizations. |
 | B | Former des jeunes défavorisés au management. | Training disadvantaged young people in management. |
 | C | Intégrer des valeurs sociales et environnementales. | Incorporating social and environmental values. |
-| D | Préparer des techniques aux dangers de la finance. | Developing techniques to deal with financial risks. |
+| D | Préparer des techniciens aux dangers de la finance. | Preparing technicians for financial risks. |
 
 **Answer: C**
 
@@ -1039,7 +1095,7 @@ Alongside traditional student society activities, humanitarian projects have spr
 
 **C.** The schools used to be criticized for teaching only technical skills. Now *social business* and humanitarian projects bring in social responsibility, while *développement durable* brings in concern for the environment. **The new emphasis is on both kinds of responsibility.**
 
-**D.** Financial scandals sparked the criticism. The response described is to teach ethics, not to develop new financial risk techniques. The French wording of this option is awkward.
+**D.** Financial scandals prompted the criticism. The schools are adding ethics and social responsibility to management training, not teaching technicians about financial risks.
 
 </details>
 
@@ -1066,10 +1122,14 @@ Alongside traditional student society activities, humanitarian projects have spr
 
 ## Test 23 · Q24 — Qui paie pour figurer sur les cartes en ligne ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Qui paie pour figurer sur les cartes en ligne ?](../../../static/study/images/ce/32295a4e0ed9e21d6555.webp)
+Localiser un boucher, trouver un hôtel, calculer son itinéraire, observer sa maison par satellite… les cartes fleurissent sur le web et les internautes y sont accros.
+
+Plus de 13 millions de Français consultent régulièrement des sites de localisation sur Internet. Sans oublier le succès phénoménal des photos-satellite mises en ligne.
+
+Ces services ==gratuits pour les internautes cachent un véritable business==. ==De grandes sociétés rémunèrent les sites== de localisation ==pour être bien placées== sur les cartes. C’est d’autant plus efficace que les utilisateurs ==ne perçoivent pas immédiatement== ces ==liens sponsorisés== comme une publicité, mais comme un service.
 
 **Question 24.** Qu’apprend-on sur les services de localisation sur internet ?
 
@@ -1133,10 +1193,18 @@ These services are free for internet users, but there’s a real business behind
 
 ## Test 23 · Q23 — La propreté de Paris
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La propreté de Paris](../../../static/study/images/ce/c2eb361b5b774f69b92d.webp)
+Où en est la propreté de Paris ?
+
+Selon le maire, la propreté est un enjeu majeur de la vie quotidienne :
+
+« Depuis plusieurs mois, de gros efforts ont été entrepris, car nous avons ==davantage de moyens== humains et techniques que par le passé.
+
+==Néanmoins==, il y a toujours trop de salissures en tous genres. Le civisme n’est pas toujours au rendez-vous.
+
+En dehors de la capacité à ==nettoyer==, il est fondamental de ==dissuader les gens de salir==. Pendant quatre jours, ==nous serons sur le terrain== pour aller à la rencontre des riverains pour ==les sensibiliser== aux enjeux de la propreté. »
 
 **Question 23.** Le maire de Paris a décidé…
 
@@ -1204,10 +1272,16 @@ As well as being able to clean up, we need to discourage people from making a me
 
 ## Test 23 · Q22 — Une lettre à Monsieur Lereux
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Une lettre à Monsieur Lereux](../../../static/study/images/ce/d3ffd332b4033f9b323b.webp)
+Monsieur Lereux,
+
+J’ai l’honneur de vous informer que ==votre nom a été sélectionné== pour « Magasins en fête » !
+
+Dès à présent, rendez-vous dans votre magasin, ==un bulletin de participation== vous sera remis en caisse ==à partir de 25 euros d’achat== !
+
+C’est ==la dernière étape==, alors n’attendez plus, ==venez remplir ce bulletin== et gagnez un voyage de rêve, ou bien l’un de nos nombreux autres cadeaux !
 
 **Question 22.** Pourquoi Monsieur Lereux doit-il se rendre en magasin ?
 
@@ -1273,10 +1347,14 @@ This is the final stage, so don’t wait any longer. Come and fill in the form f
 
 ## Test 23 · Q21 — La valeur du nom d’un grand chef
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La valeur du nom d’un grand chef](../../../static/study/images/ce/2e1976a90eb28c24a087.webp)
+==Le jour viendra== où un fonds de pension ou un groupe alimentaire mondial investira dans l’entreprise d’un cuisinier reconnu pour orchestrer son développement international.
+
+Bien sûr, on ne peut qu’avoir de la nostalgie pour les temps héroïques où une bande de copains inventait les codes de la nouvelle cuisine.
+
+==Aujourd’hui==, n’importe quel jeune cuisinier est prêt à ==payer très cher== pour le privilège d’un stage de six mois chez un « grand chef ». Il ==rentabilisera== vite cet investissement en s’autoproclamant « ==élève de==… », car ==les marques de grands chefs== ne cessent de prendre de la valeur.
 
 **Question 21.** Qu’apprend-on sur les grands chefs cuisiniers ?
 
@@ -1339,10 +1417,14 @@ Today any young cook is willing to pay a great deal for the privilege of a six-m
 
 ## Test 23 · Q20 — Le passé et le futur en aymara
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le passé et le futur en aymara](../../../static/study/images/ce/268ca2a828664ff5d16e.webp)
+Notre conception du temps associe ==le passé à l’arrière== et ==le futur à l’avant==.
+
+==Cependant==, dans la langue aymara, ==le passé est devant== (car connu) et ==le futur est derrière== (car inconnu).
+
+==Une inversion totale== de notre vision du temps !
 
 **Question 20.** De quelle particularité de la langue aymara est-il question dans ce texte ?
 
@@ -1406,10 +1488,14 @@ A complete reversal of the way we see time!
 
 ## Test 23 · Q19 — La production bio en France
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La production bio en France](../../../static/study/images/ce/19745f9b563c7e9a9d49.webp)
+64 % des Français ==ont acheté bio== au moins une fois.
+
+Cependant, ==la production locale est insuffisante==, et la France ==importe 32 %== des produits labellisés.
+
+Le gouvernement a fixé des objectifs pour ==doubler les surfaces agricoles bio d’ici la fin du quinquennat==.
 
 **Question 19.** Quel est l’objectif des mesures gouvernementales en matière d’agriculture biologique ?
 
@@ -1473,10 +1559,17 @@ The government has set targets to double the area of land farmed organically by 
 
 ## Test 23 · Q18 — Jacques Blosseville et la draisienne
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Jacques Blosseville et la draisienne](../../../static/study/images/ce/1785203ec20762999468.webp)
+À 88 ans, Jacques Blosseville participe au concours Lépine.
+
+Il a modernisé la draisienne, un vélo sans pédale, initialement conçu pour les enfants.
+
+Pourquoi ?
+==Il avait des difficultés à se déplacer==.
+==Le fauteuil roulant ne lui convenait pas==.
+==La draisienne réduit l’effort et supporte son poids==.
 
 **Question 18.** Dans quel but Jacques Blosseville a-t-il modifié la draisienne ?
 
@@ -1514,7 +1607,7 @@ The balance bike takes some of the effort out of moving and supports his weight.
 
 **B.** *Initialement* takes us back to the original design for children. The reason for the modification comes later, under *Pourquoi ?*
 
-**C.** Jacques had trouble moving around. The bike bears his weight so that it takes less effort to move on foot. **His aim was to get around more comfortably.** “Without pain” is the closest choice, though the text says less effort, not that all pain disappears.
+**C.** The device *supporte son poids*, bears his weight, so moving around *réduit l’effort*, takes less effort. **He wants to walk more comfortably.** “Without pain” is the closest option, though the text doesn’t promise complete relief.
 
 **D.** In *supporte son poids*, *son* refers to Jacques. It’s his body weight the bike supports, not a heavy load he wants to transport.
 
@@ -1542,10 +1635,19 @@ The balance bike takes some of the effort out of moving and supports his weight.
 
 ## Test 23 · Q17 — L’association « Un pour un »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![L’association « Un pour un »](../../../static/study/images/ce/cd2e92f436835d0bf436.webp)
+Association « Un pour un »
+
+« Un pour un » est une association de Brest qui propose du ==soutien scolaire individualisé==.
+
+==Un adulte== aide ==bénévolement un élève en difficulté==, à raison d’==une séance par semaine==.
+
+Le dispositif est ouvert à tous les élèves des établissements de la ville.
+
+Vous souhaitez devenir tuteur ? Rejoignez-nous !
+Adresse : 34, rue Champion, 29200 Brest
 
 **Question 17.** Que propose cette association ?
 
@@ -1613,10 +1715,21 @@ Address: 34 rue Champion, 29200 Brest
 
 ## Test 23 · Q16 — Le programme Descartes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Le programme Descartes](../../../static/study/images/ce/6acdc006642034cb4159.webp)
+LE PROGRAMME DESCARTES
+
+S’adresse aux élèves français et allemands.
+
+Les Français séjournent ==6 mois dans une famille d’accueil== en Allemagne, ==puis accueillent leur correspondant 6 mois en France==.
+
+Objectifs :
+Améliorer les compétences linguistiques
+Découvrir une nouvelle culture
+Gagner en autonomie et ouverture d’esprit
+
+==Aide financière== : Transport + 250 € pour les dépenses culturelles.
 
 **Question 16.** Que permet le programme Descartes ?
 
@@ -1686,10 +1799,16 @@ Financial support: travel plus €250 for cultural expenses.
 
 ## Test 23 · Q15 — Delphine Peras et les clubs de lecture
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Delphine Peras et les clubs de lecture](../../../static/study/images/ce/7465e4fdc0d18d0d28b2.webp)
+Delphine Peras a enquêté sur les clubs de lecture pour notre magazine.
+
+Elle ==a eu du mal à les trouver==, car ils sont souvent ==privés==.
+
+==De plus==, beaucoup de clubs suivent la mode et ==disparaissent rapidement==.
+
+==Un des rares clubs durables== est « Voix au chapitre », actif ==depuis 1986==.
 
 **Question 15.** Quelle difficulté Delphine Peras a-t-elle rencontrée pour son enquête ?
 
@@ -1753,10 +1872,15 @@ One of the few long-lasting clubs is “Voix au chapitre”, which has been acti
 
 ## Test 23 · Q14 — Le trajet jusqu’à l’aéroport
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Le trajet jusqu’à l’aéroport](../../../static/study/images/ce/aeaff2cae4bee21eade5.webp)
+Vous avez besoin d’==aller à l’aéroport== de Marseille ?
+==Le parking coûte trop cher== ?
+
+Avec notre société, ==payez uniquement le nombre de kilomètres== nécessaires.
+
+Appelez-nous tous les jours, ==24 h/24==.
 
 **Question 14.** Quel service propose cette société ?
 
@@ -1819,10 +1943,16 @@ Call us any day, 24 hours a day.
 
 ## Test 23 · Q13 — Un hôtel pas comme les autres
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Un hôtel pas comme les autres](../../../static/study/images/ce/0b888dfe9aab9ef5069b.webp)
+==HÔTEL – MINUTE==
+
+==Incroyable mais vrai==, ==il a fallu cinq jours et seize heures== pour construire cet hôtel de ==16 étages== et 50 mètres de haut.
+
+Le « Art Hôtel » a été assemblé à partir de pièces métalliques détachées, ==fabriquées en usine==.
+
+D’après l’architecte, le bâtiment est conçu pour résister aux tremblements de terre et respecter l’environnement (consommation d’énergie réduite, peu de bruit).
 
 **Question 13.** Qu’est-ce qui fait l’originalité de cet hôtel ?
 
@@ -1887,10 +2017,16 @@ According to the architect, the building is designed to withstand earthquakes an
 
 ## Test 23 · Q12 — Les critiques d’une tour olympique
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les critiques d’une tour olympique](../../../static/study/images/ce/c02c1b2cd3330417a2da.webp)
+La ville de Londres s’est offert une tour, ==emblème des Jeux Olympiques==.
+
+Cette sculpture urbaine accueille ses visiteurs dans un restaurant, leur permettant de profiter de la vue sur une plate-forme panoramique.
+
+Cependant, elle est très critiquée et a été qualifiée de « ==trombone géant== » ou de « gigantesque gribouillis » par un journaliste du Times.
+
+==Ce qui choque surtout==, c’est ==son coût de 21 millions d’euros==, dont 18 millions financés par un groupe privé et 3 millions par la mairie de Londres.
 
 **Question 12.** Sur quoi portent les critiques de la tour de Londres ?
 
@@ -1955,10 +2091,14 @@ What shocks people most is the €21 million price tag. A private group provided
 
 ## Test 23 · Q11 — Une offre pour les entreprises
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une offre pour les entreprises](../../../static/study/images/ce/9d0fbaefd7ff0b5d3889.webp)
+Vous voulez ==faire connaître votre entreprise== ?
+
+Nous vous proposons ==de très bons prix== pour ==mettre une annonce== sur ==notre site internet==.
+
+==Envoyez-nous votre texte==, nous vous contacterons pour vous informer sur nos prix.
 
 **Question 11.** Que propose cette annonce aux entreprises ?
 
@@ -2019,10 +2159,14 @@ Send us your text and we’ll get in touch to tell you about our rates.
 
 ## Test 23 · Q10 — Portes ouvertes à l’école Jean Monnet
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Portes ouvertes à l’école Jean Monnet](../../../static/study/images/ce/1836b4a41872bc059feb.webp)
+==Journée portes ouvertes== de l’école Jean Monnet
+
+L’école Jean Monnet organise sa « ==Journée portes ouvertes== » samedi prochain, de 9 h 00 à 16 h 00. Tous ==les parents d’élèves== sont invités.
+
+Ce sera l’occasion de ==rencontrer les professeurs== et ==l’équipe administrative==, qui se tient prête à ==répondre aux questions==.
 
 **Question 10.** Que pourront faire les parents pendant cette journée ?
 
@@ -2084,10 +2228,16 @@ You’ll have a chance to meet the teachers and the administrative team, who wil
 
 ## Test 23 · Q9 — Le concours « Europe en images »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Le concours « Europe en images »](../../../static/study/images/ce/cf57b6551e37297bb90a.webp)
+Vous mangez italien, dansez le flamenco ou apprenez le suédois ?
+
+==Partagez vos prises de vue== (==portraits, paysages==, etc.) qui montrent que l’Europe fait partie de votre vie. Participez au concours « ==Europe en images== ».
+
+==À GAGNER== :
+Un séjour à Bruxelles
+Un atelier cuisine
 
 **Question 9.** Que propose ce concours ?
 
@@ -2152,10 +2302,20 @@ A cooking workshop
 
 ## Test 23 · Q8 — Un mot de M. Déroulède
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un mot de M. Déroulède](../../../static/study/images/ce/ad2ed3bf4df70677e862.webp)
+Bonjour.
+
+Est-ce que vous pouvez dire à ==vos enfants== qu’il est interdit de jouer avec l’ascenseur ?
+
+Il est souvent ==en panne==, car ils s’amusent avec ==les boutons==.
+
+==Je suis obligé== de monter et descendre ==les 5 étages à pied==.
+
+Merci de votre compréhension.
+
+M. Déroulède / 5e gauche
 
 **Question 8.** Pourquoi M. Déroulède est-il mécontent ?
 
@@ -2223,10 +2383,18 @@ Mr Déroulède / fifth floor, on the left
 
 ## Test 23 · Q7 — Une marche pour l’emploi
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Une marche pour l’emploi](../../../static/study/images/ce/b76fbabd5ecccc038ee7.webp)
+==GRANDE MARCHE POUR DÉFENDRE NOS EMPLOIS==
+
+Mardi 12 juin
+
+==VENEZ NOMBREUX== !
+
+==Départ place des Nations==, devant le centre des congrès à 10 h.
+
+Arrivée prévue ==vers midi== devant la maison des entreprises, boulevard des Platanes.
 
 **Question 7.** Qu’annonce cette affiche ?
 
@@ -2267,7 +2435,7 @@ Expected arrival: around noon outside the Maison des Entreprises on Boulevard de
 
 **C.** They meet *devant* the convention centre, outside it. The programme is a walk to another location, not a talk inside.
 
-**D.** The purpose follows *pour*: *défendre nos emplois*. **People are being asked to demonstrate together to protect their jobs.**
+**D.** *Grande marche* tells you people will march together. *Pour défendre nos emplois* tells you why: to protect their jobs. **It’s a public demonstration for workers’ rights.**
 
 </details>
 
@@ -2292,10 +2460,14 @@ Expected arrival: around noon outside the Maison des Entreprises on Boulevard de
 
 ## Test 23 · Q6 — Le Forum de Paris
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Le Forum de Paris](../../../static/study/images/ce/771e831492fc7756f9dc.webp)
+Le Forum de Paris s’adresse aux jeunes de ==moins de trente ans==, ==avec ou sans diplôme==.
+
+==Des milliers d’offres== sont disponibles dans près de ==300 métiers==.
+
+Chaque année, un grand nombre de jeunes ==signent un contrat de travail== lors du salon.
 
 **Question 6.** Pourquoi le Forum de Paris est-il utile aux jeunes ?
 
@@ -2357,10 +2529,15 @@ Every year, many young people sign an employment contract at the fair.
 
 ## Test 23 · Q5 — La photocopieuse en panne
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![La photocopieuse en panne](../../../static/study/images/ce/62a9fc062a21c23bc433.webp)
+Prière de ne pas toucher à la photocopieuse.
+
+Le réparateur arrive demain à la première heure. ==En attendant==, ==donnez vos documents à ma secrétaire qui les photocopie au bureau de la comptable==.
+
+Merci,
+Le directeur.
 
 **Question 5.** Qui va faire les photocopies pendant que la photocopieuse est en réparation ?
 
@@ -2394,7 +2571,7 @@ The director.
 
 **A.** The word *comptable* comes after *au bureau de*. It’s her office that will be used; she isn’t assigned the copying.
 
-**B.** The notice says *ma secrétaire qui les photocopies*. Read the verb as *photocopie*: *qui* stands for the secretary and *les* for the documents. **The person who receives the papers will also make the copies.**
+**B.** In *ma secrétaire qui les photocopie*, *qui* refers to the secretary and *les* to the documents. **The secretary makes the copies.** The accountant provides the office, not the service.
 
 **C.** He gives the instruction and signs the notice. *Ma secrétaire* shows he’s delegating the task.
 
@@ -2416,16 +2593,20 @@ The director.
 
 ### Reading strategies
 
-**Replace both pronouns.** In the corrected phrase *qui les photocopie*, substitute *la secrétaire* for *qui* and *les documents* for *les*. Who’s doing the work now?
+**Replace both pronouns.** In the phrase *qui les photocopie*, substitute *la secrétaire* for *qui* and *les documents* for *les*. Who’s doing the work now?
 
 **Ask two different questions.** *Qui ?* calls for a person. *Où ?* calls for a place. Which one does *au bureau de la comptable* answer?
 
 ## Test 23 · Q4 — Une consigne dans la chambre d’hôtel
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une consigne dans la chambre d’hôtel](../../../static/study/images/ce/8c164ef3f6f3e2618df9.webp)
+==Prière de n’emporter ni les draps de bain==, ni les objets appartenant au ==bar de la chambre==.
+
+Nous vous remercions de votre compréhension.
+
+==La direction de l’hôtel==
 
 **Question 4.** À qui est destinée cette annonce ?
 
@@ -2456,7 +2637,7 @@ Hotel management
 
 **Answer: A**
 
-**A.** The management asks readers not to take the bath towels or objects from the room’s minibar away with them. Who uses those things and then checks out? **The hotel guests.**
+**A.** *La direction de l’hôtel* signs the notice, so that’s who wrote it. The people being asked to leave the bath towels and minibar items in the room are the ones staying there: **the hotel guests**.
 
 **B.** A note to the cleaning staff might ask for fresh towels. Here the reader is asked to leave the towels in the room when they go.
 
@@ -2486,10 +2667,10 @@ Hotel management
 
 ## Test 23 · Q3 — Des conseils pour la vie quotidienne
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Des conseils pour la vie quotidienne](../../../static/study/images/ce/2a48d85b8b80201cb3bd.webp)
+Consommez ==cinq fruits et légumes par jour==, ==limitez la quantité== de viande rouge, de beurre, de sucre et de sel, et buvez ==au moins huit verres d’eau==.
 
 **Question 3.** Que permet le conseil de « vie pratique » ?
 
@@ -2520,7 +2701,7 @@ Eat five portions of fruit and vegetables a day, limit how much red meat, butter
 
 **B.** An athlete might follow these suggestions, but the actions are eating and drinking. There are no instructions for taking up a sport.
 
-**C.** The text recommends what to eat, what to cut down on and how much water to drink each day. **Those are eating and drinking habits intended to help you stay healthy.**
+**C.** *Cinq fruits et légumes* and *au moins huit verres d’eau* are daily recommendations about food and drink. Together with the advice on what to limit, they describe **habits that help you stay healthy**.
 
 **D.** Fruit and vegetables can be grown in different ways. The text says how much to eat, not where to buy organic produce.
 
@@ -2546,10 +2727,16 @@ Eat five portions of fruit and vegetables a day, limit how much red meat, butter
 
 ## Test 23 · Q2 — La proposition de Jérémy
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![La proposition de Jérémy](../../../static/study/images/ce/a5aaaf137b14ab4e50df.webp)
+Lucas,
+
+Est-ce que tu viens voir avec moi le dernier film de Doillon, lundi à 20 h 00 ?
+
+==La place est à quatre euros seulement== !
+
+Jérémy
 
 **Question 2.** Quelle information est-ce que Jérémy donne dans ce message ?
 
@@ -2612,10 +2799,12 @@ Jérémy
 
 ## Test 23 · Q1 — Les horaires du service des visas
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Les horaires du service des visas](../../../static/study/images/ce/77fb132feaebb9a51cd6.webp)
+SERVICE DES VISAS
+Ouvert ==du lundi au vendredi==
+==De 8 h à 13 h==
 
 **Question 1.** Quand pouvez-vous demander un visa ?
 
@@ -2646,7 +2835,7 @@ From 8 a.m. to 1 p.m.
 
 **A.** Thursday is a working day, but the office closes at 1 p.m., well before evening.
 
-**B.** Tuesday falls between Monday and Friday. A visit at 10 a.m., for example, also falls between 8 a.m. and 1 p.m. **Tuesday morning meets both conditions.**
+**B.** *Du lundi au vendredi* includes Tuesday. *De 8 h à 13 h* includes the morning: you could go at 10 a.m. **Tuesday morning satisfies both the day and the time restrictions.**
 
 **C.** Wednesday is fine, but *l’après-midi* suggests a visit after lunch. By 2 p.m. the office is already closed. Only the short stretch from noon to 1 p.m. could count as part of the afternoon.
 

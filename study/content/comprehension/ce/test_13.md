@@ -61,10 +61,12 @@ In Q26, Q36 and Q38, stop at *comme si*, *et pourtant* or *à mon sens erroné*.
 
 ## Test 13 · Q39 — Les sites français face au surtourisme
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les sites français face au surtourisme](../../../static/study/images/ce/284f248c5d26ac768ea8.webp)
+Le tourisme en France a longtemps été perçu comme ==un filon==, mais il ==pourrait== à l’avenir se transformer en calamité : celle du « surtourisme ». Ce phénomène résulte d’==une mauvaise gestion== de foules sans cesse plus nombreuses qui pourraient bientôt toucher la France, où nombre de sites mythiques sont ==inadaptés== à ==une affluence en forte croissance==, le Louvre et la tour Eiffel, à Paris, en tête.
+
+« L’objectif de 100 millions de touristes par an ==pourrait== bien être atteint, précise un directeur d’agence organisant des séjours en France. Mais, ==en l’absence de tout aménagement== et alors que ==20 % du pays== accueillent ==80 % des touristes==, cela ==pourrait== devenir un danger. »
 
 **Question 39.** Qu’apprend-on au sujet du « surtourisme » ?
 
@@ -126,10 +128,14 @@ Tourism in France was long seen as a gold mine, but in future it could turn into
 
 ## Test 13 · Q38 — Informer et diffuser à l’ère du numérique
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Informer et diffuser à l’ère du numérique](../../../static/study/images/ce/778dd9a17c20bd4e3a93.webp)
+Quand j’ai ouvert ce blog il y a bientôt trois ans, ==je lisais partout== sur Internet que le journalisme professionnel était mort dès lors que chacun pouvait devenir journaliste, au sens de diffuseur d’informations.
+
+Ce point de vue, ==à mon sens erroné==, tend à disparaître. Il disparaît à mesure que ==se dessine== sur Internet ==la différence== entre faits et opinions, ==entre travail professionnel et amateur==, entre capacité à ==aller chercher l’information== et simple possibilité technique de ==la diffuser==.
+
+Tout le monde n’est pas devenu journaliste avec Internet, ==en revanche==, nous sommes de plus en plus nombreux à accéder au statut de membres actifs du système médiatique.
 
 **Question 38.** Quelle est l’opinion de cette personne sur l’évolution du métier de journaliste ?
 
@@ -194,10 +200,14 @@ The Internet hasn’t turned everyone into a journalist. On the other hand, more
 
 ## Test 13 · Q37 — Le retour des sorcières en librairie
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le retour des sorcières en librairie](../../../static/study/images/ce/1d4af7da479ac4826e9b.webp)
+==Jadis== pourchassées pour hérésie ou cantonnées aux seconds rôles dans les contes de fées, les sorcières, ces figures de pouvoir et de liberté, ==reprennent du service==, notamment dans les ==fictions, essais et ouvrages historiques==.
+
+Après le best-seller de Mona Chollet, « Sorcières, la puissance invaincue des femmes », écoulé à plus de 136 000 exemplaires depuis sa sortie, en 2018, les éditeurs ont su ==s’emparer du filon==. Si ce succès est indéniablement lié au féminisme, le déclencheur vient d’abord d’un petit sorcier, Harry Potter. Il a marqué le retour en grâce de la magie, estime Mickael Palvin, directeur marketing d’Albin Michel.
+
+==Pendant des années==, on a cantonné la sorcellerie au rayon ésotérisme. Mais, ==depuis quelques mois==, on assiste à ==sa consécration== dans la littérature que les éditeurs mettent en avant à la rentrée littéraire.
 
 **Question 37.** Qu’explique ce journaliste sur les sorcières dans la littérature ?
 
@@ -262,10 +272,14 @@ For years, witchcraft was confined to the esoteric section of bookshops. But in 
 
 ## Test 13 · Q36 — Une pause pour dormir au travail ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une pause pour dormir au travail ?](../../../static/study/images/ce/5d85d1d053ac413cf0c2.webp)
+Les chutes d’attention et le relâchement musculaire signalent un besoin des plus naturels : dormir. Interrompre sa journée pour ==ce moment réparateur==, c’est compenser les nuits trop courtes et éviter que ce manque de sommeil ne grignote la santé physique et mentale.
+
+Mais pourquoi ce remède ancestral est-il à ce point sous-estimé ? En fait, la sieste n’est ==pas tant incomprise que redoutée==. En effet, travailler exige de répondre à des impératifs extérieurs parfois au détriment des besoins intérieurs ou physiologiques et faire la sieste devient ==une transgression==.
+
+Rituel de l’été, le petit somme ==reste inacceptable au travail== où le maître mot est ==la productivité et pourtant==, en aidant à rétablir l’équilibre physique, ne pourrait-il pas ==y contribuer== ?
 
 **Question 36.** Que suggère l’auteur au sujet de la sieste ?
 
@@ -329,10 +343,12 @@ A summer ritual, a short nap is still unacceptable at work, where productivity i
 
 ## Test 13 · Q35 — Parler de l’environnement à l’école
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Parler de l’environnement à l’école](../../../static/study/images/ce/b76effe862cbfc7521ed.webp)
+La question environnementale est au cœur des débats contemporains ; elle doit donc, à ce titre, trouver dans l’école un écho à la mesure de son importance. Il faut toutefois ==adapter la question== à l’espace scolaire.
+
+==La première condition== pour un transfert réussi, utile et pédagogique, est ==d’ordre terminologique== : il faudrait ==reformuler la problématique dans des mots ordinaires==. Pourquoi, en effet, ne pas parler directement de l’environnement et du rapport que les hommes entretiennent avec lui, de la variété précieuse des êtres vivants qui le composent, de sa protection en vue de sa conservation ? Nous nous placerions ainsi dans un registre linguistique ==moins abstrait== que celui de ==la transition écologique== par exemple.
 
 **Question 35.** D’après l’auteur, que faut-il faire pour sensibiliser les élèves aux questions environnementales ?
 
@@ -394,10 +410,15 @@ The first requirement for bringing it into schools in a useful, effective and ed
 
 ## Test 13 · Q34 — La souffrance familiale sur scène
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La souffrance familiale sur scène](../../../static/study/images/ce/8c9157c24920a8aaf209.webp)
+Théâtre
+Joël Pommerat nous offre un très court spectacle dont à la fois la pureté formelle et le sens nous ont conquis. Le matériau en est constitué par une série de rencontres, auxquelles lui-même et son équipe assistèrent, entre des travailleurs sociaux et des femmes d’origine simple, vivant en cité, et en proie à des problèmes familiaux.
+
+De ces confidences relatives aux tensions qu’elles connaissent dans leurs rapports, soit avec leurs parents, soit avec leurs enfants, Pommerat a tiré une suite de brèves séquences qui composent une tragédie intense de la souffrance familiale, et particulièrement de la souffrance de la femme.
+
+Son regard sur la détresse humaine est d’une bienveillance et d’une tendresse infinies. Il ne nous livre ==aucun message moral== et ==à peine un message social== ; ==il fait simplement appel à notre sensibilité==.
 
 **Question 34.** Dans quel objectif Joël Pommerat a-t-il créé son spectacle ?
 
@@ -460,10 +481,14 @@ His view of human distress is infinitely kind and tender. He does not offer a mo
 
 ## Test 13 · Q33 — Les microagressions sur les campus
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les microagressions sur les campus](../../../static/study/images/ce/fc50faebf3d4b9d0af01.webp)
+Un nouveau mot se banalise sur les campus américains : « microagression ». Qualifiant les blessures subtiles qui affectent les individus exposés à une forme de dévalorisation ==par le langage==, il alimente le débat sur ==la liberté d’expression==.
+
+Forgé dans les années 1970, le terme a été développé à partir de 2007 par Derald Wing Sue qui le définit ainsi : des insultes ou attitudes intentionnelles ou non qui communiquent des messages hostiles ou méprisants ==envers des personnes== sur la seule base de leur appartenance à ==un groupe marginalisé==.
+
+Des universités ont mis en place des mécanismes de ==prévention== et de dénonciation de ces microagressions ==mais certains redoutent== que l’excès de précaution ne vienne ==tuer le débat d’idées==.
 
 **Question 33.** Qu’apprend-on sur les microagressions ?
 
@@ -527,10 +552,14 @@ Some universities have set up ways to prevent and report these microaggressions,
 
 ## Test 13 · Q32 — Les technologies vertes et l’effet rebond
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les technologies vertes et l’effet rebond](../../../static/study/images/ce/a84dc48d75cddfa2d796.webp)
+Selon plusieurs scientifiques, les nouvelles solutions « écologiques », comme la voiture électrique, tendent en fait à accroître l’activité économique et ne pourront pas préserver notre modèle de développement.
+
+Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, le problème des technologies ==dites « vertes== » est principalement dû à ==l’effet rebond==, ==c’est-à-dire l’augmentation de l’activité globale== qu’entraîne toute découverte ou amélioration technologique.
+
+Ainsi, une véritable approche écologique devrait obligatoirement comporter ==une part de sobriété==, grâce à laquelle le progrès technique servirait ==une réduction de la consommation==.
 
 **Question 32.** Que pense l’auteur des nouvelles solutions écologiques ?
 
@@ -595,12 +624,14 @@ A genuinely green approach would therefore have to include some restraint in how
 
 ## Test 13 · Q31 — L’art urbain face au temps
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’art urbain face au temps](../../../static/study/images/ce/d9ac313822dfb1dd511f.webp)
+Lors des premiers pas de l’art urbain (connu aussi sous le nom de street art), il y a plus cinquante ans, personne ne portait vraiment intérêt à cette expression artistique ==éphémère==. Les tags étaient ==destinés à disparaître== mais avec le temps, cela a changé : ==désormais== on va jusqu’à découper les murs pour les vendre aux enchères et ==en garder une trace== car ==la conservation== des œuvres d’art urbain dans l’espace public pose de sérieux défis.
 
-**Question 31.** Qu’explique l’auteur à propos des oeuvres d’art urbain ?
+Il faut ==les protéger== des agressions du temps, de la température, des dégradations humaines. On peut mettre ==une protection en plexiglas==, mais un jour le mur finira aussi peut-être par tomber.
+
+**Question 31.** Qu’explique l’auteur à propos des œuvres d’art urbain ?
 
 </details>
 
@@ -660,10 +691,14 @@ The works need protection from the ravages of time, temperature and damage cause
 
 ## Test 13 · Q30 — La marche et la nage selon Marcel Mauss
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La marche et la nage selon Marcel Mauss](../../../static/study/images/ce/8ab0654fb12f8fe95148.webp)
+Selon la conception de Descartes, le corps est perçu comme séparé de l’esprit à éduquer. Cette idée selon laquelle le corps ==ne serait que naturel et biologique== a été déconstruite par le sociologue Marcel Mauss en 1934.
+
+Dans ses travaux, il montre que le corps est le résultat d’==une construction sociale==, un matériau dans lequel s’impriment ==les marques d’une culture== donnée dans une société donnée.
+
+Il n’existerait pas de manière « naturelle » de se développer, de bouger, de se comporter pour le corps humain. La marche ou la nage, qui paraissent ordinaires ou ==allant de soi==, sont ==en réalité le reflet d’une éducation== qui institue les manières dont les êtres humains ==apprennent== à se servir de leur corps.
 
 **Question 30.** Qu’ont montré les travaux de Marcel Mauss sur la façon de se mouvoir ?
 
@@ -690,7 +725,7 @@ On this view, there is no “natural” way for the human body to develop, move 
 | A | Elle représenterait l’influence de l’inconscient. | It would reflect the influence of the unconscious. |
 | B | Elle résulterait de l’observation de normes. | It would result from observing norms. |
 | C | Elle serait issue du patrimoine génétique. | It would come from our genetic inheritance. |
-| D | Elle résulterait la part de l’acquis dû au groupe. | It would reflect what we learn from the group we belong to. |
+| D | Elle résulterait de l’acquis dû au groupe. | It would reflect what we learn from the group we belong to. |
 
 **Answer: D**
 
@@ -700,7 +735,7 @@ On this view, there is no “natural” way for the human body to develop, move 
 
 **C.** The purely biological explanation is the idea Mauss challenges. The examples illustrate what people learn, not what they inherit genetically.
 
-**D.** The French in D is incomplete. Read *l’acquis* as “what is learned” and *dû au groupe* as “coming from the group.” Together they match *construction sociale* and *le reflet d’une éducation*: **the way we move bears the imprint of what our community teaches us.**
+**D.** Read *l’acquis* as “what is learned” and *dû au groupe* as “coming from the group.” Together they match *construction sociale* and *le reflet d’une éducation*: **the way we move bears the imprint of what our community teaches us.**
 
 </details>
 
@@ -727,10 +762,14 @@ On this view, there is no “natural” way for the human body to develop, move 
 
 ## Test 13 · Q29 — L’individualisme selon François de Singly
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’individualisme selon François de Singly](../../../static/study/images/ce/f8832e5ceb4e3f6d8c59.webp)
+L’individualisme a souvent ==mauvaise presse== dans les discours actuels. On a tendance à lui imputer tous les maux de nos sociétés : égoïsme, compétition, exclusion, communautarisme, voire déliquescence morale… ==Erreur==, explique le sociologue François de Singly dans un petit essai percutant. On assimile l’individualisme à ces réactions adolescentes du type « j’ai bien le droit de faire ce que je veux », alors qu’il est ==tout le contraire==.
+
+==Fruit d’une pensée élaborée depuis la Renaissance==, l’individualisme est ==un projet de société== dans lequel chacun devrait trouver les meilleures conditions de ==son épanouissement==.
+
+D’après scienceshumaines.com
 
 **Question 29.** Qu’explique François de Singly à propos de l’individualisme ?
 
@@ -794,10 +833,14 @@ Adapted from scienceshumaines.com
 
 ## Test 13 · Q28 — Le budget participatif de Paris
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le budget participatif de Paris](../../../static/study/images/ce/c8dd6235feaa36937bc4.webp)
+La mairie de Paris appelle les Parisiens à ==prendre part au budget participatif==. 5 % du budget de la Ville est ainsi dédié à la réalisation de vœux ==émanant directement des habitants==.
+
+D’abord, ces derniers font des propositions d’aménagements ou d’événements. Ensuite, les projets sont ==soumis au vote== via Internet. Ceux qui obtiendront ==le plus de suffrages seront inscrits au budget== de la Ville et ==verront le jour== dans les mois suivants.
+
+L’objectif de cette initiative est d’assurer plus de transparence dans la gestion des finances et de valoriser l’expertise et la créativité des Parisiens concernant leur environnement immédiat.
 
 **Question 28.** Grâce à cette initiative, que peuvent faire les Parisiens ?
 
@@ -861,10 +904,14 @@ The aim is to make the management of public finances more transparent and recogn
 
 ## Test 13 · Q27 — Aix-en-Provence au fil des rues
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Aix-en-Provence au fil des rues](../../../static/study/images/ce/1802ab3dd7c8f1cb9352.webp)
+Avec une histoire de plus de deux millénaires et une économie prospère, Aix-en-Provence ==rompt avec l’image== de ==cité endormie== que donne son labyrinthe de ruelles colorées. ==L’activité des commerçants==, galeristes, aubergistes et autres passants offre un rythme singulier aux journées provençales, démontrant ==l’énergie créative== de sa population cosmopolite.
+
+En plus d’un patrimoine important, la ville accueille l’élite de la danse contemporaine, ==70 000 étudiants== fréquentent les trois universités de la ville et des centaines d’entreprises occupent le pôle d’activité.
+
+==Ce dynamisme== n’a rien à envier à Marseille, située à quelques kilomètres, et promet des heures heureuses à Aix.
 
 **Question 27.** Selon ce texte, quelle est la particularité d’Aix-en-Provence ?
 
@@ -895,7 +942,7 @@ In terms of vitality, Aix can hold its own against Marseille, just a few kilomet
 
 **Answer: A**
 
-**A.** From busy traders in the streets to thousands of students and hundreds of companies, each example adds activity. **The town looks sleepy but is full of life.**
+**A.** *Rompt avec l’image* tells you the old picture of a *cité endormie*, a sleepy town, is about to be challenged. Busy shops, creative businesses and 70,000 students show **how lively the town really is**.
 
 **B.** A long history and a rich heritage are mentioned. The examples that follow concern present-day work, study and contemporary dance, not customs passed down.
 
@@ -927,10 +974,12 @@ In terms of vitality, Aix can hold its own against Marseille, just a few kilomet
 
 ## Test 13 · Q26 — Pourquoi tant de nouvelles versions au cinéma ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Pourquoi tant de nouvelles versions au cinéma ?](../../../static/study/images/ce/2358375d310ed1c40bbf.webp)
+Ces dernières années, les nouvelles versions de films à succès se sont multipliées et ce mouvement ne semble pas près de s’arrêter, ==comme si== l’industrie cinématographique ==ne parvenait plus à inventer== de nouvelles histoires, de nouveaux concepts qui pourraient éveiller la curiosité d’un large public.
+
+==Pourtant==, de nouvelles idées, de nouvelles sensibilités, il y en aura toujours, encore faut-il qu’elles trouvent ==un relais financier== pour voir le jour. Et l’industrie cinématographique ==hésite à investir== dans du « neuf », alors elle se tourne vers ==les valeurs sûres== des succès passés.
 
 **Question 26.** Quelle constatation ce journaliste fait-il sur le cinéma contemporain ?
 
@@ -954,7 +1003,7 @@ Yet there will always be new ideas and fresh perspectives. The catch is that the
 | --- | --- | --- |
 | A | Les producteurs évitent de prendre des risques. | Producers avoid taking risks. |
 | B | Les réalisateurs sont à la recherche d’idées neuves. | Directors are looking for fresh ideas. |
-| C | Les scénaristes fait preuve d’une imagination limitée. | Screenwriters show limited imagination. |
+| C | Les scénaristes font preuve d’une imagination limitée. | Screenwriters show limited imagination. |
 | D | Les spectateurs privilégient les créations classiques. | Audiences favour classic works. |
 
 **Answer: A**
@@ -991,10 +1040,12 @@ Yet there will always be new ideas and fresh perspectives. The catch is that the
 
 ## Test 13 · Q25 — Quelle file choisir à la caisse ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quelle file choisir à la caisse ?](../../../static/study/images/ce/5e09a392ae78999f1b3e.webp)
+Dans une société qui ne tolère plus l’attente, est-il possible d’éviter la frustration lorsqu’on patiente à la caisse d’un supermarché ? ==La question préoccupe== les grandes chaînes commerciales. Il existe ==plusieurs systèmes== pour optimiser l’organisation des files d’attente et, ==pour les départager==, il faut faire appel à la stratégie.
+
+Si ==une seule file très longue== peut être décourageante, proposer plusieurs files plus courtes présente ==un autre inconvénient== : celui de ==devoir en choisir une==. Or, se trouver en situation de devoir faire un choix peut générer de l’incertitude, du stress et de la colère.
 
 **Question 25.** Qu’apprend-on sur les files d’attente ?
 
@@ -1055,10 +1106,14 @@ While a single very long queue can be discouraging, offering several shorter lin
 
 ## Test 13 · Q24 — Qui a accès aux études supérieures ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Qui a accès aux études supérieures ?](../../../static/study/images/ce/58c81c55e970a97663be.webp)
+En France, ce sont majoritairement les enfants des ==classes sociales favorisées== qui accèdent aux études supérieures, quand ceux des classes moyennes et modestes en sont ==largement écartés==, diminuant ainsi leurs chances d’accès aux postes à responsabilités et aux salaires qui en découlent.
+
+Si l’école ne peut être tenue pour responsable de cette situation, il n’en demeure pas moins qu’elle ne permet pas aux élèves des classes modestes de ==compenser== les faiblesses de l’environnement social et familial dont on connaît l’impact majeur sur la réussite scolaire.
+
+==C’est pourquoi== nous devons examiner comment l’école peut être sa propre ressource afin de garantir ==une démocratisation de la réussite scolaire==, aujourd’hui ==réservée de fait à quelques-uns==.
 
 **Question 24.** Selon l’auteur, que devrait faire l’école ?
 
@@ -1122,10 +1177,16 @@ That is why we must look at how schools can draw on their own resources to put a
 
 ## Test 13 · Q23 — Un poste à l’Alliance française de Bordeaux
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un poste à l’Alliance française de Bordeaux](../../../static/study/images/ce/aae4b2913e70ba177dc7.webp)
+L’alliance française de Bordeaux recherche : un(e) professeur(e) de français langue étrangère.
+
+Vous assurerez les cours de français pour tous niveaux. Le public se compose d’élèves de tous âges. Les cours ont lieu de 15 h 00 à 21 h 00 (du lundi au jeudi). ==Matinées et vendredis libres==. Possibilités d’heures supplémentaires en cours particuliers.
+
+Rémunération : à débattre, ==en fonction de l’expérience==.
+
+==Profil== : ==titulaire d’un diplôme== d’enseignement de français langue étrangère, dynamique et motivé(e). Capacité à ==travailler en équipe==. Une expérience auprès d’enfants ==serait un plus==.
 
 **Question 23.** Quelles sont les conditions d’embauche ?
 
@@ -1190,10 +1251,12 @@ Profile: you hold a qualification in teaching French as a foreign language, and 
 
 ## Test 13 · Q22 — Un an dans une base martienne à Hawaï
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un an dans une base martienne à Hawaï](../../../static/study/images/ce/b607c27853aef24a0ef5.webp)
+Avec la technologie actuelle, il faut six à neuf mois pour un vol de la Terre à Mars. Pour connaître les effets de ==l’isolement spatial de longue durée==, six volontaires ==ont joué les astronautes== dans ==un dôme de 90 m2== installé ==sur un volcan à Hawaï== et qui ==faisait office de base martienne==.
+
+Ils en sont ressortis dimanche, épuisés mais heureux de respirer l’air frais et de converser avec d’autres humains. Pendant un an, ils sont restés ensemble ==en milieu fermé== (avec quelques rares sorties en combinaison spatiale), ont mangé une nourriture déshydratée et effectué des expériences pour améliorer les systèmes autonomes.
 
 **Question 22.** À quoi ont participé ces six personnes ?
 
@@ -1254,10 +1317,12 @@ They came out on Sunday, exhausted but happy to breathe fresh air and talk to ot
 
 ## Test 13 · Q21 — Grandir avec le héros d’un manga
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Grandir avec le héros d’un manga](../../../static/study/images/ce/745dd85ebad74a077595.webp)
+Si des animés japonais étaient diffusés avant Dragon Ball, c’est cette saga qui a popularisé le manga en France. Le personnage principal, Goku, est ==d’abord un enfant== simplet et très joyeux. ==Avec l’âge== et l’expérience, ==il mûrit== et assume les responsabilités liées au développement de ses supers pouvoirs.
+
+Cette évolution du protagoniste, ==parallèle à celle de ses lecteurs==, leur a permis de ==s’identifier à lui==. Ce procédé narratif, qui consiste à faire grandir le personnage au fil du temps, était sans précédent et surtout en opposition claire avec les comics américains dont les personnages ==ne vieillissent jamais==.
 
 **Question 21.** D’après cet article, qu’est-ce qui explique le succès de ce manga ?
 
@@ -1319,10 +1384,14 @@ The hero’s development alongside that of his readers allowed them to identify 
 
 ## Test 13 · Q20 — Garder l’esprit actif après la soixantaine
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Garder l’esprit actif après la soixantaine](../../../static/study/images/ce/2191c4a6e3a6d14306b4.webp)
+Ralentissement du traitement de l’information, baisse de l’attention et de notre ==mémorisation à court terme==…
+
+Avec l’âge, le vieillissement du cerveau semble inévitable. Pourtant, ==notre santé cognitive== dépend aussi de ==notre mode de vie==.
+
+Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement ==en sollicitant nos fonctions mentales== par ==un apprentissage permanent==. Pour cela, il est essentiel de garder une vie sociale riche d’interactions avec les autres et également de cultiver des activités, associatives ou sportives, par exemple.
 
 **Question 20.** Quel est l’objectif des conseils donnés dans cet article ?
 
@@ -1385,10 +1454,14 @@ That’s why it’s vital after sixty to stay active, physically by exercising r
 
 ## Test 13 · Q19 — Partir par choix ou par obligation
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Partir par choix ou par obligation](../../../static/study/images/ce/afa694848281e1046ddf.webp)
+Que pensent les Français de la mobilité territoriale ?
+
+Si la mobilité n’est ==ni bonne, ni mauvaise en soi==, elle peut être perçue de manière radicalement différente en fonction des circonstances dans lesquelles elle se réalise et surtout du fait ==d’être choisie ou non==.
+
+Des mobilités personnelles, professionnelles et spatiales, ==voulues et recherchées==, peuvent être ==un facteur d’épanouissement== individuel et professionnel pour certains groupes favorisés, alors qu’elles peuvent être ==un facteur de précarité== pour les groupes défavorisés, notamment ==si elles sont subies==.
 
 **Question 19.** Quand une mobilité territoriale est-elle bien vécue ?
 
@@ -1452,10 +1525,12 @@ Changes in personal life, work or location that people want and actively seek ca
 
 ## Test 13 · Q18 — En voiture d’un pays à l’autre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![En voiture d’un pays à l’autre](../../../static/study/images/ce/75da46a90f6b6c53828d.webp)
+Parcourir les routes d’Europe l’été, beaucoup de touristes le font ==sans forcément connaître les règles en vigueur== dans chacun des pays. ==Ce qu’il faut savoir==, c’est qu’il existe ==des différences== qui peuvent être notables selon les législations.
+
+==Alors que== la vitesse maximale sur autoroute est de 130 km/h en France, elle n’est que de 120 km/h en Belgique, en Espagne ou au Portugal. Quant au taux d’alcoolémie toléré, ==il varie== de 0,8 g/l en Irlande à zéro en République tchèque.
 
 **Question 18.** Que fait l’auteur de cet article ?
 
@@ -1516,10 +1591,12 @@ While the motorway speed limit is 130 km/h in France, it’s only 120 km/h in Be
 
 ## Test 13 · Q17 — Pourquoi parler tout seul ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Pourquoi parler tout seul ?](../../../static/study/images/ce/227d300a25ea82f39bdd.webp)
+Il nous est tous arrivé de parler à voix haute ==alors que nous sommes seuls==. Mais pourquoi nous mettons-nous à nous exprimer ainsi et ne nous contentons-nous pas de penser silencieusement dans notre tête ?
+
+À l’oral, tout ne peut pas être dit ==en même temps==, contrairement à ce qui se passe dans la tête, où les pensées viennent ==simultanément== et peuvent s’exclure les unes les autres. À l’oral, il faut ==choisir les mots==, énoncer les choses ==dans l’ordre==, les mettre à plat ==pour organiser notre réflexion==, comme l’explique le psychologue Sébastien Dupont.
 
 **Question 17.** D’après ce psychologue, pourquoi se parle-t-on à voix haute ?
 
@@ -1579,10 +1656,12 @@ When we speak, we can’t say everything at once, unlike what happens in our hea
 
 ## Test 13 · Q16 — Une nuit dans les arbres
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une nuit dans les arbres](../../../static/study/images/ce/b49e9582360dae70ebbe.webp)
+Vous souhaitez vivre une expérience qui sort de l’ordinaire ? ==Réservez une nuit== dans l’une de ==nos maisons dans les arbres== !
+
+==Intérieur confortable==, ==sensation d’aventure==, ==réveil aux bruits de la nature==, tout est prévu pour un séjour inoubliable !
 
 **Question 16.** Qu’est-ce que cette annonce propose ?
 
@@ -1643,10 +1722,24 @@ A comfortable interior, a sense of adventure, waking up to the sounds of nature:
 
 ## Test 13 · Q15 — Les courses sur monmagasin.com
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Les courses sur monmagasin.com](../../../static/study/images/ce/df1c047947cc4a27c985.webp)
+FAITES VOS COURSES SUR MONMAGASIN.COM ET ==GAGNEZ DU TEMPS POUR VOS LOISIRS==.
+
+MODE D’EMPLOI :
+
+Connectez-vous sur www.monmagasin.com
+
+Faites votre choix parmi les 5 000 références proposées sur le site du magasin.
+
+==Réglez votre commande en ligne== et cumulez des points sur tous vos achats.
+
+CHOISISSEZ VOTRE MODE DE RETRAIT :
+
+– ==Livraison à domicile== le lendemain (frais de livraison offerts avec la carte fidélité).
+
+– Retrait en magasin (==choisissez votre horaire== sur les plannings proposés et récupérez vos courses en toute simplicité).
 
 **Question 15.** Quel est l’intérêt de ce service ?
 
@@ -1719,10 +1812,14 @@ Choose how to get your order:
 
 ## Test 13 · Q14 — Pendant les vacances à la piscine de Talence
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Pendant les vacances à la piscine de Talence](../../../static/study/images/ce/6eaf1c2ea21a14c68467.webp)
+==PENDANT TOUTES LES VACANCES==, VOTRE PISCINE ==RESTE OUVERTE==.
+
+RETROUVEZ-VOUS EN FAMILLE À LA PISCINE DE TALENCE. ==POUR DIX ENTRÉES ACHETÉES==, ==UN BONNET DE BAIN EST OFFERT==.
+
+==PENSEZ À APPORTER== VOTRE MAILLOT DE BAIN ET VOTRE SERVIETTE.
 
 **Question 14.** Qu’est-ce qui est annoncé ?
 
@@ -1785,10 +1882,11 @@ Remember to bring your swimsuit and towel.
 
 ## Test 13 · Q13 — Deux langues dans le cerveau
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Deux langues dans le cerveau](../../../static/study/images/ce/e1ae5f275bfac421433e.webp)
+Connaitre deux langues présente des avantages !
+La gymnastique mentale du passage d’une langue à une autre est aussi une gymnastique des émotions et du comportement : quand on change de langue, on change de culture. Quand le bilingue utilise une langue, ==la deuxième est aussi activée== dans le cerveau, comme pour une traduction. Cette activité mentale est ==bénéfique== pour le cerveau : elle ==aide à lutter contre certaines maladies==.
 
 **Question 13.** Selon cet article, qu’apporte la pratique de deux langues ?
 
@@ -1845,10 +1943,14 @@ Switching from one language to another gives us a mental workout. It also puts o
 
 ## Test 13 · Q12 — Une carte cadeau de 50 euros
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Une carte cadeau de 50 euros](../../../static/study/images/ce/84c6b19e12c274f5558d.webp)
+FÉLICITATIONS !
+
+==Vous avez gagné== Une carte cadeau de 50 €. ==Vous pouvez l’utiliser pour acheter== tous nos produits de beauté.
+
+==Attention==, ==vous ne pouvez pas== l’échanger contre de l’argent ou ==la donner== à une autre personne. ==Si vous la perdez==, vous n’êtes pas remboursé.
 
 **Question 12.** Qu’est-ce qu’on peut faire avec cette carte ?
 
@@ -1910,10 +2012,14 @@ Please note that you can’t exchange it for cash or give it to someone else. If
 
 ## Test 13 · Q11 — À midi avec les voisins
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![À midi avec les voisins](../../../static/study/images/ce/577816e7c06b42c70edd.webp)
+Dimanche 21 mai, Venez faire connaissance avec ==Les HABITANTS DU QUARTIER== !!
+
+L’association « Immeubles en fête » vous donne rendez-vous ==vers midi==. ==Apportez un plat== et ==une boisson== et ==partageons-les ensemble== !
+
+Animation : tennis de table à ==15 h==, place de la Victoire
 
 **Question 11.** Qu’est-ce que l’association « Immeubles en fête » propose ?
 
@@ -1976,10 +2082,14 @@ Activity: table tennis at 3 p.m. in Place de la Victoire.
 
 ## Test 13 · Q10 — Dix kilomètres au parc de Vincennes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Dix kilomètres au parc de Vincennes](../../../static/study/images/ce/b220b07d8a5b40c9e1d4.webp)
+SAMEDI 29 JUIN, ==VENEZ COURIR 10 KM POUR AIDER L’ASSOCIATION== « TOUS ENSEMBLE POUR LA PAIX ».
+
+==RENDEZ-VOUS À 10 H==, AU PARC DE VINCENNES
+
+AMBIANCE SYMPATHIQUE ET ==REPAS OFFERT POUR LES SPORTIFS==, VENEZ NOMBREUX !
 
 **Question 10.** Qu’est-ce que cette annonce propose ?
 
@@ -2041,10 +2151,20 @@ A friendly atmosphere and a free meal for participants. We hope lots of you will
 
 ## Test 13 · Q9 — Des nouvelles de l’île d’Arz
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Des nouvelles de l’île d’Arz](../../../static/study/images/ce/84651f74d517303ec929.webp)
+==Chère Mamie==,
+
+==Cet été==, ==j’ai pris le bateau== pour l’ile d’Arz, ==en Bretagne==.
+
+==J’y ai fait du camping==, j’ai profité des belles plages et j’ai mangé des crêpes bretonnes délicieuses !
+
+==J’ai rencontré== Benjamin et ses copains. ==Nous avons fait du vélo== ensemble, c’était super !
+
+Je t’embrasse !
+
+Laura
 
 **Question 9.** Pourquoi est-ce que Laura écrit ?
 
@@ -2113,10 +2233,12 @@ Laura
 
 ## Test 13 · Q8 — Autonomie et aide au quotidien
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Autonomie et aide au quotidien](../../../static/study/images/ce/b20b5e7fa0c4589c4a1b.webp)
+Ne dites plus dépendance, dites autonomie
+
+==Les mots changent==, ==le problème demeure==. Ce problème est celui d’une population qui vit de plus en plus longtemps, grâce aux progrès de la médecine ==mais== dont les dernières années ==nécessitent très souvent une assistance à domicile== ou un hébergement ==en maison de retraite médicalisée==.
 
 **Question 8.** Selon ce texte, quelle difficulté rencontrent les personnes âgées ?
 
@@ -2177,10 +2299,12 @@ The words change, but the problem remains. It’s the problem of a population th
 
 ## Test 13 · Q7 — La robe de Martine
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![La robe de Martine](../../../static/study/images/ce/783fcfda8ef6b096b99e.webp)
+Martine
+
+Je ne connaissais pas www.lamode.com mais ==sur un forum==, j’ai lu ==des avis positifs==. Alors, ==je suis allée sur le site== et j’ai trouvé une jolie robe pas chère du tout. ==Je l’ai commandée== et ==je la portais== 5 jours après. Je suis ravie !
 
 **Question 7.** Qu’explique cette personne ?
 
@@ -2237,10 +2361,12 @@ I didn’t know www.lamode.com, but I read positive reviews on a forum. So I wen
 
 ## Test 13 · Q6 — Les Galeries Lafayette et le Louvre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les Galeries Lafayette et le Louvre](../../../static/study/images/ce/3c25f1ecde814208603a.webp)
+LE SAVIEZ-VOUS ?
+
+Les Galeries Lafayette sont aujourd’hui ==le site le plus visité à Paris après le musée du Louvre== ! ==Vous pouvez y trouver== des vêtements à la mode, des objets pour la maison ou encore ==des articles de cuisine==.
 
 **Question 6.** Qu’est-ce qu’on apprend sur ce grand magasin ?
 
@@ -2300,10 +2426,11 @@ Today, Galeries Lafayette is the most visited place in Paris after the Louvre Mu
 
 ## Test 13 · Q5 — Les silences du Général
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Les silences du Général](../../../static/study/images/ce/a909d0964a69a9012d5d.webp)
+Les silences du Général
+Découvrez les secrets de la vie du général de Gaulle sur Politike, ==la chaîne== de la vie politique française, ==vendredi à 20 h==. Un documentaire étonnant, suivi de ==la diffusion du film== L’Armée des ombres réalisé par Jean-Pierre Melville.
 
 **Question 5.** Quel média va donner des informations sur le général de Gaulle ?
 
@@ -2360,10 +2487,16 @@ Discover the secrets of General de Gaulle’s life on Politike, the channel cove
 
 ## Test 13 · Q4 — En route pour l’école
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![En route pour l’école](../../../static/study/images/ce/b603e90156cad7d60b13.webp)
+ASSOCIATION En route pour l’école
+
+Pour 92 euros, aidez des enfants à aller à l’école !
+
+Pour beaucoup d’entre eux ==le collège est très loin== : ils se lèvent très tôt et rentrent tard. ==Avec une bicyclette==, ils pourraient ==y aller== plus facilement.
+
+==Faites un don== à notre association ==pour leur offrir une bicyclette== !
 
 **Question 4.** Qu’est-ce que cette association voudrait faire ?
 
@@ -2426,10 +2559,16 @@ Make a donation to our association so we can give them a bicycle!
 
 ## Test 13 · Q3 — Deux garçons et un cadeau impossible
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Deux garçons et un cadeau impossible](../../../static/study/images/ce/ff702adcd82f77b72957.webp)
+==Production franco-canadienne==. ==Comédie==.
+
+==Durée== : ==1 h 56 min==.
+
+Année de production : 2004. ==Sortie== : mercredi 6 juillet. Public : ==à partir de 8 ans==.
+
+==Résumé== : Que peut-on offrir à un ami qui a tout ? Rien ! C’est l’histoire d’une amitié extraordinaire entre deux garçons : l’un, très pauvre, et l’autre, très riche. Une amitié racontée avec tendresse, humour, et un brin de philosophie.
 
 **Question 3.** Que décrit-on dans ce document ?
 
@@ -2493,10 +2632,10 @@ Summary: What can you give a friend who has everything? Nothing! This is the sto
 
 ## Test 13 · Q2 — Les sculptures de César au Centre Pompidou
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Les sculptures de César au Centre Pompidou](../../../static/study/images/ce/c322a0c81b22870a548f.webp)
+L’exposition des sculptures de César ==s’est terminée hier==. ==Pour la première fois==, les visiteurs ==ont pu voir une centaine d’œuvres== de l’artiste, exposées ==pendant 3 semaines== dans un large espace, au dernier étage du Centre Pompidou.
 
 **Question 2.** Qu’est-ce qu’on apprend sur cette exposition ?
 
@@ -2527,7 +2666,7 @@ The exhibition of César’s sculptures ended yesterday. For the first time, vis
 
 **B.** The report identifies its location on the top floor. It gives no next venue or tour dates.
 
-**C.** *S’est terminée* means “ended” and *hier* places that ending before today. **The three-week exhibition is already over.**
+**C.** *S’est terminée hier* means “ended yesterday.” The three weeks tell you how long it ran, but *hier* tells you **the exhibition is already over**.
 
 **D.** *Ont pu voir* means visitors were able to see the sculptures. Being able to enter doesn’t mean they entered free of charge.
 
@@ -2553,10 +2692,16 @@ The exhibition of César’s sculptures ended yesterday. For the first time, vis
 
 ## Test 13 · Q1 — Le rendez-vous de Madame Grange
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le rendez-vous de Madame Grange](../../../static/study/images/ce/d26d4e525bfe01696c27.webp)
+Bonjour Madame Grange,
+
+==Je vous confirme== notre rendez-vous de demain. Je viendrai ==vous chercher à l’aéroport==. Nous irons ==ensuite== manger au restaurant. ==Enfin==, nous rencontrerons les responsables de l’entreprise ==à 14 h pour signer le contrat==.
+
+À demain,
+
+Madame Dire
 
 **Question 1.** Pourquoi est-ce que Madame Dire écrit à Madame Grange ?
 
@@ -2593,7 +2738,7 @@ Ms. Dire
 
 **B.** The only item named for the business meeting is a contract to sign. There’s no product description or demonstration.
 
-**C.** The pickup, meal and 2 p.m. signing are all activities the two women will share. **Ms. Dire is setting out tomorrow’s work schedule.**
+**C.** *Ensuite* and *enfin* put the airport pickup, meal and meeting in order. *À 14 h pour signer le contrat* gives the time and purpose of the business appointment. **Ms Dire is organizing their working day.**
 
 **D.** The airport is only where the women meet. The note starts with the pickup, not with arrangements for flights or travel to the airport.
 

@@ -19,13 +19,13 @@ Try explaining Q29, Q32 and Q35 to a friend. How can a report be dramatic but sa
 | --- | --- | --- |
 | 39 · Where a dictionary can lead | *je bute sur un mot*, *ouvrent de nouveaux horizons à ma curiosité*, *en me renvoyant souvent à d’autres ouvrages*, *la notice d’un produit pharmaceutique* | Once Jean-Claude has found the answer to his first question, where might the dictionary send him next? |
 | 38 · Who pays when everyone rides free? | *Trop onéreuse*, *la gratuité pour tous*, *prive de ressources*, *la clientèle augmente*, *les recettes fiscales des collectivités diminuent*, *tarification spéciale* | Imagine the transport operator’s budget. What happens to fare income, passenger numbers and local tax revenue? Would a special fare for some riders have the same effect as free travel for all? |
-| 37 · Annie Ernaux’s letter | *une mort*, *toujours cachée*, *se libérer d’un vieux* | What did the family keep from Ernaux? Separate what writing does for her from what the publisher hopes to achieve. |
+| 37 · Annie Ernaux’s letter | *une mort*, *toujours cachée*, *se libérer d’un vieux tourment* | What did the family keep from Ernaux? Separate what writing does for her from what the publisher hopes to achieve. |
 | 36 · An album for attentive music lovers | *ceux qui ont le temps*, *Il faut se retrancher*, *en saisir la saveur*, *un son soigné et de l’émotion*, *une élégance* | What kind of listening does the reviewer recommend? Distinguish enjoying the album’s subtleties from simply buying every release by a favourite singer. |
 | 35 · Today’s paper at the newsstand | *le « jour »*, *Un quotidien papier*, *ne peut pas rivaliser avec la vitesse*, *au moment où il est en kiosques*, *le journal de la veille*, *ce qu’ils savent déjà* | Imagine hearing a story on the radio before buying the paper. Even if the report in print is excellent, why might you be disappointed with your purchase? |
 | 34 · Architects imagine a future Paris | *parfois utopique, parfois réaliste*, *chauffer et refroidir tout un quartier*, *projet de la compagnie parisienne du chauffage urbain*, *un clin d’œil malicieux*, *les architectes imaginent* | Which proposal has a company behind it? For the others, notice the difference between describing a project and enjoying a playful idea. |
 | 33 · Carbon credits and emissions targets | *n’arrivant pas à atteindre son objectif*, *pourrait acheter des crédits carbone*, *permis à polluer*, *ayant réellement réduit ses émissions* | Imagine two countries trading credits. Which one actually made the extra cuts, and what can the other one do instead? |
 | 32 · A quiet conference | *pas de clash*, *la minceur des annonces*, *les zones de flou*, *les retraites en tête*, *repousser les points qui fâchent à plus tard* | A meeting can end without an argument for two different reasons. Did the participants settle their disagreements or postpone the most difficult discussions? |
-| 31 · Visiting Atlantica | *de manière expérimentale*, *un groupe de cinq personnes*, *tirées au hasard*, *une fois par semaine*, *évaluer l’impact*, *une réouverture complète* | If you buy a museum ticket, can you be sure of seeing the original paintings? What has to be checked before everyone can visit? |
+| 31 · Visiting Altamira | *de manière expérimentale*, *un groupe de cinq personnes*, *tirées au hasard*, *une fois par semaine*, *évaluer l’impact*, *une réouverture complète* | If you buy a museum ticket, can you be sure of seeing the original paintings? What has to be checked before everyone can visit? |
 | 30 · A hurdle for student tenants | *les loyers sont élevés*, *la sélection des candidats*, *le niveau de revenus des garants*, *pour lever ce frein*, *l’État qui se porte garant*, *en cas de non-paiement* | A student can afford the rent but has no one with a high income to vouch for them. What might the landlord fear? How would the state’s promise help? |
 | 29 · Hidden cameras in reporting | *un cache-misère*, *compenser l’absence d’informations*, *des scènes un peu spectaculaires*, *faire des économies*, *une autre question*, *à son insu* | If you cut the dramatic footage from a report, what might viewers notice was missing? Where does the writer switch from motives to fairness? |
 | 28 · The teacher’s role | *les règles de l’école*, *ne sont pas celles de la maison*, *il y est un élève*, *on ne demande pas*, *on lui demande*, *exigeant et juste* | What distinction does the writer draw between home and school? Read the two statements about what we ask of teachers side by side. Which one expresses an expectation? |
@@ -61,10 +61,12 @@ Try explaining Q29, Q32 and Q35 to a friend. How can a report be dramatic but sa
 
 ## Test 35 · Q39 — Jean-Claude et ses dictionnaires
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="book">
 <summary>Document et question</summary>
 
-![Jean-Claude et ses dictionnaires](../../../static/study/images/ce/86e3f26e2a21032d987d.webp)
+Depuis l’adolescence, je fréquente assidûment les dictionnaires.
+
+Chaque fois que ==je bute sur un mot==, que je suis dans le flou culturel, ils m’apportent la réponse et ==ouvrent de nouveaux horizons à ma curiosité en me renvoyant souvent à d’autres ouvrages==. J’en possède une centaine et chacun est une bibliothèque à lui seul. Tous sont autant de béquilles de ma culture. Par exemple, quand vous cherchez le mot juste, rien de tel qu’un dictionnaire des synonymes ! On ouvre un dictionnaire pour se renseigner sur une question précise comme on lirait ==la notice d’un produit pharmaceutique== destiné à soigner ceci ou cela. C’est le self-service de la pensée.
 
 **Question 39.** Pourquoi Jean-Claude aime-t-il les dictionnaires ?
 
@@ -75,7 +77,7 @@ Try explaining Q29, Q32 and Q35 to a friend. How can a report be dramatic but sa
 
 I’ve been a regular user of dictionaries since my teens.
 
-Whenever I get stuck on a word or I’m hazy about a cultural reference, they give me the answer and open up new avenues for my curiosity, often by referring me to other works. I own about a hundred of them, and each is a library in itself. Every one is a crutch that supports my knowledge. For example, when you’re looking for just the right word, there’s nothing like a thesaurus! You open a dictionary to find out about a specific question much as you’d read the leaflet that comes with a medicine intended to treat this or that ailment. The last phrase suggests “self-service for the mind.”
+Whenever I get stuck on a word or I’m hazy about a cultural reference, they give me the answer and open up new avenues for my curiosity, often by referring me to other works. I own about a hundred of them, and each is a library in itself. Every one is a crutch that supports my knowledge. For example, when you’re looking for just the right word, there’s nothing like a thesaurus! You open a dictionary to find out about a specific question much as you’d read the leaflet that comes with a medicine intended to treat this or that ailment. It’s self-service for the mind.
 
 **Question 39.** Why does Jean-Claude like dictionaries?
 
@@ -99,7 +101,7 @@ Whenever I get stuck on a word or I’m hazy about a cultural reference, they gi
 
 **C.** The new horizons open up *à ma curiosité*. The next phrase names the destination: other works to explore. He isn’t describing an escape to distant places.
 
-**D.** The sentence is garbled, but *comme* introduces a comparison with reading a medicine leaflet. He looks up a particular question the way someone might consult a medicine leaflet. The dictionary helps with a word, not an illness.
+**D.** *Comme* introduces a comparison. He consults a dictionary for a specific question just as someone might consult a medicine leaflet. He’s looking for a word, not a treatment.
 
 </details>
 
@@ -128,10 +130,12 @@ Whenever I get stuck on a word or I’m hazy about a cultural reference, they gi
 
 ## Test 35 · Q38 — Les réserves de l’UTP sur la gratuité des transports
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les réserves de l’UTP sur la gratuité des transports](../../../static/study/images/ce/25cb9c742e2cc039aad1.webp)
+Les méfiances à l’égard de la gratuité des transports collectifs demeurent fortes. Sans surprise, l’Union des transports publics affiche son hostilité. ==Trop onéreuse==, ne facilitant pas le report de la voiture vers les transports collectifs, menaçant la qualité de service, ==la gratuité pour tous== ne répondrait pas aux objectifs de développement d’un réseau de transport.
+
+Selon l’UTP, la gratuité est une « fausse bonne idée » qui « induit des déplacements inutiles, encourage l’étalement urbain et ==prive de ressources== le système de transport au moment où ==la clientèle augmente== et où ==les recettes fiscales des collectivités diminuent== ». Elle lui préfère le système de ==tarification spéciale== pour les jeunes, les sans-emplois ou les familles nombreuses.
 
 **Question 38.** Pourquoi la gratuité des transports publics est-elle critiquée ?
 
@@ -196,10 +200,12 @@ According to the UTP, free travel is “an idea that only sounds good” and “
 
 ## Test 35 · Q37 — La lettre d’Annie Ernaux
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La lettre d’Annie Ernaux](../../../static/study/images/ce/eeac2005b185ff64cdd4.webp)
+Dans leur nouvelle collection, les éditions Nil invitent des auteurs à se livrer à un exercice épistolaire intime en écrivant une lettre pour dire l’indicible. Le modèle est celui que Kafka rédigea à l’intention de son père et qu’il préféra ranger dans un tiroir tant l’accusation portée était peu amène.
+
+Avec L’Autre fille, missive adressée à sa sœur aînée, morte avant sa naissance, Annie Ernaux inaugure brillamment le concept, fidèle à son écriture tranchante et analytique. Rejetant le terme d’autofiction, l’écrivaine se dit fascinée par la réalité, partant à la recherche d’une vérité sur ==une mort== que ses parents lui ont ==toujours cachée==. En demandant à des auteurs de ==se libérer d’un vieux tourment==, la collection souhaite réhabiliter un genre littéraire oublié.
 
 **Question 37.** À quel résultat la participation à cette collection conduit-elle Annie Ernaux ?
 
@@ -210,7 +216,7 @@ According to the UTP, free travel is “an idea that only sounds good” and “
 
 In their new series, Nil publishers invite authors to undertake an intimate exercise in letter writing, writing a letter to say the unsayable. The model is the letter Kafka wrote to his father and preferred to keep in a drawer, so harsh was the accusation it made.
 
-With *The Other Daughter*, a letter to her older sister, who died before she was born, Annie Ernaux brilliantly launches the project, true to her incisive, analytical style. Rejecting the term “autofiction,” the writer says she is fascinated by reality and sets out to uncover the truth about a death her parents always concealed from her. By asking authors to free themselves from an old burden [the final noun is unclear], the series aims to revive a forgotten literary genre.
+With *The Other Daughter*, a letter to her older sister, who died before she was born, Annie Ernaux brilliantly launches the project, true to her incisive, analytical style. Rejecting the term “autofiction,” the writer says she is fascinated by reality and sets out to uncover the truth about a death her parents always concealed from her. By asking authors to free themselves from a long-standing source of distress, the series aims to revive a forgotten literary genre.
 
 **Question 37.** What does participating in this series lead Annie Ernaux to do?
 
@@ -232,7 +238,7 @@ With *The Other Daughter*, a letter to her older sister, who died before she was
 
 **B.** A family secret may be painful without making Ernaux feel guilty. She is trying to find out what happened, not asking forgiveness for anything she did.
 
-**C.** Ernaux writes to the sister who died before she was born, facing a story her parents had always kept from her. Even with the damaged noun after *un vieux*, the aim is clear: *se libérer de* means the same as *s’affranchir de*. **Writing gives her a way to break free of that old family story.**
+**C.** Ernaux writes to the sister who died before she was born, confronting a death her parents kept secret. *Se libérer d’un vieux tourment* means letting go of something that has troubled her for years. **Writing helps her break free of that old family story.**
 
 **D.** Her parents concealed the death. The passage attributes no shameful conduct to Ernaux herself.
 
@@ -255,14 +261,16 @@ With *The Other Daughter*, a letter to her older sister, who died before she was
 
 **Put the sisters on a timeline.** Place the death before Annie’s birth. If a choice asks her to justify something she did, what act could it be? Look for one attributed to Annie herself.
 
-**Read around the unclear noun.** Stop at *se libérer d’un vieux…*. Which choice preserves both the idea of freedom and the reference to something old?
+**Compare the verbs.** Which choice uses a synonym for *se libérer de* and also captures the idea of something from long ago?
 
 ## Test 35 · Q36 — Écouter F. Hardy avec attention
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Écouter F. Hardy avec attention](../../../static/study/images/ce/96616d24494d25ed3bab.webp)
+Un vingt-sixième album de François Hardy, « La pluie sans parapluie », est forcément un événement. On sait que le public qui achète encore des disques passe volontiers à la caisse, pour montrer sa fidélité, ou simplement son envie de vibrer avec cette voix unique et si familière, avec laquelle elle semble d’ailleurs plus en confiance que jamais. Elle module, appuie, interprète, joue avec souplesse de son phrasé, alors que les aficionados se contenteraient juste de ce grain unique et révéré.
+
+C’est un album pour ==ceux qui ont le temps==, qui ne consomment pas la musique en tant qu’application sonore de la vie actuelle. ==Il faut se retrancher== pour ==en saisir la saveur== et la goûter. Un disque comme autrefois, avec ==un son soigné et de l’émotion==. Mais surtout ==une élégance== comme on n’en fait plus.
 
 **Question 36.** Selon le journaliste, quel type de public pourrait s’intéresser au dernier album de F. Hardy ?
 
@@ -323,10 +331,12 @@ This is an album for people who take their time, who do not consume music merely
 
 ## Test 35 · Q35 — Le quotidien à l’heure des nouvelles en continu
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le quotidien à l’heure des nouvelles en continu](../../../static/study/images/ce/299fc5d9aaf760ea6cc6.webp)
+Il faut se rendre à l’évidence : ==le « jour== » n’est plus l’unité de temps d’un journal. ==Un quotidien papier ne peut pas rivaliser avec la vitesse== à laquelle les sites, les blogs, les réseaux sociaux, les journaux en ligne, les radios et télés, les « news » des grands serveurs diffusent les nouvelles du jour.
+
+Aussi, ==au moment où il est en kiosques==, se condamne-t-il à apparaître comme « ==le journal de la veille== », perdant progressivement ses lecteurs qui, bombardés de scoops tous azimuts, sont déçus de n’y trouver que ==ce qu’ils savent déjà==.
 
 **Question 35.** Quelle est la position de l’auteur de l’article ?
 
@@ -361,7 +371,7 @@ So by the time it reaches the newsstands, it’s doomed to look like “yesterda
 
 **C.** A perfectly written article could still be old news by the time it reaches the shops. The criticism concerns the delay in publication, not the standard of the journalism.
 
-**D.** Why buy a daily to learn what happened today if you heard it all earlier? **The writer questions what a printed daily still offers as a source of fresh news.** D is the closest choice, though broader than the passage: radio and TV are actually among the faster sources.
+**D.** *Au moment où il est en kiosques* means “by the time it’s on sale.” By then, readers may know all the news already. **The writer questions the usefulness of a printed daily for fresh news.** The choice says “traditional media,” but radio and TV are actually among the faster sources.
 
 </details>
 
@@ -391,10 +401,12 @@ So by the time it reaches the newsstands, it’s doomed to look like “yesterda
 
 ## Test 35 · Q34 — Paris en 2100, entre projets et fantaisie
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Paris en 2100, entre projets et fantaisie](../../../static/study/images/ce/fdc62e79d40633c7b2c9.webp)
+Quel visage Paris pourrait-il prendre en 2100 ? C’est ce que le collectif d’architectes « Et alors » a imaginé au travers de vingt cartes postales géantes, exposées à Paris. Ce qui donne un résultat surprenant, ==parfois utopique, parfois réaliste==.
+
+Ainsi l’idée d’une centrale hydrothermique pour ==chauffer et refroidir tout un quartier==, ==projet de la compagnie parisienne du chauffage urbain==. Des potagers « partagés » au pied des immeubles en plein centre-ville, cela ressemble plus à ==un clin d’œil malicieux==… Le vélo a également la part belle : ==les architectes imaginent== des voies rapides sur les toits de Paris, au milieu de toitures végétalisées et de jardins.
 
 **Question 34.** Quel projet est présenté comme réaliste ?
 
@@ -458,10 +470,10 @@ Take the idea of a hydrothermal plant to heat and cool an entire neighbourhood, 
 
 ## Test 35 · Q33 — Le paradoxe des crédits carbone
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le paradoxe des crédits carbone](../../../static/study/images/ce/4f6448c5cc9497b1cb03.webp)
+Des taxes « vertes » ou taxes carbone sont envisagées pour faire face aux financements nécessaires d’énergies non polluantes. Les mécanismes prévus dans le protocole de Kyoto concernent notamment un crédit carbone qui représente un volume d’émission de gaz à effet de serre (GES) évité et des permis d’émission négociables. Le crédit carbone est doté d’une valeur marchande et s’échange entre pays industrialisés. Un pays ==n’arrivant pas à atteindre son objectif== de réduction des GES ==pourrait acheter des crédits carbone== à un autre qui aurait dépassé son objectif. Ce système a été parfois qualifié de « ==permis à polluer== », car un pays riche pourrait « acheter » le droit de polluer à un autre ==ayant réellement réduit ses émissions==.
 
 **Question 33.** Quel est le paradoxe de la taxe carbone ?
 
@@ -521,10 +533,12 @@ Take the idea of a hydrothermal plant to heat and cool an entire neighbourhood, 
 
 ## Test 35 · Q32 — Le bilan de la deuxième conférence sociale
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le bilan de la deuxième conférence sociale](../../../static/study/images/ce/071acb44d12569fdc9a9.webp)
+==Pas de clash== ni de portes qui claquent. À l’issue de la deuxième conférence sociale, le gouvernement peut au moins se réjouir de ce résultat. Les représentants du patronat et des syndicats n’ont pas applaudi à tout rompre l’intervention du premier ministre, mais il n’y avait pas non plus eu de fâcherie comme celle qui avait marqué la première conférence.
+
+Si certains se sont dits déçus par ==la minceur des annonces== que le premier ministre a dévoilées ou par ==les zones de flou== qui règnent sur plusieurs dossiers brûlants – ==les retraites en tête== –, personne n’a non plus eu vent de colères. Il faut dire que pendant deux jours, ministres et conseillers se sont échinés à ==repousser les points qui fâchent à plus tard==.
 
 **Question 32.** Quel a été l’aboutissement de la conférence ?
 
@@ -587,12 +601,16 @@ Although some expressed disappointment at how little the prime minister had anno
 
 **Read the irony in the last verb.** Ministers worked very hard, *se sont échinés*. Finish the expression with *à* and its infinitive. What exactly did all that effort achieve?
 
-## Test 35 · Q31 — Une expérience dans la grotte d’Atlantica
+## Test 35 · Q31 — Une expérience dans la grotte d’Altamira
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une expérience dans la grotte d’Atlantica](../../../static/study/images/ce/e43452980097210d02ff.webp)
+Après avoir été fermée au public pendant douze ans, la grotte préhistorique d’Altamira, située en Espagne, doit rouvrir ses portes mais ==de manière expérimentale==.
+
+Il s’agit d’une expérience réservée à ==un groupe de cinq personnes tirées au hasard== parmi les visiteurs du musée du site, qui vont pouvoir contempler les peintures rupestres originales.
+
+Cette expérience se déroulera ==une fois par semaine== pendant huit mois afin de permettre à une équipe de scientifiques d’==évaluer l’impact== des visites sur l’ensemble du site et de donner son avis sur ==une réouverture complète==.
 
 **Question 31.** Qu’évoque-t-on dans cet article ?
 
@@ -601,7 +619,7 @@ Although some expressed disappointment at how little the prime minister had anno
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-After being closed to the public for twelve years, the prehistoric cave of Atlantica in Spain is set to reopen, but only on a trial basis.
+After being closed to the public for twelve years, the prehistoric cave of Altamira in Spain is set to reopen, but only on a trial basis.
 
 The trial is limited to a group of five people chosen at random from visitors to the site’s museum. They’ll be able to admire the original cave paintings.
 
@@ -629,7 +647,7 @@ The visits will take place once a week for eight months so that a team of scient
 
 **C.** Look at what the scientists will examine: the impact of visits *sur l’ensemble du site*. They’re studying what visitors might do to the cave, not what the cave might do to visitors.
 
-**D.** Only five randomly chosen visitors can go in each week. Scientists will assess the effects before recommending whether to open the cave fully. **The restrictions control access while the site is being protected.**
+**D.** *Un groupe de cinq personnes*, chosen at random, can visit only *une fois par semaine*. Scientists will measure the effect before any wider reopening. **Access is being tightly controlled to protect the cave.**
 
 </details>
 
@@ -656,10 +674,12 @@ The visits will take place once a week for eight months so that a team of scient
 
 ## Test 35 · Q30 — La garantie des loyers étudiants
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La garantie des loyers étudiants](../../../static/study/images/ce/ff1741a98f31f3da45af.webp)
+Trouver un logement dans une ville étudiante est un parcours du combattant pour un grand nombre d’inscrits dans l’enseignement supérieur. La barrière est parfois infranchissable. Non seulement ==les loyers sont élevés==, mais ==la sélection des candidats== par les propriétaires est très dure, souvent basée sur ==le niveau de revenus des garants==.
+
+==Pour lever ce frein==, la caution locative étudiante (CLE) vient d’être généralisée à l’ensemble du territoire national après avoir été expérimentée dans quatre régions pendant un an. Avec ce dispositif, c’est ==l’État qui se porte garant== du versement des loyers des étudiants ==en cas de non-paiement==.
 
 **Question 30.** Quel est le principal obstacle à l’accès au logement des étudiants selon cette analyse ?
 
@@ -722,10 +742,12 @@ To remove this obstacle, the student rent guarantee scheme (CLE) has just been r
 
 ## Test 35 · Q29 — Ce que cache la caméra cachée
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce que cache la caméra cachée](../../../static/study/images/ce/3636936aba77040897eb.webp)
+Durant les investigations journalistiques, le recours à la caméra cachée est de plus en plus fréquent. Mais souvent, son utilisation n’est aussi qu’==un cache-misère==, un moyen de ==compenser l’absence d’informations== dans les reportages, de remplir le vide par ==des scènes un peu spectaculaires==. C’est une manière pour certains aussi de ==faire des économies==.
+
+Par ailleurs, cette pratique pose ==une autre question== : celle du statut de la personne filmée ==à son insu==. La filmer en caméra cachée, n’est-ce pas supposer qu’elle a quelque chose à se reprocher avant d’avoir commencé à parler ?
 
 **Question 29.** D’après ce texte, pourquoi les journalistes utilisent-ils des caméras cachées ?
 
@@ -789,10 +811,12 @@ This practice raises another question as well: where does it leave the person be
 
 ## Test 35 · Q28 — Ce que l’on attend d’un professeur
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce que l’on attend d’un professeur](../../../static/study/images/ce/2c2c897d76665c9dfb9e.webp)
+L’institution scolaire devra sans cesse être défendue, ne serait-ce que parce que la « société civile » n’aura de cesse de vouloir assujettir l’école à ses demandes particulières. Il faut sans cesse rappeler, par exemple, que ==les règles de l’école ne sont pas celles de la maison==. Car l’enfant n’y est plus seulement un enfant, ==il y est un élève==.
+
+À l’école, on ne se préoccupe plus du confort et de l’affection pour l’enfant. On s’adresse à l’intelligence de l’élève. Le rapport maître/élève n’est d’ailleurs pas un rapport affectif : ==on ne demande pas à un professeur d’être sympathique==. ==On lui demande d’être exigeant et juste==.
 
 **Question 28.** Quelle est l’opinion de l’auteur ?
 
@@ -854,25 +878,27 @@ At school the concern is no longer with providing comfort and affection for the 
 
 **Test *juste* in a classroom.** Imagine a teacher grading two equally good papers. What would it mean to be *juste* if one pupil happened to be a favourite? Find the noun for that quality.
 
-## Test 35 · Q27 — Thierry Marc en prison
+## Test 35 · Q27 — Thierry Marx en prison
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Thierry Marc en prison](../../../static/study/images/ce/743d292f482a13076d4b.webp)
+Depuis plusieurs années, Thierry Marx, un grand chef français, intervient pour ==donner des cours de cuisine== en prison.
 
-**Question 27.** Pourquoi Thierry Marc intervient-il dans les prisons ?
+Faire découvrir à ce public, contraint de vivre en milieu fermé, qu’==une profession, quelle qu’elle soit, peut être épanouissante==, est une tâche qui le passionne et nécessite très naturellement une grande énergie. Le désir de ==rallumer cette lueur d’espoir==, de montrer « qu’après », il peut y avoir ==une réinsertion réussie== et que chacun la porte en lui est un moteur pour relever ce défi.
+
+**Question 27.** Pourquoi Thierry Marx intervient-il dans les prisons ?
 
 </details>
 
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-For several years, Thierry Marc, a leading French chef, has been teaching cooking classes in prison.
+For several years, Thierry Marx, a leading French chef, has been teaching cooking classes in prison.
 
 Showing people who have to live in confinement that a profession, whatever it may be, can be fulfilling is a task he’s passionate about, and one that naturally takes a great deal of energy. What drives him to take on this challenge is the desire to rekindle that glimmer of hope, to show that “afterwards” it’s possible to make a successful return to society and that everyone has it in them to do so.
 
-**Question 27.** Why does Thierry Marc work in prisons?
+**Question 27.** Why does Thierry Marx work in prisons?
 
 </details>
 
@@ -920,10 +946,12 @@ Showing people who have to live in confinement that a profession, whatever it ma
 
 ## Test 35 · Q26 — Les algues dans l’assiette
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les algues dans l’assiette](../../../static/study/images/ce/735c209807def3eb78fe.webp)
+==Longtemps délaissées==, les algues semblent ==peu à peu== séduire les consommateurs
+
+En raison de leur confusion avec les algues vertes qui polluent le littoral, ces légumes de mer sont parfois mal considérés. Pourtant, si les algues ne font pas encore partie de notre univers culturel alimentaire, ==leur consommation est en progression==. « Les Occidentaux sont-ils prêts à en faire un produit courant ? » questionne le docteur Arnaud Cocaul. Pas sûr. « Malgré leurs bienfaits nutritionnels, leur consommation ==restera sans doute limitée== », estime ce nutritionniste.
 
 **Question 26.** Quelle place occupent les algues en France ?
 
@@ -934,7 +962,7 @@ Showing people who have to live in confinement that a profession, whatever it ma
 
 Long overlooked, seaweed seems to be gradually winning consumers over
 
-These sea vegetables sometimes have a poor reputation because they’re confused with the green algae that pollute the coast. Yet although seaweed isn’t part of our food culture yet, consumption is increasing. “Are Westerners ready to make it an everyday food?” asks Dr Arnaud Cacoul. It’s far from certain. “Despite its nutritional benefits, consumption will probably remain limited,” the nutritionist believes.
+These sea vegetables sometimes have a poor reputation because they’re confused with the green algae that pollute the coast. Yet although seaweed isn’t part of our food culture yet, consumption is increasing. “Are Westerners ready to make it an everyday food?” asks Dr Arnaud Cocaul. It’s far from certain. “Despite its nutritional benefits, consumption will probably remain limited,” the nutritionist believes.
 
 **Question 26.** What place does seaweed have in France?
 
@@ -987,10 +1015,10 @@ These sea vegetables sometimes have a poor reputation because they’re confused
 
 ## Test 35 · Q25 — Ils sont partis vivre ailleurs
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ils sont partis vivre ailleurs](../../../static/study/images/ce/cce1a4639db6d8986fd5.webp)
+Sandrine Mercier et Michel Fonovich ont le voyage dans la peau. Les deux journalistes ont longtemps exploré le monde avant d’écrire un livre ensemble. Ils sont partis vivre ailleurs est constitué des histoires d’==une trentaine d’expatriés== et d’==autant de destins== et de trajectoires. Les auteurs sont allés chercher ==des personnages tous très différents== mais toujours touchants et sincères en racontant leurs parcours lointains – l’appel du large, les premiers pas, les déceptions, le rapport à la France, la découverte des autres... C’est certainement ce qui unit tous ces Français du bout du monde, par-delà leurs différences et leurs expériences : une ouverture d’esprit, une volonté de partager et, au final, une richesse et une joie de vivre communicative.
 
 **Question 25.** D’après l’auteur de cet article, quelle est la particularité de cet ouvrage ?
 
@@ -999,7 +1027,7 @@ These sea vegetables sometimes have a poor reputation because they’re confused
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-Travel is in Sandrine Mercier and Michel Fonivicn’s blood. The two journalists spent a long time exploring the world before writing a book together. *They Went to Live Elsewhere* consists of the stories of some thirty expatriates and just as many destinies and life paths. The authors sought out very different people, all of them moving and sincere in describing their journeys far from home: the call of distant places, their first steps, disappointments, relationship with France and discovery of others… This is surely what unites all these French people at the ends of the earth, beyond their differences and experiences: open-mindedness, a willingness to share and ultimately a richness of experience and infectious zest for life.
+Travel is in Sandrine Mercier and Michel Fonovich’s blood. The two journalists spent a long time exploring the world before writing a book together. *They Went to Live Elsewhere* consists of the stories of some thirty expatriates and just as many destinies and life paths. The authors sought out very different people, all of them moving and sincere in describing their journeys far from home: the call of distant places, their first steps, disappointments, relationship with France and discovery of others… This is surely what unites all these French people at the ends of the earth, beyond their differences and experiences: open-mindedness, a willingness to share and ultimately a richness of experience and infectious zest for life.
 
 **Question 25.** According to the article’s author, what makes this book distinctive?
 
@@ -1048,10 +1076,14 @@ Travel is in Sandrine Mercier and Michel Fonivicn’s blood. The two journalists
 
 ## Test 35 · Q24 — Un appel pour sauver le château de la Bussière
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un appel pour sauver le château de la Bussière](../../../static/study/images/ce/8124c886fe2dbd20e370.webp)
+Le château de la Bussière est une demeure du 17e siècle, située dans le Loiret. Surnommé le « château des Pêcheurs », il possède des collections d’objets rares sur la pêche. Sans oublier un superbe parc. Aujourd’hui, ce monument est confronté à un fléau : ==un champignon ronge ses édifices==.
+
+Les propriétaires ont déjà lancé ==une campagne de restauration== mais le champignon s’attaque aussi à d’autres parties du domaine.
+
+Les maîtres des lieux souhaitent que le bâtiment retrouve son éclat ==en sollicitant les internautes==. ==À partir de 15 €==, ==les contributeurs pourront recevoir== des entrées gratuites, l’inscription de leur nom sur une plaque dans le château ou bien encore un dîner avec les propriétaires.
 
 **Question 24.** D’après l’article, à quoi les internautes sont-ils encouragés ?
 
@@ -1113,10 +1145,12 @@ The owners are appealing to internet users to help restore the building to its f
 
 ## Test 35 · Q23 — Alain Gautier revient sur sa défaite
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Alain Gautier revient sur sa défaite](../../../static/study/images/ce/38c0e4752e055e3793b6.webp)
+Savoir opter pour la bonne route n’est pas tout. L’ultime clé pour gagner la course de la Route du Rhum, c’est ==la connaissance de soi== et tout particulièrement de ==ses rythmes de sommeil==. C’est un des aspects les plus méconnus de la voile de compétition. Mais c’est sur ==la faculté de récupération== que peut se jouer un podium.
+
+Ainsi, Alain Gautier reconnaît avoir perdu la dernière Route du Rhum parce qu’il n’a pas su, ==dès les premiers jours== de la course, gérer correctement ses phases de repos. « ==À la fin==, j’ai manqué de lucidité et j’ai commis des erreurs », avoue-t-il après sa défaite.
 
 **Question 23.** Quel conseil donne le journaliste pour remporter la course ?
 
@@ -1176,10 +1210,14 @@ Alain Gautier, for example, admits that he lost the last Route du Rhum because, 
 
 ## Test 35 · Q22 — Erasmus face à la concurrence des stages
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Erasmus face à la concurrence des stages](../../../static/study/images/ce/8135e45922c9da5523e1.webp)
+Erasmus
+
+Le programme d’échange d’étudiants entre les universités européennes a ==du plomb dans l’aile==. Au point qu’en France ==près de quatre mille bourses n’ont pas trouvé preneur==. Ce phénomène n’est pas spécifique à la France puisqu’==une baisse de dix pour cent== aurait été enregistrée dans une dizaine de pays.
+
+Toutes les études traduisent une absence de désir de mobilité chez les jeunes. Parmi les explications avancées, le coût mais surtout ==une préférence marquée== pour les stages en entreprise. Voilà ==le grand concurrent== d’Erasmus depuis quelques années : l’attention portée à l’insertion professionnelle.
 
 **Question 22.** Qu’explique le texte au sujet du programme Erasmus ?
 
@@ -1243,10 +1281,14 @@ All the studies suggest that young people have little desire to go abroad. Possi
 
 ## Test 35 · Q21 — La voix de la poupée Théo
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La voix de la poupée Théo](../../../static/study/images/ce/b8736776e343580021b5.webp)
+Théo, ==la poupée== « inter-affective ».
+
+Théo a ==deux ans==. Il mesure 52 cm et communique spontanément avec sa maman. Lancé par Berchet, ==ce robot== est bourré d’électronique et de capteurs pour interagir avec l’enfant.
+
+Ainsi, Théo dort lorsqu’il fait nuit, se réveille au lever du jour, réclame à manger ou à boire et même à aller au pot. ==Sa voix numérisée== est ==d’un naturel confondant==. Surtout, il s’adapte aux capacités de jeux de chaque enfant : plus il manifestera son désir de jouer, plus le jouet sera réactif.
 
 **Question 21.** La voix numérisée de Théo est d’un « naturel confondant », ce qui signifie qu’elle…
 
@@ -1310,10 +1352,10 @@ Théo sleeps when it’s dark, wakes at daybreak, asks for food or a drink and e
 
 ## Test 35 · Q20 — Le diamant d’Espelette
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le diamant d’Espelette](../../../static/study/images/ce/13b6149b2d164e12755d.webp)
+Le piment ==d’Espelette==, qui célèbre actuellement sa fête, est probablement aujourd’hui le produit le plus emblématique du Pays basque. Il a pourtant failli devenir un produit banal, c’est-à-dire le contraire absolu de ce qu’il est vraiment. Au début des années 90, on trouvait en effet et on produisait ==du piment, dit d’Espelette==, ==en Afrique du Nord==, en Corse, en Espagne. Bref, partout où on aime ce goût puissant et peu piquant qui fait sa légitime réputation. Or les Basques n’aiment pas ==se faire voler leurs traditions==. Ils ont donc obtenu en juin 2000 ==l’appellation d’origine contrôlée== (AOC) ==interdisant tout plagiat==. Aujourd’hui le diamant rouge ==d’Espelette== est particulièrement apprécié de certains grands chefs qui l’utilisent pour faire « exploser » les saveurs.
 
 **Question 20.** L’appellation d’origine contrôlée accordée au piment d’Espelette permet aux Basques…
 
@@ -1374,10 +1416,12 @@ The Espelette pepper, whose festival is now under way, is probably the most icon
 
 ## Test 35 · Q19 — Les vacances de Mathilde
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Les vacances de Mathilde](../../../static/study/images/ce/b17c16491cb45bf11cc1.webp)
+Avis de Sonia sur www.village.vacances.fr
+
+C’était notre première expérience en Villages Vacances. Nous avons découvert ==un produit complet== : hébergement, restauration, activités et services. Des activités sont prévues durant la journée ==pour les parents et les enfants==. ==Notre petite Mathilde a fait gratuitement de la natation et du cheval== !
 
 **Question 19.** Que proposent les Villages Vacances aux enfants ?
 
@@ -1438,10 +1482,12 @@ This was our first stay with Villages Vacances. We discovered a complete package
 
 ## Test 35 · Q18 — Un entretien sans dossier préalable
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un entretien sans dossier préalable](../../../static/study/images/ce/13639056c28702b0f5c2.webp)
+Pour trouver des personnalités sortant du lot à fort potentiel d’évolution, un cabinet de recrutement organise des ==entretiens individuels sans consulter au préalable le dossier des candidats==. Confrontés à une étude des cas, une discussion d’idées ou un questionnaire croisé, ils peuvent ==se démarquer== grâce à leur savoir-être ou à un talent particulier.
+
+Les entretiens n’ont pas pour enjeu de poste précis ; ils visent à constituer ==une réserve de talents==, dans laquelle il sera possible de puiser.
 
 **Question 18.** Quelle est la méthode de recrutement retenue par le cabinet ?
 
@@ -1501,10 +1547,10 @@ The interviews aren’t for a specific position. Their aim is to build a pool of
 
 ## Test 35 · Q17 — Avant le marathon de Paris
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Avant le marathon de Paris](../../../static/study/images/ce/743af980a90717835154.webp)
+Courir les 42,195 km du marathon de Paris ==ne s’improvise pas==. C’est une course qui nécessite de ==s’entraîner régulièrement== et d’être capable de surmonter le « mur de douleur » qui survient chez tous les marathoniens entre le 32e et le 37e kilomètre. « Pour espérer terminer l’épreuve, ==il faut courir== depuis au moins un an et, dans les dernières semaines, faire trois à quatre heures d’entraînement ==hebdomadaires== réparties ==en autant de séances== », insiste un organisateur de stages de préparation.
 
 **Question 17.** Quel est le conseil de cet organisateur avant de participer au marathon ?
 
@@ -1563,10 +1609,12 @@ You can’t run the 42.195 kilometres of the Paris Marathon on the spur of the m
 
 ## Test 35 · Q16 — La tenue de sport au lycée
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La tenue de sport au lycée](../../../static/study/images/ce/820d7531cb98f458e00b.webp)
+Pas facile de trouver le juste équilibre entre respect et liberté.
+
+Le principal du lycée Charles-de-Gaulle a décidé de demander à ses élèves de ==ne plus porter== de vêtements de sport ==en cours==. ==Le principal estime== que c’est ==une question de respect et de propreté==. ==Un survêtement==, ce n’est ==pas assez habillé== pour venir au lycée. Les élèves qui n’étaient pas du même avis n’ont pas été acceptés ==en cours==.
 
 **Question 16.** Pourquoi la direction de cet établissement interdit-elle la tenue de sport en classe ?
 
@@ -1628,10 +1676,12 @@ The principal of Charles-de-Gaulle High School has decided to ask students to st
 
 ## Test 35 · Q15 — Un bus au-dessus des voitures
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un bus au-dessus des voitures](../../../static/study/images/ce/57ccb465ac20765e5c85.webp)
+Des ingénieurs travaillent très sérieusement à la réalisation d’un bus, semblable à un tramway tunnel qui circulera ==au-dessus des files de voitures pour dégager le trafic dans les zones urbaines==. L’engin sera entièrement électrique et pourra transporter 1 200 personnes à une vitesse de 60 km/heure.
+
+Pour que les automobilistes « ==au-dessous== » évoluent ==sans danger==, des feux placés dans la partie inférieure du bus signaleront ses changements de direction.
 
 **Question 15.** Quel sera l’atout de ce moyen de transport ?
 
@@ -1694,10 +1744,14 @@ To keep motorists travelling underneath it safe, lights on the underside of the 
 
 ## Test 35 · Q14 — Comment recevoir moins de publicité par courrier
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Comment recevoir moins de publicité par courrier](../../../static/study/images/ce/bd5cf39681812f8ff1ce.webp)
+« L’internaute.fr » vous informe sur la protection de l’environnement.
+
+Chaque année, c’est environ un million de tonnes de ==courriers non adressés== qui arrivent dans les boîtes aux lettres des Français. Ces courriers sont des publicités de supermarchés ou des journaux gratuits. Or, il vaudrait mieux limiter la production de papier inutile.
+
+==La meilleure méthode== consiste à poser ==un autocollant « Stop Pub== », disponible gratuitement sur le site du ministère de l’Écologie. Lorsqu’il s’agit de courrier ==adressé à votre nom==, vous pouvez solliciter ==la liste Robinson== pour demander de ==ne plus recevoir== de courrier envoyé par les listes de marketing.
 
 **Question 14.** Quel est l’objectif de l’article de « L’internaute.fr » ?
 
@@ -1760,10 +1814,16 @@ The best method is to put up a “No advertising” sticker, available free on t
 
 ## Test 35 · Q13 — Les demandes de congés d’été
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Les demandes de congés d’été](../../../static/study/images/ce/539655673f2e6e260426.webp)
+Chers collègues,
+
+==Veuillez rendre au plus tard vendredi midi votre feuille de demande de congés==. Nous vous rappelons qu’il est essentiel pour le bon fonctionnement de notre société pendant ==la période estivale== et pour satisfaire toutes vos demandes que ces feuilles soient dûment complétées et remises le plus tôt possible ==à votre responsable==.
+
+Nous vous remercions de votre collaboration et nous vous souhaitons une bonne semaine.
+
+La direction des ressources humaines.
 
 **Question 13.** Dans ce message électronique, que demande-t-on aux employés ?
 
@@ -1828,10 +1888,13 @@ Human Resources Management
 
 ## Test 35 · Q12 — Clément et Pierre préparent le 4L Trophy
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Clément et Pierre préparent le 4L Trophy](../../../static/study/images/ce/fae1b0e965ae49132a79.webp)
+Clément et Pierre vont participer au tour automobile 4L Trophy au Maroc. Ils ==vont apporter== 40 kg de matériel et 10 kg de nourriture ==à une école==.
+
+Les deux amis ==recherchent des solutions pour payer leur voyage==. Vous voulez ==les aider== ?
+clp@4Ltrophy.fr
 
 **Question 12.** De quoi ont besoin Clément et Pierre ?
 
@@ -1893,10 +1956,14 @@ clp@4Ltrophy.fr
 
 ## Test 35 · Q11 — Une invitation pour la nouvelle année
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Une invitation pour la nouvelle année](../../../static/study/images/ce/b8d1b96b552f77fddded.webp)
+Chers amis,
+
+Nous aimerions vous avoir à ==notre soirée pour fêter la nouvelle année==. Soyez là pour ==21 h 00== en ==tenue décontractée==. Nous sommes entre amis.
+
+Céline et Redah
 
 **Question 11.** Pourquoi Céline et Redah invitent-ils des amis ?
 
@@ -1956,10 +2023,14 @@ Céline and Redah
 
 ## Test 35 · Q10 — L’accès à la piscine municipale
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![L’accès à la piscine municipale](../../../static/study/images/ce/c843fff7fb2dd56f54bf.webp)
+Madame, Monsieur,
+
+En raison de ==travaux rue Paul Vaillant==, ==l’accès à la piscine municipale se fera côté boulevard Camélinat==, du 15 au 26 mars inclus. Veuillez nous excuser pour la gêne occasionnée.
+
+Le service municipal.
 
 **Question 10.** Quelle information est donnée au sujet de la piscine ?
 
@@ -2020,10 +2091,13 @@ The municipal department.
 
 ## Test 35 · Q9 — La réunion de lundi
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![La réunion de lundi](../../../static/study/images/ce/de6dd9bf46a787e4e2ec.webp)
+Bonjour Ahmed,
+Ce message pour te rappeler la réunion de lundi. ==Nous commanderons== des paniers-repas pour le midi, car la séance peut durer longtemps : les dossiers à traiter sont nombreux. ==Peux-tu en informer les personnes des services concernés== ?
+Merci d’avance. À lundi,
+Ayoub
 
 **Question 9.** Que demande Ayoub à Ahmed ?
 
@@ -2083,10 +2157,12 @@ Ayoub
 
 ## Test 35 · Q8 — Une liste de courses
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="ticket">
 <summary>Document et question</summary>
 
-![Une liste de courses](../../../static/study/images/ce/14a70cea1a092e490d99.webp)
+1 kg de ==pommes==
+==Salade==
+==Mouchoirs en papier==
 
 **Question 8.** Où trouve-t-on ces produits ?
 
@@ -2145,10 +2221,16 @@ Paper tissues
 
 ## Test 35 · Q7 — Les horaires du Jardin de la Fontaine
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Les horaires du Jardin de la Fontaine](../../../static/study/images/ce/b8073c386bba9c6ca3ae.webp)
+Jardin de la Fontaine
+
+Ouverture – Fermeture
+
+==Du 1er septembre au 31 mars== : 7 h 30 – ==18 h 30==.
+==Du 1er avril au 30 juin== : 7 h 30 – ==20 h 30==.
+Du 1er juillet au 31 août : 7 h 00 – 22 h 30.
 
 **Question 7.** Quand peut-on se promener dans le parc après 18 h 30 ?
 
@@ -2211,10 +2293,14 @@ July 1 to August 31: 7 a.m.–10:30 p.m.
 
 ## Test 35 · Q6 — Le Forum de Paris
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Le Forum de Paris](../../../static/study/images/ce/1c5a2a7611335c89ab0d.webp)
+Le Forum de Paris s’adresse aux jeunes de ==moins de trente ans==, ==avec ou sans diplôme==.
+
+==Des milliers d’offres== sont disponibles dans près de ==300 métiers==.
+
+Chaque année, un grand nombre de jeunes ==signent un contrat de travail== lors du salon.
 
 **Question 6.** Pourquoi le forum de Paris est-il utile aux jeunes ?
 
@@ -2238,14 +2324,14 @@ Every year, many young people sign an employment contract at the fair.
 
 | | Français | English |
 | --- | --- | --- |
-| A | Il les renseigne sur des informations. | It provides them with information. |
+| A | Il les renseigne sur des formations. | It gives them information about training courses. |
 | B | Il leur permet de trouver un emploi. | It helps them find a job. |
 | C | Il leur présente des stages en entreprise. | It introduces them to internships at companies. |
 | D | Il leur propose des logements étudiants. | It offers them student housing. |
 
 **Answer: B**
 
-**A.** Visitors can certainly get information there. But that vague description misses what the offers lead to: many young people actually sign a contract at the fair.
+**A.** Visitors sign employment contracts. The notice doesn’t say they go there for information about training courses.
 
 **B.** An *offre* could be many things until the final line says visitors sign *un contrat de travail* at the fair. **They can leave with a job**, not just information about one.
 
@@ -2276,10 +2362,13 @@ Every year, many young people sign an employment contract at the fair.
 
 ## Test 35 · Q5 — Ariane demande un rendez-vous à François
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Ariane demande un rendez-vous à François](../../../static/study/images/ce/2392a0a1360396cf6166.webp)
+==François==,
+==Pouvons-nous nous rencontrer dans ton bureau== demain matin ?
+
+Ariane.
 
 **Question 5.** Pourquoi Ariane écrit-elle ce message ?
 
@@ -2339,10 +2428,12 @@ Ariane.
 
 ## Test 35 · Q4 — Alice attend Pierre devant l’ascenseur
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Alice attend Pierre devant l’ascenseur](../../../static/study/images/ce/88ff2c53c7cb063c5c64.webp)
+Pierre, n’oubliez pas ==notre déjeuner au restaurant==. Je vous attends devant l’ascenseur.
+
+Alice.
 
 **Question 4.** Pourquoi est-ce qu’Alice attend Pierre ?
 
@@ -2401,10 +2492,11 @@ Alice.
 
 ## Test 35 · Q3 — Le message de Cristian
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le message de Cristian](../../../static/study/images/ce/5676fdc7995e3abc6a93.webp)
+==Je suis bien arrivé chez moi==. Je t’appelle demain pour aller voir le film. Je t’embrasse.
+Cristian.
 
 **Question 3.** Où est Cristian ?
 
@@ -2460,10 +2552,12 @@ I’ve made it home safely. I’ll call you tomorrow so we can arrange to go and
 
 ## Test 35 · Q2 — Des envois urgents dans le monde entier
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Des envois urgents dans le monde entier](../../../static/study/images/ce/5b40f46ce84ec531939d.webp)
+Faites confiance à l’entreprise pour tous ==vos envois urgents==.
+
+==Nous prenons vos paquets à domicile== ou dans les bureaux de poste et ==nous les envoyons dans le monde entier==.
 
 **Question 2.** Que propose cette entreprise ?
 
@@ -2524,10 +2618,13 @@ We collect your parcels at your home or at post offices and send them all over t
 
 ## Test 35 · Q1 — Des leçons à la maison ou au centre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Des leçons à la maison ou au centre](../../../static/study/images/ce/191c696ea08a4d26474a.webp)
+Vous voulez ==découvrir d’autres cultures== ? Vous voulez ==parler anglais, français, espagnol== ?
+
+==Leçons à la maison ou au centre== Bemardisilmo.
+Information au 01 03 02 06 65.
 
 **Question 1.** Qu’est-ce que propose cette publicité ?
 

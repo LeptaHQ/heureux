@@ -61,10 +61,12 @@ In Q25 and Q28, pause just before *toutefois* and *or*. Make a prediction, then 
 
 ## Test 39 · Q39 — Travailler à son compte sans rester seul
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Travailler à son compte sans rester seul](../../../static/study/images/ce/516f5bf64b87b6f39fe9.webp)
+Le nombre de travailleurs indépendants progresse. Il devient simple d’être ==à son compte==, avec pour unique outil un ordinateur. Mais le risque est de se retrouver ==coupé des autres==. Or, notre créativité et notre productivité sont ==dépendantes des rencontres== que nous faisons. Conserver ==un lien social== est indispensable à notre bien-être, donc à notre travail.
+
+==L’espace partagé de travail== se présente comme une solution : il favorise les moments de détente et les contacts professionnels. D’ailleurs, les travailleurs utilisant ces espaces s’associent souvent temporairement pour répondre à une mission. Ces aménagements pourraient donc devenir essentiels à de nombreux jeunes diplômés.
 
 **Question 39.** Sur quoi cet article insiste-t-il ?
 
@@ -126,10 +128,14 @@ A shared workspace offers a solution: it gives people opportunities to relax and
 
 ## Test 39 · Q38 — Les Pierrots de la nuit
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les Pierrots de la nuit](../../../static/study/images/ce/12468a0bfc7a285eea7b.webp)
+Utiliser la comédie, le mime ou la danse ==pour sensibiliser les riverains==, les responsables des établissements, ==les usagers de la nuit aux nuisances sonores== ?
+
+Telle est la mission novatrice des Pierrots de la nuit, ces nouvelles « brigades d’intervention artistiques nocturnes » qui sensibilisent le public de nuit.
+
+L’originalité de la méthode interpelle. Les noctambules s’interrogent : qui sont les Pierrots de la nuit ? Que font-ils et pourquoi ? ==L’art de rue== n’est pas ressenti comme une agression, en revanche, il force l’écoute et le respect. Le silence n’est pas une répression, mais ==une forme de partage==.
 
 **Question 38.** Quel est l’objectif poursuivi par les Pierrots de la nuit ?
 
@@ -192,10 +198,14 @@ Their unusual approach catches people’s attention. Night owls wonder: who are 
 
 ## Test 39 · Q37 — Le travail à l’heure des robots
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le travail à l’heure des robots](../../../static/study/images/ce/10beb81b15415767b170.webp)
+Les champs de mise en œuvre des robots sont légion : production, services, gestion des données, vie urbaine, sécurité, loisirs, domotique… Leur arrivée donne lieu à des transformations inédites et à des problématiques nouvelles, ==souvent mythiques==.
+
+Un univers professionnel où tout serait régi par des robots ? Voilà qui est encore ==loin de la réalité==.
+
+Si l’automatisation a fait disparaître des emplois, ==elle en a aussi créé d’autres==. ==Surtout==, elle a bouleversé ==le fonctionnement de l’entreprise==, faisant peser une forte pression sur les salariés, tenus de ==maintenir la continuité de la production== dans des processus toujours plus complexes.
 
 **Question 37.** Quelle est la conséquence de la robotisation dans le monde professionnel ?
 
@@ -258,10 +268,14 @@ Although automation has eliminated jobs, it has also created others. Above all, 
 
 ## Test 39 · Q36 — La place des introvertis au travail
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La place des introvertis au travail](../../../static/study/images/ce/dd44b7942ebafc2f44c9.webp)
+Imaginez un instant que ==nos espaces de travail== soient inadaptés à la moitié des salariés : vous trouverez cela pour le moins troublant, voire inacceptable. C’est pourtant le cas pour les personnes introverties qui, selon des recherches, représentent entre un tiers et la moitié de la population mondiale.
+
+==Travail de groupe==, réseaux sociaux, « open space » : l’économie moderne ==exige d’interagir==, faisant de ==l’aisance en public== un avantage non négligeable dans le milieu professionnel. Les cultures d’entreprises qui mettent constamment en avant ==les échanges avec autrui== finissent par dévaloriser l’identité des introvertis dont les capacités ==ne sont pas suffisamment sollicitées==.
+
+D’après actualites-du-jour.eu.
 
 **Question 36.** Que dénonce l’auteur de l’article ?
 
@@ -298,7 +312,7 @@ Group work, social networks, open-plan offices: the modern economy demands inter
 
 **C.** Social networks appear alongside group work and open offices because all three encourage interaction. Nothing suggests that introverts don’t know how to use the technology or need training.
 
-**D.** Think of a capable employee who works best alone. If work always takes place in groups or in a shared open room, that person may get few chances to show what they can do. **The writer criticizes a way of organizing work that makes constant interaction the norm and underuses introverts’ abilities.**
+**D.** *Travail de groupe* and the need to interact favour employees who are comfortable speaking in public. Introverts’ abilities *ne sont pas suffisamment sollicitées*, aren’t used enough. **The writer questions how workplaces organize work**, not the employees’ skills.
 
 </details>
 
@@ -328,10 +342,12 @@ Group work, social networks, open-plan offices: the modern economy demands inter
 
 ## Test 39 · Q35 — Le dôme de Jean Nouvel dans le paysage
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le dôme de Jean Nouvel dans le paysage](../../../static/study/images/ce/60f35220e964957a145f.webp)
+L’homme est de noir vêtu. Son crâne, nu, joue avec la lumière. Tout est dit, tout est là, dans ce jeu d’ombre et de clarté qui fait d’==un bâtisseur un poète==. Jean Nouvel façonne le mystère pour insuffler du vivant aux édifices au cœur de pierre et ==bâtit sans dénaturer==.
+
+Cet architecte éclairé n’exige rien, il convie cette émotion, suscite une apparition. Pour sa dernière création, l’œil découvre une ville-musée aux formes douces, un dôme qui semble né des mains d’==une dentellière==. Le dôme repose sur quatre piliers pour ==gagner en légèreté== et ==s’allier au paysage==, ==trait d’union avec les nuages==.
 
 **Question 35.** Quelle particularité de Jean Nouvel est louée dans cet article ?
 
@@ -396,10 +412,12 @@ This enlightened architect demands nothing. He invites us to feel that emotion a
 
 ## Test 39 · Q34 — Les métiers du bâtiment face à la demande écologique
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les métiers du bâtiment face à la demande écologique](../../../static/study/images/ce/b25009cde26f62fbedb6.webp)
+SUR LE CHEMIN DE LA BIO-CONSTRUCTION
+
+Depuis quelque temps, la conscience écologique s’est considérablement aiguisée. Les particuliers ont même ==une idée précise== de ce qu’ils veulent comme habitat. En conséquence, les projets de logements 100 % écologiques deviennent l’obsession de tous les cabinets d’architectes : construction basse consommation, rénovation énergétique, maison passive... ==Il s’agit maintenant== d’adapter l’offre du marché et d’==élargir les domaines de compétences== des professionnels, notamment au sein des ==entreprises de construction==. D’autant plus que, selon un grand nombre de spécialistes, la construction – quand elle est mise en œuvre – représente un gain pour tout le monde, pour le promoteur comme pour l’acheteur.
 
 **Question 34.** Selon l’auteur, quel est le défi de la bio-construction ?
 
@@ -459,10 +477,12 @@ Environmental awareness has sharpened considerably in recent times. Individuals 
 
 ## Test 39 · Q33 — La gratuité des transports en commun
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La gratuité des transports en commun](../../../static/study/images/ce/edebaa10db66cf476dd0.webp)
+Certains économistes spécialisés dans la politique en matière de mobilité estiment que la gratuité des transports en commun n’est pas souhaitable. Pour eux, la question de savoir ==qui va les financer== est ==un peu simpliste== :
+
+« La gratuité existe déjà dans notre pays. Il y a une quinzaine de réseaux en dehors de l’Île-de-France qui le font déjà totalement. Le problème actuel est celui des ressources. ==En effet==, les réseaux des grandes métropoles ne sont pas formatés pour pouvoir ==absorber ce supplément de fréquentation==. Et donc de ce point de vue, il n’est pas possible de se poser la question de la gratuité, avant de savoir ==quelle offre== sera proposée aux usagers qui voyagent sur le réseau. »
 
 **Question 33.** D’après ces spécialistes, quel est le fond du problème de la gratuité des transports ?
 
@@ -525,10 +545,14 @@ Some economists who specialize in transport policy think making public transport
 
 ## Test 39 · Q32 — Le professeur face aux sources numériques
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le professeur face aux sources numériques](../../../static/study/images/ce/4044d6ebe9f703a56bb1.webp)
+Le numérique bouleverse profondément l’enseignement, mais, d’après le philosophe Marcel Gauchet, on aura plus que jamais besoin de professeurs et d’écoles. Excellent moyen de stimuler la curiosité, le numérique pousse à chercher, à creuser encore. Surtout, il enseigne une chose essentielle : personne ne sait et, nulle part, il n’existe de ==détenteur ultime du savoir==.
+
+Ainsi, les élèves sont de plus en plus en contact avec des ==sources hétéroclites== et cela constitue un changement majeur en termes pédagogiques.
+
+L’enseignant est alors celui qui va expliquer qu’il existe ==plusieurs versions d’une même chose== et que savoir, c’est ==se confronter à l’incertitude== et non réciter bêtement des connaissances.
 
 **Question 32.** Selon Marcel Gauchet, quel va être le rôle de l’enseignant auprès des élèves ?
 
@@ -592,10 +616,11 @@ The teacher’s role then is to explain that there are several versions of the s
 
 ## Test 39 · Q31 — Les Millennials au travail
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les Millennials au travail](../../../static/study/images/ce/9f111d37f33043b7c982.webp)
+Là où leurs prédécesseurs rêvaient d’un contrat à durée indéterminée, les Millennials (génération née entre 1980 et 2000) sont ==en quête d’expériences diversifiées==. Beaucoup ont déjà connu le chômage et ont conscience de l’obsolescence de leurs compétences et de leur diplôme, d’où leur sentiment de n’avoir rien à perdre.
+L’heure n’est plus à la relation de ==subordination==, mais à la ==coopération==. Au quotidien, il y a de quoi déconcerter les managers… Un Millennial accepte qu’on lui explique ==le sens du travail== mais ==pas la manière de le faire==. Face à ces collaborateurs qui font rimer bien-être professionnel avec connexion, confiance, autonomie et flexibilité, il faut en finir avec le syndrome de la ==hiérarchie pyramidale==.
 
 **Question 31.** Qu’apprend-on sur les Millennials dans le monde du travail ?
 
@@ -653,10 +678,14 @@ The time for subordination is over; the time for cooperation has arrived. In eve
 
 ## Test 39 · Q30 — Quelques astuces pour les révisions
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quelques astuces pour les révisions](../../../static/study/images/ce/b3b2676fb035f700d7f9.webp)
+Quelques astuces pour optimiser les révisions.
+
+Lors des révisions pour un examen, l’acquisition des connaissances s’opère plus facilement ==en jonglant== avec la mémoire visuelle et la mémoire auditive. Comme la part des deux peut varier d’une personne à l’autre, c’est à chacun de mesurer la méthode qui lui paraît la plus efficace.
+
+==Il est inutile== d’intégrer des notions ==par cœur== : ==mieux vaut== se détacher des termes employés, pour ==s’approprier les connaissances== et ==les exprimer différemment==. Enfin, une bonne hygiène de vie et des activités variées constituent un gage de réussite et permettent de limiter le stress : il est indispensable de s’aérer l’esprit et de faire des pauses.
 
 **Question 30.** D’après cette personne, que faut-il éviter de faire quand on révise ?
 
@@ -722,10 +751,12 @@ There’s no point in learning concepts by heart. It’s better to look beyond t
 
 ## Test 39 · Q29 — Sur les routes d’Europe
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Sur les routes d’Europe](../../../static/study/images/ce/75da46a90f6b6c53828d.webp)
+Parcourir les routes d’Europe l’été, beaucoup de touristes le font ==sans forcément connaître== les règles en vigueur dans chacun des pays. ==Ce qu’il faut savoir==, c’est qu’il existe des différences qui peuvent être notables ==selon les législations==.
+
+==Alors que== la vitesse maximale sur autoroute est de 130 km/h en France, elle n’est que de 120 km/h en Belgique, en Espagne ou au Portugal. ==Quant au== taux d’alcoolémie toléré, ==il varie== de 0,8 g/l en Irlande à zéro en République tchèque.
 
 **Question 29.** Que fait l’auteur de cet article ?
 
@@ -790,10 +821,17 @@ Whereas the motorway speed limit is 130 km/h in France, it’s only 120 km/h in 
 
 ## Test 39 · Q28 — Peut-on mesurer le bonheur ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Peut-on mesurer le bonheur ?](../../../static/study/images/ce/70bd67847e3d5105add5.webp)
+Est-on plus heureux
+quand on est riche ?
+quand on croit en Dieu ?
+quand on vit en couple ?
+
+Depuis quelques décennies, de nombreuses recherches concernant le bien-être sont menées sur les facteurs sociaux et psychologiques qui favorisent ou non le bonheur.
+
+==On pourrait penser== que le bien-être est un phénomène ==subjectif==, inaccessible donc à l’investigation scientifique et à la mesure. ==Or==, grâce à ==des instruments divers== mis en place depuis plus de trente ans pour mesurer ==le niveau de satisfaction== de vie des individus et des populations, des méthodologies diverses ont été mises au point pour permettre de mesurer la qualité de vie ==telle qu’elle est perçue==.
 
 **Question 28.** Qu’apprend-on sur le bien-être dans cet article ?
 
@@ -861,10 +899,14 @@ You might think that well-being is subjective and therefore beyond the reach of 
 
 ## Test 39 · Q27 — Le choix d’une prothèse
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le choix d’une prothèse](../../../static/study/images/ce/2536dfaca412311faa0a.webp)
+Quand on choisit une voiture, ==on compare== les prix et les performances avant de faire son choix. Mais quand il s’agit d’une prothèse de hanche ou de sein, on prend ==ce que le spécialiste impose==. On ne se sent souvent ni le droit, ni le courage, ni la capacité de vérifier si le matériel proposé est le plus adapté ou si le médecin est sous influence des fabricants. Ce qui explique ==cette confiance totale== accordée au médecin.
+
+Cet abandon du patient à son médecin ou à l’hôpital exige donc ==en retour une éthique et un professionnalisme sans faille== de l’univers médical qui doit notamment ==se protéger du marketing== très agressif des fabricants du matériel.
+
+D’après Le Soir
 
 **Question 27.** Que souligne l’article au sujet des prothèses ?
 
@@ -930,10 +972,18 @@ When patients put themselves in the hands of a doctor or hospital like this, the
 
 ## Test 39 · Q26 — « Tisseuses de rêves », un voyage hors des montagnes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![« Tisseuses de rêves », un voyage hors des montagnes](../../../static/study/images/ce/fadbadba88ef177086b1.webp)
+FILM DOCUMENTAIRE
+
+« TISSEUSES DE RÊVES »
+
+Mères, filles, grand-mères, une poignée de femmes berbères travaillent dur aux tâches domestiques comme à la fabrication de tapis traditionnels. Dans une économie autarcique, elles restent ==sans autonomie financière==, ni reconnaissance de leur talent. Elles veulent farouchement ==s’arracher à leur condition== et offrir études et avenir à leurs enfants.
+
+D’Essaouira, sur la côte atlantique, leur parviennent les nouvelles de femmes, ==semblables à elles==, qui ==ont créé des coopératives== de production d’huile d’Argan et changé leurs vies. Taaborth et Erkia partent en exploratrices et, éblouies, rapportent à leurs sœurs les images de ce premier voyage hors de leurs montagnes et ==un espoir==.
+
+D’après amc2-production.
 
 **Question 26.** De quoi traite le documentaire sur les femmes berbères ?
 
@@ -1005,10 +1055,12 @@ From Essaouira on the Atlantic coast, news reaches them of women like themselves
 
 ## Test 39 · Q25 — L’épuisement et la vie privée
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’épuisement et la vie privée](../../../static/study/images/ce/0ac910c85f3b667a1bdf.webp)
+Le syndrome d’épuisement professionnel est-il ==uniquement== lié au monde du travail ? Si l’on considère la sphère privée, ==certains médecins== préfèrent utiliser le terme de surcharge mentale. Pour le docteur Marie-Pierre Guilho-Bailly, médecin-psychiatre spécialisée en pathologie professionnelle, il est indispensable de ne pas étendre le concept de ce syndrome à toutes les situations d’épuisement engendrées par la vie personnelle, familiale ou sociale.
+
+==À son sens==, le seul syndrome d’épuisement professionnel qui puisse être retenu concernant le milieu familial renvoie au travail des aidants familiaux. ==Toutefois==, des études tendent à montrer que ==les symptômes peuvent survenir== également dans la vie personnelle, notamment chez ==certains parents== particulièrement épuisés.
 
 **Question 25.** Qu’apprend-on à propos du syndrome d’épuisement professionnel ?
 
@@ -1072,10 +1124,20 @@ In her view, the only situation in a family setting that qualifies as occupation
 
 ## Test 39 · Q24 — Journée portes ouvertes à Polytech Tours
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Journée portes ouvertes à Polytech Tours](../../../static/study/images/ce/b9331f39d4aa9afaa7be.webp)
+Journée « ==Portes Ouvertes== » à Polytech Tours
+
+Venez rencontrer les étudiants, enseignants et associations de Polytech Tours.
+
+Le samedi 12 février, de 9 h à 16 h, sans interruption.
+
+→ Espaces d’information présents sur les trois sites de l’école.
+→ ==Présentation des études== et des ==métiers d’ingénieur== par les responsables des spécialités ==sur chaque site==.
+→ Visites guidées des salles de travaux pratiques, des centres de documentation, des laboratoires de recherche et de langues.
+→ Démonstrations de ==projets réalisés dans nos cursus==.
+→ Présentation des associations étudiantes.
 
 **Question 24.** Quel est l’objectif de cette journée ?
 
@@ -1145,10 +1207,14 @@ Saturday, February 12, from 9 a.m. to 4 p.m., with no break.
 
 ## Test 39 · Q23 — Le sandwich devant l’écran
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le sandwich devant l’écran](../../../static/study/images/ce/f408045eeda00018584c.webp)
+Un salarié qui avale un sandwich devant l’écran ==en guise de pause déjeuner== offre à son employeur 128 heures de travail ==non rémunéré==, soit seize jours pleins, ont calculé des chercheurs britanniques.
+
+==Interrogés sur leurs motivations==, ces salariés expliquent se sentir trop coupables de s’arrêter de travailler. En ces temps de compétition exacerbée entre les salariés, ==ce serait interprété comme un manque d’efficacité==.
+
+Un médecin rappelle ==pourtant== que « faire des pauses régulières, se lever et marcher aide à s’aérer l’esprit » pendant sa journée de travail. « Prendre une pause déjeuner prépare à une après-midi productive », poursuit-il.
 
 **Question 23.** D’après cet article, pourquoi certains salariés travaillent pendant la pause déjeuner ?
 
@@ -1213,10 +1279,12 @@ Yet a doctor points out that “taking regular breaks, getting up and walking ar
 
 ## Test 39 · Q22 — L’expérience de Greta Taubert
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’expérience de Greta Taubert](../../../static/study/images/ce/b3665a7902132ae81915.webp)
+==Pendant un an==, la journaliste allemande Greta Taubert a décidé de quitter la société de consommation ==sans quitter son appartement berlinois==. Pendant cette expérience, elle a bu, mangé, s’est habillée ==sans payer== : elle a échangé jupes et pantalons avec ses voisines, planté des légumes dans un jardin collectif. Pour ses vacances, elle est allée chez des amis en faisant de l’auto-stop.
+
+« ==Aujourd’hui==, ==je suis contente de ne plus== vivre aussi radicalement, ==c’était difficile==, mais je cherche à intégrer dans mon quotidien ce que j’ai appris », explique-t-elle.
 
 **Question 22.** Quel est le constat de Greta Taubert après son expérience ?
 
@@ -1277,10 +1345,12 @@ German journalist Greta Taubert decided to opt out of consumer society for a yea
 
 ## Test 39 · Q21 — De nouveaux sièges sur les boulevards parisiens
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![De nouveaux sièges sur les boulevards parisiens](../../../static/study/images/ce/501d553146ebb123668d.webp)
+Les bons vieux bancs verts sur les trottoirs parisiens ont de la concurrence. ==Depuis le mois de décembre==, sur certains boulevards, un nouveau mobilier urbain a fait son apparition, avec ==12 modèles== de banquettes, chaises et tabourets. ==Pour la première fois==, la Ville de Paris ==recueille l’avis des usagers et des riverains==.
+
+Le traditionnel banc en fonte et bois a-t-il encore de l’avenir au milieu de ce mobilier futuriste ?
 
 **Question 21.** Quelle est l’originalité de ce projet ?
 
@@ -1343,10 +1413,14 @@ Does the traditional cast-iron and wooden bench still have a future among all th
 
 ## Test 39 · Q20 — Des vacances pour les enfants curieux
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des vacances pour les enfants curieux](../../../static/study/images/ce/edcf771a57f5d9adbfec.webp)
+Les jours rallongent, la température monte, les arbres sont en fleurs, bref… l’été approche, et ==les grandes vacances== aussi.
+
+Mais savez-vous déjà comment vos enfants vont passer ces deux mois ? Ils ont un besoin vital de ==se détendre== et ils sont ==curieux de tout==.
+
+De votre côté, vous cherchez des solutions pratiques et des vacances intelligentes et sûres. Nous vous proposons ==des ateliers scientifiques== passionnants dans ==des centres de vacances== rigoureusement sélectionnés. Alors, appelez-nous vite !
 
 **Question 20.** Qu’offrent ces centres de vacances ?
 
@@ -1408,10 +1482,12 @@ For your part, you want practical solutions and a safe, stimulating holiday. We 
 
 ## Test 39 · Q19 — Pour des frites dorées et croquantes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Pour des frites dorées et croquantes](../../../static/study/images/ce/c3fbd4eb46327ad5183e.webp)
+Des études de marché récentes montrent que les frites signent leur grand retour. Leur cote de popularité ne se dément pas, mais elles doivent être préparées ==dans les règles de l’art== : pour des frites dorées, ==moelleuses dedans, croquantes dehors==, ==il faut== les cuire, puis les frire ==en deux temps==.
+
+Si la Belgique et la France s’en disputent la paternité, ==on n’en a toujours pas trouvé l’origine==. Avec le bond spectaculaire du burger dont elles sont l’accompagnement idéal, les frites sont fortement consommées au restaurant.
 
 **Question 19.** Que révèle cet article sur les frites ?
 
@@ -1471,10 +1547,12 @@ Although Belgium and France both claim to have invented them, their origins have
 
 ## Test 39 · Q18 — Un livre pour les futurs étudiants
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un livre pour les futurs étudiants](../../../static/study/images/ce/ca1ef94b17821d3eee32.webp)
+La question de ==l’orientation== est fondamentale et se pose inévitablement au moment de commencer des études universitaires. Comment ==faire le bon choix== ? Sur quelles bases ? ==Quel parcours== sera le mieux adapté à la personnalité scolaire et psychologique, aux capacités de l’étudiant ?
+
+Un livre, édité par le magazine L’Étudiant, propose ==une démarche progressive== qui aide à définir un projet ==en fonction des goûts== et d’==un objectif professionnel==.
 
 **Question 18.** Que peut-on trouver dans ce livre ?
 
@@ -1536,10 +1614,12 @@ A book published by the magazine L’Étudiant offers a step-by-step approach to
 
 ## Test 39 · Q17 — Des gants pour les jours de grand froid
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Des gants pour les jours de grand froid](../../../static/study/images/ce/055ee722b39e37d3337d.webp)
+En hiver et à l’extérieur, pour piloter n’importe quel appareil à écran tactile, il faut ==enlever ses gants==, au risque d’attraper des engelures par les temps de grand froid.
+
+Plus de risque de se geler les mains désormais avec ce modèle de gants en chevreau doublé de soie. ==Les perforations au niveau de l’index== permettent ==un meilleur contact== avec l’écran tactile. On pourra être à la pointe de la technologie et de la mode. Mais être à la page a un prix, la paire de gants est plus chère que l’appareil à écran tactile : ==370 euros==.
 
 **Question 17.** Quelle est la particularité de ces gants ?
 
@@ -1599,10 +1679,14 @@ Now, with these silk-lined kidskin gloves, there’s no more risk of freezing yo
 
 ## Test 39 · Q16 — Le rendez-vous de Sarah et Amélie
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le rendez-vous de Sarah et Amélie](../../../static/study/images/ce/581fe72b922d571d5adc.webp)
+Amélie,
+
+==Pour le concert== de ce soir, ==on se retrouve== à 19 h 30 ==devant le bar== rue Daunou. Il y a un grand restaurant ==à côté==, ==tout près du théâtre== de l’Odéon. Le concert ==commence à 20 h 30==.
+
+Sarah
 
 **Question 16.** Que vont faire les deux femmes ce soir ?
 
@@ -1664,10 +1748,10 @@ Sarah
 
 ## Test 39 · Q15 — L’hiver à Seillac
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![L’hiver à Seillac](../../../static/study/images/ce/ba4fcdfd6ba3a4ebeaa3.webp)
+Vous voulez aller ==à la montagne== en hiver mais ==vous n’aimez pas skier== ? Ce n’est pas un problème : il y a ==d’autres possibilités== ! Venez chez nous à Seillac : paysages magnifiques, ==marches dans la neige==, ==piscine== et ==installations sportives== disponibles.
 
 **Question 15.** Qu’est-ce que cette publicité propose ?
 
@@ -1694,7 +1778,7 @@ Would you like to go to the mountains in winter but don’t enjoy skiing? No pro
 
 **Answer: A**
 
-**A.** You can walk in the snow, swim or use the sports facilities. These are all things visitors can do for fun without skiing. **The list offers a choice of leisure activities.**
+**A.** *Vous n’aimez pas skier* sets up the problem. *D’autres possibilités* introduces walks in the snow, swimming and other sports. **These are leisure activities visitors can enjoy without skiing.**
 
 **B.** The scenery may be rural, but the destination is introduced as *la montagne*. The ad is answering “What else can I do there?” rather than selling a countryside holiday.
 
@@ -1727,10 +1811,12 @@ Would you like to go to the mountains in winter but don’t enjoy skiing? No pro
 
 ## Test 39 · Q14 — La carte Scène+ à Paris
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La carte Scène+ à Paris](../../../static/study/images/ce/7f172063508641a11b2a.webp)
+Après les cartes de cinéma illimitées, la carte Scène+ ! Paris est la première ville à tester cette formule : ==des places à tarifs réduits== à utiliser quand on veut, dans ==quarante théâtres== environ, ==pour aller voir plus de 150 pièces==. On achète la carte, valable ==un mois ou un semestre== et on peut aller dans les petites scènes de théâtre parisiennes qui accueillent surtout ==des comédies populaires== plutôt que des pièces classiques.
+
+D’après Télérama.
 
 **Question 14.** Que peut-on faire avec la carte Scène ?
 
@@ -1791,10 +1877,12 @@ After unlimited cinema passes, here comes the Scène+ card! Paris is the first c
 
 ## Test 39 · Q13 — Une annonce à la mairie de Rouen
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une annonce à la mairie de Rouen](../../../static/study/images/ce/985783949638f04efc85.webp)
+Vous travaillez à la mairie de Rouen, vous êtes musicien et ==vous jouez d’un instrument depuis plusieurs années== ?
+
+==Rejoignez l’orchestre== des ==agents de la ville== de Rouen ! ==Les répétitions== reprennent en septembre (à la fin des congés d’été) et ont lieu ==les jeudis== entre 12 h et 13 h 30 au conservatoire de la ville.
 
 **Question 13.** Qu’est-ce qui est proposé aux agents de la mairie ?
 
@@ -1856,10 +1944,14 @@ Join the orchestra for City of Rouen employees! Rehearsals start up again in Sep
 
 ## Test 39 · Q12 — Pourquoi acheter des produits bio ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Pourquoi acheter des produits bio ?](../../../static/study/images/ce/18b7642fce8c15af4d3c.webp)
+Selon les résultats d’un sondage, ==7 Français sur 10== déclarent acheter régulièrement des produits bio. Avec, par ordre de préférence, les fruits et légumes, le lait et les produits laitiers, les œufs, l’épicerie puis la viande. Pour ==les deux tiers== des personnes interrogées, ==la santé est l’argument prioritaire==, ==devant les considérations écologiques==.
+
+Ce bond de la vente des produits bio doit beaucoup à l’intérêt des grandes surfaces pour ce marché qui rapporte, mais aussi au développement des enseignes spécialisées.
+
+Cet appétit des Français a de quoi rassurer tous ceux qui pouvaient s’inquiéter des débouchés de la filière bio, suite aux nombreuses reconversions agricoles.
 
 **Question 12.** D’après ce texte, pourquoi les Français consomment-ils des produits bio ?
 
@@ -1924,10 +2016,12 @@ This enthusiasm among French consumers should reassure anyone who was worried ab
 
 ## Test 39 · Q11 — Une nuit dans les arbres
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une nuit dans les arbres](../../../static/study/images/ce/be2d74a249b1450613a6.webp)
+Vous souhaitez vivre une expérience qui sort de l’ordinaire ? ==Réservez une nuit== dans l’une de ==nos maisons dans les arbres== !
+
+==Intérieur confortable==, ==sensation d’aventure==, ==réveil aux bruits de la nature==, tout est prévu pour un séjour inoubliable !
 
 **Question 11.** Qu’est-ce que cette annonce propose ?
 
@@ -1988,10 +2082,10 @@ A comfortable interior, a sense of adventure, waking up to the sounds of nature:
 
 ## Test 39 · Q10 — La Carte Jeunes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La Carte Jeunes](../../../static/study/images/ce/2daea805918762afbb72.webp)
+L’Union européenne va offrir « une Carte Jeunes » aux étudiants du continent qui ont vingt ans cette année. ==Pendant un mois maximum==, les jeunes pourront ==prendre le train gratuitement== pour ==visiter plus de quinze pays==.
 
 **Question 10.** Qu’est-ce qui est proposé aux jeunes Européens ?
 
@@ -2047,10 +2141,16 @@ The European Union is going to offer a “Youth Card” to students on the conti
 
 ## Test 39 · Q9 — Portes ouvertes au Studio Céline
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Portes ouvertes au Studio Céline](../../../static/study/images/ce/21a927acae5fe5e9769d.webp)
+Studio Céline
+
+L’école de danse « Studio Céline » ==ouvre ses portes au public== le 16 septembre.
+
+==C’EST GRATUIT== : ==venez essayer nos cours toute la journée==.
+
+Au programme : ==salsa==, ==tango==, danse moderne et un goûter (boissons et gâteaux) !
 
 **Question 9.** Qu’est-ce que cette école de danse propose ?
 
@@ -2116,10 +2216,17 @@ On the programme: salsa, tango, modern dance and an afternoon snack with drinks 
 
 ## Test 39 · Q8 — Une offre du centre de français
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Une offre du centre de français](../../../static/study/images/ce/4f4d11c5c1eba0cae91e.webp)
+Chers étudiants,
+
+Nous avons le plaisir de vous informer que notre centre vous offre ==moins de 10 % sur le prix de ses cours de français==. Vous pouvez bénéficier de cette offre spéciale pour ==un stage d’une ou plusieurs semaines de juin à septembre==.
+
+Vous trouverez le calendrier et le programme des formations sur notre site : www.coursdefrançais.org
+
+Cordialement,
+La responsable des cours
 
 **Question 8.** Dans ce message, que propose-t-on aux étudiants ?
 
@@ -2185,10 +2292,10 @@ The course coordinator
 
 ## Test 39 · Q7 — L’annonce de Rémi
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![L’annonce de Rémi](../../../static/study/images/ce/253277cd6314de4d29e6.webp)
+Je propose un 3 pièces ==en colocation== à partir du 1er septembre. Proche de la gare Montparnasse, chauffage au gaz, un salon et 2 chambres. ==Je recherche== une personne sérieuse, ==de préférence en école de commerce== pour ==préparer les examens ensemble==. Si vous êtes intéressé(e), appelez Rémi au 01.56.84.92.37.
 
 **Question 7.** À qui s’adresse cette annonce ?
 
@@ -2248,10 +2355,13 @@ I’m offering a three-room flat to share from September 1. It’s near Montparn
 
 ## Test 39 · Q6 — Une soirée Goût de France
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une soirée Goût de France](../../../static/study/images/ce/5f718bd368fc6d845c2e.webp)
+Le 21 mars prochain, l’événement Goût de France sera organisé ==dans des restaurants== du monde entier. ==2 000 chefs préparent un dîner== avec les meilleures spécialités de la cuisine française.
+
+==Choisissez vite votre table sur== :
+http://france.fr/fr/gout-france-good-france
 
 **Question 6.** Qu’est-ce qui est proposé aux lecteurs de cette annonce ?
 
@@ -2313,10 +2423,12 @@ http://france.fr/fr/gout-france-good-france
 
 ## Test 39 · Q5 — Un panneau à l’entrée du château
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Un panneau à l’entrée du château](../../../static/study/images/ce/605e2185cd389e4f3835.webp)
+VISITE DU CHÂTEAU
+
+==Gratuit== pour les ==moins de 12 ans==.
 
 **Question 5.** Quelle est l’information affichée sur ce panneau ?
 
@@ -2374,10 +2486,10 @@ Free for children under 12.
 
 ## Test 39 · Q4 — Des cartes postales en classe
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des cartes postales en classe](../../../static/study/images/ce/25ad40681727c4707b68.webp)
+Des élèves français ont envoyé un message sur internet ==afin de recevoir== des cartes postales ==du monde entier==. Ils ont reçu 8 000 réponses. L’instituteur explique : « ==En classe==, les élèves cherchent ==d’où viennent les cartes== et ils découvrent ==des capitales et des pays==. »
 
 **Question 4.** Qu’est-ce que ces élèves font avec les cartes postales ?
 
@@ -2436,10 +2548,14 @@ French schoolchildren posted a message online asking to receive postcards from a
 
 ## Test 39 · Q3 — Les cours du restaurant Chez nous
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Les cours du restaurant Chez nous](../../../static/study/images/ce/d1cde2c4862e35cc2a8b.webp)
+Cours de cuisine au restaurant Chez nous !
+
+==Ouverts aux petits et grands==.
+
+==Pour réserver==, ==appelez le== 04 25 69 35 14. ==Rendez-vous tous les mercredis== de 16 h 30 à 18 h, au 25 rue de la Grange, Bagneux.
 
 **Question 3.** Comment est-ce qu’on peut s’inscrire à cette activité ?
 
@@ -2502,10 +2618,14 @@ To book, call 04 25 69 35 14. Classes meet every Wednesday from 4:30 to 6 p.m. a
 
 ## Test 39 · Q2 — Un message urgent pour Julie
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un message urgent pour Julie](../../../static/study/images/ce/432a123258e80f406d9f.webp)
+==De== : standard@entreprise.fr
+À : duvaljulie@entreprise.fr
+==Objet== : message urgent
+
+==Rappelez monsieur Durand au 01 47 38 91 88==.
 
 **Question 2.** Que doit faire la destinataire de ce message ?
 
@@ -2568,10 +2688,14 @@ Please call Mr Durand back on 01 47 38 91 88.
 
 ## Test 39 · Q1 — Un message de Stéphane
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un message de Stéphane](../../../static/study/images/ce/89fa9c682a4abe800701.webp)
+Marion,
+
+Tu veux ==passer à la maison ce soir== pour ==boire un verre== ? ==On peut aussi== dîner ensemble et ==regarder un film==.
+
+Bisous, Stéphane
 
 **Question 1.** Où Marion est-elle invitée ?
 

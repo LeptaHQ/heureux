@@ -59,10 +59,10 @@ Try replacing the maps in Q31 with words. In Q39, do the same with the author’
 
 ## Test 3 · Q39 — Le téléphone et l’imagination du romancier
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le téléphone et l’imagination du romancier](../../../static/study/images/ce/0ef7dd2d28bb9a06e135.webp)
+J’ai la naïveté de penser qu’un peu d’imagination n’est pas totalement absurde lorsqu’on écrit des romans. Or, à mon sens, l’imagination est le fruit de deux choses fondamentales : l’ennui, à qui on donne trop souvent un mauvais rôle, et l’observation, qui n’est pas seulement un terme médical. Il s’avère que le téléphone intelligent, ce charmant objet, si nécessaire, si vital, fait peu à peu disparaître ces deux activités de fainéants du cerveau humain que sont ==l’ennui et l’observation==. Pourquoi s’ennuyer quand on peut regarder des vidéos de chaton ou des notifications Facebook ==de la plus haute importance== dans une salle d’attente ? En somme, grâce à ce téléphone intelligent, vous pouvez regarder ==en permanence== le résultat de l’imagination brillante des autres (==au détriment de la vôtre==).
 
 **Question 39.** Quelle est l'attitude de l'auteur vis-à-vis du téléphone intelligent ?
 
@@ -93,7 +93,7 @@ I may be naïve, but I think a little imagination is not entirely absurd when wr
 
 **B.** This broadly questions the phone’s benefits. The more precise clue is *en permanence*: constant use crowds out time to think, not every use of the device.
 
-**C.** The author’s criticism focuses on using the phone constantly: it makes boredom and observation disappear, and people watch others’ imagination “at the expense of” their own. That points to **excessive use**.
+**C.** *En permanence* means “all the time.” The author jokes that you can keep watching other people’s imagination at work *au détriment de la vôtre*, at the expense of your own. **It’s constant phone use that worries the author.**
 
 **D.** This reads *ce charmant objet* as admiration. The author describes a loss of imagination, not a technical achievement worth celebrating.
 
@@ -120,10 +120,11 @@ I may be naïve, but I think a little imagination is not entirely absurd when wr
 
 ## Test 3 · Q38 — L’agriculture a-t-elle changé notre façon de parler ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’agriculture a-t-elle changé notre façon de parler ?](../../../static/study/images/ce/69ae3e4c655de180a882.webp)
+Les sons [v] et [f] produits avec la lèvre inférieure qui va vers les dents supérieures seraient apparus suite à l’invention de l’agriculture au néolithique. Une étude récente semble confirmer la théorie élaborée il y a 50 ans par le linguiste Charles Hockett selon laquelle ==les pratiques agricoles et l’alimentation influencent la manière dont on produit les sons==. Cette étude fait débat dans la communauté scientifique. En effet, en linguistique, ==on a coutume d’expliquer les évolutions langagières par des changements culturels et non biologiques==. En outre, cette recherche ==contredit l’hypothèse bien ancrée== selon laquelle ==la diversité phonétique du langage humain existe depuis l’apparition de notre espèce==.
+D’après franceculture.fr
 
 **Question 38.** Pourquoi cette étude est-elle critiquée ?
 
@@ -153,7 +154,7 @@ The sounds [v] and [f], produced by bringing the lower lip toward the upper teet
 
 **A.** This mistakes testing an earlier theory for plagiarism. The passage names Hockett and says the new study appears to confirm his theory.
 
-**B.** The passage gives two reasons the study is controversial: linguists usually explain language change culturally, not biologically, and the study contradicts a long-established hypothesis. Those are **established ideas being challenged**.
+**B.** Linguists usually look for causes that are *culturels et non biologiques*. This study suggests a physical explanation and *contredit l’hypothèse bien ancrée*, contradicts a long-held view. **It’s controversial because it challenges established theories.**
 
 **C.** This confuses a disputed hypothesis with an untestable one. The disagreement concerns the explanation of language change, not whether evidence can be gathered.
 
@@ -182,10 +183,10 @@ The sounds [v] and [f], produced by bringing the lower lip toward the upper teet
 
 ## Test 3 · Q37 — Deux regards sur la bioéthique
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Deux regards sur la bioéthique](../../../static/study/images/ce/0f54650dabaac145f4ef.webp)
+La bioéthique fait l’objet d’une polémique qui confronte deux écoles. Pour la première, composée de chercheurs et de rationalistes, le progrès scientifique ne saurait être limité. La recherche entraînera l’éradication des maladies génétiques et permettra même de les prévoir. On en viendra à un eugénisme contrôlé qui améliorera l’espèce humaine et les dépenses de santé publique seront allégées. ==La seconde école==, des philosophes ou des ecclésiastiques, ==affirme ses craintes== en ce qui concerne la pratique d’un eugénisme scientifique : il permettra la sélection efficace des embryons et ouvrira ==de plus en plus largement== ses critères de choix à des ==exigences non pathologiques==. Pour eux, il est impossible de déterminer les tares inconciliables avec l’humain, puisque certains individus en ont fait l’origine même de leur génie.
 
 **Question 37.** Sur quoi portent les réserves des partisans de la seconde école ?
 
@@ -218,7 +219,7 @@ Bioethics is the subject of a controversy between two schools of thought. The fi
 
 **C.** This asks who pays for research. Public health spending is mentioned, but no research funding arrangement is debated.
 
-**D.** The second school fears embryo selection and ever-wider criteria for choosing traits, including criteria unrelated to disease. That is concern about **eugenic selection and genetic “improvement” going too far**.
+**D.** The concern is that selection would extend to *exigences non pathologiques*, preferences unrelated to illness. **Choosing traits beyond what’s needed to prevent disease is where the critics fear genetic selection could go too far.**
 
 </details>
 
@@ -243,10 +244,10 @@ Bioethics is the subject of a controversy between two schools of thought. The fi
 
 ## Test 3 · Q36 — Les robots dans l’entreprise
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les robots dans l’entreprise](../../../static/study/images/ce/6502e14fcbaa35e3506c.webp)
+Les champs de mise en œuvre des robots sont légion : production, services, gestion des données, vie urbaine, sécurité, loisirs, domotique... Leur arrivée donne lieu à des transformations inédites et à des problématiques nouvelles, souvent mythifiées. Un univers professionnel où tout serait régi par des robots ? Voilà qui est encore loin de la réalité. Si l’automatisation a fait disparaître des emplois, elle en a aussi créé d’autres. ==Surtout==, ==elle a bouleversé le fonctionnement de l’entreprise==, faisant peser une forte pression sur les salariés, tenus de ==maintenir la continuité de la production== dans des ==processus toujours plus complexes==.
 
 **Question 36.** Quelle est la conséquence de la robotisation ?
 
@@ -279,7 +280,7 @@ Robots are being used in many areas: production, services, data management, urba
 
 **C.** This assumes a net improvement in unemployment. Jobs were both lost and created, and the text gives no overall unemployment trend.
 
-**D.** The passage explicitly says **automation “has changed how the company operates”** and describes more complex processes and pressure on employees. That supports D.
+**D.** *Surtout* introduces the main change: automation *a bouleversé le fonctionnement de l’entreprise*. Employees now have to keep increasingly complex processes running. **What changed was how work is organized**, not just how many jobs exist.
 
 </details>
 
@@ -304,10 +305,10 @@ Robots are being used in many areas: production, services, data management, urba
 
 ## Test 3 · Q35 — Un roman sans intrigue ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un roman sans intrigue ?](../../../static/study/images/ce/27e4dccdb687239b6022.webp)
+L’ambition de cet auteur : ==changer l’art d’écrire==, rien de moins. Mais cela est dit sans emphase, d’un ton dubitatif, fataliste presque : « ==Changer l’art d’écrire==, chaque écrivain le fait à sa façon. Je voudrais le faire de façon absolue, radicale, ==en abolissant totalement les histoires, l’intrigue==, bien qu’il y ait toujours, en fait, des sortes de ==micro-narrations== dans mes livres. J’ai l’idée qu’il est encore trop tôt pour savoir ce que j’ai apporté ou pas. Cela dit, lorsque vous écrivez, vous êtes tellement occupé à essayer de résoudre les problèmes techniques qui se posent à chaque instant que vous n’avez pas le temps d’avoir beaucoup d’idées générales. »
 
 **Question 35.** De quelle manière cet auteur veut-il réaliser son ambition ?
 
@@ -334,7 +335,7 @@ This author’s ambition is nothing less than to change the art of writing. But 
 
 **Answer: A**
 
-**A.** The author says they want to do away with stories and plot. That is **a radical departure from familiar narrative conventions**, so A fits.
+**A.** *En abolissant totalement* means “by doing away with completely.” What goes? *Les histoires, l’intrigue*: stories and plot. **Giving up those familiar features breaks with the traditional novel.**
 
 **B.** This suggests finding fresh inspiration, but the author wants to change narrative form by removing plot, not find new story ideas.
 
@@ -365,10 +366,10 @@ This author’s ambition is nothing less than to change the art of writing. But 
 
 ## Test 3 · Q34 — La semaine de quatre jours à l’école
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La semaine de quatre jours à l’école](../../../static/study/images/ce/f14586862aa0f3629f45.webp)
+Très controversée, la semaine de quatre jours à l’école est dénoncée dans un rapport parlementaire. Les députés proposent de revenir à la semaine de quatre journées et demie et de réduire la période des vacances estivales. La mission parlementaire livre des conclusions sévères à l’encontre du rythme scolaire actuel, qui serait « aberrant » et « délirant » pour les écoliers. Selon un député, on peut dire, a posteriori, que c’est une erreur, « ==on a privilégié le rythme des parents et des enseignants au détriment de celui des enfants== », dit-il. En France, la scolarisation annuelle est de 144 jours, contre une moyenne de 180 pour les pays développés. « Il faut lisser le temps scolaire », estime une experte.
 
 **Question 34.** Que reprochent les députés à la semaine de quatre jours ?
 
@@ -399,7 +400,7 @@ The four-day school week, which is highly controversial, is criticized in a parl
 
 **B.** This assumes a legal requirement. The figure of 180 days is an international average, not a law France is said to violate.
 
-**C.** The MP’s quoted criticism is that the schedule **prioritized parents’ and teachers’ rhythms “at the expense of” children**. That directly supports C.
+**C.** *On a privilégié* tells you whose needs came first: the parents’ and teachers’. *Au détriment de celui des enfants* means the children’s rhythm suffered as a result. **The criticism is that the timetable suits adults first.**
 
 **D.** This turns criticism of the timetable into a causal claim about school failure. The report cites no such effect on achievement.
 
@@ -426,10 +427,10 @@ The four-day school week, which is highly controversial, is criticized in a parl
 
 ## Test 3 · Q33 — Pourquoi les cimes des arbres ne se touchent pas
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Pourquoi les cimes des arbres ne se touchent pas](../../../static/study/images/ce/5f5e667aa1b562c0b69a.webp)
+C’est un étonnant phénomène, appelé couronne de timidité : le feuillage de certains arbres n’entre jamais en contact avec celui des autres, créant des frontières entre les feuilles et des chemins de lumière. Dans certaines forêts, en observant les cimes des arbres, un labyrinthe de lumière se dessine entre les feuillages, ==comme si== les arbres laissaient volontairement ==une barrière polie== d’une trentaine de centimètres pour éviter d’entrer en contact. Cet espace laisserait filtrer la lumière, essentielle à la photosynthèse et à la survie des sous-bois, et permettrait également d’éviter des contagions, qu’il s’agisse de maladies ou d’insectes non volants. Une même espèce d’arbres ==s’entendrait donc== pour créer un environnement propice à ==la survie du groupe== dans son ensemble.
 
 **Question 33.** Que constate l'auteur du texte à propos des arbres ?
 
@@ -487,10 +488,11 @@ It is a remarkable phenomenon called crown shyness: the foliage of certain trees
 
 ## Test 3 · Q32 — La souffrance familiale sur scène
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La souffrance familiale sur scène](../../../static/study/images/ce/13dafc376607cebcdb5e.webp)
+Théâtre
+Joël Pommerat nous offre un très court spectacle dont à la fois la pureté formelle et le sens nous ont conquis. Le matériau en est constitué par une série de rencontres, auxquelles lui-même et son équipe assistèrent, entre des travailleurs sociaux et des femmes d’origine simple, vivant en cité, et en proie à des problèmes familiaux. De ces confidences relatives aux tensions qu’elles connaissent dans leurs rapports, soit avec leurs parents, soit avec leurs enfants, Pommerat a tiré une suite de brèves séquences qui composent une tragédie intense de la souffrance familiale, et particulièrement de la souffrance de la femme. Son regard sur la détresse humaine est d’==une bienveillance et d’une tendresse infinies==. Il ne nous livre ==aucun message moral== et ==à peine un message social== ; il ==fait simplement appel à notre sensibilité==.
 
 **Question 32.** Dans quel objectif Joël Pommerat a-t-il créé son spectacle ?
 
@@ -520,7 +522,7 @@ Joël Pommerat presents a very short play whose formal purity and meaning both c
 
 **A.** This turns the women’s testimony into a call to fight back. The review describes an appeal to the audience’s feelings, not a campaign for action.
 
-**B.** The passage says the play “simply appeals to our sensitivity,” and describes its tender view of human distress. That supports an aim of **moving the audience**.
+**B.** *Fait simplement appel à notre sensibilité* means the play appeals to our feelings. The writer rules out a moral lesson and describes the tenderness with which suffering is shown. **The aim is to move the audience emotionally.**
 
 **C.** This treats the play as an argument about the condition of women generally. The reviewer stresses the absence of a moral and the near absence of a social message.
 
@@ -549,10 +551,10 @@ Joël Pommerat presents a very short play whose formal purity and meaning both c
 
 ## Test 3 · Q31 — Glenn Albrecht et les mots qui nous manquent
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Glenn Albrecht et les mots qui nous manquent](../../../static/study/images/ce/da6c905b57bccf63a7be.webp)
+Le philosophe Glenn Albrecht a deux passions : observer les oiseaux et ==inventer des mots==. Son goût de la langue lui vient de sa mère, « femme au foyer, qui adorait les mots croisés et le Scrabble ». Mais si l’homme, 67 ans ce mois-ci, se régale à ==créer des néologismes==, il y voit aussi une stratégie politique. « Ce que nous faisons subir à la Terre est sans précédent dans l’histoire de l’humanité. Cela crée en nous des émotions pour lesquelles ==nous n’avons pas encore de mots==. Or, si nous voulons agir, il faut pouvoir ==les décrire précisément== », affirme-t-il. Une assertion que ne démentira pas le philosophe français Baptiste Morizot, pour qui « les néologismes sont des cartes pour explorer autrement le monde qui vient ».
 
 **Question 31.** À quoi s'attache Glenn Albrecht ?
 
@@ -585,7 +587,7 @@ The philosopher Glenn Albrecht has two passions: watching birds and inventing wo
 
 **C.** This takes the “maps” metaphor literally. The quotation is about exploring the world through words, not abolishing borders.
 
-**D.** Albrecht sees a gap: people feel emotions about changes to the Earth but lack words to describe them. **He coins terms to fill that gap**, so D names his work.
+**D.** *Nous n’avons pas encore de mots* identifies the gap: people feel things they can’t name. Albrecht wants to *créer des néologismes*, invent new words for those feelings. **Adding words to a language enriches its vocabulary.**
 
 </details>
 
@@ -610,10 +612,10 @@ The philosopher Glenn Albrecht has two passions: watching birds and inventing wo
 
 ## Test 3 · Q30 — Dans les ateliers de l’art brut
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Dans les ateliers de l’art brut](../../../static/study/images/ce/e4e3ea01bca6a44c6cb0.webp)
+Une drôle de créature composée de ==vieux journaux==, des pyjamas « customisés » aux œufs de saumon, des voitures miniatures ou une Joconde revisitée : ==sculptures, dessins, tableaux, tissus brodés== composent ce savant mélange artistique sans style précis. Mais qu’ont en commun ces créateurs contemporains d’art brut ? On les dit pudiquement « différents » : autistes, trisomiques, atteints de troubles d’humeur... Dans des ateliers ou seuls, ==ils récupèrent, collent et inventent== de leurs mains un monde proche de l’enfance. À la fois tendre et étrange, débordante de couleurs, de signes, d’images, cette exposition est spontanée et inventive.
 
 **Question 30.** Qu'apprend-on sur les œuvres exposées ?
 
@@ -646,7 +648,7 @@ A strange creature made of old newspapers, pyjamas “customized” with salmon 
 
 **C.** This reverses the order of events. Artists reuse materials to create the works; the passage does not say the finished pieces will be recycled.
 
-**D.** A newspaper sculpture, drawings and embroidery require **different ways of making art**. That variety directly supports D.
+**D.** Look at what the artists actually do: *ils récupèrent, collent et inventent*. Making sculptures from discarded paper, drawing and embroidering fabric require **different techniques**, even when the works appear in the same exhibition.
 
 </details>
 
@@ -671,10 +673,11 @@ A strange creature made of old newspapers, pyjamas “customized” with salmon 
 
 ## Test 3 · Q29 — Que transmet-on en enseignant ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Que transmet-on en enseignant ?](../../../static/study/images/ce/0f892f56fc95641cfbd4.webp)
+L’un des grands enjeux de l’enseignement aujourd’hui est la question de la transmission. Elle renvoie à deux problématiques : celle des contenus culturels et celle des valeurs à transmettre. Ainsi, ==certains insistent== sur l’importance de l’acquisition des langages, la maîtrise des connaissances et la découverte des œuvres. ==D’autres soulignent== que l’essentiel est dans l’appropriation des valeurs et le développement de l’autonomie.
+Or, ==ces deux volets sont inséparables==. En effet, toute transmission de connaissances véhicule, par les choix qu’elle effectue et qui ne sont ==jamais neutres==, des valeurs explicites ou implicites, qui ne sont pas transmissibles sans la médiation de connaissances et sans incarnation dans un contexte historique. Ce qui devient alors essentiel, c’est la cohérence entre ces deux dimensions.
 
 **Question 29.** Qu'explique l'auteur sur l'enseignement des valeurs ?
 
@@ -704,7 +707,7 @@ Yet these two strands cannot be separated. Every transmission of knowledge also 
 
 **A.** This sets a starting age for teaching values. The author explains how knowledge carries values, without recommending when instruction should begin.
 
-**B.** The author explicitly calls the two strands—cultural knowledge and values—*“inséparables,”* and explains that **teaching knowledge also conveys values**.
+**B.** *Ces deux volets sont inséparables* means “these two aspects can’t be separated.” The two are knowledge and values. **Even when teachers pass on knowledge, they also convey values.**
 
 **C.** This makes teacher training a requirement. The passage discusses the choices made when teaching, not the qualifications teachers need.
 
@@ -733,10 +736,11 @@ Yet these two strands cannot be separated. Every transmission of knowledge also 
 
 ## Test 3 · Q28 — Le bien-être à la rentrée
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le bien-être à la rentrée](../../../static/study/images/ce/715839c355f99cdb580f.webp)
+Soyez vous-mêmes, ou sinon, devenez-le ! La rentrée de septembre voit s’afficher dans les couloirs du métro parisien et les vitrines des libraires les couvertures de livres de ==développement personnel== et autres ==introductions à la méditation==, destinés à faire passer la pilule du retour au bureau des corps vacanciers.
+Le nouveau film de Cédric Klapisch participe à sa manière à ==cette vague de bien-être== sur fond de grisaille. Vous y verrez défiler votre vie monotone, heureusement suspendue à la promesse d’un grand bonheur croisé in extremis. La référence principale du film reste la psychanalyse. La sérénité est au bout du chemin, avec son secret : ==apprendre à s’aimer== pour aimer quelqu’un d’autre.
 
 **Question 28.** Quelle tendance est dans l'air du temps ?
 
@@ -770,7 +774,7 @@ Cédric Klapisch’s new film contributes in its own way to this wave of well-be
 
 **C.** This focuses on the possibility of finding love in the film. The broader message is learning to love oneself, which also connects to the books.
 
-**D.** The passage foregrounds self-development books, meditation and learning to love oneself. These all point to **working on oneself**.
+**D.** The examples range from meditation to *apprendre à s’aimer*, learning to love yourself. What they share is *développement personnel*: **working on yourself**.
 
 </details>
 
@@ -795,10 +799,13 @@ Cédric Klapisch’s new film contributes in its own way to this wave of well-be
 
 ## Test 3 · Q27 — Le sport sur la scène internationale
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le sport sur la scène internationale](../../../static/study/images/ce/6016f66936338a2a2c55.webp)
+On assiste aujourd’hui à la naissance d’une véritable géopolitique du sport, ==caractérisée par trois éléments== :
+- l’intégration du sport et des rencontres sportives internationales dans les réalités et les dynamiques internationales ;
+- la place de plus en plus importante des instances internationales du sport et des athlètes dans les ==questions diplomatiques== bi ou multilatérales ;
+- la multiplication d’acteurs internationaux non-sportifs, qui s’emparent du sport comme ==moyen d’action== et l’utilisent comme un élément moteur de ==politique étrangère==.
 
 **Question 27.** Quel est l'objectif de ce texte ?
 
@@ -830,7 +837,7 @@ We are witnessing the emergence of a genuine geopolitics of sport, characterized
 
 **A.** This attributes criticism to a neutral description of athletes’ growing role in diplomacy. The author does not condemn their involvement.
 
-**B.** The passage neutrally lists three ways sport is connected to international events, diplomacy and foreign policy. That is **a description of the relationship, not an argument for or against it**.
+**B.** The writer lists examples of sport being used in *questions diplomatiques* and as a tool of *politique étrangère*. **The aim is to describe the links between sport and international politics**, without arguing for or against them.
 
 **C.** This suggests that the writer denounces the use of athletes’ images. The passage describes the use of sport in foreign policy without making that accusation.
 
@@ -859,10 +866,11 @@ We are witnessing the emergence of a genuine geopolitics of sport, characterized
 
 ## Test 3 · Q26 — L’injonction à bien vieillir
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’injonction à bien vieillir](../../../static/study/images/ce/9d21862c62a979fdfb30.webp)
+Depuis quelque temps, le culte du « bien vieillir » s’ajoute à celui de l’idéal esthétique et du jeunisme. En France, des chercheurs en sciences humaines se demandent s’il ne s’apparente pas à une idéologie tyrannique qui culpabilise de nombreuses personnes âgées, comme l’expliquent le sociologue Michel Billé et le philosophe Didier Martz : « ==L’injonction est discrète== et ==pénètre progressivement== nos mentalités, ==s’insinue dans notre quotidien== : chez le docteur et dans notre assiette, dans nos vêtements et dans le rapport que nous avons avec notre corps, dans les multiples publications sur la vieillesse et dans les médias. »
+D’après lepoint.fr
 
 **Question 26.** Qu'apprend-on sur le culte du « bien vieillir » ?
 
@@ -921,10 +929,11 @@ For some time, the cult of “ageing well” has joined the cult of beauty ideal
 
 ## Test 3 · Q25 — Le Nutri-Score dans les rayons
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le Nutri-Score dans les rayons](../../../static/study/images/ce/3424694485187451f77a.webp)
+C’est le défi quotidien du consommateur soucieux de son alimentation. Comment déchiffrer ce qui se cache derrière les sigles et ==les obscurs tableaux== des étiquettes ?
+En France, l’État a bien décidé la mise en place d’un ==affichage simple==, le Nutri-score, qui, avec ==une lettre et une couleur==, informe le consommateur sur la qualité nutritionnelle d’un produit. Mais vous le verrez peu dans les rayons : son ==utilisation facultative== est basée sur le volontariat de l’industrie agroalimentaire.
 
 **Question 25.** Qu'apprend-on sur l'affichage du Nutri-Score ?
 
@@ -983,10 +992,10 @@ In France, the state decided to introduce a simple label, the Nutri-Score, which
 
 ## Test 3 · Q24 — Les grille-pains et les ventes de SEB
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les grille-pains et les ventes de SEB](../../../static/study/images/ce/ec0969e63d9f9dbdd631.webp)
+Le PDG de la société SEB a avoué « ne plus espérer avoir une croissance importante » sur les marchés occidentaux, arrivés à saturation. Lui, qui a toujours défendu la valeur ajoutée et ==le savoir-faire des usines tricolores==, ==n’a pas pu faire face== à ==l’arrivée des pays émergents== dans le petit électroménager : 80 % des grille-pains vendus en France coûtent désormais moins de 30 €. Résultat, ==les ventes== de l’inventeur de la cocotte-minute ont reculé de 5,6 % en France et de 2,6 % dans les autres pays de l’Union européenne.
 
 **Question 24.** Que regrette le PDG de la société SEB ?
 
@@ -1019,7 +1028,7 @@ The CEO of SEB admitted that he no longer expected significant growth in Western
 
 **C.** This mistakes figures on prices and declining sales for financial oversight. The passage mentions no controls limiting the company.
 
-**D.** SEB struggled to compete when suppliers from emerging economies entered the market. The text connects that shift to **lower-priced toasters and a fall in sales**. That supports D.
+**D.** *N’a pas pu faire face* means SEB couldn’t compete. The difficulty began with *l’arrivée des pays émergents*, when producers from other countries entered the market with cheaper toasters. **The new pressure came from international competition.**
 
 </details>
 
@@ -1044,10 +1053,11 @@ The CEO of SEB admitted that he no longer expected significant growth in Western
 
 ## Test 3 · Q23 — Quand le temps passé au bureau s’allonge
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quand le temps passé au bureau s’allonge](../../../static/study/images/ce/eb5699771790c3a8a67f.webp)
+Faire des horaires à rallonge, venir travailler même malade... Depuis quelques années, le présentéisme — une présence excessive au travail — s’étend dans les entreprises. En cause : une idée typiquement française selon laquelle la valeur de son travail dépend du nombre d’heures qu’on y passe.
+Favorisé par ==la crainte de perdre son emploi==, le présentéisme est un phénomène ==difficile à repérer==, mais qui représente un vrai danger pour les salariés et les entreprises. Contrairement à ce que l’on croit souvent, un salarié ==trop présent== risque d’être ==moins efficace==, car ==il s’épuisera avec des horaires trop importants==, ==perdra sa concentration== et ==sera démotivé==.
 
 **Question 23.** Qu'apprend-on sur le présentéisme ?
 
@@ -1077,7 +1087,7 @@ Fueled by fear of losing one’s job, presenteeism is difficult to detect, but p
 
 **A.** This generalizes to the whole world. The passage discusses a belief described as typically French and provides no worldwide evidence.
 
-**B.** Long hours can leave an employee exhausted, distracted and less effective. B describes what changes: **how much useful work the employee can do**.
+**B.** A tired employee *perdra sa concentration* and will be *moins efficace*. Losing focus means getting less useful work done, even after hours at the office. **That’s a drop in productivity.**
 
 **C.** This contradicts *difficile à repérer*, which means that the behavior is hard to detect.
 
@@ -1106,10 +1116,10 @@ Fueled by fear of losing one’s job, presenteeism is difficult to detect, but p
 
 ## Test 3 · Q22 — Les photos retouchées dans la publicité
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les photos retouchées dans la publicité](../../../static/study/images/ce/61b4ec3fe24f1cac36e3.webp)
+Outre-Manche, une jeune députée a attiré l’attention des médias et des photographes en proposant un décret qui ==imposerait la mention== « ==retouchée numériquement== » sur ==toutes les photos corrigées==. Le parti libéral démocratique a d’ailleurs approuvé cette proposition. « ==Je ne veux pas interdire== aux publicitaires de recourir à des mannequins plus beaux que la femme de tous les jours, mais il y a une différence entre choisir la beauté et retoucher cette beauté pour atteindre des proportions impossibles en ce qui concerne, par exemple, la taille des jambes », s’insurge la députée.
 
 **Question 22.** Que propose cette députée à propos des publicités ?
 
@@ -1142,7 +1152,7 @@ Across the Channel, a young MP attracted the attention of the media and photogra
 
 **C.** This would require information about the products. The requested wording describes the treatment of the photograph itself.
 
-**D.** Her proposed decree **requires the label “digitally retouched” on every altered photo**, which is exactly D.
+**D.** *Imposerait la mention* means the label would be compulsory. The words *retouchée numériquement* would tell readers which pictures had been altered. **She wants the changes disclosed, not the photos banned.**
 
 </details>
 
@@ -1167,10 +1177,11 @@ Across the Channel, a young MP attracted the attention of the media and photogra
 
 ## Test 3 · Q21 — Des animaux marins pour les vacances de Pâques
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Des animaux marins pour les vacances de Pâques](../../../static/study/images/ce/68caab49a39d35f34f74.webp)
+Envie de ==faire le clown== ?
+Pendant les vacances de Pâques, l’équipe d’animateurs du centre de loisirs ==dessinera chaque jour sur les joues des enfants== des animaux marins : hippocampes, phoques, manchots, ==poissons clowns==...
 
 **Question 21.** Quelle activité proposera-t-on aux enfants pendant les vacances de Pâques ?
 
@@ -1200,7 +1211,7 @@ During the Easter holidays, the activity-centre staff will paint sea animals on 
 
 **A.** This reads the playful headline as a circus announcement. The actual activity involves drawing on children’s cheeks, not staging a show.
 
-**B.** Staff will draw sea animals directly on the children’s cheeks. That is **face-painting**.
+**B.** *Sur les joues des enfants* tells you where the sea creatures will be drawn: on the children’s cheeks. **Drawing directly on their faces is face-painting.**
 
 **C.** This mistakes *poissons clowns* for visiting performers. Clownfish are among the sea creatures the staff will draw.
 
@@ -1229,10 +1240,11 @@ During the Easter holidays, the activity-centre staff will paint sea animals on 
 
 ## Test 3 · Q20 — Un brin de causette entre générations
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un brin de causette entre générations](../../../static/study/images/ce/6bb0c4253d84d4275b16.webp)
+SOCIÉTÉ
+Plus que jamais peut-être, des lycéens, étudiants, jeunes travailleurs sont nombreux à consacrer une partie de leur activité, souvent bénévolement, ==aux plus âgés==. Tout au long de la semaine, ils passent ==faire un brin de causette==, histoire de ==tenir compagnie à ces personnes isolées==, délaissées par leur famille. ==Rencontrer des jeunes== n’est-il pas le plus sûr moyen de conserver un semblant de vie sociale ?
 
 **Question 20.** Pourquoi certains jeunes consacrent-ils du temps aux personnes âgées ?
 
@@ -1291,10 +1303,14 @@ Perhaps more than ever, many high-school students, university students and young
 
 ## Test 3 · Q19 — Une annonce à l’origine de Dora Bruder
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une annonce à l’origine de Dora Bruder](../../../static/study/images/ce/351397e08aa44f5ab2ec.webp)
+Dora Bruder, publié en 1997, est considéré comme l’un des meilleurs romans de Patrick Modiano. L’écrivain aime fouiller l’histoire de la capitale et fréquente de nombreuses bibliothèques. Un jour, ==il tombe sur une annonce== parue le 31 décembre 1941 ==dans Paris-soir== :
+
+« ==On recherche une jeune fille==, Dora Bruder, 15 ans, 1m55, visage ovale, yeux gris marron, manteau sport gris. Adresser toute indication à M. et Mme Bruder, 41, boulevard Ornano, Paris. »
+
+==Modiano va alors== s’attacher à lever le mystère de cette disparition en entraînant le lecteur dans les rues du 18e arrondissement.
 
 **Question 19.** Que fait le journaliste dans cet extrait ?
 
@@ -1327,7 +1343,7 @@ Modiano then sets out to solve the mystery of her disappearance, taking the read
 
 **A.** This mistakes the quoted missing-person notice for a passage from Modiano’s novel. It appeared in the newspaper *Paris-soir*.
 
-**B.** The passage describes Modiano finding a missing-person notice and then investigating that disappearance; this is presented as **the starting point for the novel**.
+**B.** *Il tombe sur une annonce* means Modiano came across a notice by chance. It was about a missing girl, and he then began investigating her disappearance. **That chance discovery gave him the idea for the book.**
 
 **C.** This reads the author’s library visits as a description of his early career. They explain how he found material for this particular book.
 
@@ -1355,10 +1371,12 @@ Modiano then sets out to solve the mystery of her disappearance, taking the read
 
 ## Test 3 · Q18 — Le chat et la vie moderne
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le chat et la vie moderne](../../../static/study/images/ce/e9ac839340a9a5fedc23.webp)
+Les Français aiment les chats
+
+Il faut dire que l’animal ==colle à son époque== : ==un minimum de contraintes pour un maximum de plaisir== ! Avec lui, ==pas de promenades obligatoires==, un encombrement dérisoire, un appétit modéré et la satisfaction d’avoir un petit tigre domestique et affectueux chez soi. Toutes les raisons sont bonnes pour accueillir ce petit animal dans nos foyers.
 
 **Question 18.** Qu'est-ce qui caractérise le chat dans la société contemporaine ?
 
@@ -1417,10 +1435,14 @@ It has to be said that this animal suits the times: minimal demands for maximum 
 
 ## Test 3 · Q17 — Au festival de la bande dessinée
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Au festival de la bande dessinée](../../../static/study/images/ce/e4deeeab1c5dc317d51f.webp)
+Le festival de la bande dessinée aura lieu les 6 et 7 février à Paris. Il y aura plus de cent ==nouveautés à découvrir==. Vous pourrez aussi visiter une exposition sur l’histoire de la bande dessinée et ==rencontrer des auteurs==.
+
+==Entrée gratuite==.
+
+==Inscriptions sur le site== www.festivalbd@paris.com
 
 **Question 17.** D'après cette annonce, qu'est-ce qu'on pourra faire au festival ?
 
@@ -1482,10 +1504,12 @@ Registration on the site www.festivalbd@paris.com.
 
 ## Test 3 · Q16 — Le portable pendant le cours
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le portable pendant le cours](../../../static/study/images/ce/2ac758a52ccaafbf1c07.webp)
+Au collège il est possible d’utiliser les appareils numériques que possèdent les élèves et les enseignants. Un professeur explique qu’il lui arrive d’utiliser son portable en classe lorsque les élèves lui posent des questions auxquelles ==il n’a pas la réponse==.
+
+Souvent, il s’en sert aussi pour ==lancer une réflexion== pendant un cours. Il demande aux élèves de ==chercher par eux-mêmes== une information sur Internet afin qu’ils puissent se rendre compte de tout le savoir auquel ils ont accès. Ils peuvent ainsi réaliser qu’un portable ==ne sert pas seulement à== regarder des vidéos ou à envoyer des messages aux copains.
 
 **Question 16.** Quelle est l'opinion de cet enseignant sur le portable en classe ?
 
@@ -1514,7 +1538,7 @@ He also often uses it to start a discussion during a lesson. He asks students to
 
 **Answer: A**
 
-**A.** The teacher uses the phone to answer questions, prompt reflection, and help students research: these are learning activities, so **it functions as a teaching aid**.
+**A.** The teacher can use the phone to *lancer une réflexion*, start a discussion, and let pupils *chercher par eux-mêmes*, look things up themselves. **It gives the teacher an extra way to help pupils learn.**
 
 **B.** This claims the phone strengthens group bonds. The example is students researching answers independently, not a team-building activity.
 
@@ -1544,10 +1568,12 @@ He also often uses it to start a discussion during a lesson. He asks students to
 
 ## Test 3 · Q15 — Une croisière avec Clément et Marine
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une croisière avec Clément et Marine](../../../static/study/images/ce/a1f7a23d2640f8cce044.webp)
+Vous pensez qu’il est un peu fou de partir en bateau avec des enfants? Clément, Marine et leurs deux filles de six et deux ans devraient vous inspirer. Tous les quatre ou à plusieurs familles, ils maintiennent le rythme d’une croisière par an.
+
+« Des vacances où ==on déconnecte== à l’instant même où on pose le pied ==sur le pont== », dit Clément. « Une vie ==en contact permanent avec la nature==, l’océan, les côtes sauvages, ==les dauphins== ...» rajoute Marine.
 
 **Question 15.** Selon Marine et Clément, que permettent des vacances en bateau ?
 
@@ -1606,10 +1632,10 @@ Do you think it is a little crazy to go sailing with children? Clément, Marine,
 
 ## Test 3 · Q14 — Des jumelles réunies en Suède
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des jumelles réunies en Suède](../../../static/study/images/ce/e4dbedb2bc04fb442f33.webp)
+==Adoptées séparément== à la naissance, des jumelles indonésiennes se sont retrouvées 29 ans plus tard ==en Suède==. Elles habitaient ==à 40 km l’une de l’autre== mais ne le savaient pas. Leurs parents adoptifs avaient été informés de leur lien de parenté mais avaient arrêté leurs recherches. C’est un message posté sur Facebook par l’une des jumelles qui a permis leur rencontre. Elles sont ==l’une et l’autre enseignantes== !
 
 **Question 14.** Qu'est-ce que ces jumelles ont en commun ?
 
@@ -1640,7 +1666,7 @@ Adopted separately at birth, Indonesian twin sisters found each other 29 years l
 
 **B.** This changes a shared profession into a shared workplace. Both are teachers, but no common school is identified.
 
-**C.** They reunited in Sweden and lived only 40 km apart, so **they shared the same country**.
+**C.** The twins met again *en Suède*, in Sweden. They discovered they had been living *à 40 km l’une de l’autre*, only 40 km apart. **The shared detail is that both live in Sweden**, despite being adopted separately.
 
 **D.** This conflicts with *adoptées séparément à la naissance*: the girls were adopted separately, not by the same family.
 
@@ -1666,10 +1692,14 @@ Adopted separately at birth, Indonesian twin sisters found each other 29 years l
 
 ## Test 3 · Q13 — Le temps passé à surfer au bureau
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le temps passé à surfer au bureau](../../../static/study/images/ce/5f187b0e66f3090f833b.webp)
+Selon une étude, les salariés passent chaque jour en moyenne une heure et demie à surfer au bureau et y consacrent un peu plus d’une demi-heure à un ==usage professionnel==, contre ==53 minutes à des fins personnelles==. L’étude chiffre cette « ==chute de productivité== » à 12,4%.
+
+Concrètement, l’utilisation personnelle d’Internet au travail coûterait 26 jours par an à l’entreprise, soit ==près d’un mois de travail== !
+
+En comparant les catégories de sites les plus consultés entre 2010 et 2011, on remarque que les sites de jeux en ligne gagnent 5%, tandis que la vidéo progresse, elle, de 3%.
 
 **Question 13.** Qu'apprend-on sur les salariés qui utilisent Internet au travail ?
 
@@ -1730,10 +1760,10 @@ Comparing the categories of most-visited sites between 2010 and 2011, we see tha
 
 ## Test 3 · Q12 — Deux euros pour Apprendre mieux à l’école
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Deux euros pour Apprendre mieux à l’école](../../../static/study/images/ce/5e3439d6ed16361ca807.webp)
+Du 30 décembre au 15 janvier, dans les magasins Jouons à tous les âges, les produits des rayons vélos et jeux vidéo sont ==à -50%==. ==Pour chaque achat==, ==2 euros seront donnés à== Apprendre mieux à l’école, ==une association== qui s’occupe d’enfants de 6 à 15 ans.
 
 **Question 12.** Qu'est-ce que cette publicité annonce ?
 
@@ -1760,7 +1790,7 @@ From December 30 to January 15, products in the bicycle and video-game sections 
 
 **Answer: A**
 
-**A.** The advertisement says **2 euros from each purchase will be given to the children’s association**.
+**A.** *Pour chaque achat* means “for every purchase.” The shop gives two euros each time to *une association*. **Buying something helps fund the children’s charity**, separately from the discount shoppers get.
 
 **B.** This invents new toy departments. The notice announces discounts in the bicycle and video-game sections, not new sections opening.
 
@@ -1790,10 +1820,10 @@ From December 30 to January 15, products in the bicycle and video-game sections 
 
 ## Test 3 · Q11 — Le concours gastronomique du lycée Louise Michel
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Le concours gastronomique du lycée Louise Michel](../../../static/study/images/ce/11da03879a893a68a7b5.webp)
+Au mois de mai, les élèves des classes de première du lycée Louise Michel partent une semaine en Angleterre. ==Pour payer une partie de leur voyage==, ils organisent samedi prochain un concours gastronomique ==dans le gymnase==. Venez ==voter pour le meilleur plat== ! Entrée : ==5 euros par personne==.
 
 **Question 11.** Qu'est-ce que les élèves de première veulent faire ?
 
@@ -1820,7 +1850,7 @@ In May, the students in the première classes at Lycée Louise Michel are going 
 
 **Answer: A**
 
-**A.** They organize the event *“pour payer une partie de leur voyage”*—**to pay for part of their trip**.
+**A.** *Pour payer une partie de leur voyage* gives the reason for the event. Each person pays five euros, so **the pupils are raising money to cover part of their trip**.
 
 **B.** This mistakes the gym for evidence of a sporting competition. Participants are judged on dishes, not athletic performance.
 
@@ -1850,10 +1880,10 @@ In May, the students in the première classes at Lycée Louise Michel are going 
 
 ## Test 3 · Q10 — Plusieurs repas en une seule fois
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Plusieurs repas en une seule fois](../../../static/study/images/ce/14b69958b598b4bdd32b.webp)
+Quand vous cuisinez, prévoyez ==de grandes quantités== et préparez ainsi ==plusieurs repas en une fois==, ==c’est plus économique==. Pour ne pas manger le même plat deux fois de suite, ==congelez-en une partie== pour un autre jour.
 
 **Question 10.** Qu'est-ce que cet article explique ?
 
@@ -1910,10 +1940,10 @@ When you cook, plan to make large quantities so you can prepare several meals at
 
 ## Test 3 · Q9 — Les promesses de « Nuit sommeil »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Les promesses de « Nuit sommeil »](../../../static/study/images/ce/9b2d4eda320c565c1d59.webp)
+Le soin d’origine naturelle « Nuit sommeil » est étudié pour ==les peaux fragiles==. Il corrige les ==signes de fatigue== et ==réveille votre visage==. Votre peau est parfaite, même en plein hiver.
 
 **Question 9.** Qu'est-ce que « Nuit Sommeil » ?
 
@@ -1946,7 +1976,7 @@ The natural skincare product “Nuit sommeil” is designed for delicate skin. I
 
 **C.** This takes *sommeil* in the name literally. The product refreshes the appearance of the face; nothing indicates a drink or a sleep aid.
 
-**D.** The product is a *soin* (**skincare treatment**) for delicate skin that improves the appearance of the face.
+**D.** The product is for *les peaux fragiles*, sensitive skin, and claims to reduce *signes de fatigue* on the face. **A beauty cream fits both the part of the body and the promised effect.**
 
 </details>
 
@@ -1970,10 +2000,10 @@ The natural skincare product “Nuit sommeil” is designed for delicate skin. I
 
 ## Test 3 · Q8 — Des vacances chez une autre famille
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Des vacances chez une autre famille](../../../static/study/images/ce/018496a73948274a34ca.webp)
+Vous avez envie d’une expérience de vacances différente ? Vous ne voulez ==pas dépenser d’argent== ? C’est facile : partez vivre ==chez une autre famille== pour un week-end ou un été. ==L’autre famille habitera chez vous== ! Pour plus d’informations, rendez-vous sur www.faitescommechezvous.fr.
 
 **Question 8.** Qu'est-ce que ce site propose ?
 
@@ -2000,7 +2030,7 @@ Would you like a different kind of holiday experience? Don’t want to spend mon
 
 **Answer: A**
 
-**A.** One family stays in another family’s home, and the second family stays in theirs: that is **a home exchange**.
+**A.** You stay *chez une autre famille*, in another family’s home. *L’autre famille habitera chez vous* reverses the arrangement: they’ll stay in yours. **The two families are swapping homes.**
 
 **B.** This suggests paying a low rent. The two families swap homes instead of paying to rent accommodation.
 
@@ -2030,10 +2060,14 @@ Would you like a different kind of holiday experience? Don’t want to spend mon
 
 ## Test 3 · Q7 — Un colis à retirer en magasin
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un colis à retirer en magasin](../../../static/study/images/ce/3be694fbf54dbfed19ea.webp)
+Bonjour,
+
+==Votre colis vous attend dans votre magasin pendant sept jours==. Allez à l’accueil où ==vous présenterez ce courriel==. Si vous n’avez pas le temps de passer, vous pouvez demander un envoi à domicile sur www.envoyez-moi.com.
+
+Merci pour votre confiance.
 
 **Question 7.** Quelle information donne ce message ?
 
@@ -2066,7 +2100,7 @@ Thank you for your trust.
 
 **A.** This conflicts with the instruction to go to the store’s service desk and show the email. The message is not a closure notice.
 
-**B.** *“Votre colis vous attend dans votre magasin”* means **the parcel is there and ready to be collected**.
+**B.** *Votre colis vous attend* literally means “your parcel is waiting for you.” It’s already *dans votre magasin*, in the shop, so **the order has arrived and is ready for pickup**.
 
 **C.** This mistakes the document to show at the desk for an invoice. The customer is told to present this email, and no bill is mentioned.
 
@@ -2094,10 +2128,17 @@ Thank you for your trust.
 
 ## Test 3 · Q6 — Les vingt ans de mariage de Cannelle
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Les vingt ans de mariage de Cannelle](../../../static/study/images/ce/f0cb1816397e9fe60c30.webp)
+De cannelle@lilo.com
+À : Elke@mail.com
+
+Salut Elke,
+
+C’est bientôt la fête de nos 20 ans de mariage ! Beaucoup d’invités viendront avec ==leurs enfants==. Comme ==tu adores les petits==, ==pourrais-tu t’occuper d’eux en journée== ? ==Quand ils seront couchés==, nous pourrons danser tous ensemble ! Merci, bisous.
+
+Cannelle
 
 **Question 6.** Que demande Cannelle à son amie ?
 
@@ -2125,7 +2166,7 @@ Cannelle
 | | Français | English |
 | --- | --- | --- |
 | A | D'accueillir les invités. | Welcome the guests. |
-| B | D'organise la fête. | Organize the party. *(The standard infinitive is **organiser**.)* |
+| B | D'organiser la fête. | Organize the party. |
 | C | De garder des enfants. | Look after children. |
 | D | De préparer des danses. | Prepare dances. |
 
@@ -2135,7 +2176,7 @@ Cannelle
 
 **B.** This makes Elke responsible for planning the celebration. Cannelle asks for help with the children during the day, not with organizing the party.
 
-**C.** Cannelle asks Elke *“pourrais-tu t'occuper d'eux en journée ?”*—**could you take care of the children during the day?**
+**C.** In *t’occuper d’eux en journée*, *eux* refers back to *leurs enfants*. Cannelle wants Elke to **look after the children during the day**.
 
 **D.** This turns a later shared activity into a request. Everyone can dance after the children are asleep; Elke is not asked to prepare dances.
 
@@ -2161,10 +2202,14 @@ Cannelle
 
 ## Test 3 · Q5 — Le prix du « Petit Reporter »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Le prix du « Petit Reporter »](../../../static/study/images/ce/828d8cb2990e3b2ff1f2.webp)
+Vous êtes passionné de photographie et vous voulez partager vos créations ?
+
+==Inscrivez-vous au Prix== du « Petit Reporter » : ==envoyez une photo== sur ==le thème de l’amitié== au club « Images » !
+
+==Un appareil photo à gagner== ! Inscriptions : www.clubImages.fr/Prix_PetitReporter
 
 **Question 5.** Que propose le club « Images » ?
 
@@ -2197,7 +2242,7 @@ A camera to be won! Registration: www.clubImages.fr/Prix_PetitReporter
 
 **A.** This mistakes the camera for merchandise on sale. It is something entrants can win, not equipment offered at a reduced price.
 
-**B.** The notice asks people to submit a photo for a named prize, with a camera as the prize; **that is a contest**.
+**B.** *Envoyez une photo* tells you how to enter. *Un appareil photo à gagner* tells you there’s a camera to win. **Submitting a photo for a chance to win a prize means entering a contest.**
 
 **C.** This treats the invitation to share photographs as a networking event. The notice asks for submissions but promises no meeting with professionals.
 
@@ -2225,10 +2270,18 @@ A camera to be won! Registration: www.clubImages.fr/Prix_PetitReporter
 
 ## Test 3 · Q4 — Le concert du collège S. Veil
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Le concert du collège S. Veil](../../../static/study/images/ce/93e1b912408f57436712.webp)
+COLLÈGE S. VEIL — CONCERT CHANT ET MUSIQUE POUR TOUS
+
+Le 20 mai à 20h00, ==venez écouter vos enfants et leurs professeurs de musique chanter et jouer== de leurs instruments.
+
+Entrée : minimum 5€.
+
+L’argent des entrées financera une visite de l’opéra pour les classes du collège.
+
+VENEZ NOMBREUX
 
 **Question 4.** Qui est invité ?
 
@@ -2293,10 +2346,14 @@ We hope to see lots of you there!
 
 ## Test 3 · Q3 — La réunion de Jean en salle 20
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![La réunion de Jean en salle 20](../../../static/study/images/ce/5f3bd7ec83bf0b1ff794.webp)
+Pascal,
+
+==nous sommes en réunion== sur ==la publicité du jus de fruit== Koj. C’est en salle 20.
+
+Jean
 
 **Question 3.** Où est Jean ?
 
@@ -2333,7 +2390,7 @@ Jean
 
 **C.** This takes the product name as evidence of a shop. The message concerns discussing an advertisement, not selling or buying juice.
 
-**D.** Jean says he is in a meeting in a numbered room about a product’s advertising, which fits **a workplace or company setting**.
+**D.** *Nous sommes en réunion* means “we’re in a meeting.” The subject is *la publicité du jus de fruit*, an advertising campaign for a product. **A company is the setting that fits both details.**
 
 </details>
 
@@ -2356,10 +2413,12 @@ Jean
 
 ## Test 3 · Q2 — Une pizza ou un plat maison ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Une pizza ou un plat maison ?](../../../static/study/images/ce/9b9e761b9c9d322baa5d.webp)
+Message reçu
+
+==J’ai faim==. J’achète ==une pizza== ou ==tu prépares quelque chose== ?
 
 **Question 2.** Que veut la personne ?
 
@@ -2417,10 +2476,16 @@ I’m hungry. Shall I buy a pizza, or will you make something?
 
 ## Test 3 · Q1 — Le dossier d’inscription de madame Medina
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le dossier d’inscription de madame Medina](../../../static/study/images/ce/d8da7892a467cbdc3e5a.webp)
+Bonjour madame Medina,
+
+Sauf erreur, ==nous n’avons pas reçu le certificat médical== et ==la photocopie de votre carte d’identité== pour compléter votre dossier d’inscription au club de judo.
+
+==Merci de nous les envoyer== rapidement, par courrier ou par mail.
+
+La secrétaire
 
 **Question 1.** Qu'est-ce que madame Medina doit faire ?
 
@@ -2457,7 +2522,7 @@ The secretary
 
 **B.** This infers a new medical appointment from the missing certificate. The message requests the document, not a visit to a doctor.
 
-**C.** The secretary asks Mrs. Medina to **send the missing medical certificate and ID photocopy**.
+**C.** In *Merci de nous les envoyer*, “please send them to us,” *les* refers to the missing medical certificate and copy of the ID card. **Mrs Medina needs to send those two documents.**
 
 **D.** This assumes a fee is outstanding. The incomplete registration file lacks paperwork, and the secretary asks for no payment.
 

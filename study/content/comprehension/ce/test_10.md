@@ -61,10 +61,12 @@ In Q28 and Q30, pause at *mais*. In one article, what hasn’t changed as much a
 
 ## Test 10 · Q39 — Comment justifier les inégalités ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Comment justifier les inégalités ?](../../../static/study/images/ce/46035eff27827e3706e3.webp)
+L’histoire des sociétés humaines tourne autour de la recherche d’==un monde plus juste==. Les idéologies religieuses et politiques ont toujours visé une certaine forme de justice et d’égalité. Les êtres humains ont besoin de donner un sens à leur existence, notamment sociale : ils se soucient forcément de la vie des autres et veulent trouver une raison d’être à l’état de la société.
+
+Aucune élite ne peut se contenter de posséder ==davantage d’argent ou de pouvoir== que les autres de façon ==explicitement arbitraire==. De ce fait, l’organisation sociale est expliquée et justifiée par ==un discours sophistiqué==. Ce discours doit être ==un minimum plausible== et repose souvent sur ==un mélange de sincérité et d’hypocrisie==.
 
 **Question 39.** Qu’explique l’auteur sur les inégalités sociales ?
 
@@ -125,10 +127,12 @@ No elite can be content simply to have more money or power than others on openly
 
 ## Test 10 · Q38 — Ce que le numérique change dans nos facultés
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce que le numérique change dans nos facultés](../../../static/study/images/ce/f74a70184839731ae9da.webp)
+La révolution numérique aura, selon le philosophe Michel Serres, des effets au moins aussi considérables qu’en leur temps l’invention de l’écriture, puis celle de l’imprimerie. Les notions de temps et d’espace en sont transformées et les façons d’==accéder à la connaissance== profondément modifiées.
+
+À cet égard, chaque grande rupture dans l’histoire de l’humanité conduit à priver l’homme de ==facultés== (« ==il perd== »), mais chaque révolution lui en apporte de nouvelles (« ==il gagne== »). Pour chaque perte d’une part de ==mémoire== et de capacité de traitement de l’information liée à la diffusion des technologies numériques, l’homme gagne une possibilité nouvelle de ==mise en relation== (entre les individus et entre les savoirs) ainsi qu’==une faculté décuplée d’invention== et de création.
 
 **Question 38.** Sur quoi Michel Serres attire-t-il l’attention ?
 
@@ -189,10 +193,14 @@ In this respect, every major break with the past in human history takes some abi
 
 ## Test 10 · Q37 — L’université de Nantes ouvre ses portes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’université de Nantes ouvre ses portes](../../../static/study/images/ce/95dd116466aeeaca703c.webp)
+L’avenir est dans la formation de la jeunesse, dans l’innovation, dans la recherche. Pour prendre pleinement ses responsabilités, l’université de Nantes propose ==un nouveau modèle universitaire== en France, ==décloisonné==, qui rassemble les acteurs de l’enseignement supérieur et de la recherche (grandes écoles, organismes de recherche, centre hospitalier universitaire…).
+
+Ce nouveau modèle remet au centre des préoccupations la question de ==l’accès== à un enseignement supérieur qualitatif ==pour le plus grand nombre==. Il a l’ambition de créer les conditions de réussite et d’épanouissement ==pour tous ses étudiants== et de permettre des innovations majeures.
+
+Au travers de ce projet de nouvelle université, le président et son équipe défendent une vision innovante et proposent un nouveau modèle qui conjugue ==exigence et main tendue==, excellence et lien social.
 
 **Question 37.** Quel est l’objectif de cette université ?
 
@@ -203,7 +211,7 @@ In this respect, every major break with the past in human history takes some abi
 
 The future lies in educating young people, in innovation and in research. To take full responsibility for its part, the University of Nantes is proposing a new university model in France that breaks down barriers and brings together those involved in higher education and research (elite colleges, research organizations, a university hospital and others).
 
-This new model puts the question of access to higher education leading to qualifications for as many people as possible back at the centre of attention. It aims to create conditions in which all its students can succeed and flourish and to make major innovations possible.
+This new model puts the question of access to high-quality higher education for as many people as possible back at the centre of attention. It aims to create conditions in which all its students can succeed and flourish and to make major innovations possible.
 
 Through this project for a new university, the president and his team champion an innovative vision and propose a new model that pairs high expectations with a helping hand, excellence with social ties.
 
@@ -255,10 +263,12 @@ Through this project for a new university, the president and his team champion a
 
 ## Test 10 · Q36 — Face aux périls, agir ensemble
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Face aux périls, agir ensemble](../../../static/study/images/ce/168141c544224f19fa21.webp)
+Dans l’intérêt de leurs peuples, les gouvernements doivent répondre à la fois à des enjeux ==de court et de long terme==. Cet exercice est si difficile que l’on peut comprendre qu’==une certaine cacophonie== règne au niveau politique.
+
+==Pourtant==, face aux périls, le mot « ==ensemble== » est une arme souvent victorieuse. Les stratégies de développement durable des pays ont ainsi plus de chance de succès ==si elles s’harmonisent==. Pour commencer, cherchons à nous rapprocher entre Européens, pour ==mener de front== transition économique et transition environnementale, afin de mettre un bémol au dérèglement climatique et à la perte de biodiversité.
 
 **Question 36.** Quel point de vue défend l’auteur ?
 
@@ -319,10 +329,18 @@ Yet in the face of danger the word “together” is often a winning weapon. Cou
 
 ## Test 10 · Q35 — Qui doit économiser l’électricité en Bretagne ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Qui doit économiser l’électricité en Bretagne ?](../../../static/study/images/ce/f06555e3d24ed7f8d9c9.webp)
+Bonjour,
+
+Vous parlez dans votre article du risque de coupure générale d’électricité pour la Bretagne du fait d’une surconsommation. Or, cette région ne possède pas de source de production locale, ce qui implique une dépendance vis-à-vis du réseau et des lignes à haute tension ! La pression est forte à chaque épisode de grand froid…
+
+Le risque est réel, cependant ==les Bretons se serrent la ceinture== ! La Bretagne s’est toujours montrée en avance dans l’action, comme un village d’irréductibles Gaulois entouré par les Romains !
+
+==Ce qui est agaçant==, c’est que, pendant qu’ils ==jettent la pierre aux particuliers==, ==les médias ne dénoncent pas l’absence d’efforts des milieux industriels== ! C’est même écœurant de le constater, ==ils ne subissent aucune restriction== à ce jour !
+
+Qui consomme réellement plus ?
 
 **Question 35.** Quelle est la réaction dont ce lecteur fait part ?
 
@@ -361,7 +379,7 @@ Who’s really consuming more?
 
 **B.** *Se serrer la ceinture* means making sacrifices. Although the expression can concern money, the letter doesn’t propose new rates or discuss how bills are calculated.
 
-**C.** *Jeter la pierre à* means to blame. In his view, households are cutting back while industry faces no restrictions. **He’s angry that the media blame private consumers but spare industry.**
+**C.** *Jettent la pierre aux particuliers* means “blame individual consumers.” Yet households are cutting back while industry faces *aucune restriction*, no restrictions at all. **The writer is angry because the media blame households but let industry off the hook.**
 
 **D.** The dependence on power lines explains why he takes the risk seriously. When he names what annoys him, it’s the unequal criticism, not the management of the grid.
 
@@ -389,10 +407,10 @@ Who’s really consuming more?
 
 ## Test 10 · Q34 — Une guide pleine de verve dans les Alpes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une guide pleine de verve dans les Alpes](../../../static/study/images/ce/c1ed1f6a22d50a9b00bb.webp)
+Je ne connais pas son prénom, mais il y a, ==dans les Alpes==, une personne à la verve savoureuse. Elle émaille la visite des ==gravures rupestres==, dont les plus anciennes datent du Néolithique, de remises en perspective sur les prémices préhistoriques du capitalisme et de la domination masculine. Elle chantera peut-être, à condition que vous ne l’applaudissiez pas, pour vous permettre de ressentir ==l’acoustique d’un cirque rocheux==. Elle vous proposera aussi de vous allonger et de fermer les yeux pour percevoir ==les vibrations du sol==, riche en uranium. Bref, elle guidera les êtres minuscules que vous êtes à travers ==les plis grandioses de l’écorce terrestre==.
 
 **Question 34.** Où exerce la personne décrite ?
 
@@ -425,7 +443,7 @@ I don’t know her first name, but there’s someone in the Alps with a wonderfu
 
 **C.** The Neolithic engravings make a museum tempting. But the group also hears the acoustics of a rocky hollow and moves through the landscape itself.
 
-**D.** The Alpine setting, rock formations and ground beneath the visitors all point outdoors. **A nature park best fits a tour through the landscape itself**, even though the text doesn’t name a park.
+**D.** *Dans les Alpes* places the group in the mountains. Visitors listen to echoes in *un cirque rocheux* and feel the ground vibrate. **A nature park best fits a tour through the landscape itself**, although the text doesn’t name a park.
 
 </details>
 
@@ -451,10 +469,12 @@ I don’t know her first name, but there’s someone in the Alps with a wonderfu
 
 ## Test 10 · Q33 — Erasmus+ du côté des enseignants
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Erasmus+ du côté des enseignants](../../../static/study/images/ce/e1d2cde428202c992ae3.webp)
+« Le programme de mobilité Erasmus ==n’est plus réservé aux étudiants== », explique Sophie Roque, enseignante. Peu répandu, le programme Erasmus+ pour les enseignants bénéficie depuis quelques années d’un grand appel d’air. La demande progresse, et l’offre de mobilité aussi. Le système éducatif finlandais et les formations en anglais attirent beaucoup.
+
+Si le programme Erasmus+ pour les enseignants semble ==très apprécié== de ceux qui y participent, il souffre ==néanmoins== d’==un vrai déficit de notoriété==. On le découvre souvent ==par hasard== ou à la faveur d’une rencontre. Franck Le Cars, délégué académique, confirme que ==le bouche-à-oreille== entre enseignants est le meilleur moyen de développer le dispositif. Il souligne également que ces mobilités à l’étranger restent complexes à mettre en œuvre, car très chronophages.
 
 **Question 33.** Qu’apprend-on sur le programme Erasmus+ ?
 
@@ -515,10 +535,10 @@ Although teachers who take part seem to like Erasmus+ very much, there’s still
 
 ## Test 10 · Q32 — Pourquoi les festivals se multiplient
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Pourquoi les festivals se multiplient](../../../static/study/images/ce/35e37c82257d6a3eb0e2.webp)
+Cette année encore, les adeptes de la culture ne savent plus où donner de la tête et du porte-monnaie. ==En nombre sans cesse croissant== – notamment depuis que ==les collectivités territoriales== (régions, départements…) ont compris le parti qu’elles pouvaient tirer de ==leur investissement en matière de communication== – ==les festivals de musique foisonnent== et les indicateurs sont au beau fixe, avec des rendez-vous emblématiques comme les Francofolies de La Rochelle et les Vieilles Charrues. L’année dernière, ils assuraient avoir battu des ==records de fréquentation==.
 
 **Question 32.** Dans cet article, qu’apprend-on sur les festivals ?
 
@@ -576,10 +596,12 @@ Once again this year, culture lovers hardly know where to turn or what to spend 
 
 ## Test 10 · Q31 — Quel avenir pour les séries en ligne ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quel avenir pour les séries en ligne ?](../../../static/study/images/ce/e439f6ea311ec3169082.webp)
+==Deux petites saisons== et puis s’en vont. Sur les plates-formes de streaming vidéo par abonnement, les séries ont beau être reines, elles n’en sont pas moins soumises à rude concurrence. Et leur durée de vie peut se révéler bien plus courte que sur les chaînes traditionnelles.
+
+Cette stratégie ==ne doit rien au hasard==. Dans leur objectif de conquête ==de nouveaux abonnés==, les plates-formes accordent en effet ==plus de vertus à la nouveauté qu’à la longévité==. ==Quitte à décevoir== certains fans qui payent un service de streaming spécialisé dont le baromètre de satisfaction devrait en théorie être plus important que celui de l’audimat.
 
 **Question 31.** D’après l’article, que privilégient les plates-formes de streaming ?
 
@@ -640,10 +662,12 @@ This strategy is no accident. In their drive to win new subscribers, platforms s
 
 ## Test 10 · Q30 — Cerveau gauche ou cerveau droit ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Cerveau gauche ou cerveau droit ?](../../../static/study/images/ce/4423ac77f29b242ef475.webp)
+==Selon une ancienne théorie== sur la différence entre cerveau gauche et cerveau droit, ==les individus pourraient être classés== selon leur dominance hémisphérique. Les « plus à gauche » seraient ainsi plus logiques et analytiques tandis que les « plus à droite » seraient créatifs et intuitifs.
+
+S’il existe bel et bien une forme de dominance hémisphérique, elle dépend ==non pas de la personne==, ==mais du type d’activité en cours==. Par exemple, chez 99 % des droitiers et plus de 70 % des gauchers, le langage fait appel ==le plus souvent== à des neurones situés dans ==l’hémisphère gauche==.
 
 **Question 30.** Qu’apprend-on sur le cerveau ?
 
@@ -704,10 +728,12 @@ Although a form of hemispheric dominance does indeed exist, it depends not on th
 
 ## Test 10 · Q29 — Retrouver la trace des implants
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Retrouver la trace des implants](../../../static/study/images/ce/138f84d06527617da743.webp)
+Les implants médicaux (prothèses mammaires, de hanche, etc.) sont censés vous améliorer la vie. Mais des lacunes dans leur contrôle seraient à l’origine d’incidents en nombre croissant. C’est ce que révèle la dernière enquête du Consortium international des journalistes d’investigation.
+
+On y apprend que, en France, le nombre d’incidents liés à ces implants aurait doublé en dix ans. Le problème, souligne l’enquête, c’est que ==les informations sur les patients restent globalement très incomplètes== et ==leurs données sont souvent confidentielles==. Il est donc ==difficile de dénombrer avec précision les incidents==, de connaître la marque et le modèle des implants posés, et de ==retrouver les patients== en cas de problème.
 
 **Question 29.** Quel problème révèle cet article à propos des implants médicaux ?
 
@@ -742,7 +768,7 @@ It reports that in France the number of incidents linked to these implants may h
 
 **C.** The text describes what investigators can find out about patients, not how patients feel about new technology.
 
-**D.** The information is incomplete or hard to access. **That makes it difficult to establish how many incidents occurred, which device was involved and who received it.** Those are concrete limits on an investigation.
+**D.** The records are *très incomplètes*, very incomplete, and *souvent confidentielles*, often confidential. Without them, it’s hard to count incidents or trace the patients involved. **Missing or inaccessible information limits the investigation.**
 
 </details>
 
@@ -767,10 +793,12 @@ It reports that in France the number of incidents linked to these implants may h
 
 ## Test 10 · Q28 — Qui s’inscrit en médecine ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Qui s’inscrit en médecine ?](../../../static/study/images/ce/cc323f707efe8958ae65.webp)
+Minoritaires au sein des filières scientifiques universitaires et dans les écoles d’ingénieurs, les filles sont de plus en plus nombreuses à suivre des études de médecine. Elles représentent désormais près de 70 % des inscrits en première année. Attirance pour le secteur sanitaire et social, plus grande motivation et maturité sont des raisons invoquées pour expliquer cette forte féminisation de la profession.
+
+Mais ==l’origine de l’élève en médecine a peu changé== : ==40 % de ces étudiants ont des parents-cadres supérieurs ou exerçant une profession libérale== – ==contre 30 % à l’université==. Des chiffres stables qui en font une des formations ==les plus clivées socialement==, derrière les classes préparatoires aux grandes écoles.
 
 **Question 28.** Que constate le journaliste à propos des études de médecine ?
 
@@ -801,7 +829,7 @@ But medical students’ backgrounds have changed little: 40% have parents who ar
 
 **A.** The opening compares the proportion of women in different fields. It doesn’t compare the total number of applicants or which field is more popular.
 
-**B.** The same occupational backgrounds account for 40% of medical students but only 30% of university students overall. **Some social groups are overrepresented in medicine.** That’s the divide the writer identifies.
+**B.** The comparison is about the students’ parents. Children of senior managers and self-employed professionals make up 40% of medical students, *contre 30 % à l’université*, compared with 30% of university students overall. **These families are more strongly represented in medicine than in higher education generally.**
 
 **C.** There may be students from different backgrounds, but *les plus clivées socialement* stresses an enduring imbalance. Broad diversity isn’t the journalist’s conclusion.
 
@@ -830,10 +858,14 @@ But medical students’ backgrounds have changed little: 40% have parents who ar
 
 ## Test 10 · Q27 — Un rappel sur les ordonnances
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un rappel sur les ordonnances](../../../static/study/images/ce/d861790fec3d2fc622ef.webp)
+7 116 TONNES
+
+C’est la quantité de médicaments non utilisés qui dorment dans les armoires des Français. Pour les inciter à les ramener en pharmacie, l’Association santé environnement France (Asef) lance une grande opération.
+
+==Des tampons== avec l’inscription « ==rapportez vos médicaments non utilisés à votre pharmacie== » vont être remis aux ==1 500 médecins et professionnels de santé adhérents de l’Asef==. ==Ces derniers pourront les appliquer sur les ordonnances== pour sensibiliser les patients au gaspillage des médicaments.
 
 **Question 27.** Sur quoi repose le bon fonctionnement de l’opération lancée par l’Asef ?
 
@@ -895,10 +927,12 @@ Stamps bearing the message “Return your unused medicines to your pharmacy” w
 
 ## Test 10 · Q26 — Les limites des technologies vertes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les limites des technologies vertes](../../../static/study/images/ce/442b3993a923fbb7c24b.webp)
+Selon plusieurs scientifiques, les nouvelles solutions « écologiques », comme la voiture électrique, tendent en fait à ==accroître l’activité économique== et ne pourront pas préserver notre modèle de développement. Au-delà du double écueil de la fabrication des voitures électriques qui est ==énergivore== et génère beaucoup de déchets, le problème des technologies dites « vertes » est principalement dû à ==l’effet rebond==, c’est-à-dire ==l’augmentation de l’activité globale== qu’entraîne toute découverte ou amélioration technologique.
+
+Ainsi, une véritable approche écologique devrait obligatoirement comporter ==une part de sobriété==, grâce à laquelle le progrès technique servirait ==une réduction de la consommation==.
 
 **Question 26.** Que pense l’auteur des nouvelles solutions écologiques ?
 
@@ -959,10 +993,12 @@ A genuinely ecological approach would therefore have to include some restraint, 
 
 ## Test 10 · Q25 — Des algorithmes pour recruter
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des algorithmes pour recruter](../../../static/study/images/ce/2960978f12e8056db9bb.webp)
+Comment ==recruter la bonne personne==, baby-sitter ou collaborateur ? Si le bouche-à-oreille ou les tests constituent des méthodes largement répandues, difficile pour autant d’être sûr à 100 % que la personne choisie soit vraiment la bonne. C’est pourquoi, pour une somme modique, une entreprise californienne, Predictim, ==promet une analyse complète== de la personnalité des candidats via ==les réseaux sociaux== : grâce à un algorithme, toutes leurs publications sont étudiées en seulement quelques secondes.
+
+==Cependant==, l’usage de l’intelligence artificielle pour la sélection de candidats a rapidement montré ses limites. L’entreprise Amazon, par exemple, ==a dû renoncer== à son logiciel de recrutement, car celui-ci avait tendance à ==privilégier les hommes==.
 
 **Question 25.** Que devrait permettre l’intelligence artificielle dans le monde professionnel ?
 
@@ -1023,10 +1059,14 @@ However, the use of artificial intelligence to select candidates soon showed its
 
 ## Test 10 · Q24 — Le vœu de Guillaume Apollinaire
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le vœu de Guillaume Apollinaire](../../../static/study/images/ce/e7b53850de5d65ea8c9f.webp)
+Les arts premiers au musée !
+
+Si cette reconnaissance sonne comme ==un cri de victoire==, c’est qu’il marque l’issue d’un combat idéaliste qui n’a fait d’autres victimes que ==l’arrogance et les préjugés==. Le signal en fut donné par Guillaume Apollinaire ==en 1909== : « ==le Louvre devrait recueillir== certains chefs-d’œuvre exotiques dont l’aspect n’est pas moins émouvant que celui des beaux spécimens de la statuaire occidentale ».
+
+Près d’un siècle plus tard, ==le vœu du poète est enfin comblé== : plus d’une centaine de sculptures primitives d’Afrique, d’Asie, d’Océanie et des Amériques, ==jusqu’alors confinées== dans des réserves ethnographiques, prennent place dans le temple de l’Art, jusqu’alors réservé à l’Europe et à ses sources.
 
 **Question 24.** Cet événement est présenté comme :
 
@@ -1089,10 +1129,10 @@ Nearly a century later, the poet’s wish has finally been fulfilled. More than 
 
 ## Test 10 · Q23 — Un souvenir en couleurs
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un souvenir en couleurs](../../../static/study/images/ce/91564e0a5aa41896cebf.webp)
+En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : coiffés d’un casque spécial, ==les participants doivent se remémorer une histoire personnelle== durant ==trente à soixante secondes==. Des données ressortent alors sous forme d’algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur. Ainsi, des peintures virtuelles sont créées à partir des émotions de chacun. Et comme chaque histoire est unique, chaque œuvre l’est aussi !
 
 **Question 23.** Quel est le rôle des participants à cette expérience ?
 
@@ -1150,10 +1190,12 @@ In Belgium, a creative technology studio invites the public to try a new kind of
 
 ## Test 10 · Q22 — Au menu pendant les examens
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Au menu pendant les examens](../../../static/study/images/ce/c392d214bbc0146eadd5.webp)
+On dit souvent que, pour avoir un bon moral et résister au stress, il faut une bonne condition physique. C’est encore plus vrai ==en période d’examen== où il faut s’astreindre à quelques règles d’hygiène simples pour une bonne concentration. Le cerveau a besoin plus que jamais d’aliments et ==de nutriments variés== pour être le plus efficace.
+
+==Personnellement==, ==j’ai arrêté== les sandwiches et le café, et ==privilégié les œufs== (vitamine B9), les céréales (vitamine B1), les viandes riches en fer. L’iode avec ==les poissons et les légumes verts==.
 
 **Question 22.** Quelle conduite alimentaire a tenu cette étudiante pendant ses examens ?
 
@@ -1213,10 +1255,12 @@ Personally, I gave up sandwiches and coffee and opted for eggs (vitamin B9), cer
 
 ## Test 10 · Q21 — Corinne Touzet et la sécurité routière
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Corinne Touzet et la sécurité routière](../../../static/study/images/ce/3f05218d88a06f2f5590.webp)
+==En tournage== dans le Vaucluse jusqu’en décembre, ==l’héroïne== d’« Une femme d’honneur », ==l’un des feuilletons stars== de la première chaîne de télévision (TF1), a pris le temps de marquer une pause pour parler de la sécurité routière. « Non pas avec le prisme de ==mon rôle de gendarme== », dit-elle, « mais ==en tant que mère et automobiliste== choquée par le comportement de certains conducteurs. »
+
+Corinne Touzet sait de quoi elle parle : chaque année, elle avale en monospace 25 000 kilomètres sur les routes de France.
 
 **Question 21.** Corinne Touzet est :
 
@@ -1276,10 +1320,12 @@ Corinne Touzet knows what she’s talking about: every year she clocks up 25,000
 
 ## Test 10 · Q20 — Une drôle de surprise dans le fromage
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une drôle de surprise dans le fromage](../../../static/study/images/ce/753544a80fb62c176d57.webp)
+==Plus de peur que de mal== pour ce petit garçon, près de Lorient, qui, dimanche soir, mangeait une part de fromage.
+
+« Papa, le fromage, il est dur !!! » Dimanche, Youenn, 4 ans, mange une portion individuelle de fromage dans la maison familiale. Ses parents, occupés dans la pièce d’à côté, ==l’entendent tousser==. « ==Comme s’il voulait vomir== », raconte Yann, son père. ==En fait==, l’enfant est en train de ==recracher==… ==un bout de plastique== qui aurait pu l’étouffer.
 
 **Question 20.** Qu’est-il arrivé à Youenn ?
 
@@ -1310,7 +1356,7 @@ A little boy near Lorient had more of a scare than an injury while eating a piec
 
 **A.** *Recracher* describes something coming out of his mouth, not being swallowed. It was a piece of plastic, not spoiled cheese.
 
-**B.** The last line finally identifies the hard object. **Youenn came across a piece of plastic in his portion of cheese** and spat it out.
+**B.** *En fait* introduces the explanation for the coughing. What Youenn spits out is *un bout de plastique*, a piece of plastic. **He found a foreign object in his cheese.**
 
 **C.** *Comme s’il voulait vomir* is what the cough sounded like to his father. *En fait* gives a different explanation for the sound.
 
@@ -1339,10 +1385,10 @@ A little boy near Lorient had more of a scare than an injury while eating a piec
 
 ## Test 10 · Q19 — Les sculptures de César au Centre Pompidou
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Les sculptures de César au Centre Pompidou](../../../static/study/images/ce/c322a0c81b22870a548f.webp)
+L’exposition des sculptures de César ==s’est terminée hier==. ==Pour la première fois==, les visiteurs ==ont pu voir une centaine d’œuvres== de l’artiste, exposées ==pendant 3 semaines== dans un large espace, au dernier étage du Centre Pompidou.
 
 **Question 19.** Qu’est-ce qu’on apprend sur cette exposition ?
 
@@ -1373,7 +1419,7 @@ The exhibition of César’s sculptures ended yesterday. For the first time, vis
 
 **B.** The report identifies its location on the top floor. It gives no next venue or tour dates.
 
-**C.** *S’est terminée* means “ended” and *hier* places that ending before today. **The three-week exhibition is already over.**
+**C.** *S’est terminée hier* means “ended yesterday.” The three weeks tell you how long it ran, but *hier* tells you **the exhibition is already over**.
 
 **D.** *Ont pu voir* means visitors were able to see the sculptures. Being able to enter doesn’t mean they entered free of charge.
 
@@ -1399,10 +1445,10 @@ The exhibition of César’s sculptures ended yesterday. For the first time, vis
 
 ## Test 10 · Q18 — Que contient vraiment cette boisson ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Que contient vraiment cette boisson ?](../../../static/study/images/ce/e19c881b7ada94f9051b.webp)
+Sur la bouteille de sa boisson de jus de fruits bio, un fabricant utilise ==une belle image d’ananas et de noix de coco==. À lire de plus près, vous apprendrez que « ==des oranges gorgées de soleil et des bananes== » viennent s’associer à l’ananas et à la noix de coco. Une jolie manière d’expliquer qu’==ananas et noix de coco ne représentent que 30 % des fruits== de la boisson avec d’autres jus plus communs (et moins coûteux).
 
 **Question 18.** Que dénonce cet article ?
 
@@ -1435,7 +1481,7 @@ A manufacturer puts an attractive picture of pineapple and coconut on the bottle
 
 **C.** The bottle may help sell the drink, but the writer examines the picture and wording *sur la bouteille*, not separate advertisements.
 
-**D.** Pineapple and coconut get the prominent picture but make up only 30% of the fruit. **The label makes a minority ingredient look like the main attraction.** That’s how it can mislead without inventing an ingredient.
+**D.** The picture shows pineapple and coconut, but *ne représentent que 30 %* means they make up only 30% of the fruit. **The label misleads shoppers by making two minor ingredients look like the main ones.**
 
 </details>
 
@@ -1460,10 +1506,17 @@ A manufacturer puts an attractive picture of pineapple and coconut on the bottle
 
 ## Test 10 · Q17 — Le Salon de l’agriculture à Strasbourg
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Le Salon de l’agriculture à Strasbourg](../../../static/study/images/ce/502db846c31dea94975c.webp)
+DU 4 AU 26 JUIN
+==venez visiter==
+==LE SALON DE L’AGRICULTURE== À STRASBOURG
+• ==Ateliers pour les adultes==, ==balades avec des animaux== pour les enfants.
+• ==Stands de nourriture== et boissons sur place.
+• ==Tarif spécial== pour les groupes et enfants de moins de 12 ans.
+
+Informations sur salon-agriculture-strasbourg.fr
 
 **Question 17.** Qu’est-ce que cette annonce propose ?
 
@@ -1527,10 +1580,12 @@ Information at salon-agriculture-strasbourg.fr
 
 ## Test 10 · Q16 — Une seconde vie pour les déchets
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une seconde vie pour les déchets](../../../static/study/images/ce/db37f6237fb6776a1f57.webp)
+« L’art et ses modes de production contribuent à sensibiliser les gens au développement durable », commente Élise Morin, créatrice de l’œuvre Waste Landscape composé ==de vieux CD==.
+
+« ==Le recyclage==, ça ne se passe pas que dans la poubelle », intervient le photographe Joachim Romain, dont le travail est centré sur ==les affiches promotionnelles==. « ==Les déchets sont partout==, on ne peut pas y échapper, on est envahi. Alors, ==pourquoi ne pas m’en servir== pour aller plus loin ? Pour montrer aux gens qu’à un moment, ces questions sur l’environnement vont arriver chez eux ».
 
 **Question 16.** Que proposent ces artistes ?
 
@@ -1561,7 +1616,7 @@ Information at salon-agriculture-strasbourg.fr
 
 **A.** The clue is *composé de vieux CD*. The discs are the physical material of a work of art; no one needs to play them.
 
-**B.** Morin builds with old discs. Romain asks what he could do with the waste around him. **Both see a new use for objects that would otherwise be discarded.**
+**B.** Morin makes art with *de vieux CD*, old discs. Romain looks at waste and asks *pourquoi ne pas m’en servir*, “why not use it?” **Both give discarded objects a second use.**
 
 **C.** Raising awareness about the environment is an aim of their art. Neither artist says they want to enter political life.
 
@@ -1590,10 +1645,12 @@ Information at salon-agriculture-strasbourg.fr
 
 ## Test 10 · Q15 — Des beignets sous le soleil
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des beignets sous le soleil](../../../static/study/images/ce/1e606f32362ea4f209aa.webp)
+Ah ! Le bel été ! Par ==trente-cinq degrés à l’ombre==, les enfants réclament le goûter après la baignade et, ==coup de chance==, le vendeur de beignets se profile à l’horizon. Résultat : ==visite aux urgences==, ==car== les beignets à la crème ==avaient passé la journée au soleil==. Des histoires comme celle-là circulent dans toutes les associations de consommateurs.
+
+La direction générale de la répression des fraudes dresse tout de même un bilan encourageant. Peu d’endroits publics échappent aux vérifications et les escroqueries ont diminué. Mais tout de même, ==en matière d’hygiène== le bon sens du consommateur doit prévaloir et lui permettre de prévenir tout incident.
 
 **Question 15.** L’anecdote racontée dans cet article dénonce :
 
@@ -1654,10 +1711,14 @@ Still, the national fraud control agency reports encouraging results. Few public
 
 ## Test 10 · Q14 — Un accompagnateur pendant la conférence
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Un accompagnateur pendant la conférence](../../../static/study/images/ce/0685aff3657b269bfb9d.webp)
+INFORMATION
+
+Pendant la conférence internationale sur la ville, ==vous pouvez demander un accompagnateur== : ==il vous aidera== dans ==vos déplacements==, dans ==vos recherches==, pour ==vos repas==, etc.
+
+Pour plus d’informations, demandez à l’accueil.
 
 **Question 14.** Que pouvez-vous demander à l’accompagnateur ?
 
@@ -1717,10 +1778,10 @@ For further information, ask at reception.
 
 ## Test 10 · Q13 — Une chambre près de Marseille
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une chambre près de Marseille](../../../static/study/images/ce/d5b371e5963dc884b5c4.webp)
+==Nous vivons== dans une grande maison ==à 15 minutes du centre== de Marseille. ==Nos enfants ont quitté la maison== et nous souhaitons ==louer une chambre== à un(e) étudiant(e) pour ==150 € par mois==. Si vous êtes intéressé(e), écrivez-nous à « alouer@mailnet.com ».
 
 **Question 13.** Qu’est-ce qui est proposé dans cette annonce ?
 
@@ -1777,10 +1838,12 @@ We live in a large house 15 minutes from central Marseille. Our children have mo
 
 ## Test 10 · Q12 — L’orchestre des agents de Rouen
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![L’orchestre des agents de Rouen](../../../static/study/images/ce/7997831b2fd5bcb698a0.webp)
+Vous travaillez ==à la mairie de Rouen==, vous êtes musicien et vous jouez d’un instrument ==depuis plusieurs années== ? ==Rejoignez l’orchestre== des agents de la ville de Rouen !
+
+==Les répétitions reprennent== en septembre (à la fin des congés d’été) et ont lieu ==les jeudis== entre 12 h et 13 h 30 au conservatoire de la ville.
 
 **Question 12.** Qu’est-ce qui est proposé aux agents de la mairie ?
 
@@ -1840,10 +1903,15 @@ Rehearsals resume in September, at the end of the summer holidays, and take plac
 
 ## Test 10 · Q11 — Un petit mot pour Jacques
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un petit mot pour Jacques](../../../static/study/images/ce/2b9d88a6c94ca62a37ea.webp)
+Cher Jacques,
+
+Ce petit mot pour vous dire que ==Natacha et moi-même== allons être ==dans la région de Toulouse== au mois de juillet. ==Nous voudrions vous rendre visite== à cette occasion. Merci de nous dire ==si cela est possible==.
+
+Très sincèrement,
+Ahmed
 
 **Question 11.** Pourquoi Ahmed écrit-il à Jacques ?
 
@@ -1905,10 +1973,14 @@ Ahmed
 
 ## Test 10 · Q10 — L’accès à la piscine municipale
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![L’accès à la piscine municipale](../../../static/study/images/ce/585069471c5ceaf8225d.webp)
+Madame, Monsieur,
+
+En raison de ==travaux rue Paul Vaillant==, ==l’accès à la piscine municipale se fera côté boulevard Camélines==, du 15 au 25 mars inclus. Veuillez nous excuser pour la gêne occasionnée.
+
+Le service municipal.
 
 **Question 10.** Quelle information est donnée au sujet de la piscine ?
 
@@ -1969,10 +2041,15 @@ The municipal department.
 
 ## Test 10 · Q9 — La cuisine de Jean-Émile
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![La cuisine de Jean-Émile](../../../static/study/images/ce/c1ba8b3522efc3549572.webp)
+LA CUISINE DE JEAN-Émile
+
+Jean-Émile Nodier, ==chef depuis 10 ans==, propose ==DES COURS DE CUISINE À DOMICILE== pour ==une à quatre personnes==. ==Apprenez à cuisiner== des recettes de qualité.
+
+==Pour plus de renseignements== :
+http://www.lacuisinedejeanemile.fr
 
 **Question 9.** Qu’est-ce que cette annonce propose ?
 
@@ -2034,10 +2111,16 @@ http://www.lacuisinedejeanemile.fr
 
 ## Test 10 · Q8 — Un rendez-vous aux Mimosas
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un rendez-vous aux Mimosas](../../../static/study/images/ce/49dd1a724210206d5672.webp)
+==Chers professeurs==,
+Chers étudiants,
+
+==Venez rencontrer les nouveaux étudiants== de la semaine ! ==Ce mardi==, de 8 h 30 à 10 h 30. ==Rendez-vous salle « Les Mimosas== ».
+
+J. Lebon, directrice
+École de langues ABC.
 
 **Question 8.** Pourquoi Madame Lebon écrit-elle cette annonce ?
 
@@ -2100,10 +2183,12 @@ ABC Language School.
 
 ## Test 10 · Q7 — L’invitation de l’école du Centre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![L’invitation de l’école du Centre](../../../static/study/images/ce/e75a39c16a6f9a704426.webp)
+==Chers parents==,
+
+Les élèves de l’école du Centre sont heureux de ==vous inviter à voir la pièce== « ==Vive les vacances== » ==qu’ils ont écrite== et ==qu’ils joueront pour vous== le vendredi 9 mars à 19 heures.
 
 **Question 7.** Qu’est-ce qu’on propose aux parents ?
 
@@ -2161,10 +2246,14 @@ The pupils of the École du Centre are delighted to invite you to see the play �
 
 ## Test 10 · Q6 — Une place au tarif étudiant
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="ticket">
 <summary>Document et question</summary>
 
-![Une place au tarif étudiant](../../../static/study/images/ce/8f6e2c40c4199e80ba8f.webp)
+==1 PLACE==
+==FILM== : LES 3 FRÈRES
+==SÉANCE== : 20 h 30
+TARIF ÉTUDIANT
+6,00 €
 
 **Question 6.** Où peut-on vous donner ce ticket ?
 
@@ -2224,10 +2313,10 @@ STUDENT RATE
 
 ## Test 10 · Q5 — Un casting pour un film sur la famille
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un casting pour un film sur la famille](../../../static/study/images/ce/562359cee735d9ed8aa1.webp)
+Une société de production ==RECHERCHE==, pour ==faire de la FIGURATION== dans un film sur le thème parent/enfants, ==de jeunes mères== confrontées à l’éducation de leurs enfants.
 
 **Question 5.** Que recherche la société de production ?
 
@@ -2283,10 +2372,10 @@ A production company is LOOKING FOR young mothers facing the challenges of raisi
 
 ## Test 10 · Q4 — Le prochain projet de Pascale Rocard
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le prochain projet de Pascale Rocard](../../../static/study/images/ce/5e6d150ad0771c671062.webp)
+==La comédienne franco-suisse== Pascale Rocard ==part tourner un film à Paris==. Actrice et réalisatrice à succès, elle est aussi peintre et photographe. ==Mère de deux enfants==, ==elle vit à Verbier== en Suisse.
 
 **Question 4.** Que va faire Pascale Rocard ?
 
@@ -2342,10 +2431,12 @@ French-Swiss actress Pascale Rocard is heading to Paris to shoot a film. A succe
 
 ## Test 10 · Q3 — Des cours pour les salariés
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Des cours pour les salariés](../../../static/study/images/ce/1be2348a47e8c480fdf3.webp)
+Vous souhaitez ==améliorer votre niveau== en langue étrangère ?
+
+Le Conseil de l’Europe ==offre à ses salariés des formations== dans les langues des pays de l’Union européenne. ==Inscrivez-vous== dès maintenant pour ==les cours d’italien et d’allemand==.
 
 **Question 3.** Qu’est-ce que le Conseil de l’Europe propose à ses employés ?
 
@@ -2404,10 +2495,25 @@ The Council of Europe offers its employees training in the languages of European
 
 ## Test 10 · Q2 — Le menu de La bonne fourchette
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="menu">
 <summary>Document et question</summary>
 
-![Le menu de La bonne fourchette](../../../static/study/images/ce/284576dacd82db5137b6.webp)
+Restaurant
+La bonne fourchette
+
+Formule légère
+Salade au choix — 9 €
+
+Formule express
+Plat du jour — 12,50 €
+
+==Formule déjeuner — 16 €==
+(==1/2 eau minérale et café compris==)
+Entrée + plat du jour
+Plat du jour + dessert
+
+Formule plaisir — 20 €
+Entrée + plat du jour + dessert
 
 **Question 2.** Combien coûte la formule avec boisson ?
 
@@ -2453,7 +2559,7 @@ Starter + dish of the day + dessert
 
 **B.** The express meal lists the dish of the day alone. The water and coffee appear below the next heading.
 
-**C.** *Compris* means included in the price. **The water and coffee** are listed directly under *Formule déjeuner*, on the €16 offer.
+**C.** *Compris* means “included.” Find *eau minérale et café compris*, then look at the price of that same menu, *Formule déjeuner*. **The €16 meal includes both water and coffee.**
 
 **D.** The €20 meal adds a third course. It lists a starter, a main and dessert, but makes no promise about drinks.
 
@@ -2479,10 +2585,12 @@ Starter + dish of the day + dessert
 
 ## Test 10 · Q1 — Vendredi après l’école
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Vendredi après l’école](../../../static/study/images/ce/16d07eec29fefc7bc208.webp)
+Bonjour Anna.
+
+Est-ce que vous pouvez ==vous occuper de Jérôme après l’école vendredi== ? Pour le repas, ==j’ai fait== les courses et un gâteau. Il doit se coucher ==avant 21 h==. Je rentrerai ==vers 23 h==. Merci beaucoup !
 
 **Question 1.** Que demande Agnès à Anna ?
 

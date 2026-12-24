@@ -29,7 +29,7 @@ In Q30 and Q39, underline the claim the writer questions. Read on to *le contrai
 | 30 · Rethinking farming methods | *les rendements agricoles*, *mais il a fait son temps*, *notre enquête montre le contraire*, *techniques inédites*, *une alternative originale* | What achievements does the writer concede to the old system? What does the investigation recommend for the future? |
 | 29 · Why people buy smartwatches | *longtemps été boudées*, *mais aujourd’hui*, *la motivation première*, *au bien-être*, *sommeil réparateur* | Which features are examples of what a watch can do, and which ones actually persuade people to buy one? |
 | 28 · Who gets into elite schools | *on a cru*, *entretenir la reproduction des élites*, *écarter insidieusement*, *origine sociale*, *il existe une alternative* | What did people once believe about the exams? What problem are the two proposals meant to solve? |
-| 27 · A smaller autumn book season | *le chiffre d’affaire des libraires*, *l’an dernier*, *cette année*, *524 nouveaux romans*, *la plus modeste en nombre de titres* | What went badly for booksellers last year? How does this year’s publishing list compare with earlier ones? |
+| 27 · A smaller autumn book season | *le chiffre d’affaires des libraires*, *l’an dernier*, *cette année*, *524 nouveaux romans*, *la plus modeste en nombre de titres* | What went badly for booksellers last year? How does this year’s publishing list compare with earlier ones? |
 | 26 · Making maths meaningful | *un véritable blocage*, *beaucoup trop techniques*, *déconnectées du monde*, *il faudrait les enseigner*, *ancré dans le quotidien* | What do the teachers want to change about a maths lesson? What does *le quotidien* refer to? |
 | 25 · Teachers who keep schools going | *font tourner la boutique*, *chaque jour*, *sans eux*, *se serait effondrée*, *depuis belle lurette* | Imagine the teachers taken out of the picture. What does the writer say would have happened to the school system? |
 | 24 · A second career choice | *erreurs d’orientation*, *mieux se connaître*, *réduisent aussi le risque*, *changé de voie une fois*, *moins probable* | What risk does the admissions team want to reduce? What might be different the second time someone chooses a field? |
@@ -61,10 +61,14 @@ In Q30 and Q39, underline the claim the writer questions. Read on to *le contrai
 
 ## Test 7 · Q39 — Pourquoi tant de parcs éoliens ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Pourquoi tant de parcs éoliens ?](../../../static/study/images/ce/b3bc3e001a9ca6accedf.webp)
+VENT DE CONTROVERSE SUR LES ÉOLIENNES
+
+D’après un article récent, l’argument écologique serait ==le principal prétexte== pour la construction de parcs d’éoliennes. Cependant, leur installation supposerait le bétonnage des sols, la construction de routes et de centrales permettant de combler la production d’électricité en cas d’absence de vent. De plus, les éoliennes seraient à l’origine de désastres esthétiques, sonores et un danger pour la faune.
+
+==Pourtant==, les projets éoliens foisonnent. L’intérêt serait ==avant tout financier== puisque les producteurs éoliens ne seraient pas à la recherche de zones venteuses mais plutôt de ==terrains peu chers== dans des communes qui ont besoin d’==accroître leurs revenus==.
 
 **Question 39.** Comment l’auteur de l’article explique-t-il la multiplication des parcs éoliens ?
 
@@ -127,10 +131,14 @@ Yet wind projects are springing up everywhere. The incentive would seem to be pr
 
 ## Test 7 · Q38 — Acheter moins, partager davantage
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Acheter moins, partager davantage](../../../static/study/images/ce/c79a03685e514d17d25d.webp)
+En imposant de nouveaux comportements, la société civile a en partie réorganisé la distribution et amorcé une transition vers des modes de vie ==plus économiques et plus écologiques==.
+
+Les classes moyennes des pays industrialisés ont largement adopté la « consommation collaborative », qui consiste à acheter moins, mais mieux, et ==entre soi== : on achète d’occasion, on partage, on loue, ==on troque==, on répare au sein d’ateliers participatifs, on échange des services ==sans argent==. On se tourne aussi vers le local et le bio, pour ==connaître l’origine de ce que l’on mange== et ==soutenir les petits producteurs==.
+
+D’après rue89.com
 
 **Question 38.** Sur quoi s’appuie ce mode de consommation ?
 
@@ -193,10 +201,12 @@ Adapted from rue89.com
 
 ## Test 7 · Q37 — Bouvines et le récit national
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Bouvines et le récit national](../../../static/study/images/ce/21dc566f039204f255ed.webp)
+La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand, est l’un des actes fondateurs de la dynastie capétienne et l’un des épisodes les plus célèbres du « ==roman national== » français. Du XIIIe siècle à nos jours, elle a été à l’origine de multiples légendes que le spécialiste du monde médiéval, Dominique Barthélemy, ==confronte à la réalité des faits==.
+
+À l’issue d’une enquête approfondie, il décrit un affrontement plus modeste et ==moins épique== que celui construit et enrichi au gré des ==nécessités politiques==. Ainsi, il nous invite à poursuivre la réflexion sur ==l’idée que les Français se font d’eux-mêmes==.
 
 **Question 37.** Selon l’article, que fait Dominique Barthélemy ?
 
@@ -256,10 +266,12 @@ After an in-depth investigation, he describes a smaller, less heroic encounter t
 
 ## Test 7 · Q36 — Ce que les reporters rapportent à leurs lecteurs
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce que les reporters rapportent à leurs lecteurs](../../../static/study/images/ce/0d2813ad1788e9bb9177.webp)
+Il est rare que les journalistes de notre mensuel ou moi-même rentrions de reportage en renonçant à rédiger un article. La plupart du temps, les découvertes que nous faisons sont comme ==de grands bols d’air== : elles ==annihilent tout défaitisme==, font disparaître la fatalité ambiante et ==ouvrent de nouveaux horizons==.
+
+Nous rencontrons des hommes et des femmes qui nous expliquent leurs envies, leurs rêves, leur utopie, et comment ils s’y prennent pour, ==à leur échelle==, faire évoluer le monde. C’est simple, c’est lent, c’est « proprement humain ». Il est tellement jouissif de pouvoir se dire que nous allons pouvoir partager tous ces « ==petits riens== » avec nos abonnés !
 
 **Question 36.** Quel est le parti pris de ces journalistes ?
 
@@ -320,10 +332,12 @@ We meet men and women who tell us about their hopes, their dreams, their vision 
 
 ## Test 7 · Q35 — Des appareils conçus pour durer moins longtemps
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des appareils conçus pour durer moins longtemps](../../../static/study/images/ce/a96d53fa51f1d14c89bb.webp)
+« Un produit qui ==ne s’userait pas== serait une tragédie pour les affaires », lisait-on dans une ancienne revue américaine. Des années plus tard, le concept d’obsolescence programmée n’a pas pris une ride ! Il s’agit pour les fabricants de ==réduire volontairement la durée de vie== ou d’emploi d’un produit afin d’en augmenter le ==taux de remplacement==. Ici se cache le cœur de la course à la consommation.
+
+Le bilan écologique est également sans appel : les matières que contiennent nos appareils finissent en grande partie en ==déchets incinérés ou enfouis==. L’exemple du téléphone portable en dit long : dans un rapport, une sénatrice souligne que « la conception des téléphones est délibérément défavorable au réemploi et au recyclage ».
 
 **Question 35.** Que constate ce journaliste à propos des produits proposés par les fabricants ?
 
@@ -384,10 +398,14 @@ The environmental verdict is equally clear: much of the material in our devices 
 
 ## Test 7 · Q34 — La journée des Martin dans un exercice de CP
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La journée des Martin dans un exercice de CP](../../../static/study/images/ce/f590362c644143720a4e.webp)
+Monsieur et Madame Martin n’ont pas un emploi du temps également captivant. Quand Monsieur se rend au travail, Madame manie l’aspirateur. ==Quand il est au bureau==, elle achète des surgelés au supermarché. Quand il ==se cale devant la télé==, l’épouse modèle ==se colle aux fourneaux==.
+
+Une illustration exhumée d’un manuel des années 1950 ? Non, les images d’un exercice pour une classe de CP afin de « comprendre la simultanéité » en étudiant les moments de la « journée d’une famille ».
+
+Quand Virginie Sassoon est tombée sur ce document ==ultra-stéréotypé== dans le classeur de sa fille, cette maman est ==tombée des nues==. « Cette fiche dévoile une forme de violence symbolique qui persiste dans notre société et qui relève, selon moi, de la responsabilité collective. »
 
 **Question 34.** Pourquoi Virginie Sassoon est-elle choquée par l’exercice proposé dans le manuel ?
 
@@ -450,10 +468,12 @@ When Virginie Sassoon came across this painfully stereotyped document in her dau
 
 ## Test 7 · Q33 — Enveloppes rouges et paiements mobiles en Chine
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Enveloppes rouges et paiements mobiles en Chine](../../../static/study/images/ce/5d0c450012dde3575ad3.webp)
+La Chine est championne du monde des transactions par mobile. Désormais, les Chinois privilégient le paiement par mobile pour ==la moindre course==, « même pour acheter une bouteille d’eau minérale » comme l’explique une kiosquière à Pékin. Le paiement mobile s’est invité partout dans l’économie, même dans les ==coutumes les plus ancrées==. Aux anniversaires ou lors des festivités du nouvel an, on s’envoie des ==enveloppes rouges dématérialisées==, ==traditionnellement remplies de pièces ou billets== de banque.
+
+Mais ==l’utilisation du liquide perdure==, notamment par les plus âgés, ce qui alimente le débat sur les laissés-pour-compte des avancées technologiques. Au parc Zhongshan, l’entrée de 3 yuans se fait uniquement en espèces. Une bonne nouvelle pour les nombreuses personnes âgées qui fréquentent le jardin.
 
 **Question 33.** Qu’apprend-on sur les nouveaux moyens de paiement en Chine ?
 
@@ -514,10 +534,12 @@ But cash is still used, especially by older people, fuelling debate about those 
 
 ## Test 7 · Q32 — Quand le travail saisonnier fait prendre la route
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quand le travail saisonnier fait prendre la route](../../../static/study/images/ce/4d534b932b831822ce4f.webp)
+Les néo-nomades ont souvent moins de 30 ans et vivent dans leur camion ou d’anciens cars scolaires transformés en caravane ou camping-car. Ces nouveaux voyageurs intermittents vont d’un lieu à l’autre, ==au gré des impératifs== de leur travail, ==souvent saisonnier== et forment une population hétérogène.
+
+Ils résolvent la difficulté d’==accéder à un logement== lorsque l’on n’a ==pas de travail permanent== en se posant en marge de notre paysage contemporain : aux abords des routes secondaires, dans la périphérie des villes, le long des rails, sur des friches ou des terrains privés. Les néo-nomades forment ==de fait== une entité structurée au cœur de notre société individualiste.
 
 **Question 32.** Selon le journaliste, quelle est l’origine du néo-nomadisme ?
 
@@ -578,10 +600,14 @@ They deal with the difficulty of finding housing without a permanent job by sett
 
 ## Test 7 · Q31 — Deux saisons et puis s’en vont
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Deux saisons et puis s’en vont](../../../static/study/images/ce/054116c14048c57b8b22.webp)
+==Deux petites saisons== et puis s’en vont. Sur les plates-formes de streaming vidéo par abonnement, les séries ont beau être reines, elles n’en sont pas moins soumises à rude concurrence. Et leur durée de vie peut se révéler bien plus courte que sur les chaînes traditionnelles.
+
+Cette stratégie ==ne doit rien au hasard==. Dans leur objectif de conquête ==de nouveaux abonnés==, les plates-formes ==accordent en effet plus de vertus à la nouveauté qu’à la longévité==. ==Quitte à décevoir== certains fans qui payent un service de streaming spécialisé dont le baromètre de satisfaction devrait en théorie être plus important que celui de l’audimat.
+
+D’après lemonde.fr
 
 **Question 31.** D’après l’article, que privilégient les plateformes de streaming ?
 
@@ -643,10 +669,14 @@ Adapted from lemonde.fr
 
 ## Test 7 · Q30 — Une autre voie pour l’agriculture
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une autre voie pour l’agriculture](../../../static/study/images/ce/c1e51e9361fa0a859252.webp)
+Deux mondes s’affrontent : ceux de l’ancienne agriculture et de la nouvelle. Le productivisme soutenu par la chimie a fait progresser comme jamais ==les rendements agricoles==, nourri la planète et abaissé le prix des denrées. ==Mais il a fait son temps==. Les tenants du passé, dont on peut comprendre les motivations, tant les agriculteurs travaillent sous la pression éreintante de la compétitivité, soutiennent qu’il n’existe pas d’autre solution.
+
+==Notre enquête montre le contraire== : ==l’alliance de la technologie et de l’écologie== pour remplacer des substances nocives par ==une panoplie de techniques inédites== offre ==une alternative originale==, crédible et soutenable à la dispersion incontrôlée de composants chimiques nuisibles à tous. C’est la voie de la sagesse autant que de la modernité.
+
+D’après Libération.fr
 
 **Question 30.** Que défend le journaliste ?
 
@@ -709,10 +739,12 @@ Adapted from Libération.fr
 
 ## Test 7 · Q29 — Ce qui séduit les acheteurs de montres connectées
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce qui séduit les acheteurs de montres connectées](../../../static/study/images/ce/513381a2d552405fa270.webp)
+Les montres connectées ont ==longtemps été boudées== par le public, du fait de leur utilité limitée. Les nouvelles générations de ces produits offrent donc des services de plus en plus variés, comme payer ses achats ou passer des appels. ==Mais aujourd’hui==, ==la motivation première== des consommateurs pour acquérir ce type de produit réside dans toutes les fonctionnalités ayant trait ==au sport, au bien-être et à la santé==.
+
+Les constructeurs en sont conscients et surenchérissent d’arguments sur ce thème. Un fabricant français qui a lancé sa nouvelle montre décrit celle-ci comme « le partenaire idéal de tous les sportifs » et « l’allié du ==sommeil réparateur== ». Un concurrent américain affirme avoir entièrement repensé son produit pour aider le consommateur à être plus actif et en meilleure santé.
 
 **Question 29.** Qu’est-ce qui fait le succès des montres connectées aujourd’hui ?
 
@@ -736,7 +768,7 @@ Manufacturers know this and are trying to outdo one another with sales pitches o
 | --- | --- | --- |
 | A | Elles contribuent à une bonne hygiène de vie. | They help people maintain a healthy lifestyle. |
 | B | Elles facilitent les transactions sur Internet. | They make online transactions easier. |
-| C | Elles permettent de communiquer à moindre frais. | They let people communicate at lower cost. |
+| C | Elles permettent de communiquer à moindres frais. | They let people communicate at lower cost. |
 | D | Elles sont recommandées par le corps médical. | They are recommended by medical professionals. |
 
 **Answer: A**
@@ -773,10 +805,14 @@ Manufacturers know this and are trying to outdo one another with sales pitches o
 
 ## Test 7 · Q28 — Les concours et l’égalité des chances
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les concours et l’égalité des chances](../../../static/study/images/ce/a1b016c32e96ac3190d4.webp)
+Supprimer les concours des grandes écoles ? Changera nos élites ? Le débat a ouvert grand la porte aux envies de bousculer la formation de la jeunesse.
+
+Pendant longtemps, ==on a cru== que les concours étaient d’indépassables garants de l’idéal républicain d’égalité. On a mis beaucoup de temps à se rendre compte qu’ils pouvaient ==entretenir la reproduction des élites== ou ==écarter insidieusement une partie des jeunes==, en fonction de leur ==origine sociale==, voire ethnique.
+
+De ce constat certains déduisent qu’il faut introduire des discriminations positives au sein des concours existants. Mais ==il existe une alternative== pour répondre rapidement à cette nécessité de démocratisation : reconnaître d’autres compétences dans les processus de sélection comme l’esprit d’entraide, de solidarité et de coopération.
 
 **Question 28.** Qu’apprend-on sur les concours ?
 
@@ -839,10 +875,12 @@ Some conclude that affirmative action should be introduced into existing exams. 
 
 ## Test 7 · Q27 — Une rentrée littéraire plus modeste
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une rentrée littéraire plus modeste](../../../static/study/images/ce/2e9b5df0c25b56c6f985.webp)
+Prenant acte des bilans économiques moroses qui se succèdent, et plus particulièrement d’un résultat catastrophique pour ==le chiffre d’affaires des libraires l’an dernier== - au point que l’on a même entendu un éditeur suggérer de mettre fin à cette authentique institution qu’est la rentrée littéraire en France… -, l’édition a décidé, ==cette année==, d’opter pour la sobriété : ==524 nouveaux romans== paraîtront entre la mi-août et octobre parmi lesquels 336 romans français et 188 romans traduits.
+
+On est certes encore loin de la diète, et même de la simple frugalité, mais il s’agit tout de même de la rentrée française ==la plus modeste en nombre de titres depuis vingt ans==.
 
 **Question 27.** Quelle est la particularité de la nouvelle rentrée littéraire ?
 
@@ -897,16 +935,18 @@ Admittedly, this is hardly a starvation diet, or even particularly frugal. Even 
 
 ### Reading strategies
 
-**Pair each year with a noun.** Last year has *chiffre d’affaire*; this year has *titres*. Which is about money, and which is about a count?
+**Pair each year with a noun.** Last year has *chiffre d’affaires*; this year has *titres*. Which is about money, and which is about a count?
 
 **Ignore the diet for a moment.** After *mais*, find the unit of comparison and the length of the comparison period. Now explain why even 524 can count as modest.
 
 ## Test 7 · Q26 — Réconcilier les écoliers avec les maths
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Réconcilier les écoliers avec les maths](../../../static/study/images/ce/3da4e5ce64b78b2bb426.webp)
+La revue Science et Avenir cite une étude de l’université de Cambridge dans laquelle des chercheurs en psychologie et en éducation rapportaient les attitudes des écoliers à l’égard des mathématiques. Les scientifiques décrivent chez les petits Britanniques un sentiment de dégoût, de frustration ou de peur. Des observations qui reflètent exactement ce qui se passe en France. De nombreux enfants sont confrontés à ==un véritable blocage== en manifestant tous les signes du stress, ce qui entraîne des effets négatifs sur les fonctions cognitives.
+
+Selon certains professeurs, les mathématiques apparaissent ==beaucoup trop techniques== et ==déconnectées du monde== qui nous entoure, alors que pour réconcilier les écoliers avec les maths, ==il faudrait les enseigner== comme ==un outil de réflexion ancré dans le quotidien==.
 
 **Question 26.** Qu’explique ce texte à propos de l’enseignement des mathématiques ?
 
@@ -967,10 +1007,14 @@ According to some teachers, maths seems far too technical and disconnected from 
 
 ## Test 7 · Q25 — Un journal remercie les profs
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un journal remercie les profs](../../../static/study/images/ce/70b0c68e6ffbd3093d1d.webp)
+Dans cette belle institution qu’est l’Éducation nationale, ==ce sont les profs qui font tourner la boutique==. Ce sont eux qui, ==chaque jour==, nourrissent intellectuellement ceux qui feront la France de demain. ==Sans eux== et leur amour du métier, ==l’école française se serait effondrée depuis belle lurette== et ferait encore moins bien que ses résultats actuels.
+
+Notre journal veut donc leur dire merci en publiant quelques portraits et en vous demandant de nous signaler d’autres « héros de l’école ».
+
+ENVOYEZ-NOUS VOS MESSAGES, NOUS LES PUBLIERONS.
 
 **Question 25.** D’après ce texte, quel rôle jouent les enseignants dans l’institution scolaire ?
 
@@ -1032,10 +1076,12 @@ SEND US YOUR MESSAGES AND WE’LL PUBLISH THEM.
 
 ## Test 7 · Q24 — Changer de voie avant d’entrer en médecine
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Changer de voie avant d’entrer en médecine](../../../static/study/images/ce/e2661e037a0b61a5c396.webp)
+Lors de l’inscription à la faculté de médecine de Boston, les professeurs privilégient les candidats… ayant déjà connu des échecs. [Ils] considèrent en effet que ces ==erreurs d’orientation== permettent de grandir plus vite, de se rapprocher plus rapidement de sa vocation - bref, de ==mieux se connaître==.
+
+Plus simplement, ils ==réduisent aussi le risque== de recruter des élèves qui vont se rendre compte au bout de quelques mois qu’ils ne veulent plus devenir médecins : ils ont déjà ==changé de voie une fois==, ==il est moins probable qu’ils en changent une seconde fois==.
 
 **Question 24.** Pourquoi les candidats qui se réorientent sont-ils privilégiés dans cette faculté ?
 
@@ -1095,10 +1141,14 @@ More simply, the professors also reduce the risk of admitting students who will 
 
 ## Test 7 · Q23 — Une galerie qui laisse carte blanche aux designers
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une galerie qui laisse carte blanche aux designers](../../../static/study/images/ce/0b302215d41176cfd623.webp)
+Clémence et son mari ont commencé par monter une société de design industriel pour donner un nouvel aspect à des objets du quotidien. Mais, peu à peu, les industriels se sont désintéressés du design et, en hommes d’affaires, se sont davantage préoccupés de ==la rentabilité== que de ==l’inventivité==.
+
+Le couple s’est alors lancé dans une nouvelle aventure en fondant une galerie, une sorte de ==laboratoire d’expérimentation== où ils ==ont donné carte blanche== à des designers ==libres d’exprimer leurs élans artistiques==. Aujourd’hui, leur galerie compte 12 salariés et affiche un chiffre d’affaires en progression.
+
+D’après Madame Figaro
 
 **Question 23.** Qu’apprend-on au sujet de cette galerie ?
 
@@ -1161,10 +1211,10 @@ Adapted from Madame Figaro
 
 ## Test 7 · Q22 — Des souvenirs transformés en tableaux
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des souvenirs transformés en tableaux](../../../static/study/images/ce/db977ebb0a3780fe3ccb.webp)
+En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : coiffés d’un casque spécial, ==les participants doivent se remémorer une histoire personnelle== durant ==trente à soixante secondes==. Des données ressortent alors sous forme d’algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur. Ainsi, des peintures virtuelles sont créées à partir des émotions de chacun. Et comme chaque histoire est unique, chaque œuvre l’est aussi !
 
 **Question 22.** Quel est le rôle des participants à cette expérience ?
 
@@ -1223,10 +1273,12 @@ In Belgium, a creative technology studio invites the public to take part in an e
 
 ## Test 7 · Q21 — Lyon fait une place à la cuisine végétarienne
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Lyon fait une place à la cuisine végétarienne](../../../static/study/images/ce/61a176a7cfea4889a4ea.webp)
+C’est une tendance qui a envahi Lyon ces derniers mois. ==Dorénavant==, les végétariens (voire végétaliens) peuvent sortir dans des restaurants et commander ==des plats originaux et goûteux==. ==Terminé== le remplacement des viandes par une poêlée de légumes sans âme.
+
+« Maintenant, un végétarien peut vraiment manger à Lyon qui a longtemps été une ville viandante ! Il existe ==de véritables alternatives aux plats carnés== » assure Stéphanie Iguna, spécialiste des tendances en matière de nourriture à Lyon. Le point d’orgue de cette évolution réside probablement dans le succès du restaurant Culina Hortus, qui a ouvert il y a un peu plus d’un an. Ce restaurant gastronomique végétarien ==pourrait concourir== à l’obtention d’une étoile sans rougir. Un grand pas dans une ville qui ne jure historiquement que par ==la cochonnaille==.
 
 **Question 21.** Que constate l’auteur concernant la nouvelle tendance de la restauration lyonnaise ?
 
@@ -1288,10 +1340,12 @@ It’s a trend that’s swept through Lyon in recent months. Vegetarians and eve
 
 ## Test 7 · Q20 — L’assiette à l’heure des réseaux sociaux
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’assiette à l’heure des réseaux sociaux](../../../static/study/images/ce/479090cc01fa98eb5330.webp)
+À l’ère des réseaux sociaux, il n’y a pas une table où les convives ne ==dégainent leur smartphone== pour « ==poster » immédiatement leur assiette==. ==Peu importe qu’elle refroidisse==, que ce soit bon ou pas. Sur la toile, la cuisine est devenue l’univers le plus plébiscité avec le voyage.
+
+Et même si la vue des mets est un avant-goût du plaisir, réduire la cuisine à une galerie de ==natures mortes==, aussi belles soient-elles, n’est pas sans interroger. « Pour moi, la bonne cuisine, c’est quand on soulève le couvercle, que ça fume, que ça sent bon et qu’on peut ==se resservir== », disait le grand cuisinier Paul Bocuse. Pour les réseaux sociaux, c’est un plat qui ==en met plein la vue== et qu’on vous sert sur ==écran plat==.
 
 **Question 20.** Qu’apprend-on dans cet article ?
 
@@ -1353,10 +1407,12 @@ And even if the sight of food gives us a foretaste of the pleasure to come, redu
 
 ## Test 7 · Q19 — Les bâtisseurs de Guédelon
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les bâtisseurs de Guédelon](../../../static/study/images/ce/da21f2d01622da48a39e.webp)
+Depuis 1997, des passionnés construisent un château fort en utilisant exclusivement les techniques du Moyen Âge. Devenu célèbre, le chantier de Guédelon accueille 300 000 visiteurs annuels. ==Qui sont les bâtisseurs== de ce monument sorti du passé ? Hajera Mohammad, qui les a rencontrés pour France Inter, ==interroge ces artisans==.
+
+Dans son reportage, ==la star n’est pas le château== mais ==ceux qui le construisent== et qui racontent leur envie d’exercer ==un métier manuel==. Beaucoup de bénévoles parisiens se joignent pour quelques jours à cette entreprise où tout prend plus de temps que dans la vie moderne.
 
 **Question 19.** Sur quel aspect du chantier de Guédelon Hajera Mohammad a-t-elle mis l’accent ?
 
@@ -1416,10 +1472,16 @@ In her report the star isn’t the castle but the people building it, who talk a
 
 ## Test 7 · Q18 — Écrire pour être lu dès le primaire
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Écrire pour être lu dès le primaire](../../../static/study/images/ce/58b400a19d120d7d849a.webp)
+PÉDAGOGIE
+
+Twitter dès l’école primaire, pour donner le goût d’écrire, de lire et de l’orthographe. Un instituteur raconte :
+
+« J’utilise Twitter dans ma classe depuis un an. Les productions d’élèves sont de plus en plus intéressantes. Grâce à Twitter, je peux approfondir les notions ==de façon concrète==.
+
+Les activités scolaires paraissent artificielles, hors contexte voire ==dénuées de sens==. Pourquoi essayer de maîtriser l’écriture ? Les enfants n’y songent même pas car leurs travaux sont ==cantonnés à des cahiers==, eux-mêmes enfermés dans des casiers ou des cartables. Ils n’ont pas l’occasion de ==partager leurs productions==, de les confronter, d’==argumenter leurs choix==. »
 
 **Question 18.** D’après cet article, qu’apporte l’utilisation de Twitter aux élèves ?
 
@@ -1484,10 +1546,14 @@ School activities seem artificial, out of context and even meaningless. Why try 
 
 ## Test 7 · Q17 — Quelques jours chez la tante d’Hélène
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Quelques jours chez la tante d’Hélène](../../../static/study/images/ce/b99a64a4c0d4e6a0d365.webp)
+Chère Lucie,
+
+Je t’écris ==de chez ma tante où je passe quelques jours==. ==Elle est britannique mais vit à Toulon== depuis dix ans. Comme ça, je peux ==parler anglais avec elle==. Tout va bien. Je fais des balades au soleil. À bientôt.
+
+Hélène
 
 **Question 17.** Qu’est-ce qu’on apprend sur Hélène ?
 
@@ -1548,10 +1614,12 @@ Hélène
 
 ## Test 7 · Q16 — Des œuvres faites avec des objets usagés
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des œuvres faites avec des objets usagés](../../../static/study/images/ce/9b57efe14d7f7002280c.webp)
+« L’art et ses modes de production contribuent à sensibiliser les gens au développement durable », commente Elise Morin, créatrice de l’œuvre Waste Landscape composé ==de vieux CD==.
+
+« ==Le recyclage== ça ne se passe pas que dans la poubelle », intervient le photographe Joachim Romain, dont le travail est centré sur ==les affiches promotionnelles==. « ==Les déchets sont partout==, on ne peut pas y échapper, on est envahi. Alors ==pourquoi ne pas m’en servir== pour aller plus loin ? Pour montrer aux gens qu’à un moment, ces questions sur l’environnement vont arriver chez eux ».
 
 **Question 16.** Que proposent ces artistes ?
 
@@ -1611,10 +1679,10 @@ Hélène
 
 ## Test 7 · Q15 — Traverser la rue les yeux sur son téléphone
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Traverser la rue les yeux sur son téléphone](../../../static/study/images/ce/96cc05e8cc4041f60ec4.webp)
+En Sardaigne (Italie), ==les piétons qui traversent tout en regardant leur téléphone== peuvent recevoir ==une amende==. Cette mesure fait suite à une augmentation du nombre d’accidents entre des véhicules et des piétons inattentifs. En effet, ils n’entendent pas les voitures parce qu’ils sont ==concentrés sur leur écran== au lieu de regarder autour d’eux.
 
 **Question 15.** De quoi est-ce qu’on parle dans cet article ?
 
@@ -1672,10 +1740,16 @@ In Sardinia, Italy, pedestrians who cross the road while looking at their phones
 
 ## Test 7 · Q14 — La carte Scène+ à Paris
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![La carte Scène+ à Paris](../../../static/study/images/ce/0e3c02f9113e1570bdd1.webp)
+Scène+
+
+La nouvelle carte Scène+
+
+Après les cartes de cinéma illimitées, la carte Scène+ ! Paris est la première ville à tester cette formule : ==des places à tarifs réduits== à utiliser quand on veut, dans ==quarante théâtres== environ, ==pour aller voir plus de 150 pièces==. On achète la carte, valable ==un mois ou un semestre== et on peut aller dans les petites scènes de théâtre parisiennes qui accueillent surtout ==des comédies populaires== plutôt que des pièces classiques.
+
+D’après Télérama.
 
 **Question 14.** Que peut-on faire avec la carte Scène+ ?
 
@@ -1740,10 +1814,12 @@ Adapted from Télérama.
 
 ## Test 7 · Q13 — Avant de rencontrer l’employeur
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Avant de rencontrer l’employeur](../../../static/study/images/ce/7996d14ec4ce418ee434.webp)
+Vous faites partie des heureux élus qui ont réussi à ==obtenir une entrevue avec un employeur==.
+
+Vous avez les diplômes et l’expérience, et il est temps à présent de vous mettre en valeur, de prouver que vous êtes le bon candidat ! En effet, ce n’est pas tout qu’on ait ==retenu votre curriculum vitae== (CV). ==Avant de vous y rendre==, il est nécessaire de bien réfléchir à ce que vous allez dire pour ne pas être surpris, le moment venu. Vous devez avoir pensé ==à l’avance== à toutes les questions qu’on pourra vous poser sur vous et sur ==votre parcours==.
 
 **Question 13.** Quel conseil donne ce texte ?
 
@@ -1804,10 +1880,16 @@ You have the qualifications and experience, and now it’s time to show yourself
 
 ## Test 7 · Q12 — Soixante ans au service des clients
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Soixante ans au service des clients](../../../static/study/images/ce/509a93e8eea6f77d51b5.webp)
+CHERS CLIENTS
+
+==Votre supermarché vous accueille depuis 60 ANS==.
+
+Le propriétaire et son équipe vous invitent à ==une semaine de festivités==.
+
+À partir du 10 août, plus de 1 000 OFFRES EXCEPTIONNELLES et des réductions JUSQU’À 50 % sur les articles vous attendent.
 
 **Question 12.** Qu’est-ce qu’on fête ?
 
@@ -1871,10 +1953,14 @@ Starting August 10, more than 1,000 SPECIAL OFFERS and discounts of UP TO 50% on
 
 ## Test 7 · Q11 — Des bouteilles en plastique pour faire des vélos
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Des bouteilles en plastique pour faire des vélos](../../../static/study/images/ce/a5bde37ea9aa7a91a2e1.webp)
+==NE JETEZ PLUS VOS BOUTEILLES EN PLASTIQUE== À LA POUBELLE, ==DONNEZ-LES À VOTRE VILLE== ET ELLE VA ==EN FAIRE DES BICYCLETTES== !
+
+AVEC DIX MILLIONS DE BOUTEILLES, ON PEUT FAIRE 1 BICYCLETTE !
+
+==RENSEIGNEZ-VOUS== SUR LE SITE INTERNET DE ==VOTRE MAIRIE== !
 
 **Question 11.** Qu’est-ce que cette annonce propose ?
 
@@ -1936,10 +2022,10 @@ FIND OUT MORE ON YOUR TOWN HALL’S WEBSITE!
 
 ## Test 7 · Q10 — Imaginer la ville de demain à Saint-Brieuc
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Imaginer la ville de demain à Saint-Brieuc](../../../static/study/images/ce/4087e810002307e25b35.webp)
+La commune de Saint-Brieuc participe au concours Europan sur le thème « De la gare à la mer ». De jeunes architectes ont imaginé ==la ville de demain==, avec ==de nouveaux espaces publics==, ==un meilleur partage de l’espace entre piétons, vélos et véhicules==. Les gagnants présenteront leur projet ==aux habitants== qui choisiront le plus intéressant.
 
 **Question 10.** Quel est le but du concours Europan ?
 
@@ -1998,10 +2084,16 @@ The town of Saint-Brieuc is taking part in the Europan competition on the theme 
 
 ## Test 7 · Q9 — Une commande à retirer à La Poste
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Une commande à retirer à La Poste](../../../static/study/images/ce/be7ea34fc48cf9e85040.webp)
+Monsieur Giannorsi,
+
+Nous vous informons que ==votre commande est arrivée à La Poste==.
+
+Vous pouvez ==venir la retirer du lundi au vendredi==, de 8h à 18h. N’oubliez pas de prendre ==votre pièce d’identité==.
+
+Nous vous remercions pour votre commande chez Culture et Compagnie !
 
 **Question 9.** Qu’est-ce que M. Giannorsi doit faire ?
 
@@ -2065,10 +2157,16 @@ Thank you for ordering from Culture et Compagnie!
 
 ## Test 7 · Q8 — Des nouvelles de l’île d’Yeu
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Des nouvelles de l’île d’Yeu](../../../static/study/images/ce/1cbb8c6f1f8e2edc35c5.webp)
+Salut Lucie,
+
+==Je t’écris de l’île d’Yeu== où ==je passe une semaine formidable== : plage, mer, soleil et surtout ==beaucoup de calme== et ==de repos==. J’espère que tu vas bien, ==à bientôt==.
+
+Je t’embrasse,
+
+Agathe.
 
 **Question 8.** Pourquoi Agathe écrit-elle ?
 
@@ -2132,10 +2230,14 @@ Agathe.
 
 ## Test 7 · Q7 — Sept jours pour venir chercher un colis
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Sept jours pour venir chercher un colis](../../../static/study/images/ce/8e384794b053348ac053.webp)
+Bonjour,
+
+==Votre colis vous attend dans votre magasin pendant sept jours==. Allez ==à l’accueil== où vous présenterez ==ce courriel==. ==Si vous n’avez pas le temps== de passer, vous pouvez demander ==un envoi à domicile== sur www.envoyez-moi.com
+
+Merci pour votre confiance.
 
 **Question 7.** Quelle information donne ce message ?
 
@@ -2198,10 +2300,20 @@ Thank you for your trust.
 
 ## Test 7 · Q6 — Un service à rendre à Cannelle
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un service à rendre à Cannelle](../../../static/study/images/ce/b94b3318a0a178ee5435.webp)
+De : cannelle@lilo.com
+
+À : Elke@mail.com
+
+Salut Elke,
+
+C’est bientôt la fête de nos 20 ans de mariage ! Beaucoup d’invités viendront ==avec leurs enfants==. Comme ==tu adores les petits==, ==pourrais-tu t’occuper d’eux en journée== ? ==Quand ils seront couchés==, nous pourrons danser tous ensemble !
+
+Merci, bisous.
+
+Cannelle
 
 **Question 6.** Que demande Cannelle à son amie ?
 
@@ -2269,10 +2381,14 @@ Cannelle
 
 ## Test 7 · Q5 — Les quatre pays du message d’Elsa
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Les quatre pays du message d’Elsa](../../../static/study/images/ce/85aa464ec9ab149d063f.webp)
+Je t’écris ==du Canada==. J’ai rencontré ==un étudiant mexicain==. Je suis contente de parler ==ma langue== avec lui, car ==l’Espagne me manque beaucoup== ! En juin, nous suivons ensemble ==une formation en Italie==. Je t’appelle bientôt.
+
+Bises,
+
+Elsa
 
 **Question 5.** Quelle est la nationalité d’Elsa ?
 
@@ -2334,10 +2450,10 @@ Elsa
 
 ## Test 7 · Q4 — Les petits plats de Bon appétit !
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Les petits plats de Bon appétit !](../../../static/study/images/ce/6c94fb9eff2ed797cbb5.webp)
+L’Association « Bon appétit ! » vous propose de mieux manger. ==Elle vient chez vous== avec ==des bons petits plats tous les jours de la semaine==. Tous nos menus ==sont préparés== avec des légumes de saison ! ==Choisissez votre menu== sur notre site : www.bonappetit.fr !
 
 **Question 4.** Qu’est-ce que cette association propose ?
 
@@ -2395,10 +2511,10 @@ The “Bon appétit!” association offers to help you eat better. It comes to y
 
 ## Test 7 · Q3 — Une semaine à Chamonix
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une semaine à Chamonix](../../../static/study/images/ce/ec5e8b1ef741fe46a90d.webp)
+À Chamonix, ==à 10 minutes à pied== des pistes de ski, ==grand 3 pièces de 65 m²==, ==tout équipé==, confortable et calme. Proche de nombreux commerces et d’une garderie. ==620 euros la semaine en été==, 1 050 euros ==en hiver==.
 
 **Question 3.** Qu’est-ce que cette annonce propose ?
 
@@ -2457,10 +2573,12 @@ In Chamonix, a ten-minute walk from the ski slopes, a spacious three-room apartm
 
 ## Test 7 · Q2 — Les inscriptions pour la rentrée
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Les inscriptions pour la rentrée](../../../static/study/images/ce/5f3bb2090de8cfdbba3c.webp)
+Chers parents,
+
+==Les inscriptions== à l’école et au centre de loisirs pour la rentrée prochaine sont ouvertes. ==Remplissez le dossier== sur le site de la ville www.ville-de-vernon.fr ==ou retirez-le== à la mairie et ==renvoyez-le avec toutes les informations avant le 17 mars==.
 
 **Question 2.** Qu’est-ce que les parents doivent faire ?
 
@@ -2520,10 +2638,15 @@ Registration for school and the recreation centre for the coming school year is 
 
 ## Test 7 · Q1 — Les bons gestes quand il fait très chaud
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Les bons gestes quand il fait très chaud](../../../static/study/images/ce/27be9880c8c460b6e24f.webp)
+==Pour l’été==, voici quelques gestes simples ==s’il fait très chaud== :
+
+- ==boire== un litre et demi d’eau par jour ;
+- ==limiter les efforts physiques== ;
+- ==manger== des fruits et des légumes ;
+- ==garder sa maison au frais==.
 
 **Question 1.** Quel est le but de cette annonce ?
 

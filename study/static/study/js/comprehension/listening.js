@@ -180,8 +180,8 @@
       const heading = page.querySelector(".co-sheet h1");
       const progress = document.querySelector(".co-position");
       const updated = page.querySelector(".co-position");
-      const card = document.querySelector(".ce-document");
-      const reviewed = page.querySelector(".ce-document");
+      const card = document.querySelector(".ce-reading-card");
+      const reviewed = page.querySelector(".ce-reading-card");
       if (!feedback || !heading || (progress && !updated) || (card && !reviewed)) throw new Error();
 
       const correction = response.headers.get("Content-Location");

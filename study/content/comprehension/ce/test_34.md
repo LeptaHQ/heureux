@@ -61,10 +61,10 @@ Compare Q27, Q30, Q35 and Q37. In each case, finish two sentences: “The text a
 
 ## Test 34 · Q39 — Apprendre ou préparer le contrôle ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Apprendre ou préparer le contrôle ?](../../../static/study/images/ce/9ebe749a41f3d57a27d3.webp)
+Le contrôle, en toute matière, aboutit à pervertir l’action… Dès qu’une action est soumise à un contrôle, le but profond de celui qui agit ==n’est plus l’action==, mais ==la prévision du contrôle==, la mise en échec des moyens de contrôle. Le contrôle des études n’est qu’un cas particulier et une démonstration éclatante de cette observation très générale. Le diplôme donne à la société un fantôme de garantie, et aux diplômés des fantômes de droits. Le diplômé passe officiellement pour détenir un savoir : il garde toute sa vie ce brevet d’==une science momentanée==. C’est pour accéder au diplôme qu’on a vu se substituer à la lecture des auteurs, l’usage des résumés, des manuels, des recueils de questions et de ==réponses toutes faites== et autres abominations.
 
 **Question 39.** Que soutient l’auteur de ce texte à propos du contrôle ?
 
@@ -126,10 +126,16 @@ In any field, monitoring ends up distorting the activity itself… As soon as an
 
 ## Test 34 · Q38 — Monter une entreprise en famille
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Monter une entreprise en famille](../../../static/study/images/ce/3e73028bf516bf415659.webp)
+Travailler avec son mari ou son petit ami, sa sœur ou sa mère n’est pas une punition pour tout le monde ! Pour certains, c’est même la condition du bien-être professionnel.
+
+Si cette idée évoquait ==jadis== une petite entreprise conservatrice, transmise « ==de père en fils== », ==aujourd’hui==, travailler en famille relève de réalités très différentes. Critères retenus : confiance, valeurs et goûts communs ; ==et surtout==, besoin de ==réaliser ses projets plutôt que ceux des autres==.
+
+Depuis toujours, la majorité des entreprises en France, toutes tailles confondues, sont familiales ; et de plus en plus de créations sont le fait de femmes. Ce sont d’ailleurs des entreprises où l’on vit mieux et qui durent plus longtemps que les autres.
+
+==Aujourd’hui==, la création d’une entreprise est plus souvent motivée par le désir d’==assurer un travail à ses enfants== ou d’échapper à des structures jugées déshumanisantes.
 
 **Question 38.** Que permet la structure d’entreprise présentée ?
 
@@ -195,10 +201,12 @@ Today people are more often motivated to start a business by the desire to provi
 
 ## Test 34 · Q37 — Le rôle de l’UNESCO dans le développement des TIC
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le rôle de l’UNESCO dans le développement des TIC](../../../static/study/images/ce/14d896e9895bc9bf3d5a.webp)
+Les technologies de l’information et de la communication (TIC) sont de plus en plus utilisées et adoptées de façon variable par les établissements d’enseignement supérieur à travers le monde. Les TIC apparaissent autant comme une prestation en présence sur le campus que comme un enseignement ouvert et à distance.
+
+Les actions de l’UNESCO se concentrent sur ==l’aide aux États membres afin de développer des politiques durables== dans le domaine des TIC dans l’enseignement supérieur. Les plans d’action et ==les investissements positifs== en matière de TIC sont clairement ==bénéfiques pour les institutions== d’enseignement supérieur (IES), meute si les TIC n’ont pas remplacé les modes d’apprentissage ou d’enseignement classiques telles que les salles de classe.
 
 **Question 37.** Pourquoi peut-on dire que l’UNESCO est active dans le domaine des TIC ?
 
@@ -260,10 +268,12 @@ UNESCO focuses on helping member states develop sustainable ICT policies for hig
 
 ## Test 34 · Q36 — À la recherche d’héroïnes dans les jeux vidéo
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![À la recherche d’héroïnes dans les jeux vidéo](../../../static/study/images/ce/7b8ecb0949ec70058577.webp)
+Sexistes, les jeux vidéo ? Peut-être que oui, peut-être que non. En tout cas, à parcourir les allées de la Paris Games Week, l’œil avisé aura lui-même ==bien du mal à trouver un personnage principal féminin== de jeu vidéo. Il y a bien la célébrissime Lara Croft du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus ==presque== sur mesure plaire à masculins.
+
+Pour le reste, circulez, il n’y a — ==presque== — rien d’autre à voir, si l’on balaye d’un coup de manette de jeu, au mieux, ==les princesses à sauver==, au pire les call-girls de mafioso. Pourtant, l’industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.
 
 **Question 36.** Quel constat est dressé sur les jeux vidéo ?
 
@@ -323,10 +333,14 @@ Otherwise, move along, there is almost nothing else to see, if with a flick of t
 
 ## Test 34 · Q35 — L’ordre des mots et celui des gestes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’ordre des mots et celui des gestes](../../../static/study/images/ce/93cd6a52e974fef71467.webp)
+Des chercheurs ==mettent en doute== l’idée répandue que la langue que nous parlons influence notre façon de penser. Ils présentent une recherche sur l’ordre des mots dans la phrase : sujet, verbe, objet pour certaines langues ; ==sujet, objet, verbe== pour d’autres.
+
+Leurs 40 sujets, locuteurs d’anglais, d’espagnol, de mandarin, de turc, ont décrit des séquences vidéo ==dans leur langue d’abord==, ==puis en utilisant des gestes==.
+
+Si ==les descriptions verbales différaient== dans l’ordre des mots selon les langues, les descriptions faites avec les mains reprenaient ==toutes le même ordre== (==sujet, objet, verbe==), suivant celui des langues des signes inventées par des locuteurs sourds.
 
 **Question 35.** Quel est le résultat de l’expérience présentée dans cet article ?
 
@@ -390,10 +404,14 @@ Although word order in the spoken descriptions varied by language, the descripti
 
 ## Test 34 · Q34 — La journée des Martin dans un exercice de CP
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La journée des Martin dans un exercice de CP](../../../static/study/images/ce/d33fb23f3d7764078afc.webp)
+Monsieur et Madame Martin n’ont pas un emploi du temps également captivant. Quand Monsieur se rend au travail, Madame manie l’aspirateur. ==Quand il est au bureau==, elle achète des surgelés au supermarché. Quand il ==se cale devant la télé==, l’épouse modèle ==se colle aux fourneaux==.
+
+Une illustration exhumée d’un manuel des années 1950 ? Non, les images d’un exercice pour une classe de CP afin de « comprendre la simultanéité » en étudiant les moments de la « journée d’une famille ».
+
+Quand Virginie Sassoon est tombée sur ce document ==ultra-stéréotypé== dans le classeur de sa fille, cette maman est ==tombée des nues==. « Cette fiche dévoile une forme de violence symbolique qui persiste dans notre société et qui relève, selon moi, de la responsabilité collective. »
 
 **Question 34.** Pourquoi Virginie Sassoon est-elle choquée par les exercices proposés ?
 
@@ -456,10 +474,13 @@ When Virginie Sassoon came across this painfully stereotyped document in her dau
 
 ## Test 34 · Q33 — Une intrigue sans surprise
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une intrigue sans surprise](../../../static/study/images/ce/dd2487b65a7e8d1c9e90.webp)
+« Le Fait du Roi »
+Un roman d’A. Thonon
+
+C’est l’histoire d’un homme qui prend l’identité d’un autre, mort, en se glissant dans sa peau, dans sa vie, dans sa maison… Rien ne sert de ==raconter l’intrigue== de ce roman tant elle est ==simple et sans surprise==. L’écriture de l’auteur reste ==cependant== toujours aussi ==piquante et agréable== à lire. Le héros principal, quant à lui, est dépeint avec ==une certaine profondeur==.
 
 **Question 33.** Sur quel point porte la critique négative faite à ce livre ?
 
@@ -520,10 +541,12 @@ This is the story of a man who takes on the identity of another man, now dead, s
 
 ## Test 34 · Q32 — Le bonheur et notre lecture des événements
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le bonheur et notre lecture des événements](../../../static/study/images/ce/f2edf01244972802588b.webp)
+Méthode originale, la psychologie narrative propose les clés d’un nouvel art de vivre pour renoncer définitivement aux comportements susceptibles de brider notre propension au bonheur ! Cette pratique, ==loin de vanter== le bienfait de vaines chimères, repose sur une prise de conscience : celle que le monde tel que je le pense n’est pas tel que je le vis. Le travestissement de la réalité est incessant. Il y a d’un côté ==la réalité des faits==, et de l’autre, ==ma représentation==, explique Yves Alexandre Thalmann.
+
+Avec notre cerveau, nous passons notre temps à organiser les liens de cause à effet de façon à ce que ça prenne une signification à nos yeux. Or, selon le psychologue, ==la manière dont nous appréhendons les choses== détermine ==davantage== notre qualité de vie que ==les événements eux-mêmes==. À ce titre, nos représentations mentales ont donc la capacité de nous procurer une vie plus agréable.
 
 **Question 32.** Comment la perception des événements permet-elle d’accéder au bonheur ?
 
@@ -585,10 +608,12 @@ Our brains are always arranging causes and effects so that things make sense to 
 
 ## Test 34 · Q31 — À l’écoute des adolescents en ligne
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![À l’écoute des adolescents en ligne](../../../static/study/images/ce/fe0865f1ec53bf434426.webp)
+Solitude, conflit avec les parents, difficultés scolaires… Les adolescents peuvent ==se confier== sur des sites spécialisés, où leur parole sera prise en compte. Fil Santé Jeune a vu ses visites augmenter de 313 % ces dernières années.
+
+==De l’autre côté de l’écran==, animateurs et psychologues ==s’efforcent de== maintenir le contact et de prolonger la discussion. L’entreprise est ==délicate puisque les regards et les gestes== ne peuvent être pris en compte par le professionnel. ==Le réconfort== naît aussi, et peut-être avant tout, des autres internautes qui vivent une situation similaire.
 
 **Question 31.** À quelle difficulté se heurtent les spécialistes ?
 
@@ -649,10 +674,14 @@ On the other side of the screen, facilitators and psychologists try to stay in t
 
 ## Test 34 · Q30 — Ce que révèle une étude sur le sommeil
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce que révèle une étude sur le sommeil](../../../static/study/images/ce/81121a8ec3542824e4de.webp)
+Ne pas assez dormir plusieurs nuits de suite perturbe, tout le monde s’en rend compte. Ce qui est moins visible, c’est comment cela affecte notre santé. (…)
+
+Des scientifiques ont montré que ==le manque de sommeil modifiait l’intensité de l’activité de plus de 700 gènes==, parmi eux ==ceux liés au stress et à la lutte contre les maladies==.
+
+Mais ==ils ne peuvent encore dire== si ces modifications des gènes sont une réponse de court terme et sans danger à un sommeil de mauvaise qualité, un signe d’adaptation du corps à la privation de sommeil, ou ==un danger potentiel pour la santé==.
 
 **Question 30.** Qu’est-ce que les scientifiques ont découvert concernant le manque de sommeil ?
 
@@ -717,10 +746,14 @@ But they can’t yet say whether these changes in gene activity are a harmless s
 
 ## Test 34 · Q29 — Quand les marchandises font les courses
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="book">
 <summary>Document et question</summary>
 
-![Quand les marchandises font les courses](../../../static/study/images/ce/b02e08fb8ce97eeece70.webp)
+Les gens empilaient les objets dans les chariots de métal, ==avec frénésie==. Ils avaient des visages sérieux, contractés, et leurs paupières battaient de façon anormalement lente. Les femmes tendaient les mains vers les étals. On aurait dit que les gens ==ne savaient plus ce qu’ils faisaient==.
+
+Comment l’auraient-ils su ? ==Ce n’étaient pas eux== qui saisissaient la marchandise. C’est ==la marchandise qui se collait d’elle-même== à leurs mains ; elle entrait directement dans les caddies.
+
+La nourriture n’était plus que des formes, études couleurs. Les yeux dévoraient les couleurs rouge, blanche, verte, orange, ==les yeux avaient faim== de sphères et de pyramides, faim de plastiques lisses et de capsules de fer-blanc.
 
 **Question 29.** Dans cet extrait, qu’apprend-on sur les acheteurs ?
 
@@ -783,10 +816,12 @@ Food was nothing but shapes and colours. Their eyes devoured the colours red, wh
 
 ## Test 34 · Q28 — Deux classes financent leurs voyages d’études
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Deux classes financent leurs voyages d’études](../../../static/study/images/ce/a77b0dd8f9fd892fd1da.webp)
+Les jeunes du lycée professionnel hôtelier Paul-Valéry ont des idées. Afin de pallier la faiblesse des moyens de l’Éducation nationale pour financer leurs voyages d’études, ils n’arrêtent pas de mobiliser les bonnes volontés à coups d’initiatives originales et qui font mouche.
+
+Après l’exemple donné par ==les terminales de restauration== qui proposent un repas « tout citron » pour un voyage d’études ==à Barcelone==, ==c’est au tour des élèves de 2nde== de battre le rappel. ==Ceux-ci== bénéficieront des retombées d’un vide grenier, organisé par le Lions club, ==pour boucler le budget== de leur voyage d’études ==en Corse== à la rentrée.
 
 **Question 28.** Quel est l’objectif des élèves de 2nde ?
 
@@ -848,10 +883,14 @@ The final-year catering students set an example by offering an all-lemon meal to
 
 ## Test 34 · Q27 — Les déchets flottants du Pacifique
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les déchets flottants du Pacifique](../../../static/study/images/ce/c001cd10f8bd70566c05.webp)
+Une étude récente révèle que la concentration de déchets plastiques flottant à la surface du Pacifique nord a été ==multipliée par cent== en quarante ans.
+
+Ce constat, émis par les pêcheurs en haute mer, est alarmant, car cette pollution a des conséquences écologiques. La gigantesque plaque de déchets flottant sur l’océan Pacifique, épaisse par endroits de plusieurs dizaines de mètres, constitue ==un milieu favorable== à la reproduction d’une espèce d’araignée d’eau. Cet insecte est en train de ==se multiplier== dans le Pacifique nord.
+
+Si la densité des plastiques continue à augmenter, ==certaines espèces pourraient== continuer à ==se multiplier==, risquant de ==déséquilibrer l’écosystème== du Pacifique.
 
 **Question 27.** Quel danger représentent ces déchets ?
 
@@ -915,10 +954,12 @@ If the concentration of plastic keeps rising, certain species could continue to 
 
 ## Test 34 · Q26 — Le droit à l’oubli sur Internet
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le droit à l’oubli sur Internet](../../../static/study/images/ce/ff2f9bed60581eff711e.webp)
+Le droit à l’oubli sur internet est fondamental. Aujourd’hui, internet nous expose à des risques, en mettant à portée d’institutions ou d’entreprises des ==informations personnelles== que nous avons oubliées ou que nous souhaitons oublier. Or l’oubli, autant que la mémoire, est essentiel à l’humain pour être capable d’agir et de fonctionner dans le présent.
+
+Un spécialiste de la question propose une solution. Si les gens ont envie de sauvegarder des informations les concernant, ils y attacheront ==une date d’expiration==. ==Les citoyens doivent choisir eux-mêmes== ce qui, de leurs ==informations personnelles==, ==sera retenu ou effacé==, cela ne doit pas résulter du choix de ==grosses sociétés ou de gouvernements==.
 
 **Question 26.** Pourquoi le droit à l’oubli sur internet est-il important ?
 
@@ -979,10 +1020,12 @@ An expert on the issue proposes a solution. If people want to save information a
 
 ## Test 34 · Q25 — Pourquoi tant de nouvelles versions au cinéma ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Pourquoi tant de nouvelles versions au cinéma ?](../../../static/study/images/ce/2358375d310ed1c40bbf.webp)
+Ces dernières années, les nouvelles versions de films à succès se sont multipliées et ce mouvement ne semble pas près de s’arrêter, ==comme si== l’industrie cinématographique ==ne parvenait plus à inventer== de nouvelles histoires, de nouveaux concepts qui pourraient éveiller la curiosité d’un large public.
+
+==Pourtant==, de nouvelles idées, de nouvelles sensibilités, il y en aura toujours, encore faut-il qu’elles trouvent ==un relais financier== pour voir le jour. Et l’industrie cinématographique ==hésite à investir== dans du « neuf », alors elle se tourne vers ==les valeurs sûres== des succès passés.
 
 **Question 25.** Quelle constatation ce journaliste fait-il sur le cinéma contemporain ?
 
@@ -1043,10 +1086,12 @@ Yet there will always be new ideas and fresh perspectives. The catch is that the
 
 ## Test 34 · Q24 — Des insectes pour répondre à la demande de protéines
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des insectes pour répondre à la demande de protéines](../../../static/study/images/ce/1a43c5a492a4a46023d6.webp)
+L’insecte pourrait devenir ==une solution économique== à notre appétit de protéines. Vous attrapez trots grillons déshydratés et les enfournez dans votre bouche : vous voilà mangeur d’insectes. Vous contribuez à la préservation des ressources. En effet, il faut ==10 kg de céréales== pour produire ==1 kg de bœuf== ou ==9 kg d’insectes==.
+
+==La demande mondiale de protéines va doubler== et les insectes, c’est riche en protéines. Depuis l’an dernier, la communauté européenne subventionne les projets de recherche dans ce secteur. Les grands groupes alimentaires s’intéressent au sujet, mais attendent que les citoyens soient ==psychologiquement prêts==.
 
 **Question 24.** Qu’apprend-on sur la production d’insectes ?
 
@@ -1075,7 +1120,7 @@ Worldwide demand for protein is going to double, and insects are rich in protein
 
 **Answer: A**
 
-**A.** The article predicts that demand for protein will double. Insects supply protein, and the same grain can produce more insect mass than beef. **The writer sees raising insects as a way to meet growing demand with limited resources.**
+**A.** *La demande mondiale de protéines va doubler* means the world will need twice as much protein. The same grain can yield 9 kg of insects but only 1 kg of beef. **Raising insects could help meet growing food needs with limited resources.**
 
 **B.** Research is receiving funding, but the passage reports no findings against the nutritional value of insects. In fact, *les insectes, c’est riche en protéines* tells us they’re a good source of protein.
 
@@ -1108,10 +1153,10 @@ Worldwide demand for protein is going to double, and insects are rich in protein
 
 ## Test 34 · Q23 — Conserver l’église Sainte-Madeleine
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Conserver l’église Sainte-Madeleine](../../../static/study/images/ce/1f292ed665870184f86c.webp)
+Elle ==devait être démolie== et un nouveau lieu de culte reconstruit à l’arrière de l’église actuelle, le long du boulevard. Le projet, qui prévoyait la restructuration complète de l’îlot avec la création de logements sociaux, ==ne verra finalement pas le jour==. La Ville et le diocèse ont pris la décision de ==conserver l’église== Sainte-Madeleine considérant avec certains experts que sa démolition aurait causé ==la perte regrettable== d’un élément important du ==patrimoine nantais==. ==Des travaux d’urgence== vont être réalisés avant le lancement d’==un véritable programme de restauration== et de mise en valeur du bâtiment.
 
 **Question 23.** Selon cet article, quelle décision a été prise ?
 
@@ -1170,10 +1215,12 @@ It was to be demolished and a new place of worship built behind the present chur
 
 ## Test 34 · Q22 — Chez Maupassant
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Chez Maupassant](../../../static/study/images/ce/958ffa9eb6e1869548bd.webp)
+Non, Maupassant ==n’est pas qu’un écrivain pour cours de français==. Comme tout bon auteur culte, ses thématiques sont percutantes, grinçantes, ==toujours d’actualité==. Et tellement vraies dans le fond : hypocrisie de la bourgeoisie, monde paysan décrit sans artifice, rapports humains aliénés par le contexte social et culturel…
+
+==Du pain bénit== pour les auteurs de « Chez Maupassant », ==une collection de huit téléfilms tirés des contes et nouvelles== du grand Guy.
 
 **Question 22.** Que présente l’auteur de l’article ?
 
@@ -1235,10 +1282,14 @@ A gift to the writers of *Chez Maupassant*, a collection of eight television fil
 
 ## Test 34 · Q21 — La valeur du nom d’un grand chef
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La valeur du nom d’un grand chef](../../../static/study/images/ce/c260d6a73b17bba362af.webp)
+==Le jour viendra== où un fonds de pension ou un groupe alimentaire mondial investira dans l’entreprise d’un cuisinier reconnu pour orchestrer son développement international.
+
+Bien sûr, on ne peut qu’avoir de la nostalgie pour les temps héroïques où une bande de copains inventait les codes de la nouvelle cuisine.
+
+==Aujourd’hui==, n’importe quel jeune cuisinier est prêt à ==payer très cher== pour le privilège d’un stage de six mois chez un « grand chef ». Il ==rentabilisera== vite cet investissement en s’autoproclamant « ==élève de==… », car ==les marques des grands chefs== ne cessent de prendre de la valeur.
 
 **Question 21.** Qu’apprend-on sur les grands chefs ?
 
@@ -1301,10 +1352,12 @@ Today any young cook is willing to pay a great deal for the privilege of a six-m
 
 ## Test 34 · Q20 — Décrocher son premier job d’été
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Décrocher son premier job d’été](../../../static/study/images/ce/0a30f1a9c2ecb2655a1d.webp)
+Job d’été, la première expérience
+
+Quand une entreprise fait appel ==pour la première fois== à un jeune, elle n’a pas d’attente vis-à-vis de ses compétences professionnelles, c’est donc sur ==son comportement== que vont se porter ses critères d’évaluation. Même saisonnier. Il faut ==montrer qu’on a vraiment envie de décrocher un job==. Les jeunes ==sans expérience== ont tout intérêt à parler de leur passion et à ==démontrer leur motivation==. Pour un employeur, c’est ce qui reste souvent le critère le plus important.
 
 **Question 20.** Selon l’article, que faut-il faire pour trouver un job d’été ?
 
@@ -1365,10 +1418,12 @@ When a company takes on a young person for the first time, it has no particular 
 
 ## Test 34 · Q19 — La première place de l’anglais en question
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La première place de l’anglais en question](../../../static/study/images/ce/5678eae8b7656607238a.webp)
+L’anglais est arrivé, au vingtième siècle, ==à la première place== du palmarès des langues internationales. Près de la moitié de l’humanité est concernée par cette langue, car elle est quasi obligatoire dans de nombreux secteurs d’activité.
+
+==Pourtant==, cette situation a des limites et ==l’anglais devra faire face à la progression d’autres langues dans les années à venir==. Les raisons sont la montée en puissance économique et industrielle de grands pays émergents, le développement d’échanges régionaux et ceux entre pays voisins.
 
 **Question 19.** Que dit-on de la langue anglaise dans cet article ?
 
@@ -1429,10 +1484,12 @@ Yet there are limits to this situation, and English will have to contend with th
 
 ## Test 34 · Q18 — Le métier de secrétaire aujourd’hui
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le métier de secrétaire aujourd’hui](../../../static/study/images/ce/67f2182f34648d191755.webp)
+On croyait leur métier en voie de disparition et pourtant le nombre de secrétaires ==a doublé en vingt ans==. Ceux qui avaient dit que l’informatique les remplacerait se sont trompés. Au contraire, elles n’ont jamais été aussi recherchées.
+
+Leurs tâches classiques ont tendance à diminuer ==au profit de nouvelles responsabilités==. Elles sont de moins en moins rattachées à une seule personne, mais à une équipe. ==Toutefois==, ==malgré l’importance== qu’elles ont prise, elles souffrent toujours d’==un certain manque de reconnaissance==.
 
 **Question 18.** Aujourd’hui, quel est l’inconvénient du métier de secrétaire ?
 
@@ -1493,10 +1550,10 @@ Their traditional tasks are tending to give way to new responsibilities. Increas
 
 ## Test 34 · Q17 — Faire ses études en Suisse
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Faire ses études en Suisse](../../../static/study/images/ce/e4dedbf5605b7b5e42c0.webp)
+Il y a beaucoup d’avantages, démontrés par les faits, à choisir la Suisse pour y effectuer ses études ou une partie de celles-ci. ==La qualité de vie==, ==celle des formations== dispensées ==même si== elles sont souvent chères, la situation géographique et l’ouverture internationale du pays… ==Du côté des défauts==, mentionnons le fait que toutes les filières et formations ne sont pas représentées, ce qui est le cas dans la plupart des petits pays.
 
 **Question 17.** Quel avantage présente l’enseignement supérieur dans ce pays ?
 
@@ -1553,10 +1610,12 @@ There are many proven advantages to choosing Switzerland for all or part of one�
 
 ## Test 34 · Q16 — Les lapins d’Orly en route pour le Sud
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les lapins d’Orly en route pour le Sud](../../../static/study/images/ce/1c2e92a1e194af745a0b.webp)
+Les gardes-chasse d’Orly ont lancé ==une campagne de capture== des lapins vivant sur l’aéroport, ==afin de les expatrier vers le sud de la France==, dont la faune et la flore ont été dévastées par les grands incendies de l’été dernier.
+
+Le lapin élevé au kérosène ==va donc se refaire une santé== auprès des romarins et des thyms ==de Provence==. On connaît des riverains qui aimeraient bien être des petits lapins !
 
 **Question 16.** Qu’est-il arrivé aux lapins de l’aéroport d’Orly ?
 
@@ -1617,10 +1676,12 @@ So a rabbit brought up on jet fuel is going to regain its strength among the ros
 
 ## Test 34 · Q15 — En randonnée avec des scientifiques
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![En randonnée avec des scientifiques](../../../static/study/images/ce/260d99bc20ecf072abc1.webp)
+Olivier Pollet, co-fondateur d’Escursia, veut développer le tourisme scientifique. C’est un tourisme permettant de ==découvrir et d’apprendre== sur la nature, ==la faune et la flore==, ou cours de treks ou de randonnées guidées par des accompagnateurs scientifiques professionnels désirant faire ==partager leurs connaissances==.
+
+Ces séjours sont ==ouverts à tous les publics== et pour y prendre part, il ne faut pas nécessairement disposer d’une excellente condition physique, il faut juste une pointe de curiosité et ==le sens de l’observation==.
 
 **Question 15.** Quelle est la particularité du tourisme scientifique ?
 
@@ -1680,10 +1741,19 @@ These trips are open to everyone. You don’t necessarily have to be in excellen
 
 ## Test 34 · Q14 — L’itinéraire de Mathilde au Maroc
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![L’itinéraire de Mathilde au Maroc](../../../static/study/images/ce/d5fe6907e9b5bafac341.webp)
+Cher Paul,
+
+Je suis désolée de t’avoir laissé sans nouvelle. ==Je pensais t’écrire de Fès==, mais notre séjour ne s’est pas déroulé comme nous l’espérions.
+
+Nous avons passé ==trois nuits supplémentaires à Tanger== à cause d’un problème technique sur une de nos lignes touristiques.
+
+Nous avons aussi ==annulé le rendez-vous== prévu aujourd’hui avec notre client de Casablanca, car ==nous avons dû nous rendre à Marrakech== pour régler les frais occasionnés par cet incident. ==Nous rentrons demain== à Paris.
+
+Bises,
+Mathilde
 
 **Question 14.** Dans quelle ville se trouve Mathilde d’après cette lettre ?
 
@@ -1723,7 +1793,7 @@ Mathilde
 
 **B.** *Notre client de Casablanca* identifies where the client is from. Their appointment was cancelled, so it doesn’t put Mathilde there.
 
-**C.** They had to go to Marrakesh to settle the costs, and they won’t return to Paris until tomorrow. **Marrakesh is the last place she says they actually went.** That makes it the best inference for her present location.
+**C.** *Je pensais t’écrire de Fès* describes a plan. *Nous avons dû nous rendre à Marrakech* tells you where they actually went. Since they won’t return home until tomorrow, **Marrakesh is the most likely location now**.
 
 **D.** *Nous avons passé trois nuits supplémentaires* describes an earlier delay. It happened before the trip to settle the bill.
 
@@ -1751,10 +1821,15 @@ Mathilde
 
 ## Test 34 · Q13 — La demande du docteur Philippe
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![La demande du docteur Philippe](../../../static/study/images/ce/4e2ff2cb2c8149bf137d.webp)
+Madame Guilbert,
+
+==L’imprimante== de mon bureau ==ne fonctionne pas==. Mes consultations commencent ==demain à 14 h==. ==Pourriez-vous commander rapidement du papier et de l’encre==, s’il vous plaît ?
+
+Merci
+Docteur Philippe
 
 **Question 13.** Que doit faire Madame Guilbert ?
 
@@ -1817,10 +1892,12 @@ Dr Philippe
 
 ## Test 34 · Q12 — Les clients de la librairie des Orgues
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Les clients de la librairie des Orgues](../../../static/study/images/ce/ebfbf7bb405b31deb711.webp)
+La librairie des Orgues, à Paris, a récolté ==9 000 euros== de ses clients ==afin de financer son déménagement==. Un résultat inespéré qui a permis à la librairie de ==s’agrandir==.
+
+==Lors de l’inauguration==, la libraire a offert un verre à ses généreux donateurs. En fonction du montant de leur participation, ils ont reçu un livre de leur choix ou ont obtenu le statut de client d’or, signifié par une plaque à leur nom sur le mobilier de la librairie.
 
 **Question 12.** Pourquoi la librairie a-t-elle récolté de l’argent ?
 
@@ -1882,10 +1959,14 @@ At the opening, the bookseller treated its generous donors to a drink. Depending
 
 ## Test 34 · Q11 — Une offre pour les entreprises
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une offre pour les entreprises](../../../static/study/images/ce/3a5d36124b58e3afe0a8.webp)
+Vous voulez ==faire connaître votre entreprise== ?
+
+Nous vous proposons ==de très bons prix== pour ==mettre une annonce== sur ==notre site Internet==.
+
+==Envoyez-nous votre texte==, nous vous contacterons pour vous informer sur nos prix.
 
 **Question 11.** Que propose cette annonce aux entreprises ?
 
@@ -1946,10 +2027,16 @@ Send us your text and we’ll get in touch to tell you about our rates.
 
 ## Test 34 · Q10 — Une semaine de cuisine régionale
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une semaine de cuisine régionale](../../../static/study/images/ce/3c2dc5c18f925fc37da5.webp)
+Semaine du 6 au 10 septembre :
+
+Le ==restaurant universitaire== vous propose des ==recettes régionales variées au tarif normal==.
+
+Rendez-vous de 11 h 15 à 13 h dans la salle du premier étage.
+
+Bon appétit !
 
 **Question 10.** Que propose le restaurant du 6 au 10 septembre ?
 
@@ -2012,10 +2099,17 @@ Enjoy your meal!
 
 ## Test 34 · Q9 — Une demande de remboursement
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Une demande de remboursement](../../../static/study/images/ce/24221fef74c1f30f99d9.webp)
+Madame,
+
+Nous avons bien reçu votre ==demande de remboursement== pour un billet de train (voyage professionnel). ==Vous nous avez envoyé== le ticket de carte bancaire, ==mais nous avons aussi besoin== d’==une attestation de votre employeur==.
+
+Merci de nous l’adresser par courrier postal ou sous format électronique.
+
+Cordialement,
+Le service financier.
 
 **Question 9.** Quel document doit fournir la femme ?
 
@@ -2081,10 +2175,12 @@ The Finance Department
 
 ## Test 34 · Q8 — Une annonce pour une association
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une annonce pour une association](../../../static/study/images/ce/d3cbc08ca228e442743b.webp)
+==Un poste est libre== dans votre association ?
+
+Le site www.place-publique.fr vous propose de ==publier une annonce==. Envoyez-nous ==la description du poste==, ==le salaire== et ==vos coordonnées==. Votre annonce sera visible pendant un mois.
 
 **Question 8.** Que peuvent faire les associations sur ce site Internet ?
 
@@ -2143,10 +2239,16 @@ The website www.place-publique.fr offers to publish an advertisement for you. Se
 
 ## Test 34 · Q7 — L’invitation de Lésa
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![L’invitation de Lésa](../../../static/study/images/ce/7dc07f3959649bf7018b.webp)
+Chère Cathy,
+
+==Après six mois de travaux==, Pierre et moi avons ==quitté la maison de ses parents== et nous sommes ==enfin installés chez nous== ! ==Nous fêtons l’évènement== le dimanche 23 juin à partir de 19 h 30.
+
+J’espère que tu pourras venir !
+
+Lésa
 
 **Question 7.** Qu’est-ce que Lésa va fêter ?
 
@@ -2210,10 +2312,16 @@ Lésa
 
 ## Test 34 · Q6 — Un mot des Garnier aux voisins
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un mot des Garnier aux voisins](../../../static/study/images/ce/3758601c8f90393cf792.webp)
+==Nous avons prévu quelques réparations dans l’appartement à la fin de la semaine==.
+
+Veuillez nous excuser pour ==le bruit==.
+
+M. et Mme Garnier
+7 avenue du Général Leclerc
+Appt. 307
 
 **Question 6.** Qu’est-ce que M. et Mme Garnier écrivent à leurs voisins ?
 
@@ -2277,10 +2385,16 @@ Apt. 307
 
 ## Test 34 · Q5 — Les quatre pays du message d’Elsa
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Les quatre pays du message d’Elsa](../../../static/study/images/ce/ffe83693035eaef684a9.webp)
+Salut Paul,
+
+Je t’écris ==du Canada==. J’ai rencontré ==un étudiant mexicain==. Je suis contente de parler ==ma langue== avec lui, car ==l’Espagne me manque beaucoup== ! En juin, nous suivons ensemble ==une formation en Italie==. Je t’appelle bientôt.
+
+Bisous,
+
+Elsa
 
 **Question 5.** Quelle est la nationalité d’Elsa ?
 
@@ -2344,10 +2458,12 @@ Elsa
 
 ## Test 34 · Q4 — Un message à la clientèle
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un message à la clientèle](../../../static/study/images/ce/6607bec8641fd8a154c0.webp)
+Nous informons notre aimable clientèle que nous sommes ==actuellement en vacances jusqu’au dimanche 1er septembre==. Nous aurons le plaisir de vous retrouver ==à partir du 2==. Le magasin ouvrira ==comme tous les lundis== à 11 h.
+
+Bonnes vacances à tous !
 
 **Question 4.** Qu’apprend-on sur le magasin ?
 
@@ -2408,10 +2524,13 @@ Have a wonderful holiday, everyone!
 
 ## Test 34 · Q3 — Le déjeuner proposé par Yvette
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le déjeuner proposé par Yvette](../../../static/study/images/ce/75c8315662be5bd99ac0.webp)
+Alen, bonjour,
+C’est d’accord, RV ==avec les copines chez-moi== le 30 avril pour déjeuner.
+==Bisous==
+Yvette
 
 **Question 3.** Quelles sont les relations entre Aline et Yvette ?
 
@@ -2471,10 +2590,12 @@ Yvette
 
 ## Test 34 · Q2 — Une semaine à l’accueil de l’université
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Une semaine à l’accueil de l’université](../../../static/study/images/ce/342230f587403edcb790.webp)
+Attention
+
+==Cette semaine==, l’accueil de l’université est ==fermé lundi toute la journée== et ==vendredi après-midi==.
 
 **Question 2.** À quoi sert cette affiche ?
 
@@ -2533,10 +2654,14 @@ This week, the university reception desk will be closed all day Monday and on Fr
 
 ## Test 34 · Q1 — Le mot de Patrick à sa mère
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le mot de Patrick à sa mère](../../../static/study/images/ce/4b224a2ec6f68b42106b.webp)
+Maman.
+==Je fais mes devoirs de mathématiques== chez Louise.
+Je rentre à 21 heures.
+Bises et à ce soir.
+Patrick
 
 **Question 1.** Qu’est-ce que Patrick fait chez Louise ?
 

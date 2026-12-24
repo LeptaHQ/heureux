@@ -21,7 +21,7 @@
       {% endif %}
     </div>
     <template data-offline-correction="{{ notebook.title }}">
-      {% if question.reading.image %}
+      {% if not listening %}
         {% include "study/comprehension/ce/card.html" with question=question review=True only %}
       {% endif %}
       {% include "study/comprehension/co/partials/correction.html" with offline=True %}

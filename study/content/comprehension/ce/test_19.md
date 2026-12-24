@@ -61,10 +61,16 @@ In Q29, close your eyes with the listeners. Which instruments would you expect t
 
 ## Test 19 · Q39 — Les femmes et les métiers de l’informatique
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les femmes et les métiers de l’informatique](../../../static/study/images/ce/9f2b668ae7926ef5d26f.webp)
+Les entreprises dans les secteurs scientifiques, techniques et numériques ont un besoin crucial de se développer et d’embaucher, et ==redoublent notamment d’attention== envers les femmes.
+
+Problème : les femmes, ==qui furent les premières à programmer==, ==se détournent désormais== de ces métiers.
+
+Non seulement le nombre de filles s’engageant dans des études scientifiques décroît fortement, mais en plus la grogne s’accroît ==chez leurs collègues masculins==, affolés par le discours sur la parité et ==la concurrence potentielle==.
+
+Si les jeunes femmes, un temps attirées par ces métiers, ne les convoitent plus aujourd’hui, c’est bien parce qu’elles trouvent des opportunités dans des secteurs où elles sont ==mieux acceptées==.
 
 **Question 39.** Qu’apprend-on dans ce texte au sujet des femmes ?
 
@@ -132,10 +138,16 @@ If young women who were once attracted to these jobs no longer seek them out tod
 
 ## Test 19 · Q38 — Novecento, un pianiste en pleine mer
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Novecento, un pianiste en pleine mer](../../../static/study/images/ce/032644363d7de93a2a57.webp)
+NOVECENTO
+D’Alessandro Baricco
+Compagnie vertigo
+
+Découvrez la vie de Lemon Novecento, ==un pianiste extraordinaire== abandonné à sa naissance ==sur un paquebot== qui fait la liaison entre l’Europe et l’Amérique. Il passera son existence à jouer pour les voyageurs, se nourrissant de leurs récits et de sa musique, ==sans trouver le courage== de descendre à terre.
+
+Porté par l’écriture riche, fluide et musicale du texte de Baricco, ==le comédien principal nous entraîne avec une étonnante facilité== dans un extraordinaire voyage où résonnent les notes de jazz. (…)
 
 **Question 38.** Quelle est, selon le texte, la plus grande qualité de ce spectacle ?
 
@@ -202,10 +214,12 @@ Carried along by Baricco’s rich, flowing, musical prose, the lead actor takes 
 
 ## Test 19 · Q37 — Des vélos en bambou pour les pistes africaines
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des vélos en bambou pour les pistes africaines](../../../static/study/images/ce/e42aa4fb9edb4f4269e6.webp)
+On connaissait les vélos en acier, en alliage d’aluminium, en carbone ou même en titane. On peut désormais y ajouter le bambou. Le principal avantage de ce matériau, c’est qu’il est léger. ==Sa résistance à la traction== serait même sensiblement ==supérieure à celle de l’acier==. Il offre aussi ==une bonne élasticité== qui ==absorbe mieux les vibrations==, un argument qui n’est pas à sous-estimer quand on ambitionne de ==s’attaquer aux pistes africaines==. Et c’est précisément la vocation de ce projet de fabrication massive de bicyclettes en bambou à destination du continent africain.
+
+Pour le promoteur du projet, plus de 600 000 foyers pourraient être intéressés par ce produit dont le prix de vente est estimé à 55 dollars, ==un coût encore élevé== pour le marché local.
 
 **Question 37.** Quelles caractéristiques de ce vélo intéressent les Africains ?
 
@@ -269,10 +283,14 @@ The project’s promoter believes that more than 600,000 households might be int
 
 ## Test 19 · Q36 — Les visages de Cézanne au musée d’Orsay
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les visages de Cézanne au musée d’Orsay](../../../static/study/images/ce/ccd56934cc03c6e4a853.webp)
+On connaît Cézanne ==surtout pour ses paysages==, ==mais le Musée d’Orsay== montre, pour la première fois, une partie méconnue de l’œuvre de l’artiste. On y croisera ainsi ==le visage de son épouse==, seul motif autant étudié par le peintre que la montagne Sainte-Victoire. Au fil des versions, Hortense Fiquet devient l’objet d’une recherche plastique, de mise en scène et de géométrisation des formes.
+
+Mais Cézanne peut aussi ==avoir le pinceau cruel==. Dès ses débuts, les figures de son père et de sa mère sont tourmentées. ==Lui-même se représente== à 27 ans, patibulaire, et le regard injecté de sang.
+
+À la fin de sa vie, Cézanne choisit ==des anonymes du monde rural==. Ses tableaux ne sont alors qu’une autre forme de paysage.
 
 **Question 36.** Que souligne cette exposition sur Cézanne ?
 
@@ -305,7 +323,7 @@ Towards the end of his life, Cézanne chooses unnamed people from the countrysid
 
 **A.** His wife, parents and the people from the countryside appear as subjects he painted. The writer doesn’t describe any fellow artists influencing his technique.
 
-**B.** Cézanne studies his wife’s face as often as a mountain, experiments with geometric forms and even gives himself a sinister, bloodshot stare. **The show reveals his distinctive, sometimes unsparing way of painting people.** That’s the less familiar side of his work announced at the start.
+**B.** Cézanne is known *surtout pour ses paysages*, mainly for landscapes. The exhibition turns to faces instead. *Avoir le pinceau cruel* describes how unsparingly he paints people, even himself. **The show highlights what makes his portraits distinctive.**
 
 **C.** Landscapes are what people *already* know him for. The mountain helps us see how often he painted his wife. Even the final landscape comparison is about paintings of people.
 
@@ -338,10 +356,14 @@ Towards the end of his life, Cézanne chooses unnamed people from the countrysid
 
 ## Test 19 · Q35 — Quelle place pour la beauté dans le discours écologique ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Quelle place pour la beauté dans le discours écologique ?](../../../static/study/images/ce/96d59d81bf8d3b393f77.webp)
+Le discours écologique actuel est ==très factuel==, « ==pratico-pratique== », comme si on n’osait pas parler de cette beauté dont nous avons pourtant besoin pour nous épanouir. C’est peut-être l’une des raisons pour lesquelles l’écologie politique ne rallie pas tant que ça.
+
+Si on n’est pas sensible à la terre, aux végétaux, on devient un technicien de l’écologie, on emploie ==un langage neutre et rassurant==, fait d’« environnement » et de « développement durable ».
+
+==Mais il faut pouvoir parler== de la beauté spécifique de la nature qui nous enchante, ==qui nous fait vibrer==. Nous avons besoin de nous nourrir de sa splendeur, de son mystère, et ==pas seulement de ses aspects matériels==, pratiques, biologiques.
 
 **Question 35.** Selon l’intervenant, qu’est-ce qui caractérise le discours écologique actuel ?
 
@@ -406,10 +428,14 @@ But we need to be able to talk about the particular beauty of nature that enchan
 
 ## Test 19 · Q34 — Une exposition à raconter soi-même
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une exposition à raconter soi-même](../../../static/study/images/ce/f24c136194ccff08d774.webp)
+Une exposition de l’Institut d’Art Contemporain de Villeurbanne est consacrée à l’Américain Jimmie Durham et à la Brésilienne Maria Theraza Alvez. Depuis vingt ans, ils parcourent, au fil de leurs déplacements, le territoire méditerranéen et sont réunis au sein de cette exposition ==à la forme inédite==.
+
+Le parcours se veut ==éloigné de tout didactisme==, laissant ==assez d’espace au spectateur== pour ==construire son propre récit== autour d’une mer connue pour être le berceau fertile des civilisations.
+
+Dans un jeu de matières, de couleurs et d’objets, tous tangibles, Durham et Alvez tentent de décrypter une certaine pensée historique et mythologique, notamment ==en déjouant les codes classiques== utilisés dans les musées.
 
 **Question 34.** Qu’est-ce qui fait la singularité de cette exposition ?
 
@@ -474,10 +500,14 @@ Playing with materials, colours and objects, all tangible, Durham and Alvez try 
 
 ## Test 19 · Q33 — Le mentorat entre générations
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le mentorat entre générations](../../../static/study/images/ce/3e2c01bc03fbb89b6646.webp)
+Dans le monde de l’entreprise, les jeunes et les seniors éprouvent des sentiments analogues d’éviction et de dévalorisation.
+
+Pourtant, des actions de mentorat, menées par des seniors pour ==guider les jeunes== sur le marché du travail ou lors de la création de leur entreprise, existent depuis de nombreuses années. Plus étonnant, est apparu récemment le mentorat renversé, où ==les jeunes habitués aux outils numériques initient les seniors== à leur usage. Les seniors y gagnent ==de nouvelles compétences==, et les jeunes ==élargissent leur réseau==.
+
+En période de crise, cette coopération peut constituer un moyen de désamorcer les tensions sociales. Favoriser les échanges intergénérationnels, c’est contribuer à établir des relations où chacun prend conscience qu’il peut ==apporter quelque chose à l’autre==.
 
 **Question 33.** Quel est l’intérêt des mentorats décrits ?
 
@@ -543,10 +573,16 @@ In times of crisis, this cooperation can help defuse social tensions. Encouragin
 
 ## Test 19 · Q32 — Les jeunes et la fidélité à l’entreprise
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les jeunes et la fidélité à l’entreprise](../../../static/study/images/ce/7d12613d947fb321790d.webp)
+Désormais c’est soi, son plaisir et les relations avec son environnement qui comptent. Tel est le nouveau schéma de pensée des jeunes vis-à-vis de la société et de l’entreprise en particulier.
+
+Un jeune a appris à d’abord ==miser sur lui==. Ce n’est qu’en accumulant des compétences et des expériences qu’il pense pouvoir tirer son épingle du jeu. L’entreprise peut espérer le séduire en lui proposant un vrai métier et une stratégie d’accroissement de ses compétences, mais il sera de toute façon difficile de compter sur sa fidélité : le jour où vous ne lui proposez plus d’==évoluer rapidement==, il n’hésitera pas à vérifier ==si l’herbe n’est pas plus verte chez le voisin==.
+
+Il a l’image de l’entreprise qui dans un contexte économique difficile ne s’engage plus envers le salarié. Il s’approprie cette logique de rentabilité et d’efficacité en la retournant à son avantage. Désormais il ne compte plus sur une entreprise pour mener sa carrière.
+
+Son objectif sera de développer ses compétences ==en multipliant ses expériences== afin de se valoriser sur le marché du travail. ==Profitant de toutes les opportunités==, il quittera une entreprise ==sans aucun remords==.
 
 **Question 32.** Quel est le comportement des jeunes dans le monde de l’entreprise ?
 
@@ -617,10 +653,12 @@ His aim will be to develop his skills by gaining a wide range of experience so h
 
 ## Test 19 · Q31 — Des beignets à la crème en plein soleil
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des beignets à la crème en plein soleil](../../../static/study/images/ce/6c68153a6741081cbfda.webp)
+Ah ! Le bel été ! Par trente-cinq degrés à l’ombre, les enfants réclament le goûter après la baignade et, ==coup de chance==, le vendeur de beignets se profile à l’horizon. Résultat : visite aux urgences, car les beignets à la crème avaient passé ==la journée au soleil==. Des histoires comme celle-là circulent dans toutes les associations de consommateurs.
+
+La direction générale de la répression des fraudes dresse tout de même ==un bilan encourageant==. Peu d’endroits publics échappent aux vérifications et ==les escroqueries ont diminué==. ==Mais tout de même==, en matière d’hygiène, ==le bon sens du consommateur doit prévaloir== et lui permettre de prévenir tout incident.
 
 **Question 31.** Selon la direction générale de la répression des fraudes…
 
@@ -684,10 +722,12 @@ Still, the national fraud control agency reports encouraging results. Few public
 
 ## Test 19 · Q30 — La garantie des loyers étudiants
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La garantie des loyers étudiants](../../../static/study/images/ce/ff1741a98f31f3da45af.webp)
+Trouver un logement dans une ville étudiante est un parcours du combattant pour un grand nombre d’inscrits dans l’enseignement supérieur. La barrière est parfois infranchissable. Non seulement ==les loyers sont élevés==, mais ==la sélection des candidats== par les propriétaires est très dure, souvent basée sur ==le niveau de revenus des garants==.
+
+==Pour lever ce frein==, la caution locative étudiante (CLE) vient d’être généralisée à l’ensemble du territoire national après avoir été expérimentée dans quatre régions pendant un an. Avec ce dispositif, c’est ==l’État qui se porte garant== du versement des loyers des étudiants ==en cas de non-paiement==.
 
 **Question 30.** Quel est le principal obstacle à l’accès au logement des étudiants selon cet article ?
 
@@ -750,10 +790,16 @@ To remove this obstacle, the student rent guarantee scheme (CLE) has just been r
 
 ## Test 19 · Q29 — Six violons à l’épreuve de l’écoute
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Six violons à l’épreuve de l’écoute](../../../static/study/images/ce/103380829ee0c618d58f.webp)
+Depuis plus de deux siècles, les violons fabriqués par le célèbre artisan Antonio Stradivari sont ==réputés pour la supériorité== de leur sonorité.
+
+Des spécialistes ont voulu le vérifier par une petite expérience. Ils ont demandé à des participants de ==fermer les yeux== et d’écouter des musiciens jouer sur des violons : ==trois étaient modernes== et ==trois avaient été fabriqués par Stradivari==.
+
+Que les participants aient ou non une expérience dans le domaine musical, tous ont préféré ==la sonorité des premiers==.
+
+D’après rtbf.be
 
 **Question 29.** À quelle conclusion aboutit cette expérience ?
 
@@ -818,10 +864,14 @@ Adapted from rtbf.be.
 
 ## Test 19 · Q28 — Pourquoi interdire une publicité pour un yaourt ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Pourquoi interdire une publicité pour un yaourt ?](../../../static/study/images/ce/2e024d8d97ef30503cbd.webp)
+Les publicités vantant les vertus supposées des produits alimentaires sur la santé seront soumises à des règles strictes. Les allégations liées à la santé se multiplient et sont de nature à ==tromper le public==, car des aliments sont présentés comme des antidotes.
+
+Ainsi, une marque de yaourts ==suggère les effets antibactériens== de son produit en montrant un enfant qui remet à la bouche ==son gâteau tombé dans le sable==.
+
+==Ce spot a été interdit d’antenne==. Il serait criminel de ==laisser croire que l’aliment immunise l’enfant== alors qu’il vient d’un endroit qui pullule de bactéries.
 
 **Question 28.** Pourquoi une publicité pour le yaourt a-t-elle été interdite ?
 
@@ -856,7 +906,7 @@ The commercial was banned from the airwaves. It would be criminal to let viewers
 
 **B.** It’s the sand that’s described as full of bacteria. The article questions the protection the yoghurt supposedly offers, not the safety of the yoghurt itself.
 
-**C.** The child eats cake that fell in the sand. By showing this, the ad invites viewers to believe the yoghurt protects the child from bacteria. **That misleading suggestion of immunity is why the commercial was banned.** A message can be conveyed by a picture without being said aloud.
+**C.** *Laisser croire* means to give someone the impression that something is true. The child eats cake dropped in the sand, suggesting the yoghurt protects against bacteria. **That misleading health message is why the ad was banned**, even though the picture conveys it without words.
 
 **D.** *Ce spot a été interdit d’antenne* means broadcasters could no longer show the commercial. The ban applies to broadcasting the ad, not to eating yoghurt.
 
@@ -886,10 +936,14 @@ The commercial was banned from the airwaves. It would be criminal to let viewers
 
 ## Test 19 · Q27 — Les Eurockéennes sont-elles vraiment un festival vert ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les Eurockéennes sont-elles vraiment un festival vert ?](../../../static/study/images/ce/93c464050c1f929948e3.webp)
+Ce n’est pas tout de ==se prétendre festival vert== et responsable. ==Encore faut-il le prouver==. C’était le rôle, tout le week-end du festival de musique des Eurockéennes, de quatre enquêteurs missionnés par l’ONG Prioriterre et le bureau de conseil Atemia.
+
+« Il s’agit de savoir ==où le festival en est vraiment==, ==ce qu’il fait bien==, ==ce qu’il doit changer==, ==ce qu’il ne fait pas encore== », détaillait Raphaël Bouju, responsable environnement chez Atemia.
+
+Les « Eurocks » sont souvent un moteur parmi les festivals français. Il a donc peu à peu imposé les déplacements en train, le tri sélectif, les gobelets réutilisables.
 
 **Question 27.** Que cherche à mesurer cette enquête ?
 
@@ -922,7 +976,7 @@ The “Eurocks” often lead the way among French festivals. The festival has gr
 
 **A.** The investigators look at the festival’s practices, such as waste sorting. They don’t ask spectators about their personal beliefs or count how many are environmentalists.
 
-**B.** The festival calls itself green, but the opening insists on proof. Bouju wants to check successes, changes needed and things not yet done. **That means assessing how green the event really is**, including both its strengths and its shortcomings.
+**B.** Calling an event green is easy. *Encore faut-il le prouver* means “you still have to prove it.” Checking what works and what needs to change is how Bouju will **assess how environmentally friendly the festival really is**.
 
 **C.** The comparison with other French festivals is about leading the way on environmental practices. There are no audience figures or popularity rankings.
 
@@ -953,10 +1007,14 @@ The “Eurocks” often lead the way among French festivals. The festival has gr
 
 ## Test 19 · Q26 — Des familles pour les futurs chiens guides
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des familles pour les futurs chiens guides](../../../static/study/images/ce/ebcc555831cdaf17e4c5.webp)
+À l’école de chiens guides d’aveugles de l’Ouest, nos amis à quatre pattes bénéficient depuis juin dernier de conditions d’apprentissage plus propices avec la création d’un parcours permettant de repérer les obstacles présents dans la vie quotidienne.
+
+L’association, forte d’==une trentaine de salariés==, procède à la remise annuelle de 30 à 40 chiens guides d’aveugles et compte aujourd’hui sur ==une soixantaine de familles bénévoles== pour ==prééduquer les chiens==.
+
+« ==C’est toujours insuffisant== », estime Christine Vaillant, qui recherche ==de nouveaux maîtres==, en maison ou en appartement, disponibles ==un an minimum== et très motivés. Les frais vétérinaires, alimentaires et matériels sont pris en charge par l’établissement.
 
 **Question 26.** De quoi se plaint Christine Vaillant ?
 
@@ -1020,10 +1078,14 @@ The association has about thirty employees and hands over thirty to forty guide 
 
 ## Test 19 · Q25 — Qui paie pour figurer sur les cartes en ligne ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Qui paie pour figurer sur les cartes en ligne ?](../../../static/study/images/ce/bd4babac3ba07a546a65.webp)
+Localiser un boucher, trouver un hôtel, calculer son itinéraire, observer sa maison par satellite… les cartes fleurissent sur le web et les internautes y sont accros.
+
+Plus de 13 millions de Français consultent régulièrement des sites de localisation sur internet. Sans oublier le succès phénoménal des photos-satellite mises en ligne.
+
+Ces services ==gratuits pour les internautes cachent un véritable business==. ==De grandes sociétés rémunèrent les sites== de localisation ==pour être bien placées== sur les cartes. C’est d’autant plus efficace que les utilisateurs ==ne perçoivent pas immédiatement== ces ==liens sponsorisés== comme une publicité, mais comme un service.
 
 **Question 25.** Qu’apprend-on sur les services de localisation sur Internet ?
 
@@ -1087,10 +1149,16 @@ These services are free for internet users, but there’s a real business behind
 
 ## Test 19 · Q24 — Une soirée au Capacabana
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une soirée au Capacabana](../../../static/study/images/ce/1e9dda994b155fe93f38.webp)
+« Le Capacabana », restaurant brésilien.
+
+C’est un grand espace ==bien insonorisé== qui offre l’ambiance et les spécialités gastronomiques du Brésil à ==des prix abordables==. La décoration baroque est un des éléments qui permettent de créer cette ambiance exotique et originale.
+
+Les musiciens, qui viennent directement du Brésil, se produisent ici devant ==un public toujours aussi nombreux et fidèle==. Aussi faut-il réserver une table à l’avance pour éviter la file d’attente à l’entrée de l’établissement.
+
+On peut d’ailleurs ==s’étonner== que l’endroit soit si populaire avec ==un accueil si éloigné de la convivialité latino==.
 
 **Question 24.** Quelle critique est faite à ce restaurant ?
 
@@ -1156,10 +1224,14 @@ It’s surprising, in fact, that the place is so popular when the welcome is so 
 
 ## Test 19 · Q23 — Erasmus face à la concurrence des stages
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Erasmus face à la concurrence des stages](../../../static/study/images/ce/caee00076d50a1bf3ea1.webp)
+ERASMUS
+
+Le programme d’échange d’étudiants entre les universités européennes a ==du plomb dans l’aile==. Au point qu’en France ==près de quatre mille bourses n’ont pas trouvé preneur==. Ce phénomène n’est pas spécifique à la France puisqu’==une baisse de dix pour cent== aurait été enregistrée dans une dizaine de pays.
+
+Toutes les études traduisent une absence de désir de mobilité chez les jeunes. Parmi les explications avancées, le coût mais surtout ==une préférence marquée== pour les stages en entreprise. Voilà ==le grand concurrent== d’Erasmus depuis quelques années : l’attention portée à l’insertion professionnelle.
 
 **Question 23.** Qu’explique le texte au sujet du programme Erasmus ?
 
@@ -1223,10 +1295,12 @@ All the studies suggest that young people have little desire to go abroad. Possi
 
 ## Test 19 · Q22 — Au menu pendant les examens
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Au menu pendant les examens](../../../static/study/images/ce/c392d214bbc0146eadd5.webp)
+On dit souvent que, pour avoir un bon moral et résister au stress, il faut une bonne condition physique. C’est encore plus vrai ==en période d’examen== où il faut s’astreindre à quelques règles d’hygiène simples pour une bonne concentration. Le cerveau a besoin plus que jamais d’aliments et ==de nutriments variés== pour être le plus efficace.
+
+==Personnellement==, ==j’ai arrêté== les sandwiches et le café, et ==privilégié les œufs== (vitamine B9), les céréales (vitamine B1), les viandes riches en fer. L’iode avec ==les poissons et les légumes verts==.
 
 **Question 22.** Quelle conduite alimentaire a tenu cette étudiante pendant ses examens ?
 
@@ -1286,10 +1360,14 @@ Personally, I gave up sandwiches and coffee and opted for eggs (vitamin B9), cer
 
 ## Test 19 · Q21 — Tony Schlink et la laine qui rétrécit
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Tony Schlink et la laine qui rétrécit](../../../static/study/images/ce/beb6f5c4314c1a9ba886.webp)
+Tony Schlink, l’homme qui aime la laine !
+
+L’histoire ne saura sans doute jamais si ce généticien, enfant, a été traumatisé par le port de ==vêtements trop petits==, tristement ==rétrécis après un lavage==.
+
+Devenu depuis chercheur, il ==vient d’identifier un gène du mouton== responsable de ==la modification des fibres== de laine. C’est une caractéristique qui peut être modifiée en sélectionnant les animaux lors de la reproduction, permettant ainsi aux éleveurs d’identifier, puis de sélectionner les moutons qui produisent naturellement une laine enfin susceptible de ==supporter le lavage en machine==.
 
 **Question 21.** Après quelle découverte le chercheur Schlink est-il devenu célèbre ?
 
@@ -1324,7 +1402,7 @@ Now a researcher, he has just identified a gene in sheep that causes wool fibres
 
 **B.** The washing machine is where the problem shows up. Schlink studies what changes in wool fibres, not how to change the machine.
 
-**C.** The opening describes clothes that are too small after a wash. Schlink identifies a sheep gene responsible for changes in the wool fibres, and the aim is wool that can withstand washing. **Together those clues point to a genetic cause of shrinkage.** The passage doesn’t claim he found every possible cause.
+**C.** *Rétrécis après un lavage* describes the problem: clothes shrink in the wash. Schlink identified *un gène du mouton* that changes wool fibres. **That gives a genetic explanation for why wool shrinks**, without claiming it’s the only cause.
 
 **D.** The sheep still produce wool *naturellement*. Selecting them for a particular trait is a possible use of the discovery, not a new process for making wool.
 
@@ -1354,10 +1432,16 @@ Now a researcher, he has just identified a gene in sheep that causes wool fibres
 
 ## Test 19 · Q20 — Découvrir la ville avec Transroch
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Découvrir la ville avec Transroch](../../../static/study/images/ce/a701ca4f6c12d4937d20.webp)
+==Laissez la voiture au garage== !
+
+Que vous soyez ==un abonné ou non== au transport public, un particulier, une entreprise, un cycliste régulier ou occasionnel…, la municipalité met à votre disposition tous les moyens de ==profiter de la ville à vélo==.
+
+==Les vélos en libre-service==, la location longue durée, les vélos-parcs sécurisés ou la location touristique, ces services s’intègrent à l’offre Transroch. Ils sont un des modes de transport qui ==facilitent vos déplacements==… ==Trente stations== dans le centre de la ville et bientôt cinquante !
+
+Renseignez-vous auprès de l’Espace Accueil pour savoir quelle offre vous correspond.
 
 **Question 20.** Quel est le but de l’offre Transroch ?
 
@@ -1422,10 +1506,12 @@ Ask at the information desk to find out which option suits you.
 
 ## Test 19 · Q19 — Une drôle de surprise dans le fromage
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une drôle de surprise dans le fromage](../../../static/study/images/ce/753544a80fb62c176d57.webp)
+==Plus de peur que de mal== pour ce petit garçon, près de Lorient, qui, dimanche soir, mangeait une part de fromage.
+
+« Papa, le fromage, il est dur !!! » Dimanche, Youenn, 4 ans, mange une portion individuelle de fromage dans la maison familiale. Ses parents, occupés dans la pièce d’à côté, ==l’entendent tousser==. « ==Comme s’il voulait vomir== », raconte Yann, son père. ==En fait==, l’enfant est en train de ==recracher==… ==un bout de plastique== qui aurait pu l’étouffer.
 
 **Question 19.** Qu’est-il arrivé à Youenn ?
 
@@ -1456,7 +1542,7 @@ A little boy near Lorient had more of a scare than an injury while eating a piec
 
 **A.** *Recracher* describes something coming out of his mouth, not being swallowed. It was a piece of plastic, not spoiled cheese.
 
-**B.** The last line finally identifies the hard object. **Youenn came across a piece of plastic in his portion of cheese** and spat it out.
+**B.** *En fait* introduces the explanation for the coughing. What Youenn spits out is *un bout de plastique*, a piece of plastic. **He found a foreign object in his cheese.**
 
 **C.** *Comme s’il voulait vomir* is what the cough sounded like to his father. *En fait* gives a different explanation for the sound.
 
@@ -1485,10 +1571,16 @@ A little boy near Lorient had more of a scare than an injury while eating a piec
 
 ## Test 19 · Q18 — Les bienfaits du bavardage
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les bienfaits du bavardage](../../../static/study/images/ce/b7634f4a750163fd299c.webp)
+Pipelettes, soyez fières de l’être !
+
+D’après les psychologues, ce charmant défaut n’en est finalement pas un. S’il irrite parfois notre conjoint, le bavardage peut ==libérer les tensions== et s’avérer aussi efficace qu’une thérapie.
+
+==Papoter== avec sa voisine de table, la gardienne de l’immeuble ou sa coiffeuse, parler de tout et de rien, du beau temps qui s’en va et des vacances qui sont loin, ou encore des dernières tendances de la mode, cela n’a l’air de rien, mais c’est essentiel ! Ces bavardages nous permettent de ==nous évader du quotidien== et d’établir le contact avec les autres.
+
+D’autre part, quand les confidences se font plus sérieuses, ==formuler nos soucis== ou nos contrariétés nous aide à ==les relativiser== : ==cela soulage==.
 
 **Question 18.** D’après ce texte, dans quelle mesure le bavardage est-il positif ?
 
@@ -1555,10 +1647,14 @@ And when we start sharing more serious things, putting our worries or frustratio
 
 ## Test 19 · Q17 — Une lettre aux techniciens de l’automobile
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une lettre aux techniciens de l’automobile](../../../static/study/images/ce/1b2f6ab7316b7636c4ab.webp)
+Face à la crise qui touche le secteur automobile depuis plus de deux ans, nous ne pourrons malheureusement ==pas continuer à employer l’ensemble des techniciens==. La direction a décidé de renouveler ==seulement 80 % des contrats==.
+
+Pour ==les techniciens licenciés==, la procédure débutera ==le 1er juin prochain== et se poursuivra sur l’ensemble de l’année en cours. Les personnels concernés seront informés ==individuellement== par courrier recommandé.
+
+Le service de ressources humaines
 
 **Question 17.** Qu’annonce cette lettre d’information ?
 
@@ -1622,10 +1718,12 @@ Human Resources Department
 
 ## Test 19 · Q16 — Le concours d’été du supermarché
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Le concours d’été du supermarché](../../../static/study/images/ce/790098f67af07822c65b.webp)
+Pendant tout l’été, votre supermarché organise ==un concours gratuit pour gagner== des milliers d’articles : livres, places de spectacles pour enfants, dîners au restaurant, entrées pour activités en plein air.
+
+==Complétez votre bulletin== et ==envoyez-le== à : special.ete@monsupermarche.com
 
 **Question 16.** Qu’est-ce que ce supermarché propose à ses clients ?
 
@@ -1636,7 +1734,7 @@ Human Resources Department
 
 All summer, your supermarket is running a free competition with thousands of items to win: books, tickets to children’s shows, restaurant dinners and admission to outdoor activities.
 
-Complete your entry form and send it to: special.etc@monsupermarche.com
+Complete your entry form and send it to: special.ete@monsupermarche.com
 
 **Question 16.** What is this supermarket offering customers?
 
@@ -1685,10 +1783,14 @@ Complete your entry form and send it to: special.etc@monsupermarche.com
 
 ## Test 19 · Q15 — Le rendez-vous de Sarah et Amélie
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le rendez-vous de Sarah et Amélie](../../../static/study/images/ce/c2554803561928832ff1.webp)
+Amélie,
+
+==Pour le concert== ce soir, ==on se retrouve== à 19 h 30 ==devant le bar== rue Daunou. Il y a un grand restaurant ==à côté==, ==tout près du théâtre== de l’Odéon. Le concert ==commence à 20 h 30==.
+
+Sarah
 
 **Question 15.** Que vont faire les deux femmes ce soir ?
 
@@ -1750,10 +1852,17 @@ Sarah
 
 ## Test 19 · Q14 — Un mot de la concierge après la fête
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Un mot de la concierge après la fête](../../../static/study/images/ce/3262ba53eba854cc7aab.webp)
+Monsieur Lejeune,
+
+Je n’ai ==pas pu dormir de la nuit à cause de la fête== que vous avez organisée dans votre appartement.
+
+==Pour le confort de tous==, ==je vous demande== d’être ==plus discret à partir d’une certaine heure==.
+
+Mme Quincampoix,
+La concierge
 
 **Question 14.** Que doit faire M. Lejeune selon la concierge ?
 
@@ -1818,10 +1927,10 @@ Building caretaker
 
 ## Test 19 · Q13 — Le tarif des cours de natation
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le tarif des cours de natation](../../../static/study/images/ce/fec0f1289132e65b2bfa.webp)
+Plusieurs types de cours de natation sont proposés dans les piscines de la ville pour enfants et adultes toute l’année sauf pendant les vacances scolaires. Il n’y a pas besoin de réserver. ==Les tarifs dépendent== des activités mais ==ils comprennent systématiquement== le coût de l’entrée à la piscine ==et au sauna==. Après les cours, vous pourrez nager librement.
 
 **Question 13.** Qu’est-ce que l’on apprend sur les cours de natation proposés ?
 
@@ -1877,10 +1986,12 @@ Several types of swimming lessons are offered at the city’s pools for children
 
 ## Test 19 · Q12 — Le rendez-vous « Avenir jeunesse »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le rendez-vous « Avenir jeunesse »](../../../static/study/images/ce/d1c2e613dbc06342c975.webp)
+La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir jeunesse ». Comme tous les ans, ==son objectif== a été de ==favoriser la rencontre== entre ==les entreprises qui recrutent== et les élèves.
+
+==Ces derniers== ont pu se renseigner sur les différents secteurs d’activité et ==déposer leur candidature== pour ==les postes== qui les intéressent. Des ateliers conseil étaient animés par des professionnels.
 
 **Question 12.** Quel était le but de l’événement « Avenir jeunesse » ?
 
@@ -1941,10 +2052,15 @@ The students were able to learn about different industries and apply for positio
 
 ## Test 19 · Q11 — Un petit mot pour Jacques
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un petit mot pour Jacques](../../../static/study/images/ce/2b9d88a6c94ca62a37ea.webp)
+Cher Jacques,
+
+Ce petit mot pour vous dire que ==Natacha et moi-même== allons être ==dans la région de Toulouse== au mois de juillet. ==Nous voudrions vous rendre visite== à cette occasion. Merci de nous dire ==si cela est possible==.
+
+Très sincèrement,
+Ahmed
 
 **Question 11.** Pourquoi Ahmed écrit-il à Jacques ?
 
@@ -2006,10 +2122,14 @@ Ahmed
 
 ## Test 19 · Q10 — L’accès à la piscine municipale
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![L’accès à la piscine municipale](../../../static/study/images/ce/585069471c5ceaf8225d.webp)
+Madame, Monsieur,
+
+En raison de ==travaux rue Paul Vaillant==, ==l’accès à la piscine municipale se fera côté boulevard Camélines==, du 15 au 25 mars inclus. Veuillez nous excuser pour la gêne occasionnée.
+
+Le service municipal.
 
 **Question 10.** Quelle information est donnée aux usagers de la piscine ?
 
@@ -2070,10 +2190,15 @@ The municipal department.
 
 ## Test 19 · Q9 — La cuisine de Jean-Émile
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![La cuisine de Jean-Émile](../../../static/study/images/ce/c1ba8b3522efc3549572.webp)
+LA CUISINE DE JEAN-Émile
+
+Jean-Émile Nodier, ==chef depuis 10 ans==, propose ==DES COURS DE CUISINE À DOMICILE== pour ==une à quatre personnes==. ==Apprenez à cuisiner== des recettes de qualité.
+
+==Pour plus de renseignements== :
+http://www.lacuisinedejeanemile.fr
 
 **Question 9.** Qu’est-ce que cette annonce propose ?
 
@@ -2135,10 +2260,16 @@ http://www.lacuisinedejeanemile.fr
 
 ## Test 19 · Q8 — Un rendez-vous aux Mimosas
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un rendez-vous aux Mimosas](../../../static/study/images/ce/49dd1a724210206d5672.webp)
+==Chers professeurs==,
+Chers étudiants,
+
+==Venez rencontrer les nouveaux étudiants== de la semaine ! ==Ce mardi==, de 8 h 30 à 10 h 30. ==Rendez-vous salle « Les Mimosas== ».
+
+J. Lebon, directrice
+École de langues ABC.
 
 **Question 8.** Pourquoi Madame Lebon écrit-elle cette annonce ?
 
@@ -2201,10 +2332,12 @@ ABC Language School.
 
 ## Test 19 · Q7 — L’invitation de l’école du Centre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![L’invitation de l’école du Centre](../../../static/study/images/ce/e75a39c16a6f9a704426.webp)
+==Chers parents==,
+
+Les élèves de l’école du Centre sont heureux de ==vous inviter à voir la pièce== « ==Vive les vacances== » ==qu’ils ont écrite== et ==qu’ils joueront pour vous== le vendredi 9 mars à 19 heures.
 
 **Question 7.** Qu’est-ce qu’on propose aux parents ?
 
@@ -2262,10 +2395,14 @@ The pupils of the École du Centre are delighted to invite you to see the play �
 
 ## Test 19 · Q6 — Une place au tarif étudiant
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="ticket">
 <summary>Document et question</summary>
 
-![Une place au tarif étudiant](../../../static/study/images/ce/8f6e2c40c4199e80ba8f.webp)
+==1 PLACE==
+==FILM== : LES 3 FRÈRES
+==SÉANCE== : 20 h 30
+TARIF ÉTUDIANT
+6,00 €
 
 **Question 6.** Où peut-on trouver ce ticket ?
 
@@ -2325,10 +2462,10 @@ STUDENT RATE
 
 ## Test 19 · Q5 — Un casting pour un film sur la famille
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un casting pour un film sur la famille](../../../static/study/images/ce/562359cee735d9ed8aa1.webp)
+Une société de production ==RECHERCHE==, pour ==faire de la FIGURATION== dans un film sur le thème parent/enfants, ==de jeunes mères== confrontées à l’éducation de leurs enfants.
 
 **Question 5.** Que recherche la société de production ?
 
@@ -2384,10 +2521,10 @@ A production company is LOOKING FOR young mothers facing the challenges of raisi
 
 ## Test 19 · Q4 — Le prochain projet de Pascale Rocard
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le prochain projet de Pascale Rocard](../../../static/study/images/ce/5e6d150ad0771c671062.webp)
+==La comédienne franco-suisse== Pascale Rocard ==part tourner un film à Paris==. Actrice et réalisatrice à succès, elle est aussi peintre et photographe. ==Mère de deux enfants==, ==elle vit à Verbier== en Suisse.
 
 **Question 4.** Que va faire Pascale Rocard ?
 
@@ -2443,10 +2580,12 @@ French-Swiss actress Pascale Rocard is heading to Paris to shoot a film. A succe
 
 ## Test 19 · Q3 — Des cours pour les salariés
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Des cours pour les salariés](../../../static/study/images/ce/1be2348a47e8c480fdf3.webp)
+Vous souhaitez ==améliorer votre niveau== en langue étrangère ?
+
+Le Conseil de l’Europe ==offre à ses salariés des formations== dans les langues des pays de l’Union européenne. ==Inscrivez-vous== dès maintenant pour ==les cours d’italien et d’allemand==.
 
 **Question 3.** Qu’est-ce que le Conseil de l’Europe offre à ses employés ?
 
@@ -2505,10 +2644,25 @@ The Council of Europe offers its employees training in the languages of European
 
 ## Test 19 · Q2 — Le menu de La bonne fourchette
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="menu">
 <summary>Document et question</summary>
 
-![Le menu de La bonne fourchette](../../../static/study/images/ce/284576dacd82db5137b6.webp)
+Restaurant
+La bonne fourchette
+
+Formule légère
+Salade au choix — 9 €
+
+Formule express
+Plat du jour — 12,50 €
+
+==Formule déjeuner — 16 €==
+(==1/2 eau minérale et café compris==)
+Entrée + plat du jour
+Plat du jour + dessert
+
+Formule plaisir — 20 €
+Entrée + plat du jour + dessert
 
 **Question 2.** Combien coûte la formule avec boisson ?
 
@@ -2554,7 +2708,7 @@ Starter + dish of the day + dessert
 
 **B.** The express meal lists the dish of the day alone. The water and coffee appear below the next heading.
 
-**C.** *Compris* means included in the price. **The water and coffee** are listed directly under *Formule déjeuner*, on the €16 offer.
+**C.** *Compris* means “included.” Find *eau minérale et café compris*, then look at the price of that same menu, *Formule déjeuner*. **The €16 meal includes both water and coffee.**
 
 **D.** The €20 meal adds a third course. It lists a starter, a main and dessert, but makes no promise about drinks.
 
@@ -2580,10 +2734,12 @@ Starter + dish of the day + dessert
 
 ## Test 19 · Q1 — Vendredi après l’école
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Vendredi après l’école](../../../static/study/images/ce/16d07eec29fefc7bc208.webp)
+Bonjour Anna.
+
+Est-ce que vous pouvez ==vous occuper de Jérôme après l’école vendredi== ? Pour le repas, ==j’ai fait== les courses et un gâteau. Il doit se coucher ==avant 21 h==. Je rentrerai ==vers 23 h==. Merci beaucoup !
 
 **Question 1.** Que demande Agnès à Anna ?
 

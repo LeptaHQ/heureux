@@ -61,10 +61,12 @@ Picture a job seeker in Q39 who’s offered a chance to work from home. What obs
 
 ## Test 25 · Q39 — Une place en crèche pour retrouver un emploi
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une place en crèche pour retrouver un emploi](../../../static/study/images/ce/d5149a3eb2fe85a60932.webp)
+Mara Maudet, à son arrivée en France, constate que la politique d’insertion des foyers démunis et celle dédiée à la petite enfance sont déconnectées l’une de l’autre. Pour cette Brésilienne, « ==un parent sans emploi== doit être ==prioritaire== pour obtenir une place en crèche ». Tout le contraire des critères actuels.
+
+Elle crée alors l’IEPC (Institut d’éducation et des pratiques citoyennes) et constitue un réseau de crèches associatives dont le principe est qu’==en échange d’une place== pour son enfant sur une plage horaire de 13 heures, le parent célibataire — le plus souvent des mères — ==s’engage à trouver un emploi dans les mois suivants==. Il bénéficie alors, dans les locaux de la crèche, d’==un accompagnement professionnel personnalisé==.
 
 **Question 39.** Quel est l’objectif de l’IEPC ?
 
@@ -129,10 +131,14 @@ She sets up the IEPC (Institute for Education and Civic Practices) and builds a 
 
 ## Test 25 · Q38 — Les conditions du télétravail
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les conditions du télétravail](../../../static/study/images/ce/5ebf55c94f87c246c141.webp)
+Non, tous les salariés ne sont pas faits pour le télétravail. Le rapport Obergo le prouve à travers soixante-quinze entretiens approfondis avec des télétravailleurs. Les auteurs tordent le cou à ==une idée reçue== : le télétravail serait l’organisation de demain car elle est bonne pour la productivité des entreprises et la qualité de vie des salariés.
+
+En effet, ==tous les métiers== et les personnalités ne sont pas adaptés au télétravail. La réussite du télétravail exige ==des profils de salariés très spécifiques==. Parmi les ==conditions sine qua non== : vouloir aimer travailler seul, disposer d’une grande autonomie et posséder un logement pouvant accueillir ==un bureau isolé==.
+
+« Autant de conditions ==difficiles à rassembler== », constate Jean-Paul Boucher, commanditaire du rapport.
 
 **Question 38.** Qu’est-ce qui ressort du rapport Obergo concernant le télétravail ?
 
@@ -197,10 +203,14 @@ In fact, not every job or personality is suited to remote work. For it to succee
 
 ## Test 25 · Q37 — Éliane Viennot et l’écriture inclusive
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Éliane Viennot et l’écriture inclusive](../../../static/study/images/ce/ad85211ca01f5759c51c.webp)
+Défenseur.e.s et détracteur.e.s de l’écriture inclusive, qui consiste à féminiser les mots en plaçant entre des points la terminaison du féminin, ==s’écharpent== sur cet épineux sujet.
+
+==Pour Éliane Viennot==, il est important de défendre l’écriture inclusive qui, en remaniant l’orthographe, vise à ==combattre les stéréotypes sexistes==. Selon elle, ==la langue structure notre représentation du monde==. Apprendre aux plus jeunes que ==le masculin l’emporte sur le féminin== ==ne peut guère contribuer à forger des consciences égalitaristes==.
+
+Elle rappelle de surcroît que la langue française a longtemps été ==plus égalitaire== qu’elle ne l’est aujourd’hui : il y a eu une masculinisation délibérée du langage ==à partir du XVIIe siècle==. Ceux qui se piquaient alors de définir le bon usage en ont profité pour renforcer l’ordre masculin.
 
 **Question 37.** Que pense Éliane Viennot de l’écriture inclusive ?
 
@@ -263,10 +273,12 @@ She also points out that for a long time French was more egalitarian than it is 
 
 ## Test 25 · Q36 — À la recherche d’héroïnes dans les jeux vidéo
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![À la recherche d’héroïnes dans les jeux vidéo](../../../static/study/images/ce/f6d7aaa77b8c06accb3c.webp)
+Sexistes, les jeux vidéo ? Peut-être que oui, peut-être que non. En tout cas, à parcourir les allées de la Paris Games Week, l’œil avisé aura lui-même ==bien du mal à trouver un personnage principal féminin== de jeu vidéo. Il y a bien la célébrissime Lara Croft du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus ==presque== sur mesure pour plaire à un certain nombre de joueurs masculins.
+
+Pour le reste, circulez, il n’y a — ==presque== — rien d’autre à voir, si l’on balaye d’un coup de manette de jeu, au mieux, ==les princesses à sauver==, au pire les call-girls de mafioso. Pourtant, l’industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.
 
 **Question 36.** Quel constat est dressé sur les jeux vidéo ?
 
@@ -326,10 +338,14 @@ Otherwise, move along, there is almost nothing else to see, if with a flick of t
 
 ## Test 25 · Q35 — La place des classiques à l’école
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La place des classiques à l’école](../../../static/study/images/ce/d8d6bf46c7167b4ea843.webp)
+Je suis persuadée que ==tous les enfants== possèdent en eux la volonté de mettre en route leur imaginaire qui les pousse naturellement vers la littérature. Mais si elle n’est pas stimulée, cette force peut s’éteindre.
+
+C’est la mission de l’école que de ==sensibiliser les élèves aux grands textes classiques==. Malheureusement, elle y a renoncé. Trop souvent, les enseignants ont tendance à penser qu’ils sont ==réservés à l’élite==.
+
+Alors qu’==au contraire==, l’école devrait donner un accès à la haute culture aux élèves qui arrivent avec ==un bagage moins fourni== que les autres.
 
 **Question 35.** Selon l’auteur de ce texte, quelle ambition devraient avoir les enseignants ?
 
@@ -353,14 +369,14 @@ On the contrary, schools should open up the world of high culture to pupils who 
 
 | | Français | English |
 | --- | --- | --- |
-| A | Aborder des œuvres réputées difficiles avec leur élèves. | Explore works considered difficult with their pupils. |
+| A | Aborder des œuvres réputées difficiles avec leurs élèves. | Explore works considered difficult with their pupils. |
 | B | Encourager leurs élèves à écrire des textes littéraires. | Encourage their pupils to write literary works. |
 | C | Inviter régulièrement des écrivains célèbres dans leur classe. | Regularly invite famous writers into their classroom. |
 | D | Monter des pièces de théâtre d’auteurs classiques. | Stage plays by classical authors. |
 
 **Answer: A**
 
-**A.** Some teachers treat the classics as if only an elite could tackle them. The writer wants schools to introduce those very texts to pupils who’ve had less exposure to them. **A work’s reputation for being difficult shouldn’t keep it out of the classroom.**
+**A.** Some teachers treat the classics as *réservés à l’élite*, only for a privileged few. *Au contraire* reverses that idea: pupils with less exposure especially need an introduction to those works. **Teachers should tackle challenging books with their pupils.**
 
 **B.** The opening links imagination with an interest in literature. The school’s specific task is to help pupils appreciate existing texts, not to have them write their own.
 
@@ -396,10 +412,14 @@ On the contrary, schools should open up the world of high culture to pupils who 
 
 ## Test 25 · Q34 — Une exposition à raconter soi-même
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une exposition à raconter soi-même](../../../static/study/images/ce/2e4b68a7bbe08cd9949b.webp)
+Une exposition de l’Institut d’Art Contemporain de Villeurbanne est consacrée à l’Américain Jimmie Durham et à la Brésilienne Marie Thereza Alves. Depuis vingt ans, ils parcourent, au fil de leurs déplacements, le territoire méditerranéen et sont réunis au sein de cette exposition ==à la forme inédite==.
+
+Le parcours se veut ==éloigné de tout didactisme==, laissant ==assez d’espace au spectateur== pour ==construire son propre récit== autour d’une mer connue pour être le berceau fertile des civilisations.
+
+Dans un jeu de matières, de couleurs et d’objets, tous tangibles, Durham et Alvez tentent de décrypter une certaine pensée historique et mythologique, notamment ==en déjouant les codes classiques== utilisés dans les musées.
 
 **Question 34.** Qu’est-ce qui fait la singularité de cette exposition ?
 
@@ -464,10 +484,14 @@ Playing with materials, colours and objects, all tangible, Durham and Alves try 
 
 ## Test 25 · Q33 — La réforme des rythmes scolaires
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La réforme des rythmes scolaires](../../../static/study/images/ce/76564608be939c8140d8.webp)
+Plancher sur la réforme des rythmes scolaires, comme le fera la « conférence » installée aujourd’hui par le ministre de l’Éducation, c’est ==prendre en compte== toute une série de paramètres qui n’ont rien à voir, ou si peu, avec l’école primaire.
+
+C’est s’intéresser aux évolutions de la famille et à la multiplication des ==horaires de travail== dits « atypiques ». C’est examiner, du point de vue des ==collectivités locales==, les conséquences financières et pratiques (transport scolaire, cantine, centres de loisirs) de tout changement éventuel dans l’organisation de la semaine. C’est encore recueillir l’avis des experts de la circulation routière et entendre les préoccupations des ==professionnels du tourisme==…
+
+Autant dire que ==l’intérêt de l’enfant== se trouve plus ou moins ==sacrifié sur l’autel du compromis==.
 
 **Question 33.** Quel constat dresse le journaliste à propos de la réforme des rythmes scolaires ?
 
@@ -532,10 +556,14 @@ In other words, the child’s best interests end up being more or less sacrifice
 
 ## Test 25 · Q32 — Le mentorat entre générations
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le mentorat entre générations](../../../static/study/images/ce/39e4708bcbf1206fcee6.webp)
+Dans le monde de l’entreprise, les jeunes et les seniors éprouvent des sentiments analogues d’éviction et de dévalorisation.
+
+Pourtant, des actions de mentorat, menées par des seniors pour ==guider les jeunes== sur le marché du travail ou lors de la création de leur entreprise, existent depuis de nombreuses années. Plus étonnant, est apparu récemment le mentorat renversé, où ==les jeunes habitués aux outils numériques initient les seniors== à leur usage. Les seniors y gagnent ==de nouvelles compétences==, et les jeunes ==élargissent leur réseau==.
+
+En période de crise, cette coopération peut constituer un moyen de désamorcer les tensions sociales. Favoriser les échanges intergénérationnels, c’est contribuer à établir des relations où chacun prend conscience qu’il peut ==apporter quelque chose à l’autre==.
 
 **Question 32.** Quel est l’intérêt des mentorats décrits ?
 
@@ -601,10 +629,14 @@ In times of crisis, this cooperation can help defuse social tensions. Encouragin
 
 ## Test 25 · Q31 — Les mots pour dire le goût
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les mots pour dire le goût](../../../static/study/images/ce/95789b98ab838aa9f9a0.webp)
+Salé, sucré, acide, amer, ==quatre termes== — tels les points cardinaux — qui définissent le territoire d’expression du goût. Nous serions en droit de penser que ==c’est un peu court pour dépeindre toutes les nuances== de la palette aromatique et les émotions qu’elle suscite.
+
+Les Japonais y ont d’ailleurs ajouté ==la notion d’umami==, cette saveur qui littéralement signifie « goût délicieux », enrobante, qui tapisse le palais, très addictive.
+
+Dans l’imaginaire collectif, le sucre évoque douceur, gourmandise, réconfort. L’on peut cependant imaginer ==une douceur== à la lecture moins immédiate que celle apportée par le sucre, ==une douceur== qui soit synonyme de complexité aromatique, qui joue sur les ==notes amères, piquantes ou acidulées==.
 
 **Question 31.** Quel problème soulève cet article ?
 
@@ -668,10 +700,14 @@ In the popular imagination, sugar brings to mind sweetness, indulgence and comfo
 
 ## Test 25 · Q30 — La déforestation et ses conséquences
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La déforestation et ses conséquences](../../../static/study/images/ce/769d7c2e92203a123fa5.webp)
+Quarante terrains de football. C’est la superficie que les forêts perdent chaque minute à travers le monde. ==La destruction de la forêt tropicale provoque== chaque année plus de rejet ==dans l’atmosphère que l’ensemble du secteur des transports==.
+
+L’imaginaire collectif rendrait volontiers le commerce du bois principal responsable de la déforestation, alors qu’il n’en est rien. L’acteur majeur de ce phénomène est l’agriculture, ==responsable à 80 %== des déboisements dans les zones tropicales. Le marché illégal du bois a aussi sa part de responsabilité. Il est un facteur déclenchant, et s’alimente des autres activités.
+
+Quelque 1,6 milliard d’habitants ==dépendent directement des forêts==, et contribuent pourtant à sa raréfaction, voire à sa disparition.
 
 **Question 30.** Selon cet article, sur quoi la déforestation a-t-elle un impact ?
 
@@ -738,10 +774,12 @@ Some 1.6 billion people depend directly on forests, yet they also contribute to 
 
 ## Test 25 · Q29 — Retrouver la trace des implants
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Retrouver la trace des implants](../../../static/study/images/ce/f698e3bdd79356b68dbe.webp)
+Les implants médicaux (prothèses mammaires, de hanche, etc.) sont censés vous améliorer la vie. Mais ==des lacunes dans leur contrôle== seraient à l’origine d’incidents en nombre croissant. C’est ce que révèle la dernière enquête du Consortium international des journalistes d’investigation.
+
+On y apprend que, en France, le nombre d’incidents liés à ces implants ==aurait doublé== en dix ans. Le problème, souligne l’enquête, c’est que les informations sur les patients restent globalement ==très incomplètes== et leurs données sont ==souvent confidentielles==. Il est donc difficile de ==dénombrer avec précision== […] et le modèle des implants posés, et de ==retrouver les patients== en cas de problème.
 
 **Question 29.** Quel problème révèle cet article à propos des implants médicaux ?
 
@@ -801,10 +839,12 @@ It reports that in France the number of incidents linked to these implants may h
 
 ## Test 25 · Q28 — La désillusion des jeunes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La désillusion des jeunes](../../../static/study/images/ce/1e6da6e177382d90b21a.webp)
+La désillusion de la jeunesse française d’aujourd’hui est un fait préoccupant. Elle est ==surtout due à la crise internationale==, qui réduit les ==offres d’emploi==, fait pression sur les salariés et raréfie les ==possibilités de promotion==.
+
+Mais on peut ==également== l’attribuer à un conflit de générations larvé : il oppose la classe d’âge des « baby-boomers », devenus aujourd’hui « papy-boomers » triomphants tout au long de leurs parcours, à celle de leurs enfants et maintenant de leurs petits-enfants.
 
 **Question 28.** D’où vient la désillusion des jeunes en France ?
 
@@ -862,10 +902,14 @@ It can also be attributed to an underlying generational conflict: it pits the ag
 
 ## Test 25 · Q27 — Le musée de l’Europe
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Le musée de l’Europe](../../../static/study/images/ce/bb8485820f627aa7ca5b.webp)
+Dixième anniversaire du musée de l’Europe
+
+Il y a maintenant près de dix ans, le musée de l’Europe n’était encore qu’==un projet lancé par un petit groupe d’historiens== et de ==promoteurs culturels issus de la société civile==, avec pour ambition de faire découvrir aux Européens les racines de leur civilisation commune.
+
+Installé dans la ville de Bruxelles, ==siège des institutions européennes==, celui-ci sera le « lieu de mémoire » dont l’Europe a besoin. C’est là que le parcours permanent et les expositions temporaires offriront à tous les Européens (et à leurs hôtes) une histoire raisonnée de l’union, entendue comme une civilisation diverse mais unique.
 
 **Question 27.** Quelles sont les personnes à l’origine de ce projet ?
 
@@ -929,10 +973,20 @@ Based in Brussels, home to the European institutions, the museum will be the pla
 
 ## Test 25 · Q26 — Journée portes ouvertes à Polytech Tours
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Journée portes ouvertes à Polytech Tours](../../../static/study/images/ce/2b573fe194d0f77bb6a7.webp)
+Journée « ==Portes Ouvertes== » à Polytech’Tours
+
+Venez rencontrer les étudiants, enseignants et associations de Polytech’Tours.
+
+Le samedi 12 février, de 9 h à 16 h, sans interruption.
+
+→ Espaces d’information présents sur les trois sites de l’école.
+→ ==Présentation des études== et des ==métiers d’ingénieur== par les responsables des spécialités ==sur chaque site==.
+→ Visites guidées des salles de travaux pratiques, des centres de documentation, des laboratoires de recherche et de langues.
+→ Démonstration des ==projets réalisés dans nos cursus==.
+→ Présentation des associations étudiantes.
 
 **Question 26.** Quel est l’objectif de cette journée ?
 
@@ -1002,10 +1056,14 @@ Saturday, February 12, from 9 a.m. to 4 p.m., with no break.
 
 ## Test 25 · Q25 — Malick Sidibé et les visages de « Mali Twist »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Malick Sidibé et les visages de « Mali Twist »](../../../static/study/images/ce/c5373312ffff79f13512.webp)
+La rétrospective Mali Twist montre comment, par sa diversité et son éclat, l’œuvre de Malick Sidibé s’inscrit dans le champ contemporain de la photographie. Tour à tour reporter et portraitiste, Malick Sidibé a construit, depuis l’ouverture de son studio à Bamako en 1962, un ensemble photographique en noir et blanc exceptionnel.
+
+Mali Twist révèle ==son regard attentif== et son talent pour ==mettre en lumière le meilleur de chacun==, ==sa singularité==. Malick Sidibé a fait de la photographie ==un art de l’échange==. S’il a eu pour règle d’or d’==embellir ses modèles==, il témoigne aussi de ==la joie de vivre== de la jeunesse bamakoise, peu après l’indépendance du Mali.
+
+Entre visages anonymes et corps en mouvement, poseurs élégants et flâneurs, Mali Twist offre plus de 250 photographies.
 
 **Question 25.** Sur quoi repose le travail photographique de Malick Sidibé ?
 
@@ -1072,10 +1130,12 @@ From anonymous faces and bodies in motion to elegantly posed figures and people 
 
 ## Test 25 · Q24 — Changer de voie avant d’entrer en médecine
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Changer de voie avant d’entrer en médecine](../../../static/study/images/ce/c655e8c150cdf4a9de83.webp)
+Lors de l’inscription à la faculté de médecine de Boston, les professeurs privilégient les candidats… ayant déjà connu des échecs. Ils considèrent en effet que ces ==erreurs d’orientation== permettent de grandir plus vite, de se rapprocher plus rapidement de sa vocation — bref, de ==mieux se connaître==.
+
+Plus simplement, ils ==réduisent aussi le risque== de recruter des élèves qui vont se rendre compte au bout de quelques mois qu’ils ne veulent plus devenir médecins : ils ont déjà ==changé de voie une fois==, ==il est moins probable qu’ils en changent une seconde fois==.
 
 **Question 24.** Pourquoi les candidates qui se réorientent sont-ils privilégiés dans cette faculté ?
 
@@ -1135,10 +1195,10 @@ More simply, the professors also reduce the risk of admitting students who will 
 
 ## Test 25 · Q23 — Les grille-pains et les ventes de SEB
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les grille-pains et les ventes de SEB](../../../static/study/images/ce/98bc3d4067ce4be401f9.webp)
+Le PDG de la société SEB a avoué « ne plus espérer avoir une croissance importante » sur les marchés occidentaux, arrivés à saturation. Lui, qui a toujours défendu la valeur ajoutée et ==le savoir-faire des usines tricolores==, ==n’a pas pu faire face à l’arrivée des pays émergents== dans le petit électroménager : 80 % des grille-pains vendus en France coûtent désormais moins de 30 €. Résultat, ==les ventes== de l’inventeur de la cocotte-minute ont reculé de 5,6 % en France et de 2,6 % dans les autres pays de l’Union européenne.
 
 **Question 23.** Que regrette le PDG de la société SEB ?
 
@@ -1196,10 +1256,12 @@ The CEO of SEB admitted that he no longer expected significant growth in Western
 
 ## Test 25 · Q22 — Chez Maupassant
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Chez Maupassant](../../../static/study/images/ce/9d44f382363cb1f6dbfe.webp)
+Non, Maupassant ==n’est pas qu’un écrivain pour cours de français==. Comme tout bon auteur culte, ses thématiques sont percutantes, grinçantes, ==toujours d’actualité== et tellement vraies dans le fond : hypocrisie de la bourgeoisie, monde paysan décrit sans artifice, rapports humains aliénés par le contexte social et culturel…
+
+==Du pain bénit== pour les auteurs de « Chez Maupassant », ==une collection de huit téléfilms tirés des contes et nouvelles== du grand Guy.
 
 **Question 22.** Que présente l’auteur de l’article ?
 
@@ -1261,10 +1323,14 @@ A gift to the writers of *Chez Maupassant*, a collection of eight television fil
 
 ## Test 25 · Q21 — Du roquefort autour du monde
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Du roquefort autour du monde](../../../static/study/images/ce/402eae77d67c7aa9868b.webp)
+Mathieu Lagouanère et Élodie Calas, deux journalistes, ont fait un tour du monde avec une idée originale : ==provoquer des rencontres en faisant goûter== le roquefort, un fromage traditionnel fabriqué dans leur région.
+
+« Le roquefort était ==simplement un moyen== de ==faire connaissance avec les habitants==. Ses principales caractéristiques, les taches de moisissure et l’odeur, ==peuvent faire réagir== », explique Mathieu.
+
+La société Roquefort leur a fourni les fromages. Ils ont raconté leurs aventures dans un blog de voyage.
 
 **Question 21.** Quel était l’objectif de Mathieu et Élodie ?
 
@@ -1327,10 +1393,14 @@ The Roquefort company supplied them with the cheese. They wrote about their adve
 
 ## Test 25 · Q20 — Une comédie sur la crise des éleveurs
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une comédie sur la crise des éleveurs](../../../static/study/images/ce/95e33bcd6a4aebc850cd.webp)
+Il y a quelque chose de rare dans « Normandie nue » : ce film est ==résolument léger, tout en ayant du fond==.
+
+À travers une histoire qui sert de fil conducteur ==cocasse et insolite== — celle d’un artiste américain qui veut photographier des paysans dévêtus —, « Normandie nue » aborde ==la crise des éleveurs== avec beaucoup d’humanité, notamment grâce au maire du village qui voit dans la venue du photographe l’occasion de faire valoir sa cause aux yeux de la planète.
+
+Parfois un peu maladroite, cette comédie amuse ==en caricaturant gentiment== les médias, les artistes et les bobos parisiens en mal de verdure.
 
 **Question 20.** Quelle est l’opinion du journaliste sur le film « Normandie nue » ?
 
@@ -1393,10 +1463,12 @@ A little clumsy at times, this comedy gets laughs by gently poking fun at the me
 
 ## Test 25 · Q19 — Les internautes et l’herbier du Muséum
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les internautes et l’herbier du Muséum](../../../static/study/images/ce/c6f760d71a9c9a1c580e.webp)
+Quelle est la principale ressource qui manque aux chercheurs ? Le temps.
+
+« Informatiser les données de l’herbier du Muséum d’histoire naturelle aurait pris ==cinq cents ans== à un chercheur », explique Marc Pignal, botaniste au Muséum. Le Muséum a donc trouvé une alternative : ==une plate-forme== sur laquelle ==les internautes sont invités à retranscrire les informations== répertoriées sur les étiquettes des plantes et que l’apprenti botaniste, après avoir ouvert un compte, retrouve sur une photo d’une page de l’herbier national.
 
 **Question 19.** Qu’a décidé de faire en ligne le Muséum d’histoire naturelle ?
 
@@ -1425,7 +1497,7 @@ What main resource do researchers lack? Time.
 
 **Answer: A**
 
-**A.** The platform invites Internet users to read the photographed labels and type in the information. **Each person adds a little to the same collection of data.** That’s what makes the site collaborative.
+**A.** *Les internautes sont invités à retranscrire les informations* means that people online are asked to type up what they read on the photographed labels. **Many people build one shared database**, which is what makes the site collaborative.
 
 **B.** The plants have already been collected and labelled. Volunteers are copying those records, not carrying out a new study of the plants.
 
@@ -1456,10 +1528,10 @@ What main resource do researchers lack? Time.
 
 ## Test 25 · Q18 — Que contient vraiment cette boisson ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Que contient vraiment cette boisson ?](../../../static/study/images/ce/e19c881b7ada94f9051b.webp)
+Sur la bouteille de sa boisson de jus de fruits bio, un fabricant utilise ==une belle image d’ananas et de noix de coco==. À lire de plus près, vous apprendrez que « ==des oranges gorgées de soleil et des bananes== » viennent s’associer à l’ananas et à la noix de coco. Une jolie manière d’expliquer qu’==ananas et noix de coco ne représentent que 30 % des fruits== de la boisson avec d’autres jus plus communs (et moins coûteux).
 
 **Question 18.** Que dénonce cet article ?
 
@@ -1492,7 +1564,7 @@ A manufacturer puts an attractive picture of pineapple and coconut on the bottle
 
 **C.** The bottle may help sell the drink, but the writer examines the picture and wording *sur la bouteille*, not separate advertisements.
 
-**D.** Pineapple and coconut get the prominent picture but make up only 30% of the fruit. **The label makes a minority ingredient look like the main attraction.** That’s how it can mislead without inventing an ingredient.
+**D.** The picture shows pineapple and coconut, but *ne représentent que 30 %* means they make up only 30% of the fruit. **The label misleads shoppers by making two minor ingredients look like the main ones.**
 
 </details>
 
@@ -1517,10 +1589,12 @@ A manufacturer puts an attractive picture of pineapple and coconut on the bottle
 
 ## Test 25 · Q17 — Acheter ses médicaments sur Internet
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Acheter ses médicaments sur Internet](../../../static/study/images/ce/2b28a0e01a0d089ebac5.webp)
+Internet est entré dans les habitudes de consommation, et aucun secteur ne semble pouvoir échapper à cette pratique ==sauf peut-être== le milieu pharmaceutique. Aujourd’hui, ==les trois quarts== des Français déclarent ==ne pas être prêts== à acheter un médicament sur Internet.
+
+Car le médicament n’est pas une simple marchandise, et la personne qui entre dans une pharmacie n’y cherche pas seulement un remède, mais ==un accompagnement== et ==une assurance== à la fois de sécurité et de santé.
 
 **Question 17.** Qu’apprend-on sur l’achat de médicaments en ligne ?
 
@@ -1579,10 +1653,12 @@ Medicine is not just an ordinary product: someone who goes into a pharmacy is lo
 
 ## Test 25 · Q16 — Le guide-interprète
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le guide-interprète](../../../static/study/images/ce/3da9108a800b0d185398.webp)
+Le guide-interprète ==travaille dans== les musées, châteaux et parcs. Il ==prépare ses visites== en recherchant des documents, pour actualiser ses connaissances. Il s’adresse aux responsables du site pour organiser la sortie et ==obtenir les autorisations==.
+
+==Pendant la visite==, il explique l’histoire des lieux ou des œuvres et ==répond aux questions== des participants.
 
 **Question 16.** Que décrit-on dans ce texte ?
 
@@ -1611,7 +1687,7 @@ During the tour, he explains the history of the places or works of art and answe
 
 **Answer: A**
 
-**A.** The same person researches material, arranges permissions and answers questions during tours. **Those are the regular duties of a guide**, so the passage describes what someone does for a living.
+**A.** A guide *prépare ses visites* before a tour and *répond aux questions* during it. Preparing, getting permissions and helping visitors are regular duties. **The passage describes a job**, not a particular outing.
 
 **B.** A visit is part of the guide’s work. We don’t follow travellers on any particular trip or learn where they went.
 
@@ -1642,10 +1718,12 @@ During the tour, he explains the history of the places or works of art and answe
 
 ## Test 25 · Q15 — Le Guichet du Savoir
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le Guichet du Savoir](../../../static/study/images/ce/fd483cae34bd3488e3fa.webp)
+Le Guichet du Savoir de la bibliothèque municipale de Lyon est ==un service gratuit en ligne==. Il permet de ==poster toute demande== de type documentaire. ==Les bibliothécaires répondent== dans un délai de ==72 heures maximum==.
+
+D’après www.guichetdusavoir.org
 
 **Question 15.** Que font les bibliothécaires sur ce site internet ?
 
@@ -1705,10 +1783,12 @@ During the tour, he explains the history of the places or works of art and answe
 
 ## Test 25 · Q14 — Le festival de l’Alpe d’Huez
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le festival de l’Alpe d’Huez](../../../static/study/images/ce/4954e449d8867f8a8aa1.webp)
+Le 21e festival du film vient de se terminer à l’Alpe d’Huez, le seul endroit en France où l’on peut voir, gratuitement et ==avant tout le monde==, ==les meilleures comédies de l’année== et ==skier avec les vedettes du grand écran==.
+
+Pour la 21e édition, Franck Dubosc a présenté son premier film en tant que réalisateur. Et le lendemain, comme toujours, ==tout le monde s’est retrouvé== sur les pistes ou aux terrasses des cafés, dans une ambiance sportive et décontractée.
 
 **Question 14.** Qu’est-ce que ce festival permet de faire ?
 
@@ -1770,10 +1850,10 @@ At this year’s festival, Franck Dubosc presented his first film as a director.
 
 ## Test 25 · Q13 — Le chocolat et les rayons du soleil
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le chocolat et les rayons du soleil](../../../static/study/images/ce/a9a041bfbffced14dfaa.webp)
+On savait déjà que le chocolat était bon pour la tension. Les scientifiques affirment maintenant qu’« une consommation de chocolat ==pourrait être== une stratégie efficace de protection contre les rayons du soleil ». Pour cela, il n’est ==pas nécessaire== de recouvrir son corps de cacao : d’après les chercheurs, il suffirait de ==consommer trois carrés par jour== pour bénéficier des bienfaits du chocolat. Cela n’empêche pas de se protéger avec ==la crème solaire== et d’avoir une bonne alimentation.
 
 **Question 13.** Que conseillent ces chercheurs pour se protéger du soleil ?
 
@@ -1831,10 +1911,14 @@ It was already known that chocolate was good for blood pressure. Scientists now 
 
 ## Test 25 · Q12 — Lyon à travers l’objectif
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Lyon à travers l’objectif](../../../static/study/images/ce/5c72840abc8342fc172e.webp)
+Fini les souvenirs de voyages trop flous. Pour s’entraîner, direction Lyon pour un week-end. Sur place, une jeune agence spécialisée vous propose ==un stage== pour ==découvrir la ville autrement==.
+
+L’objectif : sur une journée, ==travailler la photographie== et découvrir ==en même temps avec un guide== les monuments historiques de la ville.
+
+Vous profitez toute la journée des conseils d’un professionnel qui vous montre les endroits secrets de Lyon. Il vous explique comment utiliser ==la lumière naturelle==.
 
 **Question 12.** Que propose cette agence ?
 
@@ -1897,10 +1981,12 @@ All day long you’ll get tips from a professional who shows you Lyon’s hidden
 
 ## Test 25 · Q11 — Le menu de Chez Doris
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Le menu de Chez Doris](../../../static/study/images/ce/35c6426b88f6056ae907.webp)
+CHEZ DORIS
+
+Au restaurant Chez Doris, ==si vous prenez un menu complet== avec une entrée, un plat et un dessert ==entre midi et 14 h==, ==le café est offert== (==seulement du lundi au vendredi==).
 
 **Question 11.** Qu’est-ce que ce restaurant propose ?
 
@@ -1960,10 +2046,14 @@ At Chez Doris, if you order a full set menu with a starter, a main course and a 
 
 ## Test 25 · Q10 — Un repas devant l’immeuble
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Un repas devant l’immeuble](../../../static/study/images/ce/800e299913352a20c994.webp)
+Rendez-vous samedi pour ==un repas de quartier devant notre immeuble==.
+
+==Apportez vos chaises== (il y aura des tables ==sur place==), à boire et ==un plat salé ou sucré==.
+
+Mireille et Pierre (3e étage à gauche) organisent l’événement et peuvent répondre à vos questions.
 
 **Question 10.** Qu’est-ce qui est organisé ?
 
@@ -2024,10 +2114,17 @@ Mireille and Pierre (third floor, on the left) are organizing the event and can 
 
 ## Test 25 · Q9 — Une demande de remboursement
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Une demande de remboursement](../../../static/study/images/ce/ce5aa7da2df92e6b9a09.webp)
+Madame,
+
+Nous avons bien reçu votre ==demande de remboursement== pour un billet de train (voyage professionnel). ==Vous nous avez envoyé== le ticket de carte bancaire, ==mais nous avons aussi besoin== d’==une attestation de votre employeur==.
+
+Merci de nous l’adresser par courrier postal ou sous format électronique.
+
+Cordialement,
+Le service financier.
 
 **Question 9.** Quel document doit fournir la femme ?
 
@@ -2056,7 +2153,7 @@ The Finance Department
 | --- | --- | --- |
 | A | Un document professionnel. | A work-related document. |
 | B | Un titre de transport. | A travel ticket. |
-| C | Une enveloppe timbre. | A stamped envelope. |
+| C | Une enveloppe timbrée. | A stamped envelope. |
 | D | Une somme d’argent. | A sum of money. |
 
 **Answer: A**
@@ -2093,10 +2190,12 @@ The Finance Department
 
 ## Test 25 · Q8 — Deux rendez-vous avec Gauguin
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Deux rendez-vous avec Gauguin](../../../static/study/images/ce/6324bf641928c4db6e1d.webp)
+« La passion de Gauguin », voici le titre d’==un documentaire== sur le peintre français. Vous pouvez ==le regarder demain soir à la télévision==.
+
+Pour les vrais passionnés, ==l’exposition== « Gauguin en Océanie » ==commencera lundi prochain== au Musée d’Art moderne.
 
 **Question 8.** De quoi parle cette annonce ?
 
@@ -2156,10 +2255,15 @@ For true enthusiasts, the exhibition *Gauguin in Oceania* opens next Monday at t
 
 ## Test 25 · Q7 — En route pour l’anniversaire de Raphaël
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![En route pour l’anniversaire de Raphaël](../../../static/study/images/ce/3a30ad953f222929c2c4.webp)
+Adèle,
+
+N’oublie pas l’anniversaire de Raphaël ! ==On pourrait partir vers 19 h== et ==aller ensemble chez lui== : ==où est-ce qu’on se retrouve== ? ==Si tu ne peux pas venir== finalement, appelle-moi !
+
+Bonne journée,
+Camille
 
 **Question 7.** Pourquoi est-ce que Camille écrit ce message à Adèle ?
 
@@ -2223,10 +2327,17 @@ Camille
 
 ## Test 25 · Q6 — Une invitation de l’ambassadeur
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Une invitation de l’ambassadeur](../../../static/study/images/ce/4850ee06b0444d2e2080.webp)
+Madame et monsieur Mark,
+
+Monsieur ==l’Ambassadeur de France== a le plaisir de ==vous inviter au dîner== qu’il donnera ==en sa résidence==, le jeudi 14 juillet à 20 h, à l’occasion de ==la Fête nationale==.
+
+AD
+==Tenue de soirée exigée==.
+
+Réponse : secrétariat-amb.france@gmail.com
 
 **Question 6.** À quoi sont invités Mme et M. Mark ?
 
@@ -2291,10 +2402,12 @@ RSVP: secrétariat-amb.france@gmail.com
 
 ## Test 25 · Q5 — La soirée cinéma de Martine
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![La soirée cinéma de Martine](../../../static/study/images/ce/f796a42e8b6283ace7d1.webp)
+Bonjour Sophie,
+==Je ne pourrais pas venir== à notre soirée cinéma. ==Ma fille est malade==, ==je dois rester à la maison==. ==Si tu veux==, Kevin est disponible. Je peux lui donner ma place.
+Martine
 
 **Question 5.** Pourquoi est-ce que Martine envoie un message à Sophie ?
 
@@ -2352,10 +2465,17 @@ Martine
 
 ## Test 25 · Q4 — Les projets de Driss et Camille
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Les projets de Driss et Camille](../../../static/study/images/ce/16d783d5551396454ceb.webp)
+Camille,
+
+==Je ne peux pas== te retrouver au concert ==ce soir==, désolé. Mes enfants sont malades et ==je dois rester== avec eux.
+
+==Viens déjeuner à la maison dimanche==. Je pars bientôt en voyage. J’aimerais te voir ==avant mon départ==.
+
+Bises,
+Driss
 
 **Question 4.** Qu’est-ce Driss propose à son amie ?
 
@@ -2421,10 +2541,12 @@ Driss
 
 ## Test 25 · Q3 — Le message de Pierre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le message de Pierre](../../../static/study/images/ce/5d71675bafb7e0f340d0.webp)
+Désolé de te le dire si tard !
+==Je ne peux pas venir ce soir==.
+Pierre
 
 **Question 3.** Pourquoi Pierre a-t-il écrit ce message ?
 
@@ -2483,10 +2605,14 @@ Pierre
 
 ## Test 25 · Q2 — Laura attend Mathilde devant le stade
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Laura attend Mathilde devant le stade](../../../static/study/images/ce/047ed88569f5a02f25e5.webp)
+Mathilde,
+
+Je t’attends ==devant l’entrée du stade== rue Victor Hugo. ==Fais vite, le match va commencer== !
+
+Laura
 
 **Question 2.** Pourquoi est-ce que Laura attend Mathilde ?
 
@@ -2547,10 +2673,15 @@ Laura
 
 ## Test 25 · Q1 — Les rencontres de Deux Rives
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Les rencontres de Deux Rives](../../../static/study/images/ce/75f16c025133b62f49a4.webp)
+RENCONTRES INTERCULTURELLES — ASSOCIATION DEUX RIVES
+27–28 novembre
+==Faites connaissance avec des gens du monde entier== et ==découvrez d’autres cultures== !
+Au programme : musique, repas, expositions…
+15 € – 10 € (moins de 25 ans)
+Inscrivez-vous avant le 15 novembre. Venez nombreux !
 
 **Question 1.** Que propose cette association ?
 

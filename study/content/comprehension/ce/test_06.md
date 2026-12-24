@@ -30,7 +30,7 @@ In Q37 and Q39, cover the choices and finish these sentences: “People often sa
 | 29 · Teachers and parents weigh their options | *n’a pas fait l’unanimité*, *sacrifier une journée de salaire*, *pas être assez nombreux*, *une autre forme d’action*, *hebdomadaire* | What would people have to give up for the first proposal? What would the second ask them to do each week? |
 | 28 · A Paris celebration | *le Nouvel An chinois*, *hier à 14 h 30*, *leur danse*, *les tambours*, *ce défilé coloré*, *au métro Belleville* | Which performance had already happened in the square, and where could someone catch another one? |
 | 27 · A furniture-store game | *interrompre*, *lancée via les réseaux sociaux*, *la chaîne elle-même*, *avait lancé la mode*, *sans l’autorisation de la firme* | Who started the trend? Did that give the later organizers permission to use the store? |
-| 26 · A forecast for the gas market | *les réserves mondiales*, *plus importantes que prévues*, *un excédent massif*, *l’essor de la production*, *une chute de la demande* | What was larger than expected? Follow production and demand separately to see why a surplus is possible. |
+| 26 · A forecast for the gas market | *les réserves mondiales*, *plus importantes que prévu*, *un excédent massif*, *l’essor de la production*, *une chute de la demande* | What was larger than expected? Follow production and demand separately to see why a surplus is possible. |
 | 25 · Buying close to the farm | *d’une part*, *les consommateurs*, *des difficultés que connaissent les agriculteurs*, *grâce à leurs achats*, *défendre l’économie locale*, *d’autre part* | Whose reasons come before the switch to producers? Where do those buyers think their money can help? |
 | 24 · An online shop for home furnishings | *promouvoir les acteurs nationaux*, *tous fabriqués en France*, *directement du fabricant au client*, *plusieurs intermédiaires*, *une centaine de marques* | What do all the products have in common? Which separate decision reduces the impact of delivery? |
 | 23 · Inside a puppetry school | *à part entière*, *un cursus pluridisciplinaire*, *non seulement*, *les arts plastiques*, *le jeu dramatique*, *mais aussi*, *la dramaturgie* | Imagine the timetable. Which classes involve making objects, which involve acting and which involve telling a story? |
@@ -61,10 +61,12 @@ In Q37 and Q39, cover the choices and finish these sentences: “People often sa
 
 ## Test 6 · Q39 — Un autre avenir pour la mode suédoise
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un autre avenir pour la mode suédoise](../../../static/study/images/ce/032b4ac4770797e49887.webp)
+Le conseil suédois de la mode a annoncé ==ne plus vouloir cautionner== les pratiques particulièrement polluantes de l’industrie textile et a donc décidé de ne plus organiser de semaine de la mode ==cette année dans sa forme traditionnelle==.
+
+L’industrie suédoise de la mode étant en pleine expansion, il lui semble crucial d’==encourager le développement de marques== qui façonneront respectueusement le monde de demain. Il s’agit de cette façon de s’adapter aux nouvelles demandes, d’atteindre ==des objectifs écologiques== et d’instaurer de nouveaux modèles de développement durable au sein de cette industrie.
 
 **Question 39.** Qu’a décidé le conseil suédois de la mode ?
 
@@ -126,10 +128,12 @@ With Sweden’s fashion industry booming, the council feels it is crucial to enc
 
 ## Test 6 · Q38 — Travailler à son compte sans rester seul
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Travailler à son compte sans rester seul](../../../static/study/images/ce/76ba7a15cdc7dc0f40fe.webp)
+Le nombre de travailleurs indépendants progresse : il devient simple d’être ==à son compte==, avec pour unique outil un ordinateur. Mais le risque est de se retrouver ==coupé des autres==. Or, notre créativité et notre productivité sont ==dépendantes des rencontres== que nous faisons. Conserver ==un lien social== est indispensable à notre bien-être, donc à notre travail.
+
+==L’espace partagé de travail== se présente comme une solution : il favorise les moments de détente et les contacts professionnels. D’ailleurs, les travailleurs utilisant ces espaces s’associent souvent temporairement pour répondre à une mission. Ces aménagements pourraient donc devenir essentiels à de nombreux jeunes diplômés.
 
 **Question 38.** Sur quoi cet article insiste-t-il ?
 
@@ -191,10 +195,14 @@ A shared workspace offers a solution: it gives people opportunities to relax and
 
 ## Test 6 · Q37 — L’individualisme selon François de Singly
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![L’individualisme selon François de Singly](../../../static/study/images/ce/f8832e5ceb4e3f6d8c59.webp)
+L’individualisme a souvent ==mauvaise presse== dans les discours actuels. On a tendance à lui imputer tous les maux de nos sociétés : égoïsme, compétition, exclusion, communautarisme, voire déliquescence morale… ==Erreur==, explique le sociologue François de Singly dans un petit essai percutant. On assimile l’individualisme à ces réactions adolescentes du type « j’ai bien le droit de faire ce que je veux », alors qu’il est ==tout le contraire==.
+
+==Fruit d’une pensée élaborée depuis la Renaissance==, l’individualisme est ==un projet de société== dans lequel chacun devrait trouver les meilleures conditions de ==son épanouissement==.
+
+D’après scienceshumaines.com
 
 **Question 37.** Qu’explique François de Singly à propos de l’individualisme ?
 
@@ -258,10 +266,12 @@ Adapted from scienceshumaines.com
 
 ## Test 6 · Q36 — Le grand oral et les chances de réussite
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le grand oral et les chances de réussite](../../../static/study/images/ce/0c9ca44177b9b8e29810.webp)
+Instaurer un grand oral pour réformer le baccalauréat est un nouveau défi à relever pour le système éducatif français. L’oral a autant d’importance que l’écrit. Il a ses règles propres et ses ==méthodes d’apprentissage== : selon moi, une quinzaine d’heures suffit avec douze élèves pour arriver à parler debout devant les autres de façon argumentée.
+
+==Bien loin d’être== un discriminant social, l’oral peut être une formidable opportunité de réussite ==pour tous les élèves==, ==à condition qu’il s’agisse== bien d’une épreuve orale et non d’un écrit transposé à l’oral. Contrairement aux idées reçues, je pense que l’oral ne demande quasiment pas de prérequis ni un quelconque ==talent de naissance== venu d’une fée — y compris sociale — qui se serait penchée sur le berceau.
 
 **Question 36.** Selon l’auteur, quel est l’intérêt d’une épreuve orale au baccalauréat ?
 
@@ -324,10 +334,14 @@ Far from putting people at a disadvantage because of their social background, sp
 
 ## Test 6 · Q35 — Le télétravail vu du bureau du chef
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le télétravail vu du bureau du chef](../../../static/study/images/ce/9aee3c75f41d6a6c899d.webp)
+On estime que grâce au développement des technologies, 55 % des salariés qui travaillent aujourd’hui devant un écran ==pourraient devenir== des télétravailleurs. Les avantages ? Une meilleure productivité individuelle car les télétravailleurs se focalisent avant tout sur les résultats. Autre intérêt : réduire les déplacements et diminuer le stress.
+
+C’est le cas d’Emmanuel Denner, 40 ans, directeur d’une ligne de produits dans une grande entreprise. « Les jeudis et les vendredis, je suis à mon bureau… mais à la maison. J’économise 70 kilomètres de trajets par jour. Cette solution apporte confort et plaisir, et cela se ressent dans ==la qualité du travail== ».
+
+==Mais le principal frein== au développement du télétravail se rencontre dans l’esprit du ==management traditionnel==. Le chef d’entreprise aime bien ==avoir l’œil sur ses salariés== et ceux-ci ont également besoin de se sentir intégrés à une équipe.
 
 **Question 35.** Selon ce texte, qu’est-ce qui empêche le développement du télétravail ?
 
@@ -391,10 +405,14 @@ But the main barrier to the spread of remote work lies in the mindset of traditi
 
 ## Test 6 · Q34 — Des baskets pour prendre le métro à Berlin
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Des baskets pour prendre le métro à Berlin](../../../static/study/images/ce/5be896646cf6d4309210.webp)
+Souvent critiquée pour la qualité de son service, la société berlinoise des transports en commun ==a fait parler d’elle==, en proposant ==500 paires== de « ==chaussures-billets== » aux couleurs des banquettes du métro berlinois. Vendues 180 euros, ces baskets incluent un abonnement annuel métro – bus – tram (==hors trains de banlieue==), contre 761 euros pour un forfait classique.
+
+Les consommateurs séduits par ce concept commercial qui permet de voyager presque gratuitement sur une partie du réseau ont formé ==une longue file d’attente==. Certains ont même tenté de revendre en ligne leur paire « collector », à un tarif de base quintuplé.
+
+D’après lexpress.fr
 
 **Question 34.** Quel est l’objectif de la société berlinoise des transports ?
 
@@ -421,7 +439,7 @@ Adapted from lexpress.fr
 | A | Attirer l’attention grâce à un coup de publicité | Attract attention with a publicity stunt |
 | B | Concurrencer les autres moyens de locomotion | Compete with other means of transport |
 | C | Multiplier le nombre de souscriptions par Internet | Increase the number of passes bought online |
-| D | Permettre de voyager extramuros à moindre frais | Allow people to travel outside the city more cheaply |
+| D | Permettre de voyager extramuros à moindres frais | Allow people to travel outside the city more cheaply |
 
 **Answer: A**
 
@@ -459,10 +477,14 @@ Adapted from lexpress.fr
 
 ## Test 6 · Q33 — Qui profite de l’essor du tourisme ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Qui profite de l’essor du tourisme ?](../../../static/study/images/ce/50f0c75b82250f2b08fb.webp)
+Une surenchère médiatique accable le tourisme : d’activité sympathique, il devient une cible à abattre. ==Pourtant==, depuis la généralisation des congés payés, le tourisme représente une expression positive de la société de consommation. Il a permis à des millions de personnes de visiter d’autres territoires.
+
+Il n’y a pas de « surtourisme ». Il n’y a que des personnes qui ne savent pas gérer les équilibres de leurs territoires. ==La cause== ? ==L’appât du gain==. ==Tous les maillons== de la chaîne sont concernés : élus qui votent des plans de développement massifs, professionnels qui veulent ==leur part du gâteau== sans penser à la saturation, habitants qui profitent de la flambée immobilière pour vendre leur bien ==à prix d’or==.
+
+D’après lemonde.fr
 
 **Question 33.** Que déplore l’auteur de cet article ?
 
@@ -526,10 +548,12 @@ Adapted from lemonde.fr
 
 ## Test 6 · Q32 — Pourquoi ajouter des conservateurs ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Pourquoi ajouter des conservateurs ?](../../../static/study/images/ce/c166dea044d8c181c1f5.webp)
+Les additifs et conservateurs, ces poudres de perlimpinpin, rendent appétissant un produit médiocre ==afin de mieux le vendre==. C’est le cas des colorants si la préparation est terne, des exhausteurs de goût de type glutamate si elle est fade, des agents de texture si elle est sans consistance, ou des arômes si elle est insipide ou a carrément mauvais goût.
+
+==On vous dit que== les conservateurs ou antioxydants (sorbates, nitrites, sulfites…) servent à vous protéger de possibles intoxications bactériennes, ==mais ils servent surtout== à ==prolonger les dates limites== de consommation, afin de laisser plus de temps aux industriels et aux supermarchés pour ==commercialiser== leur marchandise.
 
 **Question 32.** Que critique cet article ?
 
@@ -592,10 +616,14 @@ You’re told that preservatives or antioxidants (sorbates, nitrites, sulphites 
 
 ## Test 6 · Q31 — Deux saisons et puis s’en vont
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Deux saisons et puis s’en vont](../../../static/study/images/ce/054116c14048c57b8b22.webp)
+==Deux petites saisons== et puis s’en vont. Sur les plates-formes de streaming vidéo par abonnement, les séries ont beau être reines, elles n’en sont pas moins soumises à rude concurrence. Et leur durée de vie peut se révéler bien plus courte que sur les chaînes traditionnelles.
+
+Cette stratégie ==ne doit rien au hasard==. Dans leur objectif de conquête de ==nouveaux abonnés==, les plates-formes accordent en effet ==plus de vertus à la nouveauté qu’à la longévité==. ==Quitte à décevoir== certains fans qui payent un service de streaming spécialisé dont le baromètre de satisfaction devrait en théorie être plus important que celui de l’audimat.
+
+D’après lemonde.fr
 
 **Question 31.** D’après l’article, que privilégient les plateformes de streaming ?
 
@@ -659,10 +687,10 @@ Adapted from lemonde.fr
 
 ## Test 6 · Q30 — Le styliste et la robe parfaite
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le styliste et la robe parfaite](../../../static/study/images/ce/8ed952526c8bb912ac5a.webp)
+J’ai beau être un styliste très reconnu, ==je ne dirai jamais que j’ai créé la robe parfaite== ! Je n’aime pas la perfection, ni les gens parfaits. ==Je hais que l’on me dise : « Oui, tout va très bien== ! », ==alors qu’il y a des==…
 
 **Question 30.** Comment le styliste interprète le mot « non » ?
 
@@ -695,7 +723,7 @@ Well-known designer though I am, I’ll never say I’ve created the perfect dre
 
 **C.** He gives no example of a negative comment secretly expressing approval. The only quoted praise is an outright “yes.”
 
-**D.** *Je hais que l’on me dise : « Oui, tout va très bien ! »* shows that empty praise frustrates him. A “no” might point to **something he can go back and improve**. That is the reading behind D, but the extract stops at *alors qu’il y a des…*. It never tells us how he responds to “no.”
+**D.** The designer says *Je hais que l’on me dise : « Oui, tout va très bien ! »* because blanket praise gives him nothing to improve. A “no” could point him toward **something to change or do better**. That’s why D fits, but the excerpt ends at *alors qu’il y a des…* before he says how he reacts to a “no.”
 
 </details>
 
@@ -721,10 +749,12 @@ Well-known designer though I am, I’ll never say I’ve created the perfect dre
 
 ## Test 6 · Q29 — Une journée de grève ou des rencontres le jeudi ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une journée de grève ou des rencontres le jeudi ?](../../../static/study/images/ce/40a59049bcfa0b42f8ff.webp)
+Au sein du groupe des 16 — un rassemblement regroupant syndicats enseignants et représentants de parents d’élèves — l’idée d’==une journée de grève n’a pas fait l’unanimité==. Même si la dernière mobilisation a été bonne, les enseignants regardent désormais à deux fois dans leur portefeuille, avant de ==sacrifier une journée de salaire==. « On a la crainte de ne ==pas être assez nombreux== », reconnaît le co-secrétaire général du Syndicat national des enseignements du second degré.
+
+Résultat, ==une autre forme d’action est à l’étude== comme « Les jeudis de l’éducation » : un rendez-vous ==hebdomadaire== qui associerait familles et enseignants autour d’une réflexion sur le devenir de l’école.
 
 **Question 29.** Sur quoi les avis de ces acteurs de l’éducation diffèrent-ils ?
 
@@ -787,10 +817,16 @@ As a result, another form of action is under consideration, such as “Education
 
 ## Test 6 · Q28 — Les dragons de la place de l’Hôtel de Ville
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les dragons de la place de l’Hôtel de Ville](../../../static/study/images/ce/8744b270b0bfe0321355.webp)
+DRAGONS CHINOIS À PARIS
+
+C’est avec enthousiasme que le départ des festivités pour célébrer ==le Nouvel An chinois== a été donné ==hier à 14 h 30== sur la place de l’Hôtel de Ville. Devant une foule joyeuse, éclairés par de petites lumières rouges, les dragons et les tigres ont commencé ==leur danse== rythmée par ==les tambours==.
+
+Si vous avez manqué ==ce défilé coloré==, vous pourrez toujours vous rattraper aujourd’hui car il y en a un autre de prévu à 11 h 30 ==au métro Belleville==.
+
+D’après Le Parisien
 
 **Question 28.** Qu’a-t-on pu voir place de l’Hôtel de Ville ?
 
@@ -855,10 +891,14 @@ Adapted from Le Parisien
 
 ## Test 6 · Q27 — Une partie de cache-cache dans un magasin
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une partie de cache-cache dans un magasin](../../../static/study/images/ce/f35851ab04588066d76f.webp)
+CACHE-CACHE GÉANT
+
+Un magasin de meubles, membre d’une chaîne bien connue, a dû faire intervenir la police dans ses rayons pour ==interrompre== une partie de cache-cache ==lancée via les réseaux sociaux== et intéressant plusieurs milliers de personnes.
+
+Ironie de l’histoire, c’est pourtant ==la chaîne elle-même== qui ==avait lancé la mode== en proposant des jeux dans certains de ses magasins. 500 personnes y avaient alors participé. Un succès qui avait donné des idées et conduit à de nombreux autres événements du même genre un peu partout en Europe, ==sans l’autorisation de la firme==.
 
 **Question 27.** De quoi est-il question dans cet article ?
 
@@ -922,10 +962,12 @@ Ironically, it was the chain itself that had started the craze by offering games
 
 ## Test 6 · Q26 — Les réserves de gaz et les prévisions
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les réserves de gaz et les prévisions](../../../static/study/images/ce/645c1ce75a24ebbce67a.webp)
+Le rapport de l’Agence internationale de l’énergie se concentre sur les données de la dernière conférence climatique. Il contient une information intéressante : d’après l’agence, ==les réserves mondiales de gaz sont plus importantes que prévu==.
+
+Le marché mondial serait même sous la menace d’==un excédent massif==, en raison de ==l’essor de la production== américaine et d’==une chute de la demande== liée à la crise.
 
 **Question 26.** Qu’a révélé le rapport de l’Agence internationale de l’énergie ?
 
@@ -960,7 +1002,7 @@ The world market could even face a massive surplus because of the boom in US pro
 
 **C.** *Américaine* modifies *production*. We know American output has grown, but get no comparison between US needs and the amount available there.
 
-**D.** *Les réserves mondiales de gaz sont plus importantes que prévues* means **there is more gas available worldwide than was forecast**. D restates that comparison. The possible surplus is a further consequence.
+**D.** *Les réserves mondiales de gaz sont plus importantes que prévu* means **there is more gas available worldwide than was forecast**. D restates that comparison. The possible surplus is a further consequence.
 
 </details>
 
@@ -988,10 +1030,18 @@ The world market could even face a massive surplus because of the boom in US pro
 
 ## Test 6 · Q25 — Pourquoi acheter directement aux producteurs ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Pourquoi acheter directement aux producteurs ?](../../../static/study/images/ce/9724b6fe6f54631ee511.webp)
+Une AMAP*, un magasin de producteurs ou une cueillette à la ferme : les circuits courts gagnent du terrain et ils s’étendent sur tout le territoire. Ils touchent désormais toutes les couches de la population, jeunes, retraités, urbains et ruraux.
+
+Les raisons de ce succès sont diverses. ==D’une part==, ==les consommateurs== sont en quête de qualité et de transparence quant à l’origine des produits. Ils sont aussi ==conscients des difficultés que connaissent les agriculteurs== et ont compris que, ==grâce à leurs achats==, ils pouvaient ==défendre l’économie locale==.
+
+==D’autre part==, les producteurs cherchent de nouveaux débouchés et un contact approfondi avec les clients. Il s’agit donc d’une tendance qui répond aux attentes des uns et des autres.
+
+*AMAP : association pour le maintien d’une agriculture paysanne
+
+D’après Essentiel santé magazine
 
 **Question 25.** Pour quelle raison les consommateurs utilisent-ils les circuits courts ?
 
@@ -1059,10 +1109,12 @@ Adapted from Essentiel santé magazine
 
 ## Test 6 · Q24 — Une boutique en ligne pour les fabricants français
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une boutique en ligne pour les fabricants français](../../../static/study/images/ce/5f8393f2788d6dce6505.webp)
+Cherchant à ==promouvoir les acteurs nationaux== de l’ameublement, du design et de la décoration d’intérieur, le site .....fr présente à ses clients, sur la boutique en ligne, des produits variés : mobilier et outils pour le jardin, tables basses, papiers peints, linge de maison…, ==tous fabriqués en France==.
+
+Mieux encore, la livraison se fait ==directement du fabricant au client==. Ce choix permet de diminuer l’impact environnemental en supprimant ==plusieurs intermédiaires== tout en accordant aux enseignes la possibilité de réaliser des marges plus intéressantes. Ce site « 100 % made in France » collabore aujourd’hui sur ==une centaine de marques==.
 
 **Question 24.** Qu’apprend-on à propos de ce site ?
 
@@ -1124,10 +1176,12 @@ Better still, orders go straight from the manufacturer to the customer. By cutti
 
 ## Test 6 · Q23 — Ce qu’on apprend à l’école de marionnettes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce qu’on apprend à l’école de marionnettes](../../../static/study/images/ce/05111882f2c3b80c44e0.webp)
+La profession de marionnettiste a bien changé. « C’est un métier qui a beaucoup évolué et qui est devenu un art du théâtre ==à part entière== », explique Lucile Bodson, directrice de l’École supérieure des arts de la marionnette (ESNAM).
+
+Et parce que la profession et la technique ont progressé, l’école propose ==un cursus pluridisciplinaire== original. « La formation inclut ==non seulement les arts plastiques== et la construction de marionnettes, ==le jeu dramatique== et la manipulation ==mais aussi== le travail sur la compréhension de ==la dramaturgie==, ==la réalisation de synopsis==, le rapport au corps et à l’espace ainsi que sur l’image », précise la directrice de l’ESNAM.
 
 **Question 23.** Quelle est la particularité de cette école ?
 
@@ -1190,10 +1244,14 @@ As the profession and its techniques have progressed, the school has developed a
 
 ## Test 6 · Q22 — Le téléphone qui arrange les parents
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le téléphone qui arrange les parents](../../../static/study/images/ce/88e2c5171dfd3ecb21a9.webp)
+Le smartphone participe à l’entretien d’un lien pathologique de plus en plus répandu, ==le désir de mainmise== des parents sur les adolescents. La crise d’adolescence confronte les parents ==au désir d’autonomie== de l’adolescent, et les oblige à faire le deuil de leur position de parent. Cela suppose qu’ils ==lâchent prise== et fassent confiance à leur enfant.
+
+Mais de plus en plus de parents souhaitent que leur ado ==reste à la maison==. Le smartphone, qui permet de rester en lien ==avec ses copains==, ==arrange donc les parents==.
+
+D’après lexpress.fr
 
 **Question 22.** Quel constat fait l’auteur à propos des smartphones ?
 
@@ -1257,10 +1315,12 @@ Adapted from lexpress.fr
 
 ## Test 6 · Q21 — Que veut-on savoir de son bifteck ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Que veut-on savoir de son bifteck ?](../../../static/study/images/ce/cc2977628a4c2040c245.webp)
+Les consommateurs du passé acceptaient de manger de la viande en se souvenant que derrière il y avait un animal. Aujourd’hui, on achète du poisson, mais on ne veut pas voir ==les yeux et les arêtes==. On veut ==un bifteck anonyme==. Si l’on nous dit que derrière le steak il y avait une génisse de 18 mois, ==ça nous coupe l’appétit==. Il s’agit de la consommation d’une viande qui n’a plus aucune référence à l’animal.
+
+En fait, ==on ne veut pas savoir== ce que l’on mange, ==bien qu’en même temps==, on veuille ==être sûr de ce que l’on mange==.
 
 **Question 21.** Quel est le paradoxe évoqué à propos des consommateurs ?
 
@@ -1322,10 +1382,14 @@ In fact, we don’t want to know what we’re eating, even though at the very sa
 
 ## Test 6 · Q20 — Une seconde vie pour les fruits des vergers
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une seconde vie pour les fruits des vergers](../../../static/study/images/ce/b1cf1a68dd05a67bf50f.webp)
+En Provence et sur la Côte d’Azur, les campagnes sont jalonnées d’oliviers, d’orangers et autres pruniers dont les fruits ==ne sont jamais ramassés==. À Grasse, l’association d’insertion Renouer a eu l’excellente idée de valoriser ces denrées pour s’autofinancer.
+
+Depuis 2012, la structure intervient dans ==les vergers de particuliers== via des cueillettes dites solidaires. « Nous répertorions des parcelles ==laissées en friche== et nous proposons ==aux propriétaires de ramasser les fruits à leur place== », précise Sophie Allain, bénévole qui coordonne l’opération.
+
+Tous les ans, l’action mobilise entre 10 et 15 employés en insertion ainsi que des citoyens séduits par la dimension à la fois sociale et écologique de l’initiative.
 
 **Question 20.** Quelle est l’activité de cette association ?
 
@@ -1390,10 +1454,12 @@ Every year it brings together between ten and fifteen employees on a work integr
 
 ## Test 6 · Q19 — Ce qui fait le charme de « Normandie nue »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce qui fait le charme de « Normandie nue »](../../../static/study/images/ce/d56d49e46f30c57f4e5c.webp)
+Il y a quelque chose de rare dans « Normandie nue » : ce film est ==résolument léger, tout en ayant du fond==. À travers une histoire qui sert de fil conducteur ==cocasse et insolite== — celle d’un artiste américain qui veut photographier des paysans dévêtus —, « Normandie nue » aborde ==la crise des éleveurs== avec beaucoup d’humanité, notamment grâce au maire du village qui voit dans la venue du photographe l’occasion de faire valoir sa cause aux yeux de la planète.
+
+Parfois un peu maladroite, ==cette comédie amuse== en caricaturant gentiment les médias, les artistes et les bobos parisiens en mal de verdure.
 
 **Question 19.** Quelle est l’opinion du journaliste sur « Normandie nue » ?
 
@@ -1456,10 +1522,18 @@ A little clumsy at times, this comedy entertains by gently poking fun at the med
 
 ## Test 6 · Q18 — Le village qui reprend vie dans « Regain »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Le village qui reprend vie dans « Regain »](../../../static/study/images/ce/9c0aac46b03a90bb882d.webp)
+REGAIN
+
+France 2
+
+20 h 55
+
+Film de Marcel Pagnol (1937) d’après le roman de Jean Giono.
+
+==Un village abandonné== en Haute Provence ==reprend vie grâce à l’arrivée d’une femme== qui ==se lie d’amitié== avec ==l’un des derniers habitants== du lieu.
 
 **Question 18.** De quoi parle le film « Regain » de Marcel Pagnol ?
 
@@ -1526,10 +1600,12 @@ A deserted village in Haute Provence comes back to life thanks to the arrival of
 
 ## Test 6 · Q17 — Les courriels peuvent-ils attendre le retour des vacances ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Les courriels peuvent-ils attendre le retour des vacances ?](../../../static/study/images/ce/40437de67e1392de522a.webp)
+Pour bien profiter de vos vacances, ==oubliez vos courriels professionnels==. Mais comment éviter de lire ses messages sans se retrouver avec une boîte pleine à son retour ? Il est nécessaire de préparer en amont son départ en vacances : laisser sur votre boîte un message qui ==précise vos dates d’absence==. Cette solution toute simple ==réduira le nombre de messages== que vous recevrez chaque jour.
+
+Quant à l’angoisse de retrouver au bureau une boîte chargée de centaines de courriels, sachez que ==si vous rentrez reposé==, parcourir les mille qui vous attendent ==ne vous semblera pas un défi insurmontable==.
 
 **Question 17.** Que met en avant cet article ?
 
@@ -1592,10 +1668,12 @@ As for the worry of finding hundreds of emails in your inbox back at work, remem
 
 ## Test 6 · Q16 — Un permis pour faire pousser des plantes en ville
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un permis pour faire pousser des plantes en ville](../../../static/study/images/ce/4f9128a3b2d20e540628.webp)
+À partir d’expériences menées dans les années 1970 à New York, des municipalités ont décidé de mettre ==de plus en plus d’espaces urbains à la disposition des habitants==. Dans certaines villes, on délivre ==des permis de végétaliser== aux personnes désireuses de ==faire pousser== ce que bon leur semble dans leur quartier, avec pour seul impératif de s’engager à utiliser ==des espèces locales== et des plantes susceptibles d’==attirer les abeilles==, sans employer ni insecticides ni pesticides.
+
+Parmi les avantages, on peut citer par exemple l’engazonnement qui limite les nuisances sonores, la spéculation immobilière et le bétonnage excessif.
 
 **Question 16.** Que proposent certaines villes aux habitants ?
 
@@ -1658,10 +1736,14 @@ One example of the benefits is that grassing over land limits noise pollution, p
 
 ## Test 6 · Q15 — Le blog qui donne la parole aux amateurs de tennis
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Le blog qui donne la parole aux amateurs de tennis](../../../static/study/images/ce/b7f5f0eb8b94e359457a.webp)
+BLOG DE L’ASSOCIATION DE TENNIS MONTRÉAL
+
+Vous aimez le tennis et vous voulez partager votre passion ? ==Votre histoire nous intéresse== ! ==Comment est-ce que vous avez commencé== ? ==Avec qui== est-ce que vous jouez ? Quels sont ==vos sentiments== quand vous gagnez ?
+
+Envoyez-nous ==votre article== avant le 15 juin.
 
 **Question 15.** Que propose ce blog ?
 
@@ -1724,10 +1806,12 @@ Send us your article before June 15.
 
 ## Test 6 · Q14 — Les portes ouvertes de l’école de musique
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Les portes ouvertes de l’école de musique](../../../static/study/images/ce/fc287a5192dba8eb258c.webp)
+==Le week-end prochain==, l’école de musique ==ouvre ses portes== aux habitants de la ville et des environs. Venez ==rencontrer nos professeurs==. ==Essayez de jouer== de la guitare, de la trompette, du piano ou d’==un autre instrument== que vous aimez !
+
+Informations au 02 97 86 87 88.
 
 **Question 14.** Qu’est-ce qu’on peut faire à l’école de musique ?
 
@@ -1788,10 +1872,16 @@ For information, call 02 97 86 87 88.
 
 ## Test 6 · Q13 — Les conseils du pharmacien en cas de toux
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Les conseils du pharmacien en cas de toux](../../../static/study/images/ce/e55beecea7c797a28195.webp)
+Vous toussez ?
+
+Suivez les conseils de votre pharmacien.
+
+La toux peut être aggravée par votre environnement : la pollution, le pollen, un air sec, des changements de température… ==Pour vous protéger== : ==gardez votre gorge au chaud quand il fait froid==, aérez votre chambre, mettez quelques feuilles de menthe ==dans vos paquets de mouchoirs== et évitez de faire du sport ==dans les endroits pollués== et où il y a de la fumée.
+
+Et si vous toussez beaucoup, consultez votre médecin.
 
 **Question 13.** Que conseille cet article ?
 
@@ -1857,10 +1947,14 @@ And if you cough a lot, see your doctor.
 
 ## Test 6 · Q12 — Une semaine de festivités au supermarché
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Une semaine de festivités au supermarché](../../../static/study/images/ce/919113659c9d04b74670.webp)
+CHERS CLIENTS,
+
+Votre supermarché vous accueille ==depuis 60 ANS==. Le propriétaire et son équipe vous invitent à ==une semaine de festivités==.
+
+==À partir du 10 août==, plus de 1 000 OFFRES EXCEPTIONNELLES et ==des réductions JUSQU’À 50 %== sur les articles vous attendent.
 
 **Question 12.** Qu’est-ce qu’on fête ?
 
@@ -1891,7 +1985,7 @@ Starting August 10, more than 1,000 SPECIAL OFFERS and discounts of UP TO 50% on
 
 **Answer: A**
 
-**A.** The supermarket has welcomed customers *depuis 60 ans*. The *semaine de festivités* marks **the store’s sixtieth anniversary**.
+**A.** *Depuis 60 ans* tells you how long the supermarket has been serving customers. That milestone explains the *semaine de festivités*: **the store is celebrating its sixtieth anniversary**.
 
 **B.** The large number counts special offers, not products sold. There’s no comparison between earlier and current sales.
 
@@ -1923,10 +2017,12 @@ Starting August 10, more than 1,000 SPECIAL OFFERS and discounts of UP TO 50% on
 
 ## Test 6 · Q11 — Une nuit dans les arbres
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une nuit dans les arbres](../../../static/study/images/ce/b49e9582360dae70ebbe.webp)
+Vous souhaitez vivre une expérience qui sort de l’ordinaire ? ==Réservez une nuit== dans l’une de ==nos maisons dans les arbres== !
+
+==Intérieur confortable==, ==sensation d’aventure==, ==réveil aux bruits de la nature==, tout est prévu pour un séjour inoubliable !
 
 **Question 11.** Qu’est-ce que cette annonce propose ?
 
@@ -1987,10 +2083,14 @@ A comfortable interior, a sense of adventure, waking up to the sounds of nature:
 
 ## Test 6 · Q10 — Le concours « Europe en images »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Le concours « Europe en images »](../../../static/study/images/ce/fe98219cf207f408142a.webp)
+Vous mangez italien, dansez le flamenco ou apprenez le suédois ?
+
+==Partagez vos prises de vue== (==portraits, paysages==, etc.) qui montrent que l’Europe fait partie de votre vie. Participez au concours « ==Europe en images== ».
+
+==À gagner== : un séjour à Bruxelles ou un atelier cuisine.
 
 **Question 10.** Que propose ce concours ?
 
@@ -2053,10 +2153,16 @@ Prizes: a stay in Brussels or a cooking workshop.
 
 ## Test 6 · Q9 — Jean prolonge son séjour à Montélimar
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Jean prolonge son séjour à Montélimar](../../../static/study/images/ce/2f2aa5d8ea60018ceb6a.webp)
+De : Jean.Roussel@epicesexotiques.com
+
+À : georges.Rouault@epicesexotiques.com
+
+Georges, ==je reste à Montélimar une semaine de plus== parce que ==les ventes sur les marchés sont très bonnes==. Est-ce que ==tu peux rencontrer== les gens des magasins Biotopia ==à ma place== ? ==Appelle-moi== si tu as besoin.
+
+Jean
 
 **Question 9.** Que va faire Jean Roussel ?
 
@@ -2121,10 +2227,10 @@ Jean
 
 ## Test 6 · Q8 — Du jazz à la bibliothèque
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Du jazz à la bibliothèque](../../../static/study/images/ce/c8352d66c0cf5d9e4c36.webp)
+==Votre bibliothèque== vous invite à ==venir écouter une sélection de CD à l’occasion du festival== de musique « Le printemps du Jazz » qui commence ==le mois prochain== dans tout le département.
 
 **Question 8.** Que propose la bibliothèque ?
 
@@ -2183,10 +2289,14 @@ Your library invites you to come and listen to a selection of CDs to mark the �
 
 ## Test 6 · Q7 — À midi avec les voisins
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![À midi avec les voisins](../../../static/study/images/ce/f7c90c353c581a64ec1f.webp)
+Dimanche 21 mai, venez faire connaissance avec ==les habitants du quartier== !
+
+L’association « Immeubles en fête » vous donne rendez-vous ==vers midi==. ==Apportez un plat== et ==une boisson== et ==partageons-les ensemble== !
+
+Animation : tennis de table ==à 15 h==, place de la Victoire.
 
 **Question 7.** Qu’est-ce que l’association « Immeubles en fête » propose ?
 
@@ -2249,10 +2359,20 @@ Activity: table tennis at 3 p.m. in Place de la Victoire.
 
 ## Test 6 · Q6 — Les salles du Moulin du Lac
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Les salles du Moulin du Lac](../../../static/study/images/ce/2fef3a7cd0b5d6a2e907.webp)
+Moulin du Lac
+
+Cadre exceptionnel
+
+==Location de salles de 35 à 400 personnes==
+
+==Services personnalisés== pour ==mariages==, ==baptêmes et séminaires==.
+
+04 66 81 25 24 MOULIN DU LAC
+
+30170 VALATOUGES
 
 **Question 6.** Que peut-on faire au Moulin du Lac ?
 
@@ -2321,10 +2441,12 @@ Tailored services for weddings, baptisms and seminars.
 
 ## Test 6 · Q5 — Ariane demande un rendez-vous à Françoise
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Ariane demande un rendez-vous à Françoise](../../../static/study/images/ce/62d7c329d765686cb93c.webp)
+==Françoise==, ==pouvons-nous nous rencontrer dans ton bureau== demain matin ?
+
+Ariane.
 
 **Question 5.** Pourquoi Ariane écrit-elle ce message ?
 
@@ -2383,10 +2505,16 @@ Ariane.
 
 ## Test 6 · Q4 — Comment Elsa ira-t-elle à la fête de Lina ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Comment Elsa ira-t-elle à la fête de Lina ?](../../../static/study/images/ce/47a345bc0392d8470311.webp)
+==Salut Alex==,
+
+==Pourrais-tu m’emmener== à la fête de Lina ==demain soir== ? Ma voiture est ==en panne== et ==c’est moi qui ai son cadeau== d’anniversaire.
+
+À demain
+
+Elsa
 
 **Question 4.** Que doit faire Alex ?
 
@@ -2450,10 +2578,14 @@ Elsa
 
 ## Test 6 · Q3 — Paul Lemaire et la convocation à l’école
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Paul Lemaire et la convocation à l’école](../../../static/study/images/ce/de578f7a7941107943e1.webp)
+Madame, Monsieur,
+
+==Vous êtes convoqués== à l’école ==avec votre fils, Paul Lemaire==, ==inscrit en 6ᵉ B==, le jeudi 13 janvier à 10 h, bureau 8.
+
+Merci de vous présenter ==au secrétariat== du directeur adjoint.
 
 **Question 3.** Qui est Paul Lemaire ?
 
@@ -2516,10 +2648,16 @@ Please report to the deputy principal’s office.
 
 ## Test 6 · Q2 — Le petit mot du père de Cédric
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le petit mot du père de Cédric](../../../static/study/images/ce/4826e2da2698a3135920.webp)
+Cédric,
+
+Ta mère et moi ==rentrons tard== ce soir. Ton repas est dans le réfrigérateur, ==je t’ai fait== du poulet avec des légumes. ==Avant de te coucher==, ==n’oublie pas== de ==sortir le chien== et de ==lui donner à manger== !
+
+Bonne soirée,
+
+Papa
 
 **Question 2.** Qu’est-ce que Cédric doit faire ?
 
@@ -2584,10 +2722,14 @@ Dad
 
 ## Test 6 · Q1 — L’annonce de Mikael avant les vacances
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![L’annonce de Mikael avant les vacances](../../../static/study/images/ce/6411cbd68a4ee8d3bf40.webp)
+==Vous partez en vacances== et ==vous cherchez quelqu’un pour s’occuper de votre chien== ?
+
+==Je suis la personne idéale== ! ==Je suis étudiant== et j’habite dans ==une maison avec un jardin==. Je serai heureux de vous rencontrer pour en parler, prenez contact avec moi :
+
+mikael.normand@lavilla.fr
 
 **Question 1.** Qu’est-ce que cette personne propose ?
 

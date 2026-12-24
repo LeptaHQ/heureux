@@ -61,10 +61,14 @@ Compare Q24 and Q26. You need to get somewhere, but you don’t own a car. How w
 
 ## Test 16 · Q39 — La marche et la nage selon Marcel Mauss
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La marche et la nage selon Marcel Mauss](../../../static/study/images/ce/8ab0654fb12f8fe95148.webp)
+Selon la conception de Descartes, le corps est perçu comme séparé de l’esprit à éduquer. Cette idée selon laquelle le corps ==ne serait que naturel et biologique== a été déconstruite par le sociologue Marcel Mauss en 1934.
+
+Dans ses travaux, il montre que le corps est le résultat d’==une construction sociale==, un matériau dans lequel s’impriment ==les marques d’une culture== donnée dans une société donnée.
+
+Il n’existerait pas de manière « naturelle » de se développer, de bouger, de se comporter pour le corps humain. La marche ou la nage, qui paraissent ordinaires ou ==allant de soi==, sont ==en réalité le reflet d’une éducation== qui institue les manières dont les êtres humains apprennent à se servir de leur corps.
 
 **Question 39.** Qu’ont montré les travaux de Marcel Mauss sur la façon de se mouvoir ?
 
@@ -91,7 +95,7 @@ On this view, there is no “natural” way for the human body to develop, move 
 | A | Elle représenterait l’influence de l’inconscient. | It would reflect the influence of the unconscious. |
 | B | Elle résulterait de l’observation de normes. | It would result from observing social norms. |
 | C | Elle serait issue du patrimoine génétique. | It would come from our genetic inheritance. |
-| D | Elle résulterait la part de l’acquis dû au groupe. | It would reflect what we learn from the group we belong to. |
+| D | Elle résulterait de l’acquis dû au groupe. | It would reflect what we learn from the group we belong to. |
 
 **Answer: D**
 
@@ -101,7 +105,7 @@ On this view, there is no “natural” way for the human body to develop, move 
 
 **C.** The purely biological explanation is the idea Mauss challenges. The examples illustrate what people learn, not what they inherit genetically.
 
-**D.** The wording of D is faulty, but its two key ideas are clear. *L’acquis* means what we learn, matching *le reflet d’une éducation*. *Dû au groupe* tells us where we learn it, matching *les marques d’une culture*. **Even the way we walk or swim reflects what we’ve learned from the people around us.**
+**D.** *L’acquis* means what we learn, matching *le reflet d’une éducation*. *Dû au groupe* tells us where we learn it, matching *les marques d’une culture*. **Even the way we walk or swim reflects what we’ve learned from the people around us.**
 
 </details>
 
@@ -128,10 +132,14 @@ On this view, there is no “natural” way for the human body to develop, move 
 
 ## Test 16 · Q38 — Une ville sous la mer
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une ville sous la mer](../../../static/study/images/ce/7977a8ddba13b02f7195.webp)
+Une entreprise japonaise a présenté une étude sur ==une gigantesque structure d’habitation immergée==. Futuriste ? Oui, car certaines technologies ==restent à mettre au point==. Mais la recherche a été poussée assez loin et d’après ses concepteurs, une telle cité de la mer ==pourrait devenir envisageable== à partir de 2030.
+
+Une vaste sphère de 500 mètres de diamètre ==abriterait des appartements==, des hôtels, des bureaux et des laboratoires pour 4 000 personnes. Le projet ne consiste pas en un espace aménagé en surface. Il s’agit ==au contraire== d’exploiter le potentiel de ==l’océan profond== et d’assurer la pérennité de l’espèce humaine.
+
+L’océan est une source d’énergie, d’eau douce et de nourriture. C’est aussi un très bon endroit pour retraiter notre production de dioxyde de carbone.
 
 **Question 38.** Quel est l’objectif de ce projet ?
 
@@ -162,7 +170,7 @@ The ocean is a source of energy, fresh water and food. It’s also a very good p
 
 **Answer: A**
 
-**A.** The apartments give people somewhere to live, the offices give them somewhere to work, and the ocean could supply food, water and energy. **The designers want to make everyday life possible deep underwater.** That’s the alternative to living on land. Even 2030 is only a possible starting point for considering such a city.
+**A.** *Une gigantesque structure d’habitation immergée* is a huge underwater residential structure. Apartments and offices would let people live and work there. **The designers are exploring an alternative to living on land**, not describing a city that already exists.
 
 **B.** Some technology still needs work. That explains why the city can’t be built yet. Ask what the designers want to do once that technology is ready: provide a home for thousands of people.
 
@@ -197,10 +205,16 @@ The ocean is a source of energy, fresh water and food. It’s also a very good p
 
 ## Test 16 · Q37 — Pourquoi les compagnies minières replantent-elles ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Pourquoi les compagnies minières replantent-elles ?](../../../static/study/images/ce/26fd4405da81239eecdd.webp)
+Suite à un accident chimique sur un site minier, les pouvoirs publics ont décidé d’obliger les sociétés minières à financer des programmes de recherche et à replanter les surfaces exploitées. Et de fait, les compagnies minières ==jouent très bien le jeu==.
+
+Comme ==il serait bien naïf== de penser que leurs dirigeants soient tout à coup ==devenus philanthropes==, il faut chercher la raison de cet intérêt ailleurs. Il se trouve qu’un scientifique, Anthony Van der Hent, ==a prouvé== que des « super-plantes » avaient la faculté d’extraire du sol ==des métaux économiquement exploitables==.
+
+C’est donc la possibilité d’allier la régénération de sites industriels à des assurances de gains financiers supplémentaires ==qui motive tant les industriels==.
+
+D’après Fruits et abeilles
 
 **Question 37.** Sur quel point porte le scepticisme du journaliste ?
 
@@ -239,7 +253,7 @@ Adapted from *Fruits et abeilles*
 
 **C.** The verb introducing the scientist’s result is *a prouvé*, “has proved”. The journalist uses that result as evidence for the argument rather than calling it into question.
 
-**D.** The companies are doing what the authorities require, but have their bosses suddenly become philanthropists? The journalist thinks you’d be naïve to believe that. **The doubt concerns why the companies are so willing to help: a chance to make money explains their enthusiasm better than newfound concern for the environment.**
+**D.** *Il serait bien naïf* warns us not to take the companies’ good intentions at face value. The metals are *économiquement exploitables*, worth recovering for profit. **The journalist doubts that concern for the environment is the real motive.**
 
 </details>
 
@@ -268,10 +282,12 @@ Adapted from *Fruits et abeilles*
 
 ## Test 16 · Q36 — La place des introvertis au travail
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La place des introvertis au travail](../../../static/study/images/ce/37c031f8cf88d31a9530.webp)
+Imaginez un instant que ==nos espaces de travail== soient inadaptés à la moitié des salariés : vous trouveriez cela pour le moins troublant, voire inacceptable. C’est pourtant le cas pour les personnes introverties qui, selon des recherches, représentent entre un tiers et la moitié de la population mondiale.
+
+==Travail de groupe==, réseaux sociaux, « open space » : l’économie moderne ==exige d’interagir==, faisant de ==l’aisance en public== un avantage non négligeable dans le milieu professionnel. Les cultures d’entreprises qui mettent constamment en avant ==les échanges avec autrui== finissent par dévaloriser l’identité des introvertis dont les capacités ==ne sont pas suffisamment sollicitées==.
 
 **Question 36.** Que dénonce l’auteur de cet article ?
 
@@ -306,7 +322,7 @@ Group work, social networks, open-plan offices: the modern economy demands inter
 
 **C.** Social networks appear alongside group work and open offices because all three encourage interaction. Nothing suggests that introverts don’t know how to use the technology or need training.
 
-**D.** Think of a capable employee who works best alone. If work always takes place in groups or in a shared open room, that person may get few chances to show what they can do. **The writer criticizes a way of organizing work that makes constant interaction the norm and underuses introverts’ abilities.**
+**D.** *Travail de groupe* and the need to interact favour employees who are comfortable speaking in public. Introverts’ abilities *ne sont pas suffisamment sollicitées*, aren’t used enough. **The writer questions how workplaces organize work**, not the employees’ skills.
 
 </details>
 
@@ -336,10 +352,12 @@ Group work, social networks, open-plan offices: the modern economy demands inter
 
 ## Test 16 · Q35 — Le dôme de Jean Nouvel dans le paysage
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le dôme de Jean Nouvel dans le paysage](../../../static/study/images/ce/c6d410e5f2f2cb9741b8.webp)
+L’homme est de noir vêtu. Son crâne, nu, joue avec la lumière. Tout est dit, tout est là, dans ce jeu d’ombre et de clarté qui fait d’==un bâtisseur un poète==. Jean Nouvel façonne le mystère pour insuffler du vivant aux édifices au cœur de pierre et ==bâtit sans dénaturer==.
+
+Cet architecte éclairé n’érige rien, il convie cette émotion, suscite une apparition. Pour sa dernière création, l’œil découvre une ville-musée aux formes douces, un dôme qui semble né des mains d’==une dentellière==. Le dôme repose sur quatre piliers pour ==gagner en légèreté== et ==s’allier au paysage==, ==trait d’union avec les nuages==.
 
 **Question 35.** Quelle particularité de Jean Nouvel est mise en avant dans cet article ?
 
@@ -403,10 +421,12 @@ This enlightened architect puts up no mere structures. He invites us to feel tha
 
 ## Test 16 · Q34 — Ce que le cerveau des bébés révèle
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce que le cerveau des bébés révèle](../../../static/study/images/ce/755e5ad62f21438988dc.webp)
+De plus en plus de scientifiques s’intéressent au fonctionnement du cerveau des tout-petits. En effet, comprendre le développement normal du cerveau permettra d’aider les bébés touchés par des troubles. Au-delà, ==l’ambition est de découvrir== les racines de l’intelligence humaine : pourquoi l’homme, à la différence des autres espèces animales, peut parler, compter et même envoyer des fusées dans l’espace.
+
+==Pendant longtemps==, ces capacités uniques ont été ==attribuées à la taille== de notre encéphale. Une idée finalement ==battue en brèche== : le cerveau du bébé est ==bien moins gros== que le nôtre ou que celui de nombreux animaux. ==Et pourtant==, les tout-petits apprennent beaucoup de choses, ==bien plus vite== et bien plus facilement que n’importe quel animal ou même que les adultes.
 
 **Question 34.** Qu’apprend-on sur le cerveau humain ?
 
@@ -441,7 +461,7 @@ For a long time, these unique abilities were attributed to the size of our brain
 
 **C.** The comparison is between babies and other learners. To show a slowdown, the article would have to compare rates of brain development at different ages. It gives no such figures for the first few months.
 
-**D.** Scientists want to discover why humans can do things like speak and count. The old explanation, brain size, can’t account for how quickly a baby learns. **What makes those human abilities possible is still an open question.** That’s the sense in which the brain remains mysterious.
+**D.** The old explanation linked intelligence to brain size, but it’s *battue en brèche*, undermined. A baby’s smaller brain still lets it learn remarkably quickly. **Scientists have yet to explain fully how the brain produces these abilities.**
 
 </details>
 
@@ -468,10 +488,14 @@ For a long time, these unique abilities were attributed to the size of our brain
 
 ## Test 16 · Q33 — Laisser de la place à l’imagination des enfants
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Laisser de la place à l’imagination des enfants](../../../static/study/images/ce/70d0c14672a9a79ce684.webp)
+Il est important d’alimenter l’imagination des enfants. Dans cette perspective, ==les matériaux les moins finis== sont plus intéressants que les jouets sophistiqués, car ils laissent à l’enfant ==l’espace nécessaire pour tenter de les transformer== et pour ==développer ses capacités créatives==.
+
+Il importe également de tenir compte du caractère de chaque enfant. Certains sont entreprenants, d’autres plus contemplatifs. Cela ne signifie pas qu’ils ont un monde intérieur moins riche, mais que leur créativité s’exprime davantage dans la rêverie que dans l’action.
+
+Alimenter l’imagination des enfants, c’est leur ménager ==des moments d’ennui== où ils auront à ==se remplir de leur inspiration==.
 
 **Question 33.** Selon cet article, que faut-il faire pour stimuler l’imagination des enfants ?
 
@@ -504,7 +528,7 @@ Feeding children’s imaginations means making time for moments of boredom when 
 
 **A.** Some children are *contemplatifs* already. The writer wants adults to recognize that a quiet child may be imagining a great deal, not to train every child to observe more closely.
 
-**B.** With a plain box, a child can decide whether it’s a boat, a house or something else entirely. A stretch of empty time offers the same freedom. **In both examples, the adult leaves room for the child to come up with the idea.** Even daydreaming can be a way of doing that.
+**B.** *Les matériaux les moins finis* are materials that haven’t already been turned into a finished toy. Children get to decide what to make. *Des moments d’ennui* give them the same freedom with their time. **They can invent their own activities.**
 
 **C.** The author values materials children can transform for themselves. A game’s being educational tells us nothing about how much freedom it gives them to do that.
 
@@ -537,10 +561,16 @@ Feeding children’s imaginations means making time for moments of boredom when 
 
 ## Test 16 · Q32 — La souffrance familiale sur la scène de Joël Pommerat
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La souffrance familiale sur la scène de Joël Pommerat](../../../static/study/images/ce/5fbcb10b19f8c2806816.webp)
+Théâtre
+
+Joël Pommerat nous offre un très court spectacle dont à la fois la pureté formelle et le sens nous ont conquis. Le matériau en est constitué par ==une série de rencontres==, auxquelles lui-même et son équipe assistèrent, entre des travailleurs sociaux et des femmes d’origine simple, vivant en cité, et en proie à des problèmes familiaux.
+
+==De ces confidences== relatives aux tensions qu’elles connaissent avec leurs enfants, Pommerat a tiré ==une suite de brèves séquences== qui composent une tragédie intense de la souffrance familiale, et particulièrement de ==la souffrance de la femme==.
+
+Son regard sur la détresse humaine est d’une bienveillance et d’une tendresse infinies. Il ne nous livre aucun message moral et ==à peine un message social== : ==il fait simplement appel à notre sensibilité==.
 
 **Question 32.** Dans quel objectif Joël Pommerat a-t-il créé son spectacle ?
 
@@ -579,7 +609,7 @@ He looks on human distress with infinite kindness and tenderness. He gives us no
 
 **C.** The women live on housing estates, but the reviewer says there’s *à peine un message social*. Making a sweeping case about the condition of all women there would be a strong social message.
 
-**D.** The phrase *dans leurs enfants* is awkward in the original and seems to refer to tensions involving the children. The end of the sentence is much clearer about the focus: *particulièrement de la souffrance de la femme*. The play centres on the women’s pain rather than reporting on children’s problems.
+**D.** The children come up in the women’s accounts of family tensions. The play focuses on *la souffrance de la femme*, the pain the women experience, rather than reporting on the children’s difficulties.
 
 </details>
 
@@ -609,10 +639,14 @@ He looks on human distress with infinite kindness and tenderness. He gives us no
 
 ## Test 16 · Q31 — Une pause pour dormir au travail ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une pause pour dormir au travail ?](../../../static/study/images/ce/7e3dab70117c3ccd1a80.webp)
+Les chutes d’attention et le relâchement musculaire signalent un besoin des plus naturels : dormir. Interrompre sa journée pour ==ce moment réparateur==, c’est compenser les nuits trop courtes et éviter que ce manque de sommeil ne grignote la santé physique et mentale.
+
+Mais pourquoi ce remède ancestral est-il à ce point sous-estimé ? En fait, la sieste n’est ==pas tant incomprise que redoutée==. En effet, travailler exige de répondre à des impératifs extérieurs parfois au détriment des besoins intérieurs ou physiologiques et faire la sieste devient ==une transgression==.
+
+Rituel de l’été, le petit somme ==reste inacceptable au travail== où le maître mot est ==la productivité et pourtant==, en aidant à rétablir l’équilibre physique, ne pourrait-il pas ==y contribuer== ?
 
 **Question 31.** Que suggère l’auteur au sujet de la sieste ?
 
@@ -676,10 +710,14 @@ A summer ritual, a short nap is still unacceptable at work, where productivity i
 
 ## Test 16 · Q30 — Les épaves à la merci des chasseurs de trésors
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les épaves à la merci des chasseurs de trésors](../../../static/study/images/ce/d8174cb0742523a38301.webp)
+Nouvelle arrestation de pilleurs
+
+Après l’arrestation de pilleurs en France, l’UNESCO lance un cri d’alarme pour la protection ==du patrimoine sous-marin==. Au total, selon l’UNESCO, ce serait ==plus de trois millions d’épaves== non explorées qui seraient menacées par les exactions des chasseurs de trésors.
+
+Le patrimoine subaquatique est ==de plus en plus menacé du fait des progrès techniques== qui permettent aux chasseurs de trésors ==de sortir des objets== protégés depuis des siècles par les eaux.
 
 **Question 30.** Que dit ce texte ?
 
@@ -712,7 +750,7 @@ Underwater heritage is increasingly under threat because advances in technology 
 
 **A.** *Sous-marin* tells us where the heritage lies. The examples tell us what it consists of: wrecks and the objects they contain. UNESCO’s warning here concerns historical remains, not animals.
 
-**B.** For centuries, being underwater kept these objects out of reach. Technical advances now let treasure hunters bring them up. **The equipment makes looting easier by removing the very obstacle that used to protect the objects.**
+**B.** *Du fait des progrès techniques* means “because of advances in technology.” Equipment now lets people bring objects up from wrecks that were once out of reach. **Technology has made it easier to loot underwater sites.**
 
 **C.** More than three million is an estimate of the number of wrecks at risk. *De plus en plus* describes the growing threat to them. Neither expression counts thieves or compares their numbers over time.
 
@@ -744,10 +782,12 @@ Underwater heritage is increasingly under threat because advances in technology 
 
 ## Test 16 · Q29 — Ce que cache la caméra cachée
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce que cache la caméra cachée](../../../static/study/images/ce/3636936aba77040897eb.webp)
+Durant les investigations journalistiques, le recours à la caméra cachée est de plus en plus fréquent. Mais souvent, son utilisation n’est aussi qu’==un cache-misère==, un moyen de ==compenser l’absence d’informations== dans les reportages, de remplir le vide par ==des scènes un peu spectaculaires==. C’est une manière pour certains aussi de ==faire des économies==.
+
+Par ailleurs, cette pratique pose ==une autre question== : celle du statut de la personne filmée ==à son insu==. La filmer en caméra cachée, n’est-ce pas supposer qu’elle a quelque chose à se reprocher avant d’avoir commencé à parler ?
 
 **Question 29.** D’après ce texte, pourquoi les journalistes utilisent-ils des caméras cachées ?
 
@@ -811,10 +851,14 @@ This practice raises another question as well: where does it leave the person be
 
 ## Test 16 · Q28 — Le changement d’heure et la santé
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le changement d’heure et la santé](../../../static/study/images/ce/6638b859716c8aeece1d.webp)
+Dans la nuit de samedi à dimanche, il faudra retarder ses montres : à 3 heures, il sera en fait 2 heures. Ce changement est conçu pour économiser de l’énergie en profitant des périodes de jour plus longues l’été.
+
+Selon un sondage, les Français seraient majoritairement contre cette pratique. Ils mettent en avant un impact négatif sur « le sommeil, l’alimentation ou l’humeur ».
+
+Cependant, un rapport du Sénat de l’année dernière assurait que ==le monde médical restait partagé== sur l’existence de troubles imputables à l’heure d’été, mais que de nombreux pharmaciens faisaient état d’==une augmentation de leurs ventes de médicaments au moment du changement d’heure==, encore qu’==aucune étude scientifique ne puisse l’attribuer à ce seul facteur==.
 
 **Question 28.** Qu’apprend-on sur le passage à l’heure d’hiver ?
 
@@ -845,7 +889,7 @@ However, a Senate report last year stated that the medical community remained di
 
 **Answer: A**
 
-**A.** People in the poll report problems, but medical opinion is divided. Pharmacists know *when* sales rose. They can’t tell from sales alone *why* they rose. **Without being able to isolate the effect of the clock change, it’s hard to say how much it affects health.** The report discusses summer time and clock changes generally, without establishing a separate effect for the switch in winter.
+**A.** Pharmacists saw sales rise *au moment du changement d’heure*, around the time the clocks changed. That tells us when sales rose, not why. No study could attribute the increase *à ce seul facteur*, to that factor alone. **It’s hard to tell how much the clock change itself affects health.**
 
 **B.** The pharmacists report selling more medicine. That’s quite different from saying the time change makes taking medicine possible. Even a claim that it caused the extra sales would go beyond the evidence.
 
@@ -880,10 +924,12 @@ However, a Senate report last year stated that the medical community remained di
 
 ## Test 16 · Q27 — Les missions de « Travailler à l’étranger »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les missions de « Travailler à l’étranger »](../../../static/study/images/ce/319ee578c1603f4ba22a.webp)
+==Faire du bénévolat== à l’étranger est souvent sujet à controverse : missions peu claires ou non conformes à des principes éthiques, prix exorbitants, flou artistique et manque de transparence concernant la destination de l’argent récolté… ==Certaines agences== spécialisées dans le domaine profitent de la tendance du tourisme solidaire pour s’enrichir !
+
+==D’autres, au contraire==, affichent clairement leurs exigences et leurs engagements. ==C’est le cas de== « Travailler à l’étranger », basé au Royaume-Uni et qui envoie ==des voyageurs volontaires== à travers le monde depuis 1997. Ils s’assurent ==du suivi des stagiaires==, visitent toutes les structures et créent de vrais liens avec leurs partenaires.
 
 **Question 27.** Quel est l’objectif de l’agence « Travailler à l’étranger » ?
 
@@ -948,10 +994,14 @@ Others, by contrast, clearly state what they require and what they commit to doi
 
 ## Test 16 · Q26 — Une voiture dans son smartphone ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une voiture dans son smartphone ?](../../../static/study/images/ce/889776a6ad08adb7697e.webp)
+Ma conviction est que l’économie collaborative, ==l’économie du partage==, ==s’installe durablement==. Elle repose sur la mise en réseau grâce au numérique et sur la quête de valeurs morales et culturelles. La crise économique en est un accélérateur, car ces pratiques permettent de consommer mieux pour moins cher ou de générer des revenus complémentaires.
+
+L’usage de ces services ==augmente à grande vitesse==. Ainsi, 80 % des 18-25 ans préféreraient vivre sans voiture que sans smartphone. Car la voiture, aujourd’hui, est dans le smartphone ==via le covoiturage==, l’autopartage, la location entre particuliers !
+
+==L’accès à un bien== devient plus pratique que ==sa possession==. La question de demain sera : « Serez-vous assez intelligent pour ne pas posséder ? »
 
 **Question 26.** Que constate Benjamin Tincq ?
 
@@ -1018,10 +1068,16 @@ Having access to something is becoming more convenient than owning it. Tomorrow�
 
 ## Test 16 · Q25 — Une école hôtelière nationale au Brésil
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une école hôtelière nationale au Brésil](../../../static/study/images/ce/d749d8b62229635d1b33.webp)
+→ ==COMMUNIQUÉ DE PRESSE==
+
+Avec l’appui technique et financier du gouvernement français, le ministère du Tourisme brésilien va doter le pays d’==une école de référence== en matière de ==formation hôtelière et touristique== : l’École hôtelière nationale.
+
+Le projet, financé pour une durée de 5 ans, implique la construction, l’équipement et l’appui au développement des activités de formation de l’école. Cette dernière pourra accueillir, ==à terme==, ==500 étudiants== aux niveaux techniciens de base et d’encadrement et développera de la ==formation continue== à l’attention ==des actifs du secteur==.
+
+L’inauguration est prévue pour la fin de cette année.
 
 **Question 25.** Quel est l’objectif de ce projet ?
 
@@ -1089,10 +1145,14 @@ The opening is scheduled for the end of this year.
 
 ## Test 16 · Q24 — Du panneau d’affichage au covoiturage en ligne
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Du panneau d’affichage au covoiturage en ligne](../../../static/study/images/ce/c7eeba21bdad3b917393.webp)
+On réserve trop facilement le covoiturage aux étudiants sans un sou. ==Les clichés sont tenaces==.
+
+==Pourtant==, le temps de la petite annonce papier accrochée près de la machine à café est ==bel et bien terminé==. Les nouveaux moyens de communication ont changé les choses.
+
+L’organisation d’un trajet entre plusieurs personnes qui se rendent dans la même direction est devenue si simple et si efficace ==avec les sites spécialisés== que le covoiturage est en train d’==élargir son public== et de gagner son statut de mode de transport ==à part entière==.
 
 **Question 24.** Quel développement connaît le covoiturage ?
 
@@ -1156,10 +1216,14 @@ Specialist websites have made it so easy and efficient for several people headin
 
 ## Test 16 · Q23 — Les élèves de moins de seize ans en entreprise
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Les élèves de moins de seize ans en entreprise](../../../static/study/images/ce/d016432ab08aa802f924.webp)
+Nous vous rappelons que ==la présence d’élèves de moins de seize ans en milieu professionnel est autorisée==, ==dès lors qu’ils restent sous l’autorité de l’établissement== d’enseignement scolaire ou de l’école.
+
+Tous les stages ou les périodes de formation en milieu professionnel ne peuvent s’adresser qu’à des élèves qui suivent ==un enseignement alterné ou un enseignement professionnel==.
+
+Les stages ne peuvent être proposés qu’à des élèves ==âgés de quatorze ans au moins==, comme le précise l’article 8 du décret n° 96-465 du 29 mai 1996 relatif à l’organisation de la formation au collège.
 
 **Question 23.** Quel est l’objectif de cet article adressé aux enseignants ?
 
@@ -1190,7 +1254,7 @@ Placements may only be offered to pupils aged at least fourteen, as specified in
 
 **Answer: A**
 
-**A.** The text says when pupils may be in a workplace, which programmes qualify and how old a pupil must be for a placement. **These are the conditions a teacher must check before arranging a placement.**
+**A.** Pupils can go into a workplace *dès lors qu’ils restent sous l’autorité de l’établissement*, provided they remain under the school’s supervision. For placements, they must also be on a qualifying course and be at least 14. **These are the conditions teachers need to check before arranging a placement.**
 
 **B.** *Le déroulement* would be what happens during a placement, such as the tasks and their order. The text stops at who can take part.
 
@@ -1223,10 +1287,16 @@ Placements may only be offered to pupils aged at least fourteen, as specified in
 
 ## Test 16 · Q22 — Ce que l’on veut savoir de son assiette
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ce que l’on veut savoir de son assiette](../../../static/study/images/ce/b0ca93f7096f47a9a3dc.webp)
+Les consommateurs du passé acceptaient de manger de la viande en se souvenant que derrière il y avait un animal.
+
+Aujourd’hui, on achète du poisson, mais on ne veut pas voir ==les yeux et les arêtes==.
+
+On veut ==un bifteck anonyme==. Si l’on nous dit que derrière le steak il y avait une génisse de 18 mois, ==ça nous coupe l’appétit==.
+
+Il s’agit de la consommation d’une viande qui n’a plus aucune référence à l’animal. En fait, ==on ne veut pas savoir== ce que l’on mange, ==bien qu’en même temps==, on veuille ==être sûr== de ce que l’on mange.
 
 **Question 22.** Quel est le paradoxe évoqué à propos des consommateurs ?
 
@@ -1290,10 +1360,11 @@ This is about eating meat that bears no remaining reference to the animal. In fa
 
 ## Test 16 · Q21 — Des animaux marins pour les vacances de Pâques
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Des animaux marins pour les vacances de Pâques](../../../static/study/images/ce/a3a82f30a6dd5d080927.webp)
+Envie de ==faire le clown== ?
+Pendant les vacances de Pâques, l’équipe d’animateurs du centre de loisirs ==dessinera chaque jour sur les joues des enfants== des animaux marins : hippocampes, phoques, manchots, ==poissons-clowns==...
 
 **Question 21.** Quelle activité proposera-t-on aux enfants pendant les vacances de Pâques ?
 
@@ -1352,10 +1423,14 @@ During the Easter holidays, the activity-centre staff will paint sea animals on 
 
 ## Test 16 · Q20 — Une annonce à l’origine de Dora Bruder
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une annonce à l’origine de Dora Bruder](../../../static/study/images/ce/9fe4048c67923fdb8e00.webp)
+Dora Bruder, publié en 1997, est considéré comme l’un des meilleurs romans de Patrick Modiano. L’écrivain aime fouiller l’histoire de la capitale et fréquente de nombreuses bibliothèques. Un jour, ==il tombe sur une annonce== parue le 31 décembre 1941 ==dans Paris-soir== :
+
+« ==On recherche une jeune fille==, Dora Bruder, 15 ans, 1 m 55, visage ovale, yeux gris marron, manteau sport gris. Adresser toute indication à M. et Mme Bruder, 41, boulevard Ornano, Paris. »
+
+==Modiano va alors== s’attacher à lever le mystère de cette disparition en entraînant le lecteur dans les rues du 18e arrondissement.
 
 **Question 20.** Que fait le journaliste dans cet extrait ?
 
@@ -1416,10 +1491,16 @@ Modiano then sets out to solve the mystery of her disappearance, taking the read
 
 ## Test 16 · Q19 — Écrire pour être lu dès le primaire
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Écrire pour être lu dès le primaire](../../../static/study/images/ce/58b400a19d120d7d849a.webp)
+PÉDAGOGIE
+
+Twitter dès l’école primaire, pour donner le goût d’écrire, de lire et de l’orthographe. Un instituteur raconte :
+
+« J’utilise Twitter dans ma classe depuis un an. Les productions d’élèves sont de plus en plus intéressantes. Grâce à Twitter, je peux approfondir les notions ==de façon concrète==.
+
+Les activités scolaires paraissent artificielles, hors contexte voire ==dénuées de sens==. Pourquoi essayer de maîtriser l’écriture ? Les enfants n’y songent même pas car leurs travaux sont ==cantonnés à des cahiers==, eux-mêmes enfermés dans des casiers ou des cartables. Ils n’ont pas l’occasion de ==partager leurs productions==, de les confronter, d’==argumenter leurs choix==. »
 
 **Question 19.** D’après cet article, qu’apporte l’utilisation de Twitter aux élèves ?
 
@@ -1484,10 +1565,14 @@ School activities seem artificial, out of context and even meaningless. Why try 
 
 ## Test 16 · Q18 — Le sport après les cours et le regard des autres
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le sport après les cours et le regard des autres](../../../static/study/images/ce/1410ca5bf7e8cf598981.webp)
+Le sport arrive largement en tête des nombreuses activités extrascolaires proposées aux 12-16 ans.
+
+Les parents se font ==une obligation sociale== d’inscrire leurs enfants à ces activités et de ==montrer aux autres== qu’ils sont de « ==bons parents== » qui veillent à l’épanouissement global de leurs enfants.
+
+==Ils leur permettent ainsi== de se divertir, de se dépenser, et de s’initier à un sport individuel ou collectif. C’est également l’occasion pour les enfants de découvrir et d’accepter ==leurs propres limites==.
 
 **Question 18.** Qu’est-ce qui incite les parents à inscrire leurs enfants à des activités sportives ?
 
@@ -1551,10 +1636,14 @@ In doing so, they give their children a chance to have fun, burn off energy and 
 
 ## Test 16 · Q17 — Une carte cadeau de 50 euros
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Une carte cadeau de 50 euros](../../../static/study/images/ce/9990a2a8d5f8a33ae52c.webp)
+Félicitations !
+
+==Vous avez gagné== une carte cadeau de 50 €. ==Vous pouvez l’utiliser pour acheter== tous nos produits de beauté.
+
+==Attention==, ==vous ne pouvez pas== l’échanger contre de l’argent ou ==la donner== à une autre personne. ==Si vous la perdez==, vous n’êtes pas remboursé.
 
 **Question 17.** Qu’est-ce qu’on peut faire avec cette carte cadeau ?
 
@@ -1616,10 +1705,12 @@ Please note that you can’t exchange it for cash or give it to someone else. If
 
 ## Test 16 · Q16 — Les tickets en carton et la carte magnétique
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Les tickets en carton et la carte magnétique](../../../static/study/images/ce/7158285101ae3dc59aa3.webp)
+==Les titres de transport== (ticket, carte, etc.) ==en carton seront bientôt remplacés== par ==une carte magnétique==.
+
+Les voyageurs ==la paieront== 2 euros et ==la rechargeront== aux guichets et aux machines automatiques des gares. La carte ==sera valable== dans le métro, les bus et les tramways.
 
 **Question 16.** Qu’est-ce qu’on apprend sur les titres de transport ?
 
@@ -1681,10 +1772,14 @@ Passengers will pay €2 for it and top it up at ticket counters and machines in
 
 ## Test 16 · Q15 — Les courts séjours et les métiers du tourisme
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les courts séjours et les métiers du tourisme](../../../static/study/images/ce/21ce37cafca23c6b1456.webp)
+Les Français partent ==moins longtemps==, mais ==plus souvent== en vacances qu’il y a 20 ans.
+
+Avec la réduction du temps de travail, qui est aujourd’hui de trente-cinq heures par semaine, les Français ont des week-ends plus longs. Ils peuvent multiplier les courts séjours et cela, ==tout au long de l’année==.
+
+Ainsi, l’activité ==n’est plus limitée== aux saisons d’hiver et d’été : pour les professions du tourisme comme, par exemple, les animateurs de clubs de vacances, il y a maintenant ==du travail de janvier à décembre==.
 
 **Question 15.** Qu’apprend-on sur les métiers du tourisme en France ?
 
@@ -1747,10 +1842,10 @@ As a result, business is no longer confined to the winter and summer seasons. Fo
 
 ## Test 16 · Q14 — La banque écologique de José
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La banque écologique de José](../../../static/study/images/ce/952db3e4b00b9c70ae58.webp)
+Un projet surprenant : José, 13 ans, a gagné le Prix du Climat l’an dernier. Il a imaginé une banque écologique dans son pays. Si chaque mois, un enfant ==ramasse== une certaine quantité de ==déchets== (==plastique, carton==...), on lui donne une monnaie qu’il peut ==échanger contre== de l’==argent réel==.
 
 **Question 14.** De quoi parle cet article ?
 
@@ -1806,10 +1901,20 @@ A surprising project: José, 13, won the Climate Prize last year. He came up wit
 
 ## Test 16 · Q13 — La candidature de Sélim Néri
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![La candidature de Sélim Néri](../../../static/study/images/ce/410c17eeac38ff8d0225.webp)
+Monsieur,
+
+==Titulaire d’une licence== en informatique de l’université d’Alger, ==je souhaiterais poursuivre== un cursus à Paris XII dans le cadre d’==un master 1== d’informatique.
+
+==Intégrer votre université== devrait me permettre d’atteindre le niveau d’expertise que je souhaite acquérir dans un métier qui est pour moi une vraie passion.
+
+Vous trouverez, ci-joint, ==mon dossier de candidature== complet.
+
+En espérant que ma candidature saura retenir votre attention, je vous prie de croire, Monsieur, à l’expression de mes salutations distinguées.
+
+Sélim Néri
 
 **Question 13.** Qui est Sélim Néri ?
 
@@ -1880,10 +1985,14 @@ Sélim Néri
 
 ## Test 16 · Q12 — Le plaisir du ski lent
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le plaisir du ski lent](../../../static/study/images/ce/f432132ff235a00f9f72.webp)
+Le « ski lent » privilégie le plaisir.
+
+Le plaisir du ski, ce n’est ==plus seulement la vitesse== et la performance. Certains skieurs cherchent avant tout à ==prendre leur temps==, à vivre ==une nouvelle expérience== : le ski lent répond à ces souhaits.
+
+Ainsi, des stations proposent des ==zones tranquilles==, où la vitesse est interdite. On descend ==sans se presser==, on soigne son style, ==sans nécessairement être débutant==. Une discipline qui séduit et qui demande peu d’entraînement.
 
 **Question 12.** Que propose-t-on aux skieurs dans cet article ?
 
@@ -1947,10 +2056,15 @@ Some resorts now offer quiet areas where speeding is forbidden. You ski down wit
 
 ## Test 16 · Q11 — Un centre pour les 7–17 ans
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Un centre pour les 7–17 ans](../../../static/study/images/ce/d7d1b1e6865d97a50f79.webp)
+VOS ENFANTS AIMENT ==MARCHER, COURIR OU NAGER== ?
+==NOTRE CENTRE D’ÉTÉ POUR LES 7-17 ANS== EST FAIT POUR EUX !
+
+Tarifs ==à la journée==, à la semaine ou au mois. ==Prix réduits== pour ==les habitants de Paris==.
+
+Allez sur notre site Soleilpourtous.fr pour plus d’informations.
 
 **Question 11.** Qu’est-ce que cette annonce propose ?
 
@@ -2015,10 +2129,10 @@ Visit our website Soleilpourtous.fr for more information.
 
 ## Test 16 · Q10 — Imaginer la ville de demain à Saint-Brieuc
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Imaginer la ville de demain à Saint-Brieuc](../../../static/study/images/ce/4087e810002307e25b35.webp)
+La commune de Saint-Brieuc participe au concours Europan sur le thème « De la gare à la mer ». De jeunes architectes ont imaginé ==la ville de demain==, avec ==de nouveaux espaces publics==, ==un meilleur partage de l’espace entre piétons, vélos et véhicules==. Les gagnants présenteront leur projet ==aux habitants== qui choisiront le plus intéressant.
 
 **Question 10.** Quel est le but du concours Europan ?
 
@@ -2077,10 +2191,16 @@ The town of Saint-Brieuc is taking part in the Europan competition on the theme 
 
 ## Test 16 · Q9 — Portes ouvertes au Studio Céline
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Portes ouvertes au Studio Céline](../../../static/study/images/ce/384f2d4f45454c92e82c.webp)
+Studio Céline
+
+L’école de danse « Studio Céline » ==ouvre ses portes au public== le 16 septembre.
+
+C’est ==GRATUIT== : ==venez essayer nos cours toute la journée==.
+
+Au programme : ==salsa==, ==tango==, danse moderne et un goûter (boissons et gâteaux) !
 
 **Question 9.** Qu’est-ce que cette école de danse propose ?
 
@@ -2146,10 +2266,16 @@ On the programme: salsa, tango, modern dance and an afternoon snack with drinks 
 
 ## Test 16 · Q8 — Un courriel pour Madame Chanmont
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Un courriel pour Madame Chanmont](../../../static/study/images/ce/d67246f55f0e3f29a485.webp)
+Madame Chanmont,
+
+==Vous avez participé== à notre concours et ==vous avez gagné== un séjour d’une semaine ==tout compris== (transport, hébergement, restauration) pour deux personnes en Italie !
+
+==Prenez contact par courriel== avec notre ==service clientèle== pour avoir toutes les informations.
+
+Le service commercial.
 
 **Question 8.** Que doit faire madame Chanmont ?
 
@@ -2215,10 +2341,15 @@ The sales department
 
 ## Test 16 · Q7 — En route pour l’anniversaire de Raphael
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![En route pour l’anniversaire de Raphael](../../../static/study/images/ce/c61cd29fecf8f6bddaf6.webp)
+Adèle,
+
+N’oublie pas l’anniversaire de Raphael ! ==On pourrait partir vers 19 h== et ==aller ensemble chez lui== : ==où est-ce qu’on se retrouve== ? ==Si tu ne peux pas venir== finalement, appelle-moi !
+
+Bonne journée,
+Camille
 
 **Question 7.** Pourquoi est-ce que Camille écrit ce message ?
 
@@ -2282,10 +2413,20 @@ Camille
 
 ## Test 16 · Q6 — Un service à rendre à Cannelle
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un service à rendre à Cannelle](../../../static/study/images/ce/b94b3318a0a178ee5435.webp)
+De : cannelle@lilo.com
+
+À : Elke@mail.com
+
+Salut Elke,
+
+C’est bientôt la fête de nos 20 ans de mariage ! Beaucoup d’invités viendront ==avec leurs enfants==. Comme ==tu adores les petits==, ==pourrais-tu t’occuper d’eux en journée== ? ==Quand ils seront couchés==, nous pourrons danser tous ensemble !
+
+Merci, bisous.
+
+Cannelle
 
 **Question 6.** Que demande Cannelle à son amie ?
 
@@ -2353,10 +2494,18 @@ Cannelle
 
 ## Test 16 · Q5 — La facture de la Résidence Bellevue
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="ticket">
 <summary>Document et question</summary>
 
-![La facture de la Résidence Bellevue](../../../static/study/images/ce/e3cfc859d0527a843162.webp)
+Résidence Bellevue
+Rue de l’Océan 25013 Mer Sur l’Isle
+
+==Facture== N°13
+Entreprise Jolifleur Bruxelles
+
+Désignation — Quantité — Prix
+==Nuit + petit-déj — 3 — 250,00 euros==
+Parking sécurisé — gratuit
 
 **Question 5.** Que doit payer l’entreprise Jolifleur ?
 
@@ -2424,10 +2573,17 @@ Secure parking — free of charge
 
 ## Test 16 · Q4 — Les projets de Driss et Camille
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Les projets de Driss et Camille](../../../static/study/images/ce/340b8a209c385ff7531d.webp)
+Camille,
+
+==Je ne peux pas== te retrouver au concert ==ce soir==, désolé. Mes enfants sont malades et ==je dois rester== avec eux.
+
+==Viens déjeuner à la maison dimanche==. Je pars bientôt en voyage, j’aimerais te voir ==avant mon départ==.
+
+Bises,
+Driss
 
 **Question 4.** Qu’est-ce que Driss propose à son ami ?
 
@@ -2493,10 +2649,14 @@ Driss
 
 ## Test 16 · Q3 — Un coup de main aux Restos du Cœur
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Un coup de main aux Restos du Cœur](../../../static/study/images/ce/0ae5ed88aa41a018a322.webp)
+VOUS AUSSI, VOUS SOUHAITEZ ==DONNER DE VOTRE TEMPS== À DES HOMMES ET DES FEMMES ==DANS LE BESOIN== ?
+
+L’association « Les Restos du Cœur » de Nice vous propose de ==participer à la préparation des déjeuners== du lundi au samedi, ==le matin==.
+
+Appelez-nous au 08 44 25 68 79 87
 
 **Question 3.** Qu’est-ce que cette annonce propose ?
 
@@ -2560,10 +2720,12 @@ Call us on 08 44 25 68 79 87.
 
 ## Test 16 · Q2 — Le budget d’Hamza à l’université
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Le budget d’Hamza à l’université](../../../static/study/images/ce/f44fb6f1c4f188e5f36f.webp)
+Logement, études ou téléphone portable, ==tout coûte cher== pour les jeunes à l’université. ==Alors 80 % des parents aident leurs enfants==.
+
+==Le père d’Hamza==, 18 ans, calcule combien ça lui coûtera : environ ==8 % de son salaire==.
 
 **Question 2.** Qu’est-ce que cet article dit sur les jeunes ?
 
@@ -2624,10 +2786,14 @@ The father of 18-year-old Hamza works out what it will cost him: about 8% of his
 
 ## Test 16 · Q1 — Le 15 décembre à l’École des sciences et techniques
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Le 15 décembre à l’École des sciences et techniques](../../../static/study/images/ce/9a9972acc8a4df41c6e5.webp)
+==L’Association des étudiants== de l’École des sciences et techniques
+==VOUS INVITE== À ==LA SOIRÉE DE FIN D’ANNÉE==.
+
+Samedi 15 décembre ==à partir de== 20 h.
+==VENEZ NOMBREUX== !
 
 **Question 1.** Qu’est-ce que les étudiants organisent ?
 

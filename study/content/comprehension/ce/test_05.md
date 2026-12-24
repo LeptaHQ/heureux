@@ -23,7 +23,7 @@ In Q27, mark where the reviewer’s first impression gives way to a warmer one. 
 | 34 · Democracy over time | *au gré des siècles*, *aujourd’hui*, *de nouveaux défis* | Which words take you from the past into the present? Does the writer give a single moment when the process was complete? |
 | 33 · Iceland’s EU application | *peu disposée*, *toutefois*, *l’effondrement*, *stabiliser son économie* | What changed Iceland’s mind at first? Separate the reason for applying from the later reason for withdrawing. |
 | 32 · At a morning film | *me comblaient*, *j’oubliais mes tourments*, *ceux d’autrui* | Replace *ceux* with the noun it stands for. While the narrator follows other people’s stories, what happens to her own worries? |
-| 31 · A radio team celebrates | *Des Airs*, *sur les ondes*, *à l’occasion de la 200°*, *samedi* | What could you count up to 200 on a radio show? Keep Saturday’s gathering separate from the date of the broadcast. |
+| 31 · A radio team celebrates | *Des Airs*, *sur les ondes*, *à l’occasion de la 200e*, *samedi* | What could you count up to 200 on a radio show? Keep Saturday’s gathering separate from the date of the broadcast. |
 | 30 · Automation and customers | *se heurte à*, *celle des consommateurs*, *une présence humaine* | What do customers find hard to give up? Use their point of view to explain why automation meets resistance. |
 | 29 · A parcel and a balance due | *ne couvre pas totalement*, *dès aujourd’hui*, *à réception* | Draw two arrows, one for the parcel and one for the €20. Which goes first, and why is money still due? |
 | 28 · A busy season for glove makers | *en renfort*, *il n’en existe pas*, *en interne*, *mis la clé sous la porte* | When orders peak, who is missing from the workshop? Why can’t the last training school help? |
@@ -59,10 +59,10 @@ In Q27, mark where the reviewer’s first impression gives way to a warmer one. 
 
 ## Test 5 · Q39 — Le numérique au service du professeur
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le numérique au service du professeur](../../../static/study/images/ce/fc38ddf18f480e6a9b67.webp)
+Les technologies de l’information et de la communication (TIC) ont révolutionné presque tous les aspects de la vie privée et professionnelle. Si les élèves ne sont pas capables de naviguer dans un environnement numérique complexe, ils ne pourront pas participer pleinement à la vie économique, sociale et culturelle du monde qui les entoure. Les systèmes d’éducation doivent fournir aux professionnels de l’éducation des environnements d’apprentissage. Ceux-ci permettront de développer les pédagogies du XXIe siècle et de doter les élèves des compétences dont ils auront besoin pour réussir dans le monde de demain. La technologie est le seul moyen d’==élargir au maximum l’accès à la connaissance== ; elle peut être utilisée au service des nouvelles pédagogies en plaçant les apprenants au cœur d’un ==apprentissage actif==.
 
 **Question 39.** Selon l'auteur, quel est l'intérêt pour le professeur d'utiliser les TIC ?
 
@@ -89,7 +89,7 @@ Information and communication technologies (ICT) have transformed almost every a
 
 **Answer: A**
 
-**A.** Broadening access to knowledge means **a teacher can draw on more material** when designing active learning experiences. A expresses this benefit from the teacher’s perspective.
+**A.** *Élargir au maximum l’accès à la connaissance* means opening up as many ways to find information as possible. For a teacher planning active lessons, **that means having a wider range of resources to draw on**.
 
 **B.** Active learning does not specify a social platform or a motivational technique.
 
@@ -120,10 +120,10 @@ Information and communication technologies (ICT) have transformed almost every a
 
 ## Test 5 · Q38 — Le mot « banquise »
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le mot « banquise »](../../../static/study/images/ce/0b2eac2616a547703aea.webp)
+Qu’est-ce que la « banquise » ? Un amas de glace flottante, un peu comme un glaçon géant. D’ailleurs, ce mot nous fait ==spontanément penser à un banc de glace==. On parle bien de banquette, alors pourquoi pas de banquise ? Hélas, ==l’origine du mot est tout autre==. En fait, on devrait plutôt dire « panquise », puisque le mot provient d’une vieille langue scandinave, ==le norrois==, dans laquelle un « ==pakkis== » est un bloc de glace. Le début du mot appartiendrait à la famille de « paquet » et le « -Is » final signifie « glace » dans de nombreuses langues du Nord. Alors bien sûr, c’est ==la proximité du mot français « banc » qui a prêté à confusion==.
 
 **Question 38.** Qu'apprend-on dans cet article ?
 
@@ -145,14 +145,14 @@ What is “banquise” (pack ice)? A mass of floating ice, rather like a giant i
 | --- | --- | --- |
 | A | « Banquise » est un bon exemple d'une traduction fidèle. | “Banquise” is a good example of a faithful translation. |
 | B | Il est facile d'attribuer une étymologie erronée à un mot. | It is easy to assign a word an incorrect origin. |
-| C | Il y ada des différences subtiles entre les dialectes nordiques. | There are subtle differences between Nordic dialects. |
+| C | Il y a des différences subtiles entre les dialectes nordiques. | There are subtle differences between Nordic dialects. |
 | D | Les linguistes déplorent les mutations du lexique scandinave. | Linguists deplore changes in Scandinavian vocabulary. |
 
 **Answer: B**
 
 **A.** The author traces the history of a borrowed word, not the accuracy of a translation.
 
-**B.** The writer first makes a connection with *banc* sound obvious, then traces the word to Norse instead. The reader experiences **how persuasive a false origin can be**.
+**B.** *Banquise* sounds like *banc de glace*, so it’s easy to assume the two are related. But *l’origine du mot est tout autre*: the word actually comes from the Norse *pakkis*. **A similarity in sound can lead us to the wrong conclusion about a word’s origin.**
 
 **C.** The ending for ice is cited as a feature several languages share, not a difference between dialects.
 
@@ -180,10 +180,10 @@ What is “banquise” (pack ice)? A mass of floating ice, rather like a giant i
 
 ## Test 5 · Q37 — La lettre d’Annie Ernaux
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La lettre d’Annie Ernaux](../../../static/study/images/ce/1a6634c525d821828ed8.webp)
+Dans leur nouvelle collection, les éditions Nil invitent des auteurs à se livrer à un exercice épistolaire intime en écrivant une lettre pour dire l’indicible. Le modèle est celui que Kafka rédigea à l’intention de son père et qu’il préféra ranger dans un tiroir tant l’accusation portée était peu amène. Avec L’Autre fille, missive adressée à sa sœur aînée, morte avant sa naissance, Annie Ernaux inaugure brillamment le concept, fidèle à son écriture tranchante et analytique. Rejetant le terme d’autofiction, l’écrivaine se dit fascinée par la réalité, partant à la recherche d’une vérité sur ==une mort== que ses parents lui ont ==toujours cachée==. En demandant à des auteurs de ==se libérer d’un vieux tourment==, la collection souhaite réhabiliter un genre littéraire oublié.
 
 **Question 37.** À quel résultat la participation à cette collection conduit-elle Annie Ernaux ?
 
@@ -212,7 +212,7 @@ In their new series, Nil publishers invite authors to undertake an intimate exer
 
 **A.** The publisher issues an invitation. Nothing suggests Ernaux had promised anyone a letter.
 
-**B.** The hidden death is the specific family history Ernaux confronts. Addressing her sister gives her a way to **work through the kind of persistent pain the series targets**.
+**B.** The death in the family was *toujours cachée*, always kept secret. Writing to her sister lets Ernaux confront that past. *Se libérer d’un vieux tourment* means **freeing herself from a pain she has carried for years**.
 
 **C.** Distress about a family secret is not necessarily guilt; Ernaux is seeking the facts, not forgiveness.
 
@@ -241,10 +241,10 @@ In their new series, Nil publishers invite authors to undertake an intimate exer
 
 ## Test 5 · Q36 — Un ancien élève raconte l’école
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un ancien élève raconte l’école](../../../static/study/images/ce/9a56ff239635c3b893d6.webp)
+Histoires d’école — Bernard Martin. Longtemps, l’auteur de ce livre fut un objet de stupeur pour sa famille : ==incapable d’apprendre l’alphabet==, détestant les majuscules, les noms propres et les listes de vocabulaire à retenir. « D’où venait mon ânerie ? », se demande-t-il dans cet ouvrage qui en réconfortera plus d’un. Car ce ==romancier== jubilatoire fut un mauvais élève, terrassé par l’école. Il fut aussi ==professeur de français==, histoire de contredire le destin. Ce récit est à la fois un manuel de pédagogie et un recueil de souvenirs. Un beau témoignage à offrir à tous ceux qui n’ont pas la science infuse. À tout le monde, donc.
 
 **Question 36.** Selon l'auteur de cette critique, en quoi ce livre est-il réjouissant ?
 
@@ -253,7 +253,7 @@ In their new series, Nil publishers invite authors to undertake an intimate exer
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-School Stories — Bernard Martin. For a long time, the author of this book astonished his family: he could not learn the alphabet and hated capital letters, proper nouns and vocabulary lists to memorize. “Where did my stupidity come from?” he asks in this book that will comfort many readers. For this delightful novelist was a poor pupil, crushed by school. He was also a French teacher, just to defy fate. This account is both a teaching manual and a collection of memories. A fine personal account to give to all those who [incomplete in French] innate knowledge. To everyone, then.
+School Stories — Bernard Martin. For a long time, the author of this book astonished his family: he could not learn the alphabet and hated capital letters, proper nouns and vocabulary lists to memorize. “Where did my stupidity come from?” he asks in this book that will comfort many readers. For this delightful novelist was a poor pupil, crushed by school. He was also a French teacher, just to defy fate. This account is both a teaching manual and a collection of memories. A fine personal account to give to anyone who wasn’t born knowing everything. To everyone, then.
 
 **Question 36.** According to the reviewer, what makes this book so delightful?
 
@@ -277,7 +277,7 @@ School Stories — Bernard Martin. For a long time, the author of this book asto
 
 **C.** The phrase *science infuse* concerns knowledge acquired without study, not a school science curriculum.
 
-**D.** Someone once defeated by the alphabet became both a novelist and a teacher of French. That reversal explains why **readers who struggled at school might find the book heartening**.
+**D.** A child once *incapable d’apprendre l’alphabet* grew up to be a *romancier* and a *professeur de français*. **The book traces the unlikely path from struggling at school to writing novels and teaching French.**
 
 </details>
 
@@ -301,10 +301,10 @@ School Stories — Bernard Martin. For a long time, the author of this book asto
 
 ## Test 5 · Q35 — Le journal de la veille
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le journal de la veille](../../../static/study/images/ce/ef810a15ec68f8995c67.webp)
+Il faut se rendre à l’évidence : le « jour » n’est plus l’unité de temps d’un journal. Un quotidien papier ne peut pas rivaliser avec la vitesse à laquelle les sites web, les blogs, les réseaux sociaux, les journaux en ligne, les radios et télés, les « news » des grands serveurs diffusent les nouvelles du jour. Aussi, ==au moment où il est en kiosques==, se condamne-t-il à apparaître comme « le journal de ==la veille== » – perdant progressivement ses lecteurs qui, bombardés de scoops tous azimuts, sont déçus de n’y trouver que ==ce qu’ils savent déjà==.
 
 **Question 35.** Quelle est la position de l'auteur de l'article ?
 
@@ -337,7 +337,7 @@ We have to face facts: a “day” is no longer the unit of time for a daily new
 
 **C.** An accurate, well-written story can still be old news. No editorial quality judgment is made.
 
-**D.** The concrete case is the printed daily: **what does it still offer if its readers already know every story?** D best captures that doubt, though the argument addresses print more specifically than all traditional media.
+**D.** By the time a paper is on sale, readers may be paying for *ce qu’ils savent déjà*, what they already know. **The writer doubts the value of a daily paper for breaking news.** The choice says “traditional media” more broadly, but the example is print.
 
 </details>
 
@@ -362,10 +362,10 @@ We have to face facts: a “day” is no longer the unit of time for a daily new
 
 ## Test 5 · Q34 — La démocratie au fil des siècles
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La démocratie au fil des siècles](../../../static/study/images/ce/4b1ce89900b1bfae3353.webp)
+La démocratie semble, dans son principe, une façon séduisante d’organiser le pouvoir dans une société. Le peuple se gouverne lui-même ou par ses représentants et chacun, étant à la fois gouverné et gouvernant, apprend à tenir compte de l’intérêt général aussi bien que de ses intérêts individuels. Un tel apprentissage n’a pas été facile : il a fallu ==beaucoup d’approximations et d’échecs avant de parvenir aux démocraties actuelles==. Face aux difficultés, ces constructions complexes et fragiles se sont montrées incroyablement résilientes, peut-être parce que leur légitimité s’enracine au plus profond des « passions du cœur de l’homme ». « ==Structurellement inachevée== », la démocratie surprend par sa capacité à se transformer tout en restant fidèle à son ambition première. En dépit des critiques et des attaques, elle a su ==évoluer au gré des siècles== et affronte ==aujourd’hui de nouveaux défis==. Polymorphe, elle diffère également selon les pays, chaque expérience nationale ou régionale étant le fruit d’une histoire qui dépend avant tout des peuples qui l’écrivent.
 
 **Question 34.** Quelle est l’idée principale de cet article sur la démocratie ?
 
@@ -396,7 +396,7 @@ In principle, democracy seems an attractive way to organize power in society. Pe
 
 **B.** National variations reflect different histories. Adaptability is presented as a sign of resilience.
 
-**C.** The paragraph spans early failures, centuries of change and unfinished work today. All three stages support **a gradual process rather than a single founding event**.
+**C.** *Au gré des siècles* means “over the centuries.” The writer traces early setbacks, later changes and *de nouveaux défis* that remain today. **Democracy took a long time to develop** and is still evolving.
 
 **D.** The writer describes actual functioning democracies, not an ideal beyond reach.
 
@@ -423,10 +423,10 @@ In principle, democracy seems an attractive way to organize power in society. Pe
 
 ## Test 5 · Q33 — La candidature de l’Islande
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La candidature de l’Islande](../../../static/study/images/ce/caf57bb9f73411fbd505.webp)
+La Commission européenne s’était penchée sur la demande d’adhésion à l’Union de l’Islande moins de deux semaines après la requête, preuve que le pays possédait des atouts indéniables. Jusqu’alors, l’Islande avait été ==peu disposée== à entrer dans l’Union. ==Toutefois==, suite à ==l’effondrement== de ses principaux établissements financiers et à la chute du cours de la couronne, la monnaie islandaise, le pays avait vu dans cette adhésion et dans l’adoption de l’euro un moyen de ==stabiliser son économie==. Pour le président de l’Union, cette volonté d’intégrer l’espace européen renforçait la crédibilité du projet communautaire de l’ancien continent. L’Islande avait fini par retirer sa demande suite à un changement de gouvernement et pour éviter des sujets épineux comme les quotas de pêche.
 
 **Question 33.** Selon cet article, pourquoi l’Islande a-t-elle souhaité entrer dans l’Union Européenne ?
 
@@ -435,7 +435,7 @@ In principle, democracy seems an attractive way to organize power in society. Pe
 <details lang="en" markdown="1">
 <summary>English translation</summary>
 
-The European Commission had considered Iceland’s application to join the Union less than two weeks after [incomplete wording concerning the country’s request], evidence of undeniable strengths. Until then, Iceland had shown little inclination to join the Union. However, following the collapse of its leading financial institutions and the fall in the exchange rate of the króna, Iceland’s currency, the country had seen membership and adoption of the euro as a way to stabilize its economy. For the Union’s president, this desire to join the European area strengthened the credibility of the European integration project. Iceland ultimately withdrew its application following a change of government and to avoid thorny issues such as fishing quotas.
+The European Commission had considered Iceland’s application to join the Union less than two weeks after it was submitted, a sign that the country had undeniable strengths. Until then, Iceland had shown little inclination to join the Union. However, following the collapse of its leading financial institutions and the fall in the exchange rate of the króna, Iceland’s currency, the country had seen membership and adoption of the euro as a way to stabilize its economy. For the Union’s president, this desire to join the European area strengthened the credibility of the European integration project. Iceland ultimately withdrew its application following a change of government and to avoid thorny issues such as fishing quotas.
 
 **Question 33.** According to this article, why did Iceland want to join the European Union?
 
@@ -459,7 +459,7 @@ The European Commission had considered Iceland’s application to join the Union
 
 **C.** The proposal involves switching to the euro, not strengthening the króna itself.
 
-**D.** Bank failures and a falling currency explain why a reluctant country reconsidered. The stated aim of **stability addresses the wider economic crisis**.
+**D.** *L’effondrement* describes a collapse. After the banks failed and the currency fell, the country wanted to *stabiliser son économie*. **Recovering from the economic crisis** explains why it reconsidered a step it had resisted.
 
 </details>
 
@@ -484,10 +484,10 @@ The European Commission had considered Iceland’s application to join the Union
 
 ## Test 5 · Q32 — Les séances de matinée
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="book">
 <summary>Document et question</summary>
 
-![Les séances de matinée](../../../static/study/images/ce/a62ad1f9d3ae7be8735c.webp)
+Les séances de matinée, au cinéma, ==me comblaient==. Elles me donnaient le courage d’affronter la curiosité des uns et des autres. Elles ne m’éloignaient pas longtemps de mes enfants. Je m’asseyais à ma place, avec de moins en moins de gêne, au fil des mois. Le cinéma, quel dérivatif puissant à l’angoisse ! Films intellectuels, à thèse, films sentimentaux, films policiers, films drôles, films à suspense furent mes compagnons. Je puisais en eux des leçons de grandeur, de courage et de persévérance. Ils approfondissaient et élargissaient ma vision du monde, grâce à leur apport culturel. ==J’oubliais mes tourments== en partageant ==ceux d’autrui==. Le cinéma, distraction peu onéreuse, peut donc procurer une joie saine. — Mariama Bâ, Une si longue lettre
 
 **Question 32.** Que ressent cette personne quand elle va au cinéma ?
 
@@ -520,7 +520,7 @@ I loved cinema matinees. They gave me the courage to face other people’s curio
 
 **C.** Her children explain why short outings are convenient, not the emotional effect of the films.
 
-**D.** Following other people’s difficulties **shifts her attention away from her own**. The relief lasts while she is absorbed in the story; it need not solve the underlying problems.
+**D.** *J’oubliais mes tourments* means “I forgot my troubles.” While she’s following other people’s problems on screen, her own slip out of mind. **Cinema gives her a temporary break from her worries.**
 
 </details>
 
@@ -545,10 +545,16 @@ I loved cinema matinees. They gave me the courage to face other people’s curio
 
 ## Test 5 · Q31 — Les remerciements de Pascale
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Les remerciements de Pascale](../../../static/study/images/ce/d7626489c0d0589eecc5.webp)
+De : pascale@radioair.fr
+Objet : Remerciements
+Chers tous,
+Amis, techniciens, auditeurs, animateurs, président de notre radio, vous qui avez toujours été là pour ==Des Airs==, je voulais vous dire un très grand merci ! Je le répéterai ==le 1er juillet== pour la dernière fois ==sur les ondes à l’occasion de la 200e== : notre radio a été pour moi un merveilleux espace de liberté ! Laissez-moi remercier encore notre président qui continue à la faire vivre.
+Quel bonheur de ==vous avoir eus tous autour de moi samedi== !
+Merci encore,
+Pascale.
 
 **Question 31.** Qu'ont-ils tous fêté samedi ?
 
@@ -583,7 +589,7 @@ Pascale.
 
 **A.** The number counts a recurring occasion; no founding date or age is given for the station.
 
-**B.** The feminine ordinal *la 200e* fits *émission* and supplies **the only numbered milestone** for Des Airs. That’s why the key gives B. The link to Saturday is indirect: July 1 is the broadcast date, and the email never explicitly names Saturday’s occasion.
+**B.** Pascale names the radio show, *Des Airs*, then mentions going on air *à l’occasion de la 200e*. The number counts broadcasts, so **the show’s 200th edition is the milestone that best explains the celebration**. She gives July 1 as the broadcast date but doesn’t say explicitly what the group celebrated on Saturday.
 
 **C.** A final broadcast makes a farewell plausible, but Pascale does not say Saturday was a leaving party. The numbered milestone is explicitly named as an occasion.
 
@@ -611,10 +617,10 @@ Pascale.
 
 ## Test 5 · Q30 — Qui remplace le guichetier ?
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Qui remplace le guichetier ?](../../../static/study/images/ce/883b4cecd51c0a6f970c.webp)
+On s’est habitué depuis belle lurette à ne plus rencontrer de poinçonneurs dans le métro ni de pompistes dans les stations-service. Mais la liste des professions en voie de disparition ne cesse de s’allonger. Caissières dans les supermarchés, guichetiers dans les banques, hôtesses dans les cinémas... Tous remplacés par des machines ? Pas si simple. Comme l’analyse Thibaut Carpentier, directeur du cabinet de conseil Obstand, la tentation industrielle de réduire les frais de personnel est grande mais cette logique ==se heurte à celle des consommateurs== qui ==ont du mal à se passer d’une présence humaine==. D’ailleurs, toutes les entreprises concernées l’ont bien compris : pas de suppression de postes mais des redéploiements avec élargissement des compétences.
 
 **Question 30.** Quel obstacle rencontre l'automatisation des services ?
 
@@ -645,7 +651,7 @@ We got used long ago to no longer encountering ticket punchers on the metro or a
 
 **B.** Staff take on a broader range of tasks after redeployment. No lack of qualifications is blamed for slowing automation.
 
-**C.** Businesses would like to economize, but **customers still want someone there to help**. Retaining employees in different roles is a response to that customer preference.
+**C.** Companies want to replace staff with machines, but customers find it hard to give up *une présence humaine*, a person there to help. **Customers’ reluctance to lose human contact is what holds automation back.**
 
 **D.** The examples span several sectors, but no technical feature of a job is said to make it impossible to automate.
 
@@ -672,10 +678,12 @@ We got used long ago to no longer encountering ticket punchers on the metro or a
 
 ## Test 5 · Q29 — Le colis et les vingt euros
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Le colis et les vingt euros](../../../static/study/images/ce/63ed2bbe8e637a96f76e.webp)
+Chère Madame,
+Je vous remercie de votre commande mais ==votre règlement ne couvre pas totalement le montant de votre achat==. Plutôt que de vous faire supporter des frais supplémentaires, je vous expédie votre colis dès aujourd’hui et ==je vous demande de me faire parvenir un chèque de 20 euros==, à réception.
+Bien sincèrement.
 
 **Question 29.** Quel est l'objet de cette lettre ?
 
@@ -704,7 +712,7 @@ Yours sincerely.
 
 **Answer: A**
 
-**A.** A partial payment has already been made. The customer is asked to **settle the balance**, not to pay the entire price a second time.
+**A.** *Ne couvre pas totalement* means the payment doesn’t cover the full cost. The shop has already received part of the money. **The customer must pay the balance to complete payment for the order**, not pay twice.
 
 **B.** Dispatch is going ahead today despite the shortfall. There is no warning of delay.
 
@@ -734,10 +742,10 @@ Yours sincerely.
 
 ## Test 5 · Q28 — La saison des gantiers
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La saison des gantiers](../../../static/study/images/ce/682ad75226eb9a0267ce.webp)
+Depuis des siècles, les gestes sont les mêmes. La précision obligatoire. Et le temps nécessaire. Pourtant, avant les défilés des collections automne-hiver, la fièvre règne dans les ganteries de Saint-Junien, principale ville gantière de France. Industrie saisonnière, pour que les gants soient livrés en automne, les cadences maximales de fabrication se situent avant, entre le printemps et l’été. Avec un handicap majeur : ==l’impossibilité d’embaucher en renfort des artisans gantiers supplémentaires==, pour la simple raison qu’==il n’en existe pas==. ==L’apprentissage de ces métiers s’effectue forcément en interne== puisque ==la dernière école de ganterie a mis la clé sous la porte==.
 
 **Question 28.** Quel est le principal problème que rencontre l'industrie du gant ?
 
@@ -766,7 +774,7 @@ For centuries the movements have been the same. Precision is mandatory. And time
 
 **A.** Fashion shows establish a predictable deadline; the article does not mention changing tastes or designs.
 
-**B.** The workshops need extra hands when production peaks. With no outside school training new glove makers, **they cannot simply hire ready-trained craftspeople for the season**.
+**B.** The workshops need glove makers *en renfort*, as extra help in the busy season. But the last training school has closed and new workers must learn *en interne*, on the job. **There aren’t enough trained craftspeople to hire when demand peaks.**
 
 **C.** External training has disappeared. That is different from saying existing in-house instruction teaches the wrong skills.
 
@@ -794,10 +802,10 @@ For centuries the movements have been the same. Precision is mandatory. And time
 
 ## Test 5 · Q27 — Un film sur les échanges Erasmus
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Un film sur les échanges Erasmus](../../../static/study/images/ce/728111fc560f32246de8.webp)
+==D’abord== surpris par la naïveté du film, puis ==sceptique== face aux ==clichés habituels== et gentillets de ce genre de longs métrages potaches, on se laisse ==progressivement== porter par la réalisation décalée du cinéaste et par l’interprétation savoureuse de la distribution. S’il manque parfois de rythme et s’il a un peu vieilli, ce film n’en demeure pas moins réussi dans sa capacité à savoir capter l’esprit bohème et bon enfant des échanges Erasmus ! Après, ça n’est bien sûr pas le chef-d’œuvre de l’année, mais il est tellement rare aujourd’hui de voir un film français proposer quelque chose d’assez original et drôle sans se départir d’une certaine simplicité et d’une réelle justesse, qu’on ne peut que saluer le travail du réalisateur et de sa sympathique équipe.
 
 **Question 27.** Quelle critique négative ce spectateur fait-il sur ce film ?
 
@@ -826,7 +834,7 @@ At first surprised by the film’s naïveté, then sceptical about the usual rat
 
 **A.** The film’s offbeat direction wins the viewer over, and the director is applauded at the end.
 
-**B.** The initial scepticism specifically targets familiar conventions of student comedies. Some originality later on is compatible with **finding particular scenes clichéd**.
+**B.** *D’abord* points to the first impression. The reviewer is sceptical because of the *clichés habituels*, familiar scenes from other student comedies. **The film initially seems to repeat the genre’s stereotypes**, even though the reviewer warms to it later.
 
 **C.** The adjective *savoureuse* conveys enjoyment of the performances, not disappointment.
 
@@ -855,10 +863,10 @@ At first surprised by the film’s naïveté, then sceptical about the usual rat
 
 ## Test 5 · Q26 — Les pelouses de Toulouse
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les pelouses de Toulouse](../../../static/study/images/ce/3aa631ad8dc8eb64db7e.webp)
+Dans l’ensemble des espaces verts de la ville de Toulouse, les pelouses tondues régulièrement laissent place à 150 hectares de prairies urbaines, plus sauvages. « En coupant l’herbe, on stoppe le cycle des végétaux. Or si on ne la coupe qu’une fois par an, c’est bon pour l’écosystème et ça permet l’intégration de nouvelles espèces », explique la conseillère municipale en charge des espaces verts. Seul inconvénient, le résultat est nettement moins esthétique. « ==Au début==, c’était mal compris car les gens pensaient que ==c’était sale==, reconnaît l’élue. ==Mais aujourd’hui==, on voit des petites fleurs réapparaître et je ne reçois ==plus de courriers== ».
 
 **Question 26.** Pourquoi les gens écrivaient-ils à la conseillère municipale à propos des espaces verts ?
 
@@ -887,7 +895,7 @@ Across Toulouse’s green spaces, regularly mown lawns are giving way to 150 hec
 
 **A.** Neither the residents nor the councillor mention spending.
 
-**B.** Residents saw longer grass and thought the land looked dirty. **Their letters reflected perceived neglect**, even though the change was deliberate.
+**B.** *Au début* takes us back to the first complaints. When residents saw longer grass, they thought *c’était sale*, it looked dirty. **They wrote because they thought the grounds weren’t being looked after.** The change in mowing was deliberate.
 
 **C.** Greater diversity is the councillor’s ecological aim, not the residents’ stated concern.
 
@@ -916,10 +924,10 @@ Across Toulouse’s green spaces, regularly mown lawns are giving way to 150 hec
 
 ## Test 5 · Q25 — Ils sont partis vivre ailleurs
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ils sont partis vivre ailleurs](../../../static/study/images/ce/d8aeb40c8b8f4317513e.webp)
+Sandrine Mercier et Michel Fonovich ont le voyage dans la peau. Les deux journalistes ont longtemps exploré le monde avant d’écrire un livre ensemble. Ils sont partis vivre ailleurs est constitué des histoires d’==une trentaine d’expatriés== et d’==autant de destins== et de trajectoires. Les auteurs sont allés chercher des personnages ==tous très différents== mais toujours touchants et sincères en racontant leurs parcours lointains – l’appel du large, les premiers pas, les déceptions, le rapport à la France, la découverte des autres... C’est certainement ce qui unit tous ces Français du bout du monde, par-delà leurs différences et leurs expériences : une ouverture d’esprit, une volonté de partager et, au final, une richesse et une joie de vivre communicative.
 
 **Question 25.** D'après l'auteur de cet article, quelle est la particularité de cet ouvrage ?
 
@@ -950,7 +958,7 @@ Travel is in Sandrine Mercier and Michel Fonovich’s blood. The two journalists
 
 **B.** The stories cover major transitions and disappointments, not regular daily routines.
 
-**C.** Around thirty people provide as many distinct trajectories. The reviewer can point out shared openness precisely because **their backgrounds differ so widely**.
+**C.** *Autant de destins* means there are as many life stories as people interviewed. *Tous très différents* stresses how little their paths resemble one another. **What stands out is the variety of people portrayed.**
 
 **D.** The praise for sincerity and warmth describes the expatriates telling their stories, not the journalists’ prose.
 
@@ -977,10 +985,10 @@ Travel is in Sandrine Mercier and Michel Fonovich’s blood. The two journalists
 
 ## Test 5 · Q24 — La Bouquinerie
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![La Bouquinerie](../../../static/study/images/ce/544aa66b6173f21f61b0.webp)
+Dans sa lutte constante contre l’analphabétisme, l’association Au Cœur des Mots innove cette année en mettant sur pied son centre de ==livres d’occasion à emprunter== : La Bouquinerie. Cet espace réunira des livres de seconde main, ==dons== de particuliers ou d’institutions. En plus d’être un loisir merveilleux, la lecture est à la base de tous les apprentissages et il est important de communiquer ce plaisir au plus grand nombre de personnes possible. La Bouquinerie permettra donc de promouvoir la lecture et de la rendre ==accessible à tous==.
 
 **Question 24.** Quel est le projet de l'association Au Cœur des Mots ?
 
@@ -1011,7 +1019,7 @@ In its ongoing fight against illiteracy, the Au Cœur des Mots association is tr
 
 **B.** Reading itself is promoted, with no mention of joining a discussion group.
 
-**C.** A collection of donated books available to borrow is **a lending library in practice**. The final sentence confirms that access is intended for everyone.
+**C.** *Livres d’occasion à emprunter* means second-hand books you can borrow. That’s how a library works. *Accessible à tous* adds who can use it: **the plan is to open a library for everyone**.
 
 **D.** The association will circulate existing books, not write or publish instructional material.
 
@@ -1037,10 +1045,11 @@ In its ongoing fight against illiteracy, the Au Cœur des Mots association is tr
 
 ## Test 5 · Q23 — Une crèche après les travaux
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Une crèche après les travaux](../../../static/study/images/ce/f88401748905dd90568e.webp)
+La crèche Tanger a rouvert ses portes
+Après un an de travaux, la crèche municipale Tanger accueille à nouveau depuis mai dernier des enfants de 3 mois à 3 ans. Elle a été complètement réaménagée et ==ses capacités d’accueil ont été augmentées==. Elle reçoit ==à présent 52 enfants==. Un passage permet aux « grands » d’accéder directement au jardin dont le revêtement au sol a été changé. Les enfants ont à leur disposition un nouveau toboggan et un double banc en forme de crocodile.
 
 **Question 23.** Pourquoi la crèche était-elle en travaux ?
 
@@ -1074,7 +1083,7 @@ After a year of renovations, the municipal Tanger nursery has once again been we
 
 **C.** A crocodile-shaped bench is play-area furniture, not an arts programme.
 
-**D.** The article explicitly says capacity increased and gives the new total of 52. **More children can now attend**, even without a change in age limits.
+**D.** *Ses capacités d’accueil ont été augmentées* means the nursery has room for more children. *À présent 52 enfants* gives the new total. **The renovation created more places**; the slide is just one of the improvements.
 
 </details>
 
@@ -1099,10 +1108,10 @@ After a year of renovations, the municipal Tanger nursery has once again been we
 
 ## Test 5 · Q22 — Les pistes cyclables et les secours
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les pistes cyclables et les secours](../../../static/study/images/ce/b689acbd7e68b7a299f4.webp)
+La voie est libre pour la maire de Paris, mais pas sans embûches. Décidée à déployer 700 km de nouvelles pistes cyclables à Paris d’ici 2020, elle n’entend pas laisser le préfet de police lui mettre des bâtons dans les roues. Or, le préfet tire la sonnette d’alarme, car le projet municipal met en péril la capacité d’intervention de ses services en cas de crise majeure dans certains secteurs de la capitale. ==Sans nier== l’intérêt certain d’une piste cyclable, il estime que restreindre la circulation automobile à ==une seule file au lieu de deux== dans certaines rues aboutira à des phénomènes de ==congestion== inquiétants ==en cas d’urgence==.
 
 **Question 22.** Que reproche le préfet de police au projet de la maire de Paris ?
 
@@ -1135,7 +1144,7 @@ The way is clear for the mayor of Paris, but not without obstacles. Determined t
 
 **C.** He acknowledges the value of cycling infrastructure and does not call for more of it.
 
-**D.** Two traffic lanes would become one. The resulting **queues could keep responders from reaching incidents quickly**, which explains the prefect’s concern about crisis response.
+**D.** *Une seule file au lieu de deux* means traffic will have one lane instead of two. If that lane backs up, there’s no clear way through *en cas d’urgence*. **The prefect worries that emergency vehicles could get stuck.**
 
 </details>
 
@@ -1160,10 +1169,10 @@ The way is clear for the mayor of Paris, but not without obstacles. Determined t
 
 ## Test 5 · Q21 — Les Rencontres de la Pyramide
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les Rencontres de la Pyramide](../../../static/study/images/ce/9f19192fa2c20513898d.webp)
+Rendez-vous majeur de la scène numérique française, Les Rencontres de la Pyramide vous présentent une création révolutionnaire ! Cette année, vous êtes invités à vivre une expérience unique en extérieur et en intérieur : ==exposition== dans notre salle métamorphosée pour l’occasion, lancement d’un jeu multimédia grandeur nature dans la ville, ==spectacle de cirque 3D==, rencontres avec les ==artistes==, ==ateliers== innovants...
 
 **Question 21.** Qu'annonce cette publicité ?
 
@@ -1190,7 +1199,7 @@ A major gathering on the French digital scene, Les Rencontres de la Pyramide pre
 
 **Answer: A**
 
-**A.** Exhibitions, performances, artists and workshops **all form part of one named gathering**. A covers both the indoor and outdoor programme.
+**A.** An *exposition*, a *spectacle de cirque 3D* and *ateliers* are all on the same programme. **The organizers are putting on a cultural event** that includes exhibitions, performances and workshops.
 
 **B.** The existing hall has been transformed for an exhibition, not opened as a cinema.
 
@@ -1219,10 +1228,14 @@ A major gathering on the French digital scene, Les Rencontres de la Pyramide pre
 
 ## Test 5 · Q20 — Le prix des places pour Sète–Tours
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Le prix des places pour Sète–Tours](../../../static/study/images/ce/835cb5795dc5acd48ffb.webp)
+MATCH SÈTE - TOURS
+Mercredi 12 novembre
+• Achat des billets aux ==points de vente habituels== : ==15 €==
+• Réduction pour les étudiants et les détenteurs de carte « Famille nombreuse ».
+• Vente aux guichets du stade, ==le soir même== : ==20 €==.
 
 **Question 20.** À quelle condition l'acheteur a-t-il un prix réduit ?
 
@@ -1253,7 +1266,7 @@ Wednesday, November 12
 
 **Answer: A**
 
-**A.** The usual outlets charge €15, whereas waiting until match night at the stadium costs €20. **Buying beforehand is the option that captures the €5 saving.**
+**A.** *Le soir même* means “on the night itself.” That’s when a ticket costs €20 at the stadium. The usual outlets sell it for €15 beforehand, so **buying in advance saves €5**.
 
 **B.** The notice covers one fixture only, with no multi-match package.
 
@@ -1282,10 +1295,18 @@ Wednesday, November 12
 
 ## Test 5 · Q19 — Une réservation aux Barques
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Une réservation aux Barques](../../../static/study/images/ce/f3e5ca9b1328d8334493.webp)
+De : Camping « Les Barques »
+À : Madame Baril
+Objet : Réservation
+Madame,
+Suite à votre demande, nous vous informons que nous avons un ==emplacement disponible== pour la semaine du 10 au 17 août.
+Merci de ==confirmer rapidement== votre venue.
+Je vous rappelle que les réservations se font ==uniquement par Internet==.
+Cordialement,
+La direction du camping « Les Barques »
 
 **Question 19.** Que doit faire madame Baril ?
 
@@ -1320,7 +1341,7 @@ The management of Les Barques campsite
 
 **Answer: A**
 
-**A.** She needs to **confirm her visit promptly via the Internet**. Email is the only offered action that fits both requirements, although the message does not specify email over an online form.
+**A.** She must *confirmer rapidement*, confirm soon, and do it *uniquement par Internet*, online only. **Sending an email is the only listed action that meets both conditions.** The message itself doesn’t rule out an online form.
 
 **B.** The campsite does not request a payment or deposit.
 
@@ -1350,10 +1371,10 @@ The management of Les Barques campsite
 
 ## Test 5 · Q18 — Ceux qui travaillent la nuit
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Ceux qui travaillent la nuit](../../../static/study/images/ce/ffb879d9bf2af16d0c4d.webp)
+Infirmières, boulangers, chauffeurs de taxi : traditionnellement. Ce sont des métiers de la nuit. Aujourd’hui, compétitivité oblige, d’autres travailleurs se joignent à eux : des hommes d’affaires connectés avec l’Asie à 2 heures du matin, des caissières dans des commerces ouverts après 20 h, des ouvriers dans l’industrie. Or, le travail de nuit a un prix. ==Bien que== mieux rétribué en argent et/ou jours de congés, il a des effets souvent dramatiques : Temps Présent a suivi quatre salariés de la nuit dont ==la fatigue accumulée== perturbe ==la santé==, ==l’humeur== et la vie privée. — D’après www.tsr.ch
 
 **Question 18.** Quel aspect du travail de nuit le document va-t-il présenter ?
 
@@ -1380,7 +1401,7 @@ Nurses, bakers, taxi drivers: traditionally, these are night jobs. Today, as com
 
 **Answer: A**
 
-**A.** The programme follows four workers to show **what sustained tiredness does to them**. Physical health and mood are consequences it can document through their experiences.
+**A.** The programme follows night workers and looks at how *la fatigue accumulée*, tiredness that builds up over time, affects *la santé* and *l’humeur*. **It’s about the effects of night work on health and mood.**
 
 **B.** No danger particular to cities is described. Fatigue can affect workers anywhere.
 
@@ -1411,10 +1432,10 @@ Nurses, bakers, taxi drivers: traditionally, these are night jobs. Today, as com
 
 ## Test 5 · Q17 — Le premier jour des soldes
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Le premier jour des soldes](../../../static/study/images/ce/9ac2cea06aa575f6635f.webp)
+Les soldes démarrent ce mercredi à Paris et dans la moitié des départements, ==une date précoce== qui exaspère les commerçants, obligés de solder les vêtements ==à peine mis en vente==. ==Malgré== cette polémique, les commerçants acceptent le jeu car ils comptent sur les soldes qui représentent 10% des ventes textiles de l’année.
 
 **Question 17.** Cette année, les commerçants sont mécontents car les soldes...
 
@@ -1443,7 +1464,7 @@ The sales start this Wednesday in Paris and half of France’s departments, an e
 
 **A.** The 10% figure explains why retailers rely on the sales, not why they resent them.
 
-**B.** The date is called early, and the clothes have barely reached the shops. **Retailers lose the chance to sell new stock at full price for long.**
+**B.** *Une date précoce* means an early date. The clothes are *à peine mis en vente*, barely on the shelves, when the prices come down. **The sales are starting earlier than usual.**
 
 **C.** The passage gives no customer numbers or complaint about attendance.
 
@@ -1471,10 +1492,10 @@ The sales start this Wednesday in Paris and half of France’s departments, an e
 
 ## Test 5 · Q16 — Faire ses études en Suisse
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Faire ses études en Suisse](../../../static/study/images/ce/19552a914153ceddc695.webp)
+Il y a beaucoup d’avantages, démontrés par les faits, à choisir la Suisse pour y effectuer ses études ou une partie de celles-ci. ==La qualité de vie==, ==celle des formations== dispensées ==même si== elles sont souvent chères, la situation géographique et l’ouverture internationale du pays... ==Du côté des défauts==, mentionnons le fait que toutes les filières et formations ne sont pas représentées, ce qui est le cas dans la plupart des petits pays.
 
 **Question 16.** Quel avantage présente l'enseignement supérieur dans ce pays (Suisse) ?
 
@@ -1531,10 +1552,13 @@ There are many proven advantages to choosing Switzerland for all or part of one�
 
 ## Test 5 · Q15 — La candidature de Jörg
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![La candidature de Jörg](../../../static/study/images/ce/c532a11cd46a312bfaf4.webp)
+Madame,
+Je suis étudiant en français langue étrangère. Je suis passionné par la lecture et les arts. ==J’aimerais== faire ==un stage== dans votre ==maison d’édition== afin de mieux connaître ce domaine professionnel. ==J’ai déjà== plusieurs expériences comme libraire dans mon pays d’origine, la Norvège. Je suis responsable, dynamique et motivé.
+Dans l’attente d’une réponse de votre part, veuillez accepter, Madame, l’expression de mes sincères salutations.
+Jörg Hans.
 
 **Question 15.** Que souhaite Jörg ?
 
@@ -1570,7 +1594,7 @@ Jörg Hans.
 
 **C.** His first sentence says he is already studying French.
 
-**D.** He asks the publisher for a placement to learn the profession. **An internship is a form of work experience**, so the broader wording of D fits.
+**D.** *J’aimerais* introduces what he wants to do next: *un stage*, an internship, at a *maison d’édition*. **He wants to gain work experience at a publishing house.**
 
 </details>
 
@@ -1593,10 +1617,13 @@ Jörg Hans.
 
 ## Test 5 · Q14 — Les disponibilités d’Hélène
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Les disponibilités d’Hélène](../../../static/study/images/ce/3d003a7f37864e93bbe3.webp)
+Bonjour Nathalie,
+J’ai bien reçu votre message téléphonique. Je pense arriver en avance ==mardi prochain== et pouvoir passer dans votre bureau ==avant 10 heures==, ==si cela vous convient==, pour parler du projet de mission de David. ==Sinon==, je serai également présente dans vos locaux mercredi. Il est absolument nécessaire que nous nous rencontrions avant la fin de la semaine prochaine car je dois récupérer les copies des évaluations du stage qui a eu lieu le mois dernier.
+Cordialement,
+Hélène.
 
 **Question 14.** Pourquoi Hélène écrit-elle à Nathalie ?
 
@@ -1632,7 +1659,7 @@ Hélène.
 
 **C.** The session identifies which assessments she needs. The message does not describe what happened during it.
 
-**D.** Hélène offers Tuesday before ten, checks whether that suits Nathalie and gives Wednesday as an alternative. These are **arrangements for a meeting**, not a report on its topics.
+**D.** Hélène suggests *mardi prochain* before ten and asks *si cela vous convient*, “if that suits you.” *Sinon* introduces Wednesday as an alternative. **She’s offering a choice of meeting dates.**
 
 </details>
 
@@ -1655,10 +1682,10 @@ Hélène.
 
 ## Test 5 · Q13 — Du jazz et du blues à la radio
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Du jazz et du blues à la radio](../../../static/study/images/ce/1389fb8a27db2374b9b0.webp)
+Je ne suis pas journaliste, mais quand on aime quelque chose, on veut le ==faire découvrir aux autres==. Mon émission consacrée au jazz et au blues existe depuis sept ans ! C’est avant tout une façon d’amener les gens sur son terrain, sur les choses qu’on aime et de leur faire comprendre ==pourquoi on les aime==, leur donner ==envie d’en savoir plus==. Et voilà, j’ai trouvé la radio comme vecteur et j’aime ça, mais je ne suis qu’un simple musicien-animateur.
 
 **Question 13.** Pour quelle raison cet homme fait-il de la radio ?
 
@@ -1689,7 +1716,7 @@ I’m not a journalist, but when you love something, you want to introduce other
 
 **B.** He describes himself as a musician-presenter and gives no account of journalism training.
 
-**C.** His show lets listeners discover jazz and blues and understand his enthusiasm. His aim is to **spark their curiosity about music he loves**.
+**C.** *Faire découvrir aux autres* means introducing other people to something. He wants listeners to hear jazz and blues and understand *pourquoi on les aime*, why people love them. **The show lets him share his passion with an audience.**
 
 **D.** He wants to create interest, not respond to requests listeners have already made.
 
@@ -1715,10 +1742,11 @@ I’m not a journalist, but when you love something, you want to introduce other
 
 ## Test 5 · Q12 — Deux langues dans le cerveau
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Deux langues dans le cerveau](../../../static/study/images/ce/aa6dd59d5a07cd16f834.webp)
+Connaître deux langues présente des avantages !
+La gymnastique mentale du passage d’une langue à une autre est aussi une gymnastique des émotions et du comportement : quand on change de langue, on change de culture. Quand le bilingue utilise une langue, ==la deuxième est aussi activée== dans le cerveau, comme pour une traduction. Cette activité mentale est ==bénéfique== pour le cerveau : elle aide à ==lutter contre certaines maladies==.
 
 **Question 12.** Selon cet article, qu'apporte la pratique de deux langues ?
 
@@ -1746,7 +1774,7 @@ The mental exercise of switching from one language to another also exercises emo
 
 **Answer: A**
 
-**A.** The article links the simultaneous activation of two languages to **the brain’s ability to fight certain illnesses**. Health is the category that includes this stated benefit.
+**A.** Both languages remain active in the brain, and the article says this helps *lutter contre certaines maladies*, fight certain illnesses. **That’s a health benefit of being bilingual.**
 
 **B.** Moving between cultures does not establish that people form social connections more easily.
 
@@ -1775,10 +1803,15 @@ The mental exercise of switching from one language to another also exercises emo
 
 ## Test 5 · Q11 — Le Concours général des lycées
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le Concours général des lycées](../../../static/study/images/ce/04cc0e7c3d756f5bb4b3.webp)
+==Chers collègues==,
+La prochaine session du Concours général des lycées va se dérouler du mardi 9 mars au mercredi 31 mars.
+Je souhaiterais que vous me donniez les candidatures de ==vos élèves== avant les vacances de Noël.
+Je vous remercie de votre collaboration.
+Très cordialement,
+==Le proviseur==
 
 **Question 11.** À qui s'adresse ce message ?
 
@@ -1814,7 +1847,7 @@ The principal
 
 **B.** The requested task concerns submitting candidates, not arranging rooms or running the tests.
 
-**C.** The principal addresses colleagues who have pupils of their own and can forward their applications. This identifies **the teachers responsible for entering candidates**.
+**C.** The principal calls the readers *chers collègues* and refers to *vos élèves*, “your pupils.” **The readers are teachers**, the people who can put their pupils forward.
 
 **D.** No invigilation duties are assigned. The requested action happens months before the tests.
 
@@ -1839,10 +1872,15 @@ The principal
 
 ## Test 5 · Q10 — Le premier jour du stage informatique
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Le premier jour du stage informatique](../../../static/study/images/ce/a037b978f801c86a9b2e.webp)
+À : slira@perso.fr
+Objet : Formation à l’informatique
+Mademoiselle Brun,
+Nous avons bien enregistré votre ==dossier en ligne==. Pour votre participation à notre prochain stage de formation, nous vous attendons donc le 12 octobre à 9 heures. Nous vous rappelons que ==la présentation de vos diplômes== est ==obligatoire==.
+Cordialement,
+Muriel Simonet
 
 **Question 10.** Que doit faire mademoiselle Brun ?
 
@@ -1874,7 +1912,7 @@ Muriel Simonet
 
 **Answer: A**
 
-**A.** She has to show her diplomas at the course. Those qualifications are evidenced by **documents she must have with her**.
+**A.** The *dossier en ligne* is already on file, but *la présentation de vos diplômes* is still *obligatoire*. She must show her diplomas in person, so **she needs to bring documents**.
 
 **B.** Her file has already been registered, and the sender asks for no reply.
 
@@ -1904,10 +1942,13 @@ Muriel Simonet
 
 ## Test 5 · Q9 — La réunion de lundi
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![La réunion de lundi](../../../static/study/images/ce/78a2c6a0a3509f1e5392.webp)
+Bonjour Ahmed,
+Ce message pour te rappeler la réunion de lundi. ==Nous commanderons== des paniers repas pour le midi car la séance peut durer longtemps : les dossiers à traiter sont nombreux. ==Peux-tu en informer== les personnes des ==services concernés== ?
+Merci d’avance. À lundi,
+Pierre
 
 **Question 9.** Que demande Pierre à Ahmed ?
 
@@ -1967,10 +2008,11 @@ Pierre
 
 ## Test 5 · Q8 — Le plus beau jardin
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Le plus beau jardin](../../../static/study/images/ce/4d0e5a4e698d416b55e7.webp)
+GRAND JEU JARDIMARCHÉ
+Vous pensez avoir ==le plus beau jardin== ? ==Envoyez une photo== à grandjeu@jardimarche.com. ==Trois gagnants== recevront un chèque de 500 euros valable dans tous nos magasins.
 
 **Question 8.** Que propose Jardimarché ?
 
@@ -2002,7 +2044,7 @@ Think you have the most beautiful garden? Send a photo to grandjeu@jardimarche.c
 
 **B.** The email address is for sending a photograph, not placing an order.
 
-**C.** Anyone who thinks their garden stands out can submit a photograph, but only three people win. **That distinction between entrants and winners identifies a contest.**
+**C.** *Envoyez une photo* tells people how to enter. Only *trois gagnants*, three winners, will be chosen for the best garden. **It’s an invitation to enter a contest.**
 
 **D.** The reward is a store voucher; no gardening equipment is promised.
 
@@ -2028,10 +2070,13 @@ Think you have the most beautiful garden? Send a photo to grandjeu@jardimarche.c
 
 ## Test 5 · Q7 — Un message pour Monsieur Damier
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="letter">
 <summary>Document et question</summary>
 
-![Un message pour Monsieur Damier](../../../static/study/images/ce/f5c8898faf154847bd15.webp)
+Cher Monsieur Damier,
+Nous avons le plaisir de vous annoncer que vous êtes ==l’heureux gagnant== de notre grand jeu de l’été. Vous pouvez dès maintenant ==venir chercher votre prix== dans votre magasin préféré où nos soldes d’automne ont déjà commencé !
+Bien cordialement,
+Solange Lafert (relations clients).
 
 **Question 7.** Que va recevoir Monsieur Damier ?
 
@@ -2061,7 +2106,7 @@ Solange Lafert (Customer Relations).
 
 **Answer: A**
 
-**A.** The shop has selected him as its winner and has something waiting for him to collect. Of the four options, **a gift is the only item that serves as a reward**.
+**A.** *L’heureux gagnant* is the lucky winner. The shop asks him to come and collect *votre prix*. Here *prix* means a prize, not a price. **He’s being offered a gift.**
 
 **B.** The current letter notifies him of the result; it does not promise another letter.
 
@@ -2090,10 +2135,10 @@ Solange Lafert (Customer Relations).
 
 ## Test 5 · Q6 — Les classes à Branféré
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-![Les classes à Branféré](../../../static/study/images/ce/baa1b38c3112d6b6485b.webp)
+Le centre de Branféré a ouvert ses portes au printemps dernier dans un parc de Bretagne. Des ==classes du primaire== y sont invitées. ==Les élèves y apprennent==, pendant quelques jours, à connaître et ==respecter la nature==.
 
 **Question 6.** Qu'apprend-on sur le centre de Branféré ?
 
@@ -2126,7 +2171,7 @@ The Branféré centre opened last spring in a park in Brittany. Primary-school c
 
 **C.** Brittany is the location of the park, not a condition for a school to be invited.
 
-**D.** The pupils spend several days **getting to know the natural world**. Learning to respect it is part of that educational activity.
+**D.** *Les élèves y apprennent* means “the pupils learn there.” What do they learn? To *respecter la nature*. **The centre teaches primary school children about the natural world.**
 
 </details>
 
@@ -2149,10 +2194,13 @@ The Branféré centre opened last spring in a park in Brittany. Primary-school c
 
 ## Test 5 · Q5 — À bord du Tip Top
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![À bord du Tip Top](../../../static/study/images/ce/68cecfe084c7e445af83.webp)
+==À bord du Tip Top==, ==le plus grand bateau== du bassin d’Arcachon, laissez-vous guider pour ==2h30 de promenade== au gré des vents et ==des courants marins==.
+Départ de la jetée Thiers tous les jours en juillet et août, ==en fonction des horaires de la marée==.
+Renseignez-vous la veille.
+Prix : 25 € par personne, 28 passagers maximum par croisière
 
 **Question 5.** Que propose ce document ?
 
@@ -2184,7 +2232,7 @@ Price: €25 per person, maximum 28 passengers per cruise.
 
 **A.** The boat carries passengers on a journey. There is no tour of its rooms or equipment.
 
-**B.** The boat leaves a pier and follows sea currents for two and a half hours. The tide determines the departure, confirming that **passengers go out on the water**.
+**B.** *Bateau* tells you the trip is by boat. Now look at *des courants marins*, sea currents, and *la marée*, the tide. Together they tell you **the boat takes passengers out to sea**.
 
 **C.** The description refers to passengers and currents, not a walking route through streets.
 
@@ -2212,10 +2260,11 @@ Price: €25 per person, maximum 28 passengers per cruise.
 
 ## Test 5 · Q4 — Les langues au Conseil de l’Europe
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Les langues au Conseil de l’Europe](../../../static/study/images/ce/f13ce4f4f106c1d7bdc2.webp)
+Vous souhaitez améliorer votre niveau en langue étrangère ?
+Le Conseil de l’Europe ==offre à ses salariés== des ==formations== dans les langues des pays de l’Union européenne. Inscrivez-vous dès maintenant pour les ==cours d’italien et d’allemand==.
 
 **Question 4.** Qu'est-ce que le Conseil de l'Europe propose à ses employés ?
 
@@ -2272,10 +2321,11 @@ The Council of Europe offers its employees training in languages of European Uni
 
 ## Test 5 · Q3 — Chez Claude à Montmartre
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-![Chez Claude à Montmartre](../../../static/study/images/ce/bf532cf565247cbe5850.webp)
+VENEZ APPRENDRE LE FRANÇAIS À PARIS !
+Claude, ==votre professeur==, vous accueille dans son confortable appartement à Montmartre. Au programme : ==des leçons de français==, ==de bons repas== et des activités pour mieux connaître la culture française.
 
 **Question 3.** Qu'est-ce que cette annonce propose ?
 
@@ -2303,7 +2353,7 @@ Claude, your teacher, welcomes you to a comfortable apartment in Montmartre. On 
 
 **Answer: A**
 
-**A.** Claude is introduced as the teacher and **the programme starts with French lessons**. Both details point to the learning goal announced in the headline.
+**A.** Claude is *votre professeur*, your teacher, and the programme includes *des leçons de français*. The meals may be appealing, but **what you’re signing up for is a French language course**.
 
 **B.** The apartment is where Claude welcomes learners. No rental terms are offered.
 
@@ -2332,10 +2382,14 @@ Claude, your teacher, welcomes you to a comfortable apartment in Montmartre. On 
 
 ## Test 5 · Q2 — Un vol pour le directeur
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-![Un vol pour le directeur](../../../static/study/images/ce/06e8314e713fa7ad1021.webp)
+Marie,
+==Appelez l’agence== de voyage et ==prenez une place== pour le directeur sur le ==vol Paris-Marseille== de demain, SVP.
+Le n° de l’agence : 01 22 35 53 46
+Merci.
+A. Delmont
 
 **Question 2.** Qu'est-ce que Marie doit faire ?
 
@@ -2366,7 +2420,7 @@ A. Delmont
 
 **Answer: A**
 
-**A.** A seat on a named flight is secured with **a plane ticket**. Marie is asked to arrange it through the agency on the director’s behalf.
+**A.** *Prenez une place* means “book a seat.” The seat is on the *vol Paris-Marseille*, a flight, so **Marie needs to buy a plane ticket** for the director.
 
 **B.** The seat is for the director, not Marie.
 
@@ -2395,12 +2449,12 @@ A. Delmont
 
 ## Test 5 · Q1 — Une annonce en bord de mer
 
-<details lang="fr" markdown="1">
+<details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-![Une annonce en bord de mer](../../../static/study/images/ce/f74271e442bb6cd25315.webp)
+==500 euros/mois== : ==location deux pièces==, ==cuisine==, vue sur mer.
 
-**Question 1.** Que présente cette annonce : '500 euros/mois : locs deux pièces, cuisine, sur mer.'
+**Question 1.** Que présente cette annonce ?
 
 </details>
 
@@ -2409,7 +2463,7 @@ A. Delmont
 
 €500 per month: two-room rental with a kitchen and a sea view.
 
-**Question 1.** What does this ad describe: “€500/month: two-room rental, kitchen, by the sea”?
+**Question 1.** What does this ad describe?
 
 </details>
 
@@ -2425,7 +2479,7 @@ A. Delmont
 
 **Answer: A**
 
-**A.** The advertiser describes a home by its room count, separate kitchen and outlook. Together these features identify **the type of property being offered for rent**.
+**A.** In a rental ad, *deux pièces* means a two-room flat. *Cuisine* adds a kitchen, and *euros/mois* gives the monthly rent. **It’s an apartment for rent**; the sea is what you can see from it.
 
 **B.** A kitchen is listed as part of the premises, not as a place offering food or a menu.
 

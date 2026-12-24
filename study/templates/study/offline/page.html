@@ -1,4 +1,4 @@
-{% load study_markdown %}
+{% load study_markdown study_response_languages %}
 <article class="detail-grid offline-document">
   <div class="answer-columns"{% if writing or comparison %} data-ee2-audio-scope{% endif %}>
     {% if prompt %}
@@ -64,15 +64,16 @@
           <p>{{ comparison.document2|linebreaksbr }}</p>
         </div>
       </section>
-      <section class="card section-card" id="ee3-response-player-text" data-timed-response-parts>
-        <h2 class="spine-label">{% if response_content.is_personal %}Ma réponse{% else %}Réponse modèle{% endif %}</h2>
-        {% if response_content.reformulation %}<h3 class="spine-text">{{ response_content.reformulation }}</h3>{% endif %}
+      {% ee3_language comparison.content_key response_content as ee3_language %}
+      <section class="card section-card" id="ee3-response-player-text" data-timed-response-parts{% if ee3_language %} data-ee3-language{% endif %}>
+        <h2 class="spine-label">{% if response_content.is_personal %}Ma réponse{% else %}{% ee3_heading ee3_language "all" "Réponse modèle" %}{% endif %}</h2>
+        {% if response_content.reformulation %}<h3 class="spine-text">{% ee3_text ee3_language "title" response_content.reformulation %}</h3>{% endif %}
         {% if response_content.position %}
-          <h3 class="spine-label">Synthèse</h3>
-          <p class="spine-text">{{ response_content.position }}</p>
+          <h3 class="spine-label">{% ee3_heading ee3_language "synthesis" "Synthèse" %}</h3>
+          <p class="spine-text">{% ee3_text ee3_language "synthesis" response_content.position %}</p>
         {% endif %}
         {% if response_content.position_claire %}
-          <h3 class="spine-label">Point de vue personnel</h3>
+          <h3 class="spine-label">{% ee3_heading ee3_language "opinion" "Point de vue personnel" %}</h3>
           {% include "study/expression/ee/tache_3/partials/point_de_vue.html" %}
         {% endif %}
       </section>

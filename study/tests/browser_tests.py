@@ -2374,7 +2374,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                 expect(response_card.locator("[data-outline-label]")).to_have_count(0)
                 opinion = response_card.locator(".section-card--ee-point-de-vue p")
                 expect(opinion).to_have_count(1)
-                expect(opinion).to_have_text(response.position_claire)
+                expect(opinion).to_have_text(response.position_claire, use_inner_text=True)
                 expect(root.locator("mark.user-highlight")).to_have_count(3)
                 self.assertEqual(
                     root.locator("mark.user-highlight").all_text_contents(),
@@ -2400,6 +2400,79 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             ),
         )
         self.assert_no_horizontal_overflow()
+
+    def test_ee3_education_headings_switch_one_part_or_the_whole_model(self):
+        self._import_ee_tache_three_content()
+        prompt = Prompt.objects.get(content_key="ee-tache3:decembre:combinaison-10")
+        self.page.goto(self.live_server_url + prompt_detail_url(prompt))
+        card = self.page.locator("#ee3-response-player-text")
+        documents = self.page.locator(".ee-source-docs").inner_text()
+        reading = card.locator("[data-read-aloud-text]").get_attribute("data-read-aloud-value")
+        whole = card.get_by_role("button", name=re.compile("Réponse modèle"))
+        summary = card.get_by_role("button", name=re.compile("Partie 1"))
+        opinion = card.get_by_role("button", name=re.compile("Partie 2"))
+        expect(card.locator("[data-eo3-french]:visible")).to_have_count(3)
+        summary.click()
+        expect(card.locator("[data-eo3-english]:visible")).to_have_count(1)
+        expect(card.locator(".section-card--ee-synthese p")).to_contain_text(
+            "Both documents discuss wearing school uniforms in Quebec.", use_inner_text=True,
+        )
+        expect(whole).to_have_attribute("aria-pressed", "mixed")
+        opinion.press("Enter")
+        expect(card.locator("[data-eo3-english]:visible")).to_have_count(2)
+        expect(card.locator("h2")).to_have_text(prompt.response.reformulation, use_inner_text=True)
+        whole.click()
+        expect(card.locator("[data-eo3-english]:visible")).to_have_count(3)
+        expect(card.locator("h2")).to_have_text("School uniforms in Quebec: comfort and self-expression", use_inner_text=True)
+        expect(card.locator(".section-card--ee-point-de-vue p")).to_contain_text(
+            "I am against compulsory uniforms", use_inner_text=True,
+        )
+        self.assertEqual(self.page.locator(".ee-source-docs").inner_text(), documents)
+        expect(card.locator("[data-read-aloud-text]")).to_have_attribute("data-read-aloud-value", reading)
+        self.assert_no_horizontal_overflow()
+        english = card.locator('[data-eo3-english="opinion"]')
+        self.select_prompt(start=0, end=11, target=english)
+        self.page.locator("[data-highlight-selection]").click()
+        expect(english.locator("mark.user-highlight")).to_have_text("For my part")
+        self.assertTrue(Annotation.objects.get(kind=AnnotationKind.HIGHLIGHT).source_key.startswith("english:ee3:"))
+        whole.press("Space")
+        expect(card.locator("[data-eo3-french]:visible")).to_have_count(3)
+        expect(card.locator("mark.user-highlight")).to_be_hidden()
+        self.page.locator("[data-response-edit]").click()
+        draft = self.page.locator("[name='position_claire']")
+        draft.fill("Mon brouillon.")
+        self.page.get_by_role("button", name="Voir la réponse modèle").click()
+        preview = self.page.locator("#ee3-model")
+        preview.locator("#ee3-model-title button").click()
+        expect(preview.locator("[data-eo3-english]:visible")).to_have_count(3)
+        preview.locator("[data-dialog-close]").click()
+        expect(draft).to_have_value("Mon brouillon.")
+
+    def test_ee3_republished_model_only_translates_unmatched_text_on_device_on_demand(self):
+        self._import_ee_tache_three_content()
+        prompt = Prompt.objects.get(content_key="ee-tache3:janvier:combinaison-1")
+        prompt.response.position_claire = "Ma position.\r\n\r\nMon exemple."
+        prompt.response.save(update_fields=["position_claire"])
+        self.page.add_init_script("""
+            window.translations = [];
+            Object.defineProperty(window, "Translator", {value: {create: async () => ({
+              translate: async text => {
+                window.translations.push(text);
+                return {"Ma position.": "My position.", "Mon exemple.": "My example."}[text];
+              }
+            })}});
+        """)
+        self.page.goto(self.live_server_url + prompt_detail_url(prompt))
+        card = self.page.locator("#ee3-response-player-text")
+        whole = card.locator('[data-eo3-section-toggle="all"]')
+        card.locator('[data-eo3-section-toggle="synthesis"]').click()
+        self.assertEqual(self.page.evaluate("window.translations"), [])
+        whole.click()
+        expect(card.locator("[data-eo3-english]:visible")).to_have_count(3)
+        self.assertEqual(card.locator(".section-card--ee-point-de-vue p").inner_text(), "My position.\n\nMy example.")
+        whole.click()
+        whole.click()
+        self.assertEqual(self.page.evaluate("window.translations"), ["Ma position.", "Mon exemple."])
 
     def test_ee3_note_can_extend_a_legacy_model_highlight(self):
         months, task = self._import_ee_tache_three_content()

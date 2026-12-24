@@ -40,8 +40,18 @@ Ce dossier regroupe les **sujets sources** et l'ensemble des **réponses modèle
   personnelles et leur historique antérieurs à la demande de réinitialisation.
   Les modifications ultérieures restent privées. Un import conserve les modèles
   publiés tant que le texte source du sujet canonique ne change pas.
+  La migration `0102` publie les nouvelles réponses de **École & éducation**
+  et **Environnement & écologie** enregistrées avant la demande propre à
+  chaque thème. Seules les versions personnelles ainsi publiées sont retirées.
 - La lecture audio enchaîne la consigne, le titre, la synthèse et le point de
   vue personnel. Les deux documents restent visibles mais ne sont pas lus.
+- Pour **École & éducation** et **Environnement & écologie**,
+  `translations.en.json` associe les titres et
+  les phrases des modèles à leur traduction anglaise. Un clic sur « Synthèse »
+  ou « Point de vue personnel » change la langue de cette partie ; « Réponse
+  modèle » change celle des deux parties et du titre. Si un modèle republié
+  contient une phrase inédite, le navigateur peut traduire le bloc sur
+  l’appareil, à la demande. La copie et la lecture restent en français.
 - `ai_examiner_prompt.md` — prompt d’évaluation propre à la Tâche 3, disponible
   depuis la vue d’ensemble avant de fournir le sujet et ses deux documents.
 - Les formulations constituent le parcours principal pour apprendre à construire

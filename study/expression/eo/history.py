@@ -196,7 +196,7 @@ def _matches_model(response, prompt, defaults):
 
     model = effective_response(response, None, prompt=prompt, model_only=True)
     for field in ("reformulation", "position", "position_claire", "nuance", "conclusion"):
-        if defaults[field].replace("\r\n", "\n") != getattr(model, field):
+        if defaults[field].replace("\r\n", "\n") != getattr(model, field).replace("\r\n", "\n"):
             return False
     # Annotation identities are not edits to the spoken text.
     arguments = [

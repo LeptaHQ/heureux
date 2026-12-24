@@ -1303,7 +1303,12 @@ class EeTacheThreePageTests(TestCase):
         item = next(item for item in pack["items"] if item["url"] == detail_url)
         self.assertIn("Réponse modèle", item["html"])
         self.assertNotIn("data-outline-label", item["html"])
-        self.assertInHTML(f'<p class="spine-text">{escape(prompt.response.position_claire)}</p>', item["html"])
+        self.assertInHTML(
+            f'<span data-eo3-french="opinion" lang="fr">{escape(prompt.response.position_claire)}</span>',
+            item["html"],
+        )
+        self.assertIn('data-eo3-section-toggle="all"', item["html"])
+        self.assertIn("First of all, they save time.", item["html"])
 
     def test_reversed_documents_keep_their_own_synthesis_in_the_editor_and_offline(self):
         prompt = Prompt.objects.get(content_key="ee-tache3:mai:combinaison-4")
@@ -1479,7 +1484,8 @@ class EeTacheThreePageTests(TestCase):
         self.assertEqual(preview.position, alias.model_content["position"])
         self.assertNotContains(alias_detail, "data-outline-label")
         self.assertContains(
-            alias_detail, f'<p class="spine-text">{escape(preview.position_claire)}</p>', html=True,
+            alias_detail, f'<span data-eo3-french="opinion" lang="fr">{escape(preview.position_claire)}</span>',
+            html=True,
         )
         self.assertEqual(
             alias_detail.context["ee_response_copy_text"],

@@ -3601,6 +3601,7 @@ def edit_response(request, part_slug, task_slug, prompt_id):
         form.fields["position_claire"].label = (
             "Partie 2 — Point de vue personnel"
         )
+        form.fields["position_claire"].widget.attrs["rows"] = 14
         for field_name in (
             "reformulation",
             "position",

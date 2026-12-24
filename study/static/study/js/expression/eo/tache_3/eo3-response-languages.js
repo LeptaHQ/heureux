@@ -8,14 +8,92 @@
   try { if (localStorage.getItem(storageKey) === "en") preferred = "en"; }
   catch (error) { console.warn("La préférence de langue EO3 est indisponible."); }
 
+  function show(row, language) {
+    var english = language === "en" && Boolean(row.english);
+    var selection = window.getSelection();
+    if (selection && !selection.isCollapsed && selection.rangeCount) {
+      var range = selection.getRangeAt(0);
+      if (range.intersectsNode(row.french) || (row.english && range.intersectsNode(row.english))) {
+        selection.removeAllRanges();
+        document.dispatchEvent(new Event("selectionchange"));
+      }
+    }
+    row.language = english ? "en" : "fr";
+    row.french.hidden = english;
+    if (row.english) row.english.hidden = !english;
+  }
+
+  function setupWriting(root, rows) {
+    var buttons = Array.from(root.querySelectorAll("[data-eo3-section-toggle]"));
+    var onDevice = window.Translator && typeof window.Translator.create === "function";
+    var busy = false;
+    function members(button) {
+      var field = button.dataset.eo3SectionToggle;
+      return field === "all" ? rows : rows.filter(function (row) { return row.key === field; });
+    }
+
+    function sync() {
+      buttons.forEach(function (button) {
+        var group = members(button);
+        var count = group.filter(function (row) { return row.language === "en"; }).length;
+        var missing = group.some(function (row) { return !row.english.textContent; });
+        var available = group.length && (!missing || onDevice);
+        var english = count && count === group.length;
+        button.disabled = busy || !available;
+        button.setAttribute("aria-pressed", english ? "true" : (count ? "mixed" : "false"));
+        button.title = available
+          ? "Afficher " + button.textContent + (english ? " en français" : " en anglais")
+          : button.textContent + " : traduction indisponible pour cette version";
+        button.setAttribute("aria-label", button.title);
+      });
+    }
+
+    // A model published from the database can be newer than the editorial catalogue.
+    // Translate only on request, on this device, and never partially switch a group.
+    async function toggle(button) {
+      var group = members(button);
+      var missing = group.filter(function (row) { return !row.english.textContent; });
+      if (missing.length) {
+        busy = true;
+        button.setAttribute("aria-busy", "true");
+        sync();
+        var translator;
+        try {
+          translator = await window.Translator.create({sourceLanguage: "fr", targetLanguage: "en"});
+          for (var row of missing) {
+            var lines = row.french.textContent.split("\n");
+            for (var index = 0; index < lines.length; index++) {
+              if (!lines[index].trim()) continue;
+              lines[index] = (await translator.translate(lines[index])).trim();
+              if (!lines[index]) throw new Error("Empty translation");
+            }
+            row.english.textContent = lines.join("\n");
+          }
+        } catch (error) {
+          onDevice = false;
+          return;
+        } finally {
+          if (translator && translator.destroy) translator.destroy();
+          button.removeAttribute("aria-busy");
+          busy = false;
+          sync();
+        }
+      }
+      var language = group.every(function (row) { return row.language === "en"; }) ? "fr" : "en";
+      group.forEach(function (row) { show(row, language); });
+      sync();
+    }
+    buttons.forEach(function (button) {
+      button.addEventListener("click", function () { toggle(button); });
+    });
+    sync();
+  }
+
   function setup(root) {
     if (initialized.has(root)) return;
+    var writing = root.hasAttribute("data-ee3-language");
     var controls = root.querySelector("[data-eo3-language-controls]");
-    if (!controls) return;
-    var status = controls.querySelector("[data-eo3-language-status]");
-    var options = Array.from(controls.querySelectorAll("[data-eo3-language-option]"));
-    var ready = root.dataset.eo3LanguageReady === "true";
-    var base = ready ? preferred : "fr";
+    if (!controls && !writing) return;
     var rows = Array.from(root.querySelectorAll("[data-eo3-french]")).filter(function (node) {
       return node.textContent.trim();
     }).map(function (node) {
@@ -27,6 +105,14 @@
       };
     });
     initialized.add(root);
+    if (writing) {
+      setupWriting(root, rows);
+      return;
+    }
+    var status = controls.querySelector("[data-eo3-language-status]");
+    var options = Array.from(controls.querySelectorAll("[data-eo3-language-option]"));
+    var ready = root.dataset.eo3LanguageReady === "true";
+    var base = ready ? preferred : "fr";
     if (!rows.length || rows.length !== Number(root.dataset.eo3LanguageTotal)) {
       controls.hidden = false;
       options.forEach(function (button) {
@@ -39,21 +125,6 @@
     }
     var sectionButtons = Array.from(root.querySelectorAll("[data-eo3-section-toggle]"));
     var argumentButtons = Array.from(root.querySelectorAll("[data-eo3-argument-toggle]"));
-
-    function show(row, language) {
-      var english = language === "en" && Boolean(row.english);
-      var selection = window.getSelection();
-      if (selection && !selection.isCollapsed && selection.rangeCount) {
-        var range = selection.getRangeAt(0);
-        if (range.intersectsNode(row.french) || (row.english && range.intersectsNode(row.english))) {
-          selection.removeAllRanges();
-          document.dispatchEvent(new Event("selectionchange"));
-        }
-      }
-      row.language = english ? "en" : "fr";
-      row.french.hidden = english;
-      if (row.english) row.english.hidden = !english;
-    }
 
     function argumentRows(button) {
       var prefix = "argument-" + button.dataset.eo3ArgumentToggle + "-";
@@ -149,7 +220,7 @@
     instances.forEach(function (instance) {
       if (!instance.root.isConnected) instances.delete(instance);
     });
-    document.querySelectorAll("[data-eo3-language]").forEach(setup);
+    document.querySelectorAll("[data-eo3-language], [data-ee3-language]").forEach(setup);
   }
   refresh();
   new MutationObserver(refresh).observe(document.getElementById("main"), {childList: true, subtree: true});

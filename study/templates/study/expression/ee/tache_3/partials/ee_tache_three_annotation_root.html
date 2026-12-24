@@ -1,4 +1,4 @@
-{% load study_markdown study_links study_speech %}<div class="answer-columns" data-annotation-root data-annotation-source-key="{{ ee_annotation_key }}"{% if ee_annotation_legacy_keys %} data-annotation-legacy-source-keys="{{ ee_annotation_legacy_keys }}"{% endif %}>
+{% load study_markdown study_links study_speech study_response_languages %}{% ee3_language selected_prompt.content_key response_content as ee3_language %}<div class="answer-columns" data-annotation-root data-annotation-source-key="{{ ee_annotation_key }}"{% if ee_annotation_legacy_keys %} data-annotation-legacy-source-keys="{{ ee_annotation_legacy_keys }}"{% endif %}>
       {# Keep the historical whitespace before the documents for saved highlights. #}
       {% if source_documents_html %}
         <section class="card section-card section-card--ee-documents">
@@ -8,11 +8,11 @@
       {% endif %}
 
       {% if ee_response_copy_text %}
-        <section class="card section-card section-card--ee-response" aria-label="Réponse complète" data-read-aloud-scope id="ee3-response-player-text" data-timed-response-parts><header class="ee-response-card__head" data-annotation-exclude>
-            <div class="spine-label">{% if response_content.is_personal %}Ma réponse{% else %}Réponse modèle{% endif %}</div>
+        <section class="card section-card section-card--ee-response" aria-label="Réponse complète" data-read-aloud-scope id="ee3-response-player-text" data-timed-response-parts{% if ee3_language %} data-ee3-language{% if ee3_language.annotation_key %} data-annotation-english-source-key="{{ ee3_language.annotation_key }}"{% endif %}{% endif %}><header class="ee-response-card__head" data-annotation-exclude>
+            <div class="spine-label">{% if response_content.is_personal %}Ma réponse{% else %}{% ee3_heading ee3_language "all" "Réponse modèle" %}{% endif %}</div>
             <div class="ee-response-card__title-row">
               <div>
-                {% if response_content.reformulation %}<h2 class="spine-text">{{ response_content.reformulation }}</h2>{% endif %}
+                {% if response_content.reformulation %}<h2 class="spine-text">{% ee3_text ee3_language "title" response_content.reformulation %}</h2>{% endif %}
                 <p class="muted">Total : {{ ee_response_copy_text|french_wordcount }} mots{% if response_content.reformulation %}, titre compris{% endif %} · 120–180 mots</p>
               </div>
               <div class="writing-response-controls">
@@ -27,14 +27,14 @@
               </div>
             </div>
           </header><div class="ee-response-card__parts" data-read-aloud-text data-read-aloud-value="{{ ee3_reading_text }}" {% speech_attrs ee3_reading_text private=response_content.is_personal %} lang="fr">{% if response_content.position %}<section class="ee-response-part section-card--ee-synthese">
-          <div class="spine-label">Partie 1 — Synthèse <span class="spine-count">· {{ response_content.position|french_wordcount }} mots</span></div>
-          <p class="spine-text">{{ response_content.position }}</p>
+          <div class="spine-label">{% ee3_heading ee3_language "synthesis" "Partie 1 — Synthèse" %} <span class="spine-count">· {{ response_content.position|french_wordcount }} mots</span></div>
+          <p class="spine-text">{% ee3_text ee3_language "synthesis" response_content.position %}</p>
         </section>
       {% endif %}
 
       {% if response_content.position_claire %}
         <section class="ee-response-part section-card--ee-point-de-vue">
-          <div class="spine-label">Partie 2 — Point de vue personnel <span class="spine-count">· {{ response_content.position_claire|french_wordcount }} mots</span></div>
+          <div class="spine-label">{% ee3_heading ee3_language "opinion" "Partie 2 — Point de vue personnel" %} <span class="spine-count">· {{ response_content.position_claire|french_wordcount }} mots</span></div>
           {% include "study/expression/ee/tache_3/partials/point_de_vue.html" %}        </section>
       {% endif %}</div></section>{% endif %}
       </div>

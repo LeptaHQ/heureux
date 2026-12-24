@@ -258,21 +258,14 @@
 .co .eo3-speed__menu button { min-height: 40px; }
 .co-answer, .co-feedback { margin-top: 1rem; }
 .ce-document { min-width: 0; line-height: 1.5; overflow-wrap: anywhere; }
-.ce-document p { clear: both; margin: .9rem 0 0; font-size: 1.1rem; }
-.ce-zoom { position: relative; float: right; margin: .35rem .35rem .15rem .55rem; }
-.ce-zoom[aria-pressed="true"] svg path:last-child { display: none; }
+.ce-document p { margin: .9rem 0 0; font-size: 1rem; }
 .ce-reading-card {
-  --ce-size: 1.15rem;
+  --ce-size: 1rem;
   font-size: calc(var(--ce-size) * var(--reader-scale, 1));
   line-height: var(--reader-leading, 1.65);
-  cursor: zoom-in;
   padding-block: .5rem;
 }
-.ce-zoom[aria-pressed="true"] + .ce-reading-card {
-  font-size: calc(var(--ce-size) * var(--reader-scale, 1) * 1.4);
-  cursor: zoom-out;
-}
-.ce-reading-card mark {
+.ce-reading-card mark:not(.user-highlight) {
   color: inherit;
   background: color-mix(in srgb, var(--success) 24%, var(--surface));
   text-decoration: underline var(--success);
@@ -280,14 +273,14 @@
 }
 .ce-reading-card--article { font-family: Georgia, "Times New Roman", serif; }
 .ce-reading-card--book {
-  --ce-size: 1.25rem;
+  --ce-size: 1.0625rem;
   font-family: var(--font-serif);
   text-indent: 1.5em;
   line-height: var(--reader-leading, 1.8);
 }
 .ce-reading-card--letter { padding: .75rem 1rem; border-left: 2px solid var(--co-line); }
 .ce-reading-card--message, .ce-reading-card--notice, .ce-reading-card--poster {
-  --ce-size: 1.0625rem;
+  --ce-size: .9375rem;
   font-family: system-ui, sans-serif;
   padding: .75rem 1rem;
 }
@@ -305,20 +298,19 @@
 }
 .ce-reading-card--menu { border-block-style: double; border-block-width: 4px; }
 .ce-reading-card--ticket {
-  --ce-size: 1rem;
+  --ce-size: .9375rem;
   font-family: ui-monospace, monospace;
   border-block: 1px dashed var(--border-strong);
   padding: .75rem;
 }
-.ce-reading-card--image, .ce-document:has(> a.ce-reading-card) { overflow-x: auto; }
-.ce-reading-image, a.ce-reading-card {
+.ce-reading-card--image, a.ce-reading-card {
   position: relative;
   display: block;
+  max-width: 32rem;
+  margin-inline: auto;
   padding: 0;
   isolation: isolate;
 }
-.ce-zoom[aria-pressed="true"] + .ce-reading-card .ce-reading-image,
-a.ce-reading-card[aria-pressed="true"] { width: 160%; cursor: zoom-out; }
 .ce-reading-card img { display: block; width: 100%; height: auto; }
 .ce-reading-card svg {
   position: absolute;

@@ -66,17 +66,6 @@
   });
 
   if (listening || library) {
-    main.addEventListener("click", function (event) {
-      var target = event.target.closest(".ce-zoom, .ce-reading-card");
-      if (!target) return;
-      event.preventDefault();
-      if (!target.matches(".ce-zoom") && !window.getSelection().isCollapsed) return;
-      var button = target.closest(".ce-document").querySelector(".ce-zoom") || target;
-      var enlarged = button.getAttribute("aria-pressed") === "true";
-      button.setAttribute("aria-pressed", String(!enlarged));
-      button.title = enlarged ? "Agrandir le document" : "Réduire le document";
-    });
-
     var session = library || listening.querySelector(".co-session");
     if (session) {
       // The player can change when a recording is prepared or a download is opened.

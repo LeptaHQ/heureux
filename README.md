@@ -587,8 +587,8 @@ such as `ce-test-1`, its catalogue number, `expected_question_count` (normally
   published notebook.
 
 CE shares CO’s test tables, question navigation, history and corrections.
-The selectable French passage and prompt replace the player. Click the passage
-or its magnifier to enlarge or reduce it in place. Keep published image files
+The selectable French passage and prompt replace the player. Select text in
+the passage to highlight it. Keep published image files
 for earlier saved attempts that still refer to them. Choose an answer or
 use **Voir la réponse** (no credit) to see the English translation and notes.
 Practice runs in ascending order and keeps each attempt’s original corrections.

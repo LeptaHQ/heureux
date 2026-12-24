@@ -1,25 +1,16 @@
 {% load static study_markdown %}
 <div class="ce-document" lang="fr">
-  <button type="button" class="icon-button ce-zoom" aria-pressed="false" aria-label="Agrandir le document" title="Agrandir le document">
-    <svg viewBox="0 0 24 24" aria-hidden="true">
-      <circle cx="10" cy="10" r="7"/>
-      <path d="M15 15l6 6M7 10h6"/>
-      <path d="M10 7v6"/>
-    </svg>
-  </button>
   {% if question.reading.image %}
     {# Saved attempts can still contain the original image and its coordinates. #}
     <div class="ce-reading-card ce-reading-card--image">
-      <div class="ce-reading-image">
-        <img src="{% static question.reading.image %}" alt="{% if review %}{{ question.reading.image_alt }}{% else %}Document de la question {{ question.number }}{% endif %}"{% if lazy %} loading="lazy"{% endif %}>
-        {% if review and question.reading.evidence %}
-          <svg viewBox="0 0 1320 {{ question.reading.evidence.height }}" aria-hidden="true">
-            {% for x, y, width, height in question.reading.evidence.rects %}
-              <rect x="{{ x }}" y="{{ y }}" width="{{ width }}" height="{{ height }}" rx="6"/>
-            {% endfor %}
-          </svg>
-        {% endif %}
-      </div>
+      <img src="{% static question.reading.image %}" alt="{% if review %}{{ question.reading.image_alt }}{% else %}Document de la question {{ question.number }}{% endif %}"{% if lazy %} loading="lazy"{% endif %}>
+      {% if review and question.reading.evidence %}
+        <svg viewBox="0 0 1320 {{ question.reading.evidence.height }}" aria-hidden="true">
+          {% for x, y, width, height in question.reading.evidence.rects %}
+            <rect x="{{ x }}" y="{{ y }}" width="{{ width }}" height="{{ height }}" rx="6"/>
+          {% endfor %}
+        </svg>
+      {% endif %}
     </div>
   {% else %}
     <div class="ce-reading-card ce-reading-card--{{ question.reading.layout|default:'article' }}">

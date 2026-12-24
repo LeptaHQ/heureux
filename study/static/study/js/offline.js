@@ -350,6 +350,8 @@
     const fragment = document.createElement("template");
     // Only authenticated, encrypted fragments from the dedicated read-only template.
     fragment.innerHTML = item.html;
+    // Older downloads included a magnifier or a link to the full-size image.
+    fragment.content.querySelector(".ce-zoom")?.remove();
     const image = fragment.content.querySelector(".ce-reading-card img, .co-picture");
     if (image) {
       const src = await mediaUrl(image.getAttribute("src"), token);
@@ -359,10 +361,9 @@
         img.src = src;
         const link = img.closest("a.ce-reading-card");
         if (link) {
-          link.removeAttribute("target");
-          link.href = src;
-          link.title = "Agrandir le document";
-          link.setAttribute("aria-label", link.title);
+          link.removeAttribute("href");
+          link.removeAttribute("title");
+          link.querySelector(".sr-only")?.remove();
         }
       }
     }

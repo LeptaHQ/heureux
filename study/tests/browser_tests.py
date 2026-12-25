@@ -633,6 +633,11 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(card).to_contain_text("Faites connaissance")
         expect(card.locator("img, mark")).to_have_count(0)
         expect(self.page.locator(".ce-document button")).to_have_count(0)
+        self.assertTrue(self.page.locator(".ce-document p strong").evaluate("""async prompt => {
+          const style = getComputedStyle(prompt);
+          const fonts = await document.fonts.load(`${style.fontWeight} ${style.fontSize} ${style.fontFamily}`);
+          return fonts.some(font => font.family === "Inter" && font.status === "loaded");
+        }"""))
         size = card.evaluate("el => getComputedStyle(el).fontSize")
         card.tap()
         expect(card).to_have_css("font-size", size)

@@ -45,6 +45,7 @@ from ..models import (
 from study.accounts.permissions import is_account_admin
 from study.accounts.services import acquire_study_data_lock
 from study.audio import listening
+from study.catalogue import registry
 from study.catalogue.loader import FIRST_CUSTOM_TEST
 from study.db.querysets import custom_comprehension_tests, listening_attempt_page
 from study.expression.subject_retries import subject_retry_key
@@ -1364,6 +1365,44 @@ def _wants_feedback(request):
     return request.method == "POST" and request.headers.get("X-Requested-With") == "fetch"
 
 
+def _reading_transcriptions(questions):
+    """Render known image snapshots as text without changing the saved attempt or its grading."""
+    matches = {}
+    for saved in questions:
+        image = saved.get("reading", {}).get("image")
+        if not image or not saved.get("id"):
+            continue
+        correct = [choice["letter"] for choice in saved["choices"] if choice["is_correct"]]
+        if len(correct) != 1:
+            continue
+        source = (saved.get("content_key"), image, saved.get("prompt_fr"), correct[0])
+        match = registry.legacy_reading_cards().get(source)
+        if match:
+            key, digest = match
+            matches[key] = (saved, correct[0], digest)
+
+    transcriptions = {}
+    if not matches:
+        return transcriptions
+    rows = ComprehensionQuestion.objects.filter(
+        content_key__in=matches, choices__is_correct=True, choices__is_active=True,
+    ).order_by().values_list(
+        "content_key", "passage_fr", "prompt_fr", "listening__reading", "choices__letter", "choices__text_fr",
+    )
+    for key, passage, prompt, reading, letter, answer in rows:
+        saved, expected_letter, digest = matches[key]
+        if letter != expected_letter or registry.reading_card_digest(passage, prompt, answer) != digest:
+            continue
+        evidence = reading.get("evidence") if reading else None
+        if not isinstance(evidence, list) or "".join(text for text, _ in evidence) != passage:
+            continue
+        transcriptions[saved["id"]] = {
+            **saved, "passage_fr": passage,
+            "reading": {"layout": reading.get("layout"), "evidence": evidence},
+        }
+    return transcriptions
+
+
 def _comprehension_question_response(request, context):
     attempt = context.get("attempt")
     question = context["question"]
@@ -1372,6 +1411,8 @@ def _comprehension_question_response(request, context):
     context["listening"] = oral
     notebook = "listening" if oral else "reading"
     context["notebook"] = question.get(notebook, {}) if attempt else getattr(question, notebook)
+    if attempt and not oral and context["notebook"].get("image"):
+        context["question"] = _reading_transcriptions([question]).get(question.get("id"), question)
     if attempt and (oral or attempt.is_simulation):
         context["question_points"] = COMPREHENSION_POINTS[question["number"]]
     context["next_action"] = "Question suivante" if context.get("answer") or context.get("quick_review") else "Passer"
@@ -2123,9 +2164,9 @@ def comprehension_results(
             for answer in submitted_answers
         ]
     review_items = []
-    recordings = listening.snapshot_players(
-        [question for _, question, _ in reviewed], user=request.user,
-    ) if mode == ComprehensionMode.ORALE else {}
+    questions = [question for _, question, _ in reviewed]
+    recordings = listening.snapshot_players(questions, user=request.user) if mode == ComprehensionMode.ORALE else {}
+    transcriptions = _reading_transcriptions(questions) if mode == ComprehensionMode.ECRITE else {}
     marked_ids = _comprehension_study_marked_ids(
         request.user,
         [pk for pk, _, _ in reviewed],
@@ -2150,7 +2191,7 @@ def comprehension_results(
             result = "réponse consultée"
         review_items.append(
             {
-                "question": question,
+                "question": transcriptions.get(question_id, question),
                 "notebook": question.get("listening" if mode == ComprehensionMode.ORALE else "reading", {}),
                 "points": points,
                 "listening_audio": recordings.get(question_id),

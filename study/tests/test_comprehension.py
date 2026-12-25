@@ -9,6 +9,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from django.contrib.auth import get_user_model
+from django.contrib.staticfiles import finders
 from django.core.exceptions import ValidationError
 from django.db import IntegrityError, connection, transaction
 from django.db.migrations.executor import MigrationExecutor
@@ -17,6 +18,7 @@ from django.urls import reverse
 
 from study.audio import listening
 from study.catalogue import loader as content
+from study.catalogue import registry as catalogue
 from study.management.commands.import_content import Command
 from study.models import (
     Annotation,
@@ -218,6 +220,34 @@ class ComprehensionContentTests(SimpleTestCase):
                 for question in test.questions
             )
         )
+
+    def test_legacy_reading_cards_match_both_editions_and_the_reviewed_transcriptions(self):
+        questions = {
+            q.content_key: q
+            for test in content.load_comprehension_tests()
+            if test.mode == "ecrite" and (test.number <= 40 or 101 <= test.number <= 104)
+            for q in test.questions
+        }
+        current, previous = set(), {}
+        for (source, image, prompt, answer), (key, digest) in catalogue.legacy_reading_cards().items():
+            question = questions[key]
+            correct = next(c for c in question.choices if c.is_correct)
+            self.assertTrue(finders.find(image), source)
+            self.assertTrue(prompt, source)
+            self.assertEqual(answer, correct.letter, source)
+            self.assertEqual(digest, catalogue.reading_card_digest(
+                question.passage_fr, question.prompt_fr, correct.text_fr,
+            ), key)
+            if source == key:
+                current.add(key)
+            else:
+                previous[source] = key
+        self.assertEqual(current, set(questions))
+        renumbered = {13: 104, 18: 102, 28: 103, 37: 101, 41: 28, 42: 13, 43: 37, 44: 18}
+        self.assertEqual(previous, {
+            f"ce:ce-test-{old}:q{number:02d}": f"ce:ce-test-{new}:q{number:02d}"
+            for old, new in renumbered.items() for number in range(1, 40)
+        })
 
     def test_reading_notebook_keeps_bilingual_paragraphs_and_original_numbers_without_audio(self):
         overview, section = READING_NOTEBOOK.split("\n\n", 1)
@@ -1341,6 +1371,50 @@ class ComprehensionImportTests(TestCase):
             self.assertContains(page, "<strong>meet people from other countries</strong>")
             self.assertContains(page, "Traduction anglaise")
             self.assertNotContains(page, "Transcription française")
+
+    def test_saved_reading_images_show_matching_text_and_evidence_without_rewriting_answers(self):
+        notebook = next(t for t in content.load_comprehension_tests() if t.slug == "ce-test-2")
+        notebook = replace(notebook, questions=notebook.questions[-2:], expected_question_count=2)
+        images = ("study/images/ce/3c3362d7b06d9bb6a549.webp", "study/images/ce/19695ff6c5b4876dcf28.webp")
+        old = tuple(
+            replace(
+                q, passage_fr="", reading={"image": image, "title": q.reading["title"]},
+                correct_explanation="Original explanation.",
+            )
+            for q, image in zip(notebook.questions, images)
+        )
+        command = Command()
+        command._import_comprehension_tests([replace(notebook, questions=old)])
+        self.client.force_login(factories.make_user())
+        test = ComprehensionTest.objects.get()
+        first = self.client.post(reverse("study:comprehension_start", args=[test.slug])).url
+        self.client.post(first, {"action": "reveal"})
+        attempt = test.attempts.get()
+        last = reverse("study:comprehension_question", args=[test.slug, attempt.pk, 39])
+        self.assertContains(self.client.get(last), images[1])
+
+        command._import_comprehension_tests([notebook])
+        before = self.client.get(last)
+        self.assertContains(before, "L’histoire des sociétés humaines")
+        self.assertNotContains(before, "<mark>")
+        wrong = test.questions.get(number=39).choices.get(letter="B")
+        feedback = self.client.post(last, {"choice": wrong.pk}, HTTP_X_REQUESTED_WITH="fetch")
+        results = self.client.get(reverse("study:comprehension_results", args=[test.slug, attempt.pk]))
+        for page in (feedback, self.client.get(feedback["Content-Location"]), results):
+            self.assertNotContains(page, "ce-reading-card--image")
+            self.assertContains(page, "<mark>justifiée par un discours sophistiqué</mark>")
+            self.assertContains(page, "<mark>un mélange de sincérité et d’hypocrisie</mark>")
+            self.assertContains(page, "Votre choix : B · Bonne réponse : D")
+            self.assertContains(page, "Original explanation.")
+        self.assertContains(results, "<mark>il perd</mark>")
+        self.assertContains(results, "<mark>il gagne</mark>")
+        attempt.refresh_from_db()
+        self.assertEqual(attempt.score, 0)
+        self.assertEqual(attempt.content_snapshot["questions"][1]["reading"]["image"], images[1])
+        self.assertEqual(attempt.answers.get(question=wrong.question).question_snapshot["reading"]["image"], images[1])
+
+        test.questions.filter(number=39).update(prompt_fr="A different question about the same article.")
+        self.assertContains(self.client.get(feedback["Content-Location"]), images[1])
 
     def test_first_reading_notebook_has_unscored_review_and_pinned_corrections(self):
         command = Command()

@@ -62,7 +62,7 @@ Compare *plutôt que* in Q36 with *non seulement… mais aussi* in Q33. In which
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’histoire des sociétés humaines tourne autour de la recherche d’un monde plus juste. Les idéologies religieuses et politiques ont toujours visé une certaine forme de justice et d’égalité. Les êtres humains ont besoin de donner un sens à leur existence, notamment sociale : ils se soucient forcément de la vie des autres et veulent trouver une raison d’être à l’état de la société. Aucune élite ne peut se contenter de posséder davantage d’argent ou de pouvoir que les autres de façon explicitement arbitraire. De ce fait, l’organisation sociale est expliquée et ==justifiée== par un discours sophistiqué. Ce discours doit être ==un minimum plausible== et repose souvent sur un mélange de ==sincérité et d’hypocrisie==.
+L’histoire des sociétés humaines tourne autour de la recherche d’un monde plus juste. Les idéologies religieuses et politiques ont toujours visé une certaine forme de justice et d’égalité. Les êtres humains ont besoin de donner un sens à leur existence, notamment sociale : ils se soucient forcément de la vie des autres et veulent trouver une raison d’être à l’état de la société. Aucune élite ne peut se contenter de posséder ==davantage d’argent ou de pouvoir que les autres== de façon explicitement arbitraire. De ce fait, l’organisation sociale est expliquée et ==justifiée par un discours sophistiqué==. Ce discours doit être ==un minimum plausible== et repose souvent sur ==un mélange de sincérité et d’hypocrisie==.
 
 **Question 39.** Qu'explique l'auteur sur les inégalités ?
 

@@ -3,7 +3,8 @@ var CACHE = "heureux-v392";
 var SHELL = [
   "{% url 'offline' %}",
   "{% static 'study/css/app.css' %}?v=379",
-  "{% static 'study/css/listening.css' %}?v=37",
+  "{% static 'study/css/listening.css' %}?v=38",
+  "{% static 'study/fonts/inter-latin-wght-normal.woff2' %}?v=1",
   "{% static 'study/js/theme-init.js' %}?v=12",
   "{% static 'study/js/audio/speech.js' %}?v=7",
   "{% static 'study/js/audio/audio-pin.js' %}?v=17",

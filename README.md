@@ -588,12 +588,22 @@ such as `ce-test-1`, its catalogue number, `expected_question_count` (normally
 
 CE shares CO’s test tables, question navigation, history and corrections.
 The selectable French passage and prompt replace the player. Select text in
-the passage to highlight it. Keep published image files
-for earlier saved attempts that still refer to them. Choose an answer or
+the passage to highlight it. Articles and question prompts use the bundled
+Inter font; choices and explanations keep the site’s serif font. Other
+document types retain their own typography. Choose an answer or
 use **Voir la réponse** (no credit) to see the English translation and notes.
 Practice runs in ascending order and keeps each attempt’s original corrections.
 Quick review is unscored. Batches hold five tests and appear as tests become
 available. Separate 50-entry review decks in `ce/vocabulary/` are optional.
+
+Earlier attempts saved images instead of text. `ce/legacy_cards.tsv` matches
+the original question key (including pre-renumbering keys), image, French
+prompt and correct letter to a reviewed transcription. Matching cards display
+the text and its evidence without rewriting saved answers. Keep the original
+images as a fallback. After verifying a correction against the original image,
+update `transcription_sha256` with `registry.reading_card_digest` using the
+French passage without `==` markers, prompt and correct answer text. Never
+reuse a row for a different question.
 
 **Simulation → Compréhension écrite** gives you 60 minutes for 39 questions.
 The clock starts with **Démarrer** and keeps running if you leave or reload.

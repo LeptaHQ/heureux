@@ -1,4 +1,4 @@
-"""Process-local catalogues for source-controlled bundled expression content.
+"""Process-local catalogues for source-controlled bundled study content.
 
 Requests share frozen parser records and read-only indexes, never ORM objects
 or learner state. Deploys that change bundled content must restart workers;
@@ -8,6 +8,8 @@ Use content_loader directly for custom paths, validation and content imports.
 
 from __future__ import annotations
 
+import csv
+import hashlib
 from collections.abc import Mapping
 from dataclasses import dataclass
 from functools import lru_cache
@@ -207,6 +209,27 @@ def ee_writing_sources_by_slug(
     )
 
 
+def reading_card_digest(passage: str, prompt: str, correct_answer: str) -> str:
+    return hashlib.sha256("\n".join((passage, prompt, correct_answer)).encode()).hexdigest()
+
+
+@lru_cache(maxsize=1)
+def legacy_reading_cards() -> Mapping[tuple[str, str, str, str], tuple[str, str]]:
+    """Index both editions: renumbering moved some passages and reused their old keys."""
+    path = content.COMPREHENSION_DIR / "ce" / "legacy_cards.tsv"
+    cards = {}
+    with path.open(encoding="utf-8", newline="") as handle:
+        for row in csv.DictReader(handle, delimiter="\t"):
+            for key in (row["content_key"], row["previous_key"]):
+                if not key:
+                    continue
+                source = (key, row["image"], row["prompt_fr"], row["answer"])
+                if source in cards:
+                    raise ValueError(f"Duplicate legacy reading card: {key}")
+                cards[source] = (row["content_key"], row["transcription_sha256"])
+    return MappingProxyType(cards)
+
+
 def clear_catalogue_cache() -> None:
     """Discard all shared catalogue entries, including their derived indexes."""
     _eo3_source_catalogue.cache_clear()
@@ -230,4 +253,5 @@ def clear_catalogue_cache() -> None:
     ee_writing_categories.cache_clear()
     ee_tache_three_sources_by_key.cache_clear()
     ee_writing_sources_by_slug.cache_clear()
+    legacy_reading_cards.cache_clear()
     content.ee_writing_canonical_slug_by_slug.cache_clear()

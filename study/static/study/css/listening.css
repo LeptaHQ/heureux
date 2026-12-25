@@ -1,3 +1,10 @@
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/inter-latin-wght-normal.woff2?v=1") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
 .co {
   --co-line: color-mix(in srgb, var(--ce-blue) 22%, var(--border));
   --co-tint: color-mix(in srgb, var(--ce-blue-soft) 62%, var(--surface));
@@ -258,7 +265,10 @@
 .co .eo3-speed__menu button { min-height: 40px; }
 .co-answer, .co-feedback { margin-top: 1rem; }
 .ce-document { min-width: 0; line-height: 1.5; overflow-wrap: anywhere; }
-.ce-document p { margin: .9rem 0 0; font-size: 1rem; }
+.ce-document > p, .ce-reading-card--article {
+  font-family: "Inter", system-ui, sans-serif;
+}
+.ce-document > p { margin: .9rem 0 0; font-size: calc(1rem * var(--reader-scale, 1)); }
 .ce-reading-card {
   --ce-size: 1rem;
   font-size: calc(var(--ce-size) * var(--reader-scale, 1));
@@ -271,7 +281,7 @@
   text-decoration: underline var(--success);
   text-underline-offset: .15em;
 }
-.ce-reading-card--article { font-family: Georgia, "Times New Roman", serif; }
+.ce-reading-card--article { max-width: 76ch; }
 .ce-reading-card--book {
   --ce-size: 1.0625rem;
   font-family: var(--font-serif);

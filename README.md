@@ -587,10 +587,10 @@ such as `ce-test-1`, its catalogue number, `expected_question_count` (normally
   published notebook.
 
 CE shares CO’s test tables, question navigation, history and corrections.
-The selectable French passage and prompt replace the player. Select text in
-the passage to highlight it. Articles and question prompts use the bundled
-Inter font; choices and explanations keep the site’s serif font. Other
-document types retain their own typography. Choose an answer or
+The French passage replaces the player, with the question just below the
+reading panel. Select text in the passage to highlight it. Articles use the
+bundled Inter font; prompts, choices and explanations keep the site’s serif
+font. Other document types retain their own typography. Choose an answer or
 use **Voir la réponse** (no credit) to see the English translation and notes.
 Practice runs in ascending order and keeps each attempt’s original corrections.
 Quick review is unscored. Batches hold five tests and appear as tests become

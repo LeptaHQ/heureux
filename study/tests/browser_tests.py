@@ -633,11 +633,9 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(card).to_contain_text("Faites connaissance")
         expect(card.locator("img, mark")).to_have_count(0)
         expect(self.page.locator(".ce-document button")).to_have_count(0)
-        self.assertTrue(self.page.locator(".ce-document p strong").evaluate("""async prompt => {
-          const style = getComputedStyle(prompt);
-          const fonts = await document.fonts.load(`${style.fontWeight} ${style.fontSize} ${style.fontFamily}`);
-          return fonts.some(font => font.family === "Inter" && font.status === "loaded");
-        }"""))
+        self.assertTrue(self.page.evaluate("async () => (await document.fonts.load('1rem Inter')).length > 0"))
+        choice_font = self.page.locator(".co-choice").first.evaluate("el => getComputedStyle(el).fontFamily")
+        expect(self.page.locator(".ce-document p strong")).to_have_css("font-family", choice_font)
         size = card.evaluate("el => getComputedStyle(el).fontSize")
         card.tap()
         expect(card).to_have_css("font-size", size)
@@ -16810,6 +16808,10 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(card.locator("img, mark")).to_have_count(0)
         passage = card.inner_text()
         expect(self.page.locator(".ce-document button")).to_have_count(0)
+        choice = self.page.locator(".co-choice").first
+        expect(card).to_have_css("background-color", choice.evaluate("el => getComputedStyle(el).backgroundColor"))
+        expect(self.page.locator(".ce-document")).to_have_css("background-color", "rgba(0, 0, 0, 0)")
+        self.assertEqual(self.page.locator(".ce-document > p").bounding_box()["x"], choice.bounding_box()["x"])
         size = card.evaluate("el => getComputedStyle(el).fontSize")
         card.tap()
         expect(card).to_have_css("font-size", size)

@@ -265,15 +265,13 @@
 .co .eo3-speed__menu button { min-height: 40px; }
 .co-answer, .co-feedback { margin-top: 1rem; }
 .ce-document { min-width: 0; line-height: 1.5; overflow-wrap: anywhere; }
-.ce-document > p, .ce-reading-card--article {
-  font-family: "Inter", system-ui, sans-serif;
-}
-.ce-document > p { margin: .9rem 0 0; font-size: calc(1rem * var(--reader-scale, 1)); }
+.ce-document > p { margin: .9rem 0 0; font-size: calc(1.0625rem * var(--reader-scale, 1)); }
 .ce-reading-card {
-  --ce-size: 1rem;
+  --ce-size: 1.125rem;
   font-size: calc(var(--ce-size) * var(--reader-scale, 1));
   line-height: var(--reader-leading, 1.65);
-  padding-block: .5rem;
+  padding: clamp(.75rem, 2vw, 1rem);
+  background: var(--surface);
 }
 .ce-reading-card mark:not(.user-highlight) {
   color: inherit;
@@ -281,16 +279,19 @@
   text-decoration: underline var(--success);
   text-underline-offset: .15em;
 }
-.ce-reading-card--article { max-width: 76ch; }
+.ce-reading-card--article {
+  max-width: 76ch;
+  font-family: "Inter", system-ui, sans-serif;
+}
 .ce-reading-card--book {
-  --ce-size: 1.0625rem;
+  --ce-size: 1.1875rem;
   font-family: var(--font-serif);
   text-indent: 1.5em;
   line-height: var(--reader-leading, 1.8);
 }
 .ce-reading-card--letter { padding: .75rem 1rem; border-left: 2px solid var(--co-line); }
 .ce-reading-card--message, .ce-reading-card--notice, .ce-reading-card--poster {
-  --ce-size: .9375rem;
+  --ce-size: 1.0625rem;
   font-family: system-ui, sans-serif;
   padding: .75rem 1rem;
 }
@@ -308,7 +309,7 @@
 }
 .ce-reading-card--menu { border-block-style: double; border-block-width: 4px; }
 .ce-reading-card--ticket {
-  --ce-size: .9375rem;
+  --ce-size: 1.0625rem;
   font-family: ui-monospace, monospace;
   border-block: 1px dashed var(--border-strong);
   padding: .75rem;

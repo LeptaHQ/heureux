@@ -1,4 +1,4 @@
-"""Editorial English for the displayed EE3 model, including equivalent subjects."""
+"""Editorial English for the displayed writing model, including equivalent subjects."""
 
 import hashlib
 import json
@@ -12,14 +12,26 @@ from study.catalogue import loader, registry
 logger = logging.getLogger(__name__)
 
 
-@lru_cache(maxsize=1)
-def _translations():
-    path = loader.EE_TACHE_THREE_DIR / "translations.en.json"
+@lru_cache(maxsize=2)
+def _translations(tache=3):
+    path = loader.EE_TACHE_DIRS[tache] / "translations.en.json"
     try:
         return json.loads(path.read_text(encoding="utf-8"))
     except (OSError, ValueError):
-        logger.error("EE3 saved translations are invalid or inaccessible.", exc_info=True)
+        logger.error("EE%s saved translations are invalid or inaccessible.", tache, exc_info=True)
         return {}
+
+
+def ee2_model_language(slug, body):
+    revision = hashlib.sha256(body.replace("\r\n", "\n").encode()).hexdigest()[:16]
+    key = f"{slug}:{revision}"
+    english = _translations(2).get(key)
+    if not english:
+        return None
+    return {
+        "body": english,
+        "annotation_key": "english:ee2:" + hashlib.sha256(f"{key}:{english}".encode()).hexdigest()[:32],
+    }
 
 
 def _translate(text, translations):

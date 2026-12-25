@@ -88,7 +88,8 @@ from study.expression.ee.formulations.catalogue import CONTENT_KEY_PREFIXES, get
 from study.expression.ee.formulations.progress import (
     LANGUAGE_CONTENT_KEY_PREFIXES, formulation_progress,
 )
-from study.expression.ee.audio import response_players, response_sources, tache_three_source
+from study.expression.ee.audio import narration_text, response_players, response_sources, tache_three_source
+from study.expression.ee.languages import ee2_model_language
 from study.expression.ee.prompts import display_writing_prompt
 from study.expression.overview import (
     expression_overview_summaries, writing_occurrence_progress,
@@ -3699,6 +3700,7 @@ def _canonical_writing_sujet(task, sujet, tache):
 def _writing_answers(sujet, canonical, tache, personal=None):
     cards = writing_model_versions(canonical)
     texts = {card["copy_key"]: card["content"]["body"] for card in cards}
+    language = ee2_model_language(canonical.slug, texts["model-1"]) if tache == 2 and cards else None
     if personal is not None:
         texts["personal"] = personal.body
     players = {}
@@ -3708,6 +3710,8 @@ def _writing_answers(sujet, canonical, tache, personal=None):
         ))
     return {
         "primary_version": cards[0]["content"] if cards else None,
+        "model_language": language,
+        "model_reading_text": narration_text(texts["model-1"]) if language else "",
         "model_audio": players.get("model-1"),
         "personal_audio": players.get("personal"),
         "response_copy_texts": texts,

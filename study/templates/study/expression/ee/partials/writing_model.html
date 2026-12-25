@@ -1,14 +1,14 @@
-{% load study_markdown %}
+{% load study_markdown study_response_languages %}
 {% if personal %}
   {% include "study/expression/ee/partials/writing_response_player.html" with main=False audio=model_audio copy_key="model-1" %}
 {% else %}
   {% include "study/expression/ee/partials/writing_response_player.html" with main=True audio=model_audio %}
 {% endif %}
-<section class="card section-card section-card--model" data-read-aloud-scope aria-labelledby="t1-model-label">
+<section class="card section-card section-card--model" data-read-aloud-scope aria-labelledby="t1-model-label"{% if model_language %} data-ee2-language{% endif %}>
   <div class="response-batches__head">
-    <div class="spine-label" id="t1-model-label">Réponse modèle</div>
+    <div class="spine-label" id="t1-model-label">{% ee3_heading model_language "all" "Réponse modèle" %}</div>
     {% include "study/expression/ee/partials/writing_response_controls.html" with private=False audio=model_audio copy_key="model-1" copy_label="Copier la réponse modèle" %}
   </div>
-  {% include "study/expression/ee/partials/writing_response_body.html" with body=primary_version.body private=False audio=model_audio copy_key="model-1" %}
+  {% include "study/expression/ee/partials/writing_response_body.html" with body=primary_version.body private=False audio=model_audio copy_key="model-1" language=model_language %}
   <p class="muted">{{ primary_version.body|french_wordcount }} mots</p>
 </section>

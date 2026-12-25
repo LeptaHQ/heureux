@@ -20,6 +20,7 @@ from study.expression.ee import audio as writing_audio
 from study.expression.ee.formulations.catalogue import get_ee_formulations
 from study.expression.ee.formulations.languages import formulation_language_for
 from study.expression.ee.formulations.vocabulary import formulation_vocabulary_for
+from study.expression.ee.languages import ee2_model_language
 from study.expression.ee.prompts import display_writing_prompt
 from study.expression.ee.responses import writing_model_versions
 from study.expression.eo.history import preferred_personals
@@ -254,6 +255,9 @@ def _writing(user, task, slug, audio):
             row["copy_key"]: {"body": row["content"]["body"], "personal": False}
             for row in cards
         }
+        if number == 2 and cards:
+            model = answers["model-1"]
+            model["language"] = ee2_model_language(source.slug, model["body"])
         if own:
             answers = {"personal": {"body": own.body, "personal": True}, **answers}
         if audio:

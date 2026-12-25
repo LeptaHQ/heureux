@@ -13,6 +13,7 @@ from study.catalogue import loader as content
 from study.accounts.services import provision_user_study_data
 from study.expression.ee.formulations.catalogue import get_ee_formulations
 from study.expression.ee.formulations.progress import formulation_language_content_key
+from study.expression.ee.languages import ee2_model_language
 from study.expression.ee.prompts import display_writing_prompt
 from study.management.commands.import_content import Command
 from study.models import (
@@ -71,6 +72,22 @@ _SUBJUNCTIVE_TRIGGER_RE = re.compile(
 
 
 class EeWritingContentTests(SimpleTestCase):
+    def test_ee2_english_matches_only_the_started_models_and_their_current_text(self):
+        unstarted = {"mars-combinaison-9", "decembre-combinaison-6", "decembre-combinaison-15"}
+        for category in content.load_ee_writing_categories(2):
+            for sujet in category.sujets:
+                if not sujet.versions:
+                    continue
+                with self.subTest(slug=sujet.slug):
+                    body = sujet.versions[0].body.replace("\r\n", "\n")
+                    language = ee2_model_language(sujet.slug, body)
+                    if sujet.slug in unstarted:
+                        self.assertIsNone(language)
+                        continue
+                    self.assertTrue(language["body"].strip())
+                    self.assertEqual(re.findall(r"\n+", language["body"]), re.findall(r"\n+", body))
+                    self.assertIsNone(ee2_model_language(sujet.slug, body + " Texte modifié."))
+
     def test_prompt_display_removes_only_leading_extraction_labels(self):
         question = "Vivre avec une personne âgée : comment faire ?"
         for prefix in (
@@ -1701,6 +1718,29 @@ class EeWritingPageTests(TestCase):
                         sujet=alias,
                     ).exists()
                 )
+
+    def test_ee2_equivalents_share_english_only_on_the_model_including_edit_and_offline(self):
+        task = self.tasks[2]
+        canonical = task.writing_sujets.get(slug="mars-combinaison-7")
+        alias = task.writing_sujets.get(slug="juillet-combinaison-12")
+        PersonalWritingResponse.objects.create(user=self.user, sujet=canonical, body="Mon texte privé.")
+        pack = self.client.get(reverse("study:offline_theme", args=["ee", task.slug, canonical.category])).json()
+        for sujet in (canonical, alias):
+            args = ["ee", task.slug, sujet.pk]
+            url = reverse("study:writing_sujet_detail", args=args)
+            for html in (
+                self.client.get(url).content.decode(),
+                self.client.get(reverse("study:writing_sujet_edit", args=args)).content.decode(),
+                next(item["html"] for item in pack["items"] if item["url"] == url),
+            ):
+                self.assertEqual(html.count('data-eo3-section-toggle="all"'), 1)
+                self.assertEqual(html.count('data-eo3-english="body"'), 1)
+                self.assertIn("Proposed venue for our year-end party", html)
+                self.assertIn("Mon texte privé.", html)
+        excluded = task.writing_sujets.get(slug="decembre-combinaison-6")
+        page = self.client.get(reverse("study:writing_sujet_detail", args=["ee", task.slug, excluded.pk]))
+        self.assertNotContains(page, "data-ee2-language")
+        self.assertContains(page, "Réponse modèle")
 
     def test_model_and_personal_answer_have_separate_plain_text_copies(self):
         other_user = factories.make_user("other-response-copy-user")

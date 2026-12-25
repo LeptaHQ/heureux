@@ -2,6 +2,7 @@ from django import template
 from django.utils.html import format_html
 
 from study.expression.ee.languages import language_presentation
+from study.templatetags.study_markdown import render_markdown_prose
 
 
 register = template.Library()
@@ -15,6 +16,17 @@ def ee3_heading(language, field, label):
     return format_html(
         '<button type="button" class="eo3-section-toggle" data-eo3-section-toggle="{}" '
         'aria-pressed="false" disabled>{}</button>', field, label,
+    )
+
+
+@register.simple_tag
+def ee2_prose(language, prose):
+    if not language:
+        return prose
+    return format_html(
+        '<div data-eo3-french="body" lang="fr">{}</div>'
+        '<div data-eo3-english="body" data-annotation-exclude lang="en" hidden>{}</div>',
+        prose, render_markdown_prose(language["body"]),
     )
 
 

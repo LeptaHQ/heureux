@@ -44,9 +44,9 @@
       {% for answer in answers %}
         {% with number=forloop.counter|stringformat:"s" %}
           {% if answer.audio %}{% include "study/audio/partials/timed_player.html" with audio=answer.audio player_id="offline-player-"|add:number only %}{% endif %}
-          <section class="card section-card">
-            <h2 class="spine-label">{% if answer.personal %}Ma réponse{% else %}Réponse modèle{% endif %}</h2>
-            <div class="t1-response__body markdown-prose" id="offline-player-{{ number }}-text">{{ answer.body|markdown_prose }}</div>
+          <section class="card section-card"{% if answer.language %} data-ee2-language{% endif %}>
+            <h2 class="spine-label">{% if answer.personal %}Ma réponse{% else %}{% ee3_heading answer.language "all" "Réponse modèle" %}{% endif %}</h2>
+            <div class="t1-response__body markdown-prose" id="offline-player-{{ number }}-text">{% ee2_prose answer.language answer.body|markdown_prose %}</div>
             <p class="muted">{{ answer.body|french_wordcount }} mots</p>
           </section>
         {% endwith %}

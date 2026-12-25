@@ -2238,11 +2238,28 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         )
         expect(root.locator("p").first).to_have_text(title)
         expect(root.locator("mark.user-highlight")).to_have_text(quote)
+        toggle = self.page.locator('#t1-model-label [data-eo3-section-toggle="all"]')
+        french = root.locator('[data-eo3-french="body"]')
+        english = root.locator('[data-eo3-english="body"]')
+        toggle.click()
+        expect(english.locator("p").first).to_have_text("My journey learning French")
+        expect(french).to_be_hidden()
+        self.assertIn(quote, root.get_attribute("data-read-aloud-value"))
         self.page.locator(
             '[data-prompt-copy-source="ee-writing-response-content"][data-prompt-copy-key="model-1"]'
         ).click()
         self.page.wait_for_function("window.__answerCopy !== undefined")
         self.assertEqual(self.page.evaluate("window.__answerCopy"), body)
+        self.select_prompt(start=0, end=10, target=english.locator("p").first)
+        self.page.locator("[data-highlight-selection]").click()
+        expect(english.locator("mark.user-highlight")).to_have_text("My journey")
+        toggle.press("Enter")
+        expect(french.locator("mark.user-highlight")).to_be_visible()
+        expect(english).to_be_hidden()
+        self.page.reload()
+        expect(french.locator("mark.user-highlight")).to_have_text(quote)
+        toggle.click()
+        expect(english.locator("mark.user-highlight")).to_have_text("My journey")
         self.assert_no_horizontal_overflow()
 
     def test_task_three_copies_the_complete_answer_without_source_documents(self):

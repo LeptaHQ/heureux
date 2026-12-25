@@ -91,7 +91,7 @@
 
   function setup(root) {
     if (initialized.has(root)) return;
-    var writing = root.hasAttribute("data-ee3-language");
+    var writing = root.matches("[data-ee2-language], [data-ee3-language]");
     var controls = root.querySelector("[data-eo3-language-controls]");
     if (!controls && !writing) return;
     var rows = Array.from(root.querySelectorAll("[data-eo3-french]")).filter(function (node) {
@@ -220,7 +220,7 @@
     instances.forEach(function (instance) {
       if (!instance.root.isConnected) instances.delete(instance);
     });
-    document.querySelectorAll("[data-eo3-language], [data-ee3-language]").forEach(setup);
+    document.querySelectorAll("[data-eo3-language], [data-ee2-language], [data-ee3-language]").forEach(setup);
   }
   refresh();
   new MutationObserver(refresh).observe(document.getElementById("main"), {childList: true, subtree: true});

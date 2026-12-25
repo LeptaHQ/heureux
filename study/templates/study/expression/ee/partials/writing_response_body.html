@@ -1,8 +1,9 @@
-{% load study_markdown study_speech %}
+{% load study_markdown study_speech study_response_languages %}
 {% with prose=body|markdown_prose %}
   <div class="t1-response__body markdown-prose"
     data-read-aloud-text lang="fr" {% speech_attrs prose private=private %}
+    {% if language %}data-read-aloud-value="{{ model_reading_text }}" data-annotation-english-source-key="{{ language.annotation_key }}"{% endif %}
     {% if audio %}id="{% if private or not personal %}ee2-response-player{% else %}ee2-response-{{ copy_key }}{% endif %}-text" data-timed-response-text{% endif %}
     data-annotation-root
-    data-annotation-source-key="writing-sujet:{{ progress_sujet.pk }}:{{ copy_key }}">{{ prose }}</div>
+    data-annotation-source-key="writing-sujet:{{ progress_sujet.pk }}:{{ copy_key }}">{% ee2_prose language prose %}</div>
 {% endwith %}

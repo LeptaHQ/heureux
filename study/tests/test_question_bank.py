@@ -2745,6 +2745,15 @@ class QuestionBankViewTests(TestCase):
             end.context["theme_navigation"]["next"]["url"],
             subject_url(following["subjects"][0]) + "?deduplicate=0",
         )
+        last, first = current["subjects"][-1], following["subjects"][0]
+        studio = self.client.get(reverse("study:eo_tache_two_live", args=[
+            last["month_slug"], last["batch_number"], last["number"],
+        ]), {"deduplicate": "0"})
+        target = studio.context["theme_navigation"]["next"]["url"]
+        self.assertEqual(target, reverse("study:eo_tache_two_live", args=[
+            first["month_slug"], first["batch_number"], first["number"],
+        ], query={"deduplicate": "0"}))
+        self.assertEqual(self.client.get(target).context["session_subject_nav"]["position"], 1)
 
     def test_theme_boundary_links_skip_inactive_edge_subjects(self):
         browse_url = reverse("study:task_browse", args=["eo", self.task.slug])

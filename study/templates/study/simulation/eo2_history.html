@@ -3,7 +3,8 @@
 {% block title %}Simulation · EO Tâche 2 · {{ topic.title }} · Historique · Heureux{% endblock %}
 {% block content %}
 <section class="sim-page sim-tone--eo" aria-labelledby="history-title">
-  <nav class="sim-back" aria-label="Retour"><a href="{% subject_url 'study:eo2_topic_picker' %}">{% include "study/shared/partials/ui_icon.html" with name="arrow-left" only %} Choisir un sujet</a></nav>
+  {% subject_url 'study:eo2_topic_picker' as picker_url %}
+  {% include "study/expression/partials/task_breadcrumb.html" with task=task part=task.part task_url=picker_url current="Historique" simulation=True only %}
   <header class="sim-head">
     <p class="sim-kicker">EO Tâche 2 · Historique</p><h1 id="history-title">{{ topic.title }}</h1>
     <p>{{ page.paginator.count }} séance{% if page.paginator.count > 1 %}s{% endif %} de simulation · {{ topic.source }}</p>

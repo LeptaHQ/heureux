@@ -103,6 +103,35 @@ def subject_representatives(items, *, key):
     return representatives
 
 
+def theme_boundary_navigation(
+    request, themes, current_slug, *, position, total, subjects, subject_url,
+):
+    """Link a boundary subject to the first available subject in the adjacent theme."""
+    if position not in (1, total):
+        return {}
+    themes = list(themes)
+    index = next((i for i, (slug, _) in enumerate(themes) if slug == current_slug), None)
+    if index is None:
+        return {}
+    links = {}
+    for direction, at_boundary, candidates, action in (
+        ("previous", position == 1, reversed(themes[:index]), "Thème précédent"),
+        ("next", position == total, themes[index + 1:], "Thème suivant"),
+    ):
+        if not at_boundary:
+            continue
+        for slug, name in candidates:
+            first = next(iter(subjects(slug)), None)
+            if first is None:
+                continue
+            links[direction] = {
+                "url": subject_selection_url(subject_url(first), request),
+                "title": f"{action} : {name} · premier sujet",
+            }
+            break
+    return links
+
+
 def prompt_detail_url(prompt: Prompt) -> str:
     task = prompt.theme.task
     if task is None:

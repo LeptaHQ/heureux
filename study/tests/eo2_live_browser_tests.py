@@ -224,7 +224,7 @@ class LiveConversationBrowserMixin:
         expect(self.start).to_have_text("Démarrer")
         expect(self.start.locator('[data-icon="play"]')).to_be_visible()
         expect(self.page.locator(".lv-selected-subject")).to_be_visible()
-        expect(self.page.get_by_role("navigation", name="Fil d’Ariane")).to_contain_text("EO")
+        expect(self.page.get_by_role("navigation", name="Fil d’Ariane")).to_contain_text("Expression orale")
         expect(self.page.get_by_role("navigation", name="Navigation entre les sujets")).to_be_visible()
         expect(self.page.locator("#prompt-select-top option[selected]")).to_contain_text(subject.title)
         self.page.set_viewport_size({"width": 1280, "height": 850})

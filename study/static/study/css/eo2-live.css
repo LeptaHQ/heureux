@@ -244,8 +244,11 @@
 .lv-title-row:has(:where(.lv-assessment__action:not([hidden]), .lv-heading-actions)) { display: flex; align-items: center; gap: 0.65rem; }
 .lv-title-row:has(.lv-heading-actions) { flex-wrap: wrap; }
 .lv-heading-actions, .lv-heading-markers { display: flex; flex: none; align-items: center; gap: 0.25rem; }
-.lv-heading-actions { margin-inline-start: auto; }
-.lv-heading-markers .subject-completion-check { margin: 0; }
+.lv-heading-actions { margin-inline-start: auto; --action-size: 38px; }
+.lv-heading-actions :is(.icon-button, .subject-completion-check) {
+  flex: none; width: var(--action-size); height: var(--action-size);
+}
+.lv-heading-actions .ui-icon { width: 1.1rem; height: 1.1rem; }
 .lv-title-row .lv-assessment__action { position: relative; flex: none; }
 .lv-assessment__models { width: max-content; }
 .lv-assessment__models .custom-select__option {
@@ -443,6 +446,7 @@ button.lv-mark[aria-expanded="true"] { box-shadow: 0 0 0 2px var(--lv-rule); }
 }
 @media (max-width: 26.25rem) {
   .lv-brand { font-size: 0.66rem; letter-spacing: 0.06em; }
+  .lv-heading-actions { --action-size: 2rem; }
   .lv-title-row:has(.lv-heading-actions) { column-gap: 0.25rem; }
   .lv-title-row:has(.lv-heading-actions) > .lv-assessment__action .icon-button { width: 2.25rem; height: 2.25rem; }
 }

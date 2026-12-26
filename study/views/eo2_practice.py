@@ -138,8 +138,6 @@ def picker(request):
     return render_subject_picker(request, {
         **context, "task": task,
         "picker": {
-            "back_url": reverse("study:simulation_track", args=["eo"]),
-            "back_label": "Expression orale",
             "kicker": "Simulation · EO Tâche 2",
             "title": "Choisir un sujet",
             "heading_id": "eo2-title",
@@ -179,7 +177,7 @@ def legacy_rehearsal(request, prompt_id):
 
 @require_GET
 def history(request, token):
-    _, topic = resolve_topic(request, token)
+    task, topic = resolve_topic(request, token)
     rows = EO2PracticeAttempt.objects.filter(user=request.user, subject_key=topic.key).order_by(
         "-created_at", "-pk").values("created_at", "vocal", "live_simulation_id")
     page = Paginator(rows, 20).get_page(request.GET.get("page"))
@@ -188,5 +186,5 @@ def history(request, token):
         if row["live_simulation_id"]:
             row["simulation_url"] = f'{url}?simulation={row["live_simulation_id"]}'
     return render(request, "study/simulation/eo2_history.html", {
-        "topic": topic, "page": page,
+        "task": task, "topic": topic, "page": page,
     })

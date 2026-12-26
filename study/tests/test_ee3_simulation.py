@@ -44,6 +44,19 @@ class EE3SimulationTests(TestCase):
         attempt = WritingSimulationAttempt.objects.get(user=self.user)
         return attempt, reverse("study:ee3_simulation_attempt", args=[attempt.pk])
 
+    def test_theme_arrow_skips_a_theme_without_usable_documents(self):
+        task = self.prompt.theme.task
+        self.invalid_prompt.theme = factories.make_theme("documents-manquants", order=2, task=task)
+        self.invalid_prompt.save(update_fields=["theme"])
+        theme = factories.make_theme("autre-debat", order=3, task=task)
+        source = next(source for _, source in catalogue.ee_tache_three_sources_by_key().values()
+                      if source.has_usable_documents and source != self.valid)
+        first = self.make_prompt(theme, source)
+        page = self.client.get(reverse("study:ee3_simulation"), {"sujet_id": self.prompt.pk})
+        url = page.context["theme_navigation"]["next"]["url"]
+        self.assertEqual(url, reverse("study:ee3_simulation", query={"sujet_id": first.pk}))
+        self.assertEqual(self.client.get(url).context["documents"], (source.document1, source.document2))
+
     def test_practice_documents_are_frozen_without_editorial_notes(self):
         _, source = catalogue.ee_tache_three_sources_by_key()["ee-tache3:mai:combinaison-1"]
         self.prompt = self.make_prompt(self.prompt.theme, source)

@@ -9,9 +9,7 @@
   </div>
   {% for mode in comprehension %}
     <div data-offline-route="{{ mode.url }}" data-offline-directory="{{ mode.url }}" hidden>
-      <nav class="task-context" aria-label="Fil d’Ariane">
-        <a href="{% url 'study:comprehension_hub' %}">Compréhension</a>
-      </nav>
+      {% include "study/comprehension/partials/breadcrumb.html" with listening=mode.listening only %}
       <h1>{{ mode.title }}</h1>
       <div class="home-destinations area-section" data-offline-themes></div>
       <template>

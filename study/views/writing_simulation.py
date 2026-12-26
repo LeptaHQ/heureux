@@ -15,7 +15,7 @@ from uuid import UUID
 from django.conf import settings
 from django.contrib import messages
 from django.db import DatabaseError, InterfaceError, connections, transaction
-from django.db.models import Count, Exists, F, Max, OuterRef, Q
+from django.db.models import Count, Exists, F, Max, Min, OuterRef, Q
 from django.http import Http404, HttpResponseBadRequest, JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
@@ -53,6 +53,7 @@ from study.templatetags.study_markdown import render_markdown_prose
 from .simulation import (
     PickerSubject,
     picker_rows,
+    prompt_themes,
     render_subject_picker,
     saved_session_context,
     studio_navigation,
@@ -220,19 +221,29 @@ def _writing_navigation(request, spec, task, subject_id, *, theme="", label="", 
             return studio_navigation(request, picker)
         theme, label = category
     if spec.number == 3:
-        siblings = subjects.filter(theme__slug=theme).order_by("number", "pk").values_list("pk", "text", "response_id")
+        themes = prompt_themes(subjects)
+        publications = subjects.order_by("number", "pk").values_list("pk", "text", "response_id")
         canonical = {}
     else:
-        siblings = subjects.filter(category=theme).order_by("order", "pk").values_list("pk", "prompt", "slug")
+        # Writing publications are numbered continuously in catalogue order.
+        themes = subjects.values("category", "category_label").annotate(
+            first_order=Min("order"), first_pk=Min("pk"),
+        ).order_by("first_order", "first_pk").values_list("category", "category_label")
+        publications = subjects.order_by("order", "pk").values_list("pk", "prompt", "slug")
         canonical = content_module.ee_writing_canonical_slug_by_slug(spec.number)
     setup_url = reverse(spec.route_names["setup"])
+
+    def writing_subjects(slug):
+        rows = publications.filter(theme__slug=slug) if spec.number == 3 else publications.filter(category=slug)
+        if slug != theme:
+            rows = rows[:1]
+        for pk, text, group in rows:
+            title = frozen_title if pk == subject_id and frozen_title else text
+            yield pk, canonical.get(group, group), display_writing_prompt(title), f"{setup_url}?sujet_id={pk}"
+
     return studio_navigation(
         request, picker, theme=theme, label=label, selected=subject_id,
-        subjects=(
-            (pk, canonical.get(group, group), display_writing_prompt(frozen_title if pk == subject_id and frozen_title else text),
-             f"{setup_url}?sujet_id={pk}")
-            for pk, text, group in siblings
-        ),
+        themes=themes, subjects_for_theme=writing_subjects,
     )
 
 
@@ -344,8 +355,6 @@ def subject_picker(request, spec):
                 row["progress"] = progress[row["progress_sujet_id"]]
     context["task"] = task
     context["picker"] = {
-        "back_url": reverse("study:simulation_track", args=["ee"]),
-        "back_label": "Expression écrite",
         "kicker": f"Simulation · {spec.task_label}",
         "title": "Choisir un sujet",
         "heading_id": f"ee{spec.number}-title",

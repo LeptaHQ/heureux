@@ -3,6 +3,20 @@
 {% block title %}{% if selected %}{{ selected.name }} · Vocabulaire{% if task %} · {{ task.short_label }}{% endif %}{% elif selected_test %}Vocabulaire · {{ selected_test.title }} · {% if comprehension_mode == "orale" %}Compréhension orale{% else %}Compréhension écrite{% endif %}{% elif comprehension_mode %}Vocabulaire · {% if comprehension_mode == "orale" %}Compréhension orale{% else %}Compréhension écrite{% endif %}{% else %}Vocabulaire{% endif %} · Heureux{% endblock %}
 
 {% block content %}
+{% if comprehension_directory %}
+  {% url 'study:comprehension_hub' as root_url %}
+  {% if comprehension_mode == "orale" %}
+    {% url 'study:comprehension_oral_overview' as section_url %}
+    {% if selected_test %}{% url 'study:comprehension_oral_test' selected_test.slug as test_url %}{% endif %}
+  {% else %}
+    {% url 'study:comprehension_overview' as section_url %}
+    {% if selected_test %}{% url 'study:comprehension_test' selected_test.slug as test_url %}{% endif %}
+  {% endif %}
+  {% include "study/shared/partials/breadcrumb.html" with root="Compréhension" root_url=root_url section=comprehension_mode_label section_url=section_url item=selected_test.title item_url=test_url current="Vocabulaire" only %}
+{% elif task and selected %}
+  {% url 'study:task_detail' part.slug task.slug as task_url %}
+  {% include "study/expression/partials/task_breadcrumb.html" with part=part task=task task_url=task_url current=selected.name only %}
+{% endif %}
 {% if selected or selected_test %}
 <nav class="phrase-category-back" aria-label="Retour au vocabulaire">
   <a href="{{ vocabulary_root_url }}">{% include "study/shared/partials/ui_icon.html" with name="arrow-left" only %} Tout le vocabulaire</a>
@@ -96,20 +110,10 @@
 </section>
 
 {% else %}
-{% if comprehension_directory %}
-<nav class="phrase-category-back" aria-label="Retour à la compréhension">
-  {% if comprehension_mode == "orale" %}
-    <a href="{% url 'study:comprehension_oral_overview' %}">{% include "study/shared/partials/ui_icon.html" with name="arrow-left" only %} Compréhension orale</a>
-  {% else %}
-    <a href="{% url 'study:comprehension_overview' %}">{% include "study/shared/partials/ui_icon.html" with name="arrow-left" only %} Compréhension écrite</a>
-  {% endif %}
-</nav>
-{% endif %}
 <div class="vocabulary-hub">
   <header class="area-hero vocabulary-hero">
     <div class="area-hero__copy">
       {% if comprehension_directory %}
-        <p class="eyebrow">Compréhension · {{ comprehension_skill_code|upper }}</p>
         <h1>Vocabulaire des tests</h1>
         <p>Les mots et reformulations reliés aux questions de chaque test.</p>
       {% endif %}

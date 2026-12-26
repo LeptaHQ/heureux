@@ -1,0 +1,21 @@
+{% if question %}
+  {% firstof question.number as number %}
+  {% firstof "Question "|add:number as current %}
+{% endif %}
+{% if active_nav_area == "simulation" %}
+  {% url 'study:simulation' as root_url %}
+  {% if test %}
+    {% url test.simulation_route as section_url %}
+    {% firstof section_url|add:"?test="|add:test.slug as test_url %}
+  {% endif %}
+  {% include "study/shared/partials/breadcrumb.html" with root="Simulation" root_url=root_url section=listening|yesno:"Compréhension orale,Compréhension écrite" section_url=section_url item=test.title item_url=test_url current=current only %}
+{% else %}
+  {% url 'study:comprehension_hub' as root_url %}
+  {% if test %}
+    {% url test.overview_route as section_url %}
+    {% url test.detail_route test.slug as test_url %}
+  {% elif overview_route %}
+    {% url overview_route as section_url %}
+  {% endif %}
+  {% include "study/shared/partials/breadcrumb.html" with root="Compréhension" root_url=root_url section=listening|yesno:"Orale,Écrite" section_url=section_url item=test.title item_url=test_url current=current only %}
+{% endif %}

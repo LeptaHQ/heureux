@@ -3204,6 +3204,12 @@ button.eo2-dialogue__number:disabled { color: var(--text-soft); cursor: default;
   margin: 0.12rem 0.15rem 0 0;
   justify-self: end;
 }
+.memory-question-check,
+.learning-lesson-check,
+[data-formulation-progress-button] {
+  --check-diameter: calc(0.85rem + 2px);
+  --check-glyph: 0.48rem;
+}
 .memory-question-check button,
 .subject-completion-check button,
 .comprehension-completion-check button {
@@ -3232,8 +3238,9 @@ button.eo2-dialogue__number:disabled { color: var(--text-soft); cursor: default;
 .comprehension-completion-check button::before {
   content: "";
   position: absolute;
-  width: 0.85rem;
-  height: 0.85rem;
+  box-sizing: border-box;
+  width: var(--check-diameter, 100%);
+  height: var(--check-diameter, 100%);
   border: 1px solid color-mix(in srgb, var(--success) 38%, var(--border-strong));
   border-radius: 50%;
   background: var(--surface);
@@ -3278,8 +3285,8 @@ button.eo2-dialogue__number:disabled { color: var(--text-soft); cursor: default;
 .comprehension-completion-check .ui-icon {
   position: relative;
   z-index: 1;
-  width: 0.48rem;
-  height: 0.48rem;
+  width: var(--check-glyph, 0.9rem);
+  height: var(--check-glyph, 0.9rem);
 }
 .question-bank-questions li.is-complete .memory-question-check button,
 .subject-completion-check.is-complete button,
@@ -6293,13 +6300,17 @@ html[data-collection-view-mode="cards"]
 .task-context {
   display: flex;
   align-items: center;
-  gap: 0.45rem;
-  margin: -0.35rem 0 0.4rem;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.45rem;
+  min-height: 32px;
+  margin-bottom: 0.65rem;
+  overflow-wrap: anywhere;
   color: var(--text-faint);
   font-size: 0.78rem;
-  font-weight: 600;
+  font-weight: 650;
 }
 .task-context a { color: var(--text-soft); }
+.task-context a:hover { color: var(--primary); }
 .task-context strong { color: var(--text); }
 .task-nav {
   display: flex;
@@ -7631,11 +7642,10 @@ a.qrow:focus-visible {
   .subject-audio-toggle[aria-busy="true"]::before { animation: none; background: var(--audio-gold); }
 }
 .subject-status-reset button { color: var(--text-faint); }
-.subject-status-reset button::before { width: 1.1rem; height: 1.1rem; border-color: var(--border-strong); }
+.subject-status-reset button::before { border-color: var(--border-strong); }
 .subject-status-reset button:hover { color: var(--text-soft); }
 .subject-status-reset button:hover::before { border-color: var(--border-strong); background: var(--surface-2, var(--surface)); }
 .subject-status-reset button:focus-visible::before { box-shadow: 0 0 0 3px color-mix(in srgb, var(--primary) 20%, transparent); }
-.subject-status-reset .ui-icon { width: 0.66rem; height: 0.66rem; }
 [data-eo3-toggle] [data-eo3-pause-icon],
 [data-eo3-toggle][aria-pressed="true"] [data-eo3-play-icon] { display: none; }
 [data-eo3-toggle][aria-pressed="true"] [data-eo3-pause-icon] { display: initial; }
@@ -7810,20 +7820,18 @@ a.qrow:focus-visible {
   box-shadow: 0 0 0 3px color-mix(in srgb, var(--primary) 20%, transparent);
 }
 .subject-progress-control__action .subject-completion-check,
-.subject-progress-control__action .subject-status-reset,
 .subject-progress-control__action .subject-practice-link {
   flex: 0 0 2.4rem;
   width: 2.4rem;
   height: 2.4rem;
 }
 .subject-progress-control__action .subject-completion-check button::before,
-.subject-progress-control__action .subject-status-reset button::before,
 .subject-progress-control__action .subject-practice-link::before {
-  width: 1.5rem;
-  height: 1.5rem;
+  box-sizing: border-box;
+  width: 2rem;
+  height: 2rem;
 }
-.subject-progress-control__action .subject-completion-check .ui-icon { width: 0.72rem; height: 0.72rem; }
-.subject-progress-control__action .subject-status-reset .ui-icon,
+.subject-progress-control__action .subject-completion-check .ui-icon,
 .subject-progress-control__action .subject-practice-link .ui-icon { width: 0.9rem; height: 0.9rem; }
 .subject-progress-control.subject-progress-control--cached {
   flex-wrap: wrap;
@@ -9820,19 +9828,6 @@ html[data-input-mode="pen"] .selection-translate__shortcut { display: none; }
   --ce-coral: #ff7b82;
   --ce-coral-soft: #3a1c29;
 }
-.ce-breadcrumb {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 0.45rem;
-  min-height: 32px;
-  margin-bottom: 1.15rem;
-  color: var(--text-faint);
-  font-size: 0.78rem;
-  font-weight: 650;
-}
-.ce-breadcrumb a { color: var(--text-soft); }
-.ce-breadcrumb a:hover { color: var(--primary); }
 .ce-section-heading {
   display: flex;
   align-items: end;
@@ -9943,11 +9938,6 @@ html:not([data-theme|="reader"]) .btn:is(.co-practice-button, .co-simulation-but
 .collection-table--listening .ce-group-test-row :is(.icon-button, button) .ui-icon {
   width: 1rem;
   height: 1rem;
-}
-.ce-group-test-row__actions button::before {
-  box-sizing: border-box;
-  width: 100%;
-  height: 100%;
 }
 @media (pointer: coarse) {
   .collection-table--listening .ce-group-test-row { --co-action-size: 1.8rem; }
@@ -13260,13 +13250,8 @@ body[data-active-area="stats"] {
   border-radius: 0;
   background: transparent;
 }
-.task-context,
 .task-nav {
   --task-tone: var(--task-accent, var(--area-accent));
-}
-.task-context strong { color: var(--task-tone); }
-.task-context a:hover { color: var(--task-tone); }
-.task-nav {
   border-bottom-color: color-mix(in srgb, var(--task-tone) 20%, var(--border));
 }
 .task-nav a {
@@ -14848,12 +14833,8 @@ html[data-collection-view-mode="table"]
   min-width: 1.75rem;
   height: 1.75rem;
 }
-.t1-table__actions .subject-completion-check button::before {
-  box-sizing: border-box;
-  width: 100%;
-  height: 100%;
-}
 .t1-table__actions .ui-icon,
+.subject-collection-row .subject-completion-check .ui-icon,
 .subject-collection-row .subject-retry .ui-icon {
   width: 0.8rem;
   height: 0.8rem;
@@ -16574,10 +16555,13 @@ button.custom-select__button {
     width: 100%;
     height: 100%;
   }
-  [data-layout="tablet"] .eo3-audio__row .subject-audio-toggle::before,
-  [data-layout="tablet"] .subject-progress-control__action :is(.subject-completion-check button, .subject-practice-link)::before {
+  [data-layout="tablet"] .eo3-audio__row .subject-audio-toggle::before {
     width: 2.1rem;
     height: 2.1rem;
+  }
+  [data-layout="tablet"] .subject-progress-control__action :is(.subject-completion-check button, .subject-practice-link)::before {
+    width: 100%;
+    height: 100%;
   }
   [data-layout="tablet"] .subject-progress-control__action .ui-icon,
   [data-layout="tablet"] :is(.writing-response-controls, .tache-two-consigne__actions, .eo3-audio__row) svg {

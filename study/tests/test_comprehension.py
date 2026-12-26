@@ -1867,6 +1867,30 @@ class ComprehensionFlowTests(TestCase):
             {"choice": choice.pk},
         )
 
+    def test_breadcrumb_follows_the_mode_and_test_to_the_question(self):
+        oral = factories.make_comprehension_test(mode=ComprehensionMode.ORALE)
+        for test, prefix in ((self.test, "comprehension"), (oral, "comprehension_oral")):
+            with self.subTest(mode=test.mode):
+                overview = reverse(f"study:{prefix}_overview")
+                detail = reverse(f"study:{prefix}_test", args=[test.slug])
+                question = reverse(f"study:{prefix}_question_study", args=[test.slug, 1])
+                self.assertContains(
+                    self.client.get(overview), f'<strong aria-current="page">{test.get_mode_display()}</strong>', html=True,
+                )
+                self.assertContains(self.client.get(detail), f'<strong aria-current="page">{test.title}</strong>', html=True)
+                page = self.client.get(question)
+                self.assertContains(page, 'aria-label="Fil d’Ariane"', count=1)
+                self.assertContains(page, f"""
+                    <nav class="task-context" aria-label="Fil d’Ariane">
+                      <a href="{reverse('study:comprehension_hub')}">Compréhension</a>
+                      <span aria-hidden="true">›</span>
+                      <a href="{overview}">{test.get_mode_display()}</a>
+                      <span aria-hidden="true">›</span>
+                      <a href="{detail}">{test.title}</a>
+                      <span aria-hidden="true">›</span>
+                      <strong aria-current="page">Question 1</strong>
+                    </nav>""", html=True)
+
     def test_written_library_batches_tests_in_fixed_sets_of_five(self):
         attempt = factories.make_comprehension_attempt(
             user=self.user,
@@ -2879,6 +2903,10 @@ class ReadingSimulationTests(TestCase):
             self.assertRedirects(self.client.get(url), first, fetch_redirect_response=False)
         self.assertRedirects(self.client.post(self.start, {"action": "restart"}), first, fetch_redirect_response=False)
         report = self.client.post(first, {"action": "finish"}).url
+        results = self.client.get(report)
+        self.assertContains(results, f'<a href="{picker}">Compréhension écrite</a>', html=True)
+        self.assertContains(results, f'<a href="{self.setup}">{self.test.title}</a>', html=True)
+        self.assertContains(results, '<strong aria-current="page">Résultats</strong>', html=True)
         self.assertContains(self.client.get(self.setup), report)
         self.assertNotContains(self.client.get(detail), report)
         self.assertRedirects(self.client.post(self.start), self.question_url(practice, 3))

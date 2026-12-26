@@ -1,18 +1,11 @@
 {% extends "base.html" %}
-{% load static study_markdown %}
+{% load static study_markdown study_links %}
 {% block title %}Modifier une réponse · {{ task.short_label }} · Heureux{% endblock %}
 
 {% block content %}
 <div class="ee-t1-page ee-t1-edit"{% if model_audio %} data-ee2-audio-scope{% endif %}>
-  <div class="task-context" style="--task-accent: {{ task.color }};">
-    <a href="{% url 'study:expression' %}">Expression</a>
-    <span aria-hidden="true">›</span>
-    <a href="{% url 'study:part_detail' part.slug %}">{{ part.short_name }}</a>
-    <span aria-hidden="true">›</span>
-    <a href="{% url 'study:task_browse' part.slug task.slug %}">{{ task.name }}</a>
-    <span aria-hidden="true">›</span>
-    <strong>Modifier une réponse</strong>
-  </div>
+  {% subject_url 'study:task_browse' part.slug task.slug as directory_url %}
+  {% include "study/expression/partials/task_breadcrumb.html" with task=task part=part task_url=directory_url current="Modifier une réponse" only %}
 
   <div class="page-head response-edit__head">
     <div>

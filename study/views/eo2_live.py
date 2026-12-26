@@ -33,6 +33,7 @@ from .helpers import _route_task, tache_two_publication
 from .simulation import (
     PickerSubject,
     picker_rows,
+    prompt_themes,
     render_subject_picker,
     saved_session_context,
     studio_navigation,
@@ -102,8 +103,7 @@ def opinion_picker(request):
     picker_rows(context, counts, row_for)
     context["task"] = task
     context["picker"] = {
-        "back_url": reverse("study:simulation_track", args=["eo"]),
-        "back_label": "Expression orale", "kicker": "Simulation · EO Tâche 3",
+        "kicker": "Simulation · EO Tâche 3",
         "title": "Choisir un sujet", "heading_id": "eo3-title",
         "format": "4 min 30 · sans préparation",
         "tone": "sim-tone--eo", "icon": "microphone", "results_id": "eo3-topic-results",
@@ -157,32 +157,40 @@ def _studio_navigation(request, task, subject, publication):
         if not selected:
             return studio_navigation(request, picker)
         prompts = _opinion_prompts(task)
-        group = prompts.filter(pk=selected).values_list(
-            "theme_id", "theme__slug", "theme__display_name",
-        ).first()
+        group = prompts.filter(pk=selected).values_list("theme__slug", "theme__display_name").first()
         if group is None:
             return studio_navigation(request, picker)
-        theme_id, theme, label = group
-        siblings = prompts.filter(theme_id=theme_id).order_by("family__order", "family__name", "number", "pk")
+        theme, label = group
+
+        def opinion_subjects(slug):
+            rows = prompts.filter(theme__slug=slug).order_by(
+                "family__order", "family__name", "number", "pk",
+            ).values_list("pk", "response_id", "text")
+            if slug != theme:
+                rows = rows[:1]
+            for pk, response_id, title in rows:
+                yield pk, response_id, title, reverse(_route_name(task), args=[pk])
+
         return studio_navigation(
             request, picker, theme=theme, label=label, selected=selected,
-            subjects=(
-                (pk, group, title, reverse(_route_name(task), args=[pk]))
-                for pk, group, title in siblings.values_list("pk", "response_id", "text")
-            ),
+            themes=prompt_themes(prompts), subjects_for_theme=opinion_subjects,
         )
     picker = "study:eo2_topic_picker"
     topics = practice_topics() if publication else {}
     topic = topics.get(subject.key)
     if not topic:
         return studio_navigation(request, picker)
-    siblings = [item for item in topics.values() if item.theme_slug == topic.theme_slug]
-    active = dict(topic_prompts(task).filter(
-        content_key__in=[item.key for item in siblings],
-    ).order_by().values_list("content_key", "response_id"))
+    themes, _ = catalogue.tache_two_subject_themes()
+    active = dict(topic_prompts(task).order_by().values_list("content_key", "response_id"))
+
+    def interaction_subjects(slug):
+        for item in topics.values():
+            if item.theme_slug == slug and item.key in active:
+                yield item.key, active[item.key], item.title, item.simulation_url
+
     return studio_navigation(
         request, picker, theme=topic.theme_slug, label=topic.theme, selected=topic.key,
-        subjects=((item.key, active[item.key], item.title, item.simulation_url) for item in siblings if item.key in active),
+        themes=((theme.slug, theme.name) for theme in themes), subjects_for_theme=interaction_subjects,
     )
 
 

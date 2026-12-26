@@ -2,13 +2,8 @@
 {% load static %}
 {% block title %}{{ definition.title }} · Formulations · {{ task.short_label }} · Heureux{% endblock %}
 {% block content %}
-{% include "study/expression/partials/task_nav.html" %}
+{% include "study/expression/partials/task_nav.html" with formulation_label=definition.title %}
 <div class="formulations-page">
-  <nav class="breadcrumbs" aria-label="Fil d’Ariane">
-    <a href="{{ directory_url }}">Formulations</a>
-    <span aria-hidden="true">/</span>
-    <span aria-current="page">{{ definition.title }}</span>
-  </nav>
   <header class="area-hero formulation-collection-hero">
     <div class="area-hero__copy">
       <p class="eyebrow">{{ definition.eyebrow }}</p>

@@ -1,21 +1,13 @@
 {% extends "base.html" %}
 {% load static %}
 {% block page_styles %}
-  <link rel="stylesheet" href="{% static 'study/css/listening.css' %}?v=39">
+  <link rel="stylesheet" href="{% static 'study/css/listening.css' %}?v=40">
 {% endblock %}
 {% block title %}{{ list_title }} · {{ mode_title }} · Heureux{% endblock %}
 
 {% block content %}
 <div class="ce-shell co">
-  <nav class="ce-breadcrumb" aria-label="Fil d’Ariane">
-    <a href="{% url 'study:dashboard' %}">Accueil</a>
-    <span aria-hidden="true">›</span>
-    <a href="{% url 'study:comprehension_hub' %}">Compréhension</a>
-    <span aria-hidden="true">›</span>
-    <a href="{% url overview_route %}">{{ mode_title }}</a>
-    <span aria-hidden="true">›</span>
-    <span aria-current="page">{{ list_title }}</span>
-  </nav>
+  {% include "study/comprehension/partials/breadcrumb.html" with current=list_title %}
 
   <header class="co-heading">
     <div>

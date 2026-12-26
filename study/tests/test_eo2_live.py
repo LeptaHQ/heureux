@@ -965,6 +965,26 @@ class GeminiLiveTests(TestCase):
         self.assertEqual(list(LiveSimulation.objects.values_list("pk", flat=True)), [other.pk])
         self.assertNotContains(self.client.get(self.live), "lv-saved")
 
+    def test_opinion_studio_arrows_follow_theme_and_family_order(self):
+        task = factories.make_task(self.task.part, "tache-3")
+        current = factories.make_response(theme=factories.make_theme("debats", order=1, task=task)).prompts.get()
+        hidden = factories.make_theme("masque", order=2, task=task)
+        factories.make_response(theme=hidden)
+        hidden.is_active = False
+        hidden.save(update_fields=["is_active"])
+        following = factories.make_theme("autres", order=3, task=task)
+        first_family = factories.make_family("premier")
+        factories.make_response(theme=following, family=factories.make_family("dernier"))
+        first = factories.make_response(theme=following, family=first_family).prompts.get()
+
+        page = self.client.get(reverse("study:eo_tache_three_live", args=[current.pk]))
+        self.assertContains(page, "Thème suivant : Autres · premier sujet")
+        target = page.context["theme_navigation"]["next"]["url"]
+        self.assertEqual(target, reverse("study:eo_tache_three_live", args=[first.pk]))
+        start = self.client.get(target)
+        self.assertEqual(start.context["session_subject_nav"]["position"], 1)
+        self.assertEqual(start.context["theme_navigation"]["previous"]["url"], page.wsgi_request.path)
+
     def test_opinion_studio_uses_the_exact_subject_and_separate_grants(self):
         task = factories.make_task(self.task.part, "tache-3")
         theme = factories.make_theme("debats", task=task)

@@ -11,7 +11,7 @@ from django.views.decorators.http import require_safe
 
 from study.catalogue.loader import EE_WRITING_PRACTICE_WORD_LIMITS
 from study.models import Task
-from study.navigation.routing import subject_representatives, subject_selection_url
+from study.navigation.routing import subject_representatives, subject_selection_url, theme_boundary_navigation
 from study.review.progress import progress_summary
 
 
@@ -202,7 +202,13 @@ def render_subject_picker(request, context):
     })
 
 
-def studio_navigation(request, picker_route, *, theme="", label="", subjects=(), selected=None):
+def prompt_themes(prompts):
+    return prompts.order_by("theme__order", "theme__name").values_list(
+        "theme__slug", "theme__display_name",
+    ).distinct()
+
+
+def studio_navigation(request, picker_route, *, theme="", label="", themes=(), subjects_for_theme=None, selected=None):
     task_url = subject_selection_url(reverse(picker_route), request)
     if not theme:
         return {
@@ -216,7 +222,7 @@ def studio_navigation(request, picker_route, *, theme="", label="", subjects=(),
         "session_back_url": subject_selection_url(reverse(picker_route, query={"theme": theme}), request),
         "session_back_label": label,
     }
-    subjects = list(subjects)
+    subjects = list(subjects_for_theme(theme))
     if request.GET.get("deduplicate", "1") == "1":
         representatives = subject_representatives(subjects, key=itemgetter(1))
         current_subject = next((row for row in subjects if row[0] == selected), None)
@@ -229,6 +235,10 @@ def studio_navigation(request, picker_route, *, theme="", label="", subjects=(),
     ]
     current = next((choice["position"] for choice in choices if choice["selected"]), None)
     if current is not None:
+        context["theme_navigation"] = theme_boundary_navigation(
+            request, themes, theme, position=current, total=len(choices),
+            subjects=subjects_for_theme, subject_url=itemgetter(3),
+        )
         context["session_subject_nav"] = {
             "position": current, "total": len(choices), "choices": choices,
             "previous": choices[current - 2] if current > 1 else None,

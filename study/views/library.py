@@ -2090,32 +2090,6 @@ def _subject_neighbors(items, selected, *, key, deduplicate):
     )
 
 
-def _theme_boundary_navigation(
-    request, themes, current_slug, *, position, total, subjects, subject_url,
-):
-    themes = list(themes)
-    index = next((i for i, (slug, _) in enumerate(themes) if slug == current_slug), None)
-    if index is None:
-        return {}
-    links = {}
-    for direction, at_boundary, candidates, action in (
-        ("previous", position == 1, reversed(themes[:index]), "Thème précédent"),
-        ("next", position == total, themes[index + 1:], "Thème suivant"),
-    ):
-        if not at_boundary:
-            continue
-        for slug, name in candidates:
-            items = subjects(slug)
-            if not items:
-                continue
-            links[direction] = {
-                "url": routing.subject_selection_url(subject_url(items[0]), request),
-                "title": f"{action} : {name} · premier sujet",
-            }
-            break
-    return links
-
-
 def _tache_two_theme_items(theme_slug, mapping, *, deduplicate):
     ordered = [
         {
@@ -2332,7 +2306,7 @@ def task_subject_detail(
     theme_navigation = {}
     if subject_theme and subject_position in (1, subject_total):
         themes, mapping = catalogue.tache_two_subject_themes()
-        theme_navigation = _theme_boundary_navigation(
+        theme_navigation = routing.theme_boundary_navigation(
             request, [(theme.slug, theme.name) for theme in themes], subject_theme.slug,
             position=subject_position, total=subject_total,
             subjects=lambda slug: _tache_two_theme_items(
@@ -3221,7 +3195,7 @@ def response_detail(request, part_slug, task_slug, prompt_id):
             def theme_subjects(slug):
                 return navigation_for_scope({"theme__slug": slug})
 
-        theme_navigation = _theme_boundary_navigation(
+        theme_navigation = routing.theme_boundary_navigation(
             request, themes, current_theme_slug, position=prompt_position, total=prompt_total,
             subjects=theme_subjects, subject_url=prompt_detail_url,
         )
@@ -3756,7 +3730,7 @@ def writing_sujet_detail(request, part_slug, task_slug, sujet_id):
     next_sujet = navigation_items[position] if position < total else None
     theme_navigation = {}
     if position in (1, total):
-        theme_navigation = _theme_boundary_navigation(
+        theme_navigation = routing.theme_boundary_navigation(
             request,
             [(category.slug, category.label) for category in _ee_writing_source_categories(tache)],
             sujet.category, position=position, total=total,
@@ -4555,11 +4529,7 @@ def phrases(
             "functional_categories": functional_categories,
             "comprehension_directory": comprehension_directory,
             "comprehension_mode": comprehension_mode,
-            "comprehension_skill_code": (
-                comprehension_skill(comprehension_mode)
-                if comprehension_mode
-                else ""
-            ),
+            "comprehension_mode_label": ComprehensionMode(comprehension_mode).label if comprehension_mode else "",
             "functional_phrase_count": sum(
                 category.phrase_count
                 for category in functional_categories

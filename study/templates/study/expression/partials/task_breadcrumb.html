@@ -1,20 +1,9 @@
-<nav class="task-context" aria-label="Fil d’Ariane" style="--task-accent: {{ task.color }};">
-  {% if simulation %}
-    {% url 'study:simulation' as root_url %}
-    {% url 'study:simulation_track' part.slug as part_url %}
-  {% else %}
-    {% url 'study:expression' as root_url %}
-    {% url 'study:part_detail' part.slug as part_url %}
-  {% endif %}
-  <a href="{{ root_url }}">{% if simulation %}Simulation{% else %}Expression{% endif %}</a>
-  <span aria-hidden="true">›</span>
-  <a href="{{ part_url }}">{{ part.short_name }}</a>
-  <span aria-hidden="true">›</span>
-  {% if current and task_url %}
-    <a href="{{ task_url }}">{{ task.name }}</a>
-    <span aria-hidden="true">›</span>
-    <strong aria-current="page">{{ current }}</strong>
-  {% else %}
-    <strong aria-current="page">{{ task.name }}</strong>
-  {% endif %}
-</nav>
+{% if simulation %}
+  {% url 'study:simulation' as root_url %}
+  {% url 'study:simulation_track' part.slug as part_url %}
+  {% include "study/shared/partials/breadcrumb.html" with root="Simulation" root_url=root_url section=part.name section_url=part_url item=task.name item_url=task_url current=current only %}
+{% else %}
+  {% url 'study:expression' as root_url %}
+  {% url 'study:part_detail' part.slug as part_url %}
+  {% include "study/shared/partials/breadcrumb.html" with root="Expression" root_url=root_url section=part.name|cut:"Expression "|capfirst section_url=part_url item=task.name item_url=task_url current=current parent=parent parent_url=parent_url only %}
+{% endif %}

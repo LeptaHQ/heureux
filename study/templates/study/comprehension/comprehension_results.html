@@ -1,35 +1,13 @@
 {% extends "base.html" %}
 {% load static %}
 {% block page_styles %}
-  <link rel="stylesheet" href="{% static 'study/css/listening.css' %}?v=39">
+  <link rel="stylesheet" href="{% static 'study/css/listening.css' %}?v=40">
 {% endblock %}
 {% block title %}Résultats · {{ test.title }} · {{ test.mode_title }} · Heureux{% endblock %}
 
 {% block content %}
 <div class="ce-shell ce-results co">
-  <nav class="ce-breadcrumb" aria-label="Fil d’Ariane">
-    {% if attempt.is_simulation %}
-    <a href="{% url 'study:simulation' %}">Simulation</a>
-    <span aria-hidden="true">›</span>
-    <a href="{% url test.simulation_route %}">{{ test.mode_title }}</a>
-    <span aria-hidden="true">›</span>
-    <a href="{% url test.simulation_route %}?test={{ test.slug }}">{{ test.title }}</a>
-    {% else %}
-    <a href="{% url 'study:dashboard' %}">Accueil</a>
-    <span aria-hidden="true">›</span>
-    <a href="{% url 'study:comprehension_hub' %}">Compréhension</a>
-    <span aria-hidden="true">›</span>
-    <a href="{% url test.overview_route %}">{{ test.get_mode_display }}</a>
-    {% if group_number %}
-      <span aria-hidden="true">›</span>
-      <a href="{% url test.group_route group_number %}">{{ test.group_label }} {{ group_number }}</a>
-    {% endif %}
-    <span aria-hidden="true">›</span>
-    <a href="{% url test.detail_route test.slug %}">{{ test.title }}</a>
-    {% endif %}
-    <span aria-hidden="true">›</span>
-    <span>Résultats</span>
-  </nav>
+  {% include "study/comprehension/partials/breadcrumb.html" with current="Résultats" %}
 
   <header class="ce-results-hero">
     <div class="ce-results-hero__score">

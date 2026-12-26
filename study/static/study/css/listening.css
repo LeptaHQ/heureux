@@ -13,7 +13,6 @@
 }
 .co:not(.sim-page) { max-width: 64rem; }
 .co:has(> .co-session) { max-width: 48rem; }
-.co .ce-breadcrumb { margin-bottom: .65rem; }
 .co .eyebrow, .co-verdict > strong, .co-why > strong, .co-track a, .co-actions, .co-reveal {
   display: flex;
   align-items: center;

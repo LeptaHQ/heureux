@@ -3,9 +3,9 @@
 
 {% block content %}
 <div>
+{% include "study/expression/partials/task_breadcrumb.html" with part=part only %}
 <header class="area-hero area-hero--identity" style="--page-accent: {{ part.color }};">
   <div class="area-hero__copy">
-    <p class="eyebrow"><a href="{% url 'study:expression' %}">Expression</a> · {{ part.short_name }}</p>
     <h1 class="title-with-icon" style="--icon-accent: {{ part.color }};">
       <span class="title-with-icon__glyph">{% include "study/shared/partials/ui_icon.html" with name=part.icon only %}</span>
       <span>{{ part.name }}</span>

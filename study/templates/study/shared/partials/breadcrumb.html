@@ -1,0 +1,17 @@
+<nav class="task-context" aria-label="Fil d’Ariane">
+  <a href="{{ root_url }}">{{ root }}</a>
+  <span aria-hidden="true">›</span>
+  {% if item or current %}
+    <a href="{{ section_url }}">{{ section }}</a>
+    <span aria-hidden="true">›</span>
+  {% endif %}
+  {% if item and current %}
+    <a href="{{ item_url }}">{{ item }}</a>
+    <span aria-hidden="true">›</span>
+  {% endif %}
+  {% if parent_url %}
+    <a href="{{ parent_url }}">{{ parent }}</a>
+    <span aria-hidden="true">›</span>
+  {% endif %}
+  <strong aria-current="page">{% firstof current item section %}</strong>
+</nav>

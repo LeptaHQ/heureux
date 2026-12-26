@@ -393,6 +393,10 @@
     find("prev").disabled = offset === 0;
     find("next").disabled = offset === visible.length - 1;
     find("counter").textContent = item.review ? "" : (offset + 1) + " / " + visible.length;
+    const currentLabel = find("current");
+    if (pack.testUrl && item.number) currentLabel.textContent = "Question " + item.number;
+    else if (fragment.content.querySelector(".tache-two-consigne")) currentLabel.textContent = "Sujet " + (offset + 1);
+    else currentLabel.textContent = item.title;
     if (item.review) title.textContent += " · " + item.title;
     page.append(fragment.content);
     reading.hidden = false;
@@ -584,12 +588,26 @@
         title.textContent = pack.label;
         find("area").textContent = pack.testUrl ? "Compréhension" : "Expression";
         find("area").href = pack.testUrl ? comprehensionPath : expressionPath;
-        find("task-link").textContent = pack.task;
+        const part = find("part");
+        const code = pack.task.split(" ")[0].toLowerCase();
+        const expression = !pack.testUrl && (code === "eo" || code === "ee");
+        part.hidden = find("part-separator").hidden = !expression;
+        if (expression) {
+          part.href = part.dataset[code];
+          part.textContent = code === "eo" ? "Orale" : "Écrite";
+        }
+        find("task-link").textContent = pack.testUrl ? (pack.task === "Compréhension orale" ? "Orale" : "Écrite")
+          : expression ? pack.task.slice(3) : pack.task;
         find("task-link").href = directoryFor(pack)?.dataset.offlineDirectory || libraryPath;
+        const item = items[state.index];
+        const contents = find("list");
+        contents.hidden = find("contents-separator").hidden = !item;
+        contents.textContent = pack.label;
+        contents.setAttribute("aria-label", "Sommaire : " + pack.label);
+        find("current").textContent = pack.label;
         find("context").hidden = false;
-        find("contents-link").hidden = !Number.isInteger(state.index);
         path = destination(pack, state.index);
-        if (Number.isInteger(state.index) && items[state.index]) await showPage(state.index);
+        if (item) await showPage(state.index);
         else showContents();
       } else {
         current = null;
@@ -658,6 +676,9 @@
     find("online").removeAttribute("href");
     find("task-link").textContent = "";
     find("task-link").removeAttribute("href");
+    find("list").textContent = "";
+    find("list").removeAttribute("aria-label");
+    find("current").textContent = "";
     find("cancel").hidden = find("lock").hidden = true;
     title.textContent = "Mes téléchargements";
     message("");

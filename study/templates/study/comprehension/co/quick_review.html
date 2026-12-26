@@ -1,5 +1,6 @@
 {% extends "study/comprehension/co/base.html" %}
 {% block title %}Quick review · {{ test.title }} · Heureux{% endblock %}
+{% block breadcrumb %}{% include "study/comprehension/partials/breadcrumb.html" with current="Quick review" %}{% endblock %}
 {% block listening %}
   <header class="co-heading">
     <h1 lang="en">Quick review</h1>

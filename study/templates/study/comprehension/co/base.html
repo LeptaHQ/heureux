@@ -1,35 +1,11 @@
 {% extends "base.html" %}
 {% load static %}
 {% block page_styles %}
-  <link rel="stylesheet" href="{% static 'study/css/listening.css' %}?v=39">
+  <link rel="stylesheet" href="{% static 'study/css/listening.css' %}?v=40">
 {% endblock %}
 {% block content %}
 <div class="ce-shell co{% if test_picker %} sim-page{% endif %}">
-  <nav class="ce-breadcrumb" aria-label="Fil d’Ariane">
-    {% if active_nav_area == "simulation" %}
-      <a href="{% url 'study:simulation' %}">Simulation</a>
-      <span aria-hidden="true">›</span>
-      {% if test %}<a href="{% url test.simulation_route %}">{{ test.mode_title }}</a>{% else %}<span aria-current="page">{{ mode_title }}</span>{% endif %}
-      {% if test %}
-        <span aria-hidden="true">›</span>
-        {% if question %}<a href="{% url test.simulation_route %}?test={{ test.slug }}">{{ test.title }}</a>{% else %}<span aria-current="page">{{ test.title }}</span>{% endif %}
-      {% endif %}
-    {% else %}
-    <a href="{% url 'study:comprehension_hub' %}">Compréhension</a>
-    <span aria-hidden="true">›</span>
-    {% if test %}
-      <a href="{% url test.overview_route %}">{{ test.mode_title }}</a>
-      <span aria-hidden="true">›</span>
-      {% if question %}
-        <a href="{% url test.detail_route test.slug %}">{{ test.title }}</a>
-      {% else %}
-        <span>{{ test.title }}</span>
-      {% endif %}
-    {% else %}
-      <span>{{ mode_title }}</span>
-    {% endif %}
-    {% endif %}
-  </nav>
+  {% block breadcrumb %}{% include "study/comprehension/partials/breadcrumb.html" %}{% endblock %}
   {% block listening %}{% endblock %}
 </div>
 {% endblock %}

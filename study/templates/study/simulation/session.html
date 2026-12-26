@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% load static %}
-{% block page_styles %}<link rel="stylesheet" href="{% static 'study/css/eo2-live.css' %}?v=50">{% endblock %}
+{% block page_styles %}<link rel="stylesheet" href="{% static 'study/css/eo2-live.css' %}?v=51">{% endblock %}
 {% block content %}
 <article class="lv-studio{% block studio_classes %}{% endblock %}" {% block studio_attributes %}{% endblock %}>
   <div class="lv-navigation" style="--subject-accent: {{ task.color }};">
@@ -11,7 +11,7 @@
     </div>
     {% if session_subject_nav %}
       {% with nav=session_subject_nav %}
-        {% include "study/expression/partials/subject_navigation.html" with position=nav.position total=nav.total choices=nav.choices previous_url=nav.previous.url previous_title=nav.previous.label next_url=nav.next.url next_title=nav.next.label only %}
+        {% include "study/expression/partials/subject_navigation.html" with position=nav.position total=nav.total choices=nav.choices previous_url=nav.previous.url previous_title=nav.previous.label next_url=nav.next.url next_title=nav.next.label theme_navigation=theme_navigation only %}
       {% endwith %}
     {% endif %}
   </div>

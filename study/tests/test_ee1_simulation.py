@@ -78,7 +78,9 @@ class EE1SimulationTests(TestCase):
         self.assertEqual(response.status_code, 200)
         self.assertEqual(response.context["active_nav_area"], "simulation")
         self.assertContains(response, f'<a href="{reverse("study:simulation")}">Simulation</a>', html=True)
-        self.assertContains(response, f'<a href="{reverse("study:simulation_track", args=["ee"])}">EE</a>', html=True)
+        self.assertContains(
+            response, f'<a href="{reverse("study:simulation_track", args=["ee"])}">Expression écrite</a>', html=True, count=1,
+        )
         self.assertContains(response, f'<strong aria-current="page">{self.task.name}</strong>', html=True)
         self.assertContains(response, "Choisir un sujet")
         self.assertContains(response, "Rechercher un sujet ou un thème")
@@ -283,6 +285,21 @@ class EE1SimulationTests(TestCase):
             writing_simulation.content_module, "ee_writing_canonical_slug_by_slug", return_value={alias.slug: self.sujet.slug},
         ):
             self.assertEqual(self.client.get(self._attempt_url(attempt)).context["session_subject_nav"], nav)
+
+    def test_theme_arrows_keep_the_simulator_and_publication_setting_on_setup_and_attempt(self):
+        start = self.client.get(self._setup_url(), {"sujet_id": self.sujet.pk, "deduplicate": "0"})
+        self.client.post(self._start_url(), {"sujet_id": self.sujet.pk})
+        attempt = WritingSimulationAttempt.objects.get(user=self.owner)
+        saved = self.client.get(self._attempt_url(attempt), {"deduplicate": "0"})
+        target = reverse("study:ee1_simulation", query={"sujet_id": self.other_sujet.pk, "deduplicate": "0"})
+        for page in (start, saved):
+            self.assertEqual(page.context["session_subject_nav"]["total"], 1)
+            self.assertNotIn("previous", page.context["theme_navigation"])
+            self.assertEqual(page.context["theme_navigation"]["next"]["url"], target)
+            self.assertContains(page, "prompt-nav__link--theme", count=1)
+        following = self.client.get(target)
+        self.assertNotIn("next", following.context["theme_navigation"])
+        self.assertEqual(following.context["theme_navigation"]["previous"]["url"], start.wsgi_request.get_full_path())
 
     def test_saved_sessions_match_the_selected_subject_and_can_only_be_deleted_by_the_owner(self):
         self.client.post(self._start_url(), {"sujet_id": self.sujet.pk})

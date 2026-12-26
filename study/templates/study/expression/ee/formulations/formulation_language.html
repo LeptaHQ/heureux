@@ -2,7 +2,7 @@
 {% load static %}
 {% block title %}{{ reference_title }} · Formulations · {{ task.short_label }} · Heureux{% endblock %}
 {% block content %}
-{% include "study/expression/partials/task_nav.html" %}
+{% include "study/expression/partials/task_nav.html" with formulation_label=reference_title %}
 <article class="tache-two-subject-detail formulation-language-page" style="--subject-accent: {{ task.color }};">
   <header class="tache-two-subject-detail__hero formulation-language-hero">
     <div class="tache-two-subject-detail__meta">

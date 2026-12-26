@@ -96,6 +96,10 @@ reuse `destination_link.html`: a circular icon, title, description and arrow in
 the same flat, compact layout regardless of the saved collection view. Overview
 shortcuts no longer repeat card counts or progress bars; learning pages retain
 their progress controls.
+Study breadcrumbs start with the area and skill, for example
+**Compréhension › Orale › Test 17 › Question 3** or **Expression › Écrite › Tâche 2**.
+In simulations the first link is **Simulation**, followed by the full track
+name so that returning to a test or task stays in the simulator.
 **Simulation** sits between **Notes** and search in the main navigation and opens
 `/simulation/`. Its written and oral tracks reuse the compact Expression task
 links and show the word limits or timings. **Stats** is in the profile dropdown,
@@ -103,7 +107,7 @@ above **Réglages**.
 EO2 and EO3 use one speaking simulator. EO3 opens the selected question and
 allows 4 min 30 of speaking without preparation. All three EE tasks use one
 private writing simulator with frozen prompts, draft saving and task-specific
-limits. **Expression → EE → Tâche 3 → Simulation** opens the EE3 picker directly.
+limits. **Expression → Écrite → Tâche 3 → Simulation** opens the EE3 picker directly.
 Read both documents before starting the timer. EE3 freezes the pair and checks
 the neutral synthesis (40–60 words) and supported opinion (80–120) separately.
 An optional title counts toward the 120–180-word total, not either section.
@@ -353,7 +357,9 @@ On EO Tâches 2/3 and EE Tâches 1/2/3 subject pages, the **Sujet N sur M**
 counter opens a subject picker for the current theme or category. EO3 choices
 are grouped by the display subthemes, in the same order as the subject directory.
 Each picker keeps matching numbering, previous/next links, and the
-publication-deduplication setting.
+publication-deduplication setting. In study and simulation, green arrows at the
+ends of a theme open the first subject of the previous or next available theme
+without leaving the current mode. The picker stays within one theme.
 
 **À refaire** is a private subject bookmark shared by Sujets and Simulation,
 independent of completion. Mark it in the directory, on the subject page, or

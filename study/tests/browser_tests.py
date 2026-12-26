@@ -243,6 +243,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         photo, topic = rows.first, rows.last
         done, retry = photo.get_by_role("checkbox"), photo.get_by_role("button")
         expect(retry.locator('[data-icon="bookmark"]')).to_be_visible()
+        self.assert_matching_actions(photo.locator("button"), 2)
         waiting = []
         pattern = re.compile(r"/(?:statut|a-refaire/training/\d+)/(?:\?.*)?$")
         self.page.route(pattern, lambda route: waiting.append(route))
@@ -286,6 +287,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         done = row.get_by_role("checkbox")
         retry = row.get_by_role("button", name=f"À refaire : {sujet.prompt}")
         expect(retry.locator('[data-icon="bookmark"]')).to_be_visible()
+        self.assert_matching_actions(row.locator("button"), 2)
         completion = urlsplit(done.evaluate("button => button.form.action")).path
         waiting = []
         pattern = "**" + completion
@@ -350,6 +352,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             study = title.get_by_role("link", name="Étudier ce sujet")
             retry = title.get_by_role("button", name=f"À refaire : {sujet.prompt}")
             done = title.get_by_role("checkbox")
+            actions = title.locator(".lv-heading-actions :is(a, button)")
             expect(new_simulation.locator('[data-icon="reset"]')).to_be_visible()
             expect(retry.locator('[data-icon="bookmark"]')).to_be_visible()
             for width in (1100, 390):
@@ -361,6 +364,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                     self.assertLessEqual(left["x"] + left["width"], right["x"])
                 done_box, row_box = boxes[-1], title.bounding_box()
                 self.assertAlmostEqual(done_box["x"] + done_box["width"], row_box["x"] + row_box["width"], delta=1)
+                self.assert_matching_actions(actions, 4)
                 self.assert_no_horizontal_overflow()
             self.page.set_viewport_size({"width": 320, "height": 900})
             self.assert_no_horizontal_overflow()
@@ -387,6 +391,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
             self.page.reload()
             expect(retry).to_have_attribute("aria-pressed", "true")
             expect(done).to_be_checked()
+            self.assert_matching_actions(actions, 4)
             expect(model_picker).to_be_visible()
             expect(refresh).to_be_visible()
             self.assertEqual(self.page.url, url)
@@ -579,12 +584,15 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         self.page.locator("[data-offline-deduplicate]").uncheck()
         expect(choices).to_have_count(2)
         choices.first.click()
+        expect(self.page.locator("[data-offline-context] a:visible")).to_have_text(["Expression", "Écrite", task.name])
+        expect(self.page.locator("[data-offline-current]")).to_have_text("Sujet 1")
         expect(self.page.locator(".t1-response__body")).to_contain_text([
             "Mon récit personnel", sujet.model_versions[0]["body"],
         ])
         expect(self.page.locator("[data-offline-online]")).to_be_hidden()
         self.page.locator("[data-offline-next]").click()
         expect(self.page).to_have_url(second_url)
+        expect(self.page.locator("[data-offline-current]")).to_have_text("Sujet 2")
         expect(self.page.locator("[data-offline-counter]")).to_have_text("2 / 2")
         for view in ("study:login", "study:simulation", "study:offline_device"):
             self.assertFalse(any(reverse(view) in url for url in requests))
@@ -629,6 +637,10 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         contents = self.page.locator("[data-offline-contents] button")
         expect(contents).to_have_count(2)
         contents.first.tap()
+        breadcrumb = self.page.get_by_role("navigation", name="Fil d’Ariane")
+        expect(breadcrumb.locator("a:visible, button:visible, strong")).to_have_text(
+            ["Compréhension", "Écrite", "Test 1", "Question 1"],
+        )
         card = self.page.locator(".ce-reading-card")
         expect(card).to_contain_text("Faites connaissance")
         expect(card.locator("img, mark")).to_have_count(0)
@@ -647,6 +659,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(self.page.locator(".co-verdict")).to_contain_text("Votre choix : A · Bonne réponse : D")
         expect(self.page.locator(".co-why")).to_contain_text("Pourquoi pas A ?")
         self.page.get_by_role("button", name="Question suivante").tap()
+        expect(breadcrumb.locator('[aria-current="page"]')).to_have_text("Question 2")
         expect(card.locator("mark")).to_have_count(0)
         self.page.get_by_role("button", name="Voir la réponse").tap()
         expect(card.locator("mark").first).to_contain_text("par Internet")
@@ -1437,7 +1450,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         breadcrumb = self.page.get_by_role("navigation", name="Fil d’Ariane")
         expect(breadcrumb).to_contain_text(sujet.category_label)
         expect(breadcrumb.get_by_role("link", name="Simulation")).to_have_attribute("href", reverse("study:simulation"))
-        expect(breadcrumb.get_by_role("link", name="EE", exact=True)).to_have_attribute(
+        expect(breadcrumb.get_by_role("link", name="Expression écrite", exact=True)).to_have_attribute(
             "href", reverse("study:simulation_track", args=["ee"]),
         )
         trigger = title.locator("..").get_by_role("button", name="Choisir le modèle d’évaluation")
@@ -3284,6 +3297,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
                     if not group.evaluate("element => element.open"):
                         group.locator(":scope > summary").click()
                     shell = group.locator(".t1-table-shell").first.bounding_box()
+                    self.assert_matching_actions(row.locator(".subject-retry button, [role=checkbox]"), 2)
                     for action in (
                         row.get_by_role("button", name=re.compile("^À refaire :")),
                         row.get_by_role("checkbox"),
@@ -3467,9 +3481,19 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(results.locator("th[scope='rowgroup']")).to_have_count(0)
         self.assert_no_horizontal_overflow()
 
-    def assert_written_subject_actions(self, row):
-        expect(row.locator(".subject-collection__arrow")).to_have_count(0)
-        sizes = row.locator("button").evaluate_all(
+        results.locator("tbody tr").last.get_by_role("link", name=re.compile("^Pratiquer :")).click()
+        nav = self.page.get_by_role("navigation", name="Navigation entre les sujets")
+        expect(nav.get_by_role("button")).to_contain_text("Sujet 3 sur 3")
+        forward = nav.get_by_role("link", name="Thème suivant : Sport & santé · premier sujet")
+        expect(forward).to_have_class(re.compile("prompt-nav__link--theme"))
+        forward.click()
+        expect(self.page).to_have_url(re.compile(re.escape(reverse("study:ee2_simulation")) + r"\?sujet_id=\d+$"))
+        expect(nav.get_by_role("button")).to_contain_text("Sujet 1 sur ")
+        expect(self.page.locator('.task-context [aria-current="page"]')).to_have_text("Sport & santé")
+        self.assert_no_horizontal_overflow()
+
+    def assert_matching_actions(self, actions, count):
+        sizes = actions.evaluate_all(
             """buttons => buttons.map(button => {
               const hit = button.getBoundingClientRect();
               const circle = getComputedStyle(button, "::before");
@@ -3483,12 +3507,15 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
               ];
             })"""
         )
-        self.assertEqual(len(sizes), 3)
-        self.assertEqual(sizes, [sizes[0]] * 3)
+        self.assertEqual(len(sizes), count)
+        self.assertEqual(sizes, [sizes[0]] * count)
         self.assertGreaterEqual(sizes[0][0], 24)
-        self.assertLess(sizes[0][0], 32)
         self.assertEqual(sizes[0][:4], [sizes[0][0]] * 4)
+        return sizes[0][0]
 
+    def assert_written_subject_actions(self, row):
+        expect(row.locator(".subject-collection__arrow")).to_have_count(0)
+        self.assertLess(self.assert_matching_actions(row.locator("button"), 3), 32)
         cells = row.locator(":scope > td")
         actions = cells.nth(-2)
         buttons = actions.locator("button")

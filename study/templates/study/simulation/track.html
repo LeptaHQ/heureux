@@ -2,9 +2,8 @@
 {% block title %}Simulation · {{ track.title }} · Heureux{% endblock %}
 {% block content %}
 <section class="sim-page sim-tone--{{ part_slug }}" aria-labelledby="sim-title">
-  <nav class="sim-back" aria-label="Fil d’Ariane">
-    <a href="{% url 'study:simulation' %}">{% include "study/shared/partials/ui_icon.html" with name="arrow-left" only %} Simulation</a>
-  </nav>
+  {% url 'study:simulation' as root_url %}
+  {% include "study/shared/partials/breadcrumb.html" with root="Simulation" root_url=root_url section=track.title only %}
   <header class="sim-head">
     <p class="sim-kicker">{% include "study/shared/partials/ui_icon.html" with name=track.icon only %} {{ track.code }} · TCF Canada</p>
     <h1 id="sim-title">{{ track.title }}</h1>

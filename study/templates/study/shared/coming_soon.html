@@ -2,12 +2,7 @@
 {% block title %}À venir{% if task %} · {{ task.short_label }}{% elif part %} · {{ part.name }}{% endif %} · Heureux{% endblock %}
 
 {% block content %}
-<div class="page-head">
-  <p class="eyebrow">
-    <a href="{% url 'study:dashboard' %}">Accueil</a>
-    {% if task %} · <a href="{% url 'study:part_detail' part.slug %}">{{ part.short_name }}</a> · {{ task.name }}{% else %} · {{ part.short_name }}{% endif %}
-  </p>
-</div>
+{% include "study/expression/partials/task_breadcrumb.html" with part=part task=task only %}
 
 <section class="empty empty--soon">
   <div class="empty__icon">{% if task %}{% include "study/shared/partials/ui_icon.html" with name=task.icon only %}{% else %}{% include "study/shared/partials/ui_icon.html" with name=part.icon only %}{% endif %}</div>

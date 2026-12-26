@@ -814,6 +814,24 @@ class SmokeTests(TestCase):
         self.assertNotContains(page, f'href="{reverse("study:ee2_subject_picker")}"')
         self.assertContains(page, f'href="{reverse("study:ee3_subject_picker")}"')
 
+    def test_expression_breadcrumb_uses_the_same_part_name_on_the_overview_and_task(self):
+        for slug, label in (("eo", "Orale"), ("ee", "Écrite")):
+            with self.subTest(part=slug):
+                task = factories.make_task(factories.make_part(slug), "tache-2")
+                part_url = reverse("study:part_detail", args=[slug])
+                part = self.client.get(part_url)
+                self.assertContains(part, f'<strong aria-current="page">{label}</strong>', html=True)
+                page = self.client.get(reverse("study:task_detail", args=[slug, task.slug]))
+                self.assertContains(page, 'aria-label="Fil d’Ariane"', count=1)
+                self.assertContains(page, f"""
+                    <nav class="task-context" aria-label="Fil d’Ariane">
+                      <a href="{reverse('study:expression')}">Expression</a>
+                      <span aria-hidden="true">›</span>
+                      <a href="{part_url}">{label}</a>
+                      <span aria-hidden="true">›</span>
+                      <strong aria-current="page">{task.name}</strong>
+                    </nav>""", html=True)
+
     def test_hierarchy_pages_render(self):
         self.assertEqual(
             self.client.get(reverse("study:part_detail", args=["eo"])).status_code,

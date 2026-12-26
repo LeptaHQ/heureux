@@ -2,11 +2,13 @@
   <nav class="task-context" aria-label="Fil d’Ariane" data-offline-context hidden>
     <a data-offline-area></a>
     <span aria-hidden="true">›</span>
+    <a data-offline-part data-eo="{% url 'study:part_detail' 'eo' %}" data-ee="{% url 'study:part_detail' 'ee' %}" hidden></a>
+    <span aria-hidden="true" data-offline-part-separator hidden>›</span>
     <a data-offline-task-link></a>
-    <span data-offline-contents-link>
-      <span aria-hidden="true">›</span>
-      <button type="button" class="linkbtn" data-offline-list>Sommaire</button>
-    </span>
+    <span aria-hidden="true">›</span>
+    <button type="button" class="linkbtn" data-offline-list hidden></button>
+    <span aria-hidden="true" data-offline-contents-separator hidden>›</span>
+    <strong aria-current="page" data-offline-current></strong>
   </nav>
   <header class="offline-heading">
     <h1 id="offline-title" tabindex="-1">Mes téléchargements</h1>

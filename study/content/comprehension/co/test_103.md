@@ -15,7 +15,7 @@ Listen to Q13, Q28 and Q34 without looking at the choices. Finish “The idea is
 
 | Questions | Answers in question order |
 | --- | --- |
-| 1–5 | B D B C C |
+| 1–5 | B D A C C |
 | 6–10 | A A D B C |
 | 11–15 | C C C B D |
 | 16–20 | C A D B B |
@@ -35,7 +35,7 @@ In Q13 the bicycle gets people’s attention. In Q28 specialists are already inv
 
 The Série 43 screen recording has a video track only. This is a reconstruction from the expanded French text, the green *Bonne réponse* rows and the accompanying explanations, not a transcription made by listening to the original speakers. The voices, punctuation and unmarked changes of speaker are editorial choices. Both illustrations show the scenes from the recording.
 
-**Q1–Q3.** Q1 and Q2 both say *Regardez l’image* followed by the image number, then give four spoken options. Q2 shows the same check-up as Test 29 Q2 and Test 35 Q6, with a different illustration. In Q3, the text jumps from the customer’s request straight to B. There’s no separate reply labelled A. Test 17 Q3 has the same request in position A. We use it there and add the practice question *Quelle réplique répond à la demande formulée en A ?* so you can choose the assistant’s reply without inventing a missing line.
+**Q1–Q3.** Q1 and Q2 both say *Regardez l’image* followed by the image number, then give four spoken options. Q2 shows the same check-up as Test 29 Q2 and Test 35 Q6, with a different illustration. In Q3 the card gives the shopper’s request, then B, C and D. As in Test 17, practice uses the request as the opening line, moves B–D to A–C and adds a new D about the price. The correct reply is now A.
 
 **Q4–Q11.** The numbers in the notebook identify the prompts. The expanded text for Q4 and Q5 starts directly with the exchange, without a question number. In Q5 and Q9, the first turn is separate, the customer’s whole turn is the prompt and the first speaker voices A–D. Q11 still has four spoken replies, including *Monsieur Posé* in D (Test 35 Q11 has *Posay*). From Q12 on, listen to the passage and the question, then read the choices.
 
@@ -92,7 +92,7 @@ The Série 43 screen recording has a video track only. This is a reconstruction 
 | 6 · A small favour | *vous pouvez*, *fermer*, *s’il vous plaît*, *bien sûr*, *très souvent* | Imagine you’re standing by the door. What would you say as you reach for the handle? |
 | 5 · Asking for relief | *qu’est-ce qu’il vous arrive*, *très mal à la gorge*, *quelque chose pour moi*, *prenez*, *votre facture* | What does *quelque chose* stand for once you know what hurts? |
 | 4 · Finding the exam room | *où*, *se passe*, *en juin*, *en salle 8*, *un oral* | Both *juin* and *salle 8* follow *en*. Which one could you put on a sign in the corridor? |
-| 3 · A dress in a particular size | *essayer*, *cette robe*, *en taille 42*, *la chercher*, *les soldes*, *les chèques* | In this adapted exercise, listen to A as the customer. Which reply gets her closer to trying the dress on? |
+| 3 · A dress in a particular size | *essayer*, *cette robe*, *en taille 42*, *la chercher*, *les soldes*, *les chèques* | All four replies start with *oui*. Which one helps the shopper try on the dress? |
 | 2 · An examination in progress | *baissez*, *enlevez*, *installez-vous*, *respirez*, *bien fort* | What has the patient already done? What would help the doctor hear something now? |
 | 1 · Two men in a kitchen | *voici Pierre*, *il décore*, *il présente*, *il prépare*, *il prend* | Follow the open hand. Who is making the gesture, and who is busy cooking? |
 
@@ -2679,36 +2679,36 @@ D. It’s an oral exam.
 ## Test 103 · Q3 — Une robe à essayer
 
 <details lang="fr" markdown="1">
-<summary>Transcription française · consigne adaptée</summary>
+<summary>Transcription française</summary>
 
-**Question 3.** Quelle réplique répond à la demande formulée en A ?
+**Question 3.** Excusez-moi, je voudrais essayer cette robe. Vous l'avez en taille 42 ?
 
 **Propositions à l’oral :**
 
-A. Excusez-moi, je voudrais essayer cette robe. Vous l’avez en taille 42 ?
+A. Oui, je vais la chercher.
 
-B. Oui, je vais la chercher.
+B. Oui, les soldes ont commencé.
 
-C. Oui, les soldes ont commencé.
+C. Oui, nous acceptons les chèques.
 
-D. Oui, nous acceptons les chèques.
+D. Oui, elle coûte quarante-deux euros.
 
 </details>
 
 <details lang="en" markdown="1">
-<summary>English translation · adapted prompt</summary>
+<summary>English translation</summary>
 
-**Question 3.** Which reply answers the request in A?
+**Question 3.** Excuse me, I’d like to try on this dress. Do you have it in size 42?
 
-**Spoken options:**
+**Spoken replies:**
 
-A. Excuse me, I’d like to try on this dress. Do you have it in size 42?
+A. Yes, I’ll go and get it.
 
-B. Yes, I’ll go and get it.
+B. Yes, the sales have started.
 
-C. Yes, the sales have started.
+C. Yes, we accept cheques.
 
-D. Yes, we accept cheques.
+D. Yes, it costs 42 euros.
 
 </details>
 
@@ -2717,20 +2717,20 @@ D. Yes, we accept cheques.
 
 | | Français | English |
 | --- | --- | --- |
-| A | Excusez-moi, je voudrais essayer cette robe. Vous l’avez en taille 42 ? | Excuse me, I’d like to try on this dress. Do you have it in size 42? |
-| B | Oui, je vais la chercher. | Yes, I’ll go and get it. |
-| C | Oui, les soldes ont commencé. | Yes, the sales have started. |
-| D | Oui, nous acceptons les chèques. | Yes, we accept cheques. |
+| A | Oui, je vais la chercher. | Yes, I’ll go and get it. |
+| B | Oui, les soldes ont commencé. | Yes, the sales have started. |
+| C | Oui, nous acceptons les chèques. | Yes, we accept cheques. |
+| D | Oui, elle coûte quarante-deux euros. | Yes, it costs 42 euros. |
 
-**Answer: B**
+**Answer: A**
 
-**A.** That’s the shopper speaking. She’s just asked about the size. The practice question asks you to find the assistant’s answer.
+**A.** The shopper wants to try on the dress in size 42. *Oui* confirms the shop has it, and *la* in *je vais la chercher* refers to the dress. **The assistant will go and get it in the requested size.**
 
-**B.** The shopper wants to try on a particular dress in size 42. *Oui* confirms the shop has it, and *la* in *je vais la chercher* refers to the dress. **The assistant will fetch the size she needs so she can try it on.**
+**B.** A sale might change the price. It doesn’t tell the shopper whether the dress is available in size 42.
 
-**C.** A sale would change what the dress costs. It wouldn’t tell her whether there’s one in her size.
+**C.** The shop accepts cheques. That answers a question about payment, but the shopper hasn’t even tried on the dress yet.
 
-**D.** That tells her how she can pay. She hasn’t even tried the dress on yet.
+**D.** *Quarante-deux euros* is a price. The shopper said *taille 42*, so **42 is the size**, not the price.
 
 </details>
 
@@ -2751,7 +2751,7 @@ D. Yes, we accept cheques.
 
 **Follow the dress through the little words.** First it’s *cette robe*, then *l’* in *vous l’avez*, then *la* in *la chercher*. Say the exchange with *cette robe* in all three places.
 
-**Skip the three yeses.** Listen for what comes after each *oui*. Sort those words into three stages of shopping: finding the item, checking the price and paying.
+**Listen past *oui*.** All four replies start the same way. Which one tells you what the assistant will do to help the shopper try on the dress?
 
 ## Test 103 · Q2 — Chez le médecin
 

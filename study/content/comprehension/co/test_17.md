@@ -15,7 +15,7 @@ In Q37, try explaining Claude’s opinion in a single sentence that starts with 
 
 | Questions | Answers in question order |
 | --- | --- |
-| 1–5 | D B B C B |
+| 1–5 | D B A C B |
 | 6–10 | C C D C A |
 | 11–15 | C C B A A |
 | 16–20 | C B C C A |
@@ -31,7 +31,7 @@ In Q37, try explaining Claude’s opinion in a single sentence that starts with 
 
 All 39 questions in Série 24 have written French transcripts. The practice readings use those transcripts. The video has no audio track to check unclear words against, so the notes below identify the main repairs. Speaker breaks and voices are for practice. The printed answers and highlighted choices agree on all 39 questions.
 
-**Q1–Q8.** Q1 and Q2 show a picture and play only the four options. Q3 shows no picture or separate question. The customer’s request is printed as A, so the practice prompt asks which reply answers A. All four options stay in their original positions. Q5 reads *partir* for “Parquire,” as in Test 16. From Q9 on, read the choices yourself.
+**Q1–Q8.** Q1 and Q2 show a picture and play only the four options. In Q3 the card labels the shopper’s request A. Practice uses it as the opening line, moves B–D to A–C and adds a new D about the price. The correct reply is now A. Q5 reads *partir* for “Parquire,” as in Test 16. From Q9 on, read the choices yourself.
 
 **Q10–Q19.** In Q10, *venez chercher* uses the infinitive. Q12 reads *du temps de gagné* and *moins disponibles*, consistent with the examples of trying to contact professors. In Q15 the line after *rénovations* is garbled. *À prévoir* is a plausible practice reading, not confirmed wording. In Q16 the pointer obscures the end of *on ne se verra pas*. Q19 starts with *Rémi, vous avez deux activités*, just as it does in Test 19 Q20. The interview establishes two jobs, not necessarily two employers.
 
@@ -84,7 +84,7 @@ All 39 questions in Série 24 have written French transcripts. The practice read
 | 6 · Meeting Bertrand in Québec City | *depuis trois mois*, *je suis informaticien*, *et toi*, *tu fais quoi*, *je travaille* | What did Bertrand just tell you about himself that he’d like to know about you? |
 | 5 · An evening at the cinema | *partir maintenant*, *il pleut*, *oui, mais*, *près d’ici* | Why is the second speaker hesitating? What would make the trip easier? |
 | 4 · Getting to the airport | *quel moyen de transport*, *prendre*, *l’aéroport*, *en avance*, *le bus 78* | Can you tell what to get on after hearing the reply? |
-| 3 · A request in a clothes shop | *essayer cette robe*, *en taille 42*, *la chercher*, *les soldes*, *les chèques* | For this adapted exercise, take A as the customer’s request. What should the assistant do next? |
+| 3 · A request in a clothes shop | *essayer cette robe*, *en taille 42*, *la chercher*, *les soldes*, *les chèques* | You hear 42 twice. What does it mean each time? |
 | 2 · An examination | *lisez*, *ouvrez la bouche*, *pliez*, *respirez fort* | Look at the instrument and the part of the patient’s body it’s about to touch. Which instruction would help? |
 | 1 · A small box at the counter | *un paquet cadeau*, *prenez votre température*, *voilà*, *votre médicament* | Where are the two people, and what is the woman doing with the box right now? |
 
@@ -2632,36 +2632,36 @@ D. Get a bottle of water ready.
 ## Test 17 · Q3 — Une robe en taille 42
 
 <details lang="fr" markdown="1">
-<summary>Transcription française · consigne adaptée</summary>
+<summary>Transcription française</summary>
 
-**Question 3.** Quelle réplique répond à la demande formulée en A ?
+**Question 3.** Excusez-moi, je voudrais essayer cette robe. Vous l'avez en taille 42 ?
 
 **Propositions à l’oral :**
 
-A. Excusez-moi, je voudrais essayer cette robe. Vous l’avez en taille 42 ?
+A. Oui, je vais la chercher.
 
-B. Oui, je vais la chercher.
+B. Oui, les soldes ont commencé.
 
-C. Oui, les soldes ont commencé.
+C. Oui, nous acceptons les chèques.
 
-D. Oui, nous acceptons les chèques.
+D. Oui, elle coûte quarante-deux euros.
 
 </details>
 
 <details lang="en" markdown="1">
-<summary>English translation · adapted prompt</summary>
+<summary>English translation</summary>
 
-**Question 3.** Which reply answers the request in A?
+**Question 3.** Excuse me, I’d like to try on this dress. Do you have it in size 42?
 
-**Spoken options:**
+**Spoken replies:**
 
-A. Excuse me, I’d like to try on this dress. Do you have it in size 42?
+A. Yes, I’ll go and get it.
 
-B. Yes, I’ll go and get it.
+B. Yes, the sales have started.
 
-C. Yes, the sales have started.
+C. Yes, we accept cheques.
 
-D. Yes, we accept cheques.
+D. Yes, it costs 42 euros.
 
 </details>
 
@@ -2670,20 +2670,20 @@ D. Yes, we accept cheques.
 
 | | Français | English |
 | --- | --- | --- |
-| A | Excusez-moi, je voudrais essayer cette robe. Vous l’avez en taille 42 ? | Excuse me, I’d like to try on this dress. Do you have it in size 42? |
-| B | Oui, je vais la chercher. | Yes, I’ll go and get it. |
-| C | Oui, les soldes ont commencé. | Yes, the sales have started. |
-| D | Oui, nous acceptons les chèques. | Yes, we accept cheques. |
+| A | Oui, je vais la chercher. | Yes, I’ll go and get it. |
+| B | Oui, les soldes ont commencé. | Yes, the sales have started. |
+| C | Oui, nous acceptons les chèques. | Yes, we accept cheques. |
+| D | Oui, elle coûte quarante-deux euros. | Yes, it costs 42 euros. |
 
-**Answer: B**
+**Answer: A**
 
-**A.** This is the customer’s question. In this practice version, you’re looking for what the shop assistant says back.
+**A.** The shopper wants to try on the dress in size 42. In *je vais la chercher*, *la* refers to *la robe*. The assistant is saying **“Yes, we have it in your size. I’ll go and get it.”**
 
-**B.** The customer wants to try on **this dress in size 42**. In *je vais la chercher*, *la* stands for *la robe*. The assistant is saying yes, they have it, and offering to fetch it for her.
+**B.** *Les soldes ont commencé* means the sales have started. That doesn’t tell the shopper whether the dress is available in size 42.
 
-**C.** *Les soldes* tells you whether there are discounts. She hasn’t asked about the price.
+**C.** This would answer *Je peux payer par chèque ?* The shopper wants to try the dress on first.
 
-**D.** This would answer *je peux payer par chèque ?* She wants to try the dress on first.
+**D.** You hear 42 again, but *quarante-deux euros* is a price. The shopper asked for **a size**, *taille 42*.
 
 </details>
 
@@ -2702,7 +2702,7 @@ D. Yes, we accept cheques.
 
 **Put the noun back twice.** *Vous avez cette robe en taille 42 ? — Oui, je vais chercher cette robe.* Now say it with *l’* and *la*. Both speakers are talking about the same dress.
 
-**Follow the shopping trip.** Trying something on, checking the sale price and paying could all happen in this shop. Only one is happening now. The supplied card puts the request in A and shows no picture or separate prompt, so the opening instruction is for practice only.
+**Keep the number with its unit.** Listen for the word before or after *quarante-deux*. With *taille*, it’s a size. With *euros*, it’s a price.
 
 ## Test 17 · Q2 — Pendant la consultation
 

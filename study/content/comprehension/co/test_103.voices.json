@@ -1,7 +1,7 @@
 {
   "1": {"prompt": "E", "spoken_choices": "M"},
   "2": {"prompt": "E", "spoken_choices": "M"},
-  "3": {"prompt": "M", "spoken_choices": "F"},
+  "3": {"prompt": "F", "spoken_choices": "M"},
   "4": {"prompt": "F", "spoken_choices": "M"},
   "5": {"Pharmacien": "M", "prompt": "F", "spoken_choices": "M"},
   "6": {"prompt": "M", "spoken_choices": "F"},

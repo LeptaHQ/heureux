@@ -330,7 +330,7 @@ class ComprehensionContentTests(SimpleTestCase):
             ("co-test-14", "DBACACBCDDCAADCAADDACBAABDDBDABCCBCBCBA"),
             ("co-test-15", "BDCACCCBCBDCBDDACCACDABCADABDCBBDDBABAD"),
             ("co-test-16", "CDDCBABADBCBDBCBDCAAACBACADACACABDCBBBC"),
-            ("co-test-17", "DBBCBCCDCACCBAACBCCACABCCACACABBDBABAAC"),
+            ("co-test-17", "DBACBCCDCACCBAACBCCACABCCACACABBDBABAAC"),
             ("co-test-18", "CDAAABAAACCBDDDDCDCDCADCABDACDCDCCBBBBD"),
             ("co-test-19", "CDDBDCAABDCDBBDACDCCCDCAADAACBABCBADDBA"),
             ("co-test-20", "CACAABACCDACADCDCCDACCCAADDADDDADACBDAA"),
@@ -356,7 +356,7 @@ class ComprehensionContentTests(SimpleTestCase):
             ("co-test-40", "ABADBACBADCBCCDADACDACBDCBBDDACABDACDDA"),
             ("co-test-101", "ADCCDABBBAAADAADACCBCCBDBBCABACCDDACCCC"),
             ("co-test-102", "AADDDABCBBAAABDABBABACADDCCDACBAADABACC"),
-            ("co-test-103", "BDBCCAADBCCCCBDCADBBACBDAACCADDDDCBDCAD"),
+            ("co-test-103", "BDACCAADBCCCCBDCADBBACBDAACCADDDDCBDCAD"),
         ):
             self.assertEqual("".join(c.letter for q in notebooks[slug] for c in q.choices if c.is_correct), key)
             for question in notebooks[slug]:
@@ -525,8 +525,9 @@ class ComprehensionContentTests(SimpleTestCase):
         self.assertEqual([q.number for q in seventeenth if not q.prompt_fr], [1, 2])
         self.assertEqual([q.number for q in seventeenth if q.listening.get("spoken_choices")], list(range(1, 9)))
         self.assertEqual([q.number for q in seventeenth[:8] if q.passage_fr], [5, 7, 8])
-        self.assertIn("demande formulée en A", seventeenth[2].prompt_fr)
-        self.assertIn("en taille 42", seventeenth[2].choices[0].text_fr)
+        self.assertIn("en taille 42", seventeenth[2].prompt_fr)
+        self.assertEqual(seventeenth[2].choices[0].text_fr, "Oui, je vais la chercher.")
+        self.assertIn("quarante-deux euros", seventeenth[2].choices[3].text_fr)
         self.assertEqual(seventeenth[10].prompt_fr, sixth[10].prompt_fr)
         self.assertEqual(seventeenth[10].choices[2].text_fr, "Se connecter sur le site Internet.")
         for question in (seventh[25], ninth[24], seventeenth[25]):

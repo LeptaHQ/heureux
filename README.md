@@ -708,8 +708,9 @@ venues (Q39) questions. Test 15 Q1 explains why both compliments fit the picture
 Test 16 Q2 distinguishes the pointing gesture from the swimmer’s unverified
 identity. Q33 explains why the keyed choice says tax revenue while the report
 discusses royalties.
-Test 17 Q3 keeps the customer’s request in A and adds a practice prompt
-because the card has no separate prompt or picture. Q19 and Q30 explain
+Test 17 Q3 uses the shopper’s request as the spoken prompt. The original
+replies B–D become A–C, so A is correct. The new D gives a price instead
+of a size. Q19 and Q30 explain
 where the keyed answers go beyond the transcript. Test 17 Q26 and Test 9 Q25
 clarify *ça se fait en quelques jours* in Test 7 Q26.
 Test 18 Q2 has the same choices as Test 15 Q2 but a different picture.
@@ -791,8 +792,8 @@ translation. Q29 and Q30 restore *ont foré* and *mon film* in Test 2.
 The actor describes a motorcycle accident in Test 2 and a car accident
 in Test 102. France Inter’s programme listings clarify the names in
 Q23 and Q29 of both tests.
-Test 103 Q3 follows Test 17 Q3’s adapted prompt because the request has
-no letter on the card. Q38 restores the question about *longévité* in
+Test 103 Q3 uses the same spoken prompt and replies as Test 17 Q3.
+Q38 restores the question about *longévité* in
 Tests 7 and 27. Q39 confirms *Eyrolles* and *je ne serais pas rentrée*
 in Tests 7, 18 and 37.
 Keep personal answer annotations out of the shared notebooks.

@@ -601,6 +601,10 @@ bundled Inter font; prompts, choices and explanations keep the site’s serif
 font. Other document types retain their own typography. Choose an answer or
 use **Voir la réponse** (no credit) to see the English translation and notes.
 Practice runs in ascending order and keeps each attempt’s original corrections.
+As in CO, the tests table shows the latest completed practice. The table,
+history and results show the percentage of weighted points earned, the point
+total and, for a full 39-question practice, the estimated level. Targeted
+retries use the original question weights without a level estimate.
 Quick review is unscored. Batches hold five tests and appear as tests become
 available. Separate 50-entry review decks in `ce/vocabulary/` are optional.
 
@@ -620,7 +624,7 @@ numbered buttons to skip questions and revise answers. **Terminer** ends
 the test early. At zero the test ends automatically. Corrections, translations
 and evidence appear in the results, including for unanswered questions.
 The **Score indicatif** uses the same question weights as CO (699 points for
-39 questions), not an official TCF score. The percentage is the share of
+39 questions), not an official TCF score. The simulation percentage is the share of
 questions answered correctly. Simulation history is separate from practice.
 
 ## Compréhension orale

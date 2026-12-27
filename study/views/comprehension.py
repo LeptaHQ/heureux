@@ -64,7 +64,7 @@ COMPREHENSION_POINTS = {
     for first, last, points in COMPREHENSION_POINT_BANDS
     for number in range(first, last + 1)
 }
-LISTENING_CEFR_BANDS = (
+COMPREHENSION_CEFR_BANDS = (
     (600, "C2"), (500, "C1"), (400, "B2"), (300, "B1"), (200, "A2"), (101, "A1"), (0, "A1 non atteint"),
 )
 
@@ -262,7 +262,7 @@ def _related_count(rows, field):
 def _weighted_practice_score(earned, total):
     score = {"earned": earned, "total": total, "percentage": round(100 * earned / total)}
     if total == 699:
-        score["level"] = next(level for minimum, level in LISTENING_CEFR_BANDS if earned >= minimum)
+        score["level"] = next(level for minimum, level in COMPREHENSION_CEFR_BANDS if earned >= minimum)
         score["band"] = "low" if earned < 300 else "mid" if earned < 450 else "high"
     return score
 
@@ -291,7 +291,7 @@ def _practice_score(attempt):
     return _weighted_practice_score(*attempt.point_totals)
 
 
-def _comprehension_card_rows(tests, attempts, *, detail, simulations_only, oral):
+def _comprehension_card_rows(tests, attempts, *, detail, simulations_only):
     """Keep only live sessions and the latest practice result, never the whole history."""
     active = ComprehensionAttemptStatus.IN_PROGRESS
     completed = ComprehensionAttemptStatus.COMPLETED
@@ -328,9 +328,7 @@ def _comprehension_card_rows(tests, attempts, *, detail, simulations_only, oral)
     selected = Q(pk__in=summary_ids)
     if not detail or any(test.has_live_attempt for test in tests):
         selected |= Q(status=active)
-    rows = attempts.filter(selected).defer("content_snapshot")
-    if oral:
-        rows = _with_practice_points(rows)
+    rows = _with_practice_points(attempts.filter(selected).defer("content_snapshot"))
     if detail and any(test.has_live_attempt for test in tests):
         rows = listening_attempt_page(rows).annotate(
             practice_mode=Case(When(status=active, is_simulation=False, then=KT("content_snapshot__practice_mode"))),
@@ -404,7 +402,7 @@ def _comprehension_test_cards(
             tests = tests.annotate(navigation=ArraySubquery(
                 _published_tests(mode).values(item=JSONArray("slug", "title")),
             ))
-    tests = list(_comprehension_card_rows(tests, attempts, detail=bool(slug), simulations_only=simulations_only, oral=oral))
+    tests = list(_comprehension_card_rows(tests, attempts, detail=bool(slug), simulations_only=simulations_only))
     for test in tests:
         _prepare_comprehension_test(test)
         test.active_simulation = next((
@@ -428,8 +426,7 @@ def _comprehension_test_cards(
         )
         completed = [attempt for attempt in current_attempts if attempt.status == ComprehensionAttemptStatus.COMPLETED]
         test.latest_attempt = completed[0] if completed else None
-        if oral:
-            test.practice_score = _practice_score(test.latest_attempt)
+        test.practice_score = _practice_score(test.latest_attempt)
         test.active_answered_count = (
             test.active_attempt.answer_total if test.active_attempt else 0
         )
@@ -808,7 +805,6 @@ def comprehension_oral_overview(request):
 
 
 def _comprehension_history(request, test, *, simulation):
-    oral = test.mode == ComprehensionMode.ORALE
     sessions = test.attempts.filter(user=request.user, is_simulation=simulation).only(
         "test_id", "is_simulation", "status", "started_at", "current_question", "score", "total_questions",
     ).annotate(answer_total=Case(
@@ -819,11 +815,11 @@ def _comprehension_history(request, test, *, simulation):
         practice = [row for row in test.user_attempts if not row.is_simulation]
         if len(practice) == test.session_count:
             sessions = practice
-        elif oral:
+        else:
             sessions = _with_practice_points(sessions)
     history = saved_session_context(request, sessions, lambda attempt: {
         "id": attempt.pk, "created_at": attempt.started_at, "attempt": attempt,
-        "practice_score": _practice_score(attempt) if oral else None,
+        "practice_score": _practice_score(attempt),
     }, total=test.session_count)
     page = history["saved_sessions_page"]
     history["delete_url"] = reverse(
@@ -1413,7 +1409,7 @@ def _comprehension_question_response(request, context):
     context["notebook"] = question.get(notebook, {}) if attempt else getattr(question, notebook)
     if attempt and not oral and context["notebook"].get("image"):
         context["question"] = _reading_transcriptions([question]).get(question.get("id"), question)
-    if attempt and (oral or attempt.is_simulation):
+    if attempt:
         context["question_points"] = COMPREHENSION_POINTS[question["number"]]
     context["next_action"] = "Question suivante" if context.get("answer") or context.get("quick_review") else "Passer"
     for direction in ("previous", "next"):
@@ -2172,9 +2168,7 @@ def comprehension_results(
         [pk for pk, _, _ in reviewed],
     )
     # Older practices may only have a subset of the original answers and questions.
-    show_points = attempt.is_simulation or (
-        mode == ComprehensionMode.ORALE and len(reviewed) == len(submitted_answers) == attempt.total_questions
-    )
+    show_points = attempt.is_simulation or len(reviewed) == len(submitted_answers) == attempt.total_questions
     earned_points = total_points = 0
     for question_id, question, answer in reviewed:
         choices = question["choices"]

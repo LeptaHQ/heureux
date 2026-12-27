@@ -2341,6 +2341,7 @@ class ComprehensionFlowTests(TestCase):
         )
 
         before = self.client.get(url)
+        self.assertContains(before, "1 sur 3 · 3 pts")
         self.assertNotContains(before, question.passage_en)
         self.assertNotContains(before, question.choices.get(letter="B").text_en)
 
@@ -2482,8 +2483,9 @@ class ComprehensionFlowTests(TestCase):
         results = self.client.get(result_url)
         self.assertContains(results, "2")
         self.assertContains(results, "sur 3")
-        self.assertContains(results, "67")
-        self.assertNotContains(results, "Score indicatif")
+        self.assertContains(results, "67 %")
+        self.assertContains(results, "Score indicatif : <b>6/9 pts</b>")
+        self.assertContains(results, "0/3 pts", count=1)
         self.assertNotContains(results, "Niveau estimé")
         self.assertContains(results, "Correction détaillée")
         self.assertContains(results, "Tentative terminée")
@@ -2503,6 +2505,34 @@ class ComprehensionFlowTests(TestCase):
             ).count(),
             2,
         )
+
+    def test_reading_practice_uses_the_latest_weighted_score_across_views(self):
+        self.test = factories.make_comprehension_test(number=3, question_count=39)
+        factories.make_comprehension_attempt(
+            user=self.user, test=self.test, status=ComprehensionAttemptStatus.COMPLETED, answered_questions=39,
+        )
+        attempt = self.start()
+        for number in range(1, 40):
+            self.submit(attempt, number, "A" if number <= 30 else "B")
+
+        results = self.client.get(reverse("study:comprehension_results", args=[self.test.slug, attempt.pk]))
+        self.assertContains(results, "Tentative terminée · <b>63 %</b>")
+        self.assertContains(results, "Score indicatif : <b>437/699 pts</b>")
+        self.assertContains(results, "Niveau estimé : <b>B2</b>")
+        self.assertContains(results, "0/33 pts", count=4)
+        for url in (reverse("study:comprehension_overview"), reverse("study:comprehension_group", args=[1])):
+            table = self.client.get(url)
+            self.assertContains(table, '<strong class="co-score--mid">')
+            self.assertContains(table, "63 %")
+            self.assertContains(table, "437/699")
+            self.assertContains(table, "≈ B2")
+            self.assertNotContains(table, "699/699")
+        history = self.client.get(reverse("study:comprehension_test", args=[self.test.slug]))
+        self.assertContains(history, "30/39")
+        self.assertContains(history, "63 %")
+        self.assertContains(history, "437/699")
+        self.assertContains(history, "Niveau estimé : B2")
+        self.assertContains(history, "699/699")
 
     def test_completed_attempt_can_retrain_only_its_wrong_answers(self):
         source = self.start()
@@ -2557,6 +2587,8 @@ class ComprehensionFlowTests(TestCase):
         )
         self.assertTrue(results.context["is_error_practice"])
         self.assertContains(results, "Entraînement ciblé terminé")
+        self.assertContains(results, "Score indicatif : <b>6/6 pts</b>")
+        self.assertNotContains(results, "Niveau estimé")
 
     def test_completed_results_keep_the_original_question_and_answer_key(self):
         attempt = self.start()

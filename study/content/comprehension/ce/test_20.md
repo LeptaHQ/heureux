@@ -68,7 +68,7 @@ Aujourd’hui, de nombreux enfants cumulent les activités en dehors des cours. 
 
 Ainsi, recourir à de telles activités serait un moyen pour les parents de pallier l’absence des mères — de plus en plus souvent actives — et de développer les compétences des enfants pour les armer face à la compétitivité du marché du travail.
 
-Cependant, coûteuses en temps et en énergie, ces activités empiètent sur le quotidien de la maison et ==épuisent les enfants==. ==Elles n’en apparaissent pas moins aux parents comme des marqueurs de leur bonne parentalité==. Un phénomène qui s’entretient par l’expansion constante de l’offre ainsi que par la surenchère qui s’instaure entre les foyers.
+Cependant, coûteuses en temps et en énergie, ces activités empiètent sur le quotidien de la maison et épuisent les enfants. ==Elles n’en apparaissent pas moins aux parents comme des marqueurs de leur bonne parentalité==. Un phénomène qui s’entretient par l’expansion constante de l’offre ainsi que par la surenchère qui s’instaure entre les foyers.
 
 **Question 39.** Que veulent faire les parents ?
 
@@ -142,7 +142,7 @@ Faire cohabiter vie citadine haletante et déconnexion en pleine nature sur le m
 
 Le concept est simple : plutôt que de tirer un trait sur sa soif de voyage, ==il est envisageable d’en réduire l’échelle pour bousculer son quotidien==.
 
-==Ouvrir la porte et partir à l’aventure, passer une nuit ou deux dehors, suffirait même si on habite en ville.== Pour ceux qui persistent à croire que la véritable aventure se trouve à l’autre bout du monde, ce concept représente une douce piqûre de rappel.
+Ouvrir la porte et partir à l’aventure, passer une nuit ou deux dehors, suffirait même si on habite en ville. Pour ceux qui persistent à croire que la véritable aventure se trouve à l’autre bout du monde, ce concept représente une douce piqûre de rappel.
 
 **Question 38.** Que démontre Alastair Humphreys avec le concept de micro-aventure ?
 
@@ -175,7 +175,7 @@ Simply opening the door, setting off on an adventure and spending a night or two
 
 **A.** Opening the door is the first step in the example. The writer is showing how easily a trip can begin, not warning readers about the effects of staying indoors.
 
-**B.** Put *une nuit ou deux dehors* beside *à l’autre bout du monde*. Even a city dweller could step outside and spend a night in nature without making a long journey. **It’s the break from familiar surroundings that matters, not the distance travelled.** That’s what *être dépaysé* captures.
+**B.** *En réduire l’échelle* means making the trip smaller. It can still *bousculer son quotidien*, or shake up your routine. **You don’t have to travel far to feel you’re somewhere different.** That feeling is what *être dépaysé* describes.
 
 **C.** *Les gens qui ont des vies normales* tells us who can fit in this kind of trip. It says nothing about whom they should take along.
 
@@ -211,11 +211,11 @@ Simply opening the door, setting off on an adventure and spending a night or two
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand, est l’un des actes fondateurs de la dynastie capétienne et l’un des épisodes les plus célèbres du ==« roman national » français==.
+La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand, est l’un des actes fondateurs de la dynastie capétienne et l’un des épisodes les plus célèbres du « roman national » français.
 
 Du XIIIe siècle à nos jours, elle a été à l’origine de multiples légendes que le spécialiste du monde médiéval, Dominique Barthélemy, confronte à la réalité des faits.
 
-À l’issue d’une enquête approfondie, il décrit ==un affrontement plus modeste et moins épique== que celui ==construit et enrichi au gré des nécessités politiques==. Ainsi, il nous invite à poursuivre la réflexion sur ==l’idée que les Français se font d’eux-mêmes==.
+À l’issue d’une enquête approfondie, il décrit un affrontement plus modeste et moins épique que celui construit et enrichi au gré des nécessités politiques. Ainsi, ==il nous invite à poursuivre la réflexion sur l’idée que les Français se font d’eux-mêmes==.
 
 **Question 37.** Selon l’article, que fait Dominique Barthélemy ?
 
@@ -250,7 +250,7 @@ After a thorough investigation, he describes a smaller and less heroic clash tha
 
 **B.** In *elle a été à l’origine de multiples légendes*, *elle* means the battle. That sentence tells us what inspired the legends. Barthélemy himself compares centuries of retellings with the facts rather than tracing the birth of one medieval tale.
 
-**C.** The investigation finds a smaller battle than the one celebrated in France. People made the victory sound grander to suit changing political needs. Why does the difference matter? The last sentence points to *l’idée que les Français se font d’eux-mêmes*: **the story a nation tells about its past helps shape how it sees itself.**
+**C.** *L’idée que les Français se font d’eux-mêmes* means “how French people see themselves.” By comparing the real battle with the heroic story told about it, Barthélemy asks **how that story helped shape French people’s sense of who they are**. That’s *la construction identitaire*.
 
 **D.** His account is *plus modeste et moins épique*. Removing some of the heroic grandeur challenges the myth rather than making it stronger.
 
@@ -283,9 +283,9 @@ After a thorough investigation, he describes a smaller and less heroic clash tha
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-On connaît Cézanne surtout pour ses paysages, mais le Musée d’Orsay montre, pour la première fois, une partie méconnue de l’œuvre de l’artiste. On y croisera ainsi ==le visage de son épouse==, seul motif autant étudié par le peintre que la montagne Sainte-Victoire.
+On connaît Cézanne surtout pour ses paysages, mais le Musée d’Orsay montre, pour la première fois, une partie méconnue de l’œuvre de l’artiste. On y croisera ainsi ==le visage de son épouse, seul motif autant étudié par le peintre que la montagne Sainte-Victoire==.
 
-Au fil des versions, Hortense Fiquet devient l’objet d’une recherche plastique, de mise en scène et de ==géométrisation des formes==. Mais ==Cézanne peut aussi avoir le pinceau cruel==. Dès ses débuts, ==les figures de son père et de sa mère sont tourmentées==. ==Lui-même se représente à 27 ans, patibulaire, et le regard injecté de sang==.
+Au fil des versions, Hortense Fiquet devient l’objet d’une recherche plastique, de mise en scène et de géométrisation des formes. Mais Cézanne peut aussi avoir le pinceau cruel. Dès ses débuts, les figures de son père et de sa mère sont tourmentées. Lui-même se représente à 27 ans, patibulaire, et le regard injecté de sang.
 
 À la fin de sa vie, Cézanne choisit des anonymes du monde rural. Ses tableaux ne sont alors qu’une autre forme de paysage.
 
@@ -320,7 +320,7 @@ Towards the end of his life, Cézanne chooses unnamed people from the countrysid
 
 **A.** The people named or described are the subjects of the paintings. The text shows how Cézanne portrayed them, not how other artists of his time influenced his work.
 
-**B.** Cézanne is known *surtout pour ses paysages*, mainly for landscapes. Here the subjects are faces. He studies his wife’s face as closely as a mountain, experiments with geometric shapes and even paints himself with bloodshot eyes. **The exhibition brings out his distinctive way of painting portraits.**
+**B.** The exhibition shows *le visage de son épouse*, his wife’s face. It’s the only subject Cézanne studied as often as his famous mountain. **He explored a human face with the same intensity he brought to a landscape.** That’s what makes these portraits so distinctive.
 
 **C.** Landscapes are what visitors already know him for. Even at the end, when the writer calls the paintings “another kind of landscape,” the subjects are still people from the countryside.
 
@@ -361,7 +361,7 @@ Je suis persuadée que tous les enfants possèdent en eux la volonté de mettre 
 
 ==C’est la mission de l’école que de sensibiliser les élèves aux grands textes classiques==. Malheureusement, elle y a renoncé. Trop souvent, ==les enseignants ont tendance à penser qu’ils sont réservés à l’élite==.
 
-Alors qu’au contraire, ==l’école devrait donner un accès à la haute culture== aux élèves qui arrivent avec un bagage moins fourni que les autres.
+Alors qu’au contraire, l’école devrait donner un accès à la haute culture aux élèves qui arrivent avec un bagage moins fourni que les autres.
 
 **Question 35.** Selon l’auteur de ce texte, quelle ambition devraient avoir les enseignants ?
 
@@ -431,11 +431,11 @@ On the contrary, schools should open up the world of high culture to pupils who 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Un nouveau mot se banalise sur les campus américains : « microagression ». Qualifiant les blessures subtiles qui affectent les individus exposés à une forme de dévalorisation par le langage, il alimente le débat sur ==la liberté d’expression==.
+Un nouveau mot se banalise sur les campus américains : « microagression ». Qualifiant les blessures subtiles qui affectent les individus exposés à une forme de dévalorisation par le langage, il alimente le débat sur la liberté d’expression.
 
 Forgé dans les années 1970, le terme a été développé à partir de 2007 par Derald Wing Sue qui le définit ainsi : des insultes ou attitudes intentionnelles ou non qui communiquent des messages hostiles ou méprisants envers des personnes sur la seule base de leur appartenance à un groupe marginalisé.
 
-==Des universités ont mis en place des mécanismes de prévention et de dénonciation== de ces microagressions, ==mais certains redoutent que l’excès de précaution ne vienne tuer le débat d’idées==.
+Des universités ont mis en place des mécanismes de prévention et de dénonciation de ces microagressions, mais ==certains redoutent que l’excès de précaution ne vienne tuer le débat d’idées==.
 
 **Question 34.** Qu’apprend-on sur les microagressions ?
 
@@ -472,7 +472,7 @@ Some universities have set up ways to prevent and report these microaggressions,
 
 **C.** Some universities have set up ways to prevent incidents and report them. Taking both steps is evidence of concern, the opposite of *s’en préoccupent peu*.
 
-**D.** The opening names the freedom at stake: *la liberté d’expression*. At the end, some people fear that too much caution could make others reluctant to speak up and debate ideas. The word *peut* matters: this is **a possible risk, not a proven result** of every effort to prevent microaggressions.
+**D.** *Certains redoutent* means some people fear something might happen. They worry that too much caution could *tuer le débat d’idées*, shut down debate. **Measures meant to prevent microaggressions could limit freedom of expression.** It’s a risk, not an inevitable outcome.
 
 </details>
 
@@ -504,11 +504,11 @@ Some universities have set up ways to prevent and report these microaggressions,
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-En France, entre 200 000 et 500 000 cas de troubles psychiques sont liés au monde du travail. L’apparition de nouvelles méthodes de travail, plus intenses et contraignantes, serait à l’origine de l’augmentation des cas de syndrome d’épuisement professionnel : c’est le mal du siècle et pourtant, ==il n’est pas encore reconnu==.
+En France, entre 200 000 et 500 000 cas de troubles psychiques sont liés au monde du travail. L’apparition de nouvelles méthodes de travail, plus intenses et contraignantes, serait à l’origine de l’augmentation des cas de syndrome d’épuisement professionnel : c’est le mal du siècle et pourtant, il n’est pas encore reconnu.
 
 Les salariés, prisonniers de l’idéologie ambiante, s’imaginent trop souvent, quand ils craquent, qu’un collègue plus solide qu’eux aurait été capable de résister. Mais cela s’avère faux la plupart du temps.
 
-==Une reconnaissance de la maladie obligerait les entreprises à réfléchir à leur fonctionnement et représenterait une réelle mesure d’utilité publique.==
+==Une reconnaissance de la maladie== obligerait les entreprises à réfléchir à leur fonctionnement et ==représenterait une réelle mesure d’utilité publique==.
 
 D’après capital.fr.
 
@@ -547,7 +547,7 @@ Adapted from capital.fr.
 
 **B.** *S’imaginent* introduces the workers’ belief that a stronger colleague would cope. *Mais cela s’avère faux* explicitly challenges that belief. The writer doesn’t blame individual weakness.
 
-**C.** *Il n’est pas encore reconnu* identifies the gap. The last sentence calls recognition a measure of public benefit because companies would have to reconsider how they work. **The writer wants formal recognition of the illness.**
+**C.** *Une reconnaissance de la maladie* means formally recognizing burnout as an illness. The writer calls this a *mesure d’utilité publique*, something that would benefit society. **That’s an argument for making the recognition official.**
 
 **D.** The proposed change is for employers to examine how they organize work. The article describes no medical treatment whose success we could judge.
 
@@ -583,9 +583,9 @@ Adapted from capital.fr.
 
 Au début de l’adolescence, vers 11-12 ans, les enfants aspirent à l’autonomie. C’est à cette période que les écrans jouent un rôle important au niveau de leur intégration sociale mais aussi que les risques d’excès se profilent.
 
-« ==Les parents doivent abandonner leur position de prescription et passer à une position d’accompagnement==. » Le docteur Huerre leur recommande donc d’==explorer avec leur enfant les jeux qui l’intéressent et la manière qu’il a de circuler sur la toile==, afin de faciliter les échanges.
+« Les parents doivent abandonner leur position de prescription et passer à une position d’accompagnement. » Le docteur Huerre leur recommande donc d’==explorer avec leur enfant les jeux qui l’intéressent et la manière qu’il a de circuler sur la toile==, afin de faciliter les échanges.
 
-« Au lieu d’avoir peur des jeux vidéo, ==demandez-lui de vous les montrer et n’hésitez pas à jouer avec lui==. Certains procurent un réel plaisir visuel et esthétique », conseille-t-il.
+« Au lieu d’avoir peur des jeux vidéo, demandez-lui de vous les montrer et n’hésitez pas à jouer avec lui. Certains procurent un réel plaisir visuel et esthétique », conseille-t-il.
 
 **Question 32.** Que préconise le médecin aux parents ?
 
@@ -616,7 +616,7 @@ At the start of adolescence, around the age of 11 or 12, children long for indep
 
 **Answer: A**
 
-**A.** A child shows a parent a favourite game and the parent joins in. Now they have something they can talk about. This is what the doctor means by *accompagnement*: **exploring the child’s digital world together**.
+**A.** The key word in *explorer avec leur enfant* is *avec*, “with.” The doctor suggests joining in a game or finding out how the child uses the web. **Parents should explore the digital world alongside their child.**
 
 **B.** The risk of overuse explains why parents might worry. The doctor’s advice begins with asking the child to show them a game. He never tells them to shorten playing time.
 
@@ -656,7 +656,7 @@ At the start of adolescence, around the age of 11 or 12, children long for indep
 
 Il ne viendrait à personne l’idée d’entrer dans un cinéma ou un théâtre sans payer sa place, ni à ces industries de ne pas rémunérer leurs auteurs.
 
-De nombreux festivals ou lieux dédiés à la photographie se targuent pourtant de la gratuité de leurs expositions. D’autant plus que, ==dans la majorité des cas, il est admis qu’aucun budget ni aucun droit d’auteur ne soient prévus pour le photographe==.
+De nombreux festivals ou lieux dédiés à la photographie se targuent pourtant de la gratuité de leurs expositions. D’autant plus que, dans la majorité des cas, il est admis qu’aucun budget ni aucun droit d’auteur ne soient prévus pour le photographe.
 
 Même si le motif initial de rendre la photographie accessible à tous est plus que légitime, ==ce qui choquerait pour tout autre secteur ou corps de métier n’offusque personne dès lors qu’il s’agit du photographe==, pourtant producteur de la matière première de ces activités.
 
@@ -689,7 +689,7 @@ The original aim of making photography accessible to everyone is entirely legiti
 
 **Answer: A**
 
-**A.** No one would expect a filmmaker to go unpaid. Yet exhibitions often set aside *aucun budget ni aucun droit d’auteur* for the photographer. The writer sees a double standard: **photographers’ work is valued less than comparable work in other arts**. The superlative in A expresses that criticism, not a measured ranking.
+**A.** What would shock people in other professions *n’offusque personne* when it happens to a photographer: nobody objects. The example is exhibiting someone’s work without paying them. **That double standard shows how little photography is valued compared with other arts.**
 
 **B.** The author says *De nombreux festivals*, “many festivals.” The problem is what those events pay the people whose work they display.
 
@@ -731,7 +731,7 @@ Les recherches actuelles sur la motivation indiquent que la confiance en ses cap
 
 Tout comme on peut se sentir très à l’aise avec des instruments de musique, mais maladroit sur un terrain de basket, on peut se sentir très compétent en français, mais peu brillant en mathématiques.
 
-Les recherches ont montré que ==les élèves confiants en leurs capacités dans une matière choisissent de préférence des activités présentant pour eux un défi== et leur donnant l’occasion de développer leurs habiletés. Inversement, ils ont tendance à se désintéresser des activités dans lesquelles ils se sentent peu efficaces.
+Les recherches ont montré que les élèves confiants en leurs capacités dans une matière ==choisissent de préférence des activités présentant pour eux un défi== et leur donnant l’occasion de développer leurs habiletés. Inversement, ils ont tendance à se désintéresser des activités dans lesquelles ils se sentent peu efficaces.
 
 **Question 30.** Comment réagissent les élèves qui sont à l’aise dans certaines disciplines ?
 
@@ -804,9 +804,9 @@ L’association « Savoir-faire et expérience » a huit ans.
 
 Sa philosophie : une personne handicapée n’est pas forcément une personne en fauteuil roulant. Et, de la même manière qu’il y a de nombreuses formes de handicap, il existe une multitude de métiers et de postes qui peuvent leur correspondre.
 
-C’est pourquoi ==cette association souhaite modifier la vision commune du handicap et encourager les entreprises à s’engager dans cette voie==.
+C’est pourquoi cette association souhaite ==modifier la vision commune du handicap et encourager les entreprises à s’engager dans cette voie==.
 
-C’est dans ce but qu’elle œuvre pour l’ouverture la plus large possible des dispositifs de formation professionnelle aux handicapés. ==Pour qu’enfin, on regarde le savoir-faire et l’expérience avant le handicap.==
+C’est dans ce but qu’elle œuvre pour l’ouverture la plus large possible des dispositifs de formation professionnelle aux handicapés. Pour qu’enfin, on regarde le savoir-faire et l’expérience avant le handicap.
 
 **Question 29.** Quelle est la mission de l’association Savoir-faire et Expérience ?
 
@@ -881,7 +881,7 @@ To that end, it works to give people with disabilities the widest possible acces
 
 Avez-vous déjà observé des familles en train de remplir des sachets de bonbons sur un stand de confiserie ? Un chercheur américain a montré qu’elles en achètent plus quand les bonbons sont de couleurs différentes.
 
-De nombreuses observations similaires prouvent que ==les entreprises agroalimentaires connaissent nos comportements et la manière dont nous prenons certaines de nos décisions==. Par exemple, ==elles exploitent notre préférence innée pour le sucre==, à tous les âges. ==Elles savent que l’éducation nutritionnelle des enfants et des jeunes est défaillante dans certaines familles et en profitent.==
+De nombreuses observations similaires prouvent que ==les entreprises agroalimentaires== connaissent nos comportements et la manière dont nous prenons certaines de nos décisions. Par exemple, ==elles exploitent notre préférence innée pour le sucre==, à tous les âges. Elles savent que l’éducation nutritionnelle des enfants et des jeunes est défaillante dans certaines familles et en profitent.
 
 **Question 28.** Que dénonce l’auteur de cet article ?
 
@@ -950,9 +950,9 @@ Many similar observations show that food companies know how we behave and how we
 
 Pourrait-on nourrir les 9 milliards d’humains que comptera la Terre en 2050 uniquement par l’agriculture biologique ? Oui, répondent certains chercheurs.
 
-Mais selon eux, la tâche sera difficile, car pour se défaire des pesticides, des engrais de synthèse et des OGM, il faudrait absolument diminuer la consommation de viande et le gaspillage alimentaire. Et ==même à ces conditions, il resterait encore des obstacles au « tout bio »==.
+Mais selon eux, la tâche sera difficile, car pour se défaire des pesticides, des engrais de synthèse et des OGM, il faudrait absolument diminuer la consommation de viande et le gaspillage alimentaire. Et même à ces conditions, il resterait encore des obstacles au « tout bio ».
 
-Alors, ==agriculture biologique ou conventionnelle== ? ==Les incertitudes scientifiques demeurent quant à leurs réels impacts sur les rendements== et ==les prédictions sur ce sujet sont encore floues==.
+Alors, ==agriculture biologique ou conventionnelle== ? ==Les incertitudes scientifiques demeurent quant à leurs réels impacts sur les rendements== et les prédictions sur ce sujet sont encore floues.
 
 **Question 27.** Sur quoi insiste l’auteur de ce texte ?
 
@@ -1026,7 +1026,7 @@ La revue Science et Avenir cite une étude de l’université de Cambridge dans 
 
 De nombreux enfants sont confrontés à un véritable blocage en manifestant tous les signes du stress, ce qui entraîne des effets négatifs sur les fonctions cognitives.
 
-Selon certains professeurs, ==les mathématiques apparaissent beaucoup trop techniques et déconnectées du monde qui nous entoure==, ==alors que pour réconcilier les écoliers avec les maths, il faudrait les enseigner comme un outil de réflexion ancré dans le quotidien==.
+Selon certains professeurs, les mathématiques apparaissent beaucoup trop techniques et déconnectées du monde qui nous entoure, alors que pour réconcilier les écoliers avec les maths, ==il faudrait les enseigner comme un outil de réflexion ancré dans le quotidien==.
 
 **Question 26.** Qu’explique ce texte à propos de l’enseignement des mathématiques ?
 
@@ -1097,7 +1097,7 @@ According to some teachers, maths seems far too technical and disconnected from 
 
 SEIS sera le premier sismomètre déployé sur un autre sol que celui de la Terre. Sur Mars, cet instrument français va ausculter les séismes qui secouent la planète rouge et ==récolter des données qui permettront de déterminer si le noyau de la planète est liquide ou solide==.
 
-Mars a le même âge que la planète Terre, mais il y a 3 ou 4 milliards d’années, toute vie y a cessé et elle est devenue une planète morte. Si nous savons déjà de quoi sont constituées son atmosphère et sa surface, ==nous ignorons encore== ce qui s’est produit à ce moment-là et ==ce qu’elle recèle dans son sous-sol==.
+Mars a le même âge que la planète Terre, mais il y a 3 ou 4 milliards d’années, toute vie y a cessé et elle est devenue une planète morte. Si nous savons déjà de quoi sont constituées son atmosphère et sa surface, nous ignorons encore ce qui s’est produit à ce moment-là et ce qu’elle recèle dans son sous-sol.
 
 **Question 25.** Pourquoi SEIS a-t-il été envoyé sur Mars ?
 
@@ -1230,11 +1230,11 @@ Specialized websites have made it so easy and efficient for people heading in th
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Vancouver s’affirme depuis plusieurs années comme un lieu de croisement inédit des humanismes== et ==dispose de nombreuses connexions internationales, entre Shanghai et Tokyo, la Californie et l’Europe==.
+Vancouver s’affirme depuis plusieurs années comme ==un lieu de croisement inédit des humanismes== et ==dispose de nombreuses connexions internationales, entre Shanghai et Tokyo, la Californie et l’Europe==.
 
 Le colloque « L’avenir du contemporain » fait partie d’une série d’initiatives conduites par le consulat général de France à Vancouver pour renforcer les relations entre la France et l’Ouest canadien dans le domaine des arts.
 
-Il s’intéressera notamment aux nouveaux rôles des musées face aux contraintes et aux chances offertes, d’une part, par la mondialisation et, d’autre part, par ==la circulation intensifiée des artistes et des œuvres==.
+Il s’intéressera notamment aux nouveaux rôles des musées face aux contraintes et aux chances offertes, d’une part, par la mondialisation et, d’autre part, par la circulation intensifiée des artistes et des œuvres.
 
 **Question 23.** Quel atout de Vancouver l’auteur met-il en avant dans cet article ?
 
@@ -1300,7 +1300,7 @@ It will focus particularly on the new roles of museums as they face the challeng
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le tourisme en France a longtemps été perçu comme un filon, mais il pourrait à l’avenir se transformer en calamité : celle du « surtourisme ». ==Ce phénomène résulte d’une mauvaise gestion de foules sans cesse plus nombreuses== qui pourraient bientôt toucher la France, où ==nombre de sites mythiques sont inadaptés à une affluence en forte croissance==, le Louvre et la tour Eiffel, à Paris, en tête.
+Le tourisme en France a longtemps été perçu comme un filon, mais il pourrait à l’avenir se transformer en calamité : celle du « surtourisme ». Ce phénomène résulte d’une mauvaise gestion de foules sans cesse plus nombreuses qui pourraient bientôt toucher la France, où ==nombre de sites mythiques sont inadaptés à une affluence en forte croissance==, le Louvre et la tour Eiffel, à Paris, en tête.
 
 « L’objectif de 100 millions de touristes par an pourrait bien être atteint, précise un directeur d’agence organisant des séjours en France. Mais, ==en l’absence de tout aménagement== et alors que 20 % du pays accueillent 80 % des touristes, ==cela pourrait devenir un danger==. »
 
@@ -1371,7 +1371,7 @@ Ralentissement du traitement de l’information, ==baisse de l’attention et de
 
 Avec l’âge, le vieillissement du cerveau semble inévitable. Pourtant, ==notre santé cognitive dépend aussi de notre mode de vie==.
 
-Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement ==en sollicitant nos fonctions mentales par un apprentissage permanent==. Pour cela, il est essentiel de garder une vie sociale riche d’interactions avec les autres et également de cultiver des activités, associatives ou sportives, par exemple.
+Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement en sollicitant nos fonctions mentales par un apprentissage permanent. Pour cela, il est essentiel de garder une vie sociale riche d’interactions avec les autres et également de cultiver des activités, associatives ou sportives, par exemple.
 
 **Question 21.** Quel est l’objectif des conseils donnés dans cet article ?
 
@@ -1441,7 +1441,7 @@ La Ligue de Football Professionnel vient d’annoncer que l’assistance vidéo 
 
 « ==Quand il y aura un but dans un stade, les gens devront attendre== », s’inquiète un ancien défenseur de première ligue.
 
-Pour lui, « ==on oublie l’essence même du football, qui est la joie, la folie.== ==On ne va même plus profiter des buts== ».
+Pour lui, « on oublie l’essence même du football, qui est la joie, la folie. On ne va même plus profiter des buts ».
 
 Généralement, un arrêt de jeu ne doit pas dépasser 30 secondes, or « actuellement on est souvent à 50 secondes parce que le système n’est pas encore tout à fait performant ».
 
@@ -1519,7 +1519,7 @@ La télévision, les jeux vidéo, les ordinateurs ont envahi les foyers. Alors, 
 
 Pour les psychologues, le critère à prendre en compte est celui de l’exclusivité. Si les jeux vidéo et internet sont l’unique source de relation et de distraction pour un adolescent, alors il faut s’inquiéter et agir.
 
-Réguler la consommation d’images, ==c’est le travail des parents qui doivent faire des écrans des objets d’échange familial et non un refuge individuel==.
+Réguler la consommation d’images, c’est le travail des parents qui ==doivent faire des écrans des objets d’échange familial== et non un refuge individuel.
 
 **Question 19.** Que devraient faire les parents concernant les jeux vidéo et internet ?
 
@@ -1589,7 +1589,7 @@ Spécial étudiant
 
 Vous avez trouvé un logement (chambre, studio, deux-pièces…) ? N’oubliez pas de vous assurer.
 
-==Promotion exceptionnelle, 3 mois d’assurance gratuite si vous vous inscrivez avant le 30 septembre.==
+Promotion exceptionnelle, ==3 mois d’assurance gratuite si vous vous inscrivez avant le 30 septembre==.
 
 **Question 18.** Qu’est-ce que cette annonce propose ?
 
@@ -1729,9 +1729,9 @@ Adapted from Sciences Humaines.
 
 Chère Andréa,
 
-Hier, j’ai déjeuné ==avec des célibataires de mon quartier==. C’était à 12 h 30 au restaurant corse près de l’église. On était 7 : on a bien mangé et bien ri.
+Hier, j’ai déjeuné avec des célibataires de mon quartier. C’était à 12 h 30 au restaurant corse près de l’église. On était 7 : on a bien mangé et bien ri.
 
-C’est vraiment ==une bonne idée pour se faire des amis== : ==tu t’inscris sur le site MIAMI et tu consultes les propositions de rendez-vous dans ton quartier==. ==Tu devrais essayer==, c’est génial.
+C’est vraiment une bonne idée ==pour se faire des amis== : ==tu t’inscris sur le site MIAMI et tu consultes les propositions de rendez-vous dans ton quartier==. Tu devrais essayer, c’est génial.
 
 Léa.
 
@@ -1800,7 +1800,7 @@ Léa.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Delphine Peras a enquêté sur les clubs de lecture pour notre magazine. Elle a eu des difficultés à les trouver, car il s’agit souvent de groupes privés. ==Il fallait faire une liste des clubs durables, car beaucoup suivent la mode et ont une durée de vie très courte.==
+Delphine Peras a enquêté sur les clubs de lecture pour notre magazine. Elle a eu des difficultés à les trouver, car il s’agit souvent de groupes privés. ==Il fallait faire une liste des clubs durables, car beaucoup== suivent la mode et ==ont une durée de vie très courte==.
 
 Ce n’est pas le cas de Voix au chapitre qui existe depuis 1986 ! Les rencontres fonctionnent suivant une formule simple : autour d’un café, chaque participant donne son avis sur un livre puis tous en discutent.
 
@@ -1867,9 +1867,9 @@ That’s not the case with Voix au chapitre, which has been around since 1986! T
 
 Le Festival Sourd Métrage est accessible à tous : traduction en langue des signes et films sous-titrés.
 
-==Ce festival de courts métrages présente des réalisateurs sourds.== Tous les regards sont permis : fictions, documentaires, films d’animation… Tous les publics sont accueillis.
+Ce festival de courts métrages ==présente des réalisateurs sourds==. Tous les regards sont permis : fictions, documentaires, films d’animation… Tous les publics sont accueillis.
 
-Pendant trois jours, un espace « rencontre » est créé entre des écoles européennes accueillant de jeunes sourds, entre un public sourd et non-sourd ainsi qu’entre ==le regard du jeune sourd derrière la caméra== et des professionnels de l’image.
+Pendant trois jours, un espace « rencontre » est créé entre des écoles européennes accueillant de jeunes sourds, entre un public sourd et non-sourd ainsi qu’entre le regard du jeune sourd derrière la caméra et des professionnels de l’image.
 
 **Question 14.** Quelle est la particularité de ce festival de cinéma ?
 
@@ -1996,7 +1996,7 @@ Hello, I ordered a dress (reference 35100) on your website “mamode.com” two 
 <summary>Document et question</summary>
 
 Connaitre deux langues présente des avantages !
-La gymnastique mentale du passage d’une langue à une autre est aussi une gymnastique des émotions et du comportement : quand on change de langue, on change de culture. ==Quand le bilingue utilise une langue, la deuxième est aussi activée dans le cerveau==, comme pour une traduction. ==Cette activité mentale est bénéfique pour le cerveau : elle aide à lutter contre certaines maladies.==
+La gymnastique mentale du passage d’une langue à une autre est aussi une gymnastique des émotions et du comportement : quand on change de langue, on change de culture. Quand le bilingue utilise une langue, la deuxième est aussi activée dans le cerveau, comme pour une traduction. Cette activité mentale est bénéfique pour le cerveau : ==elle aide à lutter contre certaines maladies==.
 
 **Question 12.** Selon cet article, qu’apporte le bilinguisme ?
 
@@ -2056,7 +2056,7 @@ Switching from one language to another gives us a mental workout. It also puts o
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Ne jetez plus vos bouteilles en plastique à la poubelle, donnez-les à votre ville== et elle va en faire des bicyclettes !
+Ne jetez plus ==vos bouteilles en plastique== à la poubelle, ==donnez-les à votre ville== et elle va en faire des bicyclettes !
 
 Avec dix millions de bouteilles, on peut faire 1 bicyclette !
 
@@ -2126,7 +2126,7 @@ Find out more on your town hall’s website!
 
 Rendez-vous à Londres !
 
-==15 % de réduction sur nos vols Air France Paris-Londres en juillet== !
+==15 % de réduction sur nos vols== Air France Paris-Londres en juillet !
 
 Consultez notre site www.airfrance.fr
 
@@ -2236,7 +2236,7 @@ Jean
 
 **Answer: A**
 
-**A.** Jean says *je reste à Montélimar une semaine de plus* because *les ventes sur les marchés sont très bonnes*. Extending his stay for that reason means **he’ll carry on selling at the markets**.
+**A.** *Je reste à Montélimar une semaine de plus* means Jean is staying for another week. *Parce que* tells us why: sales at the markets are going very well. **He’s staying to carry on selling.**
 
 **B.** The meeting is the task he wants Georges to take over. *À ma place* means Georges would go instead of Jean.
 
@@ -2271,7 +2271,7 @@ Jean
 <details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-Je ne connaissais pas www.lamode.com, mais ==sur un forum, j’ai lu des avis positifs==. Alors, ==je suis allée sur le site et j’ai trouvé une jolie robe== pas chère du tout. ==Je l’ai commandée== et je la portais 5 jours après. Je suis ravie !
+Je ne connaissais pas www.lamode.com, mais sur un forum, j’ai lu des avis positifs. Alors, ==je suis allée sur le site et j’ai trouvé une jolie robe== pas chère du tout. ==Je l’ai commandée== et je la portais 5 jours après. Je suis ravie !
 
 **Question 8.** Qu’explique cette personne ?
 
@@ -2332,7 +2332,7 @@ I hadn’t heard of www.lamode.com, but I read positive reviews on a forum. So I
 
 JE N’AI PLUS DE VOITURE… J’AI CITIZ.
 
-==Des voitures en libre-service 24 h/24, pour 1 heure, 1 jour ou plus.==
+==Des voitures en libre-service== 24 h/24, pour 1 heure, 1 jour ou plus.
 
 Un service accessible à partir de 18 ans. Essence et assurance comprises, sans abonnement.
 
@@ -2406,7 +2406,7 @@ A category B driving licence is required.
 
 Salut Éric !
 
-J’ai fini les cours et je suis maintenant à Montpellier. ==Je suis serveuse dans un restaurant depuis une semaine.== C’est fatigant, mais j’apprends beaucoup !
+J’ai fini les cours et je suis maintenant à Montpellier. ==Je suis serveuse dans un restaurant== depuis une semaine. C’est fatigant, mais j’apprends beaucoup !
 
 Je serai à Paris à la fin des vacances d’été pour te voir avec les copains.
 
@@ -2447,7 +2447,7 @@ Camille.
 
 **B.** *J’ai fini les cours* means classes are over. *J’apprends beaucoup* refers to what she’s learning at the restaurant.
 
-**C.** *Je suis serveuse dans un restaurant depuis une semaine* names the job and how long it’s been going on. **Camille started working there a week ago and still does.**
+**C.** *Je suis serveuse* means “I’m a waitress.” Camille even tells us where: *dans un restaurant*. **She’s describing her current job in a restaurant.**
 
 **D.** She does plan to see Éric and the others, but *je serai* places that visit at the end of the holidays, not now.
 
@@ -2481,7 +2481,7 @@ Salon gastronomique le 17 mars.
 
 Venez à la rencontre des ==agriculteurs, producteurs et chefs de votre région== !
 
-Vous pourrez discuter avec eux et ==goûter leurs délicieux produits : pommes, fromages, beurre, miel==, etc. !
+Vous pourrez discuter avec eux et ==goûter leurs délicieux produits== : pommes, fromages, beurre, miel, etc. !
 
 Participez au concours de la meilleure recette !
 
@@ -2551,7 +2551,7 @@ Enter the competition for the best recipe!
 
 Adrien
 
-==Urgent==,
+Urgent,
 
 Vincent Jade a téléphoné à midi. ==Rappelez-le aujourd’hui.== ==Il part à 20 heures== en Inde pour tout l’été.
 
@@ -2620,7 +2620,7 @@ Vincent Jade called at noon. Call him back today. He’s leaving for India at 8 
 
 Chers élèves,
 
-Attention ! À partir de la semaine prochaine, ==les cours d’anglais du mardi et du jeudi avec M. Rutherford ne commenceront plus à 10 h 30, mais à 12 h 30==.
+Attention ! À partir de la semaine prochaine, les cours d’anglais du mardi et du jeudi avec M. Rutherford ==ne commenceront plus à 10 h 30, mais à 12 h 30==.
 
 M. Rutherford vous attendra dans la même salle.
 
@@ -2690,9 +2690,9 @@ Mr Rutherford will be waiting for you in the same room.
 
 Coucou Maman,
 
-==Je suis bien arrivée à Cannes== et il fait très chaud ! Heureusement, j’ai pris des vêtements légers. ==Avec mon ami Tom, nous avons trouvé un hôtel pas cher à côté de la plage.==
+==Je suis bien arrivée à Cannes== et il fait très chaud ! Heureusement, j’ai pris des vêtements légers. Avec mon ami Tom, nous avons trouvé un hôtel pas cher à côté de la plage.
 
-==Hier soir, nous sommes allés au théâtre.== ==Aujourd’hui, nous visitons le musée du cinéma.==
+==Hier soir, nous sommes allés au théâtre.== Aujourd’hui, nous visitons le musée du cinéma.
 
 Bisous,
 Clémence.
@@ -2765,7 +2765,7 @@ Clémence.
 
 Salut Justine,
 
-Est-ce que tu es libre samedi ? ==J’organise une soirée pour mes 25 ans.== Ce sera chez moi à partir de 20 h. Il y aura de la musique et on pourra danser !
+Est-ce que tu es libre samedi ? J’organise ==une soirée pour mes 25 ans==. Ce sera chez moi à partir de 20 h. Il y aura de la musique et on pourra danser !
 
 Bastien
 

@@ -66,7 +66,7 @@ In Q26, Q27 and Q38, try finishing two sentences: “The writer says…” and �
 
 Le trois-mâts d’exploration La Boudeuse va reprendre le large pour une nouvelle mission à caractère scientifique.
 
-==Le voilier va mettre le cap en septembre prochain sur l’Amérique du Sud et ses grands fleuves==. Il se consacrera « aux ==études scientifiques et humaines concernant la biosphère==, le réchauffement climatique et le développement durable », selon la « lettre de mission » adressée à son commandant, signée du ministre d’État aux Transports et à l’Écologie.
+Le voilier va mettre le cap en septembre prochain sur ==l’Amérique du Sud et ses grands fleuves==. Il se consacrera « aux ==études scientifiques et humaines concernant la biosphère==, le réchauffement climatique et le développement durable », selon la « lettre de mission » adressée à son commandant, signée du ministre d’État aux Transports et à l’Écologie.
 
 Cette « lettre de mission » de la République assigne à l’équipage un audacieux programme concernant la protection de l’environnement.
 
@@ -135,9 +135,9 @@ This “mission letter” from the French Republic gives the crew an ambitious p
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Il est incroyable que la perspective d’avoir à lire son propre livre en public n’ait jamais fait renoncer un écrivain à l’écrire. Rien n’est extravagant comme ces émissions littéraires où ils sont régulièrement requis de sacrifier à ce rituel qui suppose tout de même une habitude, ==une habileté pour ne pas dire une technique, qui ne sont pas données à tous les romanciers==.
+Il est incroyable que la perspective d’avoir à lire son propre livre en public n’ait jamais fait renoncer un écrivain à l’écrire. Rien n’est extravagant comme ces émissions littéraires où ils sont régulièrement requis de sacrifier à ce rituel qui suppose tout de même une habitude, une habileté pour ne pas dire une technique, qui ne sont pas données à tous les romanciers.
 
-==La plupart n’osent pas refuser, en quoi ils ont tort==. Pour les convaincre de renoncer à ce dernier avatar de leur vanité, il suffirait de les emmener, un soir, ==écouter des comédiens lire leur livre==. En principe, si l’on est lucide et de bonne foi, ==on ne se remet pas d’une telle épreuve==.
+==La plupart n’osent pas refuser, en quoi ils ont tort==. Pour les convaincre de renoncer à ce dernier avatar de leur vanité, il suffirait de les emmener, un soir, ==écouter des comédiens lire leur livre==. En principe, si l’on est lucide et de bonne foi, on ne se remet pas d’une telle épreuve.
 
 **Question 38.** Que pense cet écrivain de cette pratique ?
 
@@ -271,11 +271,11 @@ I used to fear that the sheer bulk of the volume would put a good many people of
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Le discours écologique actuel est très factuel, « pratico-pratique »==, comme si on n’osait pas parler de cette beauté dont nous avons pourtant besoin pour nous épanouir. C’est peut-être l’une des raisons pour lesquelles l’écologie politique ne rallie pas tant que ça.
+Le discours écologique actuel est ==très factuel, « pratico-pratique »==, comme si on n’osait pas parler de cette beauté dont nous avons pourtant besoin pour nous épanouir. C’est peut-être l’une des raisons pour lesquelles l’écologie politique ne rallie pas tant que ça.
 
 Si on n’est pas sensible à la terre, aux végétaux, on devient un technicien de l’écologie, on emploie un langage neutre et rassurant, fait d’« environnement » et de « développement durable ».
 
-Mais il faut pouvoir parler de la beauté spécifique de la nature qui nous enchante, qui nous fait vibrer. Nous avons besoin de nous nourrir de sa splendeur, de son mystère, et ==pas seulement de ses aspects matériels, pratiques, biologiques==.
+Mais il faut pouvoir parler de la beauté spécifique de la nature qui nous enchante, qui nous fait vibrer. Nous avons besoin de nous nourrir de sa splendeur, de son mystère, et pas seulement de ses aspects matériels, pratiques, biologiques.
 
 **Question 36.** Selon l’intervenant, qu’est-ce qui caractérise le discours écologique actuel ?
 
@@ -414,7 +414,7 @@ A sign of the times, referrals are now accepted and openly championed by everyon
 
 L’éclairage événementiel est une discipline artistique récente qui consiste à créer des décors et des ambiances par un jeu de lumières projetées sur des monuments et des sites remarquables.
 
-L’intérêt de cet art est double : il permet, sans toucher au site qui accueille l’événement, de ==modifier littéralement l’aspect d’une façade ou d’un intérieur et de personnaliser un lieu== en rapport avec le thème abordé. Ainsi une grande ville comme Paris peut façonner ses monuments et ses bâtiments publics grâce aux éclairages conçus et réalisés par de véritables artistes.
+L’intérêt de cet art est double : il permet, sans toucher au site qui accueille l’événement, de ==modifier littéralement l’aspect d’une façade ou d’un intérieur== et de personnaliser un lieu en rapport avec le thème abordé. Ainsi une grande ville comme Paris peut façonner ses monuments et ses bâtiments publics grâce aux éclairages conçus et réalisés par de véritables artistes.
 
 **Question 34.** Quel est l’atout principal de cette discipline ?
 
@@ -443,7 +443,7 @@ The appeal of this art is twofold: without touching the site hosting the event, 
 
 **Answer: A**
 
-**A.** *Un jeu de lumières* can change a building’s appearance *sans toucher au site*, without physically altering it. **Light gives the same place a new look and atmosphere** suited to the event.
+**A.** *Modifier littéralement l’aspect* means changing the way a place looks. Projected light can transform a façade or a room without any building work. **The same place can take on a whole new atmosphere for an event.**
 
 **B.** *Sans toucher au site* means there’s no physical work on the building. Creating a backdrop with light doesn’t repair the structure.
 
@@ -480,7 +480,7 @@ The appeal of this art is twofold: without touching the site hosting the event, 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Plancher sur la réforme des rythmes scolaires, comme le fera la « conférence » installée aujourd’hui par le ministre de l’Éducation, c’est ==prendre en compte toute une série de paramètres== qui n’ont rien à voir, ou si peu, avec l’école primaire.
+Plancher sur la réforme des rythmes scolaires, comme le fera la « conférence » installée aujourd’hui par le ministre de l’Éducation, c’est prendre en compte toute une série de paramètres qui n’ont rien à voir, ou si peu, avec l’école primaire.
 
 C’est s’intéresser aux évolutions de la famille et à la multiplication des horaires de travail dits « atypiques ». C’est examiner, du point de vue des collectivités locales, les conséquences financières et pratiques (transport scolaire, cantine, centres de loisirs) de tout changement éventuel dans l’organisation de la semaine. C’est encore recueillir l’avis des experts de la circulation routière et entendre les préoccupations des professionnels du tourisme…
 
@@ -625,7 +625,7 @@ His view of human distress is infinitely kind and tender. He does not offer a mo
 
 On s’est habitué depuis belle lurette à ne plus rencontrer de poinçonneurs dans le métro ni de pompistes dans les stations-service. Mais la liste des professions en voie de disparition ne cesse de s’allonger. Caissières dans les supermarchés, guichetiers dans les banques, hôtesses dans les cinémas… Tous remplacés par des machines ? Pas si simple.
 
-Comme l’analyse Thibaut Carpentier, directeur du cabinet de conseil Obstand, la tentation industrielle de réduire les frais de personnel est grande mais ==cette logique se heurte à celle des consommateurs qui ont du mal à se passer d’une personne humaine==. D’ailleurs, toutes les entreprises concernées l’ont bien compris : pas de suppression de postes mais des redéploiements avec élargissement des compétences.
+Comme l’analyse Thibaut Carpentier, directeur du cabinet de conseil Obstand, la tentation industrielle de réduire les frais de personnel est grande mais cette logique se heurte à celle des ==consommateurs qui ont du mal à se passer d’une personne humaine==. D’ailleurs, toutes les entreprises concernées l’ont bien compris : pas de suppression de postes mais des redéploiements avec élargissement des compétences.
 
 **Question 31.** Quel obstacle rencontre l’automatisation des services ?
 
@@ -756,7 +756,7 @@ While the motorway speed limit is 130 km/h in France, it’s only 120 km/h in Be
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’étendue et ==la variété des invités reçus par le Parlement européen== ne cessent d’étonner. Prix Nobel, stars de série télé, grand maître des échecs… ==Cette diversité== n’a d’égale que l’éclectisme des sujets préparés et débattus au sein de l’hémicycle : la situation dans des pays en guerre, les relations entre pays, les changements climatiques…
+L’étendue et ==la variété des invités reçus par le Parlement européen== ne cessent d’étonner. Prix Nobel, stars de série télé, grand maître des échecs… Cette diversité n’a d’égale que l’éclectisme des sujets préparés et débattus au sein de l’hémicycle : la situation dans des pays en guerre, les relations entre pays, les changements climatiques…
 
 Bien évidemment, ces personnalités connues et reconnues ne sont pas choisies pour les paillettes et le strass qu’elles peuvent, parfois, véhiculer, mais parce qu’elles ont une expertise reconnue ou un message à délivrer.
 
@@ -825,7 +825,7 @@ Of course, these well-known and respected figures are chosen not for the glitz a
 
 Avez-vous déjà observé des familles en train de remplir des sachets de bonbons sur un stand de confiserie ? Un chercheur américain a montré qu’elles en achètent plus quand les bonbons sont de couleurs différentes.
 
-De nombreuses observations similaires prouvent que ==les entreprises agroalimentaires connaissent nos comportements et la manière dont nous prenons certaines de nos décisions==. Par exemple, ==elles exploitent notre préférence innée pour le sucre==, à tous les âges. ==Elles savent que l’éducation nutritionnelle des enfants et des jeunes est défaillante dans certaines familles et en profitent==.
+De nombreuses observations similaires prouvent que ==les entreprises agroalimentaires== connaissent nos comportements et la manière dont nous prenons certaines de nos décisions. Par exemple, ==elles exploitent notre préférence innée pour le sucre==, à tous les âges. Elles savent que l’éducation nutritionnelle des enfants et des jeunes est défaillante dans certaines familles et en profitent.
 
 **Question 28.** Que dénonce l’auteur de cet article ?
 
@@ -896,7 +896,7 @@ Une étude récente révèle que la concentration de déchets plastiques flottan
 
 Ce constat, émis par les pêcheurs en haute mer, est alarmant, car cette pollution a des conséquences écologiques. La gigantesque plaque de déchets flottant sur l’océan Pacifique, épaisse par endroits de plusieurs dizaines de mètres, constitue un milieu favorable à la reproduction d’une espèce d’araignée d’eau. Cet insecte est en train de se multiplier dans le Pacifique nord.
 
-==Si la densité des plastiques continue à augmenter, certaines espèces pourraient continuer à se multiplier, risquant de déséquilibrer l’écosystème du Pacifique==.
+Si la densité des plastiques continue à augmenter, ==certaines espèces pourraient continuer à se multiplier, risquant de déséquilibrer l’écosystème du Pacifique==.
 
 **Question 27.** Quel danger représentent ces déchets ?
 
@@ -933,7 +933,7 @@ If the concentration of plastic keeps rising, certain species could continue to 
 
 **C.** The passage follows the reproduction of an insect, not the effects of eating contaminated seafood or any illness among local people.
 
-**D.** Plastic gives certain species an advantage as a breeding ground. If a few become dominant, other species may be pushed out and **the range of animal life could shrink**. This is the closest option to *déséquilibrer l’écosystème*. The text warns of an imbalance; it doesn’t report a measured loss of species.
+**D.** *Déséquilibrer l’écosystème* means upsetting the balance of the ecosystem. If a few species multiply and crowd out others, **the ocean could lose some of its animal diversity**. D is the closest choice, but that last step is an inference: an imbalance doesn’t always mean fewer species.
 
 </details>
 
@@ -960,12 +960,12 @@ If the concentration of plastic keeps rising, certain species could continue to 
 
 ## Test 36 · Q26 — Les réserves de gaz et les prévisions
 
-<details lang="fr" markdown="1" data-layout="article">
+<details lang="fr" markdown="1" data-layout="article" data-evidence="unsupported">
 <summary>Document et question</summary>
 
-Le rapport de l’Agence internationale de l’énergie se concentre sur les données de la dernière conférence climatique. Il contient une information intéressante : d’après l’agence, ==les réserves mondiales de gaz sont plus importantes que prévu==.
+Le rapport de l’Agence internationale de l’énergie se concentre sur les données de la dernière conférence climatique. Il contient une information intéressante : d’après l’agence, les réserves mondiales de gaz sont plus importantes que prévu.
 
-Le marché mondial serait même sous la menace d’un excédent massif, en raison de ==l’essor de la production américaine== et d’une chute de la demande liée à la crise.
+Le marché mondial serait même sous la menace d’un excédent massif, en raison de l’essor de la production américaine et d’une chute de la demande liée à la crise.
 
 **Question 26.** Qu’a révélé le rapport ?
 
@@ -1000,7 +1000,7 @@ The world market could even face a massive surplus because of the boom in US pro
 
 **C.** It’s American *production* that is booming. The report gives no comparison of US needs with those of other countries or with an earlier period.
 
-**D.** The agency finds that global reserves are *plus importantes que prévu*: **there’s more gas than expected**. It also reports rising US output and a possible surplus. D is the closest choice because it points to greater availability. It’s imprecise: a higher estimate than forecast doesn’t prove the reserves themselves grew over time.
+**D.** *Plus importantes que prévu* compares the reserves with a forecast. **There’s more gas than expected, not necessarily more than before.** To say the reserves are growing, we’d need figures from two different times. The only increase reported is in US production.
 
 </details>
 
@@ -1062,7 +1062,7 @@ Maud’s account is very typical of student life today:
 
 **Answer: A**
 
-**A.** Her rent costs 600 a month, while her father gives her 500, and she struggles to make ends meet. Then *“mais”* introduces the approval of her housing allowance. **That help will leave her with more money after paying rent**, which explains why she now feels lucky.
+**A.** *Mon dossier d’allocation logement vient d’être accepté* means her application for housing assistance has just been approved. With help paying the rent, **she’ll soon have more money left for other things**. That’s an increase in purchasing power.
 
 **B.** She works, but she also receives money from her father and has applied for housing assistance. Her relief comes from getting help, not managing alone.
 
@@ -1096,12 +1096,12 @@ Maud’s account is very typical of student life today:
 
 ## Test 36 · Q24 — Les deux forces de l’espèce humaine
 
-<details lang="fr" markdown="1" data-layout="article">
+<details lang="fr" markdown="1" data-layout="article" data-evidence="unsupported">
 <summary>Document et question</summary>
 
 Quelles sont les forces dont disposa l’Homme pour conquérir l’hégémonie sur la planète ?
 
-L’Homme est dépourvu de moyens physiques, il n’a ni crocs, ni griffes, ni armure ; il est chétif, fragile et vulnérable. Mais, d’une part, il prime tous autres compagnons de vie par la puissance de son cerveau ; d’autre part, ==il est attiré par ses semblables, il tend à faire groupe avec les autres individus de son espèce==, et ==ce sont ces tendances sociales qui, multipliant l’Homme par lui-même, lui ont donné le moyen d’atteindre à de si prodigieux résultats== dans le domaine du savoir comme dans celui du pouvoir.
+L’Homme est dépourvu de moyens physiques, il n’a ni crocs, ni griffes, ni armure ; il est chétif, fragile et vulnérable. Mais, d’une part, il prime tous autres compagnons de vie par la puissance de son cerveau ; d’autre part, il est attiré par ses semblables, il tend à faire groupe avec les autres individus de son espèce, et ce sont ces tendances sociales qui, multipliant l’Homme par lui-même, lui ont donné le moyen d’atteindre à de si prodigieux résultats dans le domaine du savoir comme dans celui du pouvoir.
 
 **Question 24.** Qu’est-ce qui a permis à l’espèce humaine de conquérir le monde, à part son intelligence ?
 
@@ -1170,7 +1170,7 @@ Humans lack physical defences. They have no fangs, claws or armour; they are fra
 
 Les arts premiers au musée !
 
-Si cette reconnaissance sonne comme un cri de victoire, c’est qu’il marque l’issue d’un combat idéaliste qui n’a fait d’autres victimes que l’arrogance et les préjugés. Le signal en fut donné par ==Guillaume Apollinaire== en 1909 : « ==le Louvre devrait recueillir certains chefs-d’œuvre exotiques== dont l’aspect n’est pas moins émouvant que celui des beaux spécimens de la statuaire occidentale ».
+Si cette reconnaissance sonne comme un cri de victoire, c’est qu’il marque l’issue d’un combat idéaliste qui n’a fait d’autres victimes que l’arrogance et les préjugés. Le signal en fut donné par ==Guillaume Apollinaire== en 1909 : « le Louvre devrait recueillir certains chefs-d’œuvre exotiques dont l’aspect n’est pas moins émouvant que celui des beaux spécimens de la statuaire occidentale ».
 
 Près d’un siècle plus tard, ==le vœu du poète est enfin comblé== : plus d’une centaine de sculptures primitives d’Afrique, d’Asie, d’Océanie et des Amériques, jusqu’alors confinées dans des réserves ethnographiques, prennent place dans le temple de l’Art, jusqu’alors réservé à l’Europe et à ses sources.
 
@@ -1528,9 +1528,9 @@ Director of Human Resources
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La question de l’orientation est fondamentale et se pose inévitablement au moment de commencer des études universitaires. Comment faire le bon choix ? Sur quelles bases ? ==Quel parcours sera le mieux adapté== à la personnalité scolaire et psychologique ? Aux capacités de l’étudiant ?
+La question de l’orientation est fondamentale et se pose inévitablement au moment de ==commencer des études universitaires. Comment faire le bon choix ?== Sur quelles bases ? Quel parcours sera le mieux adapté à la personnalité scolaire et psychologique ? Aux capacités de l’étudiant ?
 
-Un livre, édité par le magazine L’Étudiant, ==propose une démarche progressive qui aide à définir un projet en fonction des goûts et d’un objectif professionnel==.
+Un livre, édité par le magazine L’Étudiant, ==propose une démarche progressive== qui aide à définir un projet en fonction des goûts et d’un objectif professionnel.
 
 **Question 18.** Que peut-on trouver dans ce livre ?
 
@@ -1701,7 +1701,7 @@ The service offers help choosing an activity, looks for clubs that can accommoda
 
 **B.** The centre searches for *clubs capables de les accueillir*. An accessible club is not the same thing as an individual coach.
 
-**C.** The first sentence sets the goal: *un accès égal au sport*. By helping a person with a disability choose an activity and find a suitable club, **the centre makes it easier for that person to take up a sport**. That’s the practical encouragement the answer describes.
+**C.** The centre offers to *accompagner* people with disabilities, meaning it helps them choose a sport and find a suitable club. **That practical support encourages them to take up a sport.**
 
 **D.** The plan is tailored to one person’s interests and abilities. There’s no mention of opponents, teams or competitions.
 
@@ -1735,7 +1735,7 @@ The service offers help choosing an activity, looks for clubs that can accommoda
 
 Pour ou contre les devoirs ?
 
-Une école donne sa réponse en accueillant chaque lundi, de 17 à 18 heures, ==les élèves qui peuvent revenir en classe faire leurs devoirs== avec leur enseignant… et leurs parents. Ainsi, un dialogue s’instaure entre enseignants, parents et élèves. Le directeur relève un autre avantage : les devoirs sont bien faits.
+Une école donne sa réponse en accueillant chaque lundi, de 17 à 18 heures, les élèves qui ==peuvent revenir en classe faire leurs devoirs== avec leur enseignant… et leurs parents. Ainsi, un dialogue s’instaure entre enseignants, parents et élèves. Le directeur relève un autre avantage : les devoirs sont bien faits.
 
 Mais les devoirs alourdissent des journées déjà longues. Avec six heures de cours, quatre jours par semaine, l’écolier français décroche la première place sur le podium de la fatigue.
 
@@ -1868,7 +1868,7 @@ Amandine’s experience is not unusual among young people. Qualifications no lon
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Adoptées séparément à la naissance, des jumelles indonésiennes ==se sont retrouvées 29 ans plus tard en Suède==. ==Elles habitaient à 40 km l’une de l’autre== mais ne le savaient pas. Leurs parents adoptifs avaient été informés de leur lien de parenté mais avaient arrêté leurs recherches. C’est un message posté sur Facebook par l’une des jumelles qui a permis leur rencontre. Elles sont l’une et l’autre enseignantes !
+Adoptées séparément à la naissance, des jumelles indonésiennes se sont retrouvées 29 ans plus tard ==en Suède==. ==Elles habitaient à 40 km l’une de l’autre== mais ne le savaient pas. Leurs parents adoptifs avaient été informés de leur lien de parenté mais avaient arrêté leurs recherches. C’est un message posté sur Facebook par l’une des jumelles qui a permis leur rencontre. Elles sont l’une et l’autre enseignantes !
 
 **Question 13.** Qu’est-ce que ces jumelles ont en commun ?
 
@@ -1928,7 +1928,7 @@ Adopted separately at birth, Indonesian twin sisters found each other 29 years l
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-On savait déjà que le chocolat était bon pour la tension. Les scientifiques affirment maintenant qu’« ==une consommation de chocolat pourrait être une stratégie efficace de protection contre les rayons du soleil== ». Pour cela, il n’est pas nécessaire de recouvrir son corps de cacao : d’après les chercheurs, ==il suffirait de consommer trois carrés par jour== pour bénéficier des bienfaits du chocolat. Cela n’empêche pas de se protéger avec de la crème solaire et d’avoir une bonne alimentation.
+On savait déjà que le chocolat était bon pour la tension. Les scientifiques affirment maintenant qu’« une consommation de chocolat pourrait être une stratégie efficace de protection contre les rayons du soleil ». Pour cela, il n’est pas nécessaire de recouvrir son corps de cacao : d’après les chercheurs, ==il suffirait de consommer trois carrés par jour pour bénéficier des bienfaits du chocolat==. Cela n’empêche pas de se protéger avec de la crème solaire et d’avoir une bonne alimentation.
 
 **Question 12.** Que conseillent ces chercheurs ?
 
@@ -1991,7 +1991,7 @@ It was already known that chocolate was good for blood pressure. Scientists now 
 
 L’école Jean Monnet organise sa « Journée portes ouvertes » samedi prochain, de 9 h 00 à 16 h 00. Tous les parents d’élèves sont invités.
 
-Ce sera l’occasion de ==rencontrer les professeurs et l’équipe administrative qui se tiennent prêts à répondre à vos questions==.
+Ce sera l’occasion de ==rencontrer les professeurs== et l’équipe administrative qui se tiennent prêts à ==répondre à vos questions==.
 
 La direction de l’école J. Monnet
 
@@ -2060,7 +2060,7 @@ The management of J. Monnet School
 
 Vous mangez italien, dansez le flamenco ou apprenez le suédois ?
 
-==Partagez vos prises de vue (portraits, paysages, etc.)== qui montrent que l’Europe fait partie de votre vie. Participez au concours « Europe en images ».
+==Partagez vos prises de vue== (portraits, paysages, etc.) qui montrent que l’Europe fait partie de votre vie. Participez au concours « Europe en images ».
 
 À GAGNER : un séjour à Bruxelles ou un atelier cuisine.
 
@@ -2130,7 +2130,7 @@ Prizes: a stay in Brussels or a cooking workshop.
 
 Que puis-je dire de ce documentaire, moi qui pleure depuis tant d’années sur ==le manque de saveur de ce que je mange== ? Je me rappelle du bon goût des pêches et des abricots !
 
-Je comprends mieux la majorité des agriculteurs : ==ils ne mangeraient pas ce qu’ils vendent==, c’est fou ! J’ai apprécié d’avoir le point de vue des différentes personnes concernées : agriculteurs, consommateurs, enseignants, cuisiniers.
+Je comprends mieux la majorité des agriculteurs : ils ne mangeraient pas ce qu’ils vendent, c’est fou ! J’ai apprécié d’avoir le point de vue des différentes personnes concernées : agriculteurs, consommateurs, enseignants, cuisiniers.
 
 **Question 9.** Quel est le thème du documentaire ?
 
@@ -2159,7 +2159,7 @@ I understand most farmers better now. They wouldn’t eat what they sell. It’s
 
 **Answer: A**
 
-**A.** The viewer complains about *le manque de saveur de ce que je mange*, how little flavour food has, then wonders why farmers wouldn’t eat what they sell. **Both comments are about the food we eat and its quality.** That’s the topic covered by *l’alimentation*.
+**A.** The viewer connects the documentary to *le manque de saveur de ce que je mange*, the lack of flavour in what they eat. **The subject is food and its quality**, not just how to prepare it.
 
 **B.** Teachers are among those interviewed. The viewer doesn’t say the film examines schools or how people learn.
 
@@ -2197,7 +2197,7 @@ I understand most farmers better now. They wouldn’t eat what they sell. It’s
 
 ÉCOLE FERRANDI
 
-==Les parents peuvent venir chercher leurs enfants après les cours du matin et du soir== sauf si les enfants mangent à l’école ou s’ils font des activités après la classe.
+Les parents peuvent venir chercher leurs enfants après les cours du matin et du soir sauf si les enfants mangent à l’école ou s’ils font des activités après la classe.
 
 ==Tous les enfants doivent avoir quitté l’école à 18 h==.
 
@@ -2236,7 +2236,7 @@ P. Guignoux
 
 **A.** The children are already attending classes. There are no steps for registering them at the school.
 
-**B.** Parents can collect children *après les cours*, after classes. *Sauf si* makes exceptions for lunch and after-school activities. Even then, everyone must have left by 6 p.m. **The principal is explaining when children can leave school and the latest they may stay.**
+**B.** *Tous les enfants doivent avoir quitté l’école à 18 h* means every child must have left school by 6 p.m. That deadline applies even to those who stay for activities. **The notice tells parents when children can leave and how late they can stay.**
 
 **C.** Eating at school is an exception to the usual pick-up arrangement. The principal doesn’t tell families what will be served or how to order lunch.
 
@@ -2401,7 +2401,7 @@ Sam
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Une société de production RECHERCHE==, pour faire de la FIGURATION dans un film sur le thème parents/enfants, ==de jeunes mères== confrontées à l’éducation de leurs enfants.
+Une société de production RECHERCHE, pour faire de la FIGURATION dans un film sur le thème parents/enfants, ==de jeunes mères== confrontées à l’éducation de leurs enfants.
 
 **Question 5.** Que recherche la société de production ?
 
@@ -2460,8 +2460,8 @@ A production company is LOOKING FOR young mothers facing the challenges of raisi
 <details lang="fr" markdown="1" data-layout="ticket">
 <summary>Document et question</summary>
 
-==SAMEDI==
-==Marthe : 12 h–13 h : Cours de natation==
+SAMEDI
+Marthe : 12 h–13 h : ==Cours de natation==
 Djamel : 11 h–13 h : Révision avec Claire.
 
 DIMANCHE
@@ -2534,7 +2534,7 @@ Djamel: 2–6 p.m.: Rehearsal with…
 <details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-J’ai une réunion jusqu’à 19 h 30. Tu peux ==réserver nos places au cinéma pour un film après 20 h== ?
+J’ai une réunion jusqu’à 19 h 30. Tu peux réserver nos places ==au cinéma pour un film après 20 h== ?
 
 Merci
 Lucie
@@ -2671,7 +2671,7 @@ Sandra
 
 Chers amis,
 
-Nous sommes heureux de vous annoncer l’arrivée d’un nouveau membre dans notre famille. ==Il se nomme Adrien et a vu le jour== le 1er septembre au matin.
+Nous sommes heureux de vous annoncer l’arrivée d’un nouveau membre dans notre famille. Il se nomme Adrien et ==a vu le jour== le 1er septembre au matin.
 
 Bien à vous.
 

@@ -66,7 +66,7 @@ Picture a job seeker in Q39 who’s offered a chance to work from home. What obs
 
 Mara Maudet, à son arrivée en France, constate que la politique d’insertion des foyers démunis et celle dédiée à la petite enfance sont déconnectées l’une de l’autre. Pour cette Brésilienne, « un parent sans emploi doit être prioritaire pour obtenir une place en crèche ». Tout le contraire des critères actuels.
 
-Elle crée alors l’IEPC (Institut d’éducation et des pratiques citoyennes) et constitue un réseau de crèches associatives dont le principe est qu’==en échange d’une place pour son enfant== sur une plage horaire de 13 heures, ==le parent célibataire== — le plus souvent des mères — ==s’engage à trouver un emploi dans les mois suivants==. ==Il bénéficie alors, dans les locaux de la crèche, d’un accompagnement professionnel personnalisé.==
+Elle crée alors l’IEPC (Institut d’éducation et des pratiques citoyennes) et constitue un réseau de crèches associatives dont le principe est qu’en échange d’une place pour son enfant sur une plage horaire de 13 heures, le parent célibataire — le plus souvent des mères — ==s’engage à trouver un emploi== dans les mois suivants. Il bénéficie alors, dans les locaux de la crèche, ==d’un accompagnement professionnel personnalisé==.
 
 **Question 39.** Quel est l’objectif de l’IEPC ?
 
@@ -97,7 +97,7 @@ She sets up the IEPC (Institute for Education and Civic Practices) and builds a 
 
 **A.** *Embaucher* would mean the IEPC itself gives the parents jobs. The parent undertakes to find work and the centre helps with that search. The future employer isn’t identified.
 
-**B.** Without childcare a parent may struggle to look for work. The network gives the parent a daycare place **before** they have a job and provides *un accompagnement professionnel personnalisé*. Both measures help a single parent **get into work**, the meaning of *intégration professionnelle* here.
+**B.** The parent agrees to *trouver un emploi*, find a job, and gets *un accompagnement professionnel personnalisé*, one-to-one help with that search. **The aim is to help parents get into work.** A daycare place makes that possible.
 
 **C.** *Prioritaire* means a parent without a job should be first in line for a place. Priority affects who gets a place, not the price they pay. The text doesn’t mention a discount.
 
@@ -136,7 +136,7 @@ She sets up the IEPC (Institute for Education and Civic Practices) and builds a 
 
 Non, tous les salariés ne sont pas faits pour le télétravail. Le rapport Obergo le prouve à travers soixante-quinze entretiens approfondis avec des télétravailleurs. Les auteurs tordent le cou à une idée reçue : le télétravail serait l’organisation de demain car elle est bonne pour la productivité des entreprises et la qualité de vie des salariés.
 
-En effet, tous les métiers et les personnalités ne sont pas adaptés au télétravail. ==La réussite du télétravail exige des profils de salariés très spécifiques==. Parmi les conditions sine qua non : vouloir aimer travailler seul, disposer d’une grande autonomie et posséder un logement pouvant accueillir un bureau isolé.
+En effet, tous les métiers et les personnalités ne sont pas adaptés au télétravail. La réussite du télétravail exige des profils de salariés très spécifiques. Parmi les conditions sine qua non : vouloir aimer travailler seul, disposer d’une grande autonomie et posséder un logement pouvant accueillir un bureau isolé.
 
 « ==Autant de conditions difficiles à rassembler== », constate Jean-Paul Boucher, commanditaire du rapport.
 
@@ -208,7 +208,7 @@ In fact, not every job or personality is suited to remote work. For it to succee
 
 Défenseur.e.s et détracteur.e.s de l’écriture inclusive, qui consiste à féminiser les mots en plaçant entre des points la terminaison du féminin, s’écharpent sur cet épineux sujet.
 
-Pour Éliane Viennot, il est important de défendre ==l’écriture inclusive qui, en remaniant l’orthographe, vise à combattre les stéréotypes sexistes==. Selon elle, ==la langue structure notre représentation du monde==. Apprendre aux plus jeunes que le masculin l’emporte sur le féminin ne peut guère contribuer à forger des consciences égalitaristes.
+Pour Éliane Viennot, il est important de défendre l’écriture inclusive qui, en remaniant l’orthographe, ==vise à combattre les stéréotypes sexistes==. Selon elle, ==la langue structure notre représentation du monde==. Apprendre aux plus jeunes que le masculin l’emporte sur le féminin ne peut guère contribuer à forger des consciences égalitaristes.
 
 Elle rappelle de surcroît que la langue française a longtemps été plus égalitaire qu’elle ne l’est aujourd’hui : il y a eu une masculinisation délibérée du langage à partir du XVIIe siècle. Ceux qui se piquaient alors de définir le bon usage en ont profité pour renforcer l’ordre masculin.
 
@@ -241,7 +241,7 @@ She also points out that for a long time French was more egalitarian than it is 
 
 **Answer: A**
 
-**A.** For Viennot, *la langue structure notre représentation du monde*. If language shapes how children think, challenging a rule that gives the masculine priority can also challenge sexist assumptions. **She sees inclusive writing as a way to change attitudes.**
+**A.** *La langue structure notre représentation du monde* means language shapes how we see the world. Viennot thinks inclusive writing can *combattre les stéréotypes sexistes*, or challenge sexist stereotypes. **Changing how people write can therefore change how they think about gender.**
 
 **B.** Viennot says French was once *plus égalitaire*. She presents greater equality as something the language has known before, not as a historical first.
 
@@ -276,9 +276,9 @@ She also points out that for a long time French was more egalitarian than it is 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Sexistes, les jeux vidéo ? Peut-être que oui, peut-être que non. En tout cas, à parcourir les allées de la Paris Games Week, l’œil avisé aura lui-même ==bien du mal à trouver un personnage principal féminin de jeu vidéo==. ==Il y a bien la célébrissime Lara Croft== du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus presque sur mesure pour plaire à un certain nombre de joueurs masculins.
+Sexistes, les jeux vidéo ? Peut-être que oui, peut-être que non. En tout cas, à parcourir les allées de la Paris Games Week, l’œil avisé aura lui-même ==bien du mal à trouver un personnage principal féminin== de jeu vidéo. Il y a bien la célébrissime Lara Croft du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus presque sur mesure pour plaire à un certain nombre de joueurs masculins.
 
-Pour le reste, circulez, ==il n’y a — presque — rien d’autre à voir==, si l’on balaye d’un coup de manette de jeu, au mieux, les princesses à sauver, au pire les call-girls de mafioso. Pourtant, l’industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.
+Pour le reste, circulez, il n’y a — presque — rien d’autre à voir, si l’on balaye d’un coup de manette de jeu, au mieux, les princesses à sauver, au pire les call-girls de mafioso. Pourtant, l’industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.
 
 **Question 36.** Quel constat est dressé sur les jeux vidéo ?
 
@@ -345,7 +345,7 @@ Je suis persuadée que tous les enfants possèdent en eux la volonté de mettre 
 
 ==C’est la mission de l’école que de sensibiliser les élèves aux grands textes classiques==. Malheureusement, elle y a renoncé. Trop souvent, ==les enseignants ont tendance à penser qu’ils sont réservés à l’élite==.
 
-Alors qu’au contraire, ==l’école devrait donner un accès à la haute culture== aux élèves qui arrivent avec un bagage moins fourni que les autres.
+Alors qu’au contraire, l’école devrait donner un accès à la haute culture aux élèves qui arrivent avec un bagage moins fourni que les autres.
 
 **Question 35.** Selon l’auteur de ce texte, quelle ambition devraient avoir les enseignants ?
 
@@ -417,7 +417,7 @@ On the contrary, schools should open up the world of high culture to pupils who 
 
 Une exposition de l’Institut d’Art Contemporain de Villeurbanne est consacrée à l’Américain Jimmie Durham et à la Brésilienne Marie Thereza Alves. Depuis vingt ans, ils parcourent, au fil de leurs déplacements, le territoire méditerranéen et sont réunis au sein de cette exposition à la forme inédite.
 
-==Le parcours se veut éloigné de tout didactisme, laissant assez d’espace au spectateur pour construire son propre récit== autour d’une mer connue pour être le berceau fertile des civilisations.
+Le parcours se veut éloigné de tout didactisme, ==laissant assez d’espace au spectateur pour construire son propre récit== autour d’une mer connue pour être le berceau fertile des civilisations.
 
 Dans un jeu de matières, de couleurs et d’objets, tous tangibles, Durham et Alvez tentent de décrypter une certaine pensée historique et mythologique, notamment en déjouant les codes classiques utilisés dans les musées.
 
@@ -487,7 +487,7 @@ Playing with materials, colours and objects, all tangible, Durham and Alves try 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Plancher sur la réforme des rythmes scolaires, comme le fera la « conférence » installée aujourd’hui par le ministre de l’Éducation, c’est ==prendre en compte toute une série de paramètres== qui n’ont rien à voir, ou si peu, avec l’école primaire.
+Plancher sur la réforme des rythmes scolaires, comme le fera la « conférence » installée aujourd’hui par le ministre de l’Éducation, c’est prendre en compte toute une série de paramètres qui n’ont rien à voir, ou si peu, avec l’école primaire.
 
 C’est s’intéresser aux évolutions de la famille et à la multiplication des horaires de travail dits « atypiques ». C’est examiner, du point de vue des collectivités locales, les conséquences financières et pratiques (transport scolaire, cantine, centres de loisirs) de tout changement éventuel dans l’organisation de la semaine. C’est encore recueillir l’avis des experts de la circulation routière et entendre les préoccupations des professionnels du tourisme…
 
@@ -561,7 +561,7 @@ In other words, the child’s best interests end up being more or less sacrifice
 
 Dans le monde de l’entreprise, les jeunes et les seniors éprouvent des sentiments analogues d’éviction et de dévalorisation.
 
-Pourtant, ==des actions de mentorat, menées par des seniors pour guider les jeunes== sur le marché du travail ou lors de la création de leur entreprise, existent depuis de nombreuses années. Plus étonnant, est apparu récemment le mentorat renversé, où ==les jeunes habitués aux outils numériques initient les seniors à leur usage==. ==Les seniors y gagnent de nouvelles compétences, et les jeunes élargissent leur réseau==.
+Pourtant, des actions de mentorat, menées par des seniors pour guider les jeunes sur le marché du travail ou lors de la création de leur entreprise, existent depuis de nombreuses années. Plus étonnant, est apparu récemment le mentorat renversé, où les jeunes habitués aux outils numériques initient les seniors à leur usage. Les seniors y gagnent de nouvelles compétences, et les jeunes élargissent leur réseau.
 
 En période de crise, cette coopération peut constituer un moyen de désamorcer les tensions sociales. Favoriser les échanges intergénérationnels, c’est contribuer à établir ==des relations où chacun prend conscience qu’il peut apporter quelque chose à l’autre==.
 
@@ -598,7 +598,7 @@ In times of crisis, this cooperation can help defuse social tensions. Encouragin
 
 **B.** Both age groups can feel undervalued at work. The specific benefit named for older workers is learning new skills, not finding company to relieve loneliness.
 
-**C.** In one direction, older colleagues guide younger ones at work. In the other, younger colleagues teach digital skills. *Les seniors y gagnent de nouvelles compétences, et les jeunes élargissent leur réseau*: one group gains skills and the other makes contacts. **Both give and both benefit.** That’s *la réciprocité*.
+**C.** *Chacun* means each person, and *apporter quelque chose à l’autre* means having something to offer the other person. Older colleagues share work experience and younger colleagues teach digital skills. **Each group both gives and receives help.** That’s what *réciprocité* means.
 
 **D.** The article compares two generations working together now. It says nothing about how long people live or how employers might adapt to a longer lifespan.
 
@@ -632,7 +632,7 @@ In times of crisis, this cooperation can help defuse social tensions. Encouragin
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Salé, sucré, acide, amer, ==quatre termes== — tels les points cardinaux — qui définissent le territoire d’expression du goût. Nous serions en droit de penser que ==c’est un peu court pour dépeindre toutes les nuances de la palette aromatique== et les émotions qu’elle suscite.
+Salé, sucré, acide, amer, quatre termes — tels les points cardinaux — qui définissent le territoire d’expression du goût. Nous serions en droit de penser que ==c’est un peu court pour dépeindre toutes les nuances de la palette aromatique== et les émotions qu’elle suscite.
 
 Les Japonais y ont d’ailleurs ajouté la notion d’umami, cette saveur qui littéralement signifie « goût délicieux », enrobante, qui tapisse le palais, très addictive.
 
@@ -703,7 +703,7 @@ In the popular imagination, sugar brings to mind sweetness, indulgence and comfo
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Quarante terrains de football. C’est la superficie que les forêts perdent chaque minute à travers le monde. ==La destruction de la forêt tropicale provoque chaque année plus de rejet dans l’atmosphère que l’ensemble du secteur des transports==.
+Quarante terrains de football. C’est la superficie que les forêts perdent chaque minute à travers le monde. La destruction de la forêt tropicale ==provoque chaque année plus de rejet dans l’atmosphère== que l’ensemble du secteur des transports.
 
 L’imaginaire collectif rendrait volontiers le commerce du bois principal responsable de la déforestation, alors qu’il n’en est rien. L’acteur majeur de ce phénomène est l’agriculture, responsable à 80 % des déboisements dans les zones tropicales. Le marché illégal du bois a aussi sa part de responsabilité. Il est un facteur déclenchant, et s’alimente des autres activités.
 
@@ -779,7 +779,7 @@ Some 1.6 billion people depend directly on forests, yet they also contribute to 
 
 Les implants médicaux (prothèses mammaires, de hanche, etc.) sont censés vous améliorer la vie. Mais des lacunes dans leur contrôle seraient à l’origine d’incidents en nombre croissant. C’est ce que révèle la dernière enquête du Consortium international des journalistes d’investigation.
 
-On y apprend que, en France, le nombre d’incidents liés à ces implants aurait doublé en dix ans. Le problème, souligne l’enquête, c’est que ==les informations sur les patients restent globalement très incomplètes et leurs données sont souvent confidentielles==. ==Il est donc difficile de dénombrer avec précision== […] et le modèle des implants posés, et de ==retrouver les patients en cas de problème==.
+On y apprend que, en France, le nombre d’incidents liés à ces implants aurait doublé en dix ans. Le problème, souligne l’enquête, c’est que ==les informations sur les patients restent globalement très incomplètes== et leurs données sont souvent confidentielles. ==Il est donc difficile== de dénombrer avec précision […] et le modèle des implants posés, et ==de retrouver les patients en cas de problème==.
 
 **Question 29.** Quel problème révèle cet article à propos des implants médicaux ?
 
@@ -842,7 +842,7 @@ It reports that in France the number of incidents linked to these implants may h
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La désillusion de la jeunesse française d’aujourd’hui est un fait préoccupant. ==Elle est surtout due à la crise internationale, qui réduit les offres d’emploi, fait pression sur les salariés et raréfie les possibilités de promotion==.
+La désillusion de la jeunesse française d’aujourd’hui est un fait préoccupant. Elle est ==surtout due à la crise internationale, qui réduit les offres d’emploi==, fait pression sur les salariés et raréfie les possibilités de promotion.
 
 Mais on peut également l’attribuer à un conflit de générations larvé : il oppose la classe d’âge des « baby-boomers », devenus aujourd’hui « papy-boomers » triomphants tout au long de leurs parcours, à celle de leurs enfants et maintenant de leurs petits-enfants.
 
@@ -907,7 +907,7 @@ It can also be attributed to an underlying generational conflict: it pits the ag
 
 Dixième anniversaire du musée de l’Europe
 
-Il y a maintenant près de dix ans, le musée de l’Europe n’était encore qu’==un projet lancé par un petit groupe d’historiens et de promoteurs culturels issus de la société civile==, avec pour ambition de faire découvrir aux Européens les racines de leur civilisation commune.
+Il y a maintenant près de dix ans, le musée de l’Europe n’était encore qu’un projet lancé par un petit groupe d’historiens et de promoteurs culturels ==issus de la société civile==, avec pour ambition de faire découvrir aux Européens les racines de leur civilisation commune.
 
 Installé dans la ville de Bruxelles, siège des institutions européennes, celui-ci sera le « lieu de mémoire » dont l’Europe a besoin. C’est là que le parcours permanent et les expositions temporaires offriront à tous les Européens (et à leurs hôtes) une histoire raisonnée de l’union, entendue comme une civilisation diverse mais unique.
 
@@ -1061,7 +1061,7 @@ Saturday, February 12, from 9 a.m. to 4 p.m., with no break.
 
 La rétrospective Mali Twist montre comment, par sa diversité et son éclat, l’œuvre de Malick Sidibé s’inscrit dans le champ contemporain de la photographie. Tour à tour reporter et portraitiste, Malick Sidibé a construit, depuis l’ouverture de son studio à Bamako en 1962, un ensemble photographique en noir et blanc exceptionnel.
 
-Mali Twist révèle son regard attentif et son talent pour ==mettre en lumière le meilleur de chacun, sa singularité==. Malick Sidibé a fait de la photographie un art de l’échange. S’il a eu ==pour règle d’or d’embellir ses modèles==, il témoigne aussi de la joie de vivre de la jeunesse bamakoise, peu après l’indépendance du Mali.
+Mali Twist révèle son regard attentif et son talent pour ==mettre en lumière le meilleur de chacun==, sa singularité. Malick Sidibé a fait de la photographie un art de l’échange. S’il a eu pour règle d’or d’embellir ses modèles, il témoigne aussi de la joie de vivre de la jeunesse bamakoise, peu après l’indépendance du Mali.
 
 Entre visages anonymes et corps en mouvement, poseurs élégants et flâneurs, Mali Twist offre plus de 250 photographies.
 
@@ -1135,7 +1135,7 @@ From anonymous faces and bodies in motion to elegantly posed figures and people 
 
 Lors de l’inscription à la faculté de médecine de Boston, les professeurs privilégient les candidats… ayant déjà connu des échecs. Ils considèrent en effet que ces erreurs d’orientation permettent de grandir plus vite, de se rapprocher plus rapidement de sa vocation — bref, de mieux se connaître.
 
-Plus simplement, ils réduisent aussi le risque de recruter des élèves qui vont se rendre compte au bout de quelques mois qu’ils ne veulent plus devenir médecins : ==ils ont déjà changé de voie une fois, il est moins probable qu’ils en changent une seconde fois==.
+Plus simplement, ils réduisent aussi le risque de recruter des élèves qui vont se rendre compte au bout de quelques mois qu’ils ne veulent plus devenir médecins : ils ont déjà changé de voie une fois, ==il est moins probable qu’ils en changent une seconde fois==.
 
 **Question 24.** Pourquoi les candidates qui se réorientent sont-ils privilégiés dans cette faculté ?
 
@@ -1261,7 +1261,7 @@ The CEO of SEB admitted that he no longer expected significant growth in Western
 
 Non, Maupassant n’est pas qu’un écrivain pour cours de français. Comme tout bon auteur culte, ses thématiques sont percutantes, grinçantes, toujours d’actualité et tellement vraies dans le fond : hypocrisie de la bourgeoisie, monde paysan décrit sans artifice, rapports humains aliénés par le contexte social et culturel…
 
-Du pain bénit pour les auteurs de ==« Chez Maupassant », une collection de huit téléfilms tirés des contes et nouvelles== du grand Guy.
+Du pain bénit pour les auteurs de ==« Chez Maupassant »==, une collection de huit ==téléfilms tirés des contes et nouvelles== du grand Guy.
 
 **Question 22.** Que présente l’auteur de l’article ?
 
@@ -1326,9 +1326,9 @@ A gift to the writers of *Chez Maupassant*, a collection of eight television fil
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Mathieu Lagouanère et Élodie Calas, deux journalistes, ont fait un tour du monde avec une idée originale : ==provoquer des rencontres== en faisant goûter le roquefort, un fromage traditionnel fabriqué dans leur région.
+Mathieu Lagouanère et Élodie Calas, deux journalistes, ont fait un tour du monde avec une idée originale : provoquer des rencontres en faisant goûter le roquefort, un fromage traditionnel fabriqué dans leur région.
 
-« ==Le roquefort était simplement un moyen de faire connaissance avec les habitants==. Ses principales caractéristiques, les taches de moisissure et l’odeur, peuvent faire réagir », explique Mathieu.
+« Le roquefort était simplement ==un moyen de faire connaissance avec les habitants==. Ses principales caractéristiques, les taches de moisissure et l’odeur, peuvent faire réagir », explique Mathieu.
 
 La société Roquefort leur a fourni les fromages. Ils ont raconté leurs aventures dans un blog de voyage.
 
@@ -1398,7 +1398,7 @@ The Roquefort company supplied them with the cheese. They wrote about their adve
 
 Il y a quelque chose de rare dans « Normandie nue » : ==ce film est résolument léger, tout en ayant du fond==.
 
-À travers une histoire qui sert de fil conducteur cocasse et insolite — celle d’un artiste américain qui veut photographier des paysans dévêtus —, « Normandie nue » ==aborde la crise des éleveurs== avec beaucoup d’humanité, notamment grâce au maire du village qui voit dans la venue du photographe l’occasion de faire valoir sa cause aux yeux de la planète.
+À travers une histoire qui sert de fil conducteur cocasse et insolite — celle d’un artiste américain qui veut photographier des paysans dévêtus —, « Normandie nue » aborde la crise des éleveurs avec beaucoup d’humanité, notamment grâce au maire du village qui voit dans la venue du photographe l’occasion de faire valoir sa cause aux yeux de la planète.
 
 Parfois un peu maladroite, cette comédie amuse en caricaturant gentiment les médias, les artistes et les bobos parisiens en mal de verdure.
 
@@ -1468,7 +1468,7 @@ A little clumsy at times, this comedy gets laughs by gently poking fun at the me
 
 Quelle est la principale ressource qui manque aux chercheurs ? Le temps.
 
-« ==Informatiser les données de l’herbier== du Muséum d’histoire naturelle aurait pris cinq cents ans à un chercheur », explique Marc Pignal, botaniste au Muséum. Le Muséum a donc trouvé une alternative : ==une plate-forme sur laquelle les internautes sont invités à retranscrire les informations répertoriées sur les étiquettes des plantes== et que l’apprenti botaniste, après avoir ouvert un compte, retrouve sur une photo d’une page de l’herbier national.
+« Informatiser les données de l’herbier du Muséum d’histoire naturelle aurait pris cinq cents ans à un chercheur », explique Marc Pignal, botaniste au Muséum. Le Muséum a donc trouvé une alternative : ==une plate-forme sur laquelle les internautes sont invités à retranscrire les informations== répertoriées sur les étiquettes des plantes et que l’apprenti botaniste, après avoir ouvert un compte, retrouve sur une photo d’une page de l’herbier national.
 
 **Question 19.** Qu’a décidé de faire en ligne le Muséum d’histoire naturelle ?
 
@@ -1531,7 +1531,7 @@ What main resource do researchers lack? Time.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Sur la bouteille de sa boisson de jus de fruits bio, ==un fabricant utilise une belle image d’ananas et de noix de coco==. À lire de plus près, vous apprendrez que « des oranges gorgées de soleil et des bananes » viennent s’associer à l’ananas et à la noix de coco. Une jolie manière d’expliquer qu’==ananas et noix de coco ne représentent que 30 % des fruits de la boisson== avec d’autres jus plus communs (et moins coûteux).
+==Sur la bouteille== de sa boisson de jus de fruits bio, un fabricant utilise ==une belle image d’ananas et de noix de coco==. À lire de plus près, vous apprendrez que « des oranges gorgées de soleil et des bananes » viennent s’associer à l’ananas et à la noix de coco. Une jolie manière d’expliquer qu’==ananas et noix de coco ne représentent que 30 % des fruits de la boisson== avec d’autres jus plus communs (et moins coûteux).
 
 **Question 18.** Que dénonce cet article ?
 
@@ -1656,9 +1656,9 @@ Medicine is not just an ordinary product: someone who goes into a pharmacy is lo
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Le guide-interprète travaille dans les musées, châteaux et parcs==. ==Il prépare ses visites== en recherchant des documents, pour actualiser ses connaissances. Il s’adresse aux responsables du site pour organiser la sortie et obtenir les autorisations.
+==Le guide-interprète travaille dans les musées, châteaux et parcs==. Il prépare ses visites en recherchant des documents, pour actualiser ses connaissances. Il s’adresse aux responsables du site pour organiser la sortie et obtenir les autorisations.
 
-Pendant la visite, ==il explique l’histoire des lieux ou des œuvres et répond aux questions des participants==.
+Pendant la visite, il explique l’histoire des lieux ou des œuvres et répond aux questions des participants.
 
 **Question 16.** Que décrit-on dans ce texte ?
 
@@ -1687,7 +1687,7 @@ During the tour, he explains the history of the places or works of art and answe
 
 **Answer: A**
 
-**A.** A guide *prépare ses visites* before a tour and *répond aux questions* during it. Preparing, getting permissions and helping visitors are regular duties. **The passage describes a job**, not a particular outing.
+**A.** *Le guide-interprète travaille* introduces where a guide works. Preparing tours and answering visitors’ questions are regular duties. **The passage describes what someone does for a living**, which is *un métier*.
 
 **B.** A visit is part of the guide’s work. We don’t follow travellers on any particular trip or learn where they went.
 
@@ -1853,7 +1853,7 @@ At this year’s festival, Franck Dubosc presented his first film as a director.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-On savait déjà que le chocolat était bon pour la tension. Les scientifiques affirment maintenant qu’« ==une consommation de chocolat pourrait être une stratégie efficace de protection contre les rayons du soleil== ». Pour cela, il n’est pas nécessaire de recouvrir son corps de cacao : ==d’après les chercheurs, il suffirait de consommer trois carrés par jour== pour bénéficier des bienfaits du chocolat. Cela n’empêche pas de se protéger avec la crème solaire et d’avoir une bonne alimentation.
+On savait déjà que le chocolat était bon pour la tension. Les scientifiques affirment maintenant qu’« une consommation de chocolat pourrait être une stratégie efficace de protection contre les rayons du soleil ». Pour cela, il n’est pas nécessaire de recouvrir son corps de cacao : d’après les chercheurs, ==il suffirait de consommer trois carrés par jour pour bénéficier des bienfaits du chocolat==. Cela n’empêche pas de se protéger avec la crème solaire et d’avoir une bonne alimentation.
 
 **Question 13.** Que conseillent ces chercheurs pour se protéger du soleil ?
 
@@ -2049,7 +2049,7 @@ At Chez Doris, if you order a full set menu with a starter, a main course and a 
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Rendez-vous samedi pour ==un repas de quartier devant notre immeuble==.
+Rendez-vous samedi pour ==un repas de quartier== devant notre immeuble.
 
 Apportez vos chaises (il y aura des tables sur place), à boire et un plat salé ou sucré.
 
@@ -2119,7 +2119,7 @@ Mireille and Pierre (third floor, on the left) are organizing the event and can 
 
 Madame,
 
-Nous avons bien reçu votre demande de remboursement pour un billet de train (voyage professionnel). Vous nous avez envoyé le ticket de carte bancaire, mais ==nous avons aussi besoin d’une attestation de votre employeur==.
+Nous avons bien reçu votre demande de remboursement pour un billet de train (voyage professionnel). Vous nous avez envoyé le ticket de carte bancaire, mais nous avons aussi besoin d’==une attestation de votre employeur==.
 
 Merci de nous l’adresser par courrier postal ou sous format électronique.
 
@@ -2193,7 +2193,7 @@ The Finance Department
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-« La passion de Gauguin », voici le titre d’==un documentaire== sur le peintre français. ==Vous pouvez le regarder demain soir à la télévision==.
+« La passion de Gauguin », voici le titre d’==un documentaire== sur le peintre français. Vous pouvez le regarder demain soir ==à la télévision==.
 
 Pour les vrais passionnés, l’exposition « Gauguin en Océanie » commencera lundi prochain au Musée d’Art moderne.
 
@@ -2260,7 +2260,7 @@ For true enthusiasts, the exhibition *Gauguin in Oceania* opens next Monday at t
 
 Adèle,
 
-N’oublie pas l’anniversaire de Raphaël ! ==On pourrait partir vers 19 h et aller ensemble chez lui : où est-ce qu’on se retrouve== ? Si tu ne peux pas venir finalement, appelle-moi !
+N’oublie pas l’anniversaire de Raphaël ! On pourrait partir vers 19 h et aller ensemble chez lui : ==où est-ce qu’on se retrouve== ? Si tu ne peux pas venir finalement, appelle-moi !
 
 Bonne journée,
 Camille
@@ -2332,7 +2332,7 @@ Camille
 
 Madame et monsieur Mark,
 
-==Monsieur l’Ambassadeur de France a le plaisir de vous inviter au dîner== qu’il donnera en sa résidence, le jeudi 14 juillet à 20 h, ==à l’occasion de la Fête nationale==.
+==Monsieur l’Ambassadeur de France== a le plaisir de ==vous inviter au dîner== qu’il donnera en sa résidence, le jeudi 14 juillet à 20 h, ==à l’occasion de la Fête nationale==.
 
 AD
 Tenue de soirée exigée.
@@ -2406,7 +2406,7 @@ RSVP: secrétariat-amb.france@gmail.com
 <summary>Document et question</summary>
 
 Bonjour Sophie,
-==Je ne pourrais pas venir à notre soirée cinéma==. ==Ma fille est malade, je dois rester à la maison==. Si tu veux, Kevin est disponible. Je peux lui donner ma place.
+==Je ne pourrais pas venir== à notre soirée cinéma. ==Ma fille est malade==, je dois rester à la maison. Si tu veux, Kevin est disponible. Je peux lui donner ma place.
 Martine
 
 **Question 5.** Pourquoi est-ce que Martine envoie un message à Sophie ?
@@ -2472,7 +2472,7 @@ Camille,
 
 Je ne peux pas te retrouver au concert ce soir, désolé. Mes enfants sont malades et je dois rester avec eux.
 
-==Viens déjeuner à la maison dimanche==. Je pars bientôt en voyage. J’aimerais te voir avant mon départ.
+==Viens déjeuner à la maison== dimanche. Je pars bientôt en voyage. J’aimerais te voir avant mon départ.
 
 Bises,
 Driss
@@ -2610,7 +2610,7 @@ Pierre
 
 Mathilde,
 
-==Je t’attends devant l’entrée du stade== rue Victor Hugo. Fais vite, ==le match va commencer== !
+Je t’attends ==devant l’entrée du stade== rue Victor Hugo. Fais vite, ==le match va commencer== !
 
 Laura
 

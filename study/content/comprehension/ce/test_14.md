@@ -35,7 +35,7 @@ Read Q30 and Q35 as two parts of the same story. Why is it so hard to turn off a
 | 24 · Australia’s plan for marine life | *fixer des limites strictes à la pêche*, *afin de protéger*, *la création d’un réseau de parcs naturels*, *en contrepartie*, *restaient menacées* | What will Australia set up, and what will change there for fishing crews? Which way is the money expected to go? |
 | 23 · Mell leaves the stage | *enthousiasmé*, *s’est mise à hurler*, *afin de l’empêcher de partir* | A crowd shouting can sound angry. What did this one want the singer to do? |
 | 22 · From a memory to a picture | *coiffés d’un casque spécial*, *les participants doivent*, *se remémorer une histoire personnelle*, *sont analysées*, *des émotions de chacun* | What can only the person wearing the headset supply? Who or what processes the information afterwards? |
-| 21 · Visits across generations | *aux plus âgés*, *faire un brin de causette*, *tenir compagnie à ces personnes isolées*, *Rencontrer des jeunes* | Who comes by for a chat, and who has been left alone? Read the final question from the older person’s point of view. |
+| 21 · Visits across generations | *histoire de tenir compagnie à ces personnes isolées* | Read *histoire de* as *pour*. Why do the young people stop by for a chat? |
 | 20 · Dinner on a screen | *dégainent leur smartphone*, *peu importe qu’elle refroidisse*, *natures mortes*, *se resservir*, *en met plein la vue*, *écran plat* | Which pleasures does Bocuse describe that a picture can’t deliver? What seems to matter most online? |
 | 19 · An exhibition of sculpture | *s’est terminée hier*, *Pour la première fois*, *ont pu voir*, *une centaine d’œuvres*, *pendant 3 semaines* | Which expression answers a visitor who wants to go today? What exactly does the figure of one hundred count? |
 | 18 · What happens to a painted wall | *éphémère*, *destinés à disparaître*, *désormais*, *en garder une trace*, *la conservation*, *les protéger*, *une protection en plexiglas* | Why cut a piece out of a wall or cover it with a shield? What can still go wrong even after someone has taken precautions? |
@@ -66,7 +66,7 @@ Read Q30 and Q35 as two parts of the same story. Why is it so hard to turn off a
 
 La révolution numérique aura, selon le philosophe Michel Serres, des effets au moins aussi considérables qu’en leur temps l’invention de l’écriture, puis celle de l’imprimerie. Les notions de temps et d’espace en sont transformées et les façons d’accéder à la connaissance profondément modifiées.
 
-À cet égard, chaque grande rupture dans l’histoire de l’humanité conduit à ==priver l’homme de facultés== (« ==il perd== »), mais chaque révolution ==lui en apporte de nouvelles== (« ==il gagne== »). Pour chaque ==perte d’une part de mémoire et de capacité de traitement de l’information== liée à la diffusion des technologies numériques, ==l’homme gagne une possibilité nouvelle de mise en relation== (entre les individus et entre les savoirs) ainsi qu’==une faculté décuplée d’invention et de création==.
+À cet égard, chaque grande rupture dans l’histoire de l’humanité conduit à priver l’homme de facultés (« il perd »), mais chaque révolution lui en apporte de nouvelles (« il gagne »). Pour chaque ==perte d’une part de mémoire et de capacité de traitement de l’information== liée à la diffusion des technologies numériques, ==l’homme gagne une possibilité nouvelle de mise en relation== (entre les individus et entre les savoirs) ainsi qu’==une faculté décuplée d’invention et de création==.
 
 **Question 39.** Sur quoi Michel Serres attire-t-il l’attention ?
 
@@ -95,7 +95,7 @@ In this respect, every major break with the past in human history deprives us of
 
 **Answer: A**
 
-**A.** Follow the contrast between *il perd* and *il gagne*. People lose some ability to remember and process information but become better at making connections and inventing things. **What changes is the set of abilities the mind can draw on.** That’s what *aptitudes mentales* means.
+**A.** Serres contrasts a *perte* of memory and information-processing skills with what the mind *gagne*: new ways to make connections and a greater ability to invent. **Some mental abilities weaken while others grow stronger.**
 
 **B.** People can make new connections, but Serres never identifies them as scientists in different countries. There’s no comparison of national and international research.
 
@@ -138,7 +138,7 @@ In this respect, every major break with the past in human history deprives us of
 
 Sauf qu’entre le jeune pompier Roméo et l’infirmière Juliette victime de la cruauté de son compagnon, le chemin tracé par Agnès Ledig dans son roman Pars avec lui est plein de pudeur, riche de personnages ordinaires, mais surprenants, vrais, mais imprévisibles, dans une France provinciale qu’on décrit trop peu.
 
-==Il y a chez eux une envie de dire, d’avouer ce qui fut trop longtemps caché==. ==Ainsi l’histoire se fait-elle peu à peu libération et rédemption==. Avec un art direct et familier de conteuse, l’auteure offre à ses personnages un espoir, un bonheur encore possible.
+Il y a chez eux une envie de dire, d’avouer ce qui fut trop longtemps caché. ==Ainsi l’histoire se fait-elle peu à peu libération et rédemption==. Avec un art direct et familier de conteuse, l’auteure offre à ses personnages un espoir, un bonheur encore possible.
 
 **Question 38.** D’après la critique, quel est l’atout principal du roman d’Agnès Ledig ?
 
@@ -175,7 +175,7 @@ They long to speak out, to admit what’s been hidden for too long. Little by li
 
 **C.** The reviewer welcomes a glimpse of provincial France. That tells us where these people live, but the praise that follows is about how they change, not what distinguishes one region from another.
 
-**D.** At first the past weighs them down. They want to say what they’ve kept hidden, and **little by little a happier future seems possible**. The review calls this *libération*. The choice calls the same gradual release *l’émancipation des héros*.
+**D.** The reviewer calls the story a *libération*: the characters break free from the weight of their past. *Peu à peu* means “little by little.” **The characters gradually win their freedom as the story unfolds.** That’s what *l’émancipation des héros* describes.
 
 </details>
 
@@ -209,7 +209,7 @@ They long to speak out, to admit what’s been hidden for too long. Little by li
 
 Défenseur et détracteur de l’écriture inclusive, qui consiste à féminiser les mots en plaçant entre des points la terminaison du féminin, s’écharpent sur cet épineux sujet.
 
-Pour Éliane Viennot, il est important de défendre l’écriture inclusive qui, en remaniant l’orthographe, ==vise à combattre les stéréotypes sexistes==. ==Selon elle, la langue structure notre représentation du monde==. ==Apprendre aux plus jeunes que le masculin l’emporte sur le féminin ne peut guère contribuer à forger des consciences égalitaristes==. Elle rappelle de surcroît que la langue française a longtemps été plus égalitaire qu’elle ne l’est aujourd’hui : il y a eu une masculinisation délibérée du langage à partir du XVIIe siècle. Ceux qui se piquaient alors de définir le bon usage en ont profité pour renforcer l’ordre masculin.
+Pour Éliane Viennot, il est important de défendre l’écriture inclusive qui, en remaniant l’orthographe, ==vise à combattre les stéréotypes sexistes==. Selon elle, ==la langue structure notre représentation du monde==. Apprendre aux plus jeunes que le masculin l’emporte sur le féminin ne peut guère contribuer à forger des consciences égalitaristes. Elle rappelle de surcroît que la langue française a longtemps été plus égalitaire qu’elle ne l’est aujourd’hui : il y a eu une masculinisation délibérée du langage à partir du XVIIe siècle. Ceux qui se piquaient alors de définir le bon usage en ont profité pour renforcer l’ordre masculin.
 
 **Question 37.** Que pense Éliane Viennot de l’écriture inclusive ?
 
@@ -238,7 +238,7 @@ Supporters and opponents of inclusive writing, which involves making words femin
 
 **Answer: A**
 
-**A.** Viennot says *la langue structure notre représentation du monde*: language shapes how we see the world. If grammar teaches children that the masculine always takes priority, changing that rule could help **change attitudes towards women and men**.
+**A.** *La langue structure notre représentation du monde* means language shapes how we see the world. Viennot thinks inclusive writing can *combattre les stéréotypes sexistes*, or challenge sexist stereotypes. **Changing how people write can therefore change how they think about gender.**
 
 **B.** She says French used to be more egalitarian. She doesn’t say these dots were used then, but she doesn’t present a more equal treatment of the genders as unprecedented either.
 
@@ -278,9 +278,9 @@ Supporters and opponents of inclusive writing, which involves making words femin
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Il est rare que les journalistes de notre mensuel ou moi-même rentrions de reportage en renonçant à rédiger un article. La plupart du temps, les découvertes que nous faisons sont comme de grands bols d’air : ==elles annihilent tout défaitisme, font disparaître la fatalité ambiante et ouvrent de nouveaux horizons==.
+Il est rare que les journalistes de notre mensuel ou moi-même rentrions de reportage en renonçant à rédiger un article. La plupart du temps, les découvertes que nous faisons sont comme de grands bols d’air : ==elles annihilent tout défaitisme==, font disparaître la fatalité ambiante et ouvrent de nouveaux horizons.
 
-Nous rencontrons des hommes et des femmes qui nous expliquent ==leurs envies, leurs rêves, leur utopie==, et comment ils s’y prennent pour, à leur échelle, ==faire évoluer le monde==. C’est simple, c’est lent, c’est « proprement humain ». Il est tellement jouissif de pouvoir se dire que ==nous allons pouvoir partager tous ces « petits riens » avec nos abonnés== !
+Nous rencontrons des hommes et des femmes qui nous expliquent leurs envies, leurs rêves, leur utopie, et comment ils s’y prennent pour, à leur échelle, faire évoluer le monde. C’est simple, c’est lent, c’est « proprement humain ». Il est tellement jouissif de pouvoir se dire que nous allons pouvoir partager tous ces « petits riens » avec nos abonnés !
 
 **Question 36.** Quel est le parti pris de ces journalistes ?
 
@@ -311,7 +311,7 @@ We meet men and women who tell us about their hopes, their dreams, their vision 
 
 **A.** They go out reporting, but there’s no race to be first. What interests them is how people make changes that can be very slow.
 
-**B.** The reports *annihilent tout défaitisme*, dispel the feeling that nothing can be done. Seeing ordinary people improve the world in small ways makes the journalists eager to share those discoveries. **They want to tell stories that give readers hope.**
+**B.** *Elles annihilent tout défaitisme* means the stories the reporters find banish the feeling that nothing can be done. They feature people who are changing things for the better. **The journalists choose hopeful stories to share with their readers.**
 
 **C.** The *petits riens* are small efforts that might easily go unnoticed. *Jouissif* describes the pleasure of sharing them. It doesn’t mean the efforts are funny.
 
@@ -348,9 +348,9 @@ We meet men and women who tell us about their hopes, their dreams, their vision 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Il faut se rendre à l’évidence : le « jour » n’est plus l’unité de temps d’un journal. ==Un quotidien papier== ne peut pas rivaliser avec la vitesse à laquelle les sites, les blogs, les réseaux sociaux, les journaux en ligne, les radios et télés, les « news » des grands serveurs diffusent les nouvelles du jour.
+Il faut se rendre à l’évidence : le « jour » n’est plus l’unité de temps d’un journal. Un quotidien papier ne peut pas rivaliser avec la vitesse à laquelle les sites, les blogs, les réseaux sociaux, les journaux en ligne, les radios et télés, les « news » des grands serveurs diffusent les nouvelles du jour.
 
-Aussi, ==au moment où il est en kiosques, se condamne-t-il à apparaître comme « le journal de la veille »==, perdant progressivement ses lecteurs qui, bombardés de scoops tous azimuts, ==sont déçus de n’y trouver que ce qu’ils savent déjà==.
+Aussi, ==au moment où il est en kiosques, se condamne-t-il à apparaître comme « le journal de la veille »==, perdant progressivement ses lecteurs qui, bombardés de scoops tous azimuts, sont déçus de n’y trouver que ce qu’ils savent déjà.
 
 **Question 35.** Quelle est la position de l’auteur de l’article ?
 
@@ -420,7 +420,7 @@ So by the time it reaches the newsstands, it’s doomed to look like “yesterda
 
 De plus en plus de scientifiques s’intéressent au fonctionnement du cerveau des tout-petits. En effet, comprendre le développement normal du cerveau permettra d’aider les bébés touchés par des troubles. Au-delà, ==l’ambition est de découvrir les racines de l’intelligence humaine== : pourquoi l’homme, à la différence des autres espèces animales, peut parler, compter et même envoyer des fusées dans l’espace.
 
-Pendant longtemps, ==ces capacités uniques ont été attribuées à la taille de notre encéphale==. ==Une idée finalement battue en brèche== : le cerveau du bébé est bien moins gros que le nôtre ou que celui de nombreux animaux. Et pourtant, les tout-petits apprennent beaucoup de choses, bien plus vite et bien plus facilement que n’importe quel animal ou même que les adultes.
+Pendant longtemps, ces capacités uniques ont été attribuées à la taille de notre encéphale. Une idée finalement battue en brèche : le cerveau du bébé est bien moins gros que le nôtre ou que celui de nombreux animaux. Et pourtant, les tout-petits apprennent beaucoup de choses, bien plus vite et bien plus facilement que n’importe quel animal ou même que les adultes.
 
 **Question 34.** Qu’apprend-on sur le cerveau humain ?
 
@@ -455,7 +455,7 @@ For a long time, these unique abilities were attributed to the size of our brain
 
 **C.** The baby’s brain is described as small. To show that its growth had slowed, we’d need to know how quickly it grew at two different stages. No such comparison appears.
 
-**D.** *L’ambition est de découvrir* means the scientists are still looking for an explanation. Babies have smaller brains yet learn faster, which undermines the old theory about size. **We know what babies can do, but not exactly how their brains do it.**
+**D.** *L’ambition est de découvrir* means the researchers’ goal is to find out what makes human intelligence possible. They’re still looking because brain size alone can’t explain how quickly babies learn. **An important part of how the brain works remains a mystery.**
 
 </details>
 
@@ -488,9 +488,9 @@ For a long time, these unique abilities were attributed to the size of our brain
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le désintérêt pour la lecture chez un grand nombre d’enfants peut être expliqué par plusieurs facteurs. Tout d’abord, beaucoup d’enfants abandonnent la lecture lorsqu’ils réalisent que d’autres élèves sont plus avancés qu’eux. De plus, ==lorsqu’on demande à l’enfant non seulement de lire, mais aussi de comprendre, il peut perdre son intérêt==. ==En général, l’absence de compréhension est associée à un manque de plaisir==.
+Le désintérêt pour la lecture chez un grand nombre d’enfants peut être expliqué par plusieurs facteurs. Tout d’abord, beaucoup d’enfants abandonnent la lecture lorsqu’ils réalisent que d’autres élèves sont plus avancés qu’eux. De plus, lorsqu’on demande à l’enfant non seulement de lire, mais aussi de comprendre, il peut perdre son intérêt. ==En général, l’absence de compréhension est associée à un manque de plaisir==.
 
-Selon certains psychologues, ==les enfants ont du mal à comprendre== parce qu’ils ont des lacunes en culture générale. Cependant, la culture générale s’acquiert justement en lisant. Cela crée un cercle vicieux difficile à briser.
+Selon certains psychologues, les enfants ont du mal à comprendre parce qu’ils ont des lacunes en culture générale. Cependant, la culture générale s’acquiert justement en lisant. Cela crée un cercle vicieux difficile à briser.
 
 Pour sortir de ce cercle vicieux, les psychologues recommandent de mettre à la disposition des enfants des livres adaptés à leur niveau de compréhension et à leurs centres d’intérêt. De plus, il est important de proposer des méthodes d’enseignement de la lecture qui encouragent l’interaction entre les élèves et qui renforcent la confiance en soi. Enfin, il est important que les parents et les enseignants encouragent la lecture chez les enfants en leur offrant des livres adaptés à leur âge et à leur niveau de compréhension.
 
@@ -564,7 +564,7 @@ To break out of this vicious circle, psychologists recommend making books availa
 
 Dans le monde de l’entreprise, les jeunes et les seniors éprouvent des sentiments analogues d’éviction et de dévalorisation.
 
-Pourtant, ==des actions de mentorat, menées par des seniors pour guider les jeunes== sur le marché du travail ou lors de la création de leur entreprise, existent depuis de nombreuses années. Plus étonnant, est apparu récemment le mentorat renversé, où ==les jeunes habitués aux outils numériques initient les seniors à leur usage==. ==Les seniors y gagnent de nouvelles compétences, et les jeunes élargissent leur réseau==.
+Pourtant, des actions de mentorat, menées par des seniors pour guider les jeunes sur le marché du travail ou lors de la création de leur entreprise, existent depuis de nombreuses années. Plus étonnant, est apparu récemment le mentorat renversé, où les jeunes habitués aux outils numériques initient les seniors à leur usage. Les seniors y gagnent de nouvelles compétences, et les jeunes élargissent leur réseau.
 
 En période de crise, cette coopération peut constituer un moyen de désamorcer les tensions sociales. Favoriser les échanges intergénérationnels, c’est contribuer à établir ==des relations où chacun prend conscience qu’il peut apporter quelque chose à l’autre==.
 
@@ -601,7 +601,7 @@ In times of crisis, this cooperation can help defuse social tensions. Encouragin
 
 **B.** Both age groups can feel undervalued at work. The specific benefit named for older workers is learning new skills, not finding company to relieve loneliness.
 
-**C.** In one direction, older colleagues guide younger ones at work. In the other, younger colleagues teach digital skills. *Les seniors y gagnent de nouvelles compétences, et les jeunes élargissent leur réseau*: one group gains skills and the other makes contacts. **Both give and both benefit.** That’s *la réciprocité*.
+**C.** *Chacun* means each person, and *apporter quelque chose à l’autre* means having something to offer the other person. Older colleagues share work experience and younger colleagues teach digital skills. **Each group both gives and receives help.** That’s what *réciprocité* means.
 
 **D.** The article compares two generations working together now. It says nothing about how long people live or how employers might adapt to a longer lifespan.
 
@@ -635,7 +635,7 @@ In times of crisis, this cooperation can help defuse social tensions. Encouragin
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Quarante terrains de football. C’est la superficie que les forêts perdent chaque minute à travers le monde. ==La destruction de la forêt tropicale provoque chaque année plus de rejet dans l’atmosphère que l’ensemble du secteur des transports==.
+Quarante terrains de football. C’est la superficie que les forêts perdent chaque minute à travers le monde. La destruction de la forêt tropicale ==provoque chaque année plus de rejet dans l’atmosphère== que l’ensemble du secteur des transports.
 
 L’imaginaire collectif rendrait volontiers le commerce du bois principal responsable de la déforestation, alors qu’il n’en est rien. L’acteur majeur de ce phénomène est l’agriculture, responsable à 80 % des déboisements dans les zones tropicales. Le marché illégal du bois a aussi sa part de responsabilité. Il est un facteur déclenchant, et s’alimente des autres activités.
 
@@ -709,11 +709,11 @@ Some 1.6 billion people depend directly on forests, yet they also contribute to 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Les chaînes d’information en continu nous montrent la vie en temps réel, comme si nous y étions==. Les informations y sont plus vraies que nature, elles palpitent et nous prennent aux tripes, analyse le journaliste Hubert Huertas.
+Les chaînes d’information en continu nous montrent la vie en temps réel, comme si nous y étions. Les informations y sont plus vraies que nature, elles palpitent et nous prennent aux tripes, analyse le journaliste Hubert Huertas.
 
-==Avec le direct, nous pouvons imaginer qu’il peut toujours se passer quelque chose==. C’est plus fort que le différé et plus fort que la fiction : nous sommes dans le concret, en contact avec le monde, et cela devient addictif, ajoute Virginie Spies, spécialiste des médias.
+Avec le direct, nous pouvons imaginer qu’il peut toujours se passer quelque chose. C’est plus fort que le différé et plus fort que la fiction : nous sommes dans le concret, en contact avec le monde, et cela devient addictif, ajoute Virginie Spies, spécialiste des médias.
 
-À cela s’ajoute une impression d’insécurité. ==Le direct présente dans ces moments un côté hypnotique et tient le téléspectateur en haleine==.
+À cela s’ajoute une impression d’insécurité. ==Le direct présente dans ces moments un côté hypnotique== et tient le téléspectateur en haleine.
 
 **Question 30.** Qu’explique cet article à propos des chaînes d’informations en continu ?
 
@@ -744,7 +744,7 @@ On top of that comes a feeling of insecurity. At moments like these, live covera
 
 **Answer: A**
 
-**A.** *En temps réel* means you’re watching events as they happen. Because something could happen at any moment, you don’t want to look away. **It’s the immediacy of live coverage that keeps viewers watching.**
+**A.** *Le direct* means live coverage. The writer calls it *hypnotique* because something could happen at any moment and viewers don’t want to miss it. **Watching events as they happen keeps people glued to the screen.**
 
 **B.** Good judgement would help viewers assess the news, but neither commentator discusses how to check a report. They describe how watching it feels.
 
@@ -785,7 +785,7 @@ On top of that comes a feeling of insecurity. At moments like these, live covera
 
 Vincent Van Gogh (1853-1890), un fou génial et sans le sou, s’est coupé l’oreille ; il n’a pas été reconnu de son vivant. Voilà à peu près l’image qu’on se fait du célèbre peintre néerlandais, du moins à en croire les livres, les films et les anecdotes dont il est le héros. Un mythe difficile à effacer s’est construit autour du peintre à partir d’une histoire romancée.
 
-==Or une étude approfondie de l’ensemble de la correspondance de Vincent Van Gogh – échangée essentiellement avec son frère Théo, mais aussi avec Gauguin – donne une impression beaucoup plus nuancée==. Van Gogh n’était pas si pauvre, il n’était pas si fou et il a bénéficié d’une certaine notoriété de son vivant, même si ce n’était pas auprès du grand public. Forte personnalité, dans ses lettres il savait raconter merveilleusement et de façon captivante ce qui l’occupait et pourquoi il peignait un sujet de telle ou telle manière.
+Or ==une étude approfondie de l’ensemble de la correspondance de Vincent Van Gogh== – échangée essentiellement avec son frère Théo, mais aussi avec Gauguin – ==donne une impression beaucoup plus nuancée==. Van Gogh n’était pas si pauvre, il n’était pas si fou et il a bénéficié d’une certaine notoriété de son vivant, même si ce n’était pas auprès du grand public. Forte personnalité, dans ses lettres il savait raconter merveilleusement et de façon captivante ce qui l’occupait et pourquoi il peignait un sujet de telle ou telle manière.
 
 **Question 29.** Qu’explique ce texte sur Vincent Van Gogh ?
 
@@ -853,7 +853,7 @@ Yet a close study of all Vincent Van Gogh’s correspondence, mainly with his br
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Elle écrivait récemment sa dernière chronique, lancée comme un appel à la résistance. « Je m’en vais et je pense que vous devriez me rejoindre… » La journaliste Kelly H. annonçait trois choses : qu’elle démissionnait après une longue carrière dans un prestigieux quotidien, ==qu’elle devenait professeure de mathématiques et qu’elle créait une fondation pour encourager d’anciens entrepreneurs à devenir enseignants==. « Vous avez eu une carrière à succès. ==Maintenant, faites quelque chose de plus important ! Enseignez== ! »
+Elle écrivait récemment sa dernière chronique, lancée comme un appel à la résistance. « Je m’en vais et je pense que vous devriez me rejoindre… » La journaliste Kelly H. annonçait trois choses : qu’elle démissionnait après une longue carrière dans un prestigieux quotidien, qu’==elle devenait professeure de mathématiques== et qu’elle créait une fondation pour encourager d’anciens entrepreneurs à devenir enseignants. « Vous avez eu une carrière à succès. Maintenant, faites quelque chose de plus important ! Enseignez ! »
 
 En tant que journaliste, elle avait effectué des enquêtes sur la vie des cadres supérieurs en ridiculisant le plus souvent l’engouement pour les concepts managériaux en vogue et en soulignant les crises existentielles des cadres.
 
@@ -890,7 +890,7 @@ As a journalist, she had investigated the lives of senior executives, usually po
 
 **C.** The successful career is something her readers have already had. *Maintenant* introduces what she wants them to do next, after that success.
 
-**D.** She’s going to teach maths and wants former entrepreneurs to become teachers too. **The one thing both projects have in common is passing on what you know.** Her direct appeal, *Enseignez !*, puts it in a single word.
+**D.** *Elle devenait professeure de mathématiques* means Kelly was becoming a maths teacher. Instead of reporting on other people’s work, she’ll now help students learn. **Passing on what she knows is her new priority.**
 
 </details>
 
@@ -925,7 +925,7 @@ As a journalist, she had investigated the lives of senior executives, usually po
 
 En écrivant à la main, chacun trouve sa manière de tracer son rythme et choisit son moment et ses mots. Le monde de la communication par textos, lui, est celui d’une communication homogène.
 
-==Avec la numérisation des échanges, on ne connaît plus l’attente== d’une lettre ou d’une carte postale. Rendez-vous avec un ami : un SMS pour prévenir qu’on arrive dans cinq minutes, un autre dès qu’on est arrivé, un autre si on est en retard. ==Bienvenue dans un monde sans attente==, où tous les vides doivent être comblés.
+Avec la numérisation des échanges, ==on ne connaît plus l’attente== d’une lettre ou d’une carte postale. Rendez-vous avec un ami : un SMS pour prévenir qu’on arrive dans cinq minutes, un autre dès qu’on est arrivé, un autre si on est en retard. Bienvenue dans un monde sans attente, où tous les vides doivent être comblés.
 
 **Question 27.** Qu’apprend-on sur la communication numérique ?
 
@@ -956,7 +956,7 @@ Now that we communicate digitally, we no longer know what it’s like to wait fo
 
 **A.** *Homogène* suggests people communicate in similar ways. That doesn’t tell us they use fewer words or that their everyday vocabulary has become poorer.
 
-**B.** People used to wait for a letter. Now they send one text to say they’re five minutes away and another as soon as they arrive. *Tous les vides doivent être comblés* means every gap has to be filled. **Digital messages change how much waiting or silence feels normal.**
+**B.** *On ne connaît plus l’attente* means we’re no longer used to waiting. People once waited for a letter. Now they text even when they’re only five minutes away. **Instant messages change how much waiting feels normal.**
 
 **C.** Look at what follows *on ne connaît plus*: it’s *l’attente*, the experience of waiting. The writer doesn’t say letters are no longer sent or the postal service has ended.
 
@@ -995,7 +995,7 @@ Now that we communicate digitally, we no longer know what it’s like to wait fo
 
 La rétrospective Mali Twist montre comment, par sa diversité et son éclat, l’œuvre de Malick Sidibé s’inscrit dans le champ contemporain de la photographie. Tour à tour reporter et portraitiste, Malick Sidibé a construit, depuis l’ouverture de son studio à Bamako en 1962, un ensemble photographique en noir et blanc exceptionnel.
 
-Mali Twist révèle son regard attentif et son talent pour ==mettre en lumière le meilleur de chacun, sa singularité==. Malick Sidibé a fait de la photographie un art de l’échange. S’il a eu ==pour règle d’or d’embellir ses modèles==, il témoigne aussi de la joie de vivre de la jeunesse bamakoise, peu après l’indépendance du Mali.
+Mali Twist révèle son regard attentif et son talent pour ==mettre en lumière le meilleur de chacun==, sa singularité. Malick Sidibé a fait de la photographie un art de l’échange. S’il a eu pour règle d’or d’embellir ses modèles, il témoigne aussi de la joie de vivre de la jeunesse bamakoise, peu après l’indépendance du Mali.
 
 Entre visages anonymes et corps en mouvement, poseurs élégants et flâneurs, Mali Twist offre plus de 250 photographies.
 
@@ -1067,7 +1067,7 @@ From anonymous faces and bodies in motion to elegantly posed figures and people 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Comment recruter la bonne personne, baby-sitter ou collaborateur ? Si le bouche-à-oreille ou les tests constituent des méthodes largement répandues, difficile pour autant d’être sûr à 100 % que la personne choisie soit vraiment la bonne. C’est pourquoi, pour une somme modique, une entreprise californienne, ==Predictim, promet une analyse complète de la personnalité des candidats via les réseaux sociaux== : ==grâce à un algorithme, toutes leurs publications sont étudiées en seulement quelques secondes==.
+Comment recruter la bonne personne, baby-sitter ou collaborateur ? Si le bouche-à-oreille ou les tests constituent des méthodes largement répandues, difficile pour autant d’être sûr à 100 % que la personne choisie soit vraiment la bonne. C’est pourquoi, pour une somme modique, une entreprise californienne, Predictim, ==promet une analyse complète de la personnalité des candidats== via les réseaux sociaux : grâce à un algorithme, toutes leurs publications sont étudiées en seulement quelques secondes.
 
 Cependant, l’usage de l’intelligence artificielle pour la sélection de candidats a rapidement montré ses limites. L’entreprise Amazon, par exemple, a dû renoncer à son logiciel de recrutement, car celui-ci avait tendance à privilégier les hommes.
 
@@ -1137,7 +1137,7 @@ However, the use of artificial intelligence to select candidates soon showed its
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Fixer des limites strictes à la pêche, c’est l’action que va mener l’Australie afin de protéger la vie aquatique==.
+==Fixer des limites strictes à la pêche==, c’est l’action que va mener l’Australie afin de protéger la vie aquatique.
 
 « Il est temps que la planète franchisse une nouvelle étape dans la protection des océans », a déclaré le ministre australien de l’Environnement.
 
@@ -1212,7 +1212,7 @@ The Australian environmental protection foundation called the announcement “hi
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Hier soir, lors du dernier concert du festival de jazz organisé par la ville de Nancy, une chanteuse lorraine, ==Mell, a enthousiasmé le public== lors de la première partie. À tel point que le groupe prévu ensuite a dû décaler son horaire. En effet, lorsque la chanteuse a quitté la scène, ==la salle, noire de monde, s’est mise à hurler afin de l’empêcher de partir==.
+Hier soir, lors du dernier concert du festival de jazz organisé par la ville de Nancy, une chanteuse lorraine, Mell, a enthousiasmé le public lors de la première partie. À tel point que le groupe prévu ensuite a dû décaler son horaire. En effet, lorsque la chanteuse a quitté la scène, la salle, noire de monde, ==s’est mise à hurler afin de l’empêcher de partir==.
 
 **Question 23.** Comment le public a-t-il réagi lors du concert de Mell ?
 
@@ -1271,7 +1271,7 @@ Last night, at the final concert of the jazz festival organized by the city of N
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : coiffés d’un casque spécial, ==les participants doivent se remémorer une histoire personnelle== durant trente à soixante secondes.
+En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : coiffés d’un casque spécial, les participants ==doivent se remémorer une histoire personnelle== durant trente à soixante secondes.
 
 Des données ressortent alors sous forme d’algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur.
 
@@ -1341,7 +1341,7 @@ In this way, virtual paintings are created from each person’s emotions. And si
 <summary>Document et question</summary>
 
 SOCIÉTÉ
-Plus que jamais peut-être, ==des lycéens, étudiants, jeunes travailleurs sont nombreux à consacrer une partie de leur activité, souvent bénévolement, aux plus âgés==. Tout au long de la semaine, ==ils passent faire un brin de causette, histoire de tenir compagnie à ces personnes isolées==, délaissées par leur famille. Rencontrer des jeunes n’est-il pas le plus sûr moyen de conserver un semblant de la vie sociale ?
+Plus que jamais peut-être, des lycéens, étudiants, jeunes travailleurs sont nombreux à consacrer une partie de leur activité, souvent bénévolement, aux plus âgés. Tout au long de la semaine, ils passent faire un brin de causette, ==histoire de tenir compagnie à ces personnes isolées==, délaissées par leur famille. Rencontrer des jeunes n’est-il pas le plus sûr moyen de conserver un semblant de la vie sociale ?
 
 **Question 21.** Pourquoi certains jeunes consacrent-ils du temps aux personnes âgées ?
 
@@ -1369,7 +1369,7 @@ Perhaps more than ever, many high-school students, university students and young
 
 **Answer: A**
 
-**A.** Follow the people in the sentence: the young visitors stop by for a chat; *ces personnes isolées* refers to the older people they visit. By keeping older people company, the young visitors **build a bond between two generations**.
+**A.** *Histoire de* means “in order to.” It tells us why the young people stop by for a chat: *tenir compagnie à ces personnes isolées*, to keep isolated older people company. **Those regular chats build a bond between the young visitors and the older people.** That’s the *lien entre générations*.
 
 **B.** Some visitors are pupils or students, but others are young workers. Their shared activity is *tenir compagnie*: **keeping older people company**, not completing a study programme.
 
@@ -1403,9 +1403,9 @@ Perhaps more than ever, many high-school students, university students and young
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-À l’ère des réseaux sociaux, ==il n’y a pas une table où les convives ne dégainent leur smartphone pour « poster » immédiatement leur assiette==. ==Peu importe qu’elle refroidisse, que ce soit bon ou pas==. Sur la toile, la cuisine est devenue l’univers le plus plébiscité avec le voyage.
+À l’ère des réseaux sociaux, il n’y a pas une table où les convives ne dégainent ==leur smartphone pour « poster » immédiatement leur assiette==. ==Peu importe qu’elle refroidisse, que ce soit bon ou pas==. Sur la toile, la cuisine est devenue l’univers le plus plébiscité avec le voyage.
 
-Et même si la vue des mets est un avant-goût du plaisir, réduire la cuisine à une galerie de natures mortes, aussi belles soient-elles, n’est pas sans interroger. « Pour moi, la bonne cuisine, c’est quand on soulève le couvercle, que ça fume, que ça sent bon et qu’on peut se resservir », disait le grand cuisinier Paul Bocuse. ==Pour les réseaux sociaux, c’est un plat qui en met plein la vue et qu’on vous sert sur écran plat==.
+Et même si la vue des mets est un avant-goût du plaisir, réduire la cuisine à une galerie de natures mortes, aussi belles soient-elles, n’est pas sans interroger. « Pour moi, la bonne cuisine, c’est quand on soulève le couvercle, que ça fume, que ça sent bon et qu’on peut se resservir », disait le grand cuisinier Paul Bocuse. Pour les réseaux sociaux, c’est un plat qui en met plein la vue et qu’on vous sert sur écran plat.
 
 **Question 20.** Qu’apprend-on dans cet article ?
 
@@ -1470,7 +1470,7 @@ And even if the sight of food gives us a foretaste of the pleasure to come, redu
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==L’exposition des sculptures de César s’est terminée hier==. Pour la première fois, les visiteurs ont pu voir une centaine d’œuvres de l’artiste, exposées pendant 3 semaines dans un large espace, au dernier étage du Centre Pompidou.
+==L’exposition== des sculptures de César ==s’est terminée hier==. Pour la première fois, les visiteurs ont pu voir une centaine d’œuvres de l’artiste, exposées pendant 3 semaines dans un large espace, au dernier étage du Centre Pompidou.
 
 **Question 19.** Qu’apprend-on dans cet article ?
 
@@ -1530,9 +1530,9 @@ The exhibition of César’s sculptures ended yesterday. For the first time, vis
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Lors des premiers pas de l’art urbain (connu aussi sous le nom de street art), il y a plus de cinquante ans, personne ne portait vraiment intérêt à cette expression artistique éphémère. Les tags étaient destinés à disparaître, mais avec le temps, cela a changé : ==désormais on va jusqu’à découper les murs pour les vendre aux enchères et en garder une trace==, car la conservation des œuvres d’art urbain dans l’espace public pose de sérieux défis.
+Lors des premiers pas de l’art urbain (connu aussi sous le nom de street art), il y a plus de cinquante ans, personne ne portait vraiment intérêt à cette expression artistique éphémère. Les tags étaient destinés à disparaître, mais avec le temps, cela a changé : désormais on va jusqu’à découper les murs pour les vendre aux enchères et en garder une trace, car la conservation des œuvres d’art urbain dans l’espace public pose de sérieux défis.
 
-==Il faut les protéger des agressions du temps, de la température, des dégradations humaines==. On peut mettre une protection en plexiglas, mais un jour le mur finira aussi peut-être par tomber.
+==Il faut les protéger des agressions du temps==, de la température, des dégradations humaines. On peut mettre une protection en plexiglas, mais un jour le mur finira aussi peut-être par tomber.
 
 **Question 18.** Qu’explique l’auteur à propos des œuvres d’art urbain ?
 
@@ -1567,7 +1567,7 @@ The works need protection from the ravages of time, temperature and damage cause
 
 **C.** Interest in the work has changed. The passage never names the artists or describes their reputations.
 
-**D.** Tags used to be left to disappear. Now people try to *en garder une trace* and shield the works from damage. **The aim is to make the art last.** The wall might still collapse, so *on veut* matters: it’s an intention, not a guarantee.
+**D.** *Les protéger des agressions du temps* means protecting the works from damage over time. **People want the art to last.** That’s an intention, not a guarantee that the wall will survive.
 
 </details>
 
@@ -1597,7 +1597,7 @@ The works need protection from the ravages of time, temperature and damage cause
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Dans les quartiers populaires de Kinshasa, ==il crée des tableaux en relief à partir des déchets trouvés dans la ville==.
+Dans les quartiers populaires de Kinshasa, ==il crée des tableaux en relief à partir des déchets== trouvés dans la ville.
 
 Certains le prennent pour un fou, d’autres pour un génie. Yeux perçants, mains agiles, jambes déformées par la polio, Emmanuel Botalatala est appelé le « ministre des poubelles ». Ce poste n’est pas officiel, c’est son nom d’artiste.
 
@@ -1670,7 +1670,7 @@ The documentary about him shows the role an artist and his vision can play in a 
 
 Cher client,
 
-Votre achat en ligne est validé. ==Vous pourrez aller dans un bureau de poste chercher votre commande== dans deux à trois jours. N’oubliez pas votre carte d’identité et votre reçu.
+Votre achat en ligne est validé. Vous pourrez aller ==dans un bureau de poste chercher votre commande== dans deux à trois jours. N’oubliez pas votre carte d’identité et votre reçu.
 
 Merci d’avoir choisi notre site.
 Le service client.
@@ -1743,7 +1743,7 @@ Customer service
 
 Une page se tourne ou plutôt ne se tournera plus pour les députés. ==Des tablettes numériques remplacent désormais les épaisses liasses de papier==.
 
-Depuis leur arrivée en juin, beaucoup de nouveaux députés ==se sont émus de la quantité de papier utilisée== pendant l’examen des textes, avec des ==amendements systématiquement imprimés==. Avec environ ==52000 paquets utilisés chaque année==, l’Assemblée est gourmande en feuilles, même si ce chiffre a déjà énormément diminué depuis 5 ans avec la dématérialisation de certains travaux.
+Depuis leur arrivée en juin, beaucoup de nouveaux députés ==se sont émus de la quantité de papier utilisée== pendant l’examen des textes, avec des amendements systématiquement imprimés. Avec environ 52000 paquets utilisés chaque année, l’Assemblée est gourmande en feuilles, même si ce chiffre a déjà énormément diminué depuis 5 ans avec la dématérialisation de certains travaux.
 
 **Question 15.** Pourquoi les députés utilisent-ils des tablettes numériques ?
 
@@ -1778,7 +1778,7 @@ Since arriving in June, many new members have been dismayed at the amount of pap
 
 **C.** The amendments appear because every one is printed. We’re never told that members take too long to read them.
 
-**D.** The amendments were *systématiquement imprimés*: every one was printed. Reading them on tablets replaces those stacks of printouts. **The change saves paper.**
+**D.** *Les épaisses liasses de papier* are thick stacks of printouts. The MPs were concerned about how much paper they used. **Reading the documents on tablets instead reduces the amount they need to print.**
 
 </details>
 
@@ -1808,7 +1808,7 @@ Since arriving in June, many new members have been dismayed at the amount of pap
 
 La foire internationale de Nantes va fermer ses portes dimanche. L’occasion de ne rien manquer de ce rendez-vous populaire. La foire, c’est une ambiance à part, où se mélangent trois grands univers : maison, loisirs et gastronomie.
 
-==Cette année, la foire emmène le visiteur au pays du soleil levant, avec une très belle expo consacrée aux traditions japonaises et aussi de nombreuses animations en lien avec ce pays d’Asie==.
+Cette année, la foire emmène le visiteur au pays du soleil levant, avec une très belle ==expo consacrée aux traditions japonaises== et aussi de nombreuses animations en lien avec ce pays d’Asie.
 
 **Question 14.** Quelle information ce texte donne-t-il sur la foire de Nantes ?
 
@@ -1873,9 +1873,9 @@ This year the fair takes visitors to the Land of the Rising Sun, with a beautifu
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Clément et Pierre vont participer au tour automobile 4L Trophy au Maroc. Ils vont apporter 40 kg de matériel et 10 kg de nourriture à une école.
+Clément et Pierre vont ==participer au tour automobile 4L Trophy== au Maroc. Ils vont apporter 40 kg de matériel et 10 kg de nourriture à une école.
 
-==Les deux amis recherchent des solutions pour payer leur voyage==. Vous voulez les aider ?
+Les deux amis ==recherchent des solutions pour payer leur voyage==. Vous voulez les aider ?
 c&p@4Ltrophy.fr
 
 **Question 13.** De quoi Clément et Pierre ont-ils besoin ?
@@ -1943,7 +1943,7 @@ c&p@4Ltrophy.fr
 
 Finis les souvenirs de voyages trop flous. Pour s’entrainer, direction Lyon pour le week-end. Sur place, une jeune agence spécialisée vous propose un stage pour ==découvrir la ville autrement==.
 
-L’objectif : ==sur une journée, travailler la photographie et découvrir en même temps avec un guide les monuments historiques de la ville==.
+L’objectif : sur une journée, travailler la photographie et découvrir en même temps avec un guide les monuments historiques de la ville.
 
 Vous profitez toute la journée des conseils d’un professionnel qui vous montre les endroits secrets de Lyon. Il vous explique comment utiliser la lumière naturelle.
 
@@ -2013,7 +2013,7 @@ All day long you’ll get tips from a professional who shows you Lyon’s hidden
 
 À Perpignan, le vélo est bien pratique. La « Maison de la bicyclette » encourage ce type de transport.
 
-Elle a ouvert ==un atelier où les personnes parlent de vélos== et peuvent les réparer gratuitement. Il y a aujourd’hui 800 personnes dans l’association.
+Elle a ouvert ==un atelier où les personnes parlent de vélos et peuvent les réparer== gratuitement. Il y a aujourd’hui 800 personnes dans l’association.
 
 **Question 11.** Pourquoi est-ce que les gens vont à la « maison de la bicyclette » ?
 
@@ -2042,7 +2042,7 @@ It has opened a workshop where people talk about bikes and can repair them free 
 
 **Answer: A**
 
-**A.** People *parlent de vélos* in a workshop where they can also repair them. **Swapping practical tips about bikes is the closest description of that conversation.** The article doesn’t quote any particular piece of advice.
+**A.** People *parlent de vélos* in a workshop where they can repair them. That setting suggests **sharing practical advice about bikes**, though the text says only that they talk about bikes.
 
 **B.** People meet **in a repair workshop to talk about bikes**. The notice announces no cycling outings; the word *échanger* alone cannot make this option fit.
 
@@ -2079,7 +2079,7 @@ It has opened a workshop where people talk about bikes and can repair them free 
 
 LE SAVIEZ-VOUS ?
 
-==Les Galeries Lafayette sont aujourd’hui le site le plus visité à Paris après le musée du Louvre== ! Vous pouvez y trouver des vêtements à la mode, des objets pour la maison ou encore des articles de cuisine.
+Les Galeries Lafayette sont aujourd’hui ==le site le plus visité à Paris après le musée du Louvre== ! Vous pouvez y trouver des vêtements à la mode, des objets pour la maison ou encore des articles de cuisine.
 
 **Question 10.** Qu’est-ce qu’on apprend sur ce grand magasin ?
 
@@ -2142,7 +2142,7 @@ Today, Galeries Lafayette is the most visited place in Paris after the Louvre Mu
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Le soin== d’origine naturelle « Nuit sommeil » est étudié pour ==les peaux fragiles==. ==Il corrige les signes de fatigue et réveille votre visage==. Votre peau est parfaite, même en plein hiver.
+Le soin d’origine naturelle « Nuit sommeil » est étudié pour ==les peaux fragiles==. ==Il corrige les signes de fatigue et réveille votre visage==. Votre peau est parfaite, même en plein hiver.
 
 **Question 9.** Qu’est-ce que « Nuit Sommeil » ?
 
@@ -2202,7 +2202,7 @@ The natural skincare product “Nuit sommeil” is designed for delicate skin. I
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Votre bibliothèque vous invite à venir écouter une sélection de CD à l’occasion du festival de musique « Le printemps du Jazz »== qui commence le mois prochain dans tout le département.
+Votre bibliothèque vous invite à ==venir écouter une sélection de CD à l’occasion du festival de musique== « Le printemps du Jazz » qui commence le mois prochain dans tout le département.
 
 **Question 8.** Que propose la bibliothèque ?
 
@@ -2266,9 +2266,9 @@ Your library invites you to come and listen to a selection of CDs to mark the �
 
 Chers locataires,
 
-La société « Ville propre » ==nous demande de faire plus attention quand on jette nos déchets==.
+La société « Ville propre » nous demande de faire plus attention quand on jette nos déchets.
 
-==Il faut séparer le plastique et le carton et les mettre dans les poubelles jaunes==. ==Vous pouvez jeter les autres déchets dans les poubelles grises==.
+==Il faut séparer le plastique et le carton et les mettre dans les poubelles jaunes==. Vous pouvez jeter les autres déchets dans les poubelles grises.
 
 Merci,
 Votre gardien.
@@ -2311,7 +2311,7 @@ Your caretaker
 
 **C.** The first line names *Ville propre* to explain where the request came from. The rest tells residents what to do, not what services the company offers.
 
-**D.** The caretaker asks residents to *faire plus attention* and then gives the rule: plastic and cardboard in yellow, other waste in grey. **It’s a reminder about sorting rubbish into the right bins.**
+**D.** *Il faut séparer le plastique et le carton* tells residents to sort their waste. The next words tell them where plastic and cardboard go: *dans les poubelles jaunes*, in the yellow bins. **The caretaker is reminding residents how to sort rubbish into the right bins.**
 
 </details>
 
@@ -2417,7 +2417,7 @@ Prière de ne pas toucher à la photocopieuse
 
 Le réparateur arrive demain à la première heure.
 
-==En attendant, donnez vos documents à ma secrétaire qui les photocopiera au bureau de la comptable==.
+En attendant, donnez vos documents à ==ma secrétaire qui les photocopiera== au bureau de la comptable.
 
 Merci
 Le directeur.
@@ -2559,10 +2559,10 @@ Hotel management
 
 Évangélisa
 
-==Choux==
-==Paris-Brest==
+Choux
+Paris-Brest
 ==Éclairs au café==
-==Tartes aux pommes==
+Tartes aux pommes
 
 Sur place ou emporter. Faites votre choix !
 
@@ -2602,7 +2602,7 @@ Eat in or take away. Take your pick!
 
 **B.** *Choux* can mean cabbages. Here it sits beside éclairs and tarts, so it refers to little pastries made from choux dough.
 
-**C.** *Éclairs au café* and *tartes aux pommes* give you two clear examples of **sweet baked goods**. The word that covers them both, along with the choux and Paris-Brest, is *pâtisseries*.
+**C.** The shop name is spelled differently in the question and the ad, but *éclairs au café* are coffee éclairs. **They’re pastries**, just like the apple tarts on the list.
 
 **D.** *Faites votre choix* could appear in any shop. The items you’re choosing between are things to eat, not things to wear.
 
@@ -2635,7 +2635,7 @@ Eat in or take away. Take your pick!
 
 « DRÔLE ET TRÈS BEAU ! »
 « ==DES ACTEURS MAGNIFIQUES== ! »
-« ==À VOIR ABSOLUMENT== ! »
+« À VOIR ABSOLUMENT ! »
 
 **Question 2.** De quoi parle la critique ?
 
@@ -2700,7 +2700,7 @@ Eat in or take away. Take your pick!
 
 Chers amis,
 
-Nous sommes heureux de vous annoncer l’arrivée d’un nouveau membre dans notre famille. ==Il se nomme Adnen et a vu le jour le 1er septembre au matin==.
+Nous sommes heureux de vous annoncer l’arrivée d’un nouveau membre dans notre famille. Il se nomme Adnen et ==a vu le jour== le 1er septembre au matin.
 
 Bien à vous,
 Alina et Paul

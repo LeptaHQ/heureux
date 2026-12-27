@@ -64,9 +64,9 @@ In Q28 and Q31, one small phrase changes the picture. Try leaving out *peu de* o
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le recul est considérable : ==les accidents de travail ont diminué de plus de 7 % cette année==. Cette chute est due en partie aux campagnes médicales menées auprès du public. Mais elle révèle aussi une situation économique, avec la baisse d’activité, notamment dans les secteurs industriels – bâtiment et travaux publics.
+Le recul est considérable : les accidents de travail ont diminué de plus de 7 % cette année. Cette chute est due en partie aux campagnes médicales menées auprès du public. Mais elle révèle aussi une situation économique, avec la baisse d’activité, notamment dans les secteurs industriels – bâtiment et travaux publics.
 
-==Mais si les accidents sont moins nombreux, les maladies professionnelles, elles, ne cessent de progresser, avec une hausse de 5 % en 2009.==
+==Mais si les accidents sont moins nombreux, les maladies professionnelles, elles, ne cessent de progresser==, avec une hausse de 5 % en 2009.
 
 Et les troubles des muscles et des os sont particulièrement concernés : leur fréquence a ainsi augmenté de plus de 7 % en un an. En cause, le stress, mais aussi les activités physiques à répétition.
 
@@ -137,7 +137,7 @@ Muscle and bone disorders are particularly affected: their frequency has risen b
 
 Peu à peu, les robots entrent dans notre vie de tous les jours, que ce soit sous la forme de jouets pour enfants, pour faire le ménage, pour tenir compagnie aux personnes souffrant d’isolement ou pour combattre certaines pathologies.
 
-Cette problématique a interpellé ==des scientifiques qui se sont interrogés sur la perception que nous avions des robots==. ==Peut-on s’y attacher et en faire des compagnons== ? Ou les considérons-nous comme de vulgaires objets ?
+Cette problématique a interpellé des scientifiques qui se sont interrogés sur la perception que nous avions des robots. Peut-on s’y attacher et en faire des compagnons ? Ou les considérons-nous comme de vulgaires objets ?
 
 ==Leur étude, plaçant robots puis humains en difficulté, montre que ces machines ne nous laissent pas insensibles==, mais l’émotion semble malgré tout plus intense lorsqu’un humain rencontre un obstacle.
 
@@ -208,7 +208,7 @@ Their study put first robots and then humans in difficult situations. It shows t
 
 Défenseur·e·s et détracteur·e·s de l’écriture inclusive, qui consiste à féminiser les mots en plaçant entre des points la terminaison du féminin, s’écharpent sur cet épineux sujet.
 
-Pour Éliane Viennot, il est important de défendre ==l’écriture inclusive qui, en remaniant l’orthographe, vise à combattre les stéréotypes sexistes==. Selon elle, ==la langue structure notre représentation du monde==. Apprendre aux plus jeunes que le masculin l’emporte sur le féminin ne peut guère contribuer à forger des consciences égalitaristes.
+Pour Éliane Viennot, il est important de défendre l’écriture inclusive qui, en remaniant l’orthographe, ==vise à combattre les stéréotypes sexistes==. Selon elle, ==la langue structure notre représentation du monde==. Apprendre aux plus jeunes que le masculin l’emporte sur le féminin ne peut guère contribuer à forger des consciences égalitaristes.
 
 Elle rappelle de surcroît que la langue française a longtemps été plus égalitaire qu’elle ne l’est aujourd’hui : il y a eu une masculinisation délibérée du langage à partir du XVIIe siècle. Ceux qui se piquaient alors de définir le bon usage en ont profité pour renforcer l’ordre masculin.
 
@@ -241,7 +241,7 @@ She also points out that for a long time French was more egalitarian than it is 
 
 **Answer: A**
 
-**A.** For Viennot, *la langue structure notre représentation du monde*. If language shapes how children think, challenging a rule that gives the masculine priority can also challenge sexist assumptions. **She sees inclusive writing as a way to change attitudes.**
+**A.** *La langue structure notre représentation du monde* means language shapes how we see the world. Viennot thinks inclusive writing can *combattre les stéréotypes sexistes*, or challenge sexist stereotypes. **Changing how people write can therefore change how they think about gender.**
 
 **B.** Viennot says French was once *plus égalitaire*. She presents greater equality as something the language has known before, not as a historical first.
 
@@ -276,9 +276,9 @@ She also points out that for a long time French was more egalitarian than it is 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Il est rare que les journalistes de notre mensuel ou moi-même rentrions de reportage en renonçant à rédiger un article. La plupart du temps, les découvertes que nous faisons sont comme de grands bols d’air : ==elles annihilent tout défaitisme, font disparaître la fatalité ambiante et ouvrent de nouveaux horizons==.
+Il est rare que les journalistes de notre mensuel ou moi-même rentrions de reportage en renonçant à rédiger un article. La plupart du temps, les découvertes que nous faisons sont comme de grands bols d’air : ==elles annihilent tout défaitisme==, font disparaître la fatalité ambiante et ouvrent de nouveaux horizons.
 
-Nous rencontrons des hommes et des femmes qui nous expliquent ==leurs envies, leurs rêves, leur utopie==, et comment ils s’y prennent pour, à leur échelle, ==faire évoluer le monde==. C’est simple, c’est lent, c’est « proprement humain ». Il est tellement jouissif de pouvoir se dire que ==nous allons pouvoir partager tous ces « petits riens » avec nos abonnés== !
+Nous rencontrons des hommes et des femmes qui nous expliquent leurs envies, leurs rêves, leur utopie, et comment ils s’y prennent pour, à leur échelle, faire évoluer le monde. C’est simple, c’est lent, c’est « proprement humain ». Il est tellement jouissif de pouvoir se dire que nous allons pouvoir partager tous ces « petits riens » avec nos abonnés !
 
 **Question 36.** Quel est le parti pris de ces journalistes ?
 
@@ -309,7 +309,7 @@ We meet men and women who tell us about their hopes, their dreams, their vision 
 
 **A.** The reporters are happy to cover change that’s *lent*. There’s no emphasis on getting the latest event into print first.
 
-**B.** The discoveries *annihilent tout défaitisme* and *ouvrent de nouveaux horizons*. **They show readers how ordinary people can make a difference**, leaving the reporters hopeful rather than resigned.
+**B.** *Elles annihilent tout défaitisme* means the stories the reporters find banish the feeling that nothing can be done. They feature people who are changing things for the better. **The journalists choose hopeful stories to share with their readers.**
 
 **C.** The writer takes pleasure in sharing the stories. *Jouissif* describes that pleasure; it doesn’t say the stories are funny.
 
@@ -342,11 +342,11 @@ We meet men and women who tell us about their hopes, their dreams, their vision 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Le discours écologique actuel est très factuel, « pratico-pratique »==, comme si on n’osait pas parler de cette beauté dont nous avons pourtant besoin pour nous épanouir. C’est peut-être l’une des raisons pour lesquelles l’écologie politique ne rallie pas tant que ça.
+Le discours écologique actuel est ==très factuel, « pratico-pratique »==, comme si on n’osait pas parler de cette beauté dont nous avons pourtant besoin pour nous épanouir. C’est peut-être l’une des raisons pour lesquelles l’écologie politique ne rallie pas tant que ça.
 
 Si on n’est pas sensible à la terre, aux végétaux, on devient un technicien de l’écologie, on emploie un langage neutre et rassurant, fait d’« environnement » et de « développement durable ».
 
-Mais il faut pouvoir parler de la beauté spécifique de la nature qui nous enchante, qui nous fait vibrer. Nous avons besoin de nous nourrir de sa splendeur, de son mystère, et ==pas seulement de ses aspects matériels, pratiques, biologiques==.
+Mais il faut pouvoir parler de la beauté spécifique de la nature qui nous enchante, qui nous fait vibrer. Nous avons besoin de nous nourrir de sa splendeur, de son mystère, et pas seulement de ses aspects matériels, pratiques, biologiques.
 
 **Question 35.** Selon l’intervenant, qu’est-ce qui caractérise le discours écologique actuel ?
 
@@ -414,11 +414,11 @@ But we need to be able to talk about the particular beauty of nature that enchan
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Un nouveau mot se banalise sur les campus américains : « microagression ». Qualifiant les blessures subtiles qui affectent les individus exposés à une forme de dévalorisation par le langage, il alimente le débat sur ==la liberté d’expression==.
+Un nouveau mot se banalise sur les campus américains : « microagression ». Qualifiant les blessures subtiles qui affectent les individus exposés à une forme de dévalorisation par le langage, il alimente le débat sur la liberté d’expression.
 
 Forgé dans les années 1970, le terme a été développé à partir de 2007 par Derald Wing Sue qui le définit ainsi : des insultes ou attitudes intentionnelles ou non qui communiquent des messages hostiles ou méprisants envers des personnes sur la seule base de leur appartenance à un groupe marginalisé.
 
-==Des universités ont mis en place des mécanismes de prévention et de dénonciation== de ces microagressions ==mais certains redoutent que l’excès de précaution ne vienne tuer le débat d’idées==.
+Des universités ont mis en place des mécanismes de prévention et de dénonciation de ces microagressions mais ==certains redoutent que l’excès de précaution ne vienne tuer le débat d’idées==.
 
 **Question 34.** Qu’apprend-on sur les microagressions ?
 
@@ -455,7 +455,7 @@ Some universities have set up ways to prevent and report these microaggressions,
 
 **C.** Universities have introduced ways to prevent incidents and report them. Those concrete measures show that the issue has their attention.
 
-**D.** The opening names *la liberté d’expression*. At the end, some fear too much caution could *tuer le débat d’idées*, making people unwilling to speak freely. **D describes a possible risk to open debate, not an established effect of every measure.**
+**D.** *Certains redoutent* means some people fear something might happen. They worry that too much caution could *tuer le débat d’idées*, shut down debate. **Measures meant to prevent microaggressions could limit freedom of expression.** It’s a risk, not an inevitable outcome.
 
 </details>
 
@@ -487,7 +487,7 @@ Some universities have set up ways to prevent and report these microaggressions,
 
 Dans les écoles, le mode d’évaluation classique est en passe d’être remplacé par une évaluation par compétence. Cette évaluation comporte des dizaines d’items, considérés comme « acquis », « pas acquis » ou « en cours d’acquisition » par l’enseignant. Cependant, certains enseignants déplorent « le jargon » de certains items qui manquent de précision. Ils pensent qu’il est très difficile d’évaluer des compétences sur le savoir-être et que cela n’a aucun intérêt. En outre, le système demande trois fois plus de temps en correction.
 
-D’autres professeurs reconnaissent néanmoins que certains élèves se sentent plus encouragés et valorisés. Ils progressent, car ils savent après chaque évaluation quelle est la compétence à retravailler car cela est plus précis qu’une note. ==La suppression du mode traditionnel d’évaluation suscite des réactions fortes==, aussi bien chez les parents et les enseignants que chez les simples citoyens : réactions qui traduisent à la fois le sentiment de ne plus comprendre les objectifs de l’école, de ne plus maîtriser les attentes de l’institution envers les enfants, et ==la crainte de voir vaciller un ensemble qui sert de repère solide à toute une société==.
+D’autres professeurs reconnaissent néanmoins que certains élèves se sentent plus encouragés et valorisés. Ils progressent, car ils savent après chaque évaluation quelle est la compétence à retravailler car cela est plus précis qu’une note. La suppression du mode traditionnel d’évaluation suscite des réactions fortes, aussi bien chez les parents et les enseignants que chez les simples citoyens : réactions qui traduisent à la fois le sentiment de ne plus comprendre les objectifs de l’école, de ne plus maîtriser les attentes de l’institution envers les enfants, et ==la crainte de voir vaciller un ensemble qui sert de repère solide à toute une société==.
 
 **Question 33.** En quoi ce nouveau système d’évaluation peut-il être déstabilisant ?
 
@@ -557,7 +557,7 @@ Other teachers nevertheless acknowledge that some pupils feel more encouraged an
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les néo-nomades ont souvent moins de 30 ans et vivent dans leur camion ou d’anciens cars scolaires transformés en caravane ou camping-car. Ces nouveaux voyageurs intermittents vont d’un lieu à l’autre, ==au gré des impératifs de leur travail, souvent saisonnier== et forment une population hétérogène.
+Les néo-nomades ont souvent moins de 30 ans et vivent dans leur camion ou d’anciens cars scolaires transformés en caravane ou camping-car. Ces nouveaux voyageurs intermittents vont d’un lieu à l’autre, au gré des impératifs de leur travail, souvent saisonnier et forment une population hétérogène.
 
 ==Ils résolvent la difficulté d’accéder à un logement lorsque l’on n’a pas de travail permanent== en se posant en marge de notre paysage contemporain : aux abords des routes secondaires, dans la périphérie des villes, le long des rails, sur des friches ou des terrains privés. Les néo-nomades forment de fait une entité structurée au cœur de notre société individualiste.
 
@@ -692,7 +692,7 @@ The aims of the reorganization are to display collections the public hasn’t se
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’idée de l’Association pour la protection des animaux sauvages (ASPAS) est simple : ==créer des zones naturelles pour laisser la nature se « réparer » elle-même==. Selon Madline Rubin, directrice de l’association, moins de 1 % de notre territoire bénéficie d’une protection spécifique liée à la création des réserves naturelles qui présentent cependant un intérêt limité. En effet, la chasse, l’agriculture et l’exploitation forestière y sont autorisées. Pour un niveau de protection accrue, ==l’ASPAS s’emploie à multiplier des « Réserves de Vie Sauvage » en achetant des terrains où seuls les promeneurs et autres randonneurs sont acceptés, sans autre activité humaine.==
+L’idée de l’Association pour la protection des animaux sauvages (ASPAS) est simple : créer des zones naturelles pour laisser la nature se « réparer » elle-même. Selon Madline Rubin, directrice de l’association, moins de 1 % de notre territoire bénéficie d’une protection spécifique liée à la création des réserves naturelles qui présentent cependant un intérêt limité. En effet, la chasse, l’agriculture et l’exploitation forestière y sont autorisées. Pour un niveau de protection accrue, l’ASPAS s’emploie à multiplier des « Réserves de Vie Sauvage » en achetant ==des terrains où seuls les promeneurs et autres randonneurs sont acceptés, sans autre activité humaine==.
 
 **Question 30.** Quel est l’objectif de l’ASPAS ?
 
@@ -759,7 +759,7 @@ The idea behind the Association for the Protection of Wild Animals (ASPAS) is si
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Nous saluons la création d’==un nouveau site Internet qui permet aux gens de mettre en location des objets courants==. De cette façon ==les utilisateurs partagent leurs ressources== et dépensent différemment. Cette nouvelle consommation repose sur trois axes : un aspect social, un aspect écologique et un aspect économique. Le site enregistre des milliers d’offres par mois et on peut y trouver des objets qui habituellement n’étaient pas mis en location.
+Nous saluons la création d’un nouveau site Internet qui permet aux gens de ==mettre en location des objets courants==. De cette façon les utilisateurs partagent leurs ressources et dépensent différemment. Cette nouvelle consommation repose sur trois axes : un aspect social, un aspect écologique et un aspect économique. Le site enregistre des milliers d’offres par mois et on peut y trouver des objets qui habituellement n’étaient pas mis en location.
 
 **Question 29.** Que peut-on faire grâce à ce site Internet ?
 
@@ -824,7 +824,7 @@ We welcome the launch of a new website that lets people offer everyday items for
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Dans les cuisines d’un luxueux hôtel, Benjamin, commis de cuisine, s’active tranquillement. ==Ses gestes sont sûrs== tandis qu’il dispose les aliments sur les plats servis aux quelque 300 employés de l’hôtel. Pourtant, même avec ses lunettes spéciales qui éclaircissent sa vision, il peine à voir plus loin qu’à un mètre. Cela n’a toutefois pas l’air de perturber son quotidien. « Pour mettre le four en marche, il faut vraiment avoir une vue claire, pour programmer les secondes, les heures », mais à part cela, ==peu de missions restent hors de sa portée==. ==Benjamin fait partie de l’équipe des cuisines de l’établissement depuis maintenant un an.== Avant cela, il a exercé plus d’une profession, en luttant contre un handicap grandissant.
+Dans les cuisines d’un luxueux hôtel, Benjamin, commis de cuisine, s’active tranquillement. Ses gestes sont sûrs tandis qu’il dispose les aliments sur les plats servis aux quelque 300 employés de l’hôtel. Pourtant, même avec ses lunettes spéciales qui éclaircissent sa vision, il peine à voir plus loin qu’à un mètre. Cela n’a toutefois pas l’air de perturber son quotidien. « Pour mettre le four en marche, il faut vraiment avoir une vue claire, pour programmer les secondes, les heures », mais à part cela, ==peu de missions restent hors de sa portée==. ==Benjamin fait partie de l’équipe des cuisines de l’établissement depuis maintenant un an==. Avant cela, il a exercé plus d’une profession, en luttant contre un handicap grandissant.
 
 **Question 28.** Que met en avant cet article sur Benjamin ?
 
@@ -890,7 +890,7 @@ In the kitchens of a luxury hotel, Benjamin, a kitchen assistant, goes quietly a
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le commissaire Maigret est un personnage créé par l’écrivain belge Georges Simenon (1903-1989). Héros de 75 romans et de 28 nouvelles, il promène sa silhouette massive dans tous les arrondissements parisiens, s’assied dans les petits bistrots de quartier, ==cherche à comprendre les gens et se met ainsi à la place des criminels==, qu’il amène à avouer leurs fautes, armé de sa célèbre pipe et de son infatigable intuition.
+Le commissaire Maigret est un personnage créé par l’écrivain belge Georges Simenon (1903-1989). Héros de 75 romans et de 28 nouvelles, il promène sa silhouette massive dans tous les arrondissements parisiens, s’assied dans les petits bistrots de quartier, cherche à comprendre les gens et ==se met ainsi à la place des criminels==, qu’il amène à avouer leurs fautes, armé de sa célèbre pipe et de son infatigable intuition.
 
 **Question 27.** D’après l’article, qu’est-ce qui caractérise les aventures policières du commissaire Maigret ?
 
@@ -958,7 +958,7 @@ Inspector Maigret is a character created by the Belgian writer Georges Simenon (
 
 Vous devriez venir faire un tour à Paris. Je vous préviens : c’est à vos risques et périls. C’est devenu un vélodrome. Munis de casques, écouteurs sur les oreilles, les cyclistes filent en tous sens comme des courants d’air. ==Les règles sont pourtant simples== : trottoirs pour les piétons et chaussée pour les autres. ==Tout le monde l’a compris, sauf les cyclistes.== Les environs sont pourvus de pistes à leur intention mais les bicyclettes les négligent.
 
-Naturellement, personne ne dit rien. On a bien compris que ==remonter les rues en sens interdits, envahir les trottoirs, griller les feux== et affoler les grands-mères rend service à la planète. ==On ne s’attaque pas à des bienfaiteurs de l’humanité.==
+Naturellement, personne ne dit rien. On a bien compris que remonter les rues en sens interdits, envahir les trottoirs, griller les feux et affoler les grands-mères rend service à la planète. On ne s’attaque pas à des bienfaiteurs de l’humanité.
 
 **Question 26.** Quelle position l’auteur adopte-t-il par rapport aux cyclistes ?
 
@@ -987,7 +987,7 @@ Naturally, nobody says a word. We’ve all understood by now that riding the wro
 
 **Answer: A**
 
-**A.** Riding on pavements and running red lights are the behaviours the writer objects to. Calling these riders *bienfaiteurs de l'humanité* is sarcastic. **He disapproves of cyclists acting as though rules and other people's safety don't matter.**
+**A.** *Les règles sont pourtant simples* means the rules are simple enough. Then comes the pointed exception, *sauf les cyclistes*: everyone understands them except cyclists. **The writer disapproves of cyclists acting as if the rules don’t apply to them.**
 
 **B.** The writer wants cyclists to respect the space meant for pedestrians. He doesn’t propose any measure to make cycling downtown easier.
 
@@ -1029,7 +1029,7 @@ Naturally, nobody says a word. We’ve all understood by now that riding the wro
 
 La loi sur le prix unique du livre a fêté ses trente ans. Pour l’ex-ministre de la culture, les livres ne sont pas des marchandises comme les autres. Nous l’avons interrogé sur le pourquoi de cette loi.
 
-« Le régime antérieur était celui du “prix conseillé” par l’éditeur, qui n’était pas fixe. ==Les grandes surfaces pratiquaient une forme de réduction sur des œuvres à large diffusion.== ==Les libraires subissaient une concurrence déloyale.== ==Cette loi sauve un réseau dense de librairies== et la diversité de l’édition. »
+« Le régime antérieur était celui du “prix conseillé” par l’éditeur, qui n’était pas fixe. Les grandes surfaces pratiquaient une forme de réduction sur des œuvres à large diffusion. Les libraires subissaient une concurrence déloyale. ==Cette loi sauve un réseau dense de librairies== et la diversité de l’édition. »
 
 **Question 25.** Quel objectif de la loi est souligné par l’ex-ministre ?
 
@@ -1097,7 +1097,7 @@ The fixed book price law has celebrated its thirtieth anniversary. For the forme
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Certaines grandes surfaces ont désigné un coach antigaspi au sein du personnel, ==ont cassé les prix des produits à date de péremption proche==, ==ont réduit le nombre d’articles en rayon== et ==ont proposé les fruits et légumes en vrac==. ==Ces mesures ont permis de réduire les pertes alimentaires de 22 % en trois mois== !
+==Certaines grandes surfaces== ont désigné un coach antigaspi au sein du personnel, ==ont cassé les prix des produits à date de péremption proche==, ont réduit le nombre d’articles en rayon et ont proposé les fruits et légumes en vrac. ==Ces mesures ont permis de réduire les pertes alimentaires== de 22 % en trois mois !
 
 Les solutions pour lutter contre le gaspillage en grande distribution existent donc bel et bien. Des initiatives similaires, dont les résultats devraient paraître prochainement, sont en cours dans d’autres secteurs (industries agroalimentaires, producteurs, etc.).
 
@@ -1166,9 +1166,9 @@ So there really are ways to tackle waste in large retail stores. Similar initiat
 
 Le château de la Bussière est une demeure du 17e siècle, située dans le Loiret. Surnommé le « château des Pêcheurs », il possède des collections d’objets rares sur la pêche. Sans oublier un superbe parc. Aujourd’hui, ce monument est confronté à un fléau : un champignon ronge ses édifices.
 
-Les propriétaires ont déjà lancé ==une campagne de restauration== mais le champignon s’attaque aussi à d’autres parties du domaine.
+Les propriétaires ont déjà lancé une campagne de restauration mais le champignon s’attaque aussi à d’autres parties du domaine.
 
-==Les maîtres des lieux souhaitent que le bâtiment retrouve son éclat en sollicitant les internautes.== ==À partir de 15 €, les contributeurs== pourront recevoir des entrées gratuites, l’inscription de leur nom sur une plaque dans le château ou bien encore un dîner avec les propriétaires.
+Les maîtres des lieux souhaitent ==que le bâtiment retrouve son éclat en sollicitant les internautes==. ==À partir de 15 €, les contributeurs== pourront recevoir des entrées gratuites, l’inscription de leur nom sur une plaque dans le château ou bien encore un dîner avec les propriétaires.
 
 **Question 23.** D’après l’article, à quoi les internautes sont-ils encouragés ?
 
@@ -1235,7 +1235,7 @@ The owners are appealing to internet users to help restore the building to its f
 
 Au fil de ses pérégrinations dans les grands parcs de l’Ouest américain, John Muir, infatigable voyageur et précurseur de la pensée écologique, dévoile la beauté des « solitudes », selon le terme choisi par son traducteur pour rendre l’idée d’espace sauvage. Tout le fascine dans ces contrées inviolées qui « respirent à leur rythme », même lorsqu’elles se montrent hostiles et dangereuses.
 
-Promoteur des politiques de préservation d’une nature vraiment sauvage contre les tenants d’une exploitation même raisonnée, ==Muir fait du « bain de nature » le meilleur remède aux maux de la modernité==. Il observe que des milliers d’individus épuisés, éprouvés, sur-civilisés, commencent à comprendre qu’==aller dans les montagnes, c’est rentrer chez soi== ; que ==l’état sauvage est une nécessité==.
+Promoteur des politiques de préservation d’une nature vraiment sauvage contre les tenants d’une exploitation même raisonnée, Muir fait du « bain de nature » le meilleur remède aux maux de la modernité. Il observe que des milliers d’individus épuisés, éprouvés, sur-civilisés, commencent à comprendre qu’aller dans les montagnes, c’est rentrer chez soi ; que ==l’état sauvage est une nécessité==.
 
 **Question 22.** Quelle idée défend le voyageur John Muir ?
 
@@ -1308,9 +1308,9 @@ Paris, le 13 mars
 
 Madame, Monsieur,
 
-Ce courrier fait suite à mon achat d’un téléphone le 5 mars dernier. Après réflexion, ==je souhaiterais le rendre==, car j’ai finalement décidé d’acheter un appareil avec messagerie intégrée.
+Ce courrier fait suite à mon achat d’un téléphone le 5 mars dernier. Après réflexion, je souhaiterais le rendre, car j’ai finalement décidé d’acheter un appareil avec messagerie intégrée.
 
-Ainsi, ==je vous prie de bien vouloir me restituer la somme de 80 euros, correspondant à la somme versée== le 5 mars par chèque.
+Ainsi, je vous prie de bien vouloir ==me restituer la somme de 80 euros==, correspondant à la somme versée le 5 mars par chèque.
 
 Dans l’attente de votre réponse, je vous transmets, Madame, Monsieur, mes meilleures salutations.
 
@@ -1389,7 +1389,7 @@ André Cellier
 
 L’année dernière, une étude publiée par la revue Nature faisait grand bruit. Menée par une équipe de l’université de Zurich, l’étude montrait qu’==une odeur d’ocytocine diffusée lors d’un entretien avec un banquier pousse les gens à lui confier leur argent== !
 
-L’expérience portait sur 56 personnes qui acceptaient de jouer à un jeu d’argent. On leur donnait une somme et ils devaient dire s’ils acceptaient ou non de la confier à un banquier après un entretien avec lui. Avant la discussion, ==la moitié des personnes avaient respiré un spray d’ocytocine, hormone connue pour jouer un rôle dans l’établissement des relations interpersonnelles==.
+L’expérience portait sur 56 personnes qui acceptaient de jouer à un jeu d’argent. On leur donnait une somme et ils devaient dire s’ils acceptaient ou non de la confier à un banquier après un entretien avec lui. Avant la discussion, la moitié des personnes avaient respiré un spray d’ocytocine, hormone connue pour jouer un rôle dans l’établissement des relations interpersonnelles.
 
 **Question 20.** Quel est le but de cette expérience ?
 
@@ -1452,9 +1452,9 @@ The experiment involved 56 people who agreed to play a game involving money. The
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les repas servis dans les avions de ligne ont toujours été tristement réputés pour leur fadeur. Mais il semblerait que les chefs n’y soient pour rien. D’après une étude, ==les nuisances sonores importantes peuvent en effet réduire la sensibilité des palais, rendant la nourriture peu savoureuse==.
+Les repas servis dans les avions de ligne ont toujours été tristement réputés pour leur fadeur. Mais il semblerait que les chefs n’y soient pour rien. D’après une étude, ==les nuisances sonores importantes peuvent en effet réduire la sensibilité des palais==, rendant la nourriture peu savoureuse.
 
-==Le vrombissement des réacteurs expliquerait le peu d’enthousiasme des passagers== pour les plateaux servis à bord. Les chercheurs ont aussi découvert que des sons agréables pouvaient faire mieux apprécier les mets.
+Le vrombissement des réacteurs expliquerait le peu d’enthousiasme des passagers pour les plateaux servis à bord. Les chercheurs ont aussi découvert que des sons agréables pouvaient faire mieux apprécier les mets.
 
 **Question 19.** Quelle est la conclusion de cette étude ?
 
@@ -1518,9 +1518,9 @@ The roar of the engines could explain passengers’ lack of enthusiasm for the m
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Le marché des saveurs est ouvert : venez y découvrir ==le savoir-faire de notre région== : ==poulets rôtis, viandes grillées, charcuteries, fromages frais, miel, confitures, tartes, gâteaux==…
+Le marché des saveurs est ouvert : venez y découvrir ==le savoir-faire de notre région : poulets rôtis, viandes grillées==, charcuteries, fromages frais, miel, confitures, tartes, gâteaux…
 
-Vous composerez votre menu et dégusterez nos petits plats sous le chapiteau de la buvette. Vous vous laisserez également séduire par ==nos artisans== avec des peintres, des créateurs de bijoux, des couturiers, des botanistes, ==tous du pays==, et vous serez peut-être tentés par des jouets en bois, un tableau romantique ou un bouquet de fleurs séchées.
+Vous composerez votre menu et dégusterez nos petits plats sous le chapiteau de la buvette. Vous vous laisserez également séduire par nos artisans avec des peintres, des créateurs de bijoux, des couturiers, des botanistes, tous du pays, et vous serez peut-être tentés par des jouets en bois, un tableau romantique ou un bouquet de fleurs séchées.
 
 **Question 18.** Que peut-on acheter au marché des saveurs ?
 
@@ -1584,7 +1584,7 @@ Put together your own menu and enjoy our dishes under the tent at the refreshmen
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Courir les 42,195 km du marathon de Paris ne s’improvise pas. C’est une course qui nécessite de s’entraîner régulièrement et d’être capable de surmonter le « mur de douleur » qui survient chez tous les marathoniens entre le 32e et le 37e kilomètre. « Pour espérer terminer l’épreuve, ==il faut courir== depuis au moins un an et, dans les dix dernières semaines, ==faire trois à quatre heures d’entraînement hebdomadaires réparties en autant de séances== », insiste un organisateur de stages de préparation.
+Courir les 42,195 km du marathon de Paris ne s’improvise pas. C’est une course qui nécessite de s’entraîner régulièrement et d’être capable de surmonter le « mur de douleur » qui survient chez tous les marathoniens entre le 32e et le 37e kilomètre. « Pour espérer terminer l’épreuve, il faut courir depuis au moins un an et, ==dans les dix dernières semaines, faire trois à quatre heures d’entraînement hebdomadaires réparties en autant de séances== », insiste un organisateur de stages de préparation.
 
 **Question 17.** Quel est le conseil de cet organisateur avant de participer au marathon ?
 
@@ -1648,7 +1648,7 @@ You can’t run the 42.195 kilometres of the Paris Marathon on the spur of the m
 
 BONNE IDÉE
 
-Numéro 1 français de badminton, Brice Leverdez a lancé lundi une opération de « financement participatif » pour sa préparation aux Jeux Olympiques. Une manière de récolter de l’argent supplémentaire dans un sport peu sponsorisé. « C’est un moyen pour les gens de faire partie du projet. ==Si je rapporte une médaille des prochains JO, ils pourront dire qu’ils ont aidé Brice Leverdez à y arriver== », explique-t-il.
+Numéro 1 français de badminton, Brice Leverdez a lancé lundi une opération de « financement participatif » pour sa préparation aux Jeux Olympiques. Une manière de récolter de l’argent supplémentaire dans un sport peu sponsorisé. « C’est un moyen pour les gens de faire partie du projet. ==Si je rapporte une médaille des prochains JO==, ils pourront dire qu’ils ont aidé Brice Leverdez à y arriver », explique-t-il.
 
 **Question 16.** Qu’est-ce que les donateurs peuvent espérer ?
 
@@ -1752,7 +1752,7 @@ Labayle and Chandon
 
 **B.** *Vos futurs achats* refers to purchases the recipient might make later. The sender isn’t placing an order.
 
-**C.** *Ci-joint notre catalogue de boissons pour cette année* means the company is sending its current range of drinks for the reader to browse. **The letter introduces what’s on offer this year.** That’s why C fits, though the letter doesn’t say every drink is brand new.
+**C.** *Ci-joint notre catalogue de boissons pour cette année* means the company is sending this year’s drinks catalogue. **It’s presenting its current range**, which makes C the closest choice. The letter doesn’t say whether any of the drinks are new.
 
 **D.** A catalogue lets someone look at the range. There’s no invitation to come and taste the drinks or mention of samples.
 
@@ -1783,7 +1783,7 @@ Labayle and Chandon
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-« On fait des affaires ? » C’est le titre de l’émission que notre radio vous propose d’écouter pour ==découvrir la vie d’une entreprise française==. ==Apprenez à parler la langue des affaires et à comprendre les comportements et la culture du travail en France.==
+« On fait des affaires ? » C’est le titre de l’émission que notre radio vous propose d’écouter pour découvrir la vie d’une entreprise française. Apprenez à parler la langue des affaires et à ==comprendre les comportements et la culture du travail en France==.
 
 **Question 14.** Que propose cette émission ?
 
@@ -1844,7 +1844,7 @@ Labayle and Chandon
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Fils et petit-fils de vendeurs de fruits et légumes, ==Anthony Palou raconte les moments drôles et tendres de son enfance== à Quimper, en Bretagne, dans les années 1970. Retour sur les riches heures du petit commerce et sur sa destruction par les supermarchés. Poursuivi par les banquiers, le père de l’auteur devra fermer… ==Le deuxième roman de l’auteur de « Camille » confirme un réel talent.==
+Fils et petit-fils de vendeurs de fruits et légumes, Anthony Palou raconte les moments drôles et tendres de son enfance à Quimper, en Bretagne, dans les années 1970. Retour sur les riches heures du petit commerce et sur sa destruction par les supermarchés. Poursuivi par les banquiers, le père de l’auteur devra fermer… ==Le deuxième roman de l’auteur de « Camille » confirme un réel talent.==
 
 **Question 13.** Quel est l’objectif de cet article ?
 
@@ -1909,7 +1909,7 @@ CHERS CLIENTS
 
 ==Votre supermarché vous accueille depuis 60 ANS==.
 
-Le propriétaire et son équipe vous invitent à ==une semaine de festivités==.
+Le propriétaire et son équipe vous invitent à une semaine de festivités.
 
 À partir du 10 août, plus de 1 000 OFFRES EXCEPTIONNELLES et des réductions JUSQU’À 50 % sur les articles vous attendent.
 
@@ -2039,7 +2039,7 @@ Marché facile is a mobile phone app that recommends good seasonal fruit and veg
 
 Vous avez une expérience dans l’éducation ?
 
-Vous avez du temps libre, et vous avez envie d’==aider des élèves en difficulté== ?
+Vous avez du temps libre, et vous avez envie d’aider des élèves en difficulté ?
 
 ==Offrez vos services de soutien scolaire== dans notre association de quartier !
 
@@ -2111,7 +2111,7 @@ Write to us at avotreservice@mandarine.fr.
 
 Montréal, la plus grande ville du Québec, figure en tête de liste des métropoles francophones.
 
-Partons à la découverte de ==ce morceau du Vieux Continent intégré au Nouveau Monde== ! On la décrit comme ==la cité la plus européenne d’Amérique mais, surtout, comme la plus américaine des francophones==. Et c’est d’abord cet aspect-là qui surprend les Européens tout juste arrivés dans cette ville pleine d’énergie et de caractère.
+Partons à la découverte de ce morceau du Vieux Continent intégré au Nouveau Monde ! On la décrit comme ==la cité la plus européenne d’Amérique mais, surtout, comme la plus américaine des francophones==. Et c’est d’abord cet aspect-là qui surprend les Européens tout juste arrivés dans cette ville pleine d’énergie et de caractère.
 
 **Question 9.** Pourquoi cette ville est-elle particulière ?
 
@@ -2177,7 +2177,7 @@ Madame Chanmont,
 
 Vous avez participé à notre concours et vous avez gagné un séjour d’une semaine tout compris (transport, hébergement, restauration) pour deux personnes en Italie !
 
-==Prenez contact par courriel avec notre service clientèle== pour avoir toutes les informations.
+==Prenez contact par courriel== avec notre service clientèle pour avoir toutes les informations.
 
 Le service commercial.
 
@@ -2249,7 +2249,7 @@ The sales department.
 Chers professeurs,
 Chers étudiants,
 
-==Venez rencontrer les nouveaux étudiants de la semaine== ! Ce mardi, de 8 h 30 à 10 h 30. Rendez-vous salle « Les Mimosas ».
+==Venez rencontrer les nouveaux étudiants== de la semaine ! Ce mardi, de 8 h 30 à 10 h 30. Rendez-vous salle « Les Mimosas ».
 
 J. Lebon, directrice
 École de langues ABC.
@@ -2324,7 +2324,7 @@ De : cannelle@lilo.com
 
 Salut Elke,
 
-C’est bientôt la fête de nos 20 ans de mariage ! Beaucoup d’invités viendront avec ==leurs enfants==. Comme tu adores ==les petits==, ==pourrais-tu t’occuper d’eux en journée== ? Quand ils seront couchés, nous pourrons danser tous ensemble !
+C’est bientôt la fête de nos 20 ans de mariage ! Beaucoup d’invités viendront avec ==leurs enfants==. Comme tu adores les petits, ==pourrais-tu t’occuper d’eux== en journée ? Quand ils seront couchés, nous pourrons danser tous ensemble !
 
 Merci, bisous.
 
@@ -2403,7 +2403,7 @@ Salon gastronomique le 17 mars.
 
 Venez à la rencontre des ==agriculteurs, producteurs et chefs de votre région== !
 
-Vous pourrez discuter avec eux et ==goûter leurs délicieux produits : pommes, fromages, beurre, miel==, etc. !
+Vous pourrez discuter avec eux et ==goûter leurs délicieux produits== : pommes, fromages, beurre, miel, etc. !
 
 Participez au concours de la meilleure recette !
 
@@ -2471,9 +2471,9 @@ Enter the competition for the best recipe!
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Vous souhaitez ==repeindre l’intérieur de votre appartement== ?
+Vous souhaitez repeindre l’intérieur de votre appartement ?
 
-==Suivez nos conseils== pour réussir et avoir un résultat professionnel. Sur Créadéco.com, nous vous accompagnons aussi pour ==le choix de la couleur de la peinture de votre cuisine ou votre salon==.
+Suivez nos conseils pour réussir et avoir un résultat professionnel. Sur Créadéco.com, nous vous accompagnons aussi pour ==le choix de la couleur de la peinture de votre cuisine== ou votre salon.
 
 **Question 4.** Qu’est-ce que ce site internet propose ?
 
@@ -2694,7 +2694,7 @@ The principal
 
 Chère Mamie,
 
-==Cet été, j’ai pris le bateau pour l’île d’Arz, en Bretagne==.
+Cet été, j’ai pris le bateau pour l’île d’Arz, ==en Bretagne==.
 
 ==J’y ai fait du camping==, j’ai profité des belles plages et j’ai mangé des crêpes bretonnes délicieuses !
 

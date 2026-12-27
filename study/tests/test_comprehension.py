@@ -125,6 +125,7 @@ class ComprehensionContentTests(SimpleTestCase):
         catalogue = content.load_comprehension_tests()
         reading = [test for test in catalogue if test.mode == "ecrite"]
         self.assertEqual([test.slug for test in reading], [f"ce-test-{n}" for n in (*range(1, 41), 101, 102, 103, 104)])
+        unsupported = set()
         for test in reading:
             self.assertEqual(test.is_published, test.number <= 40)
             self.assertEqual([q.number for q in test.questions], list(range(1, 40)))
@@ -135,9 +136,14 @@ class ComprehensionContentTests(SimpleTestCase):
                 self.assertFalse(question.listening)
                 evidence = question.reading["evidence"]
                 self.assertEqual("".join(text for text, _ in evidence), question.passage_fr)
-                self.assertTrue(any(marked for _, marked in evidence), question.content_key)
+                if not any(marked for _, marked in evidence):
+                    unsupported.add((test.number, question.number))
                 self.assertTrue(any(not marked and text.strip() for text, marked in evidence), question.content_key)
                 self.assertRegex(question.correct_explanation, r"\*\*[^*]+\*\*", question.content_key)
+        self.assertEqual(unsupported, {
+            (5, 39), (6, 30), (9, 16), (9, 39), (18, 23), (21, 38), (22, 27),
+            (28, 38), (32, 28), (34, 37), (36, 24), (36, 26), (38, 38), (40, 28),
+        })
         tests = [test for test in catalogue if test.mode == "orale"]
 
         self.assertEqual(
@@ -221,6 +227,18 @@ class ComprehensionContentTests(SimpleTestCase):
             )
         )
 
+    def test_reading_evidence_keeps_the_decisive_phrase_without_redundant_examples(self):
+        tests = {test.slug: test for test in content.load_comprehension_tests()}
+        purpose = "histoire de tenir compagnie à ces personnes isolées"
+        for slug, number, expected in (
+            ("ce-test-3", 18, "un minimum de contraintes pour un maximum de plaisir"),
+            ("ce-test-3", 20, purpose),
+            ("ce-test-14", 21, purpose),
+        ):
+            with self.subTest(slug=slug, number=number):
+                question = next(q for q in tests[slug].questions if q.number == number)
+                self.assertEqual([text for text, marked in question.reading["evidence"] if marked], [expected])
+
     def test_reading_evidence_follows_the_question_when_a_passage_is_reused(self):
         tests = {test.slug: test for test in content.load_comprehension_tests()}
         food = "les beignets à la crème avaient passé la journée au soleil"
@@ -291,6 +309,7 @@ class ComprehensionContentTests(SimpleTestCase):
             ("==Dès mardi==", "Dès mardi", "evidence markers"),
             ("==Dès mardi==", "==Dès mardi", "evidence markers"),
             ("==Dès mardi==", "== ==Dès mardi", "evidence markers"),
+            ('data-layout="notice"', 'data-layout="notice" data-evidence="unsupported"', "unsupported answer"),
             ("**Question 39.** When", "**Question 38.** When", "numbered prompt"),
             ("| D |", "| C |", "A–D"),
             ("**D.**", "**C.**", "four explanations"),
@@ -1389,6 +1408,20 @@ class ComprehensionImportTests(TestCase):
             self.assertContains(page, "Traduction anglaise")
             self.assertNotContains(page, "Transcription française")
 
+    def test_unsupported_reading_answer_shows_the_gap_without_marking_related_text(self):
+        notebook = next(t for t in content.load_comprehension_tests() if t.slug == "ce-test-18")
+        question = next(q for q in notebook.questions if q.number == 23)
+        Command()._import_comprehension_tests([replace(notebook, questions=(question,), expected_question_count=1)])
+        self.client.force_login(factories.make_user())
+        start = self.client.post(reverse("study:comprehension_start", args=[notebook.slug]))
+        feedback = self.client.post(start.url, {"action": "reveal"}, HTTP_X_REQUESTED_WITH="fetch")
+        attempt = ComprehensionAttempt.objects.get()
+        results = self.client.get(reverse("study:comprehension_results", args=[notebook.slug, attempt.pk]))
+        for page in (feedback, results):
+            self.assertContains(page, "les larves se nourrissent de matières organiques")
+            self.assertNotContains(page, "<mark>")
+            self.assertContains(page, "<strong>what the larvae eat, not how much they ate</strong>")
+
     def test_saved_reading_images_show_matching_text_and_evidence_without_rewriting_answers(self):
         notebook = next(t for t in content.load_comprehension_tests() if t.slug == "ce-test-2")
         notebook = replace(notebook, questions=notebook.questions[-2:], expected_question_count=2)
@@ -1420,11 +1453,11 @@ class ComprehensionImportTests(TestCase):
         for page in (feedback, self.client.get(feedback["Content-Location"]), results):
             self.assertNotContains(page, "ce-reading-card--image")
             self.assertContains(page, "<mark>justifiée par un discours sophistiqué</mark>")
-            self.assertContains(page, "<mark>un mélange de sincérité et d’hypocrisie</mark>")
+            self.assertContains(page, "<mark>repose souvent sur un mélange de sincérité et d’hypocrisie</mark>")
             self.assertContains(page, "Votre choix : B · Bonne réponse : D")
             self.assertContains(page, "Original explanation.")
-        self.assertContains(results, "<mark>il perd</mark>")
-        self.assertContains(results, "<mark>il gagne</mark>")
+        self.assertContains(results, "<mark>perte d’une part de mémoire et de capacité de traitement de l’information</mark>")
+        self.assertContains(results, "<mark>une faculté décuplée d’invention et de création</mark>")
         attempt.refresh_from_db()
         self.assertEqual(attempt.score, 0)
         self.assertEqual(attempt.content_snapshot["questions"][1]["reading"]["image"], images[1])

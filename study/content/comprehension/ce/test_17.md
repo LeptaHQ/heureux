@@ -66,7 +66,7 @@ Imagine a scientist gives you two short videos for Q22 and Q39. In one, someone 
 
 Peu à peu, les robots entrent dans notre vie de tous les jours, que ce soit sous forme de jouets pour enfants, pour faire le ménage, pour tenir compagnie aux personnes souffrant d’isolement ou pour combattre certaines pathologies.
 
-Cette problématique a interpellé ==des scientifiques qui se sont interrogés sur la perception que nous avions des robots==. ==Peut-on s’y attacher et en faire des compagnons== ? Ou les considérons-nous comme de vulgaires objets ?
+Cette problématique a interpellé des scientifiques qui se sont interrogés sur la perception que nous avions des robots. Peut-on s’y attacher et en faire des compagnons ? Ou les considérons-nous comme de vulgaires objets ?
 
 ==Leur étude, plaçant robots puis humains en difficulté, montre que ces machines ne nous laissent pas insensibles==, mais l’émotion semble malgré tout plus intense lorsqu’un humain rencontre un obstacle.
 
@@ -135,9 +135,9 @@ Their study put first robots and then humans in difficult situations. It shows t
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le recul est considérable : ==les accidents de travail ont diminué de plus de 7 % cette année==. Cette chute est due en partie aux campagnes médicales menées auprès du public. Mais elle révèle aussi une situation économique, avec la baisse d’activité, notamment dans les secteurs industriels – bâtiment et travaux publics.
+Le recul est considérable : les accidents de travail ont diminué de plus de 7 % cette année. Cette chute est due en partie aux campagnes médicales menées auprès du public. Mais elle révèle aussi une situation économique, avec la baisse d’activité, notamment dans les secteurs industriels – bâtiment et travaux publics.
 
-==Mais si les accidents sont moins nombreux, les maladies professionnelles, elles, ne cessent de progresser, avec une hausse de 5 % en 2009.==
+==Mais si les accidents sont moins nombreux, les maladies professionnelles, elles, ne cessent de progresser==, avec une hausse de 5 % en 2009.
 
 Et les troubles des muscles et des os sont particulièrement concernés : leur fréquence a ainsi augmenté de plus de 7 % en un an. En cause, le stress, mais aussi les activités physiques à répétition.
 
@@ -208,7 +208,7 @@ Muscle and bone disorders are particularly affected: their frequency has risen b
 
 Défenseur·e·s et détracteur·e·s de l’écriture inclusive, qui consiste à féminiser les mots en plaçant entre des points la terminaison du féminin, s’écharpent sur cet épineux sujet.
 
-Pour Éliane Viennot, il est important de défendre ==l’écriture inclusive qui, en remaniant l’orthographe, vise à combattre les stéréotypes sexistes==. Selon elle, ==la langue structure notre représentation du monde==. Apprendre aux plus jeunes que le masculin l’emporte sur le féminin ne peut guère contribuer à forger des consciences égalitaristes.
+Pour Éliane Viennot, il est important de défendre l’écriture inclusive qui, en remaniant l’orthographe, ==vise à combattre les stéréotypes sexistes==. Selon elle, ==la langue structure notre représentation du monde==. Apprendre aux plus jeunes que le masculin l’emporte sur le féminin ne peut guère contribuer à forger des consciences égalitaristes.
 
 Elle rappelle de surcroît que la langue française a longtemps été plus égalitaire qu’elle ne l’est aujourd’hui : il y a eu une masculinisation délibérée du langage à partir du XVIIe siècle. Ceux qui se piquaient alors de définir le bon usage en ont profité pour renforcer l’ordre masculin.
 
@@ -241,7 +241,7 @@ She adds that French was for a long time more egalitarian than it is today. Star
 
 **Answer: A**
 
-**A.** For Viennot, *la langue structure notre représentation du monde*. If grammar can teach children that the masculine takes precedence, changing what they see in writing can challenge that assumption. **She supports inclusive writing because it can help people think differently about equality.**
+**A.** *La langue structure notre représentation du monde* means language shapes how we see the world. Viennot thinks inclusive writing can *combattre les stéréotypes sexistes*, or challenge sexist stereotypes. **Changing how people write can therefore change how they think about gender.**
 
 **B.** The historical change she criticizes is the deliberate move towards masculine dominance. She says earlier French was more equal, not that inclusive writing destroys a valuable inheritance.
 
@@ -277,9 +277,9 @@ She adds that French was for a long time more egalitarian than it is today. Star
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Il est rare que les journalistes de notre mensuel ou moi-même rentrions de reportage en renonçant à rédiger un article. La plupart du temps, les découvertes que nous faisons sont comme de grands bols d’air : ==elles annihilent tout défaitisme, font disparaître la fatalité ambiante et ouvrent de nouveaux horizons==.
+Il est rare que les journalistes de notre mensuel ou moi-même rentrions de reportage en renonçant à rédiger un article. La plupart du temps, les découvertes que nous faisons sont comme de grands bols d’air : ==elles annihilent tout défaitisme==, font disparaître la fatalité ambiante et ouvrent de nouveaux horizons.
 
-Nous rencontrons des hommes et des femmes qui nous expliquent ==leurs envies, leurs rêves, leur utopie==, et comment ils s’y prennent pour, à leur échelle, ==faire évoluer le monde==. C’est simple, c’est lent, c’est « proprement humain ». Il est tellement jouissif de pouvoir se dire que ==nous allons pouvoir partager tous ces « petits riens » avec nos abonnés== !
+Nous rencontrons des hommes et des femmes qui nous expliquent leurs envies, leurs rêves, leur utopie, et comment ils s’y prennent pour, à leur échelle, faire évoluer le monde. C’est simple, c’est lent, c’est « proprement humain ». Il est tellement jouissif de pouvoir se dire que nous allons pouvoir partager tous ces « petits riens » avec nos abonnés !
 
 **Question 36.** Quel parti pris les journalistes de ce mensuel ont-ils ?
 
@@ -310,7 +310,7 @@ We meet men and women who tell us about their hopes, their dreams, their vision 
 
 **A.** The reporters are happy to cover change that’s *lent*. There’s no emphasis on getting the latest event into print first.
 
-**B.** The discoveries *annihilent tout défaitisme* and *ouvrent de nouveaux horizons*. **They show readers how ordinary people can make a difference**, leaving the reporters hopeful rather than resigned.
+**B.** *Elles annihilent tout défaitisme* means the stories the reporters find banish the feeling that nothing can be done. They feature people who are changing things for the better. **The journalists choose hopeful stories to share with their readers.**
 
 **C.** The writer takes pleasure in sharing the stories. *Jouissif* describes that pleasure; it doesn’t say the stories are funny.
 
@@ -343,11 +343,11 @@ We meet men and women who tell us about their hopes, their dreams, their vision 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Le discours écologique actuel est très factuel, « pratico-pratique »==, comme si on n’osait pas parler de cette beauté dont nous avons pourtant besoin pour nous épanouir. C’est peut-être l’une des raisons pour lesquelles l’écologie politique ne rallie pas tant que ça.
+Le discours écologique actuel est ==très factuel, « pratico-pratique »==, comme si on n’osait pas parler de cette beauté dont nous avons pourtant besoin pour nous épanouir. C’est peut-être l’une des raisons pour lesquelles l’écologie politique ne rallie pas tant que ça.
 
 Si on n’est pas sensible à la terre, aux végétaux, on devient un technicien de l’écologie, on emploie un langage neutre et rassurant, fait « d’environnement » et de « développement durable ».
 
-Mais il faut pouvoir parler de la beauté spécifique de la nature qui nous enchante, qui nous fait vibrer. Nous avons besoin de nous nourrir de sa splendeur, de son mystère, et ==pas seulement de ses aspects matériels, pratiques, biologiques==.
+Mais il faut pouvoir parler de la beauté spécifique de la nature qui nous enchante, qui nous fait vibrer. Nous avons besoin de nous nourrir de sa splendeur, de son mystère, et pas seulement de ses aspects matériels, pratiques, biologiques.
 
 **Question 35.** Selon l’intervenant, qu’est-ce qui caractérise le discours écologique actuel ?
 
@@ -413,11 +413,11 @@ But we need to be able to talk about the distinctive beauty of nature that encha
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Un nouveau mot se banalise sur les campus américains : « microagression ». Qualifiant les blessures subtiles qui affectent les individus exposés à une forme de dévalorisation par le langage, ==il alimente le débat sur la liberté d’expression==.
+Un nouveau mot se banalise sur les campus américains : « microagression ». Qualifiant les blessures subtiles qui affectent les individus exposés à une forme de dévalorisation par le langage, il alimente le débat sur la liberté d’expression.
 
 Forgé dans les années 1990, le terme a été développé à partir de 2007 par Derald Wing Sue qui le définit ainsi : des insultes ou attitudes intentionnelles ou non qui communiquent des messages hostiles ou méprisants envers des personnes sur la seule base de leur appartenance à un groupe marginalisé.
 
-==Des universités ont mis en place des mécanismes de prévention et de dénonciation de ces microagressions, mais certains redoutent que l’excès de précaution ne vienne tuer le débat d’idées.==
+Des universités ont mis en place des mécanismes de prévention et de dénonciation de ces microagressions, mais ==certains redoutent que l’excès de précaution ne vienne tuer le débat d’idées==.
 
 **Question 34.** Qu’apprend-on sur les microagressions ?
 
@@ -490,7 +490,7 @@ Cependant, certains enseignants déplorent « le jargon » de certains items qui
 
 D’autres professeurs reconnaissent néanmoins que certains élèves se sentent plus encouragés et valorisés. Ils progressent, car ils savent après chaque évaluation quelle est la compétence à retravailler, car cela est plus précis qu’une note.
 
-==La suppression du mode traditionnel d’évaluation suscite des réactions fortes==, aussi bien chez les parents et les enseignants que chez les simples citoyens : réactions qui traduisent à la fois ==le sentiment de ne plus comprendre les objectifs de l’école, de ne plus maîtriser les attentes de l’institution envers les enfants==.
+==La suppression du mode traditionnel d’évaluation suscite des réactions fortes==, aussi bien chez les parents et les enseignants que chez les simples citoyens : réactions qui traduisent à la fois le sentiment de ne plus comprendre les objectifs de l’école, de ne plus maîtriser les attentes de l’institution envers les enfants.
 
 **Question 33.** Pourquoi ce changement est-il difficile à accepter ?
 
@@ -559,7 +559,7 @@ Doing away with the traditional form of assessment provokes strong reactions amo
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les néo-nomades ont souvent moins de 30 ans et vivent dans leur camion ou d’anciens cars scolaires transformés en caravane ou camping-car. Ces nouveaux voyageurs intermittents vont d’un lieu à l’autre, ==au gré des impératifs de leur travail, souvent saisonnier== et forment une population hétérogène.
+Les néo-nomades ont souvent moins de 30 ans et vivent dans leur camion ou d’anciens cars scolaires transformés en caravane ou camping-car. Ces nouveaux voyageurs intermittents vont d’un lieu à l’autre, au gré des impératifs de leur travail, souvent saisonnier et forment une population hétérogène.
 
 ==Ils résolvent la difficulté d’accéder à un logement lorsque l’on n’a pas de travail permanent== en se posant en marge de notre paysage contemporain : aux abords des routes secondaires, dans la périphérie des villes, le long des rails, sur des friches ou des terrains privés. Les néo-nomades forment de fait une entité structurée au cœur de notre société individualiste.
 
@@ -627,9 +627,9 @@ They deal with the difficulty of finding housing without a permanent job by sett
 
 L’association Bois & Cie est pensée au départ comme un atelier de partage de savoir-faire autour du bois. Pendant plus d’une décennie, des passionnés se réunissaient pour fabriquer meubles et autres objets en réutilisant des rebuts de bois.
 
-Il y a quelques années, ==l’association a pris un tournant : créer des habitats démontables en bois pour des publics précaires==. En effet, Bois & Cie accueille des salariés en contrat d’insertion et constate que les difficultés à s’insérer professionnellement et à trouver un toit sont liées.
+Il y a quelques années, l’association a pris un tournant : ==créer des habitats démontables en bois pour des publics précaires==. En effet, Bois & Cie accueille des salariés en contrat d’insertion et constate que les difficultés à s’insérer professionnellement et à trouver un toit sont liées.
 
-==L’association décide alors de faire de la construction d’habitations son cœur d’activité== et lance le projet Toits & Cie.
+L’association décide alors de faire de la construction d’habitations son cœur d’activité et lance le projet Toits & Cie.
 
 **Question 31.** Quelle décision cette association a-t-elle prise ?
 
@@ -761,8 +761,8 @@ While the motorway speed limit is 130 km/h in France, it’s only 120 km/h in Be
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Soyez vous-même, ou sinon, devenez-le ! La rentrée de septembre voit s’afficher dans les couloirs du métro parisien et les vitrines des libraires les couvertures de ==livres de développement personnel et autres introductions à la méditation==, destinés à faire passer la pilule du retour au bureau des corps vacanciers.
-Le nouveau film de Cédric Klapisch participe à sa manière à ==cette vague de bien-être== sur fond de grisaille. Vous y verrez défiler votre vie monotone, heureusement suspendue à la promesse d’un grand bonheur croisé in extremis. La référence principale du film reste la psychanalyse. La sérénité est au bout du chemin, avec son secret : ==apprendre à s’aimer== pour aimer quelqu’un d’autre.
+Soyez vous-même, ou sinon, devenez-le ! La rentrée de septembre voit s’afficher dans les couloirs du métro parisien et les vitrines des libraires les couvertures de livres de ==développement personnel== et autres introductions à la méditation, destinés à faire passer la pilule du retour au bureau des corps vacanciers.
+Le nouveau film de Cédric Klapisch participe à sa manière à cette vague de bien-être sur fond de grisaille. Vous y verrez défiler votre vie monotone, heureusement suspendue à la promesse d’un grand bonheur croisé in extremis. La référence principale du film reste la psychanalyse. La sérénité est au bout du chemin, avec son secret : apprendre à s’aimer pour aimer quelqu’un d’autre.
 
 **Question 29.** Quelle tendance est dans l’air du temps ?
 
@@ -824,11 +824,11 @@ Cédric Klapisch’s new film contributes in its own way to this wave of well-be
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Les distributeurs indépendants s’inquiètent de voir les salles de cinéma offrir de plus en plus de séances au spectacle vivant (opéras, ballets) ou au sport.==
+Les distributeurs indépendants s’inquiètent de voir les salles de cinéma offrir de plus en plus de séances au spectacle vivant (opéras, ballets) ou au sport.
 
 Ces distributeurs sont le maillon le plus fragile du paysage cinématographique : ils prennent des risques sur la sortie des films et ==c’est à eux de financer la majeure partie de la numérisation des salles==.
 
-Ils voient donc d’un mauvais œil que l’équipement numérique des grands complexes ==serve à passer autre chose que leurs films==, surtout quand les séances ont lieu le week-end, à l’heure où, pour préserver la salle, le cinéma est interdit d’antenne à la télévision.
+==Ils voient donc d’un mauvais œil que l’équipement numérique des grands complexes serve à passer autre chose que leurs films==, surtout quand les séances ont lieu le week-end, à l’heure où, pour préserver la salle, le cinéma est interdit d’antenne à la télévision.
 
 **Question 28.** Qu’apprend-on sur les distributeurs indépendants ?
 
@@ -859,7 +859,7 @@ So they take a dim view of multiplexes using digital equipment to show things ot
 
 **Answer: A**
 
-**A.** *À eux de financer* tells you who pays for digital equipment: the distributors. Yet cinemas can then screen *autre chose que leurs films*, such as opera or sport, even at weekends. **Distributors pay for equipment that can take screening time away from their own films.**
+**A.** A is phrased as another question, but it points to the problem the article explains. Distributors pay for most of the digital equipment, yet cinemas use it for *autre chose que leurs films*. **The equipment they fund can take screening time away from their films.**
 
 **B.** The television reference is to a restriction on broadcasting films meant to protect cinemas. The competing programmes in the article are shown inside the cinemas, not on demand at home.
 
@@ -898,7 +898,7 @@ Lettre à G, un documentaire passionnant
 
 Les 4 jeunes réalisateurs de ce documentaire consacré au philosophe-journaliste André Gorz ont décidé de tourner ce film, après avoir découvert sa pensée presque par hasard. Ni pédagogique, ni austère, ni alarmiste, c’est une œuvre qui ouvre l’horizon et arrive à point nommé pour nous rappeler que l’écologie politique peut être une renaissance. Elle propose, en même temps qu’une découverte de cet auteur atypique, une lecture claire de son projet d’émancipation sociale à l’heure de l’urgence écologique.
 
-Car même si le contexte actuel est grave, ==la somme des connaissances psychologiques et scientifiques favorise, selon lui, « des possibilités d’émancipation, de développement et d’enrichissement de la vie qui n’ont jamais existé avant »==.
+Car même si le contexte actuel est grave, la somme des connaissances psychologiques et scientifiques favorise, ==selon lui, « des possibilités d’émancipation, de développement et d’enrichissement de la vie qui n’ont jamais existé avant »==.
 
 **Question 27.** Dans cet article, qu’apprend-on sur André Gorz ?
 
@@ -964,9 +964,9 @@ Even though the situation today is serious, in his view the sum of our psycholog
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Il veut réhabiliter la charcuterie.==
+Il veut réhabiliter la charcuterie.
 
-Le métier, bien sûr, mais aussi le produit. « ==On s’imagine un gros bonhomme avec un tablier taché de sang travaillant dans le froid==, ironise Ludovic. ==C’est tout le contraire ! On s’éclate en cuisinant, on ne s’ennuie jamais.== Quand elle est naturelle, la charcuterie est un excellent aliment, les nutritionnistes devraient faire preuve de discernement. »
+Le métier, bien sûr, mais aussi le produit. « ==On s’imagine un gros bonhomme avec un tablier taché de sang== travaillant dans le froid, ironise Ludovic. ==C’est tout le contraire !== On s’éclate en cuisinant, on ne s’ennuie jamais. Quand elle est naturelle, la charcuterie est un excellent aliment, les nutritionnistes devraient faire preuve de discernement. »
 
 Autre obsession de puriste : la frontière des métiers. « Comment peut-on se prétendre à la fois boucher, charcutier et traiteur ? C’est un non-sens ! »
 
@@ -1034,11 +1034,11 @@ Another of this purist’s preoccupations is the distinction between trades. “
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La vision traditionnelle de l’entreprise implique d’avoir ==pour seule finalité le profit==.
+La vision traditionnelle de l’entreprise implique d’avoir pour seule finalité le profit.
 
-Toutefois, le discours change. On parle désormais des trois P : performance du profit, des personnes et de la planète, ce qui constitue certes un progrès et signifie que l’entreprise doit être responsable socialement et environnementalement pour faire du profit. ==Néanmoins, la finalité reste toujours le profit.==
+Toutefois, le discours change. On parle désormais des trois P : performance du profit, des personnes et de la planète, ce qui constitue certes un progrès et signifie que l’entreprise doit être responsable socialement et environnementalement pour faire du profit. Néanmoins, la finalité reste toujours le profit.
 
-==L’entreprise « humaniste » inverse ce discours== en s’appuyant sur un regroupement de personnes au service du bien commun. ==Les bénéfices de l’entreprise qui demeurent nécessaires deviennent un moyen et l’objectif, c’est le bien commun.==
+L’entreprise « humaniste » inverse ce discours en s’appuyant sur un regroupement de personnes au service du bien commun. ==Les bénéfices de l’entreprise qui demeurent nécessaires deviennent un moyen et l’objectif, c’est le bien commun.==
 
 Pour l’atteindre, l’entreprise humaniste est construite sur des relations de confiance interpersonnelles, sur des produits et un service de qualité ainsi que sur un impact environnemental faible, voire nul.
 
@@ -1113,7 +1113,7 @@ Localiser un boucher, trouver un hôtel, calculer son itinéraire, observer sa m
 
 Plus de 13 millions de Français consultent régulièrement des sites de localisation sur Internet. Sans oublier le succès phénoménal des photos-satellites mises en ligne.
 
-==Ces services gratuits pour les internautes cachent un véritable business.== ==De grandes sociétés rémunèrent les sites de localisation pour être bien placées sur les cartes.== C’est d’autant plus efficace que ==les utilisateurs ne perçoivent pas immédiatement ces liens sponsorisés comme une publicité, mais comme un service==.
+Ces services gratuits pour les internautes cachent un véritable business. ==De grandes sociétés rémunèrent les sites de localisation== pour être bien placées sur les cartes. C’est d’autant plus efficace que ==les utilisateurs ne perçoivent pas immédiatement ces liens sponsorisés comme une publicité==, mais comme un service.
 
 **Question 24.** Qu’apprend-on sur les services de localisation sur internet ?
 
@@ -1249,7 +1249,7 @@ Durable, a magazine that champions sustainable development, objects to this easy
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : coiffés d’un casque spécial, ==les participants doivent se remémorer une histoire personnelle== durant trente à soixante secondes.
+En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : coiffés d’un casque spécial, les participants ==doivent se remémorer une histoire personnelle== durant trente à soixante secondes.
 
 Des données ressortent alors sous forme d’algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur.
 
@@ -1320,9 +1320,9 @@ In this way, virtual paintings are created from each person’s emotions. And si
 
 Madame, Monsieur,
 
-Ce courrier fait suite à mon achat d’un téléphone le 5 mars dernier. Après réflexion, ==je souhaiterais le rendre==, car j’ai finalement décidé d’acheter un appareil avec messagerie intégrée.
+Ce courrier fait suite à mon achat d’un téléphone le 5 mars dernier. Après réflexion, je souhaiterais le rendre, car j’ai finalement décidé d’acheter un appareil avec messagerie intégrée.
 
-Ainsi, ==je vous prie de bien vouloir me restituer la somme de 80 euros, correspondant à la somme versée== le 5 mars par chèque.
+Ainsi, je vous prie de bien vouloir ==me restituer la somme de 80 euros==, correspondant à la somme versée le 5 mars par chèque.
 
 Dans l’attente de votre réponse, je vous transmets, Madame, Monsieur, mes meilleures salutations.
 André Cellier
@@ -1391,11 +1391,11 @@ André Cellier
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Dora Bruder==, publié en 1997, est considéré comme l’un des meilleurs romans de Patrick Modiano. L’écrivain aime fouiller l’histoire de la capitale et fréquente de nombreuses bibliothèques. Un jour, ==il tombe sur une annonce== parue le 31 décembre 1941 dans Paris-soir :
+Dora Bruder, publié en 1997, est considéré comme l’un des meilleurs romans de Patrick Modiano. L’écrivain aime fouiller l’histoire de la capitale et fréquente de nombreuses bibliothèques. Un jour, ==il tombe sur une annonce== parue le 31 décembre 1941 dans Paris-soir :
 
-« ==On recherche une jeune fille==, ==Dora Bruder==, 15 ans, 1 m 55, visage ovale, yeux gris marron, manteau sport gris. Adresser toute indication à M. et Mme Bruder, 41, boulevard Ornano, Paris. »
+« On recherche une jeune fille, Dora Bruder, 15 ans, 1 m 55, visage ovale, yeux gris marron, manteau sport gris. Adresser toute indication à M. et Mme Bruder, 41, boulevard Ornano, Paris. »
 
-==Modiano va alors s’attacher à lever le mystère de cette disparition== en entraînant le lecteur dans les rues du 18e arrondissement.
+==Modiano va alors s’attacher à lever le mystère de cette disparition en entraînant le lecteur== dans les rues du 18e arrondissement.
 
 **Question 20.** Que fait le journaliste dans cet extrait ?
 
@@ -1496,7 +1496,7 @@ Although Belgium and France both claim to have invented them, their origins have
 
 **C.** *Au restaurant* is a general setting. There isn’t a single restaurant name or address a reader could use.
 
-**D.** The burger boom does explain increased restaurant consumption, so D has some support. **The clearest practical revelation, though, is the cooking method that produces a soft centre and crisp outside.** That makes B the intended answer; the text doesn't fully exclude a broader reading of D.
+**D.** The rise of burgers helps explain why restaurants serve so many fries. That’s one reason for demand in restaurants, not a full account of why people like fries. The article is much more specific about how to cook them.
 
 </details>
 
@@ -1530,7 +1530,7 @@ Meg et son mari tiennent un hôtel avec pour seul client Stanley. Arrivent deux 
 
 Tous les ingrédients sont là pour en faire un succès : une écriture sensible, d’excellents acteurs, une belle salle, une mise en scène originale.
 
-==Une ombre à ce tableau : la longueur excessive de la pièce==…
+Une ombre à ce tableau : ==la longueur excessive de la pièce==…
 
 **Question 18.** Sur quel point porte la critique négative de cette pièce ?
 
@@ -1673,7 +1673,7 @@ Information at salon agriculture-strasbourg.fr
 
 Félicitations !
 
-Vous avez gagné une carte cadeau de 50 €. ==Vous pouvez l’utiliser pour acheter tous nos produits de beauté.==
+Vous avez gagné une carte cadeau de 50 €. Vous pouvez ==l’utiliser pour acheter tous nos produits de beauté==.
 
 Attention, vous ne pouvez pas l’échanger contre de l’argent ou la donner à une autre personne. Si vous la perdez, vous n’êtes pas remboursé.
 
@@ -1740,7 +1740,7 @@ Please note that you can’t exchange it for cash or give it to someone else. If
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-En Sardaigne (Italie), ==les piétons qui traversent tout en regardant leur téléphone peuvent recevoir une amende==. Cette mesure fait suite à une augmentation du nombre d’accidents entre des véhicules et des piétons inattentifs. En effet, ils n’attendent pas les voitures parce qu’==ils sont concentrés sur leur écran au lieu de regarder autour d’eux==.
+En Sardaigne (Italie), ==les piétons qui traversent tout en regardant leur téléphone== peuvent recevoir une amende. Cette mesure fait suite à une augmentation du nombre d’accidents entre des véhicules et des piétons inattentifs. En effet, ils n’attendent pas les voitures parce qu’ils sont concentrés sur leur écran au lieu de regarder autour d’eux.
 
 **Question 15.** Quel est le sujet de cet article ?
 
@@ -1866,9 +1866,9 @@ The programme includes activities for children and dessert tastings. Visitors wi
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Des chercheurs français viennent d’évaluer la capacité de certaines plantes d’intérieur à purifier l’air de la maison.==
+Des chercheurs français viennent d’évaluer la capacité de certaines plantes d’intérieur à purifier l’air de la maison.
 
-==Pour vérifier l’action « nettoyage de l’air » de certaines plantes d’intérieur, des tests ont été menés== dans le cadre d’un programme appelé Phytair. Lancé il y a quelques années, ce programme de recherche est destiné à en apprendre plus sur les différentes plantes connues pour leurs bénéfices sur l’air intérieur des bâtiments.
+==Pour vérifier l’action « nettoyage de l’air » de certaines plantes d’intérieur==, des tests ont été menés dans le cadre d’un programme appelé Phytair. Lancé il y a quelques années, ce programme de recherche est destiné à en apprendre plus sur les différentes plantes connues pour leurs bénéfices sur l’air intérieur des bâtiments.
 
 **Question 13.** Quel est le but de cette recherche sur les plantes d’intérieur ?
 
@@ -1933,7 +1933,7 @@ To check the “air-cleaning” action of some houseplants, tests were carried o
 
 Vous êtes une famille parisienne et vous voulez passer vos vacances au Canada ?
 
-==Venez chez nous à Toronto en juillet et nous irons chez vous en France au même moment !==
+==Venez chez nous== à Toronto en juillet et ==nous irons chez vous en France au même moment== !
 
 Notre maison est agréable. Il y a quatre chambres, un jardin et une piscine.
 
@@ -2068,7 +2068,7 @@ Marché facile is a mobile phone app that recommends good seasonal fruit and veg
 
 LE SAVIEZ-VOUS ?
 
-==Les Galeries Lafayette sont aujourd’hui le site le plus visité à Paris après le musée du Louvre== ! Vous pouvez y trouver des vêtements à la mode, des objets pour la maison ou encore des articles de cuisine.
+Les Galeries Lafayette sont aujourd’hui ==le site le plus visité à Paris après le musée du Louvre== ! Vous pouvez y trouver des vêtements à la mode, des objets pour la maison ou encore des articles de cuisine.
 
 **Question 10.** Qu’est-ce qu’on apprend sur ce magasin ?
 
@@ -2131,7 +2131,7 @@ Today, Galeries Lafayette is the most visited place in Paris after the Louvre Mu
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Le soin== d’origine naturelle « Nuit sommeil » est étudié pour ==les peaux fragiles==. ==Il corrige les signes de fatigue et réveille votre visage==. Votre peau est parfaite, même en plein hiver.
+Le soin d’origine naturelle « Nuit sommeil » est étudié pour ==les peaux fragiles==. ==Il corrige les signes de fatigue et réveille votre visage==. Votre peau est parfaite, même en plein hiver.
 
 **Question 9.** Qu’est-ce que « Nuit Sommeil » ?
 
@@ -2164,7 +2164,7 @@ The natural skincare product “Nuit sommeil” is designed for delicate skin. I
 
 **C.** *Sommeil* is part of the name. The ad says the product makes your face look more awake, not that you drink it to fall asleep.
 
-**D.** The ad calls it a *soin* for delicate skin and promises to reduce visible signs of tiredness on your face. **A beauty cream is the only option that fits both the part of the body and the intended effect.**
+**D.** *Les peaux fragiles* means sensitive skin. The product *corrige les signes de fatigue*, making your face look less tired. **A beauty cream fits both where the product goes and what it does.**
 
 </details>
 
@@ -2195,7 +2195,7 @@ Madame Chanmont,
 
 Vous avez participé à notre concours et vous avez gagné un séjour d’une semaine tout compris (transport, hébergement, restauration) pour deux personnes en Italie !
 
-==Prenez contact par courriel avec notre service clientèle== pour avoir toutes les informations.
+==Prenez contact par courriel== avec notre service clientèle pour avoir toutes les informations.
 
 Le service commercial.
 
@@ -2230,7 +2230,7 @@ The sales department.
 
 **Answer: A**
 
-**A.** *Prenez contact par courriel* names both the task and the method. **The winner should email customer service**, which means writing a message.
+**A.** The notice spells the name *Chanmont*, but the instruction is clear: *Prenez contact par courriel* means “get in touch by email.” **The winner needs to write a message.**
 
 **B.** Transport is included. The letter doesn’t even specify air travel, let alone ask the winner to buy a ticket.
 
@@ -2264,7 +2264,7 @@ The sales department.
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Un cinéma historique== en centre-ville, c’est exceptionnel ! La famille propriétaire de ==ce monument== n’a pas changé depuis ==son ouverture en 1911==. Dans ses sept salles, vous trouverez des films internationaux et des événements de qualité chaque semaine.
+Un cinéma historique en centre-ville, c’est exceptionnel ! La famille propriétaire de ce monument n’a pas changé depuis ==son ouverture en 1911==. Dans ses sept salles, vous trouverez des films internationaux et des événements de qualité chaque semaine.
 
 **Question 7.** Qu’est-ce qu’on apprend sur ce cinéma ?
 
@@ -2291,7 +2291,7 @@ A historic cinema right in the city centre is quite something! The same family h
 
 **Answer: A**
 
-**A.** The writer calls the cinema *historique*, then gives 1911 as the year it opened. **That date confirms the age of the building**, not just the family’s long interest in film.
+**A.** *Son ouverture en 1911* dates the cinema’s opening to 1911. **The building itself is over a century old.**
 
 **B.** *En centre-ville* puts it in the heart of town. *En banlieue* would put it outside the centre.
 
@@ -2327,7 +2327,7 @@ A historic cinema right in the city centre is quite something! The same family h
 
 Salut Éric !
 
-J’ai fini les cours et je suis maintenant à Montpellier. ==Je suis serveuse dans un restaurant depuis une semaine.== C’est fatigant, mais j’apprends beaucoup !
+J’ai fini les cours et je suis maintenant à Montpellier. ==Je suis serveuse dans un restaurant== depuis une semaine. C’est fatigant, mais j’apprends beaucoup !
 
 Je serai à Paris à la fin des vacances d’été pour te voir avec les copains.
 
@@ -2370,7 +2370,7 @@ Camille.
 
 **C.** *J’ai fini les cours* means classes are over. *J’apprends beaucoup* refers to what she’s learning at the restaurant.
 
-**D.** *Je suis serveuse dans un restaurant depuis une semaine* names the job and how long it’s been going on. **Camille started working there a week ago and still does.**
+**D.** *Je suis serveuse* means “I’m a waitress.” Camille even tells us where: *dans un restaurant*. **She’s describing her current job in a restaurant.**
 
 </details>
 
@@ -2402,7 +2402,7 @@ Salon gastronomique le 17 mars.
 
 Venez à la rencontre des ==agriculteurs, producteurs et chefs de votre région== !
 
-Vous pourrez discuter avec eux et ==goûter leurs délicieux produits : pommes, fromages, beurre, miel==, etc. !
+Vous pourrez discuter avec eux et ==goûter leurs délicieux produits== : pommes, fromages, beurre, miel, etc. !
 
 Participez au concours de la meilleure recette !
 
@@ -2470,9 +2470,9 @@ Enter the competition for the best recipe!
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Vous souhaitez ==repeindre l’intérieur de votre appartement== ?
+Vous souhaitez repeindre l’intérieur de votre appartement ?
 
-==Suivez nos conseils== pour réussir et avoir un résultat professionnel. Sur Créadéco.com, nous vous accompagnons aussi pour ==le choix de la couleur de la peinture de votre cuisine ou votre salon==.
+Suivez nos conseils pour réussir et avoir un résultat professionnel. Sur Créadéco.com, nous vous accompagnons aussi pour ==le choix de la couleur de la peinture de votre cuisine== ou votre salon.
 
 **Question 4.** Qu’est-ce que ce site internet propose ?
 
@@ -2701,7 +2701,7 @@ The principal
 
 Chère Mamie,
 
-==Cet été, j’ai pris le bateau pour l’île d’Arz, en Bretagne==.
+Cet été, j’ai pris le bateau pour l’île d’Arz, ==en Bretagne==.
 
 ==J’y ai fait du camping==, j’ai profité des belles plages et j’ai mangé des crêpes bretonnes délicieuses !
 

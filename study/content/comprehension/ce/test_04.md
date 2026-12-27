@@ -62,7 +62,7 @@ Read Q33 and Q39 together. What happens when someone else supplies the activity 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-J’ai la naïveté de penser qu’un peu d’imagination n’est pas totalement absurde lorsqu’on écrit des romans. Or, à mon sens, ==l’imagination est le fruit de deux choses fondamentales== : l’ennui, à qui on donne trop souvent un mauvais rôle, et l’observation, qui n’est pas seulement un terme médical. Il s’avère que le téléphone intelligent, ce charmant objet, si nécessaire, si vital, ==fait peu à peu disparaître ces deux activités== de fainéants du cerveau humain que sont ==l’ennui et l’observation==. Pourquoi s’ennuyer quand on peut regarder des vidéos de chaton ou des notifications Facebook de la plus haute importance dans une salle d’attente ? En somme, grâce à ce téléphone intelligent, vous pouvez regarder ==en permanence le résultat de l’imagination brillante des autres== (==au détriment de la vôtre==).
+J’ai la naïveté de penser qu’un peu d’imagination n’est pas totalement absurde lorsqu’on écrit des romans. Or, à mon sens, l’imagination est le fruit de deux choses fondamentales : l’ennui, à qui on donne trop souvent un mauvais rôle, et l’observation, qui n’est pas seulement un terme médical. Il s’avère que le téléphone intelligent, ce charmant objet, si nécessaire, si vital, fait peu à peu disparaître ces deux activités de fainéants du cerveau humain que sont l’ennui et l’observation. Pourquoi s’ennuyer quand on peut regarder des vidéos de chaton ou des notifications Facebook de la plus haute importance dans une salle d’attente ? En somme, grâce à ce téléphone intelligent, vous pouvez ==regarder en permanence le résultat de l’imagination brillante des autres (au détriment de la vôtre)==.
 
 **Question 39.** Quelle est l’attitude de l’auteur vis-à-vis du téléphone intelligent ?
 
@@ -93,7 +93,7 @@ I’m naïve enough to think that a little imagination isn’t entirely absurd w
 
 **B.** The sarcasm does call the phone’s benefits into question, but that general criticism misses the specific habit the author describes: filling every spare moment with the phone.
 
-**C.** Even a few minutes in a waiting room go to watching videos instead of looking around or letting the mind wander. *En permanence* means “all the time.” The writer worries that **constant use leaves no room for the boredom and observation that feed imagination**.
+**C.** *En permanence* means “all the time.” Watching other people’s creations comes *au détriment de la vôtre*, at the expense of your own imagination. **It’s the harm of using the phone constantly that worries the writer.**
 
 **D.** The supposed importance of social media alerts is ironic. *Au détriment de la vôtre* points to the cost to your own imagination, not admiration for the device.
 
@@ -123,7 +123,7 @@ I’m naïve enough to think that a little imagination isn’t entirely absurd w
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Inexorablement, la cravate perd de sa superbe. Un abandon progressif constaté par Serge Carreira, maître de conférences à Sciences Po Paris et spécialiste du luxe et de la mode : on l’impose de moins en moins de manière systématique à tout le monde au sein d’une entreprise. Toutefois, il existe des secteurs qui résistent à la tendance. Dans le monde de la finance, dans la haute administration, la cravate reste quelque chose de statutaire, estime Serge Carreira. C’est un symbole d’autorité et de ==respect vis-à-vis de ses interlocuteurs, de ses clients==... Un formalisme qui n’est pas toujours très bien compris par les principaux intéressés : Josselin travaille pour une banque d’entreprise, il n’est pas en contact avec les clients et pourtant il doit se plier à la règle.
+Inexorablement, la cravate perd de sa superbe. Un abandon progressif constaté par Serge Carreira, maître de conférences à Sciences Po Paris et spécialiste du luxe et de la mode : on l’impose de moins en moins de manière systématique à tout le monde au sein d’une entreprise. Toutefois, il existe des secteurs qui résistent à la tendance. Dans le monde de la finance, dans la haute administration, la cravate reste quelque chose de statutaire, estime Serge Carreira. C’est un symbole d’autorité et de ==respect vis-à-vis de ses interlocuteurs==, de ses clients... Un formalisme qui n’est pas toujours très bien compris par les principaux intéressés : Josselin travaille pour une banque d’entreprise, il n’est pas en contact avec les clients et pourtant il doit se plier à la règle.
 
 **Question 38.** Pourquoi certains continuent-ils à porter la cravate au travail ?
 
@@ -253,7 +253,7 @@ Through this new university project, the president and his team champion an inno
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Sexistes, les jeux vidéos ? Peut-être que oui, peut être que non. En tout cas, à parcourir les allées de la Paris Games Week, l’œil avisé aura lui-même ==bien du mal à trouver un personnage principal féminin== de jeu vidéo. ==Il y a bien la célébrissime Lara Croft== du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus presque sur mesure pour plaire à un certain nombre de joueurs masculins. Pour le reste, circulez, ==il n’y a - presque - rien d’autre à voir==, si l’on balaye d’un coup de manette de jeu, au mieux, les princesses à sauver, au pire les call-girls de mafioso. Pourtant, l’industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.
+Sexistes, les jeux vidéos ? Peut-être que oui, peut être que non. En tout cas, à parcourir les allées de la Paris Games Week, l’œil avisé aura lui-même ==bien du mal à trouver un personnage principal féminin== de jeu vidéo. Il y a bien la célébrissime Lara Croft du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus presque sur mesure pour plaire à un certain nombre de joueurs masculins. Pour le reste, circulez, il n’y a - presque - rien d’autre à voir, si l’on balaye d’un coup de manette de jeu, au mieux, les princesses à sauver, au pire les call-girls de mafioso. Pourtant, l’industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.
 
 **Question 36.** Quel constat est dressé sur les jeux vidéo ?
 
@@ -377,7 +377,7 @@ Rather than multiplying tests and simulated exercises, some companies choose to 
 
 SUR LE CHEMIN DE LA BIO-CONSTRUCTION
 
-Depuis quelque temps, la conscience écologique s’est considérablement aiguisée. Les particuliers ont même une idée précise de ce qu’ils veulent comme habitat. En conséquence, les projets de logements 100 % écologiques deviennent l’obsession de tous les cabinets d’architectes : construction basse consommation, rénovation énergétique, maison passive... Il s’agit maintenant d’adapter l’offre du marché et d’==élargir les domaines de compétences des professionnels==, ==notamment au sein des entreprises de construction==. D’autant plus que, selon un grand nombre de spécialistes, la construction bio quand elle est mise en œuvre - représente un gain pour tout le monde, pour le promoteur comme pour l’acheteur.
+Depuis quelque temps, la conscience écologique s’est considérablement aiguisée. Les particuliers ont même une idée précise de ce qu’ils veulent comme habitat. En conséquence, les projets de logements 100 % écologiques deviennent l’obsession de tous les cabinets d’architectes : construction basse consommation, rénovation énergétique, maison passive... Il s’agit maintenant d’adapter l’offre du marché et d’==élargir les domaines de compétences des professionnels==, notamment au sein des entreprises de construction. D’autant plus que, selon un grand nombre de spécialistes, la construction bio quand elle est mise en œuvre - représente un gain pour tout le monde, pour le promoteur comme pour l’acheteur.
 
 **Question 34.** Selon l’auteur, quel est le défi de la bio-construction ?
 
@@ -440,7 +440,7 @@ Environmental awareness has sharpened considerably in recent times. Individuals 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Il est important d’alimenter l’imagination des enfants. Dans cette perspective, ==les matériaux les moins finis sont plus intéressants que les jouets sophistiqués, car ils laissent à l’enfant l’espace nécessaire pour tenter de les transformer et pour développer ses capacités créatives==. Il importe également de tenir compte du caractère de chaque enfant. Certains sont entreprenants, d’autres plus contemplatifs. Cela ne signifie pas qu’ils ont un monde intérieur moins riche, mais que leur créativité s’exprime davantage dans la rêverie que dans l’action.
+Il est important d’alimenter l’imagination des enfants. Dans cette perspective, les matériaux les moins finis sont plus intéressants que les jouets sophistiqués, car ils laissent à l’enfant l’espace nécessaire pour tenter de les transformer et pour développer ses capacités créatives. Il importe également de tenir compte du caractère de chaque enfant. Certains sont entreprenants, d’autres plus contemplatifs. Cela ne signifie pas qu’ils ont un monde intérieur moins riche, mais que leur créativité s’exprime davantage dans la rêverie que dans l’action.
 
 Alimenter l’imagination des enfants, c’est ==leur ménager des moments d’ennui où ils auront à se remplir de leur inspiration==.
 
@@ -473,7 +473,7 @@ Nurturing children’s imaginations means making room for moments of boredom tha
 
 **A.** *Certains sont… plus contemplatifs* describes how some children already express creativity. It’s not a recommendation to teach every child to observe more.
 
-**B.** With *les matériaux les moins finis*, the child decides what the materials will become. Even boredom gives children time to think up something to do. In both examples **the children invent the activity themselves**.
+**B.** The writer recommends *des moments d’ennui*, moments when children have nothing planned for them. They then have to draw on *leur inspiration*, their own imagination, to decide what to do. **Give children room to invent their own activities.**
 
 **C.** The writer prefers materials that children can transform themselves. Buying a ready-made educational game doesn’t give them the same freedom to decide what to do.
 
@@ -505,7 +505,7 @@ Nurturing children’s imaginations means making room for moments of boredom tha
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Au début de l’adolescence, vers 11-12 ans, les enfants aspirent à l’autonomie. C’est à cette période que les écrans jouent un rôle important au niveau de leur intégration sociale mais aussi que les risques d’excès se profilent. « ==Les parents doivent abandonner leur position de prescription et passer à une position d’accompagnement== ». Le docteur Huerre leur recommande donc d’==explorer avec leur enfant les jeux qui l’intéressent et la manière qu’il a de circuler sur la toile==, afin de faciliter les échanges. « Au lieu d’avoir peur des jeux vidéo, ==demandez-lui de vous les montrer et n’hésitez pas à jouer avec lui==. Certains procurent un réel plaisir visuel et esthétique » conseille-t-il.
+Au début de l’adolescence, vers 11-12 ans, les enfants aspirent à l’autonomie. C’est à cette période que les écrans jouent un rôle important au niveau de leur intégration sociale mais aussi que les risques d’excès se profilent. « Les parents doivent abandonner leur position de prescription et passer à une position d’accompagnement ». Le docteur Huerre leur recommande donc d’==explorer avec leur enfant les jeux qui l’intéressent et la manière qu’il a de circuler sur la toile==, afin de faciliter les échanges. « Au lieu d’avoir peur des jeux vidéo, demandez-lui de vous les montrer et n’hésitez pas à jouer avec lui. Certains procurent un réel plaisir visuel et esthétique » conseille-t-il.
 
 **Question 32.** Que préconise le médecin aux parents ?
 
@@ -532,7 +532,7 @@ At the start of adolescence, around age 11 or 12, children long for independence
 
 **Answer: A**
 
-**A.** The child shows the parent how a game works, then the parent plays *avec lui*, “with the child.” **That makes the parent a participant in the child’s digital world.**
+**A.** The key word in *explorer avec leur enfant* is *avec*, “with.” The doctor suggests joining in a game or finding out how the child uses the web. **Parents should explore the digital world alongside their child.**
 
 **B.** The doctor acknowledges the risk of too much screen time, but gives no limit. His practical advice is to try a game together.
 
@@ -566,7 +566,7 @@ At the start of adolescence, around age 11 or 12, children long for independence
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-"Il faut te le dire en quelle langue ?" Cette question, que des milliers de mères posent à leur enfant lorsqu’elles veulent se faire écouter, est en fait très sensée (comme tout ce que disent les mères). Des travaux scientifiques récents ont en effet démontré une réalité étonnante nous réfléchissons et prenons des décisions différemment lorsque nous traitons l’information dans une autre langue que notre langue maternelle. Nous comprenons tout aussi bien l’idée ou le problème mais, ==lorsque nous utilisons une autre langue, le résultat est plus réfléchi, moins dicté par les émotions==, plus orienté vers l’utilité.
+"Il faut te le dire en quelle langue ?" Cette question, que des milliers de mères posent à leur enfant lorsqu’elles veulent se faire écouter, est en fait très sensée (comme tout ce que disent les mères). Des travaux scientifiques récents ont en effet démontré une réalité étonnante nous réfléchissons et prenons des décisions différemment lorsque nous traitons l’information dans une autre langue que notre langue maternelle. Nous comprenons tout aussi bien l’idée ou le problème mais, lorsque nous utilisons une autre langue, ==le résultat est plus réfléchi, moins dicté par les émotions==, plus orienté vers l’utilité.
 
 **Question 31.** Que permet l’utilisation d’une langue autre que la langue maternelle ?
 
@@ -627,7 +627,7 @@ At the start of adolescence, around age 11 or 12, children long for independence
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les recherches actuelles sur la motivation indiquent que la confiance en ses capacités permet d’agir efficacement et joue un rôle crucial dans l’engagement et les performances d’un élève. Cette confiance peut varier d’un domaine à l’autre ainsi que d’une matière scolaire à l’autre. Tout comme on peut se sentir très à l’aise avec des instruments de musique mais maladroit sur un terrain de basket, on peut se sentir très compétent en français mais peu brillant en mathématiques. Les recherches ont montré que ==les élèves confiants en leurs capacités dans une matière choisissent de préférence des activités présentant pour eux un défi== et leur donnant l’occasion de développer leurs habiletés. Inversement, ils ont tendance à se désintéresser des activités dans lesquelles ils se sentent peu efficaces.
+Les recherches actuelles sur la motivation indiquent que la confiance en ses capacités permet d’agir efficacement et joue un rôle crucial dans l’engagement et les performances d’un élève. Cette confiance peut varier d’un domaine à l’autre ainsi que d’une matière scolaire à l’autre. Tout comme on peut se sentir très à l’aise avec des instruments de musique mais maladroit sur un terrain de basket, on peut se sentir très compétent en français mais peu brillant en mathématiques. Les recherches ont montré que les élèves confiants en leurs capacités dans une matière ==choisissent de préférence des activités présentant pour eux un défi== et leur donnant l’occasion de développer leurs habiletés. Inversement, ils ont tendance à se désintéresser des activités dans lesquelles ils se sentent peu efficaces.
 
 **Question 30.** Comment réagissent les élèves qui sont à l’aise dans certaines disciplines ?
 
@@ -690,9 +690,9 @@ Current research on motivation indicates that confidence in one’s abilities en
 
 - En tant que philosophe, que répondez-vous à ceux qui s’inquiètent de voir évoluer les jeunes dans l’univers virtuel des nouvelles technologies?
 
-- Rendez-vous compte que la culture est à la portée de chacun ! Quel progrès ! On sait que ==les nouvelles technologies n’activent pas les mêmes régions du cerveau que les livres==. ==Cet organe évolue==, de la même façon qu’il avait déjà révélé des capacités nouvelles lorsqu’on est passé de l’oral à l’écrit. Que faisaient nos neurones avant l’invention de l’écriture ? ==Les facultés cognitives ne sont pas stables== chez l’homme, c’est très intéressant.
+- Rendez-vous compte que la culture est à la portée de chacun ! Quel progrès ! On sait que ==les nouvelles technologies n’activent pas les mêmes régions du cerveau que les livres==. Cet organe évolue, de la même façon qu’il avait déjà révélé des capacités nouvelles lorsqu’on est passé de l’oral à l’écrit. Que faisaient nos neurones avant l’invention de l’écriture ? Les facultés cognitives ne sont pas stables chez l’homme, c’est très intéressant.
 
-C’est ma réponse aux vieux grognons qui accusent les jeunes de ne plus avoir de mémoire. Ils jugent avec les facultés cognitives qui sont les leurs, sans admettre que ==le cerveau évolue==.
+C’est ma réponse aux vieux grognons qui accusent les jeunes de ne plus avoir de mémoire. Ils jugent avec les facultés cognitives qui sont les leurs, sans admettre que le cerveau évolue.
 
 **Question 29.** Quel est l’avis de ce philosophe concernant les nouvelles technologies ?
 
@@ -727,7 +727,7 @@ That’s my answer to the old grouches who accuse young people of no longer havi
 
 **B.** It’s the critics who mention young people’s memory. The philosopher replies that thinking changes, without claiming that short-term memory has improved.
 
-**C.** The passage compares today’s technologies with the shift *de l’oral à l’écrit*, from speech to writing. The references to different regions of the brain show what changes: **the way we process information**.
+**C.** New technologies *n’activent pas les mêmes régions du cerveau que les livres*: they engage different parts of the brain from books. **The way we take in and process information changes with the medium.** That’s what the philosopher means by a change in our cognitive processes.
 
 **D.** *De l’oral à l’écrit* looks back to the invention of writing as an example of change. It isn’t a prediction that writing will disappear.
 
@@ -759,7 +759,7 @@ That’s my answer to the old grouches who accuse young people of no longer havi
 
 L’alpinisme reste une affaire de mâles : les femmes sont très minoritaires en haute montagne et se cantonnent souvent au rôle de second de cordée. Mais au royaume de la testostérone, de la puissance physique et de l’héroïsation, ==une génération de femmes alpinistes est en train de bouleverser la donne==.
 
-En Himalaya, une des performances les plus importantes est l’ascension du Nanga Parbat par Elisabeth Revol. Si son exploit a été éclipsé par une tragédie à la descente, ==elle n’en reste pas moins la première femme à avoir gravi un tel sommet en hiver et en style alpin==. Le message est limpide : ==les femmes ont leur place dans l’élite de l’himalayisme==.
+En Himalaya, une des performances les plus importantes est l’ascension du Nanga Parbat par Elisabeth Revol. Si son exploit a été éclipsé par une tragédie à la descente, elle n’en reste pas moins la première femme à avoir gravi un tel sommet en hiver et en style alpin. Le message est limpide : ==les femmes ont leur place dans l’élite de l’himalayisme==.
 
 **Question 28.** Selon cet article, quelle est la situation des alpinistes femmes ?
 
@@ -822,7 +822,7 @@ In the Himalayas, one of the most significant achievements is Elisabeth Revol’
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Pourrait-on nourrir les 9 milliards d’humains que comptera la Terre en 2050 uniquement par l’agriculture biologique ? Oui, répondent certains chercheurs. Mais selon eux, la tâche sera difficile car pour se défaire des pesticides, des engrais de synthèse et des OGM, il faudrait absolument diminuer la consommation de viande et le gaspillage alimentaire. Et ==même à ces conditions, il resterait encore des obstacles au « tout bio »==. Alors, ==agriculture biologique ou conventionnelle== ? ==Les incertitudes scientifiques demeurent quant à leurs réels impacts sur les rendements== et ==les prédictions sur ce sujet sont encore floues==.
+Pourrait-on nourrir les 9 milliards d’humains que comptera la Terre en 2050 uniquement par l’agriculture biologique ? Oui, répondent certains chercheurs. Mais selon eux, la tâche sera difficile car pour se défaire des pesticides, des engrais de synthèse et des OGM, il faudrait absolument diminuer la consommation de viande et le gaspillage alimentaire. Et même à ces conditions, il resterait encore des obstacles au « tout bio ». Alors, ==agriculture biologique ou conventionnelle== ? ==Les incertitudes scientifiques demeurent quant à leurs réels impacts sur les rendements== et les prédictions sur ce sujet sont encore floues.
 
 **Question 27.** Sur quoi insiste l’auteur de ce texte ?
 
@@ -885,7 +885,7 @@ Could the nine billion people who will inhabit Earth in 2050 be fed solely by or
 
 Supplique pour trouver Brassens au Cimetière marin !
 
-Non, malgré sa chanson bien connue, ==Georges Brassens n’est pas enterré au Cimetière marin==. ==Il repose sous un pin, au cimetière Le Py==. Cela a été dit, écrit des centaines de fois, mais visiblement, les touristes ont du mal à enregistrer l’information. « ==Au Cimetière marin==, nous avons une cinquantaine de personnes toutes les demi-journées qui viennent voir les tombes des hommes célèbres. Et sur ce nombre, ==les trois-quarts nous demandent où se trouve la tombe de Brassens== », dit Michel Cappettat, conservateur des cimetières sétois.
+Non, malgré sa chanson bien connue, ==Georges Brassens n’est pas enterré au Cimetière marin==. Il repose sous un pin, au cimetière Le Py. Cela a été dit, écrit des centaines de fois, mais visiblement, les touristes ont du mal à enregistrer l’information. « ==Au Cimetière marin==, nous avons une cinquantaine de personnes toutes les demi-journées qui viennent voir les tombes des hommes célèbres. Et sur ce nombre, ==les trois-quarts nous demandent où se trouve la tombe de Brassens== », dit Michel Cappettat, conservateur des cimetières sétois.
 
 **Question 26.** Que décrit Michel Cappettat ?
 
@@ -920,7 +920,7 @@ No, despite his famous song, Georges Brassens isn’t buried at the Cimetière m
 
 **C.** The visitors need directions because they’re looking in the wrong cemetery. Nothing suggests the grave is difficult to reach once they’re at Le Py.
 
-**D.** Three out of four visitors who ask about famous graves at the Cimetière marin want to see Brassens’s tomb. He’s buried at Le Py. **They’ve come to the wrong cemetery**, which explains *le malentendu*, the misunderstanding.
+**D.** Of the people who come to see famous graves at the Cimetière marin, three quarters ask about Brassens. Yet *Georges Brassens n’est pas enterré au Cimetière marin*. **They’re looking for his grave in the wrong cemetery.**
 
 </details>
 
@@ -948,7 +948,7 @@ No, despite his famous song, Georges Brassens isn’t buried at the Cimetière m
 <details lang="fr" markdown="1" data-layout="book">
 <summary>Document et question</summary>
 
-Je suis un Parisien de Paris. J’y suis né, en 1840, sous le bon roi Louis-Philippe, dans un milieu d’affaires où l’on affichait un dédain méprisant pour les arts. Mais ma jeunesse s’est écoulée au Havre, où mon père s’était installé, vers 1845, pour suivre ses intérêts de plus près, et cette jeunesse a été essentiellement vagabonde. J’étais ==un indiscipliné de naissance== ; ==on n’a jamais pu me plier, même dans ma petite enfance, à une règle==. C’est chez moi que j’ai appris le peu que je sais.
+Je suis un Parisien de Paris. J’y suis né, en 1840, sous le bon roi Louis-Philippe, dans un milieu d’affaires où l’on affichait un dédain méprisant pour les arts. Mais ma jeunesse s’est écoulée au Havre, où mon père s’était installé, vers 1845, pour suivre ses intérêts de plus près, et cette jeunesse a été essentiellement vagabonde. J’étais un indiscipliné de naissance ; ==on n’a jamais pu me plier, même dans ma petite enfance, à une règle==. C’est chez moi que j’ai appris le peu que je sais.
 
 **Question 25.** Comment cet homme décrit-il l’enfant qu’il était ?
 
@@ -1009,7 +1009,7 @@ I’m a Parisian born and bred. I was born there in 1840, under good King Louis-
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==On les appelle « farfadets »== ou encore « sylphes rouges». Les spécialistes les rangent parmi les ==phénomènes lumineux éphémères==. Et ces apparitions trompent leur monde. On les prenait, à tort, pour des lueurs émises par des ovnis. Or, selon les recherches menées par une équipe de jeunes diplômés, ==ces lueurs proviendraient d’orages== grondant dans la haute atmosphère entre 50 et 120 kilomètres d’altitude. Ceux-ci engendreraient, l’espace de quelques millisecondes, des phénomènes de fluorescence optique « dansant » dans l’espace.
+On les appelle « farfadets » ou encore « sylphes rouges». Les spécialistes les rangent parmi les phénomènes lumineux éphémères. Et ces apparitions trompent leur monde. On les prenait, à tort, pour des lueurs émises par des ovnis. Or, selon les recherches menées par une équipe de jeunes diplômés, ==ces lueurs proviendraient d’orages== grondant dans la haute atmosphère entre 50 et 120 kilomètres d’altitude. Ceux-ci engendreraient, l’espace de quelques millisecondes, des phénomènes de fluorescence optique « dansant » dans l’espace.
 
 **Question 24.** À quoi fait référence le terme de « farfadets » extrait ?
 
@@ -1070,7 +1070,7 @@ They are called “sprites” or “red sprites.” Specialists classify them as
 <details lang="fr" markdown="1" data-layout="book">
 <summary>Document et question</summary>
 
-Un jour, en réfléchissant aux raisons qui m’avaient éloigné d’une carrière universitaire pourtant bien partie afin de me consacrer à mon travail de médecin praticien, j’ai compris que mon choix tenait en partie au fait que l’==on riait beaucoup plus au contact des êtres humains plongés dans la vie qu’au contact des chercheurs==. Comme un animal qui migre vers le sud en hiver, j’avais suivi le soleil de cette vibration ==qui fabrique du bonheur, du lien==, de la santé.
+Un jour, en réfléchissant aux raisons qui m’avaient éloigné d’une carrière universitaire pourtant bien partie afin de me consacrer à mon travail de médecin praticien, j’ai compris que ==mon choix tenait en partie au fait que l’on riait beaucoup plus au contact des êtres humains plongés dans la vie qu’au contact des chercheurs==. Comme un animal qui migre vers le sud en hiver, j’avais suivi le soleil de cette vibration qui fabrique du bonheur, du lien, de la santé.
 
 Je ne l’ai jamais regretté.
 
@@ -1105,7 +1105,7 @@ I have never regretted it.
 
 **B.** *Comme un animal* signals a comparison. The doctor was drawn to human contact as a migrating animal is drawn to the sun; he didn’t change countries.
 
-**C.** The doctor remembers laughing more when he was in contact with people. What he wanted was *du lien*, a connection with others. Clinical work gave him **the everyday human interaction he missed in research**.
+**C.** The doctor laughed more *au contact des êtres humains plongés dans la vie*, spending time with people going about their lives, than with researchers. **It was that daily human connection that drew him to treating patients.**
 
 **D.** The rewards he names are *du bonheur, du lien, de la santé*: happiness, connection and health. None involves other people admiring his professional status.
 
@@ -1135,7 +1135,7 @@ I have never regretted it.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Ce matin, les collègues de Barbara auront peut-être la chance d’avoir des croissants en arrivant au bureau. Cette jeune cadre passe régulièrement chercher des viennoiseries dans un hôtel situé à côté de son lieu de travail. L’hôtel participe à une opération actuellement en vogue en France. Le principe ? Par le biais d’une application mobile, l’utilisateur peut accéder à plus de 1500 enseignes dans trente villes en France qui ==cèdent leurs produits invendus au moins à moitié prix==. On peut même connaître l’heure de collecte fixée par le commerçant de son choix. ==L’application, qui aurait déjà « sauvé » 65 000 repas==, satisfait les acheteurs qui bénéficient des promotions et ==les commerçants qui n’ont plus à regretter de devoir jeter des produits== faits à la main avec d’excellentes matières premières.
+Ce matin, les collègues de Barbara auront peut-être la chance d’avoir des croissants en arrivant au bureau. Cette jeune cadre passe régulièrement chercher des viennoiseries dans un hôtel situé à côté de son lieu de travail. L’hôtel participe à une opération actuellement en vogue en France. Le principe ? Par le biais d’une application mobile, l’utilisateur peut accéder à plus de 1500 enseignes dans trente villes en France qui cèdent leurs produits invendus au moins à moitié prix. On peut même connaître l’heure de collecte fixée par le commerçant de son choix. ==L’application, qui aurait déjà « sauvé » 65 000 repas==, satisfait les acheteurs qui bénéficient des promotions et les commerçants qui n’ont plus à regretter de devoir jeter des produits faits à la main avec d’excellentes matières premières.
 
 **Question 22.** Que permet l’application ?
 
@@ -1162,7 +1162,7 @@ This morning Barbara’s colleagues may be lucky enough to have croissants waiti
 
 **Answer: A**
 
-**A.** *Produits invendus* are foods the shop hasn’t sold. Offering them at a discount lets someone buy and eat them before the shop has to throw them away. That’s how **the scheme reduces food waste**.
+**A.** The app is said to have *« sauvé » 65 000 repas*. Shops sell unsold food at a discount rather than throwing it away, so **fewer meals go to waste**.
 
 **B.** Barbara *passe régulièrement chercher* the pastries: she collects them herself. Her colleagues may eat them at the office, but the app hasn’t arranged a delivery there.
 
@@ -1259,7 +1259,7 @@ The switch to winter time is much easier to handle than the switch to summer tim
 
 Quelle est la principale ressource qui manque aux chercheurs ? Le temps.
 
-« ==Informatiser les données de l’herbier== du Muséum d’histoire naturelle aurait pris cinq cents ans à un chercheur », explique Marc Pignal, botaniste au Muséum. Le Muséum a donc trouvé une alternative : ==une plate-forme sur laquelle les internautes sont invités à retranscrire les informations répertoriées sur les étiquettes des plantes== et que l’apprenti botaniste, après avoir ouvert un compte, retrouve sur une photo d’une page de l’herbier national.
+« Informatiser les données de l’herbier du Muséum d’histoire naturelle aurait pris cinq cents ans à un chercheur », explique Marc Pignal, botaniste au Muséum. Le Muséum a donc trouvé une alternative : ==une plate-forme sur laquelle les internautes sont invités à retranscrire les informations== répertoriées sur les étiquettes des plantes et que l’apprenti botaniste, après avoir ouvert un compte, retrouve sur une photo d’une page de l’herbier national.
 
 **Question 20.** Qu’a décidé de faire en ligne le Muséum d’histoire naturelle ?
 
@@ -1324,7 +1324,7 @@ What main resource do researchers lack? Time.
 
 La peur de se tromper est excessivement élevée chez les jeunes Français. En témoigne leur comportement face aux QCM : alors qu’ils maîtrisent les connaissances mieux que la moyenne des candidats de toutes nationalités, ils préfèrent ne rien répondre plutôt que risquer de mal répondre.
 
-C’est bien que ==l’erreur est trop peu valorisée dans leur formation== et même considérée comme un drame. Il faudrait leur rappeler combien les génies, les savants mais aussi les artistes se sont trompés. Leur faire découvrir ==tout ce qu’ils ont compris en se penchant sur leurs erreurs==, ==tout ce qu’ils n’auraient jamais compris s’ils ne s’étaient pas trompés==.
+C’est bien que ==l’erreur est trop peu valorisée dans leur formation== et même considérée comme un drame. Il faudrait leur rappeler combien les génies, les savants mais aussi les artistes se sont trompés. Leur faire découvrir ==tout ce qu’ils ont compris en se penchant sur leurs erreurs==, tout ce qu’ils n’auraient jamais compris s’ils ne s’étaient pas trompés.
 
 **Question 19.** Dans cet article, que dit-on sur l’erreur ?
 
@@ -1387,9 +1387,9 @@ This clearly shows that mistakes are not valued enough in their education and ar
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Pendant tout l’été, votre supermarché organise ==un concours gratuit pour gagner des milliers d’articles== livres, places de spectacles pour enfants, dîners au restaurant, entrées pour activités en plein air.
+Pendant tout l’été, votre supermarché organise ==un concours== gratuit pour gagner des milliers d’articles livres, places de spectacles pour enfants, dîners au restaurant, entrées pour activités en plein air.
 
-==Complétez votre bulletin et envoyez-le== à : special.ete@monsupermarche.com
+Complétez votre bulletin et envoyez-le à : special.ete@monsupermarche.com
 
 **Question 18.** Qu’est-ce que ce supermarché propose à ses clients ?
 
@@ -1422,7 +1422,7 @@ Complete your entry form and send it to: special.ete@monsupermarche.com
 
 **B.** *Pendant tout l’été* tells you when the competition runs. The prizes include books, tickets and meals, but no holiday.
 
-**C.** The customer fills in an entry form, *un bulletin*, for a chance to win. That makes the offer **a prize competition**, *un jeu*. The items on offer are prizes, not things every customer gets.
+**C.** *Un concours* is a competition. Customers fill in an entry form for a chance to win a prize. **They’re being invited to play a game**, not promised a gift with every purchase.
 
 **D.** Tickets to shows are among the things customers might win. The store is asking for entries, not inviting customers to a party.
 
@@ -1452,7 +1452,7 @@ Complete your entry form and send it to: special.ete@monsupermarche.com
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Par correspondance les produits de beauté sont souvent moins chers, car vous pouvez bénéficier de cadeaux gratuits. Attention, toutefois : ==vérifiez toujours que le montant du cadeau ou de la réduction est supérieur aux frais de port exigés==. ==Sinon, votre achat risque de vous coûter plus cher que vous ne le pensiez==. Certains laboratoires ont des offres particulièrement intéressantes (jusqu’à 50% de réduction ou 2 produits pour le prix d’un, ce qui revient au même !) De plus, à partir d’un certain montant d’achats vous ne payez pas de frais de port : alors, pensez à grouper vos achats avec des amis !
+Par correspondance les produits de beauté sont souvent moins chers, car vous pouvez bénéficier de cadeaux gratuits. Attention, toutefois : vérifiez toujours que ==le montant du cadeau ou de la réduction est supérieur aux frais de port exigés==. ==Sinon, votre achat risque de vous coûter plus cher== que vous ne le pensiez. Certains laboratoires ont des offres particulièrement intéressantes (jusqu’à 50% de réduction ou 2 produits pour le prix d’un, ce qui revient au même !) De plus, à partir d’un certain montant d’achats vous ne payez pas de frais de port : alors, pensez à grouper vos achats avec des amis !
 
 **Question 17.** Pourquoi faut-il se méfier en achetant des produits beauté par correspondance ?
 
@@ -1576,7 +1576,7 @@ All staff are strongly encouraged to attend the meeting on Friday, May 4 at 10 a
 
 Une page se tourne ou plutôt ne se tournera plus pour les députés. ==Des tablettes numériques remplacent désormais les épaisses liasses de papier==.
 
-Depuis leur arrivée en juin, beaucoup de nouveaux députés ==se sont émus de la quantité de papier utilisée== pendant l’examen des textes, avec des ==amendements systématiquement imprimés==. Avec environ ==52000 paquets utilisés chaque année==, l’Assemblée est gourmande en feuilles, même si ce chiffre a déjà énormément diminué depuis 5 ans avec la dématérialisation de certains travaux.
+Depuis leur arrivée en juin, beaucoup de nouveaux députés ==se sont émus de la quantité de papier utilisée== pendant l’examen des textes, avec des amendements systématiquement imprimés. Avec environ 52000 paquets utilisés chaque année, l’Assemblée est gourmande en feuilles, même si ce chiffre a déjà énormément diminué depuis 5 ans avec la dématérialisation de certains travaux.
 
 **Question 15.** Pourquoi les députés utilisent-ils des tablettes ?
 
@@ -1611,7 +1611,7 @@ Since arriving in June, many new members have been dismayed at the amount of pap
 
 **C.** *Systématiquement imprimés* tells us every amendment was printed, not that it took too long to read. The tablets replace printouts.
 
-**D.** The amendments were *systématiquement imprimés*: every one was printed. Reading them on tablets replaces those stacks of printouts. **The change saves paper.**
+**D.** *Les épaisses liasses de papier* are thick stacks of printouts. The MPs were concerned about how much paper they used. **Reading the documents on tablets instead reduces the amount they need to print.**
 
 </details>
 
@@ -1639,7 +1639,7 @@ Since arriving in June, many new members have been dismayed at the amount of pap
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Ah ! Le bel été ! Para ==trente-cinq degrés à l’ombre==, les enfants réclament le goûter après la baignade et coup de chance, le vendeur de beignets se profile à l’horizon. Résultat : ==visite aux urgences car les beignets à la crème avaient passé la journée au soleil==. Des histoires comme celle-là circulent dans toutes les associations de consommateurs.
+Ah ! Le bel été ! Para trente-cinq degrés à l’ombre, les enfants réclament le goûter après la baignade et coup de chance, le vendeur de beignets se profile à l’horizon. Résultat : ==visite aux urgences car les beignets à la crème avaient passé la journée au soleil==. Des histoires comme celle-là circulent dans toutes les associations de consommateurs.
 
 La direction générale de la répression des fraudes dresse tout de même un bilan encourageant. Peu d’endroits publics échappent aux vérifications et les escroqueries ont diminué. Mais tout de même, en matière d’hygiène le bon sens du consommateur doit prévaloir et lui permettre de prévenir tout incident.
 
@@ -1765,7 +1765,7 @@ Hello, I ordered a dress (reference 35100) on your website “mamode.com” two 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-On savait déjà que le chocolat était bon pour la tension. Les scientifiques affirment maintenant qu’« ==une consommation de chocolat pourrait être une stratégie efficace de protection contre les rayons du soleil== ». Pour cela, il n’est pas nécessaire de recouvrir son corps de cacao: d’après les chercheurs, ==il suffirait de consommer trois carrés par jour== pour bénéficier des bienfaits du chocolat. Cela n’empêche pas de se protéger avec de la crème solaire et d’avoir une bonne alimentation.
+On savait déjà que le chocolat était bon pour la tension. Les scientifiques affirment maintenant qu’« une consommation de chocolat pourrait être une stratégie efficace de protection contre les rayons du soleil ». Pour cela, il n’est pas nécessaire de recouvrir son corps de cacao: d’après les chercheurs, ==il suffirait de consommer trois carrés par jour pour bénéficier des bienfaits du chocolat==. Cela n’empêche pas de se protéger avec de la crème solaire et d’avoir une bonne alimentation.
 
 **Question 12.** Que conseillent ces chercheurs pour se protéger du soleil ?
 
@@ -1828,7 +1828,7 @@ It was already known that chocolate was good for blood pressure. Scientists now 
 
 Le département d’études anglo-américaines, en collaboration avec l’université de Houston, organise la semaine du cinéma.
 
-==Les étudiant(e)s intéressé(e)s peuvent faire un exposé sur un film au choix==.
+Les étudiant(e)s intéressé(e)s peuvent ==faire un exposé sur un film== au choix.
 
 Le meilleur exposé sera publié dans le journal de l’université partenaire.
 
@@ -2009,7 +2009,7 @@ Jean
 
 **Answer: A**
 
-**A.** Sales at the markets are going so well that Jean wants to stay in Montélimar another week. Asking someone else to go to the Biotopia meeting *à ma place*, “in my place,” **lets him carry on selling**.
+**A.** *Je reste à Montélimar une semaine de plus* means Jean is staying for another week. *Parce que* tells us why: sales at the markets are going very well. **He’s staying to carry on selling.**
 
 **B.** Jean says *une semaine de plus*, one more week. He’s extending a stay, not moving to Montélimar permanently.
 
@@ -2108,7 +2108,7 @@ Join the party: bring cakes, drinks and your good spirits!
 
 ==Devenez reporter pour le mensuel de notre ville== !
 
-==Envoyez-nous votre article== sur les thèmes suivants : vie du quartier, sport, cuisine, poésie... ==S’il est sélectionné, il sera publié le mois prochain==. Notre contact : publications@nanterre.fr
+Envoyez-nous votre article sur les thèmes suivants : vie du quartier, sport, cuisine, poésie... S’il est sélectionné, il sera publié le mois prochain. Notre contact : publications@nanterre.fr
 
 **Question 7.** Qui a écrit cette proposition ?
 
@@ -2176,7 +2176,7 @@ De : cannelle@lilo.com
 
 Salut Elke,
 
-C’est bientôt la fête de nos 20 ans de mariage ! Beaucoup d’invités viendront avec ==leurs enfants==. Comme tu adores ==les petits==, ==pourrais-tu t’occuper d’eux en journée== ? Quand ils seront couchés, nous pourrons danser tous ensemble !
+C’est bientôt la fête de nos 20 ans de mariage ! Beaucoup d’invités viendront avec ==leurs enfants==. Comme tu adores les petits, ==pourrais-tu t’occuper d’eux== en journée ? Quand ils seront couchés, nous pourrons danser tous ensemble !
 
 Merci, bisous.
 
@@ -2252,7 +2252,7 @@ Cannelle
 
 Salon gastronomique le 17 mars.
 
-Venez à la rencontre des ==agriculteurs, producteurs et chefs de votre région== ! Vous pourrez discuter avec eux et ==goûter leurs délicieux produits : pommes, fromages, beurre, miel==, etc. !
+Venez à la rencontre des ==agriculteurs, producteurs et chefs de votre région== ! Vous pourrez discuter avec eux et ==goûter leurs délicieux produits== : pommes, fromages, beurre, miel, etc. !
 
 Participez au concours de la meilleure recette !
 
@@ -2532,7 +2532,7 @@ Laura
 
 Vous êtes étudiant, vous cherchez un logement, et vous aimez aider les autres ?
 
-==Pourquoi ne pas vivre chez une personne âgée pendant vos études== ?
+Pourquoi ne pas ==vivre chez une personne âgée== pendant vos études ?
 
 Plus d’informations sur jeunes.gouv.fr.
 

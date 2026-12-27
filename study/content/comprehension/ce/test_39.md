@@ -64,7 +64,7 @@ In Q25 and Q28, pause just before *toutefois* and *or*. Make a prediction, then 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le nombre de travailleurs indépendants progresse. Il devient simple d’être à son compte, avec pour unique outil un ordinateur. ==Mais le risque est de se retrouver coupé des autres==. Or, ==notre créativité et notre productivité sont dépendantes des rencontres que nous faisons==. ==Conserver un lien social est indispensable à notre bien-être, donc à notre travail==.
+Le nombre de travailleurs indépendants progresse. Il devient simple d’être à son compte, avec pour unique outil un ordinateur. Mais ==le risque est de se retrouver coupé des autres==. Or, notre créativité et notre productivité sont dépendantes des rencontres que nous faisons. ==Conserver un lien social est indispensable à notre bien-être, donc à notre travail==.
 
 L’espace partagé de travail se présente comme une solution : il favorise les moments de détente et les contacts professionnels. D’ailleurs, les travailleurs utilisant ces espaces s’associent souvent temporairement pour répondre à une mission. Ces aménagements pourraient donc devenir essentiels à de nombreux jeunes diplômés.
 
@@ -135,7 +135,7 @@ Utiliser la comédie, le mime ou la danse ==pour sensibiliser les riverains, les
 
 Telle est la mission novatrice des Pierrots de la nuit, ces nouvelles « brigades d’intervention artistiques nocturnes » qui sensibilisent le public de nuit.
 
-L’originalité de la méthode interpelle. Les noctambules s’interrogent : qui sont les Pierrots de la nuit ? Que font-ils et pourquoi ? L’art de rue n’est pas ressenti comme une agression, en revanche, il force l’écoute et le respect. ==Le silence n’est pas une répression, mais une forme de partage==.
+L’originalité de la méthode interpelle. Les noctambules s’interrogent : qui sont les Pierrots de la nuit ? Que font-ils et pourquoi ? L’art de rue n’est pas ressenti comme une agression, en revanche, il force l’écoute et le respect. Le silence n’est pas une répression, mais une forme de partage.
 
 **Question 38.** Quel est l’objectif poursuivi par les Pierrots de la nuit ?
 
@@ -166,7 +166,7 @@ Their unusual approach catches people’s attention. Night owls wonder: who are 
 
 **Answer: A**
 
-**A.** The problem is *les nuisances sonores*. The performers get people out at night to listen without feeling attacked. Calling quiet *une forme de partage* points to **sharing a neighbourhood so that some people can go out while others can rest**.
+**A.** *Les riverains* are local residents and *les usagers de la nuit* are people out at night. By drawing both groups’ attention to *nuisances sonores*, noise that disturbs others, the performers hope to **make it easier for people to enjoy a night out without keeping their neighbours awake**.
 
 **B.** The acts do draw attention. That’s how the performers get people to notice the noise problem, not a campaign to build an audience for street theatre.
 
@@ -205,7 +205,7 @@ Les champs de mise en œuvre des robots sont légion : production, services, ges
 
 Un univers professionnel où tout serait régi par des robots ? Voilà qui est encore loin de la réalité.
 
-Si l’automatisation a fait disparaître des emplois, elle en a aussi créé d’autres. ==Surtout, elle a bouleversé le fonctionnement de l’entreprise==, faisant peser une forte pression sur ==les salariés, tenus de maintenir la continuité de la production dans des processus toujours plus complexes==.
+Si l’automatisation a fait disparaître des emplois, elle en a aussi créé d’autres. Surtout, ==elle a bouleversé le fonctionnement de l’entreprise==, faisant peser une forte pression sur les salariés, tenus de maintenir la continuité de la production dans des processus toujours plus complexes.
 
 **Question 37.** Quelle est la conséquence de la robotisation dans le monde professionnel ?
 
@@ -242,7 +242,7 @@ Although automation has eliminated jobs, it has also created others. Above all, 
 
 **C.** Jobs have been both lost and created. Without figures for each, you can’t conclude that rising unemployment has been stopped.
 
-**D.** After *surtout*, the writer describes what companies now require of people: keeping production going through increasingly complex operations. **That changes the way work is organized and the demands placed on staff.**
+**D.** *Bouleverser* means to change something radically. Here it’s *le fonctionnement de l’entreprise*, the way the company operates, that has changed. **Automation has reorganized how people work.**
 
 </details>
 
@@ -271,9 +271,9 @@ Although automation has eliminated jobs, it has also created others. Above all, 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Imaginez un instant que ==nos espaces de travail soient inadaptés à la moitié des salariés== : vous trouverez cela pour le moins troublant, voire inacceptable. C’est pourtant le cas pour les personnes introverties qui, selon des recherches, représentent entre un tiers et la moitié de la population mondiale.
+Imaginez un instant que nos espaces de travail soient inadaptés à la moitié des salariés : vous trouverez cela pour le moins troublant, voire inacceptable. C’est pourtant le cas pour les personnes introverties qui, selon des recherches, représentent entre un tiers et la moitié de la population mondiale.
 
-==Travail de groupe, réseaux sociaux, « open space » : l’économie moderne exige d’interagir==, faisant de l’aisance en public un avantage non négligeable dans le milieu professionnel. ==Les cultures d’entreprises qui mettent constamment en avant les échanges avec autrui finissent par dévaloriser l’identité des introvertis dont les capacités ne sont pas suffisamment sollicitées==.
+Travail de groupe, réseaux sociaux, « open space » : l’économie moderne exige d’interagir, faisant de l’aisance en public un avantage non négligeable dans le milieu professionnel. ==Les cultures d’entreprises qui mettent constamment en avant les échanges avec autrui finissent par dévaloriser l’identité des introvertis== dont les capacités ne sont pas suffisamment sollicitées.
 
 D’après actualites-du-jour.eu.
 
@@ -312,7 +312,7 @@ Group work, social networks, open-plan offices: the modern economy demands inter
 
 **C.** Social networks appear alongside group work and open offices because all three encourage interaction. Nothing suggests that introverts don’t know how to use the technology or need training.
 
-**D.** *Travail de groupe* and the need to interact favour employees who are comfortable speaking in public. Introverts’ abilities *ne sont pas suffisamment sollicitées*, aren’t used enough. **The writer questions how workplaces organize work**, not the employees’ skills.
+**D.** The phrase *les échanges avec autrui* means interaction with other people. Workplaces that constantly favour this way of working can overlook what introverts have to offer. **The writer is criticizing how work is organized**, not the abilities of introverts.
 
 </details>
 
@@ -345,9 +345,9 @@ Group work, social networks, open-plan offices: the modern economy demands inter
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’homme est de noir vêtu. Son crâne, nu, joue avec la lumière. Tout est dit, tout est là, dans ce jeu d’ombre et de clarté qui fait d’un bâtisseur un poète. Jean Nouvel façonne le mystère pour insuffler du vivant aux édifices au cœur de pierre et ==bâtit sans dénaturer==.
+L’homme est de noir vêtu. Son crâne, nu, joue avec la lumière. Tout est dit, tout est là, dans ce jeu d’ombre et de clarté qui fait d’un bâtisseur un poète. Jean Nouvel façonne le mystère pour insuffler du vivant aux édifices au cœur de pierre et bâtit sans dénaturer.
 
-Cet architecte éclairé n’exige rien, il convie cette émotion, suscite une apparition. Pour sa dernière création, l’œil découvre une ville-musée aux formes douces, un dôme qui semble né des mains d’une dentellière. Le dôme repose sur quatre piliers pour gagner en légèreté et ==s’allier au paysage, trait d’union avec les nuages==.
+Cet architecte éclairé n’exige rien, il convie cette émotion, suscite une apparition. Pour sa dernière création, l’œil découvre une ville-musée aux formes douces, un dôme qui semble né des mains d’une dentellière. Le dôme repose sur quatre piliers pour gagner en légèreté et ==s’allier au paysage==, trait d’union avec les nuages.
 
 **Question 35.** Quelle particularité de Jean Nouvel est louée dans cet article ?
 
@@ -417,7 +417,7 @@ This enlightened architect demands nothing. He invites us to feel that emotion a
 
 SUR LE CHEMIN DE LA BIO-CONSTRUCTION
 
-Depuis quelque temps, la conscience écologique s’est considérablement aiguisée. Les particuliers ont même une idée précise de ce qu’ils veulent comme habitat. En conséquence, les projets de logements 100 % écologiques deviennent l’obsession de tous les cabinets d’architectes : construction basse consommation, rénovation énergétique, maison passive... Il s’agit maintenant d’adapter l’offre du marché et d’==élargir les domaines de compétences des professionnels, notamment au sein des entreprises de construction==. D’autant plus que, selon un grand nombre de spécialistes, la construction – quand elle est mise en œuvre – représente un gain pour tout le monde, pour le promoteur comme pour l’acheteur.
+Depuis quelque temps, la conscience écologique s’est considérablement aiguisée. Les particuliers ont même une idée précise de ce qu’ils veulent comme habitat. En conséquence, les projets de logements 100 % écologiques deviennent l’obsession de tous les cabinets d’architectes : construction basse consommation, rénovation énergétique, maison passive... Il s’agit maintenant d’adapter l’offre du marché et d’==élargir les domaines de compétences des professionnels==, notamment au sein des entreprises de construction. D’autant plus que, selon un grand nombre de spécialistes, la construction – quand elle est mise en œuvre – représente un gain pour tout le monde, pour le promoteur comme pour l’acheteur.
 
 **Question 34.** Selon l’auteur, quel est le défi de la bio-construction ?
 
@@ -552,7 +552,7 @@ Le numérique bouleverse profondément l’enseignement, mais, d’après le phi
 
 Ainsi, les élèves sont de plus en plus en contact avec des sources hétéroclites et cela constitue un changement majeur en termes pédagogiques.
 
-==L’enseignant est alors celui qui va expliquer qu’il existe plusieurs versions d’une même chose et que savoir, c’est se confronter à l’incertitude et non réciter bêtement des connaissances==.
+L’enseignant est alors celui qui va ==expliquer qu’il existe plusieurs versions d’une même chose et que savoir, c’est se confronter à l’incertitude et non réciter bêtement des connaissances==.
 
 **Question 32.** Selon Marcel Gauchet, quel va être le rôle de l’enseignant auprès des élèves ?
 
@@ -620,7 +620,7 @@ The teacher’s role then is to explain that there are several versions of the s
 <summary>Document et question</summary>
 
 Là où leurs prédécesseurs rêvaient d’un contrat à durée indéterminée, les Millennials (génération née entre 1980 et 2000) sont en quête d’expériences diversifiées. Beaucoup ont déjà connu le chômage et ont conscience de l’obsolescence de leurs compétences et de leur diplôme, d’où leur sentiment de n’avoir rien à perdre.
-==L’heure n’est plus à la relation de subordination, mais à la coopération==. Au quotidien, il y a de quoi déconcerter les managers… ==Un Millennial accepte qu’on lui explique le sens du travail mais pas la manière de le faire==. Face à ces collaborateurs qui font rimer bien-être professionnel avec connexion, confiance, autonomie et flexibilité, ==il faut en finir avec le syndrome de la hiérarchie pyramidale==.
+==L’heure n’est plus à la relation de subordination, mais à la coopération==. Au quotidien, il y a de quoi déconcerter les managers… Un Millennial accepte qu’on lui explique le sens du travail mais pas la manière de le faire. Face à ces collaborateurs qui font rimer bien-être professionnel avec connexion, confiance, autonomie et flexibilité, il faut en finir avec le syndrome de la hiérarchie pyramidale.
 
 **Question 31.** Qu’apprend-on sur les Millennials dans le monde du travail ?
 
@@ -648,7 +648,7 @@ The time for subordination is over; the time for cooperation has arrived. In eve
 
 **Answer: A**
 
-**A.** A manager can explain *le sens du travail*, but the employee wants to decide *la manière de le faire*. **That changes who has authority over everyday decisions.** It’s the shift from taking orders to cooperating that the writer describes.
+**A.** *Subordination* means taking orders from someone above you. *Coopération* means working things out together. Millennials want a say in how they do their jobs, so **they’re changing how authority works in the workplace**.
 
 **B.** These workers want more say over their tasks. We don’t learn whether they would turn down a position with more responsibility.
 
@@ -685,7 +685,7 @@ Quelques astuces pour optimiser les révisions.
 
 Lors des révisions pour un examen, l’acquisition des connaissances s’opère plus facilement en jonglant avec la mémoire visuelle et la mémoire auditive. Comme la part des deux peut varier d’une personne à l’autre, c’est à chacun de mesurer la méthode qui lui paraît la plus efficace.
 
-==Il est inutile d’intégrer des notions par cœur : mieux vaut se détacher des termes employés, pour s’approprier les connaissances et les exprimer différemment==. Enfin, une bonne hygiène de vie et des activités variées constituent un gage de réussite et permettent de limiter le stress : il est indispensable de s’aérer l’esprit et de faire des pauses.
+==Il est inutile d’intégrer des notions par cœur== : mieux vaut se détacher des termes employés, ==pour s’approprier les connaissances et les exprimer différemment==. Enfin, une bonne hygiène de vie et des activités variées constituent un gage de réussite et permettent de limiter le stress : il est indispensable de s’aérer l’esprit et de faire des pauses.
 
 **Question 30.** D’après cette personne, que faut-il éviter de faire quand on révise ?
 
@@ -831,7 +831,7 @@ quand on vit en couple ?
 
 Depuis quelques décennies, de nombreuses recherches concernant le bien-être sont menées sur les facteurs sociaux et psychologiques qui favorisent ou non le bonheur.
 
-On pourrait penser que le bien-être est un phénomène subjectif, inaccessible donc à l’investigation scientifique et à la mesure. ==Or, grâce à des instruments divers mis en place depuis plus de trente ans== ==pour mesurer le niveau de satisfaction de vie des individus et des populations==, ==des méthodologies diverses ont été mises au point== pour permettre de ==mesurer la qualité de vie telle qu’elle est perçue==.
+On pourrait penser que le bien-être est un phénomène subjectif, inaccessible donc à l’investigation scientifique et à la mesure. Or, grâce à ==des instruments divers mis en place== depuis plus de trente ans ==pour mesurer le niveau de satisfaction de vie== des individus et des populations, des méthodologies diverses ont été mises au point pour permettre de mesurer la qualité de vie telle qu’elle est perçue.
 
 **Question 28.** Qu’apprend-on sur le bien-être dans cet article ?
 
@@ -902,9 +902,9 @@ You might think that well-being is subjective and therefore beyond the reach of 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Quand on choisit une voiture, on compare les prix et les performances avant de faire son choix. Mais quand il s’agit d’une prothèse de hanche ou de sein, on prend ce que le spécialiste impose. On ne se sent souvent ni le droit, ni le courage, ni la capacité de vérifier si le matériel proposé est le plus adapté ou si le médecin est sous influence des fabricants. Ce qui explique ==cette confiance totale accordée au médecin==.
+Quand on choisit une voiture, on compare les prix et les performances avant de faire son choix. Mais quand il s’agit d’une prothèse de hanche ou de sein, on prend ce que le spécialiste impose. On ne se sent souvent ni le droit, ni le courage, ni la capacité de vérifier si le matériel proposé est le plus adapté ou si le médecin est sous influence des fabricants. Ce qui explique cette confiance totale accordée au médecin.
 
-Cet abandon du patient à son médecin ou à l’hôpital ==exige donc en retour une éthique et un professionnalisme sans faille== de l’univers médical qui doit notamment ==se protéger du marketing très agressif des fabricants== du matériel.
+Cet abandon du patient à son médecin ou à l’hôpital ==exige donc en retour une éthique et un professionnalisme sans faille de l’univers médical== qui doit notamment se protéger du marketing très agressif des fabricants du matériel.
 
 D’après Le Soir
 
@@ -979,7 +979,7 @@ FILM DOCUMENTAIRE
 
 « TISSEUSES DE RÊVES »
 
-Mères, filles, grand-mères, une poignée de femmes berbères travaillent dur aux tâches domestiques comme à la fabrication de tapis traditionnels. Dans une économie autarcique, ==elles restent sans autonomie financière, ni reconnaissance de leur talent==. ==Elles veulent farouchement s’arracher à leur condition== et offrir études et avenir à leurs enfants.
+Mères, filles, grand-mères, une poignée de femmes berbères travaillent dur aux tâches domestiques comme à la fabrication de tapis traditionnels. Dans une économie autarcique, ==elles restent sans autonomie financière==, ni reconnaissance de leur talent. ==Elles veulent farouchement s’arracher à leur condition== et offrir études et avenir à leurs enfants.
 
 D’Essaouira, sur la côte atlantique, leur parviennent les nouvelles de femmes, semblables à elles, qui ont créé des coopératives de production d’huile d’Argan et changé leurs vies. Taaborth et Erkia partent en exploratrices et, éblouies, rapportent à leurs sœurs les images de ce premier voyage hors de leurs montagnes et un espoir.
 
@@ -1060,7 +1060,7 @@ From Essaouira on the Atlantic coast, news reaches them of women like themselves
 
 Le syndrome d’épuisement professionnel est-il uniquement lié au monde du travail ? Si l’on considère la sphère privée, certains médecins préfèrent utiliser le terme de surcharge mentale. Pour le docteur Marie-Pierre Guilho-Bailly, médecin-psychiatre spécialisée en pathologie professionnelle, il est indispensable de ne pas étendre le concept de ce syndrome à toutes les situations d’épuisement engendrées par la vie personnelle, familiale ou sociale.
 
-À son sens, le seul syndrome d’épuisement professionnel qui puisse être retenu concernant le milieu familial renvoie au travail des aidants familiaux. ==Toutefois, des études tendent à montrer que les symptômes peuvent survenir également dans la vie personnelle, notamment chez certains parents particulièrement épuisés==.
+À son sens, le seul syndrome d’épuisement professionnel qui puisse être retenu concernant le milieu familial renvoie au travail des aidants familiaux. Toutefois, ==des études tendent à montrer que les symptômes peuvent survenir également dans la vie personnelle==, notamment chez certains parents particulièrement épuisés.
 
 **Question 25.** Qu’apprend-on à propos du syndrome d’épuisement professionnel ?
 
@@ -1091,7 +1091,7 @@ In her view, the only situation in a family setting that qualifies as occupation
 
 **A.** Doctors discuss what to call the condition and where its symptoms occur. They don’t say what treatment is needed or whether everyone needs care.
 
-**B.** After *toutefois*, studies suggest that some exhausted parents experience the symptoms in their personal lives. **Burnout symptoms can therefore occur outside a paid job.** The cautious *peut* matters: the studies don’t turn every case of tiredness at home into a diagnosis of burnout.
+**B.** *Les symptômes peuvent survenir également dans la vie personnelle* means the symptoms can also occur in someone’s private life. Exhausted parents are the example. **Burnout can affect people outside paid work too.**
 
 **C.** *À son sens* introduces one specialist’s limits on using the term. The research that follows broadens the picture. We can’t take one doctor’s definition as proof that all specialists agree.
 
@@ -1212,7 +1212,7 @@ Saturday, February 12, from 9 a.m. to 4 p.m., with no break.
 
 Un salarié qui avale un sandwich devant l’écran en guise de pause déjeuner offre à son employeur 128 heures de travail non rémunéré, soit seize jours pleins, ont calculé des chercheurs britanniques.
 
-Interrogés sur leurs motivations, ces salariés expliquent ==se sentir trop coupables de s’arrêter de travailler==. En ces temps de compétition exacerbée entre les salariés, ==ce serait interprété comme un manque d’efficacité==.
+Interrogés sur leurs motivations, ces salariés expliquent se sentir trop coupables de ==s’arrêter de travailler==. En ces temps de compétition exacerbée entre les salariés, ==ce serait interprété comme un manque d’efficacité==.
 
 Un médecin rappelle pourtant que « faire des pauses régulières, se lever et marcher aide à s’aérer l’esprit » pendant sa journée de travail. « Prendre une pause déjeuner prépare à une après-midi productive », poursuit-il.
 
@@ -1282,9 +1282,9 @@ Yet a doctor points out that “taking regular breaks, getting up and walking ar
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Pendant un an==, la journaliste allemande Greta Taubert a décidé de quitter la société de consommation sans quitter son appartement berlinois. Pendant cette expérience, ==elle a bu, mangé, s’est habillée sans payer== : elle a échangé jupes et pantalons avec ses voisines, planté des légumes dans un jardin collectif. Pour ses vacances, elle est allée chez des amis en faisant de l’auto-stop.
+Pendant un an, la journaliste allemande Greta Taubert a décidé de quitter la société de consommation sans quitter son appartement berlinois. Pendant cette expérience, ==elle a bu, mangé, s’est habillée sans payer== : elle a échangé jupes et pantalons avec ses voisines, planté des légumes dans un jardin collectif. Pour ses vacances, elle est allée chez des amis en faisant de l’auto-stop.
 
-« ==Aujourd’hui, je suis contente de ne plus vivre aussi radicalement, c’était difficile==, mais je cherche à intégrer dans mon quotidien ce que j’ai appris », explique-t-elle.
+« Aujourd’hui, je suis contente de ne plus vivre aussi radicalement, ==c’était difficile==, mais je cherche à intégrer dans mon quotidien ce que j’ai appris », explique-t-elle.
 
 **Question 22.** Quel est le constat de Greta Taubert après son expérience ?
 
@@ -1418,9 +1418,9 @@ Does the traditional cast-iron and wooden bench still have a future among all th
 
 Les jours rallongent, la température monte, les arbres sont en fleurs, bref… l’été approche, et les grandes vacances aussi.
 
-Mais savez-vous déjà comment vos enfants vont passer ces deux mois ? ==Ils ont un besoin vital de se détendre et ils sont curieux de tout==.
+Mais savez-vous déjà comment vos enfants vont passer ces deux mois ? Ils ont un besoin vital de ==se détendre== et ils sont curieux de tout.
 
-De votre côté, vous cherchez des solutions pratiques et des vacances intelligentes et sûres. ==Nous vous proposons des ateliers scientifiques passionnants dans des centres de vacances== rigoureusement sélectionnés. Alors, appelez-nous vite !
+De votre côté, vous cherchez des solutions pratiques et des vacances intelligentes et sûres. Nous vous proposons ==des ateliers scientifiques passionnants== dans des centres de vacances rigoureusement sélectionnés. Alors, appelez-nous vite !
 
 **Question 20.** Qu’offrent ces centres de vacances ?
 
@@ -1522,7 +1522,7 @@ Although Belgium and France both claim to have invented them, their origins have
 
 **C.** *Au restaurant* is a general setting. There isn’t a single restaurant name or address a reader could use.
 
-**D.** The burger boom helps explain why restaurants serve so many fries. That’s a real clue in favour of D, but it doesn’t explain their lasting appeal in general. The article gives a much more explicit answer to how to prepare them well.
+**D.** The rise of burgers helps explain why restaurants serve so many fries. That’s one reason for demand in restaurants, not a full account of why people like fries. The article is much more specific about how to cook them.
 
 </details>
 
@@ -1550,9 +1550,9 @@ Although Belgium and France both claim to have invented them, their origins have
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La question de l’orientation est fondamentale et se pose inévitablement au moment de commencer des études universitaires. Comment faire le bon choix ? Sur quelles bases ? ==Quel parcours sera le mieux adapté== à la personnalité scolaire et psychologique, aux capacités de l’étudiant ?
+La question de l’orientation est fondamentale et se pose inévitablement au moment de ==commencer des études universitaires. Comment faire le bon choix ?== Sur quelles bases ? Quel parcours sera le mieux adapté à la personnalité scolaire et psychologique, aux capacités de l’étudiant ?
 
-Un livre, édité par le magazine L’Étudiant, ==propose une démarche progressive qui aide à définir un projet en fonction des goûts et d’un objectif professionnel==.
+Un livre, édité par le magazine L’Étudiant, ==propose une démarche progressive== qui aide à définir un projet en fonction des goûts et d’un objectif professionnel.
 
 **Question 18.** Que peut-on trouver dans ce livre ?
 
@@ -1684,7 +1684,7 @@ Now, with these silk-lined kidskin gloves, there’s no more risk of freezing yo
 
 Amélie,
 
-==Pour le concert de ce soir==, on se retrouve à 19 h 30 devant le bar rue Daunou. Il y a un grand restaurant à côté, tout près du théâtre de l’Odéon. ==Le concert commence à 20 h 30==.
+==Pour le concert== de ce soir, on se retrouve à 19 h 30 devant le bar rue Daunou. Il y a un grand restaurant à côté, tout près du théâtre de l’Odéon. Le concert commence à 20 h 30.
 
 Sarah
 
@@ -1751,7 +1751,7 @@ Sarah
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Vous voulez aller à la montagne en hiver mais vous n’aimez pas skier ? Ce n’est pas un problème : il y a d’autres possibilités ! Venez chez nous à Seillac : paysages magnifiques, ==marches dans la neige, piscine et installations sportives disponibles==.
+Vous voulez aller à la montagne en hiver mais vous n’aimez pas skier ? Ce n’est pas un problème : il y a d’autres possibilités ! Venez chez nous à Seillac : paysages magnifiques, ==marches dans la neige, piscine== et installations sportives disponibles.
 
 **Question 15.** Qu’est-ce que cette publicité propose ?
 
@@ -1778,7 +1778,7 @@ Would you like to go to the mountains in winter but don’t enjoy skiing? No pro
 
 **Answer: A**
 
-**A.** *Vous n’aimez pas skier* sets up the problem. *D’autres possibilités* introduces walks in the snow, swimming and other sports. **These are leisure activities visitors can enjoy without skiing.**
+**A.** *Marches dans la neige* means walks in the snow, and *piscine* means a swimming pool. **The resort offers things to do for fun**, even for people who don’t ski. Those are *activités de loisir*.
 
 **B.** The scenery may be rural, but the destination is introduced as *la montagne*. The ad is answering “What else can I do there?” rather than selling a countryside holiday.
 
@@ -1814,7 +1814,7 @@ Would you like to go to the mountains in winter but don’t enjoy skiing? No pro
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Après les cartes de cinéma illimitées, la carte Scène+ ! Paris est la première ville à tester cette formule : des places à tarifs réduits à utiliser quand on veut, ==dans quarante théâtres environ, pour aller voir plus de 150 pièces==. On achète la carte, valable un mois ou un semestre et on peut aller dans les petites scènes de théâtre parisiennes qui accueillent surtout des comédies populaires plutôt que des pièces classiques.
+Après les cartes de cinéma illimitées, la carte Scène+ ! Paris est la première ville à tester cette formule : des places à tarifs réduits à utiliser quand on veut, dans quarante théâtres environ, ==pour aller voir plus de 150 pièces==. On achète la carte, valable un mois ou un semestre et on peut aller dans les petites scènes de théâtre parisiennes qui accueillent surtout des comédies populaires plutôt que des pièces classiques.
 
 D’après Télérama.
 
@@ -1882,7 +1882,7 @@ After unlimited cinema passes, here comes the Scène+ card! Paris is the first c
 
 Vous travaillez à la mairie de Rouen, vous êtes musicien et vous jouez d’un instrument depuis plusieurs années ?
 
-==Rejoignez l’orchestre des agents de la ville de Rouen== ! Les répétitions reprennent en septembre (à la fin des congés d’été) et ont lieu les jeudis entre 12 h et 13 h 30 au conservatoire de la ville.
+==Rejoignez l’orchestre des agents de la ville== de Rouen ! Les répétitions reprennent en septembre (à la fin des congés d’été) et ont lieu les jeudis entre 12 h et 13 h 30 au conservatoire de la ville.
 
 **Question 13.** Qu’est-ce qui est proposé aux agents de la mairie ?
 
@@ -1947,7 +1947,7 @@ Join the orchestra for City of Rouen employees! Rehearsals start up again in Sep
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Selon les résultats d’un sondage, 7 Français sur 10 déclarent acheter régulièrement des produits bio. Avec, par ordre de préférence, les fruits et légumes, le lait et les produits laitiers, les œufs, l’épicerie puis la viande. ==Pour les deux tiers des personnes interrogées, la santé est l’argument prioritaire==, devant les considérations écologiques.
+Selon les résultats d’un sondage, 7 Français sur 10 déclarent acheter régulièrement des produits bio. Avec, par ordre de préférence, les fruits et légumes, le lait et les produits laitiers, les œufs, l’épicerie puis la viande. Pour les deux tiers des personnes interrogées, ==la santé est l’argument prioritaire==, devant les considérations écologiques.
 
 Ce bond de la vente des produits bio doit beaucoup à l’intérêt des grandes surfaces pour ce marché qui rapporte, mais aussi au développement des enseignes spécialisées.
 
@@ -1982,11 +1982,11 @@ This enthusiasm among French consumers should reassure anyone who was worried ab
 
 **Answer: A**
 
-**A.** For two thirds of respondents, *la santé est l’argument prioritaire*: health comes first. **Avoiding illness is the health-related motive in the choices.** The survey tells us why people buy these foods, not whether eating them actually prevents illness.
+**A.** *La santé est l’argument prioritaire* means health is the main reason people give. **Avoiding illness is a way of protecting your health**, so it’s the closest match. The survey doesn’t name a specific health benefit.
 
 **B.** *Ce marché qui rapporte* means the market is profitable for retailers. It doesn’t mean shoppers get a discount.
 
-**C.** Environmental concerns really are mentioned. The deciding word is *devant*: health ranks ahead of them, so they aren’t the top reason reported.
+**C.** The survey does mention the environment as a reason for buying organic food. The word *devant* puts health ahead of it. The question doesn’t say “main reason,” so this answer also has some support.
 
 **D.** Farmers may be reassured that there’s demand for their produce. That’s a consequence of the purchases, not evidence that shoppers set out to support local farms.
 
@@ -2021,7 +2021,7 @@ This enthusiasm among French consumers should reassure anyone who was worried ab
 
 Vous souhaitez vivre une expérience qui sort de l’ordinaire ? ==Réservez une nuit dans l’une de nos maisons dans les arbres== !
 
-Intérieur confortable, sensation d’aventure, ==réveil aux bruits de la nature==, tout est prévu pour un séjour inoubliable !
+Intérieur confortable, sensation d’aventure, réveil aux bruits de la nature, tout est prévu pour un séjour inoubliable !
 
 **Question 11.** Qu’est-ce que cette annonce propose ?
 
@@ -2085,7 +2085,7 @@ A comfortable interior, a sense of adventure, waking up to the sounds of nature:
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==L’Union européenne== va offrir « une Carte Jeunes » aux étudiants du continent qui ont vingt ans cette année. Pendant un mois maximum, ==les jeunes pourront prendre le train gratuitement pour visiter plus de quinze pays==.
+L’Union européenne va offrir « une Carte Jeunes » aux étudiants du continent qui ont vingt ans cette année. Pendant un mois maximum, les jeunes pourront ==prendre le train gratuitement pour visiter plus de quinze pays==.
 
 **Question 10.** Qu’est-ce qui est proposé aux jeunes Européens ?
 
@@ -2221,7 +2221,7 @@ On the programme: salsa, tango, modern dance and an afternoon snack with drinks 
 
 Chers étudiants,
 
-Nous avons le plaisir de vous informer que notre centre ==vous offre moins de 10 % sur le prix de ses cours de français==. Vous pouvez bénéficier de ==cette offre spéciale pour un stage== d’une ou plusieurs semaines ==de juin à septembre==.
+Nous avons le plaisir de vous informer que notre centre vous offre ==moins de 10 % sur le prix de ses cours de français==. Vous pouvez bénéficier de cette offre spéciale pour ==un stage== d’une ou plusieurs semaines ==de juin à septembre==.
 
 Vous trouverez le calendrier et le programme des formations sur notre site : www.coursdefrançais.org
 
@@ -2266,7 +2266,7 @@ The course coordinator
 
 **C.** There is a special offer, but *sur le prix de ses cours de français* tells you what costs less. It isn’t travel.
 
-**D.** The centre offers a saving *sur le prix de ses cours de français*, and the offer covers *un stage* from June to September. **Students can pay less for a summer course.** The awkward wording *moins de 10 %* doesn’t promise exactly 10% off.
+**D.** *Moins de 10 %* means “less than 10%,” not exactly 10%. The offer applies to *un stage* from June to September, so it’s **a discount on a summer course**.
 
 </details>
 
@@ -2295,7 +2295,7 @@ The course coordinator
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Je propose un 3 pièces en colocation à partir du 1er septembre. Proche de la gare Montparnasse, chauffage au gaz, un salon et 2 chambres. Je recherche une personne sérieuse, ==de préférence en école de commerce pour préparer les examens ensemble==. Si vous êtes intéressé(e), appelez Rémi au 01.56.84.92.37.
+Je propose un 3 pièces en colocation à partir du 1er septembre. Proche de la gare Montparnasse, chauffage au gaz, un salon et 2 chambres. Je recherche une personne sérieuse, ==de préférence en école de commerce== pour préparer les examens ensemble. Si vous êtes intéressé(e), appelez Rémi au 01.56.84.92.37.
 
 **Question 7.** À qui s’adresse cette annonce ?
 
@@ -2393,7 +2393,7 @@ http://france.fr/fr/gout-france-good-france
 
 **A.** The professionals are the ones preparing dinner. Readers are invited to choose a table, not to join the chefs in the kitchen.
 
-**B.** At a restaurant, *choisissez votre table* invites you to arrange where you’ll dine. *Sur* leads straight to a website. **The reader can book a table online for the event.**
+**B.** *Choisissez vite votre table* asks readers to choose a table, and the web address tells them where. **Booking a table online** is the closest match, although the ad doesn’t say whether you can confirm the reservation on the site.
 
 **C.** The number 2,000 counts the chefs. There’s no prize draw, no mention of a free dinner and no limit of two guests.
 
@@ -2489,7 +2489,7 @@ Free for children under 12.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Des élèves français ont envoyé un message sur internet afin de recevoir des cartes postales du monde entier. Ils ont reçu 8 000 réponses. L’instituteur explique : « En classe, ==les élèves cherchent d’où viennent les cartes et ils découvrent des capitales et des pays==. »
+Des élèves français ont envoyé un message sur internet afin de recevoir des cartes postales du monde entier. Ils ont reçu 8 000 réponses. L’instituteur explique : « En classe, les élèves cherchent d’où viennent les cartes et ==ils découvrent des capitales et des pays==. »
 
 **Question 4.** Qu’est-ce que ces élèves font avec les cartes postales ?
 
@@ -2516,7 +2516,7 @@ French schoolchildren posted a message online asking to receive postcards from a
 
 **Answer: A**
 
-**A.** The pupils look for *d’où viennent les cartes*, where the cards come from. They learn which countries and capitals those places are. **Learning about countries and their capital cities is geography**, even though the teacher never names the subject.
+**A.** The pupils find out where the cards come from and discover *des capitales et des pays*. **Learning about countries and capital cities is geography.**
 
 **B.** The online message asks people to send postcards. It doesn’t invite the people who wrote them to come to the school.
 
@@ -2555,7 +2555,7 @@ Cours de cuisine au restaurant Chez nous !
 
 Ouverts aux petits et grands.
 
-==Pour réserver, appelez le 04 25 69 35 14==. Rendez-vous tous les mercredis de 16 h 30 à 18 h, au 25 rue de la Grange, Bagneux.
+==Pour réserver, appelez== le 04 25 69 35 14. Rendez-vous tous les mercredis de 16 h 30 à 18 h, au 25 rue de la Grange, Bagneux.
 
 **Question 3.** Comment est-ce qu’on peut s’inscrire à cette activité ?
 
@@ -2693,7 +2693,7 @@ Please call Mr Durand back on 01 47 38 91 88.
 
 Marion,
 
-Tu veux ==passer à la maison ce soir== pour boire un verre ? On peut aussi dîner ensemble et regarder un film.
+Tu veux ==passer à la maison== ce soir pour boire un verre ? On peut aussi dîner ensemble et regarder un film.
 
 Bisous, Stéphane
 

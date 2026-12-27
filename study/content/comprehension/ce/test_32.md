@@ -136,7 +136,7 @@ The production is skilfully stylized and never goes for realistic effects: a bla
 
 C’est au milieu des populations françaises du Canada que s’est développée, au dix-neuvième siècle, la littérature québécoise. Une littérature porte nécessairement l’empreinte de l’esprit qui l’a faite : l’esprit canadien-français est évidemment à base de qualités françaises. Cependant, notre esprit a visiblement subi l’influence des conditions nouvelles de vie, historiques, géographiques et sociales.
 
-Bien que ==pendant deux siècles, les besognes utilitaires aient absorbé toutes nos énergies aux dépens de la culture de l’esprit==, ==aujourd’hui== une conscience plus nette de nos déficiences, ==une ambition plus vive d’accroître notre vie intellectuelle et artistique==, un souci plus grand des pouvoirs publics de coopérer avec les initiatives privées ==ont déterminé des progrès==, promesses d’un meilleur avenir.
+Bien que ==pendant deux siècles, les besognes utilitaires aient absorbé toutes nos énergies aux dépens de la culture de l’esprit==, ==aujourd’hui== une conscience plus nette de nos déficiences, ==une ambition plus vive d’accroître notre vie intellectuelle et artistique==, un souci plus grand des pouvoirs publics de coopérer avec les initiatives privées ont déterminé des progrès, promesses d’un meilleur avenir.
 
 **Question 38.** Selon ce spécialiste, qu’est-ce qui caractérise la littérature québécoise contemporaine ?
 
@@ -275,7 +275,7 @@ Suite à un accident chimique sur un site minier, les pouvoirs publics ont déci
 
 Comme ==il serait bien naïf de penser que leurs dirigeants soient tout à coup devenus philanthropes==, il faut chercher la raison de cet intérêt ailleurs. Il se trouve qu’un scientifique, Anthony Van der Hent, a prouvé que des « super-plantes » avaient la faculté d’extraire du sol des métaux économiquement exploitables.
 
-==C’est donc la possibilité d’allier la régénération de sites industriels à des assurances de gains financiers supplémentaires qui motivent tant les industriels==.
+C’est donc la possibilité d’allier la régénération de sites industriels à ==des assurances de gains financiers supplémentaires qui motivent tant les industriels==.
 
 **Question 36.** Sur quel point porte le scepticisme du journaliste ?
 
@@ -342,9 +342,9 @@ So what makes these companies so keen is the prospect of combining the restorati
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-On connaît Cézanne surtout pour ses paysages, mais le Musée d’Orsay montre, pour la première fois, une partie méconnue de l’œuvre de l’artisan. On y croisera ainsi ==le visage de son épouse==, seul motif autant étudié par le peintre que la montagne Sainte-Victoire.
+On connaît Cézanne surtout pour ses paysages, mais le Musée d’Orsay montre, pour la première fois, une partie méconnue de l’œuvre de l’artisan. On y croisera ainsi ==le visage de son épouse, seul motif autant étudié par le peintre que la montagne Sainte-Victoire==.
 
-Au fil des versions, ==Hortense Fiquet devient l’objet d’une recherche plastique, de mise en scène et de géométrisation des formes==. Mais Cézanne peut aussi avoir le pinceau cruel. Dès ses débuts, ==les figures de son père et de sa mère sont tourmentées==. Lui-même se représente à 27 ans, patibulaire, et le regard injecté de sang.
+Au fil des versions, Hortense Fiquet devient l’objet d’une recherche plastique, de mise en scène et de géométrisation des formes. Mais Cézanne peut aussi avoir le pinceau cruel. Dès ses débuts, les figures de son père et de sa mère sont tourmentées. Lui-même se représente à 27 ans, patibulaire, et le regard injecté de sang.
 
 À la fin de sa vie, Cézanne choisit des anonymes du monde rural. Ses tableaux ne sont alors qu’une autre forme de paysage.
 
@@ -379,7 +379,7 @@ Towards the end of his life, Cézanne chooses unnamed people from the countrysid
 
 **A.** The people named or described are the subjects of the paintings. The text shows how Cézanne portrayed them, not how other artists of his time influenced his work.
 
-**B.** Cézanne is known *surtout pour ses paysages*, mainly for landscapes. Here the subjects are faces. He studies his wife’s face as closely as a mountain, experiments with geometric shapes and even paints himself with bloodshot eyes. **The exhibition brings out his distinctive way of painting portraits.**
+**B.** The exhibition shows *le visage de son épouse*, his wife’s face. It’s the only subject Cézanne studied as often as his famous mountain. **He explored a human face with the same intensity he brought to a landscape.** That’s what makes these portraits so distinctive.
 
 **C.** Landscapes are what visitors already know him for. Even at the end, when the writer calls the paintings “another kind of landscape,” the subjects are still people from the countryside.
 
@@ -418,7 +418,7 @@ Towards the end of his life, Cézanne chooses unnamed people from the countrysid
 
 L’apprentissage en Europe
 
-À l’heure actuelle, l’utilisation des nouvelles technologies de l’information et de la communication (TIC) dans les salles de classe est rare. ==Les établissements travaillent encore selon un modèle ancien de l’éducation==.
+À l’heure actuelle, l’utilisation des nouvelles technologies de l’information et de la communication (TIC) dans les salles de classe est rare. Les établissements travaillent encore selon un modèle ancien de l’éducation.
 
 Cela signifie que les établissements n’ont pas pu se détacher d’une structure trop rigide : ils fondent leurs ressources d’enseignement sur des manuels, ont peu recours aux connaissances mises à leur portée grâce à la mondialisation et travaillent au sein d’espaces d’apprentissage très spécifiques.
 
@@ -495,7 +495,7 @@ Schools still follow a philosophy more typical of the industrial 19th century th
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-En France, entre 200 000 et 500 000 cas de troubles psychiques sont liés au monde du travail. L’apparition de nouvelles méthodes de travail, plus intenses et contraignantes, serait à l’origine de l’augmentation des cas de syndrome d’épuisement professionnel : c’est le mal du siècle et pourtant, ==il n’est pas encore reconnu==.
+En France, entre 200 000 et 500 000 cas de troubles psychiques sont liés au monde du travail. L’apparition de nouvelles méthodes de travail, plus intenses et contraignantes, serait à l’origine de l’augmentation des cas de syndrome d’épuisement professionnel : c’est le mal du siècle et pourtant, il n’est pas encore reconnu.
 
 Les salariés, prisonniers de l’idéologie ambiante, s’imaginent trop souvent, quand ils craquent, qu’un collègue plus solide qu’eux aurait été capable de résister. Mais cela s’avère faux la plupart du temps.
 
@@ -534,7 +534,7 @@ Recognizing the illness would force companies to rethink how they operate and wo
 
 **B.** *S’imaginent* introduces the workers’ belief that a stronger colleague would cope. *Mais cela s’avère faux* explicitly challenges that belief. The writer doesn’t blame individual weakness.
 
-**C.** *Il n’est pas encore reconnu* identifies the gap. The last sentence calls recognition a measure of public benefit because companies would have to reconsider how they work. **The writer wants formal recognition of the illness.**
+**C.** *Une reconnaissance de la maladie* means formally recognizing burnout as an illness. The writer calls this a *mesure d’utilité publique*, something that would benefit society. **That’s an argument for making the recognition official.**
 
 **D.** The proposed change is for employers to examine how they organize work. The article describes no medical treatment whose success we could judge.
 
@@ -568,7 +568,7 @@ Recognizing the illness would force companies to rethink how they operate and wo
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La Commission européenne s’était penchée sur la demande d’adhésion à l’Union de l’Islande moins de deux semaines après la requête, preuve que le pays possédait des atouts indéniables. Jusqu’alors, l’Islande avait été peu disposée à entrer dans l’Union. ==Toutefois, suite à l’effondrement de ses principaux établissements financiers et à la chute du cours de la couronne==, la monnaie islandaise, ==le pays avait vu dans cette adhésion et dans l’adoption de l’euro un moyen de stabiliser son économie==. Pour le président de l’Union, cette volonté d’intégrer l’espace européen renforçait la crédibilité du projet communautaire de l’ancien continent. L’Islande avait fini par retirer sa demande suite à un changement de gouvernement et pour éviter des sujets épineux comme les quotas de pêche.
+La Commission européenne s’était penchée sur la demande d’adhésion à l’Union de l’Islande moins de deux semaines après la requête, preuve que le pays possédait des atouts indéniables. Jusqu’alors, l’Islande avait été peu disposée à entrer dans l’Union. Toutefois, ==suite à l’effondrement de ses principaux établissements financiers== et à la chute du cours de la couronne, la monnaie islandaise, le pays avait vu dans cette adhésion et dans l’adoption de l’euro ==un moyen de stabiliser son économie==. Pour le président de l’Union, cette volonté d’intégrer l’espace européen renforçait la crédibilité du projet communautaire de l’ancien continent. L’Islande avait fini par retirer sa demande suite à un changement de gouvernement et pour éviter des sujets épineux comme les quotas de pêche.
 
 **Question 32.** Selon cet article, pourquoi l’Islande avait-elle souhaité entrer dans l’Union Européenne ?
 
@@ -629,7 +629,7 @@ The European Commission had considered Iceland’s application to join the Union
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-« Il faut te le dire en quelle langue ? » Cette question, que des milliers de mères posent à leur enfant lorsqu’elles veulent se faire écouter, est en fait très sensée (comme tout ce que disent les mères). Des travaux scientifiques récents ont en effet démontré une réalité étonnante : nous réfléchissons et prenons des décisions différemment lorsque nous traitons l’information dans une autre langue que notre langue maternelle. Nous comprenons tout aussi bien l’idée ou le problème, mais, ==lorsque nous utilisons une autre langue, le résultat est plus réfléchi, moins dicté par les émotions==, plus orienté vers l’utilité.
+« Il faut te le dire en quelle langue ? » Cette question, que des milliers de mères posent à leur enfant lorsqu’elles veulent se faire écouter, est en fait très sensée (comme tout ce que disent les mères). Des travaux scientifiques récents ont en effet démontré une réalité étonnante : nous réfléchissons et prenons des décisions différemment lorsque nous traitons l’information dans une autre langue que notre langue maternelle. Nous comprenons tout aussi bien l’idée ou le problème, mais, lorsque nous utilisons une autre langue, ==le résultat est plus réfléchi, moins dicté par les émotions==, plus orienté vers l’utilité.
 
 **Question 31.** Que permet l’utilisation d’une langue autre que la langue maternelle ?
 
@@ -816,12 +816,12 @@ For a moment, they had thought that their sacred land, as depicted in Australia,
 
 ## Test 32 · Q28 — Qui peut encore se soigner ?
 
-<details lang="fr" markdown="1" data-layout="article">
+<details lang="fr" markdown="1" data-layout="article" data-evidence="unsupported">
 <summary>Document et question</summary>
 
-Un Français sur quatre renonce à se soigner faute de moyens. Beaucoup d’hôpitaux diminuent leur personnel et facturent plus cher leurs services aux malades. Le prix des médicaments a doublé en 20 ans. ==Les inégalités face aux soins s’aggravent==.
+Un Français sur quatre renonce à se soigner faute de moyens. Beaucoup d’hôpitaux diminuent leur personnel et facturent plus cher leurs services aux malades. Le prix des médicaments a doublé en 20 ans. Les inégalités face aux soins s’aggravent.
 
-==C’est pourquoi nous demandons au gouvernement de mettre en place le remboursement à 100 % des dépenses médicales==, de faciliter l’installation des jeunes médecins dans les zones qui en manquent, de développer la prévention des maladies et de multiplier les centres médicaux avec des consultations gratuites ! La santé ne peut pas être un commerce.
+C’est pourquoi nous demandons au gouvernement de mettre en place le remboursement à 100 % des dépenses médicales, de faciliter l’installation des jeunes médecins dans les zones qui en manquent, de développer la prévention des maladies et de multiplier les centres médicaux avec des consultations gratuites ! La santé ne peut pas être un commerce.
 
 **Question 28.** Qu’est-ce qui indigne l’auteur de cet article ?
 
@@ -852,7 +852,7 @@ That’s why we’re asking the government to reimburse medical expenses in full
 
 **A.** What has doubled is *le prix des médicaments*. The call for prevention doesn’t tell us that people are developing more illnesses.
 
-**B.** People are going without care because they cannot afford it. *“C’est pourquoi nous demandons au gouvernement”* links that injustice to demands for reimbursement, more doctors and free consultations. **The writer wants a stronger government response**, which makes B the closest choice. The passage does not establish that no health policy exists at all.
+**B.** The complaint is that *les inégalités face aux soins s’aggravent*: access to healthcare is becoming more unequal. The writer asks the government to act. **Calling for better policies doesn’t mean there’s no policy at all.** The text doesn’t establish the absence of a government programme.
 
 **C.** The writer wants more places offering free appointments. That’s a question of access and cost, not a claim that existing buildings or equipment are poor.
 
@@ -1055,7 +1055,7 @@ That way, the museum will never be seen at the same level as the pyramids. Visit
 
 **A.** The famous architects submitted proposals of their own. Peng is described as *inconnu*, unknown, and no well-known collaborator is mentioned.
 
-**B.** At the same height, the large museum would compete with the pyramids. Peng puts it fifty metres lower so visitors can still see them in *un panorama inviolé*, an unspoiled view. **His design protects the beauty of the site.**
+**B.** Putting the museum directly in front of the pyramids *détruirait l’harmonie* of the site, spoiling the view. Peng’s solution was to build *cinquante mètres en contrebas*, fifty metres lower. **His design preserves the beauty of the setting.**
 
 **C.** *Au même niveau* is about height. We’re told where the museum will sit in relation to the pyramids, not that it will have their shape.
 
@@ -1170,7 +1170,7 @@ Saturday, February 12, from 9 a.m. to 4 p.m., with no break.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Savoir opter pour la bonne route n’est pas tout. ==L’ultime clé pour gagner la course de la Route du Rhum, c’est la connaissance de soi et tout particulièrement de ses rythmes de sommeil==. C’est un des aspects les plus méconnus de la voile de compétition. Mais ==c’est sur la faculté de récupération que peut se jouer un podium==.
+Savoir opter pour la bonne route n’est pas tout. L’ultime clé pour gagner la course de la Route du Rhum, c’est ==la connaissance de soi et tout particulièrement de ses rythmes de sommeil==. C’est un des aspects les plus méconnus de la voile de compétition. Mais c’est sur la faculté de récupération que peut se jouer un podium.
 
 Ainsi, Alain Gautier reconnaît avoir perdu la dernière Route du Rhum parce qu’il n’a pas su, dès les premiers jours de la course, gérer correctement ses phases de repos. « À la fin, j’ai manqué de lucidité et j’ai commis des erreurs », avoue-t-il après sa défaite.
 
@@ -1241,7 +1241,7 @@ J’ai l’honneur de vous informer que votre nom a été sélectionné pour « 
 
 Dès à présent, rendez-vous dans votre magasin, un bulletin de participation vous sera remis en caisse à partir de 25 euros d’achat !
 
-==C’est la dernière étape==, alors n’attendez plus, ==venez remplir ce bulletin et gagnez un voyage de rêve==, ou bien l’un de nos nombreux autres cadeaux !
+==C’est la dernière étape==, alors n’attendez plus, ==venez remplir ce bulletin et gagnez un voyage== de rêve, ou bien l’un de nos nombreux autres cadeaux !
 
 **Question 22.** Pourquoi Monsieur Lereux doit-il se rendre en magasin ?
 
@@ -1310,9 +1310,9 @@ This is the final stage, so don’t wait any longer. Come and fill in the form f
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Mathieu Lagouanère et Élodie Calas, deux journalistes, ont fait un tour du monde avec une idée originale : ==provoquer des rencontres== en faisant goûter le roquefort, un fromage traditionnel fabriqué dans leur région.
+Mathieu Lagouanère et Élodie Calas, deux journalistes, ont fait un tour du monde avec une idée originale : provoquer des rencontres en faisant goûter le roquefort, un fromage traditionnel fabriqué dans leur région.
 
-« ==Le roquefort était simplement un moyen de faire connaissance avec les habitants==. Ses principales caractéristiques, les taches de moisissure et l’odeur, peuvent faire réagir », explique Mathieu.
+« Le roquefort était simplement ==un moyen de faire connaissance avec les habitants==. Ses principales caractéristiques, les taches de moisissure et l’odeur, peuvent faire réagir », explique Mathieu.
 
 La société Roquefort leur a fourni les fromages. Ils ont raconté leurs aventures dans un blog de voyage.
 
@@ -1382,7 +1382,7 @@ The Roquefort company supplied them with the cheese. They wrote about their adve
 
 Plus de peur que de mal pour ce petit garçon, près de Lorient, qui, dimanche soir, mangeait une part de fromage.
 
-« Papa, le fromage, il est dur !!! » Dimanche, ==Youenn, 4 ans, mange une portion individuelle de fromage== dans la maison familiale. Ses parents, occupés dans la pièce d’à côté, l’entendent tousser. « Comme s’il voulait vomir », raconte Yann, son père. En fait, ==l’enfant est en train de recracher… un bout de plastique== qui aurait pu l’étouffer.
+« Papa, le fromage, il est dur !!! » Dimanche, Youenn, 4 ans, ==mange une portion individuelle de fromage== dans la maison familiale. Ses parents, occupés dans la pièce d’à côté, l’entendent tousser. « Comme s’il voulait vomir », raconte Yann, son père. En fait, ==l’enfant est en train de recracher… un bout de plastique== qui aurait pu l’étouffer.
 
 **Question 20.** Qu’est-il arrivé à Youenn ?
 
@@ -1413,7 +1413,7 @@ A little boy near Lorient had more of a scare than an injury while eating a piec
 
 **A.** *Recracher* describes something coming out of his mouth, not being swallowed. It was a piece of plastic, not spoiled cheese.
 
-**B.** After *en fait*, we learn what the hard object was. **Youenn came across a piece of plastic in his portion of cheese** and spat it out.
+**B.** While eating his cheese, Youenn starts to *recracher* something, or spit it out. It’s *un bout de plastique*, a piece of plastic. **He found something in his cheese that shouldn’t have been there.**
 
 **C.** *Comme s’il voulait vomir* is what the cough sounded like to his father. *En fait* gives a different explanation for the sound.
 
@@ -1447,7 +1447,7 @@ A little boy near Lorient had more of a scare than an injury while eating a piec
 
 Le saviez-vous ?
 
-Une jambe cassée ? Une grosse fièvre ? Vous êtes dans l’incapacité de venir à la ==bibliothèque universitaire==. Si vous avez une connexion internet efficace, ==vous pouvez choisir en ligne les ouvrages qui vous intéressent et les recevoir chez vous== !
+Une jambe cassée ? Une grosse fièvre ? Vous êtes dans l’incapacité de venir à la ==bibliothèque universitaire==. Si vous avez une connexion internet efficace, vous pouvez choisir en ligne ==les ouvrages qui vous intéressent et les recevoir chez vous== !
 
 Conditions et modalités sur www.buparisdescartes.fr
 
@@ -1517,7 +1517,7 @@ La télévision, les jeux vidéo, les ordinateurs ont envahi les foyers. Alors, 
 
 Pour les psychologues, le critère à prendre en compte est celui de l’exclusivité. Si les jeux vidéo et internet sont l’unique source de relation et de distraction pour un adolescent, alors il faut s’inquiéter et agir.
 
-Réguler la consommation d’images, c’est le travail des ==parents qui doivent faire des écrans des objets d’échange familial== et non un refuge individuel.
+Réguler la consommation d’images, c’est le travail des parents qui ==doivent faire des écrans des objets d’échange familial== et non un refuge individuel.
 
 **Question 18.** Que devraient faire les parents concernant les jeux vidéo et internet ?
 
@@ -1650,7 +1650,7 @@ Now, with these silk-lined kidskin gloves, there’s no more risk of freezing yo
 
 Bien se vêtir, ce n’est pas seulement succomber au dernier cri de la mode, c’est également prendre conscience que les conditions de production du textile sont une menace pour notre écosystème. Saviez-vous par exemple que le coton est très gourmand en pesticides ?
 
-Chez Fibris, vous ne trouverez que ==de la fibre naturelle, sans adjonction de produits chimiques==, issue de cultures biologiques ==pour des habits== au confort incomparable.
+Chez Fibris, vous ne trouverez que de la fibre naturelle, ==sans adjonction de produits chimiques==, issue de cultures biologiques ==pour des habits== au confort incomparable.
 
 **Question 16.** Quel genre de produits vend la société Fibris ?
 
@@ -1715,7 +1715,7 @@ At Fibris you’ll find only natural fibres from organic crops, with no added ch
 
 Il faut savoir que toute personne qui n’a pas pratiqué d’activité physique pendant un certain temps doit accepter de repartir de zéro. Même si la maîtrise du geste peut revenir rapidement, le corps, lui, mettra plus de temps avant de pouvoir faire face aux efforts demandés… D’autant plus qu’entre-temps il aura vieilli.
 
-==Une période d’environ trois mois, avec des entraînements réguliers et progressifs, est indispensable dans un premier temps==. Ensuite, le « nouveau sportif » pourra se lancer des défis pour améliorer ses performances.
+Une période d’environ trois mois, avec ==des entraînements réguliers et progressifs==, est indispensable dans un premier temps. Ensuite, le « nouveau sportif » pourra se lancer des défis pour améliorer ses performances.
 
 **Question 15.** Quel conseil donne l’auteur au « nouveau sportif » ?
 
@@ -1777,7 +1777,7 @@ A period of about three months of regular training, with the effort increasing g
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Après les cartes de cinéma illimitées, la carte Scène+ ! Paris est la première ville à tester cette formule : des places à tarifs réduits à utiliser quand on veut, ==dans quarante théâtres environ, pour aller voir plus de 150 pièces==. On achète la carte, valable un mois ou un semestre et on peut aller dans les petites scènes de théâtre parisiennes qui accueillent surtout des comédies populaires plutôt que des pièces classiques.
+Après les cartes de cinéma illimitées, la carte Scène+ ! Paris est la première ville à tester cette formule : des places à tarifs réduits à utiliser quand on veut, dans quarante théâtres environ, ==pour aller voir plus de 150 pièces==. On achète la carte, valable un mois ou un semestre et on peut aller dans les petites scènes de théâtre parisiennes qui accueillent surtout des comédies populaires plutôt que des pièces classiques.
 
 **Question 14.** Que peut-on faire avec la carte Scène+ ?
 
@@ -1841,11 +1841,11 @@ After unlimited cinema passes, here comes the Scène+ card! Paris is the first c
 
 Monsieur,
 
-Titulaire d’une licence en informatique de l’université du Maroc, ==je souhaiterais poursuivre un cursus à Paris XII dans le cadre d’un master 1 d’informatique==.
+Titulaire d’une licence en informatique de l’université du Maroc, je souhaiterais poursuivre un cursus à Paris XII dans le cadre d’==un master 1 d’informatique==.
 
 Intégrer votre université devrait me permettre d’atteindre le niveau d’expertise que je souhaite acquérir dans un métier qui est pour moi une vraie passion.
 
-Vous trouverez, ci-joint, ==mon dossier de candidature complet==.
+Vous trouverez, ci-joint, ==mon dossier de candidature== complet.
 
 En espérant que ma candidature saura retenir votre attention, je vous prie de croire, Monsieur, à l’expression de ma salutation distinguée.
 
@@ -1927,7 +1927,7 @@ Le « ski lent » privilégie le plaisir.
 
 Le plaisir du ski, ce n’est plus seulement la vitesse et la performance. Certains skieurs cherchent avant tout à prendre leur temps, à ==vivre une nouvelle expérience : le ski lent répond à ces souhaits==.
 
-Ainsi, des stations proposent des zones tranquilles, où la vitesse est interdite. ==On descend sans se presser==, on soigne son style, sans nécessairement être débutant. Une discipline qui séduit et qui demande peu d’entraînement.
+Ainsi, des stations proposent des zones tranquilles, où la vitesse est interdite. On descend sans se presser, on soigne son style, sans nécessairement être débutant. Une discipline qui séduit et qui demande peu d’entraînement.
 
 **Question 12.** Que propose-t-on aux skieurs dans ce texte ?
 
@@ -1960,7 +1960,7 @@ Some resorts now offer quiet areas where speeding is forbidden. You ski down wit
 
 **A.** *On soigne son style* means you pay attention to how you ski. That’s one thing you can do at a slower pace, not a promise of instruction or a higher level.
 
-**B.** The skiers are still going downhill, but now they do it *sans se presser*, without rushing. **The change is in how they ski:** they take their time and enjoy the run instead of concentrating on speed.
+**B.** *Le ski lent* means slow skiing. The skiers still go down the slopes, but now they take their time instead of aiming for speed. **They’re trying a different way of practising the same sport.**
 
 **C.** The article moves away from *la vitesse et la performance*. The quiet areas even prohibit going fast, so they aren’t presented as race training.
 
@@ -1994,7 +1994,7 @@ Some resorts now offer quiet areas where speeding is forbidden. You ski down wit
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Un voyage== à prix raisonnable ==en train de nuit, en couchettes== 6 places. De centre-ville à centre-ville, vous arrivez plus tôt, vos fins de semaine durent plus longtemps. Boissons chaudes et gâteaux vous sont offerts au réveil.
+Un voyage à prix raisonnable ==en train de nuit, en couchettes== 6 places. De centre-ville à centre-ville, vous arrivez plus tôt, vos fins de semaine durent plus longtemps. Boissons chaudes et gâteaux vous sont offerts au réveil.
 
 **Question 11.** Le présent message propose…
 
@@ -2058,7 +2058,7 @@ An affordable journey by night train in a six-berth compartment. Travelling from
 
 Nous vous informons que ==la réunion parents-professeurs== des classes de seconde prévue pour ce samedi est reportée au samedi prochain à midi. Votre présence est obligatoire.
 
-==La direction du lycée==
+La direction du lycée
 
 **Question 10.** À qui est adressé ce message ?
 
@@ -2126,7 +2126,7 @@ The high school administration
 
 Objet : réunion de service
 
-Notre prochaine réunion de service aura lieu ==mercredi 12 octobre== à 13 h en salle 3. ==Nous discuterons== des nouveaux produits et ==de l’organisation de la fête pour le départ à la retraite de Mme Fournival==.
+Notre prochaine réunion de service aura lieu mercredi 12 octobre à 13 h en salle 3. ==Nous discuterons== des nouveaux produits et ==de l’organisation de la fête== pour le départ à la retraite de Mme Fournival.
 
 E. Frachon.
 
@@ -2322,7 +2322,7 @@ At the end of the show, drinks will be on sale and you’ll be able to sample Ir
 
 Chers parents,
 
-La fête annuelle de notre école se déroulera cette année le samedi 12 juin. Pour que cette journée soit réussie, nous faisons une fois encore ==appel à votre participation==. ==Nous avons besoin d’adultes pour animer les stands et surveiller les jeux==. Faites-nous part de vos disponibilités.
+La fête annuelle de notre école se déroulera cette année le samedi 12 juin. Pour que cette journée soit réussie, nous faisons une fois encore appel à votre participation. ==Nous avons besoin d’adultes pour animer les stands== et surveiller les jeux. Faites-nous part de vos disponibilités.
 
 La directrice
 
@@ -2390,7 +2390,7 @@ The principal
 
 Antoine,
 
-S’il te plaît, ==viens dans mon bureau après la réunion==.
+S’il te plaît, ==viens dans mon bureau== après la réunion.
 
 Merci,
 
@@ -2459,7 +2459,7 @@ Ludovic
 <details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-Karim, ==pense à appeler ta sœur== pour avoir de ses nouvelles.
+Karim, pense à ==appeler ta sœur== pour avoir de ses nouvelles.
 
 **Question 4.** Que doit faire Karim ?
 
@@ -2662,7 +2662,7 @@ CLOSED: SATURDAY AND SUNDAY
 
 Heures d’ouverture du service consulaire :
 
-==Le service consulaire est ouvert au public== les lundis, mercredis et jeudis de 8 h à 14 h et ==les mardis et vendredis de 14 h 30 à 18 h==.
+Le service consulaire est ==ouvert au public== les lundis, mercredis et jeudis de 8 h à 14 h et ==les mardis et vendredis de 14 h 30 à 18 h==.
 
 **Question 1.** Quand le service est-il fermé au public ?
 

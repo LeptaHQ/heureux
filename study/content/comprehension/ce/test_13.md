@@ -64,7 +64,7 @@ In Q26, Q36 and Q38, stop at *comme si*, *et pourtant* or *à mon sens erroné*.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le tourisme en France a longtemps été perçu comme un filon, mais il pourrait à l’avenir se transformer en calamité : celle du « surtourisme ». ==Ce phénomène résulte d’une mauvaise gestion de foules sans cesse plus nombreuses== qui pourraient bientôt toucher la France, où ==nombre de sites mythiques sont inadaptés à une affluence en forte croissance==, le Louvre et la tour Eiffel, à Paris, en tête.
+Le tourisme en France a longtemps été perçu comme un filon, mais il pourrait à l’avenir se transformer en calamité : celle du « surtourisme ». Ce phénomène résulte d’une mauvaise gestion de foules sans cesse plus nombreuses qui pourraient bientôt toucher la France, où ==nombre de sites mythiques sont inadaptés à une affluence en forte croissance==, le Louvre et la tour Eiffel, à Paris, en tête.
 
 « L’objectif de 100 millions de touristes par an pourrait bien être atteint, précise un directeur d’agence organisant des séjours en France. Mais, ==en l’absence de tout aménagement== et alors que 20 % du pays accueillent 80 % des touristes, ==cela pourrait devenir un danger==. »
 
@@ -203,7 +203,7 @@ The Internet hasn’t turned everyone into a journalist. On the other hand, more
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Jadis pourchassées pour hérésie ou cantonnées aux seconds rôles dans les contes de fées, ==les sorcières, ces figures de pouvoir et de liberté, reprennent du service==, notamment dans les fictions, essais et ouvrages historiques.
+Jadis pourchassées pour hérésie ou cantonnées aux seconds rôles dans les contes de fées, les sorcières, ces figures de pouvoir et de liberté, reprennent du service, notamment dans les fictions, essais et ouvrages historiques.
 
 Après le best-seller de Mona Chollet, « Sorcières, la puissance invaincue des femmes », écoulé à plus de 136 000 exemplaires depuis sa sortie, en 2018, les éditeurs ont su s’emparer du filon. Si ce succès est indéniablement lié au féminisme, le déclencheur vient d’abord d’un petit sorcier, Harry Potter. Il a marqué le retour en grâce de la magie, estime Mickael Palvin, directeur marketing d’Albin Michel.
 
@@ -238,7 +238,7 @@ For years, witchcraft was confined to the esoteric section of bookshops. But in 
 
 **Answer: A**
 
-**A.** *Reprennent du service* announces a comeback. One book has sold over 136,000 copies, and other publishers are taking up the theme in the books they promote. **Witches are enjoying a wave of popularity across publishing.**
+**A.** *Depuis quelques mois* dates the change, and *sa consécration dans la littérature* means witchcraft has won a place in mainstream literature. Publishers are now promoting books on the subject. **Witches have become a fashionable literary theme.**
 
 **B.** Fairy tales tell us where witches used to appear. There’s no description of how young readers feel about them.
 
@@ -277,7 +277,7 @@ For years, witchcraft was confined to the esoteric section of bookshops. But in 
 
 Les chutes d’attention et le relâchement musculaire signalent un besoin des plus naturels : dormir. Interrompre sa journée pour ce moment réparateur, c’est compenser les nuits trop courtes et éviter que ce manque de sommeil ne grignote la santé physique et mentale.
 
-Mais pourquoi ce remède ancestral est-il à ce point sous-estimé ? En fait, la sieste n’est pas tant incomprise que redoutée. En effet, travailler exige de répondre à des impératifs extérieurs parfois au détriment des besoins intérieurs ou physiologiques et ==faire la sieste devient une transgression==.
+Mais pourquoi ce remède ancestral est-il à ce point sous-estimé ? En fait, la sieste n’est pas tant incomprise que redoutée. En effet, travailler exige de répondre à des impératifs extérieurs parfois au détriment des besoins intérieurs ou physiologiques et faire la sieste devient une transgression.
 
 Rituel de l’été, ==le petit somme reste inacceptable au travail== où le maître mot est la productivité et pourtant, en aidant à rétablir l’équilibre physique, ne pourrait-il pas y contribuer ?
 
@@ -314,7 +314,7 @@ A summer ritual, a short nap is still unacceptable at work, where productivity i
 
 **B.** The writer describes benefits to health, but no doctor or medical body is quoted as recommending a nap.
 
-**C.** A nap at work is treated as *une transgression* and *reste inacceptable*. **If workplaces still view napping as breaking the rules, the practice will have a hard time catching on there.**
+**C.** *Le petit somme reste inacceptable au travail* means a short nap is still frowned upon at work. Even if it helps people concentrate, they’re unlikely to do it when it’s seen as breaking the rules. **That’s why napping has been slow to catch on in the workplace.**
 
 **D.** Productivity is what the workplace values. After *et pourtant*, the author asks whether sleep might actually help it. This choice takes the workplace’s possible objection for the author’s conclusion.
 
@@ -348,7 +348,7 @@ A summer ritual, a short nap is still unacceptable at work, where productivity i
 
 La question environnementale est au cœur des débats contemporains ; elle doit donc, à ce titre, trouver dans l’école un écho à la mesure de son importance. Il faut toutefois adapter la question à l’espace scolaire.
 
-==La première condition pour un transfert réussi, utile et pédagogique, est d’ordre terminologique== : ==il faudrait reformuler la problématique dans des mots ordinaires==. Pourquoi, en effet, ne pas parler directement de l’environnement et du rapport que les hommes entretiennent avec lui, de la variété précieuse des êtres vivants qui le composent, de sa protection en vue de sa conservation ? Nous nous placerions ainsi dans ==un registre linguistique moins abstrait que celui de la transition écologique== par exemple.
+La première condition pour un transfert réussi, utile et pédagogique, est d’ordre terminologique : ==il faudrait reformuler la problématique dans des mots ordinaires==. Pourquoi, en effet, ne pas parler directement de l’environnement et du rapport que les hommes entretiennent avec lui, de la variété précieuse des êtres vivants qui le composent, de sa protection en vue de sa conservation ? Nous nous placerions ainsi dans un registre linguistique moins abstrait que celui de la transition écologique par exemple.
 
 **Question 35.** D’après l’auteur, que faut-il faire pour sensibiliser les élèves aux questions environnementales ?
 
@@ -416,7 +416,7 @@ The first requirement for bringing it into schools in a useful, effective and ed
 Théâtre
 Joël Pommerat nous offre un très court spectacle dont à la fois la pureté formelle et le sens nous ont conquis. Le matériau en est constitué par une série de rencontres, auxquelles lui-même et son équipe assistèrent, entre des travailleurs sociaux et des femmes d’origine simple, vivant en cité, et en proie à des problèmes familiaux.
 
-De ces confidences relatives aux tensions qu’elles connaissent dans leurs rapports, soit avec leurs parents, soit avec leurs enfants, Pommerat a tiré une suite de brèves séquences qui composent ==une tragédie intense de la souffrance familiale, et particulièrement de la souffrance de la femme==.
+De ces confidences relatives aux tensions qu’elles connaissent dans leurs rapports, soit avec leurs parents, soit avec leurs enfants, Pommerat a tiré une suite de brèves séquences qui composent une tragédie intense de ==la souffrance familiale==, et particulièrement de la souffrance de la femme.
 
 Son regard sur la détresse humaine est d’une bienveillance et d’une tendresse infinies. Il ne nous livre aucun message moral et à peine un message social ; ==il fait simplement appel à notre sensibilité==.
 
@@ -484,11 +484,11 @@ His view of human distress is infinitely kind and tender. He does not offer a mo
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Un nouveau mot se banalise sur les campus américains : « microagression ». Qualifiant les blessures subtiles qui affectent les individus exposés à une forme de dévalorisation par le langage, il alimente le débat sur ==la liberté d’expression==.
+Un nouveau mot se banalise sur les campus américains : « microagression ». Qualifiant les blessures subtiles qui affectent les individus exposés à une forme de dévalorisation par le langage, il alimente le débat sur la liberté d’expression.
 
 Forgé dans les années 1970, le terme a été développé à partir de 2007 par Derald Wing Sue qui le définit ainsi : des insultes ou attitudes intentionnelles ou non qui communiquent des messages hostiles ou méprisants envers des personnes sur la seule base de leur appartenance à un groupe marginalisé.
 
-==Des universités ont mis en place des mécanismes de prévention et de dénonciation== de ces microagressions ==mais certains redoutent que l’excès de précaution ne vienne tuer le débat d’idées==.
+Des universités ont mis en place des mécanismes de prévention et de dénonciation de ces microagressions mais ==certains redoutent que l’excès de précaution ne vienne tuer le débat d’idées==.
 
 **Question 33.** Qu’apprend-on sur les microagressions ?
 
@@ -525,7 +525,7 @@ Some universities have set up ways to prevent and report these microaggressions,
 
 **C.** Universities have introduced ways to prevent incidents and report them. Those concrete measures show that the issue has their attention.
 
-**D.** The opening names *la liberté d’expression*. At the end, some fear too much caution could *tuer le débat d’idées*, making people unwilling to speak freely. **D describes a possible risk to open debate, not an established effect of every measure.**
+**D.** *Certains redoutent* means some people fear something might happen. They worry that too much caution could *tuer le débat d’idées*, shut down debate. **Measures meant to prevent microaggressions could limit freedom of expression.** It’s a risk, not an inevitable outcome.
 
 </details>
 
@@ -557,7 +557,7 @@ Some universities have set up ways to prevent and report these microaggressions,
 
 Selon plusieurs scientifiques, les nouvelles solutions « écologiques », comme la voiture électrique, ==tendent en fait à accroître l’activité économique et ne pourront pas préserver notre modèle de développement==.
 
-Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, ==le problème des technologies dites « vertes » est principalement dû à l’effet rebond==, c’est-à-dire ==l’augmentation de l’activité globale qu’entraîne toute découverte ou amélioration technologique==.
+Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, le problème des technologies dites « vertes » est principalement dû à l’effet rebond, c’est-à-dire l’augmentation de l’activité globale qu’entraîne toute découverte ou amélioration technologique.
 
 Ainsi, une véritable approche écologique devrait obligatoirement comporter une part de sobriété, grâce à laquelle le progrès technique servirait une réduction de la consommation.
 
@@ -594,7 +594,7 @@ A genuinely green approach would therefore have to include some restraint in how
 
 **B.** Calling technologies *dites « vertes »* questions how green they really are. The writer isn’t asking for more publicity.
 
-**C.** The *effet rebond* means a technical improvement can lead to more activity overall. If we end up using more, the expected savings can disappear. **The writer questions whether new technology alone delivers the environmental benefits it promises.** That’s why the conclusion adds *sobriété*, using less.
+**C.** The improvements *tendent en fait à accroître l’activité économique*, meaning they can lead to more activity overall. If a car uses less fuel per trip but people drive more often, some savings disappear. **That’s why the writer questions how much technology alone can help the environment.**
 
 **D.** The writer describes an *augmentation de l’activité globale*, an increase in overall activity. There’s no report of industry shrinking.
 
@@ -627,9 +627,9 @@ A genuinely green approach would therefore have to include some restraint in how
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Lors des premiers pas de l’art urbain (connu aussi sous le nom de street art), il y a plus cinquante ans, personne ne portait vraiment intérêt à cette expression artistique éphémère. Les tags étaient destinés à disparaître mais avec le temps, cela a changé : ==désormais on va jusqu’à découper les murs pour les vendre aux enchères et en garder une trace== car la conservation des œuvres d’art urbain dans l’espace public pose de sérieux défis.
+Lors des premiers pas de l’art urbain (connu aussi sous le nom de street art), il y a plus cinquante ans, personne ne portait vraiment intérêt à cette expression artistique éphémère. Les tags étaient destinés à disparaître mais avec le temps, cela a changé : désormais on va jusqu’à découper les murs pour les vendre aux enchères et en garder une trace car la conservation des œuvres d’art urbain dans l’espace public pose de sérieux défis.
 
-==Il faut les protéger des agressions du temps, de la température, des dégradations humaines==. On peut mettre une protection en plexiglas, mais un jour le mur finira aussi peut-être par tomber.
+==Il faut les protéger des agressions du temps==, de la température, des dégradations humaines. On peut mettre une protection en plexiglas, mais un jour le mur finira aussi peut-être par tomber.
 
 **Question 31.** Qu’explique l’auteur à propos des œuvres d’art urbain ?
 
@@ -664,7 +664,7 @@ The works need protection from the ravages of time, temperature and damage cause
 
 **C.** Interest in the work has changed. The passage never names the artists or describes their reputations.
 
-**D.** Tags used to be left to disappear. Now people try to *en garder une trace* and shield the works from damage. **The aim is to make the art last.** The wall might still collapse, so *on veut* matters: it’s an intention, not a guarantee.
+**D.** *Les protéger des agressions du temps* means protecting the works from damage over time. **People want the art to last.** That’s an intention, not a guarantee that the wall will survive.
 
 </details>
 
@@ -696,9 +696,9 @@ The works need protection from the ravages of time, temperature and damage cause
 
 Selon la conception de Descartes, le corps est perçu comme séparé de l’esprit à éduquer. Cette idée selon laquelle le corps ne serait que naturel et biologique a été déconstruite par le sociologue Marcel Mauss en 1934.
 
-Dans ses travaux, il montre que ==le corps est le résultat d’une construction sociale==, un matériau dans lequel s’impriment ==les marques d’une culture donnée dans une société donnée==.
+Dans ses travaux, il montre que ==le corps est le résultat d’une construction sociale==, un matériau dans lequel s’impriment les marques d’une culture donnée dans une société donnée.
 
-Il n’existerait pas de manière « naturelle » de se développer, de bouger, de se comporter pour le corps humain. ==La marche ou la nage, qui paraissent ordinaires ou allant de soi, sont en réalité le reflet d’une éducation== qui institue les manières dont ==les êtres humains apprennent à se servir de leur corps==.
+Il n’existerait pas de manière « naturelle » de se développer, de bouger, de se comporter pour le corps humain. ==La marche ou la nage==, qui paraissent ordinaires ou allant de soi, ==sont en réalité le reflet d’une éducation== qui institue les manières dont les êtres humains apprennent à se servir de leur corps.
 
 **Question 30.** Qu’ont montré les travaux de Marcel Mauss sur la façon de se mouvoir ?
 
@@ -767,7 +767,7 @@ On this view, there is no “natural” way for the human body to develop, move 
 
 L’individualisme a souvent mauvaise presse dans les discours actuels. On a tendance à lui imputer tous les maux de nos sociétés : égoïsme, compétition, exclusion, communautarisme, voire déliquescence morale… Erreur, explique le sociologue François de Singly dans un petit essai percutant. On assimile l’individualisme à ces réactions adolescentes du type « j’ai bien le droit de faire ce que je veux », alors qu’il est tout le contraire.
 
-==Fruit d’une pensée élaborée depuis la Renaissance==, ==l’individualisme est un projet de société dans lequel chacun devrait trouver les meilleures conditions de son épanouissement==.
+==Fruit d’une pensée élaborée depuis la Renaissance==, l’individualisme est ==un projet de société dans lequel chacun devrait trouver les meilleures conditions de son épanouissement==.
 
 D’après scienceshumaines.com
 
@@ -838,7 +838,7 @@ Adapted from scienceshumaines.com
 
 La mairie de Paris appelle les Parisiens à prendre part au budget participatif. 5 % du budget de la Ville est ainsi dédié à la réalisation de vœux émanant directement des habitants.
 
-==D’abord, ces derniers font des propositions d’aménagements ou d’événements.== ==Ensuite, les projets sont soumis au vote via Internet.== ==Ceux qui obtiendront le plus de suffrages seront inscrits au budget de la Ville et verront le jour dans les mois suivants.==
+D’abord, ces derniers font des propositions d’aménagements ou d’événements. Ensuite, les projets sont soumis au vote via Internet. ==Ceux qui obtiendront le plus de suffrages seront inscrits au budget de la Ville== et verront le jour dans les mois suivants.
 
 L’objectif de cette initiative est d’assurer plus de transparence dans la gestion des finances et de valoriser l’expertise et la créativité des Parisiens concernant leur environnement immédiat.
 
@@ -907,11 +907,11 @@ The aim is to make the management of public finances more transparent and recogn
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Avec une histoire de plus de deux millénaires et une économie prospère, ==Aix-en-Provence rompt avec l’image de cité endormie== que donne son labyrinthe de ruelles colorées. ==L’activité des commerçants, galeristes, aubergistes et autres passants== offre un rythme singulier aux journées provençales, démontrant l’énergie créative de sa population cosmopolite.
+Avec une histoire de plus de deux millénaires et une économie prospère, Aix-en-Provence ==rompt avec l’image de cité endormie== que donne son labyrinthe de ruelles colorées. L’activité des commerçants, galeristes, aubergistes et autres passants offre un rythme singulier aux journées provençales, démontrant l’énergie créative de sa population cosmopolite.
 
-En plus d’un patrimoine important, la ville accueille l’élite de la danse contemporaine, ==70 000 étudiants fréquentent les trois universités de la ville et des centaines d’entreprises occupent le pôle d’activité.==
+En plus d’un patrimoine important, la ville accueille l’élite de la danse contemporaine, 70 000 étudiants fréquentent les trois universités de la ville et des centaines d’entreprises occupent le pôle d’activité.
 
-==Ce dynamisme n’a rien à envier à Marseille==, située à quelques kilomètres, et promet des heures heureuses à Aix.
+Ce dynamisme n’a rien à envier à Marseille, située à quelques kilomètres, et promet des heures heureuses à Aix.
 
 **Question 27.** Selon ce texte, quelle est la particularité d’Aix-en-Provence ?
 
@@ -1043,7 +1043,7 @@ Yet there will always be new ideas and fresh perspectives. The catch is that the
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Dans une société qui ne tolère plus l’attente, est-il possible d’éviter la frustration lorsqu’on patiente à la caisse d’un supermarché ? ==La question préoccupe les grandes chaînes commerciales==. ==Il existe plusieurs systèmes pour optimiser l’organisation des files d’attente et, pour les départager, il faut faire appel à la stratégie==.
+Dans une société qui ne tolère plus l’attente, est-il possible d’éviter la frustration lorsqu’on patiente à la caisse d’un supermarché ? La question préoccupe les grandes chaînes commerciales. ==Il existe plusieurs systèmes pour optimiser l’organisation des files d’attente et, pour les départager, il faut faire appel à la stratégie==.
 
 Si une seule file très longue peut être décourageante, proposer plusieurs files plus courtes présente un autre inconvénient : celui de devoir en choisir une. Or, se trouver en situation de devoir faire un choix peut générer de l’incertitude, du stress et de la colère.
 
@@ -1111,9 +1111,9 @@ While a single very long queue can be discouraging, offering several shorter lin
 
 En France, ce sont majoritairement les enfants des classes sociales favorisées qui accèdent aux études supérieures, quand ceux des classes moyennes et modestes en sont largement écartés, diminuant ainsi leurs chances d’accès aux postes à responsabilités et aux salaires qui en découlent.
 
-Si l’école ne peut être tenue pour responsable de cette situation, il n’en demeure pas moins qu’==elle ne permet pas aux élèves des classes modestes de compenser les faiblesses de l’environnement social et familial== dont on connaît l’impact majeur sur la réussite scolaire.
+Si l’école ne peut être tenue pour responsable de cette situation, il n’en demeure pas moins qu’elle ne permet pas aux élèves des classes modestes de compenser les faiblesses de l’environnement social et familial dont on connaît l’impact majeur sur la réussite scolaire.
 
-C’est pourquoi nous devons examiner comment l’école peut être sa propre ressource afin de ==garantir une démocratisation de la réussite scolaire, aujourd’hui réservée de fait à quelques-uns==.
+C’est pourquoi nous devons examiner comment l’école peut être sa propre ressource afin de ==garantir une démocratisation de la réussite scolaire==, aujourd’hui réservée de fait à quelques-uns.
 
 **Question 24.** Selon l’auteur, que devrait faire l’école ?
 
@@ -1186,7 +1186,7 @@ Vous assurerez les cours de français pour tous niveaux. Le public se compose d�
 
 Rémunération : à débattre, en fonction de l’expérience.
 
-==Profil : titulaire d’un diplôme d’enseignement de français langue étrangère==, dynamique et motivé(e). Capacité à travailler en équipe. Une expérience auprès d’enfants serait un plus.
+==Profil : titulaire d’un diplôme d’enseignement== de français langue étrangère, dynamique et motivé(e). Capacité à travailler en équipe. Une expérience auprès d’enfants serait un plus.
 
 **Question 23.** Quelles sont les conditions d’embauche ?
 
@@ -1254,7 +1254,7 @@ Profile: you hold a qualification in teaching French as a foreign language, and 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Avec la technologie actuelle, il faut six à neuf mois pour un vol de la Terre à Mars. Pour connaître les effets de l’isolement spatial de longue durée, ==six volontaires ont joué les astronautes dans un dôme de 90 m2 installé sur un volcan à Hawaï et qui faisait office de base martienne==.
+Avec la technologie actuelle, il faut six à neuf mois pour un vol de la Terre à Mars. Pour connaître les effets de l’isolement spatial de longue durée, six volontaires ==ont joué les astronautes dans un dôme== de 90 m2 installé sur un volcan à Hawaï et ==qui faisait office de base martienne==.
 
 Ils en sont ressortis dimanche, épuisés mais heureux de respirer l’air frais et de converser avec d’autres humains. Pendant un an, ils sont restés ensemble en milieu fermé (avec quelques rares sorties en combinaison spatiale), ont mangé une nourriture déshydratée et effectué des expériences pour améliorer les systèmes autonomes.
 
@@ -1320,7 +1320,7 @@ They came out on Sunday, exhausted but happy to breathe fresh air and talk to ot
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Si des animés japonais étaient diffusés avant Dragon Ball, c’est cette saga qui a popularisé le manga en France. Le personnage principal, Goku, est d’abord un enfant simplet et très joyeux. ==Avec l’âge et l’expérience, il mûrit== et assume les responsabilités liées au développement de ses supers pouvoirs.
+Si des animés japonais étaient diffusés avant Dragon Ball, c’est cette saga qui a popularisé le manga en France. Le personnage principal, Goku, est d’abord un enfant simplet et très joyeux. Avec l’âge et l’expérience, il mûrit et assume les responsabilités liées au développement de ses supers pouvoirs.
 
 ==Cette évolution du protagoniste, parallèle à celle de ses lecteurs, leur a permis de s’identifier à lui.== Ce procédé narratif, qui consiste à faire grandir le personnage au fil du temps, était sans précédent et surtout en opposition claire avec les comics américains dont les personnages ne vieillissent jamais.
 
@@ -1351,7 +1351,7 @@ The hero’s development alongside that of his readers allowed them to identify 
 
 **Answer: B**
 
-**A.** *Sans précédent* really does signal something new. But the writer names a *procédé narratif*, a way of telling the story, and then explains its effect on readers. There’s no description of a new drawing technique.
+**A.** *Sans précédent* does describe an innovative storytelling technique: the hero grows up. But the article explains why that appealed to readers: they could identify with him. A names the novelty without explaining its effect.
 
 **B.** The reader grows up and so does Goku. As he takes on new responsibilities, **readers recognize something of their own lives**. The passage’s *s’identifier à lui* is the same idea as *se reconnaître à travers le héros*.
 
@@ -1391,7 +1391,7 @@ Ralentissement du traitement de l’information, ==baisse de l’attention et de
 
 Avec l’âge, le vieillissement du cerveau semble inévitable. Pourtant, ==notre santé cognitive dépend aussi de notre mode de vie==.
 
-Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement ==en sollicitant nos fonctions mentales par un apprentissage permanent==. Pour cela, il est essentiel de garder une vie sociale riche d’interactions avec les autres et également de cultiver des activités, associatives ou sportives, par exemple.
+Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement en sollicitant nos fonctions mentales par un apprentissage permanent. Pour cela, il est essentiel de garder une vie sociale riche d’interactions avec les autres et également de cultiver des activités, associatives ou sportives, par exemple.
 
 **Question 20.** Quel est l’objectif des conseils donnés dans cet article ?
 
@@ -1459,7 +1459,7 @@ That’s why it’s vital after sixty to stay active, physically by exercising r
 
 Que pensent les Français de la mobilité territoriale ?
 
-Si la mobilité n’est ni bonne, ni mauvaise en soi, elle peut être perçue de manière radicalement différente en fonction des circonstances dans lesquelles elle se réalise et ==surtout du fait d’être choisie ou non==.
+Si la mobilité n’est ni bonne, ni mauvaise en soi, elle peut être perçue de manière radicalement différente en fonction des circonstances dans lesquelles elle se réalise et surtout du fait d’être choisie ou non.
 
 Des mobilités personnelles, professionnelles et spatiales, ==voulues et recherchées, peuvent être un facteur d’épanouissement individuel et professionnel pour certains groupes favorisés==, alors qu’elles peuvent être un facteur de précarité pour les groupes défavorisés, notamment si elles sont subies.
 
@@ -1596,7 +1596,7 @@ While the motorway speed limit is 130 km/h in France, it’s only 120 km/h in Be
 
 Il nous est tous arrivé de parler à voix haute alors que nous sommes seuls. Mais pourquoi nous mettons-nous à nous exprimer ainsi et ne nous contentons-nous pas de penser silencieusement dans notre tête ?
 
-==À l’oral, tout ne peut pas être dit en même temps==, contrairement à ce qui se passe dans la tête, où ==les pensées viennent simultanément et peuvent s’exclure les unes les autres==. À l’oral, ==il faut choisir les mots, énoncer les choses dans l’ordre, les mettre à plat pour organiser notre réflexion==, comme l’explique le psychologue Sébastien Dupont.
+À l’oral, tout ne peut pas être dit en même temps, contrairement à ce qui se passe dans la tête, où les pensées viennent simultanément et peuvent s’exclure les unes les autres. À l’oral, il faut choisir les mots, énoncer les choses dans l’ordre, les mettre à plat ==pour organiser notre réflexion==, comme l’explique le psychologue Sébastien Dupont.
 
 **Question 17.** D’après ce psychologue, pourquoi se parle-t-on à voix haute ?
 
@@ -1661,7 +1661,7 @@ When we speak, we can’t say everything at once, unlike what happens in our hea
 
 Vous souhaitez vivre une expérience qui sort de l’ordinaire ? ==Réservez une nuit dans l’une de nos maisons dans les arbres !==
 
-Intérieur confortable, sensation d’aventure, ==réveil aux bruits de la nature==, tout est prévu pour un séjour inoubliable !
+Intérieur confortable, sensation d’aventure, réveil aux bruits de la nature, tout est prévu pour un séjour inoubliable !
 
 **Question 16.** Qu’est-ce que cette annonce propose ?
 
@@ -1725,7 +1725,7 @@ A comfortable interior, a sense of adventure, waking up to the sounds of nature:
 <details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-==FAITES VOS COURSES SUR MONMAGASIN.COM ET GAGNEZ DU TEMPS POUR VOS LOISIRS==.
+==FAITES VOS COURSES SUR MONMAGASIN.COM ET GAGNEZ DU TEMPS== POUR VOS LOISIRS.
 
 MODE D’EMPLOI :
 
@@ -1815,7 +1815,7 @@ Choose how to get your order:
 <details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-==PENDANT TOUTES LES VACANCES==, VOTRE PISCINE RESTE OUVERTE.
+PENDANT TOUTES LES VACANCES, VOTRE PISCINE RESTE OUVERTE.
 
 RETROUVEZ-VOUS EN FAMILLE À LA PISCINE DE TALENCE. ==POUR DIX ENTRÉES ACHETÉES, UN BONNET DE BAIN EST OFFERT==.
 
@@ -1850,7 +1850,7 @@ Remember to bring your swimsuit and towel.
 
 **Answer: A**
 
-**A.** *Pour dix entrées achetées* sets the condition, and *un bonnet de bain est offert* gives the reward. **The free cap is a special offer.** The option calls it a summer offer; the notice itself says only “during the holidays.”
+**A.** *Pour dix entrées achetées* means “when you buy ten admissions.” You get a swimming cap at no extra cost. **The free cap is the special offer.** The notice mentions the holidays only when it gives the pool’s opening times. It doesn’t date the offer or say which holiday it means.
 
 **B.** *Pendant toutes les vacances* tells us how long the pool stays open in general terms. It gives no first or last day of the holidays.
 
@@ -1886,7 +1886,7 @@ Remember to bring your swimsuit and towel.
 <summary>Document et question</summary>
 
 Connaitre deux langues présente des avantages !
-La gymnastique mentale du passage d’une langue à une autre est aussi une gymnastique des émotions et du comportement : quand on change de langue, on change de culture. ==Quand le bilingue utilise une langue, la deuxième est aussi activée dans le cerveau==, comme pour une traduction. ==Cette activité mentale est bénéfique pour le cerveau : elle aide à lutter contre certaines maladies.==
+La gymnastique mentale du passage d’une langue à une autre est aussi une gymnastique des émotions et du comportement : quand on change de langue, on change de culture. Quand le bilingue utilise une langue, la deuxième est aussi activée dans le cerveau, comme pour une traduction. Cette activité mentale est bénéfique pour le cerveau : ==elle aide à lutter contre certaines maladies==.
 
 **Question 13.** Selon cet article, qu’apporte la pratique de deux langues ?
 
@@ -1948,7 +1948,7 @@ Switching from one language to another gives us a mental workout. It also puts o
 
 FÉLICITATIONS !
 
-Vous avez gagné Une carte cadeau de 50 €. ==Vous pouvez l’utiliser pour acheter tous nos produits de beauté==.
+Vous avez gagné Une carte cadeau de 50 €. Vous pouvez ==l’utiliser pour acheter tous nos produits de beauté==.
 
 Attention, vous ne pouvez pas l’échanger contre de l’argent ou la donner à une autre personne. Si vous la perdez, vous n’êtes pas remboursé.
 
@@ -2015,7 +2015,7 @@ Please note that you can’t exchange it for cash or give it to someone else. If
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Dimanche 21 mai, ==Venez faire connaissance avec Les HABITANTS DU QUARTIER== !!
+Dimanche 21 mai, Venez faire connaissance avec ==Les HABITANTS DU QUARTIER== !!
 
 L’association « Immeubles en fête » vous donne rendez-vous vers midi. ==Apportez un plat et une boisson et partageons-les ensemble== !
 
@@ -2156,11 +2156,11 @@ A friendly atmosphere and a free meal for participants. We hope lots of you will
 
 Chère Mamie,
 
-==Cet été, j’ai pris le bateau pour l’ile d’Arz, en Bretagne==.
+Cet été, j’ai pris le bateau pour l’ile d’Arz, ==en Bretagne==.
 
 ==J’y ai fait du camping==, j’ai profité des belles plages et j’ai mangé des crêpes bretonnes délicieuses !
 
-J’ai rencontré Benjamin et ses copains. ==Nous avons fait du vélo ensemble==, c’était super !
+J’ai rencontré Benjamin et ses copains. Nous avons fait du vélo ensemble, c’était super !
 
 Je t’embrasse !
 
@@ -2238,7 +2238,7 @@ Laura
 
 Ne dites plus dépendance, dites autonomie
 
-Les mots changent, le problème demeure. Ce problème est celui d’une population qui vit de plus en plus longtemps, grâce aux progrès de la médecine mais ==dont les dernières années nécessitent très souvent une assistance à domicile ou un hébergement en maison de retraite médicalisée==.
+Les mots changent, le problème demeure. Ce problème est celui d’une population qui vit de plus en plus longtemps, grâce aux progrès de la médecine mais dont ==les dernières années nécessitent très souvent une assistance== à domicile ou un hébergement en maison de retraite médicalisée.
 
 **Question 8.** Selon ce texte, quelle difficulté rencontrent les personnes âgées ?
 
@@ -2366,7 +2366,7 @@ I didn’t know www.lamode.com, but I read positive reviews on a forum. So I wen
 
 LE SAVIEZ-VOUS ?
 
-==Les Galeries Lafayette sont aujourd’hui le site le plus visité à Paris après le musée du Louvre== ! Vous pouvez y trouver des vêtements à la mode, des objets pour la maison ou encore des articles de cuisine.
+Les Galeries Lafayette sont aujourd’hui ==le site le plus visité à Paris après le musée du Louvre== ! Vous pouvez y trouver des vêtements à la mode, des objets pour la maison ou encore des articles de cuisine.
 
 **Question 6.** Qu’est-ce qu’on apprend sur ce grand magasin ?
 
@@ -2430,7 +2430,7 @@ Today, Galeries Lafayette is the most visited place in Paris after the Louvre Mu
 <summary>Document et question</summary>
 
 Les silences du Général
-Découvrez les secrets de la vie du général de Gaulle ==sur Politike, la chaîne de la vie politique française==, vendredi à 20 h. ==Un documentaire étonnant, suivi de la diffusion du film== L’Armée des ombres réalisé par Jean-Pierre Melville.
+Découvrez les secrets de la vie du général de Gaulle sur Politike, ==la chaîne== de la vie politique française, vendredi à 20 h. Un documentaire étonnant, ==suivi de la diffusion du film== L’Armée des ombres réalisé par Jean-Pierre Melville.
 
 **Question 5.** Quel média va donner des informations sur le général de Gaulle ?
 
@@ -2566,7 +2566,7 @@ Production franco-canadienne. ==Comédie==.
 
 ==Durée : 1 h 56 min.==
 
-Année de production : 2004. ==Sortie : mercredi 6 juillet==. Public : à partir de 8 ans.
+Année de production : 2004. Sortie : mercredi 6 juillet. Public : à partir de 8 ans.
 
 Résumé : Que peut-on offrir à un ami qui a tout ? Rien ! C’est l’histoire d’une amitié extraordinaire entre deux garçons : l’un, très pauvre, et l’autre, très riche. Une amitié racontée avec tendresse, humour, et un brin de philosophie.
 
@@ -2635,7 +2635,7 @@ Summary: What can you give a friend who has everything? Nothing! This is the sto
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==L’exposition des sculptures de César s’est terminée hier.== Pour la première fois, les visiteurs ont pu voir une centaine d’œuvres de l’artiste, exposées pendant 3 semaines dans un large espace, au dernier étage du Centre Pompidou.
+L’exposition des sculptures de César ==s’est terminée hier==. Pour la première fois, les visiteurs ont pu voir une centaine d’œuvres de l’artiste, exposées pendant 3 semaines dans un large espace, au dernier étage du Centre Pompidou.
 
 **Question 2.** Qu’est-ce qu’on apprend sur cette exposition ?
 
@@ -2697,7 +2697,7 @@ The exhibition of César’s sculptures ended yesterday. For the first time, vis
 
 Bonjour Madame Grange,
 
-==Je vous confirme notre rendez-vous de demain==. ==Je viendrai vous chercher à l’aéroport.== ==Nous irons ensuite manger au restaurant.== ==Enfin, nous rencontrerons les responsables de l’entreprise à 14 h pour signer le contrat.==
+Je vous confirme notre rendez-vous de demain. Je viendrai vous chercher à l’aéroport. ==Nous irons ensuite manger au restaurant.== ==Enfin, nous rencontrerons les responsables de l’entreprise à 14 h== pour signer le contrat.
 
 À demain,
 

@@ -660,9 +660,7 @@ class BrowserTests(LiveConversationBrowserMixin, StaticLiveServerTestCase):
         expect(breadcrumb.locator('[aria-current="page"]')).to_have_text("Question 2")
         expect(card.locator("mark")).to_have_count(0)
         self.page.get_by_role("button", name="Voir la réponse").tap()
-        expect(card.locator("mark")).to_have_text([
-            "sans aller en classe", "suivre vos cours par Internet", "depuis chez vous ou de votre bureau",
-        ])
+        expect(card.locator("mark")).to_have_text(["suivre vos cours par Internet"])
         expect(self.page.locator(".co-verdict")).to_contain_text("Réponse consultée · A")
         self.page.get_by_role("button", name="Sommaire").tap()
         self.page.get_by_role("button", name="Quick review").tap()

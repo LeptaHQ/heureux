@@ -33,7 +33,7 @@ Try reading Q27 and Q38 aloud in two voices. How would the advertiser say *susci
 | 26 · Two ways of parenting | *sans être d’accord sur tout*, *à une condition*, *valeurs fondamentales* | What must the parents agree on, and where can they still do things differently? |
 | 25 · A dog at school | *à part entière*, *une présence apaisante*, *tisser un lien*, *au lieu d’être sur leur téléphone*, *ils dialoguent*, *des copains* | What do the pupils spend less time doing when Naya is around? Which small changes show how they relate to her? |
 | 24 · An appeal to save a château | *un champignon ronge des édifices*, *une campagne de restauration*, *en sollicitant les internautes*, *à partir de 15 €*, *les contributeurs*, *pourront recevoir* | What is damaging the château? Which way does the money flow, and which way do the tickets and invitations go? |
-| 23 · The size of urban mosquitoes | *s’est réveillé plus tôt*, *pondre frénétiquement*, *les larves se nourrissent*, *les eaux stagnantes usées*, *plus il fait chaud*, *des moustiques de taille XXL* | Which stage of the insect’s life involves feeding? What link does the writer actually state between heat and large mosquitoes, and what must you infer? |
+| 23 · The size of urban mosquitoes | *les larves se nourrissent de matières organiques*, *plus il fait chaud, plus il y a des moustiques de taille XXL* | Does the text say what the larvae eat or how much they eat? What does the writer count when the weather gets hotter? |
 | 22 · Changing expectations at campsites | *de plus en plus*, *plus fortunés*, *les tentes meublées*, *classés 3 à 5 étoiles*, *existaient peu auparavant*, *ce n’est plus vrai* | What would a family used to a hotel find at a campsite today? Were these options once rare, or did they not exist at all? |
 | 21 · The appeal of Nantes | *grâce à son dynamisme culturel*, *son renouveau*, *le goût du risque*, *une vraie boîte à idées*, *toujours en quête de nouvelles manières* | What does the writer credit for the city’s appeal? When the writer calls Nantes a box full of ideas, what are people doing with those ideas? |
 | 20 · A summer programme for curious children | *les grandes vacances*, *se détendre*, *curieux de tout*, *des ateliers scientifiques*, *des centres de vacances* | What two things does the writer say children need or enjoy? How does the offer answer both at once? |
@@ -135,9 +135,9 @@ Travel is no longer the slow journey of people eager to learn. Instead, it expre
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Il est incroyable que la perspective d’avoir à lire son propre livre en public n’ait jamais fait renoncer un écrivain à l’écrire. Rien n’est extravagant comme ces émissions littéraires où ils sont régulièrement requis de sacrifier à ce rituel qui suppose tout de même ==une habitude, une habileté pour ne pas dire une technique, qui ne sont pas données à tous les romanciers==.
+Il est incroyable que la perspective d’avoir à lire son propre livre en public n’ait jamais fait renoncer un écrivain à l’écrire. Rien n’est extravagant comme ces émissions littéraires où ils sont régulièrement requis de sacrifier à ce rituel qui suppose tout de même une habitude, une habileté pour ne pas dire une technique, qui ne sont pas données à tous les romanciers.
 
-La plupart n’osent pas refuser, en quoi ils ont tort. Pour les convaincre de renoncer à ce dernier avatar de leur vanité, il suffirait de les emmener, un soir, ==écouter des comédiens lira leur livre==. Le principe : ==si l’on est lucide et de bonne foi, on ne se remet pas d’une telle épreuve==.
+==La plupart n’osent pas refuser, en quoi ils ont tort==. Pour les convaincre de renoncer à ce dernier avatar de leur vanité, il suffirait de les emmener, un soir, ==écouter des comédiens lira leur livre==. Le principe : si l’on est lucide et de bonne foi, on ne se remet pas d’une telle épreuve.
 
 **Question 38.** Que pense cet écrivain de la lecture publique d’un roman par son auteur ?
 
@@ -166,9 +166,9 @@ Most don’t dare refuse, and they’re wrong about that. To persuade them to gi
 
 **Answer: B**
 
-**A.** The comparison with actors makes this tempting. But the writer says novelists are wrong to agree to read in public. The point is what a poor reading can do to the book, not that every reader must have an actor’s talents.
+**A.** The comparison with actors shows that reading aloud takes skill. But the writer also says *ils ont tort*, the authors are wrong to agree to it. That judgment goes beyond listing the skills a reading requires.
 
-**B.** Reading aloud requires skills *qui ne sont pas données à tous les romanciers*, skills not every novelist has. The writer thinks hearing actors read the very same book would show the difference. **An author’s own performance can make the writing sound less effective than it really is.** That’s the criticism implied by *dessert*.
+**B.** *Ils ont tort* means the writer thinks novelists are wrong to agree to read aloud. He says hearing professional actors read the same book would make them reconsider. Why? **A weak performance can make good writing sound worse than it is.** That’s how a reading can *desservir* a book, or do it a disservice.
 
 **C.** The author calls these literary programmes extravagant in the sense of absurd. The fact that readings are a regular feature on television is no endorsement of the format.
 
@@ -203,7 +203,7 @@ Most don’t dare refuse, and they’re wrong about that. To persuade them to gi
 
 Défenseur-e-s et détracteur-e-s de l’écriture inclusive, qui consiste à féminiser les mots en plaçant entre des points la terminaison du féminin, s’écharpent sur cet épineux sujet.
 
-Pour Éliane Viennot, il est important de défendre ==l’écriture inclusive qui, en remaniant l’orthographe, vise à combattre les stéréotypes sexistes==. Selon elle, ==la langue structure notre représentation du monde==. Apprendre aux plus jeunes que le masculin l’emporte sur le féminin ne peut guère contribuer à forger des consciences égalitaristes.
+Pour Éliane Viennot, il est important de défendre l’écriture inclusive qui, en remaniant l’orthographe, ==vise à combattre les stéréotypes sexistes==. Selon elle, ==la langue structure notre représentation du monde==. Apprendre aux plus jeunes que le masculin l’emporte sur le féminin ne peut guère contribuer à forger des consciences égalitaristes.
 
 Elle rappelle de surcroît que la langue française a longtemps été plus égalitaire qu’elle ne l’est aujourd’hui : il y a eu une masculinisation délibérée du langage à partir du XVIIe siècle. Ceux qui se piquaient alors de définir le bon usage en ont profité pour renforcer l’ordre masculin.
 
@@ -236,7 +236,7 @@ She also points out that for a long time French was more egalitarian than it is 
 
 **Answer: A**
 
-**A.** For Viennot, *la langue structure notre représentation du monde*. If language shapes how children think, challenging a rule that gives the masculine priority can also challenge sexist assumptions. **She sees inclusive writing as a way to change attitudes.**
+**A.** *La langue structure notre représentation du monde* means language shapes how we see the world. Viennot thinks inclusive writing can *combattre les stéréotypes sexistes*, or challenge sexist stereotypes. **Changing how people write can therefore change how they think about gender.**
 
 **B.** Viennot says French was once *plus égalitaire*. She presents greater equality as something the language has known before, not as a historical first.
 
@@ -271,9 +271,9 @@ She also points out that for a long time French was more egalitarian than it is 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Il est rare que les journalistes de notre mensuel ou moi-même rentrions de reportage en renonçant à rédiger un article. La plupart du temps, les découvertes que nous faisons sont comme de grands bols d’air : ==elles annihilent tout défaitisme, font disparaître la fatalité ambiante et ouvrent de nouveaux horizons==.
+Il est rare que les journalistes de notre mensuel ou moi-même rentrions de reportage en renonçant à rédiger un article. La plupart du temps, les découvertes que nous faisons sont comme de grands bols d’air : ==elles annihilent tout défaitisme==, font disparaître la fatalité ambiante et ouvrent de nouveaux horizons.
 
-Nous rencontrons des hommes et des femmes qui nous expliquent ==leurs envies, leurs rêves, leur utopie==, et comment ils s’y prennent pour, à leur échelle, ==faire évoluer le monde==. C’est simple, c’est lent, c’est « proprement humain ». Il est tellement jouissif de pouvoir se dire que ==nous allons pouvoir partager tous ces « petits riens » avec nos abonnés== !
+Nous rencontrons des hommes et des femmes qui nous expliquent leurs envies, leurs rêves, leur utopie, et comment ils s’y prennent pour, à leur échelle, faire évoluer le monde. C’est simple, c’est lent, c’est « proprement humain ». Il est tellement jouissif de pouvoir se dire que nous allons pouvoir partager tous ces « petits riens » avec nos abonnés !
 
 **Question 36.** Quel est le parti pris de ces journalistes ?
 
@@ -304,7 +304,7 @@ We meet men and women who tell us about their hopes, their dreams, their vision 
 
 **A.** The reporters are happy to cover change that’s *lent*. There’s no emphasis on getting the latest event into print first.
 
-**B.** The discoveries *annihilent tout défaitisme* and *ouvrent de nouveaux horizons*. **They show readers how ordinary people can make a difference**, leaving the reporters hopeful rather than resigned.
+**B.** *Elles annihilent tout défaitisme* means the stories the reporters find banish the feeling that nothing can be done. They feature people who are changing things for the better. **The journalists choose hopeful stories to share with their readers.**
 
 **C.** The writer takes pleasure in sharing the stories. *Jouissif* describes that pleasure; it doesn’t say the stories are funny.
 
@@ -339,9 +339,9 @@ We meet men and women who tell us about their hopes, their dreams, their vision 
 
 Que pensent les Français de la mobilité territoriale ?
 
-Si la mobilité n’est ni bonne, ni mauvaise en soi, elle peut être perçue de manière radicalement différente en fonction des circonstances dans lesquelles elle se réalise et ==surtout du fait d’être choisie ou non==.
+Si la mobilité n’est ni bonne, ni mauvaise en soi, elle peut être perçue de manière radicalement différente en fonction des circonstances dans lesquelles elle se réalise et surtout du fait d’être choisie ou non.
 
-Des mobilités personnelles, professionnelles et spatiales, ==voulues et recherchées, peuvent être un facteur d’épanouissement individuel et professionnel== pour certains groupes favorisés, alors qu’elles peuvent être un facteur de précarité pour les groupes défavorisés, notamment si elles sont subies.
+Des mobilités personnelles, professionnelles et spatiales, ==voulues et recherchées, peuvent être un facteur d’épanouissement individuel et professionnel pour certains groupes favorisés==, alors qu’elles peuvent être un facteur de précarité pour les groupes défavorisés, notamment si elles sont subies.
 D’après theconversation.com
 
 **Question 35.** Quand une mobilité territoriale est-elle vécue ?
@@ -410,11 +410,11 @@ Changes in personal life, work or location that people want and actively seek ca
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Un nouveau mot se banalise sur les campus américains : « microagression ». Qualifiant les blessures subtiles qui affectent les individus exposés à une forme de dévalorisation par le langage, il alimente le débat sur ==la liberté d’expression==.
+Un nouveau mot se banalise sur les campus américains : « microagression ». Qualifiant les blessures subtiles qui affectent les individus exposés à une forme de dévalorisation par le langage, il alimente le débat sur la liberté d’expression.
 
 Forgé dans les années 1970, le terme a été développé à partir de 2007 par Derald Wing Sue qui le définit ainsi : des insultes ou attitudes intentionnelles ou non qui communiquent des messages hostiles ou méprisants envers des personnes sur la seule base de leur appartenance à un groupe marginalisé.
 
-==Des universités ont mis en place des mécanismes de prévention et de dénonciation== de ces microagressions ==mais certains redoutent que l’excès de précaution ne vienne tuer le débat d’idées==.
+Des universités ont mis en place des mécanismes de prévention et de dénonciation de ces microagressions mais ==certains redoutent que l’excès de précaution ne vienne tuer le débat d’idées==.
 
 **Question 34.** Qu’apprend-on sur les microagressions ?
 
@@ -451,7 +451,7 @@ Some universities have set up ways to prevent and report these microaggressions,
 
 **C.** Universities have introduced ways to prevent incidents and report them. Those concrete measures show that the issue has their attention.
 
-**D.** The opening names *la liberté d’expression*. At the end, some fear too much caution could *tuer le débat d’idées*, making people unwilling to speak freely. **D describes a possible risk to open debate, not an established effect of every measure.**
+**D.** *Certains redoutent* means some people fear something might happen. They worry that too much caution could *tuer le débat d’idées*, shut down debate. **Measures meant to prevent microaggressions could limit freedom of expression.** It’s a risk, not an inevitable outcome.
 
 </details>
 
@@ -481,7 +481,7 @@ Some universities have set up ways to prevent and report these microaggressions,
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les néo-nomades ont souvent moins de 30 ans et vivent dans leur camion ou d’anciens cars scolaires transformés en caravane ou camping-car. Ces nouveaux voyageurs intermittents vont d’un lieu à l’autre, ==au gré des impératifs de leur travail, souvent saisonnier== et forment une population hétérogène.
+Les néo-nomades ont souvent moins de 30 ans et vivent dans leur camion ou d’anciens cars scolaires transformés en caravane ou camping-car. Ces nouveaux voyageurs intermittents vont d’un lieu à l’autre, au gré des impératifs de leur travail, souvent saisonnier et forment une population hétérogène.
 
 ==Ils résolvent la difficulté d’accéder à un logement lorsque l’on n’a pas de travail permanent== en se posant en marge de notre paysage contemporain : aux abords des routes secondaires, dans la périphérie des villes, le long des rails, sur des friches ou des terrains privés. Les néo-nomades forment de fait une entité structurée au cœur de notre société individualiste.
 
@@ -549,7 +549,7 @@ They deal with the difficulty of finding housing without a permanent job by sett
 
 Depuis un an, l’association du Théâtre de la Poudrerie, située à Sevran, à quelques kilomètres de Paris, organise des représentations gratuites à domicile d’une pièce inédite. Pour cela, l’association a convié une auteure professionnelle à venir en résidence pour l’écrire. Elle a recueilli le témoignage d’une trentaine d’habitantes sur le thème du pouvoir féminin, puis écrit son texte à partir de cette matière première.
 
-L’enjeu pour cette association est que les spectateurs s’approprient la pièce : ==quand il y a un phénomène d’identification, la parole se libère lors de la rencontre qui suit la représentation==. Ce phénomène est amplifié par ==ce cadre intimiste qui favorise le rapprochement des spectateurs et des comédiens==.
+L’enjeu pour cette association est que les spectateurs s’approprient la pièce : quand il y a un phénomène d’identification, ==la parole se libère lors de la rencontre qui suit la représentation==. Ce phénomène est amplifié par ce cadre intimiste qui favorise ==le rapprochement des spectateurs et des comédiens==.
 
 **Question 32.** Quel objectif poursuit cette association avec ce projet ?
 
@@ -615,7 +615,7 @@ The association’s aim is for audience members to make the play their own: when
 <summary>Document et question</summary>
 
 Là où leurs prédécesseurs rêvaient d’un contrat à durée indéterminée, les Millennials (génération née entre 1980 et 2000) sont en quête d’expériences diversifiées. Beaucoup ont déjà connu le chômage et ont conscience de l’obsolescence de leurs compétences et de leur diplôme, d’où leur sentiment de n’avoir rien à perdre.
-==L’heure n’est plus à la relation de subordination, mais à la coopération.== Au quotidien, il y a de quoi déconcerter les managers… ==Un Millénial accepte qu’on lui explique le sens du travail mais pas la manière de le faire.== Face à ces collaborateurs qui font rimer bien-être professionnel avec connexion, confiance, autonomie et flexibilité, ==il faut en finir avec le syndrome de la hiérarchie pyramidale==.
+==L’heure n’est plus à la relation de subordination, mais à la coopération.== Au quotidien, il y a de quoi déconcerter les managers… Un Millénial accepte qu’on lui explique le sens du travail mais pas la manière de le faire. Face à ces collaborateurs qui font rimer bien-être professionnel avec connexion, confiance, autonomie et flexibilité, il faut en finir avec le syndrome de la hiérarchie pyramidale.
 D’après lesechos.fr
 
 **Question 31.** Qu’apprend-on sur les Millennials dans le monde du travail ?
@@ -645,7 +645,7 @@ The time for subordination is over; the time for cooperation has arrived. In eve
 
 **Answer: A**
 
-**A.** A manager can explain *le sens du travail*, but the employee wants to decide *la manière de le faire*. **That changes who has authority over everyday decisions.** It’s the shift from taking orders to cooperating that the writer describes.
+**A.** *Subordination* means taking orders from someone above you. *Coopération* means working things out together. Millennials want a say in how they do their jobs, so **they’re changing how authority works in the workplace**.
 
 **B.** These workers want more say over their tasks. We don’t learn whether they would turn down a position with more responsibility.
 
@@ -680,9 +680,9 @@ The time for subordination is over; the time for cooperation has arrived. In eve
 
 À l’ère de l’écran généralisé, les images ont pris une place déterminante dans notre culture visuelle. En quelques années, elles ont connu une double évolution : d’une part, leur multiplication industrielle ; d’autre part, leur cumul et leur circulation planétaire grâce à Internet.
 
-==Cette réalité pose des questions de plus en plus importantes en termes d’éducation à l’image et plus généralement aux médias==. En effet, malgré un nombre presque illimité d’informations disponibles, seules quelques-unes nous sont diffusées en boucle.
+Cette réalité pose des questions de plus en plus importantes en termes d’éducation à l’image et plus généralement aux médias. En effet, malgré un nombre presque illimité d’informations disponibles, seules quelques-unes nous sont diffusées en boucle.
 
-Il est donc absolument nécessaire de développer des médias relais et d’==éclairer le public par une pédagogie visant à savoir choisir et interpréter les médias et leurs images==.
+==Il est donc absolument nécessaire== de développer des médias relais et ==d’éclairer le public par une pédagogie visant à savoir choisir et interpréter les médias== et leurs images.
 D’après sciences humaines.com
 
 **Question 30.** Quel problème évoque le journaliste ?
@@ -816,7 +816,7 @@ Their disappearance “will have catastrophic consequences both for the planet�
 
 Supprimer les concours des grandes écoles ? Changer nos élites ? Le débat a ouvert grand la porte aux envies de bousculer la formation de la jeunesse.
 
-Pendant longtemps, on a cru que les concours étaient d’indépassables garants de l’idéal républicain d’égalité. On a mis beaucoup de temps à se rendre compte qu’==ils pouvaient entretenir la reproduction des élites ou écarter insidieusement une partie des jeunes, en fonction de leur origine sociale, voire ethnique==.
+Pendant longtemps, on a cru que les concours étaient d’indépassables garants de l’idéal républicain d’égalité. On a mis beaucoup de temps à se rendre compte qu’==ils pouvaient== entretenir la reproduction des élites ou ==écarter insidieusement une partie des jeunes==, en fonction de leur origine sociale, voire ethnique.
 
 De ce constat certains déduisent qu’il faut introduire des discriminations positives au sein des concours existants. Mais il existe une alternative pour répondre rapidement à cette nécessité de démocratisation : reconnaître d’autres compétences dans les processus de sélection comme l’esprit d’entraide, de solidarité et de coopération.
 
@@ -884,11 +884,11 @@ Some conclude that affirmative action should be introduced into existing exams. 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Prendre le métro à Lyon est devenu compliqué pour ==celui qui ne veut pas se faire racoler==. En découvrant l’écran publicitaire géant installé à la station Bellecour, ==j’ai été sidéré==.
+Prendre le métro à Lyon est devenu compliqué pour celui qui ne veut pas se faire racoler. En découvrant l’écran publicitaire géant installé à la station Bellecour, j’ai été sidéré.
 
 Le publicitaire, qui a reçu la bénédiction des élus pour installer cet écran géant et près de cent écrans de télévision de 2 m² sur les quais, peut être fier de lui. Il se félicite d’ailleurs, sur son site Internet, de « susciter encore plus d’émotion ».
 
-Générer des sentiments, de la peur ou de la joie, c’est s’assurer que le message publicitaire aura plus d’impact. ==Il pourra alors vendre plus cher aux marques le droit d’accaparer toujours plus notre attention==.
+Générer des sentiments, de la peur ou de la joie, c’est s’assurer que le message publicitaire aura plus d’impact. Il pourra alors vendre plus cher aux marques ==le droit d’accaparer toujours plus notre attention==.
 
 **Question 27.** Quelle est l’attitude de l’auteur vis-à-vis de cette campagne publicitaire ?
 
@@ -957,7 +957,7 @@ Arousing feelings, whether fear or joy, is a way to make sure an advertising mes
 
 Dans les familles, il y a des conflits entre les parents, tout simplement parce que chacun a son style éducatif, ses valeurs, son expérience et sa culture familiale. Chacun a ses idées sur le rôle d’un père, d’une mère, la place d’un enfant… Et quand chacun veut les mettre en application, il se heurte à celles de l’autre et ça crée des disputes dans le couple. C’est inévitable, tout à fait normal et il n’y a pas à s’en inquiéter.
 
-On peut parfaitement éduquer son enfant sans être d’accord sur tout, ==à une condition : que les parents s’entendent sur les valeurs fondamentales qu’ils veulent lui donner== et qu’ils respectent les méthodes éducatives de l’autre même s’ils ne les approuvent pas.
+On peut parfaitement éduquer son enfant sans être d’accord sur tout, ==à une condition : que les parents s’entendent sur les valeurs fondamentales== qu’ils veulent lui donner et qu’ils respectent les méthodes éducatives de l’autre même s’ils ne les approuvent pas.
 
 **Question 26.** Selon l’article, que doivent faire les parents en matière d’éducation ?
 
@@ -1020,7 +1020,7 @@ Parents can raise a child without agreeing on everything, provided that they agr
 
 Naya a rejoint le lycée agricole de Valdoie en janvier. Cette chienne, appartenant au documentaire de l’établissement, est l’un des seuls animaux de compagnie présents en France en milieu scolaire. Si elle est dans les locaux du lycée, ce n’est pas par hasard : l’établissement a décidé de l’associer à part entière à son projet pédagogique.
 
-« ==Elle apporte une présence apaisante et permet aux élèves de tisser un lien, au lieu d’être sur leur téléphone portable, ils dialoguent beaucoup avec elle.== » D’autre part, ==Naya s’est fait des copains pour se promener, pour jouer, pour être câlinée, pour causer==… et tous respectent son sommeil. C’est une belle carrière qui se dessine pour Naya, nous en sommes très heureux et nous souhaitons qu’elle apporte beaucoup de satisfaction aux élèves… et à ses maîtres.
+« Elle apporte une présence apaisante et ==permet aux élèves de tisser un lien==, ==au lieu d’être sur leur téléphone portable, ils dialoguent beaucoup avec elle==. » D’autre part, Naya s’est fait des copains pour se promener, pour jouer, pour être câlinée, pour causer… et tous respectent son sommeil. C’est une belle carrière qui se dessine pour Naya, nous en sommes très heureux et nous souhaitons qu’elle apporte beaucoup de satisfaction aux élèves… et à ses maîtres.
 
 **Question 25.** Quel est l’intérêt de la présence de NAYA ?
 
@@ -1051,7 +1051,7 @@ Naya joined the agricultural high school in Valdoie in January. This dog, who be
 
 **A.** Naya is calming, but the passage describes pupils generally. It doesn’t say she has been assigned to assist pupils with disabilities.
 
-**B.** *Tisser un lien* means forming a bond. The pupils put down their phones to talk to Naya, play with her and care for her. **The benefit described is a calmer, more sociable school environment.** The examples mainly show pupils bonding with the dog, rather than proving that every relationship between pupils has improved.
+**B.** *Tisser un lien* means forming a bond. Instead of looking at their phones, the pupils talk to Naya. **The school sees that new connection as a benefit.** The bond we actually see is between pupils and the dog. Better relationships among people at the school are a possible wider effect.
 
 **C.** *Projet pédagogique* explains why Naya is there. The question asks what good comes of it, and the school describes warmer interactions rather than a trial of a teaching technique.
 
@@ -1085,9 +1085,9 @@ Naya joined the agricultural high school in Valdoie in January. This dog, who be
 
 Le château de la Bussière est une demeure du 17e siècle, située dans le Loiret. Surnommé le « château des Pêcheurs », il possède des collections d’objets rares sur la pêche. Sans oublier un superbe parc. Aujourd’hui, ce monument est confronté à un fléau : un champignon ronge des édifices.
 
-Les propriétaires ont déjà lancé ==une campagne de restauration== mais le champignon s’attaque aussi à d’autres parties du domaine.
+Les propriétaires ont déjà lancé une campagne de restauration mais le champignon s’attaque aussi à d’autres parties du domaine.
 
-==Les maîtres des lieux souhaitent que le bâtiment retrouve son éclat en sollicitant les internautes.== ==À partir de 15 €, les contributeurs== pourront recevoir des entrées gratuites, l’inscription de leur nom sur une plaque dans le château ou bien encore un dîner avec les propriétaires.
+Les maîtres des lieux souhaitent ==que le bâtiment retrouve son éclat en sollicitant les internautes==. ==À partir de 15 €, les contributeurs== pourront recevoir des entrées gratuites, l’inscription de leur nom sur une plaque dans le château ou bien encore un dîner avec les propriétaires.
 
 **Question 24.** D’après l’article, à quoi les internautes sont-ils encouragés ?
 
@@ -1149,12 +1149,12 @@ The owners are appealing to internet users to help restore the building to its f
 
 ## Test 18 · Q23 — Des moustiques de taille XXL
 
-<details lang="fr" markdown="1" data-layout="article">
+<details lang="fr" markdown="1" data-layout="article" data-evidence="unsupported">
 <summary>Document et question</summary>
 
 Le « moustique urbain », c’est son nom, qui hivernait depuis octobre, s’est réveillé plus tôt. Et une fois d’attaque, les mâles sont immédiatement allés féconder les femelles, qui se sont mises à pondre frénétiquement.
 
-Là où l’on ne rit plus, c’est quand on sait que ==les larves se nourrissent de matières organiques== contenues dans les eaux stagnantes usées qui leur servent de nurseries et que, plus il fait chaud, plus il y a des moustiques de taille XXL qui, sans que les scientifiques sachent pourquoi, délaissent les oiseaux pour s’attaquer de préférence aux humains.
+Là où l’on ne rit plus, c’est quand on sait que les larves se nourrissent de matières organiques contenues dans les eaux stagnantes usées qui leur servent de nurseries et que, plus il fait chaud, plus il y a des moustiques de taille XXL qui, sans que les scientifiques sachent pourquoi, délaissent les oiseaux pour s’attaquer de préférence aux humains.
 
 Il ne nous reste plus qu’à courir acheter du répulsif !
 
@@ -1212,7 +1212,7 @@ All we can do now is rush out and buy repellent!
 
 ### Reading strategies
 
-**Make a life-cycle timeline.** Place winter rest, egg laying and larval feeding in order. Which detail could explain growth rather than timing or numbers?
+**Try two questions.** Can you answer *Que mangent les larves ?* from the passage? Can you also answer *Ont-elles mangé plus que d’habitude ?*
 
 **Read both halves of *plus… plus…*.** The second half counts XXL mosquitoes. Ask whether it also measures how much each larva ate. Keep the inference separate from the observation.
 
@@ -1286,9 +1286,9 @@ These new camping enthusiasts, who are often better off, are turning to furnishe
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La ville de Nantes a de quoi séduire grâce à ==son dynamisme culturel==. Son renouveau, débuté il y a plus de deux décennies, est exceptionnel. Elle a retrouvé le goût du risque, un grain de folie et un peu de naïveté.
+La ville de Nantes ==a de quoi séduire grâce à son dynamisme culturel==. Son renouveau, débuté il y a plus de deux décennies, est exceptionnel. Elle a retrouvé le goût du risque, un grain de folie et un peu de naïveté.
 
-Nantes, la bourgeoise cité des ducs de Bretagne, est ==une vraie boîte à idées, toujours en quête de nouvelles manières de conjuguer le « vivre ensemble »==. Pas étonnant qu’elle connaisse une des plus fortes croissances des métropoles de France.
+Nantes, la bourgeoise cité des ducs de Bretagne, est ==une vraie boîte à idées==, toujours en quête de nouvelles manières de conjuguer le « vivre ensemble ». Pas étonnant qu’elle connaisse une des plus fortes croissances des métropoles de France.
 
 **Question 21.** Qu’est-ce qui attire les gens à Nantes ?
 
@@ -1353,9 +1353,9 @@ Nantes, the bourgeois city of the dukes of Brittany, is a real treasure trove of
 
 Les jours rallongent, la température monte, les arbres sont en fleurs, bref… l’été approche, et les grandes vacances aussi.
 
-Mais savez-vous déjà comment vos enfants vont passer ces deux mois ? ==Ils ont un besoin vital de se détendre et ils sont curieux de tout.==
+Mais savez-vous déjà comment vos enfants vont passer ces deux mois ? Ils ont un besoin vital de ==se détendre== et ils sont curieux de tout.
 
-De votre côté, vous cherchez des solutions pratiques et des vacances intelligentes et sûres. ==Nous vous proposons des ateliers scientifiques passionnants dans des centres de vacances== rigoureusement sélectionnés. Alors, appelez-nous vite !
+De votre côté, vous cherchez des solutions pratiques et des vacances intelligentes et sûres. Nous vous proposons ==des ateliers scientifiques passionnants== dans des centres de vacances rigoureusement sélectionnés. Alors, appelez-nous vite !
 
 **Question 20.** Qu’offrent ces centres de vacances ?
 
@@ -1457,7 +1457,7 @@ Although Belgium and France both claim to have invented them, their origins have
 
 **C.** The article says fries are popular *au restaurant*. It doesn’t recommend a particular restaurant or give a single address.
 
-**D.** The burger boom gives a reason for increased restaurant consumption, so this option isn't wholly unsupported. **B points to the more explicit information: how to achieve fries that are soft inside and crisp outside.** The cooking method is the intended focus, although the question leaves some overlap with D.
+**D.** The rise of burgers helps explain why restaurants serve so many fries. That’s one reason for demand in restaurants, not a full account of why people like fries. The article is much more specific about how to cook them.
 
 </details>
 
@@ -1526,7 +1526,7 @@ An executive who tried the system sees recruitment differently: “You find your
 
 **C.** Feeling *d’égal à égal* means feeling on equal terms. It tells us nothing about who takes turns speaking or whether anyone interrupts.
 
-**D.** The firm meets people *sans consulter au préalable le dossier des candidats*. **It interviews them before reviewing their background**, giving them a chance to show their abilities in person. That’s the sense of *sans rien savoir* here.
+**D.** *Sans consulter au préalable le dossier des candidats* means the firm **interviews candidates before reading their files**. That’s the sense of *sans rien savoir* here, not a claim that the interviewers don’t even know a candidate’s name.
 
 </details>
 
@@ -1554,9 +1554,9 @@ An executive who tried the system sees recruitment differently: “You find your
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La région a décidé de ==sensibiliser les enfants du territoire au développement durable==, grâce au programme Eco-mômes sur l’environnement lancé avec les centres de loisirs.
+La région a décidé de sensibiliser les enfants du territoire au développement durable, grâce au programme Eco-mômes sur l’environnement lancé avec les centres de loisirs.
 
-Pendant toute l’année scolaire, les enfants vont participer à des projets créatifs, en réalisant une exposition sur les économies d’eau, ==en apprenant à cuisiner sans trop jeter==… et ==en faisant une chasse au gaspillage d’eau== dans les centres de loisirs ! Le but final est de leur apporter les connaissances et l’autonomie nécessaires à tout éco-citoyen.
+Pendant toute l’année scolaire, les enfants vont participer à des projets créatifs, en réalisant une exposition sur les économies d’eau, ==en apprenant à cuisiner sans trop jeter==… et en faisant une chasse au gaspillage d’eau dans les centres de loisirs ! Le but final est de leur apporter les connaissances et l’autonomie nécessaires à tout éco-citoyen.
 D’après Est Ensemble
 
 **Question 17.** Que vont faire les enfants qui participent à ce programme ?
@@ -1623,7 +1623,7 @@ Throughout the school year the children will work on creative projects. They’l
 
 Cette maison a été achetée en 1709 par la famille de Montgrand qui l’a conservée jusqu’en 1801. Jules Cantini, entrepreneur qui a construit de nombreux bâtiments civils et religieux à Marseille, en a été le dernier propriétaire.
 
-==En 1916==, il a fait don de sa collection et de sa maison à la ville de Marseille afin d’en faire ==un musée consacré à l’art de son époque, le modernisme==. ==Y sont réunis des tableaux d’artistes adeptes de ce mouvement.==
+==En 1916==, il a fait don de sa collection et de sa maison à la ville de Marseille afin d’en faire un musée consacré à ==l’art de son époque, le modernisme==. Y sont réunis ==des tableaux d’artistes adeptes de ce mouvement==.
 
 **Question 16.** Que peut-on voir au musée Cantini de Marseille ?
 
@@ -1688,7 +1688,7 @@ In 1916, he donated his collection and his house to the city of Marseille to tur
 
 Trouver le bon diplôme
 
-La validation des acquis de l’expérience est un dispositif qui permet d’==obtenir un diplôme après trois années d’activité==. ==L’activité exercée doit être en rapport avec le diplôme demandé== et le bénévolat dans la vie associative est pris en compte.
+La validation des acquis de l’expérience est un dispositif qui permet d’obtenir un diplôme après ==trois années d’activité==. ==L’activité exercée doit être en rapport avec le diplôme demandé== et le bénévolat dans la vie associative est pris en compte.
 
 On peut valider son expérience quel que soit le niveau d’étude et il est possible de bénéficier d’un congé spécial pour présenter son dossier. Malheureusement, l’employeur peut le repousser pour raison de service.
 
@@ -1757,7 +1757,7 @@ People can have their experience recognized regardless of their level of educati
 
 VOUS VOULEZ FAIRE LE TOUR DE FRANCE EN UN APRÈS-MIDI ?
 
-Venez au parc FRANCE MINI ! ==Vous y verrez des bâtiments de toute la France==, en plus petite. Vous pourrez ==passer de la Tour Eiffel au Mont Saint-Michel== en quelques minutes.
+Venez au parc FRANCE MINI ! Vous y verrez des bâtiments de toute la France, en plus petite. Vous pourrez ==passer de la Tour Eiffel au Mont Saint-Michel== en quelques minutes.
 
 Entrée : adulte, 7 € et enfant à partir de 6 ans, 5 €
 
@@ -1825,7 +1825,7 @@ Admission: adults €7, children aged six and over €5.
 
 Du 30 décembre au 15 janvier, dans les magasins Jouons à tous les âges, les produits des rayons vélos et jeux vidéo sont à −50 %.
 
-==Pour chaque achat, 2 euros seront donnés à Apprendre mieux à l’école==, ==une association== qui s’occupe d’enfants de 6 à 15 ans.
+Pour chaque achat, ==2 euros seront donnés à Apprendre mieux à l’école, une association== qui s’occupe d’enfants de 6 à 15 ans.
 
 **Question 13.** Qu’est-ce que cette publicité annonce ?
 
@@ -1887,7 +1887,7 @@ For each purchase, €2 will be donated to Apprendre mieux à l’école, an ass
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Depuis le début de l’année, ==l’enseigne Devigne a multiplié les offres promotionnelles==. Au rayon frais, ==toutes ses plus grandes marques — Dania, Actoveet — ont été bradées==. Même tendance pour les boissons, avec des offres du type « ==trois paquets pour le prix de deux== ».
+Depuis le début de l’année, l’enseigne Devigne a multiplié les offres promotionnelles. Au rayon frais, toutes ses plus grandes marques — Dania, Actoveet — ont été bradées. Même tendance pour les boissons, avec des offres du type « trois paquets pour le prix de deux ».
 
 Résultat : cette année, 25 % des ventes de Devigne se feront grâce à ces soldes. Franck Ribaud, le patron de Devigne, a donc l’intention de prolonger cette stratégie. Mieux vaut, dit-il, ==diminuer les prix== que fermer les usines.
 
@@ -2077,7 +2077,7 @@ Marché facile is a mobile phone app that recommends good seasonal fruit and veg
 
 LE SAVIEZ-VOUS ?
 
-==Les Galeries Lafayette sont aujourd’hui le site le plus visité à Paris après le musée du Louvre== ! Vous pouvez y trouver des vêtements à la mode, des objets pour la maison ou encore des articles de cuisine.
+Les Galeries Lafayette sont aujourd’hui ==le site le plus visité à Paris après le musée du Louvre== ! Vous pouvez y trouver des vêtements à la mode, des objets pour la maison ou encore des articles de cuisine.
 
 **Question 9.** Qu’est-ce qu’on apprend sur ce grand magasin ?
 
@@ -2142,7 +2142,7 @@ Today, Galeries Lafayette is the most visited place in Paris after the Louvre Mu
 
 ==La France est le pays d’Europe où il y a le plus d’animaux par habitant==.
 
-Chien, chat, poisson, cheval ou même serpent, les Français adorent s’occuper d’eux, les nourrir, les sortir et vivre à leurs côtés.
+Chien, chat, poisson, cheval ou même serpent, les Français adorent s’occuper d’eux, les nourrir, les sortir et ==vivre à leurs côtés==.
 
 **Question 8.** Qu’apprend-on sur les Français et les animaux ?
 
@@ -2175,7 +2175,7 @@ Dogs, cats, fish, horses or even snakes: French people love looking after them, 
 
 **B.** *Les nourrir* means actually feeding the animals. The article describes a much more direct relationship than watching a programme.
 
-**C.** France has a high number of animals *par habitant*, and the writer describes sharing daily life with them. **The picture is of widespread pet ownership.**
+**C.** France has the most animals *par habitant* in Europe, and the French are described as living alongside them. That suggests **many people in France have pets**, though the average doesn’t tell us how many people actually own one.
 
 **D.** A snake could be found at a zoo, but *vivre à leurs côtés* describes living alongside the animals, not an occasional visit.
 
@@ -2204,7 +2204,7 @@ Dogs, cats, fish, horses or even snakes: French people love looking after them, 
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Un cinéma historique== en centre-ville, c’est exceptionnel ! La famille propriétaire de ==ce monument== n’a pas changé depuis ==son ouverture en 1911==. Dans ses sept salles, vous trouverez des films internationaux et des événements de qualité chaque semaine.
+Un cinéma historique en centre-ville, c’est exceptionnel ! La famille propriétaire de ce monument n’a pas changé depuis ==son ouverture en 1911==. Dans ses sept salles, vous trouverez des films internationaux et des événements de qualité chaque semaine.
 
 **Question 7.** Qu’est-ce qu’on apprend sur ce cinéma ?
 
@@ -2231,7 +2231,7 @@ A historic cinema in the city centre is something special! The same family has o
 
 **Answer: A**
 
-**A.** The writer calls the cinema *historique* and dates its opening to 1911. **The cinema itself is an old building**, still owned by the same family.
+**A.** *Son ouverture en 1911* dates the cinema’s opening to 1911. **The building itself is over a century old.**
 
 **B.** *En centre-ville* means in the city centre. *En banlieue* would put it outside the centre, in the suburbs.
 
@@ -2266,7 +2266,7 @@ A historic cinema in the city centre is something special! The same family has o
 
 Salut Éric !
 
-J’ai fini les cours et je suis maintenant à Montpellier. ==Je suis serveuse dans un restaurant depuis une semaine.== C’est fatigant, mais j’apprends beaucoup ! Je serai à Paris à la fin des vacances d’été pour te voir avec les copains.
+J’ai fini les cours et je suis maintenant à Montpellier. ==Je suis serveuse dans un restaurant== depuis une semaine. C’est fatigant, mais j’apprends beaucoup ! Je serai à Paris à la fin des vacances d’été pour te voir avec les copains.
 
 Camille.
 
@@ -2305,7 +2305,7 @@ Camille.
 
 **C.** *J’ai fini les cours* means classes are over. When she says she’s learning a lot, she’s talking about her new job.
 
-**D.** *Je suis serveuse dans un restaurant depuis une semaine* tells us both her role and how long she’s had it. **She started waitressing a week ago and still works there.**
+**D.** *Je suis serveuse* means “I’m a waitress.” Camille even tells us where: *dans un restaurant*. **She’s describing her current job in a restaurant.**
 
 </details>
 
@@ -2477,7 +2477,7 @@ We hope to see lots of you there!
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-• À louer : ==logement très lumineux de trois pièces== avec une cuisine équipée, ==parfait pour des parents avec enfants==. Situé au ==deuxième étage d’un bel immeuble== avec ascenseur, dans un quartier calme. Proche des commerces, 10 minutes à pied de l’université.
+• À louer : logement très lumineux de trois pièces avec une cuisine équipée, ==parfait pour des parents avec enfants==. Situé au ==deuxième étage d’un bel immeuble== avec ascenseur, dans un quartier calme. Proche des commerces, 10 minutes à pied de l’université.
 
 **Question 3.** Qu’est-ce qu’on peut louer ?
 
@@ -2539,7 +2539,7 @@ We hope to see lots of you there!
 
 Visite du Musée des Beaux-Arts vendredi prochain.
 
-Merci de ==donner deux tickets de métro à votre enfant==.
+Merci de ==donner deux tickets de métro== à votre enfant.
 Le professeur.
 
 **Question 2.** Qu’est-ce que les parents payent pour cette activité ?
@@ -2602,7 +2602,7 @@ The teacher.
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-La société des transports T2C offre plusieurs moyens de transport publics : trente-quatre stations de tramway, de train et de métro en journée, ==23 lignes de bus, dont une de nuit==.
+La société des transports T2C offre plusieurs moyens de transport publics : trente-quatre stations de tramway, de train et de métro en journée, 23 ==lignes de bus, dont une de nuit==.
 
 Plus de renseignements sur notre site www.t2c.fr
 

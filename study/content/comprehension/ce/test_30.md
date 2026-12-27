@@ -66,7 +66,7 @@ Read Q29, Q31 and Q33 with “change without throwing everything away” in mind
 
 Treize jeunes cinéastes, achevant leur formation dans les plus prestigieuses écoles d’animation, ont planché sur ==quelques vers de Paul Éluard==, livrant leur vision originale de son univers poétique.
 
-S’inscrivant dans la suite des programmes de courts-métrages dédiés à Prévert et Apollinaire, ce nouveau florilège de la série « En sortant de l’école » ==met en lumière l’œuvre d’un « apparenté surréaliste »== dont la notoriété est souvent, hélas, réduite au seul – et incontournable – poème « Liberté »… Sa délicatesse, en amour comme en fantaisie, s’avère un combustible merveilleux pour de jeunes cinéastes.
+S’inscrivant dans la suite des programmes de courts-métrages dédiés à Prévert et Apollinaire, ce nouveau florilège de la série « En sortant de l’école » ==met en lumière l’œuvre== d’un « apparenté surréaliste » dont la notoriété est souvent, hélas, réduite au seul – et incontournable – poème « Liberté »… Sa délicatesse, en amour comme en fantaisie, s’avère un combustible merveilleux pour de jeunes cinéastes.
 
 **Question 39.** Selon cette critique, quel est l’apport de ce dernier ensemble de courts-métrages ?
 
@@ -99,7 +99,7 @@ Following programmes of short films devoted to Prévert and Apollinaire, this ne
 
 **B.** Prévert and Apollinaire were the subjects of earlier programmes. Following them in a series isn’t the same as drawing connections between their writing and Éluard’s.
 
-**C.** The subject of *met en lumière* is *ce nouveau florilège*, and its object is *l’œuvre* of the poet introduced in the opening sentence. The critic regrets that Éluard is often known only for *Liberté*. **The films introduce audiences to more of his writing.** That’s the sense of *faire connaître les travaux d’un écrivain*.
+**C.** *Met en lumière l’œuvre* means the collection shines a light on the poet’s work. The critic regrets that many people know Éluard only for *Liberté*. **The films introduce viewers to more of his poetry.**
 
 **D.** The poetry inspires the filmmakers making these shorts. *Dans la suite des programmes* looks back to earlier instalments, not ahead to new films that this collection might make possible.
 
@@ -135,7 +135,7 @@ Following programmes of short films devoted to Prévert and Apollinaire, this ne
 
 Mara Maudet, à son arrivée en France, constate que la politique d’insertion des foyers démunis et celle dédiée à la petite enfance sont déconnectées l’une de l’autre. Pour cette Brésilienne, « un parent sans emploi doit être prioritaire pour obtenir une place en crèche ». Tout le contraire des critères actuels.
 
-Elle crée alors l’IEPC (Institut d’éducation et des pratiques citoyennes) et constitue un réseau de crèches associatives dont le principe est qu’==en échange d’une place pour son enfant== sur une plage horaire de 13 heures, ==le parent célibataire== — le plus souvent des mères — ==s’engage à trouver un emploi dans les mois suivants==. ==Il bénéficie alors, dans les locaux de la crèche, d’un accompagnement professionnel personnalisé.==
+Elle crée alors l’IEPC (Institut d’éducation et des pratiques citoyennes) et constitue un réseau de crèches associatives dont le principe est qu’en échange d’une place pour son enfant sur une plage horaire de 13 heures, le parent célibataire — le plus souvent des mères — ==s’engage à trouver un emploi== dans les mois suivants. Il bénéficie alors, dans les locaux de la crèche, ==d’un accompagnement professionnel personnalisé==.
 
 **Question 38.** Quel est l’objectif de l’IEPC ?
 
@@ -166,7 +166,7 @@ She sets up the IEPC (Institute for Education and Civic Practices) and builds a 
 
 **A.** *Embaucher* would mean the IEPC itself gives the parents jobs. The parent undertakes to find work and the centre helps with that search. The future employer isn’t identified.
 
-**B.** Without childcare a parent may struggle to look for work. The network gives the parent a daycare place **before** they have a job and provides *un accompagnement professionnel personnalisé*. Both measures help a single parent **get into work**, the meaning of *intégration professionnelle* here.
+**B.** The parent agrees to *trouver un emploi*, find a job, and gets *un accompagnement professionnel personnalisé*, one-to-one help with that search. **The aim is to help parents get into work.** A daycare place makes that possible.
 
 **C.** *Prioritaire* means a parent without a job should be first in line for a place. Priority affects who gets a place, not the price they pay. The text doesn’t mention a discount.
 
@@ -274,7 +274,7 @@ Through this new university project, the president and his team champion an inno
 
 Un vingt-sixième album de Françoise Hardy, « La pluie sans parapluie », est forcément un événement. On sait que le public qui achète encore des disques passe volontiers à la caisse, pour montrer sa fidélité, ou simplement son envie de vibrer avec cette voix unique et si familière, avec laquelle elle semble d’ailleurs plus en confiance que jamais. Elle module, appuie, interprète, joue avec souplesse de son phrasé, alors que les aficionados se contenteraient juste de ce grain unique et révéré.
 
-C’est un album pour ceux qui ont le temps, qui ne consomment pas la musique en tant qu’application sonore de la vie actuelle. ==Il faut se retrancher pour en saisir la saveur et la goûter.== Un disque comme autrefois, avec ==un son soigné et de l’émotion==. Mais surtout ==une élégance comme on n’en fait plus==.
+C’est un album pour ceux qui ont le temps, qui ne consomment pas la musique en tant qu’application sonore de la vie actuelle. ==Il faut se retrancher pour en saisir la saveur et la goûter.== Un disque comme autrefois, avec un son soigné et de l’émotion. Mais surtout ==une élégance comme on n’en fait plus==.
 
 **Question 36.** Selon le journaliste, quel type de public pourrait s’intéresser au dernier album de F. Hardy ?
 
@@ -338,7 +338,7 @@ This is an album for people who take their time, who do not consume music merely
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Très controversée, la semaine de quatre jours à l’école est dénoncée dans un rapport parlementaire. Les députés proposent de revenir à la semaine de quatre journées et demie et de réduire la période des vacances estivales. La mission parlementaire livre des conclusions sévères à l’encontre du rythme scolaire actuel, qui serait « aberrant » et « délirant » pour les écoliers. Selon un député, on peut dire, a posteriori, que c’est une erreur, « ==on a privilégié le rythme des parents et des enseignants au détriment de celui des enfants== », dit-il. En France, la scolarisation annuelle est de 144 jours, contre une moyenne de 180 pour les pays développés. « Il faut lisser le temps scolaire », estime une experte.
+Très controversée, la semaine de quatre jours à l’école est dénoncée dans un rapport parlementaire. Les députés proposent de revenir à la semaine de quatre journées et demie et de réduire la période des vacances estivales. La mission parlementaire livre des conclusions sévères à l’encontre du rythme scolaire actuel, qui serait « aberrant » et « délirant » pour les écoliers. Selon un député, on peut dire, a posteriori, que c’est une erreur, « ==on a privilégié le rythme des parents et des enseignants== au détriment de celui des enfants », dit-il. En France, la scolarisation annuelle est de 144 jours, contre une moyenne de 180 pour les pays développés. « Il faut lisser le temps scolaire », estime une experte.
 
 **Question 35.** Que reprochent les députés à la semaine de quatre jours ?
 
@@ -466,9 +466,9 @@ This is the story of a man who takes on the identity of another man, now dead, s
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Les anomalies ne doivent pas masquer le degré de cohérence qui fonde le code graphique.== S’il y a plusieurs graphies pour un même son, ==leur distribution n’est pas aléatoire : le choix est souvent corrélé à des critères de position ou à des correspondances morphologiques==. Les lettres muettes, à l’occasion, soulignent les flexions ou les dérivations. Certaines consonnes doubles sont clairement interprétables. De plus, certaines graphies étymologiques ne sont pas dépourvues de toute signification. Et bien d’autres observations iraient dans le même sens.
+==Les anomalies ne doivent pas masquer le degré de cohérence qui fonde le code graphique.== S’il y a plusieurs graphies pour un même son, leur distribution n’est pas aléatoire : le choix est souvent corrélé à des critères de position ou à des correspondances morphologiques. Les lettres muettes, à l’occasion, soulignent les flexions ou les dérivations. Certaines consonnes doubles sont clairement interprétables. De plus, certaines graphies étymologiques ne sont pas dépourvues de toute signification. Et bien d’autres observations iraient dans le même sens.
 
-Dès lors, pourquoi renoncer à enseigner ce noyau intelligible de notre écriture ? ==L’orthographe, dans ses fondements, peut faire l’objet d’un apprentissage raisonné.== Une pédagogie fondée sur la réflexion est plus valorisante qu’une acquisition basée sur le « par cœur » et la répétition, en même temps qu’elle assure des connaissances plus solides. En outre, elle permet de mieux cerner, par contraste, les zones d’ombre et les bizarreries : la perception des exceptions sera d’autant plus aisée qu’on aura pris conscience des régularités.
+Dès lors, pourquoi renoncer à enseigner ce noyau intelligible de notre écriture ? L’orthographe, dans ses fondements, peut faire l’objet d’un apprentissage raisonné. Une pédagogie fondée sur la réflexion est plus valorisante qu’une acquisition basée sur le « par cœur » et la répétition, en même temps qu’elle assure des connaissances plus solides. En outre, elle permet de mieux cerner, par contraste, les zones d’ombre et les bizarreries : la perception des exceptions sera d’autant plus aisée qu’on aura pris conscience des régularités.
 
 **Question 33.** Que pense l’auteur de l’orthographe française ?
 
@@ -501,7 +501,7 @@ Why, then, give up teaching this understandable core of our writing system? The 
 
 **B.** The author acknowledges anomalies and oddities, but says they must not hide the underlying consistency. Treating irrational rules as the main point reverses the argument.
 
-**C.** The writer says the distribution of spellings *n’est pas aléatoire*—it is not random—and describes *un apprentissage raisonné*. **Some spelling choices follow patterns learners can understand and explain.** C preserves the careful limitation *certaines*: not every spelling is claimed to be regular.
+**C.** *Les anomalies* are the exceptions, but the writer says they shouldn’t hide *le degré de cohérence*, the underlying pattern. For instance, the position of a sound can help explain its spelling. **Some spelling rules can be understood rather than simply memorized.**
 
 **D.** The writer explicitly favours reflection over *le par cœur et la répétition*. Memorization may be familiar as a teaching method, but it is the method contrasted with the recommendation, not the recommendation itself.
 
@@ -535,7 +535,7 @@ Why, then, give up teaching this understandable core of our writing system? The 
 
 Facebook et Twitter sont omniprésents au collège.
 
-Nous pourrions détourner les yeux en prétendant qu’ils n’ont rien à voir avec les compétences et savoirs acquis à l’école. Mais ces messageries instantanées doivent être prises au sérieux par les enseignants, au sens où elles ne sont pas une mode mais ==un mode de communication qui conditionne les relations sociales==. Les réseaux sociaux appartiennent déjà à la cité et seront partie prenante de notre vie demain. Ainsi, des pétitions se signent sur Internet, les renseignements sur autrui se prennent aussi sur la Toile. ==Il s’agit alors pour l’enseignant d’apprendre aux jeunes des comportements responsables dans l’usage des modes de communication tels que Facebook et autres Twitter.==
+Nous pourrions détourner les yeux en prétendant qu’ils n’ont rien à voir avec les compétences et savoirs acquis à l’école. Mais ces messageries instantanées doivent être prises au sérieux par les enseignants, au sens où elles ne sont pas une mode mais un mode de communication qui conditionne les relations sociales. Les réseaux sociaux appartiennent déjà à la cité et seront partie prenante de notre vie demain. Ainsi, des pétitions se signent sur Internet, les renseignements sur autrui se prennent aussi sur la Toile. Il s’agit alors pour l’enseignant d’==apprendre aux jeunes des comportements responsables dans l’usage des modes de communication tels que Facebook et autres Twitter==.
 
 **Question 32.** Que pense l’auteur des réseaux sociaux ?
 
@@ -598,7 +598,7 @@ We could look away and pretend they have nothing to do with the knowledge and sk
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La langue française n’a pas besoin de se défendre. Elle a surtout besoin de se détendre. Aimons-la et ==laissons-la flâner, adopter des mots d’argot ou étrangers==. ==Laissons-la respirer et s’inspirer comme elle veut==. Avec elle, essayons juste d’être… cool !
+La langue française n’a pas besoin de se défendre. Elle a surtout besoin de se détendre. Aimons-la et laissons-la flâner, ==adopter des mots d’argot ou étrangers==. Laissons-la respirer et s’inspirer comme elle veut. Avec elle, essayons juste d’être… cool !
 
 En utilisant ce mot, j’imagine déjà l’indignation de ceux qui considèrent l’anglais comme un adversaire. Pour nous, la langue anglaise est peut-être une rivale, mais sûrement pas une ennemie. Elle nous a emprunté nos « rendez-vous », notre « savoir-faire », « déshabillé », « bureau de change », « maître d’hôtel ». Il n’y a aucune contradiction entre, d’une part, encourager la pratique de l’anglais et, d’autre part, adopter une stratégie volontariste en faveur de la francophonie.
 
@@ -664,9 +664,9 @@ Using that word, I can already imagine the indignation of people who see English
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==L’amour à la retraite== au théâtre du Splendide
+L’amour à la retraite au théâtre du Splendide
 
-Claire Nadeau, très drôle, et Gérard Rinaldi, très inattendu dans le rôle d’==un petit retraité== maltraité par sa femme, jouent « Après l’amour ». Cette comédie, créée il y a dix ans, est reprise au Splendide. ==L’auteur met en scène un couple== de petites gens qui sont passés à côté de belles choses. ==Leur amour est à la retraite.== Le paradoxe, c’est qu’on rit beaucoup des mésaventures de Jeanne et Henri dans cette comédie grinçante.
+Claire Nadeau, très drôle, et Gérard Rinaldi, très inattendu dans le rôle d’==un petit retraité== maltraité par sa femme, jouent « Après l’amour ». Cette comédie, créée il y a dix ans, est reprise au Splendide. L’auteur met en scène ==un couple== de petites gens qui sont passés à côté de belles choses. ==Leur amour est à la retraite.== Le paradoxe, c’est qu’on rit beaucoup des mésaventures de Jeanne et Henri dans cette comédie grinçante.
 
 **Question 30.** Quel est le sujet de la pièce ?
 
@@ -731,7 +731,7 @@ Claire Nadeau, who is very funny, and Gérard Rinaldi, surprisingly cast as an u
 
 Deux mondes s’affrontent : ceux de l’ancienne agriculture et de la nouvelle. Le productivisme soutenu par la chimie a fait progresser comme jamais les rendements agricoles, nourri la planète et abaissé le prix des denrées. Mais il a fait son temps. Les tenants du passé, dont on peut comprendre les motivations, tant les agriculteurs travaillent sous la pression éreintante de la compétitivité, soutiennent qu’il n’existe pas d’autre solution.
 
-Notre enquête montre le contraire : ==l’alliance de la technologie et de l’écologie pour remplacer des substances nocives par une panoplie de techniques inédites offre une alternative originale, crédible et soutenable== à la dispersion incontrôlée de composants chimiques nuisibles à tous. C’est la voie de la sagesse autant que de la modernité.
+Notre enquête montre le contraire : l’alliance de la technologie et de l’écologie pour ==remplacer des substances nocives par une panoplie de techniques inédites== offre une alternative originale, crédible et soutenable à la dispersion incontrôlée de composants chimiques nuisibles à tous. C’est la voie de la sagesse autant que de la modernité.
 
 **Question 29.** Que défend le journaliste ?
 
@@ -797,7 +797,7 @@ Our investigation shows the opposite: combining technology and ecology to replac
 
 L’huile de palme est l’huile la plus produite au monde. Un tiers de nos produits de consommation courante en contiennent. Or, on lui reproche beaucoup de choses. Elle serait responsable du cholestérol.
 
-Autre problème, environnemental cette fois : ==la culture du palmier à huile étant très rentable, les surfaces de plantation ne cessent d’augmenter==, souvent en lieu et place des forêts. Il existe pourtant d’autres huiles qui peuvent la remplacer, mais c’est une solution plus onéreuse pour les industriels du secteur agro-alimentaire.
+Autre problème, environnemental cette fois : ==la culture du palmier à huile étant très rentable==, les surfaces de plantation ne cessent d’augmenter, souvent en lieu et place des forêts. Il existe pourtant d’autres huiles qui peuvent la remplacer, mais c’est une solution plus onéreuse pour les industriels du secteur agro-alimentaire.
 
 **Question 28.** Pourquoi l’huile de palme est-elle produite massivement ?
 
@@ -863,9 +863,9 @@ Then there’s an environmental problem: growing oil palms is so profitable that
 
 Renaissance : un mot porteur de sens à de nombreux égards
 
-Historiquement, elle symbolise le passage vers une nouvelle ère, créatrice, effervescente. Un retour aux sources et des artistes humanistes nourris par l’idée de temps nouveaux faits d’espoir et de confiance en l’homme. Ces multiples lectures ont été ==source d’inspiration pour la nouvelle collection==. C’est aussi l’énergie nouvelle, un regain de vitalité.
+Historiquement, elle symbolise le passage vers une nouvelle ère, créatrice, effervescente. Un retour aux sources et des artistes humanistes nourris par l’idée de temps nouveaux faits d’espoir et de confiance en l’homme. Ces multiples lectures ont été source d’inspiration pour la nouvelle collection. C’est aussi l’énergie nouvelle, un regain de vitalité.
 
-==Avec une ligne plus urbaine, hommes et femmes trouveront dans des coupes près du corps aux couleurs toniques des tenues à leurs mesures pour affronter l’hiver== avec sourire et imagination.
+Avec une ligne plus urbaine, ==hommes et femmes trouveront dans des coupes près du corps aux couleurs toniques des tenues à leurs mesures== pour affronter l’hiver avec sourire et imagination.
 
 **Question 27.** D’où est tiré ce texte ?
 
@@ -931,9 +931,9 @@ With a more urban look, this line offers men and women close-fitting cuts and li
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Il veut ==réhabiliter la charcuterie==.
+Il veut réhabiliter la charcuterie.
 
-Le métier, bien sûr, mais aussi le produit. « ==On s’imagine un gros bonhomme avec un tablier taché de sang travaillant dans le froid==, ironise Ludovic. ==C’est tout le contraire== ! On travaille avec des matières nobles, dans des labos modernes. On s’éclate en cuisinant, on ne s’ennuie jamais. Quand elle est naturelle, la charcuterie est un excellent aliment, les nutritionnistes devraient faire preuve de discernement. »
+Le métier, bien sûr, mais aussi le produit. « ==On s’imagine un gros bonhomme avec un tablier taché de sang== travaillant dans le froid, ironise Ludovic. ==C’est tout le contraire== ! On travaille avec des matières nobles, dans des labos modernes. On s’éclate en cuisinant, on ne s’ennuie jamais. Quand elle est naturelle, la charcuterie est un excellent aliment, les nutritionnistes devraient faire preuve de discernement. »
 
 Autre obsession de ce puriste : la frontière des métiers. « Comment peut-on se prétendre à la fois boucher, charcutier et traiteur ? C’est un non-sens ! »
 
@@ -1003,7 +1003,7 @@ Another of this purist’s preoccupations is the distinction between trades. “
 
 Au cœur de l’histoire
 
-Revisiter l’histoire de France à la lumière de la société contemporaine, c’est le concept du nouveau magazine proposé par la chaîne de télévision France 5. Les citoyens sont invités à interagir avec la présentatrice et ses invités en communiquant leurs propres témoignages et documents. L’émission se décline en deux temps, avec un documentaire suivi d’un débat en public entre témoins anonymes et acteurs de l’Histoire. Ce débat est construit en amont grâce à ==des récits d’internautes sur le site de l’émission==. ==Tous ceux qui le souhaitent peuvent poster sur la Toile vidéos, photos et anecdotes personnelles== afin de croiser la petite et la grande Histoire.
+Revisiter l’histoire de France à la lumière de la société contemporaine, c’est le concept du nouveau magazine proposé par la chaîne de télévision France 5. Les citoyens sont invités à interagir avec la présentatrice et ses invités en communiquant leurs propres témoignages et documents. L’émission se décline en deux temps, avec un documentaire suivi d’un débat en public entre témoins anonymes et acteurs de l’Histoire. Ce débat est construit en amont grâce à des récits d’internautes ==sur le site de l’émission==. Tous ceux qui le souhaitent ==peuvent poster sur la Toile vidéos, photos et anecdotes personnelles== afin de croiser la petite et la grande Histoire.
 
 **Question 25.** De quelle façon peut-on contribuer à cette nouvelle émission ?
 
@@ -1066,7 +1066,7 @@ Looking back at French history in the light of contemporary society is the idea 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La population d’insectes volants, essentiels aux écosystèmes, a diminué de plus de 75 % en près de trente ans en Allemagne ==sans que les scientifiques ne parviennent à en déterminer la cause avec certitude==. Les chercheurs, qui ont mené leur étude dans des zones protégées en Allemagne depuis 1989, ==suspectent les pesticides agricoles d’être responsables de ce phénomène préoccupant==. Selon leurs conclusions publiées dans la revue Plos One, ce fort déclin a été observé quels que soient les changements météorologiques, le type d’exploitation des sols ou les caractéristiques de l’habitat.
+La population d’insectes volants, essentiels aux écosystèmes, a diminué de plus de 75 % en près de trente ans en Allemagne sans que les scientifiques ne parviennent à en déterminer la cause avec certitude. Les chercheurs, qui ont mené leur étude dans des zones protégées en Allemagne depuis 1989, ==suspectent les pesticides agricoles d’être responsables== de ce phénomène préoccupant. Selon leurs conclusions publiées dans la revue Plos One, ce fort déclin a été observé quels que soient les changements météorologiques, le type d’exploitation des sols ou les caractéristiques de l’habitat.
 
 **Question 24.** À quoi serait due la baisse du nombre d’insectes ?
 
@@ -1188,7 +1188,7 @@ It is now possible to change eye colour. A laser technique tested in a laborator
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Près de 500 écrans alignés sur deux étages et 1 200 m²== : ==la plus grande salle de jeux vidéo en réseau d’Europe== a ouvert ses portes au public à Paris. Baignée dans une ambiance bleu métal et noire, cette salle de jeux a l’ambition de devenir à la fois un « stade numérique » où les professionnels et amateurs de jeux vidéo pourront s’affronter à l’occasion de joutes virtuelles et une « école de jeux » pour les débutants. Une quinzaine d’animateurs sont constamment présents dans la salle pour guider et initier les joueurs et animer des tournois.
+Près de 500 écrans alignés sur deux étages et 1 200 m² : ==la plus grande salle de jeux vidéo en réseau d’Europe== a ouvert ses portes au public à Paris. Baignée dans une ambiance bleu métal et noire, cette salle de jeux a l’ambition de devenir à la fois un « stade numérique » où les professionnels et amateurs de jeux vidéo pourront s’affronter à l’occasion de joutes virtuelles et une « école de jeux » pour les débutants. Une quinzaine d’animateurs sont constamment présents dans la salle pour guider et initier les joueurs et animer des tournois.
 
 **Question 22.** En quoi cette salle de jeux est-elle un événement ?
 
@@ -1251,7 +1251,7 @@ Nearly 500 screens across two floors and 1,200 square metres: Europe’s largest
 
 VOUS CHERCHEZ UN CONTRAT À DURÉE INDÉTERMINÉE AVEC UN SALAIRE MOTIVANT ET FIXE ?
 
-Dans le cadre du lancement d’une cellule de télévente, ==la société ADEM recrute 12 télévendeurs confirmés==. Si vous êtes un commercial, si vous êtes dynamique et motivé, contactez-nous :
+Dans le cadre du lancement d’une cellule de télévente, la société ADEM recrute 12 ==télévendeurs confirmés==. Si vous êtes un commercial, si vous êtes dynamique et motivé, contactez-nous :
 recrutement@ademtel.fr
 
 **Question 21.** La société ADEM recherche des télévendeurs…
@@ -1316,9 +1316,9 @@ recrutement@ademtel.fr
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Mathieu Lagouanère et Élodie Calas, deux journalistes, ont fait un tour du monde avec une idée originale : ==provoquer des rencontres== en faisant goûter le roquefort, un fromage traditionnel fabriqué dans leur région.
+Mathieu Lagouanère et Élodie Calas, deux journalistes, ont fait un tour du monde avec une idée originale : provoquer des rencontres en faisant goûter le roquefort, un fromage traditionnel fabriqué dans leur région.
 
-« ==Le roquefort était simplement un moyen de faire connaissance avec les habitants.== Ses principales caractéristiques, les taches de moisissure et l’odeur, peuvent faire réagir », explique Mathieu.
+« Le roquefort était simplement ==un moyen de faire connaissance avec les habitants==. Ses principales caractéristiques, les taches de moisissure et l’odeur, peuvent faire réagir », explique Mathieu.
 
 La société Roquefort leur a fourni les fromages. Ils ont raconté leurs aventures dans un blog de voyage.
 
@@ -1386,11 +1386,11 @@ The Roquefort company supplied them with the cheese. They wrote about their adve
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Dora Bruder==, publié en 1997, est considéré comme l’un des meilleurs romans de Patrick Modiano. L’écrivain aime fouiller l’histoire de la capitale et fréquente de nombreuses bibliothèques. Un jour, ==il tombe sur une annonce== parue le 31 décembre 1941 dans Paris-soir :
+Dora Bruder, publié en 1997, est considéré comme l’un des meilleurs romans de Patrick Modiano. L’écrivain aime fouiller l’histoire de la capitale et fréquente de nombreuses bibliothèques. Un jour, ==il tombe sur une annonce== parue le 31 décembre 1941 dans Paris-soir :
 
-« ==On recherche une jeune fille==, ==Dora Bruder==, 15 ans, 1 m 55, visage ovale, yeux gris marron, manteau sport gris. Adresser toute indication à M. et Mme Bruder, 41, boulevard Ornano, Paris. »
+« On recherche une jeune fille, Dora Bruder, 15 ans, 1 m 55, visage ovale, yeux gris marron, manteau sport gris. Adresser toute indication à M. et Mme Bruder, 41, boulevard Ornano, Paris. »
 
-==Modiano va alors s’attacher à lever le mystère de cette disparition== en entraînant le lecteur dans les rues du 18e arrondissement.
+==Modiano va alors s’attacher à lever le mystère de cette disparition en entraînant le lecteur== dans les rues du 18e arrondissement.
 
 **Question 19.** Que fait le journaliste dans cet extrait ?
 
@@ -1454,9 +1454,9 @@ Modiano then sets out to solve the mystery of her disappearance, taking the read
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Partez à la découverte d’un Paris méconnu, celui des passages secrets, des curiosités historiques, des panoramas étonnants==, et même des beautés naturelles en pleine ville. Redressez le dos, levez la tête, admirez le ciel, les toits et l’horizon !
+==Partez à la découverte d’un Paris méconnu==, celui des passages secrets, des curiosités historiques, des panoramas étonnants, et même des beautés naturelles en pleine ville. Redressez le dos, levez la tête, admirez le ciel, les toits et l’horizon !
 
-Petits et grands, femmes et hommes, sportifs et paresseux, bébés en poussette, handicapés en fauteuil… venez nous rejoindre ! ==Vous êtes tous invités ce dimanche à une matinée== en famille, entre amis, ou même seuls aux côtés d’inconnus qui ne demandent qu’à faire connaissance. ==Rendez-vous place de la Bastille à 7 h 30 min.==
+Petits et grands, femmes et hommes, sportifs et paresseux, bébés en poussette, handicapés en fauteuil… venez nous rejoindre ! Vous êtes tous invités ce dimanche à une matinée en famille, entre amis, ou même seuls aux côtés d’inconnus qui ne demandent qu’à faire connaissance. ==Rendez-vous place de la Bastille à 7 h 30 min.==
 
 **Question 18.** Quel événement est annoncé ?
 
@@ -1521,7 +1521,7 @@ Young and old, women and men, sporty people and those who prefer taking it easy,
 
 ==Coup de cœur==
 
-LE DIRIGEABLE : La carte varie mais ==la qualité et le raffinement des plats se maintiennent==. ==Les sauces sont merveilleusement travaillées==, les produits de qualité, et les nappes toujours impeccablement blanches. C’est très étonnant de trouver ==une table si délicieuse== dans un quartier aussi éloigné du centre-ville ; malgré cela, la réservation pour le soir est à conseiller. ==Y aller et y retourner==, même en jeans et baskets.
+LE DIRIGEABLE : La carte varie mais la qualité et le raffinement des plats se maintiennent. Les sauces sont merveilleusement travaillées, les produits de qualité, et les nappes toujours impeccablement blanches. C’est très étonnant de trouver une table si délicieuse dans un quartier aussi éloigné du centre-ville ; malgré cela, la réservation pour le soir est à conseiller. Y aller et y retourner, même en jeans et baskets.
 
 **Question 17.** Ce guide présente une critique…
 
@@ -1554,7 +1554,7 @@ LE DIRIGEABLE: The menu changes, but the quality and sophistication of the dishe
 
 **B.** The location is a qualification, but it does not produce a balanced list of strengths and weaknesses. The restaurant itself is praised throughout; the distance makes its quality surprising rather than reducing it.
 
-**C.** *Merveilleusement travaillées*, *si délicieuse* and *Y aller et y retourner* move from strong praise to a recommendation to return. **Together they establish an enthusiastic review**, not merely a factual description.
+**C.** *Coup de cœur* is a personal favourite, something the reviewer loved. That heading already signals **enthusiasm for the restaurant**, and *Y aller et y retourner* urges readers to go back for more.
 
 **D.** Some facts are included, but *coup de cœur* and *merveilleusement* express personal appreciation. The writer openly recommends the restaurant rather than maintaining a neutral tone.
 
@@ -1648,9 +1648,9 @@ You can stay at the cutting edge of both technology and fashion. But keeping up 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-« Avec un master commerce en poche, je ne pensais pas qu’il serait à ce point ==difficile de trouver mon premier emploi==. Et pourtant. Quel chemin semé d’embûches ! Tout le monde me disait : “Ne t’inquiète pas, dans deux ou trois mois tu auras trouvé !” Sept mois plus tard, toujours rien en vue. À 26 ans, je me retrouve sans emploi, toujours chez mes parents. L’avenir ? Je le vois ailleurs, ==je prépare activement mon départ pour l’Angleterre==. »
+« Avec un master commerce en poche, je ne pensais pas qu’il serait à ce point difficile de trouver mon premier emploi. Et pourtant. Quel chemin semé d’embûches ! Tout le monde me disait : “Ne t’inquiète pas, dans deux ou trois mois tu auras trouvé !” Sept mois plus tard, toujours rien en vue. À 26 ans, je me retrouve sans emploi, toujours chez mes parents. L’avenir ? Je le vois ailleurs, je prépare activement mon départ pour l’Angleterre. »
 
-Amandine n’est pas une exception chez les jeunes. ==Les diplômes ne suffisent plus à assurer une situation stable en France== et ==beaucoup de jeunes décident de partir à l’étranger pour obtenir un emploi==.
+Amandine n’est pas une exception chez les jeunes. ==Les diplômes ne suffisent plus à assurer une situation stable en France et beaucoup de jeunes décident de partir à l’étranger pour obtenir un emploi==.
 
 **Question 15.** De quoi est-il question dans cet article ?
 
@@ -1712,7 +1712,7 @@ Amandine’s experience is not unusual among young people. Qualifications no lon
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Adoptées séparément à la naissance, des jumelles indonésiennes ==se sont retrouvées 29 ans plus tard en Suède==. ==Elles habitaient à 40 km l’une de l’autre== mais ne le savaient pas. Leurs parents adoptifs avaient été informés de leur lien de parenté mais avaient arrêté leurs recherches. C’est un message posté sur Facebook par l’une des jumelles qui a permis leur rencontre. Elles sont l’une et l’autre enseignantes !
+Adoptées séparément à la naissance, des jumelles indonésiennes se sont retrouvées 29 ans plus tard ==en Suède==. ==Elles habitaient à 40 km l’une de l’autre== mais ne le savaient pas. Leurs parents adoptifs avaient été informés de leur lien de parenté mais avaient arrêté leurs recherches. C’est un message posté sur Facebook par l’une des jumelles qui a permis leur rencontre. Elles sont l’une et l’autre enseignantes !
 
 **Question 14.** Qu’est-ce que ces jumelles ont en commun ?
 
@@ -1774,7 +1774,7 @@ Adopted separately at birth, Indonesian twin sisters found each other 29 years l
 
 VOUS MANGEZ ITALIEN, DANSEZ LE FLAMENCO OU APPRENEZ LE SUÉDOIS ?
 
-==Partagez vos images qui montrent que l’Europe fait partie de votre vie.== Participez au concours « Fenêtres sur l’Europe ». À gagner : un séjour à Bruxelles ou un atelier cuisine.
+==Partagez vos images== qui montrent que l’Europe fait partie de votre vie. Participez au concours « Fenêtres sur l’Europe ». À gagner : un séjour à Bruxelles ou un atelier cuisine.
 
 **Question 13.** Que propose ce concours ?
 
@@ -1807,7 +1807,7 @@ Share pictures showing how Europe is part of your life. Enter the “Windows on 
 
 **B.** Flamenco could provide the subject of a picture. The notice doesn’t ask people to perform on stage.
 
-**C.** *Partagez vos images* tells people how to contribute to the competition. **They should submit photographs showing Europe in their everyday lives.** C gives that requested action.
+**C.** *Partagez vos images* asks entrants to **send in pictures**. Photos are the only kind of picture among the choices, though the notice doesn’t say they’re the only kind allowed.
 
 **D.** Italian food is an example and the cooking workshop is a prize. Neither requires entrants to invent a recipe.
 
@@ -1837,9 +1837,9 @@ Share pictures showing how Europe is part of your life. Enter the “Windows on 
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-La Compagnie des transports urbains recrute des héros comme vous et moi ! ==Vous pourrez protéger, assister, sécuriser les voyageurs et les agents de l’entreprise et intervenir en cas de besoin.==
+La Compagnie des transports urbains recrute des héros comme vous et moi ! Vous pourrez ==protéger, assister, sécuriser les voyageurs et les agents de l’entreprise== et intervenir en cas de besoin.
 
-Votre sens de l’observation et vos qualités relationnelles sont vos meilleurs atouts pour réussir dans votre mission. Âgé(e) de 21 à 35 ans, vous mesurez au moins 1 m 75 pour les hommes et 1 m 65 pour les femmes, vous êtes en excellente condition physique. ==Vous remplissez les conditions d’obtention d’un port d’armes.== Salaire mensuel : 1 650 euros brut, en poste après formation.
+Votre sens de l’observation et vos qualités relationnelles sont vos meilleurs atouts pour réussir dans votre mission. Âgé(e) de 21 à 35 ans, vous mesurez au moins 1 m 75 pour les hommes et 1 m 65 pour les femmes, vous êtes en excellente condition physique. Vous remplissez les conditions d’obtention d’un port d’armes. Salaire mensuel : 1 650 euros brut, en poste après formation.
 
 **Question 12.** Quel type de métier est proposé ?
 
@@ -1963,7 +1963,7 @@ Marché facile is a mobile phone app that recommends good seasonal fruit and veg
 
 Chers amis,
 
-Nous aimerions vous avoir à ==notre soirée pour fêter la nouvelle année==. Soyez là pour 21 h 00 en tenue décontractée, nous sommes entre amis.
+Nous aimerions vous avoir à notre ==soirée pour fêter la nouvelle année==. Soyez là pour 21 h 00 en tenue décontractée, nous sommes entre amis.
 
 Céline et Redha
 
@@ -2103,7 +2103,7 @@ On the programme: salsa, tango, modern dance and an afternoon snack with drinks 
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Pour fêter la retraite de Jean-Louis après 15 ans dans l’entreprise==, nous vous proposons de nous retrouver autour d’un verre à 18 heures en salle 6.
+==Pour fêter la retraite de Jean-Louis== après 15 ans ==dans l’entreprise==, nous vous proposons de nous retrouver autour d’un verre à 18 heures en salle 6.
 
 **Question 8.** Que célèbre-t-on ?
 
@@ -2236,7 +2236,7 @@ July 1 to August 31: 7 a.m.–10:30 p.m.
 
 Le restaurant « L’Esquinade » a réussi son pari : introduire l’atmosphère espagnole dans ses plats.
 
-Si vous voulez ==goûter à l’Espagne contemporaine== pour votre pause déjeuner, cet endroit est pour vous ! ==Tapas, cœurs de canard, jambon serrano et foie gras s’y rencontrent== dans une ambiance chaleureuse, nous faisant voyager ==entre le sud-ouest de la France et l’Espagne==.
+Si vous voulez goûter à l’Espagne contemporaine pour votre pause déjeuner, cet endroit est pour vous ! ==Tapas, cœurs de canard, jambon serrano et foie gras s’y rencontrent== dans une ambiance chaleureuse, nous faisant voyager ==entre le sud-ouest de la France et l’Espagne==.
 
 **Question 6.** Que propose ce restaurant ?
 
@@ -2432,9 +2432,9 @@ Objet : Nouvelles coordonnées
 
 Madame, Monsieur,
 
-Voici les ==nouvelles coordonnées de l’entreprise SATO==. ==Merci d’écrire maintenant au :==
+Voici les nouvelles coordonnées de l’entreprise SATO. ==Merci d’écrire maintenant au :==
 ==10, rue Lalou==
-==34110 Frontignan==
+34110 Frontignan
 
 Entreprise Sato
 www.sato.fr
@@ -2512,10 +2512,10 @@ Tel.: 01 43 82 67 42
 
 Evangélina
 
-==Choux==
-==Paris-Brest==
+Choux
+Paris-Brest
 ==Éclairs au café==
-==Tartes aux pommes==
+Tartes aux pommes
 
 Sur place ou à emporter. Faites votre choix !
 
@@ -2586,9 +2586,9 @@ Eat in or take away. Take your pick!
 <details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-Je suis dans le métro. ==J’arrive dans 20 minutes au bureau.==
+Je suis dans le métro. J’arrive dans 20 minutes au bureau.
 
-==Commencez la réunion de travail sans moi.== Merci.
+==Commencez la réunion de travail sans moi==. Merci.
 
 Jean
 

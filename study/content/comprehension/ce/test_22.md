@@ -29,7 +29,7 @@ Finally, try Q30 and Q39 together. What made journalists want to write about a c
 | 30 · Why customers flocked to Bocuse | *n’était pas le plus créatif*, *mais il avait*, *du culot*, *un véritable talent de meneur*, *sa personnalité*, *ont fait mouche*, *faisant affluer les clients* | Trace the customers back to the newspaper profiles. What made journalists want to write those profiles? What had the writer already ruled out as Bocuse’s strongest suit? |
 | 29 · Shoppers and their trolleys | *avec frénésie*, *ne savaient plus ce qu’ils faisaient*, *ce n’étaient pas eux*, *la marchandise qui se collait d’elle-même*, *les yeux avaient faim* | Who seems to be doing the grabbing? What happens to the shoppers’ own power to choose? |
 | 28 · An unseen threat under water | *les bruits artificiels*, *cette nuisance invisible*, *menace la vie marine*, *la cacophonie*, *à des centaines de kilomètres*, *dès qu’on le coupe* | What travels much farther than light under water? Why is that a problem for marine life when people add noise? What does the author hope to reduce? |
-| 27 · The Parmesan police | *traque les imitations alimentaires*, *le parmesan*, *appellation d’origine protégée*, *plusieurs milliers d’euros*, *un savoir fièrement défendu* | What exactly do the officers track down? If a cheese carries a famous name it hasn’t earned, which choice comes closest to the problem? Does the article actually describe smuggling? |
+| 27 · The Parmesan police | *traque les imitations alimentaires*, *le parmesan* | What makes this cheese illegal: how it’s labelled or how it crossed a border? Which of those does the article discuss? |
 | 26 · What future managers learn | *se limitait à du savoir technique*, *l’éthique*, *social business*, *développement durable*, *actions humanitaires*, *désormais* | What was missing from the old training? Which two phrases show the change in priorities? What could a student do outside class to put those priorities into practice? |
 | 25 · Noise late at night | *Société immobilière*, *les locataires du 7e étage*, *plusieurs fois*, *ils ne m’ont pas écouté*, *je vous demande*, *agir* | Who has already heard Mario’s request several times? Who is hearing about it now? Which word shows that he hopes the new reader will intervene? |
 | 24 · Cutting waste in supermarkets | *certaines grandes surfaces*, *ont cassé les prix*, *en rayon*, *en vrac*, *réduire les pertes alimentaires*, *en trois mois* | Who could decide to mark something down or change how it’s displayed? What changed by 22%, and why would that encourage the same people to continue? |
@@ -66,7 +66,7 @@ Finally, try Q30 and Q39 together. What made journalists want to write about a c
 
 Treize jeunes cinéastes, achevant leur formation dans les plus prestigieuses écoles d’animation, ont planché sur ==quelques vers de Paul Éluard==, livrant leur vision originale de son univers poétique.
 
-S’inscrivant dans la suite des programmes de courts-métrages dédiés à Prévert et Apollinaire, ==ce nouveau florilège de la série « En sortant de l’école » met en lumière l’œuvre== d’un « apparenté surréaliste » au seul – et incontournable – poème « Liberté »… Sa délicatesse, en amour comme en fantaisie, s’avère un combustible merveilleux pour de jeunes cinéastes.
+S’inscrivant dans la suite des programmes de courts-métrages dédiés à Prévert et Apollinaire, ce nouveau florilège de la série « En sortant de l’école » ==met en lumière l’œuvre== d’un « apparenté surréaliste » au seul – et incontournable – poème « Liberté »… Sa délicatesse, en amour comme en fantaisie, s’avère un combustible merveilleux pour de jeunes cinéastes.
 
 **Question 39.** Selon cette critique, quel est l’apport de ce dernier ensemble de courts-métrages ?
 
@@ -99,7 +99,7 @@ Following programmes of short films devoted to Prévert and Apollinaire, this ne
 
 **B.** Prévert and Apollinaire were the subjects of earlier programmes. Following them in a series isn’t the same as drawing connections between their writing and Éluard’s.
 
-**C.** The subject of *met en lumière* is *ce nouveau florilège*, and its object is *l’œuvre* of the poet introduced in the first line. **The films bring Paul Éluard’s writing to a wider audience.** That’s the sense of *faire connaître les travaux d’un écrivain*.
+**C.** The filmmakers turn *quelques vers de Paul Éluard*, some lines of Éluard’s poetry, into short films. *Met en lumière l’œuvre* means the collection shines a light on his work. **The films introduce audiences to the poet’s writing.**
 
 **D.** The poetry inspires the filmmakers making these shorts. *Dans la suite des programmes* looks back to earlier instalments, not ahead to new films that this collection might make possible.
 
@@ -137,7 +137,7 @@ Le stress, la fatigue, les troubles du sommeil : voilà ce qui menace notre orga
 
 Ainsi, par une diminution des effets de fatigue, de stress et par un accroissement de la concentration, nous sommes alors plus réceptifs et attentifs aux différents stimuli que notre organisme pourra plus facilement assimiler.
 
-==En entreprise, un aménagement adéquat des bureaux, de préférence dans un environnement préservant au maximum la lumière naturelle, est donc un atout pour nos performances journalières.==
+En entreprise, ==un aménagement adéquat des bureaux==, de préférence dans un environnement préservant au maximum la lumière naturelle, ==est donc un atout pour nos performances journalières==.
 
 **Question 38.** Sur quoi insiste l’auteur de cet article ?
 
@@ -280,7 +280,7 @@ Through this project for a new university, the president and his team champion a
 
 Instaurer un grand oral pour réformer le baccalauréat est un nouveau défi à relever pour le système éducatif français. L’oral a autant d’importance que l’écrit. Il a ses règles propres et ses méthodes d’apprentissage : selon moi, une quinzaine d’heures suffit avec douze élèves pour arriver à parler debout devant les autres de façon argumentée.
 
-==Bien loin d’être un discriminant social, l’oral peut être une formidable opportunité de réussite pour tous les élèves, à condition qu’il s’agisse bien d’une épreuve orale et non d’un écrit transposé à l’oral.== Contrairement aux idées reçues, je pense que ==l’oral ne demande quasiment pas de prérequis ni un quelconque talent de naissance== venu d’une fée — y compris sociale — qui se serait penchée sur le berceau.
+Bien loin d’être un discriminant social, ==l’oral peut être une formidable opportunité de réussite pour tous les élèves, à condition qu’il s’agisse bien d’une épreuve orale et non d’un écrit transposé à l’oral==. Contrairement aux idées reçues, je pense que l’oral ne demande quasiment pas de prérequis ni un quelconque talent de naissance venu d’une fée — y compris sociale — qui se serait penchée sur le berceau.
 
 **Question 36.** Selon l’auteur, quel est l’intérêt d’une épreuve orale au baccalauréat ?
 
@@ -348,7 +348,7 @@ Far from putting people at a disadvantage because of their social background, sp
 
 Que pensent les Français de la mobilité territoriale ?
 
-Si la mobilité n’est ni bonne, ni mauvaise en soi, elle peut être perçue de manière radicalement différente en fonction des circonstances dans lesquelles elle se réalise et ==surtout du fait d’être choisie ou non==.
+Si la mobilité n’est ni bonne, ni mauvaise en soi, elle peut être perçue de manière radicalement différente en fonction des circonstances dans lesquelles elle se réalise et surtout du fait d’être choisie ou non.
 
 Des mobilités personnelles, professionnelles et spatiales, ==voulues et recherchées, peuvent être un facteur d’épanouissement individuel et professionnel pour certains groupes favorisés==, alors qu’elles peuvent être un facteur de précarité pour les groupes défavorisés, notamment si elles sont subies.
 
@@ -419,7 +419,7 @@ Changes in personal life, work or location that people want and actively seek ca
 
 Une exposition de l’Institut d’Art Contemporain de Villeurbanne est consacrée à l’Américain Jimi Durham et à la Brésilienne Maria Telisa. Depuis vingt ans, ils parcourent, au fil de leurs déplacements, le territoire méditerranéen et sont réunis au sein de cette exposition à la forme inédite.
 
-==Le parcours se veut éloigné de tout didactisme, laissant assez d’espace au spectateur pour construire son propre récit== autour d’une mer connue pour être le berceau fertile des civilisations.
+Le parcours se veut éloigné de tout didactisme, ==laissant assez d’espace au spectateur pour construire son propre récit== autour d’une mer connue pour être le berceau fertile des civilisations.
 
 Dans un jeu de matières, de couleurs et d’objets, tous tangibles, Durham et Telisa tentent de décrypter une certaine pensée historique et mythologique, notamment en déjouant les codes classiques utilisés dans les musées.
 
@@ -489,7 +489,7 @@ Playing with materials, colours and objects, all tangible, Durham and Telisa try
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les néo-nomades ont souvent moins de 30 ans et vivent dans leur camion ou d’anciens cars scolaires transformés en caravane ou camping-car. Ces nouveaux voyageurs intermittents vont d’un lieu à l’autre, ==au gré des impératifs de leur travail, souvent saisonnier== et forment une population hétérogène.
+Les néo-nomades ont souvent moins de 30 ans et vivent dans leur camion ou d’anciens cars scolaires transformés en caravane ou camping-car. Ces nouveaux voyageurs intermittents vont d’un lieu à l’autre, au gré des impératifs de leur travail, souvent saisonnier et forment une population hétérogène.
 
 ==Ils résolvent la difficulté d’accéder à un logement lorsque l’on n’a pas de travail permanent== en se posant en marge de notre paysage contemporain : aux abords des routes secondaires, dans la périphérie des villes, le long des rails, sur des friches ou des terrains privés. Les néo-nomades forment de fait une entité structurée au cœur de notre société individualiste.
 
@@ -559,7 +559,7 @@ Le numérique bouleverse profondément l’enseignement, mais, d’après le phi
 
 Ainsi, les élèves sont de plus en plus en contact avec des sources hétéroclites et cela constitue un changement majeur en termes pédagogiques.
 
-==L’enseignant est alors celui qui va expliquer qu’il existe plusieurs versions d’une même chose et que savoir, c’est se confronter à l’incertitude et non [réciter] bêtement des connaissances.==
+L’enseignant est alors celui qui va ==expliquer qu’il existe plusieurs versions d’une même chose et que savoir, c’est se confronter à l’incertitude et non [réciter] bêtement des connaissances==.
 
 **Question 32.** Selon Marcel Gauchet, quel va être le rôle de l’enseignant auprès des élèves ?
 
@@ -626,9 +626,9 @@ The teacher’s role then is to explain that there are several versions of the s
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Deux petites saisons et puis s’en vont. Sur les plates-formes de streaming par abonnement, les séries ont beau être reines, elles n’en sont pas moins soumises à rude concurrence. Et ==leur durée de vie peut se révéler bien plus courte que sur les chaînes traditionnelles==.
+Deux petites saisons et puis s’en vont. Sur les plates-formes de streaming par abonnement, les séries ont beau être reines, elles n’en sont pas moins soumises à rude concurrence. Et leur durée de vie peut se révéler bien plus courte que sur les chaînes traditionnelles.
 
-Cette stratégie ne doit rien au hasard. Dans leur objectif de conquête de nouveaux abonnés, ==les plates-formes accordent en effet plus de vertus à la nouveauté qu’à la longévité.== Quitte à décevoir certains fans qui payent un service de streaming spécialisé dont le baromètre de satisfaction devrait en théorie [être] plus important que celui de l’audimat.
+Cette stratégie ne doit rien au hasard. Dans leur objectif de conquête de nouveaux abonnés, les plates-formes ==accordent en effet plus de vertus à la nouveauté qu’à la longévité==. Quitte à décevoir certains fans qui payent un service de streaming spécialisé dont le baromètre de satisfaction devrait en théorie [être] plus important que celui de l’audimat.
 
 **Question 31.** D’après l’article, que privilégient les plates-formes de streaming ?
 
@@ -692,11 +692,11 @@ This strategy is no accident. In their drive to win new subscribers, platforms s
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Paul Bocuse n’était pas le plus créatif, ni le meilleur technicien de cette génération de chefs d’exception qui a vu éclore des cuisiniers de renommée internationale. Mais ==il avait une vision, du culot et un véritable talent de meneur.==
+Paul Bocuse n’était pas le plus créatif, ni le meilleur technicien de cette génération de chefs d’exception qui a vu éclore des cuisiniers de renommée internationale. Mais il avait une vision, du culot et un véritable talent de meneur.
 
 Histoire de donner une stature plus imposante aux cuisiniers, il a lancé la mode de la fameuse veste blanche « grand chef », avec le nom brodé sur la poitrine et le port de la toque démesurée qui évoque la coiffe des pharaons.
 
-Dès ses débuts, ==sa personnalité et son sens de la formule ont fait mouche auprès de la presse, qui a publié de nombreux portraits flatteurs, faisant affluer les clients dans son restaurant==.
+Dès ses débuts, ==sa personnalité et son sens de la formule ont fait mouche auprès de la presse==, qui a publié de nombreux portraits flatteurs, ==faisant affluer les clients dans son restaurant==.
 
 **Question 30.** D’après ce journaliste, quelle a été la clé du succès de Paul Bocuse ?
 
@@ -733,7 +733,7 @@ From the very start, his personality and way with words won over the press. Jour
 
 **C.** The first sentence says he wasn’t the most creative chef of his generation. The fashion he introduced was a distinctive outfit, not a recipe.
 
-**D.** Bocuse had *du culot* and a *talent de meneur*. His personality and memorable turns of phrase won over the press, whose profiles drew crowds. **His ability to command attention and win people over** is what *charisme* captures.
+**D.** Bocuse’s personality and way with words *ont fait mouche*, made a strong impression on the press. The flattering articles then brought diners in droves. **His charisma won over the journalists, and their coverage brought him customers.**
 
 </details>
 
@@ -764,7 +764,7 @@ From the very start, his personality and way with words won over the press. Jour
 <details lang="fr" markdown="1" data-layout="book">
 <summary>Document et question</summary>
 
-Les gens empilaient les objets dans les chariots de métal, avec frénésie. Ils avaient des visages sérieux, contractés, et leurs paupières battaient de façon anormalement lente. Les femmes tendaient les mains vers les étals. ==On aurait dit que les gens ne savaient plus ce qu’ils faisaient.==
+Les gens empilaient les objets dans les chariots de métal, avec frénésie. Ils avaient des visages sérieux, contractés, et leurs paupières battaient de façon anormalement lente. Les femmes tendaient les mains vers les étals. On aurait dit que les gens ne savaient plus ce qu’ils faisaient.
 
 Comment l’auraient-ils su ? ==Ce n’étaient pas eux qui saisissaient la marchandise.== ==C’est la marchandise qui se collait d’elle-même à leurs mains== ; elle entrait directement dans les caddies.
 
@@ -834,7 +834,7 @@ Food was nothing but shapes and colours: red, white, green, orange. Their eyes h
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La sonorité naturelle qui berce l’océan depuis des millions d’années a presque disparu, éclipsée par les bruits artificiels générés depuis la 1re guerre industrielle. Le bioacousticien Michel André alerte sur ==cette nuisance invisible qui menace la vie marine : la cacophonie engendrée par les activités humaines.==
+La sonorité naturelle qui berce l’océan depuis des millions d’années a presque disparu, éclipsée par les bruits artificiels générés depuis la 1re guerre industrielle. Le bioacousticien Michel André alerte sur cette ==nuisance invisible qui menace la vie marine : la cacophonie engendrée par les activités humaines==.
 
 À la différence de la lumière qui ne pénètre qu’à quelques mètres sous l’eau et n’est d’aucune utilité pour transmettre des informations sur de longues distances, le son, lui, se propage à des centaines de kilomètres.
 
@@ -875,7 +875,7 @@ Fortunately, the writer says, noise has no further effect once it is switched of
 
 **C.** *Si nous travaillons sur des méthodes* raises a possibility for the future. It doesn’t announce that a new device or technique has been invented.
 
-**D.** Michel André calls the din from human activity a *nuisance invisible* that threatens marine life. **The subject is underwater noise pollution, a danger we can easily overlook because we can’t see it.** *Imperceptible* is the closest choice here, not a claim that marine animals can’t hear the noise.
+**D.** *La cacophonie* is the din made by human activity. It threatens marine life, which makes it **a form of underwater noise pollution**. The writer calls it *invisible*: we can’t see it. That’s the sense in which the answer uses *imperceptible*, not that the noise can’t be heard.
 
 </details>
 
@@ -902,12 +902,12 @@ Fortunately, the writer says, noise has no further effect once it is switched of
 
 ## Test 22 · Q27 — À Rome, une brigade veille sur le parmesan
 
-<details lang="fr" markdown="1" data-layout="article">
+<details lang="fr" markdown="1" data-layout="article" data-evidence="unsupported">
 <summary>Document et question</summary>
 
 DIRECTION L’ITALIE POUR DÉCOUVRIR LA BRIGADE DES FROMAGES
 
-Un département entier de policiers situé à Rome ==traque les imitations alimentaires et notamment celles du plus célèbre des fromages italiens, le parmesan.== Ils ont, en effet, fort à faire avec des meules de parmesan AOP (appellation d’origine protégée) qui peuvent valoir plusieurs milliers d’euros.
+Un département entier de policiers situé à Rome traque les imitations alimentaires et notamment celles du plus célèbre des fromages italiens, le parmesan. Ils ont, en effet, fort à faire avec des meules de parmesan AOP (appellation d’origine protégée) qui peuvent valoir plusieurs milliers d’euros.
 
 Le parmesan représente 900 ans de tradition concentrés entre les mains de 350 fabricants dans le nord de la péninsule, un savoir fièrement défendu par cette brigade.
 D’après Asso-France.net.
@@ -944,7 +944,7 @@ Adapted from what appears to be Asso-France.net [credit indistinct].
 
 **A.** A fake product may be perfectly safe to eat. *Imitations* and the protected designation concern whether the cheese is genuine, not whether it passes a hygiene inspection.
 
-**B.** The unit *traque les imitations alimentaires*: it goes after products passed off as the real thing. **B is the closest match because it targets illicit trade in cheese.** It’s imprecise: the text establishes counterfeiting, not that anyone smuggles cheese across a border.
+**B.** *Traque les imitations alimentaires* means the unit tracks down fake foods, including imitation Parmesan. **Counterfeiting is not the same as smuggling.** The answer uses *contrebande*, but a fake cheese could be made and sold locally. The article never says anyone has smuggled it.
 
 **C.** The high value of a wheel helps explain why a fake could be profitable. No producer reports a missing wheel, and the police aren’t said to be investigating thefts.
 
@@ -971,7 +971,7 @@ Adapted from what appears to be Asso-France.net [credit indistinct].
 
 **Start with the police verb.** Complete *la brigade traque…* using the passage. Put “fake”, “unsafe” and “stolen” next to the noun you found. Which description does the text actually support?
 
-**Distinguish the closest option from a definition.** Read *imitation* and *contrebande* separately. A copy can be made locally, and a smuggled product can be genuine. What broader kind of wrongdoing does the keyed choice get right?
+**Test the two words separately.** A copy can be made locally, and a smuggled product can be genuine. Which example illustrates *imitation* and which illustrates *contrebande*?
 
 ## Test 22 · Q26 — La nouvelle formation des futurs managers
 
@@ -982,7 +982,7 @@ Futur manager, soyez gentil !
 
 Depuis les scandales des traders, les grandes écoles ont été mises au banc des accusés : ce qu’elles transmettaient se limitait à du savoir technique, directement exploitable par les entreprises. Myopie sociale et absence d’esprit critique menaçaient les futurs managers du monde économique.
 
-==L’éthique est maintenant à la mode dans toutes les grandes écoles de management==. ==Il n’y est question que de « social business » ou de « développement durable »==. À côté des activités associatives traditionnelles, les actions humanitaires ont fleuri et de plus en plus d’étudiants s’y investissent chaque année. Désormais, un étudiant doit avoir fait du soutien scolaire en banlieue ou monté du microcrédit en Afrique.
+L’éthique est maintenant à la mode dans toutes les grandes écoles de management. ==Il n’y est question que de « social business » ou de « développement durable »==. À côté des activités associatives traditionnelles, les actions humanitaires ont fleuri et de plus en plus d’étudiants s’y investissent chaque année. Désormais, un étudiant doit avoir fait du soutien scolaire en banlieue ou monté du microcrédit en Afrique.
 
 **Question 26.** D’après ce texte, quelle est la nouvelle orientation des grandes écoles ?
 
@@ -1059,9 +1059,9 @@ Avenue d’Italie
 
 Paris, le 26 janvier
 
-==Je vous écris pour vous faire part des nuisances sonores provoquées par les locataires du 7e étage.== Ils écoutent de la musique jusque tard dans la nuit à un volume qui ne me permet pas de dormir dans de bonnes conditions. Je leur ai demandé plusieurs fois de baisser le son et de faire attention à l’heure, mais ils ne m’ont pas écouté.
+Je vous écris pour ==vous faire part des nuisances sonores provoquées par les locataires du 7e étage==. Ils écoutent de la musique jusque tard dans la nuit à un volume qui ne me permet pas de dormir dans de bonnes conditions. Je leur ai demandé plusieurs fois de baisser le son et de faire attention à l’heure, mais ils ne m’ont pas écouté.
 
-==Je vous demande de bien vouloir agir afin qu’ils changent de comportement au plus vite.==
+Je vous demande de bien vouloir agir afin qu’ils changent de comportement au plus vite.
 
 Cordialement,
 Mario Leno
@@ -1112,7 +1112,7 @@ Mario Leno
 
 **C.** The phrase *au plus vite* expresses urgency. It doesn’t make this a formal legal notice. Mario asks the company to intervene rather than putting a named owner on notice of a legal obligation.
 
-**D.** The company appears in the address, and Mario switches from *je leur ai demandé* about the tenants to *je vous demande … d’agir* for the recipient. **His own requests failed, so he is complaining to the people who manage the building and asking them to step in.**
+**D.** The address names a *société immobilière*. Mario reports *nuisances sonores* from the tenants upstairs and asks the company to act. **He’s making a noise complaint to the people who manage the building.**
 
 </details>
 
@@ -1142,7 +1142,7 @@ Mario Leno
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Certaines grandes surfaces ont désigné un coach antigaspi au sein du personnel, ==ont cassé les prix des produits à date de péremption proche==, ==ont réduit le nombre d’articles en rayon== et ==ont proposé les fruits et légumes en vrac==. ==Ces mesures ont permis de réduire les pertes alimentaires de 22 % en trois mois !==
+==Certaines grandes surfaces== ont désigné un coach antigaspi au sein du personnel, ==ont cassé les prix des produits à date de péremption proche==, ont réduit le nombre d’articles en rayon et ont proposé les fruits et légumes en vrac. ==Ces mesures ont permis de réduire les pertes alimentaires== de 22 % en trois mois !
 
 Les solutions pour lutter contre le gaspillage en grande distribution existent donc bel et bien. Des initiatives similaires, dont les résultats devraient paraître prochainement, sont en cours dans d’autres secteurs (industries agroalimentaires, producteurs, etc.).
 D’après Alternatives économiques
@@ -1276,7 +1276,7 @@ These new camping enthusiasts, who are often better off, are turning to furnishe
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Outre-Manche, une jeune députée a attiré l’attention des médias et photographes en proposant ==un décret qui imposerait la mention « retouchée numériquement » sur toutes les photos corrigées==. Le parti libéral démocratique a d’ailleurs approuvé cette proposition.
+Outre-Manche, une jeune députée a attiré l’attention des médias et photographes en proposant un décret qui ==imposerait la mention « retouchée numériquement » sur toutes les photos corrigées==. Le parti libéral démocratique a d’ailleurs approuvé cette proposition.
 
 « Je ne veux pas interdire aux publicitaires de recourir à des mannequins plus beaux que la femme de tous les jours, mais il y a une différence entre choisir la beauté et retoucher cette beauté pour atteindre des proportions impossibles en ce qui concerne, par exemple, la taille des jambes », s’insurge la députée.
 
@@ -1342,7 +1342,7 @@ Across the Channel, a young MP attracted the attention of the media and photogra
 <summary>Document et question</summary>
 
 Envie de faire le clown ?
-Pendant les vacances de Pâques, ==l’équipe d’animateurs du centre de loisirs dessinera chaque jour sur les joues des enfants des animaux marins== : hippocampes, phoques, manchots, poissons-clowns...
+Pendant les vacances de Pâques, l’équipe d’animateurs du centre de loisirs ==dessinera chaque jour sur les joues des enfants== des animaux marins : hippocampes, phoques, manchots, poissons-clowns...
 
 **Question 21.** Quelle activité proposera-t-on aux enfants pendant les vacances de Pâques ?
 
@@ -1407,7 +1407,7 @@ During the Easter holidays, the activity-centre staff will paint sea animals on 
 Parents mode d’emploi
 Série télévisée – du lundi au vendredi à 20 h 40
 
-==Nous découvrons le quotidien de Gaby et Isa==, les personnages principaux, quadragénaires d’aujourd’hui, ==qui cherchent un mode d’emploi pour être de bons parents== ! Ils essaient de contrôler la situation et seraient même prêts à nous donner des conseils, ==mais comme tous les parents, ils font de grosses erreurs==… ==Ce qui nous amuse et nous fait rire==, pour notre plus grand plaisir !
+Nous découvrons le quotidien de Gaby et Isa, les personnages principaux, quadragénaires d’aujourd’hui, qui cherchent un mode d’emploi pour être de bons parents ! Ils essaient de contrôler la situation et seraient même prêts à nous donner des conseils, mais ==comme tous les parents, ils font de grosses erreurs… Ce qui nous amuse et nous fait rire==, pour notre plus grand plaisir !
 
 **Question 20.** Quel est l’objectif de cette série télévisée ?
 
@@ -1473,7 +1473,7 @@ We follow the everyday lives of Gaby and Isa, the two main characters, a modern 
 
 Il y a quelque chose de rare dans « Normandie nue » : ==ce film est résolument léger, tout en ayant du fond==.
 
-À travers ==une histoire qui sert de fil conducteur cocasse et insolite== — celle d’un artiste américain qui veut photographier des paysans dévêtus —, « Normandie nue » ==aborde la crise des éleveurs avec beaucoup d’humanité==, notamment grâce au maire du village qui voit dans la venue du photographe l’occasion de faire valoir sa cause aux yeux de la planète.
+À travers une histoire qui sert de fil conducteur cocasse et insolite — celle d’un artiste américain qui veut photographier des paysans dévêtus —, « Normandie nue » aborde la crise des éleveurs avec beaucoup d’humanité, notamment grâce au maire du village qui voit dans la venue du photographe l’occasion de faire valoir sa cause aux yeux de la planète.
 
 Parfois un peu maladroite, cette comédie […] et les bobos parisiens en mal de verdure.
 
@@ -1545,7 +1545,7 @@ Parcourir un roman n’est pas qu’une distraction. Votre cerveau a besoin de s
 
 Ce passe-temps offre aussi un remède au stress, car lire vous éloigne de vos soucis et détend. C’est d’ailleurs souvent un agréable prélude au sommeil.
 
-Évidemment, ==lire accroît aussi votre vocabulaire, votre orthographe et votre culture générale== : ==des atouts qui font la différence dans votre vie professionnelle==. ==Cela permet aussi de renforcer vos capacités d’analyse, de mémorisation et de concentration==, tout comme votre capacité à reconnaître les émotions des autres.
+Évidemment, lire accroît aussi votre vocabulaire, votre orthographe et votre culture générale : des atouts qui font la différence dans votre vie professionnelle. ==Cela permet aussi de renforcer vos capacités d’analyse, de mémorisation et de concentration==, tout comme votre capacité à reconnaître les émotions des autres.
 
 **Question 18.** Que démontre l’auteur de cet article à propos de la lecture ?
 
@@ -1578,7 +1578,7 @@ Of course, reading also builds your vocabulary, improves your spelling and broad
 
 **A.** A novel might spark the imagination, but the abilities named here include analysis, memory and concentration. The writer doesn’t make a claim about inventing or picturing things.
 
-**B.** The author calls vocabulary and spelling *des atouts qui font la différence dans votre vie professionnelle*. Reading also strengthens memory, analysis and concentration. **Those gains help people perform better at work**, which is the point of *améliorer ses performances*.
+**B.** *Renforcer vos capacités* means strengthening your abilities. Reading helps you analyse information, remember it and concentrate. **Improving those skills helps you perform better.**
 
 **C.** The writer describes reading as *un remède au stress* because it takes your mind off your worries. That tells us how it might help an anxious reader, not that anxiety makes reading difficult.
 
@@ -1617,7 +1617,7 @@ Of course, reading also builds your vocabulary, improves your spelling and broad
 
 Le sport arrive largement en tête des nombreuses activités extrascolaires proposées aux 12-16 ans.
 
-==Les parents se font une obligation sociale d’inscrire leurs enfants à ces activités et de montrer aux autres qu’ils sont de « bons parents »== qui veillent à l’épanouissement global de leurs enfants.
+==Les parents se font une obligation sociale== d’inscrire leurs enfants à ces activités et de montrer aux autres qu’ils sont de « bons parents » qui veillent à l’épanouissement global de leurs enfants.
 
 Ils leur permettent ainsi de se divertir, de se dépenser, et de s’initier à un sport individuel ou collectif. C’est également l’occasion pour les enfants de découvrir et d’accepter leurs propres limites.
 
@@ -1686,7 +1686,7 @@ In doing so, they give their children a chance to have fun, burn off energy and 
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Venez découvrir la beauté du Haut-Rhin grâce à Marie-Dominique qui ==vous reçoit dans sa chaleureuse famille pour une ou deux nuits à petits prix==. Elle vous fait goûter les spécialités de cette région, par exemple les fromages ou les charcuteries faites maison.
+Venez découvrir la beauté du Haut-Rhin grâce à Marie-Dominique qui ==vous reçoit dans sa chaleureuse famille pour une ou deux nuits== à petits prix. Elle vous fait goûter les spécialités de cette région, par exemple les fromages ou les charcuteries faites maison.
 
 **Question 16.** De quoi le texte fait-il la publicité ?
 
@@ -1825,7 +1825,7 @@ Les transports du Nord
 
 Madame,
 
-Nous vous informons que ==vous pouvez consulter, sur notre site internet, votre facture de téléphone du mois de juin.== Son montant est de 25 dollars. Nous vous remercions de votre confiance.
+Nous vous informons que vous pouvez ==consulter==, sur notre site internet, ==votre facture de téléphone== du mois de juin. Son montant est de 25 dollars. Nous vous remercions de votre confiance.
 
 Le responsable commercial de Télécom bleu.
 
@@ -1864,7 +1864,7 @@ The Sales Manager, Télécom bleu
 
 **C.** The letter gives an amount, but *consulter* means to view, not to pay. The $25 is the total on a phone bill, not the price of a new order.
 
-**D.** She can *consulter … [sa] facture de téléphone* for June. **Viewing the bill lets her check what she was charged for that month.** That’s why checking her usage is the closest choice. The letter doesn’t promise a call-by-call breakdown.
+**D.** *Consulter … votre facture de téléphone* means **viewing your phone bill**. Checking usage is the closest choice, but the letter confirms only that the bill is available, not whether it shows how many calls or minutes were used.
 
 </details>
 
@@ -1892,7 +1892,7 @@ The Sales Manager, Télécom bleu
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Nous vivons dans une grande maison== à 15 minutes du centre de Marseille. Nos enfants ont quitté la maison et ==nous souhaitons louer une chambre à un(e) étudiant(e)== pour 150 dollars par mois. Si vous êtes intéressé(e), écrivez-nous à « alouer@maintnet.com ».
+==Nous vivons dans une grande maison== à 15 minutes du centre de Marseille. Nos enfants ont quitté la maison et ==nous souhaitons louer une chambre== à un(e) étudiant(e) pour 150 dollars par mois. Si vous êtes intéressé(e), écrivez-nous à « alouer@maintnet.com ».
 
 **Question 13.** Qu’est-ce qui est proposé dans cette annonce ?
 
@@ -1952,9 +1952,9 @@ We live in a large house 15 minutes from central Marseille. Our children have mo
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir jeunesse ». Comme tous les ans, ==son objectif a été de favoriser la rencontre entre les entreprises qui recrutent et les élèves==.
+La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir jeunesse ». Comme tous les ans, son objectif a été de ==favoriser la rencontre entre les entreprises qui recrutent et les élèves==.
 
-Ces derniers ont pu se renseigner sur les différents secteurs d’activité et ==déposer leur candidature pour les postes qui les intéressent==. Des ateliers conseil étaient animés par des professionnels.
+Ces derniers ont pu se renseigner sur les différents secteurs d’activité et déposer leur candidature pour les postes qui les intéressent. Des ateliers conseil étaient animés par des professionnels.
 
 **Question 12.** Quel était le but de l’évènement « Avenir jeunesse » ?
 
@@ -2020,7 +2020,7 @@ The students were able to learn about different industries and apply for positio
 
 Pierre,
 
-Ce soir, je rentre tard. ==Peux-tu acheter du pain et du fromage== pour le dîner ?
+Ce soir, je rentre tard. Peux-tu ==acheter du pain et du fromage== pour le dîner ?
 
 Anne
 
@@ -2090,7 +2090,7 @@ Anne
 
 Que puis-je dire de ce documentaire, moi qui pleure depuis tant d’années sur ==le manque de saveur de ce que je mange== ? Je me rappelle du bon goût des pêches et des abricots !
 
-Je comprends mieux la majorité des agriculteurs : ==ils ne mangeraient pas ce qu’ils vendent==, c’est fou ! J’ai apprécié d’avoir le point de vue des différentes personnes concernées : agriculteurs, consommateurs, enseignants, cuisiniers.
+Je comprends mieux la majorité des agriculteurs : ils ne mangeraient pas ce qu’ils vendent, c’est fou ! J’ai apprécié d’avoir le point de vue des différentes personnes concernées : agriculteurs, consommateurs, enseignants, cuisiniers.
 
 **Question 10.** Quel est le thème du documentaire ?
 
@@ -2119,7 +2119,7 @@ I understand most farmers better now. They wouldn’t eat what they sell. It’s
 
 **Answer: A**
 
-**A.** The viewer complains about *le manque de saveur de ce que je mange*, how little flavour food has, then wonders why farmers wouldn’t eat what they sell. **Both comments are about the food we eat and its quality.** That’s the topic covered by *l’alimentation*.
+**A.** The viewer connects the documentary to *le manque de saveur de ce que je mange*, the lack of flavour in what they eat. **The subject is food and its quality**, not just how to prepare it.
 
 **B.** Teachers are among those interviewed. The viewer doesn’t say the film examines schools or how people learn.
 
@@ -2157,7 +2157,7 @@ I understand most farmers better now. They wouldn’t eat what they sell. It’s
 
 ==La France est le pays d’Europe où il y a le plus d’animaux par habitant==.
 
-Chien, chat, poisson, cheval ou même serpent, les Français adorent s’occuper d’eux, les nourrir, les sortir et vivre à leurs côtés.
+Chien, chat, poisson, cheval ou même serpent, les Français adorent s’occuper d’eux, les nourrir, les sortir et ==vivre à leurs côtés==.
 
 **Question 9.** Qu’apprend-on sur les Français et les animaux ?
 
@@ -2190,7 +2190,7 @@ Dogs, cats, fish, horses or even snakes: French people love looking after them, 
 
 **B.** *Les nourrir* means actually feeding the animals. The article describes a much more direct relationship than watching a programme.
 
-**C.** France has a high number of animals *par habitant*, and the writer describes sharing daily life with them. **The picture is of widespread pet ownership.**
+**C.** France has the most animals *par habitant* in Europe, and the French are described as living alongside them. That suggests **many people in France have pets**, though the average doesn’t tell us how many people actually own one.
 
 **D.** The passage describes sharing everyday life with animals, not travelling to a zoo to see them.
 
@@ -2294,7 +2294,7 @@ Thank you for ordering from Culture et Compagnie!
 
 ==Devenez reporter pour le mensuel de notre ville !==
 
-==Envoyez-nous votre article== sur les thèmes suivants : vie du quartier, sport, cuisine, poésie... ==S’il est sélectionné, il sera publié le mois prochain.== Notre contact : publications@nanterre.fr
+Envoyez-nous votre article sur les thèmes suivants : vie du quartier, sport, cuisine, poésie... S’il est sélectionné, il sera publié le mois prochain. Notre contact : publications@nanterre.fr
 
 **Question 7.** Qui a écrit cette proposition ?
 
@@ -2357,7 +2357,7 @@ Send us your article on the following subjects: neighbourhood life, sport, cooki
 <summary>Document et question</summary>
 
 Vous avez peur en avion ?
-Vous n’êtes pas le seul ! Les statistiques montrent qu’un quart des passagers sont inquiets quand ils prennent l’avion ! L’avion n’est pas un jeu ! ==Des stages peuvent vous aider à monter dans un avion sans avoir peur !== Pour en savoir plus, contactez Airplus au 09 48 36 22 11.
+Vous n’êtes pas le seul ! Les statistiques montrent qu’un quart des passagers sont inquiets quand ils prennent l’avion ! L’avion n’est pas un jeu ! ==Des stages peuvent vous aider== à monter dans un avion sans avoir peur ! Pour en savoir plus, contactez Airplus au 09 48 36 22 11.
 
 **Question 6.** Que propose la société Airplus ?
 
@@ -2419,7 +2419,7 @@ Are you afraid of flying? You’re not alone! Statistics show that a quarter of 
 <summary>Document et question</summary>
 
 ==Françoise==,
-==Pouvons-nous nous rencontrer dans ton bureau== demain matin ?
+==Pouvons-nous nous rencontrer== dans ton bureau demain matin ?
 
 Ariance.
 
@@ -2455,7 +2455,7 @@ Ariance.
 
 **B.** The time is the morning and the place is an office. No meal is suggested.
 
-**C.** *Pouvons-nous nous rencontrer dans ton bureau* asks Françoise for a meeting in her office. **Ariane wants to speak with Françoise.** The message doesn’t specify what they’ll discuss.
+**C.** The sender asks Françoise *Pouvons-nous nous rencontrer*, “Can we meet?” **She wants to speak to Françoise.** The signature reads *Ariance*, rather than *Ariane* as in the question.
 
 **D.** *Ton bureau* identifies where to meet one person. Ariane doesn’t ask to tour a business or see how it operates.
 
@@ -2486,7 +2486,7 @@ Ariance.
 
 Bonjour Jean-Eudes,
 
-C’est mon anniversaire samedi et j’ai encore beaucoup de choses à faire. ==Tu pourrais m’aider s’il te plaît ?== ==Il faut décorer la salle du restaurant== et je sais que tu as toujours de bonnes idées ! En plus, c’est à cinq minutes de ton appartement.
+C’est mon anniversaire samedi et j’ai encore beaucoup de choses à faire. ==Tu pourrais m’aider== s’il te plaît ? ==Il faut décorer la salle== du restaurant et je sais que tu as toujours de bonnes idées ! En plus, c’est à cinq minutes de ton appartement.
 
 Merci d’avance.
 Emma
@@ -2558,7 +2558,7 @@ Emma
 
 Vie pratique
 
-==Consommez cinq fruits et légumes par jour, limitez la quantité de viande rouge, de beurre, de sucre et de sel et buvez au moins huit verres d’eau par jour== ! ==Vous ferez le plein d’énergie== !
+==Consommez cinq fruits et légumes par jour==, limitez la quantité de viande rouge, de beurre, de sucre et de sel et buvez au moins huit verres d’eau par jour ! ==Vous ferez le plein d’énergie== !
 
 **Question 3.** Que permet le conseil de « Vie pratique » ?
 
@@ -2690,8 +2690,8 @@ The Rhinoceros
 <summary>Document et question</summary>
 
 ==Perdu==
-==Chat gris== avec un collier jaune
-==Appelez Stéphanie==.
+==Chat== gris avec un collier jaune
+Appelez Stéphanie.
 06 42 45 24 11
 06 35 13 43 11
 06 35 13 43 11

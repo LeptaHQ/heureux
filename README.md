@@ -577,10 +577,17 @@ such as `ce-test-1`, its catalogue number, `expected_question_count` (normally
 - Mark all phrases needed to justify the answer with paired `==` markers,
   including any negation, condition or comparison that changes the meaning.
   For example, `==Dès mardi==, la bibliothèque ouvrira à midi.` answers
-  “When do the hours change?” Keep only clues that help establish the correct
-  answer. Leave details that merely rule out another option unmarked and
-  discuss them in that option’s explanation instead.
+  “When do the hours change?” Read the question with just the marked words.
+  They should explain why the answer fits. Remove any span that adds no
+  evidence: a restatement of the question, a topic label or examples that
+  merely repeat an explicit answer. For a *pourquoi* question, keep the words
+  that introduce the reason or purpose, such as *histoire de*, with the reason
+  itself. Discuss clues that only rule out a distractor in its explanation.
   The reader shows the highlights in corrections and results, not during the test.
+- If the source gives no support for the keyed claim, don't mark a related
+  phrase as proof. Use `data-evidence="unsupported"` on the French `<details>`
+  without `==` markers, explain the gap in the keyed rationale, and record the
+  reviewed exception in `ComprehensionContentTests`. This does not change scoring.
 - Follow with the English translation and numbered prompt, bilingual choices
   A–D, one answer and four explanations. Keep the answer and rationale specific
   to the test and question, even when the same document appears elsewhere.

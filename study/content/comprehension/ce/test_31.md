@@ -64,7 +64,7 @@ Compare Q25 with Q30. If the stage director and the filmmaker could change just 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Panache et arrogance, élégance et futilité, galanterie et gauloiserie== : s’il existe, et à condition que cette notion ait encore un sens à l’ère de la mondialisation, ==l’esprit français tire son essence particulière du fragile équilibre entre ces oppositions==.
+Panache et arrogance, élégance et futilité, galanterie et gauloiserie : s’il existe, et à condition que cette notion ait encore un sens à l’ère de la mondialisation, ==l’esprit français tire son essence particulière du fragile équilibre entre ces oppositions==.
 
 Amateur de grands principes, du coup de sang et de bons mots, c’est l’esprit français. Quoi que nous en disions, il nous obsède. Que nous exaltions le génie national ou l’exception culturelle, les racines ou l’universel, le particularisme local ou l’intérêt général, il ne s’agit toujours, au fond, que de lui.
 
@@ -208,7 +208,7 @@ The meteorologist has to supplement the calculations made by the computers. Base
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Mozart est le compositeur le plus joué. Le plus aimé et le plus exploité. Ainsi, en 1993, la psychologue américaine Francs Rausher annonçait que l’écoute de la sonate pour deux pianos en ré majeur développait l’intelligence. ==En effet, après avoir écouté ce morceau, 36 étudiants avaient obtenu de meilleurs résultats à un test de localisation spatiale.==
+Mozart est le compositeur le plus joué. Le plus aimé et le plus exploité. Ainsi, en 1993, la psychologue américaine Francs Rausher annonçait que l’écoute de la sonate pour deux pianos en ré majeur développait l’intelligence. En effet, ==après avoir écouté ce morceau, 36 étudiants avaient obtenu de meilleurs résultats à un test de localisation spatiale==.
 
 L’étude eut un retentissement fracassant. On examina la teneur en haute fréquence de la sonate. On la fit écouter à des rats de laboratoire avant de les perdre dans un labyrinthe. On évoqua l’influence des gènes. En 1999, une nouvelle étude venait contredire les conclusions de Frances Rauscher.
 
@@ -278,7 +278,7 @@ La bioéthique fait l’objet d’une polémique qui confronte deux écoles.
 
 Pour la première, composée de chercheurs et de rationalistes, le progrès scientifique ne saurait être limité. La recherche entraînera l’éradication des maladies génétiques et permettra même de les prévoir. On en viendra à un eugénisme contrôlé qui améliorera l’espèce humaine et les dépenses de santé publique seront allégées.
 
-==La seconde école, des philosophes ou des ecclésiastiques, affirme ses craintes en ce qui concerne la pratique d’un eugénisme scientifique== : ==il permettra la sélection efficace des embryons et ouvrira de plus en plus largement ses critères de choix à des exigences non pathologiques==. Pour eux, il est impossible de déterminer les tares inconciliables avec l’humain, puisque certains individus en ont fait l’origine même de leur génie.
+La seconde école, des philosophes ou des ecclésiastiques, affirme ses craintes en ce qui concerne la pratique d’un eugénisme scientifique : ==il permettra la sélection efficace des embryons et ouvrira de plus en plus largement ses critères de choix à des exigences non pathologiques==. Pour eux, il est impossible de déterminer les tares inconciliables avec l’humain, puisque certains individus en ont fait l’origine même de leur génie.
 
 **Question 36.** Sur quoi portent les réserves des partisans de la seconde école ?
 
@@ -350,7 +350,7 @@ The second group, philosophers or members of the clergy, voices fears about the 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Ceux qui l’ont vu cet été aux Francofolies n’en sont pas revenus. Trente ans après ses débuts, le chanteur Joseph Many subjugué l’assistance. ==Il lui fallut du temps pour se convaincre que monter sur scène pour y pousser la chansonnette était encore de son âge.==
+Ceux qui l’ont vu cet été aux Francofolies n’en sont pas revenus. Trente ans après ses débuts, le chanteur Joseph Many subjugué l’assistance. ==Il lui fallut du temps pour se convaincre== que monter sur scène pour y pousser la chansonnette ==était encore de son âge==.
 
 Les ritournelles des années 1970 l’avaient propulsé à son époque sur le devant de la scène, avec l’image d’un artiste terriblement proche de la jeunesse d’alors. Puis sa brillante carrière d’écrivain l’avait convaincu de se consacrer à l’écriture, jusqu’à ce que l’inspiration musicale revienne. Preuve en est son nouvel album. Une ode à la vie, à l’amour, aux femmes. Les atmosphères sont délicieuses. Au fil des ballades, on redevient, pour quelques minutes, adolescent.
 
@@ -417,11 +417,11 @@ The catchy tunes of the 1970s had thrust him into the spotlight as an artist who
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Monsieur et Madame Martin n’ont pas un emploi du temps également captivant. ==Quand Monsieur se rend au travail, Madame manie l’aspirateur.== ==Quand il est au bureau, elle achète des surgelés au supermarché.== ==Quand il se cale devant la télé, l’épouse modèle se colle aux fourneaux.==
+Monsieur et Madame Martin n’ont pas un emploi du temps également captivant. Quand Monsieur se rend au travail, Madame manie l’aspirateur. Quand il est au bureau, elle achète des surgelés au supermarché. ==Quand il se cale devant la télé, l’épouse modèle se colle aux fourneaux.==
 
 Une illustration exhumée d’un manuel des années 1950 ? Non, les images d’un exercice pour une classe de CP afin de « comprendre la simultanéité » en étudiant les moments de la « journée d’une famille ».
 
-Quand Virginie Sassoon est tombée sur ==ce document ultra-stéréotypé== dans le classeur de sa fille, cette maman est tombée des nues. « Cette fiche dévoile une forme de violence symbolique qui persiste dans notre société et qui relève, selon moi, de la responsabilité collective. »
+Quand Virginie Sassoon est tombée sur ce document ultra-stéréotypé dans le classeur de sa fille, cette maman est tombée des nues. « Cette fiche dévoile une forme de violence symbolique qui persiste dans notre société et qui relève, selon moi, de la responsabilité collective. »
 
 **Question 34.** Pourquoi Virginie Sassoon est-elle choquée par les exercices proposés dans la classe de sa fille ?
 
@@ -489,7 +489,7 @@ When Virginie Sassoon came across this painfully stereotyped document in her dau
 
 Mais qu’est-ce qu’être autonome ?
 
-L’autonomie a été un idéal de la fin des années 70 et depuis, c’est devenu une norme. Mais qu’est-ce qu’être autonome ? Est-ce rechercher en soi les forces pour agir ? Cette représentation d’un sujet en relation avec lui-même est contestée par certains penseurs pour qui agir par soi-même, ce n’est pas s’inventer mais ==être capable de se diriger seul==.
+L’autonomie a été un idéal de la fin des années 70 et depuis, c’est devenu une norme. Mais qu’est-ce qu’être autonome ? Est-ce rechercher en soi les forces pour agir ? Cette représentation d’un sujet en relation avec lui-même est contestée par certains penseurs pour qui agir par soi-même, ce n’est pas s’inventer mais être capable de se diriger seul.
 
 Autrement dit, ==on peut être autonome en appliquant des règles que l’on a apprises== et dont l’origine ne se trouve donc pas au fond de nous mais dans le contexte social où nous existons. ==Ces règles apparaissent alors comme des capacités== et non plus comme une limitation des possibilités de l’action.
 
@@ -558,7 +558,7 @@ In other words, you can be autonomous by applying rules you’ve learned, rules 
 <details lang="fr" markdown="1" data-layout="book">
 <summary>Document et question</summary>
 
-==La première difficulté==, qu’il avait en réalité sous-estimée, fut de réussir à atteindre l’extrémité du trottoir, c’est-à-dire de ==franchir la masse mouvante et compacte des hommes et des femmes qui marchaient devant lui==, frange large de deux ou trois mètres mais dont la texture était dense, mobile, paisiblement hostile. Il eut beau dans un premier temps prononcer à haute voix de nombreuses paroles d’excuse, expliquant avec des gestes modestes qu’il voulait passer, se montrer on ne peut plus poli et plus encore, ==personne ne s’arrêta, ni ne se poussa afin de lui permettre de se faufiler entre les corps==. Les hommes et les femmes qui marchaient ne le regardaient pas et beaucoup avaient sur les oreilles des écouteurs.
+La première difficulté, qu’il avait en réalité sous-estimée, fut de réussir à atteindre l’extrémité du trottoir, c’est-à-dire de franchir la masse mouvante et compacte des hommes et des femmes qui marchaient devant lui, frange large de deux ou trois mètres mais dont la texture était dense, mobile, paisiblement hostile. Il eut beau dans un premier temps prononcer à haute voix de nombreuses paroles d’excuse, expliquant avec des gestes modestes qu’il voulait passer, se montrer on ne peut plus poli et plus encore, ==personne ne s’arrêta, ni ne se poussa afin de lui permettre de se faufiler entre les corps==. Les hommes et les femmes qui marchaient ne le regardaient pas et beaucoup avaient sur les oreilles des écouteurs.
 
 **Question 32.** Dans quelle situation se trouve le personnage principal ?
 
@@ -624,7 +624,7 @@ De : Marc@radiocanada.com
 Objet : Remerciements
 Chers tous,
 Amis, techniciens, auditeurs, animateurs, président de notre radio, vous qui avez toujours été là pour des Airs, je voulais vous dire un très grand merci ! Je le répéterai le 1er juillet pour la dernière fois ==sur les ondes à l’occasion de la 200e== : notre radio a été pour moi un merveilleux espace de liberté ! Laissez-moi remercier encore notre président qui continue à la faire vivre.
-Quel bonheur de ==vous avoir eus tous autour de moi samedi== !
+Quel bonheur de vous avoir eus tous autour de moi samedi !
 Merci encore.
 Marc.
 
@@ -661,7 +661,7 @@ Marc.
 
 **A.** *Sur les ondes* places the 200th occasion on air. The station’s president is thanked, but there’s no founding date or age to suggest a birthday for the station itself.
 
-**B.** *Sur les ondes … à l’occasion de la 200e* points to a 200th broadcast. Marc also thanks everyone for gathering *samedi*. **The 200th edition is the only milestone he mentions**, so it’s the likely reason for the gathering. He dates the broadcast to July 1, though, and doesn’t explicitly link Saturday’s celebration to it.
+**B.** *Sur les ondes* means “on the air,” so *à l’occasion de la 200e* refers to **the radio show’s 200th broadcast**. That’s a plausible reason for a celebration. Marc dates the broadcast to July 1 but never says for certain what everyone celebrated on Saturday.
 
 **C.** Marc says he’ll speak on air one last time. He never mentions a female presenter leaving, which is what *le départ d’une animatrice* would mean.
 
@@ -694,7 +694,7 @@ Marc.
 
 Elle s’appelait Sarah
 
-Le cinéaste n’arrive pas à éviter — mais le pouvait-il ? — ==l’artifice du scénario : ping-pong incessant et artificiel entre le passé et le présent==. Néanmoins, chaque fois qu’il change d’époque, le cinéaste repart à la recherche de l’émotion perdue qu’il retrouve, d’ailleurs, à force de pudeur et de retenue. Aucun débordement lacrymal. Les acteurs restent jusqu’au bout étonnamment sobres. Le film est un mélo, un vrai, puisqu’il repose sur une faute dont chacun ne peut ou ne veut se défaire. C’est aussi « un film du samedi soir », avec ses drames, ses sacrifices, parfois même ses outrances… Bref, on est dans le cinéma humaniste à l’ancienne (et, peut-être, éternel). À la frontière exacte, en tout cas, entre bons et grands sentiments.
+Le cinéaste n’arrive pas à éviter — mais le pouvait-il ? — l’artifice du scénario : ==ping-pong incessant et artificiel entre le passé et le présent==. Néanmoins, chaque fois qu’il change d’époque, le cinéaste repart à la recherche de l’émotion perdue qu’il retrouve, d’ailleurs, à force de pudeur et de retenue. Aucun débordement lacrymal. Les acteurs restent jusqu’au bout étonnamment sobres. Le film est un mélo, un vrai, puisqu’il repose sur une faute dont chacun ne peut ou ne veut se défaire. C’est aussi « un film du samedi soir », avec ses drames, ses sacrifices, parfois même ses outrances… Bref, on est dans le cinéma humaniste à l’ancienne (et, peut-être, éternel). À la frontière exacte, en tout cas, entre bons et grands sentiments.
 
 **Question 30.** Sur quel élément du film porte la réserve du critique ?
 
@@ -759,11 +759,11 @@ The filmmaker can’t avoid the screenplay’s contrivance, though could he have
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Aux débuts d’Internet, je me souviens d’avoir lu, éberluée, dans un magazine féminin « Mon mari était absent, il passait tout son temps ==sur le chat== », et j’en étais à tenter de visualiser ce triste état de fait lorsque ==je compris ma méprise : avoir confondu le chat, le félidé, avec le chat, la discussion sur Internet==.
+Aux débuts d’Internet, je me souviens d’avoir lu, éberluée, dans un magazine féminin « Mon mari était absent, il passait tout son temps sur le chat », et j’en étais à tenter de visualiser ce triste état de fait lorsque je compris ma méprise : ==avoir confondu le chat, le félidé, avec le chat, la discussion sur Internet==.
 
 Depuis ce jour, aucun progrès sur ==cette équivoque terrible de la langue==, alors que l’usage informatique du mot souris démultiplie les sources de confusions.
 
-Le bon sens voudrait que la phonétique l’emporte et ==que l’on écrive « tchat »==. Au lieu de cette solution évidente, le Petit Larousse laissé entrer en 2003 dans le dictionnaire le monstrueux mot-valise « clavardage ».
+Le bon sens voudrait que la phonétique l’emporte et que l’on écrive « tchat ». Au lieu de cette solution évidente, le Petit Larousse laissé entrer en 2003 dans le dictionnaire le monstrueux mot-valise « clavardage ».
 
 **Question 29.** Qu’est-ce qui dérange l’auteur de ce texte ?
 
@@ -830,7 +830,7 @@ Common sense would suggest letting pronunciation decide and writing “tchat”.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==En rendant accessible à tout moment une multitude d’informations, internet modifie profondément notre relation à la connaissance.==
+En rendant accessible à tout moment une multitude d’informations, ==internet modifie profondément notre relation à la connaissance==.
 
 Il serait pourtant tout à fait illusoire d’imaginer que ce qui est accessible sur la toile n’a pas besoin d’être appris pour la simple raison de sa disponibilité permanente, car posséder tous les livres du monde, comme pouvoir accéder à tous les sites du monde, ne se substitue pas à la connaissance. Avoir accès par la toile aux mêmes informations ne compense absolument pas l’absence d’apprentissage.
 
@@ -898,7 +898,7 @@ Yet it would be quite mistaken to think that something available on the web does
 
 Depuis plusieurs années, Thierry Marx, un grand chef français, intervient pour donner des cours de cuisine en prison.
 
-==Faire découvrir à ce public, contraint de vivre en milieu fermé, qu’une profession, quelle qu’elle soit, peut être épanouissante==, est une tâche qui le passionne et nécessite très naturellement une grande énergie. Le désir de rallumer cette lueur d’espoir, de montrer « qu’après », il peut y avoir une réinsertion réussie et que chacun la porte en lui, c’est un moteur pour relever ce défi.
+==Faire découvrir à ce public==, contraint de vivre en milieu fermé, ==qu’une profession, quelle qu’elle soit, peut être épanouissante==, est une tâche qui le passionne et nécessite très naturellement une grande énergie. Le désir de rallumer cette lueur d’espoir, de montrer « qu’après », il peut y avoir une réinsertion réussie et que chacun la porte en lui, c’est un moteur pour relever ce défi.
 
 **Question 27.** Pourquoi Thierry Marx intervient-il dans les prisons ?
 
@@ -962,9 +962,9 @@ Showing people who have to live in confinement that a profession, whatever it ma
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les auteurs européens ont persuadé la maison d’édition Livresque d’aller plus loin que la simple numérisation des livres universitaire : au lieu de ne scanner des livres qu’à des fins de recherche, les écrivains ont demandé à ce qu’==ils soient remis dans le circuit commercial==. Grâce à cet accord, ces millions de livres épuisés vont reprendre vie.
+Les auteurs européens ont persuadé la maison d’édition Livresque d’aller plus loin que la simple numérisation des livres universitaire : au lieu de ne scanner des livres qu’à des fins de recherche, les écrivains ont demandé à ce qu’ils soient remis dans le circuit commercial. Grâce à cet accord, ces millions de livres épuisés vont reprendre vie.
 
-Les bénéfices générés par la publicité et les droits de licence iront en partie à Livresque, mais ==la grande majorité de l’argent gagné par cette mise à disposition des ouvrages sera directement remise aux auteurs puisqu’ils toucheront leurs droits==.
+Les bénéfices générés par la publicité et les droits de licence iront en partie à Livresque, mais ==la grande majorité de l’argent gagné== par cette mise à disposition des ouvrages ==sera directement remise aux auteurs== puisqu’ils toucheront leurs droits.
 
 **Question 26.** D’après le texte, quel avantage les auteurs tireront-ils de la numération des livres ?
 
@@ -999,7 +999,7 @@ Some of the proceeds from advertising and licensing fees will go to Livresque, b
 
 **C.** The passage tells us who will receive the proceeds. It gives neither an old price nor a new one to establish that the books will cost less.
 
-**D.** The books will go back into circulation commercially instead of being scanned only for research. Most of the money will go to the writers: *ils toucheront leurs droits* means they’ll receive royalties. **Putting the books back on the market gives their authors a new source of income.**
+**D.** *La grande majorité de l’argent gagné* means most of the money earned. Who gets it? *Sera directement remise aux auteurs* tells us it will go straight to the writers. **Putting the books back on the market gives their authors a new source of income.**
 
 </details>
 
@@ -1031,7 +1031,7 @@ Some of the proceeds from advertising and licensing fees will go to Livresque, b
 Le temps des cerises
 Pièce de théâtre de Niels Arestrup
 
-Un vieil homme, dérangé dans sa vieille maison par une jeune femme : dispute, goût de la vie retrouvé, moments de tendresse. ==La comédienne Cécile de France joue avec autant de talent qu’au cinéma.== ==Le comédien Eddy Mitchell, dans le rôle du vieux peintre, manque de noirceur.== Dommage que le metteur en scène n’interprète pas lui-même le personnage principal. On passe un bon moment mais pas un grand moment.
+Un vieil homme, dérangé dans sa vieille maison par une jeune femme : dispute, goût de la vie retrouvé, moments de tendresse. La comédienne Cécile de France joue avec autant de talent qu’au cinéma. ==Le comédien Eddy Mitchell, dans le rôle du vieux peintre, manque de noirceur.== Dommage que le metteur en scène n’interprète pas lui-même le personnage principal. On passe un bon moment mais pas un grand moment.
 
 **Question 25.** Sur quel aspect de la pièce porte la critique ?
 
@@ -1098,7 +1098,7 @@ An old man’s peace in his old house is disturbed by a young woman: an argument
 
 On réserve trop facilement le covoiturage aux étudiants sans un sou. Les clichés sont tenaces. Pourtant, le temps de la petite annonce papier accrochée près de la machine à café est bel et bien terminé, les nouveaux moyens de communication ont changé les choses.
 
-L’organisation d’un trajet entre plusieurs personnes qui se rendent dans la même direction est ==devenue si simple et si efficace avec les sites spécialisés que le covoiturage est en train d’élargir son public== de gagner son statut de mode de transport à part entière.
+L’organisation d’un trajet entre plusieurs personnes qui se rendent dans la même direction est devenue ==si simple et si efficace avec les sites spécialisés que le covoiturage est en train d’élargir son public== de gagner son statut de mode de transport à part entière.
 
 **Question 24.** Quel développement connaît le covoiturage ?
 
@@ -1166,7 +1166,7 @@ Specialized websites have made it so easy and efficient for people heading in th
 
 Il n’y a presque plus aujourd’hui de manuel scolaire qui paraisse sans avoir une double traduction, numérique et en ligne. C’est devenu le standard de la production au terme d’une mutation très rapide. Mais cependant, nous restons en proximité forte avec le manuel classique.
 
-==De nouvelles applications qui seraient déconnectées du livre papier ne nous paraissent pas encore à ce stade conformes à notre mission, ni répondre aux attentes de la majorité des enseignants.== En outre, ==cela ne correspond pas à l’équipement de la très grande majorité des établissements==. Autrement dit, ==les conditions d’un changement d’ensemble ne sont pas réunies==.
+De nouvelles applications qui seraient déconnectées du livre papier ne nous paraissent pas encore à ce stade conformes à notre mission, ni répondre aux attentes de la majorité des enseignants. En outre, cela ne correspond pas à l’équipement de la très grande majorité des établissements. Autrement dit, ==les conditions d’un changement d’ensemble ne sont pas réunies==.
 
 M. Huet, éditeur de manuels scolaires
 
@@ -1203,7 +1203,7 @@ M. Huet, school textbook publisher
 
 **A.** Digital editions are now standard, but the publisher still works closely with *le manuel classique*. Adding a version is different from ending the print edition.
 
-**B.** Teachers’ expectations and the equipment in schools don’t yet match what a fully digital approach would require. *Pas encore* and *à ce stade* leave the door open. **More preparation is needed before the whole system can change.**
+**B.** *Les conditions d’un changement d’ensemble ne sont pas réunies* means the conditions for a complete switch aren’t in place. Standalone digital tools don’t yet match what teachers want or the equipment schools have. **More preparation is needed before schools can move away from paper textbooks.**
 
 **C.** *Ne… que* means “only”. That would make electronic materials compulsory and exclusive, just when the publisher is questioning apps that leave the printed book behind.
 
@@ -1239,7 +1239,7 @@ M. Huet, school textbook publisher
 
 L’année dernière, une étude publiée par la revue Nature faisait grand bruit. Menée par une équipe de l’université de Zurich, l’étude montrait qu’==une odeur d’ocytocine diffusée lors d’un entretien avec un banquier pousse les gens à lui confier leur argent== !
 
-L’expérience portait sur 56 personnes qui acceptaient de jouer à un jeu d’argent. On leur donnait une somme et ils devaient dire s’ils acceptaient ou non de la confier à un banquier après un entretien avec lui. Avant la discussion, ==la moitié des personnes avaient respiré un spray d’ocytocine, hormone connue pour jouer un rôle dans l’établissement des relations interpersonnelles==.
+L’expérience portait sur 56 personnes qui acceptaient de jouer à un jeu d’argent. On leur donnait une somme et ils devaient dire s’ils acceptaient ou non de la confier à un banquier après un entretien avec lui. Avant la discussion, la moitié des personnes avaient respiré un spray d’ocytocine, hormone connue pour jouer un rôle dans l’établissement des relations interpersonnelles.
 
 **Question 22.** Quel est le but de cette expérience ?
 
@@ -1302,9 +1302,9 @@ The experiment involved 56 people who agreed to play a game involving money. The
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Pendant un an==, la journaliste allemande Greta Taubert a décidé de quitter la société de consommation sans quitter son appartement berlinois. Pendant cette expérience, ==elle a bu, mangé et s’est habillée sans payer== : elle a échangé jupes et pantalons avec ses voisines, planté des légumes dans un jardin collectif. Pour ses vacances, elle est allée chez des amis en faisant de l’auto-stop.
+Pendant un an, la journaliste allemande Greta Taubert a décidé de quitter la société de consommation sans quitter son appartement berlinois. Pendant cette expérience, ==elle a bu, mangé et s’est habillée sans payer== : elle a échangé jupes et pantalons avec ses voisines, planté des légumes dans un jardin collectif. Pour ses vacances, elle est allée chez des amis en faisant de l’auto-stop.
 
-« ==Aujourd’hui, je suis contente de ne plus vivre aussi radicalement, c’était difficile==, mais je cherche à intégrer dans mon quotidien ce que j’ai appris », explique-t-elle.
+« Aujourd’hui, je suis contente de ne plus vivre aussi radicalement, ==c’était difficile==, mais je cherche à intégrer dans mon quotidien ce que j’ai appris », explique-t-elle.
 
 **Question 21.** Quel est le constat de Greta Taubert après cette expérience ?
 
@@ -1370,9 +1370,9 @@ German journalist Greta Taubert decided to opt out of consumer society for a yea
 
 Madame, Monsieur,
 
-Ce courrier fait suite à mon achat d’un téléphone le 4 mars dernier. Après réflexion, ==je souhaiterais le rendre==, car j’ai finalement décidé d’acheter un appareil avec messagerie intégrée.
+Ce courrier fait suite à mon achat d’un téléphone le 4 mars dernier. Après réflexion, je souhaiterais le rendre, car j’ai finalement décidé d’acheter un appareil avec messagerie intégrée.
 
-Ainsi, ==je vous prie de bien vouloir me restituer la somme de 75 euros, correspondant à la somme versée== le 5 mars par chèque.
+Ainsi, je vous prie de bien vouloir ==me restituer la somme de 75 euros==, correspondant à la somme versée le 5 mars par chèque.
 
 Dans l’attente de votre réponse, je vous transmets, Madame, Monsieur, mes meilleures salutations.
 André Cellier
@@ -1441,9 +1441,9 @@ André Cellier
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les repas servis dans les avions de ligne ont toujours été tristement réputés pour leur fadeur. Mais il semblerait que les chefs n’y soient pour rien. D’après une étude, ==les nuisances sonores importantes peuvent en effet réduire la sensibilité des palais, rendant la nourriture peu savoureuse==.
+Les repas servis dans les avions de ligne ont toujours été tristement réputés pour leur fadeur. Mais il semblerait que les chefs n’y soient pour rien. D’après une étude, ==les nuisances sonores importantes peuvent en effet réduire la sensibilité des palais==, rendant la nourriture peu savoureuse.
 
-==Le vrombissement des réacteurs expliquerait le peu d’enthousiasme des passagers== pour les plateaux servis à bord. Les chercheurs ont aussi découvert que des sons agréables pouvaient faire mieux apprécier les mets.
+Le vrombissement des réacteurs expliquerait le peu d’enthousiasme des passagers pour les plateaux servis à bord. Les chercheurs ont aussi découvert que des sons agréables pouvaient faire mieux apprécier les mets.
 
 **Question 19.** Quelle est la conclusion de cette étude ?
 
@@ -1507,9 +1507,9 @@ The roar of the engines could explain passengers’ lack of enthusiasm for the m
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Le Marché des saveurs est ouvert : venez y découvrir ==le savoir-faire de notre région== : ==poulets rôtis, viandes grillées, charcuteries, fromages frais, miel, confitures, tartes, gâteaux==.
+Le Marché des saveurs est ouvert : venez y découvrir ==le savoir-faire de notre région : poulets rôtis, viandes grillées==, charcuteries, fromages frais, miel, confitures, tartes, gâteaux.
 
-Vous composerez votre menu et dégusterez nos petits plats sous le chapiteau de la buvette. Vous vous laisserez également séduire par ==nos artisans== avec des peintres, des créateurs de bijoux, des couturiers, des botanistes, ==tous du pays==, et vous serez peut-être tentés par des jouets en bois, un tableau romantique ou un bouquet de fleurs séchées.
+Vous composerez votre menu et dégusterez nos petits plats sous le chapiteau de la buvette. Vous vous laisserez également séduire par nos artisans avec des peintres, des créateurs de bijoux, des couturiers, des botanistes, tous du pays, et vous serez peut-être tentés par des jouets en bois, un tableau romantique ou un bouquet de fleurs séchées.
 
 **Question 18.** Que peut-on acheter au marché des saveurs ?
 
@@ -1573,7 +1573,7 @@ Put together your own menu and enjoy our dishes under the tent at the refreshmen
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Courir les 42,195 km du marathon de Paris ne s’improvise pas. C’est une course qui nécessite de s’entraîner régulièrement et d’être capable de surmonter le « mur de douleur » qui survient chez tous les marathoniens entre le 32e et 37e kilomètre. « Pour espérer terminer l’épreuve, ==il faut courir== depuis au moins un an et, dans les dix dernières semaines, ==faire trois à quatre heures d’entraînement hebdomadaires réparties en autant de séances== », insiste un organisateur de stage de préparation.
+Courir les 42,195 km du marathon de Paris ne s’improvise pas. C’est une course qui nécessite de s’entraîner régulièrement et d’être capable de surmonter le « mur de douleur » qui survient chez tous les marathoniens entre le 32e et 37e kilomètre. « Pour espérer terminer l’épreuve, il faut courir depuis au moins un an et, ==dans les dix dernières semaines, faire trois à quatre heures d’entraînement hebdomadaires réparties en autant de séances== », insiste un organisateur de stage de préparation.
 
 **Question 17.** Quel est le conseil de cet organisateur avant de participer au marathon ?
 
@@ -1637,7 +1637,7 @@ You can’t run the 42.195 kilometres of the Paris Marathon on the spur of the m
 
 Bonne idée
 
-Numéro 1 français de badminton, Brice Leverdez lancé lundi une opération de « financement participatif » pour préparation aux Jeux olympiques. Une manière de récolter de l’argent supplémentaire dans un sport peu sponsorisé. « C’est un moyen pour les gens de faire partie du projet. ==Si je rapporte une médaille des prochains JO, ils pourront dire qu’ils ont aidé Brice Leverdez à y arriver== », explique-t-il.
+Numéro 1 français de badminton, Brice Leverdez lancé lundi une opération de « financement participatif » pour préparation aux Jeux olympiques. Une manière de récolter de l’argent supplémentaire dans un sport peu sponsorisé. « C’est un moyen pour les gens de faire partie du projet. ==Si je rapporte une médaille des prochains JO==, ils pourront dire qu’ils ont aidé Brice Leverdez à y arriver », explique-t-il.
 
 **Question 16.** Qu’est-ce que les donateurs peuvent espérer ?
 
@@ -1700,7 +1700,7 @@ On Monday, France’s top badminton player, Brice Leverdez, launched a crowdfund
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-« On fait des affaires ? » C’est le titre de l’émission que notre radio vous propose d’écouter pour ==découvrir la vie d’une entreprise française==. ==Apprenez à parler la langue des affaires et à comprendre les comportements et la culture du travail en France.==
+« On fait des affaires ? » C’est le titre de l’émission que notre radio vous propose d’écouter pour découvrir la vie d’une entreprise française. Apprenez à parler la langue des affaires et à ==comprendre les comportements et la culture du travail en France==.
 
 **Question 15.** Que propose cette émission ?
 
@@ -1761,7 +1761,7 @@ On Monday, France’s top badminton player, Brice Leverdez, launched a crowdfund
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Fils et petit-fils de vendeurs de fruits et légumes, ==Anthony Palou raconte les moments drôles et tendres de son enfance== à Quimper, en Bretagne, dans les années 1970. Retour sur les riches heures du petit commerce et sur sa destruction par les supermarchés. Poursuivi par les banquiers, le père de l’auteur devra fermer. ==Le deuxième roman de l’auteur de Camille confirme un réel talent.==
+Fils et petit-fils de vendeurs de fruits et légumes, Anthony Palou raconte les moments drôles et tendres de son enfance à Quimper, en Bretagne, dans les années 1970. Retour sur les riches heures du petit commerce et sur sa destruction par les supermarchés. Poursuivi par les banquiers, le père de l’auteur devra fermer. ==Le deuxième roman de l’auteur de Camille confirme un réel talent.==
 
 **Question 14.** Quel est l’objectif de cet article ?
 
@@ -1826,7 +1826,7 @@ Chers clients,
 
 ==Votre supermarché vous accueille depuis 60 ans==.
 
-Le propriétaire et son équipe vous invitent à ==une semaine de festivités==.
+Le propriétaire et son équipe vous invitent à une semaine de festivités.
 
 À partir du 10 août, plus de 1 000 OFFRES EXCEPTIONNELLES et des réductions JUSQU’À 50 % sur les articles vous attendent.
 
@@ -1895,9 +1895,9 @@ Starting August 10, more than 1,000 SPECIAL OFFERS and discounts of UP TO 50% on
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Fini les souvenirs de voyage trop flous. Pour s’entraîner, direction Lyon pour un week-end. Sur place, une jeune agence spécialisée vous propose ==un stage pour découvrir la ville autrement==.
+Fini les souvenirs de voyage trop flous. Pour s’entraîner, direction Lyon pour un week-end. Sur place, une jeune agence spécialisée vous propose un stage pour ==découvrir la ville autrement==.
 
-L’objectif : sur une journée, ==travailler la photographie et découvrir en même temps avec un guide les monuments historiques de la ville==.
+L’objectif : sur une journée, travailler la photographie et découvrir en même temps avec un guide les monuments historiques de la ville.
 
 Vous profitez toute la journée des conseils d’un professionnel qui vous montre les endroits secrets de Lyon. Il vous explique comment utiliser la lumière naturelle.
 
@@ -1965,7 +1965,7 @@ All day long you’ll get tips from a professional who shows you Lyon’s hidden
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Nous célébrons nos 40 ans ce soir== : ==nous essaierons de ne pas mettre la musique trop fort==, sinon n’hésitez pas et venez nous voir ! ==Les invités partiront vers 2 h au matin.== Merci.
+==Nous célébrons nos 40 ans ce soir== : ==nous essaierons de ne pas mettre la musique trop fort==, sinon n’hésitez pas et venez nous voir ! Les invités partiront vers 2 h au matin. Merci.
 
 Anne et Patrick.
 
@@ -2031,7 +2031,7 @@ Anne and Patrick.
 <summary>Document et question</summary>
 
 Noël approche !
-==Pour que vos colis arrivent== avant les fêtes, ==nous vous proposons de les transporter== en mode express.
+Pour que ==vos colis== arrivent avant les fêtes, nous vous proposons de ==les transporter== en mode express.
 Renseignez-vous auprès de nos conseillers ou rendez-vous directement au guichet.
 
 **Question 10.** À quoi sert ce service ?
@@ -2133,7 +2133,7 @@ Labayle and Chandon
 
 **B.** *Vos futurs achats* refers to purchases the recipient might make later. The sender isn’t placing an order.
 
-**C.** *Ci-joint notre catalogue de boissons pour cette année* means the company is sending its current range of drinks for the reader to browse. **The letter introduces what’s on offer this year.** That’s why C fits, though the letter doesn’t say every drink is brand new.
+**C.** *Ci-joint notre catalogue de boissons pour cette année* means the company is sending this year’s drinks catalogue. **It’s presenting its current range**, which makes C the closest choice. The letter doesn’t say whether any of the drinks are new.
 
 **D.** A catalogue lets someone look at the range. There’s no invitation to come and taste the drinks or mention of samples.
 
@@ -2168,7 +2168,7 @@ Lundi 20 juin
 
 Mme Rico sera absente de son bureau exceptionnellement aujourd’hui, lundi.
 
-Pour avoir un rendez-vous, ==vous pourrez la contacter demain== à partir de 14 heures.
+Pour avoir un rendez-vous, vous pourrez ==la contacter demain== à partir de 14 heures.
 
 Merci de votre compréhension.
 
@@ -2300,10 +2300,10 @@ Anne, the manager of Somya, a new home décor shop, looks forward to showing you
 <summary>Document et question</summary>
 
 Stéphane,
-Tu peux ==apporter le dessert jeudi soir== ? Claude s’occupe ==des entrées==, Dominique des boissons et moi ==du plat principal==.
+Tu peux ==apporter le dessert jeudi soir== ? Claude s’occupe des entrées, Dominique des boissons et moi du plat principal.
 
 En invités-surprise, ==d’autres copains de notre terminale S3==.
-C’est super de ==se retrouver tous, dix ans après le lycée==.
+C’est super de se retrouver tous, ==dix ans après le lycée==.
 Maryse
 
 **Question 6.** Qu’est-ce que Maryse organise ?
@@ -2436,7 +2436,7 @@ June, at 3:30 p.m. in room 454.
 
 Vous souhaitez améliorer votre niveau en langue étrangère ?
 
-Le Conseil de l’Europe ==offre à ses salariés des formations== dans les langues des pays de l’Union européenne. Inscrivez-vous dès maintenant pour ==les cours d’italien et d’allemand==.
+Le Conseil de l’Europe ==offre à ses salariés des formations== dans les langues des pays de l’Union européenne. Inscrivez-vous dès maintenant pour les cours d’italien et d’allemand.
 
 **Question 4.** Qu’est-ce que le Conseil de l’Europe propose à ses employés ?
 
@@ -2498,7 +2498,7 @@ The Council of Europe offers its employees training in the languages of European
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Consommez cinq fruits et légumes par jour.== ==Limitez la quantité de viande rouge, de beurre, de sucre et de sel et buvez au moins huit verres d’eau par jour== ! ==Vous ferez le plein d’énergie== !
+==Consommez cinq fruits et légumes par jour.== Limitez la quantité de viande rouge, de beurre, de sucre et de sel et buvez au moins huit verres d’eau par jour ! ==Vous ferez le plein d’énergie== !
 
 **Question 3.** Que permet le conseil de « Vie pratique » ?
 
@@ -2560,7 +2560,7 @@ Eat five portions of fruit and vegetables a day. Limit how much red meat, butter
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Du 10 avril au 15 septembre, les ascenseurs de votre station de métro sont en réparation.== Pour faciliter vos déplacements, les installations changent. Pendant les travaux, prenez l’escalier à droite des guichets.
+Du 10 avril au 15 septembre, ==les ascenseurs== de votre station de métro ==sont en réparation==. Pour faciliter vos déplacements, les installations changent. Pendant les travaux, prenez l’escalier à droite des guichets.
 
 **Question 2.** Qu’est-ce qui est fermé du 10 avril au 15 septembre ?
 

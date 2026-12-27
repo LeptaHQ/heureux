@@ -66,7 +66,7 @@ For Q31 and Q38, imagine a free exhibition of ancient graffiti. Whose work goes 
 
 Depuis l’adolescence, je fréquente assidûment les dictionnaires.
 
-Chaque fois que je bute sur un mot, que je suis dans le flou culturel, ils m’apportent la réponse et ==ouvrent de nouveaux horizons à ma curiosité en me renvoyant souvent à d’autres ouvrages==. J’en possède une centaine et chacun est une bibliothèque à lui seul. Tous sont autant de béquilles de ma culture. Par exemple, quand vous cherchez le mot juste, rien de tel qu’un dictionnaire des synonymes ! On ouvre un dictionnaire pour se renseigner sur une question précise comme on lirait la notice d’un produit pharmaceutique destiné à soigner ceci ou cela. C’est le self-service de la pensée !
+Chaque fois que je bute sur un mot, que je suis dans le flou culturel, ils m’apportent la réponse et ouvrent de nouveaux horizons à ma curiosité ==en me renvoyant souvent à d’autres ouvrages==. J’en possède une centaine et chacun est une bibliothèque à lui seul. Tous sont autant de béquilles de ma culture. Par exemple, quand vous cherchez le mot juste, rien de tel qu’un dictionnaire des synonymes ! On ouvre un dictionnaire pour se renseigner sur une question précise comme on lirait la notice d’un produit pharmaceutique destiné à soigner ceci ou cela. C’est le self-service de la pensée !
 Jean-Claude Siméon, éditeur
 
 **Question 39.** Pourquoi Jean-Claude Siméon aime-t-il les dictionnaires ?
@@ -135,9 +135,9 @@ Jean-Claude Siméon, publisher
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les tagueurs (1) pourront en prendre de la graine. Ils n’ont rien inventé. Universelle, l’envie de laisser une trace de son passage ou d’apostropher l’autre à travers les siècles. Alix Barbet, fondatrice ==du Centre d’étude des peintures murales gallo-romaines==, en apporte une preuve éclatante ==en explorant les tags (2) d’il y a… deux mille ans==.
+Les tagueurs (1) pourront en prendre de la graine. Ils n’ont rien inventé. Universelle, l’envie de laisser une trace de son passage ou d’apostropher l’autre à travers les siècles. Alix Barbet, fondatrice du Centre d’étude des peintures murales gallo-romaines, en apporte une preuve éclatante en explorant ==les tags (2) d’il y a… deux mille ans==.
 
-Ces témoignages fragiles constituent, selon l’auteur, un matériau archéologique d’autant plus exceptionnel qu’ils sont « ==tout ce qui nous reste de l’humeur, de l’écriture et du langage quotidien, des petites gens pour la plupart==, et qui contrebalance la vision que l’on pourrait avoir de la culture gallo-romaine dans les provinces à travers les documents officiels qui nous sont parvenus. »
+Ces témoignages fragiles constituent, selon l’auteur, un matériau archéologique d’autant plus exceptionnel qu’ils sont « tout ce qui nous reste de l’humeur, de l’écriture et du langage quotidien, ==des petites gens pour la plupart==, et qui contrebalance la vision que l’on pourrait avoir de ==la culture gallo-romaine== dans les provinces à travers les documents officiels qui nous sont parvenus. »
 
 (1) Tagueur : personne qui dessine des tags, graffiteur.
 (2) Tag : signature codée formant un dessin d’intention décorative sur une surface (mur, voiture de métro…) ; graffiti.
@@ -215,7 +215,7 @@ La bioéthique fait l’objet d’une polémique qui confronte deux écoles.
 
 Pour la première, composée de chercheurs et de rationalistes, le progrès scientifique ne saurait être limité. La recherche entraînera l’éradication des maladies génétiques et permettra même de les prévoir. On en viendra à un eugénisme contrôlé qui améliorera l’espèce humaine et les dépenses de santé publique seront allégées.
 
-==La seconde école, des philosophes ou des ecclésiastiques, affirme ses craintes en ce qui concerne la pratique d’un eugénisme scientifique== : ==il permettra la sélection efficace des embryons et ouvrira de plus en plus largement ses critères de choix à des exigences non pathologiques==. Pour eux, il est impossible de déterminer les tares inconciliables avec l’humain, puisque certains individus en ont fait l’origine même de leur génie.
+La seconde école, des philosophes ou des ecclésiastiques, affirme ses craintes en ce qui concerne la pratique d’un eugénisme scientifique : ==il permettra la sélection efficace des embryons et ouvrira de plus en plus largement ses critères de choix à des exigences non pathologiques==. Pour eux, il est impossible de déterminer les tares inconciliables avec l’humain, puisque certains individus en ont fait l’origine même de leur génie.
 
 **Question 37.** Sur quoi portent les réserves des partisans de la seconde école ?
 
@@ -287,7 +287,7 @@ The second group, philosophers or members of the clergy, voices fears about the 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Ceux qui l’ont vu cet été aux Francofolies n’en sont pas revenus. Trente ans après ses débuts, le chanteur Joseph Many a subjugué l’assistance. ==Il lui a fallu du temps pour se convaincre que monter sur scène pour y pousser la chansonnette était encore de son âge==.
+Ceux qui l’ont vu cet été aux Francofolies n’en sont pas revenus. Trente ans après ses débuts, le chanteur Joseph Many a subjugué l’assistance. ==Il lui a fallu du temps pour se convaincre== que monter sur scène pour y pousser la chansonnette ==était encore de son âge==.
 
 Les ritournelles des années 1970 l’avaient propulsé à son époque sur le devant de la scène, avec l’image d’un artiste terriblement proche de la jeunesse d’alors. Puis sa brillante carrière d’écrivain l’avait convaincu de se consacrer à l’écriture, jusqu’à ce que l’inspiration musicale revienne. Preuve en est son nouvel album. Une ode à la vie, à l’amour, aux femmes. Les atmosphères sont délicieuses. Au fil des ballades, on redevient, pour quelques minutes, adolescent.
 
@@ -358,9 +358,9 @@ Bonjour,
 
 Vous parlez dans votre article du risque de coupure générale d’électricité pour la Bretagne du fait d’une surconsommation. Or, cette région ne possède pas de source de production locale, ce qui implique une dépendance vis-à-vis du réseau et des lignes à haute tension ! La pression est forte à chaque épisode de grand froid…
 
-Le risque est réel, cependant ==les Bretons se serrent la ceinture== ! La Bretagne s’est toujours montrée en avance dans l’action, comme un village d’irréductibles Gaulois entouré par les Romains !
+Le risque est réel, cependant les Bretons se serrent la ceinture ! La Bretagne s’est toujours montrée en avance dans l’action, comme un village d’irréductibles Gaulois entouré par les Romains !
 
-==Ce qui est agaçant, c’est que, pendant qu’ils jettent la pierre aux particuliers, les médias ne dénoncent pas l’absence d’efforts des milieux industriels== ! ==C’est même écœurant de le constater, ils ne subissent aucune restriction à ce jour== !
+==Ce qui est agaçant, c’est que, pendant qu’ils jettent la pierre aux particuliers, les médias ne dénoncent pas l’absence d’efforts des milieux industriels== ! C’est même écœurant de le constater, ils ne subissent aucune restriction à ce jour !
 
 Qui consomme réellement plus ?
 
@@ -438,7 +438,7 @@ André, a regular reader
 
 Quel visage Paris pourrait-il prendre en 2100 ? C’est ce que le collectif d’architectes « Et alors » a imaginé au travers de vingt cartes postales géantes, exposées à Paris. Ce qui donne un résultat surprenant, parfois utopique, parfois réaliste.
 
-Ainsi ==l’idée d’une centrale hydrothermique pour chauffer et refroidir tout un quartier==, projet de la Compagnie Parisienne du Chauffage Urbain. Des potagers « partagés » au pied des immeubles en plein centre-ville, cela ressemble plus à un clin d’œil malicieux… Le vélo a également la part belle : les architectes imaginent des voies rapides sur les toits de Paris, au milieu de toitures végétalisées et de jardins.
+Ainsi l’idée d’une centrale hydrothermique pour ==chauffer et refroidir tout un quartier, projet de la Compagnie Parisienne du Chauffage Urbain==. Des potagers « partagés » au pied des immeubles en plein centre-ville, cela ressemble plus à un clin d’œil malicieux… Le vélo a également la part belle : les architectes imaginent des voies rapides sur les toits de Paris, au milieu de toitures végétalisées et de jardins.
 
 **Question 34.** Quel projet est présenté comme réalisable ?
 
@@ -505,7 +505,7 @@ Take the idea of a hydrothermal plant to heat and cool an entire neighbourhood, 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Des taxes « vertes » ou taxes carbone sont envisagées pour faire face aux financements nécessaires d’énergies non polluantes. Les mécanismes prévus dans le protocole de Kyoto concernent notamment un crédit carbone qui représente un volume d’émission de gaz à effet de serre (GES) évité et des permis d’émission négociables. Le crédit carbone est doté d’une valeur marchande et s’échange entre pays industrialisés. ==Un pays n’arrivant pas à atteindre son objectif de réduction des GES pourrait acheter des crédits carbone== à un autre qui aurait dépassé son objectif. Ce système a été parfois qualifié de « permis à polluer », car ==un pays riche pourrait « acheter » le droit de polluer== à un autre ayant réellement réduit ses émissions.
+Des taxes « vertes » ou taxes carbone sont envisagées pour faire face aux financements nécessaires d’énergies non polluantes. Les mécanismes prévus dans le protocole de Kyoto concernent notamment un crédit carbone qui représente un volume d’émission de gaz à effet de serre (GES) évité et des permis d’émission négociables. Le crédit carbone est doté d’une valeur marchande et s’échange entre pays industrialisés. ==Un pays n’arrivant pas à atteindre son objectif de réduction des GES pourrait acheter des crédits carbone== à un autre qui aurait dépassé son objectif. Ce système a été parfois qualifié de « permis à polluer », car un pays riche pourrait « acheter » le droit de polluer à un autre ayant réellement réduit ses émissions.
 
 **Question 33.** Quel est le paradoxe de la taxe carbone ?
 
@@ -570,7 +570,7 @@ Des taxes « vertes » ou taxes carbone sont envisagées pour faire face aux fin
 
 Depuis un an, l’association du Théâtre de la Poudrerie, située à Sevran, à quelques kilomètres de Paris, organise des représentations gratuites à domicile d’une pièce inédite. Pour cela, l’association a convié une auteure professionnelle à venir en résidence pour l’écrire. Elle a recueilli le témoignage d’une trentaine d’habitantes sur le thème du pouvoir féminin, puis écrit son texte à partir de cette matière première.
 
-L’enjeu pour cette association est que les spectateurs s’approprient la pièce : ==quand il y a un phénomène d’identification, la parole se libère lors de la rencontre qui suit la représentation==. Ce phénomène est amplifié par ==ce cadre intimiste qui favorise le rapprochement des spectateurs et des comédiens==.
+L’enjeu pour cette association est que les spectateurs s’approprient la pièce : quand il y a un phénomène d’identification, ==la parole se libère lors de la rencontre qui suit la représentation==. Ce phénomène est amplifié par ce cadre intimiste qui favorise ==le rapprochement des spectateurs et des comédiens==.
 
 **Question 32.** Quel objectif poursuit cette association avec ce projet ?
 
@@ -637,7 +637,7 @@ The association’s aim is for audience members to make the play their own: when
 
 Il ne viendrait à personne l’idée d’entrer dans un cinéma ou un théâtre sans payer sa place, ni à ces industries de ne pas rémunérer leurs auteurs.
 
-De nombreux festivals ou lieux dédiés à la photographie se targuent pourtant de la gratuité de leurs expositions. D’autant plus que, ==dans la majorité des cas, il est admis qu’aucun budget ni aucun droit d’auteur ne soient prévus pour le photographe==.
+De nombreux festivals ou lieux dédiés à la photographie se targuent pourtant de la gratuité de leurs expositions. D’autant plus que, dans la majorité des cas, il est admis qu’aucun budget ni aucun droit d’auteur ne soient prévus pour le photographe.
 
 Même si le motif initial de rendre la photographie accessible à tous est plus que légitime, ==ce qui choquerait pour tout autre secteur ou corps de métier n’offusque personne dès lors qu’il s’agit du photographe==, pourtant producteur de la matière première de ces activités.
 
@@ -670,7 +670,7 @@ The original aim of making photography accessible to everyone is entirely legiti
 
 **Answer: A**
 
-**A.** No one would expect a filmmaker to go unpaid. Yet exhibitions often set aside *aucun budget ni aucun droit d’auteur* for the photographer. The writer sees a double standard: **photographers’ work is valued less than comparable work in other arts**. The superlative in A expresses that criticism, not a measured ranking.
+**A.** What would shock people in other professions *n’offusque personne* when it happens to a photographer: nobody objects. The example is exhibiting someone’s work without paying them. **That double standard shows how little photography is valued compared with other arts.**
 
 **B.** The author says *De nombreux festivals*, “many festivals.” The problem is what those events pay the people whose work they display.
 
@@ -712,7 +712,7 @@ Les recherches actuelles sur la motivation indiquent que la confiance en ses cap
 
 Tout comme on peut se sentir très à l’aise avec des instruments de musique, mais maladroit sur un terrain de basket, on peut se sentir très compétent en français, mais peu brillant en mathématiques.
 
-Les recherches ont montré que ==les élèves confiants en leurs capacités dans une matière choisissent de préférence des activités présentant pour eux un défi== et leur donnant l’occasion de développer leurs habiletés. Inversement, ils ont tendance à se désintéresser des activités dans lesquelles ils se sentent peu efficaces.
+Les recherches ont montré que les élèves confiants en leurs capacités dans une matière ==choisissent de préférence des activités présentant pour eux un défi== et leur donnant l’occasion de développer leurs habiletés. Inversement, ils ont tendance à se désintéresser des activités dans lesquelles ils se sentent peu efficaces.
 
 **Question 30.** Comment réagissent les élèves qui sont confiants dans certaines disciplines ?
 
@@ -783,7 +783,7 @@ Research has shown that pupils who feel confident in a subject prefer to choose 
 
 Monsieur,
 
-==Nous avons bien reçu votre offre de collaboration==. ==Nous allons l’étudier dans les prochains jours==.
+Nous avons bien reçu votre offre de collaboration. ==Nous allons l’étudier dans les prochains jours==.
 
 Sans nouvelles de notre part d’ici trois semaines, vous pourrez considérer que votre candidature n’aura pas été retenue. Néanmoins, et sauf avis contraire de votre part, nous la conserverons au cas où de nouvelles opportunités se présentent.
 
@@ -860,10 +860,10 @@ The Recruitment Department
 
 ## Test 40 · Q28 — William Forsythe et le ballet
 
-<details lang="fr" markdown="1" data-layout="article">
+<details lang="fr" markdown="1" data-layout="article" data-evidence="unsupported">
 <summary>Document et question</summary>
 
-L’inverse de George Balanchine, maître du ballet russe qui gagna New York pour réviser ses classiques, William Forsythe quitta les États-Unis pour jouer les électrons libres de la scène chorégraphique européenne. ==À la tête du Ballet de Francfort==, William Forsythe s’attache ==depuis quinze ans== à décomposer le ballet, ses codes et ses rites. Son écriture flirte avec le virtuel — le chorégraphe n’hésitant pas à utiliser des logiciels pour composer ses pièces de danse — autant qu’avec le théâtre, dont les textes répondant aux préoccupations des interprètes. Il nous revient avec un travail visionnaire autour du corps en mouvement. Réinventant les pointes ou déconstruisant la ligne du buste. Il n’est jamais vraiment là où on l’attend. ==Paris, qui le suit depuis une décennie lui passe beaucoup de choses, sauf une : son absence==. Le voici donc sur la scène.
+L’inverse de George Balanchine, maître du ballet russe qui gagna New York pour réviser ses classiques, William Forsythe quitta les États-Unis pour jouer les électrons libres de la scène chorégraphique européenne. À la tête du Ballet de Francfort, William Forsythe s’attache depuis quinze ans à décomposer le ballet, ses codes et ses rites. Son écriture flirte avec le virtuel — le chorégraphe n’hésitant pas à utiliser des logiciels pour composer ses pièces de danse — autant qu’avec le théâtre, dont les textes répondant aux préoccupations des interprètes. Il nous revient avec un travail visionnaire autour du corps en mouvement. Réinventant les pointes ou déconstruisant la ligne du buste. Il n’est jamais vraiment là où on l’attend. Paris, qui le suit depuis une décennie lui passe beaucoup de choses, sauf une : son absence. Le voici donc sur la scène.
 
 **Question 28.** Ses œuvres sont représentées…
 
@@ -890,11 +890,11 @@ Unlike George Balanchine, the master of Russian ballet who went to New York to r
 
 **Answer: B**
 
-**A.** New York belongs to the account of George Balanchine, the other choreographer in the opening comparison. Forsythe, by contrast, *quitta les États-Unis*. The passage gives no evidence that most performances of his works take place in New York.
+**A.** Balanchine is the choreographer who went to New York. Forsythe *quitta les États-Unis*, left the United States. Neither fact tells us where most of Forsythe’s ballets are performed.
 
-**B.** Forsythe has led the Frankfurt Ballet for fifteen years, and the one thing Paris won’t forgive him is *son absence*. **Frankfurt is his long-standing base, and Paris has missed him.** That makes B the closest choice. But the article gives no performance counts, so *rarement ailleurs* (“rarely elsewhere”) is an inference, not a fact it establishes.
+**B.** *À la tête du Ballet de Francfort* tells us where Forsythe works. Paris complains about *son absence*, his absence. **Neither tells us how often his ballets are staged outside Frankfurt.** A choreographer doesn’t have to attend every performance of his work.
 
-**C.** The reference to Russian ballet describes Balanchine, not a location where Forsythe’s works are staged. Leaving the United States is also a biographical movement, not evidence of a performance programme in Russia and the United States.
+**C.** The reference to Russian ballet describes Balanchine. The United States is the country Forsythe left. Neither is named as a place where his ballets are performed.
 
 **D.** Paris fits: *Le voici donc sur la scène* announces his return there. But *partout en Europe* means “all over Europe.” Being part of the European dance scene doesn’t tell us that his works are performed across the continent.
 
@@ -929,7 +929,7 @@ Unlike George Balanchine, the master of Russian ballet who went to New York to r
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Une enquête réalisée auprès de professeurs révèle que ==le manuel scolaire numérique est préféré pour l’étude d’images, de photos, de cartes==… ==Au contraire, le papier est privilégié pour la réalisation d’exercices, l’étude de textes et les évaluations==. ==Les professeurs choisissent ainsi l’outil le mieux adapté à leurs besoins==.
+Une enquête réalisée auprès de professeurs révèle que ==le manuel scolaire numérique est préféré pour l’étude d’images==, de photos, de cartes… ==Au contraire, le papier est privilégié pour la réalisation d’exercices==, l’étude de textes et les évaluations. Les professeurs choisissent ainsi l’outil le mieux adapté à leurs besoins.
 
 Par ailleurs, les enseignants voient le manuel numérique comme un moyen de capter l’attention des élèves et d’améliorer la participation en classe.
 
@@ -960,7 +960,7 @@ Teachers also see digital textbooks as a way to capture pupils’ attention and 
 
 **Answer: A**
 
-**A.** The same teachers prefer screens for images and paper for exercises and tests. **What changes is the task, and they choose the format to suit it.** That’s the meaning of *selon le type d’activité*.
+**A.** For *l’étude d’images*, looking at pictures, teachers prefer a digital textbook. *Au contraire* introduces the switch to paper for *la réalisation d’exercices*, doing exercises. **They choose the format to suit the task.**
 
 **B.** They actively prefer digital materials for visual tasks and see a benefit for participation. A specific preference for paper in other tasks isn’t general reluctance to use technology.
 
@@ -1079,7 +1079,7 @@ Saturday, February 12, from 9 a.m. to 4 p.m., with no break.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le sport est avant tout un loisir et doit le rester. Pour chacun, quelle que soit sa pratique, ==pour que celle-ci reste toujours agréable, une règle de base : se préparer==. Avant tout, assurez-vous que vous êtes apte à faire du sport. Les interdictions sont essentiellement liées à l’âge ou à des pathologies préexistantes. L’entraînement doit être régulier. ==Il faut progresser lentement dans la durée et dans l’intensité==. ==C’est la meilleure garantie pour ne pas souffrir en faisant du sport, à condition aussi de savoir s’échauffer avant chaque séance==. Il va sans dire que le matériel doit être bien adapté à votre taille et à votre niveau sportif.
+Le sport est avant tout un loisir et doit le rester. Pour chacun, quelle que soit sa pratique, pour que celle-ci reste toujours agréable, une règle de base : se préparer. Avant tout, assurez-vous que vous êtes apte à faire du sport. Les interdictions sont essentiellement liées à l’âge ou à des pathologies préexistantes. L’entraînement doit être régulier. Il faut progresser lentement dans la durée et dans l’intensité. C’est la meilleure garantie ==pour ne pas souffrir en faisant du sport==, à condition aussi de savoir s’échauffer avant chaque séance. Il va sans dire que le matériel doit être bien adapté à votre taille et à votre niveau sportif.
 
 **Question 25.** Quel titre convient le mieux à cet article ?
 
@@ -1147,7 +1147,7 @@ Sport is above all a leisure activity and should remain one. Whatever sport you 
 
 Il change le clavier de ses deux ordinateurs tous les six mois. Les touches cèdent sous ses mains qui, telles des araignées possédées, tissent roman après roman.
 
-==En vingt ans, il a écrit près de mille cent titres==. ==C’est un touche-à-tout== : ==il pond aussi bien de la littérature pour herboristes que de la pharmacopée policière==.
+En vingt ans, ==il a écrit près de mille cent titres==. ==C’est un touche-à-tout== : il pond aussi bien de la littérature pour herboristes que de la pharmacopée policière.
 
 Cet ancien chirurgien a abandonné le festin sanglant des blocs opératoires pour les joies de la graphomanie.
 
@@ -1297,7 +1297,7 @@ Géraldine Dupont
 
 Dans un monde rationnel, l’innovation technologique devrait découler d’un besoin et y apporter une solution.
 
-Depuis quelques décennies, nous observons l’inverse, aussi bien dans le monde professionnel que dans celui de la vie privée. Nous nous voyons proposer un nouveau type de produit à la technologie révolutionnaire, nous lui trouvons avec jubilation une place dans notre vie, puis ==nous en devenons souvent prisonniers==. De cette manière, ce que nous appelons ==le progrès devient incontrôlable et nous en devenons les suiveurs inconscients==. Mon propos n’est certainement pas de condamner ni le progrès ni la consommation, mais de faire ==un plaidoyer pour que nous en soyons les maîtres et non les esclaves==.
+Depuis quelques décennies, nous observons l’inverse, aussi bien dans le monde professionnel que dans celui de la vie privée. Nous nous voyons proposer ==un nouveau type de produit à la technologie révolutionnaire==, nous lui trouvons avec jubilation une place dans notre vie, puis ==nous en devenons souvent prisonniers==. De cette manière, ce que nous appelons le progrès devient incontrôlable et nous en devenons les suiveurs inconscients. Mon propos n’est certainement pas de condamner ni le progrès ni la consommation, mais de faire un plaidoyer pour que nous en soyons les maîtres et non les esclaves.
 
 **Question 22.** Quelle est l’idée de ce texte ?
 
@@ -1433,7 +1433,7 @@ Last Saturday, neighbours and passers-by, artists and curious visitors, professi
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Pour lutter efficacement contre le changement climatique, il est essentiel de trouver des réponses technologiques à notre consommation d’énergie. Néanmoins, il est également nécessaire de concilier mesures environnementales et activités économiques. Si nous ne respectons pas ce point, nous n’atteindrons pas nos objectifs. Ainsi, ==le futur Plan Climat devra être mis en place en concertation avec les habitants mais également avec les entreprises implantées dans la région, afin que chacun ait un objectif à atteindre== dans la lutte contre le changement climatique.
+Pour lutter efficacement contre le changement climatique, il est essentiel de trouver des réponses technologiques à notre consommation d’énergie. Néanmoins, il est également nécessaire de concilier mesures environnementales et activités économiques. Si nous ne respectons pas ce point, nous n’atteindrons pas nos objectifs. Ainsi, le futur Plan Climat devra être mis en place ==en concertation avec les habitants mais également avec les entreprises implantées dans la région, afin que chacun ait un objectif à atteindre== dans la lutte contre le changement climatique.
 
 **Question 20.** Que faudrait-il faire pour lutter efficacement contre le changement climatique ?
 
@@ -1570,7 +1570,7 @@ As the countryside continues to empty out, some people are moving in the opposit
 Parents mode d’emploi
 Série télévisée – Du lundi au vendredi à 20 h 40
 
-Nous découvrons le quotidien de Gaby et Isa, les personnages principaux, quadragénaires d’aujourd’hui, ==qui cherchent un mode d’emploi pour être de bons parents== ! Ils essayent de contrôler la situation et seraient même prêts à nous donner des conseils, ==mais comme tous les parents, ils font de grosses erreurs… ce qui nous amuse et nous fait rire==, pour notre plus grand plaisir !
+Nous découvrons le quotidien de Gaby et Isa, les personnages principaux, quadragénaires d’aujourd’hui, qui cherchent un mode d’emploi pour être de bons parents ! Ils essayent de contrôler la situation et seraient même prêts à nous donner des conseils, mais ==comme tous les parents, ils font de grosses erreurs… ce qui nous amuse et nous fait rire==, pour notre plus grand plaisir !
 
 **Question 18.** Quel est l’objectif de cette série télévisée ?
 
@@ -1636,7 +1636,7 @@ We follow the everyday lives of Gaby and Isa, the two main characters, a modern 
 
 Job d’été, la première expérience
 
-Quand une entreprise fait appel pour la première fois à un jeune, elle n’a pas d’attente vis-à-vis de ses compétences professionnelles, c’est donc sur son comportement que vont se porter ses critères d’évaluation. Même saisonnier, ==il faut montrer qu’on a vraiment envie de décrocher un job==. ==Les jeunes sans expérience ont tout intérêt à parler de leur passion et à démontrer leur motivation==. Pour un employeur, c’est ce qui reste souvent le critère le plus important.
+Quand une entreprise fait appel pour la première fois à un jeune, elle n’a pas d’attente vis-à-vis de ses compétences professionnelles, c’est donc sur son comportement que vont se porter ses critères d’évaluation. Même saisonnier, ==il faut montrer qu’on a vraiment envie de décrocher un job==. Les jeunes sans expérience ont tout intérêt à parler de leur passion et à démontrer leur motivation. Pour un employeur, c’est ce qui reste souvent le critère le plus important.
 
 **Question 17.** Selon l’article, que faut-il faire pour trouver un job d’été ?
 
@@ -1700,7 +1700,7 @@ When a company takes on a young person for the first time, it has no particular 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les termes « intelligence artificielle » entraînent généralement des inquiétudes. Pourtant, une étude menée auprès de 14 078 salariés, dans onze pays différents et dans plusieurs secteurs d’activités (santé, transports, énergie…), tente de prouver que ==l’intelligence artificielle pourrait augmenter de 10 % en moyenne les effectifs des entreprises ayant investi dans cette technologie==.
+Les termes « intelligence artificielle » entraînent généralement des inquiétudes. Pourtant, une étude menée auprès de 14 078 salariés, dans onze pays différents et dans plusieurs secteurs d’activités (santé, transports, énergie…), tente de prouver que l’intelligence artificielle ==pourrait augmenter de 10 % en moyenne les effectifs des entreprises ayant investi dans cette technologie==.
 
 De plus, elle donnerait lieu à un changement radical de modèle et ouvrirait la possibilité pour les entreprises d’inventer des services et de s’ouvrir à de nouvelles opportunités.
 
@@ -1812,7 +1812,7 @@ Labayle and Chandon
 
 **B.** *Vos futurs achats* refers to purchases the recipient might make later. The sender isn’t placing an order.
 
-**C.** *Ci-joint notre catalogue de boissons pour cette année* means the company is sending its current range of drinks for the reader to browse. **The letter introduces what’s on offer this year.** That’s why C fits, though the letter doesn’t say every drink is brand new.
+**C.** *Ci-joint notre catalogue de boissons pour cette année* means the company is sending this year’s drinks catalogue. **It’s presenting its current range**, which makes C the closest choice. The letter doesn’t say whether any of the drinks are new.
 
 **D.** A catalogue lets someone look at the range. There’s no invitation to come and taste the drinks or mention of samples.
 
@@ -1843,7 +1843,7 @@ Labayle and Chandon
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Location temporaire. ==Chambre individuelle de 20 m² dans un appartement== de 65 m² proche de Paris. Meublé tout confort (lave-linge, lave-vaisselle, écran plat/DVD).
+Location temporaire. Chambre individuelle de 20 m² dans un appartement de 65 m² proche de Paris. Meublé tout confort (lave-linge, lave-vaisselle, écran plat/DVD).
 
 ==Colocation pour l’été du 1er juillet au 31 août seulement==. Quartier calme et transports à proximité (métro, bus, RER). 550 € toutes charges comprises (eau, électricité, chauffage, Internet).
 
@@ -1919,7 +1919,7 @@ Contact Julie on 06 76 34 39 01.
 
 Madame Pierre,
 
-==Nous avons bien reçu votre demande de documentation concernant nos services de téléphonie==.
+Nous avons bien reçu ==votre demande de documentation== concernant nos services de téléphonie.
 
 Un conseiller prendra contact avec vous très prochainement au numéro de téléphone que vous nous avez communiqué. Nous vous remercions de votre confiance.
 
@@ -1997,7 +1997,7 @@ PX Customer Service
 
 Les petits Allemands ont de la chance. Depuis quelques années, leurs établissements, de la maternelle au lycée, ont de nouvelles chaises aux formes arrondies et colorées. Ces chaises, pensées pour les besoins des écoliers, ==répondent à une nouvelle philosophie de l’enseignement==.
 
-==Avant, il fallait rester immobile et écouter==. ==Aujourd’hui les psychologues pensent qu’il faut laisser les écoliers bouger==, en particulier les très jeunes enfants, car ==le mouvement aide à la concentration==. Il renforce également la construction musculaire.
+Avant, il fallait rester immobile et écouter. Aujourd’hui les psychologues pensent qu’il faut laisser les écoliers bouger, en particulier les très jeunes enfants, car le mouvement aide à la concentration. Il renforce également la construction musculaire.
 
 **Question 12.** Pourquoi a-t-on remplacé le mobilier dans les écoles allemandes ?
 
@@ -2063,7 +2063,7 @@ Children used to have to sit still and listen. Today psychologists think pupils,
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Nous sommes tous, peu ou prou, sujets au trac. C’est une réaction à la fois physique et mentale, une paralysie qui nous saisit sans nous prévenir. Le trac n’est autre que le résultat de notre désir de bien faire, ==mais il est possible de le surmonter==.
+Nous sommes tous, peu ou prou, sujets au trac. C’est une réaction à la fois physique et mentale, une paralysie qui nous saisit sans nous prévenir. Le trac n’est autre que le résultat de notre désir de bien faire, mais il est possible de le surmonter.
 
 Inutile d’absorber des substances plus ou moins efficaces. ==Il suffit de bien respirer, de visualiser la scène idéale et de se reposer avant l’épreuve==.
 
@@ -2136,7 +2136,7 @@ There’s no need to take substances of varying effectiveness. All you need to d
 
 Nous vous informons que ==la réunion parents-professeurs== des classes de seconde prévue pour ce samedi est reportée au samedi prochain à midi. Votre présence est obligatoire.
 
-==La direction du lycée==
+La direction du lycée
 
 **Question 10.** À qui est adressé ce message ?
 
@@ -2275,7 +2275,7 @@ The Personnel Office
 
 Vous voulez rire ?
 
-Découvrez Mimiquette et Théophilou, des personnages de bande dessinée que tous les petits adorent ==parce qu’ils sont gais==, aiment inventer des jeux et mettent souvent leurs parents en colère : comme tous les enfants !
+Découvrez Mimiquette et Théophilou, des personnages de bande dessinée que tous les petits adorent parce qu’==ils sont gais==, aiment inventer des jeux et mettent souvent leurs parents en colère : comme tous les enfants !
 
 **Question 8.** Comment sont les personnages Mimiquette et Théophilou ?
 
@@ -2479,7 +2479,7 @@ Lali
 
 ==Françoise==,
 
-==Pouvons-nous nous rencontrer dans ton bureau== demain matin ?
+==Pouvons-nous nous rencontrer== dans ton bureau demain matin ?
 
 Ariane.
 
@@ -2545,9 +2545,9 @@ Ariane.
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Musique jazz et brésilienne durant tout l’été== dans le quartier du Musée d’Art Moderne !
+==Musique jazz et brésilienne== durant tout l’été dans le quartier du Musée d’Art Moderne !
 
-==Chaque jeudi et vendredi de 17 h à 19 h, profitez d’un été musical== sur les nombreuses terrasses de notre beau quartier.
+==Chaque jeudi et vendredi de 17 h à 19 h==, profitez d’un été musical sur les nombreuses terrasses de notre beau quartier.
 
 **Question 4.** Qu’est-ce qu’on peut faire dans ce quartier ?
 
@@ -2578,7 +2578,7 @@ Every Thursday and Friday from 5 to 7 p.m., enjoy a summer of music on the many 
 
 **A.** The notice names two styles of music you can enjoy. It doesn’t offer to teach you how to play either of them.
 
-**B.** Jazz and Brazilian music are on the programme every Thursday and Friday. *Profitez d’un été musical* invites you to enjoy the music from the terraces. **You can go there to hear the performances.** That’s what *assister à des concerts* means.
+**B.** The terraces offer *musique jazz et brésilienne* at set times twice a week. That sounds like **a chance to attend concerts**, though the notice doesn’t actually say the music is live.
 
 **C.** The hours tell you when to go and listen. They aren’t box-office hours, and there’s no mention of booking tickets.
 
@@ -2676,12 +2676,12 @@ Pierre
 <details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-==ÉTUDIANTS INTERNATIONAUX : NE RESTEZ PAS SEULS== !
+==ÉTUDIANTS INTERNATIONAUX== : NE RESTEZ PAS SEULS !
 
 Inscrivez-vous dans l’association de l’Université pour :
 • ==discuter avec des étudiants français== ;
 • participer à des groupes de conversation ;
-• ==faire des activités ensemble== : sport, shopping, visite, sorties…
+• faire des activités ensemble : sport, shopping, visite, sorties…
 
 ET TOUT EST GRATUIT !
 
@@ -2721,7 +2721,7 @@ AND IT’S ALL FREE!
 
 **B.** The notice lists activities students can enjoy together. It doesn’t mention an employer, wages or working at weekends.
 
-**C.** The headline says *ne restez pas seuls*. The association puts international students in touch with French students to chat, play sports and go out together. **It gives young people a way to meet one another.**
+**C.** The invitation is for *étudiants internationaux*, students from abroad. They can *discuter avec des étudiants français*, chat with French students. **The association brings young people together so they can get to know one another.**
 
 **D.** *Internationaux* describes the students, not the outings. The notice gives no destination abroad.
 

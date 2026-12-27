@@ -64,9 +64,9 @@ In Q30, six violins have already been played. In Q39, a school experiment has on
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les jeux vidéo sont souvent la hantise des parents craignant qu’ils éloignent leurs enfants de la vie réelle et notamment de la scolarité. À contre-courant, ==une expérience qui vise à utiliser ces jeux pour ramener à l’école les « décrocheurs scolaires »== vient de commencer à Bordeaux.
+Les jeux vidéo sont souvent la hantise des parents craignant qu’ils éloignent leurs enfants de la vie réelle et notamment de la scolarité. À contre-courant, une expérience qui vise à ==utiliser ces jeux pour ramener à l’école les « décrocheurs scolaires »== vient de commencer à Bordeaux.
 
-Le choix des jeux vidéo est une idée intéressante, parce qu’==elle inscrit l’école dans l’univers de jeunes== qui ont souvent l’impression que cette dernière se situe sur une planète à laquelle ils n’ont pas accès.
+Le choix des jeux vidéo est une idée intéressante, parce qu’elle inscrit l’école dans l’univers de jeunes qui ont souvent l’impression que cette dernière se situe sur une planète à laquelle ils n’ont pas accès.
 
 Pour autant, en matière de décrochage scolaire, il n’y a pas de gadget miracle : un outil n’est efficace que s’il s’inscrit dans le cadre d’une prise en charge des causes profondes du décrochage de chaque élève.
 
@@ -99,7 +99,7 @@ Even so, when it comes to dropping out of school, there’s no magic gadget. A t
 
 **Answer: A**
 
-**A.** To these teenagers, school feels like another planet. Games are already part of their world, so bringing the two together could make school feel within reach again. That’s what *renouer avec elle* means: **rebuild a connection with school**. The project has only just started, and the writer says each pupil’s reasons for leaving still need attention.
+**A.** *Les décrocheurs scolaires* are young people who have stopped attending school. *Les ramener à l’école* means bringing them back. The author thinks video games could **help teenagers reconnect with school** because games are already part of their world.
 
 **B.** The article explains why games might bring pupils back. It gives no example of a subject they might learn through a game once they’re back.
 
@@ -142,7 +142,7 @@ Even so, when it comes to dropping out of school, there’s no magic gadget. A t
 
 Sauf qu’entre le jeune pompier Roméo et l’infirmière Juliette victime de la cruauté de son compagnon, le chemin tracé par Agnès Ledig dans son roman Pars avec lui est plein de pudeur, riche de personnages ordinaires, mais surprenants, vrais, mais imprévisibles, dans une France provinciale qu’on décrit trop peu.
 
-==Il y a chez eux une envie de dire, d’avouer ce qui fut trop longtemps caché==. ==Ainsi l’histoire se fait-elle peu à peu libération et rédemption==. Avec un art direct et familier de conteuse, l’auteure offre à ses personnages un espoir, un bonheur encore possible.
+Il y a chez eux une envie de dire, d’avouer ce qui fut trop longtemps caché. ==Ainsi l’histoire se fait-elle peu à peu libération et rédemption==. Avec un art direct et familier de conteuse, l’auteure offre à ses personnages un espoir, un bonheur encore possible.
 
 **Question 38.** D’après la critique, quel est l’atout principal du roman d’Agnès Ledig ?
 
@@ -179,7 +179,7 @@ They long to speak out, to admit what’s been hidden for too long. And so, litt
 
 **C.** The reviewer likes seeing life outside France’s big cities represented. No particular regional custom is described, though, and the final praise goes to what the author offers her characters.
 
-**D.** The characters start out burdened by their past. They long to speak about what they’ve kept hidden, and **happiness begins to seem possible again**. The word *libération* names that release, and *peu à peu* tells us it’s a process.
+**D.** *Libération* is the release the characters feel as they confront their past. *Peu à peu* means “little by little,” so **breaking free is a process that unfolds throughout the story**.
 
 </details>
 
@@ -216,7 +216,7 @@ La bioéthique fait l’objet d’une polémique qui confronte deux écoles.
 
 Pour la première, composée de chercheurs et de rationalistes, le progrès scientifique ne saurait être limité. La recherche entraînera l’éradication des maladies génétiques et permettra même de les prévoir. On en viendra à un eugénisme contrôlé qui améliorera l’espèce humaine et les dépenses de santé publique seront allégées.
 
-==La seconde école, des philosophes ou des ecclésiastiques, affirme ses craintes en ce qui concerne la pratique d’un eugénisme scientifique== : ==il permettra la sélection efficace des embryons et ouvrira de plus en plus largement ses critères de choix à des exigences non pathologiques==. Pour eux, il est impossible de déterminer les tares inconciliables avec l’humain, puisque certains individus en ont fait l’origine même de leur génie.
+La seconde école, des philosophes ou des ecclésiastiques, affirme ses craintes en ce qui concerne la pratique d’un eugénisme scientifique : ==il permettra la sélection efficace des embryons et ouvrira de plus en plus largement ses critères de choix à des exigences non pathologiques==. Pour eux, il est impossible de déterminer les tares inconciliables avec l’humain, puisque certains individus en ont fait l’origine même de leur génie.
 
 **Question 37.** Sur quoi portent les réserves des partisans de la seconde école ?
 
@@ -366,7 +366,7 @@ Je suis persuadée que tous les enfants possèdent en eux la volonté de mettre 
 
 ==C’est la mission de l’école que de sensibiliser les élèves aux grands textes classiques==. Malheureusement, elle y a renoncé. Trop souvent, ==les enseignants ont tendance à penser qu’ils sont réservés à l’élite==.
 
-Alors qu’au contraire, ==l’école devrait donner un accès à la haute culture== aux élèves qui arrivent avec un bagage moins fourni que les autres.
+Alors qu’au contraire, l’école devrait donner un accès à la haute culture aux élèves qui arrivent avec un bagage moins fourni que les autres.
 
 **Question 35.** Selon l’auteur de ce texte, quelle ambition devraient avoir les enseignants ?
 
@@ -438,7 +438,7 @@ On the contrary, schools should give pupils who start out with less cultural bac
 
 De plus en plus de scientifiques s’intéressent au fonctionnement du cerveau des tout-petits. En effet, comprendre le développement normal du cerveau permettra d’aider les bébés touchés par des troubles. Au-delà, ==l’ambition est de découvrir les racines de l’intelligence humaine== : pourquoi l’homme, à la différence des autres espèces animales, peut parler, compter et même envoyer des fusées dans l’espace.
 
-Pendant longtemps, ==ces capacités uniques ont été attribuées à la taille de notre encéphale==. ==Une idée finalement battue en brèche== : le cerveau du bébé est bien moins gros que le nôtre ou que celui de nombreux animaux. Et pourtant, les tout-petits apprennent beaucoup de choses, bien plus vite et bien plus facilement que n’importe quel animal ou même que les adultes.
+Pendant longtemps, ces capacités uniques ont été attribuées à la taille de notre encéphale. Une idée finalement battue en brèche : le cerveau du bébé est bien moins gros que le nôtre ou que celui de nombreux animaux. Et pourtant, les tout-petits apprennent beaucoup de choses, bien plus vite et bien plus facilement que n’importe quel animal ou même que les adultes.
 
 **Question 34.** Qu’apprend-on sur le cerveau humain ?
 
@@ -473,7 +473,7 @@ For a long time, these unique abilities were attributed to the size of our brain
 
 **C.** The phrase *bien moins gros* tells us how big a baby’s brain is compared with an adult’s. To show that development slows, we’d need to know how fast the same brain develops at different ages.
 
-**D.** The old theory is *battue en brèche*, undermined. Babies learn *bien plus vite* despite having smaller brains, so size alone can’t explain their abilities. **How the brain makes that learning possible is still a mystery.**
+**D.** *L’ambition est de découvrir* means the researchers’ goal is to find out what makes human intelligence possible. They’re still looking because brain size alone can’t explain how quickly babies learn. **An important part of how the brain works remains a mystery.**
 
 </details>
 
@@ -508,7 +508,7 @@ For a long time, these unique abilities were attributed to the size of our brain
 
 L’apprentissage en Europe
 
-À l’heure actuelle, l’utilisation des nouvelles technologies de l’information et de la communication (TIC) dans les salles de classe est rare. ==Les établissements travaillent encore selon un modèle ancien de l’éducation==.
+À l’heure actuelle, l’utilisation des nouvelles technologies de l’information et de la communication (TIC) dans les salles de classe est rare. Les établissements travaillent encore selon un modèle ancien de l’éducation.
 
 Cela signifie que les établissements n’ont pas pu se détacher d’une structure trop rigide : ils fondent leurs ressources d’enseignement sur des manuels, ont peu recours aux connaissances mises à leur portée grâce à la mondialisation et travaillent au sein d’espaces d’apprentissage très spécifiques.
 
@@ -587,11 +587,11 @@ Schools still follow a philosophy more typical of the industrial 19th century th
 
 Désormais c’est soi, son plaisir et les relations avec son environnement qui comptent. Tel est le nouveau schéma de pensée des jeunes vis-à-vis de la société et de l’entreprise en particulier.
 
-Un jeune a appris à d’abord miser sur lui. Ce n’est qu’en accumulant des compétences et des expériences qu’il pense pouvoir tirer son épingle du jeu. L’entreprise peut espérer le séduire en lui proposant un vrai métier et une stratégie d’accroissement de ses compétences, mais il sera de toute façon difficile de compter sur sa fidélité : ==le jour où vous ne lui proposez plus d’évoluer rapidement, il n’hésitera pas à vérifier si l’herbe n’est pas plus verte chez le voisin==.
+Un jeune a appris à d’abord miser sur lui. Ce n’est qu’en accumulant des compétences et des expériences qu’il pense pouvoir tirer son épingle du jeu. L’entreprise peut espérer le séduire en lui proposant un vrai métier et une stratégie d’accroissement de ses compétences, mais il sera de toute façon difficile de compter sur sa fidélité : le jour où vous ne lui proposez plus d’évoluer rapidement, il n’hésitera pas à vérifier si l’herbe n’est pas plus verte chez le voisin.
 
 Il a l’image de l’entreprise qui dans un contexte économique difficile ne s’engage plus envers le salarié. Il s’approprie cette logique de rentabilité et d’efficacité en la retournant à son avantage. Désormais il ne compte plus sur une entreprise pour mener sa carrière.
 
-Son objectif sera de développer ses compétences en multipliant ses expériences afin de se valoriser sur le marché du travail. ==Profitant de toutes les opportunités, il quittera une entreprise sans aucun remords==.
+Son objectif sera de développer ses compétences en multipliant ses expériences afin de se valoriser sur le marché du travail. ==Profitant de toutes les opportunités==, il quittera une entreprise sans aucun remords.
 
 **Question 32.** Quel est le comportement des jeunes dans le monde de l’entreprise ?
 
@@ -667,7 +667,7 @@ His aim will be to develop his skills by gaining a wide range of experience so h
 
 Les organisateurs du festival Rock Werchter envisagent de le déplacer dans la région de Limbourg. Cette perspective inquiète le maire de la ville de Rotselaar, où le festival se tient depuis 1975.
 
-« La question d’un déménagement pèse sur la plaine du festival, comme un nuage sombre, a affirmé le maire. Toutes les personnes impliquées dans le festival s’interrogent sur leur avenir. ==C’est très ennuyeux pour les professionnels du spectacle de la région qui s’investissent depuis des années et qui risquent d’être renvoyés==. J’espère que la clarté sera faite rapidement.
+« La question d’un déménagement pèse sur la plaine du festival, comme un nuage sombre, a affirmé le maire. Toutes les personnes impliquées dans le festival s’interrogent sur leur avenir. C’est très ennuyeux pour ==les professionnels du spectacle de la région== qui s’investissent depuis des années et ==qui risquent d’être renvoyés==. J’espère que la clarté sera faite rapidement.
 
 Moi-même, je ne vois pas pourquoi le festival devrait déménager, cela se passe très bien ici. Il est même prévu de réviser le plan d’aménagement du territoire pour permettre d’accueillir plus de podiums et plus de monde. »
 
@@ -816,9 +816,9 @@ L’association « Savoir-faire et expérience » a huit ans.
 
 Sa philosophie : une personne handicapée n’est pas forcément une personne en fauteuil roulant. Et, de la même manière qu’il y a de nombreuses formes de handicap, il existe une multitude de métiers et de postes qui peuvent leur correspondre.
 
-C’est pourquoi ==cette association souhaite modifier la vision commune du handicap et encourager les entreprises à s’engager dans cette voie==.
+C’est pourquoi cette association souhaite ==modifier la vision commune du handicap et encourager les entreprises à s’engager dans cette voie==.
 
-C’est dans ce but qu’elle œuvre pour l’ouverture la plus large possible des dispositifs de formation professionnelle aux handicapés. ==Pour qu’enfin, on regarde le savoir-faire et l’expérience avant le handicap==.
+C’est dans ce but qu’elle œuvre pour l’ouverture la plus large possible des dispositifs de formation professionnelle aux handicapés. Pour qu’enfin, on regarde le savoir-faire et l’expérience avant le handicap.
 
 **Question 29.** Quelle est la mission de l’association Savoir-faire et expérience ?
 
@@ -892,9 +892,9 @@ To that end, it works to give people with disabilities the widest possible acces
 
 Les conséquences de l’analphabétisme sont profondes, au point qu’elles peuvent mettre la vie en danger. Elles s’enracinent dans le refus d’un droit humain fondamental : le droit à l’éducation.
 
-À l’échelle de la société, ==dénier le droit à l’éducation c’est hypothéquer le progrès démocratique et social== – et par conséquent, la paix et la sécurité internationales.
+À l’échelle de la société, dénier le droit à l’éducation c’est hypothéquer le progrès démocratique et social – et par conséquent, la paix et la sécurité internationales.
 
-En empêchant les enfants de se développer pleinement, ==l’analphabétisme== sème d’embûches leur chemin vers l’âge adulte et ==rend encore plus difficile leur compréhension du monde dans sa diversité aussi bien que des valeurs de paix et d’égalité entre les personnes==. L’analphabétisme prive également l’individu d’autres joies, comme celles de la culture et de l’art en général.
+En empêchant les enfants de se développer pleinement, ==l’analphabétisme== sème d’embûches leur chemin vers l’âge adulte et ==rend encore plus difficile leur compréhension== du monde dans sa diversité aussi bien que ==des valeurs de paix et d’égalité entre les personnes==. L’analphabétisme prive également l’individu d’autres joies, comme celles de la culture et de l’art en général.
 
 **Question 28.** Selon ce texte, que favorise le respect du droit à l’éducation ?
 
@@ -967,7 +967,7 @@ By preventing children from developing fully, illiteracy puts obstacles in their
 
 Selon plusieurs scientifiques, les nouvelles solutions « écologiques », comme la voiture électrique, ==tendent en fait à accroître l’activité économique et ne pourront pas préserver notre modèle de développement==.
 
-Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, ==le problème des technologies dites « vertes » est principalement dû à l’effet rebond==, c’est-à-dire ==l’augmentation de l’activité globale qu’entraîne toute découverte ou amélioration technologique==.
+Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, le problème des technologies dites « vertes » est principalement dû à l’effet rebond, c’est-à-dire l’augmentation de l’activité globale qu’entraîne toute découverte ou amélioration technologique.
 
 Ainsi, une véritable approche écologique devrait obligatoirement comporter une part de sobriété, grâce à laquelle le progrès technique servirait une réduction de la consommation.
 
@@ -1004,7 +1004,7 @@ A genuinely green approach would therefore have to include a degree of restraint
 
 **B.** The quotation marks around *vertes* suggest doubt about how green the technologies really are. The complaint concerns what happens when they’re used, not how much publicity they get.
 
-**C.** Imagine a car that uses less energy per trip. If people then drive much more often, the total saving might shrink or disappear. That’s the issue behind *l’effet rebond*. **The writer doubts that a technical improvement on its own will deliver the expected environmental benefit.**
+**C.** The improvements *tendent en fait à accroître l’activité économique*, meaning they can lead to more activity overall. If a car uses less fuel per trip but people drive more often, some savings disappear. **That’s why the writer questions how much technology alone can help the environment.**
 
 **D.** The trend described is an *augmentation de l’activité globale*. The writer worries that overall activity will increase, and never says that industry is in decline.
 
@@ -1044,7 +1044,7 @@ FILM DOCUMENTAIRE
 
 « TISSEUSES DE RÊVES »
 
-Mères, filles, grand-mères, une poignée de femmes berbères travaillent dur aux tâches domestiques comme à la fabrication de tapis traditionnels. Dans une économie autarcique, ==elles restent sans autonomie financière, ni reconnaissance de leur talent==. ==Elles veulent farouchement s’arracher à leur condition== et offrir études et avenir à leurs enfants.
+Mères, filles, grand-mères, une poignée de femmes berbères travaillent dur aux tâches domestiques comme à la fabrication de tapis traditionnels. Dans une économie autarcique, ==elles restent sans autonomie financière==, ni reconnaissance de leur talent. ==Elles veulent farouchement s’arracher à leur condition== et offrir études et avenir à leurs enfants.
 
 D’Essaouira sur la côte atlantique, leur parviennent les nouvelles de femmes, semblables à elles, qui ont créé des coopératives de production d’huile d’Argan et changé leurs vies. Taaborth et Erkia partent en exploratrices et éblouies, rapportent à leurs sœurs les images de ce premier voyage hors de leurs montagnes et un espoir.
 
@@ -1125,7 +1125,7 @@ Souvenir d’un internaute.
 
 L’ébahissement, tout d’abord en découvrant ==ces magasins géants==, ensuite la sensation d’être sans points de repère, la tendance à acheter à tort et à travers. Et l’euphorie, en analysant à la maison le résultat des emplettes, convaincu d’avoir gagné le gros lot, avant de regarder la facture…
 
-Le lendemain, ==on fait ses emplettes chez les commerçants habituels==, où, bien sûr, on est accueilli avec des « Bonjour, M. X. comment va le fiston ? », ou « Dites donc, une superbe bavette, ça vous tente ? ».
+Le lendemain, on fait ses emplettes chez les commerçants habituels, où, bien sûr, on est accueilli avec des « Bonjour, M. X. comment va le fiston ? », ou « Dites donc, une superbe bavette, ça vous tente ? ».
 
 Aujourd’hui, ni bonjour, ni merci, on vous passe devant à la caisse, on achète des produits sans savoir ce qu’ils contiennent… Et quand on ressort dans la rue, on remarque : « T’as vu, ==le boucher a fermé==. »
 
@@ -1206,7 +1206,7 @@ Nowadays, no hello, no thank you. People cut in front of you at the checkout, yo
 
 Une usine textile transformée en musée, un moulin converti en chambres d’hôtes, une gare devenue centrale de production d’énergie… Certains architectes ne manquent pas d’imagination.
 
-Et il leur en faut, car ==leur objectif n’est pas simplement de rénover des bâtiments usés par le temps, mais d’imaginer de nouveaux projets à partir de ce qui reste et qui est volontairement laissé en l’état==.
+Et il leur en faut, car leur objectif n’est pas simplement de rénover des bâtiments usés par le temps, mais d’==imaginer de nouveaux projets à partir de ce qui reste et qui est volontairement laissé en l’état==.
 
 À leurs yeux, c’est une façon de conserver l’histoire et de garder des traces de bâtiments qui étaient destinés à disparaître.
 
@@ -1279,7 +1279,7 @@ Changer de métier : évitez les aléas !
 
 Changer de métier ne doit pas être une décision prise à la légère. Il est important de prendre le temps de déterminer avec précision les raisons qui vous poussent à vouloir faire ce choix. Il est essentiel de bien s’orienter pour la recherche d’un nouveau travail, surtout si vous êtes dans le flou par rapport à vos envies.
 
-==Faire le point sur vos compétences vous permettra de déterminer vers quels secteurs vous pouvez vous diriger==. Avoir conscience de vos compétences sera également un plus au moment de vous vendre à un employeur potentiel.
+==Faire le point sur vos compétences== vous permettra de déterminer vers quels secteurs vous pouvez vous diriger. Avoir conscience de vos compétences sera également un plus au moment de vous vendre à un employeur potentiel.
 
 **Question 23.** Que conseille cet article à ceux qui désirent changer de métier ?
 
@@ -1348,7 +1348,7 @@ Taking stock of your skills will help you work out which fields you could go int
 
 ==Le smartphone participe à l’entretien d’un lien pathologique de plus en plus répandu, le désir de mainmise des parents sur les adolescents==. La crise d’adolescence confronte les parents au désir d’autonomie de l’adolescent, et les oblige à faire le deuil de leur position de parent. Cela suppose qu’ils lâchent prise et fassent confiance à leur enfant.
 
-==Mais de plus en plus de parents souhaitent que leur ado reste à la maison==. ==Le smartphone, qui permet de rester en lien avec ses copains, arrange donc les parents==.
+Mais de plus en plus de parents souhaitent que leur ado reste à la maison. Le smartphone, qui permet de rester en lien avec ses copains, arrange donc les parents.
 
 **Question 22.** Quel constat fait l’auteur à propos des smartphones ?
 
@@ -1480,11 +1480,11 @@ Does the traditional cast-iron and wooden bench still have a future among all th
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Dora Bruder==, publié en 1997, est considéré comme l’un des meilleurs romans de Patrick Modiano. L’écrivain aime fouiller l’histoire de la capitale et fréquente de nombreuses bibliothèques. Un jour, ==il tombe sur une annonce== parue le 31 décembre 1941 dans Paris-soir :
+Dora Bruder, publié en 1997, est considéré comme l’un des meilleurs romans de Patrick Modiano. L’écrivain aime fouiller l’histoire de la capitale et fréquente de nombreuses bibliothèques. Un jour, ==il tombe sur une annonce== parue le 31 décembre 1941 dans Paris-soir :
 
-« ==On recherche une jeune fille==, ==Dora Bruder==, 15 ans – 1 m 55, visage ovale, yeux gris marron, manteau sport gris. Adresser toute indication à M. et Mme Bruder, 41, boulevard Ornano, Paris. »
+« On recherche une jeune fille, Dora Bruder, 15 ans – 1 m 55, visage ovale, yeux gris marron, manteau sport gris. Adresser toute indication à M. et Mme Bruder, 41, boulevard Ornano, Paris. »
 
-==Modiano va alors s’attacher à lever le mystère de cette disparition== en entraînant le lecteur dans les rues du 18e arrondissement.
+==Modiano va alors s’attacher à lever le mystère de cette disparition en entraînant le lecteur== dans les rues du 18e arrondissement.
 
 **Question 20.** Que fait le journaliste dans cet extrait ?
 
@@ -1548,7 +1548,7 @@ Modiano then sets out to solve the mystery of her disappearance, taking the read
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==L’exposition des sculptures de César s’est terminée hier==. Pour la première fois, les visiteurs ont pu voir une centaine d’œuvres de l’artiste, exposées pendant 3 semaines dans un large espace, au dernier étage du Centre Pompidou.
+L’exposition des sculptures de César ==s’est terminée hier==. Pour la première fois, les visiteurs ont pu voir une centaine d’œuvres de l’artiste, exposées pendant 3 semaines dans un large espace, au dernier étage du Centre Pompidou.
 
 **Question 19.** Qu’est-ce qu’on apprend sur cette exposition ?
 
@@ -1614,7 +1614,7 @@ D’après les psychologues, ce charmant défaut n’en est finalement pas un. S
 
 Papoter avec sa voisine de table, la gardienne de l’immeuble ou sa coiffeuse, parler de tout et de rien, du beau temps qui s’en va et des vacances qui sont loin, ou encore des dernières tendances de la mode, cela n’a l’air de rien, mais c’est essentiel ! Ces bavardages nous permettent de nous évader du quotidien et d’établir le contact avec les autres.
 
-D’autre part, quand les confidences se font plus sérieuses, ==formuler nos soucis ou nos contrariétés nous aide à les relativiser : cela soulage==.
+D’autre part, quand les confidences se font plus sérieuses, formuler nos soucis ou nos contrariétés nous aide à les relativiser : cela soulage.
 
 **Question 18.** D’après ce texte, dans quelle mesure le bavardage est-il positif ?
 
@@ -1751,9 +1751,9 @@ It could also bring about a radical change in business models and give companies
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-La Ville de Paris lance un concours mondial de créations urbaines innovantes. ==Ouvert à tous, professionnel ou citoyen, du moment qu’un architecte est associé au projet==, le concours a pour objectif d’==imaginer le Paris de demain== en innovant.
+La Ville de Paris lance un concours mondial de créations urbaines innovantes. Ouvert à tous, professionnel ou citoyen, du moment qu’un architecte est associé au projet, le concours a pour objectif d’imaginer le Paris de demain en innovant.
 
-« Faire autrement, explique l’adjoint en charge de l’urbanisme, c’est utiliser la matière de manière responsable pour consommer moins de matières premières, choisir de bons matériaux, tendre vers le zéro déchet, ==produire en co-construction la ville avec les citoyens en s’inspirant des idées qu’ils proposent== ».
+« Faire autrement, explique l’adjoint en charge de l’urbanisme, c’est utiliser la matière de manière responsable pour consommer moins de matières premières, choisir de bons matériaux, tendre vers le zéro déchet, ==produire en co-construction la ville avec les citoyens== en s’inspirant des idées qu’ils proposent ».
 
 **Question 16.** Que propose la mairie de Paris au public ?
 
@@ -1819,7 +1819,7 @@ The City of Paris is launching a worldwide competition for innovative urban desi
 
 Amélie,
 
-==Pour le concert ce soir==, on se retrouve à 19 h 30 devant le bar rue Daunou. Il y a un grand restaurant à côté, tout près du théâtre de l’Odéon. Le concert commence à 20 h 30.
+==Pour le concert== ce soir, on se retrouve à 19 h 30 devant le bar rue Daunou. Il y a un grand restaurant à côté, tout près du théâtre de l’Odéon. Le concert commence à 20 h 30.
 
 Sarah
 
@@ -1927,7 +1927,7 @@ Labayle and Chandon
 
 **B.** *Vos futurs achats* refers to purchases the recipient might make later. The sender isn’t placing an order.
 
-**C.** *Ci-joint notre catalogue de boissons pour cette année* means the company is sending its current range of drinks for the reader to browse. **The letter introduces what’s on offer this year.** That’s why C fits, though the letter doesn’t say every drink is brand new.
+**C.** *Ci-joint notre catalogue de boissons pour cette année* means the company is sending this year’s drinks catalogue. **It’s presenting its current range**, which makes C the closest choice. The letter doesn’t say whether any of the drinks are new.
 
 **D.** A catalogue lets someone look at the range. There’s no invitation to come and taste the drinks or mention of samples.
 
@@ -1958,7 +1958,7 @@ Labayle and Chandon
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Selon les résultats d’un sondage, 7 Français sur 10 déclarent acheter régulièrement des produits bio. Avec, par ordre de préférence, les fruits et légumes, le lait et les produits laitiers, les œufs, l’épicerie puis la viande. ==Pour les deux tiers des personnes interrogées, la santé est l’argument prioritaire==, devant les considérations écologiques.
+Selon les résultats d’un sondage, 7 Français sur 10 déclarent acheter régulièrement des produits bio. Avec, par ordre de préférence, les fruits et légumes, le lait et les produits laitiers, les œufs, l’épicerie puis la viande. Pour les deux tiers des personnes interrogées, ==la santé est l’argument prioritaire==, devant les considérations écologiques.
 
 Ce bond de la vente des produits bio doit beaucoup à l’intérêt des grandes surfaces pour ce marché qui rapporte, mais aussi au développement des enseignes spécialisées.
 
@@ -1993,11 +1993,11 @@ This enthusiasm among French consumers should reassure anyone who was worried ab
 
 **Answer: A**
 
-**A.** For two thirds of respondents, *la santé est l’argument prioritaire*: health comes first. **Avoiding illness is the health-related motive in the choices.** The survey tells us why people buy these foods, not whether eating them actually prevents illness.
+**A.** *La santé est l’argument prioritaire* means health is the main reason people give. **Avoiding illness is a way of protecting your health**, so it’s the closest match. The survey doesn’t name a specific health benefit.
 
 **B.** *Ce marché qui rapporte* means the market is profitable for retailers. It doesn’t mean shoppers get a discount.
 
-**C.** Environmental concerns really are mentioned. The deciding word is *devant*: health ranks ahead of them, so they aren’t the top reason reported.
+**C.** The survey does mention the environment as a reason for buying organic food. The word *devant* puts health ahead of it. The question doesn’t say “main reason,” so this answer also has some support.
 
 **D.** Farmers may be reassured that there’s demand for their produce. That’s a consequence of the purchases, not evidence that shoppers set out to support local farms.
 
@@ -2032,9 +2032,9 @@ This enthusiasm among French consumers should reassure anyone who was worried ab
 
 Plus d’essence à la station-service : un exemple de ce que peuvent créer les réseaux sociaux.
 
-Samedi soir, dans une station-service de Pontivy, ==le prix de l’essence a chuté à la pompe, passant de 1,267 € à 1 €==. Cette baisse de prix était due à un problème informatique survenu au moment de la fermeture, lorsque les pompes sont devenues automatisées.
+Samedi soir, dans une station-service de Pontivy, ==le prix de l’essence a chuté à la pompe==, passant de 1,267 € à 1 €. Cette baisse de prix était due à un problème informatique survenu au moment de la fermeture, lorsque les pompes sont devenues automatisées.
 
-Les clients se sont passés le mot via le bouche-à-oreille, les SMS et l’utilisation de Facebook. ==Pendant la nuit, une file d’attente s’est constituée devant la pompe==. ==Au matin, le réservoir de la station était vide==.
+Les clients se sont passés le mot via le bouche-à-oreille, les SMS et l’utilisation de Facebook. Pendant la nuit, une file d’attente s’est constituée devant la pompe. ==Au matin, le réservoir de la station était vide==.
 
 **Question 12.** Que s’est passé pour les habitants de Pontivy ?
 
@@ -2102,9 +2102,9 @@ The news spread among customers by word of mouth, text message and Facebook. Dur
 
 À l’attention de tous les services :
 
-==Nous préparons une commande pour tous les bureaux==.
+Nous préparons une commande pour tous les bureaux.
 
-==Merci de nous faire une liste : crayons, stylos, gommes, etc.==
+==Merci de nous faire une liste : crayons, stylos==, gommes, etc.
 
 Attention ! La commande d’encre et de papier d’imprimante est terminée.
 
@@ -2177,7 +2177,7 @@ Please note! The order for printer ink and paper is closed.
 
 Vous avez entre 16 et 25 ans et vous souhaitez travailler rapidement ?
 
-==Venez rencontrer des chefs d’entreprise et connaitre les formations existantes== au Salon de l’entreprise, du 3 au 9 avril prochain.
+Venez ==rencontrer des chefs d’entreprise et connaitre les formations existantes== au Salon de l’entreprise, du 3 au 9 avril prochain.
 
 **Question 10.** Qu’est-ce qu’on peut faire dans ce salon ?
 
@@ -2240,7 +2240,7 @@ Come and meet business owners and find out what training is available at the Bus
 <details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-• ==GRAND JEU JARDIMARCHÉ== •
+• GRAND JEU JARDIMARCHÉ •
 
 Vous pensez avoir le plus beau jardin ? ==Envoyez une photo== à grandjeu@jardimarche.com.
 
@@ -2384,7 +2384,7 @@ ARRIVAL EXPECTED AROUND NOON OUTSIDE THE MAISON DES ENTREPRISES, BOULEVARD DES P
 
 Vous voulez rire ?
 
-Découvrez Mimiquette et Théophilou, des personnages de bande dessinée que tous les petits adorent ==parce qu’ils sont gais==, aiment inventer des jeux et mettent souvent leurs parents en colère : comme tous les enfants !
+Découvrez Mimiquette et Théophilou, des personnages de bande dessinée que tous les petits adorent parce qu’==ils sont gais==, aiment inventer des jeux et mettent souvent leurs parents en colère : comme tous les enfants !
 
 **Question 7.** Comment sont les personnages de Mimiquette et Théophilou ?
 
@@ -2449,7 +2449,7 @@ Meet Mimiquette and Théophilou, two comic-strip characters young children love 
 
 Chers parents,
 
-Les élèves de l’école du Centre sont heureux de ==vous inviter à voir la pièce== « Vive les vacances » qu’ils ont écrite et ==qu’ils joueront pour vous== le vendredi 9 mars à 19 heures.
+Les élèves de l’école du Centre sont heureux de ==vous inviter à voir la pièce== « Vive les vacances » qu’ils ont écrite et qu’ils joueront pour vous le vendredi 9 mars à 19 heures.
 
 **Question 6.** Qu’est-ce qu’on propose aux parents ?
 
@@ -2572,7 +2572,7 @@ Lali
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==La comédienne franco-suisse Pascale Rocard part tourner un film à Paris==. Actrice et réalisatrice à succès, elle est aussi peintre et photographe. Mère de deux enfants, elle vit en Suisse.
+==La comédienne== franco-suisse Pascale Rocard ==part tourner un film== à Paris. Actrice et réalisatrice à succès, elle est aussi peintre et photographe. Mère de deux enfants, elle vit en Suisse.
 
 **Question 4.** Que va faire Pascale Rocard ?
 
@@ -2633,7 +2633,7 @@ French-Swiss actress Pascale Rocard is heading to Paris to shoot a film. A succe
 
 Vous souhaitez améliorer votre niveau en langue étrangère ?
 
-Le Conseil de l’Europe ==offre à ses salariés des formations== dans les langues des pays de l’Union européenne. Inscrivez-vous dès maintenant pour ==les cours d’italien et d’allemand==.
+Le Conseil de l’Europe ==offre à ses salariés des formations== dans les langues des pays de l’Union européenne. Inscrivez-vous dès maintenant pour les cours d’italien et d’allemand.
 
 **Question 3.** Qu’est-ce que le Conseil de l’Europe propose à ses employés ?
 
@@ -2695,12 +2695,12 @@ The Council of Europe offers its employees training in the languages of European
 <details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-==ÉTUDIANTS INTERNATIONAUX : NE RESTEZ PAS SEULS== !
+==ÉTUDIANTS INTERNATIONAUX== : NE RESTEZ PAS SEULS !
 
 Inscrivez-vous dans l’association de l’Université pour :
 • ==Discuter avec des étudiants français== ;
 • Participer à des groupes de conversation ;
-• ==Faire des activités ensemble== : sport, shopping, visite, sorties…
+• Faire des activités ensemble : sport, shopping, visite, sorties…
 
 ET TOUT EST GRATUIT !
 
@@ -2740,7 +2740,7 @@ AND IT’S ALL FREE!
 
 **B.** The notice lists activities students can enjoy together. It doesn’t mention an employer, wages or working at weekends.
 
-**C.** The headline says *ne restez pas seuls*. The association puts international students in touch with French students to chat, play sports and go out together. **It gives young people a way to meet one another.**
+**C.** The invitation is for *étudiants internationaux*, students from abroad. They can *discuter avec des étudiants français*, chat with French students. **The association brings young people together so they can get to know one another.**
 
 **D.** *Internationaux* describes the students, not the outings. The notice gives no destination abroad.
 
@@ -2773,11 +2773,11 @@ AND IT’S ALL FREE!
 
 La recette de mamie !
 
-Sur la pâte, ==mettre des pommes coupées en morceaux avec du sucre==.
+Sur la pâte, mettre ==des pommes== coupées en morceaux ==avec du sucre==.
 Ajouter un peu de beurre.
 Faire cuire au four 30 minutes.
 
-==La tarte est prête== !
+==La tarte== est prête !
 
 **Question 1.** Qu’est-ce qu’on fait avec cette recette ?
 

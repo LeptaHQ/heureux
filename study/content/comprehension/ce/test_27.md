@@ -66,7 +66,7 @@ In Q27 and Q39, picture sending a message to a friend and looking up a word. Wha
 
 Depuis l’adolescence, je fréquente assidûment les dictionnaires.
 
-Chaque fois que je bute sur un mot, que je suis dans le flou culturel, ils m’apportent la réponse et ==ouvrent de nouveaux horizons à ma curiosité en me renvoyant souvent à d’autres ouvrages==. J’en possède une centaine et chacun est une bibliothèque à lui seul. Tous sont autant de béquilles de ma culture. Par exemple, quand vous cherchez le mot juste, rien de tel qu’un dictionnaire des synonymes ! On ouvre un dictionnaire pour se renseigner sur une question précise comme on lirait la notice d’un produit pharmaceutique destiné à soigner ceci ou cela. C’est le self-service de la pensée !
+Chaque fois que je bute sur un mot, que je suis dans le flou culturel, ils m’apportent la réponse et ouvrent de nouveaux horizons à ma curiosité ==en me renvoyant souvent à d’autres ouvrages==. J’en possède une centaine et chacun est une bibliothèque à lui seul. Tous sont autant de béquilles de ma culture. Par exemple, quand vous cherchez le mot juste, rien de tel qu’un dictionnaire des synonymes ! On ouvre un dictionnaire pour se renseigner sur une question précise comme on lirait la notice d’un produit pharmaceutique destiné à soigner ceci ou cela. C’est le self-service de la pensée !
 Jean-Claude Simon, éditeur
 
 **Question 39.** Pourquoi Jean-Claude Simon aime-t-il les dictionnaires ?
@@ -135,7 +135,7 @@ Jean-Claude Simon, publisher
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le contrôle, en toute matière, aboutit à pervertir l’action… Dès qu’une action est soumise à un contrôle, ==le but profond de celui qui agit n’est plus l’action, mais la prévision du contrôle==, la mise en échec des moyens de contrôle. Le contrôle des études n’est qu’un cas particulier et une démonstration éclatante de cette observation très générale. Le diplôme donne à la société un fantôme de garantie et aux diplômés des fantômes de droits. Le diplômé passe officiellement pour détenir un savoir : il garde toute sa vie ce brevet d’une science momentanée. ==C’est pour accéder au diplôme qu’on a vu se substituer à la lecture des auteurs, l’usage des résumés, des manuels, des recueils de questions et de réponses toutes faites== et d’autres abominations.
+Le contrôle, en toute matière, aboutit à pervertir l’action… Dès qu’une action est soumise à un contrôle, le but profond de celui qui agit n’est plus l’action, mais la prévision du contrôle, la mise en échec des moyens de contrôle. Le contrôle des études n’est qu’un cas particulier et une démonstration éclatante de cette observation très générale. Le diplôme donne à la société un fantôme de garantie et aux diplômés des fantômes de droits. Le diplômé passe officiellement pour détenir un savoir : il garde toute sa vie ce brevet d’une science momentanée. ==C’est pour accéder au diplôme qu’on a vu se substituer à la lecture des auteurs, l’usage des résumés, des manuels, des recueils de questions et de réponses toutes faites== et d’autres abominations.
 
 **Question 38.** Que soutient l’auteur de ce texte à propos du contrôle ?
 
@@ -202,7 +202,7 @@ In any field, monitoring ends up distorting the activity itself… As soon as an
 
 Dans leur nouvelle collection, les éditions Nil invitent des auteurs à se livrer à un exercice épistolaire intime en écrivant une lettre pour dire l’indicible. Le modèle est celui que Kafka rédigea à l’intention de son père et qu’il préféra ranger dans un tiroir tant l’accusation portée était peu amène.
 
-Avec L’Autre fille, missive adressée à sa sœur aînée, morte avant sa naissance, Annie Ernaux inaugure brillamment le concept, fidèle à son écriture tranchante et analytique. Rejetant le terme d’autofiction, l’écrivaine se dit fascinée par la réalité, partant ==à la recherche d’une vérité sur une mort que ses parents lui ont toujours cachée==. En demandant à des auteurs de ==se libérer d’un vieux tourment==, la collection souhaite réhabiliter un genre littéraire oublié.
+Avec L’Autre fille, missive adressée à sa sœur aînée, morte avant sa naissance, Annie Ernaux inaugure brillamment le concept, fidèle à son écriture tranchante et analytique. Rejetant le terme d’autofiction, l’écrivaine se dit fascinée par la réalité, partant à la recherche d’une vérité sur ==une mort que ses parents lui ont toujours cachée==. En demandant à des auteurs de ==se libérer d’un vieux tourment==, la collection souhaite réhabiliter un genre littéraire oublié.
 
 **Question 37.** À quel résultat la participation à cette collection conduit-elle Annie Ernaux ?
 
@@ -269,7 +269,7 @@ J’ai commencé ma vie comme je la finirai sans doute : au milieu des livres. =
 
 ==Je ne savais pas encore lire== que, déjà, je les révérais. Je les touchais en cachette pour honorer mes mains de leur poussière, mais je ne savais trop qu’en faire.
 
-Mon grand-père maniait ces objets culturels avec une dextérité d’officiant. ==Je l’ai vu mille fois se lever== d’un air absent, faire le tour de sa table, traverser la pièce en deux enjambées, prendre un volume sans hésiter, le feuilleter en regagnant son fauteuil puis, à peine assis, l’ouvrir d’un coup sec à la bonne page.
+Mon grand-père maniait ces objets culturels avec une dextérité d’officiant. Je l’ai vu mille fois se lever d’un air absent, faire le tour de sa table, traverser la pièce en deux enjambées, prendre un volume sans hésiter, le feuilleter en regagnant son fauteuil puis, à peine assis, l’ouvrir d’un coup sec à la bonne page.
 
 **Question 36.** Que fait l’écrivain dans cet extrait ?
 
@@ -404,7 +404,7 @@ It seems worth taking care not to confuse intellectuals with people in closely r
 
 Le terme « famille monoparentale » évoque le plus souvent les mères qui élèvent seules leurs enfants, éludant la réalité des pères confrontés à cette situation. Le développement de la garde alternée a conduit les pères à faire face à des situations auxquelles ils n’étaient pas forcément préparés. De même que les femmes qui élèvent seules leurs enfants sont parfois démunies par l’absence du père, notamment pour exercer leur autorité, certains hommes ont du mal à trouver leur juste place.
 
-==Ces hommes font encore l’objet d’un regard particulier de la société==. Contrairement aux mères, ==ils doivent très souvent justifier leur statut==. ==On considère encore qu’un enfant, dans les premières années de sa vie, ne peut grandir correctement qu’en présence d’une figure maternelle==.
+==Ces hommes font encore l’objet d’un regard particulier de la société==. ==Contrairement aux mères, ils doivent très souvent justifier leur statut==. On considère encore qu’un enfant, dans les premières années de sa vie, ne peut grandir correctement qu’en présence d’une figure maternelle.
 
 **Question 34.** Quelle est l’idée abordée par le texte sur les familles monoparentales ?
 
@@ -470,7 +470,7 @@ Society still looks at these men differently. Unlike mothers, they very often ha
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le linguiste Alain Rey explique le sentiment de honte à l’idée de faire une faute par le fait qu’==avoir une bonne orthographe fait partie des comportements attendus== : la mauvaise orthographe est devenue problématique à partir du moment où tout le monde est allé à l’école. On peut tolérer une orthographe incertaine dans les lettres privées ou dans les SMS, mais une faute dans le milieu professionnel a plus de conséquences : ==on risque de donner une mauvaise image de soi et donc d’être mal jugé==.
+Le linguiste Alain Rey explique le sentiment de honte à l’idée de faire une faute par le fait qu’avoir une bonne orthographe fait partie des comportements attendus : la mauvaise orthographe est devenue problématique à partir du moment où tout le monde est allé à l’école. On peut tolérer une orthographe incertaine dans les lettres privées ou dans les SMS, mais une faute dans le milieu professionnel a plus de conséquences : ==on risque de donner une mauvaise image de soi et donc d’être mal jugé==.
 
 **Question 33.** Comment Alain Rey explique-t-il l’importance d’avoir une bonne orthographe ?
 
@@ -606,7 +606,7 @@ This persistent myth grew up around the painter on the basis of a fictionalized 
 
 Le partage d’expérience d’Adeline et de Jérôme
 
-Adeline et Jérôme ont créé ==Pyrénées-randonnées, qui propose un ensemble d’itinéraires dans ces montagnes, accompagnés de leurs photos personnelles== et du tracé sur la carte. Animé depuis Bordeaux où ils étudient, ==le blog est étoffé à chacune de leurs vacances==. On y trouve aussi des informations sur la météo, l’équipement nécessaire, comment s’orienter… Un blog destiné à partager, échanger, faire des rencontres… souvent virtuelles. ==Et se faire plaisir==.
+Adeline et Jérôme ont créé ==Pyrénées-randonnées, qui propose un ensemble d’itinéraires dans ces montagnes, accompagnés de leurs photos personnelles== et du tracé sur la carte. Animé depuis Bordeaux où ils étudient, le blog est étoffé à chacune de leurs vacances. On y trouve aussi des informations sur la météo, l’équipement nécessaire, comment s’orienter… Un blog destiné à partager, échanger, faire des rencontres… souvent virtuelles. ==Et se faire plaisir==.
 
 **Question 31.** Qui sont Adeline et Jérôme ?
 
@@ -736,7 +736,7 @@ Yours sincerely.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’Europe s’est dotée de son propre Label du patrimoine décerné à de hauts lieux de l’histoire et de la culture du Vieux Continent, en complément de la célèbre liste mondiale établie par l’UNESCO. Un accord est intervenu lors d’une réunion des ministres de la Culture de l’Union européenne. ==Ce label incitera un plus grand nombre de personnes à réfléchir à la dimension européenne de notre histoire commune==. Le tourisme et l’économie devraient également en tirer parti. Le label sera accordé en fonction non de qualités architecturales ou esthétiques, mais de la valeur symbolique européenne des lieux et de leur dimension pédagogique.
+L’Europe s’est dotée de son propre Label du patrimoine décerné à de hauts lieux de l’histoire et de la culture du Vieux Continent, en complément de la célèbre liste mondiale établie par l’UNESCO. Un accord est intervenu lors d’une réunion des ministres de la Culture de l’Union européenne. Ce label ==incitera un plus grand nombre de personnes à réfléchir à la dimension européenne de notre histoire commune==. Le tourisme et l’économie devraient également en tirer parti. Le label sera accordé en fonction non de qualités architecturales ou esthétiques, mais de la valeur symbolique européenne des lieux et de leur dimension pédagogique.
 
 **Question 29.** D’après l’article, à quoi servira le label du patrimoine européen ?
 
@@ -801,7 +801,7 @@ Europe has established its own Heritage Label, awarded to major sites in the his
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Marilyn Monroe était une grande actrice et aussi une vraie énigme. Ce qui est frappant, c’est que tout le monde l’aime. Il y a toujours, toutes générations confondues, une tendresse, une compréhension, un attachement à son égard. Son souvenir reste vif. Elle voulait que ce soit toujours mieux, toujours plus intense. Elle était en quête d’absolu, ce qui se traduisait à l’écran par ==un don de soi total==. Elle ne comptait pas. Et ==Marilyn Monroe continue de hanter les consciences parce qu’elle a donné plus que d’autres==.
+Marilyn Monroe était une grande actrice et aussi une vraie énigme. Ce qui est frappant, c’est que tout le monde l’aime. Il y a toujours, toutes générations confondues, une tendresse, une compréhension, un attachement à son égard. Son souvenir reste vif. Elle voulait que ce soit toujours mieux, toujours plus intense. Elle était en quête d’absolu, ce qui se traduisait à l’écran par un don de soi total. Elle ne comptait pas. Et Marilyn Monroe continue de hanter les consciences ==parce qu’elle a donné plus que d’autres==.
 
 **Question 28.** Selon l’auteur, qu’est-ce qui explique la passion du public pour l’actrice Marilyn Monroe ?
 
@@ -832,7 +832,7 @@ Marilyn Monroe was a great actress and also a real enigma. What’s striking is 
 
 **B.** *Toujours mieux, toujours plus intense* describes what she wanted to put into a performance. We aren’t told that she chose unusual roles.
 
-**C.** The writer gives the reason after *parce que*: *elle a donné plus que d’autres*. Read *Elle ne comptait pas* as “she held nothing back.” **Her generosity here is how much of herself she gave**, especially in her performances, not a claim about gifts of money.
+**C.** *Parce qu’elle a donné plus que d’autres* tells us why people still remember her. *Un don de soi total* explains what she gave: **she held nothing back in her performances**. That’s the sense of generosity here; the author doesn’t describe her private life.
 
 **D.** The public is certainly drawn to her. But the author explains that attraction through what she gave, without describing charm as her chief asset.
 
@@ -867,7 +867,7 @@ Marilyn Monroe was a great actress and also a real enigma. What’s striking is 
 
 En écrivant à la main, chacun trouve sa manière de tracer son rythme et choisit son moment et ses mots. Le monde de la communication par textos, lui, est celui d’une communication homogène.
 
-==Avec la numérisation des échanges, on ne connaît plus l’attente== d’une lettre ou d’une carte postale. Rendez-vous avec un ami : un SMS pour prévenir qu’on arrive dans cinq minutes, un autre dès qu’on est arrivé, un autre si on est en retard. ==Bienvenue dans un monde sans attente==, où tous les vides doivent être comblés.
+Avec la numérisation des échanges, ==on ne connaît plus l’attente== d’une lettre ou d’une carte postale. Rendez-vous avec un ami : un SMS pour prévenir qu’on arrive dans cinq minutes, un autre dès qu’on est arrivé, un autre si on est en retard. Bienvenue dans un monde sans attente, où tous les vides doivent être comblés.
 
 **Question 27.** Qu’apprend-on sur la communication numérique ?
 
@@ -898,7 +898,7 @@ Now that we communicate digitally, we no longer know what it’s like to wait fo
 
 **A.** *Homogène* suggests people communicate in similar ways. That doesn’t tell us they use fewer words or that their everyday vocabulary has become poorer.
 
-**B.** People used to wait for a letter. Now they send one text to say they’re five minutes away and another as soon as they arrive. *Tous les vides doivent être comblés* means every gap has to be filled. **Digital messages change how much waiting or silence feels normal.**
+**B.** *On ne connaît plus l’attente* means we’re no longer used to waiting. People once waited for a letter. Now they text even when they’re only five minutes away. **Instant messages change how much waiting feels normal.**
 
 **C.** Look at what follows *on ne connaît plus*: it’s *l’attente*, the experience of waiting. The writer doesn’t say letters are no longer sent or the postal service has ended.
 
@@ -935,7 +935,7 @@ Now that we communicate digitally, we no longer know what it’s like to wait fo
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Selon une analyse approfondie réalisée par l’agence d’urbanisation de la région d’Angers, la périurbanisation gagne du terrain. Ce terme un peu technique désigne l’installation à la campagne de personnes qui ==travaillent en zone urbaine et y reviennent pour différentes activités et services==. L’agence mène actuellement une étude sociologique pour mieux comprendre ce qui pousse les habitants à s’éloigner des métropoles. Leurs motivations correspondant souvent au désir d’accéder à la propriété ou de trouver un logement adapté lorsque la famille s’agrandit.
+Selon une analyse approfondie réalisée par l’agence d’urbanisation de la région d’Angers, la périurbanisation gagne du terrain. Ce terme un peu technique désigne l’installation à la campagne de personnes qui ==travaillent en zone urbaine et y reviennent== pour différentes activités et services. L’agence mène actuellement une étude sociologique pour mieux comprendre ce qui pousse les habitants à s’éloigner des métropoles. Leurs motivations correspondant souvent au désir d’accéder à la propriété ou de trouver un logement adapté lorsque la famille s’agrandit.
 
 **Question 26.** Quelle est l’une des caractéristiques des périurbains ?
 
@@ -999,7 +999,7 @@ According to an in-depth analysis by the urban development agency for the Angers
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Les salariés européens seraient 74 % à songer à se reconvertir== et seuls 8 % se déclarent satisfaits de leur carrière. ==La crise économique actuelle, loin de décourager les aspirants au changement, semble même précipiter les réorientations professionnelles volontaires==.
+Les salariés européens seraient 74 % à songer à se reconvertir et seuls 8 % se déclarent satisfaits de leur carrière. La crise économique actuelle, loin de décourager les aspirants au changement, ==semble même précipiter les réorientations professionnelles volontaires==.
 
 Ce mouvement est à la fois individuel et social. Certes, l’individu, majeur et responsable, demeure l’acteur principal de sa reconversion. Mais la société, à tant valoriser le changement personnel, transforme le changement professionnel en expérience sociale. L’idée qu’une autre vie est possible est admise dans tous les niveaux de la société.
 
@@ -1036,7 +1036,7 @@ This trend is both individual and social. Admittedly, the individual, as a respo
 
 **C.** Look at what comes after *valoriser*: society places a high value on personal change. The passage doesn’t tell us what a particular company stands for or whether employees share its values.
 
-**D.** The phrase *songer à se reconvertir* means to consider a different line of work. The adjective in *réorientations professionnelles volontaires* tells us it’s the employees’ own choice. **The crisis seems to hasten a change of direction people already want in their working lives.**
+**D.** *Réorientations professionnelles* means changes of career. *Volontaires* tells us the workers themselves want the change. **The crisis seems to speed up a career move people already want to make.**
 
 </details>
 
@@ -1137,7 +1137,7 @@ Changer de métier : évitez les aléas !
 
 Changer de métier ne doit pas être une décision prise à la légère. Il est important de prendre le temps de déterminer avec précision les raisons qui vous poussent à vouloir faire ce choix. Il est essentiel de bien s’orienter pour la recherche d’un nouveau travail, surtout si vous êtes dans le flou par rapport à vos envies.
 
-==Faire le point sur vos compétences vous permettra de déterminer vers quels secteurs vous pouvez vous diriger==. Avoir conscience de vos compétences sera également un plus au moment de vous vendre à un employeur potentiel.
+==Faire le point sur vos compétences== vous permettra de déterminer vers quels secteurs vous pouvez vous diriger. Avoir conscience de vos compétences sera également un plus au moment de vous vendre à un employeur potentiel.
 
 **Question 23.** Que conseille cet article à ceux qui désirent changer de métier ?
 
@@ -1204,7 +1204,7 @@ Taking stock of your skills will help you work out which fields you could go int
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Un jour, en réfléchissant aux raisons qui m’avaient éloigné d’une carrière universitaire pourtant bien partie afin de me consacrer à mon travail de médecin praticien, j’ai compris que mon choix tenait en partie au fait que l’==on riait beaucoup plus au contact des êtres humains plongés dans la vie qu’au contact des chercheurs==. Comme un animal qui migre vers le sud en hiver, j’avais suivi le soleil de cette vibration ==qui fabrique du bonheur, du lien==, de la santé.
+Un jour, en réfléchissant aux raisons qui m’avaient éloigné d’une carrière universitaire pourtant bien partie afin de me consacrer à mon travail de médecin praticien, j’ai compris que ==mon choix tenait en partie au fait que l’on riait beaucoup plus au contact des êtres humains plongés dans la vie qu’au contact des chercheurs==. Comme un animal qui migre vers le sud en hiver, j’avais suivi le soleil de cette vibration qui fabrique du bonheur, du lien, de la santé.
 
 Je ne l’ai jamais regretté.
 
@@ -1239,7 +1239,7 @@ I have never regretted it.
 
 **B.** The comparison with migration describes the pull of laughter. It does not say that the doctor moved to a warmer country.
 
-**C.** The doctor partly explains his decision by saying *on riait beaucoup plus* in everyday contact with people. He values the *bonheur* and *lien* that laughter creates. **He chose clinical work for the human connection it offered**, not for prestige or a different climate.
+**C.** The doctor laughed more *au contact des êtres humains plongés dans la vie*, spending time with people going about their lives, than with researchers. **It was that daily human connection that drew him to treating patients.**
 
 **D.** This would require a wish for prestige; the rewards named are happiness, connection and health.
 
@@ -1410,7 +1410,7 @@ D’après les psychologues, ce charmant défaut n’en est finalement pas un. S
 
 Papoter avec sa voisine de table, la gardienne de l’immeuble ou sa coiffeuse, parler de tout et de rien, du beau temps qui s’en va et des vacances qui sont loin, ou encore des dernières tendances de la mode, cela n’a l’air de rien, mais c’est essentiel ! Ces bavardages nous permettent de nous évader du quotidien et d’établir le contact avec les autres.
 
-D’autre part, quand les confidences se font plus sérieuses, ==formuler nos soucis ou nos contrariétés nous aide à les relativiser : cela soulage==.
+D’autre part, quand les confidences se font plus sérieuses, formuler nos soucis ou nos contrariétés nous aide à les relativiser : cela soulage.
 
 **Question 19.** D’après ce texte, dans quelle mesure le bavardage est-il positif ?
 
@@ -1540,7 +1540,7 @@ The “classes in the morning, sports in the afternoon” experiment, which bega
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Dans le secteur de la téléphonie mobile, il est indispensable d’avoir des boutiques. On tel possède déjà un petit réseau dans les grandes surfaces. En effet, malgré le développement d’internet, 70 % des ventes se font dans les magasins. Le téléphone mobile étant un objet technique, ==les clients ont besoin d’avoir quelqu’un en face d’eux== qui les rassure, ==qui leur explique le fonctionnement de l’appareil==. Le portable est devenu un objet complexe. Les utilisateurs se sentent plus en confiance lorsqu’on peut leur apporter une aide au moment de l’achat.
+Dans le secteur de la téléphonie mobile, il est indispensable d’avoir des boutiques. On tel possède déjà un petit réseau dans les grandes surfaces. En effet, malgré le développement d’internet, 70 % des ventes se font dans les magasins. Le téléphone mobile étant un objet technique, les clients ont besoin d’avoir quelqu’un en face d’eux qui les rassure, ==qui leur explique le fonctionnement de l’appareil==. Le portable est devenu un objet complexe. Les utilisateurs se sentent plus en confiance lorsqu’on peut leur apporter une aide au moment de l’achat.
 
 **Question 17.** D’après ce document, pourquoi les clients préfèrent-ils acheter leur téléphone en magasin ?
 
@@ -1606,7 +1606,7 @@ In the mobile phone business, having shops is essential. On tel already has a sm
 
 « L’art et ses modes de production contribuent à sensibiliser les gens au développement durable », commente Élise Morin, créatrice de ==l’œuvre Waste Landscape composé de vieux CD==.
 
-« Le recyclage, ça ne se passe pas que dans la poubelle », intervient le photographe Joachim Romain, dont le travail est centré sur les affiches promotionnelles. « ==Les déchets sont partout==, on ne peut pas y échapper, on est envahi. Alors, ==pourquoi ne pas m’en servir pour aller plus loin== ? Pour montrer aux gens qu’à un moment, ces questions sur l’environnement vont arriver chez eux ».
+« Le recyclage, ça ne se passe pas que dans la poubelle », intervient le photographe Joachim Romain, dont le travail est centré sur les affiches promotionnelles. « ==Les déchets sont partout==, on ne peut pas y échapper, on est envahi. Alors, ==pourquoi ne pas m’en servir== pour aller plus loin ? Pour montrer aux gens qu’à un moment, ces questions sur l’environnement vont arriver chez eux ».
 
 **Question 16.** Que proposent ces artistes ?
 
@@ -1669,7 +1669,7 @@ In the mobile phone business, having shops is essential. On tel already has a sm
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Plus de 95 % des enfants français disent avoir reçu les consignes parentales de base destinée à encadrer leur navigation sur internet : ne pas se rendre seul à un rendez-vous avec un inconnu, ne pas répondre aux messages de gens qu’ils ne connaissent pas, ne pas dévoiler d’informations privées, comme son nom, son adresse, celle de son école, etc. Mais, dans la réalité, ==plus d’un enfant sur deux a le sentiment de pouvoir faire ce qu’il veut sur internet sans que ses parents le sachent==.
+Plus de 95 % des enfants français disent avoir reçu les consignes parentales de base destinée à encadrer leur navigation sur internet : ne pas se rendre seul à un rendez-vous avec un inconnu, ne pas répondre aux messages de gens qu’ils ne connaissent pas, ne pas dévoiler d’informations privées, comme son nom, son adresse, celle de son école, etc. Mais, dans la réalité, ==plus d’un enfant sur deux a le sentiment de pouvoir faire ce qu’il veut sur internet== sans que ses parents le sachent.
 
 **Question 15.** D’après ce texte, comment la plupart des enfants se comportent-ils avec internet ?
 
@@ -1733,7 +1733,7 @@ More than 95% of French children say their parents have given them basic rules f
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Selon une étude, les salariés passent chaque jour en moyenne une heure et demie à surfer au bureau et consacrent un peu plus d’une demi-heure à un usage professionnel, contre 53 minutes à des fins personnelles. ==L’étude chiffre cette « chute de productivité » à 12,4%==.
+Selon une étude, les salariés passent chaque jour en moyenne une heure et demie à surfer au bureau et consacrent un peu plus d’une demi-heure à un usage professionnel, contre 53 minutes à des fins personnelles. L’étude chiffre cette « ==chute de productivité== » à 12,4%.
 
 Concrètement, l’utilisation personnelle d’Internet au travail coûterait 26 jours par an à l’entreprise, soit près d’un mois de travail !
 
@@ -1803,10 +1803,10 @@ Comparing the categories of most-visited sites between 2010 and 2011, we see tha
 
 Un salon automobile est un lieu de rêve, mais pas le salon de cette année.
 
-Voici mon classement des ==modèles les plus laids== :
+Voici mon classement des modèles les plus laids :
 
 1. La V210 : ==un aspirateur sur quatre roues==.
-2. La Tata Aria : pas chère, mais ==pas belle non plus==.
+2. La Tata Aria : pas chère, mais pas belle non plus.
 3. Le cabriolet Aurus : ==plus large que haut==.
 
 Vivement l’année prochaine !
@@ -1877,7 +1877,7 @@ I can’t wait for next year!
 
 Les petits Allemands ont de la chance. Depuis quelques années, leurs établissements, de la maternelle au lycée, ont de nouvelles chaises aux formes arrondies et colorées. Ces chaises, pensées pour les besoins des écoliers, ==répondent à une nouvelle philosophie de l’enseignement==.
 
-==Avant, il fallait rester immobile et écouter== ; ==aujourd’hui les psychologues pensent qu’il faut laisser les écoliers bouger==, en particulier les très jeunes enfants, car ==le mouvement aide à la concentration==. Il renforce également la construction musculaire.
+Avant, il fallait rester immobile et écouter ; aujourd’hui les psychologues pensent qu’il faut laisser les écoliers bouger, en particulier les très jeunes enfants, car le mouvement aide à la concentration. Il renforce également la construction musculaire.
 
 **Question 12.** Pourquoi a-t-on remplacé le mobilier dans les écoles allemandes ?
 
@@ -1945,7 +1945,7 @@ Children used to have to sit still and listen. Today psychologists think pupils,
 
 Pierre,
 
-Ce soir, je rentre tard. ==Peux-tu acheter du pain et du fromage== pour le dîner ?
+Ce soir, je rentre tard. Peux-tu ==acheter du pain et du fromage== pour le dîner ?
 
 Anne
 
@@ -2017,7 +2017,7 @@ Anne
 
 Nous vous informons que ==la réunion parents-professeurs== des classes de seconde prévue pour ce samedi est reportée au samedi prochain à midi. Votre présence est obligatoire.
 
-==La direction du lycée==
+La direction du lycée
 
 **Question 10.** À qui est adressé ce message ?
 
@@ -2112,7 +2112,7 @@ The European Union is going to offer a “Youth Card” to students on the conti
 
 **A.** The card is described in terms of countries visited. Museum admission is never mentioned.
 
-**B.** The students can *prendre le train gratuitement*, travel by train for free, to visit more than fifteen countries. **The card gives them a way to travel around Europe.**
+**B.** The card lets students *prendre le train gratuitement pour visiter plus de quinze pays*. **Train trips around Europe** are the natural reading because the EU is offering the card to students on the continent. The countries aren’t listed.
 
 **C.** *“Pendant un mois maximum”* sets a limit on the travel benefit; it does not grant a month off.
 
@@ -2144,7 +2144,7 @@ The European Union is going to offer a “Youth Card” to students on the conti
 
 Chers étudiants,
 
-Nous avons le plaisir de vous informer que notre centre vous offre ==moins 10 % sur le prix de ses cours de français==. Vous pouvez bénéficier de cette offre spéciale pour ==un stage d’une ou plusieurs semaines de juin à septembre==.
+Nous avons le plaisir de vous informer que notre centre vous offre ==moins 10 % sur le prix de ses cours de français==. Vous pouvez bénéficier de cette offre spéciale pour ==un stage== d’une ou plusieurs semaines ==de juin à septembre==.
 
 Vous trouverez le calendrier et le programme des formations sur notre site : www.coursdefrançais.org
 
@@ -2220,7 +2220,7 @@ The course coordinator
 
 Adèle,
 
-N’oublie pas l’anniversaire de Raphael ! ==On pourrait partir vers 19 h et aller ensemble chez lui : où est-ce qu’on se retrouve== ? Si tu ne peux pas venir finalement, appelle-moi !
+N’oublie pas l’anniversaire de Raphael ! On pourrait partir vers 19 h et aller ensemble chez lui : ==où est-ce qu’on se retrouve== ? Si tu ne peux pas venir finalement, appelle-moi !
 
 Bonne journée,
 Camille
@@ -2290,7 +2290,7 @@ Camille
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Nous avons prévu quelques réparations dans l’appartement== à la fin de la semaine.
+==Nous avons prévu quelques réparations== dans l’appartement à la fin de la semaine.
 
 Veuillez nous excuser pour le bruit.
 
@@ -2331,7 +2331,7 @@ Apt. 307
 
 **A.** The couple identify their apartment so neighbours know where the noise will come from. They say nothing about leaving it.
 
-**B.** *Quelques réparations* means they’re going to fix things in the apartment. Repairs are a kind of *travaux*, so the couple are warning neighbours about **the noise that work will make**.
+**B.** *Nous avons prévu quelques réparations* means “we’ve planned some repairs.” Fixing things in the apartment is a form of *travaux*, so **they’re planning to have work done**.
 
 **C.** A party could be noisy too. But the first sentence identifies repairs, not a celebration, as the reason for the warning.
 
@@ -2369,7 +2369,7 @@ Objet : Printemps des conférences – Lyon
 
 Monsieur,
 
-==Une voiture de notre société== va nous attendre à votre arrivée à l’aéroport (porte F) ==pour vous conduire au Palais des Congrès==.
+==Une voiture de notre société== va nous attendre à votre arrivée à l’aéroport (porte F) ==pour vous conduire== au Palais des Congrès.
 
 Cordialement,
 Mme Deor
@@ -2408,7 +2408,7 @@ Ms Deor
 
 **Answer: B**
 
-**A.** Her name appears under *Cordialement*. That tells us who wrote the message, not who will be at the wheel.
+**A.** *Va nous attendre* suggests someone else may be there too. Mme Deor signs the message, but it doesn’t say she’ll travel with Mr Lefort.
 
 **B.** The company is sending a car *pour vous conduire*, to drive him there. **Mr Lefort will be a passenger, so someone else will drive.** The message doesn’t name that person.
 
@@ -2513,8 +2513,8 @@ AU CLUB DES ENFANTS
 
 SAMEDI 16 HEURES – SALLE DES JOUETS
 
-==« L’HISTOIRE SANS FIN »==
-(DE W. PETERSEN) – ==1 H 35==
+« L’HISTOIRE SANS FIN »
+(DE W. PETERSEN) – 1 H 35
 
 **Question 3.** Que propose le club des enfants samedi ?
 
@@ -2583,7 +2583,7 @@ SATURDAY AT 4 P.M. – TOY ROOM
 
 ATTENTION !
 
-Du 10 avril au 15 septembre, ==les ascenseurs de votre station de métro sont en réparation==. Pour faciliter vos déplacements, les installations changent. Pendant les travaux, prenez l’escalier à droite des guichets.
+Du 10 avril au 15 septembre, ==les ascenseurs== de votre station de métro ==sont en réparation==. Pour faciliter vos déplacements, les installations changent. Pendant les travaux, prenez l’escalier à droite des guichets.
 
 **Question 2.** Qu’est-ce qui est fermé du 10 avril au 15 septembre ?
 

@@ -15,7 +15,7 @@ In Q27, mark where the reviewer’s first impression gives way to a warmer one. 
 
 | Question | Look for | What to do with it |
 | --- | --- | --- |
-| 39 · Technology in the classroom | *élargir au maximum*, *l’accès à la connaissance*, *apprentissage actif* | Imagine a teacher preparing tomorrow’s lesson. What can they draw on now that more knowledge is within reach? |
+| 39 · Technology in the classroom | *élargir au maximum l’accès à la connaissance* | If more people can read the same book, has the number of books changed? What does the author say technology expands? |
 | 38 · Where the word *banquise* comes from | *un bloc de glace*, *la famille de*, *la proximité*, *a prêté à confusion* | Which resemblance made the first explanation tempting? Follow the word back to its roots before deciding. |
 | 37 · Annie Ernaux’s letter | *une mort*, *toujours cachée*, *se libérer d’un vieux tourment* | What did the family keep from Ernaux? Separate what writing does for her from what the publisher hopes to achieve. |
 | 36 · A former pupil remembers school | *incapable d’apprendre l’alphabet*, *romancier*, *professeur de français* | If you knew only the child struggling with the alphabet, which two jobs would you never have predicted for him? |
@@ -59,10 +59,10 @@ In Q27, mark where the reviewer’s first impression gives way to a warmer one. 
 
 ## Test 5 · Q39 — Le numérique au service du professeur
 
-<details lang="fr" markdown="1" data-layout="article">
+<details lang="fr" markdown="1" data-layout="article" data-evidence="unsupported">
 <summary>Document et question</summary>
 
-Les technologies de l’information et de la communication (TIC) ont révolutionné presque tous les aspects de la vie privée et professionnelle. Si les élèves ne sont pas capables de naviguer dans un environnement numérique complexe, ils ne pourront pas participer pleinement à la vie économique, sociale et culturelle du monde qui les entoure. Les systèmes d’éducation doivent fournir aux professionnels de l’éducation des environnements d’apprentissage. Ceux-ci permettront de développer les pédagogies du XXIe siècle et de doter les élèves des compétences dont ils auront besoin pour réussir dans le monde de demain. ==La technologie est le seul moyen d’élargir au maximum l’accès à la connaissance== ; elle peut être utilisée au service des nouvelles pédagogies en plaçant les apprenants au cœur d’un apprentissage actif.
+Les technologies de l’information et de la communication (TIC) ont révolutionné presque tous les aspects de la vie privée et professionnelle. Si les élèves ne sont pas capables de naviguer dans un environnement numérique complexe, ils ne pourront pas participer pleinement à la vie économique, sociale et culturelle du monde qui les entoure. Les systèmes d’éducation doivent fournir aux professionnels de l’éducation des environnements d’apprentissage. Ceux-ci permettront de développer les pédagogies du XXIe siècle et de doter les élèves des compétences dont ils auront besoin pour réussir dans le monde de demain. La technologie est le seul moyen d’élargir au maximum l’accès à la connaissance ; elle peut être utilisée au service des nouvelles pédagogies en plaçant les apprenants au cœur d’un apprentissage actif.
 
 **Question 39.** Selon l'auteur, quel est l'intérêt pour le professeur d'utiliser les TIC ?
 
@@ -89,13 +89,13 @@ Information and communication technologies (ICT) have transformed almost every a
 
 **Answer: A**
 
-**A.** *Élargir au maximum l’accès à la connaissance* means making more sources of knowledge available. Think about that from the teacher’s point of view: **there’s a wider range of resources to draw on when planning lessons.**
+**A.** *Élargir au maximum l’accès à la connaissance* means making knowledge as widely accessible as possible. **Wider access and a wider range of resources are different things.** A single online book could reach a whole class. The author doesn’t say teachers will have more resources to choose from.
 
 **B.** *Apprentissage actif* describes pupils taking an active part in learning. No particular social network or way of motivating them is specified.
 
-**C.** The author advocates new approaches without diagnosing faults in older ones.
+**C.** *Nouvelles pédagogies* means new ways of teaching. The writer explains how technology can help pupils take part, not what went wrong with older methods.
 
-**D.** More access says nothing about how easy a lesson is to teach.
+**D.** *Élargir l’accès* means making knowledge available to more people. A teacher might still spend just as much time preparing a lesson. The author doesn’t say teaching gets easier.
 
 </details>
 
@@ -123,7 +123,7 @@ Information and communication technologies (ICT) have transformed almost every a
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Qu’est-ce que la « banquise » ? Un amas de glace flottante, un peu comme un glaçon géant. D’ailleurs, ==ce mot nous fait spontanément penser à un banc de glace==. On parle bien de banquette, alors pourquoi pas de banquise ? Hélas, ==l’origine du mot est tout autre==. En fait, on devrait plutôt dire « panquise », puisque ==le mot provient d’une vieille langue scandinave, le norrois==, dans laquelle un « pakkis » est un bloc de glace. Le début du mot appartiendrait à la famille de « paquet » et le « -Is » final signifie « glace » dans de nombreuses langues du Nord. Alors bien sûr, c’est ==la proximité du mot français « banc » qui a prêté à confusion==.
+Qu’est-ce que la « banquise » ? Un amas de glace flottante, un peu comme un glaçon géant. D’ailleurs, ==ce mot nous fait spontanément penser à un banc de glace==. On parle bien de banquette, alors pourquoi pas de banquise ? Hélas, ==l’origine du mot est tout autre==. En fait, on devrait plutôt dire « panquise », puisque le mot provient d’une vieille langue scandinave, le norrois, dans laquelle un « pakkis » est un bloc de glace. Le début du mot appartiendrait à la famille de « paquet » et le « -Is » final signifie « glace » dans de nombreuses langues du Nord. Alors bien sûr, c’est la proximité du mot français « banc » qui a prêté à confusion.
 
 **Question 38.** Qu'apprend-on dans cet article ?
 
@@ -183,7 +183,7 @@ What is “banquise” (pack ice)? A mass of floating ice, rather like a giant i
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Dans leur nouvelle collection, les éditions Nil invitent des auteurs à se livrer à un exercice épistolaire intime en écrivant une lettre pour dire l’indicible. Le modèle est celui que Kafka rédigea à l’intention de son père et qu’il préféra ranger dans un tiroir tant l’accusation portée était peu amène. Avec L’Autre fille, missive adressée à sa sœur aînée, morte avant sa naissance, Annie Ernaux inaugure brillamment le concept, fidèle à son écriture tranchante et analytique. Rejetant le terme d’autofiction, l’écrivaine se dit fascinée par la réalité, partant ==à la recherche d’une vérité sur une mort que ses parents lui ont toujours cachée==. En demandant à des auteurs de ==se libérer d’un vieux tourment==, la collection souhaite réhabiliter un genre littéraire oublié.
+Dans leur nouvelle collection, les éditions Nil invitent des auteurs à se livrer à un exercice épistolaire intime en écrivant une lettre pour dire l’indicible. Le modèle est celui que Kafka rédigea à l’intention de son père et qu’il préféra ranger dans un tiroir tant l’accusation portée était peu amène. Avec L’Autre fille, missive adressée à sa sœur aînée, morte avant sa naissance, Annie Ernaux inaugure brillamment le concept, fidèle à son écriture tranchante et analytique. Rejetant le terme d’autofiction, l’écrivaine se dit fascinée par la réalité, partant à la recherche d’une vérité sur ==une mort que ses parents lui ont toujours cachée==. En demandant à des auteurs de ==se libérer d’un vieux tourment==, la collection souhaite réhabiliter un genre littéraire oublié.
 
 **Question 37.** À quel résultat la participation à cette collection conduit-elle Annie Ernaux ?
 
@@ -244,7 +244,7 @@ In their new series, Nil publishers invite authors to undertake an intimate exer
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Histoires d’école — Bernard Martin. Longtemps, l’auteur de ce livre fut un objet de stupeur pour sa famille : ==incapable d’apprendre l’alphabet==, détestant les majuscules, les noms propres et les listes de vocabulaire à retenir. « D’où venait mon ânerie ? », se demande-t-il dans cet ouvrage qui en réconfortera plus d’un. Car ==ce romancier jubilatoire fut un mauvais élève, terrassé par l’école==. ==Il fut aussi professeur de français, histoire de contredire le destin==. Ce récit est à la fois un manuel de pédagogie et un recueil de souvenirs. Un beau témoignage à offrir à tous ceux qui n’ont pas la science infuse. À tout le monde, donc.
+Histoires d’école — Bernard Martin. Longtemps, l’auteur de ce livre fut un objet de stupeur pour sa famille : incapable d’apprendre l’alphabet, détestant les majuscules, les noms propres et les listes de vocabulaire à retenir. « D’où venait mon ânerie ? », se demande-t-il dans cet ouvrage qui en réconfortera plus d’un. Car ==ce romancier jubilatoire fut un mauvais élève==, terrassé par l’école. Il fut aussi professeur de français, histoire de contredire le destin. Ce récit est à la fois un manuel de pédagogie et un recueil de souvenirs. Un beau témoignage à offrir à tous ceux qui n’ont pas la science infuse. À tout le monde, donc.
 
 **Question 36.** Selon l'auteur de cette critique, en quoi ce livre est-il réjouissant ?
 
@@ -304,7 +304,7 @@ School Stories — Bernard Martin. For a long time, the author of this book asto
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Il faut se rendre à l’évidence : le « jour » n’est plus l’unité de temps d’un journal. ==Un quotidien papier ne peut pas rivaliser avec la vitesse== à laquelle les sites web, les blogs, les réseaux sociaux, les journaux en ligne, les radios et télés, les « news » des grands serveurs diffusent les nouvelles du jour. Aussi, ==au moment où il est en kiosques==, se condamne-t-il à apparaître comme ==« le journal de la veille »== – perdant progressivement ses lecteurs qui, bombardés de scoops tous azimuts, sont ==déçus de n’y trouver que ce qu’ils savent déjà==.
+Il faut se rendre à l’évidence : le « jour » n’est plus l’unité de temps d’un journal. Un quotidien papier ne peut pas rivaliser avec la vitesse à laquelle les sites web, les blogs, les réseaux sociaux, les journaux en ligne, les radios et télés, les « news » des grands serveurs diffusent les nouvelles du jour. Aussi, ==au moment où il est en kiosques, se condamne-t-il à apparaître comme « le journal de la veille »== – perdant progressivement ses lecteurs qui, bombardés de scoops tous azimuts, sont déçus de n’y trouver que ce qu’ils savent déjà.
 
 **Question 35.** Quelle est la position de l'auteur de l'article ?
 
@@ -337,7 +337,7 @@ We have to face facts: a “day” is no longer the unit of time for a daily new
 
 **C.** An accurate, well-written story can still be old news. No editorial quality judgment is made.
 
-**D.** By the time a paper is on sale, readers may be paying for *ce qu’ils savent déjà*, what they already know. **The writer doubts the value of a daily paper for breaking news.** The choice says “traditional media” more broadly, but the example is print.
+**D.** *Le journal de la veille* means “yesterday’s paper.” By the time a printed daily reaches the newsstand, readers may already know its news. **The writer questions the value of print for breaking news.** The answer says “traditional media,” but the writer actually lists radio and TV among the faster alternatives.
 
 </details>
 
@@ -365,7 +365,7 @@ We have to face facts: a “day” is no longer the unit of time for a daily new
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La démocratie semble, dans son principe, une façon séduisante d’organiser le pouvoir dans une société. Le peuple se gouverne lui-même ou par ses représentants et chacun, étant à la fois gouverné et gouvernant, apprend à tenir compte de l’intérêt général aussi bien que de ses intérêts individuels. Un tel apprentissage n’a pas été facile : ==il a fallu beaucoup d’approximations et d’échecs avant de parvenir aux démocraties actuelles==. Face aux difficultés, ces constructions complexes et fragiles se sont montrées incroyablement résilientes, peut-être parce que leur légitimité s’enracine au plus profond des « passions du cœur de l’homme ». « Structurellement inachevée », la démocratie surprend par sa capacité à se transformer tout en restant fidèle à son ambition première. En dépit des critiques et des attaques, ==elle a su évoluer au gré des siècles== et affronte aujourd’hui de nouveaux défis. Polymorphe, elle diffère également selon les pays, chaque expérience nationale ou régionale étant le fruit d’une histoire qui dépend avant tout des peuples qui l’écrivent.
+La démocratie semble, dans son principe, une façon séduisante d’organiser le pouvoir dans une société. Le peuple se gouverne lui-même ou par ses représentants et chacun, étant à la fois gouverné et gouvernant, apprend à tenir compte de l’intérêt général aussi bien que de ses intérêts individuels. Un tel apprentissage n’a pas été facile : il a fallu beaucoup d’approximations et d’échecs avant de parvenir aux démocraties actuelles. Face aux difficultés, ces constructions complexes et fragiles se sont montrées incroyablement résilientes, peut-être parce que leur légitimité s’enracine au plus profond des « passions du cœur de l’homme ». « Structurellement inachevée », la démocratie surprend par sa capacité à se transformer tout en restant fidèle à son ambition première. En dépit des critiques et des attaques, ==elle a su évoluer au gré des siècles== et affronte aujourd’hui de nouveaux défis. Polymorphe, elle diffère également selon les pays, chaque expérience nationale ou régionale étant le fruit d’une histoire qui dépend avant tout des peuples qui l’écrivent.
 
 **Question 34.** Quelle est l’idée principale de cet article sur la démocratie ?
 
@@ -426,7 +426,7 @@ In principle, democracy seems an attractive way to organize power in society. Pe
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La Commission européenne s’était penchée sur la demande d’adhésion à l’Union de l’Islande moins de deux semaines après la requête, preuve que le pays possédait des atouts indéniables. Jusqu’alors, l’Islande avait été peu disposée à entrer dans l’Union. ==Toutefois, suite à l’effondrement de ses principaux établissements financiers et à la chute du cours de la couronne==, la monnaie islandaise, ==le pays avait vu dans cette adhésion et dans l’adoption de l’euro un moyen de stabiliser son économie==. Pour le président de l’Union, cette volonté d’intégrer l’espace européen renforçait la crédibilité du projet communautaire de l’ancien continent. L’Islande avait fini par retirer sa demande suite à un changement de gouvernement et pour éviter des sujets épineux comme les quotas de pêche.
+La Commission européenne s’était penchée sur la demande d’adhésion à l’Union de l’Islande moins de deux semaines après la requête, preuve que le pays possédait des atouts indéniables. Jusqu’alors, l’Islande avait été peu disposée à entrer dans l’Union. Toutefois, ==suite à l’effondrement de ses principaux établissements financiers== et à la chute du cours de la couronne, la monnaie islandaise, le pays avait vu dans cette adhésion et dans l’adoption de l’euro ==un moyen de stabiliser son économie==. Pour le président de l’Union, cette volonté d’intégrer l’espace européen renforçait la crédibilité du projet communautaire de l’ancien continent. L’Islande avait fini par retirer sa demande suite à un changement de gouvernement et pour éviter des sujets épineux comme les quotas de pêche.
 
 **Question 33.** Selon cet article, pourquoi l’Islande a-t-elle souhaité entrer dans l’Union Européenne ?
 
@@ -487,7 +487,7 @@ The European Commission had considered Iceland’s application to join the Union
 <details lang="fr" markdown="1" data-layout="book">
 <summary>Document et question</summary>
 
-Les séances de matinée, au cinéma, me comblaient. Elles me donnaient le courage d’affronter la curiosité des uns et des autres. Elles ne m’éloignaient pas longtemps de mes enfants. Je m’asseyais à ma place, avec de moins en moins de gêne, au fil des mois. ==Le cinéma, quel dérivatif puissant à l’angoisse== ! Films intellectuels, à thèse, films sentimentaux, films policiers, films drôles, films à suspense furent mes compagnons. Je puisais en eux des leçons de grandeur, de courage et de persévérance. Ils approfondissaient et élargissaient ma vision du monde, grâce à leur apport culturel. ==J’oubliais mes tourments en partageant ceux d’autrui==. Le cinéma, distraction peu onéreuse, peut donc procurer une joie saine. — Mariama Bâ, Une si longue lettre
+Les séances de matinée, au cinéma, me comblaient. Elles me donnaient le courage d’affronter la curiosité des uns et des autres. Elles ne m’éloignaient pas longtemps de mes enfants. Je m’asseyais à ma place, avec de moins en moins de gêne, au fil des mois. Le cinéma, quel dérivatif puissant à l’angoisse ! Films intellectuels, à thèse, films sentimentaux, films policiers, films drôles, films à suspense furent mes compagnons. Je puisais en eux des leçons de grandeur, de courage et de persévérance. Ils approfondissaient et élargissaient ma vision du monde, grâce à leur apport culturel. ==J’oubliais mes tourments== en partageant ceux d’autrui. Le cinéma, distraction peu onéreuse, peut donc procurer une joie saine. — Mariama Bâ, Une si longue lettre
 
 **Question 32.** Que ressent cette personne quand elle va au cinéma ?
 
@@ -551,8 +551,8 @@ I loved cinema matinees. They gave me the courage to face other people’s curio
 De : pascale@radioair.fr
 Objet : Remerciements
 Chers tous,
-Amis, techniciens, auditeurs, animateurs, président de notre radio, vous qui avez toujours été là pour ==Des Airs==, je voulais vous dire un très grand merci ! Je le répéterai le 1er juillet pour la dernière fois ==sur les ondes à l’occasion de la 200e== : notre radio a été pour moi un merveilleux espace de liberté ! Laissez-moi remercier encore notre président qui continue à la faire vivre.
-Quel bonheur de ==vous avoir eus tous autour de moi samedi== !
+Amis, techniciens, auditeurs, animateurs, président de notre radio, vous qui avez toujours été là pour Des Airs, je voulais vous dire un très grand merci ! Je le répéterai le 1er juillet pour la dernière fois ==sur les ondes à l’occasion de la 200e== : notre radio a été pour moi un merveilleux espace de liberté ! Laissez-moi remercier encore notre président qui continue à la faire vivre.
+Quel bonheur de vous avoir eus tous autour de moi samedi !
 Merci encore,
 Pascale.
 
@@ -589,9 +589,9 @@ Pascale.
 
 **A.** The number counts a recurring occasion; no founding date or age is given for the station.
 
-**B.** Pascale names the radio show, *Des Airs*, then mentions going on air *à l’occasion de la 200e*. The number counts broadcasts, so **the show’s 200th edition is the milestone that best explains the celebration**. She gives July 1 as the broadcast date but doesn’t say explicitly what the group celebrated on Saturday.
+**B.** *Sur les ondes* means “on the air,” so *à l’occasion de la 200e* refers to **the radio show’s 200th broadcast**. That’s a plausible reason for a celebration. Pascale dates the broadcast to July 1 but doesn’t say whether Saturday’s gathering was for that milestone or her departure.
 
-**C.** *Pour la dernière fois* makes a farewell a real possibility. But it describes the upcoming broadcast, not explicitly Saturday’s gathering. The only milestone Pascale names is the 200th edition.
+**C.** *Pour la dernière fois* means Pascale is about to speak on air for the last time. A farewell is plausible, but the message doesn’t tie it to Saturday any more directly than it ties the 200th broadcast to Saturday.
 
 **D.** She thanks the president for keeping the station alive, but includes the whole team in the message rather than announcing a tribute to one manager.
 
@@ -620,7 +620,7 @@ Pascale.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-On s’est habitué depuis belle lurette à ne plus rencontrer de poinçonneurs dans le métro ni de pompistes dans les stations-service. Mais la liste des professions en voie de disparition ne cesse de s’allonger. Caissières dans les supermarchés, guichetiers dans les banques, hôtesses dans les cinémas... Tous remplacés par des machines ? Pas si simple. Comme l’analyse Thibaut Carpentier, directeur du cabinet de conseil Obstand, la tentation industrielle de réduire les frais de personnel est grande ==mais cette logique se heurte à celle des consommateurs qui ont du mal à se passer d’une présence humaine==. D’ailleurs, toutes les entreprises concernées l’ont bien compris : pas de suppression de postes mais des redéploiements avec élargissement des compétences.
+On s’est habitué depuis belle lurette à ne plus rencontrer de poinçonneurs dans le métro ni de pompistes dans les stations-service. Mais la liste des professions en voie de disparition ne cesse de s’allonger. Caissières dans les supermarchés, guichetiers dans les banques, hôtesses dans les cinémas... Tous remplacés par des machines ? Pas si simple. Comme l’analyse Thibaut Carpentier, directeur du cabinet de conseil Obstand, la tentation industrielle de réduire les frais de personnel est grande mais cette logique se heurte à celle des ==consommateurs qui ont du mal à se passer d’une présence humaine==. D’ailleurs, toutes les entreprises concernées l’ont bien compris : pas de suppression de postes mais des redéploiements avec élargissement des compétences.
 
 **Question 30.** Quel obstacle rencontre l'automatisation des services ?
 
@@ -745,7 +745,7 @@ Yours sincerely.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Depuis des siècles, les gestes sont les mêmes. La précision obligatoire. Et le temps nécessaire. Pourtant, avant les défilés des collections automne-hiver, la fièvre règne dans les ganteries de Saint-Junien, principale ville gantière de France. Industrie saisonnière, pour que les gants soient livrés en automne, les cadences maximales de fabrication se situent avant, entre le printemps et l’été. Avec un handicap majeur : ==l’impossibilité d’embaucher en renfort des artisans gantiers supplémentaires==, pour la simple raison qu’==il n’en existe pas==. ==L’apprentissage de ces métiers s’effectue forcément en interne== puisque ==la dernière école de ganterie a mis la clé sous la porte==.
+Depuis des siècles, les gestes sont les mêmes. La précision obligatoire. Et le temps nécessaire. Pourtant, avant les défilés des collections automne-hiver, la fièvre règne dans les ganteries de Saint-Junien, principale ville gantière de France. Industrie saisonnière, pour que les gants soient livrés en automne, les cadences maximales de fabrication se situent avant, entre le printemps et l’été. Avec ==un handicap majeur : l’impossibilité d’embaucher en renfort des artisans gantiers supplémentaires==, pour la simple raison qu’il n’en existe pas. L’apprentissage de ces métiers s’effectue forcément en interne puisque la dernière école de ganterie a mis la clé sous la porte.
 
 **Question 28.** Quel est le principal problème que rencontre l'industrie du gant ?
 
@@ -805,7 +805,7 @@ For centuries the movements have been the same. Precision is mandatory. And time
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-D’abord surpris par la naïveté du film, puis ==sceptique face aux clichés habituels et gentillets de ce genre de longs métrages potaches==, on se laisse progressivement porter par la réalisation décalée du cinéaste et par l’interprétation savoureuse de la distribution. S’il manque parfois de rythme et s’il a un peu vieilli, ce film n’en demeure pas moins réussi dans sa capacité à savoir capter l’esprit bohème et bon enfant des échanges Erasmus ! Après, ça n’est bien sûr pas le chef-d’œuvre de l’année, mais il est tellement rare aujourd’hui de voir un film français proposer quelque chose d’assez original et drôle sans se départir d’une certaine simplicité et d’une réelle justesse, qu’on ne peut que saluer le travail du réalisateur et de sa sympathique équipe.
+D’abord surpris par la naïveté du film, puis ==sceptique face aux clichés habituels et gentillets de ce genre== de longs métrages potaches, on se laisse progressivement porter par la réalisation décalée du cinéaste et par l’interprétation savoureuse de la distribution. S’il manque parfois de rythme et s’il a un peu vieilli, ce film n’en demeure pas moins réussi dans sa capacité à savoir capter l’esprit bohème et bon enfant des échanges Erasmus ! Après, ça n’est bien sûr pas le chef-d’œuvre de l’année, mais il est tellement rare aujourd’hui de voir un film français proposer quelque chose d’assez original et drôle sans se départir d’une certaine simplicité et d’une réelle justesse, qu’on ne peut que saluer le travail du réalisateur et de sa sympathique équipe.
 
 **Question 27.** Quelle critique négative ce spectateur fait-il sur ce film ?
 
@@ -866,7 +866,7 @@ At first surprised by the film’s naïveté, then sceptical about the usual rat
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Dans l’ensemble des espaces verts de la ville de Toulouse, ==les pelouses tondues régulièrement laissent place à 150 hectares de prairies urbaines, plus sauvages==. « En coupant l’herbe, on stoppe le cycle des végétaux. Or si on ne la coupe qu’une fois par an, c’est bon pour l’écosystème et ça permet l’intégration de nouvelles espèces », explique la conseillère municipale en charge des espaces verts. Seul inconvénient, ==le résultat est nettement moins esthétique==. « ==Au début, c’était mal compris car les gens pensaient que c’était sale==, reconnaît l’élue. Mais aujourd’hui, on voit des petites fleurs réapparaître et je ne reçois plus de courriers ».
+Dans l’ensemble des espaces verts de la ville de Toulouse, les pelouses tondues régulièrement laissent place à 150 hectares de prairies urbaines, plus sauvages. « En coupant l’herbe, on stoppe le cycle des végétaux. Or si on ne la coupe qu’une fois par an, c’est bon pour l’écosystème et ça permet l’intégration de nouvelles espèces », explique la conseillère municipale en charge des espaces verts. Seul inconvénient, le résultat est nettement moins esthétique. « Au début, c’était mal compris ==car les gens pensaient que c’était sale==, reconnaît l’élue. Mais aujourd’hui, on voit des petites fleurs réapparaître et je ne reçois plus de courriers ».
 
 **Question 26.** Pourquoi les gens écrivaient-ils à la conseillère municipale à propos des espaces verts ?
 
@@ -927,7 +927,7 @@ Across Toulouse’s green spaces, regularly mown lawns are giving way to 150 hec
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Sandrine Mercier et Michel Fonovich ont le voyage dans la peau. Les deux journalistes ont longtemps exploré le monde avant d’écrire un livre ensemble. Ils sont partis vivre ailleurs est constitué ==des histoires d’une trentaine d’expatriés et d’autant de destins et de trajectoires==. Les auteurs sont allés chercher ==des personnages tous très différents== mais toujours touchants et sincères en racontant leurs parcours lointains – l’appel du large, les premiers pas, les déceptions, le rapport à la France, la découverte des autres... C’est certainement ce qui unit tous ces Français du bout du monde, par-delà leurs différences et leurs expériences : une ouverture d’esprit, une volonté de partager et, au final, une richesse et une joie de vivre communicative.
+Sandrine Mercier et Michel Fonovich ont le voyage dans la peau. Les deux journalistes ont longtemps exploré le monde avant d’écrire un livre ensemble. Ils sont partis vivre ailleurs est constitué des histoires d’une trentaine d’expatriés et d’autant de destins et de trajectoires. Les auteurs sont allés chercher ==des personnages tous très différents== mais toujours touchants et sincères en racontant leurs parcours lointains – l’appel du large, les premiers pas, les déceptions, le rapport à la France, la découverte des autres... C’est certainement ce qui unit tous ces Français du bout du monde, par-delà leurs différences et leurs expériences : une ouverture d’esprit, une volonté de partager et, au final, une richesse et une joie de vivre communicative.
 
 **Question 25.** D'après l'auteur de cet article, quelle est la particularité de cet ouvrage ?
 
@@ -988,7 +988,7 @@ Travel is in Sandrine Mercier and Michel Fonovich’s blood. The two journalists
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Dans sa lutte constante contre l’analphabétisme, l’association Au Cœur des Mots innove cette année ==en mettant sur pied son centre de livres d’occasion à emprunter== : La Bouquinerie. Cet espace réunira des livres de seconde main, dons de particuliers ou d’institutions. En plus d’être un loisir merveilleux, la lecture est à la base de tous les apprentissages et il est important de ==communiquer ce plaisir au plus grand nombre de personnes possible==. ==La Bouquinerie permettra donc de promouvoir la lecture et de la rendre accessible à tous==.
+Dans sa lutte constante contre l’analphabétisme, l’association Au Cœur des Mots innove cette année en ==mettant sur pied son centre de livres d’occasion à emprunter== : La Bouquinerie. Cet espace réunira des livres de seconde main, dons de particuliers ou d’institutions. En plus d’être un loisir merveilleux, la lecture est à la base de tous les apprentissages et il est important de communiquer ce plaisir au plus grand nombre de personnes possible. La Bouquinerie permettra donc de promouvoir la lecture et de ==la rendre accessible à tous==.
 
 **Question 24.** Quel est le projet de l'association Au Cœur des Mots ?
 
@@ -1049,7 +1049,7 @@ In its ongoing fight against illiteracy, the Au Cœur des Mots association is tr
 <summary>Document et question</summary>
 
 La crèche Tanger a rouvert ses portes
-Après un an de travaux, la crèche municipale Tanger accueille à nouveau depuis mai dernier des enfants de 3 mois à 3 ans. Elle a été complètement réaménagée et ==ses capacités d’accueil ont été augmentées==. ==Elle reçoit à présent 52 enfants==. Un passage permet aux « grands » d’accéder directement au jardin dont le revêtement au sol a été changé. Les enfants ont à leur disposition un nouveau toboggan et un double banc en forme de crocodile.
+Après un an de travaux, la crèche municipale Tanger accueille à nouveau depuis mai dernier des enfants de 3 mois à 3 ans. Elle a été complètement réaménagée et ==ses capacités d’accueil ont été augmentées==. Elle reçoit à présent 52 enfants. Un passage permet aux « grands » d’accéder directement au jardin dont le revêtement au sol a été changé. Les enfants ont à leur disposition un nouveau toboggan et un double banc en forme de crocodile.
 
 **Question 23.** Pourquoi la crèche était-elle en travaux ?
 
@@ -1111,7 +1111,7 @@ After a year of renovations, the municipal Tanger nursery has once again been we
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La voie est libre pour la maire de Paris, mais pas sans embûches. Décidée à déployer 700 km de nouvelles pistes cyclables à Paris d’ici 2020, elle n’entend pas laisser le préfet de police lui mettre des bâtons dans les roues. Or, le préfet tire la sonnette d’alarme, car ==le projet municipal met en péril la capacité d’intervention de ses services en cas de crise majeure== dans certains secteurs de la capitale. Sans nier l’intérêt certain d’une piste cyclable, il estime que ==restreindre la circulation automobile à une seule file au lieu de deux== dans certaines rues ==aboutira à des phénomènes de congestion inquiétants en cas d’urgence==.
+La voie est libre pour la maire de Paris, mais pas sans embûches. Décidée à déployer 700 km de nouvelles pistes cyclables à Paris d’ici 2020, elle n’entend pas laisser le préfet de police lui mettre des bâtons dans les roues. Or, le préfet tire la sonnette d’alarme, car ==le projet municipal met en péril la capacité d’intervention de ses services en cas de crise majeure== dans certains secteurs de la capitale. Sans nier l’intérêt certain d’une piste cyclable, il estime que restreindre la circulation automobile à une seule file au lieu de deux dans certaines rues aboutira à ==des phénomènes de congestion inquiétants en cas d’urgence==.
 
 **Question 22.** Que reproche le préfet de police au projet de la maire de Paris ?
 
@@ -1172,7 +1172,7 @@ The way is clear for the mayor of Paris, but not without obstacles. Determined t
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Rendez-vous majeur de la scène numérique française, ==Les Rencontres de la Pyramide== vous présentent une création révolutionnaire ! Cette année, vous êtes invités à vivre une expérience unique en extérieur et en intérieur : ==exposition dans notre salle== métamorphosée pour l’occasion, lancement d’un jeu multimédia grandeur nature dans la ville, ==spectacle de cirque 3D, rencontres avec les artistes, ateliers innovants==...
+Rendez-vous majeur de la scène numérique française, Les Rencontres de la Pyramide vous présentent une création révolutionnaire ! Cette année, vous êtes invités à vivre une expérience unique en extérieur et en intérieur : ==exposition dans notre salle== métamorphosée pour l’occasion, lancement d’un jeu multimédia grandeur nature dans la ville, ==spectacle de cirque 3D==, rencontres avec les artistes, ateliers innovants...
 
 **Question 21.** Qu'annonce cette publicité ?
 
@@ -1341,11 +1341,11 @@ The management of Les Barques campsite
 
 **Answer: A**
 
-**A.** She must *confirmer rapidement*, confirm soon, and do it *uniquement par Internet*, online only. **Sending an email is the only listed action that meets both conditions.** The message itself doesn’t rule out an online form.
+**A.** *Confirmer rapidement votre venue* asks Ms Baril to let the campsite know soon that she’s coming. Reservations are made *uniquement par Internet*, online only. **An email would let her confirm online.** It’s the only option that fits both instructions, though the campsite doesn’t say she must use email rather than an online form.
 
-**B.** The campsite does not request a payment or deposit.
+**B.** *Confirmer votre venue* means letting the campsite know she’ll be there. The message asks for a reply, not a payment or deposit.
 
-**C.** Her initial enquiry has already identified a free pitch. The next step is confirmation, not starting over.
+**C.** *Un emplacement disponible* means a campsite is available for her dates. She needs to confirm she’ll take it, not send a new request.
 
 **D.** A call might be quick, but *uniquement par Internet* means online only. A telephone booking wouldn’t meet that condition.
 
@@ -1374,7 +1374,7 @@ The management of Les Barques campsite
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Infirmières, boulangers, chauffeurs de taxi : traditionnellement. Ce sont des métiers de la nuit. Aujourd’hui, compétitivité oblige, d’autres travailleurs se joignent à eux : des hommes d’affaires connectés avec l’Asie à 2 heures du matin, des caissières dans des commerces ouverts après 20 h, des ouvriers dans l’industrie. Or, le travail de nuit a un prix. Bien que mieux rétribué en argent et/ou jours de congés, il a des effets souvent dramatiques : Temps Présent a suivi ==quatre salariés de la nuit dont la fatigue accumulée perturbe la santé, l’humeur== et la vie privée. — D’après www.tsr.ch
+Infirmières, boulangers, chauffeurs de taxi : traditionnellement. Ce sont des métiers de la nuit. Aujourd’hui, compétitivité oblige, d’autres travailleurs se joignent à eux : des hommes d’affaires connectés avec l’Asie à 2 heures du matin, des caissières dans des commerces ouverts après 20 h, des ouvriers dans l’industrie. Or, le travail de nuit a un prix. Bien que mieux rétribué en argent et/ou jours de congés, il a des effets souvent dramatiques : Temps Présent a suivi quatre salariés de la nuit dont ==la fatigue accumulée perturbe la santé==, l’humeur et la vie privée. — D’après www.tsr.ch
 
 **Question 18.** Quel aspect du travail de nuit le document va-t-il présenter ?
 
@@ -1435,7 +1435,7 @@ Nurses, bakers, taxi drivers: traditionally, these are night jobs. Today, as com
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les soldes démarrent ce mercredi à Paris et dans la moitié des départements, ==une date précoce qui exaspère les commerçants==, ==obligés de solder les vêtements à peine mis en vente==. Malgré cette polémique, les commerçants acceptent le jeu car ils comptent sur les soldes qui représentent 10% des ventes textiles de l’année.
+Les soldes démarrent ce mercredi à Paris et dans la moitié des départements, ==une date précoce qui exaspère les commerçants==, obligés de solder les vêtements à peine mis en vente. Malgré cette polémique, les commerçants acceptent le jeu car ils comptent sur les soldes qui représentent 10% des ventes textiles de l’année.
 
 **Question 17.** Cette année, les commerçants sont mécontents car les soldes...
 
@@ -1592,7 +1592,7 @@ Jörg Hans.
 
 **B.** The arts are a personal interest; he does not ask for specialist study.
 
-**C.** His first sentence says he is already studying French.
+**C.** *Je suis étudiant* tells us what Jörg does now. *J’aimerais faire un stage* tells us what he’s asking for: **an internship, not a place on a language course**.
 
 **D.** *J’aimerais* introduces what he wants to do next: *un stage*, an internship, at a *maison d’édition*. **He wants to gain work experience at a publishing house.**
 
@@ -1685,7 +1685,7 @@ Hélène.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Je ne suis pas journaliste, mais ==quand on aime quelque chose, on veut le faire découvrir aux autres==. Mon émission consacrée au jazz et au blues existe depuis sept ans ! C’est avant tout une façon d’amener les gens sur son terrain, sur les choses qu’on aime et de ==leur faire comprendre pourquoi on les aime==, ==leur donner envie d’en savoir plus==. Et voilà, ==j’ai trouvé la radio comme vecteur== et j’aime ça, mais je ne suis qu’un simple musicien-animateur.
+Je ne suis pas journaliste, mais ==quand on aime quelque chose, on veut le faire découvrir aux autres==. Mon émission consacrée au jazz et au blues existe depuis sept ans ! C’est avant tout une façon d’amener les gens sur son terrain, sur les choses qu’on aime et de leur faire comprendre pourquoi on les aime, leur donner envie d’en savoir plus. Et voilà, j’ai trouvé la radio comme vecteur et j’aime ça, mais je ne suis qu’un simple musicien-animateur.
 
 **Question 13.** Pour quelle raison cet homme fait-il de la radio ?
 
@@ -1746,7 +1746,7 @@ I’m not a journalist, but when you love something, you want to introduce other
 <summary>Document et question</summary>
 
 Connaître deux langues présente des avantages !
-La gymnastique mentale du passage d’une langue à une autre est aussi une gymnastique des émotions et du comportement : quand on change de langue, on change de culture. ==Quand le bilingue utilise une langue, la deuxième est aussi activée dans le cerveau==, comme pour une traduction. ==Cette activité mentale est bénéfique pour le cerveau : elle aide à lutter contre certaines maladies==.
+La gymnastique mentale du passage d’une langue à une autre est aussi une gymnastique des émotions et du comportement : quand on change de langue, on change de culture. Quand le bilingue utilise une langue, la deuxième est aussi activée dans le cerveau, comme pour une traduction. Cette activité mentale est bénéfique pour le cerveau : ==elle aide à lutter contre certaines maladies==.
 
 **Question 12.** Selon cet article, qu'apporte la pratique de deux langues ?
 
@@ -1806,12 +1806,12 @@ The mental exercise of switching from one language to another also exercises emo
 <details lang="fr" markdown="1" data-layout="message">
 <summary>Document et question</summary>
 
-==Chers collègues==,
+Chers collègues,
 La prochaine session du Concours général des lycées va se dérouler du mardi 9 mars au mercredi 31 mars.
-==Je souhaiterais que vous me donniez les candidatures de vos élèves avant les vacances de Noël==.
+Je souhaiterais que ==vous me donniez les candidatures de vos élèves== avant les vacances de Noël.
 Je vous remercie de votre collaboration.
 Très cordialement,
-==Le proviseur==
+Le proviseur
 
 **Question 11.** À qui s'adresse ce message ?
 
@@ -2011,7 +2011,7 @@ Pierre
 <details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-==GRAND JEU JARDIMARCHÉ==
+GRAND JEU JARDIMARCHÉ
 Vous pensez avoir le plus beau jardin ? ==Envoyez une photo== à grandjeu@jardimarche.com. ==Trois gagnants== recevront un chèque de 500 euros valable dans tous nos magasins.
 
 **Question 8.** Que propose Jardimarché ?
@@ -2074,7 +2074,7 @@ Think you have the most beautiful garden? Send a photo to grandjeu@jardimarche.c
 <summary>Document et question</summary>
 
 Cher Monsieur Damier,
-Nous avons le plaisir de vous annoncer que ==vous êtes l’heureux gagnant de notre grand jeu de l’été==. Vous pouvez dès maintenant ==venir chercher votre prix== dans votre magasin préféré où nos soldes d’automne ont déjà commencé !
+Nous avons le plaisir de vous annoncer que vous êtes ==l’heureux gagnant== de notre grand jeu de l’été. Vous pouvez dès maintenant ==venir chercher votre prix== dans votre magasin préféré où nos soldes d’automne ont déjà commencé !
 Bien cordialement,
 Solange Lafert (relations clients).
 
@@ -2138,7 +2138,7 @@ Solange Lafert (Customer Relations).
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le centre de Branféré a ouvert ses portes au printemps dernier dans un parc de Bretagne. Des classes du primaire y sont invitées. ==Les élèves y apprennent, pendant quelques jours, à connaître et respecter la nature==.
+Le centre de Branféré a ouvert ses portes au printemps dernier dans un parc de Bretagne. Des classes du primaire y sont invitées. ==Les élèves y apprennent==, pendant quelques jours, ==à connaître et respecter la nature==.
 
 **Question 6.** Qu'apprend-on sur le centre de Branféré ?
 
@@ -2197,7 +2197,7 @@ The Branféré centre opened last spring in a park in Brittany. Primary-school c
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==À bord du Tip Top, le plus grand bateau du bassin d’Arcachon==, laissez-vous guider pour ==2h30 de promenade au gré des vents et des courants marins==.
+À bord du Tip Top, le plus grand bateau du bassin d’Arcachon, laissez-vous guider pour 2h30 de ==promenade au gré des vents et des courants marins==.
 Départ de la jetée Thiers tous les jours en juillet et août, en fonction des horaires de la marée.
 Renseignez-vous la veille.
 Prix : 25 € par personne, 28 passagers maximum par croisière
@@ -2264,7 +2264,7 @@ Price: €25 per person, maximum 28 passengers per cruise.
 <summary>Document et question</summary>
 
 Vous souhaitez améliorer votre niveau en langue étrangère ?
-Le Conseil de l’Europe ==offre à ses salariés des formations== dans les langues des pays de l’Union européenne. Inscrivez-vous dès maintenant pour ==les cours d’italien et d’allemand==.
+Le Conseil de l’Europe ==offre à ses salariés des formations== dans les langues des pays de l’Union européenne. Inscrivez-vous dès maintenant pour les cours d’italien et d’allemand.
 
 **Question 4.** Qu'est-ce que le Conseil de l'Europe propose à ses employés ?
 
@@ -2324,8 +2324,8 @@ The Council of Europe offers its employees training in languages of European Uni
 <details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-==VENEZ APPRENDRE LE FRANÇAIS À PARIS== !
-Claude, ==votre professeur==, vous accueille dans son confortable appartement à Montmartre. Au programme : ==des leçons de français==, de bons repas et des activités pour mieux connaître la culture française.
+VENEZ APPRENDRE LE FRANÇAIS À PARIS !
+Claude, votre professeur, vous accueille dans son confortable appartement à Montmartre. Au programme : ==des leçons de français==, de bons repas et des activités pour mieux connaître la culture française.
 
 **Question 3.** Qu'est-ce que cette annonce propose ?
 
@@ -2386,7 +2386,7 @@ Claude, your teacher, welcomes you to a comfortable apartment in Montmartre. On 
 <summary>Document et question</summary>
 
 Marie,
-Appelez l’agence de voyage et ==prenez une place pour le directeur sur le vol Paris-Marseille de demain==, SVP.
+Appelez l’agence de voyage et ==prenez une place== pour le directeur ==sur le vol== Paris-Marseille de demain, SVP.
 Le n° de l’agence : 01 22 35 53 46
 Merci.
 A. Delmont
@@ -2452,7 +2452,7 @@ A. Delmont
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-500 euros/mois : ==location deux pièces==, ==cuisine==, vue sur mer.
+500 euros/mois : ==location deux pièces==, cuisine, vue sur mer.
 
 **Question 1.** Que présente cette annonce ?
 

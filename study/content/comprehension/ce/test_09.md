@@ -61,12 +61,12 @@ Try Q30 and Q35 with two columns: “What we know” and “What might explain i
 
 ## Test 9 · Q39 — Les nouvelles du monde sur notre téléphone
 
-<details lang="fr" markdown="1" data-layout="article">
+<details lang="fr" markdown="1" data-layout="article" data-evidence="unsupported">
 <summary>Document et question</summary>
 
-Une époque inimaginable pour un enfant d’aujourd’hui : ce temps où ==les parents n’avaient pas Internet et leur progéniture, pas de portable==. ==Les parents les plus au fait s’informaient sur le monde une, voire deux fois par jour.==
+Une époque inimaginable pour un enfant d’aujourd’hui : ce temps où les parents n’avaient pas Internet et leur progéniture, pas de portable. Les parents les plus au fait s’informaient sur le monde une, voire deux fois par jour.
 
-Maintenant nous savons qu’il va mal tout le temps. ==Chaque seconde, une mauvaise nouvelle tombe de l’autre bout du globe dans notre smartphone.==
+Maintenant nous savons qu’il va mal tout le temps. Chaque seconde, une mauvaise nouvelle tombe de l’autre bout du globe dans notre smartphone.
 
 En quelques années, nous avons basculé dans un nouveau monde. Plus grand, immense même, tissé de rencontres improbables et d’opportunités fabuleuses, mais aussi surpeuplé de contrées hostiles et de tribus numériques agressives.
 
@@ -105,7 +105,7 @@ Our new life is tremendously exciting, dizzyingly so. But that’s precisely why
 
 **A.** The writer mentions aggressive online groups, but also *rencontres improbables* and *opportunités fabuleuses*. That mixed picture doesn’t support a general claim that relationships have deteriorated.
 
-**B.** Parents used to check the news *une, voire deux fois par jour*. Now reports from all over the world reach a phone *chaque seconde*. **The direct observation is that news reaches us far more often and from far away.** B is the closest available answer because it suggests a wider supply of information. It goes a step further, though: one outlet could send many alerts, so frequency alone doesn’t prove there are more sources.
+**B.** *Une, voire deux fois par jour* means once or perhaps twice a day. Now news arrives *chaque seconde*, every second, from all over the world. **The journalist describes more frequent updates from farther away.** That suggests wider access to news, but not necessarily more sources: a single outlet can send many alerts.
 
 **C.** The child in the opening is asked to imagine life before the Internet. The writer makes no claim about how screens affect a child’s development.
 
@@ -144,7 +144,7 @@ Our new life is tremendously exciting, dizzyingly so. But that’s precisely why
 
 Sauf qu’entre le jeune pompier Roméo et l’infirmière Juliette victime de la cruauté de son compagnon, le chemin tracé par Agnès Ledig dans son roman Pars avec lui est plein de pudeur, riche de personnages ordinaires, mais surprenants, vrais, mais imprévisibles, dans une France provinciale qu’on décrit trop peu.
 
-==Il y a chez eux une envie de dire, d’avouer ce qui fut trop longtemps caché==. ==Ainsi l’histoire se fait-elle peu à peu libération et rédemption==. Avec un art direct et familier de conteuse, l’auteure offre à ses personnages un espoir, un bonheur encore possible.
+Il y a chez eux une envie de dire, d’avouer ce qui fut trop longtemps caché. ==Ainsi l’histoire se fait-elle peu à peu libération et rédemption==. Avec un art direct et familier de conteuse, l’auteure offre à ses personnages un espoir, un bonheur encore possible.
 
 **Question 38.** D’après la critique, quel est l’atout principal du roman d’Agnès Ledig ?
 
@@ -181,7 +181,7 @@ They long to speak out, to admit what’s been hidden for too long. Little by li
 
 **C.** The reviewer appreciates the rarely depicted provincial setting. But no regional custom or feature is explored. The closing praise is about what happens to the people in that setting.
 
-**D.** At first the characters are weighed down by their past. As they speak about what they’ve hidden, the reviewer calls their story a *libération* and says happiness is possible again. **Gradually breaking free from that burden** is exactly what *l’émancipation des héros* means here.
+**D.** The reviewer calls the story a *libération*: the characters break free from the weight of their past. *Peu à peu* means “little by little.” **The characters gradually win their freedom as the story unfolds.** That’s what *l’émancipation des héros* describes.
 
 </details>
 
@@ -284,7 +284,7 @@ J’ai commencé ma vie comme je la finirai sans doute : au milieu des livres. =
 
 ==Je ne savais pas encore lire== que, déjà, je les révérais. Je les touchais en cachette pour honorer mes mains de leur poussière, mais je ne savais trop qu’en faire.
 
-Mon grand-père maniait ces objets culturels avec une dextérité d’officiant. ==Je l’ai vu mille fois se lever== d’un air absent, faire le tour de sa table, traverser la pièce en deux enjambées, prendre un volume sans hésiter, le feuilleter en regagnant son fauteuil puis, à peine assis, l’ouvrir d’un coup sec à la bonne page.
+Mon grand-père maniait ces objets culturels avec une dextérité d’officiant. Je l’ai vu mille fois se lever d’un air absent, faire le tour de sa table, traverser la pièce en deux enjambées, prendre un volume sans hésiter, le feuilleter en regagnant son fauteuil puis, à peine assis, l’ouvrir d’un coup sec à la bonne page.
 
 **Question 36.** Que fait l’écrivain dans cet extrait ?
 
@@ -356,7 +356,7 @@ La génération Y, ce sont les 20-30 ans qui ont grandi avec les nouvelles techn
 
 Une autre caractéristique les rassemble, la précarité au travail : 25 % des jeunes sont au chômage, d’autres ont des emplois temporaires. Conséquence : on les présente comme sans illusions, peu impliqués au travail, individualistes et réfractaires à l’autorité.
 
-Pourtant, cette précarité aurait du bon : ==elle pousserait la génération Y à se prendre en charge plus que ses aînés, en créant ses propres entreprises==.
+Pourtant, cette précarité aurait du bon : ==elle pousserait la génération Y à se prendre en charge== plus que ses aînés, ==en créant ses propres entreprises==.
 
 Cependant, des sociologues ont montré qu’il est très difficile de distinguer l’effet d’âge de l’effet période économique sur les attitudes au travail.
 
@@ -429,7 +429,7 @@ However, sociologists have shown that it’s very difficult to tell how much peo
 
 L’apprentissage en Europe
 
-À l’heure actuelle, l’utilisation des nouvelles technologies de l’information et de la communication (TIC) dans les salles de classe est rare. ==Les établissements travaillent encore selon un modèle ancien de l’éducation==.
+À l’heure actuelle, l’utilisation des nouvelles technologies de l’information et de la communication (TIC) dans les salles de classe est rare. Les établissements travaillent encore selon un modèle ancien de l’éducation.
 
 Cela signifie que les établissements n’ont pas pu se détacher d’une structure trop rigide : ils fondent leurs ressources d’enseignement sur des manuels, ont peu recours aux connaissances mises à leur portée grâce à la mondialisation et travaillent au sein d’espaces d’apprentissage très spécifiques.
 
@@ -570,7 +570,7 @@ Some economists who specialize in transport policy think making public transport
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Au début de l’adolescence, vers 11-12 ans, les enfants aspirent à l’autonomie. C’est à cette période que les écrans jouent un rôle important au niveau de leur intégration sociale mais aussi que les risques d’excès se profilent. « ==Les parents doivent abandonner leur position de prescription et passer à une position d’accompagnement== ». Le docteur Huerre leur recommande donc d’==explorer avec leur enfant les jeux qui l’intéressent et la manière qu’il a de circuler sur la toile==, afin de faciliter les échanges. « Au lieu d’avoir peur des jeux vidéo, ==demandez-lui de vous les montrer et n’hésitez pas à jouer avec lui==. Certains procurent un réel plaisir visuel et esthétique » conseille-t-il.
+Au début de l’adolescence, vers 11-12 ans, les enfants aspirent à l’autonomie. C’est à cette période que les écrans jouent un rôle important au niveau de leur intégration sociale mais aussi que les risques d’excès se profilent. « Les parents doivent abandonner leur position de prescription et passer à une position d’accompagnement ». Le docteur Huerre leur recommande donc d’==explorer avec leur enfant les jeux qui l’intéressent et la manière qu’il a de circuler sur la toile==, afin de faciliter les échanges. « Au lieu d’avoir peur des jeux vidéo, demandez-lui de vous les montrer et n’hésitez pas à jouer avec lui. Certains procurent un réel plaisir visuel et esthétique » conseille-t-il.
 
 **Question 32.** Que préconise le médecin aux parents ?
 
@@ -597,7 +597,7 @@ At the start of adolescence, around age 11 or 12, children long for independence
 
 **Answer: A**
 
-**A.** The child shows the parent how a game works, then the parent plays *avec lui*, “with the child.” **That makes the parent a participant in the child’s digital world.**
+**A.** The key word in *explorer avec leur enfant* is *avec*, “with.” The doctor suggests joining in a game or finding out how the child uses the web. **Parents should explore the digital world alongside their child.**
 
 **B.** The opening acknowledges *les risques d’excès*, but the doctor's response is to explore and play together. He gives no limit on gaming time.
 
@@ -633,7 +633,7 @@ At the start of adolescence, around age 11 or 12, children long for independence
 
 Il ne viendrait à personne l’idée d’entrer dans un cinéma ou un théâtre sans payer sa place, ni à ces industries de ne pas rémunérer leurs auteurs.
 
-De nombreux festivals ou lieux dédiés à la photographie se targuent pourtant de la gratuité de leurs expositions. D’autant plus que, ==dans la majorité des cas, il est admis qu’aucun budget ni aucun droit d’auteur ne soient prévus pour le photographe==.
+De nombreux festivals ou lieux dédiés à la photographie se targuent pourtant de la gratuité de leurs expositions. D’autant plus que, dans la majorité des cas, il est admis qu’aucun budget ni aucun droit d’auteur ne soient prévus pour le photographe.
 
 Même si le motif initial de rendre la photographie accessible à tous est plus que légitime, ==ce qui choquerait pour tout autre secteur ou corps de métier n’offusque personne dès lors qu’il s’agit du photographe==, pourtant producteur de la matière première de ces activités.
 
@@ -666,7 +666,7 @@ The original aim of making photography accessible to everyone is entirely legiti
 
 **Answer: A**
 
-**A.** No one would expect a filmmaker to go unpaid. Yet exhibitions often set aside *aucun budget ni aucun droit d’auteur* for the photographer. The writer sees a double standard: **photographers’ work is valued less than comparable work in other arts**. The superlative in A expresses that criticism, not a measured ranking.
+**A.** What would shock people in other professions *n’offusque personne* when it happens to a photographer: nobody objects. The example is exhibiting someone’s work without paying them. **That double standard shows how little photography is valued compared with other arts.**
 
 **B.** The author refers to many photography festivals and venues. Their payment practices, not a shortage of events, are the problem.
 
@@ -700,7 +700,7 @@ The original aim of making photography accessible to everyone is entirely legiti
 
 Ne pas assez dormir plusieurs nuits de suite perturbe, tout le monde s’en rend compte. Ce qui est moins visible, c’est comment cela affecte notre santé. (…)
 
-Des scientifiques ont montré que ==le manque de sommeil modifiait l’intensité de l’activité de plus de 700 gènes==, parmi eux ceux liés au stress et à la lutte contre les maladies.
+Des scientifiques ont montré que le manque de sommeil ==modifiait l’intensité de l’activité de plus de 700 gènes==, parmi eux ceux liés au stress et à la lutte contre les maladies.
 
 Mais ils ne peuvent encore dire si ces modifications des gènes sont une réponse de court terme et sans danger à un sommeil de mauvaise qualité, un signe d’adaptation du corps à la privation de sommeil, ou un danger potentiel pour la santé.
 
@@ -772,9 +772,9 @@ But they can’t yet say whether these changes in gene activity are a harmless s
 
 - En tant que philosophe, que répondez-vous à ceux qui s’inquiètent de voir évoluer les jeunes dans l’univers virtuel des nouvelles technologies?
 
-- Rendez-vous compte que la culture est à la portée de chacun ! Quel progrès ! On sait que ==les nouvelles technologies n’activent pas les mêmes régions du cerveau que les livres==. ==Cet organe évolue==, de la même façon qu’il avait déjà révélé des capacités nouvelles lorsqu’on est passé de l’oral à l’écrit. Que faisaient nos neurones avant l’invention de l’écriture ? ==Les facultés cognitives ne sont pas stables== chez l’homme, c’est très intéressant.
+- Rendez-vous compte que la culture est à la portée de chacun ! Quel progrès ! On sait que ==les nouvelles technologies n’activent pas les mêmes régions du cerveau que les livres==. Cet organe évolue, de la même façon qu’il avait déjà révélé des capacités nouvelles lorsqu’on est passé de l’oral à l’écrit. Que faisaient nos neurones avant l’invention de l’écriture ? Les facultés cognitives ne sont pas stables chez l’homme, c’est très intéressant.
 
-C’est ma réponse aux vieux grognons qui accusent les jeunes de ne plus avoir de mémoire. Ils jugent avec les facultés cognitives qui sont les leurs, sans admettre que ==le cerveau évolue==.
+C’est ma réponse aux vieux grognons qui accusent les jeunes de ne plus avoir de mémoire. Ils jugent avec les facultés cognitives qui sont les leurs, sans admettre que le cerveau évolue.
 
 **Question 29.** Quel est l’avis de ce philosophe concernant les nouvelles technologies ?
 
@@ -809,7 +809,7 @@ That’s my answer to the old grouches who accuse young people of no longer havi
 
 **B.** The complaint about memory comes from the *vieux grognons*, not the philosopher. He never says short-term memory improves.
 
-**C.** Digital tools *n’activent pas les mêmes régions du cerveau que les livres*: they engage different parts of the brain. The philosopher compares this change to the shift *de l’oral à l’écrit*, from speech to writing. **New ways of handling information change how we think.**
+**C.** New technologies *n’activent pas les mêmes régions du cerveau que les livres*: they engage different parts of the brain from books. **The way we take in and process information changes with the medium.** That’s what the philosopher means by a change in our cognitive processes.
 
 **D.** The philosopher looks back at the invention of writing as an earlier change in how people think. He doesn’t predict that writing will disappear.
 
@@ -839,7 +839,7 @@ That’s my answer to the old grouches who accuse young people of no longer havi
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Elle écrivait récemment sa dernière chronique, lancée comme un appel à la résistance. « Je m’en vais et je pense que vous devriez me rejoindre… » La journaliste Kelly H. annonçait trois choses : qu’elle démissionnait après une longue carrière dans un prestigieux quotidien, qu’==elle devenait professeure de mathématiques== et qu’==elle créait une fondation pour encourager d’anciens entrepreneurs à devenir enseignant==. « Vous avez eu une carrière à succès. ==Maintenant faites quelque chose de plus important ! Enseignez== ! »
+Elle écrivait récemment sa dernière chronique, lancée comme un appel à la résistance. « Je m’en vais et je pense que vous devriez me rejoindre… » La journaliste Kelly H. annonçait trois choses : qu’elle démissionnait après une longue carrière dans un prestigieux quotidien, qu’==elle devenait professeure de mathématiques== et qu’elle créait une fondation pour encourager d’anciens entrepreneurs à devenir enseignant. « Vous avez eu une carrière à succès. Maintenant faites quelque chose de plus important ! Enseignez ! »
 
 En tant que journaliste, elle avait effectué des enquêtes sur la vie des cadres supérieurs en ridiculisant le plus souvent l’engouement pour les concepts managériaux en vogue et en soulignant les crises existentielles des cadres.
 
@@ -876,7 +876,7 @@ As a journalist, she had investigated the lives of senior executives, usually po
 
 **C.** *Vous avez eu une carrière à succès* treats business success as something her readers have already achieved. *Maintenant* introduces the different goal she wants them to pursue.
 
-**D.** Kelly is becoming a maths teacher and tells former entrepreneurs *Enseignez !* Both plans have the same purpose: **to teach others what you know**. That’s the meaning of *transmettre des connaissances*.
+**D.** *Elle devenait professeure de mathématiques* means Kelly was becoming a maths teacher. Instead of reporting on other people’s work, she’ll now help students learn. **Passing on what she knows is her new priority.**
 
 </details>
 
@@ -906,11 +906,11 @@ As a journalist, she had investigated the lives of senior executives, usually po
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Prendre le métro à Lyon est devenu compliqué pour ==celui qui ne veut pas se faire racoler==. En découvrant l’écran publicitaire géant installé à la station Bellecour, ==j’ai été sidéré==.
+Prendre le métro à Lyon est devenu compliqué pour celui qui ne veut pas se faire racoler. En découvrant l’écran publicitaire géant installé à la station Bellecour, j’ai été sidéré.
 
 Le publicitaire, qui a reçu la bénédiction des élus pour installer cet écran géant et près de cent écrans de télévision de 2 m² sur les quais, peut être fier de lui. Il se félicite d’ailleurs, sur son site Internet, de « susciter encore plus d’émotion ».
 
-Générer des sentiments, de la peur ou de la joie, c’est s’assurer que le message publicitaire aura plus d’impact. ==Il pourra alors vendre plus cher aux marques le droit d’accaparer toujours plus notre attention==.
+Générer des sentiments, de la peur ou de la joie, c’est s’assurer que le message publicitaire aura plus d’impact. Il pourra alors vendre plus cher aux marques ==le droit d’accaparer toujours plus notre attention==.
 
 **Question 27.** Quelle est l’attitude de l’auteur vis-à-vis de cette campagne publicitaire ?
 
@@ -979,7 +979,7 @@ Arousing feelings, whether fear or joy, is a way to make sure an advertising mes
 
 Selon plusieurs scientifiques, les nouvelles solutions « écologiques », comme la voiture électrique, ==tendent en fait à accroître l’activité économique et ne pourront pas préserver notre modèle de développement==.
 
-Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, ==le problème des technologies dites « vertes » est principalement dû à l’effet rebond==, c’est-à-dire ==l’augmentation de l’activité globale qu’entraîne toute découverte ou amélioration technologique==.
+Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, le problème des technologies dites « vertes » est principalement dû à l’effet rebond, c’est-à-dire l’augmentation de l’activité globale qu’entraîne toute découverte ou amélioration technologique.
 
 Ainsi, une véritable approche écologique devrait obligatoirement comporter une part de sobriété, grâce à laquelle le progrès technique servirait une réduction de la consommation.
 
@@ -1016,7 +1016,7 @@ A genuinely green approach would therefore have to include some restraint in how
 
 **B.** Calling technologies *dites « vertes »* questions how green they really are. The writer isn’t asking for more publicity.
 
-**C.** The *effet rebond* means a technical improvement can lead to more activity overall. If we end up using more, the expected savings can disappear. **The writer questions whether new technology alone delivers the environmental benefits it promises.** That’s why the conclusion adds *sobriété*, using less.
+**C.** The improvements *tendent en fait à accroître l’activité économique*, meaning they can lead to more activity overall. If a car uses less fuel per trip but people drive more often, some savings disappear. **That’s why the writer questions how much technology alone can help the environment.**
 
 **D.** The writer describes an *augmentation de l’activité globale*, an increase in overall activity. There’s no report of industry shrinking.
 
@@ -1055,7 +1055,7 @@ En effet, s’il a supprimé des milliers de postes ces dernières années, il p
 
 « Le ministère prend le problème à l’envers. Ce n’est pas en faisant de la communication que nous rendrons le métier d’enseignant attractif, proteste la syndicaliste. Comment donner envie aux étudiants de devenir enseignant quand on leur supprime leur formation ? »
 
-==Pour elle, l’attractivité du métier passe aussi par une revalorisation de la paie==. Or, le gouvernement a annoncé un gel des salaires dans la Fonction publique.
+Pour elle, l’attractivité du métier passe aussi par ==une revalorisation de la paie==. Or, le gouvernement a annoncé un gel des salaires dans la Fonction publique.
 
 **Question 25.** Comment rendre le métier d’enseignant plus attirant ?
 
@@ -1128,7 +1128,7 @@ Plus de trente monnaies locales circulent en France, la plupart sont créées et
 
 Ces nouveaux moyens de paiement complémentaires de l’euro se veulent aussi des outils de réappropriation de l’économie locale par les habitants.
 
-Si leurs effets sur l’environnement sont moins mesurables que les impacts économiques et sociaux, ==les monnaies locales restent des outils intéressants pour encourager l’adoption de comportements plus écologiques==. ==Elles orientent ainsi le consommateur vers des acteurs économiques plus respectueux de la planète==.
+Si leurs effets sur l’environnement sont moins mesurables que les impacts économiques et sociaux, les monnaies locales restent des outils intéressants pour ==encourager l’adoption de comportements plus écologiques==. Elles orientent ainsi le consommateur vers des acteurs économiques plus respectueux de la planète.
 
 **Question 24.** Selon cet article, quel intérêt présentent les monnaies locales ?
 
@@ -1201,9 +1201,9 @@ Marins au long cours depuis le XVIIIe siècle, les hommes d’Ouessant embarquai
 
 La légende populaire a doté d’une sinistre réputation cette « île d’épouvante », qui faisait trembler les capitaines tant les tempêtes y sont violentes, les eaux traîtresses et les écueils sournois.
 
-==Pour protéger les côtes, furent institués les fameux rails au large d’Ouessant==.
+Pour protéger les côtes, furent institués les fameux rails au large d’Ouessant.
 
-==Édifiée au début des années 80, la tour-radar assure la surveillance de ces autoroutes maritimes==.
+Édifiée au début des années 80, ==la tour-radar assure la surveillance de ces autoroutes maritimes==.
 
 Et fort heureusement, la carte des naufrages a perdu de son actualité.
 
@@ -1280,9 +1280,9 @@ Fortunately, the map of shipwrecks is no longer quite so relevant.
 
 La décision du gouvernement d’abattre 40 loups a fait grincer les dents d’un grand nombre d’organisations non gouvernementales. L’espèce est en effet sur la liste rouge des animaux en voie d’extinction de l’Office National de la Chasse et de la Faune Sauvage.
 
-Selon une étude scientifique récente, ==la disparition du loup dans le parc de Yellowstone aux États-Unis a perturbé tout un écosystème.== ==Certaines espèces consommatrices d’arbres et d’arbustes que le canidé chassait ont proliféré au point de menacer la végétation.==
+Selon une étude scientifique récente, ==la disparition du loup== dans le parc de Yellowstone aux États-Unis ==a perturbé tout un écosystème==. Certaines espèces consommatrices d’arbres et d’arbustes que le canidé chassait ont proliféré au point de menacer la végétation.
 
-De surcroît, le loup aurait d’autres bienfaits : prédateur opportuniste, ==il cible les proies les plus fragiles ou en mauvaise santé favorisant ainsi la vigueur des espèces qu’il traque==.
+De surcroît, le loup aurait d’autres bienfaits : prédateur opportuniste, il cible les proies les plus fragiles ou en mauvaise santé favorisant ainsi la vigueur des espèces qu’il traque.
 
 **Question 22.** Qu’apprend-on sur les loups ?
 
@@ -1315,7 +1315,7 @@ What’s more, wolves may have other benefits. As opportunistic predators, they 
 
 **A.** The article says wolves disappeared from a park. It doesn’t say their habitat was shrinking or explain their disappearance by a loss of land.
 
-**B.** After *la disparition du loup*, the animals wolves used to hunt *ont proliféré*, multiplied, and began to threaten the vegetation. **By keeping those animals in check, wolves help other species survive.** That’s how they protect biodiversity.
+**B.** *La disparition du loup* led to a change that *a perturbé tout un écosystème*, upsetting an entire ecosystem. With no wolves to keep them in check, plant-eating animals multiplied and threatened the vegetation. **Wolves help protect other species by keeping that balance.**
 
 **C.** We hear why some groups oppose killing wolves, but there’s no comparison between how dangerous people think wolves are and how dangerous they really are.
 
@@ -1353,7 +1353,7 @@ Théo, la poupée « inter-affective ».
 
 ==Théo a deux ans==. Il mesure 52 cm et communique spontanément avec sa maman. Lancé par Berchet, ce robot est bourré d’électronique et de capteurs pour interagir avec l’enfant.
 
-Ainsi, Théo dort lorsqu’il fait nuit, se réveille au lever du jour, réclame à manger ou à boire et même à aller au pot. ==Sa voix numérisée est d’un naturel confondant==. Surtout, il s’adapte aux capacités de jeux de chaque enfant : plus il manifestera son désir de jouer, plus le jouet sera réactif.
+Ainsi, Théo dort lorsqu’il fait nuit, se réveille au lever du jour, réclame à manger ou à boire et même à aller au pot. Sa voix numérisée est d’un naturel confondant. Surtout, il s’adapte aux capacités de jeux de chaque enfant : plus il manifestera son désir de jouer, plus le jouet sera réactif.
 
 **Question 21.** La voix numérisée de Théo est d’un « naturel confondant », ce qui signifie qu’elle :
 
@@ -1390,7 +1390,7 @@ Théo sleeps when it’s dark, wakes at daybreak, asks for food or a drink and e
 
 **C.** The sensors let Théo respond to a child, but nothing says he records or plays back anyone’s voice.
 
-**D.** We’ve just been told that this robot acts like a two-year-old. *D’un naturel confondant* means the voice sounds so lifelike that **you could take it for a real child’s voice**. That’s what *imite à la perfection* conveys.
+**D.** *Théo a deux ans* tells us the doll represents a two-year-old. In the question, *d’un naturel confondant* means “astonishingly lifelike.” **The doll’s voice sounds just like a real child’s.**
 
 </details>
 
@@ -1463,11 +1463,11 @@ The management of Les Barques campsite
 
 **Answer: A**
 
-**A.** *Merci de confirmer rapidement votre venue* asks Ms Baril to confirm she’s coming. *Uniquement par Internet* means she has to do it online. **An email can confirm the visit online**, and it’s the only choice that does both. The campsite doesn’t rule out an online form.
+**A.** *Confirmer rapidement votre venue* asks Ms Baril to let the campsite know soon that she’s coming. Reservations are made *uniquement par Internet*, online only. **An email would let her confirm online.** It’s the only option that fits both instructions, though the campsite doesn’t say she must use email rather than an online form.
 
-**B.** *Confirmer votre venue* means saying you’ll be there. The campsite asks for that reply quickly but gives no amount to pay or instructions for sending a deposit.
+**B.** *Confirmer votre venue* means letting the campsite know she’ll be there. The message asks for a reply, not a payment or deposit.
 
-**C.** The campsite has already found an available pitch for her dates. She needs to confirm she’ll take it, not start a new enquiry.
+**C.** *Un emplacement disponible* means a campsite is available for her dates. She needs to confirm she’ll take it, not send a new request.
 
 **D.** *Uniquement par Internet* means online only. Calling the campsite might get you information, but a phone call wouldn’t meet the stated booking condition.
 
@@ -1507,7 +1507,7 @@ Adresse électronique : sandrine.grun@collegerenoir.fr
 Pays d’origine : France
 Domaine concerné : astronomie/sciences de l’espace
 
-Description : ==un groupe d’élèves== participant à un atelier d’astronomie avec leur professeur de sciences physiques ==souhaiterait comparer les constellations des hémisphères nord et sud et étudier leurs histoires==. Ces élèves recherchent un groupe d’élèves situé dans l’hémisphère sud, parlant français. Ils voudraient commencer le projet entre élèves à la rentrée de septembre. Mais le travail entre professeurs pourrait commencer avant.
+Description : un groupe d’élèves participant à un atelier d’astronomie avec leur professeur de sciences physiques souhaiterait ==comparer les constellations des hémisphères nord et sud== et étudier leurs histoires. Ces élèves recherchent un groupe d’élèves situé dans l’hémisphère sud, parlant français. Ils voudraient commencer le projet entre élèves à la rentrée de septembre. Mais le travail entre professeurs pourrait commencer avant.
 
 **Question 19.** En quoi consiste le projet décrit dans cette annonce ?
 
@@ -1652,7 +1652,7 @@ Large boxes go with household waste. The bins are emptied every Tuesday.
 
 Vous n’avez plus le courage d’ouvrir un magazine, vous ne prenez plus le temps de lire, votre emploi du temps est surchargé, vous passez du temps dans les transports…
 
-Alors, retrouvez le plaisir de la lecture différemment. ==Socrate Éditions transforme la presse écrite en presse audio et garantit la qualité de la lecture grâce à des comédiens==. Vous suivez ainsi l’actualité et vous continuez à vous informer.
+Alors, retrouvez le plaisir de la lecture différemment. Socrate Éditions ==transforme la presse écrite en presse audio== et garantit la qualité de la lecture grâce à des comédiens. Vous suivez ainsi l’actualité et vous continuez à vous informer.
 
 Retrouvez nos offres sur notre site Internet.
 
@@ -1717,14 +1717,14 @@ Find our offers on our website.
 
 ## Test 9 · Q16 — La place du raisin bio français
 
-<details lang="fr" markdown="1" data-layout="article">
+<details lang="fr" markdown="1" data-layout="article" data-evidence="unsupported">
 <summary>Document et question</summary>
 
 C’est en France que se tient le salon du raisin biologique. Avec 600 professionnels venus de quarante pays, c’est le salon bio le plus important en Europe.
 
-==Pourtant, si l’Europe produit la plus grande part de raisin bio, avec 88 % des surfaces biologiques dans le monde, la France n’est pas championne en la matière== !
+Pourtant, si l’Europe produit la plus grande part de raisin bio, avec 88 % des surfaces biologiques dans le monde, la France n’est pas championne en la matière !
 
-L’année dernière, ==l’agriculture biologique concernait seulement 4 % de la production française==… On parle toujours plus du bio qu’on ne le consomme.
+L’année dernière, l’agriculture biologique concernait seulement 4 % de la production française… On parle toujours plus du bio qu’on ne le consomme.
 
 **Question 16.** Quelle est la situation du marché français dans la culture du raisin biologique ?
 
@@ -1757,7 +1757,7 @@ Last year, organic farming accounted for just 4% of French production… We stil
 
 **A.** The 600 professionals at the fair come from forty countries. That isn’t a count of French producers, and the text gives no export figures.
 
-**B.** *La France n’est pas championne* contrasts France's production with the prestige of its trade fair, making **B the closest description of the author's point**. But *seulement 4 %* is the organic share of French production, not France's share of European output. That figure alone does not establish how small a producer France is compared with its neighbours.
+**B.** *La France n’est pas championne* suggests **France isn’t the leading producer of organic grapes**. B comes closest, but the 4% figure is the organic share of French production, not France’s share of European output. It doesn’t establish that France is a small producer in Europe.
 
 **C.** The large worldwide figure refers to Europe’s growing area. France hosts the event, but it can’t claim the whole continent’s share.
 
@@ -1793,7 +1793,7 @@ Last year, organic farming accounted for just 4% of French production… We stil
 
 Vous pensez qu’il est un peu fou de partir en bateau avec des enfants? Clément, Marine et leurs deux filles de six et deux ans devraient vous inspirer. Tous les quatre ou à plusieurs familles, ils maintiennent le rythme d’une croisière par an.
 
-« Des vacances où ==on déconnecte à l’instant même où on pose le pied sur le pont== », dit Clément. « ==Une vie en contact permanent avec la nature, l’océan, les côtes sauvages, les dauphins== ...» rajoute Marine.
+« Des vacances où ==on déconnecte== à l’instant même où on pose le pied sur le pont », dit Clément. « ==Une vie en contact permanent avec la nature, l’océan==, les côtes sauvages, les dauphins ...» rajoute Marine.
 
 **Question 15.** Selon Marine et Clément, que permettent des vacances en bateau ?
 
@@ -1828,7 +1828,7 @@ Do you think it is a little crazy to go sailing with children? Clément, Marine,
 
 **C.** *“On déconnecte”* signals **a break from everyday demands**, while the ocean, wild coasts, and dolphins describe contact with the marine environment.
 
-**D.** The family does travel together, so the first part sounds plausible. But neither parent describes a family reunion: Clément stresses switching off, and Marine stresses contact with the sea and wildlife. C captures both of their comments.
+**D.** *On déconnecte* suggests taking a break, and they do sail as a family. But Marine names contact with the sea and wildlife as the benefit, not spending time together as a family.
 
 </details>
 
@@ -1859,7 +1859,7 @@ Martine,
 
 C’est d’accord, nous pouvons faire une fête chez moi samedi prochain. Il y aura 15 personnes. C’est dommage, Ali ne peut pas venir, il est parti à la montagne.
 
-==Est-ce que tu peux acheter les boissons== ? Je m’occupe des desserts. Viens vers 19 heures, les autres arriveront à partir de 20 heures.
+Est-ce que tu peux ==acheter les boissons== ? Je m’occupe des desserts. Viens vers 19 heures, les autres arriveront à partir de 20 heures.
 
 Merci, à samedi.
 
@@ -1935,10 +1935,10 @@ Romuald
 
 Un salon automobile est un lieu de rêve, mais pas le salon de cette année.
 
-Voici mon classement des ==modèles les plus laids== :
+Voici mon classement des modèles les plus laids :
 
 1. La V210 : ==un aspirateur sur quatre roues==.
-2. La Tata Aria : pas chère, mais ==pas belle non plus==.
+2. La Tata Aria : pas chère, mais pas belle non plus.
 3. Le cabriolet Aurus : ==plus large que haut==.
 
 Vivement l’année prochaine !
@@ -2007,9 +2007,9 @@ I can’t wait for next year!
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir Jeunesse ». Comme tous les ans, ==son objectif a été de favoriser la rencontre entre les entreprises qui recrutent et les élèves==.
+La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir Jeunesse ». Comme tous les ans, son objectif a été de ==favoriser la rencontre entre les entreprises qui recrutent et les élèves==.
 
-Ces derniers ont pu se renseigner sur les différents secteurs d’activité et ==déposer leur candidature pour les postes qui les intéressent==. Des ateliers conseil étaient animés par des professionnels.
+Ces derniers ont pu se renseigner sur les différents secteurs d’activité et déposer leur candidature pour les postes qui les intéressent. Des ateliers conseil étaient animés par des professionnels.
 
 **Question 12.** Quel était le but de l’événement « Avenir Jeunesse » ?
 
@@ -2076,7 +2076,7 @@ The students were able to learn about different industries and apply for positio
 Aux habitants de la résidence
 Les Lilas
 
-Le gestionnaire de la résidence rappelle aux habitants que ==les travaux prévus dans le logement de Madame BERTRAND commenceront le 15 avril==.
+Le gestionnaire de la résidence rappelle aux habitants que ==les travaux prévus dans le logement de Madame BERTRAND== commenceront le 15 avril.
 
 Afin que les ouvriers de l’entreprise puissent travailler facilement, il vous est demandé de garer vos voitures sur l’aire de stationnement installée de l’autre côté de la rue pendant la durée des travaux. Vous ne devez en aucun cas laisser vos véhicules devant l’entrée de la résidence.
 
@@ -2117,7 +2117,7 @@ Thank you for your understanding.
 
 **B.** Everyone receives the letter, but *dans le logement de Madame Bertrand* limits the work to one apartment. No building-wide upgrade is announced.
 
-**C.** *Les travaux prévus dans le logement de Madame Bertrand* means **work is about to start inside one resident’s home**. The answer calls that work *la transformation d’un logement*. The parking instructions explain how to leave access for the workers.
+**C.** *Les travaux prévus dans le logement* means work is planned inside one flat. That points to **a change to the flat itself**. The letter doesn’t say what the builders will do, so we can’t tell how extensive the change will be.
 
 **D.** Ms Bertrand’s name identifies the apartment. There’s nothing about her moving out or anyone taking her place.
 
@@ -2150,7 +2150,7 @@ Thank you for your understanding.
 
 L’école Jean Monnet organise sa « Journée portes ouvertes » samedi prochain, de 9 h 00 à 16 h 00. Tous les parents d’élèves sont invités.
 
-==Ce sera l’occasion de rencontrer les professeurs et l’équipe administrative qui se tient prête à répondre à vos questions==.
+Ce sera l’occasion de ==rencontrer les professeurs== et l’équipe administrative qui se tient prête à répondre à vos questions.
 
 La direction de l’école J. Monnet
 
@@ -2183,7 +2183,7 @@ The management of J. Monnet School
 
 **Answer: A**
 
-**A.** Parents can *rencontrer les professeurs* and have their questions answered. **They can talk directly with the teachers**, the people the answer calls *le personnel enseignant*.
+**A.** *Rencontrer les professeurs* means meeting the teachers. At an open day, that’s an opportunity to **talk to the teaching staff**. The separate promise to answer questions comes from the administrative team.
 
 **B.** The school administration signs the invitation. A signature doesn’t mean the principal will give a presentation.
 
@@ -2224,7 +2224,7 @@ Message :
 
 Salut Louise !
 
-J’ai bien reçu ton mot, ==pas de problème==. ==On pourra vérifier ensemble le dossier de M. Lambera== avant ton rendez-vous avec le directeur. On en reparlera à midi à la cantine.
+J’ai bien reçu ton mot, ==pas de problème==. ==On pourra vérifier ensemble le dossier== de M. Lambera avant ton rendez-vous avec le directeur. On en reparlera à midi à la cantine.
 
 Cordialement,
 
@@ -2303,7 +2303,7 @@ René Duroc.
 
 ==Devenez reporter pour le mensuel de notre ville !==
 
-==Envoyez-nous votre article== sur les thèmes suivants : vie du quartier, sport, cuisine, poésie... ==S’il est sélectionné, il sera publié le mois prochain.== Notre contact : publications@nanterre.fr
+Envoyez-nous votre article sur les thèmes suivants : vie du quartier, sport, cuisine, poésie... S’il est sélectionné, il sera publié le mois prochain. Notre contact : publications@nanterre.fr
 
 **Question 8.** Qui a écrit cette proposition ?
 
@@ -2567,7 +2567,7 @@ Elsa
 
 Salut à tous,
 
-Caroline déménage dans deux semaines à Genève. Elle organise une fête pour son départ. ==Vous êtes d’accord pour lui offrir un bouquet de fleurs ?==
+Caroline déménage dans deux semaines à Genève. Elle organise une fête pour son départ. Vous êtes d’accord pour ==lui offrir un bouquet de fleurs== ?
 
 J’attends votre réponse,
 
@@ -2604,7 +2604,7 @@ Patrice
 
 **Answer: A**
 
-**A.** Patrice asks the group to *lui offrir un bouquet de fleurs*, give Caroline flowers. **The bouquet is the present they’d get for her.** The answer calls it *un cadeau* rather than naming the flowers.
+**A.** *Lui offrir un bouquet de fleurs* means giving Caroline flowers. **The bouquet would be a gift.** Buying one is the natural inference, though Patrice doesn’t say how they’d get it.
 
 **B.** A move might be a good time to offer practical help, but Patrice doesn’t ask anyone to pack boxes or help Caroline move.
 
@@ -2640,7 +2640,7 @@ Patrice
 
 Chers élèves,
 
-Attention ! À partir de la semaine prochaine, ==les cours d’anglais du mardi et du jeudi avec M. Rutherford ne commenceront plus à 10 h 30, mais à 12 h 30==.
+Attention ! À partir de la semaine prochaine, les cours d’anglais du mardi et du jeudi avec M. Rutherford ==ne commenceront plus à 10 h 30, mais à 12 h 30==.
 
 M. Rutherford vous attendra dans la même salle.
 
@@ -2710,7 +2710,7 @@ Mr Rutherford will be waiting for you in the same room.
 
 Vous êtes étudiant, vous cherchez un logement, et vous aimez aider les autres ?
 
-==Pourquoi ne pas vivre chez une personne âgée pendant vos études== ?
+Pourquoi ne pas ==vivre chez une personne âgée== pendant vos études ?
 
 Plus d’informations sur jeunes.gouv.fr.
 
@@ -2780,7 +2780,7 @@ Salut Justine,
 
 Est-ce que tu es libre samedi ?
 
-==J’organise une soirée pour mes 25 ans==.
+J’organise ==une soirée pour mes 25 ans==.
 
 Ce sera chez moi à partir de 20 h. Il y aura de la musique et on pourra danser !
 

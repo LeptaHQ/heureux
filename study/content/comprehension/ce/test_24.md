@@ -66,7 +66,7 @@ In Q20 Paul Bocuse tells us what makes a good meal. In Q30 a journalist tells us
 
 J’ai la naïveté de penser qu’un peu d’imagination n’est pas totalement absurde lorsqu’on écrit des romans. Or, à mon sens, l’imagination est le but de deux choses fondamentales : l’ennui, à qui on donne trop souvent un mauvais rôle, et l’observation, qui n’est pas seulement un terme médical.
 
-Il s’avère que ==le téléphone intelligent, ce charmant objet, si nécessaire, si vital, fait peu à peu disparaître ces deux activités de fainéants du cerveau humain que sont l’ennui et l’observation==. Pourquoi s’ennuyer quand on peut regarder des vidéos de chaton ou des notifications Facebook de la plus haute importance dans une salle d’attente ?
+Il s’avère que le téléphone intelligent, ce charmant objet, si nécessaire, si vital, fait peu à peu disparaître ces deux activités de fainéants du cerveau humain que sont l’ennui et l’observation. Pourquoi s’ennuyer quand on peut regarder des vidéos de chaton ou des notifications Facebook de la plus haute importance dans une salle d’attente ?
 
 En somme, grâce à ce téléphone intelligent, vous pouvez ==regarder en permanence le résultat de l’imagination brillante des autres (au détriment de la vôtre)==.
 
@@ -103,7 +103,7 @@ In short, thanks to that smartphone, you can constantly watch the fruits of othe
 
 **B.** The sarcasm does question the phone's supposed benefits, so this is a plausible broad description. **C is more precise about the target: constant use crowds out the boredom and observation that feed personal imagination.** The passage criticizes that habit rather than making a balanced assessment of the device.
 
-**C.** Even a few minutes in a waiting room go to watching videos instead of looking around or letting the mind wander. *En permanence* means “all the time.” The writer worries that **constant use leaves no room for the boredom and observation that feed imagination**.
+**C.** *En permanence* means “all the time.” Watching other people’s creations comes *au détriment de la vôtre*, at the expense of your own imagination. **It’s the harm of using the phone constantly that worries the writer.**
 
 **D.** The phrase *de la plus haute importance* makes ordinary Facebook alerts sound like urgent world news. It’s a joke about our priorities, not admiration for the technology.
 
@@ -135,7 +135,7 @@ In short, thanks to that smartphone, you can constantly watch the fruits of othe
 
 Inexorablement, la cravate perd de sa superbe. Un abandon progressif constaté par Serge Carreira, maître de conférences à Sciences Po Paris et spécialiste du luxe et de la mode : on l’impose de moins en moins de manière systématique à tout le monde au sein d’une entreprise.
 
-Toutefois, il existe des secteurs qui résistent à la tendance. Dans le monde de la finance, dans la haute administration, la cravate reste quelque chose de statutaire, estime Serge Carreira. C’est un symbole d’autorité et de ==respect vis-à-vis de ses interlocuteurs, de ses clients==…
+Toutefois, il existe des secteurs qui résistent à la tendance. Dans le monde de la finance, dans la haute administration, la cravate reste quelque chose de statutaire, estime Serge Carreira. C’est un symbole d’autorité et de ==respect vis-à-vis de ses interlocuteurs==, de ses clients…
 
 Un formalisme qui n’est pas toujours très bien compris par les principaux intéressés : Josselin travaille pour une banque d’entreprise, il n’est pas en contact avec les clients et pourtant il doit se plier à la règle.
 
@@ -204,7 +204,7 @@ The people most directly affected don’t always understand this formality: Joss
 
 Le Monde de l’éducation a atteint son ambition : devenir la référence nationale en matière d’enseignement. Un succès confirmé par une récente enquête qui nous crédite d’un taux de satisfaction exceptionnellement élevé.
 
-Mais nos abonnés sont souvent des établissements scolaires… où Le Monde de l’éducation est ==le magazine français le plus « photocopillé » : environ 40 000 exemplaires vendus pour plus d’un million cent mille lecteurs== ! ==Un écart ventes-lectorat devenu insupportable==.
+Mais nos abonnés sont souvent des établissements scolaires… où Le Monde de l’éducation est ==le magazine français le plus « photocopillé »== : environ 40 000 exemplaires vendus pour plus d’un million cent mille lecteurs ! ==Un écart ventes-lectorat devenu insupportable==.
 
 Depuis 1974, Le Monde de l’éducation a accompli de nombreuses transformations. Après trente-quatre ans au service de l’éducation, votre magazine va vivre sa mue la plus importante. De mensuel payant vendu en kiosques ou par abonnement, il va devenir un supplément gratuit proposé avec le quotidien Le Monde.
 
@@ -275,9 +275,9 @@ Le Monde de l’éducation has undergone many changes since 1974. After thirty-f
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-On connaît Cézanne surtout pour ses paysages, mais le Musée d’Orsay montre, pour la première fois, une partie méconnue de l’œuvre de l’artiste. On y croisera ainsi ==le visage de son épouse==, seul motif autant étudié par le peintre que la montagne Sainte-Victoire.
+On connaît Cézanne surtout pour ses paysages, mais le Musée d’Orsay montre, pour la première fois, une partie méconnue de l’œuvre de l’artiste. On y croisera ainsi ==le visage de son épouse, seul motif autant étudié par le peintre que la montagne Sainte-Victoire==.
 
-Au fil des versions, Hortense Fiquet devient l’objet d’une recherche plastique, de mise en scène et de ==géométrisation des formes==. Mais ==Cézanne peut aussi avoir le pinceau cruel==. Dès ses débuts, ==les figures de son père et de sa mère sont tourmentées==. ==Lui-même se représente à 27 ans, patibulaire, et le regard injecté de sang==.
+Au fil des versions, Hortense Fiquet devient l’objet d’une recherche plastique, de mise en scène et de géométrisation des formes. Mais Cézanne peut aussi avoir le pinceau cruel. Dès ses débuts, les figures de son père et de sa mère sont tourmentées. Lui-même se représente à 27 ans, patibulaire, et le regard injecté de sang.
 
 À la fin de sa vie, Cézanne choisit des anonymes du monde rural. Ses tableaux ne sont alors qu’une autre forme de paysage.
 
@@ -312,7 +312,7 @@ Towards the end of his life, Cézanne chooses unnamed people from the countrysid
 
 **A.** The people named or described are the subjects of the paintings. The text shows how Cézanne portrayed them, not how other artists of his time influenced his work.
 
-**B.** Cézanne is known *surtout pour ses paysages*, mainly for landscapes. Here the subjects are faces. He studies his wife’s face as closely as a mountain, experiments with geometric shapes and even paints himself with bloodshot eyes. **The exhibition brings out his distinctive way of painting portraits.**
+**B.** The exhibition shows *le visage de son épouse*, his wife’s face. It’s the only subject Cézanne studied as often as his famous mountain. **He explored a human face with the same intensity he brought to a landscape.** That’s what makes these portraits so distinctive.
 
 **C.** Landscapes are what visitors already know him for. Even at the end, when the writer calls the paintings “another kind of landscape,” the subjects are still people from the countryside.
 
@@ -349,9 +349,9 @@ Towards the end of his life, Cézanne chooses unnamed people from the countrysid
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’homme est de noir vêtu. Son crâne, nu, joue avec la lumière. Tout est dit, tout est là, dans ce jeu d’ombre et de clarté qui fait d’un bâtisseur un poète. Jean Nouvel façonne le mystère pour insuffler du vivant aux édifices au cœur de pierre et ==bâtit sans dénaturer.==
+L’homme est de noir vêtu. Son crâne, nu, joue avec la lumière. Tout est dit, tout est là, dans ce jeu d’ombre et de clarté qui fait d’un bâtisseur un poète. Jean Nouvel façonne le mystère pour insuffler du vivant aux édifices au cœur de pierre et bâtit sans dénaturer.
 
-Cet architecte éclairé n’érige rien, il convie cette émotion, suscite une apparition. Pour sa dernière création, l’œil découvre une ville-musée aux formes douces, un dôme qui semble né des mains d’une dentellière. ==Le dôme repose sur quatre piliers pour gagner en légèreté et s’allier au paysage, trait d’union avec les nuages.==
+Cet architecte éclairé n’érige rien, il convie cette émotion, suscite une apparition. Pour sa dernière création, l’œil découvre une ville-musée aux formes douces, un dôme qui semble né des mains d’une dentellière. Le dôme repose sur quatre piliers pour gagner en légèreté et ==s’allier au paysage==, trait d’union avec les nuages.
 
 **Question 35.** Quelle particularité de Jean Nouvel est évoquée dans cet article ?
 
@@ -418,9 +418,9 @@ This enlightened architect puts up no mere structures. He invites us to feel tha
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Sur la côte de la Tanzanie, la petite bourgade de Pangani s’organise autour de ==son fleuve éponyme dont l’eau est de plus en plus viciée==, même s’il participe à lui donner des allures d’éden. Le fleuve a pourtant été, depuis des décennies, la principale raison de vivre dans la région, ==fournissant eau fraîche et travail aux pêcheurs==.
+Sur la côte de la Tanzanie, la petite bourgade de Pangani s’organise autour de son fleuve éponyme dont ==l’eau est de plus en plus viciée==, même s’il participe à lui donner des allures d’éden. Le fleuve a pourtant été, depuis des décennies, la principale raison de vivre dans la région, ==fournissant eau fraîche et travail aux pêcheurs==.
 
-Dans son reportage, Federico Romano dévoile son ambivalence. Alors que Pangani est paradisiaque, calme et bordée de palmiers, il y a comme un ennemi invisible : ==les gens y boivent tous l’eau du fleuve, parce qu’ils n’ont tout simplement pas d’autre solution==, alors que celle-ci n’a plus rien à voir avec de l’eau douce.
+Dans son reportage, Federico Romano dévoile son ambivalence. Alors que Pangani est paradisiaque, calme et bordée de palmiers, il y a comme un ennemi invisible : les gens y boivent tous l’eau du fleuve, parce qu’ils n’ont tout simplement pas d’autre solution, alors que celle-ci n’a plus rien à voir avec de l’eau douce.
 
 **Question 34.** Qu’apprend-on sur le fleuve Pangani à la lecture de cet article ?
 
@@ -449,7 +449,7 @@ In his report, Federico Romano reveals these two sides of the river. Pangani may
 
 **Answer: A**
 
-**A.** The river provides livelihoods and has supplied fresh water for decades. Now people have no alternative but to drink its increasingly polluted water. **The community depends on the very thing that puts it at risk.** That’s the *ambivalence* Romano reveals.
+**A.** The river provides *eau fraîche et travail*, fresh water and jobs for fishers. But the water is *de plus en plus viciée*, increasingly polluted, and people still have to drink it. **The river that supports the community also puts its health at risk.**
 
 **B.** *De plus en plus viciée* describes a change in water quality. There’s no report that the water level is falling or that the river may disappear.
 
@@ -486,7 +486,7 @@ In his report, Federico Romano reveals these two sides of the river. Pangani may
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Cette année encore, les adeptes de la culture ne savent plus où donner de la tête et du porte-monnaie. ==En nombre sans cesse croissant== – notamment depuis que ==les collectivités territoriales (régions, départements…) ont compris le parti qu’elles pouvaient tirer de leur investissement en matière de communication== – ==les festivals de musique foisonnent== et les indicateurs sont au beau fixe, avec des rendez-vous emblématiques comme les Francofolies de La Rochelle et les Vieilles Charrues. L’année dernière, ils assuraient avoir battu des records de fréquentation.
+Cette année encore, les adeptes de la culture ne savent plus où donner de la tête et du porte-monnaie. ==En nombre sans cesse croissant – notamment depuis que les collectivités territoriales== (régions, départements…) ==ont compris le parti qu’elles pouvaient tirer de leur investissement== en matière de communication – les festivals de musique foisonnent et les indicateurs sont au beau fixe, avec des rendez-vous emblématiques comme les Francofolies de La Rochelle et les Vieilles Charrues. L’année dernière, ils assuraient avoir battu des records de fréquentation.
 D’après www.liberation.fr
 
 **Question 33.** Dans cet article, qu’apprend-on sur les festivals ?
@@ -551,7 +551,7 @@ Once again this year, culture lovers hardly know where to turn or what to spend 
 
 Dans le monde de la littérature jeunesse, Michèle Moreau est une référence. Les bénévoles de l’association Lire et faire lire l’ont écoutée raconter son parcours et son engagement au service de cette littérature, au cours d’un « atelier comptines ». Michèle Moreau a montré les constantes, l’universalité des comptines et histoires qu’elle a éditées.
 
-Elle a aussi défendu l’idée que la littérature jeunesse n’était pas « une sous-culture » : « ==L’idée qu’il existerait un répertoire réservé aux enfants m’est inconnue.== ==Si l’on n’est pas d’abord ému en tant qu’adulte, les enfants ne le seront pas non plus.== ==Un livre ou un livre-disque doit savoir parler autant aux enfants qu’aux adultes==, c’est pour cela que musiques, textes et illustrations sont particulièrement soignés. »
+Elle a aussi défendu l’idée que la littérature jeunesse n’était pas « une sous-culture » : « L’idée qu’il existerait un répertoire réservé aux enfants m’est inconnue. Si l’on n’est pas d’abord ému en tant qu’adulte, les enfants ne le seront pas non plus. ==Un livre ou un livre-disque doit savoir parler autant aux enfants qu’aux adultes==, c’est pour cela que musiques, textes et illustrations sont particulièrement soignés. »
 
 **Question 32.** Selon Michèle Moreau, à quoi reconnaît-on un bon livre jeunesse ?
 
@@ -689,11 +689,11 @@ Florence
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Paul Bocuse n’était pas le plus créatif ni le meilleur technicien de cette génération de chefs d’exception qui a vu éclore des cuisiniers de renommée internationale. Mais ==il avait une vision, du culot et un véritable talent de meneur.==
+Paul Bocuse n’était pas le plus créatif ni le meilleur technicien de cette génération de chefs d’exception qui a vu éclore des cuisiniers de renommée internationale. Mais il avait une vision, du culot et un véritable talent de meneur.
 
 Histoire de donner une stature plus imposante aux cuisiniers, il a lancé la mode de la fameuse veste blanche « grand chef », avec le nom brodé sur la poitrine et le port de la toque démesurée qui évoque la coiffe des pharaons.
 
-Dès ses débuts, ==sa personnalité et son sens de la formule ont fait mouche auprès de la presse, qui a publié de nombreux portraits flatteurs, faisant affluer les clients dans son restaurant==.
+Dès ses débuts, ==sa personnalité et son sens de la formule ont fait mouche auprès de la presse==, qui a publié de nombreux portraits flatteurs, ==faisant affluer les clients dans son restaurant==.
 
 **Question 30.** D’après ce journaliste, quelle a été la clé du succès de Paul Bocuse ?
 
@@ -730,7 +730,7 @@ From the very beginning, his personality and his way with words were a hit with 
 
 **C.** The journalist starts by denying that Bocuse was the most creative chef of his generation. No signature recipe is offered to explain the crowds.
 
-**D.** Bocuse had *du culot* and a gift for leading people. His personality and memorable turns of phrase won over journalists, whose profiles brought in diners. **His ability to make an impression on people** is what *charisme* captures.
+**D.** Bocuse’s personality and way with words *ont fait mouche*, made a strong impression on the press. The flattering articles then brought diners in droves. **His charisma won over the journalists, and their coverage brought him customers.**
 
 </details>
 
@@ -833,7 +833,7 @@ Their disappearance “will have catastrophic consequences both for the planet�
 
 L’huile de palme est l’huile la plus produite au monde. Un tiers de nos produits de consommation courante en contient. Or, on lui reproche beaucoup de choses. Elle serait responsable du cholestérol.
 
-Autre problème, environnemental cette fois : ==la culture du palmier à huile étant très rentable, les surfaces de plantation ne cessent d’augmenter==, souvent en lieu et place des forêts. Il existe pourtant d’autres huiles qui peuvent la remplacer, mais c’est une solution plus onéreuse pour les industriels du secteur agro-alimentaire.
+Autre problème, environnemental cette fois : ==la culture du palmier à huile étant très rentable==, les surfaces de plantation ne cessent d’augmenter, souvent en lieu et place des forêts. Il existe pourtant d’autres huiles qui peuvent la remplacer, mais c’est une solution plus onéreuse pour les industriels du secteur agro-alimentaire.
 
 **Question 28.** Pourquoi l’huile de palme est-elle produite massivement ?
 
@@ -899,7 +899,7 @@ Then there’s an environmental problem: growing oil palms is so profitable that
 
 Renaissance : un mot porteur de sens à de nombreux égards
 
-Historiquement, elle symbolise le passage vers une ère nouvelle, créatrice, effervescente. Un retour aux sources et des artistes humanistes nourris par l’idée de temps nouveaux faits d’espoir et de confiance en l’homme. Ces multiples lectures ont été ==source d’inspiration pour la nouvelle collection==. C’est aussi l’énergie nouvelle, un regain de vitalité.
+Historiquement, elle symbolise le passage vers une ère nouvelle, créatrice, effervescente. Un retour aux sources et des artistes humanistes nourris par l’idée de temps nouveaux faits d’espoir et de confiance en l’homme. Ces multiples lectures ont été source d’inspiration pour la nouvelle collection. C’est aussi l’énergie nouvelle, un regain de vitalité.
 
 Avec une ligne plus urbaine, ==hommes et femmes trouveront dans des coupes près du corps aux couleurs toniques des tenues à leurs mesures== pour affronter l’hiver avec sourire et imagination.
 
@@ -967,7 +967,7 @@ With a more urban look, this line offers men and women close-fitting cuts and li
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Une enquête réalisée auprès de professeurs révèle que ==le manuel scolaire numérique est préféré pour l’étude d’images, de photos, de cartes==… ==Au contraire, le papier est privilégié pour la réalisation d’exercices, l’étude de textes et les évaluations.== ==Les professeurs choisissent ainsi l’outil le mieux adapté à leurs besoins.==
+Une enquête réalisée auprès de professeurs révèle que ==le manuel scolaire numérique est préféré pour l’étude d’images==, de photos, de cartes… ==Au contraire, le papier est privilégié pour la réalisation d’exercices==, l’étude de textes et les évaluations. Les professeurs choisissent ainsi l’outil le mieux adapté à leurs besoins.
 
 Par ailleurs, les enseignants voient le manuel numérique comme un moyen de capter l’attention des élèves et d’améliorer la participation en classe.
 
@@ -998,7 +998,7 @@ Teachers also see digital textbooks as a way to capture pupils’ attention and 
 
 **Answer: A**
 
-**A.** The same teachers prefer screens for images and paper for exercises and tests. **What changes is the task, and they choose the format to suit it.** That’s the meaning of *selon le type d’activité*.
+**A.** For *l’étude d’images*, looking at pictures, teachers prefer a digital textbook. *Au contraire* introduces the switch to paper for *la réalisation d’exercices*, doing exercises. **They choose the format to suit the task.**
 
 **B.** They actively prefer digital materials for visual tasks and see a benefit for participation. A specific preference for paper in other tasks isn’t general reluctance to use technology.
 
@@ -1034,7 +1034,7 @@ Teachers also see digital textbooks as a way to capture pupils’ attention and 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Dans cette belle institution qu’est l’Éducation nationale, ==ce sont les profs qui font tourner la boutique==. Ce sont eux qui, chaque jour, nourrissent intellectuellement ceux qui feront la France de demain. ==Sans eux et leur amour du métier, l’école française se serait effondrée depuis belle lurette== et ferait encore moins bien que ses résultats actuels.
+Dans cette belle institution qu’est l’Éducation nationale, ==ce sont les profs qui font tourner la boutique==. Ce sont eux qui, chaque jour, nourrissent intellectuellement ceux qui feront la France de demain. Sans eux et leur amour du métier, l’école française se serait effondrée depuis belle lurette et ferait encore moins bien que ses résultats actuels.
 
 Notre journal veut donc leur dire merci en publiant quelques portraits et en vous demandant de nous signaler d’autres « héros de l’école ».
 
@@ -1103,7 +1103,7 @@ SEND US YOUR MESSAGES AND WE’LL PUBLISH THEM.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Fixer des limites strictes à la pêche, c’est l’action que va mener l’Australie== afin de protéger la vie aquatique.
+==Fixer des limites strictes à la pêche==, c’est l’action que va mener l’Australie afin de protéger la vie aquatique.
 
 « Il est temps que la planète franchisse une nouvelle étape dans la protection des océans », a déclaré le ministre australien de l’Environnement.
 
@@ -1182,7 +1182,7 @@ The Australian environmental protection foundation called the announcement “hi
 
 Il n’y a presque plus aujourd’hui de manuel scolaire qui paraisse sans avoir une double traduction, numérique et en ligne. C’est devenu le standard de la production au terme d’une mutation très rapide. Mais cependant, nous restons en proximité forte avec le manuel classique.
 
-De nouvelles applications qui seraient déconnectées du livre papier ==ne nous paraissent pas encore à ce stade conformes à notre mission, ni répondre aux attentes de la majorité des enseignants==. En outre, ==cela ne correspond pas à l’équipement de la très grande majorité des établissements==. Autrement dit, ==les conditions d’un changement d’ensemble ne sont pas réunies==.
+De nouvelles applications qui seraient déconnectées du livre papier ne nous paraissent pas encore à ce stade conformes à notre mission, ni répondre aux attentes de la majorité des enseignants. En outre, cela ne correspond pas à l’équipement de la très grande majorité des établissements. Autrement dit, ==les conditions d’un changement d’ensemble ne sont pas réunies==.
 
 M. Hure, éditeur de manuels scolaires
 
@@ -1219,7 +1219,7 @@ M. Hure, school textbook publisher
 
 **A.** Digital editions are now standard, but the publisher still works closely with *le manuel classique*. Adding a version is different from ending the print edition.
 
-**B.** Teachers’ expectations and the equipment in schools don’t yet match what a fully digital approach would require. *Pas encore* and *à ce stade* leave the door open. **More preparation is needed before the whole system can change.**
+**B.** *Les conditions d’un changement d’ensemble ne sont pas réunies* means the conditions for a complete switch aren’t in place. Standalone digital tools don’t yet match what teachers want or the equipment schools have. **More preparation is needed before schools can move away from paper textbooks.**
 
 **C.** *Ne… que* means “only”. That would make electronic materials compulsory and exclusive, just when the publisher is questioning apps that leave the printed book behind.
 
@@ -1253,9 +1253,9 @@ M. Hure, school textbook publisher
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Pendant un an==, la journaliste allemande Greta Taubert a décidé de quitter la société de consommation sans quitter son appartement berlinois. Pendant cette expérience, ==elle a bu, mangé, s’est habillée sans payer== : elle a échangé jupes et pantalons avec ses voisines, planté des légumes dans un jardin collectif. Pour ses vacances, elle est allée chez des amis en faisant de l’auto-stop.
+Pendant un an, la journaliste allemande Greta Taubert a décidé de quitter la société de consommation sans quitter son appartement berlinois. Pendant cette expérience, ==elle a bu, mangé, s’est habillée sans payer== : elle a échangé jupes et pantalons avec ses voisines, planté des légumes dans un jardin collectif. Pour ses vacances, elle est allée chez des amis en faisant de l’auto-stop.
 
-« ==Aujourd’hui, je suis contente de ne plus vivre aussi radicalement, c’était difficile==, mais je cherche à intégrer dans mon quotidien ce que j’ai appris », explique-t-elle.
+« Aujourd’hui, je suis contente de ne plus vivre aussi radicalement, ==c’était difficile==, mais je cherche à intégrer dans mon quotidien ce que j’ai appris », explique-t-elle.
 
 **Question 22.** Quel est le constat de Greta Taubert après son expérience ?
 
@@ -1323,9 +1323,9 @@ Paris, le 13 mars
 
 Madame, Monsieur,
 
-Ce courrier fait suite à mon achat d’un téléphone le 5 mars dernier. Après réflexion, ==je souhaiterais le rendre==, car j’ai finalement décidé d’acheter un appareil avec messagerie intégrée.
+Ce courrier fait suite à mon achat d’un téléphone le 5 mars dernier. Après réflexion, je souhaiterais le rendre, car j’ai finalement décidé d’acheter un appareil avec messagerie intégrée.
 
-Ainsi, ==je vous prie de bien vouloir me restituer la somme de 80 euros, correspondant à la somme versée== le 5 mars par chèque.
+Ainsi, je vous prie de bien vouloir ==me restituer la somme de 80 euros==, correspondant à la somme versée le 5 mars par chèque.
 
 Dans l’attente de votre réponse, je vous transmets, Madame, Monsieur, mes meilleures salutations.
 
@@ -1402,9 +1402,9 @@ André Cellier
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-À l’ère des réseaux sociaux, ==il n’y a pas une table où les convives ne dégainent leur smartphone pour « poster » immédiatement leur assiette==. ==Peu importe qu’elle refroidisse, que ce soit bon ou pas.== Sur la toile, la cuisine est devenue l’univers le plus plébiscité avec le voyage.
+À l’ère des réseaux sociaux, il n’y a pas une table où les convives ne dégainent ==leur smartphone pour « poster » immédiatement leur assiette==. ==Peu importe qu’elle refroidisse, que ce soit bon ou pas==. Sur la toile, la cuisine est devenue l’univers le plus plébiscité avec le voyage.
 
-Et même si la vue des mets est un avant-goût du plaisir, réduire la cuisine à une galerie de natures mortes, aussi belles soient-elles, n’est pas sans interroger. « Pour moi, la bonne cuisine, c’est quand on soulève le couvercle, que ça fume, que ça sent bon et qu’on peut se resservir », disait le grand cuisinier Paul Bocuse. ==Pour les réseaux sociaux, c’est un plat qui en met plein la vue et qu’on vous sert sur écran plat.==
+Et même si la vue des mets est un avant-goût du plaisir, réduire la cuisine à une galerie de natures mortes, aussi belles soient-elles, n’est pas sans interroger. « Pour moi, la bonne cuisine, c’est quand on soulève le couvercle, que ça fume, que ça sent bon et qu’on peut se resservir », disait le grand cuisinier Paul Bocuse. Pour les réseaux sociaux, c’est un plat qui en met plein la vue et qu’on vous sert sur écran plat.
 D’après lefigaro.fr
 
 **Question 20.** Qu’apprend-on dans cet article ?
@@ -1508,7 +1508,7 @@ Although Belgium and France both claim to have invented them, their origins have
 
 **C.** *Au restaurant* is a general setting. There isn’t a single restaurant name or address a reader could use.
 
-**D.** The burger boom does help explain why restaurants serve so many fries. **B is the intended answer because the article gives explicit cooking advice for achieving the desired texture.** But the broad question leaves some support for D too; popularity is not absent from the text.
+**D.** The rise of burgers helps explain why restaurants serve so many fries. That’s one reason for demand in restaurants, not a full account of why people like fries. The article is much more specific about how to cook them.
 
 </details>
 
@@ -1536,9 +1536,9 @@ Although Belgium and France both claim to have invented them, their origins have
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La question de l’orientation est fondamentale et se pose inévitablement au moment de commencer des études universitaires. Comment faire le bon choix ? Sur quelles bases ? ==Quel parcours sera le mieux adapté== à la personnalité scolaire et psychologique ? Aux capacités de l’étudiant ?
+La question de l’orientation est fondamentale et se pose inévitablement au moment de ==commencer des études universitaires. Comment faire le bon choix ?== Sur quelles bases ? Quel parcours sera le mieux adapté à la personnalité scolaire et psychologique ? Aux capacités de l’étudiant ?
 
-Un livre, édité par le magazine L’Étudiant, ==propose une démarche progressive qui aide à définir un projet en fonction des goûts et d’un objectif professionnel==.
+Un livre, édité par le magazine L’Étudiant, ==propose une démarche progressive== qui aide à définir un projet en fonction des goûts et d’un objectif professionnel.
 
 **Question 18.** Que peut-on trouver dans ce livre ?
 
@@ -1603,7 +1603,7 @@ A book published by the magazine L’Étudiant offers a step-by-step approach to
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Dans les quartiers populaires de Kinshasa, ==il crée des tableaux en relief à partir des déchets trouvés dans la ville==.
+Dans les quartiers populaires de Kinshasa, ==il crée des tableaux en relief à partir des déchets== trouvés dans la ville.
 
 Certains le prennent pour un fou, d’autres pour un génie. Yeux perçants, mains agiles, jambes déformées par la polio, Emmanuel Botalatala est appelé le « ministre des poubelles ». Ce poste n’est pas officiel, c’est son nom d’artiste.
 
@@ -1674,9 +1674,9 @@ The documentary about him shows the role an artist and his vision can play in a 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Inauguré en décembre 2012 dans le nord de la France, le musée du Louvre-Lens célèbre ses 5 ans avec une programmation spéciale. L’ambition initiale était d’==attirer un public différent== de celui du célèbre musée du Louvre à Paris.
+Inauguré en décembre 2012 dans le nord de la France, le musée du Louvre-Lens célèbre ses 5 ans avec une programmation spéciale. L’ambition initiale était d’attirer un public différent de celui du célèbre musée du Louvre à Paris.
 
-==L’objectif est atteint : 65 % des visiteurs sont originaires de la région du Nord==, 18 % sont ouvriers ou employés et plus de la moitié d’entre eux déclarent aller rarement au musée. À l’occasion de cet anniversaire, une quarantaine de nouveaux chefs-d’œuvre du Louvre-Paris y seront exposés.
+L’objectif est atteint : ==65 % des visiteurs sont originaires de la région du Nord==, 18 % sont ouvriers ou employés et plus de la moitié d’entre eux déclarent aller rarement au musée. À l’occasion de cet anniversaire, une quarantaine de nouveaux chefs-d’œuvre du Louvre-Paris y seront exposés.
 
 **Question 16.** Qu’apprend-on sur le Louvre-Lens ?
 
@@ -1707,7 +1707,7 @@ It has achieved its goal: 65% of visitors come from the surrounding region in no
 
 **A.** *Aller rarement au musée* describes the usual habits of people who did come. Even a very busy museum could attract people who seldom visit museums elsewhere.
 
-**B.** The writer says *l’objectif est atteint*, then gives evidence: 65% of visitors come from the region. **Nearly two out of three are local, so the museum has won over a local audience.**
+**B.** *Originaires de la région du Nord* means the visitors come from the surrounding region. They account for 65% of admissions, nearly two out of three. **The museum has succeeded in attracting a local audience.**
 
 **C.** *Originaires de la région* describes where the visitors come from. The article doesn’t say the displays teach the history of northern France.
 
@@ -1877,9 +1877,9 @@ P.S. My phone is broken!
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Clément et Pierre vont participer au tour automobile 4L Trophy au Maroc. Ils vont apporter 40 kg de matériel et 10 kg de nourriture à une école.
+Clément et Pierre vont ==participer au tour automobile 4L Trophy== au Maroc. Ils vont apporter 40 kg de matériel et 10 kg de nourriture à une école.
 
-==Les deux amis recherchent des solutions pour payer leur voyage.== Vous voulez les aider ?
+Les deux amis ==recherchent des solutions pour payer leur voyage==. Vous voulez les aider ?
 c&p@4Ltrophy.fr
 
 **Question 13.** De quoi ont besoin Clément et Pierre ?
@@ -2088,7 +2088,7 @@ Come and visit our shop for:
 
 Vous mangez italien, dansez le flamenco ou apprenez le suédois ?
 
-==Partagez vos prises de vue (portraits, paysages, etc.)== qui montrent que l’Europe fait partie de votre vie. Participez au concours « Europe en images ».
+==Partagez vos prises de vue== (portraits, paysages, etc.) qui montrent que l’Europe fait partie de votre vie. Participez au concours « Europe en images ».
 
 À GAGNER : un séjour à Bruxelles ou un atelier cuisine.
 
@@ -2158,7 +2158,7 @@ Prizes: a stay in Brussels or a cooking workshop.
 
 ==La France est le pays d’Europe où il y a le plus d’animaux par habitant==.
 
-Chien, chat, poisson, cheval ou même serpent, les Français adorent s’occuper d’eux, les nourrir, les sortir et vivre à leurs côtés.
+Chien, chat, poisson, cheval ou même serpent, les Français adorent s’occuper d’eux, les nourrir, les sortir et ==vivre à leurs côtés==.
 
 **Question 9.** Qu’apprend-on sur les Français et les animaux ?
 
@@ -2191,7 +2191,7 @@ Dogs, cats, fish, horses or even snakes: French people love looking after them, 
 
 **B.** *Les nourrir* means actually feeding the animals. The article describes a much more direct relationship than watching a programme.
 
-**C.** France has a high number of animals *par habitant*, and the writer describes sharing daily life with them. **The picture is of widespread pet ownership.**
+**C.** France has the most animals *par habitant* in Europe, and the French are described as living alongside them. That suggests **many people in France have pets**, though the average doesn’t tell us how many people actually own one.
 
 **D.** A snake could be found at a zoo, but *vivre à leurs côtés* describes living alongside the animals, not an occasional visit.
 
@@ -2220,7 +2220,7 @@ Dogs, cats, fish, horses or even snakes: French people love looking after them, 
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Vous venez d’arriver à Lyon pour suivre des cours à l’université, mais vous ne connaissez pas la ville ? Profitez des conseils de Clémence, lyonnaise, qui vous donne ==ses adresses pour dîner ou faire la fête le soir==.
+Vous venez d’arriver à Lyon pour suivre des cours à l’université, mais vous ne connaissez pas la ville ? Profitez des conseils de Clémence, lyonnaise, qui vous donne ses adresses pour dîner ou ==faire la fête== le soir.
 
 Lesconseilsdeclemence-lyon.fr
 
@@ -2287,7 +2287,7 @@ Lesconseilsdeclemence-lyon.fr
 
 ÉCOLE FERRANDI
 
-==Les parents peuvent venir chercher leurs enfants après les cours du matin et du soir== sauf si les enfants mangent à l’école ou s’ils font des activités après la classe.
+Les parents peuvent venir chercher leurs enfants après les cours du matin et du soir sauf si les enfants mangent à l’école ou s’ils font des activités après la classe.
 
 ==Tous les enfants doivent avoir quitté l’école à 18 h==.
 
@@ -2328,7 +2328,7 @@ Principal
 
 **A.** The children are already attending classes. There are no steps for registering them at the school.
 
-**B.** Parents can collect children *après les cours*, after classes. *Sauf si* makes exceptions for lunch and after-school activities. Even then, everyone must have left by 6 p.m. **The principal is explaining when children can leave school and the latest they may stay.**
+**B.** *Tous les enfants doivent avoir quitté l’école à 18 h* means every child must have left school by 6 p.m. That deadline applies even to those who stay for activities. **The notice tells parents when children can leave and how late they can stay.**
 
 **C.** Eating at school is an exception to the usual pick-up arrangement. The principal doesn’t tell families what will be served or how to order lunch.
 
@@ -2361,7 +2361,7 @@ Principal
 
 Le restaurant « L’Esquinade » a réussi son pari : introduire l’atmosphère espagnole dans ses plats.
 
-Si vous voulez ==goûter à l’Espagne contemporaine== pour votre pause déjeuner, cet endroit est pour vous ! ==Tapas, cœurs de canard, jambon serrano et foie gras s’y rencontrent== dans une ambiance chaleureuse, nous faisant voyager ==entre le sud-ouest de la France et l’Espagne==.
+Si vous voulez goûter à l’Espagne contemporaine pour votre pause déjeuner, cet endroit est pour vous ! ==Tapas, cœurs de canard, jambon serrano et foie gras s’y rencontrent== dans une ambiance chaleureuse, nous faisant voyager ==entre le sud-ouest de la France et l’Espagne==.
 
 **Question 6.** Que propose ce restaurant ?
 
@@ -2492,7 +2492,7 @@ Camille,
 
 Je ne peux pas te retrouver au concert ce soir, désolé. Mes enfants sont malades et je dois rester avec eux.
 
-==Viens déjeuner à la maison dimanche.== Je pars bientôt en voyage. J’aimerais te voir avant mon départ.
+==Viens déjeuner à la maison== dimanche. Je pars bientôt en voyage. J’aimerais te voir avant mon départ.
 
 Bises,
 Driss
@@ -2632,8 +2632,8 @@ Pierre
 <details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-Apprenez une langue étrangère ==sans aller en classe== !
-L’école Lingua Mobile vous offre plusieurs solutions modernes : vous pouvez ==suivre vos cours par internet==, ==depuis chez vous ou de votre bureau==.
+Apprenez une langue étrangère sans aller en classe !
+L’école Lingua Mobile vous offre plusieurs solutions modernes : vous pouvez ==suivre vos cours par internet==, depuis chez vous ou de votre bureau.
 
 **Question 2.** Quelle est la spécialité de Lingua Mobile ?
 

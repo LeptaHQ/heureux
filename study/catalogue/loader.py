@@ -3704,11 +3704,14 @@ def _parse_comprehension_source(
         else:
             passage_fr, prompt_fr = _reading_passage(french, number)
             passage_en, prompt_en = _reading_passage(english, number)
-            layout = re.search(r'<details lang="fr"[^>]* data-layout="([^"]*)"', disclosures)
+            layout = re.search(r'<details lang="fr"[^>]* data-layout="([^"]*)"[^>]*>', disclosures)
             if not layout or layout[1] not in {"article", "book", "letter", "message", "notice", "poster", "ticket", "menu"}:
                 raise ValueError(f"{path.name} Q{number} needs a reading layout")
             parts = passage_fr.split("==")
-            if len(parts) < 3 or len(parts) % 2 == 0 or not all(part.strip() for part in parts[1::2]):
+            if ' data-evidence="unsupported"' in layout[0]:
+                if len(parts) != 1:
+                    raise ValueError(f"{path.name} Q{number} cannot mark evidence for an unsupported answer")
+            elif len(parts) < 3 or len(parts) % 2 == 0 or not all(part.strip() for part in parts[1::2]):
                 raise ValueError(f"{path.name} Q{number} needs paired, nonempty evidence markers")
             notebook["layout"] = layout[1]
             notebook["evidence"] = [[part, i % 2 == 1] for i, part in enumerate(parts) if part]

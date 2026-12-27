@@ -66,7 +66,7 @@ In Q30 and Q34, write down what people used to believe. Now look at what the lis
 
 De plus en plus d’agriculteurs sont la cible d’accusations sévères de la part de leur voisinage ou d’organisations de défense des animaux. La plupart reconnaissent que la critique est légitime et que leurs modes d’exploitation sont perfectibles.
 
-==Mais ils sont mis en cause de manière massive et généralisée, ce qui revient à contester en bloc leurs façons de travailler, leur utilité sociale et leur existence==.
+Mais ils sont mis en cause de manière massive et généralisée, ce qui revient à ==contester en bloc leurs façons de travailler, leur utilité sociale et leur existence==.
 
 Les jeunes comme les vieux, les prospères comme les plus fragiles, ceux qui ont choisi l’agriculture biologique comme ceux qui sont restés en conventionnel : ==tous disent souffrir, à des degrés divers, de ce discrédit== qui s’ajoute à leurs difficultés habituelles, financières notamment.
 
@@ -137,7 +137,7 @@ Young and old, the well-off and the more vulnerable, those who have chosen organ
 
 Le trois-mâts d’exploration La Boudeuse va reprendre le large pour une nouvelle mission à caractère scientifique.
 
-==Le voilier va mettre le cap en septembre prochain sur l’Amérique du Sud et ses grands fleuves==. Il se consacrera « aux ==études scientifiques et humaines concernant la biosphère==, le réchauffement climatique et le développement durable », selon la « lettre de mission » adressée à son commandant, signée du ministre d’État aux Transports et à l’Écologie.
+Le voilier va mettre le cap en septembre prochain sur ==l’Amérique du Sud et ses grands fleuves==. Il se consacrera « aux ==études scientifiques et humaines concernant la biosphère==, le réchauffement climatique et le développement durable », selon la « lettre de mission » adressée à son commandant, signée du ministre d’État aux Transports et à l’Écologie.
 
 Cette « lettre de mission » de la République assigne à l’équipage un audacieux programme concernant la protection de l’environnement.
 
@@ -206,11 +206,11 @@ This “mission letter” from the French Republic gives the crew an ambitious p
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand, est l’un des actes fondateurs de la dynastie capétienne et l’un des épisodes les plus célèbres du ==« roman national » français==.
+La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand, est l’un des actes fondateurs de la dynastie capétienne et l’un des épisodes les plus célèbres du « roman national » français.
 
 Du XIIIe siècle à nos jours, elle a été à l’origine de multiples légendes que le spécialiste du monde médiéval, Dominique Barthélemy, confronte à la réalité des faits.
 
-À l’issue d’une enquête approfondie, il décrit ==un affrontement plus modeste et moins épique== que celui ==construit et enrichi au gré des nécessités politiques==. Ainsi, il nous invite à poursuivre la réflexion sur ==l’idée que les Français se font d’eux-mêmes==.
+À l’issue d’une enquête approfondie, il décrit un affrontement plus modeste et moins épique que celui construit et enrichi au gré des nécessités politiques. Ainsi, ==il nous invite à poursuivre la réflexion sur l’idée que les Français se font d’eux-mêmes==.
 
 **Question 37.** Selon l’article, que fait Dominique Barthélemy ?
 
@@ -245,7 +245,7 @@ After a thorough investigation, he describes a smaller and less heroic clash tha
 
 **B.** The battle did inspire legends, but there are many, stretching to the present. The inquiry asks how and why later accounts grew grander, not simply where one medieval tale began.
 
-**C.** As political needs changed, people embellished the story. The final line connects that process to *l’idée que les Français se font d’eux-mêmes*. **He explores how the stories a nation tells shape its sense of identity.**
+**C.** *L’idée que les Français se font d’eux-mêmes* means “how French people see themselves.” By comparing the real battle with the heroic story told about it, Barthélemy asks **how that story helped shape French people’s sense of who they are**. That’s *la construction identitaire*.
 
 **D.** His account is *plus modeste et moins épique*. Removing some of the heroic grandeur challenges the myth rather than making it stronger.
 
@@ -276,9 +276,9 @@ After a thorough investigation, he describes a smaller and less heroic clash tha
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Sexistes, les jeux vidéo ? Peut-être que oui, peut-être que non. En tout cas, à parcourir les allées de la Paris Games Week, l’œil avisé aura lui-même ==bien du mal à trouver un personnage principal féminin de jeu vidéo==.
+Sexistes, les jeux vidéo ? Peut-être que oui, peut-être que non. En tout cas, à parcourir les allées de la Paris Games Week, l’œil avisé aura lui-même ==bien du mal à trouver un personnage principal féminin== de jeu vidéo.
 
-==Il y a bien la célébrissime Lara Croft== du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus presque sur mesure pour plaire à un certain nombre de joueurs masculins. Pour le reste, circulez, ==il n’y a presque rien d’autre à voir==, si l’on balaye d’un coup de manette de jeu, au mieux, les princesses à sauver, au pire les call-girls de mafioso.
+Il y a bien la célébrissime Lara Croft du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus presque sur mesure pour plaire à un certain nombre de joueurs masculins. Pour le reste, circulez, il n’y a presque rien d’autre à voir, si l’on balaye d’un coup de manette de jeu, au mieux, les princesses à sauver, au pire les call-girls de mafioso.
 
 Pourtant, l’industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.
 
@@ -347,9 +347,9 @@ Yet in recent years the video game industry has become aware of the potential ma
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Il faut se rendre à l’évidence : le « jour » n’est plus l’unité de temps d’un journal. ==Un quotidien papier ne peut pas rivaliser avec la vitesse== à laquelle les sites web, les blogs, les réseaux sociaux, les journaux en ligne, les radios et télés, les « news » des grands serveurs diffusent les nouvelles du jour.
+Il faut se rendre à l’évidence : le « jour » n’est plus l’unité de temps d’un journal. Un quotidien papier ne peut pas rivaliser avec la vitesse à laquelle les sites web, les blogs, les réseaux sociaux, les journaux en ligne, les radios et télés, les « news » des grands serveurs diffusent les nouvelles du jour.
 
-Aussi, ==au moment où il est en kiosques==, se condamne-t-il à apparaître comme ==« le journal de la veille »== — perdant progressivement ses lecteurs qui, bombardés de scoops tous azimuts, sont ==déçus de n’y trouver que ce qu’ils savent déjà==.
+Aussi, ==au moment où il est en kiosques, se condamne-t-il à apparaître comme « le journal de la veille »== — perdant progressivement ses lecteurs qui, bombardés de scoops tous azimuts, sont déçus de n’y trouver que ce qu’ils savent déjà.
 
 **Question 35.** Quelle est la position de l’auteur de l’article ?
 
@@ -384,7 +384,7 @@ So by the time it reaches the newsstands, it’s doomed to look like “yesterda
 
 **C.** A well-written, accurate story can still be old news. The author never judges the reporting or writing to be mediocre.
 
-**D.** A daily reaching the newsstand can already be *le journal de la veille*, yesterday’s paper. Why pay to read *ce qu’ils savent déjà*, what readers already know? **The author doubts the value of print for fresh news.** The choice is broader than the example: radio and TV are among print’s faster rivals.
+**D.** *Le journal de la veille* means “yesterday’s paper.” By the time a printed daily reaches the newsstand, readers may already know its news. **The writer questions the value of print for breaking news.** The answer says “traditional media,” but the writer actually lists radio and TV among the faster alternatives.
 
 </details>
 
@@ -416,7 +416,7 @@ So by the time it reaches the newsstands, it’s doomed to look like “yesterda
 
 De plus en plus de scientifiques s’intéressent au fonctionnement du cerveau des tout-petits. En effet, comprendre le développement normal du cerveau permettra d’aider les bébés touchés par des troubles. Au-delà, ==l’ambition est de découvrir les racines de l’intelligence humaine== : pourquoi l’homme, à la différence des autres espèces animales, peut parler, compter et même envoyer des fusées dans l’espace.
 
-Pendant longtemps, ==ces capacités uniques ont été attribuées à la taille de notre encéphale==. ==Une idée finalement battue en brèche== : le cerveau du bébé est bien moins gros que le nôtre ou que celui de nombreux animaux. Et pourtant, les tout-petits apprennent beaucoup de choses, bien plus vite et bien plus facilement que n’importe quel animal ou même que les adultes.
+Pendant longtemps, ces capacités uniques ont été attribuées à la taille de notre encéphale. Une idée finalement battue en brèche : le cerveau du bébé est bien moins gros que le nôtre ou que celui de nombreux animaux. Et pourtant, les tout-petits apprennent beaucoup de choses, bien plus vite et bien plus facilement que n’importe quel animal ou même que les adultes.
 
 **Question 34.** Qu’apprend-on sur le cerveau humain ?
 
@@ -451,7 +451,7 @@ For a long time, these unique abilities were attributed to the size of our brain
 
 **C.** The passage reports rapid learning in young children, not a measured slowdown in brain development over the first months.
 
-**D.** The scientists’ *ambition* is still to discover what underlies human intelligence, and the old size argument has failed to settle it. **Important questions about how the brain works remain open.**
+**D.** *L’ambition est de découvrir* means the researchers’ goal is to find out what makes human intelligence possible. They’re still looking because brain size alone can’t explain how quickly babies learn. **An important part of how the brain works remains a mystery.**
 
 </details>
 
@@ -484,7 +484,7 @@ For a long time, these unique abilities were attributed to the size of our brain
 
 Peu répandu, le programme Erasmus+ pour les enseignants bénéficie depuis quelques années d’un grand appel d’air. La demande progresse, et l’offre de mobilité aussi. Le système éducatif finlandais et les formations en anglais attirent beaucoup.
 
-Si ==le programme Erasmus+ pour les enseignants== semble très apprécié de ceux qui y participent, ==il souffre néanmoins d’un vrai déficit de notoriété==. ==On le découvre souvent par hasard ou à la faveur d’une rencontre==.
+Si le programme Erasmus+ ==pour les enseignants== semble très apprécié de ceux qui y participent, ==il souffre néanmoins d’un vrai déficit de notoriété==. On le découvre souvent par hasard ou à la faveur d’une rencontre.
 
 Franck Le Cars, délégué académique, confirme que le bouche-à-oreille entre enseignants est le meilleur moyen de développer le dispositif. Il souligne également que ces mobilités à l’étranger restent complexes à mettre en œuvre car très chronophages.
 
@@ -559,7 +559,7 @@ Le numérique bouleverse profondément l’enseignement, mais, d’après le phi
 
 Ainsi, les élèves sont de plus en plus en contact avec des sources hétéroclites et cela constitue un changement majeur en termes pédagogiques.
 
-==L’enseignant est alors celui qui va expliquer qu’il existe plusieurs versions d’une même chose et que savoir, c’est se confronter à l’incertitude et non réciter bêtement des connaissances==.
+L’enseignant est alors celui qui va ==expliquer qu’il existe plusieurs versions d’une même chose et que savoir, c’est se confronter à l’incertitude et non réciter bêtement des connaissances==.
 
 **Question 32.** Selon Marcel Gauchet, quel va être le rôle de l’enseignant auprès des élèves ?
 
@@ -626,7 +626,7 @@ The teacher’s role then is to explain that there are several versions of the s
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Quarante terrains de football. C’est la superficie que les forêts perdent chaque minute à travers le monde. ==La destruction de la forêt tropicale provoque chaque année plus de rejet dans l’atmosphère que l’ensemble du secteur des transports==.
+Quarante terrains de football. C’est la superficie que les forêts perdent chaque minute à travers le monde. La destruction de la forêt tropicale ==provoque chaque année plus de rejet dans l’atmosphère== que l’ensemble du secteur des transports.
 
 L’imaginaire collectif rendrait volontiers le commerce du bois principal responsable de la déforestation, alors qu’il n’en est rien. L’acteur majeur de ce phénomène est l’agriculture, responsable à 80 % des déboisements dans les zones tropicales. Le marché illégal du bois a aussi sa part de responsabilité. Il est un facteur déclenchant, et s’alimente des autres activités.
 
@@ -771,7 +771,7 @@ Dans les villes françaises, les arbres ont poussé tout l’hiver ! Insatiables
 
 Depuis des années, l’Organisation Mondiale de la Santé recommande un verdissement maximum des villes, insistant sur l’action de la nature quant à la réduction potentielle de l’exposition à la pollution de l’air, au bruit et à la chaleur excessive.
 
-Mais sur le terrain, la mise en œuvre de tels programmes ne coule pas de source. ==Le temps des politiques n’est pas le temps de l’arbre==. ==Pour qu’il rende pleinement les services qu’on attend de lui, il lui faut des dizaines d’années==, un accès à l’eau, de l’espace, des congénères, un environnement écologique…
+Mais sur le terrain, la mise en œuvre de tels programmes ne coule pas de source. ==Le temps des politiques n’est pas le temps de l’arbre==. Pour qu’il rende pleinement les services qu’on attend de lui, il lui faut des dizaines d’années, un accès à l’eau, de l’espace, des congénères, un environnement écologique…
 
 **Question 29.** Que pense ce journaliste de l’arborisation des villes ?
 
@@ -906,7 +906,7 @@ Claude Bourguignon, an agricultural engineer, has campaigned for more than twent
 
 ==Paris veut réduire de 30 % l’exposition aux ondes des antennes-relais== pour devenir la métropole la plus protectrice d’Europe.
 
-==Maîtriser l’exposition des Parisiens aux ondes==, tout en continuant à faire de Paris une capitale numérique, c’est le double objectif de la nouvelle charte de téléphonie mobile que la maire soumettra fin mars au Conseil de Paris.
+Maîtriser l’exposition des Parisiens aux ondes, tout en continuant à faire de Paris une capitale numérique, c’est le double objectif de la nouvelle charte de téléphonie mobile que la maire soumettra fin mars au Conseil de Paris.
 
 Il s’agit de trouver un équilibre entre ==préoccupations de santé publique== et bonne qualité du service de téléphonie mobile.
 
@@ -976,9 +976,9 @@ It’s a matter of striking a balance between public health concerns and good mo
 
 C’est un fait majeur dans l’histoire du français : la France est devenue minoritaire en nombre de locuteurs dans le monde francophone. Ce qui vaut mieux que de faire partie des 2 000 langues qui, par les hasards de l’histoire et des rapports de force, risquent d’avoir disparu d’ici à la fin du siècle.
 
-En revanche, nous allons devoir abandonner certaines de nos postures traditionnelles. Et ce pour une raison simple : ==le français ne dépend pas seulement d’une élite intellectuelle, écrivains, enseignants ou académiciens, mais surtout de ses locuteurs==.
+En revanche, nous allons devoir abandonner certaines de nos postures traditionnelles. Et ce pour une raison simple : ==le français ne dépend pas seulement d’une élite intellectuelle==, écrivains, enseignants ou académiciens, ==mais surtout de ses locuteurs==.
 
-Aussi la langue va-t-elle nécessairement s’ouvrir davantage. Il semble acquis en tout cas que ==l’origine de la norme va se déplacer des rives de la Seine au vaste monde==, sachant qu’il s’agit là d’un enrichissement et non d’une perte.
+Aussi la langue va-t-elle nécessairement s’ouvrir davantage. Il semble acquis en tout cas que l’origine de la norme va se déplacer des rives de la Seine au vaste monde, sachant qu’il s’agit là d’un enrichissement et non d’une perte.
 
 **Question 26.** Comment l’auteur voit-il l’évolution du français ?
 
@@ -1047,7 +1047,7 @@ So the language will inevitably become more open. At any rate, it seems clear th
 
 Programme d’exception
 
-« C’est un endroit calme comme un village. La mairie n’est qu’à 200 mètres et, autour, tous les commerces et services dont on peut rêver sont accessibles, sans avoir besoin d’emprunter sa voiture. ==Inutile d’aller bien loin pour une promenade puisque le parc Étienne est à proximité de la résidence==. Qui croirait que nous sommes à quelques minutes seulement de Paris ? »
+« C’est un endroit calme comme un village. La mairie n’est qu’à 200 mètres et, autour, tous les commerces et services dont on peut rêver sont accessibles, sans avoir besoin d’emprunter sa voiture. Inutile d’aller bien loin pour une promenade puisque ==le parc Étienne est à proximité de la résidence==. Qui croirait que nous sommes à quelques minutes seulement de Paris ? »
 
 C’est ainsi que l’architecte décrit le lieu où il va construire deux bâtiments modernes cette année.
 
@@ -1118,7 +1118,7 @@ Plus de trente monnaies locales circulent en France, la plupart sont créées et
 
 Ces nouveaux moyens de paiement complémentaires de l’euro se veulent aussi des outils de réappropriation de l’économie locale par les habitants.
 
-Si leurs effets sur l’environnement sont moins mesurables que les impacts économiques et sociaux, ==les monnaies locales restent des outils intéressants pour encourager l’adoption de comportements plus écologiques==. ==Elles orientent ainsi le consommateur vers des acteurs économiques plus respectueux de la planète==.
+Si leurs effets sur l’environnement sont moins mesurables que les impacts économiques et sociaux, les monnaies locales restent des outils intéressants pour ==encourager l’adoption de comportements plus écologiques==. Elles orientent ainsi le consommateur vers des acteurs économiques plus respectueux de la planète.
 
 **Question 24.** Selon cet article, quel intérêt présentent les monnaies locales ?
 
@@ -1186,7 +1186,7 @@ Although their environmental effects are harder to measure than their economic a
 
 Il change le clavier de ses deux ordinateurs tous les six mois. Les touches cèdent sous ses mains qui, telles des araignées possédées, tissent roman après roman.
 
-==En vingt ans, il a écrit près de mille cent titres==. ==C’est un touche-à-tout== : ==il pond aussi bien de la littérature pour herboristes que de la pharmacopée policière==.
+En vingt ans, ==il a écrit près de mille cent titres==. ==C’est un touche-à-tout== : il pond aussi bien de la littérature pour herboristes que de la pharmacopée policière.
 
 Cet ancien chirurgien a abandonné le festin sanglant des blocs opératoires pour les joies de la graphomanie.
 
@@ -1259,7 +1259,7 @@ This former surgeon gave up the bloody feast of the operating theatre for the jo
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : coiffés d’un casque spécial, ==les participants doivent se remémorer une histoire personnelle== durant trente à soixante secondes.
+En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : coiffés d’un casque spécial, les participants ==doivent se remémorer une histoire personnelle== durant trente à soixante secondes.
 
 Des données ressortent alors sous forme d’algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur.
 
@@ -1332,7 +1332,7 @@ Ralentissement du traitement de l’information, ==baisse de l’attention et de
 
 Avec l’âge, le vieillissement du cerveau semble inévitable. Pourtant, ==notre santé cognitive dépend aussi de notre mode de vie==.
 
-Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement ==en sollicitant nos fonctions mentales par un apprentissage permanent==. Pour cela, il est essentiel de garder une vie sociale riche d’interactions avec les autres et également de cultiver des activités associatives ou sportives par exemple.
+Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement en sollicitant nos fonctions mentales par un apprentissage permanent. Pour cela, il est essentiel de garder une vie sociale riche d’interactions avec les autres et également de cultiver des activités associatives ou sportives par exemple.
 
 **Question 21.** Quel est l’objectif des conseils donnés dans cet article ?
 
@@ -1400,7 +1400,7 @@ That’s why it’s vital after sixty to stay active, physically by exercising r
 
 En Provence et sur la Côte d’Azur, les campagnes sont jalonnées d’oliviers, d’orangers et autres pruniers dont les fruits ne sont jamais ramassés. À Grasse, l’association d’insertion Renouer a eu l’excellente idée de valoriser ces denrées pour s’auto-financer.
 
-Depuis 2012, ==la structure intervient dans les vergers de particuliers via des cueillettes dites solidaires==. « Nous répertorions des parcelles laissées en friche et ==nous proposons aux propriétaires de ramasser les fruits à leur place== », précise Sophie Allain, bénévole qui coordonne l’opération.
+Depuis 2012, la structure intervient ==dans les vergers de particuliers via des cueillettes== dites solidaires. « Nous répertorions des parcelles laissées en friche et nous proposons aux propriétaires de ramasser les fruits à leur place », précise Sophie Allain, bénévole qui coordonne l’opération.
 
 Tous les ans, l’action mobilise entre 10 et 15 employés en insertion ainsi que des citoyens séduits par la dimension à la fois sociale et écologique de l’initiative.
 
@@ -1470,7 +1470,7 @@ Every year, the project involves 10 to 15 employees in a work integration progra
 
 Il y a quelque chose de rare dans « Normandie nue » : ==ce film est résolument léger, tout en ayant du fond==.
 
-À travers une histoire qui sert de fil conducteur cocasse et insolite — celle d’un artiste américain qui veut photographier des paysans dévêtus —, « Normandie nue » ==aborde la crise des éleveurs== avec beaucoup d’humanité, notamment grâce au maire du village qui voit dans la venue du photographe l’occasion de faire valoir sa cause aux yeux de la planète.
+À travers une histoire qui sert de fil conducteur cocasse et insolite — celle d’un artiste américain qui veut photographier des paysans dévêtus —, « Normandie nue » aborde la crise des éleveurs avec beaucoup d’humanité, notamment grâce au maire du village qui voit dans la venue du photographe l’occasion de faire valoir sa cause aux yeux de la planète.
 
 Parfois un peu maladroite, cette comédie amuse en caricaturant gentiment les médias, les artistes et les bobos parisiens en mal de verdure.
 
@@ -1542,11 +1542,11 @@ Congé parental
 
 Il est question de changer les règles du congé parental, aide versée aux parents interrompant leur activité après la naissance d’un enfant jusqu’à ses trois ans.
 
-En effet, une étude souligne que l’extension de la mesure aux familles de deux enfants a fait chuter l’activité générale des mères de deux enfants et que ==le chômage ou les emplois précaires sont plus fréquents chez celles qui se sont arrêtées de travailler==.
+En effet, une étude souligne que l’extension de la mesure aux familles de deux enfants a fait chuter l’activité générale des mères de deux enfants et que le chômage ou les emplois précaires sont plus fréquents chez celles qui se sont arrêtées de travailler.
 
-L’idée serait de doubler le montant de cette aide ==en limitant sa durée à un an au lieu de trois==.
+L’idée serait de doubler le montant de cette aide en limitant sa durée à un an au lieu de trois.
 
-Autre proposition : à partir du troisième enfant, ==les employeurs seraient incités à garantir aux salariées une reprise d’activité dans des conditions fixées à l’avance==.
+Autre proposition : ==à partir du troisième enfant, les employeurs seraient incités à garantir aux salariées une reprise d’activité== dans des conditions fixées à l’avance.
 
 **Question 18.** Quel serait l’objectif d’une réforme du congé parental ?
 
@@ -1583,7 +1583,7 @@ Another proposal: from the third child on, employers would be encouraged to guar
 
 **A.** The amount of the benefit would double, but the payment period would fall from three years to one. It’s the money, not the time, that would increase.
 
-**B.** Mothers who stop working risk unemployment or *emplois précaires*, insecure jobs. Shortening the break and guaranteeing *une reprise d’activité*, a return to work, both address that risk. **The aim is to help mothers get back into employment.**
+**B.** Mothers who stop working are more likely to face unemployment or insecure jobs. From the third child onward, employers would be encouraged to guarantee *une reprise d’activité*, a return to work. **The aim is to help mothers get back into employment.**
 
 **C.** Employers do have a role in one proposal. Look at what they would guarantee: *une reprise d’activité*. Their involvement is a means to that end.
 
@@ -1616,9 +1616,9 @@ Another proposal: from the third child on, employers would be encouraged to guar
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Selon le docteur Michel L., spécialiste du sommeil à l’hôpital de l’Hôtel-Dieu à Montréal, « ==on ne sait pas encore à quoi sert exactement le sommeil== ».
+Selon le docteur Michel L., spécialiste du sommeil à l’hôpital de l’Hôtel-Dieu à Montréal, « on ne sait pas encore à quoi sert exactement le sommeil ».
 
-==Mais on sait au moins que dormir permet au cerveau et au corps de fonctionner de manière optimale== : ==le sommeil répond à un besoin de récupération physique et intellectuelle==. À signaler que le sommeil de début de nuit est plus réparateur.
+Mais on sait au moins que dormir permet au cerveau et au corps de fonctionner de manière optimale : ==le sommeil répond à un besoin de récupération physique et intellectuelle==. À signaler que le sommeil de début de nuit est plus réparateur.
 
 **Question 17.** Quel titre correspond le mieux à cet article ?
 
@@ -1649,7 +1649,7 @@ But we do at least know that sleeping allows the brain and body to function at t
 
 **A.** There’s no debate over whether to sleep. The specialist says the body and brain need recovery.
 
-**B.** *À quoi sert… ?* asks what purpose something serves. **The article gives a reason to sleep: to recover physically and mentally**, even if the exact function isn’t fully understood.
+**B.** *Un besoin de récupération physique et intellectuelle* means that both the body and the mind need to recover. **That explains why we sleep**, which is the question in *Pourquoi dormir ?*
 
 **C.** Sleep early in the night is described as more restorative, but the text doesn’t give a method or routine for sleeping better.
 
@@ -1685,11 +1685,11 @@ LE VAL D’OISE C’EST NOUS
 
 LE MAGAZINE DU CONSEIL GÉNÉRAL
 
-FORUMS DES COLLÉGIENS ==POUR UNE ORIENTATION RÉUSSIE==
+FORUMS DES COLLÉGIENS POUR UNE ORIENTATION RÉUSSIE
 
 C’EST QUOI ?
 
-Pour des collégiens se destinant à des filières professionnelles, ==une information de qualité est gage d’une orientation pertinente==. Cela vise autant ==une approche du métier envisagé== qu’==une bonne connaissance des filières==.
+Pour des collégiens se destinant à des filières professionnelles, une information de qualité est gage d’==une orientation pertinente==. Cela vise autant une approche du métier envisagé qu’==une bonne connaissance des filières==.
 
 Chaque année, quatre forums accueillant quelque 8 000 collégiens sont organisés dans cette perspective. Ils s’inscrivent dans des dispositifs mis en place ou soutenus par le Conseil Général dans le domaine des actions éducatives.
 
@@ -1766,9 +1766,9 @@ Pupils prepare for these events with their teachers or guidance counsellors so t
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Au service des urgences de l’hôpital, nous recevons beaucoup de gens très angoissés, à qui il arrive des choses très traumatisantes. ==Quel que soit leur état, la gentillesse est sans conteste la meilleure façon de leur répondre==.
+Au service des urgences de l’hôpital, nous recevons beaucoup de gens très angoissés, à qui il arrive des choses très traumatisantes. Quel que soit leur état, ==la gentillesse est sans conteste la meilleure façon de leur répondre==.
 
-Il me serait impossible de gérer le stress et l’agressivité auxquels je suis sans cesse exposée sans adopter ==ce parti pris calme et souriant==. ==La gentillesse est la réponse idéale, et même une compétence indispensable pour les médecins que nous sommes==.
+Il me serait impossible de gérer le stress et l’agressivité auxquels je suis sans cesse exposée sans adopter ce parti pris calme et souriant. La gentillesse est la réponse idéale, et même une compétence indispensable pour les médecins que nous sommes.
 
 **Question 15.** Selon ce texte, que doit faire un urgentiste ?
 
@@ -1797,7 +1797,7 @@ I couldn’t cope with the stress and aggression I constantly face without delib
 
 **Answer: A**
 
-**A.** The doctor twice names *la gentillesse* and describes **staying calm and smiling**. That’s what it means here to receive patients *avec bienveillance*.
+**A.** The doctor recommends *la gentillesse*, kindness, when responding to patients. Staying calm and smiling are ways to **welcome patients with compassion**, or *avec bienveillance*.
 
 **B.** *Quel que soit leur état* means the advice applies however serious the case is. The doctor doesn’t describe assessing severity or doing it quickly.
 
@@ -1831,7 +1831,7 @@ I couldn’t cope with the stress and aggression I constantly face without delib
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Les vacanciers français ont trouvé cet été le bonheur chez eux==, avec une nette préférence pour les côtes ensoleillées, tandis que les étrangers européens ou non, qui n’avaient pas choisi la France l’an dernier, sont revenus.
+Les vacanciers français ==ont trouvé cet été le bonheur chez eux==, avec une nette préférence pour les côtes ensoleillées, tandis que les étrangers européens ou non, qui n’avaient pas choisi la France l’an dernier, sont revenus.
 
 Globalement, la fréquentation touristique a légèrement progressé, selon des données statistiques recueillies. La montagne a connu une belle saison aussi avec des taux de réservation dans les résidences de tourisme en hausse de 4 % en Savoie et Haute-Savoie, dans les Alpes.
 
@@ -1967,7 +1967,7 @@ P.S. My phone is broken!
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-CuisineAZ.com ==vous propose de gagner des appareils de cuisine== qui facilitent la vie !
+CuisineAZ.com vous propose de ==gagner des appareils de cuisine== qui facilitent la vie !
 
 N’hésitez pas, allez sur notre site, c’est gratuit !
 
@@ -2037,7 +2037,7 @@ Good luck!
 
 JE M’OCCUPE DE MON CHIEN
 
-==Les chiens, comme les humains, n’aiment pas lorsqu’il fait très chaud==. ==Il faut alors les rafraîchir==, par exemple leur donner à boire ou les doucher, et ==préférer les promenades du matin ou du soir==.
+Les chiens, comme les humains, n’aiment pas ==lorsqu’il fait très chaud==. ==Il faut alors les rafraîchir==, par exemple leur donner à boire ou les doucher, et préférer les promenades du matin ou du soir.
 
 **Question 11.** Qu’est-ce que cet article conseille pour les chiens ?
 
@@ -2174,7 +2174,7 @@ Enjoy your meal!
 
 Bonjour Madame Grange,
 
-==Je vous confirme notre rendez-vous de demain==. ==Je viendrai vous chercher à l’aéroport==. ==Nous irons ensuite manger au restaurant==. ==Enfin, nous rencontrerons les responsables de l’entreprise à 14 h pour signer le contrat==.
+Je vous confirme notre rendez-vous de demain. Je viendrai vous chercher à l’aéroport. ==Nous irons ensuite manger au restaurant==. ==Enfin, nous rencontrerons les responsables de l’entreprise à 14 h== pour signer le contrat.
 
 À demain,
 
@@ -2390,7 +2390,7 @@ Chère Corinne,
 
 À partir de la semaine prochaine, ==le magasin Zoreilles== n’ouvrira plus le samedi matin. C’est dommage. Par contre, il ouvrira le vendredi jusqu’à 22 heures.
 
-C’est parfait pour nous ! ==Est-ce que tu veux y faire un tour avec moi vendredi prochain== ?
+C’est parfait pour nous ! Est-ce que ==tu veux y faire un tour avec moi== vendredi prochain ?
 
 Nathalie.
 
@@ -2460,7 +2460,7 @@ Nathalie.
 
 Antoine,
 
-S’il te plaît, ==viens dans mon bureau après la réunion==.
+S’il te plaît, ==viens dans mon bureau== après la réunion.
 
 Merci,
 
@@ -2531,7 +2531,7 @@ Ludovic
 
 PARTICIPEZ À NOTRE GRAND JEU !
 
-==REMPLISSEZ UN FORMULAIRE À L’ACCUEIL DU MAGASIN==.
+==REMPLISSEZ UN FORMULAIRE== À L’ACCUEIL DU MAGASIN.
 
 10 CLIENTS SERONT SÉLECTIONNÉS. ILS GAGNERONT UN SUPER CADEAU POUR LEUR CUISINE !
 
@@ -2603,13 +2603,13 @@ Lyon, le 22 juin 2011
 
 Madame,
 
-==Suite à votre courrier du 17 juin dernier, je vous envoie le catalogue de nos produits==.
+Suite à votre courrier du 17 juin dernier, ==je vous envoie le catalogue de nos produits==.
 
 Très cordialement,
 
 Sophie Leloux
 
-Service clientèle
+==Service clientèle==
 
 **Question 3.** Pourquoi est-ce que Sophie Leloux écrit cette lettre ?
 
@@ -2745,7 +2745,7 @@ For more information, visit our website. If you’re interested, send your résu
 
 Salut Hamza,
 
-Ça y est ! ==J’ai commencé mon tour du monde== ! Je viens d’arriver à Montréal, il fait très beau et l’hôtel est génial ! Je pars aux États-Unis jeudi !
+Ça y est ! J’ai commencé ==mon tour du monde== ! Je viens d’arriver à Montréal, il fait très beau et l’hôtel est génial ! Je pars aux États-Unis jeudi !
 
 J’espère que tout va bien au bureau.
 

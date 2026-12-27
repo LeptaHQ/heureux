@@ -66,7 +66,7 @@ In Q28 and Q30, pause at *mais*. In one article, what hasn’t changed as much a
 
 L’histoire des sociétés humaines tourne autour de la recherche d’un monde plus juste. Les idéologies religieuses et politiques ont toujours visé une certaine forme de justice et d’égalité. Les êtres humains ont besoin de donner un sens à leur existence, notamment sociale : ils se soucient forcément de la vie des autres et veulent trouver une raison d’être à l’état de la société.
 
-==Aucune élite ne peut se contenter de posséder davantage d’argent ou de pouvoir que les autres de façon explicitement arbitraire==. De ce fait, l’organisation sociale est expliquée et ==justifiée par un discours sophistiqué==. Ce discours doit être ==un minimum plausible== et repose souvent sur ==un mélange de sincérité et d’hypocrisie==.
+Aucune élite ne peut se contenter de posséder davantage d’argent ou de pouvoir que les autres de façon explicitement arbitraire. De ce fait, l’organisation sociale est expliquée et ==justifiée par un discours sophistiqué==. Ce discours doit être un minimum plausible et ==repose souvent sur un mélange de sincérité et d’hypocrisie==.
 
 **Question 39.** Qu’explique l’auteur sur les inégalités sociales ?
 
@@ -132,7 +132,7 @@ No elite can be content simply to have more money or power than others on openly
 
 La révolution numérique aura, selon le philosophe Michel Serres, des effets au moins aussi considérables qu’en leur temps l’invention de l’écriture, puis celle de l’imprimerie. Les notions de temps et d’espace en sont transformées et les façons d’accéder à la connaissance profondément modifiées.
 
-À cet égard, chaque grande rupture dans l’histoire de l’humanité conduit à ==priver l’homme de facultés== (« ==il perd== »), mais chaque révolution ==lui en apporte de nouvelles== (« ==il gagne== »). Pour chaque ==perte d’une part de mémoire et de capacité de traitement de l’information== liée à la diffusion des technologies numériques, ==l’homme gagne une possibilité nouvelle de mise en relation== (entre les individus et entre les savoirs) ainsi qu’==une faculté décuplée d’invention et de création==.
+À cet égard, chaque grande rupture dans l’histoire de l’humanité conduit à priver l’homme de facultés (« il perd »), mais chaque révolution lui en apporte de nouvelles (« il gagne »). Pour chaque ==perte d’une part de mémoire et de capacité de traitement de l’information== liée à la diffusion des technologies numériques, ==l’homme gagne une possibilité nouvelle de mise en relation== (entre les individus et entre les savoirs) ainsi qu’==une faculté décuplée d’invention et de création==.
 
 **Question 38.** Sur quoi Michel Serres attire-t-il l’attention ?
 
@@ -161,7 +161,7 @@ In this respect, every major break with the past in human history takes some abi
 
 **Answer: A**
 
-**A.** Follow the contrast between *il perd* and *il gagne*. People lose some ability to remember and process information but become better at making connections and inventing things. **What changes is the set of abilities the mind can draw on.** That’s what *aptitudes mentales* means.
+**A.** Serres contrasts a *perte* of memory and information-processing skills with what the mind *gagne*: new ways to make connections and a greater ability to invent. **Some mental abilities weaken while others grow stronger.**
 
 **B.** New connections between people could be international, but the writer doesn’t single out scientists or describe how research is organized worldwide.
 
@@ -268,7 +268,7 @@ Through this project for a new university, the president and his team champion a
 
 Dans l’intérêt de leurs peuples, les gouvernements doivent répondre à la fois à des enjeux de court et de long terme. Cet exercice est si difficile que l’on peut comprendre qu’une certaine cacophonie règne au niveau politique.
 
-==Pourtant, face aux périls, le mot « ensemble » est une arme souvent victorieuse==. ==Les stratégies de développement durable des pays ont ainsi plus de chance de succès si elles s’harmonisent==. Pour commencer, cherchons à nous rapprocher entre Européens, pour mener de front transition économique et transition environnementale, afin de mettre un bémol au dérèglement climatique et à la perte de biodiversité.
+Pourtant, face aux périls, le mot « ensemble » est une arme souvent victorieuse. ==Les stratégies de développement durable des pays ont ainsi plus de chance de succès si elles s’harmonisent==. Pour commencer, cherchons à nous rapprocher entre Européens, pour mener de front transition économique et transition environnementale, afin de mettre un bémol au dérèglement climatique et à la perte de biodiversité.
 
 **Question 36.** Quel point de vue défend l’auteur ?
 
@@ -336,9 +336,9 @@ Bonjour,
 
 Vous parlez dans votre article du risque de coupure générale d’électricité pour la Bretagne du fait d’une surconsommation. Or, cette région ne possède pas de source de production locale, ce qui implique une dépendance vis-à-vis du réseau et des lignes à haute tension ! La pression est forte à chaque épisode de grand froid…
 
-Le risque est réel, cependant ==les Bretons se serrent la ceinture== ! La Bretagne s’est toujours montrée en avance dans l’action, comme un village d’irréductibles Gaulois entouré par les Romains !
+Le risque est réel, cependant les Bretons se serrent la ceinture ! La Bretagne s’est toujours montrée en avance dans l’action, comme un village d’irréductibles Gaulois entouré par les Romains !
 
-==Ce qui est agaçant, c’est que, pendant qu’ils jettent la pierre aux particuliers, les médias ne dénoncent pas l’absence d’efforts des milieux industriels== ! ==C’est même écœurant de le constater, ils ne subissent aucune restriction à ce jour== !
+==Ce qui est agaçant, c’est que, pendant qu’ils jettent la pierre aux particuliers, les médias ne dénoncent pas l’absence d’efforts des milieux industriels== ! C’est même écœurant de le constater, ils ne subissent aucune restriction à ce jour !
 
 Qui consomme réellement plus ?
 
@@ -410,7 +410,7 @@ Who’s really consuming more?
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Je ne connais pas son prénom, mais il y a, ==dans les Alpes==, une personne à la verve savoureuse. Elle émaille la visite des gravures rupestres, dont les plus anciennes datent du Néolithique, de remises en perspective sur les prémices préhistoriques du capitalisme et de la domination masculine. Elle chantera peut-être, à condition que vous ne l’applaudissiez pas, pour vous permettre de ressentir ==l’acoustique d’un cirque rocheux==. Elle vous proposera aussi de vous allonger et de fermer les yeux pour percevoir les vibrations du sol, riche en uranium. Bref, ==elle guidera les êtres minuscules que vous êtes à travers les plis grandioses de l’écorce terrestre==.
+Je ne connais pas son prénom, mais il y a, ==dans les Alpes==, une personne à la verve savoureuse. Elle émaille la visite des gravures rupestres, dont les plus anciennes datent du Néolithique, de remises en perspective sur les prémices préhistoriques du capitalisme et de la domination masculine. Elle chantera peut-être, à condition que vous ne l’applaudissiez pas, pour vous permettre de ressentir l’acoustique d’==un cirque rocheux==. Elle vous proposera aussi de vous allonger et de fermer les yeux pour percevoir les vibrations du sol, riche en uranium. Bref, elle guidera les êtres minuscules que vous êtes à travers les plis grandioses de l’écorce terrestre.
 
 **Question 34.** Où exerce la personne décrite ?
 
@@ -474,7 +474,7 @@ I don’t know her first name, but there’s someone in the Alps with a wonderfu
 
 « Le programme de mobilité Erasmus n’est plus réservé aux étudiants », explique Sophie Roque, enseignante. Peu répandu, le programme Erasmus+ pour les enseignants bénéficie depuis quelques années d’un grand appel d’air. La demande progresse, et l’offre de mobilité aussi. Le système éducatif finlandais et les formations en anglais attirent beaucoup.
 
-Si ==le programme Erasmus+ pour les enseignants== semble très apprécié de ceux qui y participent, ==il souffre néanmoins d’un vrai déficit de notoriété==. ==On le découvre souvent par hasard ou à la faveur d’une rencontre==. Franck Le Cars, délégué académique, confirme que le bouche-à-oreille entre enseignants est le meilleur moyen de développer le dispositif. Il souligne également que ces mobilités à l’étranger restent complexes à mettre en œuvre, car très chronophages.
+Si le programme Erasmus+ ==pour les enseignants== semble très apprécié de ceux qui y participent, ==il souffre néanmoins d’un vrai déficit de notoriété==. On le découvre souvent par hasard ou à la faveur d’une rencontre. Franck Le Cars, délégué académique, confirme que le bouche-à-oreille entre enseignants est le meilleur moyen de développer le dispositif. Il souligne également que ces mobilités à l’étranger restent complexes à mettre en œuvre, car très chronophages.
 
 **Question 33.** Qu’apprend-on sur le programme Erasmus+ ?
 
@@ -538,7 +538,7 @@ Although teachers who take part seem to like Erasmus+ very much, there’s still
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Cette année encore, les adeptes de la culture ne savent plus où donner de la tête et du porte-monnaie. ==En nombre sans cesse croissant – notamment depuis que les collectivités territoriales (régions, départements…) ont compris le parti qu’elles pouvaient tirer de leur investissement en matière de communication – les festivals de musique foisonnent== et les indicateurs sont au beau fixe, avec des rendez-vous emblématiques comme les Francofolies de La Rochelle et les Vieilles Charrues. L’année dernière, ils assuraient avoir battu des records de fréquentation.
+Cette année encore, les adeptes de la culture ne savent plus où donner de la tête et du porte-monnaie. ==En nombre sans cesse croissant== – ==notamment depuis que les collectivités territoriales== (régions, départements…) ==ont compris le parti qu’elles pouvaient tirer de leur investissement== en matière de communication – les festivals de musique foisonnent et les indicateurs sont au beau fixe, avec des rendez-vous emblématiques comme les Francofolies de La Rochelle et les Vieilles Charrues. L’année dernière, ils assuraient avoir battu des records de fréquentation.
 
 **Question 32.** Dans cet article, qu’apprend-on sur les festivals ?
 
@@ -599,9 +599,9 @@ Once again this year, culture lovers hardly know where to turn or what to spend 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Deux petites saisons et puis s’en vont. Sur les plates-formes de streaming vidéo par abonnement, les séries ont beau être reines, elles n’en sont pas moins soumises à rude concurrence. Et ==leur durée de vie peut se révéler bien plus courte que sur les chaînes traditionnelles==.
+Deux petites saisons et puis s’en vont. Sur les plates-formes de streaming vidéo par abonnement, les séries ont beau être reines, elles n’en sont pas moins soumises à rude concurrence. Et leur durée de vie peut se révéler bien plus courte que sur les chaînes traditionnelles.
 
-Cette stratégie ne doit rien au hasard. ==Dans leur objectif de conquête de nouveaux abonnés, les plates-formes accordent en effet plus de vertus à la nouveauté qu’à la longévité==. Quitte à décevoir certains fans qui payent un service de streaming spécialisé dont le baromètre de satisfaction devrait en théorie être plus important que celui de l’audimat.
+Cette stratégie ne doit rien au hasard. Dans leur objectif de conquête de nouveaux abonnés, les plates-formes ==accordent en effet plus de vertus à la nouveauté qu’à la longévité==. Quitte à décevoir certains fans qui payent un service de streaming spécialisé dont le baromètre de satisfaction devrait en théorie être plus important que celui de l’audimat.
 
 **Question 31.** D’après l’article, que privilégient les plates-formes de streaming ?
 
@@ -667,7 +667,7 @@ This strategy is no accident. In their drive to win new subscribers, platforms s
 
 Selon une ancienne théorie sur la différence entre cerveau gauche et cerveau droit, les individus pourraient être classés selon leur dominance hémisphérique. Les « plus à gauche » seraient ainsi plus logiques et analytiques tandis que les « plus à droite » seraient créatifs et intuitifs.
 
-==S’il existe bel et bien une forme de dominance hémisphérique, elle dépend non pas de la personne, mais du type d’activité en cours==. Par exemple, chez 99 % des droitiers et plus de 70 % des gauchers, ==le langage fait appel le plus souvent à des neurones situés dans l’hémisphère gauche==.
+S’il existe bel et bien ==une forme de dominance hémisphérique, elle dépend non pas de la personne, mais du type d’activité en cours==. Par exemple, chez 99 % des droitiers et plus de 70 % des gauchers, le langage fait appel le plus souvent à des neurones situés dans l’hémisphère gauche.
 
 **Question 30.** Qu’apprend-on sur le cerveau ?
 
@@ -733,7 +733,7 @@ Although a form of hemispheric dominance does indeed exist, it depends not on th
 
 Les implants médicaux (prothèses mammaires, de hanche, etc.) sont censés vous améliorer la vie. Mais des lacunes dans leur contrôle seraient à l’origine d’incidents en nombre croissant. C’est ce que révèle la dernière enquête du Consortium international des journalistes d’investigation.
 
-On y apprend que, en France, le nombre d’incidents liés à ces implants aurait doublé en dix ans. Le problème, souligne l’enquête, c’est que ==les informations sur les patients restent globalement très incomplètes et leurs données sont souvent confidentielles==. ==Il est donc difficile de dénombrer avec précision les incidents, de connaître la marque et le modèle des implants posés, et de retrouver les patients en cas de problème==.
+On y apprend que, en France, le nombre d’incidents liés à ces implants aurait doublé en dix ans. Le problème, souligne l’enquête, c’est que ==les informations sur les patients restent globalement très incomplètes== et leurs données sont souvent confidentielles. ==Il est donc difficile de dénombrer avec précision les incidents==, de connaître la marque et le modèle des implants posés, et de retrouver les patients en cas de problème.
 
 **Question 29.** Quel problème révèle cet article à propos des implants médicaux ?
 
@@ -798,7 +798,7 @@ It reports that in France the number of incidents linked to these implants may h
 
 Minoritaires au sein des filières scientifiques universitaires et dans les écoles d’ingénieurs, les filles sont de plus en plus nombreuses à suivre des études de médecine. Elles représentent désormais près de 70 % des inscrits en première année. Attirance pour le secteur sanitaire et social, plus grande motivation et maturité sont des raisons invoquées pour expliquer cette forte féminisation de la profession.
 
-Mais l’origine de l’élève en médecine a peu changé : ==40 % de ces étudiants ont des parents-cadres supérieurs ou exerçant une profession libérale – contre 30 % à l’université==. ==Des chiffres stables qui en font une des formations les plus clivées socialement==, derrière les classes préparatoires aux grandes écoles.
+Mais l’origine de l’élève en médecine a peu changé : 40 % de ces étudiants ont des parents-cadres supérieurs ou exerçant une profession libérale – contre 30 % à l’université. Des chiffres stables qui en font ==une des formations les plus clivées socialement==, derrière les classes préparatoires aux grandes écoles.
 
 **Question 28.** Que constate le journaliste à propos des études de médecine ?
 
@@ -829,7 +829,7 @@ But medical students’ backgrounds have changed little: 40% have parents who ar
 
 **A.** The opening compares the proportion of women in different fields. It doesn’t compare the total number of applicants or which field is more popular.
 
-**B.** The comparison is about the students’ parents. Children of senior managers and self-employed professionals make up 40% of medical students, *contre 30 % à l’université*, compared with 30% of university students overall. **These families are more strongly represented in medicine than in higher education generally.**
+**B.** *Clivées socialement* means divided along social lines. For instance, 40% of medical students have parents who are senior managers or independent professionals, compared with 30% of university students overall. **Some social backgrounds are more strongly represented in medicine than others.**
 
 **C.** There may be students from different backgrounds, but *les plus clivées socialement* stresses an enduring imbalance. Broad diversity isn’t the journalist’s conclusion.
 
@@ -865,7 +865,7 @@ But medical students’ backgrounds have changed little: 40% have parents who ar
 
 C’est la quantité de médicaments non utilisés qui dorment dans les armoires des Français. Pour les inciter à les ramener en pharmacie, l’Association santé environnement France (Asef) lance une grande opération.
 
-==Des tampons avec l’inscription « rapportez vos médicaments non utilisés à votre pharmacie » vont être remis aux 1 500 médecins et professionnels de santé adhérents de l’Asef==. ==Ces derniers pourront les appliquer sur les ordonnances pour sensibiliser les patients au gaspillage des médicaments==.
+Des tampons avec l’inscription « rapportez vos médicaments non utilisés à votre pharmacie » vont être remis aux 1 500 ==médecins et professionnels de santé adhérents de l’Asef==. ==Ces derniers pourront les appliquer sur les ordonnances== pour sensibiliser les patients au gaspillage des médicaments.
 
 **Question 27.** Sur quoi repose le bon fonctionnement de l’opération lancée par l’Asef ?
 
@@ -896,7 +896,7 @@ Stamps bearing the message “Return your unused medicines to your pharmacy” w
 
 **Answer: B**
 
-**A.** The stamp contains a reminder, but the text does not credit its wording with making the campaign work. **Members must put it on prescriptions so that patients actually see it.**
+**A.** The stamp carries a reminder, but the article says nothing about how persuasive its wording is. It describes how members can get the message to patients by stamping prescriptions.
 
 **B.** The 1,500 health professionals are *adhérents*, members. *Ces derniers* refers back to them. **Asef relies on its members to put the reminder on patients’ prescriptions.**
 
@@ -930,7 +930,7 @@ Stamps bearing the message “Return your unused medicines to your pharmacy” w
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Selon plusieurs scientifiques, les nouvelles solutions « écologiques », comme la voiture électrique, ==tendent en fait à accroître l’activité économique et ne pourront pas préserver notre modèle de développement==. Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, ==le problème des technologies dites « vertes » est principalement dû à l’effet rebond==, c’est-à-dire ==l’augmentation de l’activité globale qu’entraîne toute découverte ou amélioration technologique==.
+Selon plusieurs scientifiques, les nouvelles solutions « écologiques », comme la voiture électrique, ==tendent en fait à accroître l’activité économique et ne pourront pas préserver notre modèle de développement==. Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, le problème des technologies dites « vertes » est principalement dû à l’effet rebond, c’est-à-dire l’augmentation de l’activité globale qu’entraîne toute découverte ou amélioration technologique.
 
 Ainsi, une véritable approche écologique devrait obligatoirement comporter une part de sobriété, grâce à laquelle le progrès technique servirait une réduction de la consommation.
 
@@ -965,7 +965,7 @@ A genuinely ecological approach would therefore have to include some restraint, 
 
 **B.** The criticism is about what the technologies achieve in practice. The amount of publicity they get isn’t at issue.
 
-**C.** If technical improvements lead to more activity, total consumption needn’t fall. **The author doubts that these solutions alone will deliver the expected environmental benefits.** That’s why the final sentence adds *sobriété*.
+**C.** The improvements *tendent en fait à accroître l’activité économique*, meaning they can lead to more activity overall. If a car uses less fuel per trip but people drive more often, some savings disappear. **That’s why the writer questions how much technology alone can help the environment.**
 
 **D.** *Accroître l’activité économique* means increasing economic activity. The concern is growth in overall use, not an industry in decline.
 
@@ -996,7 +996,7 @@ A genuinely ecological approach would therefore have to include some restraint, 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Comment recruter la bonne personne, baby-sitter ou collaborateur ? Si le bouche-à-oreille ou les tests constituent des méthodes largement répandues, difficile pour autant d’être sûr à 100 % que la personne choisie soit vraiment la bonne. C’est pourquoi, pour une somme modique, une entreprise californienne, ==Predictim, promet une analyse complète de la personnalité des candidats via les réseaux sociaux== : ==grâce à un algorithme, toutes leurs publications sont étudiées en seulement quelques secondes==.
+Comment recruter la bonne personne, baby-sitter ou collaborateur ? Si le bouche-à-oreille ou les tests constituent des méthodes largement répandues, difficile pour autant d’être sûr à 100 % que la personne choisie soit vraiment la bonne. C’est pourquoi, pour une somme modique, une entreprise californienne, Predictim, ==promet une analyse complète de la personnalité des candidats== via les réseaux sociaux : grâce à un algorithme, toutes leurs publications sont étudiées en seulement quelques secondes.
 
 Cependant, l’usage de l’intelligence artificielle pour la sélection de candidats a rapidement montré ses limites. L’entreprise Amazon, par exemple, a dû renoncer à son logiciel de recrutement, car celui-ci avait tendance à privilégier les hommes.
 
@@ -1064,7 +1064,7 @@ However, the use of artificial intelligence to select candidates soon showed its
 
 Les arts premiers au musée !
 
-Si cette reconnaissance sonne comme ==un cri de victoire==, c’est qu’il marque l’issue d’==un combat idéaliste qui n’a fait d’autres victimes que l’arrogance et les préjugés==. Le signal en fut donné par ==Guillaume Apollinaire en 1909== : « ==le Louvre devrait recueillir certains chefs-d’œuvre exotiques== dont l’aspect n’est pas moins émouvant que celui des beaux spécimens de la statuaire occidentale ».
+Si cette reconnaissance sonne comme un cri de victoire, c’est qu’il marque l’issue d’==un combat idéaliste qui n’a fait d’autres victimes que l’arrogance et les préjugés==. ==Le signal en fut donné par Guillaume Apollinaire== en 1909 : « le Louvre devrait recueillir certains chefs-d’œuvre exotiques dont l’aspect n’est pas moins émouvant que celui des beaux spécimens de la statuaire occidentale ».
 
 Près d’un siècle plus tard, ==le vœu du poète est enfin comblé== : plus d’une centaine de sculptures primitives d’Afrique, d’Asie, d’Océanie et des Amériques, jusqu’alors confinées dans des réserves ethnographiques, prennent place dans le temple de l’Art, jusqu’alors réservé à l’Europe et à ses sources.
 
@@ -1099,7 +1099,7 @@ Nearly a century later, the poet’s wish has finally been fulfilled. More than 
 
 **A.** The metaphor calls arrogance and prejudice the *victimes* of the struggle. They’re what the campaign overcame, not the qualities of the campaigners.
 
-**B.** In 1909 Apollinaire said the Louvre *devrait* admit these works. Almost a century later they’re on display. **An idea that had met resistance has finally won acceptance.**
+**B.** The *combat idéaliste* against *les préjugés* shows that Apollinaire’s proposal met resistance. Now *le vœu du poète est enfin comblé*: his wish for the Louvre to admit these works has come true. **His once contested view has prevailed.**
 
 **C.** The continents identify where the sculptures came from. The struggle described was for recognition of their artistic worth, not an archaeological search.
 
@@ -1132,7 +1132,7 @@ Nearly a century later, the poet’s wish has finally been fulfilled. More than 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : coiffés d’un casque spécial, ==les participants doivent se remémorer une histoire personnelle== durant trente à soixante secondes. Des données ressortent alors sous forme d’algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur. Ainsi, des peintures virtuelles sont créées à partir des émotions de chacun. Et comme chaque histoire est unique, chaque œuvre l’est aussi !
+En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : coiffés d’un casque spécial, les participants ==doivent se remémorer une histoire personnelle== durant trente à soixante secondes. Des données ressortent alors sous forme d’algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur. Ainsi, des peintures virtuelles sont créées à partir des émotions de chacun. Et comme chaque histoire est unique, chaque œuvre l’est aussi !
 
 **Question 23.** Quel est le rôle des participants à cette expérience ?
 
@@ -1195,7 +1195,7 @@ In Belgium, a creative technology studio invites the public to try a new kind of
 
 On dit souvent que, pour avoir un bon moral et résister au stress, il faut une bonne condition physique. C’est encore plus vrai en période d’examen où il faut s’astreindre à quelques règles d’hygiène simples pour une bonne concentration. Le cerveau a besoin plus que jamais d’aliments et de nutriments variés pour être le plus efficace.
 
-Personnellement, j’ai arrêté les sandwiches et le café, et ==privilégié les œufs (vitamine B9), les céréales (vitamine B1), les viandes riches en fer. L’iode avec les poissons et les légumes verts==.
+Personnellement, ==j’ai arrêté les sandwiches et le café, et privilégié les œufs== (vitamine B9), ==les céréales== (vitamine B1), ==les viandes riches en fer==. L’iode avec les poissons et les légumes verts.
 
 **Question 22.** Quelle conduite alimentaire a tenu cette étudiante pendant ses examens ?
 
@@ -1226,7 +1226,7 @@ Personally, I gave up sandwiches and coffee and opted for eggs (vitamin B9), cer
 
 **A.** Cereals might suggest slow-release carbohydrates, but that’s only one item. The student describes several foods and nutrients, not a focus on carbohydrates.
 
-**B.** Eggs, cereals, meat, fish and vegetables illustrate the earlier point about *nutriments variés*. **Her new eating pattern brings together a wider range of foods.**
+**B.** *J’ai arrêté* tells us what she gave up: sandwiches and coffee. *Privilégié* introduces what she chose instead, including eggs, cereals and meat. **She switched to a wider variety of foods.**
 
 **C.** *J’ai arrêté* is followed by two things she no longer consumed. Giving up sandwiches and coffee is different from skipping whole meals.
 
@@ -1258,7 +1258,7 @@ Personally, I gave up sandwiches and coffee and opted for eggs (vitamin B9), cer
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==En tournage== dans le Vaucluse jusqu’en décembre, ==l’héroïne d’« Une femme d’honneur », l’un des feuilletons stars de la première chaîne de télévision (TF1)==, a pris le temps de marquer une pause pour parler de la sécurité routière. « Non pas avec le prisme de ==mon rôle de gendarme== », dit-elle, « mais en tant que mère et automobiliste choquée par le comportement de certains conducteurs. »
+En tournage dans le Vaucluse jusqu’en décembre, ==l’héroïne d’« Une femme d’honneur », l’un des feuilletons stars de la première chaîne de télévision (TF1)==, a pris le temps de marquer une pause pour parler de la sécurité routière. « Non pas avec le prisme de mon rôle de gendarme », dit-elle, « mais en tant que mère et automobiliste choquée par le comportement de certains conducteurs. »
 
 Corinne Touzet sait de quoi elle parle : chaque année, elle avale en monospace 25 000 kilomètres sur les routes de France.
 
@@ -1289,7 +1289,7 @@ Corinne Touzet knows what she’s talking about: every year she clocks up 25,000
 
 **Answer: A**
 
-**A.** *En tournage* means she’s filming. The article calls her the heroine of a series on TF1, and she describes the police officer as *mon rôle*, “my role”. **She plays a police officer on television rather than working as one.**
+**A.** *L’héroïne* is the lead female character. The programme is one of TF1’s *feuilletons*, or TV series. **Corinne Touzet plays a police officer on French television rather than working as one.**
 
 **B.** *Mon rôle de gendarme* is the part she plays. She explicitly sets that character aside when speaking as a motorist.
 
@@ -1325,7 +1325,7 @@ Corinne Touzet knows what she’s talking about: every year she clocks up 25,000
 
 Plus de peur que de mal pour ce petit garçon, près de Lorient, qui, dimanche soir, mangeait une part de fromage.
 
-« Papa, le fromage, il est dur !!! » Dimanche, ==Youenn, 4 ans, mange une portion individuelle de fromage== dans la maison familiale. Ses parents, occupés dans la pièce d’à côté, l’entendent tousser. « Comme s’il voulait vomir », raconte Yann, son père. En fait, ==l’enfant est en train de recracher… un bout de plastique== qui aurait pu l’étouffer.
+« Papa, le fromage, il est dur !!! » Dimanche, Youenn, 4 ans, ==mange une portion individuelle de fromage== dans la maison familiale. Ses parents, occupés dans la pièce d’à côté, l’entendent tousser. « Comme s’il voulait vomir », raconte Yann, son père. En fait, ==l’enfant est en train de recracher… un bout de plastique== qui aurait pu l’étouffer.
 
 **Question 20.** Qu’est-il arrivé à Youenn ?
 
@@ -1388,7 +1388,7 @@ A little boy near Lorient had more of a scare than an injury while eating a piec
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==L’exposition des sculptures de César s’est terminée hier==. Pour la première fois, les visiteurs ont pu voir une centaine d’œuvres de l’artiste, exposées pendant 3 semaines dans un large espace, au dernier étage du Centre Pompidou.
+L’exposition des sculptures de César ==s’est terminée hier==. Pour la première fois, les visiteurs ont pu voir une centaine d’œuvres de l’artiste, exposées pendant 3 semaines dans un large espace, au dernier étage du Centre Pompidou.
 
 **Question 19.** Qu’est-ce qu’on apprend sur cette exposition ?
 
@@ -1448,7 +1448,7 @@ The exhibition of César’s sculptures ended yesterday. For the first time, vis
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Sur la bouteille de sa boisson de jus de fruits bio, ==un fabricant utilise une belle image d’ananas et de noix de coco==. À lire de plus près, vous apprendrez que « des oranges gorgées de soleil et des bananes » viennent s’associer à l’ananas et à la noix de coco. Une jolie manière d’expliquer qu’==ananas et noix de coco ne représentent que 30 % des fruits de la boisson== avec d’autres jus plus communs (et moins coûteux).
+==Sur la bouteille== de sa boisson de jus de fruits bio, un fabricant utilise ==une belle image d’ananas et de noix de coco==. À lire de plus près, vous apprendrez que « des oranges gorgées de soleil et des bananes » viennent s’associer à l’ananas et à la noix de coco. Une jolie manière d’expliquer qu’==ananas et noix de coco ne représentent que 30 % des fruits de la boisson== avec d’autres jus plus communs (et moins coûteux).
 
 **Question 18.** Que dénonce cet article ?
 
@@ -1585,7 +1585,7 @@ Information at salon-agriculture-strasbourg.fr
 
 « L’art et ses modes de production contribuent à sensibiliser les gens au développement durable », commente Élise Morin, créatrice de ==l’œuvre Waste Landscape composé de vieux CD==.
 
-« Le recyclage, ça ne se passe pas que dans la poubelle », intervient le photographe Joachim Romain, dont le travail est centré sur les affiches promotionnelles. « ==Les déchets sont partout==, on ne peut pas y échapper, on est envahi. Alors, ==pourquoi ne pas m’en servir pour aller plus loin== ? Pour montrer aux gens qu’à un moment, ces questions sur l’environnement vont arriver chez eux ».
+« Le recyclage, ça ne se passe pas que dans la poubelle », intervient le photographe Joachim Romain, dont le travail est centré sur les affiches promotionnelles. « ==Les déchets sont partout==, on ne peut pas y échapper, on est envahi. Alors, ==pourquoi ne pas m’en servir== pour aller plus loin ? Pour montrer aux gens qu’à un moment, ces questions sur l’environnement vont arriver chez eux ».
 
 **Question 16.** Que proposent ces artistes ?
 
@@ -1716,7 +1716,7 @@ Still, the national fraud control agency reports encouraging results. Few public
 
 INFORMATION
 
-Pendant la conférence internationale sur la ville, ==vous pouvez demander un accompagnateur== : ==il vous aidera dans vos déplacements, dans vos recherches, pour vos repas, etc.==
+Pendant la conférence internationale sur la ville, vous pouvez demander un accompagnateur : ==il vous aidera== dans vos déplacements, dans vos recherches, pour vos repas, etc.
 
 Pour plus d’informations, demandez à l’accueil.
 
@@ -1781,7 +1781,7 @@ For further information, ask at reception.
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Nous vivons dans une grande maison== à 15 minutes du centre de Marseille. Nos enfants ont quitté la maison et ==nous souhaitons louer une chambre à un(e) étudiant(e) pour 150 € par mois==. Si vous êtes intéressé(e), écrivez-nous à « alouer@mailnet.com ».
+==Nous vivons dans une grande maison== à 15 minutes du centre de Marseille. Nos enfants ont quitté la maison et ==nous souhaitons louer une chambre== à un(e) étudiant(e) pour 150 € par mois. Si vous êtes intéressé(e), écrivez-nous à « alouer@mailnet.com ».
 
 **Question 13.** Qu’est-ce qui est proposé dans cette annonce ?
 
@@ -1841,7 +1841,7 @@ We live in a large house 15 minutes from central Marseille. Our children have mo
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Vous travaillez à la mairie de Rouen, vous êtes musicien et vous jouez d’un instrument depuis plusieurs années ? ==Rejoignez l’orchestre des agents de la ville de Rouen== !
+Vous travaillez à la mairie de Rouen, vous êtes musicien et vous jouez d’un instrument depuis plusieurs années ? ==Rejoignez l’orchestre des agents de la ville== de Rouen !
 
 Les répétitions reprennent en septembre (à la fin des congés d’été) et ont lieu les jeudis entre 12 h et 13 h 30 au conservatoire de la ville.
 
@@ -1908,7 +1908,7 @@ Rehearsals resume in September, at the end of the summer holidays, and take plac
 
 Cher Jacques,
 
-Ce petit mot pour vous dire que ==Natacha et moi-même allons être dans la région de Toulouse au mois de juillet==. ==Nous voudrions vous rendre visite à cette occasion==. Merci de nous dire si cela est possible.
+Ce petit mot pour vous dire que ==Natacha et moi-même== allons être dans la région de Toulouse au mois de juillet. ==Nous voudrions vous rendre visite== à cette occasion. Merci de nous dire si cela est possible.
 
 Très sincèrement,
 Ahmed
@@ -1978,7 +1978,7 @@ Ahmed
 
 Madame, Monsieur,
 
-En raison de travaux rue Paul Vaillant, ==l’accès à la piscine municipale se fera côté boulevard Camélines==, du 15 au 25 mars inclus. Veuillez nous excuser pour la gêne occasionnée.
+==En raison de travaux rue Paul Vaillant==, ==l’accès à la piscine municipale se fera côté boulevard Camélines==, du 15 au 25 mars inclus. Veuillez nous excuser pour la gêne occasionnée.
 
 Le service municipal.
 
@@ -2015,7 +2015,7 @@ The municipal department.
 
 **B.** The location immediately after *travaux* is Rue Paul Vaillant. The work is in the street, not inside the pool building.
 
-**C.** *L’accès … se fera côté boulevard Camélines* tells swimmers where to enter instead. **For those eleven days they must use the entrance on the boulevard side.**
+**C.** Because of work on Rue Paul Vaillant, access will be *côté boulevard Camélines*, on the boulevard side. The contrast between the two streets implies **a different entrance** during the work.
 
 **D.** The municipal department signed the notice. Signing it doesn’t say who’s doing the work or that the pool needs repairs.
 
@@ -2046,7 +2046,7 @@ The municipal department.
 
 LA CUISINE DE JEAN-Émile
 
-Jean-Émile Nodier, chef depuis 10 ans, propose ==DES COURS DE CUISINE À DOMICILE== pour une à quatre personnes. ==Apprenez à cuisiner des recettes de qualité==.
+Jean-Émile Nodier, chef depuis 10 ans, propose ==DES COURS DE CUISINE À DOMICILE== pour une à quatre personnes. Apprenez à cuisiner des recettes de qualité.
 
 Pour plus de renseignements :
 http://www.lacuisinedejeanemile.fr
@@ -2117,7 +2117,7 @@ http://www.lacuisinedejeanemile.fr
 Chers professeurs,
 Chers étudiants,
 
-==Venez rencontrer les nouveaux étudiants de la semaine== ! Ce mardi, de 8 h 30 à 10 h 30. Rendez-vous salle « Les Mimosas ».
+==Venez rencontrer les nouveaux étudiants== de la semaine ! Ce mardi, de 8 h 30 à 10 h 30. Rendez-vous salle « Les Mimosas ».
 
 J. Lebon, directrice
 École de langues ABC.
@@ -2188,7 +2188,7 @@ ABC Language School.
 
 Chers parents,
 
-Les élèves de l’école du Centre sont heureux de ==vous inviter à voir la pièce== « Vive les vacances » qu’ils ont écrite et ==qu’ils joueront pour vous== le vendredi 9 mars à 19 heures.
+Les élèves de l’école du Centre sont heureux de ==vous inviter à voir la pièce== « Vive les vacances » qu’ils ont écrite et qu’ils joueront pour vous le vendredi 9 mars à 19 heures.
 
 **Question 7.** Qu’est-ce qu’on propose aux parents ?
 
@@ -2251,7 +2251,7 @@ The pupils of the École du Centre are delighted to invite you to see the play �
 
 1 PLACE
 ==FILM : LES 3 FRÈRES==
-==SÉANCE : 20 h 30==
+SÉANCE : 20 h 30
 TARIF ÉTUDIANT
 6,00 €
 
@@ -2316,7 +2316,7 @@ STUDENT RATE
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Une société de production ==RECHERCHE==, pour faire de la FIGURATION dans un film sur le thème parent/enfants, ==de jeunes mères== confrontées à l’éducation de leurs enfants.
+Une société de production RECHERCHE, pour faire de la FIGURATION dans un film sur le thème parent/enfants, ==de jeunes mères== confrontées à l’éducation de leurs enfants.
 
 **Question 5.** Que recherche la société de production ?
 
@@ -2375,7 +2375,7 @@ A production company is LOOKING FOR young mothers facing the challenges of raisi
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==La comédienne franco-suisse Pascale Rocard part tourner un film à Paris==. Actrice et réalisatrice à succès, elle est aussi peintre et photographe. Mère de deux enfants, elle vit à Verbier en Suisse.
+==La comédienne== franco-suisse Pascale Rocard ==part tourner un film== à Paris. Actrice et réalisatrice à succès, elle est aussi peintre et photographe. Mère de deux enfants, elle vit à Verbier en Suisse.
 
 **Question 4.** Que va faire Pascale Rocard ?
 
@@ -2436,7 +2436,7 @@ French-Swiss actress Pascale Rocard is heading to Paris to shoot a film. A succe
 
 Vous souhaitez améliorer votre niveau en langue étrangère ?
 
-Le Conseil de l’Europe ==offre à ses salariés des formations== dans les langues des pays de l’Union européenne. Inscrivez-vous dès maintenant pour ==les cours d’italien et d’allemand==.
+Le Conseil de l’Europe ==offre à ses salariés des formations== dans les langues des pays de l’Union européenne. Inscrivez-vous dès maintenant pour les cours d’italien et d’allemand.
 
 **Question 3.** Qu’est-ce que le Conseil de l’Europe propose à ses employés ?
 
@@ -2590,7 +2590,7 @@ Starter + dish of the day + dessert
 
 Bonjour Anna.
 
-==Est-ce que vous pouvez vous occuper de Jérôme après l’école vendredi== ? Pour le repas, j’ai fait les courses et un gâteau. Il doit se coucher avant 21 h. Je rentrerai vers 23 h. Merci beaucoup !
+Est-ce que vous pouvez ==vous occuper de Jérôme après l’école== vendredi ? Pour le repas, j’ai fait les courses et un gâteau. Il doit se coucher avant 21 h. Je rentrerai vers 23 h. Merci beaucoup !
 
 **Question 1.** Que demande Agnès à Anna ?
 
@@ -2621,7 +2621,7 @@ Could you look after Jérôme after school on Friday? For the meal, I’ve done 
 
 **A.** *J’ai fait les courses* puts the shopping in the past. Agnès has already been to the shops.
 
-**B.** Read *vous occuper de Jérôme* together with his bedtime. **Anna is being asked to look after the boy until Agnès gets home.** Here *garder* means to care for someone temporarily.
+**B.** *Vous occuper de Jérôme après l’école* asks Anna **to look after Jérôme after school**. His bedtime and Agnès’s return time suggest she’s his mother, though she doesn’t call him her son.
 
 **C.** The verb *j’ai fait* covers two things: Agnès has done the shopping and made a cake. Dessert is ready.
 

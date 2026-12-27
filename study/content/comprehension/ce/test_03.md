@@ -34,9 +34,9 @@ Try replacing the maps in Q31 with words. In Q39, do the same with the author’
 | 23 · Long hours at work | *la crainte de perdre son emploi*, *difficile à repérer*, *moins efficace*, *perdra sa concentration* | What makes someone stay late, and what happens to their work afterwards? Keep the fear that starts the habit separate from its effects. |
 | 22 · Retouched advertising photos | *imposerait la mention*, *retouchée numériquement*, *toutes les photos corrigées*, *Je ne veux pas interdire* | Imagine the same advert after the proposal takes effect. What words would you see beside the picture? |
 | 21 · Sea creatures at Easter | *faire le clown*, *dessinera chaque jour*, *sur les joues des enfants*, *poissons clowns* | Where will the sea creatures appear? That small detail changes how you read the playful headline. |
-| 20 · Visits across generations | *aux plus âgés*, *faire un brin de causette*, *tenir compagnie à ces personnes isolées*, *Rencontrer des jeunes* | Who comes by for a chat, and who has been left alone? Read the final question from the older person’s point of view. |
+| 20 · Visits across generations | *histoire de tenir compagnie à ces personnes isolées* | Read *histoire de* as *pour*. Why do the young people stop by for a chat? |
 | 19 · The story behind Dora Bruder | *il tombe sur une annonce*, *dans Paris-soir*, *On recherche une jeune fille*, *Modiano va alors* | Who printed the words in quotation marks? Follow *alors* to see what Modiano did with what he found. |
-| 18 · Cats and modern life | *colle à son époque*, *un minimum de contraintes*, *un maximum de plaisir*, *pas de promenades obligatoires* | Put the daily chores on one side and the pleasure of a pet on the other. Which side gets the word *minimum*? |
+| 18 · Cats and modern life | *un minimum de contraintes pour un maximum de plaisir* | What takes very little effort, and what do cat owners get in return? |
 | 17 · A Paris comics festival | *nouveautés à découvrir*, *rencontrer des auteurs*, *Entrée gratuite*, *Inscriptions sur le site* | What can you do in person with the people who make the comics? Check what the website is actually for. |
 | 16 · Phones in the classroom | *il n’a pas la réponse*, *lancer une réflexion*, *chercher par eux-mêmes*, *ne sert pas seulement à* | When the teacher can’t answer a question, what does the phone let the class do beyond sending messages? |
 | 15 · A family at sea | *on déconnecte*, *sur le pont*, *en contact permanent avec la nature*, *les dauphins* | Take one detail from each parent. How does Clément feel on deck, and what does Marine notice around her? |
@@ -62,7 +62,7 @@ Try replacing the maps in Q31 with words. In Q39, do the same with the author’
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-J’ai la naïveté de penser qu’un peu d’imagination n’est pas totalement absurde lorsqu’on écrit des romans. Or, à mon sens, ==l’imagination est le fruit de deux choses fondamentales== : l’ennui, à qui on donne trop souvent un mauvais rôle, et l’observation, qui n’est pas seulement un terme médical. Il s’avère que le téléphone intelligent, ce charmant objet, si nécessaire, si vital, ==fait peu à peu disparaître ces deux activités== de fainéants du cerveau humain que sont ==l’ennui et l’observation==. Pourquoi s’ennuyer quand on peut regarder des vidéos de chaton ou des notifications Facebook de la plus haute importance dans une salle d’attente ? En somme, grâce à ce téléphone intelligent, vous pouvez regarder ==en permanence le résultat de l’imagination brillante des autres== (==au détriment de la vôtre==).
+J’ai la naïveté de penser qu’un peu d’imagination n’est pas totalement absurde lorsqu’on écrit des romans. Or, à mon sens, l’imagination est le fruit de deux choses fondamentales : l’ennui, à qui on donne trop souvent un mauvais rôle, et l’observation, qui n’est pas seulement un terme médical. Il s’avère que le téléphone intelligent, ce charmant objet, si nécessaire, si vital, fait peu à peu disparaître ces deux activités de fainéants du cerveau humain que sont l’ennui et l’observation. Pourquoi s’ennuyer quand on peut regarder des vidéos de chaton ou des notifications Facebook de la plus haute importance dans une salle d’attente ? En somme, grâce à ce téléphone intelligent, vous pouvez ==regarder en permanence le résultat de l’imagination brillante des autres (au détriment de la vôtre)==.
 
 **Question 39.** Quelle est l'attitude de l'auteur vis-à-vis du téléphone intelligent ?
 
@@ -93,7 +93,7 @@ I may be naïve, but I think a little imagination is not entirely absurd when wr
 
 **B.** Questioning the phone’s benefits comes close, but *en permanence* is more specific. The writer singles out what happens when the phone fills every spare moment.
 
-**C.** The writer says imagination grows out of boredom and observation. Watching other people’s creations *en permanence* leaves no room for either. That’s why **constant phone use worries the writer: it can crowd out our own imagination.**
+**C.** *En permanence* means “all the time.” Watching other people’s creations comes *au détriment de la vôtre*, at the expense of your own imagination. **It’s the harm of using the phone constantly that worries the writer.**
 
 **D.** *Ce charmant objet* sounds admiring until we see what the device takes away. The author is concerned about lost opportunities to think, not celebrating the technology.
 
@@ -123,7 +123,7 @@ I may be naïve, but I think a little imagination is not entirely absurd when wr
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les sons [v] et [f] produits avec la lèvre inférieure qui va vers les dents supérieures seraient apparus suite à l’invention de l’agriculture au néolithique. Une étude récente semble confirmer la théorie élaborée il y a 50 ans par le linguiste Charles Hockett selon laquelle ==les pratiques agricoles et l’alimentation influencent la manière dont on produit les sons==. Cette étude fait débat dans la communauté scientifique. En effet, en linguistique, ==on a coutume d’expliquer les évolutions langagières par des changements culturels et non biologiques==. En outre, ==cette recherche contredit l’hypothèse bien ancrée selon laquelle la diversité phonétique du langage humain existe depuis l’apparition de notre espèce==.
+Les sons [v] et [f] produits avec la lèvre inférieure qui va vers les dents supérieures seraient apparus suite à l’invention de l’agriculture au néolithique. Une étude récente semble confirmer la théorie élaborée il y a 50 ans par le linguiste Charles Hockett selon laquelle les pratiques agricoles et l’alimentation influencent la manière dont on produit les sons. Cette étude fait débat dans la communauté scientifique. En effet, en linguistique, on a coutume d’expliquer les évolutions langagières par des changements culturels et non biologiques. En outre, ==cette recherche contredit l’hypothèse bien ancrée== selon laquelle la diversité phonétique du langage humain existe depuis l’apparition de notre espèce.
 D’après franceculture.fr
 
 **Question 38.** Pourquoi cette étude est-elle critiquée ?
@@ -154,7 +154,7 @@ The sounds [v] and [f], produced by bringing the lower lip toward the upper teet
 
 **A.** Hockett is named and credited. *Semble confirmer* means the new findings appear to support his theory, not that the researchers claimed it as their own.
 
-**B.** The study links speech sounds to physical changes associated with diet, whereas linguists usually favour *des changements culturels et non biologiques*. It also suggests some sounds appeared relatively late. **Both ideas challenge long-standing accounts of how speech evolved.**
+**B.** *Contredit* means “contradicts,” and *bien ancrée* describes a firmly established belief. Linguists had assumed that the full range of speech sounds existed from the start. The study suggests some sounds came later. **It challenges an accepted explanation of how speech developed.**
 
 **C.** Scientists disagree about the explanation. That doesn’t mean it’s impossible to investigate; the study itself examines an earlier hypothesis.
 
@@ -186,7 +186,7 @@ The sounds [v] and [f], produced by bringing the lower lip toward the upper teet
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La bioéthique fait l’objet d’une polémique qui confronte deux écoles. Pour la première, composée de chercheurs et de rationalistes, le progrès scientifique ne saurait être limité. La recherche entraînera l’éradication des maladies génétiques et permettra même de les prévoir. On en viendra à un eugénisme contrôlé qui améliorera l’espèce humaine et les dépenses de santé publique seront allégées. ==La seconde école==, des philosophes ou des ecclésiastiques, ==affirme ses craintes en ce qui concerne la pratique d’un eugénisme scientifique== : il permettra ==la sélection efficace des embryons== et ==ouvrira de plus en plus largement ses critères de choix à des exigences non pathologiques==. Pour eux, ==il est impossible de déterminer les tares inconciliables avec l’humain==, puisque certains individus en ont fait l’origine même de leur génie.
+La bioéthique fait l’objet d’une polémique qui confronte deux écoles. Pour la première, composée de chercheurs et de rationalistes, le progrès scientifique ne saurait être limité. La recherche entraînera l’éradication des maladies génétiques et permettra même de les prévoir. On en viendra à un eugénisme contrôlé qui améliorera l’espèce humaine et les dépenses de santé publique seront allégées. La seconde école, des philosophes ou des ecclésiastiques, affirme ses craintes en ce qui concerne la pratique d’un eugénisme scientifique : ==il permettra la sélection efficace des embryons et ouvrira de plus en plus largement ses critères de choix à des exigences non pathologiques==. Pour eux, il est impossible de déterminer les tares inconciliables avec l’humain, puisque certains individus en ont fait l’origine même de leur génie.
 
 **Question 37.** Sur quoi portent les réserves des partisans de la seconde école ?
 
@@ -247,7 +247,7 @@ Bioethics is the subject of a controversy between two schools of thought. The fi
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Les champs de mise en œuvre des robots sont légion : production, services, gestion des données, vie urbaine, sécurité, loisirs, domotique... Leur arrivée donne lieu à des transformations inédites et à des problématiques nouvelles, souvent mythifiées. Un univers professionnel où tout serait régi par des robots ? Voilà qui est encore loin de la réalité. Si l’automatisation a fait disparaître des emplois, elle en a aussi créé d’autres. ==Surtout, elle a bouleversé le fonctionnement de l’entreprise==, faisant peser une forte pression sur ==les salariés, tenus de maintenir la continuité de la production dans des processus toujours plus complexes==.
+Les champs de mise en œuvre des robots sont légion : production, services, gestion des données, vie urbaine, sécurité, loisirs, domotique... Leur arrivée donne lieu à des transformations inédites et à des problématiques nouvelles, souvent mythifiées. Un univers professionnel où tout serait régi par des robots ? Voilà qui est encore loin de la réalité. Si l’automatisation a fait disparaître des emplois, elle en a aussi créé d’autres. Surtout, ==elle a bouleversé le fonctionnement de l’entreprise==, faisant peser une forte pression sur les salariés, tenus de maintenir la continuité de la production dans des processus toujours plus complexes.
 
 **Question 36.** Quelle est la conséquence de la robotisation ?
 
@@ -308,7 +308,7 @@ Robots are being used in many areas: production, services, data management, urba
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’ambition de cet auteur : changer l’art d’écrire, rien de moins. Mais cela est dit sans emphase, d’un ton dubitatif, fataliste presque : « Changer l’art d’écrire, chaque écrivain le fait à sa façon. Je voudrais le faire ==de façon absolue, radicale==, ==en abolissant totalement les histoires, l’intrigue==, bien qu’il y ait toujours, en fait, des sortes de micro-narrations dans mes livres. J’ai l’idée qu’il est encore trop tôt pour savoir ce que j’ai apporté ou pas. Cela dit, lorsque vous écrivez, vous êtes tellement occupé à essayer de résoudre les problèmes techniques qui se posent à chaque instant que vous n’avez pas le temps d’avoir beaucoup d’idées générales. »
+L’ambition de cet auteur : changer l’art d’écrire, rien de moins. Mais cela est dit sans emphase, d’un ton dubitatif, fataliste presque : « Changer l’art d’écrire, chaque écrivain le fait à sa façon. Je voudrais le faire de façon absolue, radicale, ==en abolissant totalement les histoires, l’intrigue==, bien qu’il y ait toujours, en fait, des sortes de micro-narrations dans mes livres. J’ai l’idée qu’il est encore trop tôt pour savoir ce que j’ai apporté ou pas. Cela dit, lorsque vous écrivez, vous êtes tellement occupé à essayer de résoudre les problèmes techniques qui se posent à chaque instant que vous n’avez pas le temps d’avoir beaucoup d’idées générales. »
 
 **Question 35.** De quelle manière cet auteur veut-il réaliser son ambition ?
 
@@ -369,7 +369,7 @@ This author’s ambition is nothing less than to change the art of writing. But 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Très controversée, la semaine de quatre jours à l’école est dénoncée dans un rapport parlementaire. Les députés proposent de revenir à la semaine de quatre journées et demie et de réduire la période des vacances estivales. La mission parlementaire livre des conclusions sévères à l’encontre du rythme scolaire actuel, qui serait « aberrant » et « délirant » pour les écoliers. Selon un député, on peut dire, a posteriori, que c’est une erreur, « ==on a privilégié le rythme des parents et des enseignants au détriment de celui des enfants== », dit-il. En France, la scolarisation annuelle est de 144 jours, contre une moyenne de 180 pour les pays développés. « Il faut lisser le temps scolaire », estime une experte.
+Très controversée, la semaine de quatre jours à l’école est dénoncée dans un rapport parlementaire. Les députés proposent de revenir à la semaine de quatre journées et demie et de réduire la période des vacances estivales. La mission parlementaire livre des conclusions sévères à l’encontre du rythme scolaire actuel, qui serait « aberrant » et « délirant » pour les écoliers. Selon un député, on peut dire, a posteriori, que c’est une erreur, « ==on a privilégié le rythme des parents et des enseignants== au détriment de celui des enfants », dit-il. En France, la scolarisation annuelle est de 144 jours, contre une moyenne de 180 pour les pays développés. « Il faut lisser le temps scolaire », estime une experte.
 
 **Question 34.** Que reprochent les députés à la semaine de quatre jours ?
 
@@ -430,7 +430,7 @@ The four-day school week, which is highly controversial, is criticized in a parl
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-C’est un étonnant phénomène, appelé couronne de timidité : ==le feuillage de certains arbres n’entre jamais en contact avec celui des autres==, créant des frontières entre les feuilles et des chemins de lumière. Dans certaines forêts, en observant les cimes des arbres, un labyrinthe de lumière se dessine entre les feuillages, ==comme si les arbres laissaient volontairement une barrière polie== d’une trentaine de centimètres pour éviter d’entrer en contact. Cet espace laisserait filtrer la lumière, essentielle à la photosynthèse et à la survie des sous-bois, et permettrait également d’éviter des contagions, qu’il s’agisse de maladies ou d’insectes non volants. ==Une même espèce d’arbres s’entendrait donc pour créer un environnement propice à la survie du groupe dans son ensemble==.
+C’est un étonnant phénomène, appelé couronne de timidité : le feuillage de certains arbres n’entre jamais en contact avec celui des autres, créant des frontières entre les feuilles et des chemins de lumière. Dans certaines forêts, en observant les cimes des arbres, un labyrinthe de lumière se dessine entre les feuillages, comme si les arbres laissaient volontairement une barrière polie d’une trentaine de centimètres pour éviter d’entrer en contact. Cet espace laisserait filtrer la lumière, essentielle à la photosynthèse et à la survie des sous-bois, et permettrait également d’éviter des contagions, qu’il s’agisse de maladies ou d’insectes non volants. ==Une même espèce d’arbres s’entendrait donc pour créer un environnement propice à la survie du groupe== dans son ensemble.
 
 **Question 33.** Que constate l'auteur du texte à propos des arbres ?
 
@@ -554,7 +554,7 @@ Joël Pommerat presents a very short play whose formal purity and meaning both c
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le philosophe Glenn Albrecht a deux passions : observer les oiseaux et ==inventer des mots==. Son goût de la langue lui vient de sa mère, « femme au foyer, qui adorait les mots croisés et le Scrabble ». Mais si l’homme, 67 ans ce mois-ci, se régale à ==créer des néologismes==, il y voit aussi une stratégie politique. « Ce que nous faisons subir à la Terre est sans précédent dans l’histoire de l’humanité. Cela crée en nous ==des émotions pour lesquelles nous n’avons pas encore de mots==. Or, si nous voulons agir, il faut pouvoir les décrire précisément », affirme-t-il. Une assertion que ne démentira pas le philosophe français Baptiste Morizot, pour qui « les néologismes sont des cartes pour explorer autrement le monde qui vient ».
+Le philosophe Glenn Albrecht a deux passions : observer les oiseaux et ==inventer des mots==. Son goût de la langue lui vient de sa mère, « femme au foyer, qui adorait les mots croisés et le Scrabble ». Mais si l’homme, 67 ans ce mois-ci, se régale à créer des néologismes, il y voit aussi une stratégie politique. « Ce que nous faisons subir à la Terre est sans précédent dans l’histoire de l’humanité. Cela crée en nous des émotions pour lesquelles nous n’avons pas encore de mots. Or, si nous voulons agir, il faut pouvoir les décrire précisément », affirme-t-il. Une assertion que ne démentira pas le philosophe français Baptiste Morizot, pour qui « les néologismes sont des cartes pour explorer autrement le monde qui vient ».
 
 **Question 31.** À quoi s'attache Glenn Albrecht ?
 
@@ -615,7 +615,7 @@ The philosopher Glenn Albrecht has two passions: watching birds and inventing wo
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Une drôle de créature composée de vieux journaux==, ==des pyjamas « customisés » aux œufs de saumon==, des voitures miniatures ou une Joconde revisitée : ==sculptures, dessins, tableaux, tissus brodés== composent ce savant mélange artistique sans style précis. Mais qu’ont en commun ces créateurs contemporains d’art brut ? On les dit pudiquement « différents » : autistes, trisomiques, atteints de troubles d’humeur... Dans des ateliers ou seuls, ==ils récupèrent, collent et inventent== de leurs mains un monde proche de l’enfance. À la fois tendre et étrange, débordante de couleurs, de signes, d’images, cette exposition est spontanée et inventive.
+Une drôle de créature composée de vieux journaux, des pyjamas « customisés » aux œufs de saumon, des voitures miniatures ou une Joconde revisitée : ==sculptures, dessins, tableaux, tissus brodés== composent ce savant mélange artistique sans style précis. Mais qu’ont en commun ces créateurs contemporains d’art brut ? On les dit pudiquement « différents » : autistes, trisomiques, atteints de troubles d’humeur... Dans des ateliers ou seuls, ils récupèrent, collent et inventent de leurs mains un monde proche de l’enfance. À la fois tendre et étrange, débordante de couleurs, de signes, d’images, cette exposition est spontanée et inventive.
 
 **Question 30.** Qu'apprend-on sur les œuvres exposées ?
 
@@ -648,7 +648,7 @@ A strange creature made of old newspapers, pyjamas “customized” with salmon 
 
 **C.** The old newspapers have already been reused to make art. It’s the raw material, not the finished artwork, that gets recycled.
 
-**D.** Look at what the artists actually do: *ils récupèrent, collent et inventent*. Making sculptures from discarded paper, drawing and embroidering fabric require **different techniques**, even when the works appear in the same exhibition.
+**D.** The list moves from *sculptures* to *dessins* and *tableaux*, then to *tissus brodés*, embroidered fabrics. Shaping a sculpture, drawing, painting and stitching all require different skills. **The artists used a variety of techniques.**
 
 </details>
 
@@ -676,8 +676,8 @@ A strange creature made of old newspapers, pyjamas “customized” with salmon 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’un des grands enjeux de l’enseignement aujourd’hui est la question de la transmission. Elle renvoie à deux problématiques : ==celle des contenus culturels et celle des valeurs à transmettre==. Ainsi, certains insistent sur l’importance de l’acquisition des langages, la maîtrise des connaissances et la découverte des œuvres. D’autres soulignent que l’essentiel est dans l’appropriation des valeurs et le développement de l’autonomie.
-Or, ==ces deux volets sont inséparables==. En effet, ==toute transmission de connaissances véhicule, par les choix qu’elle effectue et qui ne sont jamais neutres, des valeurs explicites ou implicites==, qui ==ne sont pas transmissibles sans la médiation de connaissances== et sans incarnation dans un contexte historique. Ce qui devient alors essentiel, c’est la cohérence entre ces deux dimensions.
+L’un des grands enjeux de l’enseignement aujourd’hui est la question de la transmission. Elle renvoie à deux problématiques : celle des contenus culturels et celle des valeurs à transmettre. Ainsi, certains insistent sur l’importance de l’acquisition des langages, la maîtrise des connaissances et la découverte des œuvres. D’autres soulignent que l’essentiel est dans l’appropriation des valeurs et le développement de l’autonomie.
+Or, ces deux volets sont inséparables. En effet, toute transmission de connaissances véhicule, par les choix qu’elle effectue et qui ne sont jamais neutres, ==des valeurs explicites ou implicites, qui ne sont pas transmissibles sans la médiation de connaissances== et sans incarnation dans un contexte historique. Ce qui devient alors essentiel, c’est la cohérence entre ces deux dimensions.
 
 **Question 29.** Qu'explique l'auteur sur l'enseignement des valeurs ?
 
@@ -707,7 +707,7 @@ Yet these two strands cannot be separated. Every transmission of knowledge also 
 
 **A.** *Aujourd’hui* refers to the debate about education today. The author doesn’t say how old children should be when they first learn values.
 
-**B.** *Ces deux volets* refers to knowledge and values. The things teachers choose to teach already express values, and values need concrete examples to make sense. **The two are taught together, even when the values are left implicit.**
+**B.** *Ne sont pas transmissibles sans* means “can’t be passed on without.” A teacher needs concrete knowledge, such as what happened in a historical event, to explain the values at stake. **Teaching values goes hand in hand with teaching facts and ideas.**
 
 **C.** The question here is what teachers pass on through their choices, not what training they must complete first.
 
@@ -739,8 +739,8 @@ Yet these two strands cannot be separated. Every transmission of knowledge also 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Soyez vous-mêmes, ou sinon, devenez-le== ! La rentrée de septembre voit s’afficher dans les couloirs du métro parisien et les vitrines des libraires les couvertures de livres de ==développement personnel== et autres ==introductions à la méditation==, destinés à faire passer la pilule du retour au bureau des corps vacanciers.
-Le nouveau film de Cédric Klapisch participe à sa manière à cette vague de bien-être sur fond de grisaille. Vous y verrez défiler votre vie monotone, heureusement suspendue à la promesse d’un grand bonheur croisé in extremis. La référence principale du film reste la psychanalyse. La sérénité est au bout du chemin, avec son secret : ==apprendre à s’aimer== pour aimer quelqu’un d’autre.
+Soyez vous-mêmes, ou sinon, devenez-le ! La rentrée de septembre voit s’afficher dans les couloirs du métro parisien et les vitrines des libraires les couvertures de livres de ==développement personnel== et autres introductions à la méditation, destinés à faire passer la pilule du retour au bureau des corps vacanciers.
+Le nouveau film de Cédric Klapisch participe à sa manière à cette vague de bien-être sur fond de grisaille. Vous y verrez défiler votre vie monotone, heureusement suspendue à la promesse d’un grand bonheur croisé in extremis. La référence principale du film reste la psychanalyse. La sérénité est au bout du chemin, avec son secret : apprendre à s’aimer pour aimer quelqu’un d’autre.
 
 **Question 28.** Quelle tendance est dans l'air du temps ?
 
@@ -804,8 +804,8 @@ Cédric Klapisch’s new film contributes in its own way to this wave of well-be
 
 On assiste aujourd’hui à la naissance d’==une véritable géopolitique du sport==, caractérisée par trois éléments :
 - l’intégration du sport et des rencontres sportives internationales dans les réalités et les dynamiques internationales ;
-- la place de plus en plus importante ==des instances internationales du sport et des athlètes dans les questions diplomatiques== bi ou multilatérales ;
-- la multiplication d’==acteurs internationaux non-sportifs, qui s’emparent du sport comme moyen d’action== et l’utilisent comme ==un élément moteur de politique étrangère==.
+- la place de plus en plus importante des instances internationales du sport et des athlètes dans les questions diplomatiques bi ou multilatérales ;
+- la multiplication d’acteurs internationaux non-sportifs, qui s’emparent du sport comme moyen d’action et l’utilisent comme un élément moteur de politique étrangère.
 
 **Question 27.** Quel est l'objectif de ce texte ?
 
@@ -837,7 +837,7 @@ We are witnessing the emergence of a genuine geopolitics of sport, characterized
 
 **A.** The writer notes that athletes are more involved in diplomacy. There’s no judgement that they ought to stay out of it.
 
-**B.** The writer lists examples of sport being used in *questions diplomatiques* and as a tool of *politique étrangère*. **The aim is to describe the links between sport and international politics**, without arguing for or against them.
+**B.** *Géopolitique* is about relations between countries. Here the writer describes how athletes take part in diplomacy and how sport can serve a country’s foreign policy. **The aim is to describe the links between sport and international politics.**
 
 **C.** The last point is about using sport in foreign policy. It says nothing about exploiting athletes’ images, let alone condemning it.
 
@@ -869,7 +869,7 @@ We are witnessing the emergence of a genuine geopolitics of sport, characterized
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Depuis quelque temps, le culte du « bien vieillir » s’ajoute à celui de l’idéal esthétique et du jeunisme. En France, des chercheurs en sciences humaines se demandent s’il ne s’apparente pas à une idéologie tyrannique qui culpabilise de nombreuses personnes âgées, comme l’expliquent le sociologue Michel Billé et le philosophe Didier Martz : « ==L’injonction est discrète et pénètre progressivement nos mentalités==, ==s’insinue dans notre quotidien== : chez le docteur et dans notre assiette, dans nos vêtements et dans le rapport que nous avons avec notre corps, dans les multiples publications sur la vieillesse et dans les médias. »
+Depuis quelque temps, le culte du « bien vieillir » s’ajoute à celui de l’idéal esthétique et du jeunisme. En France, des chercheurs en sciences humaines se demandent s’il ne s’apparente pas à une idéologie tyrannique qui culpabilise de nombreuses personnes âgées, comme l’expliquent le sociologue Michel Billé et le philosophe Didier Martz : « ==L’injonction est discrète et pénètre progressivement nos mentalités==, s’insinue dans notre quotidien : chez le docteur et dans notre assiette, dans nos vêtements et dans le rapport que nous avons avec notre corps, dans les multiples publications sur la vieillesse et dans les médias. »
 D’après lepoint.fr
 
 **Question 26.** Qu'apprend-on sur le culte du « bien vieillir » ?
@@ -932,8 +932,8 @@ For some time, the cult of “ageing well” has joined the cult of beauty ideal
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-C’est le défi quotidien du consommateur soucieux de son alimentation. ==Comment déchiffrer ce qui se cache derrière les sigles et les obscurs tableaux des étiquettes== ?
-En France, l’État a bien décidé la mise en place d’==un affichage simple, le Nutri-score==, qui, ==avec une lettre et une couleur, informe le consommateur sur la qualité nutritionnelle d’un produit==. Mais vous le verrez peu dans les rayons : son utilisation facultative est basée sur le volontariat de l’industrie agroalimentaire.
+C’est le défi quotidien du consommateur soucieux de son alimentation. Comment déchiffrer ce qui se cache derrière les sigles et les obscurs tableaux des étiquettes ?
+En France, l’État a bien décidé la mise en place d’==un affichage simple==, le Nutri-score, qui, avec une lettre et une couleur, informe le consommateur sur la qualité nutritionnelle d’un produit. Mais vous le verrez peu dans les rayons : son utilisation facultative est basée sur le volontariat de l’industrie agroalimentaire.
 
 **Question 25.** Qu'apprend-on sur l'affichage du Nutri-Score ?
 
@@ -963,7 +963,7 @@ In France, the state decided to introduce a simple label, the Nutri-Score, which
 
 **A.** *Facultative* means optional. Companies can choose whether to put the Nutri-Score on their products.
 
-**B.** The passage contrasts confusing abbreviations and tables with a *“simple”* label that uses one letter and one colour to show nutritional quality. **That makes label information easier to understand.**
+**B.** The Nutri-score is *un affichage simple*, a simple way to show nutritional quality. A letter and a colour give shoppers information at a glance instead of making them decipher a table of figures. **That makes the label easier to read.**
 
 **C.** *L’État a bien décidé* identifies who introduced the system: the government. Manufacturers only decide whether to use it.
 
@@ -1057,7 +1057,7 @@ The CEO of SEB admitted that he no longer expected significant growth in Western
 <summary>Document et question</summary>
 
 Faire des horaires à rallonge, venir travailler même malade... Depuis quelques années, le présentéisme — une présence excessive au travail — s’étend dans les entreprises. En cause : une idée typiquement française selon laquelle la valeur de son travail dépend du nombre d’heures qu’on y passe.
-Favorisé par la crainte de perdre son emploi, le présentéisme est un phénomène difficile à repérer, mais qui représente un vrai danger pour les salariés et les entreprises. Contrairement à ce que l’on croit souvent, ==un salarié trop présent risque d’être moins efficace==, car ==il s’épuisera avec des horaires trop importants, perdra sa concentration et sera démotivé==.
+Favorisé par la crainte de perdre son emploi, le présentéisme est un phénomène difficile à repérer, mais qui représente un vrai danger pour les salariés et les entreprises. Contrairement à ce que l’on croit souvent, ==un salarié trop présent risque d’être moins efficace==, car il s’épuisera avec des horaires trop importants, perdra sa concentration et sera démotivé.
 
 **Question 23.** Qu'apprend-on sur le présentéisme ?
 
@@ -1181,7 +1181,7 @@ Across the Channel, a young MP attracted the attention of the media and photogra
 <summary>Document et question</summary>
 
 Envie de faire le clown ?
-Pendant les vacances de Pâques, ==l’équipe d’animateurs du centre de loisirs dessinera chaque jour sur les joues des enfants des animaux marins== : hippocampes, phoques, manchots, poissons clowns...
+Pendant les vacances de Pâques, l’équipe d’animateurs du centre de loisirs ==dessinera chaque jour sur les joues des enfants== des animaux marins : hippocampes, phoques, manchots, poissons clowns...
 
 **Question 21.** Quelle activité proposera-t-on aux enfants pendant les vacances de Pâques ?
 
@@ -1244,7 +1244,7 @@ During the Easter holidays, the activity-centre staff will paint sea animals on 
 <summary>Document et question</summary>
 
 SOCIÉTÉ
-Plus que jamais peut-être, ==des lycéens, étudiants, jeunes travailleurs== sont nombreux à consacrer une partie de leur activité, souvent bénévolement, ==aux plus âgés==. Tout au long de la semaine, ils passent ==faire un brin de causette==, histoire de ==tenir compagnie à ces personnes isolées==, délaissées par leur famille. ==Rencontrer des jeunes n’est-il pas le plus sûr moyen de conserver un semblant de vie sociale== ?
+Plus que jamais peut-être, des lycéens, étudiants, jeunes travailleurs sont nombreux à consacrer une partie de leur activité, souvent bénévolement, aux plus âgés. Tout au long de la semaine, ils passent faire un brin de causette, ==histoire de tenir compagnie à ces personnes isolées==, délaissées par leur famille. Rencontrer des jeunes n’est-il pas le plus sûr moyen de conserver un semblant de vie sociale ?
 
 **Question 20.** Pourquoi certains jeunes consacrent-ils du temps aux personnes âgées ?
 
@@ -1272,7 +1272,7 @@ Perhaps more than ever, many high-school students, university students and young
 
 **Answer: A**
 
-**A.** The young visitors stop by to *faire un brin de causette*, or have a chat, so older people who are isolated have regular company. **The visits build a connection between generations.**
+**A.** *Histoire de* means “in order to.” It tells us why the young people stop by for a chat: *tenir compagnie à ces personnes isolées*, to keep isolated older people company. **Those regular chats build a bond between the young visitors and the older people.** That’s the *lien entre générations*.
 
 **B.** Some visitors are students, but others already work. What they share is a wish to keep older people company, not a course requirement.
 
@@ -1306,11 +1306,11 @@ Perhaps more than ever, many high-school students, university students and young
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-==Dora Bruder==, publié en 1997, est considéré comme l’un des meilleurs romans de Patrick Modiano. L’écrivain aime fouiller l’histoire de la capitale et fréquente de nombreuses bibliothèques. Un jour, ==il tombe sur une annonce== parue le 31 décembre 1941 dans Paris-soir :
+Dora Bruder, publié en 1997, est considéré comme l’un des meilleurs romans de Patrick Modiano. L’écrivain aime fouiller l’histoire de la capitale et fréquente de nombreuses bibliothèques. Un jour, ==il tombe sur une annonce== parue le 31 décembre 1941 dans Paris-soir :
 
-« ==On recherche une jeune fille==, ==Dora Bruder==, 15 ans, 1m55, visage ovale, yeux gris marron, manteau sport gris. Adresser toute indication à M. et Mme Bruder, 41, boulevard Ornano, Paris. »
+« On recherche une jeune fille, Dora Bruder, 15 ans, 1m55, visage ovale, yeux gris marron, manteau sport gris. Adresser toute indication à M. et Mme Bruder, 41, boulevard Ornano, Paris. »
 
-==Modiano va alors s’attacher à lever le mystère de cette disparition== en entraînant le lecteur dans les rues du 18e arrondissement.
+==Modiano va alors s’attacher à lever le mystère de cette disparition en entraînant le lecteur== dans les rues du 18e arrondissement.
 
 **Question 19.** Que fait le journaliste dans cet extrait ?
 
@@ -1376,7 +1376,7 @@ Modiano then sets out to solve the mystery of her disappearance, taking the read
 
 Les Français aiment les chats
 
-Il faut dire que l’animal ==colle à son époque== : ==un minimum de contraintes pour un maximum de plaisir== ! Avec lui, ==pas de promenades obligatoires, un encombrement dérisoire, un appétit modéré== et ==la satisfaction d’avoir un petit tigre domestique et affectueux chez soi==. Toutes les raisons sont bonnes pour accueillir ce petit animal dans nos foyers.
+Il faut dire que l’animal colle à son époque : ==un minimum de contraintes pour un maximum de plaisir== ! Avec lui, pas de promenades obligatoires, un encombrement dérisoire, un appétit modéré et la satisfaction d’avoir un petit tigre domestique et affectueux chez soi. Toutes les raisons sont bonnes pour accueillir ce petit animal dans nos foyers.
 
 **Question 18.** Qu'est-ce qui caractérise le chat dans la société contemporaine ?
 
@@ -1409,9 +1409,9 @@ It has to be said that this animal suits the times: minimal demands for maximum 
 
 **B.** Having an affectionate animal is presented as a pleasure. That’s not evidence that people generally lack affection.
 
-**C.** No compulsory walks, little space needed, yet plenty of affection. That’s *un minimum de contraintes pour un maximum de plaisir*: **a lot of enjoyment for very little effort.**
+**C.** *Un minimum de contraintes* means very few demands on the owner, while *un maximum de plaisir* means a great deal of enjoyment. **People want a lot of pleasure for very little effort.** That’s the idea behind *la quête du bonheur facile*.
 
-**D.** *Minimum* and *maximum* pull in opposite directions. The appeal is getting as much pleasure as possible for as little effort as possible, not equal amounts of each.
+**D.** The writer doesn’t say people want to balance two competing needs. They want as few chores as possible and as much enjoyment as possible.
 
 </details>
 
@@ -1438,7 +1438,7 @@ It has to be said that this animal suits the times: minimal demands for maximum 
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Le festival de la bande dessinée== aura lieu les 6 et 7 février à Paris. Il y aura plus de cent nouveautés à découvrir. Vous pourrez aussi visiter une exposition sur l’histoire de la bande dessinée et ==rencontrer des auteurs==.
+Le ==festival de la bande dessinée== aura lieu les 6 et 7 février à Paris. Il y aura plus de cent nouveautés à découvrir. Vous pourrez aussi visiter une exposition sur l’histoire de la bande dessinée et ==rencontrer des auteurs==.
 
 Entrée gratuite.
 
@@ -1476,7 +1476,7 @@ Registration on the site www.festivalbd@paris.com.
 
 **A.** The new releases are at the festival. The only action linked to the website is *inscriptions*, signing up.
 
-**B.** *Rencontrer des auteurs* means meeting the people who create the comics. **The chance to speak with comic artists** is the closest match. The notice doesn’t specify which creators will be there.
+**B.** At a *festival de la bande dessinée*, the *auteurs* are the people who create comics. *Rencontrer* means you can meet them in person. **Speaking to comic artists is the closest match**, though the notice doesn’t say whether the creators will be illustrators, writers or both.
 
 **C.** *Entrée gratuite* means admission is free. Visitors can register online, but there’s no ticket to pay for.
 
@@ -1507,9 +1507,9 @@ Registration on the site www.festivalbd@paris.com.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Au collège il est possible d’utiliser les appareils numériques que possèdent les élèves et les enseignants. Un professeur explique qu’il lui arrive d’==utiliser son portable en classe lorsque les élèves lui posent des questions auxquelles il n’a pas la réponse==.
+Au collège il est possible d’utiliser les appareils numériques que possèdent les élèves et les enseignants. Un professeur explique qu’il lui arrive d’utiliser son portable en classe lorsque les élèves lui posent des questions auxquelles il n’a pas la réponse.
 
-Souvent, il s’en sert aussi pour ==lancer une réflexion pendant un cours==. Il demande aux élèves de ==chercher par eux-mêmes une information sur Internet== afin qu’ils puissent se rendre compte de tout le savoir auquel ils ont accès. Ils peuvent ainsi réaliser qu’un portable ne sert pas seulement à regarder des vidéos ou à envoyer des messages aux copains.
+Souvent, ==il s’en sert aussi pour lancer une réflexion pendant un cours==. Il demande aux élèves de chercher par eux-mêmes une information sur Internet afin qu’ils puissent se rendre compte de tout le savoir auquel ils ont accès. Ils peuvent ainsi réaliser qu’un portable ne sert pas seulement à regarder des vidéos ou à envoyer des messages aux copains.
 
 **Question 16.** Quelle est l'opinion de cet enseignant sur le portable en classe ?
 
@@ -1573,7 +1573,7 @@ He also often uses it to start a discussion during a lesson. He asks students to
 
 Vous pensez qu’il est un peu fou de partir en bateau avec des enfants? Clément, Marine et leurs deux filles de six et deux ans devraient vous inspirer. Tous les quatre ou à plusieurs familles, ils maintiennent le rythme d’une croisière par an.
 
-« Des vacances où ==on déconnecte à l’instant même où on pose le pied sur le pont== », dit Clément. « ==Une vie en contact permanent avec la nature, l’océan, les côtes sauvages, les dauphins== ...» rajoute Marine.
+« Des vacances où ==on déconnecte== à l’instant même où on pose le pied sur le pont », dit Clément. « ==Une vie en contact permanent avec la nature, l’océan==, les côtes sauvages, les dauphins ...» rajoute Marine.
 
 **Question 15.** Selon Marine et Clément, que permettent des vacances en bateau ?
 
@@ -1635,7 +1635,7 @@ Do you think it is a little crazy to go sailing with children? Clément, Marine,
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Adoptées séparément à la naissance, des jumelles indonésiennes ==se sont retrouvées 29 ans plus tard en Suède==. ==Elles habitaient à 40 km l’une de l’autre== mais ne le savaient pas. Leurs parents adoptifs avaient été informés de leur lien de parenté mais avaient arrêté leurs recherches. C’est un message posté sur Facebook par l’une des jumelles qui a permis leur rencontre. Elles sont l’une et l’autre enseignantes !
+Adoptées séparément à la naissance, des jumelles indonésiennes se sont retrouvées 29 ans plus tard ==en Suède==. ==Elles habitaient à 40 km l’une de l’autre== mais ne le savaient pas. Leurs parents adoptifs avaient été informés de leur lien de parenté mais avaient arrêté leurs recherches. C’est un message posté sur Facebook par l’une des jumelles qui a permis leur rencontre. Elles sont l’une et l’autre enseignantes !
 
 **Question 14.** Qu'est-ce que ces jumelles ont en commun ?
 
@@ -1695,9 +1695,9 @@ Adopted separately at birth, Indonesian twin sisters found each other 29 years l
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Selon une étude, les salariés passent chaque jour en moyenne une heure et demie à surfer au bureau et y consacrent un peu plus d’une demi-heure à un usage professionnel, contre 53 minutes à des fins personnelles. ==L’étude chiffre cette « chute de productivité » à 12,4%==.
+Selon une étude, les salariés passent chaque jour en moyenne une heure et demie à surfer au bureau et y consacrent un peu plus d’une demi-heure à un usage professionnel, contre 53 minutes à des fins personnelles. L’étude chiffre cette « ==chute de productivité== » à 12,4%.
 
-Concrètement, ==l’utilisation personnelle d’Internet au travail coûterait 26 jours par an à l’entreprise, soit près d’un mois de travail== !
+Concrètement, l’utilisation personnelle d’Internet au travail coûterait 26 jours par an à l’entreprise, soit près d’un mois de travail !
 
 En comparant les catégories de sites les plus consultés entre 2010 et 2011, on remarque que les sites de jeux en ligne gagnent 5%, tandis que la vidéo progresse, elle, de 3%.
 
@@ -1763,7 +1763,7 @@ Comparing the categories of most-visited sites between 2010 and 2011, we see tha
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Du 30 décembre au 15 janvier, dans les magasins Jouons à tous les âges, les produits des rayons vélos et jeux vidéo sont à -50%. ==Pour chaque achat, 2 euros seront donnés à Apprendre mieux à l’école==, ==une association== qui s’occupe d’enfants de 6 à 15 ans.
+Du 30 décembre au 15 janvier, dans les magasins Jouons à tous les âges, les produits des rayons vélos et jeux vidéo sont à -50%. Pour chaque achat, ==2 euros seront donnés à Apprendre mieux à l’école, une association== qui s’occupe d’enfants de 6 à 15 ans.
 
 **Question 12.** Qu'est-ce que cette publicité annonce ?
 
@@ -1823,7 +1823,7 @@ From December 30 to January 15, products in the bicycle and video-game sections 
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Au mois de mai, les élèves des classes de première du lycée Louise Michel partent une semaine en Angleterre. ==Pour payer une partie de leur voyage==, ils organisent samedi prochain un concours gastronomique dans le gymnase. Venez voter pour le meilleur plat ! ==Entrée : 5 euros par personne==.
+Au mois de mai, les élèves des classes de première du lycée Louise Michel partent une semaine en Angleterre. ==Pour payer une partie de leur voyage==, ils organisent samedi prochain un concours gastronomique dans le gymnase. Venez voter pour le meilleur plat ! Entrée : 5 euros par personne.
 
 **Question 11.** Qu'est-ce que les élèves de première veulent faire ?
 
@@ -1883,7 +1883,7 @@ In May, the students in the première classes at Lycée Louise Michel are going 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Quand vous cuisinez, ==prévoyez de grandes quantités et préparez ainsi plusieurs repas en une fois, c’est plus économique==. Pour ne pas manger le même plat deux fois de suite, congelez-en une partie pour un autre jour.
+Quand vous cuisinez, prévoyez de grandes quantités et ==préparez ainsi plusieurs repas en une fois, c’est plus économique==. Pour ne pas manger le même plat deux fois de suite, congelez-en une partie pour un autre jour.
 
 **Question 10.** Qu'est-ce que cet article explique ?
 
@@ -1943,7 +1943,7 @@ When you cook, plan to make large quantities so you can prepare several meals at
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Le soin== d’origine naturelle « Nuit sommeil » est étudié pour ==les peaux fragiles==. ==Il corrige les signes de fatigue et réveille votre visage==. Votre peau est parfaite, même en plein hiver.
+Le soin d’origine naturelle « Nuit sommeil » est étudié pour ==les peaux fragiles==. ==Il corrige les signes de fatigue et réveille votre visage==. Votre peau est parfaite, même en plein hiver.
 
 **Question 9.** Qu'est-ce que « Nuit Sommeil » ?
 
@@ -2003,7 +2003,7 @@ The natural skincare product “Nuit sommeil” is designed for delicate skin. I
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Vous avez envie d’une expérience de vacances différente ? Vous ne voulez pas dépenser d’argent ? C’est facile : ==partez vivre chez une autre famille pour un week-end ou un été==. ==L’autre famille habitera chez vous== ! Pour plus d’informations, rendez-vous sur www.faitescommechezvous.fr.
+Vous avez envie d’une expérience de vacances différente ? Vous ne voulez pas dépenser d’argent ? C’est facile : ==partez vivre chez une autre famille== pour un week-end ou un été. ==L’autre famille habitera chez vous== ! Pour plus d’informations, rendez-vous sur www.faitescommechezvous.fr.
 
 **Question 8.** Qu'est-ce que ce site propose ?
 
@@ -2136,7 +2136,7 @@ De cannelle@lilo.com
 
 Salut Elke,
 
-C’est bientôt la fête de nos 20 ans de mariage ! Beaucoup d’invités viendront avec ==leurs enfants==. Comme tu adores ==les petits==, ==pourrais-tu t’occuper d’eux en journée== ? Quand ils seront couchés, nous pourrons danser tous ensemble ! Merci, bisous.
+C’est bientôt la fête de nos 20 ans de mariage ! Beaucoup d’invités viendront avec ==leurs enfants==. Comme tu adores les petits, ==pourrais-tu t’occuper d’eux== en journée ? Quand ils seront couchés, nous pourrons danser tous ensemble ! Merci, bisous.
 
 Cannelle
 
@@ -2209,7 +2209,7 @@ Vous êtes passionné de photographie et vous voulez partager vos créations ?
 
 ==Inscrivez-vous au Prix du « Petit Reporter »== : envoyez une photo sur le thème de l’amitié au club « Images » !
 
-==Un appareil photo à gagner== ! Inscriptions : www.clubImages.fr/Prix_PetitReporter
+Un appareil photo à gagner ! Inscriptions : www.clubImages.fr/Prix_PetitReporter
 
 **Question 5.** Que propose le club « Images » ?
 
@@ -2242,7 +2242,7 @@ A camera to be won! Registration: www.clubImages.fr/Prix_PetitReporter
 
 **A.** The camera is *à gagner*, “to be won”. It’s a prize, not equipment for sale at a discount.
 
-**B.** *Envoyez une photo* tells you how to enter. *Un appareil photo à gagner* tells you there’s a camera to win. **Submitting a photo for a chance to win a prize means entering a contest.**
+**B.** *Inscrivez-vous* means “sign up.” The club invites readers to enter the *Prix du « Petit Reporter »* by sending a photo. There’s a camera to win, so **this is an invitation to enter a competition**.
 
 **C.** Sharing a photograph here means sending it to the club. Nothing in the notice arranges a meeting with professional photographers.
 
@@ -2275,7 +2275,7 @@ A camera to be won! Registration: www.clubImages.fr/Prix_PetitReporter
 
 COLLÈGE S. VEIL — CONCERT CHANT ET MUSIQUE POUR TOUS
 
-Le 20 mai à 20h00, ==venez écouter vos enfants et leurs professeurs de musique chanter et jouer== de leurs instruments.
+Le 20 mai à 20h00, ==venez écouter vos enfants== et leurs professeurs de musique chanter et jouer de leurs instruments.
 
 Entrée : minimum 5€.
 
@@ -2418,7 +2418,7 @@ Jean
 
 Message reçu
 
-==J’ai faim==. ==J’achète une pizza ou tu prépares quelque chose== ?
+==J’ai faim==. J’achète une pizza ou tu prépares quelque chose ?
 
 **Question 2.** Que veut la personne ?
 
@@ -2453,7 +2453,7 @@ I’m hungry. Shall I buy a pizza, or will you make something?
 
 **C.** *J’ai faim* tells you what the speaker needs. Buying a pizza and having someone make a meal are two ways to meet that need: **the speaker wants to eat.**
 
-**D.** Going out isn’t the point. The speaker would be just as happy to eat something the other person makes at home.
+**D.** The speaker might go out to buy pizza, but *tu prépares quelque chose* offers another way to eat. Going out isn’t the goal.
 
 </details>
 
@@ -2483,7 +2483,7 @@ Bonjour madame Medina,
 
 Sauf erreur, nous n’avons pas reçu ==le certificat médical et la photocopie de votre carte d’identité== pour compléter votre dossier d’inscription au club de judo.
 
-==Merci de nous les envoyer rapidement==, par courrier ou par mail.
+==Merci de nous les envoyer== rapidement, par courrier ou par mail.
 
 La secrétaire
 

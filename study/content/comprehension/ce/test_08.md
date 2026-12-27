@@ -64,11 +64,11 @@ In Q31 and Q35, try giving the people in the text a choice. Who decides how to d
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-L’expression « management des savoirs » peut paraître paradoxale. Tout d’abord, ==les savoirs, comparativement aux ressources matérielles, semblent moins contrôlables parce que plus évanescents==. ==Comment en effet parvenir à gérer une chose aussi insaisissable que le savoir== ?
+L’expression « management des savoirs » peut paraître paradoxale. Tout d’abord, les savoirs, comparativement aux ressources matérielles, semblent moins contrôlables parce que plus évanescents. ==Comment en effet parvenir à gérer une chose aussi insaisissable que le savoir== ?
 
 Ensuite, le management évoque des règles et procédés organisationnels alors que les savoirs sont plutôt en position de force et, en tout état de cause, refuseraient d’être dirigés et contraints dans des règles standard.
 
-==Pourtant, il est de plus en plus communément admis que les savoirs doivent être gérés== comme les ressources matérielles : ==c’est même là que réside désormais la clé [de la] compétitivité des entreprises==.
+Pourtant, il est de plus en plus communément admis que ==les savoirs doivent être gérés== comme les ressources matérielles : ==c’est même là que réside désormais la clé [de la] compétitivité des entreprises==.
 
 **Question 39.** Quelle est la particularité de l’expression « management des savoirs » ?
 
@@ -139,7 +139,7 @@ Yet it is increasingly accepted that knowledge must be managed like material res
 
 Sauf qu’entre le jeune pompier Roméo et l’infirmière Juliette, victime de la cruauté de son compagnon, le chemin tracé par Agnès Ledig dans son roman Pars avec lui est plein de pudeur, riche de personnages ordinaires, mais surprenants, vrais, mais imprévisibles, dans une France provinciale qu’on décrit trop peu.
 
-==Il y a chez eux une envie de dire, d’avouer ce qui fut trop longtemps caché==. ==Ainsi l’histoire se fait-elle peu à peu libération et rédemption==. Avec un art direct et familier de conteuse, l’auteure offre à ses personnages un espoir, un bonheur encore possible.
+Il y a chez eux une envie de dire, d’avouer ce qui fut trop longtemps caché. ==Ainsi l’histoire se fait-elle peu à peu libération et rédemption==. Avec un art direct et familier de conteuse, l’auteure offre à ses personnages un espoir, un bonheur encore possible.
 
 **Question 38.** D’après la critique, quel est l’atout principal du roman d’Agnès Ledig ?
 
@@ -176,7 +176,7 @@ They feel a desire to speak, to admit what has been hidden for too long. Little 
 
 **C.** The reviewer appreciates a rarely depicted provincial setting. The final praise, however, concerns what becomes possible for Roméo and Juliette, not local customs.
 
-**D.** At first the characters are weighed down by their past. As they speak about what was hidden, the story becomes one of *libération*. **Their growing freedom** is the *émancipation* in D, and *peu à peu* shows it happening over the course of the story.
+**D.** The reviewer calls the story a *libération*: the characters break free from the weight of their past. *Peu à peu* means “little by little.” **The characters gradually win their freedom as the story unfolds.** That’s what *l’émancipation des héros* describes.
 
 </details>
 
@@ -206,9 +206,9 @@ They feel a desire to speak, to admit what has been hidden for too long. Little 
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand, est l’un des actes fondateurs de la dynastie capétienne et l’un des épisodes les plus célèbres du ==« roman national » français==. Du XIIIe siècle à nos jours, elle a été à l’origine de multiples légendes que le spécialiste du monde médiéval, Dominique Barthélemy, confronte à la réalité des faits.
+La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand, est l’un des actes fondateurs de la dynastie capétienne et l’un des épisodes les plus célèbres du « roman national » français. Du XIIIe siècle à nos jours, elle a été à l’origine de multiples légendes que le spécialiste du monde médiéval, Dominique Barthélemy, confronte à la réalité des faits.
 
-À l’issue d’une enquête approfondie, il décrit ==un affrontement plus modeste et moins épique== que celui ==construit et enrichi au gré des nécessités politiques==. Ainsi, il nous invite à poursuivre la réflexion sur ==l’idée que les Français se font d’eux-mêmes==.
+À l’issue d’une enquête approfondie, il décrit un affrontement plus modeste et moins épique que celui construit et enrichi au gré des nécessités politiques. Ainsi, ==il nous invite à poursuivre la réflexion sur l’idée que les Français se font d’eux-mêmes==.
 
 **Question 37.** Selon l’article, que fait Dominique Barthélemy ?
 
@@ -241,7 +241,7 @@ After an in-depth investigation, he describes a more modest and less epic confro
 
 **B.** Legends are part of his evidence. He compares many versions across centuries with the facts, then asks a broader question than where one legend came from.
 
-**C.** Political needs helped turn a modest clash into an epic. *Ainsi* connects that retelling to *l’idée que les Français se font d’eux-mêmes*. **He asks how the stories people tell about their past shape their sense of who they are.**
+**C.** *L’idée que les Français se font d’eux-mêmes* means “how French people see themselves.” By comparing the real battle with the heroic story told about it, Barthélemy asks **how that story helped shape French people’s sense of who they are**. That’s *la construction identitaire*.
 
 **D.** His account makes the battle *moins épique*. That challenges the heroic version rather than adding to its grandeur.
 
@@ -276,7 +276,7 @@ Les champs de mise en œuvre des robots sont légion : production, services, ges
 
 Un univers professionnel où tout serait régi par des robots ? Voilà qui est encore loin de la réalité.
 
-Si l’automatisation a fait disparaître des emplois, elle en a aussi créé d’autres. ==Surtout, elle a bouleversé le fonctionnement de l’entreprise==, faisant peser une forte pression sur ==les salariés, tenus de maintenir la continuité de la production dans des processus toujours plus complexes==.
+Si l’automatisation a fait disparaître des emplois, elle en a aussi créé d’autres. Surtout, ==elle a bouleversé le fonctionnement de l’entreprise==, faisant peser une forte pression sur les salariés, tenus de maintenir la continuité de la production dans des processus toujours plus complexes.
 
 **Question 36.** Quelle est la conséquence de la robotisation dans le monde professionnel ?
 
@@ -313,7 +313,7 @@ Although automation has eliminated jobs, it has also created others. Above all, 
 
 **C.** Jobs have been both lost and created. Without figures for each, you can’t conclude that rising unemployment has been stopped.
 
-**D.** After *surtout*, the writer describes what companies now require of people: keeping production going through increasingly complex operations. **That changes the way work is organized and the demands placed on staff.**
+**D.** *Bouleversé le fonctionnement de l’entreprise* means radically changed how a company runs. Employees now have to keep production going through increasingly complex operations. **Automation has changed how work is organized.**
 
 </details>
 
@@ -344,7 +344,7 @@ Although automation has eliminated jobs, it has also created others. Above all, 
 
 Que pensent les Français de la mobilité territoriale ?
 
-Si la mobilité n’est ni bonne, ni mauvaise en soi, elle peut être perçue de manière radicalement différente en fonction des circonstances dans lesquelles elle se réalise et ==surtout au fait d’être choisie ou non==.
+Si la mobilité n’est ni bonne, ni mauvaise en soi, elle peut être perçue de manière radicalement différente en fonction des circonstances dans lesquelles elle se réalise et surtout au fait d’être choisie ou non.
 
 Des mobilités personnelles, professionnelles et spatiales, ==voulues et recherchées, peuvent être un facteur d’épanouissement individuel et professionnel pour certains groupes favorisés==, alors qu’elles peuvent être un facteur de précarité pour les groupes défavorisés, notamment si elles sont subies.
 
@@ -419,7 +419,7 @@ Depuis quelque temps, la conscience écologique s’est considérablement aiguis
 
 En conséquence, les projets de logement 100 % écologiques deviennent l’obsession de tous les cabinets d’architectes : construction basse consommation, rénovation énergétique, maison passive…
 
-==Il s’agit maintenant d’adapter l’offre du marché et d’élargir les domaines de compétences des professionnels, notamment au sein des entreprises de construction==. D’autant plus que, selon un grand nombre de spécialistes, la construction…
+Il s’agit maintenant d’adapter l’offre du marché et d’==élargir les domaines de compétences des professionnels==, notamment au sein des entreprises de construction. D’autant plus que, selon un grand nombre de spécialistes, la construction…
 
 **Question 34.** Selon l’auteur, quel est le défi principal dans le développement de la bioconstruction ?
 
@@ -490,9 +490,9 @@ The task now is to adapt what the market offers and broaden professionals’ ski
 
 C’est un étonnant phénomène, appelé couronne de timidité : le feuillage de certains arbres n’entre jamais en contact avec celui des autres, créant des frontières entre les feuilles, des chemins de lumière.
 
-Dans certaines forêts, en observant les cimes des arbres, un labyrinthe de lumière se dessine entre les feuillages, ==comme si les arbres laissaient volontairement une barrière polie== d’une trentaine de centimètres pour éviter d’entrer en contact.
+Dans certaines forêts, en observant les cimes des arbres, un labyrinthe de lumière se dessine entre les feuillages, comme si les arbres laissaient volontairement une barrière polie d’une trentaine de centimètres pour éviter d’entrer en contact.
 
-Cet espace laisserait filtrer la lumière, essentielle à la photosynthèse et à la survie des sous-bois, et permettait également d’éviter des contagions, qu’il s’agisse de maladies ou d’insectes non volants. ==Une même espèce d’arbres s’entendait donc pour créer un environnement propice à la survie du groupe dans son ensemble.==
+Cet espace laisserait filtrer la lumière, essentielle à la photosynthèse et à la survie des sous-bois, et permettait également d’éviter des contagions, qu’il s’agisse de maladies ou d’insectes non volants. ==Une même espèce d’arbres s’entendait donc pour créer un environnement propice à la survie du groupe== dans son ensemble.
 
 **Question 33.** Que constate l’auteur du texte sur les arbres ?
 
@@ -560,7 +560,7 @@ This space is thought to let through the light essential for photosynthesis and 
 
 Depuis un an, l’association du Théâtre de la Poudrerie, située à Sevran, à quelques kilomètres de Paris, organise des représentations gratuites à domicile d’une pièce inédite. Pour cela, l’association a convié une auteure professionnelle à venir en résidence pour l’écrire. Elle a recueilli le témoignage d’une trentaine d’habitantes sur le thème du pouvoir féminin, puis écrit son texte à partir de cette matière première.
 
-L’enjeu pour cette association est que les spectateurs s’approprient la pièce : ==quand il y a un phénomène d’identification, la parole se libère lors de la rencontre qui suit la représentation==. Ce phénomène est amplifié par ==ce cadre intimiste qui favorise le rapprochement des spectateurs et des comédiens==.
+L’enjeu pour cette association est que les spectateurs s’approprient la pièce : quand il y a un phénomène d’identification, ==la parole se libère lors de la rencontre qui suit la représentation==. Ce phénomène est amplifié par ce cadre intimiste qui favorise ==le rapprochement des spectateurs et des comédiens==.
 
 **Question 32.** Quel objectif poursuit cette association avec ce projet ?
 
@@ -627,9 +627,9 @@ The association’s aim is for audience members to make the play their own: when
 
 Là où leurs prédécesseurs rêvaient d’un contrat à durée indéterminée, les Milléniaux (génération née entre 1980 et 2000) sont en quête d’expériences diversifiées. Beaucoup ont déjà connu le chômage et ont conscience de l’obsolescence de leurs compétences et de leur diplôme, d’où leur sentiment de n’avoir rien à perdre.
 
-==L’heure n’est plus à la relation de subordination, mais à la coopération.== Au quotidien, il y a de quoi déconcentrer les managers… ==Un Millénial accepte qu’on lui explique le sens du travail, mais pas la manière de le faire.==
+==L’heure n’est plus à la relation de subordination, mais à la coopération.== Au quotidien, il y a de quoi déconcentrer les managers… Un Millénial accepte qu’on lui explique le sens du travail, mais pas la manière de le faire.
 
-Face à ces collaborateurs qui font rimer le bien-être professionnel avec connexion, confiance, autonomie et flexibilité, ==il faut en finir avec le syndrome de la hiérarchie pyramidale==.
+Face à ces collaborateurs qui font rimer le bien-être professionnel avec connexion, confiance, autonomie et flexibilité, il faut en finir avec le syndrome de la hiérarchie pyramidale.
 
 **Question 31.** Qu’apprend-on sur les Milléniaux dans le monde du travail ?
 
@@ -765,7 +765,7 @@ Whether or not the participants had any musical experience, they all preferred t
 <details lang="fr" markdown="1" data-layout="book">
 <summary>Document et question</summary>
 
-Les gens empilaient les objets dans les chariots de métal, avec frénésie. Ils avaient des visages sérieux, contractés, et leurs paupières battaient de façon anormalement lente. Les femmes tendaient les mains vers les étals. ==On aurait dit que les gens ne savaient plus ce qu’ils faisaient.==
+Les gens empilaient les objets dans les chariots de métal, avec frénésie. Ils avaient des visages sérieux, contractés, et leurs paupières battaient de façon anormalement lente. Les femmes tendaient les mains vers les étals. On aurait dit que les gens ne savaient plus ce qu’ils faisaient.
 
 Comment l’auraient-ils su ? ==Ce n’étaient pas eux qui saisissaient la marchandise.== ==C’est la marchandise qui se collait d’elle-même à leurs mains== ; elle entrait directement dans les caddies.
 
@@ -902,7 +902,7 @@ Claude Bourguignon, an agricultural engineer, has been campaigning for more than
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-C’est vrai qu’une forme d’intensité a marqué ma filmographie. ==Je suis assez épuisée par le fait de jouer des drames==. ==Cela traverse le corps, le champ émotionnel, ça abîme==. C’est pour ça que j’essaie de ne pas faire plus d’un ou deux films par an.
+C’est vrai qu’une forme d’intensité a marqué ma filmographie. ==Je suis assez épuisée par le fait de jouer des drames==. Cela traverse le corps, le champ émotionnel, ça abîme. C’est pour ça que j’essaie de ne pas faire plus d’un ou deux films par an.
 
 Cette intensité est projetée sur moi, mais moi, j’aime aussi l’oisiveté, parfois la futilité et, avant tout, que ce soit vivant. J’aime ce qui est fou.
 
@@ -972,13 +972,13 @@ There’s an overly conventional idea going around of what an actress should be,
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Dans l’ensemble des espaces verts de la ville de Toulouse, ==les pelouses tondues régulièrement laissent place à 150 hectares de prairies urbaines, plus sauvages==.
+Dans l’ensemble des espaces verts de la ville de Toulouse, les pelouses tondues régulièrement laissent place à 150 hectares de prairies urbaines, plus sauvages.
 
 « En coupant l’herbe, on stoppe le cycle des végétaux. Or si on ne la coupe qu’une fois par an, c’est bon pour l’écosystème et ça permet l’intégration de nouvelles espèces », explique la conseillère municipale en charge des espaces verts.
 
-Seul inconvénient, ==le résultat est nettement moins esthétique==.
+Seul inconvénient, le résultat est nettement moins esthétique.
 
-« ==Au début, c’était mal compris car les gens pensaient que c’était sale==, reconnaît l’élue. Mais aujourd’hui, on voit des petites fleurs réapparaître et je ne reçois plus de courriers ».
+« Au début, c’était mal compris ==car les gens pensaient que c’était sale==, reconnaît l’élue. Mais aujourd’hui, on voit des petites fleurs réapparaître et je ne reçois plus de courriers ».
 
 **Question 26.** Pourquoi les gens écrivaient-ils à la mairie à propos des espaces verts ?
 
@@ -1046,7 +1046,7 @@ The only drawback is that the result looks considerably less attractive.
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Avec la technologie actuelle, il faut six à neuf mois pour un vol de la Terre à Mars. Pour connaître les effets de l’isolement spatial de longue durée, ==six volontaires ont joué les astronautes dans un dôme de 90 m² installé sur un volcan à Hawaï et qui faisait office de base martienne==.
+Avec la technologie actuelle, il faut six à neuf mois pour un vol de la Terre à Mars. Pour connaître les effets de l’isolement spatial de longue durée, six volontaires ==ont joué les astronautes== dans un dôme de 90 m² installé sur un volcan à Hawaï et qui ==faisait office de base martienne==.
 
 Ils en sont ressortis dimanche, épuisés, mais heureux de respirer l’air frais et de converser avec d’autres humains. Pendant un an, ils sont restés ensemble en milieu fermé (avec quelques rares sorties en combinaison spatiale), ont mangé une nourriture déshydratée et effectué des expériences pour améliorer les systèmes autonomes.
 
@@ -1083,7 +1083,7 @@ They came out on Sunday, exhausted but happy to breathe fresh air and talk to ot
 
 **C.** The volcano provides a site for the dome. The rare trips outside in spacesuits are part of life in the pretend base, not a study of craters.
 
-**D.** They *ont joué les astronautes* in a dome that *faisait office de base martienne*. **They reproduced space-mission conditions without leaving Earth.**
+**D.** *Ont joué les astronautes* means they played the role of astronauts. The dome in Hawaii *faisait office de base martienne*: it stood in for a base on Mars. **They were simulating a space mission without leaving Earth.**
 
 </details>
 
@@ -1114,9 +1114,9 @@ They came out on Sunday, exhausted but happy to breathe fresh air and talk to ot
 
 Les économistes ne sont pas tous d’accord sur les effets du vieillissement de la population sur la consommation. Certains annoncent une chute possible, dans les années à venir, de la consommation des baby-boomers (la génération de ceux qui sont nés dans les années 50 et 60).
 
-Cette réflexion s’appuie sur le fait que les baby-boomers n’ont pas assez épargné pour leur retraite. Par ailleurs, ==des baisses significatives des pensions de retraite sont probables== d’ici quelques années puisque les pays industrialisés sont en train de réformer leurs systèmes de retraite.
+Cette réflexion s’appuie sur le fait que les baby-boomers n’ont pas assez épargné pour leur retraite. Par ailleurs, des baisses significatives des pensions de retraite sont probables d’ici quelques années puisque les pays industrialisés sont en train de réformer leurs systèmes de retraite.
 
-==S’ils prennent conscience de l’ampleur des effets de ces réformes sur leur futur niveau de vie, les baby-boomers pourraient limiter leur consommation pour se constituer une épargne pour leurs vieux jours==.
+==S’ils prennent conscience de l’ampleur des effets de ces réformes sur leur futur niveau de vie, les baby-boomers pourraient limiter leur consommation== pour se constituer une épargne pour leurs vieux jours.
 
 **Question 24.** Qu’explique l’auteur sur les baby-boomers ?
 
@@ -1184,7 +1184,7 @@ If baby boomers realize how much these reforms could affect their future standar
 
 Le « Moustique urbain », c’est son nom, qui hibernait depuis octobre, s’est réveillé plus tôt. Et une fois d’attaque, les mâles sont immédiatement allés féconder les femelles, qui se sont mises à pondre frénétiquement.
 
-Là où l’on ne rit plus, c’est quand on sait que ==les larves se nourrissent de matières organiques contenues dans les eaux stagnantes usées== qui leur servent de nurseries et que, ==plus il fait chaud, plus il y a de quoi profiter==.
+Là où l’on ne rit plus, c’est quand on sait que ==les larves se nourrissent de matières organiques== contenues dans les eaux stagnantes usées qui leur servent de nurseries et que, ==plus il fait chaud, plus il y a de quoi profiter==.
 
 ==Ce qui donne des moustiques de taille XXL== qui, sans que les scientifiques sachent pourquoi, délaissent les oiseaux pour s’attaquer de préférence aux humains.
 
@@ -1400,7 +1400,7 @@ As the countryside continues to empty out, some people are moving in the opposit
 
 L’anglais est arrivé, au vingtième siècle, à ==la première place du palmarès des langues internationales==. Près de la moitié de l’humanité est concernée par cette langue, car elle est quasi obligatoire dans de nombreux secteurs d’activité.
 
-Pourtant, ==cette situation a des limites et l’anglais devra faire face à la progression d’autres langues== dans les années à venir. Les raisons sont la montée en puissance économique et industrielle de grands pays émergents, le développement d’échanges régionaux et ceux entre pays voisins.
+Pourtant, cette situation a des limites et ==l’anglais devra faire face à la progression d’autres langues== dans les années à venir. Les raisons sont la montée en puissance économique et industrielle de grands pays émergents, le développement d’échanges régionaux et ceux entre pays voisins.
 
 **Question 20.** Que dit-on de la langue anglaise dans ce texte ?
 
@@ -1468,7 +1468,7 @@ La Ligue de Football Professionnel vient d’annoncer que l’assistance vidéo 
 
 « ==Quand il y aura un but dans un stade, les gens devront attendre== », s’inquiète un ancien défenseur de première ligue.
 
-Pour lui, « ==on oublie l’essence même du football, qui est la joie, la folie==. ==On ne va même plus profiter des buts== ».
+Pour lui, « on oublie l’essence même du football, qui est la joie, la folie. On ne va même plus profiter des buts ».
 
 Généralement, un arrêt de jeu ne doit pas dépasser 30 secondes, or « actuellement on est souvent à 50 secondes parce que le système n’est pas encore tout à fait performant ».
 
@@ -1608,11 +1608,11 @@ Yet there will always be new ideas and fresh perspectives. The catch is that the
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Avec une histoire de plus de deux millénaires et une économie prospère, ==Aix-en-Provence rompt avec l’image de cité endormie== que donne son labyrinthe de ruelles colorées. ==L’activité des commerçants, galeristes, aubergistes et autres passants== offre un rythme singulier aux journées provençales, démontrant l’énergie créative de sa population cosmopolite.
+Avec une histoire de plus de deux millénaires et une économie prospère, Aix-en-Provence ==rompt avec l’image de cité endormie== que donne son labyrinthe de ruelles colorées. L’activité des commerçants, galeristes, aubergistes et autres passants offre un rythme singulier aux journées provençales, démontrant l’énergie créative de sa population cosmopolite.
 
-En plus d’un patrimoine important, la ville accueille l’élite de la danse contemporaine ; ==70 000 étudiants fréquentent les trois universités de la ville et des centaines d’entreprises occupent le pôle d’activité.==
+En plus d’un patrimoine important, la ville accueille l’élite de la danse contemporaine ; 70 000 étudiants fréquentent les trois universités de la ville et des centaines d’entreprises occupent le pôle d’activité.
 
-==Ce dynamisme n’a rien à envier à Marseille==, située à quelques kilomètres, et promet des heures heureuses à Aix.
+Ce dynamisme n’a rien à envier à Marseille, située à quelques kilomètres, et promet des heures heureuses à Aix.
 
 **Question 17.** Selon ce texte, quelle est la particularité d’Aix-en-Provence ?
 
@@ -1680,7 +1680,7 @@ In terms of vitality, Aix can hold its own against Marseille, just a few kilomet
 
 Cher Monsieur Argon,
 
-==Nous vous rappelons que la réunion des parents d’élèves se tiendra vendredi prochain==. Elle sera suivie d’entretiens individuels entre parents et professeurs, qui permettront de faire le point sur la progression de votre enfant. ==La rencontre avec les professeurs est obligatoire avant les vacances d’hiver==.
+==Nous vous rappelons== que la réunion des parents d’élèves se tiendra vendredi prochain. Elle sera suivie d’entretiens individuels entre parents et professeurs, qui permettront de faire le point sur la progression de votre enfant. ==La rencontre avec les professeurs est obligatoire== avant les vacances d’hiver.
 
 Nous vous remercions de nous confirmer votre présence en remplissant le formulaire ci-joint.
 
@@ -1760,7 +1760,7 @@ The teaching team
 <details lang="fr" markdown="1" data-layout="article">
 <summary>Document et question</summary>
 
-Le profil du colocataire a évolué. En France, ==les actifs sont désormais plus nombreux que les étudiants à opter pour ce type d’habitat==, selon une récente étude du site Appartager.com, premier site de colocation dans le monde. Leur part atteint 46 %, dépassant celle des étudiants (40 %).
+Le profil du colocataire a évolué. En France, les actifs sont désormais plus nombreux que les étudiants à opter pour ce type d’habitat, selon une récente étude du site Appartager.com, premier site de colocation dans le monde. Leur part atteint 46 %, dépassant celle des étudiants (40 %).
 
 Les raisons d’un tel succès ? « ==Pour beaucoup de salariés, la colocation est devenue un véritable mode de vie, qui séduit de plus en plus==, tout en restant une alternative moins onéreuse que de vivre dans un logement seul et d’en payer le loyer, surtout en temps de crise », précise l’étude.
 
@@ -1830,9 +1830,9 @@ Adapted from bfmbusiness.bfmtv.com
 <details lang="fr" markdown="1" data-layout="poster">
 <summary>Document et question</summary>
 
-À L’OCCASION DE NOËL, ==L’ASSOCIATION TOUS SOLIDAIRES ORGANISE UN GRAND MARCHÉ== LE 23 DÉCEMBRE.
+À L’OCCASION DE NOËL, L’ASSOCIATION TOUS SOLIDAIRES ==ORGANISE UN GRAND MARCHÉ== LE 23 DÉCEMBRE.
 
-==Vous y trouverez des idées cadeaux : biscuits, chocolat, jouets et plein d’autres articles.==
+Vous y trouverez des idées cadeaux : biscuits, chocolat, jouets et plein d’autres articles.
 
 Rendez-vous de 12 h à 19 h devant l’école de musique de Rouen.
 
@@ -1906,7 +1906,7 @@ Notre entreprise vous propose une formule simple : rendez-vous sur notre site In
 
 Si l’estimation du prix de votre téléphone vous convient, vous nous l’envoyez par la poste et, en échange, vous recevez la somme correspondante.
 
-50 000 téléphones ont ainsi été repris au prix moyen de 58 euros. ==Ceux qui fonctionnent bien sont remis sur le marché, en France et ailleurs==. La preuve qu’une deuxième vie est possible.
+50 000 téléphones ont ainsi été repris au prix moyen de 58 euros. ==Ceux qui fonctionnent bien sont remis sur le marché==, en France et ailleurs. La preuve qu’une deuxième vie est possible.
 
 **Question 13.** Que fait cette entreprise avec les portables ?
 
@@ -1973,7 +1973,7 @@ We’ve taken back 50,000 phones this way at an average price of €58. Those in
 
 Du 30 décembre au 15 janvier, dans les magasins Jouons à tous les âges, les produits des rayons vélos et jeux vidéo sont à −50 %.
 
-==Pour chaque achat, 2 euros seront donnés à Apprendre mieux à l’école==, ==une association== qui s’occupe d’enfants de 6 à 15 ans.
+Pour chaque achat, ==2 euros seront donnés à Apprendre mieux à l’école, une association== qui s’occupe d’enfants de 6 à 15 ans.
 
 **Question 12.** Qu’est-ce que cette publicité annonce ?
 
@@ -2035,7 +2035,7 @@ For each purchase, €2 will be donated to Apprendre mieux à l’école, an ass
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-==Ne jetez plus vos bouteilles en plastique à la poubelle, donnez-les à votre ville== et elle va en faire des bicyclettes !
+Ne jetez plus ==vos bouteilles en plastique== à la poubelle, ==donnez-les à votre ville== et elle va en faire des bicyclettes !
 
 Avec dix millions de bouteilles, on peut faire 1 bicyclette !
 
@@ -2103,7 +2103,7 @@ Find out more on your town hall’s website!
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-Rendez-vous samedi pour ==un repas de quartier devant notre immeuble==.
+Rendez-vous samedi pour ==un repas de quartier== devant notre immeuble.
 
 Apportez vos chaises (il y aura des tables sur place), à boire et un plat salé ou sucré.
 
@@ -2173,7 +2173,7 @@ Mireille and Pierre (third floor, on the left) are organizing the event and can 
 
 Vous avez une expérience dans l’éducation ?
 
-Vous avez du temps libre, et vous avez envie d’==aider des élèves en difficulté== ?
+Vous avez du temps libre, et vous avez envie d’aider des élèves en difficulté ?
 
 ==Offrez vos services de soutien scolaire== dans notre association de quartier !
 
@@ -2245,7 +2245,7 @@ Write to us at avotreservice@mandarine.fr.
 
 ==La France est le pays d’Europe où il y a le plus d’animaux par habitant==.
 
-Chien, chat, poisson, cheval ou même serpent, les Français adorent s’occuper d’eux, les nourrir, les sortir et vivre à leurs côtés.
+Chien, chat, poisson, cheval ou même serpent, les Français adorent s’occuper d’eux, les nourrir, les sortir et ==vivre à leurs côtés==.
 
 **Question 8.** Qu’apprend-on sur les Français et les animaux ?
 
@@ -2278,7 +2278,7 @@ Dogs, cats, fish, horses or even snakes: French people love looking after them, 
 
 **B.** *Les nourrir* means actually feeding the animals. The article describes a much more direct relationship than watching a programme.
 
-**C.** France has a high number of animals *par habitant*, and the writer describes sharing daily life with them. **The picture is of widespread pet ownership.**
+**C.** France has the most animals *par habitant* in Europe, and the French are described as living alongside them. That suggests **many people in France have pets**, though the average doesn’t tell us how many people actually own one.
 
 **D.** A snake could be found at a zoo, but *vivre à leurs côtés* describes living alongside the animals, not an occasional visit.
 
@@ -2311,7 +2311,7 @@ CHERS CLIENTS DU CAMPING DES COUZIGUETTES,
 
 La météo annonce des ==pluies et des vents très forts== dans la nuit de samedi à dimanche.
 
-==La mairie conseille aux campeurs de passer la nuit dans le gymnase de la ville.==
+La mairie conseille aux campeurs de ==passer la nuit dans le gymnase== de la ville.
 
 Pour plus d’informations, prenez contact avec nous au 03 45 85 74 38 ou venez nous voir à l’accueil.
 
@@ -2381,7 +2381,7 @@ For more information, contact us on 03 45 85 74 38 or come and see us at recepti
 
 Nouveau !
 
-Le Centre culturel ==met à la disposition de ses élèves un service de petites annonces== pour trouver un travail temporaire (garde d’enfants, cours de langue…).
+Le Centre culturel met ==à la disposition de ses élèves== un service de petites annonces pour trouver un travail temporaire (garde d’enfants, cours de langue…).
 
 **Question 6.** À qui ce service est-il utile ?
 
@@ -2412,7 +2412,7 @@ The cultural centre is making a classified ads service available to its students
 
 **A.** The centre provides the listings, but its employees aren’t named as the people looking for work.
 
-**B.** The phrase *à la disposition de ses élèves* tells you who gets to use the service. **The centre’s learners are the students in B.**
+**B.** *À la disposition de ses élèves* means the service is available to the people taking classes at the centre. **Those learners are the students who can use the job listings.**
 
 **C.** Parents might hire a babysitter. The notice addresses people who want to find that kind of work.
 
@@ -2446,7 +2446,7 @@ Salon gastronomique le 17 mars.
 
 Venez à la rencontre des ==agriculteurs, producteurs et chefs de votre région== !
 
-Vous pourrez discuter avec eux et ==goûter leurs délicieux produits : pommes, fromages, beurre, miel==, etc. !
+Vous pourrez discuter avec eux et ==goûter leurs délicieux produits== : pommes, fromages, beurre, miel, etc. !
 
 Participez au concours de la meilleure recette !
 
@@ -2666,9 +2666,9 @@ Mado — BON DE COMMANDE
 
 Article · Quantité · Prix unitaire en euro · Montant en euro
 
-==Robe 100 % bio== · 1 · 65 · 65
+==Robe== 100 % bio · 1 · 65 · 65
 
-==Jupe enfant== · 1 · 23 · 23
+==Jupe== enfant · 1 · 23 · 23
 
 Montant total des articles : 88
 
@@ -2738,7 +2738,7 @@ Total for all items: 88
 <details lang="fr" markdown="1" data-layout="notice">
 <summary>Document et question</summary>
 
-« La bibliothèque ==ferme ses portes à 19 h 00==. Merci de ==quitter la salle de lecture avant 18 h 50==. »
+« La bibliothèque ==ferme ses portes à 19 h 00==. Merci de quitter la salle de lecture avant 18 h 50. »
 
 **Question 1.** Quelle information est communiquée ?
 
